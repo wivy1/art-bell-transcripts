@@ -906,7 +906,7 @@ The link between humans and apes.
 Really?
 
 [00:55:14] Hank Wesselman:  
-Yes. In fact, later this year, probably maybe late 2002, early 2003, there will most likely be a major suite of papers published in either Science or Nature, the two major scientific publications describing about fifty percent of a skeleton, which was found while I was in the field in nineteen ninety four ninety five.
+Yes. In fact, later this year, probably maybe late 2002, early 2003, there will most likely be a major suite of papers published in either Science or Nature, the two major scientific publications describing about 50% of a skeleton, which was found while I was in the field in nineteen ninety four ninety five.
 
 [00:55:38] Art Bell:  
 Yes,

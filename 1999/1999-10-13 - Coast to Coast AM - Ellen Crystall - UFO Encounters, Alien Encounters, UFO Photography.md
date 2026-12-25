@@ -1739,7 +1739,7 @@ Well, no, yeah, I'm sure. I mean, I was looking at the thing.
 Are you sure or relatively sure?
 
 [02:11:08] Ellen Crystall:  
-No, no, I was looking at the thing. I'm a hundred percent sure. I was wide awake looking at the thing, and I'd seen the craft go down, and I never expected it.
+No, no, I was looking at the thing. I'm 100% sure. I was wide awake looking at the thing, and I'd seen the craft go down, and I never expected it.
 
 [02:11:17] Art Bell:  
 Yeah, you keep saying go down. That could mean crash or land.

@@ -911,7 +911,7 @@ Well, I think that's a good part of it because in my years as a journalist and a
 I think you're absolutely correct, and a lot of people say the only way to do anything about that is to throw them all out all the time, but that isn't going to happen. Incumbents are returned 90-plus percent of the time, every single time. So I'm sort of at a point where I don't know what to do about it, what to do about the government, how to make them come clean.
 
 [01:44:12] Jim Marrs:  
-I think they're what they're going to do is just eventually evolve themselves out of a job. Because look at the last election, what 25 percent of the registered voters even bothered to vote.
+I think they're what they're going to do is just eventually evolve themselves out of a job. Because look at the last election, what 25% of the registered voters even bothered to vote.
 
 [01:44:26] Art Bell:  
 That's right.

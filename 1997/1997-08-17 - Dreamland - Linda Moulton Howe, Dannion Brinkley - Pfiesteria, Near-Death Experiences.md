@@ -65,7 +65,7 @@ Sorry for that connection problem.
 No problem. We got the essence of it.
 
 [00:12:59] Linda Moulton Howe:  
-Well, and what it is is that they have almost 100 percent absence of the young fish. And Dr. Burkholder had told me earlier this summer she was concerned also about a deterioration in the quality and the immune systems in these fish. And if the young fish have been dying out in greater and greater numbers, this may or may not relate to a kind of slow evolving death that they're seeing this summer, as opposed to billion suddenly piling up all at once, and these are things they're trying to study and figure out. But they've got bleeding sores on a lot of the large fish now, as well as the absence of the young fish.
+Well, and what it is is that they have almost 100% absence of the young fish. And Dr. Burkholder had told me earlier this summer she was concerned also about a deterioration in the quality and the immune systems in these fish. And if the young fish have been dying out in greater and greater numbers, this may or may not relate to a kind of slow evolving death that they're seeing this summer, as opposed to billion suddenly piling up all at once, and these are things they're trying to study and figure out. But they've got bleeding sores on a lot of the large fish now, as well as the absence of the young fish.
 
 [00:13:43] Art Bell:  
 But Linda, if the young fish are simply gone,

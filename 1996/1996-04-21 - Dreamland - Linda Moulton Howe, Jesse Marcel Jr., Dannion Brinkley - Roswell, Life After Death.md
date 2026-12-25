@@ -433,7 +433,7 @@ Once you touch the other side, or it touches you, you find that you are a hero. 
 All right, Dannion. A question of those that clinically die and come back. What percentage, roughly, do you think has a near death experience?
 
 [00:47:47] Dannion Brinkley:  
-Well, I would. Well, they estimate that some of some thirteen million Americans have had some form. I would say that it was really roughly maybe eight to ten million, and I think forty percent of the people who are resuscitated have some form of the near death experience.
+Well, I would. Well, they estimate that some of some thirteen million Americans have had some form. I would say that it was really roughly maybe eight to ten million, and I think 40% of the people who are resuscitated have some form of the near death experience.
 
 [00:48:02] Art Bell:  
 Forty percent. Any idea why? In other words, why is there a difference? Why is it not universal? That's a good question. Why? Why do some go and not experience that? Just blackness or no remembrance of any sort, or how come?

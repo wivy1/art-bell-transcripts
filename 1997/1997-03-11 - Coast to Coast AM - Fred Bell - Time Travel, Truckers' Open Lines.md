@@ -684,7 +684,7 @@ Right, right. Well, the for example, if in this type of pie machine, I plan to b
 Well, it sounds a lot like your experiment, even though fairly sophisticated, was was still kind of a blunderbuss approach compared to, perhaps, what it ought to be.
 
 [00:39:14] Fred Bell:  
-Oh, hey, I agree one hundred percent. And this is back in the eighties when I did this. I've learned a whole lot more since then. I've conditioned myself through holistic practices, keeping my system clear. To the DNA is definitely affected. I've done a tremendous work with human DNA on this stuff, and it's definitely affected. And you know, it really affects. Are you familiar with how the Philadelphia experiment originally started?
+Oh, hey, I agree 100%. And this is back in the eighties when I did this. I've learned a whole lot more since then. I've conditioned myself through holistic practices, keeping my system clear. To the DNA is definitely affected. I've done a tremendous work with human DNA on this stuff, and it's definitely affected. And you know, it really affects. Are you familiar with how the Philadelphia experiment originally started?
 
 [00:39:43] Art Bell:  
 Well, that's the next thing we're going to talk about. I presume. I was going to reflect onto this.
@@ -3661,7 +3661,7 @@ Yeah, I've been watching it for oh, better than a week now, and I got my telesco
 Well, I found that a pair of binoculars or a lower magnification. monocular is better than a telescope, actually.
 
 [03:00:04] Caller 50 (Gary):  
-Well, yeah, I do have a pair of binoculars. They're not too powerful. I, I do they, they give a better view of vision. I agree. Yeah, I'm, I'm a trucker. You can tell. I don't listen to a lot of music when I do. It's country music, but I'm, I listen to you probably ninety five percent of the time at night. So.
+Well, yeah, I do have a pair of binoculars. They're not too powerful. I, I do they, they give a better view of vision. I agree. Yeah, I'm, I'm a trucker. You can tell. I don't listen to a lot of music when I do. It's country music, but I'm, I listen to you probably 95% of the time at night. So.
 
 [03:00:22] Art Bell:  
 Well, I appreciate the call, and I appreciate the support. There's another trucker. that's what I've been telling people for years and years. And it be true. Wildcard line, you're on the air. Hi.

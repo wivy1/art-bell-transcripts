@@ -977,7 +977,7 @@ Yeah, I'm here.
 All right. All right. Okay. You said out of that 65%.
 
 [01:05:48] Caller 10:  
-Yeah, I think in about ninety percent of that sixty are part timers who only been there maybe a couple years and only plan on being there a couple of more years. So what the company wants is those people to vote on these contracts which don't apply to them. I see. Because they will not be there.
+Yeah, I think in about 90% of that sixty are part timers who only been there maybe a couple years and only plan on being there a couple of more years. So what the company wants is those people to vote on these contracts which don't apply to them. I see. Because they will not be there.
 
 [01:06:13] Art Bell:  
 All right. Well, that's a very good point, Byron. Do you think that is probably accurate? That a lot of them really don't care because they're not shooting for the long haul anyway. So they're liable to vote to go back to work. Is that part of the fear of a vote?

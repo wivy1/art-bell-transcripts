@@ -3094,7 +3094,7 @@ Okay.
 All right. There is probably such a thing as trying too hard.
 
 [03:04:24] Albert Taylor:  
-Yes, definitely. 100 percent. There is something of that nature.
+Yes, definitely. 100%. There is something of that nature.
 
 [03:04:28] Art Bell:  
 Because it sure happened to me when I was not expecting it, nor soliciting it, or wanting it, or even thinking of it.

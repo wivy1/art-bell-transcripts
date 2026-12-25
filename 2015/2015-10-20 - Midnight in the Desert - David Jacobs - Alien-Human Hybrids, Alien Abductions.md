@@ -802,7 +802,7 @@ There has to be an engineered change in every abductee for them to be able to re
 No, it isn't.
 
 [01:42:10] David Jacobs:  
-And if it was, we'd live in a different world. And if only, as I try to tell people, if only one percent of humans in America or in any country were telepathic, were truly telepathic, we'd live in a different world.
+And if it was, we'd live in a different world. And if only, as I try to tell people, if only 1% of humans in America or in any country were telepathic, were truly telepathic, we'd live in a different world.
 
 [01:42:23] Art Bell:  
 Well, if it's going to go the way you're suggesting is going, it's going to be a pretty different world pretty soon, anyway.

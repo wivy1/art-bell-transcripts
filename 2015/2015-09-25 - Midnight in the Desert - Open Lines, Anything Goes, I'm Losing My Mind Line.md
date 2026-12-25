@@ -2370,7 +2370,7 @@ I wanted to mention a couple guests ago. Somebody brought up the concept of soul
 Yes.
 
 [01:58:19] Caller 30 (Quake Guy):  
-And instantly made me think about that other night that I called in when you had that witch on, who was definitely a hundred percent bona fide witch.
+And instantly made me think about that other night that I called in when you had that witch on, who was definitely a 100% bona fide witch.
 
 [01:58:29] Art Bell:  
 Oh, she definitely was. Yes.

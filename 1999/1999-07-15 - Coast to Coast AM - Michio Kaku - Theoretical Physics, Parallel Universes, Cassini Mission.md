@@ -911,7 +911,7 @@ That's nothing.
 Nothing. And so, let's say worst case occurs, and she re-enters.
 
 [00:59:39] Michio Kaku:  
-Well, it's going to come in at 42,000 miles per hour, which is much- many times faster than a speeding bullet. It has no heat shield. It'll hit the Earth's atmosphere and tumble, and it will disintegrate and break up. And NASA's own study shows that 30 percent of it will disintegrate as it impacts on the atmosphere, releasing plutonium. 70 percent will land on the Earth. That 70 percent of 72 pounds will come plunging like a flaming meteor from outer space, and if it lands on dirt, it will then pulverize, and 60 percent of it will then become aerosol-sized particles, about five microns across, which are inhalable. And in the best-case scenario, there's no wind, so that the plutonium will stay within a mile of impact site. But usually the winds blow.
+Well, it's going to come in at 42,000 miles per hour, which is much- many times faster than a speeding bullet. It has no heat shield. It'll hit the Earth's atmosphere and tumble, and it will disintegrate and break up. And NASA's own study shows that 30% of it will disintegrate as it impacts on the atmosphere, releasing plutonium. 70% will land on the Earth. That 70% of 72 pounds will come plunging like a flaming meteor from outer space, and if it lands on dirt, it will then pulverize, and 60% of it will then become aerosol-sized particles, about five microns across, which are inhalable. And in the best-case scenario, there's no wind, so that the plutonium will stay within a mile of impact site. But usually the winds blow.
 
 [01:00:34] Art Bell:  
 Usually.
@@ -1442,7 +1442,7 @@ And until it can be placed into equations, we can't test it. We can't do anythin
 Uh huh.
 
 [01:54:24] Michio Kaku:  
-But we do think that 90 percent of the universe is in fact dark.
+But we do think that 90% of the universe is in fact dark.
 
 [01:54:28] Caller 3:  
 And is there a way to tap into this field and use it in any means? Or, I mean, how far are we beyond acknowledging that it exists?

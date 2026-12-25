@@ -672,7 +672,7 @@ It's an excellent technique to start recalling your dreams, and as you said late
 Right.
 
 [01:04:28] Dominick Attisani:  
-So I agree with you a hundred percent. Pen and pencil by the bedside, but the most important thing to remember is not to move a muscle, because as you start to wake up and break that paralysis that occurs during REM sleep, that's when those fleeting images start to move away. You break the state, and we believe that memories from dreamland are state dependent.
+So I agree with you 100%. Pen and pencil by the bedside, but the most important thing to remember is not to move a muscle, because as you start to wake up and break that paralysis that occurs during REM sleep, that's when those fleeting images start to move away. You break the state, and we believe that memories from dreamland are state dependent.
 
 [01:04:50] Art Bell:  
 Okay. All right, gentlemen. What are there any practical applications for developing this ability?

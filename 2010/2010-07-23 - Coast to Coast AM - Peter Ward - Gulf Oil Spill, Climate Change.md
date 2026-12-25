@@ -843,7 +843,7 @@ I'll take a crack at it.
 Okay.
 
 [02:12:11] Peter Ward:  
-The worst mass extinctions in the history of the planet happened because of things that Art described very well. A change of the thermal circulation, the thermohaline circulation patterns, happened at the end of the Permian, happened at the end of the Triassic, it happened at the end of the Paleocene, and these things led to greater than fifty percent mass extinctions because those changes created gigantic global climate change that killed stuff. I mean, Art was dead on, and Hollywood took it, and Hollywood did what Hollywood did was make it dramatic. Nevertheless, the concept is absolutely correct.
+The worst mass extinctions in the history of the planet happened because of things that Art described very well. A change of the thermal circulation, the thermohaline circulation patterns, happened at the end of the Permian, happened at the end of the Triassic, it happened at the end of the Paleocene, and these things led to greater than 50% mass extinctions because those changes created gigantic global climate change that killed stuff. I mean, Art was dead on, and Hollywood took it, and Hollywood did what Hollywood did was make it dramatic. Nevertheless, the concept is absolutely correct.
 
 [02:12:48] Art Bell:  
 There you are. Okay, we'll go west of the Rockies and say top of whatever time of day it is. You're on the air with Dr. Peter Ward and Art Bell.

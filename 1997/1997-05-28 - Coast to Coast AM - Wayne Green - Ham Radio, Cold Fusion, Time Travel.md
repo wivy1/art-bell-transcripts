@@ -224,7 +224,7 @@ I don't know.
 My attitude about the ARRL, frankly, mimics yours. That, folks, is the Amateur Radio Relay League, which represents ostensibly they claim all hams are hams. The biggest organization, they are really that. They're the biggest.
 
 [00:14:16] Wayne Green:  
-Yeah, they have twelve percent of the hams as members.
+Yeah, they have 12% of the hams as members.
 
 [00:14:18] Art Bell:  
 Yeah, but they've done a lot of things that have incurred my ire over the years, and I can't figure out why. But there's a big hamfest coming up, and the ARRL invited me to be a keynote speaker. I thought, oh man, they must not have listened to my show.

@@ -36,7 +36,7 @@ I'm in Fresno, California, the raisin capital of the world.
 Welcome.
 
 [00:26:12] Caller 1 (Mary):  
-We also make 90 percent of the world's food. So, by golly, my husband says, if you want to be here for the cool fog in the winter, you just have to stay here for the hot summers.
+We also make 90% of the world's food. So, by golly, my husband says, if you want to be here for the cool fog in the winter, you just have to stay here for the hot summers.
 
 [00:26:24] Art Bell:  
 What's up, huh?

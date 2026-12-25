@@ -1859,19 +1859,19 @@ Well, okay, just take the country of Finland. All right, they have a population 
 I've heard that's the most effective against it. True.
 
 [02:06:09] Tess Gerritsen:  
-Well, it seems to have effectiveness against the bird flu, the what they call H5N1 strain of bird flu. So they have enough to take care of what 20 percent of their population. English, the English people have enough to protect 25 percent of their population. They have 15 million doses of Tamiflu that they are going to be stockpiling.
+Well, it seems to have effectiveness against the bird flu, the what they call H5N1 strain of bird flu. So they have enough to take care of what 20% of their population. English, the English people have enough to protect 25% of their population. They have 15 million doses of Tamiflu that they are going to be stockpiling.
 
 [02:06:30] Art Bell:  
 What would the mortality rate likely be then?
 
 [02:06:33] Tess Gerritsen:  
-Well, the mortality rate as the first group of people who died of the bird flu in Southeast Asia, the mortality rate was about 60 to 75 percent.
+Well, the mortality rate as the first group of people who died of the bird flu in Southeast Asia, the mortality rate was about 60 to 75%.
 
 [02:06:43] Art Bell:  
 Wow.
 
 [02:06:43] Tess Gerritsen:  
-This year it seems to be dropping a little bit. It's now down to about 40 percent, which means possibly the virus is changing. But just to compare countries, the U.S. What do we have? We are apparently going to be stockpiling enough to take care of one percent of our.
+This year it seems to be dropping a little bit. It's now down to about 40%, which means possibly the virus is changing. But just to compare countries, the U.S. What do we have? We are apparently going to be stockpiling enough to take care of 1% of our.
 
 [02:06:57] Art Bell:  
 Doctor, is that what a virus does? In other words, if it, in its evolving way, decides it's too deadly, does it make the trade-off and becomes somewhat less lethal, but spread more easily so that it doesn't kill itself off? Is that what a smart virus does?
@@ -1961,7 +1961,7 @@ Yeah. Well, that's for bacterial pneumonia. You can give antibiotics, but these 
 Right?
 
 [02:16:30] Tess Gerritsen:  
-And so they were all, you know, living under the same tents, and it may have been it was very cold that winter, so they were all huddled together, and that's part of the reason it was spreading so quickly. But a lot of the spread just was within the military encampments. But then they would leave, and it would spread into the regular population. And I was looking at some statistics that just terrified me. You know, in Philadelphia, 43 percent of the medical staff at one hospital had to be hospitalized themselves, and a fifth of the nurses died. You're looking at Cook County, where the mortality rate for influenza was 40 percent, and half of the people were getting it. So in large cities, in particular, was it was very dangerous because you were exposed to other people. The only place that didn't get it was a. I thought there was a little town in Nevada that actually barricaded itself. It wouldn't let anybody in town.
+And so they were all, you know, living under the same tents, and it may have been it was very cold that winter, so they were all huddled together, and that's part of the reason it was spreading so quickly. But a lot of the spread just was within the military encampments. But then they would leave, and it would spread into the regular population. And I was looking at some statistics that just terrified me. You know, in Philadelphia, 43% of the medical staff at one hospital had to be hospitalized themselves, and a fifth of the nurses died. You're looking at Cook County, where the mortality rate for influenza was 40%, and half of the people were getting it. So in large cities, in particular, was it was very dangerous because you were exposed to other people. The only place that didn't get it was a. I thought there was a little town in Nevada that actually barricaded itself. It wouldn't let anybody in town.
 
 [02:17:24] Art Bell:  
 That is our mentality.
@@ -2411,13 +2411,13 @@ Yeah. And I just think about how much you know, all these I read a recent histor
 All that fine top line medical treatment.
 
 [02:41:54] Tess Gerritsen:  
-All that fine top. Yeah, they might. And you know, one of the worst examples of all of harm that we have done has to do with puerperal fever. I don't know if you're aware of this, but in the 1800s, 17 and 1800s, scores of I mean, just how many women would die from childbirth because of infections that were given to them by doctors? They're saying that in Europe, a woman had a 10 to 20 percent chance of dying, not from the childbirth, but from the infection that came afterwards. So now there a great deal of harm was done, but I would agree with you that you know most things do get better with time without any medical intervention.
+All that fine top. Yeah, they might. And you know, one of the worst examples of all of harm that we have done has to do with puerperal fever. I don't know if you're aware of this, but in the 1800s, 17 and 1800s, scores of I mean, just how many women would die from childbirth because of infections that were given to them by doctors? They're saying that in Europe, a woman had a 10 to 20% chance of dying, not from the childbirth, but from the infection that came afterwards. So now there a great deal of harm was done, but I would agree with you that you know most things do get better with time without any medical intervention.
 
 [02:42:33] Art Bell:  
 So that little sugar pill really really does work. Actually, it works so well that you'd think in double blind tests it would pass all the FDA requirements to kill to cure whatever.
 
 [02:42:49] Tess Gerritsen:  
-Placebos actually work pretty well. I think I've seen a statistic that 30 percent of the time placebos seem to work.
+Placebos actually work pretty well. I think I've seen a statistic that 30% of the time placebos seem to work.
 
 [02:42:56] Art Bell:  
 Well, then why not? Here's an idea for somebody to make $1 million. Why not actually produce or do they and a real placebo that you could go to the pharmacy and a doctor could fill out prescription form for send you to the pharmacy. You get your placebo. You go home and get cured.
@@ -2435,10 +2435,10 @@ Well, I don't think that they would.
 I mean, it's safe and effective.
 
 [02:43:24] Tess Gerritsen:  
-It is safe. It is safe. It is only 30 percent effective though.
+It is safe. It is safe. It is only 30% effective though.
 
 [02:43:27] Art Bell:  
-Well, but 30 percent effective-that's a better shot than you get with some things.
+Well, but 30% effective-that's a better shot than you get with some things.
 
 [02:43:31] Tess Gerritsen:  
 For some people, there are patients I really wish I did have a placebo tablet for, because nothing else would take care of them.

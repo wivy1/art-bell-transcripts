@@ -1615,7 +1615,7 @@ Something like 77% of the adult population were regular users of tobacco
 Products. That's right. Yes.
 
 [02:10:22] Caller 24 (BJ):  
-Today there are about 17 percent. Now we've dealt with the tobacco issue as a health problem, and I think with that precedent, we would do well as a society. And someone who detests the fact that we are turning our policemen into nothing more than revenue agents, and the the the the travesties going on with our Fourth Amendment, as somebody who loves our liberty, I really think we need to deal with drugs in the sense that that that they are they're a health issue. They're not a criminal problem.
+Today there are about 17%. Now we've dealt with the tobacco issue as a health problem, and I think with that precedent, we would do well as a society. And someone who detests the fact that we are turning our policemen into nothing more than revenue agents, and the the the the travesties going on with our Fourth Amendment, as somebody who loves our liberty, I really think we need to deal with drugs in the sense that that that they are they're a health issue. They're not a criminal problem.
 
 [02:11:00] Art Bell:  
 Well, why do we have laws against drugs? Now, why do we have them?

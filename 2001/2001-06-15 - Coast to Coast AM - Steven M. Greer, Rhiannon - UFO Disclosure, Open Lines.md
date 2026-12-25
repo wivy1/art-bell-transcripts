@@ -950,7 +950,7 @@ Oh, I'm sorry.
 That's all right.
 
 [01:40:59] Caller 6 (Rick):  
-Okay. What good they gonna do us to drill in Alaska if we're going to give ninety percent of it to Japan?
+Okay. What good they gonna do us to drill in Alaska if we're going to give 90% of it to Japan?
 
 [01:41:07] Art Bell:  
 Well,
@@ -1418,7 +1418,7 @@ And last night.
 Go ahead.
 
 [02:10:17] Caller 13:  
-I really have no problem believing that probably ninety percent of the UFOs that America sees are government based and have a foot based in actual alien technology. That's really not. That's not too far from the truth, I'm sure.
+I really have no problem believing that probably 90% of the UFOs that America sees are government based and have a foot based in actual alien technology. That's really not. That's not too far from the truth, I'm sure.
 
 [02:10:43] Art Bell:  
 You're sure, or you know?
@@ -1460,10 +1460,10 @@ Yeah, I think I had a couple questions. If I have time for the last couple calle
 Sure.
 
 [02:12:20] Caller 14 (Tom):  
-Particularly the last one. Didn't he say ninety percent came?
+Particularly the last one. Didn't he say 90% came?
 
 [02:12:24] Art Bell:  
-That's he said ninety percent, in his opinion, are our own aircraft.
+That's he said 90%, in his opinion, are our own aircraft.
 
 [02:12:29] Caller 14 (Tom):  
 Yes, but from technology's gain from extraterrestrials.
@@ -1955,7 +1955,7 @@ What can I say? Thank you very much.
 All right, bye
 
 [02:37:24] Art Bell:  
-Bye. Take care. Well, yeah, welcome. Do you know that the majority of Americans have seen something that they cannot explain? And yes, ninety percent of it probably ultimately could be explained away. But it's just that nagging ten percent. East of the Rockies, you're on the air. Hi.
+Bye. Take care. Well, yeah, welcome. Do you know that the majority of Americans have seen something that they cannot explain? And yes, 90% of it probably ultimately could be explained away. But it's just that nagging 10%. East of the Rockies, you're on the air. Hi.
 
 [02:37:48] Caller 20 (Lamont):  
 Hi, Art. Hello. It's Lamont again. I called you a while back before you went on retirement.

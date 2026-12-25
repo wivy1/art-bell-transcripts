@@ -1741,7 +1741,7 @@ Today's technology, if you are suspended under favorable circumstances, I mean, 
 Yeah.
 
 [01:59:00] Ralph Merkle:  
-But if things go reasonably well, I'd have to say 70, 80 percent, something like that.
+But if things go reasonably well, I'd have to say 70, 80%, something like that.
 
 [01:59:05] Art Bell:  
 Oh, those are very good odds.
@@ -1849,7 +1849,7 @@ I don't think Alcor would be very supportive of pursuing that particular approac
 Fascinating. All right. Have you given such an instruction?
 
 [02:04:11] Ralph Merkle:  
-I've just given the general instructions. Basically, you don't want to second guess too much. In other words, the future is not a hundred percent predictable.
+I've just given the general instructions. Basically, you don't want to second guess too much. In other words, the future is not 100% predictable.
 
 [02:04:20] Art Bell:  
 True.

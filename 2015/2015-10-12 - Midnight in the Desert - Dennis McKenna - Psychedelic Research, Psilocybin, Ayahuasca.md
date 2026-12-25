@@ -311,13 +311,13 @@ I think it's both. I don't. I don't think you can separate these things. For exa
 Oh.
 
 [00:37:29] Dennis McKenna:  
-And you wouldn't think that a psychedelic would assist with that, but he is getting some remarkable results. He's working with people who are lifetime smokers-you know, three packs a day-a serious, serious addicts who have not been able to give up smoking despite many attempts. He has found that with two fairly high dose psilocybin treatments and a lot of counseling, obviously leading up to this and following on, but about sixty percent of his larger sample, and in some other studies, almost eighty percent of the subjects were able to kick cigarettes, and basically were six months down the road, a year down the road, they were tobacco free.
+And you wouldn't think that a psychedelic would assist with that, but he is getting some remarkable results. He's working with people who are lifetime smokers-you know, three packs a day-a serious, serious addicts who have not been able to give up smoking despite many attempts. He has found that with two fairly high dose psilocybin treatments and a lot of counseling, obviously leading up to this and following on, but about 60% of his larger sample, and in some other studies, almost 80% of the subjects were able to kick cigarettes, and basically were six months down the road, a year down the road, they were tobacco free.
 
 [00:38:18] Art Bell:  
 What percentage again, please? I'm sorry,
 
 [00:38:20] Dennis McKenna:  
-60 to 80 percent.
+60 to 80%.
 
 [00:38:21] Art Bell:  
 My God, that's incredible.
@@ -338,7 +338,7 @@ Yes.
 A lot of people can slip back into their old habits, and so it takes some planning. But the temporary, you know, ability to step out of your own reference frame, essentially for a while, and look at it from that perspective. That is a tremendous opportunity, and then you know whatever the ultimate success depends on whatever follow-up there is to that. So it's complicated.
 
 [00:40:44] Art Bell:  
-That's true of all cessation methods for smoking, for example. But again, they don't get anywhere near a sixty percent.
+That's true of all cessation methods for smoking, for example. But again, they don't get anywhere near a 60%.
 
 [00:40:53] Dennis McKenna:  
 Right, because they don't provide, and I think this is important in psychedelic therapy of all kinds. This comes up particularly when we're talking about ayahuasca. I think that catharsis is something that psychedelics can reliably induce. You know, and catharsis is a defined various ways, but it's a kind of it's a spiritual, it's a crisis, it's a personal, spiritual, psychological crisis that leads to renewal, essentially. So it's a sort of reworking of this whole thing. Some of which I think does take place on the neurochemical level. Some of it just takes place on the attitudinal level. You know, the way you understand your relationship to your drug or your medicine or you know, really your whole environment.

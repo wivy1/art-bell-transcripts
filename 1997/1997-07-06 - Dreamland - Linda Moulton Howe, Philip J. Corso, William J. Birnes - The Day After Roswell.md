@@ -1001,7 +1001,7 @@ And we think nothing of it. Yes, some of these things are earth shaking. These w
 How much of the material, Colonel, that was in those file cabinets, was developed into products we use today, percentage-wise, versus how much we couldn't-it was in there that we simply couldn't do anything with.
 
 [02:20:29] Philip J. Corso:  
-Well, I say that we've developed maybe less than five percent. We develop some very important things now for the world.
+Well, I say that we've developed maybe less than 5%. We develop some very important things now for the world.
 
 [02:20:39] Art Bell:  
 So, in other words, somewhere there's still a lot of material that somebody's working very hard on.

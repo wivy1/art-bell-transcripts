@@ -1160,7 +1160,7 @@ Yes.
 Or sick and die.
 
 [01:18:29] Stephan A. Schwartz:  
-Yes, absolutely. In fact, if you there have been two major meta studies of the placebo research, and what they discover is that placebo is about 35, in about 35 percent of the cases overall the placebo studies, that in about 35 percent of the cases, the people do as well, or better, on placebo than they do on the same medication than on the actual medication.
+Yes, absolutely. In fact, if you there have been two major meta studies of the placebo research, and what they discover is that placebo is about 35, in about 35% of the cases overall the placebo studies, that in about 35% of the cases, the people do as well, or better, on placebo than they do on the same medication than on the actual medication.
 
 [01:18:54] Art Bell:  
 So all it means is it's like voodoo. It means that the person taking the placebo thinks they're going to get better because they think this is good medicine, and so they take it, and by God, they get better.

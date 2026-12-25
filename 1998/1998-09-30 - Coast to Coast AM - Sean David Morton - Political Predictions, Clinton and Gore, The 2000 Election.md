@@ -1886,7 +1886,7 @@ Well, he has a new initiative going right now. Where is that going to go?
 Well, it's not. It's one of the reasons why Netanyahu is so vehemently opposed and wants Bill Clinton out of office. The last time Netanyahu was here, not this time, but the last time, when the Monica story broke, and Yasser Arafat is sitting next to Clinton in the Oval Office when that story broke. When Netanyahu came here, the first two people that he met with were Pat Robertson and Jerry Falwell, because they contribute millions of dollars to Israel. The religious political right gives millions and millions of dollars, and he met with them first to basically wage a campaign to get Clinton out of office because of his soft line policies and Hillary getting up there saying that she believes that there should be a Palestinian homeland. And I remember just sitting there watching.
 
 [03:24:36] Art Bell:  
-Well, then where does this latest 13 percent agreement with 3 percent set aside as a park between Netanyahu and Yasser Arafat. How does all that?
+Well, then where does this latest 13% agreement with 3% set aside as a park between Netanyahu and Yasser Arafat. How does all that?
 
 [03:24:50] Sean David Morton:  
 When was the last time anything that those two guys put on paper actually worked out? Ever, with the exception,

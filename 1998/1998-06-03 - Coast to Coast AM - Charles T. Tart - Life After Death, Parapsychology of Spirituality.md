@@ -104,7 +104,7 @@ Oh yeah. Now there's actually been some very special research to calibrate the t
 Okay, before we leave, though, before we leave the actual measurement of this REM state, how are you able to discern that a person is actually dreaming during the entire measured REM period?
 
 [00:09:53] Charles T. Tart:  
-You can only make a sort of probabilistic connection here. What it comes down to is you measure a person's brainwaves all through the night. You find a certain brainwave state. It's called stage one. Is also accompanied by rapid eye movements. If you wake people up during that stage one rapid eye movement period, you get reports. I was dreaming eighty, ninety percent of the time.
+You can only make a sort of probabilistic connection here. What it comes down to is you measure a person's brainwaves all through the night. You find a certain brainwave state. It's called stage one. Is also accompanied by rapid eye movements. If you wake people up during that stage one rapid eye movement period, you get reports. I was dreaming 80, 90% of the time.
 
 [00:10:13] Art Bell:  
 Okay, but here's what I would ask: How do you know that you're not interrupting them during the third or fourth dream in that particular period?

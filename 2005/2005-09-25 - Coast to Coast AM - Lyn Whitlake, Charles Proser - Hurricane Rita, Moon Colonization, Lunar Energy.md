@@ -464,7 +464,7 @@ Right.
 Methane would be much more damaging.
 
 [00:44:08] Charles Proser:  
-Right. So the main problem is we've got to find alternate forms of energy, and right now, fossil fuel is around eighty-five percent of our energy. The big problem that you know, when I started doing this documentary, I started doing, just to go back a little while. I was a Hollywood screenwriter, and I started off writing a science fiction type of thing, high tech science fiction. So, of course, I got offered then to rewrite every just about every science fiction known to man, and they were all so dumb that I it just got to me, and I started researching into what really we should be thinking about the next hundred years in near Earth space rather than in a galaxy far away with pointy ears and bad makeup. Looking into this, you know, I started wanting to do a documentary, just saying, technically, why we aren't on the moon, which we all expected to be, and what it would take to get there. I started filming or videotaping a documentary. While I was doing it, it all changed because I read a paper by Marty Hoffert and a about thirty other of the top scientists who looked at global climate change from a totally technological point of view. In other words, forget politics, forget taking congressmen to lunch to try to get them to do something. Look at it from a purely technological point of view. What if we decided tomorrow to do this? What would we need to do?
+Right. So the main problem is we've got to find alternate forms of energy, and right now, fossil fuel is around 85% of our energy. The big problem that you know, when I started doing this documentary, I started doing, just to go back a little while. I was a Hollywood screenwriter, and I started off writing a science fiction type of thing, high tech science fiction. So, of course, I got offered then to rewrite every just about every science fiction known to man, and they were all so dumb that I it just got to me, and I started researching into what really we should be thinking about the next hundred years in near Earth space rather than in a galaxy far away with pointy ears and bad makeup. Looking into this, you know, I started wanting to do a documentary, just saying, technically, why we aren't on the moon, which we all expected to be, and what it would take to get there. I started filming or videotaping a documentary. While I was doing it, it all changed because I read a paper by Marty Hoffert and a about thirty other of the top scientists who looked at global climate change from a totally technological point of view. In other words, forget politics, forget taking congressmen to lunch to try to get them to do something. Look at it from a purely technological point of view. What if we decided tomorrow to do this? What would we need to do?
 
 [00:45:44] Art Bell:  
 Okay.
@@ -524,7 +524,7 @@ Which is rampant around the world right now.
 Right. China may be leading the world in a race toward trying to get what we have.
 
 [00:47:30] Charles Proser:  
-Well, let me just give you one statistic: is our cars are we're adding our cars at one to two percent a year. China's adding at 85 percent.
+Well, let me just give you one statistic: is our cars are we're adding our cars at 1 to 2% a year. China's adding at 85%.
 
 [00:47:41] Art Bell:  
 Oh my God!
@@ -551,7 +551,7 @@ Yes.
 The coal is putting mercury into the atmosphere. We can't eat tuna fish. We can't eat any of the large predators of the sea.
 
 [00:49:03] Art Bell:  
-I'll tell you a story, Chip. I was in Bangkok, and when I was in Bangkok, the air was so bad that it actually hurt to breathe it into your lungs. And that impression was backed up by the fact that about forty percent of the traffic police in Bangkok had lung disease.
+I'll tell you a story, Chip. I was in Bangkok, and when I was in Bangkok, the air was so bad that it actually hurt to breathe it into your lungs. And that impression was backed up by the fact that about 40% of the traffic police in Bangkok had lung disease.
 
 [00:49:24] Charles Proser:  
 Right, right.
@@ -572,7 +572,7 @@ People have described the Earth as a pincushion, and that we've drilled in every
 I'm a very bad case, Chip, and the answer is clearly no. Everything I have around me, and I have a lot in the way of electronics, is all silicone and metal and plastics and every form of everything you can imagine that was originally petroleum for the most part.
 
 [00:51:53] Charles Proser:  
-Right, and you're not alone. I mean, the only thing if you had a mirror, you would see yourself. That's the only thing made with total muscle power. However, since we are what we eat, everything we eat has to be grown, transported, distributed, cooked, refrigerated. All that takes power. That's what I mean when I say here in the West, here in the developed countries, we use up 25 percent of the world's power.
+Right, and you're not alone. I mean, the only thing if you had a mirror, you would see yourself. That's the only thing made with total muscle power. However, since we are what we eat, everything we eat has to be grown, transported, distributed, cooked, refrigerated. All that takes power. That's what I mean when I say here in the West, here in the developed countries, we use up 25% of the world's power.
 
 [00:52:24] Art Bell:  
 You know, Chip, I - yeah, I really think, Chip, that we come from a generation that still has the mentality that it'll just keep coming. I mean, it's always been that way, and it's pretty tough to adjust to the concept that there really could be an end to all of this. It's very hard to adjust to that concept.
@@ -896,7 +896,7 @@ Yes, helium-3 and lunar solar power.
 Now, to lunar solar power. Explain that one.
 
 [01:19:13] Charles Proser:  
-Well, when we know that getting things to orbit is too costly, then we look at for a stable platform for our solar panels up there, and the moon is that stable platform. The moon, the surface of the moon, the regolith again, has everything you need to build solar panels. In other words, it's forty percent oxygen by weight. It has iron, titanium, silicon, the noble gases. Everything you need to do to build solar panels, build microwave repeaters, and
+Well, when we know that getting things to orbit is too costly, then we look at for a stable platform for our solar panels up there, and the moon is that stable platform. The moon, the surface of the moon, the regolith again, has everything you need to build solar panels. In other words, it's 40% oxygen by weight. It has iron, titanium, silicon, the noble gases. Everything you need to do to build solar panels, build microwave repeaters, and
 
 [01:19:49] Art Bell:  
 And you think it would be reasonable to microwave that power back from the moon to Earth? Would that be would it be economically feasible, technically feasible, and then economically feasible?
@@ -1502,7 +1502,7 @@ Yeah.
 Or it could only ever be that percentage?
 
 [01:56:29] Charles Proser:  
-As fossil fuel runs out, it'll grow to a greater percentage, but we'll have less primary power unless we do something else. So you know what I'm saying. If you look at things like hydroelectric, well, all the rivers practically that can be dammed have been dammed. Some of them we're trying to blow up now to get fish back in them. You know, you talk about making corn into you know ethanol and stuff. You're using fossil fuel to grow the corn, to plant it, to harvest it. You know, it's not terribly efficient, and so the studies that they've done and they've looked at all the efficiencies of these various things, and they aren't efficient, and they can't become. You know, eighty-five percent fossil fuel is a tremendous amount to make up.
+As fossil fuel runs out, it'll grow to a greater percentage, but we'll have less primary power unless we do something else. So you know what I'm saying. If you look at things like hydroelectric, well, all the rivers practically that can be dammed have been dammed. Some of them we're trying to blow up now to get fish back in them. You know, you talk about making corn into you know ethanol and stuff. You're using fossil fuel to grow the corn, to plant it, to harvest it. You know, it's not terribly efficient, and so the studies that they've done and they've looked at all the efficiencies of these various things, and they aren't efficient, and they can't become. You know, 85% fossil fuel is a tremendous amount to make up.
 
 [01:57:21] Art Bell:  
 Yes, and I'm with you there. So you're saying the solution is going to have to be far grander. There's nothing wrong with these ideas, and they all help in the short term. But you're saying there's going to have to be something on a far grander scale, and I'm prepared to accept that notion.

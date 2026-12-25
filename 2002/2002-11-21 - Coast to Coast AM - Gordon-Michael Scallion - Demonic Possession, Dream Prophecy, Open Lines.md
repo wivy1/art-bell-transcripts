@@ -266,7 +266,7 @@ A comment about the increase in bacterial infections that are resistant to antib
 Isn't that scary stuff?
 
 [00:33:21] Caller 4:  
-It sure is. I've recently done. I work at a medical laboratory, and I've recently done a study of other studies. And in about the last forty-eight months or four years, we've seen an across-the-board between twenty and thirty percent increase in resistance.
+It sure is. I've recently done. I work at a medical laboratory, and I've recently done a study of other studies. And in about the last forty-eight months or four years, we've seen an across-the-board between 20 and 30% increase in resistance.
 
 [00:33:41] Art Bell:  
 Yeah.

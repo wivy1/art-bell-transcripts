@@ -659,7 +659,7 @@ Yes, I'm very well aware of the random number generator, Art.
 What is this power? I'm going to ask you. What is this power? What do you think should be done with it? What are the possible pitfalls in using it?
 
 [00:46:20] Evelyn Paglini:  
-Okay, first of all, what you have to understand is we use only ten percent of our brain capacity.
+Okay, first of all, what you have to understand is we use only 10% of our brain capacity.
 
 [00:46:25] Art Bell:  
 Uh-huh.
@@ -869,7 +869,7 @@ And you can get it in any metaphysical store. And for those people who can't, th
 You sure you want to do that?
 
 [00:56:09] Evelyn Paglini:  
-Yeah. In fact, I'll even give them 30 percent off of anything that has to do with protection or anything that has to do with going after this terrorism and this enemy.
+Yeah. In fact, I'll even give them 30% off of anything that has to do with protection or anything that has to do with going after this terrorism and this enemy.
 
 [00:56:18] Art Bell:  
 A jumbo double action reverse. It sounds like a pump shotgun with extra features.
@@ -2231,7 +2231,7 @@ Yes, I have a free catalog. If anybody would send a dollar, I will send out my h
 Okay, and that.
 
 [02:14:09] Evelyn Paglini:  
-And also the 30 percent off. I really mean this. Anybody that's going to be into putting a shield of protection around the nation, or their family, or their loved ones-anything that has to do with protection-I will give them 30 percent off.
+And also the 30% off. I really mean this. Anybody that's going to be into putting a shield of protection around the nation, or their family, or their loved ones-anything that has to do with protection-I will give them 30% off.
 
 [02:14:22] Art Bell:  
 Gotcha. All right, young lady, you're back on the air with Doctor Paglini. Yes.

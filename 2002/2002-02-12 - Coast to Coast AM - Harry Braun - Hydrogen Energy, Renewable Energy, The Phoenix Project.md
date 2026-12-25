@@ -1183,7 +1183,7 @@ Well, we have an information gap. That people, when they think about energy, the
 Yes.
 
 [01:17:09] Harry Braun:  
-And that simply won't work because the U.S. only has three percent.
+And that simply won't work because the U.S. only has 3%.
 
 [01:17:13] Art Bell:  
 Well, in the immediate, we really do have to do that. I mean, we've probably got to go to ANWR up in Alaska. I mean, even if your idea began to be implemented today, Harry, we'd need short-term supplies, right?

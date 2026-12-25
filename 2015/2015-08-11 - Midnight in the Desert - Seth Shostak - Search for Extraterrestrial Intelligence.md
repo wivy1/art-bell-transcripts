@@ -586,7 +586,7 @@ It will reduce it by about one part in 10,000, so 0.01% typically. And this was 
 Pretty close,
 
 [00:48:24] Seth Shostak:  
-Not- Yeah, it's pretty close. And so, you know, if you lived on that planet, you would age a little bit less quickly. At least the birthdays wouldn't come quite as quickly. And so, it and it also is orbiting a star that really is very similar to the Sun, a little bit brighter, but not much different than the Sun. So here you have a planet. It turns out to be about the same size as the Earth, a little bigger, 60 percent bigger? It has the same year. We don't know if it has the same day or anything like that, but we know the temperatures on that planet are going to be somewhat similar to Earth because it's the same distance from its star. So that's why it's called Earth Two. It's a cousin of the Earth. We think maybe.
+Not- Yeah, it's pretty close. And so, you know, if you lived on that planet, you would age a little bit less quickly. At least the birthdays wouldn't come quite as quickly. And so, it and it also is orbiting a star that really is very similar to the Sun, a little bit brighter, but not much different than the Sun. So here you have a planet. It turns out to be about the same size as the Earth, a little bigger, 60% bigger? It has the same year. We don't know if it has the same day or anything like that, but we know the temperatures on that planet are going to be somewhat similar to Earth because it's the same distance from its star. So that's why it's called Earth Two. It's a cousin of the Earth. We think maybe.
 
 [00:49:00] Art Bell:  
 Okay, that is neat stuff. So it's very much like Earth in most ways that we can see, including perhaps the temperatures. I guess we have no way yet to detect if it has water, right?
@@ -616,7 +616,7 @@ Depends on whom you ask. You know that's just special relativity. You know that 
 No,
 
 [00:50:45] Seth Shostak:  
-But if you're going at the speed of light, then your watch stops. So from your point of view, it took you no time to get there. But from the and of course you can't go at the speed of light. So maybe that's maybe not the right way to look at it. Maybe the right way to look at it is if you could go say 99 percent of the speed of light, or something like that.
+But if you're going at the speed of light, then your watch stops. So from your point of view, it took you no time to get there. But from the and of course you can't go at the speed of light. So maybe that's maybe not the right way to look at it. Maybe the right way to look at it is if you could go say 99% of the speed of light, or something like that.
 
 [00:51:03] Art Bell:  
 Yes.

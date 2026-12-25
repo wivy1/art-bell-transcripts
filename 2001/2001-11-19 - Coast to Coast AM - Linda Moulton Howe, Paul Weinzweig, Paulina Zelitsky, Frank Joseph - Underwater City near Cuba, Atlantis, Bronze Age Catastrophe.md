@@ -992,7 +992,7 @@ Yes, oh, absolutely. He published this a few years back, and this is why the hol
 Right.
 
 [01:48:07] Linda Moulton Howe:  
-The Milk Hill plants had a 111 percent increase in the mean growth rate compared to the controls.
+The Milk Hill plants had a 111% increase in the mean growth rate compared to the controls.
 
 [01:48:17] Art Bell:  
 Wow.

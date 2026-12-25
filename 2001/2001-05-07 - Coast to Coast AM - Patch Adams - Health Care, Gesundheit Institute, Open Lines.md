@@ -287,7 +287,7 @@ Well, I mean, if they don't like you, they would sic the medical society on you.
 Where was this?
 
 [00:27:11] Patch Adams:  
-Well, it was scattered in Virginia and West Virginia. Then we stopped seeing them and have devoted the last eighteen years to try to raise the money to build a model hospital, to our fantasy design, that would have all of those principles in it, and that we would operate this hospital on less than five percent of the national average, saving ninety five percent of the cost by making it a service and not a business, and because we've designed such a fabulous design, doctors and nurses line up to work for $3,000 a year, which is why it's really important for us to get our hospital built.
+Well, it was scattered in Virginia and West Virginia. Then we stopped seeing them and have devoted the last eighteen years to try to raise the money to build a model hospital, to our fantasy design, that would have all of those principles in it, and that we would operate this hospital on less than 5% of the national average, saving 95% of the cost by making it a service and not a business, and because we've designed such a fabulous design, doctors and nurses line up to work for $3,000 a year, which is why it's really important for us to get our hospital built.
 
 [00:27:49] Art Bell:  
 How many doctors, when they get out of medical school, are do you think on a path to do something like you're doing?
@@ -1310,7 +1310,7 @@ Yeah,
 I know, because you can't go that fast.
 
 [01:43:58] Caller 4 (John):  
-I know. Well, that's true. Well, being that ninety percent of the people, the public, are sheep, that maybe they do feast on humans.
+I know. Well, that's true. Well, being that 90% of the people, the public, are sheep, that maybe they do feast on humans.
 
 [01:44:07] Art Bell:  
 Oh boy! Oh boy! All right. On that note, I will leave you and say thank you.

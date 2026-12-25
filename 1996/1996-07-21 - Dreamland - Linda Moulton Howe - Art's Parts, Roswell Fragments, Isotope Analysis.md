@@ -14,7 +14,7 @@ Yep. Yesterday, I drove to Washington D.C. to the hallowed Carnegie Institute, w
 All right.
 
 [00:00:34] Linda Moulton Howe:  
-The magnesium in the layered material is not radically different from a natural pure magnesium metal that he used as a baseline comparison. There are three magnesium isotopes we looked at: magnesium twenty-four, which usually makes up about eighty percent of normal magnesium metal, and magnesium twenty-five and twenty-six, which often are about ten percent each. Our sample had a little more magnesium twenty-five and twenty-six, but not outside the range of the baseline magnesium metal in terms of what would be normal variation.
+The magnesium in the layered material is not radically different from a natural pure magnesium metal that he used as a baseline comparison. There are three magnesium isotopes we looked at: magnesium twenty-four, which usually makes up about 80% of normal magnesium metal, and magnesium twenty-five and twenty-six, which often are about 10% each. Our sample had a little more magnesium twenty-five and twenty-six, but not outside the range of the baseline magnesium metal in terms of what would be normal variation.
 
 But there was a striking anomaly, and that was in the testing. There was the amount of ions that were emitted by our layered sample. Dr. Erik Hauri stated in his report that the bismuth magnesium gave count rates of magnesium ions, which were 65 times more than the magnesium metal standard.
 

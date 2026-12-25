@@ -1583,13 +1583,13 @@ Okay, this is an interesting story. When the report was published on September 1
 Yes,
 
 [01:27:23] Stuart H. Rodman:  
-Only 75 percent of all entities reported. So there are 200 bulk service providers and another 3,000 entities of different kinds that contribute power different ways.
+Only 75% of all entities reported. So there are 200 bulk service providers and another 3,000 entities of different kinds that contribute power different ways.
 
 [01:27:35] Art Bell:  
 Right, 3,200.
 
 [01:27:35] Stuart H. Rodman:  
-So we have four to go on their stated report. 800 or so of those 3,200 refused to participate at all as of September 17th. Now this is something they're proud of, though, because between September 17th and yesterday, through they say the process of peer pressure, and I submit, due to forums like the one that you provide, and due to the fact that there must be some people who are aware and actively, and when I say people, I mean in the public who are actively concerned and are keeping somebody's feet to the fire. The percentage of participants has grown from between September 17th and yesterday from 75 percent to 98 percent.
+So we have four to go on their stated report. 800 or so of those 3,200 refused to participate at all as of September 17th. Now this is something they're proud of, though, because between September 17th and yesterday, through they say the process of peer pressure, and I submit, due to forums like the one that you provide, and due to the fact that there must be some people who are aware and actively, and when I say people, I mean in the public who are actively concerned and are keeping somebody's feet to the fire. The percentage of participants has grown from between September 17th and yesterday from 75% to 98%.
 
 [01:28:24] Art Bell:  
 I see.
@@ -2534,7 +2534,7 @@ Have you seen the surveys they've been running on CNN?
 No, haven't.
 
 [02:22:30] Art Bell:  
-Okay, well, let me pass this on to you and everybody else. And what I'm telling you is close to right, if not correct. CNN did a survey that they've been airing over the last several days, in which 53 percent of the American people, a slight majority, say they will not go to the bank and withdraw extra money. And I'm pretty sure I'm correct when I say 47 percent of the people will go and get extra money. And I'm not sure what that means in terms of what the banks face. But if 47 percent of the American people go to the bank to get cash, extra money to have on hand for whatever happens. 47 percent. What will that do? I suppose you could try and come up with some sort of average amount that people would withdraw, and then try and project whether the banks actually could handle that or not. But I think that's a worrisome figure. If that survey is accurate, I think 47 percent is a pretty worrisome figure. First-time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air. Hi. Good morning. Oh, I see. I'm sorry. I didn't push the button. East of the Rockies, you're on the air. Good morning.
+Okay, well, let me pass this on to you and everybody else. And what I'm telling you is close to right, if not correct. CNN did a survey that they've been airing over the last several days, in which 53% of the American people, a slight majority, say they will not go to the bank and withdraw extra money. And I'm pretty sure I'm correct when I say 47% of the people will go and get extra money. And I'm not sure what that means in terms of what the banks face. But if 47% of the American people go to the bank to get cash, extra money to have on hand for whatever happens. 47%. What will that do? I suppose you could try and come up with some sort of average amount that people would withdraw, and then try and project whether the banks actually could handle that or not. But I think that's a worrisome figure. If that survey is accurate, I think 47% is a pretty worrisome figure. First-time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air. Hi. Good morning. Oh, I see. I'm sorry. I didn't push the button. East of the Rockies, you're on the air. Good morning.
 
 [02:23:59] Caller 17 (Larry):  
 Good morning, Art. This is Larry in Fort Lauderdale. How you doing?

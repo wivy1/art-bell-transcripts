@@ -1677,7 +1677,7 @@ And another another interesting thing about this particular species of of algae,
 And
 
 [02:35:39] Edward A. Dames:  
-Change it, perhaps make it taste better or increase the the protein percentage. Right now, it has naturally occurring chlorella has about two to three percent protein, which means you have to eat a lot of it to to eat ten grams a day, which is generally an average to sustain a human being, and that's that's a lot of algae. If you genetically engineer it to produce more protein, maybe we can get away with eating less of it.
+Change it, perhaps make it taste better or increase the the protein percentage. Right now, it has naturally occurring chlorella has about 2 to 3% protein, which means you have to eat a lot of it to to eat ten grams a day, which is generally an average to sustain a human being, and that's that's a lot of algae. If you genetically engineer it to produce more protein, maybe we can get away with eating less of it.
 
 [02:36:07] Art Bell:  
 Would we be healthier people if that's all we were eating? In other words, it would sustain us with enough nutrition. Would it actually make us healthier?

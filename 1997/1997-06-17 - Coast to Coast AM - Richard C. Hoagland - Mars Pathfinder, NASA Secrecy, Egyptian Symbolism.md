@@ -1479,7 +1479,7 @@ They have a lot of fuel.
 All right. So in other words, run the numbers. They've got enough fuel that they could do a little retro rocket fire.
 
 [01:55:31] Richard C. Hoagland:  
-It's not retro rocket. No, no. What you want to do is they had 93 kilograms, which is about 200 pounds. They use 25 percent of that in their first mid-course burn. They have four of these mid courses targeted or planned. Right. By the way, the first burn was 33.3 meters per second.
+It's not retro rocket. No, no. What you want to do is they had 93 kilograms, which is about 200 pounds. They use 25% of that in their first mid-course burn. They have four of these mid courses targeted or planned. Right. By the way, the first burn was 33.3 meters per second.
 
 [01:55:50] Art Bell:  
 All right. So what are you suggesting they will do to change the mechanics of this?

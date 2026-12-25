@@ -1253,7 +1253,7 @@ One of the functions apparently of the orgasmic response was a cleansing out of 
 So we may have unbelievable powers if we care to develop them, they're there now, they're latent. They only need to be developed through the proper mental techniques. Yes.
 
 [01:54:54] Neil Slade:  
-This is yes, yes. This is what this is the miracle of the dormant brain. As Nobel laureate Sir John Eccles said, the potential of the brain is infinite. And if one were to say, well, we're using a five percent or ten percent of our brain, it's too generous an estimate because any percentage of infinity is an infinitely small percentage. We were talking a little bit before about well, how you know if you know how do we get such a big charge out of what normally is seems to be an insignificant charge,
+This is yes, yes. This is what this is the miracle of the dormant brain. As Nobel laureate Sir John Eccles said, the potential of the brain is infinite. And if one were to say, well, we're using a 5% or 10% of our brain, it's too generous an estimate because any percentage of infinity is an infinitely small percentage. We were talking a little bit before about well, how you know if you know how do we get such a big charge out of what normally is seems to be an insignificant charge,
 
 [01:55:38] Art Bell:  
 Right? That's right.

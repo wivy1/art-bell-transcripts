@@ -674,7 +674,7 @@ Yeah, what we what we understand about that, and we cite it with again within th
 Sure,
 
 [01:55:32] Nicholas J. Begich:  
-You know the Washington Post ran an article this summer written by Sweedman that showed that up to forty percent of the Air Force equipment budget are black projects. Projects so secret even the U.S. Congress doesn't know what they're funding. Forty percent of the equipment budget of the Air Force-that is a huge, huge amount of money that's being spent without proper oversight. You know, and that-that's the kind of thing that you know we don't need to know, you know, the nitty-gritty of how do you create these kinds of weapons, but we certainly need to know what their effects are, what the potentials are, so we can decide whether the trade-offs are reasonable ones.
+You know the Washington Post ran an article this summer written by Sweedman that showed that up to 40% of the Air Force equipment budget are black projects. Projects so secret even the U.S. Congress doesn't know what they're funding. 40% of the equipment budget of the Air Force-that is a huge, huge amount of money that's being spent without proper oversight. You know, and that-that's the kind of thing that you know we don't need to know, you know, the nitty-gritty of how do you create these kinds of weapons, but we certainly need to know what their effects are, what the potentials are, so we can decide whether the trade-offs are reasonable ones.
 
 [01:56:08] Art Bell:  
 Doctor, over the last couple of years, we have had at least two truly massive. unexplained, ultimately unexplained power failures that have affected about the western two-thirds or more of states.

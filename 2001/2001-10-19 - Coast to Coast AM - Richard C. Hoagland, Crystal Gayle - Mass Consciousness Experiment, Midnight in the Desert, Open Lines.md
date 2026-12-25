@@ -1573,7 +1573,7 @@ I have a tendency to take a more scientific approach to the whole matter. And on
 But you know, I tell you what the scientists would say. They would say yes, you're correct, and there are electrical impulses. But as far as the scientists are concerned, these electrical impulses, sir, are in your brain and don't radiate at all. And there is no evidence, as far as science is concerned, that you actually transmit beyond the neurons in your own brain. That's hard science.
 
 [01:59:54] Caller 21 (Mark):  
-That's true. But science also says we only use 10 percent of the brain. What's the other 90 percent capable of?
+That's true. But science also says we only use 10% of the brain. What's the other 90% capable of?
 
 [01:59:59] Art Bell:  
 They don't know.
@@ -1765,7 +1765,7 @@ I was a participant last night.
 Yes, sir.
 
 [02:15:43] Caller 26 (Ron):  
-I'm a truck driver, so I couldn't put 100 percent of my concentration into it.
+I'm a truck driver, so I couldn't put 100% of my concentration into it.
 
 [02:15:48] Art Bell:  
 Good consideration to the other drivers. Thank you. I just, on behalf of everybody who drives those little cars. Thank you.

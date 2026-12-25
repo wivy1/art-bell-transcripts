@@ -227,7 +227,7 @@ Yeah, big problem.
 Right,
 
 [00:20:02] Art Bell:  
-Unfair and unbalanced, and all kinds of stuff. How can they keep him out? I honestly, honest God, I think it has something to do with the fact that he's got some revolutionary ideas. Some things that would cause perhaps the other candidates to be a little bit uncomfortable if they had to respond to it, that sort of thing. Don't we need a little bit of that in America from the high desert? I'm Art Bell. I'm warning you. The guest at the top of the hour is going to scare the hell out of you. I let me read you the letter that he wrote me, sent it here to the house along with his book. Dear Mr. Bell, been a fan of your show for years. Was on coast to coast about a year ago. My subject was a coming avian flu pandemic. It'll be here soon, and no one is prepared. I was with a team from the University of Arizona to go to Vietnam with a novel drug to use on the early flu victims. Unfortunately, three days before we were to leave, their government dropped off the radar screen for a month. When they reappeared, they said everything was fine here. There, rather, the virus is now in 90 countries and has mutated human to human in two countries. Three hundred million people to one billion people will die in the first year. The infrastructure will wink on and off for 12 to 18 months. 80 percent of our medications come from other countries and will not arrive. The virus kills 60 percent of the people from ages 20 to 40. That's 60 percent. President Bush has signed agreements with the UN to allow them to militarize the US and run it. I've written my book; it's enclosed. Because of its unique way of approaching what will happen and how to think about survival, I think it needs a little more coverage. Gary C. Ridenour, M.D. picked up the phone right away and called him. He'll be here at the top of the hour. If you can't stand bad news, you'll want to tune out. More open line calls in a moment. Okay, wildcard line four. You're on the air. Good morning.
+Unfair and unbalanced, and all kinds of stuff. How can they keep him out? I honestly, honest God, I think it has something to do with the fact that he's got some revolutionary ideas. Some things that would cause perhaps the other candidates to be a little bit uncomfortable if they had to respond to it, that sort of thing. Don't we need a little bit of that in America from the high desert? I'm Art Bell. I'm warning you. The guest at the top of the hour is going to scare the hell out of you. I let me read you the letter that he wrote me, sent it here to the house along with his book. Dear Mr. Bell, been a fan of your show for years. Was on coast to coast about a year ago. My subject was a coming avian flu pandemic. It'll be here soon, and no one is prepared. I was with a team from the University of Arizona to go to Vietnam with a novel drug to use on the early flu victims. Unfortunately, three days before we were to leave, their government dropped off the radar screen for a month. When they reappeared, they said everything was fine here. There, rather, the virus is now in 90 countries and has mutated human to human in two countries. Three hundred million people to one billion people will die in the first year. The infrastructure will wink on and off for 12 to 18 months. 80% of our medications come from other countries and will not arrive. The virus kills 60% of the people from ages 20 to 40. That's 60%. President Bush has signed agreements with the UN to allow them to militarize the US and run it. I've written my book; it's enclosed. Because of its unique way of approaching what will happen and how to think about survival, I think it needs a little more coverage. Gary C. Ridenour, M.D. picked up the phone right away and called him. He'll be here at the top of the hour. If you can't stand bad news, you'll want to tune out. More open line calls in a moment. Okay, wildcard line four. You're on the air. Good morning.
 
 [00:22:18] Caller 6 (Cornelius):  
 Hey, Art.
@@ -440,7 +440,7 @@ Hey, about Ron Paul. You know, I'm not a Ron Paul supporter, but I listen to wha
 Look, Fox News is leaning toward the conservative side. CNN's leading toward the liberal side. That's all cool, but you know, in terms of locking somebody out of a debate, that's not cool at all. That's not fair. It's not balanced, and it's going to bite them in the butt.
 
 [00:34:07] Caller 12 (Dale):  
-I agree with you one hundred percent. And congratulations on Asia Bell, and we miss you.
+I agree with you 100%. And congratulations on Asia Bell, and we miss you.
 
 [00:34:15] Art Bell:  
 Thank you, my friend, and have a good night. First time caller line, you're on the air. Hello.
@@ -554,7 +554,7 @@ Well, actually, there are about eighty families of viruses, and twenty families 
 Okay, we've got this horrible thing in front of us. I'll tell you what. Before I even get to that, is there a difference that you can describe between, say, the common flu, the rhinovirus, and this horrid virus we're going to talk about tonight? Is there a difference that one could actually talk about?
 
 [00:43:54] Gary C. Ridenour:  
-Yeah, there's quite a difference with the avian flu, especially what we call H5N1, which is the designation which we'll talk about later. But regular flu viruses come follow the rule of parasites, which is number rule number one is you don't kill your host. That's you just spread and move on. The avian flu currently is killing about sixty percent of the people who come in contact with it, and we hope we don't hope, but we think it's going to mutate down to maybe ten percent before it really becomes a pandemic. The problem is with this virus is that once it gets into our lungs, and into the cells in our lungs, our immune system looks at the virus, overreacts, and actually dissolves our lungs.
+Yeah, there's quite a difference with the avian flu, especially what we call H5N1, which is the designation which we'll talk about later. But regular flu viruses come follow the rule of parasites, which is number rule number one is you don't kill your host. That's you just spread and move on. The avian flu currently is killing about 60% of the people who come in contact with it, and we hope we don't hope, but we think it's going to mutate down to maybe 10% before it really becomes a pandemic. The problem is with this virus is that once it gets into our lungs, and into the cells in our lungs, our immune system looks at the virus, overreacts, and actually dissolves our lungs.
 
 [00:44:46] Art Bell:  
 Dissolves our lungs.
@@ -674,7 +674,7 @@ Well, in theory, let's say that, but you know, it's you can't stop people from m
 Equipment. All right. Something you said at the beginning of the program was one of the first things for a virus, a lethal virus like this, is not to kill the host. This would appear to violate that tenet.
 
 [00:54:42] Gary C. Ridenour:  
-Yeah, that's the problem. Is is that the 1918 avian flu had a death rate of maybe five to ten percent. Currently, this avian flu with a death rate of sixty percent isn't going to go into a pandemic because of the fact that people will go down and die so quickly that it won't be spread.
+Yeah, that's the problem. Is is that the 1918 avian flu had a death rate of maybe 5 to 10%. Currently, this avian flu with a death rate of 60% isn't going to go into a pandemic because of the fact that people will go down and die so quickly that it won't be spread.
 
 [00:55:05] Art Bell:  
 Like you have a little brush fire and it burns itself out.
@@ -746,7 +746,7 @@ Yep, that's it. Okay, Ridenour,
 Very good. Doctor, stand by. Back to the bird flu pandemic that's coming in a moment. Doctor Ridenour, we hear about millions of poultry being slaughtered in different parts of the world. I think they just slaughtered many, many in Europe. Is that correct?
 
 [00:59:52] Gary C. Ridenour:  
-Yes, it is. In fact, in Europe last year, or actually this year, they killed so much poultry that the grocery stores reported that they had about a twenty percent drop in income last year because of loss of revenue because there was no poultry to sell.
+Yes, it is. In fact, in Europe last year, or actually this year, they killed so much poultry that the grocery stores reported that they had about a 20% drop in income last year because of loss of revenue because there was no poultry to sell.
 
 [01:00:11] Art Bell:  
 Wow! And again, you say that in two countries it has mutated to a human-to-human form of the virus. Is that for real? I mean, are we guessing?
@@ -890,7 +890,7 @@ You know, we couldn't figure out what was going on.
 So you think the? I guess then also the first responders, those in ambulances, clinic workers, hospital workers, they're going to go first, aren't they?
 
 [01:14:51] Gary C. Ridenour:  
-Yeah. The first thing is that once we lose power, we lose fuel, and if you saw in Oklahoma, when they got hit with that big ice storm, people with big manual pumps trying to pump gasoline or fuel out of the ground so that they could take it to the water department so they could keep the pumps running so they could keep up water pressure. And so, you know, without power, we don't have fuel. And your first responders go. Eighty percent of our drugs for hospitals and everybody in the United States come from other countries. That stuff won't be coming when the power goes out. All of our aircraft navigate by you know by radio signals from the ground.
+Yeah. The first thing is that once we lose power, we lose fuel, and if you saw in Oklahoma, when they got hit with that big ice storm, people with big manual pumps trying to pump gasoline or fuel out of the ground so that they could take it to the water department so they could keep the pumps running so they could keep up water pressure. And so, you know, without power, we don't have fuel. And your first responders go. 80% of our drugs for hospitals and everybody in the United States come from other countries. That stuff won't be coming when the power goes out. All of our aircraft navigate by you know by radio signals from the ground.
 
 [01:15:41] Art Bell:  
 Right,
@@ -941,7 +941,7 @@ Yeah, that's a good point.
 You know, so our waves are quite different than what we get here. But it usually comes in the regular flu virus usually comes in the winter because the mutation of the virus happens in over in Asia, which at that time of the year it's their spring. So it's their spring there, and it's our winter here, and the virus is on its way.
 
 [01:18:35] Art Bell:  
-I've always been curious about why it all seems to come out of Asia, probably Southeast Asia more than anything else. So we'll address that when we get back. We're going into a break. I'm Art Bell. This is Coast to Coast AM. Good morning. A virus that kills sixty percent of the people it infects between ages twenty and forty. My guess is guest is Doctor Ridenour, and we're talking about the bird flu. We'll get right back to it. I've always wondered, and I guess I really know the answer to this question, but I'll ask it, Doctor. Why Southeast Asia, China? Why do most of the flus seem to begin there?
+I've always been curious about why it all seems to come out of Asia, probably Southeast Asia more than anything else. So we'll address that when we get back. We're going into a break. I'm Art Bell. This is Coast to Coast AM. Good morning. A virus that kills 60% of the people it infects between ages twenty and forty. My guess is guest is Doctor Ridenour, and we're talking about the bird flu. We'll get right back to it. I've always wondered, and I guess I really know the answer to this question, but I'll ask it, Doctor. Why Southeast Asia, China? Why do most of the flus seem to begin there?
 
 [01:19:20] Gary C. Ridenour:  
 Well, it's because the people that live there live in close proximity to chickens and pigs, so they have chickens running through the house. They got chickens underneath their houses. They're picking chickens up and carrying them to market. They've got pigs walking around in their yard, so their contact with these infected animals is quite high. Whereas you know here, we take our chickens and pack them into these buildings, and you know and raise them in mass. And it may be that the mass, the way that we have the mass market of producing chicken, may be our downfall. That this may have actually helped to start the virus. And we were talking before about Ebola and the bird flu. Ebola is not as deadly because of the fact that Ebola doesn't have a reservoir of animals that carry the virus, whereas the bird flu right now, the reservoir is almost every bird on the planet.
@@ -1034,7 +1034,7 @@ So I've you know I got a little remote controlled helicopter this summer from yo
 Gee, a lot of things come from China now, huh?
 
 [01:28:37] Gary C. Ridenour:  
-Oh yeah, ten percent of everything that China ships out goes to Walmart. So they and they're of course they claim that there's no the virus is not over there really because if they had a horrible outbreak of the avian flu then communism has failed that that communism is not working because they can't control the health of their other people.
+Oh yeah, 10% of everything that China ships out goes to Walmart. So they and they're of course they claim that there's no the virus is not over there really because if they had a horrible outbreak of the avian flu then communism has failed that that communism is not working because they can't control the health of their other people.
 
 [01:29:03] Art Bell:  
 Actually, I suppose in some ways communism has a better chance of controlling or isolating an outbreak than we do.
@@ -1052,7 +1052,7 @@ It did.
 So the world has changed a very great deal since 1918. If we were to Make a comparison between what happened then and what is likely to happen in the modern world. How much difference would there be?
 
 [01:30:07] Gary C. Ridenour:  
-Well, that's what they're looking at. Is that 1918 was estimates go from 50 to 100 million died in about a year, and with about maybe five or 10 percent death rate. And so they figure that with the current population in the you know Russia and China, especially China and Asia, have gotten really into you know raising chickens and pigs, and you know really gotten into raising these animals. That's how we come up with the number that the CDC says 100 million, and people like Dr. Osterholm said, worst case scenario will be one billion dead.
+Well, that's what they're looking at. Is that 1918 was estimates go from 50 to 100 million died in about a year, and with about maybe 5 or 10% death rate. And so they figure that with the current population in the you know Russia and China, especially China and Asia, have gotten really into you know raising chickens and pigs, and you know really gotten into raising these animals. That's how we come up with the number that the CDC says 100 million, and people like Dr. Osterholm said, worst case scenario will be one billion dead.
 
 [01:30:52] Art Bell:  
 For most diseases, doctor, people say, you know, forget getting a flu shot. For God's sakes, just eat and live a healthy life and bolster your immune system, and you're not going to get these things. But if I'm reading what you've written correctly, you're saying the people with really hot immune systems are going to be the first to go down.
@@ -1151,7 +1151,7 @@ How quickly do you think the infrastructure would break down once that began?
 They're talking about the most experts go twelve to eighteen months of intermittent failure of the infrastructure, and the that means loss of power, loss of delivery of food, medicines, no jobs. I mean, just unbelievable. I mean, you know, later in a couple minutes we can talk about my can of bean theory.
 
 [01:38:13] Art Bell:  
-Can beans. All right. Indeed. That coming up. I'm Art Bell. This is Coast to Coast AM. Here I am, indeed. This is a kind of a rough one to do in a lot of ways because I'm afraid it's quite likely, in fact, inevitable, is the word the doctor is using. My guest is Dr. Gary C. Ridenour, and he's talking about the bird flu, and that's it. Inevitable, and the way it will take us is pretty brutal, to say the least. We'll be right back. Reading from Doctor Ridenour's book, it says here the avian flu is now endemic in Southeast Asia. Now that means that every summer, which is our winter, the virus will appear again this year. The World Health Organization states the probability of a pandemic is 30 percent. There's no doubt it will mutate to a human-to-human form. The only question is when. The virus has mutated human-to-human in Sumatra and Turkey, so those are the countries, but was contained. Once a large country has documented a mutation, the world will quarantine it. No country is going to announce that they have the makings of a pandemic because it will be financial and political suicide. This is from the book Pandemic. By the way, Doctor, where is your book available?
+Can beans. All right. Indeed. That coming up. I'm Art Bell. This is Coast to Coast AM. Here I am, indeed. This is a kind of a rough one to do in a lot of ways because I'm afraid it's quite likely, in fact, inevitable, is the word the doctor is using. My guest is Dr. Gary C. Ridenour, and he's talking about the bird flu, and that's it. Inevitable, and the way it will take us is pretty brutal, to say the least. We'll be right back. Reading from Doctor Ridenour's book, it says here the avian flu is now endemic in Southeast Asia. Now that means that every summer, which is our winter, the virus will appear again this year. The World Health Organization states the probability of a pandemic is 30%. There's no doubt it will mutate to a human-to-human form. The only question is when. The virus has mutated human-to-human in Sumatra and Turkey, so those are the countries, but was contained. Once a large country has documented a mutation, the world will quarantine it. No country is going to announce that they have the makings of a pandemic because it will be financial and political suicide. This is from the book Pandemic. By the way, Doctor, where is your book available?
 
 [01:39:36] Gary C. Ridenour:  
 Currently, it's on my website right now, called `PandemicDirect.com`, and I'd like to thank the first eight thousand people that hit the site in the last five to six days.
@@ -1409,7 +1409,7 @@ Yes.
 Hi. Thanks for another great show. My question for the doctor is: I have heard about the medicinal and curative properties of sauerkraut and the enzymes in the sauerkraut. I'd heard that it had been actually fed to chickens, infecting chickens in Asia, and had cured them of the flu. And I wanted to ask the doctor if he had heard of this.
 
 [02:00:21] Gary C. Ridenour:  
-Yes, and the sale of sauerkraut in the United States went up about fourteen percent that week. No kidding. I'm really, I'm serious. I have read about it. I've not seen any follow up on that at all. So I would save the sauerkraut for the bratwurst.
+Yes, and the sale of sauerkraut in the United States went up about 14% that week. No kidding. I'm really, I'm serious. I have read about it. I've not seen any follow up on that at all. So I would save the sauerkraut for the bratwurst.
 
 [02:00:41] Art Bell:  
 That's amazing. I expected a solid no to that, but you had heard about that, eh?

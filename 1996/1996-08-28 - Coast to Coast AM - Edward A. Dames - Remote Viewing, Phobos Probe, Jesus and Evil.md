@@ -1589,7 +1589,7 @@ The information has the answer has to be the answer, and the information has got
 And what is the accuracy rating? I won't ask you of remote viewing in general because you couldn't answer that, but of PSI TECH specifically.
 
 [02:15:24] Edward A. Dames:  
-Yes, I can answer in terms of technical remote viewing. What we teach our new trainees are expected to produce results that are eighty percent correct on the first go round, twenty percent error rate. What what this company puts out on the streets is expected to be one hundred percent correct. We're the first in history that guarantees our product, but we don't do that as individuals. Not even the best remote viewer in the world is not going to be 100 correct all the time. We do it as a team, just the same way we did it as as as a military team of remote viewers, and it is it is hard work.
+Yes, I can answer in terms of technical remote viewing. What we teach our new trainees are expected to produce results that are 80% correct on the first go round, 20% error rate. What what this company puts out on the streets is expected to be 100% correct. We're the first in history that guarantees our product, but we don't do that as individuals. Not even the best remote viewer in the world is not going to be 100 correct all the time. We do it as a team, just the same way we did it as as as a military team of remote viewers, and it is it is hard work.
 
 [02:15:59] Art Bell:  
 I wanted people to understand that because I think casually listening to this program, they might get the impression that you sort of personally just go into a little trance and come up with sudden answers. That is not the way it happens.

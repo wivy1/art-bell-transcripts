@@ -632,7 +632,7 @@ How's that? Is that better?
 Yeah, go ahead.
 
 [00:40:47] Caller 14 (Al):  
-Yeah, first of all, I agree with you a hundred thousand percent.
+Yeah, first of all, I agree with you 100,000%.
 
 [00:40:50] Art Bell:  
 On the time.
@@ -1241,7 +1241,7 @@ Right. Yes. How disproportionate, you guys?
 I think the majority of voices that we record are children or sound like children.
 
 [01:16:54] Brendan Cook:  
-I would say probably right now about seventy percent.
+I would say probably right now about 70%.
 
 [01:16:58] Barbara McBeath:  
 Which is very disturbing because I it's given me a whole different aspect on what I believe what I used to believe happened to little children when they passed away.
@@ -1876,7 +1876,7 @@ What was that?
 You've tried it a lot.
 
 [02:03:09] Brendan Cook:  
-Oh yeah, yeah we did. Especially when we first started this, we tried that. I would say over fifty percent of the time, just leaving a recorder and seeing what would happen with it.
+Oh yeah, yeah we did. Especially when we first started this, we tried that. I would say over 50% of the time, just leaving a recorder and seeing what would happen with it.
 
 [02:03:20] Art Bell:  
 And having very poor results. So that means something about the human presence.

@@ -156,7 +156,7 @@ Oh, okay. Art, it's Diane in Southwest Florida.
 Well, good morning, Diane.
 
 [00:31:38] Caller 3 (Diane):  
-Good morning. I think it's all conspiracy, and I'll tell you why. Fifty-seven percent of our oil comes from Mexico and Canada. We don't even get that much from the Middle East. When boots first touched down in Iraq, the soldiers, if you'll remember when it was live on the news nationwide, their boots were being soaked with oil just walking on the ground, and they were worried about the one huge oil well there in Tikrit because it has enough oil in it. They said right on the nation's news to do every man, woman, and child out of that one oil well alone for the next 300 years, and then now all of a sudden, two years later, they're forgetting that this was on the TV. OPEC does not set the prices for oil; the Mercantile in New York does.
+Good morning. I think it's all conspiracy, and I'll tell you why. 57% of our oil comes from Mexico and Canada. We don't even get that much from the Middle East. When boots first touched down in Iraq, the soldiers, if you'll remember when it was live on the news nationwide, their boots were being soaked with oil just walking on the ground, and they were worried about the one huge oil well there in Tikrit because it has enough oil in it. They said right on the nation's news to do every man, woman, and child out of that one oil well alone for the next 300 years, and then now all of a sudden, two years later, they're forgetting that this was on the TV. OPEC does not set the prices for oil; the Mercantile in New York does.
 
 [00:32:32] Art Bell:  
 Well, it's a world spot price. It's not just the U.S. It's the same price China pays everybody else.
@@ -324,7 +324,7 @@ Why do they have to hide things from us? Why are Why is it not only the Canadian
 Maybe because they don't know the solution themselves and what's the point in panicking us if they don't know what to do. I don't know. That's only one possibility.
 
 [00:40:32] Caller 5:  
-You know what? And I agree with that statement a hundred percent. But I think they need to say, you know what? Maybe not in our lifetime, Mister Bell, but in the next lifetime, I think we really need to make our governments know that we all have the right to know exactly what's going on, whether it's going to hurt us.
+You know what? And I agree with that statement 100%. But I think they need to say, you know what? Maybe not in our lifetime, Mister Bell, but in the next lifetime, I think we really need to make our governments know that we all have the right to know exactly what's going on, whether it's going to hurt us.
 
 [00:40:52] Art Bell:  
 Maybe in the next lifetime, like that guy was talking about, gas will be 59¢. But we're not going to get to it in this lifetime.

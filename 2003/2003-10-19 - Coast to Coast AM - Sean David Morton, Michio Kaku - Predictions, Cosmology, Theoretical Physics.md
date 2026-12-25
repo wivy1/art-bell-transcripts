@@ -416,7 +416,7 @@ This has shocked cosmologists because we finally got definitive numbers. The WMA
 13.7 billion years.
 
 [00:48:43] Michio Kaku:  
-That's right, plus or minus two percent. Now all the myths all the dead end alleys that we went into all the numbers that we had wrong now we have the definitive number 13.7.
+That's right, plus or minus 2%. Now all the myths all the dead end alleys that we went into all the numbers that we had wrong now we have the definitive number 13.7.
 
 [00:48:55] Art Bell:  
 Well, I remember hearing 15 billion years bandied about, right?
@@ -452,7 +452,7 @@ It gives that clearer picture. What you see is little dots and irregularities on
 That's wrong now.
 
 [00:53:10] Michio Kaku:  
-Only four percent. Four percent of the universe is made out of atoms that we can see and touch, four percent. Twenty-three percent is made out of dark matter, that is matter that is invisible, totally invisible, but has weight. And seventy-three percent, and this is the real killer, seventy-three percent of the matter-energy content of the universe is dark energy, the energy of nothing, the vacuum energy, the zero-point energy that Nikola Tesla talked about in the last century.
+Only 4%. 4% of the universe is made out of atoms that we can see and touch, 4%. 23% is made out of dark matter, that is matter that is invisible, totally invisible, but has weight. And 73%, and this is the real killer, 73% of the matter-energy content of the universe is dark energy, the energy of nothing, the vacuum energy, the zero-point energy that Nikola Tesla talked about in the last century.
 
 [00:53:42] Art Bell:  
 Do you believe that Nikola Tesla ever managed to actually tap and observe and or observe that energy? Do you think he actually got to it or just theorized about it?
@@ -1556,7 +1556,7 @@ And pieces of it now are beginning to create icebergs, which could actually affe
 And actually contributes to sea rise even.
 
 [02:12:17] Michio Kaku:  
-And yeah, and this, by the way, does in fact contribute to sea rise. In fact, nine percent of the sea rise on the planet Earth comes from the melting of the Patagonian ice fields. About thirty percent of sea level rise comes from the melting of the Alaskan ice fields, and it's accelerating. Okay, and what is disturbing is that the temperature rise at the poles are three to six times faster than the temperature rise over the rest of the Earth, which in turn is quite dramatic.
+And yeah, and this, by the way, does in fact contribute to sea rise. In fact, 9% of the sea rise on the planet Earth comes from the melting of the Patagonian ice fields. About 30% of sea level rise comes from the melting of the Alaskan ice fields, and it's accelerating. Okay, and what is disturbing is that the temperature rise at the poles are three to six times faster than the temperature rise over the rest of the Earth, which in turn is quite dramatic.
 
 [02:12:51] Art Bell:  
 Any idea that that in itself is interesting? Why the disproportionate rise in temperature at the poles? Assuming that global warming is occurring, what physics drives a higher ratio at the poles?

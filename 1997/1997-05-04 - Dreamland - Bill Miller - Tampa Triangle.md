@@ -1291,7 +1291,7 @@ Yeah. I got a quicky little story, Captain Miller probably might have heard of. 
 Oh yeah. Yes. All right. Instant combustion, indeed.
 
 [01:19:21] Caller 12:  
-Okay. 1982. There was a gunpowder company. They invented something. It was for black powder enthusiasts. It was is called Golden Powder. It was 99 percent biodegradable ingredients. When it was ignited, it was it was pure moisture. But since then, they've been bought out, and nobody knows whatever happened to them. So they got me to thinking. You know, think about it for a second.
+Okay. 1982. There was a gunpowder company. They invented something. It was for black powder enthusiasts. It was is called Golden Powder. It was 99% biodegradable ingredients. When it was ignited, it was it was pure moisture. But since then, they've been bought out, and nobody knows whatever happened to them. So they got me to thinking. You know, think about it for a second.
 
 [01:19:52] Art Bell:  
 That's all right.

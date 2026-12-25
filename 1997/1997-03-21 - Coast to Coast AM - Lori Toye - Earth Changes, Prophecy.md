@@ -503,7 +503,7 @@ I don't know, Art, and and the masters never spoke about that in the prophecies.
 Ed Dames, you didn't hear Ed Dames' program. It's obvious. He suggests about 15% may be left.
 
 [00:49:22] Lori Toye:  
-That sounds about right. I I would suspect around ten, ten to twenty percent.
+That sounds about right. I I would suspect around 10, 10 to 20%.
 
 [00:49:28] Art Bell:  
 All right. Here's somebody with just a kind of a casual but interesting question, Lori. It might sound strange, but I'd sure like to know your birth date. Only the month and day. I'm studying the lives of prophets, and I'm trying to find similarity between them. And they're thinking the most important part, or a important part, might be your horoscope. It's worth a shot.

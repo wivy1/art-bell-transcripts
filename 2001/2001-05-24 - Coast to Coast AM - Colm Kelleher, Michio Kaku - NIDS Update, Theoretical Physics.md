@@ -26,7 +26,7 @@ Morning, Dr. Kaku. Before you were talking about the possibility of multiverses.
 That's right.
 
 [00:00:45] Caller 1 (El):  
-And isn't it like dark matter? There's something like 90 percent of the universe is dark matter that can't account for.
+And isn't it like dark matter? There's something like 90% of the universe is dark matter that can't account for.
 
 [00:00:52] Michio Kaku:  
 That's correct.

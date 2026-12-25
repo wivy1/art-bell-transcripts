@@ -39,7 +39,7 @@ It's been what, John? About a year since we've had you on the program.
 Oh, I think it was about a year ago in April.
 
 [00:04:47] Art Bell:  
-Yes. It's almost hard to know where to start, but I guess we could start with the survey. When was that survey taken, John? The one that showed almost seventy percent of America believes in angels.
+Yes. It's almost hard to know where to start, but I guess we could start with the survey. When was that survey taken, John? The one that showed almost 70% of America believes in angels.
 
 [00:05:01] John Ronner:  
 That was taken in December of '93. Time Magazine, as some of the listeners may remember, did a cover story back in December of '93 on the phenomenon of angels. The country was just beginning to wake up to the significance of the subject. We still had most of the major television network specials lying in the future at that point, but people were beginning to realize that this was a topic worth looking at.

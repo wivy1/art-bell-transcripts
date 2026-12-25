@@ -316,7 +316,7 @@ No, no, it has you know, and see, this is what a lot of people don't know is tha
 Yeah, but Al, a lot of people also die in their sleep.
 
 [00:34:17] Albert Taylor:  
-That's true. That's true. But everybody has an out of body experience. But you know, I mean, if you take a hundred people at night and a hundred people come back to the room, there's very few chances of anybody being dead at that time. I mean, everybody experiences, but only a few remember it. And what I've done with my classes and my techniques is I've increased it to about sixty percent. So all you're doing is remembering what you do normally at night, and it's very-it's a very natural. It's not something new that you're stepping into a new area. It's just becoming aware of something you already do.
+That's true. That's true. But everybody has an out of body experience. But you know, I mean, if you take a hundred people at night and a hundred people come back to the room, there's very few chances of anybody being dead at that time. I mean, everybody experiences, but only a few remember it. And what I've done with my classes and my techniques is I've increased it to about 60%. So all you're doing is remembering what you do normally at night, and it's very-it's a very natural. It's not something new that you're stepping into a new area. It's just becoming aware of something you already do.
 
 [00:34:51] Art Bell:  
 All right. When I-

@@ -502,7 +502,7 @@ Well, that's been my standpoint ever since 1974, and it's amazing the heat I've 
 Yes, I remember some spectacular warnings. Oh boy, they thought they had it nailed, and they warned of it, and it just didn't happen.
 
 [00:37:36] Jim Berkland:  
-Well, they gave a 95 percent chance for the six magnitude at Parkfield, halfway.
+Well, they gave a 95% chance for the six magnitude at Parkfield, halfway.
 
 [00:37:40] Art Bell:  
 That's right.
@@ -1264,7 +1264,7 @@ Yeah, that's a possibility, but as I say, it's not likely that you're going to, 
 I never looked at it that way at all, because I did not know that germs provide. You said 90 percent.
 
 [02:13:34] Philip M. Tierno:  
-Over 90 percent of the world oxygen.
+Over 90% of the world oxygen.
 
 [02:13:37] Art Bell:  
 So we should worry more about that than we should the rainforests.

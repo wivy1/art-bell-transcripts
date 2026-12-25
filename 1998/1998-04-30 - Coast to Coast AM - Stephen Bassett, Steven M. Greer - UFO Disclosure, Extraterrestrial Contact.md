@@ -2024,7 +2024,7 @@ Decompression. Well, but let's face it ain't sudden. I mean, we've been nipping 
 East of the Rockies. You're on the air with Stephen and Art. Hi.
 
 [03:19:55] Caller 10:  
-Yes. Good morning. First, I want to agree 100 percent that the media does have a major influence on people, and to some extent, may mislead society from the truth. My question is, if the government gave us the truth as to the discoveries and experiments they have discovered or conducted, what I want to know is, what was the purpose for them to keep the truth from the people from the very beginning.
+Yes. Good morning. First, I want to agree 100% that the media does have a major influence on people, and to some extent, may mislead society from the truth. My question is, if the government gave us the truth as to the discoveries and experiments they have discovered or conducted, what I want to know is, what was the purpose for them to keep the truth from the people from the very beginning.
 
 [03:20:19] Art Bell:  
 Well, I guess when we know what it is, we'll know why they kept it from us. But do you want to speculate, Stephen?

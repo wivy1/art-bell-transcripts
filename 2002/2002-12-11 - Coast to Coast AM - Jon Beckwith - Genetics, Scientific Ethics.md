@@ -1433,7 +1433,7 @@ Optical neural net computer that can handle billions of variables at the speed o
 May well be.
 
 [02:44:24] Caller 11 (Dr. Bishop):  
-In any case, my question was primarily on the junk DNA, and going back to that, isn't about 90 percent of our DNA what they consider junk?
+In any case, my question was primarily on the junk DNA, and going back to that, isn't about 90% of our DNA what they consider junk?
 
 [02:44:34] Jon Beckwith:  
 And I believe that's the figure. I said a majority. I couldn't remember the exact figure, but I believe it's around 90 percent.

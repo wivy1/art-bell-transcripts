@@ -2334,7 +2334,7 @@ It would have before, though. We all of a sudden we're now El Al Airlines. You k
 About fifty percent of the times.
 
 [02:26:27] Caller 23:  
-Yeah, well, okay, maybe fifty percent. No, wait, one more, last little point.
+Yeah, well, okay, maybe 50%. No, wait, one more, last little point.
 
 [02:26:32] Art Bell:  
 First-time callers, area code 775-727-1222.
@@ -2556,7 +2556,7 @@ Huh. I'll tell you what. I, you know, it's I'm a pretty skeptical person, and my
 A lot of no. The real answer is yes yes yes yes yes.
 
 [02:35:23] Caller 27:  
-Yeah, and you know I'm sure you already know, ninety percent of the stuff that's out there that you'll see that gets you know, we get told is it's hogwash. It you know ninety percent of that is actually real and true. Well, and I know from my own experience that it is.
+Yeah, and you know I'm sure you already know, 90% of the stuff that's out there that you'll see that gets you know, we get told is it's hogwash. It you know 90% of that is actually real and true. Well, and I know from my own experience that it is.
 
 [02:35:41] Art Bell:  
 Well, there's nothing like being a skeptic and then having it happen to you.

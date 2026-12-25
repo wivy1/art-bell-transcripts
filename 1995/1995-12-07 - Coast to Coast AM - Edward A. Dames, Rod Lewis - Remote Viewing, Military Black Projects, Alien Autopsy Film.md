@@ -768,7 +768,7 @@ If they wanted to. All right. Well, Major, it's been a pleasure having you on th
 Yeah, I think also the point where they were the researchers experiencing only 15 to 20% accuracy. That's an un those are untrained people in a laboratory environment. My corporate team has 80% to 90% accuracy at the end of three days.
 
 [01:23:09] Art Bell:  
-Eighty to ninety percent after three days?
+80 to 90% after three days?
 
 [01:23:12] Edward A. Dames:  
 That's right. That's how effective- That's what your tax dollars paid for. That degree of effectiveness, as professional officers, we would not have stuck with something that was ineffective for that many years. This thing really worked.

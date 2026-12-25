@@ -3236,7 +3236,7 @@ Well, my wife's in one end of the house. My buddy of mine's in the other end of 
 I see. All right.
 
 [04:14:12] Caller 25 (Doug):  
-Gordon Michael Scallion hasn't missed over about ninety-four percent, if I remember right,
+Gordon Michael Scallion hasn't missed over about 94%, if I remember right,
 
 [04:14:16] Art Bell:  
 he's got a Very high rate of hit.

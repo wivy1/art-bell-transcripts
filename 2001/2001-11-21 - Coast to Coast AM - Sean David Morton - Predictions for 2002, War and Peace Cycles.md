@@ -314,7 +314,7 @@ Within seconds of you speaking it.
 Loud and clear, I hope.
 
 [00:24:16] Caller 5 (Brian):  
-Hundred percent.
+100%.
 
 [00:24:16] Art Bell:  
 Good.

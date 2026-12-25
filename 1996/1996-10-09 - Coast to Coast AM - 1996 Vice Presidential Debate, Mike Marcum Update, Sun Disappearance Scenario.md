@@ -3214,7 +3214,7 @@ Exactly. Be interesting to think what Reagan would think about Dolan, Clinton ri
 Well, I think that he would probably abide by his own eleventh commandment and not have anything bad to say if I know Ronald Reagan.
 
 [03:12:11] Caller 47 (Kurt):  
-Yeah, I don't think he'd agree with the fifteen percent tax cut, though.
+Yeah, I don't think he'd agree with the 15% tax cut, though.
 
 [03:12:16] Art Bell:  
 Well, I don't know about that. He was a proponent of tax cuts, more money in the pocket of the people, ultimately meaning more money in the pocket of the government. But a tax cut right now is a pretty tough sell, and even though it may be a good idea and might produce more revenue for the government. Bob Dole has certainly not articulated how he would pay for it. The president has said it'll knock a big hole in the deficit. The president has not properly answered that. This has been not a competent campaign.

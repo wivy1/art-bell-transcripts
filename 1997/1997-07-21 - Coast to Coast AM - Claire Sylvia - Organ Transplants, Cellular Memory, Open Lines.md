@@ -1603,7 +1603,7 @@ Well, in 1988, I began to go downhill, and I knew that that drug at some point w
 All of this, of course, is horrendously expensive. Were they doing this gratis somehow, or?
 
 [01:27:19] Claire Sylvia:  
-Well, I had good health insurance that covered eighty percent of it, but the other part was covered by the Mass Transplant Fund, which is taxpayer money paid by taxpayer money, and it's an incredible fund. It helps transplant recipients and people getting ready for transplants, as it did for me, and it's one of the very few in the country that has a transplant fund.
+Well, I had good health insurance that covered 80% of it, but the other part was covered by the Mass Transplant Fund, which is taxpayer money paid by taxpayer money, and it's an incredible fund. It helps transplant recipients and people getting ready for transplants, as it did for me, and it's one of the very few in the country that has a transplant fund.
 
 [01:27:50] Art Bell:  
 Okay, so at this point, you're on a list. You get a beeper, and you wait. It's my understanding, and I guess it varies depending on the organs, but only a very relatively small percentage of people make it and get the organs. Many more, I think, die, don't they?

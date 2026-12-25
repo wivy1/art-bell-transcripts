@@ -536,7 +536,7 @@ I understand that, but the reason the founding fathers wrote the Fourth and Fift
 I'm very well aware why they did that.
 
 [01:05:36] Roger Tolces:  
-This is the information that they sought to protect from government without a judicial order. Because if we go through this list here, if I've got all that information, I pretty much can tell oh anywhere from 80 to 90 percent about what Art Bell's life is about, what he does, where he goes, what he purchases, he knows,
+This is the information that they sought to protect from government without a judicial order. Because if we go through this list here, if I've got all that information, I pretty much can tell oh anywhere from 80 to 90% about what Art Bell's life is about, what he does, where he goes, what he purchases, he knows,
 
 [01:06:02] Art Bell:  
 Roger. My life is pretty much an open book anyway.

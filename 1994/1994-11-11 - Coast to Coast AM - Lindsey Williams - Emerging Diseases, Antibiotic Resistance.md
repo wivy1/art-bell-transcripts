@@ -203,7 +203,7 @@ I've got a number of faxes. People knew that you were coming on, and they sent t
 Yes, from what I hear from people like Lorraine Day, that is correct. I had the privilege the other day of being on the platform with her in San Jose, California. Of course, she is a medical doctor, one of the leading physicians in one of the hospitals in Southern California. She says that Southeast Asia and many parts of Africa will be non-existent by the year 2000.
 
 [00:18:07] Art Bell:  
-Well, I think that I may believe that myself. Eighty percent, eight out of ten. My God, that's literally going to. I know that in Bangkok, for example, the AIDS rate is frightening.
+Well, I think that I may believe that myself. 80%, eight out of ten. My God, that's literally going to. I know that in Bangkok, for example, the AIDS rate is frightening.
 
 [00:18:19] Lindsey Williams:  
 Don McElvany was in Bangkok recently, and when he came back, I think he's been on your program.
@@ -314,7 +314,7 @@ And then the best one yet to come out is Dr. Ronald N. Jones. He's a professor o
 All right, let me try this question on you. It seems a trend. Why is this happening? Why are these strains developing? Is it the overuse of antibiotics? I understand that in the third world, Lindsey, antibiotics are available basically over the counter, and people use them for just about everything. Is that what's causing it?
 
 [00:28:21] Lindsey Williams:  
-Yes, that's what Newsweek magazine said on March 28 in that article, "The End of Antibiotics." They said we have overused them for forty to fifty years. The body, as a result, has become saturated with them. The immune systems have become depressed because of their use, and we give thirty percent more antibiotics to the animals, and we eat their meat.
+Yes, that's what Newsweek magazine said on March 28 in that article, "The End of Antibiotics." They said we have overused them for forty to fifty years. The body, as a result, has become saturated with them. The immune systems have become depressed because of their use, and we give 30% more antibiotics to the animals, and we eat their meat.
 
 [00:28:42] Art Bell:  
 That's true.
@@ -428,7 +428,7 @@ I would say that you don't have much to be worried about. Really, be very excite
 That does not surprise me.
 
 [00:39:22] Art Bell:  
-Thirty percent, huh?
+30%, huh?
 
 [00:39:23] Lindsey Williams:  
 Yes. The other day, I was with a medical professional in Mesa, Arizona. They said to me, "Chaplain Williams, have you heard about the new fungus that has emerged in the operating rooms of hospitals?" I said, "No." They said, "Doctors are talking very quietly. They're scared to death. It has spread to a number of operating rooms of hospitals across the country. There is no known disinfectant that will kill it. It is a microbial mutation." and something appeared about this in the Arizona Daily Sun just the other day. It says, "Fungus Emerges as a Major Health Hazard." That was on October the twentieth.
@@ -523,7 +523,7 @@ We're striking out again. I guess I read too many periodicals and don't watch TV
 All right. It was a story about a doctor in the rainforest doing a bunch of research. It was kind of- guess a leftist political point of view, you know, with the people coming with the the stuff to knock down and burn the rainforest, and he had just discovered a cure for cancer, Lindsey, in the rainforest, and of course they came up at the last moment and plowed down his cure, never to be seen again, or he went back to research it, but it was lost, is the point. How serious is the destruction of the rainforest with regard to new disease and cures that might be there?
 
 [00:49:14] Lindsey Williams:  
-Oh, very serious, because many of the substances that we use in modern-day medicine even come from the rainforest. I think I saw, I believe I did see that program, and they said something about 40 percent, if I remember correctly. And don't quote me on this because I'm speaking without having the periodical in front of me. But something like 40 percent of the substances used, even in modern-day medicine, come from the results of leaves, bark, trees,
+Oh, very serious, because many of the substances that we use in modern-day medicine even come from the rainforest. I think I saw, I believe I did see that program, and they said something about 40%, if I remember correctly. And don't quote me on this because I'm speaking without having the periodical in front of me. But something like 40% of the substances used, even in modern-day medicine, come from the results of leaves, bark, trees,
 
 [00:49:40] Art Bell:  
 Yes,
@@ -559,7 +559,7 @@ So, in nature, at least in the animal world, it is- it's- it's not common. Of co
 Well, animals have never processed sugar and white flour. They have never put chemicals on their soil so that they intentionally destroy the immune system. They never developed antibiotics, and the worst, when yet, vaccinations. No one really knows what the long-term ramifications are going to be.
 
 [00:52:31] Art Bell:  
-There was a recent story that I found incredible, Lindsey. It said that since World War II, cancer in men has gone up 300 percent, 300 percent since the end of the Second World War. These are now non-smoking-related cancers, and I found that astounding. Why would cancer triple in that many years and not be smoking related?
+There was a recent story that I found incredible, Lindsey. It said that since World War II, cancer in men has gone up 300%, 300% since the end of the Second World War. These are now non-smoking-related cancers, and I found that astounding. Why would cancer triple in that many years and not be smoking related?
 
 [00:53:03] Lindsey Williams:  
 Because that's the time frame in which we have destroyed our soil, cut down the rainforest, used antibiotics, which diminished the value of the immune system. All of these things that we've done to ourselves has been within that time frame, so naturally, cancer will increase more and more as time progresses, and we continue to do these.
@@ -1456,7 +1456,7 @@ Well, they denied it, but you know, if it wasn't full-blown, you know, it looked
 Well, I do know the story that was written up in Time magazine about Westminster, California, where a 16-year-old Vietnamese immigrant infected the native land. Four hundred young people, thirty percent of the school came down with it, and twelve of them were diagnosed as having the new strain that is resistant to drugs.
 
 [01:59:24] Caller 15 (Doc Conservative):  
-Well, this particular lady was in Puerto Rico, and she ended up infecting about seven or eight people in a short period of time. And I have seen- I was also did work in Yale, and at times they say the hospital was 50 percent HIV positive.
+Well, this particular lady was in Puerto Rico, and she ended up infecting about seven or eight people in a short period of time. And I have seen- I was also did work in Yale, and at times they say the hospital was 50% HIV positive.
 
 [01:59:46] Lindsey Williams:  
 Oh my!

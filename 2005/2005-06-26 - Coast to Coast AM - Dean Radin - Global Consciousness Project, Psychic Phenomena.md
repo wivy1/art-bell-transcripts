@@ -2018,7 +2018,7 @@ Well, the numbers alone won't do it. I mean, the total odds against chance for s
 An explanation.
 
 [02:11:55] Dean Radin:  
-Some sort of explanation, and if you get really controversial, and of course this is. Oftentimes, people will have to do experiments themselves to convince themselves that these effects really are true. Fortunately, these phenomena are very common. If you ask any average audience, whether there are scientists in it or not, you always get between 50 and 70 percent of people admitting to at least one form of psychic phenomena. That means that these kinds of things go on all the time. And the reason why scientists are interested in this is not necessarily because they look at the scientific articles, but because they have an experience and they become curious, like everyone else, in trying to figure out how does that work?
+Some sort of explanation, and if you get really controversial, and of course this is. Oftentimes, people will have to do experiments themselves to convince themselves that these effects really are true. Fortunately, these phenomena are very common. If you ask any average audience, whether there are scientists in it or not, you always get between 50 and 70% of people admitting to at least one form of psychic phenomena. That means that these kinds of things go on all the time. And the reason why scientists are interested in this is not necessarily because they look at the scientific articles, but because they have an experience and they become curious, like everyone else, in trying to figure out how does that work?
 
 [02:12:43] Art Bell:  
 It's true.

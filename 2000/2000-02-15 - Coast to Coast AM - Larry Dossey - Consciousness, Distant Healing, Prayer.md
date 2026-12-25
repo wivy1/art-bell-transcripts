@@ -1232,7 +1232,7 @@ We can do it again sometime, and you know, I think that people just-well, I gues
 That's the obvious choice.
 
 [01:57:58] Art Bell:  
-Yeah, and remember, folks, at `Amazon.com` until they go broke, you can get it at thirty percent discount. I always tell people that. All right, thank you, Doctor.
+Yeah, and remember, folks, at `Amazon.com` until they go broke, you can get it at 30% discount. I always tell people that. All right, thank you, Doctor.
 
 [01:58:09] Larry Dossey:  
 Thanks very much, Art.

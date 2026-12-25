@@ -1781,7 +1781,7 @@ I'm in British Columbia.
 Okay.
 
 [02:26:29] Caller 10:  
-Regarding the 80 percent of the people of your listeners that are dreaming of clones to mow the lawn and do the laundry.
+Regarding the 80% of the people of your listeners that are dreaming of clones to mow the lawn and do the laundry.
 
 [02:26:37] Art Bell:  
 Yep.

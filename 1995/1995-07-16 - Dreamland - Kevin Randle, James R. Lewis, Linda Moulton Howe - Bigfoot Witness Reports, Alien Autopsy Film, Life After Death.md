@@ -647,7 +647,7 @@ Well, again, certainly worldwide, that has been a belief that has crossed all cu
 Yes, that's right.
 
 [00:44:16] James R. Lewis:  
-And that's some huge percentage of adult Americans, better than 50 percent, I knew the exact statistic at one time, reported that as having an experience with someone who just after they died had come to them to communicate to them that ‘I'm all right, don't worry.’
+And that's some huge percentage of adult Americans, better than 50%, I knew the exact statistic at one time, reported that as having an experience with someone who just after they died had come to them to communicate to them that ‘I'm all right, don't worry.’
 
 And then people many times report dream dream states in which it seems like someone that they knew who passed on was communicating with them.
 
@@ -1066,7 +1066,7 @@ Huh? Boy, you talking to me?
 This Monday is Coats for Kids Night as the Chiefs host Burlington. Join Talk 102, the Salvation Army, Children's Hospital of Illinois, and the Peoria Chiefs in supporting this outstanding program. Remember, bring a child's coat, new or used, to the game. Coats for Kids, proudly supported by Talk 102.
 
 [01:17:48] Unknown Speaker 7:  
-Good evening, and here's the Talk 102 forecast for Central Illinois tonight. A 30 percent chance of showers and thunderstorms. We'll have an overnight low of 72 degrees. Tomorrow, a 40 percent chance of storms. The high on Monday is expected to be around 90, and on Tuesday, partly sunny, hot and humid with a high near 95 degrees. At 8:33, it is 80 degrees. Keep listening. More of Dreamland is coming up here on Talk 102.
+Good evening, and here's the Talk 102 forecast for Central Illinois tonight. A 30% chance of showers and thunderstorms. We'll have an overnight low of 72 degrees. Tomorrow, a 40% chance of storms. The high on Monday is expected to be around 90, and on Tuesday, partly sunny, hot and humid with a high near 95 degrees. At 8:33, it is 80 degrees. Keep listening. More of Dreamland is coming up here on Talk 102.
 
 [01:18:24] Unknown Speaker 2 (recording):  
 This is Talk 102. Think of us as food for the mind.

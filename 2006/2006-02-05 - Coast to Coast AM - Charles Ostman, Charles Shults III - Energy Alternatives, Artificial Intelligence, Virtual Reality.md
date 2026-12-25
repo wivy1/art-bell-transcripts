@@ -1142,7 +1142,7 @@ That's not a bad way of putting it. I mean, it will be an electronic addiction, 
 Well, I've heard that.
 
 [01:14:58] Charles Shults III:  
-That 90 percent of the downloads, if you discount spam, are about pornography, rather than you know productive information.
+That 90% of the downloads, if you discount spam, are about pornography, rather than you know productive information.
 
 [01:15:06] Art Bell:  
 Yes, yes.
@@ -1688,7 +1688,7 @@ We probably wouldn't know it. But what I'm looking at is the resolution of the s
 Using a machine like the brain. Could they tell if you're thinking about a bomb or a gun, or you know some violent thought?
 
 [01:49:55] Charles Shults III:  
-Yes, they can because there are very specific types of areas or areas in the brain that are triggered. They associate memories and intentions and actions, and they can actually see which parts of the brain are being triggered. They can get a very good idea of what you're thinking about. Now, understand it takes a calibration procedure in the first place, but they're getting pretty good at generalizing, so that just about any random subject they can tell with about a 40 to 50 percent accuracy what's going on in your head, and it's going to lead to absolutely flawless polygraph machines very shortly.
+Yes, they can because there are very specific types of areas or areas in the brain that are triggered. They associate memories and intentions and actions, and they can actually see which parts of the brain are being triggered. They can get a very good idea of what you're thinking about. Now, understand it takes a calibration procedure in the first place, but they're getting pretty good at generalizing, so that just about any random subject they can tell with about a 40 to 50% accuracy what's going on in your head, and it's going to lead to absolutely flawless polygraph machines very shortly.
 
 [01:50:26] Art Bell:  
 Well, I was going to say it beats the hell out of a metal detector at an airport.

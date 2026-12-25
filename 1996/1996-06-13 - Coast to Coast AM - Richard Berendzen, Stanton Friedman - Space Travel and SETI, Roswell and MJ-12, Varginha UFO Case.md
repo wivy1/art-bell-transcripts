@@ -1285,13 +1285,13 @@ And I was the anchorman. The man before me on my side was a solicitor who has wo
 You mean they? You mean they didn't get Phil Klass over there?
 
 [02:04:46] Stanton Friedman:  
-No, no. The opposition was a writer, a very clever writer, who also seemed to be ignorant of the facts. I presented slides for twenty minutes. Anyway, what was important is the bottom line. Only members can vote. Anybody can go to the place, but the only members can vote on the topic at hand after the debate. And it was two oh seven to one forty. Sixty percent said, "Yea, verily, Earth is being visited by intelligent."
+No, no. The opposition was a writer, a very clever writer, who also seemed to be ignorant of the facts. I presented slides for twenty minutes. Anyway, what was important is the bottom line. Only members can vote. Anybody can go to the place, but the only members can vote on the topic at hand after the debate. And it was two oh seven to one forty. 60% said, "Yea, verily, Earth is being visited by intelligent."
 
 [02:05:14] Art Bell:  
 Congratulations, you won.
 
 [02:05:17] Stanton Friedman:  
-Yeah, you know what surprised me? I did forty interviews during that two week period. Radio, television, newspapers, whatever. There was a publicist going crazy, arranging all these things all over England, and I found that ninety eight percent of the English journalists knew nothing about the subject. Many of my audiences, none of them had read any of the five large-scale scientific studies that I discussed. So, even though there are some fine English ufologists, this was by and large a country which hasn't heard about the science side of things. So to get sixty percent under those circumstances of, I mean, a pretty good audience at Oxford University, was very pleasing to my partner and I. Why
+Yeah, you know what surprised me? I did forty interviews during that two week period. Radio, television, newspapers, whatever. There was a publicist going crazy, arranging all these things all over England, and I found that 98% of the English journalists knew nothing about the subject. Many of my audiences, none of them had read any of the five large-scale scientific studies that I discussed. So, even though there are some fine English ufologists, this was by and large a country which hasn't heard about the science side of things. So to get 60% under those circumstances of, I mean, a pretty good audience at Oxford University, was very pleasing to my partner and I. Why
 
 [02:06:02] Art Bell:  
 Do you think they're so generally uninformed on the subject? There,
@@ -1309,7 +1309,7 @@ Afraid of it. The tabloid side, and that's what they see.
 They're afraid of it.
 
 [02:06:31] Stanton Friedman:  
-Yeah, fear of ridicule is a primary attribute, and you know, I wasn't surprised at the results. If you look at the Gallup polls for the last thirty years in this country, and forget about the people say, I don't know what's going on. Sixty percent of the rest say indeed that flying saucers are real, and the greater the education, the more likely to say
+Yeah, fear of ridicule is a primary attribute, and you know, I wasn't surprised at the results. If you look at the Gallup polls for the last thirty years in this country, and forget about the people say, I don't know what's going on. 60% of the rest say indeed that flying saucers are real, and the greater the education, the more likely to say
 
 [02:06:50] Art Bell:  
 So. That is true. All right, let's for a second talk about Roswell. Is it, in your view, the best documented case, the most likely to have been true?

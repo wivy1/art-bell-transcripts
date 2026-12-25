@@ -503,7 +503,7 @@ Okay. It was approximately 9:20 p.m. on Wednesday evening, and I live oh about a
 And what did you see on the bottom of it?
 
 [00:53:44] Unknown Speaker 1 (recording):  
-The entire bottom of the craft was glowing with a white light. It wasn't a bright light that shone down to the ground. It was more just a very bright white glow, except for the center section. There was a circular area in the center that comprised about thirty percent of the diameter of the disc, and that center section was black.
+The entire bottom of the craft was glowing with a white light. It wasn't a bright light that shone down to the ground. It was more just a very bright white glow, except for the center section. There was a circular area in the center that comprised about 30% of the diameter of the disc, and that center section was black.
 
 [00:54:15] Peter Davenport:  
 That's what he saw,

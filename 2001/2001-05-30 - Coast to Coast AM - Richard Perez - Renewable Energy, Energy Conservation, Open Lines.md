@@ -179,7 +179,7 @@ That there was a body orbiting near Mars, or perhaps even Mars was the moon orbi
 Yes. Yes.
 
 [00:19:07] Caller 3 (Greg):  
-And that when that exploded, it covered the surface of Mars about 60 percent with extra debris. Also, it probably at that time knocked Mars out of its current or out of its at that time rotation because it was no longer well.
+And that when that exploded, it covered the surface of Mars about 60% with extra debris. Also, it probably at that time knocked Mars out of its current or out of its at that time rotation because it was no longer well.
 
 [00:19:21] Art Bell:  
 There's also speculation that it stripped the planet of the atmosphere and all the rest of it.
@@ -929,7 +929,7 @@ They don't have to. If we were to take that average home and do what we do with 
 Oh, you're absolutely right.
 
 [01:00:48] Richard Perez:  
-I mean, about 95 percent of the energy you shove into that light bulb comes out as heat.
+I mean, about 95% of the energy you shove into that light bulb comes out as heat.
 
 [01:00:53] Art Bell:  
 That's right.
@@ -1730,7 +1730,7 @@ Okay.
 Yes.
 
 [01:57:51] Caller 11 (Jerry):  
-Three-bedroom home, and I got 55 percent off. It cost me a little under $1,600.
+Three-bedroom home, and I got 55% off. It cost me a little under $1,600.
 
 [01:57:59] Art Bell:  
 Right.
@@ -2270,13 +2270,13 @@ Until the earthquake in Landers tore my house apart, so now I live up in Tollhou
 That's incredible.
 
 [02:29:16] Caller 16 (Nancy):  
-But I we never and the it gets pretty high humid humidity here about 47 percent.
+But I we never and the it gets pretty high humid humidity here about 47%.
 
 [02:29:24] Art Bell:  
 Oh, that's a lot more than here.
 
 [02:29:25] Caller 16 (Nancy):  
-Oh, it's way more. We used to get 7 percent in the desert down in Yucca Valley. That's right. And up here, it gets close to 50 percent, and it's been running about 102, 103 here.
+Oh, it's way more. We used to get 7% in the desert down in Yucca Valley. That's right. And up here, it gets close to 50%, and it's been running about 102, 103 here.
 
 [02:29:36] Art Bell:  
 And what does your inside temperature stay?
@@ -2294,7 +2294,7 @@ Okay,
 I hear you.
 
 [02:29:54] Caller 16 (Nancy):  
-You know, seven. That's when it's 105, and the humidity is 47 percent. You're not going to get that there.
+You know, seven. That's when it's 105, and the humidity is 47%. You're not going to get that there.
 
 [02:30:01] Art Bell:  
 No, that's really oppressive.

@@ -140,7 +140,7 @@ That's very true. Most people don't realize we don't have a source of hydrogen. 
 Well, that's certainly true. But you know, the politics of nuclear energy development are just really pathetic, and I and I'm sure you don't think we're going to have very many new plants begin construction anytime soon.
 
 [00:32:52] Roy Spencer:  
-Well, no, but we do have existing plants that can be brought back online. And where I live, part of our power is nuclear. Of course, you know if we look to the French, you know, the 70 to 80 percent of their electricity is nuclear. I think nuclear has gotten a really undeserved black eye. You know, coal kills a lot of people. You know, black lung disease, mining disasters. There were no nuclear power plant deaths until Chernobyl.
+Well, no, but we do have existing plants that can be brought back online. And where I live, part of our power is nuclear. Of course, you know if we look to the French, you know, the 70 to 80% of their electricity is nuclear. I think nuclear has gotten a really undeserved black eye. You know, coal kills a lot of people. You know, black lung disease, mining disasters. There were no nuclear power plant deaths until Chernobyl.
 
 [00:33:27] Art Bell:  
 Well, that's certainly true. Now, the only sort of kink in the whole idea of nuclear power plants sprouting up all over the place would be this damn terrorism business. I think nuclear plants, particularly as we make them in the United States and the Western world, are just fine, unless you consider somebody who actually wants to damage one, and has the means to do so. In other words, willful damage.
@@ -1934,7 +1934,7 @@ Oh, that's not unusual at all.
 No, it's not, and that's what I don't understand. Why are they always wearing hats?
 
 [02:14:46] Art Bell:  
-I truly don't know the answer to that. All I know is that you're absolutely correct. And one night we had an expert on, a Native American expert, and we talked about shadow people, and we had people actually draw and submit sketches of what they had seen, and I would say in about 85 or 90 percent of the cases they were wearing hats. Now, I'll just sort of leave that question open for the audience. What do you think, folks? Why do you think shadow people? I mean, after all, out here in the real world, how many people wear hats? Not that many. 85, 90 percent of the shadow people do, and there is one definitive difference between wherever they are and here. So, I don't have the answer to that, but it's in the air now. A wild card line. You're on the air, Dan, in California.
+I truly don't know the answer to that. All I know is that you're absolutely correct. And one night we had an expert on, a Native American expert, and we talked about shadow people, and we had people actually draw and submit sketches of what they had seen, and I would say in about 85 or 90% of the cases they were wearing hats. Now, I'll just sort of leave that question open for the audience. What do you think, folks? Why do you think shadow people? I mean, after all, out here in the real world, how many people wear hats? Not that many. 85, 90% of the shadow people do, and there is one definitive difference between wherever they are and here. So, I don't have the answer to that, but it's in the air now. A wild card line. You're on the air, Dan, in California.
 
 [02:15:39] Caller 26 (Dan):  
 Hello, Art. How you doing?

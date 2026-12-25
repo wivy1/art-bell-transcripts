@@ -1489,7 +1489,7 @@ Since we went public, the price of this data has gone up 800%.
 Inflation.
 
 [01:52:18] Richard C. Hoagland:  
-And yeah, really. And most people, yeah, Steve Forbes, where are you when we need you? And most people are not willing, on a gander, to risk 800 percent markup on something that they really don't think is going to be there if they look at it. After all, so in essence, we're using money again to censor the truth.
+And yeah, really. And most people, yeah, Steve Forbes, where are you when we need you? And most people are not willing, on a gander, to risk 800% markup on something that they really don't think is going to be there if they look at it. After all, so in essence, we're using money again to censor the truth.
 
 [01:52:39] Art Bell:  
 All right, here's another one, Richard. Art okay, but what about us without internet access? What can we do to help make sure the media promotes Hoagland's or gets to your news conference? Can I fax or phone certain places? And what would be the best place to do my damage and gain information? In other words, he's asking, as somebody without the internet access, what he can do.

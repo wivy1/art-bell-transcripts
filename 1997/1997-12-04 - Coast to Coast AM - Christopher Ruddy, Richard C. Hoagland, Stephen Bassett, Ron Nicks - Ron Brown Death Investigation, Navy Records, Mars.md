@@ -1090,7 +1090,7 @@ That's correct. If I see something that Richard has done that looks like a cheap
 All right, Richard has found some shocking things in some of these photographs. And while you may not agree with his conclusions regarding all of them. To what degree of certainty are you now willing to state that these are some of them? At the very least, some of them are not natural.
 
 [02:34:42] Ron Nicks:  
-Let me give you a qualified short answer, okay? And give me the opportunity to explain briefly the qualifications. Sure. The qualified short answer is ninety percent.
+Let me give you a qualified short answer, okay? And give me the opportunity to explain briefly the qualifications. Sure. The qualified short answer is 90%.
 
 [02:34:53] Art Bell:  
 Ninety percent.

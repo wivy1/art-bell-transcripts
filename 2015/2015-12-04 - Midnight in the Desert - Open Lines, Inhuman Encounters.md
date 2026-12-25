@@ -901,7 +901,7 @@ Basically, I'm an armored car guard, and we do ATM machines occasionally. Beside
 Right.
 
 [00:57:57] Caller 10 (Jason):  
-And nothing. Next thing I know, bang, bang, bang again, and you can literally see the door like shaking on its hinges. So my partner keeps his gun at the door. I go downstairs, I call the police. The police come, I let them in, and they're telling me what's going on, and I'm like, look, the bathroom's locked. Somebody's in there. They won't come out. They won't identify themselves. So they're like, you know, banging on the door, and they're like, whoever's in there, come out, and nobody comes out. You know, nobody does nothing. So you know, they're like, "Are you sure someone's in there?" And we're like, "A hundred percent sure." You know, they were banging the door so hard it was shaking on the hinges.
+And nothing. Next thing I know, bang, bang, bang again, and you can literally see the door like shaking on its hinges. So my partner keeps his gun at the door. I go downstairs, I call the police. The police come, I let them in, and they're telling me what's going on, and I'm like, look, the bathroom's locked. Somebody's in there. They won't come out. They won't identify themselves. So they're like, you know, banging on the door, and they're like, whoever's in there, come out, and nobody comes out. You know, nobody does nothing. So you know, they're like, "Are you sure someone's in there?" And we're like, "100% sure." You know, they were banging the door so hard it was shaking on the hinges.
 
 [00:58:42] Art Bell:  
 Right.
@@ -2266,7 +2266,7 @@ I once had an encounter with an inhuman. He happens to come on after you.
 Hello, you're on the air.
 
 [02:10:52] Caller 27:  
-Hi Art. Only seven percent of all historical wars are fought in the name of religion. I just want you to-I just wanted to correct you on that.
+Hi Art. Only 7% of all historical wars are fought in the name of religion. I just want you to-I just wanted to correct you on that.
 
 [02:11:03] Art Bell:  
 Thank you. Hello, you're on the air.

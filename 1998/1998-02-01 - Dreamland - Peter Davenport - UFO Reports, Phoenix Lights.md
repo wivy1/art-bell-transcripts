@@ -1076,7 +1076,7 @@ And we did not meet in Seattle. This was a meeting on the East Coast. They calle
 A little bit worried about it.
 
 [01:15:55] Peter Davenport:  
-Yes. And if again, if I were to identify either the individuals and or the entity of the government where they work, 99.9 percent of our audience tonight would understand immediately with whom I was meeting. Again, they are not the type of people to take a half a day out in a busy schedule to meet with a UFO investigator unless they consider it to be very important.
+Yes. And if again, if I were to identify either the individuals and or the entity of the government where they work, 99.9% of our audience tonight would understand immediately with whom I was meeting. Again, they are not the type of people to take a half a day out in a busy schedule to meet with a UFO investigator unless they consider it to be very important.
 
 [01:16:23] Art Bell:  
 How much of that meeting are you free to disclose?

@@ -1109,7 +1109,7 @@ Yeah.
 People's perspectives are changing vastly over the years.
 
 [01:18:02] Art Bell:  
-Do you think that if there were humans left, since you brought the subject up, that if there were humans left, say ten percent or less of humanity was left on Earth after this big whoop-de-do, do you think slavery might return?
+Do you think that if there were humans left, since you brought the subject up, that if there were humans left, say 10% or less of humanity was left on Earth after this big whoop-de-do, do you think slavery might return?
 
 [01:18:18] Caller 16:  
 That I know for a fact it will.
@@ -1445,13 +1445,13 @@ Steve, from Palo Verde, Arizona.
 Hey, Steve.
 
 [01:32:17] Caller 22 (Steve):  
-All you know, you got there's a bunch of fat, pasty old men running the government. Less than one percent of the government,
+All you know, you got there's a bunch of fat, pasty old men running the government. Less than 1% of the government,
 
 [01:32:25] Art Bell:  
 Yeah,
 
 [01:32:25] Caller 22 (Steve):  
-And ninety nine percent of the weapons, and ninety nine percent of the military, and a hundred percent of the population outside the bunker,
+And 99% of the weapons, and 99% of the military, and 100% of the population outside the bunker,
 
 [01:32:31] Art Bell:  
 Yeah.
@@ -2582,7 +2582,7 @@ Mmm. I don't remember. She said six years. I'm sorry. She did say, like a pendul
 Okay, and
 
 [02:24:04] Art Bell:  
-Anyway, it would be kind of a moot point unless you were one of the ten percent. And oh no, like a hurricane that turns around and hits Florida twice. You know, here it comes.
+Anyway, it would be kind of a moot point unless you were one of the 10%. And oh no, like a hurricane that turns around and hits Florida twice. You know, here it comes.
 
 [02:24:13] Caller 34 (Ray):  
 Right. The the thing I'm thinking is if it did come next year, and you're looking at the six to seven years, you are looking at about 2012.
@@ -2921,7 +2921,7 @@ Oh, how would I know that?
 Well, yeah, but what you should know is that it did happen.
 
 [02:41:03] Caller 39:  
-As far as pillaging go, what makes people think there would even be national borders? You know, if ninety percent of the people are going to die, people with the weapons are going to take over whatever area they could take over.
+As far as pillaging go, what makes people think there would even be national borders? You know, if 90% of the people are going to die, people with the weapons are going to take over whatever area they could take over.
 
 [02:41:17] Art Bell:  
 That's that's a sad, but it's true, isn't it?

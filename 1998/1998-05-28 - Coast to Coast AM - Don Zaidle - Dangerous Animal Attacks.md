@@ -1278,7 +1278,7 @@ Okay. Well, you said in your experience, I was wondering what you base the exper
 Just observation, things I've seen. I know a lot of police officers. I've known a couple people in animal control, things like that.
 
 [01:27:48] Don Zaidle:  
-But I have thousands of case histories in my files, and I've never gone through and tabulate them. The tabulated them, but just off the top of my head, having read them and examined them and talked to people involved in some of these cases and so on and so forth, I would have to say that ten percent or less involve the circumstances you describe.
+But I have thousands of case histories in my files, and I've never gone through and tabulate them. The tabulated them, but just off the top of my head, having read them and examined them and talked to people involved in some of these cases and so on and so forth, I would have to say that 10% or less involve the circumstances you describe.
 
 [01:28:13] Caller 4 (Robert):  
 Yeah, but you know, people aren't going to admit to abusing their animals.

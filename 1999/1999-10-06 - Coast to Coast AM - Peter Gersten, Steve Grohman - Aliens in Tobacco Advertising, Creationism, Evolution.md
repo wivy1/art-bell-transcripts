@@ -101,7 +101,7 @@ I'm trying to find out how many markets had actually appeared, and I'm not sure.
 Perhaps we should investigate and find out how many abductees are smokers.
 
 [00:15:59] Peter Gersten:  
-How could we find that out? I have no idea. I would say probably about 90 percent.
+How could we find that out? I have no idea. I would say probably about 90%.
 
 [00:16:05] Art Bell:  
 Well, abductees and astrologists.

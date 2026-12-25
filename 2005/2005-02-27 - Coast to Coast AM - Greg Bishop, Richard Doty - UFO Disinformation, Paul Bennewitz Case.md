@@ -764,7 +764,7 @@ Skinny on that is that they went to her and got her DNA to match some DNA they h
 Okay.
 
 [00:41:17] Caller 16 (Jimmy J):  
-And they said that it was about a 90 percent make on that. And-
+And they said that it was about a 90% make on that. And-
 
 [00:41:24] Art Bell:  
 I guess it's a moot point since my understanding is tonight's headline has him confessing to at least half a dozen murders.

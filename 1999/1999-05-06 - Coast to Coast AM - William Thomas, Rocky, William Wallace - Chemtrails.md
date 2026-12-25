@@ -382,7 +382,7 @@ Well, it really depends if you're talking about functioning ecosystems, if you'r
 Give me both.
 
 [00:33:13] Dirt:  
-And basically, when you talk about functioning ecosystems, we've lost most of the higher mammals on this on this great and mighty continent, and so it's it's it's gone. When you're talking about individual trees, there is in ways up to you know ten percent, but really the common number is ninety five ninety five percent has already been cut of the original forests that were on this landscape.
+And basically, when you talk about functioning ecosystems, we've lost most of the higher mammals on this on this great and mighty continent, and so it's it's it's gone. When you're talking about individual trees, there is in ways up to you know 10%, but really the common number is 95 95% has already been cut of the original forests that were on this landscape.
 
 [00:33:38] Art Bell:  
 God,

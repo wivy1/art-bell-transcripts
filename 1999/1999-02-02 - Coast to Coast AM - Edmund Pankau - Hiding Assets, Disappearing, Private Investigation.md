@@ -1012,7 +1012,7 @@ Oh yes.
 So if your crime is only one of upending the IRS or something like that, then you and your money are welcome.
 
 [01:04:09] Edmund Pankau:  
-Very much so. In fact, if you deposit $50,000 in the bank in many of those countries, a they pay you nine to twelve percent interest tax free, and b they give you citizenship and a passport.
+Very much so. In fact, if you deposit $50,000 in the bank in many of those countries, a they pay you 9 to 12% interest tax free, and b they give you citizenship and a passport.
 
 [01:04:26] Art Bell:  
 You're kidding.
@@ -1815,7 +1815,7 @@ Well, it's not really like they show in the movies. A, it's not that easy to do,
 It seems like in some states it's legal to record a conversation if you're part of that conversation.
 
 [01:37:45] Edmund Pankau:  
-Right. That's the federal law, and the law in like 90 percent of the states.
+Right. That's the federal law, and the law in like 90% of the states.
 
 [01:37:49] Art Bell:  
 Okay, but not legal to surre surre surreptitiously surreptitiously. I can't even say that.
@@ -1875,7 +1875,7 @@ The government just asks that you report any income you have on it.
 Correct.
 
 [01:40:54] Edmund Pankau:  
-And the thing is, a bank here in the United States today will pay you three, four, maybe at the most five percent interest.
+And the thing is, a bank here in the United States today will pay you 3, 4, maybe at the most 5% interest.
 
 [01:41:01] Art Bell:  
 Correct.

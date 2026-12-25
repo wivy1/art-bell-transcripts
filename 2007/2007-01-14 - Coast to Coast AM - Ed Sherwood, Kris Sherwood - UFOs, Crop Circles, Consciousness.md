@@ -56,7 +56,7 @@ Hey, Art. Well, you should be here in balmy Michigan, we're at 32 and freezing r
 It's 32 degrees there,
 
 [00:22:35] Caller 2 (Fred):  
-And it's freezing rain. And I don't know what the forecast is; they're only 40 percent accurate anyway. But hey, Art, a few weeks ago, you mentioned that you were going to resolve your smoking habit with a yes with a pharmaceutical.
+And it's freezing rain. And I don't know what the forecast is; they're only 40% accurate anyway. But hey, Art, a few weeks ago, you mentioned that you were going to resolve your smoking habit with a yes with a pharmaceutical.
 
 [00:22:50] Art Bell:  
 Yeah, I'm definitely thinking about it. I forget what it's called. I've got it over here, and I'm going to the doctor tomorrow morning or tomorrow afternoon, I guess. So I will ask my doctor about it then.
@@ -214,7 +214,7 @@ Not at all. I hadn't heard about it.
 What kind of explosion?
 
 [00:30:36] Caller 5 (Mike):  
-Some type of small explosion on the moon, and I heard it over the radio. And I'm 100 percent sure I heard it, and. I'm thinking maybe it was possibly one of the batteries or something from the from one of the rovers on the one of the vehicles on the moon. You know, shorted out.
+Some type of small explosion on the moon, and I heard it over the radio. And I'm 100% sure I heard it, and. I'm thinking maybe it was possibly one of the batteries or something from the from one of the rovers on the one of the vehicles on the moon. You know, shorted out.
 
 [00:30:57] Art Bell:  
 Well, the rovers are on Mars. It's possible that something hit the moon. After all, the moon is cratered, and that comes from a long history of things having hit it. All right, to David in San Diego, how are you feeling down there, David?
@@ -784,7 +784,7 @@ Okay, if you were to collect together all of the known reports of all formations
 Yes,
 
 [01:46:48] Ed Sherwood:  
-I feel that if you took that number and you put that question into the computer, you would find that less than ten percent have been non-man-made. More than ninety percent at this point have been man-made. Unfortunately, the human hoaxing problem or deceptive circle-making problem was clear and evident in 1990, and it has been with us ever since. And there are some very determined groups been going out every year, getting mechanically better at what they do. Although obviously they cannot duplicate certain things.
+I feel that if you took that number and you put that question into the computer, you would find that less than 10% have been non-man-made. More than 90% at this point have been man-made. Unfortunately, the human hoaxing problem or deceptive circle-making problem was clear and evident in 1990, and it has been with us ever since. And there are some very determined groups been going out every year, getting mechanically better at what they do. Although obviously they cannot duplicate certain things.
 
 [01:47:22] Kris Sherwood:  
 No, but they can fool a lot of people, which they have done.
@@ -1231,7 +1231,7 @@ All right, welcome back to the Kingdom of Nye. We missed you.
 Thank you.
 
 [02:13:37] Caller 17 (Greg):  
-Basically, I'm around the corner from you over here in Northern Arizona. Back in '97, we had the Phoenix Lights. My wife and I-I would say a couple of days prior to all the hoopla-we were living here in Meadview. She woke me up to that-the sound that goes through your body-and the actual ship took. I had to. I woke up, looked out the window. Sure enough, I just had to let somebody know that has some input to the outside world that they are out there, and I think Chicago might have a little enlightenment to it, along with the folks that you just had on about the crop circles. There's got to be at least fifteen percent of them are real.
+Basically, I'm around the corner from you over here in Northern Arizona. Back in '97, we had the Phoenix Lights. My wife and I-I would say a couple of days prior to all the hoopla-we were living here in Meadview. She woke me up to that-the sound that goes through your body-and the actual ship took. I had to. I woke up, looked out the window. Sure enough, I just had to let somebody know that has some input to the outside world that they are out there, and I think Chicago might have a little enlightenment to it, along with the folks that you just had on about the crop circles. There's got to be at least 15% of them are real.
 
 [02:14:24] Art Bell:  
 You've got to wonder. I wonder if you, Greg. I wonder if you wonder if some of this is being manifested by the researchers that are looking for it.

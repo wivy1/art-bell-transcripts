@@ -364,7 +364,7 @@ Let me guess, she had missing time. huh.
 There was a trip two days, and there's no memory. She made a trip for two days, but it ended up to be three days, and there was no memory of the third day.
 
 [00:33:23] Art Bell:  
-All right, well that's just like the fellow I had on last night. Thank you. We do a show on Sunday called Dreamland, and this fellow delivered sailing ships for a living, and he took one from Tampa to New York, and he kept a meticulous, and I mean meticulous log, and he would record times. He would hear shortwave stations, and he was missing three days. I mean, three days, just flat gone, on a sailing trip from Tampa to New York. What do you suppose might have occurred? Oh, by the way, this afternoon, CNN reported a-you know-those little factoid things they have. CNN reported the following: that 58% of all men report having had sex with a woman they actively disliked. 58% of men report having had sex with a woman they actively disliked. Now, I will not answer this, but maybe you would like to. What does this say about most underline most men? It is a majority. Fifty-eight percent of of men in America report having had sex with a woman they actively dislike. Really, east of the Rockies, you're on the air. Hello.
+All right, well that's just like the fellow I had on last night. Thank you. We do a show on Sunday called Dreamland, and this fellow delivered sailing ships for a living, and he took one from Tampa to New York, and he kept a meticulous, and I mean meticulous log, and he would record times. He would hear shortwave stations, and he was missing three days. I mean, three days, just flat gone, on a sailing trip from Tampa to New York. What do you suppose might have occurred? Oh, by the way, this afternoon, CNN reported a-you know-those little factoid things they have. CNN reported the following: that 58% of all men report having had sex with a woman they actively disliked. 58% of men report having had sex with a woman they actively disliked. Now, I will not answer this, but maybe you would like to. What does this say about most underline most men? It is a majority. 58% of of men in America report having had sex with a woman they actively dislike. Really, east of the Rockies, you're on the air. Hello.
 
 [00:34:56] Caller 6 (Mike):  
 Oh, good morning, there, Art.
@@ -2025,7 +2025,7 @@ Well,
 That's as 25 years ago. Thank
 
 [02:08:51] Art Bell:  
-God. This little CNN factoid did not specify whether these were married men, husbands, or single men, or anything else. It simply said, at one time or another in their life, fifty-eight percent of all men admit that they made love to a woman they actively disliked.
+God. This little CNN factoid did not specify whether these were married men, husbands, or single men, or anything else. It simply said, at one time or another in their life, 58% of all men admit that they made love to a woman they actively disliked.
 
 [02:09:07] Caller 40 (She Eagle Light):  
 Well, anyway, the other thing I have to tell you: after I listen to you till four in the morning, go to sleep for a while, then I go out in the world, I feel like a stranger in a strange land. Nobody knows what the hell I am talking about. But I've gotten several people listen to you.
@@ -2852,7 +2852,7 @@ Yeah, absolutely. And if I if I can tell a little story that my physics, my unde
 Fire away.
 
 [02:39:32] Caller 51:  
-And you may have already heard it, so stop me if you've heard it. But say that you have a test tube with full of nutrients, and you have like 1% is filled with bacteria, and say each minute the number of bacteria doubles, and it uses up the nutrients, and it you know the bacteria they produce all these waste products and stuff, and I forget the exact time. Well, it depends on how big your test tube is, but say every minute it doubles. After a certain number of minutes, then you've got 10% of the test tube is filled up with bacteria, and you've only got ninety percent of nutrients left.
+And you may have already heard it, so stop me if you've heard it. But say that you have a test tube with full of nutrients, and you have like 1% is filled with bacteria, and say each minute the number of bacteria doubles, and it uses up the nutrients, and it you know the bacteria they produce all these waste products and stuff, and I forget the exact time. Well, it depends on how big your test tube is, but say every minute it doubles. After a certain number of minutes, then you've got 10% of the test tube is filled up with bacteria, and you've only got 90% of nutrients left.
 
 [02:40:15] Art Bell:  
 Yeah, I hear where you're going.

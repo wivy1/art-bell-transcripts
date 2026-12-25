@@ -1876,7 +1876,7 @@ I'm not that old, Art.
 Thank you.
 
 [02:39:32] Caller 23 (Guy and Sonia):  
-Anyway, he had changed his odds. He laid a 50 percent.
+Anyway, he had changed his odds. He laid a 50%.
 
 [02:39:37] Art Bell:  
 Absolutely. Yes.

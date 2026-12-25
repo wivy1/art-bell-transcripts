@@ -1962,7 +1962,7 @@ There's no fuel to come back. It's only a one way trip. I think there are too ma
 That's true.
 
 [03:11:54] Michio Kaku:  
-Yes. One percent. When the Challenger blew up, some people said, "Well, right on schedule." You know, the American public doesn't understand this. Would you ride in a rocket ship that has a one percent chance of blowing you to kingdom come? I wouldn't do it. You got to be an air- you got to be an air force pilot, a former air force pilot, to have you know courage to go on the space shuttle.
+Yes. 1%. When the Challenger blew up, some people said, "Well, right on schedule." You know, the American public doesn't understand this. Would you ride in a rocket ship that has a 1% chance of blowing you to kingdom come? I wouldn't do it. You got to be an air- you got to be an air force pilot, a former air force pilot, to have you know courage to go on the space shuttle.
 
 [03:12:14] Art Bell:  
 Yeah, you're sitting on a potential bomb.

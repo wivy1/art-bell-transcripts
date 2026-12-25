@@ -1363,7 +1363,7 @@ So about six to one advantage being in space.
 Okay, and then how much efficiency in getting it from space to the ground, or how much loss? I guess I'd ask.
 
 [02:16:18] Charles Shults III:  
-Even if you had a loss of fifty percent, you're still getting seven hundred watts of power on a continuous basis for each square meter.
+Even if you had a loss of 50%, you're still getting seven hundred watts of power on a continuous basis for each square meter.
 
 [02:16:24] Art Bell:  
 Is a fifty percent recovery within understandable limits.
@@ -1636,10 +1636,10 @@ Wow, you know, suddenly motors and generators and transformers would become incr
 So that would cut the energy use of the planet very quickly.
 
 [02:37:00] Charles Shults III:  
-Well, yes, it would. And if you use them as power transmission lines, we lose anywhere from ten to thirty percent of the power in transmission lines.
+Well, yes, it would. And if you use them as power transmission lines, we lose anywhere from 10 to 30% of the power in transmission lines.
 
 [02:37:08] Art Bell:  
-Ten to thirty percent.
+10 to 30%.
 
 [02:37:10] Charles Shults III:  
 Yes. Imagine when you see the power lines on a rainy day, all those arcing you hear and see.

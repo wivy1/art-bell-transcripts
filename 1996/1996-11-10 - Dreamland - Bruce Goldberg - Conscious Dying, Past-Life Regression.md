@@ -351,10 +351,10 @@ Michael Seibom, as others, is a cardiologist. He's also reasonably scientificall
 Doctor Rawlings. Yes.
 
 [00:27:23] Bruce Goldberg:  
-Doctor Rawlings is a good old Southern Baptist, and he does not make any claim to the opposite that he is prejudiced by his religious opinions. In his opinion, ninety five percent of the people describe going to hell. Nobody confirms his work.
+Doctor Rawlings is a good old Southern Baptist, and he does not make any claim to the opposite that he is prejudiced by his religious opinions. In his opinion, 95% of the people describe going to hell. Nobody confirms his work.
 
 [00:27:36] Art Bell:  
-All right. All right. Let's forget Doctor Rawlings for a second, and let's talk about. You said that of the people you cited, they they say ninety five percent are positive. Well, maybe ninety-five percent of the people, and indeed, go on to the good place. But what about the five percent?
+All right. All right. Let's forget Doctor Rawlings for a second, and let's talk about. You said that of the people you cited, they they say 95% are positive. Well, maybe 95% of the people, and indeed, go on to the good place. But what about the 5%?
 
 [00:27:52] Bruce Goldberg:  
 Well, that's what we describe as the lower astral planes, not hell. See, the lower astral planes are sort of like what what you'd call real bad purgatory, you know, where people are sort of like surrounded by people who are equally traumatized and maybe have not associated with death correctly, maybe weren't very spiritually evolved, and maybe just had a lot of heavy stuff, a very troubled spirit, if you will.

@@ -229,7 +229,7 @@ I believe quite possibly Mel's Hole could be connected with those cities that th
 Or much longer. Eleven thousand five hundred. Eleven thousand five hundred. Yes.
 
 [00:33:46] Caller 3 (Alan):  
-Right for that possible early civilization. As far as you were talking, is their technology, and this is something I like. You, I'm a skeptic. I don't take anything one hundred percent, but I sure like to look at the possibilities.
+Right for that possible early civilization. As far as you were talking, is their technology, and this is something I like. You, I'm a skeptic. I don't take anything 100%, but I sure like to look at the possibilities.
 
 [00:34:01] Art Bell:  
 So do I.

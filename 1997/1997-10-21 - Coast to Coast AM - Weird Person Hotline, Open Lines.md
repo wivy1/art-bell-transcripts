@@ -3115,7 +3115,7 @@ Yes. What I do is, is I learn to do this through a certain amount of meditation 
 Sure.
 
 [02:30:55] Caller 26:  
-And the traffic would just get out of my way, just get out of my way. And when I go past a car, as an example, when I'm driving, let's say up to Santa Barbara, when I used to do that. Now, because I live in the Oregon Coast at this moment, but anyway, what I do is I get up near a car, and they always pull back because I'm thinking that they're thinking that I am going faster than them, and the truth of the matter is I'm not. And what they do is they back off their throttle, and I go right past them. And I'll tell you what, it works ninety percent of the time.
+And the traffic would just get out of my way, just get out of my way. And when I go past a car, as an example, when I'm driving, let's say up to Santa Barbara, when I used to do that. Now, because I live in the Oregon Coast at this moment, but anyway, what I do is I get up near a car, and they always pull back because I'm thinking that they're thinking that I am going faster than them, and the truth of the matter is I'm not. And what they do is they back off their throttle, and I go right past them. And I'll tell you what, it works 90% of the time.
 
 [02:31:25] Art Bell:  
 So you induce in them,

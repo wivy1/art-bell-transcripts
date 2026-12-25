@@ -3170,7 +3170,7 @@ Close to the center of the continent. Continent that is.
 UFO country. It is now.
 
 [03:37:29] Caller 24 (Richard):  
-Oh, by the way, it's forty-two percent.
+Oh, by the way, it's 42%.
 
 [03:37:32] Art Bell:  
 Forty-two. Oh, that's very impressive.

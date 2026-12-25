@@ -321,7 +321,7 @@ How fast?
 Ah.
 
 [00:41:57] Richard C. Hoagland:  
-That's about 3 percent the speed of light. Now, at that rate of speed, I can calculate, given an estimate of how far away it is when it will be here, or given our Pentagon source that I described in the last hour that claims that something interesting is going to happen in the Southwest on December 7th, I can invert the calculation and give you a rough estimate of how far away the thing is if it is a probe. It's 10 billion miles out from Earth tonight.
+That's about 3% the speed of light. Now, at that rate of speed, I can calculate, given an estimate of how far away it is when it will be here, or given our Pentagon source that I described in the last hour that claims that something interesting is going to happen in the Southwest on December 7th, I can invert the calculation and give you a rough estimate of how far away the thing is if it is a probe. It's 10 billion miles out from Earth tonight.
 
 [00:42:26] Art Bell:  
 Which would account for the signal strength.

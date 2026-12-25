@@ -413,7 +413,7 @@ Yes,
 I'm sorry, I had to throw that in. Okay, so anyway, I guess there's a lot of planets out there, and we're looking. I guess we're looking harder and harder. What's the deal with Kepler?
 
 [01:06:34] Michio Kaku:  
-Yeah, well, unfortunately, Kepler is is the satellite that discovered thousands of these planets, and it's crippled right now. So unfortunately, it's not stable. It cannot lock on to planets and make the delicate instrument, delicate measurements that it used to. However, there's enough data for us to analyze it for years to come. And Kepler only looked at a fragment, a fragment of the Milky Way galaxy, and found thousands of planets. And about you know one percent or so of them are Earth-like, and so we may find a twin of the Earth in outer space, perhaps this year or next year. At the rate at which we're going, this year or next year, somebody's going to announce that we have found a twin of the Earth, same size, same characteristics, perhaps with liquid oceans, and that could be a game changer. Think about that-a twin of the Earth.
+Yeah, well, unfortunately, Kepler is is the satellite that discovered thousands of these planets, and it's crippled right now. So unfortunately, it's not stable. It cannot lock on to planets and make the delicate instrument, delicate measurements that it used to. However, there's enough data for us to analyze it for years to come. And Kepler only looked at a fragment, a fragment of the Milky Way galaxy, and found thousands of planets. And about you know 1% or so of them are Earth-like, and so we may find a twin of the Earth in outer space, perhaps this year or next year. At the rate at which we're going, this year or next year, somebody's going to announce that we have found a twin of the Earth, same size, same characteristics, perhaps with liquid oceans, and that could be a game changer. Think about that-a twin of the Earth.
 
 [01:07:30] Art Bell:  
 It could, but again, where are they? I mean, I want radio or TV or some. For example, will we ever have an instrument even in space delicate enough to detect any sign at all of civilization, even if they're not trying to communicate?
@@ -1118,13 +1118,13 @@ Well, first go to my website because I have articles on this. It's `mkaku.org`, 
 So should I think of these strings like a I don't know like a harp, you know, parallel strings, parallel universes.
 
 [02:18:57] Michio Kaku:  
-We are what you see around us is the lowest octave, but there's a higher octave, and the higher octave we think is dark matter. So, what is dark matter? This invisible thing that holds the galaxy together. We think dark matter is nothing but a higher vibration, a higher vibration of the string. So, everything you see around you is basically the lowest vibration, and that's called the standard model. But beyond the standard model, the next set of vibrations we think is dark matter, and we think dark matter makes up most of the universe. So high school textbooks are wrong when they say the universe is mainly made out of atoms. Atoms only make up about four percent of the universe.
+We are what you see around us is the lowest octave, but there's a higher octave, and the higher octave we think is dark matter. So, what is dark matter? This invisible thing that holds the galaxy together. We think dark matter is nothing but a higher vibration, a higher vibration of the string. So, everything you see around you is basically the lowest vibration, and that's called the standard model. But beyond the standard model, the next set of vibrations we think is dark matter, and we think dark matter makes up most of the universe. So high school textbooks are wrong when they say the universe is mainly made out of atoms. Atoms only make up about 4% of the universe.
 
 [02:19:38] Art Bell:  
 Are they going to change the books?
 
 [02:19:40] Michio Kaku:  
-They are, even as we speak. Books are being rewritten to include the fact that atoms do not make up most of the universe. Atoms make up four percent of the universe. That's the standard model. But we now know that most of the universe is dark matter and dark energy.
+They are, even as we speak. Books are being rewritten to include the fact that atoms do not make up most of the universe. Atoms make up 4% of the universe. That's the standard model. But we now know that most of the universe is dark matter and dark energy.
 
 [02:19:58] Art Bell:  
 I wonder what's going to happen when we pluck the string of dark matter.

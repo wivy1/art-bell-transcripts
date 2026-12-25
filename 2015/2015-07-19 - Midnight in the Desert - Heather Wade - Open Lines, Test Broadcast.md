@@ -2170,10 +2170,10 @@ So there's a topic for you. Another century.
 Another century, indeed. I think that Thailand is, by and large, Buddhist. Is it not?
 
 [02:17:01] Caller 19 (Charlie):  
-About 99 percent.
+About 99%.
 
 [02:17:03] Art Bell:  
-99 percent. Wow. Have you found yourself, you know, living in that environment, moving toward a Buddhist philosophy?
+99%. Wow. Have you found yourself, you know, living in that environment, moving toward a Buddhist philosophy?
 
 [02:17:13] Caller 19 (Charlie):  
 Oh, I was a Buddhist before I got here. I took Buddhist refuge from His Holiness, His Holiness the Dalai Lama. So I'm very, very lucky to be to have him as my root guru. And I also took Buddhist a lot of vows while I was there. It's very fortuitous.

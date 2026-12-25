@@ -1483,7 +1483,7 @@ Correct. Yeah, not a common metaphor in reverse speech. It comes up occasionally
 That'll put chills down plenty of religious spines. Believe me.
 
 [01:57:05] David John Oates:  
-Oh yes, it will. One day I'm going to release the whole metaphoric nature of reverse speech, which quite frankly is over 70 percent of all reversals are metaphoric in content, and some of their messages are chilling. But I think the public's got enough problem dealing with reverse speech alone without bringing that one in. Let's just run that forwards and reverse the Lucifer reversal again.
+Oh yes, it will. One day I'm going to release the whole metaphoric nature of reverse speech, which quite frankly is over 70% of all reversals are metaphoric in content, and some of their messages are chilling. But I think the public's got enough problem dealing with reverse speech alone without bringing that one in. Let's just run that forwards and reverse the Lucifer reversal again.
 
 [01:57:30] John Haynes (recording):  
 There is a facility in Groom Lake, Nevada. Quite frankly, I have no knowledge or expertise in the matters. I understand there are classified things that go on there, and that's all I have to say about it.

@@ -333,10 +333,10 @@ And what what are they reporting back there?
 Well, so far Montserrat is a volcanic island, and lately they've been having disturbances, and they are moving. They're getting ready. They are at hand and ready. If anything, I think there's an 80% chance.
 
 [00:49:30] Art Bell:  
-An 80 percent chance of?
+An 80% chance of?
 
 [00:49:33] Caller 7:  
-Chance. An 80 percent chance. That was the last I heard today at the five o'clock news here, St. Thomas, and they were ready at hand to evacuate. You know, as necessary. All the people that live there. I think Montserrat population is about ten thousand five hundred, and they're getting assistance from the other neighboring Caribbean islands: Antigua, Saint Kitts, Nevis, and everybody's at hand, ready and willing to help.
+Chance. An 80% chance. That was the last I heard today at the five o'clock news here, St. Thomas, and they were ready at hand to evacuate. You know, as necessary. All the people that live there. I think Montserrat population is about ten thousand five hundred, and they're getting assistance from the other neighboring Caribbean islands: Antigua, Saint Kitts, Nevis, and everybody's at hand, ready and willing to help.
 
 [00:50:02] Art Bell:  
 Well, tell me something. Tell me something. Have you been following the predictions made by Scallion? Have you heard any of those on my program?
@@ -1422,7 +1422,7 @@ And he said though he did pin it down and say it will complete before the year 1
 [02:13:28] Caller 26 (Doctor Democrat):  
 No, but he says we're in another window of opportunity clear through January, I believe. But anyhow, if you listen to his tapes, and I've been listening to this Onionhead, and the thing of it is, he always provides cover because when when something goes wrong, it doesn't go against his record. But when something goes right, he says, "See, I told you so."
 
-Now, Mr. Clinton, ever since Mr. Clinton came into office, everything that's supposed to be up is up. Everything that's supposed to be down is down. And I don't care what issue you go through. The deficit is down. It's supposed to be down. The trade deficit is down. It's supposed to be down. Exports are up. They're supposed to be up. The standard of living, according to the latest prediction, is supposed to go up next year because inflation is supposed to come in at three percent. While the average increase in wages is supposed to be over four percent, so that means the standard living is going to go up at least one percent for most people.
+Now, Mr. Clinton, ever since Mr. Clinton came into office, everything that's supposed to be up is up. Everything that's supposed to be down is down. And I don't care what issue you go through. The deficit is down. It's supposed to be down. The trade deficit is down. It's supposed to be down. Exports are up. They're supposed to be up. The standard of living, according to the latest prediction, is supposed to go up next year because inflation is supposed to come in at 3%. While the average increase in wages is supposed to be over 4%, so that means the standard living is going to go up at least 1% for most people.
 
 [02:14:19] Art Bell:  
 Wait a minute, wait a minute now, Doug. Why don't you confine yourself to what is up rather than what might be predicted to be up?

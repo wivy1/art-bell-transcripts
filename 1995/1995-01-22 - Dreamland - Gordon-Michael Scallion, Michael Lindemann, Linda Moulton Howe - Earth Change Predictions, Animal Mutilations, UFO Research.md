@@ -844,7 +844,7 @@ Yes.
 What comments do you have?
 
 [01:25:22] Michael Lindemann:  
-Well, I I would have to comment like this. Number one, there is a strong likelihood of major earthquakes along the west coast of the United States. That's that's simply a fact. Very straightforward scientific organization known as the Southern California Earthquake Study Council or whatever it's called, Earthquake Center- just the other day predicted an 86 percent chance of a quake measuring seven plus within the next 25 years. Now, of course, that's extremely tame compared to what Gordon-Michael Scallion is saying.
+Well, I I would have to comment like this. Number one, there is a strong likelihood of major earthquakes along the west coast of the United States. That's that's simply a fact. Very straightforward scientific organization known as the Southern California Earthquake Study Council or whatever it's called, Earthquake Center- just the other day predicted an 86% chance of a quake measuring seven plus within the next 25 years. Now, of course, that's extremely tame compared to what Gordon-Michael Scallion is saying.
 
 [01:25:55] Art Bell:  
 Yes,

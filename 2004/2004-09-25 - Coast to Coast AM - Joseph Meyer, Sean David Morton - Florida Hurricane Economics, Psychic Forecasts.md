@@ -1129,7 +1129,7 @@ And I gave exact epicenters and magnitudes of the Northridge, you know, over and
 You also have a lot of people who love you, so it's not just detractors. No, a lot of people dearly love you, but just acknowledging there are, you know, really active detractors out there.
 
 [01:23:10] Sean David Morton:  
-Look, the only guy that was right and perfect 100 percent of the time got nailed to a cross.
+Look, the only guy that was right and perfect 100% of the time got nailed to a cross.
 
 [01:23:14] Art Bell:  
 That's right,
@@ -1339,7 +1339,7 @@ Right now, the countries that count, shall we say, are Iran, Iraq, Syria. About 
 But how much of the Islamic world, by percentage, do you think is radicalized to the point that we're at a war with them?
 
 [01:47:31] Sean David Morton:  
-I would say, well, right now it's probably thirty percent.
+I would say, well, right now it's probably 30%.
 
 [01:47:35] Art Bell:  
 Thirty,

@@ -536,7 +536,7 @@ Know it's enough to bring one acre foot of water to a boil in seconds. Now, of c
 Human beings are mostly water, right?
 
 [00:47:02] David Kagan:  
-Yes, exactly. We are ninety-seven percent water, and this microwave intensity is capable of inducing fatal heating of human tissue within moments, leading, of course, to Now, this most horrifying aspect of the project, of course, has been described in U.S. Defense Department documents. The first symptom that a microwave victim will experience under this intensity is a bizarre clicking in the head. This is caused by rapid expansion of brain tissues. The water is being evaporated out at a fantastically rapid rate.
+Yes, exactly. We are 97% water, and this microwave intensity is capable of inducing fatal heating of human tissue within moments, leading, of course, to Now, this most horrifying aspect of the project, of course, has been described in U.S. Defense Department documents. The first symptom that a microwave victim will experience under this intensity is a bizarre clicking in the head. This is caused by rapid expansion of brain tissues. The water is being evaporated out at a fantastically rapid rate.
 
 [00:47:49] Art Bell:  
 You're cooking.

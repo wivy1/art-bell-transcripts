@@ -2735,7 +2735,7 @@ All right, well, we'll do it.
 Okay, great.
 
 [03:02:13] Art Bell:  
-I'll see you later. We'll do it. Yeah, the Old Navy store thing-that was that was really something. I just I couldn't believe that. At least fifty percent of those who went into the store, even with their twirling mechanisms, got a reaction from the employees that indicated that Richard might be right. Really interesting. East of the Rockies, you're on the air.
+I'll see you later. We'll do it. Yeah, the Old Navy store thing-that was that was really something. I just I couldn't believe that. At least 50% of those who went into the store, even with their twirling mechanisms, got a reaction from the employees that indicated that Richard might be right. Really interesting. East of the Rockies, you're on the air.
 
 [03:02:41] Caller 20 (Marlene):  
 Yes, hello. Hello, Marlene calling from Milwaukee, Wisconsin.

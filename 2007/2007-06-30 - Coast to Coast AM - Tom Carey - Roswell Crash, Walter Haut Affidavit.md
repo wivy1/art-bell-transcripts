@@ -1028,13 +1028,13 @@ And until this case is solved, and by until we're finished with this case, that 
 And we're getting close to that point, aren't we?
 
 [01:49:15] Tom Carey:  
-Yes, of the people in the pictured in the base yearbook from nineteen forty-seven, of the hundreds that we've called, about ninety percent of them are gone now.
+Yes, of the people in the pictured in the base yearbook from nineteen forty-seven, of the hundreds that we've called, about 90% of them are gone now.
 
 [01:49:28] Art Bell:  
 Sure,
 
 [01:49:29] Tom Carey:  
-There's about ten percent left, and maybe half of those are infirm to the point that we can't interview them. So we're talking about a shrinking witness pool. That certainly by the next, you know, tenth anniversary, the seventieth anniversary, it's there. There won't be anyone left to interview. So, we're we're going to follow this until either the witnesses pass away, we pass away, we find a piece of memory metal, or that day of disclosure it comes to a reality, meaning the government comes clean.
+There's about 10% left, and maybe half of those are infirm to the point that we can't interview them. So we're talking about a shrinking witness pool. That certainly by the next, you know, tenth anniversary, the seventieth anniversary, it's there. There won't be anyone left to interview. So, we're we're going to follow this until either the witnesses pass away, we pass away, we find a piece of memory metal, or that day of disclosure it comes to a reality, meaning the government comes clean.
 
 [01:50:11] Art Bell:  
 I wonder if something with the power This affidavit has power. There's no question about it, and I

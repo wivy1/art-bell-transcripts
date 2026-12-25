@@ -1006,7 +1006,7 @@ Boy, Art, that is a heck of a question. It's the kind of case that I would take 
 What percentage of the time do you get result?
 
 [01:39:05] Alan Mesher:  
-Oh, probably ninety percent plus.
+Oh, probably 90% plus.
 
 [01:39:07] Art Bell:  
 Oh.

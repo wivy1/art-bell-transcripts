@@ -44,7 +44,7 @@ Pope Francis in hellfire.
 And man, they're everywhere. They're everywhere. So it's no wonder they're packing up the cars out there.
 
 [00:11:57] Loyd Auerbach:  
-Yeah, you know there's an old saying in science fiction that was credited to Theodore Sturgeon, and that was ninety percent of all science fiction is crap. But then again, ninety percent of everything is crap.
+Yeah, you know there's an old saying in science fiction that was credited to Theodore Sturgeon, and that was 90% of all science fiction is crap. But then again, 90% of everything is crap.
 
 [00:12:10] Art Bell:  
 Oh yeah. They had to rename it before it's ever going to be news.
@@ -386,7 +386,7 @@ Yeah.
 Have you actually encountered anybody who, on demand or very nearly on demand, can demonstrate psychokinetic power?
 
 [00:38:11] Loyd Auerbach:  
-Well, Martin Caidin was one such person. He could do it. I'd say probably about eighty percent of the time.
+Well, Martin Caidin was one such person. He could do it. I'd say probably about 80% of the time.
 
 [00:38:16] Art Bell:  
 Really?
@@ -644,7 +644,7 @@ Well, I think we can thank Stephen King for creating that stereotype. Does that 
 The answer- Thank you, Stephen.
 
 [00:55:45] Loyd Auerbach:  
-Yeah, it is true that the majority of poltergeist agents are between the ages of probably eleven or twelve and early twenties. So it is in adolescence and puberty is right in the center of that. It is not true that it's predominantly females. It really follows the population statistics actually, and it really is part of this has to do with whether individuals or if you look at boys and girls and who has the physical outlet. Today we're having certainly less female poltergeist activity than even before because girls are actually out there playing soccer and field hockey and all sorts of stuff. And without- it's always been that the poltergeist agents have not been physically active people; they've been kind of- they have no other outlet for their stress, typically. And that same thing goes for adults. I mean, it's 60 percent in the adolescent range, but we have 40 percent that go beyond that, and I actually had a poltergeist agent who was 80 years old years ago.
+Yeah, it is true that the majority of poltergeist agents are between the ages of probably eleven or twelve and early twenties. So it is in adolescence and puberty is right in the center of that. It is not true that it's predominantly females. It really follows the population statistics actually, and it really is part of this has to do with whether individuals or if you look at boys and girls and who has the physical outlet. Today we're having certainly less female poltergeist activity than even before because girls are actually out there playing soccer and field hockey and all sorts of stuff. And without- it's always been that the poltergeist agents have not been physically active people; they've been kind of- they have no other outlet for their stress, typically. And that same thing goes for adults. I mean, it's 60% in the adolescent range, but we have 40% that go beyond that, and I actually had a poltergeist agent who was 80 years old years ago.
 
 [00:56:45] Art Bell:  
 So there's hope for me.
@@ -1280,7 +1280,7 @@ One of the effects that's reported with hallucinogens is synesthesia. That you k
 That's right.
 
 [01:55:08] Loyd Auerbach:  
-As it's playing. That's right. It's a switching. It's a switching of sensory input and perception. That's what synesthesia is, and there is now some study going on. My colleague Ed May actually, with his colleague in India Sonali Marwaha and Christine Simmonds-Moore at the University of West Georgia, are all doing research on synesthesia, and that people with some degree of synesthesia may actually be psychic. That may be an indicator of psychic ability. As it turns out, Joe McMoneagle, who was viewer number one for the Stargate program for the U.S. Army remote viewing program, and Angela Ford, who pretty wasn't designated as number two, but was one of the better viewers, are both synesthetes. Both have both some degree of synesthesia. About 4 percent of the population has synesthesia to some degree or another. And right now there is there's some plan to get some research money to look into this question, and also to do some genetic testing on the people who have shown that they have these abilities, and see if you can identify genetically the synesthesia connection to this too.
+As it's playing. That's right. It's a switching. It's a switching of sensory input and perception. That's what synesthesia is, and there is now some study going on. My colleague Ed May actually, with his colleague in India Sonali Marwaha and Christine Simmonds-Moore at the University of West Georgia, are all doing research on synesthesia, and that people with some degree of synesthesia may actually be psychic. That may be an indicator of psychic ability. As it turns out, Joe McMoneagle, who was viewer number one for the Stargate program for the U.S. Army remote viewing program, and Angela Ford, who pretty wasn't designated as number two, but was one of the better viewers, are both synesthetes. Both have both some degree of synesthesia. About 4% of the population has synesthesia to some degree or another. And right now there is there's some plan to get some research money to look into this question, and also to do some genetic testing on the people who have shown that they have these abilities, and see if you can identify genetically the synesthesia connection to this too.
 
 [01:56:12] Art Bell:  
 By the way, Joe McMoneagle. I don't know if you know this or not. I'm sure you very well must, but he had an NDE. He definitely flatlined, and oh, what a story! What a story he tells.

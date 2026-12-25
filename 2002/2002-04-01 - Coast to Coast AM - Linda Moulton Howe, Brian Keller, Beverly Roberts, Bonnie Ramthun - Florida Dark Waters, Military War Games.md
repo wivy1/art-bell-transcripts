@@ -179,7 +179,7 @@ Yeah, and I have just done a big report at `EarthFiles.com` in the environment s
 Right.
 
 [00:34:26] Linda Moulton Howe:  
-That feeds. It's one of three reservoirs that feeds Manhattan, for example, that the watershed was exposed to mud for the first time since it was built, and that reservoir, which helps get water to Manhattan, had only three percent of its water capacity in December.
+That feeds. It's one of three reservoirs that feeds Manhattan, for example, that the watershed was exposed to mud for the first time since it was built, and that reservoir, which helps get water to Manhattan, had only 3% of its water capacity in December.
 
 [00:34:47] Art Bell:  
 Holy smokes!
@@ -191,13 +191,13 @@ Yeah, nobody had expected that anything like that would happen, and in fact, hal
 Oh yes, by all means, Linda. Go ahead. We go. Yeah, Bill Douglas. Yeah.
 
 [00:36:55] Bill Douglas (recording):  
-These reservoirs have gone to extremely low capacities over the past several months. As a matter of fact, back in probably December, the one reservoir was down to approximately three percent of its capacity.
+These reservoirs have gone to extremely low capacities over the past several months. As a matter of fact, back in probably December, the one reservoir was down to approximately 3% of its capacity.
 
 [00:37:12] Linda Moulton Howe (recording):  
 Only three.
 
 [00:37:12] Bill Douglas (recording):  
-Only three percent. Yes, that's the Cannonsville Reservoir.
+Only 3%. Yes, that's the Cannonsville Reservoir.
 
 [00:37:16] Linda Moulton Howe (recording):  
 That would mean you were seeing mud a lot in the bottom.

@@ -1275,7 +1275,7 @@ It might, but what it could also do, unfortunately, is hit the control room or t
 How much power? If we were to shut down all of the nuclear power plants operating within the within U.S. borders tomorrow, how much? What percentage of our power nationwide would suddenly not be there?
 
 [01:18:21] Harvey Wasserman:  
-We lose about 18 percent of our electricity. Eighteen percent. About eight percent of our energy. Wow. In other words, electricity is not all our our energy, but we have a cushion. There are only three areas of the country that will be potentially seriously impacted.
+We lose about 18% of our electricity. 18%. About 8% of our energy. Wow. In other words, electricity is not all our our energy, but we have a cushion. There are only three areas of the country that will be potentially seriously impacted.
 
 [01:18:36] Art Bell:  
 And those would be
@@ -1557,7 +1557,7 @@ I tell you one thing, Art. If we use every last drop of oil, we won't be alive. 
 That is clearly where we're headed right now. No, I
 
 [01:38:20] Harvey Wasserman:  
-Don't think so. I think actually, well, see, I'm looking at different numbers. I'm looking at 25 percent growth a year in wind power, 20 percent growth a year in photovoltaic cells.
+Don't think so. I think actually, well, see, I'm looking at different numbers. I'm looking at 25% growth a year in wind power, 20% growth a year in photovoltaic cells.
 
 [01:38:29] Art Bell:  
 Yeah, but how far to grow before it gets to be the size of the oil economy?
@@ -1716,7 +1716,7 @@ Yeah, I'll go. Be my guest. You know, but the the reality is that there was neve
 They
 
 [01:51:31] Harvey Wasserman:  
-Are actually using fifteen percent, one five percent less electricity than they did a couple years ago because they did go to conservation
+Are actually using 15%, one five percent less electricity than they did a couple years ago because they did go to conservation
 
 [01:51:39] Art Bell:  
 And
@@ -2001,7 +2001,7 @@ All right, you tell me then. You tell me, of the 300 millirem that we get on ave
 No one knows, and
 
 [02:08:07] Caller 1 (Brian):  
-That is not true. We most certainly do know. It is less than one percent of
+That is not true. We most certainly do know. It is less than 1% of
 
 [02:08:12] Harvey Wasserman:  
 That. No, that's that's no, that's very much.

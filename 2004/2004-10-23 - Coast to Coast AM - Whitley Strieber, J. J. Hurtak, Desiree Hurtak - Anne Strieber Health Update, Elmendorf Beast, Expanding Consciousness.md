@@ -74,7 +74,7 @@ It's noisy. She's not getting REM sleep. They had to put because of the edema. S
 First thing is they stopped it though the bleeding that is. Then you're left with the blood that has you know the blood in the brain and they usually worry about swelling and but eventually it is possible the body can reabsorb that blood on its own.
 
 [00:07:02] Whitley Strieber:  
-It is reabsorbing it. It's about ninety percent reabsorbed now.
+It is reabsorbing it. It's about 90% reabsorbed now.
 
 [00:07:06] Art Bell:  
 Wow.
@@ -651,7 +651,7 @@ That's a very difficult question to answer, with terms of what percentage would 
 Yes.
 
 [01:22:42] J. J. Hurtak:  
-But I would say upwards of twenty percent would be non-benign. The majority are fortunately, and we live in a troublesome part of the universe. The waters are rather turbulent, and this is why we must think outside the box. And again, to go back to your example last week, with the children in Africa.
+But I would say upwards of 20% would be non-benign. The majority are fortunately, and we live in a troublesome part of the universe. The waters are rather turbulent, and this is why we must think outside the box. And again, to go back to your example last week, with the children in Africa.
 
 [01:23:07] Art Bell:  
 Oh yes.

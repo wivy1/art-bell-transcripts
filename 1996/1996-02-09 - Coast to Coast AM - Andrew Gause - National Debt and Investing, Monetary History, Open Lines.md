@@ -577,7 +577,7 @@ Yes.
 Should this nation eventually suffer a drastic economic downturn, the people will at least have food to feed their families. Would you agree with that?
 
 [00:45:20] Andrew Gause:  
-One hundred percent. That's the way I was raised. I thought that almost goes without saying. You know, you you should keep a well-stocked pantry, and figure that, you know, if you have kids and and you know that they're not doing it, figure that you better do it for them, because you know what happens in these tough economic times is that the offspring tend to come running right back home, and if you think you have enough for you and the wife put away, will you add a hungry son and a wife or daughter-in-law and a couple of kids? You know it'll be gone quick.
+100%. That's the way I was raised. I thought that almost goes without saying. You know, you you should keep a well-stocked pantry, and figure that, you know, if you have kids and and you know that they're not doing it, figure that you better do it for them, because you know what happens in these tough economic times is that the offspring tend to come running right back home, and if you think you have enough for you and the wife put away, will you add a hungry son and a wife or daughter-in-law and a couple of kids? You know it'll be gone quick.
 
 [00:45:47] Art Bell:  
 Sure.

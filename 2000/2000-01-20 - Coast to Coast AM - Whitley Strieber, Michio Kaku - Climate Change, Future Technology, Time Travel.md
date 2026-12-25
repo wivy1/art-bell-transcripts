@@ -680,7 +680,7 @@ And that's how the Hubble Space Telescope detected and confirmed the presence of
 That they know. That's not very far, is it?
 
 [00:52:32] Michio Kaku:  
-Yeah, it's not very far. No, the Milky Way galaxy is a hundred thousand light years across. This is just like one percent, one percent the distance across from the Milky Way, right? So if I had a gigantic pizza that's like three feet across,
+Yeah, it's not very far. No, the Milky Way galaxy is a hundred thousand light years across. This is just like 1%, 1% the distance across from the Milky Way, right? So if I had a gigantic pizza that's like three feet across,
 
 [00:52:45] Art Bell:  
 Yes,
@@ -975,7 +975,7 @@ I've noticed
 These polar ice caps are beginning to slowly break up.
 
 [01:15:13] Art Bell:  
-Yes, I heard. By the way, Doctor, you might want to comment on this: that the Arctic ice they discovered during the Cold War with our submarines, and they wouldn't tell us about it because is now forty percent less
+Yes, I heard. By the way, Doctor, you might want to comment on this: that the Arctic ice they discovered during the Cold War with our submarines, and they wouldn't tell us about it because is now 40% less
 
 [01:15:26] Michio Kaku:  
 Thinner. Right,

@@ -847,7 +847,7 @@ All right, Pat. If you would, you say that this ozone layer hole is a real probl
 Yeah, absolutely. They haven't proven that Freon causes this problem, but they have eliminated every other possibility. So that's I guess, that's just their way of saying that's it. But we're not going to say we proved it.
 
 [01:27:05] Art Bell:  
-All right. Well, let's let's back up a little bit before we get to Freon and CFCs. The ozone layer or the ozone layer above us. Do you believe the figures the scientists give us about a ten percent depletion above North America?
+All right. Well, let's let's back up a little bit before we get to Freon and CFCs. The ozone layer or the ozone layer above us. Do you believe the figures the scientists give us about a 10% depletion above North America?
 
 [01:27:20] Pat:  
 Absolutely.
@@ -1487,7 +1487,7 @@ And then, alternatively, light during the other half.
 Right, and then the ozone hole is smaller. It's larger in the winter.
 
 [02:21:37] Art Bell:  
-Well, okay, yes, arguably the ozone hole gets larger and smaller. It is true, and since we have been measuring it, it has been increasing in size, and the present measurements show it to be roughly the size of Europe over the Antarctic, which is big, the biggest ever measured. And there is a verifiable U.S. satellite verifiable ten percent reduction over our heads. Now, that's not imagined; that's real.
+Well, okay, yes, arguably the ozone hole gets larger and smaller. It is true, and since we have been measuring it, it has been increasing in size, and the present measurements show it to be roughly the size of Europe over the Antarctic, which is big, the biggest ever measured. And there is a verifiable U.S. satellite verifiable 10% reduction over our heads. Now, that's not imagined; that's real.
 
 [02:22:08] Caller 20:  
 It's not the fluorocarbons, though.

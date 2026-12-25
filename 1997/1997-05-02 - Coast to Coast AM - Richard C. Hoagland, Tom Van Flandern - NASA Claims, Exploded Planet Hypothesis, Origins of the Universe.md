@@ -1409,7 +1409,7 @@ Can they can they get the high resolution pictures of Cydonia on purpose?
 There there are ways when that the orbit could conspire against them and never overfly that area because the camera can't be pointed; it always looks down, straight down. So the spacecraft orbit has to take it over Cydonia. But the odds are that that will happen a few times during the two-year mapping mission. So they should be able to get something in the Cydonia
 
 [01:58:49] Art Bell:  
-Area. Well, now wait a minute. You're confusing me. You said that there was only a one to three percent chance that the high-resolution camera would take. No, no,
+Area. Well, now wait a minute. You're confusing me. You said that there was only a 1 to 3% chance that the high-resolution camera would take. No, no,
 
 [01:58:56] Tom Van Flandern:  
 No.

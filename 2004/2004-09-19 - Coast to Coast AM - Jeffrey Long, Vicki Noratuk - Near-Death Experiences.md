@@ -722,7 +722,7 @@ But Art, when you talk to these people that have had a near-death experience, th
 Well, if we're really hard-nosed here, doctor, what percentage of people who come close to death or physically actually die on operating tables or at accident scenes and that sort of thing, what percentage actually report near-death experiences?
 
 [00:53:50] Jeffrey Long:  
-About 15 or 20 percent, Art, that have a cardiac arrest, their heart stops, or if they stop breathing, will have a near-death experience in the surveys, 1992 Gallup survey estimated that in the United States, about 13 million adults had experienced near-death experience. About five percent of the population.
+About 15 or 20%, Art, that have a cardiac arrest, their heart stops, or if they stop breathing, will have a near-death experience in the surveys, 1992 Gallup survey estimated that in the United States, about 13 million adults had experienced near-death experience. About 5% of the population.
 
 [00:54:10] Art Bell:  
 Given that's a lot numerically, it's a bunch, but far from the even majority. So, you know, you've got to wonder about that a little bit.
@@ -1763,7 +1763,7 @@ Well, it depends on what you call religious content.
 Well, I would call Vicki's interview religious content.
 
 [02:12:54] Jeffrey Long:  
-Yeah, of course, her main thing was religious content was encountering Jesus, encountering mainly Jesus, but other you know major spiritual leaders. About five to ten percent of the experiences, so not unusual at all.
+Yeah, of course, her main thing was religious content was encountering Jesus, encountering mainly Jesus, but other you know major spiritual leaders. About 5 to 10% of the experiences, so not unusual at all.
 
 [02:13:06] Art Bell:  
 And the others?
@@ -2072,13 +2072,13 @@ That's basically it. The number one reason that they give are because they have 
 Okay, lessons that really brings up exactly where I wanted to go. Thank you, and that's reincarnation. Played that song that I love by the Highwaymen, and it's clearly about reincarnation. And reincarnation is a belief system that man a lot of people have. And I wonder if there's anything in NDEs or in the research that would suggest that reincarnation is part of the cosmic scheme,
 
 [02:37:31] Jeffrey Long:  
-Well, you know that I think the answer to that is in the affirmative. Art among the general population, about twenty percent of people believe in reincarnation. Among people who have had a near death experience, it's about sixty percent.
+Well, you know that I think the answer to that is in the affirmative. Art among the general population, about 20% of people believe in reincarnation. Among people who have had a near death experience, it's about 60%.
 
 [02:37:43] Art Bell:  
 Really?
 
 [02:37:44] Jeffrey Long:  
-Go to the International Association for Near-Death Studies Board of Directors. It's close to a hundred percent.
+Go to the International Association for Near-Death Studies Board of Directors. It's close to 100%.
 
 [02:37:49] Art Bell:  
 Really?

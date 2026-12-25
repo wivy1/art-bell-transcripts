@@ -3014,7 +3014,7 @@ Wayne, if it hadn't been for ham radio, I wouldn't be doing this.
 Well, me either. No, this is what has guided my whole life.
 
 [02:29:35] Art Bell:  
-Ham radio got me. I would say about 80 percent of the jobs that I ever got, ham radio.
+Ham radio got me. I would say about 80% of the jobs that I ever got, ham radio.
 
 [02:29:41] Wayne Green:  
 Yep. Well, of course, I you know started out publishing ham magazines. Well, didn't start out that way, but I got into it, and that got me into publishing the computer magazines. That got me into publishing music magazines, and so forth. But each of these things were technical things that evolved from amateur radio for me,

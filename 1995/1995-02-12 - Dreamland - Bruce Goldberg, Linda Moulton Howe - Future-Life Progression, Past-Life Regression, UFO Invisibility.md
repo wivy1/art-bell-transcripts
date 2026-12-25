@@ -897,7 +897,7 @@ All right.
 And I was very surprised about it.
 
 [01:13:25] Bruce Goldberg:  
-Okay. Now, now you're bringing up something very, very interesting. In my older book, Past Lives, Future Lives, there's a chapter called Bob and the Light People. What you're describing is what we call a Light People regression, in which instead of being in a physical body, you are in pure energy, namely light. This is a very relatively rare occurrence. It's about maybe three to five percent of my regressions, and my guess is that the information that you were trying to attain was probably very difficult to get, was it not?
+Okay. Now, now you're bringing up something very, very interesting. In my older book, Past Lives, Future Lives, there's a chapter called Bob and the Light People. What you're describing is what we call a Light People regression, in which instead of being in a physical body, you are in pure energy, namely light. This is a very relatively rare occurrence. It's about maybe 3 to 5% of my regressions, and my guess is that the information that you were trying to attain was probably very difficult to get, was it not?
 
 [01:13:52] Caller 6:  
 Yeah.

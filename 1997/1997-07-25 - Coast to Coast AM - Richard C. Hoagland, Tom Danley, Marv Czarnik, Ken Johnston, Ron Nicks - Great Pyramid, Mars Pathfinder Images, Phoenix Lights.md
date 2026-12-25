@@ -2606,7 +2606,7 @@ Hi, I'm in Los Angeles. My name's Gabriel.
 Gabriel,
 
 [03:16:01] Caller 12 (Gabriel):  
-Hi. I'm with Richard C. Hoagland 100 percent. I think I'm infuriated, actually, at the kind of things that is just. It's just how much. Well, when I think about the Phoenix thing and these lights in the sky, I just heard on the news that they were flares. That the army said they were flares. Flares don't gain altitude. They don't look like that.
+Hi. I'm with Richard C. Hoagland 100%. I think I'm infuriated, actually, at the kind of things that is just. It's just how much. Well, when I think about the Phoenix thing and these lights in the sky, I just heard on the news that they were flares. That the army said they were flares. Flares don't gain altitude. They don't look like that.
 
 [03:16:28] Art Bell:  
 Well, look, they also said that the flares were designed by parachute to last for a total of five minutes. The event was 106 minutes. This is some pretty serious time compression.

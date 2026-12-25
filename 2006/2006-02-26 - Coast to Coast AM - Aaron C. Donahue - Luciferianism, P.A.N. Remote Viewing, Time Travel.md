@@ -1460,7 +1460,7 @@ Large numbers.
 Large numbers. Not a third of the human race. I would say no more than 10%.
 
 [01:51:59] Art Bell:  
-Ten percent. Ten
+10%. Ten
 
 [01:52:00] Aaron C. Donahue:  
 Percent. No more than that.

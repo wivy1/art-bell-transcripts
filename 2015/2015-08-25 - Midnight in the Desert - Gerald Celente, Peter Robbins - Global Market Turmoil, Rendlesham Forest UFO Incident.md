@@ -61,13 +61,13 @@ You know they went late. They started doing everything they could to try to pump
 And now you're scaring me.
 
 [00:08:08] Gerald Celente:  
-What's going on there is that when you see their exports, for example, decline over eight percent in July. It's because the United States and the Europeans aren't buying things, and if the Americans and the Europeans aren't buying things, China's not making them or exporting them. Now let's overlay this, and we'll see where it's going.
+What's going on there is that when you see their exports, for example, decline over 8% in July. It's because the United States and the Europeans aren't buying things, and if the Americans and the Europeans aren't buying things, China's not making them or exporting them. Now let's overlay this, and we'll see where it's going.
 
 [00:08:31] Art Bell:  
 My God, almost everything I buy says "Made in China."
 
 [00:08:34] Gerald Celente:  
-That's right, and but you again look at what's going on in the U.S.S.A., and that is we have you saw the new numbers that came out recently about wage income. It was the lowest since they started recording it. It came in at 0.2 percent.
+That's right, and but you again look at what's going on in the U.S.S.A., and that is we have you saw the new numbers that came out recently about wage income. It was the lowest since they started recording it. It came in at 0.2%.
 
 [00:08:55] Art Bell:  
 Ah, but we're at almost full employment.
@@ -91,7 +91,7 @@ Yeah. So what's going on is that you have all of these commodity-rich nations: A
 Let's ask about oil. It's below 40. Where is oil going to go before it's over?
 
 [00:10:01] Gerald Celente:  
-It's going. It's. I don't know how low it will go. But again, you have to start building all this on to what's going on, and that is there's a global slowdown because China's not making things because the world has no money. You know. If we had said this, if we were talking four years ago, and I'd say to you, you know, Art, there's a huge gap between the rich and the poor, and you have a one percent that's controlling. Here, I'll give you a true number: 85 people in the world, 85, are worth more money than half the world's population.
+It's going. It's. I don't know how low it will go. But again, you have to start building all this on to what's going on, and that is there's a global slowdown because China's not making things because the world has no money. You know. If we had said this, if we were talking four years ago, and I'd say to you, you know, Art, there's a huge gap between the rich and the poor, and you have a 1% that's controlling. Here, I'll give you a true number: 85 people in the world, 85, are worth more money than half the world's population.
 
 [00:10:39] Art Bell:  
 Gerald, if China's not making stuff anymore, how are we going to have stuff?
@@ -452,7 +452,7 @@ That's part of it. And the other part of it is he knows what he's doing. I began
 Okay, that all said, what's going to happen?
 
 [00:43:20] Gerald Celente:  
-I've been around. So what I'm saying is that these guys that he's running against-they're boys. These are the guys you hated in high school and college that wanted to be class president and head of the student council. So when I'm talking about Trump, this guy, you know, he's driven. He knows- this guy knows what he's doing as far as doing deals. These guys are no match for him. And you're a hundred percent right when you look at the polls over the years. What does Congress have like a seventeen percent approval rating? He's turned this whole thing upside down. And again, I would not vote for him. A lot of things I don't like about him, but I believe at this point, if the elections were held today, it would be President Trump. Matter of fact, I also draw the analogy between him and Berlusconi in Italy, another billionaire. When things were going down, the people looked for a billionaire thinking that they're going to get rich too, and this guy knows what he's doing.
+I've been around. So what I'm saying is that these guys that he's running against-they're boys. These are the guys you hated in high school and college that wanted to be class president and head of the student council. So when I'm talking about Trump, this guy, you know, he's driven. He knows- this guy knows what he's doing as far as doing deals. These guys are no match for him. And you're 100% right when you look at the polls over the years. What does Congress have like a 17% approval rating? He's turned this whole thing upside down. And again, I would not vote for him. A lot of things I don't like about him, but I believe at this point, if the elections were held today, it would be President Trump. Matter of fact, I also draw the analogy between him and Berlusconi in Italy, another billionaire. When things were going down, the people looked for a billionaire thinking that they're going to get rich too, and this guy knows what he's doing.
 
 [00:44:18] Art Bell:  
 Well, we'd have a pretty first lady.
@@ -1119,7 +1119,7 @@ Yes, sure. I'm quoting here when I give the statement because I don't want to pa
 Unsuitable in what way?
 
 [01:39:10] Peter Robbins:  
-Well, exactly. Charles Halt wants you to think that he was literally booted out of the Air Force as unsuitable. In fact, not only was he not unsuitable, but he received a 39-10 discharge, which means that the Air Force has broken its contract with the individual and is at fault, and so that individual has the right to leave the Air Force with a hundred percent honorable discharge, with no blemish against their name, because the Air Force screwed up, I can tell you how that happened and what happened, but also would the Air Force have taken a gentleman, a security specialist who was undesirable and unsuitable, and three weeks after the event, make him part of a very small, highly select contingent that was flown to West Germany to meet the American hostages returning from Iran and supply them security, and also keep it absolutely top secret? Because, as you may remember, it was crucially important to the incoming Reagan government that that news be released immediately as the president was sworn in.
+Well, exactly. Charles Halt wants you to think that he was literally booted out of the Air Force as unsuitable. In fact, not only was he not unsuitable, but he received a 39-10 discharge, which means that the Air Force has broken its contract with the individual and is at fault, and so that individual has the right to leave the Air Force with a 100% honorable discharge, with no blemish against their name, because the Air Force screwed up, I can tell you how that happened and what happened, but also would the Air Force have taken a gentleman, a security specialist who was undesirable and unsuitable, and three weeks after the event, make him part of a very small, highly select contingent that was flown to West Germany to meet the American hostages returning from Iran and supply them security, and also keep it absolutely top secret? Because, as you may remember, it was crucially important to the incoming Reagan government that that news be released immediately as the president was sworn in.
 
 [01:40:27] Art Bell:  
 That's right.
@@ -1729,7 +1729,7 @@ I have focused my thoughts on my work for 35 years. I have had a positive impact
 Well, the problem I have with it's the infighting. It's the constant infighting. That's when everybody's devices. That's when it tears the whole thing apart.
 
 [02:15:22] Peter Robbins:  
-Well, you know, I agree with you a hundred percent. And there's one thing of infighting and bickering and people disagreeing. It is another thing. And this is my only basic premise. When one person steps into a public forum, bars the other person that they're going to attack, and then spends half an hour and says dozens and dozens of things about them that are untrue, which I will establish in detail with actual court-level evidence in this simple book called "Halt in Woodbridge." I guess that's all I should have said, and we should have gone on to another topic.
+Well, you know, I agree with you 100%. And there's one thing of infighting and bickering and people disagreeing. It is another thing. And this is my only basic premise. When one person steps into a public forum, bars the other person that they're going to attack, and then spends half an hour and says dozens and dozens of things about them that are untrue, which I will establish in detail with actual court-level evidence in this simple book called "Halt in Woodbridge." I guess that's all I should have said, and we should have gone on to another topic.
 
 [02:15:55] Art Bell:  
 No kidding, caller.

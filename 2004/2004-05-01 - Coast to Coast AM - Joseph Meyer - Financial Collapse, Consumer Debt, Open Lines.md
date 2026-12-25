@@ -284,7 +284,7 @@ No, I'll leave that to the Christians, the Muslims, the Jews, and all those peop
 Yes.
 
 [00:32:42] Caller 4 (Tom):  
-I'm just trying to introduce enough doubt. You know, it's like people who believe a hundred percent, they fly airplanes into tall buildings.
+I'm just trying to introduce enough doubt. You know, it's like people who believe 100%, they fly airplanes into tall buildings.
 
 [00:32:51] Art Bell:  
 Yeah.

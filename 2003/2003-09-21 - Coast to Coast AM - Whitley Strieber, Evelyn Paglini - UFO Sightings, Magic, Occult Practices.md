@@ -1713,7 +1713,7 @@ How much assistance?
 Yeah. How much help the craft is to her in her profession?
 
 [02:00:58] Evelyn Paglini:  
-If she became very proficient at it, it would increase by eighty percent.
+If she became very proficient at it, it would increase by 80%.
 
 [02:01:04] Art Bell:  
 Wildcard line, you're on the air with Dr. Evelyn Paglini. Hello. Oh wait a minute. Push the button, dummy. There you go. Hello. Yes, sir. Hi. You're on the air.
@@ -2482,7 +2482,7 @@ Yes, I do.
 Without specifics of of what you've done, what's your batting average like, Evelyn?
 
 [02:43:02] Evelyn Paglini:  
-Eighty-five to ninety percent.
+85 to 90%.
 
 [02:43:06] Art Bell:  
 That's not bad at all.

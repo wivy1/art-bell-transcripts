@@ -834,7 +834,7 @@ So there's been the generation problem and the delivery and management problems,
 Right.
 
 [01:14:07] Douglas Mulhall:  
-So let's talk about the solar cells. Until now, about 95 percent of all the solar cells have been made out of these silicon wafers that basically generate an electric current when electricity hits them, but they have a few problems attached to them. First of all, they've been pretty brittle, so they've had to be on these huge, ugly panels that you see everywhere, sitting on roofs, and you can't really make them on any flexible surface. But the second problem has been they've usually only been in two dimensions, so they can only absorb the sunlight that's hitting them directly, you know, heading in one direction. Which is why you see a lot of these solar panels out there with these motors turning them so that they can, you know, go directly into the sun.
+So let's talk about the solar cells. Until now, about 95% of all the solar cells have been made out of these silicon wafers that basically generate an electric current when electricity hits them, but they have a few problems attached to them. First of all, they've been pretty brittle, so they've had to be on these huge, ugly panels that you see everywhere, sitting on roofs, and you can't really make them on any flexible surface. But the second problem has been they've usually only been in two dimensions, so they can only absorb the sunlight that's hitting them directly, you know, heading in one direction. Which is why you see a lot of these solar panels out there with these motors turning them so that they can, you know, go directly into the sun.
 
 [01:14:49] Art Bell:  
 So they track the sun and keep maximum efficiency all day long.
@@ -1022,7 +1022,7 @@ Well, I actually asked the president of the company a couple of days ago, and he
 Oh, baby!
 
 [01:30:16] Douglas Mulhall:  
-So, and also, Art, I just wanted to reconfirm the Canadian announcement, and I'm reading from a Canadian newspaper here: "With minor fine tuning, the new plastic is expected to convert 30 percent of solar energy into electricity, a fivefold improvement over current nanoengineered solar cells." So, I said three to seven. I was in the middle.
+So, and also, Art, I just wanted to reconfirm the Canadian announcement, and I'm reading from a Canadian newspaper here: "With minor fine tuning, the new plastic is expected to convert 30% of solar energy into electricity, a fivefold improvement over current nanoengineered solar cells." So, I said three to seven. I was in the middle.
 
 [01:30:37] Art Bell:  
 Holy mackerel! That's gigantic. That's gigantic. You combine that with the small cost, and oh my goodness, that's going to change the world.
@@ -2255,7 +2255,7 @@ That's true.
 That's true. So we are evolving these systems, and I think really that the SARS outbreak is a nice template to look at for how we might be able to manage these rapidly emerging,
 
 [02:51:47] Art Bell:  
-But not the only one to be concerned about. I mean, yes, I grant you they did a good job with SARS, but suppose, for example, the bird flu makes the jump that everybody seems to expect it's going to make, and it becomes transmissible through the air, human to human, with a 70 or 75 percent mortality rate. Then what?
+But not the only one to be concerned about. I mean, yes, I grant you they did a good job with SARS, but suppose, for example, the bird flu makes the jump that everybody seems to expect it's going to make, and it becomes transmissible through the air, human to human, with a 70 or 75% mortality rate. Then what?
 
 [02:52:09] Douglas Mulhall:  
 Well, it's happened before. I mean, look what happened with the Black Death. We lost how many? What percentage of the world population was lost?

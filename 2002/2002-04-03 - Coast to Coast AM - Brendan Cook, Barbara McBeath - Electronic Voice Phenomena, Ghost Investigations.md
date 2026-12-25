@@ -1586,13 +1586,13 @@ Not a whole lot. I mean, we do get it, but maybe fifteen percent of the time. I 
 I'd be surprised if it's even that much.
 
 [02:04:55] Art Bell:  
-Somewhere between ten and fifteen percent.
+Somewhere between 10 and 15%.
 
 [02:04:58] Brendan Cook:  
 Yes, that sounds about right.
 
 [02:05:02] Art Bell:  
-You agree with that, both of you? So better than ten percent, Barbara.
+You agree with that, both of you? So better than 10%, Barbara.
 
 [02:05:08] Barbara McBeath:  
 I, I, I don't even think it's that much. It's out of all of the ones that we've gotten, I think we could count them on one hand. How many?

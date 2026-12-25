@@ -287,7 +287,7 @@ Hello, it's Kathy from Woodbridge, New Jersey.
 Kathy, how are you doing?
 
 [00:28:28] Caller 7 (Kathy):  
-I'm okay, Art. Good. Art, I'll tell you something. Ninety-nine point ninety percent of the time, and since I've been listening to you, and Lynn Samuels can testify to this, she lets you off on a lot of stuff because she's so totally in love with you.
+I'm okay, Art. Good. Art, I'll tell you something. 99.90% of the time, and since I've been listening to you, and Lynn Samuels can testify to this, she lets you off on a lot of stuff because she's so totally in love with you.
 
 [00:28:42] Art Bell:  
 Lynn?
@@ -1118,7 +1118,7 @@ Well, I think it's inevitable that's going to happen. I think once the technolog
 Do you think that the deployment of say a child that would have you know, I don't know, many
 
 [01:29:52] James Gardner:  
-Three hundred percent, three hundred IQ.
+300%, three hundred IQ.
 
 [01:29:54] Art Bell:  
 Yeah, fine, four hundred, five hundred IQ. I don't care. An evolutionary leap, would that be in itself, all things being equal? I mean, it's a risk

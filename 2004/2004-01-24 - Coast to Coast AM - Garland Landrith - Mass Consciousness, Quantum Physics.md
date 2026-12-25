@@ -834,7 +834,7 @@ And people could intend to change the behavior of those random generators. Now, 
 That's right.
 
 [00:52:26] Garland Landrith:  
-Well, these machines are very sophisticated on a quantum level, and they actually, you know, over time, over you know a short period of time, they will come up with almost fifty percent zeros and fifty percent ones. I mean, exactly to them, you know, to them out.
+Well, these machines are very sophisticated on a quantum level, and they actually, you know, over time, over you know a short period of time, they will come up with almost 50% zeros and 50% ones. I mean, exactly to them, you know, to them out.
 
 [00:52:41] Art Bell:  
 Random number generators.
@@ -1446,7 +1446,7 @@ But the so what happened was now this was a complete deception study. We didn't 
 Wow.
 
 [01:34:29] Garland Landrith:  
-So because we wanted to find out if, because we were getting these amazing results with one percent of the population meditating, the reduction in crime rates. But see, before this all happened,
+So because we wanted to find out if, because we were getting these amazing results with 1% of the population meditating, the reduction in crime rates. But see, before this all happened,
 
 [01:34:39] Art Bell:  
 Well, what did you tell the people who had the electrodes attached up to them?
@@ -1590,7 +1590,7 @@ Yes, exactly. Well, you know, it's probably true.
 It's probably true.
 
 [01:41:31] Garland Landrith:  
-Yes, I would. You know, likely you were saying about 80 percent of the time you're hitting your hits when you do your show. I would imagine 80 percent of the time it's true.
+Yes, I would. You know, likely you were saying about 80% of the time you're hitting your hits when you do your show. I would imagine 80% of the time it's true.
 
 [01:41:38] Art Bell:  
 Yes.

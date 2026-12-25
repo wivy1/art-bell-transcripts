@@ -41,7 +41,7 @@ Exactly, and some other people believe that you know around 2850 B.C. when King 
 All right. Well, there's some - the reason for optimism in some of what you've said there, because obviously mankind did not become extinct at that point. So, so tell me, what is your belief regarding what the physical effects of a pole shift would be if it happened tomorrow?
 
 [00:08:08] Lloyd Stewart Carpenter:  
-Well, the biggest concern is that there will probably be a reversal of the magnetic fields at the same time. I'm more concerned about there being a reversal of the magnetic field than I am about a polar shift, because if the magnetic field reverses with it, it will affect everything electrical on Earth. Peter Warlow said that electrical things won't work anymore. Basically, we'll have 15 percent of the energy, and it'll slowly get back to its normal self. But everything, all the poles, will be opposite. So everything we have electrical on this Earth won't necessarily work. Now, more modern naysayers of Peter Warlow say that it's far more serious than that. That actually, car engines will catch on fire.
+Well, the biggest concern is that there will probably be a reversal of the magnetic fields at the same time. I'm more concerned about there being a reversal of the magnetic field than I am about a polar shift, because if the magnetic field reverses with it, it will affect everything electrical on Earth. Peter Warlow said that electrical things won't work anymore. Basically, we'll have 15% of the energy, and it'll slowly get back to its normal self. But everything, all the poles, will be opposite. So everything we have electrical on this Earth won't necessarily work. Now, more modern naysayers of Peter Warlow say that it's far more serious than that. That actually, car engines will catch on fire.
 
 [00:08:53] Art Bell:  
 Oh.
@@ -131,7 +131,7 @@ Yep. You can Google it.
 I imagine quite a few people are right now. Well, they do. This is according to.
 
 [00:14:18] Lloyd Stewart Carpenter:  
-According to several sources, actually, it's not a hard thing to find right now. This type of information, once it gets out, it ends up spreading, kind of like the same thing with the polar ice caps melting thirty percent in the last fifty years.
+According to several sources, actually, it's not a hard thing to find right now. This type of information, once it gets out, it ends up spreading, kind of like the same thing with the polar ice caps melting 30% in the last fifty years.
 
 [00:14:33] Art Bell:  
 I happen to know that's a fact.
@@ -1112,7 +1112,7 @@ No, I never spent my time.
 I just did it for a hobby, just to see you know what would happen. And oh, I got a million.
 
 [01:27:41] Kevin Mitnick:  
-You should play that audio one day. I'd love to hear it. Not recently, I recently, I think within the last couple years, there was this woman that worked for a New York law firm, and she received the Nigerian email offering, you know, to deposit, you know, $30 million to her account, and she'd be able to keep like 90 percent of it.
+You should play that audio one day. I'd love to hear it. Not recently, I recently, I think within the last couple years, there was this woman that worked for a New York law firm, and she received the Nigerian email offering, you know, to deposit, you know, $30 million to her account, and she'd be able to keep like 90% of it.
 
 [01:27:58] Art Bell:  
 Oh yeah, right.
@@ -1142,7 +1142,7 @@ Well, it's definitely it's been new and improved. I started a security company, 
 Yes.
 
 [01:30:19] Kevin Mitnick:  
-And then I changed the name to Mitnick Security because I thought it would be better to have my name in it. And what I end up what I actually do is 75 percent of my time is I go around the world and I do public speaking engagements and I speak at a number of conferences and at a number of companies talking about security, the human factor of security when it comes to social engineering, wireless security, and a number of different topics.
+And then I changed the name to Mitnick Security because I thought it would be better to have my name in it. And what I end up what I actually do is 75% of my time is I go around the world and I do public speaking engagements and I speak at a number of conferences and at a number of companies talking about security, the human factor of security when it comes to social engineering, wireless security, and a number of different topics.
 
 [01:30:43] Art Bell:  
 So it's Mitnick, the name you know.

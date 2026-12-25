@@ -1614,7 +1614,7 @@ In equipment that's in power companies and phone companies and so on and so on, 
 Right.
 
 [02:33:58] Art Bell:  
-And then there's one other little problem that I see looming with Y2K, and that is 47. According to CNN, 47 percent of the American people say they will withdraw money from the bank prior to the new year.
+And then there's one other little problem that I see looming with Y2K, and that is 47. According to CNN, 47% of the American people say they will withdraw money from the bank prior to the new year.
 
 [02:34:13] Sylvia Browne:  
 Now, see, that can be dangerous.
@@ -2252,7 +2252,7 @@ Yes, I am, and I believe that I am a light in a dark place. I believe that peopl
 How much per minute is your light?
 
 [03:18:52] Caller 15 (Dee):  
-I get about 10 percent what my company gets. They charge $3.99 a minute, and I make about 40 cents a minute.
+I get about 10% what my company gets. They charge $3.99 a minute, and I make about 40 cents a minute.
 
 [03:19:02] Art Bell:  
 Oh, well, son of a gun! It's like getting to talk to an operator sort of casually. This is great.

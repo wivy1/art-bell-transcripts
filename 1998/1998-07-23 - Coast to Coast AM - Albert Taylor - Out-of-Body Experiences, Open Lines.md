@@ -596,7 +596,7 @@ Give you some idea. Here it is. Just cleared the wires, Cape Canaveral. The Inte
 Wow!
 
 [00:45:11] Art Bell:  
-Not only that, the solid space station will cost more than promised because of all the setbacks and changes. At least $3.6 billion more, or now a whopping 21 percent increase. Right. So it's very sad. You know, I think they're beginning to rethink the whole thing, and I just wonder if we're going to go to space.
+Not only that, the solid space station will cost more than promised because of all the setbacks and changes. At least $3.6 billion more, or now a whopping 21% increase. Right. So it's very sad. You know, I think they're beginning to rethink the whole thing, and I just wonder if we're going to go to space.
 
 [00:45:32] Albert Taylor:  
 It's very sad. I don't know. You know, we've been using the Russian Mir space station, and that thing is really in bad shape. We really need an international space station, not just for different types of experiments and things that we're going to develop, but also as kind of a transit base to the moon and to Mars. Right, it's very sad.

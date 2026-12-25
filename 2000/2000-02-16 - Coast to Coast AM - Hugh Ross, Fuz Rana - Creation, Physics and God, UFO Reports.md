@@ -581,7 +581,7 @@ So if you want one Earth, that's what it's going to take. So it's not all waste.
 Which makes likely the fact that there would be many more.
 
 [01:10:06] Hugh Ross:  
-There are many more planets. On the other hand, we're only finding these planets around stars that are very metal rich and young. I mean, what's exceptional about our star, the Sun? It's middle age and yet it's metal rich. And so, really, of all the stars we see in our galaxy, only about two percent have the capacity sustain planets. The other 98 percent do not. That still makes for a large number of planets.
+There are many more planets. On the other hand, we're only finding these planets around stars that are very metal rich and young. I mean, what's exceptional about our star, the Sun? It's middle age and yet it's metal rich. And so, really, of all the stars we see in our galaxy, only about 2% have the capacity sustain planets. The other 98% do not. That still makes for a large number of planets.
 
 [01:10:35] Art Bell:  
 Yes.
@@ -1184,7 +1184,7 @@ Well, I mean, I've run into a number of these kinds of stories just in my role a
 Yes.
 
 [02:10:37] Hugh Ross:  
-But one of the things we follow in our church is kind of a 10-80-10 rule. Maybe 10 percent of these reports we get in our church really are from God. Another 10 percent may be from the dark side, from Satan or one of his demons. The other 80 percent are psychologically induced, or chemically induced, or whatever.
+But one of the things we follow in our church is kind of a 10-80-10 rule. Maybe 10% of these reports we get in our church really are from God. Another 10% may be from the dark side, from Satan or one of his demons. The other 80% are psychologically induced, or chemically induced, or whatever.
 
 And so we train our elders to be skeptical, to be investigative. Tells us in the Bible where to test the spirits to see where they're from. It could be the individual's spirit. It could be the spirit of a demon. It could be the spirit of God We are held responsible to very carefully investigate each situation and test to see where it's coming from. But personally, the first thing I look for is psychological or chemical inducement.
 

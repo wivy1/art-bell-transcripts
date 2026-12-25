@@ -409,7 +409,7 @@ A prey animal that can tell when a predator's looking at it.
 Yes.
 
 [00:48:16] Rupert Sheldrake:  
-Would escape better. But above all, it has huge implications for the way we understand the nature of the mind. So, what I've been doing is partly checking out just how common is this feeling, the sense of being stared at, and it turns out to be extremely common. I mean, over ninety percent of people have had this.
+Would escape better. But above all, it has huge implications for the way we understand the nature of the mind. So, what I've been doing is partly checking out just how common is this feeling, the sense of being stared at, and it turns out to be extremely common. I mean, over 90% of people have had this.
 
 [00:48:38] Art Bell:  
 Yes.
@@ -646,7 +646,7 @@ We've done about 300 tests with Jaytee,
 Yes.
 
 [01:12:42] Rupert Sheldrake:  
-We film them so that we know exactly when the dog starts waiting. On about eighty-five percent of the occasions, the dog goes and waits. Doesn't just start any old time; it starts when the owner decides to come home. So it's responding to her intention even before she's got in the car or taxi.
+We film them so that we know exactly when the dog starts waiting. On about 85% of the occasions, the dog goes and waits. Doesn't just start any old time; it starts when the owner decides to come home. So it's responding to her intention even before she's got in the car or taxi.
 
 [01:13:01] Art Bell:  
 Wow!
@@ -658,7 +658,7 @@ Now, about fifteen percent of cases, the dog didn't respond, and most of those w
 Yes,
 
 [01:13:25] Rupert Sheldrake:  
-So but in in fifth, so only fifteen percent did it fail. If you add in all the results together, including the ones where it failed, you still get a hugely significant overall positive effect.
+So but in in fifth, so only 15% did it fail. If you add in all the results together, including the ones where it failed, you still get a hugely significant overall positive effect.
 
 [01:13:38] Art Bell:  
 And that's and you believe that is telepathy.

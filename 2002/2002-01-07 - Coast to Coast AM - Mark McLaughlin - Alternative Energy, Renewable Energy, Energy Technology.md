@@ -188,7 +188,7 @@ I would not.
 You wouldn't. You wouldn't contact it.
 
 [00:25:53] Caller 4:  
-The average human, 99 percent of humans, are not ready.
+The average human, 99% of humans, are not ready.
 
 [00:25:58] Art Bell:  
 Uh-huh. I appreciate the call, sir. Thank you. Probably a Brookings boy. East of the Rockies, you're on the air. Hello. Hello. Hello. Turn your radio off, please. All right. That's good. Now you're on the air.
@@ -326,7 +326,7 @@ One thing I tried to do, I used this feature that's called rub. It's like a smea
 It's rub. Yes, I know. And
 
 [00:32:19] Caller 7 (Ron):  
-And I put it on its lowest setting, you know, like one percent.
+And I put it on its lowest setting, you know, like 1%.
 
 [00:32:24] Art Bell:  
 Barely rubbing.
@@ -812,7 +812,7 @@ Yeah, and after that, it just kind of ramps down slow. It's not like going to fa
 What'll happen to prices?
 
 [01:01:06] Mark McLaughlin:  
-Slowly go up, of course. But it's where who has exportable oil. That's the key. If you can produce enough oil for yourself, hey, that's all well and good. But Asia doesn't have any oil. They're going to need it from somewhere. The U.S. We suck up. We have four percent of the population of the world. We suck up twenty-five percent of the oil, and you know, bring China in, Asia in, and who's going to have it? The politically volatile Persian Gulf. That's where the oil is. The conventional, easily accessible, inexpensive oil in the next couple of decades is going to be primarily located in the Persian Gulf.
+Slowly go up, of course. But it's where who has exportable oil. That's the key. If you can produce enough oil for yourself, hey, that's all well and good. But Asia doesn't have any oil. They're going to need it from somewhere. The U.S. We suck up. We have 4% of the population of the world. We suck up 25% of the oil, and you know, bring China in, Asia in, and who's going to have it? The politically volatile Persian Gulf. That's where the oil is. The conventional, easily accessible, inexpensive oil in the next couple of decades is going to be primarily located in the Persian Gulf.
 
 [01:01:48] Art Bell:  
 Well, they seem to have mixed feelings about whether they want us to have it.
@@ -1406,7 +1406,7 @@ Yeah, I do. I think it's going to happen in very in the just the way it is now. 
 Yes.
 
 [01:30:26] Mark McLaughlin:  
-Right now, the U.S. gets less than one percent of its energy electricity. We're talking about electricity from non hydro sources, meaning let's talk about wind power, solar power, this and the other. Less than one percent. In his plan, by 2020, the U.S. will be generating Renewables will be non-hydro renewables will be generating two percent, and I had to write a critique for our outfit for that, and I opened my critique saying, you know what, it's a very pragmatic plan, I mean, but some of that's unacceptable, and that's one of them, I believe. You know, I just think that that's just, I don't know, it's just not willing to address the issues, and I know, if- but if you just want to talk about the money, then geez, I mean, what are we, you know? Is it all just money?
+Right now, the U.S. gets less than 1% of its energy electricity. We're talking about electricity from non hydro sources, meaning let's talk about wind power, solar power, this and the other. Less than 1%. In his plan, by 2020, the U.S. will be generating Renewables will be non-hydro renewables will be generating 2%, and I had to write a critique for our outfit for that, and I opened my critique saying, you know what, it's a very pragmatic plan, I mean, but some of that's unacceptable, and that's one of them, I believe. You know, I just think that that's just, I don't know, it's just not willing to address the issues, and I know, if- but if you just want to talk about the money, then geez, I mean, what are we, you know? Is it all just money?
 
 [01:31:18] Art Bell:  
 We are what we are.
@@ -1682,7 +1682,7 @@ No, but also California was kind of a special case, and I do want to make one mi
 Well, okay, then it was the spring. I mean, what I'm saying is, temperatures really began going through the roof, and that's when the big strain hit. I remember that much anyway. Yeah, temperatures were incredible, and so I'm asking: number one, is it going to happen again?
 
 [01:42:13] Mark McLaughlin:  
-It can, yes, but several things have changed. One of them is, first of all, conservation in the state of California anyway was tremendous. It was like 12 or 15 percent. I think David, Governor Davis, asked for 8 percent,
+It can, yes, but several things have changed. One of them is, first of all, conservation in the state of California anyway was tremendous. It was like 12 or 15%. I think David, Governor Davis, asked for 8%,
 
 [01:42:31] Art Bell:  
 Right,

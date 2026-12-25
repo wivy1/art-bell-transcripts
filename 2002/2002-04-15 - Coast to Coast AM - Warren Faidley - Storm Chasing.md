@@ -680,7 +680,7 @@ I live over here on Yucca Terrace.
 In Pahrump.
 
 [00:43:45] Caller 13:  
-Right. Okay. And it took about twenty percent of my roof. I have a tile roof.
+Right. Okay. And it took about 20% of my roof. I have a tile roof.
 
 [00:43:51] Art Bell:  
 Sorry.

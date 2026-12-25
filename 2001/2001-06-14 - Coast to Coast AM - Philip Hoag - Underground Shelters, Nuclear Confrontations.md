@@ -191,7 +191,7 @@ No, don't you? You don't get rid of the gravity. The gravity of the first one, t
 Do you really think this is a good idea?
 
 [00:29:52] Caller 3 (Dan):  
-We've got to do it. The sun is going to get two to three percent brighter within a year.
+We've got to do it. The sun is going to get 2 to 3% brighter within a year.
 
 [00:29:59] Art Bell:  
 Oh, you think so, huh?

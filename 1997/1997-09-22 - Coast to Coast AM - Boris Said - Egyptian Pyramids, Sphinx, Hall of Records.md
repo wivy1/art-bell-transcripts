@@ -1010,7 +1010,7 @@ Really?
 It says, Fox shall have complete prior business and creative control and approval over all elements of each program ordered hereunder, including, without limitation, the script development, the material, all versions thereof, titles of the program, casting, producer, director, composer, host, writer, story editor, replacements for any such personnel, music, use and selection of film clips, still photographs, and it goes on for a paragraph.
 
 [01:46:25] Art Bell:  
-My God, so they were taking it all, and this was of something that you had already ninety percent finished the shooting on.
+My God, so they were taking it all, and this was of something that you had already 90% finished the shooting on.
 
 [01:46:32] Boris Said:  
 The only thing we didn't have was the host.

@@ -2348,7 +2348,7 @@ Oh, yes, yes, definitely.
 How frequently does a visual manifestation accompany an EVP?
 
 [02:28:32] Brendan Cook:  
-Very rare. It's extremely rare to capture both at the same time. Not even ten percent.
+Very rare. It's extremely rare to capture both at the same time. Not even 10%.
 
 [02:28:39] Art Bell:  
 Is it your view it takes more energy to produce both? Is it all a matter of energy, do you think? Or

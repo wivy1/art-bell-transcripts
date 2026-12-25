@@ -1124,7 +1124,7 @@ Well, that that first of all, that's pretty big if.
 Well, you know, they were importing people from all over the country into Iowa, so Pat held his own, in my opinion. Most of those people that
 
 [01:37:10] Art Bell:  
-Oh, I don't disagree. I mean, look, I think it was nineteen percent, wasn't it? That's a damn good showing.
+Oh, I don't disagree. I mean, look, I think it was 19%, wasn't it? That's a damn good showing.
 
 [01:37:14] Caller 15 (Radio Free Oklahoma):  
 Right, and even on Meet the Press, one of the guys said that you know most of the people that voted for Buchanan were Iowans, so you know he held his own.
@@ -2781,7 +2781,7 @@ No, he's too radical, Art. He's too radical. He's intelligent, but but his ideas
 No, he isn't.
 
 [02:51:23] Caller 39 (Doctor Democrat):  
-And that's why he can't get elected. The people know what he stands for. I mean, he pioneered the contract, and the guy who pioneered the contract has a approval rating of thirty percent. Something's wrong. I mean, the people don't like him, and so it's either his philosophy or it's his personality, and I think it's a little bit of both.
+And that's why he can't get elected. The people know what he stands for. I mean, he pioneered the contract, and the guy who pioneered the contract has a approval rating of 30%. Something's wrong. I mean, the people don't like him, and so it's either his philosophy or it's his personality, and I think it's a little bit of both.
 
 [02:51:43] Art Bell:  
 Why do you think that the congressional rating for the Democrat Congress before we changed it around was even lower than that?

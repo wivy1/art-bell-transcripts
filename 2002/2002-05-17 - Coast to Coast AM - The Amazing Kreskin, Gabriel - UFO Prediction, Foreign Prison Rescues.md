@@ -698,7 +698,7 @@ Well, the idea of me gets mentioned. The idea of somebody like that existing, an
 What do you think the average longevity for somebody in your business is? I mean, like, how many years can you do this before you get yourself killed?
 
 [00:57:03] Gabriel:  
-Well, there's a more than a fifty percent chance that you won't come back from your first mission.
+Well, there's a more than a 50% chance that you won't come back from your first mission.
 
 [00:57:10] Art Bell:  
 Really?
@@ -782,10 +782,10 @@ Unless you're a somebody, there's a good chance you're screwed. And then you get
 How, take Peru for example. How corrupt is law enforcement in Peru compared to, say, America?
 
 [00:59:31] Gabriel:  
-I know that 10 to 15 percent of their own police officers are annually convicted of racketeering and such like that off of their own people.
+I know that 10 to 15% of their own police officers are annually convicted of racketeering and such like that off of their own people.
 
 [00:59:42] Art Bell:  
-10 to 15 percent. Huh. So-
+10 to 15%. Huh. So-
 
 [00:59:47] Gabriel:  
 And then they get reinstated.
@@ -1907,7 +1907,7 @@ A bolt cutter, yeah, that would do it,
 Or something to that effect.
 
 [01:53:16] Art Bell:  
-So get creative. Most people, probably ninety-nine percent of everybody in the situation with a bolt cutter over a part of their body,
+So get creative. Most people, probably 99% of everybody in the situation with a bolt cutter over a part of their body,
 
 [01:53:27] Gabriel:  
 Particular anatomy.

@@ -1055,7 +1055,7 @@ But it is there is going to be a God. There is going to be love, and I, you know
 Okay, I'm with you, but I mean there are a lot of well, for example, there are religions that suggest if you are not baptized in a specific way, you're going to hell. Now that's a good specific example for you. I happen to believe that's a bunch of baloney. That if you've been a good person and if your life review goes well, you're probably going to have the white light and whatever all awaits on the other side that is good.
 
 [01:34:08] Jeffrey Long:  
-Yeah, and you know, in the white light and the you know a positive, if you will, experience occurs in 97, 98 percent of the people would have this, and so it's certainly very unusual if people have a frightening near death experience.
+Yeah, and you know, in the white light and the you know a positive, if you will, experience occurs in 97, 98% of the people would have this, and so it's certainly very unusual if people have a frightening near death experience.
 
 [01:34:21] Art Bell:  
 But not unheard of.

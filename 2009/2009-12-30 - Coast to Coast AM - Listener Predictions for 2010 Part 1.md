@@ -1702,7 +1702,7 @@ Wait a minute. Wait a minute. Two thirds of the population.
 I think I don't know if I. That's what I. I'm getting. I. I don't think it's going to be that much, but that's what I'm getting.
 
 [01:51:29] Art Bell:  
-That would be incredible. I mean, they even the biggest estimates think only about 15 percent. I believe, right?
+That would be incredible. I mean, they even the biggest estimates think only about 15%. I believe, right?
 
 [01:51:35] Caller 37 (Melanie):  
 Yeah. That. Yeah. That's what I thought. I don't know. But I don't know how viable that is. But what I do think is that like, however many people start coming out, it'll be a big deal, and because of this, there's going to be a lot, like a huge resurgence in violence towards homosexuals.

@@ -85,7 +85,7 @@ Oh my word!
 Yeah.
 
 [00:08:53] Art Bell:  
-Oh my word! Forty percent.
+Oh my word! 40%.
 
 [00:08:55] Albert Taylor:  
 Yeah. I think it's- You know what-

@@ -26,7 +26,7 @@ That's absolutely true.
 It is true.
 
 [00:02:16] Noam Mohr:  
-Yes, and at the rate it's going, it's losing eight percent of its area each decade. At current trends, the Arctic ice cap will be gone entirely in 2060, and this is beyond anything that we've seen or we've recorded.
+Yes, and at the rate it's going, it's losing 8% of its area each decade. At current trends, the Arctic ice cap will be gone entirely in 2060, and this is beyond anything that we've seen or we've recorded.
 
 [00:02:32] Art Bell:  
 Now, it was Mr. Zimmerman's position, Noam, that well, you know, this comes and goes. If you look back, why there was more ice and then less, and more and less, and so this is not any unusual trend.
@@ -215,7 +215,7 @@ Noam, if we don't make any change in either our energy policies or any change in
 Well, I think really tragic things are already happening, and we saw the hurricanes in Hurricane Katrina in a record hurricane season as an example of the kinds of things to expect in the future.
 
 [00:20:06] Art Bell:  
-Welcome back, Noam. Here's a question for you. Also, this whole effect that's going on, Noam, appears to be even bigger than just emissions and our atmosphere. It looks like scientists are beginning to measure changes in ocean currents. For example, they're beginning to splinter and slow, and there's fear now that they may even stop. I heard something about a forty percent reduction. Well, we're talking about ocean currents here that keep Europe warm, and you know, if they should stop, Europe will freeze. So, if you look at the bigger environmental picture, is that part of it too?
+Welcome back, Noam. Here's a question for you. Also, this whole effect that's going on, Noam, appears to be even bigger than just emissions and our atmosphere. It looks like scientists are beginning to measure changes in ocean currents. For example, they're beginning to splinter and slow, and there's fear now that they may even stop. I heard something about a 40% reduction. Well, we're talking about ocean currents here that keep Europe warm, and you know, if they should stop, Europe will freeze. So, if you look at the bigger environmental picture, is that part of it too?
 
 [00:20:48] Noam Mohr:  
 Well, certainly, there are all sorts of potentials for dramatic changes. If the current was to stop, that brought warm temperatures to Europe, it would have an extreme effect, bringing Europe into a climate similar to Canada, and while it's certainly not clear whether that actually will happen or not, the signs are there that this is a big fear. But I think that the key for people to have when they hear about these stories is what can we do about it. I really think that the focus should be on what our response should be because people have been hearing about global warming for a long time now.
@@ -1448,7 +1448,7 @@ I was wondering if the missing mass or dark matter could be the gravity bleeding
 Okay, we haven't talked about dark matter. It's interesting question.
 
 [01:56:00] Lisa Randall:  
-Right, and it's a very interesting question in the context of these theories because, after all, if electromagnetism is stuck on our brane, if it's only in our location in the extra dimension, anything else that has energy or mass is dark because it does not interact with electromagnetism, so it is quite conceivable that there is a lot of dark stuff out there. And I just want to point out that there are two different problems we have now in terms of the energy of our universe. There's dark matter and dark energy. Dark matter is stuff that's carried by particles, so it's dark. It doesn't necessarily emit light, but it's still particles. It clumps, it gathers together, whatever. There's also something that's been discovered more recently called dark energy. Seventy percent of our universe is in dark energy.
+Right, and it's a very interesting question in the context of these theories because, after all, if electromagnetism is stuck on our brane, if it's only in our location in the extra dimension, anything else that has energy or mass is dark because it does not interact with electromagnetism, so it is quite conceivable that there is a lot of dark stuff out there. And I just want to point out that there are two different problems we have now in terms of the energy of our universe. There's dark matter and dark energy. Dark matter is stuff that's carried by particles, so it's dark. It doesn't necessarily emit light, but it's still particles. It clumps, it gathers together, whatever. There's also something that's been discovered more recently called dark energy. 70% of our universe is in dark energy.
 
 [01:56:45] Art Bell:  
 Really.

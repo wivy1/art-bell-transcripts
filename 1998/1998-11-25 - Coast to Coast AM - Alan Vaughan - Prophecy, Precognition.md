@@ -754,7 +754,7 @@ Oh, yeah,
 Yes, okay, and many, many others. And some of them have had amazing records of accuracy. Others somewhat less amazing. Some seem to have a sort of a string of, I won't say lucky, but accurate predictions, and then suddenly they begin to go sour. I noticed. But you seem to have held up over many, many, many years.
 
 [00:56:09] Alan Vaughan:  
-Yeah. Well, I published a series of predictions in 1993 in Fate magazine, and over 70 percent of those have come true.
+Yeah. Well, I published a series of predictions in 1993 in Fate magazine, and over 70% of those have come true.
 
 [00:56:16] Art Bell:  
 My word. So the first question is, how do these things come to you? I interviewed Edgar Cayce's son, and so I know quite a bit about that.
@@ -1090,7 +1090,7 @@ Well, of course, you can hypnotize them.
 It's a thought. It's really a thought. All right, doctor, hold on just one moment, and we're going to take a break here at the top of the hour, and we'll be right back. Soon we'll get to the phones, but the doctor has a prediction coming for California that you're going to need to hear about. In fact, we're going to pick his brain about predictions. We will be right back.
 
 [01:28:17] Art Bell:  
-Doctor Alan Vaughan, the only living person profiled in the new book " Visions of Nostradamus and Other Prophets." Now, Doctor Vaughan is documented to be the most successful predictor in the world alive today, and this is all documented by the Central Premonitions Registry, an organization run by a New York Times staffer, 1968 through 1988, and again out of 3,500 people from 28 countries who registered predictions. He was judged as having the greatest number of detailed predictions come true. In fact, 54 percent, the next closest out of all those, only 10 percent accuracy. In a moment, we're going to ask what's coming.
+Doctor Alan Vaughan, the only living person profiled in the new book " Visions of Nostradamus and Other Prophets." Now, Doctor Vaughan is documented to be the most successful predictor in the world alive today, and this is all documented by the Central Premonitions Registry, an organization run by a New York Times staffer, 1968 through 1988, and again out of 3,500 people from 28 countries who registered predictions. He was judged as having the greatest number of detailed predictions come true. In fact, 54%, the next closest out of all those, only 10% accuracy. In a moment, we're going to ask what's coming.
 
 [01:31:08] Art Bell:  
 Once again, here is Dr. Alan Vaughan. Dr. Vaughan, would it be? Do you object to the title of prophet?

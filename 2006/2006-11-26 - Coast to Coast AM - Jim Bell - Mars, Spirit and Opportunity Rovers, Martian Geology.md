@@ -1211,7 +1211,7 @@ If you would refresh the coasttocoastam.com site very quickly,
 Okay.
 
 [02:27:44] Art Bell:  
-You will find something that says Mars humanoid skull question mark in the same place we had the other link, and if you quickly click on that, and then come down first, you're going to see a hundred percent picture. In other words, full resolution.
+You will find something that says Mars humanoid skull question mark in the same place we had the other link, and if you quickly click on that, and then come down first, you're going to see a 100% picture. In other words, full resolution.
 
 [02:28:02] Jim Bell:  
 Okay.

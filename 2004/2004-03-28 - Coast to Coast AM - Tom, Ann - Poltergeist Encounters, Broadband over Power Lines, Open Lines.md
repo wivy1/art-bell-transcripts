@@ -920,7 +920,7 @@ Ah, but emotionally, this has turned my life upside down.
 How so?
 
 [01:00:03] Caller 4 (Michael):  
-Well, the statistic that he brought up-he said there are 268,000 children that are the victims of these monsters in the United States every year. He said that 10 percent of the children that are abducted in the United States end up in overseas sex slave markets.
+Well, the statistic that he brought up-he said there are 268,000 children that are the victims of these monsters in the United States every year. He said that 10% of the children that are abducted in the United States end up in overseas sex slave markets.
 
 [01:00:32] Art Bell:  
 Yeah.

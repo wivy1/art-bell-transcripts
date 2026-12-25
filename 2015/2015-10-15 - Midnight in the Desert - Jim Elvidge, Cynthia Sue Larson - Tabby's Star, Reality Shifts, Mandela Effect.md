@@ -168,7 +168,7 @@ Wait a minute, let me- I'm sorry. Let me back up to what you just said. You said
 Well, because of global warming, because of what we've done to the oceans. Maybe man-made, maybe not. But one way or another, so many species and subspecies have gone extinct that people are talking about this as this time period as the beginning of another great extinction.
 
 [00:18:25] Art Bell:  
-Okay, and this I agree a hundred percent with you. Everything you just said, but I thought it related somehow to the concept of a Dyson sphere.
+Okay, and this I agree 100% with you. Everything you just said, but I thought it related somehow to the concept of a Dyson sphere.
 
 [00:18:33] Jim Elvidge:  
 No, the point I was just trying to make here is that you know I think that the idea of harnessing all energy is similar to the idea of harnessing all the resources of the world, and that mentality may be what has led to some of the problems that we're having.
@@ -552,7 +552,7 @@ Right.
 And you are actually researching something you call the Mandela effect. Am I right?
 
 [01:00:45] Cynthia Sue Larson:  
-Right. Well, it's I've been calling it the alive again phenomena before the term Mandela effect became quite popularized, and because I like you, I've been noticing sometimes people, or in my case, a cat had passed away, and then the cat was alive again. So it could be a celebrity. In the case of Nelson Mandela, what's really interesting about the Nelson Mandela situation is that we this year 2015 have reached kind of a tipping point where there are something like maybe about 30 percent of the people asked, "Do you remember Nelson Mandela passed away when he was still incarcerated?" About 30 percent of the people believe that they do remember that, and then you the best way to ask these questions, of course, is to ask when did a person die without tilting it one way or the other.
+Right. Well, it's I've been calling it the alive again phenomena before the term Mandela effect became quite popularized, and because I like you, I've been noticing sometimes people, or in my case, a cat had passed away, and then the cat was alive again. So it could be a celebrity. In the case of Nelson Mandela, what's really interesting about the Nelson Mandela situation is that we this year 2015 have reached kind of a tipping point where there are something like maybe about 30% of the people asked, "Do you remember Nelson Mandela passed away when he was still incarcerated?" About 30% of the people believe that they do remember that, and then you the best way to ask these questions, of course, is to ask when did a person die without tilting it one way or the other.
 
 [01:01:39] Art Bell:  
 Right, but no, you're correct. Now, you said 30%. What could possibly affect everybody in such a mass, seemingly time shifting or twisting? I don't even know how to put it- way? What are we talking about here?

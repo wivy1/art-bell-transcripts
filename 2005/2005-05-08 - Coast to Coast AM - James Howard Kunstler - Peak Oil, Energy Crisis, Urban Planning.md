@@ -84,7 +84,7 @@ Yes.
 And I heard on Democracy Now!, they reported that the oil companies, like I guess ExxonMobil, I'm not sure, but they were 44% profit in the past-
 
 [00:24:52] Art Bell:  
-A 44 percent profit.
+A 44% profit.
 
 [00:24:55] Caller 2 (Steve):  
 I mean, isn't that against the law? The price gouging on the water during the L.A. riots was $4 a gallon, and these guys got in trouble for selling the water for $4 a gallon.

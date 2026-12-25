@@ -1288,7 +1288,7 @@ In animal models, they've grown over a third of an animal's damaged heart back.
 My God.
 
 [01:41:57] Ronald Klatz:  
-Over 30 percent. In humans, I believe the number is about 10 percent of the tissue was regenerated, but that was enough to change the person's experience from having angina or chest pain almost all the time, difficulty breathing almost all the time, unable to even raise her arms over her head, to being able to walk without assistance for over a block, and to perform all activities of daily living without hardly any pain at all.
+Over 30%. In humans, I believe the number is about 10% of the tissue was regenerated, but that was enough to change the person's experience from having angina or chest pain almost all the time, difficulty breathing almost all the time, unable to even raise her arms over her head, to being able to walk without assistance for over a block, and to perform all activities of daily living without hardly any pain at all.
 
 [01:42:28] Art Bell:  
 Why, doctor, do you think that so far there's a disparity between what's happened in the lab and in humans?
@@ -1300,7 +1300,7 @@ Well, we're just early on in this technology. Also, it's easier, and you oftenti
 Gotcha.
 
 [01:43:11] Ronald Klatz:  
-But 10 percent of heart tissue in humans at this early stage is tremendous. Now realize we've also reversed diabetes.
+But 10% of heart tissue in humans at this early stage is tremendous. Now realize we've also reversed diabetes.
 
 [01:43:18] Art Bell:  
 Reversed it.

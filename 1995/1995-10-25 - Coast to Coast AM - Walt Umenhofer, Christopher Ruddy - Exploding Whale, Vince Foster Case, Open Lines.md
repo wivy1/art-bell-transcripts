@@ -104,7 +104,7 @@ Yeah, somebody had ripped off the the whole jaw.
 So it was a mutilated twenty-ton whale.
 
 [00:11:57] Walt Umenhofer:  
-So we kind of stood around there and chatted around there, and they had the people there from the highway department, and we were all kind of talking together. And you know, I said, "Well, what are you going to do?" And this fellow from the highway department, he says, "Well, I'm going to blow it up." I thought, "Well, you know, okay, not a problem." So we stood there a while longer, and all of a sudden, this Caterpillar tractor come rumbling down across the sand with a huge bucket on the front of it, and in this bucket with twenty cases of sixty percent powder.
+So we kind of stood around there and chatted around there, and they had the people there from the highway department, and we were all kind of talking together. And you know, I said, "Well, what are you going to do?" And this fellow from the highway department, he says, "Well, I'm going to blow it up." I thought, "Well, you know, okay, not a problem." So we stood there a while longer, and all of a sudden, this Caterpillar tractor come rumbling down across the sand with a huge bucket on the front of it, and in this bucket with twenty cases of 60% powder.
 
 [00:12:29] Art Bell:  
 Mm.

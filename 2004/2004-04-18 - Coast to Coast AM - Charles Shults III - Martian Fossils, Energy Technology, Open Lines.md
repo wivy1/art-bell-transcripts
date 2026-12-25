@@ -2042,7 +2042,7 @@ So that means you need a million square meters. Well, that's a kilometer on each
 No, although I think even with current, do you know where we are currently? At what percentage can a spacecraft of efficiency can a spacecraft panel collect now? You know, pretty high, isn't it?
 
 [02:38:11] Caller 12:  
-Thirty percent now, with
+30% now, with
 
 [02:38:13] Art Bell:  
 You're talking about in orbit.

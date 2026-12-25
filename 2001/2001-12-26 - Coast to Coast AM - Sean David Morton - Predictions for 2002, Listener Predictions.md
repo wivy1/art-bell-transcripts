@@ -584,13 +584,13 @@ I have a prediction for you.
 It would be number ten.
 
 [00:37:55] Caller 10 (Gary):  
-Number ten. Okay, great. I predict that the S&P 500 will have a very good year. It'll be up more than 20 percent, and it's based on previously in my life I've made other predictions about pictures in newspapers and things that you know have happened.
+Number ten. Okay, great. I predict that the S&P 500 will have a very good year. It'll be up more than 20%, and it's based on previously in my life I've made other predictions about pictures in newspapers and things that you know have happened.
 
 [00:38:11] Art Bell:  
 Did you say 25 percent?
 
 [00:38:14] Caller 10 (Gary):  
-It'll be up more than 20 percent. It'll be well over 20 percent. The S&P 500.
+It'll be up more than 20%. It'll be well over 20%. The S&P 500.
 
 [00:38:20] Art Bell:  
 All right.

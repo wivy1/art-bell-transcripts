@@ -434,7 +434,7 @@ Other possibilities: there could be really gross deformities. Child could be dea
 Right.
 
 [00:31:33] David Adair:  
-There's a possibility that a child could develop to a level that you may have a problem with. You know, come back with an IQ into the thousands, maybe using 50, 60, 80 percent of the brain power, which might be a little of a problem for us because the child may not have some different ideas and may not interface with society.
+There's a possibility that a child could develop to a level that you may have a problem with. You know, come back with an IQ into the thousands, maybe using 50, 60, 80% of the brain power, which might be a little of a problem for us because the child may not have some different ideas and may not interface with society.
 
 [00:31:53] Art Bell:  
 Well, there's a very basic question that would have to be answered if you that is, if you had a child and then an adult with an IQ in the thousands, whether it would even come back.

@@ -143,7 +143,7 @@ Many of them were. Yes.
 They were.
 
 [00:14:13] Joyce Riley:  
-The majority of them were. Now, there's a whole lot of problems associated with the anthrax, and they have never been able to say that the anthrax did not cause the disease. So we need to start taking care of one problem before we create another one. Now, in the L.A. Times, they made the statement that only 0.2 percent of the people reported any problems after receiving the anthrax vaccine. Well, I have their own study right here in front of me, which I'll be glad to make available, and it says that out of the survey that they did, and I'm talking about the Senate Veterans Committee, they had 43 percent of the Gulf War veterans reporting immediate side effects with anthrax.
+The majority of them were. Now, there's a whole lot of problems associated with the anthrax, and they have never been able to say that the anthrax did not cause the disease. So we need to start taking care of one problem before we create another one. Now, in the L.A. Times, they made the statement that only 0.2% of the people reported any problems after receiving the anthrax vaccine. Well, I have their own study right here in front of me, which I'll be glad to make available, and it says that out of the survey that they did, and I'm talking about the Senate Veterans Committee, they had 43% of the Gulf War veterans reporting immediate side effects with anthrax.
 
 [00:14:54] Art Bell:  
 Well, take a middle figure. If 20 percent were affected, and the number was 1.4 million. Somebody out there can do the math. Seems to me that'd be an awful lot of sick folks.

@@ -478,7 +478,7 @@ But yet it was there. It was anchored above the ground.
 I mean, yeah, that's what you said, anchored, which is an interesting way to put it. I, you know, I would have said floating, but you're saying anchored.
 
 [00:46:55] Jonathan Reed:  
-Yeah, stationary, a hundred percent stationary.
+Yeah, stationary, 100% stationary.
 
 [00:46:58] Art Bell:  
 When you crashed into it, you didn't budge it.

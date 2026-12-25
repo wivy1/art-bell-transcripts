@@ -1540,7 +1540,7 @@ Yes, I would.
 [01:32:39] Richard C. Hoagland:  
 It's the High-Speed Photometer and its onboard computer. That was the instrument that was changed out when they put in the so-called COSTAR optics to effect the, quote, repair. They sacrificed one instrument, and it just happened to be the photometer, which would have been used to detect the laser signal. They then brought it down to Earth.
 
-All right. Now remember, the astronauts in my scenario know nothing. Ninety-nine percent of NASA know nothing because what they're doing is they're looking at computer readouts to say the mirror is flawed. What if there is a program? Remember our mad programmer over in the corner?
+All right. Now remember, the astronauts in my scenario know nothing. 99% of NASA know nothing because what they're doing is they're looking at computer readouts to say the mirror is flawed. What if there is a program? Remember our mad programmer over in the corner?
 
 [01:33:15] Art Bell:  
 Oh yes.
@@ -1921,7 +1921,7 @@ Naturally.
 [01:48:54] Richard C. Hoagland:  
 To land near the city, near the face, near the pyramids, and boy, would I mean the American people deserve that? Would that give? And that would be the acid test, right?
 
-And since the NASA scientists and engineers involved agree that ninety percent of the mission is engineering, that is testing whether the robot will even work. You can land it anywhere. You don't have to land it at the place they've chosen. You could land it at Cydonia, and it still would be a valid test of the engineering of getting it down, of crumpling it out of the spacecraft, etc.
+And since the NASA scientists and engineers involved agree that 90% of the mission is engineering, that is testing whether the robot will even work. You can land it anywhere. You don't have to land it at the place they've chosen. You could land it at Cydonia, and it still would be a valid test of the engineering of getting it down, of crumpling it out of the spacecraft, etc.
 
 [01:49:22] Art Bell:  
 All right. Well, let me guess, Richard. They don't want to land at Cydonia.

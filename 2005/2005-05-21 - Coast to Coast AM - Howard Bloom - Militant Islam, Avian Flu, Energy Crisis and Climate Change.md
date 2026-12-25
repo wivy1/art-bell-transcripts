@@ -823,7 +823,7 @@ So it's your view that America, as we know it, would not survive.
 There's a reason because it is widely said in the Islamic, the militant Islamic community, because as it get again, there is a democratic Islamic community emerging, but in the Islamic militant community, is widely said that God promised us two things. He promised us Constantinople, and he promised us Rome. He made us wait seven hundred years before he gave us Constantinople, and now he is about. He has made us wait again. That now, if we are patient, he will give us Rome. Now, Constantinople means all of Eastern Europe and all of Asia Minor, all of that which was part of the Eastern Roman Empire controlled from Constantinople, and that's Byzantium. That's Constantinople. They got that in 1453 when they finally toppled Byzantium. That's seven hundred years after Islam had begun its conquests.
 
 [01:13:20] Art Bell:  
-Well, Howard, despite the small examples of you know demonstration for democracy, Saul in Chico, California says, "Yep, the democracy spreading your guest is talking about is working just great in Iraq and Afghanistan. Your guest is 100 percent unadulterated you-know-what."
+Well, Howard, despite the small examples of you know demonstration for democracy, Saul in Chico, California says, "Yep, the democracy spreading your guest is talking about is working just great in Iraq and Afghanistan. Your guest is 100% unadulterated you-know-what."
 
 [01:13:40] Howard Bloom:  
 Right. Well, my hopes. I gave a public talk last week, and I was very hopeful about Islamic democracy because I would love to see it, Art. I would absolutely love to see it. I don't want this.
@@ -844,7 +844,7 @@ Well, no.
 How much of a is there really that line? Is there a line there, or is it beginning to blur? Is-
 
 [01:14:49] Howard Bloom:  
-Well, you're right. Islamic militancy, according to some of my Islamic friends, is mainstream Islam. And according to some of my Islamic friends, Islamic democratic movements are the fringes, but we have to root for the fringes, and we also have to be realistic. When I said to one of my Islamic friends, "If even five percent of the or ten percent of the world's population, the world's Muslim population, were militant, that would be more than all of the people in Germany, Britain, and France combined in the days of World War II, in the days of the Nazis," and he said, "Ten percent? Are you kidding me?" And I wondered, had I gotten the figure too high? Should it be down to five percent? He said, "It's 70% at least."
+Well, you're right. Islamic militancy, according to some of my Islamic friends, is mainstream Islam. And according to some of my Islamic friends, Islamic democratic movements are the fringes, but we have to root for the fringes, and we also have to be realistic. When I said to one of my Islamic friends, "If even 5% of the or 10% of the world's population, the world's Muslim population, were militant, that would be more than all of the people in Germany, Britain, and France combined in the days of World War II, in the days of the Nazis," and he said, "10%? Are you kidding me?" And I wondered, had I gotten the figure too high? Should it be down to 5%? He said, "It's 70% at least."
 
 [01:15:37] Art Bell:  
 This is what I'm unsure about. Do you really believe that 70%?
@@ -1044,7 +1044,7 @@ We can count-
 Many.
 
 [01:38:28] Howard Bloom:  
-Yes, 148. That's just the ones we can count, Art. And our science is very incomplete. There are probably far, far more. Of those 148 mass extinctions, six have been have wiped out up to 95 percent of the species on this planet. And have they been man made, or have they been made by nature?
+Yes, 148. That's just the ones we can count, Art. And our science is very incomplete. There are probably far, far more. Of those 148 mass extinctions, six have been have wiped out up to 95% of the species on this planet. And have they been man made, or have they been made by nature?
 
 [01:38:47] Art Bell:  
 Well, there's never been an opportunity until now for a man made one.
@@ -1218,7 +1218,7 @@ No, and it doesn't seem that way to me either. And I really think these alternat
 And it's the one thing he was really right about.
 
 [01:55:26] Howard Bloom:  
-Oh, he was so right; it was ridiculous. And guess under whom? Well, I shouldn't be asking all these questions. I'm supposed to be the guest. But the fact is that under his watch, these enormous wind turbines were developed. Wind turbine technology. Now, guess where we get all of our wind turbines these days for wind farms? We get them from Denmark. We get them from Scandinavia. Why? Because Ronald Reagan pulled the money out of these alternative energy explorations. If this guy who's just invented a spray-on solar stuff is for real, and he does come from a legitimate scientific source, then we've had a problem because our solar cells, up till now, including the one that powered Helios, that giant airship that I was talking about, only operated about six percent efficiency. They only squeeze about six percent of the sun's light into energy.
+Oh, he was so right; it was ridiculous. And guess under whom? Well, I shouldn't be asking all these questions. I'm supposed to be the guest. But the fact is that under his watch, these enormous wind turbines were developed. Wind turbine technology. Now, guess where we get all of our wind turbines these days for wind farms? We get them from Denmark. We get them from Scandinavia. Why? Because Ronald Reagan pulled the money out of these alternative energy explorations. If this guy who's just invented a spray-on solar stuff is for real, and he does come from a legitimate scientific source, then we've had a problem because our solar cells, up till now, including the one that powered Helios, that giant airship that I was talking about, only operated about 6% efficiency. They only squeeze about 6% of the sun's light into energy.
 
 [01:56:16] Art Bell:  
 That's right.
@@ -1647,7 +1647,7 @@ I think it's a very good idea. I was very skeptical about hydrogen power, becaus
 And my question is also, my feeling is that the hybrid vehicles that we're currently seeing now are at best a stopgap measure and at worst just a hoodwinking of us by the auto companies and the oil companies.
 
 [02:31:29] Howard Bloom:  
-Well, I tend to agree with you on that too, because it's going back to oil, and I would much rather see something that's produced by alternative energy. And your idea of using alternative energy to produce hydrogen, and then using hydrogen to produce to power cars and so in, well, actually the cells that we're using these days are not terribly efficient, as you know, but nonetheless, using fuel cells or using any other form of power that depends on, for example, solar or that depends on biomass, I'm all for it. I'm behind you a hundred percent.
+Well, I tend to agree with you on that too, because it's going back to oil, and I would much rather see something that's produced by alternative energy. And your idea of using alternative energy to produce hydrogen, and then using hydrogen to produce to power cars and so in, well, actually the cells that we're using these days are not terribly efficient, as you know, but nonetheless, using fuel cells or using any other form of power that depends on, for example, solar or that depends on biomass, I'm all for it. I'm behind you 100%.
 
 [02:32:00] Art Bell:  
 Well, you've certainly changed your opinion on hydrogen since we last did a show, Howard.
@@ -1713,7 +1713,7 @@ Yeah.
 I mean, it's not a big deal. I mean, the cruise missiles, I just they don't have the range, you know. I mean, if you're talking intercontinental,
 
 [02:37:31] Howard Bloom:  
-No, they only have a range of 135 miles. But when you've got 65 percent of the world's population living that distance away from the shoreline,
+No, they only have a range of 135 miles. But when you've got 65% of the world's population living that distance away from the shoreline,
 
 [02:37:38] Caller 17:  
 Right? But you know, it's going to have to come up. It can't go very far on the ocean without nuclear power. It's going to have to surface.

@@ -608,7 +608,7 @@ Yes, I unfortunately you know I found out my initial instinct was correct becaus
 Unfortunately,
 
 [00:46:31] Kevin Mitnick:  
-I was my hacking skills didn't help me uncover that it was him at the time. But I found out later, you know, that I was absolutely a hundred percent spot on.
+I was my hacking skills didn't help me uncover that it was him at the time. But I found out later, you know, that I was absolutely 100% spot on.
 
 [00:46:38] Art Bell:  
 Gotcha. All right, hold tight. All right, you're back on, Kevin.
@@ -1334,7 +1334,7 @@ Now, if you could, you if you could connect to the initial connection to the int
 Right.
 
 [01:37:55] Kevin Mitnick:  
-I think that's a hundred percent BS.
+I think that's 100% BS.
 
 [01:37:58] Art Bell:  
 Okay.
@@ -1415,7 +1415,7 @@ I see.
 So I'm not sure personally whether or not you know of any vulnerabilities in Apple Pay today.
 
 [01:42:00] Art Bell:  
-Okay. You do good work for companies, right? That is what you do, and I want to give you a chance to, you know, promote that. You have this ghost team, right? That claims have a hundred percent success rate of being able to penetrate any system using technology and any social engineering. You can use technology and social engineering. You can get into any system out there. How can it be a hundred percent?
+Okay. You do good work for companies, right? That is what you do, and I want to give you a chance to, you know, promote that. You have this ghost team, right? That claims have a 100% success rate of being able to penetrate any system using technology and any social engineering. You can use technology and social engineering. You can get into any system out there. How can it be 100%?
 
 [01:42:28] Kevin Mitnick:  
 Well, basically, there's different types of security tests that companies have us do. There's a network testing to look at, you know, what are they, you know, what network services they're exposing to the internet that could possibly be attacked. A company could have web applications like when you log on to, like Bank of America, for example, you're using a web application, right? And you know, so there's different types of security issues. When clients allow us to use social engineering, that means when we could try manipulating the humans that actually operate the computers.

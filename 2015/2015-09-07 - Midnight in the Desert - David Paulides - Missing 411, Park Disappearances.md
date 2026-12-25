@@ -229,7 +229,7 @@ If one runaway disappears from their house six times in a year, that's six diffe
 Okay, that's true.
 
 [00:18:58] David Paulides:  
-So it's a very skewed number. It's the it's only the number where it says suspicious unknown perpetrator, which is about 1.5 percent of all disappearances of missing people.
+So it's a very skewed number. It's the it's only the number where it says suspicious unknown perpetrator, which is about 1.5% of all disappearances of missing people.
 
 [00:19:11] Art Bell:  
 All right. Let's move on then to what makes these disappearances so puzzling.
@@ -313,7 +313,7 @@ So, if I could just back up a little bit, when when you talk about people who wa
 No, David, I'm with you. I mean, everything you've laid down leads me toward the paranormal. I'm trying to sort of back up and see if there's any other thing that might make sense. You know, a serial killer, of course, doesn't make sense, and there would be scents, and there would be tracks, and there would be a lot of things. So, you know, I'm with you. I'm just reaching,
 
 [00:31:12] David Paulides:  
-And and and that's logic. And when I tell a group of people, this is where everybody goes in that comfort place in your mind, trying to rationalize this away. And the first thing is, well, could it be a serial killer on the trail? Well, I live in Colorado, and I, I'm my guess is probably eighty percent of the people on the trail carry a gun. So I've never heard of somebody trying to abduct somebody on the trail because there'd be a firefight and there'd be dead people laying there.
+And and and that's logic. And when I tell a group of people, this is where everybody goes in that comfort place in your mind, trying to rationalize this away. And the first thing is, well, could it be a serial killer on the trail? Well, I live in Colorado, and I, I'm my guess is probably 80% of the people on the trail carry a gun. So I've never heard of somebody trying to abduct somebody on the trail because there'd be a firefight and there'd be dead people laying there.
 
 [00:31:40] Art Bell:  
 Very good point. Very good point.

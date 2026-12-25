@@ -766,7 +766,7 @@ Well, I'm only telling you know, you can shoot the messenger, but I'm just sayin
 Somebody dying of liver cancer doesn't want to hear that.
 
 [01:18:26] Charles Ostman:  
-I understand completely, Art. I'm with you 100 percent.
+I understand completely, Art. I'm with you 100%.
 
 [01:18:29] Art Bell:  
 You're saying it's possible now.

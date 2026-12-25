@@ -197,7 +197,7 @@ Most people are indoors watching television, or they have a microphone in front 
 for now,
 
 [00:26:12] Peter Davenport:  
-ninety-nine percent of the people are indoors, and even if they're out driving, they have a roof over their head.
+99% of the people are indoors, and even if they're out driving, they have a roof over their head.
 
 [00:26:19] Art Bell:  
 Well, and they're also trying to watch the road so as not to die.

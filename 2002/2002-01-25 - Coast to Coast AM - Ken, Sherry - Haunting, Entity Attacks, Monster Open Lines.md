@@ -992,7 +992,7 @@ Yes, I. I was so fed up with all the stress of it, and I just wanted it to be go
 Right.
 
 [00:55:16] Sherry:  
-This dog is like ninety-nine percent on, and.
+This dog is like 99% on, and.
 
 [00:55:19] Art Bell:  
 So you were just you were fed up.

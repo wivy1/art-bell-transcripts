@@ -29,7 +29,7 @@ Birds and the bees.
 Well, yeah, I have bees around my house. I live in Los Angeles, and we have a major amount of crows in the area, overpopulation, and we've been trying to get the agriculture department and call the media. We've watched them swallow a lot of the small birds, owls. So they just seem to be taking over. They're so overpopulated, but we don't know what to do. Maybe we could.
 
 [00:23:46] Art Bell:  
-You think it's birds eating birds? I mean, we're talking about significant reduction in population of the smaller birds. You know, like up to seventy percent.
+You think it's birds eating birds? I mean, we're talking about significant reduction in population of the smaller birds. You know, like up to 70%.
 
 [00:23:56] Caller 1:  
 Well, it is. It is the crow. It is the larger birds eating smaller birds. They're known to it, and they're so overpopulated. That one town in the U.S. a couple years back had such an overpopulation they had to I don't know what they did to get rid of them.
@@ -326,7 +326,7 @@ Hello, Art. I want to tell you four things for your retirement.
 Well, real quick.
 
 [00:38:49] Caller 10:  
-Okay, a common vehicle can go eighty miles on a gallon of straight gasoline. A common car can be converted to run off of water. If the U.S. really wanted to extend its fuel supply. It could be our gasoline could be mixed with fifty percent water. This is existing technology. And the other one slipped my mind. Oh, we could we can run our vehicles with current technology closed loop. The exhaust could go back into the intake. There's no need to test cars for emissions. It's all a scam.
+Okay, a common vehicle can go eighty miles on a gallon of straight gasoline. A common car can be converted to run off of water. If the U.S. really wanted to extend its fuel supply. It could be our gasoline could be mixed with 50% water. This is existing technology. And the other one slipped my mind. Oh, we could we can run our vehicles with current technology closed loop. The exhaust could go back into the intake. There's no need to test cars for emissions. It's all a scam.
 
 [00:39:22] Art Bell:  
 Do you have a car that does this?
@@ -1232,7 +1232,7 @@ Nothing.
 Nothing.
 
 [02:07:46] Charles R. Smith:  
-Nothing. A lot of chest thumping on all sides, but no action. Keep in mind, if you really wanted to hurt the Iranians, you'd only have to have one airstrike at a place where there's virtually no people. Kharg Island. You'd shut off literally all of their oil exports. Almost ninety percent of all the oil that leaves Iran goes out of Kharg Island.
+Nothing. A lot of chest thumping on all sides, but no action. Keep in mind, if you really wanted to hurt the Iranians, you'd only have to have one airstrike at a place where there's virtually no people. Kharg Island. You'd shut off literally all of their oil exports. Almost 90% of all the oil that leaves Iran goes out of Kharg Island.
 
 [02:08:10] Art Bell:  
 Okay, and if infiltration of terrorists and insurgents continues from Iran. You don't think into Iraq. You don't think we'll make any moves.
@@ -1241,7 +1241,7 @@ Okay, and if infiltration of terrorists and insurgents continues from Iran. You 
 The reverse is already in the case for the Iranians, and we've even seen some protests just recently. The Iranians are on a short fuse internally, and the ruling mullahs know that because of the way that they've treated their economy. They're going to be going from an oil exporting nation to an oil importing nation, probably in the next four to five years.
 
 [02:08:47] Art Bell:  
-Yeah, I heard the price of oil just went up by twenty five percent or something. Jeff in St. Louis, you are on with Charles.
+Yeah, I heard the price of oil just went up by 25% or something. Jeff in St. Louis, you are on with Charles.
 
 [02:08:54] Caller 13 (Jeff):  
 Thank you. It's a pleasure speaking with both of you tonight. I got two quick questions, and I'll take them off the one is what is the status of our laser missile defense system, and are we working on any orbital style type fighters for the future? And I'll take my answers off the air.
@@ -1433,7 +1433,7 @@ Oh yeah, and you're seeing a backlash as well as some movement. We just had the 
 Yeah, the pet food problem, Larry in Illinois. You're on with Charles Smith.
 
 [02:24:37] Caller 19 (Larry):  
-Good morning, Art. Good morning, Charles. I read the Cox report years ago, or the seventy percent you're allowed to read, and it was quite shocking. And the idea that there's 30% Americans cannot read is beyond belief. The Chinese are all about aggression; they're all about the military, their entire economy, their plans, their long-range plans. There's an incredible naivete afoot among people who think the Chinese will be nice if we just give them our blue jeans and McDonald's. I find this whole conversation incredible outside the context of this Cox report, a unanimous report by Congress that showed they've stolen most of the nuclear treasures under the Clinton administration, and the whole culture of the Chinese is all about aggression. Do you concur?
+Good morning, Art. Good morning, Charles. I read the Cox report years ago, or the 70% you're allowed to read, and it was quite shocking. And the idea that there's 30% Americans cannot read is beyond belief. The Chinese are all about aggression; they're all about the military, their entire economy, their plans, their long-range plans. There's an incredible naivete afoot among people who think the Chinese will be nice if we just give them our blue jeans and McDonald's. I find this whole conversation incredible outside the context of this Cox report, a unanimous report by Congress that showed they've stolen most of the nuclear treasures under the Clinton administration, and the whole culture of the Chinese is all about aggression. Do you concur?
 
 [02:25:18] Charles R. Smith:  
 The primary leadership is the PLA and the CCP. The Chinese people, I'm going to agree with the other caller; they love America. Okay, the problem is the ruling class? They don't. And the Communist Party is dedicated to a totalitarian socialist regime. That's the CCP and the PLA. Those have been the people that I have been fighting against for a good near twenty years now. And that's one of the reasons why I love to visit China. But of course, the military intelligence department, the second and the fourth department of the PLA, would probably like to cut me to ribbons. One of the reasons why you got to read the Cox report was because I took some people to court and got the bios of General Ding Hangao and General Shen, who got most of that nuclear missile technology from us.

@@ -1291,7 +1291,7 @@ It is, and if we're going to have any more of these, we're going to have to star
 Yes.
 
 [01:07:14] Caller 13 (Plasmon Polariton):  
-Don't forget, I'm still keeping a very close watch on this Martian crab thing, which has a bellows like lung to compress the CO2 on Mars, which is only one percent of the pressure of Earth.
+Don't forget, I'm still keeping a very close watch on this Martian crab thing, which has a bellows like lung to compress the CO2 on Mars, which is only 1% of the pressure of Earth.
 
 [01:07:27] Art Bell:  
 Have you, by any chance, sir, seen the dome on Mars that we've got on our website?
@@ -1321,7 +1321,7 @@ This is something that really teaches us how to be a Martian.
 Well, it doesn't sound like right now, anyway. Life as a Martian, as it were, would be easy. Wouldn't be an easy life.
 
 [01:08:33] Caller 13 (Plasmon Polariton):  
-It'd be dreadfully cold, and you know, very low pressure. If you ever lost pressure, it'd be just the same as being out of space. Your blood would just boil. It's only one percent pressure. But maybe terraforming over time is a possibility. We could certainly learn if there is a real if that crab is a real creature and it's a living thing. Observing that could teach us a lot about Martian biology and how maybe to adapt the human species.
+It'd be dreadfully cold, and you know, very low pressure. If you ever lost pressure, it'd be just the same as being out of space. Your blood would just boil. It's only 1% pressure. But maybe terraforming over time is a possibility. We could certainly learn if there is a real if that crab is a real creature and it's a living thing. Observing that could teach us a lot about Martian biology and how maybe to adapt the human species.
 
 [01:08:55] Art Bell:  
 Well, yes, what yes, what was lost, thank you, can be found again or created again. I too think that eventually Martian atmosphere can be restored. I think it can be done, and I hope it becomes within our ability to do. I really do, because we may need a place to go. The way we're treating Earth, we may need a place to go. Outside the country. You're on the air.
@@ -2720,7 +2720,7 @@ You asked your fans to make it rain in a certain area.
 Oh yes. Yes. Yes.
 
 [02:10:18] Caller 31 (Doctor Strange):  
-Yeah. Well, I want to tell you that don't you worry about the shadow people, or anything like that, or the people in your backyard creeping around because your fans and I are all one hundred percent behind you, sir.
+Yeah. Well, I want to tell you that don't you worry about the shadow people, or anything like that, or the people in your backyard creeping around because your fans and I are all 100% behind you, sir.
 
 [02:10:32] Art Bell:  
 Very kind of you.

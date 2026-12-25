@@ -238,13 +238,13 @@ I've got a prediction for Mount St. Helens,
 Really?
 
 [00:34:32] Caller 7:  
-It has been told to me intuitively that it's going to blow in the second week of November. and I've been told that there will be very little loss of life, maybe no more than forty to eighty people total. It's going to take away twenty-two percent of the ocean front in that state.
+It has been told to me intuitively that it's going to blow in the second week of November. and I've been told that there will be very little loss of life, maybe no more than forty to eighty people total. It's going to take away 22% of the ocean front in that state.
 
 [00:34:57] Art Bell:  
 Really, yeah. So it's going to be a very large explosion.
 
 [00:35:03] Caller 7:  
-Yeah, it's going to take twenty-two percent of the. Yes. Yes.
+Yeah, it's going to take 22% of the. Yes. Yes.
 
 [00:35:08] Art Bell:  
 What kind of batting average do you have with regard to predictions?
@@ -253,10 +253,10 @@ What kind of batting average do you have with regard to predictions?
 Oh boy.
 
 [00:35:17] Art Bell:  
-Ten percent, twenty percent, eighty percent.
+10%, 20%, 80%.
 
 [00:35:20] Caller 7:  
-I'd say over sixty on certain things. Okay. All right. In general, eighty percent probably, or ninety percent, ninety. Well, I wouldn't go as high as that. I would say eighty-two.
+I'd say over 60 on certain things. Okay. All right. In general, 80% probably, or 90%, 90. Well, I wouldn't go as high as that. I would say 82.
 
 [00:35:36] Art Bell:  
 Eighty-two percent. All right. Well, that that was quite a range you jumped through there. Anyway, there you have it. Well, I guess Mount St. Helens is bound to blow, right? One eventually, it's going to go again, and probably sooner than later. West of the Rockies, you are on the air. Hello.

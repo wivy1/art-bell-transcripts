@@ -1779,7 +1779,7 @@ I enjoyed your guest tonight, but this unfortunately is not the first time I've 
 I see.
 
 [02:18:39] Caller 18 (Annie):  
-Maybe the other side of this story could well be the fact that the information I'm finding out is the USDA for the first time ever is going to get a five percent royalty on all worldwide seeds sold.
+Maybe the other side of this story could well be the fact that the information I'm finding out is the USDA for the first time ever is going to get a 5% royalty on all worldwide seeds sold.
 
 [02:18:56] Art Bell:  
 No. You mean the government would derive revenue from seed sales?
@@ -3238,7 +3238,7 @@ I can't believe it. There were other things that I wanted to say, but in regards
 Well, that's true.
 
 [03:34:37] Caller 38:  
-Maybe they're going to charge a five percent.
+Maybe they're going to charge a 5%.
 
 [03:34:39] Art Bell:  
 That's true.

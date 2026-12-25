@@ -809,7 +809,7 @@ That's a lot of animal flesh going through a human body.
 Yes, it is.
 
 [01:08:50] Lorraine Day:  
-In 1900, the average American ate about 300 pounds of grains a year and 200 pounds of potatoes. By 1985, the consumption of grains fell by 50 percent. The consumption of potatoes fell by 50 percent. Our intake of milk increased by 50 percent, and our consumption of chicken went up 300 percent and beef 50 percent. During that same period of time, so we have exchanged a plant-based diet for a flesh food-based diet. In that same period of time, the incidence of cancer and heart disease and all other degenerative diseases has skyrocketed.
+In 1900, the average American ate about 300 pounds of grains a year and 200 pounds of potatoes. By 1985, the consumption of grains fell by 50%. The consumption of potatoes fell by 50%. Our intake of milk increased by 50%, and our consumption of chicken went up 300% and beef 50%. During that same period of time, so we have exchanged a plant-based diet for a flesh food-based diet. In that same period of time, the incidence of cancer and heart disease and all other degenerative diseases has skyrocketed.
 
 [01:09:27] Art Bell:  
 I know. I know.

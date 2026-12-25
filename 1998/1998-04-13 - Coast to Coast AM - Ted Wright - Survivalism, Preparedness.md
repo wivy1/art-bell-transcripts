@@ -191,7 +191,7 @@ Paraplegics.
 Yes, perhaps. Yes,
 
 [00:18:55] Caller 2 (Kathy):  
-Maybe what happened to me is I got my first taste of his work via something I shouldn't have done. I had there was an animal station on via cable, at least a year ago, and they were showing it for PETA. Well, as you know, if you've ever seen anything that's been shown by PETA, it's usually sometimes it's doctored. Maybe eighty percent of the time it's doctored. It's hidden. It's hidden photography, and they had his lab shown, and it wasn't just about him; it was about all animal experimentation. And boy, did it piss me off what I saw. I, you know, I saw this picture of the Pope in the background of the laboratory. I know. I mean, then several months later, I saw it on Extra.
+Maybe what happened to me is I got my first taste of his work via something I shouldn't have done. I had there was an animal station on via cable, at least a year ago, and they were showing it for PETA. Well, as you know, if you've ever seen anything that's been shown by PETA, it's usually sometimes it's doctored. Maybe 80% of the time it's doctored. It's hidden. It's hidden photography, and they had his lab shown, and it wasn't just about him; it was about all animal experimentation. And boy, did it piss me off what I saw. I, you know, I saw this picture of the Pope in the background of the laboratory. I know. I mean, then several months later, I saw it on Extra.
 
 [00:19:42] Art Bell:  
 I know, but

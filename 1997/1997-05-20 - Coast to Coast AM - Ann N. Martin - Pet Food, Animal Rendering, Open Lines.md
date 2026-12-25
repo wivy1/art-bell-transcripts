@@ -2632,7 +2632,7 @@ Right. I don't know if you've covered this, though. They stated this was near th
 Yes, sir.
 
 [02:41:39] Caller 29 (Chris):  
-And I have a text file I remember reading, and I was able to pull up where the U.S. D.A. actually tried to encourage the farmers, the dairy farmers in Wisconsin, to take their rbGH or bGH or BST, or you know, those are the names for it, and promising a you know forty percent increase in growth. However, they you know soon found, as previous callers said, that they they were suffering from more aggressive forms of cancer, you their to their others, for example, and
+And I have a text file I remember reading, and I was able to pull up where the U.S. D.A. actually tried to encourage the farmers, the dairy farmers in Wisconsin, to take their rbGH or bGH or BST, or you know, those are the names for it, and promising a you know 40% increase in growth. However, they you know soon found, as previous callers said, that they they were suffering from more aggressive forms of cancer, you their to their others, for example, and
 
 [02:42:18] Art Bell:  
 Well, what is cancer? Cancer is a runaway growth of cellular material, right?

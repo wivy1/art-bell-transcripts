@@ -1925,7 +1925,7 @@ I would think so.
 Well,
 
 [01:44:55] J.C. Webster:  
-I would think that she would want to do the Lord's will a hundred percent.
+I would think that she would want to do the Lord's will 100%.
 
 [01:45:00] Art Bell:  
 And how do you know? How do you know? Wait, wait a minute, J.C. Do you know what her belief system is?
@@ -2042,10 +2042,10 @@ Okay. So just to give you an opportunity, even though I know what the answer is 
 That is correct.
 
 [01:52:19] Caller 24 (Sean):  
-Oh, okay. Like hundred percent. You're not even the slightest.
+Oh, okay. Like 100%. You're not even the slightest.
 
 [01:52:24] Art Bell:  
-Hundred and ten percent.
+110%.
 
 [01:52:25] Caller 24 (Sean):  
 All right. All right. Well, thank you so much for taking my call and best of luck to you.

@@ -943,7 +943,7 @@ Okay.
 Right.
 
 [01:04:55] Gregg Braden:  
-What they discovered surprised the researchers. It was published in lay journals. Actually, the study was carried out by the Aaron Diamond AIDS Research Center in New York City. Okay. It was published in the Science journal, Science News, Science, Nature, things like that. What they discovered was that at least one percent. Now that's not a large percentage, and it means that it happened. At least one percent of our global population that was tested had DNA that had mutated to the point where it was highly resistant to the HIV virus. They wouldn't use the word immune, although the resistance was measured up to three thousand times the resistance of the average human against the HIV virus.
+What they discovered surprised the researchers. It was published in lay journals. Actually, the study was carried out by the Aaron Diamond AIDS Research Center in New York City. Okay. It was published in the Science journal, Science News, Science, Nature, things like that. What they discovered was that at least 1%. Now that's not a large percentage, and it means that it happened. At least 1% of our global population that was tested had DNA that had mutated to the point where it was highly resistant to the HIV virus. They wouldn't use the word immune, although the resistance was measured up to three thousand times the resistance of the average human against the HIV virus.
 
 [01:05:48] Art Bell:  
 All right. Now, may I stop you and sure. I am very well aware that there are, for example, in Africa, there are prostitutes that are virtually immune to the AIDS virus. They have proven this,

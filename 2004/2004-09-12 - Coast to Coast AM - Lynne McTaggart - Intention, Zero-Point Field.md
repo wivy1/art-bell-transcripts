@@ -907,7 +907,7 @@ Okay. Well, I have a really interesting thing to answer that with, Art. I was ju
 Right.
 
 [01:14:01] Lynne McTaggart:  
-And he found that with medicine, with ordinary science, it was about one percent, a couple of percent. He found with psychic studies, all the studies of parapsychology, it was eighty nine percent.
+And he found that with medicine, with ordinary science, it was about 1%, a couple of percent. He found with psychic studies, all the studies of parapsychology, it was 89%.
 
 [01:14:13] Art Bell:  
 Wow.

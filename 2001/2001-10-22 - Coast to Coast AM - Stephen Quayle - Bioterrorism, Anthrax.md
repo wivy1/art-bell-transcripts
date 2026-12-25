@@ -743,7 +743,7 @@ You know, some of those have built-in filters. Obviously, they have to be able t
 Yeah, what do they say about the? It's 90 percent fatal, or something like that.
 
 [01:22:08] Stephen Quayle:  
-Actually, it's more. You know, all the fatality figures, and I've talked these. Most of people say without heroic efforts, it's almost 100 percent fatal. That's pretty scary. Pneumonic plague, meaning you're inhaling it as opposed to just getting it into your bloodstream, is 100 percent fatal.
+Actually, it's more. You know, all the fatality figures, and I've talked these. Most of people say without heroic efforts, it's almost 100% fatal. That's pretty scary. Pneumonic plague, meaning you're inhaling it as opposed to just getting it into your bloodstream, is 100% fatal.
 
 [01:22:26] Art Bell:  
 All right, on that note, hold it right there. We'll try and get more truth you all in the next hour. Stephen Quayle is my guest. I'm Art Bell.

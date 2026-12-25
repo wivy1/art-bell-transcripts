@@ -2491,7 +2491,7 @@ Yeah. I was saying I don't think you need to worry about mom a whole lot because
 Well, one would think. But either way, look. Either way you look at this, it's very worrisome.
 
 [02:14:18] Caller 34 (Michael):  
-Yeah, it is. I agree with you one hundred percent. But there's got to be an explanation.
+Yeah, it is. I agree with you 100%. But there's got to be an explanation.
 
 [02:14:25] Art Bell:  
 Well, I would want it then, as opposed to just contemplating it later.

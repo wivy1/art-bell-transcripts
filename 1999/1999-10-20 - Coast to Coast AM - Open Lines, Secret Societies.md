@@ -424,7 +424,7 @@ Pretty much, yeah,
 Yeah, pretty much. All right. Well, then that implies an obvious connection between cells. I mean,
 
 [00:36:44] Caller 2:  
-Well, you go into the southern states, so you visit a lodge in the southern states, and the ritual will be not hundred percent completely different, but there will be differences.
+Well, you go into the southern states, so you visit a lodge in the southern states, and the ritual will be not 100% completely different, but there will be differences.
 
 [00:36:57] Art Bell:  
 Well,
@@ -2081,7 +2081,7 @@ Right. It wrings the water back off into the toilet.
 Uh huh.
 
 [01:35:57] Caller 16 (Bill):  
-And I'm trying to find somebody to help back my invention, so I can take ten percent and put them back into diseases.
+And I'm trying to find somebody to help back my invention, so I can take 10% and put them back into diseases.
 
 [01:36:03] Art Bell:  
 What do you figure your dripless toilet brush is worth?
@@ -4670,13 +4670,13 @@ Well, I'm talking about Minneapolis-St. Paul here.
 Yeah. Okay.
 
 [03:14:25] Caller 32 (Rocky):  
-The guy who checked the chips. Right. Turns out that 85 percent of the chips didn't even have a date routine.
+The guy who checked the chips. Right. Turns out that 85% of the chips didn't even have a date routine.
 
 [03:14:34] Art Bell:  
 Well, that may well be.
 
 [03:14:37] Caller 32 (Rocky):  
-And of the 15 percent that do, replaced.
+And of the 15% that do, replaced.
 
 [03:14:41] Art Bell:  
 Replaced.

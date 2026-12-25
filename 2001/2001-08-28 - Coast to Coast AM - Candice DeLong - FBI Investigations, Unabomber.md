@@ -1133,7 +1133,7 @@ Well, actually, it was the affidavit for the search warrant ended up being 100 p
 Sure.
 
 [01:07:09] Candice DeLong:  
-It did put Ted Kaczynski in the 3 percent category. Only 3 percent of the population of the world could have been the same person that licked that stamp.
+It did put Ted Kaczynski in the 3% category. Only 3% of the population of the world could have been the same person that licked that stamp.
 
 [01:07:20] Art Bell:  
 Boy, when you go in, yeah, but when you go in front of a judge, that's still pretty thin.
@@ -1865,7 +1865,7 @@ Well, without getting into gruesome and horrible details about how she was murde
 An investigative tool,
 
 [01:50:46] Candice DeLong:  
-Right? Ninety-five percent of the time, approximately 95 percent of the time, a child under ten years old dies of blunt force trauma to the head in their own home. The killer was an adult primary caretaker. Who are the primary caretakers of adult? Usually, mom, dad, and or adult babysitter. What we know about children? Wait, okay. First of all, what you are looking at when you have a child under ten years old killed in their own home and they died of a skull fracture,
+Right? 95% of the time, approximately 95% of the time, a child under ten years old dies of blunt force trauma to the head in their own home. The killer was an adult primary caretaker. Who are the primary caretakers of adult? Usually, mom, dad, and or adult babysitter. What we know about children? Wait, okay. First of all, what you are looking at when you have a child under ten years old killed in their own home and they died of a skull fracture,
 
 [01:51:21] Art Bell:  
 Right?
@@ -1895,13 +1895,13 @@ What it tells you is, you have to look at every adult that was in the house at t
 Sure.
 
 [01:52:39] Candice DeLong:  
-One hundred percent of the time of the cases that the FBI looked at, where a child died in their own home, and it was a staged crime scene.
+100% of the time of the cases that the FBI looked at, where a child died in their own home, and it was a staged crime scene.
 
 [01:52:51] Art Bell:  
 Right.
 
 [01:52:51] Candice DeLong:  
-The killer was mom or dad or stepdad or a primary caretaker. One hundred percent of the time, they looked at something like 200 cases.
+The killer was mom or dad or stepdad or a primary caretaker. 100% of the time, they looked at something like 200 cases.
 
 [01:53:01] Art Bell:  
 Oh, that's incredible.
@@ -1943,7 +1943,7 @@ All right. Here's another statistic. In response to your question about let's ta
 Sure.
 
 [01:53:52] Candice DeLong:  
-Thirty percent of the time, an adult woman is killed in America, murdered in America.
+30% of the time, an adult woman is killed in America, murdered in America.
 
 [01:53:58] Art Bell:  
 Yes.
@@ -1955,7 +1955,7 @@ She was murdered by a man with whom she had an intimate relationship, either a c
 One third of the time.
 
 [01:54:09] Candice DeLong:  
-One third. Now, a full another 46 percent, bringing it up to around 76 percent of women are murdered by someone that they know. That's pretty high.
+One third. Now, a full another 46%, bringing it up to around 76% of women are murdered by someone that they know. That's pretty high.
 
 [01:54:21] Art Bell:  
 So keep your eye on the ones you love, huh?
@@ -1979,7 +1979,7 @@ Yeah.
 Yeah.
 
 [01:54:36] Candice DeLong:  
-Now, so somebody said to me on one of, but Miss DeLong, that leaves a full 24 percent are being killed by serial killers. No. No, the other 24 percent are women who are at a convenience store at the wrong time when somebody comes in and starts shooting. Women that are in a bank robbery when someone starts shooting. A little girl, or you know, an eighteen-year-old girl walking home from high school, and she's caught in the crossfire of a gang shootout.
+Now, so somebody said to me on one of, but Miss DeLong, that leaves a full 24% are being killed by serial killers. No. No, the other 24% are women who are at a convenience store at the wrong time when somebody comes in and starts shooting. Women that are in a bank robbery when someone starts shooting. A little girl, or you know, an eighteen-year-old girl walking home from high school, and she's caught in the crossfire of a gang shootout.
 
 [01:55:04] Art Bell:  
 Why do you say women? Why isn't it equally possible that a man in the wrong place at the wrong time in a convenience store?
@@ -1997,7 +1997,7 @@ Absolutely can be. I'm just talking about the percentage of time a woman is kill
 Gotcha.
 
 [01:55:20] Candice DeLong:  
-And someone. I just want to point out to the to your listeners, the other 24 percent are not serial killers. In fact, the number of women killed by serial killers. I can't. I would imagine it's less than 1 percent. It's highly rare, but they get all the publicity.
+And someone. I just want to point out to the to your listeners, the other 24% are not serial killers. In fact, the number of women killed by serial killers. I can't. I would imagine it's less than 1%. It's highly rare, but they get all the publicity.
 
 [01:55:36] Art Bell:  
 So look to the ones you love. Is the ones you love the ones you know?
@@ -2027,7 +2027,7 @@ Well, probably more than the average person, because I've spent I've had a treme
 They're almost always guys, right?
 
 [01:57:51] Candice DeLong:  
-Ninety-nine percent of the time.
+99% of the time.
 
 [01:57:52] Art Bell:  
 Yep, serial killers.
@@ -2051,7 +2051,7 @@ Yeah, yeah, but it's not a. There's no sexual component to it. There's no sadist
 How? What percentage of the time in serial killer cases is part of the crime or the gratification for the crime sexual?
 
 [01:59:01] Candice DeLong:  
-Well, a very I would say a fairly high percentage, more than 50 percent, that there is a sexual component to the crime.
+Well, a very I would say a fairly high percentage, more than 50%, that there is a sexual component to the crime.
 
 [01:59:09] Art Bell:  
 What you would call the main motivation for the crime, or is it secondary to it?
@@ -2639,7 +2639,7 @@ I think, and I'm don't hold me to this, but I think in terms of homicides, like 
 Yes,
 
 [02:39:41] Candice DeLong:  
-And in terms of unsolved, I the vast majority of them are solved. I think well over 80 percent are solved.
+And in terms of unsolved, I the vast majority of them are solved. I think well over 80% are solved.
 
 [02:39:46] Art Bell:  
 But if you factor in the missing and the unaccounted for,

@@ -218,7 +218,7 @@ Yeah, now that's where you really want to stop you there. Birdseed will, in the 
 We did feed it a couple of bugs, and it liked that.
 
 [00:30:44] Caller 3:  
-That's what they eat in the wild. Stomach content studies done in the wild has shown that 95 percent of what these birds eat is winged insects like your mosquito hawks and moths.
+That's what they eat in the wild. Stomach content studies done in the wild has shown that 95% of what these birds eat is winged insects like your mosquito hawks and moths.
 
 [00:30:56] Art Bell:  
 Well, I'm drawing the line there.
@@ -1520,7 +1520,7 @@ Some preliminary things, at least.
 Reproduction?
 
 [01:39:02] Derrel Sims:  
-I don't know. I don't have a handle on this business of what it is that they are seem to be interested in genetically. We know that 45 percent
+I don't know. I don't have a handle on this business of what it is that they are seem to be interested in genetically. We know that 45%
 
 [01:39:17] Art Bell:  
 Inseminating people.
@@ -1670,10 +1670,10 @@ My point in being here is to show, in fact, there is, in fact, credible evidence
 What I mean, Derrel, is, are you - Do you feel like you're warning people, informing, just informing people? You want them to know that what? That they are here, that they are doing something, but we don't know what?
 
 [01:48:03] Derrel Sims:  
-I think that they, whoever they are, or have been here for quite a while. I think they've been it through various in various cultures. You can go back, in my opinion, and see their handiwork. You when you go back to the Irish is an example. 45 percent of our abductees are Native American Indian Irish, and which is a staggering number. If you look at this, even in the Irish, you find the stories of their little people, and you find fairies and gnomes, and
+I think that they, whoever they are, or have been here for quite a while. I think they've been it through various in various cultures. You can go back, in my opinion, and see their handiwork. You when you go back to the Irish is an example. 45% of our abductees are Native American Indian Irish, and which is a staggering number. If you look at this, even in the Irish, you find the stories of their little people, and you find fairies and gnomes, and
 
 [01:48:35] Art Bell:  
-And you said 45 percent are Irish.
+And you said 45% are Irish.
 
 [01:48:38] Derrel Sims:  
 45% are Native American Irish that are abductees that we work with. We just were stunned at the number.
@@ -1682,13 +1682,13 @@ And you said 45 percent are Irish.
 That is amazing.
 
 [01:48:46] Derrel Sims:  
-I'm Native American and Irish myself, so this is one of the things I started looking for, and we were just shocked to see that that number that high among the cases we worked with. 31 percent of these people, up to 31 percent, because this fluctuates based on your database.
+I'm Native American and Irish myself, so this is one of the things I started looking for, and we were just shocked to see that that number that high among the cases we worked with. 31% of these people, up to 31%, because this fluctuates based on your database.
 
 [01:49:03] Art Bell:  
 Do you have any guesses about why?
 
 [01:49:08] Derrel Sims:  
-Well, in the case where we have 31 percent of abductees in some cases reporting rare drug allergies to procaines, one way that you might have an allergy to something is to actually be infected or affected by it in some way. In other words, someone may have given you procaines in some way or another, either through injections or whatever. Over a period of time, you finally became allergic to but procaine allergies are extremely rare. In fact, if you tell your doctor I have a procaine allergy, he'll probably laugh at you and say they're so rare that doesn't you know we never even test.
+Well, in the case where we have 31% of abductees in some cases reporting rare drug allergies to procaines, one way that you might have an allergy to something is to actually be infected or affected by it in some way. In other words, someone may have given you procaines in some way or another, either through injections or whatever. Over a period of time, you finally became allergic to but procaine allergies are extremely rare. In fact, if you tell your doctor I have a procaine allergy, he'll probably laugh at you and say they're so rare that doesn't you know we never even test.
 
 [01:49:42] Art Bell:  
 All right, Derrel. Again, are you trying to warn people, inform people? What are you trying? What message are you trying to send out?
@@ -1718,7 +1718,7 @@ My trip. I mean, hundreds of them.
 Right.
 
 [01:50:37] Derrel Sims:  
-And I find almost no, maybe less than 1 percent of people who have actually have an object that may be referred to as an implant. And in a number of those, you'll find that many of the objects that you're finding there, assuming that it's a real object and it's not just a mistake on the X-ray or whatever, that in fact many of those are due to something else, such as a guy that claimed he had never had a previous surgery. Yet we found a clavicular screw in his shoulder. Well, I'm sorry, the aliens didn't do that. That's from a previous surgery. You may not have known it. You may have forgotten it, or you may not have told the truth. But fact is, that's a human device there. And implants are extremely rare. I think that the implanted or embedded objects, as I like to use the term, embedded objects are there for a purpose. I think a lot of them that we're finding are leftovers. They're old.
+And I find almost no, maybe less than 1% of people who have actually have an object that may be referred to as an implant. And in a number of those, you'll find that many of the objects that you're finding there, assuming that it's a real object and it's not just a mistake on the X-ray or whatever, that in fact many of those are due to something else, such as a guy that claimed he had never had a previous surgery. Yet we found a clavicular screw in his shoulder. Well, I'm sorry, the aliens didn't do that. That's from a previous surgery. You may not have known it. You may have forgotten it, or you may not have told the truth. But fact is, that's a human device there. And implants are extremely rare. I think that the implanted or embedded objects, as I like to use the term, embedded objects are there for a purpose. I think a lot of them that we're finding are leftovers. They're old.
 
 [01:51:34] Art Bell:  
 On that show -
@@ -1904,7 +1904,7 @@ I can't see the mentality.
 Right. I did ask you earlier a question that you didn't answer. I asked, "How many of this type are there? Do you believe what percentage of total abductees do you think are quite satisfied with their lot?"
 
 [02:00:32] Derrel Sims:  
-I think that about 25 percent to 30 percent of abductees go along with it. They, in my opinion, have got the Stockholm syndrome from the alien that they've literally identified with their captor,
+I think that about 25% to 30% of abductees go along with it. They, in my opinion, have got the Stockholm syndrome from the alien that they've literally identified with their captor,
 
 [02:00:45] Art Bell:  
 Right?
@@ -2138,7 +2138,7 @@ I don't.
 Do you agree? Disagree with that?
 
 [02:13:07] Derrel Sims:  
-I don't think they have our interests in mind, and I don't even think they have the first group that come to us, the ones that we see 99 percent of the time. They're not in charge anyway. They're just doing what they're instructed. The question we need to be asking is who sent them and why. Who's the boss?
+I don't think they have our interests in mind, and I don't even think they have the first group that come to us, the ones that we see 99% of the time. They're not in charge anyway. They're just doing what they're instructed. The question we need to be asking is who sent them and why. Who's the boss?
 
 [02:13:26] Art Bell:  
 Yeah, good question. Anybody get any answers? Anybody get any answers yet to that one?
@@ -2174,7 +2174,7 @@ Good morning.
 Yes, sir.
 
 [02:14:47] Caller 9:  
-Thank you, Art, for your hardball questioning. I, Derrel, I'm a 60-year-old ex-aerospace engineer, and frighteningly, I have to say, I find you 100 percent credible. Now, my question is: Can you put your cop brain to sleep long enough to let the other side of the brain conjecture on really what the ultimate purpose of these individuals and their activities is?
+Thank you, Art, for your hardball questioning. I, Derrel, I'm a 60-year-old ex-aerospace engineer, and frighteningly, I have to say, I find you 100% credible. Now, my question is: Can you put your cop brain to sleep long enough to let the other side of the brain conjecture on really what the ultimate purpose of these individuals and their activities is?
 
 [02:15:16] Art Bell:  
 Okay, that's yeah, that's really the bottom line, one, Derrel. So, how about it?

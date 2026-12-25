@@ -3081,7 +3081,7 @@ They've got some very clever mathematicians over there.
 Ah, with the efficiency of a brain, considering the best route to get there, the savings in gas alone equals oil would be astronomical, wouldn't it?
 
 [02:27:20] Ron Fink:  
-I would believe that we can probably save about seven to eight percent, is what our analysis.
+I would believe that we can probably save about 7 to 8%, is what our analysis.
 
 [02:27:27] Art Bell:  
 Because it would always take the fastest, most direct route,

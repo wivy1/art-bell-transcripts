@@ -349,7 +349,7 @@ Yeah, whether things are either cold or hot or yin or yang, and it's all you get
 Upfront, doctor, and there aren't very many doctors. I interview countless doctors and scientists, and I ask many of them, "Do you believe in God?" And most don't. Some are very concerned to even begin an answer to that, and you're welcome not to answer it. But being so immersed in science, there aren't too many physicians that that express publicly a belief in God, are there?
 
 [00:43:02] Tess Gerritsen:  
-I think that probably there are fewer physicians who believe in God than the general population. I mean, when you look at the poll numbers for Americans in particular, they say about 90 to 95 percent believe in a supreme being, whether you know it's God or some other form.
+I think that probably there are fewer physicians who believe in God than the general population. I mean, when you look at the poll numbers for Americans in particular, they say about 90 to 95% believe in a supreme being, whether you know it's God or some other form.
 
 [00:43:19] Art Bell:  
 Right. Right.
@@ -1057,7 +1057,7 @@ But it brings up it brings to mind what the medical conditions were in those per
 I see.
 
 [01:25:41] Tess Gerritsen:  
-And go, and they would. They were. They were. You know, really sort of like death agents. And ten to twenty percent of women were dying after coming into hospitals. But it's the conditions of the hospitals that reawaken this sense of oh my god, we've gotten a long way. They would. They would put women in hospital beds with the sheets that had not been changed since the previous people had died. So you'd be lying in a bed that's soaked with blood, dried blood, or you know all the secretions of childbirth. They would put four patients to a bed. They would die so quickly. They didn't have enough coffins. They were throwing several people into coffins at a time. There was a description in Hungary of a hospital where the women's lying-in area was in a ward, and on one end they could look out the window and see the cemetery, and on the other end of the ward they saw the dissecting room where all the autopsies were being done.
+And go, and they would. They were. They were. You know, really sort of like death agents. And 10 to 20% of women were dying after coming into hospitals. But it's the conditions of the hospitals that reawaken this sense of oh my god, we've gotten a long way. They would. They would put women in hospital beds with the sheets that had not been changed since the previous people had died. So you'd be lying in a bed that's soaked with blood, dried blood, or you know all the secretions of childbirth. They would put four patients to a bed. They would die so quickly. They didn't have enough coffins. They were throwing several people into coffins at a time. There was a description in Hungary of a hospital where the women's lying-in area was in a ward, and on one end they could look out the window and see the cemetery, and on the other end of the ward they saw the dissecting room where all the autopsies were being done.
 
 [01:26:37] Art Bell:  
 Great atmosphere.
@@ -1141,7 +1141,7 @@ Well, I don't, I think at that point in a mental institution, what can you deman
 I suppose that's true. While we're on the category of things being passed like this, you know, I've been watching the headlines, doctor, for some time now, about the possibility of a tiny little genetic change in this horrifying bird flu, and the possibility of it being even some stories beginning to suggest they're seeing human to human transfer of this bird flu, with a mortality rate through the roof. I mean, some incredible figure, like 55.
 
 [01:31:35] Tess Gerritsen:  
-Yes, it is. It's somewhere between 30 and 70 percent
+Yes, it is. It's somewhere between 30 and 70%
 
 [01:31:38] Art Bell:  
 Of the people who get it die, is what that means, folks. And I'm watching these stories very carefully, and they're kind of eerie, doctor, because the stories sort of are saying it's not-it's not a matter of when or if, but rather when. In other words, it's going to happen.
@@ -1258,7 +1258,7 @@ And how quickly?
 It, you know, it does vary. It can happen within days. It may take longer because some of these people are being put on respirators, so they're lingering a while. But you know, we're talking about hospitals being overwhelmed in the U.S. We don't have enough ventilators to keep everybody alive. So death could come very quickly if you don't have ventilatory support. You don't have enough doctors and nurses on the front lines. I think that the medical personnel they're going to probably have access immediately to things like Tamiflu.
 
 [01:39:34] Art Bell:  
-All right. Here's another one for you. This is so frightening. The prospect of this is so frightening that if we became aware that a certain province in China had, or the Chinese government became aware that a certain province in China had indeed all the worst fears had come true. It had mutated. It was spreading from human to human, and it was seventy percent fatal. It was killing everything it came in contact with, and fast. And this is all very conceivably possible. Do you think the Chinese government, or whatever government would be in question here, would consider the possibility of sanitizing the entire area where it's occurring with something like a nuclear weapon?
+All right. Here's another one for you. This is so frightening. The prospect of this is so frightening that if we became aware that a certain province in China had, or the Chinese government became aware that a certain province in China had indeed all the worst fears had come true. It had mutated. It was spreading from human to human, and it was 70% fatal. It was killing everything it came in contact with, and fast. And this is all very conceivably possible. Do you think the Chinese government, or whatever government would be in question here, would consider the possibility of sanitizing the entire area where it's occurring with something like a nuclear weapon?
 
 [01:40:30] Tess Gerritsen:  
 No, no, never.

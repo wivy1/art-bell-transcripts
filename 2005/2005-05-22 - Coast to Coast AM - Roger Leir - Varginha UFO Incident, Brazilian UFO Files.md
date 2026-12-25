@@ -58,7 +58,7 @@ You kind of wonder if Reagan's Star Wars project wasn't really carried out at al
 I think that Star Wars is still underway.
 
 [00:14:41] Caller 1 (Stephen):  
-And congratulations on your phone system. It has improved a thousand percent.
+And congratulations on your phone system. It has improved 1,000%.
 
 [00:14:45] Art Bell:  
 In what manner?

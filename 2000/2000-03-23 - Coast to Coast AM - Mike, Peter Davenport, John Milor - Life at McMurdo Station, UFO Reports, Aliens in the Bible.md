@@ -89,7 +89,7 @@ Antarctica is—
 Most people, we've got a little delay here. Most people think of Antarctica as all ice.
 
 [00:07:11] Mike:  
-It is. Oddly enough, seventy percent of the world's fresh water is here beneath our feet, but it's accumulated over hundreds of thousands of years.
+It is. Oddly enough, 70% of the world's fresh water is here beneath our feet, but it's accumulated over hundreds of thousands of years.
 
 [00:07:22] Art Bell:  
 By the way, most of us here would just assume that it remain ice.

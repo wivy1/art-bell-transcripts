@@ -545,7 +545,7 @@ Pardon me?
 Anecdotal at best.
 
 [00:36:48] Caller 11 (Larry):  
-Yes, and also apparently 65 percent of these people's income come from opium fields, which they show on the news. They have them outlined in red. Yep. And then they say they're running out of military targets.
+Yes, and also apparently 65% of these people's income come from opium fields, which they show on the news. They have them outlined in red. Yep. And then they say they're running out of military targets.
 
 [00:37:03] Art Bell:  
 Right.
@@ -1541,10 +1541,10 @@ Tons. Again, not everybody's in there, but it's the people that are. I'm sure it
 How many names have you run that aren't in there?
 
 [01:28:33] Kathleen Keating:  
-I'd say 10 percent so far.
+I'd say 10% so far.
 
 [01:28:36] Art Bell:  
-So you're saying 90 percent are in there.
+So you're saying 90% are in there.
 
 [01:28:39] Kathleen Keating:  
 In the past year and a half that I've been dealing with it, yes. Maybe people have different results when they try it.
@@ -1553,19 +1553,19 @@ In the past year and a half that I've been dealing with it, yes. Maybe people ha
 That's a remarkable hit rate.
 
 [01:28:47] Kathleen Keating:  
-Yeah, it is. And maybe those other 10 percent are in there with an in-law or a spouse or something that that I haven't been able to find.
+Yeah, it is. And maybe those other 10% are in there with an in-law or a spouse or something that that I haven't been able to find.
 
 [01:29:00] Art Bell:  
-But again, so I'm clear. You're saying you find 10 percent, or you find 90 percent?
+But again, so I'm clear. You're saying you find 10%, or you find 90%?
 
 [01:29:04] Kathleen Keating:  
-I find 90 percent.
+I find 90%.
 
 [01:29:05] Art Bell:  
-90 percent.
+90%.
 
 [01:29:06] Kathleen Keating:  
-90 percent of the things that I'm trying to find.
+90% of the things that I'm trying to find.
 
 [01:29:08] Art Bell:  
 Uh-huh. Then that's it's almost like saying almost all knowledge is in there.

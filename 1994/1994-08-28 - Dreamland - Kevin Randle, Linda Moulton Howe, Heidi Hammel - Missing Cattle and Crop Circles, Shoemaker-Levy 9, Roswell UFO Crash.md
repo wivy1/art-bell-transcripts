@@ -38,7 +38,7 @@ I will keep following up on this mystery. The rancher so far does not want to ta
 Sure, I'm curious, Linda, of those that you do interview or request interviews with that have had something like this happen, how many generally say, "No, I don't want to talk to you. Go away"?
 
 [00:02:50] Linda Moulton Howe:  
-It can be in some cases. If I thought over the last 14 years, maybe fifty-fifty, as many as fifty percent of the people that I talk to and interview say they don't want to do anything publicly.
+It can be in some cases. If I thought over the last 14 years, maybe fifty-fifty, as many as 50% of the people that I talk to and interview say they don't want to do anything publicly.
 
 [00:03:02] Art Bell:  
 Wow. So, so then we're missing, no doubt, a lot of very good stories.
@@ -906,7 +906,7 @@ All right, thank you. Are you familiar with the research of Richard C. Hoagland?
 [01:10:46] Kevin Randle:  
 Oh, absolutely. Absolutely. There is again that we have found absolutely no connections between Roswell and and the structures on the moon or the face on Mars. Which doesn't mean there aren't any. We just we haven't found them, and that's not an area that we've really gone into because it's very hard to draw those conclusions without some kind of additional information provided by what was found at Roswell. 
 
-My belief is that it it there's a 95 percent probability that what was found at Roswell was extraterrestrial. There's probably a 4 percent chance that it was an interdimensional type of craft. It's still extraterrestrial, if you will, but but not the classic nuts-and-bolts explanation we would think. And then there's probably about a 1 percent chance that it's time travelers from the Earth's future. So so clearly we're dealing with something extremely unusual that has no basis in our society.
+My belief is that it it there's a 95% probability that what was found at Roswell was extraterrestrial. There's probably a 4% chance that it was an interdimensional type of craft. It's still extraterrestrial, if you will, but but not the classic nuts-and-bolts explanation we would think. And then there's probably about a 1% chance that it's time travelers from the Earth's future. So so clearly we're dealing with something extremely unusual that has no basis in our society.
 
 [01:11:40] Art Bell:  
 Oh yes.

@@ -225,7 +225,7 @@ Yeah, I had a couple different instruments with me. One identified the radioacti
 How long will cesium-137 last?
 
 [00:28:41] Andrew Karam:  
-That's around for a while. It's got a half life of thirty years, and as a rough rule of thumb, we assume that after ten half lives, the radiation is effectively gone. That takes it down to one tenth of one percent of what you started off with. So if we wait for it all to decay away, it's going to take a couple centuries.
+That's around for a while. It's got a half life of thirty years, and as a rough rule of thumb, we assume that after ten half lives, the radiation is effectively gone. That takes it down to one tenth of 1% of what you started off with. So if we wait for it all to decay away, it's going to take a couple centuries.
 
 [00:29:01] Art Bell:  
 Couple of centuries.
@@ -295,7 +295,7 @@ You know, I-I know that there's always a temptation to let standards slide, and 
 Okay, well let's look at Japan for a second. Now, the Daiichi plant was in an interesting place. Now I don't know what kind of oversight there was there during the, where are we going to put this nuclear plant talks, but obviously they didn't take into account, you know, an earthquake of this the magnitude that they had, and the resulting you know what would happen with the wave, at all because it got destroyed, so, you know, there's a what happened to regulation there.
 
 [00:37:11] Andrew Karam:  
-I'll tell you, I would hate to be in the position of having to design something like that, because, on the one hand, if you design the plant to withstand everything that can possibly happen. Chances are, you know, and just to take one example, say you design the plant for a tsunami that's only likely to happen once every ten thousand years. If the plant lifetime's a hundred years, there's maybe a one percent chance that you'll get a tsunami that size, and a ninety nine percent chance that you'll have wasted money. And it's just a tough decision to make.
+I'll tell you, I would hate to be in the position of having to design something like that, because, on the one hand, if you design the plant to withstand everything that can possibly happen. Chances are, you know, and just to take one example, say you design the plant for a tsunami that's only likely to happen once every ten thousand years. If the plant lifetime's a hundred years, there's maybe a 1% chance that you'll get a tsunami that size, and a 99% chance that you'll have wasted money. And it's just a tough decision to make.
 
 [00:37:51] Art Bell:  
 Remember this argument when we get over to the Yucca Mountain talk.
@@ -473,27 +473,27 @@ Well, that's okay. You don't have to quote me on it. I just thinking, and I, you
 [00:52:54] Andrew Karam:  
 That's where, and I'm kind of thinking out loud here because, to be honest with you, I've never really thought about that in those terms. So, with nuclear power, we all know the risks of that, and I think the benefits are fairly well known too. One of the biggest ones being no greenhouse gases. So, with coal, believe it or not, you get radiation exposure from that because the way the coal forms, you end up with a lot of uranium in coal deposits. So there's radiation dose from that, and then you've got the problems with coal mining and all of that. And then we all know about the oil field accidents and spills and greenhouse gases from petroleum and natural gas.
 
-So to me, it's a matter of basically balancing all these risks: the short term risks of the dangers of getting and using the stuff, along with the long term risks of, well, like me living in New York City having to start investing and, no, I guess or learning how to tread water better. You know, if you balance all those together, I think probably about maybe fifty percent plus or minus a little bit of the world's power could probably come safely from nuclear energy, and when I say safe, I don't mean risk free, but I mean with no more a death toll from nuclear energy than we would see from coal, natural gas, fossil fuels, and that sort of thing.
+So to me, it's a matter of basically balancing all these risks: the short term risks of the dangers of getting and using the stuff, along with the long term risks of, well, like me living in New York City having to start investing and, no, I guess or learning how to tread water better. You know, if you balance all those together, I think probably about maybe 50% plus or minus a little bit of the world's power could probably come safely from nuclear energy, and when I say safe, I don't mean risk free, but I mean with no more a death toll from nuclear energy than we would see from coal, natural gas, fossil fuels, and that sort of thing.
 
 [00:54:15] Art Bell:  
-Okay, fifty percent, Andy. What do we currently have worldwide? If you look at the power produced, what percentage, or do you want to just talk about the U.S.?
+Okay, 50%, Andy. What do we currently have worldwide? If you look at the power produced, what percentage, or do you want to just talk about the U.S.?
 
 [00:54:28] Andrew Karam:  
-Now, in the U.S., it's about twenty percent worldwide.
+Now, in the U.S., it's about 20% worldwide.
 
 [00:54:31] Art Bell:  
-Twenty percent now.
+20% now.
 
 [00:54:31] Andrew Karam:  
-Yeah, worldwide, it's about sixteen percent.
+Yeah, worldwide, it's about 16%.
 
 [00:54:34] Art Bell:  
-Sixteen percent. So, at fifty percent, we'd have a lot more nuclear plants, wouldn't we?
+16%. So, at 50%, we'd have a lot more nuclear plants, wouldn't we?
 
 [00:54:41] Andrew Karam:  
 Yeah, and that's a concern. The reason why that concerns me is well, there's a couple reasons. One is because a lot of the capacity would be going up in China and India, which are countries that do not have the greatest safety record, just as far as any sort of or making any sort of highly technological things. You know, for example, there was the high-speed rail collapse in China just a couple of years ago, and they had the Bhopal accident in India where what several thousand people died there. You know, the places where we really could use the capacity are places that I don't know if it can be safely built and operated.
 
-The other thing that concerns me is that right now we don't have the capacity worldwide to put up high-quality nuclear reactors, even in the developed world, at the rate that we would need to try to reach that 50 percent, you know, or that 50 percent number. So, it's easy for me to say that ideally it should be 50 percent nuclear and 50 percent something else. But when we get down to the practicalities, it's not, it's not that easy. You know, in the Navy, we could have a really high-quality nuclear power program because we, what I want to say, we didn't have to worry about making money.
+The other thing that concerns me is that right now we don't have the capacity worldwide to put up high-quality nuclear reactors, even in the developed world, at the rate that we would need to try to reach that 50%, you know, or that 50% number. So, it's easy for me to say that ideally it should be 50% nuclear and 50% something else. But when we get down to the practicalities, it's not, it's not that easy. You know, in the Navy, we could have a really high-quality nuclear power program because we, what I want to say, we didn't have to worry about making money.
 
 You know, the Navy is definitely a nonprofit organization, and so we could build these things to withstand battle damage and everything else, and make them as safe as possible.
 
@@ -543,7 +543,7 @@ or
 we're putting up a lot of plants out here, Andy, right now. A lot of plants with all these mirrors focused on a single point. I guess it's fairly efficient.
 
 [00:58:34] Andrew Karam:  
-Yeah, it can be, but it's a great source of power for the places where it works, but not so great for all over. One of the things that really struck me was when I was preparing for a lecture for one of the classes I was teaching, and I was just looking at where the now what I want to say. I was just looking at where all the power generation goes in the United States, and I realized that more power is lost by or just in transmission than is used anywhere else. More than fifty percent of the power that we generate is lost just by passing through the power lines.
+Yeah, it can be, but it's a great source of power for the places where it works, but not so great for all over. One of the things that really struck me was when I was preparing for a lecture for one of the classes I was teaching, and I was just looking at where the now what I want to say. I was just looking at where all the power generation goes in the United States, and I realized that more power is lost by or just in transmission than is used anywhere else. More than 50% of the power that we generate is lost just by passing through the power lines.
 
 [00:59:10] Art Bell:  
 Oh, I believe that Andy, and that they're not maintained particularly well, I'm a ham radio operator, and that power that you talk about that gets wasted in transmission is realized in noise on the radio. So we ham operators know about that.
@@ -583,7 +583,7 @@ Oh, or do you mean the sarcophagus around Chernobyl?
 Chernobyl, yeah.
 
 [01:03:20] Andrew Karam:  
-Ah, the first one they just kind of slapped together, and that started falling apart fairly quickly. The replacement structure is a lot better. You're never going to have anything that's a hundred percent airtight or a hundred percent, you know. And what a the word
+Ah, the first one they just kind of slapped together, and that started falling apart fairly quickly. The replacement structure is a lot better. You're never going to have anything that's 100% airtight or 100%, you know. And what a the word
 
 [01:03:38] Art Bell:  
 I like the word coffin better actually.
@@ -887,7 +887,7 @@ Yes.
 [01:27:09] Andrew Karam:  
 So it's possible. One of the reasons why they chose the place where they did is to try to maximize the distance that the water has to go, and then still to have to dissolve through the container to dissolve the waste out, and then reach the water table, then flow from there. And obviously, it's possible. The question is over what time frame will that happen, and it could be thousands of years. It could be hundreds of thousands of years, but if there were a catastrophe, it could also be centuries. Yeah. There's a lot of there's a lot of unknowns there.
 
-What I would say, and if I were living there, and I know that that's an if and it's easy to say from here in New York, but if I were living there, I don't think that it's likely that it would happen in my lifetime or my children's lifetime. I strongly doubt that it would happen within my grandchildren or great grandchildren's lifetime. But when you get out into the tens or hundreds of thousands of years, I would say that it's possible. But again, that's where I would hate to have to assign odds. I could not say if it's one percent chance, a tenth of a percent chance, five percent or whatever. I couldn't give an odds to it.
+What I would say, and if I were living there, and I know that that's an if and it's easy to say from here in New York, but if I were living there, I don't think that it's likely that it would happen in my lifetime or my children's lifetime. I strongly doubt that it would happen within my grandchildren or great grandchildren's lifetime. But when you get out into the tens or hundreds of thousands of years, I would say that it's possible. But again, that's where I would hate to have to assign odds. I could not say if it's 1% chance, 0.1% chance, 5% or whatever. I couldn't give an odds to it.
 
 [01:28:22] Art Bell:  
 So you wouldn't say it's safe.
@@ -964,10 +964,10 @@ Ah, well then, but and yet you're saying that, I mean, how can we trust them to 
 I don't know that I trust Congress to be good on oversight for the next three months.
 
 [01:35:35] Art Bell:  
-You're aware, aren't you, that their latest approval rating was like five percent? CNN actually uttered earlier that it might be higher than that of al-Qaeda.
+You're aware, aren't you, that their latest approval rating was like 5%? CNN actually uttered earlier that it might be higher than that of al-Qaeda.
 
 [01:35:43] Andrew Karam:  
-Yeah, and I guess I've got to say in that one, I'm one of the ninety-five percent. But part of the reason for coming up with the regulations that they're doing, or that they're trying to come up with, or the standards or whatever, is to now basically make it kind of Congress proof. If we've got a facility that we can walk away from and not do anything with for a hundred thousand years, then it would take Congress actually taking action to hurt it. And
+Yeah, and I guess I've got to say in that one, I'm one of the 95%. But part of the reason for coming up with the regulations that they're doing, or that they're trying to come up with, or the standards or whatever, is to now basically make it kind of Congress proof. If we've got a facility that we can walk away from and not do anything with for a hundred thousand years, then it would take Congress actually taking action to hurt it. And
 
 [01:36:10] Art Bell:  
 Congress proof? That's less likely than Yucca Mountain proof.
@@ -1502,7 +1502,7 @@ Ah, no. And even when I lived in Florida, I really didn't worry about it too muc
 See. All right, to Pennsylvania again, and Todd. Hello, Todd.
 
 [02:07:01] Caller 13 (Todd):  
-Hey, Art. Okay. There was an article that was in Popular Science years ago where they put the material that the control rods are made out of and bombarded it with X rays, and it gave off ten percent more energy in gamma rays. I've never heard anything else about that since I read that magazine. Is wondering if Andy knew anything about that.
+Hey, Art. Okay. There was an article that was in Popular Science years ago where they put the material that the control rods are made out of and bombarded it with X rays, and it gave off 10% more energy in gamma rays. I've never heard anything else about that since I read that magazine. Is wondering if Andy knew anything about that.
 
 [02:07:25] Andrew Karam:  
 Boy, that's one that I hadn't really heard. I've- I'm trying to think how that might happen, and that's just something I can't really give you a good answer to without wildly guessing, and I prefer not to do that. I'm sorry.
@@ -1694,13 +1694,13 @@ On the other hand, I also did some calculations as to how much radiation dose I 
 Sure.
 
 [02:20:09] Andrew Karam:  
-And there's no way around it. There's an elevated radiation dose there, and I would have picked up worst case about 80 rem, so 80,000 millirem, which is a significant dose of radiation. That's enough to give you, oh, what is it? About a four percent risk of developing a fatal cancer as a result of that radiation, and that certainly is not nothing. You know, that's more dangerous than my milestone or my or what is a baseline of is it more or less dangerous than driving a car? And so, you know, so that's if you live your entire life in the most contaminated area that I went to, and it's something you got to think about.
+And there's no way around it. There's an elevated radiation dose there, and I would have picked up worst case about 80 rem, so 80,000 millirem, which is a significant dose of radiation. That's enough to give you, oh, what is it? About a 4% risk of developing a fatal cancer as a result of that radiation, and that certainly is not nothing. You know, that's more dangerous than my milestone or my or what is a baseline of is it more or less dangerous than driving a car? And so, you know, so that's if you live your entire life in the most contaminated area that I went to, and it's something you got to think about.
 
 [02:20:46] Art Bell:  
 Driving a car is pretty dangerous.
 
 [02:20:49] Andrew Karam:  
-Actually, it's about if I remember right, there's about a one percent chance of dying in a traffic accident over the course of your lifetime. I guess that's one good thing about living in New York City is I can take mass transit and I don't have to drive.
+Actually, it's about if I remember right, there's about a 1% chance of dying in a traffic accident over the course of your lifetime. I guess that's one good thing about living in New York City is I can take mass transit and I don't have to drive.
 
 [02:21:00] Art Bell:  
 I see. He mentioned something about a dynamo.

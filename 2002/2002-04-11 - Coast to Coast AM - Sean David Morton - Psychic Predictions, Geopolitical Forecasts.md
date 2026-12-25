@@ -428,10 +428,10 @@ A new poll revealing how much of an impact the sex abuse scandal is taking on th
 One out of seven Catholics surveyed nationwide say their faith has been shaken enough to consider leaving the church. Poll director Mickey Carroll says most of that doubt is directed at the hierarchy.
 
 [00:47:03] Mickey Carroll:  
-Ten percent say that their faith has been shaken in the priests they know best, the priests in their parish. Thirty-two percent say that their faith in bishops and cardinals has been shaken.
+10% say that their faith has been shaken in the priests they know best, the priests in their parish. 32% say that their faith in bishops and cardinals has been shaken.
 
 [00:47:14] Lisa Romanello:  
-Seventy-seven percent, including 70 percent of Catholics, want bishops who reassigned accused priests to step down, and nearly half blame the abuse problem, at least in part, on celibacy. Lisa Romanello, New York.
+77%, including 70% of Catholics, want bishops who reassigned accused priests to step down, and nearly half blame the abuse problem, at least in part, on celibacy. Lisa Romanello, New York.
 
 [00:47:26] Jason Walker:  
 NAACP joining a race discrimination class action suit against the Cracker Barrel restaurant chain. Suit alleges the restaurant engaged in a pattern of discrimination against black patrons in more than 200 cities. But a spokesman for Cracker Barrel is sharply denying the claim. This is USA Radio News.
@@ -1052,7 +1052,7 @@ They're because they're using a group of people as a control. I can imagine that
 Oh, I bet.
 
 [01:38:03] Sean David Morton:  
-And if they get you know an eighty percent hit on people getting the same thing, it's exactly like how
+And if they get you know an 80% hit on people getting the same thing, it's exactly like how
 
 [01:38:07] Art Bell:  
 Yeah, you'd have to think about

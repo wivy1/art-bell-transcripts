@@ -719,7 +719,7 @@ There is no truth that I could convey to you and your audience more important th
 Why is it mainstream belief in America that it is not all of Islam? That in fact it is only a small segment of Islam that knows or believes this or is radicalized by this?
 
 [01:18:20] Craig Winn:  
-Because that actually happens to be true. Most Muslims, I would my guess is that it's ninety percent of Muslims in America and eighty percent of Muslims worldwide.
+Because that actually happens to be true. Most Muslims, I would my guess is that it's 90% of Muslims in America and 80% of Muslims worldwide.
 
 [01:18:31] Art Bell:  
 Yes.
@@ -1145,7 +1145,7 @@ That's it. Karl Rove, who I know, recognized that if he had a wartime president 
 Yeah, of course you can
 
 [01:53:50] Craig Winn:  
-Never cite that. That man had a very low rating as a president. It shot up to 90 percent when I wrote *Tea with Terrorists*. His political rating was 90 percent, and I predicted because I wrote *Tea with Terrorists* three years in advance. Now it's only a year and a half in advance, where I predicted everything that was going to happen, including that this war was going to go terribly wrong because it was being waged for the wrong reasons, without any ideas to why we were being killed, and that as a result, this man would lose his midterm election.
+Never cite that. That man had a very low rating as a president. It shot up to 90% when I wrote *Tea with Terrorists*. His political rating was 90%, and I predicted because I wrote *Tea with Terrorists* three years in advance. Now it's only a year and a half in advance, where I predicted everything that was going to happen, including that this war was going to go terribly wrong because it was being waged for the wrong reasons, without any ideas to why we were being killed, and that as a result, this man would lose his midterm election.
 
 [01:54:21] Art Bell:  
 Well,

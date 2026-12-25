@@ -575,7 +575,7 @@ And you know, I I really wish if I had the money and the resources, I could fulf
 But one little problem: they have built shelters.
 
 [00:55:06] Philip Hoag:  
-That's correct. We'll see. This has happened over and over. As soon as the ink got dried on this treaty, where we promised we wouldn't develop a national civil defense network, and they promised that they wouldn't, because the whole idea is if neither of us have civil defense, neither of us would initiate nuclear war because it would result in the destruction of our civilian population. As soon as the ink was dried, they developed a national civil defense program. They've sheltered seventy percent of their population.
+That's correct. We'll see. This has happened over and over. As soon as the ink got dried on this treaty, where we promised we wouldn't develop a national civil defense network, and they promised that they wouldn't, because the whole idea is if neither of us have civil defense, neither of us would initiate nuclear war because it would result in the destruction of our civilian population. As soon as the ink was dried, they developed a national civil defense program. They've sheltered 70% of their population.
 
 [00:55:34] Art Bell:  
 That's what I've heard.

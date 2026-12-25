@@ -1379,7 +1379,7 @@ I have. I mean, there's just so many ways to go at this notion. I'm sorry, I can
 All right.
 
 [02:36:32] Caller 12 (Al):  
-About us, first of all, ironic you should mention mitochondrial DNA because that pegs us at 120 to 150 thousand years ago, not 250 thousand years ago. It's rather precise in terms, but you know the only people I haven't heard this in decades. The only people who still say that we don't use but ten percent of our brains are the people who don't know ninety percent of what our brains do. So that's a question for you to comment on. My second question about our creators is: Do you realize that you're saying that people who could do genetic engineering two hundred fifty thousand years ago wrote on clay tablets? Even early Christians had the sense to use copper.
+About us, first of all, ironic you should mention mitochondrial DNA because that pegs us at 120 to 150 thousand years ago, not 250 thousand years ago. It's rather precise in terms, but you know the only people I haven't heard this in decades. The only people who still say that we don't use but 10% of our brains are the people who don't know 90% of what our brains do. So that's a question for you to comment on. My second question about our creators is: Do you realize that you're saying that people who could do genetic engineering two hundred fifty thousand years ago wrote on clay tablets? Even early Christians had the sense to use copper.
 
 [02:37:12] Art Bell:  
 All right, there is a good one, Lloyd.

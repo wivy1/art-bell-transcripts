@@ -42,7 +42,7 @@ Oh, sure. Well, the Anchorage Tower went down in the Good Friday earthquake in A
 Yeah.
 
 [00:10:30] Jim Berkland:  
-And we lost the top about twenty percent of the KGO tower here in the Bay Area from the World Series quake.
+And we lost the top about 20% of the KGO tower here in the Bay Area from the World Series quake.
 
 [00:10:35] Art Bell:  
 That's right.

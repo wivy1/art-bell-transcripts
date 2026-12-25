@@ -395,7 +395,7 @@ As in starvation. You doubt me because you doubt the validity of the love of the
 You're overloading your cell phone again.
 
 [00:33:03] Caller 3:  
-Listen to me, Mister Bell. The time has come. It is now or never. This country produces ninety percent of the world's pornography. We are awash in pornography, Mister Bell.
+Listen to me, Mister Bell. The time has come. It is now or never. This country produces 90% of the world's pornography. We are awash in pornography, Mister Bell.
 
 [00:33:15] Art Bell:  
 I didn't think that was true. I mean, we do produce the majority of a lot of things, but I don't think pornography.

@@ -1010,7 +1010,7 @@ So a few assassinations can take you a long way.
 I suppose so. So you consider the scenario where Al Qaeda would get hold of a sub to be how probable?
 
 [01:46:00] Howard Bloom:  
-I think that there's a 50 to 60 percent chance of it.
+I think that there's a 50 to 60% chance of it.
 
 [01:46:05] Art Bell:  
 I think that we really have to do something about these subs, Howard.
@@ -1799,13 +1799,13 @@ Well, my estimate was 10, which would be 120 million people, which is roughly th
 That's a lot.
 
 [02:48:03] Howard Bloom:  
-That's a lot. When I sat down with my Islamic friends and started throwing that figure around, they looked at me aghast. They said, "Are you crazy? It's more like 70 percent." Now I don't want to believe that. I really do not want to believe that.
+That's a lot. When I sat down with my Islamic friends and started throwing that figure around, they looked at me aghast. They said, "Are you crazy? It's more like 70%." Now I don't want to believe that. I really do not want to believe that.
 
 [02:48:19] Art Bell:  
 I don't want to believe it either.
 
 [02:48:20] Howard Bloom:  
-But even if it's 10 percent, then it's three times the population of Germany when Germany was under Adolf Hitler.
+But even if it's 10%, then it's three times the population of Germany when Germany was under Adolf Hitler.
 
 [02:48:30] Art Bell:  
 That's sobering. All right, east of the Rockies, you're on the air with Howard Bloom. Hi.

@@ -195,7 +195,7 @@ It always looked a little fake and a little off. Right. And Kubrick hated it. He
 So to you that means it's all fake?
 
 [00:26:59] Jay Weidner:  
-Yeah, it is all fake. If you take the astronauts bouncing around on the moon, and you just take you know put them in a video editing thing, and you speed them up by about 40 percent, they're walking around regular. They're obviously being shot in slow motion. Now here's the thing: Kubrick could not fake in 2001. He could not figure out how to fake slow motion very well. So he shot all the slow motion scenes in slow. I mean, all the low gravity scenes in slow motion because he couldn't really figure out how what zero-g would look like.
+Yeah, it is all fake. If you take the astronauts bouncing around on the moon, and you just take you know put them in a video editing thing, and you speed them up by about 40%, they're walking around regular. They're obviously being shot in slow motion. Now here's the thing: Kubrick could not fake in 2001. He could not figure out how to fake slow motion very well. So he shot all the slow motion scenes in slow. I mean, all the low gravity scenes in slow motion because he couldn't really figure out how what zero-g would look like.
 
 [00:27:36] Art Bell:  
 Okay, can you answer this for me? Why would they fake it? If we actually and you admit we might have gone to the moon. If we did go to the moon, then why fake the photography?
@@ -412,7 +412,7 @@ Well, you know, it's kind of funny. My congressional testimony at the hearings a
 No.
 
 [00:47:25] Stanton Friedman:  
-And one of the things I did in the three months that they were kind enough to keep me there was a survey on government documents, a collection of information, a bibliography, if you will, using one keyword: magneto aerodynamics. And much to my amazement, I got 900 references, and about 90 percent of them were classified.
+And one of the things I did in the three months that they were kind enough to keep me there was a survey on government documents, a collection of information, a bibliography, if you will, using one keyword: magneto aerodynamics. And much to my amazement, I got 900 references, and about 90% of them were classified.
 
 [00:48:11] Art Bell:  
 Does that propulsion get us from here to the moon?

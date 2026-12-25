@@ -404,7 +404,7 @@ Well, it's a little evil. You know. What happened is they took this giant step b
 No, mine does both. Mine does both, the analog and the.
 
 [00:40:42] Art Bell:  
-Yeah, but the nation is, you know, like eighty percent digital now, so it's mostly going to go digital.
+Yeah, but the nation is, you know, like 80% digital now, so it's mostly going to go digital.
 
 [00:40:48] Caller 7:  
 Okay, one more thing before I go.

@@ -663,7 +663,7 @@ I got the material released to me under freedom of information.
 Okay, how much material, percentage wise, remains unreleased?
 
 [01:04:19] Paul H. Smith:  
-Ninety-eight percent.
+98%.
 
 [01:04:20] Art Bell:  
 Oh my God, really?

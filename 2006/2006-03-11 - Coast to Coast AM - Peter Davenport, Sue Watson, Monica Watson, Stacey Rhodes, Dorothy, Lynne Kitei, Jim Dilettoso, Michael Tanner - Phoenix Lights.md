@@ -536,7 +536,7 @@ Oh boy! If it were not for hoaxes, my job would be easy, and this is not an easy
 Well, it's my job to make it sound easy, but no, it's not.
 
 [00:43:13] Peter Davenport:  
-It's every night, relentless. That's exactly what I face on a UFO hotline, and frankly, it is very disheartening. Some days, fully fifty percent of the calls that come to our hotline here in Seattle are young kids, insolent, calling on their cell phones, oftentimes calling from a party. All of them, all at once, to see who can get through to the hotline.
+It's every night, relentless. That's exactly what I face on a UFO hotline, and frankly, it is very disheartening. Some days, fully 50% of the calls that come to our hotline here in Seattle are young kids, insolent, calling on their cell phones, oftentimes calling from a party. All of them, all at once, to see who can get through to the hotline.
 
 [00:43:41] Art Bell:  
 Yeah.

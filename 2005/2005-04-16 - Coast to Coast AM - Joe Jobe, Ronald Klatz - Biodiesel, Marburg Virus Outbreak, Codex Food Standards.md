@@ -434,7 +434,7 @@ Take care, buddy. And I really meant that. The events unfolding before our very 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:38] Art Bell:  
-It is escorting you all through the weekend. How you doing? It's a beautiful one here in the desert, kind of a clear, cool, high desert kind of night with the stars blazing out there, completely clear, just ideal. What not? What is not so ideal? Maybe coming up. Of course, he's probably the world's leading authority in the new clinical science of anti-aging medicine, and so normally he's a very, very optimistic guy, doctor actually. For over a decade now, Dr. Klatz has been integral in the pioneering exploration of new therapies for the treatment and prevention of age-related degenerative disease. He is the physician founder and president of the American Academy of Anti-Aging Medicine., Dr. Klatz is highly regarded by scientific and academic colleagues for his continuing medical education lectures on the demographics of aging and the impact of biomedical technologies on longevity. A consultant for the biotechnology industry and a respected advisor to several members of the U.S. Congress and others on Capitol Hill, Dr. Klatz devotes much of his time to research and to the development of advanced biosciences for the benefit of humanity. So, there's the outline of a very optimistic guy, and normally when when he's on the program, he is very optimistic and very excited about the ability of science, the increasing ability to keep us alive for longer and longer, and and perhaps ultimately even indefinite amounts of time. But he may not sound quite as optimistic tonight because we're going to discuss kind of a different thing with Dr. Klatz, although I'm sure we'll certainly touch on anti-aging. The the news on Marburg is not good. Marburg is a disease, terrible. Actually, we will describe the disease in some detail and its current outbreak in Africa. Some are very concerned that it may be or may be about to become airborne, which would be a nightmare of the of the really of the first most dire degree. So, coming up in a moment, Doctor Ronald Klatz. Stay right where you are. Would you like? Perhaps I'm easily frightened. I don't know. But last week, I read to all of you, and there have been many stories since. A couple of stories about Marburg, which has broken out now in Africa in a very in a very terrible way. Two stories. The second story concerned the possibility that it may be may become airborne, or perhaps already has become airborne. And they were saying that healthcare workers who were using precautions, you know, standard precautions, were coming down with this killer disease. And killer is an understatement, indeed. The mortality rate of this particular strain of Marburg appears to be up around ninety-two to a hundred percent. I mean, it you get it, it kills you. That's all there is to it. But let us begin at the beginning. Doctor Klatz, welcome to the program.
+It is escorting you all through the weekend. How you doing? It's a beautiful one here in the desert, kind of a clear, cool, high desert kind of night with the stars blazing out there, completely clear, just ideal. What not? What is not so ideal? Maybe coming up. Of course, he's probably the world's leading authority in the new clinical science of anti-aging medicine, and so normally he's a very, very optimistic guy, doctor actually. For over a decade now, Dr. Klatz has been integral in the pioneering exploration of new therapies for the treatment and prevention of age-related degenerative disease. He is the physician founder and president of the American Academy of Anti-Aging Medicine., Dr. Klatz is highly regarded by scientific and academic colleagues for his continuing medical education lectures on the demographics of aging and the impact of biomedical technologies on longevity. A consultant for the biotechnology industry and a respected advisor to several members of the U.S. Congress and others on Capitol Hill, Dr. Klatz devotes much of his time to research and to the development of advanced biosciences for the benefit of humanity. So, there's the outline of a very optimistic guy, and normally when when he's on the program, he is very optimistic and very excited about the ability of science, the increasing ability to keep us alive for longer and longer, and and perhaps ultimately even indefinite amounts of time. But he may not sound quite as optimistic tonight because we're going to discuss kind of a different thing with Dr. Klatz, although I'm sure we'll certainly touch on anti-aging. The the news on Marburg is not good. Marburg is a disease, terrible. Actually, we will describe the disease in some detail and its current outbreak in Africa. Some are very concerned that it may be or may be about to become airborne, which would be a nightmare of the of the really of the first most dire degree. So, coming up in a moment, Doctor Ronald Klatz. Stay right where you are. Would you like? Perhaps I'm easily frightened. I don't know. But last week, I read to all of you, and there have been many stories since. A couple of stories about Marburg, which has broken out now in Africa in a very in a very terrible way. Two stories. The second story concerned the possibility that it may be may become airborne, or perhaps already has become airborne. And they were saying that healthcare workers who were using precautions, you know, standard precautions, were coming down with this killer disease. And killer is an understatement, indeed. The mortality rate of this particular strain of Marburg appears to be up around 92 to 100%. I mean, it you get it, it kills you. That's all there is to it. But let us begin at the beginning. Doctor Klatz, welcome to the program.
 
 [00:49:22] Ronald Klatz:  
 Good evening, Art.
@@ -455,16 +455,16 @@ And this is a hemorrhagic virus, hemorrhagic fever, like like Ebola. And until r
 Are you talking about in the last out in this current outbreak?
 
 [00:50:34] Ronald Klatz:  
-In this current outbreak, right. So this is the largest of them all. But you know, people do know about Ebola. I think because it's gotten so much attention because Ebola is such a killer disease. Ebola being 90 percent fatal. Well, Marburg seems to be doing a better job than Ebola now, and that's kind of strange because in the past, Marburg outbreaks were about 30 percent fatal, and so this new exactly
+In this current outbreak, right. So this is the largest of them all. But you know, people do know about Ebola. I think because it's gotten so much attention because Ebola is such a killer disease. Ebola being 90% fatal. Well, Marburg seems to be doing a better job than Ebola now, and that's kind of strange because in the past, Marburg outbreaks were about 30% fatal, and so this new exactly
 
 [00:51:01] Art Bell:  
-Exactly. Excuse me, let me interrupt. Geraldine in New York says, " Hey Art, please ask Dr. Klatz why the mortality rate of the current Marburg outbreak is so high. As of four fifteen, the mortality rate is ninety-two percent. Every site I've seen has lower mortality rates, including the CDC site, which says twenty-three to twenty-five percent. But sure enough, we're hearing this. This particular is is the right word, strain.
+Exactly. Excuse me, let me interrupt. Geraldine in New York says, " Hey Art, please ask Dr. Klatz why the mortality rate of the current Marburg outbreak is so high. As of four fifteen, the mortality rate is 92%. Every site I've seen has lower mortality rates, including the CDC site, which says 23 to 25%. But sure enough, we're hearing this. This particular is is the right word, strain.
 
 [00:51:30] Ronald Klatz:  
 I think that's right term. Yeah.
 
 [00:51:31] Art Bell:  
-All right, this particular strain is killing somewhere between ninety-two and a hundred percent of the people who get it. My God.
+All right, this particular strain is killing somewhere between 92 and 100% of the people who get it. My God.
 
 [00:51:38] Ronald Klatz:  
 Yeah, it's not pretty, and it's not good news. And you know one has to wonder how this virus you know how this virus has changed so rapidly or is there something even more nefarious at work?
@@ -518,7 +518,7 @@ That's horrible. And that doesn't mean that those are left will not die. It does
 Just and there's a long recovery to this as well. I mean, it affects. It really does wreaks havoc with the internal organs of the body, the pancreas, the liver. So you know, this is not something that's going to be so wonderful to recover from either. So just because it didn't kill you, doesn't mean that you're scot free. So
 
 [00:55:00] Art Bell:  
-If you if you're lucky enough to be among the one or two or five percent that doesn't die, and that that's your odds are horrible. I mean, it's so if it does kill you, laying it right out on the table, what happens to your body? What does it do?
+If you if you're lucky enough to be among the 1 or 2 or 5% that doesn't die, and that that's your odds are horrible. I mean, it's so if it does kill you, laying it right out on the table, what happens to your body? What does it do?
 
 [00:55:14] Ronald Klatz:  
 Well, it's these are hemorrhagic fevers. These viruses get into the bloodstream, and they they cause a consumption of the coagulating factors in the blood, the platelets, the things that keep you from from bleeding to death, and in fact, you do bleed to death. The organs start to bleed within themselves, and people will actually bleed through the you know the eyes, the rectum, through their skin. I mean, it's not a pretty sight.
@@ -563,7 +563,7 @@ Well, they know that it it's that it it can be carried or it can be transmitted 
 Well, as sorry as I am for those in Africa, and I'm sure most Americans would join me in this, I read this horrid little novel recently, which actually was, I'm afraid, quite good. And it was a scenario in which, in this case, there was a horrible outbreak of something not even as bad as Marburg in China, and a couple of Al Qaeda terrorists went in and got blood samples, and they went away to a secret little location and started culturing this crap, and set it loose. Well, that would seem like a valid worry with respect to Marburg. I mean, for example, if somebody got a Marburg sample of the current Marburg in Africa and let it loose in Chicago,
 
 [00:58:08] Ronald Klatz:  
-It would not be pretty. It seems to be this new this new strain, and one again wonders how it went from a twenty three percent lethality to you know its current ninety percent plus lethality.
+It would not be pretty. It seems to be this new this new strain, and one again wonders how it went from a 23% lethality to you know its current 90% plus lethality.
 
 [00:58:25] Art Bell:  
 Anybody have any thoughts like you?
@@ -611,7 +611,7 @@ Wow! So what this means is that people do not have anyone who was not around in 
 Well, I remember hearing that on another program, and I wanted to ask those who were born previously to fifty seven. How many of us would likely have immunity?
 
 [01:04:21] Ronald Klatz:  
-People prior to fifty seven would probably, you know, there would be. Well, it's kind of hard to say. Generally, ten percent of the population will come down with the influenza in any one year. But in a pandemic and an influenza outbreak that strikes a large percentage of the population as a killer virus, generally it's more than that. Maybe as much as twenty-five percent are exposed to it.
+People prior to fifty seven would probably, you know, there would be. Well, it's kind of hard to say. Generally, 10% of the population will come down with the influenza in any one year. But in a pandemic and an influenza outbreak that strikes a large percentage of the population as a killer virus, generally it's more than that. Maybe as much as 25% are exposed to it.
 
 [01:04:52] Art Bell:  
 Doctor, hold on. Doctor Ronald Klatz is my guest, and we're discussing once again the little things. But it's the little things that can get you. I can't fathom how they could have sent that out. I can't fathom it. Can any of you out there?
@@ -620,7 +620,7 @@ Doctor, hold on. Doctor Ronald Klatz is my guest, and we're discussing once agai
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:21] Art Bell:  
-The new strain of Marburg, nearly nearly one hundred percent fatal, and it's a disease that virtually causes you to disintegrate, gets rid of the clotting factor in your blood, and then disintegrates your organs, and you bleed to death. Everywhere, it's horrible, and it appears to be a new strain in Africa, a particularly deadly strain. We'll be right back with Dr. Klatz. Here's a question. Once again, Dr. Ronald Klatz. Dr. Klatz, I think I said pretty dramatically. You know, I cannot fathom. I in my wildest dreams, I can't fathom how something like this could get sent out worldwide in a test kit. First of all, it would take so much of the virus; it would have to be an awful lot of the virus in the first place. I mean, you know, I'm sure we keep samples of deadly viruses around on a routine basis. In fact, I know we do. Even the 1918 is held somewhere or another. But but do we manufacture gigantic amounts of it enough to send out to labs all around the world?
+The new strain of Marburg, nearly nearly 100% fatal, and it's a disease that virtually causes you to disintegrate, gets rid of the clotting factor in your blood, and then disintegrates your organs, and you bleed to death. Everywhere, it's horrible, and it appears to be a new strain in Africa, a particularly deadly strain. We'll be right back with Dr. Klatz. Here's a question. Once again, Dr. Ronald Klatz. Dr. Klatz, I think I said pretty dramatically. You know, I cannot fathom. I in my wildest dreams, I can't fathom how something like this could get sent out worldwide in a test kit. First of all, it would take so much of the virus; it would have to be an awful lot of the virus in the first place. I mean, you know, I'm sure we keep samples of deadly viruses around on a routine basis. In fact, I know we do. Even the 1918 is held somewhere or another. But but do we manufacture gigantic amounts of it enough to send out to labs all around the world?
 
 [01:08:44] Ronald Klatz:  
 Well, apparently so. And you know, this is not an innocuous virus either. This is not you know a heavy containment virus. I believe it's a bio level two, but it still is a pathogenic virus. So I mean, it wasn't like it just you know it was just sitting around the lab somewhere.
@@ -798,7 +798,7 @@ Well, not you know. As the World Health Organization said, they sent out they se
 Doctor. Once you've unfortunately, once you've contracted Marburg, is there anything that you, as a doctor, can do to save that person's life? Anything at all?
 
 [01:19:53] Ronald Klatz:  
-Well, right now, the right now, I there is no there is certainly nothing posted by the World Health Organization or the CDC with regard to treatment protocols. So right now, there is nothing besides supportive care, and that's not that's not so great. I mean, again, ninety percent probability of death is not you know a good scenario. Now they're talking about you know the potential of using some newer antiviral agents, and they're talking about the potential of you know of using heparin to inhibit the you know the the the virus eating up all the clotting factors. But this is all experimental right now. Nobody knows how to treat this this this illness.
+Well, right now, the right now, I there is no there is certainly nothing posted by the World Health Organization or the CDC with regard to treatment protocols. So right now, there is nothing besides supportive care, and that's not that's not so great. I mean, again, 90% probability of death is not you know a good scenario. Now they're talking about you know the potential of using some newer antiviral agents, and they're talking about the potential of you know of using heparin to inhibit the you know the the the virus eating up all the clotting factors. But this is all experimental right now. Nobody knows how to treat this this this illness.
 
 [01:20:41] Art Bell:  
 God, and and you would think I'm sure they're working as hard on that as they can right now. I mean, they obviously know what we know. That'd be enough. You'd have to be working hard.
@@ -885,7 +885,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is, and of course Dr. Ronald Klatz, who is my guest. We're talking about Marburg. We're going to talk about other things, but this current outbreak in Africa certainly is disturbingly suspicious. Would that be a good way to put it? This music is ideal for this sort of thing. You remember the beginning of that movie, Captain Tripsville, and the the music starts. The guy drops the vial, and pretty soon the guard at the gate is running, and that's about it. That is to say, the beginning, the end of the world. We'll be right back.
 
 [01:30:23] Art Bell:  
-So in Africa, we have this thing called Marburg with near a one hundred percent fatality rate-not quite, but near a hundred. I mean, just radically, incredibly up from where it was, and with the new apparent added feature of being aerosolized-in other words, droplets in the air, as in a sneeze or a cough, causing another person to get it. These are radical changes, and they're being underpublicized, perhaps for understandable reasons. But you know, here's what I worry about. Let's develop it this way, Doctor. You were referring to the flu, and you said it was a bio level. I would you say three?
+So in Africa, we have this thing called Marburg with near a 100% fatality rate-not quite, but near 100. I mean, just radically, incredibly up from where it was, and with the new apparent added feature of being aerosolized-in other words, droplets in the air, as in a sneeze or a cough, causing another person to get it. These are radical changes, and they're being underpublicized, perhaps for understandable reasons. But you know, here's what I worry about. Let's develop it this way, Doctor. You were referring to the flu, and you said it was a bio level. I would you say three?
 
 [01:31:07] Ronald Klatz:  
 A bio level two. Two.
@@ -984,7 +984,7 @@ Apparently so, and
 Wow,
 
 [01:35:52] Ronald Klatz:  
-You know, I and and not to you know, and I don't want people to stay up and you know have nightmares about Marburg coming to the United States anytime soon. I don't think that there's good reason to expect that. Not yet, anyway. But you know, you're absolutely right. There, you know, there, you know, this is a very troublesome issue. And you know, SARS is 75 percent fatal. Bird flu is 50 percent fatal. And the head of the World Health Organization is talking about a if a bird flu pandemic was to strike, and the bird flu was to that they're that they're fighting right now in Vietnam and in parts of Asia was to you know find its way around the globe, it could lead to perhaps a billion deaths
+You know, I and and not to you know, and I don't want people to stay up and you know have nightmares about Marburg coming to the United States anytime soon. I don't think that there's good reason to expect that. Not yet, anyway. But you know, you're absolutely right. There, you know, there, you know, this is a very troublesome issue. And you know, SARS is 75% fatal. Bird flu is 50% fatal. And the head of the World Health Organization is talking about a if a bird flu pandemic was to strike, and the bird flu was to that they're that they're fighting right now in Vietnam and in parts of Asia was to you know find its way around the globe, it could lead to perhaps a billion deaths
 
 [01:36:41] Art Bell:  
 If if it were to become airborne.
@@ -1020,13 +1020,13 @@ Not right now.
 No. No.
 
 [01:38:20] Ronald Klatz:  
-Well, I'll tell you why I wouldn't travel to Africa. I wouldn't travel to Africa not because of Marburg. I mean, I don't think I'd be concerned about Marburg right now. As a matter of fact, that would not stop me from traveling to Africa. What concerns me is, is I have some colleagues who are in Africa doing doing other types of biological research, separate and apart from the infectious disease. They're doing they're doing work on they're doing work actually in stem cell technology. But the areas of Africa that they're at are have epidemic amounts of Anopheles mosquitoes that carry malaria, and one mosquito bite is all it takes, and you have almost a hundred percent risk of developing malaria unless you are taking anti-malarial drugs, which in and of themselves are not safe.
+Well, I'll tell you why I wouldn't travel to Africa. I wouldn't travel to Africa not because of Marburg. I mean, I don't think I'd be concerned about Marburg right now. As a matter of fact, that would not stop me from traveling to Africa. What concerns me is, is I have some colleagues who are in Africa doing doing other types of biological research, separate and apart from the infectious disease. They're doing they're doing work on they're doing work actually in stem cell technology. But the areas of Africa that they're at are have epidemic amounts of Anopheles mosquitoes that carry malaria, and one mosquito bite is all it takes, and you have almost a 100% risk of developing malaria unless you are taking anti-malarial drugs, which in and of themselves are not safe.
 
 [01:39:18] Art Bell:  
 Well, I was in Africa. I went to a the Kruger Animal Preserve in Africa, and if if I remember anything well and distinctly, Doctor, it was that they had gigantic mosquitoes, and that even the best little huts designed for Westerners didn't keep them out, and you had to sleep in a bed with a mosquito netting around it, and you still got the hell bit out of you when you were out.
 
 [01:39:45] Ronald Klatz:  
-Well, in this particular area of Africa, I won't mention where. My my my friends tell me that that the penetration of malaria is almost a hundred percent, and so if they're not on anti-malarial medication, they will certainly succumb to malaria. And this particular area of Africa has a twenty percent fatality rate among newborns.
+Well, in this particular area of Africa, I won't mention where. My my my friends tell me that that the penetration of malaria is almost 100%, and so if they're not on anti-malarial medication, they will certainly succumb to malaria. And this particular area of Africa has a 20% fatality rate among newborns.
 
 [01:40:11] Art Bell:  
 Well, even the even the supposedly relatively safe part of Africa I was in required that I take anti-malarial medicine while before I got there, and while I was there, and for I think five days after I left.
@@ -1074,7 +1074,7 @@ It's breakthrough. It's a technology that's not just great promise. It's a techn
 Can I back up? Cancer is you know the big C, right? You said they're using stem cells to cure cancer in dogs. What kind of cancer, and with what success rate?
 
 [01:42:54] Ronald Klatz:  
-Well, it's only experimental, so there's not you know there's not I can't tell you what the success rate is because there's only been a few cases. But in the few cases that have been reported, it's been 100 percent successful for leukemia.
+Well, it's only experimental, so there's not you know there's not I can't tell you what the success rate is because there's only been a few cases. But in the few cases that have been reported, it's been 100% successful for leukemia.
 
 [01:43:04] Art Bell:  
 That's a wow!
@@ -1404,7 +1404,7 @@ Yeah, and I talk about this, by the way, in my book, Infection Protection. And a
 Doctor, what additional percentage of protection would be afforded by that? Do you know?
 
 [02:02:56] Ronald Klatz:  
-Well, some of the researchers are talking about perhaps eighty percent. eighty percent protection, possibly. Now the literature, I mean, the news services are talking about that this, in fact, this product is under development and it might be available in another five years. Well, what the heck are they waiting five years for? Why should such a product, which is topical, which is not an internally taken drug, require five years of research and development when ostensibly millions of people are infected and you know thousands are dying every year or tens of thousands are dying every year?
+Well, some of the researchers are talking about perhaps 80%. 80% protection, possibly. Now the literature, I mean, the news services are talking about that this, in fact, this product is under development and it might be available in another five years. Well, what the heck are they waiting five years for? Why should such a product, which is topical, which is not an internally taken drug, require five years of research and development when ostensibly millions of people are infected and you know thousands are dying every year or tens of thousands are dying every year?
 
 [02:03:35] Art Bell:  
 Well, I thought that kind of urgent emergency need would cause such product to transcend the usual years of required testing.
@@ -1726,7 +1726,7 @@ There are there are ways to sequence sequence tissues or sequence genetics in an
 Well, wait a minute. You're saying there is a way. There
 
 [02:27:58] Ronald Klatz:  
-Are ways to get indications, but there is not. I don't think there is an absolute hundred percent way to say yes. This this occurred by the hand of man, or this occurred by nature. There are things that make you suspicious if you see sequences that don't occur within nature.
+Are ways to get indications, but there is not. I don't think there is an absolute 100% way to say yes. This this occurred by the hand of man, or this occurred by nature. There are things that make you suspicious if you see sequences that don't occur within nature.
 
 [02:28:15] Art Bell:  
 All right. Let's take the AIDS virus for example. There are so many suspicious things about that. It was discussed at a congressional or a Senate hearing. There's, you know, that's that's well known that such a virus could be constructed prior to its emergence. I might add. Yeah. But another
@@ -2071,7 +2071,7 @@ Oh, excellent, excellent.
 Hold on a second. If there's a cure for cancer, let's hear it.
 
 [02:51:27] Ronald Klatz:  
-Well, I mean, there's there's there's there's things that work right now. I mean, there are, you know, we talked about the stem cells and with with leukemia. There's experimental things that are working right now. There are people who get cured of cancer every day. Ninety percent of all stage one cancers are in fact curable. Stage one cancer is when you've caught it about the size of a pea or smaller. You can cut that out, or burn it out, or freeze it out, and eliminate it, and it'll never, you know, it'll never develop into anything else, you know. But do people? How many people go through the kind of cancer screening that would allow them to find cancer at stage one?
+Well, I mean, there's there's there's there's things that work right now. I mean, there are, you know, we talked about the stem cells and with with leukemia. There's experimental things that are working right now. There are people who get cured of cancer every day. 90% of all stage one cancers are in fact curable. Stage one cancer is when you've caught it about the size of a pea or smaller. You can cut that out, or burn it out, or freeze it out, and eliminate it, and it'll never, you know, it'll never develop into anything else, you know. But do people? How many people go through the kind of cancer screening that would allow them to find cancer at stage one?
 
 [02:52:00] Art Bell:  
 Almost none.

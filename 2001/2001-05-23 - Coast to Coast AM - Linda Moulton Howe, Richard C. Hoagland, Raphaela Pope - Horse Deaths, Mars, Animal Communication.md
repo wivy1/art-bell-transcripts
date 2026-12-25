@@ -65,7 +65,7 @@ Oh, there's no doubt in my mind that that number of 500 doesn't probably represe
 Oh my gosh!
 
 [00:12:11] Stephen Jackson:  
-Yeah, that 500 number is extremely misleading because you know you have I have clients that have lost 80 to 100 percent of the early embryos, the early breedings that they've had from February bred mares. I have a farm that had 72 mares bred in February, and 72 mares have slipped.
+Yeah, that 500 number is extremely misleading because you know you have I have clients that have lost 80 to 100% of the early embryos, the early breedings that they've had from February bred mares. I have a farm that had 72 mares bred in February, and 72 mares have slipped.
 
 [00:12:38] Art Bell:  
 My gosh!

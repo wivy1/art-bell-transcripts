@@ -281,7 +281,7 @@ Oh, that's right.
 As back as far as 1700s go. Yeah. Where is this big hemp victory for in WWII that we had at one time? Hemp victory.
 
 [00:26:36] Art Bell:  
-Hemp for- Hemp for Victory is what it was actually. Yes. Look, it's time we took off the idiot blinders. Marijuana is not nearly so harmful as is alcohol. That's fact. The cost of alcohol to our national economy is about $100 billion or better per year. Very damaging. The cost of marijuana in that regard would probably be just a tiny fraction of one percent of alcohol. So there you are, Wildcard line. You're on the air. Hello.
+Hemp for- Hemp for Victory is what it was actually. Yes. Look, it's time we took off the idiot blinders. Marijuana is not nearly so harmful as is alcohol. That's fact. The cost of alcohol to our national economy is about $100 billion or better per year. Very damaging. The cost of marijuana in that regard would probably be just a tiny fraction of 1% of alcohol. So there you are, Wildcard line. You're on the air. Hello.
 
 [00:27:15] Caller 6 (Mark):  
 Good evening, Art.
@@ -1064,7 +1064,7 @@ Right. Right. I mean, that's that. That's we do. We do the science in the same w
 Mm-hmm.
 
 [00:57:27] William A. Tiller:  
-And then, so the third one was this: this increasing of the thermodynamic activity of a particular liver enzyme, alkaline phosphatase. And we were successful with that to about 20 percent, 25 percent, and then the fourth target experiment was to move to a simple living system, which were fruit fly larvae, and the intention statement there was to increase the ATP ratio to the ADP in the cells of fruit fly larvae.
+And then, so the third one was this: this increasing of the thermodynamic activity of a particular liver enzyme, alkaline phosphatase. And we were successful with that to about 20%, 25%, and then the fourth target experiment was to move to a simple living system, which were fruit fly larvae, and the intention statement there was to increase the ATP ratio to the ADP in the cells of fruit fly larvae.
 
 [00:58:01] Art Bell:  
 I don't know what that is.
@@ -1088,7 +1088,7 @@ To increase the ATP to ADP, which means that the larva would have more inherent 
 And your successful percentage?
 
 [00:58:42] William A. Tiller:  
-We were successful to the order of 15-20 percent in the ATP to ADP, and we were able to reduce the larval development time to the adult fly stage by 25 percent.
+We were successful to the order of 15-20% in the ATP to ADP, and we were able to reduce the larval development time to the adult fly stage by 25%.
 
 [00:58:58] Art Bell:  
 Oh, all of this is a gigantic wow!

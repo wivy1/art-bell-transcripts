@@ -890,13 +890,13 @@ First of all, there aren't millions.
 Well, there are
 
 [01:09:28] Michael Shermer:  
-Actually. And second of all, different sightings have different explanations. There's not one universal explanation for all UFO sightings, and most serious ufologists will admit that a good ninety percent or so of the sightings are explainable.
+Actually. And second of all, different sightings have different explanations. There's not one universal explanation for all UFO sightings, and most serious ufologists will admit that a good 90% or so of the sightings are explainable.
 
 [01:09:42] Art Bell:  
 Sure.
 
 [01:09:43] Michael Shermer:  
-So what we're down to here is is looking at that ten percent anomalies that are unexplained by traditional methods?
+So what we're down to here is is looking at that 10% anomalies that are unexplained by traditional methods?
 
 [01:09:50] Art Bell:  
 Granted.
@@ -920,7 +920,7 @@ But a serious scientific investigation is not the same thing as aliens landed he
 No, it isn't.
 
 [01:10:18] Michael Shermer:  
-In science, we have what's called the residue problem. There'll always be a residue of unexplained anomalies that that the dominant theory at the time cannot explain, and that's just simply the way it is. It's just the built-in limitations. Can't explain everything. So, before you overturn the dominant theory that explains ninety percent of the data, however, your new theory has to explain the ninety percent and something more. And that's the problem with trying to introduce a new theory. It's not that paradigms can't shift and new theories can't be introduced. That happens all the time.
+In science, we have what's called the residue problem. There'll always be a residue of unexplained anomalies that that the dominant theory at the time cannot explain, and that's just simply the way it is. It's just the built-in limitations. Can't explain everything. So, before you overturn the dominant theory that explains 90% of the data, however, your new theory has to explain the 90% and something more. And that's the problem with trying to introduce a new theory. It's not that paradigms can't shift and new theories can't be introduced. That happens all the time.
 
 [01:10:50] Art Bell:  
 Yes.
@@ -1162,7 +1162,7 @@ Well, we have. I want to first of all thank everybody for prayer. I believe in p
 Wow.
 
 [01:30:42] Whitley Strieber:  
-The other half, fifty percent of those Come out with no deficit. In other words, they recover fully. The other fifty percent have some deficit, and so let's pray for recover fully.
+The other half, 50% of those Come out with no deficit. In other words, they recover fully. The other 50% have some deficit, and so let's pray for recover fully.
 
 [01:30:56] Art Bell:  
 Okay.

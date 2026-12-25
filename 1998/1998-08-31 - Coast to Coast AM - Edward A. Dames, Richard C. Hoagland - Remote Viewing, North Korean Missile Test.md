@@ -1109,7 +1109,7 @@ Yeah, I guess so. There is a lot that you haven't told me. In other words, there
 That's right. Or I would end up where the alleged Richard C. Hoagland informant would be if that informant had really done that.
 
 [01:18:46] Art Bell:  
-You're not an economist. I just got the Asia close. Every single Asian country in the entire Pacific is down, except Japan, and the Nikkei is up 261 points, or 1.86 percent. Every other Asian country, period, is down. I could list them by wound. Would you imagine there was intervention on the part of the Japanese government?
+You're not an economist. I just got the Asia close. Every single Asian country in the entire Pacific is down, except Japan, and the Nikkei is up 261 points, or 1.86%. Every other Asian country, period, is down. I could list them by wound. Would you imagine there was intervention on the part of the Japanese government?
 
 [01:19:15] Ed Dames:  
 Yes, I think there was. Just like there will be here.

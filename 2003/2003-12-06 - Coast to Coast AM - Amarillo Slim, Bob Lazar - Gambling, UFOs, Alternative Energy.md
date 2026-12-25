@@ -1127,7 +1127,7 @@ Maybe I can't. I actually can't remember the exact reason, but it was just the p
 Wasn't the Testor company that makes models came out with a model of a UFO of a flying saucer, quite a unique scale model of a flying saucer. I have one of them. And how much of your input was used to create that model?
 
 [01:21:17] Bob Lazar:  
-Oh, a hundred percent.
+Oh, 100%.
 
 [01:21:18] Art Bell:  
 A hundred percent.

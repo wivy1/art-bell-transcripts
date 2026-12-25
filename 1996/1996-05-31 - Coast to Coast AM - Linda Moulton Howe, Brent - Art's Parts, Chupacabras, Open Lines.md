@@ -94,7 +94,7 @@ They found essentially that it was above 99% aluminum, which is essentially a ki
 I've heard nine nine nine nine.
 
 [00:12:40] Linda Moulton Howe:  
-Yeah, the the Alcoa aluminum people will refer to it as four nines aluminum. Now, one of the small rectangles with the tiny slits in it showed about one percent manganese. So it was at least it had a trace of another element in it.
+Yeah, the the Alcoa aluminum people will refer to it as four nines aluminum. Now, one of the small rectangles with the tiny slits in it showed about 1% manganese. So it was at least it had a trace of another element in it.
 
 And there were some very small grains of silicon, about one to two microns in diameter, attached to two of the metal fragments. But they were not alloyed within the aluminum. It was perhaps contact. This might come into contact if if the pieces had been on the ground. And
 
@@ -164,7 +164,7 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 Eas
 Radio from the high desert in the nighttime live because this radio station cares enough to have live talk radio on. The mystery deepens. In a moment, we did a destructive test on one of the pieces. We had to know what was inside. In a moment, you'll find out. Now the mystery continues. I authorized a destructive test to be done. Linda called me and said, " How about it?" I said, " okay, fine. I got to know. We've got to know now. So let's cut it open, and and we expected to find some other metal, some other alloy that would account for this tremendous weight difference. Somebody just sent me a fax. It said, perhaps there is some detail inside that is not aluminum. That that would explain the whole thing. So we cut it open, and what happened?
 
 [00:20:38] Linda Moulton Howe:  
-Well, Art, a metallurgist was involved in this particular one, and they put the piece in wax, and they cut through, and they look at the cross section, and there's more aluminum, and the only thing that they could come up with that was any different than just more aluminum, aluminum, aluminum. As we said a couple of weeks ago, is less than one percent zinc. Somewhat in the center of the cross section, but essentially it was one big aluminum peak again. So there wasn't any discernible structure there. It was again apparently above ninety or yeah, was above ninety nine percent aluminum with less than one percent zinc when they did the cross section.
+Well, Art, a metallurgist was involved in this particular one, and they put the piece in wax, and they cut through, and they look at the cross section, and there's more aluminum, and the only thing that they could come up with that was any different than just more aluminum, aluminum, aluminum. As we said a couple of weeks ago, is less than 1% zinc. Somewhat in the center of the cross section, but essentially it was one big aluminum peak again. So there wasn't any discernible structure there. It was again apparently above ninety or yeah, was above 99% aluminum with less than 1% zinc when they did the cross section.
 
 [00:21:31] Art Bell:  
 So there was no element in there that could account, even begin to account, for the weight.

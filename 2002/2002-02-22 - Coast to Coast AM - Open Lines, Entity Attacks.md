@@ -1504,13 +1504,13 @@ Twenty-five years ago, I did it.
 Listen, we don't have a lot of time, so I understand we're on a radio phone. What were the results? And by what percent?
 
 [01:33:00] Caller 18:  
-Ninety percent of the people did it right.
+90% of the people did it right.
 
 [01:33:02] Art Bell:  
-Ninety percent.
+90%.
 
 [01:33:03] Caller 18:  
-And ten percent had it reversed. Ninety percent, the positive grew, the negative died. The water turned brown. The other, it grew.
+And 10% had it reversed. 90%, the positive grew, the negative died. The water turned brown. The other, it grew.
 
 [01:33:13] Art Bell:  
 That's incredible. All right, I appreciate it. I know you're on a radio phone there. So you kill the bad carrots, or the ones you have dubbed bad. You do it with your mind, and you cause the good ones to flourish. Murder by mind. Back into the dark of night. West of the Rockies, you are on the air.

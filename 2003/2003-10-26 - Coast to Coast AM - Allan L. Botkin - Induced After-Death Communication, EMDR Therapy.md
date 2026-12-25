@@ -1352,7 +1352,7 @@ Can I just add one more point, just for completeness?
 You certainly may.
 
 [01:43:12] Allan L. Botkin:  
-You asked me about you know how do I do this induction, and I left out the very last part of it, which is crucial. As I was saying, when I was first doing this core focused eye movement, which is a different form of eye movement, about 15 percent of my guys were having this experience, and I thought, wouldn't it be nice if I could raise that beyond 15 percent, so more people could have this good feeling.
+You asked me about you know how do I do this induction, and I left out the very last part of it, which is crucial. As I was saying, when I was first doing this core focused eye movement, which is a different form of eye movement, about 15% of my guys were having this experience, and I thought, wouldn't it be nice if I could raise that beyond 15%, so more people could have this good feeling.
 
 [01:43:36] Art Bell:  
 Yes.
@@ -1382,7 +1382,7 @@ And I take a lot of time, a lot of care with patients I work with, to tell them 
 So you've developed this procedure now to the point where you can take in the high ninety percentile.
 
 [01:45:29] Allan L. Botkin:  
-Okay. This is a perfect time for that question too. I was doing virtually everybody, 98 percent, and the two percent that they weren't having ADCs, it was really clearly obvious why they just didn't want to follow through on the procedure, or something else came up, they didn't want to work on, or something.
+Okay. This is a perfect time for that question too. I was doing virtually everybody, 98%, and the 2% that they weren't having ADCs, it was really clearly obvious why they just didn't want to follow through on the procedure, or something else came up, they didn't want to work on, or something.
 
 [01:45:47] Art Bell:  
 Doctor, hold your response. Okay, we're at the bottom of the hour, and we'll be right back, and we'll deal with that two percent. Find out what the current percentage is from the high desert. I'm Art Bell.
@@ -1400,7 +1400,7 @@ Indeed, it is. Doctor Allan Botkin is my guest. We're talking about communicatio
 Thank you.
 
 [01:48:29] Art Bell:  
-Ah, all right. You were about to talk to us about the. You said you had 98 percent, and then you had two percent that you couldn't move, couldn't get to have this experience.
+Ah, all right. You were about to talk to us about the. You said you had 98%, and then you had 2% that you couldn't move, couldn't get to have this experience.
 
 [01:48:43] Allan L. Botkin:  
 Yeah. When that was happening, I actually considered the idea of offering this to people and actually guaranteeing the results. If you don't have an ADC, you don't owe me anything, kind of. Which of course would be unheard of in the field of psychology or even medicine, for that matter.
@@ -1415,7 +1415,7 @@ But I did run into a little bit of a snag, which was once I was announced my ser
 Well, sure.
 
 [01:49:27] Allan L. Botkin:  
-The ninety eight percent were people who came to me for trauma work or grief work? They weren't coming with the expectation of having an ADC. Those people were just simply easier to induce.
+The 98% were people who came to me for trauma work or grief work? They weren't coming with the expectation of having an ADC. Those people were just simply easier to induce.
 
 [01:49:41] Art Bell:  
 Yes.
@@ -1445,13 +1445,13 @@ It does, and you know, I've learned a lot of things that surprised me along the 
 What all right? What about?
 
 [01:50:42] Allan L. Botkin:  
-But anyway, the 98 percent dropped to about 70 percent.
+But anyway, the 98% dropped to about 70%.
 
 [01:50:46] Art Bell:  
 Seventy with those who were seeking.
 
 [01:50:49] Allan L. Botkin:  
-So, so people who seek it can you know the chances are about 70 percent, best I can figure, but that's considerably lower than the 98%.
+So, so people who seek it can you know the chances are about 70%, best I can figure, but that's considerably lower than the 98%.
 
 [01:50:59] Art Bell:  
 You're right. These are surprises. Yeah. What about people with significant religious disposition, very strong fundamentalist type believers?
@@ -2150,7 +2150,7 @@ Yeah, you're right. In that sense, in a much broader definition of an altered or
 Doctor, a straight answer here: Have there been any guided ADCs that went wrong?
 
 [02:46:20] Allan L. Botkin:  
-Not out of the few thousand we've done. It's 100 percent. They've all gone right.
+Not out of the few thousand we've done. It's 100%. They've all gone right.
 
 [02:46:25] Art Bell:  
 They've all gone right.

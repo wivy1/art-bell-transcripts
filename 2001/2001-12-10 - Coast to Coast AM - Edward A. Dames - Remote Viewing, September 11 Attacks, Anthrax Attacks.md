@@ -464,10 +464,10 @@ That good. That you know there are people who argue with that, and they say, "Oh
 Now, Art, as an individual,
 
 [01:11:30] Art Bell:  
-I want to add that those people are not saying remote viewing doesn't work. I understand. They're just saying that thirty percent, only thirty percent, and they say that is an astounding hit rate. But you're claiming something much higher toward like no errors.
+I want to add that those people are not saying remote viewing doesn't work. I understand. They're just saying that 30%, only 30%, and they say that is an astounding hit rate. But you're claiming something much higher toward like no errors.
 
 [01:11:47] Edward A. Dames:  
-Well, as experts, Art, and there aren't that many experts. You can count them on one hand. That the number of experts in the United States, we have a running twenty percent error rate that we acknowledge as experts. Eighty percent of our data is individuals. Nominally, eighty percent is correct. But when we work as a team, the mutually corroborating data in this discipline is a hundred percent.
+Well, as experts, Art, and there aren't that many experts. You can count them on one hand. That the number of experts in the United States, we have a running 20% error rate that we acknowledge as experts. 80% of our data is individuals. Nominally, 80% is correct. But when we work as a team, the mutually corroborating data in this discipline is 100%.
 
 [01:12:11] Art Bell:  
 How big a team? How big a team is required for a hundred percent?
@@ -509,7 +509,7 @@ Of course, I didn't get any details because that would get into the actual techn
 Oh, Ed, you got as close as a human could possibly get without getting so specific that you would have given away technology.
 
 [01:13:41] Edward A. Dames:  
-That's right, and that would not have been fair because people worked hard on that device, and that would, for all intents and purposes, be industrial espionage or what is in the business now called business research, to use the vernacular. So that took me by myself three remote viewing sessions to produce that amount of information alone, working alone. So I and I know that I run a twenty percent error rate, but I have ways of error trapping to bring it up to ninety percent. Meaning I'll still be stuck with a 10% error rate nominally. That would not be the case if I used another expert remote viewer.
+That's right, and that would not have been fair because people worked hard on that device, and that would, for all intents and purposes, be industrial espionage or what is in the business now called business research, to use the vernacular. So that took me by myself three remote viewing sessions to produce that amount of information alone, working alone. So I and I know that I run a 20% error rate, but I have ways of error trapping to bring it up to 90%. Meaning I'll still be stuck with a 10% error rate nominally. That would not be the case if I used another expert remote viewer.
 
 [01:14:22] Art Bell:  
 How do you do that?
@@ -1007,7 +1007,7 @@ Yeah, or at least bovine species.
 All right,
 
 [02:12:47] Edward A. Dames:  
-Cattle. So no food for cattle and no food for people in terms of grasses. Eighty percent of the world eats those things that this thing attacks.
+Cattle. So no food for cattle and no food for people in terms of grasses. 80% of the world eats those things that this thing attacks.
 
 [02:12:55] Art Bell:  
 All right.

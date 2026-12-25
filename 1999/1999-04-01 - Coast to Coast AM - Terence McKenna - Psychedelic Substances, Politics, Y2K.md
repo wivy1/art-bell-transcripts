@@ -156,7 +156,7 @@ Yes.
 You know, the prison builders, the rehab people, the criminal syndicates, the bought-off cops, the paid-off judges. Everybody is making money on this racket that they pretend to wring their hands over.
 
 [00:29:15] Art Bell:  
-That's absolutely correct, and heaven knows what the police would do if they couldn't chase narcotics people. They would literally have about 10 percent or 20 percent at most of their job left, and I think our prisons would be more or less about 60 or 70 percent empty as compared to their present content.
+That's absolutely correct, and heaven knows what the police would do if they couldn't chase narcotics people. They would literally have about 10% or 20% at most of their job left, and I think our prisons would be more or less about 60 or 70% empty as compared to their present content.
 
 [00:29:39] Terence McKenna:  
 The courts would unclog, and lawyers would have to find honest work.
@@ -2160,7 +2160,7 @@ Well, I think we're going to see psychedelic-assisted psychotherapy, and in fact
 So that you could see it go that direction. In other words, there would be legitimate use, legitimate prescription. You would go to the doctor, and you would say, "I'm depressed. I'm in a unrecoverable state of depression, or something, or I'm whatever." And they would prescribe something that would literally alter your perception.
 
 [03:12:13] Terence McKenna:  
-Well, the cure rate of chronic alcoholism with one trip of LSD in the early '60s was 50 percent. 50 percent with-
+Well, the cure rate of chronic alcoholism with one trip of LSD in the early '60s was 50%. 50% with-
 
 [03:12:24] Art Bell:  
 Really? Really?

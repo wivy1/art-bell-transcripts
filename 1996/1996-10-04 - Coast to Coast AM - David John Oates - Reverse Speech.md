@@ -757,7 +757,7 @@ All right, let's hear some more on Mr. Clinton.
 Okay, here's Bill Clinton. The forwards he's talking about the criticisms he's getting from the Republicans about his policies. Okay. Oh yes.
 
 [00:52:49] Bill Clinton (recording):  
-There's been study after study after study saying that I have either done or worked very hard to do eighty percent of what I outlined in 1992. One book just came out and said it was over ninety percent. One scholar said I kept a higher percentage of my commitments than the last five presidents.
+There's been study after study after study saying that I have either done or worked very hard to do 80% of what I outlined in 1992. One book just came out and said it was over 90%. One scholar said I kept a higher percentage of my commitments than the last five presidents.
 
 [00:53:06] David John Oates:  
 He's just had a whole lot of intensive questioning. Obviously, he doesn't like the criticisms thrown at him because reversal says I deserve Bob's silence. Now that's very significant. He uses the name Bob. Bob Dole. It's very common in reverse speech to hear names in reverse, and a lot of the work I've done with police. Well, some of the work I've done with police have actually had full names of accomplices in crime.

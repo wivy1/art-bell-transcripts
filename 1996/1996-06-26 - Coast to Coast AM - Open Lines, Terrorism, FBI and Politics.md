@@ -496,7 +496,7 @@ Well, rhetorically, with his rhetoric, he does.
 Yes. The in fact, the vision he has, I think, if it is enunciated at all, or it actually comes through pretty subtly, but it's dangerous to me. I mean, we know enough of his vision. I do that. I don't want it.
 
 [00:40:18] Art Bell:  
-Okay. Well, then, how do you account for the fact that seven out of ten Americans almost said, "Oh yes, you know, they were going after dirt." We believe that, but seventeen percent still separate Bill Clinton and Bob Dole. Now, how do you account for that?
+Okay. Well, then, how do you account for the fact that seven out of ten Americans almost said, "Oh yes, you know, they were going after dirt." We believe that, but 17% still separate Bill Clinton and Bob Dole. Now, how do you account for that?
 
 [00:40:32] Caller 8:  
 Well, thank you. That's really what I wanted to call about initially. I think that more and more, and it's among younger people, but I think it's older people too. I think there's an apathy setting in.
@@ -967,7 +967,7 @@ And then he turns over to Mr. Kennedy. He says, "Kennedy, Mr. Kennedy, did you h
 So I missed all that. Now, when did that occur? Was that late in the afternoon or something? I
 
 [01:14:57] Caller 16 (Don):  
-Yeah, yeah, it was like well, maybe I was asleep And something else about the polls that I found out. This guy who is a poll expert, he says he discovered that most of these polls, well, the Democratic electorate makes up about thirty-four percent, and so typically these polls include higher percentage of Democrats than independents or other affiliations. Well, so I mean that would account for.
+Yeah, yeah, it was like well, maybe I was asleep And something else about the polls that I found out. This guy who is a poll expert, he says he discovered that most of these polls, well, the Democratic electorate makes up about 34%, and so typically these polls include higher percentage of Democrats than independents or other affiliations. Well, so I mean that would account for.
 
 [01:15:29] Art Bell:  
 In other words, wait a minute. Wait a minute. Wait a minute. Yes, that would account for it if it's true. But I don't believe it. They must to claim a scientific poll do a scientific sample.

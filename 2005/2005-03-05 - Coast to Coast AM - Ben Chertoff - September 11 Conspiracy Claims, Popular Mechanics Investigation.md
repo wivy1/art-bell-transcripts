@@ -582,7 +582,7 @@ Exactly. Exactly. What happens is you have this massive heat and it's going to s
 And the result?
 
 [01:34:08] Ben Chertoff:  
-What they found was the steel weakening significantly, and they think that there were pockets of areas that were over 1,800 degrees, and at that point, steel has usually less than ten percent of its structural strength.
+What they found was the steel weakening significantly, and they think that there were pockets of areas that were over 1,800 degrees, and at that point, steel has usually less than 10% of its structural strength.
 
 [01:34:23] Art Bell:  
 Wow!
@@ -714,13 +714,13 @@ Right, and that seems to be the one that at the end they'll say, "Well, okay, fi
 And?
 
 [01:43:00] Ben Chertoff:  
-Well, it turns out that the damage to the building facade, and they were able to piece this together from the evidence that they that was collected from Ground Zero. Of course, that is indeed another conspiracy in itself that all the steel was shipped overseas immediately afterwards. I mean, of course, most of the steel was. I mean, you had two buildings worth of steel, but a lot of it was collected as evidence. I mean, small pieces of it. You don't need all the steel to make your to do your investigation. What happened was with World Trade Center Seven when the North Tower collapsed, an enormous amount of debris fell on the building itself and actually scooped out upwards of 25 percent of the south facade. And of course, there no, I'm sorry.
+Well, it turns out that the damage to the building facade, and they were able to piece this together from the evidence that they that was collected from Ground Zero. Of course, that is indeed another conspiracy in itself that all the steel was shipped overseas immediately afterwards. I mean, of course, most of the steel was. I mean, you had two buildings worth of steel, but a lot of it was collected as evidence. I mean, small pieces of it. You don't need all the steel to make your to do your investigation. What happened was with World Trade Center Seven when the North Tower collapsed, an enormous amount of debris fell on the building itself and actually scooped out upwards of 25% of the south facade. And of course, there no, I'm sorry.
 
 [01:43:44] Art Bell:  
 I just said my God. That's already documented visually at this point.
 
 [01:43:50] Ben Chertoff:  
-Well, there aren't many photos of the south facade, which is the problem, because that was below where the World Trade Center was, and most of Lower Manhattan was uninhabitable. You couldn't, you just couldn't get down there at that point. But they were able to piece together that 25 percent of it was knocked out. And of course, World Trade Center Seven itself was an unusual design. It had these massive open floors, so you had many, many thousands of square feet of office space, without load bearing columns in between them. There were fewer columns carrying load, and so knocking out a couple of those really destabilized the entire building. And as you watch these videos of the building, you can see and they were able to NIST was able to chart exactly how the collapse happened. Some of the interior portions on the eastern south face of the building were knocked out. Of course, a fire raged in there for seven hours. Most of it fed from a pressurized diesel line from the basement, which was not available to the FEMA investigators. They didn't know about
+Well, there aren't many photos of the south facade, which is the problem, because that was below where the World Trade Center was, and most of Lower Manhattan was uninhabitable. You couldn't, you just couldn't get down there at that point. But they were able to piece together that 25% of it was knocked out. And of course, World Trade Center Seven itself was an unusual design. It had these massive open floors, so you had many, many thousands of square feet of office space, without load bearing columns in between them. There were fewer columns carrying load, and so knocking out a couple of those really destabilized the entire building. And as you watch these videos of the building, you can see and they were able to NIST was able to chart exactly how the collapse happened. Some of the interior portions on the eastern south face of the building were knocked out. Of course, a fire raged in there for seven hours. Most of it fed from a pressurized diesel line from the basement, which was not available to the FEMA investigators. They didn't know about
 
 [01:44:59] Art Bell:  
 So that just fed the fire -

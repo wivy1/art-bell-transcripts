@@ -386,7 +386,7 @@ Well, I can tell you exactly. Ask me if there's scientific proof. There's statis
 Yes,
 
 [00:33:03] Roger Leir:  
-And we find looking at 17 functional growth characteristics in a 40-year period, 1947 to 1987, they've been accelerated from 16-that's one six-to 80 percent.
+And we find looking at 17 functional growth characteristics in a 40-year period, 1947 to 1987, they've been accelerated from 16-that's one six-to 80%.
 
 [00:33:17] Art Bell:  
 Wow!
@@ -428,10 +428,10 @@ Well, let's look at the few figures that we have from the Roper poll, for exampl
 Yes,
 
 [00:36:11] Roger Leir:  
-About fifteen percent.
+About 15%.
 
 [00:36:15] Art Bell:  
-So you're suggesting you you do believe that fifteen percent of the totality of the population is implanted.
+So you're suggesting you you do believe that 15% of the totality of the population is implanted.
 
 [00:36:22] Roger Leir:  
 To the totalitarian of the abductee
@@ -785,22 +785,22 @@ Well, let's let's do Mars. The average reflectivity of Martian stuff, mesas, gro
 Yes,
 
 [00:57:06] Richard C. Hoagland:  
-Is seven to fifteen percent.
+Is 7 to 15%.
 
 [00:57:08] Art Bell:  
 Seven to fifteen.
 
 [00:57:09] Richard C. Hoagland:  
-A really bright area is twenty percent.
+A really bright area is 20%.
 
 [00:57:12] Art Bell:  
-Twenty percent, and yet what we have on the eastern face here of the face is ninety one over
+20%, and yet what we have on the eastern face here of the face is ninety one over
 
 [00:57:19] Richard C. Hoagland:  
-Ninety nine percent.
+99%.
 
 [00:57:20] Art Bell:  
-Over ninety nine percent. That's like
+Over 99%. That's like
 
 [00:57:22] Richard C. Hoagland:  
 The sun is not up yet.

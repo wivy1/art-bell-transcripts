@@ -1010,7 +1010,7 @@ I'll give you what we call in statistics a confidence interval.
 Okay.
 
 [02:03:35] Bart Kosko:  
-With 95 percent confidence, it'll be plus or minus five years, plus or minus a year, 2020. So between 2015 and 2025,
+With 95% confidence, it'll be plus or minus five years, plus or minus a year, 2020. So between 2015 and 2025,
 
 [02:03:47] Art Bell:  
 Yes,
@@ -1490,7 +1490,7 @@ Yes, I would.
 And again, your expectation is that in a by the year 2020 or so,
 
 [02:49:33] Bart Kosko:  
-Plus or minus five years, with 95 percent confidence, big things will happen.
+Plus or minus five years, with 95% confidence, big things will happen.
 
 [02:49:39] Art Bell:  
 Well, of course, you know they said that about robots.

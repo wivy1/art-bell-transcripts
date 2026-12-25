@@ -372,7 +372,7 @@ Pardon?
 That's a little hard to believe.
 
 [00:29:26] Caller 6:  
-Well, I heard there's something like one tenth of one percent population that are minority.
+Well, I heard there's something like one tenth of 1% population that are minority.
 
 [00:29:31] Art Bell:  
 Yeah, yeah, I know it would be by percentage of certainly as well.

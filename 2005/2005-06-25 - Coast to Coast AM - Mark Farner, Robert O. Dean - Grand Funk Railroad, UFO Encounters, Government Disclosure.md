@@ -848,7 +848,7 @@ Boredom, you know, that's the old military story.
 I could tell you stories, but not enough years have passed yet.
 
 [00:53:16] Robert O. Dean:  
-Ninety percent of boredom and ten percent pure terror.
+90% of boredom and 10% pure terror.
 
 [00:53:19] Art Bell:  
 Yeah, exactly.

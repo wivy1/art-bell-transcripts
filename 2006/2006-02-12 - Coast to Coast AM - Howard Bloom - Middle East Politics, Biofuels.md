@@ -798,13 +798,13 @@ Right.
 Now, my question is this: What we don't get in the U.S. media, in my opinion, is an honest assessment of how widespread that feeling is in parts of the Islamic world. In other words, how truly widespread is it? In the American press, you just sort of get a sense because it's a sense the president wants us to have that it's just a small segment.
 
 [00:57:36] Howard Bloom:  
-Yeah, and that's the sense that the American press wants to believe in itself and wants you to believe in too. One of my Islamic friends was over here. I mean, we're talking from a bedroom. We've been talking from a bedroom together for the last God knows how many years. Because you know, I was stuck in a bed with an illness for 14 years, and one of my Islamic friends was over here, and I said, "Look, if only 10 percent of the Muslim population of the world is militant or pro-militant, that's 120 million people, which is more than the population of France, Germany, and England combined in the Second World War."
+Yeah, and that's the sense that the American press wants to believe in itself and wants you to believe in too. One of my Islamic friends was over here. I mean, we're talking from a bedroom. We've been talking from a bedroom together for the last God knows how many years. Because you know, I was stuck in a bed with an illness for 14 years, and one of my Islamic friends was over here, and I said, "Look, if only 10% of the Muslim population of the world is militant or pro-militant, that's 120 million people, which is more than the population of France, Germany, and England combined in the Second World War."
 
 [00:58:15] Art Bell:  
 Is it that high?
 
 [00:58:17] Howard Bloom:  
-He said, "You're wrong about that 10 percent," and I thought he was going to tell me it's five percent or it's two percent. You know what he said? He said it's 70 percent, at least. This is an Islamic friend in the Islamic community.
+He said, "You're wrong about that 10%," and I thought he was going to tell me it's 5% or it's 2%. You know what he said? He said it's 70%, at least. This is an Islamic friend in the Islamic community.
 
 [00:58:35] Art Bell:  
 Okay, well, that's a opinion.
@@ -920,7 +920,7 @@ And you know the story of the nuclear subs. I've talked about them on the show, 
 No, you've talked to me about-
 
 [01:05:11] Howard Bloom:  
-Okay, and so these nuclear subs carry 18 missiles apiece. All of those missiles are nuclear, and they can reach 65 percent of the American population. So, if the Osama fans, if the militants were to get their hands on these two submarines, and one of the most unhinged cities in the world is Karachi, which is where these submarines are based, then they could take out Houston, which would take out all of our fuel capacity. They could take out L.A. just for symbolic significance. They could take out New York. They could take out Philadelphia, Boston, Washington, all at once. And you take those cities out, and that's the end of America.
+Okay, and so these nuclear subs carry 18 missiles apiece. All of those missiles are nuclear, and they can reach 65% of the American population. So, if the Osama fans, if the militants were to get their hands on these two submarines, and one of the most unhinged cities in the world is Karachi, which is where these submarines are based, then they could take out Houston, which would take out all of our fuel capacity. They could take out L.A. just for symbolic significance. They could take out New York. They could take out Philadelphia, Boston, Washington, all at once. And you take those cities out, and that's the end of America.
 
 [01:05:56] Art Bell:  
 What do you think would be the U.S. response, you know, to that sort of an attack? I mean, when the first city was hit, Howard, we would respond.
@@ -1496,7 +1496,7 @@ Because Brazil, which started on this path in the 1980s,
 Yes.
 
 [01:40:32] Howard Bloom:  
-40 percent of its transport sector is now running on biofuels. 75 percent of its cars, thanks to this new thing called flex fuel vehicles.
+40% of its transport sector is now running on biofuels. 75% of its cars, thanks to this new thing called flex fuel vehicles.
 
 [01:40:43] Art Bell:  
 Flex fuel. Okay. In other words, you can use either one.
@@ -1514,7 +1514,7 @@ Definitely, if you can't find ethanol or methanol.
 Right.
 
 [01:40:50] Howard Bloom:  
-75 percent of its cars are now flex fuel vehicles. Do you know what the two major companies producing flex fuel vehicles are, and what the inventor is one of them? They're American companies that we think are dead and tottering on their feet: General Motors and Ford.
+75% of its cars are now flex fuel vehicles. Do you know what the two major companies producing flex fuel vehicles are, and what the inventor is one of them? They're American companies that we think are dead and tottering on their feet: General Motors and Ford.
 
 [01:41:04] Art Bell:  
 Well, they are. They are having difficulties. I mean, look at their-
@@ -1852,7 +1852,7 @@ Yeah.
 In secret, I think they're getting it done.
 
 [01:58:42] Howard Bloom:  
-Yeah. Well, again, I agree with you. Even though I'm a lifelong Democrat, and today we're what 27 percent of the population Democrats. Nonetheless, I do agree with you when it comes to foreign policy. I believe that this administration has been doing the right thing. When it comes to domestic policy, I'm highly disturbed, but again, let's get back to: we need to get onto alternative energy. We need to do it now.
+Yeah. Well, again, I agree with you. Even though I'm a lifelong Democrat, and today we're what 27% of the population Democrats. Nonetheless, I do agree with you when it comes to foreign policy. I believe that this administration has been doing the right thing. When it comes to domestic policy, I'm highly disturbed, but again, let's get back to: we need to get onto alternative energy. We need to do it now.
 
 [01:59:05] Art Bell:  
 These days, by the way, international and national policy are not all that inseparable.

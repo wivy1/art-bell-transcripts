@@ -683,7 +683,7 @@ Under proper presidential leadership, if I or somebody else has to bring it, I t
 So you think it will take a president who decides this is the time is now?
 
 [01:33:47] Andrew D. Basiago:  
-Yes, and that's why I'm seeking the presidency in 2016 as an independent candidate. But it doesn't have to be me. It could be somebody else. It could be Jim Webb. It could be Jeb Bush. It could be Hillary Clinton. But we have to do it, and you know why? Because if we implement Tesla teleportation, we will remove from the atmosphere sixty percent of the greenhouse gases that we create, that we can affect.
+Yes, and that's why I'm seeking the presidency in 2016 as an independent candidate. But it doesn't have to be me. It could be somebody else. It could be Jim Webb. It could be Jeb Bush. It could be Hillary Clinton. But we have to do it, and you know why? Because if we implement Tesla teleportation, we will remove from the atmosphere 60% of the greenhouse gases that we create, that we can affect.
 
 [01:34:13] Art Bell:  
 Of those possible presidents you just mentioned, Andrew, somebody who has done a lot of time travel into the reasonable future, should know who's going to be president.

@@ -663,7 +663,7 @@ And that's very different than terrorists who have Lenin-like cells and there's 
 All right, let me trail back to the question I asked. Mathematically, let's say in the next ten years, what are the odds within the next decade of a major 9/11 or greater incident?
 
 [01:01:29] Bart Kosko:  
-I would bet at least 90 percent.
+I would bet at least 90%.
 
 [01:01:31] Art Bell:  
 90 percent?
@@ -1677,13 +1677,13 @@ Oh, that's not bad.
 It's not bad, and the reason it may be higher, maybe lower, but the main point with cryonics, such as it is, is that when you're really frozen deeply in liquid nitrogen, nothing's changing, so you can wait hundreds or, in theory, thousands of years until technology is so advanced and so cheap that you can come out and do what you can do.
 
 [02:20:19] Art Bell:  
-Well, if that's true, 90 percent is pretty low figure, isn't it? I mean, 10 percent.
+Well, if that's true, 90% is pretty low figure, isn't it? I mean, 10%.
 
 [02:20:24] Bart Kosko:  
 And he argues further.
 
 [02:20:25] Art Bell:  
-I'm sorry, 10 percent. 90 percent is a very high figure. I would think it would be much better than 10 percent.
+I'm sorry, 10%. 90% is a very high figure. I would think it would be much better than 10%.
 
 [02:20:29] Bart Kosko:  
 No, but he gave a conservative estimate. His argument continues. He Greg says that if you go further, and Greg wrote a book about cryonics, by the way, under pseudonym, he's an award winning author and science fiction. He also is an advisor to NASA and other places. He said if you take the typical American earns a million plus in his lifetime, multiply that by that expectancy, you get an expected payoff of this activity on the order of $100,000, which is more than the cost of signing up, and that was his way of ballparking the odds of doing this, but that's a backup technology-the freezing part. Since those of us who are not so sure will be around when the chip technology is, as you say, whether chip technology, sensor technology, digital signal processing technology will get to the point that we can have human brain interface and replacements-that's a virtual certainty. Now, whether it happens in our lifetime, I don't know, but I got to say, it looks that way, Art.

@@ -134,7 +134,7 @@ Yeah, you commented just a minute ago with regards to the Fed cutting the intere
 Oh yes, another 50 basis points.
 
 [00:13:57] Caller 3:  
-Yes, sir. I was listening to that today, and they made the comment that the interest rate was down now to 2.5 percent.
+Yes, sir. I was listening to that today, and they made the comment that the interest rate was down now to 2.5%.
 
 [00:14:04] Art Bell:  
 Below the rate of inflation.
@@ -958,7 +958,7 @@ Yeah, definitely. My whole entire family has come under attack at one time or an
 How do they feel about that?
 
 [01:18:43] Ralph Sarchie:  
-Well, my wife knows that this is something that I feel very strongly about, and she supports me 100 percent. She's not really too happy when she sees what you would consider the shadow people.
+Well, my wife knows that this is something that I feel very strongly about, and she supports me 100%. She's not really too happy when she sees what you would consider the shadow people.
 
 [01:18:56] Art Bell:  
 The shadow people.

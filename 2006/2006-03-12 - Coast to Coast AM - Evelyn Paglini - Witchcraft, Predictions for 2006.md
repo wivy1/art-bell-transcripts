@@ -1154,7 +1154,7 @@ Yeah.
 Number two, pay down your debt, especially on credit cards. Three, all facets of the health industry will be looking for employees. There's a good job security, and with all of the people having layoffs and having to change their careers, that's one industry to look into.
 
 [01:10:11] Art Bell:  
-You know something I've I've wondered about, Evelyn, if something as bad as the bird flu got out, and let's say that it had a mortality rate anywhere between fifty and sixty percent-that's you know five out of six are going to die at least who get it-and it becomes transmissible as the flu. I wonder if it seems to me the healthcare system itself would almost immediately fail because half or better than half of the healthcare workers would die very quickly.
+You know something I've I've wondered about, Evelyn, if something as bad as the bird flu got out, and let's say that it had a mortality rate anywhere between 50 and 60%-that's you know five out of six are going to die at least who get it-and it becomes transmissible as the flu. I wonder if it seems to me the healthcare system itself would almost immediately fail because half or better than half of the healthcare workers would die very quickly.
 
 [01:10:44] Evelyn Paglini:  
 I would have to agree, especially if they do not have immunization. But again, because there is such a shortage in the healthcare industry on all levels, that is still an excellent job opportunity to get into. For all of those people you have been mentioning, gold and platinum and silver, and they certainly have raised their prices, and people have made a lot of money.

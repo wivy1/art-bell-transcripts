@@ -486,7 +486,7 @@ With regard to the second point, telecommunications companies what they're basic
 Right,
 
 [01:00:24] Joe Firmage:  
-And one of the executives of WorldCom, saying that by 2002 or 2003, voice traffic will comprise five percent of world tele of world telecom bandwidth. Okay, five percent.
+And one of the executives of WorldCom, saying that by 2002 or 2003, voice traffic will comprise 5% of world tele of world telecom bandwidth. Okay, 5%.
 
 [01:00:39] Art Bell:  
 Five percent.

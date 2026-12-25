@@ -1701,7 +1701,7 @@ Well, it looks as though we've got a bunch of people that might have legitimate 
 Yes.
 
 [02:48:51] Caller 14 (Brian):  
-That are basically, gee whiz, I missed the anti-Vietnam protest. I missed the civil rights protest, and I missed Woodstock. And this is their way of acting out. And then if you add in another two percent of absolute anarchists, you've got a volatile situation.
+That are basically, gee whiz, I missed the anti-Vietnam protest. I missed the civil rights protest, and I missed Woodstock. And this is their way of acting out. And then if you add in another 2% of absolute anarchists, you've got a volatile situation.
 
 [02:49:17] Art Bell:  
 Well, I think you're wrong.
@@ -1923,7 +1923,7 @@ They developed it's cross technology or cross engineering of the technology for 
 Yeah.
 
 [03:02:13] Caller 17 (Chris):  
-There was 97 percent air. they weighed the stuff on a scale and it didn't really register. Then they took it off and dropped a feather, and it registered.
+There was 97% air. they weighed the stuff on a scale and it didn't really register. Then they took it off and dropped a feather, and it registered.
 
 [03:02:23] Art Bell:  
 Huh.

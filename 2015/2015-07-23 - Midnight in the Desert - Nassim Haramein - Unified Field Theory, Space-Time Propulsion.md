@@ -330,7 +330,7 @@ Well, Laurie, let me ask you this: Is your only concern for the poor little coll
 I think it could be absolutely, but I don't think we're any close to the energy levels I would require to do something very, very dramatic. You know, I think those energy levels are way above what the standard model predicts, just because of the way the equations I wrote are set up.
 
 [00:48:55] Art Bell:  
-Okay, again, I'm not a physicist, but you know, little things can make big bangs, and we know that. And so, if we collide the wrong thing with the wrong thing at the wrong speed, you couldn't exactly say there's a hundred percent no problem because we're off into territory that we don't understand fully, right?
+Okay, again, I'm not a physicist, but you know, little things can make big bangs, and we know that. And so, if we collide the wrong thing with the wrong thing at the wrong speed, you couldn't exactly say there's 100% no problem because we're off into territory that we don't understand fully, right?
 
 [00:49:23] Nassim Haramein:  
 Exactly, and certainly, you know, even in the standard model, there's an outside possibility of creating, you know, a an entity that wouldn't be a healthy thing to have around.

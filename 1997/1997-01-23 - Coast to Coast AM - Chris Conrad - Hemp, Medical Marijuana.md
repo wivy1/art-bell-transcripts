@@ -207,7 +207,7 @@ Hear me now. We've got Chris Conrad, and he's here talking about hemp and mariju
 Chris, the U.S. Constitution was written on hemp paper.
 
 [00:27:54] Chris Conrad:  
-Well, yes, indeed, the original draft was. The version that's now on display is on parchment, which is made out of animal hide. But the versions that were circulated and originally signed were on paper made of hemp, as was about ninety-seven percent of the paper, I believe, it was at that time.
+Well, yes, indeed, the original draft was. The version that's now on display is on parchment, which is made out of animal hide. But the versions that were circulated and originally signed were on paper made of hemp, as was about 97% of the paper, I believe, it was at that time.
 
 [00:28:12] Art Bell:  
 In those days, when hemp was being produced commercially, used how much was being smoked? Do you know?
@@ -816,7 +816,7 @@ Actually, that's a very good question. During the 1970s, there was a lot of spec
 So in other words, if they get high by taking one puff or two puffs, they're not doing very much damage to their lungs, but they're achieving the the blissful results of marijuana.
 
 [01:29:03] Chris Conrad:  
-Right, and then you get to like industrial hemp, which at 0.3 percent THC, you might have to smoke a kilo of, and you know to get high. First off, you couldn't even physically do that. But second off, even if you did, just think of all that particulate matter you're getting into your lungs.
+Right, and then you get to like industrial hemp, which at 0.3% THC, you might have to smoke a kilo of, and you know to get high. First off, you couldn't even physically do that. But second off, even if you did, just think of all that particulate matter you're getting into your lungs.
 
 [01:29:18] Art Bell:  
 An entire shirt or pair of pants or something.

@@ -26,13 +26,13 @@ I know you have cats, and so do I. And I'm very worried because I feel that this
 Okay, that was one. And here comes the one that really set me off. And by the way, it was not only here. There was a part that they missed later, earlier or later in the show. I can't recall. But listen to this next prediction. Here we go.
 
 [00:17:08] Art Bell (recording):  
-When I interviewed Father Malachi Martin in a long series of interviews, Evelyn, he said that in his area of responsibility in the New York City area, in the New York area, evil-and this was years ago-was up 800 percent in the year previous. You know,
+When I interviewed Father Malachi Martin in a long series of interviews, Evelyn, he said that in his area of responsibility in the New York City area, in the New York area, evil-and this was years ago-was up 800% in the year previous. You know,
 
 [00:17:29] Evelyn Paglini (recording):  
 Yeah.
 
 [00:17:29] Art Bell (recording):  
-Had just gone up 800 percent, and he felt that would continue to rise. And what you're saying is coming online. Without you're saying,
+Had just gone up 800%, and he felt that would continue to rise. And what you're saying is coming online. Without you're saying,
 
 [00:17:36] Evelyn Paglini (recording):  
 Yeah, now it's so prevalent, and it's coming from all facets and facets of life. You're seeing now people, parents that are killing children, children killing children. You're seeing catastrophes where people walk in and go into a Mormon school and just annihilate youngsters, innocence. This is going to escalate to beyond our wildest dreams. We are not going to be able to get our head around the kind of carnage that people are going to be doing to others.
@@ -497,7 +497,7 @@ Thank you. It's it was your question you asked about what's wrong with society, 
 That's exactly that is exactly what I'm saying, sir. I really think you know if you're asking what has changed, what's happened to us, that's what's changed. We've become a technological society, but the social side effect of that is people who are disconnected. They're not meeting people anymore.
 
 [01:05:39] Caller 7:  
-Yeah, I agree a hundred percent, and it is like it's pervasive in every part of our society. You know, I go to work, I have an hour and a half drive, and I am on the phone or driving. You, I'm originally from Georgia, but I live in Ohio now, and down there even people still say hi to each other. It's not like that here and it's going away more and more and more. The only person we're accountable to is ourselves. I have a four beautiful children that I am frightened to send to school most of the time because of what might happen or what could happen. I because no one cares anymore, and it's just a shame.
+Yeah, I agree 100%, and it is like it's pervasive in every part of our society. You know, I go to work, I have an hour and a half drive, and I am on the phone or driving. You, I'm originally from Georgia, but I live in Ohio now, and down there even people still say hi to each other. It's not like that here and it's going away more and more and more. The only person we're accountable to is ourselves. I have a four beautiful children that I am frightened to send to school most of the time because of what might happen or what could happen. I because no one cares anymore, and it's just a shame.
 
 [01:06:29] Art Bell:  
 Well, they care, but I don't know that they care about the same things they once did. And again, if they want to avoid, thank you very, very, very much for the call. It's a good one. They don't have to meet anybody anymore. They don't have to have face-to-face conversations. That is what's changed in our society, isn't it? And it's not a small change; it's a big change. So, what? Let's see. How can I phrase this? How do we watch out for it? I don't know that we can. And if anything, this change is becoming more profound by the year. We're finding newer and better ways to remain isolated, and the side effect of that is going to be ominous indeed. We're already seeing it all around us. It began how many years ago? Can anybody really put a finger on it? These senseless headshaker crimes-they began. I'd have to think about it a little bit, but I think we're kind of onto it. Wildcard line, you're on the air. Hello.
@@ -929,7 +929,7 @@ Yes, I live in the Bible Belt. Yes, sir. I have a question or answer to your que
 Proceed. I'm listening. Go ahead.
 
 [01:41:39] Caller 17 (Matt):  
-Okay. Things that are happening in our society or the way of the world, you know, I live in. You know, I've lived in Tennessee all my life, and people used to, you know, wave their finger when they're driving by, you know, and slowly it's going away. I think the reason is greed. You know, money is the root of all evil. I don't want to say that, you know, is all of the 100 percent cause of it, but people just lost their sense of. Well, like you said earlier, you know, talking to people, looking people in the eye. I mean, when you go into when you go into the you know, convenience store, you look at your money, you give the money to the person, you don't look them in the eye anymore, you don't say thanks, you don't say hey.
+Okay. Things that are happening in our society or the way of the world, you know, I live in. You know, I've lived in Tennessee all my life, and people used to, you know, wave their finger when they're driving by, you know, and slowly it's going away. I think the reason is greed. You know, money is the root of all evil. I don't want to say that, you know, is all of the 100% cause of it, but people just lost their sense of. Well, like you said earlier, you know, talking to people, looking people in the eye. I mean, when you go into when you go into the you know, convenience store, you look at your money, you give the money to the person, you don't look them in the eye anymore, you don't say thanks, you don't say hey.
 
 [01:42:43] Art Bell:  
 I'm not at all sure that money is the root of all evil. I know that's a nice little catchphrase, and it's been used for a long time. But I'm not at all sure that it's really the. It's not the root of all evil. I think that the lack of interpersonal contact may be the root of all evil. I'm going to give that some thought, though. West of the Rockies, you would have been on the air. Let's make it east of the Rockies. You are on the air.

@@ -967,7 +967,7 @@ Well, if I'm thinking of the same three conclusions you are, there is follows. O
 Yes.
 
 [01:48:02] Allan Botkin:  
-And if the therapist is properly trained in the IADC procedure, they should occur with a 96 or 98 percent reliability.
+And if the therapist is properly trained in the IADC procedure, they should occur with a 96 or 98% reliability.
 
 [01:48:12] George Noory:  
 So there is a way to do it the wrong way, right?

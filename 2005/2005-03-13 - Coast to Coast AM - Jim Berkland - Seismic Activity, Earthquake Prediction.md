@@ -1243,7 +1243,7 @@ Down by Palomar.
 Yes.
 
 [01:33:59] Jim Berkland:  
-And that was a hundred percent hit. There was a 3.3 at Olympia, and I said a three to a five. So that was a hundred percent hit. And I said there would be a three and a half to six in the Greater Bay Area, and there was a 4.2 this afternoon over in, I guess it was yesterday, over in Mammoth Lakes. It was thirty miles beyond my 140-mile limit, so I give myself seventy or eighty percent for that.
+And that was a 100% hit. There was a 3.3 at Olympia, and I said a three to a five. So that was a 100% hit. And I said there would be a three and a half to six in the Greater Bay Area, and there was a 4.2 this afternoon over in, I guess it was yesterday, over in Mammoth Lakes. It was thirty miles beyond my 140-mile limit, so I give myself 70 or 80% for that.
 
 [01:34:31] Art Bell:  
 Okay.
@@ -1411,7 +1411,7 @@ So we don't want you to talk about the potential for mudflows. Well, we had extr
 Well, you know, I was going to ask: what would the motive be for trying to shut you up? And you just told me.
 
 [01:44:46] Jim Berkland:  
-Yeah, that's the same thing with the deaths in 1906. The insurance companies said they weren't going to pay for any earthquake damage because nobody had any earthquake insurance. So early estimates of fifty-fifty percent went down to ninety-five percent fire and five percent earthquake, and all the old timers through history called it the fire, not the earthquake, and only in recent years the city historian Gladys Hansen was doing the same thing I was simultaneously back in the late seventies. She started after Roots appeared on television, and she was getting all these wires and phone calls from people all around searching for Aunt Gertrude. She'd look for Aunt Gertrude on the death list and the missing list, and they weren't. She wasn't there, and so she realized eventually that there was a third list of those that never had been followed up upon. So in 1989, she and the former fire chief wrote a big card table book, picture book, wonderful pictures that they had on file with the fire department, and it's called Denial of Disaster. And in there, she said at least 3,000 killed. Well, I've been saying 5,000, more than 10,000 from 1979, and now it's starting to appear in some of the official books. But for many, many years, the World Almanac would say 452 dead.
+Yeah, that's the same thing with the deaths in 1906. The insurance companies said they weren't going to pay for any earthquake damage because nobody had any earthquake insurance. So early estimates of fifty-fifty percent went down to 95% fire and 5% earthquake, and all the old timers through history called it the fire, not the earthquake, and only in recent years the city historian Gladys Hansen was doing the same thing I was simultaneously back in the late seventies. She started after Roots appeared on television, and she was getting all these wires and phone calls from people all around searching for Aunt Gertrude. She'd look for Aunt Gertrude on the death list and the missing list, and they weren't. She wasn't there, and so she realized eventually that there was a third list of those that never had been followed up upon. So in 1989, she and the former fire chief wrote a big card table book, picture book, wonderful pictures that they had on file with the fire department, and it's called Denial of Disaster. And in there, she said at least 3,000 killed. Well, I've been saying 5,000, more than 10,000 from 1979, and now it's starting to appear in some of the official books. But for many, many years, the World Almanac would say 452 dead.
 
 [01:46:17] Art Bell:  
 See, it just doesn't seem as though 2,000 people or 3,000 people could be missing for that period of time without somehow somebody realizing that that's how they died, and they're getting added to the death toll.
@@ -2068,7 +2068,7 @@ Hi. I got two questions. I guess one might be a little outside of Jim's realm, b
 All right. Exactly. What is your hit and miss rate, Jim?
 
 [02:28:36] Jim Berkland:  
-Well, I haven't even bothered. It's around 70 to 75 percent in the last 30 years. I haven't counted them all up lately. There are, you know, literally a couple of thousand predictions, and I've hit about 70%.
+Well, I haven't even bothered. It's around 70 to 75% in the last 30 years. I haven't counted them all up lately. There are, you know, literally a couple of thousand predictions, and I've hit about 70%.
 
 [02:28:52] Art Bell:  
 There you are, 70%, sir. How's that?
@@ -2212,7 +2212,7 @@ That's right. He was about. He was very excited to tell you something about it w
 Right. Go right ahead.
 
 [02:38:07] Jim Berkland:  
-Well, I just had one at Olympia of 3.3 today, and I'd predicted a three or better in Washington or Oregon, so that's a hundred percent hit. And I just had compiled a list of all of the quakes in that area since the year 2000. There were 22 quakes that exceeded a 3.0, and 18 of the 22 were in a window, as was this one. So the numbers are very favorable to a maximum tidal period.
+Well, I just had one at Olympia of 3.3 today, and I'd predicted a three or better in Washington or Oregon, so that's a 100% hit. And I just had compiled a list of all of the quakes in that area since the year 2000. There were 22 quakes that exceeded a 3.0, and 18 of the 22 were in a window, as was this one. So the numbers are very favorable to a maximum tidal period.
 
 [02:38:38] Art Bell:  
 It may well be that there is nothing in this category right now, but it always bears asking, Jim. Do you see any? You know, people obviously are concerned about the bigger earthquakes.

@@ -1439,7 +1439,7 @@ No, actually, it's quite different. As a matter of fact, recent scientific knowl
 Dark matter, yes.
 
 [01:29:55] Bruce Goldberg:  
-Okay, well, dark matter is un-ionized matter. If it's un-ionized, no electric charge. You can't see it. And it makes up 90 to 99 percent of the universe, according to astrophysicists today.
+Okay, well, dark matter is un-ionized matter. If it's un-ionized, no electric charge. You can't see it. And it makes up 90 to 99% of the universe, according to astrophysicists today.
 
 [01:30:06] Art Bell:  
 Yes.

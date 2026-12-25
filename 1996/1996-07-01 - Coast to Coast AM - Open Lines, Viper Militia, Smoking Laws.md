@@ -525,7 +525,7 @@ Really?
 Yeah, for the blood and the organs and everything.
 
 [00:51:52] Art Bell:  
-It's pretty cool that these cults are able to get those saucers, huh? Thank you very much for the call. Linda Moulton Howe had quite a significant breaking story on Dreamland about a farmer in Utah who has lost about ten percent of his herd to mutilation. I don't think that's a devil's group. And with those mutilations, and this is an ongoing thing right now, are coming sightings of all kinds of craft. This is a guy who didn't want any publicity. He didn't even want his name used. Didn't even want to tell the story. She had to wring it from him. East of the Rockies, you're on the air. Good morning. Good
+It's pretty cool that these cults are able to get those saucers, huh? Thank you very much for the call. Linda Moulton Howe had quite a significant breaking story on Dreamland about a farmer in Utah who has lost about 10% of his herd to mutilation. I don't think that's a devil's group. And with those mutilations, and this is an ongoing thing right now, are coming sightings of all kinds of craft. This is a guy who didn't want any publicity. He didn't even want his name used. Didn't even want to tell the story. She had to wring it from him. East of the Rockies, you're on the air. Good morning. Good
 
 [00:52:40] Caller 9:  
 Morning,

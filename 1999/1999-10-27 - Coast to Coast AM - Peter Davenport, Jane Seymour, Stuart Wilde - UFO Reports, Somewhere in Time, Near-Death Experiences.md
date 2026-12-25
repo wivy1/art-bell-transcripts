@@ -1841,7 +1841,7 @@ Well, it is. Yes, it's certainly familiar. I think it is in some of the Masonic 
 Interestingly. There are a number of people who think that NASA has derived some information from the Giza Plateau and from Egypt and has acted on it.
 
 [02:45:39] Caller 7 (Mike):  
-I would agree with that a hundred percent.
+I would agree with that 100%.
 
 [02:45:41] Art Bell:  
 Oh, you would? All right. You had a follow up question, sir?

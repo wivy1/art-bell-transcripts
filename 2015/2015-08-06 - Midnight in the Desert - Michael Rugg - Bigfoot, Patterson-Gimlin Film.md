@@ -721,7 +721,7 @@ And she said what was particularly unusual was that she has a barky dog, you kno
 Yes.
 
 [00:58:44] Michael Rugg:  
-And it's kept outside. And the dog was decidedly quiet. And I have heard this so many times, I can guarantee that dogs know when the Bigfoot's around. When they can smell it, they are quiet. Ninety-nine percent of dogs.
+And it's kept outside. And the dog was decidedly quiet. And I have heard this so many times, I can guarantee that dogs know when the Bigfoot's around. When they can smell it, they are quiet. 99% of dogs.
 
 [00:59:00] Art Bell:  
 Okay. The Patterson.

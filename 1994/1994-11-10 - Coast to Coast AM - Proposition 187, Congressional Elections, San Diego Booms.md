@@ -4014,7 +4014,7 @@ I mean, if you were the Duke, right? You're the number one guy, and you're the o
 Yeah.
 
 [03:24:02] Caller 63:  
-And seventy-one percent of America goes from paycheck to paycheck with less than six months' wages in the savings account. So how much? How long should unemployment last? And I'll let you go. Thanks, sir.
+And 71% of America goes from paycheck to paycheck with less than six months' wages in the savings account. So how much? How long should unemployment last? And I'll let you go. Thanks, sir.
 
 [03:24:12] Art Bell:  
 All right, thank you, sir. Well, I think six months is sufficient. If the economy is truly in awful condition, then you might get an extension from that. But mindlessly continuing extensions to the degree that it begins to turn into AFDA, Aid for Dependent Adults, that's mindless, and the conservatives would probably be disinclined to do that. So the differences, sir, are really at the margin, but it is an important margin.

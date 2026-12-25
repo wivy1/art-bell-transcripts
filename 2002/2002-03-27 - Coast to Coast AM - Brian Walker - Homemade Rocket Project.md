@@ -659,7 +659,7 @@ That is the actual fuel cell, which goes inside of the gray body where the fins 
 Of what kind of fuel?
 
 [01:06:25] Brian Walker:  
-Ninety percent pure hydrogen peroxide.
+90% pure hydrogen peroxide.
 
 [01:06:27] Art Bell:  
 Oh yeah, yeah. All right.
@@ -1214,7 +1214,7 @@ So that is going to be exacerbated considerably. It'll be quite a bit more defin
 Quite a bit is an understatement, I think. Yeah. Big, big understatement. At 30 miles, you'll be looking down on all the atmosphere.
 
 [01:36:28] Brian Walker:  
-Right. 99.99 percent of it
+Right. 99.99% of it
 
 [01:36:32] Art Bell:  
 Of the atmosphere.

@@ -1888,7 +1888,7 @@ You see, in January we named our program the 100 percent program. It don't go hi
 It don't.
 
 [01:56:12] Caller 28 (Message Boy 666):  
-And we're predicting 300 percent.
+And we're predicting 300%.
 
 [01:56:14] Art Bell:  
 Uh-huh.

@@ -983,7 +983,7 @@ So along the line, I've had people that have come to me and said, "Hey, you know
 Well, what was wrong with this capsule? I mean, it looks pretty good to me.
 
 [01:16:34] Brian Walker:  
-Well, it looks really neat, and it's the fins. The fins are the problem. That little capsule is going to be going way too fast to be giving that much surface area for aerodynamics to come up come into play. A two percent or a three percent variation from one side of fin to the next doesn't mean anything when you're going 200 miles an hour. But at 2,000 miles an hour, the differences in the fins could cause all kinds of instability problems. So one of the things I've done is redesign the capsule now without any fins, and it is an absolute bullet. The form was built on a giant lathe, and it took about eight weeks of applying bondo and grinding its bondo off.
+Well, it looks really neat, and it's the fins. The fins are the problem. That little capsule is going to be going way too fast to be giving that much surface area for aerodynamics to come up come into play. A 2% or a 3% variation from one side of fin to the next doesn't mean anything when you're going 200 miles an hour. But at 2,000 miles an hour, the differences in the fins could cause all kinds of instability problems. So one of the things I've done is redesign the capsule now without any fins, and it is an absolute bullet. The form was built on a giant lathe, and it took about eight weeks of applying bondo and grinding its bondo off.
 
 [01:17:19] Art Bell:  
 Bondo?
@@ -1139,7 +1139,7 @@ That was $11,000.
 Well, that's not that much.
 
 [01:23:23] Brian Walker:  
-No, not for the experience of being somewhere that what probably one one hundredth of one percent of the human race has ever been to.
+No, not for the experience of being somewhere that what probably one one hundredth of 1% of the human race has ever been to.
 
 [01:23:31] Art Bell:  
 Oh, it almost looks like space.
@@ -1151,7 +1151,7 @@ It looks almost like space. It's a pretty close approximation.
 I mean, you were obviously above the majority of the atmosphere because you can see it layered below you.
 
 [01:23:43] Brian Walker:  
-Oh yeah, we were above 99 percent.
+Oh yeah, we were above 99%.
 
 [01:23:45] Art Bell:  
 Everything above is black.
@@ -2741,7 +2741,7 @@ But that option can still be there. Second option could just simply be that if i
 Absolutely.
 
 [02:43:49] Brian Walker:  
-And I'm relying a lot on the launch sequence with the large fins because actually the fins are designed to break apart in three sections as I ascend and as I reach different points of speed, the fins drop from 100 percent or excuse me they drop 50 percent in size each time, and what that allows me to do is make the maximum use of the largest airfoil surface through a given speed range.
+And I'm relying a lot on the launch sequence with the large fins because actually the fins are designed to break apart in three sections as I ascend and as I reach different points of speed, the fins drop from 100% or excuse me they drop 50% in size each time, and what that allows me to do is make the maximum use of the largest airfoil surface through a given speed range.
 
 [02:44:15] Art Bell:  
 You bet.

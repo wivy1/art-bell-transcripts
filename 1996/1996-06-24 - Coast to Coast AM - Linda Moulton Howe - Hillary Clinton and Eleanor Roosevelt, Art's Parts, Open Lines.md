@@ -478,7 +478,7 @@ I am a science journalist in Philadelphia, and I have been trying to identify so
 Uh-huh. And
 
 [00:44:59] Linda Moulton Howe (recording):  
-I I was referenced to Sandia from many people as being possibly an area that might have more information about this than I've been able to find out so far. And I'll tell you what we've learned, and then maybe you could give me your insights. They have two pieces that are approximately one and a half inches long, by about one inch wide, and the thickness is approximately two to three millimeters because it is not perfectly even. Then, in a scanning electron microscope EDS analysis so far, it is made up of fifteen or twenty layers alternating this way, one to two microns of what appears so far to be pure bismuth, and the next layer is 100 to 200 microns of magnesium zinc, and the percentage of magnesium zinc appears at this point. They're going to do some more refined analysis to be approximately 95 to 96 percent magnesium, and maybe three percent or so zinc. That's why they're going to do some more analysis because they're a little puzzled.
+I I was referenced to Sandia from many people as being possibly an area that might have more information about this than I've been able to find out so far. And I'll tell you what we've learned, and then maybe you could give me your insights. They have two pieces that are approximately one and a half inches long, by about one inch wide, and the thickness is approximately two to three millimeters because it is not perfectly even. Then, in a scanning electron microscope EDS analysis so far, it is made up of fifteen or twenty layers alternating this way, one to two microns of what appears so far to be pure bismuth, and the next layer is 100 to 200 microns of magnesium zinc, and the percentage of magnesium zinc appears at this point. They're going to do some more refined analysis to be approximately 95 to 96% magnesium, and maybe 3% or so zinc. That's why they're going to do some more analysis because they're a little puzzled.
 
 [00:46:14] Unknown Speaker 2 (recording):  
 Yeah.
@@ -595,7 +595,7 @@ Okay,
 Now is there a plastic, a superplastic manufacturer I could go to?
 
 [00:50:45] James Payne (recording):  
-Most of the bismuth alloys that they they don't actually use them commercially. They're just research. So I'd have to find a university that's done some research with it. It's usually bismuth tin because that elongates to four hundred, five hundred percent. It's one of the most superplastic alloys around, elongates to 400 to 500 percent.
+Most of the bismuth alloys that they they don't actually use them commercially. They're just research. So I'd have to find a university that's done some research with it. It's usually bismuth tin because that elongates to four hundred, five hundred percent. It's one of the most superplastic alloys around, elongates to 400 to 500%.
 
 That's really probably is really stretching because I don't. Just looking by the thickness of the layers, I can't see how this would be involved in some sort of superplastic thing. And I think magnesium zinc is still a puzzle.
 
@@ -2077,7 +2077,7 @@ Yes. But in the meantime, aren't honeybees responsible for a great deal of the p
 Yes, they are. And you know, this is just my personal theory, but I would blame some of this on beekeepers. There is these strips. There are chemical strip that you can put on your hive. A lot of beekeepers don't do this. A lot of the beekeepers that've been in the business for years have kind of poo-pooed the mites and have brought this down. And also, my own personal theory is that you have migratory beekeepers that will bring bees and drop them off in almond orchards, apple orchards. A lot of these guys drop their beehives off and ignore them.
 
 [01:52:57] Art Bell:  
-All right. Well, thank you. I still, I'm more interested at this point in the effect of 80 percent less pollination. Generally, if we have 80 percent less pollination by honeybees, even at current figures, what will that do? What effect will that have? I don't know enough about it to to know, but I'm sure somebody out there does. East of the Rockies, you're on the air.
+All right. Well, thank you. I still, I'm more interested at this point in the effect of 80% less pollination. Generally, if we have 80% less pollination by honeybees, even at current figures, what will that do? What effect will that have? I don't know enough about it to to know, but I'm sure somebody out there does. East of the Rockies, you're on the air.
 
 [01:53:26] Caller 36 (Ed):  
 Hi, Art.

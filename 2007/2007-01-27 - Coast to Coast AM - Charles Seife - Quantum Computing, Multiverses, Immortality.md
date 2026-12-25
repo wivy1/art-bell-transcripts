@@ -669,7 +669,7 @@ Absolutely, in some universes you may be immortal, and one researcher, Max Tegma
 All right, how do you short of putting the gun to your head? How do you test that?
 
 [01:17:24] Charles Seife:  
-I wouldn't recommend this for any of the audience at home. But the idea is: imagine you have a quantum revolver. That is, it's a truly quantum process, like a quantum decay. And fifty percent of the time, when you pull the trigger, nothing happens, and fifty percent of the time, it shoots a bullet. So it's a
+I wouldn't recommend this for any of the audience at home. But the idea is: imagine you have a quantum revolver. That is, it's a truly quantum process, like a quantum decay. And 50% of the time, when you pull the trigger, nothing happens, and 50% of the time, it shoots a bullet. So it's a
 
 [01:17:44] Art Bell:  
 Yes.

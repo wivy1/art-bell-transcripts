@@ -494,7 +494,7 @@ Right. Right.
 That's where all the big bucks are spent getting up out of the atmosphere.
 
 [00:54:50] William R. Forstchen:  
-And once you're at geosync, you're well over ninety percent of the way out there.
+And once you're at geosync, you're well over 90% of the way out there.
 
 [00:54:57] Art Bell:  
 This just seems like such a good idea. Poke holes in your idea.
@@ -1031,10 +1031,10 @@ So you believe that the first 24 hours after an EMP event would be a cascading o
 Yes, absolutely.
 
 [01:34:37] Art Bell:  
-And you talk about casualty rates, and this is just now an EMP event. This is not thermo global thermo nuclear warfare. This is just the event you're talking about now. You would expect casualty rates of 90 percent. Is that right?
+And you talk about casualty rates, and this is just now an EMP event. This is not thermo global thermo nuclear warfare. This is just the event you're talking about now. You would expect casualty rates of 90%. Is that right?
 
 [01:34:56] William R. Forstchen:  
-Yes, I base that on the congressional report of 2004 that anybody can pull up. Just do a search, congressional report EMP 2004, and the projection by that committee was a fatality rate in the United States that could approach ninety percent within a year after the event.
+Yes, I base that on the congressional report of 2004 that anybody can pull up. Just do a search, congressional report EMP 2004, and the projection by that committee was a fatality rate in the United States that could approach 90% within a year after the event.
 
 [01:35:20] Art Bell:  
 Ooh, and that this would be due mainly to what?
@@ -1466,7 +1466,7 @@ Okay, you're breaking up on us a little bit, but what about it?
 Two, sorry. One, I assume that cargo would be going up the space elevator, and how long would it take?
 
 [02:06:50] William R. Forstchen:  
-A nice leisurely ride, 150 200 miles an hour as we're going through the Earth's atmosphere, and then three four hundred miles an hour the rest of the way up. And let me throw in one of the early inspirations for it was I thought up a sport, space diving. You got a platform at 500 miles up. The question is, what happens if you step off the platform? Ninety nine percent of people say, "Oh, you go into orbit." No, you fall. It would be one heck of a ride, the ultimate sport, the ultimate skydiving experience.
+A nice leisurely ride, 150 200 miles an hour as we're going through the Earth's atmosphere, and then three four hundred miles an hour the rest of the way up. And let me throw in one of the early inspirations for it was I thought up a sport, space diving. You got a platform at 500 miles up. The question is, what happens if you step off the platform? 99% of people say, "Oh, you go into orbit." No, you fall. It would be one heck of a ride, the ultimate sport, the ultimate skydiving experience.
 
 [02:07:24] Caller 6 (George):  
 Well, and that's kind of my other question. I assume that you'd be able to stop it at any point and got off maybe at the level that the ISS is at. I mean, not that it would necessarily be right there, but you'd be able to go up to the 500 mile mark or the. You
@@ -1538,7 +1538,7 @@ Anyway, Doctor Forstchen, I have this question for you because the competitions,
 Okay, I want to separate something here. First of all, a solar flare could be bad. I don't think a solar flare could stop your truck. I could be wrong unless something really goes berserk. An EMP detonation, yeah, then you've got a brick on your hands, a really large brick, and that's all it is, Professor. Am I right or wrong?
 
 [02:10:19] William R. Forstchen:  
-Dead on. And there's been a lot of debate about what happens with vehicles, and some people say, well, only five to ten percent of the vehicles would short off. Well, imagine five percent of the vehicles on the D.C. Beltway shorting off at four o'clock in the afternoon.
+Dead on. And there's been a lot of debate about what happens with vehicles, and some people say, well, only 5 to 10% of the vehicles would short off. Well, imagine 5% of the vehicles on the D.C. Beltway shorting off at four o'clock in the afternoon.
 
 [02:10:36] Art Bell:  
 Good point.

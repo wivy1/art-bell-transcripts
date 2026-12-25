@@ -317,7 +317,7 @@ You know, there isn't any way to gauge that right now. The closest we've ever be
 Wow,
 
 [00:39:46] David M. Jacobs:  
-And we came up with a fairly high number that we whittled down in a slightly arbitrary way to only 2 percent of the American population. But it's probably higher than that. It's probably 5 percent, I would say, and maybe even higher than that. And the problem is is that is that we can't really know because it's a clandestine phenomenon. And what we know is that tens of thousands of abductees have come forward and said things have happened to them. And but maybe 99.999 percent of all abductees would answer no to that, even though they're being abducted on a daily basis, for example,
+And we came up with a fairly high number that we whittled down in a slightly arbitrary way to only 2% of the American population. But it's probably higher than that. It's probably 5%, I would say, and maybe even higher than that. And the problem is is that is that we can't really know because it's a clandestine phenomenon. And what we know is that tens of thousands of abductees have come forward and said things have happened to them. And but maybe 99.999% of all abductees would answer no to that, even though they're being abducted on a daily basis, for example,
 
 [00:40:32] Art Bell:  
 Of the totality of the number of abductees, how many reported by percentage sexual contact?

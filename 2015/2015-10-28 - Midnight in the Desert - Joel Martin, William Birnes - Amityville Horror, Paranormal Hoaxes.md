@@ -497,7 +497,7 @@ Whatever. Accepted a settlement. Yeah, that's right. You said it exactly right. 
 That's right.
 
 [00:40:32] Joel Martin:  
-Simple as that, and I agree with you a thousand percent. So here we are, Bill Weber and me. I'm waiting for Bill Weber to come to the studio. We're going to put the show on tape, live on tape. Which means I wouldn't, you know what it means. But it means for anybody who doesn't know, it means that the show would be taped, but I wouldn't edit it. I would put it in the box and leave it there until it was time to air, and that's that. I touch nothing.
+Simple as that, and I agree with you 1,000%. So here we are, Bill Weber and me. I'm waiting for Bill Weber to come to the studio. We're going to put the show on tape, live on tape. Which means I wouldn't, you know what it means. But it means for anybody who doesn't know, it means that the show would be taped, but I wouldn't edit it. I would put it in the box and leave it there until it was time to air, and that's that. I touch nothing.
 
 [00:40:54] Art Bell:  
 Right.

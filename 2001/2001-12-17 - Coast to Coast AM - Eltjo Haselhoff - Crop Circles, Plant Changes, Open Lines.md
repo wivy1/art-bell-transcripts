@@ -851,7 +851,7 @@ Obviously, yeah, obviously, they better, yeah,
 Yeah, they better. That's right.
 
 [01:19:15] Eltjo Haselhoff:  
-So, no, there is something, something. I mean, there is something strange going on. I am absolutely 100 percent convinced of that.
+So, no, there is something, something. I mean, there is something strange going on. I am absolutely 100% convinced of that.
 
 [01:19:23] Art Bell:  
 All right. In your opinion, professor, is there any sort of message to be realized within the crop circles?

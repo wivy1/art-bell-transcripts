@@ -515,7 +515,7 @@ The conditions are those that we find that geophysicists and environmentalists h
 Right?
 
 [00:53:13] Carl Edward Baugh:  
-You automatically invoke the universal law of gravitation, which means that you, if you diminish the diameter ten to twelve percent, you automatically double the atmospheric pressure by gravitational attraction. Do you follow what I'm saying?
+You automatically invoke the universal law of gravitation, which means that you, if you diminish the diameter 10 to 12%, you automatically double the atmospheric pressure by gravitational attraction. Do you follow what I'm saying?
 
 [00:53:26] Art Bell:  
 I absolutely yes.
@@ -728,7 +728,7 @@ Six literal days. They had to be Earth days because of the interrelationship of 
 That's right.
 
 [01:07:59] Carl Edward Baugh:  
-But we don't have some of the insects and birds procreating those appearing for another hundred to hundred twenty million years. That won't work. Those plants, ninety-eight percent of the plants, are procreated by insects and birds.
+But we don't have some of the insects and birds procreating those appearing for another hundred to hundred twenty million years. That won't work. Those plants, 98% of the plants, are procreated by insects and birds.
 
 [01:08:13] Art Bell:  
 Well, it might. It might work if a day in the life of God was right, you know.
@@ -1428,10 +1428,10 @@ Possibly that's true. The human brain is an incredible machine. In fact, it is t
 They say we only use what ten percent.
 
 [02:05:09] Carl Edward Baugh:  
-Oh, eight percent.
+Oh, 8%.
 
 [02:05:10] Art Bell:  
-Eight percent.
+8%.
 
 [02:05:11] Carl Edward Baugh:  
 Yeah,
@@ -1889,7 +1889,7 @@ And pre-flood, you were talking about the oxygen concentration on Earth. Yes. Wo
 No, he wasn't saying it was that much higher. He was saying the pressure was higher, but the oxygen content, I think, slightly higher. Is that correct, Doctor?
 
 [02:44:37] Carl Edward Baugh:  
-That's correct. In fact, I mentioned near the top of the program oxygen toxicity. If you have too much exposure to oxygen, you build up oxygen poisoning or toxicity. Matthew's exactly right. So the model, when we compare the ratio of plant life to animal life, and this dual atmospheric context, we're able to model that to show that while we have approximately 21 percent oxygen today, and it's not really that high, we calibrate it by the previous record. In some industrialized areas, it's down to eighteen percent. But let's take twenty-one as a an optimal high. We our model shows it to be about twenty-five percent with dual atmospheric pressure, and living systems would metabolically use the oxygen, so they would not build up toxicity, so there wouldn't be a problem.
+That's correct. In fact, I mentioned near the top of the program oxygen toxicity. If you have too much exposure to oxygen, you build up oxygen poisoning or toxicity. Matthew's exactly right. So the model, when we compare the ratio of plant life to animal life, and this dual atmospheric context, we're able to model that to show that while we have approximately 21% oxygen today, and it's not really that high, we calibrate it by the previous record. In some industrialized areas, it's down to 18%. But let's take 21 as a an optimal high. We our model shows it to be about 25% with dual atmospheric pressure, and living systems would metabolically use the oxygen, so they would not build up toxicity, so there wouldn't be a problem.
 
 [02:45:35] Art Bell:  
 Okay. One more, I think we'll have time for. Wildcard line. You're on the air with Dr. Baugh. Good morning.

@@ -1709,13 +1709,13 @@ Right. That is right. Of course, once you activate, let's say when you go into a
 Yes.
 
 [02:09:49] Ingo Swann:  
-And in the normal case, 10 percent of them have been activated, and the other 90 percent have been buried or kept unactivated. So you go into a consciousness awareness perceptual training system that is the essential goal of which is to enhance perception and awareness.
+And in the normal case, 10% of them have been activated, and the other 90% have been buried or kept unactivated. So you go into a consciousness awareness perceptual training system that is the essential goal of which is to enhance perception and awareness.
 
 [02:10:10] Art Bell:  
 Okay.
 
 [02:10:11] Ingo Swann:  
-Okay. So you start doing that, and then above this initial 10 percent, other thing, other sensing systems begin to become activated. Okay. So the more these get activated, the more you start sensing everything. You're not just confined to the initial 10 percent. So yes, there are beings around. There's telepathy. There's this and that and so forth and so on. So you activate the thing that has been done is you've expanded awareness by these training programs. And to the degree that you've expanded awareness in this or that direction, you'll begin to sense other things besides what you're supposed to.
+Okay. So you start doing that, and then above this initial 10%, other thing, other sensing systems begin to become activated. Okay. So the more these get activated, the more you start sensing everything. You're not just confined to the initial 10%. So yes, there are beings around. There's telepathy. There's this and that and so forth and so on. So you activate the thing that has been done is you've expanded awareness by these training programs. And to the degree that you've expanded awareness in this or that direction, you'll begin to sense other things besides what you're supposed to.
 
 [02:10:51] Art Bell:  
 I bet the military hated that.

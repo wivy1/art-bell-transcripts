@@ -374,7 +374,7 @@ How do you fix it?
 I don't know.
 
 [00:34:23] Gary North:  
-I mean, the point is, if you can't fix it when interest rates are 7 percent, if you can't fix it when everybody's content to live in the city, and you've got whatever programmers you have out there working on it at exceedingly high wages and rising. If you can't fix it now, how do you fix it if there's no bank? If you can't pay your programmers, why are they going to sit in New York and Chicago in the middle of winter of the year 2000 to sit in a freezing building to work on computer code? What do you pay them with?
+I mean, the point is, if you can't fix it when interest rates are 7%, if you can't fix it when everybody's content to live in the city, and you've got whatever programmers you have out there working on it at exceedingly high wages and rising. If you can't fix it now, how do you fix it if there's no bank? If you can't pay your programmers, why are they going to sit in New York and Chicago in the middle of winter of the year 2000 to sit in a freezing building to work on computer code? What do you pay them with?
 
 [00:35:02] Art Bell:  
 Stuff. I don't know.

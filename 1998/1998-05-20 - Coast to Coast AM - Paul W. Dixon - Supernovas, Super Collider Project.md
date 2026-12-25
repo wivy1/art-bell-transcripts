@@ -1265,7 +1265,7 @@ Well, they again, I would say that they did buy them. There was again a accordin
 Which they could have and did not because of your urging.
 
 [01:58:24] Paul W. Dixon:  
-They were then criticized in the scientific literature for holding it back by 10 percent. So I do feel though that again, following your point, there's a kind of pressure, international pressure, to go ahead, and it's maybe not possible to hold it back unless you have the public questioning this and looking at it very, very, very carefully.
+They were then criticized in the scientific literature for holding it back by 10%. So I do feel though that again, following your point, there's a kind of pressure, international pressure, to go ahead, and it's maybe not possible to hold it back unless you have the public questioning this and looking at it very, very, very carefully.
 
 [01:58:47] Art Bell:  
 Okay. Well, when I said debate, I was considering getting somebody from Fermilab in view of the fact that they seem to be pressing ahead, and getting them on there at some point with you.

@@ -1516,7 +1516,7 @@ And what has been strange? Some people have reported coming across footprints, o
 Yeah, there there have been so many reports that I am fairly convinced there is something out there. This man's story that I heard a little while ago. What did you think of it, sir?
 
 [01:26:43] Caller 21 (Sky):  
-Well, like I say, if I had to guess, I would say you know, sixty percent, you know, maybe a little better, more believable than not. Than not.
+Well, like I say, if I had to guess, I would say you know, 60%, you know, maybe a little better, more believable than not. Than not.
 
 [01:26:52] Art Bell:  
 All right, I I would agree with that. Thank you very very much for the call, and that's I guess my assessment too. About sixty percent are a little better. In other words, I lean toward believing it. Amazing as it is, I'm really glad he called. I'm glad that you all got to hear it. I don't know that I'm glad I'm in the middle of this right now because I think I believe it. We'll be right back.

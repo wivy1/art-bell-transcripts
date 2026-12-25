@@ -284,7 +284,7 @@ Those troops are coming back, and they are now ill. They're sick. They have the 
 All right, Joyce. Here's a question for you: What about the indigenous population? If our troops are going over there and getting sick, then the indigenous population should be certainly getting sick. Full time exposure.
 
 [00:33:24] Joyce Riley:  
-Excellent point. According to Doctor Nicholson, and I have not personally talked to any of the emissaries from the countries, but Doctor Nicholson has, and he has found that in the Persian Gulf theater, and I say the theater of operations, meaning Saudi Arabia, Iran, Iraq, United Arab Emirates, Oman, every country over there surrounding the theater of operations, excluding Syria, we have no figures on Syria. He tells me that twenty percent of the people in the Persian Gulf area are now ill.
+Excellent point. According to Doctor Nicholson, and I have not personally talked to any of the emissaries from the countries, but Doctor Nicholson has, and he has found that in the Persian Gulf theater, and I say the theater of operations, meaning Saudi Arabia, Iran, Iraq, United Arab Emirates, Oman, every country over there surrounding the theater of operations, excluding Syria, we have no figures on Syria. He tells me that 20% of the people in the Persian Gulf area are now ill.
 
 [00:33:51] Art Bell:  
 Oh my God!

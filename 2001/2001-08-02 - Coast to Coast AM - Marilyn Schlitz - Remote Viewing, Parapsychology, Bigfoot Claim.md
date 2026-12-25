@@ -2216,7 +2216,7 @@ And it happened to be one of the drama students, and he said, "Red, red, red. I 
 Talk about goosebumps up the back of the neck.
 
 [01:59:59] Marilyn Schlitz:  
-And we saw that happen to a statistically significant extent. You would expect a quarter of the time things to be right. Fifty percent of the time, we got direct hits in that experiment.
+And we saw that happen to a statistically significant extent. You would expect a quarter of the time things to be right. 50% of the time, we got direct hits in that experiment.
 
 [02:00:09] Art Bell:  
 I would not expect a quarter of the time for someone to hit that on the nail.

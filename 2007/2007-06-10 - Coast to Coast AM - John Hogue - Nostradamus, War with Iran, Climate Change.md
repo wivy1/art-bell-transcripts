@@ -701,7 +701,7 @@ And so, in this book, Nostradamus: The War with Iran, I want to bring the contex
 Are you sure? Are you sure, John? That even if Iran martyred itself, the Islamic world would would be set off by it?
 
 [01:37:38] John Hogue:  
-Yes, it's even if Iran doesn't counterattack in our attack by Israel or if or by America or both, that's one scenario. The other scenario is that they mean exactly what they will say, and sixty thousand suicide bombers will be let loose in Iraq against our forces. That the Shahab missiles and the Scud twos will come raining down on Saudi Arabian ports. The Strait of Hormuz will be cut off. The U.S. and the world suddenly doesn't have half of its oil resources that Hugo Chavez, which is meeting Ahmadinejad, will boycott and stop pumping sixteen percent of our imports into America.
+Yes, it's even if Iran doesn't counterattack in our attack by Israel or if or by America or both, that's one scenario. The other scenario is that they mean exactly what they will say, and sixty thousand suicide bombers will be let loose in Iraq against our forces. That the Shahab missiles and the Scud twos will come raining down on Saudi Arabian ports. The Strait of Hormuz will be cut off. The U.S. and the world suddenly doesn't have half of its oil resources that Hugo Chavez, which is meeting Ahmadinejad, will boycott and stop pumping 16% of our imports into America.
 
 [01:38:26] Art Bell:  
 For what you say, excuse me, John. For what you say to be true, a very great deal more of Islam has got to be radicalized than the Western world and the Western press has reported. Is that true?
@@ -1082,7 +1082,7 @@ Yes, Iran's oil specifically, and and in my book I talk about the kind of the re
 The hand that rocks the oil pump rules the world.
 
 [02:26:13] John Hogue:  
-Yes, and when you add the fact that Ahmadinejad has very carefully gone around with Chinese leaders, has visited Venezuela and had long sessions with Hugo Chavez of Venezuela. You know that it's possible that with the disruption of the Strait of Hormuz and the cutoff of flow of oil, and add the sixteen percent that we get from Venezuela being cut off, you've got nearly half the U.S. daily consumption needs of oil cut off.
+Yes, and when you add the fact that Ahmadinejad has very carefully gone around with Chinese leaders, has visited Venezuela and had long sessions with Hugo Chavez of Venezuela. You know that it's possible that with the disruption of the Strait of Hormuz and the cutoff of flow of oil, and add the 16% that we get from Venezuela being cut off, you've got nearly half the U.S. daily consumption needs of oil cut off.
 
 [02:26:46] Art Bell:  
 There's got a war, Jeff in St. Louis, Missouri. You're on with John Hogue.

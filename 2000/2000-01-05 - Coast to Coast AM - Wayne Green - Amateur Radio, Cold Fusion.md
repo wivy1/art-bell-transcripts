@@ -443,7 +443,7 @@ Right. Forget it.
 It's a dead room.
 
 [00:53:18] Wayne Green:  
-No. Back in 1960, the ARRL did a survey, and they found that 80 percent of all new amateurs were teenagers. And they found that 80 percent of those went on to high tech careers as a result of that.
+No. Back in 1960, the ARRL did a survey, and they found that 80% of all new amateurs were teenagers. And they found that 80% of those went on to high tech careers as a result of that.
 
 [00:53:34] Art Bell:  
 Oh, I know.
@@ -1145,7 +1145,7 @@ Well, you know, you've seen that in the medical industry. This fellow, this Aust
 and can be cured by antibiotics.
 
 [01:34:33] Wayne Green:  
-Antibiotics and so forth. And still today, eighty percent of the doctors are still unaware of that and still prescribing Tagamet and so forth.
+Antibiotics and so forth. And still today, 80% of the doctors are still unaware of that and still prescribing Tagamet and so forth.
 
 [01:34:44] Art Bell:  
 Well, that's because if you cure somebody's ulcer, they don't come back.
@@ -1208,7 +1208,7 @@ Ah, heat is energy. Energy feeds storms, and so we can trigger storms. But my qu
 helping to melt the ice caps.
 
 [01:36:48] Art Bell:  
-Forty percent less less ice now at the Arctic. Can you imagine in two decades?
+40% less less ice now at the Arctic. Can you imagine in two decades?
 
 [01:36:52] Wayne Green:  
 Yep.
@@ -1391,7 +1391,7 @@ It is very helpful to get a radio and listen in, and maybe go to the local ham c
 Yep, they'll all be in their walkers. See how cynical I am. We need young blood.
 
 [01:47:53] Wayne Green:  
-Well, as I said, we used to have eighty percent. The newcomers were teenagers, and now it's around eight or nine percent.
+Well, as I said, we used to have 80%. The newcomers were teenagers, and now it's around 8 or 9%.
 
 [01:48:01] Art Bell:  
 Well, that's that's because horrific.

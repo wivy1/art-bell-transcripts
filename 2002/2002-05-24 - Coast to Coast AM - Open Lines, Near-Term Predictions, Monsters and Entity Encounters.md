@@ -2455,7 +2455,7 @@ Hi. Only got a minute here, so let her fly.
 Okay, sir. What about the Gulf Stream is shifting? I was prediction 86 on last year's show.
 
 [02:41:00] Art Bell:  
-The Gulf Stream, sir, is not exactly. Hold it, hold it. It's not shifting, but what it's doing is it's slowed by about 40 percent. Actually, is the North Atlantic Drift we're talking about here? It's slowed by about 40 percent, and that's really significant. That's going to have a lot to do with the future of Europe's weather, which could become very cold indeed.
+The Gulf Stream, sir, is not exactly. Hold it, hold it. It's not shifting, but what it's doing is it's slowed by about 40%. Actually, is the North Atlantic Drift we're talking about here? It's slowed by about 40%, and that's really significant. That's going to have a lot to do with the future of Europe's weather, which could become very cold indeed.
 
 [02:41:26] Caller 25:  
 Yes, I read your book, The Coming Global Superstorm, and that was my prediction on last year's show. And I'm afraid it may be coming to us. I'm afraid my prediction may be, if not this year, maybe next.

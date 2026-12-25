@@ -917,7 +917,7 @@ Alrighty. I wanted to call you last year. You had one of those call-in open line
 Truth or trash.
 
 [00:52:33] Caller 9 (Chuck):  
-It is. This is an absolute. I'll preface this by saying everything that I have to say here is absolutely 100 percent true.
+It is. This is an absolute. I'll preface this by saying everything that I have to say here is absolutely 100% true.
 
 [00:52:40] Art Bell:  
 Okay.

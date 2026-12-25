@@ -719,7 +719,7 @@ And in Boston, the public health commission passing a measure which will limit s
 A new study by the Centers for Disease Control finds the suicide rate among young black males is on the rise.
 
 [01:57:34] Tonji Durant:  
-In 1980, the suicide rate of whites was 157 percent greater than the suicide rate for blacks. However, by 1995, the gap had narrowed, and the rate for whites aged 10 to 19 years was 42 percent greater than the rate for blacks in the same age range.
+In 1980, the suicide rate of whites was 157% greater than the suicide rate for blacks. However, by 1995, the gap had narrowed, and the rate for whites aged 10 to 19 years was 42% greater than the rate for blacks in the same age range.
 
 [01:57:51] Jason Walker:  
 Dr. Tonji Durant of the CDC. Democrats blocking a measure to create a tax-free education savings account, but GOP leaders say they're trying for a bipartisan solution to that standoff. The bill does have some Democratic support, but its backers could not get the 60 votes needed in order to cut off debate. Well, a national survey on violence in our schools today has good and bad news. It finds that most public schools indeed are safe, but the threat of crime is still a concern at many of them. This is USA Radio News.

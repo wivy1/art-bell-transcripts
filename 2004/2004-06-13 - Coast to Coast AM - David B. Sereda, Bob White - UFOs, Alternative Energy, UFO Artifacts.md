@@ -1217,7 +1217,7 @@ No, in this case, it wouldn't be. In fact, it's very safe, and I'll explain why.
 Right.
 
 [00:56:05] David B. Sereda:  
-Slow fission of uranium produces 200 million electron volts per fission, fusion, fission, sorry. And you lose 60 percent of that by the time you convert your thermal conversion from heat back into electricity, because you're boiling water and turning turbines.
+Slow fission of uranium produces 200 million electron volts per fission, fusion, fission, sorry. And you lose 60% of that by the time you convert your thermal conversion from heat back into electricity, because you're boiling water and turning turbines.
 
 [00:56:20] Art Bell:  
 Sure.
@@ -1427,7 +1427,7 @@ Okay, on the other side, you have all these much lower caliber physicists in Con
 If there should be a failure, and if helium-3 would become unstable, what would the result be?
 
 [01:11:56] David B. Sereda:  
-It would just fail. It would not produce a bomb or anything like that. You wouldn't have any. There's no radiation in helium-3. It's the most benign of all nuclear fuels. It's our government fusion program, which uses tritium, which is you know, H-bomb fuel, and deuterium, which is H-bomb fuel, produces. Let's see, 18 MeV, and 70 percent of it, 60 to 80 percent of it, depending on the mixture, is pure energy carrying neutrons, which is total radioactivity.
+It would just fail. It would not produce a bomb or anything like that. You wouldn't have any. There's no radiation in helium-3. It's the most benign of all nuclear fuels. It's our government fusion program, which uses tritium, which is you know, H-bomb fuel, and deuterium, which is H-bomb fuel, produces. Let's see, 18 MeV, and 70% of it, 60 to 80% of it, depending on the mixture, is pure energy carrying neutrons, which is total radioactivity.
 
 [01:12:24] Art Bell:  
 All right. So at the end of the day, you're telling me that all of these people said no.

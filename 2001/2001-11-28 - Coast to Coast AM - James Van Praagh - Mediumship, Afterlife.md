@@ -1526,7 +1526,7 @@ Mm-hmm.
 Mm-hmm.
 
 [01:40:46] James Van Praagh:  
-I would say, well, let me say 70 percent, 75 percent. I mean, I would not be surprised.
+I would say, well, let me say 70%, 75%. I mean, I would not be surprised.
 
 [01:40:51] Art Bell:  
 Wow.

@@ -77,7 +77,7 @@ Saturday night, about midnight, phone rang and it's Kent, and he's much calmer. 
 What we wanted was pay stubs and any ID that he might have, that kind of thing.
 
 [00:08:54] Richard C. Hoagland:  
-He was not at this point giving me or apparently you his correct name, and this kind of bothered me even then, which is why I was holding up that two percent. Because if you want to go public, it's like being a little bit pregnant. You either go public or you don't go public, but you can't kind of halfway go public.
+He was not at this point giving me or apparently you his correct name, and this kind of bothered me even then, which is why I was holding up that 2%. Because if you want to go public, it's like being a little bit pregnant. You either go public or you don't go public, but you can't kind of halfway go public.
 
 [00:09:15] Art Bell:  
 Oh yeah, and it does not much good for somebody to give a pseudo name and go public with that. That protects nothing.
@@ -806,7 +806,7 @@ Okay, now the other thing too. I haven't checked these reversals. I normally tri
 Oh, you've been at Warp Nine ever since you've got onto this, right?
 
 [00:54:17] David John Oates:  
-I'm amazed I've even got it ready to this stage, right? So let's keep. So this is raw, unchecked, and generally before I go to the air, I would normally throw out probably 20 or 30 percent of these reversals. So we're seeing it live as we plan it, but the whole trend is still there.
+I'm amazed I've even got it ready to this stage, right? So let's keep. So this is raw, unchecked, and generally before I go to the air, I would normally throw out probably 20 or 30% of these reversals. So we're seeing it live as we plan it, but the whole trend is still there.
 
 [00:54:36] Richard C. Hoagland:  
 Well, you can't knock success, right? The guy sounded so stunned. He said, "How did you know?"

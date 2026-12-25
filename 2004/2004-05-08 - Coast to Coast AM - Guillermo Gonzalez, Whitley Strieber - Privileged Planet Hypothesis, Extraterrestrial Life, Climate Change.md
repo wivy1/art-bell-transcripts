@@ -359,7 +359,7 @@ If you make switch out two of those bulbs in your house, just two, you save a th
 Right.
 
 [00:36:31] Whitley Strieber:  
-If 20 percent of the people in the developed world did this, CO2 level emissions would drop to the point where the human factor would hardly be measurable.
+If 20% of the people in the developed world did this, CO2 level emissions would drop to the point where the human factor would hardly be measurable.
 
 [00:36:44] Art Bell:  
 Which is not to say that the storm still might not happen because it might happen no matter what we do.

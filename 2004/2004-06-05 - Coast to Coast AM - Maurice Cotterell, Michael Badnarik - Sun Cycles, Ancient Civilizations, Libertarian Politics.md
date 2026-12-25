@@ -253,7 +253,7 @@ Well, the money that is collected by the IRS is less than 15 percent of the nati
 Oh yes,
 
 [00:39:48] Michael Badnarik:  
-People would get approximately a 35 percent pay increase every paycheck. Right. Not just a rebate of $300 of their own money.
+People would get approximately a 35% pay increase every paycheck. Right. Not just a rebate of $300 of their own money.
 
 [00:39:57] Art Bell:  
 Right.

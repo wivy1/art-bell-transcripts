@@ -1510,7 +1510,7 @@ Which means when three hours pass outside of the field, we can have, or when one
 Holy smokes!
 
 [01:24:51] David Anderson:  
-Yeah, and we've been able to stably slow the time rate in the field down to about, I'll say about thirty-five percent, meaning that we could slow the time rate inside the field to to that point, thirty-five percent of the reference time rate. So when a hundred minutes pass outside, we can have thirty-five minutes passing inside.
+Yeah, and we've been able to stably slow the time rate in the field down to about, I'll say about 35%, meaning that we could slow the time rate inside the field to to that point, 35% of the reference time rate. So when a hundred minutes pass outside, we can have thirty-five minutes passing inside.
 
 [01:25:09] Art Bell:  
 Well, that's that's incredible. Absolutely incredible! Oh my god! And so then when you take the clock out, there is in one instance a three hundred percent difference, and you're sitting there looking at two clocks with that much difference.

@@ -134,7 +134,7 @@ Yeah.
 How about beyond that? Do you think the message was accurate?
 
 [00:28:19] Caller 2 (Jeff):  
-Well, considering it was a what? Well, how accurate could be? How accurate could a movie drama be? Consider. It could. I would say probably maybe fifty, sixty percent accurate, considering it was a drama. You know what I'm saying.
+Well, considering it was a what? Well, how accurate could be? How accurate could a movie drama be? Consider. It could. I would say probably maybe 50, 60% accurate, considering it was a drama. You know what I'm saying.
 
 [00:28:36] Art Bell:  
 I guess I do. I, not having seen it, I honestly.

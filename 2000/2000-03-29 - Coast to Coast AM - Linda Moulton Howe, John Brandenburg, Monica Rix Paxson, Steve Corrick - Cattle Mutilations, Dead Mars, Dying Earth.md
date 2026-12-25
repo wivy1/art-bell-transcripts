@@ -1715,7 +1715,7 @@ And the things that science indulges in is scientists don't like to state things
 Cause and effect.
 
 [02:09:51] John Brandenburg:  
-It appears to be cause and effect. Maybe it was a natural cycle. Maybe it's a coincidence. However, and actually, waiting till we're 100 percent sure,
+It appears to be cause and effect. Maybe it was a natural cycle. Maybe it's a coincidence. However, and actually, waiting till we're 100% sure,
 
 [02:10:01] Art Bell:  
 We could be 100 percent doomed.
@@ -2033,10 +2033,10 @@ Well, you know, a lot of people don't move until it actually affects them. Now, 
 In 1998, five percent of the world's population were forced out of their homes due to climatic problems.
 
 [02:26:29] Art Bell:  
-Five percent.
+5%.
 
 [02:26:31] Monica Rix Paxson:  
-Five percent.
+5%.
 
 [02:26:32] Steve Corrick:  
 300 million people are.

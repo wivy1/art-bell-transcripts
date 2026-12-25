@@ -937,7 +937,7 @@ The EPA has refused to relax clean air rules for California, which would allow i
 They're going to install no-climb netting that'll prevent any access to no-climb areas, prevent kids from climbing up the net, and prevent kids from getting into areas of the play structure that could be dangerous to them.
 
 [01:56:07] Jim Chenevey:  
-Just released government figures suggest fewer teenagers are having sex and more are using birth controls. According to the data, 9.4 percent of all girls aged 15 to 19 became pregnant in 1997, down about 4 percent from the previous year and down 19 percent from the peak in 1991. In Hutchins, Texas, Barbara Calhoun and her husband Kenneth Atkinson have been arrested for allegedly keeping their eight-year-old daughter locked up in a closet for four months. This is CBS News.
+Just released government figures suggest fewer teenagers are having sex and more are using birth controls. According to the data, 9.4% of all girls aged 15 to 19 became pregnant in 1997, down about 4% from the previous year and down 19% from the peak in 1991. In Hutchins, Texas, Barbara Calhoun and her husband Kenneth Atkinson have been arrested for allegedly keeping their eight-year-old daughter locked up in a closet for four months. This is CBS News.
 
 [01:57:34] Jim Chenevey:  
 A hearing over the fate of Dale Earnhardt's autopsy photos resumes this morning in Daytona Beach. Rory O'Neill reports.

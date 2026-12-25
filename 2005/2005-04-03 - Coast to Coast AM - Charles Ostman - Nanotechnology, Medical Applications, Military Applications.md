@@ -990,7 +990,7 @@ And that that goes back several years ago. So I mean, a lot of the stuff is kind
 Could there become something as lightweight as, oh, say, your average Marine Corps uniform that, when it detected a bullet was coming at it, toughened up and became something that would bounce the bullet.
 
 [01:18:10] Charles Ostman:  
-You're a hundred percent on the mark. Surprising that you would make that comment because that's exactly one of the projects I actually saw. It was a sort of a, not exactly a cloth. It was more like a plastic-like membrane. But that's exactly what would happen if a bullet impacted it. It would immediately harden up around the bullet. It was kind of like a new kind of bulletproof vest.
+You're 100% on the mark. Surprising that you would make that comment because that's exactly one of the projects I actually saw. It was a sort of a, not exactly a cloth. It was more like a plastic-like membrane. But that's exactly what would happen if a bullet impacted it. It would immediately harden up around the bullet. It was kind of like a new kind of bulletproof vest.
 
 [01:18:27] Art Bell:  
 Around the bullet.
@@ -1278,7 +1278,7 @@ Very sad and very telling example of a failure sort. Okay, so evolutionary chall
 So we've established what what they're doing over there right now. They they surely are not going to be particularly careful if they start. What's China doing with nanotechnology? And they're doing
 
 [01:37:24] Charles Ostman:  
-A lot. Oh, a lot. They're spending big money on this, and in fact, you know, I live right just down the street from the University of California in Berkeley, and I can tell you, just from personal knowledge, I would say probably 15 percent of the population there, at least if not more, is from Asia, and the vast majority of these students are in you know chemistry, physics, and sort of different tangential areas of nanotechnology. And if you look at the publications of papers, if you look at the technical documents that come on the various trade journals and scientific journals, an ever increasing number coming right out of China or certainly out of Chinese nationals, who of course will go back to China once they finish their education here,
+A lot. Oh, a lot. They're spending big money on this, and in fact, you know, I live right just down the street from the University of California in Berkeley, and I can tell you, just from personal knowledge, I would say probably 15% of the population there, at least if not more, is from Asia, and the vast majority of these students are in you know chemistry, physics, and sort of different tangential areas of nanotechnology. And if you look at the publications of papers, if you look at the technical documents that come on the various trade journals and scientific journals, an ever increasing number coming right out of China or certainly out of Chinese nationals, who of course will go back to China once they finish their education here,
 
 [01:38:00] Art Bell:  
 And

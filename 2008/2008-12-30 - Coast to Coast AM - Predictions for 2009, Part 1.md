@@ -463,7 +463,7 @@ Sure as hell, though. The economy-you got that part right. I mean, it really fel
 The 2009 is that I believe it's going to flounder, and there will be martial law declared in some cities. I mean, you can put down that the you know there will be a depression, or the economy will flounder.
 
 [00:37:14] Art Bell:  
-I am okay, and you believe that, and I don't necessarily agree with you. If we have a real depression, you know, if we were to have the soup lines or anything even approaching them in a lot, you know, if unemployment went to 25 percent or more, which is what it was in the Great Depression.
+I am okay, and you believe that, and I don't necessarily agree with you. If we have a real depression, you know, if we were to have the soup lines or anything even approaching them in a lot, you know, if unemployment went to 25% or more, which is what it was in the Great Depression.
 
 [00:37:32] Caller 10 (Rick):  
 Right.
@@ -1103,7 +1103,7 @@ Oh, I'd say third, fourth quarter, fourth quarter. Put it down.
 Wow. And you're basing this on the.
 
 [01:16:22] Caller 20 (John):  
-Some projections that I've seen, based on the, they took the Federal Reserve still issues weekly reports on the cash that's been injected into the economy, and they've I've seen compilations of those and projections based on that, which seem to put it. I mean, I'm being conservative. I've seen projections up to 17 and 18 percent. So,
+Some projections that I've seen, based on the, they took the Federal Reserve still issues weekly reports on the cash that's been injected into the economy, and they've I've seen compilations of those and projections based on that, which seem to put it. I mean, I'm being conservative. I've seen projections up to 17 and 18%. So,
 
 [01:16:42] Art Bell:  
 Holy mackerel!
@@ -1118,7 +1118,7 @@ Well, they're talking about this quantitative easing thing.
 Yeah, I highly doubt. I'm dubious of that. I mean, because when you think about that, when you think about what happened in the 1970s, people said all the economists before then said you can't have inflation and a depression concurrently, and we did. And this looks like that could be this could potentially be that on steroids.
 
 [01:17:10] Art Bell:  
-God, I hope not. That would be horrible. 15 percent by third or fourth quarter, and all right. I really, really appreciate your call. Your prediction is number fifteen, and certainly is recorded. Thank you, and take care. 10% to 15% inflation by the third or fourth quarter, if that's the case, baby, it's going to be a rough year. And the predictions we're getting are beginning to reflect that fact. There's a lot of fear out there. The fear index is up through the roof. It's the nature of the beast, and by that I mean that predictions are sort of negative. I mean not sort of negative, very negative. Now they always have been. It's just the nature of the beast on Coast. And what is not so normal, though, is that they keep coming true. These very negative predictions. These things that just seem unbelievable that the United States could begin unraveling economically in such a short period of time. Yes, we got a lot of those predictions for 2008, and unravel indeed it did. We'll be right back.
+God, I hope not. That would be horrible. 15% by third or fourth quarter, and all right. I really, really appreciate your call. Your prediction is number fifteen, and certainly is recorded. Thank you, and take care. 10% to 15% inflation by the third or fourth quarter, if that's the case, baby, it's going to be a rough year. And the predictions we're getting are beginning to reflect that fact. There's a lot of fear out there. The fear index is up through the roof. It's the nature of the beast, and by that I mean that predictions are sort of negative. I mean not sort of negative, very negative. Now they always have been. It's just the nature of the beast on Coast. And what is not so normal, though, is that they keep coming true. These very negative predictions. These things that just seem unbelievable that the United States could begin unraveling economically in such a short period of time. Yes, we got a lot of those predictions for 2008, and unravel indeed it did. We'll be right back.
 
 [01:18:30] Art Bell:  
 Well, all right, here we go again. Predictions this night for the year 2009. This is a annual event, and of course, I don't allow predictions of assassinations of political leaders, that sort of thing. It's one prediction per customer, and again, please make them indeed predictions. Hopefully, from your psychic center, not wishes, not political speeches, but predictions for the year 2009. And so here we go again. First time caller line. You are on the air. Good morning.

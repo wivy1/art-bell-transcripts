@@ -1675,7 +1675,7 @@ Steven. Yep. Isn't that interesting?
 It is. Margie in California, not much time, but you're on the air.
 
 [03:25:32] Caller 19 (Margie):  
-Hey, I'd like to say hi to you, Bill, and backwards that you come. Anyway, I'm calling from the town of C. Crane, and I have a very rare blood type. It's A negative. The only way a negative, and we're very rare. There's like 10 percent of us in the world, or something, that have.
+Hey, I'd like to say hi to you, Bill, and backwards that you come. Anyway, I'm calling from the town of C. Crane, and I have a very rare blood type. It's A negative. The only way a negative, and we're very rare. There's like 10% of us in the world, or something, that have.
 
 [03:25:51] James Fox:  
 You sound so positive.

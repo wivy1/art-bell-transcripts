@@ -400,10 +400,10 @@ Yes, Art. I'd like to make a prediction, if I may.
 You may.
 
 [00:33:30] Caller 10:  
-And that would be that by November of next year, President Bush's ratings will be at least 55 percent approval, due to directly due to some policies, some things that'll happen in Iraq and Iran, in that area,
+And that would be that by November of next year, President Bush's ratings will be at least 55% approval, due to directly due to some policies, some things that'll happen in Iraq and Iran, in that area,
 
 [00:33:47] Art Bell:  
-Name something that could happen. Wait a minute. Bush ratings fifty-five percent by when? November.
+Name something that could happen. Wait a minute. Bush ratings 55% by when? November.
 
 [00:33:54] Caller 10:  
 November.
@@ -1497,7 +1497,7 @@ Or others.
 Yeah.
 
 [01:44:27] Caller 36 (Clark):  
-Or there's 90 percent of the moderates in Iran don't like the government and don't like what they're doing.
+Or there's 90% of the moderates in Iran don't like the government and don't like what they're doing.
 
 [01:44:33] Art Bell:  
 That's true. You're right about that. Okay, your prediction is number 88. And I guess I'll say this: you know, I'm a big, big fan of the U.S. Constitution, of what our country stands for, and all the rest of it. But we're no angels, and I don't, for one, I'm not that naive. We have overthrown governments. We have assassinated leaders. we've done all kinds of things. We're no angels, but we still have the best form of government in the world. Don't for one second doubt that. For whatever erosions have occurred in the Constitution in the Bill of Rights, there's nothing that comes anywhere close to the good old USA. That said, would we cause cause Iran to have a nuclear accident? Oh, in a CIA second. Let's go to the fourth wild card line. That would be John in Massachusetts. Hello.
@@ -2224,7 +2224,7 @@ I have I think a good prediction.
 Okay.
 
 [02:26:44] Caller 53 (Chris):  
-I am going to predict that sometime in 2007, oceanic research groups will be successful with political decisions and research methods in increasing the amount of fish in the ocean by at least two percent in all the bodies of water, you know, worldwide, at least by two percent.
+I am going to predict that sometime in 2007, oceanic research groups will be successful with political decisions and research methods in increasing the amount of fish in the ocean by at least 2% in all the bodies of water, you know, worldwide, at least by 2%.
 
 [02:27:08] Art Bell:  
 Well, that would certainly be a wonderful prediction because otherwise, the scientists are saying now, if nothing changes in the next fifty years, all the fish will be gone.

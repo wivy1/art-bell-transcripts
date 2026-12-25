@@ -94,7 +94,7 @@ Well, the way to find out is to go to `biodiesel.org`, and they will show you ma
 I'll be darned! So there are plenty of spots. Anyway, after all, it's an RV. I travel now. Suppose I got to a place where I could fill up with biodiesel, and I had, let's say, half a quarter of a tank or a half a tank left of regular diesel. Could I put the bio right in behind it without?
 
 [00:16:16] Willie Nelson:  
-Yes, you can. Yes, you can. You can put it right on top of it, and any blend will work. And I'm using 100%. A lot of the truckers that run in cold weather like to use a B20, which they say runs better in cold weather, and when we get into cold weather in the winter, we'll probably use a blend also. But right now we're using a hundred percent.
+Yes, you can. Yes, you can. You can put it right on top of it, and any blend will work. And I'm using 100%. A lot of the truckers that run in cold weather like to use a B20, which they say runs better in cold weather, and when we get into cold weather in the winter, we'll probably use a blend also. But right now we're using 100%.
 
 [00:16:39] Art Bell:  
 So, what happens when it gets cold? Does it tend to congeal in somewhere?

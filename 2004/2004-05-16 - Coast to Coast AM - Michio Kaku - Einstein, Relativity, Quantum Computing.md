@@ -1356,7 +1356,7 @@ I see. Yeah, because I had corresponded with him and talked to him on many occas
 Yes.
 
 [02:41:06] Michio Kaku:  
-And my attitude was that if you're going to build a Toyota car, you want to make sure that when you turn the ignition key, that the engine turns on, not 50 percent of the time, not 10 percent of the time. You want it to be turned on all the time.
+And my attitude was that if you're going to build a Toyota car, you want to make sure that when you turn the ignition key, that the engine turns on, not 50% of the time, not 10% of the time. You want it to be turned on all the time.
 
 [02:41:17] Art Bell:  
 Yes.

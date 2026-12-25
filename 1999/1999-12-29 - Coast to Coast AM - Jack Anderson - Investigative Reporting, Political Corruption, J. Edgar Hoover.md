@@ -1740,7 +1740,7 @@ They were not handled correctly. They were aberrations. The great danger, as I k
 I well know, yes.
 
 [02:24:47] Jack Anderson:  
-That we fought the Revolutionary War over a one percent tax. Now it's fifty percent, and we are taking it. We're accepting it. I find it incredible that we.
+That we fought the Revolutionary War over a 1% tax. Now it's 50%, and we are taking it. We're accepting it. I find it incredible that we.
 
 [02:25:05] Art Bell:  
 Well, it's a trade-off. It's comfort. People are trading their comfort for it.
@@ -2265,7 +2265,7 @@ Let me give you. Let me make a confession. I have a reputation for digging up ho
 Right.
 
 [03:10:58] Jack Anderson:  
-That's because the press is covering only twenty percent of the news. That leaves eighty percent for me to dig up. I got it's easy. You can get the. You can dig up these stories because the press is only covering twenty percent. Eighty percent is out there for you and me, and people like us, if we would only do it.
+That's because the press is covering only 20% of the news. That leaves 80% for me to dig up. I got it's easy. You can get the. You can dig up these stories because the press is only covering 20%. 80% is out there for you and me, and people like us, if we would only do it.
 
 [03:11:23] Art Bell:  
 What do you think about the newest guy on the block, the internet guy, Matt Drudge?

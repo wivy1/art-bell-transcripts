@@ -868,7 +868,7 @@ Yep.
 Now and Christians refer to the rapture. I'm just wondering what your take would be on all of this.
 
 [01:37:45] Art Bell:  
-All right, all right, all right. Very good. Both good questions. Let's tackle the easiest one first. Dreams. I'm not aware of a study that suggests that five percent of the population doesn't dream. Most of the people I've talked to suggest that everybody dreams. Maybe five percent don't remember them. And we were talking about dreams earlier with respect to DMT. So could there be people, in your opinion, Terence, who do not dream at all, therefore have no DMT spikes at all?
+All right, all right, all right. Very good. Both good questions. Let's tackle the easiest one first. Dreams. I'm not aware of a study that suggests that 5% of the population doesn't dream. Most of the people I've talked to suggest that everybody dreams. Maybe 5% don't remember them. And we were talking about dreams earlier with respect to DMT. So could there be people, in your opinion, Terence, who do not dream at all, therefore have no DMT spikes at all?
 
 [01:38:16] Terence McKenna:  
 Well, it's interesting. I would have thought, as you suggested, that everybody dreams, but some people don't remember it. But it is true that I would guess one in twenty people don't respond to DMT. This is very puzzling. They simply do not respond to it, and of course, this has never been studied because it's an underground drug. But there may well be. It may be that dreaming is something recently arriving in human evolution, and not something we can just take for granted.

@@ -614,7 +614,7 @@ The we are now drawing. We'll never draw this much oil out of the ground.
 All right. What evidence is there, Matt, that we have reached peak oil?
 
 [00:51:09] Matt Savinar:  
-Well, okay. Like I said, the production peak coincides with the point at which the oil reserve is fifty percent depleted.
+Well, okay. Like I said, the production peak coincides with the point at which the oil reserve is 50% depleted.
 
 [00:51:17] Art Bell:  
 Right.
@@ -908,7 +908,7 @@ Follows what's called a J curve.
 Certainly.
 
 [01:10:54] Matt Savinar:  
-And the last generation will have half, have 50% of the resources left, and that that last generation will consume every last bit of the resources, and in the population will crash by 95 to 99 percent. Now, if you look at the human population, it's followed a J curve.
+And the last generation will have half, have 50% of the resources left, and that that last generation will consume every last bit of the resources, and in the population will crash by 95 to 99%. Now, if you look at the human population, it's followed a J curve.
 
 [01:11:14] Art Bell:  
 You're saying 95 to 99 percent of the world's population will die.
@@ -1130,7 +1130,7 @@ For the Bush administration.
 Absolutely.
 
 [01:30:58] Matt Savinar:  
-The invasion, though, has gone so badly and it's been so botched that the that Iraq oil, Iraq's only producing now about I think about fifty percent. The number changes every day because there's pipeline attacks almost daily. They're probably I think only bringing up producing about fifty percent, but don't quote me on that because I haven't checked in the.
+The invasion, though, has gone so badly and it's been so botched that the that Iraq oil, Iraq's only producing now about I think about 50%. The number changes every day because there's pipeline attacks almost daily. They're probably I think only bringing up producing about 50%, but don't quote me on that because I haven't checked in the.
 
 [01:31:15] Art Bell:  
 You mean fifty percent of pre-war production?

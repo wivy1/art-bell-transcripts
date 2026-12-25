@@ -551,7 +551,7 @@ They don't let go of it, and so stories that used to be regional, such as Samant
 Yes.
 
 [00:39:38] Candice DeLong:  
-Even though the population has gone up thirty or forty percent in the last, well, I don't know, I have it's gone up forty percent, but it's gone up a good twenty five to thirty percent since 1980. The number of children being abducted by strangers and murdered has not gone up, but reporting of it has gone up. So you're always going to have people in society who have issues, who have problems, who are misfits and are monsters, whatever you want to call them. But because of our TV, our cable, our news media, it's called infotainment now, and we're just much much more aware of it.
+Even though the population has gone up 30 or 40% in the last, well, I don't know, I have it's gone up 40%, but it's gone up a good 25 to 30% since 1980. The number of children being abducted by strangers and murdered has not gone up, but reporting of it has gone up. So you're always going to have people in society who have issues, who have problems, who are misfits and are monsters, whatever you want to call them. But because of our TV, our cable, our news media, it's called infotainment now, and we're just much much more aware of it.
 
 [00:40:16] Art Bell:  
 Infotainment.
@@ -667,7 +667,7 @@ Well, it's important to realize that I can only talk about what information is a
 How much of what you know can you not talk about percentage wise?
 
 [00:54:42] Ray Alden:  
-At least that's between 25-50 percent.
+At least that's between 25-50%.
 
 [00:54:46] Art Bell:  
 That's a lot. That's a whole lot, up to half of what you know. You can't talk about.
@@ -1558,7 +1558,7 @@ Right?
 So that's really negligible. So there's not going to be any radiation issues with this at all.
 
 [01:57:21] Ray Alden:  
-There is going to be IR issues. Yeah, you're going to have IR issues if you have all a whole bunch of emitters on it. I mean, if you're using photodiodes, I'm sorry, light emitting diodes, and using say even OLEDs or organic light emitting diodes, they're going to heat up. They're not going to heat up like a light bulb. Okay, a light bulb is very inefficient; like 90 percent of the energy is going into heat in the infrared spectrum. Only ten percent is going into visible.
+There is going to be IR issues. Yeah, you're going to have IR issues if you have all a whole bunch of emitters on it. I mean, if you're using photodiodes, I'm sorry, light emitting diodes, and using say even OLEDs or organic light emitting diodes, they're going to heat up. They're not going to heat up like a light bulb. Okay, a light bulb is very inefficient; like 90% of the energy is going into heat in the infrared spectrum. Only 10% is going into visible.
 
 [01:57:49] Art Bell:  
 But to a sensor, there would certainly be heat.

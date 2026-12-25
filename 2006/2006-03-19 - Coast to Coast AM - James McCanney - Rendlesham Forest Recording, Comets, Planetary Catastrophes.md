@@ -729,7 +729,7 @@ Well, now that seems like a a smoking gun.
 Well, it seems like something a choking gun is what I'd call it. I mean, didn't they choke when they had to say that?
 
 [00:51:50] James McCanney:  
-Well, yes. And then the spectrometer data, which actually got to view the whole nucleus over the course of the passage, was able to identify. It examined the entire surface. Only twenty-five one-thousandths of one percent of the nucleus-that's a small amount-had any trace of water at all.
+Well, yes. And then the spectrometer data, which actually got to view the whole nucleus over the course of the passage, was able to identify. It examined the entire surface. Only twenty-five one-thousandths of 1% of the nucleus-that's a small amount-had any trace of water at all.
 
 [00:52:12] Art Bell:  
 Oh my!

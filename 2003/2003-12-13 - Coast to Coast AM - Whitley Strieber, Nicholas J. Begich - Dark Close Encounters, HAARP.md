@@ -890,7 +890,7 @@ Or just the opposite. What if you miss or miscalculate and you heat up the alrea
 Well, while I would like to believe, Doctor, that we adhere scrupulously to every treaty that we put our John Hancock to, I don't believe that for a second. So, what are the odds that we are now doing this kind of experimentation under the name of something else?
 
 [01:35:36] Nick Begich:  
-Absolutely, I would say 100 percent that is happening.
+Absolutely, I would say 100% that is happening.
 
 [01:35:39] Art Bell:  
 Well, that's pretty high.

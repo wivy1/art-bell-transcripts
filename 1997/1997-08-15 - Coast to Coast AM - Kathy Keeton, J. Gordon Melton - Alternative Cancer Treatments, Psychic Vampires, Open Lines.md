@@ -134,7 +134,7 @@ Yes, that's. I mean, that's. Hydrazine gave me a 65% chance.
 Now you had printed articles for how long on hydrazine?
 
 [00:08:53] Kathy Keeton:  
-Years and ten years ago, a girlfriend of mine got very was very ill. She had she'd been in a cast for four months, and it had spread to her lungs. And the doctors told her she had no chance at all. She'd been through all the chemo and all the radiation. And Barb and I were on holiday in South Africa, and Barb talked to her father, and we got the stuff out to her, and she started to take it in South Africa, and she got a lot stronger. And then we brought her to the States to see Joe Gold, who said, "My God, this girl is in a lot worse state than anybody's told us. Her lungs are about eighty percent gone."
+Years and ten years ago, a girlfriend of mine got very was very ill. She had she'd been in a cast for four months, and it had spread to her lungs. And the doctors told her she had no chance at all. She'd been through all the chemo and all the radiation. And Barb and I were on holiday in South Africa, and Barb talked to her father, and we got the stuff out to her, and she started to take it in South Africa, and she got a lot stronger. And then we brought her to the States to see Joe Gold, who said, "My God, this girl is in a lot worse state than anybody's told us. Her lungs are about 80% gone."
 
 [00:09:34] Art Bell:  
 Yeah, that's Doctor Gold, right?

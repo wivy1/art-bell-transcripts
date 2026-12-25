@@ -101,7 +101,7 @@ Because that is the closest, you know, related creature that currently exists to
 Now the audience should understand what would be birthed if it was successful would not be a cross between an elephant and a mammoth. It would be a full, a full blooded down mammoth,
 
 [00:08:13] Richard C. Hoagland:  
-Hundred percent mammoth.
+100% mammoth.
 
 [00:08:14] Art Bell:  
 Now here's the problem. We'd only have one sex.

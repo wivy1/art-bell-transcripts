@@ -558,19 +558,19 @@ Yeah.
 I heard some sort of startling statistics about that not very long ago. Is it's already starting to happen now, isn't it?
 
 [00:59:56] Bryan Sykes:  
-Sure. I mean it is. I mean seven percent of men are not completely infertile, but they're subfertile. That's a very high percentage.
+Sure. I mean it is. I mean 7% of men are not completely infertile, but they're subfertile. That's a very high percentage.
 
 [01:00:09] Art Bell:  
-Did you say seven percent?
+Did you say 7%?
 
 [01:00:11] Bryan Sykes:  
-Seven percent.
+7%.
 
 [01:00:11] Art Bell:  
 Seven percent, all right.
 
 [01:00:12] Bryan Sykes:  
-Seven percent of men, and of those, between one and two percent-that's not of the seven percent, but between one and two percent of men-are their infertility or subfertility, if you like, is caused by mutations on the Y chromosome. So that's very, very high, and because clearly their fathers could not have been infertile, these must be new mutations that are happening, or many of them, new mutations that are happening in these men themselves. So it's very startling.
+7% of men, and of those, between 1 and 2%-that's not of the 7%, but between 1 and 2% of men-are their infertility or subfertility, if you like, is caused by mutations on the Y chromosome. So that's very, very high, and because clearly their fathers could not have been infertile, these must be new mutations that are happening, or many of them, new mutations that are happening in these men themselves. So it's very startling.
 
 [01:00:56] Art Bell:  
 Well, that is startling. And is it going to be a linear deterioration, or will the process at some point go through a sudden acceleration? Or between now and 100- or 125,000 years, is going to be linear, more and more and more infertile men?

@@ -1944,7 +1944,7 @@ In North Africa. All right, sir. Well, I've got to run. I appreciate the call fr
 You know, I was watching those vice president debates. You know, and and I was picking up on Ross Perot a little bit of a side show like he's doing. Is like he was his vice president running mate was saying like, if he gets 5% of the of the population vote, you know, of the vote, yeah, he is going to get 50% funding for next for the next for the next next race or whatever. And if he gets 25%, and he'll get he'll get a hundred percent funding for the next presidential race, or his party will.
 
 [02:11:08] Art Bell:  
-Well, he doesn't need to worry about that. They're not going to get twenty five percent. They'll be lucky to get five.
+Well, he doesn't need to worry about that. They're not going to get 25%. They'll be lucky to get five.
 
 [02:11:12] Caller 30:  
 Yeah, they lucky to get five. But I think that's very subjective.

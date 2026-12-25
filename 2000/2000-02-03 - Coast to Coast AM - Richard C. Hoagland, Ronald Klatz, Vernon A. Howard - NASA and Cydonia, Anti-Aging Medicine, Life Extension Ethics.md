@@ -611,7 +611,7 @@ Well, we're certainly catabolic by the age of 25, and in some cases we're catabo
 That's it.
 
 [00:52:30] Ronald Klatz:  
-We're not far away. Maybe twenty, twenty-five years, thirty-five years, fifty years-the absolute outside. The American Academy of Anti-Aging Medicine is predicting, and this prediction has been mirrored by the World Health Organization, that fifty percent of the baby boomers who are alive and healthy today will see their hundredth birthday and beyond. In the laboratory right now, it is no big deal at all to extend the healthy, youthful lifespans of laboratory animals with simple interventions, as simple as antioxidant supplements or vitamin supplements, by as much as thirty percent, which would equate to a life expectancy for people of about one hundred and twenty to one hundred and sixty years.
+We're not far away. Maybe twenty, twenty-five years, thirty-five years, fifty years-the absolute outside. The American Academy of Anti-Aging Medicine is predicting, and this prediction has been mirrored by the World Health Organization, that 50% of the baby boomers who are alive and healthy today will see their hundredth birthday and beyond. In the laboratory right now, it is no big deal at all to extend the healthy, youthful lifespans of laboratory animals with simple interventions, as simple as antioxidant supplements or vitamin supplements, by as much as 30%, which would equate to a life expectancy for people of about one hundred and twenty to one hundred and sixty years.
 
 [00:53:16] Art Bell:  
 Tell us about telomeres.
@@ -1549,7 +1549,7 @@ Yes. So we stick with things that are relatively well researched and or not rela
 You know, we almost touched on it, but it's worth a question. That is, the current state of the art. In other words, if I've got all the money that I'm willing to spend, and I would need, what could I do now? What What can a human being do now in terms of either reversing, slowing their aging process? What can be done right now?
 
 [02:08:11] Ronald Klatz:  
-Okay. Well, right now, you can take your risk for cancer and heart disease down to you can you can prevent about ninety percent of all heart attacks and probably close to ninety percent of cancers.
+Okay. Well, right now, you can take your risk for cancer and heart disease down to you can you can prevent about 90% of all heart attacks and probably close to 90% of cancers.
 
 [02:08:24] Art Bell:  
 Wow!
@@ -2398,7 +2398,7 @@ Well, lack of aging. I'm sorry, because a lot of new ideas and things like that 
 Oh, but you've fallen right into Doctor Klatz's trap. You see, because he's saying that this additional age you'll have will be a healthy, productive age.
 
 [03:18:10] Caller 10:  
-Yeah, but 80 percent of the people around here don't actually do anything other than work and then go home and watch TV or listen to the radio.
+Yeah, but 80% of the people around here don't actually do anything other than work and then go home and watch TV or listen to the radio.
 
 [03:18:18] Art Bell:  
 The famous useless eaters.

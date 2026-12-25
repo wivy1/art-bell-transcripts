@@ -381,7 +381,7 @@ All right, I was told once by somebody, Richard, that with contingency fees for 
 It's only a matter of time.
 
 [00:41:42] Art Bell:  
-10, 20, 30 percent at a time. As we continue to sue the hell out of each other, eventually the attorneys will be triumphant, and nobody else will have anything.
+10, 20, 30% at a time. As we continue to sue the hell out of each other, eventually the attorneys will be triumphant, and nobody else will have anything.
 
 [00:41:52] Richard C. Hoagland:  
 Yep.

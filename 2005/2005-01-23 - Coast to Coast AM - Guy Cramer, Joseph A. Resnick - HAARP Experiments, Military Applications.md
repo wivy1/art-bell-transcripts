@@ -508,10 +508,10 @@ Well, Art, I'm happy to report historical information to you and information tha
 Of the totality of the information that you could discuss tonight, what percentage of it do you think is not in the public domain? If you were totally free to discuss any darn thing you wanted to be, what percentage of it is secret?
 
 [00:51:16] Joseph A. Resnick:  
-Of what I've seen, ninety nine percent.
+Of what I've seen, 99%.
 
 [00:51:19] Art Bell:  
-Ninety nine percent is secret.
+99% is secret.
 
 [00:51:21] Joseph A. Resnick:  
 Of what I've seen, but I don't see everything. I only see bits and pieces of it, and by the time I get it, it's sometimes it's ten years later before I realize the significance of what is what has been done or what project I've worked on.
@@ -688,7 +688,7 @@ It's their way of saying they think this is an isolated incident-one bird flying
 Well, I think I agree with you. It may be an isolated incident, but I think we learned a lesson, valuable one, from a similar isolated incident where a young fellow came in on an airplane in the Middle East or in the Midwest, and AIDS got into the country. So it's a consideration. It's a lot of concern, and a lot of people looking at it right now. And the appropriate powers that be are taking steps to see that the United States is protected.
 
 [00:58:07] Art Bell:  
-Do you happen to know any estimates of how deadly they think this particular flu would be if it became contagious human to human? What percentage would I think the 1918 flu was about 30 percent or something like that?
+Do you happen to know any estimates of how deadly they think this particular flu would be if it became contagious human to human? What percentage would I think the 1918 flu was about 30% or something like that?
 
 [00:58:23] Joseph A. Resnick:  
 I don't have that information in front of me, but the NIH probably has that data.
@@ -1738,10 +1738,10 @@ No, Guy wasn't there. I testified in front of Honorable Helen Bentley.
 Yes, go ahead, Guy. I'm sorry.
 
 [01:57:59] Guy Cramer:  
-It is a from a Russian technology that they have used for a number of years down in the United Arab Emirates to increase rainfall by they're saying between 15 and 300 percent.
+It is a from a Russian technology that they have used for a number of years down in the United Arab Emirates to increase rainfall by they're saying between 15 and 300%.
 
 [01:58:12] Art Bell:  
-Increase rain between 15 and 300 percent.
+Increase rain between 15 and 300%.
 
 [01:58:16] Guy Cramer:  
 Yes, and what they're doing with this technology is they're basically flipping the polarity of the ions in the atmosphere to force rain to come out of any kind of clouds that might be present.
@@ -1861,7 +1861,7 @@ There is. But listen to the list of side effects here: body pains, sick headache
 Yes.
 
 [02:03:47] Guy Cramer:  
-Psychological side effects, emotional imbalance, irritation, vital disinclination, compulsion to meditate, exhaustion, apathy, disinclination or listlessness towards work, and on and on it goes. Suicide rates go up by 20 percent. Heart attacks go up by 50 percent when these positive ion winds blow through in certain regions of the globe. And these are natural.
+Psychological side effects, emotional imbalance, irritation, vital disinclination, compulsion to meditate, exhaustion, apathy, disinclination or listlessness towards work, and on and on it goes. Suicide rates go up by 20%. Heart attacks go up by 50% when these positive ion winds blow through in certain regions of the globe. And these are natural.
 
 [02:04:09] Art Bell:  
 Who documents that?
@@ -2800,7 +2800,7 @@ Well, I know with the shuttle accident being taking place in the ionosphere, the
 They call it the dumbosphere.
 
 [02:48:09] Guy Cramer:  
-Yeah, because we really don't understand it. That one knows it, and like Einstein says, we know one percent of one percent of one percent of all there is to know. And definitely, there are things that we do in any science that have unexpected consequences out there.
+Yeah, because we really don't understand it. That one knows it, and like Einstein says, we know 1% of 1% of 1% of all there is to know. And definitely, there are things that we do in any science that have unexpected consequences out there.
 
 [02:48:25] Joseph A. Resnick:  
 And at the moment, HAARP is purely experimental.

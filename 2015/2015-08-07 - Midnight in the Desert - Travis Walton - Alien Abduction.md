@@ -294,7 +294,7 @@ Well, in long term of ongoing research, there was evidence of the craft having b
 Uh huh. And you know, before we get further with this story, because people are going to be going, "Oh, come on," when you get into the details, your entire crew was given a lie detector test. And if I have it right, in the first one, Dalis may have been a little unreadable because he was so freaked out, but everybody else passed the lie detector test and then, moreover, they were later given a second lie detector test and everybody passed?
 
 [00:26:45] Travis Walton:  
-Yeah, the second round, Allen Dalis up first, because obviously he had walked out on his initial test, but this was with the same examiner, and Mike was retested. I took two more tests from the state police lie detector expert, which you know at the time that the six tests had been passed, the president of the American Polygraph Association said that although a polygraph on a single test is less than 100 percent, when you have that many people passing tests on the same issue, the odds are over a million to one of there being any error.
+Yeah, the second round, Allen Dalis up first, because obviously he had walked out on his initial test, but this was with the same examiner, and Mike was retested. I took two more tests from the state police lie detector expert, which you know at the time that the six tests had been passed, the president of the American Polygraph Association said that although a polygraph on a single test is less than 100%, when you have that many people passing tests on the same issue, the odds are over a million to one of there being any error.
 
 [00:27:26] Art Bell:  
 Okay, Travis, hold on. You can relax for about seven. This is Midnight in the Desert, and I'm Art Bell.

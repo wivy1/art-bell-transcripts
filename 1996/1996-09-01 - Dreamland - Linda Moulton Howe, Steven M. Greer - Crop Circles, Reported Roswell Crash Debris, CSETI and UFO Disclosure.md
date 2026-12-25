@@ -368,7 +368,7 @@ I think that'd be very protected, by the way.
 Well, yeah, right. If it came down, I am convinced, Doctor, that those religious people out there, for example, who think that all of this sort of thing represents the work of the devil, would fill these little guys full of so much lead so quickly that they would land. I mean, I just-
 
 [00:54:30] Steven M. Greer:  
-No, the problem is you're always going to have your lunatic fringe. You have to remember that five percent of Americans do not believe we went to the moon.
+No, the problem is you're always going to have your lunatic fringe. You have to remember that 5% of Americans do not believe we went to the moon.
 
 [00:54:36] Art Bell:  
 I know.

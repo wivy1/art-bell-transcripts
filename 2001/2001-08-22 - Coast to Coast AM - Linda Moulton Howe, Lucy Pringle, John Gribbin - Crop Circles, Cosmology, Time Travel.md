@@ -2466,7 +2466,7 @@ In today's society,
 Yes, ma'am,
 
 [03:11:12] Caller 25 (Tammy):  
-85 percent.
+85%.
 
 [03:11:13] Art Bell:  
 Oh, you really think so?
@@ -2475,13 +2475,13 @@ Oh, you really think so?
 Oh, sure. This is a very lazy society we're in.
 
 [03:11:19] Art Bell:  
-Oh, you mean 85 percent would accept. I said, "How many did you think would turn it down?"
+Oh, you mean 85% would accept. I said, "How many did you think would turn it down?"
 
 [03:11:24] Caller 25 (Tammy):  
 Oh, turn it down.
 
 [03:11:25] Art Bell:  
-You said 15 percent, obviously. So 85 percent of the people would take something like this.
+You said 15%, obviously. So 85% of the people would take something like this.
 
 [03:11:31] Caller 25 (Tammy):  
 Oh yeah, especially today, because everybody's in such a big hurry to go out there and get that dollar, no matter how they got to do it.
@@ -2493,13 +2493,13 @@ That's right.
 Their home is lacking.
 
 [03:11:41] Art Bell:  
-That's right. So, gee, Tammy, it's not very hard then to imagine 85 percent. That would be a whole lot of clones.
+That's right. So, gee, Tammy, it's not very hard then to imagine 85%. That would be a whole lot of clones.
 
 [03:11:49] Caller 25 (Tammy):  
 Yeah.
 
 [03:11:50] Art Bell:  
-And you might want to know that about that. Most revolutions are accomplished by 5 percent or less of the general population at any given time.
+And you might want to know that about that. Most revolutions are accomplished by 5% or less of the general population at any given time.
 
 [03:11:59] Caller 25 (Tammy):  
 Well, that ain't good news.

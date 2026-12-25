@@ -1231,7 +1231,7 @@ Well, okay, well, people who have out-of-body experiences are prone to having a 
 Chris, I wonder how many head-on collisions have been the result of kundalini experiences.
 
 [02:05:06] Caller 13 (Chris):  
-Well, I've been able to put it down to percentages to numbers. Art, 30 percent of the population that will have a kundalini awakening and not know what it is will almost certainly commit suicide because they cannot reconcile the experiences they're having in their daily consciousness. Right, they just can't reconcile it. It just doesn't work when you're seeing angels or you're seeing demons or you're seeing things that are a mixture of both. Right, they can't handle it. The other 33 percent. I'm sorry, 33, 33, and 33. The second tier will know that something is wrong and they immediately self admit to a hospital. The hospital will take them into a psychiatric ward and feed them the largest tranquilizer they can have.
+Well, I've been able to put it down to percentages to numbers. Art, 30% of the population that will have a kundalini awakening and not know what it is will almost certainly commit suicide because they cannot reconcile the experiences they're having in their daily consciousness. Right, they just can't reconcile it. It just doesn't work when you're seeing angels or you're seeing demons or you're seeing things that are a mixture of both. Right, they can't handle it. The other 33%. I'm sorry, 33, 33, and 33. The second tier will know that something is wrong and they immediately self admit to a hospital. The hospital will take them into a psychiatric ward and feed them the largest tranquilizer they can have.
 
 [02:05:59] Art Bell:  
 I'm sure,

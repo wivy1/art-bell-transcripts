@@ -1984,7 +1984,7 @@ But whatever. Here's here's the bottom line. You know, we could go either way in
 Charlie, Charlie, I don't think that science is necessarily going to make the world socially better. Nor do I necessarily accuse science, as many do, the Unabomber, for example, for being responsible for the world's ills right now.
 
 [02:43:28] Caller 22 (Charlie Liberal):  
-I agree. I agree with that. Science is not the total answer. That's true. But we need to look for answers. And when we talk 99 percent of the time about well, the turn of the century is going to be the end of the world. We're not talking about answers. That's what the problem is. These these nutsoes who talk about the end of the world-they're not discussing answers. They're discussing what am I going to do when the world ends, not how I can stop the world from ending.
+I agree. I agree with that. Science is not the total answer. That's true. But we need to look for answers. And when we talk 99% of the time about well, the turn of the century is going to be the end of the world. We're not talking about answers. That's what the problem is. These these nutsoes who talk about the end of the world-they're not discussing answers. They're discussing what am I going to do when the world ends, not how I can stop the world from ending.
 
 [02:43:55] Art Bell:  
 Right.

@@ -612,7 +612,7 @@ Remains true. Yes.
 All right.
 
 [00:47:00] Edward A. Dames:  
-With a likelihood of perhaps 85 to 90 percent.
+With a likelihood of perhaps 85 to 90%.
 
 [00:47:04] Art Bell:  
 All right. Hold it right there. We'll deal with the rest. Hey everybody. Believe me, what people remember more easily are the misses you had, not the hits, but the misses. So let's deal with another possible miss, or maybe not. I mean, maybe you will explain it as you did. Number one, the BTK killer.
@@ -1401,7 +1401,7 @@ All right. You also talk about some kind of prion disease, a viral as well.
 When we look over the horizon at things, you know, coming down the pike soon, this avian flu problem is going to hit North America as well. It's going to hit the U.S.
 
 [01:34:40] Art Bell:  
-Oh, I hold on, slow up. I really want to ask you about avian flu. I've been watching very carefully, trying to separate the BS from what's real, and what's real really looks scary as hell with avian flu. If it really is transmitting from person to person or becomes that way, then we're well. It's got what about a 55 percent or better mortality rate now. I think.
+Oh, I hold on, slow up. I really want to ask you about avian flu. I've been watching very carefully, trying to separate the BS from what's real, and what's real really looks scary as hell with avian flu. If it really is transmitting from person to person or becomes that way, then we're well. It's got what about a 55% or better mortality rate now. I think.
 
 [01:35:14] Edward A. Dames:  
 Let's see. I think it's a sixty.

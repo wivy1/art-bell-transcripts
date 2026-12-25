@@ -972,7 +972,7 @@ Do you think you are the rule or the exception?
 Well, I don't think I'm the rule, but I know a lot of other people that also do drugs. Well,
 
 [01:13:53] Art Bell:  
-I had always heard figures like sixty percent or better, sometimes better, of the people that are in jail are in jail because of drug-related crimes. Now, the president said specifically that even youth crime is down, but youth drug use is up. So, to me, if that be true, then then the connection that everybody says is absolute between crime and drugs can't be true. I'm just confused.
+I had always heard figures like 60% or better, sometimes better, of the people that are in jail are in jail because of drug-related crimes. Now, the president said specifically that even youth crime is down, but youth drug use is up. So, to me, if that be true, then then the connection that everybody says is absolute between crime and drugs can't be true. I'm just confused.
 
 [01:14:26] Caller 22 (Scott):  
 Maybe it has something to do with the particular type of drug. Like maybe.
@@ -2271,7 +2271,7 @@ I'm doing fine.
 Hey, my sister lives in San Francisco. How you doing over there in the city by the bay? In the ratings?
 
 [02:38:02] Art Bell:  
-Oh, very well. Up many, many, many percentage points. Up like. I'd have to look it up like forty-five percent or something like that from the last survey. So is that
+Oh, very well. Up many, many, many percentage points. Up like. I'd have to look it up like 45% or something like that from the last survey. So is that
 
 [02:38:13] Caller 48:  
 Right? That's great because I know there's a station over there that the other station eight ten I think it is, but they always claim that they're the number one station and they're.

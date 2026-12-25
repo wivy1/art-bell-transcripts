@@ -678,7 +678,7 @@ But they don't know what to do.
 [01:03:17] Richard C. Hoagland:  
 Well, we are 20 million in a country and a nation of 260 million. The last time I looked at numbers like that, that's about what 10%. Yep.
 
-It only takes two percent to create a revolution anywhere, anytime.
+It only takes 2% to create a revolution anywhere, anytime.
 
 [01:03:29] Art Bell:  
 I know.

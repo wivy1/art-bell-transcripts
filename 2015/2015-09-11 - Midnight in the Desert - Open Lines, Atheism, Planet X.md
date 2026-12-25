@@ -1089,10 +1089,10 @@ And but what I was really wondering is, you know, over the years we hear, we've 
 Yes.
 
 [00:54:03] Caller 14 (Disconnected Seventy Six):  
-I was curious that have you ever been shown anything or been told a story that that you felt that you could say was one hundred percent? There has to be this story is true.
+I was curious that have you ever been shown anything or been told a story that that you felt that you could say was 100%? There has to be this story is true.
 
 [00:54:19] Art Bell:  
-Yeah, the one I told you about the craft I saw. I mean, honestly, how? What else? You know, otherwise, it's stories on the phone, right? Whether it's from guests or callers or it's any secondhand knowledge is exactly that secondhand or thirdhand knowledge. When you see something and experience it yourself, then hundred percent.
+Yeah, the one I told you about the craft I saw. I mean, honestly, how? What else? You know, otherwise, it's stories on the phone, right? Whether it's from guests or callers or it's any secondhand knowledge is exactly that secondhand or thirdhand knowledge. When you see something and experience it yourself, then 100%.
 
 [00:54:45] Caller 14 (Disconnected Seventy Six):  
 Well, you know, I can relate to that a bit because we, my wife and I, recently moved up into we're we're in Minneapolis and we moved up into a high rise apartment.
@@ -1122,7 +1122,7 @@ It's true. I've said that for years and years that if people would go outside an
 Yeah, we'll sit out on the balcony here, and I can't say that it's a nightly occurrence by any or anything like that. But I have multiple pictures and videos of just odd, strange things going on in the sky. That, and the only reason that I'm seeing it is because we are just basically just sitting here scanning the sky at night. You know, when we're out smoking a cigarette on the on the patio.
 
 [00:56:10] Art Bell:  
-Well, again, circling back. Thank you very much for the call. Circling back to what you said, the only thing that I can say a hundred percent is what happened to me, what I saw, what I experienced. That I can guarantee you. But you know, you can't really take that to the bank any further than I can take one to the bank. That is said to me. I sort of judge them by the way they're told and how people-I don't know-the emotion in their voices or their, you know, the expression on their faces when they tell a story like that. And I can assign a certain percentage of belief to it. But the only thing that you can say you absolutely believe in is something you experience yourself. Let me go to my special line. I think it's Denver. Hello.
+Well, again, circling back. Thank you very much for the call. Circling back to what you said, the only thing that I can say 100% is what happened to me, what I saw, what I experienced. That I can guarantee you. But you know, you can't really take that to the bank any further than I can take one to the bank. That is said to me. I sort of judge them by the way they're told and how people-I don't know-the emotion in their voices or their, you know, the expression on their faces when they tell a story like that. And I can assign a certain percentage of belief to it. But the only thing that you can say you absolutely believe in is something you experience yourself. Let me go to my special line. I think it's Denver. Hello.
 
 [00:57:02] Caller 15 (Matt):  
 Hello, Art. You wanted a rabid atheist, correct?

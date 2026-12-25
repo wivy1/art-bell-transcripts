@@ -23,7 +23,7 @@ Is indicated by the deep blue colors on the map, which show a low intensity of t
 Got it.
 
 [00:00:47] Richard C. Hoagland:  
-The deep blue areas in the polar regions are believed to contain up to fifty percent water ice in the upper one meter, three feet of soil.
+The deep blue areas in the polar regions are believed to contain up to 50% water ice in the upper one meter, three feet of soil.
 
 [00:00:57] Art Bell:  
 Three feet of soil
@@ -203,7 +203,7 @@ That they accreted more or less from this lenticular, lens-shaped, pie plate-sha
 Right.
 
 [00:06:18] Richard C. Hoagland:  
-Mars in this model was always where it is, always alone, and the Sun in the beginning was thirty percent dimmer, dimmer than it is now. Now Mars, now at that distance, most of the time is frozen, right?
+Mars in this model was always where it is, always alone, and the Sun in the beginning was 30% dimmer, dimmer than it is now. Now Mars, now at that distance, most of the time is frozen, right?
 
 [00:06:33] Art Bell:  
 Right.
@@ -371,7 +371,7 @@ I would hope they would by now. Let me review one thing. I had a communique duri
 Okay.
 
 [00:14:55] Richard C. Hoagland:  
-In the standard model, remember the one that NASA is claiming is real, You have Mars as a dust ball. You have this water on it in an icy form, and you have a sun which is thirty percent dimmer. So it's never, ever, ever been water. I mean, if it's frozen now, you can imagine if you were to dim the sun by thirty percent, all the oceans here would freeze, right?
+In the standard model, remember the one that NASA is claiming is real, You have Mars as a dust ball. You have this water on it in an icy form, and you have a sun which is 30% dimmer. So it's never, ever, ever been water. I mean, if it's frozen now, you can imagine if you were to dim the sun by 30%, all the oceans here would freeze, right?
 
 [00:15:19] Art Bell:  
 Richard, of course they would. Richard, we know.
@@ -2627,7 +2627,7 @@ Oh, sixty. Okay, I thought.
 Was it sixty?
 
 [02:10:25] James Cox:  
-It was almost fifty percent. It weighed one hundred fifty pounds, so it was about seventy pounds.
+It was almost 50%. It weighed one hundred fifty pounds, so it was about seventy pounds.
 
 [02:10:30] Art Bell:  
 Okay,

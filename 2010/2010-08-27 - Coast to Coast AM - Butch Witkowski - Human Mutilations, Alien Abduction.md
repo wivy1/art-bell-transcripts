@@ -230,7 +230,7 @@ Yes, and in this case, we don't know that's a fact. I mean, this case is like on
 Okay, let me take you in another direction for a second. I want to know in the United States or in the world, if you have the figures, I know that thousands and tens of thousands of people, I guess, disappear every year. They just disappear. Now, obviously, some run away to South America or some island or something in the Pacific or whatever. Obviously, even perhaps a large percentage, but lot of people just disappear and they're never ever heard from again. What kind of numbers are we talking about?
 
 [00:34:39] Butch Witkowski:  
-The last check I did with the National Crime Reporting System, which is where all police departments report to the FBI every year on all the cases that everything from bicycle theft to you know murder, slaughters of any type, accidents, missing persons. When I did the research on that, about 95 percent of the people that go missing are found, and that those are your runaways, mostly teenagers. They compose the biggest number. Then you have the you know the spousal abuse, and you have drug abuse. You have old age folks just walking off into the woods and down into the valleys, and you know there's a whole number. But there's like 95 of that number of about a quarter of a million are found. Those are cases that are closed as
+The last check I did with the National Crime Reporting System, which is where all police departments report to the FBI every year on all the cases that everything from bicycle theft to you know murder, slaughters of any type, accidents, missing persons. When I did the research on that, about 95% of the people that go missing are found, and that those are your runaways, mostly teenagers. They compose the biggest number. Then you have the you know the spousal abuse, and you have drug abuse. You have old age folks just walking off into the woods and down into the valleys, and you know there's a whole number. But there's like 95 of that number of about a quarter of a million are found. Those are cases that are closed as
 
 [00:35:34] Art Bell:  
 250,000 a year. That's in the U.S.
@@ -266,7 +266,7 @@ Gone, gone, gone. Men, women, children of all ages, all backgrounds, from judges
 Yeah, you're talking about a lot of people.
 
 [00:37:07] Butch Witkowski:  
-And where are they? I mean, you know, I can see a lot of them. You know, a lot of people found, and I understand what they're saying with you know the teenage runaways and spousal abuse and drunks and all that kind of stuff. But that five percent, they don't have an answer for. Nobody can find an answer for. But they're gone.
+And where are they? I mean, you know, I can see a lot of them. You know, a lot of people found, and I understand what they're saying with you know the teenage runaways and spousal abuse and drunks and all that kind of stuff. But that 5%, they don't have an answer for. Nobody can find an answer for. But they're gone.
 
 [00:37:24] Art Bell:  
 Well, it seems to me, Butch, that if you're an alien, let's just project here. If you're an alien, you want to abduct a human being. The last thing you'd want to do is return the human being in a mutilated form or any other form for that matter, so that they could tell their story or so that there could be a forensic examination of the body, and we could all begin wondering. So you would think if they're going to take human beings, why not keep them and deposit them either in space or on the moon or wherever in the world? But you wouldn't put them back, would you?
@@ -652,7 +652,7 @@ The most common factor was young adults aged 13 to 19 was the most of the people
 The runaways,
 
 [01:31:45] Butch Witkowski:  
-Yep, and followed by them, it was females in the aged 30 to 40 group, and males started again at very young ages. Also, went back into that 95 percent of being found, but carried on with males in their forties and fifties as missing, and a lot of that when you look at the reports, almost looks like a lot of them had dementia or the beginnings of Alzheimer's because they all had medical records of pertaining to those illnesses.
+Yep, and followed by them, it was females in the aged 30 to 40 group, and males started again at very young ages. Also, went back into that 95% of being found, but carried on with males in their forties and fifties as missing, and a lot of that when you look at the reports, almost looks like a lot of them had dementia or the beginnings of Alzheimer's because they all had medical records of pertaining to those illnesses.
 
 [01:32:28] Art Bell:  
 Okay, I wonder if that's the reason for the disappearance, or that's what's being studied.

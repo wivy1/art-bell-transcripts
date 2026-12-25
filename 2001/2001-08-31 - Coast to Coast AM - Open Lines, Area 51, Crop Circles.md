@@ -994,7 +994,7 @@ Okay. I was there. I was aide de camp to the general. That you know, he was ther
 Well, I've seen you know I've seen satellite photographs of what's above ground, the hangars and all that at Area 51. What percentage is above ground versus what's below ground?
 
 [01:05:22] Caller 15 (Raven):  
-I'd say was 80 percent is below ground.
+I'd say was 80% is below ground.
 
 [01:05:26] Art Bell:  
 That's a lot of underground.

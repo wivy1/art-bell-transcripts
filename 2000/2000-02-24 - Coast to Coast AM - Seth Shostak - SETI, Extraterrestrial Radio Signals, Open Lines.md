@@ -2171,13 +2171,13 @@ Can be explained as atmospheric phenomena or aircraft or whatever-the whole list
 Sure.
 
 [02:26:45] Seth Shostak:  
-And ten percent of them cannot. The ten percent of they-they just come up empty-handed and say, "Well, we don't know what it was."
+And 10% of them cannot. The 10% of they-they just come up empty-handed and say, "Well, we don't know what it was."
 
 [02:26:51] Art Bell:  
 Ten percent still represents, using your language, a pretty large number.
 
 [02:26:56] Seth Shostak:  
-Yeah. Yeah. That-that's ten percent of a large number is is still a large number. That-that's true. But on the other hand, you know, New York City-they-they probably solve seventy percent of the murders every year. Right. And all of those are committed by humans against other humans. But what about the other thirty percent that they didn't solve? I mean, could those have been committed by, say, aliens against humans? And of course, you can't disprove that. But that would be a big assumption, wouldn't it?
+Yeah. Yeah. That-that's 10% of a large number is is still a large number. That-that's true. But on the other hand, you know, New York City-they-they probably solve 70% of the murders every year. Right. And all of those are committed by humans against other humans. But what about the other 30% that they didn't solve? I mean, could those have been committed by, say, aliens against humans? And of course, you can't disprove that. But that would be a big assumption, wouldn't it?
 
 [02:27:22] Art Bell:  
 It would.

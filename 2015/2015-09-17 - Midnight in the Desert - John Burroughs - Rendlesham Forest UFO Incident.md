@@ -1281,7 +1281,7 @@ Hi, Art.
 Hi.
 
 [01:52:57] Caller 7 (Mike):  
-John. My name is Mike, and we met in Eureka Springs, Arkansas, at the UFO conference. It was Linda Howe. It was you, Jim Marrs, and I believe Richard Dolan was floating around. We were at a cocktail party in a little hotel in Eureka Springs, and I came up to you and I said, "John, I've had the same experience, a hundred percent." And we started talking, and you were surrounded by all kinds of people. And then Linda walked by, and I told her, and she wanted to know about my dreams. But the same thing, the party was breaking up, and she was kind of ushered off. And I've been trying to contact you for, I think, six years.
+John. My name is Mike, and we met in Eureka Springs, Arkansas, at the UFO conference. It was Linda Howe. It was you, Jim Marrs, and I believe Richard Dolan was floating around. We were at a cocktail party in a little hotel in Eureka Springs, and I came up to you and I said, "John, I've had the same experience, 100%." And we started talking, and you were surrounded by all kinds of people. And then Linda walked by, and I told her, and she wanted to know about my dreams. But the same thing, the party was breaking up, and she was kind of ushered off. And I've been trying to contact you for, I think, six years.
 
 [01:53:40] John Burroughs:  
 Yeah, I can remember that. That was a good conference. Yeah, I remember that.
@@ -1535,7 +1535,7 @@ Oh, indeed, love your show. John, You'll be delighted to know this in a certain 
 Yep, Chicksands where the DIA was located at.
 
 [02:14:08] Caller 10:  
-That is correct, and I worked for- and Art, This base where I was stationed was a top secret facility, and this is what I wanted to say to John: is that everything you are saying makes one hundred percent sense because I was working that evening, midnight shift. I was off for Christmas. Three years I spent to TDY in England. I did not have to work Christmas. I remember this very clearly. That evening we had incredible activity, amazing activity.
+That is correct, and I worked for- and Art, This base where I was stationed was a top secret facility, and this is what I wanted to say to John: is that everything you are saying makes 100% sense because I was working that evening, midnight shift. I was off for Christmas. Three years I spent to TDY in England. I did not have to work Christmas. I remember this very clearly. That evening we had incredible activity, amazing activity.
 
 [02:14:44] Art Bell:  
 Really?

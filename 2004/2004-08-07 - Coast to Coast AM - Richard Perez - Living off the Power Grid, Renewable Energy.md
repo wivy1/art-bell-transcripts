@@ -1077,7 +1077,7 @@ And so, insulation is a two edged sword. Not only does it save you heat in the w
 Now, any, I mean, obviously, you know, each situation is going to vary. But is there a way to understand the expense involved in doing this? If you were, say, replacing your siding, how much more am I going to spend?
 
 [01:11:22] Richard Perez:  
-Oh, well, just replacing the siding, you'll probably add twenty percent or twenty-five percent to the bill by putting this insulation underneath it. If you're building a house from scratch and you want to do this energy-efficient insulative number on it and use good windows to boot, five to seven percent of the cost of the house would be put into this.
+Oh, well, just replacing the siding, you'll probably add 20% or 25% to the bill by putting this insulation underneath it. If you're building a house from scratch and you want to do this energy-efficient insulative number on it and use good windows to boot, 5 to 7% of the cost of the house would be put into this.
 
 [01:11:48] Art Bell:  
 Not that bad.
@@ -2100,7 +2100,7 @@ This is Nancy from Shrewsbury calling. Okay. I had a couple questions. First of 
 All right.
 
 [02:27:33] Caller 15 (Nancy):  
-Because and then another thing is, my company imports ninety percent of their products from China. I'm concerned about that.
+Because and then another thing is, my company imports 90% of their products from China. I'm concerned about that.
 
 [02:27:43] Art Bell:  
 Ah, you know, a lot of people are. Okay, Richard. Conversion first. That's a very good question. The cars that are on the road right now, is there any realistic conversion for them?

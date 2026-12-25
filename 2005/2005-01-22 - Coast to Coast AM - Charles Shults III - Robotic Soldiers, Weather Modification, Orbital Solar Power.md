@@ -986,7 +986,7 @@ If you had a typical reactor fuel rod that was exhausted,
 Right?
 
 [01:15:49] Charles Shults III:  
-Actually, it's not going to be the optimum material, and here's why: an exhausted fuel rod is really still mostly viable nuclear fuel, but it's just below optimum generating capacity. So it's pulled out and it's cooled in the water pool, immersed for a while, or set aside somewhere until the day that it can be either be stored permanently or reprocessed. Now, what you would want to use is not this rod ground up into dust, because most of the material in it is not that hot. Only about one to two percent of the mass of an exhausted reactor rod, as it turns out, is the dangerous stuff. The stuff with medium lifespans and moderately hot output.
+Actually, it's not going to be the optimum material, and here's why: an exhausted fuel rod is really still mostly viable nuclear fuel, but it's just below optimum generating capacity. So it's pulled out and it's cooled in the water pool, immersed for a while, or set aside somewhere until the day that it can be either be stored permanently or reprocessed. Now, what you would want to use is not this rod ground up into dust, because most of the material in it is not that hot. Only about 1 to 2% of the mass of an exhausted reactor rod, as it turns out, is the dangerous stuff. The stuff with medium lifespans and moderately hot output.
 
 [01:16:31] Art Bell:  
 That's wild. I didn't know that. Okay, so then what would be more likely and available?
@@ -1700,7 +1700,7 @@ Very, very tiny amount.
 That would. What are you talking about? The immediate air would heat to that degree.
 
 [01:57:33] Charles Shults III:  
-That's right. The air directly over it would be one hundredth, one just one percent of one degree centigrade difference at the most.
+That's right. The air directly over it would be one hundredth, one just 1% of one degree centigrade difference at the most.
 
 [01:57:40] Art Bell:  
 Boy, that's not much. So there's not a lot of -

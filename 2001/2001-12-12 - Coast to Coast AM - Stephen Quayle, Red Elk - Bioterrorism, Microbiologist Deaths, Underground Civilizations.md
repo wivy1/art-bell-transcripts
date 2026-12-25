@@ -2171,7 +2171,7 @@ Well, first of all, sir, you're one of those people. So is Mr. Bell, and so am I
 Yes.
 
 [02:26:52] Red Elk:  
-They are so wrong. It's pathetic. We use 100 percent of our brains.
+They are so wrong. It's pathetic. We use 100% of our brains.
 
 [02:26:58] Art Bell:  
 We do.

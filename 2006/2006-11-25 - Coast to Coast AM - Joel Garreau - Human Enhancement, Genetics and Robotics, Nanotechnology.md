@@ -553,7 +553,7 @@ This is the one in which Australia is an isolated ecosystem, and so from time to
 Oh yes, Joel. Just let me stop you. They really did that. They created this, and they actually killed all the mice in Australia.
 
 [01:19:02] Joel Garreau:  
-One hundred percent of the lab mice died.
+100% of the lab mice died.
 
 [01:19:04] Art Bell:  
 God! Of the lab mice. Did they actually?

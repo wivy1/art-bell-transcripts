@@ -5608,7 +5608,7 @@ Rocky, I'm listening on the Big 89 in Chicago.
 Yes, sir.
 
 [03:35:02] Caller 104:  
-I wanted to tell you. Well, it was kind of a you know truth or trash thing, but it's quick. I want to say forty-seven percent of the U.S. base closings in America.
+I wanted to tell you. Well, it was kind of a you know truth or trash thing, but it's quick. I want to say 47% of the U.S. base closings in America.
 
 [03:35:13] Art Bell:  
 Yes.

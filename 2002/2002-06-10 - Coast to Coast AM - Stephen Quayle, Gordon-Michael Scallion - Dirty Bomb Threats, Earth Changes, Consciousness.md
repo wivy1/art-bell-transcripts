@@ -491,7 +491,7 @@ Yep, they have, and that's the whole real problem. Because you know, if you reme
 How much Al Qaeda do you think we have crushed?
 
 [00:39:15] Stephen Quayle:  
-One percent.
+1%.
 
 [00:39:17] Art Bell:  
 Are you serious?

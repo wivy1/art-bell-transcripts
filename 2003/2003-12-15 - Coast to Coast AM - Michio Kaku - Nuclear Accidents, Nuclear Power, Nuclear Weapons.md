@@ -782,7 +782,7 @@ That's right. This was kept hush-hush in the 1960s. But Three Mile Island was no
 Really?
 
 [01:10:29] Michio Kaku:  
-And it was a two percent core melt. Two percent of the core melted. I have pictures of the core showing melted these melted rods of uranium dripping fuel down to the bottom. What happened was, it was a breeder reactor which today would be considered criminal to operate. These are very unstable reactors. They operate on highly enriched uranium, twenty percent enriched.
+And it was a 2% core melt. 2% of the core melted. I have pictures of the core showing melted these melted rods of uranium dripping fuel down to the bottom. What happened was, it was a breeder reactor which today would be considered criminal to operate. These are very unstable reactors. They operate on highly enriched uranium, 20% enriched.
 
 [01:10:53] Art Bell:  
 I didn't even know we had any active breeder reactors. I thought that was just well, or if we did, they were lab experiments ongoing, not anything full scale running.
@@ -890,7 +890,7 @@ Out of the fuel.
 Yes.
 
 [01:15:37] Michio Kaku:  
-The fuel is highly enriched. Like I said, Fermi was twenty percent enriched. An atomic bomb is ninety percent enriched. Commercial reactors are three percent enriched, and so they ship highly enriched plutonium in a react and uranium fuel rods by boat. And so Greenpeace and many environmentalists have stated that this is a disaster waiting to happen if someone hijacks a shipment of breeder.
+The fuel is highly enriched. Like I said, Fermi was 20% enriched. An atomic bomb is 90% enriched. Commercial reactors are 3% enriched, and so they ship highly enriched plutonium in a react and uranium fuel rods by boat. And so Greenpeace and many environmentalists have stated that this is a disaster waiting to happen if someone hijacks a shipment of breeder.
 
 [01:16:01] Art Bell:  
 Sure.
@@ -2222,7 +2222,7 @@ Last century.
 Yeah, much more, and then they're saying it could accelerate too, and really accelerate.
 
 [02:47:39] Michio Kaku:  
-Yeah, if Earth's magnetic field were to go kaput, and like I said, it's dropped ten percent already just in the last century, it would be quite dangerous to be lots of radiation coming down from the sun.
+Yeah, if Earth's magnetic field were to go kaput, and like I said, it's dropped 10% already just in the last century, it would be quite dangerous to be lots of radiation coming down from the sun.
 
 [02:47:49] Art Bell:  
 We're almost talking the movie Core here.

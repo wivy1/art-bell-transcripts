@@ -845,7 +845,7 @@ On the attack itself, we can't assign any probability on the location, and that'
 But you're saying with respect to the fact that they exist and they are on the move toward a target is 100 percent 100 percent.
 
 [01:05:11] Edward A. Dames:  
-Mm-hmm. 100 percent.
+Mm-hmm. 100%.
 
 [01:05:14] Art Bell:  
 Okay, I can certainly understand how you cannot know yet whether this is going to come off whether it's

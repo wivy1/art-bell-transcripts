@@ -380,7 +380,7 @@ All beings are immortals. When they live in mortal bodies, they are considered i
 Okay, I can accept that. So so again, you were going to get to why I.
 
 [00:32:16] Caller 6 (Commander Ashtar):  
-Okay, the reason what is taking place is this: planet Earth is in the process of undergoing the end of this age. But this is not the first age of the Earth that is about to be completely reconstructed. This is actually we're actually near the end of the twenty-third age of planet Earth. The Mayan calendar, by the way, it's not five. It's not a five million-year-old calendar. It's a five. I'm sorry. It's not a five thousand-year-old calendar. It's a five point three million-year-old calendar. Now, what the reason why ninety-seven percent of every member of the human race today is feeling inside their bones that something is about to take place. For the past sixty-five months, approximately, is that the end of the twenty-third age on the planet is about to take place, and it will begin at the start of the end of the Mayan calendar. So the Mayans didn't just
+Okay, the reason what is taking place is this: planet Earth is in the process of undergoing the end of this age. But this is not the first age of the Earth that is about to be completely reconstructed. This is actually we're actually near the end of the twenty-third age of planet Earth. The Mayan calendar, by the way, it's not five. It's not a five million-year-old calendar. It's a five. I'm sorry. It's not a five thousand-year-old calendar. It's a five point three million-year-old calendar. Now, what the reason why 97% of every member of the human race today is feeling inside their bones that something is about to take place. For the past sixty-five months, approximately, is that the end of the twenty-third age on the planet is about to take place, and it will begin at the start of the end of the Mayan calendar. So the Mayans didn't just
 
 [00:33:24] Art Bell:  
 All right. All right. I'm sorry to interrupt, but I would like to know how it's going to manifest itself when this begins at the end of the Mayan calendar. What should we expect?
@@ -536,10 +536,10 @@ Do you mean how often we can?
 Yeah, yeah. How often you're able? You know, if you have somebody right there, how often you're able to restart a heart versus how often you call the time of death?
 
 [00:43:04] Sam Parnia:  
-Well, that depends on a number of different circumstances. For example, you know, how long someone's heart had stopped in the first place. The longer that period becomes, the less likely we are to be able to restart it. In general, if we can have a patient, if we can have people resuscitated back to life and discharged from hospital, say within seven days, we'd be expecting about sort of twenty percent success rate, about
+Well, that depends on a number of different circumstances. For example, you know, how long someone's heart had stopped in the first place. The longer that period becomes, the less likely we are to be able to restart it. In general, if we can have a patient, if we can have people resuscitated back to life and discharged from hospital, say within seven days, we'd be expecting about sort of 20% success rate, about
 
 [00:43:33] Art Bell:  
-Twenty percent.
+20%.
 
 [00:43:34] Sam Parnia:  
 Yes, absolutely. Obviously, you have to appreciate when people have a cardiac arrest. By definition, they've reached a point of death, and
@@ -551,10 +551,10 @@ Sure,
 Most of them. You know, if we don't interfere, all of them would probably die, and therefore we're just trying to do what we can to restart the heart.
 
 [00:43:50] Art Bell:  
-Well, that's remarkable. I had no idea what the percentage was, but about twenty percent, folks. So that's what about a one in five chance if you if your heart stops, I guess, or or you. I'm assuming that many, if not most, times there's an underlying condition that won't allow. Excuse the word, a restart.
+Well, that's remarkable. I had no idea what the percentage was, but about 20%, folks. So that's what about a one in five chance if you if your heart stops, I guess, or or you. I'm assuming that many, if not most, times there's an underlying condition that won't allow. Excuse the word, a restart.
 
 [00:44:14] Sam Parnia:  
-Yes. There obviously could be numerous causes that can lead the heart to stop in the first place, and some of them are associated with a better prognosis. You know, we have a better chance of restarting the heart. For example, if somebody's heart has just a very abnormal electrical activity where it starts to beat very abnormally and then stops because of that, usually if we shock it by applying a bit of electricity, as you've probably seen with the with the paddles, then that has a very good success rate. Whereas, for example, if somebody's heart has stopped and they've gone into a flatline for various other medical conditions, and sometimes it's much harder, and they have maybe only two or five percent success rate.
+Yes. There obviously could be numerous causes that can lead the heart to stop in the first place, and some of them are associated with a better prognosis. You know, we have a better chance of restarting the heart. For example, if somebody's heart has just a very abnormal electrical activity where it starts to beat very abnormally and then stops because of that, usually if we shock it by applying a bit of electricity, as you've probably seen with the with the paddles, then that has a very good success rate. Whereas, for example, if somebody's heart has stopped and they've gone into a flatline for various other medical conditions, and sometimes it's much harder, and they have maybe only 2 or 5% success rate.
 
 [00:44:59] Art Bell:  
 In your research, is there any way, Doctor, to understand how long basic functions continue? Let's say the heart stops right now.
@@ -602,10 +602,10 @@ Those cases are much more likely, exactly, to be rescued because of the fact tha
 Uh huh. That still seems absolutely outrageous. An hour. All right. So you began your investigation of people who have had these experiences and have come back. Another question for you: Can you make any judgment about the percentage of those who have actually clinically died, doctor, and had have had NDEs versus those who do not report NDEs?
 
 [00:49:04] Sam Parnia:  
-Well, there has there have been reports of people who describe near-death experiences, and the first time that these became sort of prevalent were in the nineteen seventies after Raymond Moody's book Life After Life. In nineteen eighty two, there was a Gallup survey carried out here in the United States, and this suggested that about four or five percent of the population have had a near-death experience at some point in their lives. But the problem with this definition or this discussion about near-death experiences had always been that it is very difficult from a scientific point of view to define the concept of being near death. It's a very broad term. You know, what do we mean by near death? And so, what we have done, and that's certainly been the case since in the last few years, and other people have also carried studies in the same way, is to define this at a time when people really are clinically dead. In other words, a cardiac arrest. So, if you look at cardiac arrest scenarios, which is essentially the same as clinical death, then we have about ten to twenty percent of people who have been shown to have essentially well-structured, lucid thought processes with reasoning and memory formation, and they describe typical features of a near-death experience.
+Well, there has there have been reports of people who describe near-death experiences, and the first time that these became sort of prevalent were in the nineteen seventies after Raymond Moody's book Life After Life. In nineteen eighty two, there was a Gallup survey carried out here in the United States, and this suggested that about 4 or 5% of the population have had a near-death experience at some point in their lives. But the problem with this definition or this discussion about near-death experiences had always been that it is very difficult from a scientific point of view to define the concept of being near death. It's a very broad term. You know, what do we mean by near death? And so, what we have done, and that's certainly been the case since in the last few years, and other people have also carried studies in the same way, is to define this at a time when people really are clinically dead. In other words, a cardiac arrest. So, if you look at cardiac arrest scenarios, which is essentially the same as clinical death, then we have about 10 to 20% of people who have been shown to have essentially well-structured, lucid thought processes with reasoning and memory formation, and they describe typical features of a near-death experience.
 
 [00:50:23] Art Bell:  
-Ten or twenty percent.
+10 or 20%.
 
 [00:50:25] Sam Parnia:  
 Ten to twenty, depends on the studies that have been carried out. There have been four studies carried out now, all published in the last few years in scientific and medical journals.
@@ -749,7 +749,7 @@ Okay. My question is: If you took a perfectly normal, healthy person, and you in
 Yes.
 
 [01:00:46] Art Bell:  
-You gave me a figure of ten to twenty percent revival rate in general, somewhere in there. But if you took a perfectly healthy person and stopped their heart and induced an NDE, how much higher would the percentage of success be in restarting their heart?
+You gave me a figure of 10 to 20% revival rate in general, somewhere in there. But if you took a perfectly healthy person and stopped their heart and induced an NDE, how much higher would the percentage of success be in restarting their heart?
 
 [01:01:07] Sam Parnia:  
 Well, you probably mean to induce a cardiac arrest,
@@ -779,10 +779,10 @@ One hell of a test.
 Yes, absolutely.
 
 [01:02:03] Art Bell:  
-Wow. So so then you're telling me that the percentage must be very very high for a healthy person. If you induce it to stop, then the possibility of restarting it is seventy percent, eighty percent, ninety.
+Wow. So so then you're telling me that the percentage must be very very high for a healthy person. If you induce it to stop, then the possibility of restarting it is 70%, 80%, 90.
 
 [01:02:18] Sam Parnia:  
-I mean, those people obviously it's a hundred percent in those people. Nobody would want to go for a test to have a device inserted if they thought they had a twenty percent risk of dying.
+I mean, those people obviously it's 100% in those people. Nobody would want to go for a test to have a device inserted if they thought they had a 20% risk of dying.
 
 [01:02:27] Art Bell:  
 That's a good point.
@@ -941,7 +941,7 @@ In cardiac arrest patients, where we used various targets that were essentially 
 And
 
 [01:17:16] Sam Parnia:  
-And the problem is that I don't know about the case you're referring to, but certainly from my own experience of having done this, one of the big difficulties is that near-death experiences happen in only about ten to twenty percent of people who are resuscitated back to life. So if you imagine you start out with say a thousand people who have a cardiac arrest, you're left with two hundred, or hundred to two hundred who may have a near-death experience. Now only a quarter of those, so maybe twenty-five to fifty, would have an out-of-body experience. So in all the studies that this has been attempted, and certainly I know that people have perhaps tried it here in the U.S. as well, they've only looked in operating rooms where patients don't necessarily have a cardiac arrest, and it's very rare for it to happen there. When we looked in our study, we had ten percent of people who had a near-death experience, but nobody claimed to have had an out-of-body experience. And the reason was that we followed everybody over a one-year period in our hospital who had a cardiac arrest. But sixty-five people in that one year survived, and so statistically, perhaps we should have had one person who would have claimed to have had an out-of-body experience. And that's why the only way to really test this phenomenon is to do a large-scale, multi-center trial where the study has the appropriate scientific power to detect whether this phenomenon really is taking place or not.
+And the problem is that I don't know about the case you're referring to, but certainly from my own experience of having done this, one of the big difficulties is that near-death experiences happen in only about 10 to 20% of people who are resuscitated back to life. So if you imagine you start out with say a thousand people who have a cardiac arrest, you're left with two hundred, or hundred to two hundred who may have a near-death experience. Now only a quarter of those, so maybe twenty-five to fifty, would have an out-of-body experience. So in all the studies that this has been attempted, and certainly I know that people have perhaps tried it here in the U.S. as well, they've only looked in operating rooms where patients don't necessarily have a cardiac arrest, and it's very rare for it to happen there. When we looked in our study, we had 10% of people who had a near-death experience, but nobody claimed to have had an out-of-body experience. And the reason was that we followed everybody over a one-year period in our hospital who had a cardiac arrest. But sixty-five people in that one year survived, and so statistically, perhaps we should have had one person who would have claimed to have had an out-of-body experience. And that's why the only way to really test this phenomenon is to do a large-scale, multi-center trial where the study has the appropriate scientific power to detect whether this phenomenon really is taking place or not.
 
 [01:18:45] Art Bell:  
 Well, then there's one other thing that I would have brought up in protest to that example that they gave, and that that is that if you are on a table and you're dying, or excuse me, you're dead, and you float up above the ceiling, probably the very last thing you'd be interested in would be some number or some design or anything of the sort. You're going to be probably riveted on the fact that, hey, that's me down there dying. That's where your attention is going to be.
@@ -995,7 +995,7 @@ Yes, if you think about that, I'm sure right now there are lots of people who ar
 That's right.
 
 [01:27:05] Sam Parnia:  
-But as I said, a Gallup survey has suggested that maybe four to five percent of the population have had one at some point in their life. So you can imagine that's a lot of people.
+But as I said, a Gallup survey has suggested that maybe 4 to 5% of the population have had one at some point in their life. So you can imagine that's a lot of people.
 
 [01:27:14] Art Bell:  
 Well, and I don't know how many told Gallup no when it was really yes. So even there, I'm not...
@@ -1250,7 +1250,7 @@ I really can't comment beyond the fact of just saying that I've heard about it. 
 All right, money for the kind of work that you're doing, money for research, doesn't seem very likely to me. It's going to come from our government, although you never know. I just wonder if you were to try to make the case, Doctor, for the, you know, for getting a research grant for this, and and you had to come up with some medical benefit, some benefit to the medical community in order to justify the study. Could you do it?
 
 [01:50:25] Sam Parnia:  
-Absolutely. This area is very new; it's novel, and it has huge implications for us all. It has both medical implications and and social implications. The benefits from a medical point of view is that one, we need to understand what our patients go through at the end of life, and particularly during cardiac arrest. We've now had four scientific studies that have suggested that our mind or consciousness of our patients during cardiac arrest, at least in ten to twenty percent, may continue to function even though there is a lack of brain activity, as far as we can see, and as far as studies have indicated. And this needs to be verified. It needs to be done in a larger scale. And if it's true, it would probably help us in trying to understand the biggest mystery in science, which is actually what is the nature of human consciousness, thought, and how it relates to the brain. Another very interesting area where this would benefit society and medical practice in particular is that, and we haven't touched on this very much tonight, is that people who have near-death experiences, particularly those who see a being of light, when they come back, they are positively transformed by this experience.
+Absolutely. This area is very new; it's novel, and it has huge implications for us all. It has both medical implications and and social implications. The benefits from a medical point of view is that one, we need to understand what our patients go through at the end of life, and particularly during cardiac arrest. We've now had four scientific studies that have suggested that our mind or consciousness of our patients during cardiac arrest, at least in 10 to 20%, may continue to function even though there is a lack of brain activity, as far as we can see, and as far as studies have indicated. And this needs to be verified. It needs to be done in a larger scale. And if it's true, it would probably help us in trying to understand the biggest mystery in science, which is actually what is the nature of human consciousness, thought, and how it relates to the brain. Another very interesting area where this would benefit society and medical practice in particular is that, and we haven't touched on this very much tonight, is that people who have near-death experiences, particularly those who see a being of light, when they come back, they are positively transformed by this experience.
 
 [01:51:39] Art Bell:  
 Yes.

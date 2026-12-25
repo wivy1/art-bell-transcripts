@@ -629,7 +629,7 @@ Well, a natural psychic when someone when I train a person in these techniques a
 Which I doubt they do.
 
 [00:56:01] Ed Dames:  
-I don't think they do either. Many of them are professionals, but there's about twenty percent of them that are that do have a natural ability. And what I notice, what natural means, is a very balanced person: balanced intuitively, balanced physically, balanced emotionally, and balanced intellectually. When that kind of balance is there, you get really high performances out of people right off the bat.
+I don't think they do either. Many of them are professionals, but there's about 20% of them that are that do have a natural ability. And what I notice, what natural means, is a very balanced person: balanced intuitively, balanced physically, balanced emotionally, and balanced intellectually. When that kind of balance is there, you get really high performances out of people right off the bat.
 
 [00:56:28] Art Bell:  
 In the general population, in the general population, though, the figure I betcha is much lower because naturals would gravitate toward you.

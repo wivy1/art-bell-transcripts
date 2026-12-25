@@ -1009,7 +1009,7 @@ Well, I'm not sure. We might indeed be, but in terms of how old this situation i
 Well, exactly. In other words, that's what I meant when I said the entire human race may be undergoing a change. You know,
 
 [01:51:19] David Jacobs:  
-Right? But but I don't think that that's that's the case. I think that only a small percentage of of humans are are abductees. I think it's probably around five percent, maybe maybe a percent more or less.
+Right? But but I don't think that that's that's the case. I think that only a small percentage of of humans are are abductees. I think it's probably around 5%, maybe maybe a percent more or less.
 
 [01:51:31] Art Bell:  
 Huh.
@@ -1105,7 +1105,7 @@ This is this is an area where not enough talented people have have thought about
 Dude, what's our best guess? What do we think?
 
 [01:59:54] David Jacobs:  
-Well, if it's five percent of the American population, it's almost certainly five percent of of the world population, and five percent of six billion is
+Well, if it's 5% of the American population, it's almost certainly 5% of of the world population, and 5% of six billion is
 
 [02:00:02] Art Bell:  
 What
@@ -1351,13 +1351,13 @@ Well, Budd and I, we we did not ask the question, "Have you ever been abducted?"
 Oh yes, yes, yes, sure.
 
 [02:27:37] David Jacobs:  
-So, but we know that people who are not abductees say no to these questions in very high frequency, and people who are say yes a lot. so we were able to extrapolate that that you know a fairly high percentage of the people out there, maybe six seven percent, maybe even more, were saying yes to these. But but we cooked the figures to get them down to two percent because we figured that politically going going forward in the media,
+So, but we know that people who are not abductees say no to these questions in very high frequency, and people who are say yes a lot. so we were able to extrapolate that that you know a fairly high percentage of the people out there, maybe six seven percent, maybe even more, were saying yes to these. But but we cooked the figures to get them down to 2% because we figured that politically going going forward in the media,
 
 [02:27:59] Art Bell:  
 You're kidding.
 
 [02:28:00] David Jacobs:  
-With five or six percent was just was crazy.
+With 5 or 6% was just was crazy.
 
 [02:28:02] Art Bell:  
 You're you're kidding. You actually had to cook the figures the other way because they were much higher than you thought.

@@ -553,7 +553,7 @@ There are two very important changes in terms of the structure. The structure is
 All right. So I don't know. Percentage wise, did you change ten, twenty, thirty percent of the original protocols, Ed?
 
 [01:07:04] Ed Dames:  
-I think from coordinate remote viewing to technically remote viewing, the changes are probably nominally forty-five percent. Forty-five percent change.
+I think from coordinate remote viewing to technically remote viewing, the changes are probably nominally 45%. 45% change.
 
 [01:07:15] Art Bell:  
 That's a fair change.

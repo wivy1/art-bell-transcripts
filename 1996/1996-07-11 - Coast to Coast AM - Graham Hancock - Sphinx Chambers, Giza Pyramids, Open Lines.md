@@ -1807,7 +1807,7 @@ Well, maybe it is. Because when they call them color people,
 they had more people.
 
 [02:40:02] Art Bell:  
-Whatever, whatever he calls them, they're not laughing, and he's got about five percent support. If Bob Dole makes any more mistakes, he's not only going to get, he's going to get a negative vote. I've got some polling things here that you wouldn't believe. Maybe I'll read them after the top of the hour.
+Whatever, whatever he calls them, they're not laughing, and he's got about 5% support. If Bob Dole makes any more mistakes, he's not only going to get, he's going to get a negative vote. I've got some polling things here that you wouldn't believe. Maybe I'll read them after the top of the hour.
 
 [02:40:19] Caller 26:  
 Yeah, but I think the important thing is that Bob Dole is against the NAACP or sees them maybe as wrong, not the blacks. I think people need to understand that point.

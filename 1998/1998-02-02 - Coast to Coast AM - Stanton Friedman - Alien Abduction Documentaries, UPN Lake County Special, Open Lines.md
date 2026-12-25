@@ -1139,7 +1139,7 @@ Well, you know, interesting. The theory is basically straightforward. If you get
 Bomb grade.
 
 [01:44:22] Stanton Friedman:  
-Yeah, ain't easy to do that. Or you can make plutonium. Sounds simple. You don't buy it at the corner store. You got to build a big reactor and convert some uranium. That's where the problem came. And until recently, where there might be Soviet fissionable materials on the market, so to speak, black market, I guess I'd say. Mm-hmm. Knowing what to do is one thing, but having the industrial know-how, the building in which U-235 was separated during World War II is a mile long. They had to develop these nickel with the little holes in it, you know, and pumps for uranium hexafluoride. At one time, they were using 11 percent of the electricity of the United States to pump all that.
+Yeah, ain't easy to do that. Or you can make plutonium. Sounds simple. You don't buy it at the corner store. You got to build a big reactor and convert some uranium. That's where the problem came. And until recently, where there might be Soviet fissionable materials on the market, so to speak, black market, I guess I'd say. Mm-hmm. Knowing what to do is one thing, but having the industrial know-how, the building in which U-235 was separated during World War II is a mile long. They had to develop these nickel with the little holes in it, you know, and pumps for uranium hexafluoride. At one time, they were using 11% of the electricity of the United States to pump all that.
 
 [01:45:08] Art Bell:  
 Good Lord!

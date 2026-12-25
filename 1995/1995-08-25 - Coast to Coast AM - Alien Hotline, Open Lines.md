@@ -3530,7 +3530,7 @@ Okay. Well, no, just when I saw that many of them that were coming by, I would h
 Makes sense to me.
 
 [02:41:32] Caller 41 (Mark):  
-What they're here for, I'm not 100 percent sure. I'm, you know, I'm sure it's nothing to hurt us. It would- Logic would dictate to me it would be to kind of help us along, but without interfering at the same time. You know, the crop circles, things like that, the things they leave and all. Because if we were to destroy ourselves, not only would it hurt us, but it would hurt other conscious beings throughout the universe, you know?
+What they're here for, I'm not 100% sure. I'm, you know, I'm sure it's nothing to hurt us. It would- Logic would dictate to me it would be to kind of help us along, but without interfering at the same time. You know, the crop circles, things like that, the things they leave and all. Because if we were to destroy ourselves, not only would it hurt us, but it would hurt other conscious beings throughout the universe, you know?
 
 [02:41:56] Art Bell:  
 All right, sir. Well, I appreciate your call, and if you happen to run into Anne Rice, tell her I'm looking for her.

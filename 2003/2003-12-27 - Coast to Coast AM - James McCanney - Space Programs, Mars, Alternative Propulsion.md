@@ -617,13 +617,13 @@ Well, between '62 and '77, there were something like seventeen or sixteen hundre
 And what exactly did this craft do?
 
 [00:53:18] James McCanney:  
-About fifty percent of them were manned. About fifty percent were unmanned. They would supply space stations. They would do reconnaissance missions.
+About 50% of them were manned. About 50% were unmanned. They would supply space stations. They would do reconnaissance missions.
 
 [00:53:28] Art Bell:  
 Oh, so it did roughly what the shuttle does.
 
 [00:53:32] James McCanney:  
-Yes, except it could be flown unmanned and then brought back. So fifty percent of them were manned. Fifty percent of them were unmanned.
+Yes, except it could be flown unmanned and then brought back. So 50% of them were manned. 50% of them were unmanned.
 
 [00:53:44] Art Bell:  
 I think I'm looking at this thing right now, and it looks awfully small.
@@ -1163,7 +1163,7 @@ Well, let's take an example of a hurricane, like say Floyd, big one.
 All right.
 
 [01:33:21] James McCanney:  
-That hurricane has enough energy in it. If you could say convert it to one to one with say a twenty-five percent efficiency that we normally have converting energy from one source into electricity, there's enough energy there to run our country for about a year.
+That hurricane has enough energy in it. If you could say convert it to one to one with say a 25% efficiency that we normally have converting energy from one source into electricity, there's enough energy there to run our country for about a year.
 
 [01:33:38] Art Bell:  
 Gotcha.

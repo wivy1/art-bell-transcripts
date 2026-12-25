@@ -182,7 +182,7 @@ Geez, all kinds of things. I see what I would consider a light person. I've been
 You claim that you can levitate off the ground, actually lift off the ground, physically lift off the ground.
 
 [00:15:20] Vincent Lords:  
-Right, one hundred percent. My physical body will levitate off the ground when I'm in my meditation. I've got this documented. People around me have seen this happen.
+Right, 100%. My physical body will levitate off the ground when I'm in my meditation. I've got this documented. People around me have seen this happen.
 
 [00:15:32] Art Bell:  
 How do you have it documented?

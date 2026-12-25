@@ -122,7 +122,7 @@ They would right away say, "Wow, look, proof of evolution out there," and yet we
 Well, all right, if there came a signal, like in the movie Contact, for example, there came a signal from elsewhere. How would somebody like yourself handle that information? You have a background as a, by the way, that's weird in itself. I mean, here you were a science teacher for years and years and years, and but here you are preaching creation, not evolution, arguing against it. That's a pretty strange background to be coming from to be preaching about creation.
 
 [00:17:13] Kent Hovind:  
-Well, in one of the surveys done here in the last few years, it was found that 36 percent of the U.S. high school biology teachers believe the Earth is less than ten thousand years old and God made it.
+Well, in one of the surveys done here in the last few years, it was found that 36% of the U.S. high school biology teachers believe the Earth is less than ten thousand years old and God made it.
 
 [00:17:24] Art Bell:  
 Really?
@@ -194,7 +194,7 @@ Well, it may be like putting chrome on your car. You know, it doesn't do much. I
 For us to see a pretty sky.
 
 [00:22:39] Kent Hovind:  
-Yeah. Well, the Bible says, you know, Eve is the mother of all living. So I guess scripturally, I would have a hard time getting around that verse. All of us came from Adam and Eve, and after the flood, the Bible says the whole earth was overspread from the descendants of Noah. So I guess I'm not locked into a position, you know, 100 percent in concrete or anything, but I would have to say, so far, there is no proof that there's any other planets, let alone any other life, any life on it. So as I said, it's arguing from the negative.
+Yeah. Well, the Bible says, you know, Eve is the mother of all living. So I guess scripturally, I would have a hard time getting around that verse. All of us came from Adam and Eve, and after the flood, the Bible says the whole earth was overspread from the descendants of Noah. So I guess I'm not locked into a position, you know, 100% in concrete or anything, but I would have to say, so far, there is no proof that there's any other planets, let alone any other life, any life on it. So as I said, it's arguing from the negative.
 
 [00:23:17] Art Bell:  
 All right, but still, my question stands: if there was concrete evidence of contact, how would you react? Would you react negatively? Would that shake your faith?

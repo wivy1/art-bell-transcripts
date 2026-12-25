@@ -775,7 +775,7 @@ And I want people to think about this. We have now poll data over and over and o
 Right.
 
 [01:28:24] Richard C. Hoagland:  
-Even beyond his father, 95, 98 percent, something like that.
+Even beyond his father, 95, 98%, something like that.
 
 [01:28:27] Art Bell:  
 Right.

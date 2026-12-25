@@ -1502,7 +1502,7 @@ Totally ridiculous. I heard that too. This is the deal. hundred percent of the s
 Yes.
 
 [02:25:09] Candice DeLong:  
-One hundred percent of them were males between twenty and fifty of Middle Eastern descent. One hundred percent of them. There, they. What happened on nine eleven? They did not make life in America any easier for Middle Easterners here.
+100% of them were males between twenty and fifty of Middle Eastern descent. 100% of them. There, they. What happened on nine eleven? They did not make life in America any easier for Middle Easterners here.
 
 [02:25:26] Art Bell:  
 No.

@@ -911,7 +911,7 @@ And even to this day, and they were reminded of that again in the middle '80s by
 Wow.
 
 [01:28:37] Robert Bigelow:  
-And the patents stay within the domain legally are owned by NASA of things that they invent. So there is almost no- there's only 2 percent that is offloaded into the private sector.
+And the patents stay within the domain legally are owned by NASA of things that they invent. So there is almost no- there's only 2% that is offloaded into the private sector.
 
 [01:28:49] Art Bell:  
 So they're not living their mandate. NASA is not living its mandate. Is that correct?
@@ -1052,7 +1052,7 @@ That's right.
 You're talking about a cruise ship, if you will, which is almost a half mile across, accommodating 100 passengers, 50 crew. That really is a cruise ship, a half mile across, Bob.
 
 [01:38:09] Robert Bigelow:  
-In order to achieve a 40 percent G and not have a rotation that's greater than one revolution a minute.
+In order to achieve a 40% G and not have a rotation that's greater than one revolution a minute.
 
 [01:38:19] Art Bell:  
 Right.
@@ -1586,7 +1586,7 @@ Absolutely, absolutely. NASA's budget has dropped enormously since the heady day
 It's very tiny.
 
 [02:22:06] Robert Bigelow:  
-You know, it's only about two-thirds of one percent.
+You know, it's only about two-thirds of 1%.
 
 [02:22:09] Art Bell:  
 Wow.

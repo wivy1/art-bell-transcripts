@@ -1962,7 +1962,7 @@ And if they are being attacked, they are going to give me a description, and the
 And how often does it turn out to be the case that the person is in some way mentally affected and not really under a psychic attack?
 
 [02:19:00] Evelyn Paglini:  
-Quite honestly, I would have to say less than 40 percent.
+Quite honestly, I would have to say less than 40%.
 
 [02:19:04] Art Bell:  
 Okay, all right. I'm always asking for numbers.
@@ -1974,7 +1974,7 @@ No, and that's good. I would have to say
 It's the only way to understand
 
 [02:19:11] Evelyn Paglini:  
-Less than 40, less than 40 percent.
+Less than 40, less than 40%.
 
 [02:19:13] Art Bell:  
 Gotcha. East of the Rockies, you're on the air with Dr. Evelyn Paglini. Hello, hello,

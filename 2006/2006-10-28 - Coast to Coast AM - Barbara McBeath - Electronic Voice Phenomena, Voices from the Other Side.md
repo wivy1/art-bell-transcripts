@@ -765,7 +765,7 @@ It is a very good day to you all from here in Manila. To the north of us, a stor
 [01:16:49] Art Bell:  
 Very interesting, Dwayne. No, not Dwayne. Excuse me, Dennis in Detroit, Michigan.
 
-Now, 99.9 percent of the fast blasts I'm getting are commenting on what's being said by these entities and/or the GIS or whatever. But Dennis in Detroit is angry, and what he says is pure BS. Now, I'll tell you something. A lot of times, when people are frightened, they get angry, and their reaction to fright, their reaction to being scared, is to simply get angry. It's a defense mechanism. It happens many times when we're discussing. I've noticed that it's an interesting psychology when we're discussing, we're hearing very frightening things on the radio. Some reactions are like that. They're just anger, and that's that is, I believe, some kind of defense mechanism. At any rate, I'm going to now play number six again. We didn't get an opportunity to repeat it, so here it is.
+Now, 99.9% of the fast blasts I'm getting are commenting on what's being said by these entities and/or the GIS or whatever. But Dennis in Detroit is angry, and what he says is pure BS. Now, I'll tell you something. A lot of times, when people are frightened, they get angry, and their reaction to fright, their reaction to being scared, is to simply get angry. It's a defense mechanism. It happens many times when we're discussing. I've noticed that it's an interesting psychology when we're discussing, we're hearing very frightening things on the radio. Some reactions are like that. They're just anger, and that's that is, I believe, some kind of defense mechanism. At any rate, I'm going to now play number six again. We didn't get an opportunity to repeat it, so here it is.
 
 [01:17:54] Jenny Nielsen (recording):  
 Did you just pull the blanket?
@@ -882,7 +882,7 @@ Yes, and but I wanted to mention on these two that we played from the cemetery, 
 There's no question about it. Now, I gave you the reaction of a guy from Detroit. He was angry. All he said was pure BS, and he spelled it out all the way. I just obviously won't repeat it here. You get a lot of email, Barbara. How many of them are respond with anger?
 
 [01:23:08] Barbara McBeath:  
-Maybe two percent. Most are very positive. Know, and it's all right for people to be angry. I understand people's fear about this subject. I've got relatives; they won't even listen to the show because it scares them. So I understand people's fear about it. But
+Maybe 2%. Most are very positive. Know, and it's all right for people to be angry. I understand people's fear about this subject. I've got relatives; they won't even listen to the show because it scares them. So I understand people's fear about it. But
 
 [01:23:32] Art Bell:  
 It's a natural human reaction.

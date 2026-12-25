@@ -716,7 +716,7 @@ Well, the principal reactor that took over the world's generation of electricity
 Okay.
 
 [00:56:01] Charles Till:  
-And it has enriched fuel. That is to say that the fissionable material in these reactors starts out to be, in any case, uranium-235, the fissionable isotope of uranium, and in natural uranium, that's present only in well perhaps three quarters of one percent. The rest is inert. So in the U.S. reactors and the submarine reactors, the enrichment can be three percent, four percent, something like that. The point in mentioning that is that in order to build those reactors, you have to have the ability to enrich. Precisely what Iran is arguing about right now. And in Canada, there was no wish to build an enrichment plant, so that they designed reactors that would operate on the natural uranium, the uranium with just three quarters of 1% U-235 content.
+And it has enriched fuel. That is to say that the fissionable material in these reactors starts out to be, in any case, uranium-235, the fissionable isotope of uranium, and in natural uranium, that's present only in well perhaps three quarters of 1%. The rest is inert. So in the U.S. reactors and the submarine reactors, the enrichment can be 3%, 4%, something like that. The point in mentioning that is that in order to build those reactors, you have to have the ability to enrich. Precisely what Iran is arguing about right now. And in Canada, there was no wish to build an enrichment plant, so that they designed reactors that would operate on the natural uranium, the uranium with just three quarters of 1% U-235 content.
 
 [00:57:09] Art Bell:  
 So you don't need to enrich it.
@@ -899,7 +899,7 @@ Well, it wasn't because the construction was never able to proceed without being
 Then the lawsuits and all of that, even today, remain the reason why more are not being built. Is that fair?
 
 [01:15:25] Charles Till:  
-The fear of that, yes. And but let me also say, and it will bring me to the central point that I feel strongly about, and that is that for these reactors do not use their fuel efficiently at all. They use less than one percent, closer to half a percent, of the uranium that's actually mined from the ground.
+The fear of that, yes. And but let me also say, and it will bring me to the central point that I feel strongly about, and that is that for these reactors do not use their fuel efficiently at all. They use less than 1%, closer to 0.5%, of the uranium that's actually mined from the ground.
 
 [01:15:57] Art Bell:  
 And that results in a very great deal of a waste.
@@ -1985,7 +1985,7 @@ Oh, well, thank you. I'm Bill from Salt- having a 300-year solution for disposal
 And what is that solution?
 
 [02:44:27] Caller 9 (Bill):  
-We separate by five nines, what we call it, 99.999 percent, and use that for new fuel. In the balance, the fission waste becomes Class C in 300 years. This there's a I could mention names if it's all right.
+We separate by five nines, what we call it, 99.999%, and use that for new fuel. In the balance, the fission waste becomes Class C in 300 years. This there's a I could mention names if it's all right.
 
 [02:44:53] Art Bell:  
 No, I'd rather you don't actually. But let's ask Dr. Till if he's familiar with this process, Doctor?

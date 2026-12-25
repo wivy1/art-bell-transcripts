@@ -1728,7 +1728,7 @@ Let's say that. But okay, now let's back up to the International Association of 
 Studies. Yes.
 
 [01:50:36] Albert Taylor:  
-A lot of people, eight million people in the United States have had near death experiences. Out of that percentage, a small, very, very small, maybe even one percent or less, actually have negative experiences. I mean, maybe, maybe. Let's just say five percent.
+A lot of people, eight million people in the United States have had near death experiences. Out of that percentage, a small, very, very small, maybe even 1% or less, actually have negative experiences. I mean, maybe, maybe. Let's just say 5%.
 
 [01:50:53] Art Bell:  
 The the most famous, the most interesting that I've ever interviewed was Sarah, who had one hellish experience. It was about a two-hour interview,

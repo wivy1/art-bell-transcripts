@@ -869,7 +869,7 @@ I didn't know what to make of it when I first found it on Hillary Clinton, I ass
 Let's define what we mean by a metaphor, David, so we know what we're talking about here. This is not somebody, something that somebody would say as a directed comment in normal speech, is it?
 
 [00:45:25] David John Oates:  
-Correct. Reverse speech has a very unique language. Over seventy, eighty percent of all the language in reverse speech is metaphoric in language, and those metaphors can get very difficult to understand.
+Correct. Reverse speech has a very unique language. Over 70, 80% of all the language in reverse speech is metaphoric in language, and those metaphors can get very difficult to understand.
 
 [00:45:37] Art Bell:  
 That's really strange because I would never. In other words, my subconscious mind then is speaking in ways that my conscious mind would never speak in or even understand, and I have a hard time grasping that.

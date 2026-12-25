@@ -227,7 +227,7 @@ And you go into this virtual domain populated by, I'm not kidding now, virtual a
 Could I go back live to 90210 for a while?
 
 [00:26:00] Charles Ostman:  
-Sure. Well, anything you want. And the point is, the reward for investing in that kind of infrastructure is that now you can back annotate these psycho and socio demographic data streams that come from the activity of you participating in that environment, now all of a sudden I could perhaps have a 30 percent hit rate of what I can sell you as opposed to three percent. This is very attractive stuff. Virtual malls, virtual entertainment domains, where everything is connected in an intelligence fabric. This is big money.
+Sure. Well, anything you want. And the point is, the reward for investing in that kind of infrastructure is that now you can back annotate these psycho and socio demographic data streams that come from the activity of you participating in that environment, now all of a sudden I could perhaps have a 30% hit rate of what I can sell you as opposed to 3%. This is very attractive stuff. Virtual malls, virtual entertainment domains, where everything is connected in an intelligence fabric. This is big money.
 
 [00:26:32] Art Bell:  
 Where, where? Let's stay with commercials for a second. You're suggesting that you would be so immersed in this material that you would understand without being told,

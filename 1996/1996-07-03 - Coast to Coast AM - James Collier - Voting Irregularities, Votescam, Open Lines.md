@@ -1372,7 +1372,7 @@ I appreciate what you're saying, but you are India, Israel, and and Great Britai
 I'm not. I'm really not going for either broad brush statement. I don't think they're all rigged. I don't think they're all honest.
 
 [01:17:07] James Collier:  
-No, correct. They're not all rigged. There are places where election supervisors, and they've told me, North Carolina, I think, is one of them. They will not use anything but paper ballots because they know what's going on in the rest of the country. Just like that lady said, she got into the room and they didn't know it, and they knew the computer was going to break down in a half hour. When you get inside the computer part of it, and that's seventy percent of the country.
+No, correct. They're not all rigged. There are places where election supervisors, and they've told me, North Carolina, I think, is one of them. They will not use anything but paper ballots because they know what's going on in the rest of the country. Just like that lady said, she got into the room and they didn't know it, and they knew the computer was going to break down in a half hour. When you get inside the computer part of it, and that's 70% of the country.
 
 [01:17:32] Art Bell:  
 All right, east of the Rockies, you're on the air with James Collier. Hi.

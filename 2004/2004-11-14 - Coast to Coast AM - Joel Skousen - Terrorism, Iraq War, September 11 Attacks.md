@@ -1543,7 +1543,7 @@ I'm referring to the statistical anomalies that took place between the polling s
 You're talking about the exit polls.
 
 [02:06:47] Joel Skousen:  
-Yeah, the exit polls were within one percent generally all across the nation, except in the five or so swing states, and they suddenly started to differ three to four to five percent in favor of Bush, and there were none that differed in the direction of Kerry, and that's very, very suspicious.
+Yeah, the exit polls were within 1% generally all across the nation, except in the five or so swing states, and they suddenly started to differ 3 to 4 to 5% in favor of Bush, and there were none that differed in the direction of Kerry, and that's very, very suspicious.
 
 [02:07:04] Art Bell:  
 Now you're talking about the exit polls. I thought the exit polls were all in favor of Kerry.
@@ -1555,7 +1555,7 @@ No, no, I'm talking about the actual vote count.
 Oh, the actual vote count. Yes.
 
 [02:07:13] Joel Skousen:  
-Vote count came three to five percent in favor of Bush, but only in those five states.
+Vote count came 3 to 5% in favor of Bush, but only in those five states.
 
 [02:07:18] Art Bell:  
 But you're saying the irregularity was what? That it didn't turn out the way the exit polling said it should. Now is that the irregularity?
@@ -2203,7 +2203,7 @@ Well, I would disagree with the caller on all three points. First, the exit poll
 But I heard, even so, it was within the margin of error.
 
 [02:48:22] Joel Skousen:  
-Oh no, clearly different. One percent was the margin for all the states. The five other states were three to five percent difference.
+Oh no, clearly different. 1% was the margin for all the states. The five other states were 3 to 5% difference.
 
 [02:48:30] Art Bell:  
 I want, for example, I voted for Kerry. I'll tell you right up front. And I watched my own state. And when the returns first came back in Nevada, Joel, which was a swing state, by the way, Kerry was in the lead, and that was primarily the southern vote. You know, Clark County, southern Nye County, the southern portion of Nevada, and then logically later on, when the more Republican northern part of the vote began to come in, the president took the lead. I saw nothing unusual in that in the way it happened.
@@ -2221,7 +2221,7 @@ The exit pollings come in before those votes, and the difference was between the
 Yeah, but there's no divergence. There's no guarantee with any poll, even an exit poll, that it's going to be like the final poll, the vote itself, right?
 
 [02:49:45] Joel Skousen:  
-But it was within one percent in all the other states except the five, and that's what makes it suspicious.
+But it was within 1% in all the other states except the five, and that's what makes it suspicious.
 
 [02:49:49] Art Bell:  
 Okay.

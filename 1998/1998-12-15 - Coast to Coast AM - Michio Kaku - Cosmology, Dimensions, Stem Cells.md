@@ -1744,7 +1744,7 @@ Yeah, but Moore's law for particle accelerators is very slow. The doubling time 
 Yes.
 
 [02:27:17] Michio Kaku:  
-Cars. So I think that in my lifetime, experimentally, we may verify that dark matter, which makes up ninety percent of the universe, is made out of a sparticle. Sparticles may be the dominant form of dark matter, which holds the galaxy together. If it wasn't for dark matter, by the way, our sun would be flinging into outer space. The galaxy would have flown apart a few billion years ago. So, dark matter holds the galaxy together, and it may be made out of sparticles. And if that is true, that could very easily verify the bulk of the theories that I've been talking about.
+Cars. So I think that in my lifetime, experimentally, we may verify that dark matter, which makes up 90% of the universe, is made out of a sparticle. Sparticles may be the dominant form of dark matter, which holds the galaxy together. If it wasn't for dark matter, by the way, our sun would be flinging into outer space. The galaxy would have flown apart a few billion years ago. So, dark matter holds the galaxy together, and it may be made out of sparticles. And if that is true, that could very easily verify the bulk of the theories that I've been talking about.
 
 [02:27:50] Art Bell:  
 Sparticles. All right. Wildcard line. You're on the air with Doctor Michio Kaku. Hi.

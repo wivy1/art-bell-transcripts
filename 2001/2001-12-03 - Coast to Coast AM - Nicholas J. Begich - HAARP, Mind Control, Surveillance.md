@@ -182,7 +182,7 @@ Excellent. With regards to cloning.
 Ah, yes.
 
 [00:21:32] Caller 5:  
-I, being having only one kidney now, I would be for it a hundred percent.
+I, being having only one kidney now, I would be for it 100%.
 
 [00:21:39] Art Bell:  
 You would?

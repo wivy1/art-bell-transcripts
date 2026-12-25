@@ -1090,7 +1090,7 @@ Yes.
 And a million other medicines to keep themselves well and balanced.
 
 [01:03:37] Lia Marie Danks:  
-Right. You know that over 75 percent of the world's insulin is made at one factory in the Netherlands.
+Right. You know that over 75% of the world's insulin is made at one factory in the Netherlands.
 
 [01:03:44] Art Bell:  
 No, I didn't know that.
@@ -1321,7 +1321,7 @@ I've read it, Lia.
 It's only electronic blips on a screen.
 
 [01:13:26] Art Bell:  
-Two percent.
+2%.
 
 [01:13:27] Lia Marie Danks:  
 Yeah.
@@ -1732,7 +1732,7 @@ Now, that's a fine line, Lia, because when you say it on the air to millions of 
 Yeah, right.
 
 [01:30:20] Art Bell:  
-As you pointed out, they've got about two percent reserves. So I don't, you know, I'm scared to death of this, and I'm scared that even if Y2K doesn't happen,
+As you pointed out, they've got about 2% reserves. So I don't, you know, I'm scared to death of this, and I'm scared that even if Y2K doesn't happen,
 
 [01:30:30] Lia Marie Danks:  
 Yeah, it could destroy it anyway.

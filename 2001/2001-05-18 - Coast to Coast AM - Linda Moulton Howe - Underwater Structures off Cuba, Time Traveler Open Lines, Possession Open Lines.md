@@ -1661,7 +1661,7 @@ Possibly.
 Okay. I've got the timeline down. My visions are usually two years. Okay.
 
 [01:42:16] Art Bell:  
-Yeah. If you're a hundred percent before this, then I guess I-
+Yeah. If you're 100% before this, then I guess I-
 
 [01:42:19] Caller 9:  
 I can give you as close as I possibly can.
@@ -3080,7 +3080,7 @@ Yeah, it's not that kind of computer. I'm not programmed.
 Okay. What does the computer do for you?
 
 [02:35:03] Caller 19:  
-The computer is well. Okay, say you take you have a brain, and our brain is basically a computer, and we're only using like seven or nine percent of it.
+The computer is well. Okay, say you take you have a brain, and our brain is basically a computer, and we're only using like 7 or 9% of it.
 
 [02:35:15] Art Bell:  
 Well, we know that to be true.

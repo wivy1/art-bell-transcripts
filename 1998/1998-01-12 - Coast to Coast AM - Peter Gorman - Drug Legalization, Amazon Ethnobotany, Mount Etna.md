@@ -83,7 +83,7 @@ No question about it. I mean, we've got in Oklahoma, while we consider Nevada to
 My God,
 
 [00:13:29] Peter Gorman:  
-Which means ninety-nine percent of the people are getting zero time. But if you happen to be somebody who has a personal problem with the local prosecutor, right? The local sheriff. If you were a kid and you used to throw snowballs at the local judge's house, and now you grow up and you're growing marijuana, then goodbye. He can nail you for thirty years. And but near Nevada, obviously, is Oklahoma, and Oklahoma is a state. We had a poor fellow, Jimmy Montgomery, about a year and a half ago, paraplegic with a disorder that was a bone tunneling disorder, costing him bone every month out of his body.
+Which means 99% of the people are getting zero time. But if you happen to be somebody who has a personal problem with the local prosecutor, right? The local sheriff. If you were a kid and you used to throw snowballs at the local judge's house, and now you grow up and you're growing marijuana, then goodbye. He can nail you for thirty years. And but near Nevada, obviously, is Oklahoma, and Oklahoma is a state. We had a poor fellow, Jimmy Montgomery, about a year and a half ago, paraplegic with a disorder that was a bone tunneling disorder, costing him bone every month out of his body.
 
 [00:14:07] Art Bell:  
 Yes.
@@ -293,7 +293,7 @@ If I steal from my friend or somebody I don't know, it doesn't matter if I stole
 Right.
 
 [00:35:12] Peter Gorman:  
-So I think we've got laws in place for any and everything you might do under the influence of drugs. So why there are additional laws for the use of drugs is beyond me. We don't need them. Yeah, but we could use. In other words, we could. Let's say nobody likes a junkie. As a rule, ninety percent of the junkies are tedious to be around, self-indulgent, and pretty boring. On the other hand, according to the federal government, seventy percent hold jobs. They absolutely work, and that's you know it's in subways all over New York City. Seventy percent of the people who are using drugs are working. Are they helping your workforce? Well, you know what? That's include everybody in this country, that's a whole lot better than the rest of the populace.
+So I think we've got laws in place for any and everything you might do under the influence of drugs. So why there are additional laws for the use of drugs is beyond me. We don't need them. Yeah, but we could use. In other words, we could. Let's say nobody likes a junkie. As a rule, 90% of the junkies are tedious to be around, self-indulgent, and pretty boring. On the other hand, according to the federal government, 70% hold jobs. They absolutely work, and that's you know it's in subways all over New York City. 70% of the people who are using drugs are working. Are they helping your workforce? Well, you know what? That's include everybody in this country, that's a whole lot better than the rest of the populace.
 
 [00:36:04] Art Bell:  
 All right, but I've heard even arch-conservatives, and I don't have to name them, have come out for the legalization of drugs. But I've got one problem with it: if crack and heroin and so forth were readily available at a good price, a cheap price, which they would be once they were legalized, I simply can't imagine the population of junkies and cokeheads not doubling, tripling, quadrupling. People partying on week- you know, it begins with little party on the weekend since it's legal and it's obtainable, and it'd be greater parties, and then a whole bunch of people, a whole bunch of people are going to get hooked. Where is the answer for that one? I mean, you and I both know it'll happen.
@@ -443,7 +443,7 @@ In certain areas, it's a huge problem. In certain other areas, the problem was s
 They build a road, and as a matter of fact, we help pay for that road.
 
 [01:00:04] Peter Gorman:  
-Absolutely, fortunately for people who like the forest, and unfortunately for the people who tried to settle it, the road functions very badly and is washed out most of the year. And about seventy five percent of the people actually moved out there, moved back east, and said, "What are you kidding? I mean, we can't grow anything. Everything we grow, by the time we get it anywhere, is rotten."
+Absolutely, fortunately for people who like the forest, and unfortunately for the people who tried to settle it, the road functions very badly and is washed out most of the year. And about 75% of the people actually moved out there, moved back east, and said, "What are you kidding? I mean, we can't grow anything. Everything we grow, by the time we get it anywhere, is rotten."
 
 [01:00:27] Art Bell:  
 Well, here's what bothers me. Did you? There was a movie about the rainforest called Medicine Man. Did you ever see that?

@@ -1835,7 +1835,7 @@ You know. So he was, but anyway, he got taken off the road, but didn't give the 
 By percentage, how many of these clips come from people who are under the influence? In your best estimation, of something.
 
 [01:19:02] Leland Gregory:  
-Oh, a lot. I would say around eighty percent, especially the traffic stops.
+Oh, a lot. I would say around 80%, especially the traffic stops.
 
 [01:19:06] Art Bell:  
 Eighty percent.
@@ -2222,7 +2222,7 @@ Yes. It makes me so glad that I'm not doing that anymore. Right. I mean, what yo
 Very.
 
 [01:34:24] Art Bell:  
-It really is a little frightening, and you get an imbalance when you work in a 911 system, you really begin to think even a greater, you know, like 80 percent, maybe in one way or another. It just seems that way because you get a lot of these kind of calls.
+It really is a little frightening, and you get an imbalance when you work in a 911 system, you really begin to think even a greater, you know, like 80%, maybe in one way or another. It just seems that way because you get a lot of these kind of calls.
 
 [01:34:41] Leland Gregory:  
 Exactly.
@@ -3622,7 +3622,7 @@ How many people like, of course, of all places to have it happen, Katie Couric? 
 That don't that don't think it's funny.
 
 [02:21:48] Art Bell:  
-Well, what what a universe of people. Ninety nine point nine percent will think it's a riot, but just that one tenth one percent.
+Well, what what a universe of people. 99.9% will think it's a riot, but just that one tenth one percent.
 
 [02:21:54] Leland Gregory:  
 Yeah,

@@ -215,7 +215,7 @@ Well, estimates range from between 500,000 to a million.
 That's a lot of people to be walking around without knowledge of something that will be infecting others.
 
 [00:19:12] Leonard G. Horowitz:  
-Yeah, and they say of those, probably about 60 to 80 percent may not know they're infected.
+Yeah, and they say of those, probably about 60 to 80% may not know they're infected.
 
 [00:19:19] Art Bell:  
 Wow. There have been a number of things I want to ask you about recent supposed breakthroughs with medicines, soups of various sorts of medicines put together that they say now will arrest or at least stop the AIDS virus from attacking. What can you tell us about that?
@@ -611,7 +611,7 @@ That's very true.
 What is it?
 
 [00:43:30] Leonard G. Horowitz:  
-Well, if you read Doctor Nicholson's work, and I believe Nicholson is the most advanced researcher in the field of Gulf War syndrome, and he's been now removed, politically removed from MD Anderson Cancer Research Center. We've just placed on our website his new address in our FTP downloadable public access files, his new address in Southern California. But he had come out and in the American Journal of Occupational Medicine and Toxicology published finding in some in some fifty five percent of Gulf War syndrome veterans a mycoplasma, which is a typical, it's a respiratory virus. A lot of people get it, causes pneumonia, but it's not such a hardly hard to treat problem, typically. But he found a unique strain of it that has the capacity to bury itself deep in the cells, and he found this in 55 percent of the Gulf War syndrome deaths. And he found, in addition to that, 30 percent of those mycoplasmas had a unique gene attached to it, spliced to it.
+Well, if you read Doctor Nicholson's work, and I believe Nicholson is the most advanced researcher in the field of Gulf War syndrome, and he's been now removed, politically removed from MD Anderson Cancer Research Center. We've just placed on our website his new address in our FTP downloadable public access files, his new address in Southern California. But he had come out and in the American Journal of Occupational Medicine and Toxicology published finding in some in some 55% of Gulf War syndrome veterans a mycoplasma, which is a typical, it's a respiratory virus. A lot of people get it, causes pneumonia, but it's not such a hardly hard to treat problem, typically. But he found a unique strain of it that has the capacity to bury itself deep in the cells, and he found this in 55% of the Gulf War syndrome deaths. And he found, in addition to that, 30% of those mycoplasmas had a unique gene attached to it, spliced to it.
 
 [00:44:37] Art Bell:  
 Oh.

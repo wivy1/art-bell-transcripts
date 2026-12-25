@@ -458,7 +458,7 @@ Well, could it be that one of these ceremonies could bring some sort of elementa
 That is certainly a possibility. The more we learn about the ritual magic and what it's designed to accomplish, certainly that's one of the possibilities. However, I bring this up last always because of the reaction it has on most people. People don't mind hearing about government experiments or genetic freaks run amok or UFOs dropping things off in the countryside, but when it comes to the role of ritual magic in these things. People say, "No, wait a minute. We've already gone beyond the fringe."
 
 [00:41:18] Art Bell:  
-Well, we're- I don't feel that way. I think it's entirely possible. Let me tell you something. There was a CNN USA poll done over the weekend, and 64 percent, I believe, of the American people say aliens have, in fact, in their opinion, contacted humans. Get this now: 80 percent of all Americans say they believe the U.S. government is hiding information on alien contact. That's eight out of ten.
+Well, we're- I don't feel that way. I think it's entirely possible. Let me tell you something. There was a CNN USA poll done over the weekend, and 64%, I believe, of the American people say aliens have, in fact, in their opinion, contacted humans. Get this now: 80% of all Americans say they believe the U.S. government is hiding information on alien contact. That's eight out of ten.
 
 [00:41:53] Scott Corrales:  
 I'm not surprised. Not at all.

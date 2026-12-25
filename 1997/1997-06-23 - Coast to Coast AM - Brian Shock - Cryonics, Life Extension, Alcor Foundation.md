@@ -599,7 +599,7 @@ I, as I said, I don't think any of our members want that, and I don't think any 
 All right, one last question, then to the phones, and that is the typical profile. Earlier, you said something that caught my ear. You said a lot of your patients are young. What is the typical profile of somebody that you've got cryonically suspended?
 
 [01:11:57] Brian Shock:  
-Well, you know, there are so few right now. I don't think there's a typical profile, but I can outline generally what these people are like. Most of them are male; about 75 percent are male. Average age is about 45 to 50.
+Well, you know, there are so few right now. I don't think there's a typical profile, but I can outline generally what these people are like. Most of them are male; about 75% are male. Average age is about 45 to 50.
 
 [01:12:18] Art Bell:  
 Huh. That is young.

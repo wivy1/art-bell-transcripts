@@ -923,7 +923,7 @@ In certain ways, yes. One of the things that you can get away from when you get 
 You mean it sort of like masks the effects of the atmosphere?
 
 [01:00:31] William R. Alschuler:  
-Yeah, it compensates for them in a way which gets you maybe 80 percent of the detailed resolution that you would get from a telescope above the atmosphere.
+Yeah, it compensates for them in a way which gets you maybe 80% of the detailed resolution that you would get from a telescope above the atmosphere.
 
 [01:00:40] Art Bell:  
 That's amazing.

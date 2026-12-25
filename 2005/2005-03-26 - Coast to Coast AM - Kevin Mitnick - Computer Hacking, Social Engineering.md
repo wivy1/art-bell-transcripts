@@ -1196,7 +1196,7 @@ How dangerous it
 Is? Is there any way to be safe?
 
 [01:37:13] Kevin Mitnick:  
-No. Well, I take that back. There's a way you could. There's things. There's countermeasures you can do to raise the bar to mitigate the risk to an acceptable level. But there's no such thing as a hundred percent security.
+No. Well, I take that back. There's a way you could. There's things. There's countermeasures you can do to raise the bar to mitigate the risk to an acceptable level. But there's no such thing as 100% security.
 
 [01:37:26] Art Bell:  
 Was that mitigate the risk or, or, or Mitnick the risk?
@@ -1532,7 +1532,7 @@ Click click click click click click. And I'm like, oh my god! You know, why don'
 Oh gee, what can look? I've in behalf of the audience, I you know everybody's asking. So, what can people do at home reasonably to protect themselves? For those who are not computer experts, there must be some steps we can take that will make us a little safer.
 
 [01:58:45] Kevin Mitnick:  
-Yeah, there's the consumer. There's I can think of about five or six things that could really, really raise the bar enough so you'd be it would or eliminate probably ninety percent of the threat.
+Yeah, there's the consumer. There's I can think of about five or six things that could really, really raise the bar enough so you'd be it would or eliminate probably 90% of the threat.
 
 [01:58:56] Art Bell:  
 Let's hear it.
@@ -2525,7 +2525,7 @@ Yeah, it is valuable, but I'm looking at like when I'm looking at I'm comparing,
 Right?
 
 [02:49:43] Kevin Mitnick:  
-And in the U S., it's you know, I mean, substantially, like you're going to pay twenty percent of the price here in America. So I look and I'm looking at this trend in America, how the prices are dropping substantially, and you know, and these companies because of their, you know, they're you know being competitive are offering you know better packages for less less money.
+And in the U S., it's you know, I mean, substantially, like you're going to pay 20% of the price here in America. So I look and I'm looking at this trend in America, how the prices are dropping substantially, and you know, and these companies because of their, you know, they're you know being competitive are offering you know better packages for less less money.
 
 [02:50:04] Art Bell:  
 But as we finally get, I don't know, fiber into every home or into a lot of homes, eventually movies, television, telephone calls, all these things can come over

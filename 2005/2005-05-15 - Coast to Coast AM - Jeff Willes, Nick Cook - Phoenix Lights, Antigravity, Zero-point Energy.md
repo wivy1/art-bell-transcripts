@@ -832,7 +832,7 @@ It's it is very dramatic to watch. It's crackling with ionisation, and it's very
 That's right,
 
 [01:13:35] Nick Cook:  
-Three to five percent.
+3 to 5%.
 
 [01:13:37] Art Bell:  
 Now, There's been quite a period of time that has elapsed since that experiment. In fact, he did measure, as you mentioned, a change in the actual weight of the object, which does seem like anti gravity. There's been a quite a bit of time that's gone by. Is there been anything that challenges the validity of that measurement?
@@ -1279,7 +1279,7 @@ Is there a great deal of new material since the first book?
 There is, and obviously I can't go into it in any great detail because I wouldn't want to spoil the impact of the book. But there is a tremendous amount of new information that's out there.
 
 [02:10:26] Art Bell:  
-All right. On that note, here we're going to pause at the top of the hour and continue to take questions for Nick Cook. I didn't know the next book was about out 95 percent done, but he can't talk about it. We'll make him talk about it. We'll be back shortly from the High Desert. I'm Art Bell.
+All right. On that note, here we're going to pause at the top of the hour and continue to take questions for Nick Cook. I didn't know the next book was about out 95% done, but he can't talk about it. We'll make him talk about it. We'll be back shortly from the High Desert. I'm Art Bell.
 
 [02:12:06] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

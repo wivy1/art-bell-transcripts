@@ -626,7 +626,7 @@ Well, that's you know, and one and that's the wonderful thing about your show. Y
 And there's a theory now, Jim, that the oil, the first easy to get half of the oil is now gone, and we're at a point where we've got still a lot of oil to get out of the ground, but it's the second half, the hard to get, very expensive to get oil. In other words, that we're at peak oil. Do you believe? Do you believe that?
 
 [00:49:21] Jim Bell:  
-I think there's definitely an excellent case for it, and there's been a lot of people who I respect who have you know talked about, including some Republican. There's I can't think of the sorry I can't think of his name off the top of my head, but he's back east. He's a Republican representative. Is Roscoe Bartlett? I think it is, and he's been talking about peak oil for a long time, trying to get the Republicans to you know, hey, get it, we've got to do something quick. So this is on one level, it's kind of mainstream, and I've even seen Exxon studies that are where they're saying you know it's coming, it's coming, and I'm hoping it doesn't come as fast as a lot of these people are saying because if it does, it'll make what I'm trying to what I'm proposing more difficult because we lose the energy or the fossil fuel bridge we now have to move to you know the next you know the next way. I mean, just let me just give one example. If we covered only 18 percent of existing buildings and parking lots in San Diego County, we could be completely energy self-sufficient. I mean, replace gasoline, diesel, natural gas, all imported electricity.
+I think there's definitely an excellent case for it, and there's been a lot of people who I respect who have you know talked about, including some Republican. There's I can't think of the sorry I can't think of his name off the top of my head, but he's back east. He's a Republican representative. Is Roscoe Bartlett? I think it is, and he's been talking about peak oil for a long time, trying to get the Republicans to you know, hey, get it, we've got to do something quick. So this is on one level, it's kind of mainstream, and I've even seen Exxon studies that are where they're saying you know it's coming, it's coming, and I'm hoping it doesn't come as fast as a lot of these people are saying because if it does, it'll make what I'm trying to what I'm proposing more difficult because we lose the energy or the fossil fuel bridge we now have to move to you know the next you know the next way. I mean, just let me just give one example. If we covered only 18% of existing buildings and parking lots in San Diego County, we could be completely energy self-sufficient. I mean, replace gasoline, diesel, natural gas, all imported electricity.
 
 [00:50:29] Art Bell:  
 Right, but Jim, I don't see it happening. Not in San Diego. In fact, actually, not anywhere. Do you?
@@ -722,7 +722,7 @@ Called Energy Service Companies
 Is the one that put up all the money?
 
 [00:56:01] Jim Bell:  
-Yes, I don't know is specific in that deal, but according to our local utility, that Energy Services Building has been generating a 25 percent return per year since it was put in place.
+Yes, I don't know is specific in that deal, but according to our local utility, that Energy Services Building has been generating a 25% return per year since it was put in place.
 
 [00:56:14] Art Bell:  
 Impressive.
@@ -1232,7 +1232,7 @@ Because it basically makes a free market argument that if you see initially when
 Right?
 
 [01:14:59] Jim Bell:  
-You know, you're still going to have to pay some interest on it, you know. But you probably get something less than 5%, which is a pretty good interest. Whereas the energy service company is probably going to get twelve percent, you know, on their money. So it means you know, some opportunities are not going to be as cost effective as they would be if the money was cheaper. But you invest in the efficiency initially, that pays back very fast, so you get completely out of debt. And now you're rolling, you're basically rolling that money over and continuing to invest it. You know, people, you know, crews are, you know, you have economies scale production, you have crews that are trained that are basically just going right down the block.
+You know, you're still going to have to pay some interest on it, you know. But you probably get something less than 5%, which is a pretty good interest. Whereas the energy service company is probably going to get 12%, you know, on their money. So it means you know, some opportunities are not going to be as cost effective as they would be if the money was cheaper. But you invest in the efficiency initially, that pays back very fast, so you get completely out of debt. And now you're rolling, you're basically rolling that money over and continuing to invest it. You know, people, you know, crews are, you know, you have economies scale production, you have crews that are trained that are basically just going right down the block.
 
 [01:15:31] Art Bell:  
 This is very attractive if it's really true.
@@ -1382,7 +1382,7 @@ So when you look at rises of 50 cents and stuff like that, it's starting to talk
 Yeah, there's never been any question about that. And then there's this oil thing, Jim. Let's talk a little bit about the you know the oil thing. Right now we have an economy that runs on oil. If we were to attach a number to it, I'll bet you, I don't know. Well,
 
 [01:23:48] Jim Bell:  
-I believe oil is definitely close to fifty percent, if not fifty percent. Like, and natural gas is the other bigger, you know, the other big, and I think coal is edging up because of oil going up.
+I believe oil is definitely close to 50%, if not 50%. Like, and natural gas is the other bigger, you know, the other big, and I think coal is edging up because of oil going up.
 
 [01:24:01] Art Bell:  
 But all of these, yeah,
@@ -1421,7 +1421,7 @@ Oh, you're a Geo Metro fan.
 Oh yeah.
 
 [01:25:07] Art Bell:  
-Oh, I have Geos. That's where we do 95 percent of our driving. Only very occasionally do we use any of the
+Oh, I have Geos. That's where we do 95% of our driving. Only very occasionally do we use any of the
 
 [01:25:14] Jim Bell:  
 Three-cylinder?
@@ -1766,7 +1766,7 @@ Yeah. No, I heard, I heard you.
 Yeah, we're kind of going along in a well, as I described. How do you change a human being who doesn't think past the end of his life, particularly? How do you do that? That's a sea change in a person's.
 
 [01:42:45] Jim Bell:  
-Well, first of all, look at slavery and look at women having the vote. I mean, that wasn't like all of a sudden 51 percent of the people signed up and said, "Yeah, this is a good idea," and it was actually a relatively small number of people, and it happened, you know, and almost like faster than anybody imagined when it finally did happen.
+Well, first of all, look at slavery and look at women having the vote. I mean, that wasn't like all of a sudden 51% of the people signed up and said, "Yeah, this is a good idea," and it was actually a relatively small number of people, and it happened, you know, and almost like faster than anybody imagined when it finally did happen.
 
 [01:43:03] Art Bell:  
 Well, that's true.
@@ -1778,7 +1778,7 @@ Yeah. So seeing big things happen, and I think when you really present a good id
 How about a small f, like fusion? Now we talked about nuclear. Well, there are problems attendant with that, but fusion could be on you know it could be another 10, 15 years away. But when we get fusion, it doesn't have the byproducts, but it's got a lot of real energy. What do you think?
 
 [01:43:50] Jim Bell:  
-Well, if I can cover only 20 percent of my buildings and parking lots with solar panels and get all the energy I need with no danger of anything, you know, no hundred million degrees centigrade temperature to hold. I mean, magnetic bottles don't hold neutrons. I mean, yeah, you can maybe contain the positive and negative charges, but you're not going to contain the neutrons. So the result will be the whole plant will become radioactive.
+Well, if I can cover only 20% of my buildings and parking lots with solar panels and get all the energy I need with no danger of anything, you know, no hundred million degrees centigrade temperature to hold. I mean, magnetic bottles don't hold neutrons. I mean, yeah, you can maybe contain the positive and negative charges, but you're not going to contain the neutrons. So the result will be the whole plant will become radioactive.
 
 [01:44:16] Art Bell:  
 Well, okay, you know we don't have fusion yet, but I'm presuming that.
@@ -1820,7 +1820,7 @@ I mean, Shell Solar warranties them for 25 years. British Petroleum warranties t
 Right.
 
 [01:45:57] Jim Bell:  
-There's a little bit of you know. There's some things that need to be done better in terms of being able to monitor them because, I mean, at the food co-op where I'm on the board, we have a 30 kilowatt system, and you know it provides about 30 percent, 35 percent of our energy, but it's hard to you know is any part of it malfunctioning? It's sort of we're sort of trying to figure out. Well, how can we measure that so if there is any problem, we can attend to it right away? Because it's if it isn't working properly, it's actually money out of our pocket.
+There's a little bit of you know. There's some things that need to be done better in terms of being able to monitor them because, I mean, at the food co-op where I'm on the board, we have a 30 kilowatt system, and you know it provides about 30%, 35% of our energy, but it's hard to you know is any part of it malfunctioning? It's sort of we're sort of trying to figure out. Well, how can we measure that so if there is any problem, we can attend to it right away? Because it's if it isn't working properly, it's actually money out of our pocket.
 
 [01:46:25] Art Bell:  
 That's right. That's correct. So you feel there's not sufficient monitoring available for this stuff? Need a little -
@@ -1832,7 +1832,7 @@ Well, like when you're like if you're net metered out, like a lot of people, you
 Right.
 
 [01:46:41] Jim Bell:  
-That you can measure. That's not. But when you're like a business and you're producing thirty percent, it's like well, energy prices are going up and down, like we said before. So it's kind of hard to keep track of where is you know what is that system doing? And we actually have four systems because we wanted to avoid the you know the net metering costs, or not the net metering costs, but the you know they were in. If you're not on smaller meters, you're over 200 watts. You, if the price of energy goes up, then they ding you for that increased energy cost. So we insulate ourselves by doing it that way. But it you know it's a little would be better to be able to you know understand exactly what's happening on a more moment by moment basis.
+That you can measure. That's not. But when you're like a business and you're producing 30%, it's like well, energy prices are going up and down, like we said before. So it's kind of hard to keep track of where is you know what is that system doing? And we actually have four systems because we wanted to avoid the you know the net metering costs, or not the net metering costs, but the you know they were in. If you're not on smaller meters, you're over 200 watts. You, if the price of energy goes up, then they ding you for that increased energy cost. So we insulate ourselves by doing it that way. But it you know it's a little would be better to be able to you know understand exactly what's happening on a more moment by moment basis.
 
 [01:47:28] Art Bell:  
 Well, I you know going back again to make this happen, take the average homeowner out there listening to us right now. All right, homeowner, can they go out, Jim, and buy solar panels and the equipment it will take to power their home, and will it be economically feasible for them to do that or not?
@@ -1910,7 +1910,7 @@ Is that- It's a very good business, and I think their main problem is that it al
 Try me in terms of a return. What kind of return might I get versus other places I could put my money?
 
 [01:51:50] Jim Bell:  
-Well, the last time I checked, they were getting on their money, and I think it's probably come down a little bit now because the interest rates in general were higher at the time. But you know, they were getting something like 14 percent on their on the money that came from the utility consortium.
+Well, the last time I checked, they were getting on their money, and I think it's probably come down a little bit now because the interest rates in general were higher at the time. But you know, they were getting something like 14% on their on the money that came from the utility consortium.
 
 [01:52:04] Art Bell:  
 It's pretty good.
@@ -1922,7 +1922,7 @@ That's a big return.
 Yeah, that's a big return.
 
 [01:52:07] Jim Bell:  
-And then they got a profit on top of that. In the spreadsheet that's in my book, we assumed a 15 percent, you know, profit energy. You know, if we were going to have to borrow the money, would be the energy or whoever is borrowing it. Doesn't really matter. Would be 15 percent return on the money and in terms on top of that profit. Of you know to do to basically do the plan where the work is done first and you just keep paying your utility bill and it gets paid off.
+And then they got a profit on top of that. In the spreadsheet that's in my book, we assumed a 15%, you know, profit energy. You know, if we were going to have to borrow the money, would be the energy or whoever is borrowing it. Doesn't really matter. Would be 15% return on the money and in terms on top of that profit. Of you know to do to basically do the plan where the work is done first and you just keep paying your utility bill and it gets paid off.
 
 [01:52:34] Art Bell:  
 Well, that's pretty. That's all very convincing stuff. And you're suggesting that all of this information is in your book.
@@ -2303,7 +2303,7 @@ Wow.
 I mean, here in San Diego, we could pump salt water up to the top of the mountain and use something like that, or even you know do it with fresh water.
 
 [02:16:55] Art Bell:  
-It's about 90 percent efficient. I'm caught on that. That's quite a statement to actually pump the water back up the hill and then let it fall again is 90 percent efficient.
+It's about 90% efficient. I'm caught on that. That's quite a statement to actually pump the water back up the hill and then let it fall again is 90% efficient.
 
 [02:17:06] Jim Bell:  
 And it's you know it's more cost effective because of the benefit of reducing the wear and tear on the turbines.

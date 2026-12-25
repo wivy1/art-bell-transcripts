@@ -164,7 +164,7 @@ Right.
 That have far fewer in the survey with a higher error margin. I notice your error margin was way down at 2.5%.
 
 [00:08:29] Colm Kelleher:  
-That's right. 2.5 percent.
+That's right. 2.5%.
 
 [00:08:31] Art Bell:  
 So that's a very healthy sample. It was a good one.

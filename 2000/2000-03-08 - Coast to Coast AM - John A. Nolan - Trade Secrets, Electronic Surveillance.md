@@ -1691,7 +1691,7 @@ I think. Yeah. And when you go to `Amazon.com`, how much is it?
 Actually, right at Christmas time, they raised it up to $26. I guess it was. I guess they figured that they could make more money by not reducing the price. Really? Yeah. That made me a little bit crazy. It had been like at eighteen.
 
 [01:47:13] Art Bell:  
-Yeah. They're supposed like a thirty percent discount.
+Yeah. They're supposed like a 30% discount.
 
 [01:47:16] John A. Nolan:  
 Yeah, and then they.
@@ -1748,7 +1748,7 @@ Yeah.
 Yeah. Started out in like $18.70, then apparently
 
 [01:48:39] Art Bell:  
-It's. It says you save one dollar and thirty cents, five percent.
+It's. It says you save one dollar and thirty cents, 5%.
 
 [01:48:43] John A. Nolan:  
 My goodness. You.

@@ -110,7 +110,7 @@ Well, sure, that attitude though, you know, generally the people that say that w
 Get it." Oh yes. How how did you come up with the? I mean, from twelve million to a hundred and something million. How do you make that jump?
 
 [00:13:52] Stephen Quayle:  
-Well, you make that jump when you figure out that the first twelve million number was was pretty much based on assuming that there was a ten percent usage of weapons.
+Well, you make that jump when you figure out that the first twelve million number was was pretty much based on assuming that there was a 10% usage of weapons.
 
 [00:14:02] Art Bell:  
 Yeah.
@@ -1721,7 +1721,7 @@ All right,
 And some who are just not interested.
 
 [02:19:27] Art Bell:  
-But ten percent, you think, will give it a shot?
+But 10%, you think, will give it a shot?
 
 [02:19:30] Bruce Moen:  
 I think so, and and yes, the the people who come to my seminars certainly are a self selected group,

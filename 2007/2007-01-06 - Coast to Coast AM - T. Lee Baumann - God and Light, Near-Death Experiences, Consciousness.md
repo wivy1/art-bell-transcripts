@@ -163,7 +163,7 @@ Yes, sir. And also, just two or three days ago, it hit 120 miles an hour at this
 Oh, that's absolutely horrible! I mean, those those kinds of winds-hundred and forty, sixty miles an hour-that'll take literally anything but a concrete building right down to the ground.
 
 [00:26:27] Caller 4 (Nick):  
-Yeah, and I guess the well, you know, it went from one hundred and twenty-five miles an hour in two thousand to you know one hundred and sixty. It's gone up what twenty-five, thirty percent. The record wind speed in just a couple years. And
+Yeah, and I guess the well, you know, it went from one hundred and twenty-five miles an hour in two thousand to you know one hundred and sixty. It's gone up what 25, 30%. The record wind speed in just a couple years. And
 
 [00:26:41] Art Bell:  
 These are these are straight line winds, right?

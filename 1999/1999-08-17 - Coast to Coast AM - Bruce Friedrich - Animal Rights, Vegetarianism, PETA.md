@@ -3130,13 +3130,13 @@ you said you live in a in a liberal a center, and you do.
 Yeah.
 
 [03:03:15] Art Bell:  
-And now, you know, he was loath to admit it, but I would bet you, I bet you, ninety-five percent. I'll make it ninety. I'll be generous. Ninety percent of the people who belong actively to PETA are, I bet you, of the political left. Wouldn't you say that's a good, fair bet?
+And now, you know, he was loath to admit it, but I would bet you, I bet you, 95%. I'll make it 90. I'll be generous. 90% of the people who belong actively to PETA are, I bet you, of the political left. Wouldn't you say that's a good, fair bet?
 
 [03:03:33] Caller 15 (Chris):  
 Absolutely.
 
 [03:03:34] Art Bell:  
-All right. So, of that ninety percent, I'll bet you eighty-eight, eighty-nine percent of that ninety percent support abortion.
+All right. So, of that 90%, I'll bet you 88, 89% of that 90% support abortion.
 
 [03:03:43] Caller 15 (Chris):  
 Yeah.
@@ -3652,7 +3652,7 @@ I've never heard anybody lie so much in all my life. He's got to know he's lying
 Well, I no, I don't think he does. I think that he was sincere. I really think he is sincere. I just think he's wrong.
 
 [03:27:46] Caller 22 (Ken):  
-I know, but some of those facts were ridiculous. Thirty percent fat is the lowest you can buy. Yeah, I've gone to the grocery store. I don't even know if any meat is thirty percent fat hardly anymore. Unless you buy a porterhouse or something.
+I know, but some of those facts were ridiculous. 30% fat is the lowest you can buy. Yeah, I've gone to the grocery store. I don't even know if any meat is 30% fat hardly anymore. Unless you buy a porterhouse or something.
 
 [03:27:55] Art Bell:  
 Yeah.

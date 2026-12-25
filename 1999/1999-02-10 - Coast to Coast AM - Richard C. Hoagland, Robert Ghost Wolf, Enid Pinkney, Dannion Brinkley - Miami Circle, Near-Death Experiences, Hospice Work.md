@@ -1267,7 +1267,7 @@ Art, maybe they just want to tell somebody their life? A lot of times I never te
 Again, Hal Lindsey- Hal Lindsey last night - I just want to touch on what you just mentioned. Hal Lindsey last night, and I talked about that, and the actually, you know, Christians in the world are a minority.
 
 [01:33:30] Dannion Brinkley:  
-Oh yeah, two percent.
+Oh yeah, 2%.
 
 [01:33:32] Art Bell:  
 But

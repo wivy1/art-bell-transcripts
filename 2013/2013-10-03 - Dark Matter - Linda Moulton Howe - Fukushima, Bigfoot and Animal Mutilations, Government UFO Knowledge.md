@@ -652,7 +652,7 @@ Ah, indeed not.
 Okay, you're on the air with Linda Moulton Howe. Good evening,
 
 [03:07:49] Caller 5 (Zoe):  
-Roswell. My name is Zoe. I'm in Illinois. My question is: Can I contact Linda through her website? I have a very brief story to tell you. I've been visited by these people she was talking about. I didn't ever hear anybody talk about the red-haired people, and it's just like, oh my god, I got a call. I have medical records. I could show her. I have been burned with oil over seventy-five percent of my body. They said I'd be blind. I have not a scar. I have taken into one surgery. They said I had a ripped intestine. Nothing. I've had
+Roswell. My name is Zoe. I'm in Illinois. My question is: Can I contact Linda through her website? I have a very brief story to tell you. I've been visited by these people she was talking about. I didn't ever hear anybody talk about the red-haired people, and it's just like, oh my god, I got a call. I have medical records. I could show her. I have been burned with oil over 75% of my body. They said I'd be blind. I have not a scar. I have taken into one surgery. They said I had a ripped intestine. Nothing. I've had
 
 [03:08:28] Art Bell:  
 Okay. In answer to your question, to contact Linda, yes, you can do it through her website. Correct, Linda?

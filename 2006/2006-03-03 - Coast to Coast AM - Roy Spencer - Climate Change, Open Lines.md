@@ -110,7 +110,7 @@ That's right.
 It's very messy early on because countries that go through this process aren't that concerned about pollution early on, and then as they build wealth, they can start to afford to you know clean up after themselves more, which we've been doing for quite a while now, and also now you know to the extent that we can transfer technology, the things that we've learned to the developing countries, so that they can do things more cleanly than we did a hundred years ago. That's a big benefit too, and that's one of the things I think that is part of Bush's plan. is is It's sort of technology based.
 
 [00:12:14] Art Bell:  
-I had an opportunity to go to Bangkok once as well, and there about forty percent of the the policemen who direct traffic in the street have lung disease. Lung disease.
+I had an opportunity to go to Bangkok once as well, and there about 40% of the the policemen who direct traffic in the street have lung disease. Lung disease.
 
 [00:12:27] Roy Spencer:  
 Have what?
@@ -122,7 +122,7 @@ Lung disease.
 Huh.
 
 [00:12:30] Art Bell:  
-About forty percent or better. That's incredible. And so you know, many of these countries that you're talking about really are going to contribute very, very heavily. And as you point out, we've we've become a little better. I mean, California's a little cleaner. Some of our lakes and our water is cleaned up a little bit, and things are generally, I would say, admittedly better here. But then you've got Eastern Europe, you've got all of Asia, you've got all these emerging technological nations, and so I guess what we all want to know is if you take that natural cycle and then you're 50% a man's hand, and you look at the possibilities, no, the probabilities with with climate modeling or whatever, do you and Dr. Hansen disagree on the on the probable outcome, the effects for mankind if we continue on the same path, which obviously you believe we will?
+About 40% or better. That's incredible. And so you know, many of these countries that you're talking about really are going to contribute very, very heavily. And as you point out, we've we've become a little better. I mean, California's a little cleaner. Some of our lakes and our water is cleaned up a little bit, and things are generally, I would say, admittedly better here. But then you've got Eastern Europe, you've got all of Asia, you've got all these emerging technological nations, and so I guess what we all want to know is if you take that natural cycle and then you're 50% a man's hand, and you look at the possibilities, no, the probabilities with with climate modeling or whatever, do you and Dr. Hansen disagree on the on the probable outcome, the effects for mankind if we continue on the same path, which obviously you believe we will?
 
 [00:13:30] Roy Spencer:  
 I think he believes that the climate system is more sensitive to extra CO2 than I believe it is. Probably by, I'm guessing, but let's say maybe at least a factor of two. And of course, then you've got people who think that there are these tipping points where you know the system is really sensitive beyond some point and it warms uncontrollably. I basically do not believe in that theory. But then you know this is an area of science that we don't have perfect knowledge of, so it's almost like anything is possible.
@@ -425,7 +425,7 @@ Okay, the most important feedback in the climate system is the positive water va
 Sure.
 
 [00:41:24] Roy Spencer:  
-And water vapor is the main greenhouse gas in the atmosphere. It's about ninety percent of our greenhouse effect is due to water vapor, not carbon dioxide. It's self-regulating by precipitation, and that's the one thing that climate modelers don't tell you about. They say, "Well, we know that if it warms, there's got to be more water vapor evaporating into the atmosphere." Well, yeah, but that's only half the story. The amount of water vapor evaporating into the atmosphere isn't what determines how much water vapor is in the atmosphere. It's the balance between that and how much is constantly being taken out by precipitation. If we didn't have precipitation systems, in a matter of days, the atmosphere would be filled up with fog, you know, everywhere globally.
+And water vapor is the main greenhouse gas in the atmosphere. It's about 90% of our greenhouse effect is due to water vapor, not carbon dioxide. It's self-regulating by precipitation, and that's the one thing that climate modelers don't tell you about. They say, "Well, we know that if it warms, there's got to be more water vapor evaporating into the atmosphere." Well, yeah, but that's only half the story. The amount of water vapor evaporating into the atmosphere isn't what determines how much water vapor is in the atmosphere. It's the balance between that and how much is constantly being taken out by precipitation. If we didn't have precipitation systems, in a matter of days, the atmosphere would be filled up with fog, you know, everywhere globally.
 
 [00:42:13] Art Bell:  
 Wow,
@@ -563,7 +563,7 @@ Yeah, there's there's there's yeah, and I know there's people working on that. T
 Right.
 
 [00:53:19] Roy Spencer:  
-To get an extra, you know, whatever, maybe an extra fifty percent amount of sunlight on average falling on the solar collector. I mean, it takes a lot of money to put stuff into space.
+To get an extra, you know, whatever, maybe an extra 50% amount of sunlight on average falling on the solar collector. I mean, it takes a lot of money to put stuff into space.
 
 [00:53:30] Art Bell:  
 You're here.
@@ -665,7 +665,7 @@ Even forgetting the mess we would have in terms of radioactive fallout.
 Oh well, sure. But that was actually going to be my next question. I think it's the Army that has a website up that says they'll own the weather in another 50 years or something. That's probably somewhat optimistic. But do you think any sort of control will ever be possible? And if so, how would it or how might it be achieved?
 
 [01:01:24] Roy Spencer:  
-I very much doubt it because of the amount of energy required to change anything. now. The only reason why I won't say that with a hundred percent certainty is we know that these weather systems are non-linear in their behavior. In other words, a weather system could be just on the verge of turning into a huge storm or dissipating into nothingness.
+I very much doubt it because of the amount of energy required to change anything. now. The only reason why I won't say that with 100% certainty is we know that these weather systems are non-linear in their behavior. In other words, a weather system could be just on the verge of turning into a huge storm or dissipating into nothingness.
 
 [01:01:50] Art Bell:  
 Exactly.
@@ -1471,7 +1471,7 @@ Morning, Art. Hi. It's fabulous to be on the show. I want to thank you very much
 All right.
 
 [01:53:13] Caller 12:  
-And my comment is thus: Why are we even arguing about it? If there's even a five to ten percent chance that human activities have contributed to this, people need to understand that we're playing in a serious end game here. And the people in control, the politicians and the corporate men at the top of the ladder, they understand this, and we need to understand this.
+And my comment is thus: Why are we even arguing about it? If there's even a 5 to 10% chance that human activities have contributed to this, people need to understand that we're playing in a serious end game here. And the people in control, the politicians and the corporate men at the top of the ladder, they understand this, and we need to understand this.
 
 [01:53:34] Art Bell:  
 I agree with you. It's a hell of an end game,

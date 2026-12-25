@@ -5201,7 +5201,7 @@ I also wanted to comment. You had a response from a lady who was Miss Nude Orego
 That is thankless.
 
 [03:23:55] Caller 73 (Marcus):  
-But I do want to have one word on that. I think the ladies who participated in that contest and participate in the topless industry generally are given a bad rap. I've known many of them; they are sweethearts and wonderful people, and they don't deserve one percent of the grief that they get. So, guys, if you're out there, be polite and tip hearty because they're working for a living. Oh, absolutely. And it's it sort of parallels my own, you know, particularly libertarian bent of sticking the thumb in the religious right eye. It's sort of a pinch of my night. I really can't help resist.
+But I do want to have one word on that. I think the ladies who participated in that contest and participate in the topless industry generally are given a bad rap. I've known many of them; they are sweethearts and wonderful people, and they don't deserve 1% of the grief that they get. So, guys, if you're out there, be polite and tip hearty because they're working for a living. Oh, absolutely. And it's it sort of parallels my own, you know, particularly libertarian bent of sticking the thumb in the religious right eye. It's sort of a pinch of my night. I really can't help resist.
 
 [03:24:32] Art Bell:  
 Well, Ted, don't try not to take so much public joy in it.

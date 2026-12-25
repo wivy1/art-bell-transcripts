@@ -815,7 +815,7 @@ Yes. Well, I guess I'd err on the side of optimism and say yes at 200,000 years.
 You're not so sure.
 
 [00:57:53] J. Richard Gott III:  
-Then it's less likely that we're around because there's by the Copernican principle, there's a two and a half percent chance you're in the first fortieth of human history. Because
+Then it's less likely that we're around because there's by the Copernican principle, there's a 2.5% chance you're in the first fortieth of human history. Because
 
 [00:58:08] Art Bell:  
 One fortieth, professor, hold it on that note. We're at the bottom bar, and we'll be right back. Stay right there.

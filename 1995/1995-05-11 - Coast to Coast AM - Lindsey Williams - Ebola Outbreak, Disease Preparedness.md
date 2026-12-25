@@ -148,7 +148,7 @@ And this was written back, what, a year and a half ago. Top twenty bestseller li
 That's a point well taken.
 
 [00:18:01] Lindsey Williams:  
-Here it goes. "It is called Ebola virus, and it is if it should crash into the human race as HIV, another African virus, has done, ninety percent of the human population would be wiped out. It is airborne. It is extremely contagious. There is no vaccine, no known cure. It is so lethal that even spacesuit-clad biohazard experts are reluctant to come near it."
+Here it goes. "It is called Ebola virus, and it is if it should crash into the human race as HIV, another African virus, has done, 90% of the human population would be wiped out. It is airborne. It is extremely contagious. There is no vaccine, no known cure. It is so lethal that even spacesuit-clad biohazard experts are reluctant to come near it."
 
 Now that was written a year and a half before the outbreak. He had no reason to be biased in either direction. He was not worried about causing a panic because of what he told.
 

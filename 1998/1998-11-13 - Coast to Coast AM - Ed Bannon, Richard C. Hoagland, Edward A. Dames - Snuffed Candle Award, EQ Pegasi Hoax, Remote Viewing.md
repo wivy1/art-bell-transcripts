@@ -404,7 +404,7 @@ It's a secret.
 Great. So if I'm suddenly off the air Monday night, Tuesday morning, if G5 is off the air, if your telephone calls don't get through, you're going to know what happened.
 
 [00:25:06] Richard C. Hoagland:  
-Well, that's the benign interpretation. The more sinister interpretation is that this is being arranged at this time because someone wants Galaxy 5 down, and they know that between that test and the Leonids, there's a pretty good chance. I think 90 percent was quoted in this communication that it will go down.
+Well, that's the benign interpretation. The more sinister interpretation is that this is being arranged at this time because someone wants Galaxy 5 down, and they know that between that test and the Leonids, there's a pretty good chance. I think 90% was quoted in this communication that it will go down.
 
 [00:25:23] Art Bell:  
 Great.
@@ -797,7 +797,7 @@ No, I've wondered about that, Ed. I mean, we see story after story. I listened t
 Art, I dive every day on a reef. I can watch the destruction daily, not even weekly. I can watch the reefs dying.
 
 [00:55:22] Art Bell:  
-The scientist interviewed, you'll- everybody will hear it Sunday on Dreamland, said, you know, we were tracking two or three understood I think one of them. And now we're tracking - I forget what he said - 12 or 14 or 24 diseases, and we don't understand any of them. And the rate of destruction of the coral reefs, in some cases, has reached past 50 towards 70 percent.
+The scientist interviewed, you'll- everybody will hear it Sunday on Dreamland, said, you know, we were tracking two or three understood I think one of them. And now we're tracking - I forget what he said - 12 or 14 or 24 diseases, and we don't understand any of them. And the rate of destruction of the coral reefs, in some cases, has reached past 50 towards 70%.
 
 [00:55:54] Edward A. Dames:  
 Yeah, that's really frightening information.

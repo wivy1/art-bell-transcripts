@@ -427,7 +427,7 @@ Yeah, I think these kind of sightings that we're starting to see, like we're sta
 You got to admit, strange. All those calls in a row like that.
 
 [00:31:41] Caller 5:  
-Yeah, I think we're going to start hearing a lot more about them actually because the Air Force is actually. I saw a show on TLC, and they were talking about stuff that was feasible now, electronically charging the air in front of a plane and reducing the drag on the plane by fifty percent.
+Yeah, I think we're going to start hearing a lot more about them actually because the Air Force is actually. I saw a show on TLC, and they were talking about stuff that was feasible now, electronically charging the air in front of a plane and reducing the drag on the plane by 50%.
 
 [00:31:59] Art Bell:  
 Absolutely. I wonder how long they're going to leave me here taking these kinds of calls because I consider the calls that we got tonight to be the real thing. Don't you?

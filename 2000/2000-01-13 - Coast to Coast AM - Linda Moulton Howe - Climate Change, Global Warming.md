@@ -715,7 +715,7 @@ And, Art, a sign of the times on January seventh, two thousand, the Waukegan New
 Wow.
 
 [01:24:39] Linda Moulton Howe:  
-The policy is being provided by North American Capacity Insurance Company and will cost Nicor one percent of its earnings for two thousand, according to NICOR spokesman Lee Haynes. Unquote.
+The policy is being provided by North American Capacity Insurance Company and will cost Nicor 1% of its earnings for two thousand, according to NICOR spokesman Lee Haynes. Unquote.
 
 [01:24:53] Art Bell:  
 That is remarkable, Linda. He discussed the ability that we don't have yet. We believe to control the weather, climate control.

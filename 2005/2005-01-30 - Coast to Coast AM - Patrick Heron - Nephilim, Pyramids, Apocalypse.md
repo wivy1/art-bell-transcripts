@@ -158,7 +158,7 @@ Yes, sir.
 Yes. Well, the story about I looked up the story on the bird flu virus, and it is indeed very fresh. The story about the increasing deaths, and from BBC.
 
 [00:27:41] Art Bell:  
-Yes, and it would appear as though the mortality rate is nigh on 75 percent now. Should that ever get loose and be airborne, as the regular flu is, well, you can imagine the horror.
+Yes, and it would appear as though the mortality rate is nigh on 75% now. Should that ever get loose and be airborne, as the regular flu is, well, you can imagine the horror.
 
 [00:27:56] Caller 3:  
 It does have me a little concerned, Art.
@@ -979,7 +979,7 @@ Well, then let's take it a step further, then, and get into how the Bible works,
 Okay.
 
 [01:37:52] Patrick Heron:  
-Because the Bible is a prophetic book. About 25 to 30 percent of it is prophetic. It's telling you things that are going to happen before they do. So either the veracity is borne out by the fulfilment of the prophecy, or else its non-fulfilment proves that it's false, and you can throw it into the bin. It's no good to anybody.
+Because the Bible is a prophetic book. About 25 to 30% of it is prophetic. It's telling you things that are going to happen before they do. So either the veracity is borne out by the fulfilment of the prophecy, or else its non-fulfilment proves that it's false, and you can throw it into the bin. It's no good to anybody.
 
 [01:38:09] Art Bell:  
 By the way, Patrick, since you said it's mostly prophecy, I wonder if you have any comment on the Bible Code, and of course the Bible Code proclaims that it has found a mathematical way to discern a hidden message, a mathematical message within the words of the Bible that also portend future events. You've heard about this?
@@ -1013,7 +1013,7 @@ In other words, he put it this way, Art. Suppose I took a ring from your finger,
 About that mathematical chance.
 
 [01:41:45] Patrick Heron:  
-That's about the mathematical chance of just eleven of these prophecies coming to pass in the Messiah's life. He fulfilled 109, possibly more. There's 737 prophecies so far discovered biblically, about that many, and over 80 percent have been fulfilled with 100 percent accuracy to date, and the rest are just left to the future. To what's going on now? As I said to you earlier, when they asked the Messiah what would be the signs of the end of this world and of his coming, the first thing he said to watch out for was false prophets, false Christ, false messiahs. Then he said, "You will hear of wars and rumors of wars. Nation shall rise against nation, and kingdom against kingdom." Ethnos false ethnos, one ethnic group against another ethnic group. We have that here in Ireland, in Northern Ireland, with the Catholics and the Protestants.
+That's about the mathematical chance of just eleven of these prophecies coming to pass in the Messiah's life. He fulfilled 109, possibly more. There's 737 prophecies so far discovered biblically, about that many, and over 80% have been fulfilled with 100% accuracy to date, and the rest are just left to the future. To what's going on now? As I said to you earlier, when they asked the Messiah what would be the signs of the end of this world and of his coming, the first thing he said to watch out for was false prophets, false Christ, false messiahs. Then he said, "You will hear of wars and rumors of wars. Nation shall rise against nation, and kingdom against kingdom." Ethnos false ethnos, one ethnic group against another ethnic group. We have that here in Ireland, in Northern Ireland, with the Catholics and the Protestants.
 
 [01:42:33] Art Bell:  
 Well, of course you do, and it's all over the world. When has this not been going on in recorded human history? I mean, couldn't every generation, Patrick, look at the wars, rumors of wars, and all the rest of it-click, click, click, click-and say these are the final days. We are in the final days. Mankind could always read those passages and conclude that it was that time now, couldn't he?

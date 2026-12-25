@@ -805,7 +805,7 @@ This is the source of constant theories and no effective treatment. It is. It is
 Did you see any other natural condition? Sorry, did you see any other creatures being interviewed other than this one? I mean, on the video that you-
 
 [01:26:57] Victor:  
-I did not personally see any other creatures, and I did not see any videotape of other species. I saw a videotape of a being of the same species, another being. As to the, frankly, well, again, I don't want to get into things that will tend to narrow down my participation and make it more clear where I fit into this. But I am not 100 percent a believer in the Pleiadian alien, the various other the more humanoid species. The- I believe there was-
+I did not personally see any other creatures, and I did not see any videotape of other species. I saw a videotape of a being of the same species, another being. As to the, frankly, well, again, I don't want to get into things that will tend to narrow down my participation and make it more clear where I fit into this. But I am not 100% a believer in the Pleiadian alien, the various other the more humanoid species. The- I believe there was-
 
 [01:27:45] Art Bell:  
 We know where these particular aliens, this particular alien, is from?

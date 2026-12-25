@@ -1011,19 +1011,19 @@ Now, there's another. Speaking of energy, there's another thing that programmabl
 Not very efficient.
 
 [01:40:11] Wil McCarthy:  
-The solar cells that you buy down at the hardware store right now are made out of amorphous silicon, and they're only about 13 percent efficient.
+The solar cells that you buy down at the hardware store right now are made out of amorphous silicon, and they're only about 13% efficient.
 
 [01:40:17] Art Bell:  
 Right.
 
 [01:40:18] Wil McCarthy:  
-Meaning that 87 percent of the energy of the light energy that strikes them
+Meaning that 87% of the energy of the light energy that strikes them
 
 [01:40:22] Art Bell:  
 Is not captured and held.
 
 [01:40:24] Wil McCarthy:  
-Exactly. Yeah. But researchers that are working with quantum dots, they're trying to make quantum dot-based solar cells, and they anticipate that within the next few years, they may be able to make cells that are 50 percent efficient or better.
+Exactly. Yeah. But researchers that are working with quantum dots, they're trying to make quantum dot-based solar cells, and they anticipate that within the next few years, they may be able to make cells that are 50% efficient or better.
 
 [01:40:39] Art Bell:  
 That'd be the end of the energy crisis as we know it.

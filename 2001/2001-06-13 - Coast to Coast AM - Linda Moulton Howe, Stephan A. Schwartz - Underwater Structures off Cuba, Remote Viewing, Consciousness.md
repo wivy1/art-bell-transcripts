@@ -1005,7 +1005,7 @@ And we did.
 Physicists. Wait a minute. Hold it. Back up. A group of. How would you how would that just slip by you? A group of physicists. You forgot it. Hired you to locate a flying saucer, and you did.
 
 [01:45:41] Stephan A. Schwartz:  
-Yeah. Well, as it turned out, they were never able to. I don't know whether we did. We were never. I would say to you that based on the other experiments we did, that about 50 percent of the material is non-evaluatable, and of the other 50 percent, that is about 70 percent of it's accurate.
+Yeah. Well, as it turned out, they were never able to. I don't know whether we did. We were never. I would say to you that based on the other experiments we did, that about 50% of the material is non-evaluatable, and of the other 50%, that is about 70% of it's accurate.
 
 [01:45:59] Art Bell:  
 But why would a group of physicists come to you asking you to locate a flying saucer if they didn't know one had apparently come down somewhere?

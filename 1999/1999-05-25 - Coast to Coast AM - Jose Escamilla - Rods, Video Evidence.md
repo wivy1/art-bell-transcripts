@@ -1378,7 +1378,7 @@ I know, but you know, I have to spell it all out because we're looking at all as
 Do you feel - how certain in your mind do you feel that it's a living thing?
 
 [01:27:23] Jose Escamilla:  
-I'm 100,000 percent on it being a living, breathing -
+I'm 100,000% on it being a living, breathing -
 
 [01:27:28] Art Bell:  
 Well, careful, careful on breathing.
@@ -1576,7 +1576,7 @@ So if a rod has very little mass, then the only thing that would allow it to do 
 Yeah, I agree with you.
 
 [01:36:15] Jose Escamilla:  
-I agree, hundred percent.
+I agree, 100%.
 
 [01:36:16] Caller 10:  
 Would be the only thing that would allow it to do it.
