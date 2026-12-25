@@ -101,7 +101,13 @@ Well, he is.
 He doesn't want this to happen.
 
 [00:27:03] Art Bell:  
-I appreciate the call, sir. Thank you. Take care. Take care. Listen, it's entirely possible that what we view as human history is total baloney. A lot of forbidden archaeology and a lot of evidence exists that we may have been here far, far longer than we imagine. That civilizations may have come and gone, and virtually been washed away by sufficient time, or maybe I should say, almost washed away, almost obliterated. But there are those who see signs, and there are also those who reject those signs and that evidence, and they sort of put it up on the shelf and just, you know, they say, well, it can't be, it doesn't fit our model, so out you go. We don't believe you. We don't want to hear about you, and we write papers and we don't want our papers challenged. East of the Rockies, you're on the air. Hello.
+I appreciate the call, sir.
+
+[00:27:04] Caller 2 (John):  
+Thank you. Take care.
+
+[00:27:05] Art Bell:  
+Take care. Listen, it's entirely possible that what we view as human history is total baloney. A lot of forbidden archaeology and a lot of evidence exists that we may have been here far, far longer than we imagine. That civilizations may have come and gone, and virtually been washed away by sufficient time, or maybe I should say, almost washed away, almost obliterated. But there are those who see signs, and there are also those who reject those signs and that evidence, and they sort of put it up on the shelf and just, you know, they say, well, it can't be, it doesn't fit our model, so out you go. We don't believe you. We don't want to hear about you, and we write papers and we don't want our papers challenged. East of the Rockies, you're on the air. Hello.
 
 [00:28:01] Caller 3 (Mike):  
 Oh, Art, this is Mike from Cleveland.

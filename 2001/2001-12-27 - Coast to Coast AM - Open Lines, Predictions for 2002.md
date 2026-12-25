@@ -2875,7 +2875,13 @@ There's nothing else you want to tell me?
 No, I can't.
 
 [02:46:39] Art Bell:  
-All right. Thank you. Thanks. Take care. Oh, now there was a call. That man claims to have knowledge that we have already attained. Have made computers that have self-awareness right now. And that all they're asking are the same questions we ask. How did we come to be here? Why are we here? What is our purpose? Huh? That has the ring of truth to it, doesn't it? Really does. It has the ring of truth to it. West of the Rockies, you're on the air. Good morning. Hello. Going once, going twice, gone. First time caller line, you're on the air.
+All right. Thank you.
+
+[02:46:39] Caller 42 (Jeff):  
+Thanks.
+
+[02:46:40] Art Bell:  
+Take care. Oh, now there was a call. That man claims to have knowledge that we have already attained. Have made computers that have self-awareness right now. And that all they're asking are the same questions we ask. How did we come to be here? Why are we here? What is our purpose? Huh? That has the ring of truth to it, doesn't it? Really does. It has the ring of truth to it. West of the Rockies, you're on the air. Good morning. Hello. Going once, going twice, gone. First time caller line, you're on the air.
 
 [02:47:32] Caller 43 (Judy):  
 Hi. Let me. Hello.

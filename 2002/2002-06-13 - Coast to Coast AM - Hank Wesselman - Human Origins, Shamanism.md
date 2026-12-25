@@ -418,7 +418,13 @@ And what CNN is saying and reporting on is that they have found a system similar
 Okay.
 
 [00:33:17] Art Bell:  
-Okay. Thanks. Thank you. So I'm glad you noted that story. Yeah. Earth-like planets. Now, in last night's discussion, it was clearly suggested by my guest that if there is any life anywhere else, any other planets, that it came from here, and it did so in the last six thousand years, and if there's, if if there is microbial life found on Mars? It will have been from here, from something crashing into Earth, causing a rock to go to Mars to start life, because life could only come from here, because God only put it here, nowhere else. All that wasted space out there, east of the Rockies. You're on the air. Hello.
+Okay.
+
+[00:33:18] Caller 5:  
+Thanks.
+
+[00:33:18] Art Bell:  
+Thank you. So I'm glad you noted that story. Yeah. Earth-like planets. Now, in last night's discussion, it was clearly suggested by my guest that if there is any life anywhere else, any other planets, that it came from here, and it did so in the last six thousand years, and if there's, if if there is microbial life found on Mars? It will have been from here, from something crashing into Earth, causing a rock to go to Mars to start life, because life could only come from here, because God only put it here, nowhere else. All that wasted space out there, east of the Rockies. You're on the air. Hello.
 
 [00:34:02] Caller 6 (Jerry):  
 Hi there. This is Jerry from Cincinnati, Ohio.

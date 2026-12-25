@@ -431,7 +431,13 @@ That it had gone too far.
 Yeah, I think to me that's what that meant.
 
 [00:30:51] Art Bell:  
-So there she was staring at a buck, looking up at you as though, is this what I'm supposed to do? Yeah. What did she do?
+So there she was staring at a buck, looking up at you as though, is this what I'm supposed to do?
+
+[00:31:00] Teresa Martino:  
+Yeah.
+
+[00:31:00] Art Bell:  
+What did she do?
 
 [00:31:02] Teresa Martino:  
 Well, what I started doing the buck was totally he didn't we didn't affect him. He looked at us and just kept chewing like huh big deal.

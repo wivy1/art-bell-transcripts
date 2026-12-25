@@ -3488,10 +3488,10 @@ You know, isn't that interesting? I've actually never asked Ed about steps beyon
 Yeah, because I'm beginning to get a feeling that when a bunch of humans push in this way, that something could be going on. In which case, if Ed is predicting doom, and a lot of people are tuning into it might actually create it. So it'd be interesting to ask him that to see what he thinks about that.
 
 [02:55:07] Art Bell:  
-All right. I'll ask him about that. In the meantime, you're my last caller, so tell everybody out there.
+All right. I'll ask him about that. In the meantime, you're my last caller, so tell everybody out there good night.
 
 [02:55:14] Caller 21:  
-Good night. Good night, America.
+Good night, America.
 
 [02:55:17] Art Bell:  
 And Canada.

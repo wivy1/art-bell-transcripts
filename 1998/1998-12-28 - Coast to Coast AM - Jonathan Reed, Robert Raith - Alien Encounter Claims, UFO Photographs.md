@@ -2565,8 +2565,11 @@ That's a possibility.
 [02:01:01] Caller 20 (Mary):  
 Okay, thank you.
 
+[02:01:02] Jonathan Reed:  
+Thank you.
+
 [02:01:02] Art Bell:  
-Thank you. All right, thank you, and have a good day. East of the Rockies, you're on the air with Doctor Jonathan Reed and Robert Raith. Hi.
+All right, thank you, and have a good day. East of the Rockies, you're on the air with Doctor Jonathan Reed and Robert Raith. Hi.
 
 [02:01:09] Caller 21 (George):  
 Hi. My name is George from San Angelo, Texas.

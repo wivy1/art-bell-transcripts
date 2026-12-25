@@ -3069,8 +3069,11 @@ All right.
 [02:37:53] Caller 42 (Scott):  
 Okay.
 
+[02:37:54] Caller 42 (Scott):  
+Thank you.
+
 [02:37:54] Art Bell:  
-Thank you. Thank you very much for the call, and we'll proceed from there. Now, now you see why I do these kinds of nights. Wildcard line, you're on the air. Hello.
+Thank you very much for the call, and we'll proceed from there. Now, now you see why I do these kinds of nights. Wildcard line, you're on the air. Hello.
 
 [02:38:07] Caller 43:  
 Is that me?

@@ -2579,10 +2579,10 @@ Try and imagine a raw lima bean covered with chocolate. That's hideous. That's h
 Thank you, thoughtful. That girl loves you.
 
 [02:33:15] Art Bell:  
-Yeah, I know. All right, sir. Thank you. Thanks.
+Yeah, I know. All right, sir. Thank you.
 
 [02:33:17] Caller 18:  
-Good night.
+Thanks. Good night.
 
 [02:33:18] Art Bell:  
 Yeah, take care. Lima beans, chocolate covered. If you look at the webcam photo, you'll see me holding up my box of chocolate covered lima beans with a specially made box from Doctor Day. West of the Rockies, you're on the air. Hello.
