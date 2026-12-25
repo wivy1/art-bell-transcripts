@@ -865,10 +865,10 @@ Yes.
 Okay. I would like to broaden the definition of disclosure because I think I can almost take bets on this that disclosure is going to occur, regardless, as my grandmother used to say, on a specific date in a few weeks that I can name and will name, and around an event that I will name and and can that once this event takes place, there will be a series of other events that rapidly take place that will result in some kind of official discussion, not of the presence of aliens in our midst, but the presence of alien artifacts on official photographs taken by the National Aeronautics and Space Administration.
 
 [01:35:33] Stephen Bassett:  
-That sounds good. And
+That sounds good.
 
 [01:35:34] Richard C. Hoagland:  
-I'm speaking specifically to a major $120 million film, which is destined to come out March 10th of this year, with a press preview in Hollywood on February 25th, which is called Mission to Mars.
+And I'm speaking specifically to a major $120 million film, which is destined to come out March 10th of this year, with a press preview in Hollywood on February 25th, which is called Mission to Mars.
 
 [01:35:48] Art Bell:  
 Oh yes.

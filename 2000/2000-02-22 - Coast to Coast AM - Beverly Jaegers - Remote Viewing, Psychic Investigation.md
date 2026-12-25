@@ -38,10 +38,10 @@ Oh, really?
 Yeah.
 
 [00:04:31] Art Bell:  
-Okay, well that that would that would account for some then of your favored bias toward the police. That's good. We
+Okay, well that that would that would account for some then of your favored bias toward the police. That's good.
 
 [00:04:36] Beverly Jaegers:  
-Consider it public service.
+We consider it public service.
 
 [00:04:41] Art Bell:  
 Public service. Well, all right then. How do you survive? I mean, if you are doing this full time, for example, for the police, how do you eat? What brings in the bread?
@@ -1705,10 +1705,10 @@ Well, apparently, because if you bounce energy like that, if something there is 
 You mentioned God earlier, addressing the latter part of his question. One of the greatest mysteries, of course, in all of time and for all of man, is this this Big Bang thing. Not so much the big bang, but what came just before it. And would that be a tempting target?
 
 [01:35:26] Beverly Jaegers:  
-To be brutally frank, we've never given it a consideration as a target. I'm not sure any remote viewer has ever taken that as a target. The
+To be brutally frank, we've never given it a consideration as a target. I'm not sure any remote viewer has ever taken that as a target.
 
 [01:35:35] Art Bell:  
-Instant of creation, Beverly.
+The instant of creation, Beverly.
 
 [01:35:37] Beverly Jaegers:  
 Let me ask the guys when we get to the conference and see if they want to use that as a target.

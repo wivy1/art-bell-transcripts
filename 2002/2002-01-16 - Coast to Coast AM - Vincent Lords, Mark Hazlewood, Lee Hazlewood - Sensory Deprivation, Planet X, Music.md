@@ -1385,10 +1385,10 @@ You know, it's easy to find out the reality of this planet-the fact that it you 
 So it could be our creator as well as our destroyer. Well, in a way, that's what you just said, in a way.
 
 [01:40:31] Mark Hazlewood:  
-Yeah, that that no, that's exactly true. I just thought about what you said for half a second, and no, that is true, absolutely true. It could have been the beginning, the
+Yeah, that that no, that's exactly true. I just thought about what you said for half a second, and no, that is true, absolutely true. It could have been the beginning,
 
 [01:40:40] Art Bell:  
-Creator and the destroyer.
+The creator and the destroyer.
 
 [01:40:42] Mark Hazlewood:  
 Gee, you wrapped that up pretty well.
