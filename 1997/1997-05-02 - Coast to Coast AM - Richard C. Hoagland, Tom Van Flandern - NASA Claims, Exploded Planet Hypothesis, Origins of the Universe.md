@@ -1177,7 +1177,7 @@ It's in fact closer than 60 million, and the best opposition for Mars is 35 mill
 Okay.
 
 [01:43:30] Richard C. Hoagland:  
-All right. Okay. For a moment, it turns out that they're woefully wrong, but we'll assume them for one moment, all right. If you assume a a resolution of 13 miles for Hubble at sixty million miles, yes, as the smallest object, then at ninety-three million miles, which is one third farther away, the object you could see, the smallest object, is one third bigger, right? So it's one third bigger than thirteen.
+All right. Okay. For a moment, it turns out that they're woefully wrong, but we'll assume them for one moment, all right. If you assume a a resolution of 13 miles for Hubble at 60,000,000 miles, yes, as the smallest object, then at 93,000,000 miles, which is one third farther away, the object you could see, the smallest object, is one third bigger, right? So it's one third bigger than thirteen.
 
 [01:43:56] Art Bell:  
 Right.
@@ -1437,7 +1437,13 @@ Again, we come back to the politics. Yes, Dan Goldin sat on the Freedom Foundati
 Yeah.
 
 [02:02:46] Richard C. Hoagland:  
-And I have never seen in any other discussion of acquiring data where NASA has made so many caveats for why they can't do something. Yeah. It's incredible.
+And I have never seen in any other discussion of acquiring data where NASA has made so many caveats for why they can't do something.
+
+[02:02:55] Art Bell:  
+Yeah.
+
+[02:02:56] Richard C. Hoagland:  
+It's incredible.
 
 [02:02:57] Art Bell:  
 All right, Richard.
@@ -2298,7 +2304,7 @@ Oh,
 It's a it's a line of detectors, and the cross motion, the other axis of the of the image, is created by the orbit motion of the spacecraft. Okay, that's right. So it's what's called a push broom camera in the trade.
 
 [02:55:53] Art Bell:  
-All right, and that's why you can get twenty five mile long pictures.
+All right, and that's why you can get 25 mile long pictures.
 
 [02:55:56] Art Bell:  
 All right. First time caller line, you're on the air with Richard C. Hoagland. Hi.

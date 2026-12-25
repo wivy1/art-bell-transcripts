@@ -166,7 +166,7 @@ Well, I've always been more or less a buzz and advocate of that anyway. You know
 Me too. And if you have a comment, and I'll take that off the air about the Ruby Ridge movie.
 
 [00:29:52] Art Bell:  
-All right, thank you. It was, it seemed, concocted to-it's the best way to put it-not serve the purpose of engendering any sympathy for Mr. Weaver and his family. That was my take on it. Iraq now allowed to sell $1 billion in oil every ninety days for food and medicine. It should lower gas prices here in the U.S. Oh, we'll see. Do you think the $1 billion every quarter will actually end up going for food and medicine? That's a big question. First-time caller line, you're on the air.
+All right, thank you. It was, it seemed, concocted to-it's the best way to put it-not serve the purpose of engendering any sympathy for Mr. Weaver and his family. That was my take on it. Iraq now allowed to sell $1 billion in oil every 90 days for food and medicine. It should lower gas prices here in the U.S. Oh, we'll see. Do you think the $1 billion every quarter will actually end up going for food and medicine? That's a big question. First-time caller line, you're on the air.
 
 [00:30:46] Caller 3 (Russell):  
 Hi, this is Russell Klein from South Lake Tahoe.

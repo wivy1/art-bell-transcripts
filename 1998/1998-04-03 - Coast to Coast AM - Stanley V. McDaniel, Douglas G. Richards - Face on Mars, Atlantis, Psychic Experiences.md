@@ -1955,7 +1955,7 @@ Well, I heard the rumor in Salt Lake City. I go down there a lot. That's where e
 Ogden, pretty quiet town.
 
 [03:15:33] Caller 10 (Rick):  
-Oh, pretty quiet. It's about 70,000 people, and it's about thirty miles north. It's sort of like the metropolitan area.
+Oh, pretty quiet. It's about 70,000 people, and it's about 30 miles north. It's sort of like the metropolitan area.
 
 [03:15:40] Art Bell:  
 It's kind of hard to believe that anything like that could occur in Salt Lake. Honolulu, maybe, but not Salt Lake.

@@ -2632,7 +2632,7 @@ Yes, sir.
 How long? How long has this been going on?
 
 [02:25:56] Caller 26:  
-For about the last ten years.
+For about the last 10 years.
 
 [02:25:58] Art Bell:  
 For 10 years. I wonder how.

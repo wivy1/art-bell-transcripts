@@ -1930,7 +1930,7 @@ Oh, of course they're denying it. That's the whole point. They're they're in com
 Don't hold back. Don't hold back at all. Just tell me how you feel. All right.
 
 [03:09:11] Eugene Mallove:  
-All right. They're right. They're being paid to do white collar academic welfare. This is what it is. You know, the hot fusion program has been going on for 50 years now, and it's over fifteen billion dollars, and they have not produced anything of except physics experiments.
+All right. They're right. They're being paid to do white collar academic welfare. This is what it is. You know, the hot fusion program has been going on for 50 years now, and it's over $15 billion, and they have not produced anything of except physics experiments.
 
 [03:09:29] George Noory:  
 Well, next hour, I'm going to find out, and I hope you will too. A little bit more about ether science and technology. Just what is that Doctor Mallove has been talking about? Ether. And again, it's not the stuff that they put us to sleep with. This is spelled A E T H E R, ether. And we'll continue to take your phone calls only on Coast to Coast AM. Don't go away.

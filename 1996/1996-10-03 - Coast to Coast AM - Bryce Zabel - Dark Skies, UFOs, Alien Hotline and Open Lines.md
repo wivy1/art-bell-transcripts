@@ -1580,7 +1580,7 @@ Yes, but Wade Bryce
 In the '60s, oh yes, you know, necessarily coming to the forefront in the '90s.
 
 [01:45:27] Art Bell:  
-Yes, but when you get to the '70s, Bryce, they did a Ted Koppel did a Nightline show, and had remote viewers on, and released the news on that show that the U.S. government had secretly been doing remote viewing, had spent $20 million over the last twenty years, so
+Yes, but when you get to the '70s, Bryce, they did a Ted Koppel did a Nightline show, and had remote viewers on, and released the news on that show that the U.S. government had secretly been doing remote viewing, had spent $20 million over the last 20 years, so
 
 [01:45:47] Bryce Zabel:  
 We can definitely get into that.

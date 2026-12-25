@@ -1146,7 +1146,7 @@ Sort of. Yeah, we can't really make things appear and disappear. You know, if we
 Do you think we'll make it? And when I ask that, I ask it in the spirit of Dr. Kaku, who was on this program a few nights ago.
 
 [01:51:10] Wil McCarthy:  
-Ah.
+Uh-huh.
 
 [01:51:11] Art Bell:  
 He suggests that we are kind of a zero type planet right now, and then he envisions a type one, type two, and type three civilization. With number three being a bunch of Qs running around and better, but we're type zero right now. And he says that the chances of making it to be a type one, and we're on the cusp of that. You know that we're sort of getting close to a type one oneish civilization. The chances aren't too good, frankly. That since the discovery of element ninety two, our chances of making it to type one are very slim, realistically and honestly, very slim. That he suspects most civilizations get to the point we do, blow themselves to smithereens.
@@ -1802,7 +1802,13 @@ Yes, happy. think what do you think that has implications for in magnetism and t
 All right, direct implications, right?
 
 [02:37:39] Wil McCarthy:  
-Well, yeah. Well, one obvious implication is in levitating people. A lot of people seem to be under the impression, the misimpression, that NASA has some sort of zero gravity chamber where you can flip a switch and turn off the gravity and people float around. We don't actually have that capability.
+Well, yeah. Well, one obvious implication is in levitating people. A lot of people seem to be under the impression, the misimpression, that NASA has some sort of zero gravity chamber where you can flip a switch and turn off the gravity and people float around.
+
+[02:37:55] Art Bell:  
+They wish.
+
+[02:37:55] Wil McCarthy:  
+We don't actually have that capability.
 
 [02:37:56] Art Bell:  
 The Vomit Comet's about as close as you get.

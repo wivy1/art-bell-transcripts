@@ -716,7 +716,7 @@ I remember.
 If gravity is lower, you. I mean?
 
 [00:52:00] Art Bell:  
-This is like having an NFL team that plays at five thousand feet come down and play at sea level.
+This is like having an NFL team that plays at 5,000 feet come down and play at sea level.
 
 [00:52:06] Richard C. Hoagland:  
 Yep. Now you start looking at sports records all over the world, and we notice a very interesting trend curve.
@@ -1031,7 +1031,7 @@ And those long periods, you can look back historically, geologically, and in fac
 Yes, I know.
 
 [01:20:02] Richard C. Hoagland:  
-I mean, we're talking two hundred, two hundred forty mile an hour winds. I know. Never before observed. I know. Well, the standard model says, oh, it's greenhouse gases. The hyperdimensional model says, no, there's more energy in the total system, ducting from higher dimensions into three dimensional reality, and this energy has to go someplace, and it's going to go into momentum of storms, into volcanic activity, et cetera, et cetera. Now, what's the test of the model? Remember the volcano that Jaime Maussan was talking about over and over again Monday night.
+I mean, we're talking 200, 240 mile an hour winds. I know. Never before observed. I know. Well, the standard model says, oh, it's greenhouse gases. The hyperdimensional model says, no, there's more energy in the total system, ducting from higher dimensions into three dimensional reality, and this energy has to go someplace, and it's going to go into momentum of storms, into volcanic activity, et cetera, et cetera. Now, what's the test of the model? Remember the volcano that Jaime Maussan was talking about over and over again Monday night.
 
 [01:20:34] Art Bell:  
 Repeatability.
@@ -1301,7 +1301,7 @@ Have you noticed that we keep adding leap seconds to that damn clock?
 Yes.
 
 [01:36:02] Richard C. Hoagland:  
-We have a clock that's supposed to be constant one second in a million years. We have added 20 seconds in the last twenty years.
+We have a clock that's supposed to be constant one second in a million years. We have added 20 seconds in the last 20 years.
 
 [01:36:10] Art Bell:  
 Is that nonlinear?

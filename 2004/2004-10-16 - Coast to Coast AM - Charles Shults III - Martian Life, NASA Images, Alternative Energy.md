@@ -1363,7 +1363,7 @@ So about six to one advantage being in space.
 Okay, and then how much efficiency in getting it from space to the ground, or how much loss? I guess I'd ask.
 
 [02:16:18] Charles Shults III:  
-Even if you had a loss of 50%, you're still getting seven hundred watts of power on a continuous basis for each square meter.
+Even if you had a loss of 50%, you're still getting 700 watts of power on a continuous basis for each square meter.
 
 [02:16:24] Art Bell:  
 Is a 50% recovery within understandable limits.

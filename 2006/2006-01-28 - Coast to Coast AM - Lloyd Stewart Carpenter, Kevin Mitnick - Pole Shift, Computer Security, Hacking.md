@@ -131,7 +131,7 @@ Yep. You can Google it.
 I imagine quite a few people are right now. Well, they do. This is according to.
 
 [00:14:18] Lloyd Stewart Carpenter:  
-According to several sources, actually, it's not a hard thing to find right now. This type of information, once it gets out, it ends up spreading, kind of like the same thing with the polar ice caps melting 30% in the last fifty years.
+According to several sources, actually, it's not a hard thing to find right now. This type of information, once it gets out, it ends up spreading, kind of like the same thing with the polar ice caps melting 30% in the last 50 years.
 
 [00:14:33] Art Bell:  
 I happen to know that's a fact.

@@ -686,7 +686,7 @@ Oh well, for one thing, Yellowstone. The last major eruption was like 640,000 ye
 Sounds like Vesuvius.
 
 [01:18:57] Robert Felix:  
-Oh, it would be the worst volcanic eruption since Toba of 75,000 years ago. Now, if you've got seven feet of volcanic ash covering Nebraska and covering the entire Midwest, how much food is going to get through? None. It's it. We would be fighting in streets in days. Fighting, and that's what I worry about. Is if that goes off, then it would cool the entire planet by about twenty degrees, and I would assume that underwater volcanic activity would be increasing at the same time because it usually does. It's tied together, right? So you'd have oceans even warmer than they are today, pumping all of that moisture into the skies that are twenty degrees colder, and it would there would be just snow. The Earth would be like a giant snowball.
+Oh, it would be the worst volcanic eruption since Toba of 75,000 years ago. Now, if you've got 7 feet of volcanic ash covering Nebraska and covering the entire Midwest, how much food is going to get through? None. It's it. We would be fighting in streets in days. Fighting, and that's what I worry about. Is if that goes off, then it would cool the entire planet by about 20 degrees, and I would assume that underwater volcanic activity would be increasing at the same time because it usually does. It's tied together, right? So you'd have oceans even warmer than they are today, pumping all of that moisture into the skies that are 20 degrees colder, and it would there would be just snow. The Earth would be like a giant snowball.
 
 [01:19:46] Art Bell:  
 What are the indications now at Yellowstone? What are we seeing? What are the warning signs right now?
@@ -755,7 +755,7 @@ But you're saying everybody within 600 miles of Yellowstone would virtually be k
 That is what scientists believe. Yes.
 
 [01:22:23] Art Bell:  
-I suppose you would have if you get lava going thirty. Did you say thirty miles?
+I suppose you would have if you get lava going thirty. Did you say 30 miles?
 
 [01:22:29] Robert Felix:  
 30 miles. The lava, 30 miles into the sky. Yeah, that's not a typo.
@@ -803,7 +803,7 @@ God.
 It is just. I don't like to think about it because the other problem is I don't see how one could prepare for it. So that one is one that I don't. I'd rather. I sure hope it doesn't happen. I mean that would be a. How do? How would you prepare for that? I don't know. An ice age, I think we can prepare for.
 
 [01:24:18] Art Bell:  
-And you were saying it would drop temperatures worldwide. Did you say twenty degrees?
+And you were saying it would drop temperatures worldwide. Did you say 20 degrees?
 
 [01:24:22] Robert Felix:  
 20 degrees worldwide. Yes, that's and scientists when they've studied now because Toba at 75,000 years ago is easier for them to study, and when Toba erupted, that is what happened, and scientists believe that there were probably a lot of you know a lot of humans on the planet at that time, but that it killed probably all but a few thousand.
@@ -1205,7 +1205,7 @@ Yes,
 Well, when they hear covered with a half mile of ice, this has meaning to them.
 
 [01:53:46] Robert Felix:  
-It was. It was covered by more than a half a mile of ice. The ice extended as far south as Olympia, but 150 miles south of Olympia, and scientists know this from the plants that were growing in the area. 150 miles south of Olympia, it was only about seven degrees colder than it is right now.
+It was. It was covered by more than a half a mile of ice. The ice extended as far south as Olympia, but 150 miles south of Olympia, and scientists know this from the plants that were growing in the area. 150 miles south of Olympia, it was only about 7 degrees colder than it is right now.
 
 [01:54:04] Art Bell:  
 But this is still cold comfort for those in Seattle and the other areas you mentioned. A large number of my listeners.
@@ -1253,7 +1253,7 @@ Yes.
 Well,
 
 [01:58:57] Robert Felix:  
-I think again, I think it has to do with the underwater volcanic activity during the last ice age. The Arctic Ocean had no more ice on it than it has right now, even during the depth of the last ice age. And I believe that has to be. I mean, how do you explain that? How would that have happened during the last ice age when Canada was covered with two miles of ice and the Arctic Ocean had no more ice than now? How would you explain that other than underwater volcanic activity?
+I think again, I think it has to do with the underwater volcanic activity during the last ice age. The Arctic Ocean had no more ice on it than it has right now, even during the depth of the last ice age. And I believe that has to be. I mean, how do you explain that? How would that have happened during the last ice age when Canada was covered with 2 miles of ice and the Arctic Ocean had no more ice than now? How would you explain that other than underwater volcanic activity?
 
 [01:59:28] Art Bell:  
 I don't know.

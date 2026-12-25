@@ -719,7 +719,7 @@ And back towards the Sphinx.
 Yeah. Now, how sure are you that that is there?
 
 [01:17:20] Boris Said:  
-Well, I'm this sure, Art. The radar and the seismic tests indicate a thirty by forty foot chamber about 30 feet below the paws.
+Well, I'm this sure, Art. The radar and the seismic tests indicate a 30 by 40 foot chamber about 30 feet below the paws.
 
 [01:17:30] Art Bell:  
 Right.

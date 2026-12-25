@@ -1035,7 +1035,7 @@ Yes.
 There's an area on America Online where I found some documents about CIA reports on remote viewing. They called it Operation Stargate.
 
 [01:15:02] Art Bell:  
-That's right. It turns out we've spent, I think, $20 million on this over the past twenty years.
+That's right. It turns out we've spent, I think, $20 million on this over the past 20 years.
 
 They did a whole Nightline show on it, and then I did two or three shows on it, so I'm quite familiar with it. Yes.
 

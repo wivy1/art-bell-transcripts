@@ -2662,7 +2662,7 @@ Yeah.
 Shouldn't it be getting cold up there now?
 
 [02:41:07] Caller 27:  
-Well, we've only got maybe 2 inches, 3 inches of snow. About thirty-six degrees.
+Well, we've only got maybe 2 inches, 3 inches of snow. About 36 degrees.
 
 [02:41:12] Art Bell:  
 Real heat wave.

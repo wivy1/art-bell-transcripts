@@ -536,7 +536,7 @@ Of course, our U.S. Defense Department has seriously considered the weapons pote
 How could they not?
 
 [00:46:10] David Kagan:  
-Of course, it's the most obvious aspect of the entire system after energy generation. Now, let's recall what we've got. Ultimately, we will be building an enormous powerhouse satellite, three miles wide, six miles long. Let's take a look at what this structure in space can do to terrestrial population centers on Earth. Now, we know that the ground level, the microwave power intensity will be twenty-three kilowatts per square meter, twenty-three thousand watts per square
+Of course, it's the most obvious aspect of the entire system after energy generation. Now, let's recall what we've got. Ultimately, we will be building an enormous powerhouse satellite, 3 miles wide, 6 miles long. Let's take a look at what this structure in space can do to terrestrial population centers on Earth. Now, we know that the ground level, the microwave power intensity will be twenty-three kilowatts per square meter, twenty-three thousand watts per square
 
 [00:46:51] Art Bell:  
 Meter. Per square meter, holy mackerel. We

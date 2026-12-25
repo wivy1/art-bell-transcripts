@@ -113,7 +113,7 @@ Yeah. Because basically, I hooked it straight to the fuse box. The line coming i
 Well, we'll get to that moment. But I mean, how big were the electrodes on this one?
 
 [00:08:05] Mike Marcum:  
-I use these three eight three eighth inch thick metal rods that are about about six feet long.
+I use these three eight three eighth inch thick metal rods that are about about 6 feet long.
 
 [00:08:11] Art Bell:  
 6 feet long.

@@ -1658,7 +1658,7 @@ This is the reality that I'd like to see. If that is true, as far as my how peop
 I share that view in general. All right, let's take some more calls. See what we get. First time caller line. You're on the air with Mark Hazlewood. Hello.
 
 [01:57:21] Caller 6 (Michael):  
-Hello. My name is Michael from Portland, Oregon, and I've waited 40 years for this show.
+Hello. My name is Michael from Merlin, Oregon, and I've waited 40 years for this show.
 
 [01:57:26] Art Bell:  
 Really?

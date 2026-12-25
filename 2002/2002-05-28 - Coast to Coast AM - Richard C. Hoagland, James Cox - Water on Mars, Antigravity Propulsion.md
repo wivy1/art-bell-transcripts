@@ -23,7 +23,7 @@ Is indicated by the deep blue colors on the map, which show a low intensity of t
 Got it.
 
 [00:00:47] Richard C. Hoagland:  
-The deep blue areas in the polar regions are believed to contain up to 50% water ice in the upper one meter, three feet of soil.
+The deep blue areas in the polar regions are believed to contain up to 50% water ice in the upper one meter, 3 feet of soil.
 
 [00:00:57] Art Bell:  
 3 feet of soil
@@ -896,7 +896,7 @@ Yes, the force builds up quite rapidly with speed. It's if you double the RPM, t
 All right. How far out? Just so my mind can try and grasp this, are these lead weights swinging?
 
 [00:45:22] James Cox:  
-The radius is about three inches.
+The radius is about 3 inches.
 
 [00:45:24] Art Bell:  
 Only about 3 inches.
@@ -1025,7 +1025,7 @@ Well, at least I'm glad that it's not 55, James.
 They would have trouble ticketing me because they would be on the ground.
 
 [00:50:02] Art Bell:  
-So speedy could you could probably get away with speedy. Well, a person almost has to believe if what you're telling us is true. I mean, you said you reduced 150 pound weight by sixty pounds,
+So speedy could you could probably get away with speedy. Well, a person almost has to believe if what you're telling us is true. I mean, you said you reduced 150 pound weight by 60 pounds,
 
 [00:50:15] James Cox:  
 Almost 50%,
@@ -2447,7 +2447,7 @@ You vector it off from the vertical, and it will produce a lateral horizontal th
 Right. Okay. So, so obviously, when it's refined more, then will work more like similar to like a Harrier jump jet,
 
 [02:03:48] James Cox:  
-Pretty much, but with a much much better performance. Wow! The thing that produces the fifty pounds of lift per horsepower.
+Pretty much, but with a much much better performance. Wow! The thing that produces the 50 pounds of lift per horsepower.
 
 [02:03:56] Caller 1 (Ross):  
 Oh, that's incredible!

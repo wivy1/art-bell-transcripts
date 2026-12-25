@@ -116,7 +116,7 @@ How far away?
 Approximately 5 miles.
 
 [00:16:59] Art Bell:  
-Five miles away. Sure.
+5 miles away. Sure.
 
 [00:17:00] Caller 2:  
 And all of a sudden, I started having. I was like I said, I was devastated. All of a sudden, I started having these dreams about this cat being in a box in the storeroom in the back of my house, the one that I vacated.

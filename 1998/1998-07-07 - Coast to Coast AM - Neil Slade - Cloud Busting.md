@@ -104,7 +104,7 @@ Very cool.
 No, it's not.
 
 [00:15:30] Art Bell:  
-Oh, it's very cool. Maybe not by Regina, Saskatchewan standards, but by a hundred and six degree Fahrenheit temperatures, it's really cool. Now, to get to a hundred and six, you'd be what forty-one, forty-two degrees centigrade.
+Oh, it's very cool. Maybe not by Regina, Saskatchewan standards, but by a hundred and six degree Fahrenheit temperatures, it's really cool. Now, to get to a hundred and six, you'd be what 41, 42 degrees centigrade.
 
 [00:15:43] Caller 2:  
 And I wouldn't even know. We don't even learn that in school anymore. What do you?
@@ -2489,7 +2489,7 @@ Yeah. Well, you know, Lingo's Brain Lab was about. You ever go to Black Hawk?
 Yeah, I used to work up there.
 
 [02:51:36] Neil Slade:  
-Yeah. Well, Lingo's Brain Lab was located about 10 miles outside of Black Hawk, but at ten thousand feet altitude, so he was. So the brain lab was pretty close to a, right in between Golden and Black Hawk there.
+Yeah. Well, Lingo's Brain Lab was located about 10 miles outside of Black Hawk, but at 10,000 feet altitude, so he was. So the brain lab was pretty close to a, right in between Golden and Black Hawk there.
 
 [02:51:54] Caller 19 (Kevin):  
 Wow, that's interesting. Right next door to me. Yeah. But all right, I've been listening to you for about two weeks and I can't stop. I've been out every night listening to you.

@@ -590,7 +590,7 @@ Of course, there's no neighborhoods or houses anywhere.
 Right.
 
 [00:31:04] Caller 5:  
-Excuse me, kind of cold. We dug for approximately six feet into the ground with the trenches. They went on for about two miles up the hill.
+Excuse me, kind of cold. We dug for approximately 6 feet into the ground with the trenches. They went on for about 2 miles up the hill.
 
 [00:31:17] Art Bell:  
 Yes,
@@ -1859,7 +1859,7 @@ So I gave him the keys. They opened the car, opened the trunk, 15 pounds of mari
 15 pounds.
 
 [01:19:53] Leland Gregory:  
-Fifteen pounds. So they put him in the back seat of the patrol car, and of course, the patrol car is mic'd, and he starts thinking about what he did, and it's just five minutes of him screaming and.
+15 pounds. So they put him in the back seat of the patrol car, and of course, the patrol car is mic'd, and he starts thinking about what he did, and it's just five minutes of him screaming and.
 
 [01:20:04] Art Bell:  
 Actually, actually, Leland, you know what? You did send that.

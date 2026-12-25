@@ -1361,7 +1361,7 @@ Well, the problem is the government exists to take taxpayer money and spend a lo
 How many billions of dollars, Richard?
 
 [01:16:46] Richard C. Hoagland:  
-If you had someone with cost-cutting ideas that wanted to do it and not make a lot of money on it, it could be done for probably Apollo. In terms of cost in dollars, the same percentage of the GNP as Apollo, which was twenty billion dollars back in 1969.
+If you had someone with cost-cutting ideas that wanted to do it and not make a lot of money on it, it could be done for probably Apollo. In terms of cost in dollars, the same percentage of the GNP as Apollo, which was $20 billion back in 1969.
 
 [01:17:04] Art Bell:  
 And in today's dollars,

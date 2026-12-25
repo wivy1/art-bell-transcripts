@@ -248,7 +248,7 @@ Oh, I know it's unbelievable. Well, to see it cool off. This is the coolest, I t
 Well, we're really burning up at this time of year out here, and as summer began very late, and it's ending very early.
 
 [00:25:11] Merle Haggard:  
-It's like we've vibrated out of our correct orbit. You know, they say the atomic clock is off something like 11 hours in the last ten years due to that vibration. That we've got to go on here.
+It's like we've vibrated out of our correct orbit. You know, they say the atomic clock is off something like 11 hours in the last 10 years due to that vibration. That we've got to go on here.
 
 [00:25:26] Art Bell:  
 Well, there's something happening. There's no question. I'm just talk show host. You know, I wrote a book about it called The Quickening, and

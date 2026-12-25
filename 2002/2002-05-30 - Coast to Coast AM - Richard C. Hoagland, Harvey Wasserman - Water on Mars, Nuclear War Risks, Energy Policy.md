@@ -2198,8 +2198,8 @@ All right. Listen, both of you, hold on. I'll bring this caller back in a moment
 [02:21:31] Art Bell:  
 My guest is the Senior Advisor to Greenpeace, Harvey Wasserman. We're talking about energy and things nuclear, both the plants we have cooking across the country right now, and world tensions and the possibility of war. And it's a strange world we live in today, isn't it? Well, Harvey, I suppose you run into a lot of this, but somebody fast blast me here. Patrick says, "Tell Mister Greenpeace that spotted owls make great fossil fuel." You run into that a lot, do you?
 
-[02:22:21] Harvey Wasserman:  
-That's nice. Well, you know, tell him that tax paper makes good rolling paper.
+[02:22:20] Harvey Wasserman:  
+That's cute. That's nice. Well, you know, tell him that tax paper makes good rolling paper.
 
 [02:22:25] Art Bell:  
 Caller, you're on the line with Harvey. Hello.

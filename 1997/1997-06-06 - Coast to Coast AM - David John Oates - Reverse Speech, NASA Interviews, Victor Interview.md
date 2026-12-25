@@ -980,7 +980,7 @@ That's obviously a very good question, and there is you know, and obviously like
 Well, that's one. That's one good test. I mean, if you're doing this with students in the room, then do do you find that they begin hearing things that you miss because of a bias?
 
 [01:35:15] David John Oates:  
-That is true. And in point of fact, the reason why I did the face on Mars in front of the class, this particular section, because I found three or four reversals when I did it myself that were shocking to me, and I did it in front of class to get another opinion to find more. And in point of fact, we found about twenty more. And you know, it's impossible for one person to hear them all, quite frankly. Sure. I've been doing it for fourteen years, and I missed 70% of the most significant reversals on the NASA tape.
+That is true. And in point of fact, the reason why I did the face on Mars in front of the class, this particular section, because I found three or four reversals when I did it myself that were shocking to me, and I did it in front of class to get another opinion to find more. And in point of fact, we found about twenty more. And you know, it's impossible for one person to hear them all, quite frankly. Sure. I've been doing it for 14 years, and I missed 70% of the most significant reversals on the NASA tape.
 
 [01:35:49] Art Bell:  
 All right. Well, please continue. Okay.
