@@ -653,7 +653,7 @@ Really? And did you get the name of the group?
 No, I didn't.
 
 [00:47:44] Art Bell:  
-Oh, huh. Well, I'll look around for it. It's somewhere on here, and when I get it, I'll I'll put it up. I should know it. You know, they're they're a group that follows the show, and so it'd be pretty cool that that you'll do that, and I appreciate you're doing that. They are an Art Bell group, so that's very nice. So anyway, when people meet you, people on the street, people who don't know you, and then find out about you, and since you're out of the broom closet, they do find out about you, I guess. If I were to casually begin reading about you on the internet, would I learn you're a witch?
+Oh, huh. Well, I'll look around for it. It's somewhere on here, and when I get it, I'll I'll put it up. I should know it. You know, they're a group that follows the show, and so it'd be pretty cool that you'll do that, and I appreciate you're doing that. They are an Art Bell group, so that's very nice. So anyway, when people meet you, people on the street, people who don't know you, and then find out about you, and since you're out of the broom closet, they do find out about you, I guess. If I were to casually begin reading about you on the internet, would I learn you're a witch?
 
 [00:48:26] Debbie Anderson:  
 I'm trying to think. Certainly, it's

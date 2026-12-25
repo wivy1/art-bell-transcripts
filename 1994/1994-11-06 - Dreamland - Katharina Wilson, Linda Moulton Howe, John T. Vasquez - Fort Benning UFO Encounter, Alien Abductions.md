@@ -1587,7 +1587,7 @@ I want to- before the show ends, I want to be able to give out my address.
 By all means, go ahead and do it now.
 
 [02:00:11] Katharina Wilson:  
-Yeah, let me do that. If anybody is interested in in the book and you want an autographed copy, of course you can get it Barnes and Noble's at Christmas. It should be available. But it's Puzzle Publishing, and it's P.O. Box 230023, and that's Portland, Oregon, and the zip code is 97281-0023, and post paid. The book's $26.95, and I'll be happy to sign it for you. Also, if you have any questions or comments, please feel free to write.
+Yeah, let me do that. If anybody is interested in the book and you want an autographed copy, of course you can get it Barnes and Noble's at Christmas. It should be available. But it's Puzzle Publishing, and it's P.O. Box 230023, and that's Portland, Oregon, and the zip code is 97281-0023, and post paid. The book's $26.95, and I'll be happy to sign it for you. Also, if you have any questions or comments, please feel free to write.
 
 [02:00:47] Art Bell:  
 Okay, give the address again, please.
