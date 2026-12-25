@@ -2675,14 +2675,14 @@ Take good care.
 [03:09:00] Art Bell:  
 You take care. People never like where they are. It was an epidemic disease in military service. I used to laugh at it. I I loved where I was. I loved even Amarillo. I loved Amarillo Air Force Base, man. I had a blast. I had fun on Okinawa. I always found a reason to enjoy where I was, and there are so many people that never ever like where they are, never, and it never occurs to them that the grass really is not greener, and so they jump, and and then they discover, well, gee, I thought Reno was boring, or I thought Las Vegas was boring. These are not boring towns. They really aren't. It's all a matter of perspective, and there's a lot to do, believe me. I I don't know a lot about Reno, but I know a lot about Las Vegas. And let me tell you, there is a lot to do. First time caller line, you're on the air.
 
-[03:10:02] Caller 42:  
+[03:10:02] Art Bell:  
 Hi.
 
-[03:10:04] Art Bell:  
-Hi,
+[03:10:04] Caller 42:  
+Hi, Art.
 
-[03:10:05] Caller 42:  
-Art. Hi.
+[03:10:05] Art Bell:  
+Hi.
 
 [03:10:05] Unknown Speaker 9:  
 Hi.
