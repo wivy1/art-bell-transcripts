@@ -1297,7 +1297,13 @@ Hello.
 Hello.
 
 [02:03:09] Caller 22 (Garrett):  
-Hi. Hi. This is Garrett from San Francisco.
+Hi.
+
+[02:03:09] Art Bell:  
+Hi.
+
+[02:03:10] Caller 22 (Garrett):  
+This is Garrett from San Francisco.
 
 [02:03:11] Art Bell:  
 Hey, Garrett.

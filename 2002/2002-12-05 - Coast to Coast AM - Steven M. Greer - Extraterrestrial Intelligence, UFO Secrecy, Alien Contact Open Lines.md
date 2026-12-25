@@ -426,10 +426,10 @@ Yeah.
 And I got on home. My parents were worried. Apparently, I was really late. But nobody had bothered to stop and call the cops and tell them that I was laying there on in the road in the alley, whatever. This all just continually happened with no interference. Later on, I began to feel this sense of rejection, like you know, oh pity the poor guy, he doesn't qualify. It took me 30 years later to realize that an apparent possible rejection was my potential for diabetes.
 
 [00:32:42] Art Bell:  
-Oh, oh. Well, okay. I appreciate your call and I appreciate that answer. But reject the problem is, you see, rejection for what? You're not a good candidate because you have diabetes. Well, fine. Can understand that specimens-is that a bad word? Specimens have got to be healthy. I mean, even the army checks you out and gives you a physical and a mental examination before they take you, right? But you see, the injection of the word "specimens" connotates the vision of medical experimentation upon a human being, and that I don't know if that's a positive thing from our point of view. West of the Rockies, you are on the air.
+Oh, oh. Well, okay. I appreciate your call and I appreciate that answer. But reject the problem is, you see, rejection for what? You're not a good candidate because you have diabetes. Well, fine. Can understand that specimens-is that a bad word? Specimens have got to be healthy. I mean, even the army checks you out and gives you a physical and a mental examination before they take you, right? But you see, the injection of the word "specimens" connotates the vision of medical experimentation upon a human being, and that I don't know if that's a positive thing from our point of view. West of the Rockies, you are on the air. Hello.
 
 [00:33:33] Caller 6:  
-Hello. Hello.
+Hello.
 
 [00:33:34] Art Bell:  
 Yes, hello.

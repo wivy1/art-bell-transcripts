@@ -17,7 +17,13 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Headed through the night like a freight train. How y'all doing? We'll be right back with open lines. All right, here we go. Open lines. Anything you want to talk about is absolutely fair game. And so away we go. A wildcard line. You're on the air. Good morning.
 
 [00:22:12] Caller 1 (Chris):  
-Hi. Hi. My name's Chris.
+Hi.
+
+[00:22:13] Art Bell:  
+Hi.
+
+[00:22:14] Caller 1 (Chris):  
+My name's Chris.
 
 [00:22:15] Art Bell:  
 Yes, Chris. Where are you?

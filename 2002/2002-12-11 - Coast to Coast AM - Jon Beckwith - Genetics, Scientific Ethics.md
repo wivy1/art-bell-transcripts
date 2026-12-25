@@ -14,7 +14,13 @@ Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East 
 Top of the morning, everybody. We're about to go to open lines here in a moment. Just one brief note. This was really interesting. Came in earlier today. A pact would allow U.S. troops into Canada during an emergency. U.S. troops could find themselves on Canadian territory, helping police and firefighters deal with emergencies under a new pact signed by both countries. Listen to this: the new accord says soldiers from either country, either country could cross a border, but would then be under the command of the host country. Defense Minister John McCallum said the pact recognizes that threats such as those posed by terrorists or perhaps biological weapons don't recognize international borders, and continues a long tradition of Canada-U.S. cooperation in dealing with common threats. So one way or the other, either Canadian troops here or American troops there, if conditions would warrant. That's kind of weird to think about. In a moment, we go to the line. Into the night we plunge with open lines. Here we go. First time caller line, you're on the air. Hi.
 
 [00:22:44] Caller 1 (Burl):  
-Hello. Hello. Name is Burl. I'm in Santa Cruz area.
+Hello.
+
+[00:22:46] Art Bell:  
+Hello.
+
+[00:22:47] Caller 1 (Burl):  
+Name is Burl. I'm in Santa Cruz area.
 
 [00:22:49] Art Bell:  
 Yes, sir. How you doing?

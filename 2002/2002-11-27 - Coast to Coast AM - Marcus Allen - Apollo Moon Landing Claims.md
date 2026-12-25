@@ -122,10 +122,10 @@ Yeah, we've got the doctor cloning in Italy. We've got these scientists making n
 That's right. Yeah, we may have you know interesting things going on, but as long as we're ahead of the other guy, that's all right.
 
 [00:27:02] Art Bell:  
-Yeah, that's right. Thank you. We've got to stay ahead of the Iraqis, right, and the Russians, I guess, and the Chinese, and whoever might do something like this. I really liked Charlie's question here. Life created in a petri dish. He thinks of the entire earth as a petri dish, and all of us as little creations, right? And that we were hobbled so that we wouldn't go traipsing about escaping. How do you hobble us? Well, you take away all the air. That's pretty good, right? After you go up so far, there's no more air, and maybe the good Lord wasn't thinking about rocket ships when he hobbled us. I don't know. Interesting stuff, Charlie. East of the Rockies, you're on the air.
+Yeah, that's right. Thank you. We've got to stay ahead of the Iraqis, right, and the Russians, I guess, and the Chinese, and whoever might do something like this. I really liked Charlie's question here. Life created in a petri dish. He thinks of the entire earth as a petri dish, and all of us as little creations, right? And that we were hobbled so that we wouldn't go traipsing about escaping. How do you hobble us? Well, you take away all the air. That's pretty good, right? After you go up so far, there's no more air, and maybe the good Lord wasn't thinking about rocket ships when he hobbled us. I don't know. Interesting stuff, Charlie. East of the Rockies, you're on the air. Hello.
 
 [00:27:54] Caller 2:  
-Hello. Hello.
+Hello.
 
 [00:27:54] Art Bell:  
 Hello.

@@ -1735,7 +1735,13 @@ Yeah.
 Okay. All right. Thank you very much. Wildcard line, you're on the air with Ray Alden. Hello.
 
 [02:10:29] Caller 2:  
-Hi there. Hello. I'm calling from. Hello.
+Hi there.
+
+[02:10:30] Art Bell:  
+Hello.
+
+[02:10:30] Caller 2:  
+I'm calling from. Hello.
 
 [02:10:32] Art Bell:  
 Yes, sir.

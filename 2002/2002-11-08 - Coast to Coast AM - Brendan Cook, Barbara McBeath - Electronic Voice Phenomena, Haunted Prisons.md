@@ -110,10 +110,10 @@ Thank you.
 Enjoyed it, and I appreciate everything you've done.
 
 [00:19:07] Art Bell:  
-All right, take care. Plug time. KNYE 95.1 in Pahrump. That's what he came out and found. Out here in the middle of the desert, it is truly beautiful and quiet, and it's a great place. Wildcard line, you're on the air.
+All right, take care. Plug time. KNYE 95.1 in Pahrump. That's what he came out and found. Out here in the middle of the desert, it is truly beautiful and quiet, and it's a great place. Wildcard line, you're on the air. Hello.
 
-[00:19:21] Caller 3:  
-Hello. Hello.
+[00:19:22] Caller 3:  
+Hello.
 
 [00:19:23] Art Bell:  
 Hello there. All right. Number one, turn your radio off.

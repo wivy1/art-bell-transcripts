@@ -2270,7 +2270,13 @@ Exactly like don't do that.
 That's right. Don't do that. It's exactly right. West of the Rockies, you're on the air with Sylvia Browne. Good morning.
 
 [02:39:13] Caller 12 (Brad):  
-Hello. Hello. Yeah, this is Brad in Northern California.
+Hello.
+
+[02:39:13] Art Bell:  
+Hello.
+
+[02:39:14] Caller 12 (Brad):  
+Yeah, this is Brad in Northern California.
 
 [02:39:16] Art Bell:  
 Hi, Brad.

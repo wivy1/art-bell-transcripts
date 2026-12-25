@@ -1571,10 +1571,10 @@ Okay.
 Thank you.
 
 [02:46:05] Art Bell:  
-Take care. Let's just keep moving. Wildcard line, you're on the air with Doctor Mayewski.
+Take care. Let's just keep moving. Wildcard line, you're on the air with Doctor Mayewski. Hi.
 
 [02:46:11] Caller 6:  
-Hi. Hello. Is this me? I forgot which line I called on.
+Hello. Is this me? I forgot which line I called on.
 
 [02:46:14] Art Bell:  
 Well, only you would know that for certain, but it sounds like you, yes.
