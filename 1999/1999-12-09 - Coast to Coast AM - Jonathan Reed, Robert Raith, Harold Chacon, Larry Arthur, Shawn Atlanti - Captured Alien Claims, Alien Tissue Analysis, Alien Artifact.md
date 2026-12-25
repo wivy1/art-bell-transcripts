@@ -3219,7 +3219,13 @@ Yeah, we've got the negatives up there for you to look at, for what it's worth, 
 Absolutely. Remember that Ed Dames is a human being, like anyone else, and is entitled to make mistakes.
 
 [03:33:25] Art Bell:  
-That's right, and he admits that a certain percentage of what he does is a mistake. I forget ten percent. Ten percent, depending on how many remote viewers are used. West of the Rockies, we're short on time. You're on the air. Hi.
+That's right, and he admits that a certain percentage of what he does is a mistake. I forget 10%.
+
+[03:33:34] Robert Raith:  
+10%.
+
+[03:33:35] Art Bell:  
+Depending on how many remote viewers are used. West of the Rockies, we're short on time. You're on the air. Hi.
 
 [03:33:40] Caller 11 (Robert):  
 Yes, sir, Mr. Bell.

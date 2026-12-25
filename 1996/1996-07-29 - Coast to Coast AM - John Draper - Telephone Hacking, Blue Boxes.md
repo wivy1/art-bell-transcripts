@@ -3679,10 +3679,10 @@ I haven't really heard of this.
 I wouldn't be surprised.
 
 [02:32:12] Art Bell:  
-I know about something you don't, then. I wouldn't know. I
+I know about something you don't, then.
 
-[02:32:14] Caller 25 (Mike):  
-Star.
+[02:32:14] John Draper:  
+I wouldn't- no, I said I wouldn't be surprised.
 
 [02:32:17] Art Bell:  
 Yeah, there is such a thing. West of the Rockies, you're on the air with Captain Crunch. Hello.

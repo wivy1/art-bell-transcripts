@@ -698,10 +698,13 @@ And
 There's an undertone, an undercurrent to all that's going on, things are being manipulated. As you know well, with the weather, it's strange.
 
 [00:48:06] Art Bell:  
-Weather
+The weather's changing?
 
-[00:48:07] Art Bell:  
-Is changing. It's changing. You know, that's not an argument, a point to be argued anymore. As far as I'm concerned, the threshold of the obvious has been passed. On that one, I think everybody knows we're in the middle of a climate change of some sort.
+[00:48:08] Kathleen A. Keating:  
+It's changing.
+
+[00:48:08] Art Bell:  
+You know, that's not an argument, a point to be argued anymore. As far as I'm concerned, the threshold of the obvious has been passed. On that one, I think everybody knows we're in the middle of a climate change of some sort.
 
 [00:48:20] Kathleen A. Keating:  
 We are, and I think we're in for a political change as well. I think that the powers that be are really coming together. I think we're seeing things. We can feel things changing. We can we can just see the signs that something is not normal. I don't know if you've noticed that sunlight doesn't look the same. Have you noticed that? I mean, the light is different.
@@ -3142,10 +3145,7 @@ But I was my first exposure to Christianity was at an early age, and and a parti
 And I was taught in that particular form of Christianity that the Pope was the Antichrist. I'm sure this is not not new to you. I no longer have that that feeling or belief, but I'm just saying that because I think that Christianity is its own worst enemy, and that it's really not so much a separate, full-blown, standalone, no pre-history kind of a thing as it is just a heresy of Judaism. Because this God that's going to be doing all of these terrible things to people that are foolish enough to have backslidden or to have doubted or to have failed to turn on a TV and be saved, you know, that was that was the God of Abraham, who was just like the a Jewish tribal war god.
 
 [02:59:15] Art Bell:  
-And you think he's changed? He's a different
-
-[02:59:17] Art Bell:  
-God.
+And you think he's changed? He's a different God today?
 
 [02:59:18] Caller 16 (Bill):  
 No, I I believe that because of the fact that what we call Christianity became accepted by then the largest single empire in the world, the Roman Empire, that this one particular heretical sect gained in popularity and exposure and control and power. It had the impetus of the biggest empire in the world at that time behind it, and consequently it has spread so far and so wide that it it has become a self-fulfilling prophecy. I mean, Christians deserve hell for much of what Christianity has undoubtedly and undeniably done in its own name.

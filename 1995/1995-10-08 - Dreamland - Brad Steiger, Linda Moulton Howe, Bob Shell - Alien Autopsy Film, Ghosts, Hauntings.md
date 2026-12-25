@@ -712,7 +712,13 @@ So you're really, I mean, talk about pressure. So I sent the subject to the host
 They challenged us then on another show, and they had experts in the audience to go back to Lincoln's Gettysburg Address, to send our subject back there and describe, and there are a number of Lincoln scholars, so any detail. Well, our subject came up with several details.
 
 [00:55:42] Art Bell:  
-Incredible. Again, we're at the bottom of the hour, but it brings up again the question: Who's the ghost? Exactly. Maybe we are. Thanks, Brad. Stay right there.
+Incredible. Again, we're at the bottom of the hour, but it brings up again the question: Who's the ghost?
+
+[00:55:46] Brad Steiger:  
+Exactly.
+
+[00:55:47] Art Bell:  
+Maybe we are. Thanks, Brad. Stay right there.
 
 [00:56:20] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

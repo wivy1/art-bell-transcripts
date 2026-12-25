@@ -175,10 +175,16 @@ That pulsated around the edges like a wave. And so that's my story. I witnessed 
 [00:26:56] Art Bell:  
 And I don't know. All I can say, as we say to everybody else, is welcome to the club. You know, who knows what you saw? Who knows what it was? All I know is that these things are appearing to millions and millions and millions of people around the world. Millions of Americans. We could sit here taking "Guess what I saw, Art" calls for you know that as long as I could sit on the air and take calls. And so there's nobody that's going to tell me that there's not something going on. I don't know what it is. I don't know who knows about it, what their intent is, or any of the rest of it. I just know it really is going on, and that's what propels interest in this topic and keeps it going. Just it's really amazing.
 
-West of the Rockies, you are on the air. Hello,
+West of the Rockies, you are on the air. Hello.
 
 [00:27:48] Caller 3 (Tom):  
-Art Bell. Yes, sir. This is Tom in western Colorado, sir. You cannot understand. You don't have any idea what an honor it is for me to be speaking to you tonight.
+Art Bell.
+
+[00:27:49] Art Bell:  
+Yes, sir.
+
+[00:27:50] Caller 3 (Tom):  
+This is Tom in western Colorado, sir. You cannot understand. You don't have any idea what an honor it is for me to be speaking to you tonight.
 
 [00:27:59] Art Bell:  
 Glad to have you on the air, Tom. What's up?

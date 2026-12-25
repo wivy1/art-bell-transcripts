@@ -586,13 +586,13 @@ Professor, we're at a break point. I'm sorry. Oh, okay, sure. And when we come b
 [01:15:25] Leo Ashcraft:  
 Dark matter news. I'm Leo Ashcroft. Adam Partridge auctioneers in Liverpool announced in September that the equivalent of ten thousand dollars would be the starting bid on a two-pound mass of whale vomit that had hardened into a chunk by aging in the ocean waters. It was picked up by a beachcomber in Wales. BBC News reported that a six-pound hunk was once sold for the equivalent of one hundred and fifty thousand dollars. When aged, the putrid waste product turns waxy and sweet-smelling and proves valuable to high-end perfume houses. It seems aluminum foil is making a comeback. City officials in Tarpon Springs, Florida, scrambled in May to find an ordinance that artist Piotr Janowski might have violated when he covered two palm trees and then three sides of his rented homes in heavy-duty aluminum foil. This much to the consternation of neighbors. Janowski is a graduate of the School of the Art Institute in Chicago, and his work has been shown in the city's Polish Museum of America. And then the National Forest Service announced success in fire retardation by using tinfoil to protectively seal a remote structure near an Idaho wildfire with multi ply foil, and then there's Arthur Brown, age 78, also successful in having kept his house in Hermitage, Pennsylvania, free of aliens by sealing it in foil. Although his neighbors gripped about that much in September, citing falling property values. Enthusiasts on the prowl for the elusive Bigfoot caught a rare glimpse at another creature thought by conservationists to have been lost forever to extinction. The Bluff Creek Project, a group of Bigfoot hunters, laid out camera traps around Bluff Creek, the site of the famous Patterson-Gimlin film. They did so in an attempt to capture a clearer image of a Sasquatch once and for all. Instead, what they found was another seemingly elusive creature, the Humboldt Martin. You can catch a glimpse of it for yourself at `darkmatternews.com`. Hey, we're looking for writers. Do you have what it takes? Are you interested in the paranormal and news of the weird? Dark Matter News is looking for your talented talents. We're looking for writers like you to join the ranks of the staff here at Dark Matter News. You can become a writer easy. Just go to `darkmatternews.com`, click the appropriate link. We'll do the rest. YouTube user Michael Thomas brings us a video containing what appears to be mysterious lights in a triangular formation in the parking lot of a Best Buy and a Target in Concord, New Hampshire. The eyewitness report says the video was taken at 7:07 p.m. on September 25, 2015.
 
-[01:18:00] Michael Thomas:  
+[01:18:00] Michael Thomas (recording):  
 What is that? Because there's nothing shining on my lens now. The other one's the other one is gone. What the heck is that? Yeah, it's moving. It's above the clouds, but you can't see it with unless people look.
 
 [01:18:14] Leo Ashcraft:  
 Skeptics would be quick to point out that the fact that numerous purported UFO sightings are attributable to mylar balloons, but according to Michael, this doesn't look to be the case.
 
-[01:18:24] Michael Thomas:  
+[01:18:24] Michael Thomas (recording):  
 Oh wow, it's changing shape. It's funny because it looks almost like balloons, but when I look away from my screen, there's nothing there.
 
 [01:18:33] Leo Ashcraft:  
@@ -1072,13 +1072,13 @@ Would we really be looking at North Korea the way we do and providing food and o
 [02:06:38] Leo Ashcraft:  
 Dark matter news. I'm Leo Ashcroft. Edward Snowden, the fugitive who exposed the mass surveillance practices at the National Security Agency is now on Twitter, and he already has more followers on the social network than the NSA. His account, which has been verified by Twitter as authentic, isn't hard to find. It's at sign Snowden. His attorney, Ben Wisner of the American Civil Liberties Union, confirmed to the Los Angeles Times that Snowden himself controls the account. Snowden gained almost three hundred thousand followers in less than two hours after he tweeted his first message Tuesday morning, a cheeky swipe at his former employer, the NSA, whose account only has seventy-six thousand followers. A new examination of King Tut's tomb has provided evidence of two hidden rooms. They say that scratching and markings on both the northern and western walls are similar to those found by Howard Carter on the entrance gate of King Tut's tomb. Carter discovered the treasure-packed burial in 1922. This indicates that the western and northern walls of Tutankhamun's tomb could hide two burial chambers. The investigation follows a similar claim by Nicholas Reeves, a British Egyptologist at the University of Arizona. Last month, he published a paper arguing that the high-resolution images of the tomb's walls show distinct linear traces pointing to the presence of two still unexplored chambers. He speculates that one such chamber contains the remains and possibly the intact grave goods from Queen Nefertiti. The results of the radar scans will be announced on November 4th. The same day, Tutankhamun's tomb was discovered. YouTube user Michael Thomas brings us a video containing what appears to be mysterious lights in a triangular formation in the parking lot of a Best Buy and a Target in Concord, New Hampshire. The Eyewitness Report says the video was taken at 7:07 p.m. on September 25, 2015.
 
-[02:08:33] Michael Thomas:  
+[02:08:33] Michael Thomas (recording):  
 What is that? Because there's nothing shining on my lens now. The other one is gone. What the heck is that? Yeah, it's moving. It's above the clouds, but you can't see it with unless people look.
 
 [02:08:46] Leo Ashcraft:  
 Skeptics would be quick to point out that the fact that numerous purported UFO sightings are attributable to mylar balloons, but according to Michael, this doesn't look to be the case.
 
-[02:08:57] Michael Thomas:  
+[02:08:57] Michael Thomas (recording):  
 Oh wow! It's changing shape. It's funny because it looks almost like balloons, but when I look away from my screen, there's nothing there.
 
 [02:09:06] Leo Ashcraft:  

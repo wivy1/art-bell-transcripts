@@ -3265,16 +3265,16 @@ Yeah, I know. Well, you know, I looked at labels on several different brands of 
 Look out! Look out for the ‘and’.
 
 [03:16:18] Caller 38 (Don):  
-Yeah, and I, I always assumed that was body parts of herbivores. Oh
+Yeah, and I, I always assumed that was body parts of herbivores.
 
 [03:16:23] Art Bell:  
-yeah.
+Oh yeah.
 
 [03:16:23] Caller 38 (Don):  
-Yeah.
+I always thought that.
 
 [03:16:24] Art Bell:  
-Well, you know about assume.
+Yeah. Well, you know about assume.
 
 [03:16:27] Caller 38 (Don):  
 Yeah. Well, the price I'm paying, I think I deserve better.

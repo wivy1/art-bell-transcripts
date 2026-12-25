@@ -229,7 +229,13 @@ Relatively, it's hard to make the transfer of money to you know
 The future currency,
 
 [00:25:33] Caller 3:  
-Right? But basically, I only have one chance in my lifetime for the amount of money I have. This is it.
+Right? But basically, I only have one chance in my lifetime for the amount of money I have.
+
+[00:25:38] Art Bell:  
+Mm-hmm.
+
+[00:25:39] Caller 3:  
+This is it.
 
 [00:25:40] Art Bell:  
 Well, have a great
@@ -237,23 +243,17 @@ Well, have a great
 [00:25:42] Caller 3:  
 Sorry.
 
-[00:25:43] Unknown Speaker 1:  
-Yeah,
-
-[00:25:43] Caller 3:  
-That's better.
-
-[00:25:44] Art Bell:  
-All right, have a great time in two thousand and four. Is all I can say.
+[00:25:43] Art Bell:  
+Yeah, that's better. All right, have a great time in two thousand and four. Is all I can say.
 
 [00:25:46] Caller 3:  
 Oh, I am definitely one of the coolest things is driving the gas powered car. This thing in the world. I mean, I understand the damage they do and how dangerous and everything, but
 
 [00:25:58] Art Bell:  
-But
+But they're fun.
 
 [00:25:59] Caller 3:  
-They're get out on the road and be able to...
+Get out on the road and be able to...
 
 [00:26:00] Art Bell:  
 All that power. That power is fun, isn't it?
@@ -1601,8 +1601,8 @@ What do you think about that?
 [01:51:34] David Darling:  
 Well, we've only got ourselves to go off, really. But if you look at us, you know, we're the products of four billion years of live and let die evolution, right?
 
-[01:51:43] Unknown Speaker 2:  
-Oh,
+[01:51:43] Art Bell:  
+Oh, yes.
 
 [01:51:43] David Darling:  
 You haven't survived by always being nice.

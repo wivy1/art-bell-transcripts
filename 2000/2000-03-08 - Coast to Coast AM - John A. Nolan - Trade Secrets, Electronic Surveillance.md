@@ -631,19 +631,28 @@ Oh, fine. So we share we share this lack of privacy with the rest of the world, 
 Yeah, effectively. But I guess that the real issue is, are you waiting for the the jackboot of fascism to come down on our individual necks here in the United States?
 
 [00:48:37] Art Bell:  
-Yeah, that some people would ask that question.
+Yeah, that some people would ask that question. Sure.
 
-[00:48:39] Unknown Speaker 1:  
-Yeah,
-
-[00:48:40] John A. Nolan:  
-Exactly. And you know, I I read something just the other day. It was a quote of some of a German professor was visiting in the United States, and he was giving a speech in New York, and he talked about the the black cloud of fascism is descending upon the United States. And I think it was somebody like Moynihan pointed out that, yeah, while Europeans very often see the black cloud of fascism floating over the United States, it always seems to come to roost in Europe. However, and
+[00:48:39] John A. Nolan:  
+Yeah, exactly. And you know, I I read something just the other day. It was a quote of some of a German professor was visiting in the United States, and he was giving a speech in New York, and he talked about the the black cloud of fascism is descending upon the United States. And I think it was somebody like Moynihan pointed out that, yeah, while Europeans very often see the black cloud of fascism floating over the United States, it always seems to come to roost in Europe. However, and
 
 [00:49:17] Art Bell:  
-Well, Europe is a lot. The English are a lot different with regard to their internal security than we are. Really, a whole lot different. You, you, you and I couldn't be having this conversation legally. you're absolutely right. In Great Britain, there's no way. Absolutely right. The
+Well, Europe is a lot. The English are a lot different with regard to their internal security than we are. Really, a whole lot different. You, you, you and I couldn't be having this conversation legally
+
+[00:49:30] John A. Nolan:  
+You're absolutely right.
+
+[00:49:30] Art Bell:  
+In Great Britain, there's no way.
+
+[00:49:32] John A. Nolan:  
+Absolutely right.
+
+[00:49:32] Art Bell:  
+No way in hell.
 
 [00:49:33] John A. Nolan:  
-Official Secrets Act would have had both our hearts cut out.
+The Official Secrets Act would have had both our hearts cut out.
 
 [00:49:36] Art Bell:  
 They have us both
@@ -1321,7 +1330,7 @@ There. I fail. I tear it in as many pieces as I can with my hand, and that's it.
 [01:26:56] John A. Nolan:  
 Well, you know, most people when they go to tear something up that's got some importance. They tear it into quarters and then throw it into the trash can.
 
-[01:27:03] Unknown Speaker 2:  
+[01:27:03] Art Bell:  
 Yeah.
 
 [01:27:03] John A. Nolan:  
@@ -1402,7 +1411,7 @@ Yes, but is there any place in the world to equal the intelligence agency with r
 [01:29:48] John A. Nolan:  
 Well, you know that's that's really a tough, very that's a very tough and a very good question, Art. People who do intelligence work. expected on one hand to do some of the most difficult and I won't be dramatic by saying most dangerous stuff, but challenging intellectually challenging and many times physically challenging, spiritually challenging as well in many respects.
 
-[01:30:23] Unknown Speaker 3:  
+[01:30:23] Art Bell:  
 Yeah,
 
 [01:30:23] John A. Nolan:  
@@ -1544,13 +1553,22 @@ And they took my word processor and my disks and kept them and denied me entry t
 That's really, really, really interesting because we were talking about the difference between Britain and the U.S. And John, let's address Canada for a second. Is how does Canada stack up in the scale between, say, Britain and the U.S.? Is Canada closer to Britain in terms of what it can do and will do for national security?
 
 [01:38:10] John A. Nolan:  
-Well, certainly, and you got to understand that virtually all of the Canadian laws derive from their relationship as a as a British as part of the Great Britain as part of Great Britain. The the whole nature of their their economic structure and the whole nature of their political structure and their legal structure are mirrors of the ways that the that the Brits operate things, even to the to the level of taxation to the much to the great dismay of many of my Canadian friends who hate the
+Well, certainly, and you got to understand that virtually all of the Canadian laws derive from their relationship as a as a British as part of the Great Britain as part of Great Britain. The the whole nature of their their economic structure and the whole nature of their political structure and their legal structure are mirrors of the ways that the that the Brits operate things, even to the to the level of taxation to the much to the great dismay of many of my Canadian friends
 
-[01:38:48] Unknown Speaker 4:  
+[01:38:46] Art Bell:  
 Yeah.
 
+[01:38:46] John A. Nolan:  
+Who hate the
+
 [01:38:48] Art Bell:  
-But in terms of, for example, control over press in England, yeah. If they want to stop a story,
+Yeah. But in terms of, for example, control over press in England,
+
+[01:38:53] John A. Nolan:  
+Yeah.
+
+[01:38:53] Art Bell:  
+If they want to stop a story,
 
 [01:38:55] John A. Nolan:  
 Yeah,
@@ -1642,7 +1660,7 @@ How free is the society if the government is afraid of its own people?
 [01:42:58] Caller 8 (Dago Dave):  
 Right.
 
-[01:42:58] Unknown Speaker 5:  
+[01:42:58] Art Bell:  
 Yep. Yep.
 
 [01:42:59] John A. Nolan:  

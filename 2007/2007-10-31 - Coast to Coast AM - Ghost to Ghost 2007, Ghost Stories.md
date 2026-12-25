@@ -1336,10 +1336,10 @@ Okay.
 We had quite a few skeptics in the room, you know, being teenagers and what, and you know, they asked the question, "Well, what's the phone number for the theater?" Of course, I knew it from memory. Dramatically moved the Ouija board around with my friends and came up with the right numbers. And the head skeptic Jim had a phone book there. He was verifying the numbers, and I had to stretch my mind quite a few times, remembering things like the grocery store, et cetera. But I got them all right. And my brother, he would slip off in the other room and would make some different types of noises, and I'm telling you, I really had to choke back the laughter a few times because I'd look at people's faces and they were as white as ghosts, and you know, because they would hear the combination of hearing the noise he was making and my numbers that I was getting. Well, anyways, we heard a blood curdling scream, and we jumped up. I jumped up. You know, I couldn't believe my brother made that noise. We rushed in, and here my brother was speechless, and I was very shocked. You know, I couldn't figure out what had happened, and I gave him a wink, and he gave me a wink back, and everything seemed to be okay. He joined us back in the room, took the phone book and I did another number. Well, this time, Jim, the skeptic, asked me a number that I had no way of knowing-a women's lingerie shop that was local to the town here.
 
 [01:56:29] Art Bell:  
-Yeah. How
+Yeah.
 
 [01:56:29] Caller 28:  
-Am I going to remember that?
+How am I going to remember that?
 
 [01:56:30] Art Bell:  
 We're almost out of time, so end it quickly.

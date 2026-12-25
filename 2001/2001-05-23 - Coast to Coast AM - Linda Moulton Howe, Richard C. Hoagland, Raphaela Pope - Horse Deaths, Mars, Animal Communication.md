@@ -10,79 +10,79 @@ In Lafayette, Louisiana, a big one. We're going from AM there, 1420, 750 watts, 
 [00:01:02] Linda Moulton Howe:  
 Thanks, Art. Well, since last week, I'm sorry to report that as of noon today, the University of Kentucky Livestock Disease Diagnostic Center reports that since April 28, the total aborted fetuses in foals has climbed to 532 in central Kentucky, where they raise the beautiful thoroughbreds. These unexplained deaths of first and third trimester unborn fetuses in foals is unprecedented in the history of horse raising anywhere in the world. Last week on Coast, I reported that several experts thought the answer was mycotoxins, poisonous residues left by fungi and molds on grasses. Scientists thought that the combination of very hot weather in the first two weeks of April, followed by two days of freezing temperatures, stressed the grasses so much that the parasitic molds and fungi took over and concentrated toxins that the horses ate. But this week, laboratory results were negative for mycotoxins. So now the focus has shifted to the lowly eastern tent caterpillars and the wild black cherry trees that they live on each spring. The caterpillars make silk tents to live in while they feed on their host trees. There were so many caterpillars in Kentucky this year that whole cherry trees on farms were stripped of all leaves, which contain cyanide. Now, if the trees are stressed, like in strange weather, the leaves will produce even more cyanide. The tent caterpillars can eat the leaves without getting poisoned, and they carry the cyanide in their own insect guts for a while. Scientists now wonder if the pregnant mares might have eaten some of the many caterpillars moving in pastures, or eaten a cyanide residue on the grass as the insects move from tree to tree. Today, I talked with two men involved in the Kentucky investigation. One is an entomologist who has studied the eastern tent caterpillar. The other is an expert on horse nutrition. First, Dr. Lee Townsend, Extension entomologist in the College of Agriculture at the University of Kentucky in Lexington. I asked Dr. Townsend if horses have ever been known to eat caterpillars.
 
-[00:03:27] Lee Townsend:  
+[00:03:27] Lee Townsend (recording):  
 That's a good question. Caterpillars are pretty hex and they're relatively active, so you would think that horses would not be. They would be leery of something hairy and that moves like that.
 
-[00:03:42] Linda Moulton Howe:  
+[00:03:42] Linda Moulton Howe (recording):  
 Well, as an entomologist, is there any reference anywhere in any literature in the world of these kinds of caterpillars emitting enough cyanide on grass that it has that they have killed other animals or have caused cycles of intense abortive fetuses?
 
-[00:04:02] Lee Townsend:  
+[00:04:02] Lee Townsend (recording):  
 There's not anything that I'm aware of that points to that. There is some information in the literature on a completely different caterpillar in a completely different part of the world, whereby when it feeds on some particular grasses, the response of the plant is to increase the protective chemicals in the leaf, and subsequently, animals that graze on this grass can become ill. But in terms of depositing anything on the leaves or doing anything of that nature, there's not anything that I have seen in the literature about it. And specifically with the eastern tent caterpillar, the information that's available in terms of cyanide and the protective chemicals that are associated with the caterpillar are limited to the gut content of the caterpillar as it's feeding on the foliage.
 
-[00:05:03] Linda Moulton Howe:  
+[00:05:03] Linda Moulton Howe (recording):  
 If the caterpillar-cherry tree connection actually had something to do with all of these aborted fetuses and unborn foals, then it seems from what you're saying that you would have seen that last year and the year before when you had intense numbers, then as well.
 
-[00:05:18] Lee Townsend:  
+[00:05:18] Lee Townsend (recording):  
 That is correct. The complication is the early spring weather pattern of 2001, with that early warming and then the freeze, potentially could affect plant chemistry with the wild cherry plus some of the pasture grasses as well. So while the caterpillar numbers are roughly the same or somewhat equivalent, the environmental conditions between the two years are different. So it looks as if whatever the cause of this particular syndrome is, seems to be associated with a particular set of circumstances that I came into place at the right, and unfortunately, right time.
 
-[00:06:04] Linda Moulton Howe:  
+[00:06:04] Linda Moulton Howe (recording):  
 Lee, if there's ever been a worry about cyanide in cherry trees, why in the world would thoroughbred farm raisers have so many trees on them to begin with?
 
-[00:06:16] Lee Townsend:  
+[00:06:16] Lee Townsend (recording):  
 That is a good question. Many of trees are, I suspect, outside the fence line of the farm. Most trees on farms and pastures that I've seen have been fenced off so that the animals don't have direct access to the trees and furlings themselves.
 
-[00:06:38] Linda Moulton Howe:  
+[00:06:38] Linda Moulton Howe (recording):  
 Well, then that even reduces further the likelihood of any kind of direct contact between the horses and the caterpillars.
 
-[00:06:48] Lee Townsend:  
+[00:06:48] Lee Townsend (recording):  
 It does, except for the wandering activity of the caterpillars when they're forced to leave trees, or when they naturally leave them. So the opportunity is there. The question is, would that actually take place? And that's a tougher link to establish.
 
 [00:07:07] Linda Moulton Howe:  
 Another question relates to the health of the mares. If cyanide poisoning killed the unborn fetuses in foals, why weren't the mothers affected? That question also puzzles one of Lexington's well-known horse nutrition experts, Stephen Jackson, president of the Bluegrass Equine Nutrition Center in Versailles, Kentucky, and graduate of both Texas A&M and the University of Kentucky. I ask him if it's true that so far there have been no reports of major health problems with the mares.
 
-[00:07:36] Stephen Jackson:  
+[00:07:36] Stephen Jackson (recording):  
 That's correct, and although there were some instances of pericarditis, other problems in yearlings and other classes of horses, the general population of horses did not seem to be affected, nor do cattle at this point seem to be affected. So, well, you know that if you operate under the theory that the caterpillars could be involved, then you have to come back and titrate a dose, if you will, of cyanide that would be adequate to cause hypoxia in the developing fetus, but inadequate to cause severe signs in the mare.
 
-[00:08:22] Linda Moulton Howe:  
+[00:08:22] Linda Moulton Howe (recording):  
 And wouldn't that imply that the horses would somehow have to be eating the caterpillars?
 
-[00:08:26] Stephen Jackson:  
+[00:08:26] Stephen Jackson (recording):  
 Exactly, and that's the big stretch right now. I mean, being a nutritionist, that's what my maiden field is. I've watched horses graze and eat for hours, and a horse can spit out a pebble. If you put a pebble in their feed trough with five pounds of feed, when you look after they're through eating, that pebble will be sitting on the bottom of the trough. You know, they just are very selective about what they ingest. So it was to me, and still somewhat is inconceivable that a dang horse would eat a caterpillar. You know, they just-you know-bird won't, and the caterpillars do have high levels of cyanide in their gut, and that's their natural protection mechanism. So, you know, it's still somewhat of a reach to get the cyanide from the caterpillar into the horse, and then to titrate the dose of cyanide that it would take to cause the fatal injury. But there are lots and lots of dead ends here, and there is a high correlation between presence of these defoliated cherry trees and the incidence of problems on farms, and several farms, in fact, they've had no problem and have no cherry trees, no caterpillars. So there's a lot of circumstantial evidence that would indict the caterpillar, but it's going to be a while before people can put all the pieces together if they fit to say conclusively that it is either cyanide or some sort of metabolite or precursor of cyanide that is causing the problems in these mares.
 
-[00:10:15] Linda Moulton Howe:  
+[00:10:15] Linda Moulton Howe (recording):  
 But did you find elevated levels of cyanide in any of the analyzed fetal aborted?
 
-[00:10:22] Stephen Jackson:  
+[00:10:22] Stephen Jackson (recording):  
 Oh, that I mean that's again. At this point, there has been no cyanide per se found, but what we have to look at now is not cyanide itself, but either metabolites of cyanide or enzymes in the liver tissue of some of the animals that were posted that could indicate that the cyanide was there, and that's what the people in the veterinary science department are doing now. But it still is a mystery. It is very, very much a mystery. Luckily, we appeared to be out of the woods in terms of the early fetal losses and late term losses, and more mares that were bred later are ultrasounding still pregnant than in the past. The problem with the diagnostic laboratory numbers is that the late term losses are fairly, probably fairly accurate in terms of establishing how many foals are dying at least close in central Kentucky because most of those late term foals that die would be submitted for autopsy or necropsy, if you would. But the early term pregnancies, I would expect that less than 5 percent of those early fetal losses would be submitted for necropsy because a lot of times you can't even find them.
 
-[00:11:57] Linda Moulton Howe:  
+[00:11:57] Linda Moulton Howe (recording):  
 So what you're saying is that the number of 520 or so could be even much greater.
 
-[00:12:02] Stephen Jackson:  
+[00:12:02] Stephen Jackson (recording):  
 Oh, there's no doubt in my mind that that number of 500 doesn't probably represent 10.
 
-[00:12:09] Linda Moulton Howe:  
+[00:12:09] Linda Moulton Howe (recording):  
 Oh my gosh!
 
-[00:12:11] Stephen Jackson:  
+[00:12:11] Stephen Jackson (recording):  
 Yeah, that 500 number is extremely misleading because you know you have I have clients that have lost 80 to 100% of the early embryos, the early breedings that they've had from February bred mares. I have a farm that had 72 mares bred in February, and 72 mares have slipped.
 
 [00:12:38] Art Bell:  
 My gosh!
 
-[00:12:39] Stephen Jackson:  
+[00:12:39] Stephen Jackson (recording):  
 Jesus! And they have submitted probably four of the early embryonic loss fetuses to the diagnostic laboratory.
 
-[00:12:48] Linda Moulton Howe:  
+[00:12:48] Linda Moulton Howe (recording):  
 Now, what kind of an impact are you going to see next year in terms of these losses, and what happens in 2002 to 2003?
 
-[00:12:56] Stephen Jackson:  
+[00:12:56] Stephen Jackson (recording):  
 Well, I think that's still somewhat up to conjecture. It's a huge economic loss.
 
-[00:13:06] Linda Moulton Howe:  
+[00:13:06] Linda Moulton Howe (recording):  
 Well, the Associated Press article on May 22 said, quote, "Estimates indicate Kentucky's $1.2 billion thoroughbred industry could see a 30 to 40% reduction in the number of horses born in 2002, and losses of hundreds of millions of dollars over the next several years."
 
-[00:13:27] Stephen Jackson:  
+[00:13:27] Stephen Jackson (recording):  
 Yep, and that's not even considering probably the trickle down effect. I know farms that belong to friends of mine that have already laid off half of their staff because mares have left the state and they don't have any work for them to do.
 
 [00:13:44] Art Bell:  

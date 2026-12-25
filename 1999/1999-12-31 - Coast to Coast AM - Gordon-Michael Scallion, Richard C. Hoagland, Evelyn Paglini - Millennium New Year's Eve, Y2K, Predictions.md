@@ -777,13 +777,13 @@ I would I would say that when I looked at it back two years ago, it was almost a
 Move on. Do you you assign odds to something like this? In other words, it does look like there are a lot of negative signs with regard to the next twenty-four months. How negative? What chance of passing through it unscathed? Fifty fifty, you think or what?
 
 [01:39:02] Gordon-Michael Scallion:  
-Oh, you know, I don't think anything is 100%. You know, but I would have to say that in the next two years we're going to see, you know, things that will change the maps of the world, and I would have to say it's
+Oh, you know, I don't think anything is 100%. You know, but I would have to say that in the next two years we're going to see, you know, things that will change the maps of the world, and I would have to say it's 90%.
 
 [01:39:16] Art Bell:  
-Ninety percent. Ninety percent.
+90%. Okay. There are-
 
 [01:39:20] Gordon-Michael Scallion:  
-Okay. There are. That does not mean that is the end of civilization. I just, it just means that we're going to see massive, you know, changes on the Earth magnetically, weather-wise. Because when I look to the future, I see, I see people in the civilizations, and people look a little differently, and the technology looks differently. But I see them, you know, and I see communities, and so I know that we get through this time period.
+That does not mean that is the end of civilization. I just, it just means that we're going to see massive, you know, changes on the Earth magnetically, weather-wise. Because when I look to the future, I see, I see people in the civilizations, and people look a little differently, and the technology looks differently. But I see them, you know, and I see communities, and so I know that we get through this time period.
 
 [01:39:46] Art Bell:  
 Man continues. Yeah. All right, as he probably always has in one form or another. All right, we'll break it right here. My guest is Gordon Michael Scallion, and I'm very honored to have him here this night, and I'm very honored to have my wife here, who's in a strange looking hat right now, of some sort. She'll bend down for the camera, and oh, it's a two thousand hat. Really nice. Happy New Year, East Coast. Here it comes. New York. Happy New Year, everybody. It's coming in about two minutes and fifty seconds.

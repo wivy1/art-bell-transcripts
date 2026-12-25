@@ -2352,13 +2352,19 @@ Doesn't that seem a little bit incongruous when we're fooling around with clonin
 Yeah, yeah, a little bit. But I mean, once they have confirmed, which they claim they have, that there is microbial life on Mars, then maybe it's not so incongruent. I mean, if you believe one, then you ought to demand the other, because all we need-I mean, we've got enough trouble right now. Plant pathogens ready to burn into the atmosphere. The ozone, ozone going to hell. The ice shelf falling off. Global warming. All the rest of that. We don't need Martian organisms.
 
 [03:13:06] Caller 21 (Kerry):  
-Yeah. Well, that's just-that's what I was thinking. You know, you get your buddy Joyce Riley there that talks about this apparent-you know-this thing, this Gulf War
+Yeah. Well, that's just-that's what I was thinking. You know, you get your buddy Joyce Riley there that talks about this apparent-you know-this thing, this Gulf War syndrome.
 
 [03:13:16] Art Bell:  
-syndrome. Yep.
+Gulf War syndrome. Yep.
 
 [03:13:17] Caller 21 (Kerry):  
-And we've got enough problems without microplasma incognitus. You got it. But anyway, yeah, great show tonight. By the way, you know, you had J.C. on for about a half hour here.
+And we've got enough problems without-
+
+[03:13:19] Art Bell:  
+Microplasma incognitus.
+
+[03:13:22] Caller 21 (Kerry):  
+You got it. But anyway, yeah, great show tonight. By the way, you know, you had J.C. on for about a half hour here.
 
 [03:13:29] Art Bell:  
 An hour. An hour, an hour.

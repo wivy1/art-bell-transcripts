@@ -1492,10 +1492,10 @@ Did you see Donald Rumsfeld on the TV five days ago saying specific? He got Osam
 Yeah,
 
 [02:05:57] Sean David Morton:  
-Because he sort of mixed it up. And I'll give you the specific areas of events that at that time we hit it with a Global Hawk missile. There was a call that went out to Osama bin Laden's family to get DNA to test various blood and tissue samples that was found. I
+Because he sort of mixed it up. And I'll give you the specific areas of events that at that time we hit it with a Global Hawk missile. There was a call that went out to Osama bin Laden's family to get DNA to test various blood and tissue samples that was found.
 
 [02:06:11] Art Bell:  
-Remember something about that
+I remember something about that.
 
 [02:06:12] Sean David Morton:  
 At this particular site specifically. They found DNA, blood, tissue samples of Osama bin Laden.
@@ -1542,10 +1542,22 @@ al-Zawahiri. Yes. Now remember the reason.
 I thought for a moment you were at a loss for words. I was going to go. Oh my God!
 
 [02:08:37] Sean David Morton:  
-It's getting late. It's been a long day. That the Pakistanis specifically, they've got to come up with some sort of win because the United States, what they're hanging over Musharraf's head, is look unless you come up with this guy and get us some kind of win before the election, there's a gigantic arms deal with Pakistan that's hanging in the balance, and there's a lot of guns and a lot of planes that the Pakistanis badly want, which is why they've got thirty thousand people in their army, combing up and down Pakistan and moving into Afghanistan and you know searching for something to give the administration some kind of big victory. All right. Although I don't even think they need it now because Bush is so far ahead in the polls. He
+It's getting late. It's been a long day. That the Pakistanis specifically, they've got to come up with some sort of win because the United States, what they're hanging over Musharraf's head, is look unless you come up with this guy and get us some kind of win before the election, there's a gigantic arms deal with Pakistan that's hanging in the balance, and there's a lot of guns and a lot of planes that the Pakistanis badly want, which is why they've got thirty thousand people in their army, combing up and down Pakistan and moving into Afghanistan and you know searching for something to give the administration some kind of big victory.
+
+[02:09:09] Art Bell:  
+All right.
+
+[02:09:09] Sean David Morton:  
+Although I don't even think they need it now because Bush is so far ahead in the polls.
 
 [02:09:14] Art Bell:  
-Is. Yeah. You know what? We'll talk about when we get back. A lot of people going to be real interested too. We'll talk about the draft. All right. Okay. All right. Good. We'll talk about draft. A lot of people want to know about the draft. You think it's on the way right after the election? I'm Art Bell.
+He is. Hey, you know what? We'll talk about when we get back. A lot of people going to be real interested too. We'll talk about the draft. All right?
+
+[02:09:21] Sean David Morton:  
+Okay.
+
+[02:09:22] Art Bell:  
+All right. Good. We'll talk about draft. A lot of people want to know about the draft. You think it's on the way right after the election? I'm Art Bell.
 
 [02:11:23] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1590,10 +1602,10 @@ Well, it's hard to do. It's not exactly one of those things that's been done. I 
 That's very high.
 
 [02:18:51] Sean David Morton:  
-There are well, it's I'm good at this. It's one of the reasons why it survived so long and it's become one of the most popular metaphysical new age magazines out there. I mean, going all the way back to '93 when we talked eight months in advance, we talked about the Northridge quake and I talked about where it was going to be and you know my theories on it. Going all the way back to gosh, the people that have made, I mean, I've spoken to people in New York who you know stand up at my lectures and say you know I've made millions of dollars off his off Sean's stock market predictions by getting out of the market when I told him to in October of 2000. I
+There are well, it's I'm good at this. It's one of the reasons why it survived so long and it's become one of the most popular metaphysical new age magazines out there. I mean, going all the way back to '93 when we talked eight months in advance, we talked about the Northridge quake and I talked about where it was going to be and you know my theories on it. Going all the way back to gosh, the people that have made, I mean, I've spoken to people in New York who you know stand up at my lectures and say you know I've made millions of dollars off his off Sean's stock market predictions by getting out of the market when I told him to in October of 2000.
 
 [02:19:22] Art Bell:  
-Remember that, and I remember a lot of people credited you very highly with that because I got a lot of those emails. So we ought to touch on the stock market. But one, just one other hard question. All right, your biggest failure, your biggest miss. What?
+I remember that, and I remember a lot of people credited you very highly with that because I got a lot of those emails. So we ought to touch on the stock market. But one, just one other hard question. All right, your biggest failure, your biggest miss. What?
 
 [02:19:40] Sean David Morton:  
 Biggest miss. I think the biggest. I think it's let's well let's talk about the stock market. I think one of the things that I've gotten you know I got I've gotten wrong this year is that I thought that the I thought the market would go. I mean, it's not my biggest failure, but I mean, I thought that the market would go to eleven thousand and that we'd see a huge rally before the election,

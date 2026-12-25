@@ -1797,13 +1797,37 @@ Oh, really?
 Yeah. Do you happen to have that right now, or?
 
 [01:41:06] Art Bell:  
-Yeah, yep, yep, yep, yep, yep. You got a pencil? Yeah, sure do. All right, it's a one. It's not a one eight hundred number.
+Yeah, yep, yep, yep, yep, yep. You got a pencil?
+
+[01:41:08] Caller 21 (Chris):  
+Yeah, sure do.
+
+[01:41:09] Art Bell:  
+All right, it's a one. It's not a one eight hundred number.
 
 [01:41:12] Caller 21 (Chris):  
 Oh, well, what's the number?
 
 [01:41:13] Art Bell:  
-Area code 603-256-3108. 3108. Yep, do you have it? Yeah, I got it, Art. All right, I gotta go. Thanks a lot. Thank you. Coming up on the half hour mark from the high desert to the nation, this is CBC.
+Area code 603-256-3108.
+
+[01:41:20] Caller 21 (Chris):  
+3108.
+
+[01:41:21] Art Bell:  
+Yep, do you have it?
+
+[01:41:22] Caller 21 (Chris):  
+Yeah, I got it, Art.
+
+[01:41:23] Art Bell:  
+All right, I gotta go.
+
+[01:41:24] Caller 21 (Chris):  
+Thanks a lot.
+
+[01:41:24] Art Bell:  
+Thank you. Coming up on the half hour mark from the high desert to the nation, this is CBC.
 
 [01:42:23] Art Bell:  
 Bell. Once again, I do seem to be here. Break to break to break. All right. Here's the deal, folks. For the next 25 minutes, we're holding our east of the Rockies line open for only WHAM people. Eleven eighty radio from Rochester, New York. I sort of included them in yesterday, and Detroit came in here like freight train, so I want to hear from the people listening to WHAM 1180, our new affiliate in Rochester, New York. That's where we're going right now to Rochester, New York, and a young lady who says she's listening to WHAM. How's everything in Rochester?

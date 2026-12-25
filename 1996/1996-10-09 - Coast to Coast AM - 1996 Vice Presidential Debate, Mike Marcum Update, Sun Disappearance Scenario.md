@@ -1281,7 +1281,7 @@ Yeah. Well, maybe it wasn't his choice, too.
 Well, he put a cat through. Now, according according to this article, he put a cat through. So.
 
 [01:35:57] Caller 18 (Mike):  
-Well, considering how they managed to get a hold of Stan Dale when he was doing his experiments, I'm wondering if they might have gotten a hold of Madman before he went any farther with his.
+Well, considering how they managed to get a hold of Stan Deyo when he was doing his experiments, I'm wondering if they might have gotten a hold of Madman before he went any farther with his.
 
 [01:36:09] Art Bell:  
 Well, if he's never found, I suppose we had to think up some sort of memorial for him, huh?

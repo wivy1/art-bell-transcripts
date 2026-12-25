@@ -10,7 +10,7 @@ Wanna take a ride? From the high desert and the Great American Southwest exclusi
 [00:01:47] Art Bell:  
 Extra-
 
-[00:01:48] Ross Mitchell:  
+[00:01:48] Ross Mitchell (recording):  
 Now here's Art.
 
 [00:01:49] Art Bell:  

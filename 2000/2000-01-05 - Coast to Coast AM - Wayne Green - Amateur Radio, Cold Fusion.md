@@ -917,10 +917,10 @@ They're all hams. I know. All right, stay right there, Wayne. When we get back, 
 We've got a guest for you tomorrow night that's not up on the website yet. So, Keith, you might make note. His name is Richard Michael Castle. That's C-A-S-T-L-E. Richard Michael Castle. He is a well-documented environmentalist. Has a tremendous education. Is well published, has a number of patents to his name, and guess what? He thinks he knows what chemtrails might be, and he'll tell you tomorrow night. Wes William Thomas, out there, are you are you listening? I'm sure you will be listening. At any rate, that's tomorrow night. Subject: chemtrails, and we'll see what he thinks they are. But he's got a lot of education, a lot of publication, a lot of patents to his name, and he's somebody who apparently knows what he's talking about. It should be very interesting. I've got just two more very quick questions about ham radio, and then we're going to talk a little bit about cold fusion and a lot more. Stay right where you are. All right, back now to the amazing Wayne Green, 73 Magazine's Wayne Green. Wayne, uh, just two more very quick questions. These come by way of fax. Kathy in Manitoba asks a question. Art, this may be dumb, but I'm going to ask anyway because I don't know the answer. Could you have Wayne explain, please, basically the difference between ham radio and CB radio, or is there a difference?
 
 [01:23:33] Wayne Green:  
-Yeah, there's a big difference. CB radio is on just a few channels and one little tiny part of the radio spectrum, and basically, is line of sight communication. Amateur radio has frequency bands all up and down the radio spectrum, with some of them being making us able to talk over short distances. And we compensate for that by putting automatic relay stations up on top of towers and mountains and high buildings. And this is where cell phones came from. We developed those, and then we have the shortwave bands where you can talk just about anywhere in the world. And I've contacted over 350 different countries, and I've operated from all about 60 different countries. Some of them quite rare, and had a lot of fun doing that. Now there
+Yeah, there's a big difference. CB radio is on just a few channels and one little tiny part of the radio spectrum, and basically, is line of sight communication. Amateur radio has frequency bands all up and down the radio spectrum, with some of them being making us able to talk over short distances. And we compensate for that by putting automatic relay stations up on top of towers and mountains and high buildings. And this is where cell phones came from. We developed those, and then we have the shortwave bands where you can talk just about anywhere in the world. And I've contacted over 350 different countries, and I've operated from all about 60 different countries. Some of them quite rare, and had a lot of fun doing that.
 
 [01:24:28] Art Bell:  
-there are some who would say CBers do all that too. They don't have the repeaters, but they talk all over the world, and they run more power than they should. And where is the Mr. Hollingsworth of the CB world?
+Now there there are some who would say CBers do all that too. They don't have the repeaters, but they talk all over the world, and they run more power than they should. And where is the Mr. Hollingsworth of the CB world?
 
 [01:24:41] Wayne Green:  
 I think the FCC has just thrown up their hands and said we don't.
@@ -944,10 +944,10 @@ Yeah, I know. The 11 meter band.
 Right.
 
 [01:24:59] Art Bell:  
-And turned it
+And turned it into.
 
 [01:24:59] Wayne Green:  
-into. That was a great band because in those days that was the only shortwave band where radio teletype was permitted.
+That was a great band because in those days that was the only shortwave band where radio teletype was permitted.
 
 [01:25:08] Art Bell:  
 Yeah, it's it's really a shame that all this has happened because now, of course, when the sunspot cycle gets good, CBers hear each other all over the world, and it just makes it unusable for what it was intended. It really should have been up in VHF or UHF. All right, enough of that. The final question is: What is the price range for a basic setup to get started?
@@ -968,16 +968,16 @@ And just have a lot of fun.
 But I bet Art spent more than that.
 
 [01:25:42] Art Bell:  
-Well, yeah, sure. Of course, you can always spend more than that. But the fact of the matter is, you can buy secondhand equipment. It doesn't have to be brand new. You can even still build stuff if you want to. But you can go out and you can get a piece of second-hand gear. That oh
+Well, yeah, sure. Of course, you can always spend more than that. But the fact of the matter is, you can buy secondhand equipment. It doesn't have to be brand new. You can even still build stuff if you want to. But you can go out and you can get a piece of second-hand gear. That-
 
 [01:25:58] Wayne Green:  
-shucks, amateur radio equipment twenty years old is just as good as the current equipment as far as what you can hear and what you can talk to.
+Oh shucks, amateur radio equipment twenty years old is just as good as the current equipment as far as what you can hear and what you can talk to.
 
 [01:26:06] Art Bell:  
-Well, I'm not sure about that, but it's very functional. I would agree with that much at least. All right, Wayne, cold fusion. The world desperately, desperately. I mean, we have solar power and wind power. I've been moving really hard toward that myself. But I don't know that it's that's
+Well, I'm not sure about that, but it's very functional. I would agree with that much at least. All right, Wayne, cold fusion. The world desperately, desperately. I mean, we have solar power and wind power. I've been moving really hard toward that myself. But I don't know that it's-
 
 [01:26:26] Wayne Green:  
-expensive.
+That's expensive.
 
 [01:26:28] Art Bell:  
 It is, and I don't know that it's the ultimate answer. We need alternative energy, and there was this incredible thing called cold fusion.
@@ -1019,10 +1019,10 @@ Right.
 All right. No, so they had to leave the country.
 
 [01:27:13] Wayne Green:  
-Yeah. What happened was that the physics establishment said, "Oh, this is ridiculous, and we don't want to hear anything about it." Can't be true. It can't be true. And a number of them, a number of different universities, tried to replicate it and failed. And others did and replicated it and succeeded with it. Why did the Why did
+Yeah. What happened was that the physics establishment said, "Oh, this is ridiculous, and we don't want to hear anything about it." Can't be true. It can't be true. And a number of them, a number of different universities, tried to replicate it and failed. And others did and replicated it and succeeded with it.
 
 [01:27:37] Art Bell:  
-they fail? Was it? Is it? In other words, it was advertised as a hit and miss kind of thing. Sometimes it seemed to work, sometimes not.
+Why did the Why did they fail? Was it? Is it? In other words, it was advertised as a hit and miss kind of thing. Sometimes it seemed to work, sometimes not.
 
 [01:27:44] Wayne Green:  
 Well, they're still having that trouble. They'll build a number of cells, and some of them will work, and some of them won't. And it has to do with the size of the particles that they put in the cell and the way they get it started and so forth. And they want to find. They need to do more research on this.
@@ -1061,16 +1061,34 @@ As long as you want to run it.
 Now there is, I think we described on an earlier show. I think it was you, a very simple home demonstration you can do, isn't there?
 
 [01:29:29] Wayne Green:  
-Well, yes, but again, it doesn't always work. But if you put a couple of nickels in the solution, nickels
+Well, yes, but again, it doesn't always work. But if you put a couple of nickels in the solution,
 
 [01:29:40] Art Bell:  
-as in five cents,
+Nickels as in five cents?
 
 [01:29:41] Wayne Green:  
-yeah, five cent nickels. Hang them in the solution. What solution? I was trying to remember. It doesn't really make an awful lot of difference what it is. Well, if you add salt water to water, you get more conductivity. I know that's right. And what you do is you pass current through it, and you get the most effect if you have very small particles, because it's the surface that that does the transmutation of elements. Small particles of what? Well, they're using nickel is very good. Palladium works
+yeah, five cent nickels. Hang them in the solution.
+
+[01:29:46] Art Bell:  
+What solution?
+
+[01:29:48] Wayne Green:  
+I was trying to remember. It doesn't really make an awful lot of difference what it is.
+
+[01:29:54] Art Bell:  
+Well, if you add salt water to water, you get more conductivity, I know.
+
+[01:29:58] Wayne Green:  
+That's right. And what you do is you pass current through it, and you get the most effect if you have very small particles, because it's the surface that that does the transmutation of elements.
+
+[01:30:13] Art Bell:  
+Small particles of what?
+
+[01:30:14] Wayne Green:  
+Well, they're using nickel is very good. Palladium works better.
 
 [01:30:19] Art Bell:  
-better. Then you're talking about the nickel from the nickel.
+Then you're talking about the nickel from the nickel.
 
 [01:30:22] Wayne Green:  
 That's right.
@@ -1133,10 +1151,10 @@ Well, that'll certainly make it so that the energy companies will pay more atten
 Ah, sad. I wanted to.
 
 [01:34:09] Wayne Green:  
-Have seen that with every new development. So
+Have seen that with every new development.
 
 [01:34:11] Art Bell:  
-in other words, the update is there's not a hell of a lot new. It's it's stuck. It's mired in the muck of inaction, right?
+So in other words, the update is there's not a hell of a lot new. It's it's stuck. It's mired in the muck of inaction, right?
 
 [01:34:18] Wayne Green:  
 Well, you know, you've seen that in the medical industry. This fellow, this Australian fellow, Marshall, came along and said ulcers are caused by a microbe, Helicobacter pylori,
@@ -1160,10 +1178,10 @@ But if they have their ulcer and it continues on, why you've got treatment after
 That's right.
 
 [01:34:57] Art Bell:  
-Yeah, I know. I'm pretty cynical about all of this myself. It's it's all true. Wayne, I would like to get your comment on a couple of things. One is the weather. you know, there's no doubt about it. There are there's such bizarre weather going on. Europe is getting slammed with storm after storm after storm. Hundred mile an hour winds. I just got a story tonight indicating that in France alone, during these last two storms, they lost three hundred million trees. Can you imagine three hundred million trees? We're getting storms in places more violent than we've ever had. Tornadoes that are impossibly large and fast. Up
+Yeah, I know. I'm pretty cynical about all of this myself. It's it's all true. Wayne, I would like to get your comment on a couple of things. One is the weather. you know, there's no doubt about it. There are there's such bizarre weather going on. Europe is getting slammed with storm after storm after storm. Hundred mile an hour winds. I just got a story tonight indicating that in France alone, during these last two storms, they lost three hundred million trees. Can you imagine three hundred million trees? We're getting storms in places more violent than we've ever had. Tornadoes that are impossibly large and fast.
 
 [01:35:42] Wayne Green:  
-here we have no snow. We this is the least snow, or I should say, no snow in history.
+Up here we have no snow. We this is the least snow, or I should say, no snow in history.
 
 [01:35:50] Art Bell:  
 I've heard that.
@@ -1172,10 +1190,10 @@ I've heard that.
 Yep.
 
 [01:35:52] Art Bell:  
-I've heard, and I've got
+I've heard-
 
 [01:35:53] Wayne Green:  
-my skis out and no place to go.
+And I've got my skis out and no place to go.
 
 [01:35:54] Art Bell:  
 The other day in New York, they said it was seventy degrees in January.
@@ -1196,16 +1214,16 @@ extensively, but I thought I'd get your view.
 Well, I concur with them. We have all of these volcanoes going off underneath the Pacific Ocean, which has changed the whole Earth's weather pattern with El Nino and El Nia and so forth. And this is what's going on.
 
 [01:36:33] Art Bell:  
-So, what do you think it's headed toward? Because
+So, what do you think it's headed toward?
 
 [01:36:37] Wayne Green:  
-that's you know heating up parts of the Pacific Ocean.
+Because that's you know heating up parts of the Pacific Ocean.
 
 [01:36:41] Art Bell:  
-Ah, heat is energy. Energy feeds storms, and so we can trigger storms. But my question is also
+Ah, heat is energy. Energy feeds storms, and so we can trigger storms. But my question is-
 
 [01:36:46] Wayne Green:  
-helping to melt the ice caps.
+Also helping to melt the ice caps.
 
 [01:36:48] Art Bell:  
 40% less less ice now at the Arctic. Can you imagine in two decades?
@@ -1220,10 +1238,10 @@ Ice shelves in the Antarctic breaking off. The U.S. and the British meteorologic
 Oh sure.
 
 [01:37:18] Art Bell:  
-So where do you? No
+So where do you?
 
 [01:37:18] Wayne Green:  
-question about that.
+No question about that.
 
 [01:37:19] Art Bell:  
 Where do you think, Wayne? Stick your neck out. Where do you think it's going?
@@ -1268,10 +1286,10 @@ Yeah, that's the other thing we should have mentioned about ham radio. We are in
 And even up on six meters, it's opening up now.
 
 [01:39:14] Art Bell:  
-I've been going on six. I've got a six-meter beam up there, and I've been getting on six, and it is wild. That's
+I've been going on six. I've got a six-meter beam up there, and I've been getting on six, and it is wild.
 
 [01:39:19] Wayne Green:  
-right.
+That's right.
 
 [01:39:20] Art Bell:  
 It's the doggonest thing I ever heard, Wayne. I made my first six-meter contact about a month ago, and it just blew my mind. I sat there and I made a call, and somebody came back from the Midwest, and I almost jumped out of my seat.
@@ -1583,28 +1601,46 @@ This is nervous Robert in Texas.
 Hey, Robert.
 
 [01:53:58] Caller 8 (Robert):  
-To make a long story short, what if I were to tell you guys that a new antenna system exists, not for all the ham bands yet. We've tested it on the 30 megahertz band, with one watt of power from South Texas to San Diego to an engineer with a mobile unit. We blew him off the air. A new
+To make a long story short, what if I were to tell you guys that a new antenna system exists, not for all the ham bands yet. We've tested it on the 30 megahertz band, with one watt of power from South Texas to San Diego to an engineer with a mobile unit. We blew him off the air.
 
 [01:54:21] Art Bell:  
-antenna.
+A new antenna?
 
 [01:54:21] Caller 8 (Robert):  
-Yes. How big? This measures 30 by 30 inches.
+Yes.
+
+[01:54:22] Art Bell:  
+How big?
+
+[01:54:23] Caller 8 (Robert):  
+This measures 30 by 30 inches.
 
 [01:54:28] Art Bell:  
 30 by 30 inches.
 
 [01:54:29] Caller 8 (Robert):  
-It's using utilizing a new technology, and we call that a magnetic wave antenna. Mm-hmm. And well, I'm not technical enough. Well,
+It's using utilizing a new technology, and we call that a magnetic wave antenna.
+
+[01:54:38] Art Bell:  
+Mm-hmm.
+
+[01:54:39] Caller 8 (Robert):  
+And-
+
+[01:54:40] Art Bell:  
+Well,
+
+[01:54:41] Caller 8 (Robert):  
+I'm not technical enough.
 
 [01:54:43] Art Bell:  
-okay, you did not invent this.
+Well, okay, you did not invent this.
 
 [01:54:46] Caller 8 (Robert):  
-Yes, we did. And you
+Yes, we did. And-
 
 [01:54:47] Art Bell:  
-did.
+You did.
 
 [01:54:48] Caller 8 (Robert):  
 Yeah, you. Fact matter is that I'm working with two other gentlemen, and you have both.
@@ -1631,10 +1667,10 @@ That relates to our earlier conversation about oil and stuff, but cold fusion. B
 Yes, sir.
 
 [01:55:17] Art Bell:  
-When will the world be told, other than now? Well, is
+When will the world be told, other than now?
 
 [01:55:21] Caller 8 (Robert):  
-we, you know, we're kind of like Hewlett Packard was when they started, you know, in the garage with five hundred dollars. We're just we've got it done, and now what we have to do is just get it to where it resonates, you know, on the rest of the bands.
+Well, is we, you know, we're kind of like Hewlett Packard was when they started, you know, in the garage with five hundred dollars. We're just we've got it done, and now what we have to do is just get it to where it resonates, you know, on the rest of the bands.
 
 [01:55:39] Art Bell:  
 You're suggesting then this antenna will work equally well at seven megahertz or three point five or whatever.
@@ -1643,10 +1679,10 @@ You're suggesting then this antenna will work equally well at seven megahertz or
 That's right.
 
 [01:55:48] Art Bell:  
-That's a little hard for me to swallow. It
+That's a little hard for me to swallow.
 
 [01:55:50] Caller 8 (Robert):  
-defies physics, and I'll tell you why it does. Because most of these people that write these books, what we found and what they'll prove, the physicists I work with will write a book on it, is that they just come up with the equations and fit the numbers to the to conform the to the whatever they're you know doing. They don't just do. they don't try and put these things into electrical components a lot of times, and when they, you know, that's what we found out anyway.
+It defies physics, and I'll tell you why it does. Because most of these people that write these books, what we found and what they'll prove, the physicists I work with will write a book on it, is that they just come up with the equations and fit the numbers to the to conform the to the whatever they're you know doing. They don't just do. they don't try and put these things into electrical components a lot of times, and when they, you know, that's what we found out anyway.
 
 [01:56:26] Art Bell:  
 Well, Wayne,

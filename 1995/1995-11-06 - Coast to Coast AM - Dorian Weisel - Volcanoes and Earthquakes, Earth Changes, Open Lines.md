@@ -1279,10 +1279,10 @@ Really?
 Oh yes. There are actually three kinds of volcanic volcanoes that are the main types, and one of them we do not see at all, and that is the mid-ocean. Well, we know the most, the largest one is the Mid-Atlantic Spreading Ridge, but that is a seam that is almost like the threads on a baseball, and you know how they are continuous all the way around the ball. If you were to follow a map of the Earth and note all of the spreading zones, they're all connected, and they really circle the entire Earth. And there's more volcanism there than anywhere else.
 
 [01:39:28] Art Bell:  
-I see a thread. There was a story about a week ago of fishermen in the North Atlantic finding fish that ought not be in the North Atlantic.
+I see a thread. There was a story about a week ago of fishermen in the North Atlantic finding fish that ought not be in the North Atlantic. Fish?
 
 [01:39:38] Dorian Weisel:  
-Fish? Yeah.
+Yeah.
 
 [01:39:40] Art Bell:  
 You heard about that?
@@ -1686,7 +1686,13 @@ All right. I now have several choices for Dorian. Dorian, we're near the top of 
 Sure.
 
 [02:07:57] Art Bell:  
-You will, huh? Yeah. All right. That's choice one. So we're going to keep you. Choice two is I have a good fax here for you and a bad fax here for you.
+You will, huh?
+
+[02:07:57] Dorian Weisel:  
+Yeah.
+
+[02:07:58] Art Bell:  
+All right. That's choice one. So we're going to keep you. Choice two is I have a good fax here for you and a bad fax here for you.
 
 [02:08:05] Dorian Weisel:  
 Throw them either way you want.
@@ -1935,7 +1941,13 @@ Yes.
 What's his opinion about northeastern Oregon near the Washington-Oregon border?
 
 [02:19:10] Dorian Weisel:  
-If you get volcanism, run for your life because what that area is is a floodplain of basalt. And if anyone's ever heard of a flood, a basalt flood, this is something that we know of happening in Iceland, where we'll have like a hundred mile long fissure that will just pump out massive amounts of magma, and we actually have one of those those environments in the United States, which is Eastern or Washington. Actually, were you talking about Oregon? Yes, Oregon, North Eastern Oregon. I actually don't know understand the backside of the Cascades and how that tapers off. Yeah, I do. I you'll you'll note that I drew on on those mountains and the mountain ranges a lot in my book on Fire on the Mountain. That I really make an analogy between the Hawaiian volcanism and the Cascade Range. Yeah, and but it really is centered around the idea that you have a plate coming in from under the Pacific and going inland so far, but under the crust of the of the continent, and then melting and then rising to the surface, so the story sort of ends at the volcanoes and doesn't really go east. But what is happening in the continent as a whole, is that between the center of the continent and all the way through all of you know, like from Utah and such, all those mountains coming into Nevada and stuff. If you look at a large map of the country, you would see a whole bunch of strikes in the earth, a bunch of ridges and valleys that run north and south, and that essentially is that entire stretch of real estate stretching and creating these ridges and valleys by ripping itself apart as it's migrating west. Whereas the land back in the eastern part of the country is not migrating at the same rate, so the earth is being ripped apart, and in the you said in the in the further east in in Yellowstone area, there's a hot spot. Like Hawaii is over a hot spot, there's a hot spot under Yellowstone. So there's a force of magmatic intrusion there that's helping in and helping you know it permeates through those breaks in the Earth.
+If you get volcanism, run for your life because what that area is is a floodplain of basalt. And if anyone's ever heard of a flood, a basalt flood, this is something that we know of happening in Iceland, where we'll have like a hundred mile long fissure that will just pump out massive amounts of magma, and we actually have one of those those environments in the United States, which is Eastern or Washington. Actually, were you talking about Oregon?
+
+[02:19:40] Caller 18 (Bill):  
+Yes, Oregon, North Eastern Oregon.
+
+[02:19:42] Dorian Weisel:  
+I actually don't know understand the backside of the Cascades and how that tapers off. Yeah, I do. I you'll you'll note that I drew on on those mountains and the mountain ranges a lot in my book on Fire on the Mountain. That I really make an analogy between the Hawaiian volcanism and the Cascade Range. Yeah, and but it really is centered around the idea that you have a plate coming in from under the Pacific and going inland so far, but under the crust of the of the continent, and then melting and then rising to the surface, so the story sort of ends at the volcanoes and doesn't really go east. But what is happening in the continent as a whole, is that between the center of the continent and all the way through all of you know, like from Utah and such, all those mountains coming into Nevada and stuff. If you look at a large map of the country, you would see a whole bunch of strikes in the earth, a bunch of ridges and valleys that run north and south, and that essentially is that entire stretch of real estate stretching and creating these ridges and valleys by ripping itself apart as it's migrating west. Whereas the land back in the eastern part of the country is not migrating at the same rate, so the earth is being ripped apart, and in the you said in the in the further east in in Yellowstone area, there's a hot spot. Like Hawaii is over a hot spot, there's a hot spot under Yellowstone. So there's a force of magmatic intrusion there that's helping in and helping you know it permeates through those breaks in the Earth.
 
 [02:21:19] Art Bell:  
 All right, I want to ask a question, and it is if if there would be a safe area to go to, assuming that somebody wanted to believe all this might occur and they wanted to go away, run away to a safe place, where would be a safe place?

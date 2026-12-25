@@ -213,7 +213,13 @@ Just
 The beginning.
 
 [00:18:13] Art Bell:  
-Waltzing Matilda, huh? Yes. Interesting. See, what I've always wondered about, Dave. Now maybe you had an interest in ghosts before this, or was this the beginning of the interest?
+Waltzing Matilda, huh?
+
+[00:18:16] Sharon Gill:  
+Yes.
+
+[00:18:17] Art Bell:  
+Interesting. See, what I've always wondered about, Dave. Now maybe you had an interest in ghosts before this, or was this the beginning of the interest?
 
 [00:18:27] Dave Oester:  
 Is it? This was probably really the beginning. I grew up at a house that was haunted as a child, an old farmhouse that you could hear somebody walking up and down the stairs, but you really didn't think much of that. And then over the years, nothing has really happened until we moved to Seaside, and that's when, really, the lid came off the bucket.

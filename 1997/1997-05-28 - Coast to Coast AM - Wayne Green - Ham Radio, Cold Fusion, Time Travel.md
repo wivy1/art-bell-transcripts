@@ -2009,10 +2009,10 @@ You're on there.
 [01:56:55] Caller 5:  
 I have a couple of comments. The second one has to do with electrons, but the first one, which has to do with you're getting sick. Well, you see, Dave Hinkson, he was on a the guy that the show that comes on before you. He talked about your colloidal silver, but he liked to refer to it as water-soluble silver, but anyways, what happens? What happens when you got the water-soluble silver? Kills, suffocates all the viruses and bacteria. Therefore, when all these viruses and bacteria dying off, it raises the toxicity level of in your body.
 
-And you get sick. Well, I don't know if you got sick from the plane or from all the viruses dying off. The only way to tell that is for you to take try this stuff again, you know, and not go anywhere. But you know, just keep on doing with your regular business. Don't
+And you get sick. Well, I don't know if you got sick from the plane or from all the viruses dying off. The only way to tell that is for you to take try this stuff again, you know, and not go anywhere. But you know, just keep on doing with your regular business. Don't go on a trip.
 
 [01:57:48] Art Bell:  
-go on a trip. Now, wait a wait a moment. Wait a moment. Viruses are viruses. That includes the flu and cold virus, various forms. Yeah. And either it did or did not protect me from it. In the case, in this case, the answer is not. So when I look now, now wait a minute. Now wait a minute. When I stay home, I don't get sick. When I fly, when I fly, I get sick.
+Now, wait a wait a moment. Wait a moment. Viruses are viruses. That includes the flu and cold virus, various forms. Yeah. And either it did or did not protect me from it. In the case, in this case, the answer is not. So when I look now, now wait a minute. Now wait a minute. When I stay home, I don't get sick. When I fly, when I fly, I get sick.
 
 [01:58:14] Caller 5:  
 That may be. That
@@ -2177,10 +2177,10 @@ Yes,
 and you know that is going to sweep the world. And of course, if you've read some of the books on history, you'll find that virtually every ancient civilization has a record of huge floods. So it's happened before. Apparently, the last one was ten thousand five hundred years ago, and that seems to be kind of the magic number.
 
 [02:07:50] Art Bell:  
-Yeah, well, actually, eleven thousand five hundred. Or eleven thousand five
+Yeah, well, actually, eleven thousand five hundred.
 
 [02:07:53] Wayne Green:  
-hundred, right?
+Or eleven thousand five hundred, right?
 
 [02:07:53] Art Bell:  
 I.
@@ -2450,10 +2450,10 @@ Well, that would certainly change the school atmosphere.
 Well, the school atmosphere is already changed
 
 [02:16:53] Wayne Green:  
-in some
+In some small areas.
 
 [02:16:54] Art Bell:  
-small areas. No, I'm I'm a believer in the Second Amendment. You know, it seems clear to me what it says. No, children shouldn't have guns, of course. But the way I figure, there's so many out there right now, Wayne, that we have a God-given right to protect ourselves with the same sort of lethal force that is likely to be used against us.
+No, I'm I'm a believer in the Second Amendment. You know, it seems clear to me what it says. No, children shouldn't have guns, of course. But the way I figure, there's so many out there right now, Wayne, that we have a God-given right to protect ourselves with the same sort of lethal force that is likely to be used against us.
 
 [02:17:16] Wayne Green:  
 Well, but can we? Now we have that lethal force being used against us by the FDA, by the IRS, and so forth. And I don't see anybody shooting FDA people.
@@ -2465,16 +2465,52 @@ Well, how would you characterize the explosion at the Murrah Federal Building?
 I'm not sure. I think that we do have to take into consideration people that are not sane. Yeah.
 
 [02:17:51] Art Bell:  
-Yeah. Well, all right. The Unabomber, right? the way he went about doing what he did was could not be condoned by anybody. Period. Right. Right. And when somebody
+Yeah. Well, all right. The Unabomber.
+
+[02:17:54] Wayne Green:  
+Right?
+
+[02:17:56] Art Bell:  
+The way he went about doing what he-
+
+[02:17:58] Wayne Green:  
+Mm-hmm.
+
+[02:17:58] Art Bell:  
+Did was could not be condoned by anybody. Period.
+
+[02:18:02] Wayne Green:  
+Right. Right. And when-
+
+[02:18:03] Art Bell:  
+However-
 
 [02:18:04] Wayne Green:  
-sits up in a,
+Somebody sits up in a-
 
 [02:18:05] Art Bell:  
-however, in a building and shoots everybody. Yeah. However, if you sit and read the manifesto he wrote, it makes a lot of sense. Right. Ah,
+However, if-
+
+[02:18:06] Wayne Green:  
+In a building and shoots everybody.
+
+[02:18:08] Art Bell:  
+Yeah. However, if you sit and read the manifesto he wrote-
+
+[02:18:11] Wayne Green:  
+Mm-hmm.
+
+[02:18:12] Art Bell:  
+It makes a lot of sense.
+
+[02:18:13] Wayne Green:  
+Right.
+
+[02:18:14] Art Bell:  
+Ah, it's hard.
 
 [02:18:14] Wayne Green:  
-it's hard. We have we have a lot of problems with our government, and you know we're suckers.
+We have we have a lot of problems with our government, and you know we're suckers.
 
 [02:18:21] Art Bell:  
 Yeah, but we were given this Constitution, Wayne, that says
@@ -2636,10 +2672,10 @@ Well, we're pretty we're pretty ornery up here.
 I know,
 
 [02:24:40] Wayne Green:  
-and part of the state constitution says that one one of the one of the one of the sections of the of the constitution says that if you see things are wrong, it is your duty as a citizen to do something about
+and part of the state constitution says that one one of the one of the one of the sections of the of the constitution says that if you see things are wrong, it is your duty as a citizen to do something about it.
 
 [02:24:54] Art Bell:  
-it. Mm-hmm. And so, what's happening there in New Hampshire? Got a big secession movement going on? Do you?
+Mm-hmm. And so, what's happening there in New Hampshire? Got a big secession movement going on? Do you?
 
 [02:25:01] Wayne Green:  
 Nope.

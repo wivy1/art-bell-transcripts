@@ -854,10 +854,10 @@ Nah, won't work. They're already locked up and sealed. But if you want to mentio
 I know.
 
 [00:39:31] Art Bell:  
-All right, all right. Real quick, then, what would you? You
+All right, all right. Real quick, then, what would you-
 
 [00:39:34] Caller 6:  
-Know, I think I'm unfortunately though we're going to lose Fidel this year.
+You know, I think I'm unfortunately though we're going to lose Fidel this year.
 
 [00:39:39] Art Bell:  
 Unfortunately.
@@ -866,10 +866,10 @@ Unfortunately.
 No.
 
 [00:39:42] Art Bell:  
-Will you are you are you going to miss Fidel if he exits left? Oh,
+Will you are you are you going to miss Fidel if he exits left?
 
 [00:39:47] Caller 6:  
-Not personally. I'm just, you know, I don't, you know, I don't have want to see anybody have to go, but I think it's going to happen.
+Oh, not personally. I'm just, you know, I don't, you know, I don't have want to see anybody have to go, but I think it's going to happen.
 
 [00:39:53] Art Bell:  
 Well, if he goes, he'll definitely exit left. All right, sir. Well, thank you. Thank you. Take care. Unfortunately, we're going to lose Fidel. All right. When we come back, we'll turn to the lighter side tonight. I think for a while with a man named Leland Gregory. And some of the funniest stuff, and I mean some of the funniest stuff in the world, comes from real life. I don't know, because that's how life is. It really has its funny moments, and he captures that as his business and records it on videotapes and books on CDs. Coming up after the break, Leland Gregory from the High Desert. I'm Art Bell.
@@ -2363,10 +2363,10 @@ Now, some people actually may have seen this on television. I seem to recall hav
 It might have been I used it a lot for promoting the book Hey Idiot and my book Stupid Crook book. So it could easily you could have seen it there or before. The guy is bearded and kind of looks like Charles Manson. He's dancing around trying to relieve his agit.
 
 [01:38:58] Art Bell:  
-You know that that's so stupid. I mean, I've got to stop here for a second. It's so bad, Leland, that you would think the man in question apparently he has no rights at all to that video. In other words, that that video is community property in essence. Is that that what it boils down to? I
+You know that that's so stupid. I mean, I've got to stop here for a second. It's so bad, Leland, that you would think the man in question apparently he has no rights at all to that video. In other words, that that video is community property in essence. Is that that what it boils down to? I mean-
 
 [01:39:23] Leland Gregory:  
-Mean, well, on on videos like that, what happens is they get obtained by an archive company like in England or Canada, and then you have to buy the licensing's right to rebroadcast.
+Well, on on videos like that, what happens is they get obtained by an archive company like in England or Canada, and then you have to buy the licensing's right to rebroadcast.
 
 [01:39:36] Art Bell:  
 I got that, but what I guess I'm asking the guy himself has absolutely no recourse to stop himself from looking like a complete idiot.

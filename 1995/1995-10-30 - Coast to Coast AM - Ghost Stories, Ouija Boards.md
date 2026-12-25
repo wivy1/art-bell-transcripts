@@ -753,7 +753,13 @@ Oh, it did, and you listened, right?
 Yeah. Yeah, we turned the lights off. We turned the candle on.
 
 [00:59:13] Art Bell:  
-All right, I'll tell you... Lit. I'll tell you what. I'm coming up on a break. I want you to hold this story for the break. All right? Okay. All right. Stay right where you are. We will shortly be back. You're listening to an annual event called Ghost to Ghost AM. I'm Art Bell. Put your seatbelts on, everybody. It's going to be a rough ride.
+All right, I'll tell you... Lit. I'll tell you what. I'm coming up on a break. I want you to hold this story for the break. All right?
+
+[00:59:19] Caller 7 (Dennis):  
+Okay.
+
+[00:59:20] Art Bell:  
+All right. Stay right where you are. We will shortly be back. You're listening to an annual event called Ghost to Ghost AM. I'm Art Bell. Put your seatbelts on, everybody. It's going to be a rough ride.
 
 [01:00:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

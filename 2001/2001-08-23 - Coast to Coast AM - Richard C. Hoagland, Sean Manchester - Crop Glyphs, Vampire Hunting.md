@@ -851,7 +851,13 @@ Mad, bad, and dangerous to know.
 That's the epithet coined by Lady Caroline to describe Lord Byron after her first meeting. She confided that to her personal journal, and the words thereafter were ever associated with his lordship, but of course they were every bit as much appropriate to Lady Caroline as to him. Though neither were mad nor bad.
 
 [00:45:52] Art Bell:  
-Bishop, I would like to ask you a little bit about evil itself. Father Malachi Martin told me. I asked him, "Look, what's happening?" You know, he was in New York City. That's where he was headquartered, and he said that the need or the number of exorcisms in his area alone, that's all he could really talk about in New York, had gone up about 800 percent in recent years. Eight hundred percent. That's pretty big increase in the amount of evil about, isn't it?
+Bishop, I would like to ask you a little bit about evil itself. Father Malachi Martin told me. I asked him, "Look, what's happening?" You know, he was in New York City. That's where he was headquartered, and he said that the need or the number of exorcisms in his area alone, that's all he could really talk about in New York, had gone up about 800% in recent years.
+
+[00:46:17] Sean Manchester:  
+Yes.
+
+[00:46:18] Art Bell:  
+800%. That's pretty big increase in the amount of evil about, isn't it?
 
 [00:46:25] Sean Manchester:  
 Yes, it doesn't surprise me to hear that figure.

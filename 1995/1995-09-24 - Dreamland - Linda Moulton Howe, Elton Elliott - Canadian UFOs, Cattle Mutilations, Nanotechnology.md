@@ -1027,7 +1027,13 @@ Take care. That's Elton Elliott. Why, if man had been meant had meant fly, he'd 
 Nevertheless, would you would you explain that term, the goo?
 
 [01:14:41] Elton Elliott:  
-The gray goo? Yeah, it's the notion that you create a that a machine accidentally runs amok and it it essentially takes oh let's say all carbon based life forms, strips them down to their essential atoms and just turns out goo.
+The gray goo?
+
+[01:14:42] Art Bell:  
+Yeah.
+
+[01:14:42] Elton Elliott:  
+It's the notion that you create a that a machine accidentally runs amok and it it essentially takes oh let's say all carbon based life forms, strips them down to their essential atoms and just turns out goo.
 
 [01:14:55] Art Bell:  
 So all of humanity.

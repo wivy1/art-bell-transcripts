@@ -386,7 +386,13 @@ I don't know what people would ask. It's all pretty self-explanatory, but we can
 This is Ron in Houston, Texas. I'm not in Eugene, Oregon.
 
 [00:31:31] Art Bell:  
-Oh, Ron, Houston, Texas. Yeah, that's what I meant to ask. Where you were? Yes, sir. Okay. Well, you're on the air with Walt.
+Oh, Ron, Houston, Texas. Yeah, that's what I meant to ask. Where you were?
+
+[00:31:35] Caller 1 (Ron):  
+Yes, sir.
+
+[00:31:36] Art Bell:  
+Okay. Well, you're on the air with Walt.
 
 [00:31:39] Caller 1 (Ron):  
 Okay, I was enjoying the whale story with Art Bell.

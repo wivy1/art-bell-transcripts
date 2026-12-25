@@ -842,7 +842,13 @@ Right. Okay. Well, with respect to the information that you're giving to us toni
 On the attack itself, we can't assign any probability on the location, and that's the reason the remote viewing target was detect is that team that's on the loose that that a team is on the loose is 100%, that they are moving toward a target now. As far as we're concerned, ours is 100%. That the attack will go down is problematic because that's in the future. What we remote viewed is their planned attack point. We did not- this is not a forecast, this is not a prediction, this is not anything that a seer would do. This is their actual plans.
 
 [01:05:04] Art Bell:  
-But you're saying with respect to the fact that they exist and they are on the move toward a target is 100 percent 100 percent.
+But you're saying with respect to the fact that they exist and they are on the move toward a target is-
+
+[01:05:10] Edward A. Dames:  
+100%.
+
+[01:05:11] Art Bell:  
+100%.
 
 [01:05:11] Edward A. Dames:  
 Mm-hmm. 100%.

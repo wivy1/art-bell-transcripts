@@ -353,19 +353,25 @@ Hello.
 Hi. Turn your radio off, please.
 
 [00:37:00] Caller 7:  
-Oh, okay. I did. I'm very sorry, Art. I just thank you for taking my call. You folks have really inspired me to the heavens, and I'm saying prayers for your friend. By the way, I wish him the best, and I think it's great he's given his life over to God. And I also wanted to mention about the spankings. I am outraged, absolutely outraged, and the only way that people, these people, whoever they are, they have some major, major problems. They can be overcome. You had a guest on last night with George Noory, and that man, to me, is one of these people that says he mentioned that they can be overcome, but they have to be overcome with love, and we have to forgive them. They have major issues. They have to know that their soul is on the line, and make no mistake about it. Their souls are on the line, and we have to be brave. We have to believe in God and know that we will overcome all of their
+Oh, okay. I did. I'm very sorry, Art. I just thank you for taking my call. You folks have really inspired me to the heavens, and I'm saying prayers for your friend. By the way, I wish him the best, and I think it's great he's given his life over to God. And I also wanted to mention about the spankings. I am outraged, absolutely outraged, and the only way that people, these people, whoever they are, they have some major, major problems. They can be overcome. You had a guest on last night with George Noory, and that man, to me, is one of these people that says he mentioned that they can be overcome, but they have to be overcome with love, and we have to forgive them. They have major issues. They have to know that their soul is on the line, and make no mistake about it. Their souls are on the line, and we have to be brave. We have to believe in God and know that we will overcome all of their evil.
 
 [00:38:02] Art Bell:  
-Evil. Well, that's very charitable of you. As far as I'm concerned, they're idiots.
+Well, that's very charitable of you. As far as I'm concerned, they're idiots.
 
 [00:38:06] Caller 7:  
-They are. They're very ignorant, and they're not knowing what's really going on on the after, on the other side of the after we pass on. Can
+They are. They're very ignorant, and they're not knowing what's really going on on the after, on the other side of the after we pass on.
 
 [00:38:14] Art Bell:  
-You imagine? Can you imagine not being able to give a child-I mean, giving a child a little swat on the back end to stay away from that electric socket or whatever it is for the child's welfare-and then having the police march in
+Can you imagine?
+
+[00:38:15] Caller 7:  
+They're not awake. They're asleep.
+
+[00:38:17] Art Bell:  
+Can you imagine not being able to give a child-I mean, giving a child a little swat on the back end to stay away from that electric socket or whatever it is for the child's welfare-and then having the police march in and arrest you?
 
 [00:38:28] Caller 7:  
-And arrest you? I am, you know what, Art? I am one of these people that ordinarily I don't even believe in corporal punishment. But let me tell you, I was born, I was raised in an upper middle class family, and I got swatted a few times on the butt. And let me-and this is way over the top, way over the top. And we, as a free American society, we need to speak up, speak out. I haven't seen the most recent movie with Tom Cruise and Meryl Streep and Robert Redford, but I read a little like excerpt, and Robert Redford was saying something to that effect: We cannot let people, ignorant people and evil people, overrun this country. This country is great because we have voices.
+I am, you know what, Art? I am one of these people that ordinarily I don't even believe in corporal punishment. But let me tell you, I was born, I was raised in an upper middle class family, and I got swatted a few times on the butt. And let me-and this is way over the top, way over the top. And we, as a free American society, we need to speak up, speak out. I haven't seen the most recent movie with Tom Cruise and Meryl Streep and Robert Redford, but I read a little like excerpt, and Robert Redford was saying something to that effect: We cannot let people, ignorant people and evil people, overrun this country. This country is great because we have voices.
 
 [00:39:17] Art Bell:  
 All right. Look, we can't let the country become overrun by idiots. That's the bottom line. Idiots. I saw a movie. She mentioned movies. I think it was yesterday in which the genetic undoing of America was, in a comedic way, described rather accurately. You know, those with money and wits didn't reproduce, and the idiots did, and maybe that's happening to us. We'll be right back. You know, I am filling in for George Noory this Friday night, Saturday morning. Coming up in a moment, Dr. Michio Kaku. He is an internationally recognized authority in theoretical physics and the environment. He holds the Henry Semat Professorship in theoretical physics at City College and the Graduate Center of the City University of New York. He has lectured all around the world, and his Ph.D. level textbooks are required reading at many of the top physics laboratories. Dr. Kaku graduated from Harvard in 1968, summa cum laude, number one in his physics class received a PhD from the University of California at Berkeley Radiation Lab in 1972. Held a lectureship at Princeton University in 1973. Then joined the faculty of the City University of New York, where he has been a professor of theoretical physics for 25 years. Indeed, is one of the brightest minds in the world right now, and he'll be up next. Dr. Michio Kaku, welcome back to Coast to Coast AM, my friend.

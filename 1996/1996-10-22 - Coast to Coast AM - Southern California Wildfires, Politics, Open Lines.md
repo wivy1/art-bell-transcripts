@@ -4053,7 +4053,7 @@ Oh, that was fantastic.
 Well, it was. A lot of people misunderstood. It was such a critical, important thing that was actually being argued. They thought we should have done the show on what might have been under the Sphinx or in the pyramids or whatever. But what was being argued was near-term, extremely important. And so some people were disappointed. They said, "Well, they want to talk about what was in there, not the politics of what was going to be done to get in there." But it's so right on top of us that it was an important argument, very important.
 
 [02:59:49] Caller 56 (recording):  
-Oh, right. But I had kind of a philosophy question for you. If you held a conference call and you had like Wayne Green, Richard Hoagland, Stan Dale, and then threw Bill Wattenburg in there just for a little reality. When when the conversation got away from you, it
+Oh, right. But I had kind of a philosophy question for you. If you held a conference call and you had like Wayne Green, Richard Hoagland, Stan Deyo, and then threw Bill Wattenburg in there just for a little reality. When when the conversation got away from you, it
 
 [03:00:07] Art Bell (recording):  
 Would it would quickly. Bill Wattenburg would be so angry.
