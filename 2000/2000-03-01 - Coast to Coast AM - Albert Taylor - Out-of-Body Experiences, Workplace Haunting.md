@@ -3391,4 +3391,10 @@ You're a great sport.
 Thank you, sir.
 
 [03:32:07] Art Bell:  
-Good night, Albert. Bye bye. That's it, folks. Tomorrow night, internet security, denial of service attacks, and much worse. Good night.
+Good night, Albert.
+
+[03:32:07] Albert Taylor:  
+Bye bye.
+
+[03:32:08] Art Bell:  
+That's it, folks. Tomorrow night, internet security, denial of service attacks, and much worse. Good night.

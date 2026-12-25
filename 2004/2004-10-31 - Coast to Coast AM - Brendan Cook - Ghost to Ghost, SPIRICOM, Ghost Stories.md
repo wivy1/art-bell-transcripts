@@ -1424,10 +1424,10 @@ Really?
 And there was a woman in the background, and we would have sex practically every night. And I just thought, wow, I must be very lonely. I never woke up from them, but I had these.
 
 [02:13:42] Art Bell:  
-No, you're a million miles from being alone. This is actually quite common. And
+No, you're a million miles from being alone. This is actually quite common.
 
 [02:13:48] Caller 20:  
-Then I, my girlfriend came over like a month later to live with me, and she got a job. And she woke up the first night there screaming because she saw him standing in her doorway. And he tried to have sex with her, and she wanted nothing to do with it.
+And then I, my girlfriend came over like a month later to live with me, and she got a job. And she woke up the first night there screaming because she saw him standing in her doorway. And he tried to have sex with her, and she wanted nothing to do with it.
 
 [02:14:09] Art Bell:  
 We've had like multiple witnesses now, several calls tonight with multiple witnesses, and here's another one. So, so she wouldn't have a thing to do with it, huh?

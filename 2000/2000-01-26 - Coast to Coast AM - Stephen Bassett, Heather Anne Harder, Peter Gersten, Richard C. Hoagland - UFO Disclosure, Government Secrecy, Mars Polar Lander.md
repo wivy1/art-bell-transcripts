@@ -298,7 +298,7 @@ That's right.
 Something took place that caused the man to be quiet.
 
 [00:33:31] Art Bell:  
-Yeah, that sit down that I was talking about a little while ago. Hold on, everybody, stay right where you are. We'll take a break here at the top of the hour, and then we'll continue with Dr. Heather Ann Harder, who is a Democrat, running for the presidency. Very, very interesting woman. I've interviewed her before. And those eyes can read license plates and the part in your hair. That's another issue. Privacy. privacy. Also Stephen Bassett, America's only UFO lobbyist. I'm Art Bell, and this is
+Yeah, that sit down that I was talking about a little while ago. Hold on, everybody, stay right where you are. We'll take a break here at the top of the hour, and then we'll continue with Dr. Heather Anne Harder, who is a Democrat, running for the presidency. Very, very interesting woman. I've interviewed her before. And those eyes can read license plates and the part in your hair. That's another issue. Privacy. privacy. Also Stephen Bassett, America's only UFO lobbyist. I'm Art Bell, and this is
 
 [00:34:30] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

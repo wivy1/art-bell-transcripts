@@ -1118,7 +1118,7 @@ Hi, Art. How you doing?
 Okay.
 
 [02:21:41] Caller 9 (Jeremy):  
-Basically, I'm a big fan of Chuck Fleck, he's a fiction writer, but I think he stumbled across the answer for Bigfoot. He basically stated the reason we aren't finding any bodies is because Bigfoot is related to werewolves, and when, of course, a werewolf would die, it would turn back into a human. I was wondering what you thought, or if you had even heard this theory before.
+Basically, I'm a big fan of Chuck Palahniuk, he's a fiction writer, but I think he stumbled across the answer for Bigfoot. He basically stated the reason we aren't finding any bodies is because Bigfoot is related to werewolves, and when, of course, a werewolf would die, it would turn back into a human. I was wondering what you thought, or if you had even heard this theory before.
 
 [02:22:09] Art Bell:  
 Okay, it's similar to what I said earlier. I mean, the fact that we have not discovered any hard evidence at all-we don't have any bodies-has to allow at least the possibility that this thing is not not completely of this world as we know it, Peter.
