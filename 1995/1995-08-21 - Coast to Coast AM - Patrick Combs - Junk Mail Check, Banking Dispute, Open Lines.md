@@ -1478,7 +1478,7 @@ The personal the personal feel from it just isn't there anymore. And I I think c
 It is a good point. And there was a day when you went to a gas station, Patrick, and they used to wipe your windows and say hi to you and check your oil and stuff. And banks have kind of gone the same way. There's not very much personal attention anymore. And you would think, when $95,000 is involved, you know, they wouldn't they wouldn't be so adverse to giving you a little personal attention.
 
 [01:54:12] Patrick Combs:  
-I really appreciate the the caller's comment. I also bring to attention that I understand that banks have you know they they've got they're guarding our money and they have security policies and they have to have security officers. My customer service complaint in this situation is that if I didn't break the law, I do believe it's wrong to call me and tell me that they're going to put policemen at my door and that I committed an act of fraud.
+I really appreciate the caller's comment. I also bring to attention that I understand that banks have you know they they've got they're guarding our money and they have security policies and they have to have security officers. My customer service complaint in this situation is that if I didn't break the law, I do believe it's wrong to call me and tell me that they're going to put policemen at my door and that I committed an act of fraud.
 
 [01:54:41] Art Bell:  
 They froze your account, right?
@@ -2513,7 +2513,7 @@ I've really, I, I, in a way, I agree with you. I mean, that's that's awful. If y
 Right, and especially what I really appreciated. I mean, I you know, $200 to them is not that big of a deal. But to me, it was a whole week's wages. You know, and and...
 
 [02:43:15] Art Bell:  
-No, I hear you. I hear you, and and thank you. I agree with that lady. That's awful. No, I hear you. You know, and it's not just first interstate, but it's all of the banks. Things are changing, and banks are becoming more technical. Everything's being handled now by computer, and there is less chance of human interaction. There was a day in America where you knew your teller. You know, you knew her by or that him by name, and you know things like this didn't get in the way. If there was a mistake, you sat down with them, and you worked it out. A bank was like a partner, and I'm sure from a sure from a PR point of view, they want it to appear that way today. And in fact, it should be that way. But it is. It sadly, it is changing, and all of us are becoming numb. West of the Rockies, you're on the air. Hello.
+No, I hear you. I hear you, and thank you. I agree with that lady. That's awful. No, I hear you. You know, and it's not just first interstate, but it's all of the banks. Things are changing, and banks are becoming more technical. Everything's being handled now by computer, and there is less chance of human interaction. There was a day in America where you knew your teller. You know, you knew her by or that him by name, and you know things like this didn't get in the way. If there was a mistake, you sat down with them, and you worked it out. A bank was like a partner, and I'm sure from a sure from a PR point of view, they want it to appear that way today. And in fact, it should be that way. But it is. It sadly, it is changing, and all of us are becoming numb. West of the Rockies, you're on the air. Hello.
 
 [02:44:17] Caller 29 (Milton):  
 Hey York, this is Milton in Phoenix, Arizona.

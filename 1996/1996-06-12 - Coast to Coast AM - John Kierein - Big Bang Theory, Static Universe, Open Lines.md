@@ -899,7 +899,7 @@ Yeah, that's true. One other quick question for you, Art.
 Yes.
 
 [01:47:16] Caller 16 (Doctor):  
-When I hear the the numbers, you know, the recording of the voices that say the numbers before the show, I'm curious. One of them, you know, when they repeat when the repeat show comes on, it says, you know, do not call at this time, and it's a woman's voice. I was wondering, is that your wife?
+When I hear the numbers, you know, the recording of the voices that say the numbers before the show, I'm curious. One of them, you know, when they repeat when the repeat show comes on, it says, you know, do not call at this time, and it's a woman's voice. I was wondering, is that your wife?
 
 [01:47:30] Art Bell:  
 No.

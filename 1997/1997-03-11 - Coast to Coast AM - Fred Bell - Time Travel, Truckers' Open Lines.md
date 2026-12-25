@@ -2332,7 +2332,7 @@ Well, my advice would be as follows: call them up and bug them, but politely.
 Right.
 
 [02:09:06] Art Bell:  
-And eventually, we will be there. I mean, we we're beginning to sort of the show is beginning to snowball and catch fire on its own, and we have radio stations now calling us. As a matter of fact, we're getting into kind of a weird thing now where we've got so many affiliates that we have some markets that are fighting about us.
+And eventually, we will be there. I mean, we're beginning to sort of the show is beginning to snowball and catch fire on its own, and we have radio stations now calling us. As a matter of fact, we're getting into kind of a weird thing now where we've got so many affiliates that we have some markets that are fighting about us.
 
 [02:09:30] Caller 16:  
 Oh,
