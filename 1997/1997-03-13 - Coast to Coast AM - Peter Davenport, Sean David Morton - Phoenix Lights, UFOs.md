@@ -5,7 +5,7 @@
 **Topics:** Phoenix Lights, UFOs  
 
 [00:08:08] Art Bell:  
-Virgin, they actually are, but they are the U.S. Virgin Islands, south into South America, North, well to the pole, and worldwide on the internet. This is Coast to Coast AM, and it's a hot time in the old towns tonight. Things are a poppin'. Peter Davenport, who is at the Seattle UFO Reporting Center, has a lot to tell us about what's been going on this evening, this night, perhaps even now in the skies over Arizona and elsewhere. So we're going to get a quick report from Peter Davenport. Then we're going to go to Sean David Morton, who is, you know, we'll have to ask him about that. Really, a prophet, I guess, an investigative reporter, certainly for many TV programs and so forth and so on regarding UFOs, and he's got three new UFO photographs that you've never seen before, but can see right now because we've got them up on the website. One of them allegedly taken from inside a UFO of a Pleiadian, what looks to me like a Pleiadian beam ship. Another incredible photograph taken by a Pleiadian contactee from the top floor of a condo complex next to a golf course in Miami, and an amazingly clear photo of a red and gold plasma craft. Kind of interesting stuff, and all up on the website right now. So we will talk with Sean David Morton about those photographs, about UFOs, about prophecy in general, about what's coming, about Egypt because he just got back from Egypt. So we'll talk a bit about the pyramids and what what what the world is going on at Giza. So we've got a very full plate. That's all ahead tonight.
+Virgin, they actually are, but they are the U.S. Virgin Islands, south into South America, North, well to the pole, and worldwide on the internet. This is Coast to Coast AM, and it's a hot time in the old towns tonight. Things are a poppin'. Peter Davenport, who is at the Seattle UFO Reporting Center, has a lot to tell us about what's been going on this evening, this night, perhaps even now in the skies over Arizona and elsewhere. So we're going to get a quick report from Peter Davenport. Then we're going to go to Sean David Morton, who is, you know, we'll have to ask him about that. Really, a prophet, I guess, an investigative reporter, certainly for many TV programs and so forth and so on regarding UFOs, and he's got three new UFO photographs that you've never seen before, but can see right now because we've got them up on the website. One of them allegedly taken from inside a UFO of a Pleiadian, what looks to me like a Pleiadian beam ship. Another incredible photograph taken by a Pleiadian contactee from the top floor of a condo complex next to a golf course in Miami, and an amazingly clear photo of a red and gold plasma craft. Kind of interesting stuff, and all up on the website right now. So we will talk with Sean David Morton about those photographs, about UFOs, about prophecy in general, about what's coming, about Egypt because he just got back from Egypt. So we'll talk a bit about the pyramids and what the world is going on at Giza. So we've got a very full plate. That's all ahead tonight.
 
 [00:12:31] Art Bell:  
 Here is Peter Davenport at Seattle's UFO Reporting Center, a place that gathers reports from all of you on what's going on out there and what's going on out there tonight includes some rather strange occurrences in Arizona. Here is Peter Davenport. Peter,
@@ -178,7 +178,7 @@ Originally in Switzerland, which just got mired in a morass of egos and differen
 You're right. I can make make them out.
 
 [00:28:52] Sean David Morton:  
-Yes. Well, you can also see the outline of a little rainbow in there as well, because the rainbow is actually reflecting off the off the the clouds and the sunlight.
+Yes. Well, you can also see the outline of a little rainbow in there as well, because the rainbow is actually reflecting off the clouds and the sunlight.
 
 [00:29:01] Art Bell:  
 This looks exactly like the Meier ships.
@@ -351,7 +351,7 @@ According to Carlos, because there are a massive number of earth changes that ar
 Happens. You know how this sounds?
 
 [00:45:28] Sean David Morton:  
-Of course. But when you once again, I'm relating the stories for you and your listeners of the people who are talking about actually. I mean, how much more fantastic does it sound? Somebody actually taking, you know, film or video or photographs of UFOs that actually appear on command. Let me. Another thing I'll send you to Art is let me send you the the video that we have from Carlos, where Carlos sets up a video camera out the window of his kitchen, goes out in front of the camera at night, shines the flashlight on himself, walks into a field about fifty yards away, is shining the flashlight on himself, and the craft literally from out of nowhere physically appears above him and just hangs there for about twenty solid minutes, and then just you know as as as
+Of course. But when you once again, I'm relating the stories for you and your listeners of the people who are talking about actually. I mean, how much more fantastic does it sound? Somebody actually taking, you know, film or video or photographs of UFOs that actually appear on command. Let me. Another thing I'll send you to Art is let me send you the video that we have from Carlos, where Carlos sets up a video camera out the window of his kitchen, goes out in front of the camera at night, shines the flashlight on himself, walks into a field about fifty yards away, is shining the flashlight on himself, and the craft literally from out of nowhere physically appears above him and just hangs there for about twenty solid minutes, and then just you know as as as
 
 [00:46:09] Sean David Morton:  
 Just the way it came.
@@ -417,7 +417,7 @@ Yes, but the people that we that we, I mean, for example, I met with Zahi Hawass
 All right, fine. Let us take let's take it point by point. You were given exclusive permission by Zahi Hawass to film the opening.
 
 [00:51:23] Sean David Morton:  
-Okay, originally, now let me let me explain specifically. Okay, there was there was a numbers of sets of information that I was being given. The first set of information came from Dr. John Sherwood. We were given exclusive permission by Zahi Hawass specifically to film on the Giza Plateau. That's that was a confusion.
+Okay, originally, now let me let me explain specifically. Okay, there was a numbers of sets of information that I was being given. The first set of information came from Dr. John Sherwood. We were given exclusive permission by Zahi Hawass specifically to film on the Giza Plateau. That's that was a confusion.
 
 [00:51:39] Art Bell:  
 Okay, not the chambers beneath the Sphinx, but at Giza. So...
@@ -648,7 +648,7 @@ It's a gigantic clock. It's literally a prophecy in stone. It is a way to show t
 Going to miss it.
 
 [01:15:01] Sean David Morton:  
-Well, no, we're going to be here. It's just a question of of how we're going to then reincarnate. We're part of this group of souls that incarnates in mass. It's very much a transmigration of souls that is moving upwards. And that the the two specific dates that are coming up is from 1985 to 1999 are basically a blank space. And one of the things that I learned is that there there are no prophecies or predictions that literally mankind is shaping reality in 1985. And this was just as as Halley's comet was visible from the Earth. The statement, if you understand the geometry, is that powerful spiritual influences will begin to irradiate the enlightened, bringing them closer to spiritual and material perfection. That began in 85 with the God force literally becoming physically manifest. That then ends on February twelfth of nineteen ninety nine, where it says that, and it simply it simply states the kingdom of heaven comes to earth. And this is if you understand once again the angles. Now, the constellation of Orion is going to be directly above, in other words, at a meridian point directly above the Great Pyramid on May fifth of two thousand.
+Well, no, we're going to be here. It's just a question of of how we're going to then reincarnate. We're part of this group of souls that incarnates in mass. It's very much a transmigration of souls that is moving upwards. And that the the two specific dates that are coming up is from 1985 to 1999 are basically a blank space. And one of the things that I learned is that there there are no prophecies or predictions that literally mankind is shaping reality in 1985. And this was just as as Halley's comet was visible from the Earth. The statement, if you understand the geometry, is that powerful spiritual influences will begin to irradiate the enlightened, bringing them closer to spiritual and material perfection. That began in 85 with the God force literally becoming physically manifest. That then ends on February twelfth of nineteen ninety nine, where it says that, and it simply states the kingdom of heaven comes to earth. And this is if you understand once again the angles. Now, the constellation of Orion is going to be directly above, in other words, at a meridian point directly above the Great Pyramid on May fifth of two thousand.
 
 [01:16:09] Art Bell:  
 Which is also the alignment of the planet
@@ -1203,7 +1203,7 @@ Yeah, I mean it's junk. Twenty, thirty years behind anything the United States h
 I was just wondering whether you had any sense that there's a lot going on, or that it is so much more serious than we are being told.
 
 [02:40:48] Sean David Morton:  
-I think if if if there's any any type of oxygen problems on on a space station are bad. I mean, they're facing the exact same kind of scenario that the Apollo thirteen guys faced, and they're having to cobble together literally cardboard boxes and filters to to filter out the carbon dioxide, very much like the the Apollo thirteen astronauts.
+I think if there's any type of oxygen problems on a space station are bad. I mean, they're facing the exact same kind of scenario that the Apollo thirteen guys faced, and they're having to cobble together literally cardboard boxes and filters to to filter out the carbon dioxide, very much like the the Apollo thirteen astronauts.
 
 [02:41:09] Art Bell:  
 Exactly right. All right, east of the Rockies, you're on the air with Sean David Morton. Hello, where are you, please?

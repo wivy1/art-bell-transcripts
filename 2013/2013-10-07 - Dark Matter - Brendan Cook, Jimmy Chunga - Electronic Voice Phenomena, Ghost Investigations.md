@@ -2490,7 +2490,7 @@ I record music and record voices for a living. So I wanted to ask Your guests, h
 Well, you know, Eddie, this is Chunga. It's Jimmy. I'm I also am in music production. That's what I do. That's kind of my day job. And you know, my answer. Brendan may certainly have a different answer. My answer is I don't know. That's why it's called a phenomenon. Is because we have absolutely no clue as to why the echoes and the sound reverberations can be picked up other than they're just speaking at a frequency that our human ear can't hear,
 
 [02:51:46] Brendan Cook:  
-And that-that's the thing. I mean, we've said this for years. We-we don't know. Again, it's a phenomenon. It's to explain, especially in the mausoleum, because it has that the high marble walls and the
+And that's the thing. I mean, we've said this for years. We don't know. Again, it's a phenomenon. It's to explain, especially in the mausoleum, because it has that the high marble walls and the
 
 [02:52:02] Jimmy Chunga:  
 cathedral-like, you know.
@@ -2613,7 +2613,7 @@ I'm sorry. I'll say it a lot clearer. The acts of life affect the appearance of 
 Wow. Okay. Yeah, that seems to be spot on. Were you gentlemen aware of that?
 
 [02:59:26] Jimmy Chunga:  
-Well, yes, yes, and no, because I mean that's a very common that's a very common belief. However, there are many common beliefs with regard to children and the dead. You know, some people believe that that you know when you die, your soul, your persona, your visible appearance looks as though you're in the prime of your life. Some people again,
+Well, yes, yes, and no, because I mean that's a very common belief. However, there are many common beliefs with regard to children and the dead. You know, some people believe that that you know when you die, your soul, your persona, your visible appearance looks as though you're in the prime of your life. Some people again,
 
 [02:59:53] Art Bell:  
 I'm no expert on any of this, but you have a disproportionate number of children recorded. No question about it.
@@ -3028,7 +3028,7 @@ So for I love it when somebody calls up and says I'm highly skeptical of anythin
 Exactly, that's how I was going to answer this. You know, I am highly skeptical, but there is always a but. I mean, it's like.
 
 [03:26:12] Art Bell:  
-Well, I think it's - I think it's good, too.
+Well, I think it's good, too.
 
 [03:26:13] Jimmy Chunga:  
 I think it's good to kind of walk that line, you know. You, in order to be willing to believe, you've also got to be willing to not believe, you know. You've got to get that kind of that barometer, like right there in the middle.

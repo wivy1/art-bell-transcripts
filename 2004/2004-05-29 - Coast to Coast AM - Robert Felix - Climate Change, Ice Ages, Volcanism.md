@@ -2141,7 +2141,7 @@ That is the traditional teaching, and it is totally wrong. These ice ages begin.
 Then just look what happened to our school textbooks. I mean, what happened? How come? And I mean, it has not changed. The school textbooks still say the same thing, right?
 
 [02:47:56] Robert Felix:  
-They still say the same thing, and it's I don't know why I don't the cycle that I talk about. Why isn't that in any computer models? I know of no geologist in the world who will disavow this cycle. It's called the Milankovitch cycle. It's written in the rocks. It's written in the- the Earth record. It's not denied. If the computer models modelers would put this cycle into their computer models, it would well. It's I think your movie talks about some ancient paleo climate computer models, but if this would be put into those models, it would be a totally different story.
+They still say the same thing, and it's I don't know why I don't the cycle that I talk about. Why isn't that in any computer models? I know of no geologist in the world who will disavow this cycle. It's called the Milankovitch cycle. It's written in the rocks. It's written in the Earth record. It's not denied. If the computer models modelers would put this cycle into their computer models, it would well. It's I think your movie talks about some ancient paleo climate computer models, but if this would be put into those models, it would be a totally different story.
 
 [02:48:40] Art Bell:  
 I and that makes me so much want to talk about some of the plot of the movie, but you're exactly right.

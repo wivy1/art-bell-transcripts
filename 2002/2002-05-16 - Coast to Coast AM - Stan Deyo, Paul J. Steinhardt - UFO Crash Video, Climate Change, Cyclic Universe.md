@@ -1481,7 +1481,7 @@ So far, yes.
 Okay. Well, that would be evidenced, I guess, by the now. Let me try and amplify somewhat thereupon. Does that is that evidenced by the intergalactic redshifts that we observe? The Doppler redshift?
 
 [02:22:21] Paul J. Steinhardt:  
-That's one of the- that's one of the pieces of evidence that-
+That's one of the pieces of evidence that-
 
 [02:22:24] Caller 2:  
 Okay. Could I-

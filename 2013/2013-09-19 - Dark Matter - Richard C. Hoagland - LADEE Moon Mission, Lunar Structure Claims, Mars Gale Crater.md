@@ -1560,7 +1560,7 @@ I would agree. Yeah, I agree.
 We go there. We. It's like archaeology. Are we threatened by the Sumerians? Are we threatened by the you know Assyrians? Are we threatened by the Mayans? No. Why? Because they've been dead and gone a long, long time. Well, whoever left the stuff on the moon and Mars have been dead and gone a long, long time. But the difference is, unlike these pre-technological ruins that we've investigated, the goodies, the spoils, the incredible, wondrous, magical physics and technologies and breakthroughs available from a high-tech civilization in ruins. All you got to do is find a library, and the library will be in the form that we can probably translate with computers and chips and the full state of the art we now have, and you'll
 
 [01:44:20] Art Bell:  
-All right. I'll give you this, Richard. You'll have 3D. If there is a library, if there is a library, and it's on Mars or it's on the Moon, it would have been a it would have been a logical place. Either place would have been a logical one for them to have left archives for us to find. Lots of archives. Go back to 2001, whatever.
+All right. I'll give you this, Richard. You'll have 3D. If there is a library, and it's on Mars or it's on the Moon, it would have been a logical place. Either place would have been a logical one for them to have left archives for us to find. Lots of archives. Go back to 2001, whatever.
 
 [01:44:44] Richard C. Hoagland:  
 Well, look, let's assume the worst case scenario, and something happens, and everything disappears tomorrow morning on Earth, right?

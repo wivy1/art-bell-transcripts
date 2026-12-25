@@ -29,13 +29,13 @@ Well, what happened today? We have at least news today. NBC has officially cance
 Will there be any more episodes aired at all?
 
 [00:03:25] Bryce Zabel:  
-Well, NBC says there will be, and I take them at their word right now. They've had a schedule to to air the final two episodes for a month and a half now, and they will supposedly air on May 24 and May 31. But I'll believe it when I see it. I hope they do air them though, because especially that May 31st episode is about one of the most outrageous episodes of television I've ever ever seen put out out on a on a nationwide network. All
+Well, NBC says there will be, and I take them at their word right now. They've had a schedule to air the final two episodes for a month and a half now, and they will supposedly air on May 24 and May 31. But I'll believe it when I see it. I hope they do air them though, because especially that May 31st episode is about one of the most outrageous episodes of television I've ever ever seen put out on a nationwide network.
 
 [00:03:54] Art Bell:  
-Right, let me ask you why you think your series got canceled.
+All right, let me ask you why you think your series got canceled.
 
 [00:03:59] Bryce Zabel:  
-Well, let's let's be honest. It's not that complicated. We didn't connect with enough people to make it on the number one network. Now, the the the I guess the real heart of the matter though is why didn't we? And I think you could argue there that NBC didn't do us any favors after we got on the air. Yeah, I don't want to get into. I don't want to feel like I'm just doing sour grapes here, but we did get one of the best promotional send offs any networks ever given any show. But then once we got on, we found ourselves pretty much abandoned out there. We, I think you probably remember. I think we talked about it last October. We were on for a couple of episodes, and suddenly we were off for three weeks. And so even at the beginning of the season, we were reassuring people we weren't canceled.
+Well, let's be honest. It's not that complicated. We didn't connect with enough people to make it on the number one network. Now, the the the I guess the real heart of the matter though is why didn't we? And I think you could argue there that NBC didn't do us any favors after we got on the air. Yeah, I don't want to get into. I don't want to feel like I'm just doing sour grapes here, but we did get one of the best promotional send offs any networks ever given any show. But then once we got on, we found ourselves pretty much abandoned out there. We, I think you probably remember. I think we talked about it last October. We were on for a couple of episodes, and suddenly we were off for three weeks. And so even at the beginning of the season, we were reassuring people we weren't canceled.
 
 [00:04:44] Art Bell:  
 There's really no show, in my opinion, that could survive the number of preemptions that you had. How many did you actually have?
@@ -71,7 +71,7 @@ Yeah, absolutely. Television, and you you go and scramble for those the next day
 Really?
 
 [00:07:47] Bryce Zabel:  
-And in in Great Britain, for example, where they basically put a show on and leave it on, and we have, I believe, Monday night at nine o'clock is our timeslot in Great Britain. Last I heard, we had a twenty-one share, which would make you a total hit in the United States, and and even in Great Britain, our numbers are as strong as the ER numbers are in Great Britain.
+And in Great Britain, for example, where they basically put a show on and leave it on, and we have, I believe, Monday night at nine o'clock is our timeslot in Great Britain. Last I heard, we had a twenty-one share, which would make you a total hit in the United States, and even in Great Britain, our numbers are as strong as the ER numbers are in Great Britain.
 
 [00:08:08] Art Bell:  
 So, here's what everybody's going to want to know.
@@ -83,7 +83,7 @@ Sure.
 Is Dark Skies dead?
 
 [00:08:13] Bryce Zabel:  
-Not at all. I don't think it's dead at all. I. I. I am glad, in fact, that NBC went first. And if they were going to cancel us, I'm glad they've got it out of the way, because it's a new environment than it used to be. It used to be that if you were one of the shows on one of the big three networks and they canceled you, that was the end of the line. And it's changed because now there aren't just three networks. There's all kinds of different places. And in fact, the networks are routinely taking shows that get canceled from one network and putting them on theirs. NBC did it to several shows itself last year. So what we're planning to do, the the fans are acting in concert to tell the other networks that since NBC was foolish enough to cancel the show, that if they're smart enough to pick it up and put it on their schedule, that they will follow the show to the other guy's network.
+Not at all. I don't think it's dead at all. I. I. I am glad, in fact, that NBC went first. And if they were going to cancel us, I'm glad they've got it out of the way, because it's a new environment than it used to be. It used to be that if you were one of the shows on one of the big three networks and they canceled you, that was the end of the line. And it's changed because now there aren't just three networks. There's all kinds of different places. And in fact, the networks are routinely taking shows that get canceled from one network and putting them on theirs. NBC did it to several shows itself last year. So what we're planning to do, the fans are acting in concert to tell the other networks that since NBC was foolish enough to cancel the show, that if they're smart enough to pick it up and put it on their schedule, that they will follow the show to the other guy's network.
 
 [00:09:05] Art Bell:  
 What about one other alternative that would be financing and syndication? I'm sure you've
@@ -101,7 +101,7 @@ It's not the end of the line when you have international success because we are 
 Well, if you're pulling 20 shares in Britain where they're running it consecutively as it should be run, I would say there's definite hope.
 
 [00:10:34] Bryce Zabel:  
-There, you know, I know a lot. I've had some friends today call and say, "Gee, I'm really sorry to hear what happened." And the the point is, the fans and myself, we've all been expecting this. We we knew this was coming weeks ago. I mean, let's face it. When someone puts you in a nine week preemption, that's pretty much you know you don't need to end of the line.
+There, you know, I know a lot. I've had some friends today call and say, "Gee, I'm really sorry to hear what happened." And the point is, the fans and myself, we've all been expecting this. We knew this was coming weeks ago. I mean, let's face it. When someone puts you in a nine week preemption, that's pretty much you know you don't need to end of the line.
 
 [00:10:52] Bryce Zabel:  
 Yeah, I don't think you need a newspaper headline to tell you what's happening. So we've been planning all along how to how to take the show on the road. And and I have to tell you, I am quite heartened by what's going on. And I owe it all to the internet. Not only has the network situation changed, but the internet has allowed fans of television series to get together.
@@ -116,7 +116,7 @@ And to act in mass action in a way that gets people's attention.
 What have you got going on the internet? How can people help out? What can they do?
 
 [00:11:24] Bryce Zabel:  
-Well, great question. Lots of places to to get involved. I'll tell you what. Let me just give you just a tiny bit of background. You'll see what you can do. When I started checking my email box a few weeks ago, I found it overflowing. Not probably as much as as as yours does, but maybe because I was harder to find. But there were all kinds of fans saying that I should do something to help save the show. And of course, my response is an executive producer can't save a show. Only the fans can really do that. And I wanted to talk to people and tell them what they could do, but I didn't have time to answer everybody individually. So I composed kind of an open letter to the fans and sent it off to these people. Well, before long, this open letter has been posted on anywhere from eight to a dozen websites internationally, where people and it's got the addresses in it where you can write and the names of the people who you should write to and their phone numbers and their email addresses. So it's really news you can use. And and more than that, these this open letter ended up becoming kind of an electronic chain letter. One guy sent it to ten thousand people on his list.
+Well, great question. Lots of places to get involved. I'll tell you what. Let me just give you just a tiny bit of background. You'll see what you can do. When I started checking my email box a few weeks ago, I found it overflowing. Not probably as much as as as yours does, but maybe because I was harder to find. But there were all kinds of fans saying that I should do something to help save the show. And of course, my response is an executive producer can't save a show. Only the fans can really do that. And I wanted to talk to people and tell them what they could do, but I didn't have time to answer everybody individually. So I composed kind of an open letter to the fans and sent it off to these people. Well, before long, this open letter has been posted on anywhere from eight to a dozen websites internationally, where people and it's got the addresses in it where you can write and the names of the people who you should write to and their phone numbers and their email addresses. So it's really news you can use. And and more than that, these this open letter ended up becoming kind of an electronic chain letter. One guy sent it to ten thousand people on his list.
 
 [00:12:33] Bryce Zabel:  
 And it's chasing around the world right now. And and I have a feeling that there are a lot of network executives that are getting a lot of letters. And what we've been urging people to do is to send snail mail opposed to email, because you can always delete email, but when and you can't dump it on somebody's desk. That's right. If you show the commitment to buy a thirty-two cent stamp and to write a letter, that will raise their consciousness because they have to deal with that letter. They have to figure out who's going to read it, how to answer it, and when they're getting hundreds or thousands of them, that really can make a big difference. So, the answer to your question, what can people do? Is they can either try to find that letter with the addresses, which is posted on a number of websites. One of them right now that comes to mind is the sixty greatest conspiracies website. But you know what? If we could get it on your website, then people could download it from there.
@@ -125,7 +125,7 @@ And it's chasing around the world right now. And and I have a feeling that there
 Well, believe me, we can. If I know where to go and get it, I would be glad to post it.
 
 [00:13:33] Bryce Zabel:  
-Well, you and I will make that arrangement later, and and I would think that then, it's really boiled down to the addresses now. There are certain key players that need to get snail mail, real letters in the the very near future, to raise their consciousness that there are people out there that actually wanted to see the show, and would like to see it on their network next year. And once that happens, Sony goes out to those various people and and says, "We'll make you a deal," and then we'll be back.
+Well, you and I will make that arrangement later, and and I would think that then, it's really boiled down to the addresses now. There are certain key players that need to get snail mail, real letters in the the very near future, to raise their consciousness that there are people out there that actually wanted to see the show, and would like to see it on their network next year. And once that happens, Sony goes out to those various people and says, "We'll make you a deal," and then we'll be back.
 
 [00:14:03] Art Bell:  
 All right. I'm sure that we can get it. As a matter of fact, we've got something up there right now. I'm trying to figure out what it is.
@@ -293,10 +293,10 @@ Well, Sci-Fi Channel is an excellent idea, and in fact, USA, which is the parent
 I think the people that watch the channel are right up the you know right up the alley of the people that we're watching yours.
 
 [00:25:05] Bryce Zabel:  
-Sci-Fi Channel is a terrific place to to be exposed, and in fact, I hope if no matter what happens, to to sell the first season of Dark Skies to the Sci-Fi Channel so that people can actually watch it in chronology and enjoy it. All
+Sci-Fi Channel is a terrific place to be exposed, and in fact, I hope if no matter what happens, to sell the first season of Dark Skies to the Sci-Fi Channel so that people can actually watch it in chronology and enjoy it.
 
 [00:25:20] Caller 1 (Jeff):  
-Righty, and my last absolute last question to you.
+All righty, and my last absolute last question to you.
 
 [00:25:23] Bryce Zabel:  
 Yes,

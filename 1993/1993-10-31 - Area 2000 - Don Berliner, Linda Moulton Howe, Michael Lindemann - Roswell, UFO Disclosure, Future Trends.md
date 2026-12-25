@@ -862,7 +862,7 @@ But what is your view?
 [01:16:07] Don Berliner:  
 That it's almost certainly genuine. It may have been jimmied up. There may have been some cutting and pasting involved. It's certainly incomplete, but either it's genuine or it is so close to the real thing that you could hardly tell the two of them apart because it makes sense.
 
-It fits what reasonably would have been done, and there's no way to prove at this stage of the game, at least, that it's genuine, because the few people who would know are not going to talk, and so far, no one's proven that it's that it's a hoax.
+It fits what reasonably would have been done, and there's no way to prove at this stage of the game, at least, that it's genuine, because the few people who would know are not going to talk, and so far, no one's proven that it's a hoax.
 
 [01:16:52] Art Bell:  
 All right. Wildcard line three. You're on the air with Don Berliner in Las Vegas. Hi.

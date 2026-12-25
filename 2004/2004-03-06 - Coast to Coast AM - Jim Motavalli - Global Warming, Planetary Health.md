@@ -259,7 +259,7 @@ Yes, sir.
 I didn't catch what their experimentation was, equipment that they were using there.
 
 [00:36:05] Art Bell:  
-Well, I didn't either. They they weren't talking about that. They were on a, they were actually on a floe. So in other words, the station was actually moving with the rest of the floes, and it almost never happens. But some giant piece of ice came right up and collapsed, destroying 90% of that station. I mean, it's an amazing story.
+Well, I didn't either. They weren't talking about that. They were on a, they were actually on a floe. So in other words, the station was actually moving with the rest of the floes, and it almost never happens. But some giant piece of ice came right up and collapsed, destroying 90% of that station. I mean, it's an amazing story.
 
 [00:36:26] Caller 5 (Ted):  
 Right, and and because of that, that's my next question. If any of your listeners might be able to understand it, do you think it's possible that a U.S. sub came up underneath and maybe nudged it a little?
@@ -421,7 +421,7 @@ Then you should go to a public library where they have computers you can use.
 And that's the only way to get to it.
 
 [00:41:25] Art Bell:  
-Well, that'd be my best suggestion, miss. Pankau. Maybe you can call a bookstore and and simply inquire about that book by reciting his last name, Pankau. That would be my my best guess for you right now. Wildcard line, you're on the air.
+Well, that'd be my best suggestion, miss. Pankau. Maybe you can call a bookstore and simply inquire about that book by reciting his last name, Pankau. That would be my my best guess for you right now. Wildcard line, you're on the air.
 
 [00:41:44] Caller 9:  
 Hi. Hi, Art. Say, in regard to this antenna of yours,
@@ -505,7 +505,7 @@ It's already begun. It's underway. There's there are massive signs of it in ever
 A lot of people don't understand how global warming. In fact, they laugh at it, and you know, they use this to dismiss it. Well, and it's getting so warm. Then how come it's so damn cold? You know, very typical.
 
 [00:48:51] Jim Motavalli:  
-Well, right. Well, it's one of the reasons I say that we should talk about climate change as opposed to global warming because there are many different effects associated with it. Warming is probably the main one, but we're also talking about cooling. Because we're talking about Europe changes to the Gulf Stream that will cause massive cooling in in Western Europe. But we're also talking about escalation in storms around the world, droughts, flooding, changes in in ice pack and and rain availability, river river levels. All these things will be changed by this phenomenon, and it's certainly major changes to animal and plant species.
+Well, right. Well, it's one of the reasons I say that we should talk about climate change as opposed to global warming because there are many different effects associated with it. Warming is probably the main one, but we're also talking about cooling. Because we're talking about Europe changes to the Gulf Stream that will cause massive cooling in in Western Europe. But we're also talking about escalation in storms around the world, droughts, flooding, changes in ice pack and rain availability, river levels. All these things will be changed by this phenomenon, and it's certainly major changes to animal and plant species.
 
 [00:49:31] Art Bell:  
 Jim, even the insurance companies are getting worried. First hour, I read a report from the second-largest insurance company in the world in Switzerland, and they're saying a man-made catastrophe is on the way, and it may drive them out of business.
@@ -852,7 +852,7 @@ I did certainly.
 It's a very moving movie, but what it doesn't say is that the swordfish boats are the type represented in *A Perfect Storm*, they have overfished the swordfish resource to the point that the swordfish they're catching now are babies compared to the ones they caught 20 or 30 years ago, and that's why a number of restaurants have banded together and said they wouldn't sell swordfish anymore because this is an overfished resource. Now, if you add to that what we're doing in terms of affecting their food chain and making making it harder and harder for them to find food, I think you'll see how we really risk losing the vast ocean resource.
 
 [01:15:47] Art Bell:  
-How important is the ocean to our life? And and by that I mean the health of the ocean, whether there's plankton, the salinity levels, the you know the levels of temperature from the the melting ice caps. I'm trying to drive this home to people is what I'm trying to do. So many environmentalists, Jim, talk about these things, but it seems so esoteric when you talk about them. It doesn't drive home to people. They don't get it, or they don't care.
+How important is the ocean to our life? And by that I mean the health of the ocean, whether there's plankton, the salinity levels, the you know the levels of temperature from the melting ice caps. I'm trying to drive this home to people is what I'm trying to do. So many environmentalists, Jim, talk about these things, but it seems so esoteric when you talk about them. It doesn't drive home to people. They don't get it, or they don't care.
 
 [01:16:17] Jim Motavalli:  
 Well, that's why I'm trying to connect it to the fish on people's plates.
@@ -1208,7 +1208,7 @@ But but they are finding dead areas of ocean, and I don't just mean coral. I mea
 Right, right. And again, the the balance in the sea is very delicate, and when you lose coral, you lose whole whole undersea systems.
 
 [01:40:51] Art Bell:  
-So you're saying the rest the rest of the things like fish and all the rest are are that dependent on the coral?
+So you're saying the rest the rest of the things like fish and all the rest are that dependent on the coral?
 
 [01:40:58] Jim Motavalli:  
 Yeah, let me give you an example of something we did in California. Our chapter by Orna Izakson on California looks at what's called tide pools. These little pools of water left by the tide going in and out.
@@ -1256,7 +1256,7 @@ Isn't that something?
 Yeah.
 
 [01:44:29] Art Bell:  
-And again, I'm forced to say, all right, fine. What does this mean to people in Hawaii or anywhere else? What's the the bigger meaning for us of all of this?
+And again, I'm forced to say, all right, fine. What does this mean to people in Hawaii or anywhere else? What's the bigger meaning for us of all of this?
 
 [01:44:41] Jim Motavalli:  
 Well, I always say that you know, extinct is forever. We will never get these species back. When this little bird that evolved over hundreds of thousands of years to have this beautifully curved beak to eat this nectar from this native plant disappears, we can't recreate it. I mean, some people think.

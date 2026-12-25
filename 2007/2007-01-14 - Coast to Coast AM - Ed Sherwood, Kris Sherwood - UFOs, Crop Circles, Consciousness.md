@@ -235,7 +235,7 @@ Yeah.
 Anyways, reason I was calling in reference to the extraterrestrial origin of our DNA-it is absolutely true. The Earth is one of many, many planets that have been seeded in order to have. We're on prison rehabilitation planets. Okay, we are actually in a race of beings that are non-physical, and we are being kept on these planets in order to rehab ourselves so we can rejoin our trillions of fellow beings in the ether. What they call the ether.
 
 [00:32:08] Art Bell:  
-So we're kind of like the we're kind of like the galaxy version of Australia.
+So we're kind of like the galaxy version of Australia.
 
 [00:32:12] Caller 6 (David):  
 Exactly, and if you take any part of society and correlate it with a prison society, you'll find that the people that are in charge of our countries are the same as the prison gang bosses in prison, and the wardens are the angels and such. And I don't know who God or what God is, so I could tell you that.
@@ -367,7 +367,7 @@ Well, we're seeing all kinds of things. We have been witnessing spheres, for exa
 God, all right. It's hard to even know where to begin. Again, this is a very heavily populated area. You know, it's a very heavily populated area, and there should be other eyewitnesses.
 
 [00:42:02] Kris Sherwood:  
-Well, there have been, there have been. We've had people email us photos of very similar objects in a relatively similar area, up to West LA and and parts over toward the Valley. We
+Well, there have been, there have been. We've had people email us photos of very similar objects in a relatively similar area, up to West LA and parts over toward the Valley. We
 
 [00:42:14] Ed Sherwood:  
 Saw
@@ -790,7 +790,7 @@ I feel that if you took that number and you put that question into the computer,
 No, but they can fool a lot of people, which they have done.
 
 [01:47:26] Ed Sherwood:  
-And and we feel from the evidence that we have found that most non-man-made crop circle formations that have appeared over the last twenty years were a communication. And as a communication, it had a beginning, a middle, and an end. And if you were, if you if you noticed what the communication was and when it started and where it was going, you could see where it ended up. And we feel like this was a prophesized. prophesised, prophetic phenomenon of our time, which, to a large extent, was was not recognised because, partly, largely, to the prodigious amount of human circle making that there has been.
+And and we feel from the evidence that we have found that most non-man-made crop circle formations that have appeared over the last twenty years were a communication. And as a communication, it had a beginning, a middle, and an end. And if you were, if you if you noticed what the communication was and when it started and where it was going, you could see where it ended up. And we feel like this was a prophesized. prophesised, prophetic phenomenon of our time, which, to a large extent, was not recognised because, partly, largely, to the prodigious amount of human circle making that there has been.
 
 [01:48:20] Art Bell:  
 All right, have the non-manmade crop circles ended?

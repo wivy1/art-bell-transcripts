@@ -601,7 +601,7 @@ Two years ago, when Alan Bean, and it's interesting that Alan Bean has, has been
 Sure.
 
 [00:55:03] Richard C. Hoagland:  
-The thing that struck strikes me about Bean is that Bean was a visual guy. Alan Bean, when he retired from the astronaut corps, became an artist. Alan Bean is a professional artist, and he's a damn good artist. All right. And I used to do art when I was in the museum game back in Springfield. One of the things that I did was I painted. And when I went to NBC as a as an unpaid consultant the night of the first Surveyor landing, I came back to the museum from from New York, you know, in ’65 or ’66, and I painted the the version of what it would have been like to stand on the moon next to Surveyor, looking up at the Earth, which still hangs in the Museum of Science in Springfield, Massachusetts. One of my heroes was Chesley Bonestell, who was the first real realistic space illustrator of this century. When Alan Bean retired from being an astronaut, he took his talent and turned into a professional space illustrator, and he has produced all kinds of artwork, centering and you know, moving around the theme of the Apollo missions to the moon. So his artistic background and training and curiosity and talent was honed to a fine art, pun intended, in terms of his later profession, and he's done some very, very, very striking work, which has captured the essence of the Apollo spirit and what we all thought was going on.
+The thing that struck strikes me about Bean is that Bean was a visual guy. Alan Bean, when he retired from the astronaut corps, became an artist. Alan Bean is a professional artist, and he's a damn good artist. All right. And I used to do art when I was in the museum game back in Springfield. One of the things that I did was I painted. And when I went to NBC as a as an unpaid consultant the night of the first Surveyor landing, I came back to the museum from from New York, you know, in ’65 or ’66, and I painted the version of what it would have been like to stand on the moon next to Surveyor, looking up at the Earth, which still hangs in the Museum of Science in Springfield, Massachusetts. One of my heroes was Chesley Bonestell, who was the first real realistic space illustrator of this century. When Alan Bean retired from being an astronaut, he took his talent and turned into a professional space illustrator, and he has produced all kinds of artwork, centering and you know, moving around the theme of the Apollo missions to the moon. So his artistic background and training and curiosity and talent was honed to a fine art, pun intended, in terms of his later profession, and he's done some very, very, very striking work, which has captured the essence of the Apollo spirit and what we all thought was going on.
 
 [00:56:26] Art Bell:  
 Well, this makes it all the more difficult.
@@ -688,7 +688,7 @@ Somebody.
 Unless art, we really don't want to know.
 
 [01:00:03] Art Bell:  
-Unless we don't want to to know.
+Unless we don't want to know.
 
 [01:00:04] Richard C. Hoagland:  
 I am, I am beginning to feel that we're dealing much less with conspiracy, which is a word I'm becoming to really, you know, detest.
@@ -871,7 +871,7 @@ Now there's a reason for that. Mars is too narrowly focused. We now have demonst
 Yes.
 
 [01:15:26] Richard C. Hoagland:  
-I'm beginning to suspect that it's not limited just to that. There's other NASA data sets that we've been quietly looking at that are very provocative and troubling. If you don't understand that, maybe you're looking at artificial stuff as opposed to natural stuff, and that will be discussed in in future you know programs that you and I will do and future things that we will publish. Fine. The point is that we needed a broader focus. So I've been thinking for the last week or so as we're building up to this, what are we going to do? How do we move the focus and broaden it from Mars to the whole NASA solar system exploration and probing questions on what is really out there? And I realized that already the name had been given to us. But a few nights ago, Alan Keyes, who was a very interesting person,
+I'm beginning to suspect that it's not limited just to that. There's other NASA data sets that we've been quietly looking at that are very provocative and troubling. If you don't understand that, maybe you're looking at artificial stuff as opposed to natural stuff, and that will be discussed in future you know programs that you and I will do and future things that we will publish. Fine. The point is that we needed a broader focus. So I've been thinking for the last week or so as we're building up to this, what are we going to do? How do we move the focus and broaden it from Mars to the whole NASA solar system exploration and probing questions on what is really out there? And I realized that already the name had been given to us. But a few nights ago, Alan Keyes, who was a very interesting person,
 
 [01:16:14] Art Bell:  
 Yes,
@@ -1026,7 +1026,7 @@ And I have a nine o'clock interview tomorrow morning.
 Oh my! Well, you both better get to bed. And I want to thank you both again for being here. The audience was starving for information. They'd been teased by all you'd said and I'd said, and then they never got to see it on C-SPAN. So I'm glad to be able to get the real story of what occurred out. And-
 
 [01:23:39] Richard C. Hoagland:  
-Well, you know, this is just the beginning. I think we've started the process. The the reaction of of the rank and file in the press corps that were there was very positive. And Ken, you know, if you question me, you know, just don't be shy. The fact that Sarah McClendon was there, that she's invited me back, that she wants to introduce me to more people.
+Well, you know, this is just the beginning. I think we've started the process. The reaction of the rank and file in the press corps that were there was very positive. And Ken, you know, if you question me, you know, just don't be shy. The fact that Sarah McClendon was there, that she's invited me back, that she wants to introduce me to more people.
 
 [01:23:59] Art Bell:  
 Absolutely.

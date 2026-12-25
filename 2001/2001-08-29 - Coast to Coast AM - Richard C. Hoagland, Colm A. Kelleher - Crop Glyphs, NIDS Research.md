@@ -270,7 +270,7 @@ Yeah, I think it's definitely a new level of sophistication, and beginning with 
 Any comments on the face itself, other than the technical aspects of how it might have been made? How does the face strike you?
 
 [00:27:00] Colm Kelleher:  
-Well, I've got a printout on my wall which I'm looking right at right now. I just printed it out from the Crop Circle Connector website, and to me, my interpretation is that it looks definitely human, and it looks like a- almost like a teenager looking out through a very, very small window. And I know there's been lots of interpretations about sure pre you know Neanderthal type features and this kind of thing, but as I'm looking at right across the room and I it's you know it's a superficial look. That's what I see. It's just a young boy just looking out a small window, with an expression that is not particularly happy.
+Well, I've got a printout on my wall which I'm looking right at right now. I just printed it out from the Crop Circle Connector website, and to me, my interpretation is that it looks definitely human, and it looks like almost like a teenager looking out through a very, very small window. And I know there's been lots of interpretations about sure pre you know Neanderthal type features and this kind of thing, but as I'm looking at right across the room and I it's you know it's a superficial look. That's what I see. It's just a young boy just looking out a small window, with an expression that is not particularly happy.
 
 [00:27:52] Art Bell:  
 What do you think the media ultimately is going to do? There is a warming up that's going on right now. I mean, it's been on Fox, you know, it's been on CNN.

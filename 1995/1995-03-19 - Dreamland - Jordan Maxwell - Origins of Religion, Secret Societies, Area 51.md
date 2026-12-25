@@ -10,7 +10,7 @@ Welcome to Dreamland, a program dedicated to an examination of areas in the huma
 [00:00:40] Art Bell:  
 Indeed it is. Another Sunday evening and Dreamland's on the air. Hi, everybody. I'm Art Bell. As you just heard, on this program we explore areas not so easily pinned down and put in a box. I'd like to welcome a whole raft of new radio stations to the network.
 
-KTBR AM in Roseburg, Oregon. Welcome. Another in the family of the Oregon stations. WINK AM in Fort Myers, Florida. Welcome to Dreamland and the network. Good to have you on board. Another Florida station. WTDY in Madison, Wisconsin. Welcome. KHSN in Coos Bay, Oregon. Welcome. And KDWN. It's been a long wait for some people in in Las Vegas for Dreamland, but you are online, so welcome to that entire group of radio stations. Great to have you online.
+KTBR AM in Roseburg, Oregon. Welcome. Another in the family of the Oregon stations. WINK AM in Fort Myers, Florida. Welcome to Dreamland and the network. Good to have you on board. Another Florida station. WTDY in Madison, Wisconsin. Welcome. KHSN in Coos Bay, Oregon. Welcome. And KDWN. It's been a long wait for some people in Las Vegas for Dreamland, but you are online, so welcome to that entire group of radio stations. Great to have you online.
 
 First, as always, we will go to Philadelphia, and we will speak in a moment with Linda Moulton Howe. Then, coming up, Jordan Maxwell, who will talk about a chapter of a book he wrote called "The Book the Church Doesn't Want You to Read," and he will- he'll focus on religious texts, implications that human history has been manipulated by non-human entities pretending to be gods, pretending to be gods and angels, and that should be fascinating. He'll also talk some about Area 51.
 
@@ -120,7 +120,7 @@ So that was it. So we didn't have anything at all, and we were not able to take 
 Jordan, what do you know about Area 51, aside from the sighting that you just had?
 
 [00:12:20] Jordan Maxwell:  
-Well, I really, I really don't know that much about it. Its history. I, as I said, I talked with my friends up there and they gave me a little bit of the background.
+Well, I really don't know that much about it. Its history. I, as I said, I talked with my friends up there and they gave me a little bit of the background.
 
 I'll tell you what I feel. My gut feeling about Area 51 and that area where we call the Little A'Le'Inn is located. Once you go up there, you, you have to be there yourself to understand what I'm saying. There is a definite, definite feeling there that there's something going on, and that there's definitely something spiritual happening there. And so I am totally sure that there's something going on up there, and, but I just don't know what yet.
 
@@ -128,7 +128,7 @@ I'll tell you what I feel. My gut feeling about Area 51 and that area where we c
 All right.
 
 [00:13:03] Jordan Maxwell:  
-And so I'm, I'm fascinated by that place, and what you know, and I really don't know what, what to say about the military part of it. That was one of the things that was frightening me, really and legitimately scaring me, is I wasn't really too worried about what we were seeing in the sky as much as I was what maybe the military was going to come down on our heads, and we were out in the middle of nowhere, and they could take us away, and we'd never be found.
+And so I'm fascinated by that place, and what you know, and I really don't know what, what to say about the military part of it. That was one of the things that was frightening me, really and legitimately scaring me, is I wasn't really too worried about what we were seeing in the sky as much as I was what maybe the military was going to come down on our heads, and we were out in the middle of nowhere, and they could take us away, and we'd never be found.
 
 [00:13:32] Art Bell:  
 Actually, I think they have a civilian security service up there.
@@ -140,7 +140,7 @@ Well, probably.
 All right, Jordan. You talk a great deal about symbols and mythology.
 
 [00:13:41] Jordan Maxwell:  
-Yes, that is actually the, the subject, which I am most interested in is the influence of secret societies and fraternal orders on us today, and, and how they affect us, and that's the thing that I have been very interested in for some time.
+Yes, that is actually the subject, which I am most interested in is the influence of secret societies and fraternal orders on us today, and, and how they affect us, and that's the thing that I have been very interested in for some time.
 
 If you, if you go back into the occult symbols that are used in religion and the secret societies, the fraternal orders, you will find that we're using the same symbols today.
 
@@ -200,7 +200,7 @@ Still trying to understand, though. Did you hear a conversation when you were yo
 [00:19:05] Jordan Maxwell:  
 Yes, and not exactly in those words, but, but the general tenor of the conversation was that, you know, I remember my mother saying, "Don't repeat these things that you hear, you know, the men talking about."
 
-The general idea was that there, there is a priesthood or, or an order of power in the world, and these people, for instance, a classic example I can, I can give you today is the, is that group that meets up in Northern California, the Bohemian Society. The Bohemian Society meets for a couple of weeks in July every year, and their symbol, they have a symbol and they have ceremonies in front of bonfires at 12 midnight. And, and I have pictures of this where presidents and all of the big shots in government and industry meet for two weeks out of the year, as I said.
+The general idea was that there, there is a priesthood or, or an order of power in the world, and these people, for instance, a classic example I can give you today is the, is that group that meets up in Northern California, the Bohemian Society. The Bohemian Society meets for a couple of weeks in July every year, and their symbol, they have a symbol and they have ceremonies in front of bonfires at 12 midnight. And, and I have pictures of this where presidents and all of the big shots in government and industry meet for two weeks out of the year, as I said.
 
 [00:19:59] Art Bell:  
 I've heard of it.
@@ -220,7 +220,7 @@ Obviously, the people who lead this world are very wise because they can, like t
 Well, what do you think goes on at these meetings? I mean, somehow in my mind's eye, I just picture our vice president and President Clinton dancing around a giant owl, and I'm, I'm trying to figure out what you think goes on at these meetings. I mean, is there some imparting of knowledge or sharing of knowledge, or is it sort of like a ritual? Or what's the-
 
 [00:21:07] Jordan Maxwell:  
-I think rituals have a lot to do with it. I think that there are certain spiritual values and knowledge which is held in common by the association, which is acted out in ritual. You know, as, as, as I said, the, the fire beneath the owl. There are obviously overtones. Occult symbols and emblems, which are, which have occult overtones.
+I think rituals have a lot to do with it. I think that there are certain spiritual values and knowledge which is held in common by the association, which is acted out in ritual. You know, as I said, the fire beneath the owl. There are obviously overtones. Occult symbols and emblems, which are, which have occult overtones.
 
 [00:21:37] Art Bell:  
 An obvious question would be: many of the rich and powerful are said to be interested in an international single order or the one world government, if you want. Is it somehow all related to that?
@@ -235,7 +235,7 @@ It does.
 But-
 
 [00:22:20] Art Bell:  
-Secret of the bell or something. And then I would, I would even further speculate that somehow all of this world source-
+Secret of the bell or something. And then I would even further speculate that somehow all of this world source-
 
 [00:22:30] Jordan Maxwell:  
 Well, I, no, that's, that is one of the things which I totally believe. I think that there is some sort of a connection between the world government, if you please, some sort of an overstate over the world. And most, I have heard politicians and I've heard knowledgeable people in that the United Nations is based on some sort of a world system of government.

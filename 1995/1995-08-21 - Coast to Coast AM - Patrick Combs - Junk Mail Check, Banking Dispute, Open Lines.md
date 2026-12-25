@@ -591,7 +591,7 @@ Would 95 grand do?
 I'll bet it would. Hold on just one moment, Patrick. We'll be right back.
 
 [01:01:23] Art Bell:  
-Back now to Patrick Combs in of of all places, Kansas City. Patrick, You're not out there conferring with a guy named Markham, are you?
+Back now to Patrick Combs in of all places, Kansas City. Patrick, You're not out there conferring with a guy named Markham, are you?
 
 [01:01:34] Patrick Combs:  
 No. No.
@@ -612,7 +612,7 @@ I want to tell you two more things, and then let me tell you in all sincerity.
 All right.
 
 [01:01:48] Patrick Combs:  
-You. This is the best. This is the best radio interview that I've done yet. In in that I feel that you are a very attentive, intelligent questioner.
+You. This is the best. This is the best radio interview that I've done yet. In that I feel that you are a very attentive, intelligent questioner.
 
 [01:01:59] Art Bell:  
 Thank you.

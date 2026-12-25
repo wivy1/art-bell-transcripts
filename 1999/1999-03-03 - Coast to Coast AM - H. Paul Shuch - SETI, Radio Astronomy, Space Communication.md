@@ -140,7 +140,7 @@ And perhaps he did not disturb nor fully excavate.
 Right.
 
 [00:31:11] Art Bell:  
-But he was at least aware that they were not going to come up with a total goose egg. That's my - That's my take.
+But he was at least aware that they were not going to come up with a total goose egg. That's my take.
 
 [00:31:17] Caller 2 (Raymond):  
 Yeah. Sure. And can I say something about Richard C. Hoagland?

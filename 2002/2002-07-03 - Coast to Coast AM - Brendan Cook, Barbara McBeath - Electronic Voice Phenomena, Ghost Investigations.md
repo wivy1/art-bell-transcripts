@@ -20,7 +20,13 @@ I'm doing okay. You're in a truck, I bet, somewhere.
 Yeah, I'm rolling north through the Tar Heel.
 
 [00:21:43] Art Bell:  
-Oh, all right, in the in in Carolina. Yep. Okay. Yes, sir. What's up?
+Oh, all right, in the in in Carolina.
+
+[00:21:45] Caller 1:  
+Yep.
+
+[00:21:46] Art Bell:  
+Okay. Yes, sir. What's up?
 
 [00:21:48] Caller 1:  
 First of all, I appreciate you keeping me up every night.
@@ -125,7 +131,7 @@ What is happening to Doctor Anderson? Have you got involved with his family?
 No, listen. No, well, we're trying. We have tried. We had numbers. We had websites. We had, and I'm telling you, man, just.
 
 [00:27:51] Caller 3 (Joe):  
-Well, the reason that I ask is maybe you can have this professor on, this guy from from Italy who built this other time machine. Because if this thing works, maybe the Air Air Force or Area 51, which I hope you do more programs on, knows about this and they're doing some work down there.
+Well, the reason that I ask is maybe you can have this professor on, this guy from Italy who built this other time machine. Because if this thing works, maybe the Air Air Force or Area 51, which I hope you do more programs on, knows about this and they're doing some work down there.
 
 [00:28:05] Art Bell:  
 Maybe we can get a picture of Dr. Anderson or Madman or what happened to them.
@@ -326,7 +332,7 @@ Thank you very much.
 Okay. Hey, love you.
 
 [00:35:04] Art Bell:  
-Take care. That is true. And it was so amazing that I got an email from the the manager of WIOD, and I framed it. I've got it on the wall. It's one of my proud accomplishments in an area where you never in all your life thought that you could, you know, outrank everybody else. In the middle of the night, it happened in Miami. Blew me away. I've got to admit. East of the Rockies, you're on the air. Hello.
+Take care. That is true. And it was so amazing that I got an email from the manager of WIOD, and I framed it. I've got it on the wall. It's one of my proud accomplishments in an area where you never in all your life thought that you could, you know, outrank everybody else. In the middle of the night, it happened in Miami. Blew me away. I've got to admit. East of the Rockies, you're on the air. Hello.
 
 [00:35:29] Caller 7:  
 Yeah, Art. Love your show. You keep me up all night.
@@ -1235,7 +1241,7 @@ You know, if I was going down the highway at about sixty or seventy miles an hou
 All right, well, this gets into an interesting subject. Virtually every show we've done with you, you have asked us about a real time recorder and that we need to get one. Or
 
 [01:22:49] Art Bell:  
-Okay, one. Okay, audience. Here's what I meant by that. In other words, you could get a recorder which would have a record head, and then it would track over to an active play head, so that you could say, "Are you out there?" And like about a second later, it would pass over the the play head, and you would perhaps get an answer, an immediate answer to your question, instead of having to go for hours and hours and hours of reviewing tape to find these EVPs, which is what these two do. You would hear an instant response, and and so we thought that was a really good idea. And somebody went to work on that idea for y'all, right?
+Okay, one. Okay, audience. Here's what I meant by that. In other words, you could get a recorder which would have a record head, and then it would track over to an active play head, so that you could say, "Are you out there?" And like about a second later, it would pass over the play head, and you would perhaps get an answer, an immediate answer to your question, instead of having to go for hours and hours and hours of reviewing tape to find these EVPs, which is what these two do. You would hear an instant response, and and so we thought that was a really good idea. And somebody went to work on that idea for y'all, right?
 
 [01:23:28] Brendan Cook:  
 That is true. A wonderful man named Christopher Helms, who is an electronics engineer, has heard us on the show a few times and had actually had one built by the time that we did your last show in April.
@@ -1277,7 +1283,7 @@ Well, the next, listen to me now. The next thing, obviously, to try is to get an
 Oh,
 
 [01:25:35] Art Bell:  
-In other words, once you've heard something, to to say something congruent with what was just said, and see if it produces yet another response.
+In other words, once you've heard something, to say something congruent with what was just said, and see if it produces yet another response.
 
 [01:25:44] Brendan Cook:  
 Well, that's true. And really, this real-time recorder is going to take a lot of training to use. And the reason is, is as you mentioned before, there is a one-second delay.
@@ -1787,7 +1793,7 @@ Yeah. In fact, we played one of the voices on your show a few shows back that sa
 So is the dead. All right. Look, what I'm going to do is break here at the bottom of the hour, and when we come back, I'd like to allow the audience to ask you questions about all they've heard tonight. Okay? Alrighty. All right. Stand by, please. And that's exactly what's coming up. Your turn. You have questions about this. If you heard all this and you don't have questions, then you better check yourself for a pulse, because you may be trying to reach us from the other side. Otherwise, I expect you have questions. Coming up next, I'm Art Bell from the High Desert. This is Coast.
 
 [01:50:28] Art Bell:  
-All right, so reminding you of that horrific little Montana story that I read you a little while ago, an hour ago or so, is finally going to get up on the website here in the next five or ten minutes, very, very shortly, and it'll be there for the remainder, well, through tomorrow night, well, through tomorrow. And by the way, tomorrow will be a repeat. I'll be off tomorrow, attending to the fireworks celebration here in Pahrump, and I hope those of you close enough to come and bring sound trucks or whatever are able to do so, or just make it out here to the desert where there's going to be the biggest bang in the whole state. Oh my, it's going to be something. For the moment, we're going to go back now to to the GIS folks and begin to open the lines and let you ask questions. So, are you two ready for questions from the great public? Oh yeah. Okay. Well, then here it comes. First time caller line. You're on the air with the GIS. Hello.
+All right, so reminding you of that horrific little Montana story that I read you a little while ago, an hour ago or so, is finally going to get up on the website here in the next five or ten minutes, very, very shortly, and it'll be there for the remainder, well, through tomorrow night, well, through tomorrow. And by the way, tomorrow will be a repeat. I'll be off tomorrow, attending to the fireworks celebration here in Pahrump, and I hope those of you close enough to come and bring sound trucks or whatever are able to do so, or just make it out here to the desert where there's going to be the biggest bang in the whole state. Oh my, it's going to be something. For the moment, we're going to go back now to the GIS folks and begin to open the lines and let you ask questions. So, are you two ready for questions from the great public? Oh yeah. Okay. Well, then here it comes. First time caller line. You're on the air with the GIS. Hello.
 
 [01:51:21] Caller 9:  
 Hello, Art.
@@ -1868,7 +1874,7 @@ Well, I think, I mean, just in my opinion, of course, I think that it's when you
 Well, when you hear it, sir, like tonight, what do you think you're hearing?
 
 [01:54:10] Caller 9:  
-Oh, it sounds a lot of it sounds very much like voices. They've had several programs, I think, on the the Learning Channel where they've dealt with some EVP before.
+Oh, it sounds a lot of it sounds very much like voices. They've had several programs, I think, on the Learning Channel where they've dealt with some EVP before.
 
 [01:54:20] Art Bell:  
 That's right. A lot of people assume this is, thank you, something unusual to my show and just some sort of catchy thing. It's not EVP as a science of its own. It's been around now for a long, long time. But the point he made about higher tech equipment that, for example, forensic police labs use to pick voices out, you might approach somebody in one of those labs, like the FBI crime lab, like they're not too busy, huh? Or something like that, and and worm your way in, and see if you can get some of that technology because applied to what you're doing now could be incredible.
@@ -2057,7 +2063,7 @@ No, other than just maybe the attitude of that entity at the time, whatever mood
 And I can imagine a lot of the prisoners probably pass their time singing.
 
 [02:00:23] Art Bell:  
-Yeah, so can I actually? West of the Rockies, you're on the air with the the EVP Kings and Queens. Hello. Now push the button, Arthur. Now you're on the air. Sorry about that, caller.
+Yeah, so can I actually? West of the Rockies, you're on the air with the EVP Kings and Queens. Hello. Now push the button, Arthur. Now you're on the air. Sorry about that, caller.
 
 [02:00:37] Caller 12 (Anthony):  
 Hello, this is Anthony in Fairbanks,

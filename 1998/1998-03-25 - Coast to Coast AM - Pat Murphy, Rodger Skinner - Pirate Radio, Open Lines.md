@@ -2274,7 +2274,7 @@ Fifty watts.
 [01:51:35] Art Bell:  
 Oh no, even fifty watts will cover a small town in the Midwest.
 
-Yes, sir. And and you want to allow commercial presentation?
+Yes, sir. And you want to allow commercial presentation?
 
 [01:51:44] Pat Murphy:  
 Now, this is just me speaking. I'm not speaking on behalf of any anyone other than just my opinion about this. But I don't think you can ask someone, or especially if you're going to ask them to put a licensed station on, they're going to have to get type accepted equipment, which I think is going to discourage a lot of people as well. But if you're going to ask them to put this on with overhead, where they've got to pay not only electricity but maybe even pay for people, I just don't see how you can do it without raising revenue through selling commercials.
@@ -2757,7 +2757,7 @@ We may. I don't know.
 Well, I mean, you always ask for more than you're going to get in a bargaining situation. But I, of the three proposals you've got, I can't take a lot more time, Rodger. Which one do you think has the best chance of passing?
 
 [02:16:53] Rodger Skinner:  
-Well, they're not separate proposals. They're all they're all in one proposal.
+Well, they're not separate proposals. They're all in one proposal.
 
 [02:16:59] Art Bell:  
 Oh.

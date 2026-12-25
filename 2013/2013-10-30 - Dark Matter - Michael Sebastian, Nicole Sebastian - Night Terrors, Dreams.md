@@ -838,7 +838,7 @@ I knew you were going to compare it to an astral hell.
 I'm sorry.
 
 [01:39:30] Nicole Sebastian:  
-It gets such a bad rap, but you know, Detroit really rocks, Art. I, I'm not kidding you. Best food, best prices, the weather. I could go on and on.
+It gets such a bad rap, but you know, Detroit really rocks, Art. I'm not kidding you. Best food, best prices, the weather. I could go on and on.
 
 [01:39:41] Michael Sebastian:  
 People are pretty.

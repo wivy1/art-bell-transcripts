@@ -1094,7 +1094,7 @@ The one in New York is that Howard Stern?
 No, you don't. You don't know him. You don't know him at all. He's not a sort of well-known name.
 
 [01:35:49] Art Bell:  
-Actually, I wouldn't rule it out, caller. I appreciate your call. Thank you very much, and I, I, I wouldn't rule out anything with regard to Howard. West of the Rockies, you're on the air with Benjamin Creme.
+Actually, I wouldn't rule it out, caller. I appreciate your call. Thank you very much, and I wouldn't rule out anything with regard to Howard. West of the Rockies, you're on the air with Benjamin Creme.
 
 [01:36:01] Caller 8 (Randy):  
 Hi, Art. This is Randy at KQMS, Redding.
@@ -1352,7 +1352,7 @@ Now, it doesn't make sense to me that the Antichrist would say that. Antichrist,
 Well, the bright morning star is Lucifer, Satan's only son.
 
 [01:54:28] Art Bell:  
-So, oh, I've got you. So then, then, then Jesus is Satan, and you are the Messiah.
+So, oh, I've got you. So then Jesus is Satan, and you are the Messiah.
 
 [01:54:35] Caller 10:  
 That's the fact.

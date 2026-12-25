@@ -897,7 +897,7 @@ On July 25th, at about three something in the afternoon, when the Viking camera 
 Yes.
 
 [01:13:42] Richard C. Hoagland:  
-So that symbology is very important because the Sphinx on Earth is is a compilation of two figures: the hominid, the man, and the feline, the lion. It turns out that the face on Mars at Cydonia is a compilation of two figures: the left half is hominid, manlike, and the right half is lionesque, feline. So you have the symbology of two worlds. You have the connection in the geometry, the latitudes of Cydonia of the face and the latitudes of the Sphinx on Earth at Giza are related through this very elegant little equation: the tangent of one is the cosine of the other. So you have all these interconnections.
+So that symbology is very important because the Sphinx on Earth is a compilation of two figures: the hominid, the man, and the feline, the lion. It turns out that the face on Mars at Cydonia is a compilation of two figures: the left half is hominid, manlike, and the right half is lionesque, feline. So you have the symbology of two worlds. You have the connection in the geometry, the latitudes of Cydonia of the face and the latitudes of the Sphinx on Earth at Giza are related through this very elegant little equation: the tangent of one is the cosine of the other. So you have all these interconnections.
 
 Well, it turned out that the night that Pathfinder left this planet, within a few fractions of a degree because of the slippage of that one night, Mars was at 19.5 in Leo, the personification of Cydonia, with Pathfinder headed for Mars in the pre-dawn darkness of Cape Canaveral.
 
@@ -937,7 +937,7 @@ Bill Clinton told us this. Bob Dole told us this.
 Right.
 
 [01:16:46] Richard C. Hoagland:  
-You know the news media telling us this. NASA is telling us this. The NASA website at the Ames Research Center, the Pathfinder website, that's telling us this. In fact, the website is is very revealing because a lot of the data that we're going to lay out tonight, in terms of the disappearance of Pathfinder, is information gleaned directly and indirectly from NASA's own website. The neat thing now is that back in the days when I was covering space with Cronkite and all that, you would go to these NASA centers and you would say, pretty please, pretty please, can I have some data, please, please, please? And they would look at you kind of scornfully and say, that's not for public release.
+You know the news media telling us this. NASA is telling us this. The NASA website at the Ames Research Center, the Pathfinder website, that's telling us this. In fact, the website is very revealing because a lot of the data that we're going to lay out tonight, in terms of the disappearance of Pathfinder, is information gleaned directly and indirectly from NASA's own website. The neat thing now is that back in the days when I was covering space with Cronkite and all that, you would go to these NASA centers and you would say, pretty please, pretty please, can I have some data, please, please, please? And they would look at you kind of scornfully and say, that's not for public release.
 
 Now, because of the web, and because most of the system is honest, I mean, most of the engineers, most of these men and women really believe they're serving the best and the brightest and the most honored traditions of the United States of America. And so, with this incredible tool, the World Wide Web, they could not wait to put all this wonderful information out electronically all over the world. So, the guys that have a hidden agenda that are manipulating the system and trying to pull off different things than most of NASA even knows about, they're having a more difficult time because now we can read the tea leaves, as it were. In this case, the numbers. In this case, the Doppler plots and the mid-course maneuvers and all that. And we can discern a pattern that even the guys inside the system could not discern in years before, because they wouldn't have access to the paperwork. So the web is doing what it's supposed to do. It's democratizing the process art.
 
@@ -1129,7 +1129,7 @@ All right, we'll be right back.
 Back now to Richard C. Hoagland. Richard, let's get to it. You're saying Mars Pathfinder is going to disappear. It will disappear two or three days or so from now, and then will magically be found by NASA. All of a sudden again. Let's get to it. Why does it have to disappear?
 
 [01:39:06] Richard C. Hoagland:  
-Okay, the disappear part is is actually not a primary prediction. It's secondary. The problem is there's no other way I can allow for the divergence between what they plan to do and what they currently say they are doing.
+Okay, the disappear part is actually not a primary prediction. It's secondary. The problem is there's no other way I can allow for the divergence between what they plan to do and what they currently say they are doing.
 
 [01:39:23] Art Bell:  
 Right.

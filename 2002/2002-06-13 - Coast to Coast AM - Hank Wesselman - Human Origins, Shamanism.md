@@ -1187,7 +1187,7 @@ Well, that's why I made a little joke about one of God's days and six million of
 Yeah.
 
 [01:14:24] Art Bell:  
-Right. And so I don't deny the absolute possibility of creation at all. I rather lean toward it actually, but but in hand with evolution.
+Right. And so I don't deny the absolute possibility of creation at all. I rather lean toward it actually, but in hand with evolution.
 
 [01:14:34] Hank Wesselman:  
 Well, you know, the Polynesians have a very interesting way of looking at this. You know, you're talking to the anthropologist now. The Polynesians have a word, a sacred word, which is spelled I A O, yao. Yes. Yao. This is the sacred name, and each one of those syllables has a meaning. The syllable E, the I at the beginning, that's really symbolic of the creation, there was a creative act, and it only happened once.
@@ -1382,7 +1382,7 @@ Berkeley, huh? Well, no wonder he was floating up out of the tents. So you want 
 Well, you know, as I've said, I was very straight in the '70s. I, you know, I was helping to run these field expeditions. I was doing high-powered science in a lab, the lab of human evolutionary studies.
 
 [01:28:10] Art Bell:  
-I know, but you were you were in Berkeley.
+I know, but you were in Berkeley.
 
 [01:28:12] Hank Wesselman:  
 Sure.

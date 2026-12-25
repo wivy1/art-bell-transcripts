@@ -316,7 +316,7 @@ He did.
 And right there, right there, a lot of people are gonna have a problem. A whole duffel bag full of hundreds. Oh man.
 
 [00:27:33] Caller 6 (Vinny):  
-Hundred dollar bills. Yeah. And he he turned it over to the company owner, who said that he was gonna wait and see if the money was claimed, and apparently the money was never claimed, and he gave a portion of the money to to this guy and kept the rest, and now he seems to be buying up a lot of the other companies, like a limo company and other airport taxi services.
+Hundred dollar bills. Yeah. And he turned it over to the company owner, who said that he was gonna wait and see if the money was claimed, and apparently the money was never claimed, and he gave a portion of the money to this guy and kept the rest, and now he seems to be buying up a lot of the other companies, like a limo company and other airport taxi services.
 
 [00:27:57] Art Bell:  
 Wait a minute! Now the taxi driver turned it over to his boss. The boss waited for somebody to claim it. Uh huh. Nobody did, and then he kept a lot of the money.
@@ -1019,10 +1019,10 @@ Because how could they know the size of the bet based on just the money being in
 Well, they they opened the wallet up when I first set it there, and they took the bills out, and they set the wallet back down and off to the side on the little green area.
 
 [00:50:43] Art Bell:  
-Oh, oh, I see. All right. And
+Oh, oh, I see. All right.
 
 [00:50:46] Caller 24 (Eugene):  
-Then they asked if it was mine.
+And then they asked if it was mine.
 
 [00:50:48] Art Bell:  
 And so now, you didn't take the money?

@@ -66,49 +66,49 @@ Yes.
 [00:10:57] Art Bell:  
 A website. Okay. All right. Well, that was easy. Somebody send it to me in the wormhole. I'm trying to think of it. I've heard it a million times, and it just won't come. You'll get old. You'll see. Hello there, Dark Matter. You're on the air.
 
-[00:11:13] Caller 2 (Benjamin):  
+[00:11:13] Caller 2 (Benjamin Baron):  
 Hi, this is Benjamin Baron.
 
 [00:11:16] Art Bell:  
 It is who?
 
-[00:11:18] Caller 2 (Benjamin):  
+[00:11:18] Caller 2 (Benjamin Baron):  
 Benjamin.
 
 [00:11:19] Art Bell:  
 Benjamin, how you doing?
 
-[00:11:21] Caller 2 (Benjamin):  
+[00:11:21] Caller 2 (Benjamin Baron):  
 All right. I ain't used to listen to you. I've been catching a few of your shows, and I've been kind of getting interested in your show lately.
 
 [00:11:30] Art Bell:  
 Me too.
 
-[00:11:32] Caller 2 (Benjamin):  
+[00:11:32] Caller 2 (Benjamin Baron):  
 I was listening yesterday, and I was hearing you guys talking about nuclear power and and energy stuff like that.
 
 [00:11:39] Art Bell:  
 That's correct. Yes.
 
-[00:11:41] Caller 2 (Benjamin):  
+[00:11:41] Caller 2 (Benjamin Baron):  
 I was kind of wondering, how much energy does like a lightning strike produce?
 
 [00:11:50] Art Bell:  
 It produces a very very great deal of energy. However, capturing it and storing it-if that's what you have in mind-is it?
 
-[00:12:01] Caller 2 (Benjamin):  
+[00:12:01] Caller 2 (Benjamin Baron):  
 Yes.
 
 [00:12:02] Art Bell:  
 Is not so easy. Very high voltage, very high current will kill you quite quickly if it if it gets you. But there is no reasonable way. Well, there's a reasonable way to get it, but not store it. That's the problem.
 
-[00:12:19] Caller 2 (Benjamin):  
+[00:12:19] Caller 2 (Benjamin Baron):  
 All right. Well, you know, driving by all those wind turbines that you see them putting out there in the Midwest out there.
 
 [00:12:30] Art Bell:  
 Yes.
 
-[00:12:30] Caller 2 (Benjamin):  
+[00:12:30] Caller 2 (Benjamin Baron):  
 I was wondering if there is some kind of way to like make some kind of lightning rods. You know, put them out in the field like they are doing those and you know using transformers or something to capture and utilize the electrical current from the latest strike.
 
 [00:12:45] Art Bell:  

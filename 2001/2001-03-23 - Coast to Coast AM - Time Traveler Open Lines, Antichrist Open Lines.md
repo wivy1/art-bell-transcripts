@@ -3307,7 +3307,13 @@ The old Gabriel, the one with the horn, huh?
 Yes. Huh. Who is present on this earth at this time, preparing to complete his assigned task for the end. Mm-hmm. And basically, he explained to me that I had a certain responsibility and job to do, and that at the time that I am set to do it, I will then take upon myself the solar sails filled with light, such as his own,
 
 [02:27:23] Art Bell:  
-And you will simply ride away on the winds of time. Right? Yes. All right. Then we will call you and remember you as Windy. How would that be? I'm Art Bell, and this is Coast to Coast AM, moving through time.
+And you will simply ride away on the winds of time. Right?
+
+[02:27:28] Caller 24:  
+Yes.
+
+[02:27:28] Art Bell:  
+All right. Then we will call you and remember you as Windy. How would that be? I'm Art Bell, and this is Coast to Coast AM, moving through time.
 
 [02:28:49] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.

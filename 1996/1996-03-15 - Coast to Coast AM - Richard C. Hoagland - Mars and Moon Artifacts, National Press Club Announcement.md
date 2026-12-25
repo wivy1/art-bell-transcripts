@@ -1063,7 +1063,7 @@ All right, hold on, Richard. We're going to hold it right there. I want to tell 
 
 Once again, here I am. Richard C. Hoagland is my guest, and I've got something special coming up in a moment. Richard C. Hoagland is getting set March 21st at 9:00 a.m. at the National Press Club in Washington, D.C. to blow the cork off 30 years of cover-up, serious cover-up, and he's got the goods. We'll tell you more about it in a moment.
 
-I'm Art Bell. Good to be here. Last-minute people are all over the place. The only book signing I'm ever going to do is going to be today, in about a little less than 11 hours from right now, in Portland, Oregon. Come join us, Oregon Convention Center, at 12 noon. There will be books available, one-time event T-shirts, I think. There'll be a little jazz ensemble there. No charge. It's free. Come on in and see me, and and I'll sign a book for you and a photograph. And by the way, they've got that very special photograph. It'll be a one-time deal because all the others are gone, and I'll be signing all those in gold pen for as long as my gold pens last. Anyway, that's it, folks. Today, Saturday, the Oregon Convention Center at high noon. Hope to see you there from wherever you're coming from.
+I'm Art Bell. Good to be here. Last-minute people are all over the place. The only book signing I'm ever going to do is going to be today, in about a little less than 11 hours from right now, in Portland, Oregon. Come join us, Oregon Convention Center, at 12 noon. There will be books available, one-time event T-shirts, I think. There'll be a little jazz ensemble there. No charge. It's free. Come on in and see me, and I'll sign a book for you and a photograph. And by the way, they've got that very special photograph. It'll be a one-time deal because all the others are gone, and I'll be signing all those in gold pen for as long as my gold pens last. Anyway, that's it, folks. Today, Saturday, the Oregon Convention Center at high noon. Hope to see you there from wherever you're coming from.
 
 Now, this is typical. "Art, so many people are going to your web page. It's taking almost two minutes to get in and to get anything even longer." Or this: "Art, thought you might be interested to know your website is swamped. I finally got in, but couldn't get any downloads. There's simply too much traffic right now." Not surprising. Try later, Bruce in Bothell, Washington. Good show. So the man who manages my webpage is Keith Rowland, down I believe in Arizona, and I thought I'd bring him on for just one second. Keith, I I know, are you there, Keith?
 
@@ -1077,7 +1077,7 @@ Good morning. First of all, thank you for the wonderful job you're doing on this
 Well, you're very welcome, sir.
 
 [01:22:03] Art Bell:  
-Keith, normally, as a matter of of course, our webpage or my webpage takes on average about what fifty thousand hits a day.
+Keith, normally, as a matter of course, our webpage or my webpage takes on average about what fifty thousand hits a day.
 
 [01:22:12] Keith Rowland:  
 Yeah, lately because of the RealAudio and the video and software, it's been very popular, and we've been hitting about 50,000 hits a day, and we're getting about 12,000 to 15,000 different users per week that visit the site.
@@ -1110,7 +1110,7 @@ Well, the second is just fine. Most of the browsers today will allow you to just
 All right, and I assume the RealAudio sites are also getting a good workout.
 
 [01:24:19] Keith Rowland:  
-I would imagine that people are going there to to hit either one of the two. If one of them's busy, they can certainly try the other one, and it's been working out real well as far as I know.
+I would imagine that people are going there to hit either one of the two. If one of them's busy, they can certainly try the other one, and it's been working out real well as far as I know.
 
 [01:24:28] Art Bell:  
 All right, Keith, my friend, thank you for all the good work you have done, and Myron as well.
