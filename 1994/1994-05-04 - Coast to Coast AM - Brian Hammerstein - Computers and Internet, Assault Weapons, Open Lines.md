@@ -2510,7 +2510,7 @@ And then why don't you do it? Then why are you?
 Well, because, sir, because he's not a killer.
 
 [02:12:53] Caller 29:  
-Okay, that's fine. He's not a killer. He's got nothing to fear. So why is he going to need to be? Why does Why does he need that much ammo in one clip? Why can't he just reload it?
+Okay, that's fine. He's not a killer. He's got nothing to fear. So why is he going to need to be? Why does, why does he need that much ammo in one clip? Why can't he just reload it?
 
 [02:13:06] Art Bell:  
 All right. Well, your argument's out. I've got to run on, but I appreciate your call, sir. Thank you. And I just, you know, there's no logic there. There really, honestly, is no logic, and there is no difference between the guns they want to ban and the guns they say are okay. On the wild card line, you're on the air.

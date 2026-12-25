@@ -2192,7 +2192,7 @@ Yes, got that.
 Right. Okay. What a surprise.
 
 [04:20:34] Art Bell:  
-Where are Where are you out there on the highway?
+Where are, where are you out there on the highway?
 
 [04:20:36] Caller 19 (Tom):  
 I'm at mile marker two sixteen on I-5, listening on eleven twenty KPNW out of Eugene, Oregon. All

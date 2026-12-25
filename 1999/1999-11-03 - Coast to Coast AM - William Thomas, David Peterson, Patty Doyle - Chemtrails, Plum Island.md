@@ -527,7 +527,7 @@ Stormville, New York. And how in the world did you get all involved in this stor
 Well, Art, it happened in June before the outbreak. I had a chance meeting of an acquaintance, and he had worked at Plum Island. He was an independent contractor, and we were just discussing the facility, and he was telling me a little bit about it. And he was concerned about safety issues. In fact, so concerned that he didn't stay there very long. He left it two weeks and walked off the job. And of this year, I heard there was a malaria outbreak on Long Island.
 
 [00:57:53] Art Bell:  
-Did he tell Did he tell you specifically what scared him enough to leave?
+Did he tell, did he tell you specifically what scared him enough to leave?
 
 [00:57:56] Patty Doyle:  
 Yes, he did. He said mentioned the pathogens that they had, and it it just was very. It was a young man; his wife was expecting, and he was definitely afraid of bringing something home. He didn't mention anthrax. He saw a movie to get the position at Long Island. They didn't do a background check for the you know for the most part, who he was didn't matter. They offered him a good scale of pay, and they showed him a movie what to do should an accident take place, and he just didn't feel the place was all that safe.

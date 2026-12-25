@@ -1112,7 +1112,7 @@ You know, not with the type of practices that are that have happened in the coun
 Well, they've stopped killing downer cows for you know meat production.
 
 [01:34:11] Gerald Celente:  
-Isn't that wonderful? They're not going to They're not going to feed us downer cows anymore. Well, that's a step forward, huh?
+Isn't that wonderful? They're not going to, they're not going to feed us downer cows anymore. Well, that's a step forward, huh?
 
 [01:34:18] Art Bell:  
 Well, I hope so, Gerald. I'm trying to get a little bit on the positive side of things here.

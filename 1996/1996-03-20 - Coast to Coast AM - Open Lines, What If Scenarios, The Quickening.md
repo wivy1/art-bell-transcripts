@@ -2305,7 +2305,7 @@ Well, let me throw an idea by you, just for future reference. I have a client an
 Yep.
 
 [02:40:36] Caller 36 (Bill):  
-If Richard doesn't get the coverage, I would be very happy to talk to this fellow, and if he's open, I could put you and Richard in touch with him. He might be very interested, and he certainly has the power. Would that Would that be something you would like me to look into?
+If Richard doesn't get the coverage, I would be very happy to talk to this fellow, and if he's open, I could put you and Richard in touch with him. He might be very interested, and he certainly has the power. Would that, would that be something you would like me to look into?
 
 [02:40:54] Art Bell:  
 Absolutely.

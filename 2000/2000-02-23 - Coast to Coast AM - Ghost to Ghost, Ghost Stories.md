@@ -520,7 +520,7 @@ You've thought about it, I'm sure, many, many years.
 Oh, many years.
 
 [00:48:59] Art Bell:  
-What do you think? What do you What do you think?
+What do you think? What do you, what do you think?
 
 [00:49:00] Caller 4 (Letty):  
 To be honest, I don't know. I do not know. My mother and I, obviously, years later, we've talked about this, and there were several weird occurrences around that. At the same time that I woke up with a start, she woke with a start, and she was maybe 15 miles away, and you know, just feeling kind of sick to her stomach, knowing something was wrong. All right, you know,

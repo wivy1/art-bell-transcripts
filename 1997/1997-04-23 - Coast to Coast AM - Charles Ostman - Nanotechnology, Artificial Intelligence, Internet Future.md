@@ -1432,7 +1432,7 @@ It
 Wasn't G with we discovered some new protein or something. No, it was what are the implications? We are about to rewrite every conceivable aspect of history that's ever been understood to be, and all rules are going to be inverted. What do we do with this? And these are the guys who were in the lab and many of the stuff. So the fact that they would be at least trying to negotiate these kinds of complicated.
 
 [01:51:50] Art Bell:  
-I'm not. I'm not sure that you guys are the right ones to answer that question. I mean, in a sense, I might look at you as the military of science, and I might suggest that there needs to be a civilian, ethical, moral control over you. How do How do you respond to that? That that you are not the right ones to be the judge of the ethical.
+I'm not. I'm not sure that you guys are the right ones to answer that question. I mean, in a sense, I might look at you as the military of science, and I might suggest that there needs to be a civilian, ethical, moral control over you. How do, how do you respond to that? That that you are not the right ones to be the judge of the ethical.
 
 [01:52:14] Charles Ostman:  
 Yeah. No, I understand. As a matter of fact, the course I'm teaching at SF State, which starts in about a month, or in a couple months, actually. It sort of looks at this. It as I said before, I'm writing this book called Age of Convergence, and this is part of that whole scenario. In other words, if we do not match a social, philosophical, and even spiritual growth and empowerment grid, if you want to call it, or fabric that matches the rate at which the technology is growing, then yes, that represents in and of itself a failure point of this evolutionary test.

@@ -3152,7 +3152,7 @@ Just waiting.
 Mm-hmm.
 
 [03:18:20] Art Bell:  
-What do you What do you think would key their invasion?
+What do you, what do you think would key their invasion?
 
 [03:18:27] Caller 23:  
 Speculating, and I think it's it's more of a game. It's a game against the grays, with them, and I think it is happening. How involved this is with Nostradamus, and in that era,

@@ -2504,7 +2504,7 @@ Okay. Again, so that people aren't unnecessarily frightened, is it generally tru
 Yeah, I think it's the same. You know, it's there's there's different risks for those transactions, but I I think about it equals out. I mean, I look at I always look at at the end of the day, am I going to have to pay money in either transaction? And at the end of the day, the answer is no, because the bank takes the takes the risk of any type of fraud, not you.
 
 [02:46:20] Art Bell:  
-How do you How do you see the future of the internet? Period, Kevin.
+How do you, how do you see the future of the internet? Period, Kevin.
 
 [02:46:27] Kevin Mitnick:  
 Well, with respect to security, I think it's no,

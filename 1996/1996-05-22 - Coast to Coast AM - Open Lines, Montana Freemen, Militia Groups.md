@@ -1002,7 +1002,7 @@ Okay.
 Okay. I love your show, and it's funny because if it wasn't for you, I started listening about a year and a half ago, and you're the one that got me hooked. I come for. I've never thought that I would come running home wanting to hear the radio before.
 
 [01:16:32] Art Bell:  
-Where did you Where did you come running home from?
+Where did you, where did you come running home from?
 
 [01:16:35] Caller 11:  
 Wherever I may be, girlfriend's house or something.
@@ -1296,7 +1296,7 @@ Thank you.
 Okay.
 
 [01:34:48] Art Bell:  
-Where are Where are you?
+Where are, where are you?
 
 [01:34:49] Caller 16:  
 I'm in Houston.

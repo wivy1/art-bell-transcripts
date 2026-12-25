@@ -4032,7 +4032,7 @@ Yeah, holy moly! Well, Danbo, thank you for calling in.
 My pleasure. All right, good to hear that you're doing well. And I haven't seen you in a while. Now I know why. You're in Santa Cruz.
 
 [03:15:36] Art Bell:  
-Do you have a Do you have a fidget?
+Do you have a, do you have a fidget?
 
 [03:15:37] Caller 30 (Dan Bull):  
 I have three fidgets.

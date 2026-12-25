@@ -3297,7 +3297,7 @@ Wow! Yes, you did.
 Amazing.
 
 [02:42:13] Art Bell:  
-Where are Where are you?
+Where are, where are you?
 
 [02:42:15] Caller 46:  
 I'm in Olympia, Washington.

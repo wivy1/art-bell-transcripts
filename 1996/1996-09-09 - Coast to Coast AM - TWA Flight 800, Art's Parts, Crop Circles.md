@@ -1791,7 +1791,7 @@ Yes, sir.
 Okay, Art. I haven't been able to come in contact with Dreamland. Why not? I don't know.
 
 [01:48:49] Art Bell:  
-Why don't Why don't you try 840 KVEG from Las Vegas?
+Why don't, why don't you try 840 KVEG from Las Vegas?
 
 [01:48:53] Caller 23:  
 Yeah, I get that, but I.

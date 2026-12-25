@@ -3028,7 +3028,7 @@ Hello.
 Yes, finally got through.
 
 [03:10:53] Art Bell:  
-Yes, sir. Where are Where are you?
+Yes, sir. Where are, where are you?
 
 [03:10:56] Caller 45:  
 I am in Yakima, Washington, calling from KIT.

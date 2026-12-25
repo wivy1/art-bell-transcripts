@@ -1780,7 +1780,7 @@ Hi, Steve.
 Haven't talked to you for a couple of weeks.
 
 [02:28:54] Art Bell:  
-Yes. How are How are you and your school getting along?
+Yes. How are, how are you and your school getting along?
 
 [02:28:58] Caller 33 (Steve):  
 very well. We're finally beginning to get some clear skies here. As a matter of fact, this morning may be my first big opportunity.
@@ -1908,7 +1908,7 @@ I know. I'm hearing a lot about it.
 Yeah. It was. It was chaos.
 
 [02:35:48] Art Bell:  
-What is What is going on down there?
+What is, what is going on down there?
 
 [02:35:51] Caller 36 (Doc):  
 I don't know. It's pretty whack. I'll tell you something, man. I said I wouldn't tell anybody. I know somebody whose family member used to be in the military, CIA specifically, the Aurora Project. There are two.

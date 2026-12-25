@@ -654,7 +654,7 @@ Roman.
 I heard about prophecy in school, but I was never really. You know, it was something off in the distant future. It wasn't something that was going to affect me.
 
 [00:46:02] Art Bell:  
-Are you a Are you a housewife? Are you a career person?
+Are you a, are you a housewife? Are you a career person?
 
 [00:46:06] Kathleen A. Keating:  
 I I do this investigating and writing full time.
@@ -770,7 +770,7 @@ All right. One of the things that Father Martin said publicly that Absolutely, j
 Absolutely, absolutely. Pope Paul VI said that I think in 1972, he had talked about the smoke as Satan had crept through a fissure in the Vatican, and I thought when I first found that out that he was talking metaphorically, but he was actually talking about flesh and blood, and it's what I've uncovered in those investigations regarding that topic is just phenomenal, just phenomenal. The Church is going under massive changes. I think from what I was told yesterday, we're going to see massive changes throughout the United States in regard to the mass, in regard to how we practice the Catholic faith, and it's becoming more Protestantized, more just. Actually, they're removing God from from the from the equation.
 
 [00:52:48] Art Bell:  
-How can they How can they do that?
+How can they, how can they do that?
 
 [00:52:50] Kathleen A. Keating:  
 They've been manipulating, and I say they. I'd say the darker forces that are in the Vatican, to whom, you know, were they were focusing their attention against Pope John or Pope Paul the Sixth, and that's why he spoke out about it. You're seeing a lot of the occult and communism and Masons getting into the Vatican for a purpose, and I guess I was surprised doing the political side of this research to find out that I knew that we were targets of Russia, you know, Canada, United States. We were the number one.

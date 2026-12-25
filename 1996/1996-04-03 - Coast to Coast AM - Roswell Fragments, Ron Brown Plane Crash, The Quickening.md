@@ -2192,7 +2192,7 @@ Okay. You said sixty feet of antenna, right?
 That's what I'd recommend if you can get it up. Yeah.
 
 [02:36:13] Caller 28 (Rod):  
-Yeah. Well, on on the top of a roof. What do you What do you think about about a foot off the top of the roof or two feet or?
+Yeah. Well, on on the top of a roof. What do you, what do you think about about a foot off the top of the roof or two feet or?
 
 [02:36:20] Art Bell:  
 Well, in general, the higher you can get, the better. But but anything at all is better than say a whip antenna. Yeah. If

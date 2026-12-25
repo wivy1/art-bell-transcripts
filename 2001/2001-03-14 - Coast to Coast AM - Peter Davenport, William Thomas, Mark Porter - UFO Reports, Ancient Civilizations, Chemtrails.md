@@ -1011,7 +1011,7 @@ Same, same price.
 Same availability.
 
 [02:13:24] Art Bell:  
-All right, that's one eight hundred eight nine eight zero two eight four. Now, I want to do what I've always done when I have done shows with you, William, and that is, I want the regular press to have an opportunity to contact you, if they want to try and actually find write your conspiratorial story, if you want, but at least include the facts in your story, and if somebody in the press out there wants to do that, how do they get hold of you, William? What's a What's a get hold of William type address?
+All right, that's one eight hundred eight nine eight zero two eight four. Now, I want to do what I've always done when I have done shows with you, William, and that is, I want the regular press to have an opportunity to contact you, if they want to try and actually find write your conspiratorial story, if you want, but at least include the facts in your story, and if somebody in the press out there wants to do that, how do they get hold of you, William? What's a, what's a get hold of William type address?
 
 [02:13:55] William Thomas:  
 They can email me at willthomas@telus.net. That's t e l u s dot net. Will Thomas, one word, at Telus t e l u s dot net.

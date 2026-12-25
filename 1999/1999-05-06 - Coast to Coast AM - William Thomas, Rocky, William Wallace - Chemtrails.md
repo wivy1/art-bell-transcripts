@@ -283,7 +283,7 @@ Really.
 And this year, it's further in toward the coast, and it's ever been is pointing right to the Juan de Fuca plate, and so all I can say about the El Niño and La Niña effects is that what we're the patterns we're seeing now are nothing like normal. They're nothing like El Niño, and they're nothing like La Niña. They're chaos compared to that.
 
 [00:26:00] Art Bell:  
-I know, Stan. I read a little thing. I'm sure you didn't hear it because you were getting ready to eat. But I read a little thing about scientists here blaming what's going on now on La Nina. I think not. I think we're undergoing a fairly rapid climatic change. What do you What do you think?
+I know, Stan. I read a little thing. I'm sure you didn't hear it because you were getting ready to eat. But I read a little thing about scientists here blaming what's going on now on La Nina. I think not. I think we're undergoing a fairly rapid climatic change. What do you, what do you think?
 
 [00:26:17] Stan Deyo:  
 I think so. La Nina is finished. We're now going into the next whatever it is. And I've jokingly put up my website that I think we'll call this one El Surprize-oh because I have no idea what's coming out of except bad, bad climate.

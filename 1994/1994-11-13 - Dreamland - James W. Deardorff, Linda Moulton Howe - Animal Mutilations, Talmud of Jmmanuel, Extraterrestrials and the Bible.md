@@ -1115,7 +1115,7 @@ All right, Professor. Ed in Port Orchard, Washington, would like to know how to 
 Yeah, I could give you my phone number afterwards and my email address.
 
 [01:23:50] Art Bell:  
-Why don't Why don't you give your email address for starters, Professor? What is that?
+Why don't, why don't you give your email address for starters, Professor? What is that?
 
 [01:23:58] James W. Deardorff:  
 Okay, it's D E

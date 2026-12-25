@@ -53,7 +53,7 @@ All right. What years were you stationed at at at Malmstrom.
 I was there from about August of 1966 until June of 1969.
 
 [00:02:24] Art Bell:  
-Okay, so you were there about three years, right? What did you What did you do there? What's at Malmstrom?
+Okay, so you were there about three years, right? What did you, what did you do there? What's at Malmstrom?
 
 [00:02:32] Robert Salas:  
 Well, Malmstrom has strategic missiles. They they're responsible. Well, they did at that time. I'm just not sure what.

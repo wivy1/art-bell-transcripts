@@ -1718,7 +1718,7 @@ So you honestly made a decision to leave the Seattle area because you were worri
 I saw it vividly. I saw what happened to my mobile home where I was living.
 
 [03:10:14] Art Bell:  
-What did What did happen to it?
+What did, what did happen to it?
 
 [03:10:15] Caller 6 (Reba):  
 It was destroyed. It was destroyed.

@@ -310,10 +310,10 @@ Mainly social collapse type situations. Situations where you won't be able to be
 Okay, so you got a lot of guns, I'm sure, right?
 
 [00:32:32] Caller 4:  
-No, actually, that's what I'm not doing is stockpiling a bunch of stuff because if you have to run for the hills, if you have to make a quick escape, you don't want a bag that's going to be heavier than you are that's going to weigh you down so fast that if something's chasing you don't
+No, actually, that's what I'm not doing is stockpiling a bunch of stuff because if you have to run for the hills, if you have to make a quick escape, you don't want a bag that's going to be heavier than you are that's going to weigh you down so fast that if something's chasing you don't have a chance.
 
 [00:32:48] Art Bell:  
-Have a chance. But you've got some. You've got some guns, right?
+But you've got some. You've got some guns, right?
 
 [00:32:53] Caller 4:  
 Actually, as a kid, so I haven't kept guns in the house, but I do have a couple slingshots in there for hunting purposes.
@@ -394,13 +394,13 @@ To some degree, I would call myself like, I, you know, I think I want to be able
 All right. What is the number one thing you think need people need to prep for? Possibility.
 
 [00:36:57] Caller 5 (Glenn):  
-Well, basically, I think societal disruption. Like, okay, look at what's going on in Brussels, Belgium
+Well, basically, I think societal disruption. Like, okay, look at what's going on in Brussels, Belgium tonight.
 
 [00:37:03] Art Bell:  
-Tonight. Oh
+Oh yeah, oh yeah.
 
 [00:37:04] Caller 5 (Glenn):  
-Yeah, oh yeah. Some something, some huge debilitating thing that scares the tar out of people, or that has government saying stay home, don't go out, and all that. You know, that kind of thing. Just some. I you know, I have no you know, no illusions of staying alive. You know, forever. If there's a nuclear bomb going to be dropped, I want to go down on one knee and signal for a fair catch. You know,
+Some something, some huge debilitating thing that scares the tar out of people, or that has government saying stay home, don't go out, and all that. You know, that kind of thing. Just some. I you know, I have no you know, no illusions of staying alive. You know, forever. If there's a nuclear bomb going to be dropped, I want to go down on one knee and signal for a fair catch. You know,
 
 [00:37:28] Art Bell:  
 Like that.
@@ -448,10 +448,10 @@ Oh, really? I haven't read that, but I remember the MH370 thing. Yes, the Indone
 Yes,
 
 [00:39:23] Caller 6 (Mr. Smith):  
-Disappeared into thin air, literally into thin air. It
+Disappeared into thin air, literally into thin air.
 
 [00:39:25] Art Bell:  
-Did.
+It did.
 
 [00:39:26] Caller 6 (Mr. Smith):  
 Okay, now I saw some stuff on the internet, and it looked very, very convincing to me. Two different angles. One looked to be taken from a satellite, and one was taken from allegedly a predator drone, military predator the plane was going along. It looked like it took some evasive action in order not to collide with something because it took a sharp left turn, I think. And it flown. It kept flying on, and the satellite view showed that there was a bright flash of light. But before that, three different orbs, orb-like UFOs, came and started circling. I'm talking circling the aircraft from left to right, not in front of it or behind it, but around the middle of the aircraft. And they all got into lockstep with each other. These three, yes, they were circling around. I don't know if you've seen it or not. Have you?
@@ -526,10 +526,10 @@ No, matter of fact, I've still got so much left of that that I purchased before.
 You needed it, nothing else would do.
 
 [00:44:45] Caller 7:  
-Absolutely. I mean, you have to have water. I mean, I live here in the desert. I live in Vegas, and you know, you got to have water. And even if you've got food, you still got to have water. Water'd be the first
+Absolutely. I mean, you have to have water. I mean, I live here in the desert. I live in Vegas, and you know, you got to have water. And even if you've got food, you still got to have water.
 
-[00:44:58] Art Bell:  
-Thing you need, actually.
+[00:44:57] Art Bell:  
+Water'd be the first thing you need, actually.
 
 [00:44:59] Caller 7:  
 Oh yeah.
@@ -580,13 +580,13 @@ Okay, I'm calling from my BlackBerry, but the reason for my call is to talk to y
 Yes.
 
 [00:50:05] Caller 8 (Bodan):  
-Yeah. And I went to Peru to have one of these ayahuasca experiences, and during this experience, you know, I don't know how much you know about ayahuasca, but it's a shaman medicine from thousands of years ago. Oh, I know enough.
+Yeah. And I went to Peru to have one of these ayahuasca experiences, and during this experience, you know, I don't know how much you know about ayahuasca, but it's a shaman medicine from thousands of years ago.
 
-[00:50:21] Art Bell:  
-I know enough, sir, about it. Trust
+[00:50:20] Art Bell:  
+Oh, I know enough. I know enough, sir, about it. Trust me.
 
 [00:50:23] Caller 8 (Bodan):  
-Me. Okay, maybe for your other people that are listening to. But, anyways in this experience, one of the things that came out was a lot about aliens and how I don't know if I was in another dimension or something, and how I was getting implants put into me. And during this ceremony, one of the things that happened was I was getting these implants pulled out of me, and I kind of physically had to do it myself in some cases. But just wondering, from your past experience, past guests, any of your guests have any similar experience to this one?
+Okay, maybe for your other people that are listening to. But, anyways in this experience, one of the things that came out was a lot about aliens and how I don't know if I was in another dimension or something, and how I was getting implants put into me. And during this ceremony, one of the things that happened was I was getting these implants pulled out of me, and I kind of physically had to do it myself in some cases. But just wondering, from your past experience, past guests, any of your guests have any similar experience to this one?
 
 [00:51:02] Art Bell:  
 Oh yes, yes, yes, yes. I have had many guests talk about DMT and ayahuasca. Absolutely. So keep listening. We talk about that kind of thing here. Trust me. We've had a number of people on who talked three hours about it, what the experience was like. DMT is even wilder and faster, I guess, right?
@@ -1126,16 +1126,16 @@ Well, you know, I've thought about the Luxor for a long time, and that's such a 
 No, exactly. And what I thought it was being used for was a buoy marker, but because when the first pod of six got over the light, they started doing what an airplane would be called an aileron roll. They just started flipping over and over, like you know, like the kids were out with the parents and they were dancing in the sandbox.
 
 [01:24:28] Art Bell:  
-Did you think to whip out your camera? I
+Did you think to whip out your camera?
 
 [01:24:32] Caller 15 (Mike):  
-Was it. I was in the pool, laying back,
+I was it. I was in the pool, laying back,
 
 [01:24:35] Art Bell:  
-And
+Oh yeah.
 
-[01:24:35] Caller 15 (Mike):  
-I just happened to be looking up at the sky. Now we live up the house we got is up on the hill on Hollywood. Just well,
+[01:24:36] Caller 15 (Mike):  
+And I just happened to be looking up at the sky. Now we live up the house we got is up on the hill on Hollywood. Just well,
 
 [01:24:45] Art Bell:  
 Don't tell me exactly where you are. Right,
@@ -1306,22 +1306,22 @@ Good answer, actually. All right, maybe you are in Beijing. All right, what time
 I'm not using.
 
 [01:30:29] Art Bell:  
-Sir, I'm
+Sir.
 
 [01:30:30] Caller 17 (Tom):  
-Not using a VPN now. So,
+I'm not using a VPN now. So,
 
 [01:30:32] Art Bell:  
-Okay, sir. For some
+Okay, sir.
 
 [01:30:32] Caller 17 (Tom):  
-Reason,
+For some reason-
 
 [01:30:33] Art Bell:  
-Sir. Yeah,
+Sir.
 
 [01:30:34] Caller 17 (Tom):  
-Go ahead.
+Yeah, go ahead.
 
 [01:30:34] Art Bell:  
 Sure, sir. What time is it in Beijing?
@@ -1375,13 +1375,13 @@ You know, I wanted to have a little adventure. My last thirty years of productiv
 It? Okay, yes. What's it like living in China? Can you tell me? And everybody?
 
 [01:32:19] Caller 17 (Tom):  
-It is constant. Oh, well, let me tell you, it's constant people. There's so many people wherever you go. I mean, of course, it's just so crowded. The buses and the subways. You know, if you hit it a bad time, you know, you've seen the probably seen the YouTube videos. They're packed like sardines. The food is very good. I mean, if you like Chinese, of course. So I get my chow mein and chow fun, whatever you know, when I can. And but what it's like, it's you know, I'm sort of an oddity because I'm a Westerner, and the section that I live in is far. It's far west of like Tiananmen Square downtown. So even though where I live, it still looks like a big giant megapolis. But it's actually considered like the suburb of Beijing. And so where I live is, I'm one of probably about eight, I don't know, four or five Westerners living in this area. So when I walk out, you know, you get the stares and you get, you know, people are constantly looking at you. But I mean, for the most part, what it's like, it's been a bit of a culture shock. I got to tell you, I kind of missed the blue skies of Pennsylvania where I'm from, and I missed the pretty gardens and you know the slow traffic. The traffic is horrible. Oh,
+It is constant. Oh, well, let me tell you, it's constant people. There's so many people wherever you go. I mean, of course, it's just so crowded. The buses and the subways. You know, if you hit it a bad time, you know, you've seen the probably seen the YouTube videos. They're packed like sardines. The food is very good. I mean, if you like Chinese, of course. So I get my chow mein and chow fun, whatever you know, when I can. And but what it's like, it's you know, I'm sort of an oddity because I'm a Westerner, and the section that I live in is far. It's far west of like Tiananmen Square downtown. So even though where I live, it still looks like a big giant megapolis. But it's actually considered like the suburb of Beijing. And so where I live is, I'm one of probably about eight, I don't know, four or five Westerners living in this area. So when I walk out, you know, you get the stares and you get, you know, people are constantly looking at you. But I mean, for the most part, what it's like, it's been a bit of a culture shock. I got to tell you, I kind of missed the blue skies of Pennsylvania where I'm from, and I missed the pretty gardens and you know the slow traffic. The traffic is horrible.
 
 [01:33:43] Art Bell:  
-I know
+Oh, I know about traffic.
 
 [01:33:44] Caller 17 (Tom):  
-About traffic. Oh, yeah, go ahead.
+Oh, yeah, go ahead.
 
 [01:33:47] Art Bell:  
 So, I hope you will call us again. I mean, really, you're revealing all kinds of interesting things because I did not know. I was under the impression that our show was blacklisted and didn't make it into China, but I mean, quite obviously, it does.
@@ -1552,10 +1552,10 @@ Now, and he has a staggering knowledge of history and everything paranormal. And
 Okay. Sure. So you need to send that off to my producer, and it's really easy. You just send it to producer at `ArtBell.com`.
 
 [01:41:05] Caller 19 (Howard):  
-Producer ArtBell dot
+Producer ArtBell dot com. Okay.
 
-[01:41:06] Art Bell:  
-Com. Okay. Is that easy? All right. Thank you very much. Anybody. It's true of anybody out there. If you have somebody that you want to get on the air. Just send off an email with the pertinent information. Hopefully, with the person's number, that'd be great. But if you don't have it, we'll do our own research. Producer at ArtBell dot com. And speaking of which, I have a message from my producer, and she says, "Lionel no longer does interviews." So there you have it. He no longer does interviews. I don't. I can only imagine she knows that because she has already made that attempt. He no longer does interviews, and I guess he's getting on up there and just is doesn't want to do any more. And I get it. Let's go to well, Mark. I think in Switzerland.
+[01:41:07] Art Bell:  
+Is that easy? All right. Thank you very much. Anybody. It's true of anybody out there. If you have somebody that you want to get on the air. Just send off an email with the pertinent information. Hopefully, with the person's number, that'd be great. But if you don't have it, we'll do our own research. Producer at ArtBell dot com. And speaking of which, I have a message from my producer, and she says, "Lionel no longer does interviews." So there you have it. He no longer does interviews. I don't. I can only imagine she knows that because she has already made that attempt. He no longer does interviews, and I guess he's getting on up there and just is doesn't want to do any more. And I get it. Let's go to well, Mark. I think in Switzerland.
 
 [01:42:05] Caller 20 (Mark):  
 Yeah. Hi, Art. Can you hear me?
@@ -1627,13 +1627,13 @@ Yeah, I kind of disagree with you. I think what we're facing right now is real. 
 Oh, it's real, but who put them in this position?
 
 [01:45:52] Art Bell:  
-We did. They
+We did.
 
 [01:45:52] Caller 20 (Mark):  
-Didn't just.
+They didn't just-
 
 [01:45:53] Art Bell:  
-Oh, we did
+Oh, we did.
 
 [01:45:53] Caller 20 (Mark):  
 Create themselves.

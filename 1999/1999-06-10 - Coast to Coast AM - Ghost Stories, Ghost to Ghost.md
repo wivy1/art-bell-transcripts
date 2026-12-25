@@ -10,7 +10,7 @@ High desert and the Great American Southwest. I bid you all good evening or good
 Hi, Art.
 
 [00:10:45] Art Bell:  
-Hello. Where are Where are you, sir?
+Hello. Where are, where are you, sir?
 
 [00:10:47] Caller 1:  
 I'm in Ohio.

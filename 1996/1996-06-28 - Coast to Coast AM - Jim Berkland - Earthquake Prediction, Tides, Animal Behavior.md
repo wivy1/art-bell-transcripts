@@ -3122,7 +3122,7 @@ That's you.
 Wow.
 
 [03:09:00] Art Bell:  
-Where are Where are you?
+Where are, where are you?
 
 [03:09:01] Caller 22 (Melissa):  
 This is Melissa

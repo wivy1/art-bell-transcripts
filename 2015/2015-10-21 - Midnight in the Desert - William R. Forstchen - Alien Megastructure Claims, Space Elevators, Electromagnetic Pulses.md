@@ -173,10 +173,10 @@ I have to be honest with you. I understand what an EMP attack would do, but spen
 Yes.
 
 [00:34:50] Art Bell:  
-Anyway, so I want to talk a little bit. We will get to that, I promise. But I want to get to pillar to the sky, and I want to get to. I
+Anyway, so I want to talk a little bit. We will get to that, I promise. But I want to get to pillar to the sky, and I want to get to-
 
-[00:35:00] William R. Forstchen:  
-Just spoke. Thank you.
+[00:34:59] William R. Forstchen:  
+Great. I love talking about this book. Thank you.
 
 [00:35:01] Art Bell:  
 Okay. Good. So, is a space? Explain to the audience what a space elevator would be.
@@ -257,10 +257,10 @@ Yes.
 Suddenly, Bessemer process is turning out steel at literally just a couple of dollars a ton. We're going to see the same thing happen with nanotube technology and C60 technology, it will become the building material of the twenty first century, replacing steel. Look how steel transformed the cityscapes of the world between 1870 up to our current age.
 
 [00:39:58] Art Bell:  
-Okay, I vaguely understand nanotubes. I don't know what C60 is. C
+Okay, I vaguely understand nanotubes. I don't know what C60 is.
 
 [00:40:06] William R. Forstchen:  
-Sixty is one variant on that, and it's easy to pull up for folks. In fact, there is some pretty good stuff I believe on Wikipedia about it.
+C sixty is one variant on that, and it's easy to pull up for folks. In fact, there is some pretty good stuff I believe on Wikipedia about it.
 
 [00:40:14] Art Bell:  
 Okay,
@@ -959,19 +959,19 @@ Professor, I'm going to have to ask you to stand by for a moment again. I'm real
 No, I want you to be safe and your family.
 
 [01:27:31] Art Bell:  
-I just got news that my back sensor light has gone on, which probably means somebody set it off, or it could mean that. So, as long
+I just got news that my back sensor light has gone on, which probably means somebody set it off, or it could mean that. So-
 
 [01:27:43] William R. Forstchen:  
-As you need.
+As long as you need.
 
 [01:27:44] Art Bell:  
 Okay, so I'm just going to play a little bit of music, and I'm gonna take a look around. I'll be right back. All right. I'll tell you what.
 
 [01:28:35] William R. Forstchen:  
-You okay? I'm
+You okay?
 
 [01:28:37] Art Bell:  
-All right. I'm very well armed here. I just wanted to take a look around real quick. Yeah, yeah, yeah. I assume by now, I'm sure the cops are all over the place out there. So, I'm sure all will be well. Anyway, Professor, when you say it would fry everything, that a an EMP of this sort with something, what you said, sixty to eighty megatons, I think, didn't you? Or was it kilotons?
+I'm all right. I'm very well armed here. I just wanted to take a look around real quick. Yeah, yeah, yeah. I assume by now, I'm sure the cops are all over the place out there. So, I'm sure all will be well. Anyway, Professor, when you say it would fry everything, that a an EMP of this sort with something, what you said, sixty to eighty megatons, I think, didn't you? Or was it kilotons?
 
 [01:29:14] William R. Forstchen:  
 Kilo. It's a fission weapon. God, that's very on by modern standards, a very unsophisticated fission versus a hydrogen bomb, a fusion weapon, which neither North Korea or Iran, or even remotely near creating yet.
@@ -1010,10 +1010,10 @@ You're making me. This historian during the break was thinking about this is Edw
 God,
 
 [01:32:27] William R. Forstchen:  
-While the bombs are coming down in the background, that's what I'm feeling like at this moment, listening
+While the bombs are coming down in the background, that's what I'm feeling like at this moment, listening to you.
 
 [01:32:31] Art Bell:  
-To you. Yep, my wife's over there with Asia on the floor, lights out, that kind of deal. You know, neighbors are all up in arms and in more ways than one. So anyway, it's probably anyway me. Where was I? All right. A coronal mass ejection, professor. Could there be? I mean, we go back to the Carrington event, for example. It burned up telegraph wires, gave big shocks to operators. It was a bad news event. It was from the sun, and it was a big event. I don't think we measured back then the way we can now, so we don't know really. Do we know how big it was?
+Yep, my wife's over there with Asia on the floor, lights out, that kind of deal. You know, neighbors are all up in arms and in more ways than one. So anyway, it's probably anyway me. Where was I? All right. A coronal mass ejection, professor. Could there be? I mean, we go back to the Carrington event, for example. It burned up telegraph wires, gave big shocks to operators. It was a bad news event. It was from the sun, and it was a big event. I don't think we measured back then the way we can now, so we don't know really. Do we know how big it was?
 
 [01:33:14] William R. Forstchen:  
 Yes, I highly recommend the book called The Sun Kings. S U N, the Sun Kings. It's about the solar astronomer Carrington, his photographing of a solar flare, and his drawings of the solar flare, and then connecting it to the destruction of a fair part of the Victorian internet the following day. And I, off the top of my head, I can't give you the classification of how high it was, but it is the goalpost event that if it happened today, it would be catastrophic to the entire world.
@@ -1109,16 +1109,16 @@ I also have a water well in the ground. That's where we get our water, Professor
 The first thing anybody should go out and get tomorrow if they're not if they're saying okay, I'm going to start, go to Walmart, any camping supply store for twenty or twenty five bucks, you can get a basic water filter system that will protect you from almost any waterborne disease. Right. Or even just get a gallon of bleach and several drops per. It's either a pint or a quart. Ain't going to taste good, but at least you're not going to come down with some gastrointestinal disaster three to five days ahead.
 
 [01:41:58] Art Bell:  
-Right now, the likelihood of any of this occurring, as I mentioned, and I'm going to mention again, if North Korea did something, I mean the good old days, the mad days, I miss them. Now we have. Isn't that
+Right now, the likelihood of any of this occurring, as I mentioned, and I'm going to mention again, if North Korea did something, I mean the good old days, the mad days, I miss them. Now we have-
 
 [01:42:12] William R. Forstchen:  
-Weird?
+Isn't that weird?
 
 [01:42:13] Art Bell:  
-Yeah, we missed
+Yeah, we-
 
 [01:42:14] William R. Forstchen:  
-Mad.
+You missed MAD.
 
 [01:42:15] Art Bell:  
 Yes, and I do, because it was mutual assured destruction. It kept it from happening. But now we have these guys dressed in black over there that actually, you know, the center of their ideology, professor, is to precipitate to bring about Armageddon.
@@ -1130,10 +1130,10 @@ Yes,
 That's what they want. And then we have North Korea, and we don't know what the hell they want, but they're crazy, and they're crazy enough to probably do something like you have described, and of course, if we didn't get into some full-scale war, we would obliterate North Korea. I mean, you know, if we would know who did it. I'm pretty sure, and we would absolutely obliterate that nation. There would be nothing living.
 
 [01:43:04] William R. Forstchen:  
-And yet, as I wrote in the novel One Second After, towards the end, the word comes in from the outside. Well, looks like it might have been North Korea or Iran, and maybe about a thousand years from now to be able to sell souvenirs made of glass once the radioactivity level drops. To which a character says back, " Does that change anything? We're all dead. Does that change anything? And regarding North Korea or even hitting Iran." Who are we killing? The slaves that are on the surface of North Korea, while the monsters who created the madness are in bunkers two to three thousand feet deep. So there's no deterrence to them as mutual assured destruction, as we had with the Russians. And very quickly, let me throw one other thing in. Have you read the article in Atlantic Monthly in March titled " What Does ISIS
+And yet, as I wrote in the novel One Second After, towards the end, the word comes in from the outside. Well, looks like it might have been North Korea or Iran, and maybe about a thousand years from now to be able to sell souvenirs made of glass once the radioactivity level drops. To which a character says back, " Does that change anything? We're all dead. Does that change anything? And regarding North Korea or even hitting Iran." Who are we killing? The slaves that are on the surface of North Korea, while the monsters who created the madness are in bunkers two to three thousand feet deep. So there's no deterrence to them as mutual assured destruction, as we had with the Russians. And very quickly, let me throw one other thing in. Have you read the article in Atlantic Monthly in March titled "What Does ISIS Want"?
 
-[01:43:55] Art Bell:  
-Want"? I am I'm aware of the contents of it, and it's pretty much as I described to you.
+[01:43:57] Art Bell:  
+I am I'm aware of the contents of it, and it's pretty much as I described to you.
 
 [01:44:03] William R. Forstchen:  
 I urge all your listeners. It's online, Atlantic Monthly, March. What does ISIS want?
@@ -1268,10 +1268,10 @@ This is Howard, and I'm listening to you on KXL 101 out of Portland, Oregon.
 Thank you. I keep wanting people to mention the affiliates they're listening to, and that's a monster.
 
 [01:54:01] Caller 3 (Howard):  
-Now I'm hearing you an hour behind your broadcast, so forgive me if I cover something that's already been
+Now I'm hearing you an hour behind your broadcast, so forgive me if I cover something that's already been covered.
 
 [01:54:08] Art Bell:  
-Covered. You know what? You can't possibly make a mistake. We've covered so much. Virtually, it doesn't matter where you go. Go ahead.
+You know what? You can't possibly make a mistake. We've covered so much. Virtually, it doesn't matter where you go. Go ahead.
 
 [01:54:16] Caller 3 (Howard):  
 But I had a question about this space elevator for the professor.
@@ -1469,19 +1469,19 @@ Two, sorry. One, I assume that cargo would be going up the space elevator, and h
 A nice leisurely ride, 150 200 miles an hour as we're going through the Earth's atmosphere, and then three four hundred miles an hour the rest of the way up. And let me throw in one of the early inspirations for it was I thought up a sport, space diving. You got a platform at 500 miles up. The question is, what happens if you step off the platform? 99% of people say, "Oh, you go into orbit." No, you fall. It would be one heck of a ride, the ultimate sport, the ultimate skydiving experience.
 
 [02:07:24] Caller 6 (George):  
-Well, and that's kind of my other question. I assume that you'd be able to stop it at any point and got off maybe at the level that the ISS is at. I mean, not that it would necessarily be right there, but you'd be able to go up to the 500 mile mark or the. You
+Well, and that's kind of my other question. I assume that you'd be able to stop it at any point and got off maybe at the level that the ISS is at. I mean, not that it would necessarily be right there, but you'd be able to go up to the 500 mile mark or the-
 
 [02:07:41] William R. Forstchen:  
-Join the 500 mile club.
+You can join a 500 mile club.
 
 [02:07:43] Caller 6 (George):  
 And then get off and get on a spaceship or a shuttle or.
 
 [02:07:49] Art Bell:  
-Yeah, did you catch some remark about the 500 mile club? Oh well, yeah. What an amazing concept! I. What
+Yeah, did you catch some remark about the 500 mile club? Oh well, yeah. What an amazing concept! I-
 
 [02:08:04] William R. Forstchen:  
-The 500 mile club?
+What, the 500 mile club?
 
 [02:08:05] Art Bell:  
 Yes, no, I was onto the bigger things, but yes, yeah, that too. All right, caller. Anything else?

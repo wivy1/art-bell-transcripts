@@ -1975,7 +1975,7 @@ All right, thank you, sir. The crop circles first.
 Obviously, it has nothing to do with the crop circles, but I don't know what, and I don't interest myself much with that phenomenon. It's pretty weird, and I read the magazines and stuff and look at it, but I don't know anything about it.
 
 [02:54:00] Art Bell:  
-Well, I'm interested in directing a little of that to Bob. Bob, since you're a physicist, these damn crop circles, they really are all over the world. They're in Australia. They're in too many places for two guys in a board and a chain, you know. What could they What could they be?
+Well, I'm interested in directing a little of that to Bob. Bob, since you're a physicist, these damn crop circles, they really are all over the world. They're in Australia. They're in too many places for two guys in a board and a chain, you know. What could they, what could they be?
 
 [02:54:19] Bob Lazar:  
 I don't know. Certainly, it can be. I mean, it's possible. Of, I'm sure there are other explanations. It could certainly be the footprint of one of the crafts. The crafts can certainly be at altitude and compress a wheat field down like that. That's not a problem. As far as what else it could possibly be, some other prosaic explanation. I really, I really don't know.

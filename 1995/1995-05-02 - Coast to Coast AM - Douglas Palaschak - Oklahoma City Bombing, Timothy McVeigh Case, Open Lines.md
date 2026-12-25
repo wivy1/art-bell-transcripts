@@ -1309,7 +1309,7 @@ All right, gentlemen, hold it, hold it, hold it. He asked a specific question, D
 Prisoner. I think we all know prisoners of war are released after the war unless they committed war crimes. Then there's war crimes trials.
 
 [01:15:29] Caller 21:  
-But you have an est. How are you going to How are you going to establish that Mr. McVeigh is a prisoner of war, counselor? When you get into a court in front of a judge,
+But you have an est. How are you going to, how are you going to establish that Mr. McVeigh is a prisoner of war, counselor? When you get into a court in front of a judge,
 
 [01:15:38] Art Bell:  
 Yes,

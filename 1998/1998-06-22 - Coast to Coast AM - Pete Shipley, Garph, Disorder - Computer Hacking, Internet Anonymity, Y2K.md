@@ -1451,7 +1451,7 @@ Now Microsoft relies on the client authentication method, which says the client 
 So.
 
 [01:44:35] Pete Shipley:  
-Do you follow the Do you follow the failure of my logic here?
+Do you follow the, do you follow the failure of my logic here?
 
 [01:44:38] Art Bell:  
 I think I think so. Yeah.

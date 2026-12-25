@@ -914,7 +914,7 @@ I know, I remember, and it looks like small cars are going to be back in vogue i
 Well, that is going to stop the sale of gas-driven cars fairly quickly, I believe. You know, look how much money you can save, and of course pollution and so forth.
 
 [00:58:14] Art Bell:  
-What would the What would the byproducts be?
+What would the, what would the byproducts be?
 
 [00:58:17] Wayne Green:  
 Water.

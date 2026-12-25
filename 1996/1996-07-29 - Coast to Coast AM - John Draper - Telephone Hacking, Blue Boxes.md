@@ -620,7 +620,7 @@ Okay.
 That's all it is.
 
 [00:44:20] Art Bell:  
-Can a blue Can a blue box still be used?
+Can a blue, can a blue box still be used?
 
 [00:44:25] John Draper:  
 I don't believe
@@ -3538,7 +3538,7 @@ Captain. Do you have any big problem with Seven? He says
 Pretty nice things about you. Not a problem. No, I think there's just some communication between us. I don't feel any ill will towards him. Just like the fact that he has kind of a temper that gets out of hand sometimes. Oh,
 
 [02:27:38] Art Bell:  
-Really, Captain? Do you have a Do you have a temper?
+Really, Captain? Do you have a, do you have a temper?
 
 [02:27:42] John Draper:  
 Yeah. Hey, Seven. Let's get together in Cisco sometime and we'll talk it over coffee, huh? Yeah,

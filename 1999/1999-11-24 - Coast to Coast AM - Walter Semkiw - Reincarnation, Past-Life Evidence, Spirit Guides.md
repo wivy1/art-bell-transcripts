@@ -1966,7 +1966,7 @@ Ah ha ha ha.
 It feels, that's destiny. That's your cat.
 
 [02:39:16] Art Bell:  
-What did you What did you do with this cat?
+What did you, what did you do with this cat?
 
 [02:39:19] Caller 13 (Robert):  
 I don't know. I never fed it. It was just a stray, and it was a cat, little tiny kitty.

@@ -1974,7 +1974,7 @@ Yeah, because a balloon, they send balloons up to 100,000 feet. Well,
 Yeah, and then I mean, air's pretty but our goal is to launch right from you know right from ground zero.
 
 [02:18:49] Art Bell:  
-What are the What are the problems in launching from a balloon as opposed to the ground?
+What are the, what are the problems in launching from a balloon as opposed to the ground?
 
 [02:18:53] Ky Michaelson:  
 The problem is, is to I mean, the thing it gets into the air current, you know, the wind, the currents, and it's gone. And then before you know it, you're sitting over a bunch of houses. I mean, you just it's a tough deal.

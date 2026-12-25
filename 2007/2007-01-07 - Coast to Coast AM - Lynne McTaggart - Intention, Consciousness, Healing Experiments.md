@@ -544,7 +544,7 @@ That makes sense to me. The central point of your book is that consciousness aff
 Yes.
 
 [00:55:49] Art Bell:  
-How do we How do we actually set about? And I believe it. I believe it, Lynne. I did some experiments here on the air that absolutely blew me away. I'm sure you do know about them, right?
+How do we, how do we actually set about? And I believe it. I believe it, Lynne. I did some experiments here on the air that absolutely blew me away. I'm sure you do know about them, right?
 
 [00:56:01] Lynne McTaggart:  
 Oh, I do. Yes.

@@ -1969,7 +1969,7 @@ Well, the possibility of whether the considering of it.
 I said, with all the news in you know in the press right now, that I'm torn in my thinking between thinking the military ought not get them, or maybe I oughta go get one. I don't know.
 
 [03:04:20] Caller 22 (Ed):  
-Right. When are you gonna When are you gonna open up a line for like a radiant health line or something like that, where people can call in and tell you stories of where they came back from extreme illness to radiant health, like either through fasting or through juicing or eating fruit or these type of things. I mean, for two years now, about I've been calling you about fasting, and it wasn't until Father Malachi Martin got on and said that yeah, fasting is a essential part of daily life that you started to listen. And it's like with the UFOs. Remember, until you had your UFO experience, you're kind of
+Right. When are you gonna, when are you gonna open up a line for like a radiant health line or something like that, where people can call in and tell you stories of where they came back from extreme illness to radiant health, like either through fasting or through juicing or eating fruit or these type of things. I mean, for two years now, about I've been calling you about fasting, and it wasn't until Father Malachi Martin got on and said that yeah, fasting is a essential part of daily life that you started to listen. And it's like with the UFOs. Remember, until you had your UFO experience, you're kind of
 
 [03:04:56] Art Bell:  
 look. I'm that way about everything. Until I see or touch or examine something and know it's true for myself, I have a hard time with it.

@@ -2538,7 +2538,7 @@ Obviously new to talk radio and new to this program. That's fine. Glad to have y
 Finally got through.
 
 [02:33:31] Art Bell:  
-Yes, you have. Where are Where are you?
+Yes, you have. Where are, where are you?
 
 [02:33:33] Caller 40:  
 On the question of

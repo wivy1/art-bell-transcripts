@@ -2299,7 +2299,7 @@ Really?
 Yeah, we talk on the DM Talk hashtag.
 
 [01:48:29] Caller 15 (Matt):  
-Yes, we do. What's your What's your screen name?
+Yes, we do. What's your, what's your screen name?
 
 [01:48:32] Caller 27 (Timothy, Candlelight LM):  
 Candlelight LM.

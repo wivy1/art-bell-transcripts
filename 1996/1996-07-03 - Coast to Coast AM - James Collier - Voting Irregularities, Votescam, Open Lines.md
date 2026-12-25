@@ -2707,7 +2707,7 @@ Oh yes.
 And it's unfortunate. I've been discussing this with my colleague. I don't think that we'll see any kind of drug law reform in the United States in my lifetime, and I'm only 30. And the reason is because the issue is simply not up for discussion.
 
 [02:23:26] Art Bell:  
-How do they How do they treat drugs in Germany?
+How do they, how do they treat drugs in Germany?
 
 [02:23:29] Caller 28:  
 In Germany, the law is just in the process of changing. A year and a half or so ago, the German Supreme Court struck down the laws making use and possession of marijuana for personal use illegal, and thus they left it up to the individual German states to determine what is an acceptable amount. Later on, another court in one of the northern states, issued a ruling that said that the allowable personal amount would be four kilograms, which which is about eight pounds. That's quite a lot. That scandalized everybody. And mostly, what the situation is is that until ten grams of marijuana, nothing happens to
@@ -4007,7 +4007,7 @@ Really?
 Yes, the cutest little thing.
 
 [03:13:40] Art Bell:  
-How did How did this cat come to you?
+How did, how did this cat come to you?
 
 [03:13:43] Caller 47:  
 I was sitting in the living room dubbing a tape that I want to send to you.

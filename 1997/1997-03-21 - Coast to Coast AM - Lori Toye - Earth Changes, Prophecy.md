@@ -1808,7 +1808,7 @@ All right, first time caller line. You're on the air with Lori Toye. Good mornin
 Hi. Good morning.
 
 [02:10:32] Art Bell:  
-Where are Where are you, ma'am?
+Where are, where are you, ma'am?
 
 [02:10:34] Caller 13 (Elaine):  
 Hi, my name is Elaine, and I'm in Sacramento.
