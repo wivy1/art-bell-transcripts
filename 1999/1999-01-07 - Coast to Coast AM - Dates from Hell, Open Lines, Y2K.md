@@ -4062,11 +4062,8 @@ Okay.
 [03:07:31] Art Bell:  
 Thank you very much. He's, of course, exactly correct. West of the Rockies, you're on the air. Hi.
 
-[03:07:40] Art Bell:  
-Yes.
-
-[03:07:42] Caller 43:  
-You're talking about the Bob Crane flashlight.
+[03:07:40] Caller 43:  
+Yes. You're talking about the Bob Crane flashlight.
 
 [03:07:45] Art Bell:  
 Yes.
@@ -4075,10 +4072,10 @@ Yes.
 Yeah. When you talk about it has three LEDs, is that enough to actually illuminate to see where you're going in the dark?
 
 [03:07:54] Art Bell:  
-Yes, it is. It is. Yep. Oh, cool. It's it's amazing technology, actually. Amazing. For one thing, there was never such a thing as white LED light, but they combined LEDs in some new way so that the combination of the colors make white, and it's bright enough that if you shine it in your eye, it hurts your eye.
+Yes, it is. It is. Yep. Oh, cool. It's it's amazing technology, actually. Amazing. For one thing, there was never such a thing as white LED light, but they combined LEDs in some new way so that the combination of the colors make white, and it's bright enough that if you shine it in your eye, it hurts your eye. Isn't that amazing?
 
 [03:08:18] Caller 43:  
-Isn't that amazing? Yeah, that that's the missing element for LEDs because you have the reds and the greens.
+Yeah, that that's the missing element for LEDs because you have the reds and the greens.
 
 [03:08:24] Art Bell:  
 That's right.
@@ -4089,7 +4086,7 @@ But the, the whites are missing.
 [03:08:26] Art Bell:  
 That's right. Well, now we have white.
 
-[03:08:29] Unknown Speaker 1:  
+[03:08:29] Caller 43:  
 Okay.
 
 [03:08:30] Caller 44 (Jeff):  

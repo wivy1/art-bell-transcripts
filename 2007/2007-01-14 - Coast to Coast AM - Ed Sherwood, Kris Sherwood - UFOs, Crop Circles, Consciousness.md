@@ -420,11 +420,8 @@ How do you know they're benevolent?
 [00:51:39] Ed Sherwood:  
 In my experience, I can say that I've experienced both. I've had close encounters in my past that have involved encountering a being, and the experience was very positive. It was an abduction type experience. It taught me a lot and opened my mind to many things. And on the other hand, though, I have had one or two encounters that were very frightening, very negative, very unpleasant. And so we have to discern. I mean, obviously, there's more than one kind of visiting. There's more than one type of experience, and to know which is which, because that's a very good question when they're turning up in your sky. I think that you'll know them by the way they behave, and that's one of the best guides we have. And
 
-[00:52:32] Unknown Speaker 1:  
-Okay,
-
-[00:52:33] Art Bell:  
-Well, I'm going to tell you right now that most of the people who are going to go up to the website and look at these photographs are going to say, "Well, they're the usual collection of fuzzy images, and I can't tell what these are. I have no reference. I have no trees. I have no buildings. I have no. I have nothing. No reference for these images that are kind of fuzzy."
+[00:52:32] Art Bell:  
+Okay, well, I'm going to tell you right now that most of the people who are going to go up to the website and look at these photographs are going to say, "Well, they're the usual collection of fuzzy images, and I can't tell what these are. I have no reference. I have no trees. I have no buildings. I have no. I have nothing. No reference for these images that are kind of fuzzy."
 
 [00:52:55] Ed Sherwood:  
 Yeah, these are just cropped images that we've thrown up there to show you the object. Yes,
@@ -543,8 +540,8 @@ All right, I'm getting a lot of messages. One's from Mark in Lake Worth, Florida
 [01:06:03] Ed Sherwood:  
 I transferred the tape on onto VHS and then played it on TV and then photographed it.
 
-[01:06:09] Unknown Speaker 2:  
-Yeah,
+[01:06:09] Art Bell:  
+Yeah.
 
 [01:06:10] Ed Sherwood:  
 And I've tried different things. I've tried getting video grabs from these, and we don't have either the best software or the best computer or the best technical help. But
@@ -651,7 +648,7 @@ Thirty-five thousand years ago, just suddenly humanity had fire and was drawing 
 [01:20:29] Art Bell:  
 All right, the two of you have been a long time crop circle investigators.
 
-[01:20:35] Unknown Speaker 3:  
+[01:20:35] Kris Sherwood:  
 Yeah.
 
 [01:20:36] Art Bell:  
@@ -865,10 +862,13 @@ Well, I agree with you both on that. And I'll tell you what, we're going to end 
 Thank you. We'd love to. Thank you so much. Let's come back, and the images that we've posted on the pages, you know, we can keep, and we can always come back to them and talk more because there's a lot we didn't say about some of the more impressive psychic photography images we have.
 
 [01:55:48] Art Bell:  
-All right. All right. We'll do that. So for now, Ed and Kris Sherwood, thank you very, very much for being here. Thank you.
+All right. All right. We'll do that. So for now, Ed and Kris Sherwood, thank you very, very much for being here.
 
-[01:55:55] Unknown Speaker 4:  
-And when
+[01:55:55] Kris Sherwood:  
+Thank you.
+
+[01:55:55] Art Bell:  
+And when -
 
 [01:55:56] Ed Sherwood:  
 Thank you very much.
@@ -1536,11 +1536,8 @@ And during what part? Because I've got a copy.
 [02:32:27] Caller 26 (James):  
 Well, good. our driver is on top of the boat and it's kind of like dark, and he's looking through this thing that he brought, a bag or something, for a gun.
 
-[02:32:38] Unknown Speaker 5:  
-Right.
-
 [02:32:38] Art Bell:  
-Right.
+Right. Right.
 
 [02:32:39] Caller 26 (James):  
 And you have to watch very quickly because it's just a red streak behind his head, and it's coming down about like a thirty degree angle. what I did was I was watching it and it was a VHS tape, and when I was taping it, I noticed it and I said, "What the heck is that?" You know. So I rewound it and I hit the pause button, pause day button,

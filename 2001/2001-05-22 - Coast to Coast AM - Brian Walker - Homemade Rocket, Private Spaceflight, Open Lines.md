@@ -140,13 +140,13 @@ yes,
 how is it possible to go back back in time and prevent that from happening? Does the car just reconstruct itself?
 
 [00:26:05] Art Bell:  
-No. Ah, you would prevent it from occurring, so the car would never blow up. In other words, you would see to it that it is never placed there. Perhaps you would intervene in any number of ways. You would go defuse the bomb if you were an idiot. Probably you'd try and stop the guy from putting the bomb in there in the first place. But
+No. Ah, you would prevent it from occurring, so the car would never blow up. In other words, you would see to it that it is never placed there. Perhaps you would intervene in any number of ways. You would go defuse the bomb if you were an idiot. Probably you'd try and stop the guy from putting the bomb in there in the first place.
 
 [00:26:22] Caller 2:  
-what if we've
+But what if we've known?
 
 [00:26:23] Art Bell:  
-known? And so if that was done, you wouldn't know about it because the car never would have blown up. It never would have hit the news. It never would have come to your attention. The Israelis wouldn't have struck back with air to ground missiles. A lot of things wouldn't have happened. And so don't imagine that it can't be changed.
+And so if that was done, you wouldn't know about it because the car never would have blown up. It never would have hit the news. It never would have come to your attention. The Israelis wouldn't have struck back with air to ground missiles. A lot of things wouldn't have happened. And so don't imagine that it can't be changed.
 
 [00:26:43] Caller 2:  
 So what you're saying though is that it we someone would have had to travel forward in time to prevent this.

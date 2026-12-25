@@ -1577,10 +1577,10 @@ Oh, hey, Art. This is Steve listening or listening on KFI in Salt Lake.
 Yes, sir.
 
 [02:28:43] Caller 13 (Steve):  
-Yeah. With in regards to this NASA thing, I was just wondering, do you think it this is the right time on this planet to be this belittling? I mean, with every nation hating us
+Yeah. With in regards to this NASA thing, I was just wondering, do you think it this is the right time on this planet to be this belittling? I mean, with every nation hating us and all.
 
 [02:28:56] Art Bell:  
-and all. no. I think our behavior is somewhat shameful.
+No. I think our behavior is somewhat shameful.
 
 [02:29:02] Caller 13 (Steve):  
 Yeah, I do too. And in regards to your guest tonight,
@@ -1739,10 +1739,10 @@ I do.
 Well, look at the May issue, and you'll find a super article on supercavitation. Have you read it yet?
 
 [02:37:48] Art Bell:  
-No, but as in cavitation, you you mean like a submarine cavitating or a? We're not
+No, but as in cavitation, you you mean like a submarine cavitating or a?
 
 [02:37:54] Caller 16 (Geology John):  
-talking about the the kind of cavitation from a screw that you want to avoid. Listen to this: the world's major navies are developing arsenals of innovative high-speed undersea weapons and vessels based on the phenomenon of supercavitation, which allows them to reduce hydrodynamic drag by traveling inside a self-generated bubble of water vapor and gas. The Russians have already deployed a rocket-powered super cavitating torpedo, the Shkval, which means squall in English, that is said to travel 230 miles per hour.
+We're not talking about the the kind of cavitation from a screw that you want to avoid. Listen to this: the world's major navies are developing arsenals of innovative high-speed undersea weapons and vessels based on the phenomenon of supercavitation, which allows them to reduce hydrodynamic drag by traveling inside a self-generated bubble of water vapor and gas. The Russians have already deployed a rocket-powered super cavitating torpedo, the Shkval, which means squall in English, that is said to travel 230 miles per hour.
 
 [02:38:35] Art Bell:  
 Wow!
@@ -1907,10 +1907,10 @@ All right.
 Thank you.
 
 [02:43:25] Art Bell:  
-All right. Thank you. Wildcard line, you're on the air. Hello. Oh
+All right. Thank you. Wildcard line, you're on the air. Hello.
 
 [02:43:29] Caller 19 (Dave):  
-hey, this is Dave. San Jose.
+Oh hey, this is Dave. San Jose.
 
 [02:43:30] Art Bell:  
 Hello, Dave.

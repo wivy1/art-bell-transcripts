@@ -2456,10 +2456,10 @@ not what I know.
 Right.
 
 [02:55:21] Art Bell:  
-And I think no, that
+And I think no.
 
 [02:55:23] Caller 16:  
-they're not going to help.
+That they're not going to help.
 
 [02:55:24] Art Bell:  
 No. Well, you know, there was some there was something very interesting recently. Somebody said that they know for sure that the aliens would intervene. For example, in the case of a nuclear war.
@@ -2480,10 +2480,10 @@ we'd we'd go away in a puff of nuclear smoke. That's what I think. I don't think
 not for the good of the good people here. I do believe myself that they would in the event of world catastrophe by nature or a nuclear war. Like your friends were on, they were talking about certain people entering another dimension and partaking of life there. I can't remember the two guys’ names.
 
 [02:56:53] Art Bell:  
-Well, yeah, okay. I know exactly what you're talking about. In other words, there is another world coexisting with ours, and that we might damage that were we to destroy our world. A space
+Well, yeah, okay. I know exactly what you're talking about. In other words, there is another world coexisting with ours, and that we might damage that were we to destroy our world.
 
 [02:57:05] Caller 16:  
-in time.
+A space in time.
 
 [02:57:06] Art Bell:  
 Yeah. So, so in other words, yeah, I understand. So, in other words, they would have interest in preserving their own hides by preserving ours, and it's always possible. I cannot deny it's possible, but I just wouldn't depend on it. That's all. And with what we're doing to our environment right now, we appear to be so far along in the destruction of our environment that if they really were going to interfere with something more obvious than crop circle messages, you would think they'd have begun by now, wouldn't you? So I guess I'm what I think is realistic in this category. I don't deny they may be here, but they don't appear to be actively involved in changing anything. Yet. Wildcard line, you're on the air.
@@ -3110,10 +3110,10 @@ Yeah.
 Yes, I certainly am.
 
 [03:28:32] Caller 25 (Christopher):  
-Yeah. Well, that's the same thing that's happening with Mount St. Helens, and we have a kind of a comparable situation here. When St. Helens blew, just before it blew, we had a seven planet alignment, and we all know now by now that that the planets do interact with each other. Well, right now we're in the midst of a nine planet alignment, and there's an even bigger bulge developing. And
+Yeah. Well, that's the same thing that's happening with Mount St. Helens, and we have a kind of a comparable situation here. When St. Helens blew, just before it blew, we had a seven planet alignment, and we all know now by now that that the planets do interact with each other. Well, right now we're in the midst of a nine planet alignment, and there's an even bigger bulge developing. And if that thing-
 
 [03:28:53] Art Bell:  
-if that thing bulges, are really bad. They're really bad. I mean, bulges. It's when the Earth is actually bulging up, being pushed up by they believe magma. Now, what's magma? Magma is liquid rock.
+Bulges are really bad. They're really bad. I mean, bulges. It's when the Earth is actually bulging up, being pushed up by they believe magma. Now, what's magma? Magma is liquid rock.
 
 [03:29:06] Caller 25 (Christopher):  
 Yeah.

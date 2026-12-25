@@ -160,7 +160,13 @@ Okay.
 All right. Thank you very much, and take care. She's right. She's exactly right. You ever seen those? I always wonder about the person who's sent down, and no doubt they send them down into the most probably the most chaotic part of the floor, you know, so you get the most dramatic effect. Oh my God, the market's crashing! It's down five hundred and forty points. We just don't understand it. You know, and people are rushing by, and phones are ringing, and people are screaming, and you know, and they do that for the effect. It's so it's kind of like when there's a hurricane. They send some reporter down to where they figure the eye is going to cross land, you know, and he's got to stand there and report. Same deal with stock market. First time caller line, you're on the air. Hello.
 
 [00:22:33] Caller 5:  
-Hi. Hello. Despite what I think of some of your guests, I always thought that you've had really great taste in music, and I'm the collector of certain kinds of music, and I was going to send you some, but I guess you're not accepting any more. Does it also include UPS?
+Hi.
+
+[00:22:34] Art Bell:  
+Hello.
+
+[00:22:35] Caller 5:  
+Despite what I think of some of your guests, I always thought that you've had really great taste in music, and I'm the collector of certain kinds of music, and I was going to send you some, but I guess you're not accepting any more. Does it also include UPS?
 
 [00:22:48] Art Bell:  
 Oh, you mean by mail?
@@ -1952,10 +1958,16 @@ It would no doubt then create warmer places where it had been cool, perhaps, and
 Right. I don't know if you've ever seen a portrayal of this, but for a while there was on display at the Old State House in Boston an oil painting of the Boston Harbor in Revolutionary times, and the whole harbor was frozen over to the extent that big sledges could go out and pull freight off the ships that were frozen into the ice a mile out, and that simply doesn't happen now. You see the Boston Harbor get iced, but it's chunks of ice floating around in the water. You never see it frozen solid.
 
 [02:22:08] Art Bell:  
-Okay, more phone calls. First time caller line. You're on the air with the professor. Good morning. Hello.
+Okay, more phone calls. First time caller line. You're on the air with the professor. Good morning.
 
 [02:22:14] Caller 15 (Ryan):  
-Hello. Hi, my name's Ryan. I'm from Joliet, Illinois.
+Hello.
+
+[02:22:15] Art Bell:  
+Hello.
+
+[02:22:15] Caller 15 (Ryan):  
+Hi, my name's Ryan. I'm from Joliet, Illinois.
 
 [02:22:19] Art Bell:  
 Hi, Ryan.

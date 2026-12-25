@@ -1457,9 +1457,27 @@ All right. Well, you have to understand my attitude at this point. Being on the 
 Uh huh. I yeah, I got a bunch of emails. East of the Rockies, you're on the air with Mark Hazlewood. Hello.
 
 [01:45:29] Caller 3 (Lee Ann):  
-Hello. Hello. Hi guys. My name's Lee Ann. I'm from Chattanooga. Okay. Mark, you have thrown me for a loop. I've been hugging my husband in terror. A couple of questions, first for myself, and I guess my neighbors as well. Is Tennessee Valley safe? And how big is this planet? What's it composed of? And if you could talk a little bit more about the seven moons that trail it, that would be fantastic. All right. Get off the air.
+Hello.
 
-[01:45:56] Mark Hazlewood:  
+[01:45:30] Art Bell:  
+Hello.
+
+[01:45:31] Caller 3 (Lee Ann):  
+Hi guys. My name's Lee Ann. I'm from Chattanooga.
+
+[01:45:35] Art Bell:  
+Okay.
+
+[01:45:36] Caller 3 (Lee Ann):  
+Mark, you have thrown me for a loop. I've been hugging my husband in terror. A couple of questions, first for myself, and I guess my neighbors as well. Is Tennessee Valley safe? And how big is this planet? What's it composed of? And if you could talk a little bit more about the seven moons that trail it, that would be fantastic.
+
+[01:45:55] Art Bell:  
+All right.
+
+[01:45:55] Caller 3 (Lee Ann):  
+Get off the air.
+
+[01:45:56] Art Bell:  
 Okay.
 
 [01:45:57] Caller 3 (Lee Ann):  
@@ -1637,10 +1655,10 @@ Well, I guess that brings me a little bit back to what you're doing now. Here, y
 This is the reality that I'd like to see. If that is true, as far as my how people view me, I hope it is. That's all I can say. I don't know about that. I figure that I have to stay positive while doing this, and I'm not going to consider the other possibilities. But at the same time, I have no fear. I figure, you know, God has a plan for me, and He wants me to be taken out at a certain point, that's fine by me. I'm sure whatever existence that I go onto next will be better than this one.
 
 [01:57:13] Art Bell:  
-I share that view in general. All right, let's take some more calls. See what we get. First time caller line. You're on the air with Mark Hazlewood.
+I share that view in general. All right, let's take some more calls. See what we get. First time caller line. You're on the air with Mark Hazlewood. Hello.
 
 [01:57:21] Caller 6 (Michael):  
-Hello. Hello. My name is Michael from Portland, Oregon, and I've waited 40 years for this show.
+Hello. My name is Michael from Portland, Oregon, and I've waited 40 years for this show.
 
 [01:57:26] Art Bell:  
 Really?

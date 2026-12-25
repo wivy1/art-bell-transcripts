@@ -1602,7 +1602,13 @@ I would go much more for sensitively tuning in, such as you mentioned your wife 
 Uh huh. East of the Rockies, you're on the air with Penelope Smith. Hello.
 
 [02:14:59] Caller 3 (Brandon):  
-Hello. Hi, Art.
+Hello.
+
+[02:14:59] Art Bell:  
+Hi.
+
+[02:15:00] Caller 3 (Brandon):  
+Hi, Art.
 
 [02:15:00] Art Bell:  
 Yes, sir. Where are you?
@@ -1764,7 +1770,13 @@ I'd have to find out by communicating with the wolves. Again, different things h
 Gotcha. First time caller line. You're on the air with Penelope Smith. Hello.
 
 [02:28:08] Caller 6:  
-Hello. Hello. Hi. Hi. Hi, Penelope.
+Hello.
+
+[02:28:09] Art Bell:  
+Hello.
+
+[02:28:10] Caller 6:  
+Hi. Hi. Hi, Penelope.
 
 [02:28:12] Penelope Smith:  
 Hi.

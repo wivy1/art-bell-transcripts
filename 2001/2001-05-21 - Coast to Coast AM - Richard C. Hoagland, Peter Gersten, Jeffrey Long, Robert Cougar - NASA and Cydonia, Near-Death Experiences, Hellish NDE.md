@@ -1822,13 +1822,7 @@ It's true. It's absolutely true. And I'm a Bible believing, you know, person. An
 Well, you said that you were exposed to the dark side.
 
 [02:35:34] Caller 4 (Todd):  
-Yeah, I saw some. I, you know, before that time, before that, those fingers were amputated. Believe it or not, I had two encounters with at two different times with demons materializing in my house. And I and I said, " You cannot be here in the name of Jesus." One came in a form of a like smoke or whatever, like it was. And I says, " You can't be here. This is the house of God. This is His sanctuary. I've asked Him to be here. You're not allowed in." And it's very interesting because that up to that point, I had been attacked, you know, spiritually quite a bit by demons and stuff. And and after that point, I feel that my life has has really dramatically changed in in knowing the spiritual realm, feeling like there's different these seasons, these times, these things that are getting ready to take place, and things like that. And I just kind of feel like there's some things out there that, you know, these others who've had NDEs, I think
-
-[02:36:33] Art Bell:  
-that they're, I mean, you just can never go back. You're you're—
-
-[02:36:37] Caller 4 (Todd):  
-There's a—there's like a tune—like a tuning fork.
+Yeah, I saw some. I, you know, before that time, before that, those fingers were amputated. Believe it or not, I had two encounters with at two different times with demons materializing in my house. And I and I said, " You cannot be here in the name of Jesus." One came in a form of a like smoke or whatever, like it was. And I says, " You can't be here. This is the house of God. This is His sanctuary. I've asked Him to be here. You're not allowed in." And it's very interesting because that up to that point, I had been attacked, you know, spiritually quite a bit by demons and stuff. And and after that point, I feel that my life has has really dramatically changed in in knowing the spiritual realm, feeling like there's different these seasons, these times, these things that are getting ready to take place, and things like that. And I just kind of feel like there's some things out there that, you know, these others who've had NDEs, I think that they're, I mean, you just can never go back. You're you're—there's a—there's like a tune—like a tuning fork.
 
 [02:36:39] Art Bell:  
 No, I, I, I... I understand, uh, completely. Thank you. I look. I've never had an NDE, so I can't. I have nothing, you know, no point of reference other than what I've listened to from so many people who have had them, and there are a lot of commonalities you've got to admit. No matter how they come, and no matter what the predisposition of the person is, it seems unfair. What do I mean by that? Well, the rest of us have no such experience. We have no such comfort regarding death. We can only listen to people like this man and Cougar and Sarah and so many more who have had these various experiences and try and gauge what it means to us, if anything. And I guess this sort of thing is really hard to put into words. But I almost feel cheated in not having had one. Not that I'm asking for one, thank you very much. But cheated in a way, because these people come away with this comfort in this lack of fear of death and all the rest of it. And you know they've had their life review and they know what lies behind. They know what lies ahead for Earth. Many in many cases, and we don't. First time caller line, you're on the air. Hello.
@@ -2122,10 +2116,10 @@ I wanted to ask you about daily coincidences. To give you just a couple of quick
 well, you're
 
 [02:50:10] Caller 10 (Keith):  
-certain people, or you're
+certain people, or-
 
 [02:50:12] Art Bell:  
-you're talking about synchronicity.
+You're you're talking about synchronicity.
 
 [02:50:13] Caller 10 (Keith):  
 Yeah.

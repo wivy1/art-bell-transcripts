@@ -2123,10 +2123,10 @@ One way or the other, yeah. One way or the other, it always backs up to the foss
 That's right. I mean, I'm not. I don't want to be the guy who put the big kibosh on the opinion level on this hydrogen technology. I mean, it works. We know it works and everything. But everybody always seems to fall short. They look at the good news and say, you know what? I don't have to worry. I'm going to sit back. Everything's going to be taken care of. You know, it's a technological optimist. That you know, it's like never even be concerned. And I'm not saying, oh, wring your hands and lament in the night, but I think it's important to understand the whole picture and not just look at the little plugs of good news and such.
 
 [02:06:09] Art Bell:  
-Okay, first time caller line, you're on the air with Mark McLaughlin.
+Okay, first time caller line, you're on the air with Mark McLaughlin. Hi.
 
 [02:06:13] Caller 15 (Chris):  
-Hi. Hi, I'm Chris, and I'm in Virginia. I would just like to go back to talking about biomass. First, I would like to apologize. I didn't hear the first half an hour of the show, and if you guys have covered this already, I don't want to.
+Hi, I'm Chris, and I'm in Virginia. I would just like to go back to talking about biomass. First, I would like to apologize. I didn't hear the first half an hour of the show, and if you guys have covered this already, I don't want to.
 
 [02:06:25] Mark McLaughlin:  
 We didn't talk about biomass.
@@ -2213,10 +2213,10 @@ Well, when nuclear plants do emit gases, they're far worse in the more in the im
 Absolutely.
 
 [02:17:15] Art Bell:  
-All right, back to the phones. Here we go. First time caller line. You're on the air with Mark McLaughlin. Hi.
+All right, back to the phones. Here we go. First time caller line. You're on the air with Mark McLaughlin. Hi. Hello.
 
 [02:17:22] Caller 16 (Art):  
-Hello. Hello, Art.
+Hello, Art.
 
 [02:17:23] Art Bell:  
 Yes, sir. Hi. Where are you?

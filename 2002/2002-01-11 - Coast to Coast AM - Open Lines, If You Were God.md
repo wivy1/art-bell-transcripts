@@ -1767,7 +1767,13 @@ No, usually just kind of. You pick up. You figure, "I know it already."
 All right. Thank you. Yeah, me too. And instructions are only read as a last resort. And usually, you know, you've taken ten steps you weren't supposed to take by then. So she would see to it that man would always follow instructions. East of the Rockies, you're on the air. Hello.
 
 [01:33:18] Caller 32 (Rhoda):  
-Hello. Hello. My name is Rhoda. I'm in New Caney, Texas, and I listen to your show on KTRH.
+Hello.
+
+[01:33:19] Art Bell:  
+Hello.
+
+[01:33:20] Caller 32 (Rhoda):  
+My name is Rhoda. I'm in New Caney, Texas, and I listen to your show on KTRH.
 
 [01:33:27] Art Bell:  
 KTRH. Oh, what a blast of a radio station in Houston that is!

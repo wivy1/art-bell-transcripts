@@ -323,7 +323,13 @@ So, there is a school of thought out there, represented, you know, by the people
 Anyway, open lines promised. Open lines now. West of the Rockies, you're on the air. Hello.
 
 [00:48:43] Caller 1:  
-Hello. Yes. Okay. Yeah. I was just hearing what that guy with the whales, and I'm aware of some of the studies which state that even the simplest life forms have feelings, souls, et cetera. And I could go by my own experience with that because I'm a big fan of heavy metal music, and I noticed when I was younger that all the plants my mother had that were within earshot they all died.
+Hello.
+
+[00:48:43] Art Bell:  
+Yes.
+
+[00:48:44] Caller 1:  
+Okay. Yeah. I was just hearing what that guy with the whales, and I'm aware of some of the studies which state that even the simplest life forms have feelings, souls, et cetera. And I could go by my own experience with that because I'm a big fan of heavy metal music, and I noticed when I was younger that all the plants my mother had that were within earshot they all died.
 
 [00:49:09] Art Bell:  
 I don't blame them.
@@ -1201,7 +1207,13 @@ Yeah, yeah.
 I see. I see. All right. Well, I probably moved some. At one time that consumed him. That's interesting. Consumed him. Envy, jealousy, the Jones syndrome, right? So prevalent in "Keeping Up with the Joneses," that sort of thing. I don't know. Interesting. He's the first one I've ever heard from who admitted that. Wildcard line, you're on the air. Hello.
 
 [01:40:55] Caller 16:  
-Hello. Hello. Can you hear me?
+Hello.
+
+[01:40:56] Art Bell:  
+Hello.
+
+[01:40:56] Caller 16:  
+Can you hear me?
 
 [01:40:58] Art Bell:  
 Quite well, thank you.
@@ -1318,10 +1330,22 @@ No, they don't.
 No, they don't. That's what inspired your radio program for this MIB theme song, not the movie, but the MIB.
 
 [01:43:26] Art Bell:  
-Well, I don't buy that last part. But then again, if you really were MIB, you wouldn't admit that, would you? Anyway, you know, it's interesting that people who do claim that they're over on this strange side of what's called the secret government, you know, operatives of the secret government, rather fancy themselves as real true blue Americans, red white blue Americans, even though they readily admit that the Constitution in their work is shredded. East of the Rockies, you're on the air. Hello. Hello. Hello.
+Well, I don't buy that last part. But then again, if you really were MIB, you wouldn't admit that, would you? Anyway, you know, it's interesting that people who do claim that they're over on this strange side of what's called the secret government, you know, operatives of the secret government, rather fancy themselves as real true blue Americans, red white blue Americans, even though they readily admit that the Constitution in their work is shredded. East of the Rockies, you're on the air. Hello.
+
+[01:44:09] Caller 17 (Mary):  
+Hello.
+
+[01:44:09] Art Bell:  
+Hello.
 
 [01:44:10] Caller 17 (Mary):  
-Hi. Hi. I'm from Tennessee. My name is Mary. I've called you before.
+Hi.
+
+[01:44:11] Art Bell:  
+Hi.
+
+[01:44:11] Caller 17 (Mary):  
+I'm from Tennessee. My name is Mary. I've called you before.
 
 [01:44:15] Art Bell:  
 Hi, Mary.
@@ -2278,10 +2302,16 @@ Ryukyuso, we were, and we were up. I think I can't remember second, third floor,
 Yep, that was no small matter. Yeah, they shut them down one day. They came on with an emergency. They said we have to go off the air. They found an unexploded thousand-pound bomb right in their vicinity.
 
 [02:30:12] Art Bell:  
-Mm-hmm. Well, I mean, yes, thank you. There were, you know, a lot of things about living on that island that were really different, and there was a lot of ordnance, as you know, on that island, because the invasion of Okinawa was bloody, and difficult, and costly in terms of American lives, and so there was ordnance all over the place, found all the time, still being found, as a matter of fact. West of the Rockies, you're on the air.
+Mm-hmm. Well, I mean, yes, thank you. There were, you know, a lot of things about living on that island that were really different, and there was a lot of ordnance, as you know, on that island, because the invasion of Okinawa was bloody, and difficult, and costly in terms of American lives, and so there was ordnance all over the place, found all the time, still being found, as a matter of fact. West of the Rockies, you're on the air. Hello.
 
 [02:30:40] Caller 38:  
-Hello. Hi. Hi. Enjoy your program very much.
+Hi.
+
+[02:30:41] Art Bell:  
+Hi.
+
+[02:30:41] Caller 38:  
+Enjoy your program very much.
 
 [02:30:43] Art Bell:  
 Thank you.

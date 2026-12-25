@@ -2759,10 +2759,10 @@ How you doing, Art?
 I'm okay. You sound like you're in the depths of cell phone hell.
 
 [02:57:07] Caller 26:  
-Yes, evidently out here in the vast reaches of an Indian reservation. I'm a truck driver. I've tried a million times to get home. You
+Yes, evidently out here in the vast reaches of an Indian reservation. I'm a truck driver. I've tried a million times to get home.
 
 [02:57:16] Art Bell:  
-know, you know, I should really I should really do an ad for some cell phone company, and you know, sort of not a real ad, but I would take audio clips just like this, and I would put it in there. And I do them all in.
+You know, you know, I should really I should really do an ad for some cell phone company, and you know, sort of not a real ad, but I would take audio clips just like this, and I would put it in there. And I do them all in.
 
 [02:57:32] Caller 26:  
 Try get paid a lot of money for doing stuff like that.
@@ -3026,10 +3026,10 @@ To believe in what?
 That those were there are the same thing that's on Earth.
 
 [03:08:48] Art Bell:  
-Oh, I see. Because
+Oh, I see.
 
 [03:08:50] Caller 32:  
-they line up so like geometrically like that.
+Because they line up so like geometrically like that.
 
 [03:08:53] Art Bell:  
 Huh.
@@ -3155,10 +3155,10 @@ Well, of course you're going to try, but what what are you going to do?
 Well, I don't know.
 
 [03:12:47] Caller 33 (Mike):  
-You're going to go back about how
+You're going to go back-
 
 [03:12:48] Art Bell:  
-about how about killing Hitler? That's always big.
+About how about how about killing Hitler? That's always big.
 
 [03:12:51] Caller 33 (Mike):  
 Well, there again, you change history, and you don't know what you're going to walk into when you pop back to your base time.

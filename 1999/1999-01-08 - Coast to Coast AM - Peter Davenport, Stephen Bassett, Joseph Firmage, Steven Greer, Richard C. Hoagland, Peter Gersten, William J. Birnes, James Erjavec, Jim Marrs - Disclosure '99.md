@@ -103,13 +103,13 @@ How long did you see it? Do you estimate, please?
 Three minutes. I ran in to look for your telephone number.
 
 [00:11:46] Peter Davenport (recording):  
-If you were to put the object that you saw tonight at its largest, right next to the disk of a full moon, which would appear to be larger, please.
+If you were to put the object that you saw tonight at its largest, right next to the disk of a full moon, which would appear to be larger, please?
 
 [00:11:56] Unknown Speaker 1 (recording):  
-Go
+The craft.
 
 [00:11:57] Peter Davenport (recording):  
-On. Okay, it was larger than the full moon. You were saying about Beale Air Force Base?
+Okay, it was larger than the full moon. You were saying about Beale Air Force Base?
 
 [00:12:01] Unknown Speaker 1 (recording):  
 Yes, that that's I've never been in there, but there's a huge air force base. But I can't imagine any West Coast airfield that I know of having room enough for this thing to come down. It would have to go way out in the desert someplace to find a space to sit down. It was huge.

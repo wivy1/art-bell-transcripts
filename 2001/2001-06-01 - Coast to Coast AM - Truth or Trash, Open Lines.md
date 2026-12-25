@@ -3955,10 +3955,10 @@ It's untrue. I've got the I've got the article. All right, now look.
 How is she going to get? She's sitting at the window, right?
 
 [02:37:30] Caller 83:  
-Yes, sir. So
+Yes, sir.
 
 [02:37:31] Art Bell:  
-you said at McDonald's, and somehow she gets thrown out of the car. What? Some mysterious force?
+So you said at McDonald's, and somehow she gets thrown out of the car. What? Some mysterious force?
 
 [02:37:37] Caller 83:  
 Don't have a clue. It was in the paper.
@@ -4039,10 +4039,10 @@ No, no, you don't, right? And then then I break up with her, right? And then my 
 Yeah.
 
 [02:38:57] Caller 84:  
-So I break up with this girlfriend, and then you know I go down to I live in L.A. here, and I go to Well, they
+So I break up with this girlfriend, and then you know I go down to I live in L.A. here, and I go to-
 
 [02:39:04] Art Bell:  
-say people go for the same types.
+Well, they say people go for the same types.
 
 [02:39:06] Caller 84:  
 It is, yeah. That's really strange. So I go to a newsstand. It's open till like two in the morning.
@@ -4345,10 +4345,22 @@ Really?
 So he goes and bombs Pearl Harbor, and then goes back to Japan. A couple years after the war, he comes back to Pearl Harbor and takes the tor.
 
 [02:49:46] Art Bell:  
-Actually, see, he would have had to have landed on a carrier. Just technical point there. Oh, couldn't fly all the way back
+Actually, see, he would have had to have landed on a carrier. Just technical point there.
+
+[02:49:54] Caller 88:  
+Oh,
+
+[02:49:54] Art Bell:  
+Couldn't fly all the way back to Japan.
 
 [02:49:56] Caller 88:  
-to Japan. And he comes back for the tor of Pearl Harbor, and they take him by the white building. Yes. And it was there, and was the LDS temple.
+And he comes back for the tor of Pearl Harbor, and they take him by the white building.
+
+[02:50:01] Art Bell:  
+Yes.
+
+[02:50:02] Caller 88:  
+And it was there, and was the LDS temple.
 
 [02:50:05] Art Bell:  
 Ah, religious story, huh?

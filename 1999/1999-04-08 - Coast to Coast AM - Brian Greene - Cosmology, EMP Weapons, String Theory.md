@@ -368,10 +368,13 @@ Yeah, it was in front of us.
 Uh-huh.
 
 [00:36:34] Unknown Speaker 4 (recording):  
-But it was not. There was no way possible that it could have been an airplane. We looked at each other and both kind of questioned each other on it, and basically, Thursday, we basically finally built up the courage to start calling around and finding out. You know, a number we could call or
+But it was not. There was no way possible that it could have been an airplane. We looked at each other and both kind of questioned each other on it, and basically, Thursday, we basically finally built up the courage to start calling around and finding out. You know, a number we could call or-
 
-[00:36:53] Unknown Speaker 4 (recording):  
-somebody that listened to it.
+[00:36:51] Peter Davenport (recording):  
+Yeah.
+
+[00:36:51] Unknown Speaker 4 (recording):  
+Somebody that listened to it.
 
 [00:36:53] Peter Davenport:  
 So they had to build up their courage to report what they had seen on Easter Sunday, just north of Fort Myers, Florida.

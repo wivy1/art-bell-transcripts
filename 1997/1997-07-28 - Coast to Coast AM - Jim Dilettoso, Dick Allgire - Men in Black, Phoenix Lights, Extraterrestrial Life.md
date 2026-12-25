@@ -2153,10 +2153,10 @@ All right. Well, this is an ending because we're at the top of the hour, and I h
 Tell you what, in a moment, we're going to the Hawaiian Islands for a very special reason. Has something to do with Story Musgrave. That should keep you hooked.
 
 [02:15:00] Art Bell:  
-Lot of people know that last night the Fox Network ran UFOs, the best evidence on video tape, and I have on the telephone Dick Allgire. Allgire, I think that's right, isn't it, Dick?
+Lot of people know that last night the Fox Network ran UFOs, the best evidence on video tape, and I have on the telephone Dick Allegre. Allegre, I think that's right, isn't it, Dick?
 
 [02:15:15] Dick Allgire:  
-Dick Allgier.
+Dick Allgire.
 
 [02:15:16] Art Bell:  
 Oh boy, I screwed that one up, but good.
@@ -2168,13 +2168,13 @@ Yeah.
 Say it again for me,
 
 [02:15:20] Dick Allgire:  
-Allgier.
+Allgire.
 
 [02:15:21] Art Bell:  
-Allgier.
+Allgire.
 
 [02:15:22] Dick Allgire:  
-It's been said, Allgire, Argyle, Allgieri, but it's Dick.
+It's been said, Allegre, Argyle, Allgieri, but it's Dick.
 
 [02:15:27] Art Bell:  
 All right, Dick. Good, Dick. We'll do Dick. Dick, you work for a TV station there in Honolulu, right?

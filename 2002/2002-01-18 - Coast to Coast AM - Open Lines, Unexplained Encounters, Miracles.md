@@ -1192,10 +1192,16 @@ Well, keep writing to him. In fact, the person you really ought to write to is T
 Good morning, everybody. Open lines, Friday night, Saturday morning style. We are discussing a whole variety of things. We're discussing interdimensional beings, or looking for them, if that would be you. We are listening for pets that can talk. My, what an episode we've had there! Levitators-anybody able to levitate off the ground? We are talking about vanishings. That's particularly interesting. And then, of course, the miracle question: if you could perform one, but one miracle, what would that be? And after you've thought it over very carefully, would it really be a miracle, or would it be a curse?
 
 [01:33:15] Art Bell:  
-All right. Once again, back to the lines. First time caller line. You're on the air.
+All right. Once again, back to the lines. First time caller line. You're on the air. Hi.
 
 [01:33:19] Caller 23 (Lorraine):  
-Hi. Hello. Hello. Yes, my name's Lorraine. I'm from Las Cruces, New Mexico.
+Hello.
+
+[01:33:20] Art Bell:  
+Hello.
+
+[01:33:21] Caller 23 (Lorraine):  
+Yes, my name's Lorraine. I'm from Las Cruces, New Mexico.
 
 [01:33:24] Art Bell:  
 Hi, Lorraine.
@@ -1282,10 +1288,16 @@ I wonder if that would be a miracle. I mean, obviously the pain and suffering wo
 Well, there's a point, but I can sure do without it.
 
 [01:37:05] Art Bell:  
-Yeah, well, I hear that. All right, thank you very much. All right, but really, from a broader perspective, if all pain and suffering were suddenly gone, what would be the reference to understand the good times or the joy? Isn't pain and suffering something that really must be there? At the macro level, I understand you say, "Oh, well, my God, how can you possibly justify seeing this person in terrible pain?" Well, you can't. But when you look at the larger picture, without pain and suffering, it's designed, you know, to be there for a reason, and I think that reason is so that you might know the moments of joy and happiness. Otherwise, would they mean anything to us? East of the Rockies, you're on the air.
+Yeah, well, I hear that. All right, thank you very much. All right, but really, from a broader perspective, if all pain and suffering were suddenly gone, what would be the reference to understand the good times or the joy? Isn't pain and suffering something that really must be there? At the macro level, I understand you say, "Oh, well, my God, how can you possibly justify seeing this person in terrible pain?" Well, you can't. But when you look at the larger picture, without pain and suffering, it's designed, you know, to be there for a reason, and I think that reason is so that you might know the moments of joy and happiness. Otherwise, would they mean anything to us? East of the Rockies, you're on the air. Hi.
 
 [01:37:57] Caller 25 (Joycelyn):  
-Hi. Hi. Hello. My name is Joycelyn, and I live in Kansas City, Missouri.
+Hi.
+
+[01:37:58] Art Bell:  
+Hello.
+
+[01:37:59] Caller 25 (Joycelyn):  
+My name is Joycelyn, and I live in Kansas City, Missouri.
 
 [01:38:03] Art Bell:  
 All right, Joycelyn.
@@ -1795,10 +1807,10 @@ Yeah,
 And believe me, deliveries and goods and items and things you need for living would be at they would be at an all time premium, and the people who would bring those, have a good day. Okay. Take care. Don't wish for disaster, but that would be the very first. They would rise to heroic levels, indeed. Truck drivers are generally pretty cool people, you know. I've got an RV, and we get the RV on the road from time to time, and you get to talk to truckers on CB, and they are the nicest people. And a lot of them, of course, have heard me because they're just out driving late at night, and that's what I like-late night driving, nothing like it.
 
 [02:04:10] Art Bell:  
-East of the Rockies, you're on the air.
+East of the Rockies, you're on the air. Hi. Hello.
 
-[02:04:12] Caller 33 (Dennis):  
-Hi. Hello. Hello. This is Dennis from Houston.
+[02:04:14] Caller 33 (Dennis):  
+Hello. This is Dennis from Houston.
 
 [02:04:15] Art Bell:  
 Hello, Dennis.
@@ -2017,7 +2029,13 @@ All right. Take care. All the way from Korea. I wonder if that could be done. If
 First time caller line, you're on the air. Hello.
 
 [02:11:23] Caller 36 (AJ):  
-Hello. Hello. Hi, this is AJ from Indianapolis.
+Hello.
+
+[02:11:24] Art Bell:  
+Hello.
+
+[02:11:25] Caller 36 (AJ):  
+Hi, this is AJ from Indianapolis.
 
 [02:11:27] Art Bell:  
 Yes, AJ.

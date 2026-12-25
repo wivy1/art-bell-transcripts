@@ -1916,16 +1916,22 @@ No, I happen to agree with that. I was just saying, you didn't necessarily creat
 Oh no, I don't take credit for it. But my, you know, I saw it. There was something about my intent to see a UFO that I believe, and my own brain self-control that allowed that possibility, that opened me up to that universe.
 
 [02:11:59] Art Bell:  
-All right. I listen. I want to take some calls. We've got to do that. We've got people waiting to speak. Certainly. All right, then here they are. First time caller line. You're on the air with Neil Slade.
+All right. I listen. I want to take some calls. We've got to do that. We've got people waiting to speak.
 
-[02:12:08] Caller 1 (Satyata):  
-Hi.
+[02:12:03] Neil Slade:  
+Certainly.
 
-[02:12:10] Neil Slade:  
+[02:12:04] Art Bell:  
+All right, then here they are. First time caller line. You're on the air with Neil Slade. Hi.
+
+[02:12:09] Caller 1 (Satyata):  
 Hello.
 
-[02:12:10] Caller 1 (Satyata):  
-Hello. Hi, my name is Satyata.
+[02:12:10] Art Bell:  
+Hello.
+
+[02:12:11] Caller 1 (Satyata):  
+Hi, my name is Satyata.
 
 [02:12:13] Art Bell:  
 Yes, sir.
