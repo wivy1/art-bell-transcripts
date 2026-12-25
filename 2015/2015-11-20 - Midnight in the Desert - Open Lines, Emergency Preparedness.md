@@ -187,7 +187,7 @@ He doesn't own CNN anymore.
 Oh, we didn't. I didn't know that. I just like to touch on the Tram Law thing, Art, and just please keep up the good work. I don't think people have any idea what kind of mental capacity Art Bell has to do what he does. I just like to thank you once again.
 
 [00:22:56] Art Bell:  
-Well, thank you again, and have a good night. And concentrate on that disappearance that we talked about. And for goodness' sakes, check out this thing about people disappearing generally, just sort of blinking out, as it were. All right, where to go? Where to go? Let's see. Let's go to Ryan. I think it's going to be Ryan calling in on on Skype. Yo, Ryan.
+Well, thank you again, and have a good night. And concentrate on that disappearance that we talked about. And for goodness' sakes, check out this thing about people disappearing generally, just sort of blinking out, as it were. All right, where to go? Where to go? Let's see. Let's go to Ryan. I think it's going to be Ryan calling in on Skype. Yo, Ryan.
 
 [00:23:24] Caller 3 (Ryan):  
 Hey, hey, Art, long time listener. Can you hear me fine?

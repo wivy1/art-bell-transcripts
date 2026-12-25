@@ -3022,7 +3022,7 @@ I just bought myself, in fact, as a result of your having piqued my interest in 
 What kind of radio did you buy?
 
 [03:16:18] Caller 43 (Pat):  
-Well, needless to say, it was, it was the radio you advertised that piqued my interest. But I ended up with the Grundig Satellit 700.
+Well, needless to say, it was the radio you advertised that piqued my interest. But I ended up with the Grundig Satellit 700.
 
 [03:16:25] Art Bell:  
 Ooh, you got the big one, the good one.
