@@ -2045,7 +2045,7 @@ Take care. I did. In a car too, you know. Take this road. Take that road. It's o
 Hello. Hello.
 
 [02:47:23] Art Bell:  
-Turn turn your radio off, please.
+Turn your radio off, please.
 
 [02:47:25] Caller 25 (Vern):  
 Yes, it's off now.
