@@ -1475,7 +1475,10 @@ Hello, Jeff.
 Hi, Art. Just want to say you got a great show, Bryce. I like your show.
 
 [01:38:47] Bryce Zabel:  
-Thanks very much. You bet.
+Thanks very much.
+
+[01:38:48] Art Bell:  
+You bet.
 
 [01:38:48] Caller 13 (Jeff):  
 Well, the last guy kind of took my thunder, but that's okay. I've been a big X-Files fan ever since it started.
