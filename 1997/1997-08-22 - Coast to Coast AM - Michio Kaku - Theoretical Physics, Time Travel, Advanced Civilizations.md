@@ -1008,7 +1008,7 @@ I'm in Gilroy, California.
 Gilroy. All right.
 
 [01:59:37] Caller 1:  
-Yeah, I'm. I'm curious. First of all, I appreciate your show, Art, and people of this character. I just want to say it is refreshing.
+Yeah, I'm curious. First of all, I appreciate your show, Art, and people of this character. I just want to say it is refreshing.
 
 [01:59:45] Art Bell:  
 Good.
