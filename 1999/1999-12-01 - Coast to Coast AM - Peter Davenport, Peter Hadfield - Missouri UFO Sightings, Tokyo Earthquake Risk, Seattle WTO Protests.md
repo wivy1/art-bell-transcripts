@@ -1923,7 +1923,7 @@ They developed it's cross technology or cross engineering of the technology for 
 Yeah.
 
 [03:02:13] Caller 17 (Chris):  
-There was 97% air. they weighed the stuff on a scale and it didn't really register. Then they took it off and dropped a feather, and it registered.
+There was 97% air. They weighed the stuff on a scale and it didn't really register. Then they took it off and dropped a feather, and it registered.
 
 [03:02:23] Art Bell:  
 Huh.

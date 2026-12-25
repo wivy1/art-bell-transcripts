@@ -1036,7 +1036,7 @@ That the story would be run this way,
 Right? That they were going to do a story that the the AP reporter was frustrated; he was not allowed to write one. And this administration has a very close relationship with the Associated Press, and very rarely do stories get on the AP wire that are critical of this administration. I mean, even Clinton making his comments about flip-flopping on taxes. Again, that was a story that the Reuters writer wrote. AP didn't carry that.
 
 [01:11:20] Art Bell:  
-This has got to bring it to critical mass. Now I'm going to do it. I just confirm the number. I don't just give out numbers without confirming them. I'm going to give the audience the Washington Associated Press Bureau number. There should be outrage. The audience should be aware. If you call it, in all probability, they're going to say, "Well, we ran it," just as Chris told you. They will say, but it was buried. They ran it. They ran it so that it, well, almost wouldn't be read. And that's outrageous. This is a gigantic story. So, the Washington Associated Press bureau number is area code two zero two seven seven six nine four zero zero. Let me read that again. Area code two o two seven seven six nine four hundred. Anybody out there who feels this is an outrage should have that number, and it's good. What Chris? Twenty four hours a day.
+This has got to bring it to critical mass. Now I'm going to do it. I just confirm the number. I don't just give out numbers without confirming them. I'm going to give the audience the Washington Associated Press Bureau number. There should be outrage. The audience should be aware. If you call it, in all probability, they're going to say, "Well, we ran it," just as Chris told you. They will say, but it was buried. They ran it. They ran it so that it, well, almost wouldn't be read. And that's outrageous. This is a gigantic story. So, the Washington Associated Press bureau number is area code 202-776-9400. Let me read that again. Area code 202-776-9400. Anybody out there who feels this is an outrage should have that number, and it's good. What Chris? Twenty four hours a day.
 
 [01:12:38] Christopher Ruddy:  
 Yeah, twenty four hours a day. There's people at AP answering the phone, and certainly they're open. The public has a right to let AP know if they feel something's newsworthy. They want to hear about it. No one ever said they couldn't call.
@@ -1168,7 +1168,7 @@ Well, I appreciate it, and also anyone that would like to get a compendium of my
 Yes, sir.
 
 [01:25:54] Christopher Ruddy:  
-Can call one eight hundred nine five two fifty five ninety five, and for the enormous sum, I think of $12, they get all of these reports that I've done. One eight hundred nine five two fifty five ninety five.
+Can call 1-800-952-5595, and for the enormous sum, I think of $12, they get all of these reports that I've done. 1-800-952-5595.
 
 [01:26:10] Art Bell:  
 Chris, thank you.
@@ -1177,7 +1177,7 @@ Chris, thank you.
 Thank you.
 
 [01:26:13] Art Bell:  
-Get some sleep. That's Chris Ruddy, investigative journalist for the Pittsburgh Tribune-Review. The Associated Press number, 24-hour number in Washington. If you want to see this followed up on, is area code two zero two seven seven six nine four zero zero two zero two seven seven six ninety four hundred. Definitely bombshell material. The Vince Foster quote, suicide, end quote, note is a forgery. We'll be back.
+Get some sleep. That's Chris Ruddy, investigative journalist for the Pittsburgh Tribune-Review. The Associated Press number, 24-hour number in Washington. If you want to see this followed up on, is area code 202-776-9400, 202-776-9400. Definitely bombshell material. The Vince Foster quote, suicide, end quote, note is a forgery. We'll be back.
 
 [01:28:16] Art Bell:  
 Good morning. I'm Art Bell, and if you're just joining us, I'm sorry. We've had two hours of interviews, both very different, and one not funny at all. The first was with Walt Umenhofer, the poor fellow who had his car crushed by a giant hunk of whale blubber. I may play that piece from Channel Two for the later audience once again. In fact, I bet I will. And the second hour, very serious indeed. A very tired Chris Ruddy, investigative reporter for the Pittsburgh Tribune-Review, laying out what occurred with regard to an incredible bombshell piece of information. Just breaking today: Some of the world's foremost forensic handwriting experts have declared the Vince Foster suicide note to be a forgery. So you may well have comments on that. All right. So that gives you kind of a background of the last couple of hours. Also, Rand in the news: A horrible accident, unimaginable. I cannot figure it out. How could it be? I'm sure you saw the terrible pictures: a train plowed into a school bus at an intersection, it had all the safety features there. You know the ringing bells, flashing lights, the warning arms. You know those arms that come down when a train is going to come. And apparently there was an intersection, as there would be there. And here was the bus. About the last third, or maybe almost half of the bus was on the tracks. Well, the bells start ringing, the lights start flashing while the bus is sitting there, and the arm comes down on top of the bus. One witness said there was a car in front of the bus. Others are not sure. Kids. was just unbelievable. And you know, the students I am told panicked, tried to run toward the front of the bus to get the, you know, some way to safety. They saw the train coming. The driver must have been aware the train was coming, but nothing helped. In an instant, there was terror, and death. Five children were killed, two dozen injured, many of them critically. Kids were thrown through windows. One witness said there was blood everywhere. Bus never moved. The driver of the bus, a 54 year old woman, was described, understandably, as being hysterical. It's just unimaginable that she would not have put the, you know, even if there had been a car in front of her, which some say there may have been, she would not have hit the gas if necessary, pushing that car and her bus into the intersection rather than collide with a train that was doing 50 miles an hour and had zero chance of stopping. Why didn't that bus move? Only she can answer it, I guess. But just an absolutely an unbelievable tragedy.
@@ -1437,7 +1437,7 @@ Well, Americans have got to sit down and have a conversation. I think after some
 Yeah.
 
 [01:55:28] Art Bell:  
-And I guess we'll find out by finding out how many people call up the Associated Press at area code two o two seven seven six ninety four hundred and demand they give this the attention, the attention it deserves. That's all. That's all anybody's asking right now.
+And I guess we'll find out by finding out how many people call up the Associated Press at area code 202-776-9400 and demand they give this the attention, the attention it deserves. That's all. That's all anybody's asking right now.
 
 [01:55:50] Caller 14:  
 You're doing a good job, Art.
