@@ -1474,7 +1474,7 @@ Today is Pearl Harbor Day, isn't it?
 Well, December seventh is today. December seventh,
 
 [01:51:03] Caller 26:  
-Right? Nineteen forty-one.
+Right? 1941.
 
 [01:51:05] Art Bell:  
 No, today is the sixth, dear.
@@ -1492,13 +1492,13 @@ Oh, tomorrow's Pearl Harbor Day.
 Yes.
 
 [01:51:11] Caller 26:  
-The seventh. Okay. Now, what I was going to say was that when that happened, December the seventh, nineteen forty-one, the war really started in Europe in nineteen thirty-nine. I think it was September first officially, when Germany invaded Poland, and of course Germany had Czechoslovakia ready. Yes. But that was the day, September the first, nineteen thirty-nine, that England and France declared war on Germany. Now, in nineteen forty, the Germans invaded Denmark.
+The seventh. Okay. Now, what I was going to say was that when that happened, December the 7th, 1941, the war really started in Europe in 1939. I think it was September first officially, when Germany invaded Poland, and of course Germany had Czechoslovakia ready. Yes. But that was the day, September the 1st, 1939, that England and France declared war on Germany. Now, in 1940, the Germans invaded Denmark.
 
 [01:51:40] Art Bell:  
 Try and give me a sense of why we're reviewing all this history.
 
 [01:51:43] Caller 26:  
-Well, just one thing: when they invaded Denmark and Norway, Belgium, Holland, and France, 1940, France was out of it, and England was fighting alone. And when we got into the war, December the seventh, 1941, because they they have the nerve to criticize Mr. Roosevelt, the Japanese already had the whole east coast of China, they had all of Southeast Asia practically, and the Germans were occupying at least 15 countries on the European continent.
+Well, just one thing: when they invaded Denmark and Norway, Belgium, Holland, and France, 1940, France was out of it, and England was fighting alone. And when we got into the war, December the 7th, 1941, because they they have the nerve to criticize Mr. Roosevelt, the Japanese already had the whole east coast of China, they had all of Southeast Asia practically, and the Germans were occupying at least 15 countries on the European continent.
 
 [01:52:11] Art Bell:  
 Okay,

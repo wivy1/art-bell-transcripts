@@ -64,7 +64,7 @@ The article is also actually up there.
 Oh, that's great!
 
 [00:08:24] Richard C. Hoagland:  
-In graphic form, this is an actual page from the New York Times from December fifteenth, nineteen sixty, and I will read you the headline, which will then relate us back to what this is all about.
+In graphic form, this is an actual page from the New York Times from December 15th, 1960, and I will read you the headline, which will then relate us back to what this is all about.
 
 [00:08:36] Art Bell:  
 All right.
@@ -211,7 +211,7 @@ Khrushchev kept timing his international promenades, you know, to coincide with 
 I'm old enough to remember Sputnik Day. You know the beep beep beep thing that sent chills up the back of all Americans.
 
 [00:18:38] Richard C. Hoagland:  
-Well, on July twentieth, nineteen sixty five, the spacecraft I'm about to talk about, unmanned Soviet spacecraft Zond 3, and there's a whole rather remarkable discussion about Zond three we could get into if we want to later on in the morning. Was sent to the moon rather suddenly and abruptly by the Soviets. It was not supposed to go anywhere. It in fact was supposed to sit and wait patiently for two years so they could send it to Mars. Suddenly, in July of '65, the the Soviets got a bee up their bonnet. You like that?
+Well, on July 20th, 1965, the spacecraft I'm about to talk about, unmanned Soviet spacecraft Zond 3, and there's a whole rather remarkable discussion about Zond three we could get into if we want to later on in the morning. Was sent to the moon rather suddenly and abruptly by the Soviets. It was not supposed to go anywhere. It in fact was supposed to sit and wait patiently for two years so they could send it to Mars. Suddenly, in July of '65, the the Soviets got a bee up their bonnet. You like that?
 
 [00:19:12] Art Bell:  
 I do.
@@ -1341,7 +1341,7 @@ That's what they're there for. I asked Rowana. I said, "Find me this copy of the
 Okay.
 
 [01:44:25] Richard C. Hoagland:  
-So she called them. She called people she knew, and she said, "Get out of the archives and get me the December fifteenth issue, nineteen sixty." She called me back a couple hours later. She says, "Dick, they don't have it." I said, "What?" She says, "No, no, they don't have it." She says, "In fact, they're missing from December back to May of sixty." I said, "What? Why don't they have it?" I mean, I'm an archivist. I work for the preeminent newspaper of the world. I'm sitting there with nothing to do all day but make sure I've got an archive.
+So she called them. She called people she knew, and she said, "Get out of the archives and get me the December 15th issue, 1960." She called me back a couple hours later. She says, "Dick, they don't have it." I said, "What?" She says, "No, no, they don't have it." She says, "In fact, they're missing from December back to May of sixty." I said, "What? Why don't they have it?" I mean, I'm an archivist. I work for the preeminent newspaper of the world. I'm sitting there with nothing to do all day but make sure I've got an archive.
 
 [01:44:57] Art Bell:  
 Five months of the New York Times gone.

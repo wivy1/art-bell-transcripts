@@ -5,7 +5,7 @@
 **Topic:** UFOs and Nuclear Weapons  
 
 [00:00:00] Linda Moulton Howe:  
-Which might help explain the government's policy of silence about UFOs, and that is the intrusion of bases along the United States and Canadian borders in October 1975. Now I have learned there were other similar UFO intrusions at missile sites as early as 1967, eight years earlier. This weekend I interviewed former Air Force First Lieutenant Robert Salas, who was about 80 feet underground inside the capsule of a missile launch control center on March 16, nineteen sixty-seven at Malmstrom Air Force Base. It was early morning when a security guard above ground called to report a large, unidentified light. This first lieutenant, former first lieutenant Robert Salas.
+Which might help explain the government's policy of silence about UFOs, and that is the intrusion of bases along the United States and Canadian borders in October 1975. Now I have learned there were other similar UFO intrusions at missile sites as early as 1967, eight years earlier. This weekend I interviewed former Air Force First Lieutenant Robert Salas, who was about 80 feet underground inside the capsule of a missile launch control center on March 16, 1967 at Malmstrom Air Force Base. It was early morning when a security guard above ground called to report a large, unidentified light. This first lieutenant, former first lieutenant Robert Salas.
 
 [00:01:01] Art Bell:  
 Good morning.
@@ -35,7 +35,7 @@ Implication was that there was some connection between this red UFO at the gate 
 Yes, there was some. So this was very unusual. We reported it. We we got got maintenance crews to go out there, and while we're still down there, before we were relieved, we got another call from another flight, and this was Echo Flight. That the same thing had happened at their flight, and all of their missiles shut down. All ten missiles of their ten missiles shut down.
 
 [00:03:45] Linda Moulton Howe:  
-This on the same day, March sixteenth, nineteen sixty-seven? Yes. So you're saying that maybe at least five in your command, and ten and another, so for a total of at least fifteen missiles went down.
+This on the same day, March 16th, 1967? Yes. So you're saying that maybe at least five in your command, and ten and another, so for a total of at least fifteen missiles went down.
 
 [00:03:57] Robert Salas:  
 Yes. That Air Force has been on record, and I've got copies of what they have stated that no UFO incident has ever had any impact on the national security of the United States. And that that is false. That is false. Absolutely. And this was a statement made by the Air Force in nineteen sixty-nine. This happened in nineteen sixty-seven.

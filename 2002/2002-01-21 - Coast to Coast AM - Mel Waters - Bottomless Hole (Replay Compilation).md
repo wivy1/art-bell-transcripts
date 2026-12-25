@@ -4290,7 +4290,7 @@ Well, okay, I will say this: you wanted to make contact with anyone who saw Mars
 In February of '97.
 
 [03:03:05] Art Bell:  
-I think it was February 21st of 1997. I got a call from my board op during the break here, and he said February first, 1997. Absolutely. And so you think somehow there's some connection to the whole Heaven's Gate thing?
+I think it was February 21st of 1997. I got a call from my board op during the break here, and he said February 1st, 1997. Absolutely. And so you think somehow there's some connection to the whole Heaven's Gate thing?
 
 [03:03:21] Mel Waters:  
 I do believe, and that happened that occurred as you recall about a month after my appearance.

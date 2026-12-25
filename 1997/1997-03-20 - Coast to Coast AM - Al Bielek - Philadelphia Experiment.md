@@ -1057,7 +1057,7 @@ Four hours, four hours, and it with the same kind of flash, and then
 No, there was no flash on its return. Just it faded back into view. My God! And there it was.
 
 [01:15:37] Art Bell:  
-All right. Now let's go back to you in the control room. You start throwing the switches, and. what happened to you, Al?
+All right. Now let's go back to you in the control room. You start throwing the switches, and what happened to you, Al?
 
 [01:15:47] Al Bielek:  
 Well, Duncan and I were there. Everything appeared normal at first for about thirty seconds. Then we started to see some strange effects. The field coils of these two huge alternators were driven by tubes, three thousand six L sixes. If anyone knows what a six L six is in the old G version.

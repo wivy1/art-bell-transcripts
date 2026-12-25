@@ -1517,7 +1517,7 @@ Well, you know what's sort of interesting about that Ascension Valley. This is j
 I am wearing Dr. Fred Bell's Palladian necklace.
 
 [01:53:54] Lori Toye:  
-Anyway, they they discovered that the same elements are contained there as the elements that David Hudson is doing his. incredible research with right now.
+Anyway, they they discovered that the same elements are contained there as the elements that David Hudson is doing his incredible research with right now.
 
 [01:54:07] Art Bell:  
 All right, let's move on west of the Rockies. You're on the air with Lori Toye.

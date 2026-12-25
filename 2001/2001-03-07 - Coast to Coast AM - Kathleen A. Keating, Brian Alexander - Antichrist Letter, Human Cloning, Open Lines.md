@@ -3986,7 +3986,7 @@ England.
 Yes.
 
 [03:17:45] Art Bell:  
-Oh, wonderful. extinguish your computer for us.
+Oh, wonderful. Extinguish your computer for us.
 
 [03:17:48] Caller 39:  
 I just did.

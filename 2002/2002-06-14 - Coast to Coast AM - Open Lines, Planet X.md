@@ -470,7 +470,7 @@ I'm Ookie. You know, this has always been interesting to me because it just seem
 Right.
 
 [00:48:37] Caller 8 (Ookie):  
-On July seventeenth, nineteen ninety-seven, I started thinking about this.
+On July 17th, 1997, I started thinking about this.
 
 [00:48:42] Art Bell:  
 About Planet X?

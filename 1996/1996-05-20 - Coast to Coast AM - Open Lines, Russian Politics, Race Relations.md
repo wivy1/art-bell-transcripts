@@ -585,7 +585,7 @@ Ah, a couple of things. First, about those scientists wanting to dig up the bodi
 Yeah, what do you think about that?
 
 [00:56:01] Caller 12 (Ed):  
-Not a good idea. We have enough problems, and if they happen to slip up, we're going to have even more. Sounds like I know there's a disease out here called Valley Fever, and it's not that. lethal, but whenever they dig up an old body in a graveyard here, sometimes it.
+Not a good idea. We have enough problems, and if they happen to slip up, we're going to have even more. Sounds like I know there's a disease out here called Valley Fever, and it's not that lethal, but whenever they dig up an old body in a graveyard here, sometimes it.
 
 [00:56:20] Art Bell:  
 I mean, they're actually doing this so they can get to the lungs of these people thought to have died of this disease and revive this virus, revive the virus, and suppose it got loose.
@@ -1053,7 +1053,7 @@ Ah. Okay. I'll have a quick look at it. I usually, when I see something like tha
 Well, that may be, but but at least take a look.
 
 [01:15:39] Caller 20 (Patrick):  
-Yeah. All right. Yeah, just briefly here. Really enjoyed the. debate between Hoagland and Edgar Mitchell.
+Yeah. All right. Yeah, just briefly here. Really enjoyed the debate between Hoagland and Edgar Mitchell.
 
 [01:15:48] Art Bell:  
 Yes.
@@ -2178,7 +2178,7 @@ Yeah, this is Mike in Blair, Nebraska.
 Yes, Mike.
 
 [02:09:39] Caller 34 (Mike):  
-Not only is the hate scary, it's hate that. calls itself true Christian that is really scary.
+Not only is the hate scary, it's hate that calls itself true Christian that is really scary.
 
 [02:09:49] Art Bell:  
 I know, and there's more of it. There's more of it, arguably, today than there was five years ago.

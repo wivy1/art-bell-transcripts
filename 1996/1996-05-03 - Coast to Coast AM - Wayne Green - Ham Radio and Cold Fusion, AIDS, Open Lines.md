@@ -3465,7 +3465,7 @@ No, not tonight, Andy. But thanks for the call. East of the Rockies, you're on t
 Good morning, Art.
 
 [02:48:10] Art Bell:  
-Good morning. where are you?
+Good morning. Where are you?
 
 [02:48:12] Caller 26:  
 Open forum.
@@ -3963,7 +3963,7 @@ Are you by any chance on C band right now?
 Yes.
 
 [03:04:46] Caller 33 (Mike):  
-Okay. what bird? What transponder?
+Okay. What bird? What transponder?
 
 [03:04:50] Art Bell:  
 All right, satellite F one or C one. F one
@@ -4182,7 +4182,7 @@ And I haven't had a chance to read it yet.
 Well, I I hope you enjoy it.
 
 [03:17:09] Caller 38:  
-Oh, I'm sure I will. Your program has been great. Try and catch it as often as I can, and. wanted to talk to you a little bit about zero point energy.
+Oh, I'm sure I will. Your program has been great. Try and catch it as often as I can, and wanted to talk to you a little bit about zero point energy.
 
 [03:17:20] Art Bell:  
 All right.

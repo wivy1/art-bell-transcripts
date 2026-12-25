@@ -1795,10 +1795,10 @@ Southeast.
 Treasure Coast.
 
 [01:24:38] Art Bell:  
-Oh, really? it should be perpetually paradise there.
+Oh, really? It should be perpetually paradise there.
 
 [01:24:42] Caller 21:  
-Don't I wish? it's been cold enough here that I've ended up with bronchitis. So.
+Don't I wish? It's been cold enough here that I've ended up with bronchitis. So.
 
 [01:24:48] Art Bell:  
 I'm sorry to hear that.

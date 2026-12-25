@@ -1556,7 +1556,7 @@ Okay. Well, your your your impression of him after listening, though, was that h
 Oh, absolutely. I mean, there's a certain a number of psychological indications. That being my field and my bent, and this utter sincerity, the man. You know, there wasn't a lot of flash.
 
 [02:27:49] Art Bell:  
-No. No. No. no! I know.
+No. No. No. No! I know.
 
 [02:27:51] Caller 12 (Eric):  
 Yeah.

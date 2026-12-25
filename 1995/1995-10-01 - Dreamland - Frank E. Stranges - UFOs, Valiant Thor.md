@@ -689,7 +689,7 @@ Good evening Art and good evening Dr. Stranges.
 Good evening.
 
 [00:55:47] Art Bell:  
-Hi. where are you sir?
+Hi. Where are you sir?
 
 [00:55:51] Caller 1:  
 Coon Rapids, Minnesota.

@@ -2062,7 +2062,7 @@ I know, sir. Thank you.
 Play our horn.
 
 [02:30:47] Art Bell:  
-All right, the horn, huh? Is it horn time, folks? When you hear that, you say to yourself, you know, I've heard that somewhere before. east of the Rockies, you're on the air. Hello.
+All right, the horn, huh? Is it horn time, folks? When you hear that, you say to yourself, you know, I've heard that somewhere before. East of the Rockies, you're on the air. Hello.
 
 [02:31:09] Caller 26 (Andy):  
 Hi, Art.
@@ -2101,7 +2101,7 @@ I agree. The only weird, the weirdest thing that happened was I saw one land las
 Yes.
 
 [02:32:26] Caller 26 (Andy):  
-I think it's probably true that he had friends and they wanted the bombs, and so they rigged a plan so that he could. put the plane down and they could find the bombs and get away.
+I think it's probably true that he had friends and they wanted the bombs, and so they rigged a plan so that he could put the plane down and they could find the bombs and get away.
 
 [02:32:41] Art Bell:  
 Well, it's as good as anybody else's theory right now. I, you know, I just, I just don't know. Maybe the day will bring news of the location of this aircraft and that'll take a little bit of the strain off. But I'll bet you something. I bet we don't find out about this, the real reason for this alert at Cheyenne Mountain for some time to come, maybe even years to come. And I do not accept the explanation as given so far, and I doubt that many of you do either. West of the Rockies, you're on the air. Good morning.

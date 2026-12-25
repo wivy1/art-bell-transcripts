@@ -1064,7 +1064,7 @@ Yeah, I got a good story.
 Let's hear.
 
 [00:51:40] Caller 25 (Roger):  
-Late last year, I had a job where I was a delivery person, and I lived here in Las Vegas, and I was going into. one of the local casinos here. I'll I won't name it, and at that time, I mean, I was dead broke. It was like my you know like my third day on the job.
+Late last year, I had a job where I was a delivery person, and I lived here in Las Vegas, and I was going into one of the local casinos here. I'll I won't name it, and at that time, I mean, I was dead broke. It was like my you know like my third day on the job.
 
 [00:51:59] Art Bell:  
 Sure.
@@ -1729,7 +1729,7 @@ The camera. Everything of value, but left our camera. It was a fairly expensive 
 All right.
 
 [01:17:13] Caller 44 (John):  
-Anyway, we didn't think much of. Well, you know, we were surprised. We didn't think a lot of it. Came back and. reported the loss to the insurance company. Waited for the money to come, and didn't think a lot of it. And then what we did was we noticed that the camera or the film was at the end. So we but we and we thought we'd had a few pictures left. You know, it was like on this is a 24 exposure roll. We thought, oh gosh, you know, there's sure. So we thought we're on like 14 or 15.
+Anyway, we didn't think much of. Well, you know, we were surprised. We didn't think a lot of it. Came back and reported the loss to the insurance company. Waited for the money to come, and didn't think a lot of it. And then what we did was we noticed that the camera or the film was at the end. So we but we and we thought we'd had a few pictures left. You know, it was like on this is a 24 exposure roll. We thought, oh gosh, you know, there's sure. So we thought we're on like 14 or 15.
 
 [01:17:48] Art Bell:  
 Yeah.
@@ -2165,7 +2165,7 @@ Thank you, Ron. Bye. Well, there you go. Mrs. Nat King Cole. I guess if you have
 Hi.
 
 [01:37:06] Art Bell:  
-Hi. what is your first name?
+Hi. What is your first name?
 
 [01:37:08] Caller 65 (Eric):  
 Me? Well, that was quick. I'm Eric.
@@ -3955,7 +3955,7 @@ Yeah, and I told the girl that was next to me. I said there was a plane crash in
 This is not panel worthy yet. I mean.
 
 [02:43:35] Caller 112 (Oliver):  
-Oh well, the next okay, then this will probably add to it though. But the next morning when we woke up, my friend and I were talking, and we went out, and we were. you know going to start building a fire. Right next to the school they were building onto this new house, and we found a little radio. We turned it on. The first thing that was announced on the radio was there was a plane crash. I think it was Kansas. I'm not sure the state, but they said there was a hundred and this exact number. I told the girl dead, and there was one girl who died on the way to the hospital.
+Oh well, the next okay, then this will probably add to it though. But the next morning when we woke up, my friend and I were talking, and we went out, and we were you know going to start building a fire. Right next to the school they were building onto this new house, and we found a little radio. We turned it on. The first thing that was announced on the radio was there was a plane crash. I think it was Kansas. I'm not sure the state, but they said there was a hundred and this exact number. I told the girl dead, and there was one girl who died on the way to the hospital.
 
 [02:44:06] Art Bell:  
 Oh, really?
@@ -4859,7 +4859,7 @@ I'm not going to answer that. First time caller line, you're on the air.
 Hi. I can't help but wonder when it's over and done if we've forgotten that the Fourth of July is more than just parties and lights in the sky.
 
 [03:15:01] Art Bell:  
-I doubt that we have. line, you're on the air.
+I doubt that we have. Line, you're on the air.
 
 [03:15:05] Caller 228:  
 Leave Lucky alone, or I'll put him in your toilet bowl.

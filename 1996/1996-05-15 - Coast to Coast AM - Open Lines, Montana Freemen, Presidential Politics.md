@@ -1849,7 +1849,7 @@ Oh yeah, yeah. It's not that he was ever gone, really. It's just that yeah, that
 That may be.
 
 [02:00:00] Caller 33 (Louis):  
-You know, because although you know, biblically, God had like. cast a lot of angels into the outer darkness, and cast another bunch of angels and locked them up and chained them. Still, there has to be those few that that might just wander back here because this is all they knew. Because this is, you know, at one time.
+You know, because although you know, biblically, God had like cast a lot of angels into the outer darkness, and cast another bunch of angels and locked them up and chained them. Still, there has to be those few that that might just wander back here because this is all they knew. Because this is, you know, at one time.
 
 [02:00:23] Art Bell:  
 Have you heard of a movie called God's Army?
@@ -1960,7 +1960,7 @@ Is it really a horrible noise?
 Yeah, it's a really kind of a longing moan
 
 [02:02:49] Art Bell:  
-Or a. Yeah. Yeah. Well, see, I wouldn't like that. I see. I I stand by my original statement. That's that's how you find out what it is, sir. I I appreciate the call. You just you get some young lady to help you out. Find some reason to send her into the woods and. see what happens. Yeah, guess she didn't come back. We'll be right back.
+Or a. Yeah. Yeah. Well, see, I wouldn't like that. I see. I I stand by my original statement. That's that's how you find out what it is, sir. I I appreciate the call. You just you get some young lady to help you out. Find some reason to send her into the woods and see what happens. Yeah, guess she didn't come back. We'll be right back.
 
 [02:04:01] Art Bell:  
 All right, back to the lines and east of the Rockies we go. You're on the air. Hi.

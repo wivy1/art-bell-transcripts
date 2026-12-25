@@ -1371,7 +1371,7 @@ Taking little dogs. We'll hear of
 Sure.
 
 [01:59:17] Caller 16:  
-One one fella had a coyote, and he got into a lot of trouble for that. but people seem to have an affinity for collecting strange pets, and then not really watching how they keep them.
+One one fella had a coyote, and he got into a lot of trouble for that. But people seem to have an affinity for collecting strange pets, and then not really watching how they keep them.
 
 [01:59:30] Art Bell:  
 Uh-huh.

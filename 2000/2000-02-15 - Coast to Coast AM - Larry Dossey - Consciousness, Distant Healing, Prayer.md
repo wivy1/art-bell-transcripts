@@ -1371,7 +1371,7 @@ I.
 You have a radio on, don't you?
 
 [02:07:21] Caller 11 (Bobby):  
-Oh, I'm sorry. I'm going to run out of the room quicker. I do suggest you check them out. They're kind of an ambient techno group. They're sort of the drug themselves. The music is. very layered and very sort of spiritual, as some of the bumper music you play. I don't know.
+Oh, I'm sorry. I'm going to run out of the room quicker. I do suggest you check them out. They're kind of an ambient techno group. They're sort of the drug themselves. The music is very layered and very sort of spiritual, as some of the bumper music you play. I don't know.
 
 [02:07:35] Art Bell:  
 Well, music is a drug.
@@ -2176,7 +2176,7 @@ Okay. I had a motorcycle accident in '81, and I fractured my L3 vertebrae, and t
 Right.
 
 [02:37:23] Caller 24 (Terry):  
-And December twentieth of '99, just before Christmas, I decided to have surgery. The doctor opened me up and said I was refractured, and he took a bone autograft and he put it back together.
+And December 20th of '99, just before Christmas, I decided to have surgery. The doctor opened me up and said I was refractured, and he took a bone autograft and he put it back together.
 
 [02:37:44] Art Bell:  
 Yeah.

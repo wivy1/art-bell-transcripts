@@ -2192,7 +2192,7 @@ But I mean, these things happen. Broadcasting is a very, very strange business.
 I understand. I had
 
 [02:47:10] Art Bell:  
-And you know, radio stations get bought and sold and. a lot of times, for example, when somebody will come in and buy a radio station, whatever it's doing, they feel they have to do something different so they can put their own personal stamp on it.
+And you know, radio stations get bought and sold and a lot of times, for example, when somebody will come in and buy a radio station, whatever it's doing, they feel they have to do something different so they can put their own personal stamp on it.
 
 [02:47:28] Caller 28 (Tim):  
 Kind of like their own touch.

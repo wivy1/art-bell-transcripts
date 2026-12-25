@@ -1379,7 +1379,7 @@ I'm. I don't remember where I've heard it or where I've read it, but the Antichr
 I know. I've. I've. I've heard those rumors.
 
 [01:34:47] Caller 18:  
-It's like the fifth of February, 1964.
+It's like the 5th of February, 1964.
 
 [01:34:52] Art Bell:  
 Well, then he's beginning to. He's. He's getting on.

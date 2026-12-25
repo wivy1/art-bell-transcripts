@@ -2226,7 +2226,7 @@ I don't know.
 Are you dialing a one first?
 
 [01:53:00] Caller 34 (Ben):  
-Yes, I yes, sir. well, that's not what I called about. may I have your fax number?
+Yes, I yes, sir. well, that's not what I called about. May I have your fax number?
 
 [01:53:09] Art Bell:  
 Sure. It's area code 707.

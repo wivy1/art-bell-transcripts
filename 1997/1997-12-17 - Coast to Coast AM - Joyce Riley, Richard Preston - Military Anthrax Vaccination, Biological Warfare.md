@@ -1690,7 +1690,7 @@ Yeah. Hi, Art. I'm calling from Bakersfield, California.
 Kern Country, yes.
 
 [02:47:48] Caller 16:  
-Yeah. a while back ago, I was watching a documentary on Nostradamus.
+Yeah. A while back ago, I was watching a documentary on Nostradamus.
 
 [02:47:55] Art Bell:  
 Yes.

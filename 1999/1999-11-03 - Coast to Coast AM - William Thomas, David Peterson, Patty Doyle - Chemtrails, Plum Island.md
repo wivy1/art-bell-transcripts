@@ -1154,7 +1154,7 @@ I was wondering if your guests had ever heard or read the novel Dust by Charles 
 It's funny. I was in the library yesterday looking for books by Charles Pellegrino because he's such an excellent writer, and that title didn't come up. So I thank you for this. I guess there was some sixth sense or intuition which I place great store by, by the way, in my daily life, directing me to that author.
 
 [01:54:31] Caller 7 (Dave):  
-Yes, because he's. I guess he's been involved with the Titanic a lot, but this it's really strange that what you're talking about that this it takes place in a laboratory on Long Island. He doesn't mention Plum Island, but. it just talks about that all the insects start dying off, and different little incidences throughout the world, and then they've got to figure out how to pollinate the plants because the plants start dying off after the insects.
+Yes, because he's. I guess he's been involved with the Titanic a lot, but this it's really strange that what you're talking about that this it takes place in a laboratory on Long Island. He doesn't mention Plum Island, but it just talks about that all the insects start dying off, and different little incidences throughout the world, and then they've got to figure out how to pollinate the plants because the plants start dying off after the insects.
 
 [01:54:59] Art Bell:  
 Naturally, of course they would. It's a very scary. It's a very scary novel. It's just. Well, I'll check it out myself. Sounds very interesting. All right, sir. Thank you.

@@ -1658,7 +1658,7 @@ Gordon Scallion talked of visions of massive, massive numbers of people at the b
 Mhm.
 
 [02:13:58] Art Bell:  
-And Gordon said that these that would only be stage one of the  changes, and that the people who fled into this area would be the victims of the changes that would follow on very quickly. Does that sound logical to you?
+And Gordon said that these that would only be stage one of the changes, and that the people who fled into this area would be the victims of the changes that would follow on very quickly. Does that sound logical to you?
 
 [02:14:13] Lori Toye:  
 Well, it sounds very logical. I didn't get that type of detail in terms of migrations. I know that that they talked about how we would be changing. They spoke about now. This is interesting. They talked about ascension, which is, I guess, equal to rapture, equal to what a lot of UFO people would call liftoff. But that we would be changing ourselves and this vibrational frequency that we would actually access another dimension, and we would cross over. I know it's hard to imagine because we have physical bodies now.

@@ -315,10 +315,10 @@ Yes, sir, I am.
 Okay, Dr. Leir, I think that we'll leave it to you, if you would please, to introduce General A and what we're about to hear and why we're going to hear it.
 
 [00:44:33] Roger Leir:  
-All right, I'd be very happy to. This is sort of one of the interesting experiences in my life, and I think that your audience will be interested in the entire story. I've known General A for many, many years, and I understand as of late that he is just about ready to receive another star. I'm very happy for him. This event happened on October the third of 1996, and we had a nighttime meeting of the board from MUFON Ventura, Santa Barbara, which, as you know, I happen to be section director.
+All right, I'd be very happy to. This is sort of one of the interesting experiences in my life, and I think that your audience will be interested in the entire story. I've known General A for many, many years, and I understand as of late that he is just about ready to receive another star. I'm very happy for him. This event happened on October the 3rd of 1996, and we had a nighttime meeting of the board from MUFON Ventura, Santa Barbara, which, as you know, I happen to be section director.
 
 [00:45:24] Art Bell:  
-Yes, October third, 1996, huh?
+Yes, October 3rd, 1996, huh?
 
 [00:45:27] Roger Leir:  
 Yes, and our guest for the lecture meeting was Bob Dean,
@@ -642,7 +642,7 @@ Yes, sir. I've seen. I've not only known him for over thirty years, but I've see
 My God, I mean, we're describing nearly as I can tell, if I can read easily between the lines, we are describing just one in a series of many extraterrestrial landings or crashes, and apparent cooperation with the U.S. military. Incredible, and this just occurred.
 
 [01:17:16] Roger Leir:  
-Yes, this was as I said, October over the weekend of October the third, 1996. After that, after this incident, of course, my email was filled with information having to do with people who had the sightings of strange things all over the country. And I think if you recall, there was a story about a bolide, a meteorite, that came into the Earth's atmosphere and then went right back out again.
+Yes, this was as I said, October over the weekend of October the 3rd, 1996. After that, after this incident, of course, my email was filled with information having to do with people who had the sightings of strange things all over the country. And I think if you recall, there was a story about a bolide, a meteorite, that came into the Earth's atmosphere and then went right back out again.
 
 [01:17:47] Art Bell:  
 As a matter of fact, Doctor, there have been a whole series of reports of that sort, ranging from Greenland down to Arizona to Colorado. There have been a whole series above Colorado recently, and frankly, the descriptions are very much like the descriptions you and Derrel have provided. I mean, very much like those.

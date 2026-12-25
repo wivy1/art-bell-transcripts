@@ -44,7 +44,7 @@ When you orchestrate the successful penetration of those targets, that is facili
 Of. When you say select targets, you mean you were the guy who decided where the important defense facilities were, how many megatons would be placed on it, that sort of thing.
 
 [00:06:56] Edward A. Dames:  
-No, I'm talking about intelligence targeting. Intelligence targeting. For instance, what really are the parameters of a certain ICBM? Let's say the SS-18 missile. What what does it really have inside of it, and how are we going to get information? Should we should we choose this target, or should we look at say another country's biological warfare program? Those decisions were left to me, and also the actual execution of the mission after I I organized teams and. infrastructures to deal and adjudicate the problem.
+No, I'm talking about intelligence targeting. Intelligence targeting. For instance, what really are the parameters of a certain ICBM? Let's say the SS-18 missile. What what does it really have inside of it, and how are we going to get information? Should we should we choose this target, or should we look at say another country's biological warfare program? Those decisions were left to me, and also the actual execution of the mission after I I organized teams and infrastructures to deal and adjudicate the problem.
 
 [00:07:37] Art Bell:  
 Did these involve on the ground, in country assets?

@@ -741,7 +741,7 @@ I did that.
 Excellent.
 
 [01:02:38] Caller 10:  
-Great. how you doing? Nah.
+Great. How you doing? Nah.
 
 [01:02:42] Art Bell:  
 All right.

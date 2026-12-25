@@ -871,7 +871,7 @@ Might have something to do with the Tesla technology and so forth.
 Well, in the sense that it might take Tesla technology to produce the kind of voltage that is going to be required to produce what we think might happen if that kind of voltage is applied.
 
 [01:03:47] Caller 10 (Ed):  
-Oh yeah, well that's interesting. I was invited to a Tesla birthday celebration, and it's not well known that Tesla was Serbian. And of course, these days Serbian is kind of a bad, bad word. And what I want to find out from another source because I was given the objectivity of where I was at the time. I was watching a documentary on the situation in Bosnia that we haven't heard too much about lately. That actually some of the atrocities attributed to the Serbs were committed by Muslims, and it was reported wrong that Serbs had done it, and so forth. And I wonder if anybody else could. verify that. And by the way, you know your your competition, Rush Limbaugh, is competition.
+Oh yeah, well that's interesting. I was invited to a Tesla birthday celebration, and it's not well known that Tesla was Serbian. And of course, these days Serbian is kind of a bad, bad word. And what I want to find out from another source because I was given the objectivity of where I was at the time. I was watching a documentary on the situation in Bosnia that we haven't heard too much about lately. That actually some of the atrocities attributed to the Serbs were committed by Muslims, and it was reported wrong that Serbs had done it, and so forth. And I wonder if anybody else could verify that. And by the way, you know your your competition, Rush Limbaugh, is competition.
 
 [01:04:37] Art Bell:  
 No, he's not.
@@ -3048,7 +3048,7 @@ We were very curious.
 Uh huh.
 
 [02:27:12] Caller 42 (Mike):  
-But and and so we got there, and it was deserted. But this was in late November, and it was very cold and dreary and windy, and it was truly the most eerie place I've ever been. and I climbed up on a hillside with Helter Skelter in my hand.
+But and and so we got there, and it was deserted. But this was in late November, and it was very cold and dreary and windy, and it was truly the most eerie place I've ever been. And I climbed up on a hillside with Helter Skelter in my hand.
 
 [02:27:34] Art Bell:  
 Really.

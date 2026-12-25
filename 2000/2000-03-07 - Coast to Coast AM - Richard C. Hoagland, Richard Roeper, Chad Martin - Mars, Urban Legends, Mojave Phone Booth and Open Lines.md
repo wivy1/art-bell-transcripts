@@ -842,7 +842,7 @@ Are you on the internet a lot?
 Absolutely every day.
 
 [00:53:52] Art Bell:  
-Okay. Well, I don't I don't think this necessarily qualifies as an urban legend. But if you're on the internet every day, your mailbox has got to be full of. these giant warnings in capital letters, exclamation points! Don't open so and so. It's a virus. Your entire computer system will be destroyed.
+Okay. Well, I don't I don't think this necessarily qualifies as an urban legend. But if you're on the internet every day, your mailbox has got to be full of these giant warnings in capital letters, exclamation points! Don't open so and so. It's a virus. Your entire computer system will be destroyed.
 
 [00:54:10] Richard Roeper:  
 Yeah,
@@ -2728,7 +2728,7 @@ How you doing, Ernie?
 All right, extinguish your radio. Yes, thank you.
 
 [02:43:44] Caller 10:  
-Hey, how you doing? what was that number, that phone number? Because I don't have.
+Hey, how you doing? What was that number, that phone number? Because I don't have.
 
 [02:43:47] Art Bell:  
 I don't want to give it out on the air.

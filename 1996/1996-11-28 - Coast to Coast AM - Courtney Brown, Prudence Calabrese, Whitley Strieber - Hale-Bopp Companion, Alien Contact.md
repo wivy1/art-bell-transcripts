@@ -470,7 +470,7 @@ Exactly.
 And so, if you could describe exactly what's in the main photographs that we've got here, sort of paint a visual picture for the audience.
 
 [00:54:27] Prudence Calabrese:  
-Right now, these are high-resolution astronomical photographs. So, the stars in these photographs don't look like little pinpoints; they look like blobs. Now, if this was taken from the Hubble telescope, the stars would still look like pinpoints because there would be no. diffraction because of the atmosphere, but because this is was a ground-based telescope, there are several large star blobs around the comet. The comet itself looks similar to the stars, but you can see the corona, so it's clear which of these objects is Hale-Bopp.
+Right now, these are high-resolution astronomical photographs. So, the stars in these photographs don't look like little pinpoints; they look like blobs. Now, if this was taken from the Hubble telescope, the stars would still look like pinpoints because there would be no diffraction because of the atmosphere, but because this is was a ground-based telescope, there are several large star blobs around the comet. The comet itself looks similar to the stars, but you can see the corona, so it's clear which of these objects is Hale-Bopp.
 
 [00:55:05] Art Bell:  
 Oh yes, easily clear.
@@ -1231,7 +1231,7 @@ Also, the comet is supposed to be coming close to Earth in the beginning of Apri
 Oh, these are both very good questions. Yes. All right. So in April, what will our sky look like? In all likelihood, Prudence,
 
 [01:44:54] Prudence Calabrese:  
-You'll be able to see Hale-Bopp, and it should be very visible to to just about anybody, and. if this object traveling with it were to maintain its present brightness, you would you would see it. It would be very bright in the sky, and it would appear almost as a another sun. Not not quite that bright, but there would be a very large luminous object with the comet. You may not even be able to see the comet.
+You'll be able to see Hale-Bopp, and it should be very visible to to just about anybody, and if this object traveling with it were to maintain its present brightness, you would you would see it. It would be very bright in the sky, and it would appear almost as a another sun. Not not quite that bright, but there would be a very large luminous object with the comet. You may not even be able to see the comet.
 
 [01:45:26] Art Bell:  
 Would it be brighter than the moon?

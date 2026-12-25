@@ -2355,7 +2355,7 @@ Yeah, he does infomercials on personal power. He's like the personal power guru,
 Oh, I know who he is.
 
 [02:04:40] Caller 18 (Gabriel):  
-Yeah, now that guy, he takes people on fire walks. He has them walk on hot coals, and he has them do it in about three hours of like counseling, or I don't know what the technique is,   but I know people who've done these fire walks, and the metal zipper on their pants will melt, but nothing will happen to their feet. You know, the bottom of their feet.
+Yeah, now that guy, he takes people on fire walks. He has them walk on hot coals, and he has them do it in about three hours of like counseling, or I don't know what the technique is, but I know people who've done these fire walks, and the metal zipper on their pants will melt, but nothing will happen to their feet. You know, the bottom of their feet.
 
 [02:05:24] Bruce Rux:  
 I'm familiar with fire walking. Yeah.

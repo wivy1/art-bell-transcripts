@@ -747,7 +747,7 @@ I've seen a man of light. I've had miracles. You know, where I've.
 All right. She's saying she's seen a man of light.
 
 [01:10:28] Caller 12:  
-On January the first of 1957, he awakened me in my apartment. I had a child dying in children's hospital and another child down with the croup, and I was sleeping in the living room. He was six foot eight because he touched the door jamb, and he filled the whole apartment with light.
+On January the 1st of 1957, he awakened me in my apartment. I had a child dying in children's hospital and another child down with the croup, and I was sleeping in the living room. He was six foot eight because he touched the door jamb, and he filled the whole apartment with light.
 
 Obviously, I recognized him because I said to him, "I can't go with you now. Can't you see my children are both sick?" He just disappeared, and my ex-husband, my former spouse, jumped up and asked me how I turned on and off the lights in the entire apartment. And I said I didn't, and I told him about the man of light. He thought I was crazy.
 

@@ -269,7 +269,7 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 Here I am. I find this music very mysterious and reassuring. My guest is Marshall Masters. He worked for CNN, but not now. He's into crop circles, and he wrote. Despite the fact that he he said he didn't really have any thoughts on what it was all about, he wrote the following. In the final analysis, I believe that we've been denied another important crop circle message as the early season trends in England were showing a build up to something significant. What could that message have been? Who knows. But whoever they were, I do not believe they simply wanted to ask us, "So how's the weather?" Rather, I think perhaps they may have wanted to explain the why of our intemperate weather, which, by the way, claimed over eleven thousand heat deaths in France, as well as a lot more. So, in a moment, we'll specifically ask about this.
 
 [00:24:20] Art Bell:  
-For the last several years, I've been absolutely convinced that our weather is undergoing a profound change. I don't wonder about it anymore. I know it is, and obviously, Marshall, you had some reason to believe that the weather, or the changes in it, or what's going on right now, may have been. some part of the message. Is that correct?
+For the last several years, I've been absolutely convinced that our weather is undergoing a profound change. I don't wonder about it anymore. I know it is, and obviously, Marshall, you had some reason to believe that the weather, or the changes in it, or what's going on right now, may have been some part of the message. Is that correct?
 
 [00:24:49] Marshall Masters:  
 Well, it could be. You know, we when we left out the last time, you mentioned the word " believe." I want to come right back to that.
@@ -1717,7 +1717,7 @@ And it's tied in with the comet, as your guest indicated.
 But believe is such. I mean, it's a very powerful word. But believe what?
 
 [01:43:28] Caller 19:  
-Yes, it is. and you got the key there. It's a very powerful word.
+Yes, it is. And you got the key there. It's a very powerful word.
 
 [01:43:33] Art Bell:  
 Fine, but believe what?
@@ -2815,7 +2815,7 @@ I would imagine. Yeah, I would imagine.
 Yeah, I'm not going to use the modern term, but it suggests that the father of Jesus committed incest with the grandmother of Jesus.
 
 [02:40:25] Art Bell:  
-Yeah, I follow the only logical way that could. be seen.
+Yeah, I follow the only logical way that could be seen.
 
 [02:40:30] Caller 34 (Michael):  
 You understand that. Well, now it also suggests something else. It suggests that there is a being in the world which not only preceded the eternal God, but also had an overarching influence over the eternal God. Now,

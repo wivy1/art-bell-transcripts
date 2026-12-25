@@ -681,7 +681,7 @@ No, I don't know. Nobody knows what will happen next. Next, what will happen? I.
 No, no, in July. In July. If Yeltsin wins in July, or if Zyuganov wins in July, the next government will not be able to govern.
 
 [01:07:58] Luba Brezhneva:  
-Not. Oh yeah, you're right. They won't be able to rule. First of all, don't forget that we don't know how will be the end of this fighting between the struggle between Yeltsin and Zyuganov. It seems to me that we can expect very very. special situation there. Yeah, if you would like to to compare the this government that will help will will rise to power in July with Kerensky government, probably you are right. But Yeltsin, even right now, it seems to me that the government of Yeltsin isn't able to solve any problems at all. It's worse than Kerensky government.
+Not. Oh yeah, you're right. They won't be able to rule. First of all, don't forget that we don't know how will be the end of this fighting between the struggle between Yeltsin and Zyuganov. It seems to me that we can expect very very special situation there. Yeah, if you would like to to compare the this government that will help will will rise to power in July with Kerensky government, probably you are right. But Yeltsin, even right now, it seems to me that the government of Yeltsin isn't able to solve any problems at all. It's worse than Kerensky government.
 
 [01:08:42] Art Bell:  
 All right, wildcard line. You're on the air with Luba Brezhnev. Good morning. Hello there.

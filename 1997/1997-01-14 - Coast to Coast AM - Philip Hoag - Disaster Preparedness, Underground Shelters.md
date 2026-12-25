@@ -1827,7 +1827,7 @@ And it was really good.
 All right, all right. What did- what was the scenario? In other words, they picked it up, and what did they think would be the consequence?
 
 [02:11:18] Caller 18:  
-What they did, it just followed along from 1997 to 1999, from doubt to belief to debate. United Nations, they held a news conference, realistic news conference, just like they did about the Mars rock. And in the end, they found out it was a machine, and they theorized. And then they had the real people on that. were in that real conference. They interviewed them at the end, and they said, Mr. Shostak in particular said that he thought we have to be prepared that if we do pick up a signal and it's from a machine, it could be a machine built by another machine. Something about intelligent machines. That just because we're biological, we should be prepared for something else too.
+What they did, it just followed along from 1997 to 1999, from doubt to belief to debate. United Nations, they held a news conference, realistic news conference, just like they did about the Mars rock. And in the end, they found out it was a machine, and they theorized. And then they had the real people on that were in that real conference. They interviewed them at the end, and they said, Mr. Shostak in particular said that he thought we have to be prepared that if we do pick up a signal and it's from a machine, it could be a machine built by another machine. Something about intelligent machines. That just because we're biological, we should be prepared for something else too.
 
 [02:12:09] Art Bell:  
 That was very interesting.
@@ -3201,7 +3201,7 @@ And he was talking. Well,
 He was talking about shelters now, not just for bombs,
 
 [03:02:12] Caller 37:  
-But. Well, anyway, he was talking about the. possibility of having a radio that could be shielded against electromagnetic pulse.
+But. Well, anyway, he was talking about the possibility of having a radio that could be shielded against electromagnetic pulse.
 
 [03:02:20] Art Bell:  
 Yes.

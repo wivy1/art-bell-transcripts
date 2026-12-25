@@ -1489,7 +1489,7 @@ I want to ask you about that radio you've been advertising, the one with the tha
 Ah, yes, it's the ATS-909.
 
 [02:40:27] Caller 19:  
-Yeah. Have you seen? Have you used one? seen one?
+Yeah. Have you seen? Have you used one? Seen one?
 
 [02:40:30] Art Bell:  
 I wouldn't say it otherwise, of course.

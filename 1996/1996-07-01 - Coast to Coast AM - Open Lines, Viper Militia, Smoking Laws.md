@@ -1313,7 +1313,7 @@ This is Art Bell?
 Good guess.
 
 [01:40:07] Caller 20 (Fran):  
-Okay. this is Fran from Sacramento.
+Okay. This is Fran from Sacramento.
 
 [01:40:12] Art Bell:  
 Okay.

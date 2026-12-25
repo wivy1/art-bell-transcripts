@@ -1191,7 +1191,7 @@ All right. Thank you. Sure. Good question. How do we know? How are we able to ve
 Well, we're not, and and that's part of the problem. Is that as Mr. Dames pointed out, these people aren't always correct. And also, if you you talk with people who claim to be victims of the alien abduction phenomenon-they are fed usually constant streams of information, particularly about eschatology or the end of the world-and many of these events never come true. So you're right that that there doesn't seem to be any consistency in in the veracity of what people are being told as far as their communications or or whatever they're engaged in.
 
 [01:54:48] Art Bell:  
-Okay, the retired major didn't seem inclined to go much into the UFO aspect, and I understand that you are. Yeah, and your qualifications are very impressive. Your academic background very impressive. Dr. John Mack at Harvard has sort of been. dragged across the bottom of the ship academically for his look see into these sorts of areas. Aren't you afraid of being barnacles?
+Okay, the retired major didn't seem inclined to go much into the UFO aspect, and I understand that you are. Yeah, and your qualifications are very impressive. Your academic background very impressive. Dr. John Mack at Harvard has sort of been dragged across the bottom of the ship academically for his look see into these sorts of areas. Aren't you afraid of being barnacles?
 
 [01:55:15] Dr. Rod Lewis:  
 Well, no, not really, because I'm not really affiliated any longer with any academic institution, and I'm not in clinical practice, so I'm not sure you know what what they could do to me other than maybe criticize my sanity. But
@@ -2544,7 +2544,7 @@ Okay, all right.
 Thank you. Take care.
 
 [03:06:05] Art Bell:  
-Yes, I guess I view it a little that way-that there are these. avenues to access energy that may make the energy that we've harnessed on Earth thus far pale by comparison, and we are as children as we approach it. And I look-I'm just a talk show host. However, I do have an open mind, and we will continue to pursue it as these things become available. East of the Rockies, you're on the air.
+Yes, I guess I view it a little that way-that there are these avenues to access energy that may make the energy that we've harnessed on Earth thus far pale by comparison, and we are as children as we approach it. And I look-I'm just a talk show host. However, I do have an open mind, and we will continue to pursue it as these things become available. East of the Rockies, you're on the air.
 
 [03:06:40] Caller 28:  
 Yes, hello, Art.

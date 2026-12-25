@@ -1499,7 +1499,7 @@ Yes.
 Okay. Well, one of the big questions in my life has been about animals and souls. Whether animals have souls, I love my cats. My wife and I love our four cats, and surely, as I'm sitting here, they're as individual as we are, with personalities and emotions and all the things we don't think they have. They have. They and so I've always thought they had souls. And if you saw them, Vicki, and these other people report seeing them, then, gee, it must be so.
 
 [01:52:38] Vicki Noratuk:  
-I wanted to seek out my childhood pets, but I couldn't do it because I wasn't going to be permitted to stay. But I knew they were there, and my guide dog, of course, is there now. And I had her for seven years. I can't qualify for one now because I've had I have repercussions from this accident, and then nineteen years later, I was in another one on the very same day, and I was injured worse in that one, February second of nineteen seventy three, and then February second of nineteen ninety two.
+I wanted to seek out my childhood pets, but I couldn't do it because I wasn't going to be permitted to stay. But I knew they were there, and my guide dog, of course, is there now. And I had her for seven years. I can't qualify for one now because I've had I have repercussions from this accident, and then nineteen years later, I was in another one on the very same day, and I was injured worse in that one, February 2nd of 1973, and then February 2nd of 1992.
 
 [01:53:04] Art Bell:  
 Oh my God!
@@ -1799,7 +1799,7 @@ Start with Diane.
 Okay, Diane. Do you recognize her, Doctor?
 
 [02:14:36] Caller 13 (Diane):  
-Doctor, this is Diane that died on Good Friday, April the fourth, nineteen fifty-eight. Larry's mom. That gave you all of and your wife all of the writings. On the NDE.
+Doctor, this is Diane that died on Good Friday, April the 4th, 1958. Larry's mom. That gave you all of and your wife all of the writings. On the NDE.
 
 [02:14:50] Jeffrey Long:  
 Okay.

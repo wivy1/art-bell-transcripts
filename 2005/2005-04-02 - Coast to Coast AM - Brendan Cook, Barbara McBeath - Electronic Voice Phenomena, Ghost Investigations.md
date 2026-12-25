@@ -388,7 +388,7 @@ All right, you're going to have to speak up a little for me, Barbara. Get real c
 Okay.
 
 [00:49:06] Art Bell:  
-Ah, that's good. so one of you is has fallen ill.
+Ah, that's good. So one of you is has fallen ill.
 
 [00:49:11] Barbara McBeath:  
 Yes, Barry has.

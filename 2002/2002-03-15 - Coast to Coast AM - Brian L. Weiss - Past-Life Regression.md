@@ -248,7 +248,7 @@ Oh no, they are.
 No, I've never heard. I lost the number.
 
 [00:36:56] Art Bell:  
-Oh, unfortunately. Well, let's see. Do I have it? huh. I've got it here somewhere. I will try and get the number for you, and put it on the air. How's that?
+Oh, unfortunately. Well, let's see. Do I have it? Huh. I've got it here somewhere. I will try and get the number for you, and put it on the air. How's that?
 
 [00:37:10] Caller 4 (Rita):  
 Okay. All right. And lastly.

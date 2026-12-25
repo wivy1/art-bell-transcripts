@@ -1492,7 +1492,7 @@ No, I'm a new listener, Mr. Bell. I've just been tuning in for the past whole ab
 I see.
 
 [02:20:24] Caller 21:  
-I've only been hearing limited amounts. you know that's really a shame.
+I've only been hearing limited amounts. You know that's really a shame.
 
 [02:20:31] Art Bell:  
 Well,
@@ -1895,7 +1895,7 @@ Hello.
 Yes, sir. Yes, you're on the air.
 
 [02:49:00] Caller 30:  
-Oh. turn that off.
+Oh. Turn that off.
 
 [02:49:03] Art Bell:  
 Turn yes. Yeah,

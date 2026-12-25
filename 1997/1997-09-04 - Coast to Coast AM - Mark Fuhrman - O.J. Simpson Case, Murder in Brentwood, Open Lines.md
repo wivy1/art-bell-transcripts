@@ -74,7 +74,7 @@ All twenty.
 All twenty.
 
 [00:07:23] Mark Fuhrman:  
-When I said twenty years twenty minutes, I came into the academy at eight o'clock on the morning, August fourth, 1975. I sign my papers eight o'clock in the morning, August fourth, 1995.
+When I said twenty years twenty minutes, I came into the academy at eight o'clock on the morning, August 4th, 1975. I sign my papers eight o'clock in the morning, August 4th, 1995.
 
 [00:07:34] Art Bell:  
 Wow. Well, you know what you wanted to do then, and you did it, and that's good. You say you've got another career, or you want another career, or you can have another career. What would it be? You really going to go into some sort of private detective work?

@@ -42,7 +42,7 @@ All right, let me start at the beginning so I can get some predicate here for pe
 That was Superman's paper.
 
 [00:07:03] James Collier:  
-That was Superman. He ended up getting sued, as a matter of fact, by DC Comics to knock it off. We did go to court with them in New York City, but that's another story. And so Dell thought it was a good idea that Ken would go back to Miami and run as a Democrat in the primary against Claude Pepper, who was the father of Social Security, seventy-year-old man, and ran unopposed mainly in Miami. And we wouldn't spend a nickel. What would the poorest guy in America be able to do if he was charismatic, and spoke at every church breakfast, shook every hand, and did all the street work required out there? And on election night, three minutes after the polls closed, September third, nineteen seventy, at seven o'h three, the CBS affiliate down there called perfect vote percentages of two hundred and fifty candidates, and they were a hundred percent correct. And then twenty minutes later, the NBC affiliate called perfect vote percentages, the same numbers exactly, but they added the digital total that each candidate would get,
+That was Superman. He ended up getting sued, as a matter of fact, by DC Comics to knock it off. We did go to court with them in New York City, but that's another story. And so Dell thought it was a good idea that Ken would go back to Miami and run as a Democrat in the primary against Claude Pepper, who was the father of Social Security, seventy-year-old man, and ran unopposed mainly in Miami. And we wouldn't spend a nickel. What would the poorest guy in America be able to do if he was charismatic, and spoke at every church breakfast, shook every hand, and did all the street work required out there? And on election night, three minutes after the polls closed, September 3rd, 1970, at seven o'h three, the CBS affiliate down there called perfect vote percentages of two hundred and fifty candidates, and they were a hundred percent correct. And then twenty minutes later, the NBC affiliate called perfect vote percentages, the same numbers exactly, but they added the digital total that each candidate would get,
 
 [00:08:07] Art Bell:  
 And
@@ -359,7 +359,7 @@ The zeros were on the paper in it, and the numbers were already on it for nightt
 You mean they had been pre-programmed inside the machine?
 
 [00:23:43] James Collier:  
-And so four thousand precinct workers walked off the job, and the next day the Miami Herald wrote a story, September twenty fourth, nineteen seventy four, for you people who want documentation. And it said there was a big snafu when four thousand people walked off the job, but it never said why, and it said firemen and policemen took their place, and hundreds of people went to the Miami Herald to get a story, and the Herald told them, "Go home, go away, we don't do this story." And so the TV station.
+And so four thousand precinct workers walked off the job, and the next day the Miami Herald wrote a story, September 24th, 1974, for you people who want documentation. And it said there was a big snafu when four thousand people walked off the job, but it never said why, and it said firemen and policemen took their place, and hundreds of people went to the Miami Herald to get a story, and the Herald told them, "Go home, go away, we don't do this story." And so the TV station.
 
 [00:24:13] Art Bell:  
 Let me take you back for one second. With respect to the election that you say you proved to the FBI's satisfaction and so forth was rigged.
@@ -2195,7 +2195,7 @@ You for calling from San Francisco.
 Yes, sir.
 
 [01:50:04] Caller 20:  
-I'd like to corroborate what Mr. Collier says. It's absolutely correct. Header cards. I had seen them in my precinct in San Francisco. Intentional invalidation of. voter cards and to disqualify them are correct.
+I'd like to corroborate what Mr. Collier says. It's absolutely correct. Header cards. I had seen them in my precinct in San Francisco. Intentional invalidation of voter cards and to disqualify them are correct.
 
 [01:50:20] Art Bell:  
 Horrible.
@@ -3575,10 +3575,10 @@ How you doing?
 Okay.
 
 [03:01:14] Caller 41:  
-Great. I am kind of calling to test to test your knowledge. Recall what happened on July third, nineteen seventy six. Do you recall what happened?
+Great. I am kind of calling to test to test your knowledge. Recall what happened on July 3rd, 1976. Do you recall what happened?
 
 [03:01:26] Art Bell:  
-Ah, July third, nineteen seventy six. Nineteen seventy-six, nineteen seventy. No, I don't.
+Ah, July 3rd, 1976. Nineteen seventy-six, nineteen seventy. No, I don't.
 
 [03:01:34] Caller 41:  
 It was the raid of Entebbe.

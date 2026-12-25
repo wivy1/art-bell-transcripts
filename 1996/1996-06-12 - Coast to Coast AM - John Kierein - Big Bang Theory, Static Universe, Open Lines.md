@@ -269,7 +269,7 @@ Yes, it it the the voltage and the and the currents that they saw were much high
 Uh huh. And that could only be explained by what you believe to be true.
 
 [00:41:17] John Kierein:  
-Well, that might be part of it. I'm not really sure if that's the only explanation yet, but. that is an interesting thought. I haven't really thought about that too much, but you know that that really is.
+Well, that might be part of it. I'm not really sure if that's the only explanation yet, but that is an interesting thought. I haven't really thought about that too much, but you know that that really is.
 
 [00:41:28] Art Bell:  
 Or if there
@@ -1109,7 +1109,7 @@ Yeah, it was in the second hour,
 right? Did you know that that was cut completely out?
 
 [01:56:52] Art Bell:  
-Well, it always is. That's what I'm saying. During half the year, it always is. the second hour is lost because of the one hour. Or let's see. Right now, what time is it there? It's—it's same time
+Well, it always is. That's what I'm saying. During half the year, it always is. The second hour is lost because of the one hour. Or let's see. Right now, what time is it there? It's—it's same time
 
 [01:57:06] Caller 19 (Lloyd):  
 right there. It's one fifty-five.
@@ -2092,7 +2092,7 @@ Mm-hmm.
 It's a very interesting book.
 
 [02:35:51] Art Bell:  
-All right. thank you very much.
+All right. Thank you very much.
 
 [02:35:53] Caller 32:  
 Sure.

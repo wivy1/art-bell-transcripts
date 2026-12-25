@@ -29,7 +29,7 @@ Yeah. Well, you remember the case of the Florida dentist who infected his patien
 Course.
 
 [00:02:34] Leonard G. Horowitz:  
-Well, I became the chief investigator of the murder theory in that case. I at the time that was a July twenty seventh, nineteen ninety, when the case broke. I was operating as the chief professional advisor for the largest dental and medical catalog supply company in the world, and the CEO asked me because of my background. I have a master's public health from Harvard in behavioral science. I was a dentist for 16 years. I got a degree from Tufts. I had another master's degree in health education, and my background was in media, health education, health promotion, and fear, anxiety, and so I was asked to develop patient educational literature to help allay people's fear of going into dental and medical offices. You remember how afraid everyone was?
+Well, I became the chief investigator of the murder theory in that case. I at the time that was a July 27th, 1990, when the case broke. I was operating as the chief professional advisor for the largest dental and medical catalog supply company in the world, and the CEO asked me because of my background. I have a master's public health from Harvard in behavioral science. I was a dentist for 16 years. I got a degree from Tufts. I had another master's degree in health education, and my background was in media, health education, health promotion, and fear, anxiety, and so I was asked to develop patient educational literature to help allay people's fear of going into dental and medical offices. You remember how afraid everyone was?
 
 [00:03:19] Art Bell:  
 I still am.
@@ -2358,7 +2358,7 @@ When you knew you had it, didn't you worry that you might have summoned up somet
 Not, not like I have since I've been talking to your callers. But that does raise a little concern to me now. I haven't-I mean-in all the excitement, I haven't given much thought to the worry. But
 
 [02:22:18] Art Bell:  
-Again, I wonder if you managed to get this spirit Everett out. and into a portable holder. So then, where do you take Everett?
+Again, I wonder if you managed to get this spirit Everett out and into a portable holder. So then, where do you take Everett?
 
 [02:22:30] Rodney:  
 Well, I'm leaning toward not doing that now. After talking to that last caller.

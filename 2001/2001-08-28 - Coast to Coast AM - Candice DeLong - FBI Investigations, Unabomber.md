@@ -1061,7 +1061,7 @@ Well, I've been undercover a few times in my life. The longest amount of time I 
 Yeah, I wanted to ask you about the Unabomber case. He was one strange cat. How long were you on that case?
 
 [00:59:50] Candice DeLong:  
-From start to finish, I was on it from probably September of '95 until he was apprehended April third, 1996. But I was up in Montana six weeks. February twenty-third, I went up with my partner and another agent from San Francisco, who actually was from Montana, and we did a lot of advance work. We were still building probable cause for the search warrant.
+From start to finish, I was on it from probably September of '95 until he was apprehended April 3rd, 1996. But I was up in Montana six weeks. February twenty-third, I went up with my partner and another agent from San Francisco, who actually was from Montana, and we did a lot of advance work. We were still building probable cause for the search warrant.
 
 [01:00:13] Art Bell:  
 Now up in Montana and Idaho, and in that area, they don't throw up welcome banners for the FBI a lot, do they?
@@ -1247,7 +1247,7 @@ And so you know, we built a fire and said, this was a log cabin with no heat. I 
 Well, he knew what was there, so he knew the jig was up.
 
 [01:15:24] Candice DeLong:  
-Yeah, he did. And at one point he was trembling and, actually, April third of 1996, I had been up there six weeks, that was the warmest day so far, and at noon we grabbed him, about 12:30. He was lured out of his cabin and grabbed. Not exactly what I'd call an assault, right? And my boss grabbed him and a local forestry agent named Jerry Burns and another local FBI agent, and then they brought him down to the cabin where I was waiting. And he, it was 45 degrees. It was up to 45 degrees that day. It was rather nice. So we're in the cabin and it's getting warm in there. We've got a nice fire going, and he's trembling. And I thought, gee, that was kind of strange because I was actually starting to perspire. And I leaned over. I don't know why I did this. And I touched him. I think on the chest. And he was just wearing a threadbare T-shirt. And I realized that he wasn't trembling because he was cold. He was sweating and he was trembling.
+Yeah, he did. And at one point he was trembling and, actually, April 3rd of 1996, I had been up there six weeks, that was the warmest day so far, and at noon we grabbed him, about 12:30. He was lured out of his cabin and grabbed. Not exactly what I'd call an assault, right? And my boss grabbed him and a local forestry agent named Jerry Burns and another local FBI agent, and then they brought him down to the cabin where I was waiting. And he, it was 45 degrees. It was up to 45 degrees that day. It was rather nice. So we're in the cabin and it's getting warm in there. We've got a nice fire going, and he's trembling. And I thought, gee, that was kind of strange because I was actually starting to perspire. And I leaned over. I don't know why I did this. And I touched him. I think on the chest. And he was just wearing a threadbare T-shirt. And I realized that he wasn't trembling because he was cold. He was sweating and he was trembling.
 
 [01:16:23] Art Bell:  
 Really.

@@ -704,7 +704,7 @@ I had friends back here in Atlanta, and other things already cooking, which made
 All right. This is going to take a lot of preparation, I guess, in the way of getting started. But you were involved in the Philadelphia Experiment, and I guess people need to find out at the start of the program here a little bit about Al Bielek, who you are, who you were then, and how you got involved in all that.
 
 [00:43:58] Al Bielek:  
-Okay. Legally, my name is Al Bielek, and my birth certificate says I was born on the thirty-first of March, nineteen twenty-seven, which of course, for many years, I accepted as the gospel truth until various events occurred, starting in 1986 and then culminating in 1988. With my recollection of the fact that I was involved with the Philadelphia Experiment, and simultaneously my name was not Al Bielek but Edward Cameron, and that's a long story as to how that was changed.
+Okay. Legally, my name is Al Bielek, and my birth certificate says I was born on the 31st of March, 1927, which of course, for many years, I accepted as the gospel truth until various events occurred, starting in 1986 and then culminating in 1988. With my recollection of the fact that I was involved with the Philadelphia Experiment, and simultaneously my name was not Al Bielek but Edward Cameron, and that's a long story as to how that was changed.
 
 I was originally and actually born on the 4th of August 1916 as Edward Cameron, son of Alexander Duncan Cameron, Senior, and his then living wife, whom he later left. And he was a Navy man himself at that time. He had been in the Navy since we assume some time around 1910, because all of those records had disappeared and have not been able to find any of them either when he went in the Navy or when he left, though we do know when he left the navy, which was December 31st, 1929. He had a medical condition, and he was given a medical outage and a pension.
 
@@ -1598,7 +1598,7 @@ Yes, and he did.
 And he did.
 
 [02:02:15] Al Bielek:  
-Yes, and he sent me back to the project in the eighties, eighty two, eighty three, and more than once. I brought back eventually proof of the fact that I had been there and that he had been there or was to be there in terms of nineteen forty three.
+Yes, and he sent me back to the project in the eighties, eighty two, eighty three, and more than once. I brought back eventually proof of the fact that I had been there and that he had been there or was to be there in terms of 1943.
 
 [02:02:32] Al Bielek:  
 And eventually was satisfied, and he then went on to other projects. In October of forty three, he became involved with the Los Alamos bomb project. And in summer of forty four, in July forty four, at his request and the Navy's very happy agreement, I was shipped with family because by that time I was married and had a baby son. I was up to Los Alamos and helped work on the project along with von Neumann, who was actually not resident there, but a consultant and a visitor.

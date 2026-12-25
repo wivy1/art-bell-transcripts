@@ -1744,7 +1744,7 @@ I weigh more than when I relax.
 Well, I think what you're seeing is you're tensing and you're moving, and the scale moves a little bit. I understand that. Okay. That's what I. You're not really changing weight.
 
 [02:26:10] Caller 10:  
-Okay. Well, I just I didn't know if that would be a possibility, and the other was. this whole like Armageddon idea. Have you ever read Daniel Quinn, Ishmael?
+Okay. Well, I just I didn't know if that would be a possibility, and the other was this whole like Armageddon idea. Have you ever read Daniel Quinn, Ishmael?
 
 [02:26:22] Art Bell:  
 I know.

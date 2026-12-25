@@ -433,7 +433,7 @@ Chiricahua National Monument, jurisdiction of the National Park Service. A 44-ye
 Sure.
 
 [00:44:35] David Paulides:  
-Now, what's interesting about first of all, her name was Janet Castrejon. She's never been found. That was this year, June ninth. What's interesting about this? This is the same location. On January thirteenth, nineteen eighty, the only National Park Ranger to ever disappear on duty and never be found, Paul Fugate disappeared.
+Now, what's interesting about first of all, her name was Janet Castrejon. She's never been found. That was this year, June ninth. What's interesting about this? This is the same location. On January 13th, 1980, the only National Park Ranger to ever disappear on duty and never be found, Paul Fugate disappeared.
 
 [00:44:53] Art Bell:  
 Really? Okay, so she's mentally impaired. You've already said. One would imagine she could have wandered away. One would not imagine she'd get very far, and that if something awful happened, fell if she fell or whatever, obviously she would be found.

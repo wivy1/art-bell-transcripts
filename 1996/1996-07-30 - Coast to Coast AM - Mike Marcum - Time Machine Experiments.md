@@ -320,7 +320,7 @@ I would think after all this time, you know, they would be forgiving. But no. No
 I hooked everything up. I just turned the breakers on.
 
 [00:12:54] Art Bell:  
-Turn the breakers on. what happened at that moment?
+Turn the breakers on. What happened at that moment?
 
 [00:12:59] Mike Marcum:  
 Well, got like a pretty good sized spark. I say unwittingly, dimmed the southern half of Stanbury.

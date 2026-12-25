@@ -2346,7 +2346,7 @@ Hi. Am I on the air?
 I hope so.
 
 [02:06:42] Caller 25:  
-Oh. Well, did you want to know something about? the medical word that was mentioned earlier?
+Oh. Well, did you want to know something about the medical word that was mentioned earlier?
 
 [02:06:51] Art Bell:  
 Sure.
@@ -3542,7 +3542,7 @@ How's your vacation?
 Good. Great.
 
 [03:00:25] Caller 42 (Italian Stallion):  
-Hey, I have two things I'm really concerned with. first of all, all the military craft that have been brushing against our passenger airliners.
+Hey, I have two things I'm really concerned with. First of all, all the military craft that have been brushing against our passenger airliners.
 
 [03:00:37] Art Bell:  
 Yes.

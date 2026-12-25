@@ -1779,7 +1779,7 @@ Not true at all.
 So you have not appropriated more power for yourself, Mister President.
 
 [02:01:25] Caller 25:  
-No, no, I'm not. I'm not. I'm not that way. No. no, not at all. But I do want to tell you, good show. Congratulations on Kira, though.
+No, no, I'm not. I'm not. I'm not that way. No. No, not at all. But I do want to tell you, good show. Congratulations on Kira, though.
 
 [02:01:37] Art Bell:  
 All right, thank you very much for the call, Mister President. Wildcard line, you're on the air. Hello there. Yes, it's you.

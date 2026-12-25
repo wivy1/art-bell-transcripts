@@ -235,7 +235,7 @@ That cover-up continues until I found some evidence.
 Oh, evidence! Hold on, we'll get right back to you.
 
 [00:19:02] Art Bell:  
-Hey, a friend of mine tomorrow night here, Mike Murphy, KCMO, Kansas City's Mike Murphy is going to be guest hosting tomorrow night. I might add, Mike Murphy, who has himself actually won a Marconi Award, for the best of large market radio, tomorrow night, right here, Mike Murphy. His guest will be Mark Davenport. You're not going to want to miss that. Now, dare we do it? Go back and collect the remainder of this story. I really, frankly, can't imagine standing near a pitWith body parts of children floating around inside. I warn you, if your heart can't take this kind of thing, tune out now, because obviously we're in for quite the night. All right. So, arising from the pit was the police officer's own son.
+Hey, a friend of mine tomorrow night here, Mike Murphy, KCMO, Kansas City's Mike Murphy is going to be guest hosting tomorrow night. I might add, Mike Murphy, who has himself actually won a Marconi Award, for the best of large market radio, tomorrow night, right here, Mike Murphy. His guest will be Mark Davenport. You're not going to want to miss that. Now, dare we do it? Go back and collect the remainder of this story. I really, frankly, can't imagine standing near a pit with body parts of children floating around inside. I warn you, if your heart can't take this kind of thing, tune out now, because obviously we're in for quite the night. All right. So, arising from the pit was the police officer's own son.
 
 [00:20:07] Caller 1:  
 Correct.

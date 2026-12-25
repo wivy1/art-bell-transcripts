@@ -3350,7 +3350,7 @@ No,
 Track eleven on Wacky Nine One One.
 
 [02:13:35] Art Bell:  
-Hold on. let's see. I think that's what I've got here. No, I've got stupid crook audio. Ah. Wacky Nine One One, track eleven.
+Hold on. Let's see. I think that's what I've got here. No, I've got stupid crook audio. Ah. Wacky Nine One One, track eleven.
 
 [02:13:44] Leland Gregory:  
 There you go.

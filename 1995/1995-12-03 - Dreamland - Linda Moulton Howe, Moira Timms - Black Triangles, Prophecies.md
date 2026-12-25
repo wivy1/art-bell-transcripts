@@ -1097,7 +1097,7 @@ In Fort Smith, Arkansas.
 Okay. Go ahead and ask.
 
 [01:40:15] Caller 8:  
-Yes, I had a question. I was wondering, does she believe in the six day theory concerning a day with God is like a thousand years? If she does, how can she correlate that with? mankind continuing to live on and die out.
+Yes, I had a question. I was wondering, does she believe in the six day theory concerning a day with God is like a thousand years? If she does, how can she correlate that with mankind continuing to live on and die out?
 
 [01:40:35] Art Bell:  
 All right. Do you do you believe that creation was as is described in the Bible, Moira?

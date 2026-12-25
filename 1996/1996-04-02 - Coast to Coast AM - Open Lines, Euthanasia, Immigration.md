@@ -1578,7 +1578,7 @@ Oh hi. Ah, I would just want to make a few points. I'm. I feel that I'm deeply r
 Well, they feel compelled to it.
 
 [01:49:04] Caller 21 (Laura):  
-By persuasion, but not force. Persuasion's fine. You know, we all should feel obligated to do that. so, I don't think there's too much difference between the abortion issue and the assisted suicide.
+By persuasion, but not force. Persuasion's fine. You know, we all should feel obligated to do that. So, I don't think there's too much difference between the abortion issue and the assisted suicide.
 
 [01:49:23] Art Bell:  
 There is, though.

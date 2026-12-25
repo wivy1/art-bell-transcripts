@@ -2069,7 +2069,7 @@ And we are not.
 Well, don't you? I mean, that's that's my point: is that we already have these things, these installations, under Washington.
 
 [03:06:25] Art Bell:  
-Really? for what group?
+Really? For what group?
 
 [03:06:30] Caller 16:  
 Well, I've been. I mean, this is just on what this is hearsay. What I'm saying, but

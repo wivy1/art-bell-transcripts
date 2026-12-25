@@ -690,7 +690,7 @@ Linda, give us your address and phone number, and I want everybody to know we're
 [01:10:26] Linda Moulton Howe:  
 Well, the newest one, Glimpses of Other Realities: Facts and Eyewitnesses, is focusing on some of the harder data in crop circles, the investigations there, the animal mutilation abduction syndrome, or animal mutilations and the human abduction syndrome, and what abductees have had to say about why there is this strange animal mutilation phenomena, apparently linked from their point of view with something off planet, and the pattern of different types of entities, non-human entities that people have reported around the world for the last forty years.
 
-That book is out and available, along with a brand new documentary that I did this year called Strange Harvests 1993, and that looked at cases in the United States and other parts of the world just in the year nineteen ninety-three. Prior to that, are other videos and books, which, in the interest of time, I can describe in another program.
+That book is out and available, along with a brand new documentary that I did this year called Strange Harvests 1993, and that looked at cases in the United States and other parts of the world just in the year 1993. Prior to that, are other videos and books, which, in the interest of time, I can describe in another program.
 
 But people can also write to me for information about this work at Linda Moulton Howe, Post Office Box five three eight, Huntingdon Valley, Pennsylvania, zip code one nine zero zero six. That's Post Office Box five three eight, Huntingdon, H U N T I N G D is in dog O N Valley, P A one nine zero zero six, and the fax number there is area code 215-491-9842.
 

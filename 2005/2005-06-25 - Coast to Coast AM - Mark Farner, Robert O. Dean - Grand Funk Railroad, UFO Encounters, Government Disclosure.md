@@ -788,7 +788,7 @@ Well, the first one that really got me started was when I in 1964 at Paris. They
 Right?
 
 [00:50:29] Robert O. Dean:  
-And in '61, there was an incident that occurred, Art, in the morning of the second of February, 1961, when World War III damn near started. Is that there was a massive flyover of unidentified objects coming out of the Soviet sector, the Warsaw Pact area.
+And in '61, there was an incident that occurred, Art, in the morning of the 2nd of February, 1961, when World War III damn near started. Is that there was a massive flyover of unidentified objects coming out of the Soviet sector, the Warsaw Pact area.
 
 [00:50:47] Art Bell:  
 Oh boy!

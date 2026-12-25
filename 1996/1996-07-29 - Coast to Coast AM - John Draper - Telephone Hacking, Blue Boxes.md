@@ -4300,7 +4300,7 @@ You. I mean, yeah.
 Well, that's why I went to the Rainbow Gathering.
 
 [02:51:24] Art Bell:  
-What? What? what was the Rainbow Gathering? And and caller, don't go away. Hold on.
+What? What? What was the Rainbow Gathering? And and caller, don't go away. Hold on.
 
 [02:51:29] John Draper:  
 The Rainbow Gathering is a gathering of of all kinds of different people, and they usually wind up gathering at a national park or in a wilderness.

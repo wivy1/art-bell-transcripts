@@ -662,7 +662,7 @@ Right.
 Tell me about this photograph. It's a pretty intriguing photograph, I must say, and I'll hold it up for those who are watching on the web.
 
 [01:20:31] Jim Marrs:  
-Well, I'll be the first to tell you that this is not an independent state craft. This, in all probability, is a temperature inversion, but I published that because this Jim Cuffel brought that to me, showed me to me. It was such a just an intriguing looking photograph. He took that in the skies near Antioch, Illinois, on November the tenth, nineteen ninety six, and it was just an intriguing photograph. But I wanted to include that to show what kind of things are up there that we don't often see and could mistake for a UFO. Because I'm sure you'll agree with me. There undoubtedly there are some hoaxes and there are some misinterpretations of natural phenomena.
+Well, I'll be the first to tell you that this is not an independent state craft. This, in all probability, is a temperature inversion, but I published that because this Jim Cuffel brought that to me, showed me to me. It was such a just an intriguing looking photograph. He took that in the skies near Antioch, Illinois, on November the 10th, 1996, and it was just an intriguing photograph. But I wanted to include that to show what kind of things are up there that we don't often see and could mistake for a UFO. Because I'm sure you'll agree with me. There undoubtedly there are some hoaxes and there are some misinterpretations of natural phenomena.
 
 [01:21:15] Art Bell:  
 Oh yes,
@@ -2304,7 +2304,7 @@ I would not.
 Okay, but if you could read that Jeremiah chapter four, it talks about.
 
 [03:20:21] Art Bell:  
-I would be happy to. and now that you have said it, many will rush to their Bibles and read. So your your mission is accomplished.
+I would be happy to. And now that you have said it, many will rush to their Bibles and read. So your your mission is accomplished.
 
 [03:20:27] Caller 20 (Kathy):  
 Thank you.

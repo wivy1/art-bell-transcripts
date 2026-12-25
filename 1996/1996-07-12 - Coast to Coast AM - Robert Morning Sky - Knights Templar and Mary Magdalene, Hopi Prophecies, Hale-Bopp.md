@@ -233,7 +233,7 @@ Well, I'll tell you what happened, Art. With the greatest of respect for everyon
 Arrive. All right. Let's talk for a second about Hale-Bopp and what sort of harbinger that is. Hale-Bopp will be closest to us, most visible. In fact, maybe even covering, I'm told, a quarter of the sky by, I think, next March or April. Isn't that about right?
 
 [00:30:32] Robert Morning Sky:  
-Yes. My understanding is April the first of 1997. It'll be in its brightest and most dramatic point. And my my understanding is that the estimation is from one third to one half of the sky that it will cover, and it should.
+Yes. My understanding is April the 1st of 1997. It'll be in its brightest and most dramatic point. And my my understanding is that the estimation is from one third to one half of the sky that it will cover, and it should.
 
 [00:30:48] Art Bell:  
 I've heard that much. That's right. I've heard that much too. It's going to be a magnificent event. What do you believe it to be? What is Hale Bopp? Is Hale Bopp? I've heard it called the Blue Kachina. Is it?

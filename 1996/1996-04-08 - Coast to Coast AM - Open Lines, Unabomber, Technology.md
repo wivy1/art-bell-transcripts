@@ -356,7 +356,7 @@ All right. I have a story that might shock you because I know it shocked me when
 All right.
 
 [00:52:27] Caller 7:  
-I've never heard of it before. in the eighties, my husband, ah, suffered a, a massive heart attack.
+I've never heard of it before. In the eighties, my husband, ah, suffered a, a massive heart attack.
 
 [00:52:38] Art Bell:  
 I'm sorry.

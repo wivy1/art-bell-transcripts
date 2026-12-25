@@ -709,7 +709,7 @@ Okay. When we keep sampling and testing it, we look for chromosomes because we'r
 Yes.
 
 [01:11:57] Harold Chacon:  
-And we're looking for for. more specific proofs and findings, and when we did the chromosome study, it revealed that the red blood cells, or what we could be resembling red blood cells, they have a chromosome count of 46, exactly as humans.
+And we're looking for for more specific proofs and findings, and when we did the chromosome study, it revealed that the red blood cells, or what we could be resembling red blood cells, they have a chromosome count of 46, exactly as humans.
 
 [01:12:17] Art Bell:  
 Okay.

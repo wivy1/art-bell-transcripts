@@ -177,7 +177,7 @@ First-time callers, area 702-727-1222.
 [00:15:55] Linda Moulton Howe:  
 That's finally out. I think that more than one person off the record has been coming forth to me and to others saying this footage is real.
 
-So I think we should hold the door open. That the biggest irony of all time that we're being introduced to a non-human intelligence through autopsy footage in old nineteen forties film.
+So I think we should hold the door open. That the biggest irony of all time that we're being introduced to a non-human intelligence through autopsy footage in old 1940s film.
 
 [00:16:21] Art Bell:  
 All right, Linda, we're way short on time, so give everybody your contact information.
@@ -1171,7 +1171,7 @@ Yeah. Just doomsday. There's been doomsday prophets from you know for five thous
 Well, he is not saying that they're absolute, so I doubt that you would get that from him. Although he did give us a date, Doctor, you said in '96 to '98.
 
 [01:38:16] Chet Snow:  
-That's correct. As far as these were the visions that were given that I had 12, 15 years ago, whenever that was in 1983 and '84. I also had them out the mid nineteen nineties and seeing the great weather changes and the weather going to the extremes. The main talk of political things had to do with the Yugoslavian civil war. I also saw some things having to do with what I was calling the Soviet Union that don't seem to be taking place. So I think that in any case, these scenarios are being seen by more than one person. None of it is a hundred percent accurate. I would be, you know, the last person to say that it is written in stone or in concrete. My whole work for twelve years has been to help people, in my opinion, in the way that I can do it, to begin to change their lives individually, to work better for them, and by doing that, hopefully, I feel add some light to a situation which, regardless of whether we talk about it or not, is something that's happening.
+That's correct. As far as these were the visions that were given that I had 12, 15 years ago, whenever that was in 1983 and '84. I also had them out the mid 1990s and seeing the great weather changes and the weather going to the extremes. The main talk of political things had to do with the Yugoslavian civil war. I also saw some things having to do with what I was calling the Soviet Union that don't seem to be taking place. So I think that in any case, these scenarios are being seen by more than one person. None of it is a hundred percent accurate. I would be, you know, the last person to say that it is written in stone or in concrete. My whole work for twelve years has been to help people, in my opinion, in the way that I can do it, to begin to change their lives individually, to work better for them, and by doing that, hopefully, I feel add some light to a situation which, regardless of whether we talk about it or not, is something that's happening.
 
 [01:39:18] Art Bell:  
 Well, consistent with my theme tonight, somebody sent me a bumper sticker that I really love by fax: "Due to present economic difficulties, the light at the end of the tunnel has been turned off." All right, all right. East of the Rockies, you're on the air with Doctor Chet Snow. Hello.

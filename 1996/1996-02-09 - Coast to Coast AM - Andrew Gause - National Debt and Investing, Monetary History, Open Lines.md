@@ -3064,7 +3064,7 @@ How are you doing? This is Steve from San Diego.
 Steve, yes, Steve.
 
 [02:58:17] Caller 39 (Steve):  
-Yes, I just had a quick question. If you had your choice, I think you might have a caller call you up earlier tonight. If you had a choice to talk to. a certain person. That certain person, for me, would be God or Jesus.
+Yes, I just had a quick question. If you had your choice, I think you might have a caller call you up earlier tonight. If you had a choice to talk to a certain person. That certain person, for me, would be God or Jesus.
 
 [02:58:37] Art Bell:  
 What would you? All right, fine. Suppose God was there.

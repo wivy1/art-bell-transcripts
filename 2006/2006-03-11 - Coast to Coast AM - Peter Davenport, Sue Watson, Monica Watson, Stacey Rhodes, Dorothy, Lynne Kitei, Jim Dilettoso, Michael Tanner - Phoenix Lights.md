@@ -2148,7 +2148,7 @@ The telephone number, the National UFO Reporting Center hotline number, is area 
 Very quickly.
 
 [02:34:56] Peter Davenport:  
-Anybody who is in Arizona on the thirteenth of March, nineteen ninety seven, if they saw those things, please submit a report.
+Anybody who is in Arizona on the 13th of March, 1997, if they saw those things, please submit a report.
 
 [02:35:04] Art Bell:  
 All right, buddy. We're out of time. Thank you so very much, and good night.

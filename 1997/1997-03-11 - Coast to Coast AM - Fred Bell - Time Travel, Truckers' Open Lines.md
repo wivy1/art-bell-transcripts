@@ -2341,7 +2341,7 @@ Oh,
 Really? Yeah, it's hard. You know, you get two radio stations in the same town, and they both want it, and you get into this war. It's pretty ugly.
 
 [02:09:40] Caller 16:  
-Well, stop me if I'm treading on dangerous ground here, but. the big broadcaster here in Cincinnati, Jacor,
+Well, stop me if I'm treading on dangerous ground here, but the big broadcaster here in Cincinnati, Jacor,
 
 [02:09:49] Art Bell:  
 Yes, is

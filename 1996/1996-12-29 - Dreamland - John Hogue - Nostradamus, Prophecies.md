@@ -824,7 +824,7 @@ The Great King of the what is he called? Angoumois. The Mongol, yes, from the sk
 No. the The correct translation is in 1999, seven months, the Great King of Terror will descend from skies and resurrect the Great Mongol, or another way of saying it, the Great Genghis Khan. Before and after Mars rules happily. Mars here is used as an astrological metaphor. He often Nostradamus uses that, and before and after means can mean several things. It's a bit cryptic. Mars has two aspects in predictive astrology. One is war, the other is initiating new adventures. Is the Magus the high priest of transformation? So, it's almost like he's leaving us the either or. Which one do we want to choose? I mean, a lot of people think that the war of the Antichrist that Nostradamus talks about, including I believed it, began in 1973 and would end in 1999. It may very well be that July 1999 is the beginning of the war of the third Antichrist, and it doesn't end until 2026. Ah,
 
 [01:26:08] Caller 13:  
-John. After wormwood in the Bible, it talks of locusts with things in their tails coming and. pestering man for 42 months. I was wondering if this went along with that prophecy.
+John. After wormwood in the Bible, it talks of locusts with things in their tails coming and pestering man for 42 months. I was wondering if this went along with that prophecy.
 
 [01:26:21] John Hogue:  
 Well, wormwood in Ukrainian means Chernobyl, and it's actually I commented on it is one of the seven final plagues. The Chernobyl radiation was probably one fulfilled that that prophecy might have been fulfilled. Now, many prophets, especially Nostradamus and the Bible prophets, use animals perhaps to describe machines.

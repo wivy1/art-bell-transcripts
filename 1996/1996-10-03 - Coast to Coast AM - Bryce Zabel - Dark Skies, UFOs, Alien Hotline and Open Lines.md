@@ -3539,7 +3539,7 @@ All right, take care of there in your big truck in Texas. On my alien line, you'
 Hello.
 
 [03:01:29] Art Bell:  
-Hello. are you an alien?
+Hello. Are you an alien?
 
 [03:01:31] Caller 47 (Purvis):  
 Yes.

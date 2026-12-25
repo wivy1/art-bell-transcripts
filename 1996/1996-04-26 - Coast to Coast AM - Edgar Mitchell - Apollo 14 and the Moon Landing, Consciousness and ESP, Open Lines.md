@@ -1988,7 +1988,7 @@ Well, I happen to be one of them too.
 You do,
 
 [02:31:38] Edgar Mitchell:  
-And that's exactly the sort of model I describe in my book that. this is an interactive, self-organizing system that we're talking about, and you push on it here, and the effect comes out over there in ways we don't really quite understand yet.
+And that's exactly the sort of model I describe in my book that this is an interactive, self-organizing system that we're talking about, and you push on it here, and the effect comes out over there in ways we don't really quite understand yet.
 
 And that's precisely what we must do: is to take responsibility for and understand the consequences of our behaviors, because we're doing some things that are quite reminiscent of the lemmings rushing toward the sea.
 
@@ -2040,7 +2040,7 @@ Good, doctor. Hold on. His writing is entitled "The Way of the Explorer," and he
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:37:28] Art Bell:  
-Here again, I am. My guest is Apollo fourteen astronaut Dr. Edgar Mitchell. He'll be right back.  Neil Armstrong at the White House, July twentieth, nineteen ninety four. There are great, quote, “There are great ideas undiscovered. Breakthroughs available to those who can remove one of truth's protective layers. There are places to go beyond belief.” That, Doctor was what Neil Armstrong said, and that part of the line, to those who can remove one of truth's protective layers, seems awfully suggestive.
+Here again, I am. My guest is Apollo fourteen astronaut Dr. Edgar Mitchell. He'll be right back.  Neil Armstrong at the White House, July 20th, 1994. There are great, quote, “There are great ideas undiscovered. Breakthroughs available to those who can remove one of truth's protective layers. There are places to go beyond belief.” That, Doctor was what Neil Armstrong said, and that part of the line, to those who can remove one of truth's protective layers, seems awfully suggestive.
 
 [02:40:27] Edgar Mitchell:  
 Yeah, we do have a way. The way we organize information in our mind brain, we have a way of protecting ourselves from shocking ideas, and if we want to be ultra ultra cautious, We just let shocking new ideas kind of float over our heads and we don't buy into them.

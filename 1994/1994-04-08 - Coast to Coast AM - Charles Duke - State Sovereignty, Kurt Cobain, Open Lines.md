@@ -750,7 +750,7 @@ And you mentioned just a couple minutes ago some sort of a primal feeling when t
 Well, we have cause to to feel that way, and and I'm really happy that it's helping you as it has helped us.
 
 [01:12:04] Caller 7:  
-A couple questions, though, and this is a fear that, and I've been doing some research over the past year, and we started a little nonprofit group called the Tenth Amendment Foundation, as a matter of fact. But in our in our research, it seems to me that that you may be, and I'm afraid you might be, underestimating the Supreme Court, and the roadblock it'll be to this because they, since as you know, since about thirty seven, nineteen thirty seven, have been the leader in infiltration of federal powers into states and individuals.
+A couple questions, though, and this is a fear that, and I've been doing some research over the past year, and we started a little nonprofit group called the Tenth Amendment Foundation, as a matter of fact. But in our in our research, it seems to me that that you may be, and I'm afraid you might be, underestimating the Supreme Court, and the roadblock it'll be to this because they, since as you know, since about '37, 1937, have been the leader in infiltration of federal powers into states and individuals.
 
 [01:12:34] Unknown Speaker 1:  
 Right.
@@ -1285,7 +1285,7 @@ Regarding the constitutional issues with the Supreme Court.
 Yes.
 
 [01:45:16] Caller 16:  
-There was a Supreme Court case in nineteen ninety two, and Sandra Day O'Connor read the opinion, and in that she ruled in favor of sovereignty of the states. And the Supreme Court, it was a case called New York versus the United States.
+There was a Supreme Court case in 1992, and Sandra Day O'Connor read the opinion, and in that she ruled in favor of sovereignty of the states. And the Supreme Court, it was a case called New York versus the United States.
 
 [01:45:28] Art Bell:  
 Right.
@@ -2410,7 +2410,7 @@ Oh, is this Art?
 Yes, it is.
 
 [02:41:53] Caller 33:  
-I just wanted to comment on the the singer. that killed himself.
+I just wanted to comment on the the singer that killed himself.
 
 [02:42:02] Art Bell:  
 Yes.

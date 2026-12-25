@@ -2345,7 +2345,7 @@ By Robert Heinlein.
 Yes.
 
 [02:53:13] Caller 22 (Bob):  
-And I was wondering if. they were visionaries, I guess, in terms of those theories, or whether those theories have been around for much longer, and they're just now starting to get the notoriety, I guess, that they're getting.
+And I was wondering if they were visionaries, I guess, in terms of those theories, or whether those theories have been around for much longer, and they're just now starting to get the notoriety, I guess, that they're getting.
 
 [02:53:28] Art Bell:  
 Wow, that's some question. How do you figure I'm qualified to answer that?

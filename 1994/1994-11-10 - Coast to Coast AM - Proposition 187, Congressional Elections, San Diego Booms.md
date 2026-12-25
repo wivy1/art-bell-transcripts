@@ -2600,7 +2600,7 @@ And I just wanted to clarify the callers had mentioned about these $10, $20 bill
 Yes.
 
 [02:31:32] Caller 44:  
-Huh. Well, I'd heard about this before, but it also was brought up on the Rush Limbaugh show a couple weeks ago, where one of some, either Jack Kemp or Bill Bennett, one of those, showed him these bills and actually cut the bill apart. Ever since nineteen, I think it's nineteen ninety one, they
+Huh. Well, I'd heard about this before, but it also was brought up on the Rush Limbaugh show a couple weeks ago, where one of some, either Jack Kemp or Bill Bennett, one of those, showed him these bills and actually cut the bill apart. Ever since nineteen, I think it's 1991, they
 
 [02:31:51] Art Bell:  
 well, they've got a metal thread in them.

@@ -410,7 +410,7 @@ Absolutely.
 Let's hear it one more time.
 
 [00:41:35] Patrick Burns (recording):  
-Okay. Final EVP session of the evening, starting at 10:07 p.m. on October fourth, 2014. We are standing outside 432 Abercorn on Calhoun Square.
+Okay. Final EVP session of the evening, starting at 10:07 p.m. on October 4th, 2014. We are standing outside 432 Abercorn on Calhoun Square.
 
 [00:42:00] Art Bell:  
 Wow. Yeah, clearly a child. Clearly a child trying to reach mommy from not right next to her and not lost. That sounds like a child from the other side. Sure enough,
@@ -806,7 +806,7 @@ All right. Another.
 All right. This one, this one's fresh off the old BlackBerry. This was recorded on the first of August, this year, on my tour, and we've got something calling me out by name. Give me a listen here.
 
 [01:08:05] Patrick Burns (recording):  
-The first of August, 2015, Calhoun Square, overlooking 432 Abercorn.
+The 1st of August, 2015, Calhoun Square, overlooking 432 Abercorn.
 
 [01:08:15] Art Bell:  
 Patrick, that called out very quickly. That was very fast. Not the way a person would say the name Patrick at all. Hit us with that again, please. Listen how quick it is.
@@ -815,7 +815,7 @@ Patrick, that called out very quickly. That was very fast. Not the way a person 
 Yes, and I loop it three times. It didn't say my name three times. I looped it.
 
 [01:08:31] Patrick Burns (recording):  
-First of August, 2015, Calhoun Square, overlooking 432 Abercorn.
+1st of August, 2015, Calhoun Square, overlooking 432 Abercorn.
 
 [01:08:39] Art Bell:  
 Ooh, that's weird. Okay. When you find something like that, which personally calls your name, how does that make you feel?

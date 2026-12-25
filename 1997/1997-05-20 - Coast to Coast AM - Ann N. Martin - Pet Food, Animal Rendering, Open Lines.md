@@ -2065,7 +2065,7 @@ But it wasn't until the KSFO interview that they actually brought up the pet foo
 Well, it's an amazing story, and you may have you know just about anything's on the net. And I guess now the word is beginning to get out a little bit. But I've never heard on a national show of any sort any discussion of this before.
 
 [02:15:05] Caller 21 (Joe):  
-Yeah, nor had I told the KSFO. And also, people should ought to look into the legislation regarding. labeling of recombinant bovine growth hormone and kind of the politics around that, it's pretty mind blowing. 10% increase in dairy output, but then they got to put them on drugs to keep them from getting infected udders and stuff. And also on the birders, the birds getting eaten by cats. It's actually a big issue amongst bird fanatics. I guess are kind of crying out that people should restrain their cats. I don't know. I don't know how much I agree with that. I like cats. I think they're good for rodent control if you don't feed them a bunch of cats and roadkill all day. They'll actually eat your. You know, actually do a job in the yard or whatever.
+Yeah, nor had I told the KSFO. And also, people should ought to look into the legislation regarding labeling of recombinant bovine growth hormone and kind of the politics around that, it's pretty mind blowing. 10% increase in dairy output, but then they got to put them on drugs to keep them from getting infected udders and stuff. And also on the birders, the birds getting eaten by cats. It's actually a big issue amongst bird fanatics. I guess are kind of crying out that people should restrain their cats. I don't know. I don't know how much I agree with that. I like cats. I think they're good for rodent control if you don't feed them a bunch of cats and roadkill all day. They'll actually eat your. You know, actually do a job in the yard or whatever.
 
 [02:15:48] Art Bell:  
 All right. Would I guess one question would be: Would a cat, as a normal circumstance, go and eat a cat that had been killed on the road. I think the answer is no.
@@ -2380,7 +2380,7 @@ Right, right now it's limited to cats, but once
 We dogs whatever.
 
 [02:31:44] Caller 26:  
-Once we take the. step of condoning it or approving it, in one form or another, then we set ourselves up for that.
+Once we take the step of condoning it or approving it, in one form or another, then we set ourselves up for that.
 
 [02:31:55] Art Bell:  
 All right. Look, here's another. Here, let me give you another example. All right. In the same category. Mm. Incest.

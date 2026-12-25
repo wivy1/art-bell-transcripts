@@ -230,7 +230,7 @@ When the Japanese housewife figures this out, which I think will happen, probabl
 This is July first, now?
 
 [00:24:04] Gary North:  
-No, no, it's early. This is kind of this is April Fool's Day. That will be on April first of '99. Now, forty four other states roll over in this country on July first.
+No, no, it's early. This is kind of this is April Fool's Day. That will be on April 1st of '99. Now, forty four other states roll over in this country on July first.
 
 [00:24:16] Art Bell:  
 Now you're being heard right now all over Canada, coast to coast in Canada, is probably most of the Canadians up or listening. You're saying that their nightmare begins April first.

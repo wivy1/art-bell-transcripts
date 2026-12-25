@@ -542,7 +542,7 @@ For one thing, the technical quality usually will not be as good.
 Ah.
 
 [00:32:51] Harry Helms:  
-You will often not hear any commercials. You will never hear call letters used or anything that. a conventional broadcaster will use.
+You will often not hear any commercials. You will never hear call letters used or anything that a conventional broadcaster will use.
 
 For example, we have one pirate right now on 1650 here in Las Vegas.
 

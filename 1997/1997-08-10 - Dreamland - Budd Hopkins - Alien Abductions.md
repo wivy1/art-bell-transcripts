@@ -29,7 +29,7 @@ That's what it was. It's something big and black. Well, it's probably a bear. We
 How did it move?
 
 [00:07:07] Steve Goodbread (recording):  
-More or less side to side. It wasn't. I couldn't see it really take steps and walk, but it was moving back and forth through the bushes. There was a little bit of a clearing where you could kind of make out   something a little bit, but most of the time it was behind enough bushes where I couldn't see the whole thing.
+More or less side to side. It wasn't. I couldn't see it really take steps and walk, but it was moving back and forth through the bushes. There was a little bit of a clearing where you could kind of make out something a little bit, but most of the time it was behind enough bushes where I couldn't see the whole thing.
 
 [00:07:25] Linda Moulton Howe (recording):  
 And how long was it in view?

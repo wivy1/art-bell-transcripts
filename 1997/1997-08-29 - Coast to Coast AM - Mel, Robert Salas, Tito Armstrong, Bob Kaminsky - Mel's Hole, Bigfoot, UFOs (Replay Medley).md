@@ -3143,7 +3143,7 @@ Fine. All right. The event that we're talking about now occurred where in that t
 Oh, it occurred in March. March 16th, actually, 1967.
 
 [02:48:00] Art Bell:  
-March sixteenth, nineteen sixty-seven. Right. All right. What exactly happened? Were you in the middle of a shift, or where were you?
+March 16th, 1967. Right. All right. What exactly happened? Were you in the middle of a shift, or where were you?
 
 [02:48:08] Robert Salas:  
 Right. This was toward the end of our shift in the morning, and I got one one call first from my topside guards that he'd seen UFOs or lights, very strange lights, up above the launch control facility there, and others had seen them, and they'd been watching them for a while.

@@ -373,7 +373,7 @@ Yes.
 Okay.
 
 [00:38:08] Caller 10 (Karen):  
-And peace will end up sort of breaking out. It's going to be ugly for a while, but. things will then start settling down.
+And peace will end up sort of breaking out. It's going to be ugly for a while, but things will then start settling down.
 
 [00:38:18] Art Bell:  
 Do you think that the United States will withdraw troops, or do you think? I mean, they're considering what to do right now, and we can even put-we could, for example, put more troops into Iraq. That's one option, and the other would be a sort of a phased withdrawal.

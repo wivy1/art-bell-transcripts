@@ -563,7 +563,7 @@ Children,
 Yes,
 
 [00:51:30] Malachi Martin:  
-Parents, of lovers, love of your country, but the desecration of human love, and it, it, they, they, if only some people could realize how contemptuous the demon is. of our human love making, whether it's parents and our lovers or whatever married people.
+Parents, of lovers, love of your country, but the desecration of human love, and it, it, they, they, if only some people could realize how contemptuous the demon is of our human love making, whether it's parents and our lovers or whatever married people.
 
 [00:51:53] Art Bell:  
 Well, in in most depictions on the silver screen of contempt for love, they they as there was in The Exorcist, there there's just horribly degrading demonstrations of physical disregard for the human sexual act or sexuality. Period.

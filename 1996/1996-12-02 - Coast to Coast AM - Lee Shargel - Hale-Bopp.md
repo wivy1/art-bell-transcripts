@@ -754,7 +754,7 @@ I'd like to know what a neutron pulse is and exactly what it will do.
 All right. Good question. What is a neutron pulse and what will it do?
 
 [00:38:57] Lee Shargel:  
-A neutron pulse is the. result of an exploding supernova or the destruction of a star, a neutron star? The pulse is the radiation that emanates from the destruction of the star, and it emanates throughout space.
+A neutron pulse is the result of an exploding supernova or the destruction of a star, a neutron star? The pulse is the radiation that emanates from the destruction of the star, and it emanates throughout space.
 
 [00:39:14] Art Bell:  
 Kind of, kind of like a rock thrown in the middle of a pond. Does that help you, caller?

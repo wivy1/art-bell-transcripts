@@ -572,7 +572,7 @@ And my particular thing was, I thought if I lost my eyesight, I wouldn't want to
 No, it doesn't. It sounds realistic.
 
 [00:55:31] Joel Rothschild:  
-That's what life was like at that time. June first, nineteen ninety four, eleven o'clock in the afternoon. I go over Albert's house and I find his dead body. He took the drugs without calling me.
+That's what life was like at that time. June 1st, 1994, eleven o'clock in the afternoon. I go over Albert's house and I find his dead body. He took the drugs without calling me.
 
 [00:55:44] Art Bell:  
 Oh God.

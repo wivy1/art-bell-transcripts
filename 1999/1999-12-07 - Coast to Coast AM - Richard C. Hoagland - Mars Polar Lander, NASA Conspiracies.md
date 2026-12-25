@@ -1652,7 +1652,7 @@ Art, would you like to know the date that the Joint Chiefs signed the order? The
 What was the date?
 
 [02:06:31] Richard C. Hoagland:  
-July twentieth of nineteen forty-five.
+July 20th of 1945.
 
 [02:06:35] Caller 5:  
 Okay. Now here's what I just want to read this real quick. All right, he won the Nobel Prize for that. Right. And as as later it says, he later resigned his master because of disagreements with the fellows. There had been a bitter dispute in the college ever since a group of young fellows, returning after the war, voted many of the old fellows out of the college offices. This also happened with another Nobel Prize winner, Nevill Mott, Sir Nevill Mott. Do you know anything about that? Who these people were that caused caused him to resign?

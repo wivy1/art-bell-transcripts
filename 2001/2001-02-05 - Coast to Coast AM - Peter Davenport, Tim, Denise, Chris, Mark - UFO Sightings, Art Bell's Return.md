@@ -1746,7 +1746,7 @@ Oh yes.
 This is a report that came to us just before the program. I had time to transcribe it to a fresh tape. This is what allegedly, while we're on the subject of trans of triangles, allegedly was seen near Pittsboro, North Carolina, tonight. Here we go.
 
 [02:55:33] Unknown Speaker 4 (recording):  
-I was heading south on Jones Ferry Road from Chapel Hill, North Carolina, toward you know my home. The date is the fifth of February, 2001. What I saw was a triangle-shaped wedge. On the left rear corner was a bright blue light. On the right rear corner of it was a bright white light. There was no other light in the front. This thing was up above about treetop level near my truck, flying next to me, and then it made a hard 90-degree turn just before a church that I come past on Jones Ferry Road, and just disappeared off into the sky. No sound.
+I was heading south on Jones Ferry Road from Chapel Hill, North Carolina, toward you know my home. The date is the 5th of February, 2001. What I saw was a triangle-shaped wedge. On the left rear corner was a bright blue light. On the right rear corner of it was a bright white light. There was no other light in the front. This thing was up above about treetop level near my truck, flying next to me, and then it made a hard 90-degree turn just before a church that I come past on Jones Ferry Road, and just disappeared off into the sky. No sound.
 
 [02:56:17] Peter Davenport (recording):  
 How long did you watch it, please?

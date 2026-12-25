@@ -305,7 +305,7 @@ I'll tell you what. I'll fax you a copy of this letter on their letterhead signe
 All right.
 
 [00:45:39] John Velez:  
-I'm going to let me read this to you on the air, if you'll allow me, please. This letter is dated October nineteenth, nineteen ninety five of last year, I had written a letter to them complaining about their choice of title because I I thought they were sensationalizing the topic and setting a tone that didn't you know just didn't engender open mindedness or seriousness. And also, again in writing, requesting that they do all these tests. This is the response letter I got, dear John. Thank you for your thoughtful fax of last week. As far as the title for our Nova program,
+I'm going to let me read this to you on the air, if you'll allow me, please. This letter is dated October 19th, 1995 of last year, I had written a letter to them complaining about their choice of title because I I thought they were sensationalizing the topic and setting a tone that didn't you know just didn't engender open mindedness or seriousness. And also, again in writing, requesting that they do all these tests. This is the response letter I got, dear John. Thank you for your thoughtful fax of last week. As far as the title for our Nova program,
 
 [00:46:13] Art Bell:  
 Okay, hold on, hold on, everybody, hold on a moment. We had a big tone there. I'm sorry. That's right. Please begin again, John.
@@ -572,7 +572,7 @@ And and is that the most probable agenda? Do you suppose, Budd?
 Well, I think that there's a double agenda for the program. One is to suppress evidence all over the place and misrepresent the nature of the phenomenon so it seems like a silly thing that can be easily explained away rather than the deeply complex phenomenon it really is with all of its attendant supportive evidence. All of that has been totally misrepresented in the most scientifically dishonest, unethical way possible. And of course, the corollary is to discourage credentialed people in the scientific areas from ever coming forward and talking about their own personal experiences.
 
 [01:14:47] Art Bell:  
-And let's look at the possible political agenda here. Traditionally, PBS has been funded through donation and by taxpayer dollars. Now, their budget has been under some. pressure, to put it mildly, and I wonder if they are under pressure to produce ratings to justify their existence.
+And let's look at the possible political agenda here. Traditionally, PBS has been funded through donation and by taxpayer dollars. Now, their budget has been under some pressure, to put it mildly, and I wonder if they are under pressure to produce ratings to justify their existence.
 
 [01:15:10] Budd Hopkins:  
 I think that might be highly possible, and I caution everyone listening when they are next asked to support public broadcasting to understand that, because we are asked on these programs all the time to help fund them, and of course I have enormous respect for public broadcasting, But when such a travesty of a scientific program is foisted upon the American people on such a crucial issue, is this something that we should wholeheartedly support? I'm not so sure.
@@ -805,7 +805,7 @@ I haven't followed his specific predictions all that well.
 Okay,
 
 [01:32:27] Charles Watson:  
-I've been so busy. I mean, nineteen ninety five was the most productive year for large magnitude earthquakes of magnitude six or greater. There were a hundred and ninety two.
+I've been so busy. I mean, 1995 was the most productive year for large magnitude earthquakes of magnitude six or greater. There were a hundred and ninety two.
 
 [01:32:40] Art Bell:  
 Good lord!
@@ -817,7 +817,7 @@ Yeah.
 Can you put that in perspective by looking at prior years?
 
 [01:32:45] Charles Watson:  
-Yeah, the last year that had anything close was nineteen sixty five, and it had a hundred and sixty four. And so this was an enormous jump in the amount of large magnitude earthquake.
+Yeah, the last year that had anything close was 1965, and it had a hundred and sixty four. And so this was an enormous jump in the amount of large magnitude earthquake.
 
 [01:32:59] Art Bell:  
 Well, another thing, Charles. In 1995, I watched these like a march of something or another. I don't know what, and I would call it to the attention of my audience. I would use the word quickening. Something's quickening here. We are having more earthquakes, and I would inevitably get back to saying, " Oh no, we're not. These we're just paying more attention to them. They're in the media more. We're not having more earthquakes. They've been occurring since time began. There are no more earthquakes now than there ever have been. That's not true.
@@ -937,7 +937,7 @@ It's called. It was called the. It's the Long Valley Caldera. It's an active vol
 So what would let me stop you and ask you? Right, if this event that occurred seven hundred thousand years ago, mind blowing time, were to occur today, what would that do?
 
 [01:41:08] Charles Watson:  
-It would. It would. It would disrupt disrupt life, as you know, at that area. It would. It would be a major volcanic eruption, like what you saw down at Pinatubo, down in the Philippines, back there in whatever year that was, the nineteen nineties.
+It would. It would. It would disrupt disrupt life, as you know, at that area. It would. It would be a major volcanic eruption, like what you saw down at Pinatubo, down in the Philippines, back there in whatever year that was, the 1990s.
 
 [01:41:29] Art Bell:  
 Yeah, is such an event possible?
@@ -1110,7 +1110,7 @@ Twenty seven.
 Twenty seven newspapers.
 
 [01:54:31] Charles Watson:  
-Right. And that's we have the individual seismic watch graphic, which is a local epicenter map for that region showing the seismic activity. Now we can put notable events or. historic stuff or terms and things like that.
+Right. And that's we have the individual seismic watch graphic, which is a local epicenter map for that region showing the seismic activity. Now we can put notable events or historic stuff or terms and things like that.
 
 [01:54:48] Art Bell:  
 Without mentioning any specific newspapers or people, do they come to you and say, Look, Charles, you've got to tone this stuff down. You're going to scare people?

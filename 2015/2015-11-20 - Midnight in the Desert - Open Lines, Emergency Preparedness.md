@@ -1846,7 +1846,7 @@ And you know, I think if you've been a ham forever and ever, like I have, back i
 Yes,
 
 [01:58:58] Caller 24:  
-I've helped out after a disaster. We have the tornadoes here in Oklahoma City area, and after the May third, nineteen ninety nine tornadoes, I spent a couple of weeks helping the Red Cross do radio communication. Huh. But we, you know, we just we think about you know what would I do to get up an antenna? What band would I need an antenna up for?
+I've helped out after a disaster. We have the tornadoes here in Oklahoma City area, and after the May 3rd, 1999 tornadoes, I spent a couple of weeks helping the Red Cross do radio communication. Huh. But we, you know, we just we think about you know what would I do to get up an antenna? What band would I need an antenna up for?
 
 [01:59:23] Art Bell:  
 Oh,

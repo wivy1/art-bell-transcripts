@@ -1909,7 +1909,7 @@ And simultaneously, unbeknownst to me, there was another man who worked for the 
 Yes.
 
 [01:55:25] Caller 43 (Dolores):  
-He was murdered. I started getting strange calls and visitors. Yes. And the police came into my house in in April of nineteen eighty-five, and they confiscated every written scrap of paper they could find in my house.
+He was murdered. I started getting strange calls and visitors. Yes. And the police came into my house in in April of 1985, and they confiscated every written scrap of paper they could find in my house.
 
 [01:55:41] Art Bell:  
 Oh my gosh.

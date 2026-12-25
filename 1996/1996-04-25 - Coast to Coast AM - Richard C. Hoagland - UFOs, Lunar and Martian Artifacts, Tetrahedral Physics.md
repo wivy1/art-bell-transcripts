@@ -495,7 +495,7 @@ That we can't see.
 Right.
 
 [00:48:47] Richard C. Hoagland:  
-And the president of the United States, the night that Clementine departed for the moon, happened to be giving that night, January twenty-fifth, nineteen ninety-four, an address to the nation, the State of the Union, from the well of the House of Representatives in Washington D.C. I
+And the president of the United States, the night that Clementine departed for the moon, happened to be giving that night, January 25th, 1994, an address to the nation, the State of the Union, from the well of the House of Representatives in Washington D.C. I
 
 [00:49:02] Art Bell:  
 Recall.

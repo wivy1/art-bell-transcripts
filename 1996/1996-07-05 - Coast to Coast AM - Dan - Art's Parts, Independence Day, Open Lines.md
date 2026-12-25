@@ -169,7 +169,7 @@ Oh, I know where it is. That's KSMA. Oh
 Yeah.
 
 [00:31:21] Art Bell:  
-Yes, indeed. All right. well, how old are you?
+Yes, indeed. All right. Well, how old are you?
 
 [00:31:24] Caller 3 (Don):  
 I'm 26.
@@ -2273,7 +2273,7 @@ You certainly may.
 As a tiger flick, that's going to be awful hard to compete with.
 
 [02:24:49] Caller 30 (Dave):  
-It was exciting, a little bit disappointing in a couple areas. One is the references to Roswell said it happened in the mid fifties, and we all know it was July seventh, nineteen forty-seven.
+It was exciting, a little bit disappointing in a couple areas. One is the references to Roswell said it happened in the mid fifties, and we all know it was July 7th, 1947.
 
 [02:25:01] Art Bell:  
 Yeah, we do.

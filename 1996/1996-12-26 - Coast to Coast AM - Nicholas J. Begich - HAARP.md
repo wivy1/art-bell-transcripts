@@ -1013,7 +1013,7 @@ I'm calling from Salem, Oregon.
 Yes, ma'am.
 
 [02:33:42] Caller 10 (Charlotte):  
-This is Charlotte, and. wondering, Dr. Begich, did there was there a specific time that they began testing this particular system in Alaska? A certain year, or was it something that's just been recent?
+This is Charlotte, and wondering, Dr. Begich, did there was there a specific time that they began testing this particular system in Alaska? A certain year, or was it something that's just been recent?
 
 [02:33:59] Art Bell:  
 Well, that's a good question. Let's get the whole timeline. When did they first begin testing, Doctor? And what lay what's lying ahead?

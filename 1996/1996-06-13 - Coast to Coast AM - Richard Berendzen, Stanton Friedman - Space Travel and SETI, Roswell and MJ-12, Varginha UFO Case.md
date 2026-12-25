@@ -1333,7 +1333,7 @@ Eighth Air Force was part of the Strategic Air Command. A nice clear chain here.
 He
 
 [02:08:40] Stanton Friedman:  
-Set up the Air Force's search and rescue team. I spent time with him at his home before he died. When he tells you that he got a call from the acting head of the Strategic Air Command, telling him on July eighth, nineteen forty seven, to cover up this story, to send some of that wreckage up here when it gets there with one of your Colonel Couriers, and never to talk about it again. That's an order. Do I need to put it in writing? And Debose says, No, sir.
+Set up the Air Force's search and rescue team. I spent time with him at his home before he died. When he tells you that he got a call from the acting head of the Strategic Air Command, telling him on July 8th, 1947, to cover up this story, to send some of that wreckage up here when it gets there with one of your Colonel Couriers, and never to talk about it again. That's an order. Do I need to put it in writing? And Debose says, No, sir.
 
 [02:09:14] Art Bell:  
 Well,
@@ -1387,7 +1387,7 @@ Okay, it is a good newspaper, and the people there have been most cooperative. B
 Sure.
 
 [02:13:11] Stanton Friedman:  
-In the Los Angeles Herald Express, full width headline: Army finds flying saucer. It was all over the place in evening papers. And I stress the evening because of the timing of the press release, July eighth, nineteen forty seven. The cover story went out five hours later from Fort Worth, Texas, from General Ramy. Next day's papers said, Ramy empties Roswell saucer, and that was the end until I got involved more than thirty years later. So, Major Marcel never sought attention. He talked to people who contacted him. I gave his name and number to several media people, did some television interviews, all that sort of thing, but he did not seek attention. And a noisy negativeist in England said Major Marcel sold his story to the National Enquirer,
+In the Los Angeles Herald Express, full width headline: Army finds flying saucer. It was all over the place in evening papers. And I stress the evening because of the timing of the press release, July 8th, 1947. The cover story went out five hours later from Fort Worth, Texas, from General Ramy. Next day's papers said, Ramy empties Roswell saucer, and that was the end until I got involved more than thirty years later. So, Major Marcel never sought attention. He talked to people who contacted him. I gave his name and number to several media people, did some television interviews, all that sort of thing, but he did not seek attention. And a noisy negativeist in England said Major Marcel sold his story to the National Enquirer,
 
 [02:14:02] Stanton Friedman:  
 Which is hogwash! There was an article in the Enquirer, 1980, after Bill Moore and I had talked to over 60 people, the Air Force, the villain in the piece, if you will, which has been playing hardball about Roswell the last couple of years after totally ignoring it for 40 some years, tells us that the story came to light when a tabloid, the National Enquirer, carried an article saying that Major Marcel was claiming that he recovered wreckage of a flying saucer in 1947. Also Also in 1978, a UFO researcher, Stanton Friedman, they can't say nuclear physicist,

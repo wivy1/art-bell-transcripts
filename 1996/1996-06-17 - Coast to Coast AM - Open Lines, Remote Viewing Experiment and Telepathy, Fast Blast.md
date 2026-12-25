@@ -1933,7 +1933,7 @@ Hello.
 I'm a totally blind fan of your show.
 
 [01:40:55] Art Bell:  
-Yes, sir. totally blind, huh?
+Yes, sir. Totally blind, huh?
 
 [01:40:57] Caller 31:  
 Yep.
@@ -2973,7 +2973,7 @@ No, no, no, no, no. We're not taking those during Fast Blast. East of the Rockie
 Clinton, divorce Hillary, marry Princess Di. Art. what's your date of birth, your time of birth, and where were you born?
 
 [02:18:50] Art Bell:  
-I was born on Camp Lejeune in North Carolina. I was born at twelve fifty, twelve fifty three, I think, in the afternoon, June seventeenth, nineteen forty five. West of the Rockies, you're on the air.
+I was born on Camp Lejeune in North Carolina. I was born at twelve fifty, twelve fifty three, I think, in the afternoon, June 17th, 1945. West of the Rockies, you're on the air.
 
 [02:19:03] Caller 69:  
 I got two quick comments. I'm calling from Alaska, and KE and I is no longer on the water. They moved into the Diamond Center. And number two, anybody but Clinton in '96.

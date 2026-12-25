@@ -1955,7 +1955,7 @@ Well, it's true. It is true. It does.
 Yeah. That's how they get 98% efficiencies.
 
 [01:25:13] Art Bell:  
-Ah, you're absolutely right about that. you're absolutely right about that.
+Ah, you're absolutely right about that. You're absolutely right about that.
 
 [01:25:17] Preston Nichols:  
 You'll find I do know radio and electronics.

@@ -2879,7 +2879,7 @@ And he talks about that comparison with the U.S. and the homicide rate with Grea
 Right.
 
 [02:57:31] Caller 43:  
-And also, he mentioned that Great Britain has a lower murder rate with knives and a lower murder rate with hands and feet. And which is an interesting point because. you don't hear anyone saying how Great Britain's murder rate with hands and feet and with knives is lower because people in Great Britain have fewer hands and feet than Americans.
+And also, he mentioned that Great Britain has a lower murder rate with knives and a lower murder rate with hands and feet. And which is an interesting point because you don't hear anyone saying how Great Britain's murder rate with hands and feet and with knives is lower because people in Great Britain have fewer hands and feet than Americans.
 
 [02:57:58] Art Bell:  
 How many steak knife murders do you think there were? Versus, say, blunt instrument murders.

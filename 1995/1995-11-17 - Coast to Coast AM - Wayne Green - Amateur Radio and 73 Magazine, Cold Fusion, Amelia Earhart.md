@@ -26,7 +26,7 @@ Just fine. How are you this morning?
 I thought I'd stick one in you right here at the beginning, sort of set the tone. A man who has always followed the lawful orders of the ARRL. A lot of people don't know what I'm doing to you here. He's actually the. Are you the publisher, owner of Seventy Three, or just a publisher? What's the deal?
 
 [00:01:58] Wayne Green:  
-Yeah, I'm the editor and publisher of Seventy Three Magazine, which I started in nineteen sixty.
+Yeah, I'm the editor and publisher of Seventy Three Magazine, which I started in 1960.
 
 [00:02:05] Art Bell:  
 Why did you do that, by the way? What was the? What got you going to publish 73, a ham magazine? Why?
@@ -68,7 +68,7 @@ No, my Porsche car.
 Oh, those kind of toys.
 
 [00:04:11] Wayne Green:  
-And an airplane and a boat. And got enough money together to put out the first issue of 73 magazine in October nineteen or September nineteen sixty.
+And an airplane and a boat. And got enough money together to put out the first issue of 73 magazine in October nineteen or September 1960.
 
 [00:04:23] Art Bell:  
 So you did a big roll of the dice.
@@ -473,7 +473,7 @@ And they will not, you will not be able to operate on voice on anything but 160 
 Right.
 
 [00:30:19] Wayne Green:  
-Well, the amateur world responded by tens of thousands of hams saying, "I can't go down and take a new test. I've forgotten everything I knew, and that means I'm going to have to learn the code again." And so, tens of thousands of them put their equipment up for sale for 10¢ on the dollar. The result was that within one year, over eighty-five percent of the ham distributors in the country, the radio stores went out of business. We had when I started 73 magazine in nineteen sixty. I had over eight hundred and fifty amateur radio stores carrying it on their counters. This hit in nineteen sixty three. By nineteen sixty four, I was down to one hundred and twenty five stores left in the country.
+Well, the amateur world responded by tens of thousands of hams saying, "I can't go down and take a new test. I've forgotten everything I knew, and that means I'm going to have to learn the code again." And so, tens of thousands of them put their equipment up for sale for 10¢ on the dollar. The result was that within one year, over eighty-five percent of the ham distributors in the country, the radio stores went out of business. We had when I started 73 magazine in 1960. I had over eight hundred and fifty amateur radio stores carrying it on their counters. This hit in 1963. By 1964, I was down to one hundred and twenty five stores left in the country.
 
 [00:31:06] Art Bell:  
 Wow!
@@ -1276,7 +1276,7 @@ And that's by J. Allen Boone, published by Harper in 1954. It's a $10 book and w
 Do you think? Do you think that it would still be available through Harper?
 
 [01:23:45] Wayne Green:  
-Oh yes, paperback editions dated nineteen seventy six, and as I say, they're still carrying it in some bookstores.
+Oh yes, paperback editions dated 1976, and as I say, they're still carrying it in some bookstores.
 
 [01:23:57] Art Bell:  
 All right. If we can, then let's move through some calls. So many people want to talk to you, Wayne. I do, however, want to give you an opportunity to give out an address and phone number, or whatever it is you want to give out for a list of books that people ought to read, or whatever materials you've got you want to peddle here.

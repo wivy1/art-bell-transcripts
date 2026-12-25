@@ -2993,7 +2993,7 @@ Yes. Turn your radio off.
 I did.
 
 [04:00:44] Art Bell:  
-Okay. where are you?
+Okay. Where are you?
 
 [04:00:45] Caller 23:  
 I am in Orlando, Florida.
@@ -3155,7 +3155,7 @@ And we're going to bury it really deep.
 Bury it really, really, really.
 
 [04:10:50] Art Bell:  
-All right. Thanks. That's a cute picture we we did. So if you get an opportunity, take a look at the studio camera. And I have had one glass of champagne. So that's all. So it should should be a remaining interesting remaining portion of the show. Now they're showing a shot on CNN of somebody in Seattle. It looks pretty windy in Seattle, I would say, right now, and. she's got a big jacket on, and I wonder what's going on. Well, what's going on in Seattle? You tell me. West of the Rockies, you're on the air. Hi.
+All right. Thanks. That's a cute picture we we did. So if you get an opportunity, take a look at the studio camera. And I have had one glass of champagne. So that's all. So it should should be a remaining interesting remaining portion of the show. Now they're showing a shot on CNN of somebody in Seattle. It looks pretty windy in Seattle, I would say, right now, and she's got a big jacket on, and I wonder what's going on. Well, what's going on in Seattle? You tell me. West of the Rockies, you're on the air. Hi.
 
 [04:11:23] Caller 24:  
 Hey, Art.

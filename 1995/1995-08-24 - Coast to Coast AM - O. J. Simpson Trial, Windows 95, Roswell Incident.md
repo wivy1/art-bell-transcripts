@@ -1960,7 +1960,7 @@ Yeah. And I wanted to, I've been trying to phone you for so long.
 Well, I'm glad you got in.
 
 [02:17:14] Caller 28:  
-Yeah. Because this is the first time I phoned anyone since Alan Berg was on. that's been a long time ago.
+Yeah. Because this is the first time I phoned anyone since Alan Berg was on. That's been a long time ago.
 
 [02:17:22] Art Bell:  
 That's right.

@@ -1272,7 +1272,7 @@ Said I was actually.
 So they they planted the cocaine on you.
 
 [01:16:40] Caller 15 (Antonio):  
-They did. They planted it. Why? to set me up.
+They did. They planted it. Why? To set me up.
 
 [01:16:43] Art Bell:  
 For because of what?

@@ -2151,7 +2151,7 @@ Called understanding, common sense that has been ripped from the psyche of most 
 I agree. I totally agree with what you're saying. And but I I well what what I have to contain myself with Art is that he tries to rip you apart only because only because he he disagrees and and it but it bothers him vehemently on perhaps something that he's dealing with himself
 
 [02:31:24] Emmanuel McLittle:  
-And this is the reason that even you when you make contact with people in your life that. disagree with you don't get too upset. You don't know the reasons that they disagree, and you don't know. For an example, if you sit down and talk to a white man, are you black?
+And this is the reason that even you when you make contact with people in your life that disagree with you don't get too upset. You don't know the reasons that they disagree, and you don't know. For an example, if you sit down and talk to a white man, are you black?
 
 [02:31:42] Caller 16 (LaFrance):  
 Yes, I am black.

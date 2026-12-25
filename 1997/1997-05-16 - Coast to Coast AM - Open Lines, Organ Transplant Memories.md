@@ -750,7 +750,7 @@ Okay, turn the radio off.
 Yes.
 
 [00:58:09] Caller 10:  
-Turn that radio. Okay, I'm sorry. what's going on?
+Turn that radio. Okay, I'm sorry. What's going on?
 
 [00:58:15] Art Bell:  
 I don't know, sir. You called me.
@@ -2313,7 +2313,7 @@ Guess isn't sure if she was healthy. She can, I guess, play computer games and s
 In other words, she was alive.
 
 [02:20:13] Caller 28:  
-But she was supposed to been. aborted, partially birth aborted. Yeah, yeah.
+But she was supposed to been aborted, partially birth aborted. Yeah, yeah.
 
 [02:20:19] Art Bell:  
 Okay.
@@ -2759,7 +2759,7 @@ Good morning. It's Saturday morning. The weekend has arrived already. They reall
 Yes. Do I ever dismount?
 
 [02:37:29] Art Bell:  
-Can you? can you tell me about Wicca, the Wiccan religion? Is that proper?
+Can you? Can you tell me about Wicca, the Wiccan religion? Is that proper?
 
 [02:37:39] Caller 31 (Margie):  
 Well, I I don't know if you'd call it a religion.

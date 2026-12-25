@@ -32,7 +32,7 @@ Yes, they do. I was with a group called the Flying Physicians, and it gave me an
 When did you encounter your first implant, doctor?
 
 [00:02:22] Roger Leir:  
-The first set of surgeries was done on August the nineteenth of 1995, and we did two cases: one male, one female. A female, two apparent objects in the big toe of the left foot, and a male patient who had an object in the back of the left hand. And as long as you brought out the subject of the bio, I'd like to get some facts just crystal clear to the audience, so they really understand where I'm coming from, personally.
+The first set of surgeries was done on August the 19th of 1995, and we did two cases: one male, one female. A female, two apparent objects in the big toe of the left foot, and a male patient who had an object in the back of the left hand. And as long as you brought out the subject of the bio, I'd like to get some facts just crystal clear to the audience, so they really understand where I'm coming from, personally.
 
 [00:02:57] Art Bell:  
 All right.
@@ -1074,7 +1074,7 @@ Who did the surgery.
 Right?
 
 [01:32:57] Roger Leir:  
-A confusion came when Whitley Strieber was a guest at the surgeries, second set of surgeries that we did on May the eighteenth of 1996, Whitley was going to have surgery by me on that day, and because he changed his mind, it wasn't done. And what he wanted to do was have some testing done first, and that he wanted to go back to Texas. But anyway, the story as Whitley tells it is that the surgeon who went after the object in the ear made an incision, and as he approached it to remove it, the object moved.
+A confusion came when Whitley Strieber was a guest at the surgeries, second set of surgeries that we did on May the 18th of 1996, Whitley was going to have surgery by me on that day, and because he changed his mind, it wasn't done. And what he wanted to do was have some testing done first, and that he wanted to go back to Texas. But anyway, the story as Whitley tells it is that the surgeon who went after the object in the ear made an incision, and as he approached it to remove it, the object moved.
 
 [01:33:37] Art Bell:  
 Moved out of the way of the. Moved out of the way.

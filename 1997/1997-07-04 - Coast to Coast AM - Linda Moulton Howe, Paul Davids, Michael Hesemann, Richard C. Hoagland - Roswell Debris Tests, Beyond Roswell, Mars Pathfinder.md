@@ -401,7 +401,7 @@ No, I mean definitely. I lean towards the authenticity. Oh. I'm 95% sure it is t
 Of course.
 
 [00:53:37] Michael Hesemann:  
-But the question is why? First of all, Kent Jeffrey, who now is denying anything happened in Roswell and is just quoting the UFO for the balloon baloney, and then the ufology for damage we published about a few weeks ago about time traveling crash test damage or whatever they claim it was, and the same Kent Jeffrey saw the film on May the fifth, nineteen ninety-five, on the preview in the London theater in London, England. And his first comment is, "It has to be a fake because the being looked humanoid and no alien can look humanoid."
+But the question is why? First of all, Kent Jeffrey, who now is denying anything happened in Roswell and is just quoting the UFO for the balloon baloney, and then the ufology for damage we published about a few weeks ago about time traveling crash test damage or whatever they claim it was, and the same Kent Jeffrey saw the film on May the 5th, 1995, on the preview in the London theater in London, England. And his first comment is, "It has to be a fake because the being looked humanoid and no alien can look humanoid."
 
 [00:54:13] Art Bell:  
 Well, let me correct you just on one point. Not time travel. The Air Force talked about time compression.

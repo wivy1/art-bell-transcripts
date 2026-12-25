@@ -2405,7 +2405,7 @@ Yes, sir. Hey, I wanted to talk to you a little bit about that California incide
 Well, I would like to know how many times CNN has showed that particular the end part of that chase.
 
 [02:45:34] Caller 30 (Bill):  
-Yeah, you know, I I personally I've only seen it once, and I haven't been able to pick it apart. I just saw on CNN the first day it happened, and. you're getting a panoramic view of that from that helicopter, you know, and that officer's perspective coming around the backside of that pickup, knowing that there's several of those people. I mean, when they jumped out of that truck, they were just scattering.
+Yeah, you know, I I personally I've only seen it once, and I haven't been able to pick it apart. I just saw on CNN the first day it happened, and you're getting a panoramic view of that from that helicopter, you know, and that officer's perspective coming around the backside of that pickup, knowing that there's several of those people. I mean, when they jumped out of that truck, they were just scattering.
 
 [02:45:58] Art Bell:  
 Sure.

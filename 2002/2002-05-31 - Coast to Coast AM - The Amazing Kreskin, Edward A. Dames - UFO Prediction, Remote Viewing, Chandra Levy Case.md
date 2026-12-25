@@ -1144,7 +1144,7 @@ Got it right up there. All right, so
 Shall we
 
 [01:31:51] Art Bell:  
-Mention it? let me go look. Let me see if your site is the. I'll tell you what. I won't say the name.
+Mention it? Let me go look. Let me see if your site is the. I'll tell you what. I won't say the name.
 
 [01:31:55] Edward A. Dames:  
 Don't. I won't say the name.

@@ -1601,7 +1601,7 @@ Right, I believe that. And
 They're you know relaxing.
 
 [01:17:02] Art Bell:  
-Uh huh. Yes, I I believe that. and I believe it's a legitimate field of inquiry. I just for my taste and the way it was presented.
+Uh huh. Yes, I I believe that. And I believe it's a legitimate field of inquiry. I just for my taste and the way it was presented.
 
 [01:17:13] Caller 14:  
 Yeah, it should have been more focused on the Bigfoot thing instead of him going off on all these other tangents.

@@ -1747,7 +1747,7 @@ Pardon?
 I say you never get that high.
 
 [02:03:05] Caller 26 (Ant Man):  
-Oh no, no. we have sent some seeds as of today, and about a quarter ounce to you.
+Oh no, no. We have sent some seeds as of today, and about a quarter ounce to you.
 
 [02:03:12] Art Bell:  
 I beg your pardon?

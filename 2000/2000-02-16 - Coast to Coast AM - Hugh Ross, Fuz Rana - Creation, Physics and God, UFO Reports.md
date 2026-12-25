@@ -1530,7 +1530,7 @@ One more time, twice always with numbers. People are writing down, scrambling.
 626-335-1480.
 
 [02:40:28] Art Bell:  
-Well, it has been. instructional to have the two of you on tonight, and very different for me, as you might imagine. And I can't tell you how much I appreciate your staying up this late.
+Well, it has been instructional to have the two of you on tonight, and very different for me, as you might imagine. And I can't tell you how much I appreciate your staying up this late.
 
 [02:40:43] Hugh Ross:  
 Well, it's been fun, and the calls and your questions have been really excellent. We very much appreciate just how astute you've been.

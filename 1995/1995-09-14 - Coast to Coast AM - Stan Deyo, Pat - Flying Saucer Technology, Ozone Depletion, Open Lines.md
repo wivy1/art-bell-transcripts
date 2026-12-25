@@ -1619,7 +1619,7 @@ And maybe, maybe the guy you know who's in the know is absolutely right. Maybe i
 Well, I'm beginning to believe it is, and you know, there's too much, there's too much scaring of the masses, and then profiting from from that.
 
 [02:27:39] Art Bell:  
-All right, all right, sir. I've got to leave it there. We're at the bottom of the hour. I appreciate your call and. don't necessarily disagree with you. I'm just not sure. We'll be right back.
+All right, all right, sir. I've got to leave it there. We're at the bottom of the hour. I appreciate your call and don't necessarily disagree with you. I'm just not sure. We'll be right back.
 
 [02:28:05] Unknown Speaker 3:  
 Memories will last

@@ -892,7 +892,7 @@ I'm not. I'm not sure. I hope so. And look, I I appreciate your call, sir. I hav
 Hi. Hi.
 
 [01:15:19] Caller 14 (Misty):  
-Hi. this is Misty.
+Hi. This is Misty.
 
 [01:15:21] Art Bell:  
 Misty.
@@ -1486,7 +1486,7 @@ Got it off.
 All right, go ahead.
 
 [02:12:35] Caller 21:  
-Yes, sir. you got a real tough issue here.
+Yes, sir. You got a real tough issue here.
 
 [02:12:39] Art Bell:  
 I know.

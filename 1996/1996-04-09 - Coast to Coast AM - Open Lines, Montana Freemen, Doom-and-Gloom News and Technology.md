@@ -758,7 +758,7 @@ And but it's worked out great. I mean, this was years ago, and it's really worke
 Love, love one bite at a time.
 
 [00:54:38] Caller 11:  
-Yeah, something like that. the people you've got that are anti-technology, it seems to me they're really against the big things. They're against the internet. They're against the nuclear power.
+Yeah, something like that. The people you've got that are anti-technology, it seems to me they're really against the big things. They're against the internet. They're against the nuclear power.
 
 [00:54:50] Art Bell:  
 You know, you want to hear something really funny?

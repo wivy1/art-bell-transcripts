@@ -1598,7 +1598,7 @@ Right.
 And he goes extensively into these two planetary alignments: one in 82, and one in on the fifth of May.
 
 [02:25:54] Art Bell:  
-Actually, wasn't the one in 82 bigger than the one on May fifth of 2000?
+Actually, wasn't the one in 82 bigger than the one on May 5th of 2000?
 
 [02:26:00] Caller 8 (Bob):  
 No, the one on May fifth is bigger. It's

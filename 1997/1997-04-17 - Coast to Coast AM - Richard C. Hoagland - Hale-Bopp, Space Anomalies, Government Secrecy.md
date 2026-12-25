@@ -1967,7 +1967,7 @@ This is Robert, San Joaquin Valley, California.
 Yes.
 
 [03:02:16] Caller 1 (Robert):  
-Yes, Mr. Hoagland. It's a distinct honor to talk with you, sir. And I would say that I'm sure you recall last year Wednesday, August the seventh, nineteen ninety six, as a day in history. Sir, do you, Richard?
+Yes, Mr. Hoagland. It's a distinct honor to talk with you, sir. And I would say that I'm sure you recall last year Wednesday, August the 7th, 1996, as a day in history. Sir, do you, Richard?
 
 [03:02:36] Richard C. Hoagland:  
 Wednesday, August. Oh, of course, of course. That was a NASA press conference.

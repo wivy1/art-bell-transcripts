@@ -34,7 +34,7 @@ Wouldn't work. First,
 Would wouldn't work.
 
 [00:17:46] Art Bell:  
-Wouldn't work. And the reason the reason is that you are wishing to read the reversed speech of the person who gave the address and judge their truthfulness or. untruthfulness, lack of it, and the only way you can do that is by that specific person. Different people reading it would give different results.
+Wouldn't work. And the reason the reason is that you are wishing to read the reversed speech of the person who gave the address and judge their truthfulness or untruthfulness, lack of it, and the only way you can do that is by that specific person. Different people reading it would give different results.
 
 [00:18:12] Caller 1:  
 Okay. And I heard him the other night where he gave the where he taped the debate. Is he going to tape the president when he accepts his speech? See how that sounds.
@@ -2447,7 +2447,7 @@ Hi. I'd like to ask you a couple questions. First of all, I want to say that I r
 Thank you. Everybody's got questions. All right, go ahead.
 
 [02:05:01] Caller 36:  
-I believe it was back in June. There was a man talking about the Philadelphia experiment, and he was planning to prove it to a group of individuals. And I'm not sure exactly who it was. or what all that entailed.
+I believe it was back in June. There was a man talking about the Philadelphia experiment, and he was planning to prove it to a group of individuals. And I'm not sure exactly who it was or what all that entailed.
 
 [02:05:20] Art Bell:  
 Well, when I was on vacation in Russia, they replayed a program by Al Bielek. Could that have been it? Turn your radio off, sir. Sir, good. Could that have been it?

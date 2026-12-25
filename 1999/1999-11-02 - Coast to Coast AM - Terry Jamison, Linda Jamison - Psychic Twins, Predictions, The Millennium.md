@@ -1106,7 +1106,7 @@ I am very familiar.
 Oh.
 
 [01:23:03] Art Bell:  
-And really, it is a religion that suggests that you can have in this lifetime what you want materially and. from a career point of view, or your love life, or whatever else, and that if you concentrate and chant, you can produce these things in your life now. Correct?
+And really, it is a religion that suggests that you can have in this lifetime what you want materially and from a career point of view, or your love life, or whatever else, and that if you concentrate and chant, you can produce these things in your life now. Correct?
 
 [01:23:28] Unknown Speaker 7:  
 That is, yeah, that's part of it. Absolutely, it's really about attaining personal happiness in this life, so that we don't need to keep repeating the same negative patterns, lifetime after lifetime. It's an acceleration of changing one's karma on the ninth level of consciousness. It's very powerful. We can, yes, attract what we need. Sometimes we don't attract what we want, but that is, I think that's a misunderstanding of this particular practice. We can't always attract exactly what we want, but it usually is what we need to change our karma.

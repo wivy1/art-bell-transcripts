@@ -1096,7 +1096,7 @@ The reason that was released is to decompress the public because intelligence ag
 What do you mean decompress?
 
 [01:32:55] Edward A. Dames:  
-Our decompression is a desensitization to. prepare the public for such such a scenario, and sometimes intelligence agencies will will purposely leak information to because they wring their hands, they can't stop an event like that, and they want to be able to at least alert the public in some way to do something. So sometimes news media will be used as vehicles, conduits for information like that.
+Our decompression is a desensitization to prepare the public for such such a scenario, and sometimes intelligence agencies will will purposely leak information to because they wring their hands, they can't stop an event like that, and they want to be able to at least alert the public in some way to do something. So sometimes news media will be used as vehicles, conduits for information like that.
 
 [01:33:27] Art Bell:  
 Not your show. That's really interesting. Oh, I don't know about that. Ed, I mean, people find ways to get information to me from credible sources that want to remain anonymous, and I really mean credible. I get these reports, and I I just I guess I'm at a point in my life where I don't give a damn anymore. So I usually report them to the audience. I mean, if I hear it, I report it, and then something turns out to be true. So more times than not. So I-I think they use my program. Ed, I'm used. I-I have no doubt about it.
@@ -1287,7 +1287,7 @@ Yes.
 What is an angel, Ed?
 
 [01:51:19] Edward A. Dames:  
-It appears to be. They appear to be the way the church fathers describe them as individual rational entities without a form. We cannot distinguish, as remote viewers, we cannot distinguish the form of an angel. It appears to be in a dimension, in another dimension, perhaps the sixth dimension. Mind is the fifth. Maybe nominally we can say that dimension six is is. populated by by angels. We cannot distinguish the form of an angel, but we know that that there is a discrete intelligence involved, and that these are discrete entities. They appear to have access to our unconscious minds, not necessarily to manipulate, although sometimes they do that. But they're there and they're there constantly. We just did not know how omnipresent they are in our daily life because they are essentially invisible. Indeed, they're not even in our range of vision because they're in another dimension.
+It appears to be. They appear to be the way the church fathers describe them as individual rational entities without a form. We cannot distinguish, as remote viewers, we cannot distinguish the form of an angel. It appears to be in a dimension, in another dimension, perhaps the sixth dimension. Mind is the fifth. Maybe nominally we can say that dimension six is is populated by by angels. We cannot distinguish the form of an angel, but we know that that there is a discrete intelligence involved, and that these are discrete entities. They appear to have access to our unconscious minds, not necessarily to manipulate, although sometimes they do that. But they're there and they're there constantly. We just did not know how omnipresent they are in our daily life because they are essentially invisible. Indeed, they're not even in our range of vision because they're in another dimension.
 
 [01:52:24] Art Bell:  
 What can you tell me about their function?

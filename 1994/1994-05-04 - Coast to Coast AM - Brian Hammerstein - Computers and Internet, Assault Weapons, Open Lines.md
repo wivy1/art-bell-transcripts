@@ -208,7 +208,7 @@ Well, that's an interesting question. There's something called the Turing test t
 Yes.
 
 [00:23:47] Brian Hammerstein:  
-And if the person cannot tell that he is not speaking to a person but in fact speaking to a computer, then the the program has passed the Turing test. I think that. computers will have the ability to do things that human beings can't. They already do. They can already calculate much more effectively than we can, and sort through information more effectively than we can. Will they be able to duplicate creativity? Will they be able to brainstorm? Will they be able to suggest ideas that human beings do today?
+And if the person cannot tell that he is not speaking to a person but in fact speaking to a computer, then the the program has passed the Turing test. I think that computers will have the ability to do things that human beings can't. They already do. They can already calculate much more effectively than we can, and sort through information more effectively than we can. Will they be able to duplicate creativity? Will they be able to brainstorm? Will they be able to suggest ideas that human beings do today?
 
 [00:24:29] Art Bell:  
 Feel feel guilt, happiness, sorrow.
@@ -2673,7 +2673,7 @@ The reason I called, I was trying to get through for that debate. I boy, you kno
 But I think if anybody took a little bit of time to study a little bit of history beyond just this country, because we all know that this country is a baby; it's only two hundred years old. Right. You know, and you look at the world and go back five hundred, a thousand years. This been a crazy place for a long time. That's right. And anybody that thinks that we don't need to be armed as a citizenry to take care of ourselves in the event that some crazy thing and it's going to happen.
 
 [02:20:04] Art Bell:  
-Boy, are you right? And even Wayne LaPierre, somebody that I respect, even though I'm angry because he hasn't come on the program. When he argues this, he talks about hunting. He talks about. shooting competition. He talks about all kinds of things, and he hardly ever mentions the Second Amendment right.
+Boy, are you right? And even Wayne LaPierre, somebody that I respect, even though I'm angry because he hasn't come on the program. When he argues this, he talks about hunting. He talks about shooting competition. He talks about all kinds of things, and he hardly ever mentions the Second Amendment right.
 
 [02:20:23] Caller 34 (James):  
 Exactly. Well, that's what I put in my fax to Peter DeFazio, which I got 26 signatures on. Guys that I work with, I specifically said that the Second Amendment does not say we have the right to bear arms for the purpose of hunting only. It simply states we have the right to bear arms. You know, and that's the truth. It has nothing to do with hunting or sport or you know having a big clip. It's like we want to be able to take care of our family and our own. And the L.A. riots proved it. Who were the people's places that didn't burn down? The people that had guns and that parked cars out in front of their shops and and held off people with guns.

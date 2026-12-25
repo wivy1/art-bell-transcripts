@@ -1085,7 +1085,7 @@ Sir, I have another quick request.
 Yeah.
 
 [01:36:43] Caller 9 (Francis):  
-Another quick comment. may I?
+Another quick comment. May I?
 
 [01:36:45] Art Bell:  
 Yes.

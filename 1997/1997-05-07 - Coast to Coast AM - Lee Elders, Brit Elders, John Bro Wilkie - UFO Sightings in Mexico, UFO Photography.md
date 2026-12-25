@@ -164,7 +164,7 @@ Easily, tens of thousands of people in the street, including police, military, e
 All right. Well, I'm more curious. I would say more than curious about the subject. It's getting to the point of frustration for me that I want proof, and we're get. It seems like we're getting closer and closer. Dr. Greer, who's going to be on tomorrow night, is pushing for congressional hearings, and he's getting close. We'll have all that tomorrow night. But I'm curious. How do you two feel about that prospect? A full set of congressional hearings on what's going on?
 
 [00:16:28] Lee Elders:  
-I definitely think it's time that something like this did occur. For example, after the January first, nineteen ninety-three flap over Mexico City, the following day on January second, every major newspaper in Mexico City covered the event on the front page. All the radio, television, talk shows were covering the event.
+I definitely think it's time that something like this did occur. For example, after the January 1st, 1993 flap over Mexico City, the following day on January 2nd, every major newspaper in Mexico City covered the event on the front page. All the radio, television, talk shows were covering the event.
 
 [00:16:51] Art Bell:  
 Right.
@@ -698,7 +698,7 @@ Well, sir. I wonder if I could give you a little background to lead up to this, 
 Well, let's do it backwards. I mean, people are sitting there on the website now, looking at the photograph, and they're saying, "What in the hell is this?" But if you want to give us some background, go ahead.
 
 [01:11:40] John Bro Wilkie:  
-I'll make it as quick as to the point as I can. You know, on on January the seventeenth, nineteen ninety four, we had a massive earthquake in the valley, over Los Angeles, San Fernando, and quite a bit of activity started up recognizably at that time, well, I think it was in November of '94. I was in the west end of the valley, and I happened to look up in the sky and I saw a shooting star. But this was fascinating to me because it was broad daylight, and it shot from one end of the San Fernando Valley to the other in about three seconds. And then its its velocity and its angle changed, and it went into a corkscrew motion down towards the earth. And this really it fascinated me. And so the next day, I was a construction worker, and we were putting the houses back together after the earthquake. I met this very sweet woman in Van Nuys, California, named Martha, and before she even said hi to me, she said, "Do you believe in UFOs?" And I was stunned, and I said yes. And she told me she was going to get a camera, and we made a pact to find an answer. Now, over the next six months, I was seeing so much of this activity art, and and mostly they were the silvery balls, luminescent as if they were lit up by magnesium or something, just about identical to the objects on the STS-48. Was it?
+I'll make it as quick as to the point as I can. You know, on on January the 17th, 1994, we had a massive earthquake in the valley, over Los Angeles, San Fernando, and quite a bit of activity started up recognizably at that time, well, I think it was in November of '94. I was in the west end of the valley, and I happened to look up in the sky and I saw a shooting star. But this was fascinating to me because it was broad daylight, and it shot from one end of the San Fernando Valley to the other in about three seconds. And then its its velocity and its angle changed, and it went into a corkscrew motion down towards the earth. And this really it fascinated me. And so the next day, I was a construction worker, and we were putting the houses back together after the earthquake. I met this very sweet woman in Van Nuys, California, named Martha, and before she even said hi to me, she said, "Do you believe in UFOs?" And I was stunned, and I said yes. And she told me she was going to get a camera, and we made a pact to find an answer. Now, over the next six months, I was seeing so much of this activity art, and and mostly they were the silvery balls, luminescent as if they were lit up by magnesium or something, just about identical to the objects on the STS-48. Was it?
 
 [01:13:17] Art Bell:  
 Yes.
@@ -791,7 +791,7 @@ I hear you. And
 That was the beginning.
 
 [01:18:24] Art Bell:  
-All right, John. If we can, we've in the interest of time here, we've got to get to this photograph, the one that people can see, dated June twenty fourth, nineteen ninety six, Van Nuys, California. Okay. What the hell is this?
+All right, John. If we can, we've in the interest of time here, we've got to get to this photograph, the one that people can see, dated June 24th, 1996, Van Nuys, California. Okay. What the hell is this?
 
 [01:18:36] John Bro Wilkie:  
 Seeing, I don't have a camera. I would go constantly over to Martha's house. She had this camera, and we would shoot together. Okay, so. we had dozens and dozens of hours. I sent you this picture, Art because I've been showing people these pictures, and this one people react to. If you remember, I sent you several.

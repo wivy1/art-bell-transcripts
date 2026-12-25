@@ -1815,7 +1815,7 @@ Well, I told you, this is the kind of talk radio where anything can happen, usua
 
 You're welcome to talk about anything you like.
 
-I thought the Encounters show last night was fabulous. All about Noah's Ark. They think they found Noah's Ark in eastern Turkey on Mount Ararat. May fifteenth, nineteen forty-eight, the very day the nation of Israel was created. You believe in coincidences? There was an earthquake, and one of our satellites saw what may be Noah's Ark. To give you some idea of how real this may be, the possibility, numerically, that this is something out of nature as opposed to the real thing, are a hundred thousand to one. It is a military surveillance photo that found it. I saw it.
+I thought the Encounters show last night was fabulous. All about Noah's Ark. They think they found Noah's Ark in eastern Turkey on Mount Ararat. May 15th, 1948, the very day the nation of Israel was created. You believe in coincidences? There was an earthquake, and one of our satellites saw what may be Noah's Ark. To give you some idea of how real this may be, the possibility, numerically, that this is something out of nature as opposed to the real thing, are a hundred thousand to one. It is a military surveillance photo that found it. I saw it.
 
 An archaeologist, in fact, the very guy who the Indiana Jones movies were modeled after, is beginning a dig on Mount Ararat this summer. Now, this this thing that they think is Noah's Ark is larger than the Queen Mary. Try and imagine that, larger than the Queen Mary. What would it be doing up on Mount Ararat if it is not Noah's Ark? On the other hand, if it is Noah's Ark, oh my, that's going to change a lot of things, isn't it?
 

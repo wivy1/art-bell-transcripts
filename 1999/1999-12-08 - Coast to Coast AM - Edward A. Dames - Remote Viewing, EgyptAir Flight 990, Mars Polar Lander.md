@@ -713,7 +713,7 @@ Yes, I will keep you on the line.
 Thank you, Art. All right, Ed. Earlier, you mentioned Mars and these machines of some nature that reside there. Yeah, one certain zone. Yes. Yeah. Okay. I mean, what zone is this? Are we familiar with it? Would be like Cydonia or anything? And the other question is, I mean, what is it they're protecting, or why are they there?
 
 [01:24:27] Edward A. Dames:  
-This was the subject of a report that my company did a long time ago. It appears that they're escort. Again, I'm going to have to speak almost metaphorically because we don't understand what these machines are. They're sort of like sentient vehicles, very, very, not robots per se, but. they act as escort vehicles. They there is a region in Mars, and where something underground exists, something important, like life.
+This was the subject of a report that my company did a long time ago. It appears that they're escort. Again, I'm going to have to speak almost metaphorically because we don't understand what these machines are. They're sort of like sentient vehicles, very, very, not robots per se, but they act as escort vehicles. They there is a region in Mars, and where something underground exists, something important, like life.
 
 [01:24:59] Edward A. Dames:  
 Yes, late. Let's call it latent life, embryonic life. Let's just call it life right now.

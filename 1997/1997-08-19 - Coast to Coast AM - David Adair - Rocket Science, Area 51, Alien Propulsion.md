@@ -629,7 +629,7 @@ All right, but you have been out on your own limbs, David.
 Yeah.
 
 [00:53:31] Art Bell:  
-I mean, it reads here that you testified in front of Congress, April ninth, nineteen ninety-seven.
+I mean, it reads here that you testified in front of Congress, April 9th, 1997.
 
 [00:53:37] David Adair:  
 Yeah.

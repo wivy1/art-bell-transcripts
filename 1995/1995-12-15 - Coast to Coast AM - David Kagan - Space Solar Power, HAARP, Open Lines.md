@@ -524,7 +524,7 @@ Of course, our U.S. Defense Department has seriously considered the weapons pote
 How could they not?
 
 [00:46:10] David Kagan:  
-Of course, it's the most obvious aspect of the entire system after energy generation. Now, let's recall what we've got. Ultimately, we will be building an enormous powerhouse satellite, three miles wide, six miles long. Let's take a look at what. this structure in space can do to terrestrial population centers on Earth. Now, we know that the ground level, the microwave power intensity will be twenty-three kilowatts per square meter, twenty-three thousand watts per square
+Of course, it's the most obvious aspect of the entire system after energy generation. Now, let's recall what we've got. Ultimately, we will be building an enormous powerhouse satellite, three miles wide, six miles long. Let's take a look at what this structure in space can do to terrestrial population centers on Earth. Now, we know that the ground level, the microwave power intensity will be twenty-three kilowatts per square meter, twenty-three thousand watts per square
 
 [00:46:51] Art Bell:  
 Meter. Per square meter, holy mackerel. We
@@ -632,7 +632,7 @@ Exactly.
 How did he try to stop you?
 
 [00:52:14] David Kagan:  
-Well, I will tell you that just prior to Sunstroke's publication date for the first edition, which was February nineteen ninety three, just two weeks before the official publication date, the senior editor of the Putnam Berkley Group, Mr. John Talbot, who incidentally is the man who edited Sunstroke. This Sunstroke is his baby. Now he called me that day to say that Dr. Peter Glaser, who is the man who first proposed the solar power satellite project, and the company he's affiliated with, which is the Arthur D. Little Company, a Cambridge think tank. Now, senior editor John Talbot called me to say that Dr. Glaser and Arthur D. Little had contacted Berkley, my publisher, directly, and that they're trying to suppress the publication of the book of Sunstroke. Now, Dr. Glaser and Arthur D. Little's attorneys threatened lawsuits against the Putnam Berkley Group and myself.
+Well, I will tell you that just prior to Sunstroke's publication date for the first edition, which was February 1993, just two weeks before the official publication date, the senior editor of the Putnam Berkley Group, Mr. John Talbot, who incidentally is the man who edited Sunstroke. This Sunstroke is his baby. Now he called me that day to say that Dr. Peter Glaser, who is the man who first proposed the solar power satellite project, and the company he's affiliated with, which is the Arthur D. Little Company, a Cambridge think tank. Now, senior editor John Talbot called me to say that Dr. Glaser and Arthur D. Little had contacted Berkley, my publisher, directly, and that they're trying to suppress the publication of the book of Sunstroke. Now, Dr. Glaser and Arthur D. Little's attorneys threatened lawsuits against the Putnam Berkley Group and myself.
 
 [00:53:28] Art Bell:  
 Really?
@@ -2000,7 +2000,7 @@ Somebody mentioned to me that in the showing of it, when they removed organs.
 Yes.
 
 [02:33:27] Caller 13 (Tom):  
-That there wasn't really any of the snipping away of. tissue.
+That there wasn't really any of the snipping away of tissue.
 
 [02:33:33] Art Bell:  
 No, I would describe it more as, you know, when you make when when you pop open a can of real thick soup.
@@ -2991,7 +2991,7 @@ Yes, this one is three eight seven nine six two two, and it was by John W. R. E.
 Yes,
 
 [03:15:13] Caller 25:  
-In nineteen seventy-five.
+In 1975.
 
 [03:15:15] Art Bell:  
 See, I just pulled a number out of the air, sir. I mean, what does it mean if a patent number does not exist?

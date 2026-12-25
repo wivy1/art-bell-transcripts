@@ -360,7 +360,7 @@ The one thing that we focus on is not so much when, but what are we going to do 
 But Lori, when does count a little bit in the sense that if I'm ground zero and Nevada's ground zero for the meteor, when might be important? In other words,
 
 [00:27:38] Lori Toye:  
-The when is now, and I think we're living in a time of prophecy right now. You know, when you were talking about. this activity that will be happening on Jupiter?
+The when is now, and I think we're living in a time of prophecy right now. You know, when you were talking about this activity that will be happening on Jupiter?
 
 [00:27:49] Art Bell:  
 Yes.

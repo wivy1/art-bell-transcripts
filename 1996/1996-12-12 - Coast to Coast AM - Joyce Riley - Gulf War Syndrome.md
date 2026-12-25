@@ -893,7 +893,7 @@ Okay, just a second, there.
 Okay, I think he's going to take it off the radio again. That's two eight one five eight seven five four three seven. West of the Rockies, you're on the air with Joyce Riley.
 
 [01:42:27] Caller 10 (Jeff):  
-Hi. How you doing? my name is Jeff, and I was in the Marine Corps during Desert Storm, and I was over there for approximately about eight months. We were an amphibious unit. We were one of the first amphibious units out there, and I've talked with some of my friends who have gotten out. I am out now, and every once in a while, you know, we talk about it, but we haven't really had anyone come down with any illnesses or anything like that. I was wondering if you had heard anything about any of us veterans that were out, basically in the Gulf itself, coming down with any of the symptoms.
+Hi. How you doing? My name is Jeff, and I was in the Marine Corps during Desert Storm, and I was over there for approximately about eight months. We were an amphibious unit. We were one of the first amphibious units out there, and I've talked with some of my friends who have gotten out. I am out now, and every once in a while, you know, we talk about it, but we haven't really had anyone come down with any illnesses or anything like that. I was wondering if you had heard anything about any of us veterans that were out, basically in the Gulf itself, coming down with any of the symptoms.
 
 [01:43:08] Joyce Riley:  
 Well, good for you, and I'm glad to hear that. And my list of units here, which are the sickest, I don't have any amphibious units, but let me tell you that there is-I believe it was the USS Independence-that has reported a lot of illnesses because they had equipment that came back. The aircraft that landed on the aircraft carrier was not decontaminated, and there are many of those guys in the Navy that are quite ill. The First Marine Division is probably the sickest unit.
@@ -1559,7 +1559,7 @@ Yes, sir.
 Yeah, we're talking about disease tonight,
 
 [02:31:03] Art Bell:  
-Right? where you calling from?
+Right? Where you calling from?
 
 [02:31:05] Caller 26:  
 Oh, KEX in Portland.

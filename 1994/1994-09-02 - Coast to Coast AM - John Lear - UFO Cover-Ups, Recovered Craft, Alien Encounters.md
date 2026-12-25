@@ -612,7 +612,7 @@ But the stories she told me of where they took her and the things she saw just a
 By the way, John, again on the subject of Linda Moulton Howe, I talked to her earlier today, and she said she's going to be on the way to New Mexico. She's had enough. There's too much going on down there, so she's going to be on her way to New Mexico, and we'll be reporting to us from New Mexico.
 
 [00:58:27] John Lear:  
-Well, she was the leading authority on mutilations, and she did that documentary for the ABC affiliate in Denver in nineteen- I think it was- What was it? Nineteen eighty.
+Well, she was the leading authority on mutilations, and she did that documentary for the ABC affiliate in Denver in nineteen- I think it was- What was it? 1980.
 
 [00:58:39] Art Bell:  
 Right, I believe so.

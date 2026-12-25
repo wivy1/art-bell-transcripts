@@ -36,7 +36,7 @@ Well, I certainly understand the aspect of the mind affecting the body, and you 
 [00:03:35] Heber Jentzsch:  
 Yes, I mean you know it comes from the religion comes from the word religare to bind back. Religion has always dealt with the concept of the human spirit. Nothing else has ever dealt with that, and it's always been the province of religion, at least, and Scientology certainly fits that.
 
-In fact, on October the first in nineteen ninety three, the Church of Scientology has got full recognition by the Internal Revenue Service for all of its churches and its various public organizations, charitable organizations, recognizing that they were established and are established for religious and charitable purposes. Further, that ended a forty year war that we had had with the Internal Revenue Service. But in doing so,
+In fact, on October the 1st in 1993, the Church of Scientology has got full recognition by the Internal Revenue Service for all of its churches and its various public organizations, charitable organizations, recognizing that they were established and are established for religious and charitable purposes. Further, that ended a forty year war that we had had with the Internal Revenue Service. But in doing so,
 
 [00:04:22] Art Bell:  
 Why did you have that war, Reverend? I mean, what was the contention of the IRS?
@@ -212,7 +212,7 @@ You asked about Waco, and not only Nancy Ammerman's presentation to the Justice 
 
 The what they were told was, well, we have our own professionals, and what they depended upon were psychiatrists. And of course, these people here from the criminal association network.
 
-What there's an article written by in the Nation by Alexander Cockburn, May ninth, nineteen ninety four, and people might pick that up because it's a rather strong analysis of what occurred in that situation down there, and it involves the person who had held one of the Davidians for five days over here in Glendale, California, and quote deprogrammed him and then taken him to the Bureau of Alcohol, Tobacco, and Firearms as a former Davidian and used him as a key person to file complaints against the Davidians, and again, it was indicated by Ammerman's report that taking people with such extreme animosity as was presented here to then express themselves against that group really did not serve a good purpose.
+What there's an article written by in the Nation by Alexander Cockburn, May 9th, 1994, and people might pick that up because it's a rather strong analysis of what occurred in that situation down there, and it involves the person who had held one of the Davidians for five days over here in Glendale, California, and quote deprogrammed him and then taken him to the Bureau of Alcohol, Tobacco, and Firearms as a former Davidian and used him as a key person to file complaints against the Davidians, and again, it was indicated by Ammerman's report that taking people with such extreme animosity as was presented here to then express themselves against that group really did not serve a good purpose.
 
 And of course, it was horrible. I just came back from Europe two days ago, and people over there are appalled. Such a thing happened. They, in fact, they are terrified about such a thing. And I was interested. The commentary comes down to this: at a place called East Grinstead, there's a St. Swithun's Church, and as you walk around the yard. I just saw this last week. There are three tombstones, and in Latin, it is the it is the ashes of the last three witches which were buried in 1567 or 1557, burned at the stake in England. And it says they were of the other faith.
 
@@ -2412,7 +2412,7 @@ Yeah, well, a fellow was arrested. He tried to commit suicide by burning down hi
 Wow. So where does it sit now? Is he in custody or what?
 
 [02:40:25] Caller 33 (Will):  
-He's in custody. They're trying to find out. where he buried the body because he said he buried it at a another small town near here.
+He's in custody. They're trying to find out where he buried the body because he said he buried it at a another small town near here.
 
 [02:40:37] Art Bell:  
 Well, that'll be the key if he can lead them to the body. That's it.
@@ -3197,7 +3197,7 @@ Am I talking to the Art Bell program?
 Yes, you are.
 
 [03:08:50] Caller 41:  
-Okay. Thank you. what do I do now?
+Okay. Thank you. What do I do now?
 
 [03:08:55] Art Bell:  
 Well, that's up to you. Why don't
@@ -3206,7 +3206,7 @@ Well, that's up to you. Why don't
 I'd like to speak to Art Bell?
 
 [03:08:59] Art Bell:  
-Okay. press four on your touchtone telephone now.
+Okay. Press four on your touchtone telephone now.
 
 [03:09:04] Caller 41:  
 Okay.
