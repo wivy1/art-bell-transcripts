@@ -981,7 +981,13 @@ Well, he's just simply saying, "Listen to yourself." We've got to run here, but 
 Thank you.
 
 [02:10:48] Art Bell:  
-You take care. First time caller line, you're on the air with Gordon-Michael Scallion. Hi. Hello there.
+You take care. First time caller line, you're on the air with Gordon-Michael Scallion.
+
+[02:10:51] Caller 5 (Brenda):  
+Hi.
+
+[02:10:52] Art Bell:  
+Hello there.
 
 [02:10:53] Caller 5 (Brenda):  
 Hello.

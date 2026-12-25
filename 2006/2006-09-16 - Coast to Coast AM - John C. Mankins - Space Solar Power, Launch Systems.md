@@ -1097,7 +1097,13 @@ That would have been a viable idea though years ago -
 If it had been designed in. You know, if you go back to the decisions that were made during the Nixon administration, to in the face of strong budget cuts from the White House at that time, if you could go back then and somehow get a little extra money, another, you know, $1 billion, and design that in, then you could have done it. But putting it in after the fact is just very, very hard.
 
 [02:07:21] Art Bell:  
-Got it. Okay. First-time caller line. Your turn with John Mankins. Hi. Hello.
+Got it. Okay. First-time caller line. Your turn with John Mankins.
+
+[02:07:25] Caller 6:  
+Hi.
+
+[02:07:27] Art Bell:  
+Hello.
 
 [02:07:28] Caller 6:  
 Hello.

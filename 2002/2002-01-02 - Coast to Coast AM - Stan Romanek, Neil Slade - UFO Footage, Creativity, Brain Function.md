@@ -797,10 +797,10 @@ Thank you.
 You're welcome.
 
 [00:42:44] Art Bell:  
-Good night, Stan. Thank you.
+Good night, Stan.
 
 [00:42:45] Stan Romanek:  
-Good night.
+Thank you. Good night.
 
 [00:42:46] Art Bell:  
 There you go, folks. The video is on my website. Decide for yourself. I'm Art Bell. This is Coast to Coast AM. All right. Somehow, my first guest, Stan Romanek, and my guest coming up, Neil Slade, know each other, and they share an experience now. Because Neil's had his own sighting. He actually had a still camera with him and got a photo. Neil Slade has been on the air before with me. He's a teacher, composer, seasoned concert performer, author, artist. His music has been heard by millions in the PBS documentary movie soundtrack for Still, and as music for the Kodak United States traveling exhibition, he's given hundreds of concert, radio, and TV performances, and so forth and so on. He attended Metropolitan State College, the University of Colorado, and the University of Denver. Graduated magna cum laude in 1978. Certified by the state of Colorado to teach grades kindergarten through 12. K through 12 has taught for 23 years privately, and in the public school system. Beyond his classroom instruction, he taught an estimated 24,000 people music and art lessons. Students ages six through 66. Slade was assistant to brain and behavior researcher T.D.A. Lingo for eleven years, I was at Colorado's Dormant Brain Research and Development Laboratory. That's an interesting title, isn't it? Colorado's Dormant Brain Research and Development Laboratory, established by Director Lingo in 1957. The lab was established in order to develop new and effective methods of increasing intelligence, creativity, and pleasure for any individual utilizing the latest neurological information blended with a wide assortment of knowledge ranging from yoga to meditation to traditional psychotherapy. So this is a this man knows a lot about our minds and what you can do with your mind that you didn't know you could do with your mind, and we have many many interesting areas to explore with him tonight coming right up. Don't move.

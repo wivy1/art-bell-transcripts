@@ -784,7 +784,13 @@ Oh, listen, all kinds of lines like, "Oh my God, look at that!"
 Yeah, you know, because if by some chance somebody out there that who is a former ham operator, luckily might have that.
 
 [01:16:40] Art Bell:  
-Well, if there's any audio, yeah, no. Look, I okay, I'm with you. Thank you. If there's anybody out there who has actual audio recordings of any of that, you know, I would like to lay my hands on them. Now I've seen transcripts; they can be cooked. I mean, just like they cooked up my death announcement, right? You can cook up anything on the internet, so you've got to be aware of that. But actual audio recordings, now that'd be horse of a different color, and I would love to get my hands on those. First-time caller line, you're on the air. Hi. Hello.
+Well, if there's any audio, yeah, no. Look, I okay, I'm with you. Thank you. If there's anybody out there who has actual audio recordings of any of that, you know, I would like to lay my hands on them. Now I've seen transcripts; they can be cooked. I mean, just like they cooked up my death announcement, right? You can cook up anything on the internet, so you've got to be aware of that. But actual audio recordings, now that'd be horse of a different color, and I would love to get my hands on those. First-time caller line, you're on the air.
+
+[01:17:14] Caller 12:  
+Hi.
+
+[01:17:16] Art Bell:  
+Hello.
 
 [01:17:17] Caller 12:  
 Hello. Hey.

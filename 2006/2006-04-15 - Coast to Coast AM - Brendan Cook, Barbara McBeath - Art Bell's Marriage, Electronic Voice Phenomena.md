@@ -2695,7 +2695,13 @@ Growing up
 A little bit later, hearing the same person saying, "Well, I'm that person," but you know, in a much older voice.
 
 [02:21:49] Art Bell:  
-It's a tough but interesting question. Thanks. Wildcard line, you're on the air with the GIS folks. Hi. Hello.
+It's a tough but interesting question. Thanks. Wildcard line, you're on the air with the GIS folks.
+
+[02:21:55] Caller 18 (Dawson):  
+Hi.
+
+[02:21:56] Art Bell:  
+Hello.
 
 [02:21:58] Caller 18 (Dawson):  
 Hello.

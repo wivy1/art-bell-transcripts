@@ -191,7 +191,13 @@ I have, yes.
 It's a very large bat. It's like a Chihuahua in a hang glider. It's big. Now the body of that bat is about nine to fourteen inches long. These were about two feet long and white. And there were two of them. And they popped out of this hole and scampered around the tree and ran up. And I tried to get another sight of them. And I was living in the country in Florida and have an interest in wildlife science. And so was just trying to get a sight of them, and I went into my wife at the time, and I said, "My gosh, I've just seen something that looked like an albino fruit bat or something. Let's look on the internet see if there's any description of this kind of being or creature." I don't want to sound too spooky here. Out there, we couldn't find anything, and it's really only now, years later. I don't live in Florida. Not even married anymore.
 
 [00:35:41] Art Bell:  
-You think you might have seen a chupa? Okay, well, listen. Go to the website `coasttocoastam.com`. As you were speaking to me, I uploaded the only photograph that I think it may be an accurate picture. I can't say that. I don't know it to be an accurate photograph of a chupacabra. Anyway, it's scary as hell, and it's the only one that has ever been, let's say, passed on to me as being a chupacabra and something that I utterly don't recognize. Otherwise, there may be somebody out there that does, but it's pretty creepy. On my webcam right now. If you go to `coasttocoastam.com`. West of the Rockies, you're on the air. Hi. Hello.
+You think you might have seen a chupa? Okay, well, listen. Go to the website `coasttocoastam.com`. As you were speaking to me, I uploaded the only photograph that I think it may be an accurate picture. I can't say that. I don't know it to be an accurate photograph of a chupacabra. Anyway, it's scary as hell, and it's the only one that has ever been, let's say, passed on to me as being a chupacabra and something that I utterly don't recognize. Otherwise, there may be somebody out there that does, but it's pretty creepy. On my webcam right now. If you go to `coasttocoastam.com`. West of the Rockies, you're on the air.
+
+[00:36:23] Caller 4 (Kathy):  
+Hi.
+
+[00:36:25] Art Bell:  
+Hello.
 
 [00:36:25] Caller 4 (Kathy):  
 Hello.
@@ -311,10 +317,16 @@ That's correct. All right, dear. Thank you.
 Thank you, Art.
 
 [00:39:03] Art Bell:  
-And good luck. Yes, KNYE has a translator at 100.1 FM, and you can give that a try. Wildcard line, you're on the air. Hi. Hello.
+And good luck. Yes, KNYE has a translator at 100.1 FM, and you can give that a try. Wildcard line, you're on the air.
+
+[00:39:12] Caller 5:  
+Hi. Hello.
+
+[00:39:13] Art Bell:  
+Hello.
 
 [00:39:13] Caller 5:  
-Hello. Thank you for your truly infectious laugh.
+Thank you for your truly infectious laugh.
 
 [00:39:16] Art Bell:  
 You're welcome. How are you doing?

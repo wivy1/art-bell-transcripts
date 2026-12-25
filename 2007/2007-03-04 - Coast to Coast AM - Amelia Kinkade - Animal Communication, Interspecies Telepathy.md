@@ -53,7 +53,13 @@ Doctors said the research could lead to a new way of understanding the process o
 
 Researchers documented 22 cases of chimpanzees, fashioning tools. Listen to this: fashioning tools to jab at small primates sheltering in cavities of hollow branches or tree trunks, the report's authors, Jill Pruetz and Paco Bertolani, said the finding could have implications for human evolution. Chimps had not been previously observed hunting other animals with tools. Now I wonder if this is an example of how it all happened. Remember 2001, where they finally picked up a club. You remember that? Is that what's going on here? Are chimpanzees going through a cycle of evolution, creation? Really fascinating stuff.
 
-All right, let's do as promised and go to let's see, west of the Rockies. You're on the air. Yes, yes. Hello, you're on the air, sir.
+All right, let's do as promised and go to let's see, west of the Rockies. You're on the air.
+
+[00:16:42] Caller 1:  
+Yes, yes. Hello.
+
+[00:16:43] Art Bell:  
+You're on the air, sir.
 
 [00:16:45] Caller 1:  
 Well, it's about time. I'm me. I'm your old from KDWN. Met you in the hall outside. Put my hand out. You put your lunch down. You brought down your square. You thought I was going to clean your truck, and you finally realized I just wanted to shake your hands. And you took me inside, showed me around, and then I left. That was about 1990, somewhere along there,

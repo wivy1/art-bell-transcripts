@@ -253,7 +253,13 @@ I think we're headed over $3 a gallon by summer. I could be wrong about that, bu
 That's true. We got to do something. We got to do it now. And I applaud Willie Nelson for getting the ball rolling. And you too, Art. So let's get the soybeans in the tank instead of the oil from the Middle East.
 
 [00:28:12] Art Bell:  
-I'm with you. Let's rock. All right. Thank you very much. Why not? I mean, what's to stop us? Usually, there's some kind of you know some caveat, right? Something that has to be done. That, for example, a trucker would have to convert his truck or his engine in some way. And you can see that people wouldn't go out of their way necessarily to do that. But if all you've got to do is pull up to a station dispensing this stuff, and that's it, and you give it a try, and you begin smelling like a French fry for a while, but you get a good ride, well, then let's rock. First-time caller line, you're on the air. Hi. If I push the button, you are. You're on the air now. Hi.
+I'm with you. Let's rock. All right. Thank you very much. Why not? I mean, what's to stop us? Usually, there's some kind of you know some caveat, right? Something that has to be done. That, for example, a trucker would have to convert his truck or his engine in some way. And you can see that people wouldn't go out of their way necessarily to do that. But if all you've got to do is pull up to a station dispensing this stuff, and that's it, and you give it a try, and you begin smelling like a French fry for a while, but you get a good ride, well, then let's rock. First-time caller line, you're on the air.
+
+[00:28:50] Caller 4:  
+Hi.
+
+[00:28:52] Art Bell:  
+If I push the button, you are. You're on the air now. Hi.
 
 [00:28:55] Caller 4:  
 Mr. Bell. I was wondering, would it be possible to get a copy of the ABC UFO special on video?

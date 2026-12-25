@@ -1901,7 +1901,13 @@ Thanks for sharing your heart.
 Okay, honey.
 
 [01:55:04] Art Bell:  
-Okay, take care. well, at least she was pleasant. On the first time caller line, you're on the air with Lori Toye. Hello. Hello. Hi.
+Okay, take care. well, at least she was pleasant. On the first time caller line, you're on the air with Lori Toye. Hello.
+
+[01:55:13] Caller 22:  
+Hello.
+
+[01:55:14] Art Bell:  
+Hi.
 
 [01:55:14] Caller 22:  
 This is me, KVI in Seattle.

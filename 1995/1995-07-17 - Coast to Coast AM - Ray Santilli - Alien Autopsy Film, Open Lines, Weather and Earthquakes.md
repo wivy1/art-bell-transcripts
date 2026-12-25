@@ -2414,7 +2414,13 @@ We're now going to London, England, and yes, we've got him. I do believe we've g
 Yes, I am.
 
 [02:22:52] Art Bell:  
-Hello. Hi, Ray. First of all, on such short notice, thank you so much for coming on the air. It's a pleasure. Ray, America right now is absolutely adrift in myth and rumor and it's going crazy over here about what you've got. We've heard every rumor in the world that it's going to be aired by Channel Four in London. That you are dealing with a Fox Network. What's going on?
+Hello. Hi, Ray. First of all, on such short notice, thank you so much for coming on the air.
+
+[02:22:57] Ray Santilli:  
+It's a pleasure.
+
+[02:22:58] Art Bell:  
+Ray, America right now is absolutely adrift in myth and rumor and it's going crazy over here about what you've got. We've heard every rumor in the world that it's going to be aired by Channel Four in London. That you are dealing with a Fox Network. What's going on?
 
 [02:23:22] Ray Santilli:  
 Well, most of that is correct. We have approximately thirty minutes of viewable, good quality footage, which we believe is quite sensational, and that footage will be transmitted worldwide on the twenty-eighth of August, approximately in each territory.

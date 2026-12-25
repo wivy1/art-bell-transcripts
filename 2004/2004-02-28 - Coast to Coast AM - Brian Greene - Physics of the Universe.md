@@ -393,10 +393,10 @@ Well, all right then. Think about this. I mean, I understand why the president d
 I think so. I think it takes too much from the people. I, as a Christian, I believe I believe because I believe. I don't. I don't believe we have the right to force that on to other people. I don't think it's going to do them any good.
 
 [00:38:54] Art Bell:  
-What you what you believe is very clear, sir. I and I have no argument with it. And you know what. I really believe it or not, didn't even think about that. I thought I'm not sure the president brought God into it when he spoke, and so I thought pretty much about you know a constitutional amendment, and I thought about the law, and I thought about myself, and whether it would harm me, and I thought about gee, would it harm the state or the federal government, and who would it harm? Well, I mean, obviously, taking the calls this evening, I have so far, you feel it would harm God. You know, it would be against God's will, and we would be no doubt struck down in some way. And there there is no argument for people's faith in what they believe. I was just thinking, on a very practical, from a very practical point of view, who would be harmed? So anyway, there you are. Wildcard line, you are on the air. Good morning. Hello.
+What you what you believe is very clear, sir. I and I have no argument with it. And you know what. I really believe it or not, didn't even think about that. I thought I'm not sure the president brought God into it when he spoke, and so I thought pretty much about you know a constitutional amendment, and I thought about the law, and I thought about myself, and whether it would harm me, and I thought about gee, would it harm the state or the federal government, and who would it harm? Well, I mean, obviously, taking the calls this evening, I have so far, you feel it would harm God. You know, it would be against God's will, and we would be no doubt struck down in some way. And there there is no argument for people's faith in what they believe. I was just thinking, on a very practical, from a very practical point of view, who would be harmed? So anyway, there you are. Wildcard line, you are on the air. Good morning.
 
 [00:39:53] Caller 9:  
-Good morning.
+Hello. Good morning.
 
 [00:39:54] Art Bell:  
 Good morning.

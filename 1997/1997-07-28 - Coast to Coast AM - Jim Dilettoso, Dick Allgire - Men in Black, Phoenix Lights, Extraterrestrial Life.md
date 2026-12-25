@@ -2042,7 +2042,10 @@ Okay.
 Right. I love Mason Williams, by the way.
 
 [02:06:39] Art Bell:  
-Oh well, that's good. So do I. Thanks. Thanks very much, Jim. Thanks again. Okay.
+Oh well, that's good. So do I. Thanks. Thanks very much, Jim.
+
+[02:06:42] Jim Dilettoso:  
+Thanks again. Okay.
 
 [02:06:43] Jim Dilettoso:  
 Bye, Art.

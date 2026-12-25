@@ -1501,7 +1501,10 @@ But if he would have this ability or this knowledge, this capability that is ava
 Oh, I'm sure. I'm sure he would because he's basically a nasty person. I mean, he's a very negative, very destructive kind of individual, and he certainly has only one motive in mind - that's his own. However, there are a lot of people that live on the planet that are just like him that have no power simply because we don't give that power to them. And so, over time, I think we're diluting his power base, and he could have whatever access to whatever weapon system he'd like. He just will simply lose his power base altogether, and eventually go away.
 
 [02:15:13] Art Bell:  
-All right. East of the Rockies, you're on the air with Joe McMoneagle. Good morning. Hello there.
+All right. East of the Rockies, you're on the air with Joe McMoneagle. Good morning.
+
+[02:15:17] Caller 12 (Ron):  
+Hello there.
 
 [02:15:18] Caller 12 (Ron):  
 Hello.

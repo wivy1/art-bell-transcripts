@@ -1029,10 +1029,10 @@ But what I'm saying is that so, but they do change sexes. You change races. You 
 So if you have to be Black or Asian or white or American Indian or South American Indian, whatever whatever you have to be is what you'll be, and that's what you you will choose the framework. However, you always have free will, and therefore you can make poor choices, which unfortunately a lot of people do, and that's why they run into the karmic problems that they do and have the proverbial karmic egg on their faces sometimes. Yeah, that's what they do.
 
 [01:26:56] Art Bell:  
-All right, good. West of the Rockies, you're on with Dr. Bruce Goldberg. Hi. Hi.
+All right, good. West of the Rockies, you're on with Dr. Bruce Goldberg. Hi.
 
 [01:27:01] Caller 9 (Tim):  
-This is Tim calling from Portland, Oregon.
+Hi. This is Tim calling from Portland, Oregon.
 
 [01:27:03] Art Bell:  
 Hi, Tim.

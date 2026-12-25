@@ -1089,7 +1089,13 @@ Oh, I suppose.
 All right, I want to say hi to my coworker Wade.
 
 [01:44:17] Art Bell:  
-Hey, Wade. All right, that's it. Hey Wade, are you really just called to say, "Hey Wade, how you doing, Wade"? You're not supposed to do that, you know, but it seems like everybody does. First time caller line, you're on the air. Hi. Hello. Hello.
+Hey, Wade. All right, that's it. Hey Wade, are you really just called to say, "Hey Wade, how you doing, Wade"? You're not supposed to do that, you know, but it seems like everybody does. First time caller line, you're on the air. Hi.
+
+[01:44:37] Caller 2:  
+Hello.
+
+[01:44:37] Art Bell:  
+Hello.
 
 [01:44:38] Caller 2:  
 Is this Art?

@@ -1898,7 +1898,10 @@ Well, you said solutions, but what you've been giving me here sounds pretty. I d
 Well, no, but I just think we need to look at our consumption. A lot of what we do is waste, and I don't think our consumption patterns make us happy all the time.
 
 [02:39:15] Art Bell:  
-All right, people are waiting. First-time caller line, you're on the air with Jim Motavalli. Hello. Hello.
+All right, people are waiting. First-time caller line, you're on the air with Jim Motavalli.
+
+[02:39:20] Caller 15 (Tim):  
+Hello. Hello.
 
 [02:39:22] Caller 15 (Tim):  
 Yes, Art. This is Tim from Los Angeles.
