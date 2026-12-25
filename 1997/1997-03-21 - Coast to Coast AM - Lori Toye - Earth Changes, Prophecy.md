@@ -905,7 +905,7 @@ It's very important.
 God, how-
 
 [01:22:12] Lori Toye:  
-And it's worked really well for us. Of course, we we can't print every month, but we try to print at least four times a year, and we do then send that out to everyone on our list. I always like to have two or three new updated articles in there every month for people, but it is a way for us to stay in touch with people.
+And it's worked really well for us. Of course, we can't print every month, but we try to print at least four times a year, and we do then send that out to everyone on our list. I always like to have two or three new updated articles in there every month for people, but it is a way for us to stay in touch with people.
 
 [01:22:33] Art Bell:  
 All right, is that a twenty-
@@ -983,7 +983,7 @@ They can call our toll-free number, which is-
 Same number, huh?
 
 [01:25:12] Lori Toye:  
-Yeah, the same number, 1-800-930-1341. If they'd like to read the prophecies, I've downloaded all the prophecies on on the net, particularly for this show, and also just so people could could have them.
+Yeah, the same number, 1-800-930-1341. If they'd like to read the prophecies, I've downloaded all the prophecies on the net, particularly for this show, and also just so people could have them.
 
 [01:25:27] Art Bell:  
 Oh, you have?

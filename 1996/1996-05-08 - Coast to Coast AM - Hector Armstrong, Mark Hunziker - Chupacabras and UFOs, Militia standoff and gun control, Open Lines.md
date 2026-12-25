@@ -2650,7 +2650,7 @@ I've already told you how I believe.
 [02:32:43] Caller 29 (Charlie):  
 Common sense tells me, when you kill innocent people, you are a criminal. Period.
 
-[02:32:48] Unknown Speaker 2:  
+[02:32:48] Unknown Speaker 1:  
 Period.
 
 [02:32:49] Caller 27 (Jay):  
@@ -3406,7 +3406,7 @@ Yeah. Media. ABC, CBS, CNN, NBC. Media.
 [03:18:06] Caller 37 (Slick Willie):  
 Mmm.
 
-[03:18:07] Unknown Speaker 3:  
+[03:18:07] Unknown Speaker 2:  
 Mmm.
 
 [03:18:07] Art Bell:  
