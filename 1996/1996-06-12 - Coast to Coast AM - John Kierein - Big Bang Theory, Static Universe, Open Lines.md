@@ -848,7 +848,7 @@ Hi.
 Is it all right if I call and talk to you now, even though I called when your guest was on tonight?
 
 [01:45:23] Art Bell:  
-No, I would prefer that you don't, sir. We limit it to one call per night because there are so many people out there, and I appreciate your call back, but let's do it tomorrow. We have very liberal rules here, which allow you to call once per show, and that is that is generally better than you will find on other national talk shows, even significantly smaller than this one. You're on the air, Coast to Coast AM with Art Bell. Good morning.
+No, I would prefer that you don't, sir. We limit it to one call per night because there are so many people out there, and I appreciate your call back, but let's do it tomorrow. We have very liberal rules here, which allow you to call once per show, and that is generally better than you will find on other national talk shows, even significantly smaller than this one. You're on the air, Coast to Coast AM with Art Bell. Good morning.
 
 [01:45:57] Caller 16 (Doctor):  
 Hi, Art.
@@ -950,19 +950,19 @@ A little bit.
 I get to talk with a man behind the curtain.
 
 [01:47:56] Art Bell:  
-Yeah, that's right. The, the Wizard of Ooze.
+Yeah, that's right. The Wizard of Ooze.
 
 [01:48:00] Caller 17:  
 Yes. This is fantastic. I just woke up a while ago and caught the last part of the conversation with the physicist. Yes. This is just amazing. I have been thinking this way since I was in the very youngest years of my life, and the physics that we have today is like it's like a mere slice out of the pie of entire existence.
 
 [01:48:26] Art Bell:  
-Well, I've got to admit, it could easily be, and I don't immediately see any hole in his theory or any larger hole than have you know people have been knocking in the big bang theory. So you know it could it could be either way.
+Well, I've got to admit, it could easily be, and I don't immediately see any hole in his theory or any larger hole than have you know people have been knocking in the big bang theory. So you know it could be either way.
 
 [01:48:41] Caller 17:  
 Yeah, I listen to the type of metals that you had from that that particular spacecraft and the way they're layered and things and what it brings to mind for me is is the way we layer IC chips.
 
 [01:48:58] Art Bell:  
-It it brought that to mind for many people, and I talked with Linda Moulton Howe yesterday, and she has a couple of scientists that have done some of the work that you will see on the web page. Are you able to get to the web page?
+It brought that to mind for many people, and I talked with Linda Moulton Howe yesterday, and she has a couple of scientists that have done some of the work that you will see on the web page. Are you able to get to the web page?
 
 [01:49:11] Caller 17:  
 Oh God, I wish I could. I, I have to go down to the library here. I'm not one of your more affluent people in society, so I've, I've, your basic caveman—
@@ -1097,7 +1097,7 @@ I know you end up missing it somehow. All I can say is, you guys in Arizona have
 very confusing.
 
 [01:56:10] Art Bell:  
-It is very confusing, and it's it's very hard on program directors and radio stations that are trying to schedule things and have contracts to carry shows. They have to then shift it twice a year, and it just it's very very difficult. So I don't know how that's going to be resolved, but maybe people down in Arizona could call KFYI and see what—ask them to. But I don't know what they can do.
+It is very confusing, and it's very hard on program directors and radio stations that are trying to schedule things and have contracts to carry shows. They have to then shift it twice a year, and it just it's very very difficult. So I don't know how that's going to be resolved, but maybe people down in Arizona could call KFYI and see what—ask them to. But I don't know what they can do.
 
 [01:56:39] Caller 19 (Lloyd):  
 Well, see, you said I believe it was last Thursday, wasn't it, when you was going to play the rerun, the nineteen-minute tape of him.
@@ -1121,7 +1121,7 @@ Yeah, okay, it's same time. But as you, no,
 you have one fifty-five also.
 
 [01:57:13] Art Bell:  
-That's correct. That's correct. So they could be carrying the show. A concurrent with what's going on right now, but they probably have a contract that they signed last year with whoever comes on before me. And then and then when the time changes, ba boom, you've got a contractual conflict. So I don't know what the resolution to that is.
+That's correct. That's correct. So they could be carrying the show. A concurrent with what's going on right now, but they probably have a contract that they signed last year with whoever comes on before me. And then when the time changes, ba boom, you've got a contractual conflict. So I don't know what the resolution to that is.
 
 [01:57:39] Caller 19 (Lloyd):  
 Okay, and one more quick little question here. I'm really not a proponent of him, but I know you prefer him over our president. Now, have you noticed? It seems like that there's something wrong with Mr. Dole. His right arm-he never uses. He always shakes with his left hand.
@@ -1214,7 +1214,7 @@ You did.
 Yeah, I did, and I heard from my grandmother another story. The incident.
 
 [02:03:02] Art Bell:  
-Oh, what what is that?
+Oh, what is that?
 
 [02:03:03] Caller 20:  
 And that's that there was an exchange of words at that stoplight.
@@ -1285,7 +1285,7 @@ Remember, it was a truth or trash, and it was my friend, and it was the Panama i
 Oh
 
 [02:05:12] Art Bell:  
-Yes, yes, yes, yes. That that story is apparently absolutely true.
+Yes, yes, yes, yes. That story is apparently absolutely true.
 
 [02:05:18] Caller 21 (Russell):  
 Yeah. Did you get a chance to look at the tape?
@@ -1489,7 +1489,7 @@ Well, you're making my point.
 Well, that doesn't mean that I don't like people.
 
 [02:11:56] Art Bell:  
-I understand, but I mean, in in terms of promotion or the dragging down of your own community, you might consider what you could do to change Reno to be of your liking. Instead, you're going to pick up sticks and leave and criticize heavily at the beginning of your call. So, I don't know. I kind of think you made my argument for me. East of the Rockies, you're on the air. Hello.
+I understand, but I mean, in terms of promotion or the dragging down of your own community, you might consider what you could do to change Reno to be of your liking. Instead, you're going to pick up sticks and leave and criticize heavily at the beginning of your call. So, I don't know. I kind of think you made my argument for me. East of the Rockies, you're on the air. Hello.
 
 [02:12:21] Caller 24:  
 Hello, Art. That's the shock of my life. I'm driving down the highway, almost wrecked.
@@ -1525,7 +1525,7 @@ I figure I'm ahead of the game because I already live in the desert. Yeah,
 That's true. I had a few points I wanted to bring up, just kind of one liners, I guess. On these black churches, they've also been, according to Kim Hamlin on his talk show, 25 white churches firebombed or burned also. And so I don't know necessarily that this is the work of white supremacists. If it is, I hope they catch them and and nail them to the wall.
 
 [02:13:54] Art Bell:  
-Well, you know, I I was beginning to buy into that scenario myself, that Ken Hamblin was talking about.
+Well, you know, I was beginning to buy into that scenario myself, that Ken Hamblin was talking about.
 
 [02:14:00] Caller 24:  
 Yes, sir.
@@ -1579,7 +1579,7 @@ Hell. Well, that those wouldn't be my words.
 Well, I know it wasn't your words, but it reminded me of you when, you know, the way you talk about it. Yes, sometimes maybe, and you know, you know, you have your own little way you a thing of religion. That's I just wanted to say that.
 
 [02:16:35] Art Bell:  
-Don't don't most of us have that our own concepts of what lies beyond? Don't you?
+Don't most of us have that our own concepts of what lies beyond? Don't you?
 
 [02:17:44] Art Bell:  
 Hop o the morning to you. I'm Art Bell. It's good to be here. I want to remind you again. This is very important stuff, everybody. The comprehensive scientific report on the parts that I have now looking very anomalous. Particularly, boy, this this bismuth magnesium thing is incredible, absolutely incredible. The report is up there on my web page now. I spent the better part of yesterday morning very carefully scanning the electron microscope photographs. Then I sent a whole load of stuff. The report, the photographs, the graphs of the spectrography done, to Keith Rowland, who then spent the best part of his day preparing it and getting it up in a in a in a cogent manner on my web page. So for those of you who want to know, it's up there now. The science is there, and you can see the careful approach that was taken and has been taken thus far. And you can make your own determination. And I I would like you to take a look. Let me know what you think by fax. There is also a second chupacabra photograph up there, alleged chupacabra photograph. Now, people will send me faxes and they will say, "Man, you've really been had." No, I haven't. I don't warranty these anonymous photographs to be anything at all other than what is said to me in the email that comes with them. You know, here's a photograph, I believe, of a chupacabra. What am I to think? I don't know what a real chupacabra looks like, so I can't know what a fake one looks like. These are for you to decide. These are just submitted photographs with with no warranty from Art Bell whatsoever. You make of them what you will, but I'll tell you, this second one is also very ugly. In my opinion, not as ugly in some ways as the first one. Nevertheless, very ugly. Both of them. absolutely profoundly ugly. West of the Rockies, you're on the air. Hello.
@@ -1744,7 +1744,7 @@ Well, then I would call on my alter ego and meet it head on.
 Okay. How do you go to
 
 [02:25:16] Art Bell:  
-Like? How would how would how would how would you sir? How would you like to meet up with somebody who Sounds like me?
+Like? How would you sir? How would you like to meet up with somebody who Sounds like me?
 
 [02:25:25] Caller 28:  
 You'll let it live, right?
@@ -1822,7 +1822,7 @@ He's coming on. This will be again. Okay. This will be new. So I advise you to l
 I really don't know. I just got numbers on there. It's between, oh God, ninety nine and something. I don't know. Eighty two.
 
 [02:27:15] Art Bell:  
-All right. Well, you've got us somewhere anyway. All right. Thank you very much for the the call. And the rest of you try to imagine if this breadbasket that feeds so much of the world, including us, dries up. What would the consequences be? And according to the scientists in the report, it could happen in a very short amount of time. Actually, they say it may be happening right now. First time caller line, you're on the air.
+All right. Well, you've got us somewhere anyway. All right. Thank you very much for the call. And the rest of you try to imagine if this breadbasket that feeds so much of the world, including us, dries up. What would the consequences be? And according to the scientists in the report, it could happen in a very short amount of time. Actually, they say it may be happening right now. First time caller line, you're on the air.
 
 [02:27:47] Caller 30 (Andy):  
 All right, it's Andy in L.A.
@@ -2011,7 +2011,7 @@ Anyway, the way I figure it, I've got it made because if things are going to tur
 It's not going to make any difference.
 
 [02:32:18] Art Bell:  
-That's that's the way I look at it.
+That's the way I look at it.
 
 [02:32:20] Caller 31:  
 Oh, that's good. I like that.
@@ -2122,7 +2122,7 @@ IRC. Well, chat less and look more. I
 Was doing both, but they've had a good discussion
 
 [02:37:33] Art Bell:  
-Tonight. I see. All right. Well, do go take a look at that. The the real science is up there, and so those who have criticized the real science has not been done on this can can go take a flying leap because it's up there. We said we would produce it, and we have. Go take a look. `www.artbell.com`. I am Art Bell, and we will be back.
+Tonight. I see. All right. Well, do go take a look at that. The real science is up there, and so those who have criticized the real science has not been done on this can go take a flying leap because it's up there. We said we would produce it, and we have. Go take a look. `www.artbell.com`. I am Art Bell, and we will be back.
 
 [02:39:43] Art Bell:  
 Good morning, everybody. It's good to be with you. It's in fact great to be with you. A couple of faxes I want to call to your attention. One, art Arizona is not at fault regarding the time change. It's the rest of the nation that's screwed up as far as the hours go. The rest of the nation, if they were smart, they'd say the heck with it and do the same thing as Arizona. Now, who really wants to mess with changing the hours twice a year? Doug in the Arizona desert. Doug, you've got a good point. I frankly am sick. I've got clocks in in my whole house. Every twice a year, I've got to spend about half the night redoing computers, fax machines, VCRs, clocks, you name it. I go through and I I've probably got to 40 or 50 clocks of one sort or another, and they're all critical and all have to be changed. So you've got a very good point, Doug. It's just that most of the nation is doing one thing, and Arizona is doing something else. Arizona may be smarter, but the difference between us, I we really ought to iron this out. I really do think now that would be worth doing. Who would we talk to about this? Ironing out this hours thing really is a pain in the neck. Art, in response to your comments about my previous facts, if God did create everything, then He surely has the responsibility to make sure that nothing bad happens, and not to simply create and run. He should micromanage if He exists. Too many times people make excuses for a God not intervening in a crisis. Mark, the atheist, Louisiana. Mark, why must it be your way? Why? Why? How are you able to judge and know the way God should be? Where did you get that insight and power, Mark? If God decided to create and then not micromanage, but allow something called free will, who are you, Mark, to suggest that he's got it all screwed up? Just wondering. East of the Rockies, you're on the air.
@@ -2179,7 +2179,7 @@ What other lines?
 Well, your eight hundred lines for that. You only had one line open for it.
 
 [02:43:30] Art Bell:  
-Well, for for storytellers, yeah, and the rest of the lines were panel judges.
+Well, for storytellers, yeah, and the rest of the lines were panel judges.
 
 [02:43:37] Caller 34:  
 Well, I had a humdinger of a story, huh? But I'll wait until. Well, I can't call in on those other lines, though.
@@ -2251,7 +2251,7 @@ That's
 Really something. Well,
 
 [02:44:48] Art Bell:  
-You know, you you can't be accused of not providing comic relief.
+You know, you can't be accused of not providing comic relief.
 
 [02:44:53] Caller 34:  
 Yes, sir. Well, it's been nice talking to you. I can't think of anything to attack you on tonight. You, you're just laid back. You know, you're hiding behind this chupa thing. You aren't talking politics. I wonder if that's because you're so depressed because you're losing this battle.
@@ -2565,7 +2565,7 @@ Then there's one other item, and then I'm going to the phones. It is this: “Ar
 Oh, hello.
 
 [03:06:08] Art Bell:  
-Yes, sir. Turn turn your radio off, please.
+Yes, sir. Turn your radio off, please.
 
 [03:06:10] Caller 40:  
 Yes, sir. I just did.
@@ -2583,7 +2583,7 @@ Friday night, beginning at eleven o'clock Pacific time.
 Oh, excellent. If you can, I would like to get an answer to a question. He he said that he was going to be going south and west. So I
 
 [03:06:42] Art Bell:  
-I know you want to know where he's going. I think we are we are not going to get more of an answer than that.
+I know you want to know where he's going. I think we are not going to get more of an answer than that.
 
 [03:06:48] Caller 40:  
 No, no, that's not what I wanted to ask you. But he said before that that the place to be would be places north to avoid problems, I guess, with different diseases and so forth. But he's going south, and I was-it's been kind of curious. It's been on my mind. I was wondering if you might be able to ask him why he's going south, and he recommends other people going north.
@@ -2643,7 +2643,7 @@ Ashland, Ashland, Oregon.
 Yes.
 
 [03:08:31] Art Bell:  
-Uh huh. And what, what is the nightlife like in Ashland?
+Uh huh. And what is the nightlife like in Ashland?
 
 [03:08:35] Caller 41 (Andrew):  
 Oh, actually, there's no place to eat here after midnight.

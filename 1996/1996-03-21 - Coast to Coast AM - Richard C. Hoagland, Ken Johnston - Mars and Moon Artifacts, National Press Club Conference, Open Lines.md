@@ -607,13 +607,13 @@ The thing that struck strikes me about Bean is that Bean was a visual guy. Alan 
 Well, this makes it all the more difficult.
 
 [00:56:28] Richard C. Hoagland:  
-Listen to this. He was asked in an interview. Art, if this was simple, anybody would be doing it. There's a profound mystery here. We got to get to the bottom of the mystery. All right. When when Alan Bean was asked by Newsweek in nineteen what two years ago? When was the 25th anniversary of Apollo 11? All right, the 25th anniversary was 1995. Five.
+Listen to this. He was asked in an interview. Art, if this was simple, anybody would be doing it. There's a profound mystery here. We got to get to the bottom of the mystery. All right. When Alan Bean was asked by Newsweek in nineteen what two years ago? When was the 25th anniversary of Apollo 11? All right, the 25th anniversary was 1995. Five.
 
 [00:56:53] Art Bell:  
 Okay. Last year.
 
 [00:56:55] Richard C. Hoagland:  
-Last year, when Newsweek did a special, you know, issue on on Apollo and the space program.
+Last year, when Newsweek did a special, you know, issue on Apollo and the space program.
 
 [00:57:01] Art Bell:  
 Yes.
@@ -649,7 +649,7 @@ Can I go in on that one?
 Yeah, you may. Sure.
 
 [00:58:28] Ken Johnston:  
-Okay. The same thing is that we discussed how to present this this material, and because it's kind of a progressive process, because when you first look at it, you say, oh, well, that's the moon. I mean, we've been looking at the moon for thousands of years
+Okay. The same thing is that we discussed how to present this material, and because it's kind of a progressive process, because when you first look at it, you say, oh, well, that's the moon. I mean, we've been looking at the moon for thousands of years
 
 [00:58:40] Unknown Speaker 1:  
 Yes.
@@ -733,7 +733,7 @@ Which is why it's a giggle item at the end of the evening news.
 Yeah. All right. Look, you've got these Russian pictures. They you didn't get a chance to show them at the press conference because now I understand you got caught out of time. You had to clear the area. But what about getting them up on my internet site?
 
 [01:02:00] Richard C. Hoagland:  
-Oh yeah. When when I get back to New York, I'm going to be putting all of the images we we had at the press club up on your site.
+Oh yeah. When I get back to New York, I'm going to be putting all of the images we had at the press club up on your site.
 
 [01:02:07] Art Bell:  
 All right. Oh, excellent.
@@ -805,7 +805,7 @@ Whatever, ten million.
 It's more like ten million.
 
 [01:10:24] Art Bell:  
-All right, ten million dollars, and and yet here's Richard C. Hoagland at a press conference with people like Ken Johnston and engineers and others, and they ignore it.
+All right, ten million dollars, and yet here's Richard C. Hoagland at a press conference with people like Ken Johnston and engineers and others, and they ignore it.
 
 [01:10:36] Richard C. Hoagland:  
 Well, what I said, I believe, in response was that the whole premise of SETI is that there are mathematical symbols that would be coming in on radio. There be there be coded signals that would differentiate between background radio static and radio telescope and an actual ET signal, you know, toward directed toward the Earth. And what we have found in the NASA data is is geometric mathematical coded data, not in a radio way, but in pictures and photographs. And we actually have found that same data on the moon in terms of the Clementine data, which we do not have time to get into tonight. The whole point of this press conference is there's a whole perspective on the NASA experience that has been restricted from those outside of the agency,
@@ -853,13 +853,13 @@ So how do you react to that, Ken?
 As I was saying, does that mean I'm going out on that limb a little bit further?
 
 [01:14:13] Art Bell:  
-It sounds like it. And while while we're there, Ken, I want to get back to this. Would you like to make a plea for others like yourself, others that were involved in the program, to come forward?
+It sounds like it. And while we're there, Ken, I want to get back to this. Would you like to make a plea for others like yourself, others that were involved in the program, to come forward?
 
 [01:14:25] Ken Johnston:  
 I was going to say before we broke, a lot of us had the Apollo operations handbooks for the command modules, lunar modules. We've had the schematics, the drawings, the blueprints. I saved a lot of that stuff and put them in boxes, hoping to write my memoirs later on in life. And I know there are a lot of people like myself out there that that have things that, for one reason or another, they decided to pigeon away in that hole. And if if we could start a public repository for this data that that isn't controlled by any agency or government or anything like that, I think it'd be a great opportunity. That's why I put my data and material with it's now called the Enterprise Mission Group. So I'm hoping that others will come forward and do the same thing.
 
 [01:15:07] Richard C. Hoagland:  
-All right, I want to make an announcement. We we announced at the Press Club that we have changed the name of the Mars Mission to the Enterprise Mission.
+All right, I want to make an announcement. We announced at the Press Club that we have changed the name of the Mars Mission to the Enterprise Mission.
 
 [01:15:14] Art Bell:  
 All right.
@@ -1544,7 +1544,7 @@ KSD. It's a gigantic station in St. Louis. How you can hear it for hundreds of m
 Well, she's.
 
 [02:19:43] Art Bell:  
-It's it's 550 on the dial.
+It's 550 on the dial.
 
 [02:19:45] Caller 10 (Kurt):  
 550. Well, she's definitely from Missouri, and you talk about people from Missouri of
@@ -1598,7 +1598,7 @@ Yes.
 And I was curious to know.
 
 [02:21:39] Art Bell:  
-I hope I hope you thought tonight was a good follow-up.
+I hope you thought tonight was a good follow-up.
 
 [02:21:42] Caller 11 (Steve):  
 I really do. I wish it had lasted four hours.
@@ -1631,7 +1631,7 @@ Sure. I sure hope that comes up on your web.
 Yes, indeed.
 
 [02:22:14] Caller 11 (Steve):  
-One one more thing about the comet,
+One more thing about the comet,
 
 [02:22:16] Art Bell:  
 yes, sir.
@@ -1679,7 +1679,7 @@ Any rate, I kind of been listening to a lot of these callers that are calling in
 Sure.
 
 [02:23:55] Caller 12 (Shane):  
-And you've made kind of some comments about how some of the findings by Mr. Hoagland or some of the things he's been finding, and what would happen if if this was released on a national media level.
+And you've made kind of some comments about how some of the findings by Mr. Hoagland or some of the things he's been finding, and what would happen if this was released on a national media level.
 
 [02:24:11] Art Bell:  
 Yes.
@@ -1778,7 +1778,7 @@ Condos.
 Condos. Hey, gotta love it. Nice place to live. Okay, yeah, that's all I wanted to know.
 
 [02:33:06] Art Bell:  
-An old McDonald's with a sign barely hanging in the in the low gravity of the moon, saying “Over three trillion served.”
+An old McDonald's with a sign barely hanging in the low gravity of the moon, saying “Over three trillion served.”
 
 [02:33:13] Caller 13 (Lyle):  
 That's not too bad.
@@ -2228,7 +2228,7 @@ Right,
 Might be dangerous. You might cook yourself, but it might work the other way around. Maybe it would amplify your brainwaves, and you could win the next presidential election or something.
 
 [02:53:45] Caller 22 (Brian):  
-Right. Another comment here on the the whole Richard C. Hoagland and response to him and everything.
+Right. Another comment here on the whole Richard C. Hoagland and response to him and everything.
 
 [02:53:52] Art Bell:  
 Yes.
@@ -2318,13 +2318,13 @@ Oh, another great show that I can't get to sleep because of. Oh, I'm watching wh
 Know, I know. It's like what's next?
 
 [02:57:05] Caller 23 (Pete):  
-Yeah, really. They had they had clips, video clips from the Hoagland conference on too.
+Yeah, really. They had clips, video clips from the Hoagland conference on too.
 
 [02:57:11] Art Bell:  
 Did they?
 
 [02:57:11] Caller 23 (Pete):  
-And they even had a computer graphic, like generated from an Amiga computer, showing the the dome, the spire, and the the glass castle or whatever it is.
+And they even had a computer graphic, like generated from an Amiga computer, showing the dome, the spire, and the glass castle or whatever it is.
 
 [02:57:22] Art Bell:  
 Now, was this on the CBS network or your affiliate?
@@ -2348,13 +2348,13 @@ You know, I'm seeing a couple of patterns here. One is ones are really interesti
 Yes, I did see that.
 
 [02:57:45] Caller 23 (Pete):  
-Now you had these these creatures in the moon, these Selenites, who are spookily resemble the the creatures that Whitley Strieber has on his Communion book.
+Now you had these creatures in the moon, these Selenites, who are spookily resemble the creatures that Whitley Strieber has on his Communion book.
 
 [02:57:59] Art Bell:  
 They probably ought to be called Moonies.
 
 [02:58:00] Caller 23 (Pete):  
-Yeah, and they had they had craters. They were living in craters in the moon that were covered with glass. And it's kind of like is is life imitating art now? You know, a kind of patterning seems to be showing up here. You have H. G. Wells writing a story almost a hundred years ago, and now we're discovering all sorts of strange things going on.
+Yeah, and they had craters. They were living in craters in the moon that were covered with glass. And it's kind of like is life imitating art now? You know, a kind of patterning seems to be showing up here. You have H. G. Wells writing a story almost a hundred years ago, and now we're discovering all sorts of strange things going on.
 
 [02:58:23] Art Bell:  
 Yep.

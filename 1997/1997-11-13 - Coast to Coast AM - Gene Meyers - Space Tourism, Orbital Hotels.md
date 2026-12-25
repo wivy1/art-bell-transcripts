@@ -614,7 +614,7 @@ And that segment we think would be run very broadly on newscasts around the worl
 Oh, look, the coverage would be astounding.
 
 [01:12:44] Gene Meyers:  
-Yeah. So so we've gone to them and we say, look, you may or you may not make money off the stations over the long run, you know, five or six years from now when the first ring is in operation, but you could have a bonanza PR right here at the beginning of the cycle by becoming one of the early official sponsors of this at a much lower level, maybe you know somewhere in the say five to ten million dollar range, which would be enough to get the video done. It would be enough to get study contracts out to not just the aerospace companies, but to these six big shipyards in the United States that are really starving for work now that the because of the defense cutbacks.
+Yeah. So we've gone to them and we say, look, you may or you may not make money off the stations over the long run, you know, five or six years from now when the first ring is in operation, but you could have a bonanza PR right here at the beginning of the cycle by becoming one of the early official sponsors of this at a much lower level, maybe you know somewhere in the say five to ten million dollar range, which would be enough to get the video done. It would be enough to get study contracts out to not just the aerospace companies, but to these six big shipyards in the United States that are really starving for work now that the because of the defense cutbacks.
 
 [01:13:24] Art Bell:  
 Oh yeah, that's another thing. What would this do in the private sector
@@ -842,7 +842,7 @@ Right, the same sort of thing. And then because there's no atmosphere on the Moo
 You described a special location where you would be literally surrounded by glass.
 
 [01:36:30] Gene Meyers:  
-Right. One of the two tanks that are in the center, the top part of the once the tank was assembled, that could be the tip of it could be replaced with a kind of a combination of glass and plastic that would be clear, so that you'd have this huge area, a room that would be about 28 feet in diameter and might be 30 or 40 feet high. There would be glass on all sides, and the design firm over in Hawaii called Wimberly Allison Tong & Goo that that has done some of these interior layouts wanted to have a series of seats. They would be mounted on these would be sort of contour seats that would be mounted on poles that sort of floated you know that not floated but were attached to the top and the bottom of this thing.
+Right. One of the two tanks that are in the center, the top part of the once the tank was assembled, that could be the tip of it could be replaced with a kind of a combination of glass and plastic that would be clear, so that you'd have this huge area, a room that would be about 28 feet in diameter and might be 30 or 40 feet high. There would be glass on all sides, and the design firm over in Hawaii called Wimberly Allison Tong & Goo that has done some of these interior layouts wanted to have a series of seats. They would be mounted on these would be sort of contour seats that would be mounted on poles that sort of floated you know that not floated but were attached to the top and the bottom of this thing.
 
 [01:37:14] Art Bell:  
 Right.
@@ -926,7 +926,7 @@ But you can do it with video in you know thirty seconds. They get the whole pict
 Oh yes.
 
 [01:49:13] Gene Meyers:  
-And that's one of the things that we wanted to do with the original sponsorship money here that that we're angling around for from Carnival and actually the shipyards in the United States. All six of them are interested in sponsoring us in this episode.
+And that's one of the things that we wanted to do with the original sponsorship money here that we're angling around for from Carnival and actually the shipyards in the United States. All six of them are interested in sponsoring us in this episode.
 
 [01:49:26] Art Bell:  
 So this would be all private sector. It would generate.
@@ -1418,7 +1418,7 @@ It's a new area code. The area code that you called me at here was 818, and it's
 I take it that you could supply a newspaper or a magazine or even a TV show. For example, I have friends at Strange Universe and Hard Copy and all the rest of those. They're going to be interested, I know. Magazines, you could supply with photographs and the entire story, and we can get this moving. So if you work for a media organization out there, folks, this is what a nine to five kind of number.
 
 [02:27:41] Gene Meyers:  
-No, it's a home office number, so it's available 24 hours 24 hours a day, although there's a machine here if there's nobody here to pick it up. So, so they can, you know, they can, you can usually get me here at most times of the day.
+No, it's a home office number, so it's available 24 hours 24 hours a day, although there's a machine here if there's nobody here to pick it up. So they can, you know, they can, you can usually get me here at most times of the day.
 
 [02:27:54] Art Bell:  
 Okay, Gene. Again, if you're in the media, folks, let's get this going, and you can help. And this will sell magazines. This will sell TV programs. This will get big ratings. Believe me. So, if you're in the media, call Gene Meyers at area code 626-338-3656. I'm going to say it again, in case you're in the middle of the night there, scratching around for a pen and a paper. It's area code 626-338-3656, and he's Gene Meyers, the guy with the idea. All right, back to it we go. East of the Rockies, you're on the air with Gene Meyers. Where are you calling from, please?
@@ -1745,7 +1745,7 @@ Yes, I've heard of that, and I've read Marshall's book, and I've spoken with him
 Certainly, one of the intermediate steps that he talks about in the book is having a small station up there in order to provide us an initial capability. And I was wondering if some sort of coordination between the two groups would be valuable.
 
 [03:01:44] Gene Meyers:  
-Well, that would be what this first, the first habitable external tank, the first one or two of those that went up there could become. There'd be room on board for a very limited amount of tourism, but there could also be room for initial materials processing and you know some of the other commercial activity that that might go on. Sounds like a number of people are trying to call in, call me over at this same number. That's what this call waiting beep is about.
+Well, that would be what this first, the first habitable external tank, the first one or two of those that went up there could become. There'd be room on board for a very limited amount of tourism, but there could also be room for initial materials processing and you know some of the other commercial activity that might go on. Sounds like a number of people are trying to call in, call me over at this same number. That's what this call waiting beep is about.
 
 [03:02:12] Art Bell:  
 All right. Well, please, everybody. We don't hear the beep. We just hear a brief interruption. Everybody, please don't call right now. Hold on till at the very least after the program, and better yet, Gene is going to be tired. Call him tomorrow.

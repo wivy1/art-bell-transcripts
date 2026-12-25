@@ -2689,7 +2689,7 @@ Hey, Art.
 Hello. It sounds like you're underwater, way under, way under a moon of Jupiter somewhere.
 
 [03:27:48] The digital man (caller):  
-It's it's me again. It's the digital man.
+It's me again. It's the digital man.
 
 [03:27:51] Art Bell:  
 Well, you've got to do something about that. It sounds terrible.
@@ -2962,4 +2962,4 @@ So you get the honors.
 Buen noches, America.
 
 [03:34:42] Art Bell:  
-From Riverside, yeah. That's that's fitting. That's fitting. From the high desert, I'm Art Bell. Good night, America.
+From Riverside, yeah. That's fitting. That's fitting. From the high desert, I'm Art Bell. Good night, America.

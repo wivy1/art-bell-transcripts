@@ -455,7 +455,7 @@ Well, Todd Masters does our special effects, the creature effects, and he's a pr
 Well, it was more than metaphorical. Something coming out of this guy's head. Well, see,
 
 [00:40:28] Bryce Zabel:  
-That's what I'm saying. I mean, what we've done in the series is is make it very real and very physical. There are other people who say, you know, really what's going on is some form of mind control or whatever. Ah. Now, my feeling to my answer to those people would be, well, then go ahead and enjoy Dark Skies and and look at the ganglion as the metaphor for mind control if that's what you want to believe.
+That's what I'm saying. I mean, what we've done in the series is is make it very real and very physical. There are other people who say, you know, really what's going on is some form of mind control or whatever. Ah. Now, my feeling to my answer to those people would be, well, then go ahead and enjoy Dark Skies and look at the ganglion as the metaphor for mind control if that's what you want to believe.
 
 [00:40:49] Art Bell:  
 I see. All right. Hold on, Bryce. We're going to come back and let you face your viewers.
@@ -479,7 +479,7 @@ I am. I wish I had one of your phones. I'd be out in the backyard looking for th
 I guess this is very real indeed, and they have understated the area that it was seen. I mean, if it was seen in Fairbanks, my my.
 
 [00:44:08] Bryce Zabel:  
-You know what's interesting about this is we we have what probably is a meteorite out there flying around, and yet we've been sensitized to being suspicious of official pronouncements or anything these days. And a lot of us are willing to believe almost anything about this report, and we just don't even know right now.
+You know what's interesting about this is we have what probably is a meteorite out there flying around, and yet we've been sensitized to being suspicious of official pronouncements or anything these days. And a lot of us are willing to believe almost anything about this report, and we just don't even know right now.
 
 [00:44:28] Art Bell:  
 Well, Bryce, you remember what you began with in the series, Roswell?
@@ -497,13 +497,13 @@ That's very exactly true. And so what we've come to, where you know people just 
 Huh.
 
 [00:44:43] Bryce Zabel:  
-And and you know, I hope we. I guess that means the power has to go to the people. We have to figure out what to believe.
+And you know, I hope we. I guess that means the power has to go to the people. We have to figure out what to believe.
 
 [00:44:50] Art Bell:  
-In your in your series, you have something called the alien removal technique.
+In your series, you have something called the alien removal technique.
 
 [00:44:59] Bryce Zabel:  
-The alien rejection rejection A R T
+The alien rejection A R T
 
 [00:45:01] Art Bell:  
 A R T yes
@@ -590,7 +590,7 @@ I'm in Fayetteville, North Carolina, WFNC 640. Hey Bryce, got a question for you
 Coincidence?
 
 [00:47:30] Caller 2:  
-I yeah, I don't know. Nonetheless, I'm wondering: is it possible that they're going to rerun the premiere, or can there some way I can get a copy of it on videotape? And got got a nice little gag for you here if you want to hear about it.
+I yeah, I don't know. Nonetheless, I'm wondering: is it possible that they're going to rerun the premiere, or can there some way I can get a copy of it on videotape? And got a nice little gag for you here if you want to hear about it.
 
 [00:47:42] Bryce Zabel:  
 Yeah, let me answer those first. First, I think that they will re air probably not only the pilot but the first episode because they're really kind of linked episodes. I believe that that will be one of the first things NBC would want to do is to re air those when they can to kind of give people who missed them a chance to see them, so I think you'll get a chance to see them on the air. If you want tapes, I don't actually have anything to offer there. However, I will say the internet has a lot of news groups that have got people who have made tapes who might help you out there.
@@ -611,7 +611,7 @@ Yeah,
 When you get in the middle of the part where you're explaining how the where the ganglion is, take their hand and put it on the back of your head and trap it there very lightly, and then and right when you get to the good part, telling how it comes out of the mouth and everything, turn around neck like you're gonna bite them, scare the crap out of them.
 
 [00:49:11] Art Bell:  
-Yeah, it would do that. All right, thank you very much, and I I've got to tell you, Bryce, when before the advertising began, so I might know what it would be about. NBC sent me a videotape that has all kinds of stuff at the beginning saying you will not divulge this, you cannot keep this, you must send this back. You know, Bryce, I'm not going to send it back. Doggone it,
+Yeah, it would do that. All right, thank you very much, and I've got to tell you, Bryce, when before the advertising began, so I might know what it would be about. NBC sent me a videotape that has all kinds of stuff at the beginning saying you will not divulge this, you cannot keep this, you must send this back. You know, Bryce, I'm not going to send it back. Doggone it,
 
 [00:49:32] Bryce Zabel:  
 Art! Just keep the damn thing.
@@ -665,7 +665,7 @@ There are things that appear as spheres that may be high-resolution probes that 
 All right. Well, I'll tell now. Say what I've said to this man previously, and that is a fuel-air explosion is an incredibly violent event, and so that there would be anomalies on the film, seen at the edge of that explosion, with the you know video. If you if you get too bright, it blooms out, and I have a feeling that's what he's seeing, but you never know.
 
 [00:51:13] Bryce Zabel:  
-Now, of course, if I were to use that on the show, it would probably not rise to the level of special effects, and people would say I was cheaping out on the special effects. So so I'd have to do something fake to make people believe it was real. That's the kind of world we live in.
+Now, of course, if I were to use that on the show, it would probably not rise to the level of special effects, and people would say I was cheaping out on the special effects. So I'd have to do something fake to make people believe it was real. That's the kind of world we live in.
 
 [00:51:30] Art Bell:  
 Is that really take the scene or some of the scenes with the ganglions very, very expensive to do?
@@ -677,10 +677,10 @@ Well, they're very time consuming because the the ganglion scene that's in the t
 That's right.
 
 [00:52:21] Bryce Zabel:  
-And and I think we were relatively successful with that one.
+And I think we were relatively successful with that one.
 
 [00:52:25] Art Bell:  
-Where indeed you were. Where does where did you get the the title " Dark Skies" and what does it mean, if anything?
+Where indeed you were. Where does where did you get the title " Dark Skies" and what does it mean, if anything?
 
 [00:52:32] Bryce Zabel:  
 Well, I give Brent the credit for that one. I was working on a series that was that had a lot of the precedents to what "Dark Skies" has become. And when Brent and I started throwing things around one day talking about UFOs, he called me the next day. His wife was my assistant at the time, and he called into her and said, "Tell Bryce to think about Dark Skies, and he can use it if he wants it." And of course, that led to our partnership. And and Dark Skies for us now has taken on. Dark Skies means the resistance that begins to form in 1996 after a TV series is put on the air.
@@ -761,7 +761,7 @@ Well, in its timeslot, we were second. And you have to understand that last year
 Right.
 
 [00:58:46] Bryce Zabel:  
-And in our time slot, we're number one among adults 18 to 49. And and so as far as that goes, NBC, I don't think could be any happier with our performance. And we have you know a lot of growth that we can we can make as people talk about the show and find it. So
+And in our time slot, we're number one among adults 18 to 49. And so as far as that goes, NBC, I don't think could be any happier with our performance. And we have you know a lot of growth that we can make as people talk about the show and find it. So
 
 [00:59:02] Art Bell:  
 A lot of the 70s
@@ -773,7 +773,7 @@ Is all good.
 A lot of the 70 year olds may not be watching, but in that group that you really need, you've got them.
 
 [00:59:09] Bryce Zabel:  
-Well, so far, you know, it seems to be that way. And and I also you know think that. Dark Skies is very friendly to multiple generations. I have, you know, young kids who enjoy watching the show because of the the effects and the the creatures and just the kind of the fun of the thing. But there, but a lot of my contemporaries enjoy the show because of of the '60s angle. And then my father, for example, who is watching the show, is a is a history teacher who I'm sure is watching the show and probably finds certain things to be fairly problematic and other things to be very interesting. But it's fun to watch.
+Well, so far, you know, it seems to be that way. And I also you know think that. Dark Skies is very friendly to multiple generations. I have, you know, young kids who enjoy watching the show because of the effects and the creatures and just the kind of the fun of the thing. But there, but a lot of my contemporaries enjoy the show because of the '60s angle. And then my father, for example, who is watching the show, is a is a history teacher who I'm sure is watching the show and probably finds certain things to be fairly problematic and other things to be very interesting. But it's fun to watch.
 
 [00:59:50] Art Bell:  
 Well, as you move through the years, I think the caller made a very good point about the music. You're already utilizing it, aren't you, at every opportunity to sort of date the time along with the cars and everything else, you have to.
@@ -785,7 +785,7 @@ There's just nothing better art than music to to set the time, and and one of th
 What about mini skirts?
 
 [01:00:47] Bryce Zabel:  
-I I don't know if they're related to the hive or not, but we plan to have them on the series.
+I don't know if they're related to the hive or not, but we plan to have them on the series.
 
 [01:00:52] Art Bell:  
 Yeah, I would imagine so. That
@@ -821,7 +821,7 @@ We're going to definitely get involved in in the whole Watergate affair.
 I knew it. Yes, I knew it.
 
 [01:03:03] Bryce Zabel:  
-And I can only phrase this as a question: Who do you think is Deep Throat? Well, we're going to tell you. That's one thing that Dark Skies does. We we don't tease; we provide answers.
+And I can only phrase this as a question: Who do you think is Deep Throat? Well, we're going to tell you. That's one thing that Dark Skies does. We don't tease; we provide answers.
 
 [01:03:15] Art Bell:  
 You're going to tell us who Deep Throat was.
@@ -833,13 +833,13 @@ You betcha.
 Do you think your telling will be the truth?
 
 [01:03:25] Bryce Zabel:  
-Well, that's a very as we as I think we have discussed already tonight. The truth is a rather slippery thing. I think that there will be elements of truth in even our fictional description, and I leave it up to the the wisdom and the good sense of the the viewers to decide which part is which.
+Well, that's a very as we as I think we have discussed already tonight. The truth is a rather slippery thing. I think that there will be elements of truth in even our fictional description, and I leave it up to the wisdom and the good sense of the viewers to decide which part is which.
 
 [01:03:47] Art Bell:  
 Somebody sends me a fax and wants to know what if a bunch of dark suits, bunch of guys in black suits, white shirts, and narrow ties with the NBC logo on them show up at my door to demand the return of the tape. Ron from Birmingham, Alabama. Answer to that, Ron is I claim self defense. Let's see. P.S. Enjoying dark skies. Only question is, can it keep up the level of interest and excitement it has established thus far?
 
 [01:04:12] Bryce Zabel:  
-I think we can. I think that's our goal, and we certainly intend to do that. Your your listener may be referring to the fact that you can't trot out Roswell and JFK in the same episode every week, and to that extent, that's clearly true. We we can't do that. What we hope to do, though, is build our world of Dark Skies to such a degree, and our characters that inhabit the world of Dark Skies to such a degree, that we don't need Roswell and Kennedy every week for you to stay interested. We thought that we the Roswell Kennedy connection was a very strong way to get the show started because that way you you have a really interesting story to watch while you're getting used to the world of Dark Skies.
+I think we can. I think that's our goal, and we certainly intend to do that. Your listener may be referring to the fact that you can't trot out Roswell and JFK in the same episode every week, and to that extent, that's clearly true. We can't do that. What we hope to do, though, is build our world of Dark Skies to such a degree, and our characters that inhabit the world of Dark Skies to such a degree, that we don't need Roswell and Kennedy every week for you to stay interested. We thought that we the Roswell Kennedy connection was a very strong way to get the show started because that way you have a really interesting story to watch while you're getting used to the world of Dark Skies.
 
 [01:04:56] Art Bell:  
 That's true. First time caller line, you're on the air with Bryce Zabel. Hi.
@@ -902,10 +902,10 @@ See, that's good. You just stopped a bunch of eighteen year olds from packing fr
 Well, first of all, you know, you sort of have to get in the club to be one of the people that they want to sort of trust, you know, writing a pilot for for a TV series because it's a very it's a it requires a whole list of skills that are are learned skills about what it takes to meet these these crushing deadlines and to keep the thing on and the networks are investing so and sort of the studios investing so much money in in television especially our television can we can't afford to take too many chances.
 
 [01:08:35] Art Bell:  
-Yeah, can we ask about that? Sure. How much money did did it cost to get Dark Skies on the air?
+Yeah, can we ask about that? Sure. How much money did it cost to get Dark Skies on the air?
 
 [01:08:42] Bryce Zabel:  
-Well, you know, every I suppose there are some accountants somewhere over at Sony that have the actual specific figures. I know that we were budgeted at the very high end of a two hour and and we probably spent over six million dollars producing our film, which is really nothing. I just read that you know John Travolta made a three-picture deal at twenty million apiece. So that means that for one for showing up for one picture, he's going to make three times what the entire Dark Skies pilot cost.
+Well, you know, every I suppose there are some accountants somewhere over at Sony that have the actual specific figures. I know that we were budgeted at the very high end of a two hour and we probably spent over six million dollars producing our film, which is really nothing. I just read that you know John Travolta made a three-picture deal at twenty million apiece. So that means that for one for showing up for one picture, he's going to make three times what the entire Dark Skies pilot cost.
 
 [01:09:13] Art Bell:  
 All right. Well, here's a good question: If Dark Skies, after the end of the first season, is a big hit,
@@ -1067,7 +1067,7 @@ Three quick ones. Do you thinking about maybe putting something to do with the A
 Well, I'll tell you one of the things that just to give you sort of an insight into how Dark Skies approaches its story selection. Apollo 13's already had a big movie done about it, and a lot of people are talking about it. Our attempt would be probably to if we can't find something really really cool to do about Apollo 13, we have another take. And we in fact, how many Apollo flights were there? There were supposed to be 17, right? Apollo 17. We will do the story of Apollo 18.
 
 [01:15:58] Art Bell:  
-Ah, of course, of course. And you know, I I have a guest frequently. You may know his name, Richard C. Hoagland.
+Ah, of course, of course. And you know, I have a guest frequently. You may know his name, Richard C. Hoagland.
 
 [01:16:06] Bryce Zabel:  
 Oh boy, I know him well.
@@ -1112,7 +1112,7 @@ I think you can't do a series about another life form that is perceived as a hos
 Will you play with the concept that those aliens created us?
 
 [01:19:24] Bryce Zabel:  
-These, you know, we're verging into the one thing I probably because I want to make for a very fun ride for the the fans who will take the ride with us. Yes, I can't reveal some of the ultimate.
+These, you know, we're verging into the one thing I probably because I want to make for a very fun ride for the fans who will take the ride with us. Yes, I can't reveal some of the ultimate.
 
 [01:19:37] Art Bell:  
 That's fine.
@@ -1124,13 +1124,13 @@ Plans that we have. That's fine. But let's put it this way: the interaction that
 Well, that was going to be another question: Will there be other species? And you just really answered that: Yes, there will.
 
 [01:19:59] Bryce Zabel:  
-Well, there there will be. Although, again, I want to make it clear: once people start, if people can either, if we start doing things that that begin to appear repetitive, or we get in a rut, or or people start to think that they've figured it out completely, then we're going to change our game, and we're going to try to become unpredictable and surprising.
+Well, there will be. Although, again, I want to make it clear: once people start, if people can either, if we start doing things that begin to appear repetitive, or we get in a rut, or people start to think that they've figured it out completely, then we're going to change our game, and we're going to try to become unpredictable and surprising.
 
 [01:20:19] Art Bell:  
 One one episode might be an interesting episode about some poor talk show host who gets a bunch of Roswell parts sent to him.
 
 [01:20:26] Bryce Zabel:  
-I must say, I called up your website, and I've been reading about that, and I find it fascinating because what I had a similar kind of experience offered to me last year that did not reach fruition as as yours seems to have, and and I'm fascinated. What do you make of it? Do you think these are the real deal?
+I must say, I called up your website, and I've been reading about that, and I find it fascinating because what I had a similar kind of experience offered to me last year that did not reach fruition as yours seems to have, and I'm fascinated. What do you make of it? Do you think these are the real deal?
 
 [01:20:48] Art Bell:  
 Yes, it appears that way. When I say real deal, these are either extraterrestrial artifacts or they are government artifacts that have come from back engineered Craft. Either way, it's important. Hard evidence.
@@ -1181,10 +1181,10 @@ No, that's exactly right. Some people are appalled by it, and it was slightly ap
 Good way.
 
 [01:25:23] Art Bell:  
-Yeah. Some people are are appalled by the fact that you used it, had to have a monster. But personally, I like monsters, Dear Art: I'd like to know: Is there any plan to work the Alien Autopsy film into Dark Skies at some point?
+Yeah. Some people are appalled by the fact that you used it, had to have a monster. But personally, I like monsters, Dear Art: I'd like to know: Is there any plan to work the Alien Autopsy film into Dark Skies at some point?
 
 [01:25:37] Bryce Zabel:  
-Well, I'll tell you one thing, Art. We we like to look at our series as kind of the Mobius strip of reality. It keeps turning in on itself.
+Well, I'll tell you one thing, Art. We like to look at our series as kind of the Mobius strip of reality. It keeps turning in on itself.
 
 [01:25:45] Art Bell:  
 Sure.
@@ -1193,7 +1193,7 @@ Sure.
 And so the notion that there there is an Alien Autopsy film that there have been knockoffs of it, you know, that may or may not be true, all of that will figure prominently into Dark Skies when we catch up with the time of the Alien Autopsy. I will tell you this, by the way, when we were shooting Dark Skies, we talked to a number of people that we were trying to hire to do our creature effects and also the computer generated effects, and we ran across someone who said that he had been approached in Europe to do the Fox autopsy film, to do the special effects for it. So, so, and and I find that shocking. I don't find it shocking that the thing is fake because it looks like a fake to me, and I think it's been fairly much talked about in that regard. But I find it shocking that Fox might actually have paid somebody to.
 
 [01:26:37] Art Bell:  
-Well, yes and no. Now remember some of the the better special effects people who Fox had on and said we can't do this.
+Well, yes and no. Now remember some of the better special effects people who Fox had on and said we can't do this.
 
 [01:26:45] Bryce Zabel:  
 Sure, I think they were trying to say something to get on TV.

@@ -385,7 +385,7 @@ You think truth? Why? Why would you think? Well, what convinced you?
 Well, I don't know. It just sounds truthful to me.
 
 [00:29:19] Art Bell:  
-All right, and and honest too. I would say.
+All right, and honest too. I would say.
 
 [00:29:22] Caller 8:  
 Yeah.
@@ -424,7 +424,7 @@ Yes, Art. I would have to say I think it's trash.
 Trash, huh?
 
 [00:30:03] Caller 11:  
-Yeah, the story just seemed too generic, and I don't know. It didn't seem like it. I don't know. It just seemed too simple to be to be truth.
+Yeah, the story just seemed too generic, and I don't know. It didn't seem like it. I don't know. It just seemed too simple to be truth.
 
 [00:30:11] Art Bell:  
 Sometimes, of course, the simplest things are true. Where it
@@ -774,7 +774,7 @@ I thought it was quite appropriate.
 He was in the doghouse. Yes, sir. Well, that's a very interesting story, but I think I shall not submit it. I thank you for telling it to us, but I'm not going to submit it to a panel. It is sort of, it's sort of subjective. In the doghouse, huh? All right. Well, these must be quality stories, now, people. Quality stories. Do you hear me? So when we come back, we'll make another stab at it. A couple of them were pretty good here. So far, the panel, panel's gone down in terrible flames. One, two, three in a row. We only submit the good ones to. These have got to be Rod Serling kind of strange stories, folks.
 
 [00:43:21] Art Bell:  
-What we're doing is playing truth or trash, and I better get some good stories here, or we won't be for long. These have got to be weird, Rod Serling-like stories-no ghost stories, No UFO stories. You can either lie your tail end off, or you can tell us the absolute truth. We will then submit it to the panel, and they will, they will, they will tell us whether they think it is truth or trash. So here we go with another one. Let's see what we get. This sounds kind of interesting. What is your first name, please?
+What we're doing is playing truth or trash, and I better get some good stories here, or we won't be for long. These have got to be weird, Rod Serling-like stories-no ghost stories, No UFO stories. You can either lie your tail end off, or you can tell us the absolute truth. We will then submit it to the panel, and they will tell us whether they think it is truth or trash. So here we go with another one. Let's see what we get. This sounds kind of interesting. What is your first name, please?
 
 [00:43:57] Caller 20 (Bill):  
 Bill.
@@ -926,7 +926,7 @@ All right. You're not saying that just based on what my last caller said.
 No.
 
 [00:46:59] Art Bell:  
-Okay. All right. Thank you. Where Where are you?
+Okay. All right. Thank you. Where are you?
 
 [00:47:02] Caller 22:  
 I'm Milwaukee, Wisconsin.
@@ -1433,7 +1433,7 @@ All right.
 I'll tell you in a minute because I saw this, and telepathically, one guy said to the second guy, "Do you think he saw us?" The second one said, "No, I don't think so." The first one said, "Good, it saved his life." Now you understand. I did. I couldn't hear him doing seventy miles an hour, but I heard him say it. Believe me. Well, I went back home. I was living in a on the mainland. Next morning, I got- went and bought a newspaper trying to find out what had happened. The the names were kind of sketchy. One of them was named Doctor Valentine. One was named Doctor Jessup. I think, and an article said that Doctor Jessup was taking a manuscript that involved the Philadelphia Project out to out Rickenbacker Causeway to Key Biscayne Island to give him the book, but he never made it. So, and but these two guys were the the last two living doctors that had been involved in in for four days. I walked around in 1959, and it was the scariest. One of the scariest.
 
 [01:06:03] Art Bell:  
-And and what was the real date?
+And what was the real date?
 
 [01:06:06] Caller 37 (Lance):  
 The real date was I was living in 1965. I was this was six years earlier, and the newspaper I went and bought the newspaper, and some of even the buildings weren't even there yet. So it looked like I was locked out of time or locked in another time or something.
@@ -1992,7 +1992,7 @@ Oh no! All right, that is worthy. That's disgusting. God, that goes with the too
 Truth.
 
 [01:32:32] Art Bell:  
-Truth. Have you have you heard that story somewhere else?
+Truth. Have you heard that story somewhere else?
 
 [01:32:34] Caller 57:  
 No, I haven't.
@@ -2066,7 +2066,7 @@ Ron. All right.
 All right, Ron.
 
 [01:34:27] Caller 61 (Ron):  
-I was going down the highway and I seen this this car pulled over, and so I pulled over and there was this lady there and she had a flat tire, and so I got out of the car and I helped her fix the flat tire and everything. And she was really happy that I helped her out.
+I was going down the highway and I seen this car pulled over, and so I pulled over and there was this lady there and she had a flat tire, and so I got out of the car and I helped her fix the flat tire and everything. And she was really happy that I helped her out.
 
 [01:34:42] Art Bell:  
 A real gentleman.
@@ -2093,7 +2093,7 @@ Really?
 The truth.
 
 [01:35:18] Art Bell:  
-Ah, and and so you got a you got a free TV, a color TV from Mrs. Nat King Cole.
+Ah, and so you got a free TV, a color TV from Mrs. Nat King Cole.
 
 [01:35:25] Caller 61 (Ron):  
 Right.
@@ -2192,7 +2192,7 @@ Well, it seems like we're kind of on the celebrity thing, but well, I might as w
 All right.
 
 [01:37:28] Caller 65 (Eric):  
-I'm an actor. Made made a living at it for a while, and it's been kind of dry here for the past couple of years, and I've had to do various odd jobs.
+I'm an actor. Made a living at it for a while, and it's been kind of dry here for the past couple of years, and I've had to do various odd jobs.
 
 [01:37:37] Art Bell:  
 In other words, you weren't in ID4.
@@ -2345,7 +2345,7 @@ Angel Eyes.
 Yeah.
 
 [01:45:15] Art Bell:  
-All right. I don't know if I'd have picked that name, but but Angel Eyes, fine. Is that what your girlfriend calls you, or your wife, or something?
+All right. I don't know if I'd have picked that name, but Angel Eyes, fine. Is that what your girlfriend calls you, or your wife, or something?
 
 [01:45:23] Caller 71 (Angel Eyes):  
 No, that's my CB handle, Art.
@@ -2617,7 +2617,7 @@ Now it's one of those things where a prop plane, a little prop plane, takes you 
 Exactly. In fact, it was a guy named Christiansen who had a crop duster up there at near a calf haven there.
 
 [01:52:15] Art Bell:  
-Well, I know of the person and I know of the place, so yes, go ahead. So, so he took you up.
+Well, I know of the person and I know of the place, so yes, go ahead. So he took you up.
 
 [01:52:21] Caller 75 (Rich):  
 Yeah, he gave me a tow, and I released there over Hidden Hills Ranch, and I flew north, and my destination was Ash Meadows.
