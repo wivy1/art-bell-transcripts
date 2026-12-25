@@ -1744,7 +1744,7 @@ Absolutely, mutual fear. What that was my job was to enforce the mutually assure
 Yes.
 
 [02:10:40] Dale Brown:  
-To prove to the Soviets, excuse me, and to prove to the rest of the world that I was ready and able to do the mission that even if they launched an attack out of the blue, I could- I proved them on a daily basis that I could launch my bomber in time to survive even a nuclear missile launch from the from a submarine with a missile flight time of even less than eight minutes.
+To prove to the Soviets, excuse me, and to prove to the rest of the world that I was ready and able to do the mission that even if they launched an attack out of the blue, I could- I proved them on a daily basis that I could launch my bomber in time to survive even a nuclear missile launch from the from a submarine with a missile flight time of even less than 8 minutes.
 
 [02:11:11] Art Bell:  
 Mutual assured destruction, Dale, depends on the other man or the other nation being at least semi-rational and not suicidal, and doggone, you could pretty well depend on that, and so that's why it worked.

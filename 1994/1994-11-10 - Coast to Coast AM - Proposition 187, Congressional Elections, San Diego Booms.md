@@ -2007,7 +2007,7 @@ Yes. Good morning, Art.
 Ah, good morning to you.
 
 [02:03:53] Caller 35:  
-Ah, about asking Clinton to resign. I don't think we should. After all, if he has any wind under his sails now, it'd have to be from the Republicans, wouldn't it? And that's a good way to test the Republicans. And I wouldn't want Gore. And I really didn't. Gingrich didn't he throw forty votes towards the crime bill when it passed?
+Ah, about asking Clinton to resign. I don't think we should. After all, if he has any wind under his sails now, it'd have to be from the Republicans, wouldn't it? And that's a good way to test the Republicans. And I wouldn't want Gore. And I really didn't. Gingrich didn't he throw 40 votes towards the crime bill when it passed?
 
 [02:04:18] Art Bell:  
 Yes, and for that, for that, I shall not easily or soon forgive him. But he is going to be the new Speaker of the House.

@@ -1193,7 +1193,7 @@ Yeah, that's what I'm saying.
 Why are you not concerned?
 
 [01:23:53] Caller 25 (Martin):  
-Because I do know that this is not over. I know that in ten years, when my nephew, who was just born on August 8 of this year,
+Because I do know that this is not over. I know that in 10 years, when my nephew, who was just born on August 8 of this year,
 
 [01:24:10] Art Bell:  
 Real quick, Martin, we're out of time. Yes,
@@ -1523,7 +1523,7 @@ I received a questionnaire sponsored by a major magazine. I guess I probably sho
 Okay.
 
 [01:50:23] Caller 33:  
-Should America make it easier for foreigners to immigrate and become citizens here? Should we reinstate the draft to build up our armed forces? Do you think the greatest foreign affairs challenge facing America in the next ten years will be China, Russia, or terrorism? As we cut the crime rate, are we paying enough attention or too little attention to the civil liberties of our citizens?
+Should America make it easier for foreigners to immigrate and become citizens here? Should we reinstate the draft to build up our armed forces? Do you think the greatest foreign affairs challenge facing America in the next 10 years will be China, Russia, or terrorism? As we cut the crime rate, are we paying enough attention or too little attention to the civil liberties of our citizens?
 
 [01:50:51] Art Bell:  
 Well, I think that these are questions that you could imagine would be asked without imagining a coincidence. You know, if that's where you're going with this.

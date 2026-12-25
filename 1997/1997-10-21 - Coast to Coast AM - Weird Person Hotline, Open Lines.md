@@ -286,7 +286,7 @@ I'm pretty much new to your show. Okay. While you were gone, I was pretty much h
 Yes, sir.
 
 [00:36:31] Caller 4 (Ryan):  
-And my first sitting, I went through probably ninety-five pages. Okay. And I couldn't put it down.
+And my first sitting, I went through probably 95 pages. Okay. And I couldn't put it down.
 
 [00:36:40] Art Bell:  
 Well, it's you know, I've had a lot of success with the book. It is now number four on the New York Times business bestseller list. I'm really very happy. I'll tell you a little secret about that book.

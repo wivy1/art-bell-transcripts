@@ -1202,7 +1202,7 @@ Wernher von Braun was an extremely good salesman in that area, and that's what w
 Yes, I do.
 
 [01:20:21] David Adair:  
-And that is all I have. I didn't get a handheld calculator until ten years later with Texas Instruments. So, you know, it's tough, y'all. I'm having to do a lot of math here in my head, and finally, I just come to the end of my rope. I couldn't get this thing to close. The best I finally came up with some other people's help, we came up with about five seconds. We could sustain the thing for five seconds on a toroidal compressor cone design.
+And that is all I have. I didn't get a handheld calculator until 10 years later with Texas Instruments. So, you know, it's tough, y'all. I'm having to do a lot of math here in my head, and finally, I just come to the end of my rope. I couldn't get this thing to close. The best I finally came up with some other people's help, we came up with about five seconds. We could sustain the thing for five seconds on a toroidal compressor cone design.
 
 [01:20:50] Art Bell:  
 You could do what now? You could

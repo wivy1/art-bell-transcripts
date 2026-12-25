@@ -1549,10 +1549,10 @@ All right. One of the things that can change, and you're right, everything are y
 There are none.
 
 [02:11:12] Art Bell:  
-But you do mention something about discoveries that, in all probability, staying with you here, will be made in the next decade, ten years. What do you see ahead? Just immediately ahead, ten years.
+But you do mention something about discoveries that, in all probability, staying with you here, will be made in the next decade, 10 years. What do you see ahead? Just immediately ahead, 10 years.
 
 [02:11:33] Alex Collier:  
-Okay. According to the Andromedans, these are the highest probabilities of things that are going to occur in the next ten years. Now, I gave this information in 1994, and some of these things that I'm going to read have come about. For example, between June and October of 2003, there is a strong probability that we will wake up one morning and the moon will no longer be there.
+Okay. According to the Andromedans, these are the highest probabilities of things that are going to occur in the next 10 years. Now, I gave this information in 1994, and some of these things that I'm going to read have come about. For example, between June and October of 2003, there is a strong probability that we will wake up one morning and the moon will no longer be there.
 
 [02:12:03] Art Bell:  
 What?

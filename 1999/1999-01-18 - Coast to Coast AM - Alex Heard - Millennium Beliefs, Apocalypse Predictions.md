@@ -116,7 +116,7 @@ But the question is, we should watch them. I think, don't you? Very carefully, t
 And we'll actually be having stories about that topic in the months ahead. We are trying to keep on top of that. I mean, it's obviously whether you think it's doomsday or just that it's going to be a headache. It's a real thing. Whatever ends up happening with it,
 
 [00:06:03] Art Bell:  
-Let me tell you. I had an expert on the power grid on a few nights ago, but discounting his guest appearance, I opened the line to power company employees, and I bet I had no less than ten calls from power company employees who said, "Guess what? Our bosses, our management, they're all going out and buying generators and putting solar power in."
+Let me tell you. I had an expert on the power grid on a few nights ago, but discounting his guest appearance, I opened the line to power company employees, and I bet I had no less than 10 calls from power company employees who said, "Guess what? Our bosses, our management, they're all going out and buying generators and putting solar power in."
 
 [00:06:30] Alex Heard:  
 That's interesting.
@@ -212,7 +212,7 @@ Well, yeah, that's where I was just about to say. Did you hear what Jerry Falwel
 Oh yeah,
 
 [00:10:29] Art Bell:  
-And the antichrist is here on earth now, and he believes Christ will come back within ten years.
+And the antichrist is here on earth now, and he believes Christ will come back within 10 years.
 
 [00:10:35] Alex Heard:  
 Right, and the other part of that that was, I think, raised eyebrows was his statement that he's sure the antichrist is a male, which seems logical, and that he's certainly a Jewish male.

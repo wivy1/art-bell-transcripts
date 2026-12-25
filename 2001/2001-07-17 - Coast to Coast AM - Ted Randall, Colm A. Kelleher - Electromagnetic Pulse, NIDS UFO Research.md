@@ -939,7 +939,7 @@ Early 2000. That was actually centered around Scott Air Force Base. That object,
 Has NIDS reached any conclusion with regard to that amazing sighting?
 
 [01:12:51] Colm A. Kelleher:  
-That was really the beginning of our interest in these large triangle or wedge shaped objects, and we the fact that it was so near Scott Air Force Base is it's one of a hundred and thirty sightings that we now have, but we're fairly sure that it was associated with Scott Air Force Base, or else it was monitoring Scott Air Force Base. So, short answer to your question, Art, is that we haven't come down on either side yet.
+That was really the beginning of our interest in these large triangle or wedge shaped objects, and we the fact that it was so near Scott Air Force Base is it's one of 130 sightings that we now have, but we're fairly sure that it was associated with Scott Air Force Base, or else it was monitoring Scott Air Force Base. So, short answer to your question, Art, is that we haven't come down on either side yet.
 
 [01:13:18] Art Bell:  
 Do you have any personal best guesses about whether we're dealing with aircraft that our military has designed, or aircraft that our military may have designed, with help?

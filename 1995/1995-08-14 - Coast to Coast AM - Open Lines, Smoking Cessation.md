@@ -1056,7 +1056,7 @@ Boy, you'd have to be screaming at four megapixels times two bytes each. That's 
 No, it isn't.
 
 [01:14:40] Art Bell:  
-Not, not for a month. 9,600, you'd take that in under five minutes, guaranteed.
+Not, not for a month. 9,600, you'd take that in under 5 minutes, guaranteed.
 
 [01:14:44] Caller 17:  
 That Hale-Bopp- did a few calculations. The- I got the orbital elements. This thing, when it's farthest away from the sun, is 300 astronomical units away, and that's about ten times as far as Pluto. So this is far out, probably the outer range of what they call the Kuiper Belt.

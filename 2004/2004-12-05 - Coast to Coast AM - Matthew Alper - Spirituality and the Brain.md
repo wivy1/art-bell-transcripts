@@ -1047,7 +1047,7 @@ Well, I don't support the notion that there's any master plan that there's some 
 We are actually getting to the point where life extension may soon, with genetic leaps and bounds, move into well, you might not live forever, but you might live until you have an accident.
 
 [01:20:59] Matthew Alper:  
-True, but I'm saying ultimately the human species is doomed to extinction. Whether it's from you know at some point there will be a natural cause, whether it's in 50 years or a thousand years, or if we're as lucky to live, you know, for such a long period, ultimately, like I said, the sun is going to burn out.
+True, but I'm saying ultimately the human species is doomed to extinction. Whether it's from you know at some point there will be a natural cause, whether it's in 50 years or 1,000 years, or if we're as lucky to live, you know, for such a long period, ultimately, like I said, the sun is going to burn out.
 
 [01:21:19] Art Bell:  
 Well, unless we're able to finally learn how to travel vast distances and infest other planets.
@@ -1602,7 +1602,7 @@ As in God part of the brain. Not only will they be able to read up on my book, w
 You really send out autographed copies still?
 
 [02:06:13] Matthew Alper:  
-Autographed copies of The God Part of the Brain, and as a matter of fact, there's only about a thousand copies left, and I don't even know if I'm going to reprint again. So this might be my last stand and the last chance for those people out there to get a copy of this tome.
+Autographed copies of The God Part of the Brain, and as a matter of fact, there's only about 1,000 copies left, and I don't even know if I'm going to reprint again. So this might be my last stand and the last chance for those people out there to get a copy of this tome.
 
 [02:06:27] Art Bell:  
 No kidding.

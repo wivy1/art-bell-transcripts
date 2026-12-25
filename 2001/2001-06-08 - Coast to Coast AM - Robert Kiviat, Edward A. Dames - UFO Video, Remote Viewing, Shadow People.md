@@ -188,7 +188,7 @@ Well, it's a good question. Our understanding is that she actually was watching 
 I see.
 
 [00:23:37] Robert Kiviat:  
-It's rather incredible because again, and provenance isn't always the best. And one of the things I aired on NBC back in '93, and you mentioned at the introduction, was this video that's known as the Guardian video. Here's a videotape that was disseminated rather nicely. It was given to two top UFO researchers, one in England, one in the USA. Luckily, we had just had on our show, *Now It Can Be Told* with Geraldo Rivera, the guy that- when I was there in New York, and as I was moving over to *Unsolved Mysteries*, I had this story that had just broken of a UFO appearing to land in a Canadian field, and it was sent in by the Guardian with a fingerprint, and no one knows who this guy is. So here we are, probably what now almost ten years later, you know, with a mystery that no one knows where the video came from.
+It's rather incredible because again, and provenance isn't always the best. And one of the things I aired on NBC back in '93, and you mentioned at the introduction, was this video that's known as the Guardian video. Here's a videotape that was disseminated rather nicely. It was given to two top UFO researchers, one in England, one in the USA. Luckily, we had just had on our show, *Now It Can Be Told* with Geraldo Rivera, the guy that- when I was there in New York, and as I was moving over to *Unsolved Mysteries*, I had this story that had just broken of a UFO appearing to land in a Canadian field, and it was sent in by the Guardian with a fingerprint, and no one knows who this guy is. So here we are, probably what now almost 10 years later, you know, with a mystery that no one knows where the video came from.
 
 [00:24:24] Art Bell:  
 So the Guardian provided his presumably his fingerprint.
@@ -200,7 +200,7 @@ It's a fingerprint, Art. It looks like someone printed, not a real kind of finge
 I was figuring maybe the Guardian would be back shortly for his residuals with his fingerprint.
 
 [00:24:55] Robert Kiviat:  
-You know, it's one of the most amazing videos to date, and I don't think there's been like an ounce of research that found any closure who this person is. And there are people, and I will mention on the radio tonight who are studying it very heavily. And the guy who broke it, a guy named Bob Oechsler, and to some degree a guy named Timothy Good, they were the ones who got this video tape sent to them. And they, Bob Oechsler for sure, has been studying it to this day. Again, almost ten years later, Art.
+You know, it's one of the most amazing videos to date, and I don't think there's been like an ounce of research that found any closure who this person is. And there are people, and I will mention on the radio tonight who are studying it very heavily. And the guy who broke it, a guy named Bob Oechsler, and to some degree a guy named Timothy Good, they were the ones who got this video tape sent to them. And they, Bob Oechsler for sure, has been studying it to this day. Again, almost 10 years later, Art.
 
 [00:25:24] Art Bell:  
 Well, there you are. See, that's what happens to me, Bob. These things are like the one I've got up there tonight. They're dropped in my lap, you know, and no providence. Here it is, Bud.
@@ -910,7 +910,7 @@ It's a remote viewing training kit. It's a result of 20 years of my experience a
 What's in Mindazzle? Tell them what's in it.
 
 [01:28:49] Ed Dames:  
-There is what is most important in Mindazzle, other than the fact that it's a work of art by an award-winning designer. It is Ben Lizardi is he's a master craftsman. It is a very terse, elegant protocol, a set of instructions that allows you within three minutes of time to be a remote viewer. Three minutes to describe one of 180 sealed, hand sealed in black envelopes, photographic targets. That's what's in this box.
+There is what is most important in Mindazzle, other than the fact that it's a work of art by an award-winning designer. It is Ben Lizardi is he's a master craftsman. It is a very terse, elegant protocol, a set of instructions that allows you within 3 minutes of time to be a remote viewer. 3 minutes to describe one of 180 sealed, hand sealed in black envelopes, photographic targets. That's what's in this box.
 
 [01:29:21] Art Bell:  
 So in other words, you take out one of the envelopes. That is your target, and you can actually test your ability quite readily, and continue to do it and try to improve it with Mindazzle. Right.
@@ -1522,7 +1522,7 @@ Rather than the northern hemisphere in terms of food, Art, food, because the nor
 Oh, Laurance Rockefeller.
 
 [02:17:15] Ed Dames:  
-Yes, years ago, my remote viewer, my remote viewing team was contracted by him to study the ozone problem. We did a contract called "Atmospheric Ozone Depletion: Projected Consequences and Remedial Technologies." And the results of that contract were: there are no remedial technologies. The ozone layer is going, and in about fifty to a hundred years, Earth is going to suffer tremendously as a result of that. And weather, there will no longer be seasons.
+Yes, years ago, my remote viewer, my remote viewing team was contracted by him to study the ozone problem. We did a contract called "Atmospheric Ozone Depletion: Projected Consequences and Remedial Technologies." And the results of that contract were: there are no remedial technologies. The ozone layer is going, and in about 50 to 100 years, Earth is going to suffer tremendously as a result of that. And weather, there will no longer be seasons.
 
 [02:17:46] Art Bell:  
 Now you know the scientists said are saying that the ozone layer will replenish itself when we stop putting CFCs by the tonful into the atmosphere. Why there would be a period of time, the scientists said, and then the ozone would begin to replenish itself. Well, the holes are getting bigger and bigger still. Nobody's seen any replenishment yet, and you're saying they're not.
@@ -1819,7 +1819,7 @@ Well, let's put things in perspective.
 How would we not be fooled?
 
 [02:39:39] Ed Dames:  
-I understand. At what cost, though? So, as individuals, you and I, perhaps, you know, nominally have maybe thirty years left of life. Just you know, nominally.
+I understand. At what cost, though? So, as individuals, you and I, perhaps, you know, nominally have maybe 30 years left of life. Just you know, nominally.
 
 [02:39:47] Art Bell:  
 No, that's probably right.

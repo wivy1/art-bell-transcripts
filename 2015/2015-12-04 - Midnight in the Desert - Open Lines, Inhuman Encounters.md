@@ -1864,7 +1864,7 @@ It's the early '90s. It's the early '90s, and I had been practicing certain tant
 Okay.
 
 [01:45:59] Caller 20 (Fontaine):  
-It's been studied for like four thousand years by the Hindus, and they've really got a lot of writings on this. And I tell warn everybody, don't try this at home.
+It's been studied for like 4,000 years by the Hindus, and they've really got a lot of writings on this. And I tell warn everybody, don't try this at home.
 
 [01:46:08] Art Bell:  
 Okay.

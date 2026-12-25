@@ -446,7 +446,7 @@ Yeah, they're saying if the shelves go, but if the whole ice content around the 
 200 feet.
 
 [00:36:10] Stan Deyo:  
-Well, you know, they're already warning people in Australia and down some of the islands in the south, the southwest Pacific. They're not going to be here in ten to twenty years. The water level is climbing, and don't buy you know beach shore property in Queensland on the you know the North.
+Well, you know, they're already warning people in Australia and down some of the islands in the south, the southwest Pacific. They're not going to be here in 10 to 20 years. The water level is climbing, and don't buy you know beach shore property in Queensland on the you know the North.
 
 [00:36:24] Art Bell:  
 The North Pole is melting too. Yep. Our Navy now has a plan for navigation of the North Pole Sea. What they say is going to be a sea. No more hiding under the ice for our nuclear submarines or anything like that. They're projecting it'll be a sea, and it'll have to be patrolled.

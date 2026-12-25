@@ -564,7 +564,7 @@ Oh, you bet!
 And this freezeover would definitely affect Central Europe and Russia.
 
 [00:55:04] Art Bell:  
-Well, even if it happened as quickly as they suggest, say in ten years, there would be increasing incremental but very fast pressure. Europe would begin to freeze. They would need a very great deal of fuel to keep from dying.
+Well, even if it happened as quickly as they suggest, say in 10 years, there would be increasing incremental but very fast pressure. Europe would begin to freeze. They would need a very great deal of fuel to keep from dying.
 
 [00:55:21] Caller 7 (Luke):  
 That's right. In this move of ours with Great Britain into Iraq and Afghanistan and around the Caspian Sea area.
@@ -1493,7 +1493,7 @@ The first thing is to send ships to the place where the Gulf Stream is to keep c
 Oh.
 
 [01:35:08] Caller 20 (Esther):  
-Ah, the third thing is we should send underground places where people can live because there may be overpopulation. This would not work if there was a global warming, but if we have global cooling, it might work. And the fourth idea is that since we hopefully have ten years on this, that we should work on spaceships so we could colonize other planets to escape from what's happening. So those are my four ideas. I don't know how good they are.
+Ah, the third thing is we should send underground places where people can live because there may be overpopulation. This would not work if there was a global warming, but if we have global cooling, it might work. And the fourth idea is that since we hopefully have 10 years on this, that we should work on spaceships so we could colonize other planets to escape from what's happening. So those are my four ideas. I don't know how good they are.
 
 [01:35:41] Art Bell:  
 Well, at least they're ideas.
@@ -1859,7 +1859,7 @@ Yes, sir.
 Yeah. It. If you shut off the Gulf Stream, which is about what's going to happen, shut off the rest of these currents as well, which brings cold water up to the equators in the Pacific.
 
 [01:50:14] Art Bell:  
-A chain of events would begin, and it would happen. They used to think slowly, but now, of course, we know it can happen virtually overnight, in even less than ten years. It could. Well, there's a quote in here. You know, one scientist says like that, like throwing a switch, and once it's thrown, events are going to occur. There's nothing we can do to stop them. We can perhaps move our crop growing somewhere else and try and do things that'll help the human race along, but there's not a hell of a lot we can do to stop it.
+A chain of events would begin, and it would happen. They used to think slowly, but now, of course, we know it can happen virtually overnight, in even less than 10 years. It could. Well, there's a quote in here. You know, one scientist says like that, like throwing a switch, and once it's thrown, events are going to occur. There's nothing we can do to stop them. We can perhaps move our crop growing somewhere else and try and do things that'll help the human race along, but there's not a hell of a lot we can do to stop it.
 
 [01:50:47] Caller 24 (Daniel):  
 Well, not only that, it's going to put the world in enough turmoil at the same time that it's going to be difficult for one nation to help another because they're going to be busy helping themselves.
@@ -1889,7 +1889,7 @@ I can't imagine that would hold up. Not under that kind of immense worldwide pre
 Yeah. The idea of sitting down and watching TV and seeing a sports game may be out of the question at this period of time.
 
 [01:52:16] Art Bell:  
-Yes, our entire understanding of life as it is right now, in ten years, it's hard to think of it. You know, it's hard to think of it. But in ten years or less, it could all be gone, and these would be what would be taught in the history books as good old days, you know, before it happened.
+Yes, our entire understanding of life as it is right now, in 10 years, it's hard to think of it. You know, it's hard to think of it. But in ten years or less, it could all be gone, and these would be what would be taught in the history books as good old days, you know, before it happened.
 
 [01:52:37] Caller 24 (Daniel):  
 Yeah. Well, I remember some of the good old days of the past, and they weren't so good old. And so, I don't know. Like I said, it's going to be the lucky few, and a lot of adaptation all at the same time. Basically, we're going to have to learn to help ourselves.

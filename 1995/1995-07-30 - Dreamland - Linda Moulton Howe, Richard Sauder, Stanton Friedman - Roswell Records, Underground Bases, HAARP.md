@@ -472,7 +472,7 @@ Sounds good. Before we do that, why don't I give people the eight hundred number
 Sure.
 
 [00:56:53] Richard Sauder:  
-The title of my book is Underground Bases and Tunnels: What Is the Government Trying to Hide? You may refer to it as underground bases and tunnels. The number is 1-800-497-6646. That's 1-800-497-6646. And it might be added, there are fifty pages of photographs and illustrations in the book. I have a lot of illustrations, diagrams, photos that you will find absolutely fascinating. I guarantee you. And I think in the next edition of the book, I will have even more.
+The title of my book is Underground Bases and Tunnels: What Is the Government Trying to Hide? You may refer to it as underground bases and tunnels. The number is 1-800-497-6646. That's 1-800-497-6646. And it might be added, there are 50 pages of photographs and illustrations in the book. I have a lot of illustrations, diagrams, photos that you will find absolutely fascinating. I guarantee you. And I think in the next edition of the book, I will have even more.
 
 I also have plenty of footnotes and documentation in the back of the book for those who want to delve more deeply into this and follow the paper trail for themselves. There is one to be followed and to be delved into and and the documentation I provide will start you on your way.
 
@@ -931,7 +931,7 @@ There is whether you want to talk about the weather, geologic activity, sociolog
 [01:26:49] Richard Sauder:  
 Well, let me say that that there may be a biological basis for this, and and we may be sensing what is actually happening on a molecular and cellular level in our bodies.
 
-I'll give an example of what I mean. There was a little news item that appeared in the Albuquerque, New Mexico paper a couple of weeks ago, indicating that biological research teams that have gone into the vicinity of Chernobyl in Russia, where the nuclear disaster occurred back in the 1980s, have discovered that the mice there have mutated so quickly under the pressure or the impact of the extreme radioactive contamination of their environment that the native rice mice in the Chernobyl region have had such a great change in their DNA that their DNA is now different from other related species of mice, so much different that it varies from the DNA of related species of mice more than the DNA of mice differs from the DNA of rats. Wow! That's in ten years.
+I'll give an example of what I mean. There was a little news item that appeared in the Albuquerque, New Mexico paper a couple of weeks ago, indicating that biological research teams that have gone into the vicinity of Chernobyl in Russia, where the nuclear disaster occurred back in the 1980s, have discovered that the mice there have mutated so quickly under the pressure or the impact of the extreme radioactive contamination of their environment that the native rice mice in the Chernobyl region have had such a great change in their DNA that their DNA is now different from other related species of mice, so much different that it varies from the DNA of related species of mice more than the DNA of mice differs from the DNA of rats. Wow! That's in 10 years.
 
 So I would assume that if radioactivity can have that kind of influence on the genetic code of mice, that the pervasive radioactivity is having an effect on human DNA as well.
 

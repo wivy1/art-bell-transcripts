@@ -430,7 +430,7 @@ These murders happened around. oh well, there's a there's a division of a window
 Correct.
 
 [00:54:57] Vincent Bugliosi:  
-The first officer arrives right after midnight. Okay, there were eighteen uniformed officers that arrived there before Fuhrman. All of them saw only one glove, so there was no second glove there for Fuhrman to pick up and deposit at Rockingham. So even if he wanted to, even if he wanted to frame Simpson by planting the glove, there was no second glove there, unless eighteen officers would have been willing to take the stand and commit perjury for Fuhrman. Now, mind you, eighteen officers, they all they all made this statement in in front of internal affairs, but but but Clark only called two out of the eighteen to the witness stand instead of calling the other sixteen. She had the other sixteen there. She knew their names. She didn't bother calling all eighteen. The more you call to that stand, the greater the unlikelihood that all eighteen are going to commit perjury in a capital case just to help someone, most of whom they didn't even know. Fuhrman.
+The first officer arrives right after midnight. Okay, there were eighteen uniformed officers that arrived there before Fuhrman. All of them saw only one glove, so there was no second glove there for Fuhrman to pick up and deposit at Rockingham. So even if he wanted to, even if he wanted to frame Simpson by planting the glove, there was no second glove there, unless 18 officers would have been willing to take the stand and commit perjury for Fuhrman. Now, mind you, eighteen officers, they all they all made this statement in in front of internal affairs, but but but Clark only called two out of the eighteen to the witness stand instead of calling the other sixteen. She had the other sixteen there. She knew their names. She didn't bother calling all eighteen. The more you call to that stand, the greater the unlikelihood that all eighteen are going to commit perjury in a capital case just to help someone, most of whom they didn't even know. Fuhrman.
 
 [00:55:52] Art Bell:  
 Why didn't she do that?
@@ -1770,7 +1770,7 @@ You know, right after-remember when they had the problem with the FBI files and 
 Of course.
 
 [02:17:14] Caller 21 (Lynn):  
-I don't know. You hadn't mentioned anything about it on your show, but I heard a news report like three or four days after that that the White House had fired seven hundred employees who were security check staff and were replacing them with private, with a private contractor.
+I don't know. You hadn't mentioned anything about it on your show, but I heard a news report like three or four days after that that the White House had fired 700 employees who were security check staff and were replacing them with private, with a private contractor.
 
 [02:17:34] Art Bell:  
 No, I was not aware of that.

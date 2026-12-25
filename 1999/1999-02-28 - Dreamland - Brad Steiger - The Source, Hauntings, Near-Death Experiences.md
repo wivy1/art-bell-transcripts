@@ -97,7 +97,7 @@ All right, Linda. Thank you very much, and we will of course catch you next Sund
 This is KOMO. KOMO. KOMO. News Talk 1000.
 
 [00:25:31] Unknown Speaker 2 (recording):  
-Join Tony Miner and me for the top news plus traffic and weather every six minutes. That's five to nine weekdays on Seattle's Morning News on KOMO News Talk 1000.
+Join Tony Miner and me for the top news plus traffic and weather every 6 minutes. That's five to nine weekdays on Seattle's Morning News on KOMO News Talk 1000.
 
 [00:25:59] Eric Heintz:  
 At 7:33, the KOMO 24-hour traffic network reports that accident northbound five at 75th in the South Everett area has been cleared off. However, there's still some residual backup from the accident. Taking a look at the KOMO Weather Center forecast for tonight: showers and breezy. Low is 35 to 40 degrees. Southwest wind 15 to 25 miles per hour.  I'm Eric Heintz with Art Bell on KOMO News Talk 1000.
@@ -405,7 +405,7 @@ This is KOMO, KOMO, KOMO. News Talk 1000.
 This is Scoot on KOMO News Talk 1000. All things that fly, even the birds, are heading to the Puyallup Fairgrounds for the Northwest Aviation Conference and Trade Show. It's February 27 to 28. Doors will open at 9 a.m. on Saturday and 10 a.m. on Sunday. This annual event is free to the public. And join me for Seattle's hottest talk about Seattle's biggest issues weekday mornings, nine to eleven, here on KOMO News Talk 1000.
 
 [00:51:43] Unknown Speaker 7 (recording):  
-Newstalk 1000. KOMO, Seattle. Fisher Broadcasting. The best news. Plus traffic every six minutes in the morning. On KOMO, Newstalk 1000. Seattle's news, traffic and weather station.
+Newstalk 1000. KOMO, Seattle. Fisher Broadcasting. The best news. Plus traffic every 6 minutes in the morning. On KOMO, Newstalk 1000. Seattle's news, traffic and weather station.
 
 [00:52:09] Catherine Smith:  
 From ABC News. I'm Catherine Smith, marking the end of the Persian Gulf War eight years ago today, under a light rain and an overcast sky, about 300 people gathered at Arlington National Cemetery to pay tribute to the 400 Americans who did not come home. Gulf War Commander, retired General Norman Schwarzkopf told them,
@@ -858,7 +858,7 @@ And again, that could certainly because she was only probably sixteen, I would t
 All right, Brad, hold it right there. We are once again at the top of the hour. Brad Steiger is my guest. Yikes! This is Dreamland.
 
 [01:49:33] Unknown Speaker 9 (recording):  
-When you're waiting in traffic, don't wait for traffic. Reports every six minutes in the morning. Six minutes in the morning. On KOMO News Talk 1000.
+When you're waiting in traffic, don't wait for traffic. Reports every 6 minutes in the morning. 6 minutes in the morning. On KOMO News Talk 1000.
 
 [01:50:42] Unknown Speaker 7 (recording):  
 KOMO Seattle. Fisher Broadcasting. The news now on KOMO News Talk 1000, Seattle's news, traffic and weather station.

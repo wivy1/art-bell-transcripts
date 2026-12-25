@@ -1427,7 +1427,7 @@ All right, let me hit you with a hard one.
 Okay. Mm-hmm.
 
 [01:40:05] Art Bell:  
-There are going to be those out there who are going to say, "Look, yeah, here's a guy really credible, thirty years in the newspaper business, one of the biggest papers in the country, editor."
+There are going to be those out there who are going to say, "Look, yeah, here's a guy really credible, 30 years in the newspaper business, one of the biggest papers in the country, editor."
 
 [01:40:14] Phillip H. Krapf:  
 I copy the editor, not the editor.
@@ -1520,7 +1520,7 @@ Do you feel that you will see landings or contact, mass contact, in your lifetim
 Gee, well, depends on what my lifetime is.
 
 [01:44:43] Art Bell:  
-Assuming you live another twelve years,
+Assuming you live another 12 years,
 
 [01:44:49] Phillip H. Krapf:  
 Yes, I expect. I expect that the process will, if it goes according to the timetable. There is a timetable. If it goes according to the timetable, it will be everything will have been completed by the end of the first decade of the 21st century.

@@ -488,13 +488,13 @@ There is water on the pyramid, water erosion.
 That's true.
 
 [01:00:26] Jim Marrs:  
-And they know it's water because it's vertical instead of horizontal. The wind, when the wind blows, it's horizontal erosion. And so this means that the pyramid was subjected to heavy rains at one point, and there has not been any heavy rains on the Giza plateau in about ten thousand years.
+And they know it's water because it's vertical instead of horizontal. The wind, when the wind blows, it's horizontal erosion. And so this means that the pyramid was subjected to heavy rains at one point, and there has not been any heavy rains on the Giza plateau in about 10,000 years.
 
 [01:00:47] Art Bell:  
 Right.
 
 [01:00:48] Jim Marrs:  
-So the pyramid obviously predates the Egyptians by about seven thousand years.
+So the pyramid obviously predates the Egyptians by about 7,000 years.
 
 [01:00:54] Art Bell:  
 Mm-hmm. There's a relationship you firmly believe between what's at Giza and what's at Cydonia.

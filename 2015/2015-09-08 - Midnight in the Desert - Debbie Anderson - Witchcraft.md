@@ -440,7 +440,7 @@ Nine one one.
 But but not to think that I alone. What makes me think that I alone would be able to do something extraordinary?
 
 [00:31:54] Art Bell:  
-I understand. No, Sharon, I get it. But but my guest does. Thank you, Sharon. It was actually a good call. I thought she was headed down the road of either telling me she was a witch or that she had you know lethal weapons. So, but but with witchcraft, you actually can accomplish these things, and that is what I call a serious witch. And I've got to say, you are a serious witch. You're, you said twenty four years at it.
+I understand. No, Sharon, I get it. But but my guest does. Thank you, Sharon. It was actually a good call. I thought she was headed down the road of either telling me she was a witch or that she had you know lethal weapons. So, but but with witchcraft, you actually can accomplish these things, and that is what I call a serious witch. And I've got to say, you are a serious witch. You're, you said 24 years at it.
 
 [00:32:22] Debbie Anderson:  
 Yes.

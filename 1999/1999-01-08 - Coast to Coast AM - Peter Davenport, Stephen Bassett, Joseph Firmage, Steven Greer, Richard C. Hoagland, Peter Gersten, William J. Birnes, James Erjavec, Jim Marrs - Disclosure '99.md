@@ -920,7 +920,7 @@ I agree with you, but he's a star. I'm not saying it's only him, but he's a star
 Peter, I think he, I did. I think he does plan to have affidavits in conjunction with the video interviews as well.
 
 [01:57:41] Peter Gersten:  
-Yeah, but you have two hundred witnesses. I just need one or two of those witnesses to go into court with, and I can get judicial immunity and governmental immunity. Why are we waiting with these witnesses?
+Yeah, but you have 200 witnesses. I just need one or two of those witnesses to go into court with, and I can get judicial immunity and governmental immunity. Why are we waiting with these witnesses?
 
 [01:57:54] Stephen Bassett:  
 Well, I think that if you, you know, as we know, there are a number of witnesses that are already in the public arena, and there's probably a couple that are on the edge. If you've got a court track that you want to go, and you want the witnesses,

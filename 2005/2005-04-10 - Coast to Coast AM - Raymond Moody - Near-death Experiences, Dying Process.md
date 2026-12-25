@@ -496,7 +496,7 @@ Art, I think that these probably now are just as common as near-death experience
 Of course.
 
 [01:01:05] Raymond Moody:  
-Nowadays, in the intervening thirty years, it's changed entirely, and it's much more common that the doctors and nurses make themselves scarce and encourage the family to be there.
+Nowadays, in the intervening 30 years, it's changed entirely, and it's much more common that the doctors and nurses make themselves scarce and encourage the family to be there.
 
 [01:01:18] Art Bell:  
 Okay.

@@ -37,7 +37,7 @@ But we've now modified that to be a bit more efficient in forward flight, and th
 Yeah, it looks kind of like the Batmobile, and everybody, you can see it by going to my website. Just go down to Dr. Moller's name and click, and boy, will you get an eyeful. They produce a number of products, but this Skycar - it looks like the Batmobile. Now, how can all this be going on, Doctor, without my having heard about it until now?
 
 [00:06:10] Paul Moller:  
-I don't know. We've had periods of a lot of publicity whenever we fly a new version, and we flew, interesting enough, our first aircraft in 1965, and it was actually covered by Walter Cronkite at that time. But it's one of those things where you go through periods of activity, and then you go through lots of periods of research and development, and so it - you know, people tend to forget since these periods are usually about ten years apart.
+I don't know. We've had periods of a lot of publicity whenever we fly a new version, and we flew, interesting enough, our first aircraft in 1965, and it was actually covered by Walter Cronkite at that time. But it's one of those things where you go through periods of activity, and then you go through lots of periods of research and development, and so it - you know, people tend to forget since these periods are usually about 10 years apart.
 
 [00:06:37] Art Bell:  
 Well, you know, I - let's talk a little bit about what this thing is going to be able to do. I mean, I've read various stories. I've got all kinds of stories in front of me about the Skycar. First of all, it takes off and lands vertically, so that means you could park the sucker in your driveway.
@@ -1900,7 +1900,7 @@ The load.
 Right.
 
 [01:46:19] Paul Moller:  
-We'd be offloading the load, which is now almost terminal. I mean, I don't know what they're going to do. They're not planning to build more freeways, and if they don't build more freeways, I can't imagine what's going to happen in places like the Bay Area in the next ten years.
+We'd be offloading the load, which is now almost terminal. I mean, I don't know what they're going to do. They're not planning to build more freeways, and if they don't build more freeways, I can't imagine what's going to happen in places like the Bay Area in the next 10 years.
 
 [01:46:31] Caller 16 (Pat):  
 And what would be? I think you probably mentioned this at the beginning, but what would be at this time? What is maximum distance?

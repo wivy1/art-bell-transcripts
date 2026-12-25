@@ -266,7 +266,7 @@ Yeah, I would interpret it in terms of you know this solstice galaxy alignment. 
 All right, is there a suggestion? Now there is much debate about evolution, whether it actually is an ongoing process, whether evolution large leaps in evolution ever occur. There is suggestion in our deep past that they do, and yet we don't see it occurring on Earth now at in large leaps and bounds. Now could it be that large leaps and bounds occur at this moment of convergence that you're speaking about?
 
 [00:31:20] John Major Jenkins:  
-Yeah, I think that basically this alignment stimulates consciousness evolution on the planet. There is the new idea in evolutionary biology of punctuated evolution. Now that applies, of course, to the physical organism, and I think that a similar kind of model applies to the unfolding of human consciousness. I mean, I believe that you know consciousness is something that is unfolding. You know, it's the purpose of life is to grow, and we are something the universe does. And this alignment event is something that happens once every twenty six thousand years, and in a sense gives us a boost, sort of a kick in the butt from the creator, you know, to keep us moving on the path towards spiritual unfolding.
+Yeah, I think that basically this alignment stimulates consciousness evolution on the planet. There is the new idea in evolutionary biology of punctuated evolution. Now that applies, of course, to the physical organism, and I think that a similar kind of model applies to the unfolding of human consciousness. I mean, I believe that you know consciousness is something that is unfolding. You know, it's the purpose of life is to grow, and we are something the universe does. And this alignment event is something that happens once every 26,000 years, and in a sense gives us a boost, sort of a kick in the butt from the creator, you know, to keep us moving on the path towards spiritual unfolding.
 
 [00:32:15] Art Bell:  
 And you think that this is not an instant change, as in that end calendar date, or do you hold out that that is possible, or that the change accelerates toward the date and then just continues past it another fifty years or whatever?
@@ -833,7 +833,7 @@ All right. How about this? I have interviewed quite a number of people who have 
 Yeah, certainly the geological record does suggest that magnetic flips have happened, and that there have been catastrophic events that have occurred. Yeah, what, you know, there's a lot of ancient mythology from cultures around the globe that are talking about a pole shift. And I'm uncertain whether this is a rapid pole shift, like a flip, or if it's just a reference to the fact that the poles move.
 
 [01:29:13] Art Bell:  
-Most researchers that I have spoken to say there is good scientific evidence for a rapid flip. Okay. That it might occur every twenty-six thousand years. Right. And with the consequences and more that I just told you about, and it would have the effect, you know, of fulfilling the mythology that you've talked about tonight, the Maya mythology. Okay. About a change, an end, and a beginning. It would be like you know pushing the reset button on your computer.
+Most researchers that I have spoken to say there is good scientific evidence for a rapid flip. Okay. That it might occur every 26,000 years. Right. And with the consequences and more that I just told you about, and it would have the effect, you know, of fulfilling the mythology that you've talked about tonight, the Maya mythology. Okay. About a change, an end, and a beginning. It would be like you know pushing the reset button on your computer.
 
 [01:29:51] Caller 4:  
 Right. Right. Well, what about anything about?
@@ -881,7 +881,7 @@ Well, the neat thing is, I'm 53 now, and I'm going. Most of us on Earth now, the
 That is very true. That is very very true. We're in it now. I mean, the effects of this kind of alignment are so spread out that you know, like I said, fifty years on either side of 2012 might apply. But nevertheless, you know, a hundred year period in the life of the Earth is just a nanosecond, and the for the Earth to transform itself over a period of a hundred years into something completely different is a-
 
 [01:34:15] Art Bell:  
-Do you expect a climactic moment in 2012 of major change and then additional change fifty years out, or do you think it's just an ongoing process that moves through 2012. I'm asking you to, I know to get together.
+Do you expect a climactic moment in 2012 of major change and then additional change 50 years out, or do you think it's just an ongoing process that moves through 2012. I'm asking you to, I know to get together.
 
 [01:34:36] John Major Jenkins:  
 I guess I would. I would. I would say that, you know, catastrophic type events might increase as we approach 2012. I mean, you know, a lot of this is going on right under our noses as we speak.

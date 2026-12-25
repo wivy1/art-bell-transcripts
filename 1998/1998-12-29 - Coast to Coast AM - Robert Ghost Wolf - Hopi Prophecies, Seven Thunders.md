@@ -835,7 +835,7 @@ So to quote Richard Hoagland one more time, oh my God, they killed SOHO again.
 Before SOHO died, however, it did snap a few interesting photographs, and somehow or another, they fit in with some prophecy, don't they?
 
 [01:12:26] Robert Ghost Wolf:  
-They absolutely do. And before we go into this, because you and I are famous for bringing down the web, if I could give just two numbers out, so if people do lose contact, they can call up, because we're gonna we have like over six hundred pages of correlated prophecies here that we've come up with in the last year.
+They absolutely do. And before we go into this, because you and I are famous for bringing down the web, if I could give just two numbers out, so if people do lose contact, they can call up, because we're gonna we have like over 600 pages of correlated prophecies here that we've come up with in the last year.
 
 [01:12:45] Art Bell:  
 All right,

@@ -1470,7 +1470,7 @@ As I was saying, I felt an electrical current that didn't hurt go through my fin
 No, well, the thing about the animals though is very interesting. Ann, could that have been an abduction?
 
 [01:36:44] Ann Druffel:  
-Well, you say you were paralyzed for three minutes. In other words, you were aware of the passage of time?
+Well, you say you were paralyzed for 3 minutes. In other words, you were aware of the passage of time?
 
 [01:36:53] Caller 5 (Tony):  
 Yes.

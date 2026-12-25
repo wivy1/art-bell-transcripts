@@ -7,7 +7,7 @@
 [00:00:21] Art Bell:  
 From the high desert and the great American Southwest, I bid you good evening or good morning, whatever the case may be, and welcome to another edition of Coast to Coast AM/PM. That first hour, a little different. Welcome to the program.
 
-Something I promised I was going to do, I am now going to do. If you look at job growth over the next ten years, over the next decade, all across the United States, one fact stands out more than any other. You are going to have to be computer literate. The biggest job growth over the next decade, the first three categories of jobs. I suggest you listen carefully. Computer engineers, that's right. Computer engineers will grow 112%. System analysts, also related to computers, will grow 110%. The next closest category of job growth will be physical therapists. That'll grow 88%. So it's not even a contest. If you want a job in the next ten years, you're going to have to know something about computers.
+Something I promised I was going to do, I am now going to do. If you look at job growth over the next 10 years, over the next decade, all across the United States, one fact stands out more than any other. You are going to have to be computer literate. The biggest job growth over the next decade, the first three categories of jobs. I suggest you listen carefully. Computer engineers, that's right. Computer engineers will grow 112%. System analysts, also related to computers, will grow 110%. The next closest category of job growth will be physical therapists. That'll grow 88%. So it's not even a contest. If you want a job in the next 10 years, you're going to have to know something about computers.
 
 And there's been a lot of talk lately about the information superhighway and the interconnection system going on in the United States right now. And I'm a computer owner, a user. I make attempts at it. I thought I'd try and find somebody with some good credentials to talk to us about computers. And I think the way we're going to approach it is on two levels. In other words, I'm going to try to approach it for those of you who don't know a daggone thing about computers but would like to know something, and perhaps those of you who know quite a bit and would like to ask an expert a question, our expert in this case is going to be Brian Hammerstein.
 
@@ -869,7 +869,7 @@ And again, they will not do a thing. They come and tell us that you know why don
 Well, you shouldn't. Is the answer of course.
 
 [01:07:43] Caller 10:  
-Seventeen calls on the same person. They admit is there. Then why don't they resolve the problem? And like I said, as I retired from law enforcement 10 years ago, and I'm beginning to understand why Sacramento has such a high homicide rate. People get frustrated and take the law in their own hands.
+17 calls on the same person. They admit is there. Then why don't they resolve the problem? And like I said, as I retired from law enforcement 10 years ago, and I'm beginning to understand why Sacramento has such a high homicide rate. People get frustrated and take the law in their own hands.
 
 [01:07:58] Art Bell:  
 Yeah. Yeah, and I can understand how a situation like this could escalate to that quickly.

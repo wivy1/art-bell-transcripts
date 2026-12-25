@@ -1904,7 +1904,7 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 [02:27:08] Art Bell:  
 Tally Ho from the High Desert, from Bryn Marie in San Francisco, a KSFO-er. "I read something yesterday that floored me. Every time you throw away one of those musical birthday cards, you know the ones, you're getting rid of more computer technology than existed on the entire Earth in 1949.
 
-Speaking of technology, my darling Twinkle Toes of a husband broke the remote control to our VCR last week. So this week John went out and bought one of those smart universal remotes. I've been having a lot of fun finding out how smart those things are. Earlier tonight, the scene here was interesting when John would turn up the volume on the stereo receiver, with the receiver remote sitting over on the desk. That's where he was working, and bit by bit throughout the evening, I sneaked the volume back down again with a new remote. He caught me though. I remember when Pong was fascinating. What do you imagine for the next twenty years?"
+Speaking of technology, my darling Twinkle Toes of a husband broke the remote control to our VCR last week. So this week John went out and bought one of those smart universal remotes. I've been having a lot of fun finding out how smart those things are. Earlier tonight, the scene here was interesting when John would turn up the volume on the stereo receiver, with the receiver remote sitting over on the desk. That's where he was working, and bit by bit throughout the evening, I sneaked the volume back down again with a new remote. He caught me though. I remember when Pong was fascinating. What do you imagine for the next 20 years?"
 
 Well, I'll tell you, it's hard.
 
@@ -2726,7 +2726,7 @@ Oh hi, Greg from Sacramento, K-S-
 T, 650. Yes, sir.
 
 [03:15:59] Caller 30 (Greg):  
-First of all, Susan Smith, you know, she got thirty years, obviously, and she's under what a thirty-day suicide watch right now. And so, evidently, going to Sacramento Bee today, she'll be able to thirty days, she'll be able to get a cafeteria job or something. And I just can't imagine what the African American women are going to do to her. Number one, in any prison, male or female, crime against children,
+First of all, Susan Smith, you know, she got 30 years, obviously, and she's under what a thirty-day suicide watch right now. And so, evidently, going to Sacramento Bee today, she'll be able to thirty days, she'll be able to get a cafeteria job or something. And I just can't imagine what the African American women are going to do to her. Number one, in any prison, male or female, crime against children,
 
 [03:16:26] Art Bell:  
 Sir,

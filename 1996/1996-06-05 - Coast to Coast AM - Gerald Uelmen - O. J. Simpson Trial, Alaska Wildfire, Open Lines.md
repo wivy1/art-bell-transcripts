@@ -83,7 +83,7 @@ Well, it was compelling only if you you actually believed that each exhibit came
 Professor, you-if you had to do all over again from the day you got the call from Robert Shapiro, would you do it all over again?
 
 [00:11:26] Gerald Uelmen:  
-You bet. I wouldn't hesitate for a moment. As a defense lawyer, you know going in that people will will regard you as as some sort of sleaze, and you'll have to put up with a lot of the the dislike of your client. It always rubs off on on the lawyer. But as a law professor, I I realized going in that this is a case we're going to talk about for the next twenty years,
+You bet. I wouldn't hesitate for a moment. As a defense lawyer, you know going in that people will will regard you as as some sort of sleaze, and you'll have to put up with a lot of the the dislike of your client. It always rubs off on on the lawyer. But as a law professor, I I realized going in that this is a case we're going to talk about for the next 20 years,
 
 [00:12:00] Unknown Speaker 1:  
 True.
@@ -373,7 +373,7 @@ Well, I like to write, and and this was a great opportunity to to put it to what
 Was the O.J. Simpson case, Professor, your the highlight of your career?
 
 [00:42:56] Gerald Uelmen:  
-Well, from from the standpoint of being a law professor, the opportunity to be right in the middle of a case that we're going to talk about for the next twenty five years
+Well, from from the standpoint of being a law professor, the opportunity to be right in the middle of a case that we're going to talk about for the next 25 years
 
 [00:43:06] Art Bell:  
 Just about has to be, I guess, huh? Yeah,
@@ -3153,7 +3153,7 @@ Yeah, I was. I'd like to throw a little twist into this climatological change th
 Yes.
 
 [03:16:36] Caller 48:  
-I met a gentleman from New Zealand who's got a patent on a chemical that absorbs UV rays, and it's something you put on clothing. And he was predicting in the next ten years that we will be running around at night.
+I met a gentleman from New Zealand who's got a patent on a chemical that absorbs UV rays, and it's something you put on clothing. And he was predicting in the next 10 years that we will be running around at night.
 
 [03:16:54] Art Bell:  
 Well, wait a minute. Now let's back up a little bit. UV rays don't penetrate clothing. UV rays are a danger to exposed skin, not clothed skin. So why would you put anything to protect yourself from them on clothing?

@@ -484,7 +484,7 @@ If you remember, we talked about this. I think, gosh, I mean, for about 10 years
 Maybe already underway.
 
 [00:49:19] Sean David Morton:  
-And the biggest shift being, and this, and you can put this an entire into a huge political science context. When I was at USC, we used to take punch cards and put in paradigms exactly like this in the computers there, to come up with political science solutions. That if you have if the Gulf Stream, within the next ten years, for example, stops hitting Europe, and Europe begins to glaciate, and we're talking savagely glaciate.
+And the biggest shift being, and this, and you can put this an entire into a huge political science context. When I was at USC, we used to take punch cards and put in paradigms exactly like this in the computers there, to come up with political science solutions. That if you have if the Gulf Stream, within the next 10 years, for example, stops hitting Europe, and Europe begins to glaciate, and we're talking savagely glaciate.
 
 [00:49:47] Art Bell:  
 Oh yeah.
@@ -1365,7 +1365,7 @@ Okay. All right. Real quick. We've tried to simplify everything. We've done so m
 No problem, folks. Remember, spend like there's no tomorrow.
 
 [02:20:12] Sean David Morton:  
-And also we have an e-version of the newsletter as well for $35 a year, so you don't have to wait for printing or mailing or whatever else. As soon as it's done, you'll get it delivered right to you. That's $35 a year. Also, we're now taking pre-orders for something that people have been begging me to do forever: a spiritual remote viewing guided meditation CD, and all this new stuff on the website. We've got Bible Code slides up there, a whole list of new exclusive slides from Joseph Noah, a table of contents listing all ten years of the newsletter. We have a CD-ROM called *All Our Yesterdays*, so you can see every newsletter for the last 10 years in print right there, and you can look back.
+And also we have an e-version of the newsletter as well for $35 a year, so you don't have to wait for printing or mailing or whatever else. As soon as it's done, you'll get it delivered right to you. That's $35 a year. Also, we're now taking pre-orders for something that people have been begging me to do forever: a spiritual remote viewing guided meditation CD, and all this new stuff on the website. We've got Bible Code slides up there, a whole list of new exclusive slides from Joseph Noah, a table of contents listing all 10 years of the newsletter. We have a CD-ROM called *All Our Yesterdays*, so you can see every newsletter for the last 10 years in print right there, and you can look back.
 
 [02:20:52] Art Bell:  
 And people would like to research Sean David. There, there, you have it.
@@ -1620,7 +1620,7 @@ Well, they do. I mean, a hundred years from now, from the future I've seen, a bi
 Can you put a timeline on that?
 
 [02:41:53] Sean David Morton:  
-Yeah, it comes between, as I said, between 2015 and 2017 will be the last of the great wars, and that would be, I believe, the end of the man versus man phase of the of a tribulation period that lasts for approximately forty years before the return of a great messianic figure sometime in the year between 2034 and 2040.
+Yeah, it comes between, as I said, between 2015 and 2017 will be the last of the great wars, and that would be, I believe, the end of the man versus man phase of the of a tribulation period that lasts for approximately 40 years before the return of a great messianic figure sometime in the year between 2034 and 2040.
 
 [02:42:14] Art Bell:  
 All right,

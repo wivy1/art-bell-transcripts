@@ -2040,7 +2040,7 @@ I think you're safe right now.
 [01:37:16] Art Bell:  
 All right, then. I'll hold the story and I'll tell it a little while and I'll trust you, and I'll send you a bill if I get in trouble. But first, let us cover what is probably very dangerous stuff for me because I am part of a gigantic conglomerate, Jacor which owns Rush Limbaugh, Dr. Laura Schlessinger, and myself.
 
-And I am on four hundred radio stations, and I am very mindful of the fact that there I am on four hundred stations. That means four hundred local guys don't have a job. That means four hundred local stations are not originating programming in their town or their their city, but rather running my show from from satellite.
+And I am on four hundred radio stations, and I am very mindful of the fact that there I am on 400 stations. That means four hundred local guys don't have a job. That means four hundred local stations are not originating programming in their town or their their city, but rather running my show from from satellite.
 
 [01:38:03] Pat Murphy:  
 Let me let me interrupt you for a second. I'd have to disagree with that because even in the beginning days of radio, they went to the networks. They went to NBC, CBS, NBC Blue. There was always some kind of a network entertainment that was coming in.

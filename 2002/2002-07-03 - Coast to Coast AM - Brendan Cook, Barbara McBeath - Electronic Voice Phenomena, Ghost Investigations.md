@@ -1445,7 +1445,7 @@ Oh, really? The warden?
 The warden's house?
 
 [01:33:32] Brendan Cook:  
-The warden's house. It's actually it's just kind of a kitty corner to the prison itself. Has been standing well virtually as long as the prison has. I think about ten years after the prison was built was when the warden's house was built.
+The warden's house. It's actually it's just kind of a kitty corner to the prison itself. Has been standing well virtually as long as the prison has. I think about 10 years after the prison was built was when the warden's house was built.
 
 [01:33:45] Art Bell:  
 Right.

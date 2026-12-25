@@ -1774,7 +1774,7 @@ It happens quite a bit. We'll purchase brand new batteries for our cameras and o
 And do you think it's the electromagnetic field or whatever in the area?
 
 [02:13:25] Barbara McBeath:  
-We've had our batteries just completely drained when it's been a brand new battery on our cameras, our video cameras. Where we've charged them before we go, and they are completely drained within five minutes.
+We've had our batteries just completely drained when it's been a brand new battery on our cameras, our video cameras. Where we've charged them before we go, and they are completely drained within 5 minutes.
 
 [02:13:39] Art Bell:  
 Oh, brother!

@@ -2684,7 +2684,7 @@ No, I don't. I didn't have one, and that was really peculiar. I didn't hear a he
 Wow!
 
 [02:54:10] Caller 37 (Tony):  
-And that lasted three minutes. When I got up, it let me go just like that. I got up, ran over the window because I heard some noise out there before it got me in paralysis. And there was two raccoons coming out of some kind of paralysis too. They were still numb like me.
+And that lasted 3 minutes. When I got up, it let me go just like that. I got up, ran over the window because I heard some noise out there before it got me in paralysis. And there was two raccoons coming out of some kind of paralysis too. They were still numb like me.
 
 [02:54:24] Art Bell:  
 Ooh, that's weird.

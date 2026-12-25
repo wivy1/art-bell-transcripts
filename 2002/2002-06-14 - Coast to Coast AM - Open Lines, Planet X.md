@@ -1244,7 +1244,7 @@ Hi. I want to recommend the book Keys of This Blood by Malachi Martin.
 Oh yes.
 
 [01:22:03] Caller 18:  
-It's an excellent book. I knew Malachi Martin. I met him about fourteen or fifteen years ago.
+It's an excellent book. I knew Malachi Martin. I met him about 14 or 15 years ago.
 
 [01:22:08] Art Bell:  
 Huh.

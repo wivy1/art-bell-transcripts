@@ -281,7 +281,7 @@ Hey, Art. This is Mike from Louisiana.
 Hello, Mike.
 
 [00:22:53] Caller 4 (Mike):  
-Hey, I had a quick little story about something that happened to me about ten to twelve years ago with some demons, and I wanted to get your thoughts on the story after I told it to you.
+Hey, I had a quick little story about something that happened to me about 10 to 12 years ago with some demons, and I wanted to get your thoughts on the story after I told it to you.
 
 [00:23:04] Art Bell:  
 Demons. All right. Demons. What happened?

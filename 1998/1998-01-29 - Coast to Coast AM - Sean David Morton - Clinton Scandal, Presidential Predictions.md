@@ -1044,7 +1044,7 @@ It doesn't have to be in that time frame. Like I said, I think what's going to h
 All right. He also broached the subject of cloning. We've got Dolly. We've got people switching monkey heads. We've got, oh my gosh, we've got all kinds of things going on. Well, first thing, Dr. Seed wants to clone a human being in the next 90 days.
 
 [01:59:44] Sean David Morton:  
-That's going to it's going to start happening. What I've seen in the future, and I've published this a couple of times in the newsletter, is that you know there's like an army of clones that you know that that apparently people have to hunt down or track down. This is about twenty years in the future. The initial application for this is going to be in the cloning of human organs, and it's a technology I've already seen demonstrated by a man by the name of Dr. George Merkel in Texas, who's actually you know who can clone a kidney or clone a heart and use it as replacement. I think that's going to be the rational first application of cloning is is to be for organ transplants.
+That's going to it's going to start happening. What I've seen in the future, and I've published this a couple of times in the newsletter, is that you know there's like an army of clones that you know that that apparently people have to hunt down or track down. This is about 20 years in the future. The initial application for this is going to be in the cloning of human organs, and it's a technology I've already seen demonstrated by a man by the name of Dr. George Merkel in Texas, who's actually you know who can clone a kidney or clone a heart and use it as replacement. I think that's going to be the rational first application of cloning is is to be for organ transplants.
 
 [02:00:25] Art Bell:  
 All right, first time caller line, you're on with Sean David Morton. Hello, hello,
@@ -1071,7 +1071,7 @@ Okay, right, Texas.
 Okay, yeah. I was wondering. Okay, earlier you were talking about the aliens coming from the future, coming back here, and doing a space race or something.
 
 [02:01:00] Sean David Morton:  
-I just said it was a theory, boss. I was just saying that one theory is that you know, from some contactees, that they've claimed that that these are beings from something like five thousand years in the future who are coming back to get genetic materials and water and food and all that. I'm just relating one story from contact.
+I just said it was a theory, boss. I was just saying that one theory is that you know, from some contactees, that they've claimed that that these are beings from something like 5,000 years in the future who are coming back to get genetic materials and water and food and all that. I'm just relating one story from contact.
 
 [02:01:18] Caller 6:  
 So we don't have any idea where exactly they're coming from.
@@ -1083,7 +1083,7 @@ Well, according to this contactee, they were coming from Earth.
 Okay,
 
 [02:01:25] Sean David Morton:  
-From our future, and that they were coming back to get certain you know genetic materials because the Earth had become you know sort of dead five thousand years from now.
+From our future, and that they were coming back to get certain you know genetic materials because the Earth had become you know sort of dead 5,000 years from now.
 
 [02:01:34] Caller 6:  
 Okay, I see. And well, I had a second question also.

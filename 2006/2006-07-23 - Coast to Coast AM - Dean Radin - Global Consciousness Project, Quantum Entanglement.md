@@ -273,7 +273,7 @@ It's still going. Yes. Yeah, you're talking about the Global Consciousness Proje
 Right?
 
 [00:44:14] Dean Radin:  
-This is a worldwide project where we have random number generators. These are electronic circuits that generate zeros and ones. That's all they do, randomly, and they're operating twenty four seven. And every five minutes, they send a summary of their data up to a server at Princeton. This has been running now for eight years, and it's part of a experiment looking at the relationship between mind and matter, where the mind is the attention of the world, and the matter is this random network that we have circling the globe.
+This is a worldwide project where we have random number generators. These are electronic circuits that generate zeros and ones. That's all they do, randomly, and they're operating twenty four seven. And every 5 minutes, they send a summary of their data up to a server at Princeton. This has been running now for eight years, and it's part of a experiment looking at the relationship between mind and matter, where the mind is the attention of the world, and the matter is this random network that we have circling the globe.
 
 [00:44:55] Art Bell:  
 All right. So these little computers, you call them. I think Princeton calls them eggs.

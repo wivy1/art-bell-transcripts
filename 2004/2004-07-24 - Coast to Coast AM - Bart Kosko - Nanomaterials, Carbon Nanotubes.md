@@ -758,7 +758,7 @@ Feasible.
 Huh. Well, then eventually it's probably going to be economically. Probably will. Yeah. How many years would you guess? A decade? Two decades? Three?
 
 [01:22:54] Bart Kosko:  
-To have that kind of very simple programmable matter, I think certainly a prototype within ten years, maybe sooner.
+To have that kind of very simple programmable matter, I think certainly a prototype within 10 years, maybe sooner.
 
 [01:23:01] Art Bell:  
 My goodness! No wonder it's lighting up the way it is. Are nanotechnological companies beginning to draw support from investors? That sort of thing,
@@ -914,7 +914,7 @@ Here's the trouble with that, is that the applications that will probably produc
 Well, let's ask you as a scientist, if you were on the trail of even what you thought would be a restricted or controlled form of gray goo. What are the chances for should humanity worry that in the process of that investigation a terrible mistake could get made?
 
 [01:37:03] Bart Kosko:  
-Sure, should worry, but the right now, unfortunately, we're not anywhere near that. But in other words, you can't say to someone you've just proven a mathematical theorem, Mister Einstein equals MC squared. We're going to have to put limits on that because thirty years down the road, it's going to be turned into a nuclear bomb, and that's really hard to foresee. But if somebody's close to it, and we may be, or if somebody says, "I now see that with a reasonable set of steps, I can achieve a basic gray goo scenario."
+Sure, should worry, but the right now, unfortunately, we're not anywhere near that. But in other words, you can't say to someone you've just proven a mathematical theorem, Mister Einstein equals MC squared. We're going to have to put limits on that because 30 years down the road, it's going to be turned into a nuclear bomb, and that's really hard to foresee. But if somebody's close to it, and we may be, or if somebody says, "I now see that with a reasonable set of steps, I can achieve a basic gray goo scenario."
 
 [01:37:30] Art Bell:  
 Yes.
@@ -1238,7 +1238,7 @@ Unreliable meat that will decay. As you know, I'm a cryonicist and happy to be o
 Yeah, the numbers are probably against you.
 
 [02:13:58] Bart Kosko:  
-Against me for now, perhaps. But the crucial argument for cryonics is that there's essentially no there's damage when you freeze in liquid nitrogen, but there's essentially no decay, no passing of time for you to worry about. So whether it takes a hundred years or a thousand years, as long as they keep pouring a little liquid nitrogen into the tank, you could do time in a bottle.
+Against me for now, perhaps. But the crucial argument for cryonics is that there's essentially no there's damage when you freeze in liquid nitrogen, but there's essentially no decay, no passing of time for you to worry about. So whether it takes 100 years or 1,000 years, as long as they keep pouring a little liquid nitrogen into the tank, you could do time in a bottle.
 
 [02:14:18] Art Bell:  
 Maybe, and maybe you just get freezer burn. It's hard to say, but I suppose given the alternative, you consider it worth a shot.
@@ -1340,7 +1340,7 @@ And just point out as an evidentiary matter, since we apparently were wrong abou
 We're overdoing it now. Yeah.
 
 [02:24:23] Bart Kosko:  
-And then when the next one goes off, whatever that is, it could be tomorrow. It could be ten years from now. But when it goes off, it will only ratchet up the level of surveillance and those activities to catch an occasional criminal. If you just look though at the error rates, for example,
+And then when the next one goes off, whatever that is, it could be tomorrow. It could be 10 years from now. But when it goes off, it will only ratchet up the level of surveillance and those activities to catch an occasional criminal. If you just look though at the error rates, for example,
 
 [02:24:37] Art Bell:  
 Well, you just said when it goes off. I mean, the clear implication there's going to be a biological, chemical, or nuclear attack of some sort.
@@ -1703,13 +1703,13 @@ Absolutely, very soon. That's something within ten, within five years there shou
 I'd like you to be able to. Which book would you really love to have? You know, of the ones you have written, you really would have them read first and digest.
 
 [02:49:01] Bart Kosko:  
-Best book is *Heaven in a Chip*. It's the most recent of the popular books from Random House, and it's available at my website or `Amazon.com`. It also has, Art, about a hundred pages of small font footnotes, which the publisher didn't like, but really gives some roots to the trees. And you can look up a lot of the claims. You don't have to agree with them, but the book is full of argument, and you can find the bases of many of the arguments in those detailed endnotes, which include some mathematical statements as well as citations to hundreds of sources of literature,
+Best book is *Heaven in a Chip*. It's the most recent of the popular books from Random House, and it's available at my website or `Amazon.com`. It also has, Art, about 100 pages of small font footnotes, which the publisher didn't like, but really gives some roots to the trees. And you can look up a lot of the claims. You don't have to agree with them, but the book is full of argument, and you can find the bases of many of the arguments in those detailed endnotes, which include some mathematical statements as well as citations to hundreds of sources of literature,
 
 [02:49:32] Art Bell:  
 So they didn't want you putting in the fine print.
 
 [02:49:35] Bart Kosko:  
-Not a hundred pages worth. The Germans, for example, in their version of the book, insisted that it go online. I'm sure a lot of people are willing to put down the book and go click on the internet to look at a footnote.
+Not 100 pages worth. The Germans, for example, in their version of the book, insisted that it go online. I'm sure a lot of people are willing to put down the book and go click on the internet to look at a footnote.
 
 [02:49:45] Art Bell:  
 Ah, yeah. All right. Well, you know, you're just a total pleasure to interview, and you really are. Even though I might not agree. In fact, it's somewhat boring when we agree with each other all the time. Much better interviews come out when we have disagreements, from my point of view. Yeah. And so I might not agree with you, but you're fascinating to interview.

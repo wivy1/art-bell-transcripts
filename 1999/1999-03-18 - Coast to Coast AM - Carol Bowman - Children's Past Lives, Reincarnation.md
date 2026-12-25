@@ -239,7 +239,7 @@ Concerning the Y2K problem, there have been recent ads put in local papers sayin
 Does Manitoba Power connect with the rest of the grid up there?
 
 [00:35:46] Caller 3 (Eric):  
-That's right. But they can shut off. Apparently, they claim they can cut out of the grid within two seconds.
+That's right. But they can shut off. Apparently, they claim they can cut out of the grid within 2 seconds.
 
 [00:35:52] Art Bell:  
 They can cut out of the grid.

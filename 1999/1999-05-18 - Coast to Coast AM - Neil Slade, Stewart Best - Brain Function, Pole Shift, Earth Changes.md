@@ -1225,7 +1225,7 @@ Exactly. What we are doing systematically is turning the nations of the world ag
 Well, I've been trying to wrap my mind around the concept of bombing for peace since it began, and I just- I haven't been able to do it. I think we're out of our minds, but anyway, you view this as just one little step toward an eventuality that you think is- What's your best guess? How far away?
 
 [01:17:07] Stewart Best:  
-Well, I believe it could be as close as this fall, and it's most likely going to be within the next ten years. And if nothing at all happens during that period of time, we've probably got a gap of about 30 years from biblical chronology. And I say that because most biblical chronologists base a 2,000-year period from the birth of Christ to his return.
+Well, I believe it could be as close as this fall, and it's most likely going to be within the next 10 years. And if nothing at all happens during that period of time, we've probably got a gap of about 30 years from biblical chronology. And I say that because most biblical chronologists base a 2,000-year period from the birth of Christ to his return.
 
 [01:17:33] Art Bell:  
 Right.
@@ -2527,7 +2527,7 @@ There's no papers that say that.
 Okay, all right. Well, let's let Stewart take that on. Is that a myth, Stewart?
 
 [02:38:17] Stewart Best:  
-I don't believe it is, and of course, the concept of cataclysmic change, I think, is going to be proven within the next ten years. And I got a feeling that scientists are going to be scratching their heads as we enter in these next two or three years. Even they're already scratching their heads over the weather.
+I don't believe it is, and of course, the concept of cataclysmic change, I think, is going to be proven within the next 10 years. And I got a feeling that scientists are going to be scratching their heads as we enter in these next two or three years. Even they're already scratching their heads over the weather.
 
 [02:38:36] Art Bell:  
 I know.

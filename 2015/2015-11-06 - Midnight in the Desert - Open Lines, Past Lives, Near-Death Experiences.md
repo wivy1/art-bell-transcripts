@@ -129,7 +129,7 @@ Thank you. It's kind of an eclectic show. We do, and I think people forgot that 
 Exactly, and it piques the listener's curiosity, and it challenges their intellect quite severely in some cases, but in a great way. Everything is very, very positive, and we're very anxious to sign up and donate and be a part of it. It's fantastic.
 
 [00:16:35] Art Bell:  
-Well, you don't have to donate. You don't have to donate, but if you sign up, it's a hell of a deal. Really, it is. I mean, you get all these past shows, and I think we're coming up on like seventy-five shows in this incarnation right now, and it is full of interesting stuff. So you can just like download it and listen to it at your leisure,
+Well, you don't have to donate. You don't have to donate, but if you sign up, it's a hell of a deal. Really, it is. I mean, you get all these past shows, and I think we're coming up on like 75 shows in this incarnation right now, and it is full of interesting stuff. So you can just like download it and listen to it at your leisure,
 
 [00:16:54] Caller 2 (Dan):  
 Which I have, and it's really opened my mind to time travel. And I have a quick question: if I could use a time machine to visit with one of my past life incarnates.

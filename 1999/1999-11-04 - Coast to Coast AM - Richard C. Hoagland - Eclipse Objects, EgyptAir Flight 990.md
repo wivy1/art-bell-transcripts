@@ -128,7 +128,7 @@ So there's one going on in Egypt, David, as we speak, which has not been mention
 Right,
 
 [00:13:51] Richard C. Hoagland:  
-Showing B ones and a whole flotilla of aircraft from six other nations. There are eleven nations participating with us in this exercise. They're storming the beaches at Alexandria. They're doing mock, you know, routines out out in the desert of Egypt, and you have not seen one frame or heard one word about this simultaneous with the coverage of whatever happened to Flight and this, of course, was attacked by Gaddafi. It was attacked by Saddam Hussein, as provocative as aimed against them, and you know their their nations, and as a as a reason for terrorism, this would make one hell of a good reason. But for some curious reason, it hasn't been mentioned at all that that activity is going on tonight, even as we're having this conversation. It's called Bright Star.
+Showing B ones and a whole flotilla of aircraft from six other nations. There are 11 nations participating with us in this exercise. They're storming the beaches at Alexandria. They're doing mock, you know, routines out out in the desert of Egypt, and you have not seen one frame or heard one word about this simultaneous with the coverage of whatever happened to Flight and this, of course, was attacked by Gaddafi. It was attacked by Saddam Hussein, as provocative as aimed against them, and you know their their nations, and as a as a reason for terrorism, this would make one hell of a good reason. But for some curious reason, it hasn't been mentioned at all that that activity is going on tonight, even as we're having this conversation. It's called Bright Star.
 
 [00:14:39] Art Bell:  
 Bright

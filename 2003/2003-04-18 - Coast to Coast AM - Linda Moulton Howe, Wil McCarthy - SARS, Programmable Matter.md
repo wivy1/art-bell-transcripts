@@ -132,7 +132,7 @@ Not a blood test, but the latest criteria for diagnosis are X-rays that show evi
 Now, I've been reading, Linda, that SARS scientists believe the body is tricked into overreacting in its defense against SARS, and that's what does the bulk of the damage. Is that true?
 
 [00:31:21] Linda Moulton Howe:  
-Well, I did an interview with Dr. Donald Lowe in Toronto, the doctor who was quarantined in his own home for 10 days because he had treated twenty-five patients there,
+Well, I did an interview with Dr. Donald Lowe in Toronto, the doctor who was quarantined in his own home for 10 days because he had treated 25 patients there,
 
 [00:31:32] Art Bell:  
 Really,
@@ -501,7 +501,7 @@ Sure.
 Hacking anti hackers and firewalls. Right, it's all the same thing. Yin and Yang. how many years away from the need for that kind of protection? Do you imagine? I mean, you write science fiction, so you should be able to reach out and imagine. Are we? I mean, how many more years before somebody is capable of producing some little thing that can replicate itself and go hauling off from Weehawken?
 
 [01:02:33] Wil McCarthy:  
-Oh, I think something like that might be technologically possible within the next twenty years, and you know, certainly that's a sobering thing that we want to consider. But you know, I also don't think, truthfully, that if someone produced a self-replicating machine that had no safety features at all, that was designed to try to eat the Earth, I don't think it would be all that successful. In the same way that the early computer viruses weren't all that successful.
+Oh, I think something like that might be technologically possible within the next 20 years, and you know, certainly that's a sobering thing that we want to consider. But you know, I also don't think, truthfully, that if someone produced a self-replicating machine that had no safety features at all, that was designed to try to eat the Earth, I don't think it would be all that successful. In the same way that the early computer viruses weren't all that successful.
 
 [01:03:03] Art Bell:  
 Will they be trying to get it to self replicate first as a first experiment, or will they be doing the protections first and then hoping for the replication?
@@ -825,7 +825,7 @@ In other words, you would have windows that could be anything you wanted them to
 Well, that's a very intelligent comment. In fact, when people ask me what is programmable matter good for, what are we going to use it for, my answer is everything. It's good for everything. We're going to use it for everything, but that's a real difficult concept to get your arms around. Everything
 
 [01:31:35] Art Bell:  
-Not that hard, not that hard, and the public demand for something like this would be overwhelming, to the point where I could imagine twenty years after this begins to be mature, we have an entire world, made up, Wil, of things that aren't quite real.
+Not that hard, not that hard, and the public demand for something like this would be overwhelming, to the point where I could imagine 20 years after this begins to be mature, we have an entire world, made up, Wil, of things that aren't quite real.
 
 [01:31:53] Wil McCarthy:  
 Yeah, well, I think that's true.
@@ -909,7 +909,7 @@ Well,
 This is a world that you actually inhabit, not something that you watch on TV and that you inhabit.
 
 [01:36:19] Art Bell:  
-Except, you can't cause my couch to blink out right now with a click of a mouse button or whatever the hell they have fifty years from now. You can't do that.
+Except, you can't cause my couch to blink out right now with a click of a mouse button or whatever the hell they have 50 years from now. You can't do that.
 
 [01:36:30] Wil McCarthy:  
 Well, in the future, I won't be able to cause your couch to disappear either.
@@ -1502,7 +1502,7 @@ Oh, I think it's very plausible. This is one of the reasons I think that we have
 Or else it's oops, goodbye, Seattle.
 
 [02:16:31] Wil McCarthy:  
-Right. So yeah, you want to avoid those dangers if you're careful at the start, it's not very difficult to avoid them. But it is difficult to overcome that skepticism factor. It's difficult to convince Congress that this is the year that we want to build giant solar power satellites. I think they're always going to say, well, maybe in twenty or thirty years we'll do that, but not this year.
+Right. So yeah, you want to avoid those dangers if you're careful at the start, it's not very difficult to avoid them. But it is difficult to overcome that skepticism factor. It's difficult to convince Congress that this is the year that we want to build giant solar power satellites. I think they're always going to say, well, maybe in 20 or 30 years we'll do that, but not this year.
 
 [02:16:52] Art Bell:  
 This year, it's not about oil. Wildcard line, you're on the air with Wil McCarthy. Hello.

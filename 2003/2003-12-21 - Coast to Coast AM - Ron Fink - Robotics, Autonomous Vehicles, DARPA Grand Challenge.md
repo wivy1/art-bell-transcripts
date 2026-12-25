@@ -1818,7 +1818,7 @@ Well, we're hoping to cut it by two thirds.
 Two thirds
 
 [01:20:20] Ron Fink:  
-Within fifteen years.
+Within 15 years.
 
 [01:20:24] Art Bell:  
 Wow! You should be getting sponsorship from Chevrolet or Ford, something like that.
@@ -2277,7 +2277,7 @@ Believe we are.
 Ten years from now,
 
 [01:40:02] Ron Fink:  
-I believe left to itself, the market would get around to it in ten or twenty years. I think that the mere fact that we are turning this kind of really advanced technology, way out there stuff, into entertainment, means that the people who want to do this kind of stuff have a venue that they can finance their work with. For example, can you imagine going to a venture capitalist, and you're a garage guy, and you say, "Well, you know, with a few hundred thousand dollars, I think I can build this autonomous vehicle."
+I believe left to itself, the market would get around to it in 10 or 20 years. I think that the mere fact that we are turning this kind of really advanced technology, way out there stuff, into entertainment, means that the people who want to do this kind of stuff have a venue that they can finance their work with. For example, can you imagine going to a venture capitalist, and you're a garage guy, and you say, "Well, you know, with a few hundred thousand dollars, I think I can build this autonomous vehicle."
 
 [01:40:38] Art Bell:  
 Yeah.
@@ -2817,7 +2817,7 @@ Well, you guys have been talking about off roading and 135 miles an hour. I've b
 Ooh, very excellent question. I love that question. Superb question. All right, so she never has to leave her home. She zips over to Walmart electronically, makes the order, dispatches her car to go get something, and come back.
 
 [02:12:40] Ron Fink:  
-Well, without the racing and competition venue, I put that at fifteen to twenty years away, at least. I think with the venue, I think we'll have it in under ten years.
+Well, without the racing and competition venue, I put that at 15 to 20 years away, at least. I think with the venue, I think we'll have it in under 10 years.
 
 [02:12:53] Art Bell:  
 Wow! All right, so the racing is very important. All right, for a moment, back to the questions on sentience. I loved your answer. Dreaming, you would allow your processors to dream.

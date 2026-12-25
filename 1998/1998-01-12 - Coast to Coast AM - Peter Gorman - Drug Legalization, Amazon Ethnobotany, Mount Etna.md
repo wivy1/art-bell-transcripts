@@ -41,7 +41,7 @@ No, but I did. You know, I was recently talking to somebody. I was downstairs at
 So whether you agree or disagree on those issues, without those issues, or if they if those issues were successfully non-negotiable in any way at all, we wouldn't be free.
 
 [00:09:10] Peter Gorman:  
-Well, I mean, if you think back thirty years, I think you can you really see that we've made gigantic strides. Were we ultimately a hundred percent successful? That's debatable. And in fact, I think in most cases, no, we're still. It takes a long time to implement social change. But I think that we're strides made. Is there an awareness towards you know these subjects? Absolutely. And I think a lot of that grows out of the counterculture. And I think that the base of the counterculture was probably I mean the one thread that holds it all together might have been the use of cannabis.
+Well, I mean, if you think back 30 years, I think you can you really see that we've made gigantic strides. Were we ultimately a hundred percent successful? That's debatable. And in fact, I think in most cases, no, we're still. It takes a long time to implement social change. But I think that we're strides made. Is there an awareness towards you know these subjects? Absolutely. And I think a lot of that grows out of the counterculture. And I think that the base of the counterculture was probably I mean the one thread that holds it all together might have been the use of cannabis.
 
 [00:09:48] Art Bell:  
 All right. Well. All right. Let me stop you and ask you about cannabis. It's a great subject. Arizona, California passed some pretty liberal laws here recently. Whether or not they're going to actually come to fruition, I guess we're going to have to wait for the courts to decide. But there's a drug war, Peter. Are we winning it?
@@ -938,7 +938,7 @@ Yes, this is Bob from Ashland, Oregon.
 Hi, Bob.
 
 [01:35:42] Caller 7 (Bob):  
-Hi. I wanted to tell you I worked in the studio business twenty years, and you are my idol. You are my idol.
+Hi. I wanted to tell you I worked in the studio business 20 years, and you are my idol. You are my idol.
 
 [01:35:48] Art Bell:  
 Thank you.

@@ -1042,7 +1042,7 @@ Are you on with the group? It seems that science has not quite closed ranks, but
 Right. I mean, there's still a few random scientists who are kind of casting doubt on it, but I think there's a pretty strong consensus when you've got you know thousands of scientists all the world over, you know, coming up and saying, well, you know, basically, you know, this is happening. There is a slight increase in terms of the Earth's overall temperature, and it does seem to be coming from man-made processes. I'm going to kind of go with the consensus on that. It's just you know there's just a preponderance of evidence there that you know after a certain point you can't ignore it. You can sit there and poke holes in some of the methodologies, but they've been doing that for quite some time. And I think you're right. I think there is a very strong consensus at this point.
 
 [01:24:53] Art Bell:  
-The when you look at the North Pole forty or fifty years ago, and you look at it now, it looks like about 40% of it has melted. Now, when 40% of the North Pole melts, when they're getting ready to navigate across the new sea that is going to be there instead of ice, it just seems like that is going to have a big impact somehow or another on the world.
+The when you look at the North Pole 40 or 50 years ago, and you look at it now, it looks like about 40% of it has melted. Now, when 40% of the North Pole melts, when they're getting ready to navigate across the new sea that is going to be there instead of ice, it just seems like that is going to have a big impact somehow or another on the world.
 
 [01:25:17] Jennifer Ouellette:  
 Yeah, yeah. I've seen pictures before and after of the North Pole, and it's terrifying.

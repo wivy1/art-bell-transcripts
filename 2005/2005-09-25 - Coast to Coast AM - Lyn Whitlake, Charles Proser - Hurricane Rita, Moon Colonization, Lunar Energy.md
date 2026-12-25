@@ -1016,7 +1016,7 @@ The moon or the space elevator?
 The space elevator.
 
 [01:27:02] Charles Proser:  
-It would be just a guess for me. I would say within ten years.
+It would be just a guess for me. I would say within 10 years.
 
 [01:27:07] Art Bell:  
 Ten years.
@@ -1280,7 +1280,7 @@ Well, human beings will be there, but they don't need to run. You know, we don't
 Okay. Again, let me be clear, Chip. You're saying that the kind of technology you're talking about, putting on the moon right now, we could do right now, even with the clumsy, expensive rockets we have.
 
 [01:44:07] Charles Proser:  
-Yes. Yeah. In fact, Alan Binder, who was a principal investigator of the Lunar Prospector mission, which was a mission that went for $63 million and returned a profit, which embarrassed NASA. But he suggests that we could have a lunar base in ten years for $10 billion.
+Yes. Yeah. In fact, Alan Binder, who was a principal investigator of the Lunar Prospector mission, which was a mission that went for $63 million and returned a profit, which embarrassed NASA. But he suggests that we could have a lunar base in 10 years for $10 billion.
 
 [01:44:26] Art Bell:  
 Wow!

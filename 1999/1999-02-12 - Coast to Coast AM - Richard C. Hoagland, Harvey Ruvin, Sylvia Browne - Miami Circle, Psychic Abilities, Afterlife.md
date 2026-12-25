@@ -2918,7 +2918,7 @@ People say they're never going to fly American again. With their route structure
 You're listening to ABC News.
 
 [03:52:31] Unknown Speaker 3:  
-Traffic every six minutes in the morning on KOMO News Talk 1000.
+Traffic every 6 minutes in the morning on KOMO News Talk 1000.
 
 [03:52:38] Tom Daniel:  
 At 2:02, I'm Tom Daniel with the top local story. The impeachment trial vote was split down party lines in Washington State's delegation. Republican Slade Gorton voted Clinton guilty of obstruction of justice, but not guilty on the perjury charge. And Democrat Patty Murray voted to dismiss both charges against the president. The KOMO 24-hour traffic network reports no blocking accidents and no stalls on our roadways. A quiet start to Saturday morning. The KOMO Weather Center forecast this morning there'll be some rain developing. Later today we'll see rain changing to showers, and then those showers decreasing by the afternoon. Highs 45 to 50. Tonight mostly cloudy conditions. Scattered evening showers, but they'll end late in the evening. Lows 35 to 40.   And Art Bell is next on KOMO News Talk 1000.

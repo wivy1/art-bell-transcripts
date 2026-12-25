@@ -764,7 +764,7 @@ Everybody in the family usually sees it. Is that what you're asking?
 Yeah, yeah. In other words, if I assume that before it comes to your attention, obviously somebody in the family has called it to the attention of others.
 
 [01:01:04] Ralph Sarchie:  
-Oh, sure. Yeah, this is something that it will upset the whole entire family. But the thing is that demonic, they will attack in different ways. We've found that the stages sometimes don't progress in the order that we prescribe them, like the infestation, the oppression and the actual possession. Sometimes stages are skipped. Sometimes they progress in two weeks' time. Sometimes it'll take ten years.
+Oh, sure. Yeah, this is something that it will upset the whole entire family. But the thing is that demonic, they will attack in different ways. We've found that the stages sometimes don't progress in the order that we prescribe them, like the infestation, the oppression and the actual possession. Sometimes stages are skipped. Sometimes they progress in two weeks' time. Sometimes it'll take 10 years.
 
 [01:01:39] Art Bell:  
 Okay, well I understand infestation.

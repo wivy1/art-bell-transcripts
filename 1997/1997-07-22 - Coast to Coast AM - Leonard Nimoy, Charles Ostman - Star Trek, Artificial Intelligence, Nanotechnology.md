@@ -167,7 +167,7 @@ Yeah. Well, that's always the question. How did they? You know, the first thing 
 Yes.
 
 [00:17:09] Leonard Nimoy:  
-And the assumption is that we'll be able to ask those questions and they'll educate us and help us get through it. You know, it won't necessarily work that way. They may not. We it may take an enormous amount of time just for us to learn how to communicate with them, let alone to get information from them. The assumption always is that they have traveled the same path that we are traveling, and that they may be a hundred or a thousand years ahead of us, but that they have gone through exactly the same experience. And chances are that's not necessarily true.
+And the assumption is that we'll be able to ask those questions and they'll educate us and help us get through it. You know, it won't necessarily work that way. They may not. We it may take an enormous amount of time just for us to learn how to communicate with them, let alone to get information from them. The assumption always is that they have traveled the same path that we are traveling, and that they may be 100 or 1,000 years ahead of us, but that they have gone through exactly the same experience. And chances are that's not necessarily true.
 
 [00:17:42] Art Bell:  
 Well, recalling the Prime Directive, if you look at what we have done here on Earth, you know, reality when we have met people who have been isolated from the world until one sudden day when they're found in the middle of a jungle somewhere, we destroy them.

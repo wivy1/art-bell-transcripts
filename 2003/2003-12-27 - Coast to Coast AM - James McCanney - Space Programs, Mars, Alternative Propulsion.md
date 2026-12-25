@@ -2246,7 +2246,7 @@ Well, what I done for the show, Art, is a three-book special, and people can eit
 I think that's the one that would get me,
 
 [02:49:59] James McCanney:  
-And that is a lot a very unusual book for me to write. But I had been talking about this, and people said you have to write this down, and in that book, I've also included the original paper from 1982 regarding my electromagnetic propulsion system, which is the basis of my own private space program right now. So, at any rate, the three-book set is $35, including shipping and handling to the fifty states.
+And that is a lot a very unusual book for me to write. But I had been talking about this, and people said you have to write this down, and in that book, I've also included the original paper from 1982 regarding my electromagnetic propulsion system, which is the basis of my own private space program right now. So, at any rate, the three-book set is $35, including shipping and handling to the 50 states.
 
 [02:50:32] Art Bell:  
 Okay.

@@ -225,7 +225,7 @@ Most castles are built with some kind of purpose behind it. This place, well, it
 The rain, pestilence of crops, fly swatters. Bees have many natural enemies, along with the alarming numbers of mass die-offs and their contribution to the food economy the world over. Bees also have small, sometimes microscopic foes. New evidence suggests that bumblebees use a variety of wild plants, from turtlehead, also known as balmony, and nicotine, known as zoopharmacognosy, literally animal drug knowing. The most common examples involve parrots eating clay to absorb toxins in the gut, or dogs eating grass to make themselves sick. Earlier this year, after observing a reduction in intestinal parasites among certain bumblebees who sought high alkaloid nectar, a team from Queen Mary University of London decided to put the theory of self-medication to the test. They found that bumblebees infected with a gut parasite were more likely than healthy bees to feed on nectar laced with nicotine. The nicotine reduced the level of parasites in the insects' guts for a few days. The study's author Rebecca Irwin said in a statement that " we show that bees might be able to self-medicate, altering their foraging behavior when parasitized, so as to maximize their consumption of beneficial plant secondary metabolite compounds." But in layman terms, when the bees feel bad, they consume more medicinal plant nectar. Is this just further evidence of the amazing world of the ecosystem, or the bees actively looking for a fighting chance? What do you think? I'm Leo Ashcraft, Dark Matter News.
 
 [00:27:34] Art Bell:  
-And not to spoil the otherwise good mood, but here is Mister Cool in Australia. Yo, Mister Cool. Did you hear that Stephanie Seneff, who is a senior research scientist at MIT, said that at today's rate, in ten years, in ten years' time, one in every two children will be autistic? God, I-I mean, I've heard some terrible things, but that rates up near the top. Let me say it again, just in case you want to look it up. Did you hear that Stephanie Seneff, who is a researcher, scientist at MIT, said that at today's rate, in ten years' time, one in every two children will be autistic? And if that isn't scary, I mean that rates right up there in my mind with a full invasion of Earth, frankly, which we also heard about last night. On "I'm Losing My Mind" line, you were on the air. Hello.
+And not to spoil the otherwise good mood, but here is Mister Cool in Australia. Yo, Mister Cool. Did you hear that Stephanie Seneff, who is a senior research scientist at MIT, said that at today's rate, in ten years, in ten years' time, one in every two children will be autistic? God, I-I mean, I've heard some terrible things, but that rates up near the top. Let me say it again, just in case you want to look it up. Did you hear that Stephanie Seneff, who is a researcher, scientist at MIT, said that at today's rate, in 10 years' time, one in every two children will be autistic? And if that isn't scary, I mean that rates right up there in my mind with a full invasion of Earth, frankly, which we also heard about last night. On "I'm Losing My Mind" line, you were on the air. Hello.
 
 [00:28:48] Caller 5:  
 Hey, Art.
@@ -468,13 +468,13 @@ Yes.
 Yes.
 
 [00:39:13] Caller 7 (Mark):  
-And I think there's a collective going crazy going on, Art. I've been divorced ten years.
+And I think there's a collective going crazy going on, Art. I've been divorced 10 years.
 
 [00:39:19] Art Bell:  
 I agree. I agree. I agree. And that's why I had the " I'm losing my mind" line.
 
 [00:39:24] Caller 7 (Mark):  
-Yeah, and I just want to tell you the collective craziness that I'm seeing is I've been dating ten years now since my divorce, and I'm noticing a change in behavior of the women I'm dating, and I don't think it's because of the specific women I'm dating. I just think
+Yeah, and I just want to tell you the collective craziness that I'm seeing is I've been dating 10 years now since my divorce, and I'm noticing a change in behavior of the women I'm dating, and I don't think it's because of the specific women I'm dating. I just think
 
 [00:39:41] Art Bell:  
 Well, okay, what change in behavior of what nature?
@@ -2202,7 +2202,7 @@ I've never been terrified by any of my experiences.
 So you're telling me that for you this is the norm?
 
 [01:49:44] Caller 27 (John):  
-Not anymore. I haven't had an experience like that probably in ten years. But for about a ten-year block, I'm 42, so probably from 20 to 30, yes, it was the norm.
+Not anymore. I haven't had an experience like that probably in 10 years. But for about a ten-year block, I'm 42, so probably from 20 to 30, yes, it was the norm.
 
 [01:49:57] Art Bell:  
 Okay. Well, I don't want it to get to be the norm for me. And at my age, it probably wouldn't matter anyway. But I definitely don't want to see it again.

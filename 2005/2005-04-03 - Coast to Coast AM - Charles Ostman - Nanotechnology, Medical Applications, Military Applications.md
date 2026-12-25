@@ -180,7 +180,7 @@ In order to earn a dollar or create wealth, it ultimately must start by turning 
 I've got the idea, sir. We've got about 40 seconds.
 
 [00:19:49] Caller 4 (Andy):  
-Okay. Okay. People are turning over the earth to create wealth, in which they put away for some period, fifty years down the road, and then have to turn over more earth to feed themselves now. And you, you people, talk of a three-day supply of food.
+Okay. Okay. People are turning over the earth to create wealth, in which they put away for some period, 50 years down the road, and then have to turn over more earth to feed themselves now. And you, you people, talk of a three-day supply of food.
 
 [00:20:05] Art Bell:  
 What do you mean, you people?
@@ -2620,7 +2620,7 @@ Yeah, this is Ed from Modesto, California.
 Oh, Ed, I'm sorry. You're on the wrong line, bud. This is our international line, west of the Rockies. You're on the air with Charles Ostman. Hi.
 
 [02:51:35] Caller 30:  
-Well, hi, Charles. I had a quick question. Are CO2 scrubbers being created with nanotechnology? Since we're going to double the number of coal-fired plants in the next ten years,
+Well, hi, Charles. I had a quick question. Are CO2 scrubbers being created with nanotechnology? Since we're going to double the number of coal-fired plants in the next 10 years,
 
 [02:51:46] Art Bell:  
 Whether we like it or not. I guess, huh?

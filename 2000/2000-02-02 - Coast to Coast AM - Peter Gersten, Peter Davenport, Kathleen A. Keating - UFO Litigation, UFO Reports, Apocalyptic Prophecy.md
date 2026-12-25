@@ -669,7 +669,7 @@ Full time.
 And you've been doing that for how long?
 
 [00:46:12] Kathleen A. Keating:  
-Oh, you know, about ten years in this particular area.
+Oh, you know, about 10 years in this particular area.
 
 [00:46:15] Art Bell:  
 Ten years.
@@ -1428,7 +1428,7 @@ The anti-Pope, and he will introduce the Antichrist to the world.
 Do you have any idea who the next Pope might be?
 
 [01:27:22] Kathleen A. Keating:  
-There are a lot of candidates out there. You've got Cardinal Martini, who is quite a socialist and leaning quite left of center. He's terribly liberal, and certainly he speaks dozens of languages. He's written over fifty books.
+There are a lot of candidates out there. You've got Cardinal Martini, who is quite a socialist and leaning quite left of center. He's terribly liberal, and certainly he speaks dozens of languages. He's written over 50 books.
 
 [01:27:39] Art Bell:  
 But aren't most popes, by definition of liberalism, regarded generally as liberal? just by the very definition of liberalism.

@@ -693,7 +693,7 @@ Oh yes, oh very definitely. It comes from the bowels and the depths of them. Tha
 Right. How much of this is there going on in the world, Evelyn? I know there is a lot of unintentional stuff going on, but I mean the learned kind of stuff that you are talking about right now. How prevalent is it really in this world?
 
 [01:05:16] Evelyn Paglini:  
-The last ten or fifteen years, Art, the prevalence has gained tremendously. Maybe because people are out there searching, a lot of people wanting to find who they are, what they are, why they're here, and because they're having experiences that they don't understand, like premonition, precognition, all of the other psi abilities that are out there, and they don't know where to go, and so I think that's what's happening.
+The last 10 or 15 years, Art, the prevalence has gained tremendously. Maybe because people are out there searching, a lot of people wanting to find who they are, what they are, why they're here, and because they're having experiences that they don't understand, like premonition, precognition, all of the other psi abilities that are out there, and they don't know where to go, and so I think that's what's happening.
 
 [01:05:46] Art Bell:  
 Okay, there's another one: premonition, precognition. Synonyms are they the same thing or are they different?

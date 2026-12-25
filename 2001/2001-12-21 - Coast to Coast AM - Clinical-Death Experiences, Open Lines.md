@@ -172,7 +172,7 @@ So, well, I'm assuming if the procedure became more reliable and that they can i
 Sir, let me submit to you that there's nothing at all reliable. Excuse me, reliable about bringing back somebody who's been dead. You know, whether it's just you drop dead on the floor from a heart attack or whatever it is, you know, resuscitation is dicey and happens not as frequently as you think. And even on the operating table, I don't think they're ever going to get that procedure to the point where they can say with 100% certainty you're coming back. I mean, you've got to imagine when you get on an operating table, even as advanced as it might be, it could be goodbye time.
 
 [00:40:08] Caller 2 (George):  
-I understand that. There's always risk with any operation you undergo, but I was thinking in the future, maybe ten years from now, perhaps where they have more assurance or understanding of how to control every part of it. All right, let's move on to the other subject I like to talk about, that being Phaedra.
+I understand that. There's always risk with any operation you undergo, but I was thinking in the future, maybe 10 years from now, perhaps where they have more assurance or understanding of how to control every part of it. All right, let's move on to the other subject I like to talk about, that being Phaedra.
 
 [00:40:27] Art Bell:  
 Phaedra.

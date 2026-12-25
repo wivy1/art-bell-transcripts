@@ -218,7 +218,7 @@ Yeah.
 Figures.
 
 [00:18:21] Michio Kaku:  
-In maybe ten years, a rather complicated molecule like a buckyball, and perhaps maybe in twenty years, a virus. Now, quantum entanglement means that the universe is not local. When we think that if we touch something here in our room, this means that the effect is only apparent in our room.
+In maybe 10 years, a rather complicated molecule like a buckyball, and perhaps maybe in 20 years, a virus. Now, quantum entanglement means that the universe is not local. When we think that if we touch something here in our room, this means that the effect is only apparent in our room.
 
 [00:18:40] Art Bell:  
 Right.
@@ -290,7 +290,7 @@ If it is down on the left, it is up on the right. Okay, the opposites.
 Sure.
 
 [00:21:42] Michio Kaku:  
-Now let's wait ten years. Okay. After 10 years, these beams are separated by 20 light years. We're talking about the distance between stars now. Right.
+Now let's wait 10 years. Okay. After 10 years, these beams are separated by 20 light years. We're talking about the distance between stars now. Right.
 
 [00:21:52] Art Bell:  
 Right.

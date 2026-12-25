@@ -17,7 +17,7 @@ Good evening, Art.
 Hi, hi. What in the world is going on?
 
 [00:12:57] Peter Davenport:  
-Well, I'm not sure myself, but it's been a very busy night in the skies above Arizona tonight. Just about three hours ago, we started taking calls nose to tail from all over Arizona. The first call came in from a retired police officer who lives in Paulden, Arizona. Paulden. That's, I guess, about 150 or 200 miles straight north of Phoenix, north of Prescott, Arizona. Right. He was out with his family driving. They saw a cluster of lights. It looked like four or five, maybe six of them, in a large cluster, followed by a single lone light behind them, moving from northwest to southeast. Approximately. That was the first of what turned out to be many calls. I've taken about eighteen calls tonight from Arizona. Those objects were seen over Paulden. A minute later, they were seen over Prescott, Arizona.
+Well, I'm not sure myself, but it's been a very busy night in the skies above Arizona tonight. Just about three hours ago, we started taking calls nose to tail from all over Arizona. The first call came in from a retired police officer who lives in Paulden, Arizona. Paulden. That's, I guess, about 150 or 200 miles straight north of Phoenix, north of Prescott, Arizona. Right. He was out with his family driving. They saw a cluster of lights. It looked like four or five, maybe six of them, in a large cluster, followed by a single lone light behind them, moving from northwest to southeast. Approximately. That was the first of what turned out to be many calls. I've taken about 18 calls tonight from Arizona. Those objects were seen over Paulden. A minute later, they were seen over Prescott, Arizona.
 
 [00:13:51] Art Bell:  
 A minute later.

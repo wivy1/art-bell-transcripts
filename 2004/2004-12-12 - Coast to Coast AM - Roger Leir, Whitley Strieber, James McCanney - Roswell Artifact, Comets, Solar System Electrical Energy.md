@@ -1216,7 +1216,7 @@ Yeah, and we had-I'm trying to remember how much notice of Hale-Bopp did we have
 Well, it was probably three years before it actually rounded the sun.
 
 [01:40:00] Art Bell:  
-So you're suggesting something perhaps much bigger could give us as much as ten years warning? They'd see it that far out.
+So you're suggesting something perhaps much bigger could give us as much as 10 years warning? They'd see it that far out.
 
 [01:40:07] James McCanney:  
 Yeah, and especially with this new equipment they're putting up there.

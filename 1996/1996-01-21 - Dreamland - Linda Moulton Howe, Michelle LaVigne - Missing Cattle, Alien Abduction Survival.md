@@ -817,7 +817,7 @@ In the ET's company, I assume you mean.
 That's correct.
 
 [00:57:04] Michelle LaVigne:  
-Yes, I have been shown children, several of different ages, often, off and on. I've been told to hold an infant, and I was told that it was mine. It was clear that the infant wasn't completely human. Several times, I've had a child, I would say probably about four or five years old, led out to me, and I was told that the child was mine. I know that one time when I did ask, because I have memories of having procedures that people call fetal extractions done. I finally asked Hitar, who is one of the gray-eyed name. That's the name I have for him, Hitar. I asked him how many children I do have in their presence, and this was three years ago. He told me sixty-three. I don't know. I can't. I can't honestly tell you. I don't have any memory of sixty-three children, so I don't know.
+Yes, I have been shown children, several of different ages, often, off and on. I've been told to hold an infant, and I was told that it was mine. It was clear that the infant wasn't completely human. Several times, I've had a child, I would say probably about four or five years old, led out to me, and I was told that the child was mine. I know that one time when I did ask, because I have memories of having procedures that people call fetal extractions done. I finally asked Hitar, who is one of the gray-eyed name. That's the name I have for him, Hitar. I asked him how many children I do have in their presence, and this was three years ago. He told me sixty-three. I don't know. I can't. I can't honestly tell you. I don't have any memory of 63 children, so I don't know.
 
 [00:57:53] Art Bell:  
 Nobody would want a memory of that.

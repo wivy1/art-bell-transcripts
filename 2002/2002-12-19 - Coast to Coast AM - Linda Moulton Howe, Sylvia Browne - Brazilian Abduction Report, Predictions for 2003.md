@@ -722,7 +722,7 @@ No.
 I don't know. Ever we broke up the phone company, and really, ever since then, Sylvia, it's been downhill.
 
 [01:06:26] Sylvia Browne:  
-I know. I know, and I've changed phone companies and everything, and I still get kind of rattly and goofy. But no, but I think that it really is. See, what I keep seeing is that, not to be unpleasant, but I see 50 years of just this dissension and all kinds of crazy things going on, biochemical warfare and then retaliation and then for the next fifty years it will be peace. But how this all started was, I had a host on a show ask me what I saw in you know twenty five years. I told him in fifty years, and then I got to a hundred years and it went blank on me. Now, two things could be operating, Art, because I'm sensible and scientific enough that either that's the end of things or I can't see that far. I am more apt to believe that that's the end of times. I just don't believe we have any more.
+I know. I know, and I've changed phone companies and everything, and I still get kind of rattly and goofy. But no, but I think that it really is. See, what I keep seeing is that, not to be unpleasant, but I see 50 years of just this dissension and all kinds of crazy things going on, biochemical warfare and then retaliation and then for the next 50 years it will be peace. But how this all started was, I had a host on a show ask me what I saw in you know twenty five years. I told him in fifty years, and then I got to a hundred years and it went blank on me. Now, two things could be operating, Art, because I'm sensible and scientific enough that either that's the end of things or I can't see that far. I am more apt to believe that that's the end of times. I just don't believe we have any more.
 
 [01:07:21] Art Bell:  
 The end of time. A listener, Johnny in Morongo Valley, California, asks: In the past, Sylvia has said, and maybe you didn't, that the Mayan calendar may actually end in 2003, not 2012. Have you said that in the past?
@@ -740,7 +740,7 @@ Yeah, in other words, you know where California is, and then we're going to see 
 An awful lot of people, like yourself, are predicting dire occurrences for the spring to the you know the middle of 2003, and so you're joining those ranks.
 
 [01:08:19] Sylvia Browne:  
-I am, and that's the first time in the history of being in this business six I mean, sixty six years of psychic, but fifty years of predicting. I have never come out with these kind of data.
+I am, and that's the first time in the history of being in this business six I mean, sixty six years of psychic, but 50 years of predicting. I have never come out with these kind of data.
 
 [01:08:32] Art Bell:  
 I understand. Did you? Did this begin? But how recent? How
@@ -1283,7 +1283,7 @@ Yeah, but it didn't come from the ether. It came from the mind of Jonas Salk.
 Yes, but Jonas Salk was also infused by God. So I, you see, I go beyond that. I think that Jonas Salk also wrote. He was a great enough man to write a church that I will be the one that will be the infuser. I will be the one that will be infused. Let's say.
 
 [01:50:55] Art Bell:  
-Nevertheless, within fifty or a hundred years, it's over.
+Nevertheless, within 50 or 100 years, it's over.
 
 [01:51:02] Sylvia Browne:  
 It's over. But, you know, I'm finding more and more people. I started to tell you that are saying to me, Sylvia, I hope. And they never used to say this to me. I hope this is my last life down here. And strangely enough, I'm finding in the last 10 years more and more people are having their last life here. And possibly that also goes toward the fact that there isn't that much time to get in more lives.

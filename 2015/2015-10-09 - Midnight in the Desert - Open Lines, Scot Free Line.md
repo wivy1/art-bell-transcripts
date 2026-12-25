@@ -1193,7 +1193,7 @@ I was out rolling around in Portland in my Monte Carlo with the three guys that 
 They're not exactly fully legal now either.
 
 [01:12:21] Caller 17:  
-No, no, they're not. No, I've been quit for like thirteen years, but I did smoke it for most of my life. But I don't really feel the need for it. But anyhow, back then, these guys that we were just rolling around. Now I had a few plants at home.
+No, no, they're not. No, I've been quit for like 13 years, but I did smoke it for most of my life. But I don't really feel the need for it. But anyhow, back then, these guys that we were just rolling around. Now I had a few plants at home.
 
 [01:12:36] Art Bell:  
 Yes,

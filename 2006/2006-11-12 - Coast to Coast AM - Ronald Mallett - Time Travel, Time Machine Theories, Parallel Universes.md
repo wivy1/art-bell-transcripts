@@ -543,7 +543,7 @@ Exactly. That's a very famous question. In fact, one that was asked by Stephen H
 Yes.
 
 [01:27:06] Ronald Mallett:  
-And I left it on for, let's say, ten years, then continuously, then someone could send information back from ten years from now, back five years, all the way back to the time the machine was turned on. But they can't go back earlier than that particular point. So, for example, and this makes sense if you talk and think of your radio, you don't get something from your radio before you turn it on. Okay, you can't have a physical effect occurring before its cause is there.
+And I left it on for, let's say, 10 years, then continuously, then someone could send information back from 10 years from now, back five years, all the way back to the time the machine was turned on. But they can't go back earlier than that particular point. So, for example, and this makes sense if you talk and think of your radio, you don't get something from your radio before you turn it on. Okay, you can't have a physical effect occurring before its cause is there.
 
 [01:27:40] Art Bell:  
 In other words, there will not be time travelers until time travel is invented.

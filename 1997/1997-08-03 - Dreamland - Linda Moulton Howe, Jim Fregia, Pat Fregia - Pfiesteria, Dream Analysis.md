@@ -455,7 +455,7 @@ Well, as you're certainly aware, there are many references to dreams in the Bibl
 All right, we'll pick up on this exact point when we come back. Relax, you've got several minutes. It is the Dream Team, Pat and Jim Fregia. I'm Art Bell from the High Desert. This is Dreamland.
 
 [00:55:04] Russ Rothman:  
-Radio Network News. This is Russ Rothman. The race against the clock is underway. Teamsters and UPS negotiators are at the table trying to iron out a new contract and avoid a strike for tonight at midnight Eastern Time by some two hundred thousand members. Teamsters Matt Witt says the members voted 95% to strike if needed.
+Radio Network News. This is Russ Rothman. The race against the clock is underway. Teamsters and UPS negotiators are at the table trying to iron out a new contract and avoid a strike for tonight at midnight Eastern Time by some 200,000 members. Teamsters Matt Witt says the members voted 95% to strike if needed.
 
 [00:55:21] Matt Witt:  
 They're prepared to stay out as long as it takes. Nobody likes to strike, but this company made a billion dollars in profits last year and they can afford to provide good full-time jobs and pensions. This UPS worker is in Louisville and hoping there won't be a strike.
@@ -965,7 +965,7 @@ I agree with you completely, Art.
 Interesting. All right, you two, stand by. We'll come back and do another hour of dream interpretation and discussion of these sorts of events, fascinating stuff, huh? And when you scratch the surface of dream interpretation a little bit, there's a lot more there, a lot more there. From an area in the high desert near Area 51, which many people call Dreamland, this is Dreamland.
 
 [01:55:57] Russ Rothman:  
-USA Radio Network News. This is Russ Rothman. Negotiators for UPS and Teamsters have broken off talks, and now it appears a strike is imminent against the nation's largest parcel distribution company. Some two hundred thousand workers, plus UPS pilots, are said to be going out at twelve oh one a.m. Eastern Monday morning. That after UPS management turned down the latest union offer, Teamsters president Ron Carey said that at this point it's a waste of time. Turning to Israel, Prime Minister Benjamin Netanyahu says they have new threats from various terrorist groups.
+USA Radio Network News. This is Russ Rothman. Negotiators for UPS and Teamsters have broken off talks, and now it appears a strike is imminent against the nation's largest parcel distribution company. Some 200,000 workers, plus UPS pilots, are said to be going out at twelve oh one a.m. Eastern Monday morning. That after UPS management turned down the latest union offer, Teamsters president Ron Carey said that at this point it's a waste of time. Turning to Israel, Prime Minister Benjamin Netanyahu says they have new threats from various terrorist groups.
 
 [01:56:32] Israeli Official:  
 We also have received what could be bogus or real threats by the Hamas movement to have more bombings or certain extortionist demands, and their from them are not met by us. We take everything seriously, and we are unfortunately prepared for the worst.

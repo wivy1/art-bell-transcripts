@@ -1080,7 +1080,7 @@ A debate.
 Yeah, that's right.
 
 [01:24:47] Caller 15:  
-Ah, you know, I don't know. There's there's so much in America today going on. I just I think we'll survive, as you said. I think the Congress, if we can have a Republican Congress for the next forty years, and every other year get a Republican in as a president, I think we'll do real well.
+Ah, you know, I don't know. There's there's so much in America today going on. I just I think we'll survive, as you said. I think the Congress, if we can have a Republican Congress for the next 40 years, and every other year get a Republican in as a president, I think we'll do real well.
 
 [01:25:13] Art Bell:  
 Well, having said all that, if the sun didn't come up tomorrow morning, what would you conclude?

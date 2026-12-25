@@ -662,7 +662,7 @@ Right.
 Now, some of these-
 
 [00:55:48] Art Bell:  
-Now that folks, that would be he says fifty-four light years. That is, for example, radio or television would arrive at these places in fifty-four years. Now.
+Now that folks, that would be he says fifty-four light years. That is, for example, radio or television would arrive at these places in 54 years. Now.
 
 [00:56:00] Stanton T. Friedman:  
 Yeah, but they would have known we're here for a million years, Art. We're already talking about putting a high-resolution, long baseline interferometers systems on the opposite side of the solar system, say at the distance of Jupiter, Saturn.
@@ -1271,7 +1271,7 @@ Right on.
 So I would tend to agree with you, although there are a number of scientists, Stanton, who have said that we should not send out signals as we once did at Arecibo. By the way, yeah, yeah, that it's a dumb thing to do because we have no way of knowing really whether we're going to be sending these signals to somebody who will like us or regard us as breakfast toasters or something.
 
 [01:32:38] Stanton T. Friedman:  
-Well, you know, there again, it's the short-sighted thinking, though. Art, think about this for a minute. If we can, within the next twenty years, to be able to observe planets all over the place, and certainly within the next hundred years, to go throughout the local neighborhood, somebody, some,
+Well, you know, there again, it's the short-sighted thinking, though. Art, think about this for a minute. If we can, within the next 20 years, to be able to observe planets all over the place, and certainly within the next hundred years, to go throughout the local neighborhood, somebody, some,
 
 [01:32:55] Art Bell:  
 I'm sorry, you got cut off. Somebody what?

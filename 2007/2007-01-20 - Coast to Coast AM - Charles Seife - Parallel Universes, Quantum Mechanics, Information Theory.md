@@ -137,7 +137,7 @@ It's the same stuff that's in computers, but it's actually much much deeper than
 That's pretty heady stuff.
 
 [00:42:57] Charles Seife:  
-Yeah, yeah, it's something that scientists only began to realize in the mid twentieth century. It's the third great revolution of the twentieth century. Everyone's heard about the relativity, which started in 1905, quantum mechanics 1900. In the mid-'40s, a gentleman named Claude Shannon, who died fairly recently, discovered some laws that govern the way information must behave. And scientists over the next fifty years, were developing Shannon's ideas and realized that through this seemingly abstract concept of information, you can unravel some of the biggest mysteries of the cosmos.
+Yeah, yeah, it's something that scientists only began to realize in the mid twentieth century. It's the third great revolution of the twentieth century. Everyone's heard about the relativity, which started in 1905, quantum mechanics 1900. In the mid-'40s, a gentleman named Claude Shannon, who died fairly recently, discovered some laws that govern the way information must behave. And scientists over the next 50 years, were developing Shannon's ideas and realized that through this seemingly abstract concept of information, you can unravel some of the biggest mysteries of the cosmos.
 
 [00:43:43] Art Bell:  
 All right, let me backtrack. You said how information must behave. What do you mean by that? How does information behave?
@@ -734,7 +734,7 @@ I worry, in some ways, about science. I think I worry about how humans use scien
 Well, we also we have this little problem of storage. In other words, I live very close to a place called Yucca Mountain. They have these plans to put this stuff in there that's going to have to be guarded, and we're going to have to be the guardians of for hundreds of thousands of years. Now, we don't have a record of doing anything for hundreds of thousands of years.
 
 [01:55:00] Charles Seife:  
-That's absolutely right. I mean, we humans are lucky if we can see twenty years ahead of time, and for Yucca Mountain, the plans are just to vitrify things, to put them in glass, and to hope for the best for hundreds of thousands of years. Yes, it's a scary prospect. It may be that in the future, if we get a fusion plant, that we won't have those nuclear wastes on hundreds of thousands of years, but a couple of decades instead. It's still a problem, but a fusion plant would help, but...
+That's absolutely right. I mean, we humans are lucky if we can see 20 years ahead of time, and for Yucca Mountain, the plans are just to vitrify things, to put them in glass, and to hope for the best for hundreds of thousands of years. Yes, it's a scary prospect. It may be that in the future, if we get a fusion plant, that we won't have those nuclear wastes on hundreds of thousands of years, but a couple of decades instead. It's still a problem, but a fusion plant would help, but...
 
 [01:55:33] Art Bell:  
 It would be manageable.

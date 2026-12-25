@@ -748,7 +748,7 @@ No, no, that I said that's one explanation.
 And what's the other?
 
 [01:07:46] Richard C. Hoagland:  
-The other explanation is that because this was in the late sixties and early seventies, thirty years before the rise of computer technology, if you wanted to fake a picture, if you basically wanted to hide something so obvious that you couldn't do it in a computer because the computer didn't exist yet to do it, you'd have to fake it photographically. So some of the photographs that I think James has looked at that show remarkable anomalies are in fact studio
+The other explanation is that because this was in the late sixties and early seventies, 30 years before the rise of computer technology, if you wanted to fake a picture, if you basically wanted to hide something so obvious that you couldn't do it in a computer because the computer didn't exist yet to do it, you'd have to fake it photographically. So some of the photographs that I think James has looked at that show remarkable anomalies are in fact studio
 
 [01:08:15] James Collier:  
 I agree.

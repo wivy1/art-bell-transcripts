@@ -617,7 +617,7 @@ You still have your radio on, don't you?
 Sorry, I'm sitting down in the cellar way and trying to get away from it. But
 
 [00:53:05] Art Bell:  
-I see. Well, it's confusing because there is a delay. That's the first thing about AM radio you've got to know. Talk shows, we have a delay, seven seconds, and if you sit there listening to your own voice, it's going to make you sound very confused.
+I see. Well, it's confusing because there is a delay. That's the first thing about AM radio you've got to know. Talk shows, we have a delay, 7 seconds, and if you sit there listening to your own voice, it's going to make you sound very confused.
 
 [00:53:18] Caller 8:  
 Well, I'm generally speaking, I'm very confused. I would like to congratulate your wife, first of all, for even filling out the forms for FCC.
@@ -2584,7 +2584,7 @@ A sheer awesome and power. That's the best way to describe it. And to be honest,
 Sir, it seems illogical to me that there, that there is not a, a higher force behind it.
 
 [02:50:22] Caller 28 (Nick):  
-Yeah, it's incredible. It's just amazing. This actual seven thousand years ago. You know, where are we, where are we seven thousand years from now? So
+Yeah, it's incredible. It's just amazing. This actual seven thousand years ago. You know, where are we, where are we 7,000 years from now? So
 
 [02:50:29] Art Bell:  
 Yeah, I... it's wonderful. I mean, it's almost like a 2010 where you know something wonderful is going to happen. Well, that photograph is almost something wonderful.

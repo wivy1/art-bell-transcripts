@@ -497,7 +497,7 @@ Completely amazing that you can do that.
 Well, it's not me; it's my webmaster, and he's very, very good at what he does.
 
 [00:36:24] Bryce Zabel:  
-Very resourceful man. By the way, it just struck me we were talking about the Star Trek thing. In point of fact, though, Star Trek, even though they had very strong fan support, actually went away and was only resurrected as movies ten years later.
+Very resourceful man. By the way, it just struck me we were talking about the Star Trek thing. In point of fact, though, Star Trek, even though they had very strong fan support, actually went away and was only resurrected as movies 10 years later.
 
 [00:36:39] Art Bell:  
 That's right.

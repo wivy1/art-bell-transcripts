@@ -1369,7 +1369,7 @@ Yes.
 All right. You feel that Timothy McVeigh defense and the defense that you may use, is that he bombed this building to send a signal from the events such as Waco, correct?
 
 [01:16:36] Douglas Palaschak:  
-That's correct. And whenever there's civil unrest in the country, we had similar things happen during the Vietnamese War when people felt very strongly that the government was in the in the wrong position. And now we're finding out twenty years later, McNamara, the guy who sort of ran the war, said, "Yeah, you know, you were right. I'm changing my position. Twenty years later, I'm going to tell you you were right."
+That's correct. And whenever there's civil unrest in the country, we had similar things happen during the Vietnamese War when people felt very strongly that the government was in the in the wrong position. And now we're finding out 20 years later, McNamara, the guy who sort of ran the war, said, "Yeah, you know, you were right. I'm changing my position. Twenty years later, I'm going to tell you you were right."
 
 [01:16:54] Caller 22 (Nick):  
 All right. Let's say for a second that you're not even defending McVeigh. And let's say for the sake of argument, he's defended by somebody else and he's found guilty. Okay. You already stated that he shouldn't be killed because he killed these other people. Is that correct?

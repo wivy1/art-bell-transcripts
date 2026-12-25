@@ -446,7 +446,7 @@ We didn't have to dig too hard to get.
 That's right.
 
 [00:18:21] Vance Davis:  
-We were given predictions that would occur over the next ten years.
+We were given predictions that would occur over the next 10 years.
 
 [00:18:27] Art Bell:  
 Oh,
@@ -601,7 +601,7 @@ Those things that are in the area of human beings' exercise of free will.
 Correct.
 
 [00:26:53] Art Bell:  
-Yeah. All right. All right. So, I guess I would like to hear some of the predictions that are made that went as far as ten years out. What are some of them?
+Yeah. All right. All right. So, I guess I would like to hear some of the predictions that are made that went as far as 10 years out. What are some of them?
 
 [00:27:04] Vance Davis:  
 Well, 1996-that's the big one in California, supposedly. That's if we asked, well, how big will it be, and we were told if it could be measured, it'd measure 14.4 or higher.

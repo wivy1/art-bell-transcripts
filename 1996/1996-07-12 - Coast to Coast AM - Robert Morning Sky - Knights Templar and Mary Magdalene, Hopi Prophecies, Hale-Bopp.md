@@ -131,7 +131,7 @@ Okay. Not too long ago, at the end of May, I received a package in the mail from
 I don't know what they are. What what are the Templar?
 
 [00:13:12] Robert Morning Sky:  
-Well, the Templar Knights were a group that were essentially formed in roughly 1200 A.D. and created to protect pilgrims in the Holy Land. These were heroic knights, warrior monk knights, is how they identify themselves. They were put together in order to protect the pilgrims from bandits and robbers, et cetera, when they were on their pilgrimage to Jerusalem to the Holy Land. They were very, very well received because, in fact, they did just that. They protected the pilgrims. They were an order that dedicated themselves to the Holy Mother Mary, and in less than ten years, the entirety of Europe welcomed them with open arms, gave them land, castles, monies, and gifts, and they became a very, very powerful force. After a short time, they left the Holy Land and began to establish themselves in France, where they suddenly seem to have turned on the very oath that they had taken. For example, in pledging themselves to the Holy Mother Mary, suddenly they're accused of doing things like spitting on the cross and trampling on it, denying the validity of the authority of the Church. Essentially, it seems as if they were contradicting the very very basic premise that they had. They
+Well, the Templar Knights were a group that were essentially formed in roughly 1200 A.D. and created to protect pilgrims in the Holy Land. These were heroic knights, warrior monk knights, is how they identify themselves. They were put together in order to protect the pilgrims from bandits and robbers, et cetera, when they were on their pilgrimage to Jerusalem to the Holy Land. They were very, very well received because, in fact, they did just that. They protected the pilgrims. They were an order that dedicated themselves to the Holy Mother Mary, and in less than 10 years, the entirety of Europe welcomed them with open arms, gave them land, castles, monies, and gifts, and they became a very, very powerful force. After a short time, they left the Holy Land and began to establish themselves in France, where they suddenly seem to have turned on the very oath that they had taken. For example, in pledging themselves to the Holy Mother Mary, suddenly they're accused of doing things like spitting on the cross and trampling on it, denying the validity of the authority of the Church. Essentially, it seems as if they were contradicting the very very basic premise that they had. They
 
 [00:14:56] Art Bell:  
 Were seen as rebellious to the Church and religion, and blasphemous, no doubt.
@@ -544,7 +544,7 @@ My expression that it is my opinion, belief is an exercise in faith. I we have, 
 I have two other things. I also believe that there are people on Earth that believe that they are the royal descendants of Christ with the union with Mary Magdalene. However, I don't believe it's accurate. I believe that it's a scam in order to enslave the world because they believe they are destined to rule through royal bloodline.
 
 [00:54:25] Robert Morning Sky:  
-You know, it's funny because the paper, which was the result of this new information, was it was somewhat over forty pages that I sent back to the gentleman in Europe in the hopes that they would print it there. I was very concerned about printing it in the United States.
+You know, it's funny because the paper, which was the result of this new information, was it was somewhat over 40 pages that I sent back to the gentleman in Europe in the hopes that they would print it there. I was very concerned about printing it in the United States.
 
 [00:54:43] Robert Morning Sky:  
 What I I had actually entitled the paper " The Second Coming Conspiracy," and in fact, I outlined with documentation
@@ -1437,10 +1437,10 @@ Yes. Well, you are indeed the star of the show, so that's probably where that so
 Yes.
 
 [02:05:15] Caller 25:  
-In the past, I can only reference to the present time in Vietnam when friends of mine, comrades of mine, died, thinking and believing they were fighting for the right reason. Only for us in the living to find out later, some twenty years later, that there was much political intrigue. If you know what I'm saying.
+In the past, I can only reference to the present time in Vietnam when friends of mine, comrades of mine, died, thinking and believing they were fighting for the right reason. Only for us in the living to find out later, some 20 years later, that there was much political intrigue. If you know what I'm saying.
 
 [02:05:35] Art Bell:  
-There's always political intrigue in wars, sir. And for you to suggest that twenty years later their lives were given in vain makes me angry. Oh no,
+There's always political intrigue in wars, sir. And for you to suggest that 20 years later their lives were given in vain makes me angry. Oh no,
 
 [02:05:45] Caller 25:  
 No, no, not at all. No, no. Twenty

@@ -152,7 +152,7 @@ Oh yes, sure.
 I had a newspaper person down in Arizona sent me a story of his, indicating that some flight or squadron of planes had been flying over Phoenix that night, and this explains everything. The problem is that nobody, the military, the flight controllers at the Phoenix tower, saw anything on radar, and so it's pretty good example. I mean, here you've got an area of two and a half million people and a gigantic sighting above that city that lasted not for a split second, for 106 minutes. Now, what does that tell us? Are they trying to? What are they trying to do? Are they trying to provoke us?
 
 [00:20:19] Jim Keith:  
-You know, I don't claim to be an expert on that Arizona triangle, but here's what I do know: is as you well know, Art, there have been literally thousands of sightings of this triangular craft worldwide. Yes. Going back to about 1990, there were about two thousand sightings in Belgium. Now, in fact, one of the places where this triangular craft is most often seen is around secret testing bases in California, particularly down by Lancaster.
+You know, I don't claim to be an expert on that Arizona triangle, but here's what I do know: is as you well know, Art, there have been literally thousands of sightings of this triangular craft worldwide. Yes. Going back to about 1990, there were about 2,000 sightings in Belgium. Now, in fact, one of the places where this triangular craft is most often seen is around secret testing bases in California, particularly down by Lancaster.
 
 [00:20:53] Art Bell:  
 I have seen one, Jim.
@@ -212,7 +212,7 @@ It is odd, which is something that is almost too obvious to say about the men in
 I assume that you have more stories yourself of the appearance of these men. Yeah, I do enough that you have become convinced yourself there is something to it.
 
 [00:28:27] Jim Keith:  
-Indeed, and that's that was really the way it took place. Was I started out initially extremely skeptical about this whole subject, but after reviewing dozens, or perhaps at least a hundred cases on the Men in Black, I found that I could explain a great deal of it. I could explain a lot of it as government. I could explain a good deal of it as hoaxers. I could say the detail on this sounds like this UFO buff was imagining all this, but still there was this residue of paranormality. And frankly, I'm not really known as a researcher into the paranormal. I mean, my book like Black Helicopters Over America is extremely down to earth and deals with government conspiracy. But with the Men in Black, they kind of they maybe sit up and take notice about this paranormal aspect.
+Indeed, and that's that was really the way it took place. Was I started out initially extremely skeptical about this whole subject, but after reviewing dozens, or perhaps at least 100 cases on the Men in Black, I found that I could explain a great deal of it. I could explain a lot of it as government. I could explain a good deal of it as hoaxers. I could say the detail on this sounds like this UFO buff was imagining all this, but still there was this residue of paranormality. And frankly, I'm not really known as a researcher into the paranormal. I mean, my book like Black Helicopters Over America is extremely down to earth and deals with government conspiracy. But with the Men in Black, they kind of they maybe sit up and take notice about this paranormal aspect.
 
 [00:29:16] Art Bell:  
 Well, I will ask you also about black helicopters. Sure, you know it's been a favorite for a long time. Sure, but the Men in Black, the Men in Black, maybe you can break it down for me. What percentage of the Men in Black case histories would you say lean toward the paranormal?
@@ -224,7 +224,7 @@ I would say a lot of them have paranormal trappings, but the ones that I find un
 Well, again, I've had government guys visit, and they are intimidating all by themselves. But what you have described, how many of them, for example, in the case of Doctor Hopkins, appear to come without human faces. We're talking about descriptions here. Are there many like that?
 
 [00:30:52] Jim Keith:  
-I've probably got at least twenty-five cases like that.
+I've probably got at least 25 cases like that.
 
 [00:30:56] Art Bell:  
 Twenty-five cases.

@@ -1259,7 +1259,7 @@ Well, I didn't see that part, no. But obviously, if if it were that we were hit 
 All right. Any sense of when all of this unfolds? I mean, you know, I talk to remote viewers who claim to be able to, you know, look into the future and tell about this sort of thing. Is there any way that you have an understanding of how quickly this sort of thing is going to actually happen? The bombs falling, for example.
 
 [01:22:17] Benjamin Baruch:  
-I would be venturing a guess as to timing, Art. My sense would be that it's in the next in the years that are ahead of us. It's not a hundred years off. I would venture the guess that it's within the next ten years. But that would be my guess. And actually, if you look at the biblical record, God gave Jeremiah insight into a judgment that would come in his lifetime, but it didn't come for 30 years. And at one point, he laments, "Have you deceived me? Nothing's happened. I'm I gave this warning, and life went on." And so this, you know, that may be the case here as well. We might have ten, twenty more years. I frankly don't know.
+I would be venturing a guess as to timing, Art. My sense would be that it's in the next in the years that are ahead of us. It's not a hundred years off. I would venture the guess that it's within the next 10 years. But that would be my guess. And actually, if you look at the biblical record, God gave Jeremiah insight into a judgment that would come in his lifetime, but it didn't come for 30 years. And at one point, he laments, "Have you deceived me? Nothing's happened. I'm I gave this warning, and life went on." And so this, you know, that may be the case here as well. We might have ten, twenty more years. I frankly don't know.
 
 [01:23:07] Art Bell:  
 What do you know about demons? If you hear from God, then certainly there probably are demons, like described in the Bible, aren't there?
@@ -1721,7 +1721,7 @@ Well, that's a whole other show, probably.
 Well, probably, but it does begin to mix in there, and so, definitely. But then there also might be this master plan in which we're all kind of puppets, and that's the one where that's the that's one where you start asking all these really hard questions about you know the nature of God. If what's going on down here is reflective of God's will. Well then.
 
 [01:45:03] Benjamin Baruch:  
-No, it's actually reflective of man's rebellion. See, we got five, six billion people that all want to be God, in various degrees, and this is the consequence of everybody just doing their own thing. Osama bin Laden wants to do his thing. You want to do your thing, but we keep kind of running into each other, in what's called conflict. We've had six thousand years of it. It hasn't really worked out very well. I wouldn't place the blame for this mess at God's doorstep.
+No, it's actually reflective of man's rebellion. See, we got five, six billion people that all want to be God, in various degrees, and this is the consequence of everybody just doing their own thing. Osama bin Laden wants to do his thing. You want to do your thing, but we keep kind of running into each other, in what's called conflict. We've had 6,000 years of it. It hasn't really worked out very well. I wouldn't place the blame for this mess at God's doorstep.
 
 [01:45:36] Art Bell:  
 You wouldn't.

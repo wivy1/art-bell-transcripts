@@ -310,7 +310,7 @@ Well, that's what I thought, and a lot of it seems to have factual basis to it.
 Why do you think they canceled it?
 
 [00:15:35] Caller 3:  
-Yeah, yeah, that's too bad. Was there more than nineteen episodes? You know.
+Yeah, yeah, that's too bad. Was there more than 19 episodes? You know.
 
 [00:15:40] Art Bell:  
 There, well, there may be some episodes the public has not yet seen. I can't really comment on that right now. Bryce Zabel would know. I don't know if he can tell either. We'll be right back. This is Coast to Coast AM.
@@ -319,7 +319,7 @@ There, well, there may be some episodes the public has not yet seen. I can't rea
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura. KOMO News Time, 12:29. Good morning.
 
 [00:16:14] Eric Kirschner:  
-I'm Eric Kirschner. Seattle's fire chief is in hot water, accused by the city council of not making the safety of firefighters his top priority. Several firefighters are also questioning whether Chief James Sewell is really concerned about their safety. The matter concerns the fire department's slow pace in mapping over a thousand buildings in the city that are not considered safe. The computerized mapping program was supposed to be completed in a timely manner following the deadly Pang warehouse fire over three years ago. Chief Sewell says he's looking into the matter.
+I'm Eric Kirschner. Seattle's fire chief is in hot water, accused by the city council of not making the safety of firefighters his top priority. Several firefighters are also questioning whether Chief James Sewell is really concerned about their safety. The matter concerns the fire department's slow pace in mapping over 1,000 buildings in the city that are not considered safe. The computerized mapping program was supposed to be completed in a timely manner following the deadly Pang warehouse fire over three years ago. Chief Sewell says he's looking into the matter.
 
 [00:16:43] James Sewell:  
 Now, if there's more of them out there that they feel need to be done, we need to address those, and we will. But right now, in the first phase of this, is we're told that there's 1,052 buildings.
@@ -715,7 +715,7 @@ This woman wondered if Clinton is the only president who has made questionable d
 I'm sure if we knew the truth about all the presidents, it would be quite a story.
 
 [00:49:14] Eric Kirschner:  
-Jones's attorney says the decision will be appealed. Jones herself is reportedly deeply saddened at the ruling. Clinton, on the other hand, was elated at the news. The Seattle City Council is questioning the effectiveness of new fire chief James Sewell, who's being accused of not considering the safety of firefighters as his top priority, the matter concerns the computerized mapping of over a thousand buildings in the city that are considered high risk for fire. The mapping program began following the Pang warehouse blaze that killed four firefighters in 1995. To date, only 400 of the 1,052 high risk buildings have been mapped. And fire department captain Bruce Amel says Chief Sewell and the city are not taking safety issues seriously.
+Jones's attorney says the decision will be appealed. Jones herself is reportedly deeply saddened at the ruling. Clinton, on the other hand, was elated at the news. The Seattle City Council is questioning the effectiveness of new fire chief James Sewell, who's being accused of not considering the safety of firefighters as his top priority, the matter concerns the computerized mapping of over 1,000 buildings in the city that are considered high risk for fire. The mapping program began following the Pang warehouse blaze that killed four firefighters in 1995. To date, only 400 of the 1,052 high risk buildings have been mapped. And fire department captain Bruce Amel says Chief Sewell and the city are not taking safety issues seriously.
 
 [00:49:52] Bruce Amel (recording):  
 It's more of a burden than a priority at this point.
@@ -1846,7 +1846,7 @@ It is a place worth revisiting because we are constantly changing it.
 I've been emailing you too constantly until you read it on the air. So. Well,
 
 [02:04:49] Art Bell:  
-I get. Actually, the amount of email I get, is not to be believed. If I don't know. I think it'll hold like three hundred fifty emails before it begins to get full. If I clear it, if I clear it, and it takes me two hours of sitting down to clear my email. It will be fin. It'll be filled up again two hours later.
+I get. Actually, the amount of email I get, is not to be believed. If I don't know. I think it'll hold like 350 emails before it begins to get full. If I clear it, if I clear it, and it takes me two hours of sitting down to clear my email. It will be fin. It'll be filled up again two hours later.
 
 [02:05:09] Caller 20 (Neal):  
 I can't believe I'm talking to you. One more thing: the next cruise or trip you go on or whatever, you know how Ramona lets you one picture of like the good-looking girl. Yeah. Don't rush into anything. Go down by the pool. Take your time.
@@ -1972,7 +1972,7 @@ Well, I agree with them. Thank you very much for the call, and just imagine. And
 Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [02:13:00] Eric Kirschner:  
-KOMO News at 2:29. Good morning. I'm Eric Kirschner. Seattle's fire chief is in hot water, accused by the city council of not making the safety of firefighters his top priority. Several firefighters are also questioning whether Chief James Sewell is really concerned about their safety. The matter concerns the fire department's slow pace in mapping over a thousand buildings in the city that are considered not safe. The computerized mapping program was supposed to be completed in a timely fashion following the deadly Pang warehouse fire over three years ago. Chief Sewell says he's looking into the matter.
+KOMO News at 2:29. Good morning. I'm Eric Kirschner. Seattle's fire chief is in hot water, accused by the city council of not making the safety of firefighters his top priority. Several firefighters are also questioning whether Chief James Sewell is really concerned about their safety. The matter concerns the fire department's slow pace in mapping over 1,000 buildings in the city that are considered not safe. The computerized mapping program was supposed to be completed in a timely fashion following the deadly Pang warehouse fire over three years ago. Chief Sewell says he's looking into the matter.
 
 [02:13:31] James Sewell:  
 That they feel need to be done, we need to address those, and we will. But right now, in the first phase of this, is we're told that there's 1,052 buildings.

@@ -1634,7 +1634,7 @@ Now, this is why when you had David do the first NASA interviews with Don Savage
 Right?
 
 [02:16:37] Richard C. Hoagland:  
-I was far less skeptical of what we were hearing than a lot of people, and for instance, involved in the Enterprise conversations, because I knew there was a an operational history that went back at least ten years, where people in the know in Washington simply assume that this is true and it can be used in a very valid context. What I did not expect was that David would get as intrigued himself in what we were looking at, and that he would willingly embrace the idea of searching further. And it was when you did the second show with the what the July thirty first press conference?
+I was far less skeptical of what we were hearing than a lot of people, and for instance, involved in the Enterprise conversations, because I knew there was a an operational history that went back at least 10 years, where people in the know in Washington simply assume that this is true and it can be used in a very valid context. What I did not expect was that David would get as intrigued himself in what we were looking at, and that he would willingly embrace the idea of searching further. And it was when you did the second show with the what the July thirty first press conference?
 
 [02:17:16] Art Bell:  
 Yes,
@@ -1778,7 +1778,7 @@ Try to deploy the rover ramps, but the rover team and the pedal team, the mechan
 Now this reversal says released. Yeah, that's Donna Shirley, right?
 
 [02:30:54] Richard C. Hoagland:  
-Who is the Mars exploration manager at JPL? Whose idea was for Pathfinder? Who's been there thirty years? She's a thirty-year veteran at JPL, which is a key part of our story on Thursday night. The role and the planning of JPL politically for a very long time to pull this off.
+Who is the Mars exploration manager at JPL? Whose idea was for Pathfinder? Who's been there 30 years? She's a thirty-year veteran at JPL, which is a key part of our story on Thursday night. The role and the planning of JPL politically for a very long time to pull this off.
 
 [02:31:16] David John Oates:  
 All right, go ahead. Okay, well this reversal is a past tense that says released our brain in the east. I don't even know what the brain means, but I believe that the face on Mars is east of this or northeast of this particular location. And there was reversals I played a long time ago about a strong interest in Mars and Cydonia. And so here we go. Released our brain in the east. And I want to play one more after this as well. Let me go brain, let me. Let me go brain, let me. You hearing that one, Ovie?

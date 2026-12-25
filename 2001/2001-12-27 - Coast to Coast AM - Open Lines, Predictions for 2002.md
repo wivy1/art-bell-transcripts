@@ -2908,7 +2908,7 @@ Has it not already? I mean, in some forms, it may continue to happen for you kno
 But I think the attendance at church right now is up since 9/11, no question about that. But to really have the kind of revolution of the scale you're talking about might take more than this.
 
 [02:48:57] Caller 43 (Judy):  
-I'm talking maybe within the next ten years. I mean, I know it's not going to be next, you know, next year, but this is like a long term thing. But I think people are just going to become every year. It's going to be a little bit more and a little bit more.
+I'm talking maybe within the next 10 years. I mean, I know it's not going to be next, you know, next year, but this is like a long term thing. But I think people are just going to become every year. It's going to be a little bit more and a little bit more.
 
 [02:49:11] Art Bell:  
 So, so I can only say spiritual revolution increases, something like that.

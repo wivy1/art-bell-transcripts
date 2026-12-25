@@ -1130,7 +1130,7 @@ There is a checklist, a three-minute checklist, and it goes through some steps t
 All right.
 
 [01:28:21] Edward A. Dames:  
-Very easy to understand. Very simple. 10-year-old to 90-year-old is the age range here, and at the end of this checklist, you sketch a rudimentary sketch of the target, which is a person, a place, a thing, or an event. You open the sealed envelope and you compare your results with this. And we found that these that the procedures are extremely effective, and in a matter of minutes, many, many people are getting these right every single time that they work this. The checklist is only three minutes. You don't have to study any videotapes. You don't have to read any books. There's a booklet enclosed that gives you the history and tips from pros written by myself and F. M. Bonsall III, my associate. But you don't even have to read that to be effective at this.
+Very easy to understand. Very simple. 10-year-old to 90-year-old is the age range here, and at the end of this checklist, you sketch a rudimentary sketch of the target, which is a person, a place, a thing, or an event. You open the sealed envelope and you compare your results with this. And we found that these that the procedures are extremely effective, and in a matter of minutes, many, many people are getting these right every single time that they work this. The checklist is only 3 minutes. You don't have to study any videotapes. You don't have to read any books. There's a booklet enclosed that gives you the history and tips from pros written by myself and F. M. Bonsall III, my associate. But you don't even have to read that to be effective at this.
 
 [01:29:11] Art Bell:  
 All right. How much is the kit?

@@ -711,7 +711,7 @@ Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital 
 USA Radio Network News. I'm Jason Walker. The Justice Department coming down on airport workers who have allegedly used false documents to gain access to secure areas. We have more on that story from USA's Connie Lawn.
 
 [00:54:17] Connie Lawn:  
-Ninety-four workers at the two airports closest to Washington D.C. Have been arrested and charged with obtaining fraudulent airport security badges. Attorney General John Ashcroft said the action at Reagan National Airport and Dulles Airport is part of an ongoing investigation to ensure that people who have access to secure areas are worthy of the trust granted to them by the public. It is not known whether those arrested were terrorists or were illegal aliens looking for work, Connie Lawn, USA Radio News in Virginia.
+94 workers at the two airports closest to Washington D.C. Have been arrested and charged with obtaining fraudulent airport security badges. Attorney General John Ashcroft said the action at Reagan National Airport and Dulles Airport is part of an ongoing investigation to ensure that people who have access to secure areas are worthy of the trust granted to them by the public. It is not known whether those arrested were terrorists or were illegal aliens looking for work, Connie Lawn, USA Radio News in Virginia.
 
 [00:54:48] Jason Walker:  
 Still no official word on what caused two trains to be on the same track Tuesday near Los Angeles. That collision between the commuter and freight train killed two people and hurt as many as 250. This eyewitness says he and several others immediately began to help the injured.
@@ -1098,7 +1098,7 @@ But it's so odd. I mean, it's like if it happens once, you go, okay, well, you k
 I don't know, but you gave us one description. I mean, what is the Jersey Devil known to have done? Is it actually ever known to have done anything? As in,
 
 [01:34:11] Peter von Puttkamer:  
-Yes, very much, very much so. Going back to the original legend, and there's a lot of different variations on this story. You know, things started during the Revolutionary Wars, and I mean, the most popular legend is there was a lady, Mother Leeds. Now the Leeds family was a wealthy family in that area, had twelve children, was you know burdened with you know too many kids to take care of or what have you, and declared let this next child be the be a devil. And this baby was born apparently first it was it looked normal and then it transformed into a demon in front of them, and in one of the more popular accounts actually killed a whole bunch of people, like ate the parents and then flew out the window.
+Yes, very much, very much so. Going back to the original legend, and there's a lot of different variations on this story. You know, things started during the Revolutionary Wars, and I mean, the most popular legend is there was a lady, Mother Leeds. Now the Leeds family was a wealthy family in that area, had 12 children, was you know burdened with you know too many kids to take care of or what have you, and declared let this next child be the be a devil. And this baby was born apparently first it was it looked normal and then it transformed into a demon in front of them, and in one of the more popular accounts actually killed a whole bunch of people, like ate the parents and then flew out the window.
 
 [01:35:03] Art Bell:  
 Oh my god!
@@ -1419,7 +1419,7 @@ Yeah.
 You know, he heads up the SETI project, and he takes a lot of flack himself, but he doesn't believe in this kind of thing. Scientists don't.
 
 [02:08:51] Peter von Puttkamer:  
-Well, it's it does make you think when you're at that Arecibo, you know, you think of them sending signals out into space for all these you know forty to fifty years and you know where would you know where would a craft or where would an alien you know head in on they'd head in on a beam coming from that location I mean it's been sending signals out for decades.
+Well, it's it does make you think when you're at that Arecibo, you know, you think of them sending signals out into space for all these you know 40 to 50 years and you know where would you know where would a craft or where would an alien you know head in on they'd head in on a beam coming from that location I mean it's been sending signals out for decades.
 
 [02:09:17] Art Bell:  
 No, actually, that's not true. The Arecibo sent one extremely strong short burst into space this might interest you and then and that was many many years ago and then scientists here and in Canada both lobbied to stop it because they said you know what you're doing here is serious and it may well be that you're going to send a signal out Something this strong, and it really is going to be received, and we're going to have some visitors that we wouldn't like, and based on that psychology, they stopped sending signals. Arecibo now only receives. Isn't that interesting?

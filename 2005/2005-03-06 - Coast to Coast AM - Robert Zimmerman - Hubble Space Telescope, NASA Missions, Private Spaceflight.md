@@ -38,7 +38,7 @@ Yeah.
 So incredibly brilliant and fast and sharp that if the drugs did him any harm, well, you couldn't tell, and so that didn't make him a very good advertisement for the war against.
 
 [00:09:29] Caller 1 (Blair):  
-Yeah, but you know, I think you know we get through this rough transition period. Maybe in a hundred or two hundred years, he'll be looked at as one of the great intellects of the twentieth century. You know, he mentioned something about moving through time.
+Yeah, but you know, I think you know we get through this rough transition period. Maybe in 100 or 200 years, he'll be looked at as one of the great intellects of the twentieth century. You know, he mentioned something about moving through time.
 
 [00:09:41] Art Bell:  
 Before you move too far from that, I regard him as that already. Now on moving through time.
@@ -1313,7 +1313,7 @@ I know.
 You know, they just can't, and they all talk about it, and they all talk about how they can't help but just keep looking at the Earth all the time when they're in space. So those are two things, and then you get to participate in this great adventure. You help not only finance it so it goes forward, but you get to be a very unique individual. You've been in space, and I think those are the main points, the very main stroke points. You're going to have to get some training, because there's no way you can go to these kind of habitats without having some understanding of the safety issues, so you can help yourself or the crew if something goes wrong.
 
 [01:40:39] Art Bell:  
-Robert, if something, well, aside from something going wrong, what do you imagine once it's a little bit developed, ten years down line, the price to go to orbit might be?
+Robert, if something, well, aside from something going wrong, what do you imagine once it's a little bit developed, 10 years down line, the price to go to orbit might be?
 
 [01:40:52] Robert Zimmerman:  
 I've heard numbers in the range of around $200,000 a ticket.
@@ -2249,7 +2249,7 @@ The odds of ask. I'll tell you. Let me inject some knowledge into this.
 Please.
 
 [02:47:43] Robert Zimmerman:  
-Based on what they've the surveys they've done, it's highly unlikely they will find an asteroid that large that will hit us in five years. However, it's very likely they will find. It's not unlikely. It's probable and possible they will find an asteroid significant small, but dangerous, that could hit any time in the next ten to twenty years, and I think in that time frame we could put together the technology to fix it. Five years,
+Based on what they've the surveys they've done, it's highly unlikely they will find an asteroid that large that will hit us in five years. However, it's very likely they will find. It's not unlikely. It's probable and possible they will find an asteroid significant small, but dangerous, that could hit any time in the next 10 to 20 years, and I think in that time frame we could put together the technology to fix it. Five years,
 
 [02:48:13] Art Bell:  
 We're dead.

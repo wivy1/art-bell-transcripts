@@ -1172,7 +1172,7 @@ My course, and we taught mostly doctors and scientists at first, was $4,500 a po
 And so now, so then, all of a sudden, boom! Here you are with videotapes, just probably destroying the market in essence, yours and other people's, in teaching them how to remote view. How's that going?
 
 [01:22:17] Ed Dames:  
-We're the only game in town, and we've got we've we have about ten thousand students now, and it's going quite well. And the reason it is because we're the only people that call ourselves remote viewers that can actually remote view that can actually get the job done and that's why people are attracted to us.
+We're the only game in town, and we've got we've we have about 10,000 students now, and it's going quite well. And the reason it is because we're the only people that call ourselves remote viewers that can actually remote view that can actually get the job done and that's why people are attracted to us.
 
 [01:22:40] Art Bell:  
 All right. So if the listener now wants to learn to remote view and wants the tapes, they should begin with module one, or they can just take the plunge and get all the modules at once. I guess at this point because they're all out now, right?

@@ -1382,7 +1382,7 @@ I'm San Antonio, Texas.
 San Antonio, Texas. All right. Go ahead.
 
 [01:47:59] Caller 8:  
-I've got a story about a friend, dear friend of mine. I've known about twelve years. He's a retired colonel, and I'm not going to leave his name for he never gave me permission to do so.
+I've got a story about a friend, dear friend of mine. I've known about 12 years. He's a retired colonel, and I'm not going to leave his name for he never gave me permission to do so.
 
 But he relayed a story to me and my wife about his encounter with a spaceship. Now he told me that he was on his way to West Texas, driving I guess toward El Paso, and he and his wife had seen this aircraft. But he said it wasn't an aircraft. It was a large disc that it went across the vehicle, came back, hovered, went vertical, up and down, then left and right, and then just left. And then he's a Air Force colonel retired, and he's still aviator. aviation. He flies private flights now. He said, "There's no way anyone can ever tell him that there that doesn't exist aliens."
 

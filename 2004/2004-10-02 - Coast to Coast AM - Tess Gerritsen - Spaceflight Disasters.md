@@ -1879,13 +1879,13 @@ And you know I hate those calls, right?
 Of course.
 
 [02:15:04] Tess Gerritsen:  
-So I said, "What did I get wrong, sir?" And he said, "Well, in chapter such and such, you have your hero drive into the Building 30 parking lot and park his car." And I said, "Yeah," and he said, "I've worked here twenty years and I've never found an empty space in that lot."
+So I said, "What did I get wrong, sir?" And he said, "Well, in chapter such and such, you have your hero drive into the Building 30 parking lot and park his car." And I said, "Yeah," and he said, "I've worked here 20 years and I've never found an empty space in that lot."
 
 [02:15:19] Art Bell:  
 That was it, huh? Yeah, all of it seemed very technically accurate. So you know that must have taken a lot of homework. It had to have taken. I mean, you had the medical part of it down, sure, but
 
 [02:15:30] Tess Gerritsen:  
-Right. The engineering part. You know what? I downloaded probably a thousand pages from the NASA website about the shuttle program.
+Right. The engineering part. You know what? I downloaded probably 1,000 pages from the NASA website about the shuttle program.
 
 [02:15:37] Art Bell:  
 Really?

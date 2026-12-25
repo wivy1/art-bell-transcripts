@@ -1175,7 +1175,7 @@ Well, you know, when I wrote the book, Confessions, which I think is, I kind of 
 Were you surprised that at the time? I mean, are you surprised now? It'd be a better question that at the time it didn't do as much as it's doing now. I mean, here it is roaring back to be a movie and all the rest of it. This is wild. How do why do you think that's occurring?
 
 [01:13:01] Chuck Barris:  
-There was a review in Publishers Weekly that said twenty years later it's a classic. But it also said in that same review that it wasn't the right time and that I was enmeshed in all. Well, I'll tell you this, Art. One of the reviews back then, 20 years ago, was what can you expect talking about the book? What can you expect from the guy who gave us the Dating Game and the Newlywed Game?
+There was a review in Publishers Weekly that said 20 years later it's a classic. But it also said in that same review that it wasn't the right time and that I was enmeshed in all. Well, I'll tell you this, Art. One of the reviews back then, 20 years ago, was what can you expect talking about the book? What can you expect from the guy who gave us the Dating Game and the Newlywed Game?
 
 [01:13:25] Art Bell:  
 Yeah.

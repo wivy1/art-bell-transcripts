@@ -289,7 +289,7 @@ Yep, absolutely.
 So given another 1,500 years, you couldn't even reasonably guess.
 
 [00:31:54] Jim Elvidge:  
-No, I think you're right there. I think our horizon for coming up with reasonable projections into the future is barely fifty years. It's really hard for us to go beyond that. I mean, I think J. Storrs Hall had this great concept of a utility fog, these nanotech foglets that could, you know, you could turn your living room into a kitchen at the flick of a switch.
+No, I think you're right there. I think our horizon for coming up with reasonable projections into the future is barely 50 years. It's really hard for us to go beyond that. I mean, I think J. Storrs Hall had this great concept of a utility fog, these nanotech foglets that could, you know, you could turn your living room into a kitchen at the flick of a switch.
 
 [00:32:16] Art Bell:  
 Right.

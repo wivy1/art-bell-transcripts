@@ -248,7 +248,7 @@ Hello, hello.
 Hi.
 
 [00:26:23] Caller 7:  
-I'm going to tell you something. I am an alien. The government's known about me for near fifty years.
+I'm going to tell you something. I am an alien. The government's known about me for near 50 years.
 
 [00:26:30] Art Bell:  
 And still, you live.
@@ -290,7 +290,7 @@ Where are you from?
 No alien is doing it.
 
 [00:27:16] Art Bell:  
-Okay. Where are you from? Is a question. Five seconds to answer. Four.
+Okay. Where are you from? Is a question. 5 seconds to answer. Four.
 
 [00:27:22] Caller 7:  
 I can't tell you stuff like that.
@@ -605,7 +605,7 @@ Well, when that asteroid hit, very quickly, the so much material was thrown up i
 So the world dimmed for how many years? Do you guess, Peter?
 
 [00:48:05] Peter Ward:  
-Oh, I think the estimate now is thirty to fifty years of very dimness. But it was the certainly that the heating and all the black smoke coming up from these burning forests would have certainly added to that.
+Oh, I think the estimate now is 30 to 50 years of very dimness. But it was the certainly that the heating and all the black smoke coming up from these burning forests would have certainly added to that.
 
 [00:48:18] Art Bell:  
 Sure.
@@ -761,7 +761,7 @@ Yeah, it's absolutely going very fast, and again, we don't worry too much about 
 Right, because it's already in the water. I've got that part.
 
 [01:06:53] Peter Ward:  
-The stuff on Greenland-that's what scares a lot of us because Greenland is going really fast, and we're not talking about 1,000 years from now. We're talking Greenland could be totally gone in a hundred to two hundred years from now.
+The stuff on Greenland-that's what scares a lot of us because Greenland is going really fast, and we're not talking about 1,000 years from now. We're talking Greenland could be totally gone in 100 to 200 years from now.
 
 [01:07:05] Art Bell:  
 Wow!
@@ -1205,7 +1205,7 @@ Well, it's a great question. Where's the energy going to come from?
 That's right.
 
 [01:44:14] Peter Ward:  
-Just coming off Australia, I was seeing a huge area of land with very few people in it, and what I saw taking place there is that they had a combination of giant solar fields and big wind generating machines that were they were fueling small villages. So what they're trying to do is use the local sources around them instead of trying to build a plant that's large enough to power an entire city, is do it small and do it locally and try to generate power around you. And also in Australia, they have people now that are putting solar panels on their roof and generating enough electricity that they're starting to sell it instead of they're buying electricity. They're they can start selling electricity, it's not cheap to put these panels on. It takes you about ten years of selling to break even, but after that, you're making money. And so there are solutions. And this is, of course, a very sunny place. But it's a case where Australian industries said, "Hey, let's jump on this." There's no reason why we can't have this all over Arizona, California, anywhere where we have very
+Just coming off Australia, I was seeing a huge area of land with very few people in it, and what I saw taking place there is that they had a combination of giant solar fields and big wind generating machines that were they were fueling small villages. So what they're trying to do is use the local sources around them instead of trying to build a plant that's large enough to power an entire city, is do it small and do it locally and try to generate power around you. And also in Australia, they have people now that are putting solar panels on their roof and generating enough electricity that they're starting to sell it instead of they're buying electricity. They're they can start selling electricity, it's not cheap to put these panels on. It takes you about 10 years of selling to break even, but after that, you're making money. And so there are solutions. And this is, of course, a very sunny place. But it's a case where Australian industries said, "Hey, let's jump on this." There's no reason why we can't have this all over Arizona, California, anywhere where we have very
 
 [01:45:22] Art Bell:  
 Nevada
@@ -1550,7 +1550,7 @@ Being facetious, actually, I knew you weren't. But I noticed that you did bring 
 Yeah, that's what the well, Art brought that up as something that
 
 [02:19:34] Art Bell:  
-Possibility. Caller, pause for just a second. Professor Ward is a professor of biology, professor of Earth and Space Sciences, adjunct professor of astronomy at the University of Washington in Seattle, principal investigator of the University of Washington node of the NASA Astrobiology Institute, which involves a leadership of over twenty five scientists studying the probability of finding life beyond Earth. He's also a senior councilor of the Paleontological Society and was awarded an affiliate professorship at the California Institute of Technology. Does that help?
+Possibility. Caller, pause for just a second. Professor Ward is a professor of biology, professor of Earth and Space Sciences, adjunct professor of astronomy at the University of Washington in Seattle, principal investigator of the University of Washington node of the NASA Astrobiology Institute, which involves a leadership of over 25 scientists studying the probability of finding life beyond Earth. He's also a senior councilor of the Paleontological Society and was awarded an affiliate professorship at the California Institute of Technology. Does that help?
 
 [02:20:09] Caller 25 (Paul):  
 No, that's pretty qualified, Art.

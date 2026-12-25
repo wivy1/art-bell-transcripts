@@ -1346,7 +1346,7 @@ It's just because I mean, you have to have it change dramatically from one over 
 Oh, sure, something the size of what happened to the dinosaurs would do nicely. I'm sure. Are we prepared to stop something like that now if we saw it coming?
 
 [02:05:54] Lawrence M. Krauss:  
-That's an interesting question. I mean, there've been those movies, and if we had, it's not impossible for me to imagine that we would be able to do something if we had enough lead time, because you know you need ten years lead time probably.
+That's an interesting question. I mean, there've been those movies, and if we had, it's not impossible for me to imagine that we would be able to do something if we had enough lead time, because you know you need 10 years lead time probably.
 
 [02:06:10] Art Bell:  
 Like what?
@@ -1364,7 +1364,7 @@ Well, I don't think Hollywood got it that wrong. I mean, if you have enough lead
 Indeed, yes, but more times than not, Professor, I read the news stories here on the air, so I know the news stories read yesterday Earth had a close encounter, or they read last week astronomers now tell us Earth had a very close encounter, and so you know you're saying if we had 10 years, a lot of times we don't even know we've had a close encounter.
 
 [02:07:16] Lawrence M. Krauss:  
-No, I think what the news stories say is that yesterday someone discovered an object that might have a close encounter with us, and by close encounter means pretty far away. By the way, the good news is that we're a pretty small target in a pretty big space, and that's why these things, on average, don't happen very often. Fortunately for life on Earth, and what is true is that we already have found a thousand objects that we can monitor, and know their trajectories. And with a good deep space telescope network, we could probably pretty effectively monitor most almost everything that is likely to impact upon us in ten years.
+No, I think what the news stories say is that yesterday someone discovered an object that might have a close encounter with us, and by close encounter means pretty far away. By the way, the good news is that we're a pretty small target in a pretty big space, and that's why these things, on average, don't happen very often. Fortunately for life on Earth, and what is true is that we already have found a thousand objects that we can monitor, and know their trajectories. And with a good deep space telescope network, we could probably pretty effectively monitor most almost everything that is likely to impact upon us in 10 years.
 
 [02:07:58] Art Bell:  
 Well, how come mostly amateurs discover all this?
@@ -1373,7 +1373,7 @@ Well, how come mostly amateurs discover all this?
 Well, the nice thing about it is it doesn't—well, it takes patience, but it doesn't take huge telescopes. You don't need the Keck telescope to do this.
 
 [02:08:08] Art Bell:  
-Yeah, I know, but by the time you're the size for Frank's telescope, you don't have ten years.
+Yeah, I know, but by the time you're the size for Frank's telescope, you don't have 10 years.
 
 [02:08:14] Lawrence M. Krauss:  
 Well, you actually for most of these objects you probably do. If you if but what you only have 10 years if you get all of them that's the point. For any given object, it's unlikely it will hit us within 10 years. But if you want to be certain that you're safe and that you're not missing anything, you have to scan the whole sky, and that's what an amateur can't do, because you have to have a network that constantly scans the whole sky, and therefore you have to have a coordinated network of lots of amateurs, if you wish, or a bunch of professionals. And so people have said we should have a coordinated deep space network, and it's not that expensive, and I and it's happening, and I think it's obviously useful that it happened. But the good news is the likelihood is extremely extremely small because the average impact time is 100 million years, and that means in any given century you've got a chance of one in a million of getting hit. And so, you know -

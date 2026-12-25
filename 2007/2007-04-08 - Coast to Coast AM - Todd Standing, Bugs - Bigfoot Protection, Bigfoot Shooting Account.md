@@ -382,7 +382,7 @@ Hello, Art. It's been a long time since we talked. Ah, just the concerns about m
 Yes.
 
 [00:30:16] Caller 7:  
-On the flowers. Ah, this has been a good while back. There had been some experimentation, especially with cornfields, using speakers and then using a variable sounds at different frequencies to see how this would move the air and to help pollinate. This goes back almost thirty years.
+On the flowers. Ah, this has been a good while back. There had been some experimentation, especially with cornfields, using speakers and then using a variable sounds at different frequencies to see how this would move the air and to help pollinate. This goes back almost 30 years.
 
 [00:30:38] Art Bell:  
 Did it work?

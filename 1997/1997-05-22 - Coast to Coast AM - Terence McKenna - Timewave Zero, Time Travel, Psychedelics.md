@@ -41,7 +41,7 @@ Well, it's very exciting, actually. I don't know if you've ever been out to the 
 Is there any possibility that that volcano will actually blow?
 
 [00:04:08] Terence McKenna:  
-Well, it's been in continuous eruption for the past 13 years, but over on the other side, about 70 miles away, on what's called the Hilo or the wet side, so we sort of feel pretty safe out here. There is some talk. They had a meeting of the International Geophysical Congress. A couple of years out here, there is large-scale destabilization that goes on periodically in these islands. Big undersea landslides that produce local tsunamis. But in an effort to escape human-created catastrophe and confusion, I'm betting that I can eke out fifty years on this island and slide through in good shape.
+Well, it's been in continuous eruption for the past 13 years, but over on the other side, about 70 miles away, on what's called the Hilo or the wet side, so we sort of feel pretty safe out here. There is some talk. They had a meeting of the International Geophysical Congress. A couple of years out here, there is large-scale destabilization that goes on periodically in these islands. Big undersea landslides that produce local tsunamis. But in an effort to escape human-created catastrophe and confusion, I'm betting that I can eke out 50 years on this island and slide through in good shape.
 
 [00:04:57] Art Bell:  
 Well, it's probably a pretty good bet, actually, in the long scheme of things.
@@ -335,7 +335,7 @@ Well, continuously for about three and a half years. I've had land out here for 
 Since '77, and before that,
 
 [00:38:19] Terence McKenna:  
-I lived. I grew up in Western Colorado, and I had my children and my marriage and all that in California. Lived thirty-five years in Northern California.
+I lived. I grew up in Western Colorado, and I had my children and my marriage and all that in California. Lived 35 years in Northern California.
 
 [00:38:33] Art Bell:  
 Uh-huh. You knew Timothy Leary, yes?

@@ -616,7 +616,7 @@ Okay. Direct it at that cloud, and you're going to, as you direct it at that clo
 In other words, the obvious cloud you were going to go to work on.
 
 [00:42:22] Neil Slade:  
-Yeah. And you can see it. There's a time lapse of the photograph, like a real video, and it takes three minutes. The cloud vaporizes, and all the clouds around the outside of the view frame are left untouched. And I did it once, and then I did it right again. I didn't practice. I didn't do like 20 takes to do it.
+Yeah. And you can see it. There's a time lapse of the photograph, like a real video, and it takes 3 minutes. The cloud vaporizes, and all the clouds around the outside of the view frame are left untouched. And I did it once, and then I did it right again. I didn't practice. I didn't do like 20 takes to do it.
 
 [00:42:43] Art Bell:  
 Right.
@@ -1522,13 +1522,13 @@ Yes.
 Oh Lilly, yes.
 
 [01:21:29] Caller 3 (Todd):  
-Yeah, I guess early in his career, he was mapping out the monkey brain, and I guess they managed to isolate the orgasm center in the monkey brain, and they hooked the monkey up to electrodes and gave him a button so he could push and give himself an orgasm once every three minutes.
+Yeah, I guess early in his career, he was mapping out the monkey brain, and I guess they managed to isolate the orgasm center in the monkey brain, and they hooked the monkey up to electrodes and gave him a button so he could push and give himself an orgasm once every 3 minutes.
 
 [01:21:49] Art Bell:  
 You're kidding. You're kidding.
 
 [01:21:50] Caller 3 (Todd):  
-No. And he, I guess the monkey gave himself an orgasm once every three minutes for 18 hours straight.
+No. And he, I guess the monkey gave himself an orgasm once every 3 minutes for 18 hours straight.
 
 [01:21:57] Art Bell:  
 And what was the result? I mean, did the monkey live?

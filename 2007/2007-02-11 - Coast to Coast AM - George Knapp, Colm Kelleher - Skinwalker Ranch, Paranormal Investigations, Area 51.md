@@ -63,7 +63,7 @@ Hey, Joe.
 I had a question about a show you had about 10 years ago with an Area 51 call-in line.
 
 [00:16:50] Art Bell:  
-Okay, you can try. I mean, ten years is a long time, buddy.
+Okay, you can try. I mean, 10 years is a long time, buddy.
 
 [00:16:54] Caller 2 (Joe):  
 I heard a clip on the internet not too long ago where a caller called in claiming he worked at Area 51.
@@ -397,7 +397,7 @@ Yes, I've got to go back to work, unfortunately, after the hour.
 Okay, all right. Well, then I'll try and direct a little more toward you than George in the first hour. But both of you are up for this because, you know, I want to go back over the ranch. I spent a day with Bob Bigelow this last week. You know, and boy, what a day it was! I got a tour of the aerospace facility, and Bob talked a little bit in that conversation about the ranch, and I thought that things had calmed down. But according to Bob, uh huh, it's still going on. True?
 
 [00:44:16] Colm Kelleher:  
-Yes, that's. I think that's very true. Not only on the ranch, but in the entire area around the ranch. You know, as I think listeners probably know, that area of northeastern Utah near Vernal and Roosevelt has been a hotbed for pretty well fifty years, and the ranch is right in the middle of that hotbed. So, the activity really took off when this family moved on in 1994, and then went through a frenetic series of incidents up till about the year 2000. Then it sort of got quiet. But yeah, everything we're hearing is exactly the same as what you were told.
+Yes, that's. I think that's very true. Not only on the ranch, but in the entire area around the ranch. You know, as I think listeners probably know, that area of northeastern Utah near Vernal and Roosevelt has been a hotbed for pretty well 50 years, and the ranch is right in the middle of that hotbed. So, the activity really took off when this family moved on in 1994, and then went through a frenetic series of incidents up till about the year 2000. Then it sort of got quiet. But yeah, everything we're hearing is exactly the same as what you were told.
 
 [00:44:55] Art Bell:  
 George, have you been up there investigating ever?
@@ -794,7 +794,7 @@ Now the question arises, I suppose, is the government there monitoring what was 
 No, I don't think so. Although you know, you just have to wonder if I don't know. I guess it would be a way of diverting attention if they could accomplish something like that. But as you point out, that kind of thing, no.
 
 [01:43:03] George Knapp:  
-Well, plus the fact that it's been going on for so long. I mean, the military isn't responsible for the UFOs that were flying around there fifty or a hundred years ago.
+Well, plus the fact that it's been going on for so long. I mean, the military isn't responsible for the UFOs that were flying around there 50 or 100 years ago.
 
 [01:43:12] Art Bell:  
 That's right. All right. What your reports, as much as anything else in the world, on Area 51 have caused. You know, I get these calls all the time. Art, I'm going to go to Area 51. I'm going to take some friends of mine. We're going to crash and get our way into Area 51. Do you have any advice for these folks that think they're going to crash their way into Area 51?
@@ -1133,7 +1133,7 @@ Well, I'd like to say that there are nuclear powered aircraft. In fact, the U-2 
 Wait, wait, wait, stop, stop there. I'm not aware they're nuclear powered. No,
 
 [02:24:14] Caller 18 (Jason):  
-They have Pratt and Whitney engines. That generation of American scientists online, you can punch in ASPEN, and that stands for Aerospace Plane with Nuclear Engines. In fact, we've been working on one since the Manhattan Project. The you know the United States was interested in making an atomic powered aircraft in order to basically stay up there forever. I mean, basically twenty years.
+They have Pratt and Whitney engines. That generation of American scientists online, you can punch in ASPEN, and that stands for Aerospace Plane with Nuclear Engines. In fact, we've been working on one since the Manhattan Project. The you know the United States was interested in making an atomic powered aircraft in order to basically stay up there forever. I mean, basically 20 years.
 
 [02:24:38] Art Bell:  
 No, I don't doubt.

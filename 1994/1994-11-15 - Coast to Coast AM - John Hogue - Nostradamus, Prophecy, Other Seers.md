@@ -173,13 +173,13 @@ John, I've talked to alien abductees, I've talked to prophets on this program of
 [00:18:11] John Hogue:  
 Well, the main- now that the dust of the Cold War is off the prophetic crystal ball, and we can review the prophecies of Armageddon a second time. One thing I observe is that the Cold War scenario never had much weight. In fact, it was one of the last warnings before Armageddon that Russia and America become friends before China and with a Middle Eastern consortium of terrorist nations wage perhaps a a war that's not east and west, but the northern nations versus the southern nations, and this war would be waged over ecological stresses and the breakdown of what are called super systems.
 
-That's the sustainability of foods, the sustainability of political structures, of economy. All these things being sorely stressed by having far too many people on the planet, far too much pollution on the planet, and the stress of the way we live our lives. And these are actually the major factors beyond religious and political stresses that will cause World War III. And the two windows for it are between now and 1999, and if it does not happen, then that even if we have all these wonderful treaties with everybody, and it seems like we really passed into the new millennium of peace, if we don't deal right now in the next ten years with our ecological situations and our sustainability of these super systems, they will break down on us by the 2020s, and you will have the third world war then. So-
+That's the sustainability of foods, the sustainability of political structures, of economy. All these things being sorely stressed by having far too many people on the planet, far too much pollution on the planet, and the stress of the way we live our lives. And these are actually the major factors beyond religious and political stresses that will cause World War III. And the two windows for it are between now and 1999, and if it does not happen, then that even if we have all these wonderful treaties with everybody, and it seems like we really passed into the new millennium of peace, if we don't deal right now in the next 10 years with our ecological situations and our sustainability of these super systems, they will break down on us by the 2020s, and you will have the third world war then. So-
 
 [00:19:48] Art Bell:  
 Who do you think would be involved?
 
 [00:19:51] John Hogue:  
-Well, the scenario will probably depend on how China is introduced into the greater world, and how China deals with that. It's kind of a balance between how the out- how China. I mean, Napoleon was although he's not a prophet in this book. He made some remarkable predictions, and he's the one that made the prediction about the sleeping giant of China. Watch out when I'm paraphrasing that when that giant awakens, the world will shake. You know, and China will awaken. It is their destiny to become a superpower in the next ten years and fill the void left by Russia. And-
+Well, the scenario will probably depend on how China is introduced into the greater world, and how China deals with that. It's kind of a balance between how the out- how China. I mean, Napoleon was although he's not a prophet in this book. He made some remarkable predictions, and he's the one that made the prediction about the sleeping giant of China. Watch out when I'm paraphrasing that when that giant awakens, the world will shake. You know, and China will awaken. It is their destiny to become a superpower in the next 10 years and fill the void left by Russia. And-
 
 [00:20:32] Art Bell:  
 So then it may well depend as China awakens on China's mood when China wakes up.
@@ -259,7 +259,7 @@ And I know in my own situation, I was once when I was finishing this book, sitti
 A lot of the prophets that I've had on this program, John, have talked about incredible earth changes. I've heard things from a massive meteor or asteroid of some sort hitting in southern Nevada, of all places. Thank you very much. To California falling, cracking off, and falling off into the ocean with nothing left but islands on up through Washington. I've seen maps that show that. What do your prophets say about that possibility? Earth changes.
 
 [00:28:35] John Hogue:  
-Well, in my opinion, after studying this, one of the areas that suffers from the most exaggeration in interpretation is probably Earth changes, and I do feel that we're definitely going to get some massive earthquakes and seismic activity in the next ten years, particularly around the spring of 2000. But I think a lot of those maps, like the Scallion map and others, are actually quite, quite overexaggerated, and I doubt very much that we will see that kind of a shift of lands.
+Well, in my opinion, after studying this, one of the areas that suffers from the most exaggeration in interpretation is probably Earth changes, and I do feel that we're definitely going to get some massive earthquakes and seismic activity in the next 10 years, particularly around the spring of 2000. But I think a lot of those maps, like the Scallion map and others, are actually quite, quite overexaggerated, and I doubt very much that we will see that kind of a shift of lands.
 
 I'll give you an example. One one prediction showed England sinking, southwestern England sinking into the into the Atlantic, seven years before the end of the world. Now, if one loosely attributes that to the year 2000, as many people point to, then it should have sank around 1992-93. What did happen at that time, objectively speaking, is that southwestern England experienced its heaviest rains in history.
 
@@ -476,7 +476,7 @@ In the case of this man, he was very anti-future, and most of his visions of how
 Anti-future.
 
 [00:53:58] John Hogue:  
-Well, he basically felt that tomorrow never comes, and the past is dead, and you only live now. And I found that rather intriguing that a man who has such strong views about living in the now should be so accurate about predicting the future. I mean, he has had his daily discourses throughout his life transcribed into over seven hundred books.
+Well, he basically felt that tomorrow never comes, and the past is dead, and you only live now. And I found that rather intriguing that a man who has such strong views about living in the now should be so accurate about predicting the future. I mean, he has had his daily discourses throughout his life transcribed into over 700 books.
 
 [00:54:26] Art Bell:  
 Wow.
@@ -762,7 +762,7 @@ All right.
 I am an officer in a civil defense organization in the Kansas City area, listening to you on KCMO 810. Ask your guest what we here in the Midwest need to know about the next few years. What do we need to prepare for? What does he think is headed our way? How does he think we ought to prepare? That's from Independence, Missouri.
 
 [01:17:56] John Hogue:  
-Well, I think that the people in Missouri should continue to work hard to prepare for earthquakes and and earth and be more earthquake conscious and try to make their towns safer. And it would be good for people to learn earthquake drills and do some of the things that people in California and the West Coast do, because there's a good chance of some earthquake activity taking place in the next ten years in that region. Certainly, the oh gosh, it's such a loaded question. So many angles to it.
+Well, I think that the people in Missouri should continue to work hard to prepare for earthquakes and and earth and be more earthquake conscious and try to make their towns safer. And it would be good for people to learn earthquake drills and do some of the things that people in California and the West Coast do, because there's a good chance of some earthquake activity taking place in the next 10 years in that region. Certainly, the oh gosh, it's such a loaded question. So many angles to it.
 
 Essentially, what everybody has to do-
 
@@ -834,7 +834,7 @@ Other indications are that this will happen around the time when the Euphrates d
 Yes.
 
 [01:25:11] John Hogue:  
-Certainly, if the Euphrates dries up, or they estimate that if things go the way they are going in ten years, it will be dried up. There, there could very easily be a war in in that area.
+Certainly, if the Euphrates dries up, or they estimate that if things go the way they are going in 10 years, it will be dried up. There, there could very easily be a war in in that area.
 
 [01:25:26] Art Bell:  
 All right, John. Let's hold it right there. I need to get to the top of the hour and do something here very quickly, and then we will open the telephone lines.
@@ -1642,7 +1642,7 @@ Yeah. And again, it's, I think, a lot of exaggeration. I don't think California 
 A nine?
 
 [02:22:44] John Hogue:  
-In the next ten years.
+In the next 10 years.
 
 [02:22:45] Art Bell:  
 Ten years.
@@ -2224,7 +2224,7 @@ Now, the fourth and final hell rider is- I have him looking like a terrorist wit
 Well, all I can say is, John, thank God none of that seems to be happening, huh?
 
 [03:07:22] John Hogue:  
-Well, I often say with the book, when they ask, "Well, what do you think will happen with this book ten years later?" I said, "I hope we're sitting here ten years from now, and the first half of the book will read like fiction from a Stephen King novel. Never happened."
+Well, I often say with the book, when they ask, "Well, what do you think will happen with this book 10 years later?" I said, "I hope we're sitting here 10 years from now, and the first half of the book will read like fiction from a Stephen King novel. Never happened."
 
 [03:07:34] Art Bell:  
 All right, John.

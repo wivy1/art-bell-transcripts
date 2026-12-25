@@ -238,7 +238,7 @@ Well, this seems to be where it's decided to make its home. I just keep thinking
 You have a new book coming out. We think in May, right?
 
 [00:17:20] Whitley Strieber:  
-Yeah. Okay. Well, here's the situation with me. Right now, we have The Communion Letters out in trade paperback, large format paperback. Anne and I edited this. It's a hundred letters from the quarter of a million that we have gotten, and it is. If you read this book, it will completely revise your understanding of what the close encounter experience is. And I, in fact, could if you want to tonight, I could read one of these knock your socks off letters. Or
+Yeah. Okay. Well, here's the situation with me. Right now, we have The Communion Letters out in trade paperback, large format paperback. Anne and I edited this. It's 100 letters from the quarter of a million that we have gotten, and it is. If you read this book, it will completely revise your understanding of what the close encounter experience is. And I, in fact, could if you want to tonight, I could read one of these knock your socks off letters. Or
 
 [00:17:56] Art Bell:  
 I would absolutely love that. We'll do that after the break. These are, okay. This is- is it a book?

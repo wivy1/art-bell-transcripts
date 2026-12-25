@@ -670,7 +670,7 @@ And the answer is, we have a document. This investigation has been ongoing for 1
 Gotcha.
 
 [01:31:27] Richard C. Hoagland:  
-In this section, two stunning phrases that are most critical to the answer to that question. One was it said that it is probable, and it used the words probable, that in the next twenty years, and it specifically says twenty years from the position of '59, NASA will probably find evidence of extraterrestrial life, either on the Moon, Mars, or Venus. It projected this based on its surveys and polls of the experts in '59, twenty years down the road. Okay. '59, '69, '79.
+In this section, two stunning phrases that are most critical to the answer to that question. One was it said that it is probable, and it used the words probable, that in the next 20 years, and it specifically says 20 years from the position of '59, NASA will probably find evidence of extraterrestrial life, either on the Moon, Mars, or Venus. It projected this based on its surveys and polls of the experts in '59, twenty years down the road. Okay. '59, '69, '79.
 
 [01:32:06] Art Bell:  
 Its conclusions then, if this should occur.

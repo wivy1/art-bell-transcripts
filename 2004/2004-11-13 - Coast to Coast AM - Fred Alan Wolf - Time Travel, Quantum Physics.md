@@ -652,7 +652,7 @@ Try me.
 Well, as you go back to an earlier time and get younger, you're actually going back to what is called a contrafactual past. That is, you're going back to a past that could have been the past that you actually experienced that got you to the place where you have been when you first entered the time machine.
 
 [01:13:11] Art Bell:  
-Does that mean then, if you went back, say, let's say, ten years?
+Does that mean then, if you went back, say, let's say, 10 years?
 
 [01:13:15] Fred Alan Wolf:  
 Yeah.
@@ -661,7 +661,7 @@ Yeah.
 That what was actually happening 10 years ago wouldn't necessarily be happening when you arrived in the machine?
 
 [01:13:24] Fred Alan Wolf:  
-When you go back ten years in the machine and come out of the machine ten years younger,
+When you go back 10 years in the machine and come out of the machine ten years younger,
 
 [01:13:29] Art Bell:  
 You might be in a different reality?
@@ -742,10 +742,10 @@ And you could be in there for 10 minutes and come out ten years younger. And peo
 They would only be ten minutes older?
 
 [01:16:17] Fred Alan Wolf:  
-If you were in for ten minutes, and during that ten minutes you went back in time ten years.
+If you were in for ten minutes, and during that ten minutes you went back in time 10 years.
 
 [01:16:21] Art Bell:  
-Wait, wait, wait! I do have to grasp this. You go back ten years.
+Wait, wait, wait! I do have to grasp this. You go back 10 years.
 
 [01:16:26] Fred Alan Wolf:  
 Yeah.
@@ -772,7 +772,7 @@ That's different. Now let's talk about what you're experiencing in the machine a
 Ten years. Ten years of memory.
 
 [01:17:11] Fred Alan Wolf:  
-The ten years, right? You may go back to a pre- So might, you know, get dumber. Certain fronts,
+The 10 years, right? You may go back to a pre- So might, you know, get dumber. Certain fronts,
 
 [01:17:20] Art Bell:  
 But you would come out in the current timeline.
@@ -793,10 +793,10 @@ Disappear, yes, as in
 That's like in the time travel movies that you see. We would still be in this time, but it would travel back in time and disappear from our view, so to speak.
 
 [01:18:23] Art Bell:  
-And it would pop into let's use ten years. It would just pop into the- in the midair?
+And it would pop into let's use 10 years. It would just pop into the- in the midair?
 
 [01:18:30] Fred Alan Wolf:  
-If it would do so, provided there was a portal by which it could emerge in the past. In other words, a time machine would have to have been built 10 years ago in order for this to happen, so we if we built the machine now, ten years into the future from now, somebody could enter the machine and come out now. You follow what I'm saying?
+If it would do so, provided there was a portal by which it could emerge in the past. In other words, a time machine would have to have been built 10 years ago in order for this to happen, so we if we built the machine now, 10 years into the future from now, somebody could enter the machine and come out now. You follow what I'm saying?
 
 [01:18:55] Art Bell:  
 I'm not sure.

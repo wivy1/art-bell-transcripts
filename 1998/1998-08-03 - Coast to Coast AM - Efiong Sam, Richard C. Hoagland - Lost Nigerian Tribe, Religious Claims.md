@@ -2345,10 +2345,10 @@ Not Clinton being our last president, no.
 No, do you think do you think Al Gore might be our last president?
 
 [02:41:29] Caller 19 (Bill):  
-No, I do not believe Al Gore is going to be our last president. I don't believe that we're going to be in the dark ages in the next two thousand years.
+No, I do not believe Al Gore is going to be our last president. I don't believe that we're going to be in the dark ages in the next 2,000 years.
 
 [02:41:35] Art Bell:  
-In the next two thousand years?
+In the next 2,000 years?
 
 [02:41:37] Caller 19 (Bill):  
 Right, or even the next millennium. I don't think we're going to be in the dark ages.
@@ -2360,7 +2360,7 @@ Well, now, now, see, now, see, you're doing what you just complained about. You'
 I am not professing to be in time.
 
 [02:41:48] Art Bell:  
-I know, but you are making predictions based on what? What did you say? The next two thousand years?
+I know, but you are making predictions based on what? What did you say? The next 2,000 years?
 
 [02:41:55] Caller 19 (Bill):  
 Well, next, let's just go with the next hundred years.
@@ -2378,7 +2378,7 @@ I understand. In itself, I know, but I mean, the minute you finished that critic
 okay,
 
 [02:42:20] Art Bell:  
-you turned around and made your own prediction for the next two thousand years.
+you turned around and made your own prediction for the next 2,000 years.
 
 [02:42:23] Caller 19 (Bill):  
 Yeah, we would not be in the dark ages. What I said.
@@ -2402,7 +2402,7 @@ Well, a minute. Based on based on what?
 I was going to prefix it, that come back even to the next thousand years and the next thousand years that we're going to have, that we wouldn't be in the dark ages.
 
 [02:42:40] Art Bell:  
-All right. Thank you. Thank you. All right. Thank you. Enlightened. All right. Well, look, anything could happen, but on the one hand, you criticize those who talk about coming from the future, a couple of thousand years. Actually, not even that far. 2063 is what I recall. And you're making your own projections based on nothing that I heard for the next two thousand years. West of the Rockies, you're on the air.
+All right. Thank you. Thank you. All right. Thank you. Enlightened. All right. Well, look, anything could happen, but on the one hand, you criticize those who talk about coming from the future, a couple of thousand years. Actually, not even that far. 2063 is what I recall. And you're making your own projections based on nothing that I heard for the next 2,000 years. West of the Rockies, you're on the air.
 
 [02:43:09] Caller 20 (Mark):  
 Hello, Art.

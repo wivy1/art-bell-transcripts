@@ -1611,7 +1611,7 @@ Basic stuff, yeah,
 And stuff like that. And my problem is, someone like me, in my position, I can't afford to prepare. You know, I know this stuff is coming, but I can't afford it.
 
 [02:26:32] Art Bell:  
-Yes, you can. Yes, you can. And even J. Michael Stevens says, look, if you can't afford to buy their stored food, then go out and do basics like get rice, get other things that you can store. There are things, steps you can take on your own, and so if you can't afford to buy the fancy stored food, which is a nice way to go, if you know with ten years shelf life, then at least do the simple stuff, just to get ready for a period of time of disruption.
+Yes, you can. Yes, you can. And even J. Michael Stevens says, look, if you can't afford to buy their stored food, then go out and do basics like get rice, get other things that you can store. There are things, steps you can take on your own, and so if you can't afford to buy the fancy stored food, which is a nice way to go, if you know with 10 years shelf life, then at least do the simple stuff, just to get ready for a period of time of disruption.
 
 [02:27:03] Brad Steiger:  
 And just do it a little at a time.

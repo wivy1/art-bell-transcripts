@@ -928,22 +928,22 @@ And once you get a stick for both dials, then the coordinates are already set in
 On the day of the full moon.
 
 [00:46:11] Steven Gibbs:  
-Yeah, and then position the electromagnet, open end of the electromagnet over the stomach chakra, and it should transport you within less than three minutes.
+Yeah, and then position the electromagnet, open end of the electromagnet over the stomach chakra, and it should transport you within less than 3 minutes.
 
 [00:46:21] Art Bell:  
 In other words, goodbye.
 
 [00:46:22] Steven Gibbs:  
-Yeah. Two minutes and 45 seconds to be exact.
+Yeah. 2 minutes and 45 seconds to be exact.
 
 [00:46:27] Art Bell:  
-Two minutes and 45 seconds, and you're on your way.
+2 minutes and 45 seconds, and you're on your way.
 
 [00:46:31] Steven Gibbs:  
 Yep.
 
 [00:46:32] Art Bell:  
-What is it like? I've got a million questions. Beginning with, what is it like to travel in time? In other words, when that two minutes and 45 seconds elapses and you're someplace else, do you feel the transition? Is it like an NDE where you go down some long white tunnel, or do you go through something, or are you just suddenly poof on the other end?
+What is it like? I've got a million questions. Beginning with, what is it like to travel in time? In other words, when that 2 minutes and 45 seconds elapses and you're someplace else, do you feel the transition? Is it like an NDE where you go down some long white tunnel, or do you go through something, or are you just suddenly poof on the other end?
 
 [00:47:01] Steven Gibbs:  
 Well, according to the experiences of one person who bought a unit from me in Great Falls, Montana, he said that you first initially feel an earthquake.
@@ -1129,7 +1129,7 @@ Being launched.
 Bad.
 
 [00:57:46] Steven Gibbs:  
-And I don't know whether. Well, it looked like it was going out, but I would imagine there was a few missiles coming in too. But what I'm hoping is that this will be delayed for. I hope for another ten years.
+And I don't know whether. Well, it looked like it was going out, but I would imagine there was a few missiles coming in too. But what I'm hoping is that this will be delayed for. I hope for another 10 years.
 
 [00:58:04] Art Bell:  
 Well, see, I was going to begin to ask you about the nature of time. The past is fixed. In other words, it's already occurred in our timeline, anyway, or our dimension.
@@ -2633,7 +2633,7 @@ Well, she published a paper on it, and that's when everybody come in on her.
 Jumped on her, yeah.
 
 [02:21:24] Caller 16 (Mike):  
-And so she went and did one extra test on it, where they take the hair, a hair, the hair follicle, and they do a certain test. They wash it with alcohol and everything. They analyze the alcohol solution, and if there's no cocaine in that alcohol solution, and they find it in the hair follicle itself, then that then the substance had to be there at the time of death or before death, and what this does to the the Egyptian culture and everything is it proves that Egypt might not have been the center of civilization as they all believe and everything's founded on in that country. And in further research with some other collaborators on this, they found pineapples on the carvings in China and certain places, which they came from the Americas and other things that came from from the Western world. And these things go back like five thousand years now. What I thought was interesting about this: there are a lot of things that are coming to the surface now, and it involves Hale-Bopp, what's going on in Egypt over there, in Jerusalem, and everything. And this could only lead to one thing: that there were either trade routes established back way before Columbus's time between this part of the world and the old world, and you know the the step pyramids that are in South America and all, they might have been learned by the Egyptians from there or vice versa, and there's some interconnectiveness there, and I just wondered if maybe this might not be some of the things that Ed Dames is going to disclose when he's down in the South Pacific. Well,
+And so she went and did one extra test on it, where they take the hair, a hair, the hair follicle, and they do a certain test. They wash it with alcohol and everything. They analyze the alcohol solution, and if there's no cocaine in that alcohol solution, and they find it in the hair follicle itself, then that then the substance had to be there at the time of death or before death, and what this does to the the Egyptian culture and everything is it proves that Egypt might not have been the center of civilization as they all believe and everything's founded on in that country. And in further research with some other collaborators on this, they found pineapples on the carvings in China and certain places, which they came from the Americas and other things that came from from the Western world. And these things go back like 5,000 years now. What I thought was interesting about this: there are a lot of things that are coming to the surface now, and it involves Hale-Bopp, what's going on in Egypt over there, in Jerusalem, and everything. And this could only lead to one thing: that there were either trade routes established back way before Columbus's time between this part of the world and the old world, and you know the the step pyramids that are in South America and all, they might have been learned by the Egyptians from there or vice versa, and there's some interconnectiveness there, and I just wondered if maybe this might not be some of the things that Ed Dames is going to disclose when he's down in the South Pacific. Well,
 
 [02:22:53] Art Bell:  
 Now that is speculation, sir.

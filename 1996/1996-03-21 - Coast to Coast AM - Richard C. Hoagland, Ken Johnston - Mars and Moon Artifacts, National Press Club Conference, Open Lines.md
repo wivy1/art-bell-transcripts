@@ -226,7 +226,7 @@ Well, I was just explaining about whether or not I think you asked us whether we
 Right.
 
 [00:23:21] Ken Johnston:  
-And the answer is yes, we did. You have to understand that I had these pictures, my own personal set that I kept for myself, which was about a thousand pictures inside of a plastic where I could flip through them. Occasionally, someone would show some interest, and I'd flip through them. And you know, good old soldiers, we looked at them, we saw what we were told we were going to see. But when Richard and his team came over and we took a serious look at it and got out some loupes, it was amazing the things that they had seen in some of those eighth and tenth generations that just stood out blatantly right on the pictures that I had.
+And the answer is yes, we did. You have to understand that I had these pictures, my own personal set that I kept for myself, which was about 1,000 pictures inside of a plastic where I could flip through them. Occasionally, someone would show some interest, and I'd flip through them. And you know, good old soldiers, we looked at them, we saw what we were told we were going to see. But when Richard and his team came over and we took a serious look at it and got out some loupes, it was amazing the things that they had seen in some of those eighth and tenth generations that just stood out blatantly right on the pictures that I had.
 
 [00:23:53] Art Bell:  
 All right, a fax. “Please ask Ken, and I think you just answered it. If he knew there were artifacts and/or structures or anything anomalous in the photos he possessed before he met Richard?”

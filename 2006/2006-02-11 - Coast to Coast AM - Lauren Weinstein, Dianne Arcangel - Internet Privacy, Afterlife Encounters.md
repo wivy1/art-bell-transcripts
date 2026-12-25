@@ -632,7 +632,7 @@ You sound pretty much like me.
 Really, you've done all the research, and I guess you have many stories to tell. I'm sure you do. But that's you, huh? You're not absolutely certain, even after all you've researched.
 
 [00:44:43] Dianne Arcangel:  
-Well, I'll tell you. After all my research, in fact, I have over ten thousand cases in my files. I myself have had a near death experience.
+Well, I'll tell you. After all my research, in fact, I have over 10,000 cases in my files. I myself have had a near death experience.
 
 [00:44:51] Art Bell:  
 Really?
@@ -1641,7 +1641,7 @@ Ah, and some, as I spoke earlier this evening -
 That is amazing.
 
 [02:05:39] Dianne Arcangel:  
-Some had been fifty to sixty years since their account occurred, and they still rated them on the highest scale possible.
+Some had been 50 to 60 years since their account occurred, and they still rated them on the highest scale possible.
 
 [02:05:48] Art Bell:  
 That was a group of how many?

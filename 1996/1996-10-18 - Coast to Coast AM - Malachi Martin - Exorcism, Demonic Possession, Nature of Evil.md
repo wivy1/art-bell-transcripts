@@ -233,7 +233,7 @@ He will accept that.
 Yes, he will accept that. That will be those are the three marks of the Antichrist.
 
 [00:33:33] Art Bell:  
-Well, you've already done it to me. You're already giving me chills. I've been a talk show host, doctor, for about in this incarnation, thirteen years doing this program, and in the last several years, Doctor, I have begun to observe something that I just picked a word and I began to call it the quickening.
+Well, you've already done it to me. You're already giving me chills. I've been a talk show host, doctor, for about in this incarnation, 13 years doing this program, and in the last several years, Doctor, I have begun to observe something that I just picked a word and I began to call it the quickening.
 
 [00:33:55] Malachi Martin:  
 And it's a very good word, Art. It's a very discerning word. You you must speak from experience.
@@ -1957,7 +1957,7 @@ How hard are they to find today?
 Not so difficult. In certain places they don't exist, but in other places they do. And the first place to go to is the diocese and chancery, or the local parish priest.
 
 [03:32:28] Art Bell:  
-All right, good advice, Mr. Bell. This is Catherine from the Gulf Coast area of Texas. Would you please ask Father Martin this question? Father John O'Connor, not Cardinal John O'Connor, said because the energy loss from a true exorcist is so great that a Catholic exorcist lives only about fifteen years after he is deeply involved in this. He further says the hatred from the demon is so horrendous that it literally drains him. Yes.
+All right, good advice, Mr. Bell. This is Catherine from the Gulf Coast area of Texas. Would you please ask Father Martin this question? Father John O'Connor, not Cardinal John O'Connor, said because the energy loss from a true exorcist is so great that a Catholic exorcist lives only about 15 years after he is deeply involved in this. He further says the hatred from the demon is so horrendous that it literally drains him. Yes.
 
 [03:32:57] Malachi Martin:  
 Yes. But there are exceptions to the fifteen-year rule.

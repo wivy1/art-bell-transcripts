@@ -630,7 +630,7 @@ Ah.
 And natural selection is now giving way to our ability to manipulate our genetic structure with a high degree of precision, and actually pick the types of genes that we want to remain active and the ones that we want to retain at all.
 
 [00:48:20] Art Bell:  
-Harry, how fast are we really going in that direction? I mean, what you're projecting here is pretty incredible. That this could happen in the next ten or twenty years, that's absolutely incredible. That gives me great hope.
+Harry, how fast are we really going in that direction? I mean, what you're projecting here is pretty incredible. That this could happen in the next 10 or 20 years, that's absolutely incredible. That gives me great hope.
 
 [00:48:34] Harry Braun:  
 Well, Art, let me give you a quick analogy. The progress in medicine and biology right now is accelerating exponentially, and to give you a kind of feel for exponentials, and our listeners a feel for exponentials. If you just arithmetically add a penny a day, at the end of the month you have thirty-one cents.
@@ -648,7 +648,7 @@ Well, I'm not. I'm not good for very many days. And.
 Well, I'm just making the point, though, that there's a huge difference between regular growth and exponential growth, and all of the advances in molecular biology and computer science today are happening exponentially.
 
 [00:49:27] Art Bell:  
-Exponentially, huh? It's got a lot of implications. If people virtually begin to live forever, if what you just said is true, and it can be done in ten to twenty years, then a lot of people, even most people, not most, a majority living right now, will live to take advantage of this and remain alive. And then, of course, just remaining alive for a short period of time longer will allow that exponential growth to continue. So, everybody living today might possibly make it to immortality.
+Exponentially, huh? It's got a lot of implications. If people virtually begin to live forever, if what you just said is true, and it can be done in 10 to 20 years, then a lot of people, even most people, not most, a majority living right now, will live to take advantage of this and remain alive. And then, of course, just remaining alive for a short period of time longer will allow that exponential growth to continue. So, everybody living today might possibly make it to immortality.
 
 [00:50:07] Harry Braun:  
 That is correct. And even if you die, you could still theoretically get frozen and still make it.
@@ -1195,7 +1195,7 @@ No, we wouldn't.
 What?
 
 [01:17:28] Harry Braun:  
-It will take ten years, all right, to get that oil. And there's not much of it in Alaska. There's not enough oil in Alaska, all of it, to even run the U.S. for a year.
+It will take 10 years, all right, to get that oil. And there's not much of it in Alaska. There's not enough oil in Alaska, all of it, to even run the U.S. for a year.
 
 [01:17:39] Art Bell:  
 So we just keep sucking from the Middle East.
@@ -2043,7 +2043,7 @@ Well, we're talking. Yeah, we're talking about being able to correct diseases li
 Right, but what is the catch? Because there's always a catch.
 
 [02:05:52] Harry Braun:  
-Well, the catch is, for example, you would not be able to bear children at the same rate that you do if you die every sixty years.
+Well, the catch is, for example, you would not be able to bear children at the same rate that you do if you die every 60 years.
 
 [02:06:01] Caller 11:  
 Right.
@@ -2082,13 +2082,13 @@ But on the other hand, if everybody around you, as you're getting into your seve
 Yes, I'm going to be thinking that. Well, I don't think, I really don't think I'll be thinking of doing the same things they're doing. But
 
 [02:07:14] Art Bell:  
-All right. Well, you call me in fifty years, all right?
+All right. Well, you call me in 50 years, all right?
 
 [02:07:16] Caller 11:  
 I will. I will say the same thing.
 
 [02:07:20] Art Bell:  
-All right, all right, very good. Yes, we'll look for you in fifty years. Wildcard line, you're on the air. Hello,
+All right, all right, very good. Yes, we'll look for you in 50 years. Wildcard line, you're on the air. Hello,
 
 [02:07:27] Caller 12 (Steve):  
 Steve in Phoenix.
@@ -2097,7 +2097,7 @@ Steve in Phoenix.
 Hi, Steve. You're on with Harry Braun and Art Bell.
 
 [02:07:31] Caller 12 (Steve):  
-I'll give you one quick difference there is ten or twenty years of family get-togethers over the holidays at your in-laws' house versus twenty or thirty generations of doing it.
+I'll give you one quick difference there is 10 or 20 years of family get-togethers over the holidays at your in-laws' house versus twenty or thirty generations of doing it.
 
 [02:07:40] Art Bell:  
 I welcome death.

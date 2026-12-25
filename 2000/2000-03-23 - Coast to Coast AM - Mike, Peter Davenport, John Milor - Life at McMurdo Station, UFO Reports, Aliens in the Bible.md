@@ -2669,7 +2669,7 @@ Art, man, I can't believe I got through there.
 A lot of people say that.
 
 [03:02:04] Caller 13:  
-Waiter, that'll be enough ice. Come back in about ten years. Holy cow! Great show tonight.
+Waiter, that'll be enough ice. Come back in about 10 years. Holy cow! Great show tonight.
 
 [03:02:11] Art Bell:  
 Thank you.

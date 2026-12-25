@@ -434,7 +434,7 @@ And they were terrified, and they ran up out of the well, and they said, "We're 
 It might have been myth.
 
 [00:57:50] Boris Said:  
-Might have been myth, but twenty years later, they built the Aswan Dam, and it raised the water level, the water table, on the Giza Plateau by some 25 feet,
+Might have been myth, but 20 years later, they built the Aswan Dam, and it raised the water level, the water table, on the Giza Plateau by some 25 feet,
 
 [00:57:59] Art Bell:  
 Right,

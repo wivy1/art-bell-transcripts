@@ -1093,13 +1093,13 @@ Well, that was a good idea.
 Look, whether you're working with animals, and that seems a valid way to work to me, Jim. Are you working with the tides and the moon, and all the rest of it? I mean, can you call? How closely can you call an earthquake? And when is it? How far are we from the point where a county or a state is going to issue some sort of a really official step out on a limb as a result of some of this research and make a prediction?
 
 [01:20:01] Jim Berkland:  
-Twenty years ago, we thought they were ten years away.
+Twenty years ago, we thought they were 10 years away.
 
 [01:20:04] Art Bell:  
 Yes. Well.
 
 [01:20:05] Jim Berkland:  
-And every year they were saying we're ten years away, we're a decade away, and I spoke before a scientific body, and I had a clipping in my hand from the Russians saying they thought they were five years away,
+And every year they were saying we're 10 years away, we're a decade away, and I spoke before a scientific body, and I had a clipping in my hand from the Russians saying they thought they were five years away,
 
 [01:20:16] Art Bell:  
 Right?
@@ -1255,7 +1255,7 @@ So anything beyond 30% off in distance would not count, or three days off doesn'
 That's pretty tight.
 
 [01:34:46] Jim Berkland:  
-Yeah. Talked to some of my critics. One critic said four minutes off with a quake in Los Angeles a few years ago.
+Yeah. Talked to some of my critics. One critic said 4 minutes off with a quake in Los Angeles a few years ago.
 
 [01:34:54] Art Bell:  
 Yes.
@@ -1306,7 +1306,7 @@ Well, I'm good at predicting that kind of thing. Listen, there's something on th
 Well, apparently the global warming is happening. It's just not necessarily man caused, but no question that we're losing a lot of ice. And we had a very a warmer period than this when the Vikings were going my heritage back in 800 to about 1200. It was warmer than today. That's why they settled on Iceland and Greenland and Vinland.
 
 [01:37:50] Art Bell:  
-Well, surely when you look at the North Pole and you look at the South Pole and what's going on at both those places, particularly up at the North Pole, and look at pictures separated by forty or fifty years, it's really freaky. I mean, you know, 40% of the ice or whatever gone on the way to becoming a new sea that will be navigated by our navy.
+Well, surely when you look at the North Pole and you look at the South Pole and what's going on at both those places, particularly up at the North Pole, and look at pictures separated by 40 or 50 years, it's really freaky. I mean, you know, 40% of the ice or whatever gone on the way to becoming a new sea that will be navigated by our navy.
 
 [01:38:13] Jim Berkland:  
 Yes. Well, I guess the Hemingway would have to rewrite his "Snows of Kilimanjaro."
@@ -1723,7 +1723,7 @@ Tape recorded. Yeah.
 Uh huh. Okay.
 
 [02:09:36] Jim Berkland:  
-Okay, and so at the end of the year in the previous two years, I'd gotten a transcript of my hotline calls. In 1981, I didn't get my 1980 calls. Along about July, I said, "Did you send those out?" "Oh, you should have had them long ago." So I, I'll look into it. Nothing happened. So in August, I called again. "Oh, yeah, I meant to check on that." Then I got nine of my ten calls, and the nine calls were just saying the dogs howled all night, or some fellows told us their cat were doing strange things. I didn't make any predictions except that one time. Let them draw their own conclusions.
+Okay, and so at the end of the year in the previous two years, I'd gotten a transcript of my hotline calls. In 1981, I didn't get my 1980 calls. Along about July, I said, "Did you send those out?" "Oh, you should have had them long ago." So I, I'll look into it. Nothing happened. So in August, I called again. "Oh, yeah, I meant to check on that." Then I got nine of my 10 calls, and the nine calls were just saying the dogs howled all night, or some fellows told us their cat were doing strange things. I didn't make any predictions except that one time. Let them draw their own conclusions.
 
 [02:10:08] Art Bell:  
 Do you still call USGS?

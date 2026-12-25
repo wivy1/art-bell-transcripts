@@ -2189,7 +2189,7 @@ This knocked my socks off, and it started tonight, and it's for you. Are you rea
 I don't know if I'm ready.
 
 [03:13:12] Caller 24 (Kathy):  
-Seven seconds long, and I got it all queued up.
+7 seconds long, and I got it all queued up.
 
 [03:13:16] Art Bell:  
 All right, fire away, Kathy.

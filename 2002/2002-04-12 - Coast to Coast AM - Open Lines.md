@@ -2021,7 +2021,7 @@ Hello. My name is John. Hey, Art, how are you doing?
 I'm doing okay, sir.
 
 [01:34:32] Caller 16 (John):  
-All right. Yeah, I back in the '80s, I was wearing a pyramid hat. I wore a pyramid hat for going on ten years, almost eight hours a day, working as a lifeguard.
+All right. Yeah, I back in the '80s, I was wearing a pyramid hat. I wore a pyramid hat for going on 10 years, almost eight hours a day, working as a lifeguard.
 
 [01:34:43] Art Bell:  
 Well, you wore a pyramid hat as a lifeguard?

@@ -1166,7 +1166,7 @@ He said what Americans have to understand is that we're running out of energy in
 Now, isn't that a curious coincidence? Yeah.
 
 [01:33:37] Matt Savinar:  
-Well, they say the war on the oil-the war, excuse me, the war on quote-unquote war on terror-will last the rest of our lives. And I say to people, do you think they're joking around? They're not. The reason the war on terror will last forty years is because if you look at any of the oil production curves, even the optimistic ones, forty to fifty years from now, the only places that they're going to have oil are is Canada with their oil sands. So, and there'll be some down in Venezuela. So then, at that point, the war on terror will come to an end because it only Canada that's got it.
+Well, they say the war on the oil-the war, excuse me, the war on quote-unquote war on terror-will last the rest of our lives. And I say to people, do you think they're joking around? They're not. The reason the war on terror will last forty years is because if you look at any of the oil production curves, even the optimistic ones, 40 to 50 years from now, the only places that they're going to have oil are is Canada with their oil sands. So, and there'll be some down in Venezuela. So then, at that point, the war on terror will come to an end because it only Canada that's got it.
 
 [01:34:11] Art Bell:  
 And Venezuela.

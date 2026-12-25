@@ -659,7 +659,7 @@ I understand. You sent me the best of the lot. How many pictures in totally, Doc
 I probably took 20.
 
 [00:54:10] Art Bell:  
-Twenty photographs, all right, of which I have 6. Some did not come out or not come out well, I take it.
+20 photographs, all right, of which I have 6. Some did not come out or not come out well, I take it.
 
 [00:54:25] Jonathan Reed:  
 Right, that was at the site. Like I said, there was a lot of problems with the darkness and the canopy was very heavy. I'm surprised that any of the video came out at all. In fact, if you listen to the audio, I am so distraught because through the viewfinder of the video camera, I could not see the obelisk half of the time.

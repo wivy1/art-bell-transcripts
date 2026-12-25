@@ -349,7 +349,7 @@ Hey, yeah, this is Ed from Johnson City, Tennessee.
 Hello, Ed.
 
 [00:36:30] Caller 6 (Ed):  
-Yes, about the North American Treaty. You know, we have enough trouble having the fifty states trying to get along. You know, and I can imagine having two other, you know, nations, and but well, especially a third world country in the south, trying to, you know, get together with our type of government.
+Yes, about the North American Treaty. You know, we have enough trouble having the 50 states trying to get along. You know, and I can imagine having two other, you know, nations, and but well, especially a third world country in the south, trying to, you know, get together with our type of government.
 
 [00:36:52] Art Bell:  
 Okay, but we need we need a place to have relatively cheap labor. In other words, we need a place to compete in a world where others are joining as blocs. So how do we compete if we if we don't do it?
@@ -376,7 +376,7 @@ There you go.
 Well, anyway, no, I don't. I don't really think it's a good idea. I mean, it's sort of. I think there's so many people against it. I mean, they should ask, you know, kind of like a referendum, ask the people of the United States whether we need it. I don't. In the future, maybe we will. But I just don't think it's a really. Some of the European Union guys want to break apart. You know.
 
 [00:38:05] Art Bell:  
-Well, I am very, very pleased that the Senate voted down this insane idea of having Mexican trucks running across all fifty states. I thought that was a very poor idea.
+Well, I am very, very pleased that the Senate voted down this insane idea of having Mexican trucks running across all 50 states. I thought that was a very poor idea.
 
 [00:38:15] Caller 6 (Ed):  
 Oh yes, I mean it's the well. Besides taking jobs at a lower, you know, pay rate, I mean they're dangerous, and you know it's just. Well, I don't know. I'm just sort of biased being an American, but oh well. It's great talking to you, Art, and I'll hope to hear you on the air again, okay?

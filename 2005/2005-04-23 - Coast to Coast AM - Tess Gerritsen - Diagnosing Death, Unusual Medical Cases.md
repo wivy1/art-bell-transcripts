@@ -2534,7 +2534,7 @@ Okay, I have a quick comment and then a question. There was a doctor, either a d
 Yeah.
 
 [02:46:24] Caller 16:  
-And the computer box would send messages to his lower legs, and of course, his legs would supposedly move, but I saw that on a documentary on a cable channel. But my question is, if a stealth pilot was to encircle the Earth for like ten or twenty years beyond the speed of sound, and of course being refueled every so many thousand miles, and he was to circle the Earth for ten or twenty years, would he age, Doctor?
+And the computer box would send messages to his lower legs, and of course, his legs would supposedly move, but I saw that on a documentary on a cable channel. But my question is, if a stealth pilot was to encircle the Earth for like 10 or 20 years beyond the speed of sound, and of course being refueled every so many thousand miles, and he was to circle the Earth for 10 or 20 years, would he age, Doctor?
 
 [02:46:53] Tess Gerritsen:  
 At the speed of light.

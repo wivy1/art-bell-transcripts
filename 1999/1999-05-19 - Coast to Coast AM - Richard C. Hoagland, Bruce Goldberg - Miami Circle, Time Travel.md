@@ -38,7 +38,7 @@ There was a bulldozer sitting there just waiting to go into action.
 Right. Yes.
 
 [00:01:39] Richard C. Hoagland:  
-And it was the mayor of Miami-Dade County, Alex Penelas, and his courageous decision to go forward with a legal process called eminent domain that, of course, put all that on hold. And the judge issued a stay, an injunction, and so no one has literally been on the site up literally until the last couple three days. Not even all those of us who really wanted to be on the site. What happened a couple three weeks ago is that the judge held a hearing, and the hearing was to see whether or not there was just cause for the county to proceed with the eminent domain proceeding. And the Baumann attorneys lost, and the county won. This now goes to trial. A jury of twelve men and women, a jury of our peers, will ultimately decide here in Miami the fate of the Miami Circle, including how much money, if any, Mr. Baumann is going to receive from the county for the process of taking over the property. Now, in fairness, he should receive what he has expended, which is the $8 million for the land.
+And it was the mayor of Miami-Dade County, Alex Penelas, and his courageous decision to go forward with a legal process called eminent domain that, of course, put all that on hold. And the judge issued a stay, an injunction, and so no one has literally been on the site up literally until the last couple three days. Not even all those of us who really wanted to be on the site. What happened a couple three weeks ago is that the judge held a hearing, and the hearing was to see whether or not there was just cause for the county to proceed with the eminent domain proceeding. And the Baumann attorneys lost, and the county won. This now goes to trial. A jury of 12 men and women, a jury of our peers, will ultimately decide here in Miami the fate of the Miami Circle, including how much money, if any, Mr. Baumann is going to receive from the county for the process of taking over the property. Now, in fairness, he should receive what he has expended, which is the $8 million for the land.
 
 [00:02:42] Art Bell:  
 Yeah, that's what I was going to say too. It wouldn't be fair to just take it away from him.
@@ -806,7 +806,7 @@ Well, you know, there's something called- Okay, you're bringing this- I'd like t
 Actually, universe where Hitler won?
 
 [00:49:31] Bruce Goldberg:  
-Yeah, I'll tell you what happened though. Just to make it simple, it wasn't real cruel. Hitler won World War II because we didn't go in there until we were isolationists. Until all the way, we just refused to go in. Hitler wins World War II, France and Britain surrender. Yada yada. At the same time, thirty years later, in 1975, the Earth gets hit by an asteroid, and there ain't no human life. So Hitler didn't enjoy it very long.
+Yeah, I'll tell you what happened though. Just to make it simple, it wasn't real cruel. Hitler won World War II because we didn't go in there until we were isolationists. Until all the way, we just refused to go in. Hitler wins World War II, France and Britain surrender. Yada yada. At the same time, 30 years later, in 1975, the Earth gets hit by an asteroid, and there ain't no human life. So Hitler didn't enjoy it very long.
 
 [00:49:53] Art Bell:  
 That's a real fascinating.

@@ -2759,7 +2759,7 @@ Well, you know what? I can sit here and say, in a perfect world, I would tell th
 No,
 
 [02:45:15] Brian Walker:  
-No, but no, I really can't. You know what? I can only if you're there, I'm going to give you an interview and all right, and that's all I can say. But who knows? I, you know, this is really kind of funny. I took off last year for Russia in early June, and went to this Star City to do this cosmonaut training. And when I left, I had never had a radio interview. I'd never had any publicity yet. I just hadn't been anywhere yet. And while I was gone, the story came out in the local, the Oregonian newspaper, ran a cover story on Father's Day. And when I returned from Russia, my answering machine had gone offline. My call right shown a hundred calls in one day.
+No, but no, I really can't. You know what? I can only if you're there, I'm going to give you an interview and all right, and that's all I can say. But who knows? I, you know, this is really kind of funny. I took off last year for Russia in early June, and went to this Star City to do this cosmonaut training. And when I left, I had never had a radio interview. I'd never had any publicity yet. I just hadn't been anywhere yet. And while I was gone, the story came out in the local, the Oregonian newspaper, ran a cover story on Father's Day. And when I returned from Russia, my answering machine had gone offline. My call right shown 100 calls in one day.
 
 [02:45:57] Art Bell:  
 Sure.

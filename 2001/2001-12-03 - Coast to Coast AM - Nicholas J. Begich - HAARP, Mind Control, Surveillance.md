@@ -550,13 +550,13 @@ Okay.
 What's 2012? It's the end of the Mayan calendar.
 
 [00:40:43] Caller 12 (Steve):  
-Right. But if you go back eleven years, you come into 1990. Right. What happened then? The Gulf War.
+Right. But if you go back 11 years, you come into 1990. Right. What happened then? The Gulf War.
 
 [00:40:49] Art Bell:  
 Oh yeah.
 
 [00:40:49] Caller 12 (Steve):  
-If you go back to '79, well, I didn't have that. I didn't research that enough. But if you go back to another eleven years, you go back to 1968.
+If you go back to '79, well, I didn't have that. I didn't research that enough. But if you go back to another 11 years, you go back to 1968.
 
 [00:40:59] Art Bell:  
 Uh huh. Vietnam. That's right. And oh no, you know, I'm sure you heard my comments. I've been watching it all my life, and I think there is an absolute relationship.

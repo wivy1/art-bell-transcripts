@@ -500,7 +500,7 @@ Okay.
 I know that there's been carbon dating, which would seem to argue with the time period that it ought to be in. Right. When Jesus was crucified. So when does carbon dating say this shroud is from, and why is it wrong?
 
 [01:30:04] Gilbert Lavoie:  
-Okay. The carbon dating occurred in 1988. And that is, I have been studying the cloth about ten years when that came out. Being a physician, I deal with data all the time, and we're trained to look at data, and so we're also trained to question data if it comes back and it doesn't seem to fit the circumstances. Well, anyway, when the 1988 data came back on the carbon dating, I accept I accepted that date.
+Okay. The carbon dating occurred in 1988. And that is, I have been studying the cloth about 10 years when that came out. Being a physician, I deal with data all the time, and we're trained to look at data, and so we're also trained to question data if it comes back and it doesn't seem to fit the circumstances. Well, anyway, when the 1988 data came back on the carbon dating, I accept I accepted that date.
 
 [01:30:36] Art Bell:  
 What did it say?

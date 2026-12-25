@@ -1301,7 +1301,7 @@ Gotcha.
 All of a sudden, the veterinarian said, "Well, gee, it must be coyotes or wild dogs."
 
 [02:14:44] Art Bell:  
-All right, all right. Thank you very much. I will try and follow up on that. Just by your getting that on the air, we will follow up on it. Fourteen animals with small puncture wounds that they originally thought to be a small caliber gun, but then they began talking about dog attacks in a petting zoo. Sounds a little fishy to me. How about you? So, if anybody can help us follow up on that, please. First-time caller line, you're on the air.
+All right, all right. Thank you very much. I will try and follow up on that. Just by your getting that on the air, we will follow up on it. 14 animals with small puncture wounds that they originally thought to be a small caliber gun, but then they began talking about dog attacks in a petting zoo. Sounds a little fishy to me. How about you? So, if anybody can help us follow up on that, please. First-time caller line, you're on the air.
 
 [02:15:19] Caller 11 (Dory):  
 Hi, Art. I'm Dory, calling from San Francisco.

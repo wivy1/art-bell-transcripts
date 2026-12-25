@@ -1634,7 +1634,7 @@ Yes, sir.
 The idea here is that the non-local resonances of a computer chip are quite different than the non-local resonances of a biological, of biological matter. My contention is that argument alone is sufficient to say we really can't create life. Life in that way, or consciousness. Right. That the awareness of that level of matter is quite different than the awareness of a brain, and so they're just two different things. But now, artificial intelligence folks are going to disagree with us. There's going to be a lot of arguments on this, but I think this new work in quantum holography and non-locality we were talking about earlier will be the telling work, frankly. fascinating. As a matter of fact, I'm predicting that someone is going to get the Nobel Prize in consciousness studies for this very work we're discussing sometime in the next decade or so,
 
 [02:05:38] Art Bell:  
-Next ten years.
+Next 10 years.
 
 [02:05:38] Edgar Mitchell:  
 Yeah, I believe so.

@@ -246,7 +246,7 @@ Yeah. Also, I think it was George maybe who had Sylvia Browne on a month or so b
 Yes,
 
 [00:17:23] Caller 6 (Dave):  
-She had a prediction about Florida being hammered by hurricanes one after another for like the next ten years. I think she said
+She had a prediction about Florida being hammered by hurricanes one after another for like the next 10 years. I think she said
 
 [00:17:30] Art Bell:  
 Ten years.

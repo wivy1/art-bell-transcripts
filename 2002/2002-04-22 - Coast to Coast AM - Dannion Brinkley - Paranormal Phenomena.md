@@ -121,13 +121,13 @@ You were a miserable lump.
 [00:09:35] Dannion Brinkley:  
 Oh yeah, a complete jerk.
 
-I mean, you grow up in South Carolina. You know, we're rolling back now fifty years.
+I mean, you grow up in South Carolina. You know, we're rolling back now 50 years.
 
 [00:09:42] Art Bell:  
 Don't be blaming it on South Carolina.
 
 [00:09:44] Dannion Brinkley:  
-Well, but you got it. You roll back fifty years, and in fifty years, you know, you grew up, and down here, fifty years ago, nineteen fifty, I'm 50 years old, and after, and this took place twenty five years, and in the years before that, you know, down here in the Deep South, the Bible Belt, everybody goes to hell down here, Art, and you never really get a religious kind of perspective that opens up a spiritual place. So sometimes you either fall for it and you're an evil sinner, or sometimes you begin to just really look at the aspects of what religion is. And I never could find too much to it. I tried to understand it earlier, but what I understand is you could talk to them for a few minutes and hope they're going to do right, or you could knock the fire out of them and see it that they did right, and I developed this from the time I was in the third or fourth or fifth grade. You know, I'm six foot four, weigh two hundred forty pounds, and I learned how to fight. And the way I got attention and the way I had people to pay attention to me was that I was a tough guy. You know, I grew up all the way through that. I grew up in. By the time I played fourteen and fifteen, I played sports, and I really loved to knock a fire out of people and listen to the radio show the next morning. Yeah, I'm
+Well, but you got it. You roll back 50 years, and in fifty years, you know, you grew up, and down here, fifty years ago, nineteen fifty, I'm 50 years old, and after, and this took place twenty five years, and in the years before that, you know, down here in the Deep South, the Bible Belt, everybody goes to hell down here, Art, and you never really get a religious kind of perspective that opens up a spiritual place. So sometimes you either fall for it and you're an evil sinner, or sometimes you begin to just really look at the aspects of what religion is. And I never could find too much to it. I tried to understand it earlier, but what I understand is you could talk to them for a few minutes and hope they're going to do right, or you could knock the fire out of them and see it that they did right, and I developed this from the time I was in the third or fourth or fifth grade. You know, I'm six foot four, weigh two hundred forty pounds, and I learned how to fight. And the way I got attention and the way I had people to pay attention to me was that I was a tough guy. You know, I grew up all the way through that. I grew up in. By the time I played fourteen and fifteen, I played sports, and I really loved to knock a fire out of people and listen to the radio show the next morning. Yeah, I'm
 
 [00:10:58] Art Bell:  
 Told actually that people in your town will still tell stories about what a lout you were.
@@ -1446,7 +1446,7 @@ So when these beings appeared, each one of them had their own radiance, and then
 And what were you seeing? What were these boxes showing?
 
 [01:39:24] Dannion Brinkley:  
-They were just you know the twelve boxes of knowledge. What I now know was a future event. You know what a future events that would occur, but it wasn't the most important part of the the the event. Although I you know that's why I'm doing dannion dot com so I can publish these five hundred pages of this.
+They were just you know the twelve boxes of knowledge. What I now know was a future event. You know what a future events that would occur, but it wasn't the most important part of the the the event. Although I you know that's why I'm doing dannion dot com so I can publish these 500 pages of this.
 
 [01:39:42] Art Bell:  
 But you were shown the future, weren't you?
@@ -1512,7 +1512,7 @@ So, if I had made it up in 1992, it would still be the most wondrous stuff in th
 For all of those that are sitting out there saying, "Oh, come on, it's in the book." Sorry, go ahead, Dan.
 
 [01:42:19] Dannion Brinkley:  
-Next twenty-five years.
+Next 25 years.
 
 [01:42:20] Art Bell:  
 Chernobyl
@@ -2322,7 +2322,7 @@ Thank you.
 And I've got-I mean, just one simple question. I mean, you-you talk about these intuitions and these insights you get, right? And I mean, are they all gloom and doom, or
 
 [02:45:26] Dannion Brinkley:  
-No, no? You get-I get really good stuff. I mean, there's two things. There are the boxes of knowledge, okay? The boxes of knowledge are there. There's nothing I could ever do about them. They-the second part of the second near-death experience gave me the rest of the centers and how to do it-that is totally, completely different from Dannion Brinkley as an intuitive or as an empath. Totally, completely different. I pick up a lot of stuff about people, but in the boxes of knowledge, there was some pretty horrible stuff, but there was some magnificent stuff. Advances us as advancing as us as spiritual beings. The way medicine will be as our light bodies and energy bodies come into play. The way that we will be able to commune with the other side and not be afraid and know that it's just another dimension because we're coming. I think this planet, this Zecharia Ascension story that he just told me, as it begins to evolve in 453 genes, and, oh God, and it's 3,600 years. It really makes a lot of sense in the total amount of the visions that here comes an age of enlightenment. We are ten or twelve years from a complete new age of enlightenment.
+No, no? You get-I get really good stuff. I mean, there's two things. There are the boxes of knowledge, okay? The boxes of knowledge are there. There's nothing I could ever do about them. They-the second part of the second near-death experience gave me the rest of the centers and how to do it-that is totally, completely different from Dannion Brinkley as an intuitive or as an empath. Totally, completely different. I pick up a lot of stuff about people, but in the boxes of knowledge, there was some pretty horrible stuff, but there was some magnificent stuff. Advances us as advancing as us as spiritual beings. The way medicine will be as our light bodies and energy bodies come into play. The way that we will be able to commune with the other side and not be afraid and know that it's just another dimension because we're coming. I think this planet, this Zecharia Ascension story that he just told me, as it begins to evolve in 453 genes, and, oh God, and it's 3,600 years. It really makes a lot of sense in the total amount of the visions that here comes an age of enlightenment. We are 10 or 12 years from a complete new age of enlightenment.
 
 [02:46:38] Art Bell:  
 All right, so caller, the answer is good and bad, just like life.

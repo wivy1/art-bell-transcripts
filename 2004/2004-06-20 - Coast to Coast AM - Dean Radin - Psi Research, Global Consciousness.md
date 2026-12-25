@@ -1121,7 +1121,7 @@ Oh yeah, yeah, yeah. The- we now have seventy sites, basically every country aro
 Oh,
 
 [01:18:50] Dean Radin:  
-Most of the U.S. States. And what we're doing is we're running these random generators 24 hours a day, continually. Every five minutes, they package up samples of random bits that they have and they send them off to a server at Princeton.
+Most of the U.S. States. And what we're doing is we're running these random generators 24 hours a day, continually. Every 5 minutes, they package up samples of random bits that they have and they send them off to a server at Princeton.
 
 [01:19:06] Art Bell:  
 Right.

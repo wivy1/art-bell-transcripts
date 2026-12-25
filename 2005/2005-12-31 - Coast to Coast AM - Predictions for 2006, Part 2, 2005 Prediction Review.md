@@ -53,7 +53,7 @@ Well, it's on a very strange elliptical orbit. It's on an angle, ah, from where 
 Okay.
 
 [00:07:42] Caller 1 (Donald):  
-Actually, I've been listening to you for about well, fifteen years, starting in 1991. I've been reading many books on astronomy and found out that astronomers have no system whatever to the solar system.
+Actually, I've been listening to you for about well, 15 years, starting in 1991. I've been reading many books on astronomy and found out that astronomers have no system whatever to the solar system.
 
 [00:07:58] Art Bell:  
 All right. Well, I'm going to have to hold it there. I've recorded it as number 67, but I think you were quite clear, and your answer was a good one. The elliptical orbit being the reason that they have not yet identified it-that would do the trick, all right. So you never know. You never know about these things. The man could be dead right. Wildcard line, you're on the air. Hi.

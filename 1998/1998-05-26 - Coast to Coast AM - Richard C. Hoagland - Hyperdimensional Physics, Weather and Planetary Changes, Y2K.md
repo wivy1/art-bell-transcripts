@@ -782,7 +782,7 @@ He should have stuck around for the fun.
 I know it's going to get to be a lot of fun.
 
 [00:55:27] Art Bell:  
-Well, it's you know, it's like you. You'll be appreciated later, and maybe in five hundred years there'll be a statue erected to Richard C. Hoagland, who the discoverer of hyperdimensional physics, the misunderstood scientist of
+Well, it's you know, it's like you. You'll be appreciated later, and maybe in 500 years there'll be a statue erected to Richard C. Hoagland, who the discoverer of hyperdimensional physics, the misunderstood scientist of
 
 [00:55:40] Richard C. Hoagland:  
 Rediscovered. Remember, it was Maxwell and Kelvin and those guys that really discovered it. So, dark matter-the way dark matter is proposed to exist-and this all has a point. We're going to get to the interesting point here: is that you observe distant galaxies and you see 100 billion stars orbiting, you know, a common center, and the model of gravity says that gravity decreases as the square of the distance. Sure. Meaning, if I'm twice as far away from a given mass,
@@ -1973,7 +1973,7 @@ Maybe because there is right intelligence as we are. Maybe we don't. The idea. T
 We don't have enough examples yet, Richard, to conclude that.
 
 [02:28:18] Richard C. Hoagland:  
-We have fifty years where we had a standoff with the Russians.
+We have 50 years where we had a standoff with the Russians.
 
 [02:28:21] Art Bell:  
 Yes, that is our one example.

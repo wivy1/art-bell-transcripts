@@ -1536,7 +1536,7 @@ I don't know, but I invite people to read what he himself had to write about wha
 
 I have a very interesting article from 1893, the Tacoma Ledger. For those people who like to dig it out themselves, July 3, 1893, the Tacoma, Washington Ledger. It is about an eight hundred or thousand page article about a group of fishermen who went out fishing and they ran into what they called the electric monster. It made their watches stop. It could shoot out blue water that knocked them unconscious, and it submerged in Puget Sound. And they could see the light as it swam off.
 
-$50. I'll send you those articles. You'll have a subscription to the UFO Monthly Newsletter, and we will acknowledge those people who contribute $50 or more as founding members for the expansion of the National UFO Hotline. I expect to be here in twenty years from now doing this job, getting this information out to-
+$50. I'll send you those articles. You'll have a subscription to the UFO Monthly Newsletter, and we will acknowledge those people who contribute $50 or more as founding members for the expansion of the National UFO Hotline. I expect to be here in 20 years from now doing this job, getting this information out to-
 
 [01:45:01] Art Bell:  
 Well, in that case, you'll have a chance to be a guest here many more times.

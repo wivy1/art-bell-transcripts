@@ -1945,7 +1945,7 @@ You know they're going to recycle more.
 Well, I hope they'll change their behavior. I hope they'll be a little bit more careful about committing those crimes. They'll think twice. And also, I think there's something we've lost. One of the things that I feel I've lost. I have a hard time understanding one area, and I like to pick a few others. We've lost the Renaissance man. We've lost the idea of a person who can study all the different arts and all the different sciences, and can write a play, and do research, and understand the human body. We don't have that concept because we don't have it because life is too short. We just don't have time to learn all about the all the different fields and all the different things that people can do.
 
 [02:11:54] Caller 10:  
-But with replicators and no hunger and no poverty, and a greatly extended life. Health cures coming down the line. You know, even I think even the death penalty is a problem that we should address today. You know, when you're sanctioning death penalty, you're saying it doesn't matter. This person might have a hundred thousand years of life available to them in ten years.
+But with replicators and no hunger and no poverty, and a greatly extended life. Health cures coming down the line. You know, even I think even the death penalty is a problem that we should address today. You know, when you're sanctioning death penalty, you're saying it doesn't matter. This person might have a hundred thousand years of life available to them in 10 years.
 
 [02:12:24] Art Bell:  
 No, you're saying we don't care. We want them to die now. I don't care whether they have a year or a hundred thousand.

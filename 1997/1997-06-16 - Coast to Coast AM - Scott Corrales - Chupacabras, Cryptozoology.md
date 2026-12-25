@@ -191,7 +191,7 @@ That's a pretty good description, yes.
 Ugh, yuck. How many animals, Scott, have been so affected? If you were to, you know, put together a compilation of everything from well, the whole time.
 
 [00:18:22] Scott Corrales:  
-I think the range of creatures has run the gamut from racehorses in one incident to household cats and dogs, and if we tried to find a total for Puerto Rico, at least you'd have well over a thousand animals.
+I think the range of creatures has run the gamut from racehorses in one incident to household cats and dogs, and if we tried to find a total for Puerto Rico, at least you'd have well over 1,000 animals.
 
 [00:18:34] Art Bell:  
 A thousand animals.

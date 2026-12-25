@@ -1052,7 +1052,7 @@ Is. On the other hand, if we can extract hydrogen and we can extract oxygen out 
 Wouldn't glass be? I say again, glass be a natural building material in such a place.
 
 [01:44:26] Richard Berendzen:  
-Yeah, it would. And by the way, one of the first places that you might use it would not be in the moon nor in Mars, but on an asteroid. something that most people don't realize would probably be easier for us to reach than the moon. Asteroids, of course, are these chunks left over from the formation of the solar system. Most of them are fairly small, but some of them are really quite large indeed. And you could imagine putting a little tug, a rocket tug, which would move it into Earth orbit, then going up and landing astronauts on it. By the way, the U.S. has a spacecraft called Near Near Earth Asteroid Rendezvous, which was launched a few months ago. It'll be the first time in human history that we will send a spacecraft to fly close to an asteroid and begin to study them. And then early in the next century, we will send robots to land on them. So we're not talking about science fiction a century from now, but say ten years from now.
+Yeah, it would. And by the way, one of the first places that you might use it would not be in the moon nor in Mars, but on an asteroid. something that most people don't realize would probably be easier for us to reach than the moon. Asteroids, of course, are these chunks left over from the formation of the solar system. Most of them are fairly small, but some of them are really quite large indeed. And you could imagine putting a little tug, a rocket tug, which would move it into Earth orbit, then going up and landing astronauts on it. By the way, the U.S. has a spacecraft called Near Near Earth Asteroid Rendezvous, which was launched a few months ago. It'll be the first time in human history that we will send a spacecraft to fly close to an asteroid and begin to study them. And then early in the next century, we will send robots to land on them. So we're not talking about science fiction a century from now, but say 10 years from now.
 
 [01:45:21] Art Bell:  
 All right, a wild card line. You're on the air with Dr. Richard Berendzen. Hi, where are you, please?
@@ -1297,7 +1297,7 @@ No, no. The opposition was a writer, a very clever writer, who also seemed to be
 Congratulations, you won.
 
 [02:05:17] Stanton Friedman:  
-Yeah, you know what surprised me? I did forty interviews during that two week period. Radio, television, newspapers, whatever. There was a publicist going crazy, arranging all these things all over England, and I found that 98% of the English journalists knew nothing about the subject. Many of my audiences, none of them had read any of the five large-scale scientific studies that I discussed. So, even though there are some fine English ufologists, this was by and large a country which hasn't heard about the science side of things. So to get 60% under those circumstances of, I mean, a pretty good audience at Oxford University, was very pleasing to my partner and I. Why
+Yeah, you know what surprised me? I did 40 interviews during that two week period. Radio, television, newspapers, whatever. There was a publicist going crazy, arranging all these things all over England, and I found that 98% of the English journalists knew nothing about the subject. Many of my audiences, none of them had read any of the five large-scale scientific studies that I discussed. So, even though there are some fine English ufologists, this was by and large a country which hasn't heard about the science side of things. So to get 60% under those circumstances of, I mean, a pretty good audience at Oxford University, was very pleasing to my partner and I. Why
 
 [02:06:02] Art Bell:  
 Do you think they're so generally uninformed on the subject? There,
@@ -1393,7 +1393,7 @@ Okay, it is a good newspaper, and the people there have been most cooperative. B
 Sure.
 
 [02:13:11] Stanton Friedman:  
-In the Los Angeles Herald Express, full width headline: Army finds flying saucer. It was all over the place in evening papers. And I stress the evening because of the timing of the press release, July 8th, 1947. The cover story went out five hours later from Fort Worth, Texas, from General Ramy. Next day's papers said, Ramy empties Roswell saucer, and that was the end until I got involved more than thirty years later. So, Major Marcel never sought attention. He talked to people who contacted him. I gave his name and number to several media people, did some television interviews, all that sort of thing, but he did not seek attention. And a noisy negativeist in England said Major Marcel sold his story to the National Enquirer,
+In the Los Angeles Herald Express, full width headline: Army finds flying saucer. It was all over the place in evening papers. And I stress the evening because of the timing of the press release, July 8th, 1947. The cover story went out five hours later from Fort Worth, Texas, from General Ramy. Next day's papers said, Ramy empties Roswell saucer, and that was the end until I got involved more than 30 years later. So, Major Marcel never sought attention. He talked to people who contacted him. I gave his name and number to several media people, did some television interviews, all that sort of thing, but he did not seek attention. And a noisy negativeist in England said Major Marcel sold his story to the National Enquirer,
 
 [02:14:02] Stanton Friedman:  
 Which is hogwash! There was an article in the Enquirer, 1980, after Bill Moore and I had talked to over 60 people, the Air Force, the villain in the piece, if you will, which has been playing hardball about Roswell the last couple of years after totally ignoring it for 40 some years, tells us that the story came to light when a tabloid, the National Enquirer, carried an article saying that Major Marcel was claiming that he recovered wreckage of a flying saucer in 1947. Also Also in 1978, a UFO researcher, Stanton Friedman, they can't say nuclear physicist,
@@ -1420,7 +1420,7 @@ Well, more than heavily. When you look at all the testimony, and people are atta
 Sure. It's
 
 [02:15:34] Stanton Friedman:  
-About a thousand pages. It's the Roswell report: Truth versus fiction in the New Mexico desert. Unfortunately, the Air Force provides the fiction.
+About 1,000 pages. It's the Roswell report: Truth versus fiction in the New Mexico desert. Unfortunately, the Air Force provides the fiction.
 
 [02:15:44] Art Bell:  
 All right. On that note, hold tight for a minute, Stan. We'll be right back to you, and I have Roswell-related questions, as you might well imagine, coming up next.

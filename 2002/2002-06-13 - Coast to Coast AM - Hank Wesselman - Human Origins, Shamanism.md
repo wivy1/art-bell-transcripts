@@ -1379,7 +1379,7 @@ That's right.
 So you didn't, but you kept a record.
 
 [01:27:36] Hank Wesselman:  
-Well, ten years later, I was finishing up my PhD in Berkeley, and one night I was you know asleep next to my wife, who was about to give birth to our first child.
+Well, 10 years later, I was finishing up my PhD in Berkeley, and one night I was you know asleep next to my wife, who was about to give birth to our first child.
 
 [01:27:46] Art Bell:  
 By the way, a lot of people in the audience, and I'm sorry to interrupt you, will say, "Oh yeah, Berkeley, huh?
@@ -1681,7 +1681,7 @@ And for people who've had visionary experience, and I'm one of those people, the
 Ah, it certainly is.
 
 [01:47:10] Hank Wesselman:  
-But you know, when art appears, you know, something very interesting occurs. When art appears, roughly between thirty-five thousand and forty thousand years ago. It pretty much appears all over the world at the same time.
+But you know, when art appears, you know, something very interesting occurs. When art appears, roughly between 35,000 and 40,000 years ago. It pretty much appears all over the world at the same time.
 
 [01:47:22] Art Bell:  
 Interesting.
@@ -1753,7 +1753,7 @@ These are bombs which you can make to look like a rock. You know, you can put th
 And they should be. I mean, there's a lot of fear coming from Washington. The American people fear feel a lot of fear, and for you know, I guess good reason. God, we're getting the warnings every single day. These are people who, it seems, Professor, just simply want to kill us. And
 
 [01:52:18] Hank Wesselman:  
-We don't. I think a lot of this has to do with the games that people choose to play in life, the life games. You know, I'm distinguishing between trivial and frivolous games played for amusement or entertainment or distraction, and those serious and significant life games that present us with challenges and objectives that contribute to our own personal growth and to the greater good of society and the world around us. You know, it's really in response to these life games that our constellation of survival skills and abilities is formed and sharpened, and this is what really enables each of us to succeed in becoming who and what we are. You know, without these games worth playing, life becomes filled with repetition and boredom, giving rise to an ever-growing cycle of meaninglessness and disharmony, depression and despair. Now, you know, in thinking about this idea, I came across a book in on my bookshelves which I hadn't looked at in about thirty years. I don't know if you remember it. Do you remember a book that came out in the late '60s by a guy named de Ropp, and it was called *The Master Game*.
+We don't. I think a lot of this has to do with the games that people choose to play in life, the life games. You know, I'm distinguishing between trivial and frivolous games played for amusement or entertainment or distraction, and those serious and significant life games that present us with challenges and objectives that contribute to our own personal growth and to the greater good of society and the world around us. You know, it's really in response to these life games that our constellation of survival skills and abilities is formed and sharpened, and this is what really enables each of us to succeed in becoming who and what we are. You know, without these games worth playing, life becomes filled with repetition and boredom, giving rise to an ever-growing cycle of meaninglessness and disharmony, depression and despair. Now, you know, in thinking about this idea, I came across a book in on my bookshelves which I hadn't looked at in about 30 years. I don't know if you remember it. Do you remember a book that came out in the late '60s by a guy named de Ropp, and it was called *The Master Game*.
 
 [01:53:19] Art Bell:  
 I do not.
@@ -2199,10 +2199,10 @@ Yeah, it was really quite extraordinary. I began to have these classic visionary
 Once again, tell everybody about your books. I want to give you a good chance to plug them because obviously, if they're interested in what they've heard tonight, they're going to want to follow up and they're going to want to grab one of those books.
 
 [02:22:53] Hank Wesselman:  
-Right. Well, the first book, Spiritwalker, is really the story of my initiation. It's the story of how I went crazy in Hawaii. I began to connect through this visionary channel, for lack of a better term, through this matrix, with the mind of another man. I began to be able to see through his eyes, hear through his ears. I could pick up his thoughts, his memories, his emotions, his feelings, and judgments, and they were not my memories. If I've got this right, and I believe I do, this man is one of my descendants. In fact, he could very well be a descendant self. Now that doesn't mean he's Hank Wesselman. There's only one Hank Wesselman right here, right now. But in some way, his energy, his energy body, is derived from mine. And energy seems to be the connecting link between this man and myself. And once there was a suitable sender and receiver on each end, I began to perceive across the space-time continuum into a future time, which is roughly five thousand years from now. Now, how is such a phenomenon possible? Well, in fact, my books are about this interesting phenomenon. You know, Spiritwalker is the story of twelve visionary experiences in which I saw the future world through the mind and heart of this man.
+Right. Well, the first book, Spiritwalker, is really the story of my initiation. It's the story of how I went crazy in Hawaii. I began to connect through this visionary channel, for lack of a better term, through this matrix, with the mind of another man. I began to be able to see through his eyes, hear through his ears. I could pick up his thoughts, his memories, his emotions, his feelings, and judgments, and they were not my memories. If I've got this right, and I believe I do, this man is one of my descendants. In fact, he could very well be a descendant self. Now that doesn't mean he's Hank Wesselman. There's only one Hank Wesselman right here, right now. But in some way, his energy, his energy body, is derived from mine. And energy seems to be the connecting link between this man and myself. And once there was a suitable sender and receiver on each end, I began to perceive across the space-time continuum into a future time, which is roughly 5,000 years from now. Now, how is such a phenomenon possible? Well, in fact, my books are about this interesting phenomenon. You know, Spiritwalker is the story of twelve visionary experiences in which I saw the future world through the mind and heart of this man.
 
 [02:24:10] Art Bell:  
-Can you take a moment? I mean, that's a great tease, but can you take a moment? If you have seen five thousand years into the future, we sure would like to hear a little bit about it.
+Can you take a moment? I mean, that's a great tease, but can you take a moment? If you have seen 5,000 years into the future, we sure would like to hear a little bit about it.
 
 [02:24:20] Hank Wesselman:  
 Would you?

@@ -1471,7 +1471,7 @@ All right. You must turn your radio off. That's number one.
 Can you hold for one second for us to get it on?
 
 [01:23:06] Art Bell:  
-Of course, I will. I will wait while you go. Yes, that's very important. You get your radio turned off because there is a delay, and no matter how you good at how good you are at time travel! Six seconds, I guarantee, will screw you up big time. So,
+Of course, I will. I will wait while you go. Yes, that's very important. You get your radio turned off because there is a delay, and no matter how you good at how good you are at time travel! 6 seconds, I guarantee, will screw you up big time. So,
 
 [01:23:20] Caller 15 (John):  
 Hey there.
@@ -1804,7 +1804,7 @@ I was an electronics engineer.
 Yeah.
 
 [01:33:06] Caller 17 (Leroy Brown):  
-During the twenty years after I retired, I thought, well, my life would be free and easy, and I can pursue my own interest. But I was approached by, I guess, what you would call a stargate.
+During the 20 years after I retired, I thought, well, my life would be free and easy, and I can pursue my own interest. But I was approached by, I guess, what you would call a stargate.
 
 [01:33:23] Art Bell:  
 By what?

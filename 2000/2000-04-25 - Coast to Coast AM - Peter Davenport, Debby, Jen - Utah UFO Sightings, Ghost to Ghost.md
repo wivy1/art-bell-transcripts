@@ -629,7 +629,7 @@ So here's where it really gets interesting.
 More? There's more?
 
 [00:29:57] Caller 1 (Marshall):  
-Oh yeah. So how we got rid of the ghost is we start because the house across the street was so in disrepair. Nobody lived it in there for ten or fifteen years, and before that, when I was a kid, it was still there. We ended up getting out after the city, and the city finally tore the house down.
+Oh yeah. So how we got rid of the ghost is we start because the house across the street was so in disrepair. Nobody lived it in there for 10 or 15 years, and before that, when I was a kid, it was still there. We ended up getting out after the city, and the city finally tore the house down.
 
 [00:30:15] Art Bell:  
 Tore it down.

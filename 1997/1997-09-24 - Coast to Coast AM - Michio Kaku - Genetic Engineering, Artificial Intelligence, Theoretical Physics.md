@@ -101,13 +101,13 @@ That process can in fact be delayed, and that of course gives us the ability to 
 What are the best guesses? I mean, if you were to go out on a limb and say it might produce another twenty, thirty, forty, fifty, a hundred years of life, what might it do?
 
 [00:10:38] Michio Kaku:  
-Oh, I think. Well, first of all, I think within twenty years we'll have most of these age genes isolated. We'll be able to control the age of a cell almost at will at the genetic level. Within twenty years, we'll have almost all of them mapped out. Within five years, of course, we'll have most of the human genome mapped out, right?
+Oh, I think. Well, first of all, I think within 20 years we'll have most of these age genes isolated. We'll be able to control the age of a cell almost at will at the genetic level. Within 20 years, we'll have almost all of them mapped out. Within five years, of course, we'll have most of the human genome mapped out, right?
 
 [00:10:55] Art Bell:  
 Mm-hmm.
 
 [00:10:55] Michio Kaku:  
-And then we'll be able to manipulate them. You know, I interviewed the director of gene therapy at University of Southern California, and he predicts that we'll be able to go to the doctor's office in twenty years and get a shot, just like getting a polio shot.
+And then we'll be able to manipulate them. You know, I interviewed the director of gene therapy at University of Southern California, and he predicts that we'll be able to go to the doctor's office in 20 years and get a shot, just like getting a polio shot.
 
 [00:11:09] Art Bell:  
 Yes.
@@ -278,7 +278,7 @@ Consciousness. Right. Now let me be very clear about this. Okay. Most computer s
 Yes.
 
 [00:29:39] Michio Kaku:  
-But now, within fifty to a hundred years, once we have machines that can begin to reason with us and joke with us, right, there is a possible danger that they will have goals which you put into them, of course, but eventually goals which may diverge from your goals.
+But now, within 50 to 100 years, once we have machines that can begin to reason with us and joke with us, right, there is a possible danger that they will have goals which you put into them, of course, but eventually goals which may diverge from your goals.
 
 [00:29:56] Art Bell:  
 Or which may be modified?
@@ -389,7 +389,7 @@ This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 It is, and here I am once again. Again, those of you in the American Southwest, where I am, I know it's weird, but it's happening. Hurricane Nora, winds 85 miles an hour, gusting higher, headed north now at 17 miles per hour, and expected, probably midway up the Baja Peninsula, expected to come slamming into Arizona, parts of California and Nevada and Utah. So, just what we needed, now folks. The hurricane. For the most part of human history, we could only watch, like bystanders, the beautiful dance of nature. But today, we are on the cusp of an epoch-making transition from being passive observers of nature to being active choreographers of nature. Michio Kaku, Ph.D. And my guest, Doctor, welcome back. What's neon? Well, the Neumann probe. So, if we were to initiate contact or try to make contact, we did send out. You'll recall a little spacecraft with all kinds of information about our civilization. Did we, in effect, in that spacecraft, tell them to dog on much?
 
 [00:41:25] Michio Kaku:  
-I think so. I think we should not advertise our existence until we know what's really out there, because after all, look what happened to Montezuma when Montezuma met Cortez. The great Aztec Empire, five thousand years of civilization, was dissolved within a matter of months. Right.
+I think so. I think we should not advertise our existence until we know what's really out there, because after all, look what happened to Montezuma when Montezuma met Cortez. The great Aztec Empire, 5,000 years of civilization, was dissolved within a matter of months. Right.
 
 [00:41:42] Art Bell:  
 So one could make a mistake.
@@ -1382,7 +1382,7 @@ And I want to just say that I think you guys are doing a fantastic job of inform
 Well, I'm probably going to be drinking a lot of silly little drinks with umbrellas in them. But Doctor, would you care to comment on what he just said?
 
 [02:14:13] Michio Kaku:  
-Okay. Well, let me lay out the next fifty to a hundred years with propulsion systems being worked out by NASA. And again, it's all in my book, Visions. The next generation of rocket propulsions are going to be ionic drives. Prototypes are now being built. They will probably have long haul missions between planets done by ion engines. Ion engines, like the electron gun in your TV set, shoots out electrons on one end and it propels the device in the other direction. They don't. They're not very spectacular, but they're very steady and they operate for years at a time. While booster rockets, of course, only work for about four minutes.
+Okay. Well, let me lay out the next 50 to 100 years with propulsion systems being worked out by NASA. And again, it's all in my book, Visions. The next generation of rocket propulsions are going to be ionic drives. Prototypes are now being built. They will probably have long haul missions between planets done by ion engines. Ion engines, like the electron gun in your TV set, shoots out electrons on one end and it propels the device in the other direction. They don't. They're not very spectacular, but they're very steady and they operate for years at a time. While booster rockets, of course, only work for about four minutes.
 
 [02:14:52] Art Bell:  
 So it's a steady build up of propulsion.

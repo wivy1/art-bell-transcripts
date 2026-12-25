@@ -519,7 +519,7 @@ Absolutely, NASA has been testing this drive. A gentleman called Sonny White at 
 I would test.
 
 [01:09:11] Nassim Haramein:  
-Yeah, it was. It took him years, like some ten years. Finally, the Chinese tested it with positive results, and now finally NASA tested it with positive result, and it does what it says. It does. It does produce thrust without expelling anything off the back end. This is why physicists said violates the laws of motion. That for any action, you have to have a reaction or equal or the other way around, and so you know, but when the NASA and this is really important when NASA published the result of their test,
+Yeah, it was. It took him years, like some 10 years. Finally, the Chinese tested it with positive results, and now finally NASA tested it with positive result, and it does what it says. It does. It does produce thrust without expelling anything off the back end. This is why physicists said violates the laws of motion. That for any action, you have to have a reaction or equal or the other way around, and so you know, but when the NASA and this is really important when NASA published the result of their test,
 
 [01:09:53] Art Bell:  
 Yes,
@@ -1259,7 +1259,7 @@ And hoping your guest can answer them. When I'm floating in the air, now I kidna
 Well, that probably leads to the question. One way to travel would be to you know modulate gravity, and this guy obviously travels a different way. He waited all that time, all that time, to say that.
 
 [02:13:40] Nassim Haramein:  
-Oh my God! If I knew, I could have reduced my thirty years' research long ago.
+Oh my God! If I knew, I could have reduced my 30 years' research long ago.
 
 [02:13:45] Art Bell:  
 Yeah, Adam on Skype. You're on the air with Nassim.

@@ -31,7 +31,7 @@ So I just want to mention one other thing. There's it's got 300 photos in it.
 Yes.
 
 [00:03:11] Denny Sargent:  
-And it's - it took us forever to put this thing together. Twelve countries and a lot of film, and I think that people might enjoy looking at it.
+And it's - it took us forever to put this thing together. 12 countries and a lot of film, and I think that people might enjoy looking at it.
 
 And if anybody has some strange ritual facts or ideas or anything that could help me in my quest for, sort of a universal field theory of ritualism and mythology, they can send it care of Llewellyn. I answer all my letters, and I'd love to hear from people who are also involved in these kinds of things.
 

@@ -1052,7 +1052,7 @@ You don't belong listening to the Art Bell Show if you don't have any patience.
 All right,
 
 [01:34:12] Richard C. Hoagland:  
-But I've been on this trail for 15 years, Art. I know. If I have to spend another fifteen years, I will. I'm going to get to the bottom of this, and the process, the journey, is as interesting as the destination.
+But I've been on this trail for 15 years, Art. I know. If I have to spend another 15 years, I will. I'm going to get to the bottom of this, and the process, the journey, is as interesting as the destination.
 
 [01:34:26] Art Bell:  
 All right. Well, let us try and get to the destination, or at least as far as you've come so far.

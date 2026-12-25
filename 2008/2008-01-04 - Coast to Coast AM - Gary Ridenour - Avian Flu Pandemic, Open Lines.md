@@ -848,7 +848,7 @@ Well, H5N1 was the 1918, and it came in three waves, and it came out of for some
 Yeah, when you say waves, you're talking about waves. So I don't know. You and I are in Nevada, for example. Right. So if this thing began to move, got going and began to move. You're suggesting it would come through, pass Nevada, get however many people sick it's going to, and then keep going. And what? Go around the world and then back to Nevada, or around the country and back to Nevada, or what?
 
 [01:12:14] Gary C. Ridenour:  
-One of the fears is is that this may become the predominant flu for the next ten or fifteen years. That it may come in a wave and then disappear, and the next year come back in a stronger or less strong version.
+One of the fears is is that this may become the predominant flu for the next 10 or 15 years. That it may come in a wave and then disappear, and the next year come back in a stronger or less strong version.
 
 [01:12:31] Art Bell:  
 I see.
@@ -1178,7 +1178,7 @@ I mean, there's not going to be able to run anything. But this is-you can find t
 It's not workable. You're saying the infrastructure is going to go down very quickly.
 
 [01:41:57] Gary C. Ridenour:  
-There's no plan. The government has no plan to take care of us. We're on our own. Reno, Nevada has a plan that they're going to get five thousand volunteers so they can get out and vaccinate people. The vaccine's twelve years away.
+There's no plan. The government has no plan to take care of us. We're on our own. Reno, Nevada has a plan that they're going to get 5,000 volunteers so they can get out and vaccinate people. The vaccine's 12 years away.
 
 [01:42:12] Art Bell:  
 Yeah, I was going to say, with what?
@@ -1565,7 +1565,7 @@ Sure,
 I mean, there'd be a buck in it, and so you know, you hear about a lot of things going on right now, and I just I haven't heard anything about the mushroom. It's the same thing as this one, this new vaccine that we talked about earlier in the show. That
 
 [02:10:58] Art Bell:  
-You said twelve years.
+You said 12 years.
 
 [02:11:00] Gary C. Ridenour:  
 Yeah, but they've claimed that they've got a vaccine that may be good. They've only used it on 75 people, and then there's a big disclaimer that says, "Don't get all excited about this vaccine." So, and it's just it's the mendacity of the problem. I mean, they we hear things and then they disappear.

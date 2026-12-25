@@ -677,7 +677,7 @@ Yeah. Well. Well, he said basically that you know he wasn't too surprised about 
 That's right.
 
 [00:53:05] Whitley Strieber:  
-And he says that their warning from the past is that these pulses arrive every 10,000 years or so on a very exact cycle, and that the Mayan calendar that points toward 2012 points toward the moment of the arrival of the next pulse, and that it will be preceded by a wave of cosmic dust that is kind of being pushed ahead of the pulse, and indeed this dust is entering the solar system now. Right or wrong, we'll know certainly by 2012, and if this happens, then we're going to see the sun get into a very intensely active state continuously. Now there will be no solar minimum; the activity level will just keep going up in pulses and in phases over the next ten or fifteen years.
+And he says that their warning from the past is that these pulses arrive every 10,000 years or so on a very exact cycle, and that the Mayan calendar that points toward 2012 points toward the moment of the arrival of the next pulse, and that it will be preceded by a wave of cosmic dust that is kind of being pushed ahead of the pulse, and indeed this dust is entering the solar system now. Right or wrong, we'll know certainly by 2012, and if this happens, then we're going to see the sun get into a very intensely active state continuously. Now there will be no solar minimum; the activity level will just keep going up in pulses and in phases over the next 10 or 15 years.
 
 [00:53:58] Art Bell:  
 Well, you know, Whitley, I've observed that when comets come close to the sun, they cause a disturbance on the sun. When they occasionally collide with the sun, they cause a really big disturbance on the sun.

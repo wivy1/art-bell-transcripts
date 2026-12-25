@@ -640,7 +640,7 @@ So I began to investigate. You know, if this is really true, and especially prec
 Really?
 
 [00:51:07] Alan Vaughan:  
-And we just had a subway strike there in New York, and she asked me, "Well, what's the next thing that's going to hit New York?" And the message that came on the board was a blizzard, and then it gave the exact dates for the beginning and end of the blizzard, which came a few months later, and was the worst blizzard in eighty years.
+And we just had a subway strike there in New York, and she asked me, "Well, what's the next thing that's going to hit New York?" And the message that came on the board was a blizzard, and then it gave the exact dates for the beginning and end of the blizzard, which came a few months later, and was the worst blizzard in 80 years.
 
 [00:51:26] Art Bell:  
 At this point, you were not recording your.
@@ -1441,7 +1441,7 @@ Actually, that's half the solar cycle. A full cycle is 22 years.
 Oh, okay.
 
 [01:54:03] Art Bell:  
-But at any rate, every eleven years. Yeah, we're headed toward them. We're in the ascension portion of this cycle now. And do you know that in the last oh, I don't know, six days we've had four or five X-class what are called X-class flares. The sun is really going bananas.
+But at any rate, every 11 years. Yeah, we're headed toward them. We're in the ascension portion of this cycle now. And do you know that in the last oh, I don't know, six days we've had four or five X-class what are called X-class flares. The sun is really going bananas.
 
 [01:54:23] Alan Vaughan:  
 Well, I believe in the year two thousand we're going to have a magnetic flare that is going to disrupt communications considerably everywhere, including computers. Though I think we'll also be forewarned of that with this new satellite to have keeping an eye on the sun. It's called

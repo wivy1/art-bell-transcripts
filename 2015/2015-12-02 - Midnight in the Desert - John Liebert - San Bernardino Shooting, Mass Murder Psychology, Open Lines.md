@@ -986,7 +986,7 @@ Yeah. There's not much that going on, doctor, and I wonder why in that you know 
 Well, you know, if you're looking at it from the perspective of transcultural psychiatry, comparing one society and culture to another, you know, you can dial back to the Society Islands back in the. There's a literature out of there back in the 70s during the Vietnam War when we were again during that period of time, we were interested in violence because.
 
 [01:37:35] Art Bell:  
-Doctor, I'm sorry, we have a very short break. Two minutes.
+Doctor, I'm sorry, we have a very short break. 2 minutes.
 
 [01:37:38] John Liebert:  
 Okay, go ahead.

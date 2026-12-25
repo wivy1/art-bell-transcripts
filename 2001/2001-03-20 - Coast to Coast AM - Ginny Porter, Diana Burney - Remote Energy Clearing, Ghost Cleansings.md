@@ -1493,7 +1493,7 @@ So, it's kind of like until the family releases them, they don't get to go.
 Right. It kind of ties them to the earth, and sometimes mothers don't leave because they're worried about their children.
 
 [01:32:37] Art Bell:  
-But that's a function of love. I mean, if somebody were to lose their mate after twenty or thirty years of marriage, or even less, it would be, it would profoundly affect the living partner, obviously, and they are going to grieve. And you're saying that grieving process holds or binds the spirit to earth.
+But that's a function of love. I mean, if somebody were to lose their mate after 20 or 30 years of marriage, or even less, it would be, it would profoundly affect the living partner, obviously, and they are going to grieve. And you're saying that grieving process holds or binds the spirit to earth.
 
 [01:33:00] Diana Burney:  
 Well, no, I'm not saying that necessarily because the grief process is very important and it takes a number of months and sometimes years to complete because it is a process. But I'm saying that there are some pathological things that do keep people tied to the Earth by grieving unnecessarily for someone and not letting them move on.

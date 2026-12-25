@@ -221,7 +221,7 @@ That's certainly a source. We're very active on the internet, as you know. We've
 Right?
 
 [00:24:04] Jim Forbes:  
-And we're told that a certain cult has developed on the internet concerning Strange Universe, and said, "Have you gotten stunned tonight?" SDU, stunned, and that's certainly a source. People coming to us are absolutely we welcome anyone who would come to us with ideas. And a lot of it, what I personally like to do, and something I've relied on for years, is after being in this industry twenty years and in fact fourth generation journalist, is use personal instincts. If I find something strange myself or different, being exposed to as many things as we are, just by the nature of what we do, I figure that our audience will be just as interested and find it just as strange. Tomorrow, I hop a plane in the morning to go up to Santa Clara to do a story on the four-time defending national champion synchronized swim team.
+And we're told that a certain cult has developed on the internet concerning Strange Universe, and said, "Have you gotten stunned tonight?" SDU, stunned, and that's certainly a source. People coming to us are absolutely we welcome anyone who would come to us with ideas. And a lot of it, what I personally like to do, and something I've relied on for years, is after being in this industry 20 years and in fact fourth generation journalist, is use personal instincts. If I find something strange myself or different, being exposed to as many things as we are, just by the nature of what we do, I figure that our audience will be just as interested and find it just as strange. Tomorrow, I hop a plane in the morning to go up to Santa Clara to do a story on the four-time defending national champion synchronized swim team.
 
 [00:25:03] Art Bell:  
 Really?
@@ -514,7 +514,7 @@ Reactionary society.
 Yeah.
 
 [00:48:39] Jim Forbes:  
-And that was the point I tried to get across in the piece. Where shoemakers were walking again along the edge, and I turned to him and I said, "Look, I don't want to be alarmist about this. This very well could be a million to five million years from now. What's to say it couldn't happen tomorrow?" And he turned to me, and this is the eminent geologist in this field. And he turned to me and said, "There's nothing to say it couldn't be tomorrow. Nothing at all."
+And that was the point I tried to get across in the piece. Where shoemakers were walking again along the edge, and I turned to him and I said, "Look, I don't want to be alarmist about this. This very well could be 1 million to 5 million years from now. What's to say it couldn't happen tomorrow?" And he turned to me, and this is the eminent geologist in this field. And he turned to me and said, "There's nothing to say it couldn't be tomorrow. Nothing at all."
 
 [00:49:01] Art Bell:  
 That's correct.

@@ -1746,7 +1746,7 @@ And it made it.
 All right. What are you? What is your offer? In other words, you've got a list of books that you're crazy if you don't read, right?
 
 [01:47:59] Wayne Green:  
-I have several pamphlets, booklets. Yes, one is a list of about a hundred books that you're absolutely crazy if you don't read, and that has to do with education and with health and a lot of different subjects like that.
+I have several pamphlets, booklets. Yes, one is a list of about 100 books that you're absolutely crazy if you don't read, and that has to do with education and with health and a lot of different subjects like that.
 
 [01:48:13] Art Bell:  
 Okay.
@@ -1878,7 +1878,7 @@ My list, pardon me, my guide. It isn't just a list because I give a brief descri
 Right, of course not.
 
 [01:51:49] Wayne Green:  
-And one of the things that I ask in there: look, if you run into a book that I'm crazy if I haven't read, let me know. And I'm about a hundred books behind here on reading the ones that they recommended. And as a matter of fact, Barnes & Noble called yesterday. Says we have fifteen more books.
+And one of the things that I ask in there: look, if you run into a book that I'm crazy if I haven't read, let me know. And I'm about 100 books behind here on reading the ones that they recommended. And as a matter of fact, Barnes & Noble called yesterday. Says we have fifteen more books.
 
 [01:52:03] Art Bell:  
 So in other words, they come to you and submit books for your list, huh?
@@ -2072,7 +2072,7 @@ transformer action.
 All right, we've got the idea. I fully understand the idea, and I appreciate your call. everybody off the power grid, their own little machine. Everybody with a little machine, feeding all the power they need to their house. Likely in our lifetimes, Wayne.
 
 [02:00:39] Wayne Green:  
-You bet. I, if it doesn't happen within twenty-five years, I'm going to be surprised. Of course, that's after 2012, which we may not be here.
+You bet. I, if it doesn't happen within 25 years, I'm going to be surprised. Of course, that's after 2012, which we may not be here.
 
 [02:00:50] Art Bell:  
 Oh. Is that a Wayne Green pronouncement or?

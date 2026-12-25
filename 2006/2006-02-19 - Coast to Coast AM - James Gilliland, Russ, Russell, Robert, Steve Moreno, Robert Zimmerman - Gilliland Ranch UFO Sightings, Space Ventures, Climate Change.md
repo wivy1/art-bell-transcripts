@@ -689,7 +689,7 @@ Well, you see, the complaint, what the ones who say they're not doing anything, 
 Yes.
 
 [00:48:52] Robert Zimmerman:  
-If it is happening, we still are not completely clear on why. There are a lot of unknowns there, and so to answer that question, I still think it's going to take at least a decade to get a clear idea. Five years ago, I was saying it's going to take at least fifteen years. I think we're getting closer, but it's going to take time to get that long range sense of where the climate is going. And when we have, if you say a hundred years, I'm sorry, I can't see myself standing on the ocean waiting a hundred years to drown. This is something free society will adapt to very reasonably over time because we'll have the time to deal with it. You know, one of the arguments made, one of the arguments made by a lot of people in the last year or so is how warm it's been the last year and how we have these big hurricanes.
+If it is happening, we still are not completely clear on why. There are a lot of unknowns there, and so to answer that question, I still think it's going to take at least a decade to get a clear idea. Five years ago, I was saying it's going to take at least 15 years. I think we're getting closer, but it's going to take time to get that long range sense of where the climate is going. And when we have, if you say a hundred years, I'm sorry, I can't see myself standing on the ocean waiting a hundred years to drown. This is something free society will adapt to very reasonably over time because we'll have the time to deal with it. You know, one of the arguments made, one of the arguments made by a lot of people in the last year or so is how warm it's been the last year and how we have these big hurricanes.
 
 [00:49:40] Art Bell:  
 Oh, we did.
@@ -1312,7 +1312,7 @@ All right.
 Yeah. It just to me. I don't know. It seems like we've got a lot more to worry about socially than to keep us all busy without worrying about the weather, which is something beyond our control anyway.
 
 [01:44:24] Robert Zimmerman:  
-You know. Well, if the you know, I take an optimistic point of view. If we do find something is happening, we are an adaptive species. We the best thing we can do for ourselves is face a situation and adapt to it, deal with it, don't run away from it. But once again, if the oceans are rising a foot every forty years, I don't see myself drowning. And if I had coastal property, I would you know beachfront property, I would have to deal with it. That's all there is to it.
+You know. Well, if the you know, I take an optimistic point of view. If we do find something is happening, we are an adaptive species. We the best thing we can do for ourselves is face a situation and adapt to it, deal with it, don't run away from it. But once again, if the oceans are rising a foot every 40 years, I don't see myself drowning. And if I had coastal property, I would you know beachfront property, I would have to deal with it. That's all there is to it.
 
 [01:44:55] Caller 2:  
 Yeah.
@@ -1933,7 +1933,7 @@ Every 11 years, the sun reaches its peak output about the same time that Jupiter
 Okay, got it. What do you think, Robert?
 
 [02:27:00] Robert Zimmerman:  
-Well, the issue of this: Jupiter and Saturn are not really a factor in this, but the Sun's solar cycle could be, and they don't really know yet that solar cycle's long-term history. For example, we when Galileo first looked at the Sun four hundred five hundred years ago, four hundred years ago, there were no he saw a few sunspots. The next like seventy five eighty years there were no sunspots at all, and then suddenly the solar cycle began again. Why there was a period of almost a hundred years where you had no solar cycle, we do not understand. No sunspots for almost a hundred years, and there have been now every eleven years we have a cycle where the Sun peaks with sunspots, and there is a fluctuation in its radiation budget where it increases slightly and decreases slightly, very not very much, but like 0.1%. But it happens. But is it getting more or less? There, they're not sure because we've only been measuring it very precisely since 1970.
+Well, the issue of this: Jupiter and Saturn are not really a factor in this, but the Sun's solar cycle could be, and they don't really know yet that solar cycle's long-term history. For example, we when Galileo first looked at the Sun four hundred five hundred years ago, four hundred years ago, there were no he saw a few sunspots. The next like seventy five eighty years there were no sunspots at all, and then suddenly the solar cycle began again. Why there was a period of almost a hundred years where you had no solar cycle, we do not understand. No sunspots for almost a hundred years, and there have been now every 11 years we have a cycle where the Sun peaks with sunspots, and there is a fluctuation in its radiation budget where it increases slightly and decreases slightly, very not very much, but like 0.1%. But it happens. But is it getting more or less? There, they're not sure because we've only been measuring it very precisely since 1970.
 
 [02:27:59] Art Bell:  
 All right, look, the show is over. What do you want to plug?

@@ -776,7 +776,7 @@ Thank you.
 How much of the experience of the pharmaceutical the drugs themselves crossed into a sort of a metaphysical search? How much of a part of all of this was that?
 
 [01:06:22] Dennis McKenna:  
-Well, I think in at that time in our lives it was very much bound up with the metaphysical search. You know, we were so impressed with the effects of synthetic DMT and so sort of frustrated with the rapidity of the experience. That was the rationale for going to the Amazon to look for this orally active, this very obscure orally active form called oo-koo-hé. As it turned out, oo-koo-hé, which I returned to the Amazon ten years later and did part of my doctoral work, turned out not to be that interesting. But in the process of investigating these things, we encountered the mushrooms when we went to La Chorrera for the first time, and eventually ayahuasca. And those are the orally active tryptamine hallucinogens that really have more depth to them.
+Well, I think in at that time in our lives it was very much bound up with the metaphysical search. You know, we were so impressed with the effects of synthetic DMT and so sort of frustrated with the rapidity of the experience. That was the rationale for going to the Amazon to look for this orally active, this very obscure orally active form called oo-koo-hé. As it turned out, oo-koo-hé, which I returned to the Amazon 10 years later and did part of my doctoral work, turned out not to be that interesting. But in the process of investigating these things, we encountered the mushrooms when we went to La Chorrera for the first time, and eventually ayahuasca. And those are the orally active tryptamine hallucinogens that really have more depth to them.
 
 [01:07:25] Art Bell:  
 I'm somewhat curious.

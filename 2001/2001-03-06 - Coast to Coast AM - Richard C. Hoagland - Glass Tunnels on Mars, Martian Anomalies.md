@@ -17,7 +17,7 @@ Forever.
 Probably forever. So anyway,
 
 [00:04:38] Richard C. Hoagland:  
-It's probably ten years.
+It's probably 10 years.
 
 [00:04:42] Art Bell:  
 Ten, yeah, at least a decade, maybe over a decade. I don't know, long, long, long time. Anyway, did you get what I was doing there at the top of the hour with fine wine, Frankie, and all the rest of it? And you know, as you get older, it's true. How old are you now?
@@ -253,7 +253,7 @@ Well, you know, this is just extraordinary. This night marks a real watershed, I
 Yeah.
 
 [00:19:30] Richard C. Hoagland:  
-There will be more, Art. A model is only as good as its prediction. So let me make a prediction tonight. I keep coming back to that weird dream I had, which really, you know, stuck in my mind. If this is part of the official disclosure, I mean, what better way for NASA to get out from under this forty years of deception than to put out a whole bunch of photographs, tens of thousands, and have someone like Arthur find things in the public literature.
+There will be more, Art. A model is only as good as its prediction. So let me make a prediction tonight. I keep coming back to that weird dream I had, which really, you know, stuck in my mind. If this is part of the official disclosure, I mean, what better way for NASA to get out from under this 40 years of deception than to put out a whole bunch of photographs, tens of thousands, and have someone like Arthur find things in the public literature.
 
 [00:20:01] Art Bell:  
 Absolutely.

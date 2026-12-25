@@ -465,7 +465,7 @@ Now, would you declare that to have been your business? You were in the shipbuil
 Well, really, it was never my business. It was always my desire and to experience the adventure and to seek out the unknown.
 
 [00:50:55] Art Bell:  
-But you spent what thirty years in motion picture writing and producing, right,
+But you spent what 30 years in motion picture writing and producing, right,
 
 [00:51:00] Robert D. Miles:  
 And also in basic video production, doing lots of television commercials and corporate videos.

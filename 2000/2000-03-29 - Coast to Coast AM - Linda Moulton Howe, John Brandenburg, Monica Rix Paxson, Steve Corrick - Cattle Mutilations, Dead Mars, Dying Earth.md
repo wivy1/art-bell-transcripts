@@ -1280,7 +1280,7 @@ Well, I have heard that at present rates of consumption, all of the oil should b
 I think that's accurate. So, in some sense, we have no alternative but to develop alternatives.
 
 [01:40:12] John Brandenburg:  
-Yes, I think that well, as you know, in the book we proposed a plan. We didn't just as I we didn't just leave people abandoned on the plains of Mars. We said, here's what you can do. This is not inevitable. Don't let anybody tell you have no choices. That you're helpless. We propose that they do a crash program to develop fusion power in ten years. Now, this Congress, the United States Congress, passed the Fusion Energy, the Magnetic Fusion Energy Engineering Act in 1980 under Jimmy Carter.
+Yes, I think that well, as you know, in the book we proposed a plan. We didn't just as I we didn't just leave people abandoned on the plains of Mars. We said, here's what you can do. This is not inevitable. Don't let anybody tell you have no choices. That you're helpless. We propose that they do a crash program to develop fusion power in 10 years. Now, this Congress, the United States Congress, passed the Fusion Energy, the Magnetic Fusion Energy Engineering Act in 1980 under Jimmy Carter.
 
 [01:40:45] Art Bell:  
 Sounds good.
@@ -1394,7 +1394,7 @@ Correct.
 We're kind of like that. We're kind of in a canister, and we don't know if we are doomed or if we have a future before us. But I say that even if we don't know, we have to act in as we have to act with the kinds of steps that would have us live, that would have us have the future that we want. And so our proposal is really based on a fundamental commitment to an extraordinary future for mankind.
 
 [01:49:10] Art Bell:  
-Were either one of you surprised the other day when Dan Goldin said that a manned mission to Mars will take place within the next perhaps ten years?
+Were either one of you surprised the other day when Dan Goldin said that a manned mission to Mars will take place within the next perhaps 10 years?
 
 [01:49:22] John Brandenburg:  
 He said that?
@@ -1502,7 +1502,7 @@ Yes. They in the meteorites.
 Oh, I see. Yes, and
 
 [01:53:18] John Brandenburg:  
-So gee, going to Mars in ten years now. I've heard people at NASA tell me that they're absolutely going to Mars. In fact, one person said that they've been told that they have to finish the space station halfway before they can talk about a Mars mission.
+So gee, going to Mars in 10 years now. I've heard people at NASA tell me that they're absolutely going to Mars. In fact, one person said that they've been told that they have to finish the space station halfway before they can talk about a Mars mission.
 
 [01:53:36] Art Bell:  
 Yes,
@@ -1925,7 +1925,7 @@ The theory was worked out by a fellow named Langmuir, who was the father of plas
 How do you just turned it on and it ran? Yeah, how do you contain it?
 
 [02:16:56] John Brandenburg:  
-Well, this was producing very little power. I mean, it was only producing a microwatt of fusion power, but it was only consuming about as much as a microwave oven, you know, the kilowatt. It was very simple, and inexpensive. So if we can make more progress on that approach, hot fusion will perhaps be harnessed on small scale much sooner than ten years.
+Well, this was producing very little power. I mean, it was only producing a microwatt of fusion power, but it was only consuming about as much as a microwave oven, you know, the kilowatt. It was very simple, and inexpensive. So if we can make more progress on that approach, hot fusion will perhaps be harnessed on small scale much sooner than 10 years.
 
 [02:17:21] Art Bell:  
 What about cold fusion? Is there any promise there, or is it a promise broken?
@@ -2024,7 +2024,7 @@ Yeah, we saw that with Turner. Yeah, congratulations. That's great.
 Well, hopefully it will wake some people up. I certainly hope so. You know, if the weather around them isn't waking them up, in fact, I wanted to ask you both about that. Our weather, I mean, it does. Just about everybody now is aware of the fact that our weather is changing. The big climatologists are admitting now it's changing, perhaps even rapidly. Where do you think we're going from here?
 
 [02:24:15] Steve Corrick:  
-Well, Art, it is predictable that global warming is going to continue to increase, and the problem is that once carbon dioxide gets in the atmosphere, it takes a long, long time for it to get back out on the scale of a hundred years. So that's the bad news. We know that it's going to, you know, that people weather is going to get one to two percent more intense per year over the course of our lifetimes. But the good news is, and this is kind of interesting, but you know, the old Chinese symbol of crisis opportunity, that we absolutely know what the next thirty years is going to be like. So it's a little bit like if in 1980 somebody had told you, hey, there are these things called computers, and if you go get a few shares of stock in Microsoft, you're going to be really rich by the year 2000. We can absolutely predict, based on what we've seen with, you know, the increase in global warming, that people who recognize this and begin to alter their investments and their lifestyle to acknowledge the fact global warming are going to probably one buy the right kind of stocks, but also be able to moderate their lifestyles so that they're able to deal with the consequences of global warming as they appear. So there's a real opportunity, and there's certainly an opportunity for young people to get into the technologies that are going to be used to mediate global warming, and to really know that they have a great and passionate battle ahead of them that needs to be won, not only for the sake of humanity, but also for the sake of the earth.
+Well, Art, it is predictable that global warming is going to continue to increase, and the problem is that once carbon dioxide gets in the atmosphere, it takes a long, long time for it to get back out on the scale of a hundred years. So that's the bad news. We know that it's going to, you know, that people weather is going to get one to two percent more intense per year over the course of our lifetimes. But the good news is, and this is kind of interesting, but you know, the old Chinese symbol of crisis opportunity, that we absolutely know what the next 30 years is going to be like. So it's a little bit like if in 1980 somebody had told you, hey, there are these things called computers, and if you go get a few shares of stock in Microsoft, you're going to be really rich by the year 2000. We can absolutely predict, based on what we've seen with, you know, the increase in global warming, that people who recognize this and begin to alter their investments and their lifestyle to acknowledge the fact global warming are going to probably one buy the right kind of stocks, but also be able to moderate their lifestyles so that they're able to deal with the consequences of global warming as they appear. So there's a real opportunity, and there's certainly an opportunity for young people to get into the technologies that are going to be used to mediate global warming, and to really know that they have a great and passionate battle ahead of them that needs to be won, not only for the sake of humanity, but also for the sake of the earth.
 
 [02:25:49] Art Bell:  
 Well, you know, a lot of people don't move until it actually affects them. Now, a lot of the weather has begun to affect some people. Recently, some islands in the Pacific began to go underwater. In fact, they're evacuating people from the islands now. That's a definite wake up call when they knock on your door and say, "Time to leave, your island's going underwater." We don't have anything that drastic yet here, but surely the storms are increasing in intensity and frequency.
@@ -2801,7 +2801,7 @@ You're going to have to yell at us a little.
 Yes. Two quick questions. One. Any more information on the Farnsworth Fusion availability anywhere?
 
 [03:15:33] Steve Corrick:  
-Yeah. Yeah. It's coming. Once again, University of Wisconsin. Actually, John has his own. John Brandenburg is doing research on this, and they're having real success with it. They've got a desktop fusion device working on in the DC area. This is one of the real promising areas of research. Another, a slightly different fusion technology is being developed at Lawrence Livermore. They've got a desktop fusion device. There's a number of different applications that are looking real good. In the book, we talk. We did a Monica did an interview with Bruno Coppi, who's one of the leading fusion researchers in the world, and he's at MIT. And he says that he thinks it's only going to be about ten years till this stuff is online and commercially available. As long as we have the political will to do it.
+Yeah. Yeah. It's coming. Once again, University of Wisconsin. Actually, John has his own. John Brandenburg is doing research on this, and they're having real success with it. They've got a desktop fusion device working on in the DC area. This is one of the real promising areas of research. Another, a slightly different fusion technology is being developed at Lawrence Livermore. They've got a desktop fusion device. There's a number of different applications that are looking real good. In the book, we talk. We did a Monica did an interview with Bruno Coppi, who's one of the leading fusion researchers in the world, and he's at MIT. And he says that he thinks it's only going to be about 10 years till this stuff is online and commercially available. As long as we have the political will to do it.
 
 [03:16:22] Caller 7:  
 That's great. What the other question is how we're going to get around the money people because I'm several hundred thousand dollars down fighting the bastards already. Excuse the language.

@@ -1705,7 +1705,7 @@ That would have been something. I'm here in Orange County.
 Well, don't get meningococcemia if you can avoid. I A. If you can avoid it.
 
 [01:37:31] Caller 13:  
-Believe me, I haven't been sick in ten years.
+Believe me, I haven't been sick in 10 years.
 
 [01:37:33] Art Bell:  
 All right, my friend. Thank you. Take care. Why don't we just call it something simple? Well, because then people would talk about it. But now, with a word like this, you can't even talk about it. Mennon, maybe Mia, or something. I wouldn't even know. Mennon, Uchochmia. I'm sorry. Somebody with some medical training out there, help. East of the Rockies, you're on the air. Good morning.

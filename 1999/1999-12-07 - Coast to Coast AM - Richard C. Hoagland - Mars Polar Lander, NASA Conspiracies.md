@@ -230,7 +230,7 @@ Now think about this. I mean, I have lived these missions. When I was with Cronk
 Yeah, I. I mean, how do you explain that?
 
 [00:17:16] Richard C. Hoagland:  
-The fix is in, Art. Ladies and gentlemen, all over the United States, the fix is in, and it's such a tiny group that instead of having to control hundreds and hundreds of people, you only have to control ten or fifteen or twenty. And the and the benign interpretation is that those people were ordered off those consoles under pain of you won't have a job if you don't. And Cook said that a handful of people, the the key people, the ace people, stayed on the consoles. Well, the people who weren't on those consoles, who were ordered away, they've got to know because of Scuttlebutt that this thing is perfectly okay. And I saw enough Academy Awards in those TV shots of these people with their head in their hands to go around for the next ten years.
+The fix is in, Art. Ladies and gentlemen, all over the United States, the fix is in, and it's such a tiny group that instead of having to control hundreds and hundreds of people, you only have to control ten or fifteen or twenty. And the and the benign interpretation is that those people were ordered off those consoles under pain of you won't have a job if you don't. And Cook said that a handful of people, the the key people, the ace people, stayed on the consoles. Well, the people who weren't on those consoles, who were ordered away, they've got to know because of Scuttlebutt that this thing is perfectly okay. And I saw enough Academy Awards in those TV shots of these people with their head in their hands to go around for the next 10 years.
 
 [00:18:00] Art Bell:  
 That's right.

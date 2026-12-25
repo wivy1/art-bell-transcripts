@@ -133,7 +133,7 @@ Yes.
 What is it called?
 
 [00:13:21] Kevin D. Randle:  
-The UFO Dossier, and it is a follow up on the Government UFO Secrets, which looked at what the U.S. government had been doing for fifty or sixty years. This expands it out into a worldwide arena. So we're looking at not only what the United States has done, but we're looking at it from a worldwide perspective. And what we're seeing is how the U.S. has affected other nations in their UFO research and how they've kind of been able to manipulate things so that the foreign governments aren't taking a serious look at UFOs because of what the United States Air Force and what the United States government has said. So we're looking at all of that, but we look at the French reports. We look at things from Great Britain. We look at Australia. We look at a lot of different things, telling us how they've investigated UFOs and what they've found.
+The UFO Dossier, and it is a follow up on the Government UFO Secrets, which looked at what the U.S. government had been doing for 50 or 60 years. This expands it out into a worldwide arena. So we're looking at not only what the United States has done, but we're looking at it from a worldwide perspective. And what we're seeing is how the U.S. has affected other nations in their UFO research and how they've kind of been able to manipulate things so that the foreign governments aren't taking a serious look at UFOs because of what the United States Air Force and what the United States government has said. So we're looking at all of that, but we look at the French reports. We look at things from Great Britain. We look at Australia. We look at a lot of different things, telling us how they've investigated UFOs and what they've found.
 
 [00:14:14] Art Bell:  
 Well, has the totality of the evidence from here and around the world really truly convinced you that we are being visited? Number one,
@@ -609,7 +609,7 @@ You can see the reporters laughing at them.
 I know.
 
 [01:05:52] Kevin D. Randle:  
-But now, twenty years later, the reporters are saying, "Well, the Air Force explained all that as these anthropomorphic dummies they were dropping in high altitude tests."
+But now, 20 years later, the reporters are saying, "Well, the Air Force explained all that as these anthropomorphic dummies they were dropping in high altitude tests."
 
 [01:06:02] Art Bell:  
 Yeah, well, today's press you can't compare you cannot compare today's media the lazy bums in the media today to then. There's just no comparison.

@@ -1496,7 +1496,7 @@ Yes.
 Okay. Well, one of the big questions in my life has been about animals and souls. Whether animals have souls, I love my cats. My wife and I love our four cats, and surely, as I'm sitting here, they're as individual as we are, with personalities and emotions and all the things we don't think they have. They have. They and so I've always thought they had souls. And if you saw them, Vicki, and these other people report seeing them, then, gee, it must be so.
 
 [01:52:38] Vicki Noratuk:  
-I wanted to seek out my childhood pets, but I couldn't do it because I wasn't going to be permitted to stay. But I knew they were there, and my guide dog, of course, is there now. And I had her for seven years. I can't qualify for one now because I've had I have repercussions from this accident, and then nineteen years later, I was in another one on the very same day, and I was injured worse in that one, February 2nd of 1973, and then February 2nd of 1992.
+I wanted to seek out my childhood pets, but I couldn't do it because I wasn't going to be permitted to stay. But I knew they were there, and my guide dog, of course, is there now. And I had her for seven years. I can't qualify for one now because I've had I have repercussions from this accident, and then 19 years later, I was in another one on the very same day, and I was injured worse in that one, February 2nd of 1973, and then February 2nd of 1992.
 
 [01:53:04] Art Bell:  
 Oh my God!
@@ -1943,7 +1943,7 @@ That's a so-called life review. Vicki had a very detailed life review where she 
 Highlights would be good.
 
 [02:24:12] Jeffrey Long:  
-Yeah, highlights are good. And understand, Art, this is an incredible thing. Vicki assimilated or understood her entire life during a time when she was in cardiac arrest for exactly four minutes.
+Yeah, highlights are good. And understand, Art, this is an incredible thing. Vicki assimilated or understood her entire life during a time when she was in cardiac arrest for exactly 4 minutes.
 
 [02:24:24] Art Bell:  
 Yes,

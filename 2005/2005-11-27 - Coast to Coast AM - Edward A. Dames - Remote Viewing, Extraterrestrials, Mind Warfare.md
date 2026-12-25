@@ -136,7 +136,7 @@ That's a long time ago, and what for fifty years ago?
 By our standards, yes,
 
 [00:25:57] Caller 1:  
-Over fifty years ago. But I'm just saying, don't you think in fifty years we would know what their intentions are?
+Over fifty years ago. But I'm just saying, don't you think in 50 years we would know what their intentions are?
 
 [00:26:05] Art Bell:  
 I don't know.

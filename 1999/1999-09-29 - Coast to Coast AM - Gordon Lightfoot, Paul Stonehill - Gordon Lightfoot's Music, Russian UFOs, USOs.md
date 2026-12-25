@@ -314,7 +314,7 @@ It, you know, I all I know is I wrote the first one at seventeen in grade twelve
 You do, but I mean, you did it.
 
 [00:25:53] Gordon Lightfoot:  
-But again, diligently for about ten years before anything really took place.
+But again, diligently for about 10 years before anything really took place.
 
 [00:25:59] Art Bell:  
 Still, in all though, here you are today, top of the heap, and so when I say, you ever wonder where it comes from? I mean, the talent, the inherent ability, the God's gift, whatever it is you call it. You ever wonder?

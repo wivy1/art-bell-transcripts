@@ -80,7 +80,7 @@ That's what's going to happen. What if if you could say what it was? What do you
 Well, that's a good question. What will be our demise?
 
 [00:22:40] Caller 1:  
-Well, my grandmother saw spacewalks. She saw war. She saw poverty. She saw the depression. She saw so much. I haven't seen a fraction of what she saw. But when I think of I'm only thirty, what am I going to see in my next thirty years? It's scary. The digital war?
+Well, my grandmother saw spacewalks. She saw war. She saw poverty. She saw the depression. She saw so much. I haven't seen a fraction of what she saw. But when I think of I'm only thirty, what am I going to see in my next 30 years? It's scary. The digital war?
 
 [00:22:56] Art Bell:  
 Well, I know, um, let me turn it around on you. I will think about your question. If we are to have a demise shortly, what do you think it will be?
@@ -702,7 +702,7 @@ I think you'll find the surge right now by Forbes is going to be validated by th
 
 The only thing is, we don't know enough about Steve Forbes yet. Yesterday, he came out and said he does not believe in same-sex marriages. They asked him. Somebody the other day said he favored gays in the military. Well, I hadn't heard that, but he came out last night on NBC and said he definitely does. You know, he said, " Look, if two people want to live together, that's their business." But as far as society sanctioning same-sex marriages, no. I think not. So, bit by bit, we're learning about Forbes, and I too do not favor same-sex marriages. I don't think that. Well, if you, if you, what about that? It's really a good question. How many of you think people of the same sex ought to be able to get married, just the way a man and a woman can? I've never been in favor of that, but on the other hand, my attitude is, you know, to leave people alone if they leave me alone. I mean, it's their business what they do in the bedroom is their business. But, but to sanction it with marriage, I'm certainly not ready for that. Are you?
 
-Actually, I would think that with the deregulation coming, microtech and that kind of investment is going to be better than ever. It's going to open that up wide as can be, and we are going to see things develop communication-wise, computer-wise, internet-wise over the next ten years. Satellite television, wideband delivery systems that will just make what we have today look like junk. Of course, that's happening about six - every six months, anyhow. West of the Rockies, you're on the air. Hello.
+Actually, I would think that with the deregulation coming, microtech and that kind of investment is going to be better than ever. It's going to open that up wide as can be, and we are going to see things develop communication-wise, computer-wise, internet-wise over the next 10 years. Satellite television, wideband delivery systems that will just make what we have today look like junk. Of course, that's happening about six - every six months, anyhow. West of the Rockies, you're on the air. Hello.
 
 [00:50:08] Caller 7:  
 Hey, Art, let me turn on my radio.
@@ -1264,7 +1264,7 @@ Was coming back.
 Yes.
 
 [01:18:28] Caller 13 (Marie):  
-Okay, and then there was a doctor on the air that said that there hasn't been any cases in ten years.
+Okay, and then there was a doctor on the air that said that there hasn't been any cases in 10 years.
 
 [01:18:34] Art Bell:  
 Oh, there there has been.
@@ -1276,7 +1276,7 @@ There has been.
 Yes.
 
 [01:18:37] Caller 13 (Marie):  
-Okay, that's. I just wanted to find out about that because I know the doctor said there hadn't been in ten years, and you said that it you know smallpox was coming.
+Okay, that's. I just wanted to find out about that because I know the doctor said there hadn't been in 10 years, and you said that it you know smallpox was coming.
 
 [01:18:44] Art Bell:  
 That was a lady doctor who called from Arizona.

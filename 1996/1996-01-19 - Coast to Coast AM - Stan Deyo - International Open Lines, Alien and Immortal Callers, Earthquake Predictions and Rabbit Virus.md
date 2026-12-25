@@ -2465,7 +2465,7 @@ A leather beret in her hair.
 Sounds good.
 
 [02:24:31] Caller 20:  
-All right. About thirty five years later, I was in a discussion group in Phoenix, Arizona. wasn't very productive, so I was just getting ready to leave. The doorbell rang. The hostess opened the door. There was the girl, the red shoes, the red lipstick, and the leather beret.
+All right. About 35 years later, I was in a discussion group in Phoenix, Arizona. wasn't very productive, so I was just getting ready to leave. The doorbell rang. The hostess opened the door. There was the girl, the red shoes, the red lipstick, and the leather beret.
 
 [02:24:48] Art Bell:  
 The whole thing, huh?
@@ -2480,7 +2480,7 @@ Yeah, but that's only two years, right? A couple years later.
 No, that's thirty-five years later.
 
 [02:24:55] Art Bell:  
-Oh my God, thirty-five years later! How can you be sure it was the same?
+Oh my God, 35 years later! How can you be sure it was the same?
 
 [02:24:59] Caller 20:  
 Well, it looked exactly the same. So about, I made a date with her, and about six weeks later, we were married.
@@ -3108,7 +3108,7 @@ A pretty good chance that was Ray Briem, and for a short period of time, I I don
 Could have been. Well, I just thought well maybe I had stumbled across you earlier than a year ago, but I had just forgotten, and I remembered that interview.
 
 [02:44:24] Art Bell:  
-Well, I've been around for a while. I've been doing this for about almost twelve years. This show, this particular show, but not on all these stations. So, anyway, I think it was Ray Briem, and that'd be my best guess for you. Thank you for the call. West of the Rockies, you're on the air. Hi. Hello.
+Well, I've been around for a while. I've been doing this for about almost 12 years. This show, this particular show, but not on all these stations. So, anyway, I think it was Ray Briem, and that'd be my best guess for you. Thank you for the call. West of the Rockies, you're on the air. Hi. Hello.
 
 [02:44:46] Caller 28:  
 Hello.

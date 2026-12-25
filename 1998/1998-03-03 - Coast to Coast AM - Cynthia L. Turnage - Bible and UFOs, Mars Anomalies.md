@@ -842,7 +842,7 @@ Like that.
 So, why not presume that there was some sort of horizontal thrusting going on that caused the spacecraft to move in a horizontal way?
 
 [00:41:26] Cynthia L. Turnage:  
-Well, that I guess that is a possibility. But then, what about photographs of clouds? Get that book, We Discovered Alien Bases on the Moon. That thing has got-it's probably got about a hundred photos, and there's lots of photos in there of clouds.
+Well, that I guess that is a possibility. But then, what about photographs of clouds? Get that book, We Discovered Alien Bases on the Moon. That thing has got-it's probably got about 100 photos, and there's lots of photos in there of clouds.
 
 [00:41:41] Art Bell:  
 Lots of photos of clouds.

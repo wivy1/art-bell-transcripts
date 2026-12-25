@@ -668,7 +668,7 @@ So that was another, you know, very unusual finding. We didn't find any fibrous 
 That would imply the body was accepting it for whatever reason.
 
 [00:58:08] Roger Leir:  
-Yes, and of course now after I've done you know a number of these things, and actually we've gone on since you got that statistical data, we've done twelve cases now and removed thirteen objects and submitted them all for very stringent analysis.
+Yes, and of course now after I've done you know a number of these things, and actually we've gone on since you got that statistical data, we've done 12 cases now and removed thirteen objects and submitted them all for very stringent analysis.
 
 [00:58:25] Art Bell:  
 How many of the objects? Thirteen, you say?
@@ -830,7 +830,7 @@ No, it's measured while it's still in the person. We use a Gauss meter, amongst 
 Well, that's incredible. Already, that's incredible. Electromagnetic radiation coming from them. How above background? How much above background is that? In and in how many cases did you detect that kind of radiation?
 
 [01:10:26] Roger Leir:  
-Well, in the twelve cases, we've got I think eight that have this kind of electromagnetic radiation, and two of them we actually were able to calibrate alternating radio frequencies. And don't ask me what they are, because to tell you the truth, I don't remember.
+Well, in the 12 cases, we've got I think eight that have this kind of electromagnetic radiation, and two of them we actually were able to calibrate alternating radio frequencies. And don't ask me what they are, because to tell you the truth, I don't remember.
 
 [01:10:43] Art Bell:  
 Oh my God! I mean, this is really important stuff. Because now, of course, I want to ask you what they were. Two alternating frequencies of radio transmission of some sort. Do you remember even in what range?
@@ -1151,7 +1151,7 @@ Well, to date, over eighty, and I think that some of the latest statistics I hea
 Up to
 
 [01:34:13] Roger Leir:  
-Now, one of the other differences is that we have to realize that Roswell is going on, you know, about sixty years, and you know, 1996 to now is what about only about eight years? So we have a big difference.
+Now, one of the other differences is that we have to realize that Roswell is going on, you know, about 60 years, and you know, 1996 to now is what about only about eight years? So we have a big difference.
 
 [01:34:29] Art Bell:  
 We sure do.
@@ -1328,7 +1328,7 @@ Thank you.
 All right. So, with respect to, is your book still available?
 
 [01:50:57] Roger Leir:  
-Well, here's the deal, and this is what the listeners will be waiting for, and the emails I've been getting lately. Finally, the second edition of The Aliens and the Scalpel, new edition, over five hundred pages, should be available for consumption next week.
+Well, here's the deal, and this is what the listeners will be waiting for, and the emails I've been getting lately. Finally, the second edition of The Aliens and the Scalpel, new edition, over 500 pages, should be available for consumption next week.
 
 [01:51:16] Art Bell:  
 Next week.

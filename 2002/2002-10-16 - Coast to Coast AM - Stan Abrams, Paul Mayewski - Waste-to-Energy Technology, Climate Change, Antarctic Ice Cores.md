@@ -320,7 +320,7 @@ Wow, wow, that is a lot. How much fossil fuel do you believe that we have left i
 You know, it's hard to say. I'm not that. It's really kind of out of my field. But what I hear and what I see in speculation, without going into new fields right now, we're probably on a forty year cycle.
 
 [00:26:56] Art Bell:  
-Yeah, forty years. In forty years, essentially, we'll start to run out. Actually, run out, right?
+Yeah, 40 years. In forty years, essentially, we'll start to run out. Actually, run out, right?
 
 [00:27:03] Stan Abrams:  
 Well, I would think we're going to get real close. You're going to see a lot of panic.
@@ -335,7 +335,7 @@ It's definitely there, and you know, we have alternate fuels, and not just tires
 Ah, now how much of a process? As a matter of curiosity, for example, for garbage, do you have to go through there? I would think the yield wouldn't be quite as high as it would be with tires.
 
 [00:28:12] Stan Abrams:  
-We have a process that has been around now for probably twenty years. That they separate the waste stream in the garbage. If a typical waste truck comes to your site, we can take between 50% and 60% of it out and combust it.
+We have a process that has been around now for probably 20 years. That they separate the waste stream in the garbage. If a typical waste truck comes to your site, we can take between 50% and 60% of it out and combust it.
 
 [00:28:29] Art Bell:  
 Wow!
@@ -782,7 +782,7 @@ Prior to the show tonight, Dr. Mayewski and myself both got a similar, in fact, 
 Once again, the very highly credentialed Dr. Paul Mayewski. Doctor, I got an email that says, "Please, Art, ask that good doctor to explain the shortest time frame for an ice age compared to the instantaneous freezing of mammoths with fresh, undigested tropical vegetation in their mouths and stomachs in Siberia. These animals were frozen so quickly; they were totally unaware that it was even happening to them. No expression of fear, none of them fleeing. It occurred in the blink of an eye." Doctor, where does that fit into the thousands of years, or even shorter, cycle? Where does that fit in?
 
 [01:08:34] Paul Mayewski:  
-Well, it would certainly be operating at a much faster rate than the events that we're talking about. But we are talking about very dramatic changes in climates that are occurring in less than ten years and lasting several hundred years and going away in less than ten years. And these are such dramatic changes in climates that it would be the equivalent of, for example, on the east coast of or the northeast coast of the United States, going from a winter condition today of maybe two to three months to winters that lasted probably 12 months, and that would be a dramatic change in your life. It wouldn't necessarily freeze you in place, but it would be a dramatic change in your life.
+Well, it would certainly be operating at a much faster rate than the events that we're talking about. But we are talking about very dramatic changes in climates that are occurring in less than 10 years and lasting several hundred years and going away in less than 10 years. And these are such dramatic changes in climates that it would be the equivalent of, for example, on the east coast of or the northeast coast of the United States, going from a winter condition today of maybe two to three months to winters that lasted probably 12 months, and that would be a dramatic change in your life. It wouldn't necessarily freeze you in place, but it would be a dramatic change in your life.
 
 [01:09:18] Art Bell:  
 Nevertheless, where could this possibly fit in? Is this like the pyramids, just an eternal mystery in the kind of study that you do? In other words, nobody knows, or is there any scientific explanation for what occurred?
@@ -1091,7 +1091,7 @@ It was the first time that we were we drilled this record or recovered this reco
 When I lived in Alaska for a number of years, and we talked for a moment about permafrost melting. That's really quite alarming. What's going on up there right now? Absolutely, quite alarming. And you know, I had some amazing emails from people who live in Alaska. They're even, you know, they're living it and they're alarmed. You know, usually it seems like changes of this magnitude shouldn't occur, so that we can watch them with our short mortal lives. You want to think of these things in terms of thousands of years, but these mortals up in Alaska are noticing a lot, doctor, and that's kind of worrisome. That the changes can be occurring that quickly. So, what are your thoughts on that?
 
 [01:45:44] Paul Mayewski:  
-Well, this is one of the things that we alerted the scientific community to through our Greenland ice core record was that there really are natural climate events which can operate very, very quickly, and therefore could also be affected by human input to climate change. And I think that by alerting people to the fact that there could be these dramatic changes in climate, we looked for them, or have looked for them now, and are now looking for causes. The important thing that we found is that these changes can occur easily within a lifetime, and these are the very big changes we're talking about, and definitely in less than ten years, and-
+Well, this is one of the things that we alerted the scientific community to through our Greenland ice core record was that there really are natural climate events which can operate very, very quickly, and therefore could also be affected by human input to climate change. And I think that by alerting people to the fact that there could be these dramatic changes in climate, we looked for them, or have looked for them now, and are now looking for causes. The important thing that we found is that these changes can occur easily within a lifetime, and these are the very big changes we're talking about, and definitely in less than 10 years, and-
 
 [01:46:30] Art Bell:  
 I mean, even the ice fields there are retreating. I was in Anchorage 10 years ago, and I went back, and I went, "Oh my God, what happened to the ice? It just-it went way, way back." In a number of-

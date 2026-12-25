@@ -919,7 +919,7 @@ I'm writing a book on the coming persecution of the Christian Church and the tra
 Well, I certainly feel we have to depend on God's help through all this, but I am also a believer in the fact that you know that old saying that Mom said: God helps those who help themselves. And so we we've got to be alert.
 
 [01:46:26] Don McAlvany:  
-I think Christians. I'm a Christian. Okay, no apologies for that. Most of the Christians I know are bloody idiots. Okay, they some some understand the Bible. A lot don't. The Christian Church in America is fat, dumb, and lazy, apathetic, complacent, and ruined by fifty years of prosperity since the end of World War II. And that describes the average American.
+I think Christians. I'm a Christian. Okay, no apologies for that. Most of the Christians I know are bloody idiots. Okay, they some some understand the Bible. A lot don't. The Christian Church in America is fat, dumb, and lazy, apathetic, complacent, and ruined by 50 years of prosperity since the end of World War II. And that describes the average American.
 
 [01:46:45] Art Bell:  
 Fat, dumb, and happy is the phrase.
@@ -1018,7 +1018,7 @@ This man communicated a story to him. They have done a tremendous, a good job of
 That's true.
 
 [01:58:30] Don McAlvany:  
-And the a former governor of Arkansas called the editor of the Washington Times and said, "Your edit, your, your articles are great. Get a bodyguard." And he said, "Well, what are we talking about? Are you joking?" I mean, he said, "You don't understand. These people kill people. There's a string of over thirty bodies now in Arkansas where people got too close and understood the drug connections, understood about the women, understood the you know Whitewater, et cetera, et cetera. And these people are dead, and they're dropping like flies."
+And the a former governor of Arkansas called the editor of the Washington Times and said, "Your edit, your, your articles are great. Get a bodyguard." And he said, "Well, what are we talking about? Are you joking?" I mean, he said, "You don't understand. These people kill people. There's a string of over 30 bodies now in Arkansas where people got too close and understood the drug connections, understood about the women, understood the you know Whitewater, et cetera, et cetera. And these people are dead, and they're dropping like flies."
 
 [01:59:02] Art Bell:  
 Arkansas, Arkansas is kind of a closed-up sort of affair. We're on the air right now in Little Rock. At least I hope we still are at this hour. And people in Little Rock don't really want to talk a lot about

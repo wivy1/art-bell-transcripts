@@ -446,7 +446,7 @@ Well, the and the other thing people can do, I have to emphasize this, is help o
 All right, Rhiannon, you believe this can work? You really believe it can work? If they actually get the letters where they're supposed to go in large numbers, it could happen.
 
 [01:01:17] Rhiannon:  
-I've seen it. I've been on Capitol Hill almost twenty years. I have seen what a letter-writing campaign can do. A letter writer, a letter-writing campaign like this, can take a subject and it will get reevaluated. But what we have to do is, after we get all these letters to come in, and what I want to emphasize is that individuals can make a difference. We've only gotten one letter in the office. I'm hoping. I'm just crossing my fingers. I'm hoping when I go in the office on Monday, the fax machine will be out of paper. We've got 500 sheets in there. I'm just hoping because I know how many viewers you have.
+I've seen it. I've been on Capitol Hill almost 20 years. I have seen what a letter-writing campaign can do. A letter writer, a letter-writing campaign like this, can take a subject and it will get reevaluated. But what we have to do is, after we get all these letters to come in, and what I want to emphasize is that individuals can make a difference. We've only gotten one letter in the office. I'm hoping. I'm just crossing my fingers. I'm hoping when I go in the office on Monday, the fax machine will be out of paper. We've got 500 sheets in there. I'm just hoping because I know how many viewers you have.
 
 [01:01:54] Art Bell:  
 Do they? Well, mostly I have listeners. Do they? Do they get fax numbers at this 202 number as well?
@@ -3062,7 +3062,7 @@ Oh, it's terrific. Yep. I get you from St. Paul, Albuquerque, Denver. Williamsbu
 Yes, it does. But we are indeed in the air everywhere, and if you've got a radio like that one, you'll hear us all over the place.
 
 [03:29:35] Caller 36 (William):  
-Well, I've counted twenty-two stations on the dial where I get you.
+Well, I've counted 22 stations on the dial where I get you.
 
 [03:29:38] Art Bell:  
 Ah ha! You are popular. You know, hey, somebody else out there do that too. We'll have a contest. See who can hear the most stations. You're all bound to an absolute honest response. How's that?

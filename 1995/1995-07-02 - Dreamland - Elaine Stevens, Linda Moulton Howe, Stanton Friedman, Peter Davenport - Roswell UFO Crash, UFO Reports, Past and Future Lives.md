@@ -21,7 +21,7 @@ Hi, Art. I'm in Roswell, New Mexico, this Fourth of July weekend to participate 
 
 Back in 1947, on July 8th, then Army Air Force bombardier and public information officer Walter Haut delivered an official Roswell Army Air Force press release to the media, which said that a quote flying saucer unquote had crashed on a ranch northwest of Roswell, New Mexico, and that headline made evening newspapers, including the Chicago Daily News and the Los Angeles Herald-Express, but by the next morning headlines, a new story emerged that what fell on that ranch was only a weather balloon, not a flying disc.
 
-Today, nearly fifty years later, the issue of a government cover-up still rages. And with me is nuclear physicist Stanton Friedman, who has been investigating this case since 1978. Welcome to Dreamland again.
+Today, nearly 50 years later, the issue of a government cover-up still rages. And with me is nuclear physicist Stanton Friedman, who has been investigating this case since 1978. Welcome to Dreamland again.
 
 [00:06:27] Stanton Friedman (recording):  
 I'm glad to be on again, Linda.
@@ -81,7 +81,7 @@ About Project Mogul being the answer to what was first reported as the crash of 
 Yeah, and the Mogul explanation doesn't hold up, and people who look at the cases know that it doesn't hold up. Now, one hope, and it's the kind of thing that could happen as a result of this festival, down here, is that new witnesses will finally come forward. Hearing that so many other people are talking, why shouldn't they? One of the things that worries me, of course, is that could mean that new phony witnesses come forward. Just as the police have people who only confess the crimes, so how to sort this out when you don't have a budget becomes very difficult.
 
 [00:11:38] Linda Moulton Howe (recording):  
-And if the government is perpetuating yet a second lie over the first lie, it raises an even bigger question: Why, fifty years later, would the government still have a policy of silence on something that would seem so fundamental to a democracy, which would be sharing at least information about contact with something other than humans?
+And if the government is perpetuating yet a second lie over the first lie, it raises an even bigger question: Why, 50 years later, would the government still have a policy of silence on something that would seem so fundamental to a democracy, which would be sharing at least information about contact with something other than humans?
 
 [00:11:58] Stanton Friedman (recording):  
 And you know, the pictures of the bodies don't look frightening. That's the strange thing. There's nothing threatening about that.
@@ -1042,7 +1042,7 @@ Don't forget, you've got to order this newsletter by midnight to get the next is
 Talk 102.
 
 [01:15:52] Bob Tebow (recording):  
-This is Frontiers, a space and aeronautics report. Every fifteen years, something strange happens to Saturn's rings. They disappear for a few minutes when they turn edge-on to us. It happened again this past May and will repeat twice more in the coming year, giving astronomers a unique chance to study the rings and hunt for tiny moons. The new information helps scientists plan NASA's 1997 Cassini mission, which will visit Saturn in 2004. Unlike the quick Voyager flybys of the 1980s, Cassini will stay around Saturn for four years and drop a probe onto the large moon Titan. Linda Spilker is Cassini's mission scientist.
+This is Frontiers, a space and aeronautics report. Every 15 years, something strange happens to Saturn's rings. They disappear for a few minutes when they turn edge-on to us. It happened again this past May and will repeat twice more in the coming year, giving astronomers a unique chance to study the rings and hunt for tiny moons. The new information helps scientists plan NASA's 1997 Cassini mission, which will visit Saturn in 2004. Unlike the quick Voyager flybys of the 1980s, Cassini will stay around Saturn for four years and drop a probe onto the large moon Titan. Linda Spilker is Cassini's mission scientist.
 
 [01:16:34] Linda Spilker (recording):  
 Kind of think of it as going on vacation and driving through a small town, just snapping pictures, versus actually staying for a while and learning more about what the location is like.
@@ -1059,7 +1059,7 @@ Dr. Calles says in those who did not exercise, the amount of fat burn fell signi
 This is Talk 102, WTAZ, Morton-Peoria.
 
 [01:18:05] Jan Johnson:  
-Mutual News. Five hundred firefighters are braving devastating desert heat to stop a rampaging wildfire outside Phoenix. Hundreds of luxury homes have been threatened, and state official Bill Scalzo says nearly three fourths of a cactus-rich park has been charred.
+Mutual News. 500 firefighters are braving devastating desert heat to stop a rampaging wildfire outside Phoenix. Hundreds of luxury homes have been threatened, and state official Bill Scalzo says nearly three fourths of a cactus-rich park has been charred.
 
 [01:18:22] Bill Scalzo:  
 You can never bring back the vegetation. For instance, the saguaros, as we mentioned, maybe 150 years old. Some of them, they're not going to come back. We're going to try to see what's savable, what's possible to save. Some of the lower grasses and areas, some of that will come back in a couple of years.

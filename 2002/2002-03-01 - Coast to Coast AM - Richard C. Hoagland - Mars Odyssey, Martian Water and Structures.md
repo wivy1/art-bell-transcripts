@@ -1181,7 +1181,7 @@ Evolution, creation.
 Well, I come down on the side of evolution. I think that God does things in more interesting and subtle ways than you know intervening directly.
 
 [01:35:51] Art Bell:  
-Well, I was speaking with somebody who thought that man has been here only six thousand years.
+Well, I was speaking with somebody who thought that man has been here only 6,000 years.
 
 [01:35:56] Richard C. Hoagland:  
 I know the argument.
@@ -3464,7 +3464,7 @@ It kind of reminds me of my dad. You know, years ago, developing never-ending ma
 He made you varnish the basketball hoop?
 
 [03:48:54] Caller 28 (John):  
-Well, sand it and varnish it, and that type of thing. You know, I mean, it reminds me really of pitting the new world order and the military and the secret government against the new agers and the peaceniks and the environmentalists, and keeping us all so busy that we're missing the big story. That wasn't mentioned that night was that you know here we are ten thousand years into an interglacial period, overdue for an ice age.
+Well, sand it and varnish it, and that type of thing. You know, I mean, it reminds me really of pitting the new world order and the military and the secret government against the new agers and the peaceniks and the environmentalists, and keeping us all so busy that we're missing the big story. That wasn't mentioned that night was that you know here we are 10,000 years into an interglacial period, overdue for an ice age.
 
 [03:49:16] Art Bell:  
 Yes,

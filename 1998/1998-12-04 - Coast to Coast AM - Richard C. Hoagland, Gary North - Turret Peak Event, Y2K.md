@@ -1706,10 +1706,10 @@ Right?
 There is no we. You don't have enough of us who are skilled programmers who can do the work to rewrite, test, and install all of the world's non-compliant code. That's the problem. You can throw money at this problem all you want. All you'll do is raise the wages of the programmers. Whatever this problem is, however it's going to hit, it's going to hit, and only on the margins of world trade and world economics. Only on the margins will a few systems not go down as a result of the bad code. Now you can say, well, it really isn't that bad, and it really doesn't constitute that great a threat. And there are a lot of people who say that, especially in the government. There are fewer of them than there were six months ago. But the reality is, it whatever it is, the bulk of it will hit because we simply don't have the programmers to fix it.
 
 [02:03:02] Art Bell:  
-Well, I guess I was asking to get to a point where we would not, as a society, crash with the power going down in a complete collapse. If we had five years and a committed effort, would that be enough time? If we had ten years, would that be enough time?
+Well, I guess I was asking to get to a point where we would not, as a society, crash with the power going down in a complete collapse. If we had five years and a committed effort, would that be enough time? If we had 10 years, would that be enough time?
 
 [02:03:19] Gary North:  
-I think ten years, yes, would do it. But remember, Art, we had ten years.
+I think 10 years, yes, would do it. But remember, Art, we had 10 years.
 
 [02:03:25] Art Bell:  
 I know.

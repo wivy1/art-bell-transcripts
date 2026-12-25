@@ -860,7 +860,7 @@ Are you really? Are you when you go to see this device? Do you think you're actu
 Oh no! I tell people I'm the stupidest person on two legs when it comes to electrical and mechanical systems. I'm the strategic guy. The people I bring with me are top drawer physicists and scientists who can do that vetting.
 
 [01:15:15] Steven M. Greer:  
-Because aside from... I'm not able to do that. I would never pretend to. The reason I never got sued in ten years of a busy ER is because I know what I don't know. You know what I mean?
+Because aside from... I'm not able to do that. I would never pretend to. The reason I never got sued in 10 years of a busy ER is because I know what I don't know. You know what I mean?
 
 [01:15:23] Art Bell:  
 Yes.

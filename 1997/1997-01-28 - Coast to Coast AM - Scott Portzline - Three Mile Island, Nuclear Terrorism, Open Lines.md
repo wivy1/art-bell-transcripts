@@ -92,7 +92,7 @@ Well, they're confused. In fact, they're so confused. I would hate to have been 
 Well, wouldn't physical observation have helped? In other words, didn't they have cameras placed? Couldn't they see this cooling water flowing out where it should not have been. Didn't they know those valves that were closed were closed?
 
 [00:15:06] Scott Portzline:  
-It took eight minutes until they discovered that the valves were closed, and that happened by luck. That a man coming in early to work walked right over to that panel and saw that the emergency feedwater valves were closed. So he opened them immediately, but did not tell anybody that he had opened them. If he had communicated that, or they had understood that, it would have helped them analyze part of what was going wrong.
+It took 8 minutes until they discovered that the valves were closed, and that happened by luck. That a man coming in early to work walked right over to that panel and saw that the emergency feedwater valves were closed. So he opened them immediately, but did not tell anybody that he had opened them. If he had communicated that, or they had understood that, it would have helped them analyze part of what was going wrong.
 
 [00:15:35] Art Bell:  
 Would those valves under all normal conditions be open?

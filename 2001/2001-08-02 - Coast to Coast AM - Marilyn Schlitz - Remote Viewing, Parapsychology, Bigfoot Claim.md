@@ -824,7 +824,7 @@ Right, but I didn't know anything about reincarnation or anything like that, and
 She is something else. There's no question.
 
 [00:30:18] Caller 3:  
-Something else, and the thing about it is, is like ten years later, I was walking through the living room, and one of my relatives was watching Montel Williams, and she said that, she said, well, what happened is, is God is a forgiving God, but he, you know, you'll have to go right back and start all over.
+Something else, and the thing about it is, is like 10 years later, I was walking through the living room, and one of my relatives was watching Montel Williams, and she said that, she said, well, what happened is, is God is a forgiving God, but he, you know, you'll have to go right back and start all over.
 
 [00:30:38] Art Bell:  
 Yeah, well, you're probably like a little fish, that a fisherman catches and looks at and goes, This one's going back, back in the water again, and so I have a feeling that's probably what happens. It's probably what happens anyway, but it's probably in that case rather immediate. East of the Rockies, you're on the air. Good morning. Hello. Hello.

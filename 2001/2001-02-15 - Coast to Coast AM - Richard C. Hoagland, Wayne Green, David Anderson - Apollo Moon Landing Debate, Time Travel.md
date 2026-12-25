@@ -299,7 +299,7 @@ Well, remember, Wayne, I was Walter Cronkite's science advisor. I watched. I liv
 But you know, Richard, they made the same argument you did. They said 99.9% of NASA would never have known.
 
 [00:13:54] Richard C. Hoagland:  
-Yeah, but I'm not NASA, and it's now thirty years in hindsight. And I was there, and I'm here now, and I've looked and analyzed with a team of experts ranging from geologists to ex-NASA people to photographic people, and I can say absolutely we went to the moon. NASA covered up extraordinary discoveries, and this moon hoax nonsense is a blind alley. It is a wonderful diversion.
+Yeah, but I'm not NASA, and it's now 30 years in hindsight. And I was there, and I'm here now, and I've looked and analyzed with a team of experts ranging from geologists to ex-NASA people to photographic people, and I can say absolutely we went to the moon. NASA covered up extraordinary discoveries, and this moon hoax nonsense is a blind alley. It is a wonderful diversion.
 
 [00:14:16] Art Bell:  
 All right, here's another one. Let's take as much as we can, point by point. I thought the shadows were very convincing.

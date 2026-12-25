@@ -979,7 +979,7 @@ Would for the reason, Art, that people don't believe because they don't look at 
 All right,
 
 [01:18:42] David B. Sereda:  
-And this particular photo disturbs me because you know I was a darkroom master photographer. I looked at film, real film, for twenty years before everything went digital.
+And this particular photo disturbs me because you know I was a darkroom master photographer. I looked at film, real film, for 20 years before everything went digital.
 
 [01:18:52] Art Bell:  
 Okay, do you think it's legit?

@@ -1069,7 +1069,7 @@ August 17, 1959. The Madonna's second visit is much like the first. She speaks s
 
 January 30, 1960. Christ comes to me again. I yearn to tell my fellow Christians of these miraculous appearances, but I am advised to keep quiet until the time is right. I cannot help but think that I, I could perhaps head off some of the terrible trouble that looms for all of us. But Christ tells me that misery must take place for the master plan to succeed.
 
-June 13, 1960. The Virgin Mary says the world will get a false sense of hope thirty years from now when the chains of repression are shattered throughout your throughout Eastern Europe. The joy, however, will be short-lived as the freed people fight among themselves on how to run their countries. Thousands of poor, innocent children will perish due to the foolishness of their fathers.
+June 13, 1960. The Virgin Mary says the world will get a false sense of hope 30 years from now when the chains of repression are shattered throughout your throughout Eastern Europe. The joy, however, will be short-lived as the freed people fight among themselves on how to run their countries. Thousands of poor, innocent children will perish due to the foolishness of their fathers.
 
 March 6, 1961. Just when I thought my heavenly visits were over, the Madonna comes to me again. She seems tired of the headache that she must share with me. Replace headache - not headache, heartache. She must share with me. My heart aches to see her hurting so. The news again foreboding. The early nineteen hundreds will be a period of deadly national disasters. She says paradise will be struck by powerful winds and waves, while killer floods and earthquakes will shatter man's dwellings. By the middle of the decade, regional skirmishes will develop into full-fledged conflicts. As the casualties mount worldwide, famine will strike. The devastation will be like none seen before, especially throughout Africa, where millions will perish.
 
@@ -1283,7 +1283,7 @@ As well as informed. The main reason I called was I was calling in reference to 
 Yes. Uh huh.
 
 [01:52:41] Caller 23 (John):  
-I was kind of concerned. I'm an Air Force veteran now, ten years, and my major point was with the security measures that go on in troop movements and stuff. I was surprised that his son had the freedom to, I guess, transfer that information to his father. I appreciate his father's stand on everything and such, but you know, the lives of his son's compatriots or fellow soldiers could be on the line because of information like that. How do you feel about that?
+I was kind of concerned. I'm an Air Force veteran now, 10 years, and my major point was with the security measures that go on in troop movements and stuff. I was surprised that his son had the freedom to, I guess, transfer that information to his father. I appreciate his father's stand on everything and such, but you know, the lives of his son's compatriots or fellow soldiers could be on the line because of information like that. How do you feel about that?
 
 [01:53:16] Art Bell:  
 Well, I think that the military monitors mail from sensitive areas, and if the military didn't want it known, they would have blacked it out.

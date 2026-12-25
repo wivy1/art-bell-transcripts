@@ -788,7 +788,7 @@ Yes.
 Okay, you are there. Good. You have got one deep voice, don't you?
 
 [01:02:35] Thunder Strikes:  
-Ah, yeah. That's a product of about twenty years in the Marine Corps.
+Ah, yeah. That's a product of about 20 years in the Marine Corps.
 
 [01:02:39] Art Bell:  
 The Marines do that to you, huh?
@@ -1769,7 +1769,7 @@ Huge, dark, the blackest of black came towards me, and the weirdest thing was I-
 Now this was in 1985?
 
 [02:03:00] Caller 4:  
-1985, and three or four days later, I got a lump in my throat, and then a month later, it was getting bigger, and so I had to go to the doctor, and they ended up telling me that I had a type of cancer in my thyroid. Now it wasn't a cancer that would spread, but I had to have my thyroid taken out, and I'm on Synthroid now, you know, for the rest of my life. But it was very weird, and I have such a big mouth, and in my family they all just don't listen to me, but they all just think I'm nuts. But the thing is, I told everybody, I tell everybody all the weird things that happen to me, and they just laughed it off. But I've always known it was something. And the odd thing about this is that after that, it took me ten years. But after that, I started thinking very differently about my life and what's going on and who we are.
+1985, and three or four days later, I got a lump in my throat, and then a month later, it was getting bigger, and so I had to go to the doctor, and they ended up telling me that I had a type of cancer in my thyroid. Now it wasn't a cancer that would spread, but I had to have my thyroid taken out, and I'm on Synthroid now, you know, for the rest of my life. But it was very weird, and I have such a big mouth, and in my family they all just don't listen to me, but they all just think I'm nuts. But the thing is, I told everybody, I tell everybody all the weird things that happen to me, and they just laughed it off. But I've always known it was something. And the odd thing about this is that after that, it took me 10 years. But after that, I started thinking very differently about my life and what's going on and who we are.
 
 [02:03:58] Thunder Strikes:  
 Good.

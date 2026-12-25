@@ -726,7 +726,7 @@ I mean, a terrorist, I should say. I can't condone or condemn what they do, but 
 Well, why? Why can't you condemn it? You don't. You certainly don't condone it, but why can't you condemn it?
 
 [01:03:25] Caller 12:  
-I condemn any anybody that would kill innocent people, but I believe there is going to be within ten years a civil war in the United States.
+I condemn any anybody that would kill innocent people, but I believe there is going to be within 10 years a civil war in the United States.
 
 [01:03:34] Art Bell:  
 Maybe there will be. It won't be a very nice place to live anymore, will it?

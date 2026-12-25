@@ -1279,7 +1279,7 @@ I guess so.
 Anyway, so they try to make something disappear.
 
 [01:55:54] Caller 21 (James):  
-Well, it's going to be another. It's going to be dealing more with the time travel. I feel since that's what happened on the first time they weren't expecting it. But it happens every twenty years. The Earth is in that cycle to where the magnetic poles or the whole polarity is where it's prime for such an attempt. And that was in '43. Then in '63, they didn't do anything that I'm aware of. Eighty-three, they tried it again with the Phoenix Project, and then they haven't done anything well for now for 20 years. This will be their twentieth year. So I really feel that they're going to make some ground on this. And my question is, in all honesty, Art, whenever the first time you played that sound bite from Mel's Hole,
+Well, it's going to be another. It's going to be dealing more with the time travel. I feel since that's what happened on the first time they weren't expecting it. But it happens every 20 years. The Earth is in that cycle to where the magnetic poles or the whole polarity is where it's prime for such an attempt. And that was in '43. Then in '63, they didn't do anything that I'm aware of. Eighty-three, they tried it again with the Phoenix Project, and then they haven't done anything well for now for 20 years. This will be their twentieth year. So I really feel that they're going to make some ground on this. And my question is, in all honesty, Art, whenever the first time you played that sound bite from Mel's Hole,
 
 [01:56:35] Art Bell:  
 Yes.

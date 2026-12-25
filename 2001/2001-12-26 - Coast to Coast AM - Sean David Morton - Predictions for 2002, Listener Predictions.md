@@ -670,7 +670,7 @@ She gets the ring on her finger, and I get one in my nose.
 We'll think of something later. I'm sure. I'm sure we'll think of something.
 
 [00:44:05] Sean David Morton:  
-But you do have some. I actually shipped them up to Premiere up in Oregon. I have some movies for you. I'm on the award nominating committee for the Academy for the Writers Guild and the Screen Actors Guild, so you've got a whole bunch of first run videos on their way to you. Wow! So I because they're shipping me all these movies. I mean, I got a stack of about twenty movies that I'm supposed to watch and then vote on. And what the heck, I
+But you do have some. I actually shipped them up to Premiere up in Oregon. I have some movies for you. I'm on the award nominating committee for the Academy for the Writers Guild and the Screen Actors Guild, so you've got a whole bunch of first run videos on their way to you. Wow! So I because they're shipping me all these movies. I mean, I got a stack of about 20 movies that I'm supposed to watch and then vote on. And what the heck, I
 
 [00:44:32] Art Bell:  
 Well, that's a big honor.

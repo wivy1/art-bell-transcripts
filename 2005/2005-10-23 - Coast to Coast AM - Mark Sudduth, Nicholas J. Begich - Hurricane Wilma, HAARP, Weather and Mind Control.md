@@ -686,7 +686,7 @@ Well, yeah. Let's say. Let me put it this way: Is when you start looking at all 
 The temptation to use them would outweigh any good sense.
 
 [01:16:05] Nicholas J. Begich:  
-Yeah, and that's I'm paraphrasing a bit, but you know, the idea of these technologies being utilized. I mean, there's a lot of salivating in military circles about controlling a battle environment. Think about waging a covert war where you either create drought conditions or flooding conditions for sustained periods of time, and the effect on populations, and you know you can see the advantage of being able to do that when you want to wage a war without announcing it. And our government's been fairly well known for that over the last, you know, fifty or sixty years. In any case,
+Yeah, and that's I'm paraphrasing a bit, but you know, the idea of these technologies being utilized. I mean, there's a lot of salivating in military circles about controlling a battle environment. Think about waging a covert war where you either create drought conditions or flooding conditions for sustained periods of time, and the effect on populations, and you know you can see the advantage of being able to do that when you want to wage a war without announcing it. And our government's been fairly well known for that over the last, you know, 50 or 60 years. In any case,
 
 [01:16:37] Art Bell:  
 Well, do we even have do we have any idea of how far we've come? I assume that if there were weather modification technologies that are presently working, we wouldn't say one word about it. So we don't really know how far we've come. There's been this great giant silence about this. We just don't hear about the black projects that are trying to control the weather. So we have no idea how far they've come or haven't. Right?
@@ -908,7 +908,7 @@ Something weird and bad is happening. Then we look at the weather, we look at th
 Yeah,
 
 [01:38:58] Art Bell:  
-And look the last forty or fifty years of polar region change.
+And look the last 40 or 50 years of polar region change.
 
 [01:39:03] Nicholas J. Begich:  
 And I've watched it personally.

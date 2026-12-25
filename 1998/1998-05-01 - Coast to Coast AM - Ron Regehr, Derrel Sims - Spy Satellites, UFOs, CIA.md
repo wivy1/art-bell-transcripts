@@ -1587,7 +1587,7 @@ The individual I related to looked at me. He was white as a sheet when I related
 Yes,
 
 [01:27:26] Derrel Sims:  
-And the chief of security. This guy's boss. We're standing there with about thirty other people, and the chief of security stood up and said, "If anybody ever gets caught near this certain building," and he looks at me and says, "Tampering with those locks, or even if I think, if I think you're near that building, I promise you forty years in prison, and no one will ever know where you're at." I looked at the chief of station, who liked me very well, and had sent a number of my items up to Langley, and noticed that he wasn't smiling at all, and I knew that guy was telling the truth. Last time I did my good turn.
+And the chief of security. This guy's boss. We're standing there with about thirty other people, and the chief of security stood up and said, "If anybody ever gets caught near this certain building," and he looks at me and says, "Tampering with those locks, or even if I think, if I think you're near that building, I promise you 40 years in prison, and no one will ever know where you're at." I looked at the chief of station, who liked me very well, and had sent a number of my items up to Langley, and noticed that he wasn't smiling at all, and I knew that guy was telling the truth. Last time I did my good turn.
 
 [01:28:01] Art Bell:  
 Yeah, how can you guys work for people like this?
@@ -3156,7 +3156,7 @@ Okay, we have those. Those are real, and each one of those tapes takes 15 minute
 Wow.
 
 [03:14:30] Ron Regehr:  
-Now we cut the first five minutes and the last five minutes off the tape. It's overlapped with the next tape and the one before it to make sure we don't miss any data. So that means each tape has five minutes of data we look at.
+Now we cut the first 5 minutes and the last 5 minutes off the tape. It's overlapped with the next tape and the one before it to make sure we don't miss any data. So that means each tape has 5 minutes of data we look at.
 
 [03:14:42] Art Bell:  
 Right.
@@ -3183,7 +3183,7 @@ In other words, we are never told about it. Of course, we know about the Cuban M
 Oh yeah, I. Most of the time, we find out about it from other nations. This is truth.
 
 [03:15:55] Art Bell:  
-Or 60 Minutes does a program on it twenty years after the fact.
+Or 60 Minutes does a program on it 20 years after the fact.
 
 [03:15:59] Ron Regehr:  
 Right, right.

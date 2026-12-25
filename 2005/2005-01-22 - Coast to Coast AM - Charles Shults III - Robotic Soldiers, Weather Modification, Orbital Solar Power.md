@@ -2147,16 +2147,16 @@ Well, it spins around and takes pictures pretty much. It's not no high tech. It'
 Do you have any idea how upset the U.S. government would be to learn that you've done this?
 
 [02:21:50] Caller 11:  
-It doesn't really matter. I mean, they can maybe beam it out or shoot it out of the sky, but it's pretty far away now. It takes eight minutes for my information to get to Earth, so that's just to give you an idea of how far it is.
+It doesn't really matter. I mean, they can maybe beam it out or shoot it out of the sky, but it's pretty far away now. It takes 8 minutes for my information to get to Earth, so that's just to give you an idea of how far it is.
 
 [02:22:01] Art Bell:  
-Eight minutes.
+8 minutes.
 
 [02:22:02] Caller 11:  
 Yeah, it takes quite a while.
 
 [02:22:04] Art Bell:  
-Eight minutes. Well, well, my goodness, at the speed of light, then that puts it out near the sun.
+8 minutes. Well, well, my goodness, at the speed of light, then that puts it out near the sun.
 
 [02:22:08] Caller 11:  
 Yeah, it's pretty far out there. It's not in Earth's orbit or anything like that. It's just floating out there, just spinning around, taking pictures. But what you're saying about the weapons, about there is a very high possibility for weapons in outer space, even amateurs, because I did it. I have a one megawatt. Well, it's not a megawatt. It's like I think 1,000 watts. It's a positioning laser. It's aircraft positioning laser. It shoots at the Earth to you know keep it. I can track onto the earth. You know, whenever I want, so I can beam the information back.
@@ -2168,7 +2168,7 @@ It's not green. It's not green, is it?
 Green? No, it's a red laser.
 
 [02:22:36] Art Bell:  
-It's a good red laser. Okay, well then you're not the guy. Somebody was messing with green lasers. You know, that's quite a story you've got there. All right, you connect with me, sir, by email if you would please. I'd like to pursue this story and perhaps talk to a couple of your buddies. So be sure and email me `artbell@aol.com` or `artbell@mindspring.com`. This sounds like the kind of story that I would wish to pursue. I mean, you never know. You hear these people just laying this stuff on us. Well, I launched a satellite, Art, a hundred pounds, and now it's eight minutes radio time out, which would put it as you know far away as the sun at least, and you just never know. What if he did? East of the Rockies, you're on the air. Hi.
+It's a good red laser. Okay, well then you're not the guy. Somebody was messing with green lasers. You know, that's quite a story you've got there. All right, you connect with me, sir, by email if you would please. I'd like to pursue this story and perhaps talk to a couple of your buddies. So be sure and email me `artbell@aol.com` or `artbell@mindspring.com`. This sounds like the kind of story that I would wish to pursue. I mean, you never know. You hear these people just laying this stuff on us. Well, I launched a satellite, Art, a hundred pounds, and now it's 8 minutes radio time out, which would put it as you know far away as the sun at least, and you just never know. What if he did? East of the Rockies, you're on the air. Hi.
 
 [02:23:22] Caller 12:  
 Yes, sir. Hello. This would be helpful to the shuttle program also. That if

@@ -225,7 +225,7 @@ And why people here in America really have not heard very much about it, you kno
 Right.
 
 [00:17:04] Randolph Winters:  
-But anyway, when I got there, they were fairly open. They were pretty nice to me. I had a good time, but I noticed right away that Billy wouldn't talk to me, and he would avoid me, and I thought, well, that's kind of strange. And then I had heard, you know, that he just wasn't open to visitors anymore. So, being a patient person, and I just started, you know, milking cows and cutting grass and fixing fences during the day. And all the other people there were very kind to me and answered my questions. And I was suddenly given about two thousand pages of Billy's personal notes to start poring over while I was there.
+But anyway, when I got there, they were fairly open. They were pretty nice to me. I had a good time, but I noticed right away that Billy wouldn't talk to me, and he would avoid me, and I thought, well, that's kind of strange. And then I had heard, you know, that he just wasn't open to visitors anymore. So, being a patient person, and I just started, you know, milking cows and cutting grass and fixing fences during the day. And all the other people there were very kind to me and answered my questions. And I was suddenly given about 2,000 pages of Billy's personal notes to start poring over while I was there.
 
 [00:17:44] Art Bell:  
 Yeah. So what you did was almost become native. You turned native, huh?
@@ -441,7 +441,7 @@ but it took a long time, and they see us going through still a few cycles too be
 Do we know- have any way of knowing how far along in that cycle we have come and how far we have to go before they consider us to be civilized by their standards?
 
 [00:37:51] Randolph Winters:  
-I think- well, we might get an answer in that they said they thought it would be three hundred to five hundred years before they would open up any kind of public commerce with us before we might calm down enough where they would be willing to do that.
+I think- well, we might get an answer in that they said they thought it would be 300 to 500 years before they would open up any kind of public commerce with us before we might calm down enough where they would be willing to do that.
 
 [00:38:03] Art Bell:  
 How disappointing!
@@ -495,7 +495,7 @@ You're certainly welcome to. As a matter of fact, because of our last show, I've
 Yes.
 
 [00:42:46] Randolph Winters:  
-And for your audience tonight, anybody who'd like to have a collection of those before we get the tape out, if people want to get these photos, then I'm going to take the ten photos that we've got and a short article about four or five pages about the contacts and how they were taken and make them available to people.
+And for your audience tonight, anybody who'd like to have a collection of those before we get the tape out, if people want to get these photos, then I'm going to take the 10 photos that we've got and a short article about four or five pages about the contacts and how they were taken and make them available to people.
 
 If they want to get a collection of them, they can call my 800 number and for $20, I'll send them a set of photos and an article about them, and that they can get a set of their own photos before we get the tape out.
 

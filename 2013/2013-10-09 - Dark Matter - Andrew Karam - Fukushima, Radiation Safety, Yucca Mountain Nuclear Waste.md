@@ -295,7 +295,7 @@ You know, I-I know that there's always a temptation to let standards slide, and 
 Okay, well let's look at Japan for a second. Now, the Daiichi plant was in an interesting place. Now I don't know what kind of oversight there was there during the, where are we going to put this nuclear plant talks, but obviously they didn't take into account, you know, an earthquake of this the magnitude that they had, and the resulting you know what would happen with the wave, at all because it got destroyed, so, you know, there's a what happened to regulation there.
 
 [00:37:11] Andrew Karam:  
-I'll tell you, I would hate to be in the position of having to design something like that, because, on the one hand, if you design the plant to withstand everything that can possibly happen. Chances are, you know, and just to take one example, say you design the plant for a tsunami that's only likely to happen once every ten thousand years. If the plant lifetime's a hundred years, there's maybe a 1% chance that you'll get a tsunami that size, and a 99% chance that you'll have wasted money. And it's just a tough decision to make.
+I'll tell you, I would hate to be in the position of having to design something like that, because, on the one hand, if you design the plant to withstand everything that can possibly happen. Chances are, you know, and just to take one example, say you design the plant for a tsunami that's only likely to happen once every 10,000 years. If the plant lifetime's a hundred years, there's maybe a 1% chance that you'll get a tsunami that size, and a 99% chance that you'll have wasted money. And it's just a tough decision to make.
 
 [00:37:51] Art Bell:  
 Remember this argument when we get over to the Yucca Mountain talk.

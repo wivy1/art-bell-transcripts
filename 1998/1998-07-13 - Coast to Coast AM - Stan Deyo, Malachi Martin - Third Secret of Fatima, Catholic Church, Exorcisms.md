@@ -603,7 +603,7 @@ There are two responses to that. Are very brief responses. One is the response a
 So it's well underway.
 
 [01:20:33] Malachi Martin:  
-Well underway. That is the response. And remember, the Vatican has you know on Vatican Hill it has about what the figure varies. I'm afraid over one hundred and forty ambassadors from the nations. It is an integral part and has built itself into it over the centuries of the of our international life, and it has its own ambassadors and representatives in over ninety countries, including Russia, including Israel. It has its representative in Beijing, not quite diplomatic status yet. But I will get to that.
+Well underway. That is the response. And remember, the Vatican has you know on Vatican Hill it has about what the figure varies. I'm afraid over one hundred and forty ambassadors from the nations. It is an integral part and has built itself into it over the centuries of the of our international life, and it has its own ambassadors and representatives in over 90 countries, including Russia, including Israel. It has its representative in Beijing, not quite diplomatic status yet. But I will get to that.
 
 [01:21:16] Art Bell:  
 All right, Father Martin. Again, referring to what I read, which you said had partial echoes relevance.
@@ -1161,7 +1161,7 @@ I'm sorry.
 Well, I have quotes here from Roman Catholics themselves that say otherwise.
 
 [01:59:30] Malachi Martin:  
-No, no, no, no, no. The Pope was going right back to Clement, Pope Clement, who knew Peter, and going up to Gregory in the sixth century and onwards. There was always this claim and acknowledged by the Orthodox Greeks and the Russians until the until five hundred years later. But it's the old old quarrel. It's the old old quarrel,
+No, no, no, no, no. The Pope was going right back to Clement, Pope Clement, who knew Peter, and going up to Gregory in the sixth century and onwards. There was always this claim and acknowledged by the Orthodox Greeks and the Russians until the until 500 years later. But it's the old old quarrel. It's the old old quarrel,
 
 [01:59:57] Art Bell:  
 Father. In view of the state of the church and the Vatican and the cardinals and bishops that we now know, when the Lord takes this Pope, what do you expect will occur with regard to succession? The next

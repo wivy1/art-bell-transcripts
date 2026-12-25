@@ -492,7 +492,7 @@ Another one is Voice of the Tiki, which features nothing but Polynesian music-th
 All of these wannabe broadcasters-well, I guess I shouldn't say wannabe-they're doing it are potential targets for the Federal Communications Commission, who really doesn't like that kind of thing, right?
 
 [00:31:16] Harry Helms:  
-Yes, indeed, they are running a major risk. I mean, I think the current thing is ten years imprisonment, possibly ten thousand dollar fine. Although most cases, the FCC simply confiscates their gear and levels a fine of say two or three thousand dollars.
+Yes, indeed, they are running a major risk. I mean, I think the current thing is 10 years imprisonment, possibly ten thousand dollar fine. Although most cases, the FCC simply confiscates their gear and levels a fine of say two or three thousand dollars.
 
 The thing with the FCC is that a lot of these pirates operate sporadically, so that by the time the FCC has found a location for them,
 
@@ -2042,7 +2042,7 @@ I know the culture well.
 He does speak fluent Chinese.
 
 [02:35:06] Edward A. Dames:  
-Okay, so you're talking about right now. That's true. That's true. But right now, China is not yet its own market, but it will be its own market. China is not only the world's market, you know. Soon and right now, it's going to be its own market. Boeing is outsourcing only to China. Boeing is starting to build airliners in China, licensing the Chinese to build aircraft. Soon, the Chinese won't need Boeing to do that. They'll form their, they'll have the technology and the expertise to make their own airliners, and soon they'll be their own market. We're talking about once again a country that makes fifty-year plans, not ten, not twenty, fifty, and right now they're thirty years into a fifty-year plan. So think about that. We're not talking about day to day. Your answer, your answer is a good one. Westerners tend to think day to day.
+Okay, so you're talking about right now. That's true. That's true. But right now, China is not yet its own market, but it will be its own market. China is not only the world's market, you know. Soon and right now, it's going to be its own market. Boeing is outsourcing only to China. Boeing is starting to build airliners in China, licensing the Chinese to build aircraft. Soon, the Chinese won't need Boeing to do that. They'll form their, they'll have the technology and the expertise to make their own airliners, and soon they'll be their own market. We're talking about once again a country that makes fifty-year plans, not ten, not twenty, fifty, and right now they're 30 years into a fifty-year plan. So think about that. We're not talking about day to day. Your answer, your answer is a good one. Westerners tend to think day to day.
 
 [02:35:57] Art Bell:  
 Your answer is a good one, Ed. In other words, right now, yes, they economically are dependent on us to continue the growth process and fulfill this portion of the 50-year plan. At the point they no longer need us, then something else could become true.

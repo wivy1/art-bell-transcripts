@@ -1197,7 +1197,7 @@ Yet.
 Yet, but again, that's speculation. So, in my opinion, it appears that the expansion of the universe, the entire universe, is slowing. It it it accelerated in the past, but the slowing of our space probes is a near Earth verification that probably, on a universal scale, the acceleration is slowing. Now we see the acceleration through the Hubble telescopes, for this reason, we're not seeing the objects; we're seeing the image of those objects, the light, of the light, and the signals coming back could have been generated thousands of years ago at the time of the flood, and due to the expansion of space fabric, would actually have tired or matured into billions of years of time.
 
 [01:43:56] Art Bell:  
-You know, doctor, to to and I and I understand what you're saying, but aren't you required to walk out on a shorter scientific plank than than the evolutionists to get where you need to go to try and prove that you know we've only been here six thousand years. I mean you're on a much shorter plank than they are, really.
+You know, doctor, to to and I and I understand what you're saying, but aren't you required to walk out on a shorter scientific plank than than the evolutionists to get where you need to go to try and prove that you know we've only been here 6,000 years. I mean you're on a much shorter plank than they are, really.
 
 [01:44:20] Carl Edward Baugh:  
 Well, if these were all the data we had, it would be a shorter plank, and you're off into the deep blue. But there is a tremendous body of data. For instance, I published a book, "Against All Odds: Why Do Men Believe Evolution?" You mentioned that at the top of the program.

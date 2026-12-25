@@ -317,7 +317,7 @@ You didn't hear that show?
 No.
 
 [00:36:48] Caller 8 (Henry):  
-Well, he said this. Greg Miller says that the pole shift, which occurs, I research it today, occurs about every 800,000 years of the Earth, you know, and it doesn't happen all at once. It's kind of a gradual thing, you know. You'll get a lot of disturbances, earthquakes, and things. And it said it took about 2,000 years before the poles really to shift. And this supposed science on George Noory's show says that it's going to happen with the next ten to twenty years with certainty, and I thought that was an
+Well, he said this. Greg Miller says that the pole shift, which occurs, I research it today, occurs about every 800,000 years of the Earth, you know, and it doesn't happen all at once. It's kind of a gradual thing, you know. You'll get a lot of disturbances, earthquakes, and things. And it said it took about 2,000 years before the poles really to shift. And this supposed science on George Noory's show says that it's going to happen with the next 10 to 20 years with certainty, and I thought that was an
 
 [00:37:32] Art Bell:  
 Okay. Let me ask you: How did they define the certainty? In other words, how are they sure it's going to occur?
@@ -488,7 +488,7 @@ Well, when it's done, the telescope will extend over about two thirds of a mile 
 350\. 350.
 
 [00:51:49] Seth Shostak:  
-Well, the whole way that you build the way that you build telescopes, radio telescopes, has actually changed in the last ten or fifteen years, simply because electronics has gotten much cheaper.
+Well, the whole way that you build the way that you build telescopes, radio telescopes, has actually changed in the last 10 or 15 years, simply because electronics has gotten much cheaper.
 
 [00:52:03] Art Bell:  
 And boy, it sure has. I remember when I first got into the satellite business long ago, Seth. You could buy a 95 degree or 100 degree LNA at that time for about $1,200. My God, you can go out now and spend about 40 bucks and get a I don't know, fifteen degree LNA, something like that.
@@ -536,7 +536,7 @@ Yeah, well, that's a recommendation of some of the review panels about where to 
 Right.
 
 [00:54:44] Seth Shostak:  
-If you're you know you got a finite number of dollars, and where you're going to spend them. And one serious suggestion is to shut down Arecibo because it costs a few million dollars, and those are tax dollars, by the way. SETI is not tax dollars, but Arecibo really is. To put those tax dollars elsewhere and just shut it down, and I don't know what to do with it. Maybe bronze it or something, put it in the museum. But it's a bigger one, so it's more sensitive, but it's rather slow because you can only point it at one star system at a time, at least the way it is now. So that's why it's taken 10 years to look at fewer than a thousand star systems. The whole point of building a new antenna, such as this Allen Telescope Array, is to speed up the search because, frankly, the people that are doing it are not interested in doing an experiment that might pay off five hundred years from now. I mean, let's find those guys. And so, this thing will be hundreds of times faster, even thousands of times faster. And for me, that means that there's really a good chance we'll succeed in the next two dozen years. In fact, I bet everybody a cup of coffee we'll do that.
+If you're you know you got a finite number of dollars, and where you're going to spend them. And one serious suggestion is to shut down Arecibo because it costs a few million dollars, and those are tax dollars, by the way. SETI is not tax dollars, but Arecibo really is. To put those tax dollars elsewhere and just shut it down, and I don't know what to do with it. Maybe bronze it or something, put it in the museum. But it's a bigger one, so it's more sensitive, but it's rather slow because you can only point it at one star system at a time, at least the way it is now. So that's why it's taken 10 years to look at fewer than a thousand star systems. The whole point of building a new antenna, such as this Allen Telescope Array, is to speed up the search because, frankly, the people that are doing it are not interested in doing an experiment that might pay off 500 years from now. I mean, let's find those guys. And so, this thing will be hundreds of times faster, even thousands of times faster. And for me, that means that there's really a good chance we'll succeed in the next two dozen years. In fact, I bet everybody a cup of coffee we'll do that.
 
 [00:55:48] Art Bell:  
 Really, Seth? I'm curious. Are you looking at light now only, or are we still looking at radio?
@@ -818,7 +818,7 @@ Yeah, 15 seconds, three minutes. It's hardly any difference.
 Right, right. If you consider that somebody on some planet in some far system is looking for a signal, maybe some guy went, "Wow," and you know, three minutes later when they went back to check, it wasn't there.
 
 [01:19:34] Seth Shostak:  
-Well, exactly right. I mean, you've hit on it. What are the chances to begin with that they would get it even the first time if you only broadcast for three minutes? What are the chances somebody's got their antennas aimed in your direction during the right period of time to pick that thing up? Obviously, not very, very great.
+Well, exactly right. I mean, you've hit on it. What are the chances to begin with that they would get it even the first time if you only broadcast for 3 minutes? What are the chances somebody's got their antennas aimed in your direction during the right period of time to pick that thing up? Obviously, not very, very great.
 
 [01:19:52] Art Bell:  
 Well, maybe let's just assume the very best and that somebody did get it. They'd go, wow, and then they'd go back to get it, and it wouldn't be there. And somebody like you would say, "Ha, we're scientists. We don't believe in stuff that just happens once."
@@ -866,7 +866,7 @@ Yeah, in principle, they could. Zeta Reticuli is what thirty-five light years aw
 Right, without two thousand whatever feet of or some giant antenna. In other words, something reasonable. Could they put up a radio telescope the size, let's say, of Arecibo and be getting our television or know that we're transmitting?
 
 [01:22:51] Seth Shostak:  
-No, no. The simple answer to that is that's not quite big enough. Yeah, you need something bigger than Arecibo. But look, we've gone from Marconi to Arecibo in a hundred years. You know, what kind of antenna could we build if we were a hundred years farther along? I mean, I don't begrudge the aliens the possibility of building really big antennas because, after all, it's not so hard to do it if somehow we made that a national priority to build a huge antenna, we could do it. And in fact, the astronomical community is also planning to build something called the Square Kilometer Array, once again demonstrating their singular imagination in naming telescopes. But the Square Kilometer Array will be a square kilometer in size. That's ten times the size of Arecibo, and we're going to build that in the next fifteen years. So, you know, the aliens might have a huge antenna, and then they could maybe pick up our television. Actually, the stronger signals are not television; they're the military radars, but they're you know somewhat less entertaining to listen to.
+No, no. The simple answer to that is that's not quite big enough. Yeah, you need something bigger than Arecibo. But look, we've gone from Marconi to Arecibo in a hundred years. You know, what kind of antenna could we build if we were a hundred years farther along? I mean, I don't begrudge the aliens the possibility of building really big antennas because, after all, it's not so hard to do it if somehow we made that a national priority to build a huge antenna, we could do it. And in fact, the astronomical community is also planning to build something called the Square Kilometer Array, once again demonstrating their singular imagination in naming telescopes. But the Square Kilometer Array will be a square kilometer in size. That's ten times the size of Arecibo, and we're going to build that in the next 15 years. So, you know, the aliens might have a huge antenna, and then they could maybe pick up our television. Actually, the stronger signals are not television; they're the military radars, but they're you know somewhat less entertaining to listen to.
 
 [01:23:54] Art Bell:  
 Indeed. Let me give you question number ten, and you'll see why I was chuckling at this. Question number ten for Seth is: Can you describe, Seth, any examples of compelling evidence that extraterrestrial visitors have visited Earth?
@@ -944,13 +944,13 @@ Yeah, and
 That that doesn't necessarily mean that's what crashed.
 
 [01:28:13] Seth Shostak:  
-Well, that's you know one of the hypotheses that Stan Friedman will tell you is that they switched the stuff, but there were interviews again done by various people who've looked into this and said, "No, that was what the original stuff is." So you're kind of stuck here with they said, he said, she said, kind of an argument, and I think that if you really had something crashing there to begin with, this would be an enormous story, and the idea that the government would cover it up for now - it's what, sixty years this year?
+Well, that's you know one of the hypotheses that Stan Friedman will tell you is that they switched the stuff, but there were interviews again done by various people who've looked into this and said, "No, that was what the original stuff is." So you're kind of stuck here with they said, he said, she said, kind of an argument, and I think that if you really had something crashing there to begin with, this would be an enormous story, and the idea that the government would cover it up for now - it's what, 60 years this year?
 
 [01:28:47] Art Bell:  
 Oh, our government would never cover anything up.
 
 [01:28:49] Seth Shostak:  
-Well, they certainly would, but sixty years for the most interesting science story of all time - I have to say - why are they doing that? And you know, wouldn't you want to put out this material for everybody? You know, all of academia. In any case, you know, you want to throw it out to research labs everywhere. You know, farm it out the way they farm out the moon rocks and have everybody look at it because that's the way you learn something.
+Well, they certainly would, but 60 years for the most interesting science story of all time - I have to say - why are they doing that? And you know, wouldn't you want to put out this material for everybody? You know, all of academia. In any case, you know, you want to throw it out to research labs everywhere. You know, farm it out the way they farm out the moon rocks and have everybody look at it because that's the way you learn something.
 
 [01:29:10] Art Bell:  
 You want to find out about cover up? Try writing about global warming.
@@ -1085,7 +1085,7 @@ So that would mean our TV signals could be fifty or sixty light years out.
 Right.
 
 [01:37:44] Art Bell:  
-Okay, hold it right there, Seth. We're at a break point. From the high desert, I'm Art Bell with Seth Shostak. Fifty to sixty light years out. That means our signals could be that far out. In other words, sixty years of traveling at the speed of light. And I think the first broadcast, probably as noted in the movie Contact, was Hitler. I really do think it was the first. Anyway, we'll be right back.
+Okay, hold it right there, Seth. We're at a break point. From the high desert, I'm Art Bell with Seth Shostak. Fifty to sixty light years out. That means our signals could be that far out. In other words, 60 years of traveling at the speed of light. And I think the first broadcast, probably as noted in the movie Contact, was Hitler. I really do think it was the first. Anyway, we'll be right back.
 
 [01:38:14] Art Bell:  
 Fifty to sixty light years out, our stuff. Seth, that three minute transmission you talked about, the one made from Arecibo, it really wasn't repeated, and there's a reason why it wasn't repeated. If I'm if I remember correctly, there were a group of scientists who got together and said, you know, this might not be such a really spiffy idea because if we send out a specific signal intended to be received by ETs, they might receive it and they might come and investigate. And actually, that is the reason that we didn't continue doing it, isn't it?
@@ -1277,7 +1277,7 @@ Well, the ones that come to mind are the ones made from the space shuttle, where
 Actually, I would probably say that the sightings really took off after we exploded the first atomic bomb, and that's about right.
 
 [01:54:11] Seth Shostak:  
-Well, that's okay too. All right, so that's another two years, right? 1945. So we've had sixty years of this, a little more than sixty years. Add sixty years to 1492, right? So now we're talking about you know 1552, and start asking the North American natives, "Do you think you're being visited by Europeans?" You know, they probably wouldn't be sitting around debating it and arguing the merits of the case. They knew.
+Well, that's okay too. All right, so that's another two years, right? 1945. So we've had sixty years of this, a little more than 60 years. Add sixty years to 1492, right? So now we're talking about you know 1552, and start asking the North American natives, "Do you think you're being visited by Europeans?" You know, they probably wouldn't be sitting around debating it and arguing the merits of the case. They knew.
 
 [01:54:41] Art Bell:  
 No. Although, actually, you can go right back to the Stone Age, and there were some interesting scrawlings, very interesting scrawlings in stone. So, these sightings may have been going on for as long as we're able to record them.

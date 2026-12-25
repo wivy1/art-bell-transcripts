@@ -455,7 +455,7 @@ And of course, then the ARRL got the FCC to propose a docket, which scared every
 Yeah, so did I. I went to the school radio club and participated there. I had a man, a you know a man who helped me out. Actually, a physicist, really nice guy, Paul Weiss in Media, Pennsylvania, was a nuclear physicist, and he took me under his wing and taught me code and taught me theory and taught me physics. Anyway,
 
 [00:54:28] Wayne Green:  
-You know, I went to a high school with ten thousand students, and we had a heck of a radio club. That radio club is gone now. Here's a school with ten thousand students and no radio club.
+You know, I went to a high school with 10,000 students, and we had a heck of a radio club. That radio club is gone now. Here's a school with 10,000 students and no radio club.
 
 [00:54:39] Art Bell:  
 Yep.

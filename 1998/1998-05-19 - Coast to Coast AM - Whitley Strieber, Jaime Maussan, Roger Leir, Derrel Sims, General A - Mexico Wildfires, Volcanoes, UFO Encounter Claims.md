@@ -141,7 +141,7 @@ All right. The other thing that we've got to know about, and we'll get out on th
 We need to talk to you Jaime about hotspots. Tell us about hotspots and what they may mean.
 
 [00:26:43] Jaime Maussan:  
-Yes, we have many hotspots, not just in the volcano, but in different areas. For example, here close to Mexico City, close to a volcano that erupted 2,000 years ago and sent enormous, very big amounts of lava to the lake of Mexico, two thousand years ago, very close to that, we had a hot spot, two hundred centigrade, just three or four weeks ago, and stayed there for almost a month. The people that walked over that point were completely burned. Even dogs and a donkey. We were very concerned because we know in that area there have been produced one hundred new volcanoes in the last one hundred thousand years. Then we have a new volcano every one thousand years, and we haven't had one in two thousand.
+Yes, we have many hotspots, not just in the volcano, but in different areas. For example, here close to Mexico City, close to a volcano that erupted 2,000 years ago and sent enormous, very big amounts of lava to the lake of Mexico, two thousand years ago, very close to that, we had a hot spot, two hundred centigrade, just three or four weeks ago, and stayed there for almost a month. The people that walked over that point were completely burned. Even dogs and a donkey. We were very concerned because we know in that area there have been produced one hundred new volcanoes in the last one hundred thousand years. Then we have a new volcano every 1,000 years, and we haven't had one in two thousand.
 
 [00:27:36] Art Bell:  
 Now Jaime, if I might, I didn't quite understand that. You said two hundred degrees centigrade on the ground. You said that animals and people have been burned.
@@ -492,7 +492,7 @@ Of no consequence. You obviously don't feel that it was of no consequence.
 Oh, obviously not.
 
 [00:59:42] Art Bell:  
-All right. I'll tell you what. Everybody, we're at the bottom of the hour, so I'm going to ask everybody to hold on, and we will be back to you very shortly. We're going to take a break here at the bottom of the hour. You're listening to Derrel Sims, thirty years a ufologist, ex-CIA, you're listening to Doctor Roger Leir, who has removed any number of implants over many years, and himself is a MUFON active member. And you're listening to a general class officer, who are we? We're going to refer to as simply General A. And we're listening to an incident that occurred October 3rd of '96. There is more to it. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+All right. I'll tell you what. Everybody, we're at the bottom of the hour, so I'm going to ask everybody to hold on, and we will be back to you very shortly. We're going to take a break here at the bottom of the hour. You're listening to Derrel Sims, 30 years a ufologist, ex-CIA, you're listening to Doctor Roger Leir, who has removed any number of implants over many years, and himself is a MUFON active member. And you're listening to a general class officer, who are we? We're going to refer to as simply General A. And we're listening to an incident that occurred October 3rd of '96. There is more to it. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [01:01:48] Art Bell:  
 Hi, everybody. Doctor Roger Leir, Derrel Sims, and General A, General Class Officer, which we will call General A, who is disguising his voice, is with us. Back to them in a moment. All right, Galaxy Four, the satellite Galaxy Four is tumbling out of control. About midday today, for some reason, some unknown reason, it lost Earth lock, which means the satellite no longer knows where Earth is. And for some reason, it is spinning in space, just simply spinning in space, and of no use to anybody. It has about 40 million pagers, which are gone now, and many television feeds as well. So something weird is going on. Controllers on the ground do have contact with the satellite, and of course they have hopes of getting it back online. However, as of now, we have lost Galaxy 4, which is a main television satellite. Interesting news, and only part of what is news this night. There's a great deal going on, including the fires in Mexico, due not only to El Nino, but to volcanism as well. As you learned in the first hour of the program. By the way, if you don't get the first hour of the program, give your station a call and ask them to get it. That was a very, very, very important report. Now back to my guests, Dr. Leir and Derrel Sims and General A. Gentlemen, you're all back on the air. So we now have this incident, this whatever it was, that entered our atmosphere or traversed our atmosphere. What can you tell me?
@@ -1035,7 +1035,7 @@ Yep. Well, I have the same attitude, Doctor, about this program. I do it. I'm fa
 How many years have you been on the air?
 
 [02:03:13] Art Bell:  
-I've been on the air for well, doing this current talk show, General, about fourteen years.
+I've been on the air for well, doing this current talk show, General, about 14 years.
 
 [02:03:19] General A:  
 I would say, let's say twenty years ago, you think someone like yourself would get sponsors or stay on the line very long?

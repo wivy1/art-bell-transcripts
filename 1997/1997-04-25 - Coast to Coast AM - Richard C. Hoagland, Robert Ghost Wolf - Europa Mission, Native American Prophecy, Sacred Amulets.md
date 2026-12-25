@@ -593,7 +593,7 @@ In his 1988 Surgeon General's report to Congress on smoking and health, Koop dec
 President Clinton's arguments received a boost from the Senate approval of the Chemical Weapons Treaty that would have been a major setback for him had it been defeated. But experts know the president is likely to be entangled in legal disputes for the next four years. In addition, the Democratic Party is over $14 million in debt. That situation weakens President Clinton as well as Vice President Al Gore, who hopes to succeed him. Connie Lawn, USA Radio News, the White House.
 
 [00:58:03] Dave Michaels:  
-In San Francisco, striking garbage collectors and managers reached a tentative agreement on Friday to end the two-day-old strike for higher wages that caused trash to pile up at homes all across the city. It was the city's first strike by garbage collectors in fifty-seven years. This is USA Radio News.
+In San Francisco, striking garbage collectors and managers reached a tentative agreement on Friday to end the two-day-old strike for higher wages that caused trash to pile up at homes all across the city. It was the city's first strike by garbage collectors in 57 years. This is USA Radio News.
 
 [00:58:54] Dave Michaels:  
 Astronomers are excited over accounts of a new discovery. USA's John Clemens has details.

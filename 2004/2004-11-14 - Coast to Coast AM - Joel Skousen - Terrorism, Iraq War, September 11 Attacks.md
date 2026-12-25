@@ -2068,7 +2068,7 @@ That's correct.
 Uh-huh. And then the proof that it does exist is?
 
 [02:42:01] Joel Skousen:  
-The witness of the service station attendant who said that within six minutes the FBI was there to collect the video, which is another evidence that there was prior knowledge of government. How could they get there and determine there was a video camera within six minutes of the crash?
+The witness of the service station attendant who said that within 6 minutes the FBI was there to collect the video, which is another evidence that there was prior knowledge of government. How could they get there and determine there was a video camera within 6 minutes of the crash?
 
 [02:42:16] Art Bell:  
 And so this was a service station attendant.

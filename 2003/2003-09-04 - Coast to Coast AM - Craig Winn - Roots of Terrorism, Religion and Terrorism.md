@@ -623,7 +623,7 @@ And when I came back and was debriefed by the CIA, they said, " Yes, in fact, we
 That's true.
 
 [01:10:04] Craig Winn:  
-And these terrorists are going to need to be trained, and so we provided the training, we provided the guns, and they used them to kill innocent people. So these guys said that we are part of of what is currently the majority in the the Palestinian controlled areas, but he says we will not be the majority very long because the real crazies are growing very very fast, and there is so much money being thrown at them that they will very soon be the majority, and you Americans are so naive. You know so little about them, and when they become the majority here, which they will very very soon, there'll be nothing anyone can do. Now, when a group of people who have just killed at point blank range with automatic weapons eleven women and children, call another group of people crazy.
+And these terrorists are going to need to be trained, and so we provided the training, we provided the guns, and they used them to kill innocent people. So these guys said that we are part of of what is currently the majority in the the Palestinian controlled areas, but he says we will not be the majority very long because the real crazies are growing very very fast, and there is so much money being thrown at them that they will very soon be the majority, and you Americans are so naive. You know so little about them, and when they become the majority here, which they will very very soon, there'll be nothing anyone can do. Now, when a group of people who have just killed at point blank range with automatic weapons 11 women and children, call another group of people crazy.
 
 [01:10:54] Craig Winn:  
 You got to be worried, and you also have to be worried when your government, the government. You know, I was not there as a representative of America. I was there as an individual, but when still America is my country, I love America. When you're told that your country trained and equipped men who murdered innocent people, it hurts too. By the way, they said that the majority of their funding comes from America as well.
@@ -1004,7 +1004,7 @@ It's directly from the the Fahd family.
 Yeah, but nobody wants to talk about that, do they? I notice that hardly even gets grazed in the press around.
 
 [01:41:36] Craig Winn:  
-You know what's amazing is the twenty eight pages that came out of the the report that we paid for as taxpayers, that was funded by by Congress, on what really happened in nine eleven. The twenty eight pages that explain that it was the Saudis was classified and Americans can't even read it. That's what's on those twenty eight pages.
+You know what's amazing is the 28 pages that came out of the the report that we paid for as taxpayers, that was funded by by Congress, on what really happened in nine eleven. The 28 pages that explain that it was the Saudis was classified and Americans can't even read it. That's what's on those 28 pages.
 
 [01:41:55] Art Bell:  
 Well, then let's see what you're saying about this war. I I never did properly understand the reason for the war because, well, we still don't have the weapons of mass destruction but that aside, you'd have to prove that they intended to use them on us before I would think you'd risk American lives so that couldn't be the reason

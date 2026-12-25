@@ -1256,7 +1256,7 @@ You know, you actually make me feel better because you don't seem to understand 
 Good morning, everybody. My guest is Andrew Gause. Not, he says, an economist, but a currency historian. He's been on 450 radio and television shows talking about the kind of stuff we're talking about this morning. Back now to Andrew Gause. The lines are jammed. My fax machine is going nuts. Everybody has questions. Here's one of them, dear Art. I have a theory for your guest. If the collapse of the American dollar should come, the true currency of the future would be weapons, drugs, information, and electronics-the days of paupers ransoming their gold to the nobility of the kingdom will be lost forever. And he, Steve, figures. Steve, he says at the end, I don't remember any gold in Mad Max.
 
 [02:03:18] Andrew Gause:  
-Yeah, we are a TV economy, that's for sure. I don't see anything even resembling Mad Max, folks. I, you know what I see, Art, you and me on a rocking chair porch twenty years from now, talking about how we would work all day for $100, and our kids down on the ground laughing at us.
+Yeah, we are a TV economy, that's for sure. I don't see anything even resembling Mad Max, folks. I, you know what I see, Art, you and me on a rocking chair porch 20 years from now, talking about how we would work all day for $100, and our kids down on the ground laughing at us.
 
 [02:03:36] Art Bell:  
 Yeah, probably.

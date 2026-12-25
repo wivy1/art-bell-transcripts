@@ -88,7 +88,7 @@ Well, I'm not sure I do either. The pause was while I thought. I'm not sure I un
 Yeah. Well, you know, another thing I don't understand all this publicity about Perot. I mean, this thirty thousand of his supporters of the one point three and three million of his Reform Party members. You know, how does that? How does that equate with being in the debates? I just don't see it.
 
 [00:27:39] Art Bell:  
-I'll tell you. Probably Perot has a better case to be in the debates than does Harry Browne, both are in all fifty states. That's one measure. Another'd be federal matching funds.
+I'll tell you. Probably Perot has a better case to be in the debates than does Harry Browne, both are in all 50 states. That's one measure. Another'd be federal matching funds.
 
 [00:27:52] Caller 1 (Stu):  
 Well, no, no, no. Ross Perot's not in all fifty states.
@@ -229,7 +229,7 @@ Think so?
 Yeah, I think probably Clinton's got a glass chin.
 
 [00:34:17] Caller 3:  
-I think a couple of qualifying things could be if they make it for federal matching funds. Yes. If they're on the ballot in all fifty states, that would seem fair, wouldn't it?
+I think a couple of qualifying things could be if they make it for federal matching funds. Yes. If they're on the ballot in all 50 states, that would seem fair, wouldn't it?
 
 [00:34:29] Art Bell:  
 Yes, it would. Thank you very much for the call. I, you know, I don't know. On the ballot in all states would seem to be one good criterion. Federal matching funds. Ah, maybe. Why not just on the ballot? It seems to me, if you're on the ballot in all of the states, you have demonstrated sufficiently support to be worthy of being part of the debate. That that's my take, but I don't, I don't think it's going to play, folks. On the first time caller line, you're on the air.
@@ -1000,7 +1000,7 @@ Hysterical.
 All right.
 
 [01:18:05] Caller 15:  
-One comment about the gay marriage. I don't see there anything wrong with if you live thirty years with somebody being able to leave them their social security. At any rate.
+One comment about the gay marriage. I don't see there anything wrong with if you live 30 years with somebody being able to leave them their social security. At any rate.
 
 [01:18:15] Art Bell:  
 Yeah. You

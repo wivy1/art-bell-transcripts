@@ -704,10 +704,10 @@ Oh, God.
 First of all, it's we're talking about dollars that could have any arbitrary value at some future time as a result of inflation or deflation.
 
 [01:16:37] Art Bell:  
-Taking in mind, all right, I'll make it even harder for you. Then taking in mind the normal economic cycles that history has presented us with, and then projecting ten or twenty years, surely you can come up with some kind of guesstimate.
+Taking in mind, all right, I'll make it even harder for you. Then taking in mind the normal economic cycles that history has presented us with, and then projecting 10 or 20 years, surely you can come up with some kind of guesstimate.
 
 [01:16:53] Richard Heinberg:  
-Yeah, well, certainly within twenty years we'll be seeing oil prices astronomically higher than they are today. The equivalent of $100-a-barrel oil is certainly likely before 2020, perhaps.
+Yeah, well, certainly within 20 years we'll be seeing oil prices astronomically higher than they are today. The equivalent of $100-a-barrel oil is certainly likely before 2020, perhaps.
 
 [01:17:07] Art Bell:  
 Which would okay? Let's say a barrel of oil cost $100. That what would that make the pump price?

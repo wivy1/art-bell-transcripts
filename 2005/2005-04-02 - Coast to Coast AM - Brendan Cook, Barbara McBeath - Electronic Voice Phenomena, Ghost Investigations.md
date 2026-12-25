@@ -370,7 +370,7 @@ Good morning. I think I've had you two on now. Are you keeping count?
 Actually, we just talked about this the other day. I want to say it's close to twenty shows now.
 
 [00:48:39] Art Bell:  
-Twenty shows. a caller called in the first hour and said, "Hey, Art, why do you, why do you believe so much in what these two are doing?" And it's really more than two of you. The GIS is made up of how many? It's a pretty small group, right?
+20 shows. a caller called in the first hour and said, "Hey, Art, why do you, why do you believe so much in what these two are doing?" And it's really more than two of you. The GIS is made up of how many? It's a pretty small group, right?
 
 [00:48:56] Barbara McBeath:  
 Five of us.
@@ -1471,7 +1471,7 @@ This one is easily the oddest recording that we have ever recorded, even ever he
 Why?
 
 [01:54:35] Brendan Cook:  
-The length of it, for one. It's almost two minutes long.
+The length of it, for one. It's almost 2 minutes long.
 
 [01:54:40] Art Bell:  
 Oh my goodness!

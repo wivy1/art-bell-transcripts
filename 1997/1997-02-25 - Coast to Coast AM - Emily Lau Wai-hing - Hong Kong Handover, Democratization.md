@@ -440,7 +440,7 @@ I'm not going to wait. There's no way. I mean, I was in New Zealand yesterday, a
 How about the Hong Kong press now? Very free when I was there. It is no doubt now beginning to chill a little bit. How much change have you noticed in the press there?
 
 [00:54:41] Emily Lau Wai-hing:  
-Oh, quite a bit, quite a bit, and we call it self-censorship, but of course this phenomenon is not just restricted to the press. It's you see there throughout the community, the business people, the professionals, the academics, the religious. I mean, people just don't say anything critical of China in public because they know of you know horrible consequences. So the press, which is very important to us in a free society, is sadly becoming more and more tame. I mean, I can read ten newspapers in less than half an hour because there is not very much to be read.
+Oh, quite a bit, quite a bit, and we call it self-censorship, but of course this phenomenon is not just restricted to the press. It's you see there throughout the community, the business people, the professionals, the academics, the religious. I mean, people just don't say anything critical of China in public because they know of you know horrible consequences. So the press, which is very important to us in a free society, is sadly becoming more and more tame. I mean, I can read 10 newspapers in less than half an hour because there is not very much to be read.
 
 [00:55:22] Art Bell:  
 Oh boy, do you maintain contacts with any remaining dissidents in China?

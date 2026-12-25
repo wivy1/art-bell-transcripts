@@ -923,7 +923,7 @@ Oh, you did.
 Not only externally but internally. I met the people who lived. I was going to say. I even got my pictures made out there. Offer. They even took pictures of the floor.
 
 [01:22:22] John Kirby:  
-Well, you get the feel, Art. He's back there for the first time. Went back to his old house, and it's surprising that after all the years, he did not say anything about it to Jesse Jr. Until that particular call about twenty-five years later.
+Well, you get the feel, Art. He's back there for the first time. Went back to his old house, and it's surprising that after all the years, he did not say anything about it to Jesse Jr. Until that particular call about 25 years later.
 
 [01:22:34] Art Bell:  
 It's even more interesting that he would choose to record it. Why in the world would he record a conversation like that with his son? Well, unless he intended to leave a marker.
@@ -2231,7 +2231,7 @@ Right. And when they left the moon, they had a you know separate module for the 
 I see.
 
 [02:39:51] Caller 17 (Steve):  
-They only had five seconds left of fuel. That's about right, I think.
+They only had 5 seconds left of fuel. That's about right, I think.
 
 [02:39:54] Art Bell:  
 Okay,

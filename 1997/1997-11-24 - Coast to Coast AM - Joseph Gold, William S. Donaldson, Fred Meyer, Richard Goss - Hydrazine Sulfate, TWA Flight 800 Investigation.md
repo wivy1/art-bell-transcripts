@@ -1306,7 +1306,7 @@ Yes, sir.
 Okay. I applaud you, Bill, on the research you've done. It's a great service. It's an amazing story. Three questions real quick. If the CIA and the FBI know this was an attack, does that automatically mean Janet Reno or the president know or are informed of this?
 
 [02:33:09] William S. Donaldson:  
-Well, we're in supposition here, but my personal answer would be, I just can't imagine, knowing the command structure. I know the way it works in the military. If we get attacked in the military anywhere in the world, we have a duty to inform the White House via flash precedence message within five minutes.
+Well, we're in supposition here, but my personal answer would be, I just can't imagine, knowing the command structure. I know the way it works in the military. If we get attacked in the military anywhere in the world, we have a duty to inform the White House via flash precedence message within 5 minutes.
 
 [02:33:34] Caller 5 (Gabriel):  
 And also the Justice Department?

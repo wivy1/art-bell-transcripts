@@ -350,7 +350,7 @@ Well, you had a lot to do with that.
 Well, thank you. I hope so. I hope it helped, and apparently something did it. So, for those who did not hear our first program, just give everybody sort of the one-on-one on your life in the FBI.
 
 [00:49:52] Candice DeLong:  
-Well, I I have been a psychiatric nurse for 10 years, and then when I was in my late twenties, I met an FBI agent, and he suggested that I try to be one. At the time, I didn't even know they took women. This is back in the late seventies, and so I applied and I got in, and I spent the next twenty years doing some pretty exciting and interesting things.
+Well, I I have been a psychiatric nurse for 10 years, and then when I was in my late twenties, I met an FBI agent, and he suggested that I try to be one. At the time, I didn't even know they took women. This is back in the late seventies, and so I applied and I got in, and I spent the next 20 years doing some pretty exciting and interesting things.
 
 [00:50:16] Art Bell:  
 A lot of the movies I've seen about women in the FBI, of course, they they you know they do a lot of comedy on that subject. But the women really have kind of a tough way to go. Was that true when you got in?
@@ -853,7 +853,7 @@ And Mueller did not come up through the FBI; he's been in the prosecutor's seat 
 Candice, we're at the top of the hour. Hold tight. In in the military, that's probably the equivalent of getting a brand new first lieutenant. You know, to take you into a firefight.
 
 [01:27:52] Art Bell:  
-This is a guest you want to listen to, Candice DeLong, with the FBI twenty years now retired and talking. I'm Art Bell. Stay right where you are.
+This is a guest you want to listen to, Candice DeLong, with the FBI 20 years now retired and talking. I'm Art Bell. Stay right where you are.
 
 [01:29:31] Art Bell:  
 Once again, here's Candice DeLong. Candice, we were talking about the sort of management, middle management type people, and you were saying that somebody three years out of the academy could apply to be in, in fact, perhaps even get into middle management. And there were three things you said.
@@ -1023,7 +1023,7 @@ One of the things that that happened there was the bureau, of course, not being 
 Oh, you've got one of the best labs in the world. The reputation says.
 
 [01:42:56] Candice DeLong:  
-Yes, yes. We were getting a lot of information in the early days of the anthrax case. We were talking to PhD bio experts all over the world and getting information from them. We were asking them questions, and they were giving us answers. And we, if we had ten PhDs in a room with thirty years' experience with anthrax, we were getting oftentimes two different opinions: five in one camp and five in the other. So it was a problem in the beginning with wrong information.
+Yes, yes. We were getting a lot of information in the early days of the anthrax case. We were talking to PhD bio experts all over the world and getting information from them. We were asking them questions, and they were giving us answers. And we, if we had ten PhDs in a room with 30 years' experience with anthrax, we were getting oftentimes two different opinions: five in one camp and five in the other. So it was a problem in the beginning with wrong information.
 
 [01:43:30] Art Bell:  
 Outside the FBI lab.
@@ -1508,7 +1508,7 @@ Yes, I think you know it's and well, let's think back the the early days after n
 Yeah, but the other side of the coin is, for example, I've seen lawsuits filed by Middle Eastern appearing people who were not allowed on airliners for whatever reason, you know, were doing a damn thing wrong. They weren't doing anything wrong. They just looked wrong, and and so now their their lawsuits flying.
 
 [02:24:56] Candice DeLong:  
-Totally ridiculous. I heard that too. This is the deal. 100% of the suicide pilots or homicide pilots, whatever you want to call those nineteen men.
+Totally ridiculous. I heard that too. This is the deal. 100% of the suicide pilots or homicide pilots, whatever you want to call those 19 men.
 
 [02:25:08] Art Bell:  
 Yes.

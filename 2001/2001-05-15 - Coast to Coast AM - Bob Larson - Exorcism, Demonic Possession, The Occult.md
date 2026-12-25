@@ -59,7 +59,7 @@ Seems to me that's very much akin to what I would believe that God's created a v
 That's what I said to him. In other words, he can't prove a negative. Of course, he can't prove there isn't a God. And I said, "Well, look, this spot of the brain that you have identified, science has now identified. Why can't that be, in fact, from God?" And well, you know, he can't really deny that. So that's true. How long have you been a reverend?
 
 [00:06:32] Bob Larson:  
-I've been in the ministry more than twenty years, doing radio, television, writing books, traveling, and public speaking. It's only been in the last three plus years, going back to March 12, 1988, that I've actually been doing these public exorcisms that have created so much attention.
+I've been in the ministry more than 20 years, doing radio, television, writing books, traveling, and public speaking. It's only been in the last three plus years, going back to March 12, 1988, that I've actually been doing these public exorcisms that have created so much attention.
 
 [00:06:50] Art Bell:  
 Well, by the way, Matthew Alper has as many or more enemies than you do.

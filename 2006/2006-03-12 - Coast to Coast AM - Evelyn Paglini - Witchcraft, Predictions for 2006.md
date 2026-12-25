@@ -2333,7 +2333,7 @@ There is a possibility, but without talking to you and asking you specific quest
 However, it's an enemy I have in this life that would want to do.
 
 [02:08:48] Evelyn Paglini:  
-What I would like to know is how long has this been occurring? Because if it's only been occurring, let's say for ten years or fifteen years, and not from childhood, then something or someone may have placed it on you.
+What I would like to know is how long has this been occurring? Because if it's only been occurring, let's say for 10 years or 15 years, and not from childhood, then something or someone may have placed it on you.
 
 [02:09:02] Caller 20:  
 It has been about 15 years.

@@ -56,7 +56,7 @@ Day to the minute.
 Really?
 
 [00:06:54] Mark Fuhrman:  
-Oh yeah. I always said that that I would retire at twenty years and twenty seconds. And not because I didn't love the job. I just figured that you know you do your time, you learn something, and then you move to so you have another career in front. I figured I had another twenty years as a
+Oh yeah. I always said that that I would retire at twenty years and twenty seconds. And not because I didn't love the job. I just figured that you know you do your time, you learn something, and then you move to so you have another career in front. I figured I had another 20 years as a
 
 [00:07:14] Art Bell:  
 Sure
@@ -1409,7 +1409,7 @@ How are you? How are you doing living with all this now?
 Oh, I'm fine. I didn't do anything wrong.
 
 [02:39:18] Art Bell:  
-I understand, but I mean, it must be-it's a terribly frustrating end to a career. Knowing what you know, it's terribly frustrating. I mean, you must roll this over a million times, or did all that training of all those twenty years of being able to put something behind you-is that with you now and aiding you now?
+I understand, but I mean, it must be-it's a terribly frustrating end to a career. Knowing what you know, it's terribly frustrating. I mean, you must roll this over a million times, or did all that training of all those 20 years of being able to put something behind you-is that with you now and aiding you now?
 
 [02:39:37] Mark Fuhrman:  
 Well, you know, I'll never be able to put this behind me. But you know what I feel in my heart, and the same thing as Brad Roberts and Ron Phillips feels. You know, we did everything right that day. We gave them everything on a silver platter. What they did with it, they threw it in the garbage. We did nothing wrong, and you know, I wonder how Phil Vannatter feels about the mistakes he made. You know, I'm not somebody to beat somebody to death with something, and I think I would have been kinder and a little more objective with him, and maybe a little more forgiving if he just would have admitted some mistakes.
@@ -1946,7 +1946,7 @@ Well, he called. Bill called his son up in Alaska and said, "Get a hold of Norma
 Right.
 
 [03:38:25] Caller 13:  
-Well, let me tell you, Norman. From what I understand, we heard from his son about a week later, and he has had about a hundred letters, and I don't know how many phone calls from people all over the country calling him saying that this lady's talking about Byrd going to the center of the Earth through a hole in the Antarctica.
+Well, let me tell you, Norman. From what I understand, we heard from his son about a week later, and he has had about 100 letters, and I don't know how many phone calls from people all over the country calling him saying that this lady's talking about Byrd going to the center of the Earth through a hole in the Antarctica.
 
 [03:38:45] Art Bell:  
 Well, now wait a minute. I'm not sure she said the center of the Earth.

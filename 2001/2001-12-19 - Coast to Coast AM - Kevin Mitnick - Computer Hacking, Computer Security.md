@@ -266,7 +266,7 @@ And it was just like, oh my god! And the minute I felt like it went completely t
 Well, I mean, you think about it. Sex is being real close to somebody, right? Yeah. But somebody actually going all the way through you-that's got to be really intimate.
 
 [00:31:35] Caller 4:  
-It was just-I mean, it-it was awesome. Okay, and we've been in here now almost ten years, and unfortunately, Canasta passed away about two years ago.
+It was just-I mean, it-it was awesome. Okay, and we've been in here now almost 10 years, and unfortunately, Canasta passed away about two years ago.
 
 [00:31:47] Art Bell:  
 Your cat.

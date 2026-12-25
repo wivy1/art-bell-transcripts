@@ -55,7 +55,7 @@ No, I've never actually got around to doing that yet, and I don't have the ten g
 All right.
 
 [00:13:52] Nick Redfern:  
-But I like the Dallas area. You know, it's sort of a cool city, and it's got a good you know social scene, and not far away from Austin and San Antonio. So you know, it's sort of central, and yeah, as I said, I've been here fifteen years. Did all the legal immigration stuff, and
+But I like the Dallas area. You know, it's sort of a cool city, and it's got a good you know social scene, and not far away from Austin and San Antonio. So you know, it's sort of central, and yeah, as I said, I've been here 15 years. Did all the legal immigration stuff, and
 
 [00:14:15] Art Bell:  
 Isn't that fun?
@@ -1056,7 +1056,7 @@ Okay. Well, welcome, Nick Redfern's right here.
 An honor to talk to you guys. I was wondering, have children had any contact with the Men in Black, and what was the response to that?
 
 [02:25:34] Nick Redfern:  
-Yeah, there actually are a few cases like that. Most of the ones that I've got where children have been involved, it involves sort of more of the shadow people type ones. This one known as the Hat Man, which looks like a shadowy silhouette wearing an old-style fedora. And I've got probably I would say somewhere in the region of twenty cases from adults, but who had experiences with that type of like the silhouetted MIB when they were children, sort of back in the '50s and '60s. I've got a few cases from you know people like in their late teens and twenties who had experiences like this when they were five or six, but they weren't sort of with you know the case they were you know at home on their own when the parents are out or something they knocked on the door. It was always in sort of like the weird dream-like state where the hat man shadow person sort of manifested in the bedroom. So all the children ones, the ones I've got at least fall into that category.
+Yeah, there actually are a few cases like that. Most of the ones that I've got where children have been involved, it involves sort of more of the shadow people type ones. This one known as the Hat Man, which looks like a shadowy silhouette wearing an old-style fedora. And I've got probably I would say somewhere in the region of 20 cases from adults, but who had experiences with that type of like the silhouetted MIB when they were children, sort of back in the '50s and '60s. I've got a few cases from you know people like in their late teens and twenties who had experiences like this when they were five or six, but they weren't sort of with you know the case they were you know at home on their own when the parents are out or something they knocked on the door. It was always in sort of like the weird dream-like state where the hat man shadow person sort of manifested in the bedroom. So all the children ones, the ones I've got at least fall into that category.
 
 [02:26:37] Caller 19:  
 Thank you so much.

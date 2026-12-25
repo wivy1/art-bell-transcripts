@@ -1361,13 +1361,13 @@ That's right, and it also means that our signal would take a thousand years to g
 Right.
 
 [01:35:22] Seth Shostak:  
-So now two thousand years have gone by, and my personal interest in the project will be somewhat less.
+So now 2,000 years have gone by, and my personal interest in the project will be somewhat less.
 
 [01:35:26] Art Bell:  
 Yes.
 
 [01:35:27] Seth Shostak:  
-And who knows what the funding will be like? So nobody's interested in winning the Nobel Prize two thousand years from now, of course. So that's another reason it's not done. And then there's a third thought, and it's a bit more philosophical. So I don't know how this is going to strike you, but it's that look. We've had radio for roughly a hundred years.
+And who knows what the funding will be like? So nobody's interested in winning the Nobel Prize 2,000 years from now, of course. So that's another reason it's not done. And then there's a third thought, and it's a bit more philosophical. So I don't know how this is going to strike you, but it's that look. We've had radio for roughly a hundred years.
 
 [01:35:48] Art Bell:  
 Yes.
@@ -1715,7 +1715,7 @@ It took a hundred thousand years to get here, so this is kind of old news. But f
 Right.
 
 [01:57:31] Seth Shostak:  
-So, in some sense, the the speed of transmission is not a big concern, except if you want to have a conversation. And if you want to have a conversation, and these guys are say a thousand light years away, you say hello, and then two thousand years you get back. You know, repeat that.
+So, in some sense, the the speed of transmission is not a big concern, except if you want to have a conversation. And if you want to have a conversation, and these guys are say a thousand light years away, you say hello, and then 2,000 years you get back. You know, repeat that.
 
 [01:57:46] Art Bell:  
 Hello there.
@@ -2642,7 +2642,7 @@ Well, yeah, you know there are a lot of galaxies that are kind of qualify as bei
 Right.
 
 [03:04:51] Seth Shostak:  
-And that's probably because there's a giant black hole down there. The evidence from the past oh ten years has suggested that you know maybe the majority of galaxies have these big black holes in the centers. And in fact, that's not so surprising because you know when galaxies are young, they've got lots of stars near the middle. That's where most of the stars are. But you know, some of these stars start running into one another, and pretty soon they build up a big black hole. And those big black holes then sort of eat stuff that's around them. It slowly swallows the gas and dust that might be swirling around down there, and that makes for a very energetic show. It's tremendous fireworks that we can see from literally billions of light years away. So, you know, there's all that. Now that's nature at work, but there are some galaxies. I'm thinking of one that has the prosaic name M82, which looks like it's just blown apart. And
+And that's probably because there's a giant black hole down there. The evidence from the past oh 10 years has suggested that you know maybe the majority of galaxies have these big black holes in the centers. And in fact, that's not so surprising because you know when galaxies are young, they've got lots of stars near the middle. That's where most of the stars are. But you know, some of these stars start running into one another, and pretty soon they build up a big black hole. And those big black holes then sort of eat stuff that's around them. It slowly swallows the gas and dust that might be swirling around down there, and that makes for a very energetic show. It's tremendous fireworks that we can see from literally billions of light years away. So, you know, there's all that. Now that's nature at work, but there are some galaxies. I'm thinking of one that has the prosaic name M82, which looks like it's just blown apart. And
 
 [03:05:46] Art Bell:  
 blown apart.

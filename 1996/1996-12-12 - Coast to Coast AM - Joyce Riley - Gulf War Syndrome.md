@@ -293,7 +293,7 @@ We're having so many deaths in that unit. Why?
 Now, again, does this report suggest whose biologicals killed the Iraqi soldiers.
 
 [00:42:04] Joyce Riley:  
-It states that they were killed by their own. It says disease epidemics overwhelm Iraqi cities. Fifty soldiers were killed by their own biological weapons. Fifty soldiers died from spore-related anthrax spores exposure due to the destruction of one of the microbiological depots in the Baghdad military area that does development and production of biological weapons following bombardment with 2,000 pound bombs from B fifty twos. It goes on and on. It states that it was their weapons. Doesn't make any difference because see.
+It states that they were killed by their own. It says disease epidemics overwhelm Iraqi cities. 50 soldiers were killed by their own biological weapons. 50 soldiers died from spore-related anthrax spores exposure due to the destruction of one of the microbiological depots in the Baghdad military area that does development and production of biological weapons following bombardment with 2,000 pound bombs from B fifty twos. It goes on and on. It states that it was their weapons. Doesn't make any difference because see.
 
 [00:42:35] Art Bell:  
 No, it doesn't.

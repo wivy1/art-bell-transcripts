@@ -434,7 +434,7 @@ Art, simply one of the most extraordinary and charismatic men of the second half
 They sentenced him for two roaches, thirty years.
 
 [00:52:02] Paul Davids:  
-Yeah, the actual initial sentence was ten years, but he didn't follow their dictates, escaped from jail, and the escape compounded the time.
+Yeah, the actual initial sentence was 10 years, but he didn't follow their dictates, escaped from jail, and the escape compounded the time.
 
 [00:52:15] Art Bell:  
 And so he was not what you'd you would imagine. Tim would have been a model prisoner.
@@ -2661,7 +2661,7 @@ Anyway, I am in absolute agreement with you on this McVeigh deal. And you know, 
 You don't have the death penalty in Canada, do you?
 
 [03:14:02] Caller 29 (Larry):  
-No, and there's a case that's well known in the Canadian media of Clifford Olson, who murdered and raped eleven children in the '70s. Every four years, the victims' families are dragged into the courts to make sure that he stays in prison, so they never have a chance to have closure or feel that the account is settled. They have to go through it every four years.
+No, and there's a case that's well known in the Canadian media of Clifford Olson, who murdered and raped 11 children in the '70s. Every four years, the victims' families are dragged into the courts to make sure that he stays in prison, so they never have a chance to have closure or feel that the account is settled. They have to go through it every four years.
 
 [03:14:24] Art Bell:  
 Oh my God!

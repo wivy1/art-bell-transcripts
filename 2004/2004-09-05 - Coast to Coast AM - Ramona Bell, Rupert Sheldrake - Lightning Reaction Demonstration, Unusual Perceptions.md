@@ -100,7 +100,7 @@ Hi, Art. This is Zane from WCCF in Punta Gorda, Florida.
 Yes. Hi.
 
 [00:28:21] Caller 3 (Zane):  
-Hi. Well, I've been I've worked here about ten years. I'm a board operator for about five stations in our chain, and I wanted to tell you a story about Charley, but I just thought I'd let you know that we've had the heavy rain bands from this storm, from Hurricane Frances, have already moved through Punta Gorda, Port Charlotte. I'm looking at the radar now. Looks like Tampa and Sarasota are getting pummeled pretty good with the showers.
+Hi. Well, I've been I've worked here about 10 years. I'm a board operator for about five stations in our chain, and I wanted to tell you a story about Charley, but I just thought I'd let you know that we've had the heavy rain bands from this storm, from Hurricane Frances, have already moved through Punta Gorda, Port Charlotte. I'm looking at the radar now. Looks like Tampa and Sarasota are getting pummeled pretty good with the showers.
 
 [00:28:47] Art Bell:  
 I appreciate the update, and I'm glad that it's beginning to sort of poop out a little bit. Anyway,
@@ -508,7 +508,7 @@ So, thirdly, the only way we can explain a kind of action at a distance in scien
 Right.
 
 [00:58:35] Rupert Sheldrake:  
-He had to start off with a theory of fields, which wasn't yet worked out mathematically. Maxwell worked out the maths of electromagnetic fields twenty years later. Then Einstein showed Maxwell's theory based on the ether was, you know, you didn't need the ether. So he changed it all about another forty or fifty years later. Then we got quantum theory as well. So it took a long time for our existing understanding of fields to build up. And I think that we're dealing here with a field concept that's a much earlier stage of development. So we don't yet have all the mathematics, all the details that we might have.
+He had to start off with a theory of fields, which wasn't yet worked out mathematically. Maxwell worked out the maths of electromagnetic fields 20 years later. Then Einstein showed Maxwell's theory based on the ether was, you know, you didn't need the ether. So he changed it all about another 40 or 50 years later. Then we got quantum theory as well. So it took a long time for our existing understanding of fields to build up. And I think that we're dealing here with a field concept that's a much earlier stage of development. So we don't yet have all the mathematics, all the details that we might have.
 
 [00:59:14] Art Bell:  
 Do you know if there is any serious scientific work being done to try and detect, measure, or quantify in some way these fields? Is there any hard science being done in that kind of area?

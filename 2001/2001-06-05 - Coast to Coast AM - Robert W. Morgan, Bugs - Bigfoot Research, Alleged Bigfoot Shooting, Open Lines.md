@@ -1012,7 +1012,7 @@ Is that right? It's too bad you didn't have a couple of body bags, huh? That wou
 Bugs, what about your two friends? What has their attitude been since?
 
 [01:17:27] Bugs:  
-You know something, we haven't talked in probably, I guess, ten or fifteen years. They both moved away from here. I think they both had kind of the same feeling I did. It was time to back up and go.
+You know something, we haven't talked in probably, I guess, 10 or 15 years. They both moved away from here. I think they both had kind of the same feeling I did. It was time to back up and go.
 
 [01:17:41] Art Bell:  
 Yeah, you might have killed some human or something.

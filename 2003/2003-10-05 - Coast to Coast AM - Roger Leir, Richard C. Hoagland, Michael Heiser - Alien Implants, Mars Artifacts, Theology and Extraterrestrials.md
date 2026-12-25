@@ -1337,7 +1337,7 @@ Well, what you would do is to redo the shuttle into a heavy lift vehicle. You wo
 Yes.
 
 [01:15:56] Richard C. Hoagland:  
-And you go to Mars. And you, if you wanted to do it really, really quick in the next ten years, you'd use Bob Zubrin's Mars Direct idea.
+And you go to Mars. And you, if you wanted to do it really, really quick in the next 10 years, you'd use Bob Zubrin's Mars Direct idea.
 
 [01:16:03] Art Bell:  
 But there are some of these little problems involved. It's what an 18-month trip.
@@ -2677,7 +2677,7 @@ They bill themselves as the smartest magazine on the rack.
 Yes,
 
 [02:39:14] Richard C. Hoagland:  
-Is an article by Paul Davies. Mr. Davies, Doctor Davies, is professor of natural philosophy at the Australian Center for Astrobiology at Macquarie University in Sydney. He's written something like twenty-five books. Anyway, his lead article this month or last month in the Atlantic Monthly was "E.T. and God: Could Earthly Religions Survive the Discovery of Life Elsewhere in the Universe?" And what fascinated me by the article, which of course I carefully saved as part of my arsenal when I go up against Mr. Ross and others.
+Is an article by Paul Davies. Mr. Davies, Doctor Davies, is professor of natural philosophy at the Australian Center for Astrobiology at Macquarie University in Sydney. He's written something like 25 books. Anyway, his lead article this month or last month in the Atlantic Monthly was "E.T. and God: Could Earthly Religions Survive the Discovery of Life Elsewhere in the Universe?" And what fascinated me by the article, which of course I carefully saved as part of my arsenal when I go up against Mr. Ross and others.
 
 [02:39:51] Art Bell:  
 Yes,

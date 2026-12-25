@@ -1369,7 +1369,7 @@ I'll tell you when when you tell me.
 Yeah. Well, you see, I I do I I know about this kind of thing because you know the experiments I've run, and I don't know that I want anything that I've got here tampered with, I understand you want an experiment, but
 
 [01:51:47] Edward A. Dames:  
-Oh no no, it's a it's not an experiment, it's a demonstration in case you needed it, but obviously you don't, because you know my point is that when you gather everybody up in a coherent wave, yeah, you need to do this within three seconds, we—a moment of time for a human being is three seconds. Our bicameral brain processes time, we're bandwidth limited in terms of our perceptions, but we're also temporally limited. We process time in increments of three seconds, a moment of time.
+Oh no no, it's a it's not an experiment, it's a demonstration in case you needed it, but obviously you don't, because you know my point is that when you gather everybody up in a coherent wave, yeah, you need to do this within 3 seconds, we—a moment of time for a human being is 3 seconds. Our bicameral brain processes time, we're bandwidth limited in terms of our perceptions, but we're also temporally limited. We process time in increments of 3 seconds, a moment of time.
 
 [01:52:17] Art Bell:  
 What were you proposing to do to my clock? Let me just ask that.
@@ -1798,7 +1798,7 @@ Oh, I have no idea. We have to investigate. It won't take us long.
 All right. All right. Good. Go go for it. It's another one to put on your list then for the next program. I'm Art Bell. This is Coast to Coast AM.
 
 [02:21:25] Art Bell:  
-The clock in the rear of my studio is now seven seconds, seven seconds faster than the clock in front of me. Man, unintended consequences, Ed. Unintended consequences.
+The clock in the rear of my studio is now 7 seconds, 7 seconds faster than the clock in front of me. Man, unintended consequences, Ed. Unintended consequences.
 
 [02:21:46] Edward A. Dames:  
 Well, sort of. I didn't. I forgot to specify which clock. That's all. Just the clock on the wall. See how specific you have to be. You have to really be precise in this business.

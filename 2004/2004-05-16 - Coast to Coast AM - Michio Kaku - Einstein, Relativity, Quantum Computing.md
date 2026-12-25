@@ -449,7 +449,7 @@ That's correct.
 Okay, and if the mass is already in existence, short of being able to create sudden mass, I'm not sure how you would measure it. How do they plan to do it?
 
 [00:52:11] Michio Kaku:  
-Well, if you were to wiggle the mass, vibrate the mass, you would create waves, waves of gravity emanating in all directions, and these waves, like a fabric, travel at a very definite velocity, and that velocity we think is the speed of light because space is not empty. We think space is like a fabric, a fabric that can flap and bend and stretch, and we think that waves can move along this fabric. Like if the sun were to disappear, if the sun were to disappear right now, it would take you eight minutes to realize that my God, the sun just disappeared.
+Well, if you were to wiggle the mass, vibrate the mass, you would create waves, waves of gravity emanating in all directions, and these waves, like a fabric, travel at a very definite velocity, and that velocity we think is the speed of light because space is not empty. We think space is like a fabric, a fabric that can flap and bend and stretch, and we think that waves can move along this fabric. Like if the sun were to disappear, if the sun were to disappear right now, it would take you 8 minutes to realize that my God, the sun just disappeared.
 
 [00:52:45] Art Bell:  
 Right.
@@ -473,7 +473,7 @@ Oh, yes, right. There are satellites that observe the sun.
 Oh, but wait! No, the signal coming from that satellite would be coming at roughly the same speed, so we wouldn't get any notice at all. That's right. Darn.
 
 [00:53:33] Michio Kaku:  
-Light and gravity both would take eight minutes to arrive at the satellite, and so we would have basically no notice at all.
+Light and gravity both would take 8 minutes to arrive at the satellite, and so we would have basically no notice at all.
 
 [00:53:41] Art Bell:  
 Not even enough time to go, "Oh, damn."
@@ -656,7 +656,7 @@ That's right. The person would actually be moving very slowly because a clock, h
 Got you.
 
 [01:10:30] Michio Kaku:  
-So we can see his clock at any time. At any time, we can even touch his clock and see his clock. It's just that his clock runs slow compared to our clocks. So when he finally comes to rest, when he finally comes to rest, he's way in the future. So that if we send a starship to the nearest star, four light years is what it you know what the distance is normally. It would take four years for a starship to reach Alpha Centauri, but for the star man, for the star person in the rocket ship, it may take him just like a minute, a second, to go to the nearest star. And if we look at him with a telescope, he looks frozen throughout his journey, moving very slowly. So by the time he gets to the nearest star, we measure four years. He says it's only been four seconds.
+So we can see his clock at any time. At any time, we can even touch his clock and see his clock. It's just that his clock runs slow compared to our clocks. So when he finally comes to rest, when he finally comes to rest, he's way in the future. So that if we send a starship to the nearest star, four light years is what it you know what the distance is normally. It would take four years for a starship to reach Alpha Centauri, but for the star man, for the star person in the rocket ship, it may take him just like a minute, a second, to go to the nearest star. And if we look at him with a telescope, he looks frozen throughout his journey, moving very slowly. So by the time he gets to the nearest star, we measure four years. He says it's only been 4 seconds.
 
 [01:11:16] Art Bell:  
 Huh. All right. You said time travel to the past, a very difficult, much more difficult.
@@ -966,7 +966,7 @@ And then you analyze the brain. You see that the brain is slightly changed. The 
 You're saying geniuses are made, not born.
 
 [01:45:12] Michio Kaku:  
-Probably. In other words, Einstein was not a child prodigy. There's no instance where he dazzled his parents with mathematical ability as a child. He was actually kind of a slow learner for much of his early life. But he had the ability to think in terms of simple pictures that grasp the essence of phenomena, and he could stay with these children's questions for like ten years at a time. Like, what is light? What is space? He would stick with these questions for 10 years before he could finally crack them. And so, I personally think that composers, musicians, mathematicians, people involved in abstract thought-that part of the brain is going to be accentuated, just because the brain rewires itself after you learn certain tasks. Now, most of us never do that. Most of us never ask children's questions and then spend ten years trying to answer them.
+Probably. In other words, Einstein was not a child prodigy. There's no instance where he dazzled his parents with mathematical ability as a child. He was actually kind of a slow learner for much of his early life. But he had the ability to think in terms of simple pictures that grasp the essence of phenomena, and he could stay with these children's questions for like 10 years at a time. Like, what is light? What is space? He would stick with these questions for 10 years before he could finally crack them. And so, I personally think that composers, musicians, mathematicians, people involved in abstract thought-that part of the brain is going to be accentuated, just because the brain rewires itself after you learn certain tasks. Now, most of us never do that. Most of us never ask children's questions and then spend 10 years trying to answer them.
 
 [01:46:03] Art Bell:  
 Do we have any idea what in Einstein's life made him what he was?

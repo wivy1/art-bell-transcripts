@@ -742,7 +742,7 @@ Well, not really. We all knew that we were telling the truth. There was no doubt
 And you know, in the movie they made him look like Mr. Friendly, and everybody said he's the best. You'll be happy with this, and all the rest of it.
 
 [00:45:07] Mike Rogers:  
-He today he sort of looks like Mr. Friendly, you know, twenty years later. But back at the time, he looked pretty stern, and he acted real stern, and he was very intimidating. And there was a little conference that went on before they started early in the morning. It was a Monday morning, and he he really had us intimidated pretty bad there, to the point to where after he went to set up the machines for the lie detector tests. Some of the guys, including myself, were feeling just a little bit uncertain. We we were a little bit afraid that just by the way this guy acted and the intimidating manner in which he talked to us there, we were afraid maybe there was some government involvement.
+He today he sort of looks like Mr. Friendly, you know, 20 years later. But back at the time, he looked pretty stern, and he acted real stern, and he was very intimidating. And there was a little conference that went on before they started early in the morning. It was a Monday morning, and he he really had us intimidated pretty bad there, to the point to where after he went to set up the machines for the lie detector tests. Some of the guys, including myself, were feeling just a little bit uncertain. We we were a little bit afraid that just by the way this guy acted and the intimidating manner in which he talked to us there, we were afraid maybe there was some government involvement.
 
 [00:46:02] Art Bell:  
 Oh.

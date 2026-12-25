@@ -664,7 +664,7 @@ And they do it all super secret and don't tell anybody about it. They just do it
 Well, there's that, and then there's of course our insatiable need for energy in whatever form and whatever powers these craft certainly would be in that category.
 
 [01:30:59] Ryan S. Wood:  
-Yes, yes, it would, and that's the whole bugaboo about telling the truth or letting it out because it changes the power structure of the Middle East. It empowers people and African nations. It just changes the power structure and the authority structure. It doesn't happen overnight, but in ten years, it would be dramatically different. And the people that are in power want to keep their authority and power. And it would change, and it would be unpredictable.
+Yes, yes, it would, and that's the whole bugaboo about telling the truth or letting it out because it changes the power structure of the Middle East. It empowers people and African nations. It just changes the power structure and the authority structure. It doesn't happen overnight, but in 10 years, it would be dramatically different. And the people that are in power want to keep their authority and power. And it would change, and it would be unpredictable.
 
 [01:31:34] Art Bell:  
 And then there's this, Ryan. You hear about crashes in various places, Somalia, South America, all over the world, and there's a brief little flurry about them, inevitably in Africa. I can recall several, and then the story just goes away. It just goes away, Ryan.

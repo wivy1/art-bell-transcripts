@@ -999,9 +999,9 @@ That is depressing. And all of these planetary systems that we've seen before ei
 Yes, but we have not yet detected the like. Is it not likely that in many systems there would be Earth-sized planets? Though we've not yet seen them, it's logical we have not yet seen them. We can't see anything that small. But if the big ones are there, shouldn't the small ones be there too?
 
 [01:46:53] Michio Kaku:  
-That's right. We think so. So far, we've only seen abnormal solar systems. If our solar system had a twin in outer space, our telescopes are probably not powerful enough to resolve our own solar system in outer space. So we do think that once we have the space interferometry satellite in orbit in about fifteen years' time, we should have a satellite in orbit that specifically will look for tiny Earth-like planets in outer space, and then we'll have an existential shock on a Saturday night date, looking at the stars with our date, realizing that there are hundreds of twins of the Earth staring at us from outer space. Some of them perhaps with oxygen, some of them with liquid water, and that's what you need to get life off the ground.
+That's right. We think so. So far, we've only seen abnormal solar systems. If our solar system had a twin in outer space, our telescopes are probably not powerful enough to resolve our own solar system in outer space. So we do think that once we have the space interferometry satellite in orbit in about 15 years' time, we should have a satellite in orbit that specifically will look for tiny Earth-like planets in outer space, and then we'll have an existential shock on a Saturday night date, looking at the stars with our date, realizing that there are hundreds of twins of the Earth staring at us from outer space. Some of them perhaps with oxygen, some of them with liquid water, and that's what you need to get life off the ground.
 
-Liquid water - it's the universal solvent. It dissolves chemicals that make DNA possible, and we think that there may be Earth-sized planets out there with liquid water on them that will be detected in about fifteen years' time when we get the space interferometry satellite launched, and that could be a revolution in how we view the universe - not just Jupiter-sized planets, but twins of the Earth, perhaps, in outer space.
+Liquid water - it's the universal solvent. It dissolves chemicals that make DNA possible, and we think that there may be Earth-sized planets out there with liquid water on them that will be detected in about 15 years' time when we get the space interferometry satellite launched, and that could be a revolution in how we view the universe - not just Jupiter-sized planets, but twins of the Earth, perhaps, in outer space.
 
 [01:48:10] Art Bell:  
 Then the calculations of the probability of life, intelligent life, go right through the roof, don't they?
@@ -1157,7 +1157,7 @@ By the way, somebody just noticed and sent me a fax about the fact that the fina
 Now, here comes a question, Professor, from Neil at Topaz Ranch. Art. So here we are, stuck with all our primal instincts inside the bubble foot of some balloon horse that a clown has made for some kid at a circus midway in some circus that's so huge we don't even know it exists. Well, just another reason not to quit smoking, right, Art? In other words, that is certainly one possibility that people like yourself have to consider. And how do you, at times, as you mull these things over, Professor, keep from getting depressed? Okay.
 
 [02:03:33] Michio Kaku:  
-Well, when I open up the newspaper, not only do I see dire warnings of global warming and pollution and the proliferation of nuclear weapons to India and Pakistan, right? I also see the seeds of a Type 1 civilization blossoming before our eyes. What is the internet? The internet is nothing but a Type 1 telephone system. It's the beginning of a telephone system of an emerging Type 1 civilization. There's a Type 1 language emerging before our eyes. It's called English. You can go to any place on the earth and talk to educated people, and we can converse in English as a universal Type 1 language. There's a emerging Type 1 economy coming out of the ground. Look at the European Union. These countries have slaughtered each other for the last 10,000 years, ever since the ice melted over Europe. Right. And now, for the first time in ten thousand years, these peoples have banded together to form a common economic union.
+Well, when I open up the newspaper, not only do I see dire warnings of global warming and pollution and the proliferation of nuclear weapons to India and Pakistan, right? I also see the seeds of a Type 1 civilization blossoming before our eyes. What is the internet? The internet is nothing but a Type 1 telephone system. It's the beginning of a telephone system of an emerging Type 1 civilization. There's a Type 1 language emerging before our eyes. It's called English. You can go to any place on the earth and talk to educated people, and we can converse in English as a universal Type 1 language. There's a emerging Type 1 economy coming out of the ground. Look at the European Union. These countries have slaughtered each other for the last 10,000 years, ever since the ice melted over Europe. Right. And now, for the first time in 10,000 years, these peoples have banded together to form a common economic union.
 
 [02:04:36] Art Bell:  
 Yes,
@@ -1599,7 +1599,7 @@ So it sounds then like you might like to build an oil fire under George's butt.
 [02:43:04] Michio Kaku:  
 That's right, because we have to make the transition away from fossil fuels. We have to go to hybrid electric cars. We have to go more toward renewable sources of energy.
 
-And in twenty years' time, we'll be sitting here, not feeling thankful, and oil prices begin to skyrocket. Now the other question is the microwave background. We talked about quasars. You know, quasars are the farthest objects you can see with a telescope.
+And in 20 years' time, we'll be sitting here, not feeling thankful, and oil prices begin to skyrocket. Now the other question is the microwave background. We talked about quasars. You know, quasars are the farthest objects you can see with a telescope.
 
 [02:43:31] Art Bell:  
 Sure.
@@ -1929,7 +1929,7 @@ That we were seeded.
 Seeded by Mars? Who knows for sure? I keep an open mind about these things. I mean, who knows? We need more data, really. We have to send more robots to Mars.
 
 [03:09:17] Art Bell:  
-Well, I was about to ask you, Dan Goldin recently, head of NASA, said that he now would like to send men to Mars within ten years. How do you feel about that? Too much money?
+Well, I was about to ask you, Dan Goldin recently, head of NASA, said that he now would like to send men to Mars within 10 years. How do you feel about that? Too much money?
 
 [03:09:31] Michio Kaku:  
 It's too much money, and it's too dangerous. You know, when Dan Quayle first proposed that, estimates were $500 billion. That's $500 billion. That's more than the gross domestic product of many nations put together, and it's dangerous.

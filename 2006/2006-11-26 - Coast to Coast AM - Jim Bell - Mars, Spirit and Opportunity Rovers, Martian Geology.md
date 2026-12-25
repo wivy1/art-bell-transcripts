@@ -311,7 +311,7 @@ He would indeed, wouldn't he? Yeah, if you have that belief, then you'd be all o
 So if, and okay, say if we could do that, don't you agree that we indeed would have a superhuman on our hands?
 
 [00:37:52] Art Bell:  
-Yes. Yes, and that's what the whole program. That's what the whole thing yesterday was about: the fact that we are approaching a mating with machines, humans, and machines, and the distinction between human and machine. I think will begin to blur pretty quickly next ten or twenty years. He was right about that.
+Yes. Yes, and that's what the whole program. That's what the whole thing yesterday was about: the fact that we are approaching a mating with machines, humans, and machines, and the distinction between human and machine. I think will begin to blur pretty quickly next 10 or 20 years. He was right about that.
 
 [00:38:12] Caller 5 (Andrew):  
 So, what do you think we would do with the superhumans? And do you think they already exist?

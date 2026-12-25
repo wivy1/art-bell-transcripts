@@ -331,7 +331,7 @@ Yeah, we're pretty far away in terms of raw processing. The brain has about one 
 Yeah, Moore's law. Now, sure, if Moore's law remains in effect, in other words, if Moore, I think Moore himself fairly recently suggested that his own law may break down and may break down pretty soon. What do you know about that?
 
 [00:48:50] Bart Kosko:  
-I think he has quite rightly and cautiously said that, as they say, every ten years, people say that. I have a bet with a colleague that it will go on at least ten more years. And for the last 30 years, I recall people saying it won't last thirty years. But I think you could say it won't last with respect to today's technology. But when you look at the alternatives coming down the pipeline, different kinds of molecular engineering, nano engineering, and even a little farther out, quantum computing. There's lots of alternatives. There's a massive, there's a large, passive patent race, for example, to try to capture that in advance as best they can with modern patent law. So I think that there's a lot of reasons to believe that that will continue at least ten years. I would think twenty or thirty. Some people argue much further than that.
+I think he has quite rightly and cautiously said that, as they say, every 10 years, people say that. I have a bet with a colleague that it will go on at least ten more years. And for the last 30 years, I recall people saying it won't last thirty years. But I think you could say it won't last with respect to today's technology. But when you look at the alternatives coming down the pipeline, different kinds of molecular engineering, nano engineering, and even a little farther out, quantum computing. There's lots of alternatives. There's a massive, there's a large, passive patent race, for example, to try to capture that in advance as best they can with modern patent law. So I think that there's a lot of reasons to believe that that will continue at least ten years. I would think twenty or thirty. Some people argue much further than that.
 
 [00:49:31] Art Bell:  
 For those who don't know what Moore's Law is, explain it.
@@ -349,7 +349,7 @@ Year in and year out. And the thing there, Art, is most of us think more natural
 So you think it can hold for another 10 years?
 
 [00:50:15] Bart Kosko:  
-Oh, I think it'll be far beyond ten years. In fact, if we really cross over properly into nanotechnology and quantum computing in different ways, it could easily become more like doubling every year. But I don't see an end in sight. Frankly, in our lifetimes, I may well be wrong. And if it did, it'd likely just slow down to every three or four years.
+Oh, I think it'll be far beyond 10 years. In fact, if we really cross over properly into nanotechnology and quantum computing in different ways, it could easily become more like doubling every year. But I don't see an end in sight. Frankly, in our lifetimes, I may well be wrong. And if it did, it'd likely just slow down to every three or four years.
 
 [00:50:35] Art Bell:  
 Okay, you're suggesting that to continue or even beat Moore's law, we're going to have to cross over to nanotechnology. How soon will we have to do that?
@@ -373,7 +373,7 @@ That's something a lot of us have looked at. I have a paper to my website of try
 All right, I'd be interested in the following. Most of us have personal computers. I try and stay, you know, pretty much up on the latest. It's very expensive to do so with Moore's law chugging along, but if nanotechnology doesn't develop, and you know it might not. I mean, after all, 30 years ago we were predicting by now we'd have robots in the house serving our every need, and that never came to pass. So, if nanotechnology doesn't develop as you hope, then what? Because it really will stop, won't it? Future you know big jumps in what it'll stop Moore's law.
 
 [00:54:33] Bart Kosko:  
-It'll slow it down. Art, you know we're talking just about the rate at which it doubles. These things always double. In worst case, maybe it's every ten years. And one good thing about that, as people have pointed out, it would give software a chance to catch up and other devices, your computer now is largely hollow; just sits there, unlike what it was 15, 20 years ago. It's because of Moore's law, and it's in effect shrinking, getting smaller and smaller, and that's why you can put more and more computing power in tinier and tinier devices.
+It'll slow it down. Art, you know we're talking just about the rate at which it doubles. These things always double. In worst case, maybe it's every 10 years. And one good thing about that, as people have pointed out, it would give software a chance to catch up and other devices, your computer now is largely hollow; just sits there, unlike what it was 15, 20 years ago. It's because of Moore's law, and it's in effect shrinking, getting smaller and smaller, and that's why you can put more and more computing power in tinier and tinier devices.
 
 [00:55:00] Art Bell:  
 What's going to be the hitch? Even by today's standards, is it the computational speed, or is it the amount of storage, or both?

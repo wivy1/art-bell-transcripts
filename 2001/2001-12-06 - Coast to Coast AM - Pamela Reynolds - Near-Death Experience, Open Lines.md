@@ -659,7 +659,7 @@ Okay. Well, first off, I wanted to ask you about Steven Greer, and I remember th
 No, no, no, no, no, no. Steven Greer has been on tour, and I will surely have him on again soon. I'm sure. Generally, when Steven has something he wants to say, he contacts me. That's the way it works. I don't you know I don't have them on just to have them on. When Steven Greer comes on, sir, he's usually got big time breaking news, and so that's what generally causes me to say let's do a show with Steven Greer. I'm Art Bell. This is Coast to Coast AM. Here's that evil eye look.
 
 [00:42:39] Art Bell:  
-There are some rides you might not wish to take, like one Pam Reynolds took. Pam Reynolds is coming up in a moment. She's a practicing musician, wife, and mother of three, and a member of a very prominent music publishing family. In 1991, she underwent one of the most fantastic surgical procedures ever performed. Dr. Robert F. Spetzler, director of the Barrow Institute for Neurology in Phoenix, Arizona, and his team of daring surgeons clipped an aneurysm in her brain by a process known as, in quotes, "standstill." Her body was cooled to 58 degrees Fahrenheit. Her heart stopped. Most of her blood drained from her body. In short, Pam Reynolds was dead. While in this state, she encountered one of the most remarkable near-death experiences ever documented. Or was it a death experience? Actually, ten years later, hers remains the most scientifically documented case on record. 48 Hours did a story on her. You may have seen that. 48 Hours, though an in-depth magazine show, would never in the world have the sort of time that we have to cover a story of this magnitude. So coming up, that's exactly what we'll do. And now here is Pam Reynolds. Hi, Pam.
+There are some rides you might not wish to take, like one Pam Reynolds took. Pam Reynolds is coming up in a moment. She's a practicing musician, wife, and mother of three, and a member of a very prominent music publishing family. In 1991, she underwent one of the most fantastic surgical procedures ever performed. Dr. Robert F. Spetzler, director of the Barrow Institute for Neurology in Phoenix, Arizona, and his team of daring surgeons clipped an aneurysm in her brain by a process known as, in quotes, "standstill." Her body was cooled to 58 degrees Fahrenheit. Her heart stopped. Most of her blood drained from her body. In short, Pam Reynolds was dead. While in this state, she encountered one of the most remarkable near-death experiences ever documented. Or was it a death experience? Actually, 10 years later, hers remains the most scientifically documented case on record. 48 Hours did a story on her. You may have seen that. 48 Hours, though an in-depth magazine show, would never in the world have the sort of time that we have to cover a story of this magnitude. So coming up, that's exactly what we'll do. And now here is Pam Reynolds. Hi, Pam.
 
 [00:44:11] Pamela Reynolds:  
 Hi, Art.
@@ -809,7 +809,7 @@ Yeah,
 It was just instantaneous, and he told me that this was very serious. Of course, I had no idea what an aneurysm was, and this was in July of 1991, and by August, I was at Barrow Institute having it removed.
 
 [00:47:36] Art Bell:  
-Well, now, now the aneurysm, you said you had headaches, terrible headaches for a decade, ten years,
+Well, now, now the aneurysm, you said you had headaches, terrible headaches for a decade, 10 years,
 
 [00:47:41] Pamela Reynolds:  
 Right?

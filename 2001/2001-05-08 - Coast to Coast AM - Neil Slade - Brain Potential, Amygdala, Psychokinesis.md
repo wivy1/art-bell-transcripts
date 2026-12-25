@@ -788,7 +788,7 @@ And then you see him sort of like take a breath, pull his arm back a little bit,
 Right.
 
 [01:12:39] Neil Slade:  
-The newspaper starts to smoke, and within two seconds, the whole thing bursts into flame, and it's engulfed by flame. And within seconds, the newspaper is completely burnt up. And you see the fire and the smoke. And he stamps it out with his feet.
+The newspaper starts to smoke, and within 2 seconds, the whole thing bursts into flame, and it's engulfed by flame. And within seconds, the newspaper is completely burnt up. And you see the fire and the smoke. And he stamps it out with his feet.
 
 [01:12:58] Art Bell:  
 Yep. Everything you just heard described, folks, is available to be seen on video with audio on my website right now. Go to tonight's program. I think that's what it is up here, right? Tonight's program. Program. It just says Program on the left. Tonight's guest info, and then just simply click on. It says real video right below Neil Slade's name and bio, and then high speed or low speed. If you can get it, get the high speed one. It might take a little longer, but it's much better quality.

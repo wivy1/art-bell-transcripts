@@ -1010,7 +1010,7 @@ Exactly, and the teachers who have been on campus longer than professors are say
 Any specific examples?
 
 [01:09:09] Richard Roeper:  
-Well, the classic, the classic one going around the last ten or fifteen years on on many college campuses from coast to coast is the story of the psychic who goes on the Oprah Winfrey show and predicts that a psycho killer is going to strike a campus on Halloween, and campuses start getting really filled with you know panic because are sending out notices and putting up you know flyers and bulletin boards saying, " Last not you know three days ago on the Oprah show, a psychic came on and said a campus with an H shaped building would have a killer on Halloween Day, and we have an H-shaped building, or we have an A-shaped building, or whatever the case may be. And and actually, last year, I mean, the campus of San Diego State University almost cleared out completely because people were absolutely convinced that this has happened.
+Well, the classic, the classic one going around the last 10 or 15 years on on many college campuses from coast to coast is the story of the psychic who goes on the Oprah Winfrey show and predicts that a psycho killer is going to strike a campus on Halloween, and campuses start getting really filled with you know panic because are sending out notices and putting up you know flyers and bulletin boards saying, " Last not you know three days ago on the Oprah show, a psychic came on and said a campus with an H shaped building would have a killer on Halloween Day, and we have an H-shaped building, or we have an A-shaped building, or whatever the case may be. And and actually, last year, I mean, the campus of San Diego State University almost cleared out completely because people were absolutely convinced that this has happened.
 
 [01:09:59] Art Bell:  
 Really?
@@ -1385,7 +1385,7 @@ I could be in the sequel art.
 Here's one that pull tabs from pop cans are helping buy some kid a kidney. If true, he could have been dead 10 years ago. Should have been.
 
 [01:37:41] Richard Roeper:  
-Yeah, yeah. They've been collecting pull tabs for this kid for the last fifteen or twenty years, and that's another one of those unfortunate ones where people are trying to perform a good deed, and it's like, you know, there ain't anybody out there who wants those pull tabs.
+Yeah, yeah. They've been collecting pull tabs for this kid for the last 15 or 20 years, and that's another one of those unfortunate ones where people are trying to perform a good deed, and it's like, you know, there ain't anybody out there who wants those pull tabs.
 
 [01:37:53] Art Bell:  
 All right, and this one more complex. Just heard this one. Two duck hunters in Minnesota go hunting in the winter on a frozen lake with their new Jeep Cherokee. They are going to use dynamite to blow a hole in the ice and then shoot ducks, which will land in the open water. Yeah. One guy throws the dynamite, but his dog chases after it. The retriever grabs a stick of dynamite, begins running toward the men. Thinking quickly but shaking, the other man shoots the dog, but barely hits it. And the poor scared shot dog runs under the jeep, which is then blown up and sinks along with the killed dog.
@@ -1965,7 +1965,7 @@ Oh, definitely. You can meet some really unique people out there. I mean, this o
 It's amazing. How does this phone number of this phone booth get passed around the world? I suppose the internet, huh?
 
 [02:04:44] Chad Martin:  
-Well, I think it's on the internet now. But before it was passed, I guess it got picked up on the AP service. LA Times reported this little small article on it, and it spread from there. Like one day, I hung up the phone, Art, and I got about twenty-five calls in a row from Scotland. I'm starting asking these people, "Where are you getting this number?"
+Well, I think it's on the internet now. But before it was passed, I guess it got picked up on the AP service. LA Times reported this little small article on it, and it spread from there. Like one day, I hung up the phone, Art, and I got about 25 calls in a row from Scotland. I'm starting asking these people, "Where are you getting this number?"
 
 [02:05:00] Art Bell:  
 Right, right.

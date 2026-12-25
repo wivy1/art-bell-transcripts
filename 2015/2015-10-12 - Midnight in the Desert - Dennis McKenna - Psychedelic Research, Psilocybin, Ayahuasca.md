@@ -105,7 +105,7 @@ You know you want to be in on that, even though half the time he says go away. Y
 And that's what I'm trying to tell my audience. You know, that's what I'm trying to tell the audience. This is not a do drugs show. This is a show that goes to the very center of the questions that we deal with on this program. And there are many paths to finding out what comes next or what is beyond, if anything, beyond the material. And if there are bigger questions in life, I don't know what they are.
 
 [00:17:53] Dennis McKenna:  
-Well, exactly, I don't either. And you know, back in the '60s, when we discovered these substances, these medicines. I thought it was, you know, the most significant discovery I've ever made. And what are we into it all? That was the '60s. So fifty years on, my opinion hasn't really changed. You know, I think that psychedelics are damned interesting and darned interesting. I guess I should say.
+Well, exactly, I don't either. And you know, back in the '60s, when we discovered these substances, these medicines. I thought it was, you know, the most significant discovery I've ever made. And what are we into it all? That was the '60s. So 50 years on, my opinion hasn't really changed. You know, I think that psychedelics are damned interesting and darned interesting. I guess I should say.
 
 [00:18:24] Art Bell:  
 That's fine. No, that's fine. Did you find that you and Terence had a different road or different approach to basically the same thing, or were you always sort of in lockstep?
@@ -392,7 +392,7 @@ All right, hold it.
 Used to be thought that neurons never changed. You got a certain complement, and that was it.
 
 [00:46:13] Art Bell:  
-All right, doctor, hold it there. We've got a break, and I've got a break here, so we'll be right back. Two minutes.
+All right, doctor, hold it there. We've got a break, and I've got a break here, so we'll be right back. 2 minutes.
 
 [00:46:19] Art Bell:  
 So back to it. I did get one quick computer message that I want to pass on. It's Rice from Dunsmuir who says, "You know, I cannot think of a worse idea than putting somebody in an MRI machine while they're tripping." Got a point.
@@ -434,7 +434,7 @@ Well, no, we're not at that stage yet. I mean, the clinical trials are FDA appro
 All right. When you look at the current state of affairs with the war on drugs in America, actually in the world, but certainly in America anyway, what are your comments?
 
 [00:50:55] Dennis McKenna:  
-Well, I think the you know the last. I mean, the war on drugs was really initiated at the end of the '60s, so we're coming on what, you know, forty-five years.
+Well, I think the you know the last. I mean, the war on drugs was really initiated at the end of the '60s, so we're coming on what, you know, 45 years.
 
 [00:51:08] Art Bell:  
 Mm-hmm.

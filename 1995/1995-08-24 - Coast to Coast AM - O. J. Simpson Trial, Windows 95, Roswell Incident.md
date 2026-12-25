@@ -2826,7 +2826,7 @@ Well, well, she might have had something to do with it. And you know what? She's
 Well, I guess I would say that a woman, a conference on women's rights in China, is a joke.
 
 [02:52:52] Caller 39 (Doctor Democrat):  
-I don't know. It's there's going to be about forty thousand women.
+I don't know. It's there's going to be about 40,000 women.
 
 [02:52:56] Art Bell:  
 I understand. Oh, it's a joke, Doc. You know, you go to China and find out for yourself, Doc. There, there are no women's rights in China.

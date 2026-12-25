@@ -620,7 +620,7 @@ Thank you very much.
 All right, Edmund. Gee, you began, I guess, as an investigator, hunting folks down and recovering fortunes. And how long have you spent on that?
 
 [00:43:57] Edmund Pankau:  
-Well, I've really been doing this now more than twenty-five years. I started as many people as a private investigator doing the same thing that everybody else does: is making movies of errant spouses and filming insurance cases.
+Well, I've really been doing this now more than 25 years. I started as many people as a private investigator doing the same thing that everybody else does: is making movies of errant spouses and filming insurance cases.
 
 [00:44:11] Art Bell:  
 Was I right about Brandy? I mean,

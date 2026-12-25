@@ -512,7 +512,7 @@ I agree.
 And that's how they form their opinion of what all of America is like by watching movies, and so, of course, in many cases, it's simply not accurate.
 
 [00:42:07] Edward A. Dames:  
-No, no, but they do form their opinion on what they see, and they do in Ukraine. Unfortunately, now with the advent of television, about ten or fifteen years ago, TV became very popular, and there's a lot. Instead of reading books, they're now plopped in front of the TV. Soon, that will be the internet, of course.
+No, no, but they do form their opinion on what they see, and they do in Ukraine. Unfortunately, now with the advent of television, about 10 or 15 years ago, TV became very popular, and there's a lot. Instead of reading books, they're now plopped in front of the TV. Soon, that will be the internet, of course.
 
 [00:42:24] Art Bell:  
 So you fluently speak Chinese, and you're now you're going to have to go learn Russian.

@@ -2009,7 +2009,7 @@ Hi, Tim.
 Hi, I'm leaning towards believing this. Here's the hurdle I have. I believe the power of suggestion can be a factor in this, and I was wondering, what steps have you taken to bypass it? There be a number of ways you could do that.
 
 [01:46:13] David John Oates:  
-Ah, well, we've done several blind tests. You know, where I will play soundtracks to people without telling them what is there. I also frequently use control phrases. I tell people to hear something that that is not there. But the real test, of course, is when I train student in this, and the student, you know, I'll have thirty students who'll go away and analyze the same tape, and they will come back with identical reversals. Now, if this was imagination or your suggestion, then there's no way that 30 people can analyze the same tape separately and come back with the same trans trans transcript.
+Ah, well, we've done several blind tests. You know, where I will play soundtracks to people without telling them what is there. I also frequently use control phrases. I tell people to hear something that that is not there. But the real test, of course, is when I train student in this, and the student, you know, I'll have 30 students who'll go away and analyze the same tape, and they will come back with identical reversals. Now, if this was imagination or your suggestion, then there's no way that 30 people can analyze the same tape separately and come back with the same trans trans transcript.
 
 [01:46:50] Art Bell:  
 You know, caller, I'm kind of like you. I'm leaning toward believing this.

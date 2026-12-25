@@ -834,7 +834,7 @@ It could happen. I can imagine how it could occur. For example, Iran does get a 
 Welcome back, my friend.
 
 [01:10:36] Art Bell:  
-Thank you, and take care. Now, isn't it? Rush always said it says it doesn't matter where I am as long as I'm here, meaning on the radio. So maybe that's not true because I just I've got I'll bet you I've got two thousand emails from people who are saying now the world is right again. So it's difficult for me to understand, but maybe it disproves that. I I just don't know, or maybe it's just my case. You know, being here in the high desert. Let's go to Carlos in North Hollywood, California, or is it North Hollywood, Florida? Could be either one.
+Thank you, and take care. Now, isn't it? Rush always said it says it doesn't matter where I am as long as I'm here, meaning on the radio. So maybe that's not true because I just I've got I'll bet you I've got 2,000 emails from people who are saying now the world is right again. So it's difficult for me to understand, but maybe it disproves that. I I just don't know, or maybe it's just my case. You know, being here in the high desert. Let's go to Carlos in North Hollywood, California, or is it North Hollywood, Florida? Could be either one.
 
 [01:11:20] Caller 21 (Carlos):  
 Well, actually, NoHo Arts District in California.

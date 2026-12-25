@@ -1151,7 +1151,7 @@ That's possible. It's really tough to. I mean, I think you're right, Art, and I 
 Well, I was going to be kinder and say perhaps the way we regard dolphins. You know, I mean, they're there and they're interesting, but they're not intelligent in quite the same way we are. And I stress that they may be very intelligent, just not in the same way. So a machine might sort of look right past us as completely irrelevant radio signal or no.
 
 [01:15:44] Seth Shostak:  
-Yeah, that's possible. That's certainly possible. That indeed, we're you know a few facts might be gathered just to put in the archive somewhere for any machine that's interested. But that indeed, this is just something that is a very temporary stage. Biology is great for getting things started, but after four million years or four billion years of biology, then you can expect the biology to produce the machines, and after that, things really get interesting. And that may be their attitude.
+Yeah, that's possible. That's certainly possible. That indeed, we're you know a few facts might be gathered just to put in the archive somewhere for any machine that's interested. But that indeed, this is just something that is a very temporary stage. Biology is great for getting things started, but after 4 million years or 4 billion years of biology, then you can expect the biology to produce the machines, and after that, things really get interesting. And that may be their attitude.
 
 [01:16:16] Art Bell:  
 So contact could be a pretty chancy thing, especially if it was fairly near contact, right?

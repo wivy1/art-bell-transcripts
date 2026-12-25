@@ -737,7 +737,7 @@ Jane and I got together when I was diagnosed with cancer 10 years ago. They were
 And
 
 [01:13:39] Russell Targ:  
-Jane said, "Well, from what I see, I don't even think he's sick." So we had this wonderful moment of truth between the spiritual healer looking at the oncologist and the radiologist, who had just told me to get my affairs in order, called my two doctor children to help their old man get ready to die, and this healer says he may not be sick. And of course, it's now ten years later, and I'm fatter and sassier than ever, and seem to be doing okay.
+Jane said, "Well, from what I see, I don't even think he's sick." So we had this wonderful moment of truth between the spiritual healer looking at the oncologist and the radiologist, who had just told me to get my affairs in order, called my two doctor children to help their old man get ready to die, and this healer says he may not be sick. And of course, it's now 10 years later, and I'm fatter and sassier than ever, and seem to be doing okay.
 
 [01:14:12] Art Bell:  
 He may not be sick. That's an interesting statement. He may not be sick.

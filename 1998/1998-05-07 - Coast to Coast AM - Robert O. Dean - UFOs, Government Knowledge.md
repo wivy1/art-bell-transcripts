@@ -833,7 +833,7 @@ Well, that's very thoughtful of you, Art. Thank you. I'm glad that you consider 
 Oh, look! If it happens, Robert, I will definitely run a program, and there will be a tribute to you. Not to worry.
 
 [00:55:15] Robert O. Dean:  
-Listen, my friend, I have no doubt. I hope you will be on the air at least ten years from now.
+Listen, my friend, I have no doubt. I hope you will be on the air at least 10 years from now.
 
 [00:55:20] Art Bell:  
 Well, it may be you doing a tribute to me someday. So just bear that in mind.
@@ -1673,7 +1673,7 @@ I know, I know. You're not a participant in the process, but you are being used,
 I know.
 
 [01:50:33] Robert O. Dean:  
-I know the man, and I have a great respect for him. And what he's been talking about the moon and Mars is right on. Let me tell you, the Defense Department, the military-they all know that Richard Hoagland is right. His little releases in his book on the anomalies of Mars and the Moon is right on, Art. And you allow him to come on, and he speaks, and people listen. And I think you are a part of it, whether you know it or not. And I commend you for your effort, and I wish you much success. And I hope the hell this program stays on for another ten years, because we're not getting the truth out of our government. The stuff is happening, Art, all over the planet. And why is the United States typical media so silent about this?
+I know the man, and I have a great respect for him. And what he's been talking about the moon and Mars is right on. Let me tell you, the Defense Department, the military-they all know that Richard Hoagland is right. His little releases in his book on the anomalies of Mars and the Moon is right on, Art. And you allow him to come on, and he speaks, and people listen. And I think you are a part of it, whether you know it or not. And I commend you for your effort, and I wish you much success. And I hope the hell this program stays on for another 10 years, because we're not getting the truth out of our government. The stuff is happening, Art, all over the planet. And why is the United States typical media so silent about this?
 
 [01:51:20] Art Bell:  
 Well, let me ask you about speculation. I mean, you just talked about the Minuteman site in North Dakota. What occurred there? I know also about what occurred in the Soviet Union.

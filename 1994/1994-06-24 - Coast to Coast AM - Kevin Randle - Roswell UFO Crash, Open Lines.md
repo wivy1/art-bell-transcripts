@@ -46,7 +46,7 @@ I think I have to blame my partner Don Schmitt for that. He's the director of sp
 Right.
 
 [00:05:14] Kevin Randle:  
-And he wanted to bring someone on board who had a military background. I had spent four years in the Army as a helicopter pilot, and then twelve years in the Air Force, both in active duty and the active reserve as an intelligence officer. And he thought that the military background would help me understand the mindset of the people we would be interviewing.
+And he wanted to bring someone on board who had a military background. I had spent four years in the Army as a helicopter pilot, and then 12 years in the Air Force, both in active duty and the active reserve as an intelligence officer. And he thought that the military background would help me understand the mindset of the people we would be interviewing.
 
 So in 1989, we began our search to find out what happened at Roswell, thinking that we would go into into the town, spend three or four days there, find the prosaic answer, and then blow out of town with an answer, and everybody would be happy. Just didn't work that way.
 
@@ -3210,7 +3210,7 @@ And I really don't think that it's dead like you do, because just today, moderat
 Right, but what's dead is what the president said he must have, and that is a hundred percent coverage that can never be taken away. That, believe me, is dead. Now, our president has said, maybe he doesn't mean it, that anything less than that put on his desk will draw his vengeful veto.
 
 [03:14:08] Caller 44 (Kevin):  
-But don't you think they could come up with some agreement that would say, within, say, fifteen years, it's going to be worked in?
+But don't you think they could come up with some agreement that would say, within, say, 15 years, it's going to be worked in?
 
 [03:14:15] Art Bell:  
 Yeah, I think they could.

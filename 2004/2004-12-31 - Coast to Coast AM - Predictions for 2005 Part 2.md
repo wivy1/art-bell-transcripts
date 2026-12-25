@@ -2380,7 +2380,7 @@ Wow, that's something to contemplate. All right, that's quite a prediction. Than
 Okay, thank you.
 
 [02:04:14] Art Bell:  
-All right, that has to do with what's going on with our climate. If you look at photographs of the North Pole, I don't know why I'm laughing. Again, it's one of those things you have to chuckle at. But I talk about it all the time, both at the South Pole and the North Pole, they are melting now. This is a very important thing for those of us here on Earth to make note of the fact that our poles of our planet are melting. This is important. People I know they go, yeah, yeah, right. Global warming, but if you look at pictures of, say, the last I don't know, ten years, even particularly to the north, it'll scare the hell out of you, frankly. International line, you're on the air. Hello.
+All right, that has to do with what's going on with our climate. If you look at photographs of the North Pole, I don't know why I'm laughing. Again, it's one of those things you have to chuckle at. But I talk about it all the time, both at the South Pole and the North Pole, they are melting now. This is a very important thing for those of us here on Earth to make note of the fact that our poles of our planet are melting. This is important. People I know they go, yeah, yeah, right. Global warming, but if you look at pictures of, say, the last I don't know, 10 years, even particularly to the north, it'll scare the hell out of you, frankly. International line, you're on the air. Hello.
 
 [02:05:04] Caller 35:  
 Hi.

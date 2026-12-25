@@ -3028,7 +3028,7 @@ That's that's the model. That's the theory. I don't believe it.
 I tell you what. Your theory is-
 
 [02:44:05] Richard C. Hoagland:  
-Let me let me tell you why I don't believe it. Let's assume we have a time machine. Let's assume we go back only fifty years, and a MiG-21 or a or a F-16 falls out of the sky over the U.S. or Germany.
+Let me let me tell you why I don't believe it. Let's assume we have a time machine. Let's assume we go back only 50 years, and a MiG-21 or a or a F-16 falls out of the sky over the U.S. or Germany.
 
 [02:44:17] Art Bell:  
 Right?

@@ -385,7 +385,7 @@ And what I did the next day, of course, was I wanted to show my mother. And I I 
 Wow, how odd!
 
 [00:35:22] Katharina Wilson:  
-So I thought, well, gee, that's strange. And perhaps from her response, I spent- oh, I'm- and I even try to cover it up today- many, many years, you know, twenty years trying to hide that little scar from people because I was kind of embarrassed for it to be there.
+So I thought, well, gee, that's strange. And perhaps from her response, I spent- oh, I'm- and I even try to cover it up today- many, many years, you know, 20 years trying to hide that little scar from people because I was kind of embarrassed for it to be there.
 
 [00:35:41] Art Bell:  
 Have you ever asked your mom why she reacted that way?
@@ -1541,7 +1541,7 @@ That would bring a person to tears.
 [01:55:13] Katharina Wilson:  
 He was- he broke down. Sure. And I had no idea this person had anything like this. I mean, I don't even recall why I asked him the question, but that's an example.
 
-I mean, and to know that you're missing hours out of your your day can can you know be upsetting. You know, for a lot of people, it's, "Oh gee, that's odd," and they go about doing what they were doing, and maybe twenty years later, it gets upsetting. Then they they for some reason you know they put two and two together. They they remember something they didn't remember before, and they go, "Oh my God, that didn't make sense. Where did those five hours go or two hours?"
+I mean, and to know that you're missing hours out of your your day can can you know be upsetting. You know, for a lot of people, it's, "Oh gee, that's odd," and they go about doing what they were doing, and maybe 20 years later, it gets upsetting. Then they they for some reason you know they put two and two together. They they remember something they didn't remember before, and they go, "Oh my God, that didn't make sense. Where did those five hours go or two hours?"
 
 [01:55:53] Art Bell:  
 Interesting. Interestingly, Katharina, a lot of the best researchers in ufology for years and years researched and looked into sightings. They finally, most of them, became satisfied the sightings were real, the craft really were here. Now they have turned to people like you as the best avenue, they say, of continued research: abductees. Do you agree with that?

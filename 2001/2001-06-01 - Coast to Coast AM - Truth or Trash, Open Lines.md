@@ -3154,7 +3154,7 @@ Nightmare! It never came out. Well, about six years ago, yeah, ten years.
 There's more.
 
 [02:04:35] Caller 70 (Vic):  
-Yeah, about six years ago, I guess probably about fifteen years had passed. I choked in a restaurant. I was eating, and I choked, and a guy gave me Heimlich maneuver, and the ring came out.
+Yeah, about six years ago, I guess probably about 15 years had passed. I choked in a restaurant. I was eating, and I choked, and a guy gave me Heimlich maneuver, and the ring came out.
 
 [02:04:51] Art Bell:  
 Out she popped, right?
@@ -3709,7 +3709,7 @@ I buy that. You know why? I had a friend whose dog swallowed a razor blade, and
 lived.
 
 [02:23:33] Caller 78:  
-Yeah, they sewed the stomach back up, and I had a cat that had a like a kebab got kebab through the stomach, and the vet sewed her back up too, and she lived another seventeen years.
+Yeah, they sewed the stomach back up, and I had a cat that had a like a kebab got kebab through the stomach, and the vet sewed her back up too, and she lived another 17 years.
 
 [02:23:44] Art Bell:  
 Holy mackerel! All right, that's true. Yeah, I hear you. So you're going for truth? All right, one vote each. Hello there, on east of the Rockies line, you're on the air.

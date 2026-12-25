@@ -95,7 +95,7 @@ Oh yeah, yeah, I'm willing to admit that there's a good chance that mankind is a
 Oh, there sure are.
 
 [00:10:28] Roy Spencer:  
-So what? How much is it going to warm in the future? What are we going to be using for fuels in thirty or forty years, with technological process? And even, or progress. But even if we don't have any technological progress that can get us past fossil fuels in the next fifty years, what can we do about it anyway? If you get into the policy and look at alternative fuels and the direction humanity is going, especially to developing parts of the world like India and China, I just don't see any way to keep from having this upward trend in increasing carbon dioxide concentration in the atmosphere.
+So what? How much is it going to warm in the future? What are we going to be using for fuels in 30 or 40 years, with technological process? And even, or progress. But even if we don't have any technological progress that can get us past fossil fuels in the next 50 years, what can we do about it anyway? If you get into the policy and look at alternative fuels and the direction humanity is going, especially to developing parts of the world like India and China, I just don't see any way to keep from having this upward trend in increasing carbon dioxide concentration in the atmosphere.
 
 [00:11:09] Art Bell:  
 I'm afraid I'm with you. I've been to China and took the tour into Shenzhen and then on up into Canton, and this was years ago, Doctor, and it scared the hell out of me. I passed 40 miles of factories on both sides of the road. I mean, it was unbelievable, and that was years ago. So,
@@ -233,7 +233,7 @@ Ooh, that's a tough one. I would say more remotely related than intimately relat
 Uh huh. Well, we all watched this last hurricane season with some horror. Some amazing things happened actually during that hurricane season, and I guess we're about to get into another one. But boy, oh boy, oh boy, I watched some of those hurricanes go from, you know, tropical storms to category five hurricanes in just like, I don't know, a couple of days or yeah, two days. I think I saw one.
 
 [00:25:46] Roy Spencer:  
-Well, that's always happened. You know, they're called rapidening, deepening, deepening cycles and rapid deepening cycles. And you know, the whole time I've been in this business, you know, twenty years or so, twenty five years, that's been happening. I think that one of the things that's lost about this hurricane season is the fact that the National Hurricane Center directors have been warning year after year. It's true for about fifteen or twenty years now that we were in a lull and that we're building up the coastlines. People keep moving to the coast. We, you know, keep building infrastructure there. And one of these days, it's all going to change. And these hurricanes are going to come back. I don't think anybody could have predicted how dramatically they came back.
+Well, that's always happened. You know, they're called rapidening, deepening, deepening cycles and rapid deepening cycles. And you know, the whole time I've been in this business, you know, twenty years or so, twenty five years, that's been happening. I think that one of the things that's lost about this hurricane season is the fact that the National Hurricane Center directors have been warning year after year. It's true for about 15 or 20 years now that we were in a lull and that we're building up the coastlines. People keep moving to the coast. We, you know, keep building infrastructure there. And one of these days, it's all going to change. And these hurricanes are going to come back. I don't think anybody could have predicted how dramatically they came back.
 
 [00:26:30] Art Bell:  
 Is there any way to predict how long the cycle of back, as you put it, will or might remain?
@@ -251,7 +251,7 @@ You're saying if they just went ahead and rebuilt and just repaired the levees a
 Yes, it's more or less my understanding that that's exactly the situation. And of course, they're going to be bulldozing and rebuilding the Ninth Ward and you know most of the city. They're going to just rebuild it, but it's not protected to a point past which it already failed.
 
 [00:28:03] Roy Spencer:  
-Well, let's see. I guess I would say that that if they didn't change the levee system at all, that they may well be safe for another twenty or thirty years, or it may be it gets destroyed again in another one or two years. You don't know, but eventually it's going to happen again. But they've known for years that this was a possibility. In fact, just oh less than a year before this all happened, the Times-Picayune newspaper down there ran a series of articles which were almost like foretelling of the future, because all the things that they warned about, and they talked all the experts and weather and how much New Orleans has sunk and hurricane cycles and stuff, and the stuff they laid out in that series of newspaper articles, you know, of what could happen, you know, sounded like fearmongering. And it's like it, a lot of it happened.
+Well, let's see. I guess I would say that that if they didn't change the levee system at all, that they may well be safe for another 20 or 30 years, or it may be it gets destroyed again in another one or two years. You don't know, but eventually it's going to happen again. But they've known for years that this was a possibility. In fact, just oh less than a year before this all happened, the Times-Picayune newspaper down there ran a series of articles which were almost like foretelling of the future, because all the things that they warned about, and they talked all the experts and weather and how much New Orleans has sunk and hurricane cycles and stuff, and the stuff they laid out in that series of newspaper articles, you know, of what could happen, you know, sounded like fearmongering. And it's like it, a lot of it happened.
 
 [00:28:52] Art Bell:  
 Turned out to be quite prophetic.
@@ -263,7 +263,7 @@ Yeah. Yeah.
 Well, okay. Back. Back now to our climate. Now, the difference between yourself and Dr. Hansen clearly one of the differences is that you think there's not really a whole hell of a lot we can do about it.
 
 [00:29:08] Roy Spencer:  
-Right. On the policy side, I don't think there's much that we can do about it in the next twenty to thirty years.
+Right. On the policy side, I don't think there's much that we can do about it in the next 20 to 30 years.
 
 [00:29:15] Art Bell:  
 All right. Exactly, Doctor. What is that going to mean if you're right, and what will it mean if Doctor Hansen's right?
@@ -272,13 +272,13 @@ All right. Exactly, Doctor. What is that going to mean if you're right, and what
 What will it mean?
 
 [00:29:24] Art Bell:  
-Yes, sir. In other words, in another twenty or thirty years, in what different way, for example, will we be living if you're right, and how differently might we be living if Doctor Hansen's correct?
+Yes, sir. In other words, in another 20 or 30 years, in what different way, for example, will we be living if you're right, and how differently might we be living if Doctor Hansen's correct?
 
 [00:29:36] Roy Spencer:  
-Okay. Well, if I'm right, I think we're going to see some modest warming in the coming decades, and I would hate to say anything beyond a few decades because I don't think we know what energy source we're going to be using in thirty years. But I, I, you know, I would predict modest warming enough that we could, little enough to where mankind is basically going to be able to adapt to it, although there will be negative effects in some areas. You know, a net negative effect in some areas. If Jim Hansen's right, it's going to just keep warming, and you know, in another fifty or sixty years, we're going to have some serious problems coping with the change in climate, with the rising sea levels. You know, it's going to get to the point where some man-made structures along the coasts, the low-lying areas, will have to be abandoned. But you know, this is something that's going to be occurring, even if it does happen over a long period of time.
+Okay. Well, if I'm right, I think we're going to see some modest warming in the coming decades, and I would hate to say anything beyond a few decades because I don't think we know what energy source we're going to be using in 30 years. But I, I, you know, I would predict modest warming enough that we could, little enough to where mankind is basically going to be able to adapt to it, although there will be negative effects in some areas. You know, a net negative effect in some areas. If Jim Hansen's right, it's going to just keep warming, and you know, in another 50 or 60 years, we're going to have some serious problems coping with the change in climate, with the rising sea levels. You know, it's going to get to the point where some man-made structures along the coasts, the low-lying areas, will have to be abandoned. But you know, this is something that's going to be occurring, even if it does happen over a long period of time.
 
 [00:30:39] Art Bell:  
-But not not really. I mean, you know, when you're talking about say, I don't know, forty or fifty years, that seems like a lot of time to a mortal man, because we don't last that long. But in the wider sort of whole Earth type picture, I mean, you think of things happening in tens of thousands, hundreds of thousands, millions of years.
+But not not really. I mean, you know, when you're talking about say, I don't know, 40 or 50 years, that seems like a lot of time to a mortal man, because we don't last that long. But in the wider sort of whole Earth type picture, I mean, you think of things happening in tens of thousands, hundreds of thousands, millions of years.
 
 [00:31:00] Roy Spencer:  
 Oh yeah, there's no question that if this were to happen, if this does happen, if Jim Hansen is right, it is happening faster than the Earth has ever let's say the Earth has ever seen it before. I'm pretty skeptical of what we know has happened in the past. I think we have a hard enough time trying to figure out how the heck the climate system works in the last hundred years, let alone figuring out what happened 10,000 years ago based on sediments in some remote part of the Earth.
@@ -392,7 +392,7 @@ Yes. Okay. We're going to break here at the top of the hour, and I'd like to hol
 Okay.
 
 [00:38:32] Art Bell:  
-Good morning. I'm Art Bell for George Noory. Let me quote Dr. Hansen briefly. These models reveal a miserable situation at present, referring to the you know the climate, but a dire one in the years ahead. In his December speech to the Geophysical Union, he noted that carbon dioxide emissions are now quote surging well above end quote the the point where damage to the planet might be limited, speaking to a reporter from the Washington Post, he put it bluntly: "Having raised the Earth's temperature one degree Fahrenheit in the past three years, three decades-I'm sorry-we're facing another increase of four degrees over the next century. That would imply changes" (listen carefully) "that constitute practically a different planet. The technical terms for those changes include drought, famine, pestilence, and flood. It's not something we can adapt to," he continued. "We can't let it go another ten years like this." Does that sound like Dr. Hansen?
+Good morning. I'm Art Bell for George Noory. Let me quote Dr. Hansen briefly. These models reveal a miserable situation at present, referring to the you know the climate, but a dire one in the years ahead. In his December speech to the Geophysical Union, he noted that carbon dioxide emissions are now quote surging well above end quote the the point where damage to the planet might be limited, speaking to a reporter from the Washington Post, he put it bluntly: "Having raised the Earth's temperature one degree Fahrenheit in the past three years, three decades-I'm sorry-we're facing another increase of four degrees over the next century. That would imply changes" (listen carefully) "that constitute practically a different planet. The technical terms for those changes include drought, famine, pestilence, and flood. It's not something we can adapt to," he continued. "We can't let it go another 10 years like this." Does that sound like Dr. Hansen?
 
 [00:39:42] Roy Spencer:  
 Well, it doesn't sound like what he used to sound like, it sounds like the way he sounds these days. Yes.
@@ -407,7 +407,7 @@ Yeah, he's he's on a mission.
 What is it, Doctor Spencer? Do you think that convinced Doctor Hansen that it was this dire?
 
 [00:40:02] Roy Spencer:  
-I think when he finally put together a model explanation that basically highlights carbon dioxide as the prime, if not the only reason, we've warmed in the last fifty to a hundred years. So, as I mentioned before, he's come up with a theoretical explanation, which I think is one possible explanation for the current warmth, and he and then also based on these feedbacks. Remember, we discussed feedbacks.
+I think when he finally put together a model explanation that basically highlights carbon dioxide as the prime, if not the only reason, we've warmed in the last 50 to 100 years. So, as I mentioned before, he's come up with a theoretical explanation, which I think is one possible explanation for the current warmth, and he and then also based on these feedbacks. Remember, we discussed feedbacks.
 
 [00:40:38] Art Bell:  
 Of course,
@@ -758,7 +758,7 @@ Yeah, sure. Huh? Absolutely, yes. Just whisper it in my ear.
 Oh.
 
 [01:07:44] Roy Spencer:  
-No, I no, I I have definite feelings about policy, and that is, let's see if I can put it in a nutshell. In order to solve this energy problem, to where we have energy sources that don't produce a lot of carbon dioxide, it is going to take research and development. It is going to take technological advancement. Which countries of the world can afford that? It's the countries that have built enough wealth to where we can invest the money into that. Now, my feeling of current legislation about restricting CO2 production; those things are going to hardly put a dent in the problem, but they are going to hurt the economies and therefore hurt our ability to do research and development to find the to finally solve these problems about how we're going to solve our energy needs in the next fifty to a hundred years.
+No, I no, I I have definite feelings about policy, and that is, let's see if I can put it in a nutshell. In order to solve this energy problem, to where we have energy sources that don't produce a lot of carbon dioxide, it is going to take research and development. It is going to take technological advancement. Which countries of the world can afford that? It's the countries that have built enough wealth to where we can invest the money into that. Now, my feeling of current legislation about restricting CO2 production; those things are going to hardly put a dent in the problem, but they are going to hurt the economies and therefore hurt our ability to do research and development to find the to finally solve these problems about how we're going to solve our energy needs in the next 50 to 100 years.
 
 [01:08:42] Art Bell:  
 Isn't that though kind of a negative feedback situation? In other words, that the size of the problem is so gigantic that, from your point of view, what we're doing right now is just virtually insignificant in moving towards solving it. So we aren't

@@ -1070,7 +1070,7 @@ Hi. I'm calling to find out if there's any way to convert some of the nuclear wa
 Well, we're not going to use nuclear waste to run cars, but we are with cold fusion now. With the new processes that have been discovered as a result of it, we're going to be able to very cheaply, as the years emerge here, reduce and eliminate nuclear waste. We're going to be able to change it into very benign forms. This is completely heretical. Radioactivity is not supposed to change by anything you do to it with, say, temperature or electricity.
 
 [01:57:15] Art Bell:  
-It has a specific decay period, which is horrendously long. We can barely plan forty years in the future, much less tens of thousands of years, right? And they're telling us we're going to have to safely store this crap for tens of thousands of years next to me. No, thank you.
+It has a specific decay period, which is horrendously long. We can barely plan 40 years in the future, much less tens of thousands of years, right? And they're telling us we're going to have to safely store this crap for tens of thousands of years next to me. No, thank you.
 
 [01:57:34] Eugene Mallove:  
 My feeling is this: I think that the revolution against what happened to cold fusion, the final political awareness that something must be done to re-investigate the Department of Energy and let heads roll at the Department of Energy, it may come from this nuclear waste issue. Because let's face it, folks in Nevada do not want this nuclear waste dump dumped in their neighborhood.

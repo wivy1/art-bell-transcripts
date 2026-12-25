@@ -530,7 +530,7 @@ It looks like he's saying, "I got it, I got it." Now the article inside says tha
 Well, I know. But is Dan saying he's going? We're going.
 
 [00:32:09] Richard C. Hoagland:  
-Well, no, they haven't said that. Remember, he said on CNN a couple weeks ago that within like ten years.
+Well, no, they haven't said that. Remember, he said on CNN a couple weeks ago that within like 10 years.
 
 [00:32:14] Art Bell:  
 Yes, yes.

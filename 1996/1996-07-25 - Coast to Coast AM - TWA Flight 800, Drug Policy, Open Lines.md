@@ -2079,7 +2079,7 @@ I agree with that,
 But the two major candidates won't even talk about it.
 
 [01:58:45] Caller 29 (Josie):  
-Yes, but we haven't had a legislature and a president of the same party to get rid of this forty years of liberalism, and until we do or have a veto-proof Congress, we're not going to make as much headway as we like on that balancing. Yeah, I don't
+Yes, but we haven't had a legislature and a president of the same party to get rid of this 40 years of liberalism, and until we do or have a veto-proof Congress, we're not going to make as much headway as we like on that balancing. Yeah, I don't
 
 [01:59:01] Art Bell:  
 Disagree with you.

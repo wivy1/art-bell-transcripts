@@ -674,7 +674,7 @@ No.
 A doctor would have. Well, let's see. The kind of medicine you practice. What kind of patients do you have generally?
 
 [00:52:58] Walter Semkiw:  
-Well, I do work-related medicine, and for most of my career, eleven years, I was a medical director for an oil company, Unocal 76, and in that capacity, I supervised medical issues for people working at refineries, offshore oil platforms, pipeline workers, tanker truck drivers, that sort of thing.
+Well, I do work-related medicine, and for most of my career, 11 years, I was a medical director for an oil company, Unocal 76, and in that capacity, I supervised medical issues for people working at refineries, offshore oil platforms, pipeline workers, tanker truck drivers, that sort of thing.
 
 [00:53:21] Art Bell:  
 Sure. I have talked to a lot of emergency room physicians and other, you know, crisis-type medical people, and they have some pretty wild stories to tell about when people pass away. I've heard things that would curl your hair. I've heard from relatives who have this one will really get you. It's got me, you know, in the room with the monitoring equipment running and all the rest of it. They knew this person was about to pass away, and the relative was there, and she threw her arms, literally hugged the person who was about to pass away, and at the moment they were hugging, the person passed away, and she felt, she actually, fully claimed she felt this person's spirit move through her body. Do you hear stories of this kind in the medical world?
@@ -1624,7 +1624,7 @@ Yeah, it's an ongoing in a way. It's an ongoing thing, and you know one thing we
 Yes,
 
 [02:19:52] Walter Semkiw:  
-Is they were written at the time you know about sixty years after, you know the crucifixion of Christ, and basically at that time, the Christian Church was being persecuted by the Romans, and basically these writings were, you know when they were talking about, you know all this evil stuff, they were they were talking about the Romans, and they were expecting or hoping that there would be like the you know second coming to, kind of free, the the early Christians from the persecution from the Romans, you know. And so I think it's kind of, you know, Christ was never kind of a guy to really come and rule the earth, you know. He was more into love, and so I think all that stuff is a little bit misinterpreted.
+Is they were written at the time you know about 60 years after, you know the crucifixion of Christ, and basically at that time, the Christian Church was being persecuted by the Romans, and basically these writings were, you know when they were talking about, you know all this evil stuff, they were they were talking about the Romans, and they were expecting or hoping that there would be like the you know second coming to, kind of free, the the early Christians from the persecution from the Romans, you know. And so I think it's kind of, you know, Christ was never kind of a guy to really come and rule the earth, you know. He was more into love, and so I think all that stuff is a little bit misinterpreted.
 
 [02:20:43] Art Bell:  
 All right, Wildcard Line, you're on the air with Doctor Walter Semkiw. Hi,

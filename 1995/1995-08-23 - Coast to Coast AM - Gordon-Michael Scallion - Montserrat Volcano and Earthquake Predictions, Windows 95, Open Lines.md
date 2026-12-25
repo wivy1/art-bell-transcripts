@@ -2633,7 +2633,7 @@ I'm not jumping in on this one. I'm not going to do it.
 It's just it's just so funny because everybody's going like, oh, Windows 95, it's wonderful. It's so easy. That's the way Macintosh is built up. It's amazing.
 
 [03:09:12] Art Bell:  
-Sir, really amazing, sir. All right, all right, fine. All right, I'll tell you, I'll tell you that I think Macintoshes are going to be full of dust in garages all over America over the next ten years, and it's going. It's going to IBM.
+Sir, really amazing, sir. All right, all right, fine. All right, I'll tell you, I'll tell you that I think Macintoshes are going to be full of dust in garages all over America over the next 10 years, and it's going. It's going to IBM.
 
 [03:09:28] Caller 44:  
 Not with the PowerPCs.

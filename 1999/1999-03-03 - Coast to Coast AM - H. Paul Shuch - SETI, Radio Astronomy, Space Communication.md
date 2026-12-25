@@ -1699,7 +1699,7 @@ It rules out for us satellite interference because two widely separated stations
 That's right.
 
 [02:22:15] H. Paul Shuch:  
-And now, so let's assume that right now our systems are range limited, and that range limitation is partly because of our computers. Let's say right now we can only see out to a hundred light years, and I'm just pulling that number out of my hat. But if we can only right now see signals out to a hundred light years, ten years from now, if present trends continue, our computers will be about a thousand times more powerful than they are today. If range is directly related to computer horsepower, then ten years from now, instead of seeing a hundred light years, we should be able to see a hundred thousand light years, and Art, that's the diameter of the Milky Way galaxy.
+And now, so let's assume that right now our systems are range limited, and that range limitation is partly because of our computers. Let's say right now we can only see out to a hundred light years, and I'm just pulling that number out of my hat. But if we can only right now see signals out to a hundred light years, 10 years from now, if present trends continue, our computers will be about a thousand times more powerful than they are today. If range is directly related to computer horsepower, then 10 years from now, instead of seeing a hundred light years, we should be able to see a hundred thousand light years, and Art, that's the diameter of the Milky Way galaxy.
 
 [02:22:51] Art Bell:  
 Wow! So keeps getting better. So it's a good time to get in on the ground floor.
@@ -2458,7 +2458,7 @@ Well, the Doppler shift would tell us that this is a probe coming toward us and 
 And you're confident that that word would get out to everybody before they, in quotes, got to you?
 
 [03:11:46] H. Paul Shuch:  
-It's more than just me, Art. It's a thousand members all over the world, soon to be five thousand stations.
+It's more than just me, Art. It's 1,000 members all over the world, soon to be 5,000 stations.
 
 [03:11:51] Art Bell:  
 And I hope tonight will help in that regard, Doctor. Hold on a second. We'll be right back from the High Desert. This is Coast to Coast AM.

@@ -980,7 +980,7 @@ Oh, I mean, unbelievably exhilarating. You know, I'm not a scientist. I'm actual
 Yes.
 
 [01:07:29] Jill Heinerth:  
-And so it's wonderful to come back from these sorts of experiences and sit down with the scientists and tell them what we've seen, and we can throw out all kinds of wild, you know, imaginative suppositions, and they're kind of like, "Wow, you know, you can't say that," but ten years later, you'll see papers written on it.
+And so it's wonderful to come back from these sorts of experiences and sit down with the scientists and tell them what we've seen, and we can throw out all kinds of wild, you know, imaginative suppositions, and they're kind of like, "Wow, you know, you can't say that," but 10 years later, you'll see papers written on it.
 
 [01:07:46] Art Bell:  
 Yes, are most of the scientists easy to work with? Because I've noticed that some science people are not tolerant of other folks.

@@ -68,7 +68,7 @@ God bless you. You know, if it's any consolation for those who didn't get out, i
 Right.
 
 [00:12:50] Andrew Gause:  
-So you know, another forty years will take care of everything. I wouldn't worry too much.
+So you know, another 40 years will take care of everything. I wouldn't worry too much.
 
 [00:12:56] Art Bell:  
 Oh, I'm sure that's right. But my argument, see, that's exactly the argument she made to me, and it's a good argument. But my argument back to her was, look, if I think I know this is coming, am I better off getting out now and taking my profits and waiting until there's a 1500 or 2000 point drop or more, and then getting back in, or am I better off having to wait forty years to recoup my losses?
@@ -1424,7 +1424,7 @@ Well, you know, yes and no. The no is if you don't have a lot of debt, then you 
 There you go.
 
 [02:56:54] Don McAlvany:  
-Get creative. And there's there's dozens of books. In one of my special reports I did a year or two ago on moving towards self sufficiency, we listed about fifteen books. It will give you tens of thousands of ideas. So that's the best way to go. Plus, stay out of debt. Get out of debt. If you're out of debt, you may be better off than some people who, on paper today, are millionaires.
+Get creative. And there's there's dozens of books. In one of my special reports I did a year or two ago on moving towards self sufficiency, we listed about 15 books. It will give you tens of thousands of ideas. So that's the best way to go. Plus, stay out of debt. Get out of debt. If you're out of debt, you may be better off than some people who, on paper today, are millionaires.
 
 [02:57:13] Art Bell:  
 All right, east of the Rockies. You're on the air with Don McAlvany. Good morning.

@@ -1276,7 +1276,7 @@ Like an MRI experiment too, kind of like a laboratory. They even verified as far
 What did the MRIs find?
 
 [01:23:13] Garland Landrith:  
-The MRIs found it's even faster. It's they had they knew four seconds before the thing was going to.
+The MRIs found it's even faster. It's they had they knew 4 seconds before the thing was going to.
 
 [01:23:18] Art Bell:  
 In other words, on the MRI, they're seeing some part of the brain becoming light up

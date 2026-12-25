@@ -77,7 +77,7 @@ Oh my God!
 So, I mean, but that was a case of the ozone hole drifting fairly far north, away from Antarctica, and had very low ozone levels and a very high sun.
 
 [00:10:46] Linda Moulton Howe (recording):  
-But your point is that in that condition, a person on the ground gets second-degree burns over their entire body within five minutes.
+But your point is that in that condition, a person on the ground gets second-degree burns over their entire body within 5 minutes.
 
 [00:10:55] Paul Newman (recording):  
 Well, of the exposed parts of the body.
@@ -462,7 +462,7 @@ Well, that's an interesting hypothesis, caller. You know, Linda, it is interesti
 Well, I've often thought that he probably has a very close connection with some of the alphabet soup, and that whatever NASA does is not always transparent, and that there may be a whole other agendas going on. But to this caller, I don't think that there's any reason to think that there's going to be magical answers on Mars. I think that we probably have a tremendous amount of advanced technology right here on this Earth, underground, all over the place, and that there's been some kind of a political decision made that we have to somehow keep the oil industry and the economy going while we keep at bay until the last drop is used up and that dollar is absorbed.
 
 [01:40:41] Art Bell:  
-That forty to forty-five years of oil.
+That 40 to 45 years of oil.
 
 [01:40:43] Linda Moulton Howe:  
 Any, yeah, any neutralizing gravity or other propulsion system, and they may have them now, sort of stacked up like dominoes. That when the fossil fuels get to a certain point and the oil companies have gotten most of the cash, then they will bring out what will seem like the most next logical energy advancement. But I think that they already have the ability that for neutralizing gravity or whatever phrase you want.
@@ -684,7 +684,7 @@ Hey Linda, if they did find Martian worms, nothing more serious than a Martian w
 Everybody would be. I mean, anybody who had any intelligence about this at all, you don't want to be mixing and matching any kind of foreign DNA or life before you know what the consequences would be here or us there. And I think that that is sometimes not stressed enough.
 
 [02:07:09] Art Bell:  
-Well, do you think for one second if we actually mounted a manned mission to Mars, as they're talking about, say in ten years, and they found Martian worms, that they would leave them there and not bring them back?
+Well, do you think for one second if we actually mounted a manned mission to Mars, as they're talking about, say in 10 years, and they found Martian worms, that they would leave them there and not bring them back?
 
 [02:07:23] Linda Moulton Howe:  
 Well, we deal with things like the horrible Ebola virus and all of that stuff, you know, and these labs and all of these sealed containers and all of this stuff now that we're supposed to be able to handle very dangerous things safely. And I'm assuming that whatever they would find on Mars, well, there would be a couple of decisions. Would they build a laboratory of some sort there and start leaving what would be the very first, we'll call it the frontier, the covered wagon group that would go to Mars and stay there to do science once they had found something like that, or would they try to bring them back and have some kind of containers on that first mission that would be able to preserve something that was unknown, and I don't. I'm assuming that NASA has to work all this sort of protocol out by now, but they're not telling us because I don't think they want us to concentrate on life anywhere yet.

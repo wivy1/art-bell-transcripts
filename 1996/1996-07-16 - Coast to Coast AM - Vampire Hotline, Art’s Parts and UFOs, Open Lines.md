@@ -3166,7 +3166,7 @@ You you would think that they would they would find some flashy flashy young guy
 Yeah yeah why do we have Bob Dole
 
 [02:52:29] Caller 42 (Mark):  
-Outside of Washington that doesn't have the the Beltway influence, like Bob Dole has thirty five years in Congress.
+Outside of Washington that doesn't have the the Beltway influence, like Bob Dole has 35 years in Congress.
 
 [02:52:37] Art Bell:  
 Yep.

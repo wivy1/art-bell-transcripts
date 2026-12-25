@@ -485,7 +485,7 @@ All right, back now to Joy Gilbert in Oregon. Joy, I've had a whole spectrum of 
 I take it that is not, would not be your advice.
 
 [00:33:23] Joy Gilbert:  
-Oh, I, I, you know, you can't stop the inevitable flow of creation moving. You know, we, you know, it's going to happen whether you believe it or not. It's going to happen whether you want it to happen or not. I mean, this is a part of what's happening in this dimension. You know, we have this idea that we're all knowing and all controlling and all those kinds of things, and like I said earlier, there's a whole lot going on here on this planet that will be revealed within the next forty years.
+Oh, I, I, you know, you can't stop the inevitable flow of creation moving. You know, we, you know, it's going to happen whether you believe it or not. It's going to happen whether you want it to happen or not. I mean, this is a part of what's happening in this dimension. You know, we have this idea that we're all knowing and all controlling and all those kinds of things, and like I said earlier, there's a whole lot going on here on this planet that will be revealed within the next 40 years.
 
 [00:33:55] Art Bell:  
 What about the sexual aspect of it, Joy? Is there one?

@@ -2089,7 +2089,7 @@ You've more or less touched on my question with your last one, but has there bee
 We literally just covered that. Now, physical injury, I suppose to a lesser degree than we just had a discussion about. Yes, healing. I think he was talking about healing, right?
 
 [02:28:59] Gregg Braden:  
-Yes. The answer is yes. I've seen it myself with my own eyes, so I can speak from direct experience. And I've also in the open literature, well documented cases of healing bone very quickly. And, Art, again, And I'll just invite the listeners to bear in mind. In these four hours, we're just barely touching the surface of information that has vast implications. What I've actually witnessed, Art, is on a TV monitor in front of me, Japanese physicians using traditional Japanese healing techniques that we're talking about right now, and watching in real time in less than three minutes a bladder cancer disappear.
+Yes. The answer is yes. I've seen it myself with my own eyes, so I can speak from direct experience. And I've also in the open literature, well documented cases of healing bone very quickly. And, Art, again, And I'll just invite the listeners to bear in mind. In these four hours, we're just barely touching the surface of information that has vast implications. What I've actually witnessed, Art, is on a TV monitor in front of me, Japanese physicians using traditional Japanese healing techniques that we're talking about right now, and watching in real time in less than 3 minutes a bladder cancer disappear.
 
 [02:29:44] Art Bell:  
 I know.

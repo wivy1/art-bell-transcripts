@@ -692,7 +692,7 @@ Ah, yeah. The we know that most interruptions of the ionosphere are caused by th
 Yes.
 
 [01:15:31] Michio Kaku:  
-And that in turn is caused when the north pole and the south pole of the sun flip, believe it or not, and when the north pole and the south pole of the sun flip every eleven years, it creates a shock wave, and the shock wave then corresponds to the sunspot cycle, and that of course creates the aurora borealis and the disturbances of the ionosphere, but now in Japan and in the American Southwest we have these huge detectors, which detect these showers, cosmic ray showers from outer space. They are the most energetic particles we have ever seen in the universe, and we ask ourselves the question: What could possibly, what could possibly create a cosmic ray of that power, that magnitude?
+And that in turn is caused when the north pole and the south pole of the sun flip, believe it or not, and when the north pole and the south pole of the sun flip every 11 years, it creates a shock wave, and the shock wave then corresponds to the sunspot cycle, and that of course creates the aurora borealis and the disturbances of the ionosphere, but now in Japan and in the American Southwest we have these huge detectors, which detect these showers, cosmic ray showers from outer space. They are the most energetic particles we have ever seen in the universe, and we ask ourselves the question: What could possibly, what could possibly create a cosmic ray of that power, that magnitude?
 
 [01:16:11] Art Bell:  
 To come through the light years and hit us and affect us? Yes, indeed.
@@ -1076,7 +1076,7 @@ That's right.
 Down through the various levels, down through the clouds. Easily. And you're telling me you could actually lower it to the ground.
 
 [01:41:11] Michio Kaku:  
-That's right. That's the plan. And it's within the realm of it's within the laws of physics. It of course is a question of getting these carbon nanotubes to become fibers and cables that are thousands of miles long. It would have to be at least 22,000 miles long in order to get this off the ground. But at the rate we are creating carbon nanotubes, within fifteen years, is projected that the cost will drop considerably, and we'll be able to string a cable to a satellite, and that could reduce the cost of space travel by a factor of a hundred.
+That's right. That's the plan. And it's within the realm of it's within the laws of physics. It of course is a question of getting these carbon nanotubes to become fibers and cables that are thousands of miles long. It would have to be at least 22,000 miles long in order to get this off the ground. But at the rate we are creating carbon nanotubes, within 15 years, is projected that the cost will drop considerably, and we'll be able to string a cable to a satellite, and that could reduce the cost of space travel by a factor of a hundred.
 
 [01:41:45] Art Bell:  
 Oh, I that. Also, now it takes what 18,000 miles an hour plus to escape Earth's gravity. But you're telling me the space elevator could just slowly and easily
@@ -1184,7 +1184,7 @@ Well, this we have to put things into proper time perspective.
 Yes.
 
 [01:51:32] Michio Kaku:  
-We're talking about technology fifty to a hundred years away from now, because at the present time we can we can't even build an atomic machine like an atomic hammer, let alone an atomic device that can self-replicate itself.
+We're talking about technology 50 to 100 years away from now, because at the present time we can we can't even build an atomic machine like an atomic hammer, let alone an atomic device that can self-replicate itself.
 
 [01:51:45] Art Bell:  
 So you're not saying gray goo is not a realistic possibility. You're just saying it's a long way away.
@@ -1250,7 +1250,7 @@ And it doesn't take that much. Right. Doesn't take that much to disturb it as a 
 Yes.
 
 [01:53:52] Michio Kaku:  
-And when we disturb the ionosphere, we have all sorts of consequences. Take a look at the Aurora Borealis, the Northern Lights. Yes. That's created by you know sunspot cycles every eleven years, they hit the North Pole.
+And when we disturb the ionosphere, we have all sorts of consequences. Take a look at the Aurora Borealis, the Northern Lights. Yes. That's created by you know sunspot cycles every 11 years, they hit the North Pole.
 
 [01:54:03] Art Bell:  
 Right.
@@ -1700,7 +1700,7 @@ Right?
 Haven't there? I had an aging expert on, and I, you know, it'll take your breath away. What are they discovering?
 
 [02:22:04] Michio Kaku:  
-Yeah, first of all, the human body shop is just five to ten years away, in which case organs as they get old will be able to grow them in the laboratory with stem cells, unless of course government policy pulls the rug underneath financing for this research. And beyond that horizon, within perhaps ten to twenty years, this is all in my book, Visions.
+Yeah, first of all, the human body shop is just five to ten years away, in which case organs as they get old will be able to grow them in the laboratory with stem cells, unless of course government policy pulls the rug underneath financing for this research. And beyond that horizon, within perhaps 10 to 20 years, this is all in my book, Visions.
 
 [02:22:29] Art Bell:  
 You think they'll call them body shops?
@@ -2027,7 +2027,7 @@ That's right. That's one of the problems of human behavior that we don't change 
 You have written many books. Einstein's Cosmos, the latest, coming in April. But if people want to read more before then, what would be your a starter? A person wants to start. What book should of yours should they read?
 
 [02:49:15] Michio Kaku:  
-Two books. One is Hyperspace, talking about the cutting edge of cosmology, the cutting edge of physics research in higher dimensions, and then Visions, where I interviewed 150 of the world's top scientists about biotechnology, about computers, robots, artificial intelligence, and so if you want the collected wisdom of the people who are actually building the future and inventing the future in their laboratories, rather than simply you know BS-ing and pontificating about something you know nothing about, Visions is the book that gives you the most authoritative look at the next twenty years of technology.
+Two books. One is Hyperspace, talking about the cutting edge of cosmology, the cutting edge of physics research in higher dimensions, and then Visions, where I interviewed 150 of the world's top scientists about biotechnology, about computers, robots, artificial intelligence, and so if you want the collected wisdom of the people who are actually building the future and inventing the future in their laboratories, rather than simply you know BS-ing and pontificating about something you know nothing about, Visions is the book that gives you the most authoritative look at the next 20 years of technology.
 
 [02:49:50] Art Bell:  
 Professor, thank you for being here.

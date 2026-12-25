@@ -2360,7 +2360,7 @@ Not bad at all. Part of the National UFO Hotline's investigation of advanced wea
 Well, again, I think the headline was the naming of Mercury 18, a program which has already caused earthquakes through natural energy means.
 
 [03:20:20] Caller 22 (Ross):  
-Exactly. We didn't know the name Mercury 18, but we knew about just about everything else. And I think you'd be interested in looking at these documents that we've put together on the internet. If you do go to Yahoo, search for the Australian UFO Hotline, and under Fourth State Technology, there's there's there's a probably three thousand pages of information there.
+Exactly. We didn't know the name Mercury 18, but we knew about just about everything else. And I think you'd be interested in looking at these documents that we've put together on the internet. If you do go to Yahoo, search for the Australian UFO Hotline, and under Fourth State Technology, there's there's there's a probably 3,000 pages of information there.
 
 [03:20:46] Art Bell:  
 You know what? I've had a feeling now for a couple of days that an earthquake is coming. I would be almost willing to wager with you that in the next six days, five days, we're going to have somewhere close by an earthquake-a pretty good one.

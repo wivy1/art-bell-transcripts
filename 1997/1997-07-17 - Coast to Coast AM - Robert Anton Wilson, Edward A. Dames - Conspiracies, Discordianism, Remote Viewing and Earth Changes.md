@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Nice to be on your show, Art.
 
 [00:03:05] Art Bell:  
-Glad to have you. Over the months and even the last couple of years, Robert, everybody kept emailing me and sending me messages and faxes saying you've got to have Robert Anton Wilson on. And so finally, somebody gave me a phone number, and I got in contact with you. And here you are. Tell us a little bit about yourself. Thirty-one books-that's a bunch. Who are you, and what's your background?
+Glad to have you. Over the months and even the last couple of years, Robert, everybody kept emailing me and sending me messages and faxes saying you've got to have Robert Anton Wilson on. And so finally, somebody gave me a phone number, and I got in contact with you. And here you are. Tell us a little bit about yourself. 31 books-that's a bunch. Who are you, and what's your background?
 
 [00:03:29] Robert Anton Wilson:  
 Well, back in the sixties, I was associate editor of Playboy for about five and a half years.
@@ -176,7 +176,7 @@ And that's a nice variation. And then there's the superstring theory in which yo
 So in other words, until we actually see things begin beginning to come closer to us, and rather than redshift, we get a different color one night, then we'll know. Otherwise, it's all just theory. Is that about right?
 
 [00:19:32] Robert Anton Wilson:  
-Well, David Bohm, one of the great physicists, said maybe the laws of the universe are changing. Maybe we haven't been studying them long enough to notice it, but they may be different three hundred years from now than they've been for the last three hundred.
+Well, David Bohm, one of the great physicists, said maybe the laws of the universe are changing. Maybe we haven't been studying them long enough to notice it, but they may be different 300 years from now than they've been for the last three hundred.
 
 [00:19:44] Art Bell:  
 Very good. Hold tight. We're at the bottom of the hour. We'll be right back. This is CBC.
@@ -293,7 +293,7 @@ Uh huh. Or they might even get us to the position with regard to health where we
 Well, I know a lot of people think that's a distinct possibility.
 
 [00:30:17] Art Bell:  
-The problem for me with that is that if they achieve it in thirty years, I'll be eighty-two, and I'm not sure I want to be frozen there.
+The problem for me with that is that if they achieve it in 30 years, I'll be eighty-two, and I'm not sure I want to be frozen there.
 
 [00:30:25] Robert Anton Wilson:  
 Well, if you want to follow this line of thought, if we get to the point where we can stop aging, then we're very obviously the next step. When we understand that much, the next step will be to start reversing it.
@@ -380,7 +380,7 @@ I think there's a great deal of money invested in the old petroleum technology, 
 Well, it's my understanding that at present levels of usage, we've got about 40 or 45 years left of fossil fuels,
 
 [00:37:33] Robert Anton Wilson:  
-And I think they want to make sure we spend every penny for the whole forty-five years before they let us develop any better technologies.
+And I think they want to make sure we spend every penny for the whole 45 years before they let us develop any better technologies.
 
 [00:37:40] Art Bell:  
 And then, at just the right moment, why all this stuff that's been held on the shelves will suddenly come forth, and they will have by then figured out a way to charge us large amounts of money for it.
@@ -611,7 +611,7 @@ And Nature's God, yes.
 Okay. Well, great. I appreciate it, Art, and thank you, Mr. Wilson.
 
 [00:51:23] Art Bell:  
-All right, take care, sir. How many books have you sold? Thirty books in print. How many have you sold?
+All right, take care, sir. How many books have you sold? 30 books in print. How many have you sold?
 
 [00:51:30] Robert Anton Wilson:  
 I'm not sure. My agent wrote several years ago that my worldwide sales had reached half a million. That's not all the books together, but that was several years ago, so it's probably close to a million now, I guess.
@@ -785,7 +785,7 @@ Ah, that's a very good question. In one sense, I think everything is a miracle. 
 Oh yes.
 
 [00:59:33] Robert Anton Wilson:  
-There were up to there were thirty thousand witnesses on the scene for the last set of strange events, and there were about a hundred thousand more who saw some of them from a distance. And that involved things like UFOs, and the sun seemed to move closer to the Earth temporarily, and flower petals fell out of the sky. I wasn't there. I don't know what happened, but I just can't believe the dismissive view that all hundred thousand people were hallucinating. I don't know what was happening there, but I think it's very, very interesting. Whatever it was,
+There were up to there were 30,000 witnesses on the scene for the last set of strange events, and there were about a hundred thousand more who saw some of them from a distance. And that involved things like UFOs, and the sun seemed to move closer to the Earth temporarily, and flower petals fell out of the sky. I wasn't there. I don't know what happened, but I just can't believe the dismissive view that all hundred thousand people were hallucinating. I don't know what was happening there, but I think it's very, very interesting. Whatever it was,
 
 [01:00:09] Art Bell:  
 Have you seen the image of Mary on the building down in Clearwater?

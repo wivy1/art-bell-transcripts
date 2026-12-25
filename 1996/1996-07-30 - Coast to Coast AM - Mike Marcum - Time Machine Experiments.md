@@ -1189,7 +1189,7 @@ Yeah.
 You know, here was the life of Madman. Excuse me, Mike Marcum. And here's how he ended. But he believed in what he was doing. And so, I'm really serious about this in a way. It would make a either a great documentation of time travel, or it would make a very good memorial. Now, now, surely your parents and your friends. Where are your parents?
 
 [00:39:11] Mike Marcum:  
-I haven't talked to them in like ten years.
+I haven't talked to them in like 10 years.
 
 [00:39:15] Art Bell:  
 Really?

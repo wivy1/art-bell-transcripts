@@ -1570,7 +1570,7 @@ Uh huh. So then, other seismically active areas in the world should also look to
 All right.
 
 [01:48:34] Jim Berkland:  
-The the ground may tilt if you're near a a fault that's been known to creep. It may suddenly increase its creep rate as the Hayward Fault has been known to do. Now since Christmas time, it's been creeping thirty times faster than it was for the previous thirty years. Yeah,
+The the ground may tilt if you're near a a fault that's been known to creep. It may suddenly increase its creep rate as the Hayward Fault has been known to do. Now since Christmas time, it's been creeping thirty times faster than it was for the previous 30 years. Yeah,
 
 [01:48:47] Art Bell:  
 I heard that. And here's the perfect place for this fax, Jim, Art. My house sits actually directly on the Hayward Fault. I was wondering if you could ask Mr. Berkland if he thinks any movement might occur on this particular fault. Thanks, Mark, KSFO, San Francisco.
@@ -3013,7 +3013,7 @@ And it was just like another race. I was asked to testify to the Earthquake Pred
 Yes.
 
 [03:05:12] Jim Berkland:  
-And I brought in at the start of my talk a whole list of scientific pronouncements over the previous 15 years that we are 10 years away from effective earthquake prediction. In the next year, we're still a decade away from earthquake prediction, and kept every year the goal would recede ten years, and then I brought out this clipping from Russia, and it said the Soviet scientists now believe they are five years away from effective earthquake prediction. And I leaned over this table with all these graybeards around, and I said, "Gentlemen, we have an earthquake prediction gap." And nobody laughed, and I realized when I was up again.
+And I brought in at the start of my talk a whole list of scientific pronouncements over the previous 15 years that we are 10 years away from effective earthquake prediction. In the next year, we're still a decade away from earthquake prediction, and kept every year the goal would recede 10 years, and then I brought out this clipping from Russia, and it said the Soviet scientists now believe they are five years away from effective earthquake prediction. And I leaned over this table with all these graybeards around, and I said, "Gentlemen, we have an earthquake prediction gap." And nobody laughed, and I realized when I was up again.
 
 [03:05:49] Art Bell:  
 Yeah, you're exactly right. First time caller line. You're on the air with Jim Berkland. Hi.

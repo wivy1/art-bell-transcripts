@@ -1835,7 +1835,7 @@ Well, that's a good question from Tom. Actually, we don't broadcast deliberately
 A lot of collective noise.
 
 [02:13:33] Seth Shostak:  
-There's a lot of noise, and the TV signals, you know, go on and off. The station runs on a rotating earth, so for twelve hours a day, you don't see it at all, and so forth. We don't deliberately broadcast, although there have been occasional attempts. There was one in 1974 using that big antenna down in Puerto Rico, the Arecibo telescope, and there was a message sent for three minutes into space. But it was sent to a big star cluster in our galaxy, a globular cluster called M13.
+There's a lot of noise, and the TV signals, you know, go on and off. The station runs on a rotating earth, so for twelve hours a day, you don't see it at all, and so forth. We don't deliberately broadcast, although there have been occasional attempts. There was one in 1974 using that big antenna down in Puerto Rico, the Arecibo telescope, and there was a message sent for 3 minutes into space. But it was sent to a big star cluster in our galaxy, a globular cluster called M13.
 
 [02:13:59] Art Bell:  
 Why M13? They must have had some great, interesting suspicion about M13 as a prime candidate.
@@ -1859,13 +1859,13 @@ So it's going to take twenty one thousand years minus what twenty four years to 
 Darn.
 
 [02:14:37] Seth Shostak:  
-And if there's anybody there who deigns to reply, that's another twenty one thousand years for the answer to get back here. Forty two thousand years will go by before we get any answer from those guys, and by then you know my personal interest in the project will be
+And if there's anybody there who deigns to reply, that's another 21,000 years for the answer to get back here. Forty two thousand years will go by before we get any answer from those guys, and by then you know my personal interest in the project will be
 
 [02:14:50] Art Bell:  
 Yeah, that's very depressing.
 
 [02:14:52] Seth Shostak:  
-Yeah, so you know all right, but that was just to show that it could be done. You could broadcast to the nearest stars, and then the round trip time for an answer might only be ten years or twenty years or thirty years, but even then, nobody's interested in success fifty years from now. They want success next week or next year or something like that. So that's why we don't broadcast. It isn't a matter of it being dangerous or anything.
+Yeah, so you know all right, but that was just to show that it could be done. You could broadcast to the nearest stars, and then the round trip time for an answer might only be ten years or twenty years or thirty years, but even then, nobody's interested in success 50 years from now. They want success next week or next year or something like that. So that's why we don't broadcast. It isn't a matter of it being dangerous or anything.
 
 [02:15:15] Art Bell:  
 Laurie, and one last, then we'll go back to the phones. It is as follows. I'm seeing all sorts of traffic on the internet suggesting that people with home computers can actually participate in some way in SETI. What can you tell me about that?

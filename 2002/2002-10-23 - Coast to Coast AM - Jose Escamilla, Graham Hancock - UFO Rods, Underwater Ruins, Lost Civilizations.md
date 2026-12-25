@@ -1017,7 +1017,7 @@ Exactly, and that's why I think. I mean, I actually refuse to watch films that g
 You have written so many books that have dealt with our past that you have been virtually for most of your adult life now dwelling on our past collectively, haven't you?
 
 [01:59:54] Graham Hancock:  
-Yeah, ten years actually.
+Yeah, 10 years actually.
 
 [01:59:56] Art Bell:  
 So what we're hearing now are conclusions.

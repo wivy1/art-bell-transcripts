@@ -675,7 +675,7 @@ Well, it's a this softening up process that we're going through as a nation woul
 What an insidious thought. But how do you prove? How do you prove, Steven? Let's say that all you're saying is correct. How would you endeavor to begin to prove it?
 
 [01:09:16] Steven Jacobson:  
-Oh, you know, now that's why the audio cassettes, because they these. I'm not in the business of producing tape after tape. The goal of the project was to produce high quality educational materials that would give people the information they needed to understand the overall picture. So the these first two audio cassettes are the results of more than ten years' work. They are very tightly scripted and go in a step-by-step fashion to lead the listener to this maze and multifaceted world of mind control.
+Oh, you know, now that's why the audio cassettes, because they these. I'm not in the business of producing tape after tape. The goal of the project was to produce high quality educational materials that would give people the information they needed to understand the overall picture. So the these first two audio cassettes are the results of more than 10 years' work. They are very tightly scripted and go in a step-by-step fashion to lead the listener to this maze and multifaceted world of mind control.
 
 [01:09:54] Art Bell:  
 And we will absolutely give them a chance to get these audiotapes. But here, give me the one-on-one here. I mean, give me some sense of how you would prove, a short answer if there is one, that this really is going on.

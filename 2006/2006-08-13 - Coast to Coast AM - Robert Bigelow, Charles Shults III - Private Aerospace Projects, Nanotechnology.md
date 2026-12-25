@@ -909,7 +909,7 @@ Okay.
 I have a strong background in electronics and very deeply into physics.
 
 [01:50:38] Caller 3:  
-Okay, well, we have mutual experience in aerospace. I have thirteen years with the U.S. military, and then I switched to bioengineering. I hold a PhD, and I've been in the patent office for the last 20 years. And my research told me, you know, that if I can eliminate paralysis before it starts at the onset of an injury, and which I'm quite certain I can, I believe in patent suppression. You know, I don't think. I mean, I think you're a very bright man, but I don't think you're going to see this technology in our lifetime because of what I just said. You know.
+Okay, well, we have mutual experience in aerospace. I have 13 years with the U.S. military, and then I switched to bioengineering. I hold a PhD, and I've been in the patent office for the last 20 years. And my research told me, you know, that if I can eliminate paralysis before it starts at the onset of an injury, and which I'm quite certain I can, I believe in patent suppression. You know, I don't think. I mean, I think you're a very bright man, but I don't think you're going to see this technology in our lifetime because of what I just said. You know.
 
 [01:51:25] Art Bell:  
 All right. Well, it's a good question, Sir Charles. Are we going to see- How much of this is the average person likely to see manifest in their lifetime?

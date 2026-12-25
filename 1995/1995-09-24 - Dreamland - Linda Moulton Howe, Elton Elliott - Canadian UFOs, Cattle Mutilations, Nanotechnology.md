@@ -167,7 +167,7 @@ Now, are you are you able to get any insurance money on these animals?
 Well, Linda, the problem we have here is the insurance policy reads if it's mutilated, they'll pay. But we can't find anybody that wants to come out and tell us it's mutilated, even though they can see it.
 
 [00:12:40] Linda Moulton Howe (recording):  
-And what is it in terms of your own mind as you look at these twelve animals this year and the others in the past that makes them different from predator kills?
+And what is it in terms of your own mind as you look at these 12 animals this year and the others in the past that makes them different from predator kills?
 
 [00:12:50] Unknown Speaker 1 (recording):  
 What's the difference?
@@ -443,7 +443,7 @@ Exactly. This will, this it will put us in a constant state of repair, and this 
 All right. On that note, hold on. We'll come right back to you if you have not been hooked yet, then you are not hookable and should go away and listen to a music program someplace. Elton T. Elliott, back in a moment.
 
 [00:33:52] Art Bell:  
-Now let's see if I've got this right. If we're lucky, we'll have nanotechnology in 30 or 40 years. If we're unlucky, we'll have it in ten years. Now, Elton,
+Now let's see if I've got this right. If we're lucky, we'll have nanotechnology in 30 or 40 years. If we're unlucky, we'll have it in 10 years. Now, Elton,
 
 [00:34:03] Elton Elliott:  
 Yes,

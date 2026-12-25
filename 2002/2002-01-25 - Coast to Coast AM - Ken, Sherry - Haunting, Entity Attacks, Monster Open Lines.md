@@ -1397,7 +1397,7 @@ Yeah, they're meatballs. These are chunks of walrus meat, and it's wrapped up in
 How are you able to tell the age? How do you determine?
 
 [01:18:08] Caller 2 (Chuck):  
-Well, the the way we can tell, and I got a video of all this. You know, I I took a video camera and I videoed the guy pulling this out of the hole. We went the village, like I say, is two thousand years old, and we went to the oldest. This came out of one of the oldest sites of the village where these people hadn't lived or anybody had anything to do with it for you know like five hundred years. And the ground is, as you know, up here is permanently frozen.
+Well, the the way we can tell, and I got a video of all this. You know, I I took a video camera and I videoed the guy pulling this out of the hole. We went the village, like I say, is two thousand years old, and we went to the oldest. This came out of one of the oldest sites of the village where these people hadn't lived or anybody had anything to do with it for you know like 500 years. And the ground is, as you know, up here is permanently frozen.
 
 [01:18:32] Art Bell:  
 Yes.
@@ -1834,7 +1834,7 @@ San Francisco. Yes, sir.
 Back in the late '60s, got out of the military, went to work for one of the big companies in the San Francisco area, and I had a bunch of women working for me. Nineteen of
 
 [01:38:53] Art Bell:  
-Them. Nineteen women.
+Them. 19 women.
 
 [01:38:54] Caller 6 (Cat):  
 Yeah, they were a pretty good crew, like a little family. They were good. They really did really efficient work. Everything was going fine. Added this one new gal, and all of a sudden things started going to hell. Sick leaves went up, and people started making a lot of mistakes. I started getting a little concerned. Started really paying attention to my flock.

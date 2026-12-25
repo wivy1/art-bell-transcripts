@@ -299,7 +299,7 @@ Yeah, they always change things, and as you mentioned, when you get a piece of s
 Right. I mean, all you can hope for is a credit, "based upon" credit, and that you sell more books. That's really what I'm saying.
 
 [00:28:54] Art Bell:  
-Well. That's right. Yeah. That's right. But if you do get paid up front, that's good. And so you got something from New Line. At least that's something. But ten years later.
+Well. That's right. Yeah. That's right. But if you do get paid up front, that's good. And so you got something from New Line. At least that's something. But 10 years later.
 
 [00:29:03] Tess Gerritsen:  
 Right. Okay. So we're continuing the story.
@@ -1872,7 +1872,7 @@ Oh, I found the video. Okay, I found it.
 Wow, you're fast.
 
 [02:12:36] Tess Gerritsen:  
-But it's four minutes long, so.
+But it's 4 minutes long, so.
 
 [02:12:38] Art Bell:  
 Okay, well we'll have to watch it after this. But thank you very much, caller.

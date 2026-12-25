@@ -364,7 +364,7 @@ Completely fried, completely fried. All the tissue, all the flesh was gone. Yeah
 Now, again, getting back to the Star Wars technology, you would have to ask yourself if this is if this is what's going on, then why would they choose such heavily populated areas in central England to carry out these experiments? Somebody would be sure to be killed at some point. There are people in the fields practically every night, watching fields, watching for new formations being formed.
 
 [00:53:20] Art Bell:  
-Oh, that's something I certainly want to ask you about. We have a break here at the top of the hour, Chad. Five minutes of news. It'll give you about five minutes to relax. All right.
+Oh, that's something I certainly want to ask you about. We have a break here at the top of the hour, Chad. 5 minutes of news. It'll give you about five minutes to relax. All right.
 
 [00:53:29] Chad Deetken:  
 Okay.

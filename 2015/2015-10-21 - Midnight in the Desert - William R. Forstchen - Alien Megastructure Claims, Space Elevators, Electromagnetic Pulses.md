@@ -125,7 +125,7 @@ Well, here's one little problem I see. As you just mentioned, fifteen hundred li
 Yes, October 21st, 2015 is supposed to be the day from Back to the Future.
 
 [00:30:35] Art Bell:  
-That's right. That's right. And so, you know, the White House is saying people should speculate on the next thirty years, and. I think that'd be a cool topic for Friday night, by the way, folks. That we speculate on the next 30 years. So I'm putting off Back to the Future Day until Friday. In the meantime, as I said, imagine where they would be from a technological point of view. Now, well, you can't imagine. I can't imagine. So presumably, while we are limited by the speed of light, actually we're nowhere near it. If we could get to the speed of light, they may have, you know, long ago conquered that. And well, here's something cool to think about. What if they've been watching us, Professor, and they just now become aware of the fact that we're aware of them?
+That's right. That's right. And so, you know, the White House is saying people should speculate on the next 30 years, and. I think that'd be a cool topic for Friday night, by the way, folks. That we speculate on the next 30 years. So I'm putting off Back to the Future Day until Friday. In the meantime, as I said, imagine where they would be from a technological point of view. Now, well, you can't imagine. I can't imagine. So presumably, while we are limited by the speed of light, actually we're nowhere near it. If we could get to the speed of light, they may have, you know, long ago conquered that. And well, here's something cool to think about. What if they've been watching us, Professor, and they just now become aware of the fact that we're aware of them?
 
 [00:31:30] William R. Forstchen:  
 We're in for a very interesting encounter. That is indeed the case, and I want to be around the witness.
@@ -665,7 +665,7 @@ Yes.
 God, that's exciting. All of this is so exciting. What happened to us, anyway?
 
 [01:05:24] William R. Forstchen:  
-We seem to have lost our will in the last thirty to forty years. This belief that Jack Kennedy-remember his challenge was, " Why are we going to do it? Because we're Americans and we can do it. That's all we need. That's all we need to go.
+We seem to have lost our will in the last 30 to 40 years. This belief that Jack Kennedy-remember his challenge was, " Why are we going to do it? Because we're Americans and we can do it. That's all we need. That's all we need to go.
 
 [01:05:39] Art Bell:  
 Oh, we're still Americans. Yeah, we're still Americans, but we just don't have that. I don't know. We don't have that will, and I hate to say it, but maybe we need Trump, somebody just a wild man up there,

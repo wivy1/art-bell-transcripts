@@ -764,7 +764,7 @@ I think so.
 But, in- you, we can really go another 20 years doing this.
 
 [00:52:49] Michio Kaku:  
-Yeah, I think in fifteen years we're going to be gradually hitting the limit because the layers of silicon, these layers of silicon that we pile on top of each other, will be about five atoms across. Right now, the thinnest layer in a Pentium chip is about twenty atoms across.
+Yeah, I think in 15 years we're going to be gradually hitting the limit because the layers of silicon, these layers of silicon that we pile on top of each other, will be about five atoms across. Right now, the thinnest layer in a Pentium chip is about twenty atoms across.
 
 [00:53:06] Art Bell:  
 Twenty.
@@ -986,7 +986,7 @@ That's a definite possibility. The sun will exhaust its nuclear fuel totally in 
 They say even in a billion years, it might not be habitable.
 
 [01:14:17] Michio Kaku:  
-It's possible. The greenhouse effect, for example, is just going to increase the temperature of the earth just for a few degrees, and that could wipe out the growing areas of many parts of the United States. Imagine what happens if the temperature rises by a few hundred degrees. Life on Earth would be impossible as we know it, and by that time, we may have to have rocket ships to leave the Earth, or if we're very advanced, like we know, we become what is called a Type Two civilization. We may want to simply move the Earth itself away from the Sun, and that, of course, is now a billion to three billion years into the future.
+It's possible. The greenhouse effect, for example, is just going to increase the temperature of the earth just for a few degrees, and that could wipe out the growing areas of many parts of the United States. Imagine what happens if the temperature rises by a few hundred degrees. Life on Earth would be impossible as we know it, and by that time, we may have to have rocket ships to leave the Earth, or if we're very advanced, like we know, we become what is called a Type Two civilization. We may want to simply move the Earth itself away from the Sun, and that, of course, is now 1 billion to 3 billion years into the future.
 
 [01:14:51] Art Bell:  
 Well, I hate to ask a teacher to do this because, but I guess that's what teachers do. Can we go through the types of civilizations again?
@@ -1508,13 +1508,13 @@ Well, because of politics, of course. But you see, the movie *2001* talks about 
 Right.
 
 [01:57:51] Michio Kaku:  
-When you are a Type One civilization, you have an operating moon base, in which case you can make contact with the listening post set up by a passing Type Three civilization. Now, all this was to be explained in the beginning of the movie. At the beginning of the movie, there were talking heads, scientists who would explain the fact that yes, the moon is the ideal listening post for a passing Type Three civilization, and we are attaining Type One status, and we will have moon bases to make contact with these things. However, in the last few minutes before the movie went to production, Kubrick cut. Kubrick cut the first five minutes of his own film.
+When you are a Type One civilization, you have an operating moon base, in which case you can make contact with the listening post set up by a passing Type Three civilization. Now, all this was to be explained in the beginning of the movie. At the beginning of the movie, there were talking heads, scientists who would explain the fact that yes, the moon is the ideal listening post for a passing Type Three civilization, and we are attaining Type One status, and we will have moon bases to make contact with these things. However, in the last few minutes before the movie went to production, Kubrick cut. Kubrick cut the first 5 minutes of his own film.
 
 [01:58:27] Art Bell:  
 Is that right?
 
 [01:58:28] Michio Kaku:  
-That's right. That's why the movie became super mystical. It's actually the most scientifically correct encounter with a Type Three civilization. He cut the first five minutes of his own film, and so all these astrophysicists who were going to talk about encounters with alien life and explain this whole thing were cut.
+That's right. That's why the movie became super mystical. It's actually the most scientifically correct encounter with a Type Three civilization. He cut the first 5 minutes of his own film, and so all these astrophysicists who were going to talk about encounters with alien life and explain this whole thing were cut.
 
 [01:58:48] Art Bell:  
 I wonder if that footage exists somewhere.
@@ -1814,7 +1814,7 @@ Slowly, I think the public has to then translate that into legislation to begin 
 How long do we have?
 
 [02:26:37] Michio Kaku:  
-Well, I think global warming now is accelerating much faster than previously thought. Five years ago, people made projections that were still oh, fifty years away from any problem. Five years later, who would have thought that we would see a 50% decrease in the polar ice cap region of the North Pole? I mean, who would have thought that we're now talking about a timescale for the breakup of large chunks of Antarctica, I never thought I'd see that in my lifetime. And already on the web, scientists are beginning to do calculations now as to the rate of disintegration of the South Pole. This is incredible.
+Well, I think global warming now is accelerating much faster than previously thought. Five years ago, people made projections that were still oh, 50 years away from any problem. Five years later, who would have thought that we would see a 50% decrease in the polar ice cap region of the North Pole? I mean, who would have thought that we're now talking about a timescale for the breakup of large chunks of Antarctica, I never thought I'd see that in my lifetime. And already on the web, scientists are beginning to do calculations now as to the rate of disintegration of the South Pole. This is incredible.
 
 [02:27:12] Art Bell:  
 So then our science progresses exponentially, but the degradation of our planet is also exponential. I wonder which one arrives first: the problem or the solution?
@@ -1826,7 +1826,7 @@ Exactly right. You see, it's a race against time. For us to reach Type One, we h
 Or is it clear? And are you just trying not to sound pessimistic? And I, you know, understand. I personally, I'm kind of pessimistic. I don't mind the word realistic as well. I just I don't think our chances are that hot.
 
 [02:28:10] Michio Kaku:  
-Well, personally, I think what's going to happen is for the next ten years, nothing is going to happen. Politicians will simply, you know, feed at the trough. We'll have, you know, politics as usual, and then we're going to have over the next ten years more severe hurricanes, more severe degradation of the polar ice regions, rising sea level, until it becomes unbearable. Okay, at that point, people are going to be screaming mad.
+Well, personally, I think what's going to happen is for the next 10 years, nothing is going to happen. Politicians will simply, you know, feed at the trough. We'll have, you know, politics as usual, and then we're going to have over the next 10 years more severe hurricanes, more severe degradation of the polar ice regions, rising sea level, until it becomes unbearable. Okay, at that point, people are going to be screaming mad.
 
 [02:28:35] Art Bell:  
 They're going to rise up and they're going to demand action.
@@ -2444,7 +2444,7 @@ Or body parts, and that's about the limit, I think, of cloning. Cloning is going
 Yet,
 
 [03:26:41] Michio Kaku:  
-Yet. So I think the demand for cloning is going to be very small. But how do you stop it? We're going to have to live with the fact that maybe 0.1% of the human race will be clones of rich people. But so what? I don't see it such a big deal. I think what is a bigger deal is designer children. Designer children, I think, is still twenty years away, but when that happens, that's going to really rock the boat.
+Yet. So I think the demand for cloning is going to be very small. But how do you stop it? We're going to have to live with the fact that maybe 0.1% of the human race will be clones of rich people. But so what? I don't see it such a big deal. I think what is a bigger deal is designer children. Designer children, I think, is still 20 years away, but when that happens, that's going to really rock the boat.
 
 [03:27:05] Art Bell:  
 Well, and again, rich people are going to have them.
@@ -2456,7 +2456,7 @@ And yeah, rich people are going to want to design their kids. I mean, who wants 
 Yes, indeed.
 
 [03:27:21] Michio Kaku:  
-So that's going to cause a lot of problems twenty years down the line.
+So that's going to cause a lot of problems 20 years down the line.
 
 [03:27:23] Art Bell:  
 All right, west of the Rockies, you're on the air with Dr. Kaku. Good morning. Hi. Hello. Turn your radio off, please. All right, and tell us where you're calling from.

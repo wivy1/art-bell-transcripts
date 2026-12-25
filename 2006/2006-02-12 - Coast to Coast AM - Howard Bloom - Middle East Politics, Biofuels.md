@@ -642,7 +642,7 @@ Right? Now here's the difficulty, and this is a big one, and this is why the Luc
 Yes.
 
 [00:48:13] Howard Bloom:  
-That no God with any sense of decency could possibly have produced them, not possibly. And what happened in Rwanda? You know, back in the 1980s, I was trying to get all of my friends in the media, of which I had many at that time, because I was running the leading PR firm in the music industry and one of the leading firms in the PR in the film industry. This was part of my field work. I did twenty years of field work in mass culture to discover what I needed to discover about mass behavior. I discovered that what was going on in Central Africa was a massacre that blacks were killing each other left and right.
+That no God with any sense of decency could possibly have produced them, not possibly. And what happened in Rwanda? You know, back in the 1980s, I was trying to get all of my friends in the media, of which I had many at that time, because I was running the leading PR firm in the music industry and one of the leading firms in the PR in the film industry. This was part of my field work. I did 20 years of field work in mass culture to discover what I needed to discover about mass behavior. I discovered that what was going on in Central Africa was a massacre that blacks were killing each other left and right.
 
 [00:48:48] Art Bell:  
 I know. I know.
@@ -860,7 +860,7 @@ Oh sure. Oh sure.
 [01:01:06] Howard Bloom:  
 So I think that we've had a major impact. But remember, this is the longest lasting world war in the history of this globe. It's a war that's been going on for 1,400 years. We're the kind of supremacy that the West has. It's only had for at most 200 years. I mean, the last. Well, let me do it from a different point of view. I'm just finishing the tenth anniversary edition of the Lucifer Principle. The Lucifer Principle is credited as the book that predicted 9/11. I felt I owed my audience a history of Islam. It has taken years to get this together, decades to get this together, because it's such a fragmented history. But what you come up with when you finish putting the pieces together is that within a hundred years of Muhammad's death, the Islamic Empire was five times the size of the Roman Empire, and seven times the size of the United States, and it has been fighting Dar el Harb, the abode or the land of the unbeliever, which also literally means the abode or the land of war. Ever since Muhammad's death in 632 A.D., that's a long, long, long world war.
 
-So we have damaged the warriors for the moment, but Islam knows something we don't. It has a wisdom we don't have. It is willing to participate in multi-generational projects, projects that could take 700 years to come to completion. We are obsessed with quarterly profits and exit strategies. When I hear the words "exit strategy" for Iraq, I get furious because the people behind it don't understand the nature of this world, and they don't understand the nature of our opponents. They don't even understand the nature of our own civilization, which has pulled off brilliant, multi-generational projects that have made us, you and me, so rich in powers. Everything from Alexander Graham Bell's the telephone, which was based on 300 years of research into electric electronics, that has now evolved into the cell phones that have changed our lives. Again, that electrical revolution that started with research into electricity in approximately 1650. That's a long time ago. Now sits in a laptop computer on my lap. That's a multi-generational project. We do brilliant multi-generational projects. It's time for us to wake up and realize that we do them, and it's time for people who run companies like Enron to realize that they are running a company which, if it's not in the multi-generational game, they don't belong at the head of that company. If it's not a company they want to see as the company of the next fifty years, and the next fifty years of American history, and the next fifty years of Western history, and the next fifty years of the history of mankind, they don't belong in a CEO position.
+So we have damaged the warriors for the moment, but Islam knows something we don't. It has a wisdom we don't have. It is willing to participate in multi-generational projects, projects that could take 700 years to come to completion. We are obsessed with quarterly profits and exit strategies. When I hear the words "exit strategy" for Iraq, I get furious because the people behind it don't understand the nature of this world, and they don't understand the nature of our opponents. They don't even understand the nature of our own civilization, which has pulled off brilliant, multi-generational projects that have made us, you and me, so rich in powers. Everything from Alexander Graham Bell's the telephone, which was based on 300 years of research into electric electronics, that has now evolved into the cell phones that have changed our lives. Again, that electrical revolution that started with research into electricity in approximately 1650. That's a long time ago. Now sits in a laptop computer on my lap. That's a multi-generational project. We do brilliant multi-generational projects. It's time for us to wake up and realize that we do them, and it's time for people who run companies like Enron to realize that they are running a company which, if it's not in the multi-generational game, they don't belong at the head of that company. If it's not a company they want to see as the company of the next 50 years, and the next 50 years of American history, and the next 50 years of Western history, and the next 50 years of the history of mankind, they don't belong in a CEO position.
 
 [01:04:16] Art Bell:  
 All right, I would imagine there's a gigantic effort to lay hands on a bomb. It's just got to be monstrous.
@@ -1250,7 +1250,7 @@ Well, I don't either, by any stretch of the imagination. And with these particul
 So, in your opinion, we will be in Iraq how long?
 
 [01:27:23] Howard Bloom:  
-If we have to stay in Iraq for sixty or seventy years, then so be it, because Islam measures things in multi-generational terms.
+If we have to stay in Iraq for 60 or 70 years, then so be it, because Islam measures things in multi-generational terms.
 
 [01:27:33] Art Bell:  
 You made that clear, yes. So you really think that? And do you, in fact, think that we will be able to politically pull that off? That's a separate question.
@@ -1346,7 +1346,7 @@ Chalabi was apparently their puppet. Yes. Now you won't read this anyplace else.
 No.
 
 [01:31:24] Howard Bloom:  
-I'm not going to bother to rewrite it up in my book because it's not going to be relevant ten years from now, and I like my books to be around for ten to fifteen or twenty years.
+I'm not going to bother to rewrite it up in my book because it's not going to be relevant 10 years from now, and I like my books to be around for ten to fifteen or twenty years.
 
 [01:31:31] Art Bell:  
 I sure would like some other verification of that. I mean, I can see certainly in retrospect that you could put that together in your head, and it makes an awful lot of sense.
@@ -1520,7 +1520,7 @@ Right.
 Well, they are. They are having difficulties. I mean, look at their-
 
 [01:41:08] Howard Bloom:  
-Oh, they're having severe difficulties. But one of the things that you learn in history, again, this goes back to stuff you can read about in the Lucifer Principle, the countries that are at the forefront of new technology revolutions are the countries that dominate for the next fifty to sixty years. And new technology revolutions are usually based on new energy revolutions. There was the wood revolution, the wind revolution, the water revolution, the coal revolution, and now the oil revolution. And now it's time for the next revolution. It's already taking place in Brazil, but it's taking place because of two automakers, GM and Ford. Ford invented the flex fuel vehicle. It started to develop it in the 1980s. It brought it to a point of perfection three years ago, such that, according to a Fortune magazine article from two weeks ago, flex fuel vehicles are selling like iPods in Brazil.
+Oh, they're having severe difficulties. But one of the things that you learn in history, again, this goes back to stuff you can read about in the Lucifer Principle, the countries that are at the forefront of new technology revolutions are the countries that dominate for the next 50 to 60 years. And new technology revolutions are usually based on new energy revolutions. There was the wood revolution, the wind revolution, the water revolution, the coal revolution, and now the oil revolution. And now it's time for the next revolution. It's already taking place in Brazil, but it's taking place because of two automakers, GM and Ford. Ford invented the flex fuel vehicle. It started to develop it in the 1980s. It brought it to a point of perfection three years ago, such that, according to a Fortune magazine article from two weeks ago, flex fuel vehicles are selling like iPods in Brazil.
 
 [01:42:03] Art Bell:  
 All right. Well, earlier in the program, you took the opportunity to lay one on George Bush. You know, I believe you called him a liar.
@@ -2302,7 +2302,7 @@ That's nothing.
 Well, see, that's exactly what I really wanted to know. It seems to me it's got to be the oil companies that do this, and until it is the oil companies, ain't going to get done.
 
 [02:19:26] Howard Bloom:  
-And I agree with you totally. I mean, we had a branding. Head of a branding company who works with one of the major oil companies came out to this very bedroom about four months ago, and I told him, "Look, Shell is going to be dead in twenty-five to thirty years if they don't realize that their future is the future of energy, and the future of energy is getting off of oil and onto the next form of energy."
+And I agree with you totally. I mean, we had a branding. Head of a branding company who works with one of the major oil companies came out to this very bedroom about four months ago, and I told him, "Look, Shell is going to be dead in 25 to 30 years if they don't realize that their future is the future of energy, and the future of energy is getting off of oil and onto the next form of energy."
 
 [02:19:50] Art Bell:  
 Do you believe we're at peak oil?

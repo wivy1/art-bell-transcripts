@@ -418,7 +418,7 @@ In terms of well, in terms of mammals, it's still responsive to light, but it's 
 Okay. When was DMT actually discovered?
 
 [00:51:07] Rick Strassman:  
-Oh, it was discovered in the 1930s, and a few years after that, it was discovered. Well, so it was first discovered in specific types of you know psychedelic plants. I mean, coming from the Amazon in particular. This was in the 1940s and the 1950s, and around ten years after that, it was discovered in the blood of animals, and then a few years after that, it was discovered in human blood.
+Oh, it was discovered in the 1930s, and a few years after that, it was discovered. Well, so it was first discovered in specific types of you know psychedelic plants. I mean, coming from the Amazon in particular. This was in the 1940s and the 1950s, and around 10 years after that, it was discovered in the blood of animals, and then a few years after that, it was discovered in human blood.
 
 [00:51:58] Art Bell:  
 I take it then somebody in the jungle somewhere ate something with DMT content in it and found out they were suddenly having some sort of unusual experience, something like that.

@@ -1338,7 +1338,7 @@ Yes.
 Any idea what part of the year?
 
 [01:34:06] Caller 32 (Keith):  
-Ah, no. Just there will be one. So, like I say, so far I'm eight for eight. I feel, yeah, it'll happen. And strangely enough, too, ten years later.
+Ah, no. Just there will be one. So, like I say, so far I'm eight for eight. I feel, yeah, it'll happen. And strangely enough, too, 10 years later.
 
 [01:34:16] Art Bell:  
 All right, number eighty-four is your assignment. You're very welcome, and we're going to be checking into what you said. Okay, let's see. I think wild card line three's been waiting quite a while. Lewis in Colorado.
@@ -2215,7 +2215,7 @@ Thank you.
 And please know we have felt the difference between you not living in our country and you being here. It's great to have you back.
 
 [02:26:02] Art Bell:  
-Thank you. I don't fully understand it, but I tell you, I've had nothing less than two thousand emails saying exactly the same thing. It was interesting. Earlier, I listened to a show that I had done in the Philippines, you know, a repeat before we came on live, and I thought I sounded exactly the same. In fact, I marveled at the quality of the audio, and yet thousands of emails are just saying it's incredible to have you back. Now everything feels right, and I don't fully understand it, but there you are.
+Thank you. I don't fully understand it, but I tell you, I've had nothing less than 2,000 emails saying exactly the same thing. It was interesting. Earlier, I listened to a show that I had done in the Philippines, you know, a repeat before we came on live, and I thought I sounded exactly the same. In fact, I marveled at the quality of the audio, and yet thousands of emails are just saying it's incredible to have you back. Now everything feels right, and I don't fully understand it, but there you are.
 
 [02:26:38] Caller 53 (Chris):  
 I have I think a good prediction.
@@ -2227,7 +2227,7 @@ Okay.
 I am going to predict that sometime in 2007, oceanic research groups will be successful with political decisions and research methods in increasing the amount of fish in the ocean by at least 2% in all the bodies of water, you know, worldwide, at least by 2%.
 
 [02:27:08] Art Bell:  
-Well, that would certainly be a wonderful prediction because otherwise, the scientists are saying now, if nothing changes in the next fifty years, all the fish will be gone.
+Well, that would certainly be a wonderful prediction because otherwise, the scientists are saying now, if nothing changes in the next 50 years, all the fish will be gone.
 
 [02:27:22] Caller 53 (Chris):  
 And I'm not picturing that, and I know Coast to Coast listeners are not picturing that, and I really feel humanity can we can learn we can learn before tragedy occurs. And I want to say happy New Year, and I will be listening to your show.

@@ -266,7 +266,7 @@ Mm-hmm. Certainly, though, if you look at the last few decades, our ethics have 
 Yes.
 
 [00:37:56] Art Bell:  
-If you come back in a hundred or a thousand years, there is going to be a big culture shock for you. You are going to need money or whatever is used for money at that time. What kind of thinking have you all done in that area?
+If you come back in 100 or 1,000 years, there is going to be a big culture shock for you. You are going to need money or whatever is used for money at that time. What kind of thinking have you all done in that area?
 
 [00:38:15] Brian Shock:  
 Well, it's a good question. The right now, most of us are really just concerned about getting there. We may all end up as paupers once we actually arrive, if we do arrive. There are some people, some of our members, who have set aside trusts. You can start a trust in states such as Wisconsin and I think it's South Dakota and a few other places where there is no rule against perpetuities. So your trust can theoretically last for as long as it can last. So they might actually have money when they come out.
@@ -2351,10 +2351,10 @@ Several thousand years.
 That's right.
 
 [03:00:22] Art Bell:  
-Wow, that is quite impressive. So there is no measurable damage, say in fifty or a hundred years, nothing measurable.
+Wow, that is quite impressive. So there is no measurable damage, say in 50 or 100 years, nothing measurable.
 
 [03:00:34] Brian Shock:  
-That's as far as we can tell. That's certainly true. And I believe I mentioned that cattle semen had been frozen since World War II, and in fact, it still is used to impregnate cows to this day. So we know that certainly it can be kept fifty years at cryogenic temperatures.
+That's as far as we can tell. That's certainly true. And I believe I mentioned that cattle semen had been frozen since World War II, and in fact, it still is used to impregnate cows to this day. So we know that certainly it can be kept 50 years at cryogenic temperatures.
 
 [03:00:53] Art Bell:  
 All right, east of the Rockies, you're on the air with Brian Shock. Good morning.
@@ -2420,7 +2420,7 @@ Right, listening on KOMO, out of Seattle.
 All right.
 
 [03:06:20] Caller 26 (Dave):  
-I just got a quick comment that lady that called just before the top of the hour and said, you know, what would be the purpose, or why would people even want to wake somebody up a hundred years from now, and it just made me think that, you know, if we had somebody from a hundred or two hundred years ago that we could wake up, geez, we'd be putting everything we could into doing that. I think it'd be real interesting to have somebody from a couple of hundred years ago that, you know, you'd be interviewing some night.
+I just got a quick comment that lady that called just before the top of the hour and said, you know, what would be the purpose, or why would people even want to wake somebody up a hundred years from now, and it just made me think that, you know, if we had somebody from 100 or 200 years ago that we could wake up, geez, we'd be putting everything we could into doing that. I think it'd be real interesting to have somebody from a couple of hundred years ago that, you know, you'd be interviewing some night.
 
 [03:06:48] Art Bell:  
 Yeah, they'd probably wake up, take good look around, say, "What the hell's the matter with you people?"
@@ -2609,7 +2609,7 @@ Right.
 Has anyone either at your facility or in the field in general considered the idea that first of all, the future shock is going to scare these people? I mean, no matter how prepared you think you are, and you put your books and all your things in storage, everything that was important to you, so you have something of that period, you're not just thrown out naked into the new world. Is there any talk or any plans for, like, counseling for these people to help them re? Oh yes, catch up and get used to things and not get so freaked out. And because that could, I mean,
 
 [03:20:14] Brian Shock:  
-Sure, I mean, we could blow their minds. I mean, we did discuss this a little bit. I guess I could also expand upon what I said before by suggesting that the first people to come out of suspension are probably going to be helping the later people to come out of suspension because it seems likely that everyone won't come out at the same time. The sort of scenario we're looking at now, presumably, is the last in will be the first out, simply because our ability to freeze people is improving as time goes on, so people who went in at the beginning may take a hundred years to come out, but people who come in fifty years in the future may only be in for a couple years, and so there'll be a progression of people who have been in suspension, and they may choose to help the people that come after them to adapt, and so it's sort of a little ready-made hierarchy of therapists, I guess.
+Sure, I mean, we could blow their minds. I mean, we did discuss this a little bit. I guess I could also expand upon what I said before by suggesting that the first people to come out of suspension are probably going to be helping the later people to come out of suspension because it seems likely that everyone won't come out at the same time. The sort of scenario we're looking at now, presumably, is the last in will be the first out, simply because our ability to freeze people is improving as time goes on, so people who went in at the beginning may take a hundred years to come out, but people who come in 50 years in the future may only be in for a couple years, and so there'll be a progression of people who have been in suspension, and they may choose to help the people that come after them to adapt, and so it's sort of a little ready-made hierarchy of therapists, I guess.
 
 [03:21:17] Art Bell:  
 I understand. First time caller line, you're on the air with Brian Shock. Hi.

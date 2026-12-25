@@ -401,7 +401,7 @@ Well, you don't start part time as a driver. It's not possible.
 Okay.
 
 [00:42:10] Caller 4:  
-And the other thing that I think is really significant that has been glossed over is the fact that part time workers have not had a raise in fifteen years.
+And the other thing that I think is really significant that has been glossed over is the fact that part time workers have not had a raise in 15 years.
 
 [00:42:17] Art Bell:  
 So you support the strike?
@@ -920,7 +920,7 @@ Yeah, because they want they don't want to wait seven years to become a full tim
 Yeah, an average over here in Albuquerque is about ten years to be a full timer.
 
 [01:04:39] Art Bell:  
-Yeah, ten years. Wow.
+Yeah, 10 years. Wow.
 
 [01:04:40] Caller 9:  
 Mm-hmm.
@@ -1133,7 +1133,7 @@ Yeah,
 I believe it started out at about $11, $11.30 an hour, and then I reached top pay in two years.
 
 [01:11:07] Caller 8 (Byron P. Moore):  
-See what the guy was talking about? What that some of the part timers have been there like seventeen years who have like $16 an hour, and what he was talking about is they would go back down, starting from $11 an hour. That's what he was talking about.
+See what the guy was talking about? What that some of the part timers have been there like 17 years who have like $16 an hour, and what he was talking about is they would go back down, starting from $11 an hour. That's what he was talking about.
 
 [01:11:21] Caller 12:  
 Okay, well, yeah, but that's still their choice. You know, I mean, there's a lot of there's a lot of part timers out there that want to be part timers. Okay, there's a lot of guys that are going to school and UPS pays them good money and they got great benefits, and that's what they want to do. You know, now I just particularly I got lucky. I was in the right place at the right time, and I got hired to full time in three years. So I was well, I was the exception to the rule.

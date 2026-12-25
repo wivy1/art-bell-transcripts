@@ -358,7 +358,7 @@ Well, I'm trying to make it nice and simple. And look, a few years ahead.
 I appreciate that.
 
 [00:28:00] Kevin Warwick:  
-I mean, with the implant I had in '98, I had to have a bit of surgery. Now the family that are going to have this is the ID implant. It's a much simpler thing. It's a grain of rice. It's much smaller. Four years, three and a half years. The technology's moved on. So if we're looking now, a memory chip, maybe ten years' time, simple injection, and it's there.
+I mean, with the implant I had in '98, I had to have a bit of surgery. Now the family that are going to have this is the ID implant. It's a much simpler thing. It's a grain of rice. It's much smaller. Four years, three and a half years. The technology's moved on. So if we're looking now, a memory chip, maybe 10 years' time, simple injection, and it's there.
 
 [00:28:25] Art Bell:  
 I would. I'd have to think about it, but the odds are pretty good that I would want the advantage if it was relatively safe and gave me a big advantage. Yeah, sure. I'll be honest with you. I guess I'd go for it.

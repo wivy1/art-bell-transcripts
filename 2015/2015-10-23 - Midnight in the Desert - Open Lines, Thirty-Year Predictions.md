@@ -324,7 +324,7 @@ Yeah, but you know, I don't know if that really competes with finding aliens.
 Oh, I wouldn't necessarily say it was a greater thing or equal to that?
 
 [00:31:31] Art Bell:  
-Well, Doctor Michio, no, Doctor Michio Kaku is the one who said that. Theoretical physicist, he said it would be the biggest discovery and biggest story in five hundred years.
+Well, Doctor Michio, no, Doctor Michio Kaku is the one who said that. Theoretical physicist, he said it would be the biggest discovery and biggest story in 500 years.
 
 [00:31:42] Caller 4 (Dave):  
 Yeah, well, maybe about a hundred years ago, that was when they figured out that we are just one galaxy out of many billions. They used to believe those were all stars out there, and then they, about a hundred years ago, figured out it was galaxies. But that's not why I called. First of all, I just wanted to tell you how glad I was to hear that you would welcome good evidence for the existence of God. I kind of find very few truly inquisitive agnostics, and that sounds like what you are. And I want to congratulate you for-
@@ -363,7 +363,7 @@ At least likely evidence of absence.
 I have to agree with that. Yes.
 
 [00:34:04] Caller 4 (Dave):  
-Okay. Thank you. And in fifty years, they've had absence of evidence. I would just challenge you, Art. Before your time on Earth is done, you should make a call on whether it really should be considered to be evidence of absence.
+Okay. Thank you. And in 50 years, they've had absence of evidence. I would just challenge you, Art. Before your time on Earth is done, you should make a call on whether it really should be considered to be evidence of absence.
 
 [00:34:22] Art Bell:  
 Brother. If I could have made that call, brother, I would have made it already. So thank you. It's a good question. It really is, and I would love to be able to make that call, but I can't any more than, well, I mean, you can, you have faith, but I can't make that call. I'm hopeful. The only way I can put it is I am hopeful. I hope there is God, and if there isn't, I sure hope there isn't a devil. Right, that's kind of in a song somewhere, isn't it? Hello there, on our first time caller line, you're on the air.
@@ -1351,7 +1351,7 @@ Just fine. How are you?
 Man, I haven't spoken to you in over 20 years, buddy. Man, this is great.
 
 [01:22:36] Art Bell:  
-Yeah, that's it. Remind me, twenty years, huh?
+Yeah, that's it. Remind me, 20 years, huh?
 
 [01:22:39] Caller 17 (Lino):  
 1995, I think was the last time I talked to you.

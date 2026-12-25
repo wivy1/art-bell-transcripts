@@ -538,7 +538,7 @@ Yeah.
 And what gives this incredible optimism to you?
 
 [00:37:27] Caller 10 (Doctor Daniel):  
-Well, with my background in technology, I think we're probably going to make some very big breakthroughs within ten years.
+Well, with my background in technology, I think we're probably going to make some very big breakthroughs within 10 years.
 
 [00:37:35] Art Bell:  
 Technology is going to save our butts, right?

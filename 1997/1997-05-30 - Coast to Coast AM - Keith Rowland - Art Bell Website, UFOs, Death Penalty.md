@@ -2054,7 +2054,7 @@ But anyways, I was wanting to tell you and your audience, I guess I'm part of it
 Yes.
 
 [02:06:49] Caller 41 (Will):  
-That Mount Hood, in the next thirty years, has a one in fifteen chance of erupting.
+That Mount Hood, in the next 30 years, has a one in fifteen chance of erupting.
 
 [02:06:55] Art Bell:  
 Huh.
@@ -3125,7 +3125,7 @@ Blue things. Yes. Not necessarily comets. Well,
 There was an article in the paper that stated that the Earth is being constantly bombarded by
 
 [03:04:18] Art Bell:  
-By cometary material that accounts for about one inch of moisture every ten thousand years.
+By cometary material that accounts for about one inch of moisture every 10,000 years.
 
 [03:04:24] Caller 67 (Richard):  
 Right, and the theory is that this moisture is the remnants of the moisture that was on Mars-that one theory has it-that Mars was actually one theory is that Mars was actually the moon of a larger planet that is now obliterated and is now the asteroid belt.

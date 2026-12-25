@@ -471,7 +471,7 @@ The first radio station I worked at was in Franklin, New Jersey, sir, and it was
 Yes, sir.
 
 [00:39:11] Art Bell:  
-The fellow who owned it, the fellow who owned it, as a matter of fact, hated people who got too close to the microphone. So he used to come in in the middle of a newscast. That was as much as I got to do every hour. I got to read five minutes of news, and if he thought I was too close to the mic, he would yank the chair out from under me. All this while we're on the air, so you would hear, and you'd hear me scream, and everybody knew I was too close to the mic.
+The fellow who owned it, the fellow who owned it, as a matter of fact, hated people who got too close to the microphone. So he used to come in in the middle of a newscast. That was as much as I got to do every hour. I got to read 5 minutes of news, and if he thought I was too close to the mic, he would yank the chair out from under me. All this while we're on the air, so you would hear, and you'd hear me scream, and everybody knew I was too close to the mic.
 
 [00:39:36] Caller 11:  
 Did it affect you any towards your faith or anything like that? Being, I got to say, hypocritically treated by somebody like that. Did it bother you any?

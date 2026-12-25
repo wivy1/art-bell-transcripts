@@ -612,7 +612,7 @@ Well, it's not quite that that dramatic. I mean, this isn't like you know.
 But it could be someday, couldn't it?
 
 [01:03:25] Ronald Klatz:  
-It could be someday. It's not like Doctor Jekyll and Mister Hyde. When I say, when you say using experimental substances, you know, in anti-aging medicine, something experimental has been around, in our opinion, for about twenty or thirty years. Nobody's using things that are just coming out of laboratory that have never been tried on animals or people before.
+It could be someday. It's not like Doctor Jekyll and Mister Hyde. When I say, when you say using experimental substances, you know, in anti-aging medicine, something experimental has been around, in our opinion, for about 20 or 30 years. Nobody's using things that are just coming out of laboratory that have never been tried on animals or people before.
 
 [01:03:43] Art Bell:  
 Sure, sure, but I mean, what? right. Well, hold on. We'll we'll get back to this in a second. Dr. Ronald Klatz is my guest. Oh, what's coming? You're not going to believe it. He'll talk about what may be possible during our lifetimes. You know, so if you can make it to a certain age, then maybe, maybe you've got it made.
@@ -976,7 +976,7 @@ But when I got started talking about life expectancies of a hundred years of age
 Okay.
 
 [01:30:43] Ronald Klatz:  
-Today, living to be a hundred is no big deal. There's eighty thousand Americans age one hundred and above in the United States. There's one point nine million Americans over the age of 65, and the fastest growing segment of our population is eighty-five. So talking about a hundred years of ages doesn't raise any eyebrows anymore. So now I have to talk about people living to be one hundred and twenty to one hundred and fifty.
+Today, living to be a hundred is no big deal. There's 80,000 Americans age one hundred and above in the United States. There's one point nine million Americans over the age of 65, and the fastest growing segment of our population is eighty-five. So talking about a hundred years of ages doesn't raise any eyebrows anymore. So now I have to talk about people living to be one hundred and twenty to one hundred and fifty.
 
 [01:31:05] Art Bell:  
 Well, if you could, if you could live, I mean, it is one of the points that you sent me. You mentioned the five thousand year mark. If you could live to be five thousand years old, doctor, then you could potentially, it seems, be immortal. Yes, immortal. I mean, five thousand, five million. Once you've lived that far beyond what we can live now, what's the diff?
@@ -1678,7 +1678,7 @@ You know, anti-aging medicine has happened by pure serendipity. It wasn't paid f
 Yes.
 
 [02:16:17] Ronald Klatz:  
-By certain factors, but it's happening anyway, quite to the chagrin of the people in charge. And there are now thirty thousand doctors around the world who have been trained by the American Academy of Anti-Aging Medicine, and what we really need to go to the next level, to go to the to to to start having some major breakthroughs happen, is we need a center of excellence, a clinical research center focused on anti-aging, because everything that's happened so far has happened without any focus on anti-aging.
+By certain factors, but it's happening anyway, quite to the chagrin of the people in charge. And there are now 30,000 doctors around the world who have been trained by the American Academy of Anti-Aging Medicine, and what we really need to go to the next level, to go to the to to to start having some major breakthroughs happen, is we need a center of excellence, a clinical research center focused on anti-aging, because everything that's happened so far has happened without any focus on anti-aging.
 
 [02:16:46] Art Bell:  
 Right.
@@ -2145,7 +2145,7 @@ I mean that's the reality.
 Roughly how it goes.
 
 [02:39:19] Ronald Klatz:  
-That's how it goes. But with an under an anti-aging scenario where life expectancies are a hundred, one hundred and twenty, one hundred and fifty years, people can spend the first thirty years of that of their life being minstrels, traveling the planet, living, you know, just living for the sake of life before ever having to start a career and then train for a career, work in it for five years, retire for a year, two years, retrain in another career, work in it for a few years, etc. Also, there's another issue, and that's technology, and that's what's. I mean, there's a lot of things going to change.
+That's how it goes. But with an under an anti-aging scenario where life expectancies are a hundred, one hundred and twenty, one hundred and fifty years, people can spend the first 30 years of that of their life being minstrels, traveling the planet, living, you know, just living for the sake of life before ever having to start a career and then train for a career, work in it for five years, retire for a year, two years, retrain in another career, work in it for a few years, etc. Also, there's another issue, and that's technology, and that's what's. I mean, there's a lot of things going to change.
 
 [02:39:52] Art Bell:  
 Well, there would be positive things. For example, right now, I don't think people really particularly pay attention to ecological problems that will manifest themselves, for example, in a hundred years, because

@@ -1330,7 +1330,7 @@ Well, if you put it on hold, and it really is on hold to a large extent already 
 But incredible as it is, explain those who are there is a there are a body of people right who say that nanotechnology will come along and just take over in this area to the point where stem cell research is not needed. What do you say to that argument? Is that true?
 
 [01:44:51] Ronald Klatz:  
-Well, it may be true, but it's like saying that solar energy will one day obviate the need for oil. Well, maybe it will, but until that comes along, we still have to keep drilling. Yeah, and that's I think the closest analogy I can come up with. I mean, nanotechnology may be able to do the amazing things that stem cells do now, but they can't do it now, and they won't be able to do it for at least ten or fifteen years. Whereas stem cells can do it now, and certainly within five years, it's a much far forward technology, and it's really much closer to natural than nanotechnology.
+Well, it may be true, but it's like saying that solar energy will one day obviate the need for oil. Well, maybe it will, but until that comes along, we still have to keep drilling. Yeah, and that's I think the closest analogy I can come up with. I mean, nanotechnology may be able to do the amazing things that stem cells do now, but they can't do it now, and they won't be able to do it for at least 10 or 15 years. Whereas stem cells can do it now, and certainly within five years, it's a much far forward technology, and it's really much closer to natural than nanotechnology.
 
 [01:45:27] Art Bell:  
 Yeah, that's a good enough argument for me. How far ahead of the? How far ahead is the rest of the world? I mean, where is the most forward research being done right now?

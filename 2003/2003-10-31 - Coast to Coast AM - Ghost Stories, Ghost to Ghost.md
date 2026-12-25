@@ -1546,7 +1546,7 @@ All right.
 Thanks for the warning.
 
 [01:32:15] Caller 15 (Darrell):  
-All right. So, my dad, he was kind of obsessed with death, and he passed away January 31st of 1981. And about two months after that, I had a dream about him. And in the dream, you know, it was very vivid. I told him that he had died, and he didn't know, and all this and whatever. And he told me that that he could come back anytime I really needed him. So that was the dream and whatever. And so then, like ten years later, some things were going on, and I was feeling very depressed about silly stuff and whatever. And I just had this feeling like somebody was tapping me on the shoulder. I just had this constant feeling like somebody was trying to tell me something, tapping me on the shoulder, whatever.
+All right. So, my dad, he was kind of obsessed with death, and he passed away January 31st of 1981. And about two months after that, I had a dream about him. And in the dream, you know, it was very vivid. I told him that he had died, and he didn't know, and all this and whatever. And he told me that that he could come back anytime I really needed him. So that was the dream and whatever. And so then, like 10 years later, some things were going on, and I was feeling very depressed about silly stuff and whatever. And I just had this feeling like somebody was tapping me on the shoulder. I just had this constant feeling like somebody was trying to tell me something, tapping me on the shoulder, whatever.
 
 [01:33:01] Art Bell:  
 Right.

@@ -458,7 +458,7 @@ It didn't. You know, most birds have to do a running start.
 Yeah, yeah, sure. Superman leap.
 
 [00:57:17] John A. Keel:  
-Yeah, and anyone who saw this was usually horrified and terrified and traumatized by it. And I, over a period of that year, I collected over a hundred reports from people who seemed very sincere and very, very frightened by what had happened to them. This thing had sort of hypnotic powers that people would be transfixed when they saw it, and then the year climaxed with the collapse of a bridge. There's a lot of people on it.
+Yeah, and anyone who saw this was usually horrified and terrified and traumatized by it. And I, over a period of that year, I collected over 100 reports from people who seemed very sincere and very, very frightened by what had happened to them. This thing had sort of hypnotic powers that people would be transfixed when they saw it, and then the year climaxed with the collapse of a bridge. There's a lot of people on it.
 
 [00:57:59] Art Bell:  
 What did that have to do with Mothman?
@@ -1820,7 +1820,7 @@ Now I've learned about the Mothman. John A. Keel is my guest and in a moment we'
 Back now to John A. Keel. Just before we go to the phones, John, thinking back on everything that happened and how it happened and what happened, how has all of this affected your life? I mean, how has it changed your life? Something like this cannot occur without inducing a major change.
 
 [02:28:57] John A. Keel:  
-Well, it changed much of my thinking. And after the tragedy of the bridge, I it was to me it was similar to the World Trade Center thing. I was in shock for six months and very I couldn't even think about those stuff in West Virginia for a very long time. I finally wrote the book almost ten years afterwards.
+Well, it changed much of my thinking. And after the tragedy of the bridge, I it was to me it was similar to the World Trade Center thing. I was in shock for six months and very I couldn't even think about those stuff in West Virginia for a very long time. I finally wrote the book almost 10 years afterwards.
 
 [02:29:28] Art Bell:  
 It's very cathartic, isn't it, to write a book like that?

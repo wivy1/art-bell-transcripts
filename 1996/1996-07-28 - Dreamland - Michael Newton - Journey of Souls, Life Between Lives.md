@@ -886,7 +886,7 @@ Right.
 If you believe that you are a very old soul that you have had many lives and you have not yet ascended, does that mean that you just keep on making the same mistake?
 
 [01:15:11] Michael Newton:  
-Could well be. I had a client that took him four thousand years of many many lives to conquer jealousy. Yikes! He is not a jealous person in this life. He's intolerant as hell. That's his new lesson. But we eventually get through these lessons, yes. And sometimes it takes some of us a little longer than others to learn them. But eventually, we're all going to make
+Could well be. I had a client that took him 4,000 years of many many lives to conquer jealousy. Yikes! He is not a jealous person in this life. He's intolerant as hell. That's his new lesson. But we eventually get through these lessons, yes. And sometimes it takes some of us a little longer than others to learn them. But eventually, we're all going to make
 
 [01:15:33] Caller 6:  
 It. Is so? It is. Is it the same lessons that you have to keep working on, or is it new new experiences? Well,

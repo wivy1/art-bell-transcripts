@@ -2313,7 +2313,7 @@ Well, it can be done. Just got to remember that the when you shut it off, though
 So the process takes time to build and to turn off, actually.
 
 [02:21:50] Caller 21:  
-Yeah, but as safe as old Hella, you can go over a bridge and not worry about it exploding. You don't have to have another spacecraft fly into you and cause an explosion of some kind, or burn somebody up when you leave them in your dust. And it's a real easy way, and someday people will get into it. But I think in the future, beyond this is most practical way of doing that. But in the future, two hundred years from now, maybe people will be riding your invisible radio waves.
+Yeah, but as safe as old Hella, you can go over a bridge and not worry about it exploding. You don't have to have another spacecraft fly into you and cause an explosion of some kind, or burn somebody up when you leave them in your dust. And it's a real easy way, and someday people will get into it. But I think in the future, beyond this is most practical way of doing that. But in the future, 200 years from now, maybe people will be riding your invisible radio waves.
 
 [02:22:24] Art Bell:  
 Well, that's certainly possible, or maybe there will be some sort of transporter, as in Star Trek, where everything you are, all the molecules that are you, could be virtually disintegrated and transported on some sort of RF wave or some sort of microwave or what have you, and then reassembled on the other end. That's how you end up with some sort of transporter. Wildcard line, you're on the air. Hello.

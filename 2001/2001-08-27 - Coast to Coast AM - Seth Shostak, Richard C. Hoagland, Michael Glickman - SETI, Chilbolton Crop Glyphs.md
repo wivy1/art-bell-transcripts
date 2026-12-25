@@ -454,7 +454,7 @@ You can check with the New York Times.
 No, we know that happened, but I mean those who believe this would believe any conspiracy nearly, and they would certainly believe that there would be sort of a setup like that, so everybody would believe it would have to get out.
 
 [00:23:51] Seth Shostak:  
-One thing that strikes me about these crop circles, I would like to get to the point that the signal has not gone anywhere, but one point that strikes me about these crop circles is their enormous preference for England, for the United Kingdom. There have been about 160 crop circles in the last ten or twenty years that have appeared, and almost a hundred of those have been in the UK. Now,
+One thing that strikes me about these crop circles, I would like to get to the point that the signal has not gone anywhere, but one point that strikes me about these crop circles is their enormous preference for England, for the United Kingdom. There have been about 160 crop circles in the last 10 or 20 years that have appeared, and almost a hundred of those have been in the UK. Now,
 
 [00:24:12] Art Bell:  
 It's a good point, Richard.

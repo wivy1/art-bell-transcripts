@@ -892,7 +892,7 @@ And that, according to the meaning of the name Rephaim, they have the ability to
 Do you believe we're at the end of time?
 
 [01:32:43] Tom Horn:  
-Well, here's what Isaiah 13:1, 3, 9 says in the Septuagint version: the vision which Isaiah son of Amoz saw against Babylon, that's Iraq. Lift up a standard on the mountain of the plain, exalt the voice to them, beckon with the hand. Now listen to this: open the gates, ye ruler. I give command, and I bring them. Giants are coming to fulfill my wrath, rejoicing at the same time and insulting. And that text goes on to talk about other beings that are of both a monstrous and transgenic propensity that will occupy the territory known today as modern Iraq. Now, I can only you know I've leaped past five hundred pages of research, just jumped there real fast.
+Well, here's what Isaiah 13:1, 3, 9 says in the Septuagint version: the vision which Isaiah son of Amoz saw against Babylon, that's Iraq. Lift up a standard on the mountain of the plain, exalt the voice to them, beckon with the hand. Now listen to this: open the gates, ye ruler. I give command, and I bring them. Giants are coming to fulfill my wrath, rejoicing at the same time and insulting. And that text goes on to talk about other beings that are of both a monstrous and transgenic propensity that will occupy the territory known today as modern Iraq. Now, I can only you know I've leaped past 500 pages of research, just jumped there real fast.
 
 [01:33:39] Art Bell:  
 Thank you.

@@ -152,7 +152,7 @@ Okay, hello, Art.
 Hi there.
 
 [00:23:09] Dolores Cannon:  
-Okay, one thing I wanted to say, I was listening to Linda on there, and you know, I've written ten books, and a lot of the things she is talking about, I've also researched. Well, I'm sure cloning, you know, seeding of the planet Earth, and that we are light. So this is amazing that this is all. We're all seem to be on the same track.
+Okay, one thing I wanted to say, I was listening to Linda on there, and you know, I've written 10 books, and a lot of the things she is talking about, I've also researched. Well, I'm sure cloning, you know, seeding of the planet Earth, and that we are light. So this is amazing that this is all. We're all seem to be on the same track.
 
 [00:23:27] Art Bell:  
 Oh, absolutely, absolutely.
@@ -164,7 +164,7 @@ Uh huh. And like you said, I consider myself a reporter, a researcher of lost kn
 Well, there's plenty of lost knowledge out there, Dolores. Why don't you tell us how you began with Nostradamus?
 
 [00:23:48] Dolores Cannon:  
-Okay, that's what I was thinking. Because I have written ten books, you do want to focus on Nostradamus tonight, so that's what we'll do. All right. First of all, I want to make it very clear that I am not a channeler and I am not a psychic in my own right. I am a hypnotist, a hypnotherapist, and I have been doing past life regression, past life therapy for almost 20 years. This is where you take the person into the other lifetimes to find the answers to the problems in this lifetime. You probably had many people that do that on your show.
+Okay, that's what I was thinking. Because I have written 10 books, you do want to focus on Nostradamus tonight, so that's what we'll do. All right. First of all, I want to make it very clear that I am not a channeler and I am not a psychic in my own right. I am a hypnotist, a hypnotherapist, and I have been doing past life regression, past life therapy for almost 20 years. This is where you take the person into the other lifetimes to find the answers to the problems in this lifetime. You probably had many people that do that on your show.
 
 [00:24:19] Art Bell:  
 I have, and I have a question already. May I ask it?
@@ -413,7 +413,7 @@ Okay, that was a very strange story. If I can tell you what happened. Incidental
 Good luck.
 
 [00:40:44] Dolores Cannon:  
-Yeah, that's the thing, you know, because this doesn't need any fiction writer. It is strange enough in its own right. Leave it alone. Okay, let me explain what happened because I still have problem myself believing what happened. It occurred in 1986, and as I said, I was a past life regressionist, past life therapy, and I was working with a woman who just wanted to go back into a past life to see if she'd had one. She didn't have any problems or anything, just out of curiosity. She didn't know anything about metaphysics. Later, we found out she didn't even know who Nostradamus was. She couldn't even pronounce his name. But I call her a normal woman. But she had ten children, and she was working two jobs to try to take care of this big family. So it isn't the kind of person you could say, well, let's find time here to think up a hoax to fool the world.
+Yeah, that's the thing, you know, because this doesn't need any fiction writer. It is strange enough in its own right. Leave it alone. Okay, let me explain what happened because I still have problem myself believing what happened. It occurred in 1986, and as I said, I was a past life regressionist, past life therapy, and I was working with a woman who just wanted to go back into a past life to see if she'd had one. She didn't have any problems or anything, just out of curiosity. She didn't know anything about metaphysics. Later, we found out she didn't even know who Nostradamus was. She couldn't even pronounce his name. But I call her a normal woman. But she had 10 children, and she was working two jobs to try to take care of this big family. So it isn't the kind of person you could say, well, let's find time here to think up a hoax to fool the world.
 
 [00:41:38] Art Bell:  
 Right.
@@ -647,7 +647,7 @@ And this was all in the prophecies. Also, what they talked about nanotechnology,
 Oh, no kidding! That, that is exactly the stated goal of HAARP.
 
 [00:56:28] Dolores Cannon:  
-I know, you know, because now, you know, whenever all this began happening, you can see why I had to add fifty pages just in this last year alone. We were even had the absolute accurate dates for the passing of the Hale-Bopp and the Hyakutake comet. We were also in there, and these books were first written in 1989 when they were first printed. At that time, but people always said, well, you could say anything, but they were in print long before the Gulf War and all these events began to happen. But Saddam Hussein in the quatrain, definitely it infers that he would die because there's other events that were supposed to happen after his death. And all during the Gulf War, I was on the air about once a day, anywhere way all over the United States. Everybody wanted to know what was going to happen. And at that time, I kept saying that Saddam Hussein would have to die. He would not live out the war. Well, it hasn't happened, but I think that part is still possible.
+I know, you know, because now, you know, whenever all this began happening, you can see why I had to add 50 pages just in this last year alone. We were even had the absolute accurate dates for the passing of the Hale-Bopp and the Hyakutake comet. We were also in there, and these books were first written in 1989 when they were first printed. At that time, but people always said, well, you could say anything, but they were in print long before the Gulf War and all these events began to happen. But Saddam Hussein in the quatrain, definitely it infers that he would die because there's other events that were supposed to happen after his death. And all during the Gulf War, I was on the air about once a day, anywhere way all over the United States. Everybody wanted to know what was going to happen. And at that time, I kept saying that Saddam Hussein would have to die. He would not live out the war. Well, it hasn't happened, but I think that part is still possible.
 
 [00:57:27] Art Bell:  
 Well, that may mean that the war that was being described has not yet occurred.

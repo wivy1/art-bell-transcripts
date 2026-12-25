@@ -455,10 +455,10 @@ Well, even this one was herky-jerky, and I don't mean to put it down because God
 For us too. When I first saw the video, that was almost verbatim. My thoughts was unbelievable that all of a sudden you have this whole trove of witnesses, ranging in age from eight years old to seventy, and about fifty of them. I mean, it's
 
 [00:52:51] Art Bell:  
-About fifty witnesses.
+About 50 witnesses.
 
 [00:52:52] George Zeiler:  
-We have about fifty witnesses total that have come forward on this so far, and we continue to get new contacts.
+We have about 50 witnesses total that have come forward on this so far, and we continue to get new contacts.
 
 [00:53:01] Art Bell:  
 Okay, on my website tonight, under your name, there is a rendition. Let's see, we've got Stan's video number one and Stan's video number two. And by the way, I recommend everybody watch number two and watch it to the very end so you can see what I'm talking about. But on Stan's UFO page, there is now a rendition of what Stan says he saw, what he captured on videotape. A pretty good rendition of it, and it's a really weird looking object. You have seen the image?

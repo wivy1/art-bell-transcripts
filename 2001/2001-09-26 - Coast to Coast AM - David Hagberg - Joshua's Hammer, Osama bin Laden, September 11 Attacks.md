@@ -930,7 +930,7 @@ Right.
 In today's world, we hear an awful lot of things about lax Russian security for their weapons. We hear that some weapons may already have left one of the some of the Russian republics and may be already in the hands of somebody like bin Laden. Is that possible?
 
 [01:34:32] David Hagberg:  
-Oh, absolutely possible. You asked earlier in the show about, or maybe it was earlier when we were talking about doing research. I've been doing this for maybe thirty or forty years. Along the line, I read a magazine, a weekly magazine called Jane's Defence Weekly.
+Oh, absolutely possible. You asked earlier in the show about, or maybe it was earlier when we were talking about doing research. I've been doing this for maybe 30 or 40 years. Along the line, I read a magazine, a weekly magazine called Jane's Defence Weekly.
 
 [01:34:48] Art Bell:  
 Sure.
@@ -966,7 +966,7 @@ It was a country we had declared war upon, and they had killed a lot of our peop
 We were facing a very costly invasion.
 
 [01:37:23] David Hagberg:  
-Yes, and we are still sixty-five years later being vilified for that act. So people who, or countries, or people, or whatever, who own nuclear weapons-that in itself is usually good enough to allow them to sit at the head of the table.
+Yes, and we are still 65 years later being vilified for that act. So people who, or countries, or people, or whatever, who own nuclear weapons-that in itself is usually good enough to allow them to sit at the head of the table.
 
 [01:37:40] Art Bell:  
 Well, this is for a sane person.

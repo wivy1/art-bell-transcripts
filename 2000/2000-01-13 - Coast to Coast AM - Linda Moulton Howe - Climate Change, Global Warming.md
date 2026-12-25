@@ -361,7 +361,7 @@ Oh yeah.
 Yes. Oh sure. The coming ice age. No question about it.
 
 [00:33:37] Caller 3 (John):  
-He's convinced that within the next twenty years, and it will happen overnight.
+He's convinced that within the next 20 years, and it will happen overnight.
 
 [00:33:42] Art Bell:  
 Yeah. Well, that's the contention of my book. A coming global superstorm, that it will occur overnight. You see that the this this global warming thing sort of creeps and creeps and creeps like a rubber band stretching, and then boom! All of a sudden, it snaps, and we get a climate change. And you know we know that's occurred before, as I've said on the various interviews. We've got the woolly mammoths with the green stuff in their mouths. Now they were instantly frozen and in their bellies undigested, so they obviously were instantly frozen. The only other possible explanation scientists try to give because they can't explain it is well they must have fallen down in some sort of giant ice crack or something, but that doesn't explain a how the green stuff was growing on the ice, and it doesn't explain why there were not broken bones in the woolly mammoth's body. It didn't fall down; it got frozen instantly. Otherwise, there's no way in hell that green stuff could still be viable.

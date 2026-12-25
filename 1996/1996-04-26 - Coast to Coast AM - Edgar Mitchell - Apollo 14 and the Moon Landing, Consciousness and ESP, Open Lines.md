@@ -1922,7 +1922,7 @@ That since she couldn't accept a Buddhist shaman healing her.
 I understand.
 
 [02:26:28] Edgar Mitchell:  
-She rejected the healing. Now, interestingly enough, ten years later when she passed away, she still hadn't had an operation because it was pretty risky back in those days. But she never went blind. Her eyesight improved over the years, the ten years remaining to her, so that by the time she passed away, she didn't. She wasn't. Her glasses were a far weaker prescription than when this incident occurred. Very amazing story.
+She rejected the healing. Now, interestingly enough, 10 years later when she passed away, she still hadn't had an operation because it was pretty risky back in those days. But she never went blind. Her eyesight improved over the years, the 10 years remaining to her, so that by the time she passed away, she didn't. She wasn't. Her glasses were a far weaker prescription than when this incident occurred. Very amazing story.
 
 [02:26:56] Art Bell:  
 That's amazing.
@@ -1970,7 +1970,7 @@ Quite possibly.
 That's been a recent concern of scientists. So it's a good reason to have a space program, isn't it?
 
 [02:28:38] Edgar Mitchell:  
-Yep. And you see this illustrates what I'm talking about in our evolutionary path. We are indeed; these events can come under our conscious control. By the time that might happen, see, it's not. They say the probability is very, very low in the next ten thousand years, virtually zero. In within ten thousand years, we certainly would have the technology to divert an object like that with perhaps nuclear nuclear power or some such technology that we could invent by the time that happens. So that illustrates the fact we could bring this sort of natural disaster within our ability to prevent it or change it. We may not be able to get to earthquakes by that time, but again we might. But certainly, it's feasible that we could divert an asteroid that was going to collide with it.
+Yep. And you see this illustrates what I'm talking about in our evolutionary path. We are indeed; these events can come under our conscious control. By the time that might happen, see, it's not. They say the probability is very, very low in the next 10,000 years, virtually zero. In within ten thousand years, we certainly would have the technology to divert an object like that with perhaps nuclear nuclear power or some such technology that we could invent by the time that happens. So that illustrates the fact we could bring this sort of natural disaster within our ability to prevent it or change it. We may not be able to get to earthquakes by that time, but again we might. But certainly, it's feasible that we could divert an asteroid that was going to collide with it.
 
 [02:29:35] Art Bell:  
 All right, there are many who have prophets, people who claim to see. You mentioned earthquakes. Gordon Michael Scallion, he's a fellow I work with, brilliant guy. Others who see great earth changes coming, great great earthquakes coming, and indeed I look at our society right now. We're dealing with the story this morning of a six-year-old who may have or is alleged to have planned the murder of a 30-day-old child. This sort of thing, events socially, economically, politically, seem to be in rapid deterioration and events appear to be quickening. Geologic events as well. Have you looked at that?

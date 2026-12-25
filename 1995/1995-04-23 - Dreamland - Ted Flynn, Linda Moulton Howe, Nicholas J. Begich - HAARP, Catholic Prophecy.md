@@ -788,7 +788,7 @@ Yeah, as a matter of fact, the the odd things are going to increase. We're going
 And that was?
 
 [01:13:05] Ted Flynn:  
-And that said that all would come to completion, including the great tribulation in these next ten years. And it's called the name of the message, which is actually several pages. It's called "These Ten Years." "All that I have prophesied since La Salette will come to completion, including the great tribulation."
+And that said that all would come to completion, including the great tribulation in these next 10 years. And it's called the name of the message, which is actually several pages. It's called "These Ten Years." "All that I have prophesied since La Salette will come to completion, including the great tribulation."
 
 So we're looking, you know, to where it has been said that these next ten years from 1988 to '98, of which we don't speculate, but has been given that they're going to be very, very tumultuous, catastrophic, and some fairly severe events. That I personally think the the extraordinary will become ordinary, and literally almost everything you've played on your news tonight has been along that vein.
 

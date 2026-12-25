@@ -995,7 +995,7 @@ You're right about that. I mean, if they blow up L.A., then all bets are off in 
 Yeah, but you know, there's many alternatives much short of that. Once again, our problem here is the intricate, just like World War One, the intricate ties of defense relationships. The Japanese and the Taiwanese have a very intricate and closely tied military relationship. In order for China to step off onto Taiwan, they would immediately confront Japanese forces, which, of course, are tied to us by a strategic and defense relationship embodied in treaty. In order for them to defend Taiwan against any potential saving force from the U.S. Navy, the Chinese would have to attack our bases in Guam and Okinawa. They may not have to do those with nuclear weapons. We may be faced with nuclear weapons at sea only.
 
 [01:30:34] Art Bell:  
-Well, there's a lot on Okinawa. I lived there ten years. I know the and you know scattered up and down that island. I mean, it's two to twelve miles wide and sixty some odd miles long, it's big island, with and it's just military end to end, pretty much. So, they would have to pretty much destroy Okinawa.
+Well, there's a lot on Okinawa. I lived there 10 years. I know the and you know scattered up and down that island. I mean, it's two to twelve miles wide and sixty some odd miles long, it's big island, with and it's just military end to end, pretty much. So, they would have to pretty much destroy Okinawa.
 
 [01:30:56] Charles R. Smith:  
 Well, you know, once again, when we're referring to the Chinese intermediate and short-range ballistic missile force, which they have a tremendous advantage because we don't have any.

@@ -660,7 +660,7 @@ Yes.
 And that's very different than terrorists who have Lenin-like cells and there's lots of terrorists on the planet. They're probably going to be a lot more in the future, but I don't think it's fair to say that the people who are necessarily blowing themselves up are anything more than local resisters may be brainwashed. Maybe you know a lot of things could account for that, but I don't think there's a handful, Zarqawi, that most of the people engaged in combat right now on the other side are terrorists.
 
 [01:01:17] Art Bell:  
-All right, let me trail back to the question I asked. Mathematically, let's say in the next ten years, what are the odds within the next decade of a major 9/11 or greater incident?
+All right, let me trail back to the question I asked. Mathematically, let's say in the next 10 years, what are the odds within the next decade of a major 9/11 or greater incident?
 
 [01:01:29] Bart Kosko:  
 I would bet at least 90%.
@@ -1056,7 +1056,7 @@ You know, we keep hearing kind of a scare sense that we're going to hit it in th
 Well, we should be able to project, shouldn't we, fairly reasonably when we get to the molecular stopping point. What's your best guess?
 
 [01:36:00] Bart Kosko:  
-It's a fuzzy boundary. I think we will have surmounted it within ten years. But here's what we can do: we can kind of stop in front of it, Art, and spend a lot of time improving the efficiency of the chips we have in the software. And
+It's a fuzzy boundary. I think we will have surmounted it within 10 years. But here's what we can do: we can kind of stop in front of it, Art, and spend a lot of time improving the efficiency of the chips we have in the software. And
 
 [01:36:13] Art Bell:  
 Well, we might have to do that if we're not ready for the leap.
@@ -1332,7 +1332,7 @@ Something like that, and I have recently published myself last month in the jour
 As of last month, all right. You seem to inject a caveat with the switch to digital. Now, why do you imagine there may perhaps be less chance that digital will be slow cooking our brains? I'm sorry to keep it at the basics, but-
 
 [01:55:55] Bart Kosko:  
-Yeah, well, just because the frequency structure can be so different, the processing going on inside, the heat dissipation can be different, and you know the first study you'd want to conduct is would be to compare ten years of analog listening with ten years of digital and just see if there's an observed effect. Then we would guess at hundreds, maybe thousands of possible reasons. There are all sorts of things that can happen with frequencies and harmonic overtones and things like that. That in the mathematical literature suggest lead to a noise boost. It may not be a noise boost at all.
+Yeah, well, just because the frequency structure can be so different, the processing going on inside, the heat dissipation can be different, and you know the first study you'd want to conduct is would be to compare 10 years of analog listening with 10 years of digital and just see if there's an observed effect. Then we would guess at hundreds, maybe thousands of possible reasons. There are all sorts of things that can happen with frequencies and harmonic overtones and things like that. That in the mathematical literature suggest lead to a noise boost. It may not be a noise boost at all.
 
 [01:56:27] Art Bell:  
 No, no, you're right. In fact, you're familiar with HAARP at all? It's a project up in Alaska that's throwing immense amounts of RF up to the ionosphere, literally capable of burning a hole in the ionosphere. And they're modulating HAARP this tremendous signal with different tones, and they're coming up with a sum and a difference of those beats against each other to achieve a magnified effect in the ionosphere. And it sounds like a little like what you're talking about right now with the combination of tones, right?

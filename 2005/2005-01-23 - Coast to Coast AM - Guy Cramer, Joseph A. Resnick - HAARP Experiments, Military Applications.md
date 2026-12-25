@@ -134,7 +134,7 @@ Number eleven. So sadly, that was a correct prediction and very shook him awfull
 Yeah, you almost wonder because of the time factor if it might have been a healthcare worker somehow attached to the case.
 
 [00:25:59] Art Bell:  
-I don't know. I mean, you, I suppose you could jump to some sort of conclusion like that because Johnny Carson. You know, I had no clue, and I don't think the rest of the world really did either that he was ill, emphysema. So that would have been a fairly long-term, protracted illness, I would think. But he kept it from everybody, and so it was, unless it was something like you know a healthcare worker close to him or something of that order. There shouldn't have been a hint of it, and you would have imagined Johnny would have had another ten years easily, because he, you know, you just never heard anything. So of course it's a really big shock. Wildcard line, you're on the air. Hello.
+I don't know. I mean, you, I suppose you could jump to some sort of conclusion like that because Johnny Carson. You know, I had no clue, and I don't think the rest of the world really did either that he was ill, emphysema. So that would have been a fairly long-term, protracted illness, I would think. But he kept it from everybody, and so it was, unless it was something like you know a healthcare worker close to him or something of that order. There shouldn't have been a hint of it, and you would have imagined Johnny would have had another 10 years easily, because he, you know, you just never heard anything. So of course it's a really big shock. Wildcard line, you're on the air. Hello.
 
 [00:26:46] Caller 4:  
 Hi Art, how you doing?
@@ -514,7 +514,7 @@ Of what I've seen, 99%.
 99% is secret.
 
 [00:51:21] Joseph A. Resnick:  
-Of what I've seen, but I don't see everything. I only see bits and pieces of it, and by the time I get it, it's sometimes it's ten years later before I realize the significance of what is what has been done or what project I've worked on.
+Of what I've seen, but I don't see everything. I only see bits and pieces of it, and by the time I get it, it's sometimes it's 10 years later before I realize the significance of what is what has been done or what project I've worked on.
 
 [00:51:35] Art Bell:  
 I see.
@@ -871,7 +871,7 @@ Ah, yes, sir.
 What is your area of expertise, or what? Where do you fit in with HAARP, Doctor?
 
 [01:08:57] Joseph A. Resnick:  
-Okay. Actually, I first became involved with HAARP or heard the term the first time back in 1983 during the Reagan years. There was some talk about establishing a new agency called DARPA, Defense Advanced Projects Agency. And at that time, I was developing some technologies with regard to microstructures, microcapsules, miniature heat exchangers, that sort of thing. And I became involved at the behest of some contacts at NASA, where I was working on some other projects. And one thing led to another, and I got involved and did some work. And again, I didn't know what I was doing until about ten years later. I happened to see some of these coatings that are taught in one of my U.S. patents, the patent 5,523,757, which is the stealth technology patents, and the patent 5,163,504. I think Guy, you've posted those on the website so that the listeners can take a look at them.
+Okay. Actually, I first became involved with HAARP or heard the term the first time back in 1983 during the Reagan years. There was some talk about establishing a new agency called DARPA, Defense Advanced Projects Agency. And at that time, I was developing some technologies with regard to microstructures, microcapsules, miniature heat exchangers, that sort of thing. And I became involved at the behest of some contacts at NASA, where I was working on some other projects. And one thing led to another, and I got involved and did some work. And again, I didn't know what I was doing until about 10 years later. I happened to see some of these coatings that are taught in one of my U.S. patents, the patent 5,523,757, which is the stealth technology patents, and the patent 5,163,504. I think Guy, you've posted those on the website so that the listeners can take a look at them.
 
 [01:10:04] Art Bell:  
 What are those patents for?

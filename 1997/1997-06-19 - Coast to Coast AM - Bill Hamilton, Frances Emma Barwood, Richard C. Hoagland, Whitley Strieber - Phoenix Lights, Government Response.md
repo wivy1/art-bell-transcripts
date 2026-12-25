@@ -1226,7 +1226,7 @@ Very much so, and I've been really close to this on a personal basis, and I woul
 Wow!
 
 [02:09:08] Whitley Strieber:  
-The we've got a database, you know, of thirty thousand letters, and we called out a hundred letters that are not exceptional letters, but they're a cross section of what we've got, and got permission from each of these people to publish the letters, and they're going to be published. And what they will reflect is, first of all, what is undoubtedly the most complex human experience that has ever existed, bar none. But also, that people may not be having a particularly good time with this, but they are coping with it surprisingly well. Surprisingly well. The average person is a surprisingly adept creature. People can do this. I mean, if this comes into an ordinary family, they can handle it.
+The we've got a database, you know, of 30,000 letters, and we called out 100 letters that are not exceptional letters, but they're a cross section of what we've got, and got permission from each of these people to publish the letters, and they're going to be published. And what they will reflect is, first of all, what is undoubtedly the most complex human experience that has ever existed, bar none. But also, that people may not be having a particularly good time with this, but they are coping with it surprisingly well. Surprisingly well. The average person is a surprisingly adept creature. People can do this. I mean, if this comes into an ordinary family, they can handle it.
 
 [02:10:07] Art Bell:  
 More than in other words, more than the government or institutions give individuals credit for being.
@@ -1592,7 +1592,7 @@ Darn, because I would sure like to know. And yeah, and Whitley, that brings up a
 Well, it's interesting that between my wife and I, we've read over two hundred thousand letters.
 
 [02:50:17] Art Bell:  
-Wow, a lot of letters! Wow, it's a lot of letters in ten years.
+Wow, a lot of letters! Wow, it's a lot of letters in 10 years.
 
 [02:50:20] Whitley Strieber:  
 And in those letters, we have one in which there was a death connected with close encounter, and it's not at all obvious that the man was killed by the visitors. To the contrary, his death was much more mysterious.

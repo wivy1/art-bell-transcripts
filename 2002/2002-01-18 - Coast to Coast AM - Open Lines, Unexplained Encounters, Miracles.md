@@ -769,7 +769,7 @@ Yeah. Calling about from Portage, Michigan, a few years ago. There was a mass ve
 A mass vehicle abduction?
 
 [01:11:17] Caller 15:  
-Yeah, where the guy who I read this from offline says that you know about good twenty cars were taken off the highway, and you know, was taken you know different directions facing when this was all over, and you know, no accidents apparently and all that.
+Yeah, where the guy who I read this from offline says that you know about good 20 cars were taken off the highway, and you know, was taken you know different directions facing when this was all over, and you know, no accidents apparently and all that.
 
 [01:11:35] Art Bell:  
 But they just disappeared.

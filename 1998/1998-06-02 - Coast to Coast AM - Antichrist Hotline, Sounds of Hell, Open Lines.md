@@ -1327,7 +1327,7 @@ I was watching the news the other day. Or actually, it was Discovery Channel.
 Yes.
 
 [01:15:24] Caller 17 (Chris):  
-And they had something about the Sphinx on there that is possibly dated fifteen thousand years before the Egyptians.
+And they had something about the Sphinx on there that is possibly dated 15,000 years before the Egyptians.
 
 [01:15:33] Art Bell:  
 There are many who believe that, yes.
@@ -3331,7 +3331,7 @@ What's coming?
 That's right.
 
 [02:22:18] Caller 39:  
-Same thing that's been coming to us right now, but only worse. And you're looking at about ten years tops. Ten years tops, and this place is going to be mine.
+Same thing that's been coming to us right now, but only worse. And you're looking at about 10 years tops. Ten years tops, and this place is going to be mine.
 
 [02:22:32] Art Bell:  
 Completely yours.
@@ -3643,7 +3643,7 @@ Yeah, if there's some mystical presence to anything, I thought well, I should kn
 some of it. Do you do you willingly accept your lot in life?
 
 [02:31:41] Caller 40:  
-Yeah, I do. It's beautiful. It's supposed to happen. Nothing's happening by mistake. This is supposed to happen. You're living a story, and you're being taught along those lines up till this point. Do you really think that life can just go on? That that we can just that in two thousand years they'll still be thinking of Christ and Christianity the way they are now? You have to, of course not. You have it has to evolve, and the evolution of that is slightly painful, sort of like losing your virginity. You're going to evolve mentally, and you're going to have to face suffering to do that. And something has come along to cause it.
+Yeah, I do. It's beautiful. It's supposed to happen. Nothing's happening by mistake. This is supposed to happen. You're living a story, and you're being taught along those lines up till this point. Do you really think that life can just go on? That that we can just that in 2,000 years they'll still be thinking of Christ and Christianity the way they are now? You have to, of course not. You have it has to evolve, and the evolution of that is slightly painful, sort of like losing your virginity. You're going to evolve mentally, and you're going to have to face suffering to do that. And something has come along to cause it.
 
 [02:32:15] Art Bell:  
 So the suffering is on the way, and you are the delivery boy.

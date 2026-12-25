@@ -877,7 +877,7 @@ Oh, we do, and we tell them to come up and see it. You know, you wouldn't believ
 I'll say this to you, James. A lot of people have come to your ranch. They have seen these things, and I have yet to get any fast blast or email from anybody who says, you know, hey, I went up to the ranch, and it was obviously a bunch of baloney. I've not had one of those, not one. So the people who have actually gone to your ranch are all on your side?
 
 [01:53:15] James Gilliland:  
-Yeah, we've had we have had a couple. We had like two weeks once where nothing was flying. We didn't see anything, and every once in a while we'll have like three or four days or a week of just no activity at all. And then, you know, right after that, we could see as many as fifty ships.
+Yeah, we've had we have had a couple. We had like two weeks once where nothing was flying. We didn't see anything, and every once in a while we'll have like three or four days or a week of just no activity at all. And then, you know, right after that, we could see as many as 50 ships.
 
 [01:53:35] Art Bell:  
 And so, do you have any idea what causes a large amount of activity? And you know, and what is there any is there anything that brings it on? Are you able to do anything to actually bring it on, or are you not at all in control?

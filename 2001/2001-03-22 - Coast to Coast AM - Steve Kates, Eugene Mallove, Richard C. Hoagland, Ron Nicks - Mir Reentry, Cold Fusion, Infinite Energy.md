@@ -197,7 +197,7 @@ Right. We're waiting, as I said. U.S. Space Command will issue a complete analys
 Do you feel nostalgic now? Yeah, I really feel sorry that it's gone.
 
 [00:18:36] Steve Kates:  
-I feel sorry. I mean, a lot of people were knocking the space station, but you know, we learned a lot over the course of the fifteen years from the space station, and though pieces in the ocean, of course, meaning Mir. Obviously, I think there's a whole new frontier ahead.
+I feel sorry. I mean, a lot of people were knocking the space station, but you know, we learned a lot over the course of the 15 years from the space station, and though pieces in the ocean, of course, meaning Mir. Obviously, I think there's a whole new frontier ahead.
 
 [00:18:50] Art Bell:  
 Well, I was told that for those who stayed on Mir, it was like a course in terror. That a lot did go wrong.
@@ -617,7 +617,7 @@ Yes. All right, fine.
 So how does a company, basically? How does a company? How does a company survive if it can't, A, make a working device that powers a car?
 
 [01:21:00] Art Bell:  
-Well, but, doctor, if you can make a working device, you can knock a lot of criticism. Right? That will happen. That will happen. When? I mean, twelve years is a long time. If this is a viable, you're laying it on me. It's a viable process. I am proven fine. So why wouldn't somebody circumvent all the BS and just build a machine and say here?
+Well, but, doctor, if you can make a working device, you can knock a lot of criticism. Right? That will happen. That will happen. When? I mean, 12 years is a long time. If this is a viable, you're laying it on me. It's a viable process. I am proven fine. So why wouldn't somebody circumvent all the BS and just build a machine and say here?
 
 [01:21:27] Eugene Mallove:  
 All right, I'll give you two real simple answers.
@@ -779,7 +779,7 @@ You know, Richard says all the time, "Isn't it suspicious that we haven't been b
 Oh yes,
 
 [01:33:19] Art Bell:  
-Damn right, it's suspicious. I agree with him. Isn't it? And to me, it's beyond suspicious that twelve years after these fellows took off for Europe, nobody has any sort of demonstration model. Now that that is-
+Damn right, it's suspicious. I agree with him. Isn't it? And to me, it's beyond suspicious that 12 years after these fellows took off for Europe, nobody has any sort of demonstration model. Now that that is-
 
 [01:33:33] Eugene Mallove:  
 Well, how do you define? Let me ask you something, Art and Richard. How do you define demonstration model? If you mean what is normally meant in science, a viable machine, a repeatable-

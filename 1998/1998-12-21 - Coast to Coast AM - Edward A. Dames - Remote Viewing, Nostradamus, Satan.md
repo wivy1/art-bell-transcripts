@@ -1790,7 +1790,7 @@ Well, look, sir. I'm telling you right now.
 Okay.
 
 [01:50:54] Art Bell:  
-I have seven minutes to the bottom of the hour. I can only allot so much for each caller. The longer we spend talking about whether or not you're going to make it-
+I have 7 minutes to the bottom of the hour. I can only allot so much for each caller. The longer we spend talking about whether or not you're going to make it-
 
 [01:51:00] Caller 9 (Patrick):  
 Okay. Well, my last- to close my statement, my last words would be something to the effect of, "Gentlemen, thank you. Good night." Major Dames, what are your thoughts on MKULTRA? And if you're thinking of remote viewing Satan, why not start with Colonel - I understand now possibly General - Michael Aquino, who's the head of the Temple of Set, and is also in Army PSYOPs?

@@ -542,7 +542,7 @@ Well, yes, that's it. They're kind of like a heat engine that it allows the heat
 Okay. When the people at the National Weather Service or NOAA are asked whether you know any part of this can be attributed to global warming, forget the argument now about whether man's hand or a you know a natural cycle of nature is upon us. Whatever it is, it does seem as though everything's getting warmer. The water, the air, we're getting all these new records all the time. And the Gulf is how warm, Lyn?
 
 [00:56:10] Lyn Whitlake:  
-Well, water temperature here off the South Louisiana coast, off of Cameron here, has been running ninety, ninety-one degrees recently. My God! And I don't remember that ever happening since I've lived here in about thirty years now. Generally speaking, we peak out in the mid 80s during the summertime, and 87, 88 would be considered very unusual. And I do not ever remember. It may have happened, and I just didn't see it. But I don't ever remember seeing 90 degree water temperatures before.
+Well, water temperature here off the South Louisiana coast, off of Cameron here, has been running ninety, ninety-one degrees recently. My God! And I don't remember that ever happening since I've lived here in about 30 years now. Generally speaking, we peak out in the mid 80s during the summertime, and 87, 88 would be considered very unusual. And I do not ever remember. It may have happened, and I just didn't see it. But I don't ever remember seeing 90 degree water temperatures before.
 
 [00:56:39] Art Bell:  
 So, so then, is it really fair that somebody from NOAA, for example, would laugh and shake their head, "No way," when asked whether global warming might be a factor in what's going on here?

@@ -443,7 +443,7 @@ Yes.
 And when George started doing his part full time. Yes. And I wondered, why did you, where did you live? Do you live where you do now? Or did you move there after you retired?
 
 [00:38:35] Art Bell:  
-Oh no, I've lived here for perhaps thirteen years longer than you've been listening to me. So I've been here a long time, dear.
+Oh no, I've lived here for perhaps 13 years longer than you've been listening to me. So I've been here a long time, dear.
 
 [00:38:45] Caller 7 (Janie):  
 Okay. And I wondered, do you know that all security clearances are not equal from agency to agency?

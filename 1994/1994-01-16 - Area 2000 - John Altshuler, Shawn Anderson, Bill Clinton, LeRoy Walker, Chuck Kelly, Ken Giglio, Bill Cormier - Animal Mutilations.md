@@ -283,7 +283,7 @@ Sure, good way to end a career.
 Well, it leads to a lack of credibility, and that's why I have persisted, and I have been absolutely dogmatic in my own presentations of saying these are the data, these are the findings. You come to your own conclusions. I'm not going to tell you what they are. Yeah, this is up to you. And I do that tonight, as I have done it every other time.
 
 [00:33:29] Art Bell:  
-Indeed, and I don't blame you a bit, Doctor. We are at the top of an hour, and we're going to do five minutes of news. So I would ask that you relax for five minutes, and we'll be right back to you. All right. All right, Doctor. Take care, Doctor Altshuler from Colorado. Animal mutilations-the subject-and this is some fascinating stuff. We'll be back to it in just a moment. You're listening to Area 2000 from Las Vegas. I'm Art Bell.
+Indeed, and I don't blame you a bit, Doctor. We are at the top of an hour, and we're going to do 5 minutes of news. So I would ask that you relax for 5 minutes, and we'll be right back to you. All right. All right, Doctor. Take care, Doctor Altshuler from Colorado. Animal mutilations-the subject-and this is some fascinating stuff. We'll be back to it in just a moment. You're listening to Area 2000 from Las Vegas. I'm Art Bell.
 
 [00:34:03] Unknown Speaker 1 (recording):  
 The downtown. This is KDWN, Las Vegas.

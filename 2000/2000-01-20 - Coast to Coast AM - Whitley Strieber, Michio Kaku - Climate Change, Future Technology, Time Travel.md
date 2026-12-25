@@ -34,7 +34,7 @@ And in Germany, it hit the bestseller list, and it created quite a controversy. 
 Well, let's do a little bit of that. In other words, here we are. It is now 2000. Purists say it doesn't begin till 2001, but it seems here to me. Where is- where are we going? Everywhere you look now, everywhere you look, everything's dot-com, ad nauseam. I mean, it's everywhere. The Internet is everywhere. Where is it going from here?
 
 [00:10:18] Michio Kaku:  
-Well, as I mentioned on CNN, we're entering what we physicists call the third stage of computing. The first stage of computing was like when IBM had gigantic mainframe computers, and you had a hundred scientists clamoring to get on one computer.
+Well, as I mentioned on CNN, we're entering what we physicists call the third stage of computing. The first stage of computing was like when IBM had gigantic mainframe computers, and you had 100 scientists clamoring to get on one computer.
 
 [00:10:35] Art Bell:  
 Right,
@@ -438,7 +438,7 @@ Very useful. So the future's going to be a lot of fun, I think.
 Well, it sounds like it. I guess it's a double-edged sword all the way, and it does seem to be coming on very rapidly. One thing that did not come on rapidly, and everybody's still waiting for, is this promised revolution. By now, we were supposed to have robots that would tend to our needs and take care of us and run around and do all the nasty things we didn't want to do. What happened to them?
 
 [00:35:13] Michio Kaku:  
-Okay. Well, first of all, some mathematicians keep claiming every twenty years that in twenty more years we're going to be zoo animals, robot creations that throw peanuts at us and make us dance, just like we make animals dance in zoos. That's not going to happen for many a decade. People in computer science do not understand two big problems. The first is common sense, and the second is vision. Robots can listen; they don't understand what they hear. They can see; they don't understand what they are looking at. Our most advanced robot, one of them is on Mars. It's the Mars Rover. The Mars Rover has the intelligence of a retarded cockroach. You know, if you see a cockroach on your table and you raise your hand.
+Okay. Well, first of all, some mathematicians keep claiming every 20 years that in twenty more years we're going to be zoo animals, robot creations that throw peanuts at us and make us dance, just like we make animals dance in zoos. That's not going to happen for many a decade. People in computer science do not understand two big problems. The first is common sense, and the second is vision. Robots can listen; they don't understand what they hear. They can see; they don't understand what they are looking at. Our most advanced robot, one of them is on Mars. It's the Mars Rover. The Mars Rover has the intelligence of a retarded cockroach. You know, if you see a cockroach on your table and you raise your hand.
 
 [00:36:00] Art Bell:  
 Actually, it's a retarded, dead cockroach now.
@@ -526,7 +526,7 @@ And by 2020, by the way, you'll have a credit card with all your genes on it. Yo
 Okay, that's step one. Right, but
 
 [00:40:25] Michio Kaku:  
-Step two, the doctor will give you a shot in the arm, not to cure, you know, measles or chickenpox, but to cure cystic fibrosis, to cure Tay-Sachs for Jews, to cure sickle cell anemia for African Americans, and we'll be able to cure many genetic diseases within about twenty years.
+Step two, the doctor will give you a shot in the arm, not to cure, you know, measles or chickenpox, but to cure cystic fibrosis, to cure Tay-Sachs for Jews, to cure sickle cell anemia for African Americans, and we'll be able to cure many genetic diseases within about 20 years.
 
 [00:40:43] Art Bell:  
 And then eventually, we will cure old age, right? As a matter of fact, I have a aging. I have a Dr. Klatz that I've interviewed, and he said, "Look, if you if you can hang on for about another 35 or 40 years, he thinks there will be an answer that will allow the cessation or even the reversal of the aging process."
@@ -571,7 +571,7 @@ Well, I think it's a good thing because I think the human potential can be fully
 Well, that brings up what I what I what touched on here at the top of the hour. I was thinking during the break, we have people without partners now. With this cyber revolution, the complete experience, without getting too graphic here, it seems to me could be embraced by a user. And would the need for a man and the need for a woman to have a man more or less fade into the woodwork?
 
 [00:45:46] Michio Kaku:  
-I don't think so. I think cybersex is going to revolutionize relations between men and women. Of course, but I think initially it's going to increase our interaction between the sexes. Within twenty years, for example, you'll simply talk to the wall screen on Friday night and say, "Mirror, mirror on the wall, who's available on Friday night?" And your wall screen will contact all the other wall screens of people who are also talking to their wall screens, wondering who's available on Friday night, and will match all your characteristics, your choices, income level, looks, all that kind of stuff. And boom, you'll see all the faces and profiles of people who are able and willing to go out with you on Friday night.
+I don't think so. I think cybersex is going to revolutionize relations between men and women. Of course, but I think initially it's going to increase our interaction between the sexes. Within 20 years, for example, you'll simply talk to the wall screen on Friday night and say, "Mirror, mirror on the wall, who's available on Friday night?" And your wall screen will contact all the other wall screens of people who are also talking to their wall screens, wondering who's available on Friday night, and will match all your characteristics, your choices, income level, looks, all that kind of stuff. And boom, you'll see all the faces and profiles of people who are able and willing to go out with you on Friday night.
 
 [00:46:26] Art Bell:  
 I see, but it would still be a physical, a real physical union. In other words, you wouldn't meet in cyberspace somewhere having a collective experience.
@@ -1043,7 +1043,7 @@ The heat of ocean water.
 And just two days ago, every single network, like somebody threw a switch, did a great big story on whoa climate change. Mm-hmm. It's like everybody woke up at once. I don't know. The media works that way somehow. And suddenly, it was climate change. This big horseshoe thing they've now found in the Pacific, La Niña and El Niño. They don't explain what's going on anymore. So now they have this horseshoe thing they're talking about. Mm-hmm. And they're talking about a generation of climate change.
 
 [01:18:48] Michio Kaku:  
-That's right, and the Europeans are definitely worried about this. You know, the Alps may melt. The ice caps could very well melt within fifty years. And also, if you probably look at a map of the Earth, you realize that England is actually quite north, has a northerly latitude.
+That's right, and the Europeans are definitely worried about this. You know, the Alps may melt. The ice caps could very well melt within 50 years. And also, if you probably look at a map of the Earth, you realize that England is actually quite north, has a northerly latitude.
 
 [01:19:05] Art Bell:  
 That's right.
@@ -1206,7 +1206,7 @@ I think that makes a lot of sense. Some people look at computers as being cold a
 Well, I was going to say, Doctor, though we might not do that in cyberspace, meet our spiritual selves. What about as we move to a type two or a type three? If we make it, odds are fairly small. But if we make it, will we eventually either meet God or realize we are God.
 
 [01:33:46] Michio Kaku:  
-Well, I think even within the next century, we'll have powers usually reserved to a Greek god. Greek gods, as you know, were able to animate the inanimate. They were able to create life in their image in Greek mythology. We'll have that capability, you know, within fifty to a hundred years of being able to animate inanimate objects and extend the lifespan of living things and create life forms that never walked the surface of the earth before. 
+Well, I think even within the next century, we'll have powers usually reserved to a Greek god. Greek gods, as you know, were able to animate the inanimate. They were able to create life in their image in Greek mythology. We'll have that capability, you know, within 50 to 100 years of being able to animate inanimate objects and extend the lifespan of living things and create life forms that never walked the surface of the earth before. 
 
 The question is, do we have the wisdom of Solomon to go with this tremendous power? And this is where spirituality and a sense of wholeness with the universe comes from. I'm not talking about you know, psychobabble and touchy-feely New Age stuff. I'm talking about something very practical. These are enormously powerful inventions we're talking about. We're talking about being able to recreate life forms in a test tube that never walked the surface of the Earth before.
 

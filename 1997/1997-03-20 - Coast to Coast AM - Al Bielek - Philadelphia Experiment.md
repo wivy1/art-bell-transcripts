@@ -751,7 +751,7 @@ Do you have any any any memory of what the ratio of rotations was?
 Yes.
 
 [00:52:44] Al Bielek:  
-As I said, it was pi over two radians. That means actually, in essence, it took four seconds for the magnetic field to rotate 360 degrees. The RF field was pi radians per second, which meant it took two seconds for the electric field to rotate 360 degrees. So the electric field rotated at twice the speed of the magnetic.
+As I said, it was pi over two radians. That means actually, in essence, it took 4 seconds for the magnetic field to rotate 360 degrees. The RF field was pi radians per second, which meant it took 2 seconds for the electric field to rotate 360 degrees. So the electric field rotated at twice the speed of the magnetic.
 
 [00:53:06] Art Bell:  
 All right. So all of this was up on deck, right?

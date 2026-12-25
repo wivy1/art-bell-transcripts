@@ -504,7 +504,7 @@ Well, at least we can talk about it, and here you and I are talking about it, ri
 But no. Suppose there were some government regulation that required everything of this sort be run by what run by a committee or something. I don't know.
 
 [01:15:24] Peter Ward:  
-Wouldn't have to be a committee. But the opposite is even scarier. Again, I was at this conference, Harvard. Freeman Dyson was there, the great Freeman Dyson, the physicist, and he said he views the revolution coming at us not so much the computer revolution anymore, but the biological revolution. And one of the examples he gave just floored me. He said, "I expect that in fifty years from now, instead of giving kids video games, we will give them biological kits where they get to design their own life forms." But then he says, "Of course, we shouldn't let them have viruses. We'll tell the kids you can do anything except mess with viruses because that could hurt us." Look, I have a twelve-year-old kid. If you told him not to touch the viruses, that's the first thing they'd go for.
+Wouldn't have to be a committee. But the opposite is even scarier. Again, I was at this conference, Harvard. Freeman Dyson was there, the great Freeman Dyson, the physicist, and he said he views the revolution coming at us not so much the computer revolution anymore, but the biological revolution. And one of the examples he gave just floored me. He said, "I expect that in 50 years from now, instead of giving kids video games, we will give them biological kits where they get to design their own life forms." But then he says, "Of course, we shouldn't let them have viruses. We'll tell the kids you can do anything except mess with viruses because that could hurt us." Look, I have a twelve-year-old kid. If you told him not to touch the viruses, that's the first thing they'd go for.
 
 [01:16:06] Art Bell:  
 Of course, yes.
@@ -796,7 +796,7 @@ Well, we've been looking at these mass extinction boundaries for a long time. Ag
 I've never been one to believe that Earth is actually alive, but my belief system-and it's just mine-says that Mother Nature doesn't get angry; she just gets even. In other words, when there become too many people on the Earth for nature to support us, and things get so far out of balance, then you know a little microbe or something is issued that straightens all that out by taking out half of the people on the planet or something. And so, I guess that kind of fits in with what you're saying.
 
 [01:54:26] Peter Ward:  
-Yeah, it could be the Gaia hypothesis king himself, a man named James Lovelock, really smart guy, and he was the person who first figured there couldn't be life on Mars because the atmosphere showed no evidence of life on Mars ten years before the Vikings of the mid-'70s. But then he moved on to believe that the Earth is alive, that the Earth is some giant super organism.
+Yeah, it could be the Gaia hypothesis king himself, a man named James Lovelock, really smart guy, and he was the person who first figured there couldn't be life on Mars because the atmosphere showed no evidence of life on Mars 10 years before the Vikings of the mid-'70s. But then he moved on to believe that the Earth is alive, that the Earth is some giant super organism.
 
 [01:54:49] Art Bell:  
 Right.

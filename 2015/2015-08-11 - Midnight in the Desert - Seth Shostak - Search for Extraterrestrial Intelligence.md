@@ -1049,7 +1049,7 @@ Well, Art, I'm not sure I can answer the question. I long delay echoes. I've cer
 Even so, even if it did, the math doesn't work.
 
 [01:18:19] Seth Shostak:  
-Well, it depends on the angle of the bounce, but you know, the moon. You ruled out the moon, but you shouldn't rule out the moon. The moon is a quarter of a million miles away, so to go there and back is a half a million miles. So the 500,000 miles, the speed of light is 186,000 miles a second. So to go to the moon and back takes a little over three seconds.
+Well, it depends on the angle of the bounce, but you know, the moon. You ruled out the moon, but you shouldn't rule out the moon. The moon is a quarter of a million miles away, so to go there and back is a half a million miles. So the 500,000 miles, the speed of light is 186,000 miles a second. So to go to the moon and back takes a little over 3 seconds.
 
 [01:18:39] Art Bell:  
 Right.

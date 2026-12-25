@@ -662,7 +662,7 @@ He he said he was going to be in Washington in a few days and would like to meet
 Wow!
 
 [00:43:54] Wayne Green:  
-As I went from he had a driver, the fellow who had been teaching all of these people, drive me from one end of the country to the other, and I went to every major city in Jordan and met the amateur radio clubs, and they were just at that time about to start putting in their first electronic manufacturing plant, and I visited there again about ten years later. And Prince Raad, JY2RZ, who is the head of the Royal Jordanian Amateur Radio Society, held a special meeting and had several hundred amateurs there and introduced me as the person having more of an effect on the country of Jordan than anyone other than the king himself.
+As I went from he had a driver, the fellow who had been teaching all of these people, drive me from one end of the country to the other, and I went to every major city in Jordan and met the amateur radio clubs, and they were just at that time about to start putting in their first electronic manufacturing plant, and I visited there again about 10 years later. And Prince Raad, JY2RZ, who is the head of the Royal Jordanian Amateur Radio Society, held a special meeting and had several hundred amateurs there and introduced me as the person having more of an effect on the country of Jordan than anyone other than the king himself.
 
 [00:44:37] Art Bell:  
 Wow!
@@ -882,7 +882,7 @@ Yeah, because EMFs also are harmful, and I don't know if you've read much about 
 I've heard that from a lot of people.
 
 [00:58:43] Wayne Green:  
-Right. Well, there's several. There's there's a couple of really good books out on that, and of course, as I say, I recommend. Oh, one of the best books that I read recently is called "Maximize Immunity" by Doctor Bruno Comby, and a French doctor, and he has changed my way of eating completely. So, but there are a whole bunch of these books, and I've got a, as I say, a list of forty nine books that I recommend, and some of them are exciting. For instance, I have one book that explains how you can communicate with animals, and I don't mean just simple communication. I mean in depth.
+Right. Well, there's several. There's there's a couple of really good books out on that, and of course, as I say, I recommend. Oh, one of the best books that I read recently is called "Maximize Immunity" by Doctor Bruno Comby, and a French doctor, and he has changed my way of eating completely. So, but there are a whole bunch of these books, and I've got a, as I say, a list of 49 books that I recommend, and some of them are exciting. For instance, I have one book that explains how you can communicate with animals, and I don't mean just simple communication. I mean in depth.
 
 [00:59:25] Art Bell:  
 Really?
@@ -1612,7 +1612,7 @@ This is Jake from out here in Paso Robles, California, at KPRL.
 Yes, sir.
 
 [01:36:28] Caller 8 (Jake):  
-Well, I've been running radio equipment for probably thirty years. I run a Collins set, a transmitter and receiver, and been on it for probably as long as radio has been free. Almost started out with a crystal radio. I always understood that radio, the airways, were free, and I really don't know how the government got their fingers into it at all. Myself, can somebody answer that one for me?
+Well, I've been running radio equipment for probably 30 years. I run a Collins set, a transmitter and receiver, and been on it for probably as long as radio has been free. Almost started out with a crystal radio. I always understood that radio, the airways, were free, and I really don't know how the government got their fingers into it at all. Myself, can somebody answer that one for me?
 
 [01:36:54] Art Bell:  
 Well, yeah, I can. I think Wayne can too. And we did at the beginning of the program. Wayne and I do seem to agree. The airwaves are free, yes, but we don't want them to be anarchy, or they will not be of use to anybody. So there is the FCC and other equivalent organizations around the world that try and bring some order. I mean, if you want to know what anarchy is, listen to the CB band. Would you agree with that, Wayne?

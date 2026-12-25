@@ -1497,7 +1497,7 @@ A very odd thing. It was about 110 degrees out, middle of summer, very hot area.
 Mm-hmm.
 
 [01:47:50] Caller 15:  
-Someone in a full jumpsuit, kind of a bright orange jumpsuit, was crossing the road. Mm-hmm. And I mean, the whole thing was very unusual. Basically, I had what I felt was a time lapse, a blank out. When I came back to, there were about thirty cars behind me. No one was honking any horns. Everyone seemed to witness the same thing. And the person was gone. The light was green. No one was upset. Everyone seemed very content. And I found it highly unusual.
+Someone in a full jumpsuit, kind of a bright orange jumpsuit, was crossing the road. Mm-hmm. And I mean, the whole thing was very unusual. Basically, I had what I felt was a time lapse, a blank out. When I came back to, there were about 30 cars behind me. No one was honking any horns. Everyone seemed to witness the same thing. And the person was gone. The light was green. No one was upset. Everyone seemed very content. And I found it highly unusual.
 
 [01:48:30] Budd Hopkins:  
 Well, absolutely. Were the cars on the opposite side coming towards you? Stop too.

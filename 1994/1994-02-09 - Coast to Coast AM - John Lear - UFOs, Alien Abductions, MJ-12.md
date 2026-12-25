@@ -772,7 +772,7 @@ No, that this is instantaneous travel, and instantaneous I mean within hours. Wh
 All right, and then then in that case, you would have to be in some sort of subconscious.
 
 [01:14:15] John Lear:  
-So the guy goes out in the space, and he's only gone thirty years, and people back on Earth, you know, have.
+So the guy goes out in the space, and he's only gone 30 years, and people back on Earth, you know, have.
 
 [01:14:20] Art Bell:  
 All right, so then it would be instant to all parties concerned.

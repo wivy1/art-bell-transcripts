@@ -737,7 +737,7 @@ Well, let's check that one out.
 Ether and a million other things that people are talking about.
 
 [00:33:20] Kathy Keeton:  
-Well, as soon as I get what I want with hydrazine, I'll concentrate on the rest. But in the meantime, I want the one that costs three bucks a week. Out there. That has got a 65% cure rate, and has been the subject of seventy-six tests already. All of them successful.
+Well, as soon as I get what I want with hydrazine, I'll concentrate on the rest. But in the meantime, I want the one that costs three bucks a week. Out there. That has got a 65% cure rate, and has been the subject of 76 tests already. All of them successful.
 
 [00:33:34] Art Bell:  
 A 65% cure
@@ -2425,7 +2425,7 @@ Ah, yes, sir. You.
 How long have you been such?
 
 [02:08:26] Caller 23 (Claude):  
-It's been roughly sixty years.
+It's been roughly 60 years.
 
 [02:08:30] Art Bell:  
 Sixty years?
@@ -3364,7 +3364,7 @@ Yes. If you'd seen the things I've seen, you'd say it was a great favor to lots 
 Well, let's have it straight. What have you seen?
 
 [02:39:01] Caller 29:  
-I've seen more than one mutilation. The town right now is under grip of a mass murderer that you don't even get to hear about. Twelve women so far in the last two years disappeared, or supposedly bludgeoned to death with a hammer.
+I've seen more than one mutilation. The town right now is under grip of a mass murderer that you don't even get to hear about. 12 women so far in the last two years disappeared, or supposedly bludgeoned to death with a hammer.
 
 [02:39:15] Art Bell:  
 When you say the town, do you mean New Orleans?

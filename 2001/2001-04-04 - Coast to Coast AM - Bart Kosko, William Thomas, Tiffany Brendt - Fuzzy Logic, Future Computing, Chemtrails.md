@@ -1172,7 +1172,7 @@ So that's the basic idea. But long before that, Art, is what you're starting to 
 Doctor, sticking with it for a second because it fascinates me so, how much storage would you imagine that it would take to contain the contents of a human brain?
 
 [00:59:10] Bart Kosko:  
-Good question. There've been a lot of estimates of that. I give over this in detail in the back of Heaven in a Chip. And by the way, there's like a hundred pages of tiny footnotes in the back with mathematics and references to the primary scientific literature.
+Good question. There've been a lot of estimates of that. I give over this in detail in the back of Heaven in a Chip. And by the way, there's like 100 pages of tiny footnotes in the back with mathematics and references to the primary scientific literature.
 
 [00:59:21] Art Bell:  
 Right.
@@ -1835,7 +1835,7 @@ I am going to right. But I'm talking about the current power structures. And I w
 Now let's try a little. Let me ask you a question about this. All right, let us say in the next oh 30 or 40 years, you're close to death and you're frozen. You manage to get by the barriers and you're frozen pretty instantly, and you've got good prospects of being revived. As you look technologically into the future, one when do you think, professor, that you will likely wake up?
 
 [01:54:21] Bart Kosko:  
-I think our usual window where we can't predict beyond is fifty years. And if we ask what kind of technology would you need to bring someone up today, you know it'd be like trying, as the critics have often said, trying to resurrect a cow from the hamburger. We couldn't do that at all. But if you view the body as a container of information, the DNA is very clear evidence of that. But there's much more beyond it, like for example what's encoded at the synapses at a higher level. If you view that as information, all that is maintained when you're in the tank. Sure, there's incredible ice damage now, despite the efforts to minimize it with glycerin and other antifreeze.
+I think our usual window where we can't predict beyond is 50 years. And if we ask what kind of technology would you need to bring someone up today, you know it'd be like trying, as the critics have often said, trying to resurrect a cow from the hamburger. We couldn't do that at all. But if you view the body as a container of information, the DNA is very clear evidence of that. But there's much more beyond it, like for example what's encoded at the synapses at a higher level. If you view that as information, all that is maintained when you're in the tank. Sure, there's incredible ice damage now, despite the efforts to minimize it with glycerin and other antifreeze.
 
 [01:54:54] Art Bell:  
 Well, we're not that far from the cow from the hamburger.

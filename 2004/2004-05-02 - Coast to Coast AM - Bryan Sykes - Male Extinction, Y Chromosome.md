@@ -699,7 +699,7 @@ So you're saying, in a man of 60 years of age, it's like his Y has been copied o
 It's a pretty good copying machine, actually, but yes, a thousand times. So that's of course not all men are 60 when they reproduce, but you can see that over a thousand generations, let's say, then that's a million times it's been copied, and that and without the ability to repair those mutations, clearly it's something-it's an unstable system that will degenerate, and it is.
 
 [01:20:22] Art Bell:  
-Isn't that an evolutionary outrage, Professor? I mean, why would design be such? It would be-I mean, it's like a motor company designing a car to fall apart in twenty years.
+Isn't that an evolutionary outrage, Professor? I mean, why would design be such? It would be-I mean, it's like a motor company designing a car to fall apart in 20 years.
 
 [01:20:33] Bryan Sykes:  
 Well, now, what we're onto there is an interesting thing that actually evolution, though it seems to us to have design, doesn't have design at all. It has no plans for the future.

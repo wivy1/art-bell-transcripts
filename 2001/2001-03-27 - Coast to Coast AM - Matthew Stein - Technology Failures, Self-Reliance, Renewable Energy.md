@@ -1673,7 +1673,7 @@ Yes, it is.
 Yeah, but on my radio, I hear you doing a commercial.
 
 [02:14:50] Art Bell:  
-Well, that's because you shouldn't have your radio on because it's six seconds behind.
+Well, that's because you shouldn't have your radio on because it's 6 seconds behind.
 
 [02:14:55] Caller 11:  
 Oh, okay, fine. I'm glad I got you.

@@ -134,7 +134,7 @@ Well, well, yeah. Well, like for example, last week it was discovered that Mount
 I saw -
 
 [00:17:56] Whitley Strieber:  
-This year for the first time in 11,000 years. It had been predicted by scientists, but for fifteen years from now, not this year.
+This year for the first time in 11,000 years. It had been predicted by scientists, but for 15 years from now, not this year.
 
 [00:18:05] Art Bell:  
 Right.
@@ -275,7 +275,7 @@ If I heard that in a church, I'd probably faint.
 I'm lying for Christ. Ah well. Okay, so but you know the fact that I'm getting a lot of this sort of thing in response to what we're discussing tonight, which really we do consider extremism. Obviously, there are quite a number of people who don't consider it extremist, Whitley, and the question is how big their number are and whether they really will go and try to enhance the speed of the process for God.
 
 [00:28:20] Whitley Strieber:  
-Well, well, it's working very well right now. The United States. I'll give you an example. The EPA has done, has probably has done less fining of companies doing polluting just in the in 2004 than it did in the previous fifteen years, and fifteen years ago the economy was a lot smaller than it is now.
+Well, well, it's working very well right now. The United States. I'll give you an example. The EPA has done, has probably has done less fining of companies doing polluting just in the in 2004 than it did in the previous 15 years, and fifteen years ago the economy was a lot smaller than it is now.
 
 [00:28:46] Art Bell:  
 So you're suggesting this comes from the very top?
@@ -502,7 +502,7 @@ Well, what I've discovered mainly, Art, is that there was a special group of the
 Yes.
 
 [00:52:07] John Lash:  
-And what I've put together over a period now of more than twenty years is a picture of their understanding of the cosmos. They were cosmologists. They had a sense of the history of the solar system that we live in,
+And what I've put together over a period now of more than 20 years is a picture of their understanding of the cosmos. They were cosmologists. They had a sense of the history of the solar system that we live in,
 
 [00:52:25] Art Bell:  
 Which matches our modern understanding of it?
@@ -943,7 +943,7 @@ And that's the moment when I realized that the archons of which the Gnostics spe
 Well, prior to that point, John, what was your involvement in ufology or looking at the whole alien scene or any of the rest of it?
 
 [01:35:39] John Lash:  
-I've had a long, long involvement in it, mainly through a close friend of mine, Kathy Sullivan, who lives in California. And we, for many, many years, going back more than twenty-five years now, were initially fascinated-you know-as many people are by the great megaliths around the world, the pyramids in Mexico in Egypt and so forth, and we wondered how they could have been built by human engineers. You know, so we began to speculate on whether or not there had been some kind of superior technology involved that might have come from an alien source. And of course, then there was the von Däniken and material
+I've had a long, long involvement in it, mainly through a close friend of mine, Kathy Sullivan, who lives in California. And we, for many, many years, going back more than 25 years now, were initially fascinated-you know-as many people are by the great megaliths around the world, the pyramids in Mexico in Egypt and so forth, and we wondered how they could have been built by human engineers. You know, so we began to speculate on whether or not there had been some kind of superior technology involved that might have come from an alien source. And of course, then there was the von Däniken and material
 
 [01:36:24] Art Bell:  
 And that sort of thing. Astronauts, all of that sort of thing. Yeah.

@@ -204,7 +204,7 @@ That's my understanding. A return, perhaps even from several radars, and when al
 All right. Well, this is an important point. Bear with us here for a moment, Kim. A very important point because across the United States, we have all of this radar coverage. But am I believing here as I listen to you, Peter, that our radars across the nation might not see UFOs because the computers might filter them out as not part of what the guys are supposed to be watching for.
 
 [00:16:42] Peter Davenport:  
-Yeah, very good question. The question is whether air traffic controllers see UFOs, and I think the answer to that is sometimes they do. Case in point, over the state of Rhode Island, June 22nd, year 2000, an object was seen by Providence Approach Control to actually reverse its course and follow an aircraft over the shore of Rhode Island. Other times they don't show up at all. I could cite probably a hundred cases of that. Why that is, Art, I have no idea.
+Yeah, very good question. The question is whether air traffic controllers see UFOs, and I think the answer to that is sometimes they do. Case in point, over the state of Rhode Island, June 22nd, year 2000, an object was seen by Providence Approach Control to actually reverse its course and follow an aircraft over the shore of Rhode Island. Other times they don't show up at all. I could cite probably 100 cases of that. Why that is, Art, I have no idea.
 
 [00:17:16] Art Bell:  
 Isn't that interesting? Because you would think the FAA would have to continue to monitor the skies for possible danger that doesn't have necessarily a transponder on it.
@@ -1843,7 +1843,7 @@ I haven't seen anything directly. Certainly, haven't seen anything on Mars. I kn
 Yes.
 
 [02:37:54] Peter Davenport:  
-He's very dedicated to that, and I congratulate him for that. But I just, having been born in Missouri, I hope, I beg his forgiveness, I just haven't seen anything that would convince me yet. That's not to say that it's not there, but the things that really catch my attention are the articles from a hundred or a thousand years ago that seem to address the same thing that we're dealing with here in today's world with regard to UFOs. I have articles from 1893. I have an article from the 11th century A.D. That ancient Chinese text that appears to address a UFO sighting. I believe, Art, that these things have been here for a long, long time, and there's got to be some reason that they're here for that length of time, and yet they still don't want us to be fully aware of their presence or even existence.
+He's very dedicated to that, and I congratulate him for that. But I just, having been born in Missouri, I hope, I beg his forgiveness, I just haven't seen anything that would convince me yet. That's not to say that it's not there, but the things that really catch my attention are the articles from 100 or 1,000 years ago that seem to address the same thing that we're dealing with here in today's world with regard to UFOs. I have articles from 1893. I have an article from the 11th century A.D. That ancient Chinese text that appears to address a UFO sighting. I believe, Art, that these things have been here for a long, long time, and there's got to be some reason that they're here for that length of time, and yet they still don't want us to be fully aware of their presence or even existence.
 
 [02:38:50] Art Bell:  
 So it would seem.

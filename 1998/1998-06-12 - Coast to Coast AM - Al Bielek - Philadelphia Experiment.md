@@ -1046,7 +1046,7 @@ Barely, but go ahead.
 Okay, here's my question. When he landed in that installation and he fell off the edge of the ship, did you age or were you the same age when you were talking in front of that commander who had aged?
 
 [01:22:49] Al Bielek:  
-Yes, I was the same age. Even though I traveled forty years in time, I was still of the same age because my individual personal timeline only progressed at the rate of the normal biological clocks internal to the body.
+Yes, I was the same age. Even though I traveled 40 years in time, I was still of the same age because my individual personal timeline only progressed at the rate of the normal biological clocks internal to the body.
 
 [01:23:03] Art Bell:  
 So, for von Neumann and company, all those years had gone by. For you, it was but an instant.

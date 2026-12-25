@@ -1493,7 +1493,7 @@ Right. It makes me crazy to think that when I give a lecture at one of the lette
 Right.
 
 [01:33:27] John A. Nolan:  
-And at the midpoint, we're taking a break, and a quarter to a half of the group come up to me and hand me resumes. I mean, these are mid-course, mid-career intelligence officers who come up and hand me resumes that they're carrying around in their briefcases. Now, I will tell you, Art, when I was getting ready to leave the government. It was over twenty years before I even thought about writing a resume, and yet here are people who are so uncertain of their careers, so uncertain of their ability to remain that they're not waiting for the axe to drop on them anymore. They're not looking to be able to fulfill a career. Now, are there careerists who will do anything in order to enhance their career?
+And at the midpoint, we're taking a break, and a quarter to a half of the group come up to me and hand me resumes. I mean, these are mid-course, mid-career intelligence officers who come up and hand me resumes that they're carrying around in their briefcases. Now, I will tell you, Art, when I was getting ready to leave the government. It was over 20 years before I even thought about writing a resume, and yet here are people who are so uncertain of their careers, so uncertain of their ability to remain that they're not waiting for the axe to drop on them anymore. They're not looking to be able to fulfill a career. Now, are there careerists who will do anything in order to enhance their career?
 
 [01:34:12] Art Bell:  
 What they are ordered to do,
@@ -2060,7 +2060,7 @@ Yes. You know, this really is not a good thing. You know, maybe it does some goo
 Well, probably at your doorstep. I mean, that's what you've got to come to terms with here, I guess. Stop at your doorstep and and down your chimney and through your walls.
 
 [01:57:57] John A. Nolan:  
-Well, I guess one way that you can look at it is you you can be happy that it's sixteen years late. Oh well, that's that's just great. No, in actuality, what we're talking about the the nineteen eighty four in its in its most actually the drastic level is that it really was intrusive. It was in every room of every house, and it was in every situation, and and Big Brother really did control and even influenced your thoughts. Obviously, we don't have an administration these days that's trying to influence the thoughts of people.
+Well, I guess one way that you can look at it is you you can be happy that it's 16 years late. Oh well, that's that's just great. No, in actuality, what we're talking about the the nineteen eighty four in its in its most actually the drastic level is that it really was intrusive. It was in every room of every house, and it was in every situation, and and Big Brother really did control and even influenced your thoughts. Obviously, we don't have an administration these days that's trying to influence the thoughts of people.
 
 [01:58:29] Art Bell:  
 Nineteen eighty actually was a pretty good date, wasn't it?

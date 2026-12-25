@@ -466,10 +466,10 @@ Art?
 Yes.
 
 [00:36:57] Caller 9:  
-I've listened to you for ten or twelve years, something in there.
+I've listened to you for 10 or 12 years, something in there.
 
 [00:37:00] Art Bell:  
-I can barely hear you, sir. You said you've listened for ten or twelve years.
+I can barely hear you, sir. You said you've listened for 10 or 12 years.
 
 [00:37:04] Caller 9:  
 Yep, listened to you on the radio. Really had a lot of respect for you.

@@ -77,7 +77,7 @@ Inside Hale-Bopp is a probe, and that probe is sending a signal here to Earth, a
 All right, let me stop you and say, I've also received independent word two two important things. One is an astronomer has taken photographs clearly showing Hale-Bopp at one of the major top ten universities. Two, that they have received what appears to be an intelligent radio signal. They're trying to decode now from Hale-Bopp or or the object near it or something out there. There's a signal coming from it. You confirm that?
 
 [00:05:47] Lee Shargel:  
-Not only do I confirm it, but I also confirm that it's already been decoded, and it's not a voice signal. The signals are mathematical symbols that make up pictures, and they keep repeating seventy two pictures over and over again.
+Not only do I confirm it, but I also confirm that it's already been decoded, and it's not a voice signal. The signals are mathematical symbols that make up pictures, and they keep repeating 72 pictures over and over again.
 
 [00:06:02] Art Bell:  
 Really?

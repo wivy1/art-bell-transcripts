@@ -812,13 +812,13 @@ Let's look at some things that I'm going to give you some elements initially, an
 Yes.
 
 [01:19:01] John Hogue:  
-Now, forty years later, in 2000, a Democrat, Vice President, eight years in office, runs into the same disputed state in a very close election, and he does not actually step back and let things lie. He protests it. Notice that in approaching 2000 we have a JFK, a John Forbes Kerry. We had a John Fitzgerald Kennedy, forty years or so back. Now it's slightly off, but the element is still there in time. You had a Texan president, Lyndon Baines Johnson, who, on a misunderstanding and a botched intelligence report on the Gulf of Tonkin incident, gets America into Vietnam on the ground and over North Vietnam bombing.
+Now, 40 years later, in 2000, a Democrat, Vice President, eight years in office, runs into the same disputed state in a very close election, and he does not actually step back and let things lie. He protests it. Notice that in approaching 2000 we have a JFK, a John Forbes Kerry. We had a John Fitzgerald Kennedy, forty years or so back. Now it's slightly off, but the element is still there in time. You had a Texan president, Lyndon Baines Johnson, who, on a misunderstanding and a botched intelligence report on the Gulf of Tonkin incident, gets America into Vietnam on the ground and over North Vietnam bombing.
 
 [01:20:00] Art Bell:  
 You think the Gulf of Tonkin was botched intelligence?
 
 [01:20:04] John Hogue:  
-Yes, there is indication. Even McNamara admitted it. That he, that they actually, after a week, realized that there were no patrol boats from North Vietnam attacking U.S. destroyers. It was then a reason that since they were already engaged in the war, that they would do as forty years later has happened: weapons of mass destruction. And another Texan president's war decided to change the reason why we were there, not because of an incident of weapons of mass destruction, not because of an incident 40 years ago in Vietnam, because of Gulf of Tonkin, but for the greater strategic struggle that they had 40 years ago with communism. We have with the war on terror.
+Yes, there is indication. Even McNamara admitted it. That he, that they actually, after a week, realized that there were no patrol boats from North Vietnam attacking U.S. destroyers. It was then a reason that since they were already engaged in the war, that they would do as 40 years later has happened: weapons of mass destruction. And another Texan president's war decided to change the reason why we were there, not because of an incident of weapons of mass destruction, not because of an incident 40 years ago in Vietnam, because of Gulf of Tonkin, but for the greater strategic struggle that they had 40 years ago with communism. We have with the war on terror.
 
 [01:20:51] Art Bell:  
 What is our current reason for being in Iraq?
@@ -1150,7 +1150,7 @@ Okay, if it's AP, it's probably he probably said it. Probably. The you know you 
 Give them like a month, and then he's going to bash their heads in.
 
 [01:58:18] John Hogue:  
-In a way, I see a similar correlation to this. It's a cultural thing. It's a different culture. They have a different set of values, and one of the things that has been historically a engine for us to repeat our mistakes and see them echoed every forty years in this country is. This country has always had a great difficulty understanding. Maybe because of our natural isolationist of feeling, has a hard time understanding, expects other cultures to reason and think and feel like we do.
+In a way, I see a similar correlation to this. It's a cultural thing. It's a different culture. They have a different set of values, and one of the things that has been historically a engine for us to repeat our mistakes and see them echoed every 40 years in this country is. This country has always had a great difficulty understanding. Maybe because of our natural isolationist of feeling, has a hard time understanding, expects other cultures to reason and think and feel like we do.
 
 [01:58:49] Art Bell:  
 Well, here's an extremely cynical thing for you, John. If we end up with a regime, I'll use that word in Iraq, that virtually is probably every bit as bad as Saddam Hussein in terms of the way he, in quotes, keeps the peace, except that he's our guy. Will that be as satisfactory result?

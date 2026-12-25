@@ -556,7 +556,7 @@ And we were able to interview three of them. And of course, one, a good investig
 Yes,
 
 [00:45:56] Peter Davenport:  
-Particularly in a case like this where you're being told just absolutely incredible, incredible things, but Bob and I just a week ago tomorrow morning or tomorrow afternoon, met with three of those fourteen witnesses, and I'll let Bob speak for his own part, but my impression of the people we met with, the people who were involved with this case, are as sober-minded, and modest and soft-spoken, perhaps even self-effacing, a group of people as you'll ever run across.
+Particularly in a case like this where you're being told just absolutely incredible, incredible things, but Bob and I just a week ago tomorrow morning or tomorrow afternoon, met with three of those 14 witnesses, and I'll let Bob speak for his own part, but my impression of the people we met with, the people who were involved with this case, are as sober-minded, and modest and soft-spoken, perhaps even self-effacing, a group of people as you'll ever run across.
 
 [00:46:26] Art Bell:  
 They didn't want any publicity, I take it.
@@ -781,7 +781,7 @@ Yes, yes. And then also, it seemed to be disappearing up into the hull, though t
 That was an interesting part of their testimony or their statement. They were looking down. We estimate about 280 feet vertical elevation difference between the observers and the UFO that was below them. So they were looking at the top of the object when it was going after the elk.
 
 [00:58:20] Art Bell:  
-Oh, now that too is really different. Wow. All right, gentlemen, hold on. We'll be right back. We're at the bottom of the hour. Can you imagine that elk slowly twisting, frozen, and slowly twisting toward that craft. Fourteen witnesses, folks. I'm Art Bell. This is Coast to Coast AM.
+Oh, now that too is really different. Wow. All right, gentlemen, hold on. We'll be right back. We're at the bottom of the hour. Can you imagine that elk slowly twisting, frozen, and slowly twisting toward that craft. 14 witnesses, folks. I'm Art Bell. This is Coast to Coast AM.
 
 [00:59:42] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -1438,7 +1438,7 @@ It would have almost to the minute. Art, I think, almost to the minute is when w
 In Phoenix,
 
 [01:44:18] Peter Davenport:  
-In Phoenix, Arizona. It's ironic, and you know, this past week I've sent out copies of a two-page press release that I prepared and circulated to wire services, to local newspapers here, local television stations, people all across the country. NPR sent out several dozen of these things, faxed them out, and faxed them out. And I have yet to have a single news organization or medium call back to get clarification, to seek more information, to acknowledge receipt. You know, I think these people in the press must think we're idiots or something. I do not understand why people in the press are not going after this story. This is the biggest story that we've had in two thousand years.
+In Phoenix, Arizona. It's ironic, and you know, this past week I've sent out copies of a two-page press release that I prepared and circulated to wire services, to local newspapers here, local television stations, people all across the country. NPR sent out several dozen of these things, faxed them out, and faxed them out. And I have yet to have a single news organization or medium call back to get clarification, to seek more information, to acknowledge receipt. You know, I think these people in the press must think we're idiots or something. I do not understand why people in the press are not going after this story. This is the biggest story that we've had in 2,000 years.
 
 [01:45:09] Art Bell:  
 Yes, sir.
@@ -2813,7 +2813,7 @@ That something? Can you imagine an elk twisting slowly beneath the UFO?
 I couldn't. I really couldn't.
 
 [02:56:24] Art Bell:  
-I mean, finally integrating with the UFO itself, then wobbling and you know, it sounds wild, but fourteen witnesses.
+I mean, finally integrating with the UFO itself, then wobbling and you know, it sounds wild, but 14 witnesses.
 
 [02:56:33] Caller 22:  
 Oh, oh, I wouldn't even begin to dispute it. I mean, I was really really young and I had a job. I used to ride my bicycle in the morning out to a farm and milk a couple of cows by hand, and then ride home.

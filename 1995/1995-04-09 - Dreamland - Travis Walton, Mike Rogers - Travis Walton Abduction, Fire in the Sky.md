@@ -861,7 +861,7 @@ And they wanted us to go down to the county seat, which we did the following day
 See, and you know, in the movie, they made him look like Mister Friendly, and everybody said, 'He's the best. You'll be happy with this,' and all the rest of it.
 
 [00:42:28] Mike Rogers:  
-He- today he sort of looks like Mister Friendly, you know, twenty years later. But back at the time, he looked pretty stern, and he acted real stern, and he was very intimidating.
+He- today he sort of looks like Mister Friendly, you know, 20 years later. But back at the time, he looked pretty stern, and he acted real stern, and he was very intimidating.
 
 And there was a-a little conference that went on before they started early in the morning. It was a-a Monday morning, and he-he really had us intimidated pretty bad there, to the point to where after he went to set up the machines for for the lie detector test, some of the guys, including myself, were feeling just a little bit uncertain. We we were a little bit afraid that just by the way this guy acted, the intimidating manner in which he talked to us there, we were afraid maybe there was some government involvement.
 

@@ -332,7 +332,7 @@ Well, Lindsey, let me stop you right there. Let's take up the subject of vaccina
 [00:30:45] Lindsey Williams:  
 I am so glad that you ask about vaccinations, and I'm going to read it right from a reputable MD who is practicing today in Indiana. His doctor's name is Doctor W. B. Clark. He is a practicing MD. Now, this is not a homeopath. This is not a chiropractor. I have nothing against those. But this is a man who is a graduate of a medical school. I'm going to quote from his recent article.
 
-Cancer was practically unknown until compulsory vaccination with cowpox vaccine began to be introduced. I have had to deal with at least 200 cases of cancer, and I never saw a case of cancer in an unvaccinated person. And it continues during the 1950s and '60s. Billions of people were injected with the polio vaccine that was contaminated with SV40 virus, admitted to it by the way. Twenty years later, SV40 is considered a powerful trigger of HIV, the name given to AIDS. And isn't it quite interesting that twenty-five years later, AIDS appeared on the scene? Now the statistics that you asked for.
+Cancer was practically unknown until compulsory vaccination with cowpox vaccine began to be introduced. I have had to deal with at least 200 cases of cancer, and I never saw a case of cancer in an unvaccinated person. And it continues during the 1950s and '60s. Billions of people were injected with the polio vaccine that was contaminated with SV40 virus, admitted to it by the way. Twenty years later, SV40 is considered a powerful trigger of HIV, the name given to AIDS. And isn't it quite interesting that 25 years later, AIDS appeared on the scene? Now the statistics that you asked for.
 
 [00:31:51] Art Bell:  
 Yes.
@@ -1182,7 +1182,7 @@ Okay, now to change the subject quickly. I've got a young child who's being hara
 All right, we'll have to hold it there, Lindsey.
 
 [01:40:29] Lindsey Williams:  
-Well, many years ago, they said the vaccinations were safe. They, of course, gave the polio vaccination later on. They admitted it was contaminated with SV40. How much can we depend on them? Anything being perfectly safe for the next forty years of what might appear another AIDS? Are we going to take the chance? But why not use what the body has naturally, the immune system, and let it take care of itself?
+Well, many years ago, they said the vaccinations were safe. They, of course, gave the polio vaccination later on. They admitted it was contaminated with SV40. How much can we depend on them? Anything being perfectly safe for the next 40 years of what might appear another AIDS? Are we going to take the chance? But why not use what the body has naturally, the immune system, and let it take care of itself?
 
 [01:40:55] Art Bell:  
 All right, Lindsey. On that note, hold on. We're at the bottom of the hour. Lindsey Williams, who has authored a book called "You Can Live" and is talking about new diseases, we'll be right back.

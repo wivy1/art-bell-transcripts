@@ -1877,7 +1877,7 @@ It could be
 That they wouldn't want to risk losing the one model they've got. Then you figure they're still working on trying desperately to back engineer this, or do you think by now they've done it?
 
 [02:07:34] Bob Lazar:  
-It's been a long time. It sure has. I would hope they have made some substantial progress in ten years. But you know, if you don't have access to exotic materials, then what are you going to do?
+It's been a long time. It sure has. I would hope they have made some substantial progress in 10 years. But you know, if you don't have access to exotic materials, then what are you going to do?
 
 [02:07:49] Art Bell:  
 No fuel, and that's it.

@@ -1613,7 +1613,7 @@ Well, I've got an excuse now because it's spring break. I can stay as long as I 
 Oh, okay. Well, I'm glad to have you.
 
 [02:07:13] Caller 24 (Mike):  
-Wow. Okay. Well, let me. Okay, let's see. Well, let's see. I want to say that I've learned more from your show in the two months that I've been listening than ten years of public education.
+Wow. Okay. Well, let me. Okay, let's see. Well, let's see. I want to say that I've learned more from your show in the two months that I've been listening than 10 years of public education.
 
 [02:07:28] Art Bell:  
 Wow. Now it's my turn to say wow.

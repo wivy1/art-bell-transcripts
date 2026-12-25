@@ -2285,7 +2285,7 @@ It does. Also, for instance, yes, if I were to use a balloon to carry me to a ce
 That would be worrisome.
 
 [02:35:26] Brian Walker:  
-Yeah, and so I want to reduce the limit, the time that I'm exposed to the actual risk as low as possible, and that greatest point is going to be in the first five seconds, because after five seconds, if everything has gone okay, then from that point on, altitude actually becomes begins to become my friend.
+Yeah, and so I want to reduce the limit, the time that I'm exposed to the actual risk as low as possible, and that greatest point is going to be in the first 5 seconds, because after 5 seconds, if everything has gone okay, then from that point on, altitude actually becomes begins to become my friend.
 
 [02:35:46] Art Bell:  
 Actually, your hand going to twice its size would be a precursor to exploding, wouldn't it?

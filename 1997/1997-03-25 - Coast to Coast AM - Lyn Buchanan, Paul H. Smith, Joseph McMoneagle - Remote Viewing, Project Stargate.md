@@ -671,7 +671,7 @@ This is Joe again. yes, I was. in fact, the A.I.R. report supports the the reali
 Well, you say year to year on the effectiveness. So then, after 20 years of approvals, how did they suddenly decide it was a failure?
 
 [01:18:01] Joseph McMoneagle:  
-Well, they essentially they reviewed the last year only. They were directed to review the entire twenty years, which was an impossibility in a three month period that they were given to do the review. Secondary to that, the people actually doing the review did not have the appropriate clearances for accessing the the grand numbers of files. Probably 90, 95% of the project was never reviewed. They were never allowed access to it. Also, there was some very specific marching orders given to the scientists initially on what they would review. So it was a stacked deck. It was a bogus report, Starlin.
+Well, they essentially they reviewed the last year only. They were directed to review the entire 20 years, which was an impossibility in a three month period that they were given to do the review. Secondary to that, the people actually doing the review did not have the appropriate clearances for accessing the the grand numbers of files. Probably 90, 95% of the project was never reviewed. They were never allowed access to it. Also, there was some very specific marching orders given to the scientists initially on what they would review. So it was a stacked deck. It was a bogus report, Starlin.
 
 [01:18:44] Art Bell:  
 All right, I must ask this, and so I will, From Arkansas: "Art, ask your guests outright: Are there aliens? Are there ETs here on Earth or in our vicinity or at all? If so, where and who knows about it? I believe you'll be surprised at the answer, if they are honest." What a setup! All right, what about it, guys?
@@ -1691,7 +1691,7 @@ Yeah, they have to though deal with things that people did though, right? I mean
 Oh no, I haven't. The I think
 
 [02:40:05] Caller 6 (Kate):  
-or the mechanical, the mechanics of it, rather than going and watching. Say, if you go to the future, say three hundred years from now, and just watch a guy do something, that would be one thing.
+or the mechanical, the mechanics of it, rather than going and watching. Say, if you go to the future, say 300 years from now, and just watch a guy do something, that would be one thing.
 
 [02:40:15] Lyn Buchanan:  
 Well, I I said no, but in actual fact, I think the answer is yes because there was a one project that I worked for a Canadian company that was dealing with alternative fuels and there were several viewers who worked this, by the way. And we actually went to the molecular level, or in the sessions that the company kept sending to me, went into the molecular level to to actually see what was going on, and to to solve the problem.

@@ -1136,7 +1136,7 @@ Is there going to be a psychological tipping point where finally people start sa
 Well, why don't we look at Europe? Europe hit $3 long, long ago, and they haven't tipped yet.
 
 [01:20:43] Peter Ward:  
-Well, but Europe's a special case too, Art, as you know, that they make most of their governments make the majority of their tax money out of gasoline, and they don't have the income tax systems that we do, so they're taxed hugely, taxed out of gas taxes, and those cars already are getting twice the mileage as most of ours are. I mean, they drive those little bitty roller skates in France and Spain. There are some big cars, but an awful lot of really efficient cars too. But those people have been dealing with that for twenty or thirty years. I mean, they're pretty indoctrinated into that. Whereas we've subsidized a little gasoline for so long that it will be a gigantic political shock to our system when this comes to pass.
+Well, but Europe's a special case too, Art, as you know, that they make most of their governments make the majority of their tax money out of gasoline, and they don't have the income tax systems that we do, so they're taxed hugely, taxed out of gas taxes, and those cars already are getting twice the mileage as most of ours are. I mean, they drive those little bitty roller skates in France and Spain. There are some big cars, but an awful lot of really efficient cars too. But those people have been dealing with that for 20 or 30 years. I mean, they're pretty indoctrinated into that. Whereas we've subsidized a little gasoline for so long that it will be a gigantic political shock to our system when this comes to pass.
 
 [01:21:21] Art Bell:  
 Well, see, all right, you're preaching a gigantic economic change that's probably unrealistic. I'm not - I don't want to be mean to you here, Peter.
@@ -1181,7 +1181,7 @@ Right.
 Oh boy!
 
 [01:22:34] Art Bell:  
-And there are a lot of Chinese, and they're turning into a monstrous industrial nation and technological nation, and it seems like nothing's going to get in the way of that. So, being realistic, Peter, this process is going to keep going, and I'm just saying, how what do we look forward to, and how soon? A hundred years, but you know, stuff is going to begin happening between now and then. In fact, it's already begun. So, I guess I'd like to know the stages in another ten or twenty years. Most of us can realistically look at at least that. What's going to happen?
+And there are a lot of Chinese, and they're turning into a monstrous industrial nation and technological nation, and it seems like nothing's going to get in the way of that. So, being realistic, Peter, this process is going to keep going, and I'm just saying, how what do we look forward to, and how soon? A hundred years, but you know, stuff is going to begin happening between now and then. In fact, it's already begun. So, I guess I'd like to know the stages in another 10 or 20 years. Most of us can realistically look at at least that. What's going to happen?
 
 [01:23:10] Peter Ward:  
 Well, the scariest point, as you well know, is that if it isn't gasoline that really controls the world and its wealth right now. It's going to be fresh water, and the biggest threat to fresh water is going to be the inevitable rise of sea level. With every meter that sea level goes up, in a vertical sense, yes, an awful lot of rivers upriver now have salt injected into them.
@@ -1706,7 +1706,7 @@ Yeah, if you have, say, say it's the worst case scenario, New York City now is g
 So you are telling me though that there is presently no that NORAD or or you know somebody would not phone the president and say
 
 [02:00:53] Peter Ward:  
-NORAD wouldn't know. There's probably fifty scientists on the planet who would know, but right off the bat, with all the
+NORAD wouldn't know. There's probably 50 scientists on the planet who would know, but right off the bat, with all the
 
 [02:01:00] Art Bell:  
 All right, let's back up. Let's back up. What are the odds that if something of substantial size was headed toward us, God, I'd love a clear answer to this question. That we would know beforehand. What are the odds we'd know beforehand?

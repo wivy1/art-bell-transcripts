@@ -58,7 +58,7 @@ Much can be said about that, but since you brought it up, let me quickly correct
 Well, I think with regard to the issue of disclosure, though, it is telling.
 
 [00:17:43] Stephen Bassett:  
-Well, it certainly, well, it reinforces the fact that this is not going. While I believe we are on the right track, and I think we're making a lot of progress, this is still not going to be a picnic ride. This is going to be a difficult and challenging year, but very rewarding. We still are up against a worldview that is entrenched, well, about fifteen thousand years. You want to count the Sumerians? They're not going to give it up easily. I don't blame them, but nevertheless, that's a cue, but not that critical in my opinion. Now, there's other things that might happen that would be more critical. Anyway, that is the that's the initiative. This is where people can go. We're going to be giving you some more information, phone numbers, addresses later on.
+Well, it certainly, well, it reinforces the fact that this is not going. While I believe we are on the right track, and I think we're making a lot of progress, this is still not going to be a picnic ride. This is going to be a difficult and challenging year, but very rewarding. We still are up against a worldview that is entrenched, well, about 15,000 years. You want to count the Sumerians? They're not going to give it up easily. I don't blame them, but nevertheless, that's a cue, but not that critical in my opinion. Now, there's other things that might happen that would be more critical. Anyway, that is the that's the initiative. This is where people can go. We're going to be giving you some more information, phone numbers, addresses later on.
 
 [00:18:24] Art Bell:  
 All right, something.

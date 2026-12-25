@@ -353,7 +353,7 @@ There's no sound delay, none. Now, how they do that?
 How
 
 [00:22:49] Wayne Green:  
-They do that? It takes sound almost two seconds to make that trip.
+They do that? It takes sound almost 2 seconds to make that trip.
 
 [00:22:53] Art Bell:  
 That is correct.

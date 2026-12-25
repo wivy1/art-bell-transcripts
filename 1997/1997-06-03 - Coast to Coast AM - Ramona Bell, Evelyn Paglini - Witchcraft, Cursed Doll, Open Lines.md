@@ -695,7 +695,7 @@ Yeah, it's home. I want to tell you, I enjoyed the program you had. I guess a co
 Oh yes.
 
 [01:20:59] Caller 7 (Mike):  
-Excellent, excellent. And being a resident here for coming up on fifteen years, I can tell you the few things go on around here that does raise chicken skin. I'll tell you.
+Excellent, excellent. And being a resident here for coming up on 15 years, I can tell you the few things go on around here that does raise chicken skin. I'll tell you.
 
 [01:21:09] Art Bell:  
 There's no question. Hawaii is a very mystical place. My wife is from, was born actually, on Hawaii, at Ewa Beach in Hawaii, and she was just on the screen. If you've got a computer, you would have seen her.

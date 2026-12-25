@@ -668,7 +668,7 @@ Yeah.
 Wow. All right.
 
 [00:52:22] Caller 10 (Don):  
-Sometime in the next close to the end of the next fifteen years, I would say.
+Sometime in the next close to the end of the next 15 years, I would say.
 
 [00:52:27] Art Bell:  
 Struck by lightning and an exploding head-that's going to be very dramatic.
@@ -2071,7 +2071,7 @@ He feels apparently that the agent is within, or the disease is within. That it 
 Yeah, he does. And he, well, personally, I think he's not okay. But given his IQ and given the predilection of certain people who have been French people in mathematics before, they in many cases they've been right.
 
 [02:10:07] Art Bell:  
-I realize that. Thank you. And we talked about this yesterday. That is there not a possibility that if you could visit a hundred or two hundred years into the future, that you would find history books praising the Unabomber, not for what he did, not for the manner of the message delivery, but for the accurate portrayal of exactly what was going on, that technology eventually will be the downfall of mankind, that there will be some sort of revolution akin to the one that Mao had, with a purging of intellectuals and those who forward the concept of a technology that it will that will crash and burn, and those who had anything to do with the technological age will be as the Chinese did in their revolution, purged, and there will be some sort of phoenix that will rise from the ashes of the technological civilization. Some sort of phoenix that will be a very different future for what is left of mankind after the catastrophic event. And I kind of took it from there and said, "What would you expect to rise from the ashes of that civilization?" Anybody else want to try that wild card line? You're on the air.
+I realize that. Thank you. And we talked about this yesterday. That is there not a possibility that if you could visit 100 or 200 years into the future, that you would find history books praising the Unabomber, not for what he did, not for the manner of the message delivery, but for the accurate portrayal of exactly what was going on, that technology eventually will be the downfall of mankind, that there will be some sort of revolution akin to the one that Mao had, with a purging of intellectuals and those who forward the concept of a technology that it will that will crash and burn, and those who had anything to do with the technological age will be as the Chinese did in their revolution, purged, and there will be some sort of phoenix that will rise from the ashes of the technological civilization. Some sort of phoenix that will be a very different future for what is left of mankind after the catastrophic event. And I kind of took it from there and said, "What would you expect to rise from the ashes of that civilization?" Anybody else want to try that wild card line? You're on the air.
 
 [02:11:45] Caller 34 (Gerhart):  
 Good morning, Art. Gerhart in Oakland, California. I I'm one of these people who I think I've told you this before. I would, and I have, and I continue to. I put out food for homeless cats and dogs, but homeless people I would just step right over. In every case, animals are humane, but people not quite so. So for that reason, I would say that I would put, especially cats and dogs, on the same level as people. And when it comes to liberals, I would even put them above liberals. Okay, but I think Leonard's problem is he's hung around too many cows for too long. You know, animals do have souls. There is no doubt about that whatsoever.

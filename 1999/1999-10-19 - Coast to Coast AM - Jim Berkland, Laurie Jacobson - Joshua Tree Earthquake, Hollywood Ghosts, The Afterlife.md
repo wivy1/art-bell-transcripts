@@ -561,7 +561,7 @@ Use it.
 I'll do that. Plus, you know, I haven't even sent you. Well, I sent the newsletter. I think to the wrong place. But I'll start getting you sending my my regular newsletter so you'll be forewarned about the general periods. And then as we have this late time information update, then we can clue you in on that too.
 
 [00:38:54] Art Bell:  
-Well, let me tell you something, Jim. I was getting kind of smug. I've lived out here now for better than twelve years, and I've never felt anything more than just a little tiny, barely detectable. Hey, Walt, was that kind of thing?
+Well, let me tell you something, Jim. I was getting kind of smug. I've lived out here now for better than 12 years, and I've never felt anything more than just a little tiny, barely detectable. Hey, Walt, was that kind of thing?
 
 [00:39:07] Jim Berkland:  
 Yeah.

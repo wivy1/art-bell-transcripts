@@ -4043,7 +4043,7 @@ So we keep real close tabs on everything that's going on over there, and I read 
 How long How long have you been there in Great Britain?
 
 [03:19:14] Caller 39:  
-This time I've been here nine months. My husband's been here a year, but I lived here for ten years back in the seventies and eighties.
+This time I've been here nine months. My husband's been here a year, but I lived here for 10 years back in the seventies and eighties.
 
 [03:19:22] Art Bell:  
 Well, as a matter of curiosity, what do you do with regard to beef there? Do you eat it or avoid it?
@@ -4346,7 +4346,7 @@ Yeah, I do. I have. I have incredible radio on in the background ears. Okay, you
 One.
 
 [03:28:21] Art Bell:  
-I can also tell from the way people are talking, they start pausing because they're listening to themselves. Six seconds. It's a kind of a time travel. First time caller line. You're on the air.
+I can also tell from the way people are talking, they start pausing because they're listening to themselves. 6 seconds. It's a kind of a time travel. First time caller line. You're on the air.
 
 [03:28:33] Caller 42:  
 Art.

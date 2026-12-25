@@ -35,7 +35,7 @@ I'm the guy that put it out. I called your network, KOPE FM.
 Really? Yeah. So they do a little miniature talk show in between during the breaks in my talk show. Is that right?
 
 [00:13:48] Caller 1:  
-On the half hour we get five minutes, and on the hour we get one to two minutes. And it's a mini talk show. What's really odd is that you have a top-notch guest on, right?
+On the half hour we get 5 minutes, and on the hour we get one to two minutes. And it's a mini talk show. What's really odd is that you have a top-notch guest on, right?
 
 [00:14:02] Art Bell:  
 Yeah.
@@ -1379,7 +1379,7 @@ And whatnot. There's a Discovery magazine. I'm not sure if you've ever seen the 
 Great, that's good. Why don't we store everybody's waste? Good.
 
 [01:42:29] Caller 10 (Ralph):  
-I'm supposing the reason that we haven't really heard much about it would be because it's in Santa Fe, and but it's pretty interesting how they're going to build it. It's supposed to be built under the premise that the United States won't be around in five hundred years.
+I'm supposing the reason that we haven't really heard much about it would be because it's in Santa Fe, and but it's pretty interesting how they're going to build it. It's supposed to be built under the premise that the United States won't be around in 500 years.
 
 [01:42:43] Art Bell:  
 Well, whatever it is, this high-level nuclear waste has got to be stored successfully for tens of thousands of years.

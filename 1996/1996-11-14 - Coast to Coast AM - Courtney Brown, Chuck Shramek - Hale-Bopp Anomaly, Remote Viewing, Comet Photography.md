@@ -383,7 +383,7 @@ If if it is as far out as Hale-Bopp, I don't know. Art, it's in the same picture
 Right.
 
 [00:45:23] Chuck Shramek:  
-And there was no star there. I mean, just nothing. There's a couple of stars that show up in the frame to the right of Hale-Bopp, and those showed up, but this big bright thing did not show up. And I kept. I checked the date on my watch and checked the date on the computer and looked at the pictures coming in again. I on the computer, I have a CCD imaging system, and my heart starts going faster and faster and faster, and I realize I'm really this is this is amazing. I'm photographing something that's actually out there that's big, and I don't have much of an observing window for Hale-Bopp here. It's about 30 minutes, but I saw saw it that whole time. I have perhaps a hundred pictures of it.
+And there was no star there. I mean, just nothing. There's a couple of stars that show up in the frame to the right of Hale-Bopp, and those showed up, but this big bright thing did not show up. And I kept. I checked the date on my watch and checked the date on the computer and looked at the pictures coming in again. I on the computer, I have a CCD imaging system, and my heart starts going faster and faster and faster, and I realize I'm really this is this is amazing. I'm photographing something that's actually out there that's big, and I don't have much of an observing window for Hale-Bopp here. It's about 30 minutes, but I saw saw it that whole time. I have perhaps 100 pictures of it.
 
 [00:46:05] Art Bell:  
 What could it be?
@@ -773,7 +773,7 @@ Oh, almost none. It's all the gaseous emissions from the comet.
 All right. So then, this this thing that looks like a a ring, almost like a Saturn ring, around the object would not be a camera flare.
 
 [01:24:49] Chuck Shramek:  
-No, I and I thought of that, and I have about a hundred pictures of it. For one thing, I would move it around the field of view and and place it in different spots on on the frame, and it always came came back the same way.
+No, I and I thought of that, and I have about 100 pictures of it. For one thing, I would move it around the field of view and and place it in different spots on on the frame, and it always came came back the same way.
 
 [01:25:05] Art Bell:  
 I see. All right,

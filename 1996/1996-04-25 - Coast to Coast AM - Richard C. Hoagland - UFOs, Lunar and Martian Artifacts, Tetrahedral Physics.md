@@ -392,7 +392,7 @@ Which part?
 About the part that says there are these large protrusions on the moon, These large structures. Could you be wrong?
 
 [00:45:03] Richard C. Hoagland:  
-Sure. That's why I want a mission back. That's why I want to see the originals in NASA's files. That's why I want Ed Mitchell to help me get to the original photographs, and Kerry Clark and the other experts on our team. You know, I have spent a lot of time, thirteen years, trying to find the answer. I have not sat and pontificated and said, up until yesterday, I can't be wrong.
+Sure. That's why I want a mission back. That's why I want to see the originals in NASA's files. That's why I want Ed Mitchell to help me get to the original photographs, and Kerry Clark and the other experts on our team. You know, I have spent a lot of time, 13 years, trying to find the answer. I have not sat and pontificated and said, up until yesterday, I can't be wrong.
 
 [00:45:25] Art Bell:  
 Well, to be
@@ -1200,7 +1200,7 @@ They see the inevitable, and they're getting out of the way.
 It's possible.
 
 [01:26:40] Richard C. Hoagland:  
-In other words, at some point, look in the in in the past history of this planet, we've got about six thousand years of recorded history, right?
+In other words, at some point, look in the in in the past history of this planet, we've got about 6,000 years of recorded history, right?
 
 [01:26:48] Art Bell:  
 Yes.
@@ -2308,7 +2308,7 @@ In Tom's model, as this comet comes flying into the inner solar system at over a
 Really moving.
 
 [02:32:22] Richard C. Hoagland:  
-From from here to Washington, from New York, where by the way dawn, you know dawn is coming again, guys. It's moving westward. Dawn has risen here on the East Coast. I can dutifully report live here at whatever time in the morning it is. In four seconds, this comet could have flown from here to Washington, 400 miles.
+From from here to Washington, from New York, where by the way dawn, you know dawn is coming again, guys. It's moving westward. Dawn has risen here on the East Coast. I can dutifully report live here at whatever time in the morning it is. In 4 seconds, this comet could have flown from here to Washington, 400 miles.
 
 [02:32:40] Art Bell:  
 All right.

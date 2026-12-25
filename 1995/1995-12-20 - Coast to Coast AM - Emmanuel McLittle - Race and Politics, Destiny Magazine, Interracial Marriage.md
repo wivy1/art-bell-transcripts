@@ -45,7 +45,7 @@ Oh my! A
 Confusion. typical problems between black male and black female. In terms of my mother and father, my mother was dominant in our household. My father was less dominant and almost like one of the older brothers, in a sense. And and I'm being just descriptive because later on, I will be equally as descriptive in in terms of talking about some of the dynamics that exist in black homes today, and the connection and links between that kind of environment and what we see as a continuing lagging with blacks being on the bottom rung of the ladder.
 
 [00:06:49] Art Bell:  
-Fourteen children, Emanuel.
+14 children, Emanuel.
 
 [00:06:51] Emmanuel McLittle:  
 All in one home at the same time.
@@ -84,10 +84,10 @@ And at that particular age, I didn't see color, nor did I see economic status. W
 Is your is your father alive now?
 
 [00:09:44] Emmanuel McLittle:  
-My father is dead twenty years.
+My father is dead 20 years.
 
 [00:09:47] Art Bell:  
-Father is dead twenty years. Did you did you feel and do you now still feel anger toward your father?
+Father is dead 20 years. Did you did you feel and do you now still feel anger toward your father?
 
 [00:09:53] Emmanuel McLittle:  
 No, I didn't feel. I felt anger towards my father and everyone else because anger was one of the personality characteristics that were considered the norm where I grew up. If you didn't, if you weren't angry at 13 years old and you didn't know how to fight at fourteen and you didn't treat your girlfriend in a rough fashion, you were kind of like a punk where I grew up. And so yes, my resentment frequently was directed towards my father, who I knew had a kind of a lacking, in the sense that he was 20 years older than my mother, and I never saw anything loving in terms of their exchange with each other. I saw arguments and verbal violence more often than I saw anything else, and so I had a deep anger towards my parents because there was a sort of knowing inside of me, as there is in millions and millions of young blacks today, that there was some responsibility on their part for the difficulties that I experienced as a young man thrust into a world that was not very friendly.
@@ -120,7 +120,7 @@ Yes.
 So, what would you say to them? There, many of them traveling down a very different road than for some surprising reason you traveled. What happened to you? What can they take from what you did?
 
 [00:11:59] Emmanuel McLittle:  
-Well, I want to mention that I talk to them by way of a sixty-page glossy magazine every other month. But the the route that I took was one that I believe is offered to all of them. And and when I say them, I mean there are brothers and sisters sitting in Detroit that I haven't seen or spoken to in twenty years. And this distance that exists between them and I is the result of my having moved in an entirely different and foreign direction as they.
+Well, I want to mention that I talk to them by way of a sixty-page glossy magazine every other month. But the the route that I took was one that I believe is offered to all of them. And and when I say them, I mean there are brothers and sisters sitting in Detroit that I haven't seen or spoken to in 20 years. And this distance that exists between them and I is the result of my having moved in an entirely different and foreign direction as they.
 
 And it began with reading and finding out that I wasn't so stupid and throwing off this sense of inferiority that comes with anger, hostility that young men develop. And when I sat in a classroom with rather well-to-do white students at Mercy College, and I made the first discovery that I was not stupid, that I had some kind of understanding about life and other things that some of these students did not, and that I needed to do nothing but get the mechanics, the reading, the study habits, the discipline to make it through the course material, to carry a decent-sized load. And that happened to me in the very, very first year.
 
@@ -254,7 +254,7 @@ No, I'm married to a very, very attractive black woman, and culture has no real 
 All right, but what's wrong with the mixed marriage?
 
 [00:31:31] Emmanuel McLittle:  
-I don't think anything is wrong with a mixed marriage for blacks in a perfect world. But for blacks, in my view, and I understand this from sort of like my my psychology background, where I worked with my people for many many years, twelve years, and you'd have to be blind and a fool to not see that rather than racism, there are some deep pathological problems inside the black community that emanate not in corporate America but within the confines of the homes where young black men and women grow up, and that there is such emotional destruction that that is really the genesis for some of the crime, really the genesis for some of the violence that we see in 20% of the young men who are in prison now. And there is a need for some extensive repair, and the repair must include a father and a mother. Usually, it will be much more. It will be. Let me finish this. It will be much more healthy for young black children to see their mother and their father work through their own destinies and work through a life that is transcendent of hostility and hate and anger and failure, and I believe that in order to do so, that has to include both members of what it takes to be a family-a black man and a black woman. This is not anti-white. This is not anti-interracial marriage. It is pro the kind of building blocks that's needed to create an organism, a race of health.
+I don't think anything is wrong with a mixed marriage for blacks in a perfect world. But for blacks, in my view, and I understand this from sort of like my my psychology background, where I worked with my people for many many years, 12 years, and you'd have to be blind and a fool to not see that rather than racism, there are some deep pathological problems inside the black community that emanate not in corporate America but within the confines of the homes where young black men and women grow up, and that there is such emotional destruction that that is really the genesis for some of the crime, really the genesis for some of the violence that we see in 20% of the young men who are in prison now. And there is a need for some extensive repair, and the repair must include a father and a mother. Usually, it will be much more. It will be. Let me finish this. It will be much more healthy for young black children to see their mother and their father work through their own destinies and work through a life that is transcendent of hostility and hate and anger and failure, and I believe that in order to do so, that has to include both members of what it takes to be a family-a black man and a black woman. This is not anti-white. This is not anti-interracial marriage. It is pro the kind of building blocks that's needed to create an organism, a race of health.
 
 [00:33:33] Art Bell:  
 I think I disagree with you. I think that ultimately in our society, the only hope is that the color differences eventually disappear, and and actually that is occurring. And you probably consider that to be
@@ -389,7 +389,7 @@ I can only tell you what my experience is, having counseled many such couples. T
 When you counsel them, do you counsel them that they should not be together because they are of different race?
 
 [00:42:03] Emmanuel McLittle:  
-Well, in the twelve years that I did practice, I didn't get into a habit of saying you should do or you should not do. I got a good therapist, and I since then don't believe in the powers of psychology anymore. But a good therapist would simply show them the reality that they are trying to avoid in their own minds, and they will eventually tell you themselves that they shouldn't have done it. I've heard it a thousand times that the reason that we all get married in the same race is too often trivial and fickle, and do not have enough of the deeper things that life is made out of.
+Well, in the 12 years that I did practice, I didn't get into a habit of saying you should do or you should not do. I got a good therapist, and I since then don't believe in the powers of psychology anymore. But a good therapist would simply show them the reality that they are trying to avoid in their own minds, and they will eventually tell you themselves that they shouldn't have done it. I've heard it a thousand times that the reason that we all get married in the same race is too often trivial and fickle, and do not have enough of the deeper things that life is made out of.
 
 [00:42:50] Art Bell:  
 Emanuel, of 15 years. Emanuel, Emanuel, I've got to interrupt. We're at the top of the hour. Stand by. We'll be right back to you.

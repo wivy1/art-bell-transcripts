@@ -2506,7 +2506,7 @@ But while that may be so, as he pointed out, though we know the rate of change.
 Well,
 
 [03:24:30] Mark Eastman:  
-We know it today, but we don't know that it was the same thirty-five hundred to four thousand years ago. We don't know. We cannot make those kind of. That's a typical thing that evolutionists will often do. Often do is they will extrapolate current rates of things into the past, and you cannot make those assumptions. Assuming they're linear, yeah. We live in a non-linear world, Art.
+We know it today, but we don't know that it was the same 3,500 to 4,000 years ago. We don't know. We cannot make those kind of. That's a typical thing that evolutionists will often do. Often do is they will extrapolate current rates of things into the past, and you cannot make those assumptions. Assuming they're linear, yeah. We live in a non-linear world, Art.
 
 [03:24:53] Caller 20 (Dave):  
 Well, we also live in a world where facts are facts. We also live in a world where A equals A.

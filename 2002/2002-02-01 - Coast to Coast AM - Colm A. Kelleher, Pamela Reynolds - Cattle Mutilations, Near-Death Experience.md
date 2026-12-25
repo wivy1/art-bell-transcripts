@@ -401,7 +401,7 @@ Good night, Art.
 Talk to you again soon, Colm Kelleher of NIDS. The hotline number again, if you have something you'd like to report, you might want to just sort of put this on a piece of paper and plaster it on your fridge or near your phone or something. The NIDS hotline is area code 702-798-1700, 702-798-1700, and they do have the resources to do what really has to be done. From the High Desert, I am Art Bell.
 
 [00:45:09] Art Bell (recording):  
-There are some rides you might not wish to take, like the one Pam Reynolds took. Pam Reynolds is coming up in a moment. She's a practicing musician, wife, and mother of three, and a member of a very prominent music publishing family. In 1991, she underwent one of the most fantastic surgical procedures ever performed. Dr. Robert F. Spetzler, director of the Barrow Institute for Neurology in Phoenix, Arizona, and his team of daring surgeons clipped an aneurysm in her brain by a process known as, in quotes, standstill. Her body was cooled to 58 degrees Fahrenheit. Her heart stopped. Most of her blood drained from her body. In short, Pam Reynolds was dead. While in this state, she encountered one of the most remarkable near-death experiences ever documented. Or was it a death experience? Actually, ten years later, hers remains the most scientifically documented case on record. 48 Hours did a story on her. You may have seen that. 48 Hours, though an in-depth magazine show, would never in the world have the sort of time that we have to cover a story of this magnitude. So coming up, that's exactly what we'll do.
+There are some rides you might not wish to take, like the one Pam Reynolds took. Pam Reynolds is coming up in a moment. She's a practicing musician, wife, and mother of three, and a member of a very prominent music publishing family. In 1991, she underwent one of the most fantastic surgical procedures ever performed. Dr. Robert F. Spetzler, director of the Barrow Institute for Neurology in Phoenix, Arizona, and his team of daring surgeons clipped an aneurysm in her brain by a process known as, in quotes, standstill. Her body was cooled to 58 degrees Fahrenheit. Her heart stopped. Most of her blood drained from her body. In short, Pam Reynolds was dead. While in this state, she encountered one of the most remarkable near-death experiences ever documented. Or was it a death experience? Actually, 10 years later, hers remains the most scientifically documented case on record. 48 Hours did a story on her. You may have seen that. 48 Hours, though an in-depth magazine show, would never in the world have the sort of time that we have to cover a story of this magnitude. So coming up, that's exactly what we'll do.
 
 [00:48:08] Art Bell (recording):  
 And now here is Pam Reynolds. Hi, Pam.
@@ -554,7 +554,7 @@ Yeah.
 It was just instantaneous. And he told me that this was very serious. Of course, I had no idea what an aneurysm was. And this was in July of 1991, and by August, I was at Barrow Institute having it removed.
 
 [00:51:36] Art Bell (recording):  
-Well, now the aneurysm. You said you had headaches, terrible headaches for a decade, ten years.
+Well, now the aneurysm. You said you had headaches, terrible headaches for a decade, 10 years.
 
 [00:51:41] Pamela Reynolds (recording):  
 Right.

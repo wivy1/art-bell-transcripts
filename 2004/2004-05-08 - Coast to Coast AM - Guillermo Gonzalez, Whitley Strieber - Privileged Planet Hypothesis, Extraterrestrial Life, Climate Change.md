@@ -221,7 +221,7 @@ Art, the problem is that I have to answer you with that is unknown. But as we sa
 So the answer to my question might be ocean currents.
 
 [00:19:04] Whitley Strieber:  
-Well, we don't know, but what we do know is that there is a storm that has never been observed by meteorologists because it's very rare, but it is extraordinarily devastating, and it has literally permanent effect when it hits. And I think I consider five thousand years in terms of history permanent,
+Well, we don't know, but what we do know is that there is a storm that has never been observed by meteorologists because it's very rare, but it is extraordinarily devastating, and it has literally permanent effect when it hits. And I think I consider 5,000 years in terms of history permanent,
 
 [00:19:27] Art Bell:  
 Permanent enough for the two of us.

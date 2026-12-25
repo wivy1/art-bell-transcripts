@@ -902,7 +902,7 @@ So, but in the academy, you do get shoot, right?
 Oh yeah, yeah. Oh yeah, you spend a great deal of time shooting.
 
 [00:48:59] Art Bell:  
-Do you? Whereas in your career, aside from the practice that they mandate that you take with a gun, whether you're a law enforcement officer or FBI, you don't shoot a lot, do you? In twenty years?
+Do you? Whereas in your career, aside from the practice that they mandate that you take with a gun, whether you're a law enforcement officer or FBI, you don't shoot a lot, do you? In 20 years?
 
 [00:49:11] Candice DeLong:  
 No, absolutely not. In fact, the vast majority of shooting that any cop agent does is at actual firearms training. You know, even cops in New York walking a beat in the South Bronx rarely get in firefights. It's pretty unusual. Hollywood would have you think otherwise.
@@ -1283,7 +1283,7 @@ I don't think so.
 Tough childhood.
 
 [01:18:27] Candice DeLong:  
-Oh yeah, make me too smart. No, but no, I but interesting. You know, I had been in psychiatry ten years before I became an agent. Here I am sitting across from the most notorious serial killer, maybe in the twentieth century.
+Oh yeah, make me too smart. No, but no, I but interesting. You know, I had been in psychiatry 10 years before I became an agent. Here I am sitting across from the most notorious serial killer, maybe in the twentieth century.
 
 [01:18:41] Art Bell:  
 That's why I asked the question.
@@ -1355,7 +1355,7 @@ There are no federal agents on that show.
 Well, that's true. So federal agents don't do that.
 
 [01:21:08] Candice DeLong:  
-I was an FBI agent twenty years. I worked with DEA agents. I worked with periodically ATF agents. And no, you know what? We don't. That's Hollywood nonsense.
+I was an FBI agent 20 years. I worked with DEA agents. I worked with periodically ATF agents. And no, you know what? We don't. That's Hollywood nonsense.
 
 [01:21:18] Art Bell:  
 Is it?
@@ -2555,7 +2555,7 @@ Well, without question, there's a percentage of Americans that don't believe a s
 So that incident, no matter which side of the aisle you're on, your side or that man's side, it changed something in America, didn't it?
 
 [02:36:04] Candice DeLong:  
-I think it did, and I think it certainly changed the way certain people look at the FBI. But what I also believe is that you know, in my, you know, thirty plus years as an adult, ten years in mental health, and twenty years with the federal government in a law enforcement agency, you know, there are certain people who hold attitudes that the facts don't matter, you know, and there are certainly people in law enforcement who the facts don't matter, and you're never going to have a meeting of the minds. You're never going to have a meeting of the minds.
+I think it did, and I think it certainly changed the way certain people look at the FBI. But what I also believe is that you know, in my, you know, thirty plus years as an adult, 10 years in mental health, and twenty years with the federal government in a law enforcement agency, you know, there are certain people who hold attitudes that the facts don't matter, you know, and there are certainly people in law enforcement who the facts don't matter, and you're never going to have a meeting of the minds. You're never going to have a meeting of the minds.
 
 [02:36:40] Art Bell:  
 Okay, let's keep going. West of the Rockies, you're on the air with Candice DeLong. Hello. Hello there. No, first time caller line. You're on the air. Hello. Okay, turn your radio off, please. Okay. Okay, you're on the air, sir.

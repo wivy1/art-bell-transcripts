@@ -662,7 +662,7 @@ It seems to have several different aspects, and one is that first of all, it's a
 Oh, that's kind of like LSD.
 
 [01:12:25] Daniel Pinchbeck:  
-Yeah, well, it's probably longer than LSD, and it's very different than LSD. But it has two aspects to it. One is that it's very psychoanalytic. People have described it as ten years of psychoanalysis in one night. And my own first experience of it was very psychoanalytic, and I went through it. Saw a lot of really childhood material, kind of like re-experience, kind of sense memories of what it had been like to be a little child.
+Yeah, well, it's probably longer than LSD, and it's very different than LSD. But it has two aspects to it. One is that it's very psychoanalytic. People have described it as 10 years of psychoanalysis in one night. And my own first experience of it was very psychoanalytic, and I went through it. Saw a lot of really childhood material, kind of like re-experience, kind of sense memories of what it had been like to be a little child.
 
 [01:12:47] Art Bell:  
 So it was introspective. You reviewed. Was it like a life review?

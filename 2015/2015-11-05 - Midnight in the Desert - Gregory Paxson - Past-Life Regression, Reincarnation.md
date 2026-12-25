@@ -537,7 +537,7 @@ I have no idea, frankly. The fact that people know I do past life regressions do
 Well, I mean, look, they knock on your door or call your phone for some reason, right?
 
 [00:43:08] Gregory Paxson:  
-They do, but I think there are reasons of their own. People have told me, you know, I advertised in several places in Chicago. Some people have told me they cut the ad out and carried it around in their wallet for ten years before they felt like calling me.
+They do, but I think there are reasons of their own. People have told me, you know, I advertised in several places in Chicago. Some people have told me they cut the ad out and carried it around in their wallet for 10 years before they felt like calling me.
 
 [00:43:20] Art Bell:  
 What did you advertise?

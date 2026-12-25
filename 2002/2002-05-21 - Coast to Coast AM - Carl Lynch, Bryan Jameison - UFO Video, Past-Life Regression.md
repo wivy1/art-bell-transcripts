@@ -1070,7 +1070,7 @@ And I'm sure there are a few people that feel that way about you.
 Oh, you'll never know
 
 [01:11:54] Bryan Jameison:  
-One or two, and so that's my intention. I feel perfectly righteous in doing that. Then it shouldn't bother me too much. If fifty or a hundred years from now, I'm a talk show host and somebody comes in and blows me away for exactly the same reasons I killed you, it's not necessarily that you are going to come back and blow me away, but somebody else will.
+One or two, and so that's my intention. I feel perfectly righteous in doing that. Then it shouldn't bother me too much. If 50 or 100 years from now, I'm a talk show host and somebody comes in and blows me away for exactly the same reasons I killed you, it's not necessarily that you are going to come back and blow me away, but somebody else will.
 
 [01:12:14] Art Bell:  
 Yeah. Well, okay, that's
@@ -1544,7 +1544,7 @@ No, quite often they think it's a baloney after they're done with it.
 Oh, really?
 
 [01:43:36] Bryan Jameison:  
-Oh, sure. I mean, during the process, somebody will be regressed into some past life, and they'll say, you know, I've got to be making this all up. And I say, well, what are you doing? Well, I'm eating gruel. Well, how does your gruel taste? You know, and it tastes horrible. So, you know, it's just not the kind of experiences that people would choose to fantasize. And at least half of the people that I regress the first ten years in doing this didn't believe in reincarnation and didn't believe in past lives and didn't believe that
+Oh, sure. I mean, during the process, somebody will be regressed into some past life, and they'll say, you know, I've got to be making this all up. And I say, well, what are you doing? Well, I'm eating gruel. Well, how does your gruel taste? You know, and it tastes horrible. So, you know, it's just not the kind of experiences that people would choose to fantasize. And at least half of the people that I regress the first 10 years in doing this didn't believe in reincarnation and didn't believe in past lives and didn't believe that
 
 [01:44:03] Art Bell:  
 Some of the trouble with all this is that people have guilt about things they've done in this life, and so when they turn to fantasy, they in effect are punishing themselves. Now, that could be true, couldn't it?

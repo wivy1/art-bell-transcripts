@@ -79,7 +79,7 @@ Ah, yeah, I think so.
 You believe the attack, alien attack, is coming on this planet?
 
 [00:06:29] James S. Templar:  
-We believe so in the next ten years, something's going to happen.
+We believe so in the next 10 years, something's going to happen.
 
 [00:06:32] Art Bell:  
 Well, something is not the same as they're going to attack us or take us over, something like that.
@@ -109,7 +109,7 @@ Albuquerque.
 Albuquerque, New Mexico. Okay.
 
 [00:07:08] Caller 2:  
-I was wondering if this argon generator is being suppressed by the United States government. I understand the inventor, Mister Reich R E I C H, was held in prison twelve years.
+I was wondering if this argon generator is being suppressed by the United States government. I understand the inventor, Mister Reich R E I C H, was held in prison 12 years.
 
 [00:07:23] James S. Templar:  
 That is correct. Of course, anything to do with medical mafia out there, and you try and heal anybody, alternate methods, and that's what they-he was using different, using this energy to heal people, and they put him in jail as a quack, and he was persecuted because of this. And while his books have still survived and are readily available, generally these devices are not used by anyone anymore, except for as experimental.
@@ -931,7 +931,7 @@ All right.
 Actually, I was wondering if these aliens are watching. How does Mr. Templar think that they will announce themselves to the " quote-unquote" human race?
 
 [00:52:17] Art Bell:  
-Oh, that's a good question. Yes, Mr. Templar. Indeed, thank you, caller. How? What form do you expect eventual contact, say within ten years, to take?
+Oh, that's a good question. Yes, Mr. Templar. Indeed, thank you, caller. How? What form do you expect eventual contact, say within 10 years, to take?
 
 [00:52:29] James S. Templar:  
 Well, I mean they're in contact with the government already to a large extent. In terms of how the regular populace will hear of them, I think it's just going to happen one day. They're just going to announce that they've been here, and the government's going to come out and say that we've known this for a long time, but now we have to because there's some major problem that may happen here.
@@ -1527,7 +1527,7 @@ Generally, it seems like that. It seems that they have experimented with this so
 Do you foresee maybe a possible termination of this experiment? Maybe according to John Lear, like around the turn of the century,
 
 [01:24:40] James S. Templar:  
-Something's going to happen. We are coming into this in about ten years. We're not sure how violent or what's going to happen with it and so forth. As of this time,
+Something's going to happen. We are coming into this in about 10 years. We're not sure how violent or what's going to happen with it and so forth. As of this time,
 
 [01:24:49] Caller 29 (Chris):  
 Do you think that maybe human beings have become maybe something gone awry, and perhaps something that the aliens or whatever might fear or perhaps dread?
@@ -1869,7 +1869,7 @@ I really don't know. We really don't know anything about these entities.
 No, but I will ask and follow up on what he said. He's right. In recent years, the number of sightings of UFOs and abductions and all the rest of it-all this has gone wild, right? Or the media simply reports it more. But it does seem like it's kind of really gone up. Is that because we've got a sensationalist media looking for stories like this, or is it because these things are really increasing?
 
 [01:43:30] James S. Templar:  
-That's because these things are increasing. As I stated, there's a veil between the two worlds has been broken wide open. We've had record numbers of these, record numbers of possessions and hauntings and everything else. We're in a major state of flux now, and the next ten years are really important.
+That's because these things are increasing. As I stated, there's a veil between the two worlds has been broken wide open. We've had record numbers of these, record numbers of possessions and hauntings and everything else. We're in a major state of flux now, and the next 10 years are really important.
 
 [01:43:44] Art Bell:  
 And you claim, don't you, that magic or sorcery or witchcraft can pull us out, can save us?
@@ -2356,7 +2356,7 @@ And I feel he's doing an injustice to Christianity when he says that Christians 
 No, that's very well said and deserves a bit of a response. Well, hold on a moment, sir. I want the response. Are you indicting without thinking it all the way through, Mister Templar?
 
 [02:09:15] James S. Templar:  
-You know, I mean, these things have been debated for years. You know, a belief system and a religion, no matter what it is, is only really good to the individual. And if two thousand years of Christianity have developed a group of people in an entire country that are massacring the other things, living the creed of that document. I think that
+You know, I mean, these things have been debated for years. You know, a belief system and a religion, no matter what it is, is only really good to the individual. And if 2,000 years of Christianity have developed a group of people in an entire country that are massacring the other things, living the creed of that document. I think that
 
 [02:09:31] Caller 44:  
 That's the whole point. They're not living the creed of that document.
@@ -2602,7 +2602,7 @@ But that the this UFO and alien thing that's been picked up by our government an
 Okay, we've got to hurry here, ma'am.
 
 [02:25:04] Caller 49:  
-Studying is that the through the alien invasion of UFOs, and this man thinks that something is going to really happen within ten years.
+Studying is that the through the alien invasion of UFOs, and this man thinks that something is going to really happen within 10 years.
 
 [02:25:17] Art Bell:  
 Yes, he does. He does. Thank you very much for the call. And I too am struck by the remarkable similarities between those you've been battling with for most of the night yourself, in terms of general prophecy, Mr. Templar. The Christians, well, you know what they believe. We don't need to run over that. And I've heard what you believe, and there are remarkable similarities in the chronology of what both groups seem to believe.
@@ -2852,7 +2852,7 @@ Well, now if we call the 800 number, can we get some guidance or information abo
 Yes, we're.
 
 [02:41:09] Caller 54:  
-I really think that there needs to be a concerted effort put forth so that ten years from now we don't blow up or whatever.
+I really think that there needs to be a concerted effort put forth so that 10 years from now we don't blow up or whatever.
 
 [02:41:18] James S. Templar:  
 Well, we're all geared to practical. We-that's exactly what we teach people, and that's why we are a quote college, and we teach people. We have courses, etcetera, of how to do things to change your life for the better, and that's what we're trying to do.

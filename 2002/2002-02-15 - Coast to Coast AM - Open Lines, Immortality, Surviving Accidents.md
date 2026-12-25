@@ -1333,7 +1333,7 @@ And that raises some pretty interesting questions. Have you ever wondered yourse
 What would I do? I think that I would probably try and learn as much as I possibly could, and once I got to a point where I felt like I had helped as many people as I possibly could through the knowledge that I gained through doing that, I would just stop doing the cell regeneration on myself and just slowly grow old like I'm supposed to and die of whatever it is that takes me.
 
 [01:24:07] Art Bell:  
-That, my dear, is exactly the choice that last night's microbiologist told me we'll have in the next ten or twenty years. So, how old are you now?
+That, my dear, is exactly the choice that last night's microbiologist told me we'll have in the next 10 or 20 years. So, how old are you now?
 
 [01:24:16] Caller 16:  
 Thirty-one.
@@ -1345,7 +1345,7 @@ You'll make it.
 I hope so.
 
 [01:24:19] Art Bell:  
-It'll be interesting to see the choices you make. Thank you. Take care. And if we do get to it in ten or twenty years, I may be able to be here and talk to you about how it's going. First time caller line, you're on the air. Hello.
+It'll be interesting to see the choices you make. Thank you. Take care. And if we do get to it in 10 or 20 years, I may be able to be here and talk to you about how it's going. First time caller line, you're on the air. Hello.
 
 [01:24:31] Caller 17:  
 Hey Art.
@@ -1468,7 +1468,7 @@ Yep, and other people can be in an accident one tenth that serious and they're d
 Oh, I know it. I know it.
 
 [01:32:21] Art Bell:  
-Okay, well that's something. I don't know what to attribute all of this to, but I know it's true because I've been receiving so many emails like this. And then there are ones that are even stranger in the sense that I've been have had a hundred emails from people who said, you know, Art, I was headed directly into an intersection, blew a stoplight, and broadside. I was I looked up and I was doing eighty and broadsided. I was going to broadside this car, only I didn't. I went right through it, passed right through it like it was invisible. Now there's some force at work. Some people will call it a guardian angel. Others will say it is some form of predestination, not your time, so it doesn't happen. Some will say it's some other sort of intervention or some unbreakability. I don't know, but there is some strange force at work out there that seems to control when we come and go. If you follow me. Wildcard line, you're on the air. Hello.
+Okay, well that's something. I don't know what to attribute all of this to, but I know it's true because I've been receiving so many emails like this. And then there are ones that are even stranger in the sense that I've been have had 100 emails from people who said, you know, Art, I was headed directly into an intersection, blew a stoplight, and broadside. I was I looked up and I was doing eighty and broadsided. I was going to broadside this car, only I didn't. I went right through it, passed right through it like it was invisible. Now there's some force at work. Some people will call it a guardian angel. Others will say it is some form of predestination, not your time, so it doesn't happen. Some will say it's some other sort of intervention or some unbreakability. I don't know, but there is some strange force at work out there that seems to control when we come and go. If you follow me. Wildcard line, you're on the air. Hello.
 
 [01:33:24] Caller 19 (John):  
 Hi, Art. This is John from Goodland, Minnesota.
@@ -1564,7 +1564,7 @@ Yeah.
 But I was, you know, you were talking about the cat and the cloning of the cat and everything, and I just think sooner or later, I mean, with enough money, we're all going to be unbreakable. I mean,
 
 [01:37:48] Art Bell:  
-I believe that as well. I mean, this great microbiologist I had on last night, Dr. Tierno, he said ten or twenty years we'll be there.
+I believe that as well. I mean, this great microbiologist I had on last night, Dr. Tierno, he said 10 or 20 years we'll be there.
 
 [01:37:57] Caller 20 (Chris):  
 Oh, it'll probably be sooner than that. I mean,
@@ -2149,7 +2149,7 @@ Now I called up a mentor of mine, Helen Armeanus, in New York, and I told her wh
 I've got you. All right, sir. I appreciate the call. That's pretty weird stuff. Twilight Zone all the way. I don't know. It's a strange world. Sometimes there's sort of little slips that happen. That sounds like a little slip. Old '50s car. There's that little girl. We'll be right back.
 
 [02:11:14] Art Bell:  
-What do you think immortality would really be like? Living forever? Would it be a good thing? Or even if you could live for as long as you wanted, would that be a good thing? I'm not sure. I have this feeling, though, that in the next ten or maybe twenty years, we're all going to find out we're going to have that choice. And when that choice comes to you, I wonder what you'll say. I don't want it. Take it away. Or go ahead, swab right here. I'm ready for the shot. It's hard to say. It's kind of interesting to toy with the concept, though, since we apparently are getting so close to it. Stay right where you are, and we'll get back to it.
+What do you think immortality would really be like? Living forever? Would it be a good thing? Or even if you could live for as long as you wanted, would that be a good thing? I'm not sure. I have this feeling, though, that in the next 10 or maybe 20 years, we're all going to find out we're going to have that choice. And when that choice comes to you, I wonder what you'll say. I don't want it. Take it away. Or go ahead, swab right here. I'm ready for the shot. It's hard to say. It's kind of interesting to toy with the concept, though, since we apparently are getting so close to it. Stay right where you are, and we'll get back to it.
 
 [02:14:37] Art Bell:  
 Speaking of the night sky, back into it we go. East of the Rockies, you are on the air. Hello.

@@ -833,7 +833,7 @@ Those nations in the Middle East that we would, yeah, our enemies. And you know,
 Yes.
 
 [00:52:46] Mark Eberhart:  
-The more we're reliant on fossil fuels, the more CO2 we produce in the atmosphere. And if you're not concerned about it now, you have to forecast twenty years into the future when China has doubled its energy usage, most of it in the form of coal.
+The more we're reliant on fossil fuels, the more CO2 we produce in the atmosphere. And if you're not concerned about it now, you have to forecast 20 years into the future when China has doubled its energy usage, most of it in the form of coal.
 
 [00:53:04] Art Bell:  
 I've had a couple of guests tell me recently that they expect China to pass our energy consumption within the year.
@@ -1310,7 +1310,7 @@ I've heard people talk about hemp again. That's that would be a cellulosic ethan
 Fusion, hot fusion, and cold fusion. I guess cold fusion is still.
 
 [01:41:47] Mark Eberhart:  
-There are still people exploring cold fusion. The last I saw, I do not know many people who still believe that they're seeing anything. But there are some people who are still looking, and I commend them to continue to look because if that if they can find a way to do that, that is wonderful. It would be a tremendous energy resource. Hot fusion is a potentially tremendous energy resource. The problem with it is that we've always said it's like twenty years off, and it's been that way for the last 50 years. There are a lot of programs now which are trying to generate fusion energy in a usable way, and they should continue. It's just not going to be something that's going to be producing energy anytime in the next twenty or thirty years.
+There are still people exploring cold fusion. The last I saw, I do not know many people who still believe that they're seeing anything. But there are some people who are still looking, and I commend them to continue to look because if that if they can find a way to do that, that is wonderful. It would be a tremendous energy resource. Hot fusion is a potentially tremendous energy resource. The problem with it is that we've always said it's like 20 years off, and it's been that way for the last 50 years. There are a lot of programs now which are trying to generate fusion energy in a usable way, and they should continue. It's just not going to be something that's going to be producing energy anytime in the next 20 or 30 years.
 
 [01:42:40] Art Bell:  
 All right, I want to take some questions from the audience. Dustin in Oklahoma, you're on the air with Dr. Eberhart. Hi.
@@ -1670,7 +1670,7 @@ In fact, a number of, and that's what we call solar thermal, as opposed to solar
 So, Doctor, if we were to take a whole raft of these solutions that we've talked about tonight and implement them, how much of an impact on the current energy situation in America, instead of trying to talk about the whole world in America, could we have?
 
 [02:20:45] Mark Eberhart:  
-Well, I think we could have a dramatic effect. I think within twenty years, you could see just a total transformation. It begins in my mind by replacing the internal combustion engine with electric, because then that gives us more feasibility. Now you can generate the electric someplace else and take it to the automobile. And so, if we start down that road now, your average lifetime of an automobile is I think fifteen years. So in two generations, you could basically change the whole thing. So we're talking two generations of automobile. You're talking thirty years down the line, which is the number I picked in my book to say by 2035, we could totally turn things around.
+Well, I think we could have a dramatic effect. I think within 20 years, you could see just a total transformation. It begins in my mind by replacing the internal combustion engine with electric, because then that gives us more feasibility. Now you can generate the electric someplace else and take it to the automobile. And so, if we start down that road now, your average lifetime of an automobile is I think 15 years. So in two generations, you could basically change the whole thing. So we're talking two generations of automobile. You're talking 30 years down the line, which is the number I picked in my book to say by 2035, we could totally turn things around.
 
 [02:21:32] Art Bell:  
 All right, Bob in Northern California, your turn with Dr. Eberhart.

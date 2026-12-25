@@ -920,7 +920,7 @@ That's true.
 Twenty years from now,
 
 [01:03:37] Charles Shults III:  
-I don't see any fighter pilots in twenty years.
+I don't see any fighter pilots in 20 years.
 
 [01:03:39] Art Bell:  
 None.
@@ -944,13 +944,13 @@ Well, I have a very good feeling that we're going to see a lot of it in the news
 That certainly is going to change the nature of warfare. And then, what do you ultimately imagine that some other enemy will develop similar technology, and then you have only machines battling machines?
 
 [01:05:13] Charles Shults III:  
-Well, I think there's always going to be a need for the human element, at least for the next twenty to thirty years in warfare.
+Well, I think there's always going to be a need for the human element, at least for the next 20 to 30 years in warfare.
 
 [01:05:20] Art Bell:  
 Yes.
 
 [01:05:21] Charles Shults III:  
-Much of the battle, you know, much of the combat will probably be done with machinery in about twenty years. I don't see a limit really to what you could do with the machinery, considering how rapidly the technology is developing. So yeah, it's all going to turn into robotic warfare before you know it.
+Much of the battle, you know, much of the combat will probably be done with machinery in about 20 years. I don't see a limit really to what you could do with the machinery, considering how rapidly the technology is developing. So yeah, it's all going to turn into robotic warfare before you know it.
 
 [01:05:35] Art Bell:  
 So you could have an arms race in a new field. So you could have a war where our machines battle somebody else's or some other country's machines, and the side that loses then gets slaughtered by the machines.
@@ -1364,7 +1364,7 @@ Well, absolutely. The applications in the real world and how much money it's goi
 You're right. It's been true. So why not into the future? But boy, oh boy, oh boy, oh boy, I'm imagining this world that really does fit 2525. But now, just in several years, I mean, maybe you could kind of put together a timeline of when you think various things are going to happen. I mean, can you look out twenty years, twenty five years, thirty years?
 
 [01:31:04] Charles Shults III:  
-I think that it's developing so rapidly, it would be very difficult to do. I'd like to take a stab at it. It might be worth a show just going over the next twenty thirty years and seeing what comes up. But at this point, you know, I'm a little ill prepared for that sort of thing. I'll say that I do see within twenty years, you know, robotic battlefields absolutely, and I do see within five years some sort of internet interface that you know allows direct pornography and not the stuff you look at, and
+I think that it's developing so rapidly, it would be very difficult to do. I'd like to take a stab at it. It might be worth a show just going over the next twenty thirty years and seeing what comes up. But at this point, you know, I'm a little ill prepared for that sort of thing. I'll say that I do see within 20 years, you know, robotic battlefields absolutely, and I do see within five years some sort of internet interface that you know allows direct pornography and not the stuff you look at, and
 
 [01:31:30] Art Bell:  
 And when he says direct pornography, he means

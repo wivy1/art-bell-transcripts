@@ -680,7 +680,7 @@ Yes.
 That's big enough. And when all is said and done, and we'll get to whatever is going to do this here, I'm sure shortly. After Armageddon, what will the world be?
 
 [01:34:59] Red Elk:  
-Mess, and it'll take thirty or forty years for those who survive it to get back on their feet again.
+Mess, and it'll take 30 or 40 years for those who survive it to get back on their feet again.
 
 [01:35:07] Art Bell:  
 What kind of what I'm asking? What kind of world it will be? And I understand mess, but I mean.
@@ -824,7 +824,7 @@ Unfortunately, you're correct, my friend.
 Just out of curiosity, without intervention, without change, Red Elk, how close do you suppose we are? How much time is left if it goes all the wrong way?
 
 [01:43:35] Red Elk:  
-If it goes all the wrong way, that's right. Again, I am overstretching because I am. I'm showing things. I'm told things, but I'm never given the time frame ever. And I, but I really, and I know this deep within my heart. I know, I mean, I'm way above knowing. I know that I'm correct. That we are within the time frame of within twenty-five years. Well within it.
+If it goes all the wrong way, that's right. Again, I am overstretching because I am. I'm showing things. I'm told things, but I'm never given the time frame ever. And I, but I really, and I know this deep within my heart. I know, I mean, I'm way above knowing. I know that I'm correct. That we are within the time frame of within 25 years. Well within it.
 
 [01:44:07] Art Bell:  
 Twenty-five years. That's not very long, and that doesn't give people with children a lot of hope.
@@ -1370,7 +1370,7 @@ Yes, that's what I'm saying.
 Isn't that interesting?
 
 [02:37:47] Red Elk:  
-Only those that go through it and survive are those that the Creator has chosen. What will happen? You'll have thirty to forty years of pure survival, deep survival, picking up a rock to hit another rock to make a knife, not knowing how to knap it, you know, into a sharp edge, but just busting rock against rock to cut. People in time will a big city will be sixteen mud huts like in Africa, made up of mud and what little vegetation they can find.
+Only those that go through it and survive are those that the Creator has chosen. What will happen? You'll have 30 to 40 years of pure survival, deep survival, picking up a rock to hit another rock to make a knife, not knowing how to knap it, you know, into a sharp edge, but just busting rock against rock to cut. People in time will a big city will be sixteen mud huts like in Africa, made up of mud and what little vegetation they can find.
 
 [02:38:25] Art Bell:  
 But that means that everything we now know our big cities, our industrial might, our military might, our infrastructure. You said roads would essentially be gone. You'd only find short portions of them. What is it, Red Elk, that could do this kind of incredible, just incredible, unbelievable damage?

@@ -480,7 +480,7 @@ And I suppose the mainstream journalist in you looks very carefully for exactly 
 Well, absolutely. You don't want to be part of a story that's going to turn out to be bogus and blow up in your face. I mean, the key is for people like you and Linda and others is- his personal credibility. Once you blow it, it's gone.
 
 [00:53:37] Art Bell:  
-That's a fact. George, we're up to a newscast here at the top of the hour, so relax for five minutes. We'll come back and open the lines. All right?
+That's a fact. George, we're up to a newscast here at the top of the hour, so relax for 5 minutes. We'll come back and open the lines. All right?
 
 [00:53:44] George Knapp:  
 Okay.

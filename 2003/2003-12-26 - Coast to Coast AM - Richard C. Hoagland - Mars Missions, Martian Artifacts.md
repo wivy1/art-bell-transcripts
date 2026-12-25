@@ -26,7 +26,7 @@ Well, what happened is after the flu, I got hit by a cold.
 Oh, my.
 
 [00:07:41] Richard C. Hoagland:  
-Which is ridiculous, you know. But it's nothing compared to the weeks I spent literally in bed. I have not been so sick, Art, for like ten years.
+Which is ridiculous, you know. But it's nothing compared to the weeks I spent literally in bed. I have not been so sick, Art, for like 10 years.
 
 [00:07:51] Art Bell:  
 Yes.
@@ -560,7 +560,7 @@ And the problem is that landing is the hardest thing. You got to get down to the
 Sure.
 
 [00:34:33] Richard C. Hoagland:  
-So for a little amount of money, they were trying to pull off a miracle. And I gotta hand it to Colin Pillinger. He put together an incredible team. There's an incredible team spirit. I feel so for these people tonight, because they're sitting there desperately hoping against hope that it's merely a communications problem or a computer problem, and it isn't that the spacecraft no longer exists. But the odds are, given how many spacecraft have failed with mucho bucks, that this trying to do it on a shoestring, something went wrong somewhere in that sequence of events in the seven minutes from entering the atmosphere to landing, and through no one's fault, it simply didn't work.
+So for a little amount of money, they were trying to pull off a miracle. And I gotta hand it to Colin Pillinger. He put together an incredible team. There's an incredible team spirit. I feel so for these people tonight, because they're sitting there desperately hoping against hope that it's merely a communications problem or a computer problem, and it isn't that the spacecraft no longer exists. But the odds are, given how many spacecraft have failed with mucho bucks, that this trying to do it on a shoestring, something went wrong somewhere in that sequence of events in the 7 minutes from entering the atmosphere to landing, and through no one's fault, it simply didn't work.
 
 [00:35:16] Art Bell:  
 Well,
@@ -794,7 +794,7 @@ He says that Mars Odyssey did not hear anything tonight, an hour ago, and that's
 So that probably means then that Beagle's four paws to the sky.
 
 [00:50:30] Richard C. Hoagland:  
-It's four paws to the sky. It is not there. Something in that very complex chain of events from entry to landing over those seven minutes. All it would take is one little relay, one little computer glitch, one little latch that doesn't open on time. You know these things are infernally complicated. And again, if you have a lot of money to throw, you know, at these things, you increase your odds of success because you hire more people, you do more testing, you think of more unthinkable things. I mean, there were so many parts of this they didn't even have an opportunity to test that they admitted they didn't have the money or the time to test.
+It's four paws to the sky. It is not there. Something in that very complex chain of events from entry to landing over those 7 minutes. All it would take is one little relay, one little computer glitch, one little latch that doesn't open on time. You know these things are infernally complicated. And again, if you have a lot of money to throw, you know, at these things, you increase your odds of success because you hire more people, you do more testing, you think of more unthinkable things. I mean, there were so many parts of this they didn't even have an opportunity to test that they admitted they didn't have the money or the time to test.
 
 [00:51:09] Art Bell:  
 Okay.
@@ -2021,7 +2021,7 @@ We know so much more about Mars than we knew about the moon when Kennedy made th
 Yes.
 
 [02:02:54] Richard C. Hoagland:  
-More important, we've had forty years of space development.
+More important, we've had 40 years of space development.
 
 [02:02:59] Art Bell:  
 Okay. How would we do it? I mean, Saturns are history. The Saturns are history.

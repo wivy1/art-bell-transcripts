@@ -1442,7 +1442,7 @@ I agree with the cultural weapons argument tremendously. I think that you do. Ar
 I mean, look at Pearl Harbor. Pearl Harbor actually is kind of like 9/11 in a way.
 
 [02:23:02] Howard Bloom:  
-Well, we have been told for the last twenty or thirty years that we are nothing but a consumer culture; that we are mere puppets manipulated by clever marketing men who are forcing all kinds of excess consumer goods down our throat in order to turn us into puppets of giant international corporations.
+Well, we have been told for the last 20 or 30 years that we are nothing but a consumer culture; that we are mere puppets manipulated by clever marketing men who are forcing all kinds of excess consumer goods down our throat in order to turn us into puppets of giant international corporations.
 
 [02:23:20] Art Bell:  
 But why do you think we would become such wimps? I mean, that's not the American tradition. We really are quite a warrior people, and you know we're slow to anger. But boy, when we do get angry,

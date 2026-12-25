@@ -449,7 +449,7 @@ It's called Abduction: Human Encounters with Aliens. It's pretty straightforward
 Abduction: Human Encounters with Aliens. And where I take it, it is a compilation of a lot of the research.
 
 [00:47:37] John Mack:  
-Yeah, the first two chapters are overviews of the phenomenon as I and others have have described it, both historically and and in terms of the actual what an actual abduction experience is is like. And then there are thirteen cases that I've seen that illustrate various aspects, the, of the phenomenon. The cases tend to get more complex and deeper into the meaning of the phenomenon as as one goes through the book.
+Yeah, the first two chapters are overviews of the phenomenon as I and others have have described it, both historically and and in terms of the actual what an actual abduction experience is is like. And then there are 13 cases that I've seen that illustrate various aspects, the, of the phenomenon. The cases tend to get more complex and deeper into the meaning of the phenomenon as as one goes through the book.
 
 And the last chapter is kind of a blue-sky look at what the whole thing might mean, what its implications are for psychology, for the human future, for ecology, for our spiritual development, that kind of thing. Which is not, not factual necessarily, but derived from the cases themselves.
 

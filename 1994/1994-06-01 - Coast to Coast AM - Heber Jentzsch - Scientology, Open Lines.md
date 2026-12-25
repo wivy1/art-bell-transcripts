@@ -599,7 +599,7 @@ Hi, my name is Bill in Portland on KEX.
 Yes, hi, Bill.
 
 [01:05:48] Caller 6 (Bill):  
-Hi, I've been in Scientology about ten years, and I've heard Heber speak up here before, and I've also been listening to your show for about ten years. I mean, about a month, excuse me. Great show.
+Hi, I've been in Scientology about 10 years, and I've heard Heber speak up here before, and I've also been listening to your show for about ten years. I mean, about a month, excuse me. Great show.
 
 [01:06:00] Art Bell:  
 Thank you.
@@ -1013,7 +1013,7 @@ We can't even handle the ones coming across now.
 [01:42:38] Caller 14:  
 Well, I think they're going to have to get their population under control. We can't be the drain for the world's population problem, and I think that's Mexico's population.
 
-I was in Mozambique and Rhodesia, and I studied the population of Red China when it collapsed. It had the same ratio of population that El Salvador had, and Angola had, and in Rhodesia had, and now Mexico has. Once the 65, 67% of the population is less than eighteen years of age, the country starts to disintegrate quite rapidly, and that's the point that Mexico is at now. It had twenty-seven million people in 1949. It has ninety million today, 65% less than seventeen years of age, and the entire population will double in fourteen years.
+I was in Mozambique and Rhodesia, and I studied the population of Red China when it collapsed. It had the same ratio of population that El Salvador had, and Angola had, and in Rhodesia had, and now Mexico has. Once the 65, 67% of the population is less than eighteen years of age, the country starts to disintegrate quite rapidly, and that's the point that Mexico is at now. It had twenty-seven million people in 1949. It has ninety million today, 65% less than seventeen years of age, and the entire population will double in 14 years.
 
 [01:43:30] Art Bell:  
 Wow. All right, I appreciate your call, sir. I've got to run. Thank you very much. But wow is my response. That's a big population burden. There is no question about it. And what'll happen, I think, before it doubles again. On the toll free line, you're on the air. Hello.

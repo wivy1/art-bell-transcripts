@@ -205,7 +205,7 @@ Yeah, Halloween.
 Must've been a Ghost to Ghost show.
 
 [00:35:40] Caller 3 (Mark):  
-Yeah, it was the story about the place up in Michigan, and it was the first full moon that we had on Halloween in fifty-five years.
+Yeah, it was the story about the place up in Michigan, and it was the first full moon that we had on Halloween in 55 years.
 
 [00:35:46] Art Bell:  
 Yes, yes.

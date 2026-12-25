@@ -1517,7 +1517,7 @@ Do you want to play the whole phone call forward first?
 By all means.
 
 [01:35:29] David John Oates:  
-Just to remind your listeners, it's two minutes long, but I've got it on hard drive.
+Just to remind your listeners, it's 2 minutes long, but I've got it on hard drive.
 
 [01:35:34] Art Bell:  
 No, that's quite all right. Go right ahead.

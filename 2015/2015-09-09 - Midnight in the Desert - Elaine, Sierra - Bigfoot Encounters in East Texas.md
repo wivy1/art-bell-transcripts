@@ -26,7 +26,7 @@ Well, yeah. See, we were here before we went to Hawaii when my son was a little 
 I see.
 
 [00:09:58] Elaine:  
-And then we went over there and stayed for like twelve or thirteen years and come back here. But yeah, it changed a lot.
+And then we went over there and stayed for like 12 or 13 years and come back here. But yeah, it changed a lot.
 
 [00:10:04] Art Bell:  
 That makes sense. You have a boy, is that right?

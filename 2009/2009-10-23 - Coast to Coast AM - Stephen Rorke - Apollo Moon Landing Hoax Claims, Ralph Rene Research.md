@@ -400,7 +400,7 @@ Yeah. Yeah. So these are questions like, what effect would these temperature dif
 No, it doesn't. No, only protection or a description of the protection provided could do that. And I just I understand that they might be able to store the film on the way to the moon and protect it to some degree anyway, but certainly not while they're out walking around on the moon.
 
 [01:17:02] Stephen Rorke:  
-Yeah, that is admittedly problematic. In fact, if we look at this magical film, the expert on the entire matter is an individual named H. J. P. Arnold, he tends to counter NASA advocates, especially spokesman Welch. H. J. P. Arnold has a completely different view of this NASA film used. Quite to the contrary, he does not think it contained thin gels and special emulsions. If we play track 26, it's only nine seconds long. It will close the case on the argument against.
+Yeah, that is admittedly problematic. In fact, if we look at this magical film, the expert on the entire matter is an individual named H. J. P. Arnold, he tends to counter NASA advocates, especially spokesman Welch. H. J. P. Arnold has a completely different view of this NASA film used. Quite to the contrary, he does not think it contained thin gels and special emulsions. If we play track 26, it's only 9 seconds long. It will close the case on the argument against.
 
 [01:17:37] H. J. P. Arnold (recording):  
 It was Kodak film. It was essentially the same as ordinary film at that time. Was essentially the same as ordinary film at that time. The same as ordinary film.

@@ -878,7 +878,7 @@ Yeah, yeah, it is. It is. I did one talk show here in America, and the cat gave 
 Okay.
 
 [01:41:26] Amelia Kinkade:  
-Twenty students getting names, dates, details, medical information, histories, incredible things. One of the most incredible students I have is a vet, and she can actually see inside the animal's body before she cuts them open. She's a surgeon. Her name is Dr. Julia Bertram. She's spectacularly brilliant. And when I first met Julia, I was teaching a workshop in Germany. She also speaks German, so she came to see me there. And I am getting around to answering your question. I we had a cat on the stage, and I said, "Who does the cat love?" She got three things in minute detail: a brown and white guinea pig, a black and white cat, and a little goldfish. Well, the guinea pig had just passed away, but the spirit of the guinea pig was still in the house.
+20 students getting names, dates, details, medical information, histories, incredible things. One of the most incredible students I have is a vet, and she can actually see inside the animal's body before she cuts them open. She's a surgeon. Her name is Dr. Julia Bertram. She's spectacularly brilliant. And when I first met Julia, I was teaching a workshop in Germany. She also speaks German, so she came to see me there. And I am getting around to answering your question. I we had a cat on the stage, and I said, "Who does the cat love?" She got three things in minute detail: a brown and white guinea pig, a black and white cat, and a little goldfish. Well, the guinea pig had just passed away, but the spirit of the guinea pig was still in the house.
 
 [01:42:21] Art Bell:  
 So you're telling me they're seeing and playing with and interacting with spirits?
@@ -1203,7 +1203,7 @@ They hate them. Oh my God, they hate them.
 How's that working out for you?
 
 [02:10:22] Caller 11 (Daniel):  
-Well, mine is working out fairly well, except for the old man in the house who I've had about ten years. He's a Siamese cat, and his name is Worf. And while he was in the house all by himself, he used the cat box without any kind of problem. But when I recently got a second cat and then a third, excuse me, he will get into that box and he'll strictly go on the right hand side of the box, and then he will scrape all the sand from the left hand side to cover it up, thereby making it so it won't recycle anymore. And he's been doing this over and over and over.
+Well, mine is working out fairly well, except for the old man in the house who I've had about 10 years. He's a Siamese cat, and his name is Worf. And while he was in the house all by himself, he used the cat box without any kind of problem. But when I recently got a second cat and then a third, excuse me, he will get into that box and he'll strictly go on the right hand side of the box, and then he will scrape all the sand from the left hand side to cover it up, thereby making it so it won't recycle anymore. And he's been doing this over and over and over.
 
 [02:11:13] Art Bell:  
 Now that's reasoning,

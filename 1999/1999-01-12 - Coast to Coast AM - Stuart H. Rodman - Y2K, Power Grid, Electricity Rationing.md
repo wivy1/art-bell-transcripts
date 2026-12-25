@@ -234,7 +234,7 @@ They said that they had them discuss about the what would happen in the event th
 Yes,
 
 [00:21:53] Caller 2 (Eric):  
-And they said that they can apparently at least here in Manitoba they can disconnect within two seconds.
+And they said that they can apparently at least here in Manitoba they can disconnect within 2 seconds.
 
 [00:21:59] Art Bell:  
 Yeah, I know they all claim that, but if that's the case, then maybe you could explain to me why one third of the entire United States, Canada, and Mexico, went out and stayed out for a long time.
@@ -2738,7 +2738,7 @@ Yep.
 Wow. So you guys are on a delay right now, huh?
 
 [02:37:28] Art Bell:  
-Six seconds. Yes.
+6 seconds. Yes.
 
 [02:37:29] Caller 20 (Troy):  
 Okay.

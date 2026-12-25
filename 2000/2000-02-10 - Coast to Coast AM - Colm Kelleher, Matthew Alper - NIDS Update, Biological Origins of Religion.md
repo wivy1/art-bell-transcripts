@@ -378,7 +378,7 @@ Okay. Thank you.
 See you later. We're on the track, folks, and it's people like Colm who are getting us there.
 
 [00:42:02] Art Bell:  
-I tell you, it's going to get in your soul. I want to thank everybody who sent it to me. I got about a thousand emails on this. One thousand, maybe more. You got to be careful what you ask for. But I did get it. Thank you all very much, all of you who helped me out with this one. It was a tough one to find.
+I tell you, it's going to get in your soul. I want to thank everybody who sent it to me. I got about 1,000 emails on this. One thousand, maybe more. You got to be careful what you ask for. But I did get it. Thank you all very much, all of you who helped me out with this one. It was a tough one to find.
 
 [00:42:39] Unknown Speaker 2:  
 Black
@@ -468,7 +468,7 @@ You're kidding.
 You pulled me down many thousands, and then I sank back into the muck.
 
 [00:57:23] Matthew Alper:  
-But it's still selling reasonably well. That's actually not even that bad. It goes. They carry like something like four hundred thousand books. So if you're still in the top fifty thousand, it's not that bad actually.
+But it's still selling reasonably well. That's actually not even that bad. It goes. They carry like something like 400,000 books. So if you're still in the top fifty thousand, it's not that bad actually.
 
 [00:57:34] Art Bell:  
 Oh no, that's right. And I mean, we'll probably take you right back up into the top hundred tonight. I would hope

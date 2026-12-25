@@ -2276,7 +2276,7 @@ Okay, okay. Here's one for you. It's not a UFO story, but it's an absolutely tru
 Right.
 
 [03:14:51] Caller 22:  
-And then about ten years after that, she died, but I didn't go to the funeral. And then about 22 years ago, I was visiting my hometown, and I said, "I wonder if I went to the cemetery, if I could find my great aunt's grave." So I had been there as a child, maybe when I was six or seven, and I barely remembered how to get to the place. I ended I drove, and I ended up on a side street, but it was next to the cemetery, so it was a nice day. I got out of the car, walked along the edge of the property where there was a little stone wall, and then I got to a break in the wall, and there was a pathway that I guess the digging equipment and groundskeepers used that for access. So I said, "Well, I'll just go in here," because it was very large cemetery, thousands of graves.
+And then about 10 years after that, she died, but I didn't go to the funeral. And then about 22 years ago, I was visiting my hometown, and I said, "I wonder if I went to the cemetery, if I could find my great aunt's grave." So I had been there as a child, maybe when I was six or seven, and I barely remembered how to get to the place. I ended I drove, and I ended up on a side street, but it was next to the cemetery, so it was a nice day. I got out of the car, walked along the edge of the property where there was a little stone wall, and then I got to a break in the wall, and there was a pathway that I guess the digging equipment and groundskeepers used that for access. So I said, "Well, I'll just go in here," because it was very large cemetery, thousands of graves.
 
 [03:15:47] Art Bell:  
 Okay.

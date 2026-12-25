@@ -922,7 +922,7 @@ Well, the Hopi prophecy, the one that is well known, it has many prophecies abou
 And how immediately ahead of us, Doctor?
 
 [00:59:27] Claude Swanson:  
-Well, I don't think they give it in exact years, but I would think ten years probably. I mean, it's not very long.
+Well, I don't think they give it in exact years, but I would think 10 years probably. I mean, it's not very long.
 
 [00:59:33] Art Bell:  
 That kind of actually goes. I interviewed a number of Hopi elders. It actually was quite a program. It required translation on the air, and some of what they had to say was quite frightening. I mean, really quite frightening. When they talk about destruction, they're talking about the whole world.

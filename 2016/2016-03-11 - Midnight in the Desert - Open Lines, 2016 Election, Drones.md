@@ -44,13 +44,13 @@ If you had no fear, this is kind of because it's fun, because it's a Friday nigh
 
 By the way. I have a new hobby, and that is my drone. I have gone to the next generation of drone, and oh God, they're really getting good, folks. You know, the I'll call them the home drones. They're getting really good. So what do I mean by that? Well, they will hover in place. In other words, you can send them up, and just look at all the controls. GPS keeps them exactly where you've left them, and it'll just hover. God, Skype is really lighting up, and the phones are all lit up. So I'll try to keep it short and sweet, but they're amazing. If they get out of control in any way at all, very unlikely if you know what you're doing. They say, oh, I've lost signal, and they go home, rise up to a hundred feet or whatever you've got it set for, and then land automatically. They always come home on their own.
 
-So I've been flying all over this part of the valley, and it's really fun. One can only imagine. I mean, every time you buy something, of course, I've now come out with a new model that has collision avoidance. As soon as I bought this one, DJI, the company I bought it from, came out with a new one now with collision avoidance. What are these things going to be like in ten or fifteen years? You wonder about that. I'm telling you, it's happening so fast.
+So I've been flying all over this part of the valley, and it's really fun. One can only imagine. I mean, every time you buy something, of course, I've now come out with a new model that has collision avoidance. As soon as I bought this one, DJI, the company I bought it from, came out with a new one now with collision avoidance. What are these things going to be like in 10 or 15 years? You wonder about that. I'm telling you, it's happening so fast.
 
 I bought one drone early on. I'm always an early adopter, usually regretting it. That's the pain of early adopters, right? With anything, you buy a car when it's brand new, and probably you're going to break it in with you know whatever beta testing they're doing on you. And it's the same with electronics, pretty much, and obviously drones.
 
 But I've made out very well in this case. Boy, have I had fun! This baby will go about 3 miles and send back high definition video as she goes. I've had her about 3 miles out, at whatever altitude I wish. Usually I go high enough to be just outside the reach of most shotguns and stuff like that. Because I'm sure people saw you hovering, they would, you know, go and grab whatever. I've worried about that, so I stay 150, 200 feet up, something like that. The video it returns is astounding, high definition video, really cool stuff.
 
-So I don't know whether you can get into it. It's getting more affordable all the time. It's an awful lot of fun. I guess if you're near an airport, probably you shouldn't do it because it won't let you take off near an airport. It's got safety features built in. Otherwise, though, if you're out here in the middle of virtually nowhere, kind of like I am right now, it's really fun, really fun. You don't fly in a lot of windy weather, but boy, they have made amazing strides, and that really, even at my age, makes me wonder what it's going to be like, say, in ten years. I mean, already they've amped up the technology to the point that they're just utterly reliable. The video returned could probably be and is used for a movie or be used for a movie. It's that kind of quality, you know. It's amazing, absolutely amazing. So if any of you out there have joined the group flying drones, I'd like to know about that.
+So I don't know whether you can get into it. It's getting more affordable all the time. It's an awful lot of fun. I guess if you're near an airport, probably you shouldn't do it because it won't let you take off near an airport. It's got safety features built in. Otherwise, though, if you're out here in the middle of virtually nowhere, kind of like I am right now, it's really fun, really fun. You don't fly in a lot of windy weather, but boy, they have made amazing strides, and that really, even at my age, makes me wonder what it's going to be like, say, in 10 years. I mean, already they've amped up the technology to the point that they're just utterly reliable. The video returned could probably be and is used for a movie or be used for a movie. It's that kind of quality, you know. It's amazing, absolutely amazing. So if any of you out there have joined the group flying drones, I'd like to know about that.
 
 All right, well I suppose I've eaten up enough time, but I did want to do what. Oh, dare I do it? I'm sure you'll hate my guts by the end of the program. Absolutely hate my guts for bringing up politics, but I don't care. I can live with hate. Anyway, the rally breakup was kind of interesting, and CNN sure did try and pin it directly on Donald. I mean, really pin it on Donald. I'm not buying into it. It was MoveOn.org. They're the ones who went there and, you know, we're a rowdy bunch, and they took away his right to speak. I'm Art Bell, and this is Midnight in the Desert. Would love to have you join. Stay right where you are.
 
@@ -251,7 +251,7 @@ You know what? I sound like a broken record to everybody I speak to. You know th
 Yeah.
 
 [00:35:54] Caller 3 (Tom):  
-And I feel like I'm a broken record because I can repeat his top 12, you know, top hits easily, and I can be pretty convincing. I mean, it's pretty hard to persuade a Republican off of their position, no matter what. But to get a liberal out to vote, maybe even for the first time, you know, in ten or twenty years, is very. I'm very persuasive when I speak Bernie's language.
+And I feel like I'm a broken record because I can repeat his top 12, you know, top hits easily, and I can be pretty convincing. I mean, it's pretty hard to persuade a Republican off of their position, no matter what. But to get a liberal out to vote, maybe even for the first time, you know, in 10 or 20 years, is very. I'm very persuasive when I speak Bernie's language.
 
 [00:36:20] Art Bell:  
 All right, let me run this by you. Is it true or is it not true, sir, that when you look at Bernie Sanders and you look at Trump, when it comes to at least trade, they are just about on the same page?
@@ -353,7 +353,7 @@ That yeah, I can see that. It just got me thinking because even in the world of 
 They've already put a handgun on a drone, and what was really cool is the drones hold position by GPS. So if you watch the video of it being fired, boom, and the drone backs up and then goes right back to immediately to the position it was in that it's holding on GPS. So you can see the recoil, and they would come right back. It was amazing. So it's already they're already doing it.
 
 [00:45:05] Caller 5 (Jason):  
-Well, yeah, it's going to be a brave new world, fifteen years from now. That's for sure. One other thing in reference to the, this may be a little ethereal about the thing that you would fear. Well, if you
+Well, yeah, it's going to be a brave new world, 15 years from now. That's for sure. One other thing in reference to the, this may be a little ethereal about the thing that you would fear. Well, if you
 
 [00:45:20] Art Bell:  
 No, no, no, no, the thing you would do if you had no fear.
@@ -1554,7 +1554,7 @@ No, it's our politicians.
 The people, if Social Security was put on any kind of rational basis, you'd have a by the old folks because they'd say that they're being robbed of what they paid in, even though a lot of people are getting more than they ever paid in. So the fact is, Social Security really wasn't begun for the purpose that it has evolved into. And so now people would get mad if you try to cut back. I mean, you have to do something. You have to raise.
 
 [01:51:11] Art Bell:  
-My dear friend, if they hadn't robbed the fund, there'd be plenty of money to pay people from now for the next thirty or forty years with no problem at all.
+My dear friend, if they hadn't robbed the fund, there'd be plenty of money to pay people from now for the next 30 or 40 years with no problem at all.
 
 [01:51:20] Caller 22:  
 Yes, yes, yes. People live now. Now people live longer. But if you were to take the money that you put in Social Security, that money does not pay for the benefits that the average worker eventually.
@@ -2002,7 +2002,7 @@ Oh, we are
 Amazing.
 
 [02:13:18] Art Bell:  
-Yeah, trying to imagine where it is ten years from now, when I can't get two three weeks down line without a new model coming out, and besting what I have, it's just impossible to even imagine where it might be.
+Yeah, trying to imagine where it is 10 years from now, when I can't get two three weeks down line without a new model coming out, and besting what I have, it's just impossible to even imagine where it might be.
 
 [02:13:31] Caller 28 (Camintosh):  
 Well, and everybody's going to have a drone, you know, and we're going to have clouds of drones out there that need to not run into each other. They need to pass. Groups of them need to be able to pass by each other.

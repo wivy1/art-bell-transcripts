@@ -1298,7 +1298,7 @@ Hello. Hello. Hello.
 Hi.
 
 [01:29:43] Art Bell:  
-Turn your radio off. Hello. You've got three seconds to be intelligent. One, two, three. East of the Rockies, you're on the air.
+Turn your radio off. Hello. You've got 3 seconds to be intelligent. One, two, three. East of the Rockies, you're on the air.
 
 [01:29:51] Caller 10:  
 Art.

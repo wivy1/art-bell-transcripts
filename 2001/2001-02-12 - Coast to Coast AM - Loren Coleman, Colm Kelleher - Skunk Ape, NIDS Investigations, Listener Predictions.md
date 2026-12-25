@@ -770,7 +770,7 @@ Yeah.
 And the producer said, "Come on, Art, let's you and I let's go to Area 51. Let's take the back way in. Let's invade the place." I said, "You go right ahead, Michael. Let me know how you do when you get out of jail."
 
 [01:35:42] Colm Kelleher:  
-That's right. See you in twenty years.
+That's right. See you in 20 years.
 
 [01:35:45] Art Bell:  
 All right. Now, one other question with regard to the Black Triangle story you told about with the two silent black helicopters.
@@ -782,7 +782,7 @@ Yes.
 Now, obviously, to any thinking person, it wouldn't seem like an alien culture would have any need for silent black helicopters, and so to me that means either our government A knows they're here and is in some sort of league with them, or B, the whole thing is government.
 
 [01:36:20] Colm Kelleher:  
-There's the black helicopter has been an enigma for what thirty years now.
+There's the black helicopter has been an enigma for what 30 years now.
 
 [01:36:26] Art Bell:  
 Long time, yeah.
@@ -2582,7 +2582,7 @@ Well, they. I heard that they have a thing against antibiotics, and they don't w
 Yeah, I know, but for the most part, nobody in Europe is even eating beef. I mean, they're just avoiding it because of Mad Cow.
 
 [03:39:12] Caller 18 (Olin):  
-Yeah, I heard about that, but they say that it takes between ten and forty years for a human to develop the disease.
+Yeah, I heard about that, but they say that it takes between 10 and 40 years for a human to develop the disease.
 
 [03:39:20] Art Bell:  
 A ham a hamburger now and pay later, huh?

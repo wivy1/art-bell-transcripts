@@ -1279,7 +1279,7 @@ I don't know. It is a reality, and it does appear to be the causative agent for 
 Well, there you know, there's a lot more than Miss Lieder to say that that may be the case. Scientists, in fact, have spotted an object that's a burned-out sun or a large dark planet, or they don't know what out there. And then, of course, there is Mr. Sitchin that I've had the pleasure of interviewing, and there's a lot I think to that, and a lot of ancient things say it happened before.
 
 [02:00:25] Edward A. Dames:  
-I think that what's so difficult to fathom for me and others is that it's such an infrequent thing in terms of geological time and human history. Well, human history, we can't see much further back than nine thousand years in terms of culture. What happened past that? I guess we all had a culture All of a sudden, magically,
+I think that what's so difficult to fathom for me and others is that it's such an infrequent thing in terms of geological time and human history. Well, human history, we can't see much further back than 9,000 years in terms of culture. What happened past that? I guess we all had a culture All of a sudden, magically,
 
 [02:00:46] Art Bell:  
 Kind of a cosmic blink of the eye. Really, our existence-just very short time.

@@ -812,7 +812,7 @@ Well, you know, one of the things years ago, when the Reagan and Bush administra
 Oh, so do I.
 
 [01:46:48] Richard C. Hoagland:  
-And the reason I knew that Dan Quayle was a bright guy is a he became new chair of the National Space Council, which President Bush had resurrected from the oblivion to which Johnson had consigned it to almost thirty years before, and that Space Council, among other things, took testimony from a wide variety of experts, and those experts, in fact, told us and told the Quayle people that it was possible go to Mars, not for the $400 billion that NASA was quoting in those years.
+And the reason I knew that Dan Quayle was a bright guy is a he became new chair of the National Space Council, which President Bush had resurrected from the oblivion to which Johnson had consigned it to almost 30 years before, and that Space Council, among other things, took testimony from a wide variety of experts, and those experts, in fact, told us and told the Quayle people that it was possible go to Mars, not for the $400 billion that NASA was quoting in those years.
 
 [01:47:22] Art Bell:  
 Yes.

@@ -1151,7 +1151,7 @@ DNA into numbers, and we match those numbers with the numbers of the ancient alp
 So then why not see a link to both written and spoken languages? Wouldn't it be almost a natural thing?
 
 [01:41:02] Gregg Braden:  
-I think it would be, and I think that if we were to carry this along that path of investigation, that may be precisely what we found. This opens the door to a vast array of possibilities, and the implications are so vast. In terms, I mean, we could spend the evening talking about evolution, the implications of in biology. What does it mean for theology? You know, whose God is it? Where does that God come from? And all of those are valid. Where does language come from? All those are valid. For me, personally, this began as a search for a unifying principle of peace. Because my sense is, if we don't find that peace in the next ten to fifteen years, the other things aren't going to make much difference anyway.
+I think it would be, and I think that if we were to carry this along that path of investigation, that may be precisely what we found. This opens the door to a vast array of possibilities, and the implications are so vast. In terms, I mean, we could spend the evening talking about evolution, the implications of in biology. What does it mean for theology? You know, whose God is it? Where does that God come from? And all of those are valid. Where does language come from? All those are valid. For me, personally, this began as a search for a unifying principle of peace. Because my sense is, if we don't find that peace in the next 10 to 15 years, the other things aren't going to make much difference anyway.
 
 [01:41:46] Art Bell:  
 So, you mean the realization that this exists would be unifying?
@@ -1364,7 +1364,7 @@ Yeah.
 Think of our modern civilization, our modern world, our cities, New York, L.A., Chicago, our monuments to modern technology. If we had a full scale nuclear war right now, this moment, and the world became bereft of humans, and then we came back and looked in another five or ten thousand years, would all the signs of our current civilization be nothing but radioactive dust, identifiable, not past perhaps a few pipes for water?
 
 [02:01:15] Gregg Braden:  
-Well, I think it's a good question. I mean, if you go to a mall in a large city and think of it five thousand years from now, the glass is going to be gone. The metal structure holding up the walls is going to be gone. The marble floors will be there. Just as we find in these ancient civilizations. In other words, a lot of the things that we look for to define civilization would deteriorate within five to eight thousand years.
+Well, I think it's a good question. I mean, if you go to a mall in a large city and think of it 5,000 years from now, the glass is going to be gone. The metal structure holding up the walls is going to be gone. The marble floors will be there. Just as we find in these ancient civilizations. In other words, a lot of the things that we look for to define civilization would deteriorate within five to eight thousand years.
 
 [02:01:42] Art Bell:  
 Gone to the degree that you're describing in India.

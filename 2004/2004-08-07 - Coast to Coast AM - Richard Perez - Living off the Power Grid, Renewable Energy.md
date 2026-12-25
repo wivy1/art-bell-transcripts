@@ -1980,7 +1980,7 @@ Well, well,
 Couldn't that happen with electricity? I mean, if people start saving, saving, saving, then the companies are making less money, and could the end result of their efforts be to have their bills raised for that reason?
 
 [02:19:04] Richard Perez:  
-The price of electricity is going up one way or another. All right, you know, self-interest here. I haven't paid an electric bill in thirty-four years.
+The price of electricity is going up one way or another. All right, you know, self-interest here. I haven't paid an electric bill in 34 years.
 
 [02:19:14] Art Bell:  
 That's pretty good, yeah.
@@ -2490,7 +2490,7 @@ Don't run your refrigerator where it's beneath 50 or 60 degrees. You'll violate 
 Is that right, Richard?
 
 [02:50:08] Richard Perez:  
-I run mine down to about 35 degrees. I've been running our refrigerator that way for I'll see almost eleven years now, no problems.
+I run mine down to about 35 degrees. I've been running our refrigerator that way for I'll see almost 11 years now, no problems.
 
 [02:50:20] Art Bell:  
 Okay, well, you know, I guess everybody wants to, you know, separate the bull from the real McCoy, and Home Hardware Magazine does that.

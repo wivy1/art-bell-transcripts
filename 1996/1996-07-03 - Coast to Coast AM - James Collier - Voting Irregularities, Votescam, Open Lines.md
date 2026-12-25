@@ -48,7 +48,7 @@ That was Superman. He ended up getting sued, as a matter of fact, by DC Comics t
 And
 
 [00:08:08] James Collier:  
-They were 99.99% perfect. And in one case, in the state senate race, four people, They were 100% perfect, right on the nose, and of course that was impossible. And what should have been the end of the book, right there in seventy, has gone on now twenty five years, and and so the day after the election, we went to the TV stations and we got the on air readout that shows what you actually saw on the air that night. And it said from NBC, it said that the criteria for calling perfect vote totals was one voting machine somewhere in Dade County, and so the people who know Dade County on the west in Pepper's district, the west is Liberty City and Overtown, which is the black area that often burns.
+They were 99.99% perfect. And in one case, in the state senate race, four people, They were 100% perfect, right on the nose, and of course that was impossible. And what should have been the end of the book, right there in seventy, has gone on now 25 years, and and so the day after the election, we went to the TV stations and we got the on air readout that shows what you actually saw on the air that night. And it said from NBC, it said that the criteria for calling perfect vote totals was one voting machine somewhere in Dade County, and so the people who know Dade County on the west in Pepper's district, the west is Liberty City and Overtown, which is the black area that often burns.
 
 [00:09:03] Art Bell:  
 Yes.
@@ -595,7 +595,7 @@ On the floor and on the feet beneath the table so anyway we go into the room whe
 Sure.
 
 [00:39:12] James Collier:  
-And they would put a thousand votes in one side of a metal hopper, and a light, and a pneumatic thing that sucked the cards past a light, which would read the holes in the cards onto a magnetic reel that you see turning, and then come out the other side. And so, eight of the nine machines were totally dark and empty, no nobody standing, even nothing. And then the ninth machine, we videotape a guy taking a card from the already counted side, putting it back to be recounted, a federal offense. And but the FBI stop actioned it for us, and they caught that the holes in the cards were running the wrong way. It wasn't even votes; it was a phony deck. With that, the hand goes over the lens of the camera, and they said, "Get them out of here." They drag us down three flights of steps and out a hundred yards to the Everglades, and the cops said, "Don't come back."
+And they would put 1,000 votes in one side of a metal hopper, and a light, and a pneumatic thing that sucked the cards past a light, which would read the holes in the cards onto a magnetic reel that you see turning, and then come out the other side. And so, eight of the nine machines were totally dark and empty, no nobody standing, even nothing. And then the ninth machine, we videotape a guy taking a card from the already counted side, putting it back to be recounted, a federal offense. And but the FBI stop actioned it for us, and they caught that the holes in the cards were running the wrong way. It wasn't even votes; it was a phony deck. With that, the hand goes over the lens of the camera, and they said, "Get them out of here." They drag us down three flights of steps and out a hundred yards to the Everglades, and the cops said, "Don't come back."
 
 [00:40:03] Art Bell:  
 I'm surprised you haven't spent a lot of time in jail, James.
@@ -2698,7 +2698,7 @@ The third world war?
 No, I'm kidding. I know when you get out of the country, you feel out of touch. What's going on? Well, there's all kinds of things going on. What are you interested in?
 
 [02:22:44] Caller 28:  
-I'm actually my my particular issue is drug legalization. I've lived for quite some time in the Netherlands as well, and there they have developed a workable paradigm which which allows people the freedom to smoke marijuana without to without to say ten years in prison, like like is the law in Nevada.
+I'm actually my my particular issue is drug legalization. I've lived for quite some time in the Netherlands as well, and there they have developed a workable paradigm which which allows people the freedom to smoke marijuana without to without to say 10 years in prison, like like is the law in Nevada.
 
 [02:23:05] Art Bell:  
 Oh yes.

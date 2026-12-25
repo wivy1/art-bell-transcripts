@@ -113,7 +113,7 @@ The evidence is overwhelming. Two, it is against all secrecy surrounding this, w
 All right, actually the quote here, and I've got your quote. It says, according to Gersten, quote, "CAUS has undeniable evidence of an ongoing clandestine invasion." End quote.
 
 [00:07:17] Peter Gersten:  
-Yes, I believe so. The same evidence that I've used in court for the twenty years I practiced criminal and civil law. I tried hundreds of cases, murder cases, major felonies, civil cases. I've gotten large awards for plaintiffs in cases. I've seen people I prosecuted and sent people away for life. The same type of evidence that can incarcerate an individual or win a large award, million dollar award in a civil suit. The same type of evidence I can use to prove we're in this contact. Why is it being denied? Why is it being ignored? And one aspect of this contact seems to be a threat to our safety, and there is evidence for that. Why is that being denied?
+Yes, I believe so. The same evidence that I've used in court for the 20 years I practiced criminal and civil law. I tried hundreds of cases, murder cases, major felonies, civil cases. I've gotten large awards for plaintiffs in cases. I've seen people I prosecuted and sent people away for life. The same type of evidence that can incarcerate an individual or win a large award, million dollar award in a civil suit. The same type of evidence I can use to prove we're in this contact. Why is it being denied? Why is it being ignored? And one aspect of this contact seems to be a threat to our safety, and there is evidence for that. Why is that being denied?
 
 [00:08:00] Art Bell:  
 Not only a threat to our safety, but a threat to our national security, and maybe a threat to the national security of every country in the world.
@@ -263,7 +263,7 @@ Yeah.
 People are telling me they saw this for as long as one to two minutes, going from horizon to horizon. They described it as floating across the horizon, not coming in any way as a meteor would come in.
 
 [00:22:13] Peter Davenport:  
-That's consistent with everything we have received too. I've taken about fifteen, approximately fifteen reports in the last hour, Art, and they're still coming in.
+That's consistent with everything we have received too. I've taken about fifteen, approximately 15 reports in the last hour, Art, and they're still coming in.
 
 [00:22:24] Art Bell:  
 And to verify that, I mean, people, you know, they're almost in shock. But here's a man in California, who had time to go out and actually invite his family to come out and see it occurring. Now, no matter what you think of eyewitness testimony, if he had that much time, I mean that's just not possible.
@@ -314,7 +314,7 @@ November of 1997, November 14th, Friday night. You probably remember the inciden
 I recall. Yes,
 
 [00:24:28] Peter Davenport:  
-That was the incident that caused the Air Force out of Cheyenne Mountain to declare that it was a Proton- Russian Proton booster flying from east to west. Interestingly, that plunked down in the Pacific. It's going to be very interesting to see what their statement is about this incident. My sense of it, based on now about fifteen messages I've listened to, is that we're dealing with something major, and it is not meteor. And there's been some very complex maneuvering of these objects take place, and they've again they've been seen by as far north as Oregon, Eugene, perhaps even Salem, Oregon on I-5 by a trucker.
+That was the incident that caused the Air Force out of Cheyenne Mountain to declare that it was a Proton- Russian Proton booster flying from east to west. Interestingly, that plunked down in the Pacific. It's going to be very interesting to see what their statement is about this incident. My sense of it, based on now about 15 messages I've listened to, is that we're dealing with something major, and it is not meteor. And there's been some very complex maneuvering of these objects take place, and they've again they've been seen by as far north as Oregon, Eugene, perhaps even Salem, Oregon on I-5 by a trucker.
 
 [00:25:09] Art Bell:  
 And these are early days yet with regard to reports.
@@ -779,7 +779,7 @@ No, all right, here's the part that I'm not comfortable with. I mean, let's go b
 Well, by getting public attention, by getting the citizens of this country to stand up for their rights and the rights to be told the truth and the right not to be lied to, and we have the resources, we have the technology, we don't have to depend on anybody else. But unfortunately, the resources aren't directed in the right avenues. It doesn't. We could collect so much evidence.
 
 [01:02:49] Art Bell:  
-All right, you're coming at this very broadly. Article IV, Section 4 of the U.S. Constitution that requires the federal government to protect each and every one of the fifty states against invasion.
+All right, you're coming at this very broadly. Article IV, Section 4 of the U.S. Constitution that requires the federal government to protect each and every one of the 50 states against invasion.
 
 [01:03:01] Peter Gersten:  
 Right.

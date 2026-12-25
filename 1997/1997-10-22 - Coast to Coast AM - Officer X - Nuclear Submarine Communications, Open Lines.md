@@ -809,7 +809,7 @@ Because when you're an officer, I'm pretty sure you don't you're you can be call
 On the other hand, what he described was pretty damn scary. If it occurred, and I frankly believe every word that he said.
 
 [01:19:10] Caller 3:  
-Yeah, he sounded pretty convincing. He's only like maybe a couple discrepancies that I noticed when I was ten years in the submarine force.
+Yeah, he sounded pretty convincing. He's only like maybe a couple discrepancies that I noticed when I was 10 years in the submarine force.
 
 [01:19:18] Art Bell:  
 What did you notice that didn't sound right?

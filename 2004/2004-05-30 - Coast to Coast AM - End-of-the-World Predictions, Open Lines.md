@@ -625,7 +625,7 @@ Yeah, you know, Art. I oh, by the way, the grow lamps on the moon's great. But a
 Okay. You looked at what?
 
 [00:35:43] Caller 8 (Jack):  
-You looked considering the end of the world. Oh. How would it end? Okay. Yes. So I live in a county that has about 25,000 people. And I've been here twelve years, and in that length of time, I either knew casually or fairly well, five suicides, and one of them was a murder suicide. I've known kidnappings and murders. They have a they run a roster in the local paper here. And this is 25,000 people. Our neighbors can't get along with each other, right? And I'm looking at this, and I'm saying, gee, if this is the way it is with the with an area that's supposed to be, you know, relatively friendly, I says, how would it be a worldwide or how about nationwide? And then I was listening. I think it was probably your show.
+You looked considering the end of the world. Oh. How would it end? Okay. Yes. So I live in a county that has about 25,000 people. And I've been here 12 years, and in that length of time, I either knew casually or fairly well, five suicides, and one of them was a murder suicide. I've known kidnappings and murders. They have a they run a roster in the local paper here. And this is 25,000 people. Our neighbors can't get along with each other, right? And I'm looking at this, and I'm saying, gee, if this is the way it is with the with an area that's supposed to be, you know, relatively friendly, I says, how would it be a worldwide or how about nationwide? And then I was listening. I think it was probably your show.
 
 [00:36:32] Art Bell:  
 Well, what are you referring to? If aliens should land, you mean?

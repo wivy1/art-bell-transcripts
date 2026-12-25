@@ -1076,7 +1076,7 @@ And he only he saw a very stereotyped vision of it. You know he saw a certain an
 Right.
 
 [01:18:49] Melvin Morse:  
-Well, so then many years later, this was a he was in the Gallipoli area in Turkey. Many years later, he happens to see a postage stamp from Australia, which depicted the very man he saw. In fact, the very scene he saw. But this was a postage stamp that was developed by an artist ten years after this person had you know this archaeologist had his you know his ghostly vision.
+Well, so then many years later, this was a he was in the Gallipoli area in Turkey. Many years later, he happens to see a postage stamp from Australia, which depicted the very man he saw. In fact, the very scene he saw. But this was a postage stamp that was developed by an artist 10 years after this person had you know this archaeologist had his you know his ghostly vision.
 
 [01:19:17] Art Bell:  
 Yes, but it must have been commemorating some historical event.
@@ -1088,7 +1088,7 @@ Exactly, it was. In fact, this was a I've forgotten you know some you know sort 
 Yes.
 
 [01:20:31] Melvin Morse:  
-But he wasn't actually seeing you know the reincarnated person living in nature as you know we imagine a ghost as some sort of a you know like a gaseous vapor. You know, obviously it wasn't as simple as that. He was tapping into a memory trace, a memory trace that actually wasn't created until ten years into the future. Well, why not? If he's tapping it from a timeless place, he's going to obviously be able to access information from the future.
+But he wasn't actually seeing you know the reincarnated person living in nature as you know we imagine a ghost as some sort of a you know like a gaseous vapor. You know, obviously it wasn't as simple as that. He was tapping into a memory trace, a memory trace that actually wasn't created until 10 years into the future. Well, why not? If he's tapping it from a timeless place, he's going to obviously be able to access information from the future.
 
 [01:20:57] Art Bell:  
 That sounds like remote viewing.

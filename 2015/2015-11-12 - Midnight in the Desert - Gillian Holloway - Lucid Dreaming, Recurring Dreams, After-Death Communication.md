@@ -1268,7 +1268,7 @@ Yeah.
 Wow.
 
 [01:31:24] Caller 6 (Raymond):  
-And there was a TV screen. They were watching all the publications and getting all the news for the earth, and it was like every. I was told that every eleven years, it was basically like the sun cycle. Every eleven years, people were chosen, and I knew this was a dream. I was told this was a dream too. People were chosen to actually fight demons in the sun.
+And there was a TV screen. They were watching all the publications and getting all the news for the earth, and it was like every. I was told that every 11 years, it was basically like the sun cycle. Every 11 years, people were chosen, and I knew this was a dream. I was told this was a dream too. People were chosen to actually fight demons in the sun.
 
 [01:31:55] Art Bell:  
 Wow!
@@ -1298,7 +1298,7 @@ The sun, by the way, doctor goes in eleven-year cycles.
 Wow!
 
 [01:32:31] Art Bell:  
-Or at least, at least it has been. There's some recent information very concerning about that, but generally, it goes in eleven-year cycles. A full year, a full cycle being twenty-two years, actually, but it'll be very active for eleven years and then not so active for eleven years.
+Or at least, at least it has been. There's some recent information very concerning about that, but generally, it goes in eleven-year cycles. A full year, a full cycle being 22 years, actually, but it'll be very active for eleven years and then not so active for eleven years.
 
 [01:32:47] Gillian Holloway:  
 Okay,

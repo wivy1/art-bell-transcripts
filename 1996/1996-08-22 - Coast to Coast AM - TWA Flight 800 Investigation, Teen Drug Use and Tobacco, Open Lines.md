@@ -637,7 +637,7 @@ Did you hear what I said a few minutes ago about? And I, you know, I could name 
 Yes, I mean, it's not a good thing. And from coming from somebody that's been inside it all, take my advice to everybody out there: stay away from.
 
 [01:05:07] Art Bell:  
-Well, personally, I think the young lady who called was right. She said, " Look, thirty years have gone by, people have forgotten what it does to people.
+Well, personally, I think the young lady who called was right. She said, " Look, 30 years have gone by, people have forgotten what it does to people.
 
 [01:05:18] Caller 9 (Jim):  
 Right. Well, I can count on one hand the people that I know that don't do anything. I mean,

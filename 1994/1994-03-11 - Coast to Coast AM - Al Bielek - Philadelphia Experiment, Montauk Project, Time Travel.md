@@ -1515,7 +1515,7 @@ That is very possible. Is definitely an unknown, but as almost anything can be a
 Any case, we had a four-day board of inquiry. What went wrong? I gave my report, which included the trip to the future. Nobody believed me, including Dr. von Neumann. And after all of this, the Navy said, " Well, let's try one more test. We have a lot of spares and equipment. Rip out the damaged equipment and have the ship ready for another test." And this was done in the harbor, the outer harbor, Philadelphia, in October of '43. And they decided to do the 1940 routine: put the ship on station and remove all personnel and control the equipment by remote cable for a thousand feet of it.
 
 [01:55:53] Art Bell:  
-Ah, all right, hold that, hold it right there. We're at the top of the hour. You've got five minutes to rest, and we'll come back and get the final experiment.
+Ah, all right, hold that, hold it right there. We're at the top of the hour. You've got 5 minutes to rest, and we'll come back and get the final experiment.
 
 [01:56:01] Al Bielek:  
 Okay.
@@ -2159,7 +2159,7 @@ Yes,
 And you you also recommend that.
 
 [02:40:45] Al Bielek:  
-Yes, it's Dr. John Coleman's book. It's in the third edition now. I don't know if it's released yet, but he's expanded it by about a hundred pages. It still sells for the same price at $20. But if you want a very thorough and concise rundown of the conspiracy worldwide for a one-world government, a very repressive one-world government, and who is involved and how long this has been going on, he has more source information than anyone I've ever seen. There are others who've talked about this and published on it, but I think he has more information in one book than anything I have ever seen anywhere. I do recommend the book.
+Yes, it's Dr. John Coleman's book. It's in the third edition now. I don't know if it's released yet, but he's expanded it by about 100 pages. It still sells for the same price at $20. But if you want a very thorough and concise rundown of the conspiracy worldwide for a one-world government, a very repressive one-world government, and who is involved and how long this has been going on, he has more source information than anyone I've ever seen. There are others who've talked about this and published on it, but I think he has more information in one book than anything I have ever seen anywhere. I do recommend the book.
 
 [02:41:22] Caller 12:  
 Also, I was wondering what your views are on the works of Michael Lindemann and also the George Adamski.

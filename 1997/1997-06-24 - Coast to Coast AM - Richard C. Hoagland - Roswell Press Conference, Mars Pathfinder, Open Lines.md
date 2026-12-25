@@ -1250,7 +1250,7 @@ All right, well, I'll give you. That's one thing we have is time.
 Yeah, well, I'll have to think about it and give you a call some other night if I can come up with something really great to put in there.
 
 [01:43:50] Art Bell:  
-All right, thank you. Maybe we'll make one. Maybe we'll make one, our own relevant time capsule. A lot of people have them out there, but maybe with a little pull, you know, we can get it put in a corner of a building somewhere, or buried in cement someplace. But you've got to come up with the right things, things that represent the latter part of this century that you know would be found, I don't know, ten thousand years from now, And carefully excavated, and then you know you've got the archaeologists with little brushes, and they would brush it off very carefully, and then pop the top and look inside. What would we put in our time capsule? West of the Rockies, you're on the air. Hi.
+All right, thank you. Maybe we'll make one. Maybe we'll make one, our own relevant time capsule. A lot of people have them out there, but maybe with a little pull, you know, we can get it put in a corner of a building somewhere, or buried in cement someplace. But you've got to come up with the right things, things that represent the latter part of this century that you know would be found, I don't know, 10,000 years from now, And carefully excavated, and then you know you've got the archaeologists with little brushes, and they would brush it off very carefully, and then pop the top and look inside. What would we put in our time capsule? West of the Rockies, you're on the air. Hi.
 
 [01:44:43] Caller 18 (Fritz):  
 Hello there, my friend Art.

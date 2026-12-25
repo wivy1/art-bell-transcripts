@@ -1518,7 +1518,7 @@ Yes. And the other thing is I felt our front end kind of lift, like from the for
 Yes.
 
 [01:44:08] Caller 7 (Laura):  
-You know, these are things that you know thirty years later let you know that you know it really did occur because you know they were just so unusual. So the next thing I know is I'm looking at his license plate, you know, through the window on the passenger side, and he's still speeding. He didn't hit his brake until after he was, I guess, what you'd say, he hit us. And -
+You know, these are things that you know 30 years later let you know that you know it really did occur because you know they were just so unusual. So the next thing I know is I'm looking at his license plate, you know, through the window on the passenger side, and he's still speeding. He didn't hit his brake until after he was, I guess, what you'd say, he hit us. And -
 
 [01:44:31] Art Bell:  
 Or should have hit you. In other words, he braked after he passed through you.

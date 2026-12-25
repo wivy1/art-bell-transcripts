@@ -1847,7 +1847,7 @@ Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:24] Art Bell:  
-Well, if you search the internet, you can find all kinds of things, crazy things. For example, there's a oh, ten years now. There's been a rumor going around on the internet that Warren Buffett is my uncle. That's right, that Warren Buffett, my uncle. Well, in a moment, we'll ask a question about Uncle Warren. All right, Joseph, are you there?
+Well, if you search the internet, you can find all kinds of things, crazy things. For example, there's a oh, 10 years now. There's been a rumor going around on the internet that Warren Buffett is my uncle. That's right, that Warren Buffett, my uncle. Well, in a moment, we'll ask a question about Uncle Warren. All right, Joseph, are you there?
 
 [02:32:56] Joseph Meyer:  
 Yes, I am.
@@ -2096,7 +2096,7 @@ Well, as you know, Art, people work for the same company till the day they retir
 That's right.
 
 [02:48:45] Joseph Meyer:  
-They put in thirty-five or forty years with the same employer. Nobody moved around and changed jobs in the '50s and '60s.
+They put in 35 or 40 years with the same employer. Nobody moved around and changed jobs in the '50s and '60s.
 
 [02:48:53] Art Bell:  
 That's right.

@@ -1149,7 +1149,7 @@ Animals are as capable of being grumpy and distempered as people.
 Yes, yes. When they're uncomfortable, when things are hurting emotionally and physically, definitely.
 
 [01:35:06] Art Bell:  
-Well, one of my cats that I've had for oh gosh eleven years now, you know, he's getting on, and he's kind of grumpy. I mean, if you have him out, he's sunning himself on the porch, and you tell him it's time to come in, he goes. He'll hiss at you, and he'll let you know you're a rotten person for doing this. You know, so that's kind of attitude. They have a lot of attitude.
+Well, one of my cats that I've had for oh gosh 11 years now, you know, he's getting on, and he's kind of grumpy. I mean, if you have him out, he's sunning himself on the porch, and you tell him it's time to come in, he goes. He'll hiss at you, and he'll let you know you're a rotten person for doing this. You know, so that's kind of attitude. They have a lot of attitude.
 
 [01:35:31] Penelope Smith:  
 Yeah, well, they have their own particular ways of looking at the world and what their needs are.

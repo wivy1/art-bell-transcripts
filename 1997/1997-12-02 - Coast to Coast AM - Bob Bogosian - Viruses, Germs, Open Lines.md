@@ -426,7 +426,7 @@ I was listening to some of Ed Dames' old stuff on the radio or on the internet t
 Yes,
 
 [00:31:20] Caller 7 (GW):  
-The archives. And he was predicting some time travel in fifty years.
+The archives. And he was predicting some time travel in 50 years.
 
 [00:31:25] Art Bell:  
 And what he said was- Yeah, that's right. I believe he was one, wasn't he, who said that? I asked him where, if time travel is real, where are all the time travelers? And he said, "You will see them at the moment that time travel is invented."

@@ -928,7 +928,7 @@ And then the other three went directly over the southern horizon. We all looked 
 No, they do not.
 
 [00:44:24] Caller 7 (Fred):  
-That was a very unusual thing I saw out of my entire fifteen years of being there, and the rest of the stuff I would have to say was just high classified military projects that you know needed to be discussed in this forum. But there are absolutely no, you know, otherworldly.
+That was a very unusual thing I saw out of my entire 15 years of being there, and the rest of the stuff I would have to say was just high classified military projects that you know needed to be discussed in this forum. But there are absolutely no, you know, otherworldly.
 
 [00:44:42] Art Bell:  
 Were you required when you left your employment there to sign?
@@ -946,7 +946,7 @@ Would I or have I?
 No, no, no. I said, were you to violate it? To finish the sentence, what would be the repercussions?
 
 [00:45:01] Caller 7 (Fred):  
-I think it was a ten-year, ten thousand something like that was the bottom line on it. Yeah, ten years in jail, $10,000 fine max for divulging things like that. But anyway, things are happening right now, and I've got to go back and do some work here for the.
+I think it was a ten-year, ten thousand something like that was the bottom line on it. Yeah, 10 years in jail, $10,000 fine max for divulging things like that. But anyway, things are happening right now, and I've got to go back and do some work here for the.
 
 [00:45:20] Art Bell:  
 All right, just one last big thing. You said you're involved in a suit against the government right now, and in fact, there is a group suing the government, claiming they were injured working with materials or by the government burning materials at Area 51, exotic materials.

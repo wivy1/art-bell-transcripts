@@ -1109,7 +1109,7 @@ Yes, exactly. I've actually worked with this film crew before, and I'd like to t
 Well, all right. Please do. Okay,
 
 [01:05:43] Dallas Thompson:  
-It has to do with my Kahuna. I lived in Hawaii. Actually, my family's been off and on Hawaii twenty years now. Pop was in the Air Force, crypto and stenography, and my brother is actually a lifeguard and attends university. Anyways, I moved up there, I met the Kahuna, and it was really, really odd. I was out on the North Shore, barefoot in the jungle, up above the North Shore, looking down, enjoying my day, and I felt the presence or being looking upon me. And as I made a peripheral eye contact, he was basically blended in, and just like he was gone in a blink of the eye, he was in front of me, and I was stunned and shocked. And it was a man with gray hair and a gray beard, and his name was Kahuna, and he owned half of Maui, by the way.
+It has to do with my Kahuna. I lived in Hawaii. Actually, my family's been off and on Hawaii 20 years now. Pop was in the Air Force, crypto and stenography, and my brother is actually a lifeguard and attends university. Anyways, I moved up there, I met the Kahuna, and it was really, really odd. I was out on the North Shore, barefoot in the jungle, up above the North Shore, looking down, enjoying my day, and I felt the presence or being looking upon me. And as I made a peripheral eye contact, he was basically blended in, and just like he was gone in a blink of the eye, he was in front of me, and I was stunned and shocked. And it was a man with gray hair and a gray beard, and his name was Kahuna, and he owned half of Maui, by the way.
 
 [01:06:39] Art Bell:  
 Oh, so pretty well off.

@@ -1808,7 +1808,7 @@ And the report was made by the Astronomical League at the ALConExpo 2005. They h
 Okay, maybe you'd like to. I mean, clearly, I've felt for some time that our climate is in the midst of a very quick change. By our standards, I mean human beings. I think are not supposed to see changes in the climate that occur over millions of years, and yet a lot of people are beginning to notice a real change in climate. Do you believe there is justification in that?
 
 [01:12:43] Charles Shults III:  
-Well, yes. You know, we haven't kept good records over the last two thousand or four thousand years, so it would be difficult for us to say with great precision just how much change there was. But think about the case of Greenland
+Well, yes. You know, we haven't kept good records over the last 2,000 or 4,000 years, so it would be difficult for us to say with great precision just how much change there was. But think about the case of Greenland
 
 [01:12:55] Art Bell:  
 Or Alaska.
@@ -1862,7 +1862,7 @@ Well, the sun typically. Gas, we're going to have to do something about. We have
 Once again, Sir Charles Shults III, with a small prediction, Sir Charles.
 
 [01:15:03] Charles Shults III:  
-Well, certainly, you know I've been looking at the situation with petroleum and China and India, this whole energy picture, and it turns out that China and India, between them, have invested or promised to invest over the next thirty years a total of $150 billion in the development of new petroleum resources, and that's from drilling into the ground, processing, pumping, running to the sea, and shipping it home. Now, half of the world's oil supply resides in Alberta, Canada, of all places, and it's in the form, unfortunately, of tar sands.
+Well, certainly, you know I've been looking at the situation with petroleum and China and India, this whole energy picture, and it turns out that China and India, between them, have invested or promised to invest over the next 30 years a total of $150 billion in the development of new petroleum resources, and that's from drilling into the ground, processing, pumping, running to the sea, and shipping it home. Now, half of the world's oil supply resides in Alberta, Canada, of all places, and it's in the form, unfortunately, of tar sands.
 
 [01:15:33] Art Bell:  
 Oh yes.

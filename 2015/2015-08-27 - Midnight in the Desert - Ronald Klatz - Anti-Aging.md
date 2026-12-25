@@ -311,7 +311,7 @@ So, Dr. Klatz, welcome back.
 Oh well, thank you, Art.
 
 [00:28:45] Art Bell:  
-All right. So, a listener has a comment, and then we'll launch. But really, this is relevant. It's John, and he said, "Art, I remember from one of the old interviews that you did with Dr. Klatz that he said something like, ' If you can hold out for another thirty years, then the technology for infinite life extension will be here.'" Now, that might have been.
+All right. So, a listener has a comment, and then we'll launch. But really, this is relevant. It's John, and he said, "Art, I remember from one of the old interviews that you did with Dr. Klatz that he said something like, ' If you can hold out for another 30 years, then the technology for infinite life extension will be here.'" Now, that might have been.
 
 [00:29:12] Ronald Klatz:  
 I don't think I said infinite life extension.
@@ -785,7 +785,7 @@ Probably was not. You see, Lex got treated back when, and so stem cells were not
 Oh no, I understand. I was just curious. I mean, it was experimental.
 
 [00:49:46] Ronald Klatz:  
-Everything that we did with him was easily available, and really, that's what I'd like you know the listeners to understand is that you can do about 70% of an anti-aging medicine program without even a physician, if you're willing to read the journals and not the journals, the books. And I have forty-two books in print right now on anti-aging, and you have to read my books. But I mean, the world is full of books on anti-aging medicine right now by really good people, and not just me. If you want to read this stuff and you want to put together your own anti-aging medicine program, it'll work. And you can do about 60, 70% of it without any doctor's intervention whatsoever.
+Everything that we did with him was easily available, and really, that's what I'd like you know the listeners to understand is that you can do about 70% of an anti-aging medicine program without even a physician, if you're willing to read the journals and not the journals, the books. And I have 42 books in print right now on anti-aging, and you have to read my books. But I mean, the world is full of books on anti-aging medicine right now by really good people, and not just me. If you want to read this stuff and you want to put together your own anti-aging medicine program, it'll work. And you can do about 60, 70% of it without any doctor's intervention whatsoever.
 
 [00:50:27] Art Bell:  
 Amazing.

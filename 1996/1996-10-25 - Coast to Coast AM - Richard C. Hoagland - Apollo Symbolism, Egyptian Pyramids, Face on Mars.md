@@ -233,7 +233,7 @@ As new information comes to light, as new documents are are given to us, as new 
 Right,
 
 [00:18:30] Richard C. Hoagland:  
-Going back thirty years, carefully socked away in the Oklahoma City University archive and in his own private collection, we would not have the mechanism to compare and to converge data sets and analyses against what we've been getting out of NASA's own files.
+Going back 30 years, carefully socked away in the Oklahoma City University archive and in his own private collection, we would not have the mechanism to compare and to converge data sets and analyses against what we've been getting out of NASA's own files.
 
 [00:18:46] Art Bell:  
 All right, I can go along with that. All right, then what data has changed? Ah,
@@ -380,7 +380,7 @@ One possibility. Now, again, we're going to mix tonight hard fact and informed s
 All right.
 
 [00:31:13] Richard C. Hoagland:  
-The facts are that we've got data unequivocally demonstrating that NASA knew that Cydonia was there before Viking got there and took the pictures that we've all come to know. The speculation is, and keep me honest on this, Art. The speculation is, how did they know? The one possible answer is that Mariner 9 was there before Viking, and it spent several years in orbit and took over a hundred thousand pictures. And it is quite likely that among those pictures, most of which nobody has had time to look at or has seen, because the files on Mariner 9 are so chaotic and so disorganized. And I know this because during our first years in the Independent Mars Investigation at SRI, we had dedicated people like John Brandenburg and Vince DiPietro go to Goddard and try to get photographs from the Mariner 9 sequences to kind of corroborate some of the things we're looking at in the Viking data. And we found at that point that at the NSSDC they were hopelessly misfiled and not organized at all the way you would want them to.
+The facts are that we've got data unequivocally demonstrating that NASA knew that Cydonia was there before Viking got there and took the pictures that we've all come to know. The speculation is, and keep me honest on this, Art. The speculation is, how did they know? The one possible answer is that Mariner 9 was there before Viking, and it spent several years in orbit and took over 100,000 pictures. And it is quite likely that among those pictures, most of which nobody has had time to look at or has seen, because the files on Mariner 9 are so chaotic and so disorganized. And I know this because during our first years in the Independent Mars Investigation at SRI, we had dedicated people like John Brandenburg and Vince DiPietro go to Goddard and try to get photographs from the Mariner 9 sequences to kind of corroborate some of the things we're looking at in the Viking data. And we found at that point that at the NSSDC they were hopelessly misfiled and not organized at all the way you would want them to.
 
 [00:32:16] Art Bell:  
 So you're not claiming to have found Mariner 9 data.
@@ -566,7 +566,7 @@ Because they are dependent, critically dependent on on on water, and the Nile is
 You would think that would drop the level, not raise it.
 
 [00:42:16] Richard C. Hoagland:  
-Well, it has to do with water pressure and aquifers, and the fact is that it is common knowledge among geologists that the water table has been rising over the last fifty to a hundred years under the Giza plateau.
+Well, it has to do with water pressure and aquifers, and the fact is that it is common knowledge among geologists that the water table has been rising over the last 50 to 100 years under the Giza plateau.
 
 [00:42:27] Art Bell:  
 Right.

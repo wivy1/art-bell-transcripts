@@ -1814,7 +1814,7 @@ Oh, I take this very seriously.
 Energy. So what I'm saying is, you know, let's do this for the minute or two here now. But also, whenever you think of it over this next 24 hour period, also continue to do it, and I think that increases the our chances of success.
 
 [02:00:37] Art Bell:  
-Right. Look, cooperation and attention spans are short. We're about a minute and a half away from a break. During this break, the next five minutes, when the news is on, they don't need to hear it anyway.
+Right. Look, cooperation and attention spans are short. We're about a minute and a half away from a break. During this break, the next 5 minutes, when the news is on, they don't need to hear it anyway.
 
 [02:00:48] Neil Slade:  
 Okay.

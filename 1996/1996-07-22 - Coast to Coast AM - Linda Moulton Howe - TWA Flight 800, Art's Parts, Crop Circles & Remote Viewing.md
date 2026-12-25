@@ -1901,7 +1901,7 @@ Pre-birth experience.
 I'm kidding. All right, ten years. Ten years.
 
 [01:46:37] Caller 26:  
-If I had ten years or say twelve years to go back, I would probably tell my father to invest in a video games.
+If I had 10 years or say 12 years to go back, I would probably tell my father to invest in a video games.
 
 [01:46:45] Art Bell:  
 Oh, so you'd be a rich kid now?
@@ -2604,7 +2604,7 @@ All right. Yes. Don the Raven, KPNW, Eugene, Oregon.
 Yes, sir.
 
 [02:12:41] Caller 35 (Don the Raven):  
-If I go back twenty years, can I say two things I would do?
+If I go back 20 years, can I say two things I would do?
 
 [02:12:46] Art Bell:  
 Well, this is not a time capsule question. This is a question about if you had knowledge back then that you have now.
@@ -3549,7 +3549,7 @@ They might not be there anymore, or or they may be very, very now sinking down i
 That's true.
 
 [02:48:52] Caller 47 (Betty):  
-They can't hear it. Yep, it's true. And that's very true. And also, you know, I hate to say it, but there are so many bodies stuck in there that they could also be corrupting it. It's horrible. I mean, it's the most. I have been through two airline accidents in my career. I worked for United before that, and you know, twenty-one years with one airline and ten with another. And you just think, you know, you're airline people, and we're a very close family.
+They can't hear it. Yep, it's true. And that's very true. And also, you know, I hate to say it, but there are so many bodies stuck in there that they could also be corrupting it. It's horrible. I mean, it's the most. I have been through two airline accidents in my career. I worked for United before that, and you know, 21 years with one airline and ten with another. And you just think, you know, you're airline people, and we're a very close family.
 
 [02:49:16] Art Bell:  
 I know.

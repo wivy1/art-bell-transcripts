@@ -1016,7 +1016,7 @@ You would think so. I went to a congressman on a case involving a girl who disap
 Right.
 
 [01:47:20] David Paulides:  
-I was denied that case. The special agent handling the case said it hasn't been touched in twelve years. There are no suspects. There is nothing new. But you, I'll quote him: "You will never see this case." I said, "Why?"
+I was denied that case. The special agent handling the case said it hasn't been touched in 12 years. There are no suspects. There is nothing new. But you, I'll quote him: "You will never see this case." I said, "Why?"
 
 [01:47:36] Art Bell:  
 Yeah, why?

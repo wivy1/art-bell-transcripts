@@ -1535,7 +1535,7 @@ Well, you would want to sound, of course, if possible, like the person whose num
 Exactly. But I mean, now they're actually building in voice changing capability. Now it didn't really sound all that good. I wasn't really paying attention to the call, but I just thought, "Wow, you know, what's the next step from here?"
 
 [01:55:57] Art Bell:  
-Kevin, that's really a sick trend. You know it, really sick. I mean, I can see where all of this is going, and it's not anywhere good. I if somebody likes your like, just like you, looks down the road fifty years, and forget fifty years. If you look down the road ten years, what do you see the world being like, Kevin?
+Kevin, that's really a sick trend. You know it, really sick. I mean, I can see where all of this is going, and it's not anywhere good. I if somebody likes your like, just like you, looks down the road fifty years, and forget fifty years. If you look down the road 10 years, what do you see the world being like, Kevin?
 
 [01:56:23] Kevin Mitnick:  
 With respect to doing these technological magic tricks,
@@ -1547,19 +1547,19 @@ We're turning into a complete technological society.
 So you know, I guess the Unabomber wouldn't like it.
 
 [01:56:34] Art Bell:  
-Ah no! Oh no! No Theodore! No. The question is, in another ten years of development, you know, both by the good guys and the bad guys, what kind of world is it going to be?
+Ah no! Oh no! No Theodore! No. The question is, in another 10 years of development, you know, both by the good guys and the bad guys, what kind of world is it going to be?
 
 [01:56:48] Kevin Mitnick:  
 I don't know. I mean, if we watch motion pictures, it might become like Blade Runner. I think technology is a good thing, though. I think it really, you know, automation helps businesses, you know, compile and catalog, and you know, make good business decisions. Of course, you know, technology is like a hammer. You know, you could use it for good. You could use it for evil.
 
 [01:57:09] Art Bell:  
-Yes, I guess what I'm asking is, how far down the road? How much farther down the road are we going to be in ten years? Isn't this all advancing at a somewhat exponential rate?
+Yes, I guess what I'm asking is, how far down the road? How much farther down the road are we going to be in 10 years? Isn't this all advancing at a somewhat exponential rate?
 
 [01:57:21] Kevin Mitnick:  
 Yeah, I would agree with that assessment.
 
 [01:57:24] Art Bell:  
-Uh huh. So in another ten years, all our appliances are going to be
+Uh huh. So in another 10 years, all our appliances are going to be
 
 [01:57:32] Kevin Mitnick:  
 Have IP addresses.

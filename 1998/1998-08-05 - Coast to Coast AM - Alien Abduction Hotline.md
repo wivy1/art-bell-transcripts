@@ -1267,7 +1267,7 @@ For individual investors, it's not market timing; it's time in the market. The l
 Farrell was on ABC's Nightline. You're listening to ABC News.
 
 [01:43:45] Unknown Speaker 5 (recording):  
-More traffic, more often. Reports every six minutes. More on KOMO News Talk 1000.
+More traffic, more often. Reports every 6 minutes. More on KOMO News Talk 1000.
 
 [01:43:54] Eric Kirschner:  
 KOMO News Time 12:02. Good morning. I'm Eric Kirschner with this hour's top local stories. Seattle police continued to search for a man believed to have abducted two young boys in West Seattle yesterday afternoon. The nine and eleven-year-olds were seen by neighbors wandering out of some woods with no clothes on. Investigators closed off several streets in the Delridge area and brought in canine units. Police spokesman Christine Lynn Bonner.

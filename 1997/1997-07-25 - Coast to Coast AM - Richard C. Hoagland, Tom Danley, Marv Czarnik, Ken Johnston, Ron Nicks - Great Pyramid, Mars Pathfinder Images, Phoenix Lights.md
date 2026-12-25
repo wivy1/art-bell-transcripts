@@ -56,7 +56,7 @@ Okay. That notwithstanding, what we want to do at the top of this evening is to 
 Yes.
 
 [00:13:45] Richard C. Hoagland:  
-With the heliacal rising of Sirius. Now we were projecting that in this mysterious secret tunneling that was being done, some kind of ceremony to inaugurate this new sothic cycle would take place at this dawn at Giza even as we are speaking now. And I have been in touch this week with Larry Hunter, who was back in Egypt, our eyes and ears, with all of his colleagues and confederates and people he's known for like twenty years, watching over everything. So if anything is going on in a few hours, we should know.
+With the heliacal rising of Sirius. Now we were projecting that in this mysterious secret tunneling that was being done, some kind of ceremony to inaugurate this new sothic cycle would take place at this dawn at Giza even as we are speaking now. And I have been in touch this week with Larry Hunter, who was back in Egypt, our eyes and ears, with all of his colleagues and confederates and people he's known for like 20 years, watching over everything. So if anything is going on in a few hours, we should know.
 
 [00:14:18] Art Bell:  
 All right, Larry Hunter, of course, thought there was a dig going on between the king and queen's chamber, and
@@ -626,7 +626,7 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 A stitch in time saves what? Maybe we're about to find out. I'm Art Bell. Three the C. Crane Company. Now again, we're talking about the Mars mission with Richard C. Hoagland, Marv Czarnik, and Ken Johnston. The latter two being NASA experts, long seasoned NASA veterans, and so back to all three of these gentlemen. Richard,
 
 [01:02:18] Richard C. Hoagland:  
-Well, the thing I was talking about is the imaging. We have come now twenty years down the road from Viking, and remember, I was with Walter, and I was at JPL, and I lived that Viking experience every day during that incredible summer.
+Well, the thing I was talking about is the imaging. We have come now 20 years down the road from Viking, and remember, I was with Walter, and I was at JPL, and I lived that Viking experience every day during that incredible summer.
 
 [01:02:35] Art Bell:  
 Sure.
@@ -2615,7 +2615,7 @@ Gabriel,
 Hi. I'm with Richard C. Hoagland 100%. I think I'm infuriated, actually, at the kind of things that is just. It's just how much. Well, when I think about the Phoenix thing and these lights in the sky, I just heard on the news that they were flares. That the army said they were flares. Flares don't gain altitude. They don't look like that.
 
 [03:16:28] Art Bell:  
-Well, look, they also said that the flares were designed by parachute to last for a total of five minutes. The event was 106 minutes. This is some pretty serious time compression.
+Well, look, they also said that the flares were designed by parachute to last for a total of 5 minutes. The event was 106 minutes. This is some pretty serious time compression.
 
 [03:16:40] Richard C. Hoagland:  
 And covered several hundred miles, from northwestern Arizona down to Tucson.

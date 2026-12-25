@@ -995,7 +995,7 @@ The lawyers are forming into two camps. Everybody has heard about the severe lik
 Can the government step in and somehow stop all litigation? Somehow stop all litigation from occurring, and you know, and prevent all of this because that alone, I mean, there are so many things that if they go the wrong way, are going to be catastrophic. The litigation alone could be catastrophic.
 
 [01:46:29] Edward Yourdon:  
-Well, and not only catastrophic cost-wise, but it could paralyze the legal system and put out of business the very companies that we have to save. You know, the IBMs. You don't want to sue them into bankruptcy. The irony, though, is that so far the legislation has been of an entirely different nature. Twelve states thus far have passed legislation protecting themselves. The state government itself is now protected against
+Well, and not only catastrophic cost-wise, but it could paralyze the legal system and put out of business the very companies that we have to save. You know, the IBMs. You don't want to sue them into bankruptcy. The irony, though, is that so far the legislation has been of an entirely different nature. 12 states thus far have passed legislation protecting themselves. The state government itself is now protected against
 
 [01:46:57] Art Bell:  
 Lawsuits.

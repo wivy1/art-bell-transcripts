@@ -664,7 +664,7 @@ Yes, sir. Now, I'm not. I'm not sure that's fair. I'm not sure it's the militia 
 Oh.
 
 [00:59:57] Art Bell:  
-These are ten men calling themselves the Freemen. They are not connected, as far as I know, to the militia of Montana, which in fact has had some grievance with them, or them with the militia, one way or the other. So I want to be careful not to tag this to the militia.
+These are 10 men calling themselves the Freemen. They are not connected, as far as I know, to the militia of Montana, which in fact has had some grievance with them, or them with the militia, one way or the other. So I want to be careful not to tag this to the militia.
 
 [01:00:13] Caller 10 (Tim):  
 Do they call themselves the militia?

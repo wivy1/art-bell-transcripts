@@ -536,7 +536,7 @@ Doctor, what is your opinion of hydrazine sulfate as a control for cancer in ter
 Well, Dr. Gold is a very interesting fellow, and he has, you know, brought forth a hydrazine sulfate from research in the Soviet Union, and it's very interesting that this compound has a beneficial effect, or at least a reported beneficial effect, in people with cancer. Apparently, it inhibits the cachexia, or the nausea and the lack of appetite that is seen in cancer patients. Most cancer patients don't die from their cancer; they waste away. Exactly, they just waste away. They die of malnutrition. And insofar as hydrazine sulfate is able to kind of get around that problem, these people are able to maintain their nutritional balance and give themselves a fighting chance, or give their immune systems a fighting chance. Because many of the people who have had these remissions from cancer have come back from the later stages of cancer, because the body, cancers are a very tricky item, and cancers are able to mask themselves from the immune system of our bodies. That's how they're able to grow unfettered. And it's sometimes in the latest stages of cancer when cancer suddenly the immune systems kick in and are able to start fighting the cancer effectively. So anything that improves nutrition for cancer patients is really a positive effect.
 
 [00:57:49] Art Bell:  
-All right, doctor, hold tight right there. We're at the bottom of the hour, which is where we must break clockwise, and we'll be right back. My guest is Dr. Ronald Klatz, who says, Hey out there, if you can hang on another thirty years, you just might be around forever, immortality. This is Coast to Coast AM.
+All right, doctor, hold tight right there. We're at the bottom of the hour, which is where we must break clockwise, and we'll be right back. My guest is Dr. Ronald Klatz, who says, Hey out there, if you can hang on another 30 years, you just might be around forever, immortality. This is Coast to Coast AM.
 
 [00:59:22] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
@@ -599,7 +599,7 @@ There is a lot to be said for diet, and it goes back to stimulating the body's i
 I've been told by many scientists that we will be able to cure AIDS at the same time that we can change the color of your eyes.
 
 [01:04:57] Ronald Klatz:  
-No, I believe that you know I think that we will be able to change the color of our eyes with genetic engineering, but that's again twenty years in the future. I think the cure for AIDS is far closer.
+No, I believe that you know I think that we will be able to change the color of our eyes with genetic engineering, but that's again 20 years in the future. I think the cure for AIDS is far closer.
 
 [01:05:08] Art Bell:  
 All right, before we leave that topic, far closer in what way and through what avenue and as long as we're on the subject, this cocktail mixture they're giving AIDS patients now that seems Magic Johnson, for example. Yes. AIDS now is not detectable. HIV is not detectable in his blood any longer. Where are we here?
@@ -773,7 +773,7 @@ You got a pencil?
 I do.
 
 [01:24:30] Ronald Klatz:  
-Okay. Well, the first thing you have to do is you have to arm yourself with knowledge, and that comes from reading the literature, and that comes probably from being a member of the American Academy of Anti-Aging Medicine, which is the Society of Physicians and Scientists, also available to the general public, and we have a website which has over a thousand pages of information.
+Okay. Well, the first thing you have to do is you have to arm yourself with knowledge, and that comes from reading the literature, and that comes probably from being a member of the American Academy of Anti-Aging Medicine, which is the Society of Physicians and Scientists, also available to the general public, and we have a website which has over 1,000 pages of information.
 
 [01:24:54] Art Bell:  
 We are linked, by the way, to your website. You should expect a lot of hits, folks. If you go to my website right now, go down to Dr. Klatz's name and click. You will go to his website instantly. Just go to `www.artbell.com`, scroll down to the doctor's name, click on it, and away you go, doctor.
@@ -1220,7 +1220,7 @@ All right, so what you have been telling me then would apply to you and me?
 Absolutely, people just like us. That's the those are the only people who we're caring for in this academy is normal everyday human beings. Now, interestingly, the Academy of Anti-Aging Medicine got its start from Olympic physicians. It started. It came out of Olympic training technologies.
 
 [01:58:33] Art Bell:  
-Well, there is this doctor. I talked to you earlier about the state of the ecology, and one thing's for sure: when you have a lifespan of seventy-five or six years, you tend to think in that span. In other words, you don't really worry about what's going to occur eighty or a hundred or a hundred and fifty years from now. And if you live longer, you're much more likely to be very concerned about a hundred and fifty years or two hundred years from now.
+Well, there is this doctor. I talked to you earlier about the state of the ecology, and one thing's for sure: when you have a lifespan of seventy-five or six years, you tend to think in that span. In other words, you don't really worry about what's going to occur eighty or a hundred or a hundred and fifty years from now. And if you live longer, you're much more likely to be very concerned about 150 years or 200 years from now.
 
 [01:59:00] Ronald Klatz:  
 Oh, very, very true, Art. That is so true, and that's one of the great benefits of anti-aging medicine because it forces people to think in long term, in the long term view.
@@ -1568,7 +1568,7 @@ I'm very familiar with that because what I do for a living, anti-aging medicine,
 Put the brain on hold
 
 [02:24:34] Ronald Klatz:  
-And essentially allow the emergency medical personnel, instead of five minutes to resuscitate an individual, because that's how long they have before their brain dies inextricably once they're plugged in, they could be kept in a state of suspended animation for as long as an hour.
+And essentially allow the emergency medical personnel, instead of 5 minutes to resuscitate an individual, because that's how long they have before their brain dies inextricably once they're plugged in, they could be kept in a state of suspended animation for as long as an hour.
 
 [02:24:51] Art Bell:  
 Indeed, she was gone for I think 40 minutes or something like that, and the big question at the end of the program was where was she?
@@ -1997,7 +1997,7 @@ How does that correlate with these clones coming out?
 Well, I don't know if you really want the answer to that, but here it comes, Doctor.
 
 [02:55:16] Ronald Klatz:  
-Okay. Well. Okay. There is a project ongoing in Japan, has been for the last oh almost ten years, and it's specifically and also at UCLA in California, and it is to integrate a microchip with human nerve tissue.
+Okay. Well. Okay. There is a project ongoing in Japan, has been for the last oh almost 10 years, and it's specifically and also at UCLA in California, and it is to integrate a microchip with human nerve tissue.
 
 [02:55:39] Art Bell:  
 Oh my!

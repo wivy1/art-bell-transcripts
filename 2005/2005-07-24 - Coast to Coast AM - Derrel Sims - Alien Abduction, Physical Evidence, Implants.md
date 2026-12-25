@@ -77,7 +77,7 @@ Oh!
 Fireworks display.
 
 [00:25:26] Art Bell:  
-Oh, oh, our fireworks! It was incredible. Every year, little Pahrump and we are still little compared to cities around us puts on the biggest display in the state of Nevada. I mean, we dwarf everything else. So, how cool was it? I don't know. How cool was? I think it was 8,000 shells in three minutes at the very end.
+Oh, oh, our fireworks! It was incredible. Every year, little Pahrump and we are still little compared to cities around us puts on the biggest display in the state of Nevada. I mean, we dwarf everything else. So, how cool was it? I don't know. How cool was? I think it was 8,000 shells in 3 minutes at the very end.
 
 [00:25:48] Caller 1 (Stephen):  
 Wow! Was that your finale or what?

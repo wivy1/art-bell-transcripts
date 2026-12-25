@@ -1339,7 +1339,7 @@ All right, so now here's what we're gonna do, folks. We have two experts with us
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:47:38] Art Bell:  
-All right, again, we have two guests with us tonight: Ron Morehead, a researcher for a very long time now, forty plus years, and Scott Nelson, who is a crypto linguist with thirty five years' experience. And we're talking Bigfoot. Boy, have we been talking Bigfoot! So, gentlemen, welcome back. I want to play that number one again because it's so impressive. I would take it that because you played it first, you probably brought it to me because it's one of your better, or even best samples. Would that be fair?
+All right, again, we have two guests with us tonight: Ron Morehead, a researcher for a very long time now, forty plus years, and Scott Nelson, who is a crypto linguist with 35 years' experience. And we're talking Bigfoot. Boy, have we been talking Bigfoot! So, gentlemen, welcome back. I want to play that number one again because it's so impressive. I would take it that because you played it first, you probably brought it to me because it's one of your better, or even best samples. Would that be fair?
 
 [01:48:16] Ron Morehead:  
 I wouldn't say it's the best. It's just was one of many of the same type vocalizations that we had at the beginning. '71, '72, most all of them sounded kind of like that, just big confrontational. And you heard the whistle later on, and that was less, and that was the interaction, and that was in '72.

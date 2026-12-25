@@ -95,7 +95,7 @@ An absolute piece of cake. In fact, what I might do tonight during your breaks i
 For sure, you're in a kind of a stress situation where you're on the air and and your mind would be on the program. So, but but you're well trained enough that you could potentially do it.
 
 [00:13:36] Edward A. Dames:  
-Yes, in fact, I might get that a crack tonight. That would be a fun thing for me to do because I I have a lot of fun in my work too. It's a very powerful tool, but it's still it is fun. That's why this this month marks the tenth anniversary since I founded the company 10 years ago. So we're looking at what we want to do for the next ten years, and I'd like to take the Doctor Doom hat off, although it's kind of glued to my head. I think my head has grown into
+Yes, in fact, I might get that a crack tonight. That would be a fun thing for me to do because I I have a lot of fun in my work too. It's a very powerful tool, but it's still it is fun. That's why this this month marks the tenth anniversary since I founded the company 10 years ago. So we're looking at what we want to do for the next 10 years, and I'd like to take the Doctor Doom hat off, although it's kind of glued to my head. I think my head has grown into
 
 [00:14:03] Art Bell:  
 It. Well, look, it's not your fault. I mean, we are in very turbulent times. The millennium is about to change. Y2K looms. The sun is going berserk. A lot of things are happening, and you can't help. It's like the news. The news really can't help reporting what happens if it's sort of negative. Most news is negative. That's what people are interested in, and so it's really the same for you. If you see a negative event in the future, then you got to tell. I mean, you got to tell it like it is, right? That's

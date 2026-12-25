@@ -206,7 +206,7 @@ Right. What they're talking about there, that picture.
 Yes, they said that is a realistic looking painting from a geology magazine.
 
 [00:32:46] Michael Horn:  
-No, because what Wendelle Stevens saw wasn't that. Their explanation is this: Wendelle saw the photographs of that later on. There was in that magazine there was that painting. What Meier was told was that just like the E.T.'s pulse impulses of scientific discoveries and other things to screenwriters, scientists, people, and all of that, that information was put into our cosmos and somebody did a rendering of it. But that isn't what Wendelle was talking about. He saw eleven photographs.
+No, because what Wendelle Stevens saw wasn't that. Their explanation is this: Wendelle saw the photographs of that later on. There was in that magazine there was that painting. What Meier was told was that just like the E.T.'s pulse impulses of scientific discoveries and other things to screenwriters, scientists, people, and all of that, that information was put into our cosmos and somebody did a rendering of it. But that isn't what Wendelle was talking about. He saw 11 photographs.
 
 [00:33:16] Art Bell:  
 All right. A moment ago, you talked about digital photographs.
@@ -386,7 +386,7 @@ No. I mean, it's helping, but no. As a matter of fact, I had created a fitness p
 Okay, that was not your main business.
 
 [00:42:46] Michael Horn:  
-No, I hope to make. I want to go around and lecture on it. But here's another thing, Art. I'm coming out just so you know, and I wasn't even going to mention this. I come out in a month with a song album of twelve songs.
+No, I hope to make. I want to go around and lecture on it. But here's another thing, Art. I'm coming out just so you know, and I wasn't even going to mention this. I come out in a month with a song album of 12 songs.
 
 [00:42:54] Art Bell:  
 Oh, a song album, Michael. I gotta go. We're out of time.

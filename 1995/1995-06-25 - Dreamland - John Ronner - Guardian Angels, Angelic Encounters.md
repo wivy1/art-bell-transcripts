@@ -543,7 +543,7 @@ However, in a minority of cases, people feel that a relationship forms and conti
 
 But whatever kind of form it takes, Art, this thing is very common. I mean, what Andrew Greeley, the famous Roman Catholic priest and sociologist, most of us know him through his novels. He asked 1,467 Americans in '73 if they had ever felt that they were in touch with someone who died, and 27% said, "Well, yeah." So that was one in four saying yes, they felt they had been in contact with the dead. And among widows and widowers, it was even more startling. 51% said yes, a majority. That's one in two.
 
-And Greeley went back ten years later and did the same survey with another scientifically selected group, and the numbers were even higher. They went up into the 30s overall, and into the 60s among widows and widowers.
+And Greeley went back 10 years later and did the same survey with another scientifically selected group, and the numbers were even higher. They went up into the 30s overall, and into the 60s among widows and widowers.
 
 [01:02:08] Art Bell:  
 All right, John, hold it right there. We're at the bottom of the hour. We'll be back. Yes, we're about to begin taking phone calls, so get ready. John Ronner is my guest. The subject: angels.

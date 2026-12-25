@@ -533,7 +533,7 @@ Yeah, just given now. Again, doesn't mean you can plug a chip into your brain th
 No, that wasn't the question. It was just with the processing power.
 
 [01:21:22] Bart Kosko:  
-Yeah, processing power-the sheer power of a hundred billion neurons doing their messy, chaotic thing-will easily pass that within ten or fifteen years. And sheer number crunching. But I mean, after all, you wouldn't want to run a race right now with a pocket calculator in terms of doing multiplication.
+Yeah, processing power-the sheer power of a hundred billion neurons doing their messy, chaotic thing-will easily pass that within 10 or 15 years. And sheer number crunching. But I mean, after all, you wouldn't want to run a race right now with a pocket calculator in terms of doing multiplication.
 
 [01:21:37] Art Bell:  
 No.
@@ -593,7 +593,7 @@ All right.
 All right.
 
 [01:24:55] Art Bell:  
-Hold on, Professor. Professor Bart Kosko is my guest, and we're going to talk about all kinds of things, like heaven in a chip, like fuzzy logic, fuzzy engineering, and all of that. All of these things that apparently are just about here. Live another ten or fifteen years and jump into a Pentium, maybe.
+Hold on, Professor. Professor Bart Kosko is my guest, and we're going to talk about all kinds of things, like heaven in a chip, like fuzzy logic, fuzzy engineering, and all of that. All of these things that apparently are just about here. Live another 10 or 15 years and jump into a Pentium, maybe.
 
 [01:26:14] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1211,7 +1211,7 @@ The non-technical one, which is Heaven in a Chip from Random House.
 Okay. And that I take it projects for us what our future holds, what a chip will eventually do for us.
 
 [02:32:22] Bart Kosko:  
-What the final chapter does, Art, and it includes a hundred pages of small font endnotes with the really hard science and mathematics, but the text, yes, does summarize that as best we know it right now.
+What the final chapter does, Art, and it includes 100 pages of small font endnotes with the really hard science and mathematics, but the text, yes, does summarize that as best we know it right now.
 
 [02:32:37] Art Bell:  
 All right, let's go to the phones. A lot of people want to talk to you. East of the Rockies, you're on the air with Professor Kosko.

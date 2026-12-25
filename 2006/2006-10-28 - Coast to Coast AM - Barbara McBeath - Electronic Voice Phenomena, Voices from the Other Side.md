@@ -85,7 +85,7 @@ Hello.
 Martin. You're on the air.
 
 [00:23:46] Caller 2 (Martin):  
-Oh, hey, Art Bell. Yeah, I've heard you for like ten years now, almost.
+Oh, hey, Art Bell. Yeah, I've heard you for like 10 years now, almost.
 
 [00:23:52] Art Bell:  
 Yes. So turn your radio off for us, Martin.

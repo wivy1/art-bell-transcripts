@@ -572,7 +572,7 @@ Unified field theory, and the leading theory is a theory from ten-dimensional hy
 So you would be asking, is the string theory? I guess you wouldn't phrase it that way because they might just say no, and that would be the end of your question.
 
 [01:02:28] Michio Kaku:  
-Right, but I want to say, what is therefore the mind of God? If you were to read The Mind of God, what would that be? And that's also how I end the book Visions, which just came out last month. And as I mentioned earlier, I just got back from a book tour, and wherever I was signing books, people came up to me and they said, I heard you on the Art Bell Show. And let me say, by the way, that it's just below the bestseller list. Forty thousand copies were sold in the first month, which is quite good, and it's just below the bestseller list right now.
+Right, but I want to say, what is therefore the mind of God? If you were to read The Mind of God, what would that be? And that's also how I end the book Visions, which just came out last month. And as I mentioned earlier, I just got back from a book tour, and wherever I was signing books, people came up to me and they said, I heard you on the Art Bell Show. And let me say, by the way, that it's just below the bestseller list. 40,000 copies were sold in the first month, which is quite good, and it's just below the bestseller list right now.
 
 [01:03:00] Art Bell:  
 Well, let's put you on it.

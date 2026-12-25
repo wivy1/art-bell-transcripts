@@ -527,7 +527,7 @@ Oh my! Oh my! My! Jerry Falwell just said the Antichrist is alive today. Did you
 I know that. Did he mean that it was an adult or something?
 
 [00:58:39] Art Bell:  
-He means the Antichrist as a living human, apparent human presence, is alive now, and that the return of Jesus is going to occur within ten years.
+He means the Antichrist as a living human, apparent human presence, is alive now, and that the return of Jesus is going to occur within 10 years.
 
 [00:58:52] Edward A. Dames:  
 Well, I don't know about the return of Jesus, but he did a lot of work on this concept of the Antichrist, and it's no longer just a potential. It is a human being now. It's more than that. It is what I would term a Christian condition. It's a role. Satan is an interested bystander in this. There actually there's actually several available candidates to fill this role of the Antichrist, the so-called King of Iniquity. But this appears to be a very important figure in the grand scheme of things, and this cosmic wisdom out there has fixed this figure in time, in this age, and it creates a condition that forces mortal decisions to be made. I'm not certain if this individual ever becomes aware of what his role is, but and it is a male. I'm going to talk to you about the individual. When we employ this term Antichrist, the individual now that surfaces most often when this search term is employed is a child, born last year, who one might say has crawled right out of a horror movie. He was a throwaway newborn. He was literally discarded into a dumpster. He was left to die by his mother. In fact, he'll come to especially despise the females of our species.
@@ -1433,7 +1433,7 @@ At least one thing: knowledge of where they are and where they intend to meet yo
 They are.
 
 [03:05:08] Edward A. Dames:  
-They are wild ideas, but they could be very commonplace if we were, say, a hundred years or two hundred years in the future, or in another planet where people will say, "Well, of course." But we can't outrun our culture and our society. This time, however, when everything breaks down, we can outrun whatever we want.
+They are wild ideas, but they could be very commonplace if we were, say, 100 years or 200 years in the future, or in another planet where people will say, "Well, of course." But we can't outrun our culture and our society. This time, however, when everything breaks down, we can outrun whatever we want.
 
 [03:05:30] Art Bell:  
 Well, everything
@@ -1727,7 +1727,7 @@ Yeah, all
 Right.
 
 [03:49:28] Edward A. Dames:  
-It's a big operation. We have ten thousand students. I teach advanced skills on the internet, and that's I teach that for free. And it we have a lot of students, a lot of tape trainees.
+It's a big operation. We have 10,000 students. I teach advanced skills on the internet, and that's I teach that for free. And it we have a lot of students, a lot of tape trainees.
 
 [03:49:43] Art Bell:  
 10,000 people remote viewing. At one time, there was perhaps a core of remote viewers, of which you were one in our military, and maybe the Soviets, and who knows who else. But not many could probably

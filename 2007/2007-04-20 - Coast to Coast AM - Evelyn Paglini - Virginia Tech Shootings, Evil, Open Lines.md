@@ -185,7 +185,7 @@ No, because their will has already been tampered with. They don't have the menta
 Certainly, what we're seeing in the news really does add up to that kind of a dead soul. I mean, he began planning this step by step calmly. You don't want to use the word rationally because it's not connected with what he did, but it does seem like an external sort of evil, Evelyn. And I used to call these headshakers because there's no way that any of us can understand or even begin to understand what's in somebody's mind that would do something. Of it was he just no longer the same person. Did it? It slowly-
 
 [00:32:25] Evelyn Paglini:  
-Yeah, takes him over, and he no longer is the same person. While you're talking to other people who were around him, their premonitions, their instinct, their intuition was telling them something was wrong. They were feeling it. They just didn't know how to put it into words or what to do about it. But they felt the darkness. Why do you think seventy students didn't want to come to the class?
+Yeah, takes him over, and he no longer is the same person. While you're talking to other people who were around him, their premonitions, their instinct, their intuition was telling them something was wrong. They were feeling it. They just didn't know how to put it into words or what to do about it. But they felt the darkness. Why do you think 70 students didn't want to come to the class?
 
 [00:32:53] Art Bell:  
 No.
@@ -839,7 +839,7 @@ How are you? A quick resume of a little bit of myself. I have a graduate degree 
 Okay.
 
 [01:34:36] Caller 15:  
-And over the last ten or twelve years, which I've been listening to your program longer, I put together what I call a cultural anthropological survey. Four questions, yes or no, no equivocating. Respondents answer yes or no. All right. Question number one, because this is going to lead into what you're talking about tonight, the change in our society. Question number one, and I direct this mostly at young people. While I'm not in the woods planting trees, I like to hang out at the finer coffee houses of the Northwest. A lot of young people, twenty-some, you know, I'm sort of a slacker off season.
+And over the last 10 or 12 years, which I've been listening to your program longer, I put together what I call a cultural anthropological survey. Four questions, yes or no, no equivocating. Respondents answer yes or no. All right. Question number one, because this is going to lead into what you're talking about tonight, the change in our society. Question number one, and I direct this mostly at young people. While I'm not in the woods planting trees, I like to hang out at the finer coffee houses of the Northwest. A lot of young people, twenty-some, you know, I'm sort of a slacker off season.
 
 [01:35:17] Art Bell:  
 Okay, we don't have a lot of time here, so hit us with the questions.
@@ -1001,7 +1001,7 @@ Right, exactly. And whether it had anything to do with religion or morals and va
 Well, now there's an excuse for everything, isn't there?
 
 [01:49:00] Caller 20 (Terry):  
-Exactly, and it's in the last twenty to thirty years, I think one of the big one of the big three reasons for our downfall in society is the fact that nobody can be held accountable for what they do anymore. That the blame always has to be put somewhere else because that's what we want. That's what we want to see. We want to see someone else blamed.
+Exactly, and it's in the last 20 to 30 years, I think one of the big one of the big three reasons for our downfall in society is the fact that nobody can be held accountable for what they do anymore. That the blame always has to be put somewhere else because that's what we want. That's what we want to see. We want to see someone else blamed.
 
 [01:49:19] Art Bell:  
 Do you think that's a natural outgrowth of in quotes our system, our legal system, for example, that allows all of this, or what?
@@ -1211,7 +1211,7 @@ My name is Kathy.
 Hi, Kathy.
 
 [02:08:26] Caller 28 (Kathy):  
-And hi. I actually feel privileged to talk to you because I've listened to you off and on for, gosh, eleven years now.
+And hi. I actually feel privileged to talk to you because I've listened to you off and on for, gosh, 11 years now.
 
 [02:08:34] Art Bell:  
 Long time, yes.

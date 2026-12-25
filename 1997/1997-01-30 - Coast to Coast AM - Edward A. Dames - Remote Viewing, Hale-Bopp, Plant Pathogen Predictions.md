@@ -1837,13 +1837,13 @@ He's already given it,
 Ed.
 
 [02:30:13] Ed Dames:  
-We got the beginning of economic collapse, mid ninety eight, beginning of famine in Africa, mid ninety eight, and things degrade from there. I think it'll be over before ten years.
+We got the beginning of economic collapse, mid ninety eight, beginning of famine in Africa, mid ninety eight, and things degrade from there. I think it'll be over before 10 years.
 
 [02:30:26] Caller 12:  
 Over by what?
 
 [02:30:28] Art Bell:  
-It'll be over by ten years, he said.
+It'll be over by 10 years, he said.
 
 [02:30:30] Caller 12:  
 Oh, oh, okay. So, in terms of the quickening, three and a half years - the original prediction.

@@ -641,7 +641,7 @@ And play along in this conversation.
 All right. At this juncture, that's really interesting stuff, Bruce. That really is interesting. I'll give you that. Now, a lot of people are going to say, "Brother, you don't know what you're letting yourself in for." When you put yourself in that state and you invite the dead to have a conversation with you, you are opening a door through which something might come that you will not be happy with. Many people will say that, and to how do you answer that?
 
 [00:57:35] Bruce Moen:  
-I would say that in in the ten years I've been doing this, I've certainly encountered dead people, or perhaps a better way of saying is non-physical people.
+I would say that in in the 10 years I've been doing this, I've certainly encountered dead people, or perhaps a better way of saying is non-physical people.
 
 [00:57:46] Art Bell:  
 Yeah,
@@ -1700,7 +1700,7 @@ Or what I found out later was what this was. I watched this movie called Doctor 
 Oh,
 
 [02:18:08] Caller 3:  
-And that's that's when ten years later I seen the movie art, and that's when it it hit me like a ton of bricks. I thought, my God,
+And that's that's when 10 years later I seen the movie art, and that's when it it hit me like a ton of bricks. I thought, my God,
 
 [02:18:15] Art Bell:  
 Got you.

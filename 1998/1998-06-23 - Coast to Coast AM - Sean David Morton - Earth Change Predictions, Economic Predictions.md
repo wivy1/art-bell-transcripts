@@ -494,7 +494,7 @@ Yeah, that's right. So I'll have to be somewhere else so people can get a refund
 Yeah, in other words, where would you be? You'd be at the bottom of the Pacific. You wouldn't be saying anybody anything.
 
 [00:48:30] Sean David Morton:  
-So that's why I'm saying it's not going to it's not going to happen that way. I think that the and that is why I am in very solid disagreement with a number of other people because I truly believe, Art, that the United States is is spoken of in prophecy that the people of the United States have a destiny which they need to start living up to. They need to start understanding their heritage. They need to start understanding the amazing structure of the Constitution and the sovereign citizen aspect of. For the first time in five thousand years, we literally have a form of government that was patterned on the laws of the Old Testament.
+So that's why I'm saying it's not going to it's not going to happen that way. I think that the and that is why I am in very solid disagreement with a number of other people because I truly believe, Art, that the United States is is spoken of in prophecy that the people of the United States have a destiny which they need to start living up to. They need to start understanding their heritage. They need to start understanding the amazing structure of the Constitution and the sovereign citizen aspect of. For the first time in 5,000 years, we literally have a form of government that was patterned on the laws of the Old Testament.
 
 [00:49:04] Art Bell:  
 Oh well, we didn't quite finish with prophecy and the word prophet. Now, having defined it as you did, would you are you comfortable calling yourself a prophet?

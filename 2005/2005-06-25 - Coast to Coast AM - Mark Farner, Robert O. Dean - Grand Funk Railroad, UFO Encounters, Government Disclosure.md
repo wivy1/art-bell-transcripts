@@ -953,7 +953,7 @@ And he reached the same conclusion I have that it's too soon. The people are not
 Can you recall or name or agree with or disagree with any of the things that John said?
 
 [00:58:22] Robert O. Dean:  
-Well, I don't remember it exactly, Art, but I can tell you a few basic reasons that I've concluded about why this can't come out not only now, but maybe not for another fifty years.
+Well, I don't remember it exactly, Art, but I can tell you a few basic reasons that I've concluded about why this can't come out not only now, but maybe not for another 50 years.
 
 [00:58:33] Art Bell:  
 That's fine.

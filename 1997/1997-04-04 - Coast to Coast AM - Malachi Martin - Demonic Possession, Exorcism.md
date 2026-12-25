@@ -2318,7 +2318,7 @@ I know if we knew that, but we don't know it scientifically.
 Well, I'm saying let's assume just for my for my question that that is true.
 
 [03:03:20] Caller 10 (Bill):  
-Let's assume ten years from now,
+Let's assume 10 years from now,
 
 [03:03:21] Malachi Martin:  
 No, I cannot assume that because I will not assume a scientific question.

@@ -1076,7 +1076,7 @@ This is Mary from Rochester, New York.
 Hello, Mary.
 
 [01:34:20] Caller 11 (Mary):  
-And I was wondering if either you or your guest had been listening to Paul Harvey about three weeks ago. He was discussing the sixteen children that had been found dead in Norway, and the thing about it all is they had the two marks on the neck, and every single one of them had died from lack of blood. God no! There was this animal that had been sighted there at the occasion. Wow! It looked like an extremely huge pig, but it had wings and could fly.
+And I was wondering if either you or your guest had been listening to Paul Harvey about three weeks ago. He was discussing the 16 children that had been found dead in Norway, and the thing about it all is they had the two marks on the neck, and every single one of them had died from lack of blood. God no! There was this animal that had been sighted there at the occasion. Wow! It looked like an extremely huge pig, but it had wings and could fly.
 
 [01:35:00] Art Bell:  
 Well, you know what we're talking about, then, Major. I had not heard that story, but I take her on her word that Paul Harvey did report on it. That's an amazing story. Again, we come back to the. I think the Chupacabra. There is something out there, Major. There's

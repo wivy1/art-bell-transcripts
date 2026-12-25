@@ -822,7 +822,7 @@ Well, what I'm beginning to see is that you can't have it both ways, Richard. Ri
 That's right. This his article, and I had and I read it about four or five times in order to prepare for the interview to make sure that that I was going to be using some of the things that that he was saying in context. The man he has vehemence against Richard and against his work, and when he mentioned when I mentioned the astronauts, when we got into this topic of especially Dr. Mitchell and Gordon Cooper, he did not even know about Gordon Cooper and and astronaut O'Neill. I forgot his
 
 [01:21:12] Art Bell:  
-First name, but let let us say for a second that he told you the truth, which I don't believe regarding NASA's receiving only one hundred faxes alone. But let's say,
+First name, but let let us say for a second that he told you the truth, which I don't believe regarding NASA's receiving only 100 faxes alone. But let's say,
 
 [01:21:20] Lindsey Tackett:  
 Yes, sir.
@@ -984,7 +984,7 @@ Well, I must tell you, I had CNN here for I think a total of four hours last nig
 Fax here from the Gators at the University of Florida. The college station wants to talk to me, and they have the budget.
 
 [01:35:02] Art Bell:  
-Right. So I'd rule that one out, frankly. Now I want to shift subjects very quickly. Before we do, though, I want to give out Mr. Rosenthal's fax number one more time, and I predict he'll get at least twenty faxes. At least.
+Right. So I'd rule that one out, frankly. Now I want to shift subjects very quickly. Before we do, though, I want to give out Mr. Rosenthal's fax number one more time, and I predict he'll get at least 20 faxes. At least.
 
 [01:35:18] Art Bell:  
 Area code two o two, seven seven six nine five seven zero. Richard, I want to ask you about something. I from the Los Angeles Times, May ninth, Florida.

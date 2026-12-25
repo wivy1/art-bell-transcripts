@@ -870,7 +870,7 @@ Yeah, it's sad, you know, because you up until a point, you know, if you're luck
 It's inevitable.
 
 [01:11:07] Ellen Crystall:  
-Yeah. So anyway, we snapped away, and about a week later, I guess I took about ten photographs that night. About a week later, now this was 1980. I took my film to, you know, mass processing like Fotomat, I think it was at that time, and you know, it takes a week to get it back. The meantime, we were still going up there taking pictures, and when we got, I got my film back. I saw all these bright sprays of color on my film, and we're looking at my film, saying, "Where are the ships? This isn't what we saw. I mean, we saw clear ships."
+Yeah. So anyway, we snapped away, and about a week later, I guess I took about 10 photographs that night. About a week later, now this was 1980. I took my film to, you know, mass processing like Fotomat, I think it was at that time, and you know, it takes a week to get it back. The meantime, we were still going up there taking pictures, and when we got, I got my film back. I saw all these bright sprays of color on my film, and we're looking at my film, saying, "Where are the ships? This isn't what we saw. I mean, we saw clear ships."
 
 [01:11:51] Art Bell:  
 Yes.

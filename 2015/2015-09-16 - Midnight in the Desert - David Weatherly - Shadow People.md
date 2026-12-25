@@ -758,7 +758,7 @@ The thing is, that's like what I said to myself, like at the time. What I saw wa
 Yes.
 
 [01:37:07] Caller 3 (Stephen):  
-Now the thing about that is, I found out a couple years later, maybe like eight or so, like maybe like ten years later, something like that. That in the same house, my mom also had like two miscarriages, like right before me.
+Now the thing about that is, I found out a couple years later, maybe like eight or so, like maybe like 10 years later, something like that. That in the same house, my mom also had like two miscarriages, like right before me.
 
 [01:37:22] Art Bell:  
 Yes.

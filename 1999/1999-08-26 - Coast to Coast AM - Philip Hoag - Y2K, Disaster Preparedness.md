@@ -1639,7 +1639,7 @@ Okay. If one of those suitcase bag nuclear explosives went off, how much you wan
 I was just kidding. You can make two comments. What's your other one?
 
 [01:34:54] Caller 6 (Ben):  
-Okay, and this is my question. What do you think are the chances that in the next ten years that we're going to get into war with another country?
+Okay, and this is my question. What do you think are the chances that in the next 10 years that we're going to get into war with another country?
 
 [01:35:04] Art Bell:  
 Huh? Well, almost 100%. Which ten years have we not been at war with some country? That was my answer. Which decade would you say was entirely free of conflict for the U.S.?

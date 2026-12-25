@@ -515,7 +515,7 @@ Towards one of compassion and generosity instead of power over and money
 Yes
 
 [00:40:01] Patch Adams:  
-Which now rules the world, in that world, we would be bragging about how little we made. We would be saying how no one in this town has seen violence in fifty years.
+Which now rules the world, in that world, we would be bragging about how little we made. We would be saying how no one in this town has seen violence in 50 years.
 
 [00:40:17] Art Bell:  
 And do you think we would still brag as a nation that we come up with the best new drugs for whatever?
@@ -539,7 +539,7 @@ Well, I wouldn't be a political activist if I didn't think that that we can do s
 No, not that many, but millions.
 
 [00:41:15] Patch Adams:  
-We have the stupidest, most dangerous president in my fifty-six years in office.
+We have the stupidest, most dangerous president in my 56 years in office.
 
 [00:41:21] Art Bell:  
 Now, the one now?
@@ -953,7 +953,7 @@ And it was the poorest state for health care in the U.S. So I'm going to give ac
 Oh, please do.
 
 [01:12:21] Patch Adams:  
-And I'll give them a little time now, but I want them to realize that why am I going? Why thirty years into this project am I having to go on some show at one o'clock at night, begging for people to help me, when I get offers from wealthy people to build it for profit and make it for teenagers of rich people? I could charge $10,000 a week.
+And I'll give them a little time now, but I want them to realize that why am I going? Why 30 years into this project am I having to go on some show at one o'clock at night, begging for people to help me, when I get offers from wealthy people to build it for profit and make it for teenagers of rich people? I could charge $10,000 a week.
 
 [01:12:43] Art Bell:  
 Oh, sure.
@@ -977,7 +977,7 @@ Well, we are going to break ground in June.
 June.
 
 [01:13:11] Patch Adams:  
-We don't have enough money to finish it. We're going to build it modularly over the next three hundred years, unless people say, all these people, because everyone I've ever seen in the newspaper says I'm interested and concerned about healthcare delivery. I write them every time I see it mentioned anywhere. I write and say, look, we're the only model in the U.S. addressing the problems of care delivery. We have a 30-year record. We have a film. We're known all over the world. It's a shoo-in where we have 30 years of integrity in it, and so I want the people who've gotten their pens to write this down. The Gesundheit Institute is the name of our hospital.
+We don't have enough money to finish it. We're going to build it modularly over the next 300 years, unless people say, all these people, because everyone I've ever seen in the newspaper says I'm interested and concerned about healthcare delivery. I write them every time I see it mentioned anywhere. I write and say, look, we're the only model in the U.S. addressing the problems of care delivery. We have a 30-year record. We have a film. We're known all over the world. It's a shoo-in where we have 30 years of integrity in it, and so I want the people who've gotten their pens to write this down. The Gesundheit Institute is the name of our hospital.
 
 [01:13:54] Art Bell:  
 You want to tell them how to spell that?

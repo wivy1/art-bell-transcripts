@@ -1521,7 +1521,7 @@ Yes. Hi. This is Neil from Springfield, Illinois.
 Yes, sir.
 
 [02:24:23] Caller 5 (Neil):  
-I was wondering, Gordon, do you see any extraterrestrials visiting the the planet within the next fifty years? And when do you think the that great calm is going to occur?
+I was wondering, Gordon, do you see any extraterrestrials visiting the the planet within the next 50 years? And when do you think the that great calm is going to occur?
 
 [02:24:35] Art Bell:  
 All right. Many people have questions about that. Things that are seen in the sky, UFOs. That is part of the the same quickening. There's more and more of that going on down in Mexico. Hundreds of thousands of people have been having sightings. Gordon, do you have any comment on all of that?

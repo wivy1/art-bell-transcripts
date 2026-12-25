@@ -920,7 +920,7 @@ Okay, well, no, what happened was this was a section to answer how this video ca
 Listen, we got a break. We got a break, gentlemen. Hold on, caller. Do you want to hold on? All right, back now to our guests, and I think our caller was in Bakersfield, right?
 
 [01:35:02] Caller 8:  
-Philadelphia Freedom. Two minutes after the hour, Sir Elton John.
+Philadelphia Freedom. 2 minutes after the hour, Sir Elton John.
 
 [01:35:06] Art Bell:  
 Yeah. Anything else?
@@ -986,7 +986,7 @@ I am so sorry. I'm on a headset.
 That's better.
 
 [01:38:53] Caller 9 (Lee):  
-Okay. So there's two minutes in the time code from missile goes up, and then the plane's coming down, but you don't see the impact.
+Okay. So there's 2 minutes in the time code from missile goes up, and then the plane's coming down, but you don't see the impact.
 
 [01:39:03] Art Bell:  
 Okay, that's right, gentlemen.

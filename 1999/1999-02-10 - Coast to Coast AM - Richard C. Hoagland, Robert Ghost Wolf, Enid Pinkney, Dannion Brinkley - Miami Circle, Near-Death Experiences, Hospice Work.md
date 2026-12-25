@@ -1393,7 +1393,7 @@ Yeah, March.
 March. All right. Look, I know that you know the inside story at Giza, and I know that you're tight with Zahi. When they open those things up, what are they going to find, Dan?
 
 [01:43:49] Dannion Brinkley:  
-Well, there some who knows. In one of them, they have no idea. The one that was immersed underwater for literally a thousand years, and it was a myth for 2,700 years. There was nothing there, but I think as they finish draining this, what's going to be discovered is the possibility of an interconnecting chambers that what Herodotus spoke about, and this one that's been there forever, who knows? But I know there'll be something there that begins to. It's been closed for 4,000 years, and they know it's still sealed. And what they discover in there will probably be a lot of archaeological aspects that more than likely reinforce what the conventional archaeologists say and Egyptologists say. But you know, Art, when I sit back and look, where in my twenty years of looking at Giza and roaming the Middle East, the fact that they now say there's another chamber in the pyramid, in the Great Pyramid, and they're starting to open up and let people start to look and see, and there'll be more and more discoveries because of the openness that came about through what we've done.
+Well, there some who knows. In one of them, they have no idea. The one that was immersed underwater for literally a thousand years, and it was a myth for 2,700 years. There was nothing there, but I think as they finish draining this, what's going to be discovered is the possibility of an interconnecting chambers that what Herodotus spoke about, and this one that's been there forever, who knows? But I know there'll be something there that begins to. It's been closed for 4,000 years, and they know it's still sealed. And what they discover in there will probably be a lot of archaeological aspects that more than likely reinforce what the conventional archaeologists say and Egyptologists say. But you know, Art, when I sit back and look, where in my 20 years of looking at Giza and roaming the Middle East, the fact that they now say there's another chamber in the pyramid, in the Great Pyramid, and they're starting to open up and let people start to look and see, and there'll be more and more discoveries because of the openness that came about through what we've done.
 
 [01:45:04] Art Bell:  
 All right, we'll come back to that because all the same people are involved with this great debate that's going on, and we'll go through who's going to be there, and whether we're going to be there. I guess you've already settled it in your mind. You're going to be there.
@@ -1692,7 +1692,7 @@ Hospice every day, every chance I get. If I'm not on the road, I was in it all d
 Yep.
 
 [02:05:11] Dannion Brinkley:  
-Who not only fought in a war but have lived fifty years after that, and that insight helps me because I'm still trying to grow and change and be a better person, and I have such a long way to go.
+Who not only fought in a war but have lived 50 years after that, and that insight helps me because I'm still trying to grow and change and be a better person, and I have such a long way to go.
 
 [02:05:22] Art Bell:  
 Anybody who wants to really know what hell is like should go see the Saving of Private Ryan.

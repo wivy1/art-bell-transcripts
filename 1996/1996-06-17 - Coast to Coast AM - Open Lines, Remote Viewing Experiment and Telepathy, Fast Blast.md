@@ -1684,7 +1684,7 @@ Oh, I understand. Yeah, and I believe that they will move their good hosts to ti
 Yes.
 
 [01:24:07] Caller 24 (Nathan):  
-When he's talking years in the future, what I feel is that our in our time span, what's past has already been put into time, but what's in the future, you have no idea. What he said, four to six years that babies will start dying, blah blah blah. I believe that that might be true, but it could be sixty years. There's no idea of what the span time has to offer in the future because we can't comprehend it.
+When he's talking years in the future, what I feel is that our in our time span, what's past has already been put into time, but what's in the future, you have no idea. What he said, four to six years that babies will start dying, blah blah blah. I believe that that might be true, but it could be 60 years. There's no idea of what the span time has to offer in the future because we can't comprehend it.
 
 [01:24:31] Art Bell:  
 Well, I should have asked him exactly how he nails down the timeline, but he seemed very sure of what he was saying.
@@ -2236,7 +2236,7 @@ Do you ever just fall asleep? Boom.
 No. No. No. It's a tiredness that comes on.
 
 [01:47:27] Art Bell:  
-Well, I wish you luck, and we will look into that chronic fatigue. Chronic fatigue. I think a lot of times people who have that are regarded by many as lazy, and I wonder how, without a good medical ability to diagnose, you can differentiate between the two. And we're going to break here at the bottom of the hour, and then we'll be right back. I will do a little more intense concentration for the next two minutes on the object. We'll be right back.
+Well, I wish you luck, and we will look into that chronic fatigue. Chronic fatigue. I think a lot of times people who have that are regarded by many as lazy, and I wonder how, without a good medical ability to diagnose, you can differentiate between the two. And we're going to break here at the bottom of the hour, and then we'll be right back. I will do a little more intense concentration for the next 2 minutes on the object. We'll be right back.
 
 [01:49:15] Art Bell:  
 You guys aren't going to believe this. Somebody has hit it so close. I would say it definitely is a hit. It's impossible. What I'm going to do is I'm going to call this guy right now. I'm going to try to anyway, and let's see what a surprise it is going to be for him. And I'm going to see if I can do this. Hold on. Let's see. Might be able to do it. See if we get a big surprise to him, for sure. All the way across the country too. Is this Craig?

@@ -179,7 +179,7 @@ And they're talking about official contact.
 Well, also like tonight, the CIA has satellites.
 
 [00:25:33] Art Bell:  
-I mean, you got to ask yourself if you were an alien. Really here? Track with me for a moment. If you were an alien, and you had been observing this world for thirty or forty years, how would you feel about contacting it?
+I mean, you got to ask yourself if you were an alien. Really here? Track with me for a moment. If you were an alien, and you had been observing this world for 30 or 40 years, how would you feel about contacting it?
 
 [00:25:49] Caller 4:  
 I would not.
@@ -800,7 +800,7 @@ And the other part of it is, it's not like when are we going to run out. It's wh
 And Wendy, I have listeners mostly. When do you think this peak?
 
 [01:00:49] Mark McLaughlin:  
-Within the next twenty years is what they say.
+Within the next 20 years is what they say.
 
 [01:00:51] Art Bell:  
 That'll be the peak of production.
@@ -1724,7 +1724,7 @@ Yes.
 Yes. Well,
 
 [01:44:26] Mark McLaughlin:  
-Now, okay. Now, see, now what's happening is they're going to be building, and of course, these things take time, but they're going to be building natural gas generation power plants. That's the new phase. That's the new phase. And here, I just wanted to bring this up. It's very interesting when you read the Bush-Cheney energy policy for the next twenty years. Of course, their administration, however, will they'll be here for you know they'll get their shot and maybe one more. But
+Now, okay. Now, see, now what's happening is they're going to be building, and of course, these things take time, but they're going to be building natural gas generation power plants. That's the new phase. That's the new phase. And here, I just wanted to bring this up. It's very interesting when you read the Bush-Cheney energy policy for the next 20 years. Of course, their administration, however, will they'll be here for you know they'll get their shot and maybe one more. But
 
 [01:44:52] Art Bell:  
 But natural gas is fossil fuel too, right?
@@ -1736,7 +1736,7 @@ It's the cleanest one.
 Yeah, but it's fossil fuel.
 
 [01:44:57] Mark McLaughlin:  
-Yeah, and here I have I know a guy who is a well-respected geologist, retired professor out of Oregon. And his sources, and of course, I don't know who his sources are. I always wanted to ask him about these particular ones, but he's got a couple books. His information is very good. Says that by the time these natural gas plants are put online in the United States over the next ten years, there won't be enough gas for a third of them. And if you look at the Bush-Cheney plan, he doesn't talk about natural gas very much because of that very reason. You figure natural gas shadows oil.
+Yeah, and here I have I know a guy who is a well-respected geologist, retired professor out of Oregon. And his sources, and of course, I don't know who his sources are. I always wanted to ask him about these particular ones, but he's got a couple books. His information is very good. Says that by the time these natural gas plants are put online in the United States over the next 10 years, there won't be enough gas for a third of them. And if you look at the Bush-Cheney plan, he doesn't talk about natural gas very much because of that very reason. You figure natural gas shadows oil.
 
 [01:45:36] Art Bell:  
 Well, President Bush is doing a fabulous job. Most Americans think as president of the U.S. We're talking about energy. He's got, I know he's got very, very high marks right now as a president. You know that.

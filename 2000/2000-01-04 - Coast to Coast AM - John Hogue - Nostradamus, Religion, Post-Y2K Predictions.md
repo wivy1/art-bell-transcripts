@@ -208,7 +208,7 @@ Okay, according to them, according to the Air Force, they said it was hypoxia. T
 Yes,
 
 [00:29:02] Caller 2:  
-He was totally coherent, totally conscious five minutes before the plane crashed. In five minutes before the plane crashed, the radar unit in Fort Knox, where he took off from, spotted some high flying what they called high flying jet aircraft. Okay.
+He was totally coherent, totally conscious 5 minutes before the plane crashed. In 5 minutes before the plane crashed, the radar unit in Fort Knox, where he took off from, spotted some high flying what they called high flying jet aircraft. Okay.
 
 [00:29:21] Art Bell:  
 Yes.
@@ -976,7 +976,7 @@ Well, I'd like to congratulate them on your show. I think they keep on going, gu
 Ah, but what would the FBI do about the king of terror?
 
 [01:34:29] John Hogue:  
-Well, the King of Terror is a very interesting statement. One thing I've been trying to say to people is that it could be about the third Antichrist, who is a terrorist. But it's also important to leave the door open for it to be something else. There's nothing that says it must be related to the famous Mabus anagram or the other strange coded word rapaz, which is the weapon of the Antichrist, the third Antichrist. First off, Nostradamus saw three Antichrists. The first he called Napoleon I, Napoleon King. The second he called Hister, Hitler. The third, he called. Well, we don't really know. We think it's Al Sanguinaire or Mabus, and we can get more details about that later. But the thing that I started saying years ago, I think I even said it on a few shows with you in the past. I always felt that I would know personally, from my own prophetic issues, what the King of Terror was when July came and went. And even though I had to acknowledge as a scholar some of the forebodings about that being some terrorist event descending from the skies, I must say in my own instincts I felt it was going to be something else. And so I came forth at the end of July for the Seattle Times and for some other articles and put it on a record that I think the king of terror descending from our skies for the next thirty years is global warming.
+Well, the King of Terror is a very interesting statement. One thing I've been trying to say to people is that it could be about the third Antichrist, who is a terrorist. But it's also important to leave the door open for it to be something else. There's nothing that says it must be related to the famous Mabus anagram or the other strange coded word rapaz, which is the weapon of the Antichrist, the third Antichrist. First off, Nostradamus saw three Antichrists. The first he called Napoleon I, Napoleon King. The second he called Hister, Hitler. The third, he called. Well, we don't really know. We think it's Al Sanguinaire or Mabus, and we can get more details about that later. But the thing that I started saying years ago, I think I even said it on a few shows with you in the past. I always felt that I would know personally, from my own prophetic issues, what the King of Terror was when July came and went. And even though I had to acknowledge as a scholar some of the forebodings about that being some terrorist event descending from the skies, I must say in my own instincts I felt it was going to be something else. And so I came forth at the end of July for the Seattle Times and for some other articles and put it on a record that I think the king of terror descending from our skies for the next 30 years is global warming.
 
 [01:36:10] Art Bell:  
 Oh really? Oh really?
@@ -1270,7 +1270,7 @@ Well, as I understand it will be a religion that brings responsibility for your 
 See, maybe we'll begin to worship geneticists.
 
 [02:05:59] John Hogue:  
-Well, we will have to, because of genetics, we will have to find out what consciousness is. Because when we can make virtual realities in less than fifty years that are equal to this reality, when we can design our own bodies, the responsibility of divinity becomes even greater. And the great debate at the end of this century will be about if we're going to do what we used to think God did, we have to have the love and compassion and awareness of God. And that is an issue that's going to be a big one.
+Well, we will have to, because of genetics, we will have to find out what consciousness is. Because when we can make virtual realities in less than 50 years that are equal to this reality, when we can design our own bodies, the responsibility of divinity becomes even greater. And the great debate at the end of this century will be about if we're going to do what we used to think God did, we have to have the love and compassion and awareness of God. And that is an issue that's going to be a big one.
 
 [02:06:32] Art Bell:  
 Well, I'll tell you, the technology is getting here a lot faster than that kind of change.
@@ -1629,7 +1629,7 @@ Yeah, I understand. I wouldn't even know the place right now. This is Dave calli
 Yes, sir.
 
 [02:35:26] Caller 8 (Dave):  
-And about your last rock thrower, I think in two thousand years there'll probably be twenty thousand bits and fragments of manuscripts that theologians will argue over that might have names like David Koresh and Heaven's Gate on them. So they might. There've been people handing out tracts since you know since thumped Gug on the head. I was raised a Baptist, and I like to tell people I used to be a Christian, but then I got and I had a life changing event happen right out there in Pahrump on what we used to call the Highway of Death, 160 between Pahrump and Las Vegas.
+And about your last rock thrower, I think in 2,000 years there'll probably be twenty thousand bits and fragments of manuscripts that theologians will argue over that might have names like David Koresh and Heaven's Gate on them. So they might. There've been people handing out tracts since you know since thumped Gug on the head. I was raised a Baptist, and I like to tell people I used to be a Christian, but then I got and I had a life changing event happen right out there in Pahrump on what we used to call the Highway of Death, 160 between Pahrump and Las Vegas.
 
 [02:36:12] Art Bell:  
 Four lanes now.

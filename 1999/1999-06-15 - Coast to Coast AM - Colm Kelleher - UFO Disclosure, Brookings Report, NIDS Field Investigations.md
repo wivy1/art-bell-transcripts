@@ -341,7 +341,7 @@ Yeah, we have nothing though to compare this to. In other words, your survey has
 That's right.
 
 [00:24:25] Art Bell:  
-What do you think if we did another survey like this in, say, another ten years, Doctor? Would you think these numbers would change?
+What do you think if we did another survey like this in, say, another 10 years, Doctor? Would you think these numbers would change?
 
 [00:24:34] Colm Kelleher:  
 It would be very interesting, actually, to do another survey down the road because you're right. This is a single data point, and we really need more data points, and that's really why we're trying to encourage other institutions to maybe take up the baton. We did- Bob Bigelow sponsored two surveys previously through the Roper Organization on extraordinary experiences.

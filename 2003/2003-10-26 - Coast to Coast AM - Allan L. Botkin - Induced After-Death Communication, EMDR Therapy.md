@@ -455,7 +455,7 @@ This is Moody in Claremont, California.
 Hey, this is a ham radio friend of mine. Hi, Moody.
 
 [00:37:19] Caller 7 (Moody):  
-First time caller, and thought I'd let you know that I have theories, but more than that, I wanted to talk about the goodness in people and how people came out here in Claremont we lost over fifty houses last night.
+First time caller, and thought I'd let you know that I have theories, but more than that, I wanted to talk about the goodness in people and how people came out here in Claremont we lost over 50 houses last night.
 
 [00:37:32] Art Bell:  
 I know you were right on the line. I think when I talked to you, you said you were twenty blocks from the fire.

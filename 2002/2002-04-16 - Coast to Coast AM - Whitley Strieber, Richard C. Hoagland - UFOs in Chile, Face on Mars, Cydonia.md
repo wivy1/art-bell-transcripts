@@ -716,7 +716,7 @@ Well, no. I mean, with technology and with science, we could turn it around.
 You think so?
 
 [00:50:45] Whitley Strieber:  
-In ten years, easily. And not only could we do that, the corporate world could make great profits doing it. I'll give you an example.
+In 10 years, easily. And not only could we do that, the corporate world could make great profits doing it. I'll give you an example.
 
 [00:50:54] Art Bell:  
 Well, then they ought to do it. I mean, we're almost out of time. Okay.
@@ -2273,7 +2273,7 @@ And they have the big car, the big mansion, the big everything.
 They drive me nuts.
 
 [02:36:12] Richard C. Hoagland:  
-This guy, he looked like someone who had stuck a pin into a souffle. He just kind of sank into himself because he thought he had this really neat scoop, but what he in fact had done was to confirm what we have strongly suspected, which is one of the very important reasons for the cover up, you know, by the owls, is what this duality, this double image, this hominid feline thing is trying to tell us about life on Mars and life on Earth and how we're involved, and it's not going to be the way that a lot of people expect it to come out, and they're not going to be happy. Now, a few months ago, Arthur Clarke, back to dear Arthur, did a satellite address to a university in Worcester, a Worcester Polytech, I think, and it was some anniversary. You know, he's doing a lot of these now because he can sit there in Sri Lanka in paradise and be anywhere in the world by satellite. It's really cool. He was talking about a timeline, and this was reported on `Space.com` and Yahoo and AOL and CNN and you know all Fox, all those places. Arthur C. Clarke projects a timeline for the next fifty years, and he had a projection, a prediction for the year 2032, I believe.
+This guy, he looked like someone who had stuck a pin into a souffle. He just kind of sank into himself because he thought he had this really neat scoop, but what he in fact had done was to confirm what we have strongly suspected, which is one of the very important reasons for the cover up, you know, by the owls, is what this duality, this double image, this hominid feline thing is trying to tell us about life on Mars and life on Earth and how we're involved, and it's not going to be the way that a lot of people expect it to come out, and they're not going to be happy. Now, a few months ago, Arthur Clarke, back to dear Arthur, did a satellite address to a university in Worcester, a Worcester Polytech, I think, and it was some anniversary. You know, he's doing a lot of these now because he can sit there in Sri Lanka in paradise and be anywhere in the world by satellite. It's really cool. He was talking about a timeline, and this was reported on `Space.com` and Yahoo and AOL and CNN and you know all Fox, all those places. Arthur C. Clarke projects a timeline for the next 50 years, and he had a projection, a prediction for the year 2032, I believe.
 
 [02:37:32] Art Bell:  
 Which was

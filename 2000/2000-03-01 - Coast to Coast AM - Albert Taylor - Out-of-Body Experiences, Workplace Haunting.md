@@ -712,7 +712,7 @@ late seventies, and yeah, late seventies.
 Well, if they were doing that then, then what do you think they're doing now?
 
 [00:53:45] Albert Taylor:  
-Oh, oh, Art, incredible things. Back when I was on the stealth program, we knew we were forty years into the future for anybody else, any other countries, countries to even develop the technology, and that was in the sense-
+Oh, oh, Art, incredible things. Back when I was on the stealth program, we knew we were 40 years into the future for anybody else, any other countries, countries to even develop the technology, and that was in the sense-
 
 [00:53:59] Art Bell:  
 Meaning what you were working on.

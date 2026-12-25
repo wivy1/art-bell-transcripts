@@ -332,7 +332,7 @@ Time.
 I know it's weird when we talk to our relatives stateside. We always have to look up at the clock and count ahead or backwards and figure out what time they're at. We've gotten quite a few calls from them at 3 or 4 in the morning, and they didn't realize what the time change was.
 
 [00:34:21] Art Bell:  
-Well, listen. I lived on the island of Okinawa for a little better than ten years, so I know what it's like to live on an island, but not an island as small as Guam. How many? How many people are on Guam?
+Well, listen. I lived on the island of Okinawa for a little better than 10 years, so I know what it's like to live on an island, but not an island as small as Guam. How many? How many people are on Guam?
 
 [00:34:33] Caller 6 (Annie):  
 About 150,000. That's pretty. A lot of them are military. There's both an air force base on the north point and the big navy base on the kind of mid to southern side of the island.

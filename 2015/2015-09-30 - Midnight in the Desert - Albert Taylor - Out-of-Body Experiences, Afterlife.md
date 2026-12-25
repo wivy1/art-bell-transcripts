@@ -23,7 +23,7 @@ All right, thank you for the wonderful introduction, and it's a pleasure to be w
 It has been how long?
 
 [00:08:22] Albert Taylor:  
-Almost nineteen years, I think, that we've been talking since 1996.
+Almost 19 years, I think, that we've been talking since 1996.
 
 [00:08:27] Art Bell:  
 I would say that'd be about right. Yeah.

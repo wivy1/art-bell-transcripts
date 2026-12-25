@@ -2041,7 +2041,7 @@ Hi, I am Sam from Calabasas, and I'll tell you. Let me tell you something really
 Yes,
 
 [01:59:34] Caller 37 (Sam):  
-Your phone will time out within four minutes of ringing. So
+Your phone will time out within 4 minutes of ringing. So
 
 [01:59:37] Art Bell:  
 I know.

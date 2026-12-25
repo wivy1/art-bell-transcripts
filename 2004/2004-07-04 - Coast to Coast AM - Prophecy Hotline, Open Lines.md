@@ -1471,13 +1471,13 @@ Okay,
 But, but, go ahead.
 
 [01:37:03] Caller 20:  
-Okay, well, okay, so there's seven years left, right? So I thought, well, how many minutes are in six thousand years? So I did a calculation. I came up with this huge number. I took 24.
+Okay, well, okay, so there's seven years left, right? So I thought, well, how many minutes are in 6,000 years? So I did a calculation. I came up with this huge number. I took 24.
 
 [01:37:12] Art Bell:  
 Now, you could never get that on a license plate.
 
 [01:37:14] Caller 20:  
-Huh? Oh, absolutely not. No, I mean, it's just amazing how God works. He like gives you all this information in like a millisecond, and then you know you've got to sit there and try to figure it out, you know. So there was like six thousand years. Okay, so you take 24 hours in a day, times 60 minutes in an hour, times 365 days in a year, times 6,000, and you get this huge number. Then you take and find out how many minutes are in seven years, okay? Because the days is a thousand years of the Lord.
+Huh? Oh, absolutely not. No, I mean, it's just amazing how God works. He like gives you all this information in like a millisecond, and then you know you've got to sit there and try to figure it out, you know. So there was like 6,000 years. Okay, so you take 24 hours in a day, times 60 minutes in an hour, times 365 days in a year, times 6,000, and you get this huge number. Then you take and find out how many minutes are in seven years, okay? Because the days is a thousand years of the Lord.
 
 [01:37:45] Art Bell:  
 Where are we headed with all of this? The twelve.
@@ -3049,7 +3049,7 @@ Yes, most assuredly. You had a show on several weeks back. I tried to call in bu
 Oh yes.
 
 [02:50:05] Caller 46 (Carl):  
-We will go the way of the woolly mammoths and the dinosaurs before them. We will pass out with the lack of oxygen in 20 seconds. And our bodies will be flash frozen, rock solid, within two minutes. At least, it will be a quick death for those that are left behind. And I say left behind because there are certain ships on the way to pick up survivors that will survive these events, and we will be brought back and replant the Earth when it's all when it recovers. If the major cycle comes, it will take 35 plus million years for the Earth to recover enough to support life again. Those cycles happen only ever so many millions of years.
+We will go the way of the woolly mammoths and the dinosaurs before them. We will pass out with the lack of oxygen in 20 seconds. And our bodies will be flash frozen, rock solid, within 2 minutes. At least, it will be a quick death for those that are left behind. And I say left behind because there are certain ships on the way to pick up survivors that will survive these events, and we will be brought back and replant the Earth when it's all when it recovers. If the major cycle comes, it will take 35 plus million years for the Earth to recover enough to support life again. Those cycles happen only ever so many millions of years.
 
 [02:50:50] Art Bell:  
 Well, we're out of time on this program, and I don't know how it could possibly get any worse than what you have just described. It's just as well. I guess we've got to go.

@@ -815,7 +815,7 @@ That's right.
 They deny it now. So many things put up on the shelf and just sort of registered as well. We can't figure it out. Don't know what it is. Doesn't fit into our paradigm. So out, out you go.
 
 [01:34:48] Brad Steiger:  
-Out it goes. It never existed. Well, again with the giants, I started collecting this material in the '60s, and I'm sitting here now. I have at least ten pages, single spaced, of where gigantic skeletons, skeletons of giants, have been found. Which of course would not make good radio to sit and read it. But again, I'm just continually, and I know you raised it before. Why don't we know more about these?
+Out it goes. It never existed. Well, again with the giants, I started collecting this material in the '60s, and I'm sitting here now. I have at least 10 pages, single spaced, of where gigantic skeletons, skeletons of giants, have been found. Which of course would not make good radio to sit and read it. But again, I'm just continually, and I know you raised it before. Why don't we know more about these?
 
 [01:35:21] Art Bell:  
 Well, yeah, wouldn't there, for example, no matter how it came down, wouldn't there, for example, have been probably some period of time where giants met what is now or was a relative of modern man? In other words, where both existed at the same time.

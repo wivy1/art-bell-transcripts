@@ -179,7 +179,7 @@ Yeah, and I hope I'm wrong.
 Now I hope you're wrong too. But based on how long, if you know, my memory's getting older as I am, or a little weaker as I get older. I don't know, but you've been making psychic predictions now on this program for how many years?
 
 [00:17:54] Evelyn Paglini:  
-It's going to be eleven years.
+It's going to be 11 years.
 
 [00:17:56] Art Bell:  
 Eleven years. That's an awful lot of predictions that have come true. Do you? Is there anything else looking ahead that you see? Well, you see the economy. I guess we all see the economy, and you hit the fires. Unfortunately, and
@@ -644,7 +644,7 @@ You've been doing it since when?
 Oh God!
 
 [00:49:10] Barbara McBeath:  
-At least ten years that we've been together.
+At least 10 years that we've been together.
 
 [00:49:13] Brendan Cook:  
 Yeah.
@@ -1385,7 +1385,7 @@ Well, in the case of Deer Lodge, they actually contacted us, so that wasn't a pr
 No kidding.
 
 [01:25:36] Brendan Cook:  
-Yeah, yeah. The guy had actually said that he had reports and wanted to find somebody willing to spend a night there to check it out. In the case of Rawlins, we probably had almost a hundred emails over the years from different people, and it was just enough that I contacted the director and Barbara contacted the director with these emails and said, "These are the reports we're getting. Have you heard anything like this? And if so, would you be willing to let us check it out?"
+Yeah, yeah. The guy had actually said that he had reports and wanted to find somebody willing to spend a night there to check it out. In the case of Rawlins, we probably had almost 100 emails over the years from different people, and it was just enough that I contacted the director and Barbara contacted the director with these emails and said, "These are the reports we're getting. Have you heard anything like this? And if so, would you be willing to let us check it out?"
 
 [01:26:03] Barbara McBeath:  
 And some of the people that work there have had experiences, so you know they. If that's the case, they're usually willing to have us come in.
@@ -2200,7 +2200,7 @@ Ten years.
 Ten years.
 
 [02:05:58] Brendan Cook:  
-No, well, almost ten years. '98 is what.
+No, well, almost 10 years. '98 is what.
 
 [02:06:01] Art Bell:  
 I'm sure that you have people calling and volunteering and wanting to be part of the group all the time. How do you handle that?

@@ -1066,7 +1066,7 @@ Yeah, we do. Yeah, I, you know, personally, I just I've done research and I have
 Yes?
 
 [01:40:08] John Cogan:  
-And yeah, it's bad. And I noticed that Alaska has experienced thirty years of warming, and it's alarming. In South Alaska, around Soldatna, there's a tremendous infestation of spruce beetles that have killed all the trees.
+And yeah, it's bad. And I noticed that Alaska has experienced 30 years of warming, and it's alarming. In South Alaska, around Soldatna, there's a tremendous infestation of spruce beetles that have killed all the trees.
 
 [01:40:24] Art Bell:  
 Well, tundra is melting.

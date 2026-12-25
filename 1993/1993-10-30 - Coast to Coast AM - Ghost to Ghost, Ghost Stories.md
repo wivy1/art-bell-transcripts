@@ -2210,7 +2210,7 @@ Yes, the clock really told us that she had died.
 Thank you. Have a good morning. Coincidence? Maybe. All of these stories, coincidence? Not likely. What do you conclude? Wildcard line three, you're on the air.
 
 [02:39:09] Caller 37 (Pat Fitzpatrick):  
-Oh, this is a true story. This is Pat Fitzpatrick from Silver Springs, Nevada. This is a true story about an Irish and a British ghost, and about whom a poem was written by William Butler Yeats called "The Ghost of Roger Casement." In it, Casement was executed by the British and the Irish government since they became independent. Wanted his body every year, they asked for his body, and finally they got the body back thirty years later when a Labour government came to power, but one of Casement's last wishes was, "Do not let my body rest in this place." But which is England?
+Oh, this is a true story. This is Pat Fitzpatrick from Silver Springs, Nevada. This is a true story about an Irish and a British ghost, and about whom a poem was written by William Butler Yeats called "The Ghost of Roger Casement." In it, Casement was executed by the British and the Irish government since they became independent. Wanted his body every year, they asked for his body, and finally they got the body back 30 years later when a Labour government came to power, but one of Casement's last wishes was, "Do not let my body rest in this place." But which is England?
 
 [02:39:53] Art Bell:  
 Yes.

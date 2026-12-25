@@ -1504,7 +1504,7 @@ Right, sure, but I agree with you, and it's honest of you to acknowledge it, but
 How?
 
 [02:36:56] Stephan A. Schwartz:  
-Well, you know, imagine that we would put into hydrogen fuel cells the money we're going to put into missile defense. Just imagine what that would look like. We'd all be in within ten years. We'd all be driving. I don't know. We'd be driving some kind of super fuel cell thing, and Mercedes would be making their version, and Toyota would be making their version, and it would have the same kind of characteristics that they always have. We're not. The future is not a position of scarcity, and that's the whole thing. We always have fear, and that's the way it gets defeated is that people think of it as scarcity. There's no reason that there has to be scarcity.
+Well, you know, imagine that we would put into hydrogen fuel cells the money we're going to put into missile defense. Just imagine what that would look like. We'd all be in within 10 years. We'd all be driving. I don't know. We'd be driving some kind of super fuel cell thing, and Mercedes would be making their version, and Toyota would be making their version, and it would have the same kind of characteristics that they always have. We're not. The future is not a position of scarcity, and that's the whole thing. We always have fear, and that's the way it gets defeated is that people think of it as scarcity. There's no reason that there has to be scarcity.
 
 [02:37:35] Art Bell:  
 That's right. No, I that's the answer, exact answer that I wanted. Everybody fears that the kind of thing you're saying means all the fun goes out of life.
@@ -1630,7 +1630,7 @@ I think you're going to see an incorporation of the thing about remote viewing i
 Yes,
 
 [02:48:49] Stephan A. Schwartz:  
-And I think you're going to see increasingly adaptations of remote viewing within the next ten to fifteen years. I mean, the very fact that you have as much programming about remote viewing as you do, and that people clearly are interested in it, shows you that there is a change occurring in the collective. What we started with at the beginning of this, there is a shift that is going on. I mean, when we started doing remote viewing research, when I first got into it, which is back in the late '60s, early '70s, I mean, there were like five people you could talk to about this. You know, now you've got so many people. You crashed my website, so, is a shift that is taking place. It's not necessarily going to look like the psychic, you know, woo-woo kind of psyche.
+And I think you're going to see increasingly adaptations of remote viewing within the next 10 to 15 years. I mean, the very fact that you have as much programming about remote viewing as you do, and that people clearly are interested in it, shows you that there is a change occurring in the collective. What we started with at the beginning of this, there is a shift that is going on. I mean, when we started doing remote viewing research, when I first got into it, which is back in the late '60s, early '70s, I mean, there were like five people you could talk to about this. You know, now you've got so many people. You crashed my website, so, is a shift that is taking place. It's not necessarily going to look like the psychic, you know, woo-woo kind of psyche.
 
 [02:49:40] Art Bell:  
 Sure.

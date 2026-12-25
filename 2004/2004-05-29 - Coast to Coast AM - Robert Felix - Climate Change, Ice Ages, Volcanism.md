@@ -1094,13 +1094,13 @@ Okay, and if you could, if you ever watched a top as it spins, you've noticed th
 Right.
 
 [01:43:38] Robert Felix:  
-If you could look at the Earth from space, you'd see that just like a spinning top, the Earth's axis of rotation tilts, and the Earth's axis of rotation constantly moves in a circle, just like that top does. And that circular movement, that's what's called precession, and it takes about 23,000 years to make that full circle. So, if you could stick a put a long stick through our axis of rotation, long enough to reach into the heavens, you'd see that stick right now would point towards the star Polaris, and that's why it's called a pole star because the north pole points toward it. But twelve thousand years from now, it'll point toward a different star. It'll point toward Vega, and twenty-three thousand years from now, it'll point toward Polaris again. Well, that's precession, and that ice ages match that cycle. Increases in volcanic activity match that cycle. Increases in flood activity match that cycle, and I that is that precession is what I believe is causing these earthly changes, and that's why we're seeing the increase in volcanic activity.
+If you could look at the Earth from space, you'd see that just like a spinning top, the Earth's axis of rotation tilts, and the Earth's axis of rotation constantly moves in a circle, just like that top does. And that circular movement, that's what's called precession, and it takes about 23,000 years to make that full circle. So, if you could stick a put a long stick through our axis of rotation, long enough to reach into the heavens, you'd see that stick right now would point towards the star Polaris, and that's why it's called a pole star because the north pole points toward it. But 12,000 years from now, it'll point toward a different star. It'll point toward Vega, and twenty-three thousand years from now, it'll point toward Polaris again. Well, that's precession, and that ice ages match that cycle. Increases in volcanic activity match that cycle. Increases in flood activity match that cycle, and I that is that precession is what I believe is causing these earthly changes, and that's why we're seeing the increase in volcanic activity.
 
 [01:44:53] Art Bell:  
 That's fascinating. So the precession in the amount of tilt there is in the Earth. That's what we're saying, right?
 
 [01:45:02] Robert Felix:  
-No, the tilt. No, this is just that the entire axis of rotation makes a full circle every twenty three thousand years.
+No, the tilt. No, this is just that the entire axis of rotation makes a full circle every 23,000 years.
 
 [01:45:09] Art Bell:  
 Well, in effect, though, the tilt is changing a little bit.
@@ -1559,7 +1559,7 @@ So back in the early 1990s, Tuvalu was worried about rising sea levels and the f
 But actually, Robert, there were some islands that had to evacuate, right?
 
 [02:17:56] Robert Felix:  
-Well, because of storm surges, yes. But in Tuvalu, they assigned the job to their to the official meteorological agency of Tuvalu to measure sea levels, and during the next ten years, sea levels declined by two and a half inches. That is a huge decline. But we're not hearing about it. That was published in-
+Well, because of storm surges, yes. But in Tuvalu, they assigned the job to their to the official meteorological agency of Tuvalu to measure sea levels, and during the next 10 years, sea levels declined by two and a half inches. That is a huge decline. But we're not hearing about it. That was published in-
 
 [02:18:18] Art Bell:  
 No, here is another case of we're not hearing about it. No, we're not. I mean, obviously, I shouldn't say obviously because I don't understand how these measurements could be beyond dispute. I mean, either the ocean levels are rising or they're falling.
@@ -2135,7 +2135,7 @@ So I've seen both extremes, and I kind of think that we live in an area south of
 Man, we can just go on and on describing the record weather, no joke and no joke. What's going on across the whole middle part of the country so far this year has been incredibly violent, incredibly violent. In fact, earlier tonight I switched the radio on and there was so much static on the radio that it was just like a lost cause. I mean, lightning strikes by the gazillions, and I looked at the lightning map, and the whole north central part of the United States is on fire with large cell thunderstorms-really serious weather. But you know something, Robert? We're not supposed to, as mortals, we're not supposed to really notice any weather cycles at all. The traditional teaching is in America and around the world that these events take place over much larger spans than we would ever notice anything occurring at all. It's ridiculous-thousands and thousands of years. That's the traditional teaching, right, Robert?
 
 [02:47:06] Robert Felix:  
-That is the traditional teaching, and it is totally wrong. These ice ages begin. There was an ice age-one of the ones that I could talk about is at the end Eemian. The Eemian was a period of warmth that lasted about 11,500 years. That was very similar today, slightly warmer than today, and that ended 150,000, 115,000 years ago, and it ended in less than ten years. The temper, the climate went from temperatures warmer than today to full-fledged glacial severity in less than ten years.
+That is the traditional teaching, and it is totally wrong. These ice ages begin. There was an ice age-one of the ones that I could talk about is at the end Eemian. The Eemian was a period of warmth that lasted about 11,500 years. That was very similar today, slightly warmer than today, and that ended 150,000, 115,000 years ago, and it ended in less than 10 years. The temper, the climate went from temperatures warmer than today to full-fledged glacial severity in less than 10 years.
 
 [02:47:44] Art Bell:  
 Then just look what happened to our school textbooks. I mean, what happened? How come? And I mean, it has not changed. The school textbooks still say the same thing, right?

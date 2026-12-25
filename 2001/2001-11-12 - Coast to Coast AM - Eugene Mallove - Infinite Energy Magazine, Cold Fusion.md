@@ -2332,7 +2332,7 @@ Yes. Good morning.
 Yes, sir.
 
 [03:43:35] Caller 29 (Michael):  
-What is phenomenal this is more or less a comment, more than anything else. Although I've researched quite a bit with the cold fusion, and there does seem to be some medium there. And what is baffling to me that there is no project Manhattan style to research any of this at all. And we're going to need to get off our behinds within the next fifty years. Do some real scientific head banging to get to the bottom of some of these theories. And well, we do
+What is phenomenal this is more or less a comment, more than anything else. Although I've researched quite a bit with the cold fusion, and there does seem to be some medium there. And what is baffling to me that there is no project Manhattan style to research any of this at all. And we're going to need to get off our behinds within the next 50 years. Do some real scientific head banging to get to the bottom of some of these theories. And well, we do
 
 [03:44:10] Eugene Mallove:  
 Need heads to roll. I'd say that.

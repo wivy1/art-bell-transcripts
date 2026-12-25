@@ -1190,7 +1190,7 @@ Depending upon your perception. Well, should I say it would be that the star pat
 It would be easier if you just told me, and I'd understand more. Millions of people who are suffering and homeless and everything else would have probably something else to hang on to.
 
 [02:17:39] Robert Ghost Wolf:  
-I'll say this much: it's already alive in you, and that consciousness will be here within ten years. This is not a prophecy of doom; it's a prophecy of how and what will transpire as we get to that point.
+I'll say this much: it's already alive in you, and that consciousness will be here within 10 years. This is not a prophecy of doom; it's a prophecy of how and what will transpire as we get to that point.
 
 [02:17:53] Art Bell:  
 Okay.

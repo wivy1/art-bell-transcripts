@@ -2384,7 +2384,7 @@ Yeah. I think I have some insight on that.
 Do you now?
 
 [02:51:44] Caller 4:  
-Yeah. I worked at a rendering plant for let's say ten years. Do you know what a rendering plant is?
+Yeah. I worked at a rendering plant for let's say 10 years. Do you know what a rendering plant is?
 
 [02:51:50] Art Bell:  
 Yes, I do.

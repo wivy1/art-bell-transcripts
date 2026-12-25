@@ -1289,7 +1289,7 @@ And we were having our centennial celebration for the university, and to celebra
 Right.
 
 [01:30:17] Caller 1:  
-And he confirmed to us in very blunt, direct terms, and a rather stern voice in his motivational speech, that the plans to go to Mars, the manned mission to Mars, are already underway. The project's already been started, and he said that they plan on being there in ten years.
+And he confirmed to us in very blunt, direct terms, and a rather stern voice in his motivational speech, that the plans to go to Mars, the manned mission to Mars, are already underway. The project's already been started, and he said that they plan on being there in 10 years.
 
 [01:30:35] Art Bell:  
 Boy, I hope so. I, you know, I hope you're right. I hope there is an announcement of a manned mission to Mars. There's nothing much in this world, I would rather see than that. It would be sort of a, I think it would restart our nation for our president to come on and say that we're going to do that. That that you know that we can walk and chew gum at the same time. That we can still have social programs and yet have enough money to explore. You know, I don't want that explorer in us to die, and it's kind of limping around right now.

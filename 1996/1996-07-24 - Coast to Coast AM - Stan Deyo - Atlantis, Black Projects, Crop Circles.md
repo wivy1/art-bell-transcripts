@@ -1075,7 +1075,7 @@ Yes, they came from the south, from the Roaring Forties, down at the fortieth pa
 Agreed.
 
 [01:23:19] Caller 14 (Jan):  
-Yes, the the waves hit the south end of Tahiti, and a little five a little girl was killed. Five year old girl was killed when a wall fell on her, in one of the southern coast of Tahiti, and a twenty year old French fellow who was here on vacation visiting his father. He was a student from Nancy, France. He was swept away. He took off to go explore the big waves on his boogie board, and was never seen again. And a lot of with several people, about a hundred homes were damaged in Tahiti, on the island of Moorea, where I live. The we have a hundred homes on the southern coast that were destroyed.
+Yes, the the waves hit the south end of Tahiti, and a little five a little girl was killed. Five year old girl was killed when a wall fell on her, in one of the southern coast of Tahiti, and a twenty year old French fellow who was here on vacation visiting his father. He was a student from Nancy, France. He was swept away. He took off to go explore the big waves on his boogie board, and was never seen again. And a lot of with several people, about 100 homes were damaged in Tahiti, on the island of Moorea, where I live. The we have 100 homes on the southern coast that were destroyed.
 
 [01:24:02] Art Bell:  
 Wow!
@@ -1542,7 +1542,7 @@ All right. Well, now I called after that. I called the various government organi
 That's a big variation. Well,
 
 [01:47:11] Stan Deyo:  
-It is, but it's localized. It's not across the whole planet. It's just localized magnetic storms, and they are a nuisance, and they can cause plane wrecks and all kinds of stuff. If we do have the kind of behavior in the sun that that I suspect personally is going to happen shortly, look, we'll have we'll have a number of things happen, but I'm sure that it will affect our magnetic field to the point that we could see an axis shift. And I say soon, say in the next ten years, maybe less.
+It is, but it's localized. It's not across the whole planet. It's just localized magnetic storms, and they are a nuisance, and they can cause plane wrecks and all kinds of stuff. If we do have the kind of behavior in the sun that that I suspect personally is going to happen shortly, look, we'll have we'll have a number of things happen, but I'm sure that it will affect our magnetic field to the point that we could see an axis shift. And I say soon, say in the next 10 years, maybe less.
 
 [01:47:36] Art Bell:  
 All right, we we seem to be globetrotting, so let's go to Anchorage, Alaska, way up north. You're on the air, sir,

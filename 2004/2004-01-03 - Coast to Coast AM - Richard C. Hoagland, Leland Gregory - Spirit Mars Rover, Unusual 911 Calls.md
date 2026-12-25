@@ -26,7 +26,7 @@ This spacecraft autonomously, totally on its own, because of the speed of light 
 Yeah. Yeah.
 
 [00:04:23] Richard C. Hoagland:  
-And in those six minutes from entry, when the heat shield of this little lander hit the atmosphere and boiled up to the surface temperature of the sun, through parachute deployments, through airbags, through bolt cutters, through retro rockets, and then airbag bouncing on the surface and rolling to a stop. They they actually made it a whole damn thing work tonight.
+And in those 6 minutes from entry, when the heat shield of this little lander hit the atmosphere and boiled up to the surface temperature of the sun, through parachute deployments, through airbags, through bolt cutters, through retro rockets, and then airbag bouncing on the surface and rolling to a stop. They they actually made it a whole damn thing work tonight.
 
 [00:04:48] Art Bell:  
 Oh yeah.

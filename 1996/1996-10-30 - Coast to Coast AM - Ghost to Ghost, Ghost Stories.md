@@ -3492,7 +3492,7 @@ You mean right before her eyes?
 [02:52:16] Caller 39 (Marcy):  
 Right.
 
-And later on she found out that the woman had had a priest come in. She she never babysat for them again. She told them she's never going to babysit again. A priest had come into the house and blessed the house. Tried to rid it of the evil spirit, and there was a Ouija board involved. The woman threw it out the door, but eventually the house became abandoned and no one had lived in it for, I would say, about ten years.
+And later on she found out that the woman had had a priest come in. She she never babysat for them again. She told them she's never going to babysit again. A priest had come into the house and blessed the house. Tried to rid it of the evil spirit, and there was a Ouija board involved. The woman threw it out the door, but eventually the house became abandoned and no one had lived in it for, I would say, about 10 years.
 
 [02:52:43] Art Bell:  
 Story of the babysitter. All right, thank you, dear. From Juneau, Alaska. That's the capital, by the way, of Alaska. You can only get to it by air or water. Did you know that about Juneau and Alaska? I'm Art Bell, and this is CBC.

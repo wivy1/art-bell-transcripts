@@ -1574,7 +1574,7 @@ Well, okay. I wanted to thank your guest first of all because he's the first one
 Right
 
 [02:34:33] Caller 12:  
-Now, one thing that he has not done, though, and I've never again heard anyone discuss this, is what about the use of colloquialisms in the Bible and in other things? I mean, we have these phrases that are just-it's a-it's a coined expression that we just use in a generic fashion, and today it makes sense. Where it won't make sense a hundred or a thousand years from now, like you know, we called on the, on the, I'll just, on the television show M\*A\*S\*H. Frank Burns was called Ferret Face. That doesn't mean he was a six-foot-tall walking ferret. That just means that he had a very strange-looking face.
+Now, one thing that he has not done, though, and I've never again heard anyone discuss this, is what about the use of colloquialisms in the Bible and in other things? I mean, we have these phrases that are just-it's a-it's a coined expression that we just use in a generic fashion, and today it makes sense. Where it won't make sense 100 or 1,000 years from now, like you know, we called on the, on the, I'll just, on the television show M\*A\*S\*H. Frank Burns was called Ferret Face. That doesn't mean he was a six-foot-tall walking ferret. That just means that he had a very strange-looking face.
 
 [02:35:05] Art Bell:  
 It's a good point.

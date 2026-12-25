@@ -669,7 +669,7 @@ Yeah.
 As long as nobody's surviving, all bets are off.
 
 [01:16:17] Art Bell:  
-All right. Good. Hold it right there. Good long break, seven minutes, and we'll be back. My guest, I am honored to have with me, Dr. Neil deGrasse Tyson. You're listening to Midnight in the Desert.
+All right. Good. Hold it right there. Good long break, 7 minutes, and we'll be back. My guest, I am honored to have with me, Dr. Neil deGrasse Tyson. You're listening to Midnight in the Desert.
 
 [01:16:36] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.

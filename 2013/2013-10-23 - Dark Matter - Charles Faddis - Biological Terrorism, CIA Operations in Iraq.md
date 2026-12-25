@@ -287,7 +287,7 @@ Yeah, the you know if you're really recruiting a guy, if you're really recruitin
 Of course, it's a cold business. And I guess you were pretty good at it. You did this how long? I mean, more or less in the CIA, how long?
 
 [00:53:43] Charles Faddis:  
-Well, I did that the entire time I was in, and I was down. I was overseas almost the whole time I was in CIA. So that's you know roughly twenty years of doing that.
+Well, I did that the entire time I was in, and I was down. I was overseas almost the whole time I was in CIA. So that's you know roughly 20 years of doing that.
 
 [00:53:54] Art Bell:  
 Were you ever close to apprehended? Because it's not good to get caught if you're in the CIA. Really in the CIA, it's very bad.

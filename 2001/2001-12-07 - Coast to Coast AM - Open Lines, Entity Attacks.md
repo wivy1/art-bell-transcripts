@@ -2926,7 +2926,7 @@ Yes.
 And yes, oh yes, yes.
 
 [02:22:44] Caller 27 (Jason):  
-Well, anyways, in the this week's episode of the new Star Trek Enterprise show, the Enterprise came across a alien vessel that was on its way to a protostar. That the people that were on the vessel were going to this protostar because they believed that once every eleven years off a neutron blast that represented the beginning of the universe.
+Well, anyways, in the this week's episode of the new Star Trek Enterprise show, the Enterprise came across a alien vessel that was on its way to a protostar. That the people that were on the vessel were going to this protostar because they believed that once every 11 years off a neutron blast that represented the beginning of the universe.
 
 [02:23:23] Art Bell:  
 Right.

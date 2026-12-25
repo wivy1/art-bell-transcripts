@@ -500,7 +500,7 @@ Well, the point is this: Atlantis is a word that we've used to describe sort of 
 You know, I think you're probably right,
 
 [00:57:45] Boris Said:  
-But the point is that that nobody I've ever talked to, who's been a tourist, who's gone around Egypt, normal, intelligent people, capable of earning enough money to go to Egypt on holiday, and they go through all the tombs of the left bank, and they go through all the tombs on the Giza Plateau, and then they go to the pyramid. Not anybody that I've ever talked to in ten years of working over there has ever said to me, "Gee, this feels like a tomb." Everybody comes out and says the one thing we're sure it's not is a tomb.
+But the point is that that nobody I've ever talked to, who's been a tourist, who's gone around Egypt, normal, intelligent people, capable of earning enough money to go to Egypt on holiday, and they go through all the tombs of the left bank, and they go through all the tombs on the Giza Plateau, and then they go to the pyramid. Not anybody that I've ever talked to in 10 years of working over there has ever said to me, "Gee, this feels like a tomb." Everybody comes out and says the one thing we're sure it's not is a tomb.
 
 [00:58:13] Art Bell:  
 Yeah, I agree.
@@ -1163,7 +1163,7 @@ And Zahi Hawass is going to say that's a lot of nonsense, that we've dug up, you
 And we've got, as a matter of fact, he's got further proof in the burial ground of those who built it. You know, I was there
 
 [02:09:43] Boris Said:  
-Twenty thousand workers. That's let's say that conservatively that's fifteen thousand loads of bread a day.
+20,000 workers. That's let's say that conservatively that's fifteen thousand loads of bread a day.
 
 [02:09:51] Art Bell:  
 Yeah, yeah, but you know, even Zahi will admit, workers or not, he doesn't have a clue how they were how the stones were actually moved. He showed how they could be split.

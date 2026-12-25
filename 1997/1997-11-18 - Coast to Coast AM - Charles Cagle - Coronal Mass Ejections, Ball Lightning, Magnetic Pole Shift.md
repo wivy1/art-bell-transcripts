@@ -776,7 +776,7 @@ Okay, the first thing that you would know what we're going to do is we're going 
 Okay.
 
 [01:02:32] Charles Cagle:  
-In other words, what we see going on the sun goes through a pole reversal every eleven years.
+In other words, what we see going on the sun goes through a pole reversal every 11 years.
 
 [01:02:36] Art Bell:  
 Right.

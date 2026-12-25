@@ -1115,7 +1115,7 @@ And the question I have tonight is, what information do you have about an underg
 All right. Underground bases in general, too.
 
 [01:48:22] Michael Lindemann:  
-Okay. I don't know specifically about the base you're referring to, but what I do know is that there are underground bases littering the landscape. There are many, many underground bases. They have been built over a period of more than fifty years. They were begun under a program known as the Continuity of Government Program. They have continued to this day. The level of sophistication is unexpectedly high. The level, the size, the number, the cost, and everything else about underground base construction in this country is literally off the scale in terms of the general black budget and the general, you know, public expectations.
+Okay. I don't know specifically about the base you're referring to, but what I do know is that there are underground bases littering the landscape. There are many, many underground bases. They have been built over a period of more than 50 years. They were begun under a program known as the Continuity of Government Program. They have continued to this day. The level of sophistication is unexpectedly high. The level, the size, the number, the cost, and everything else about underground base construction in this country is literally off the scale in terms of the general black budget and the general, you know, public expectations.
 
 Now we go the next step and we say, as many people do allege, aliens are in some of these underground bases. Hideous, grotesque experiments are conducted in these underground bases. I know nothing about that. My personal opinion is I tend to doubt it. But the existence of the bases themselves, there is no doubt whatsoever.
 

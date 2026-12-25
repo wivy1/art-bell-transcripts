@@ -429,7 +429,7 @@ Well, I'd agree with you. Especially the joke here, if you will, is he's done it
 How did he lose his arm, Michael?
 
 [00:47:06] Michael Horn:  
-Well, okay. He was told ten years before he was going to lose it by the Plejaren that he would lose his arm. There was nothing they could do about it, and it was just one of those things that was going to happen. He should prepare himself for it. So, in the myriad of occupations he's had in various places throughout Europe and the Middle East, he was a bus driver in Turkey, on a narrow street, and he had his arm hanging out the window.
+Well, okay. He was told 10 years before he was going to lose it by the Plejaren that he would lose his arm. There was nothing they could do about it, and it was just one of those things that was going to happen. He should prepare himself for it. So, in the myriad of occupations he's had in various places throughout Europe and the Middle East, he was a bus driver in Turkey, on a narrow street, and he had his arm hanging out the window.
 
 [00:47:27] Art Bell:  
 And you know, that would do it.

@@ -185,7 +185,7 @@ Alright, break some of that in English for me. I got the last part of it, but th
 Okay. You see, Bernard is also seem to be suggesting that very exotic polymers that are now available commercially. What are polymers? Well, plastics. Okay. Plastics with unusual properties. Plastics that might elongate into long fibers when dropped out of aircraft at altitude or sprayed at altitude, drifting on the wind, that would or could evaporate within hours at ground level. Okay, now he's saying that. Why would you do this? Well, because the polymers are capable of absorbing microwaves. This is the inventor of HAARP talking. He is obviously talking about spraying polymers out of high-flying jet aircraft to absorb microwaves from the HAARP transmitter up in Gakona, Alaska. Interestingly, a lot of these cloud formations do align in characteristic Tesla or HAARP grid-like formations. Could this be a weather modification experiment? Eastlund seems to think so. The U.S. Air Force has come out with a report stating that they intend to own the weather within 30 years using HAARP and aerial seeding.
 
 [00:26:21] Art Bell:  
-What? Now, the Air Force has said they intend own the weather within ten years.
+What? Now, the Air Force has said they intend own the weather within 10 years.
 
 [00:26:31] William Thomas:  
 Oh yeah,

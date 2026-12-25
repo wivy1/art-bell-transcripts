@@ -98,7 +98,7 @@ Exactly. All right. You know, there's a lot of communicators out there who have 
 How about you personally? When you hear this news, if this news were to become 100% (they really are there), how would you greet that? I mean-
 
 [00:19:39] Douglas Mulhall:  
-Well, you know, when Einstein was asked if he were told that the world was ending in an hour, what would you do? He said, "I would spend the first 55 minutes thinking about it, and then five minutes doing something about it."
+Well, you know, when Einstein was asked if he were told that the world was ending in an hour, what would you do? He said, "I would spend the first 55 minutes thinking about it, and then 5 minutes doing something about it."
 
 [00:19:50] Art Bell:  
 Yeah,
@@ -329,7 +329,7 @@ Oh, I know, I know, I know.
 Yeah, and so yes, you're absolutely correct, and it is the number one challenge. On the other hand, there are private sector groups out there in the medical device industry, in the biotech industry, that want to pick this up, that are picking it up, and that are moving forward with it. And then, big pharma is reluctantly coming on board, and remember that actually there's a lot of like here, for example, in this tiny little town that I'm living in is the world headquarters of Sandoz and Hexal, and they're the large one of the world's largest generic drug companies. So their job is to actually provide generic drugs as cheaply as possible to people.
 
 [00:44:39] Art Bell:  
-Okay, but you know, in a way, Douglas, I'm sorry, you're kind of in dreamland here, in my opinion, because everything is determined by supply and demand. Example: if something is really in demand, let's say you have a terrible disease, let's say you've got AIDS, for example, and there becomes a new drug that is really effective in you living with, or even you know somehow getting rid of AIDS, and then some CEO somewhere raises the price by 5,000%. Supply and demand, Douglas. If the demand is sufficient, there will be people who, even though hating it and hating them, will pay the money, stay alive, right? If there becomes a nano drug, or a nano whatever you want to call it that allows people to live for an extra fifty years, what do you imagine the demand for that would be?
+Okay, but you know, in a way, Douglas, I'm sorry, you're kind of in dreamland here, in my opinion, because everything is determined by supply and demand. Example: if something is really in demand, let's say you have a terrible disease, let's say you've got AIDS, for example, and there becomes a new drug that is really effective in you living with, or even you know somehow getting rid of AIDS, and then some CEO somewhere raises the price by 5,000%. Supply and demand, Douglas. If the demand is sufficient, there will be people who, even though hating it and hating them, will pay the money, stay alive, right? If there becomes a nano drug, or a nano whatever you want to call it that allows people to live for an extra 50 years, what do you imagine the demand for that would be?
 
 [00:45:39] Douglas Mulhall:  
 Absolutely correct, and I think the example that you're referring to is what happened, the scandal that occurred recently.
@@ -497,7 +497,7 @@ Exactly. Think Edward Teller.
 Yeah, sure. The whole atmosphere could have gone up in a chain reaction. They weren't sure.
 
 [00:58:43] Douglas Mulhall:  
-Yeah, and that you know, 10 years ago on this show, you and I talked about the article that was written by Bill Joy, called "Why the Future Doesn't Need Us." And at the time, it was the most published article in the history of humanity. It went like wildfire through the internet. And Bill basically said exactly that. He said there are some technologies we just shouldn't simply go there. But I think that Bill has come to the inevitable conclusion that we're going to go there anyways. So Bill Joy's article still stands out there as an iconic example of where we're going. And in the ensuing ten years, I have yet to see a better piece than what he wrote. All of the, you know, everyone, Kurzweil, Rothblatt, everyone who very, very smart people. I haven't seen an evolution beyond that would in any way contradict what Joy said in that article.
+Yeah, and that you know, 10 years ago on this show, you and I talked about the article that was written by Bill Joy, called "Why the Future Doesn't Need Us." And at the time, it was the most published article in the history of humanity. It went like wildfire through the internet. And Bill basically said exactly that. He said there are some technologies we just shouldn't simply go there. But I think that Bill has come to the inevitable conclusion that we're going to go there anyways. So Bill Joy's article still stands out there as an iconic example of where we're going. And in the ensuing 10 years, I have yet to see a better piece than what he wrote. All of the, you know, everyone, Kurzweil, Rothblatt, everyone who very, very smart people. I haven't seen an evolution beyond that would in any way contradict what Joy said in that article.
 
 [00:59:56] Art Bell:  
 They're saying that what they're doing are going to do at CERN. By the way, it's going to the highest power it's ever gone, and this experiment is, I believe, expected perhaps within the week. And this experiment may cause, they said, some magnetic waves from here to leak into another dimension.
@@ -1153,7 +1153,7 @@ I'm so happy you asked me that question.
 I'm happy you're happy.
 
 [01:51:40] Douglas Mulhall:  
-The answer is yes. Our institute is working on it, but there are two areas of significance. I have to tell you a story that a colleague of mine, 10 years ago, who is an owner of one of the companies that manufactures the machines that make nanotechnology possible, said to us in a lecture that about twenty years from now, the environmentalists are going to be complaining because we're taking too much CO2 out of the atmosphere to manufacture products.
+The answer is yes. Our institute is working on it, but there are two areas of significance. I have to tell you a story that a colleague of mine, 10 years ago, who is an owner of one of the companies that manufactures the machines that make nanotechnology possible, said to us in a lecture that about 20 years from now, the environmentalists are going to be complaining because we're taking too much CO2 out of the atmosphere to manufacture products.
 
 [01:52:11] Art Bell:  
 Really?
@@ -1591,7 +1591,7 @@ We are.
 The first question that I had was, has anybody followed up on some of the thoughts that were presented in X-Files with the ideas of super soldiers, in the sense of you inject the nanobots into the human bloodstream, you get shot, you take a wound, et cetera, et cetera. These nanobots rush to that wound, immediately heal that wound, and the person continues fighting or doing whatever it is they're doing.
 
 [02:20:39] Douglas Mulhall:  
-Yeah, well, the answer to that is it's happening the opposite way to start with, and that is with exoskeletons. So now the military has currently exoskeletons that if a soldier is shot, for example, it actually senses that and can release temporary repair mechanism that stops bleeding, for example. So this is all a result of again research by DARPA. So it's happening externally at the moment. What you're talking about is also being heavily researched. So you're looking at a sequence of events. One is the exoskeletons that make it happen on the outside, and the second, which is probably going to happen in the next ten to fifteen years, is what you're describing.
+Yeah, well, the answer to that is it's happening the opposite way to start with, and that is with exoskeletons. So now the military has currently exoskeletons that if a soldier is shot, for example, it actually senses that and can release temporary repair mechanism that stops bleeding, for example. So this is all a result of again research by DARPA. So it's happening externally at the moment. What you're talking about is also being heavily researched. So you're looking at a sequence of events. One is the exoskeletons that make it happen on the outside, and the second, which is probably going to happen in the next 10 to 15 years, is what you're describing.
 
 [02:21:32] Caller 12 (Gary):  
 Okay. And then my second question, real quick, was: Would it be possible to take these nanobots? And I was reading a book called "Recursion," and I cannot remember off the top of my head the author of the book, but basically in that book, they had nanobots that would be used to build structures, entire buildings, space stations, et cetera, et cetera. But I was thinking more down to the smaller side, where you could get the world's finest sharp knife or scalpel.

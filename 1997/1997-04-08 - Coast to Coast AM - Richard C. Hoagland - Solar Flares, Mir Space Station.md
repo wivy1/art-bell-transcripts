@@ -401,7 +401,7 @@ We found that the Earth is surrounded by radiation belts. Those radiation belts 
 Is the ozone any part of that deflection? Well,
 
 [00:19:05] Richard C. Hoagland:  
-The ozone is for the electromagnetic, the visible radiation or the invisible radiation part. This is not electromagnetic radiation that's coming toward us. It's moving much slower than the speed of light. It's only moving at a few thousand miles per second. All right, it's protons. It's actual solid matter. It's you know, it's electrified bits of subatomic stuff. Okay. It's not. it's not it's not gamma rays, it's not X rays, it's not light waves, it's not infrared, which would get here in eight minutes at the speed of light.
+The ozone is for the electromagnetic, the visible radiation or the invisible radiation part. This is not electromagnetic radiation that's coming toward us. It's moving much slower than the speed of light. It's only moving at a few thousand miles per second. All right, it's protons. It's actual solid matter. It's you know, it's electrified bits of subatomic stuff. Okay. It's not. it's not it's not gamma rays, it's not X rays, it's not light waves, it's not infrared, which would get here in 8 minutes at the speed of light.
 
 [00:19:38] Art Bell:  
 All right. What will cause the northern lights to increase? Okay. What

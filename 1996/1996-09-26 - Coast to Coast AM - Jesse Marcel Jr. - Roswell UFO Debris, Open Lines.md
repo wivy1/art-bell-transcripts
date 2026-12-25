@@ -3111,7 +3111,7 @@ Good morning to you.
 A couple of things. Number one, the fellow that killed the little girl, I think he should not. I think he they shouldn't put him to death right away. I think they should make him suffer for a while.
 
 [02:45:21] Art Bell:  
-Well, if waiting ten years constitutes suffering, that's about the period of time it'll take to do appeals process.
+Well, if waiting 10 years constitutes suffering, that's about the period of time it'll take to do appeals process.
 
 [02:45:27] Caller 32:  
 You're probably right. You're probably right.

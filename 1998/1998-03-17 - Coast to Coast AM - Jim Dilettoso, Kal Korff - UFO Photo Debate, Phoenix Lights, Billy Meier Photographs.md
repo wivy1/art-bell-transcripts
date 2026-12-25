@@ -554,7 +554,7 @@ And the very photo, Art, that we were arguing over earlier, the very first serie
 To a dead man's wife and got pictures taken on
 
 [00:49:30] Kal Korff:  
-Excuse me, Jim, please don't interrupt me, okay? Thank you. Welcome. The photographs that Malin looked at are not the ones that we're not talking about. The same pictures. Meier has taken like something like over a thousand pictures. The number's changed here and there, but he's taken quite a lot.
+Excuse me, Jim, please don't interrupt me, okay? Thank you. Welcome. The photographs that Malin looked at are not the ones that we're not talking about. The same pictures. Meier has taken like something like over 1,000 pictures. The number's changed here and there, but he's taken quite a lot.
 
 [00:49:47] Jim Dilettoso:  
 I've heard.

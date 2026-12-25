@@ -1577,7 +1577,7 @@ Yeah, and the weatherman couldn't predict it. It just it came in. You cannot bel
 I understand, sir. Do you have a question for Graham?
 
 [02:41:25] Caller 20 (Jack):  
-Anyway, for Graham, yeah, you know, we're about what eleven thousand years past the what's considered the meltdown of the ice age, are we not?
+Anyway, for Graham, yeah, you know, we're about what 11,000 years past the what's considered the meltdown of the ice age, are we not?
 
 [02:41:36] Graham Hancock:  
 Well, it carried on until about 7,000 years ago. But if you were looking for a central focus of it, that would be roughly between fourteen and eleven thousand years ago.
