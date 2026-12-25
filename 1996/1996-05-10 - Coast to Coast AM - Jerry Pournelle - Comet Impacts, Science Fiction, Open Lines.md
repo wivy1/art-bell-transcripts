@@ -2798,7 +2798,7 @@ I guess everybody's in a panic out here.
 Yeah.
 
 [02:37:39] Caller 39 (Jimmy):  
-My understanding is that if you're in good health, you may have no symptoms at all, even if there really is cryptosporidium in the water. But if if you're a weak or ill person, you know it could have serious effects. Over 100 people died from this in Milwaukee three years ago.
+My understanding is that if you're in good health, you may have no symptoms at all, even if there really is cryptosporidium in the water. But if if you're a weak or ill person, you know it could have serious effects. Over 100 people died from this in Milwaukee 3 years ago.
 
 [02:38:01] Art Bell:  
 Well, I guess that I would not drink the water until I heard the final report.
