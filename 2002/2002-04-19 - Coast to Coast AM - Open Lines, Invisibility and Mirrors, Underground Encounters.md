@@ -574,7 +574,7 @@ Hi.
 Hi. This is Kelly. I'm from Washington State.
 
 [00:48:09] Art Bell:  
-Hi, Kelly. What's what's up?
+Hi, Kelly. What's up?
 
 [00:48:12] Caller 8 (Kelly):  
 Well, the first night you had anything about mirrors, you had a woman call in about past lives.

@@ -1774,7 +1774,7 @@ Oh, His Holiness Junior, really?
 Yes, because I am just dying to debate this so called atheist.
 
 [01:29:08] Art Bell:  
-So called. All right, boy, you you're going to get your wish. All right, here comes.
+So called. All right, boy, you're going to get your wish. All right, here comes.
 
 [01:29:13] Caller 23 (His Holiness Junior):  
 Thank you.
