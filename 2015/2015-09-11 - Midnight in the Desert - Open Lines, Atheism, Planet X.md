@@ -2644,7 +2644,7 @@ Anyway,
 Boy, it's nice of you to call all the way from Poland.
 
 [02:09:25] Caller 31 (Jarek):  
-Yeah, I'm. I'm listening. It's like six a.m. when the show starts. I usually get up at seven, and I get most of it.
+Yeah, I'm listening. It's like six a.m. when the show starts. I usually get up at seven, and I get most of it.
 
 [02:09:33] Art Bell:  
 So, in other words, you're sort of drinking coffee and just coming into the world as you hear us.
