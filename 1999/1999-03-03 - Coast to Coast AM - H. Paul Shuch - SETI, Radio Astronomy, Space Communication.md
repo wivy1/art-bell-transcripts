@@ -1747,7 +1747,7 @@ I'm hoping that we can give him a verifiable ETI signal by then.
 I saw him recently, and though he looked frail, he looked like he was hanging in there.
 
 [02:27:13] H. Paul Shuch:  
-Oh, he's wonderful. His his sense of humor is is as as dry a wit as ever.
+Oh, he's wonderful. His sense of humor is as dry a wit as ever.
 
 [02:27:18] Art Bell:  
 He's in, of course, Sri Lanka. Yes. Do you communicate with him at all?
@@ -1882,7 +1882,7 @@ Fascinating.
 At the end of a twenty-year period, if we do the search and we do it right, one of two possible outcomes is inevitable. Either we will have discovered irrefutable proof of other civilizations, or we might be forced to reluctantly reconsider our assumptions. Either possibility boggles my imagination.
 
 [02:38:22] Art Bell:  
-Boy, boy, that that is something. And doctor, have you thought about it? Have you thought about the possibility that even though there is all that material out there generated, we think at the Big Bang that we see that now is what out fifteen billion light years or something, whatever lookout distance is now, and we might be it.
+Boy, boy, that is something. And doctor, have you thought about it? Have you thought about the possibility that even though there is all that material out there generated, we think at the Big Bang that we see that now is what out fifteen billion light years or something, whatever lookout distance is now, and we might be it.
 
 [02:38:45] H. Paul Shuch:  
 Art, somebody has to be first, so that possibility exists. I think it's unlikely, and I'll tell you why. Ours is a relatively young star; it's only five billion years old, or that's five thousand million years old for our European listeners who use a different billion from the one we use in the States.
@@ -2065,19 +2065,19 @@ Well, had one more.
 Sure.
 
 [02:48:27] Caller 10:  
-Would would the satellites be affected by the Y2K, as well?
+Would the satellites be affected by the Y2K, as well?
 
 [02:48:32] Art Bell:  
-This this is also unrelated to my guest, but the answer is, maybe. Doctor, just for grins, Y2K. Have you been looking at this? What's your view? Oh, gee,
+This is also unrelated to my guest, but the answer is, maybe. Doctor, just for grins, Y2K. Have you been looking at this? What's your view? Oh, gee,
 
 [02:48:45] H. Paul Shuch:  
-Art, I've replaced a couple of computers because of this. huh. My view is that there's going to be an impact. I don't think it's going to be the catastrophic impact that some of the pundits are forecasting. And fortunately, we were given lots of lead time. I mean, we've we've known about this since since 1800, right? I keep talking about Arthur Clarke. I have to come back to him again because one of the jokes that was circulating on the internet was a list of all the problems we're going to have with Y2K. You probably got that email. One of them was that said that video stores would sell out of 1901, A Space Odyssey. So I emailed that one to Arthur.
+Art, I've replaced a couple of computers because of this. huh. My view is that there's going to be an impact. I don't think it's going to be the catastrophic impact that some of the pundits are forecasting. And fortunately, we were given lots of lead time. I mean, we've known about this since 1800, right? I keep talking about Arthur Clarke. I have to come back to him again because one of the jokes that was circulating on the internet was a list of all the problems we're going to have with Y2K. You probably got that email. One of them was that said that video stores would sell out of 1901, A Space Odyssey. So I emailed that one to Arthur.
 
 [02:49:22] Art Bell:  
 You must have liked that.
 
 [02:49:23] H. Paul Shuch:  
-And and he he emailed back and he said wonderful timing. He said today is Stanley Kubrick's birthday. I just sent that to him as a birthday present. So the wonderful, the upside of the Y2K problem is it's giving us some really good internet jokes.
+And he emailed back and he said wonderful timing. He said today is Stanley Kubrick's birthday. I just sent that to him as a birthday present. So the wonderful, the upside of the Y2K problem is it's giving us some really good internet jokes.
 
 [02:49:35] Art Bell:  
 That's true. Why is Arthur Clarke in Sri Lanka?
@@ -2089,7 +2089,7 @@ Oh, that's a wonderful question, Arthur. One of his hobbies is growing orchids. 
 Raise orchids.
 
 [02:49:52] H. Paul Shuch:  
-Now the other reason he's there is because as a writer, he has the luxury of being able to live anywhere, as long as he can reach his his agent in New York and his brother in England. It doesn't matter where he lives, and the technology that he helped to invent has made that kind of communication possible.
+Now the other reason he's there is because as a writer, he has the luxury of being able to live anywhere, as long as he can reach his agent in New York and his brother in England. It doesn't matter where he lives, and the technology that he helped to invent has made that kind of communication possible.
 
 [02:50:09] Art Bell:  
 All right, doctor. Listen, I've got one more hour and a million people who want to ask you questions. Can you—

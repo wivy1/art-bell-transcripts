@@ -1121,13 +1121,13 @@ Hi, Art.
 Go ahead, sir.
 
 [01:33:19] Caller 4:  
-Hi. I'm talking about about the last caller. There's about the triangle, you know, over down over Mexico.
+Hi. I'm talking about the last caller. There's about the triangle, you know, over down over Mexico.
 
 [01:33:30] Art Bell:  
 Yes.
 
 [01:33:31] Caller 4:  
-And I'm saying that the triangle. I have a theory about that, and as you know, see, God, he he made the world once and destroyed, and then he made it twice and then destroyed, and this is a third world.
+And I'm saying that the triangle. I have a theory about that, and as you know, see, God, he made the world once and destroyed, and then he made it twice and then destroyed, and this is a third world.
 
 [01:33:52] Art Bell:  
 And you think this is has something to do with God or?
@@ -1136,7 +1136,7 @@ And you think this is has something to do with God or?
 Yes. The devil.
 
 [01:33:57] Art Bell:  
-I see. All right. Well, how do you two react when you hear about? When you hear about the religious angle, how how how do you guys react to that?
+I see. All right. Well, how do you two react when you hear about? When you hear about the religious angle, how do you guys react to that?
 
 [01:34:06] Brit Elders:  
 I don't know that it it plays into it too much, other than creation, exists in everything as far as I'm concerned. And you have to take this on a very very personal level because everyone's religion is different. So I have a tough time attaching any religious aspect to it. There's not enough communication going on with E.T.s to attach anything to it.
@@ -1163,7 +1163,7 @@ Hi. I just wanted to go back to what gentleman called in a minute ago about why 
 Sure.
 
 [01:34:55] Caller 5 (Tom):  
-And I heard a gentleman about a year ago, and I cannot recall his name. You would you would know him? He's been he claims still worked for different companies in the area of physics and and whatnot. Anyway, he claimed that the reason a big cover up would be was that nationality is the only game in town, and as soon as anyone reveals with any certainty that UFOs exist, then we would be considered Earthlings rather than Americans, Russians, et cetera, et cetera.
+And I heard a gentleman about a year ago, and I cannot recall his name. You would know him? He's been he claims still worked for different companies in the area of physics and and whatnot. Anyway, he claimed that the reason a big cover up would be was that nationality is the only game in town, and as soon as anyone reveals with any certainty that UFOs exist, then we would be considered Earthlings rather than Americans, Russians, et cetera, et cetera.
 
 [01:35:28] Art Bell:  
 The one world thing,
@@ -1307,7 +1307,7 @@ We're looking into a country in South America right now that has a rival flap ve
 Is there? I'm going to have Dr. Steven Greer on tomorrow night. As I keep saying, is there any way that you think we can best pry this information from our government? How can we best do it?
 
 [01:43:05] Brit Elders:  
-Well, I think the more evidence that we have to present to a congressional hearing is going to make it a lot better for the public, as well as the the people that are involved in the hearing itself. So, any form of evidence, whether it's photographic, video, metal, sound, whatever it is, it can be presented to say, look, the public is aware something is going on. Now let's take it a little bit further and and admit what's going on, and all try to learn from it together.
+Well, I think the more evidence that we have to present to a congressional hearing is going to make it a lot better for the public, as well as the people that are involved in the hearing itself. So, any form of evidence, whether it's photographic, video, metal, sound, whatever it is, it can be presented to say, look, the public is aware something is going on. Now let's take it a little bit further and admit what's going on, and all try to learn from it together.
 
 [01:43:37] Art Bell:  
 I know this sounds terribly conspiratorial, but our government, while evil in some ways, is not that efficient. Doesn't keep secrets well.
@@ -1376,7 +1376,7 @@ Yes.
 Like I was just wondering, is you know, is that a common thing? Like, does that happen a lot?
 
 [01:46:16] Art Bell:  
-I really don't know. I'm nobody to to know that. Thank you for the call. I have no idea. All I know is what I saw, and I would say I saw that three or four times in the years that I commuted to Las Vegas. and I'm telling you, it was heartily impressive. So, you know, I don't know. I don't know. I saw him. First time caller line, you're on the air. Hi.
+I really don't know. I'm nobody to know that. Thank you for the call. I have no idea. All I know is what I saw, and I would say I saw that three or four times in the years that I commuted to Las Vegas. and I'm telling you, it was heartily impressive. So, you know, I don't know. I don't know. I saw him. First time caller line, you're on the air. Hi.
 
 [01:46:43] Caller 9 (Nancy):  
 Yeah, hi, Art. I love your show. This is Nancy from Vancouver, Washington.
@@ -1397,7 +1397,7 @@ The animals.
 Yeah, I've got a long article here. It's sickening. I I can't believe that we're doing this.
 
 [01:46:58] Caller 9 (Nancy):  
-Can't we expose the companies that are doing it? I mean, you've got leverage. I'm just a person, you know. You know, with your name and stuff. I mean, couldn't you put it on the the website or something?
+Can't we expose the companies that are doing it? I mean, you've got leverage. I'm just a person, you know. You know, with your name and stuff. I mean, couldn't you put it on the website or something?
 
 [01:47:12] Art Bell:  
 I'll consider it.
@@ -1409,7 +1409,7 @@ You know what I'm saying?
 Yeah.
 
 [01:47:15] Caller 9 (Nancy):  
-Don't you think that to get to get back to the UFOs and everything that's happening? And I'm not a Bible thumper, but don't you think that everything's kind of coming to a head? I mean, the animals.
+Don't you think that to get back to the UFOs and everything that's happening? And I'm not a Bible thumper, but don't you think that everything's kind of coming to a head? I mean, the animals.
 
 [01:47:27] Art Bell:  
 Yeah, I'm not a Bible thumper either, but sure, things are coming to a head. Not just in this category, in every category you can name.
@@ -1418,7 +1418,7 @@ Yeah, I'm not a Bible thumper either, but sure, things are coming to a head. Not
 But but you kind of translate it to that too. I mean,
 
 [01:47:38] Art Bell:  
-I don't know. I look. Let's let's think about it this way. If there were visitors here from wherever or whenever or whatever, and they began to see what was going on here, you feel it, I feel it, most people do. This quickening, whatever it is.
+I don't know. I look. Let's think about it this way. If there were visitors here from wherever or whenever or whatever, and they began to see what was going on here, you feel it, I feel it, most people do. This quickening, whatever it is.
 
 [01:47:58] Caller 9 (Nancy):  
 Right.
@@ -1433,7 +1433,7 @@ Yes,
 I would think so, wouldn't you?
 
 [01:48:05] Caller 9 (Nancy):  
-Oh, definitely, definitely. I just, I just kind of feel like the animals and what we're doing to the environment play a very important part in everything. And you know, we better wake up and and smell the roses because we're, you know.
+Oh, definitely, definitely. I just, I just kind of feel like the animals and what we're doing to the environment play a very important part in everything. And you know, we better wake up and smell the roses because we're, you know.
 
 [01:48:19] Art Bell:  
 Well, I would say we better we better wake up and smell the roses because the roses may not be here much longer.
@@ -1469,7 +1469,7 @@ Oh, sure. The second comment was that I'm a Christian and I know a lot of Christ
 Yeah, I do know what you mean, and I don't know what to say about that except that this is open line talk radio. Other programs would probably screen those people out. I don't. So the this show then remains as a reflection of whatever's out there.
 
 [01:50:53] Caller 10 (Larry):  
-Right. Well, I just kind of wanted to give another perspective on it, so people didn't think we were all loony. And the last comment, real quick. Is I have the perfect way to to guarantee success on your next telepathic experiment to bring UFOs down.
+Right. Well, I just kind of wanted to give another perspective on it, so people didn't think we were all loony. And the last comment, real quick. Is I have the perfect way to guarantee success on your next telepathic experiment to bring UFOs down.
 
 [01:51:06] Art Bell:  
 I'm not sure we didn't have success last time.

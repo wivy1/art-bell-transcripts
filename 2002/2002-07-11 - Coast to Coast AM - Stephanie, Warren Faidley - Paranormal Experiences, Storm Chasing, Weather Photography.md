@@ -1123,7 +1123,7 @@ So yeah, we also have the same monsoons you do, and they just don't come up here
 Yeah, and I mean that's all over the country. You can talk to people that will that have been in one area long enough to notice changes. Some of them very subtle changes in wildlife, the number of animals or amphibians in a certain area. All these things, you know, collectively they do signal that something is changing.
 
 [00:53:49] Art Bell:  
-Something major is in the middle of a change. That's right, and so you really kind of work at the macro level. In other words, you look for a major event of some sort, and you make your way to it for photographic, photographic and journalistic reasons. So your material appears, I guess, all over the place, huh?
+Something major is in the middle of a change. That's right, and so you really kind of work at the macro level. In other words, you look for a major event of some sort, and you make your way to it for photographic and journalistic reasons. So your material appears, I guess, all over the place, huh?
 
 [00:54:09] Warren Faidley:  
 All over the world. I've been published in probably almost every news magazine, certainly here in the United States, and even in foreign countries. And it's amazing some of the things weather photos are used for. I've seen them used for everything from puzzles to on cigarette lighters, billboards, you name it. There's when you think about it, if you consciously think about it, pick up a magazine in your house right now, you'll probably find a stock type weather photo.

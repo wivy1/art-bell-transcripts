@@ -1995,13 +1995,13 @@ Uh huh.
 It's a dead ringer. Oh man!
 
 [02:48:17] Caller 19 (Mary):  
-But it's you know it's it's just like I said you know, and I've seen a lot of them. I really pay close attention to your program and to what you have on the web. And I want you to know that I do appreciate it because it's taught me to think out of the box, and it's really I've grown a lot listening to your program. I've
+But it's you know it's just like I said you know, and I've seen a lot of them. I really pay close attention to your program and to what you have on the web. And I want you to know that I do appreciate it because it's taught me to think out of the box, and it's really I've grown a lot listening to your program. I've
 
 [02:48:39] Art Bell:  
 I've grown a lot listening to my program.
 
 [02:48:42] Caller 19 (Mary):  
-And I think a lot of Americans probably feel the same way, and we and we do appreciate it. I'm hoping you're feeling better so that you can stay on the air forever.
+And I think a lot of Americans probably feel the same way, and we do appreciate it. I'm hoping you're feeling better so that you can stay on the air forever.
 
 [02:48:53] Art Bell:  
 Oh well, thank you. There is no, of course, forever, but this amazing new drug that I'm taking, and it is amazing, has just apparently gone in there and reduced the swelling. That that doesn't mean that it reverses the damage, but it has reduced the swelling, and the net effect is I feel great again. And so that's that's why I'm here. But it was pretty awful, you know. I thought, well, I might never walk again, and at least not normally. And I might not ever be able to sit for periods or stand for periods, or you know, you imagine if you can imagine receiving that kind of news from a doctor. Pretty weird. West of the Rockies, you're on the air. Hello. Hello. Yes. You're going to have to yell at us, sir. You're not too loud.
@@ -2010,13 +2010,13 @@ Oh well, thank you. There is no, of course, forever, but this amazing new drug t
 Oh, I'm sorry. I'm sorry. Oh, yeah. It kind of looks like my cat of the face, like, like you said before, put the ears back and.
 
 [02:49:50] Art Bell:  
-Yeah, if you did, yeah, there's no question. Anybody who's got a cat, simply if they'll allow you to, hold their ears back, look at that face, then look at the face on Mars, then look at this newest little thing that we've had dropped in our laps. It's it's feline, no question.
+Yeah, if you did, yeah, there's no question. Anybody who's got a cat, simply if they'll allow you to, hold their ears back, look at that face, then look at the face on Mars, then look at this newest little thing that we've had dropped in our laps. It's feline, no question.
 
 [02:50:07] Caller 20:  
-Huh? I wonder what it what it all means. What, what? You know what? Another thing I want to share with you, Art.
+Huh? I wonder what it all means. What, what? You know what? Another thing I want to share with you, Art.
 
 [02:50:12] Art Bell:  
-What what what's your best guess, sir? What do you think it means?
+What's your best guess, sir? What do you think it means?
 
 [02:50:15] Caller 20:  
 Well, I believe. Have you heard of Betty Andreasson, the book called The Watchers?
@@ -2046,7 +2046,7 @@ Well, I mean, if they've if they've been here since then, then they know we got 
 Oh yeah.
 
 [02:50:53] Art Bell:  
-And and so they may have they may be so far beyond us that they'll look at our behavior and they'll say, " It was the apple then, now it's plutonium, and look what they're doing."
+And so they may have they may be so far beyond us that they'll look at our behavior and they'll say, " It was the apple then, now it's plutonium, and look what they're doing."
 
 [02:52:25] Art Bell:  
 Some nights stuff just happens. Stuff happens, right? Listen to me very carefully. This is one broadcast you're going to want to call your friends up about later in the day and have them listen to on the web. You're certainly going to want to have them see the photographs we've got, the 409 circle crop circle in Wiltshire, and now the face in Wiltshire, and of course the ghost video that's on MPEG that you can actually download and play yourself and/or send to your friends. All of that's on the website tonight. But the face. Oh, Mary, the face. Oh God, what are we gonna do about this one? This one is gonna blow absolutely everybody away out there. There's no doubt about it. It's a face, and it's not all that human.
@@ -2493,7 +2493,7 @@ That's right.
 Their home is lacking.
 
 [03:11:41] Art Bell:  
-That's right. So, so, gee, Tammy, it's not very hard then to imagine 85 percent. That would be a whole lot of clones.
+That's right. So, gee, Tammy, it's not very hard then to imagine 85 percent. That would be a whole lot of clones.
 
 [03:11:49] Caller 25 (Tammy):  
 Yeah.

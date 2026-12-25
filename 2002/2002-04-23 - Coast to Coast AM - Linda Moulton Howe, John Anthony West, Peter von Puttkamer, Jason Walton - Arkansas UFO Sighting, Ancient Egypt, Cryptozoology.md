@@ -446,7 +446,7 @@ Who said Zahi has some big new title, and I'm sure you've got it.
 That's right.
 
 [00:34:26] Art Bell:  
-And that that they're after they're talking about all these gold mummies, but according to Dannion, now maybe you can knock this rumor down. But but these gold mummies, he says, are kind of a distraction that they're providing in Egypt right now because there's something a lot more interesting going on. Is that true?
+And that that they're after they're talking about all these gold mummies, but according to Dannion, now maybe you can knock this rumor down. But these gold mummies, he says, are kind of a distraction that they're providing in Egypt right now because there's something a lot more interesting going on. Is that true?
 
 [00:34:41] John Anthony West:  
 Well, in my view, it is yes, because this is just another, this is more standard Egyptology in a sense. But Art, can I just say that Linda didn't give out the that website for the our virtual video things. You just gave out mine. Can I put it in here?
@@ -835,7 +835,7 @@ Well, if you were one of the in the show I did on Bigfoot, that was a big debate
 Okay, let's again nail down what we're talking about. You said a figment of people's imagination. Now by that, are you saying that is paranormal? If you're putting it off to a figment of their imagination, or are you saying the wild man thing is real and they're really here and really living here and really hiding and we just don't see them very often?
 
 [01:14:44] Peter von Puttkamer:  
-Yeah, I believe that they. I mean, my own philosophy on this now, and having talked to you know all of these old timers about it, and also the eyewitness reports, is that I believe that Bigfoot may have indeed existed here, as it existed on many continents, but isn't necessarily here anymore. That I, I, I do think there's been an impact through the, you know, deforestation and industry and what have you. And I think if there, if there's any still around, they've, they've headed for the hills, you know. Which, I think there used to be a lot more reports on them than, than there are now. Although, you know, they still continue to come in.
+Yeah, I believe that they. I mean, my own philosophy on this now, and having talked to you know all of these old timers about it, and also the eyewitness reports, is that I believe that Bigfoot may have indeed existed here, as it existed on many continents, but isn't necessarily here anymore. That I do think there's been an impact through the, you know, deforestation and industry and what have you. And I think if there's any still around, they've headed for the hills, you know. Which, I think there used to be a lot more reports on them than there are now. Although, you know, they still continue to come in.
 
 [01:15:31] Art Bell:  
 And yet, for example, in a relatively urban area like New Jersey, we've still got the Jersey Devil. Can we play one of those segments? I
@@ -935,7 +935,7 @@ Have family plots in this neck of the woods down there, and they're like from th
 Well, you know, encountering something that's been here for a long time-that's one thing. Encountering even a ghost or something of that nature is bad enough, but encountering something that's actually demonic-I-I boy, I'd be going the other way so fast, Peter. You know, hearing those sounds-the demonic part-I wouldn't want to have anything to do with it.
 
 [01:20:57] Peter von Puttkamer:  
-Well, I-I can tell you a little bit more about those first two eyewitness things that we heard.
+Well, I can tell you a little bit more about those first two eyewitness things that we heard.
 
 [01:21:02] Art Bell:  
 Please do,

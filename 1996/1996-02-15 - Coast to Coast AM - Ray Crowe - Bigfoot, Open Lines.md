@@ -30,7 +30,7 @@ Wow!
 And they took me out into the field, and right off the bat, I was finding things. As a matter of fact, so many that I thought I was being set up. But I finally came to the conclusion: no, it was just coincidental, and there was something out there doing strange things.
 
 [00:07:44] Art Bell:  
-You mean they thought you thought they they were like the old gold prospectors that would scatter nuggets out in the field?
+You mean they thought you thought they were like the old gold prospectors that would scatter nuggets out in the field?
 
 [00:07:51] Ray Crowe:  
 Yeah, exactly. Yeah. But the group that took me out was the kind that oh, they like to ride back and forth in their cars with their guns and things like that, and dressed in camo gear. And I'd been a naturalist most of my life, and I like to just get out and snoop around on on foot. And so I had them deliberately leave me behind, which is something if they were setting me up, they wouldn't have known about. But they weren't gone fifteen minutes before I found this had a set of Bigfoot tracks going down the side of the road, and that's when I thought I was being set up. But then again, I found a.
@@ -60,7 +60,7 @@ Right,
 And so you know we we're just holding our breath. You know we'll wait and see. You know even the worst drunk hoaxer, drug addict, whatever, could see a Bigfoot and could find Bigfoot evidence. So you know we're not writing him off completely, but we're keeping a pretty jaundiced eye
 
 [00:10:08] Art Bell:  
-On him. Okay, I take it you are sort of a even though you you speak on the subject, you're a little bit skeptical or skeptical at least of the claims made by many people in the field about Bigfoot.
+On him. Okay, I take it you are sort of a even though you speak on the subject, you're a little bit skeptical or skeptical at least of the claims made by many people in the field about Bigfoot.
 
 [00:10:21] Ray Crowe:  
 Yes, I'm. As a matter of fact, I'm very skeptical. But I listen to everything, and I don't let my skepticism overrun when I'm talking to somebody. No, I think it's healthy. I just let them like they're telling me the truth. I do have a newsletter, and then I write all these things up in my newsletter, and I let my readers decide. Well, hey, is this a good report or not? If something hokey shows up, I'll try to include that too.
@@ -150,7 +150,7 @@ Also. Well, tranquilizers, I think, have to take into account the mass, weight, 
 And if you're wrong, then the animal could very well die, or could get pretty pissed at getting darted and chase you. I don't know if I can say that on the radio or not. Ah, you too. Too late, anyways. But it could come right after you too. So we tell everybody, you know, just when you see something like that, photograph it, look at everything you can, try to communicate if you can. Oddly enough, these things are incredibly curious. I have many, many reports. As a matter of fact, this my first story. I was told by this old fellow up in Carson, Washington. Datus Perry is his name. That if you take a stick and you rap it on a stump or a tree and make a knocking noise, and you do it in a pattern like three raps and pause, and two raps and pause, you get an answer. And so I spent all day wandering around the woods, feeling like a fool doing this one day. But all of a sudden, I got an answer, and it just floored me. I was just really shocked. And I've mentioned this to several other people since then, and they've had the same results. Quite a few people, as a matter of fact. And I found that there was a society at one time in California, the Bay Area group, where they've done the same thing, and they'd even written a paper on it. A fellow had made a big drum-like thing and taken it up into the woods and banged it around and had replies. Something to do with the curiosity of the things, or maybe it's some communication thing that they recognize themselves and use. We just don't really know.
 
 [00:17:32] Art Bell:  
-All right. Well, what about what about this? What you alluded to the fact that Bigfoot might be human. What exactly do you think Bigfoot is?
+All right. Well, what about this? What you alluded to the fact that Bigfoot might be human. What exactly do you think Bigfoot is?
 
 [00:17:43] Ray Crowe:  
 Okay, now my personal opinion, and there's lots and lots of people that disagree with this. Doctor Krantz, in particular, I think it's an early man, and I'm going for a relic Homo erectus, and I have a lot of reasons for that.
@@ -189,7 +189,7 @@ Well, I'm six feet.
 Okay, right, huh? And which isn't really when you consider our average human span from some of our basketball players and their feet, you can see well. There's no big stretch of the imagination to get a Bigfoot out of it.
 
 [00:20:28] Art Bell:  
-It's seven foot. Interesting. I, you you describe them then really as humans. In other words, I almost imagine that a bigfoot could either be part of society or just be a human being, not caring one bit for society and living in the wild as other animals live in the wild. Could that?
+It's seven foot. Interesting. I, you describe them then really as humans. In other words, I almost imagine that a bigfoot could either be part of society or just be a human being, not caring one bit for society and living in the wild as other animals live in the wild. Could that?
 
 [00:20:52] Ray Crowe:  
 Yes and no, but we're talking about two different species.
@@ -207,10 +207,10 @@ Ray, hold your thought. Ray, hold your thought. There, we're at a break point. W
 And top of the morning or evening, everybody, whatever the case may be, welcome in. I'm Art Bell, and you are listening to Coast to Coast AM. My guest is Ray Crowe, director of the Western Bigfoot Society, and he'll be back here in just a moment.
 
 [00:24:23] Art Bell:  
-We're going back to Ray Crowe, who is the director of the Western Bigfoot Society, is in Portland. We're talking about Ray, what Bigfoot is. I had a guy joking, obviously, I think, last night. Send me a message, and the message was, "Art, I'm a Bigfoot, and I shave every day before I go to work, my my whole body." Well, if a Bigfoot was hairless, would a Bigfoot could could a Bigfoot, in your opinion, walk the streets of our cities and not be known or discerned?
+We're going back to Ray Crowe, who is the director of the Western Bigfoot Society, is in Portland. We're talking about Ray, what Bigfoot is. I had a guy joking, obviously, I think, last night. Send me a message, and the message was, "Art, I'm a Bigfoot, and I shave every day before I go to work, my my whole body." Well, if a Bigfoot was hairless, would a Bigfoot could a Bigfoot, in your opinion, walk the streets of our cities and not be known or discerned?
 
 [00:25:02] Ray Crowe:  
-Well, I think he can put a suit on him probably, and he would probably get by as long as nobody spoke to him. I don't think they have an oral language like we do. Their throats, I don't think, are built for it. But yes, I think he can put put a hat on and a suit and a tie, and he can walk down the street if he was all shaved, clean shaved. But that just gets a wet bit away from.
+Well, I think he can put a suit on him probably, and he would probably get by as long as nobody spoke to him. I don't think they have an oral language like we do. Their throats, I don't think, are built for it. But yes, I think he can put a hat on and a suit and a tie, and he can walk down the street if he was all shaved, clean shaved. But that just gets a wet bit away from.
 
 [00:25:25] Art Bell:  
 Well, it does.
@@ -222,13 +222,13 @@ But I was just trying to find out. Yeah, like for instance, you know, I say they
 Wow, that's kind of like a. It's kind of like the modern version of the Scopes trial, almost, isn't it?
 
 [00:27:25] Ray Crowe:  
-Well, exactly. With with the exception of this particular time, we had OJ on, and so we modeled it sort of after that. We had a pretty good judge up there, Barney. Can't think of his last name now. At any rate, he did a really excellent job, and we ended up with a hung jury, so I won't leave leave everybody hanging here. But we had two DNA experts, both of them PhDs, came in and testified. We had biologists, police officers, forest people.
+Well, exactly. With the exception of this particular time, we had OJ on, and so we modeled it sort of after that. We had a pretty good judge up there, Barney. Can't think of his last name now. At any rate, he did a really excellent job, and we ended up with a hung jury, so I won't leave everybody hanging here. But we had two DNA experts, both of them PhDs, came in and testified. We had biologists, police officers, forest people.
 
 [00:28:00] Art Bell:  
 Sounds like the DNA evidence didn't impress your jury any more than that of the OJ. Well,
 
 [00:28:04] Ray Crowe:  
-You know, our our prime one came in. She had all big models of DNA and charts and graphs, and I think really went over the head of most of the jury.
+You know, our prime one came in. She had all big models of DNA and charts and graphs, and I think really went over the head of most of the jury.
 
 [00:28:13] Art Bell:  
 Same, just like the OJ trial.
@@ -333,7 +333,7 @@ It's very familiar. As a matter of fact, we've studied that tape very closely. W
 I can imagine.
 
 [00:35:18] Ray Crowe:  
-But the point is, is if you look at it real close, it almost seems like it's baggy in the legs. The feet are white. Our impression is that it's wearing tennis shoes. No, we don't think too much of that film. It might very well be real, but I don't think so. As a matter of fact, to tell the truth, the news media isn't really very discriminating. They're pretty sensationalistic, actually. So, if something is reported on the newspaper or the TV or something like that to your listeners, you know, I'd take take very seriously the possibility of being
+But the point is, is if you look at it real close, it almost seems like it's baggy in the legs. The feet are white. Our impression is that it's wearing tennis shoes. No, we don't think too much of that film. It might very well be real, but I don't think so. As a matter of fact, to tell the truth, the news media isn't really very discriminating. They're pretty sensationalistic, actually. So, if something is reported on the newspaper or the TV or something like that to your listeners, you know, I'd take very seriously the possibility of being
 
 [00:35:54] Art Bell:  
 Hoaxed. All right, let me extend that now. There is a fellow named Cliff Crook. Yes.
@@ -354,13 +354,13 @@ And it shows what purport or looks like an ape with no neck. It's almost like th
 Uh huh.
 
 [00:36:31] Art Bell:  
-And what what is it that you've made out of that?
+And what is it that you've made out of that?
 
 [00:36:33] Ray Crowe:  
 We don't think. We think it's a model of some kind. There's all kinds of things that don't add up in that. For instance, it was supposedly taken in the summer, but the trees in the back don't have any leaves on like it was late fall or stuff. Some of the shadows don't match up. That is, they go one way and not the other way. Some of the grass in front of the thing-just normal grass-is knee high, meaning that hey, this is more probably some model of some kind. We don't we don't go along with that one at all either.
 
 [00:37:05] Art Bell:  
-All right, now despite the fact that you looked at some of these things that have really made the headlines, and you you come away doubtful about them, you still have a basic belief that the Bigfoot thing is real, don't you?
+All right, now despite the fact that you looked at some of these things that have really made the headlines, and you come away doubtful about them, you still have a basic belief that the Bigfoot thing is real, don't you?
 
 [00:37:20] Ray Crowe:  
 Exactly, right. The problem is about 90% of the reports that come in are hoaxes, errors, as one thing or another, but that still doesn't mean I don't pay any attention to them because I know there are some of those reports that are good, and we do our best to investigate them all. But you never know. For instance, the Peter Byrne that I was talking about earlier once told me a story that he investigated of a state policeman that had come and told him about a Bigfoot sighting. Well, he went back with the state policeman, and the policeman was very embarrassed because there was just a big black stump
@@ -529,7 +529,7 @@ I don't think that pokes a hole in it. It just pokes it a little bit. You know, 
 And what do they say? Why the film didn't disintegrate after all these years? Do they mention that, or some sort of different type of film they've used?
 
 [01:14:59] Art Bell:  
-Well, it was-I forget now-Kodak Double X, some or another. And yeah, I had a photographic expert on, and he he gave lots of good testimony about that. Fellow's done work for the FBI and so forth. And so he seemed to think that it was perfectly reasonable that this film was in the shape that it is in because it was kept very well. It was more unlikely, according to my expert, that the film could have been kept. We know when the film was manufactured. Much more unlikely, the film could have been kept and exposed at a later date. And he had proof that the film was exposed during the time they suggest it was. That doesn't mean this is not a hoax, but it means that it would be a hoax that somebody held on to for all those years. For what reason? Wildcard line, you're on the air. Hello.
+Well, it was-I forget now-Kodak Double X, some or another. And yeah, I had a photographic expert on, and he gave lots of good testimony about that. Fellow's done work for the FBI and so forth. And so he seemed to think that it was perfectly reasonable that this film was in the shape that it is in because it was kept very well. It was more unlikely, according to my expert, that the film could have been kept. We know when the film was manufactured. Much more unlikely, the film could have been kept and exposed at a later date. And he had proof that the film was exposed during the time they suggest it was. That doesn't mean this is not a hoax, but it means that it would be a hoax that somebody held on to for all those years. For what reason? Wildcard line, you're on the air. Hello.
 
 [01:15:55] Caller 2 (Charlie Liberal):  
 It's Charlie, liberal in California. You know, I never thought I'd be grateful to the nuts and the those militias, but tonight I must say I'm rather grateful to the nuts and the militias.
@@ -547,7 +547,7 @@ Why. How?
 Oh, I think he'd be too. I think he'd be way too divisive. Way too divisive. Even getting a nomination.
 
 [01:16:36] Art Bell:  
-So was was Ronald Reagan way too divisive for you? Oh,
+So was Ronald Reagan way too divisive for you? Oh,
 
 [01:16:39] Caller 2 (Charlie Liberal):  
 Comparing Ronald Reagan.
@@ -556,7 +556,7 @@ Comparing Ronald Reagan.
 No, no, no. I just asked, was Ronald Reagan too divisive for you?
 
 [01:16:44] Caller 2 (Charlie Liberal):  
-No, Ronald Ronald Reagan. I think was. I put him in as being a conservative Republican, maybe very conservative, but nowhere near the extreme. But here's here's the thing. You've got all these nuts calling in saying, well, the liberals, the liberals are going to go after a Pat Buchanan. And actually, I just got through watching TV, and you know who the people who are going after Pat Buchanan are.
+No, Ronald Reagan. I think was. I put him in as being a conservative Republican, maybe very conservative, but nowhere near the extreme. But here's the thing. You've got all these nuts calling in saying, well, the liberals, the liberals are going to go after a Pat Buchanan. And actually, I just got through watching TV, and you know who the people who are going after Pat Buchanan are.
 
 [01:17:05] Art Bell:  
 Who?
@@ -568,7 +568,7 @@ You look at these old news shows. You have Newt Gingrich, who basically said Pat
 I know.
 
 [01:17:31] Caller 2 (Charlie Liberal):  
-And I think it comes down to this: if you know, if if your enemies call you ugly, you might not be ugly. But when your own family starts calling you ugly, there's a chance that you're actually ugly. And I think these people better these Republicans need to start looking at some reality here. If conservatives are saying this guy's too extreme, then there maybe maybe there's something to that. And I think that I think the argument holds some water there.
+And I think it comes down to this: if you know, if your enemies call you ugly, you might not be ugly. But when your own family starts calling you ugly, there's a chance that you're actually ugly. And I think these people better these Republicans need to start looking at some reality here. If conservatives are saying this guy's too extreme, then there maybe maybe there's something to that. And I think that I think the argument holds some water there.
 
 [01:17:58] Art Bell:  
 All right, Charlie. Thank you. My own personal view is that there are a number of things, as you know, that I disagree with Pat Buchanan on. The one particular area that I agree with him is on immigration-whether it takes a wall, electronics, human beings, border guards, like the one who was just on the air. Charlie, you've got to recall, works for the Border Patrol. You've got to wonder when Charlie's out on patrol and sees the running hordes that are coming into this country by the millions, how his attitude transfers into the enforcement of his sworn duty, and you've got to wonder whether it does. There's a little side note there for you to think about. Wildcard line, you're on the air. Hello.
@@ -619,7 +619,7 @@ Hey, Art. This is John out in Seattle.
 Hello, John.
 
 [01:24:36] Caller 4 (John):  
-I just wanted to. I know that our our weather out here in the Northwest has been in the news lately, but I know Lately, this year we've had extremely rare weather. I know it's been that way all across the country, not only around the world, but what what I've just seen lately is we had a pretty mild winter up until we had a snowstorm, which dropped down into you know about 15 degrees. Then after that, it went up almost like a week later. We got all the rain and the floods and stuff, and now we're into like 60 degree weather. And last night, I tried to get in to talk to you last night, but we had reports on the on the radio saying that we have a burn ban in effect now.
+I just wanted to. I know that our weather out here in the Northwest has been in the news lately, but I know Lately, this year we've had extremely rare weather. I know it's been that way all across the country, not only around the world, but what I've just seen lately is we had a pretty mild winter up until we had a snowstorm, which dropped down into you know about 15 degrees. Then after that, it went up almost like a week later. We got all the rain and the floods and stuff, and now we're into like 60 degree weather. And last night, I tried to get in to talk to you last night, but we had reports on the on the radio saying that we have a burn ban in effect now.
 
 [01:25:23] Art Bell:  
 Well, it's been that way all over the country, as you know, and up, down, in, out, violent, horrible cold and snow, then ridiculously warm temperatures for the middle of the winter. And I know where you're obviously going. You're playing the HAARP on this one.

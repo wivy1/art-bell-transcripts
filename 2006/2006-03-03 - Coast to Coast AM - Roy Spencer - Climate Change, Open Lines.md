@@ -1078,7 +1078,7 @@ Right.
 I feel for a long time, years, something's coming with the. I just feel it in the atmosphere. Just it's just there. You just feel it, just like you said.
 
 [01:31:51] Art Bell:  
-I I couldn't agree more. It's so strong that when I feel something this strongly, I'm usually always right.
+I couldn't agree more. It's so strong that when I feel something this strongly, I'm usually always right.
 
 [01:32:00] Caller 5 (Laurie):  
 Yeah.
@@ -1099,7 +1099,7 @@ I agree,
 But that's still not what I'm talking about. I'm talking about a much larger climate type event, some big change in the world. I just can feel it.
 
 [01:32:39] Caller 5 (Laurie):  
-Yeah, like like it's going to be drastic, and I don't think we're going to be able to handle it unless the powers that be get a grip on what they're doing. And I do believe that carbon monoxide. Sorry, but I believe it. All the stuff we're making, are Is ruining our oceans, our water, the atmosphere, and then to go to your aliens, I do believe we've been visited for probably eons.
+Yeah, like it's going to be drastic, and I don't think we're going to be able to handle it unless the powers that be get a grip on what they're doing. And I do believe that carbon monoxide. Sorry, but I believe it. All the stuff we're making, are Is ruining our oceans, our water, the atmosphere, and then to go to your aliens, I do believe we've been visited for probably eons.
 
 [01:33:15] Art Bell:  
 I wonder how they...
@@ -1111,13 +1111,13 @@ I believe in the Indians.
 I wonder how they regard us.
 
 [01:33:19] Caller 5 (Laurie):  
-I don't know. I I think my belief is that we're just we're we're an insignificant part of this universe.
+I don't know. I think my belief is that we're just an insignificant part of this universe.
 
 [01:33:29] Art Bell:  
 I agree with that. Listen to me when I say that I feel in every bone in my body. There's a profound change coming. That's no. I claim no psychic intuition. I don't claim any of that. I just. I'm very rarely wrong about these kinds of things when I feel them this strongly and for this long. Almost inevitably, I'm correct. Now, maybe it'll turn out, and I hope that I'm wrong. I really hope I'm wrong because I don't want the world shaken in a way that it, you know, perhaps can't recover from. I don't want that. I just feel it coming, and I guess the need to share it with you all. West of the Rockies, you're on the air. Good morning.
 
 [01:34:25] Caller 6 (Lewis):  
-Hello, Art. Hi. Art, this is Lewis in Colorado, and I wanted to ask you about the picture on your webcam. Is is that an old picture of Abydos, or did you get a new cat?
+Hello, Art. Hi. Art, this is Lewis in Colorado, and I wanted to ask you about the picture on your webcam. Is that an old picture of Abydos, or did you get a new cat?
 
 [01:34:38] Art Bell:  
 That's an old picture of Abydos.
@@ -1144,7 +1144,7 @@ No, no way, Jose.
 Okay.
 
 [01:35:44] Art Bell:  
-No, you can't cat-proof things. Thank you very much. Friend of mine's got a website called `thecatsdidit.com`, I think. I think he calls it that, and `thecatsdidit.com`. And you know, things have been disappearing. Serious disappearances have occurred here at my house. Little things, some of them not so little, some of them absolutely annoying. And once they have disappeared, once a little cat mouth has carried whatever it is away, baby, you don't see it again. Now I have nowhere, I have no idea where these things might be going, land of the lost, for all I know. But somewhere there's a collection of stuff that these cats have taken away, and I'm going to find it one day or or not. On the international line, you're on the air. Good morning.
+No, you can't cat-proof things. Thank you very much. Friend of mine's got a website called `thecatsdidit.com`, I think. I think he calls it that, and `thecatsdidit.com`. And you know, things have been disappearing. Serious disappearances have occurred here at my house. Little things, some of them not so little, some of them absolutely annoying. And once they have disappeared, once a little cat mouth has carried whatever it is away, baby, you don't see it again. Now I have nowhere, I have no idea where these things might be going, land of the lost, for all I know. But somewhere there's a collection of stuff that these cats have taken away, and I'm going to find it one day or not. On the international line, you're on the air. Good morning.
 
 [01:36:38] Caller 7 (Oscar):  
 Hello, Art. It's Oscar. I am the son of Satan, and I have some very interesting news for you tonight, Art.
@@ -1255,7 +1255,7 @@ A lot of what is being put out regarding global warming and climate change does 
 You think what? That it is political?
 
 [01:39:16] Caller 8 (John):  
-Well, ultimately, yes. If I, if I were to say to you, I could take three months worth of data, three months worth of data, and project twelve million and extrapolate theories about twelve million years worth of climate cycles.
+Well, ultimately, yes. If I were to say to you, I could take three months worth of data, three months worth of data, and project twelve million and extrapolate theories about twelve million years worth of climate cycles.
 
 [01:39:34] Art Bell:  
 Yeah,
@@ -1270,7 +1270,7 @@ That's true.
 In a four and a half billion year old planet.
 
 [01:39:45] Art Bell:  
-That's true, but but sir, you know that that one can can tip either way. I mean, you're absolutely right. We have less than a hundred years of good, accurate measurements, but that could either mean that we could have a gigantic change and we wouldn't know why from anything historical at all, or it could mean the exact opposite that there's no change coming at all and we're all blowing smoke with these models. It could it could go either way.
+That's true, but sir, you know that that one can tip either way. I mean, you're absolutely right. We have less than a hundred years of good, accurate measurements, but that could either mean that we could have a gigantic change and we wouldn't know why from anything historical at all, or it could mean the exact opposite that there's no change coming at all and we're all blowing smoke with these models. It could go either way.
 
 [01:40:10] Caller 8 (John):  
 Well, either way, obviously we're in a warming cycle. You can't question that. It has been getting warmer, you know, incrementally for the last decade.
@@ -1288,7 +1288,7 @@ Actually, actually, sir, actually, we're at a solar minimum right now, right, ri
 At this very moment, yes. Over the last decade,
 
 [01:41:11] Art Bell:  
-Well, there have been some, yeah, there have been some very, very unusual events on the sun. Now, you may recall we had what some scientists believe was an X48 flare. Now, that's beyond the ability, way beyond the ability of our satellites even to measure. So they were guessing at how big that was. Now, if if a flare like that were to be Earth directed, oh my God, what would have what have it come? Oh,
+Well, there have been some, yeah, there have been some very, very unusual events on the sun. Now, you may recall we had what some scientists believe was an X48 flare. Now, that's beyond the ability, way beyond the ability of our satellites even to measure. So they were guessing at how big that was. Now, if a flare like that were to be Earth directed, oh my God, what would have what have it come? Oh,
 
 [01:41:43] Caller 8 (John):  
 It could be absolutely catastrophic.
@@ -1324,7 +1324,7 @@ Yes.
 And he wrote an article stating that they took data on the two days following nine eleven, where basically all airplanes were grounded in the country, and he said that those two days after nine eleven, the temperature for those days was a degree below the average for those same two days of the year over the last two decades.
 
 [01:43:06] Art Bell:  
-That's fascinating. It doesn't exactly make sense to me. I would have thought with the number of contrails, and there was a satellite picture taken not long ago of the southeast U.S. and it showed the contrails. I mean, they were laid down, sir, in such a tight grid that it had to be reflecting a high percentage of the sunlight that otherwise would have hit the Earth. I mean, it was actually that serious. Satellite photograph. So you would think the opposite that if there's cloud cover where there would not normally be, that would actually it it would cool, right?
+That's fascinating. It doesn't exactly make sense to me. I would have thought with the number of contrails, and there was a satellite picture taken not long ago of the southeast U.S. and it showed the contrails. I mean, they were laid down, sir, in such a tight grid that it had to be reflecting a high percentage of the sunlight that otherwise would have hit the Earth. I mean, it was actually that serious. Satellite photograph. So you would think the opposite that if there's cloud cover where there would not normally be, that would actually it would cool, right?
 
 [01:43:42] Caller 8 (John):  
 He claimed that because the temperature was one degree higher than the average temperature over the last two decades on those same two days of the year, that that was absolute proof that the emissions from airplanes were causing global warming.
@@ -1375,7 +1375,7 @@ Interesting.
 That's Schumann Schumann resonance, is what you're talking about frequency, right?
 
 [01:47:07] Caller 9 (Kalum):  
-Okay, let let me tie this directly into.
+Okay, let me tie this directly into.
 
 [01:47:09] Art Bell:  
 All right, you better do it real quick.
@@ -1384,7 +1384,7 @@ All right, you better do it real quick.
 Okay, we've got coronal mass ejections affecting the solar wind, affecting the ionosphere, affecting electromagnetic capacitance effect that directly interfaces through the work of Michael Persinger from Laurentian University and ongoing studies. Neurological behavior is totally directly interrelated. So to say that by affecting the ionosphere, you don't affect climate, you don't affect like the behavioral circumstances.
 
 [01:47:36] Art Bell:  
-You think that's all wrong. Okay, I've got it, and so that's the bone effect that he's talking about, and I I think that could well be absolutely correct. We all have, I believe, some magnetite in our brains. We all have some magnetite in our brains, and would we be affected by something as basic as a shift in the Schumann frequency, do you think we would be that we would collectively kind of have this impending feeling of, you know, something big about to happen, and specifically to do with the climate? Yeah, I I I do agree with that. East of the Rockies, you're on the air. Hi.
+You think that's all wrong. Okay, I've got it, and so that's the bone effect that he's talking about, and I think that could well be absolutely correct. We all have, I believe, some magnetite in our brains. We all have some magnetite in our brains, and would we be affected by something as basic as a shift in the Schumann frequency, do you think we would be that we would collectively kind of have this impending feeling of, you know, something big about to happen, and specifically to do with the climate? Yeah, I do agree with that. East of the Rockies, you're on the air. Hi.
 
 [01:48:25] Caller 10 (Jeffrey):  
 Good morning, Art.
@@ -1411,16 +1411,16 @@ Same effect. We are going to go into a next a very cooling cycle. Here in the So
 Right?
 
 [01:49:29] Caller 10 (Jeffrey):  
-Go back up again. So therefore, we're we're going to start to see a slower change by, I say, twenty fifteen, twenty fourteen in that area. You're going to start to see the cycle start to change from a very warm cycle to a very cold cycle.
+Go back up again. So therefore, we're going to start to see a slower change by, I say, twenty fifteen, twenty fourteen in that area. You're going to start to see the cycle start to change from a very warm cycle to a very cold cycle.
 
 [01:49:49] Art Bell:  
-All right. Well, then you've answered the when part of my question. How how severe do you think it will become on the warm side? We're we're
+All right. Well, then you've answered the when part of my question. How severe do you think it will become on the warm side? We're we're
 
 [01:49:56] Caller 10 (Jeffrey):  
 We're going to see. We're actually going to see ice and snow as far south as Peru.
 
 [01:50:06] Art Bell:  
-That that certainly will change many patterns, including what can grow and a lot more. Wouldn't it? That that certainly would be a profound change. So that really is a question we're asking tonight. All of this taken into consideration, the ocean currents, the changes in our atmosphere, clearly the changes in our weather. Where do you think it's all leading, and when do you think that it's going to get there? West of the Rockies, you're on the air. Good morning.
+That certainly will change many patterns, including what can grow and a lot more. Wouldn't it? That certainly would be a profound change. So that really is a question we're asking tonight. All of this taken into consideration, the ocean currents, the changes in our atmosphere, clearly the changes in our weather. Where do you think it's all leading, and when do you think that it's going to get there? West of the Rockies, you're on the air. Good morning.
 
 [01:50:35] Caller 11:  
 Hi, Art. How are you doing?
@@ -1435,7 +1435,7 @@ In Sacramento, calling.
 Yes.
 
 [01:50:39] Caller 11:  
-You know, I I just wanted to kind of throw my two cents in the conversation here.
+You know, I just wanted to kind of throw my two cents in the conversation here.
 
 [01:50:43] Art Bell:  
 Yeah.
@@ -1444,7 +1444,7 @@ Yeah.
 You know, are the earth changes in effect? Sure. Is man causing all of it? Tough to say, but at the very least, you'd have to think that what we're doing has got to be at least a little bit detrimental. If you really when you look at all the other environmental factors that are in place.
 
 [01:51:00] Art Bell:  
-Isn't isn't that reasonable to conclude? Sure, I mean, man, man certainly has spread over a very great deal of the habitable planet, and man is doing what man does,
+Isn't that reasonable to conclude? Sure, I mean, man, man certainly has spread over a very great deal of the habitable planet, and man is doing what man does,
 
 [01:51:13] Caller 11:  
 You know. And when you look at all the other issues that we're concerned with in our day and age, with politics and our economies, and wouldn't it make sense to stop using fossil fuels and you know upgrade to newer, less polluting technologies?
@@ -1459,7 +1459,7 @@ People argue that you know the economics will fall apart and this that and
 Yeah, but those people are right.
 
 [01:51:34] Caller 11:  
-True, true, but if if we incrementally start at least to move that direction a little quicker than we're doing now, I think there there has to be somewhere we can manage that without, you know, everything falling apart economically and so forth.
+True, true, but if we incrementally start at least to move that direction a little quicker than we're doing now, I think there has to be somewhere we can manage that without, you know, everything falling apart economically and so forth.
 
 [01:51:49] Art Bell:  
 I think our next president is going to have to have a comprehensive, real energy policy in place. I think that our next president absolutely cannot escape that fact. Never been on this program before, to the best of my knowledge, and so here you go, a physician, a leading expert on near-death experience, and at that, a physician. So he did a documentary, I think, called "The Day I Died," and it's his first book. And anytime we can get an expert in this area, boy, I'm all for it. After all, those are the big questions, right? Once more, open lines. Anything you want to do is totally fair game. First time caller, line. You're on the air. Top of the morning.
@@ -1525,13 +1525,13 @@ And you look up there in the universe,
 Yes,
 
 [01:56:00] Caller 13:  
-And and if you're any part of an intelligent human being, you would know that the universe has millions of planets.
+And if you're any part of an intelligent human being, you would know that the universe has millions of planets.
 
 [01:56:08] Art Bell:  
 I do know.
 
 [01:56:08] Caller 13:  
-And and you know, if there's one planet in the universe with life on it, which is Earth, there's got to be at least a hundred other planets out there in the universe with other life on it.
+And you know, if there's one planet in the universe with life on it, which is Earth, there's got to be at least a hundred other planets out there in the universe with other life on it.
 
 [01:56:18] Art Bell:  
 No argument from me.
@@ -1582,10 +1582,10 @@ Yeah, yeah. That well, I you know, I guess what I love about that song is you ca
 I've heard that.
 
 [01:59:10] Art Bell:  
-Well, it it seems true.
+Well, it seems true.
 
 [01:59:12] Caller 14:  
-Some people they just seem to seem evil, and others they just seem to have a have a better personality.
+Some people they just seem to seem evil, and others they just seem to have a better personality.
 
 [01:59:18] Art Bell:  
 Yeah, and I can feel it. Like two seconds being in a person's presence, I know. Well, anyway,

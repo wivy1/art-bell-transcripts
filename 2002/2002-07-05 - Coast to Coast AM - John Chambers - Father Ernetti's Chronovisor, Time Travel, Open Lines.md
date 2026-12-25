@@ -35,7 +35,7 @@ And I expected that the speakers would be you know rather elderly people of von 
 Well, then it hit you exactly the way it did me. I went, "Oh my God! This really could be true." And if the Vatican really did have such thing, what would they do with it? You bet! Exactly what it is said here, they allegedly did.
 
 [00:23:17] John Chambers:  
-Well, it's you know, Ernetti. I'm sort of repeating here what what's in Peter's book, and then we did a lot of research on our own and added sections and so on. Ernetti was a Benedictine monk, Italian, a very brilliant man. Became an expert very early on. Became an expert on what's called polyphonic music. That's music that was composed from about 2000 BC to 1000 AD. Ernetti wrote a whole mess of books on the subject, also called archaic music. He was the world authority on Gregorian chant. He held the only chair in the world on polyphonic music.
+Well, it's you know, Ernetti. I'm sort of repeating here what's in Peter's book, and then we did a lot of research on our own and added sections and so on. Ernetti was a Benedictine monk, Italian, a very brilliant man. Became an expert very early on. Became an expert on what's called polyphonic music. That's music that was composed from about 2000 BC to 1000 AD. Ernetti wrote a whole mess of books on the subject, also called archaic music. He was the world authority on Gregorian chant. He held the only chair in the world on polyphonic music.
 
 [00:24:05] Art Bell:  
 Okay, well, that all sounds like various forms of altered states to me.
@@ -86,13 +86,13 @@ Well, well, one might think so. You know, I would tend to agree with you, except
 I'm with you.
 
 [00:26:55] John Chambers:  
-I, I, I. So what we're what we're talking a very, very unusual man, and you know, and and you know, all the more a guy that you can't dismiss as some kind of flake. Whatever was going on, it's very hard to just dismiss him out of hand.
+I, I, I. So what we're what we're talking a very, very unusual man, and you know, and you know, all the more a guy that you can't dismiss as some kind of flake. Whatever was going on, it's very hard to just dismiss him out of hand.
 
 [00:27:09] Art Bell:  
 Oh, I'm not doing that.
 
 [00:27:11] John Chambers:  
-No, I know that. I know that. But in generally speaking, you know, that's that's what you come up against. That's what I came up against when I began to research this material. It's, it's, you know, on the one hand, you do want to dismiss him because of some of the some of his assertions and his claims. On the other hand, you really can't. And what has happened recently, or I guess I'm sort of maybe kind of getting far away from your last question. What has happened?
+No, I know that. I know that. But in generally speaking, you know, that's what you come up against. That's what I came up against when I began to research this material. It's, you know, on the one hand, you do want to dismiss him because of some of the some of his assertions and his claims. On the other hand, you really can't. And what has happened recently, or I guess I'm sort of maybe kind of getting far away from your last question. What has happened?
 
 [00:27:35] Art Bell:  
 No, no, no. Just let me add here that I've interviewed a lot of the best, the world's best scientists, and I have no problem. You know, I pin people down. That's what I do, and I will frequently ask a theoretical physicist, or a physicist, or a man of science, "Do you believe in the God of the Bible?" You know, that's an uncomfortable question. Most of them, when really pressed, you mean the exact God of the Bible? No, I don't. I mean, that's what comes from hard science more times than not, and that's why I said what I said. So he's a priest and a physicist. My goodness. And anyway, so
@@ -251,7 +251,7 @@ Because they're afraid people will be corrupted by it.
 All right, all right, that may well be, but let's for a second imagine the Vatican actually has a photograph of the crucifixion. Now, if they really have that, I well, I guess I'm trying to imagine why they would suppress it, because it would give so many people religion. But the answer must be that in order to release that, they would have to release, I suppose, the total information on how they got it, wouldn't they?
 
 [00:41:32] John Chambers:  
-Well, and they also might be afraid that something like a chronovisor would prove that the kind of standard Catholic, I don't know, standard Catholic version of what took place was not quite true. I think they were maybe a little afraid that this that there are that they've distorted things have been distorted through the centuries, and yet they, of course, pass down give give us so much as know, black and white doctrine,
+Well, and they also might be afraid that something like a chronovisor would prove that the kind of standard Catholic, I don't know, standard Catholic version of what took place was not quite true. I think they were maybe a little afraid that this that there are that they've distorted things have been distorted through the centuries, and yet they, of course, pass down give us so much as know, black and white doctrine,
 
 [00:42:01] Art Bell:  
 Dogma. Okay, well, Father Ernetti warned that, and I'm quoting here: "The machine can produce universal tragedy." What do you imagine he might have meant by that?
@@ -285,7 +285,7 @@ No, you know we of course we researched this a lot, and as I said, we made a lot
 And you believe that the Vatican would imagine this to fall into the wrong hands?
 
 [00:44:46] John Chambers:  
-I don't know what to believe, Art. I know that François Brune he got brought out a new book in February in French publisher. It's called in English "The Vatican's New Mystery," and he again covers this, you know, the Ernetti territory that he covered first of all in '94 in another book, and he he's read our book because I know him, excellent person, and he takes issue with some of the points that we raise. For example, our translator, our Greek, our classics, Princeton classics professor, translator of the Ernetti fragment, fragment from the past.
+I don't know what to believe, Art. I know that François Brune he got brought out a new book in February in French publisher. It's called in English "The Vatican's New Mystery," and he again covers this, you know, the Ernetti territory that he covered first of all in '94 in another book, and he's read our book because I know him, excellent person, and he takes issue with some of the points that we raise. For example, our translator, our Greek, our classics, Princeton classics professor, translator of the Ernetti fragment, fragment from the past.
 
 [00:45:27] Art Bell:  
 Yes,
@@ -309,7 +309,7 @@ No. And what you've just said is really kind of exactly the position that Franç
 Now, the Catholic Church, the Vatican, a big part of Catholicism, every religion really is Faith, it's faith. Now I wonder if having actual proof of the crucifixion, even if it was exactly as we have read in the Bible, having real hardcore proof of that might remove that faith part. In some way, the Catholic Church would not want it removed.
 
 [00:47:38] John Chambers:  
-That's a terrific point. I mean, that's I I hadn't thought of that. That's a terrific point. What's the standard? The famous definition of faith. It has to do with things unseen and things unheard. And you know, if you get proof, proof, proof or disproof, have nothing to do with faith. And so if you know,
+That's a terrific point. I mean, that's I hadn't thought of that. That's a terrific point. What's the standard? The famous definition of faith. It has to do with things unseen and things unheard. And you know, if you get proof, proof, proof or disproof, have nothing to do with faith. And so if you know,
 
 [00:47:54] Art Bell:  
 It's belief in something you can't prove.
@@ -597,7 +597,7 @@ If you could understand it,
 Right?
 
 [01:06:40] Art Bell:  
-So, so, so you're giving cooperating evidence for a parallel attempt and actually, it was. It sounds like it's pretty close to the same years too.
+So you're giving cooperating evidence for a parallel attempt and actually, it was. It sounds like it's pretty close to the same years too.
 
 [01:06:51] Caller 2:  
 Well, it is, and he also mentioned Leonardo da Vinci and something to do with the Vatican in here.
@@ -795,7 +795,7 @@ The yeah? How can you say it? It's like choosing words very carefully when you s
 Okay, fine, but
 
 [01:14:58] Caller 3:  
-So so it is. There is no time.
+So it is. There is no time.
 
 [01:15:00] Art Bell:  
 Yes, but if
@@ -816,7 +816,7 @@ All right, then. All right, fine. Describe to me then what you felt, saw, or sen
 Mostly, when you call light and sound vibration, you're more cognizant of sound than you are of light. Sound has a deeper vibration. It is in the beginning was the word. This is an intuition of that. It is a sound vibration that carries you, and what you feel is absolute joy. You expand over time, and it can become like. And once again, it's not time. Expand over space, where you where what you witness are crystallic cells.
 
 [01:16:04] Art Bell:  
-All right. Well, that you know. All right. Thank you very much. In my mind, then, what you did, you may think of time travel. It sounds like an out of body experience. You know, the joy that you described is consistent with an OBE. Now, whether you actually traveled in time or not, and did it within your mind, I don't know. And for all I know, OBEs are a manner of travel in time. I I'm not sure. I guess none of us are really sure about that, are we? Wildcard line, you're on the air. Hello.
+All right. Well, that you know. All right. Thank you very much. In my mind, then, what you did, you may think of time travel. It sounds like an out of body experience. You know, the joy that you described is consistent with an OBE. Now, whether you actually traveled in time or not, and did it within your mind, I don't know. And for all I know, OBEs are a manner of travel in time. I'm not sure. I guess none of us are really sure about that, are we? Wildcard line, you're on the air. Hello.
 
 [01:16:40] Caller 4 (John):  
 Yes, this is John in Boulder, listening on KHOW out of Denver.
@@ -900,7 +900,7 @@ Richmond, Virginia. Yes, sir.
 I want to tell you about an experience I had maybe a year ago, in a Walmart. I was, I was in yeah of all places.
 
 [01:21:06] Art Bell:  
-You really of a Walmart. We're going to get a big new 177,000 foot square foot a super Walmart here in little Pahrump, Nevada, and we're all waiting for it. So, so you're telling me you can have a cool experience in a Walmart, huh?
+You really of a Walmart. We're going to get a big new 177,000 foot square foot a super Walmart here in little Pahrump, Nevada, and we're all waiting for it. So you're telling me you can have a cool experience in a Walmart, huh?
 
 [01:21:19] Caller 5:  
 Well, what it was, on the surface it looks like it could have been an ordinary happening, but it was just so unusual that you wouldn't think of it as happening in every day. I was in there with my girlfriend, and she was looking at something. We were near the entrance, and I saw a woman walk in. She was pushing an empty shopping cart,
@@ -915,7 +915,7 @@ And she had her daughter with her. And as they passed by me, the daughter reache
 Well, here's a small point. In most WalMarts I've been to, you don't get a shopping cart till you get inside. You don't push an empty one in. You know, you get them inside and then push them around and then.
 
 [01:22:20] Caller 5:  
-Well, in in the WalMart Colonial Heights, and all the time I see empty shopping carts strewn all about the parking lot.
+Well, in the WalMart Colonial Heights, and all the time I see empty shopping carts strewn all about the parking lot.
 
 [01:22:28] Art Bell:  
 All right. So in other words, you're telling me you saw the exact exact same sequence occur twice.
@@ -1260,7 +1260,7 @@ Richie, what's on your mind?
 Are you still talking about that time travel?
 
 [01:42:19] Art Bell:  
-Yeah, we're talking about. Yes, we are Richie, and a lot of other things. What What do you know?
+Yeah, we're talking about. Yes, we are Richie, and a lot of other things. What do you know?
 
 [01:42:25] Caller 11 (Richie):  
 I basically believe in that. Do you know those stories about that dude who invented that time travel machine?
@@ -1353,7 +1353,7 @@ Yeah, I got it when I was ten years old.
 Your mama, your mama, you're telling me your mama let you have a motorcycle at ten?
 
 [01:45:17] Caller 12 (Gilbert):  
-Actually, I bought it myself. I worked summers, and and yeah, and actually bought a brand new one by the time I was thirteen. I bought my third one when I was thirteen, and was racing by the time I was twenty.
+Actually, I bought it myself. I worked summers, and yeah, and actually bought a brand new one by the time I was thirteen. I bought my third one when I was thirteen, and was racing by the time I was twenty.
 
 [01:45:26] Art Bell:  
 Oh my god!
@@ -1505,7 +1505,7 @@ Well, I've talked to people that doesn't, you know, they don't seem like they ha
 Yeah. No. Listen, I understand what you're saying, but you're saying that the room went away, the senses, the smell.
 
 [01:52:32] Caller 13 (Sue):  
-Well, everything about it came back, and and it was so. I mean, it was just so real. But then I started to think about it a little bit more. And when I was younger, around that age, I would have always a sense of someone watching me. Oh. So I'm thinking there might be a connection to the fact that this event happens now, where I flash back to being, you know, 14.
+Well, everything about it came back, and it was so. I mean, it was just so real. But then I started to think about it a little bit more. And when I was younger, around that age, I would have always a sense of someone watching me. Oh. So I'm thinking there might be a connection to the fact that this event happens now, where I flash back to being, you know, 14.
 
 [01:53:00] Art Bell:  
 Yes.
@@ -1567,7 +1567,7 @@ Oh, I don't care.
 Go ahead.
 
 [01:56:31] Caller 14 (Eric):  
-Okay. It says basically how how's this for innovative marketing techniques? Disney is planning to create crop circles around the world as part of his advertising campaign for the movie Signs. Disney source told the UK based website, "We will carve out crop circles at unnamed sites." The movie studio did not disclose how it will publicly announce which crop circles are the ones created by Disney and which are supposedly real, or when its marketing campaign will begin?
+Okay. It says basically how's this for innovative marketing techniques? Disney is planning to create crop circles around the world as part of his advertising campaign for the movie Signs. Disney source told the UK based website, "We will carve out crop circles at unnamed sites." The movie studio did not disclose how it will publicly announce which crop circles are the ones created by Disney and which are supposedly real, or when its marketing campaign will begin?
 
 [01:57:02] Art Bell:  
 Yeah, that'd be serious marketing, all right. But that doesn't that does not affect the mystery of the crop circles to me because they've been going on before. Signs was the gleam in any movie producer's whatever wherever they get their gleam. You follow me? They've been going on for a long time now. So
@@ -1909,7 +1909,7 @@ And then you're telling me 30 minutes later you came home. You came home for wha
 That's correct.
 
 [02:12:59] Caller 17 (Don):  
-It it puzzled me for a while. But the strange thing was happened sometime. It was a few months this year. Her and some of her teacher friends went to see the movie Vanilla Sky.
+It puzzled me for a while. But the strange thing was happened sometime. It was a few months this year. Her and some of her teacher friends went to see the movie Vanilla Sky.
 
 [02:13:10] Art Bell:  
 Yes.

@@ -988,7 +988,7 @@ Okay, I was going to guess at two plus gigahertz somewhere.
 It's somewhere in that ballpark, I believe.
 
 [01:13:34] Art Bell:  
-Mm-hmm. All right. So your forecast for this comet, and this this surprised me when we talked the other day. I had thought that around April 1st at the latest it would be at its brightest, but that is not necessarily so. And the truth is, you said it could continue to brighten through April. Is that right?
+Mm-hmm. All right. So your forecast for this comet, and this surprised me when we talked the other day. I had thought that around April 1st at the latest it would be at its brightest, but that is not necessarily so. And the truth is, you said it could continue to brighten through April. Is that right?
 
 [01:13:58] Alan Hale:  
 Through part of April. My feeling is is well, its brightest will probably be right at the near the very beginning of April. It may start to fade slowly, although with who knows? again, these comets do weird things from time to time. But the tail development will will probably be better towards the middle of April. I mean, that's I'm kind of assuming here that comet's going to behave like a typical comet and, of course, get dangerous after a while. But but the comet should be a brilliant object at least through the end of April, at least, and will actually still be bright, although fading by May and June still. But
@@ -1039,7 +1039,7 @@ We've had we actually had an occurrence of that in the early 1970s. Object was p
 And I think they've got some video of that.
 
 [01:17:07] Alan Hale:  
-Oh yeah, some dramatic video of that. This was in the middle of the afternoon. It was apparently a brilliant object, and then just kind of scooted on back into space. It didn't do anything to the Earth other than turn some some people's attention toward this thing.
+Oh yeah, some dramatic video of that. This was in the middle of the afternoon. It was apparently a brilliant object, and then just kind of scooted on back into space. It didn't do anything to the Earth other than turn some people's attention toward this thing.
 
 [01:17:22] Art Bell:  
 What about something, say a mile or so wide, doing the same thing, or something the size of Hale-Bopp doing that?
@@ -1141,7 +1141,7 @@ Oh, good question.
 I'm not extremely familiar with the Van Flandern idea. I think that's a fairly old one, which at least some of the more recent observations seem to have thrown out. Specifically, the the Giotto flyby of Halley back in the mid 1980s. The feeling from about Shoemaker-Levy 9 is that this was a single object. It has been in orbit around Jupiter since the early 1920s, and I'm kind of pulling these years out of the top of my head here. And on its previous close approach to Jupiter in July of 1992, it passed close enough to Jupiter that the type tidal effects resulting from Jupiter's gravity were, in fact, able to rip it into the several pieces that we saw when the comet was discovered about a year later.
 
 [01:24:52] Art Bell:  
-Okay, then then you don't subscribe to the Van Flandern model, which suggests that a comet is made up of a lot of little pieces orbiting together.
+Okay, then you don't subscribe to the Van Flandern model, which suggests that a comet is made up of a lot of little pieces orbiting together.
 
 [01:25:03] Alan Hale:  
 I think at this point the evidence seems to argue against that. Again, we have not seen much in the way of cometary nuclei. I guess the closest we have, again, the Giotto flyby of Halley and the other spacecraft, 11 years ago, and also when we when comet Hyakutake came by the Earth a year ago, to my knowledge, there was only one signal that came back from the the Goldstone radar bounce experiment.
@@ -1213,13 +1213,13 @@ They found what, please?
 They said that below the sea off of Okinawa.
 
 [01:27:20] Art Bell:  
-I've been. Oh yes, I've been hearing rumors of this for some time, and I think there was a guest on the Laura Lee show at some was was talking about this. And I spent a decade of my life on the island of Okinawa, so I know. I'll be looking into it. Anyway, your question?
+I've been. Oh yes, I've been hearing rumors of this for some time, and I think there was a guest on the Laura Lee show at some was talking about this. And I spent a decade of my life on the island of Okinawa, so I know. I'll be looking into it. Anyway, your question?
 
 [01:27:38] Caller 2 (Robert):  
 Yes, Doctor. With the recent addition to Hubble, they I heard on news releases that they are viewing Hale-Bopp. Do you have any information as to what actually is going on through Hubble?
 
 [01:27:56] Art Bell:  
-All right. Yes, that is a good question. the The new additions to Hubble apparently better vision, able to look at different parts of the light spectrum. Or I really don't know
+All right. Yes, that is a good question. The new additions to Hubble apparently better vision, able to look at different parts of the light spectrum. Or I really don't know
 
 [01:28:07] Alan Hale:  
 Specifically the infrared.
@@ -1240,7 +1240,7 @@ Right.
 Oh, that is sad.
 
 [01:29:37] Alan Hale:  
-It is. It would be great. Of course, we got some some interesting images as the comet coming in with Hubble, and I'm sure, although I can't, I guess I can't speak for the scientists who are actually going to be putting for time on this. Although, but I'm quite sure they're going to be observing it as it recedes.
+It is. It would be great. Of course, we got some interesting images as the comet coming in with Hubble, and I'm sure, although I can't, I guess I can't speak for the scientists who are actually going to be putting for time on this. Although, but I'm quite sure they're going to be observing it as it recedes.
 
 [01:29:52] Art Bell:  
 Let me ask you, Doctor, about a rumor that's out there that after your discovery of Hale-Bopp, along with Tom Bopp, and oh, I've got to ask about Tom Bopp. That people went back and looked at some old plates, and found Hale-Bopp from a deep space photography done by large telescopes long ago. Is there anything to that?
@@ -1285,7 +1285,7 @@ Huh.
 Tom is an amateur astronomer who works and lives around Phoenix and was out with a few of his friends when he found the same little fuzzy object that I did at around the same time, and we've gotten to know each other. We've met met on a few occasions. We've done a few joint appearances, and he has done a few speaking engagements on his own. He's a a quieter guy than I am. I he knows how to keep his mouth shut, whereas I don't. And but he's actually an incredibly nice guy, and is helping with this world pedestal that we're kind of being both kind of being put on for a while.
 
 [01:32:46] Art Bell:  
-It it really is going to be a kind of an interesting couple of months for you now, because I think even though the media at a gigantic level has not yet grasped this, they're about to.
+It really is going to be a kind of an interesting couple of months for you now, because I think even though the media at a gigantic level has not yet grasped this, they're about to.
 
 [01:32:58] Alan Hale:  
 Yeah, they they're in the process of doing that right now. I've had, I'm getting, like I say, quite a few interviews. I give three or four interviews a day right now.
@@ -1303,7 +1303,7 @@ All right. Well, you haven't done it, so I'm going to make you do it. You have a
 Yes, it is.
 
 [01:33:20] Art Bell:  
-And tell us a little about about the book.
+And tell us a little about the book.
 
 [01:33:24] Alan Hale:  
 Okay. It's of course I had to capitalize on this thing like anyone should, and
@@ -1330,7 +1330,7 @@ Okay, it should be available in bookstores. I know Barnes and Noble is carrying 
 All right.
 
 [01:35:06] Alan Hale:  
-I think some of the other chain bookstores are as well. I know because I I know I've done a couple book signings at a couple of these other places. It is directly available from the publisher. That's High Lonesome Books in Silver City, New Mexico. They have a one eight hundred number.
+I think some of the other chain bookstores are as well. I know because I know I've done a couple book signings at a couple of these other places. It is directly available from the publisher. That's High Lonesome Books in Silver City, New Mexico. They have a one eight hundred number.
 
 [01:35:21] Art Bell:  
 All right, go ahead. Let's hear it.
@@ -1357,7 +1357,7 @@ All right. you know, you sort of stopped when you got toward the end there, and 
 It's given me a chance to actually make a career out of science. I guess if I could put it in a nutshell. I think we talked about this a little bit earlier. That I was one of those who was inspired by Apollo and so on to go pursue a career in science. And there were quite a few of us in our generation that were inspired to do just that. And so we went through all the rigors of college and majoring in one of the sciences and going through graduate school. And let me tell you, graduate school is no picnic. It's a definitely a lot of work.
 
 [01:36:33] Art Bell:  
-If if this turns out to be your legacy, and we'll all end up with some sort of legacy, whatever we're remembered for, it wouldn't be that bad, would it?
+If this turns out to be your legacy, and we'll all end up with some sort of legacy, whatever we're remembered for, it wouldn't be that bad, would it?
 
 [01:36:43] Alan Hale:  
 No, it would not. Certainly, getting my name on something like this. Of course, I'm still approaching this with the idea that I've got the-I'd like to think another thirty or forty years of my life left.
@@ -1501,7 +1501,7 @@ And we and the tradition, the tradition of naming comets for the discoverers goe
 Yes,
 
 [01:45:42] Alan Hale:  
-The orbit we have tells us that Hale-Bopp was around 4,200 years ago. My understanding is is that there has been one record of a comet from the year, I believe, 2192 BC, but that there's not enough information, at least at this point, to tell us whether or not that's a record of Hale-Bopp or whether it's a record of one of the other great comets that certainly must have been around at that time.
+The orbit we have tells us that Hale-Bopp was around 4,200 years ago. My understanding is that there has been one record of a comet from the year, I believe, 2192 BC, but that there's not enough information, at least at this point, to tell us whether or not that's a record of Hale-Bopp or whether it's a record of one of the other great comets that certainly must have been around at that time.
 
 [01:46:09] Art Bell:  
 All right, doctor, I would be remiss if I did not ask you the following question, and that is, you spend a lot of time looking at the sky. A lot of people don't. They look straight ahead. They drive. They don't look at the sky, so they don't see things. But you're a guy who's looked at the sky for a long time. There has been a UFO flap going on in this country since Roswell or before, and with all the time that you have looked at the sky, have you ever seen anything that you just flat couldn't explain?
@@ -1543,7 +1543,7 @@ Yeah, here in New Mexico, we get them once every few years, and it was very impr
 Couldn't explain. All right. Now a pretty sensitive question. You're a very mainstream kind of guy. Now you've discovered a comet that goes by your name forevermore. Very mainstream. If you saw something, honest answer called for here. That you absolutely couldn't explain. Would you? Would you report it? Would you think real hard before you reported it, from a career point of view?
 
 [01:48:34] Alan Hale:  
-Ah, I would certainly report it. There was something that I could not explain. I mean, I, I have what I'd like to think is a fair amount of knowledge about the universe around me, but I certainly don't know everything, and science as a whole does not know everything. Doesn't even come close to knowing everything. There are certainly a lot of things that we don't understand.
+Ah, I would certainly report it. There was something that I could not explain. I mean, I have what I'd like to think is a fair amount of knowledge about the universe around me, but I certainly don't know everything, and science as a whole does not know everything. Doesn't even come close to knowing everything. There are certainly a lot of things that we don't understand.
 
 [01:48:53] Art Bell:  
 Right.
@@ -1552,7 +1552,7 @@ Right.
 So I would certainly report it to my fellow astronomers, and let them know, hey, I saw something. What do you think of this? And it would depend on whether it was a one-time event. If it was just a one-time event that never was repeated, I would kind of have a tendency to just distrust my own senses.
 
 [01:49:12] Art Bell:  
-Ah, there you are. That's that's I guess what I meant. And and though even though you thought you saw it, or even you even if you were sure you saw it, if it wasn't repeatable and demonstrable, it would be career threatening, would it not, to report it?
+Ah, there you are. That's I guess what I meant. And though even though you thought you saw it, or even you even if you were sure you saw it, if it wasn't repeatable and demonstrable, it would be career threatening, would it not, to report it?
 
 [01:49:25] Alan Hale:  
 I don't think it would be career threatening. I mean, I it just the way I approach things is I know that our senses can sometimes deceive us. There have been times when I have been almost sleepy, and I've almost felt detached from my own body, and yet it's just a state of, you know, I have like three fourths of sleep, and my consciousness is starting to slip away from me a little bit.
@@ -1561,7 +1561,7 @@ I don't think it would be career threatening. I mean, I it just the way I approa
 Sure.
 
 [01:49:49] Alan Hale:  
-And you know, we can be deceived by our own senses. We can be deceived by our own preconceived notions from time to time. I guess it would depend upon the situation. I mean, if I if I actually had photographs of the thing and some sort of records which I could show to someone else, I would certainly feel no hesitation at all about coming up, calling up some of my astronomer colleagues.
+And you know, we can be deceived by our own senses. We can be deceived by our own preconceived notions from time to time. I guess it would depend upon the situation. I mean, if I actually had photographs of the thing and some sort of records which I could show to someone else, I would certainly feel no hesitation at all about coming up, calling up some of my astronomer colleagues.
 
 [01:50:08] Art Bell:  
 Oh, that's good. Physical
@@ -1627,7 +1627,7 @@ Really.
 Really. And you can get some gorgeous pictures that way if you have a bright enough comet.
 
 [01:51:39] Art Bell:  
-Aha! Instead of and see, I went out and bought this camera attachment for my my Meade, and I've been so disappointed in what I saw in the Meade that that's a very very good idea. So you say regular thirty-five. What speed film?
+Aha! Instead of and see, I went out and bought this camera attachment for my Meade, and I've been so disappointed in what I saw in the Meade that that's a very very good idea. So you say regular thirty-five. What speed film?
 
 [01:51:53] Alan Hale:  
 Pretty fast. I've been using four hundred or a thousand.
@@ -1648,7 +1648,7 @@ If I may, in my book, I've got some examples of some comet photographs I've take
 Okay.
 
 [01:52:15] Alan Hale:  
-And in fact, I have a lovely picture of Comet Hyakutake that I managed to take the night it came by the North Pole a year ago. When I was able able to get away with a five minute exposure without trailing, but that's kind of unusual.
+And in fact, I have a lovely picture of Comet Hyakutake that I managed to take the night it came by the North Pole a year ago. When I was able to get away with a five minute exposure without trailing, but that's kind of unusual.
 
 [01:52:27] Art Bell:  
 Wow. Depends, I guess, on the state of the atmosphere,
@@ -1675,7 +1675,7 @@ Yes, sir.
 And we're getting a really nice view of this comet up here.
 
 [01:53:17] Art Bell:  
-Like it's about an inch long in the sky to the naked eye. Would Would the the view that far north, doctor, be any different?
+Like it's about an inch long in the sky to the naked eye. Would the view that far north, doctor, be any different?
 
 [01:53:26] Alan Hale:  
 It would be higher in the sky, and from that latitude, I believe it may be circumpolar. Now, it may not set. It may stay above the horizon all night. My My caller might be able to tell me that.
