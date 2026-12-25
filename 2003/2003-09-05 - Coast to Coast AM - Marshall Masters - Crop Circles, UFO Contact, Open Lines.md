@@ -2744,10 +2744,10 @@ That's really great, but I want to see a picture of you.
 Well, I'm sure we can arrange that. Oh, good. Okay.
 
 [02:37:55] Caller 33 (Diana):  
-Will Will you say it on the air where we can look?
+Will you say it on the air where we can look?
 
 [02:37:57] Art Bell:  
-Yeah, sure. Why not? Next time I'm on, I'll I'll take a picture, and you can see the new me.
+Yeah, sure. Why not? Next time I'm on, I'll take a picture, and you can see the new me.
 
 [02:38:04] Caller 33 (Diana):  
 Thank you very much, and congratulations.

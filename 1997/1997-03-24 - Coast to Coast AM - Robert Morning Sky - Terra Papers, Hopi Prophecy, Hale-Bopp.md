@@ -395,7 +395,7 @@ Thank you. It is KTNN, and indeed, it is a 50,000 watt big clear channel radio s
 That's correct,
 
 [01:07:13] Art Bell:  
-And so that's why we'll be on the air on the on the thirty first.
+And so that's why we'll be on the air on the thirty first.
 
 [01:07:18] Robert Morning Sky:  
 And it is. I have to tell you that that's quite a compliment to you, sir, because there are a lot of Native Americans, and again, I don't want to speak for them, but I will say that in several of the powwows, and when I do get an opportunity to have exchanges with them, one of the first things that they commented when I started talking was, "How can you do this? How can you go out there with these people who are, again, using their words nonsense? They don't. I mean, self-aggrandizing, blah blah." It takes a great deal for a group like Native Americans as a whole, who have. I mean, you've got to realize that history has not been kind to the Native American in their relationship with the average American male throughout history. So, I got to tell you, that that should be quite a compliment. That's quite a feather in your cap.
@@ -1771,7 +1771,7 @@ I was wondering if you had gotten my fax. I did it about an hour ago.
 What was it about?
 
 [02:49:20] Caller 24 (Steve):  
-It was. I was asking if if you're familiar with Stephen King's book The Stand.
+It was. I was asking if you're familiar with Stephen King's book The Stand.
 
 [02:49:27] Art Bell:  
 Oh, of course.

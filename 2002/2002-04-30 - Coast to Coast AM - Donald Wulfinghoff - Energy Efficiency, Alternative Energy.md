@@ -1409,7 +1409,7 @@ Yeah, we know where they're sold, and they're all over the world, and it's been 
 It's being put to use. In other words, you are able to look at places where your suggestions and ideas have been implemented and are working.
 
 [01:58:38] Donald Wulfinghoff:  
-I know where we're I know where we're selling the book, which is, as I say, all over the earth.
+I know where we're selling the book, which is, as I say, all over the earth.
 
 [01:58:43] Art Bell:  
 Yeah, but what about implementation of what's in it?

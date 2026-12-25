@@ -398,7 +398,7 @@ I'm calling from Halifax, Nova Scotia, Canada.
 Way up in Nova. Oh, right, Nova Scotia. Glad to hear from you.
 
 [00:32:01] Caller 4:  
-Oh, good to good to be on the air. I have a comment and a question.
+Oh, good to be on the air. I have a comment and a question.
 
 [00:32:05] Art Bell:  
 All right.

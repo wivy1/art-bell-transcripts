@@ -248,7 +248,7 @@ We'll get to see Kevin. All right.
 Right.
 
 [00:17:56] Art Bell:  
-How how did you feel about television, Kevin?
+How did you feel about television, Kevin?
 
 [00:18:00] Kevin Randle:  
 I think it's a wonderful medium and it's probably here to stay.

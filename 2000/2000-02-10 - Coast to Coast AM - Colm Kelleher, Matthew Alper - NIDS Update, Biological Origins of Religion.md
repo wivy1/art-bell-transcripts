@@ -681,7 +681,7 @@ And his his name is Doctor Sadwin, and he was the chief of neuropsychiatry at Gr
 Sure.
 
 [01:10:12] Matthew Alper:  
-And he wrote me. He sent me a whole package of pamphlets he had written on on brain on head trauma and brain trauma. That's his specialty. And he he said that's amazing. My friend told me about you, and and he gave me he got me a copy of your book. And all my life I've been doing these cases with head injuries, and I find that you know I've always been fascinated. Why do these people, after they get banged in the head, you know, become suddenly religious? And so there there are a number of cases of this. As a matter of fact, are
+And he wrote me. He sent me a whole package of pamphlets he had written on on brain on head trauma and brain trauma. That's his specialty. And he he said that's amazing. My friend told me about you, and he gave me he got me a copy of your book. And all my life I've been doing these cases with head injuries, and I find that you know I've always been fascinated. Why do these people, after they get banged in the head, you know, become suddenly religious? And so there there are a number of cases of this. As a matter of fact, are
 
 [01:10:44] Art Bell:  
 There are there any cases going the other way?

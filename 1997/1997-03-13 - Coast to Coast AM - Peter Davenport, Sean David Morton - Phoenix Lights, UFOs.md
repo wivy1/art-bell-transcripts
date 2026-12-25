@@ -975,7 +975,7 @@ Jeff Broadstreet is the man who's actually doing the documentary on this.
 When do we get to see it?
 
 [02:02:53] Sean David Morton:  
-It'll be out I think next month. Next month. So you get the you get the preview on the show now. The only other person that's actually been allowed to see it Chris Criswell, who was a special effects artist, and he was brought in to judge it. And Bob Dean.
+It'll be out I think next month. Next month. So you get the preview on the show now. The only other person that's actually been allowed to see it Chris Criswell, who was a special effects artist, and he was brought in to judge it. And Bob Dean.
 
 [02:03:06] Art Bell:  
 And what did they? What did they say?
@@ -1164,7 +1164,7 @@ What is this thing, Sean?
 I have I I don't know. It could be one of three things. One, it could be a genetic experiment of some kind, literally because it seems to have insect characteristics, reptilian characteristics, gray et characteristics. The creatures are appear to be chameleonic; They can change color. They're amphibious because they actually use the water systems, what they call the impulsive oros, which are like the sewers, and and they live in the swamps. And of course, all the brush there is about three feet high, so it's very frightening. It became such a panic while I was there that I I literally for three nights was tromping through the jungle, armed to the teeth with machetes and machine guns, with the civil defense force and the national guard beating the bushes for these things because it was destroying the livestock in Puerto Rico. The second thing this could be is some kind of cyclical creature, in other words, like a phoenix that maybe lays its eggs like once every hundred years or so, and then pops up in cycle, and will suck the blood out of various creatures, and then and then go back dormant again to pop up in another hundred years. Now remember too, the Puerto Rico being unique is that there's a cave system there with the rainforest, the El Yunque rainforest, which has been closed by the military. By the way, about three weeks ago, they closed the entire El Yunque rainforest down because there have been so many sightings and photographs, not only of ETs and chupacabras, but these very unusual kind of gray aliens with sort of sort of an odd blonde hair. With they look like elves, literally look like sprites, that and that that we've run some photos of on Strange Universe. The other thing that I can think of is that that maybe it's something that's interdimensional. That literally, as we approach this great change, that the that the walls between dimensions are actually getting thinner, and these things are actually popping through the dimensions. Or my favorite theory is that maybe maybe some UFOs stopped for gas and they left the window down, and Skippy got out the window, and and that's what the abductions about. They're picking people up, showing a picture, saying, "Have you seen Skippy?"
 
 [02:37:10] Art Bell:  
-All right, all right. On that note, let's go back to the phones. I've I I promised everybody wild card line. You're on the air with Sean David Morton. Hi,
+All right, all right. On that note, let's go back to the phones. I've I promised everybody wild card line. You're on the air with Sean David Morton. Hi,
 
 [02:37:18] Caller 3:  
 Hi, Art and Sean. First of all, real quick, Art, I've got that Mir space thing downloaded. I'm going to try and get it translated by my Russian teacher tomorrow, and if I have success.
