@@ -2117,13 +2117,13 @@ Of course.
 I have a question. He was talking about it reaching the tilt of the globe being 17%. Well, which way would it be tilting? Which degrees? Also, and how would it affect the satellites?
 
 [02:40:06] Edward A. Dames:  
-Communication satellites and geopositioning systems would be no more. It wouldn't work anymore. And who would care anyway? And what I said was seventeen degrees, not 17%. And that's just nominal.
+Communication satellites and geopositioning systems would be no more. It wouldn't work anymore. And who would care anyway? And what I said was 17 degrees, not 17%. And that's just nominal.
 
 [02:40:21] Caller 7 (Jerry):  
 17%, yes.
 
 [02:40:22] Art Bell:  
-Yes, seventeen degrees.
+Yes, 17 degrees.
 
 [02:40:22] Edward A. Dames:  
 And we don't know.

@@ -1819,7 +1819,19 @@ All right.
 You take care.
 
 [01:55:45] Art Bell:  
-Thank you. Yeah. Pretty weird. There is a story about a man again whose porch was scratched or damaged in some manner. His dog was bitten. He saw an alien. He saw some kind of craft. He's willing to take a lie detector test, and this apparently is in the Nashville press. And the first I heard of it was a fax I got, and then several successive calls confirming the story. Very odd. Wildcard line, you're on the air. Hello. Hello. Hello. Yes, it is. Turn your radio off, please.
+Thank you. Yeah. Pretty weird. There is a story about a man again whose porch was scratched or damaged in some manner. His dog was bitten. He saw an alien. He saw some kind of craft. He's willing to take a lie detector test, and this apparently is in the Nashville press. And the first I heard of it was a fax I got, and then several successive calls confirming the story. Very odd. Wildcard line, you're on the air. Hello.
+
+[01:56:20] Caller 23:  
+Hello?
+
+[01:56:21] Art Bell:  
+Hello.
+
+[01:56:21] Caller 23:  
+Is this Art Bell?
+
+[01:56:22] Art Bell:  
+Yes, it is. Turn your radio off, please.
 
 [01:56:24] Caller 23:  
 Okay, sure. You know this immortality thing. I wrote you a letter or sent you a fax. You were asking about time travel and immortality.

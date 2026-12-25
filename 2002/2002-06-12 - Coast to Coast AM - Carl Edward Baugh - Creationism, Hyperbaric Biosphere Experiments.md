@@ -812,13 +812,13 @@ Under those conditions, communication between cells and the fabric necessary-the
 They do fruit fly experiments because they multiply quickly. The generations come and go by our standards very, very quickly, so you can see changes very, very quickly. That's the idea, right?
 
 [01:14:49] Carl Edward Baugh:  
-Right. Egg to larva to pupa, fourteen days.
+Right. Egg to larva to pupa, 14 days.
 
 [01:14:51] Art Bell:  
 There you go.
 
 [01:14:52] Carl Edward Baugh:  
-Fourteen days in the phase, the living phase. In the second generation, Art, we tripled by putting them in this context, you ask, what was it like with doubling the atmospheric pressure, with increasing the electromagnetic field, not in an AC current but a DC current that is vitally important.
+14 days in the phase, the living phase. In the second generation, Art, we tripled by putting them in this context, you ask, what was it like with doubling the atmospheric pressure, with increasing the electromagnetic field, not in an AC current but a DC current that is vitally important.
 
 [01:15:12] Art Bell:  
 Okay.
