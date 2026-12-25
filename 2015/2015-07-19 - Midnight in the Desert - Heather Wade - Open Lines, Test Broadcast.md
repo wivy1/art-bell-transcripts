@@ -973,7 +973,7 @@ We sound great. We sound fantastic.
 So it's clear and all that stuff.
 
 [01:06:30] Caller 8 (Nathan):  
-Yeah, I'm. I'm listening on my earphones, and I sound great.
+Yeah, I'm listening on my earphones, and I sound great.
 
 [01:06:34] Art Bell:  
 Okay. The second question is, what would you like to see this program talk about?
