@@ -1778,7 +1778,7 @@ Wow! All right, hold on, Professor. My, my, my, my, my. Where have we've been he
 Wanna take a ride? … on the Premiere Radio Networks.
 
 [02:33:58] Art Bell:  
-You are listening to a professor of geological sciences at the University of Washington, Seattle, Peter D. Ward, and we're allowing you to ask questions. Pretty interesting stuff, I would say. How about you? Ninety-nine point nine percent probability it'll be at man's hand.
+You are listening to a professor of geological sciences at the University of Washington, Seattle, Peter D. Ward, and we're allowing you to ask questions. Pretty interesting stuff, I would say. How about you? 99.9% probability it'll be at man's hand.
 
 [02:34:26] Art Bell:  
 Now here's an interesting question, Professor. Somebody named Breeze from Hilo, Hawaii asks: Could we perhaps, under dire circumstances, genetically modify ourselves into aquatic beings? In other words, go mermaid, maybe human-dolphin crossbreed, something or another, genetically change ourselves so that if something awful happens, we can dive in and let it wash over us.
@@ -1892,7 +1892,7 @@ Good morning.
 Good morning to you. Where are you?
 
 [02:42:12] Caller 9:  
-In Hollywood, Florida, listening on News Radio six ten WIOD.
+In Hollywood, Florida, listening on News Radio 610 WIOD.
 
 [02:42:16] Art Bell:  
 That's the way to do it.
@@ -2057,7 +2057,7 @@ Oh boy, yeah, completely. The way carbon dioxide works now, when you double the 
 right?
 
 [02:51:43] Peter D. Ward:  
-Mostly nitrogen, a little bit of oxygen, and a tiny, tiny bit. So we are simply doubling a tiny trace amount, and up goes the temperature, one point five. Doubled again, another one point five. Doubled again, animal life on this planet stops at a temperature of forty-five degrees centigrade. So when you're looking at about one hundred and forty, one hundred and fifty degrees, the mitochondria in our cells quit working. That's the upper limit for life on the planet.
+Mostly nitrogen, a little bit of oxygen, and a tiny, tiny bit. So we are simply doubling a tiny trace amount, and up goes the temperature, one point five. Doubled again, another one point five. Doubled again, animal life on this planet stops at a temperature of 45 degrees centigrade. So when you're looking at about one hundred and forty, one hundred and fifty degrees, the mitochondria in our cells quit working. That's the upper limit for life on the planet.
 
 [02:52:10] Art Bell:  
 Really?

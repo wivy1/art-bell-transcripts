@@ -95,7 +95,7 @@ Yes, yes, as I understand it, this is what they are.
 All right, so I've always been trying to get this straight in my mind. I lean toward reincarnation. I think reincarnation is probably true. That's a personal view. but what you're saying is, this person, this master, somehow got off that great cycle of reincarnation, life after life after life after life, and ascended to something greater and eternal.
 
 [00:11:56] Lori Toye:  
-That's right, to another dimension. And when when they do go to this next dimension of understanding and expression, that then they dedicate their life in service to their other brothers and sisters who are still trapped, so to speak, in this other other lower dimension. And they help them develop spiritually so that they may achieve the same freedom that they are now enjoying. It was really fascinating to me at the time because I hadn't ever been exposed to anything of that nature. I had, you know, been raised on a farm and was a Missouri Synod Lutheran. So this was very intriguing to me. And so I said, well, listen, why don't you give me some material that I can read, you know, about this man and his teaching, and I'll see if it's if it's something that I'm interested in. And I picked up [unclear: a rat] and I left. And at that moment, Art, I didn't realize it then, but I became a student of the Ascended Masters, and I studied their teachings for about five years. The lady later on, her name Florence, became a good friend of mine, and she sort of directed me to different teachings that I could read, you know, where I could gain a greater understanding.
+That's right, to another dimension. And when when they do go to this next dimension of understanding and expression, that then they dedicate their life in service to their other brothers and sisters who are still trapped, so to speak, in this other other lower dimension. And they help them develop spiritually so that they may achieve the same freedom that they are now enjoying. It was really fascinating to me at the time because I hadn't ever been exposed to anything of that nature. I had, you know, been raised on a farm and was a Missouri Synod Lutheran. So this was very intriguing to me. And so I said, well, listen, why don't you give me some material that I can read, you know, about this man and his teaching, and I'll see if it's something that I'm interested in. And I picked up [unclear: a rat] and I left. And at that moment, Art, I didn't realize it then, but I became a student of the Ascended Masters, and I studied their teachings for about five years. The lady later on, her name Florence, became a good friend of mine, and she sort of directed me to different teachings that I could read, you know, where I could gain a greater understanding.
 
 [00:13:16] Art Bell:  
 You must have later asked her to come out of the blue and to make a comment the way she did to you in the store.
@@ -143,7 +143,7 @@ All right, Lori, relax for a minute. We're at the bottom of the hour. We'll be r
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now, here again, Art Bell.
 
 [00:19:58] Art Bell:  
-Ah, good morning everybody, and look out Lori Toye's website. Here it comes. We just got a link up to I Am America, which is Lori Toye's brand new website, and I hope it can handle the traffic. But if you'd like to see what it looks like, if you'd like to find out how to get a free a free copy of her newsletter, boy is she in for it. I'll go on up to my website now, and you'll see a link to I Am America, of course, my site is `www.artbell.com`. That's `www.artbell.com`.
+Ah, good morning everybody, and look out Lori Toye's website. Here it comes. We just got a link up to I Am America, which is Lori Toye's brand new website, and I hope it can handle the traffic. But if you'd like to see what it looks like, if you'd like to find out how to get a free copy of her newsletter, boy is she in for it. I'll go on up to my website now, and you'll see a link to I Am America, of course, my site is `www.artbell.com`. That's `www.artbell.com`.
 
 [00:20:38] Art Bell:  
 Back now to Lori Toye. Lori, I have struggled all my life to understand the life cycle. What lies beyond this physical life that we have? And I've really I've spent a lot of my life in that quest to try and understand it. Are you certain in your own mind that you do understand it?
@@ -197,7 +197,7 @@ Maybe in that spirit. Yeah,
 And I guess if we embrace the idea of reincarnation, it's a good day to to live, live and die, to be spiritually immortal, to realize that we go beyond this existence.
 
 [00:23:30] Art Bell:  
-Yes, yes, I guess we do. But I, I, I so wonder in what form.
+Yes, yes, I guess we do. But I so wonder in what form.
 
 [00:23:35] Lori Toye:  
 Yeah, I think we all do. How could we not?
@@ -341,7 +341,7 @@ I don't remember it.
 But I love John Wayne.
 
 [00:35:33] Art Bell:  
-Here's the premise: There was an airplane crossing the Pacific Ocean. In those days, you know, they were prop engine planes. It's an old movie, and there would come a time when you'd get just past midway in your journey, and there'd be a little light that would come up on in the cockpit, and it would say "Point of No Return." In other words, you've now used up X number of gallons of gas or fuel, and you can only go forward to where you're going to go. You no longer have enough gas to turn around and go back to Los Angeles. And, and I think that that that the world's little red light came on a while ago.
+Here's the premise: There was an airplane crossing the Pacific Ocean. In those days, you know, they were prop engine planes. It's an old movie, and there would come a time when you'd get just past midway in your journey, and there'd be a little light that would come up on in the cockpit, and it would say "Point of No Return." In other words, you've now used up X number of gallons of gas or fuel, and you can only go forward to where you're going to go. You no longer have enough gas to turn around and go back to Los Angeles. And I think that the world's little red light came on a while ago.
 
 [00:36:17] Lori Toye:  
 I would tend to agree with you, although I'm sure the spiritual teachers would say no that there, you know, that we can we can make a difference every every day through the choices that we make.
@@ -683,7 +683,7 @@ Yeah, well, did our thoughts create the nature reality? Yes. I've always, I know
 I want to ask you. I want to ask you about a very personal worry, and I've thought about it, and I bet you have too, and that is that when you go public as a prophet and you predict truly catastrophic earth changes of the kind that you are predicting. That you're going to cause them to occur.
 
 [01:02:06] Lori Toye:  
-A lot of people, you know, say that you know often about prophets who do this type of work. But I I also feel that you know when you understand what prophecy is as a spiritual teaching, and and that is a process that prophecy within itself is a good process for anyone to go through because it allows you then to to work through fear, and and purify you know and and and renew yourself in essence.
+A lot of people, you know, say that you know often about prophets who do this type of work. But I I also feel that you know when you understand what prophecy is as a spiritual teaching, and that is a process that prophecy within itself is a good process for anyone to go through because it allows you then to work through fear, and purify you know and renew yourself in essence.
 
 [01:02:34] Art Bell:  
 You're doing that process.
@@ -1145,7 +1145,7 @@ Well, you know, I I still would would say, you know, coastal areas, watch out.
 Islands, watch out.
 
 [01:30:05] Lori Toye:  
-Islands, watch out. But you know, there is a a protected area that is partially in Alaska, that is is is up there. And if you if you get an American or be a Freedom Star map, the world map, you'd be able to see that vortex area, which is prophecy to be a safe area during the time of the changes.
+Islands, watch out. But you know, there is a protected area that is partially in Alaska, that is up there. And if you get an American or be a Freedom Star map, the world map, you'd be able to see that vortex area, which is prophecy to be a safe area during the time of the changes.
 
 [01:30:24] Art Bell:  
 All right, east of the Rockies, you're on the air with Lori Toye. Hi.
@@ -1163,7 +1163,7 @@ Yeah. I've kind of I don't know what you want to call it seen or known some of t
 You know that it kind of brings up a good question. Here's somebody who feels something, not exactly specific. He says he's recently beginning to understand it. Are there mass understandings out there, Lori? Do you think people who understand that something is coming, but they can't quite put it together.
 
 [01:31:25] Lori Toye:  
-All the time, in fact, that's what kept this office open is people calling and wondering. You know, very much like Mike. You know, they they they have had these types of visions, these intuitive feelings, but they have been able to all sort of synthesize it and say, "Aha! This is what it is. This is what's going on." But I I feel that that's part of the process that is going on. That's part of the spiritual awakening that is happening alongside these tremendous times. I think that the the times himself are are helping that intuitive knowledge to emerge.
+All the time, in fact, that's what kept this office open is people calling and wondering. You know, very much like Mike. You know, they have had these types of visions, these intuitive feelings, but they have been able to all sort of synthesize it and say, "Aha! This is what it is. This is what's going on." But I I feel that that's part of the process that is going on. That's part of the spiritual awakening that is happening alongside these tremendous times. I think that the the times himself are are helping that intuitive knowledge to emerge.
 
 [01:31:59] Art Bell:  
 All right, question from Rancho Mirage by fax, Lori. Is the term " masters" as in ascended masters, a title that you have chosen, or is it one the masters have offered to describe themselves?
@@ -1406,7 +1406,7 @@ But I will try. I think that is about right. It's a very minor change. We live e
 Okay. So with all of the rising water levels that she's speaking of, does she foresee in a prophecy a ice age because of the cooling of the Earth effect, more or less?
 
 [01:47:04] Lori Toye:  
-No. In fact, in the prophecies, there would be a time, of course, that there would be free floating ocean glaciers, but that we would see an overall warming of the Earth's climate. At least that's what I was shown in the prophecies. more of a tropical type of environment, but it's interesting because there are certain areas in the world map where it's going to get colder. So many changes just overall in the in the overall scheme of the planet.
+No. In fact, in the prophecies, there would be a time, of course, that there would be free floating ocean glaciers, but that we would see an overall warming of the Earth's climate. At least that's what I was shown in the prophecies. more of a tropical type of environment, but it's interesting because there are certain areas in the world map where it's going to get colder. So many changes just overall in the overall scheme of the planet.
 
 [01:47:37] Art Bell:  
 Okay. All right.
@@ -2018,7 +2018,7 @@ Yeah, go ahead.
 Okay, one of these. One of the teachings is they say since the planet and the humans share the same composition, we are virtually one. You cannot disconnect the two. The second idea is, our world is a thought and feeling hologram created from the many kingdoms-mineral, vegetable, animal, human, etc.-that inhabit it. The Earth is a system. Our body is a system. These systems are interrelated. So the first thing they're doing is to show us the correlation between us and the planet.
 
 [02:25:07] Lori Toye:  
-And the third idea is, and this is really where the preparation idea starts to come in. Every individual thought, desire, and action is recorded, and subsequently influences and creates the collective consciousness. Collective consciousness plays a major role in the outcome of events. It can make the difference between a cataclysmic hurricane Or a gentle summer rain, and these at these five and six, these points are very important. If you live fear, you will create fear. If you live love, you will create love. We are all creating world earth changes now, as an opportunity to to develop personal mastery and evolve spiritually. We must change ourselves enough that this change reflects in our societies, governments, and environments. We have a conscious choice in the upcoming earth changes, and that choice will help determine the outcome. This is an urgent time. The time is now. So it would seem to me that the preparation is is accepting the idea of change, and knowing that change is an integral part of of of being here on this planet, I view prophecy very much as a perpetual warning. That it's something that is always existing, all the time. Prophecy is something that we almost need, in order to keep us living in harmony and in balance, walking in balance here upon Mother Earth.
+And the third idea is, and this is really where the preparation idea starts to come in. Every individual thought, desire, and action is recorded, and subsequently influences and creates the collective consciousness. Collective consciousness plays a major role in the outcome of events. It can make the difference between a cataclysmic hurricane Or a gentle summer rain, and these at these five and six, these points are very important. If you live fear, you will create fear. If you live love, you will create love. We are all creating world earth changes now, as an opportunity to to develop personal mastery and evolve spiritually. We must change ourselves enough that this change reflects in our societies, governments, and environments. We have a conscious choice in the upcoming earth changes, and that choice will help determine the outcome. This is an urgent time. The time is now. So it would seem to me that the preparation is is accepting the idea of change, and knowing that change is an integral part of being here on this planet, I view prophecy very much as a perpetual warning. That it's something that is always existing, all the time. Prophecy is something that we almost need, in order to keep us living in harmony and in balance, walking in balance here upon Mother Earth.
 
 [02:26:32] Art Bell:  
 All right, east of the Rockies, you're on the air with Lori Toye. Good morning.
@@ -2033,7 +2033,7 @@ Yes, sir.
 And I wanted to find out what was going to go on with Lori's idea. And I had Scallion's map here a little while ago, and it shows the Great Lakes being practically disappearing. And I live about two and a half hours north of Toronto and 30 kilometers, 30 miles from Lake Huron, and I just wondered what kind of conditions are going to be in our area.
 
 [02:27:07] Lori Toye:  
-Well, again, those Great Lakes, they do flood. I would assume that that's from the overall global warming that is prophesied to happen during the times of changes. In fact, I think we're seeing some of that now with the flooding of the Mississippi and the Missouri rivers. But a lot of that area is is going to be swampland, and then of course, then with the breaking of Lower Lake Michigan, that that opens up the whole Mississippi area to a huge bay. Now the same thing happens with the with the St. Lawrence River; it gets very huge and then it sort of erodes and breaks away and almost forms almost a bay-like area in there, in that area. I know that Montreal and Quebec, that Quebec is is flooded over during the times of changes and so is Montreal, and and I can't remember for certain, but I think Montreal is the one city that is flooded over and then rehabilitated after the times of changes.
+Well, again, those Great Lakes, they do flood. I would assume that that's from the overall global warming that is prophesied to happen during the times of changes. In fact, I think we're seeing some of that now with the flooding of the Mississippi and the Missouri rivers. But a lot of that area is is going to be swampland, and then of course, then with the breaking of Lower Lake Michigan, that that opens up the whole Mississippi area to a huge bay. Now the same thing happens with the St. Lawrence River; it gets very huge and then it sort of erodes and breaks away and almost forms almost a bay-like area in there, in that area. I know that Montreal and Quebec, that Quebec is is flooded over during the times of changes and so is Montreal, and and I can't remember for certain, but I think Montreal is the one city that is flooded over and then rehabilitated after the times of changes.
 
 [02:28:08] Caller 19:  
 Yeah, I realize that the climactic change and everything else, but I'm sitting here at 263 feet above Lake Huron and I can't seem to imagine that coming up that high is just incredible.
@@ -2120,7 +2120,7 @@ Have they told you how to do that?
 No, and that's when I'm, you know. It's like getting a complicated radio without an instruction manual.
 
 [02:30:16] Lori Toye:  
-Yeah. Why don't you go back in and and and ask them how to do that and and see see what they tell you what to do.
+Yeah. Why don't you go back in and ask them how to do that and see what they tell you what to do.
 
 [02:30:23] Art Bell:  
 Yeah, I think that's an obvious answer. First time caller line, you're on the air with Lori Toye. Hello.

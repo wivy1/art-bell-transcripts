@@ -1019,7 +1019,7 @@ So extremism, even perhaps in the stated cause of liberty, could be damn dangero
 [01:38:19] John Hogue:  
 Well, yes. I mean, I'll, I'll never forget the day that someone read me a speech. It was in the '60s, and I was really feeling frustrated about the lack of law and order. And somebody read me this speech, and it was a really beautiful speech about what we must do for law and order and and to protect our homes and families, and I listened to him. "Wow, that's really great. Who wrote that?" And the man said, "Adolf Hitler, 1927."
 
-[01:38:49] Unknown Speaker 2:  
+[01:38:49] Unknown Speaker 1:  
 Yes.
 
 [01:38:49] John Hogue:  
@@ -2186,7 +2186,7 @@ You understand why they're doing what they're doing, of course.
 [03:04:17] John Hogue:  
 Oh yeah, the problem with television. I mean, I understand the nature of the beast. It's- sensationalism comes before understanding.
 
-[03:04:24] Unknown Speaker 2:  
+[03:04:24] Unknown Speaker 1:  
 Yes.
 
 [03:04:24] John Hogue:  

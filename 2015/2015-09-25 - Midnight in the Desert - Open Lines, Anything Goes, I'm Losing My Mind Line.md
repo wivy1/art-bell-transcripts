@@ -2328,7 +2328,7 @@ Probably not.
 Yeah, probably not. So everybody's rushing for a pen, and all of the things that you're going to see there, folks! Give it one more time.
 
 [01:56:30] Caller 29 (Jazmunda):  
-It's `YouTube.com/c/ArtBell51`.
+It's `youtube.com/c/ArtBell51`.
 
 [01:56:38] Art Bell:  
 Actually, there are some pretty cool things, right?

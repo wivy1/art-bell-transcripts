@@ -99,7 +99,7 @@ Of that circle.
 Yes.
 
 [00:13:44] Jim Elvidge:  
-So you know something like Jupiter is about it's about a tenth the size of the Sun. So from a distance, Jupiter would block out one percent of the Sun's light as it crosses as it transits the Sun.
+So you know something like Jupiter is about it's about a tenth the size of the Sun. So from a distance, Jupiter would block out 1% of the Sun's light as it crosses as it transits the Sun.
 
 [00:13:59] Art Bell:  
 Yeah.

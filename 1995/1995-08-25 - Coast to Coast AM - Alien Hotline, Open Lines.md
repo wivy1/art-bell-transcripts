@@ -1780,7 +1780,7 @@ The, the liberals.
 [01:29:05] Caller 22:  
 Yeah.
 
-[01:29:05] Unknown Speaker 3:  
+[01:29:05] Unknown Speaker 2:  
 Huh.
 
 [01:29:06] Caller 22:  
@@ -2582,7 +2582,7 @@ Yeah, kind of like where you live. But there's some big old lakes. We can go boa
 [01:55:52] Art Bell:  
 Mm-hmm.
 
-[01:55:53] Unknown Speaker 4:  
+[01:55:53] Unknown Speaker 3:  
 Yeah.
 
 [01:55:53] Caller 28:  
@@ -2600,7 +2600,7 @@ Oh, you sail then?
 [01:56:01] Caller 28:  
 Well, yeah, sail. We put a big old sock like up. Yeah.
 
-[01:56:05] Unknown Speaker 5:  
+[01:56:05] Unknown Speaker 4:  
 Mm-hmm.
 
 [01:56:06] Art Bell:  
@@ -2973,7 +2973,7 @@ All right, is is this a part of the nano?
 [02:10:23] Caller 34:  
 You couldn't have a seam because if you were to travel through time and space with a seam, it would cause an eruption. So it had to be a solid vessel.
 
-[02:10:30] Unknown Speaker 6:  
+[02:10:30] Unknown Speaker 5:  
 Okay.
 
 [02:10:31] Caller 32 (Karen):  
@@ -3868,7 +3868,7 @@ There's another good one too, though, like a freight train headed for
 [02:59:30] Art Bell:  
 Yeah.
 
-[02:59:31] Unknown Speaker 2:  
+[02:59:31] Unknown Speaker 6:  
 Yeah.
 
 [02:59:31] Caller 48 (Tim):  
