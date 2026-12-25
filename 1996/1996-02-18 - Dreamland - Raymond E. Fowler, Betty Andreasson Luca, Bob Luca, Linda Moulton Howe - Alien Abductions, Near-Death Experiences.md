@@ -133,7 +133,7 @@ Yeah, and you have that global warming, warming reducing the amount of plankton.
 That's a good point.
 
 [00:26:00] Raymond E. Fowler:  
-I don't know. As a UFO investigator, I'm a reporter, and I report. And I this is the first book that I've really speculated anything like this, and I never thought I would get to the point where I'd even consider something like this, but it's starting to all fit together. And and again, I insist in the book and the if I talk to people, it's based on a what if premise. If OBEs and NDEs and OBE abductions are real, valid experiences, and the reports coming from abductees are real, then this is what you come up with. Is not what I wanted to come up with, but this is what I come up with.
+I don't know. As a UFO investigator, I'm a reporter, and I report. And I this is the first book that I've really speculated anything like this, and I never thought I would get to the point where I'd even consider something like this, but it's starting to all fit together. And again, I insist in the book and the if I talk to people, it's based on a what if premise. If OBEs and NDEs and OBE abductions are real, valid experiences, and the reports coming from abductees are real, then this is what you come up with. Is not what I wanted to come up with, but this is what I come up with.
 
 [00:26:49] Art Bell:  
 How have your colleagues greeted your latest effort?

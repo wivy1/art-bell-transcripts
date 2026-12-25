@@ -984,7 +984,7 @@ You you need like two manhole covers.
 Probably more like twenty.
 
 [00:50:37] Art Bell:  
-All right. Thank you. Oh, I. You know, you can't imagine. The reason I did this is again because my email is just absolutely peppered with people who say, "Art, it's coming. It's coming. Planet X is bearing down on us. We're all gonna die." And I, I thought we could get these people on the air, but they don't come on. I admit we did get Ronald, and he's probably in motion by now. On my special line, you're on the air. Hello.
+All right. Thank you. Oh, I. You know, you can't imagine. The reason I did this is again because my email is just absolutely peppered with people who say, "Art, it's coming. It's coming. Planet X is bearing down on us. We're all gonna die." And I thought we could get these people on the air, but they don't come on. I admit we did get Ronald, and he's probably in motion by now. On my special line, you're on the air. Hello.
 
 [00:51:12] Caller 12 (Ian):  
 Hello. My name is Ian Joyce.
