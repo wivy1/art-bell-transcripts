@@ -390,7 +390,7 @@ And Ernetti even makes some comments on how Cicero's Latin was a little bit diff
 Wow. Wow. You know, I don't know what to say. Look, your book, I presume, is available on `amazon.com`, that kind of place.
 
 [00:53:34] John Chambers:  
-Yes, it's available on `amazon.com`. It's available directly from us. We make an awful lot of sales off of our online secure site order form. Our website, our website is `newpara.com`, `n-e-w-p-a-r-a.com`.
+Yes, it's available on `amazon.com`. It's available directly from us. We make an awful lot of sales off of our online secure site order form. Our website is `newpara.com`, `n-e-w-p-a-r-a.com`.
 
 [00:53:49] Art Bell:  
 I think we've got. Let me check real quick. I hope, and I think we've got a probably got a link to that. Let me see. Da da da. Yep, we sure do. We've got a link to your website.

@@ -71,7 +71,7 @@ Yeah, he's he's a good one.
 Okay,
 
 [00:02:08] Whitley Strieber:  
-A real open-minded type of person is not going to be blinded by paradigms that he doesn't want to see broken, and what we're interested in is the possibility of assembling a committee of say about five people like that. I know another one in New York who is more of an amateur astrophysicist than astronomer, Dr. John Gliedman, who is the same has the same kind of open mindset. He's going to tell it like he sees it, pretty much. To to look at your photographs and come to independent opinions about what they show, and then to come together maybe on the program and submit reports about what they feel these photographs represent, and then we would have a along with you a substantial group of amateur experts who would not be threatened by the danger of losing their livelihoods if they made statements about this, and would not be blinded by a paradigm that they're afraid to break. What do you say to doing something like that?
+A real open-minded type of person is not going to be blinded by paradigms that he doesn't want to see broken, and what we're interested in is the possibility of assembling a committee of say about five people like that. I know another one in New York who is more of an amateur astrophysicist than astronomer, Dr. John Gliedman, who is the same has the same kind of open mindset. He's going to tell it like he sees it, pretty much. To look at your photographs and come to independent opinions about what they show, and then to come together maybe on the program and submit reports about what they feel these photographs represent, and then we would have a along with you a substantial group of amateur experts who would not be threatened by the danger of losing their livelihoods if they made statements about this, and would not be blinded by a paradigm that they're afraid to break. What do you say to doing something like that?
 
 [00:03:26] Chuck Shramek:  
 I'd be open to doing something like that.
@@ -202,7 +202,7 @@ And that odd shuffle. So there's something going on, and and you know, I followe
 Yeah,
 
 [00:09:54] Chuck Shramek:  
-The observatories were were no long we're posting pictures from smaller and smaller telescopes. In fact, the the night that a lot of this broke, the night of your famous Thanksgiving broadcast, I noticed that the JPL web or comet's home page, they threw up a picture, a new picture, and they hadn't had one on there since August. They threw up a new picture, but it was from the observatory in Slovenia, using a Slovenia not comparable to mine. I thought I ought to donate my telescope to Slovenia.
+The observatories were were no long we're posting pictures from smaller and smaller telescopes. In fact, the night that a lot of this broke, the night of your famous Thanksgiving broadcast, I noticed that the JPL web or comet's home page, they threw up a picture, a new picture, and they hadn't had one on there since August. They threw up a new picture, but it was from the observatory in Slovenia, using a Slovenia not comparable to mine. I thought I ought to donate my telescope to Slovenia.
 
 [00:10:27] Whitley Strieber:  
 That's incredible. That I did not know, Chuck. I mean, in other words, what you're saying is the community has been trying to blind us to the actual appearance of this comet.

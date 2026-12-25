@@ -424,7 +424,7 @@ Yeah.
 And, as a matter of fact, I would think the other guys would resent the way the movie portrayed them.
 
 [00:18:53] Mike Rogers:  
-Well, yeah, there has been a little of that. Well, for all of us, I guess there's- there's been the, the good and the bad as far as the way we looked at the movie. But this was one particular difference that made a lot of difference to me because it made it look like I was the only one that went back at all and, and had any, you know, look-see, when in reality everybody went back.
+Well, yeah, there has been a little of that. Well, for all of us, I guess there's- there's been the good and the bad as far as the way we looked at the movie. But this was one particular difference that made a lot of difference to me because it made it look like I was the only one that went back at all and, and had any, you know, look-see, when in reality everybody went back.
 
 And one thing that made it easier for us, I think, was kind of the reason why we just went ahead and went back is because as I was rounding the truck to get back in my door on the other side of the truck, and the other guys were getting in, we looked back over in the direction that this thing had been, and- and a light. This thing never really got above the treetops. It just- you could see the light. I mean, it lifted up and streaked away to the, the northeast.
 
@@ -1851,10 +1851,10 @@ Yeah.
 The movie did a lot for it too.
 
 [01:34:04] Travis Walton:  
-And it's partly a personal thing. You know, a lot of people that I meet very often remark that, you know, they, they're skeptical, but after meeting me, it changes them. I mean, all of the actors in in the movie, you know, said the same sorts of things.
+And it's partly a personal thing. You know, a lot of people that I meet very often remark that, you know, they, they're skeptical, but after meeting me, it changes them. I mean, all of the actors in the movie, you know, said the same sorts of things.
 
 [01:34:20] Art Bell:  
-Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the the tabloid newspaper that never happened, all the rest of it.
+Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the tabloid newspaper that never happened, all the rest of it.
 
 When you when you guys sat down and you watched that movie for the first time, how would you describe your feelings after seeing it? Were you were you amused, upset, angry?
 

@@ -545,7 +545,7 @@ Long, long ago, I think I did, but it's a good idea, and I'll consider having hi
 I think it would be a really good possibility because that man does a lot of other things. He doesn't just bend spoons. I mean, he was talking a little bit about UFOs also at the end of her show that he had seen several UFOs and that they play some part in his life story and whatnot.
 
 [01:11:06] Art Bell:  
-All right. Well, I appreciate the suggestion, and I will consider having Uri on again. No problem. Now you take a look at that that ball and see what you think. It's a good thing we've got a photograph of it and that somebody got it. I by the way I don't know who it was sent by somebody in the audience. Thank you, whoever you are. I think there is some credit given up there on the website. But if they had not, somebody hadn't gotten there with a camera. Obviously before the Air Force did, we would have no such photograph and it would be only a story. Wildcard line, no, international line. You're on the air. Hello.
+All right. Well, I appreciate the suggestion, and I will consider having Uri on again. No problem. Now you take a look at that ball and see what you think. It's a good thing we've got a photograph of it and that somebody got it. I by the way I don't know who it was sent by somebody in the audience. Thank you, whoever you are. I think there is some credit given up there on the website. But if they had not, somebody hadn't gotten there with a camera. Obviously before the Air Force did, we would have no such photograph and it would be only a story. Wildcard line, no, international line. You're on the air. Hello.
 
 [01:11:47] Caller 3:  
 Good morning, Mr. Bell.
@@ -782,7 +782,7 @@ Walt Andrus. Yes, I've interviewed Walt.
 He was saying it's some personnel at the Air Force said it's not theirs. It belongs to the rancher ultimately, and so he's hoping that the don't give it back. Air Force loses interest and gives it back, but that's the last thing you know.
 
 [01:27:40] Art Bell:  
-Well, I wouldn't- I wouldn't hold my breath for that one.
+Well, I wouldn't hold my breath for that one.
 
 [01:27:43] Caller 6 (Dorothy):  
 No. We have a real good photograph of it here.

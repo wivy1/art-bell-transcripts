@@ -788,7 +788,7 @@ Okay, let me give a variation of that. If he blew himself up, he would not be he
 It was actually a sentence.
 
 [01:12:47] Carl Edward Baugh:  
-That the the absolute essentials for all the matter, everything that we experience, is latent within the vibratory cycles of light.
+That the absolute essentials for all the matter, everything that we experience, is latent within the vibratory cycles of light.
 
 [01:13:00] Art Bell:  
 Oh, a single word, light. Okay. Ah, so then, ah, there there was, what was created, and and and there was a world, and this world was populated by you say dinosaurs and man at the same time. Ah, and and then and then I'm trying to get a concept of what was like pre-, pre-flood. In other words, was was it all tropical? Were the climate different? Certainly, you've said and demonstrated, I think, that the pressure, the atmospheric pressure, was different. But what was world like?
@@ -1094,7 +1094,7 @@ But not the universe as a whole.
 Okay.
 
 [01:33:33] Carl Edward Baugh:  
-We're we're on the arm of Orion of the Milky Way galaxy, a very fortunate position. Again, this was designed. If we were nearer the center of the galaxy, or nearer the the beginning of the arm. There would be so many stars around us, we would have no idea where we were. But being in this position, we can actually map the universe, and that is what Dr. Margaret Geller has done.
+We're we're on the arm of Orion of the Milky Way galaxy, a very fortunate position. Again, this was designed. If we were nearer the center of the galaxy, or nearer the beginning of the arm. There would be so many stars around us, we would have no idea where we were. But being in this position, we can actually map the universe, and that is what Dr. Margaret Geller has done.
 
 [01:33:57] Art Bell:  
 So we're the center of it.
@@ -1539,7 +1539,7 @@ I'd just like to say, Dr. Baugh, is it?
 Yes, Baugh.
 
 [02:16:36] Caller 10:  
-Dr. Baugh, it sounds to me like what what you're saying here is running counter to the last 400 years of science. It's very actually similar to what Saint Augustine wrote in his book The City of God, whereby he suggested a creation date of about 5,000 BC. I mean, since that time, we've had so many breakthroughs in scientific discovery that have gotten us to the stage that we're at now. Just I have a few points that I wanted to to bring up, and then I'll get off and listen to your answer. We have, first of all, you were saying that Earth is the the center of the universe. Now that is simply because when we observe the universe, it seems relatively uniform in whatever direction we look. Therefore,
+Dr. Baugh, it sounds to me like what what you're saying here is running counter to the last 400 years of science. It's very actually similar to what Saint Augustine wrote in his book The City of God, whereby he suggested a creation date of about 5,000 BC. I mean, since that time, we've had so many breakthroughs in scientific discovery that have gotten us to the stage that we're at now. Just I have a few points that I wanted to bring up, and then I'll get off and listen to your answer. We have, first of all, you were saying that Earth is the center of the universe. Now that is simply because when we observe the universe, it seems relatively uniform in whatever direction we look. Therefore,
 
 [02:17:25] Art Bell:  
 Because we can only see so far,
@@ -1638,7 +1638,7 @@ Yes. Hi. This is Stormy. I'm calling from Tunica, Mississippi, listening to you 
 Okay.
 
 [02:31:37] Caller 11 (Stormy):  
-The timing, the time factor, and the the years that that Doctor Baugh speaks of, I have a problem dealing with that. Evolution doesn't make any sense to me. Creation does. But the time that frame that he puts this in, I find untenable.
+The timing, the time factor, and the years that that Doctor Baugh speaks of, I have a problem dealing with that. Evolution doesn't make any sense to me. Creation does. But the time that frame that he puts this in, I find untenable.
 
 [02:32:00] Art Bell:  
 Why?
@@ -1728,7 +1728,7 @@ Well, I have on staff a degreed physicist, Doctor Larry Mitcham, and I think we 
 Does he argue that with you? I mean,
 
 [02:36:55] Carl Edward Baugh:  
-Oh, he a few years ago was a staunch evolutionist, as I had been some decades ago. But he has looked into the actual empirical data, and has found it consistent with creation and with recent creation. For instance, Dr. Barry Setterfield of Australia did a very interesting piece of work. He took the data we're talking about, the infinite velocity of light, and and if that tiny quark of of material expanded in ten to the minus fiftieth of a second to ten to the fifty third power of dimension, that brief amount of time, that's infinite velocity of light. Light does not travel at infinite velocity. There are two professors, one at Oxford and one at Harvard, who collaborated on a research project and published in Physical Review, I believe. That's a very prestigious physical scientific journal. Published data indicating that light traveled essentially at an infinite velocity in the past, and that is not inconsistent with the creation model. Dr. Barry Setterfield found evidence that light has decayed at an exponential rate. It is now leveled off at this one hundred eighty six thousand two hundred eighty two point zero two four four eight six six miles per second, but it had it was faster in the past, and that decay matches. I don't want to get technical, but I'll have to use a particular sine curve, an exponentially damped sinusoidal curve. It matches that. If those data are true, then light would have been traveling at an infinite velocity six thousand six hundred forty years plus or minus twenty years. That's mind boggling.
+Oh, he a few years ago was a staunch evolutionist, as I had been some decades ago. But he has looked into the actual empirical data, and has found it consistent with creation and with recent creation. For instance, Dr. Barry Setterfield of Australia did a very interesting piece of work. He took the data we're talking about, the infinite velocity of light, and and if that tiny quark of material expanded in ten to the minus fiftieth of a second to ten to the fifty third power of dimension, that brief amount of time, that's infinite velocity of light. Light does not travel at infinite velocity. There are two professors, one at Oxford and one at Harvard, who collaborated on a research project and published in Physical Review, I believe. That's a very prestigious physical scientific journal. Published data indicating that light traveled essentially at an infinite velocity in the past, and that is not inconsistent with the creation model. Dr. Barry Setterfield found evidence that light has decayed at an exponential rate. It is now leveled off at this one hundred eighty six thousand two hundred eighty two point zero two four four eight six six miles per second, but it had it was faster in the past, and that decay matches. I don't want to get technical, but I'll have to use a particular sine curve, an exponentially damped sinusoidal curve. It matches that. If those data are true, then light would have been traveling at an infinite velocity six thousand six hundred forty years plus or minus twenty years. That's mind boggling.
 
 [02:38:57] Art Bell:  
 All right, let's see. East of the Rockies, you're on the air with Doctor Baugh. Hello.
@@ -1919,7 +1919,7 @@ And about eight, it was about the eighth century B.C.
 Not not that old. The
 
 [02:46:57] Caller 16:  
-Well, the the geomagnetic reversals are not caused by the approach of other large body, and what's happening is there was an archaeological find that a pottery was simply fired upside down, and you're looking at it thinking it's right side up, which would explain what you're looking at, which would explain that maybe your number isn't right because they were just pottery being upside down, and you're trying to look at it right side up.
+Well, the geomagnetic reversals are not caused by the approach of other large body, and what's happening is there was an archaeological find that a pottery was simply fired upside down, and you're looking at it thinking it's right side up, which would explain what you're looking at, which would explain that maybe your number isn't right because they were just pottery being upside down, and you're trying to look at it right side up.
 
 [02:47:20] Art Bell:  
 Could that be, Doctor?

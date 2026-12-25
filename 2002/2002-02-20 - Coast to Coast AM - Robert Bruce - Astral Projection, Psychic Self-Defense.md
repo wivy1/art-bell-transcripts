@@ -506,10 +506,10 @@ All right, we have two major subjects that we're going to cover with Robert toni
 Yeah, round about that way.
 
 [00:46:09] Art Bell:  
-Round about that way. Okay. Yeah,
+Round about that way. Okay.
 
 [00:46:11] Robert Bruce:  
-Near the Black Stump. Yeah.
+Yeah, near the Black Stump. Yeah.
 
 [00:46:12] Art Bell:  
 Okay. Well, welcome to the program. It certainly is great to have you. I guess it's what middle of the day there, or morning, or something.

@@ -1133,7 +1133,7 @@ So they're driven by a real faith.
 I know.
 
 [00:56:21] Alex Heard:  
-And anyway, on the earth changes front, as soon as I heard about it, I kind of got a. Just what I wanted was to see someone's survival shelter, because I quickly ascertained that for some people this was taken so seriously that they felt they needed to dig like an underground shelter or a survival pod in the Appalachians somewhere. So I kind of spent a few years off and on trying to find someone who would let me see their home away from home, and I finally did see one, but by again, through those years, and especially with a lot of help from Byron and Annie Kirkwood, I attended their Earth Festival in Texas a few years ago. Again, I learned that it's-I was being a little bit too literal. It's not just about survivalism for some people who believe in it, as you know. There's a spiritual side to it, and you'll find that some people don't really literally believe that those changes are going to happen. I mean, they believe they could, but they-they're more attuned to the idea that if people just change enough, that we can ward this off.
+And anyway, on the earth changes front, as soon as I heard about it, I kind of got a. Just what I wanted was to see someone's survival shelter, because I quickly ascertained that for some people this was taken so seriously that they felt they needed to dig like an underground shelter or a survival pod in the Appalachians somewhere. So I kind of spent a few years off and on trying to find someone who would let me see their home away from home, and I finally did see one, but by again, through those years, and especially with a lot of help from Byron and Annie Kirkwood, I attended their Earth Festival in Texas a few years ago. Again, I learned that it's-I was being a little bit too literal. It's not just about survivalism for some people who believe in it, as you know. There's a spiritual side to it, and you'll find that some people don't really literally believe that those changes are going to happen. I mean, they believe they could, but they're more attuned to the idea that if people just change enough, that we can ward this off.
 
 [00:57:44] Art Bell:  
 Yeah, that we can prevent it. That's one line of thought.
@@ -1919,7 +1919,7 @@ All right, well, fine. That opens up a nice wide area of discussion for us, Alex
 UFOs and also free energy machines.
 
 [01:34:34] Art Bell:  
-All of that stuff, yes. Yeah. In other words, a lot of people just believe our government lies its tail end off to us. And I, I've got to admit, it's possible.
+All of that stuff, yes. Yeah. In other words, a lot of people just believe our government lies its tail end off to us. And I've got to admit, it's possible.
 
 [01:34:45] Alex Heard:  
 I don't have the answer. I do have one thought about that, though, and I have a chapter on UFOs and free energy inventors, and the, you know, the kind of fears you're talking about.

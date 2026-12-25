@@ -486,7 +486,7 @@ That's right. And this is a- well, by scale, and it- you know, it's a little tou
 Yeah.
 
 [00:42:02] Art Bell:  
-And it's quite clearly a flying saucer, as we think of them. I would say almost with serrated edges. That's, that's hard to describe, and a significant dome. And it's quite clear. Now, I'd like to put you on the spot and ask you if you would allow us to, to publish these photographs in a newsletter.
+And it's quite clearly a flying saucer, as we think of them. I would say almost with serrated edges. That's, that's hard to describe, and a significant dome. And it's quite clear. Now, I'd like to put you on the spot and ask you if you would allow us to publish these photographs in a newsletter.
 
 [00:42:25] Randolph Winters:  
 You're certainly welcome to. As a matter of fact, because of our last show, I've had so many people ask me about the photos, and I'm just starting to get them together. We're putting them on tape to make a new videotape, and I've had quite a few people call me the last few days, and so I, I decided I, I made prints of quite a few of them. I've got about ten different ones laying here on the table of the new photos.
@@ -674,7 +674,7 @@ Okay. Yes, sir. Are they the ones that, you know, the- that we commonly think of
 [00:56:54] Art Bell:  
 Oh, okay. All right. All right. All right. Thank you. From Alabama. Close Encounters of the Third Kind was a very impressive movie that seemed to be one of the first of the genre that is sort of getting us accustomed to thinking about this whole topic.
 
-Do you look at the, the current crop of motion pictures and television shows, X-Files, and all the rest of them the same way?
+Do you look at the current crop of motion pictures and television shows, X-Files, and all the rest of them the same way?
 
 [00:57:24] Randolph Winters:  
 Well, pretty much. I think for years we've been slowly indoctrinated, and there has been an effort by certain parts of our government to encourage Steven Spielberg and others to do materials along the way to slowly wake people up and get them prepared.

@@ -1241,7 +1241,7 @@ Yes.
 The shuttle is probably monitoring some weapon systems that are either in space or on the ground, and returning video to the ground. For that purpose and for that reason, they might wish to scramble the signal from the shuttle that they can do classified stuff from time to time. Would that be reasonable?
 
 [01:36:50] Ted Twietmeyer:  
-I think it was a combination of two things. I think what you're saying is is reasonable and correct. And I also think there might have been an incident that wasn't a drill or a test where they really had to do something about a vehicle in the atmosphere or suborbital that needed to be shall we say removed.
+I think it was a combination of two things. I think what you're saying is reasonable and correct. And I also think there might have been an incident that wasn't a drill or a test where they really had to do something about a vehicle in the atmosphere or suborbital that needed to be shall we say removed.
 
 [01:37:10] Art Bell:  
 All right. Well, listen. Back to your story, Ted. What was your position, exact position, when all of this occurred? What were you doing?
@@ -1283,7 +1283,7 @@ Well, a couple business friends of mine said you can probably forget about getti
 That's probably true.
 
 [01:39:19] Ted Twietmeyer:  
-You know, but I think the truth is is far more important.
+You know, but I think the truth is far more important.
 
 [01:39:24] Richard C. Hoagland:  
 Ted, let me pick up on something that we discussed this afternoon. What's that? We talked about integrity. We talked about honesty. We talked about, as I've said many times, most of the system is honest. You know, you're an engineer. Ken Johnston is an engineer. There are people at JPL during last fall that that provided us engineering confirmation of some extraordinary data that NASA does not acknowledge. What Ted and I discussed this afternoon are is how do we get more honest people like Ted to simply come forward and tell the American people the truth?

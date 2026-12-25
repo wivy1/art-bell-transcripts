@@ -2018,7 +2018,7 @@ Okay.
 And we will have you back at another time, and I'm glad that you're going to be at that event. You'll add a lot to it.
 
 [02:45:04] David John Oates:  
-Well, thank you, Art. I appreciate it, and it was great to be on the program with with Richard.
+Well, thank you, Art. I appreciate it, and it was great to be on the program with Richard.
 
 [02:45:13] Art Bell:  
 I thoroughly enjoyed it. All right, take care, and Richard, hold tight. We'll be back to you shortly. The event number is 818-952-4195. I'm Art Bell, and this is Coast to Coast AM. KSTP.

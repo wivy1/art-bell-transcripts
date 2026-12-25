@@ -2911,7 +2911,7 @@ Sure.
 But there was this transmission, this what do we call a silver cord that transmitted. And the mother wakes up in the middle of the night, and a couple of weeks later, she gets a telegram: the son's in the hospital, as she knew or felt it.
 
 [02:48:34] Art Bell:  
-This is what happens to me with Dannion Brinkley. In fact, it it's irritating. He's so good at it. I'll be in a crisis situation of one sort or another. Dannion will inevitably call me, and say, "Hey, what the hell's going on?" I mean, inevitably, every single, every single time without fail. And he might go a month or two without calling me. Something's going on in my life, big time. He's on the phone right away.
+This is what happens to me with Dannion Brinkley. In fact, it's irritating. He's so good at it. I'll be in a crisis situation of one sort or another. Dannion will inevitably call me, and say, "Hey, what the hell's going on?" I mean, inevitably, every single, every single time without fail. And he might go a month or two without calling me. Something's going on in my life, big time. He's on the phone right away.
 
 [02:49:00] Joseph DeLouise:  
 That man's very talented. He can pick up your vibes.

@@ -521,7 +521,7 @@ Where are the main areas of disagreement among the five of you?
 The main level of disagreement is just figuring out what the voices are saying, and I mean it's nothing that we really, you know, get in arguments over. We just end up playing voices hundreds of times just to kind of narrow it down to what everybody can agree on.
 
 [00:47:10] Art Bell:  
-So you'll sit around a table and argue about what it was that was just said, not about what it is, but but what was said.
+So you'll sit around a table and argue about what it was that was just said, not about what it is, but what was said.
 
 [00:47:16] Brendan Cook:  
 Yeah, what was said.
@@ -1172,7 +1172,7 @@ Any real thoughts on which it meant?
 No, not really.
 
 [01:17:26] Art Bell:  
-All right, let's see if I know. Wait a minute here. Let me let me get the right CD in here, or that's not going to work at all. When when we're doing these kinds of shows, I've got to end up shuffling CDs back and forth, folks. So sorry about that. Okay, here it comes now.
+All right, let's see if I know. Wait a minute here. Let me get the right CD in here, or that's not going to work at all. When we're doing these kinds of shows, I've got to end up shuffling CDs back and forth, folks. So sorry about that. Okay, here it comes now.
 
 [01:17:54] Art Bell:  
 All right, now, see, I'm not as sure of that one. I'm not as sure. I, you're saying it says have them come back? Probably. Is that right?

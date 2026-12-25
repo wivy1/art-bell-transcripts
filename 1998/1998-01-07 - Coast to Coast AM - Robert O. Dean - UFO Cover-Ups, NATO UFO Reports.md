@@ -916,7 +916,7 @@ Well, there are days when I feel it. And I'll tell you this: I've seen things, I
 Created us?
 
 [00:46:35] Robert O. Dean:  
-Well, yes. I think they had a hand in it. Yes. I touch upon that in one of my videos. I, I'm a friend of Zecharia Sitchin, and that old scholar is.
+Well, yes. I think they had a hand in it. Yes. I touch upon that in one of my videos. I'm a friend of Zecharia Sitchin, and that old scholar is.
 
 [00:46:48] Art Bell:  
 Yes.
@@ -1140,7 +1140,7 @@ Goodbye.
 Yeah, I know.
 
 [00:59:12] Robert O. Dean:  
-I'm not about to give up yet. I, I'm an old type, and I'm fractious as hell. I've been around the block a few times, and I'm not about to give up on my constitution and the American public. So I commend you and the work you're doing.
+I'm not about to give up yet. I'm an old type, and I'm fractious as hell. I've been around the block a few times, and I'm not about to give up on my constitution and the American public. So I commend you and the work you're doing.
 
 [00:59:28] Art Bell:  
 But suppose, but Bob, suppose I made the case to you, which I'm forced to make again, that to reveal this information right now would do in the republic anyway would call FEMA out to do the biggest job they've ever had to do. There would be disruption of our economic system, of our policing system, of social behavior, of our religious institutions, and on and on and on and on.
@@ -2236,7 +2236,7 @@ Along with all kinds of different sizes and shapes of UFOs, and there wasn't wor
 [02:08:43] Art Bell:  
 I've got to cut you off again. That's contact. That is what the last caller was talking about. And lo and behold, we get another caller who fills in the blanks. Yeah, there's been a lot of contact of that kind. How many stories have we heard? Thousands and thousands. By the way, if you want a copy of this program, it's a four hour job to do at 1-800-917-4278. That's 1-800-917-4278.
 
-But I'm going to keep reading these until I get some action on it. Hi, Art. I am a security officer at a large retirement community in Charlotte, North Carolina. In the past few weeks, every time we've transported one of our residents via 911 for medical reasons, the ambulance has been rerouted because our hospitals are full of flu patients. This is quite a situation that concerns many. Jeff in Charlotte. I'm telling you, I'm being inundated. It's a pandemic of faxes now. Maybe this is something that we ought not worry about, but I, I'm telling you, the size of the response I'm getting to this tells me that there is a story here that is not being fully told. I really can't say any more about that. I don't know about names and secret documents or any of the rest of it. But sure as hell, there's something going on here, folks, and I don't think we're being told the all of it. Not to mention what Robert O. Dean is telling us.
+But I'm going to keep reading these until I get some action on it. Hi, Art. I am a security officer at a large retirement community in Charlotte, North Carolina. In the past few weeks, every time we've transported one of our residents via 911 for medical reasons, the ambulance has been rerouted because our hospitals are full of flu patients. This is quite a situation that concerns many. Jeff in Charlotte. I'm telling you, I'm being inundated. It's a pandemic of faxes now. Maybe this is something that we ought not worry about, but I'm telling you, the size of the response I'm getting to this tells me that there is a story here that is not being fully told. I really can't say any more about that. I don't know about names and secret documents or any of the rest of it. But sure as hell, there's something going on here, folks, and I don't think we're being told the all of it. Not to mention what Robert O. Dean is telling us.
 
 By the way, I talked to Keith, and he said, "Yeah, yeah, we'll put it up." There was kind of a catch and a hesitancy to his voice, but he'll put it up. One time, not very long ago, we had an April Fool's joke, and we did a. Keith had a. It was just a. A joke. It was a page we put up. That was a. A joke, and it had a fake FBI seal on there, and the FBI called us up and said, "Take it down, or else." So, of course, we took it down. But it was parody; it was just a parody. It was after the Heaven's Gate thing, but they weren't kidding. So, I mean, you know, there's risks in life, and I'm willing to take one. So's Keith, I guess. So, if you ever decide you want to dump that stuff, go ahead. We'll put it up. Robert.
 

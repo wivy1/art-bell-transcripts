@@ -20,7 +20,7 @@ I've got it, and I appreciate the time because you've been an important guest. A
 So we generated a few calls for you.
 
 [00:03:08] The Amazing Kreskin:  
-You sure have calls from Ireland, from I will go on and on. Yes, yes. But I owe this. I owe this out of all integrity. First of all, since I'm going to, I made it. I'm going to announce nationally, and the Associated Press is going to attend on Monday, the day that this incident will happen. It will happen next week. I'm going to announce the approximate time of the day it will take place. All right. However, there's concern. There's concern with the police and everybody else of masses. I don't want to go in, but because documentary cues are coming in as well as press and everything else, I think what I have to do is this. We've thought this out. I'm going to just hold a meeting, not a show. No one is to come here. Please, folks, do not come here expecting a show. The Silverton here in Las Vegas is going to set aside a gigantic room. Those who want to attend the the event as a group, because we don't want chaos on the desert. I've been on the desert at night. I have visions. Don't worry, look,
+You sure have calls from Ireland, from I will go on and on. Yes, yes. But I owe this. I owe this out of all integrity. First of all, since I'm going to, I made it. I'm going to announce nationally, and the Associated Press is going to attend on Monday, the day that this incident will happen. It will happen next week. I'm going to announce the approximate time of the day it will take place. All right. However, there's concern. There's concern with the police and everybody else of masses. I don't want to go in, but because documentary cues are coming in as well as press and everything else, I think what I have to do is this. We've thought this out. I'm going to just hold a meeting, not a show. No one is to come here. Please, folks, do not come here expecting a show. The Silverton here in Las Vegas is going to set aside a gigantic room. Those who want to attend the event as a group, because we don't want chaos on the desert. I've been on the desert at night. I have visions. Don't worry, look,
 
 [00:04:14] Art Bell:  
 You don't worry about my listeners. They can handle this.
@@ -94,10 +94,10 @@ And I appreciate the time, Art. Very, very much.
 Oh, happy to give it.
 
 [00:06:44] The Amazing Kreskin:  
-It's gotten thanks to thanks to you very much. It's the the interest is beyond anything. But I want to say something, and we will talk when this is all over. There's a lot more to this that I've even hinted at, and I think it'll be clear when it's all over.
+It's gotten thanks to thanks to you very much. It's the interest is beyond anything. But I want to say something, and we will talk when this is all over. There's a lot more to this that I've even hinted at, and I think it'll be clear when it's all over.
 
 [00:06:59] Art Bell:  
-Well, to name the the day and the time, Kreskin. I got to say that takes amazing cojones. You you take care, and we'll see you soon.
+Well, to name the day and the time, Kreskin. I got to say that takes amazing cojones. You you take care, and we'll see you soon.
 
 [00:07:07] The Amazing Kreskin:  
 Take care, and Godspeed. Talk in a few days.

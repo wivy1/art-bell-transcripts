@@ -203,7 +203,7 @@ Yes, and once again, that what that is is just it's people coming forward and sa
 Oh no, of course not.
 
 [00:28:48] David M. Jacobs:  
-And I think that it's important that people understand that that that serious people in important positions are UFO witnesses, and they're in the and they have the ability to differentiate between UFO and something that's conventional.
+And I think that it's important that people understand that serious people in important positions are UFO witnesses, and they're in the and they have the ability to differentiate between UFO and something that's conventional.
 
 [00:29:04] Art Bell:  
 Absolutely.

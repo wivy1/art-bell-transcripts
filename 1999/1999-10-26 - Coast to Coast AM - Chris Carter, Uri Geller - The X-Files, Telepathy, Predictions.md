@@ -253,7 +253,7 @@ The critics, I think, have taken me on more than anyone. You know, they called t
 Relentlessly grim. Yes, I describe it the same way. But somehow, there's a big audience out there for relentlessly grim, isn't there?
 
 [00:25:54] Chris Carter:  
-Well, I mean, you know, no one wants. I mean, life is is too short to dwell on the grim. But you know, the Frank Black was a very romantic hero. I mean, he had the weight of the world on his shoulders and wanted to keep the world safe for his family. That's a very bright hero in a way. He just happened to speak in a very laconic and you know heavy voice, and so I think people took that as grim. When I took it as you know as the as Alice.
+Well, I mean, you know, no one wants. I mean, life is too short to dwell on the grim. But you know, the Frank Black was a very romantic hero. I mean, he had the weight of the world on his shoulders and wanted to keep the world safe for his family. That's a very bright hero in a way. He just happened to speak in a very laconic and you know heavy voice, and so I think people took that as grim. When I took it as you know as the as Alice.
 
 [00:26:29] Art Bell:  
 Well, extinctions. Let's talk about extinctions. In fact, did you know that the latest theory among some very prestigious Israeli scientists is that the dinosaurs were not killed by a large rock that smashed us, but rather by an eruption of the sun that virtually sterilized everything on the planet, killed and sterilized everything on the planet. That's actually a somewhat mainstream notion now, and might account for a series of extinctions on the planet. And there are some people who believe that there was perhaps even ancient technology that is still present in some of the relics we see on Earth, the pyramids that are all over the Earth, and some strange stone arrangements that may have given a hint about all of this. And if we just knew how to read it, we might be able to prevent whatever may be coming. You've heard any of those rumblings?
@@ -397,7 +397,7 @@ Right.
 And then after you were done,
 
 [00:36:52] Chris Carter:  
-I told them whatever we were paying them wasn't enough. Wasn't enough. It was really hard. Anyone who thinks that you know it's easy to sit there in front of the camera and be natural or play a role is is mistaken.
+I told them whatever we were paying them wasn't enough. Wasn't enough. It was really hard. Anyone who thinks that you know it's easy to sit there in front of the camera and be natural or play a role is mistaken.
 
 [00:37:08] Art Bell:  
 How in God's name they do that day in day out, week in week out, is completely, utterly beyond me.
@@ -799,7 +799,7 @@ Good for you. That's the same thing I did.
 Good for you too, then.
 
 [01:14:14] Art Bell:  
-That's all you can do. Your name is is very important, especially
+That's all you can do. Your name is very important, especially
 
 [01:14:20] Uri Geller:  
 You know, Art. Especially when you have children. Remember, you your kids go to school, and sometimes these newspapers and some of the stories that are out there by skeptics can really influence your children.

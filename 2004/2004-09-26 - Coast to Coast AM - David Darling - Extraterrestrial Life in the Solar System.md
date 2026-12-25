@@ -928,10 +928,10 @@ Kick our butts.
 Seems far fetched to me, you know. But and in any case, they're going to know, they're going to find our way here soon enough, you know, whether we broadcast or not. So I don't take that line of argument very seriously, and I don't think it's the reason that we have stopped broadcasting. This, you know, the one you were talking about with Arecibo was Carl Sagan and Frank Drake, and that was back in the seventies. And
 
 [00:56:51] Art Bell:  
-That's right. And
+That's right.
 
 [00:56:52] David Darling:  
-They targeted a globular cluster, twenty-five thousand light years away. So we've got a long wait until we get any kind of reply from that, if ever.
+And they targeted a globular cluster, twenty-five thousand light years away. So we've got a long wait until we get any kind of reply from that, if ever.
 
 [00:56:59] Art Bell:  
 Yes. Yes. Well, the Ukrainians are targeting something. They're

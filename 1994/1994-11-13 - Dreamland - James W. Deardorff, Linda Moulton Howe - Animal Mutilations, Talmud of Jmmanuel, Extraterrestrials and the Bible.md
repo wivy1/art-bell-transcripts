@@ -861,7 +861,7 @@ All right, thank you very much for the call. And here is a faxed-in question fro
 [01:04:07] James W. Deardorff:  
 Well, the crux of the question seems to revolve about the phrase "God's son," and you could understand how the people at that time, if he were to tell them he was the son of Gabriel, a celestial angel, wouldn't know quite what to think, and that could be could have been equated to God's son right then and there. So, the idea that he was God's son, it wouldn't be too surprising if that came about for that reason.
 
-But I think Paul was the one who got it going, and Paul indeed might have had the idea from the previous writings that had been around in the Hellenistic literature, like Cameron suggested. So to to Paul, it wouldn't have been a totally new idea to say that Jesus was God's son. I believe he is the first one to come up with that.
+But I think Paul was the one who got it going, and Paul indeed might have had the idea from the previous writings that had been around in the Hellenistic literature, like Cameron suggested. So to Paul, it wouldn't have been a totally new idea to say that Jesus was God's son. I believe he is the first one to come up with that.
 
 [01:04:58] Art Bell:  
 All right, this is from Sylvia in Vancouver to you, Jim. Has- do you have any information which would add to or refute the information from Annie Kirkwood, my program of 10/23/94 about the devastating earthquakes in 1995 through the year 2000, the volcanic eruptions, and the Earth polar shift, which is supposed to occur then?

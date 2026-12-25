@@ -97,11 +97,8 @@ Okay, I think I've got the picture. Well, that's a hell of a deal after 21 years
 [00:27:42] Caller 1 (Jim):  
 I have some. Yeah, I have some money and retirement system that I'll be able to draw on when I get a little older.
 
-[00:27:48] Art Bell:  
-So
-
 [00:27:48] Caller 1 (Jim):  
-I'm in the trades. I have a good skill. I, you know, I can do work. I'll be working. That's I'm not worried about that.
+So I'm in the trades. I have a good skill. I, you know, I can do work. I'll be working. That's I'm not worried about that.
 
 [00:27:56] Art Bell:  
 How does a skill that one uses in NSA translate to the civilian world?
@@ -305,7 +302,7 @@ Right.
 That that is almost like a rule of nature. I think so. Yeah. Uh huh. And if they just keep quiet and don't make waves, they progress in the chain of advancement until they finally reach a position for which they are utterly not qualified.
 
 [00:38:11] Caller 1 (Jim):  
-Yeah. I had gone to schools. I had gone to schools and it sponsored by you know them and it didn't matter where you. I would always put my best effort into it, and other people would just kind of sit back and coast through it. Well, we both got the same pay. We both got promoted. I didn't, you know, get any extra recognition, and I, I'm just irritated, you know. I. I always put forth a good effort, and other people would just sit there and, like a bump on a log, and they just move right along, you know. And it just it was irritating. It was very frustrating for a conscientious person.
+Yeah. I had gone to schools. I had gone to schools and it sponsored by you know them and it didn't matter where you. I would always put my best effort into it, and other people would just kind of sit back and coast through it. Well, we both got the same pay. We both got promoted. I didn't, you know, get any extra recognition, and I, I'm just irritated, you know. I always put forth a good effort, and other people would just sit there and, like a bump on a log, and they just move right along, you know. And it just it was irritating. It was very frustrating for a conscientious person.
 
 [00:38:43] Art Bell:  
 Well, I'm sure that it was. So you really let go. I mean, how seriously did you let go?

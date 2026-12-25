@@ -1838,7 +1838,7 @@ Okay. Well, I am now talking tonight about secret orders, secret societies, drag
 Let's go back to that guy that you talked to earlier. He's talking about Jesus Christ was, oh, how did he put it, part of the Illuminati.
 
 [01:30:20] Art Bell:  
-Yeah, he said that, and that that that Christ was not, as we understand, Son of God. He didn't part the seas and do all the other things described in the Bible. He didn't do that. No, he didn't do any of that. You agree with that?
+Yeah, he said that, and that Christ was not, as we understand, Son of God. He didn't part the seas and do all the other things described in the Bible. He didn't do that. No, he didn't do any of that. You agree with that?
 
 [01:30:32] Caller 13:  
 No, I don't agree with him. But no, Christ did not do any of that.

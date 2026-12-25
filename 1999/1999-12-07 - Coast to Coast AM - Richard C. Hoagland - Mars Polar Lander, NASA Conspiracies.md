@@ -116,7 +116,7 @@ So in those days, you know, you had to literally-it wasn't alphanumeric. It just
 I remember.
 
 [00:10:02] Richard C. Hoagland:  
-So he went, yeah, the good old days. So he went to find a phone, and he came back, and his ash, his face was like ash, and he says, "They've lost it. We got to get the hell out of here. We got to get back." So we all piled in the car, raced back around to JPL, up, you know, that that little road that goes past the the horse farm, screeched to a halt in front of the Von Karman Auditorium, and dashed inside. And sure enough, Mariner Six, which was trundling in toward Mars, following by about several million miles, Mariner Seven had gone off the air; had just disappeared.
+So he went, yeah, the good old days. So he went to find a phone, and he came back, and his ash, his face was like ash, and he says, "They've lost it. We got to get the hell out of here. We got to get back." So we all piled in the car, raced back around to JPL, up, you know, that that little road that goes past the horse farm, screeched to a halt in front of the Von Karman Auditorium, and dashed inside. And sure enough, Mariner Six, which was trundling in toward Mars, following by about several million miles, Mariner Seven had gone off the air; had just disappeared.
 
 [00:10:34] Art Bell:  
 Poof!
@@ -218,7 +218,7 @@ He said, "Mr. Cook, he says, don't get me wrong, but are you in the next pass go
 Yes.
 
 [00:16:11] Richard C. Hoagland:  
-And and it was absolutely true.
+And it was absolutely true.
 
 [00:16:13] Art Bell:  
 As I recall, having a phone conversation with you because I called you when it happened, and you said it's the damnedest thing. They've sent everybody home.
@@ -272,7 +272,7 @@ Well, we're definitely touching a hot button. And tonight, I'm going to lay out 
 All right.
 
 [00:21:31] Richard C. Hoagland:  
-We have new evidence, evidence that is going to be up on the website. Because of the bizarreness around Mars Polar Lander, my plan had been to do the presentations, come back, and then you know prepare material, upload it to Keith, and have it on the web before we have this conversation. We've gotten a bit of ahead of ourselves because I don't have this ready tonight to go and tell you to go to the web and and look at it. But it will be there in the next week or so.
+We have new evidence, evidence that is going to be up on the website. Because of the bizarreness around Mars Polar Lander, my plan had been to do the presentations, come back, and then you know prepare material, upload it to Keith, and have it on the web before we have this conversation. We've gotten a bit of ahead of ourselves because I don't have this ready tonight to go and tell you to go to the web and look at it. But it will be there in the next week or so.
 
 [00:21:56] Art Bell:  
 All right. Well, I'm the one who did that because Jack Anderson is still in the hospital. They declared it to be lost today. They were giving up. It seemed the appropriate time to have you on.
@@ -409,7 +409,7 @@ Well, the simplest answer, and I'm going to give you a very detailed answer beca
 Sure.
 
 [00:39:06] Richard C. Hoagland:  
-In in all the years that I've been doing this, which is more than I really want to count, we only could approach this theoretically. In other words, there were the what I call gold carters. You know, they said, " Look, this is this is the equivalent of a gold card for NASA. You take the the extraterrestrial life coin, you know, or card, and you play it on Capitol Hill, and you get a blank check for anything NASA ever wants to do, forever and ever and ever more. Period. End of discussion. Hoagland and colleagues, you're all crazy because if that was true, NASA would be up there beating on the doors, showing the photographs.
+In all the years that I've been doing this, which is more than I really want to count, we only could approach this theoretically. In other words, there were the what I call gold carters. You know, they said, " Look, this is this is the equivalent of a gold card for NASA. You take the the extraterrestrial life coin, you know, or card, and you play it on Capitol Hill, and you get a blank check for anything NASA ever wants to do, forever and ever and ever more. Period. End of discussion. Hoagland and colleagues, you're all crazy because if that was true, NASA would be up there beating on the doors, showing the photographs.
 
 [00:39:40] Art Bell:  
 That's right.
@@ -794,10 +794,10 @@ Fax machine.
 There's no way to shut off the ringer.
 
 [01:15:03] Richard C. Hoagland:  
-Not, not if well. Let me let me turn it to this. All right. Let me. That's a good idea. All right. It
+Not, not if well. Let me let me turn it to this. All right. Let me. That's a good idea. All right.
 
 [01:15:10] Art Bell:  
-Is possible.
+It is possible.
 
 [01:15:11] Richard C. Hoagland:  
 Yep. And I can do that. Okay. Okay. Good. Anyway, all the space programs of the world began relatively recently, within the last fifty, sixty years, in Germany. All right. They began in the minds of people theoretically in England, the the British Interplanetary Society, with people like Arthur Clarke and and others, you know, at the helm. And then in Germany, they began with people like Werner von Braun, sure, and others. And here they began with people like Robert Goddard. Yep. And of all those efforts, of the English effort and the American effort, the guys that really made it work, that created real rockets and interplanetary spacecraft, were in Germany, and they were funded by a guy named Hitler, and Heinrich Himmler, who got very interested toward the end of the war, in taking over from the German army, the actual cadre of specialists that von Braun and others have had assembled toward the end of the war. At the end of the war, we are told by history books, von Braun led a group of about 115, 120 of these brilliant Nazi engineers, rocket scientists, literally, and others, to a rendezvous with the American forces, and a an official operation called Operation Paperclip was set up to bring this talent, this engineering, this this gem of wisdom from Germany to the United States to put it to use in service to the free world, to basically give us rockets and spacecraft and ballistic missiles and all of that in competition with our arch rivals on this planet, which was the Soviet Union. We also are told that a lesser group was captured by the Russians of these same you know rocket scientists, not you know under von Braun's tutelage, and they wound up going to places in the, you know, far to the east, and they wound up building the foundations of the Russian or Soviet Union rocket program, which then led to the space race and Sputnik and all that we've lived through, and ultimately led to Apollo and the unmanned missions and the last thirty or forty years of space history under NASA that we in the West have have looked at.

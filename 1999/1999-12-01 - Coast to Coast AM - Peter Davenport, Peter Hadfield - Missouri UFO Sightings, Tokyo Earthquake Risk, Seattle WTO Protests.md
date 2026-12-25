@@ -155,10 +155,10 @@ Were you in shock for a while?
 I I just couldn't describe it. I just certainly was.
 
 [00:26:24] Art Bell:  
-Well, fortunately, you're not the only one there who saw it. We have others, don't we? We have. Other people. Who would you like to put on next? I
+Well, fortunately, you're not the only one there who saw it. We have others, don't we? We have. Other people. Who would you like to put on next?
 
 [00:26:34] Martha George:  
-Will put my daughter on.
+I will put my daughter on.
 
 [00:26:35] Art Bell:  
 Your daughter, her. Okay, please do. Thank you. This should be Miss Amy. Hello. George. Hi, is this Amy?
@@ -179,7 +179,7 @@ I just talked to your mom. She described what she saw.
 Yes.
 
 [00:26:48] Art Bell:  
-Is is that exactly what you saw?
+Is that exactly what you saw?
 
 [00:26:52] Amy:  
 Basically the same thing. When I went outside, I followed the two of them. David was the first one outside. My mom followed behind him. I went behind.
@@ -191,7 +191,7 @@ David is your fiance.
 Yes.
 
 [00:27:01] Art Bell:  
-And we'll talk to him in a in a moment. But he he saw it as well.
+And we'll talk to him in a in a moment. But he saw it as well.
 
 [00:27:05] Amy:  
 Yes.
@@ -218,7 +218,7 @@ Nothing like an airplane.
 Yeah, your mom though said it was not much above treetop level. Do you agree with that?
 
 [00:27:35] Amy:  
-I I will agree with that.
+I will agree with that.
 
 [00:27:36] Art Bell:  
 So then very

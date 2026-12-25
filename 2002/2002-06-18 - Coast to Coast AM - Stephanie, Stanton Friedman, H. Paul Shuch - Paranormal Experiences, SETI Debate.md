@@ -1595,7 +1595,7 @@ It is indeed Dr. Stanton Friedman, is physicist Stanton Friedman, is my guest, a
 Well, Seth and I have respectfully disagreed for years about many of the specifics of our research, but the fundamentals I think we are in agreement that we are in a universe that's teeming with life, and that we have at least one set of tools that has a fighting chance of detecting that life.
 
 [01:45:15] Art Bell:  
-All right, but but again, I'm willing to say it again. Maybe you don't want to admit it, or maybe you do. You would have more difference with Shostak from the SETI Institute than you do with Stan, yes?
+All right, but again, I'm willing to say it again. Maybe you don't want to admit it, or maybe you do. You would have more difference with Shostak from the SETI Institute than you do with Stan, yes?
 
 [01:45:28] H. Paul Shuch:  
 Well, Stan and I have some disagreements also. I think SETI, like all science, demands a healthy skepticism, and my approach to Seth's research, to my own research, to Stan's research is show me undisputable facts.
@@ -1667,7 +1667,7 @@ Yeah. All right. Well, at least I wanted to touch on it. So, where would you two
 We are very close because we are both. I like to say. I like to think we're both responsible scientists. Where we differ is in how we choose to apply our resources.
 
 [01:51:51] Art Bell:  
-Doctor is is Seth Shostak a responsible scientist?
+Doctor is Seth Shostak a responsible scientist?
 
 [01:51:56] H. Paul Shuch:  
 Yes, I would say he is. Even though he and I disagree on many details of how to do research.

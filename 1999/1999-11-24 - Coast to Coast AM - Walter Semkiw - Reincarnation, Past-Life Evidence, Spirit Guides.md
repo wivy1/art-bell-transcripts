@@ -710,7 +710,7 @@ Yeah, kind of like that. I mean, it was just a strong intuition that I should do
 How many details other than the name did you have about your supposed earlier life.
 
 [00:58:32] Walter Semkiw:  
-That's pretty much it. Just name and and area where I was supposed to live.
+That's pretty much it. Just name and area where I was supposed to live.
 
 [00:58:36] Art Bell:  
 And when, the years that you lived?
@@ -728,7 +728,7 @@ And so basically, I arranged for a medical meeting back at Harvard, so that I co
 Right.
 
 [00:58:55] Walter Semkiw:  
-And I went to historical societies and the the genealogic societies, and I found a lot of information actually, and there were a lot of portraits available. And as it turned out, people do incarnate in groups, you know, based on shared karma, emotional attachments, and common goals. Well, the thing that that made so many portraits available was that two of the people in my group were portrait painters, and so a lot of the people that I was around during that time had their portraits done. And you know, not only did I recognize myself, you know, but I started to recognize people around me in this lifetime, back in that lifetime.
+And I went to historical societies and the genealogic societies, and I found a lot of information actually, and there were a lot of portraits available. And as it turned out, people do incarnate in groups, you know, based on shared karma, emotional attachments, and common goals. Well, the thing that that made so many portraits available was that two of the people in my group were portrait painters, and so a lot of the people that I was around during that time had their portraits done. And you know, not only did I recognize myself, you know, but I started to recognize people around me in this lifetime, back in that lifetime.
 
 [00:59:39] Art Bell:  
 You know, how how shocking was it? In other words, when you saw the portrait of yourself, how really close was it?
@@ -761,7 +761,7 @@ Another, as a couple again.
 That was the ending, yes.
 
 [01:00:53] Walter Semkiw:  
-And and if the movie continued, I would I would project that their kids from before would also come back to them as their children.
+And if the movie continued, I would I would project that their kids from before would also come back to them as their children.
 
 [01:01:03] Art Bell:  
 They left that one hanging. That was very interesting, wasn't it?
@@ -803,7 +803,7 @@ Well, unfortunately, they're going to probably have to sooner or later become am
 And yes, in other words, or another way to put it is, what good is reincarnation if you have no conscious memory of a prior life and no lessons have been learned, and you have to learn them all over again the hard way, usually? Then, what purposes serve by reincarnation?
 
 [01:02:52] Walter Semkiw:  
-Well, the answer is, it's the only way to learn. And and if you ask me, what's the reason that we come on Earth to live, it's a very simple answer. Earth is proof of the pudding. It makes you really see who you are, and I can use an analogy just from this lifetime where I had to kind of deal with parts of myself that I didn't realize were there, and this had to do with I grew up playing hockey, and when I was younger, I was kind of the small guy who played forward, and I was always afraid of the defensemen who were going to crush me. Well, then I had a growth spurt, and then I was the big guy, and then I started to play defense and and
+Well, the answer is, it's the only way to learn. And if you ask me, what's the reason that we come on Earth to live, it's a very simple answer. Earth is proof of the pudding. It makes you really see who you are, and I can use an analogy just from this lifetime where I had to kind of deal with parts of myself that I didn't realize were there, and this had to do with I grew up playing hockey, and when I was younger, I was kind of the small guy who played forward, and I was always afraid of the defensemen who were going to crush me. Well, then I had a growth spurt, and then I was the big guy, and then I started to play defense and and
 
 [01:03:37] Art Bell:  
 Crush people.
@@ -1504,10 +1504,10 @@ I think so.
 My guest is Dr. Walter Semkiw, and we've been discussing reincarnation. It is logical, isn't it? Perhaps more logical than other things that have been discussed as possibilities for what comes next, or however you want to think about it. Really is quite logical. Anyway, stay right where you are. We've got another little segment to do.
 
 [02:13:32] Art Bell:  
-Right. Once again, everybody, everything you're hearing tonight is contained and much more, of course, in the doctor's book. And the name of your book, Doctor? It's
+Right. Once again, everybody, everything you're hearing tonight is contained and much more, of course, in the doctor's book. And the name of your book, Doctor?
 
 [02:13:42] Walter Semkiw:  
-Astrology for Regular People.
+It's Astrology for Regular People.
 
 [02:13:44] Art Bell:  
 Astrology for Regular People.

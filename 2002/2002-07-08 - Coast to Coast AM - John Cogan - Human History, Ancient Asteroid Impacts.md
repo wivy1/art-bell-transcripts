@@ -1024,7 +1024,7 @@ There seems to be irrefutable evidence. Is it to the point that it's just about 
 That's what I'd say, Art. I don't see how anyone can come to a conclusion other than that an asteroid hit 10,500 years ago.
 
 [01:37:20] Art Bell:  
-What if you if you were to present the ice core evidence to a geologist today, a mainstream geologist from one of the universities, for example, that you named, what how would they explain away the evidence in the ice core that you talked about?
+What if you were to present the ice core evidence to a geologist today, a mainstream geologist from one of the universities, for example, that you named, how would they explain away the evidence in the ice core that you talked about?
 
 [01:37:39] John Cogan:  
 They try to take each item one by one.

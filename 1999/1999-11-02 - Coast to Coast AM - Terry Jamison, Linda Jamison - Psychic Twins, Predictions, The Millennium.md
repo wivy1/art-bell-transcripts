@@ -221,7 +221,7 @@ No, no, the Desert Fox operation when you talked about the comms that went down,
 No, I don't remember.
 
 [00:32:35] Caller 3 (Bobby):  
-You you talked about that a little bit when it happened.
+You talked about that a little bit when it happened.
 
 [00:32:39] Art Bell:  
 Desert Fox. What is Desert Fox?
@@ -269,7 +269,7 @@ It said that in fact they would have people going into schoolyards and killing i
 Yeah, that's a good point.
 
 [00:34:18] Caller 4 (Ron):  
-Number two, what in your knowledge, what would put out such a brilliant flash of light? And when I mean brilliant, I I do hobbies in the north end of my home, and I have a 150 watt bulb overhead, a 100 watt bulb on my bench. My blinds are shut. And the night that you left to go on your trip,
+Number two, what in your knowledge, what would put out such a brilliant flash of light? And when I mean brilliant, I do hobbies in the north end of my home, and I have a 150 watt bulb overhead, a 100 watt bulb on my bench. My blinds are shut. And the night that you left to go on your trip,
 
 [00:34:44] Art Bell:  
 Right,
@@ -698,7 +698,7 @@ So, so you know, we've tried calling the police about murder cases. We've worked
 I have sympathy with that. I'm sure the police and the FBI really just hates getting these kinds of calls. I'm sure they do.
 
 [00:59:05] Art Bell:  
-Yeah, and and so you've tried a few times in the past, right?
+Yeah, and so you've tried a few times in the past, right?
 
 [00:59:09] Unknown Speaker 7:  
 Yes, we have.
