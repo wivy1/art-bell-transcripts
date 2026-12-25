@@ -2532,7 +2532,7 @@ This too shall pass.
 Yeah, I'm sure it will.
 
 [02:24:55] Caller 35 (Karen):  
-Right, and I and I know this is a big one for you and for Mona, and she's right there with you on this one. I can tell.
+Right, and I know this is a big one for you and for Mona, and she's right there with you on this one. I can tell.
 
 [02:25:01] Art Bell:  
 You're right,
