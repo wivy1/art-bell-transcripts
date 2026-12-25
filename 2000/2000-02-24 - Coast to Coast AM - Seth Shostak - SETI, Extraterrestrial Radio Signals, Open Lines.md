@@ -409,7 +409,7 @@ Yeah, it's one of those things. Thank you. It's one of those things where you ca
 [00:31:34] Caller 4 (Kawasi):  
 Hello, Art Bell. This is Kawasi calling from West of the Rockies, and I'm fumbling for my radio.
 
-[00:31:41] Art Bell:  
+[00:31:41] Caller 4 (Kawasi):  
 I'm turning it the wrong way, too.
 
 [00:31:44] Caller 4 (Kawasi):  
