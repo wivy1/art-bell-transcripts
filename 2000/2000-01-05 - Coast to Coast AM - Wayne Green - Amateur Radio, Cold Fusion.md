@@ -1463,7 +1463,13 @@ That's right.
 And I made that happen.
 
 [01:49:46] Caller 7 (Jeff):  
-Is that right? Yep. Well, I'm glad for that because it worked out well, and I've taken numerous tests. Every time I've gone, the cost now is six dollars and forty-five cents to take a test, and every time I've passed at least one level. But I had a technical background, so I had an easy time studying for it. But the code was something that was giving me a little bit of trouble. I'm.
+Is that right?
+
+[01:49:47] Wayne Green:  
+Yep.
+
+[01:49:47] Caller 7 (Jeff):  
+Well, I'm glad for that because it worked out well, and I've taken numerous tests. Every time I've gone, the cost now is $6.45 to take a test, and every time I've passed at least one level. But I had a technical background, so I had an easy time studying for it. But the code was something that was giving me a little bit of trouble. I'm.
 
 [01:50:09] Art Bell:  
 Yes, see, Wayne, there you are. I mean, by the time you're in your 50s, you don't learn the code the way you did. Oh, fiddlestick! Oh, I know it's true. Come on, the young Jeff.

@@ -1786,7 +1786,13 @@ Hi, this is Mike in Seattle.
 Hi, Mike.
 
 [01:53:19] Caller 26 (Mike):  
-Hey, I read an article on David Blaine, right? Okay. And before all this got kicked off, he walked in and talked to the executives of ABC. They gave him a million dollar contract on the spot.
+Hey, I read an article on David Blaine, right?
+
+[01:53:22] Art Bell:  
+Okay.
+
+[01:53:22] Caller 26 (Mike):  
+And before all this got kicked off, he walked in and talked to the executives of ABC. They gave him a $1 million contract on the spot.
 
 [01:53:30] Art Bell:  
 They did.

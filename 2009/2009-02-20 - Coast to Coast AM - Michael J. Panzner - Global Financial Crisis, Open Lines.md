@@ -133,7 +133,7 @@ That'd be great because I because like I said, I've only heard a few people talk
 Well, you mean through tax policy?
 
 [00:25:02] Caller 2 (Terry):  
-Right? Say, like some I know some people say a tax holiday or whatever the case would be. For instance, I think it's 35% is the tax rate for corporations in the United States. Comparison to anybody, we're the second highest in the world. So, say if I were to do business in Ireland, if I had a company in Ireland, I'd only be charged like I think it's 12%. So, why wouldn't they just drop it to 10% or even completely just drop it to zero.
+Right? Say, like some I know some people say a tax holiday or whatever the case would be. For instance, I think it's 35% is the tax rate for corporations in the United States. Comparison to anybody, we're the second highest in the world. So, say if I were to do business in Ireland, if I had a company in Ireland, I'd only be charged like I think it's 12%. So, why wouldn't they just drop it to 10% or even completely just drop it to 0.
 
 [00:25:32] Art Bell:  
 You know that's an idea. I mean, it's certainly worth considering. I don't know. This would be a time when, of course, our government is you know doling out money like water, and so they really need the money. But on the other hand, on a temporary basis, what you're saying might make sense.

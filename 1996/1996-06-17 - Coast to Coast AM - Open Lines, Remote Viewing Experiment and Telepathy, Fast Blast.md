@@ -3198,10 +3198,16 @@ When did you get that, anyway?
 Well, I began to look into it when I had a few people using it on me, and then people started calling me up and saying I was the devil's toe jam and stuff.
 
 [02:24:14] Caller 83 (Sandman):  
-Right.
+Right. Remember that.
 
 [02:24:15] Art Bell:  
-Remember that? Yeah. There you go. So I figured, just like when they said I'm in the CIA. Yeah. What the hell, you know? They if they if they're going to think that I'm the devil's toe jam, I'm CIA, 99th degree Mason and other stuff that I can't even talk about. I might as well go ahead and say, yeah, that's me. Certainly, and then you know.
+Yeah. There you go. So I figured, just like when they said I'm in the CIA.
+
+[02:24:20] Caller 83 (Sandman):  
+Yeah.
+
+[02:24:21] Art Bell:  
+What the hell, you know? They if they if they're going to think that I'm the devil's toe jam, I'm CIA, 99th degree Mason and other stuff that I can't even talk about. I might as well go ahead and say, yeah, that's me. Certainly, and then you know.
 
 [02:24:33] Caller 83 (Sandman):  
 Hey, I wonder what the yeah Bigfoot's voice would sound like to a synthesizer.

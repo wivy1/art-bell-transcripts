@@ -1404,10 +1404,10 @@ When we look over the horizon at things, you know, coming down the pike soon, th
 Oh, I hold on, slow up. I really want to ask you about avian flu. I've been watching very carefully, trying to separate the BS from what's real, and what's real really looks scary as hell with avian flu. If it really is transmitting from person to person or becomes that way, then we're well. It's got what about a 55% or better mortality rate now. I think.
 
 [01:35:14] Edward A. Dames:  
-Let's see. I think it's a sixty.
+Let's see. I think it's a 60.
 
 [01:35:16] Art Bell:  
-Sixty. All right. Real high. A lot. A lot. A lot of people are going to die.
+60. All right. Real high. A lot. A lot. A lot of people are going to die.
 
 [01:35:21] Edward A. Dames:  
 Well, we did not pick that up in the near term. What we picked up in sketch were lime pits full of birds in the United States. And in essence, Rachel Carson's Silent Spring, ironically, is not a result of pesticides, hypothetically, but it's a result of avian flus. And but later on, we're picking up lime pits with cattle and cows in them, which is not avian flu. It's a prion disease.

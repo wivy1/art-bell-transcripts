@@ -1893,7 +1893,13 @@ And it's, again, I want to thank you for being with me. It's what? What time is 
 It's about seven thirty-eight.
 
 [02:58:25] Art Bell:  
-Seven thirty-eight in the morning. Four time zones, huh? Yep. You must live right out at the edge there, where the fourth time zone.
+Seven thirty-eight in the morning. Four time zones, huh?
+
+[02:58:28] Stanton Friedman:  
+Yep.
+
+[02:58:29] Art Bell:  
+You must live right out at the edge there, where the fourth time zone.
 
 [02:58:33] Stanton Friedman:  
 It starts at the border between Maine and New Brunswick, and I often talk to people in the states. Tell them how many hours you can't be. I said, " Hey, there's a time zone, the Atlantic time zone. What do you want from me? It changes when you cross the

@@ -1130,10 +1130,10 @@ Well, they were going to let them sell $1 billion worth of oil.
 Right, and
 
 [01:45:54] Art Bell:  
-And that is now suspended. That
+And that is now suspended.
 
 [01:45:56] Caller 11:  
-Is correct.
+That is correct.
 
 [01:45:56] Art Bell:  
 Yeah, you

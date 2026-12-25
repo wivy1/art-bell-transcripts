@@ -328,7 +328,13 @@ You remember? Yes.
 Yes.
 
 [00:40:16] Luba Brezhneva:  
-Yes. But and I asked him why it's stupid. Why we don't need this? And I remember this. All people were against this, but he explained to me that as long as we love each other with China, Russia and China, we'll use it for our commercial relationship, okay? Yeah. But when we'll start to love each other, okay? We'll deliver our missiles just in China, in southern China. It will use it this railroad line. So, and you know, it's true because in some way he was right because for centuries China has had designs on the east part of of Russia.
+Yes. But and I asked him why it's stupid. Why we don't need this? And I remember this. All people were against this, but he explained to me that as long as we love each other with China, Russia and China, we'll use it for our commercial relationship, okay?
+
+[00:40:34] Art Bell:  
+Yeah.
+
+[00:40:34] Luba Brezhneva:  
+But when we'll start to love each other, okay? We'll deliver our missiles just in China, in southern China. It will use it this railroad line. So, and you know, it's true because in some way he was right because for centuries China has had designs on the east part of of Russia.
 
 [00:40:57] Art Bell:  
 Yes, indeed they did, Luba. We are at the top of the hour. I would like to let some of my listeners ask you questions when we come back. Would that be okay?
@@ -1332,7 +1338,13 @@ Why don't? But I think it'll be you know you're talking about the dark horse pol
 Well, you're right about that. Yeah, you're right. Yeah, there's no darker horse. No, nobody less likely to become fun.
 
 [02:10:52] Caller 21:  
-We need some laughter in the White House. Why not? Why not? Are you familiar with Jello Biafra? Yes. Let's get Jello and Jack on the same ticket, and we're free.
+We need some laughter in the White House. Why not? Why not? Are you familiar with Jello Biafra?
+
+[02:10:59] Art Bell:  
+Yes.
+
+[02:11:00] Caller 21:  
+Let's get Jello and Jack on the same ticket, and we're free.
 
 I'm serious.
 
@@ -1427,7 +1439,13 @@ Okay. Well, I'll send them both together. How's that?
 That'd be great.
 
 [02:14:32] Caller 23:  
-Okay. One more thing. The strangest thing I heard the other night. You remember the night you were off when you had to go to the hospital with your wife? Yes. Rerun.
+Okay. One more thing. The strangest thing I heard the other night. You remember the night you were off when you had to go to the hospital with your wife?
+
+[02:14:39] Art Bell:  
+Yes.
+
+[02:14:39] Caller 23:  
+Rerun.
 
 [02:14:40] Art Bell:  
 Yes, sir.

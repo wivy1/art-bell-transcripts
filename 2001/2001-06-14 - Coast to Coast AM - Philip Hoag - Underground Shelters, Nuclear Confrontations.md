@@ -1706,7 +1706,13 @@ Yes. People sense that he is close.
 Yes, I agree. What I would like to see is can we have Ed or another remote viewer focus on the Messiah himself?
 
 [02:15:24] Art Bell:  
-Ed has done that as a concept and said that indeed the Messiah was real and did walk the earth. I'm sort of curious, sir. Randi, what do you think of this Randi thing? I mean, he's got the million dollars up, right? Right. Isn't he chicken if he won't come on the show? Do you ever see me treat guests unfairly?
+Ed has done that as a concept and said that indeed the Messiah was real and did walk the earth. I'm sort of curious, sir. Randi, what do you think of this Randi thing? I mean, he's got the $1 million up, right?
+
+[02:15:36] Caller 12 (Gary):  
+Right.
+
+[02:15:36] Art Bell:  
+Isn't he chicken if he won't come on the show? Do you ever see me treat guests unfairly?
 
 [02:15:42] Caller 12 (Gary):  
 No, actually, Art. I think you treat them very fairly, even when you disagree with them. You have a way of making your point without.

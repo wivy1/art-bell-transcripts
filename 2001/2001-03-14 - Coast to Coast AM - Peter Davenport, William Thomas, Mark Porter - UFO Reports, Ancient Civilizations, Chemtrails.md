@@ -1041,10 +1041,16 @@ Wouldn't it be? and actually, in fairness to you, you did give the facts to USA 
 Absolutely, and that's what embarrasses me as a journalist and outrages me is that they selectively discarded the facts that contradicted their own agenda.
 
 [02:14:49] Art Bell:  
-See, well, journalists even do it to journalists. I guess. Yeah, they do. Believe me. We got to put
+See, well, journalists even do it to journalists.
+
+[02:14:52] William Thomas:  
+I guess.
+
+[02:14:53] Art Bell:  
+Yeah, they do. Believe me.
 
 [02:14:54] William Thomas:  
-quotes around that word. I'm afraid, Art.
+We got to put quotes around that word. I'm afraid, Art.
 
 [02:14:57] Art Bell:  
 I suppose so. All right, let's go to the lines. Will a journalist do it? Journalist. West of the Rockies, you're on the air with Will Thomas. Hi.
@@ -1062,22 +1068,22 @@ And I was had a question for Mr. Thomas. Actually, three of them. I used to fuel
 Good question. Again, we have positively ID'd the primary aircraft as KC-135 tankers, and I give enormous credit to Laurie Kramer at Chemtrail Tracking USA in Houston, who recorded on March 2nd, 2000, some 24 U.S. cities being sprayed. And on that day, the Associated Press reported the grounding of hundreds of KC-135s. And the next day, just two U.S. cities reported chemtrail spraying, and as those tankers were returned to service over the following week, chemtrail sightings climbed right back to previous levels. All this to emphasize that the primary aircraft involved are KC-135s and also KC-10s. If commercial airliners underlined, if commercial airliners are occasionally involved, the aluminum particulates could be put into the fuel at the fueling station where the tankers fill up, and the ground crew would be absolutely oblivious to the mix, to the actual mix of the fuel.
 
 [02:16:38] Caller 7 (Red):  
-Okay, how fine is this aluminum ground up? It'd be impossible to see, I assume, because it'd have to make it through the filters, right? Through the filters and of course
+Okay, how fine is this aluminum ground up? It'd be impossible to see, I assume, because it'd have to make it through the filters, right?
 
 [02:16:49] William Thomas:  
-through the turbine itself. We're talking talcum powder or smaller. Now, I interviewed a former Alcoa aluminum engineer who assured me that the aluminum in jet fuel passing through these compressor blades would actually polish the blades and would not abrade or harm them. He also said that a plume emitted by such aluminum particulates from an engine at altitude would be pure white, startlingly pure white plume in the sky. Does
+Through the filters and of course through the turbine itself. We're talking talcum powder or smaller. Now, I interviewed a former Alcoa aluminum engineer who assured me that the aluminum in jet fuel passing through these compressor blades would actually polish the blades and would not abrade or harm them. He also said that a plume emitted by such aluminum particulates from an engine at altitude would be pure white, startlingly pure white plume in the sky.
 
 [02:17:23] Art Bell:  
-that make sense?
+Does that make sense?
 
 [02:17:24] Caller 7 (Red):  
 Yeah, it kind of does. And let's see, what else was I going to ask? Oh, well, I forgot my other aluminum question. And wouldn't aluminum act like an explosive inside the turbine when it's actually burning?
 
 [02:17:44] William Thomas:  
-This would be very inert, actually, and as far as my engineer could say, would cause no harm to the engine or no danger at all. Of course, your main danger as a fueler is breathing the ethylene dibromide carcinogens and the some dozen benzene products in that fuel. We have many reports of fuelers in the Air Force and civil aviation becoming ill from the fuel
+This would be very inert, actually, and as far as my engineer could say, would cause no harm to the engine or no danger at all. Of course, your main danger as a fueler is breathing the ethylene dibromide carcinogens and the some dozen benzene products in that fuel. We have many reports of fuelers in the Air Force and civil aviation becoming ill from the fuel additives.
 
 [02:18:04] Caller 8:  
-additives. Okay. Well, I appreciate your time.
+Okay. Well, I appreciate your time.
 
 [02:18:07] Art Bell:  
 All right. Thank you very much for the call and take care. First time caller line, you're on the air with William Thomas. Hi.
@@ -1104,13 +1110,7 @@ Sure.
 Okay. Would blocking the transmission of sunlight? I mean, could that play into society's degradation, the school shootings? Has there been any kind of studies to that?
 
 [02:18:51] William Thomas:  
-I don't believe so. We're talking perhaps a 1% decrease, something that would not be noticeable to the humans physiologically.
-
-[02:19:01] Caller 9 (Crazy Lou):  
-However, I am extremely concerned
-
-[02:19:04] William Thomas:  
-that if underline if aluminum and or barium or other chemicals are being sprayed into the atmosphere in the quantities suggested by the international panel on climate change, which calls for 10 million tons of this stuff to be sprayed, these chemicals will enhance the conduction of electromagnetic radiation.
+I don't believe so. We're talking perhaps a 1% decrease, something that would not be noticeable to the humans physiologically. However, I am extremely concerned that if underline if aluminum and or barium or other chemicals are being sprayed into the atmosphere in the quantities suggested by the international panel on climate change, which calls for 10 million tons of this stuff to be sprayed, these chemicals will enhance the conduction of electromagnetic radiation.
 
 [02:19:28] Caller 9 (Crazy Lou):  
 I was gonna ask that next.
@@ -1134,13 +1134,13 @@ would think that it would actually be quite small. The Hughes patent says that t
 Is there is there any evidence linking like the biohazard material and the aluminum, or are they totally separate? Do you think?
 
 [02:21:57] William Thomas:  
-The biohazard material that we have found in lab tests in Armenia, Kassani has documented. Again, comes from some 33 incidents over the past couple of years. Documented incidents, very low level, rooftop level, propeller-driven aircraft. I do not have a clue on why this material was dropped. If it was part of these ongoing biowarfare experiments that we've seen over the past 50 years, if these were inadvertent drops from planes on some other mission, but these biological pathogens have never been found, never been found in chemtrails, simply because we have no samples of those plumes at altitude. We can't get up there high enough. It costs twenty thousand U.S. dollars to charter a specially outfitted jet equipped to sample at altitude for one day, which
+The biohazard material that we have found in lab tests in Armenia, Kassani has documented. Again, comes from some 33 incidents over the past couple of years. Documented incidents, very low level, rooftop level, propeller-driven aircraft. I do not have a clue on why this material was dropped. If it was part of these ongoing biowarfare experiments that we've seen over the past 50 years, if these were inadvertent drops from planes on some other mission, but these biological pathogens have never been found, never been found in chemtrails, simply because we have no samples of those plumes at altitude. We can't get up there high enough. It costs twenty thousand U.S. dollars to charter a specially outfitted jet equipped to sample at altitude for one day.
 
 [02:22:55] Art Bell:  
-is what you'd really like
+Which is what you'd really like to do.
 
 [02:22:56] William Thomas:  
-to do. Oh boy, that would be wonderful to actually get our hands on this material at altitude.
+Oh boy, that would be wonderful to actually get our hands on this material at altitude.
 
 [02:23:03] Art Bell:  
 For a lighter moment, you mentioned fungus, and there's this fungus growing on the Mir space station that's about to come back to Earth, one way or the other.
@@ -1176,10 +1176,10 @@ Right.
 That's right.
 
 [02:23:58] Caller 10:  
-Well, I have that book sitting in front of me. I ordered it through Joyce Riley, Captain Joyce Riley from the Air Force, and it's a 300-page report. And the things in this book would make your head spin. Of the things that we have been tested. I
+Well, I have that book sitting in front of me. I ordered it through Joyce Riley, Captain Joyce Riley from the Air Force, and it's a 300-page report. And the things in this book would make your head spin. Of the things that we have been tested.
 
 [02:24:14] Art Bell:  
-know.
+I know.
 
 [02:24:14] Caller 10:  
 Upon.
@@ -1380,10 +1380,10 @@ Knock gas is produced by clean burning engines. The cleaner the engine, the more
 Do you know there's an epidemic of asthma now?
 
 [02:38:57] Caller 13 (Rick):  
-I do. I've been listening to the radio programs and TV here lately. I'm so glad I had an opportunity to call and tell you this. They he told my brother-in-law that in this class that they have monitors for knock gas in Spokane, Washington, and Vancouver, Washington, not gas. The problem with it is it settles in at under fifteen hundred foot level, and it is not activated and dangerous until it is hit by sunlight. And that's my little story, Art. If I could get your email address, my brother-in-law said he would email this information
+I do. I've been listening to the radio programs and TV here lately. I'm so glad I had an opportunity to call and tell you this. They he told my brother-in-law that in this class that they have monitors for knock gas in Spokane, Washington, and Vancouver, Washington, not gas. The problem with it is it settles in at under fifteen hundred foot level, and it is not activated and dangerous until it is hit by sunlight. And that's my little story, Art. If I could get your email address, my brother-in-law said he would email this information to you.
 
 [02:39:37] Art Bell:  
-to you. All right, sure, simple. Art Bell at mindspring.com.
+All right, sure, simple. Art Bell at mindspring.com.
 
 [02:39:40] Caller 13 (Rick):  
 Mindspring.
@@ -1464,7 +1464,25 @@ How y'all doing? My name is John. I'm calling from Birmingham.
 Yes, John.
 
 [02:41:42] Caller 16 (John):  
-And I was I have a sort of a two part call. One was a little information. It may not be that big a deal, but here in Birmingham during the Gulf War and prior to that, there was a Phantom unit at our airport, and then shortly after the Gulf War, it was converted to be a tanker unit. And there's also a Hayes aircraft place where they repair those tankers here at our airport. And I've seen the Kim trails as well myself here, and I just didn't know if that would be information that would be useful or not. And the second part of my call was a question. My wife has a medical problem where she gets very, very dizzy and mentally disoriented, and it's gotten so bad that she's had to cut back the amount that she works drastically. She gets very dizzy; she can't walk well. We've gone to the neurologist about this repeatedly. They can't figure out what it is. We've, you know, tried cutting things out of our diet and all kinds of things, and they've done all kind of tests and can't find it. And Will mentioned that dizziness was one of the symptoms, and disorientation was some of the things that had been noted in relation to this phenomenon. And I was going to ask for maybe, possibly, some more information Regarding that, certainly. First, the tanker that you mentioned-were they painted the usual camouflage or gray? No, they're they're like white or almost white. Really? Yes. I would dearly love to see some photographs of those aircraft on the ground. Well, I've seen them when you drive to our airport. You can-they have a fence, but it doesn't completely block your view. You can see them in where they're working in them. That's what they look like.
+And I was I have a sort of a two part call. One was a little information. It may not be that big a deal, but here in Birmingham during the Gulf War and prior to that, there was a Phantom unit at our airport, and then shortly after the Gulf War, it was converted to be a tanker unit. And there's also a Hayes aircraft place where they repair those tankers here at our airport. And I've seen the Kim trails as well myself here, and I just didn't know if that would be information that would be useful or not. And the second part of my call was a question. My wife has a medical problem where she gets very, very dizzy and mentally disoriented, and it's gotten so bad that she's had to cut back the amount that she works drastically. She gets very dizzy; she can't walk well. We've gone to the neurologist about this repeatedly. They can't figure out what it is. We've, you know, tried cutting things out of our diet and all kinds of things, and they've done all kind of tests and can't find it. And Will mentioned that dizziness was one of the symptoms, and disorientation was some of the things that had been noted in relation to this phenomenon. And I was going to ask for maybe, possibly, some more information regarding that.
+
+[02:43:04] William Thomas:  
+Certainly. First, the tanker that you mentioned-were they painted the usual camouflage or gray?
+
+[02:43:11] Caller 16 (John):  
+No, they're they're like white or almost white.
+
+[02:43:14] William Thomas:  
+Really?
+
+[02:43:15] Caller 16 (John):  
+Yes.
+
+[02:43:17] William Thomas:  
+I would dearly love to see some photographs of those aircraft on the ground.
+
+[02:43:20] Caller 16 (John):  
+Well, I've seen them when you drive to our airport. You can-they have a fence, but it doesn't completely block your view. You can see them in where they're working in them. That's what they look like.
 
 [02:43:30] Art Bell:  
 Well, if are-are you able to get close enough to get photographs
@@ -1485,10 +1503,10 @@ Hello, it's Lee East of Seattle.
 Yes, sir.
 
 [02:44:37] Caller 17 (Lee):  
-I just wanted to talk about the medical effects, and I think it's very likely he's onto something here with these metalized particles, and whether or not they might all be aluminum or some other metalized particle. If they're very small, also we were discussing them being sprayed at maybe twenty-five, thirty thousand feet. This is well within the mixing zone of you know sixty thousand foot thunderstorms. So regardless of how small these are, they would come down into the weather zone if that's the case, and we would be breathing them at some point. And I think we should consider the fact that you know mesothelioma and these other lung diseases caused by very small particulates that cause lung cancer. This type of particle inhaled into the lung, if it's this small, could very easily, I think, cause something like that also. It's certainly
+I just wanted to talk about the medical effects, and I think it's very likely he's onto something here with these metalized particles, and whether or not they might all be aluminum or some other metalized particle. If they're very small, also we were discussing them being sprayed at maybe twenty-five, thirty thousand feet. This is well within the mixing zone of you know sixty thousand foot thunderstorms. So regardless of how small these are, they would come down into the weather zone if that's the case, and we would be breathing them at some point. And I think we should consider the fact that you know mesothelioma and these other lung diseases caused by very small particulates that cause lung cancer. This type of particle inhaled into the lung, if it's this small, could very easily, I think, cause something like that also.
 
 [02:45:25] William Thomas:  
-respirable of a size that would affect human lungs. And I have a deep suspicion that fungus, bacteria, viruses, unknown to the human immune system, are piggybacking on this material being sprayed from altitude. And I say that because we have scientific evidence. Fred Hoyle was the first, the astronomer, was the first to mention this. He talked about balloon flights in the 1960s, going up into the stratosphere, and he said experimenters were shocked to find living bacteria actually living in the upper atmosphere, and since then, scientists have found the biggest viruses discovered, as well as bacteria and all kinds of fungi living and reproducing in the upper atmosphere. It sounds wild. This is hard science. One of the scientists, Dr. Robert Folk, has performed experiments on something called nanobacteria, very small bacteria, and this is compelling. He used a specific matrix to culture or grow out these bugs, and the matrix he found most effective was aluminum. It stands to reason, at least as far as I'm concerned, that if aircraft are flying around in the stratosphere, spraying aluminum particles and other materials, it could easily precipitate out these fungus, viruses, bacteria that normally would fall into the ocean and not on people, and our immune systems would not be alerted and able to defend against these novel pathogens. And I have a very strong suspicion that the fungal infections responsible for much of the illness. We just had a caller talking about his wife and disorientation and dizziness; those are symptoms of fungal infection. And I'm convinced, as is Dr. Joseph Puleo, a naturopath who conducted studies on 179 patients in Idaho, complaining of chemtrail-related illness, and he found that among the rashes and sore throats and headaches, severe headaches and hospital emergency room visits, 99% have fungus infections in their blood. And the good news is we can treat fungal infections through changes in diet, avoiding all those fun foods, the sugars, the caffeine, the alcohol, eating our vegetables, and taking cayenne capsules every day to heat up the blood. A telltale sign of chemtrail-related illness is that you do not get a fever. In fact, your body temperature will drop and fluctuate around 95.6 to 97.6 degrees, according to Paleo. And he and Dr. Len Horowitz have come up with a treatment regimen that I have in my book for dealing with fungal infections. And by the way, Art, I'll be speaking on a panel with Dr. Horowitz at the first Conspiracy Conference on May 26 and 27.
+It's certainly respirable of a size that would affect human lungs. And I have a deep suspicion that fungus, bacteria, viruses, unknown to the human immune system, are piggybacking on this material being sprayed from altitude. And I say that because we have scientific evidence. Fred Hoyle was the first, the astronomer, was the first to mention this. He talked about balloon flights in the 1960s, going up into the stratosphere, and he said experimenters were shocked to find living bacteria actually living in the upper atmosphere, and since then, scientists have found the biggest viruses discovered, as well as bacteria and all kinds of fungi living and reproducing in the upper atmosphere. It sounds wild. This is hard science. One of the scientists, Dr. Robert Folk, has performed experiments on something called nanobacteria, very small bacteria, and this is compelling. He used a specific matrix to culture or grow out these bugs, and the matrix he found most effective was aluminum. It stands to reason, at least as far as I'm concerned, that if aircraft are flying around in the stratosphere, spraying aluminum particles and other materials, it could easily precipitate out these fungus, viruses, bacteria that normally would fall into the ocean and not on people, and our immune systems would not be alerted and able to defend against these novel pathogens. And I have a very strong suspicion that the fungal infections responsible for much of the illness. We just had a caller talking about his wife and disorientation and dizziness; those are symptoms of fungal infection. And I'm convinced, as is Dr. Joseph Puleo, a naturopath who conducted studies on 179 patients in Idaho, complaining of chemtrail-related illness, and he found that among the rashes and sore throats and headaches, severe headaches and hospital emergency room visits, 99% have fungus infections in their blood. And the good news is we can treat fungal infections through changes in diet, avoiding all those fun foods, the sugars, the caffeine, the alcohol, eating our vegetables, and taking cayenne capsules every day to heat up the blood. A telltale sign of chemtrail-related illness is that you do not get a fever. In fact, your body temperature will drop and fluctuate around 95.6 to 97.6 degrees, according to Paleo. And he and Dr. Len Horowitz have come up with a treatment regimen that I have in my book for dealing with fungal infections. And by the way, Art, I'll be speaking on a panel with Dr. Horowitz at the first Conspiracy Conference on May 26 and 27.
 
 [02:48:41] Art Bell:  
 You're calling it the Conspiracy Conference, huh?

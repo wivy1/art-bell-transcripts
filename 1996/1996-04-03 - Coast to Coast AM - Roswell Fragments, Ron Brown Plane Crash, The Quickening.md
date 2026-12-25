@@ -1005,10 +1005,22 @@ Thank you very much, and and good day to you. Take care. That's a Belize, and yo
 All right, Bowman from KOMO Country delivering my newspaper. How are you?
 
 [01:21:28] Art Bell:  
-I'm just fine. Oh, what happened to you? He dropped off. He was on cellular, and that that is a an occasional difficulty, unfortunately, with cellular phones. They just dump you like a bad dream. East of the Rockies. You're on the air. Hello. Hello there. Hey. Hey. Turn your radio off. It's off. Good. You're on. Say,
+I'm just fine. Oh, what happened to you? He dropped off. He was on cellular, and that that is a an occasional difficulty, unfortunately, with cellular phones. They just dump you like a bad dream. East of the Rockies. You're on the air. Hello. Hello there.
+
+[01:21:50] Caller 16:  
+Hey.
+
+[01:21:50] Art Bell:  
+Hey. Turn your radio off.
+
+[01:21:53] Caller 16:  
+It's off.
+
+[01:21:54] Art Bell:  
+Good. You're on.
 
 [01:21:55] Caller 16:  
-How much was he spending a day in Belize?
+Say, how much was he spending a day in Belize?
 
 [01:22:00] Art Bell:  
 He said he was staying there for $8 a day.

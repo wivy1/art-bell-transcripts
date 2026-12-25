@@ -914,7 +914,13 @@ Does not wash.
 All right.
 
 [01:27:35] Richard C. Hoagland:  
-And I mean, look, just think of this from a larger perspective. We've spent 150 million dollars to send this spacecraft in two parts, a stationary base station, yep, and a device on wheels with cameras and that X-ray gadget, and we build it so that it almost can't function beyond a tablecloth length from the lander, right? And it's going to drop dead because its batteries can't be recharged in a week, et cetera, et cetera, et cetera. In other words, Marvin is of the opinion that I'm of the opinion that in fact we're being fed a bunch of stories here, and in fact in the dual mission scenario, the reason that the public is being told it can't do this and it can't do that and it can't do anything else is to give them the cover when it goes and does all these neat things and tests this extraordinary new data. They're not going to be able to tell us because they don't have to tell us. They claim they can't tell us.
+And I mean, look, just think of this from a larger perspective. We've spent $150 million to send this spacecraft in two parts, a stationary base station,
+
+[01:27:46] Art Bell:  
+Yep.
+
+[01:27:47] Richard C. Hoagland:  
+And a device on wheels with cameras and that X-ray gadget, and we build it so that it almost can't function beyond a tablecloth length from the lander, right? And it's going to drop dead because its batteries can't be recharged in a week, et cetera, et cetera, et cetera. In other words, Marvin is of the opinion that I'm of the opinion that in fact we're being fed a bunch of stories here, and in fact in the dual mission scenario, the reason that the public is being told it can't do this and it can't do that and it can't do anything else is to give them the cover when it goes and does all these neat things and tests this extraordinary new data. They're not going to be able to tell us because they don't have to tell us. They claim they can't tell us.
 
 [01:28:33] Art Bell:  
 All right, so you are basically claiming there is beneath the surface, the rocky red surface we see, virtually a city, and that the hills or the Twin Peaks, at least one of them, conceals a pyramid.

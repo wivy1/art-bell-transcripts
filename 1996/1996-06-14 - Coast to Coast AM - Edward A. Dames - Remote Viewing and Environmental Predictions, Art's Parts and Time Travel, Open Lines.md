@@ -1672,7 +1672,13 @@ Well, it's getting late.
 CNN headline news bulletin.
 
 [02:26:50] Art Bell:  
-Six thirty now there, isn't it? Right. Yeah.
+Six thirty now there, isn't it?
+
+[02:26:53] Caller 5:  
+Right.
+
+[02:26:53] Art Bell:  
+Yeah.
 
 [02:26:54] Caller 5:  
 I wanted to tell you how great that show you was you had last last night, Friday morning.

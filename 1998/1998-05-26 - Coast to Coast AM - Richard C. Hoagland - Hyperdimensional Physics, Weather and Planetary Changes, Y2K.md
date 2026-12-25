@@ -716,10 +716,22 @@ I remember.
 If gravity is lower, you. I mean?
 
 [00:52:00] Art Bell:  
-This is like having an NFL team that plays at five thousand feet come down and play at sea level. Yep.
+This is like having an NFL team that plays at five thousand feet come down and play at sea level.
 
 [00:52:06] Richard C. Hoagland:  
-Now you start looking at sports records all over the world, and we notice a very interesting trend curve. Athletes are doing better. Now, everyone has assumed it's because they eat better. It's more scientific. You know, they're on the right regimen. There's a multi-million-dollar industry in sports medicine, et cetera, et cetera, et cetera. Right? Yes. Suppose there's another factor that we haven't taken into account.
+Yep. Now you start looking at sports records all over the world, and we notice a very interesting trend curve.
+
+[00:52:13] Art Bell:  
+Mm-hmm.
+
+[00:52:13] Richard C. Hoagland:  
+Athletes are doing better. Now, everyone has assumed it's because they eat better. It's more scientific. You know, they're on the right regimen. There's a multi-million-dollar industry in sports medicine, et cetera, et cetera, et cetera. Right?
+
+[00:52:27] Art Bell:  
+Yes.
+
+[00:52:27] Richard C. Hoagland:  
+Suppose there's another factor that we haven't taken into account.
 
 [00:52:30] Art Bell:  
 Well, I know the Russians threaten to shoot family members of athletes who don't perform.

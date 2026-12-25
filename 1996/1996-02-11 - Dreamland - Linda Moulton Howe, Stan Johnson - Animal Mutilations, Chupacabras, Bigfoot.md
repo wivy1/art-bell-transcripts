@@ -733,10 +733,10 @@ All right. What I listen to this. This is what somebody just faxed in, Stan: "De
 Because I hate the tabloid papers. That's what I'm trying to do. Prove that they're not, and I will prove it sooner or later if they'll take that reward out so that they can come out and have their pictures took.
 
 [00:36:33] Art Bell:  
-So you think it's the reward that's keeping them? It is
+So you think it's the reward that's keeping them?
 
 [00:36:35] Stan Johnson:  
-Absolutely. They. I want a.
+It is. Absolutely. They. I want a.
 
 [00:36:37] Art Bell:  
 $1 million is a lot of money.

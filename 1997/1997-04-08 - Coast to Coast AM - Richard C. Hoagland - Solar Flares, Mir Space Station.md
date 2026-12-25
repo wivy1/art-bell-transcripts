@@ -17,10 +17,10 @@ Good morning. All right, a lot of territory to cover, Richard. Something has hap
 Yes, and it's headed our way.
 
 [00:00:19] Art Bell:  
-And it's headed our way,
+And it's headed our way, huh?
 
 [00:00:21] Richard C. Hoagland:  
-Huh? Yes. The bad news is maybe several billion dollars worth of satellites could be damaged or made into useless junk. The good news is there's no danger to human beings or animals or pets or whatever, and there could be a rather spectacular light show in the northern skies when this stuff hits the magnetosphere of the Earth and creates the aurora borealis.
+Yes. The bad news is maybe several billion dollars worth of satellites could be damaged or made into useless junk. The good news is there's no danger to human beings or animals or pets or whatever, and there could be a rather spectacular light show in the northern skies when this stuff hits the magnetosphere of the Earth and creates the aurora borealis.
 
 [00:00:40] Art Bell:  
 Richard, I react more to the bad news. You see, I have about three satellite hops that are required to get me from here to there, wherever there is. Yes. And if it takes out one of my satellites, it takes out me.

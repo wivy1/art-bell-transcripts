@@ -1250,10 +1250,10 @@ I was offered a one thousand dollar fine and probation for five years.
 Yes.
 
 [01:04:21] John Draper:  
-If I pled guilty to one of the
+If I pled guilty to one of the crimes.
 
 [01:04:26] Art Bell:  
-Crimes. Was that you?
+Possession?
 
 [01:04:29] John Draper:  
 No, I. On Title 18, Section 1343, fraud wire.

@@ -3587,10 +3587,10 @@ Oh, actually, same place, different time.
 The reason I say that, though, is just the idea that goes along with that storyline. But that is, I think, that if I was to say, okay, there is time travel, that is how it's done, because you have you have to have that added perspective, which is kind of the psychological perspective. Sure. You know, mind has a lot of power, so I was kind of curious about that, and I think it's out there. I think it's been out there for a long time. I wonder, though, how many people actually know know that they are time travelers. Do you think they know?
 
 [02:57:18] Art Bell:  
-Well, I can guarantee you this: if I woke up in 1700s, I'd definitely know. I'm not sure I'd open my mouth and tell anybody. No, I
+Well, I can guarantee you this: if I woke up in 1700s, I'd definitely know. I'm not sure I'd open my mouth and tell anybody.
 
 [02:57:28] Caller 34:  
-can see your point on that totally. Here's another question, though.
+No, I can see your point on that totally. Here's another question, though.
 
 [02:57:32] Art Bell:  
 That was back when they burned people for things like that.
@@ -3752,10 +3752,10 @@ Oh, not right this second. No, I'll make a copy and send it to you if you want. 
 Well, so so in other words, not English.
 
 [03:04:18] Caller 36 (Tony):  
-Oh no, definitely not English. I went to see some psychics, and I think mostly they just take your money, nice chunks of it too. They
+Oh no, definitely not English. I went to see some psychics, and I think mostly they just take your money, nice chunks of it too.
 
 [03:04:27] Art Bell:  
-do that, yes, they do.
+They do that, yes, they do.
 
 [03:04:29] Caller 36 (Tony):  
 But you know, I'm trying to remember all the way back. You know, this thing go back as far as 23 years or more. I started waking up. My voice would wake me up in the middle of the night, and I would be talking foreign languages, you know, and since it didn't happen that often, you know, every so many weeks or months, I didn't pay much attention to it. I thought might be reincarnation, subconscious leaking into your conscious mind. Anyway, as the years grow on, it got closer and closer and closer together, and finally, I did Albert Taylor's book, got out of my body, and this thing started taking over after that. And finally, it just introduced itself last April, and it thing, I think about eight months ago, it was really putting putting me through pure hell.

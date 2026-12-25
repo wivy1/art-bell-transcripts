@@ -1484,10 +1484,10 @@ Hi, great, great to have you back.
 Thank you.
 
 [02:27:55] Caller 4:  
-I had a real quick question for Don. I was looking at that the lunar O two image, and I saved it as a bitmap and went in with a program I got. I was looking at the left side. You got all these arrows up here in the right corner and the center top right, but there's no attention paid to the left side center of the screen. It looks like some kind of trail, and I wanted to know if maybe that was explained or if you knew what that was. Which
+I had a real quick question for Don. I was looking at that the lunar O two image, and I saved it as a bitmap and went in with a program I got. I was looking at the left side. You got all these arrows up here in the right corner and the center top right, but there's no attention paid to the left side center of the screen. It looks like some kind of trail, and I wanted to know if maybe that was explained or if you knew what that was.
 
 [02:28:16] Don Ecker:  
-which photograph?
+Which which photograph?
 
 [02:28:17] Caller 4:  
 The it's a lunar O two. I think that's what it's called.
@@ -1547,10 +1547,10 @@ Hello.
 Hello.
 
 [02:29:36] Caller 5:  
-Yeah. I I have a book here. I don't know whether Don is familiar with it. Maybe had something to do with it. But it was it was a fellow took and researched a lot of things on the moon, and he said that there was water there, and he was there was greenery, but he also had a lot of pictures of domes inside of you know giant, you know I guess looked like craters, and I was wondering if Don had ever looked at any of those and and what lunar
+Yeah. I I have a book here. I don't know whether Don is familiar with it. Maybe had something to do with it. But it was it was a fellow took and researched a lot of things on the moon, and he said that there was water there, and he was there was greenery, but he also had a lot of pictures of domes inside of you know giant, you know I guess looked like craters, and I was wondering if Don had ever looked at any of those and and what-
 
 [02:30:01] Don Ecker:  
-domes?
+Lunar domes?
 
 [02:30:02] Caller 5:  
 Yeah,
@@ -1700,10 +1700,10 @@ But these things have. I mean, we're talking about real politics here. We're tal
 All right. Ah, let's try one other question, then back to the phones. And the other question is, if everything you believe about the moon is true, and NASA and our government know about it, how?
 
 [02:40:50] Don Ecker:  
-I don't think there's any there's any question
+I don't think there's any there's any question about.
 
 [02:40:52] Art Bell:  
-about. All right. All right. Great. Okay. The question is, how do we? How do you plan, or how do we plan, to get them to fess up?
+All right. All right. Great. Okay. The question is, how do we? How do you plan, or how do we plan, to get them to fess up?
 
 [02:41:01] Don Ecker:  
 I don't know, quite frankly, if it's possible, what I am trying to do is to, along with my co-author Carl Wolf, is to do this book with enough. Now you have to realize that I only sent you a very small fraction of photographs that I've been working with.
@@ -1817,10 +1817,10 @@ Okay, first off, let me say that for the almost 15 years that I've been involved
 What is your reason for staying away?
 
 [02:45:59] Don Ecker:  
-Well, the point that I'm making is I personally do not feel qualified to advise anybody on this because you're talking about not only mental processes here, and I'm certainly not a psychiatrist, a psychologist, and possibly physiological processes that are undergoing. So I've had people come to me that that have expressed concern about this. They want to proceed. They want to follow up. I have made a rule that I first will recommend to them or suggest that they consult with a family physician. If they're experiencing a lot of turmoil mentally about this, I recommend that they seek out a professional health, a mental health professional. Now I'm not suggesting that anything is is mentally wrong, but what I am saying is rule out everything else before you become firmly convinced that you're undergoing something more extraordinary, like a UFO abduction. Now I'm I have firmly. Yeah, but
+Well, the point that I'm making is I personally do not feel qualified to advise anybody on this because you're talking about not only mental processes here, and I'm certainly not a psychiatrist, a psychologist, and possibly physiological processes that are undergoing. So I've had people come to me that that have expressed concern about this. They want to proceed. They want to follow up. I have made a rule that I first will recommend to them or suggest that they consult with a family physician. If they're experiencing a lot of turmoil mentally about this, I recommend that they seek out a professional health, a mental health professional. Now I'm not suggesting that anything is is mentally wrong, but what I am saying is rule out everything else before you become firmly convinced that you're undergoing something more extraordinary, like a UFO abduction. Now I'm I have firmly.
 
 [02:47:14] Art Bell:  
-all right. But having said all that, what about the described experiences of Travis Walton and all the witnesses? What about something? I mean, I mean, here we're talking about the Walton case down here on Earth, and we're talking about very strong eyewitness testimony.
+Yeah, but all right. But having said all that, what about the described experiences of Travis Walton and all the witnesses? What about something? I mean, I mean, here we're talking about the Walton case down here on Earth, and we're talking about very strong eyewitness testimony.
 
 [02:47:33] Don Ecker:  
 Right. The Walton case is is extraordinary. I know Travis. I've talked to him about his experience. I've talked to his brother-in-law, Mike Rogers.
