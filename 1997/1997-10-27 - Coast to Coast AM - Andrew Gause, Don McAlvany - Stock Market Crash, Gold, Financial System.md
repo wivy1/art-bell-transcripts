@@ -1589,10 +1589,10 @@ And that's part of the whole new world order set up where and we're supposed to 
 That's really a good point.
 
 [03:15:30] Don McAlvany:  
-I'm not saying that they will do that because their tendency, their their knee-jerk tendency, is to throw money at it, manipulate it, hold it up, et cetera, et cetera. And yes, even the big guys would get hurt by this. Well,
+I'm not saying that they will do that because their tendency, their their knee-jerk tendency, is to throw money at it, manipulate it, hold it up, et cetera, et cetera. And yes, even the big guys would get hurt by this.
 
 [03:15:41] Art Bell:  
-they'll probably do both.
+Well, they'll probably do both.
 
 [03:15:42] Don McAlvany:  
 They may do both, but if if they can't get control of this, Bill Clinton, unfortunately, probably won't get blamed for it. They'll turn around and blame the Chinese or the or the Asians or whatever for it. But the scary part is, if this eventuates into a depression, they will grab a tremendous amount of socialist powers and controls over us. So I think the socialism in this country, which which your caller thought seemed to think was a good idea, and I think is a bad idea, will get even worse under under that kind of a scenario.

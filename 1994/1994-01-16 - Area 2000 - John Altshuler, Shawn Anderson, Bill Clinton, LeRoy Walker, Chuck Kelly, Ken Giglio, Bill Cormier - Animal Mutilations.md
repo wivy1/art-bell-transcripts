@@ -285,7 +285,7 @@ Well, it leads to a lack of credibility, and that's why I have persisted, and I 
 [00:33:29] Art Bell:  
 Indeed, and I don't blame you a bit, Doctor. We are at the top of an hour, and we're going to do five minutes of news. So I would ask that you relax for five minutes, and we'll be right back to you. All right. All right, Doctor. Take care, Doctor Altshuler from Colorado. Animal mutilations-the subject-and this is some fascinating stuff. We'll be back to it in just a moment. You're listening to Area 2000 from Las Vegas. I'm Art Bell.
 
-[00:34:03] Unknown Speaker 1:  
+[00:34:03] Unknown Speaker 1 (recording):  
 The downtown. This is KDWN, Las Vegas.
 
 [00:34:09] Shawn Anderson:  
@@ -301,7 +301,7 @@ Israel is treating the Syrian offer as something not exactly new. Prime Minister
 
 A lawyer for figure skater Tonya Harding has issued a statement saying Harding, as he puts it, categorically denies all accusations that she was involved in the assault on rival skater Nancy Kerrigan. Harding's bodyguard and two other men have been arrested in connection with the case. The U.S. Olympic Committee met Sunday to discuss the Harding situation. USOC President Leroy Walker admits it's a tough case.
 
-[00:35:18] LeRoy Walker:  
+[00:35:18] LeRoy Walker (recording):  
 We are troubled by this incident, which seems to smack of an abridgment of the fair play concept, and unfortunately, seemingly, allegedly, has been perpetrated by individuals within that same sport.
 
 [00:35:38] Shawn Anderson:  

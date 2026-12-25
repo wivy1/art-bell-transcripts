@@ -1200,13 +1200,13 @@ Why on earth, given all of that, would you want to? The last thing you'd want to
 Well, that's my question.
 
 [02:20:07] Stephen Bassett:  
-When they do that, well, when they do that, they're now they're in attorney-client privilege, aren't they? And attorney-client privilege super or essentially protects them regarding their securities, meaning they could discuss anything that they saw out there, anything they did out there
+When they do that, well, when they do that, they're now they're in attorney-client privilege, aren't they? And attorney-client privilege super or essentially protects them regarding their securities, meaning they could discuss anything that they saw out there, anything they did out there-
 
 [02:20:22] Art Bell:  
-with the
+With the attorney.
 
 [02:20:22] Stephen Bassett:  
-attorney, and they wouldn't be violating their oath, but it means that that information is now sitting with the attorney. now think about that for a second. I don't want to get into it at length, but if you're a knowledgeable UFO person, just think about that for about ten seconds. All right. If you're the government, you wouldn't do it. So why would you? Arrogance, pure arrogance. Now let me ask you another. Give you another analogy. If you are a government and you've got to go prosecute a war in the Middle East and you've got to take two hundred thousand people over there and put them in harm's way, people who are not draftees. These are all volunteers, and they go over there and they prosecute that war and they win it and it's spectacular results and you you you come back you know covered in glory, and everything is wonderful, and you know that it's very likely that down the line you're going to have to get maybe have go do it again and get another couple hundred thousand people to go fight a war for you and risk dying. You'd think the last thing you'd want to do is have a situation where some of these people that have gone and fought this war suddenly start coming down sick and going to your hospitals and saying, " Look, this is a little unusual. I this is not normal. I don't know what's happening."
+With their attorney, and they wouldn't be violating their oath, but it means that that information is now sitting with the attorney. now think about that for a second. I don't want to get into it at length, but if you're a knowledgeable UFO person, just think about that for about ten seconds. All right. If you're the government, you wouldn't do it. So why would you? Arrogance, pure arrogance. Now let me ask you another. Give you another analogy. If you are a government and you've got to go prosecute a war in the Middle East and you've got to take two hundred thousand people over there and put them in harm's way, people who are not draftees. These are all volunteers, and they go over there and they prosecute that war and they win it and it's spectacular results and you you you come back you know covered in glory, and everything is wonderful, and you know that it's very likely that down the line you're going to have to get maybe have go do it again and get another couple hundred thousand people to go fight a war for you and risk dying. You'd think the last thing you'd want to do is have a situation where some of these people that have gone and fought this war suddenly start coming down sick and going to your hospitals and saying, " Look, this is a little unusual. I this is not normal. I don't know what's happening."
 
 [02:21:27] Art Bell:  
 You bet.
@@ -1346,13 +1346,13 @@ Really has irritated, and I'm trying to emphasize that. I don't want to. I can't
 Pentagon Papers.
 
 [02:31:29] Stephen Bassett:  
-Well, it's on that level, and probably a notch higher, because he's a very substantive man, and he knows what he's doing. He has made them very mad, and relatively reliable sources indicated to me that he, in addition to legal threats, meaning threats of potential indictment and violation of laws and
+Well, it's on that level, and probably a notch higher, because he's a very substantive man, and he knows what he's doing. He has made them very mad, and relatively reliable sources indicated to me that he, in addition to legal threats, meaning threats of potential indictment and violation of laws and so forth.
 
 [02:31:47] Art Bell:  
-so forth.
+Yes.
 
 [02:31:48] Stephen Bassett:  
-Yes, he has also gotten some extracurricular threats.
+He has also gotten some extracurricular threats.
 
 [02:31:51] Art Bell:  
 Really,

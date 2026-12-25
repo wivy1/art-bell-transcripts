@@ -4249,10 +4249,10 @@ Dr. Gene Scott is a kick. You know, I'd like to interview that guy.
 Yeah, you know, he's interesting. He said that the Pyramid of Giza, in his opinion, it is the Bible's word in stone, God's word in stone, because it shows using the pyramid inch significance of dates like 33 AD, 1945, and you can tell by the way that the passages change.
 
 [03:12:40] Art Bell:  
-Did you know that I did? You know, I was born in 1945. Oh,
+Did you know that I did? You know, I was born in 1945?
 
 [03:12:44] Caller 36:  
-is that right? Ooh, well, maybe you should, yeah, examine your pictures closely. You might see your picture in there. You never know.
+Oh, is that right? Ooh, well, maybe you should, yeah, examine your pictures closely. You might see your picture in there. You never know.
 
 [03:12:50] Art Bell:  
 You never know. I understand Gene Scott talks about me every now and then.

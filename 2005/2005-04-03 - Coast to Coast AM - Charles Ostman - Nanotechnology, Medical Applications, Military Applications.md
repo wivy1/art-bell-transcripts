@@ -573,10 +573,10 @@ That's what it is.
 It serves a wonderful purpose, and I will give credit to George Noory, who I think has done a tremendous job, and carrying on the
 
 [00:48:38] Art Bell:  
-Absolutely. There's no other program like this anywhere. Period. It's just what it is. All right. Anyway, enough of that. Listen, Charles. Since in the years, I was saying this earlier in the first hour that when we first did the program, it was like a lot of other shows we do things that are probably very likely going to happen, but very far in the future. You know, we are a forward-looking program, and it was kind of in the future when you were on last. But my God, since you've been on last, nanotechnology has exploded. Well,
+Absolutely. There's no other program like this anywhere. Period. It's just what it is. All right. Anyway, enough of that. Listen, Charles. Since in the years, I was saying this earlier in the first hour that when we first did the program, it was like a lot of other shows we do things that are probably very likely going to happen, but very far in the future. You know, we are a forward-looking program, and it was kind of in the future when you were on last. But my God, since you've been on last, nanotechnology has exploded.
 
 [00:49:14] Charles Ostman:  
-It's like your book, The Quickening. Only it's the only it's the quickening in this context. And in fact, I've been working on a book kind of like that, but with a different perspective. But you're 100 right. And in fact, the rate of acceleration is accelerating itself.
+Well, it's like your book, The Quickening. Only it's the only it's the quickening in this context. And in fact, I've been working on a book kind of like that, but with a different perspective. But you're 100 right. And in fact, the rate of acceleration is accelerating itself.
 
 [00:49:27] Art Bell:  
 Maybe you could call it nano quickening.
@@ -585,10 +585,10 @@ Maybe you could call it nano quickening.
 If you wish, but but one way to one way to measure this process, in other words, there's different, you know, many many different people now have a vision of nanotech in their own particular realm of of familiarity. But from my vantage point, I work with a lot of patent attorneys and also a lot of these are venture capitalists, and so I have to wear a very specific kind of hat. I have to measure technologies not from a gee whiz how interesting, but rather will it make money and is it legally definable as a patentable item?
 
 [00:49:59] Art Bell:  
-Apparently, so in that
+Apparently.
 
 [00:50:00] Charles Ostman:  
-Context, there's over a thousand companies now producing something to do with nanotech.
+So in that context, there's over a thousand companies now producing something to do with nanotech.
 
 [00:50:04] Art Bell:  
 There you go. That's what I said. It's happening now. But let's back up, Charles. There are a lot of people. Honestly, you're going to have to do the 101.
@@ -636,13 +636,13 @@ Sure I can go into great detail. In fact, I chair twice a year the Nano Electron
 All right, then get specific with me. What can be done?
 
 [00:53:52] Charles Ostman:  
-Well, for instance, and I'll skip over the chemistry because it is a little complex. But the basic idea is this: in traditional solar cells-they're made with silicon. You have to grow silicon crystals, what's called microcrystalline silicon, which is kind of expensive and it's-it's a tricky thing to do. It's not ever going to really be used on a mass basis, although it is in some areas. However, using organic materials that again can be used to get it to, in a sense, self-organize, and depending upon how the molecules are arranged in certain layers and so forth, you can now create either a paint or through what's called roll-to-roll manufacturing-it's kind of like printing, if you will-it's printing chemistry on the surface. You can create very inexpensive both solar and thermal photovoltaics. That could be roofing tiles. It could be paint on the surface. All right,
+Well, for instance, and I'll skip over the chemistry because it is a little complex. But the basic idea is this: in traditional solar cells-they're made with silicon. You have to grow silicon crystals, what's called microcrystalline silicon, which is kind of expensive and it's-it's a tricky thing to do. It's not ever going to really be used on a mass basis, although it is in some areas. However, using organic materials that again can be used to get it to, in a sense, self-organize, and depending upon how the molecules are arranged in certain layers and so forth, you can now create either a paint or through what's called roll-to-roll manufacturing-it's kind of like printing, if you will-it's printing chemistry on the surface. You can create very inexpensive both solar and thermal photovoltaics. That could be roofing tiles. It could be paint on the surface.
 
 [00:54:39] Art Bell:  
-This is what I want to know about. Here's where I get stuck, Charles. Okay,
+All right, this is what I want to know about. Here's where I get stuck, Charles.
 
 [00:54:42] Charles Ostman:  
-Sure.
+Okay, sure.
 
 [00:54:42] Art Bell:  
 All right, so I go to the local Ace's, the place and buy a gallon of nano paint.
@@ -654,13 +654,13 @@ Sure, exactly.
 And I come home and I paint my home. Now I want to draw electrical current from this. I was sitting there trying to figure out. Well, so what do I do? Do I attach a positive lead somewhere to the house and then a ground lead, and I get this electrical charge? Or how in God's name, sorry, is it delivered? I don't. I can't grasp it.
 
 [00:55:10] Charles Ostman:  
-Well, actually, it's surprisingly simple. Imagine the top side being one pole and the bottom side being the other pole. I mean, it's a little overly simplified, but that's kind of the general
+Well, actually, it's surprisingly simple. Imagine the top side being one pole and the bottom side being the other pole. I mean, it's a little overly simplified, but that's kind of the general idea.
 
 [00:55:19] Art Bell:  
-Idea. What do you mean, the top side one? Well,
+What do you mean, the top side one pole?
 
 [00:55:21] Charles Ostman:  
-It's a layer of material, and in a sense, photons are instigating electrons to migrate from one boundary to the next. All I really have to do is tap into that flow rate.
+Well, it's a layer of material, and in a sense, photons are instigating electrons to migrate from one boundary to the next. All I really have to do is tap into that flow rate.
 
 [00:55:31] Art Bell:  
 So, are you saying you have to have two coats of different stuff?
@@ -675,19 +675,19 @@ Okay, so you can't-you really then can't answer my question because I was trying
 I can speak for the roll-to-roll manufactured stuff, which is basically the same chemistry. All right. I'm going to assume and use the same general concept. That's fine. In the roll-to-roll laminates, there are literally several layers of material, and so you essentially place electrodes on different layers, and that's how you're capturing the flow of electron current. So I'm imagining you probably do have multiple coats of paint. That may be how that works.
 
 [00:56:23] Art Bell:  
-And I would like to know whether it's the laminate situation you're talking about or paint. What kind of actual voltage and current could one expect? Okay, the efficiency is very high. I understand. Well,
+And I would like to know whether it's the laminate situation you're talking about or paint. What kind of actual voltage and current could one expect? Okay, the efficiency is very high. I understand.
 
 [00:56:36] Charles Ostman:  
-That it depends on which chemistry you're looking at and what the durability is, and this is where it gets a little more complicated. So forgive me. In fact, if you go to companies like MiaSolé or Konarka, is another one. There's a handful of these companies, by the way, which are going commercial as we speak. They all have somewhat different chemistries. In fact, there's actually a company here in the Bay Area called Nanosys.
+Well, that it depends on which chemistry you're looking at and what the durability is, and this is where it gets a little more complicated. So forgive me. In fact, if you go to companies like MiaSolé or Konarka, is another one. There's a handful of these companies, by the way, which are going commercial as we speak. They all have somewhat different chemistries. In fact, there's actually a company here in the Bay Area called Nanosys.
 
 [00:56:54] Art Bell:  
 All right, give me an average.
 
 [00:56:56] Charles Ostman:  
-Okay, well, on average, it's probably going to be less than silicon, but the flip side is it's drastically cheaper, so you can cover huge areas and with almost no cost compared to what it
+Okay, well, on average, it's probably going to be less than silicon, but the flip side is it's drastically cheaper, so you can cover huge areas and with almost no cost compared to what it costs.
 
 [00:57:07] Art Bell:  
-Costs. Okay, fine. Let's say we had a huge area covered. I'm actually interested in how much voltage and how much current could I produce from a house or even a giant anything painted with this stuff or laminated with this stuff. I
+Okay, fine. Let's say we had a huge area covered. I'm actually interested in how much voltage and how much current could I produce from a house or even a giant anything painted with this stuff or laminated with this stuff. I
 
 [00:57:21] Charles Ostman:  
 Oh, you could produce thousands. You could eventually, if you had enough surface area, sir, you could produce thousands of watts. There's no there's no no reason you couldn't. And let me tell you where the next step is going, just to kind of get into this a little further. In the realm of what are called quantum dots, and I'm sorry to have to toss this word at you, but quantum dots are sort of nanoscale particles, and the particle size actually determines the bandwidth of light, or the spectral signature of how they respond.
@@ -723,19 +723,19 @@ You might.
 Okay. I have spent many years working in government institutions, Lawrence Lab and Los Alamos, and that kind of thing. And I work with government institutions even to this very day in some contexts. And there's a good place for that. And having the public sector being the primary catalyst to get the initial research funded, I understand that's a good thing to do. However, it has a flip side to that coin. The flip side says when you allow the governments to get monopolies, monopolize a certain technical spectrum of interest, like the space programs, for instance, since you're mentioning NASA earlier, what happens is these things often get mired in politics and take much longer than they need to take, much more expense, and so on. When I saw SpaceShipOne get launched, which to me was really cool because I actually met Burt Rutan many years ago, this signified something special to me. It wasn't just that a small private company with a little bit of outside help got a spacecraft into orbit. What was really interesting was that this was done via the private sector. It was like an end run around the much larger, sometimes rather Byzantine kind of enterprises that control these things.
 
 [01:00:23] Art Bell:  
-Yeah, I saw the whole streaming thing. It was damn astounding. It
+Yeah, I saw the whole streaming thing. It was damn astounding.
 
 [01:00:28] Charles Ostman:  
-Was that would be good set of words. And so I, I suggest to you, and I offer this to your audience as well, that maybe we're at a point in time where the government bureaucracies are simply too slow, and I use that kind of cautiously, to really match in synchronicity the requirement to get things off the ground, and so if the private sector, through venture capital and through small startup companies, can sort of burst on the scene with their breakthrough versions of whatever entertainment.
+It was. That would be good set of words. And so I, I suggest to you, and I offer this to your audience as well, that maybe we're at a point in time where the government bureaucracies are simply too slow, and I use that kind of cautiously, to really match in synchronicity the requirement to get things off the ground, and so if the private sector, through venture capital and through small startup companies, can sort of burst on the scene with their breakthrough versions of whatever entertainment.
 
 [01:00:54] Art Bell:  
 Yes, yes, yes, yes, and and for that reason, there need to be patents, is your argument?
 
 [01:00:59] Charles Ostman:  
-Sure. Now, the private sector
+Sure. Now-
 
 [01:01:00] Art Bell:  
-Can make money, so they have incentive to do it.
+The private sector can make money, so they have incentive to do it.
 
 [01:01:03] Charles Ostman:  
 Indeed, so no, I can guess where you're going though, and I I'm going to be a little psychic here. I do know that there is a long-standing practice of people buying up patents and then putting the patents on the shelf to prevent them from getting into the public arena.
@@ -747,10 +747,10 @@ No. That happens?
 That happens indeed. So, and I and this is a very dicey area, and so I don't want to step into a a boiling pit of controversy that the very first five minutes of your program alone, I'm sure, that's going to happen anyway.
 
 [01:01:29] Art Bell:  
-Wouldn't
+Wouldn't bother me.
 
 [01:01:29] Charles Ostman:  
-Bother me. But but it is kind of a mixed bag, and we have to take a balanced approach. Let me give you a different perspective, if I might.
+But but it is kind of a mixed bag, and we have to take a balanced approach. Let me give you a different perspective, if I might.
 
 [01:01:36] Art Bell:  
 You mind?
@@ -876,10 +876,16 @@ Well, again, if you have nano components or nanostructured materials, which are 
 Oh.
 
 [01:11:20] Charles Ostman:  
-Then all of a sudden, you use you need a much thinner coating of the material, which would last much longer, not need to be replaced, and the engine itself would run much smoother using less energy. All
+Then all of a sudden, you use you need a much thinner coating of the material, which would last much longer, not need to be replaced, and the engine itself would run much smoother using less energy.
 
 [01:11:29] Art Bell:  
-Right. So the pistons, the piston walls, correct, would be so perfect.
+Got it. So the pistons, the piston walls-
+
+[01:11:31] Charles Ostman:  
+Correct.
+
+[01:11:32] Art Bell:  
+Would be so perfect.
 
 [01:11:35] Charles Ostman:  
 It would be it would be a complete change of the current way of looking at how these engines run. But let me walk a little bit further, if I may. I mean, right now we're looking at hybrid cars, and hybrid cars are kind of a combination between traditional combustion engines and using batteries. And when the car slows down or brakes, you actually capture that energy and then refeed that back into the batteries and so on, which is, I think, a very good idea. I think this is a very good intermediate step. So let's talk about batteries for a moment. The battery technology world is also going to be changed by nanotechnology because, once again, you can have a much higher charge density, and a much longer lifetime, if you will, for the materials. Now this is still a few years away.
@@ -912,10 +918,10 @@ Very heavy, and just a dangerous thing to do. By extreme contrast, and there are
 All these secrets.
 
 [01:13:19] Charles Ostman:  
-Well, I'm so sorry, but in just a very
+Well, I'm so sorry, but in just a very general way-
 
 [01:13:21] Art Bell:  
-General way, just give me an idea. A watch battery. You know, usually my watch battery, Charles, it lasts about a year. After about a year, you go, oh damn, and you have to go to RadioShack and get a new one. So, if you had something constructed by nanotechnology, what might we expect?
+All right, just give me an idea. A watch battery. You know, usually my watch battery, Charles, it lasts about a year. After about a year, you go, oh damn, and you have to go to RadioShack and get a new one. So, if you had something constructed by nanotechnology, what might we expect?
 
 [01:13:36] Charles Ostman:  
 Well, you would expect a battery that could be recharged many, many times over again, hold the charge much longer, and not degrade over time. That would be the ultimate goal. And again, the reason is because you can now force the particles or the substrates within the battery to much more precisely align themselves. Think of it like this: in traditional chemistry, you're trying to mix together a couple of solutions, you catalyze the reaction, now the other end comes another solution. But that's only with a bulk of material, and then all the molecules are still kind of loosely flopping around inside the material. What you're hoping to do is create a much more structured, much more precise way to get all the molecules in question to form up into a pattern or to form into layers or whatever the target goal might be.

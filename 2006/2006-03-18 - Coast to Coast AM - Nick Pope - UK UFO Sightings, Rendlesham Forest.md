@@ -40,13 +40,10 @@ And the other thing about cats when you're on the telephone.
 So what are you saying? Build little perches for them.
 
 [00:12:24] Caller 1:  
-Well, they built a shelf that went all the way around the room in like a little, little steps, like a little, like it would be like a knickknack shelf,
+Well, they built a shelf that went all the way around the room in like a little, little steps, like a little, like it would be like a knickknack shelf, kind of.
 
 [00:12:31] Art Bell:  
-Kind of. Yeah,
-
-[00:12:32] Unknown Speaker 1:  
-Yeah.
+Yeah, yeah, yeah.
 
 [00:12:32] Caller 1:  
 But it was for the cats.
@@ -195,11 +192,11 @@ But my main comment was,
 [00:17:15] Art Bell:  
 Boy, if you're a general, you'd be really ticked, you know. I mean, here come half a million Americans, you know, and the generals go, " Hey, okay, so where is our big weapons?" And he'd he'd do what? He'd say, " Well, you know, there's something about that that I was going to mention to you.
 
-[00:17:29] Unknown Speaker 2:  
-Yeah,
+[00:17:29] Caller 3 (Jeff):  
+Yeah.
 
 [00:17:29] Art Bell:  
-We don't have them.
+We don't have them."
 
 [00:17:30] Caller 3 (Jeff):  
 Well, this what do I think this Iran? Now I'm not old. I am. It was way before my time.
@@ -1026,8 +1023,8 @@ That I didn't see.
 [01:01:55] Nick Pope:  
 Well, he said it was almost as if the thing was looking for something.
 
-[01:01:58] Unknown Speaker 3:  
-Huh.
+[01:01:58] Art Bell:  
+Uh-huh.
 
 [01:01:59] Nick Pope:  
 He said there was a faint sound. He didn't hear it at first, but it was a low frequency humming sound. He said it was one of those sounds that you could feel as well as hear, and he said it was quite disturbing. And suddenly, the beam just flicked off, and the craft shot away. He said, "Suddenly, from just 20 or 30 miles an hour, it accelerated away to the horizon." Now, this this guy is in the air force, and he said, "Well, significantly faster than than a fast jet," and that was the story of of what happened.
@@ -1070,7 +1067,7 @@ We have that. We have that too, Nick.
 [01:04:22] Nick Pope:  
 Okay.
 
-[01:04:22] Unknown Speaker 4:  
+[01:04:22] Art Bell:  
 Yes.
 
 [01:04:23] Nick Pope:  
@@ -1166,14 +1163,14 @@ Was there ever any indication from your military or from intelligence people in 
 [01:10:59] Nick Pope:  
 Well, Britain, like America, of course, has prototype aircraft and UAVs being developed and being test flown. But the bottom line is, we know where we fly our own bits of kit. But there is an interesting postscript to the story, which I think will answer your question. Oh! Part of my investigation into these 1993 sightings did involve our contacting the American government through the embassies, and we put the question to them. Look, we've had this sighting.
 
-[01:11:37] Unknown Speaker 5:  
+[01:11:37] Art Bell:  
 Yes.
 
 [01:11:37] Nick Pope:  
 Do you have a vast triangular-shaped hypersonic craft that can do these things?
 
-[01:11:43] Unknown Speaker 5:  
-Huh.
+[01:11:43] Art Bell:  
+Uh-huh.
 
 [01:11:43] Nick Pope:  
 The American government said, "No, do you?"
@@ -1211,7 +1208,7 @@ I'm that's paraphrasing it, but that's certainly what was relayed to me.
 [01:12:59] Art Bell:  
 I don't think so. Having seen it personally, I do believe that the odds are very heavily that it was an extraterrestrial craft. And and by the way, the newspaper reports with regard to the object that I saw, Nick, came out. Oh, I don't know, about a week later in our newspaper. Many people, not just myself and my wife, had seen this, but many people here in the valley, and they contacted the military. And and the military's response was really funny. They the newspaper article said, " yes. The military said there had been a secret mission which may have overflown the Pahrump Valley where I live here, and that the aircraft involved was a C-130.
 
-[01:13:39] Unknown Speaker 6:  
+[01:13:39] Nick Pope:  
 Yeah.
 
 [01:13:41] Art Bell:  
@@ -1998,7 +1995,7 @@ And it has affected me. There's no way not to be affected once you've actually s
 [02:08:25] Nick Pope:  
 That's certainly what I understand from my dealings with witnesses. But I'm conscious I haven't answered your caller's original question, which is about the lights and the potential engines, power source, or whatever.
 
-[02:08:39] Unknown Speaker 7:  
+[02:08:39] Art Bell:  
 Right.
 
 [02:08:39] Nick Pope:  

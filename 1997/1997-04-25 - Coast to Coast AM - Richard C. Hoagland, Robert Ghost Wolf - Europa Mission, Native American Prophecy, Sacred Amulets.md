@@ -577,13 +577,13 @@ Take care, my friend. That's Richard C. Hoagland live from Manhattan, New York. 
 [00:54:44] Dave Michaels:  
 USA Radio Network News. This is Dave Michaels. Audio and video replays of the Oklahoma City bombing played Friday in federal court in Denver, where Timothy McVeigh stands accused of setting off the truck bomb that killed 168 people. One of those was Tom Kite's daughter, 23-year-old Frankie Ann Merrill. Kite was in the courtroom Friday watching the tapes.
 
-[00:55:20] Tom Kite:  
+[00:55:20] Tom Kite (recording):  
 See those scenes are vivid. It's just like it was yesterday. That's all I can tell you. It doesn't seem like any time has passed. It's too vivid. It's too too much.
 
 [00:55:30] Dave Michaels:  
 Oklahoma City resident Tom Kite, former U.S. Surgeon General C. Everett Koop, is pleased with Friday's ruling allowing the Food and Drug Administration to regulate tobacco.
 
-[00:55:40] C. Everett Koop:  
+[00:55:40] C. Everett Koop (recording):  
 The decision today is indeed a victory, not just for the FDA and not just for the children of America, but it is a decision that I think will really affect the health of Americans in days ahead very favorably.
 
 [00:55:55] Dave Michaels:  
@@ -1014,7 +1014,7 @@ And I have my own feelings about that that've been kind of forming of recent yea
 [01:54:57] Dave Michaels:  
 Radio Network News. This is Dave Michaels. The first day of testimony in the Oklahoma City bombing trial of Timothy McVeigh featured a multimedia presentation by prosecutors. It included the sights and sounds right after the bombing. It was more than some of the jury could bear. Images of injured adults and children stumbling or being carried from the smoldering federal building. Several jurors cried, as did members of the prosecution. It was at least as hard on families of the survivors attending the trial. Ray Sells lost his wife in the attack.
 
-[01:55:30] Ray Sells:  
+[01:55:30] Ray Sells (recording):  
 Was the tough one. I guarantee you that. Them two ladies on a witness stand just about got me. That's about more than what I could take.
 
 [01:55:41] Dave Michaels:  
@@ -1029,7 +1029,7 @@ A former U.S. immigration official convicted of a passport scam in Hong Kong was
 [01:58:53] Dave Michaels:  
 Existing home sales dropped in the month of March by 2.8%. Walter Molony with the National Association of Realtors says the weather had some effect on the drop in home sales.
 
-[01:59:03] Walter Molony:  
+[01:59:03] Walter Molony (recording):  
 We, in March, did see sales down a little bit, but we think that could be more weather related. We had unusually severe weather with regards to flooding in the West and the Midwest that we think had some dampening effect in the market.
 
 [01:59:17] Dave Michaels:  
@@ -1271,19 +1271,19 @@ All right, my guest is Robert Ghost Wolf. He'll be back shortly. We are going to
 [02:54:44] Dave Michaels:  
 USA Radio Network News. This is Dave Michaels. Survivors of the Oklahoma City bombing were the first witnesses to testify in the trial of Timothy McVeigh. To many in the classroom or in the courtroom, that is, Friday's testimony was extremely emotional.
 
-[02:55:11] Charles Tomlin:  
+[02:55:11] Charles Tomlin (recording):  
 We kind of let people know what we went through in Oklahoma City and what, you know, how we, how the people, rescue workers worked, and everything has been real nice.
 
 [02:55:21] Dave Michaels:  
 Charles Tomlin lost his son in the attack on the federal building. Air Force officials in Colorado have found what appears to be the remains of both the pilot, Captain Craig Button and the warplane that had been missing for 23 days.
 
-[02:55:33] Nels Running:  
+[02:55:33] Nels Running (recording):  
 What we found was fragments carrying human remains. We are positive they are human remains. We are not positive whose human remains they are. The pieces I choose not and prefer not to describe. DNA testing will be essential for the process.
 
 [02:55:50] Dave Michaels:  
 U.S. Air Force Major Nels Running says they still have no idea why the plane crashed. A federal judge in Greensboro, North Carolina, has decided for the first time that the Food and Drug Administration has the right to regulate tobacco. President Al Gore told why the administration is fighting the tobacco companies.
 
-[02:56:07] Al Gore:  
+[02:56:07] Al Gore (recording):  
 When you add up the numbers, there are more Americans killed by cigarettes every year than the total number of Americans killed in all of World War II.
 
 [02:56:15] Dave Michaels:  
@@ -1895,7 +1895,7 @@ The FBI says Ohio truck driver Ronald Coy has been found, and so has the cargo o
 [03:57:59] Dave Michaels:  
 Authorities say they have recovered human remains at the crash site of a missing A ten warplane in Colorado. Air Force spokesman said investigators plan to perform DNA tests on the remains to determine if they belong to the pilot, Captain Craig Button. Said results from identification tests should be known within seventy two hours. This is USA Radio News. Have you checked the condition of your roof lately? Maybe it needs to be totally replaced. Now's a great time to call Sears Roofing, A Sears authorized expert will examine your roof and give you a free estimate. Call one eight hundred four five two sixty two hundred now. Sears Roofing is sold, furnished, and installed by Diamond Exteriors, a Sears authorized contractor. So you get expert installation guaranteed. Not available in all areas. Call Sears Roofing for more details at one eight hundred four five two sixty two hundred. eight hundred four five two sixty two hundred. Trustees for Medicare predicted again that the program's hospital trust fund would be bankrupt in the year two thousand and one without major reforms. Republican Congressman Dan Miller agrees.
 
-[03:59:05] Dan Miller:  
+[03:59:05] Dan Miller (recording):  
 But Medicare is something we we all agree on. I have to say that you know Democrats want to save Medicare too. Now they may have a little different form and structure to it than we want, but the idea we need to preserve it and protect it and keep it for future generations. Part A is the one that's got the trust fund. That's paid by a payroll tax. That's the one where, starting two years ago, the amount of tax revenue coming in were were less than the amount of money being paid out, and so that's the reason the reserve is going to be totally exhausted here.
 
 [03:59:30] Dave Michaels:  

@@ -1660,10 +1660,10 @@ You know, those those NASA reversals were unbelievable the last time last July, 
 Yes,
 
 [02:47:06] Caller 15 (Vince):  
-those were unbelievably clear. I
+those were unbelievably clear.
 
 [02:47:08] Art Bell:  
-know. I know, and we'll play some of them tomorrow night. But there is new material to cover.
+I know. I know, and we'll play some of them tomorrow night. But there is new material to cover.
 
 [02:47:14] Caller 15 (Vince):  
 Yeah. Are you going to have those on tomorrow night?
@@ -1897,10 +1897,10 @@ in brief passing, he's actually referring to Ed Dames.
 Mm-hmm.
 
 [02:59:28] Caller 20:  
-And I don't know. I mean, myself, I'm. This was before I even came across the book. I'm just rather skeptical of anyone with a military or intelligence background. I don't normally take anything they say, you know, at just face value. Well,
+And I don't know. I mean, myself, I'm. This was before I even came across the book. I'm just rather skeptical of anyone with a military or intelligence background. I don't normally take anything they say, you know, at just face value.
 
 [02:59:47] Art Bell:  
-look, you should do that with everybody that I have on, and that includes me too, don't just take it on face value. Anybody who believes everything that's said on the radio is a dummy. I don't believe it all. Why should you? This is a free flow of information. Some of it good, some of it bad, some of it accurate, some of it inaccurate, some of it good information, some of it disinformation. It's a forum, and simply because it is broadcast does not make it true. Am I being as? I hope I'm being clear here. Do I believe everything all my guests say? Hell, no. Of course not. Do I believe it because it is broadcast on my program or any other? No, no, no. Of course not. A great deal of it is disinformation, intentional or otherwise. First-time caller line, you're on the air. Hello.
+Well, look, you should do that with everybody that I have on, and that includes me too, don't just take it on face value. Anybody who believes everything that's said on the radio is a dummy. I don't believe it all. Why should you? This is a free flow of information. Some of it good, some of it bad, some of it accurate, some of it inaccurate, some of it good information, some of it disinformation. It's a forum, and simply because it is broadcast does not make it true. Am I being as? I hope I'm being clear here. Do I believe everything all my guests say? Hell, no. Of course not. Do I believe it because it is broadcast on my program or any other? No, no, no. Of course not. A great deal of it is disinformation, intentional or otherwise. First-time caller line, you're on the air. Hello.
 
 [03:00:48] Caller 21 (Josh):  
 Hello.
@@ -1987,19 +1987,19 @@ Have you given that a try yet, Art?
 Nope.
 
 [03:05:13] Caller 22 (Ed):  
-Well, try to light a fire under you to get into it. Well, yeah,
+Well, try to light a fire under you to get into it.
 
 [03:05:17] Art Bell:  
-that did light a fire in you. All right. Listen, you know, I don't know fasting. How am I going to fast and go on the air?
+Well, yeah, that did light a fire in you. All right. Listen, you know, I don't know fasting. How am I going to fast and go on the air?
 
 [03:05:24] Caller 22 (Ed):  
 No, I stocked when I did my first twenty-day water fast. I stocked groceries every single night, third shift, and that's.
 
 [03:05:31] Art Bell:  
-I'd start seeing visions here in my studio, you
+I'd start seeing visions here in my studio, you know.
 
 [03:05:33] Caller 22 (Ed):  
-know. Well, then maybe you'd have Gordon Michael Scali, and not the two of you could talk to the public.
+Well, then maybe you'd have Gordon Michael Scali, and not the two of you could talk to the public.
 
 [03:05:37] Art Bell:  
 Away with you! Yes, I look. I don't deny that fasting is probably a very good thing for you, but you know, trying to do something like that while you're on the air-that'd work. First time caller line, you're on the air. Hello. Digestive difficulties. We used to have a sponsor for that, but they went off the air. Maybe we ought to try to get them back. Sad. You can imagine that guy going through that twenty-four hours a day. Be hard to live with, huh? Wildcard line, you're on the air. Hello.
@@ -2041,13 +2041,13 @@ Besides, we don't use 45s anymore. We use nine millimeters
 for the most part. Yep.
 
 [03:07:20] Caller 23 (Rittmeister Gerhard):  
-So that was probably somebody on the ground. If it was anybody who indeed did do that, that
+So that was probably somebody on the ground. If it was anybody who indeed did do that, that-
 
 [03:07:25] Art Bell:  
-we haven't used 45s
+It's entirely possible.
 
 [03:07:26] Caller 23 (Rittmeister Gerhard):  
-for more than ten years now.
+We haven't used 45s for more than ten years now.
 
 [03:07:28] Art Bell:  
 That's right.
@@ -2071,10 +2071,10 @@ I'm in Dallas.
 Okay, now I can hear you.
 
 [03:10:28] Caller 24:  
-I was going to make a comment about the U.S. military history and biochemical warfare. We seem to forget that maybe the first instance of biochemical warfare was used against the American Indians back in the days of the settling
+I was going to make a comment about the U.S. military history and biochemical warfare. We seem to forget that maybe the first instance of biochemical warfare was used against the American Indians back in the days of the settling country.
 
 [03:10:45] Art Bell:  
-country. Sounds like something's wrong with your phone there.
+Sounds like something's wrong with your phone there.
 
 [03:10:48] Caller 24:  
 Well, the cell phone.
@@ -2083,10 +2083,10 @@ Well, the cell phone.
 You're on a cell phone. Oh boy, it's one of those new digital things.
 
 [03:10:53] Caller 24:  
-Yeah, PCS. Yeah,
+Yeah, PCS.
 
 [03:10:54] Art Bell:  
-let me tell you, one step in reverse for mankind. I've been listening to these now for about a week or two. I've you're about second or third caller, and all of them sound. It's kind of like you're underwater.
+Yeah, let me tell you, one step in reverse for mankind. I've been listening to these now for about a week or two. I've you're about second or third caller, and all of them sound. It's kind of like you're underwater.
 
 [03:11:06] Caller 24:  
 Yeah, I get that all the time.
@@ -2149,10 +2149,10 @@ Like you're you're talking about all the bad things that are happening and stuff
 Well, they won't talk. I mean, it's like let's say that I determined there was a factory with smokestacks emitting all kinds of crap into the air. All right. Right. So I'm going to call them up and I'm going to say, listen, I'd like to have the president of your company or a public relations guy, on the air to talk about what you're emitting into the air. Now, what do you think the odds are that they're going to come on the air? I mean, just like on a scale of one to ten.
 
 [03:14:33] Caller 25 (Todd):  
-Oh, they won't. But you
+Oh, they won't. But you can still name names.
 
 [03:14:34] Art Bell:  
-can still name names. Okay. Well, you answered your own question. No, you can't. You see, you can't. You can interview them. You can ask them questions, and if they slip and say, " Well, yeah," then fine. But if you come on here with allegation that is not substantiated, then you can get your butt sued. So it's not really as easy as you might imagine. It's really not as easy as you might imagine. I mean, for someone out there, you might say, " Oh, yeah, sure, name names. You know, tell us who's doing this." Well, you can go around and collect names, but without substantiation, without proof, you name names, and your last days on the air are coming real soon. There's too much of that going on out there right now, and a lot of it without substance. And I, for one, will not stand for it. As you will see soon. There are statements. You know, I'm a public person, and people can say a lot of things about me. It's fine. I'm used to it. A battering I've taken. The best of the batterings, as you can imagine. But there is a line, and when it's crossed. Then you've either got to stand up and do something about it, or you're part of the problem. Now, what I just said may not make sense to you tonight, but it it will next week. East of the Rockies, you're on the air. Hello.
+Okay. Well, you answered your own question. No, you can't. You see, you can't. You can interview them. You can ask them questions, and if they slip and say, " Well, yeah," then fine. But if you come on here with allegation that is not substantiated, then you can get your butt sued. So it's not really as easy as you might imagine. It's really not as easy as you might imagine. I mean, for someone out there, you might say, " Oh, yeah, sure, name names. You know, tell us who's doing this." Well, you can go around and collect names, but without substantiation, without proof, you name names, and your last days on the air are coming real soon. There's too much of that going on out there right now, and a lot of it without substance. And I, for one, will not stand for it. As you will see soon. There are statements. You know, I'm a public person, and people can say a lot of things about me. It's fine. I'm used to it. A battering I've taken. The best of the batterings, as you can imagine. But there is a line, and when it's crossed. Then you've either got to stand up and do something about it, or you're part of the problem. Now, what I just said may not make sense to you tonight, but it it will next week. East of the Rockies, you're on the air. Hello.
 
 [03:16:05] Caller 26 (Wolf):  
 Good morning, Art.
