@@ -893,10 +893,10 @@ Art, I've been listening to you these last couple weeks and. I'm talking as a mo
 Yes.
 
 [01:39:22] Caller 4:  
-You, on the other hand, are the parent that accepts the adulthood of the child. And you treat them as young adults, and you let us think for ourselves, and you let us feel what we need to feel. You
+You, on the other hand, are the parent that accepts the adulthood of the child. And you treat them as young adults, and you let us think for ourselves, and you let us feel what we need to feel.
 
 [01:39:36] Art Bell:  
-Are exactly correct. That is my way of doing things. I assume, even with all the risks attendant with the assumption that my audience is basically mature, can stand to hear something that they have to digest and decide for themselves whether it's bull or real, and so I present things that way. And I guess that accounts for one reason that the program has done as well as it has.
+You are exactly correct. That is my way of doing things. I assume, even with all the risks attendant with the assumption that my audience is basically mature, can stand to hear something that they have to digest and decide for themselves whether it's bull or real, and so I present things that way. And I guess that accounts for one reason that the program has done as well as it has.
 
 [01:40:03] Caller 4:  
 Yes, I agree.

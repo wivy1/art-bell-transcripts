@@ -1776,10 +1776,10 @@ Yeah, yeah, I think that's what he's saying. Where are you, by the way?
 I'm east of the Rockies. I'm south of Cheyenne, about 50 miles.
 
 [02:11:53] Art Bell:  
-All right, there you go. The Rosetta Stone, Richard. That's
+All right, there you go. The Rosetta Stone, Richard.
 
 [02:11:55] Richard C. Hoagland:  
-An exquisite, beautiful way of saying it. I'm going to steal that line on Thursday morning.
+That's an exquisite, beautiful way of saying it. I'm going to steal that line on Thursday morning.
 
 [02:12:01] Art Bell:  
 Well, I'm sure he'll be honored. West of the Rockies, you're on the air with Richard C. Hoagland. Hello. Hello there. No, you're not. Wildcard line, you're on the air. Turn your radio off, please.

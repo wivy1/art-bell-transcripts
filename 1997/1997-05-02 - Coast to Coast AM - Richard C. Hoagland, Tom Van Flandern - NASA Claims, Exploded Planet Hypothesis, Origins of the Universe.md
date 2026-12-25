@@ -1753,10 +1753,10 @@ I can well imagine, Richard, that if the the behavior of these objects that you'
 Well, then of course it is. It's obvious from that. Let's just take the dialogue at face value.
 
 [02:22:49] Art Bell:  
-Yeah. It's
+Yeah.
 
 [02:22:50] Richard C. Hoagland:  
-Obvious they didn't know what they were looking at.
+It's obvious they didn't know what they were looking at.
 
 [02:22:51] Art Bell:  
 Right.
@@ -2077,10 +2077,10 @@ Go ahead.
 Even though it's an unproven method, has anybody thought of the utilization of Kirlian photography in trying to locate the possible energy residue in the asteroid belt of the planet that merits demise?
 
 [02:40:11] Art Bell:  
-Let me let me convert that question. Kirlian photography is interesting. I wonder if it might have any any any application, Richard, toward looking toward the energy that you talk about. this this energy that you speak of. You
+Let me let me convert that question. Kirlian photography is interesting. I wonder if it might have any any any application, Richard, toward looking toward the energy that you talk about. this this energy that you speak of.
 
 [02:40:29] Richard C. Hoagland:  
-Mean the hyperdimensional physics.
+You mean the hyperdimensional physics.
 
 [02:40:31] Art Bell:  
 Yes, sir.
