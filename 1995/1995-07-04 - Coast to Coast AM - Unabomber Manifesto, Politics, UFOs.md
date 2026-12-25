@@ -2314,7 +2314,13 @@ God. And, and so the fight's going to go on, and then I get another one. Says, "
 Wildcard line, you're on the air.
 
 [03:32:31] Caller 31 (Mike):  
-Hi, Art. Hello. This is Mike from last night. I'm sorry I missed you, but I was in my wheelchair and my remote was somewhere else.
+Hi, Art.
+
+[03:32:33] Art Bell:  
+Hello.
+
+[03:32:33] Caller 31 (Mike):  
+This is Mike from last night. I'm sorry I missed you, but I was in my wheelchair and my remote was somewhere else.
 
 [03:32:40] Art Bell:  
 I see.

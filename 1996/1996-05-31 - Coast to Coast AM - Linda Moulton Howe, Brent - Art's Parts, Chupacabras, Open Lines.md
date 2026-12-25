@@ -128,7 +128,37 @@ Density relates to how tightly atoms are packed into a specific space, while wei
 Is that one point six? In other words, a hundred and sixty percent? No.
 
 [00:16:22] Linda Moulton Howe:  
-One point six times. I'm trying to be very careful here that my words are exactly consistent with what the scientists have said, all right, and we know that we have a weight and a density anomaly that we've got to explain here.
+One point six times.
+
+[00:16:24] Art Bell:  
+Times.
+
+[00:16:24] Linda Moulton Howe:  
+I'm trying to be very careful here
+
+[00:16:26] Art Bell:  
+All right.
+
+[00:16:26] Linda Moulton Howe:  
+that my words are exactly consistent
+
+[00:16:30] Art Bell:  
+Okay.
+
+[00:16:30] Linda Moulton Howe:  
+with what the scientists have
+
+[00:16:31] Art Bell:  
+Said.
+
+[00:16:31] Linda Moulton Howe:  
+said.
+
+[00:16:32] Art Bell:  
+All right.
+
+[00:16:33] Linda Moulton Howe:  
+And we know that we have a weight and a density anomaly that we've got to explain here.
 
 [00:16:38] Art Bell:  
 Okay, that's that's better than the way I I'm hearing it. One and a half times, what it ought to be.

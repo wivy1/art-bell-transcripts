@@ -1786,7 +1786,13 @@ But if you're using such a potent version of it, you may only want to use it in 
 Well, it was a thought. Yeah, I appreciate that. Thank you. I think the answer is to get a much milder version. I realize now that- What I should have done is I should have told the doctor. Look, I mean, I'm insulted by my cigarettes. They have so little nicotine in them that you know every now and then somebody will bum a cigarette from you. "Can I have a smoke?" "Sure. Here you go." And I hand them one of these, and they hand it back. And they say, "That's not a cigarette." You know, so it's- it's a little embarrassing and insulting, and so that's the reason why the patch got me, I believe. West of the Rockies, you're on the air.
 
 [01:41:50] Caller 26:  
-Hi, Art. Hi. You know, I wanted to add something to your point that you made to that lady who called about men places and women places. I myself, when I was younger, I went to a boys' club, and they started letting girls in a lot. And I asked why, and they said that there was actually a lawsuit filed, and that girls had to like be admitted to the boys' club.
+Hi, Art.
+
+[01:41:51] Art Bell:  
+Hi.
+
+[01:41:52] Caller 26:  
+You know, I wanted to add something to your point that you made to that lady who called about men places and women places. I myself, when I was younger, I went to a boys' club, and they started letting girls in a lot. And I asked why, and they said that there was actually a lawsuit filed, and that girls had to like be admitted to the boys' club.
 
 [01:42:11] Art Bell:  
 Yeah.

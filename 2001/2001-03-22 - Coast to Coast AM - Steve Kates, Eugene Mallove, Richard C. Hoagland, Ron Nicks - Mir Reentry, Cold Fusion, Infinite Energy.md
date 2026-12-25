@@ -326,7 +326,13 @@ Well, Gene, let's do a back of the envelope calculation. Mir weighed in tonight 
 Do you say 150 tons?
 
 [00:53:10] Richard C. Hoagland:  
-Huh? Did you say 150? 140 tons.
+Huh?
+
+[00:53:11] Eugene Mallove:  
+Did you say 150?
+
+[00:53:12] Richard C. Hoagland:  
+140 tons.
 
 [00:53:13] Eugene Mallove:  
 That's 1.4 times 2,000. 1.4 times 2. And sent to the about a hundred some thousand pounds. 300,000 pounds. 300,000.

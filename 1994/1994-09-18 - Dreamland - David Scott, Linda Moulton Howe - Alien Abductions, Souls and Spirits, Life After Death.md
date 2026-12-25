@@ -1469,7 +1469,13 @@ Yeah, that's correct.
 All right. Good. On the toll-free line, you're on the air with David Scott. Hi.
 
 [01:49:57] Caller 19:  
-Hi, David. Hi, Art. Hi. I had a problem with some of the things that David was saying about father, always associating with father. I know that's a very Christian concept in terms of certain theologies, but there is a concept of mother as being sacred.
+Hi, David. Hi, Art.
+
+[01:49:59] Art Bell:  
+Hi.
+
+[01:49:59] Caller 19:  
+I had a problem with some of the things that David was saying about father, always associating with father. I know that's a very Christian concept in terms of certain theologies, but there is a concept of mother as being sacred.
 
 [01:50:15] Unknown Speaker 6:  
 Oh, yes, and you're absolutely correct.

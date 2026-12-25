@@ -449,13 +449,16 @@ Okay, got a lot right, and if he didn't get every part of something right, I don
 Well, and that's also my feeling, and I think what it also shows in people that say, well, if he doesn't get 100% right, then I'm not going to agree with it or I'm going to blow him off. I'm thinking, well, that says more about the person saying that and their attitude, the way they filter things, than it does about actually whether Nostradamus got the thing right or wrong. In my estimation, it says that's a person who's using the term skepticism in the negative and who doesn't know study what the word actually means in Greek. It means to investigate and do so without prejudice for or against. I mean, there's equally people that daily write me everything around the anything that comes into their head. They just say Nostradamus saw it. They are blind believers, and they are just as off the mark for me as the many skeptics and who are more cynics than skeptics. They don't understand the word skeptic. See him at only in negatives, and there's people who can't see anything wrong with what he says, and they're both wrong about him. He's somewhere in the murky middle.
 
 [01:32:09] Art Bell:  
-The murky middle. Well, murky middle is still pretty good. I mean, if you try to predict the future, you'll find out very quickly if you had enough time to actually view whether you were right or wrong. That you're mostly all wrong. So, so what he did was absolutely amazing. There's no question about it. Any other hits or misses? Yeah, yeah.
+The murky middle. Well, murky middle is still pretty good. I mean, if you try to predict the future, you'll find out very quickly if you had enough time to actually view whether you were right or wrong. That you're mostly all wrong. So, so what he did was absolutely amazing. There's no question about it. Any other hits or misses?
 
-[01:32:31] Unknown Speaker 1:  
+[01:32:30] John Hogue:  
+Yeah.
+
+[01:32:31] Art Bell:  
 Yeah.
 
 [01:32:31] John Hogue:  
-I mean, you know, he would say at a time when people were in bullock carts and there was no electricity, he talked about the force of lightning, which is so so dreadful. To the rod shall be with great efforts by man contained and controlled, and then suspended in the air. Wow. He talked about there would be great air fleets in future battles of piloted by half pigmen. You would hear their chants and demands on the very air itself.
+Yeah. I mean, you know, he would say at a time when people were in bullock carts and there was no electricity, he talked about the force of lightning, which is so so dreadful. To the rod shall be with great efforts by man contained and controlled, and then suspended in the air. Wow. He talked about there would be great air fleets in future battles of piloted by half pigmen. You would hear their chants and demands on the very air itself.
 
 [01:33:02] Art Bell:  
 That's amazing.
@@ -655,9 +658,18 @@ Wait a minute, you're saying that you're waiting for events to show you who's go
 Well, no. All right, now come on. You gotta look at my website and see that when I made the prediction that Barack Obama.
 
 [02:05:58] Art Bell:  
-I've got you here on the phone. I don't need a website. I know. Okay.
+I've got you here on the phone. I don't need a website.
 
-[02:06:02] Unknown Speaker 2:  
+[02:06:00] John Hogue:  
+I know.
+
+[02:06:00] Art Bell:  
+I've got you.
+
+[02:06:01] John Hogue:  
+Okay.
+
+[02:06:02] Art Bell:  
 Okay.
 
 [02:06:03] John Hogue:  
@@ -1291,12 +1303,18 @@ Hello.
 Turn your radio off, please, and proceed. Yes, turn your radio off.
 
 [02:46:52] Caller 11 (Dan):  
-Hello, my name is Dan. I'm from Saint Paul, Minnesota.
+Hello, my name is Dan.
+
+[02:46:54] Art Bell:  
+Hi there.
+
+[02:46:54] Caller 11 (Dan):  
+I'm from Saint Paul, Minnesota.
 
 [02:46:55] Art Bell:  
 Okay.
 
-[02:46:57] Unknown Speaker 3:  
+[02:46:57] John Hogue:  
 Hi, Dan.
 
 [02:46:57] Caller 11 (Dan):  

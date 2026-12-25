@@ -2141,10 +2141,10 @@ No natural enemies,
 right?
 
 [03:10:00] Caller 19 (Jim):  
-And we're doing-we
+And we're doing-
 
 [03:10:02] Art Bell:  
-have mastered literally any natural predator, save perhaps the little bitty ones. It's little things you got to worry about, microscopic, actually.
+We have mastered literally any natural predator, save perhaps the little bitty ones. It's little things you got to worry about, microscopic, actually.
 
 [03:10:11] Caller 19 (Jim):  
 Right.
@@ -2349,10 +2349,10 @@ Well, we're really happy to be on C Fun, and you know, while I have the opportun
 Oh really?
 
 [03:21:11] Art Bell:  
-Oh yes, yes, yes. Saying that you know, going back on the Canadian content business. How's
+Oh yes, yes, yes. Saying that you know, going back on the Canadian content business.
 
 [03:21:17] Caller 21 (Juanita):  
-that baloney?
+All that baloney.
 
 [03:21:19] Art Bell:  
 A certain other talk show host who occupy this same time slot, who are trying to put on pressure to program directors to run us instead because we are Canadian and he's American and he shouldn't be on up here.

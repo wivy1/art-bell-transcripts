@@ -374,7 +374,13 @@ Yeah. Well, hey, thank you very much.
 You take care. Hit a hundred million tonight. Hundred million, folks. Man, that's a big number. One hundred million. Wildcard line, you're on the air. Good morning.
 
 [00:37:18] Caller 4 (Al):  
-Art. Yes. My radio is now pre-extinguished.
+Art.
+
+[00:37:18] Art Bell:  
+Yes.
+
+[00:37:19] Caller 4 (Al):  
+My radio is now pre-extinguished.
 
 [00:37:20] Art Bell:  
 Pre-extinguished.

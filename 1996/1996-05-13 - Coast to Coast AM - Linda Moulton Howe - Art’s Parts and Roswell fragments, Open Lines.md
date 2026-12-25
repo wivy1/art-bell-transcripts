@@ -599,7 +599,13 @@ Let me shut that radio off.
 Thank you.
 
 [00:54:11] Caller 15:  
-I got a question you might pose to him tomorrow that I saw on hard copy the other night, and that was a place on the moon called Avery. Have you heard of that? No. Well, it's either it's either Avery on the moon or Avery Scotland. Is Scotland where they found the? What am I thinking of the? I don't know. Anyways, what happened? They took a picture of those circles on the moon next to the man and the the face on the moon.
+I got a question you might pose to him tomorrow that I saw on hard copy the other night, and that was a place on the moon called Avery. Have you heard of that?
+
+[00:54:22] Art Bell:  
+No.
+
+[00:54:23] Caller 15:  
+Well, it's either it's either Avery on the moon or Avery Scotland. Is Scotland where they found the? What am I thinking of the? I don't know. Anyways, what happened? They took a picture of those circles on the moon next to the man and the the face on the moon.
 
 [00:54:39] Art Bell:  
 The faces on Mars, sir.

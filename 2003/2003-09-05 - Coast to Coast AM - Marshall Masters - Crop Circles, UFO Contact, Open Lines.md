@@ -1227,8 +1227,8 @@ Yeah.
 [01:20:57] Caller 11 (Jeff):  
 And my second question. I'll listen off the air.
 
-[01:20:59] Unknown Speaker 1:  
-Huh.
+[01:20:59] Art Bell:  
+Uh-huh.
 
 [01:20:59] Caller 11 (Jeff):  
 Is is there a real Millennium Group beyond a Millennium website, but a true group like that? That's my question.
@@ -1929,61 +1929,61 @@ All right, go.
 [01:58:05] Caller 21:  
 Okay.
 
-[01:58:06] Unknown Speaker 2 (recording):  
+[01:58:06] Unknown Speaker 1 (recording):  
 I pray the blood of Jesus over the door to his soul. The place, the blood of the lamb, the burnt ram, the burnt ram, the blood of Jesus, the blood of Jesus. Now, Jim, you are with me. You fire in the name of Jesus Christ. If there's anything left in there, I ask that he come up now and be forced to get out of there In the name of Jesus Christ. The Son of God was manifested to destroy the works of the devil. Come up, Spirit. Put your name and line up to the Holy Ghost. In the name of Jesus Christ, the Son of the Most High God, I command you to speak on what's spoken to. What is your name? What's your name?
 
-[01:58:50] Unknown Speaker 3 (recording):  
+[01:58:50] Unknown Speaker 2 (recording):  
 I'm not dancing to you.
 
-[01:58:52] Unknown Speaker 2 (recording):  
+[01:58:52] Unknown Speaker 1 (recording):  
 God asked for Michael Harkin to take his sword right now and put to this devil's throat in the name of Jesus Christ.
 
-[01:59:00] Unknown Speaker 3 (recording):  
+[01:59:00] Unknown Speaker 2 (recording):  
 Oh, please don't blow the rest of Jesus' name.
 
-[01:59:03] Unknown Speaker 2 (recording):  
+[01:59:03] Unknown Speaker 1 (recording):  
 Jesus, Jesus, Jesus, Jesus.
 
-[01:59:05] Unknown Speaker 3 (recording):  
+[01:59:05] Unknown Speaker 2 (recording):  
 Oh, I hate that name.
 
-[01:59:08] Unknown Speaker 2 (recording):  
+[01:59:08] Unknown Speaker 1 (recording):  
 What is your name? What's your name?
 
-[01:59:11] Unknown Speaker 3 (recording):  
+[01:59:11] Unknown Speaker 2 (recording):  
 Lust.
 
-[01:59:12] Unknown Speaker 2 (recording):  
+[01:59:12] Unknown Speaker 1 (recording):  
 Lust. Are you the only one left?
 
-[01:59:14] Unknown Speaker 3 (recording):  
+[01:59:14] Unknown Speaker 2 (recording):  
 Yes. I'm the only one left.
 
-[01:59:18] Unknown Speaker 2 (recording):  
+[01:59:18] Unknown Speaker 1 (recording):  
 Jesus, did God forgive him of his sin of lust?
 
-[01:59:21] Unknown Speaker 3 (recording):  
+[01:59:21] Unknown Speaker 2 (recording):  
 Yes, he did. I hated God.
 
-[01:59:23] Unknown Speaker 2 (recording):  
+[01:59:23] Unknown Speaker 1 (recording):  
 Do you have any legal right in him?
 
-[01:59:25] Unknown Speaker 3 (recording):  
+[01:59:25] Unknown Speaker 2 (recording):  
 No, I don't.
 
-[01:59:27] Unknown Speaker 2 (recording):  
+[01:59:27] Unknown Speaker 1 (recording):  
 I command you to speak on what's spoken to him and say what I tell you to say. Do you understand me?
 
-[01:59:31] Unknown Speaker 3 (recording):  
+[01:59:31] Unknown Speaker 2 (recording):  
 Yes, sir.
 
-[01:59:34] Unknown Speaker 2 (recording):  
+[01:59:34] Unknown Speaker 1 (recording):  
 You're the only one left?
 
-[01:59:35] Unknown Speaker 3 (recording):  
+[01:59:35] Unknown Speaker 2 (recording):  
 Yes.
 
-[01:59:36] Unknown Speaker 2 (recording):  
+[01:59:36] Unknown Speaker 1 (recording):  
 I'll take that answer and I'll hold it up to the Holy Ghost right now. If he's right to me, Father, I used to be smitten and thrown into torment. Come up, lust. Come up, lust. Come up, lust. I command you to go in the pit. You're not ready till I tell you. I command the spirit of lust to come up. Come up, come up, come up, lust. Jim, yes, you're free, buddy. Amen. That's the last one. God is good.
 
 [02:00:17] Art Bell:  
@@ -2042,11 +2042,11 @@ Sure.
 [02:03:58] Caller 23 (Teresa):  
 They looked at us like we were crazy and said there had only been one to begin with. There was never two of them, but yet we have them on pictures. We we both saw them. You know, this was every day, two or three times a day, going to town to get food.
 
-[02:04:13] Unknown Speaker 4:  
-Well,
+[02:04:13] Art Bell:  
+Well, I don't know what
 
 [02:04:14] Caller 23 (Teresa):  
-You know, we don't know what happened to what you know as far as a nuclear reactor disappearing, but it was a very weird occurrence.
+You know, we don't know what happened to it, you know as far as a nuclear reactor disappearing, but it was a very weird occurrence.
 
 [02:04:22] Art Bell:  
 That really is weird.
@@ -2478,8 +2478,8 @@ All of that might be. But I mean, if you're coming at this from the direction, I
 [02:25:55] Caller 29 (Tony):  
 Well, I also think it's
 
-[02:25:56] Unknown Speaker 5:  
-Right.
+[02:25:56] Art Bell:  
+Right?
 
 [02:25:57] Caller 29 (Tony):  
 There's like a convergence of things happening all at the same time.
@@ -2708,8 +2708,8 @@ Uh huh.
 [02:36:27] Caller 32 (Frank):  
 Those are true.
 
-[02:36:28] Unknown Speaker 6:  
-Huh.
+[02:36:28] Art Bell:  
+Uh-huh.
 
 [02:36:29] Caller 32 (Frank):  
 I tell you, they really got me good.

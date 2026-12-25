@@ -2127,7 +2127,13 @@ the best of success. I hope you have a great career.
 Thank you very much. Take care. Actually, though we're new there in Rochester, I've been doing this particular show for about eleven years. So I'm sort of an old timer. New to a lot of you, but kind of an old timer in the radio biz. That's the way you do it. That's the way I did it anyway, and I'm sure you can still do it that way. Hang around a radio station, bug the hell out of them until one day somebody will get sick and they'll say, " Hey, kid, you know, come here. Want to try this?" And of course, you will say, " Nah." East of the Rockies, you're on the air. Hello.
 
 [01:55:04] Caller 25:  
-Yes, Art. Yes. Pronounced Popocatépetl. It's the volcano in Mex.
+Yes, Art.
+
+[01:55:05] Art Bell:  
+Yes.
+
+[01:55:06] Caller 25:  
+Pronounced Popocatépetl. It's the volcano in Mex.
 
 [01:55:11] Art Bell:  
 In Mexico. Okay. Well, he hung up somehow. Well, I'm not going to be able to pronounce that. I can tell you right now, I am not going to be able to pronounce that. Poco. We'll call it Poco, Mount Poco. That'll have to do. Popo. We'll call it Popo. How about that? Until I can get it down, Mount Popo. East of the Rockies, you're on the air. Good morning.

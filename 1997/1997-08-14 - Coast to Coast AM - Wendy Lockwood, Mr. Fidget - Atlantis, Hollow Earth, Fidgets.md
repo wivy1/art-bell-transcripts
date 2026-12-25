@@ -2523,7 +2523,7 @@ Christ's teaching. Christ said to seek the truth. Okay. Aren't you said you were
 Okay, all right.
 
 [02:20:07] Caller 16 (Bill):  
-Aren't you there?
+Art, are you there?
 
 [02:20:07] Art Bell:  
 Yeah, I'm listening to this.

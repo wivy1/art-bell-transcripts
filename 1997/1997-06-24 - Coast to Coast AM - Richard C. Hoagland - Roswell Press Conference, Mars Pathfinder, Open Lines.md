@@ -2784,10 +2784,10 @@ I know, and you know they weren't even good representative crash dummies. I mean
 I think Steven Spielberg could have came up with a better looking crash dummy than what those wahoos at the Pentagon are trying to feed us.
 
 [02:55:39] Art Bell:  
-Well, the big thing was, I mean, you might even believe it if they could have actually shown that this was occurring in 1947, but they couldn't. This was occurring six years later to ten years later. You
+Well, the big thing was, I mean, you might even believe it if they could have actually shown that this was occurring in 1947, but they couldn't. This was occurring six years later to ten years later.
 
 [02:55:54] Caller 42 (Tom):  
-know, I tell you, I tell you, Art, I'm a doubting Thomas, and I will be till the day I die. But It seems like the Pentagon is trying to put an umbrella on this.
+You know, I tell you, I tell you, Art, I'm a doubting Thomas, and I will be till the day I die. But It seems like the Pentagon is trying to put an umbrella on this.
 
 [02:56:05] Art Bell:  
 You got it.
@@ -2973,13 +2973,13 @@ Hi, Art.
 Hello.
 
 [03:04:47] Caller 46:  
-I was watching CNN
+I was watching CNN today.
 
 [03:04:49] Art Bell:  
-today. Yes.
+Yes, yes.
 
 [03:04:50] Caller 46:  
-Yes. Actually, it was just a few minutes ago, and I saw something. Something happened over Las Vegas.
+Actually, it was just a few minutes ago, and I saw something. Something happened over Las Vegas.
 
 [03:04:55] Art Bell:  
 That's correct. And I missed it.
@@ -3063,10 +3063,10 @@ Well, I agree with you with that, but I was worried about Ed Dames because I thi
 Ed will be just fine.
 
 [03:07:30] Caller 46:  
-He's probably a little bit more credible, and I thought that may because a lot of people are probably going to get Courtney Brown's stuff because it's
+He's probably a little bit more credible, and I thought that may because a lot of people are probably going to get Courtney Brown's stuff because it's free.
 
 [03:07:39] Art Bell:  
-free. Why? I mean, as far as Courtney Brown's credibility goes.
+Why? I mean, as far as Courtney Brown's credibility goes.
 
 [03:07:42] Caller 46:  
 Well, a lot of people are lazy, and they'll probably just get it because it's free and not want to spend a hundred or so, one hundred and fifty or so dollars for video from Ed Dames.
@@ -3207,10 +3207,10 @@ At any rate, I called to tell you, you know, among all the guests that you've ha
 Oates. Ah, well, he'll be back, no doubt, to do the Colonel.
 
 [03:13:42] Caller 48:  
-Yeah, I hope so. I got me one of those little yakback machines, and I've been reversing stuff. is very interesting. By the stuff that you know, there's quite a few stuff that he's had on the air that That is kind of well. How can I say this? I
+Yeah, I hope so. I got me one of those little yakback machines, and I've been reversing stuff. is very interesting. By the stuff that you know, there's quite a few stuff that he's had on the air that That is kind of well. How can I say this?
 
 [03:14:07] Art Bell:  
-don't know. It's your your word, sir.
+I don't know. It's your your word, sir.
 
 [03:14:09] Caller 48:  
 I'm a little nervous. Anyhow, there. This. I mean, if I say it, it's the same as you know, if as if when they say it, it reverses to the same thing.
@@ -3312,10 +3312,10 @@ Oh, sir, there's a million things with regard to 1947 that are on record, and th
 And did you see the footage about of the saucer that did that did land?
 
 [03:18:12] Art Bell:  
-Well, I saw. Yeah, I saw a saucer-like thing on the ground. Okay, there was
+Well, I saw. Yeah, I saw a saucer-like thing on the ground.
 
 [03:18:17] Caller 50 (Doug):  
-a saucer-like thing on the ground that that was did a soft landing with a parachute.
+Okay, there was a saucer-like thing on the ground that that was did a soft landing with a parachute.
 
 [03:18:23] Art Bell:  
 Yeah.
@@ -3453,13 +3453,7 @@ On this dummies thing here.
 Yes.
 
 [03:23:37] Caller 53:  
-I think the Pentagon and United States Air Force-they should win an award for the best comedy for a soundbite on the on the news.
-
-[03:23:48] Art Bell:  
-What do
-
-[03:23:49] Caller 53:  
-you think?
+I think the Pentagon and United States Air Force-they should win an award for the best comedy for a soundbite on the on the news. What do you think?
 
 [03:23:49] Art Bell:  
 Well, it was more than a soundbite; it was like thirty minutes. But they should win an award for something.

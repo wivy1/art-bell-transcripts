@@ -1670,10 +1670,10 @@ Right, but
 All kinds of weird.
 
 [01:45:19] Caller 10:  
-Not relative to the sun, it might cause the day to last longer and the night last longer. It would,
+Not relative to the sun, it might cause the day to last longer and the night last longer.
 
 [01:45:23] Art Bell:  
-Yes.
+It would, yes.
 
 [01:45:24] Caller 10:  
 Sir, I agree with you very much that evolution is a miserable way to explain the origin of species on this earth. Certainly, the fossil record does not include any transitional fossils. Even the very example that Darwin used to, you know, come with the origin of species, the finches on the Galapagos Islands diversified, that is, microevolved, into various niches, bigger beaks, smaller size, what have you. But they remain finches. Nature knows no methodology by which one species can turn into another. However, that doesn't mean that I run into your arms, and I kind of resent the notion that you have to be one or the other. And all of the bumper stickers that say, you know, Darwin, little fish with the feet on it, or what have you, it seems that your explanation and answer to these questions is as full of holes as the scientific one is.

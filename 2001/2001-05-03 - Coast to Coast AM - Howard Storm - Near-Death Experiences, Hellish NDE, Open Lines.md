@@ -941,7 +941,13 @@ Join it. Yeah, let's find somebody else and kick them around.
 And that wasn't very pleasing to me either, because I really didn't want to be part of their world and their life, which was just sort of gnawing, you know, and seeking sensation.
 
 [01:23:06] Art Bell:  
-May I ask another question? Yeah. If you found yourself in this situation, one obvious conclusion you would come to is that you were dead, or that- I mean, obviously you were no longer in the world that you had known. So you would have to at least intellectually consider the fact that you had died. Did that ever occur to you in the whole time?
+May I ask another question?
+
+[01:23:08] Howard Storm:  
+Yeah.
+
+[01:23:09] Art Bell:  
+If you found yourself in this situation, one obvious conclusion you would come to is that you were dead, or that- I mean, obviously you were no longer in the world that you had known. So you would have to at least intellectually consider the fact that you had died. Did that ever occur to you in the whole time?
 
 [01:23:29] Howard Storm:  
 Well, the thing that was strange was since I didn't believe that there was life after death, I knew that I was alive, but I knew that I wasn't in the world. And so I thought it was like somehow I had left the world, and I would never be a part of the world again. One of the most painful things in this whole experience was the realization I was never going to see my wife, my kids, my parents, my, you know, my dog.

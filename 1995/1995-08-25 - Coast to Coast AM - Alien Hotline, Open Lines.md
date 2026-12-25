@@ -1638,7 +1638,13 @@ There was a very interesting story about the only one that was really interestin
 Now my alien line is open, dangerously, unexpectedly open. And so, if you are an alien, only if you are an alien, and you better be a good one too, or I'm out of there quick. You call area code 702-727-1222. That's aliens that are here on Earth. Or of course, if you can communicate from wherever you are, I mean, if you can call from some other place, that'd be all right too. 702-727-1222. West of the Rockies, you're on the air.
 
 [01:24:49] Caller 21 (Bob):  
-Hi, Art. Hello. Yeah, this is Bob from Moses Lake, Washington.
+Hi, Art.
+
+[01:24:50] Art Bell:  
+Hello.
+
+[01:24:50] Caller 21 (Bob):  
+Yeah, this is Bob from Moses Lake, Washington.
 
 [01:24:53] Art Bell:  
 Hi, Bob.

@@ -3399,7 +3399,7 @@ Okay, I just wanted to give you a little tidbit for yourself and those listeners
 All right, thank you very much, Mike. First time caller line, you're on the air.
 
 [02:32:27] Caller 51:  
-Yeah, hard bill. This is like playing Russian roulette with the three dial.
+Yeah, Art Bell. This is like playing Russian roulette with this redial.
 
 [02:32:31] Art Bell:  
 You know, there was a story about a guy the other day, a true idiot, and this is a true story, who decided in a in a in an office lunch break room that he was going to be real macho and play Russian roulette in front of the other employees. I'm serious now. The idiot forgot to take out all the bullets but one. I

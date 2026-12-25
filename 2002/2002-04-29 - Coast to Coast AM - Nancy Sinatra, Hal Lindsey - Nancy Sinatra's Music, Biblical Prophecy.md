@@ -1964,7 +1964,13 @@ All right.
 I have followed Mr. Lindsey's writings, and I greatly enjoy them. I also wanted to hark back to a comment that you made earlier about the Muslim martyrs who are promised seventy-seven virgins in heaven to defile when they get there, and as a very fundamentalist Christian, I believe in the New and the Old Testament, and I think the Old Testament, the New Testament, and the Quran are the three books that represent the three basic or greatest faiths in the world. However, in the Old Testament and the New Testament, our heaven is not populated with men who are being allowed to defile women who have no role other than to be defiled. We are a faith that is equally loving and forgiving and worshipful of women as it is of men. But in the Quran, the women are objectified; they are treated as nothing more than a gift that the economy gives to you.
 
 [03:49:36] Hal Lindsey:  
-May I say something here? Yes. If you will notice, there's a great deal of similarity between the way Mormonism originated and the way Muslim, the Muslim religion originated.
+May I say something here?
+
+[03:49:38] Caller 8:  
+Yes.
+
+[03:49:39] Hal Lindsey:  
+If you will notice, there's a great deal of similarity between the way Mormonism originated and the way Muslim, the Muslim religion originated.
 
 [03:49:49] Caller 8:  
 I was going to bring in the Book of Mormon as well because they both have a concept of heaven that are very fleshly. And Joseph Smith was a cousin of mine on a very distant, distant level, and we don't own up to that very often.

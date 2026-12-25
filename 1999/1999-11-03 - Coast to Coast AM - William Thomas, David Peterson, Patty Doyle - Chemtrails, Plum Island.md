@@ -607,17 +607,17 @@ All right, we have online William Thomas, an investigator, and Patty Doyle, and 
 [01:08:14] William Thomas:  
 Very interesting. He mentioned being out in the weather, and we associate most of the spraying with clear skies, not with by weather. I take it to mean heavy rain and and wind.
 
-[01:08:25] Unknown Speaker 1:  
+[01:08:25] Art Bell:  
 Yeah.
 
 [01:08:26] William Thomas:  
-So perhaps that explains the lack of spray that he might be noticing. A good point, nonetheless. Well,
+So perhaps that explains the lack of spray that he might be noticing. A good point, nonetheless.
 
 [01:08:33] Art Bell:  
-No, his point was that as a police officer, he's not saying he's not seeing this. He's saying if the effect was depression and causing people to be docile, emergency workers, fire, police, those kind of people, they're out in it all the time, and they would be the people you would be depending on to keep some kind of peace. I
+Well, no, his point was that as a police officer, he's not saying he's not seeing this. He's saying if the effect was depression and causing people to be docile, emergency workers, fire, police, those kind of people, they're out in it all the time, and they would be the people you would be depending on to keep some kind of peace.
 
 [01:08:53] William Thomas:  
-See. Good point. Yes, thank you.
+I see. Good point. Yes, thank you.
 
 [01:08:55] Art Bell:  
 Okay. Now, Patty Doyle. By the way, I've got another one here. Something called Free American News magazine, and the headline is simply, "Since when do C-130s leave contrails?" That's what it says. Since when do C-130s leave contrails? And there is a photograph
@@ -679,11 +679,8 @@ You mean fish that have been indigenous to the area that are now non-existent?
 [01:14:26] Patty Doyle:  
 That's right. I think bluefish were mentioned, adult bunkers, whatever bunkers are. They were non-existent since July, and also worm population is down.
 
-[01:14:38] Unknown Speaker 2:  
-Huh.
-
-[01:14:38] Unknown Speaker 3:  
-Huh.
+[01:14:38] Art Bell:  
+Huh. Huh.
 
 [01:14:41] Art Bell:  
 Ah, now that's really worrisome. I mean, animals that are indigenous to an area suddenly disappearing altogether-very worrisome.
@@ -1064,40 +1061,52 @@ Yeah.
 Did it work?
 
 [01:49:23] Caller 5 (Joy):  
-Yeah, yes, it did. It gave us a night of hallucinations, actually, but the next morning our fevers had gone down dramatically, and this was-it's being evidently used for influenza A. But without seeing us, and I don't know that there's that many antivirals out there, you know, antiviral drugs. I'm nervous talking to you because it's not just the fact that I'm nervous on the air; I'm nervous about the whole thing. Sure. and it-it cleared it out of our system really, really fast. But we were really sick.
+Yeah, yes, it did. It gave us a night of hallucinations, actually, but the next morning our fevers had gone down dramatically, and this was-it's being evidently used for influenza A. But without seeing us, and I don't know that there's that many antivirals out there, you know, antiviral drugs. I'm nervous talking to you because it's not just the fact that I'm nervous on the air; I'm nervous about the whole thing.
+
+[01:49:50] Art Bell:  
+Sure.
+
+[01:49:53] Caller 5 (Joy):  
+And it-it cleared it out of our system really, really fast. But we were really sick.
 
 [01:49:59] Art Bell:  
-Well, it bothers me that he would react just when you give him the symptoms and already know exactly what it was and know exactly what to prescribe. That-that's undoctor-like. Very. Usually, they won't do a thing without seeing you.
+Well, it bothers me that he would react just when you give him the symptoms and already know exactly what it was and know exactly what to prescribe. That-that's undoctor-like.
+
+[01:50:12] Caller 5 (Joy):  
+Very.
+
+[01:50:12] Art Bell:  
+Usually, they won't do a thing without seeing you.
 
 [01:50:14] Caller 5 (Joy):  
 Absolutely, and and that spooked me out too. And we had to have a friend go into the drugstore to pick up our prescriptions because we were so sick.
 
-[01:50:23] Unknown Speaker 4:  
-Wow,
+[01:50:23] Art Bell:  
+Wow.
 
 [01:50:24] Caller 5 (Joy):  
 We couldn't get out of bed. And ever since then, I've had pains throughout my legs, and I've had the same problem you had, are sneezing.
 
 [01:50:33] Art Bell:  
-Yeah,
+Yeah. Really?
 
 [01:50:33] Caller 5 (Joy):  
-Really. I've never been allergic before, and I just get these sneezing fits. And this is clear air here.
+I've never been allergic before, and I just get these sneezing fits. And this is clear air here.
 
 [01:50:38] Art Bell:  
-Yeah, I've never had an allergy in my life.
+Yeah, I've never had an allergy in my life. Never-
 
 [01:50:41] Caller 5 (Joy):  
-Never have I never
+Neither have I.
 
 [01:50:42] Art Bell:  
-Been bothered by allergies. And
+Never been bothered by allergies. And
 
 [01:50:43] Caller 5 (Joy):  
-I'm a smoker too. Yep,
+I'm a smoker too.
 
 [01:50:45] Art Bell:  
-Same here. I've just never been bothered with allergies, but I will go into it wakes me up in the middle of the night, and I'll go into these long sneezing fits, and then finally go in and clear out. You know, blow my nose like crazy, and then I can get back to sleep again.
+Yep, same here. I've just never been bothered with allergies, but I will go into it wakes me up in the middle of the night, and I'll go into these long sneezing fits, and then finally go in and clear out. You know, blow my nose like crazy, and then I can get back to sleep again.
 
 [01:51:00] Caller 5 (Joy):  
 Well, it hits me too that way, and it also hits me during the day. And the other thing I've run into is a problem with ever since then, you know, the leg pains, and that's something I was wondering if William Thomas had ever heard about.

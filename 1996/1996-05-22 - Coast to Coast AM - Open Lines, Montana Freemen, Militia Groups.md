@@ -2538,7 +2538,13 @@ Some of them, sir, were even relatives of people in there.
 Well, exactly. I mean, what what better jury are they going to get?
 
 [02:42:54] Art Bell:  
-And then I took another precaution before I took a position on this one way or the other. In my job, I can only do what I can do. I mean, I do a talk show, right? Of course. So for two solid days, I'm sure you heard it if you're a listener. I open the lines to Montana and specifically to that area, and I took calls, call after call after call after call. So the whole nation. could hear what the people in Montana.
+And then I took another precaution before I took a position on this one way or the other. In my job, I can only do what I can do. I mean, I do a talk show, right?
+
+[02:43:04] Caller 38 (Andrew):  
+Of course.
+
+[02:43:05] Art Bell:  
+So for two solid days, I'm sure you heard it if you're a listener. I open the lines to Montana and specifically to that area, and I took calls, call after call after call after call. So the whole nation. could hear what the people in Montana.
 
 [02:43:20] Caller 38 (Andrew):  
 Have you traveled much up there?

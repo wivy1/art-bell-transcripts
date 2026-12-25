@@ -506,7 +506,7 @@ They're lookers, authors, teachers, lecturers. Jamison Twins are truly Renaissan
 All right. By the way, for that young man who called me with the short wave sound prior to the top of this hour, I knew it was some sort of a digital mode, but I couldn't quite identify it. I said it sounded like a slow packet. What it actually was is CITOR, which is an error correcting data mode, used commercially, similar to ham radio's AMTOR. And as I suggested, when I heard it, it was slow. An AMTOR is slow. It's a very slow, but very sure error correcting, digital transmission. So that's what he was hearing. All right. Now, the Jamison twins. The Jamison twins, psychic twins. Ladies, welcome to the program.
 
 [00:49:23] Unknown Speaker 6:  
-Thank you, Mark.
+Thank you, Art.
 
 [00:49:26] Art Bell:  
 I guess that's what you've got to expect. Terry and Linda, is that correct?
@@ -2551,7 +2551,7 @@ Mm-hmm.
 [02:24:33] Caller 33 (Joe):  
 Anyways, and it just these things. Cause these groups kind of disguise themselves as just self-help seminar kind of things.
 
-[02:24:38] Unknown Speaker 67:  
+[02:24:38] Art Bell:  
 Mm-hmm.
 
 [02:24:39] Caller 33 (Joe):  
@@ -2581,8 +2581,8 @@ I would say it more accurately belongs in Current Affairs.
 [02:25:10] Caller 33 (Joe):  
 Yeah, and you know what? After the next time I checked, about three of the copies were gone.
 
-[02:25:15] Unknown Speaker 67:  
-Huh.
+[02:25:15] Art Bell:  
+Uh-huh.
 
 [02:25:15] Caller 33 (Joe):  
 We had only four copies.

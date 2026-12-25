@@ -785,10 +785,10 @@ For how long?
 About three years.
 
 [00:58:38] Art Bell:  
-Three years. So for three years, you were moving from place to place, evading the FBI. It
+Three years. So for three years, you were moving from place to place, evading the FBI.
 
 [00:58:44] Kevin Mitnick:  
-Wasn't so hard, you know. I was really good at creating new identity, so I was actually had you know good government identity. And my first identity was you know paying homage to Harry Houdini because my first cover identity was Eric Weiss, and that's Harry Houdini's real name. Of course, the FBI had no sense of humor, but I thought it was quite funny.
+It wasn't so hard, you know. I was really good at creating new identity, so I was actually had you know good government identity. And my first identity was you know paying homage to Harry Houdini because my first cover identity was Eric Weiss, and that's Harry Houdini's real name. Of course, the FBI had no sense of humor, but I thought it was quite funny.
 
 [00:59:03] Art Bell:  
 I'm sure you've learned by now, from donuts to whatever. The yeah, Harry Houdini.
@@ -833,13 +833,19 @@ So they were probably afraid you made them.
 Yeah, exactly.
 
 [01:04:21] Art Bell:  
-So they nabbed you. Yeah. This is the local sheriff.
+So they nabbed you.
+
+[01:04:23] Kevin Mitnick:  
+Yeah.
+
+[01:04:24] Art Bell:  
+This is the local sheriff?
 
 [01:04:26] Kevin Mitnick:  
-No, it was the
+No, it was the FBI.
 
 [01:04:27] Art Bell:  
-FBI. FBI. Okay. All right. You go to trial for what?
+FBI. Okay. All right. You go to trial for what?
 
 [01:04:31] Kevin Mitnick:  
 I didn't go to trial for anything.
@@ -914,13 +920,7 @@ No plan. No, not at all.
 All right. All right. So now you are up on current hacking.
 
 [01:08:21] Kevin Mitnick:  
-Yes.
-
-[01:08:22] Art Bell:  
-Do it
-
-[01:08:23] Kevin Mitnick:  
-Every day.
+Yes. Do it every day.
 
 [01:08:24] Art Bell:  
 This is pretty weird. I'm getting a weird thing. You're not sending this, are you? New video message received. Play at blah blah blah. Www dot blah blah decline. Weird.
@@ -932,19 +932,31 @@ I wouldn't click that.
 No, I didn't. I did. I didn't. Okay. So now you're up on the current sort of state of the world hacking wise, right?
 
 [01:08:45] Kevin Mitnick:  
-Yeah, pretty much. I mean, what we cover is mostly on the security testing side. All
+Yeah, pretty much. I mean, what we cover is mostly on the security testing side.
 
 [01:08:51] Art Bell:  
-Right. So let's talk about some current stuff. Like, for example, Sony. I mean, that was really really bad. What happened to Sony? And for that matter, the White House too. So, with regard to those two hacks, do you the government, of course, blame China? Maybe North Korea. Oh, North. I'm sorry, North Korea. That's right, because that stupid movie. You know, interview. Yeah, it was actually a semi funny movie.
+All right. So let's talk about some current stuff. Like, for example, Sony. I mean, that was really really bad. What happened to Sony? And for that matter, the White House too. So, with regard to those two hacks, do you the government, of course, blame China, maybe?
+
+[01:09:10] Kevin Mitnick:  
+No, North Korea.
+
+[01:09:11] Art Bell:  
+Oh, North. I'm sorry, North Korea. That's right, because that stupid movie. You know-
+
+[01:09:17] Kevin Mitnick:  
+Interview.
+
+[01:09:18] Art Bell:  
+Yeah, it was actually a semi funny movie.
 
 [01:09:22] Kevin Mitnick:  
-I enjoyed.
+I enjoyed it.
 
-[01:09:23] Art Bell:  
-I
+[01:09:22] Art Bell:  
+When I got to see it.
 
 [01:09:23] Kevin Mitnick:  
-Watched it on YouTube, but I kind of skeptical of whether it was really North Korea because I really believe that Sony, you know, they have so much internet, you know, properties, if you will, that it really wouldn't be that hard to hack into their network.
+I watched it on YouTube, but I kind of skeptical of whether it was really North Korea because I really believe that Sony, you know, they have so much internet, you know, properties, if you will, that it really wouldn't be that hard to hack into their network.
 
 [01:09:38] Art Bell:  
 Yeah, I think it was. I think it was China for the White House, right? That they blamed.
@@ -1049,10 +1061,10 @@ Welcome back, everybody. Kevin Mitnick is my guest. I'm Art Bell. We're talking 
 Not sure on that one. I never heard of that one.
 
 [01:17:04] Art Bell:  
-Okay. Get the right
+Okay.
 
 [01:17:05] Kevin Mitnick:  
-Program to keep playing DVDs.
+Get the right program to keep playing DVDs?
 
 [01:17:07] Art Bell:  
 Well, that's what he says. You know, I get messages on a computer as I do the show, and that's what he's saying.
@@ -1118,13 +1130,13 @@ I don't know.
 Yeah. Is it actually so serious, Kevin? That or is there a if you get hit with this ransomware thing, is there a way around it, or is it so tight you've got to actually pay?
 
 [01:20:45] Kevin Mitnick:  
-Well, you have to think about how do you get hit with this stuff, and usually the way you get hit with it is the bad guys are using you know typical social engineering, which is you know using spearfishing attacks or phishing attacks. So what they do is they trick you as the user into doing something like opening up a file that's sent in an email that contains the infection, or you know, clicking on a
+Well, you have to think about how do you get hit with this stuff, and usually the way you get hit with it is the bad guys are using you know typical social engineering, which is you know using spearfishing attacks or phishing attacks. So what they do is they trick you as the user into doing something like opening up a file that's sent in an email that contains the infection, or you know, clicking on a hyperlink.
 
 [01:21:09] Art Bell:  
-Hyperlink. Okay, I get all.
+Okay, I get all that.
 
 [01:21:11] Kevin Mitnick:  
-People that do this, they're not going to get infected.
+If people don't do this, they're not going to get infected.
 
 [01:21:13] Art Bell:  
 Yeah, I get all that. My question was, if you are infected with this and they want money, is there a way to get around it and get your system back, or do you have to pay?
@@ -1235,10 +1247,16 @@ Well, maybe, but you know, you start hearing about some of the incredible hacks.
 OPM. You're talking about the Office of Professional Management.
 
 [01:27:52] Art Bell:  
-Yeah, how many was it? Millions, right? It
+Yeah, how many was it? Millions, right?
 
 [01:27:54] Kevin Mitnick:  
-Was millions. But not only that, what the attackers were able to get in this allegedly China was access to you know people's tops. You know, when people go for a secret clearance, right, they get all their psych backgrounds, their family backgrounds. Yeah, yeah. Now, so the social security number is you know really easy to get. You know, I can look up anyone's social security number in 60 seconds on the internet. But the attack on OPM was much, much more, much more personal data that that was compromised and actually could be leveraged by a foreign national.
+It was millions. But not only that, what the attackers were able to get in this allegedly China was access to you know people's tops. You know, when people go for a secret clearance, right, they get all their psych backgrounds, their family backgrounds.
+
+[01:28:10] Art Bell:  
+Yeah, yeah.
+
+[01:28:10] Kevin Mitnick:  
+Now, so the social security number is you know really easy to get. You know, I can look up anyone's social security number in 60 seconds on the internet. But the attack on OPM was much, much more, much more personal data that that was compromised and actually could be leveraged by a foreign national.
 
 [01:28:30] Art Bell:  
 Okay, let's talk about people's privacy. I mean, the privacy of the people listening to this show right now. If you really, really need privacy, is PGP any good? And that PGP, of course, means pretty good privacy. Now, that was written and was said to be unbreakable. I'm sure. Well, I'm not sure. Is that now still true or not true?
@@ -1256,10 +1274,10 @@ I don't know of any known attacks on that the NSA is using, at least according t
 Really?
 
 [01:30:14] Kevin Mitnick:  
-Yeah. I mean, yeah. I don't know. In fact, just the opposite. I mean, some documents that Snowden released. I remember there were some communications between GCHQ and NSA that they couldn't decrypt information that was protected using PGP. By the
+Yeah. I mean, yeah. I don't know. In fact, just the opposite. I mean, some documents that Snowden released. I remember there were some communications between GCHQ and NSA that they couldn't decrypt information that was protected using PGP.
 
 [01:30:29] Art Bell:  
-Way, how did you like the way Snowden addressed the NSA by saying, "Can you hear me now?" On Twitter?
+By the way, how did you like the way Snowden addressed the NSA by saying, "Can you hear me now?" On Twitter?
 
 [01:30:36] Kevin Mitnick:  
 I thought it was great, and I think it's fantastic. It's like the only person he follows on Twitter is the NSA, so that's kind of like an in your face type of
@@ -1361,10 +1379,10 @@ Okay.
 Because working in the IT industry, there's always you always need to have logs when you're troubleshooting problems. And I can't imagine that these big name VPN providers actually really turn it off. So yeah, you know, again, you know, to really get a good level of privacy, you might think about well, getting a burner device, you know, like a cell phone or a burner wireless access point, and then not using that near your normal home or work if you really want to maintain your anonymity. But then, how do you go about buying it? Do you walk into Verizon or T-Mobile and go buy that device? No, because you're on camera.
 
 [01:38:38] Art Bell:  
-You
+Mm.
 
 [01:38:38] Kevin Mitnick:  
-Know, you go into you have to actually think about every step of the way. Do you use Uber to go over to Walmart to buy it? No, because you know your Uber, you know your movements are tracked. Do you use a rental car? No, because they have GPS. So you have to really think about how are you getting the device you're using? Is it a truly a safe way of obtaining it? Like, or is it really traceable? And then, where do you actually use that device? I'm talking about a device to connect to the internet, like a you know a prepaid wireless phone or prepaid you know hotspot. You know, how do you acquire it, and where do you use it from? And then, how do you use it? Do you access like if you're doing stuff you want to maintain your anonymity? Are you crossing that with your the stuff that you're doing in real life, like checking your email, checking your Twitter account, going onto Facebook? And there's so many ways people can make a mistake and get caught up, and you know, and their real identity be ident, you know, their really their real identity be exposed.
+You know, you go into you have to actually think about every step of the way. Do you use Uber to go over to Walmart to buy it? No, because you know your Uber, you know your movements are tracked. Do you use a rental car? No, because they have GPS. So you have to really think about how are you getting the device you're using? Is it a truly a safe way of obtaining it? Like, or is it really traceable? And then, where do you actually use that device? I'm talking about a device to connect to the internet, like a you know a prepaid wireless phone or prepaid you know hotspot. You know, how do you acquire it, and where do you use it from? And then, how do you use it? Do you access like if you're doing stuff you want to maintain your anonymity? Are you crossing that with your the stuff that you're doing in real life, like checking your email, checking your Twitter account, going onto Facebook? And there's so many ways people can make a mistake and get caught up, and you know, and their real identity be ident, you know, their really their real identity be exposed.
 
 [01:39:33] Art Bell:  
 All right, very quickly. Your favorite operating system? Would you prefer Mac, Linux, or Windows?
@@ -1388,13 +1406,19 @@ Yeah, I do.
 Yeah, me too.
 
 [01:40:09] Kevin Mitnick:  
-I prefer iOS. Why do you? They're actually more secure than you know Androids. You're hearing about vulnerabilities identified in Android all the time. Now, then again, you hear about jailbreaks. You know, jailbreaks that are identified in iOS. So both operating systems you know have their share of security vulnerabilities, but I do like the iOS model better.
+I prefer iOS.
+
+[01:40:11] Art Bell:  
+Why do you?
+
+[01:40:11] Kevin Mitnick:  
+They're actually more secure than you know Androids. You're hearing about vulnerabilities identified in Android all the time. Now, then again, you hear about jailbreaks. You know, jailbreaks that are identified in iOS. So both operating systems you know have their share of security vulnerabilities, but I do like the iOS model better.
 
 [01:40:28] Art Bell:  
-All right, like for
+All right.
 
 [01:40:29] Kevin Mitnick:  
-Example, if I'm installing an app,
+Like for example, if I'm installing an app,
 
 [01:40:30] Art Bell:  
 Yes,
@@ -1403,10 +1427,10 @@ Yes,
 Right, and an Android will ask you know, do you want to give this app all these permissions? And once you do it, never asks you again.
 
 [01:40:38] Art Bell:  
-When
+Right.
 
 [01:40:38] Kevin Mitnick:  
-You do that with an iPhone or an iPad, every time you're doing that function, like it wants your location, it's going to ask for your permission every time.
+When you do that with an iPhone or an iPad, every time you're doing that function, like it wants your location, it's going to ask for your permission every time.
 
 [01:40:47] Art Bell:  
 Now, Android is running some sort of anti Apple ads, showing that Apple Pay seems not to work. You know, the person is swiping around and they can't get it to work, whereas Android just pays it off, boom, like that. Are you a fan? Number one of these pay systems? Are they fairly secure? More secure than you know a credit card, for example. And number two, is it really true that Apple's Pay system is having a problem.
@@ -1499,10 +1523,10 @@ Thank you.
 I wanted to ask Kevin one or two quick questions. I have a bit of a background in computers, mainly due to my father. He got MCSE certified in the early nineties, Cisco certification, and all that. And I kind of kick him in the butt now and again for not getting me more into it, because I'm on my computer more or less far more than I should be. I have a typing WPM of like 120 words a minute plus, and I've always wanted to know where I can start amateurly without spending ten, fifteen, twenty thousand dollars a year on a university degree. Where are you grabbing your network security guys, your server security guys? How can somebody who has the drive, has the will, and wants to get into this sort of thing, where do they start?
 
 [01:47:41] Kevin Mitnick:  
-Well, you know what we actually look for is when you know people are in you know in are interested in working with security is what's their experience like? For example, as a developer, like if we're looking for somebody that's going to assess the security of web applications, what's their development experience and what technologies you know . Dot NET, Java, you know what background do they have in systems and network administration and working you know as a DBA, actually working as a full time job, but actually have knowledge in these areas of you know how things work and then looking to you know there's a lot of you know universities that offer security degrees. I know you already said you're not interested in going the university route. You know I'm kind of self taught myself. You know from you know being a hacker back in the day, but there's lots of you know good resources out there on the internet. You might want to look at. There's a lot of you know I remember there was some best selling book on beginning penetration testing on Amazon. I didn't actually look at the book myself, but actually looked at the reviews and the reviews were pretty high. You might want to consider looking at that and downloading tools like Metasploit. Metasploit is a very very common penetration testing you know framework, if you will, and becoming familiar with a lot of the tools like Metasploit and Nmap and kind of you know going around to different you know sites on the internet and learning a lot about you know security and looking at you know what tools and what techniques and processes you go through to actually you know test security controls on various operating systems, devices, and so on and so
+Well, you know what we actually look for is when you know people are in you know in are interested in working with security is what's their experience like? For example, as a developer, like if we're looking for somebody that's going to assess the security of web applications, what's their development experience and what technologies you know . Dot NET, Java, you know what background do they have in systems and network administration and working you know as a DBA, actually working as a full time job, but actually have knowledge in these areas of you know how things work and then looking to you know there's a lot of you know universities that offer security degrees. I know you already said you're not interested in going the university route. You know I'm kind of self taught myself. You know from you know being a hacker back in the day, but there's lots of you know good resources out there on the internet. You might want to look at. There's a lot of you know I remember there was some best selling book on beginning penetration testing on Amazon. I didn't actually look at the book myself, but actually looked at the reviews and the reviews were pretty high. You might want to consider looking at that and downloading tools like Metasploit. Metasploit is a very very common penetration testing you know framework, if you will, and becoming familiar with a lot of the tools like Metasploit and Nmap and kind of you know going around to different you know sites on the internet and learning a lot about you know security and looking at you know what tools and what techniques and processes you go through to actually you know test security controls on various operating systems, devices, and so on and so forth.
 
 [01:49:20] Art Bell:  
-Forth. Either all of that, caller, or if you want to impress Kevin, spend a year in your bathroom without coming out.
+Either all of that, caller, or if you want to impress Kevin, spend a year in your bathroom without coming out.
 
 [01:49:28] Caller 1:  
 All right. Well, fair enough. One other quick question, if I may, do you happen to have any of this sort of information, these recommendations, listed anywhere online, or would it be all right if I went through your company and sent an email asking for such recommendations? That'd be really appreciated.
@@ -1583,16 +1607,22 @@ Is it all right if I ask one more question?
 Yes.
 
 [01:54:54] Caller 3 (Carly):  
-Okay. I was wondering, for your actual security system of choice, why you prefer that one the most out of all the other ones, like Linux and all the popular ones, obviously. Wait,
+Okay. I was wondering, for your actual security system of choice, why you prefer that one the most out of all the other ones, like Linux and all the popular ones, obviously.
 
 [01:55:05] Kevin Mitnick:  
-Wait. Why do I prefer what now? What? What security? I never said I preferred any security system of choice. Are you talking the operating
+Wait, wait. Why do I prefer what now? What? What security? I never said I preferred any security system of choice.
 
-[01:55:12] Caller 3 (Carly):  
-System?
+[01:55:11] Art Bell:  
+No.
 
-[01:55:12] Kevin Mitnick:  
-Yes. Oh, I said VMS because that yeah that was my favorite system to hack back in the day, so it was kind of a joke.
+[01:55:11] Kevin Mitnick:  
+Are you talking the operating system?
+
+[01:55:12] Art Bell:  
+Yes.
+
+[01:55:13] Kevin Mitnick:  
+Oh, I said VMS because that yeah that was my favorite system to hack back in the day, so it was kind of a joke.
 
 [01:55:19] Caller 3 (Carly):  
 I was like, okay. All right, and I, you mentioned PGP as being a secure way of actually communicating, and I was just curious as to why. Because in my like one-on-one classes, they were mentioning that was already hackable back in two thousand five.

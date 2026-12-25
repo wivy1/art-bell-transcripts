@@ -41,10 +41,10 @@ Yes. We'll play a couple very interesting cuts that came in this morning. But wh
 Okay, this is the gentleman that we are going to call Joe, who works for is an FAA air traffic controller, correct?
 
 [00:09:19] Peter Davenport:  
-He prefers the covert name Joe tonight. Air traffic controller, let me play the radio reports that came in from two airliners on the morning of the 26th of October. Not a particularly good cut. It's typical radio communication with airliners, but I think it's. I think
+He prefers the covert name Joe tonight. Air traffic controller, let me play the radio reports that came in from two airliners on the morning of the 26th of October. Not a particularly good cut. It's typical radio communication with airliners, but I think it's...
 
 [00:09:37] Art Bell:  
-Everybody will understand that. But understand, this is folks over the Dallas-Fort Worth area, and so I would take it that Dallas Fort Worth has a control area, a specific control area like most major airports have.
+I think everybody will understand that. But understand, this is folks over the Dallas-Fort Worth area, and so I would take it that Dallas Fort Worth has a control area, a specific control area like most major airports have.
 
 [00:09:55] Peter Davenport:  
 They have a center, and this is what was reported to them on the morning of the 26th of October. Here we go. All right.
@@ -56,7 +56,19 @@ We've got a series of three very bright lights. It appeared at our 11 o'clock, a
 They have some corroboration now.
 
 [00:12:48] Art Bell:  
-Oh boy! Oh, that was very clear. Yeah. You had to listen carefully, but not that carefully. Yep. Peter, that was very clear.
+Oh boy! Oh, that was very clear.
+
+[00:12:52] Peter Davenport:  
+Yeah.
+
+[00:12:52] Art Bell:  
+You had to listen carefully, but not that carefully.
+
+[00:12:55] Peter Davenport:  
+Yep.
+
+[00:12:55] Art Bell:  
+Peter, that was very clear.
 
 [00:12:56] Peter Davenport:  
 Good.
@@ -68,7 +80,10 @@ So that right at the end, that was the second aircraft, but he didn't sound like
 Well,
 
 [00:13:04] Art Bell:  
-We saw him too. We saw him too. Yeah.
+We saw him too. We saw him too.
+
+[00:13:06] Peter Davenport:  
+Yeah.
 
 [00:13:07] Peter Davenport:  
 But I'm sure that first gentleman, whose voice we're going to hear here in a few minutes after the bottom of the hour, was pleased to hear that somebody else had seen those things in his airspace. But what I would like to do is go to our special guest tonight, Joe, the FAA air traffic controller who was standing in Fort Worth Center when all of this took place. And why don't we listen to what he has to report? He heard that morning.

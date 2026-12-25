@@ -533,7 +533,13 @@ In a sense, we have.
 And the American people are not. You know, if you could conserve your way into prosperity, Bangladesh would be the richest nation on earth. Mm-hmm.
 
 [00:48:13] Art Bell:  
-Let's take a few phone calls and let the audience ask you some questions. Are you up for that? Sure. All right, good. Everybody out there should know the numbers. Here we go on the wild card line. You're on the air with Dr. Pournelle. Hi.
+Let's take a few phone calls and let the audience ask you some questions. Are you up for that?
+
+[00:48:19] Jerry Pournelle:  
+Sure.
+
+[00:48:20] Art Bell:  
+All right, good. Everybody out there should know the numbers. Here we go on the wild card line. You're on the air with Dr. Pournelle. Hi.
 
 [00:48:27] Caller 1:  
 Hi there, Art. It's good to finally talk to you.
@@ -2036,7 +2042,13 @@ I've got a. I got two observations. Well, one observation is, you got speech pat
 I've been told that.
 
 [01:58:50] Caller 23:  
-And a question or a request. Did you ever think about having a Roy Masters on? Sure. When you have, really.
+And a question or a request. Did you ever think about having a Roy Masters on?
+
+[01:58:56] Art Bell:  
+Sure.
+
+[01:58:58] Caller 23:  
+When you have, really.
 
 [01:58:59] Art Bell:  
 I've interviewed him in years past, of course.
@@ -2558,7 +2570,19 @@ Hi, Art. This is Robert in Everett.
 Robert in Everett, yes.
 
 [02:30:47] Caller 35 (Robert):  
-Listen, back about 1994, when you used to have your show out of Vegas, right? Yes. Okay, you had Al Bielek on. Yes. And he talked about an experiment and sex in space. Do you remember that?
+Listen, back about 1994, when you used to have your show out of Vegas, right?
+
+[02:30:53] Art Bell:  
+Yes.
+
+[02:30:54] Caller 35 (Robert):  
+Okay, you had Al Bielek on.
+
+[02:30:55] Art Bell:  
+Yes.
+
+[02:30:56] Caller 35 (Robert):  
+And he talked about an experiment and sex in space. Do you remember that?
 
 [02:31:01] Art Bell:  
 An experiment where?

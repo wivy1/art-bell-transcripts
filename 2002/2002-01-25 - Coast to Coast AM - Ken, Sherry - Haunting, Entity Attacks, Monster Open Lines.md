@@ -1343,7 +1343,13 @@ Thanks, Art.
 Yeah, take care. Figures, his soul could go either way, but comforted by the fact that the guy in white came second, not first. Five little guys in black, looking around your apartment. First staring at you, and then obviously ransacking or looking around your apartment. West of the Rockies, you are on the air. Hello.
 
 [01:14:33] Caller 2 (Chuck):  
-Hello, Art. Hello. Yeah, this is Chuck in Fairbanks, Alaska.
+Hello, Art.
+
+[01:14:34] Art Bell:  
+Hello.
+
+[01:14:35] Caller 2 (Chuck):  
+Yeah, this is Chuck in Fairbanks, Alaska.
 
 [01:14:37] Art Bell:  
 Hi, Chuck.
@@ -2322,7 +2328,13 @@ No, but I had other phenomenon happen in the same house to where it just we we e
 Uh huh. Well, it did it for me. Thank you very much. I can only imagine. Of course, everything I own has antennas growing from it, you know my house, my all my cars and the RV. Oh, the RV has a lot of antennas growing from it. And if anything were crunching on my roof, I would react exactly as he did. Maybe. Wildcard line, you're on the air. Hello.
 
 [02:00:17] Caller 10 (David):  
-Hello, Art. Yes, sir. This is David, WGE thirteen sixty, Green Bay. Yes, sir. Last night I heard you talking about the Mothman, and I heard you make mention of a bat showing up on your porch after your father's passing.
+Hello, Art. Yes, sir. This is David, WGE thirteen sixty, Green Bay.
+
+[02:00:21] Art Bell:  
+Yes, sir.
+
+[02:00:23] Caller 10 (David):  
+Last night I heard you talking about the Mothman, and I heard you make mention of a bat showing up on your porch after your father's passing.
 
 [02:00:34] Art Bell:  
 It certainly did happen. Yes.

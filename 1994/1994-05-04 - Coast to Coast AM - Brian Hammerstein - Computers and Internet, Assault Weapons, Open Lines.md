@@ -226,7 +226,13 @@ Certainly they will be able to mimic a great deal of human behavior, and as they
 All right. Let's take some calls. Every line's lit up, so there's some computer people out there. I think Brian, on our wild card line, you're on the air with Brian Hammerstein. Hi. Hello there. No, you're not. Not on that line. On the first time caller line, you're on the air. Good morning.
 
 [00:25:23] Caller 1:  
-Good morning, Art. Hi. I'm from Wichita.
+Good morning, Art.
+
+[00:25:24] Art Bell:  
+Hi.
+
+[00:25:25] Caller 1:  
+I'm from Wichita.
 
 [00:25:26] Art Bell:  
 Wichita, Kansas.

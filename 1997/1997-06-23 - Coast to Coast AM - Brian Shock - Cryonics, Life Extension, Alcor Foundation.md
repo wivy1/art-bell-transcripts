@@ -1970,10 +1970,10 @@ and that is what they're serving,
 right? But you know, if science develops a way to bring back the dead, I doubt if counseling is what's going to be offered. I mean, to me, it's kind of a Frankenstein thing.
 
 [02:41:08] Art Bell:  
-Well, if that's what you get, is a Frankenstein kind of creature. But if, on the other hand, you get somebody revived and they are as they were, then there has been a personal service provided, and that's what this organization
+Well, if that's what you get, is a Frankenstein kind of creature. But if, on the other hand, you get somebody revived and they are as they were, then there has been a personal service provided, and that's what this organization does.
 
 [02:41:25] Caller 20 (Chris):  
-does. The point isn't really them coming back as they were, but where the world and society is going to be when when they are brought back, if and when they are brought back. That's what I'm saying.
+Yeah, but the point isn't really them coming back as they were, but where the world and society is going to be when when they are brought back, if and when they are brought back. That's what I'm saying.
 
 [02:41:38] Art Bell:  
 Sure, you're asking a larger question, and I'm not sure that any of us have the answer for that. He said there would be.
@@ -1985,10 +1985,10 @@ Well, like, what good would a contract do with people that probably won't even e
 Well, from the from the from the dead person's point of view, the fulfillment of the contract.
 
 [02:42:05] Caller 20 (Chris):  
-Well, I
+Well, I-
 
 [02:42:05] Art Bell:  
-mean, we're not talking about the larger societal question here. We're talking about a contract between an individual and an organization like Alcor for an individual purpose.
+I mean, we're not talking about the larger societal question here. We're talking about a contract between an individual and an organization like Alcor for an individual purpose.
 
 [02:42:17] Caller 20 (Chris):  
 And what's the point?

@@ -1939,7 +1939,7 @@ That's much better. Thank you.
 [01:12:53] Caller 26:  
 Okay. Anyway, I was working at a nursing home at that time.
 
-[01:12:57] Unknown Speaker 1:  
+[01:12:57] Art Bell:  
 Huh.
 
 [01:12:58] Caller 26:  
@@ -4004,7 +4004,7 @@ All right. Okay, I'll keep trying.
 [02:41:02] Art Bell:  
 All right. Thanks. See you later.
 
-[02:41:06] Unknown Speaker 2:  
+[02:41:06] Unknown Speaker 1:  
 Art Bell.
 
 [02:41:10] Art Bell:  

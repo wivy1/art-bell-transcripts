@@ -2635,7 +2635,7 @@ Because, in my opinion, they're just terrorists.
 All right. Well, thanks. I, I, that plays right into the hands. See, all we need is a bunch of tanks to show up and military and flatten the places. He said, and that is going to be the beginning of a civil war, and that's exactly what they're concerned with, and I don't blame them. What to do? Oh, what to do with the Freemen? It's got to be handled, and soon, or the wrong message is going to go out to those who would copy what the Freemen are doing, but it can't be a military kind of assault, or it's just going to feed the people that are ready to start, you know what, anyway. So I'm glad I'm not the person making that decision. East of the Rockies, you're on the air. Good morning.
 
 [02:40:11] Caller 43 (God):  
-Good morning, Ark. This is this is God, and I've got a little message for you. Because I'm God, I ask you to help me with the Freemen problem. Just a second, we turn the radio down.
+Good morning, Art. This is this is God, and I've got a little message for you. Because I'm God, I ask you to help me with the Freemen problem. Just a second, we turn the radio down.
 
 [02:40:27] Art Bell:  
 See, even God doesn't turn down his radio.

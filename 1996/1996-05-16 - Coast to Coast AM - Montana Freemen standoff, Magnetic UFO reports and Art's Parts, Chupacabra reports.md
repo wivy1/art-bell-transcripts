@@ -370,7 +370,13 @@ Yeah. How are you?
 I am okay.
 
 [00:36:59] Caller 8 (Todd):  
-Okay. What do you think about the? Well, what I was going to ask you about it is, do you think that these militias are are as behind these freemen as they let on to be? No. I mean, we got militias all around here and everywhere else.
+Okay. What do you think about the? Well, what I was going to ask you about it is, do you think that these militias are are as behind these freemen as they let on to be?
+
+[00:37:16] Art Bell:  
+No.
+
+[00:37:16] Caller 8 (Todd):  
+I mean, we got militias all around here and everywhere else.
 
 [00:37:20] Art Bell:  
 Yeah. No, I don't. I think there are some fringe groups that are supporting the the freemen, but that by and large, most mainstream militias are hanging back. Do not support. Nor do they say they're going to come rushing in if something begins to occur. However, if enough fringe groups were to become involved in a confrontation, and it spread, then some of the mainstream militias would begin to move, and then you'd have, then you'd have a war. Does that answer your question?
@@ -2063,7 +2069,13 @@ Now, now, wait a minute now.
 Yeah.
 
 [02:29:52] Art Bell:  
-What? I would ask you about both, but let us begin with the most intriguing. You remember prior to being in the womb? Right. What are your memories of that?
+What? I would ask you about both, but let us begin with the most intriguing. You remember prior to being in the womb?
+
+[02:30:00] Caller 38 (Sierra):  
+Right.
+
+[02:30:00] Art Bell:  
+What are your memories of that?
 
 [02:30:02] Caller 38 (Sierra):  
 I was—I can't tell you. It was dark where I was at. I was in a tall. It looked to me like a building. Okay, it was narrow at the base and it went very high up. And the top, it was oh, I don't want to make it sound like a fine saucer, but it was that type of shape with windows all the way around. And when you looked down outside the windows, there was lights everywhere. It was just beautiful.

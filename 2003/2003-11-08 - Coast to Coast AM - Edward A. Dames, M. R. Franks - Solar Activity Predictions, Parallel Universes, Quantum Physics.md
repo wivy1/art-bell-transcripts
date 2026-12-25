@@ -1622,10 +1622,22 @@ Well, you explained it as simply a lack of good, not as
 It certainly is. It certainly is, and that can take on a force of its own.
 
 [02:21:04] Art Bell:  
-Okay. A wildcard line. You're on the air with Professor Franks. Hello. Hello. Hello. Hello. Yes, it's you. Hi.
+Okay. A wildcard line. You're on the air with Professor Franks. Hello. Hello.
+
+[02:21:11] Caller 3:  
+Hello.
+
+[02:21:12] Art Bell:  
+Hello. Yes, it's you.
+
+[02:21:14] Caller 3:  
+Hi.
+
+[02:21:15] Art Bell:  
+Hi.
 
 [02:21:15] Caller 3:  
-Hi. Okay. I think it's a classic instruction to students seeking enlightenment is to live in the moment. And as you were describing the parallel universes, in your theory, it made me think of a non-linear arrangement of infinite nows. So I guess my question is, how is past, present, and future explained in your theory?
+Okay. I think it's a classic instruction to students seeking enlightenment is to live in the moment. And as you were describing the parallel universes, in your theory, it made me think of a non-linear arrangement of infinite nows. So I guess my question is, how is past, present, and future explained in your theory?
 
 [02:21:42] M. R. Franks:  
 All right. That is a very good question. Even conventional parallel universe theory accepts that time is but an illusion of consciousness. Even the Deutsch Everett interpretations, the original theories of parallel universe, accept that. If you've got a series of static universes that are like footage in a motion picture film, only instead of going in just one line, it's arranged in a structure or lattice such that consciousness can move about within this lattice. It might be useful to think of hexagonal tiles on a floor, or it might be useful to think of a box full of cubes stacked together.

@@ -102,11 +102,8 @@ Yeah, yeah. Well, that would sure get your attention.
 [00:06:17] Steven Gibbs:  
 That would sure get your attention. Made my skin crawl.
 
-[00:06:19] Unknown Speaker 1:  
-Yeah.
-
-[00:06:20] Art Bell:  
-So that- yeah, I can see how that would get you interested in time travel. Let's be clear here to the folks. There are a lot of people talk about time travel, and they talk about time travel in the mind.
+[00:06:19] Art Bell:  
+Yeah. So that- yeah, I can see how that would get you interested in time travel. Let's be clear here to the folks. There are a lot of people talk about time travel, and they talk about time travel in the mind.
 
 [00:06:35] Steven Gibbs:  
 Yeah.
@@ -712,7 +709,7 @@ He- yeah, this guy had bought a unit from me back in, I think it was '92 or '93,
 [00:35:23] Art Bell:  
 All right. Well, all right. Look, we will get to that. We're at the top of the hour. Relax. You've got several minutes. Grab a cup of coffee. We'll come back and continue with this time travel. This is a man who manufactures, has built, and now manufactures time machines, real physical time machines. His name is Steven Gibbs. I'm Art Bell, and this is CBC.
 
-[00:35:56] Unknown Speaker 2 (recording):  
+[00:35:56] Unknown Speaker 1 (recording):  
 This is the CBC Radio Network.
 
 [00:35:59] Art Bell:  
@@ -1442,16 +1439,16 @@ In case I get a lot of orders.
 [01:12:37] Art Bell:  
 Yeah. Oh, I understand. Well, you know, if you've only got three in stock now- all right, all right. Hold on, Steven. Hold on, and just get your address in mind. We'll do that when we come back and take phone calls. This is the American CBC Network.
 
-[01:13:02] Unknown Speaker 3:  
+[01:13:02] Unknown Speaker 2:  
 The senior Democrat on the House Ethics Committee has turned over a tape of a controversial phone call made by House Speaker Newt Gingrich. A Florida couple says they made the tape and passed it on to Representative Jim McDermott. He's declined to comment on the matter, but Republicans aren't being so bashful.
 
 [01:13:19] Bill Paxon (recording):  
 This is a crime. Forty million Americans rely on the cellular phone every day for business or personal affairs. We just can't have citizens or members of our government abusing that process.
 
-[01:13:30] Unknown Speaker 3:  
+[01:13:30] Unknown Speaker 2:  
 That's New York Republican Bill Paxon. Others are calling for McDermott's resignation.
 
-[01:13:33] Unknown Speaker 2 (recording):  
+[01:13:33] Unknown Speaker 1 (recording):  
 This is the CBC Radio Network.
 
 [01:13:39] Art Bell:  
@@ -2058,7 +2055,7 @@ Given an opportunity, caller, would you travel, and if so, where?
 [01:38:43] Caller 6 (Dave):  
 Ah, you know, I would like to travel. I believe that everything- I've done some theological studies, and I do believe that the Earth is changing. I believe that if you did go to the future where they- where- no, even the remote viewers haven't been able to see anything,
 
-[01:39:01] Unknown Speaker 4:  
+[01:39:01] Art Bell:  
 Yep.
 
 [01:39:02] Caller 6 (Dave):  
@@ -2277,7 +2274,7 @@ Sure. Sounds great.
 [01:48:38] Art Bell:  
 All right, Steven Gibbs. Thank you, and good night. This is CBC.
 
-[01:48:44] Unknown Speaker 2 (recording):  
+[01:48:44] Unknown Speaker 1 (recording):  
 The CBC Radio Network.
 
 [01:48:47] Art Bell:  
@@ -2749,13 +2746,13 @@ Yeah, but I think he's a fascinating guy, and I hope you agree.
 [02:27:42] Art Bell:  
 All right. Well, you know me. I'll- hey, I'll interview anybody who's interested, one way or the other. Anybody. I mean, why limit our universe, huh? It's strange out there, and strange is fun, and that's me. I'm Art Bell, and this is the American CBC Network.
 
-[02:28:05] Unknown Speaker 5:  
+[02:28:05] Unknown Speaker 3:  
 The Food and Drug Administration wants to take the popular allergy medicine Seldane off the market because of its potentially deadly side effects. Seldane can cause problems with liver disease or cause problems with patients taking certain antifungal agents or antibiotics. FDA spokesman Dr. Robert Temple says a new drug called Allegra provides all of the benefits of Seldane but without any of the risk when mixed with other medications.
 
 [02:28:30] Dr. Robert Temple (recording):  
 The question no longer became, should Seldane be available along with Claritin and along with the others? It's, should you continue to market Seldane when you can get 100% of the benefit from taking its active metabolite and reduce the risk to zero?
 
-[02:28:48] Unknown Speaker 2 (recording):  
+[02:28:48] Unknown Speaker 1 (recording):  
 This is the CBC Radio Network.
 
 [02:28:51] Art Bell:  
@@ -3540,7 +3537,7 @@ What does it do?
 [02:52:55] Caller 30:  
 It makes me want to go get $360, jump in the car, and drive to Nebraska tomorrow.
 
-[02:53:00] Unknown Speaker 6:  
+[02:53:00] Art Bell:  
 Ah.
 
 [02:53:00] Caller 30:  

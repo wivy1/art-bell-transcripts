@@ -917,7 +917,13 @@ All right. Welcome to the program, Cougar.
 Thank you. Glad to be here.
 
 [01:08:30] Art Bell:  
-Happy to have you. You're 50 now, right? Yes. Usually, I guess the best thing to do is to just. You had two other. You had two initial NDEs. Most people don't have one, Cougar, much less three.
+Happy to have you. You're 50 now, right?
+
+[01:08:34] Robert Cougar:  
+Yes.
+
+[01:08:36] Art Bell:  
+Usually, I guess the best thing to do is to just. You had two other. You had two initial NDEs. Most people don't have one, Cougar, much less three.
 
 [01:08:47] Robert Cougar:  
 Right.

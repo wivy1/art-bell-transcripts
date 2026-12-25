@@ -177,7 +177,7 @@ Does everybody listen to Art Bell? Well, maybe if you're making a bad calculatio
 [00:07:53] Caller 1 (Jimmy Joe):  
 I don't know what he's going to do here. He's rocking his wings at me right now. Just he's rocking his wings and he's cutting in front of me. And you know, just oh, don't cut from me now, because if he cuts that close, stay off. Stay off. He get his vortex from his engine. I'm cutting with the engine. Well, just like twin tornadoes, If he gets too close, stay off, boy. Hold on here. I'm getting down on the deck. I'm going in. I'm getting down here. He ain't gonna get me. My bad, damn veterans. Ain't gonna get me there. They didn't get you up there. They're not going to get you up here now. Looks like some kind of rail gun coming up out of that elevator, that flat area over there, that the doors opened up. It's got some kind of a weird-looking barrel on it with a light. And oh hell, they're doing something. They're shooting at me now. Oh God. No, baby, I'm going in. I think I'm going in.
 
-[00:08:52] Unknown Speaker 1:  
+[00:08:58] Art Bell:  
 Huh.
 
 [00:09:04] Art Bell:  

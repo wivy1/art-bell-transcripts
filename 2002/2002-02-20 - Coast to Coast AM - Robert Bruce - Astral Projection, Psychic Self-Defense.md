@@ -173,13 +173,25 @@ Well, last year they found one of the cores from a nuclear bomb that they hadn't
 I don't know, and I just, I'm. I appreciate your call, sir. I don't know. That's a big horror to think about. Hey, Fred, one of them's gone. How big? That's one of the big hundred kilotons. One of the really dirty ones, too. I don't know how you lose one of those. Anyway, I'm glad it's found. West of the Rockies, you're on the air. Hello.
 
 [00:28:14] Caller 3:  
-Art. Yes. Yes, you got a suitcase. Do I have a suitcase? Yo, at least-
+Art.
+
+[00:28:15] Art Bell:  
+Yes.
+
+[00:28:15] Caller 3:  
+Yes, you got a suitcase?
+
+[00:28:17] Art Bell:  
+Do I have a suitcase?
+
+[00:28:19] Caller 3:  
+Yo.
 
 [00:28:20] Art Bell:  
-Yes. Yeah.
+At least, yes.
 
 [00:28:20] Caller 3:  
-Well, Yucca Mountain. I'm not a constituent either. I'm in San Diego, California.
+Yeah, well, Yucca Mountain. I'm not a constituent either. I'm in San Diego, California.
 
 [00:28:26] Art Bell:  
 Ah, yes.

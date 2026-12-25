@@ -700,7 +700,7 @@ Yeah. If you weren't rude, I wouldn't listen to you.
 Get off my radio station. Okay. Goodbye. Sort of. Yeah, I picture her right. Mad, mad Maxine. Well, I can't give her another name. She's already ten. East of the Rockies, you're on the air. Hello.
 
 [00:42:16] Caller 10 (Steve):  
-Hi, Arch. Steve from South Dakota.
+Hi, Art. Steve from South Dakota.
 
 [00:42:17] Art Bell:  
 Hi, Steve.

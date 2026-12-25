@@ -1069,7 +1069,13 @@ Well, I'd make sure he got caught.
 Uh huh. All right. Well, we've got a bunch of people over there working really hard on that right now. Quite a bit of speculation that he might be dead. They were saying he needed dialysis. Now, he might have a complete dialysis setup in a big cave somewhere. You can certainly imagine Bin Laden, with all his money, would have a dialysis machine at his beck and call, wouldn't you? And a generator. So, I don't think he's dead. I know they're saying he is, but I don't think so. West of the Rockies, you're on the air. Hello.
 
 [01:24:45] Caller 21 (Sheila):  
-Hello, Mr. Bell. Hi. This is Sheila from Imperial Beach in California.
+Hello, Mr. Bell.
+
+[01:24:46] Art Bell:  
+Hi.
+
+[01:24:46] Caller 21 (Sheila):  
+This is Sheila from Imperial Beach in California.
 
 [01:24:48] Art Bell:  
 Sheila.
@@ -2173,7 +2179,13 @@ Well, now see, I've had two theories explained to me, and I don't know if either
 No, I think that's reaching. I think it was a simple case, sir, of precognition, and by that I mean the mind does appear capable of, on occasion, giving you a momentary precise look into the rather immediate future. You know, it has happened to me only once, and it's happened to a lot of other people. It seems to be an ability we have. We cannot seem to control it. We can't call it up on demand. Although there are people who claim they can. It just happens. It may be that oxygen deprivation at 11,000 feet, which begins about there, may have had you in a slightly altered state. I think what you described is pretty much a simple case of precognition. East of the Rockies, you're on the air. Hello.
 
 [02:23:53] Caller 39 (Stephen):  
-Good morning, Art. Yes. Thank you very much for taking my call.
+Good morning, Art.
+
+[02:23:54] Art Bell:  
+Yes.
+
+[02:23:54] Caller 39 (Stephen):  
+Thank you very much for taking my call.
 
 [02:23:56] Art Bell:  
 Very welcome. Where are you?

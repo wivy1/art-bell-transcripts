@@ -214,7 +214,13 @@ Okay. Well, I kind of disagree with that. I figure inanimate products would be p
 Why? If if there was a central wait a minute, sir, there was a central origin to matter, and most scientists agree on the Big Bang theory, then why would there not be a central content to that matter?
 
 [00:30:06] Caller 3 (John):  
-Well, I think we just missed some of the content. It's just like if you're panning for gold, every time you pan, every time you put your pan in there, you don't always get gold, right? Right. Okay. Well, I'm just saying maybe we missed that one element.
+Well, I think we just missed some of the content. It's just like if you're panning for gold, every time you pan, every time you put your pan in there, you don't always get gold, right?
+
+[00:30:15] Art Bell:  
+Right.
+
+[00:30:16] Caller 3 (John):  
+Okay. Well, I'm just saying maybe we missed that one element.
 
 [00:30:18] Art Bell:  
 Oh, it's. Oh, yeah. Sure. Yes, sir. It's. Thank you. It's possible. Yes, of course. That Earth's creation did not contain all the elements of creation. Oh, yes, that's entirely possible. I'm just saying that as a general rule, if you follow the theory of the Big Bang, then generally you're going to find the same main elements, planet to planet, system to system. That's all. That's probably a good working hypothesis until somebody shows us it is wrong. West of the Rockies, you're on the air.

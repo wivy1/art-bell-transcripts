@@ -1446,7 +1446,13 @@ Again, I find it the general energy when I go to many zoos to be very difficult 
 Okay, I want to take some calls. Is that okay? All right. First time caller line, you're on the air with Penelope Smith. Hello.
 
 [02:03:53] Caller 1 (Roan):  
-Hi, Art. Hi there. This is Roan calling from the Northern Sierra.
+Hi, Art.
+
+[02:03:54] Art Bell:  
+Hi there.
+
+[02:03:55] Caller 1 (Roan):  
+This is Roan calling from the Northern Sierra.
 
 [02:03:57] Art Bell:  
 Yes, sir.

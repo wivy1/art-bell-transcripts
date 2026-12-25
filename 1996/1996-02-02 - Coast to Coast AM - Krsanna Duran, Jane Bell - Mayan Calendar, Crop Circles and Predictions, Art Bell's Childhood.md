@@ -4381,7 +4381,13 @@ Thank you.
 Uh, Let's see, we're beginning to run very short on time here. Wildcard line, you're on the air. Hello.
 
 [03:21:19] Caller 60:  
-Hi, Art. Hi. And your mom.
+Hi, Art.
+
+[03:21:20] Art Bell:  
+Hi.
+
+[03:21:21] Caller 60:  
+And your mom.
 
 [03:21:23] Jane Bell:  
 Hi.

@@ -1124,7 +1124,13 @@ Well, you know I was kind of tunnel visioned. I was you know I stayed up all nig
 I bet four or five in the morning.
 
 [01:54:19] Kevin Mitnick:  
-Oh yeah. Had trouble getting up for work the next day because I'd spend so much time on the computer. But I do want to mention one thing. Remember when we were talking about Magic Lantern? Yes. Before we went to break, did you know that it would also give the law enforcement agency or the intelligence agency think about this? You know they could use that program to turn on your webcam, like if you have a camera and watch what's happening in your room. How about your microphone on your computer? A lot of people have mics because they, you know, go to these chat rooms, audio chat rooms, and imagine just being able to turn on your mic to listen on what's happening in the room. It's kind of, it's really creepy type stuff.
+Oh yeah. Had trouble getting up for work the next day because I'd spend so much time on the computer. But I do want to mention one thing. Remember when we were talking about Magic Lantern?
+
+[01:54:29] Art Bell:  
+Yes.
+
+[01:54:30] Kevin Mitnick:  
+Before we went to break, did you know that it would also give the law enforcement agency or the intelligence agency think about this? You know they could use that program to turn on your webcam, like if you have a camera and watch what's happening in your room. How about your microphone on your computer? A lot of people have mics because they, you know, go to these chat rooms, audio chat rooms, and imagine just being able to turn on your mic to listen on what's happening in the room. It's kind of, it's really creepy type stuff.
 
 [01:54:59] Art Bell:  
 I've got three webcams looking at me right now, but they're not on.

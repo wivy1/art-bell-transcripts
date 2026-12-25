@@ -1726,7 +1726,13 @@ Remoteviewing.la. La is a new thing, right? Like com and org and gov.
 Right.
 
 [02:34:29] Art Bell:  
-La is new. That's interesting. Okay. Can I assign you, or intrigue you in a session? Absolutely. Of remote view. Okay.
+La is new. That's interesting. Okay. Can I assign you, or intrigue you in a session?
+
+[02:34:40] Ed Dames:  
+Absolutely.
+
+[02:34:40] Art Bell:  
+Of remote view. Okay.
 
 [02:34:41] Ed Dames:  
 Absolutely. If I can do it. Sometimes you know we have limitations.
