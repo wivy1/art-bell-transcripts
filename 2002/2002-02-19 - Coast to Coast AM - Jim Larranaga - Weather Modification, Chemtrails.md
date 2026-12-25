@@ -213,10 +213,16 @@ It could. You could look at it that way.
 Well, so my point is that like I when I called him before, my point is rather than trying to, again manipulate something specific, let's come up with an idea for an event. And what I was thinking of, I know this may sound a little off the wall, but why don't why isn't the event we all focus on has something to do with the appearance of some extraterrestrial body?
 
 [00:36:25] Art Bell:  
-Oh, all right, thank you, thank you very much. But see, you're off into yet another area that I would be incredibly hesitant to get into. I mean, to have millions of people concentrating on some sort of extraterrestrial contact. This takes me right back to where we sort of left off last week, in a way, and that is that most people, because of movies and I don't know modern societal influence, seem to think that ET, if ET is out there, is some friendly, warm, fuzzy little thing that will just love us to death. And I consider that to be maybe, maybe a 50 percent possibility. The other possibility is that ET may not be friendly at all, and it has to be at least considered. And so, to you know, the old saying, you should be careful what you wish for, or pray for, or cast influence for, applies here. A triple, quadruple, or more. Just imagine for a moment if we actually did, in effect, conjure up some kind of contact. It just might- it might not be the kind of contact that we want with the result we want. So, having conducted now what ten, eleven successful experiment, all of them successful, is a little bit what's right word. Daunting. It's a little daunting for me, and I am now becoming more and more hesitant as time goes on. With the scale of what we're talking about, whether we're talking about influencing the weather, world events, something as incredible as contact, or some sort of planetary body to come near the Earth, or something as dramatic as that. These are the cautions that I feel. West of the Rockies, you're on the air.
+Oh, all right, thank you, thank you very much. But see, you're off into yet another area that I would be incredibly hesitant to get into. I mean, to have millions of people concentrating on some sort of extraterrestrial contact. This takes me right back to where we sort of left off last week, in a way, and that is that most people, because of movies and I don't know modern societal influence, seem to think that ET, if ET is out there, is some friendly, warm, fuzzy little thing that will just love us to death. And I consider that to be maybe, maybe a 50 percent possibility. The other possibility is that ET may not be friendly at all, and it has to be at least considered. And so, to you know, the old saying, you should be careful what you wish for, or pray for, or cast influence for, applies here. A triple, quadruple, or more. Just imagine for a moment if we actually did, in effect, conjure up some kind of contact. It just might- it might not be the kind of contact that we want with the result we want. So, having conducted now what ten, eleven successful experiment, all of them successful, is a little bit what's right word. Daunting. It's a little daunting for me, and I am now becoming more and more hesitant as time goes on. With the scale of what we're talking about, whether we're talking about influencing the weather, world events, something as incredible as contact, or some sort of planetary body to come near the Earth, or something as dramatic as that. These are the cautions that I feel. West of the Rockies, you're on the air. Hi.
 
 [00:38:33] Caller 4 (Bea):  
-Hi. Hi, Art. Hello. This is Bea in San Joaquin Valley, KNZR.
+Hi, Art.
+
+[00:38:34] Art Bell:  
+Hello.
+
+[00:38:34] Caller 4 (Bea):  
+This is Bea in San Joaquin Valley, KNZR.
 
 [00:38:37] Art Bell:  
 Yes, ma'am.
@@ -1231,10 +1237,16 @@ All right, hold on. We'll be right back. We'll continue with the audience and my
 Well, so far I've been lucky, and I seem to be dodging those kind of spooks. But it's that's a valid concern. I mean, the FBI has a whole division devoted to just chasing down conspiracy theories and quack groups and watching them. And I think I'm a low level threat. I think that the best thing for an idea like this is simply to let it run its course and let it be on shows like this, and they don't seem to mind it. But it's a good point.
 
 [01:58:37] Art Bell:  
-Okay, east of the Rockies, you're on the air with Art Bell and Jim Larranaga.
+Okay, east of the Rockies, you're on the air with Art Bell and Jim Larranaga. Hi.
 
 [01:58:44] Caller 10:  
-Hi. Hi, Art. Hello. I'm just I'm a truck driver, and I've been noticing that the migratory birds are a lot further north this year than they have in the past. And you know, with the warming and everything, we can cope with it. But we're I think we're messing with the you know the ecosystem to a point where we're going to slit our own throats by know, messing with it like that. Don't you think?
+Hi, Art.
+
+[01:58:45] Art Bell:  
+Hello.
+
+[01:58:46] Caller 10:  
+I'm just I'm a truck driver, and I've been noticing that the migratory birds are a lot further north this year than they have in the past. And you know, with the warming and everything, we can cope with it. But we're I think we're messing with the you know the ecosystem to a point where we're going to slit our own throats by know, messing with it like that. Don't you think?
 
 [01:59:22] Jim Larranaga:  
 Yeah, exactly. That, you know, essentially you notice the migration of the birds. That those are the kinds of little clues that are out there that easy to ignore. But if you notice that the previous caller is talking about you, you can't drive across the ice. That's true up here in Minneapolis. It's been a very unseasonable, warm, warm winter, and the signs of a climatic change are there. I mean, that they're all around us.

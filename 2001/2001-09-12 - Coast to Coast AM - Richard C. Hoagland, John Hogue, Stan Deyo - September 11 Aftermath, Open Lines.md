@@ -1107,7 +1107,7 @@ Thank you for taking my call.
 [01:40:17] Art Bell:  
 Very welcome. Thank you for making it. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[01:42:03] Ross Mitchell:  
+[01:42:03] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:42:32] Art Bell:  

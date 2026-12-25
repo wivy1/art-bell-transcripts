@@ -322,7 +322,13 @@ Proceed with this with this committee.
 You bet. East of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [00:16:16] Caller 1 (Justin):  
-Hello, Art Bell. Hi. I appreciate you waiting for me.
+Hello, Art Bell.
+
+[00:16:18] Art Bell:  
+Hi.
+
+[00:16:18] Caller 1 (Justin):  
+I appreciate you waiting for me.
 
 [00:16:20] Art Bell:  
 Sure. Where are you, sir?

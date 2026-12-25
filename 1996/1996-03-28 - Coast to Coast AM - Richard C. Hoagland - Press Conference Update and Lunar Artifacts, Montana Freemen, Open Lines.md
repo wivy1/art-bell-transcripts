@@ -606,7 +606,7 @@ Thank you, Richard.
 Good night, Art.
 
 [00:40:35] Art Bell:  
-Good night, Richard. That's it, folks. Wanted to get you an update. I absolutely recommend you take a look at the Zond photographs on the web page now. To get to that web page, you simply go www.artbell.com. That's www. dot a r t b e l l. No spaces in there. dot com. Or in a web browser, just enter the name Art Bell, and it'll take you there. We'll be back in just a few.
+Good night, Richard. That's it, folks. Wanted to get you an update. I absolutely recommend you take a look at the Zond photographs on the web page now. To get to that web page, you simply go www.artbell.com. That's www dot A-R-T-B-E-L-L, no spaces in there, dot com. Or in a web browser, just enter the name Art Bell, and it'll take you there. We'll be back in just a few.
 
 [00:41:51] Art Bell:  
 Hi everybody, I'm beginning to get faxes from people who have gone to their banks and they've got the new $100 bills. The new $100, a $100 bill in the U.S. has been given wide attention. However, listen to this: the former Soviet Union has responded loudest as they use U.S. currency for real commerce there, the ruble being worth less than toilet paper. And this faxer says the thing is the $100 bills now appearing in Russia are, get this, slightly different than the ones we're seeing in early releases of photos of the bills and from banks. This has the Russians scared spitless that we will soon go to a two-tiered currency. This will result from a bill currently in the House. Very, very, very, very interesting.

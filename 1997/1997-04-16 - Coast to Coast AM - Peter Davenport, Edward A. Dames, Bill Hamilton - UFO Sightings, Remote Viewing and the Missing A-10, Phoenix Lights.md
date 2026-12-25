@@ -626,7 +626,7 @@ You bet. Also, I'd like to give out our website address if I could, please.
 Absolutely.
 
 [01:03:32] Peter Davenport:  
-It's one of those very easy to remember websites. It's simply www. Ufocenter. One word: ufocenter. Dot com, and people will find our data posted there.
+It's one of those very easy to remember websites. It's simply www.ufocenter. One word: U-F-O-C-E-N-T-E-R dot com, and people will find our data posted there.
 
 [01:03:46] Art Bell:  
 All right, very good. Let's see what we've got. Wildcard line, you're on the air with Peter Davenport. Hello.

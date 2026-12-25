@@ -1204,10 +1204,7 @@ Ah, oh well, that would have cleared it all up. Caller, anything else?
 You're my editor.
 
 [02:38:37] Art Bell:  
-Anything,
-
-[02:38:40] Art Bell:  
-Anything else, caller?
+Anything, anything else, caller?
 
 [02:38:41] Caller 8 (Derek):  
 Right, just like, just like we don't exactly have a republic right now, but exactly think we are a republic.

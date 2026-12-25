@@ -2475,9 +2475,12 @@ Okay, yeah, and that that relates to like what is it? The Schrödinger's cat.
 Yep.
 
 [02:18:33] Caller 12 (Steve):  
+Yep.
+
+[02:18:34] Jan Newcombe Hodges:  
 Got it.
 
-[02:18:34] Unknown Speaker 2:  
+[02:18:34] Art Bell:  
 Yeah.
 
 [02:18:35] Jan Newcombe Hodges:  
@@ -3118,8 +3121,11 @@ Thank you.
 [02:46:54] Art Bell:  
 In fact, I'm really with her in a way. I mean, if you consider the negative possibilities of this technology, should this all be true, it's horrifying, absolutely horrifying. Maybe even hell on earth.
 
-[02:47:13] Unknown Speaker 3:  
-Yeah.
+[02:47:12] Art Bell:  
+Hmm?
+
+[02:47:13] Jan Newcombe Hodges:  
+Yeah?
 
 [02:47:14] Art Bell:  
 Yeah. First-time caller line. You're on the air with Jan Hodges. Hello.

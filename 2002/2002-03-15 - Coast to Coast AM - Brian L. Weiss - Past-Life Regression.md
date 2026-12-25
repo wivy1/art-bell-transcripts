@@ -851,7 +851,7 @@ Is it safe?
 It's very safe, Art. I've used this for CDs. The book is new, but the CDs that I've been using have been out for several years. Thousands and thousands of people have used these CDs. They exist in Spanish and Portuguese also, and I haven't had one adverse experience over the last seven or eight years.
 
 [01:23:51] Art Bell:  
-One percent. What percentage of success have you had?
+What percent- what percentage of success have you had?
 
 [01:23:54] Brian L. Weiss:  
 A lot, a lot. It runs about 75%. Now it may not be the first time, but it's a CD. You can use it again and again.

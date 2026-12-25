@@ -2131,9 +2131,9 @@ Now you might be onto something there.
 You see what I'm saying?
 
 [02:11:27] Art Bell:  
-Sure. You might be onto something there. A lot of creationists believe the Earth is very young and that man has only been here for actually
+Sure. You might be onto something there. A lot of creationists believe the Earth is very young and that man has only been here for actually-
 
-[02:11:39] Art Bell:  
+[02:11:39] Caller 11 (Don):  
 6,500 years or whatever.
 
 [02:11:40] Art Bell:  

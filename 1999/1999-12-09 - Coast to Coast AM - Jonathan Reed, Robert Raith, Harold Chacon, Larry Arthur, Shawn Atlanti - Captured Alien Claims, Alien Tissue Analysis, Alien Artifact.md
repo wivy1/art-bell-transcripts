@@ -856,7 +856,7 @@ Whatever.
 Everything.
 
 [01:25:12] Art Bell:  
-All right, Doctor Reed and Robert Raith, hold on, everybody. We have photographs to substantiate everything we're talking about on my website right now. Photographs of the alien. Photographs of the alien artifact. Photographs of the obelisk. If you haven't heard the story before this night is over, you will hear it. In the meantime, the photographs are on my website. Go see for yourself. It's all at www.artbell.com. That's www. artbell. a r t b e l l. com. When we come back, if we're lucky, we'll have Harold make that Larry Arthur here. Stay right there.
+All right, Doctor Reed and Robert Raith, hold on, everybody. We have photographs to substantiate everything we're talking about on my website right now. Photographs of the alien. Photographs of the alien artifact. Photographs of the obelisk. If you haven't heard the story before this night is over, you will hear it. In the meantime, the photographs are on my website. Go see for yourself. It's all at www.artbell.com. That's www.artbell, A-R-T-B-E-L-L dot com. When we come back, if we're lucky, we'll have Harold make that Larry Arthur here. Stay right there.
 
 [01:27:06] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

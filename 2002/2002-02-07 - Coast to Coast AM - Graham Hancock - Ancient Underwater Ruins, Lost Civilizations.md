@@ -72,7 +72,13 @@ And that was strong.
 If you will listen on the radio, I will tell you what happened to you. It's simple. As I said during a commercial, radio waves are controlled at night on those frequencies by the state of our ionosphere, that layer around Earth that bounces signals back. And the ionosphere, in turn, is controlled to a great extent by what goes on on the sun. And when there are flares on the sun, and there was one for a period of time, all radio communications at times will disappear. All propagation, all the ability of radio stations, which they normally bounce readily off the ionosphere, instead become absorbed by the ionosphere because of the charged particles coming from the sun, and everything gets absorbed. Nothing bounces back to Earth, and so that can happen for a period of hours, and it's been happening a lot lately, and it's because of the sun. Wildcard line, you're on the air. Hello.
 
 [00:34:32] Caller 2:  
-Hi, Art. Hi. Thank you for taking my call.
+Hi, Art.
+
+[00:34:33] Art Bell:  
+Hi.
+
+[00:34:33] Caller 2:  
+Thank you for taking my call.
 
 [00:34:34] Art Bell:  
 You're very welcome.

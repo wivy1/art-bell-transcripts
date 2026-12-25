@@ -2235,10 +2235,10 @@ Yes, sir.
 It's augmentatively becoming more harder to get through to you.
 
 [02:02:32] Art Bell:  
-More harder? Yeah.
+More harder?
 
 [02:02:34] Caller 37 (Sheldon):  
-Have you ever? I don't know if you've ever heard of this. I don't think you've mentioned it since you used to run your Area Two Thousand show.
+Yeah. Have you ever? I don't know if you've ever heard of this. I don't think you've mentioned it since you used to run your Area Two Thousand show.
 
 [02:02:41] Art Bell:  
 Oh, long time ago.
@@ -3411,7 +3411,13 @@ They're supposed to have wings. The people that have eyewitness reports have tal
 Well, that's that's something amazing. We've been closing our windows around here lately after we heard that it was in Oregon.
 
 [02:55:12] Art Bell:  
-Really? Yeah. All right, my friend. Thank you.
+Really?
+
+[02:55:13] Caller 52 (Al):  
+Yeah.
+
+[02:55:14] Art Bell:  
+All right, my friend. Thank you.
 
 [02:55:15] Caller 52 (Al):  
 Thank you.

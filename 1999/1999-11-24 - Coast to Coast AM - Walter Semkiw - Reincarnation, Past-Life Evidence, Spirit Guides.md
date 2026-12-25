@@ -1277,7 +1277,7 @@ Yes.
 And if you do all these things, then you know they'll get you into heaven. Well, if if you accept reincarnation, where that scenario doesn't work, then why go to church? You know, and and I'm not putting down religions. We need religions, and religions do wonderful things.
 
 [01:54:07] Art Bell:  
-Nine percent,
+No, I understand.
 
 [01:54:08] Walter Semkiw:  
 And we need the structure, and children need that structure, families need the structure. So I'm not I'm not anti-religion in any way, but I think the real reason why reincarnation was taken out of the doctrines of all the great, you know, these three great religions is exactly what you're saying: is the church loses its power.

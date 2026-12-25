@@ -170,11 +170,8 @@ Single digits.
 [00:36:01] Caller 4 (Jeff):  
 That's what they're expecting.
 
-[00:36:03] Art Bell:  
-I'm on
-
-[00:36:04] Unknown Speaker 1:  
-The phone.
+[00:36:03] Caller 4 (Jeff):  
+I'm on the phone.
 
 [00:36:05] Art Bell:  
 Probably about 90 degrees here right now, Jeff, and about 90% humidity.
@@ -1090,13 +1087,10 @@ That's a very colorful idea, but it's not really right as far as the dark matter
 Dr. Carroll, Nikola Tesla was working on energy essentially from the ether, from air, from nothing-energy that I guess he didn't fully understand, or maybe he thought he understood it. I don't know. Does dark matter and dark energy represent a future of Nikola Tesla's dream come true, and our energy problems essentially solved?
 
 [02:25:31] Sean Carroll:  
-Well, all I can say is that I would be extremely surprised if that were the case. The dark energy, in particular, is sort of the most useless kind of energy there can possibly be. You know, if you imagine having a gallon of water, if that gallon of water is at the top of a mountain, you can do something useful with it because as it comes down the mountain, as it rolls down, you can put a little flywheel there and extract energy from it. But once the water is down in the valley, it's useless to you in terms of getting energy out. And all the dark energy is down at the bottom of the valley in this particular metaphor. So the fact that the dark matter and the dark energy are very hard to interact with at all, and the fact that, especially for the dark energy, their form of energy is kind of useless. Would make it extremely, extremely surprising to me that we will ever tap into them as practical energy sources. But
-
-[02:26:25] Unknown Speaker 2:  
-I
+Well, all I can say is that I would be extremely surprised if that were the case. The dark energy, in particular, is sort of the most useless kind of energy there can possibly be. You know, if you imagine having a gallon of water, if that gallon of water is at the top of a mountain, you can do something useful with it because as it comes down the mountain, as it rolls down, you can put a little flywheel there and extract energy from it. But once the water is down in the valley, it's useless to you in terms of getting energy out. And all the dark energy is down at the bottom of the valley in this particular metaphor. So the fact that the dark matter and the dark energy are very hard to interact with at all, and the fact that, especially for the dark energy, their form of energy is kind of useless. Would make it extremely, extremely surprising to me that we will ever tap into them as practical energy sources. But I don't -
 
 [02:26:25] Art Bell:  
-Don't. We better find one pretty soon. West of the Rockies, you're on the air with Dr. Sean Carroll.
+We better find one pretty soon. West of the Rockies, you're on the air with Dr. Sean Carroll.
 
 [02:26:30] Art Bell:  
 Hi.

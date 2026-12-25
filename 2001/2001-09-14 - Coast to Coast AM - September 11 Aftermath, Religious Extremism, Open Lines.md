@@ -902,7 +902,7 @@ I certainly love to.
 [01:02:45] Art Bell:  
 All right, and you're doing that. I'm Art Bell. This is Coast to Coast AM, early in the morning, in the nighttime.
 
-[01:03:44] Ross Mitchell:  
+[01:03:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. Reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:43] Art Bell:  
@@ -1226,7 +1226,7 @@ All right, and she, I asked her to leave. She kept fighting. She wouldn't. Well,
 [01:22:20] Art Bell:  
 All right. Well, I think I get the picture, and I you know this happens to police officers all the time. Not just security people, but police officers. People are outraged at being arrested, and they often levy all kinds of charges. And I hope that you'll be treated as fairly, and it'll all come out. It does generally for police officers, not always. If they do throw people up against walls, and police officers have been known to do that, really hard, or put the cuffs on so hard that circulation goes and the old hand's turning blue, then you probably have something to answer for. But you sound, oh, I don't know. Well, we're getting all kinds of special people here. So I guess we'll. Gee, here's a pilot and a cop. Now there's a combination for you. Maybe we'll get him on the air, a pilot and a cop. And my network is screening some calls for me. If you're, you know, I don't want to say expert, because others are doing experts. I'm not really doing experts, so I'm not really looking for experts. But if you have an expertise in some particular, I am asking for an expert, aren't I? We'll treat you much as a caller, and I'll let my network screen you. So if you're one of those important people, you can call area code five. Hey, if you know about New York, if you know about why off-duty police officers are not officially allowed to go pull rubble out of the pile and go help search for their brethren, call my network at area code 541-664-8829. That would be very helpful. That's something I would like either squished if it's untrue, or I'd like to know why if it is true. There's got to be a sensible answer to it. I'm Art Bell. This is Coast to Coast.
 
-[01:25:58] Ross Mitchell:  
+[01:25:58] Ross Mitchell (recording):  
 West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:26:32] Art Bell:  
@@ -2194,7 +2194,7 @@ Okay, the other thing he was saying is that this is going to be a war that's goi
 [02:26:56] Art Bell:  
 Well, I think they do because it's already begun, hasn't it? Big time. It's already happened. It's a done deal. What's coming is a done deal. Although we don't quite know what lies directly ahead, something does.
 
-[02:28:26] Ross Mitchell:  
+[02:28:26] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:28:56] Art Bell:  

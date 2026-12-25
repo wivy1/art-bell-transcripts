@@ -3631,7 +3631,10 @@ Yeah,
 Yeah.
 
 [02:21:55] Leland Gregory:  
-And what's great is that you know I was on national TV. That's not funny.
+And what's great is that you know I was on national TV.
+
+[02:22:00] Art Bell:  
+That's not funny!
 
 [02:22:01] Leland Gregory:  
 When she said that's not funny, it's like, well, thanks, Katie. Got to go.

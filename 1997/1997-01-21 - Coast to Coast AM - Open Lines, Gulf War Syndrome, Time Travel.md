@@ -31,7 +31,13 @@ It's on my phone. Let me put phone, okay?
 All right. The radio is on her phone. Interesting. That's a radio, clearly. Well, we'll just hold on for a second here, and okay, are you there? I guess she can't get it together. East of the Rockies, you're on the air. Good morning.
 
 [00:10:42] Caller 2:  
-Good morning, Art. Hi. This deal about Newt Gingrich?
+Good morning, Art.
+
+[00:10:43] Art Bell:  
+Hi.
+
+[00:10:44] Caller 2:  
+This deal about Newt Gingrich?
 
 [00:10:46] Art Bell:  
 Yes.

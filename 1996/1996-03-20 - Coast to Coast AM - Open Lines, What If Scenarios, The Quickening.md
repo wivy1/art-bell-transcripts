@@ -2284,7 +2284,7 @@ Yeah, there you are.
 All righty. Have a good night.
 
 [02:39:11] Art Bell:  
-Right. Take care. And don't forget, everybody, that the press conference is going to be carried on my IRC chat channel. They're going to try and actually sit down there and type it in live as it occurs. Moreover, you're going to be able to ask questions. How, you ask, do I get to the IRC chat channel? You go to my web page. It will tell you all about it there. Easiest way. I can't explain it all here. Go to my web page. It is www dot That's `www.artbell.com`. You'll be instructed, and it'll begin in about three hours. Wildcard line, you're on the air.
+Right. Take care. And don't forget, everybody, that the press conference is going to be carried on my IRC chat channel. They're going to try and actually sit down there and type it in live as it occurs. Moreover, you're going to be able to ask questions. How, you ask, do I get to the IRC chat channel? You go to my web page. It will tell you all about it there. Easiest way. I can't explain it all here. Go to my web page. It is `www.artbell.com`. That's `www.artbell.com`. You'll be instructed, and it'll begin in about three hours. Wildcard line, you're on the air.
 
 [02:39:56] Caller 36 (Bill):  
 Hi, Art. Bill from Youngstown, Ohio.

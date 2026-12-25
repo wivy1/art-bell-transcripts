@@ -845,7 +845,7 @@ God bless.
 [01:04:07] Art Bell:  
 Take care. That young lady was very nearly a victim of the Sacramento killings. They were after her, and they were after her husband. She was in hiding, and I was going to allow you to speak, or allow her to speak to you tonight. But in view, of course, of what's occurred, ah. You see, here I am shaking my head. This kind of violence, maybe that's another worthwhile topic. This kind of violence. I mean, people understand horrific as it was, dastardly as it was. You understand what happened at Pearl Harbor. The Japanese hit us as hard as they could in what we now understand as real war, in order to prevent us projecting power into the Pacific, and they hit our armed forces in Hawaii. That to me is it's dastardly, but it's understandable in a war. This going after civilians, women, children, office workers, policemen, firemen. This is far worse. I'm Art Bell.
 
-[01:07:01] Ross Mitchell:  
+[01:07:01] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:07:36] Art Bell:  
@@ -1883,7 +1883,7 @@ Thank you.
 [02:33:15] Art Bell:  
 Thank you. I'm Art Bell. This is Coast to Coast AM. Good morning.
 
-[02:34:36] Ross Mitchell:  
+[02:34:36] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:35:12] Art Bell:  

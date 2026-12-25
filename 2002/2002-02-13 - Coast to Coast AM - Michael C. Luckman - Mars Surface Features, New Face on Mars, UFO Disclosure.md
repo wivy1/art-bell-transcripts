@@ -281,7 +281,13 @@ And it's like one of my buddy's girlfriends. I didn't know like she reads people
 Well, listen, sir, I don't know what to tell you. Try not to test it. Yeah. All right. Take care. Try not to test that a lot. That sure sounds like unbreakable though. That'd be something? You imagine that? Did you see the movie Unbreakable? I guess that it would begin to dawn on you slowly, the way it did in that movie. You know, and you'd go home and you'd ask your wife or your lover or whatever. Can you remember the last time I was sick? That's how it began. Then he went in and talked to his boss. Can you remember the last time I had a sick day? And it took off from there. Unbreakable was an interesting movie. No matter what would happen to you, you just you know you would not. I believe he came out of a totally fatal train wreck, was the only one to walk away and did it without a scratch. You know that kind of a story. West of the Rockies, you're on the air. Hello.
 
 [00:29:57] Caller 5 (Dan):  
-Hi, Art. Hello. Dan in Idaho Falls.
+Hi, Art.
+
+[00:29:57] Art Bell:  
+Hello.
+
+[00:29:58] Caller 5 (Dan):  
+Dan in Idaho Falls.
 
 [00:29:59] Art Bell:  
 Hey, Dan.

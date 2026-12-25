@@ -2429,7 +2429,13 @@ And someone was watching. It said that they saw this train coming, and it was go
 Well, all right. Thank you very much for the call. What I would say is, with regard to those various incidents, I can't attribute them to all one thing, or I can't say it's HAARP, I can't say it's any single thing. But I can say that events are quickening, and they're strange. And if you think this year is normal, if you think this weather is normal, then I've got a bridge for you. Big one, too cheap. I'm telling you, I think there is a weather, a basic, profound weather change going on. Just my own personal opinion. Okay, west of the Rockies, you're on the air. Hello.
 
 [02:11:18] Caller 13 (Martin):  
-Hi, Art. Hello. Yeah, this is Martin from Oceanside.
+Hi, Art.
+
+[02:11:19] Art Bell:  
+Hello.
+
+[02:11:19] Caller 13 (Martin):  
+Yeah, this is Martin from Oceanside.
 
 [02:11:20] Art Bell:  
 How you doing?

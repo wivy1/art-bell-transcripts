@@ -1860,16 +1860,22 @@ Okay, we're about to do it, everybody. Ky Michaelson is my guest, stuntman, rock
 All right, once again, Ky Michaelson. I'm about to open the phone lines for Ky Michaelson and see what kind of questions you have. I would imagine people. What would people most often ask you? I don't. I don't want to preempt anybody on the lines, but I'm just curious. What? What? You know, when people get to meet you, Kai, what? What do they ask a lot?
 
 [02:15:07] Ky Michaelson:  
-I think kind of where do you get your drive? I've heard
+I think kind of where do you get your drive? I've heard that a lot of times.
 
 [02:15:13] Art Bell:  
-That
+Uh-huh.
 
 [02:15:13] Ky Michaelson:  
-A lot of times. You know, I'm just. I'm a very driven person.
+You know, I'm just. I'm a very driven person.
 
 [02:15:16] Art Bell:  
-Do any of them ask if you've been psychologically profiled? No. No. Have you been psychologically profiled?
+Do any of them ask if you've been psychologically profiled?
+
+[02:15:21] Ky Michaelson:  
+No.
+
+[02:15:22] Art Bell:  
+No. Have you been psychologically profiled?
 
 [02:15:25] Ky Michaelson:  
 No, I'm scared to know.
@@ -1908,22 +1914,28 @@ I'm moving.
 No, it sounds like. Anyway, go ahead, sir.
 
 [02:16:00] Caller 5:  
-Gee whiz, I'm sorry. yeah, I was wondering if we were going to have a bicentennial visit again over the Capitol, and I guess it turns out we did. Because they were just saying that 50 years, you know, it was years ago that we had all those sightings over
+Gee whiz, I'm sorry. yeah, I was wondering if we were going to have a bicentennial visit again over the Capitol, and I guess it turns out we did. Because they were just saying that 50 years, you know, it was years ago that we had all those sightings over the Capitol.
 
 [02:16:14] Art Bell:  
-The Capitol. Yeah, you're talking about the recent attempt at interception by the F-16s, yes? Absolutely.
+Yeah, you're talking about the recent attempt at interception by the F-16s, yes?
 
 [02:16:18] Caller 5:  
-And I'm a big kid too. I played with all the same toys you guys did when I was a kid. Fun stuff. Yeah, all that. I mean, I can't believe how similar it is. But it's, I kept all my fingers and toes, and went on to be able to do some things. You know, I can't believe we got a dune buggy up there on the planet moon. We never built a carport, and it's level to put that sucker in. I wonder what your opinion on on that was. You know, it seems absurd. It's much more better place to have a station. And the other question was, with all your experience with jet engines and propulsion systems, it's a little off kilter. Are you familiar with the contrail or chemtrail debate with all this?
+Absolutely. And I'm a big kid too. I played with all the same toys you guys did when I was a kid.
+
+[02:16:23] Ky Michaelson:  
+Fun stuff.
+
+[02:16:24] Caller 5:  
+Yeah, all that. I mean, I can't believe how similar it is. But it's, I kept all my fingers and toes, and went on to be able to do some things. You know, I can't believe we got a dune buggy up there on the planet moon. We never built a carport, and it's level to put that sucker in. I wonder what your opinion on on that was. You know, it seems absurd. It's much more better place to have a station. And the other question was, with all your experience with jet engines and propulsion systems, it's a little off kilter. Are you familiar with the contrail or chemtrail debate with all this?
 
 [02:16:58] Art Bell:  
 Yeah, I was pretty far off
 
 [02:16:59] Caller 5:  
-Still there. Something similar. That's pretty far. Just come out the rear of an engine, and I wondered if it. You have to fly into it. It is in the
+Still there. Something similar. That's pretty far. Just come out the rear of an engine, and I wondered if it. You have to fly into it. It is in the sky, you know.
 
 [02:17:05] Art Bell:  
-Sky, you know. All right. Well, to cut cut it short here, there is this chemtrail controversy, and a lot of people feel that there's an attempt at weather modification underway, and that they're using commercial jets and other jets to lay things in the atmosphere for some reason, either weather control or perhaps as part of a weapons system. Or we have no idea. But there's this big chemtrail controversy. I don't know if you've heard about it. I've
+All right. Well, to cut cut it short here, there is this chemtrail controversy, and a lot of people feel that there's an attempt at weather modification underway, and that they're using commercial jets and other jets to lay things in the atmosphere for some reason, either weather control or perhaps as part of a weapons system. Or we have no idea. But there's this big chemtrail controversy. I don't know if you've heard about it. I've
 
 [02:17:36] Ky Michaelson:  
 Read a little bit about it. Where a woman wrote into a magazine. I saw a little article on it. Yes.
@@ -2334,10 +2346,10 @@ Yes, sir. How are you doing there, Dale?
 Pretty good. I got something for Art. Mostly, he wanted to get rid of a Ouija board.
 
 [02:39:39] Art Bell:  
-No, Art doesn't want to get rid of a Ouija board, sir. Art hasn't dealt with Ouija boards and such childish things in years and doesn't a wild card line. You're on the air. Hello. Hi,
+No, Art doesn't want to get rid of a Ouija board, sir. Art hasn't dealt with Ouija boards and such childish things in years and doesn't a wild card line. You're on the air. Hello.
 
 [02:39:49] Caller 15 (Igor):  
-Sir. This is Igor.
+Hi, Art. This is Igor.
 
 [02:39:52] Art Bell:  
 Igor. That's a good name. How? Did your parents name you Igor?

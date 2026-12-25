@@ -731,7 +731,19 @@ Yes, and great show. And Art, I have just have a quick " what if" for you.
 For me? Yeah. I've got a guess, sir. So do you have? Okay. Bye. Okay. I guess he just decided not to ask. West of the Rockies, you're on the air with Bryce Zabel. Hi.
 
 [00:56:11] Caller 5 (Tim):  
-Ah, good morning, Art. Hello. Ah, good morning, Bryce. Hi. Tim in Denver, Colorado. A few quick comments, and I'll get off the line. First of all, I think you have a very intelligent show on your hands. It's very good.
+Ah, good morning, Art.
+
+[00:56:12] Art Bell:  
+Hello.
+
+[00:56:13] Caller 5 (Tim):  
+Ah, good morning, Bryce.
+
+[00:56:14] Bryce Zabel:  
+Hi.
+
+[00:56:14] Caller 5 (Tim):  
+Tim in Denver, Colorado. A few quick comments, and I'll get off the line. First of all, I think you have a very intelligent show on your hands. It's very good.
 
 [00:56:22] Bryce Zabel:  
 Thank you very much.

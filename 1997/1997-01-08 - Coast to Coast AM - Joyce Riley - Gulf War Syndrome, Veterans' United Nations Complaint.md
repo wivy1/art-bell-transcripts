@@ -660,7 +660,13 @@ There have been around the world suddenly, I am becoming aware because of all of
 By the way, here's an interesting newspaper headline: Study finds fish sex mutation. Egg protein levels high in Mississippi's male carp. The carp in the Mississippi are beginning to mutate. Now, that's kind of interesting because Lake Mead has a very similar problem. What in the world? Where with the world is going on out there? All right, folks, open lines. Anything you want to talk about? Fair game. Here we go. West of the Rockies, you're on the air. Hi.
 
 [01:28:43] Caller 5 (Skip):  
-Hi, Art. Hello. Hey, enjoying the show as usual.
+Hi, Art.
+
+[01:28:44] Art Bell:  
+Hello.
+
+[01:28:45] Caller 5 (Skip):  
+Hey, enjoying the show as usual.
 
 [01:28:47] Art Bell:  
 Good. Where are you?

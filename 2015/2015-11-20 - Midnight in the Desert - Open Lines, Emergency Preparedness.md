@@ -541,10 +541,7 @@ What do you think of what do you think of the possibility of Las Vegas? I mean, 
 Well, actually, they say that we're you know well within our allotment as far as the water goes, but you know that's the official
 
 [00:45:22] Art Bell:  
-Yeah yeah yeah Chamber of Commerce
-
-[00:45:24] Art Bell:  
-Stuff, right?
+Yeah yeah yeah Chamber of Commerce stuff, right?
 
 [00:45:25] Caller 7:  
 Yeah, absolutely. But I don't know. I just think it's better to be prepared than not. And you know, I was so devastated when you left back in you know whenever you went off the air, and I was just surfing on the AM dial and found you, and I'm so glad to have you back.
@@ -1687,13 +1684,10 @@ All right, how's that?
 Oh, it is so much better.
 
 [01:47:32] Caller 21:  
-All right, so look, I made my list here. You ready? First, I wanted to thank you for coming back on the air. I'm the guy who called earlier and called you timeless art. I am just, I am excited to be able to talk to you after all these years. But thank you. Your popularity, I think, will probably overwhelm that opportunity pretty soon here. Are there rules to calling into your show, like once a week or month
-
-[01:47:55] Caller 21:  
-Or something?
+All right, so look, I made my list here. You ready? First, I wanted to thank you for coming back on the air. I'm the guy who called earlier and called you timeless art. I am just, I am excited to be able to talk to you after all these years. But thank you. Your popularity, I think, will probably overwhelm that opportunity pretty soon here. Are there rules to calling into your show, like once a week or month or something, or-
 
 [01:47:56] Art Bell:  
-Or? Well, right now it's once, no more than one call a day. And then of course no bad language. And on days like Friday night, Saturday morning, there is a two drink maximum. And
+Well, right now it's once, no more than one call a day. And then of course no bad language. And on days like Friday night, Saturday morning, there is a two drink maximum. And
 
 [01:48:11] Caller 21:  
 Marijuana, I hope being legalized here, so just bring that into conversation.

@@ -355,10 +355,16 @@ You're trying to say that was a spaceship that crashed?
 Oh, sure! And it was Bigfoot got off of it.
 
 [00:36:41] Art Bell:  
-Really? Yeah. And you could you could only you could only know that if you'd had intimate contact with Bigfoot, right? No, but I
+Really?
+
+[00:36:42] Caller 6 (Barbie):  
+Yeah.
+
+[00:36:43] Art Bell:  
+And you could you could only you could only know that if you'd had intimate contact with Bigfoot, right?
 
 [00:36:52] Caller 6 (Barbie):  
-Also wanted to say, you know, I never heard that I'm chupacabra, except for once, and I was just told that it was just a vampire bat.
+No, but I also wanted to say, you know, I never heard that I'm chupacabra, except for once, and I was just told that it was just a vampire bat.
 
 [00:37:00] Art Bell:  
 Oh yeah.

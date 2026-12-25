@@ -2999,10 +2999,10 @@ Have
 You seen? Have you become so rich they don't even care about?
 
 [03:17:58] Art Bell:  
-Hey, dear. Have you look? You look at socialist states around the world, and they don't look so
+Hey, dear. Have you look? You look at socialist states around the world, and they don't look so hot.
 
 [03:18:03] Caller 49:  
-Hard. That isn't socialist.
+That isn't socialist.
 
 [03:18:04] Art Bell:  
 I said social. I didn't say communist. We talk about communism too. I said socialist. What you're talking about and wanting is socialism.

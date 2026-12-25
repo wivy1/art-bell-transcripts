@@ -106,7 +106,7 @@ I didn't even know you had one.
 It's one of those easy to remember website addresses. We just started two weeks ago. Yes. It's www dot ufocenter one word ufocenter dot com, and I hope tomorrow we'll be able to put a statement on that website about what happened over Arizona tonight.
 
 [00:20:06] Art Bell:  
-All right, we will get a link in to www dot ufocenter dot com. We'll get a link in to you, and we'll look for that information to appear.
+All right, we will get a link in to www.ufocenter.com. We'll get a link in to you, and we'll look for that information to appear.
 
 [00:20:17] Peter Davenport:  
 That'll be fine.

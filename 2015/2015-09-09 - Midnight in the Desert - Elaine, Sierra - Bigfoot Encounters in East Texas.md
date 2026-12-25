@@ -140,13 +140,7 @@ Well, I gave him an offering after I had the face to face encounter, and I offer
 What? He took the pie.
 
 [00:16:19] Elaine:  
-Yeah,
-
-[00:16:21] Elaine:  
-He took the pie,
-
-[00:16:22] Elaine:  
-And he and I. It was up on a top of a washing machine that was sitting out back there. And since then, and at that time, I was fresh from Hawaii, walking around with short shorts on, looking all suntanned and all cute back ten years ago. And you know, he tried to communicate with me, and no matter how much courage I could conjure up, it scared me, and I would run away every time I would hear his little bird-like. He would whistle and stuff like that.
+Yeah, he took the pie, and he and I. It was up on a top of a washing machine that was sitting out back there. And since then, and at that time, I was fresh from Hawaii, walking around with short shorts on, looking all suntanned and all cute back ten years ago. And you know, he tried to communicate with me, and no matter how much courage I could conjure up, it scared me, and I would run away every time I would hear his little bird-like. He would whistle and stuff like that.
 
 [00:17:01] Art Bell:  
 Whistle, huh?
@@ -1244,10 +1238,10 @@ Really?
 Yeah.
 
 [01:40:12] Art Bell:  
-Well, I hope your phone line lasts, because if depending on how smart it is, I suppose if it knew it you were talking about it, you know, it'd
+Well, I hope your phone line lasts, because if depending on how smart it is, I suppose if it knew it you were talking about it, you know, it'd-
 
-[01:40:22] Art Bell:  
-Probably unplug it.
+[01:40:22] Elaine:  
+He'd probably unplug it.
 
 [01:40:24] Art Bell:  
 Or just pull it out of the side of the house.

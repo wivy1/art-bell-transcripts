@@ -567,10 +567,7 @@ They said that they pose no threat to national security, and further study would
 Really?
 
 [01:01:08] Kevin D. Randle:  
-So,
-
-[01:01:11] Kevin D. Randle:  
-I mean, we've got all that evidence that the Condon Committee was a put-up job, and yet we still have scientists citing it as proof that there's no such thing as UFOs.
+So, I mean, we've got all that evidence that the Condon Committee was a put-up job, and yet we still have scientists citing it as proof that there's no such thing as UFOs.
 
 [01:01:18] Art Bell:  
 All right. Now, with respect to what I asked you a little while ago, all the stuff that went on in the fifties, in the forties and fifties, when it was really just going nuts. I mean, even over the White House, UFOs were all over the place, and people did get pictures of them. But as we posited a little while ago, everybody's got a camera now. The sightings are down. Do you think it's possible that whoever they are, they took a look at us, they assessed us, and they're not much coming around anymore?

@@ -91,7 +91,13 @@ Yes, sir. And I think a lot more people, and then they truly realize have people
 That may well be. Thank you very much. And I'm sure there are many who feel that way, as though they are unbreakable, not by virtue of the fact that they're actually unbreakable, but by virtue of the fact that something or somebody is watching over them, and it may be true. It really may be true. Sometimes there is no other way to, you know, account for the fact that people walk away from things that are totally impossible to walk away from. In fact, we had a car crash here in Pahrump recently, and all that was left of this automobile that hit a pole, doing you know like seventy or eighty or whatever the speed was, and there was nothing left. No, nothing left of the car. It was just a. It was. It was like a, you know, when you were a kid and played with aluminum, you just crushed it all up. That's how it was. And yet, both of these men survived impossibly, absolutely impossibly. East of the Rockies, you are on the air. Good morning.
 
 [00:28:31] Caller 2:  
-Good morning, Art. Hi. Yeah, I can relate to the other caller. I feel like sometimes I have nine lives, like a cat.
+Good morning, Art.
+
+[00:28:32] Art Bell:  
+Hi.
+
+[00:28:33] Caller 2:  
+Yeah, I can relate to the other caller. I feel like sometimes I have nine lives, like a cat.
 
 [00:28:39] Art Bell:  
 Yes.

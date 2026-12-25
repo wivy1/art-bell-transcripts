@@ -2798,7 +2798,13 @@ There can be no verification, but there obviously there are some old traditions 
 Very good. Line two, you're on the air with James Templar in Las Vegas. Good morning.
 
 [02:38:59] Caller 53:  
-Yes, good morning, Art. Hello. Yes, Art.
+Yes, good morning, Art.
+
+[02:39:01] Art Bell:  
+Hello.
+
+[02:39:02] Caller 53:  
+Yes, Art.
 
 [02:39:02] Art Bell:  
 Yes, do you have a question, sir?

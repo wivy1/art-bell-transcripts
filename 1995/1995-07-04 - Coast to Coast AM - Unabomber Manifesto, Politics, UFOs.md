@@ -2350,10 +2350,10 @@ How you doing?
 Oh, I'm fine. Oh, I remember you couldn't turn your radio down. Yeah.
 
 [03:32:44] Caller 31 (Mike):  
-Yeah, I didn't have a remote and I couldn't get to it, and I didn't want to. I -
+Yeah, I didn't have a remote and I couldn't get to it, and I didn't want to.
 
 [03:32:48] Art Bell:  
-Understand. Yes.
+I understand. Yes.
 
 [03:32:50] Caller 31 (Mike):  
 So you know, I was listening to that guy earlier, you know, about the program, you know, about this new killer. It reminded me of a story went around some guy in L.A. did that about six years ago, and he got about six or seven hundred people involved in this whatever kind of chemical he came up with. Well, you know, they all they didn't succeed. Let's put it that way, because you hit right on the nail head. It's symptom of the disease. Yeah, that's it right there. Yeah, and that's about all I want to say with it.

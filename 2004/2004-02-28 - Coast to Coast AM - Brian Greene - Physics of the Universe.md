@@ -2028,16 +2028,31 @@ Let's just suppose that I had a communication device that worked all the way acr
 Yes, interesting question. All right, fine, doctor.
 
 [02:37:38] Brian Greene:  
-Well, do you mind if I make it actually something that is actually physically realizable? Say, you're going near the speed of light. Okay,
+Well, do you mind if I make it actually something that is actually physically realizable? Say, you're going near the speed of light.
 
 [02:37:44] Art Bell:  
-All right, exactly the speed of light. Let's back off. Yes, past the limit.
+Okay. All right.
 
-[02:37:47] Unknown Speaker 1:  
+[02:37:44] Brian Greene:  
+As opposed to exactly the speed of light.
+
+[02:37:45] Art Bell:  
+Let's back it off. Yes, past the limit there.
+
+[02:37:47] Brian Greene:  
+Yeah. So, if you're going near the speed of light, but not exactly the speed of light,
+
+[02:37:51] Art Bell:  
 Yeah.
 
-[02:37:48] Brian Greene:  
-So, if you're going near the speed of light, but not exactly the speed of light, again, Einstein says you can't go exactly the speed of light. Then, indeed, the communication that you'd have with your wife could be precisely as you're describing. She would say it's now Monday, and the signal would reach you at some point, and you would receive it, and you would hear her saying it's Monday.
+[02:37:51] Brian Greene:  
+Again, Einstein says you can't go exactly the speed of light.
+
+[02:37:54] Art Bell:  
+Right.
+
+[02:37:54] Brian Greene:  
+Then, indeed, the communication that you'd have with your wife could be precisely as you're describing. She would say it's now Monday, and the signal would reach you at some point, and you would receive it, and you would hear her saying it's Monday.
 
 [02:38:06] Art Bell:  
 Oh, but doctor, wouldn't her voice be moving so quickly that you would have to record it and slow it down to even understand what she was saying?

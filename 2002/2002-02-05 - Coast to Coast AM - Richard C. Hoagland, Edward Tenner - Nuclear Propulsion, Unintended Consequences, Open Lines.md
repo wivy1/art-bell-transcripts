@@ -895,10 +895,22 @@ The number one item that interests me beyond all reason is time travel, as you k
 Well, here's an interesting one. Before I go to the phones, imagine that our radio antennas picked up a signal from aliens in a galaxy far away. What would we want to say back to them? Would we want to make them like us? Would we want to be honest about our human failings? We're woefully unprepared to reply to a message from the stars, according to a psychologist, Douglas Vakoch, whose job is to think about just that. What should we say to aliens that would reflect something universal about all six billion of us on Earth? And I wonder how you would answer that question. In other words, I don't know. When you meet somebody, and I'm talking now about an individual earthly basis, when you meet somebody, you put your best foot forward, which many times means that you tell little white lies or even gray lies about yourself, one way or the other, or you try and talk yourself up a little bit, right? You put your best foot forward. Now, if we were talking to an alien race, had the opportunity to respond to a radio or light signal, as you know, SETI is off looking at light here shortly. They think they may make contact. If we were to make contact, what indeed would we say back to an alien race what we what would we say? Would we put our best foot forward? Would we not tell the aliens about the wars we've had, about nuclear power, about putting nuclear weapons into space? Would we not tell them about our failings socially? Would we advertise ourselves as a highly advanced society, fully prepared and peaceful, and oh yes, peaceful, no wars, not down here, folks? Or would we tell them the unvarnished truth? This kind of an interesting question, isn't it?
 
 [01:09:51] Art Bell:  
-Wildcard line, you're on the air. Open lines all the way. Go ahead. Hello. Hello. Yes, you're on the air, sir.
+Wildcard line, you're on the air. Open lines all the way. Go ahead. Hello.
+
+[01:09:57] Caller 1 (Rick):  
+Hello.
+
+[01:09:58] Art Bell:  
+Yes, you're on the air, sir.
 
 [01:09:59] Caller 1 (Rick):  
-Hi, Art. Hi. This is Rick in San Diego.
+Hi, Art.
+
+[01:10:00] Art Bell:  
+Hi.
+
+[01:10:00] Caller 1 (Rick):  
+This is Rick in San Diego.
 
 [01:10:01] Art Bell:  
 Yes, Rick.
@@ -1220,7 +1232,13 @@ I don't know, but stranger things have held up in court.
 Yes, they have. Have a very, very good night. Stranger things have held up in court, indeed. They're probably going to get a no comment or just a flat denial. And so, you know, it may serve the purpose of his defense. The job of the defense attorneys, I suppose, in this case, would be to convince a jury that our government would do such a thing, and in fact, in this case, may well have to the point of reasonable doubt. It is the first such case I've ever heard of being defended in this way. I saw a very interesting program last night that I'm inclined to want to talk to you about. I may hear shortly. East of the Rockies, you are on the air. Hello.
 
 [01:28:45] Caller 6 (Mike):  
-Hi, Art. Hi. I have a car that I think tried to kill my fiancee. It hated her.
+Hi, Art.
+
+[01:28:46] Art Bell:  
+Hi.
+
+[01:28:47] Caller 6 (Mike):  
+I have a car that I think tried to kill my fiancee. It hated her.
 
 [01:28:51] Art Bell:  
 Christine.

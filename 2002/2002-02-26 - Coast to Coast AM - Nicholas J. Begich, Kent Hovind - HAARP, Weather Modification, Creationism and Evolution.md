@@ -335,7 +335,13 @@ I heard last night the guy from Seattle. Yeah, it's been like that. Anyway, I'll
 All right, take care. Yeah, we'll cover that as extensively and update you as best we can. William Thomas is doing more of the real research than anybody else I know, both on the investigative and scientific side. We'll get some information tomorrow night. Wildcard line, you're on the air. Hello.
 
 [00:32:17] Caller 2:  
-Yeah, Art. Hello. Yes. Yeah, I was thinking we ought to have a call-in line for meteorologists that are fed up with lying about this high clouds, partially cloudy sky today. When obviously these aren't high clouds, and they were just unbelievable today up in the northern California, just all day long, day in day out, from the early morning and then on to the late night, and they're still at nighttime. They're up there right now, coming up across the sky, covering the sky.
+Yeah, Art.
+
+[00:32:18] Art Bell:  
+Hello.
+
+[00:32:19] Caller 2:  
+Yes. Yeah, I was thinking we ought to have a call-in line for meteorologists that are fed up with lying about this high clouds, partially cloudy sky today. When obviously these aren't high clouds, and they were just unbelievable today up in the northern California, just all day long, day in day out, from the early morning and then on to the late night, and they're still at nighttime. They're up there right now, coming up across the sky, covering the sky.
 
 [00:32:54] Art Bell:  
 What's your guess? What do you think they're doing?
@@ -1316,7 +1322,13 @@ Oh, well.
 Yeah, that's disappointing. Too bad for him. East of the Rockies, you're on the air with Doctor Kent Hovind. Hi.
 
 [01:26:26] Caller 6 (Larry):  
-Hi, Art. Hello. How are you?
+Hi, Art.
+
+[01:26:27] Art Bell:  
+Hello.
+
+[01:26:27] Caller 6 (Larry):  
+How are you?
 
 [01:26:28] Art Bell:  
 I'm okay.

@@ -683,7 +683,7 @@ Is this something that you would do only after you have become aware that you ha
 [00:45:56] Wayne Green:  
 I would recommend it as a preventative. Why? Why wait? Why wait? I said, for heaven's sake, read the book. It could save your life.
 
-[00:46:05] Unknown Speaker 1:  
+[00:46:05] Art Bell:  
 All right.
 
 [00:46:06] Wayne Green:  
@@ -866,16 +866,13 @@ So you consider yourself lucky?
 In that respect, yes.
 
 [00:59:26] Art Bell:  
-You know, you sent me a little list of. Well, I guess before we get away from this, look this this electric bioelectric.
-
-[00:59:36] Unknown Speaker 2:  
-Bioelectric
+You know, you sent me a little list of. Well, I guess before we get away from this, look this this electric bioelectric. Bioelectric
 
 [00:59:38] Wayne Green:  
-Describes all about it. Bioelectrifier.
+Describes all about it.
 
-[00:59:42] Art Bell:  
-All right. Every time we do a show like this, people say, "Oh, geez, I tried to get the address or the number for Wayne Green, and I missed it, and I really desperately need to know about the bioelectrifier." And I will tell you, Wayne, I've had a lot of good feedback on after shows we've done with regard to results on this, so how do they get that, or how do they get the list that you've got of the now 90-plus books that you're crazy if you don't read?
+[00:59:40] Art Bell:  
+Bioelectrifier. All right. Every time we do a show like this, people say, "Oh, geez, I tried to get the address or the number for Wayne Green, and I missed it, and I really desperately need to know about the bioelectrifier." And I will tell you, Wayne, I've had a lot of good feedback on after shows we've done with regard to results on this, so how do they get that, or how do they get the list that you've got of the now 90-plus books that you're crazy if you don't read?
 
 [01:00:10] Wayne Green:  
 Okay, what you want to do is write to Wayne Green, Peterborough, New Hampshire, like in Peter Rabbit, and it doesn't seem to make any difference how you spell it, and the ZIP code is the magic thing: 03458. 345 is easy to remember, right? You have to remember the 0 and the 8 on the other end.
@@ -925,7 +922,7 @@ Well, I did the same thing with computers.
 [01:01:40] Art Bell:  
 I know, and we'll talk about that in a moment. Stay right there.
 
-[01:01:53] Unknown Speaker 3 (recording):  
+[01:01:53] Unknown Speaker 1 (recording):  
 This is CBC.
 
 [01:02:15] Ross Mitchell (recording):  
@@ -1135,7 +1132,7 @@ All right.
 [01:17:10] Wayne Green:  
 Wayne Green had a submarine rest camp on Majuro Atoll in 1944, where several of my submarine buddies that were there at the rest camp talked with the natives, and they were telling about a plane that had crashed in the Marshall Islands seven years previously, with a woman pilot and a man navigator. The man got hurt in the crash when they tried to land on the beach, and the Japanese came along a few days later, picked up the plane and the two people, and took them to Saipan. Now I just happened to be there at that place. If you look at the map, you'll see that the logical thing to do if you miss Howland Island is to go northwest toward the Marshall Islands because there's a lot of them and they're close together and it's the only place where you're going to definitely, positively find an island.
 
-[01:18:16] Unknown Speaker 4:  
+[01:18:16] Art Bell:  
 Right.
 
 [01:18:17] Wayne Green:  
@@ -1174,7 +1171,7 @@ Well, no, I don't think so. I think it's more bureaucracy than anything else, be
 [01:20:18] Art Bell:  
 Okay. All right.
 
-[01:20:19] Unknown Speaker 5:  
+[01:20:19] Wayne Green:  
 Okay.
 
 [01:20:20] Art Bell:  
@@ -1189,14 +1186,26 @@ All right. What I would like to do when we come back from the top of the hour he
 [01:20:44] Wayne Green:  
 No. I have a little rasp in the throat. That's all.
 
-[01:20:49] Unknown Speaker 1:  
-Huh.
+[01:20:49] Art Bell:  
+Huh. Well, my experience is little rasps in the throat turn out later to be colds.
 
-[01:20:50] Wayne Green:  
-Well, my experience is little rasps in the throat turn out later to be colds. I haven't had a cold in ages. Really? No. And you attribute that to? Well, I I've been bioelectrifying myself for some time. Oh,
+[01:20:57] Wayne Green:  
+I haven't had a cold in ages.
+
+[01:20:59] Art Bell:  
+Really?
+
+[01:21:00] Wayne Green:  
+No.
+
+[01:21:00] Art Bell:  
+And you attribute that to?
+
+[01:21:02] Wayne Green:  
+Well, I I've been bioelectrifying myself for some time.
 
 [01:21:06] Art Bell:  
-You have?
+Oh, you have?
 
 [01:21:06] Wayne Green:  
 Oh, yeah.
@@ -2132,11 +2141,8 @@ News.
 [02:12:41] Wayne Green:  
 It is not going to help you. Either get sun or get ultraviolet, and for goodness' sakes, read the Doctor Douglass book on it. Wonderful book on it.
 
-[02:12:51] Unknown Speaker 6:  
-Sorry,
-
-[02:12:52] Art Bell:  
-East of the Rockies. You're on the air with Wayne Green. Where are you, please?
+[02:12:51] Art Bell:  
+Sorry, east of the Rockies. You're on the air with Wayne Green. Where are you, please?
 
 [02:12:56] Caller 10:  
 I'm in Casper, Wyoming.
@@ -2153,11 +2159,8 @@ CB. Just say it, sir. CB, right?
 [02:13:23] Caller 10:  
 Yeah, CB.
 
-[02:13:23] Unknown Speaker 7:  
-Yep,
-
-[02:13:24] Art Bell:  
-CB.
+[02:13:23] Art Bell:  
+Yep, CB.
 
 [02:13:26] Caller 10:  
 And when the father says- you talk to the father about the kids getting interested in it at 12, 13, he says, "I don't want my sons associating with that kind of people," and hangs up. And other people say that "Since you got people from 19 in there, I don't want any part of it." We had a group of about 40 club members, and now we got about 10 or 15 now. Ex-CB has got it because-
@@ -2447,7 +2450,7 @@ All right. All right. The second question is real quick. The ARRL, we were talki
 [02:28:44] Wayne Green:  
 Never mind that
 
-[02:28:47] Unknown Speaker 8:  
+[02:28:47] Unknown Speaker 2:  
 Is that way. Is there
 
 [02:28:50] Caller 14:  
@@ -3178,7 +3181,7 @@ Really.
 [02:58:15] Wayne Green:  
 And it's well, and it's very simple. All you do is measure your pulse and find out what your resting pulse is, and then either sniff or taste, you know, some food that you might be allergic to, and see what happens to your pulse in fifteen minutes and thirty minutes later. If it's up, then you're allergic to it.
 
-[02:58:35] Unknown Speaker 9:  
+[02:58:35] Art Bell:  
 What?
 
 [02:58:36] Wayne Green:  
@@ -3691,11 +3694,11 @@ Yes, and it's a lifelong thing I've wanted to do.
 [03:18:07] Wayne Green:  
 Imagine finding out that the pyramid is made of concrete blocks instead of rock.
 
-[03:18:16] Unknown Speaker 1:  
-Yes,
+[03:18:16] Art Bell:  
+Yes, yes. Imagine.
 
-[03:18:17] Wayne Green:  
-Yes. Imagine. And so forth.
+[03:18:20] Wayne Green:  
+And so forth.
 
 [03:18:21] Art Bell:  
 First-time caller line. I'm sorry, Wayne. We're so short on time. You're on the air with Wayne Green. Hello.
@@ -3727,11 +3730,8 @@ Well, we need to know more about it. I'm- I do not trust much that I've read abo
 [03:18:54] Caller 33:  
 Well, I have plans for it. It's not hard to make.
 
-[03:18:59] Unknown Speaker 10:  
-Yeah.
-
-[03:19:01] Wayne Green:  
-So I'll be interested in finding out more real data on it.
+[03:18:59] Wayne Green:  
+Yeah. So I'll be interested in finding out more real data on it.
 
 [03:19:05] Caller 33:  
 Okay. And one other point I want to- And a Rife machine also.

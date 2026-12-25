@@ -1062,10 +1062,7 @@ You mentioned this was an exchange, right? Not a slaughterhouse.
 No, no. But the thing that is weird about that is that it she does have kind of a medicinal, clinical, matter of fact kind of tone in her voice, almost like she's performing a procedure. Or
 
 [01:26:38] Art Bell:  
-Yeah,
-
-[01:26:39] Art Bell:  
-I'll give you that. I'll give you that. Sure.
+Yeah, I'll give you that. I'll give you that. Sure.
 
 [01:26:41] Jimmy Chunga:  
 But what you know the context of it, we have no clue. We don't know.

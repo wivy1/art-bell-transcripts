@@ -26,10 +26,10 @@ Yes, and stronger winds and global warming. You're going to hear all about it fr
 Excuse me, with that, what was the percentage, please?
 
 [00:03:25] Linda Moulton Howe:  
-60%. Sixty. Zero percent.
+60%. Six zero percent.
 
 [00:03:27] Art Bell:  
-60%.
+Sixty? 60%.
 
 [00:03:28] Linda Moulton Howe:  
 Yep. And to keep that in perspective, that happens in the spring. There is this cyclic ebb and flow at both the North and the South Poles because the stratosphere is so cold, and that's when the sun comes back from winter into spring, and that's when the ozone holes have been getting large every year. And then they tend to fill up a little bit as the summer goes, and then they start widening again. And this was huge in the Arctic. We've been used to the Antarctic being big, but this was big for the Arctic. Now, the lead U.S. atmospheric physicist on this mission is Dr. Paul Newman at the NASA Goddard Space Flight Center in Greenbelt, Maryland. Since the ozone layer was supposed to be improving after nations agreed at the beginning of the 1980s to cut back chlorofluorocarbon emissions, known as CFCs, I ask him why ozone over the Arctic today is now 15% below where it was in the early 1970s. Here is Dr. Paul Newman from NASA Goddard.

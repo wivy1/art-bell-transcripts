@@ -1351,7 +1351,7 @@ Well, Budd and I, we we did not ask the question, "Have you ever been abducted?"
 Oh yes, yes, yes, sure.
 
 [02:27:37] David Jacobs:  
-So, but we know that people who are not abductees say no to these questions in very high frequency, and people who are say yes a lot. so we were able to extrapolate that that you know a fairly high percentage of the people out there, maybe six seven percent, maybe even more, were saying yes to these. But but we cooked the figures to get them down to 2% because we figured that politically going going forward in the media,
+So, but we know that people who are not abductees say no to these questions in very high frequency, and people who are say yes a lot. so we were able to extrapolate that that you know a fairly high percentage of the people out there, maybe 6, 7%, maybe even more, were saying yes to these. But but we cooked the figures to get them down to 2% because we figured that politically going going forward in the media,
 
 [02:27:59] Art Bell:  
 You're kidding.

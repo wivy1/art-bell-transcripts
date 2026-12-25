@@ -1685,7 +1685,13 @@ The other thing I wanted to ask: Have you ever heard of anyone that had successf
 No, I have not, sir. But that doesn't mean that it has not occurred. I think I think that there are people who have successfully withdrawn from the Social Security program. Now, I'm not sure that there are people who have recovered their money. I would tend to doubt that one, but who knows? Wildcard line, you're on the air.
 
 [02:42:07] Caller 30:  
-Yes, hi, Art. Hello. Say, I've got that same exact document that you got. In fact, I was trying to get it over to you, but Keith kind of beat me to it.
+Yes, hi, Art.
+
+[02:42:08] Art Bell:  
+Hello.
+
+[02:42:09] Caller 30:  
+Say, I've got that same exact document that you got. In fact, I was trying to get it over to you, but Keith kind of beat me to it.
 
 [02:42:16] Art Bell:  
 Well, now it's available for everybody.

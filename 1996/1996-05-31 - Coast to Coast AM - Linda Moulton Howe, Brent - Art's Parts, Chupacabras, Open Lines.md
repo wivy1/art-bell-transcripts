@@ -2626,10 +2626,22 @@ All right, one one last thing. I told my most of my friends how sometimes Art Be
 Strangle him. Yeah.
 
 [03:20:09] Caller 46 (Steve):  
-You got that? Yeah. Mm-hmm. I love you. See you.
+You got that?
 
-[03:20:12] Art Bell:  
-Bye-bye. First time caller line. You're on the air. Hello.
+[03:20:10] Art Bell:  
+Yeah. Mm-hmm.
+
+[03:20:11] Caller 46 (Steve):  
+I love you.
+
+[03:20:11] Art Bell:  
+See you.
+
+[03:20:12] Caller 46 (Steve):  
+Bye-bye.
+
+[03:20:13] Art Bell:  
+First time caller line. You're on the air. Hello.
 
 [03:20:15] Caller 47:  
 Hello, Art Bell.

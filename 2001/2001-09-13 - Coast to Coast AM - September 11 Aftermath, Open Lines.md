@@ -317,7 +317,7 @@ Well, that's exactly right. Because I mean, really, if we go to battle, who are 
 [00:20:01] Art Bell:  
 Well, we don't know yet. I'm going to hold it there because we're right here at the bottom of the hour. We don't know yet. Unlike that man, if you're anywhere else in the world, I should remind all of you: we have a toll-free international line. You can get the code, the country code for your country, on my website, `artbell.com`, and then, or and or you can go to the AT&T operator, and we'd urge you to do so, toll-free from anywhere in the world. Have her dial 800-893-0903. From the high desert, this is Coast to Coast AM.
 
-[00:21:35] Ross Mitchell:  
+[00:21:35] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:22:11] Art Bell:  
@@ -892,7 +892,7 @@ Well, and to further point, make the point, if you do that with each one of thes
 [01:02:39] Art Bell:  
 Well, that's a good point. But sir, in the case of I've got to leave because we've got a break coming up. In the case of four airliners to have that lower number, I think absolutely causes suspicion about what you just talked about. Did they try it in the past? I don't know, but it would be immediately obvious to investigators looking into the manifests of these aircraft. I'm Art Bell in open lines all night long.
 
-[01:04:18] Ross Mitchell:  
+[01:04:18] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:04:55] Art Bell:  
@@ -1845,7 +1845,7 @@ I speak for a lot of other people when I say I want to help. You know, I want to
 [02:24:49] Art Bell:  
 It is helping, sir. Thank you. Even the gesture and words like yours, well, they help.
 
-[02:26:32] Ross Mitchell:  
+[02:26:32] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:27:08] Art Bell:  

@@ -956,16 +956,16 @@ Well okay you as I say and it's been up there for quite some time because there'
 And the other question was, he speaks about these things so matter-of-factly, but I think a lot of the scientific community is very skeptical about paranormal phenomena.
 
 [01:25:42] Art Bell:  
-Sure they
+Sure they are.
 
 [01:25:43] Caller 10:  
-Are. And what I wanted to know is, did he have some kind of a mechanism, a physical mechanism, some physics we don't understand yet, by which this remote viewing or other paranormal things might might happen?
+And what I wanted to know is, did he have some kind of a mechanism, a physical mechanism, some physics we don't understand yet, by which this remote viewing or other paranormal things might might happen?
 
 [01:25:55] Edward A. Dames:  
-We use no equipment. No, I
+We use no equipment.
 
 [01:25:58] Caller 10:  
-Don't mean that. I mean, what physics, or how is it that these you're able to remote view by means that we don't understand right now? What physics do we need to understand in order to understand what you're doing?
+No, I don't mean that. I mean, what physics, or how is it that these you're able to remote view by means that we don't understand right now? What physics do we need to understand in order to understand what you're doing?
 
 [01:26:10] Art Bell:  
 All right, is there a way to understand it through traditional physics? How about that?

@@ -1244,11 +1244,11 @@ You're looking for jurors.
 [00:48:41] Art Bell:  
 Yes.
 
-[00:48:42] Art Bell:  
-For to judge,
+[00:48:42] Caller 21 (Sharon):  
+For-
 
 [00:48:44] Art Bell:  
-To judge people's, you know, stories.
+To judge, to judge people's, you know, stories.
 
 [00:48:49] Caller 21 (Sharon):  
 Oh, well, what I'll do is because I have two ears and one mouth, maybe I'll listen.

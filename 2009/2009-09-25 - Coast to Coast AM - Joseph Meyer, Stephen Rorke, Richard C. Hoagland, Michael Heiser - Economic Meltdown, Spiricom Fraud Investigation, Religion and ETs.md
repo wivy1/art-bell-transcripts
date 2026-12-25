@@ -946,10 +946,10 @@ See, to me, this is the fun and important part of this. We're all basically spea
 But you know, Richard, see this person is right. Why CBN receptive to Richard? Because they put a human face on God and Satan. Why not Mars too? So from their perspective, they allow you to fit in only as far as they want you to fit in, Richard. If it's a human face, it's because they're human centric and humans are the only thing. And if it's on Mars, it's because God put the human face there as a dedication to the work He did here on Earth.
 
 [01:45:00] Richard C. Hoagland (recording):  
-And how is
+And how is-
 
-[01:45:00] Richard C. Hoagland (recording):  
-Which is the only work he did,
+[01:45:00] Art Bell (recording):  
+Which is the only work he did!
 
 [01:45:02] Richard C. Hoagland (recording):  
 And how is this any different than the Saganites, those people who think we're unique, or the nearest ETs are light years away and can never come here because they don't know how to build spaceships,

@@ -76,11 +76,8 @@ I've seen movies about people like you. They're just about your age too.
 [00:10:42] Caller 1 (Joseph):  
 Ah.
 
-[00:10:43] Unknown Speaker 1:  
-Ah.
-
-[00:10:44] Art Bell:  
-Probably better you don't watch those kind of movies.
+[00:10:43] Art Bell:  
+Ah. Probably better you don't watch those kind of movies.
 
 [00:10:47] Caller 1 (Joseph):  
 I probably, I might have seen one of them.
@@ -476,12 +473,12 @@ Maybe you dreamed you were in the NFL.
 Ah.
 
 [00:30:32] Art Bell:  
-Had a rotator cuff thing or something. Not me.
+Had a rotator cuff thing or something.
 
 [00:30:36] Caller 7:  
-I'm not into football.
+That's not me. I'm not into football.
 
-[00:30:40] Unknown Speaker 2:  
+[00:30:40] Art Bell:  
 Oh.
 
 [00:30:41] Caller 7:  
@@ -502,11 +499,8 @@ Yeah.
 [00:30:56] Art Bell:  
 How does your husband feel about this dream time physicality?
 
-[00:30:59] Unknown Speaker 3:  
-Yeah.
-
-[00:31:00] Caller 7:  
-Well, he actually has a lot of problems with it. He he puts himself at a distance when I get in bed because he's always afraid I'm going to hit him in the eye with my elbow as I slam it down. And I also have this tendency of bicycling off all the blankets because I move my legs in my sleep. So when I wake up in the morning, I'm absolutely exhausted because I do all my these calisthenics in my sleep.
+[00:30:59] Caller 7:  
+Yeah, well, he actually has a lot of problems with it. He he puts himself at a distance when I get in bed because he's always afraid I'm going to hit him in the eye with my elbow as I slam it down. And I also have this tendency of bicycling off all the blankets because I move my legs in my sleep. So when I wake up in the morning, I'm absolutely exhausted because I do all my these calisthenics in my sleep.
 
 [00:31:28] Art Bell:  
 As is probably your husband. you know, from dodging you, from dodging you, or something.
@@ -694,14 +688,14 @@ It would be true, you don't want it really out, right?
 [00:35:54] Caller 9:  
 Exactly.
 
-[00:35:55] Unknown Speaker 4:  
-Huh.
+[00:35:55] Art Bell:  
+Uh-huh.
 
 [00:35:55] Caller 9:  
-Because of operational security. Yeah,
+Because of operational security.
 
 [00:35:58] Art Bell:  
-But see, there's always a real good out. I mean, you can say, well, it was the Art Bell show, but then, see, you want to be careful about sounding even more credible, and then adding adding to the credibility of the statement. Now, see what I mean?
+Yeah, but see, there's always a real good out. I mean, you can say, well, it was the Art Bell show, but then, see, you want to be careful about sounding even more credible, and then adding adding to the credibility of the statement. Now, see what I mean?
 
 [00:36:11] Caller 9:  
 Yeah, I'm like I said, I cannot confirm it or I
@@ -1168,7 +1162,7 @@ Right?
 [01:11:18] Clif High:  
 And so I got a feeling for what was going on, and then I started looking into the individual data sets that the individual dots represented.
 
-[01:11:25] Unknown Speaker 5:  
+[01:11:25] Art Bell:  
 Right.
 
 [01:11:26] Clif High:  
@@ -1261,11 +1255,8 @@ We did, but it was in June. It was months ahead of schedule.
 [01:18:02] Art Bell:  
 You saw it. You saw it in
 
-[01:18:03] Unknown Speaker 6:  
-The
-
 [01:18:03] Clif High:  
-Event.
+Months ahead of the event.
 
 [01:18:03] Art Bell:  
 You saw it in June,
@@ -1300,7 +1291,7 @@ That is a very good analogy. Spread spectrum is transmitting, perhaps sequential
 [01:19:34] George Ure:  
 Exactly, and and that's really what in a sense what Princeton's doing. They're picking up the the change in the noise as as a burst of spread goes by.
 
-[01:19:49] Unknown Speaker 5:  
+[01:19:49] Art Bell:  
 Right.
 
 [01:19:50] George Ure:  
@@ -1339,7 +1330,7 @@ Probably the original work.
 [01:21:48] Art Bell:  
 Based on what you saw as an output, right? Right. Then at two sixty, it's over four hundred now. Well, gee, you're doing very well. Okay, that was one big question. Now we'll proceed into the, I don't know the, I guess the the heart of of what's coming because they will have predictions for us based on what they know.
 
-[01:22:29] Unknown Speaker 7:  
+[01:22:29] Unknown Speaker 1:  
 Once upon a time, did one thousand times before?
 
 [01:23:55] Ross Mitchell (recording):  
@@ -2116,7 +2107,7 @@ You don't think, do you, that they're utilizing any technology like we've been d
 [02:18:26] Clif High:  
 I think more likelihood that it's occurring now than two years ago.
 
-[02:18:33] Unknown Speaker 8:  
+[02:18:33] Art Bell:  
 Huh?
 
 [02:18:33] Clif High:  
@@ -2269,7 +2260,7 @@ This would be a tool that a government could use against terrorism, obviously, r
 [02:34:49] Clif High:  
 Correct.
 
-[02:34:50] Unknown Speaker 9:  
+[02:34:50] George Ure:  
 Yep.
 
 [02:34:50] Art Bell:  

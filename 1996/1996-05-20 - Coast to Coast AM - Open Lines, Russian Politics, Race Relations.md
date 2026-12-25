@@ -1188,7 +1188,19 @@ And you're willing to argue them on the air?
 You betcha, Kimosabi.
 
 [01:24:38] Art Bell:  
-All right. What is your first name? Douglas. Douglas. Okay, Douglas. You're on. Hold on a second while I find somebody to debate you. All right? Okay. All right. That's Douglas, and he agrees with the statements made in the Turner diaries. Now we're going to screen calls and find somebody who radically disagrees, and we will then have a debate. And let me see. Do you disagree with the Turner diaries statement?
+All right. What is your first name?
+
+[01:24:40] Caller 23 (Douglas):  
+Douglas.
+
+[01:24:41] Art Bell:  
+Douglas. Okay, Douglas. You're on. Hold on a second while I find somebody to debate you. All right?
+
+[01:24:48] Caller 23 (Douglas):  
+Okay.
+
+[01:24:49] Art Bell:  
+All right. That's Douglas, and he agrees with the statements made in the Turner diaries. Now we're going to screen calls and find somebody who radically disagrees, and we will then have a debate. And let me see. Do you disagree with the Turner diaries statement?
 
 [01:25:06] Caller 24 (Curtis):  
 Yes, I do.
