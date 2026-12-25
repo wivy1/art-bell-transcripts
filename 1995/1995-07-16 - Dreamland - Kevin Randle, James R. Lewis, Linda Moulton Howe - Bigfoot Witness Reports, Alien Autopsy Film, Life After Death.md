@@ -861,7 +861,7 @@ Well, it depends on the perspective you want you want to take on that. I mean, I
 Oh, yes.
 
 [01:03:33] James R. Lewis:  
-But when an angel does something, the the people in the book say God did such and such and so and so. Even though they describe the angel as doing it, they always ascribe ascribe what the angel you know accomplishes to the Almighty, and the focus is never on the angel per se, and you know the the focus on angels is, I think, from a traditional religious point of view, kind of problematic because you're taking taking the attention away from God and you're focusing it on God's agents.
+But when an angel does something, the people in the book say God did such and such and so and so. Even though they describe the angel as doing it, they always ascribe ascribe what the angel you know accomplishes to the Almighty, and the focus is never on the angel per se, and you know the the focus on angels is, I think, from a traditional religious point of view, kind of problematic because you're taking taking the attention away from God and you're focusing it on God's agents.
 
 [01:04:08] Art Bell:  
 And that is indeed what you believe. Angels are God's agents, not spirits that have once been earthbound.
@@ -869,7 +869,7 @@ And that is indeed what you believe. Angels are God's agents, not spirits that h
 [01:04:14] James R. Lewis:  
 Well, I think that there's a lot of confusion in contemporary in contemporary angel literature. In tradition, angels were a separate order of creation. Yes, and that that's very clear in our in the Western religious tradition.
 
-In the contemporary angel literature, that that boundary gets not just confused, but it seems like it drops, so that my dead uncle George, who comes and helps me, I start describing him as an angel. And then even in some of the popular movies, we see people dying, and we see them portrayed in heaven as having wings, which was traditionally just described to angels and not departed human beings. But I think the the contemporary angel literature really collapses those boundaries, and so that any kind of visitation from the other side is thought of as being angelic.
+In the contemporary angel literature, that that boundary gets not just confused, but it seems like it drops, so that my dead uncle George, who comes and helps me, I start describing him as an angel. And then even in some of the popular movies, we see people dying, and we see them portrayed in heaven as having wings, which was traditionally just described to angels and not departed human beings. But I think the contemporary angel literature really collapses those boundaries, and so that any kind of visitation from the other side is thought of as being angelic.
 
 [01:05:18] Art Bell:  
 Does this mean I might get wings? I mean, I've always said I kind of always envisioned. I like the wing part of it, but
@@ -911,7 +911,7 @@ Yeah.
 And when I looked back, he was gone. But I saw him, plain as day. All right. How is that possible?
 
 [01:06:42] Art Bell:  
-Well, all right. It is. Actually, it leads us into an interesting area. Apparitions, generally, Doctor. I have several photographs that I believe to be photographs of of real ghosts. Yeah. And I solicit and I want those photographs. And anybody who sends them to me is rewarded somehow or another. They'll get it in my book or whatever. But are there apparitions? Are there ghosts? And can they be indeed photographed? And what do you think that lady saw?
+Well, all right. It is. Actually, it leads us into an interesting area. Apparitions, generally, Doctor. I have several photographs that I believe to be photographs of real ghosts. Yeah. And I solicit and I want those photographs. And anybody who sends them to me is rewarded somehow or another. They'll get it in my book or whatever. But are there apparitions? Are there ghosts? And can they be indeed photographed? And what do you think that lady saw?
 
 [01:07:15] James R. Lewis:  
 Well, it's hard to tell what she saw because she was coming directly out of a dream state. And when you're in a dream state, you're already in an altered state of consciousness. And as you know, when you first wake up, you're still sort of back in a dream, and so I think that that her consciousness was much more open when she woke up, so that perhaps she could see something on the other side. Perhaps she saw, you know, something that was more mentally produced, like a dream image.

@@ -512,10 +512,10 @@ You organized a whole bunch of them, or what would you call them? Oh, I guess ex
 Well, not in the beginning. My very first trip, I was going alone. I had moved to Miami, Florida, and I organized myself. I always wanted to live in Miami, and I had worked with the FAA, and I had some problems there that I just couldn't tolerate. They were buying useless parts for 86,000% markup, things like this, and I discovered it. And my position was fairly responsible, and I just couldn't, I couldn't handle that. So I realized the air traffic control system was in serious trouble. Met a fellow by the name of F. Lee Bailey. I'm sure you've heard of him.
 
 [01:00:39] Art Bell:  
-I've spoken with F. Lee. Yes,
+I've spoken with F. Lee.
 
 [01:00:41] Robert W. Morgan:  
-And he and Ed Genata, he had formed PATCO, which unfortunately ran up against Ronald Reagan. But I thought I spoke to him, and I just couldn't go on. And they said, "Well, why don't you resign, write a book?" So I did. It was called "The Life Jugglers." But anyway, it was about the situation. I got to Miami, and I thought, "I'm going to the mountains." And I had run a probability, a statistical program, and I had chosen places in America, or in North America actually, where the ecology had not necessarily changed, not essentially, and that the systems, the ecosystems, could still support a life form such as that.
+Yes, and he and Ed Genata, he had formed PATCO, which unfortunately ran up against Ronald Reagan. But I thought I spoke to him, and I just couldn't go on. And they said, "Well, why don't you resign, write a book?" So I did. It was called "The Life Jugglers." But anyway, it was about the situation. I got to Miami, and I thought, "I'm going to the mountains." And I had run a probability, a statistical program, and I had chosen places in America, or in North America actually, where the ecology had not necessarily changed, not essentially, and that the systems, the ecosystems, could still support a life form such as that.
 
 [01:01:24] Art Bell:  
 Yeah, I guess you could sit down with a topographical, a really good map, and basically look at the totally isolated probable places.
@@ -1832,10 +1832,10 @@ Well, the major differentiation that I've been able to the primary thing that I'
 That's amazing.
 
 [02:46:25] Robert W. Morgan:  
-So that you'll have some fun with that. Yeah.
+So that you'll have some fun with that.
 
 [02:46:27] Caller 12:  
-Thanks a lot.
+Yeah, thanks a lot.
 
 [02:46:28] Art Bell:  
 All right, caller, thank you. And I've got a really, really interesting email here, Robert. It says, "Hi. In order for a scientific name to be valid, a type name-bearing specimen is needed. However, you don't need to shoot one. The best approach is to look for fossils in caves, especially ones that are natural traps. If Bigfoot exists, there are fossils gathering dust in museum. Paleontologists, including me, use search images. If you don't know what you're looking at, you don't recognize it. The way past this is to appeal to grad students. Post a reward for confirmed Bigfoot fossils. Offer a year's supply of beer, and the fossils will be found in a month." This from a paleontologist,

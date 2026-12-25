@@ -887,7 +887,7 @@ They make a noise. It sounds like a television or a radio in another room, and i
 Never anything directly said to you, though that you understood. You know, as in English.
 
 [00:49:58] Lawrence Notts:  
-No, it's just a modeled sound. It just sounds like something a radio that you can't completely hear the words to. You can hear the tone, voice tone, but you can't hear the the detail of the.
+No, it's just a modeled sound. It just sounds like something a radio that you can't completely hear the words to. You can hear the tone, voice tone, but you can't hear the detail of the.
 
 [00:50:11] Art Bell:  
 Lawrence, this is such an amazing story. Do you want to tell us what town you're in there in West Virginia?
@@ -1304,10 +1304,10 @@ Right. the The exorcism must must not have been as effective as it needed to be.
 Yes.
 
 [01:15:37] Katia Romanoff:  
-He needs to replant. It's not that difficult to to replant. Well,
+He needs to replant. It's not that difficult to replant.
 
 [01:15:42] Art Bell:  
-You heard him say he took a truck in there. Really cleaned the whole mess up that he he admitted it was a big mess. Cleaned it up and put a memorial up there, saying it was a burial ground. The whole thing.
+Well, you heard him say he took a truck in there. Really cleaned the whole mess up that he he admitted it was a big mess. Cleaned it up and put a memorial up there, saying it was a burial ground. The whole thing.
 
 [01:15:55] Katia Romanoff:  
 That must not have been enough to appease them, though.
@@ -1739,7 +1739,7 @@ Is it going to exist? I I often think that it's going to be stirred into the poo
 Be some of these lives that I've been in, or even the majority of them, have been lives that would have been parallel to my own. In other words, would have been going on when I was alive.
 
 [01:48:23] Katia Romanoff:  
-Yes. See, so there you are. You are touching, tapping into the pool of souls. We can reach out and touch. Computers can be connected. All the computers in in one office building can be connected. So why can't all the minds
+Yes. See, so there you are. You are touching, tapping into the pool of souls. We can reach out and touch. Computers can be connected. All the computers in one office building can be connected. So why can't all the minds
 
 [01:48:39] Art Bell:  
 In a network? Yeah.
@@ -1763,13 +1763,13 @@ Are they still going on?
 Yes. May I ask you how many instances of what I have just described to you you've heard of before? Is it is it rare or common or what?
 
 [01:49:05] Katia Romanoff:  
-It's neither rare nor common. Somewhere in in the middle there. I I hear say several cases of this per year. But now we've got many listeners, and it will be fun to to see how many have experienced it. Just two weeks ago, I I had a similar report. Really? Yeah. And I thought, Wow.
+It's neither rare nor common. Somewhere in the middle there. I I hear say several cases of this per year. But now we've got many listeners, and it will be fun to to see how many have experienced it. Just two weeks ago, I I had a similar report. Really? Yeah. And I thought, Wow.
 
 [01:49:28] Art Bell:  
 Now, now I'm not a dream researcher, but I have never heard of this before. You know, until it happened to me, I'd not heard of it or any reports of it, or I'd never had anything about it on my show either. With people saying this was happening to them, I've never had that.
 
 [01:49:43] Katia Romanoff:  
-It may be happening more now as awareness grows. We all get, again, we're all connected. Our minds are thinking on the same same wavelengths. The the whole cyclical time as we come back around to where we started from. Of course, I believe in linear time too. That's another argument.
+It may be happening more now as awareness grows. We all get, again, we're all connected. Our minds are thinking on the same same wavelengths. The whole cyclical time as we come back around to where we started from. Of course, I believe in linear time too. That's another argument.
 
 [01:50:05] Lauri Quinn Loewenberg:  
 And these dreams could be happening more often than we all realize, because how many dreams during the night do you actually remember?

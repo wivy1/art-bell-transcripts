@@ -1091,7 +1091,7 @@ I mean, if they really believe what you have said, and they really believe the m
 And then we have to question their consciousness and their evolution of spirit. You know, and they're you know saying the awareness level that they're at. Would they be aware that's suicide? They might not be.
 
 [01:13:21] Art Bell:  
-All right. Well, listen, we we're at the bottom of the hour, and we've got to pause again. When we come back, we're going to begin taking calls. I do have one more question for you that involves the whole cloning thing. Oh my, what a mess the cloning is. You know, if we can turn out infinite Art Bells or James Van Praaghs, are we turning out soulless beings, vessels uninhabited by any life form at all? We'll be back. Medium, spiritual medium, James Van Praagh, who now has the number one New York Times bestseller, his book called Talking to Heaven. Maybe you can get it in stores. Maybe not. A lot of stores are sold out right now, right, James?
+All right. Well, listen, we're at the bottom of the hour, and we've got to pause again. When we come back, we're going to begin taking calls. I do have one more question for you that involves the whole cloning thing. Oh my, what a mess the cloning is. You know, if we can turn out infinite Art Bells or James Van Praaghs, are we turning out soulless beings, vessels uninhabited by any life form at all? We'll be back. Medium, spiritual medium, James Van Praagh, who now has the number one New York Times bestseller, his book called Talking to Heaven. Maybe you can get it in stores. Maybe not. A lot of stores are sold out right now, right, James?
 
 [01:14:13] James Van Praagh:  
 Yes, they've been sold out, but I've told them please print more, and they have. So most people have it now.

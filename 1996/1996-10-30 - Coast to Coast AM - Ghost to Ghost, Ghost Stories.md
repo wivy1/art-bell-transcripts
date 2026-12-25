@@ -2569,7 +2569,7 @@ That would have been you. But I was I was very curious, and she seemed to be mov
 [02:12:17] Art Bell:  
 Uh huh.
 
-[02:12:18] Caller 28 (Mike):  
+[02:12:18] Art Bell:  
 And
 
 [02:12:20] Art Bell:  

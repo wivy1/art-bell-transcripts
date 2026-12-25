@@ -605,7 +605,7 @@ What's amazing, though, Art, is that the larger stones are in the West, not in t
 What do we know about the dating? When do we think these nine million pound stones were moved?
 
 [00:51:42] Glenn Kimball:  
-The nine million pound stones have been estimated to be somewhere around 1200, 1800 BC. However, there are archaeological sites that are much earlier than that that that are in the region as well. So when we're talking about the Egyptian pyramids, let's put this into some sort of a time frame here. We're talking about 2700 years BC. The nine million pound stones in America, around let's suggest that they're very old and they're 1800 years BC. So they're younger by about 900 years. However, the mining and the other kinds of processes that were going on in the West are even older than the dating of the pyramids. For example, are you there?
+The nine million pound stones have been estimated to be somewhere around 1200, 1800 BC. However, there are archaeological sites that are much earlier than that that are in the region as well. So when we're talking about the Egyptian pyramids, let's put this into some sort of a time frame here. We're talking about 2700 years BC. The nine million pound stones in America, around let's suggest that they're very old and they're 1800 years BC. So they're younger by about 900 years. However, the mining and the other kinds of processes that were going on in the West are even older than the dating of the pyramids. For example, are you there?
 
 [00:52:31] Art Bell:  
 Right here.

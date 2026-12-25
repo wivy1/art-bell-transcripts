@@ -584,10 +584,10 @@ So that's really more my focus.
 I see.
 
 [01:04:51] Moira Timms:  
-Yeah. All
+Yeah.
 
 [01:04:52] Art Bell:  
-Right.
+All right.
 
 [01:04:52] Moira Timms:  
 I didn't mean to smack your fingers.
@@ -1046,10 +1046,10 @@ No, I said the word is Uranus.
 Uranus. And so
 
 [01:38:59] Moira Timms:  
-That is, you know, the root for words that have to do with that. That
+That is, you know, the root for words that have to do with that.
 
 [01:39:02] Caller 7 (Mark):  
-Sounds close. Have you ever considered the Sumerian translation of heaven as being the firmament, the hammered bracelet, or what we call today the asteroid belt, which lies between the orbits of Jupiter and Mars?
+That sounds close. Have you ever considered the Sumerian translation of heaven as being the firmament, the hammered bracelet, or what we call today the asteroid belt, which lies between the orbits of Jupiter and Mars?
 
 [01:39:20] Moira Timms:  
 No, I wasn't aware of that.

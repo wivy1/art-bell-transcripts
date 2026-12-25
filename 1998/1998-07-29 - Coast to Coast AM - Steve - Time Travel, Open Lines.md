@@ -671,7 +671,7 @@ Well, from what year is this? I wasn't. But let me just give you a little story 
 Lento, you're a little hard to understand because your phone is kind of mushy.
 
 [00:59:25] Caller 8 (Lento):  
-Oh, well, is is that better?
+Oh, well, is that better?
 
 [00:59:29] Art Bell:  
 Maybe you're too close. Get a little away from it.

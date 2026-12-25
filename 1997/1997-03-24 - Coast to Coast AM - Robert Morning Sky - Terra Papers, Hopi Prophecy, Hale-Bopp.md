@@ -80,7 +80,7 @@ The prophecies do, because they are just so good, and I have to credit my my my 
 All right, let me stop you and tell you two things that are happening. One, you may or may not know him, Father Malachi Martin, who did not make an appearance last week is going to make one this week. I we I'm going to be talking to his secretary, scheduling it in the morning. He is an advisor to two popes, and he wants to come on and talk about what is going to be seen in our skies this spring. And so there you have Father Malachi Martin, very high in the Catholic Church, also saying something is about to happen. And then we've got I interviewed Alan Hale, a pragmatic scientist who would say when he would listen to what you're saying right now, essentially politely, I'm sure, bah humbug. Come on, folks, a comet is one of the oldest things in our universe. It goes back to the beginning of everything, it has no meaning beyond the scientific origin. You know, the interest it is interesting, of course, because of its scientific origins. But meaning for humanity, a sign
 
 [00:18:16] Robert Morning Sky:  
-Gone. Well, actually, actually, you know, I agree with Doctor Hale. Doctor Hale, correct? Yes. I agree. I have to tell you. I'm a very big skeptic myself. I didn't want to jump on Hale-Bopp. I really have tried not to to lead myself astray here. However, I do not believe that prophecy is entirely an exercise in psychic ability, and and I'll thank you. I'll explain that in a moment. This paper that we just released in Zurich, I I am sitting here I'm flabbergasted. The paper that we released in Zurich, which I was waiting to see the kind of response that we got in Europe before we intended to release it here. But one of the topics that we pursued in Europe, because they I've got to tell you here, I I was using my Native American essence, my presence. I danced, I performed, I told stories. I tried to open the door and soften it because what I wanted to talk about were not just the Hopi prophecies, but the biblical prophecies. In other words, what revelations and some of the other Bible prophecies are suggesting. And in fact, one of the most enigmatic of all the the biblical characters and one which has seen its way onto your program, a character, a figure known as Wormwood.
+Gone. Well, actually, actually, you know, I agree with Doctor Hale. Doctor Hale, correct? Yes. I agree. I have to tell you. I'm a very big skeptic myself. I didn't want to jump on Hale-Bopp. I really have tried not to to lead myself astray here. However, I do not believe that prophecy is entirely an exercise in psychic ability, and and I'll thank you. I'll explain that in a moment. This paper that we just released in Zurich, I I am sitting here I'm flabbergasted. The paper that we released in Zurich, which I was waiting to see the kind of response that we got in Europe before we intended to release it here. But one of the topics that we pursued in Europe, because they I've got to tell you here, I I was using my Native American essence, my presence. I danced, I performed, I told stories. I tried to open the door and soften it because what I wanted to talk about were not just the Hopi prophecies, but the biblical prophecies. In other words, what revelations and some of the other Bible prophecies are suggesting. And in fact, one of the most enigmatic of all the biblical characters and one which has seen its way onto your program, a character, a figure known as Wormwood.
 
 [00:19:37] Art Bell:  
 Yes.
@@ -656,10 +656,10 @@ And also, it was beautiful. We had a beautiful sky here. It's very quiet, very c
 Yes, sir.
 
 [01:38:28] Caller 2:  
-I'd like to say about seven or eight months ago, I went to a spiritual gypsy, and she had told me that in my exit from the visit that when I first came in, she could not read me. She refused to read me. She was too much energy, too much. We
+I'd like to say about seven or eight months ago, I went to a spiritual gypsy, and she had told me that in my exit from the visit that when I first came in, she could not read me. She refused to read me. She was too much energy, too much.
 
 [01:38:52] Art Bell:  
-Don't have a lot of time here,
+We don't have a lot of time here,
 
 [01:38:53] Caller 2:  
 Sir. Okay. So anyway, she has brought me back to my my roots, which my father was an Orthodox Catholic Russian, and she's brought me back into my religion again. That day transferred me. So if anything's happened, it's coming from our skies.
@@ -797,7 +797,7 @@ Yes, thank you. May I give out our phone number?
 You absolutely
 
 [01:48:48] Robert Morning Sky:  
-May. Yes. We have actually we have two books that we're releasing. One on the oldest religion, and the other one on the prophecies. Thanks to my family, they've encouraged the prophecy book we released in Zurich. It's called Morning Sky Prophecies. Not only do we get into really in depth into the scenario of the the comets and the Hopi prophecies, but again we include the the linguistic analysis of things like wormwood, some of the biblical prophecies, some Egyptian, Sumerian, some Nostradamus, and we put it together in a book and we've released it. If they and it's
+May. Yes. We have actually we have two books that we're releasing. One on the oldest religion, and the other one on the prophecies. Thanks to my family, they've encouraged the prophecy book we released in Zurich. It's called Morning Sky Prophecies. Not only do we get into really in depth into the scenario of the comets and the Hopi prophecies, but again we include the linguistic analysis of things like wormwood, some of the biblical prophecies, some Egyptian, Sumerian, some Nostradamus, and we put it together in a book and we've released it. If they and it's
 
 [01:49:22] Art Bell:  
 Called now wait now slow down it's called Morning Sky
@@ -1603,10 +1603,10 @@ No, but if you're a fair man, like you say you are.
 I never said I was fair.
 
 [02:43:15] Caller 21 (Machine Gun John):  
-Well, when a person has a biblical vision, maybe it's worthy to take note of it because you know you're letting people that do tend to go New Age, you're letting Indians or whatever have their say. Did
+Well, when a person has a biblical vision, maybe it's worthy to take note of it because you know you're letting people that do tend to go New Age, you're letting Indians or whatever have their say.
 
 [02:43:31] Art Bell:  
-You listen Sunday? I had a minister on a Pentecostal min. Yeah,
+Did you listen Sunday? I had a minister on a Pentecostal min. Yeah,
 
 [02:43:35] Caller 21 (Machine Gun John):  
 I did, but I don't agree with. I
@@ -1666,7 +1666,7 @@ Europa, that's correct.
 And they think that there may be some life, perhaps.
 
 [02:46:45] Art Bell:  
-Indeed, we've just had a spacecraft go by Europa, as well as the other moons, and the photographs have not repeat have not been released for for whatever reason.
+Indeed, we've just had a spacecraft go by Europa, as well as the other moons, and the photographs have not repeat have not been released for whatever reason.
 
 [02:46:59] Caller 22:  
 Well, when you were talking about the time, something just struck me. I remember, isn't it, Arthur C. Clarke? Did he not have one of his movies, two thousand and ten, in which this the planet which they were to leave alone was Europa? That's correct. Have access to all. That's all right. You may
@@ -1783,10 +1783,10 @@ I
 Read The Stand several times.
 
 [02:49:31] Caller 24 (Steve):  
-Okay. I
+Okay.
 
 [02:49:32] Art Bell:  
-Love that book.
+I love that book.
 
 [02:49:33] Caller 24 (Steve):  
 I was wondering about the, like the comparisons between Randall Flagg, you know, the bad guy. Yeah. And
@@ -1819,10 +1819,10 @@ I was also asking if, if the man from the west would come off like like a prop t
 Yes.
 
 [02:50:29] Caller 24 (Steve):  
-That. Kind of sounded like it would fit. Sort of. I
+That. Kind of sounded like it would fit. Sort of.
 
 [02:50:34] Art Bell:  
-Can't disagree.
+I can't disagree.
 
 [02:50:37] Caller 24 (Steve):  
 Pretty

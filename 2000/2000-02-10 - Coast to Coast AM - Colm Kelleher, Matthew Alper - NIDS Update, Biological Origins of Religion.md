@@ -402,7 +402,7 @@ It's called "At Play in the Fields of the Lord."
 I heard of it as a stage play. I didn't even know there was a film, so I'm not familiar.
 
 [00:55:20] Art Bell:  
-Oh my God, it's a wonderful film. Anybody out there should watch it. "At At Play in the Fields of the Lord," and it was filmed entirely in Amazonia, and it revolved around without giving away the plot. It involved around a contact with a never before contacted a group of Indians deep in the Amazon, and the consequences of that contact and their belief systems, what they believed, and of course why the story involves some, I think, a Catholic missionary and a couple of other missionary zealots who went down there and decided they were going to convert these savages into good Christians,
+Oh my God, it's a wonderful film. Anybody out there should watch it. "At Play in the Fields of the Lord," and it was filmed entirely in Amazonia, and it revolved around without giving away the plot. It involved around a contact with a never before contacted a group of Indians deep in the Amazon, and the consequences of that contact and their belief systems, what they believed, and of course why the story involves some, I think, a Catholic missionary and a couple of other missionary zealots who went down there and decided they were going to convert these savages into good Christians,
 
 [00:56:13] Matthew Alper:  
 Rice-eating
@@ -897,7 +897,7 @@ I believe that red is a
 Real color.
 
 [01:22:10] Matthew Alper:  
-No, I believe it's a well, real. You can't define real. Real, it's a it's a concept contrived by humans by which we gave a name for 660 nanometers of of light wavelength.
+No, I believe it's a well, real. You can't define real. Real, it's a it's a concept contrived by humans by which we gave a name for 660 nanometers of light wavelength.
 
 [01:22:24] Art Bell:  
 Okay, that's fair. But it's real. By the definition you just gave, it's real.
@@ -933,10 +933,10 @@ Oh, I wasn't done. I I was gonna get you even more.
 Okay.
 
 [01:23:06] Art Bell:  
-But but you must admit, in the spectrum, there is that thing arose by any other name. It's still in the spectrum. Okay.
+But but you must admit, in the spectrum, there is that thing arose by any other name. It's still in the spectrum.
 
 [01:23:12] Matthew Alper:  
-But see, no, in the spectrum, there's a wavelength.
+Okay. But see, no, in the spectrum, there's a wavelength.
 
 [01:23:15] Art Bell:  
 Yes.
@@ -1395,7 +1395,10 @@ Well, then I would imagine you suspect ultimately travel to distant galaxies, ev
 I don't think I said that.
 
 [02:04:55] Art Bell:  
-Well, you sort of did. You said that our conventional perceptions of space and time are being challenged. Right.
+Well, you sort of did. You said that our conventional perceptions of space and time are being challenged.
+
+[02:05:05] Matthew Alper:  
+Right.
 
 [02:05:06] Matthew Alper:  
 That doesn't mean that we can have time machines that send us into other. You

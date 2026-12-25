@@ -257,7 +257,7 @@ Drive yourself crazy.
 I know.
 
 [00:28:20] Stephen Bassett:  
-These kinds of games, you know, this is all games and stuff. It happens in the long run. I don't think it serves any purpose. I don't think it goes anywhere. I think it's more, if it's even done at all, it's done more out of, I think, a little bit of a little bit of fear on the other side because things are not going their way. But in general, I think you do your business straight, you tell the truth, and that kind of stuff is never going to be a problem. So I try not to think about it, and I think Frances will probably not spend much time thinking about it. But so you mean she has had some problems in the past, and we'll take every precaution to make sure that she's comfortable and can proceed properly.
+These kinds of games, you know, this is all games and stuff. It happens in the long run. I don't think it serves any purpose. I don't think it goes anywhere. I think it's more, if it's even done at all, it's done more out of, I think, a little bit of fear on the other side because things are not going their way. But in general, I think you do your business straight, you tell the truth, and that kind of stuff is never going to be a problem. So I try not to think about it, and I think Frances will probably not spend much time thinking about it. But so you mean she has had some problems in the past, and we'll take every precaution to make sure that she's comfortable and can proceed properly.
 
 [00:28:53] Art Bell:  
 Okay, you made the trek from Washington D.C. to Phoenix for this announcement.

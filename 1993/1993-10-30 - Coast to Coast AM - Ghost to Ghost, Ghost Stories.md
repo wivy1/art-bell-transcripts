@@ -472,7 +472,7 @@ I appreciate your call, sir.
 Certainly. Have a good morning.
 
 [00:50:03] Art Bell:  
-All right, that's Salt Lake City with a caution and a well given caution. It was too, I might add, well given caution. You be careful. There are lots of things out there that we don't understand, and I think I think the possibility exists that a Ouija board is just inviting trouble. Line three, you're on the air.
+All right, that's Salt Lake City with a caution and a well given caution. It was too, I might add, well given caution. You be careful. There are lots of things out there that we don't understand, and I think the possibility exists that a Ouija board is just inviting trouble. Line three, you're on the air.
 
 [00:50:27] Caller 8:  
 Hi, Art. How you doing?
@@ -1088,7 +1088,7 @@ Okay.
 All right, stay right there. And he's got a story about my hometown, Little Pahrump, Nevada, which I'm sure in large numbers is listening this morning. So all of you out in Pahrump, get ready because here comes here comes a story that comes from right there in town. It is a very odd place, and in Pahrump, Nevada, which is Nye County, there are brothels for it is a legal business there. And in one of those brothels, there has for years and years and years been a ghost named Harold. We'll be back.
 
 [01:27:49] Art Bell:  
-Once again, here I am. Hi, everybody. What a what a program this morning, huh? And it's all it's all you. Thank you very much for a very very very very unnerving, entertaining, provoking evening. We're telling ghost stories, real ghost stories. If you have one, feel free to join us. If you don't, sit back and listen. Turn out the lights if you dare, and the radio up. And you may well may want to tell us as the morning wears on how you're doing. Line one, you're back on the air again.
+Once again, here I am. Hi, everybody. What a program this morning, huh? And it's all you. Thank you very much for a very very very very unnerving, entertaining, provoking evening. We're telling ghost stories, real ghost stories. If you have one, feel free to join us. If you don't, sit back and listen. Turn out the lights if you dare, and the radio up. And you may well may want to tell us as the morning wears on how you're doing. Line one, you're back on the air again.
 
 [01:28:30] Caller 19 (Don):  
 Okay.

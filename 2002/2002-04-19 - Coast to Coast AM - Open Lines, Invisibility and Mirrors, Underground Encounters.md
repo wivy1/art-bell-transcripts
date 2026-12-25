@@ -952,7 +952,7 @@ So when when you do that, for example, what you talked about with the camera and
 It is,
 
 [01:11:25] Art Bell:  
-But I've never tried to capture images and then look for things within. What if you you want to hazard a guess about what you're seeing? I mean, if you see a craft or a face or a person or an image, what do you think you're seeing? Do you think you're seeing through time, space, dimensions? What
+But I've never tried to capture images and then look for things within. What if you want to hazard a guess about what you're seeing? I mean, if you see a craft or a face or a person or an image, what do you think you're seeing? Do you think you're seeing through time, space, dimensions? What
 
 [01:11:46] Caller 9 (Mike):  
 You know, probably all of the above. It's probably different for each person. Each person experiences their own reality, and and they bring to it, you know, to bring to the table what whatever they have, you know, whatever's in them, whatever is around them, could be multidimensional. You know, it's up in the air, but it's definitely something. Definitely
@@ -964,7 +964,7 @@ Something. Send me your best examples. I'll get them on my website quickly.
 Okay, I sure will.
 
 [01:12:17] Art Bell:  
-Just put in the header so that I know. You know, I get so much email. Right. Put in put in the header. Infinity images.
+Just put in the header so that I know. You know, I get so much email. Right. Put in the header. Infinity images.
 
 [01:12:29] Caller 9 (Mike):  
 Okay.
@@ -1183,7 +1183,7 @@ Her and I. You can also smell it,
 And you would smell it. It is amazing. And then there's other. There's I can go on and on about some really neat things that have happened.
 
 [01:21:47] Art Bell:  
-Well, it may be that this this look into infinity, whether it's a mirror and a partial look into infinity, or it's something you know a little fancier like that man described. Either way, it may be that you're opening a door.
+Well, it may be that this look into infinity, whether it's a mirror and a partial look into infinity, or it's something you know a little fancier like that man described. Either way, it may be that you're opening a door.
 
 [01:22:03] Caller 11 (Tom):  
 And I believe so. I believe so. I believe the other side does try to come back and contact us and warn us about things and tell us about things and also even pat us on the back when we're not feeling that good. You know, maybe
@@ -1392,7 +1392,7 @@ Did anybody, most specifically the person having the conversation with you, noti
 No, but there is one unusual thing that that I don't know if this has anything to do with it or not. No one noticed me disappearing. I was just not there on the photograph. I was. It was a big space where I was supposed, you know, just empty space, and he was talking to this empty space with the wall.
 
 [01:37:26] Art Bell:  
-In other words, everything was there as it should have been in the photograph: the the wall and whatever you normally would have blocked by being there.
+In other words, everything was there as it should have been in the photograph: the wall and whatever you normally would have blocked by being there.
 
 [01:37:33] Caller 19:  
 Right.
@@ -1715,7 +1715,7 @@ And to you.
 [01:49:44] Art Bell:  
 What?
 
-What do you say about that? What a talent, and what a what what a waste of talent, you know, for a DVD disc. West of the Rockies, you're on the air. Good morning.
+What do you say about that? What a talent, and what a waste of talent, you know, for a DVD disc. West of the Rockies, you're on the air. Good morning.
 
 [01:49:56] Caller 22 (Trace):  
 Hello. Hello.

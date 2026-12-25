@@ -2663,7 +2663,10 @@ Isn't that nice?
 It is good. We paid our dues, though.
 
 [03:03:24] Art Bell:  
-I hear that. West of the Rockies, you're on the air. Hi.
+I hear that. West of the Rockies, you're on the air.
+
+[03:03:27] Caller 13:  
+Hi.
 
 [03:03:28] Caller 13:  
 Yeah. Good morning, Art. Good morning. Again, you've done a show that only you can do, I think, and I'm sorry to hear that you won't be here very much longer for us, but I'm sure you'll do the best you can to not hurt us as far as the quality of your excellent program.

@@ -1010,7 +1010,7 @@ Wait a minute.
 Do you have a tape of this?
 
 [00:55:33] Caller 9 (Chuck):  
-I don't have. I don't have a tape of that. That's what I was going to get to. That-
+I don't have a tape of that. That's what I was going to get to. That-
 
 [00:55:36] Art Bell:  
 That's Rose Mary.
@@ -2108,7 +2108,7 @@ Entertainment.
 Entertainment. Yep.
 
 [01:37:27] Art Bell:  
-Well, you know what? I actually I agree with that, and to some degree, entertainment-it's a big part of life. Laughter, wonderment, new things, adventure, things you've never heard about, done before-entertainment. It all loosely comes under the category of entertainment. So I don't necessarily disagree with that. Kind of like this program. East of the Rockies, you're on the air. Hello.
+Well, you know what? I actually agree with that, and to some degree, entertainment-it's a big part of life. Laughter, wonderment, new things, adventure, things you've never heard about, done before-entertainment. It all loosely comes under the category of entertainment. So I don't necessarily disagree with that. Kind of like this program. East of the Rockies, you're on the air. Hello.
 
 [01:37:54] Caller 17 (Dwayne):  
 Hey, all right. What's up with you, man?

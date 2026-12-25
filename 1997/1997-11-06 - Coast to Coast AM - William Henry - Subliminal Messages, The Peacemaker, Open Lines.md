@@ -209,10 +209,10 @@ Yes.
 Reclaim the Ark of the Covenant, bring Moses back to life, and then reintroduce the Christ or Messiah. And it all takes place in that sacred hall.
 
 [00:19:59] Art Bell:  
-Now, I have private indications which I cannot discuss this evening, indicating that in all likelihood there will be an attempt to get to the tunnel, or even directly into the chamber below the Sphinx, and that this attempt will be made next year in 1998. And it
+Now, I have private indications which I cannot discuss this evening, indicating that in all likelihood there will be an attempt to get to the tunnel, or even directly into the chamber below the Sphinx, and that this attempt will be made next year in 1998.
 
 [00:20:25] William Henry:  
-Will fail.
+And it will fail.
 
 [00:20:26] Art Bell:  
 And it will fail.

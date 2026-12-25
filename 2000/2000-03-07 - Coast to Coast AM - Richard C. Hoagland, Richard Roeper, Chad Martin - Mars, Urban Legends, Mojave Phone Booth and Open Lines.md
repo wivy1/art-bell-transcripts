@@ -39,10 +39,10 @@ Which is Friday. But man, is there a bunch of stuff going on about this movie? U
 Well, Disney and Touchstone.
 
 [00:05:41] Art Bell:  
-Yeah. And
+Yeah.
 
 [00:05:44] Richard C. Hoagland:  
-Touchstone Pictures is a subsidiary of the Disney Corporation, the Disney family.
+And Touchstone Pictures is a subsidiary of the Disney Corporation, the Disney family.
 
 [00:05:48] Art Bell:  
 Yes, it is. On which stations I'm carried, by the way. As we jump into this,

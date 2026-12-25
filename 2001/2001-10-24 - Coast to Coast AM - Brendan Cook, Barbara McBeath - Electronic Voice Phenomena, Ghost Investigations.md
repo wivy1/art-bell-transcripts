@@ -413,10 +413,10 @@ All right,
 Good night, sir.
 
 [00:20:01] Art Bell:  
-All right, good night to you. First time caller line, you're on the air. Hello. Going once, going twice. Wildcard line, you're on the air. Hi.
+All right, good night to you. First time caller line, you're on the air. Hello. Going once, going twice. Wildcard line, you're on the air.
 
 [00:20:08] Caller 7 (Scott):  
-Yeah, this is Scott. I'm driving in Nebraska right now.
+Hi. Yeah, this is Scott. I'm driving in Nebraska right now.
 
 [00:20:12] Art Bell:  
 Boy, this is a truck driver night.

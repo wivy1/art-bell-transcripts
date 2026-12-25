@@ -45,10 +45,10 @@ What is it?
 Well, it's based on the same geometry as the Mayan calendar and the same numbers. But what it did was, and I'll explain this in a minute, is that it calibrated a time shift into the Mayan calendar.
 
 [00:15:51] Art Bell:  
-There are there are many people who believe that the Mayan calendar has been misinterpreted and that what by what six or seven years.
+There are many people who believe that the Mayan calendar has been misinterpreted and that what by what six or seven years.
 
 [00:16:03] Krsanna Duran:  
-Well, okay. Yes, and you're going to get a lot of numbers on that. And I and I will tell you that the Mayan calendar is a very complex calendar. That the end dates for that calendar have been projected anywhere from 1957 to 2050.
+Well, okay. Yes, and you're going to get a lot of numbers on that. And I will tell you that the Mayan calendar is a very complex calendar. That the end dates for that calendar have been projected anywhere from 1957 to 2050.
 
 [00:16:22] Art Bell:  
 All right. Let's back up. Where did the Mayan calendar come from?
@@ -78,7 +78,7 @@ Okay. Zecharia Sitchin's last book was called *When Time Began*.
 *When Time Began*. Yes.
 
 [00:17:16] Krsanna Duran:  
-And it dealt with the Mayan calendar, and it on the the premise that the Mayan calendar was actually implemented by the Egyptian-Sumerian Thoth. That Thoth was exiled from Egypt around three-thirty-one hundred B.C., and that he went to Mesoamerica. That when he arrived in Mesoamerica, the Mayan calendar, which is based on the number fifty-two, began to appear in the area, and that Thoth's personal number was fifty-two.
+And it dealt with the Mayan calendar, and it on the premise that the Mayan calendar was actually implemented by the Egyptian-Sumerian Thoth. That Thoth was exiled from Egypt around three-thirty-one hundred B.C., and that he went to Mesoamerica. That when he arrived in Mesoamerica, the Mayan calendar, which is based on the number fifty-two, began to appear in the area, and that Thoth's personal number was fifty-two.
 
 [00:17:53] Art Bell:  
 All right. Why is it based on fifty-two? In other words, what science is behind that?
@@ -219,16 +219,16 @@ Because on July twenty one, nineteen ninety four, we were watching comets collid
 I recall.
 
 [00:24:58] Krsanna Duran:  
-Okay, so I did some numbers, and I I noticed that the day that those comets began to collide with Jupiter was 52 days after a lunar eclipse. So the crop circles were made 52 days apart.
+Okay, so I did some numbers, and I noticed that the day that those comets began to collide with Jupiter was 52 days after a lunar eclipse. So the crop circles were made 52 days apart.
 
 [00:25:18] Art Bell:  
 All of this is numerology, isn't it, really?
 
 [00:25:21] Krsanna Duran:  
-No, it's not. We're talking. What we're talking about is a synergetic factor of whole systems. That's what 52 really is. But to get you to the point where you see why it is, I have to take you through the sequences and the law of synergy of whole systems is a a principle that Buckminster Fuller used, and the principle is simply that synergy is a factor in whole systems that behaves differently than any of the single parts. So, like using a car as an example of a whole system, you you have it takes a carburetor, it takes batteries, it takes a lot of different individual parts to run that car. Correct. But when it's running, the whole system
+No, it's not. We're talking. What we're talking about is a synergetic factor of whole systems. That's what 52 really is. But to get you to the point where you see why it is, I have to take you through the sequences and the law of synergy of whole systems is a principle that Buckminster Fuller used, and the principle is simply that synergy is a factor in whole systems that behaves differently than any of the single parts. So, like using a car as an example of a whole system, you you have it takes a carburetor, it takes batteries, it takes a lot of different individual parts to run that car. Correct. But when it's running, the whole system
 
 [00:26:09] Krsanna Duran:  
-Assumes a, a quality that cannot be predicted by any one of the parts.
+Assumes a quality that cannot be predicted by any one of the parts.
 
 [00:26:17] Art Bell:  
 Synergistic.
@@ -360,10 +360,10 @@ Well, you know that started in '91. Are you aware of that?
 Are you referring to Mexico now?
 
 [00:31:47] Krsanna Duran:  
-Yeah, the Mexico activity started on the eclipse of July 11, 1991, that there had been a Mayan prophecy that was made in 577 A.D. that on that eclipse that the the Galactic Maya that the Galactic ancestors would return from the sky and that it would begin the the era of the sixth sun of the Maya that it would be attended with enormous earthquakes and that it would be the beginning of conscious of cosmic consciousness for the people of Earth and that on that date July 11, 1991, during the eclipse while the eclipse on that date was focused over Mexico City.
+Yeah, the Mexico activity started on the eclipse of July 11, 1991, that there had been a Mayan prophecy that was made in 577 A.D. that on that eclipse that the Galactic Maya that the Galactic ancestors would return from the sky and that it would begin the era of the sixth sun of the Maya that it would be attended with enormous earthquakes and that it would be the beginning of conscious of cosmic consciousness for the people of Earth and that on that date July 11, 1991, during the eclipse while the eclipse on that date was focused over Mexico City.
 
 [00:32:27] Art Bell:  
-Yes, I do recall that, and that's when when it began.
+Yes, I do recall that, and that's when it began.
 
 [00:32:31] Krsanna Duran:  
 That's right, and it was the most highly documented UFO activity ever in history, because you had all you had hundreds of thousands of people in the largest metropolitan area in the world with their video cameras to record the eclipse, and a UFO came and hovered.
@@ -390,10 +390,10 @@ And what's so amazing is that they showed up on the date of the eclipse of July 
 So you regard this then, Krsanna, as validation of the accuracy, as you believe it to be, of the Mayan calendar, right?
 
 [00:33:38] Krsanna Duran:  
-Well, there's a little more to it. Yes, I do. And and by the way, the Mayan calendar, in terms of its accuracy, predicted eclipses over thousands of years within thirty-three seconds of accuracy. That is an accurate calendar. Well,
+Well, there's a little more to it. Yes, I do. And by the way, the Mayan calendar, in terms of its accuracy, predicted eclipses over thousands of years within thirty-three seconds of accuracy. That is an accurate calendar. Well,
 
 [00:33:54] Art Bell:  
-That's another good mark of accuracy. Yes. All right. Now, I guess in in the interest of time, Krsanna, I want to know what lies ahead for us. I think you've pretty well established the Mayan calendar seems to be on the mark. Instead of talking about what it has done in the past, I would like to know what the Mayan calendar tells us about the future.
+That's another good mark of accuracy. Yes. All right. Now, I guess in the interest of time, Krsanna, I want to know what lies ahead for us. I think you've pretty well established the Mayan calendar seems to be on the mark. Instead of talking about what it has done in the past, I would like to know what the Mayan calendar tells us about the future.
 
 [00:34:20] Krsanna Duran:  
 Wonderful, because that is what got José Argüelles so interested in it. Because after 5,000 years of being the most accurate calendar on the planet, it suddenly comes to a screeching end in 2012 on the winter solstice, December 23, 2012. It just ends.
@@ -462,7 +462,7 @@ Okay, and then you still the full cycle is a 65-day cycle, so you still have ano
 Look at it for what?
 
 [00:37:48] Krsanna Duran:  
-You're going to see an increasing amount of magnetic activity, electromagnetic phenomena, which affect storms. You're going to see power failures on longitude lines that have been marked with crop circles. And oh, and there's one other thing. There's a nine-degree zone. This is very, very critical. From those pyramids and from those pyramids, I have done a map based on four ancient monuments on the planet. And my theory was this: that the at one time this there were planetary scientists from the from a galactic origin residing on this planet. They built colonies and they built settlements, just like Zecharia Sitchin says. And they were not. We, you know, we get because we we have so little information. We go real woo woo. But these guys were not woo woo. When you are colonizing planets, you've got your stuff together, and you are a scientist, and you know what you're doing, and you're very precise, and there's nothing sloppy about.
+You're going to see an increasing amount of magnetic activity, electromagnetic phenomena, which affect storms. You're going to see power failures on longitude lines that have been marked with crop circles. And oh, and there's one other thing. There's a nine-degree zone. This is very, very critical. From those pyramids and from those pyramids, I have done a map based on four ancient monuments on the planet. And my theory was this: that the at one time this there were planetary scientists from the from a galactic origin residing on this planet. They built colonies and they built settlements, just like Zecharia Sitchin says. And they were not. We, you know, we get because we have so little information. We go real woo woo. But these guys were not woo woo. When you are colonizing planets, you've got your stuff together, and you are a scientist, and you know what you're doing, and you're very precise, and there's nothing sloppy about.
 
 [00:38:52] Art Bell:  
 Are you suggesting we were colonized, in effect, by these people?

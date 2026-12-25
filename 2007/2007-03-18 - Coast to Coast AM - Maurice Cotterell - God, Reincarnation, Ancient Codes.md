@@ -360,7 +360,7 @@ Well, no, no, no. Wait a minute. We don't actually know, Maurice, do we? What ha
 We don't know, but we can make observations and we can make inferences from those observations. And in fact, we have the best possible model is the scientific model of today. In my work, I've gone back beyond the Big Bang using Einstein's equation of E equals MC squared to explain what God is. Excuse me. In my previous books, over the years, over the last 20 years, and using Einstein's equation of E equals MC squared, I was able to ascertain that God was energy or light in the beginning. I mean, this is what the scriptures tell us: God is energy, electromagnetic energy or light. We have no reason to dispute that. Einstein tells us that when the energy crossed over his equation into m c squared, it became mass. In other words, it converted through some process. Now we refer to that process today as the Big Bang. What we notice is that when energy, this energy, goes across Einstein's equation to become mass times the speed of light, it must change its algebraic sign. That's just a rule of algebra. If you take something from one side of the equation and take it to the other, it changes its sign. And what that tells us is that the energy is of the opposite predisposition to the mass, and if God is energy, then mass must be the opposite of God, which is hell or the devil. So the spiritual world is God, E, and on the other side of the equation we have hell, which is the physical world or the physical universe, which is what we're living in today.
 
 [00:47:36] Art Bell:  
-So we live in- so we live in hell.
+So we live in hell.
 
 [00:47:38] Maurice Cotterell:  
 We live in hell.

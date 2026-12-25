@@ -44,19 +44,19 @@ Well, first of all, the energy was great. I had asked my my membership to send m
 Not a good idea.
 
 [00:07:16] Peter Gersten:  
-Not a good. But I think they were the ones that showed up with with purple hair and green hair and things like that. And then a couple of individuals walked in the courtroom before the case was called with with some cups of water and coffee, and of course you're not allowed to do that. Federal court is very strict and very conservative, and and and very professionally run. It's totally different than state court, and you're not allowed to have audio or video equipment, not only in the courtroom but in the courthouse.
+Not a good. But I think they were the ones that showed up with purple hair and green hair and things like that. And then a couple of individuals walked in the courtroom before the case was called with some cups of water and coffee, and of course you're not allowed to do that. Federal court is very strict and very conservative, and very professionally run. It's totally different than state court, and you're not allowed to have audio or video equipment, not only in the courtroom but in the courthouse.
 
 [00:07:46] Art Bell:  
 Well, that's why when on the evening news you see a description of a court case, you see only artist renderings of what was going on. They sit out there and sketch what was going on because that's all they're allowed to do.
 
 [00:08:00] Peter Gersten:  
-That is correct. So, and they had some cases called before they called the CAUS case, and and they actually even admitted some attorneys into federal court right before they called the case. so I was watching the the judge, and the judge was was schmoozing with with some of the new attorneys that were being admitted. He was asking them about what alma mater they went to, and they were talking about basketball in the NCAA. So it was it was a pretty light light atmosphere as well as high energy. So I felt pretty comfortable. And then they call the CAUS case, and there's a podium, and each of the attorneys have to get up and speak in front of the podium. You know, looking at the judge, so I couldn't see how many people were coming in, and and the court I guess held about seventy eighty people, and unbeknownst to me, while I was speaking, more people were coming in, and basically it was standing room only.
+That is correct. So, and they had some cases called before they called the CAUS case, and and they actually even admitted some attorneys into federal court right before they called the case. so I was watching the judge, and the judge was schmoozing with some of the new attorneys that were being admitted. He was asking them about what alma mater they went to, and they were talking about basketball in the NCAA. So it was it was a pretty light light atmosphere as well as high energy. So I felt pretty comfortable. And then they call the CAUS case, and there's a podium, and each of the attorneys have to get up and speak in front of the podium. You know, looking at the judge, so I couldn't see how many people were coming in, and and the court I guess held about seventy eighty people, and unbeknownst to me, while I was speaking, more people were coming in, and basically it was standing room only.
 
 [00:08:56] Art Bell:  
 Right.
 
 [00:08:56] Peter Gersten:  
-So there were close to about a hundred people there that came for that particular case. They came for for this case from all over, and it was great.
+So there were close to about a hundred people there that came for that particular case. They came for this case from all over, and it was great.
 
 [00:09:04] Art Bell:  
 Do you think that the that kind of attendance has any effect on a federal judge? You know, I mean, he can obviously see it's packed. There's tremendous interest in this. Does it? Would it have any subtle effect?
@@ -80,7 +80,7 @@ No, I don't think. And what I heard afterwards, off the record, I don't think th
 Right.
 
 [00:10:55] Peter Gersten:  
-And he seemed so unprepared and so as as if uncomfortable that he didn't want to be there. I was I was surprised because usually you would think that that you know central cosmic casting would send down somebody that was on an equal level so that you would rise to the occasion. Yes. And what I like. Somebody who is at least at the same level, so that I can rise to that occasion.
+And he seemed so unprepared and so as if uncomfortable that he didn't want to be there. I was I was surprised because usually you would think that that you know central cosmic casting would send down somebody that was on an equal level so that you would rise to the occasion. Yes. And what I like. Somebody who is at least at the same level, so that I can rise to that occasion.
 
 [00:11:19] Art Bell:  
 Yes, indeed.

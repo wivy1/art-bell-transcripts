@@ -511,10 +511,10 @@ Right.
 And the guy who actually authorized the first pictures of Cydonia from Surveyor, Dr. Carl Pilcher, was at this conference last week, and he said that they were going to reassess totally their Mars program, and the missions due to leave next year would not leave, and they would have to reassess engineering and all that.
 
 [00:30:46] Art Bell:  
-Well, this is all beginning to sound a little schizoid. We're going to send men. We're pulling back. Well,
+Well, this is all beginning to sound a little schizoid. We're going to send men. We're pulling back.
 
 [00:30:51] Richard C. Hoagland:  
-Remember, Goldin also said on CNN in the last week that he was upping the timetable.
+Well, remember, Goldin also said on CNN in the last week that he was upping the timetable.
 
 [00:30:58] Art Bell:  
 Schizoid here. Unless they're going to junk the faster, cheaper model and go for the more expensive manned

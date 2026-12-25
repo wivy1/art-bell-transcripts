@@ -850,7 +850,7 @@ And so by the end of this, you were both absolutely convinced what was going on.
 No, it did not stop. As a matter of fact, six months after we moved out, the new owner telephoned us very late at night, and I would guess around midnight, and he asked my husband if he was the original owner of the home, and we knew exactly why he was asking.
 
 [00:47:05] Art Bell:  
-Yeah, I, I've heard that when you go to sell a house, with the kind of activity that you had, you're actually legally, you know, responsible to tell the person. Maybe in California or just some states, I'm not sure that it is a haunted house.
+Yeah, I've heard that when you go to sell a house, with the kind of activity that you had, you're actually legally, you know, responsible to tell the person. Maybe in California or just some states, I'm not sure that it is a haunted house.
 
 [00:47:23] Caller 8 (Peggy):  
 I don't believe we were, at that time.
@@ -1924,7 +1924,7 @@ Oh, what a neat place! Yeah.
 It was really neat, and so we were up vacation. I was with my friend, and I was about 12 years old at the time, and we were walking out in the piney woods, and we saw this cabin, and it had a window that was a little bit open on the bottom, and we didn't see any cars around, so being kids, we opened the window and crawled down into the basement, and we didn't hear anybody, and I was attracted to a piano, so I went over and lifted the piano bench, and I was looking at the music, and it had music like the Andrews Sisters from World War II, and it had like Glenn Miller Orchestra, and I thought, well, this is funny, all this music is from the '40s, so I went over into a closet, and there was like a leather sports jacket from the '40s and a prom dress, so I said, "Well, let's go upstairs." We went upstairs, and when it's the living room on the coffee table, were these papers, newspapers describing World War II, and I got the thinking: this is so strange. And I just looked around, and there was nothing from the '50s-no, you know, rock music or Elvis music or any other papers. And
 
 [01:51:12] Art Bell:  
-My God, so it-it is what we were talking about. It's kind of like you slipped into another time, sort of accidentally or somehow. Everything was from some other time.
+My God, so it is what we were talking about. It's kind of like you slipped into another time, sort of accidentally or somehow. Everything was from some other time.
 
 [01:51:26] Caller 22 (Linda):  
 And but it was not like dusty. At first, I thought, well, maybe the family had just left the vacation home and been killed or hurt in an accident and never returned. But everything looked shiny and new. And I went to the kitchen, and there was like a small light on in the stove, and like a coffee cup.

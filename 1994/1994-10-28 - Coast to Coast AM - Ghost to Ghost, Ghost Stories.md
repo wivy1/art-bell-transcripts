@@ -93,7 +93,7 @@ Okay. What happened was I was sleeping in this mobile home in a twin bed, and ab
 Down at your feet?
 
 [00:18:09] Caller 2 (Andrea):  
-Yeah, down at my feet. It was, it was really bizarre. I, I didn't move. My eyes were still closed. It was a kind of a positive feeling. I wasn't afraid of it, and I started- it, I felt this energy kind of moving, kind of up on the side of the bed.
+Yeah, down at my feet. It was really bizarre. I didn't move. My eyes were still closed. It was a kind of a positive feeling. I wasn't afraid of it, and I started- it, I felt this energy kind of moving, kind of up on the side of the bed.
 
 [00:18:27] Art Bell:  
 Yes.
@@ -111,13 +111,13 @@ Pink, pinkish. Just a pinkish illumination and blue.
 All right, so it was not a solid form.
 
 [00:19:10] Caller 2 (Andrea):  
-Not quite. Well, it was shaped like a human and as tall as a human, but it wasn't quite solid. And I said, I said the darndest thing. I said, "Can I help you?" Ha ha
+Not quite. Well, it was shaped like a human and as tall as a human, but it wasn't quite solid. And I said the darndest thing. I said, "Can I help you?" Ha ha
 
 [00:19:20] Art Bell:  
 Ha! People say the darndest thing.
 
 [00:19:23] Caller 2 (Andrea):  
-Well, I wasn't afraid of it. I was. I was looking at it, wondering, "What is this?"
+Well, I wasn't afraid of it. I was looking at it, wondering, "What is this?"
 
 [00:19:28] Art Bell:  
 Can I help you? Okay.
@@ -325,7 +325,7 @@ No, don't don't give me the person's name.
 Well, not her full name, and she's related to Bloody Mary, the Queen of Scots. You know.
 
 [00:33:06] Art Bell:  
-All right, sir. Thank you. I I have heard about this before. Maybe some of the rest of you know something about it. But there is something about mirrors. And I believe there is something about, in effect, inviting something to appear. And it may not matter the words that you use. But if you, in effect, put yourself in a mood of being receptive to this sort of thing, and then you exercise some sort of ritual, in this case, the use of a mirror, you may, in fact, be inviting something in that you may be sorry you invited in. Just a word to the wise.
+All right, sir. Thank you. I have heard about this before. Maybe some of the rest of you know something about it. But there is something about mirrors. And I believe there is something about, in effect, inviting something to appear. And it may not matter the words that you use. But if you, in effect, put yourself in a mood of being receptive to this sort of thing, and then you exercise some sort of ritual, in this case, the use of a mirror, you may, in fact, be inviting something in that you may be sorry you invited in. Just a word to the wise.
 
 On the wild card line, you're on the air. Good evening.
 
@@ -726,7 +726,7 @@ For us, it ended it. Now I have heard stories. I have friends in Molalla and fam
 And my wife claims, you know, I wasn't there the night the windows were being knocked on, but her little sister, who's very skeptical, doesn't believe in any of this or didn't until then- told me, she said, "I was pure white, was shaking. A pure white, I couldn't stand to stay there because somebody was knocking on all the windows and was knocking on the upstairs door." We had two doors: a downstairs door that led to the outside. You came up a long stair corridor.
 
 [00:58:15] Art Bell:  
-And you and you really did it. You really moved.
+And you really did it. You really moved.
 
 [00:58:18] Caller 11 (Dave):  
 Yes, we did.

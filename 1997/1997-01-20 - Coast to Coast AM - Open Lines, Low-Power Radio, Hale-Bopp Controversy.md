@@ -2294,7 +2294,7 @@ As far as I know, yes.
 Because I think that might just take over the media hype. Well, that the remote viewers were attempting to expose just the asteroids in general that are out there.
 
 [02:01:38] Art Bell:  
-Well, there's going to be thank you for the call, Gene. Now you can't hear me, can you? There's going to be a a program called Asteroid on NBC in February. Have you seen the trailers, the promos for it? The sky is falling, Asteroid in February, and they're beginning to show some of the scenes from it. Pretty cool, actually. First time caller line, you're on the air. Hello. Going once. Going twice, gone. East of the Rockies, you're on the air. Good morning.
+Well, there's going to be thank you for the call, Gene. Now you can't hear me, can you? There's going to be a program called Asteroid on NBC in February. Have you seen the trailers, the promos for it? The sky is falling, Asteroid in February, and they're beginning to show some of the scenes from it. Pretty cool, actually. First time caller line, you're on the air. Hello. Going once. Going twice, gone. East of the Rockies, you're on the air. Good morning.
 
 [02:02:14] Caller 31 (Terry):  
 Good morning. Have a statement about Courtney Brown. Personally, I'm Terry in San Antonio, by the way.

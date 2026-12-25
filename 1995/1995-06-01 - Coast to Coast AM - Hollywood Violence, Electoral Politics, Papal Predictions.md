@@ -298,10 +298,10 @@ I guess I'm one of those right-wing religious wackos.
 Oh, good.
 
 [00:36:46] Caller 6 (Joe):  
-And there's nothing that I think Bob Dole can say that would bring us aboard. I believe that Pat Buchanan's probably our man. I
+And there's nothing that I think Bob Dole can say that would bring us aboard. I believe that Pat Buchanan's probably our man.
 
 [00:36:58] Art Bell:  
-Would think so.
+I would think so.
 
 [00:36:59] Caller 6 (Joe):  
 And as far as
@@ -413,7 +413,7 @@ Oh, he is. He's just a classical, classic, tactical politician. I, I don't have 
 [00:46:08] Art Bell:  
 Well, I'll tell you. All right, thank you. I I'll tell you what CBS said. They observed this may be difficult for President Clinton because a lot of money and a lot of support, of course, come from Hollywood to the president. And if the right makes Hollywood a big issue, it may be that Mr. Clinton will have to sort of sidle away from his close Hollywood connections. CBS seemed to be nearly bemoaning that that possibility.
 
-Nevertheless, I and I want to be fair. What Bob Dole said has value. The trouble is that I don't think he believes it. I don't think it's a real conviction of his. Doggone it, anyway. I I'm sorry that I have to be saying these things about Bob Dole, because actually he's a good man. Bob Dole is a good man. It's just that he's he's as far into the the bureaucracy of Washington as MGM is in into that of the movie world, and you know I just don't think he's the man to beat Bill Clinton. So I really hate being negative about Bob Dole, and I hate, but I'm going to say what I think, and I think that what he did was political opportunism, and that's it.
+Nevertheless, I and I want to be fair. What Bob Dole said has value. The trouble is that I don't think he believes it. I don't think it's a real conviction of his. Doggone it, anyway. I I'm sorry that I have to be saying these things about Bob Dole, because actually he's a good man. Bob Dole is a good man. It's just that he's he's as far into the bureaucracy of Washington as MGM is in into that of the movie world, and you know I just don't think he's the man to beat Bill Clinton. So I really hate being negative about Bob Dole, and I hate, but I'm going to say what I think, and I think that what he did was political opportunism, and that's it.
 
 On the wild card line, you're on the air. Hi.
 
@@ -478,10 +478,10 @@ And are they capable of aiming and directing laser beams, like in a laser warfar
 Well, generally satellite dishes are exactly that. Satellite dishes. Now, I'm not familiar exactly with what a laser would look like, but I think it would not look like a satellite dish. So it would obviously have to have some reflective properties. So I really can't answer your question. It's for talking to Martians or something.
 
 [00:49:07] Caller 9 (Wayne):  
-I don't know. Uh huh. All right. Well, thank you. All
+I don't know. Uh huh. All right. Well, thank you.
 
 [00:49:10] Art Bell:  
-Right. I have no idea, sir. Thank you. West of the Rockies, you're on the air. Hi.
+All right. I have no idea, sir. Thank you. West of the Rockies, you're on the air. Hi.
 
 [00:49:15] Caller 10 (Two Birds):  
 Hi. Is this Art?
@@ -1089,7 +1089,7 @@ Oh, incidentally, these are in a text form, and you can get a copy of these by c
 Ah.
 
 [01:43:18] Art Bell:  
-Good morning, everybody. I'm Art Bell, and let me finish up by again saying the Pope's predictions for the year 2000, along with about over well now over 30 or 35 photographs, are in our bulletin board. And I would like to urge any of you who would like to get any of those photographs to do it this morning, because I have now received the balance of the photographs from the the trip to the Orient, which for me included Hong Kong, Canton, China, up into Communist China, Bangkok in Thailand, and Tokyo in Japan, and I took photographs everywhere. And of course, I took your standard basic temple photographs and river photographs and all the beautiful stuff you normally. But to me, and I might add, with my wife's blessing, I there are some very beautiful women in all of those locations, even up in Communist China. And so I sought out several beautiful women from each country, and I took their photograph. And I've got some of those photographs. I think they are as much of a. You see, I love women, and they're as much a part of anybody's culture as temples and all the rest of it. Women are serious animals, and I've got some I've got some real beauties, and I do have some beautiful photographs of well all kinds of things that I had to do with the trip. And we're going to be I think I'm going to be posting those probably no guarantee but probably tomorrow. So if you're going to get into the bulletin board, you ought to do it now because once I post those, it's going to go nuts and nobody's going to be able to get in.
+Good morning, everybody. I'm Art Bell, and let me finish up by again saying the Pope's predictions for the year 2000, along with about over well now over 30 or 35 photographs, are in our bulletin board. And I would like to urge any of you who would like to get any of those photographs to do it this morning, because I have now received the balance of the photographs from the trip to the Orient, which for me included Hong Kong, Canton, China, up into Communist China, Bangkok in Thailand, and Tokyo in Japan, and I took photographs everywhere. And of course, I took your standard basic temple photographs and river photographs and all the beautiful stuff you normally. But to me, and I might add, with my wife's blessing, I there are some very beautiful women in all of those locations, even up in Communist China. And so I sought out several beautiful women from each country, and I took their photograph. And I've got some of those photographs. I think they are as much of a. You see, I love women, and they're as much a part of anybody's culture as temples and all the rest of it. Women are serious animals, and I've got some I've got some real beauties, and I do have some beautiful photographs of well all kinds of things that I had to do with the trip. And we're going to be I think I'm going to be posting those probably no guarantee but probably tomorrow. So if you're going to get into the bulletin board, you ought to do it now because once I post those, it's going to go nuts and nobody's going to be able to get in.
 
 I've got a lot of other things we're going to do too. By the way, we're going to put Bob Crane's I'm going to put Bob Crane's lineup photographs of his lineup in that bulletin board. I'm going to put pictures of Dexter Yards flowers in there. In fact, I may do that tomorrow. We're just going to put all kinds of things, and there'll be a chronology of the whole China trip in there, photographically.
 

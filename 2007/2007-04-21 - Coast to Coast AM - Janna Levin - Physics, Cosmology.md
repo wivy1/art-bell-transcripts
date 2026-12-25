@@ -1029,7 +1029,7 @@ The event horizon of a black hole does not induce time travel. It does slow down
 Any danger in CERN? CERN's work-they they actually may produce a small black hole. Any concerns about that, doctor?
 
 [02:16:04] Janna Levin:  
-Yeah, I have no concerns about that. I think that I think that's kind of fascinating and grabs people's imaginations. But no, I don't think something like that's going to happen. I think the energy scales that CERN's talking about, what's physically possible-it's all very safe stuff. And it's very that experiment is a very important experiment because it's going to reproduce conditions much earlier in the universe's history in a way that we've never been anywhere near before, and so we could learn a lot. For instance, even about the existence of extra dimensions, there might be a way to see if there are extra dimensions by going to these high energies. So it's really exciting.
+Yeah, I have no concerns about that. I think that's kind of fascinating and grabs people's imaginations. But no, I don't think something like that's going to happen. I think the energy scales that CERN's talking about, what's physically possible-it's all very safe stuff. And it's very that experiment is a very important experiment because it's going to reproduce conditions much earlier in the universe's history in a way that we've never been anywhere near before, and so we could learn a lot. For instance, even about the existence of extra dimensions, there might be a way to see if there are extra dimensions by going to these high energies. So it's really exciting.
 
 [02:16:39] Art Bell:  
 What a lot of careers hanging on what might happen there.

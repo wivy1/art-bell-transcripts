@@ -584,10 +584,10 @@ Well, that's true. That's true too. But once again, there are assumptions that g
 Right.
 
 [00:45:13] Steve Grohman:  
-You know those. That
+You know those.
 
 [00:45:14] Art Bell:  
-Is what they assume.
+That is what they assume.
 
 [00:45:14] Steve Grohman:  
 Right. Those types of arguments, but you see in the Bible it says that God created that light, and you know He created Adam and Eve, and they were people who.
@@ -968,7 +968,7 @@ Yes, I don't. That's all. You know, like you said, it's kind of speculative, sci
 Maybe you ought to watch that movie. You'd enjoy it.
 
 [01:12:25] Steve Grohman:  
-Yeah, I, I, I just, you know, there's just a lot of problems. Like you mentioned, you know, this alien shows up at the White House lawn with a Bible in his hand. That would, that could never happen because the Bible has a historical account of things that happen here. It would mean nothing to somebody else if there was somebody else somewhere else,
+Yeah, I just, you know, there's just a lot of problems. Like you mentioned, you know, this alien shows up at the White House lawn with a Bible in his hand. That would, that could never happen because the Bible has a historical account of things that happen here. It would mean nothing to somebody else if there was somebody else somewhere else,
 
 [01:12:46] Art Bell:  
 Unless it happens somewhere else,

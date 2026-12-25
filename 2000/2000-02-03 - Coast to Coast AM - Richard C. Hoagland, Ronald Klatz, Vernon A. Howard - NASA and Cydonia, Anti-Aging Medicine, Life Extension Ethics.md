@@ -388,7 +388,7 @@ Was during the height of the Cold War.
 But I mean, would that result, for example, in a judge coming back out stern-faced and and accepting a national security kind of answer?
 
 [00:33:15] Richard C. Hoagland:  
-Well, if that were to happen, if that were to happen, and again, you know, I'm obviously not a legal expert here, and we really should be asking Peter these questions, right? I I think it's going to depend on the case he makes on on Monday morning, and we know there are ten thousand plus witnesses. Heck, the the head of the Republican committee there in Phoenix, when Frances Barwood was on her her campaign to become Secretary of State, stood up in an open meeting when she was discussing the issue and admitted that he had seen it.
+Well, if that were to happen, if that were to happen, and again, you know, I'm obviously not a legal expert here, and we really should be asking Peter these questions, right? I I think it's going to depend on the case he makes on Monday morning, and we know there are ten thousand plus witnesses. Heck, the head of the Republican committee there in Phoenix, when Frances Barwood was on her her campaign to become Secretary of State, stood up in an open meeting when she was discussing the issue and admitted that he had seen it.
 
 [00:33:44] Art Bell:  
 Oh, there's no lack of witnesses. So the
@@ -406,7 +406,7 @@ In full display with extraordinary arrogance, with jets and fighters and pursuit
 Well, it's sure going to be interesting to see. I guess he could order the government to go back and conduct a more thorough search, which would give them then the opportunity to say, "Oh, oh, we didn't know that was there in file thirty-seven back there in aisle seventy, and we just happened to find this." And so here's the story.
 
 [00:34:46] Richard C. Hoagland:  
-Well, look, in every legal case, which of course is built on on opposition, you know, foil and counterfoil.
+Well, look, in every legal case, which of course is built on opposition, you know, foil and counterfoil.
 
 [00:34:52] Art Bell:  
 Yes, of course.

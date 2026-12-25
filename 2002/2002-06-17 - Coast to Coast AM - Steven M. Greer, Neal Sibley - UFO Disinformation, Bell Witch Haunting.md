@@ -301,7 +301,7 @@ That. Yeah. Now, what what happened then was, at about the same time, the childr
 Of course,
 
 [00:50:42] Neal Sibley:  
-When they would go to to investigate, there would be nobody there. And very brief, over a, you know, in a short time, these sounds had moved inside of the house. And what you heard were basically wings flapping, dogs growling, as if they were chained together and fighting. Oh,
+When they would go to investigate, there would be nobody there. And very brief, over a, you know, in a short time, these sounds had moved inside of the house. And what you heard were basically wings flapping, dogs growling, as if they were chained together and fighting. Oh,
 
 [00:50:59] Art Bell:  
 Rather.
@@ -540,7 +540,7 @@ Put that on me. A guy named Bell. Yeah, I wonder if I should be concerned. And y
 Well, this is why. When when it first appeared, or made its presence known, the slaves on the farm, the servants, they they labeled this a witch. Now I think that terminology is comparable to demon.
 
 [01:01:28] Art Bell:  
-Well, that was the terminology of the day. You said they were afraid of of being called witches, right?
+Well, that was the terminology of the day. You said they were afraid of being called witches, right?
 
 [01:01:34] Neal Sibley:  
 Yeah. Well, these were the slaves, though. When they-
@@ -702,7 +702,7 @@ Now, it hated people that came. If you came to the, you had certain people that 
 Yeah.
 
 [01:11:43] Neal Sibley:  
-You were treated kindly. For example, the the preacher that first gave the prayer, he always referred to him as Old Sugar Mouth. But he said he was the best man in the whole county.
+You were treated kindly. For example, the preacher that first gave the prayer, he always referred to him as Old Sugar Mouth. But he said he was the best man in the whole county.
 
 [01:11:55] Art Bell:  
 Old Sugar Mouth.
@@ -1145,13 +1145,13 @@ Right, and I've got somebody like you that's buying the farm, going to move out 
 Right.
 
 [01:33:39] Neal Sibley:  
-And this scene that you're seeing was already in the script, which I took from the original haunting. When this thing. manifested itself, you had all this other strange phenomena going on, also. But yet it was, you know, to some extent irrelevant. Based, you know, once this thing started talking, what they called were the flitting lights, and they said these were commonly seen during the hauntings. So, in my script, I used that. There's a scene in a movie where this thing, they look outside the window and they see this thing like a juggler, like these balls of light coming across the field, and they do a dance on John, or like a juggler, you know how we would use three balls to do a a little dance or act on John Bell's grave.
+And this scene that you're seeing was already in the script, which I took from the original haunting. When this thing. manifested itself, you had all this other strange phenomena going on, also. But yet it was, you know, to some extent irrelevant. Based, you know, once this thing started talking, what they called were the flitting lights, and they said these were commonly seen during the hauntings. So, in my script, I used that. There's a scene in a movie where this thing, they look outside the window and they see this thing like a juggler, like these balls of light coming across the field, and they do a dance on John, or like a juggler, you know how we would use three balls to do a little dance or act on John Bell's grave.
 
 [01:34:25] Art Bell:  
 Ah.
 
 [01:34:27] Neal Sibley:  
-So anyhow, I go to the farm, and I know basically where the farm is because it's well, it's marked. But then the the border of the farm, the back border, was the Red River, which is basically a big creek. So I had a pretty good indication where everything was. Well, when I got to the farm, I was going to take a photograph, and it was going to be of an empty field because I knew that they had torn down the original house. And my script does call for the original house to be there. That was the only thing I fudged out.
+So anyhow, I go to the farm, and I know basically where the farm is because it's well, it's marked. But then the border of the farm, the back border, was the Red River, which is basically a big creek. So I had a pretty good indication where everything was. Well, when I got to the farm, I was going to take a photograph, and it was going to be of an empty field because I knew that they had torn down the original house. And my script does call for the original house to be there. That was the only thing I fudged out.
 
 [01:34:51] Art Bell:  
 Well, you had to, okay.
@@ -1211,7 +1211,7 @@ Well, you know, there's there's a small highway. I mean, it's a little two lane 
 See these lights.
 
 [01:37:47] Neal Sibley:  
-See these strange, they call them fleeting lights, and also it's very common for for this weird stuff to show up on photographs, particularly if you're in the Bell Witch Cave.
+See these strange, they call them fleeting lights, and also it's very common for this weird stuff to show up on photographs, particularly if you're in the Bell Witch Cave.
 
 [01:37:56] Art Bell:  
 Bell Witch Cave?
@@ -1322,10 +1322,16 @@ Yeah, and boom.
 Yeah, so
 
 [01:47:23] Art Bell:  
-Then you were so somehow meant to be on this trail, right? Exactly. Yeah, so then what?
+Then you were so somehow meant to be on this trail, right?
+
+[01:47:26] Neal Sibley:  
+Exactly.
+
+[01:47:27] Art Bell:  
+Yeah, so then what?
 
 [01:47:28] Neal Sibley:  
-So then I go back to Tennessee to do my research. So I go to a little bookstore. You know, I have to start somewhere. Asked the lady she'd ever heard anything about this, and she said if it was a snake it'd bite you. She said turn around. She said a new book, the first book since 1935 has come out by a local author had researched and put put all the well a lot of the relevant facts from the 1934 book,
+So then I go back to Tennessee to do my research. So I go to a little bookstore. You know, I have to start somewhere. Asked the lady she'd ever heard anything about this, and she said if it was a snake it'd bite you. She said turn around. She said a new book, the first book since 1935 has come out by a local author had researched and put all the well a lot of the relevant facts from the 1934 book,
 
 [01:47:56] Art Bell:  
 Right?
@@ -2201,7 +2207,7 @@ Neal?
 Yes.
 
 [02:40:30] Art Bell:  
-Have you, you know, there's a lot of people, Neal, who would not speak of this. In fact, there was a gap in in the Bell situation, where it was not spoken of, right?
+Have you, you know, there's a lot of people, Neal, who would not speak of this. In fact, there was a gap in the Bell situation, where it was not spoken of, right?
 
 [02:40:41] Neal Sibley:  
 That's correct.
