@@ -1315,13 +1315,10 @@ Well, the most unusual dreams were the light people that I mentioned earlier abo
 All right, good. East of the Rockies. Not a lot of time. You're on the air with Dr. Goldberg. Hi.
 
 [01:50:04] Caller 13 (Ruby):  
-Hi. All right. This is Ruby in Missouri. I'd like to ask Dr. Goldberg a question. All right. Sure. Just a second ago, you said David Koresh created his own Armageddon. No,
+Hi. All right. This is Ruby in Missouri. I'd like to ask Dr. Goldberg a question. All right. Sure. Just a second ago, you said David Koresh created his own Armageddon, correct?
 
 [01:50:13] Art Bell:  
-I
-
-[01:50:14] Art Bell:  
-Asked and he confirmed. Yes.
+No, I asked and he confirmed. Yes.
 
 [01:50:15] Caller 13 (Ruby):  
 Yeah. Okay. My question is: Do young children who are severely and profoundly abused create their own child abuse?

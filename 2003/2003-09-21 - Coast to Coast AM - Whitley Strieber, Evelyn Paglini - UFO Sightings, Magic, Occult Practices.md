@@ -1101,7 +1101,7 @@ And that was the question, and we were in the middle of explaining how to do tha
 [01:28:38] Evelyn Paglini:  
 Before I do that, I have to preface something.
 
-[01:28:41] Unknown Speaker 3:  
+[01:28:41] Art Bell:  
 Huh.
 
 [01:28:41] Evelyn Paglini:  

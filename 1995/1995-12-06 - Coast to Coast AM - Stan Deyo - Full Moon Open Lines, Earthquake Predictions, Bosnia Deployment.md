@@ -2064,11 +2064,11 @@ Yeah. Well, in relation to the size of the earthquakes that they have in what th
 [02:23:10] Caller 32:  
 One thing I was going to say, not on that subject, but you know, I was really suspicious when Clinton wanted to send in the first division-you know, the the big red one,
 
-[02:23:22] Caller 32:  
-Heavily
+[02:23:22] Art Bell:  
+Yeah.
 
-[02:23:23] Caller 32:  
-Armored mechanized division-into Bosnia.
+[02:23:22] Caller 32:  
+Heavily armored and mechanized division-into Bosnia.
 
 [02:23:26] Art Bell:  
 Yes.

@@ -2173,43 +2173,55 @@ No, I think it's May fifth.
 [02:07:30] Art Bell:  
 Pretty sure that's the date of alignment. Wow. May fifth of two thousand. West of the Rockies, you're on the air with the Jamison twins. Hello.
 
-[02:07:38] Caller 28:  
+[02:07:38] Caller 28 (James):  
 Hi, Art. How you doing?
 
 [02:07:39] Art Bell:  
 All right.
 
-[02:07:40] Caller 28:  
+[02:07:40] Caller 28 (James):  
 James down in San Diego, listening to you on KOGO.
 
 [02:07:45] Art Bell:  
 KOGO, yes.
 
-[02:07:45] Caller 28:  
+[02:07:45] Caller 28 (James):  
 KOGO Radio. I'm really enjoying the program. I just wanted to see how the ladies felt about a couple of issues. I'll just give them all three out.
 
 [02:07:55] Unknown Speaker 64:  
 Just a tiny bit louder, please.
 
-[02:07:57] Caller 28:  
-Yeah. Sure. I can just go ahead. I just wanted to get your opinion on a few things, and one was if you, what your feelings were about the John Bonnet murder.
+[02:07:57] Art Bell:  
+Yeah.
+
+[02:07:58] Caller 28 (James):  
+Sure. I can just go ahead. I just wanted to get your opinion on a few things, and one was if you, what your feelings were about the John Bonnet murder.
 
 [02:08:08] Unknown Speaker 65:  
 I was waiting for that question.
 
-[02:08:10] Caller 28:  
-And the next one. Well, hold it. Okay. One at a time.
+[02:08:10] Caller 28 (James):  
+And the next one.
+
+[02:08:13] Art Bell:  
+Well, hold it.
+
+[02:08:14] Caller 28 (James):  
+Okay.
+
+[02:08:14] Art Bell:  
+One at a time.
 
 [02:08:15] Unknown Speaker 65:  
 Yeah, one at a time. Well, we definitely saw the parents being involved. Yes. From the very beginning.
 
-[02:08:23] Caller 28:  
+[02:08:23] Caller 28 (James):  
 Wow. Okay. And the next.
 
 [02:08:24] Unknown Speaker 65:  
 We don't feel they'll be convicted, however.
 
-[02:08:27] Caller 28:  
+[02:08:27] Caller 28 (James):  
 Yeah, that's kind of what I think too. The next one was, what? What do you think about the Egyptian pyramids and what they actually meant?
 
 [02:08:36] Unknown Speaker 65:  

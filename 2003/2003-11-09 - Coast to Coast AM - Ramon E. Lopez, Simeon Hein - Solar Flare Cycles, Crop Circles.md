@@ -237,6 +237,9 @@ Okay, but they wouldn't be the causative agent of these monstrous sunspots and t
 [00:26:40] Ramon E. Lopez:  
 Oh no, this is something deep inside the sun. This is something that sun dynamics and nothing in the solar system is going to affect that.
 
+[00:26:47] Art Bell:  
+Do we think of this-
+
 [00:26:48] Ramon E. Lopez:  
 But it does point out the need for prediction-
 

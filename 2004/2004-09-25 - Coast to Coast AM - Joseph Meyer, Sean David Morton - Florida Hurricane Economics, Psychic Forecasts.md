@@ -310,7 +310,7 @@ Yes, I did. I was straight in the middle of it.
 You were straight in the middle of it, and you talked to it.
 
 [00:19:34] Caller 4:  
-Yes, I did. Her name is Terry, not Jean.
+Yes, I did. Her name is Terry, not Jeanne.
 
 [00:19:36] Art Bell:  
 So she's objecting to being called Jeanne. Maybe that's why she intensified before she hit shore. First time caller line, you're on the air. Hello.

@@ -2083,16 +2083,13 @@ You didn't know that?
 Nope, I didn't.
 
 [01:55:46] Art Bell:  
-Then you could not have been following the Waco case very-
+Then you could not have been following the Waco case very closely.
 
 [01:55:49] Douglas Palaschak:  
-I didn't
-
-[01:55:50] Douglas Palaschak:  
-Follow it very closely.
+I didn't follow it very closely, no.
 
 [01:55:51] Art Bell:  
-No. I see. East of the Rockies, you're on the air with Douglas.
+I see. East of the Rockies, you're on the air with Douglas.
 
 [01:55:55] Caller 36 (John):  
 Yes, Art. This is John from Lexington, Kentucky.

@@ -8,7 +8,7 @@
 Tonight, I've got Robert Raith, who was the man who sent me these incredible photographs and a video tape of an alien encounter that Dr Jonathan Reed had about 2 years ago. And you're going to hear the entire story in a moment. As backup for this story, I scanned his 35 mm photographs myself. And I've got the photographs and I held them up for the studio cam and they're still up there now if you want to see them. So you can know that whatever it is, it was not manipulated in a computer. These are original Kodak photographs of an alien encounter. You'll hear all about it shortly.
 
 [00:01:41] Art Bell:  
-I've got the photos to go with a very serious encounter and the people involved are going to tell you about it. I think that most of you by now know the story that we are about to tell. I received a phone call from a young gentleman, Robert Raith, last Friday night/Saturday morning who told me an amazing story of an alien encounter and said he had proof. Well, I receive a lot of such calls so, I nevertheless, heard the story and said, "Send the proof!" Well, he did! I got a video tape of the encounter. I got a total of six 35 mm photographs of which I have posted 3. I have a partial script of the story itself. I mean, this evidence just came rolling in, so I put it up on the website where you'll find it now if you can get into the website. It's in total gridlock at the moment. Even I can't get in. That's how heavily it's being hit for various reasons. Now, we're going to also bring Whitley Streiber on. Whitley is a contactee and knows a great deal about these sorts of things. And Whitley's going to be listening and then asking questions, as I'm going to ask, as we proceed. First of all, Robert Raith, are you there?
+I've got the photos to go with a very serious encounter and the people involved are going to tell you about it. I think that most of you by now know the story that we are about to tell. I received a phone call from a young gentleman, Robert Raith, last Friday night/Saturday morning who told me an amazing story of an alien encounter and said he had proof. Well, I receive a lot of such calls so, I nevertheless, heard the story and said, "Send the proof!" Well, he did! I got a video tape of the encounter. I got a total of six 35 mm photographs of which I have posted 3. I have a partial script of the story itself. I mean, this evidence just came rolling in, so I put it up on the website where you'll find it now if you can get into the website. It's in total gridlock at the moment. Even I can't get in. That's how heavily it's being hit for various reasons. Now, we're going to also bring Whitley Strieber on. Whitley is a contactee and knows a great deal about these sorts of things. And Whitley's going to be listening and then asking questions, as I'm going to ask, as we proceed. First of all, Robert Raith, are you there?
 
 [00:05:03] Robert Raith:  
 I am here, Art.
@@ -26,7 +26,7 @@ Ok, we now also have with us, Dr Jonathan Reed. Jonathan?
 Good evening, Mr Bell! It's an honor to speak with you!
 
 [00:05:43] Art Bell:  
-Thank you, and listening in the background for the moment is Whitley Streiber in San Antonio, Texas. Whitley?
+Thank you, and listening in the background for the moment is Whitley Strieber in San Antonio, Texas. Whitley?
 
 [00:06:00] Whitley Strieber:  
 That's right, I'm here, Art!
@@ -128,7 +128,7 @@ Ok, I know what you mean. Sure! Very fast.
 The being was moving so fast, I could not make out exactly what I was looking at. At first, I thought it was a child. But then I knew it wasn't.
 
 [00:18:04] Whitley Strieber:  
-When you say target. This is Whitley Streiber!what did you mean, a moving target?
+When you say "target" - this is Whitley Strieber - what did you mean, "a moving target"?
 
 [00:18:17] Jonathan Reed:  
 Well, it was vibrating so fast, my vision was targeted on it.
@@ -728,7 +728,7 @@ It is true.
 And could get the information out regardless of what it was and let the people decide for themselves. This is why I have come to you.
 
 [01:00:12] Art Bell:  
-Ok, well, that's a good answer because that is exactly what I do. All right, Hold on. My guests are Dr Jonathan Reed, who had the encounter, the documented encounter with an alien creature, and you've not yet heard the whole story by a long shot; Robert Raith to whom he went to try to chronicle this story, Whitley Streiber, himself, a longtime contactee and author of many, many books on the subject, and I'm Art Bell. What you're listening to is breaking news on Coast to Coast AM.
+Ok, well, that's a good answer because that is exactly what I do. All right, Hold on. My guests are Dr Jonathan Reed, who had the encounter, the documented encounter with an alien creature, and you've not yet heard the whole story by a long shot; Robert Raith to whom he went to try to chronicle this story, Whitley Strieber, himself, a longtime contactee and author of many, many books on the subject, and I'm Art Bell. What you're listening to is breaking news on Coast to Coast AM.
 
 [01:01:14] Art Bell:  
 All right, here we are, Doctor, you have had a period of time with the obelisk. You have spent. The alien is dead. The dog is dissolved in some way. I'll use the word "dissolved," I don't know if that's proper. But gone. This obelisk remains hovering in the air, the one we have the clear photographs of. You have 2 hours now, with the obelisk and with the dead alien. What's happening in these 2 hours?
@@ -1067,10 +1067,10 @@ The UFO people?
 Yes, I talked to several people through the university. I talked to a professor that I know, known specifically as a friend. I tried to set up meetings with him. Things started to happen. He told me he would come and look. I then received a phone call several hours later and this was predetermined that he would come over and look at this. All of a sudden, his tone changed and he canceled the appointment. No reason. No reason given. This started to happen one after the other. Then, we realized there were people watching the house.
 
 [01:30:49] Art Bell:  
-Doctor Reed, at that point, hold on please. Oh, my! Doctor Jonathan Reed is the man you're listening to at the moment. Robert Raith is here and so is Whitley Streiber. I'm Art Bell.
+Doctor Reed, at that point, hold on please. Oh, my! Doctor Jonathan Reed is the man you're listening to at the moment. Robert Raith is here and so is Whitley Strieber. I'm Art Bell.
 
 [01:31:14] Art Bell:  
-Back now to our guests, Robert Raif, Dr Jonathan Reed, and Whitley Streiber. Gentlemen, welcome back. I want to ask one quick question of you Doctor and you Robert. The 3 photographs that I now possess that I've put on the website; Not everyone has a computer and we have a newsletter that we publish. We have put your copyright, your names on these photographs. Would you give us permission to put these in the newsletter as well?
+Back now to our guests, Robert Raith, Dr Jonathan Reed, and Whitley Strieber. Gentlemen, welcome back. I want to ask one quick question of you Doctor and you Robert. The 3 photographs that I now possess that I've put on the website; Not everyone has a computer and we have a newsletter that we publish. We have put your copyright, your names on these photographs. Would you give us permission to put these in the newsletter as well?
 
 [01:32:17] Robert Raith:  
 Yes.

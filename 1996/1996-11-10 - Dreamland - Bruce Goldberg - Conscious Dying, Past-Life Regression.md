@@ -1408,20 +1408,20 @@ That's right.
 [01:19:32] Art Bell:  
 Interesting. West of the Rockies. West of the Rockies. You're on the air with Dr. Bruce Goldberg. Hello.
 
-[01:19:37] Caller 8:  
+[01:19:37] Caller 8 (Richard):  
 Hello.
 
 [01:19:37] Art Bell:  
 Hello.
 
-[01:19:38] Caller 8:  
+[01:19:38] Caller 8 (Richard):  
 Art.
 
 [01:19:38] Art Bell:  
 Yes.
 
-[01:19:40] Caller 8:  
-This is Richard Navel. Turkey. I'd like to find out what happens if you're blind.
+[01:19:40] Caller 8 (Richard):  
+This is Richard in Albuquerque. I'd like to find out what happens if you're blind.
 
 [01:19:45] Bruce Goldberg:  
 Oh, very good.

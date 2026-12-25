@@ -3369,13 +3369,13 @@ I got them all answered.
 I can't make that same claim. I I get an immense amount of mail, and I try to answer what I can, but it's just it's off into the realm of nearly impossible now.
 
 [02:39:18] Wayne Green:  
-Well, you probably got a lot more than twenty five hundred
+Well, you probably got a lot more than twenty five hundred-
+
+[02:39:20] Art Bell:  
+I do.
 
 [02:39:20] Wayne Green:  
-Spread over
-
-[02:39:21] Wayne Green:  
-Several months.
+Spread over several months.
 
 [02:39:22] Art Bell:  
 I do. We bring it back in tubs.

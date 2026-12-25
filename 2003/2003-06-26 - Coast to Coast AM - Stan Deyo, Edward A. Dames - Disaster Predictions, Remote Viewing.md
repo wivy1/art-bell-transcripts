@@ -717,14 +717,14 @@ Yes, I am simple. But what I'm saying is, put the bad taste in people's mouths w
 [01:18:58] Edward A. Dames:  
 Those I can't. There weren't that many. There were a couple, though. But one of them really, really made me angry, very, very angry, as a personally, because we was at the height of the military unit's success rate, when morale was high, everything was going right, and CIA came to us and tasked us with finding a mole within their ranks.
 
-[01:19:23] Unknown Speaker 1:  
+[01:19:23] Art Bell:  
 Huh.
 
 [01:19:24] Edward A. Dames:  
-And I assumed that when we found this person, I won't mention gender, when we found this person, that the person would be sent to prison. When we found the person, the person was
+And I assumed that when we found this person, I won't mention gender, when we found this person, that the person would be sent to prison. When we found the person, the person was murdered.
 
 [01:19:34] Art Bell:  
-Murdered. Murdered.
+Murdered.
 
 [01:19:35] Edward A. Dames:  
 Yeah, and that. So I was an accomplice to a murder, and that really ticked me off. That really ticked me off.
@@ -1698,11 +1698,8 @@ Hey, they they. Hey, I I resemble that.
 [02:26:20] Art Bell:  
 So I understand that somewhere it somewhere down the timeline, it's all going to be great, and we're going to be walking around holding hands, and there will be no nations and borders, and no sickness and death and disease and taxes and whatever.
 
-[02:26:32] Unknown Speaker 2:  
-Right,
-
 [02:26:32] Edward A. Dames:  
-I don't know about taxes,
+Right, I don't know about taxes,
 
 [02:26:33] Art Bell:  
 But sometime between now and then, there's going to be some pretty rough ocean to be going through.

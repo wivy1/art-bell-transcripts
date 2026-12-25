@@ -1029,14 +1029,14 @@ Twenty thousand volts.
 [01:21:16] John Hutchison:  
 Well, yeah, direct current.
 
-[01:21:18] Unknown Speaker 2:  
+[01:21:18] Art Bell:  
 Huh.
 
 [01:21:19] John Hutchison:  
-Little shot to give it memory. A
+Little shot to give it memory.
 
 [01:21:20] Art Bell:  
-Little shot. If your idea hadn't worked, John, it would blown up in your face.
+A little shot. If your idea hadn't worked, John, it would blown up in your face.
 
 [01:21:26] John Hutchison:  
 I've worked around ten million volts with Tesla coils. Sorry.

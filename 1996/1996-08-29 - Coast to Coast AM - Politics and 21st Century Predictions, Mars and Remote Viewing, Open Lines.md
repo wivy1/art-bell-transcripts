@@ -778,61 +778,55 @@ Well, I think the question was more about registering as an agent of the Libyan 
 Yeah. So you don't think that Farrakhan's going to be a thorn in our?
 
 [01:05:23] Art Bell:  
-Yeah, I think he is. He's already a thorn, sir. To answer your question, will, will Black America follow Farrakhan into a civil war? No, no. In his dreams. So he's just a little sourness over not being able to get the billion, not being able to bring that in. But you see, we don't do that. It doesn't relate just to Mr. Farrakhan's billion. It relates to any other dealings we have with Libya because of the sponsorship of terrorism and the harboring of those who would kill Americans east of the Rockies. You're on the air. Hi,
+Yeah, I think he is. He's already a thorn, sir. To answer your question, will, will Black America follow Farrakhan into a civil war? No, no. In his dreams. So he's just a little sourness over not being able to get the billion, not being able to bring that in. But you see, we don't do that. It doesn't relate just to Mr. Farrakhan's billion. It relates to any other dealings we have with Libya because of the sponsorship of terrorism and the harboring of those who would kill Americans east of the Rockies. You're on the air.
 
-[01:05:58] Caller 18:  
-Art Pat, calling from Omaha, Nebraska.
+[01:05:58] Caller 18 (Pat):  
+Hi, Art. Pat, calling from Omaha, Nebraska.
 
 [01:06:00] Art Bell:  
 Yes, sir.
 
-[01:06:01] Caller 18:  
+[01:06:01] Caller 18 (Pat):  
 How are you this morning?
 
 [01:06:02] Art Bell:  
 I'm fine.
 
-[01:06:02] Caller 18:  
+[01:06:02] Caller 18 (Pat):  
 Great. Just got a ticket to do amateur radio, and I was reading an article there in the one magazine when Wayne was talking about how the things are changing. Curiosity.
 
 [01:06:13] Art Bell:  
-Hey, Dave, you got seventy three.
+Hey, if you get seventy-three, did you-
 
-[01:06:15] Caller 18:  
+[01:06:15] Caller 18 (Pat):  
 I'm sorry. Yeah, the article was in 73 Magazine.
 
 [01:06:19] Art Bell:  
 Did you happen to notice he wrote about two columns in his magazine about being on my program?
 
-[01:06:24] Caller 18:  
+[01:06:24] Caller 18 (Pat):  
 Yeah, it was neat. I sat and read almost all the whole article. It was really informative.
 
 [01:06:28] Art Bell:  
-It
+It really was.
 
-[01:06:28] Caller 18:  
-Really was. I know. I noticed that one thing. You're doing some, you know, airtime there for SMR. Is that going to hurt that spectrum? Any?
+[01:06:28] Caller 18 (Pat):  
+I know. I noticed that one thing. You're doing some, you know, airtime there for SMR. Is that going to hurt that spectrum any?
 
 [01:06:37] Art Bell:  
-What
+What do you mean? What do you mean hurt it? It's long since gone. We lost that a long time ago.
 
-[01:06:38] Caller 18:  
-Do you mean?
-
-[01:06:39] Art Bell:  
-What do you mean hurt it? It's long since gone. We lost that a long time ago. Oh, it's history out.
-
-[01:06:44] Caller 18:  
-Okay.
+[01:06:44] Caller 18 (Pat):  
+Oh, it's history. Ouch. Okay.
 
 [01:06:44] Art Bell:  
 Yeah. Oh, yeah. That's history.
 
-[01:06:46] Caller 18:  
-Well, anyway, love your program. It's a blast. Keeps me up all night, but it's
+[01:06:46] Caller 18 (Pat):  
+Well, anyway, love your program. It's a blast. Keeps me up all night, but it's great.
 
 [01:06:49] Art Bell:  
-Great. Keeps me up all night too. It's a good thing. Thank you very much. Congratulations on getting licensed. Ham radio is a lot of fun. As a matter of fact, I think that when I get off the air this morning, I will show up on 38.90. Let's make it 38.90 this time, shall we? 3.890 in the 75 meter band, lower sideband. That's 3.890. Give my new rig a little time. Shortwave is a blast. So congratulations to you. First time caller line. You're on the air. Hi.
+Keeps me up all night too. It's a good thing. Thank you very much. Congratulations on getting licensed. Ham radio is a lot of fun. As a matter of fact, I think that when I get off the air this morning, I will show up on 38.90. Let's make it 38.90 this time, shall we? 3.890 in the 75 meter band, lower sideband. That's 3.890. Give my new rig a little time. Shortwave is a blast. So congratulations to you. First time caller line. You're on the air. Hi.
 
 [01:07:34] Caller 19 (Guy):  
 Art. How are you?
