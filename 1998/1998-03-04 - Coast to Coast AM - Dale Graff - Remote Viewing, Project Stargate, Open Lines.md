@@ -2201,7 +2201,13 @@ Concord. All right. Welcome to the program.
 All right. By the way, your studio cam looks great. It's the best I've ever seen.
 
 [02:58:03] Art Bell:  
-I worked so hard on it. Thank you. You did? Yeah, I did.
+I worked so hard on it. Thank you.
+
+[02:58:07] Caller 15:  
+You did?
+
+[02:58:07] Art Bell:  
+Yeah, I did.
 
 [02:58:09] Caller 15:  
 Anyway, sir, it's a pleasure talking to you. And I must admit, I'm not familiar with you at all. I'm just starting to get back into this. But about 16 years ago, a gentleman back east in Michigan, by the way, he's my old Scoutmaster who I love very much and I keep very much in contact with. It's nice to not you know get a little plug of the Boy Scouts there. But he told us we're me and him were sitting back around the campfire when he told me a story about. And I may be wrong about where this is at, but I believe it was Chinese monks that used to. I guess I didn't know I wasn't familiar with the term, but they would remotely view battles going on for the local king, I guess, and some of the things he was able to tell me is that they were so accurate, and they were doing this from hundreds of thousands of miles away. This is what's so amazing about this, that they were so accurate they could tell him exactly where the troops were, how to attack them, what supplies they were you know capable of what you know in other words what they have with them et cetera how many numbers, blah blah blah. But it wasn't just one person, from what I understood, it was a whole team of monks.
