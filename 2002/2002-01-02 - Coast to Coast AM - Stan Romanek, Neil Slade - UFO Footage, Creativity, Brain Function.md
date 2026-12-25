@@ -1811,7 +1811,7 @@ However, once you start stepping up the frequencies, okay, and they were talking
 Right.
 
 [01:59:56] Neil Slade:  
-So one of the experiments they did is they established radio communications in Baltimore, Maryland, and I believe they are in California. So they told them they were going to switch from their 50 watt. They were going to switch their 50 watt transmitter to one fourth of the wattage, and then broadcast at 28 million cycles per second to see if they could see receive the mini signal. Oh, they're in Florida. They're in Orange Park, Florida.
+So one of the experiments they did is they established radio communications in Baltimore, Maryland, and I believe they are in California. So they told them they were going to switch from their 50 watt. They were going to switch their 50-watt transmitter to one fourth of the wattage, and then broadcast at 28 million cycles per second to see if they could see receive the mini signal. Oh, they're in Florida. They're in Orange Park, Florida.
 
 [02:00:29] Art Bell:  
 Okay.

@@ -676,7 +676,7 @@ No.
 No?
 
 [01:15:07] Robert Bigelow:  
-No. As a matter of fact, they have difficulty launching from the Cape on one of the shuttles. I'm not sure if it's Atlantis or Discovery. A full payload because the inclination of the station is so difficult to get to, it can barely get to that. And the reason it's there is because the first modules. It's at a 64 degree inclination. That's because the first modules to the station were launched from Baikonur in Russia, and instead of the Cape, and had they been launched from the Cape, well, then they would have been probably a 28-degree orbit and been much easier to get to. So the shuttle has the shuttle fleet has is designed only for low Earth orbit for LEO operations and not really anything very altitude intense at that.
+No. As a matter of fact, they have difficulty launching from the Cape on one of the shuttles. I'm not sure if it's Atlantis or Discovery. A full payload because the inclination of the station is so difficult to get to, it can barely get to that. And the reason it's there is because the first modules. It's at a 64-degree inclination. That's because the first modules to the station were launched from Baikonur in Russia, and instead of the Cape, and had they been launched from the Cape, well, then they would have been probably a 28-degree orbit and been much easier to get to. So the shuttle has the shuttle fleet has is designed only for low Earth orbit for LEO operations and not really anything very altitude intense at that.
 
 [01:16:02] Art Bell:  
 I heard it suggested by someone somewhere that once you were in low Earth orbit, you were not that far from the Moon in some respects.

@@ -3404,7 +3404,7 @@ Thank you.
 And I'm an early riser, a senior citizen, and I agree with your comments completely. Thank you very much.
 
 [03:28:06] Art Bell:  
-Well, thank you, ma'am, and thank all of you. We're now out of time, utterly and completely out of time. We have a program called Dreamland, which is going to be coming up this Sunday at seven o'clock. That's when I will next be heard with a gentleman named Stoker Hunt. It'll be a fascinating program called Ouija: The Most Dangerous Game, or he's written a book called Ouija: The Most Dangerous Game, and it is a pretty significant subject.
+Well, thank you, ma'am, and thank all of you. We're now out of time, utterly and completely out of time. We have a program called Dreamland, which is going to be coming up this Sunday at 7 o'clock. That's when I will next be heard with a gentleman named Stoker Hunt. It'll be a fascinating program called Ouija: The Most Dangerous Game, or he's written a book called Ouija: The Most Dangerous Game, and it is a pretty significant subject.
 
 I'll be telling a story, a personal story, that a lot of people have waited for about Ouija, and I'm only going to tell it once, and I'm not going to repeat it. So you'll have to be here Sunday for it.
 

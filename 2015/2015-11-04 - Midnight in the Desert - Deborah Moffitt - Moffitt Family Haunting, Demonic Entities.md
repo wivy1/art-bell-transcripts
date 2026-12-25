@@ -2249,7 +2249,7 @@ Oh, okay. What part of California did this happen in?
 The Rancho Cucamonga area.
 
 [02:13:55] Caller 11:  
-Okay, thank you. I know it well. Also, other than the five foot head with the horn coming around the top of the head, did the entity ever show itself to anyone?
+Okay, thank you. I know it well. Also, other than the 5-foot head with the horn coming around the top of the head, did the entity ever show itself to anyone?
 
 [02:14:08] Deborah Moffitt:  
 It just showed itself as blackness to my mother-in-law, like black cloud. Twice it chased her.

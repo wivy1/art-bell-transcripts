@@ -1597,7 +1597,7 @@ Excuse me. I didn't hear the question.
 Okay. He said you asked some big questions about our past, our future, or religion. Some big questions. He asked, would you elaborate?
 
 [01:35:54] Michelle LaVigne:  
-Well, I I'm not exactly sure that I said I asked, but I get I do get volunteered an awful lot of information about things like the nature of the universe, the nature of God, and and it's really hard to elaborate even in a half-hour segment, never mind a ten minute segment or something about what this all means. And to be honest with you, a lot of it, a lot of people would say, well, I'm not sure if I'm going to believe that. It's one of those things that's very hard to explain in short term. And
+Well, I I'm not exactly sure that I said I asked, but I get I do get volunteered an awful lot of information about things like the nature of the universe, the nature of God, and and it's really hard to elaborate even in a half-hour segment, never mind a 10-minute segment or something about what this all means. And to be honest with you, a lot of it, a lot of people would say, well, I'm not sure if I'm going to believe that. It's one of those things that's very hard to explain in short term. And
 
 [01:36:26] Art Bell:  
 I would say I'm not even sure you should believe it based on some of the rest of what you've told us. Not not because you're fibbing to us, but because they seem to fib. Caller, you had a second question.

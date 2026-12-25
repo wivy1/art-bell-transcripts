@@ -908,7 +908,7 @@ That's right.
 Oh wow! So, but the rotational speed is quite quick. I take it.
 
 [00:45:35] James Cox:  
-The in order to lift a man off the ground, a 200 pound man, they have to spin roughly at about 3,000 RPM. And this has been the problem in my research currently that I'm trying to overcome is to get that speed up to that level, and right now I can only run it about 600 rpm.
+The in order to lift a man off the ground, a 200-pound man, they have to spin roughly at about 3,000 RPM. And this has been the problem in my research currently that I'm trying to overcome is to get that speed up to that level, and right now I can only run it about 600 rpm.
 
 [00:45:55] Art Bell:  
 And at 600 rpm, what do you notice? What begins to change at 600 rpm?

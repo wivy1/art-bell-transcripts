@@ -833,7 +833,7 @@ When we come back, what we're going to do is expose you to the audience. I'm sur
 Well, it seems to me, Neal, the critical part of all this, of course, is in trying to prove it. And you said you were funding from your own pocket an attempt to do exactly that. How are you trying to prove it?
 
 [02:03:11] Neal Adams:  
-Well, I'm trying to prove it by having the various methodologies, the three methodologies, calculated for the a ten year period to see exactly if there is a growth and what that growth is. And it's turned out to be a very difficult process. I've had a fellow working on it for four months now, and he's gotten the information, and we're trying to put the information together. But it's very very difficult, and the information is contradictory. Let me give you an example, if I may.
+Well, I'm trying to prove it by having the various methodologies, the three methodologies, calculated for the a 10-year period to see exactly if there is a growth and what that growth is. And it's turned out to be a very difficult process. I've had a fellow working on it for four months now, and he's gotten the information, and we're trying to put the information together. But it's very very difficult, and the information is contradictory. Let me give you an example, if I may.
 
 [02:03:42] Art Bell:  
 All right.

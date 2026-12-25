@@ -1795,7 +1795,7 @@ No, no. The night vision laboratories and all the and Air Force sources, things 
 I suppose. Is there any way you can look at what's going on right now and find out more?
 
 [02:04:02] Edward A. Dames:  
-Oh, of course, but we'd have to take it incident by incident, and I think all you've got is just either some kids, you know, with a let's say a one watt laser or smaller if they're closer to the airport, scaring the heck out of the pilots, you know. And but yes, we could incident by incident. We could same thing I'm doing with Mr. BTK. We could take a particular lasering incident and trace it back to the actual individual, the primary residence of the individual, those kinds of things.
+Oh, of course, but we'd have to take it incident by incident, and I think all you've got is just either some kids, you know, with a let's say a 1-watt laser or smaller if they're closer to the airport, scaring the heck out of the pilots, you know. And but yes, we could incident by incident. We could same thing I'm doing with Mr. BTK. We could take a particular lasering incident and trace it back to the actual individual, the primary residence of the individual, those kinds of things.
 
 [02:04:32] Art Bell:  
 This Mr. BTK, he's the serial killer, right?

@@ -1780,7 +1780,7 @@ Art Bell. Who were you expecting?
 Well, I guess I'm listening to the wrong show or the different show because I'm in KOH. Oh, maybe
 
 [01:31:34] Art Bell:  
-it's a delay. It's a six second delay, sir. Okay,
+it's a delay. It's a 6-second delay, sir. Okay,
 
 [01:31:36] Caller 21 (Mark):  
 I didn't understand what was going on there. I'd like to just—I'm kind of distressed here because of the caller from Kentucky that you had before the break.

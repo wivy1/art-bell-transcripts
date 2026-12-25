@@ -645,7 +645,7 @@ Oh yeah. Oh yeah. In my hand, I couldn't hold them all. I had about a.
 But you just pointed out yourself, Jack. It's not legal.
 
 [01:11:46] Jack Anderson:  
-It's not legal. I had a two foot stack of surveillance reports from the FBI. One of them was they were following me when I had lunch with the CIA director, Richard Helms, had lunch with him at the at a hotel in Washington, and there's big discussion in the CIA papers about what are we going to do? Can we spy on our own boss? And they resolved it by not eavesdropping on our conversation, but taking a table about three or four tables down so they could watch us. They watched us, but they turned off the eavesdropping machines while I was sitting with the director of the CIA.
+It's not legal. I had a 2-foot stack of surveillance reports from the FBI. One of them was they were following me when I had lunch with the CIA director, Richard Helms, had lunch with him at the at a hotel in Washington, and there's big discussion in the CIA papers about what are we going to do? Can we spy on our own boss? And they resolved it by not eavesdropping on our conversation, but taking a table about three or four tables down so they could watch us. They watched us, but they turned off the eavesdropping machines while I was sitting with the director of the CIA.
 
 [01:12:41] Art Bell:  
 That's that implies there's movement within the CIA, not directed by the director.

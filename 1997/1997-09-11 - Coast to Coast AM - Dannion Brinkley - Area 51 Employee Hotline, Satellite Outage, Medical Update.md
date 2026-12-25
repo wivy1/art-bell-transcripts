@@ -3692,7 +3692,7 @@ This is Nancy in Palm Springs.
 Hi, Nancy.
 
 [02:50:32] Caller 32 (Nancy):  
-Last, I'm a ten year listener, first time caller.
+Last, I'm a 10-year listener, first time caller.
 
 [02:50:36] Art Bell:  
 All right.
@@ -4019,7 +4019,7 @@ Right,
 Right. And I thought I was still on the air. I looked over. I saw my hotline from the network ringing. I picked it up, and they said, "Hey, we've lost you."
 
 [03:03:55] Caller 36 (Mike):  
-Right. And what do you think prompted the scream? Could you hear anything in that inter that one minute that the network where we had we no could no longer hear him, but you still could? What did he say during that one minute interval? Do you recall?
+Right. And what do you think prompted the scream? Could you hear anything in that inter that one minute that the network where we had we no could no longer hear him, but you still could? What did he say during that 1-minute interval? Do you recall?
 
 [03:04:09] Art Bell:  
 Ah, that would be interesting. It was kind of like he realized that he had been on too long. I'm just I'm sort of paraphrasing the last minute because it was a very confused time. But I had the sense that he felt that he had been on too long, that somebody was on to him, or something was about to happen to him, and then at the very end, this is all stuff you didn't hear.
@@ -4037,7 +4037,7 @@ And did the other man, the mystery or the Penthouse guest in your studio, did he
 No, no, he got to hear what I. Thank God. Yeah, you're right. You know what? Hold on a minute. Okay. Take those headphones off. Take those headphones off. Talk to this. Talk to this caller.
 
 [03:04:58] Caller 36 (Mike):  
-Hello. Yeah. Hi. I was wondering, did you got to hear that one minute interval of between when the network cut off and when the man screamed and hung up the phone or was?
+Hello. Yeah. Hi. I was wondering, did you got to hear that 1-minute interval of between when the network cut off and when the man screamed and hung up the phone or was?
 
 [03:05:08] Mark Ehrman:  
 Well, actually, the call. What Art said is is what happened. The call was completed. He screamed, and then the line went dead. And there was even another phone caller after that. I think an open line caller, and he was talking for a while. And it was during that call that I think Art realized that we weren't broadcasting.

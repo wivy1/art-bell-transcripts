@@ -182,7 +182,7 @@ Yes, yes. We've been flying it for almost a year now. So far, we haven't put a p
 Uh huh. So you're close to that now?
 
 [00:29:02] Paul Moller:  
-Yes, we're expecting. We're actually building a lake, a test lake, for purposes of a little bit softer landing if something goes wrong. So we've got a five acre lake under construction.
+Yes, we're expecting. We're actually building a lake, a test lake, for purposes of a little bit softer landing if something goes wrong. So we've got a 5-acre lake under construction.
 
 [00:29:13] Art Bell:  
 Wow.

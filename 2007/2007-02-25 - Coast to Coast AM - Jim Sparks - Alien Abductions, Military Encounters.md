@@ -821,7 +821,7 @@ I'm not the advertising guy here, but anyway, it's 800-345-6665. So I'm supposed
 800? No, I'll say it. Okay, here it is: 800-345-6665. There you go.
 
 [02:04:53] Jim Sparks:  
-Thanks. Anyway, so yeah, those first six years, I was I wasn't supposed to talk, and they did, and it was severe punishment because just to sit in one spot like that for hours, paralyzed, was totally being ignored. Then you go home. So over time, you know, I learned again. The more I cooperated, the faster I got to leave. But and then at the end of that six year period, just things had changed so dramatically. One of which I was, you know, allowed to move around, and then I knew how to behave. I wasn't going to get hurt or kill anything. I knew not to ask a million questions. I just knew how to behave, and so so that gave me the different privileges, so to speak. I know it sounds like the Helsinki. What is it, the Helsinki syndrome? Where you're -
+Thanks. Anyway, so yeah, those first six years, I was I wasn't supposed to talk, and they did, and it was severe punishment because just to sit in one spot like that for hours, paralyzed, was totally being ignored. Then you go home. So over time, you know, I learned again. The more I cooperated, the faster I got to leave. But and then at the end of that 6-year period, just things had changed so dramatically. One of which I was, you know, allowed to move around, and then I knew how to behave. I wasn't going to get hurt or kill anything. I knew not to ask a million questions. I just knew how to behave, and so so that gave me the different privileges, so to speak. I know it sounds like the Helsinki. What is it, the Helsinki syndrome? Where you're -
 
 [02:05:39] Art Bell:  
 Yes?

@@ -1063,7 +1063,7 @@ Short attention spans. 10,000 people die in India in a cyclone, and you sort of 
 It's been a pleasure.
 
 [01:53:46] Art Bell:  
-It really has been a pleasure. And listen to me, if you have, I'm going to be on the air, beginning at seven o'clock p.m. Pacific time on New Year's Eve, and maybe there'll be a moment or two when you'll have a little bit of time, I've got your phone number between reporting for ABC and anybody else, and I wonder if we might call you and get a report.
+It really has been a pleasure. And listen to me, if you have, I'm going to be on the air, beginning at 7 o'clock p.m. Pacific time on New Year's Eve, and maybe there'll be a moment or two when you'll have a little bit of time, I've got your phone number between reporting for ABC and anybody else, and I wonder if we might call you and get a report.
 
 [01:54:07] Peter Hadfield:  
 You could try. I tell you, I know I'm going to be fairly tied up because I'm not only going to be reporting for ABC that night, but for many other the the stations and papers that I cover. But it would be great talking to you. Let's keep in touch and and let's see if that can be done. It would be nice to make contact again, and we'll just see what sort of events unfold here come New Year's Day.

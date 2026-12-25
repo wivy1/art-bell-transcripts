@@ -610,7 +610,7 @@ How old are you?
 I'm 16.
 
 [00:49:27] Art Bell:  
-You're a 16 year old girl.
+You're a 16-year-old girl.
 
 [00:49:29] Caller 8 (Kelly):  
 Yes.

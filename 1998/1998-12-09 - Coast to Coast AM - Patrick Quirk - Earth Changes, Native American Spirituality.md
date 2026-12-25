@@ -1695,7 +1695,7 @@ Speaking Wind, you're good for another hour?
 Sure am, Art.
 
 [01:53:46] Art Bell:  
-Good to your name. All right. Stay right there. We'll break here at the top of the hour, and in some markets, we will continue. By the way, again reminding radio stations and listeners, we now pre-feed Coast to Coast AM three hours earlier, beginning at 7 o'clock p.m. Pacific time. You might let your radio station know about that.
+Good to your name. All right. Stay right there. We'll break here at the top of the hour, and in some markets, we will continue. By the way, again reminding radio stations and listeners, we now pre-feed Coast to Coast AM 3 hours earlier, beginning at 7 o'clock p.m. Pacific time. You might let your radio station know about that.
 
 [01:54:25] Art Bell:  
 Back now to Speaking Wind and the young lady in Redding, where the ground is shaking and the Redding ripple is moving a bit. Welcome back. Please continue.

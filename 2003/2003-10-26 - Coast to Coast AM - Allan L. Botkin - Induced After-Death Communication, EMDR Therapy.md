@@ -965,7 +965,7 @@ But anyway, we're working on his sadness, and his he at one point closed his eye
 Sure.
 
 [01:17:35] Allan L. Botkin:  
-And but anyway, he opened his eyes. He said, "I saw Lee. I talked to her." I said, "What?" You know. And he said, "Yeah, she appeared to me as a 30 year old woman, fully grown. She was beautiful. She was in a long white gown. She was surrounded by white light." And he said, "She kind of just floated up to me, and thanked me for taking care of her back then." And Sam mentally, not out loud. I didn't hear this, but mentally said to Lee, "You know, I miss you so much. I love you." And she said, "I love you too, Sam." And then Lee, in this experience, Lee reached out and gave him a hug. And when Sam had opened his eyes and was telling me this story, he was saying, "I could actually feel her arms around me." Well, Sam was absolutely convinced that he had spoken or communicated with Lee's spirit, and he was absolutely full of joy.
+And but anyway, he opened his eyes. He said, "I saw Lee. I talked to her." I said, "What?" You know. And he said, "Yeah, she appeared to me as a 30-year-old woman, fully grown. She was beautiful. She was in a long white gown. She was surrounded by white light." And he said, "She kind of just floated up to me, and thanked me for taking care of her back then." And Sam mentally, not out loud. I didn't hear this, but mentally said to Lee, "You know, I miss you so much. I love you." And she said, "I love you too, Sam." And then Lee, in this experience, Lee reached out and gave him a hug. And when Sam had opened his eyes and was telling me this story, he was saying, "I could actually feel her arms around me." Well, Sam was absolutely convinced that he had spoken or communicated with Lee's spirit, and he was absolutely full of joy.
 
 [01:18:28] Art Bell:  
 First thing that I guess hit me, if I can just interrupt, is if his brain was concocting something to protect itself, to heal itself. Right. Then you would have expected that his brain would have manifested a Lee as he remembered her, not as she might have been at 30 years old. That's number one.
@@ -1784,7 +1784,7 @@ I've listened to you since late '98. I never really even believed in paranormal 
 Yeah.
 
 [02:16:07] Caller 10 (Andrew):  
-I get down to the car and I see the looks on everyone's face, and it's just absolute panic and frustration, and I can't understand what's wrong. I can't understand what's wrong. Finally, I look down and I see what later I find out to be a 13 year old girl laying underneath the front tire. I showed up maybe two minutes after this happened, but they were cut off. The car did several flips, landed on its wheels. This little 13-year-old girl, weighed maybe 100 pounds, ended up, I guess, getting thrown from the car and ended up underneath the left front tire.
+I get down to the car and I see the looks on everyone's face, and it's just absolute panic and frustration, and I can't understand what's wrong. I can't understand what's wrong. Finally, I look down and I see what later I find out to be a 13-year-old girl laying underneath the front tire. I showed up maybe two minutes after this happened, but they were cut off. The car did several flips, landed on its wheels. This little 13-year-old girl, weighed maybe 100 pounds, ended up, I guess, getting thrown from the car and ended up underneath the left front tire.
 
 [02:16:42] Art Bell:  
 Yes.

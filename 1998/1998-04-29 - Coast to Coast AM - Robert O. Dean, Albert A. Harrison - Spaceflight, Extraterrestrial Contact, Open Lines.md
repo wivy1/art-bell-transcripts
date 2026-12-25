@@ -491,7 +491,7 @@ Would you like that?
 I would like that, Art. I would be honored.
 
 [00:43:00] Art Bell:  
-All right. Then if you would, Robert, do me a big favor and put together a short bio. That's what I tell all my guests. I rarely do booking here on the air, but put together a short bio that I can introduce you with on the air and the phone number where I can reach you at eleven o'clock Pacific time, next Wednesday, and consider yourself booked.
+All right. Then if you would, Robert, do me a big favor and put together a short bio. That's what I tell all my guests. I rarely do booking here on the air, but put together a short bio that I can introduce you with on the air and the phone number where I can reach you at 11 o'clock Pacific time, next Wednesday, and consider yourself booked.
 
 [00:43:19] Robert O. Dean:  
 Well, thank you, my friend. It's an honor to be on your show.

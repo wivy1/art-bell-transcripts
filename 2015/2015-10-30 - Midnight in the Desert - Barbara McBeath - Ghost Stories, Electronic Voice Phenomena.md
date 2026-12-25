@@ -1782,7 +1782,7 @@ They had actually had the plumber come and check, they had the air conditioning 
 Right?
 
 [01:48:47] Caller 9 (Kathy):  
-So I sat down and I asked them, "Have you ever had a swimming pool in the backyard?" And they said, "No, there's never been a pool there." And I said, "You sure?" They said, "Well, let's we can call our next door neighbor." They had someone who had lived there for 50 years. They gave her a call while I was there, and she said, "Well, yeah, some 10 years ago there was a swimming pool there, and they the people who lived there, their three year old daughter had drowned in the pool."
+So I sat down and I asked them, "Have you ever had a swimming pool in the backyard?" And they said, "No, there's never been a pool there." And I said, "You sure?" They said, "Well, let's we can call our next door neighbor." They had someone who had lived there for 50 years. They gave her a call while I was there, and she said, "Well, yeah, some 10 years ago there was a swimming pool there, and they the people who lived there, their 3-year-old daughter had drowned in the pool."
 
 [01:49:08] Art Bell:  
 My God, I knew it. Yeah.

@@ -347,7 +347,7 @@ So people can still do that. I thought that day was almost over. I mean, you ope
 Well, we don't build major transceivers much anymore. No, not at all anymore. But we do build an awful lot of small gadgets that take maybe a night or a weekend to build, and it's an awful lot of fun to have a little, let's say, a little low-powered transceiver that you built yourself over the weekend, and you get on the air and you make contacts all around the world with it, with ten watts or five watts, And this little tiny box that you can put in your backpack and take with you on a trip and throw a wire up into a tree and be in contact, and that's a lot of fun. And there's a number of those little kits on the market, and they're very reasonably priced.
 
 [00:33:58] Art Bell:  
-All right, let's talk a little bit about propagation, Wayne. My AM radio stations depend on propagation, and people living away from a big fifty thousand watt er know that it goes in and out, and in and out, and fades, and so forth. And these are conditions similar to those conditions on short wave. And all of this is affected by an eleven year sunspot cycle activity on the sun, is it not?
+All right, let's talk a little bit about propagation, Wayne. My AM radio stations depend on propagation, and people living away from a big fifty thousand watt er know that it goes in and out, and in and out, and fades, and so forth. And these are conditions similar to those conditions on short wave. And all of this is affected by an 11-year sunspot cycle activity on the sun, is it not?
 
 [00:34:24] Wayne Green:  
 Oh yeah,
@@ -2483,7 +2483,7 @@ Well, if it boils up, then you can generate-you know-it just will take off on it
 All right.
 
 [02:07:17] Wayne Green:  
-One odd thing on the last time I was on some months ago, the thing that attracted the most reader interest was when you asked me about you know how you make money, and we got into a thing about a ham radio wanting a tower, and I said, well, you know, the best way to not have interference is to live on a 200 acre farm.
+One odd thing on the last time I was on some months ago, the thing that attracted the most reader interest was when you asked me about you know how you make money, and we got into a thing about a ham radio wanting a tower, and I said, well, you know, the best way to not have interference is to live on a 200-acre farm.
 
 [02:07:39] Art Bell:  
 That's right.

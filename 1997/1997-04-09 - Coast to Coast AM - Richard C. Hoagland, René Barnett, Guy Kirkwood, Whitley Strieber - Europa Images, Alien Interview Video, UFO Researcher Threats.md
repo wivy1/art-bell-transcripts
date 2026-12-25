@@ -475,7 +475,7 @@ Well, I won't speak for Jesse. He could certainly speak, I think, very eloquentl
 Sure.
 
 [00:29:44] Whitley Strieber:  
-But I will say that that he has had experiences over about I believe a thirty year period, which have involved exposure to numerous children that he thought that he thinks has something to do with with him. been a very disturbing and difficult experience for him. Whether or not his memories accurately reflect what really has happened to him, as in my case and every other witness case, we cannot know, and that has to be remembered. But nevertheless, it's a compelling and interesting story, and one that's that's supported by this unusual physical evidence.
+But I will say that that he has had experiences over about I believe a 30-year period, which have involved exposure to numerous children that he thought that he thinks has something to do with with him. been a very disturbing and difficult experience for him. Whether or not his memories accurately reflect what really has happened to him, as in my case and every other witness case, we cannot know, and that has to be remembered. But nevertheless, it's a compelling and interesting story, and one that's that's supported by this unusual physical evidence.
 
 [00:30:26] Art Bell:  
 Okay.

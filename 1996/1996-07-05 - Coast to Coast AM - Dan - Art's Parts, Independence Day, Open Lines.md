@@ -2211,7 +2211,7 @@ Sure.
 And maybe we'll try and pull it out of you here in a moment. But this is my Saturday morning or Monday morning, depending on how you look at it. So here she is.
 
 [02:21:31] Art Bell:  
-Well, that is the Dreamland theme. Dreamland runs seven to ten Pacific time on Sunday. This Sunday, Curt Sutherly, author of *Strange Encounters: UFOs, Aliens and Monsters Among Us*, it should be a winner. Coming up this Sunday, along with the latest report on Art's Parts, the affectionate name assigned to those Roswell fragments allegedly sent to me. And if you don't have Dreamland, if your radio station does not carry Dreamland, in a nice, polite voice, call them up and ask them to carry it. Radio stations, by the way, Dreamland now 201 affiliates. This program at 277 affiliates. For those of you keeping track of such things, radio stations can delay broadcast Dreamland if they wish, which means they can record it as it comes down the network. Shoot at seven o'clock Pacific, and delay broadcasted if they wish. So, you might suggest that to your radio station in case they've got something they're running on Sunday that interferes in some way. Back now to our friend, and we're going to now drag all kinds of secrets from him about Central America.
+Well, that is the Dreamland theme. Dreamland runs seven to ten Pacific time on Sunday. This Sunday, Curt Sutherly, author of *Strange Encounters: UFOs, Aliens and Monsters Among Us*, it should be a winner. Coming up this Sunday, along with the latest report on Art's Parts, the affectionate name assigned to those Roswell fragments allegedly sent to me. And if you don't have Dreamland, if your radio station does not carry Dreamland, in a nice, polite voice, call them up and ask them to carry it. Radio stations, by the way, Dreamland now 201 affiliates. This program at 277 affiliates. For those of you keeping track of such things, radio stations can delay broadcast Dreamland if they wish, which means they can record it as it comes down the network. Shoot at 7 o'clock Pacific, and delay broadcasted if they wish. So, you might suggest that to your radio station in case they've got something they're running on Sunday that interferes in some way. Back now to our friend, and we're going to now drag all kinds of secrets from him about Central America.
 
 [02:22:47] Caller 29:  
 Oh, not too many secrets, Art. Not too many secrets. No, we were going to go public with. I was a fire team leader in Central America in the late '80s.
@@ -2687,7 +2687,7 @@ I, you know, I hope not. But all the signs are that it is.
 You don't want it to be.
 
 [02:39:08] Art Bell:  
-No, I don't. No, look, I've got a 15 year old son.
+No, I don't. No, look, I've got a 15-year-old son.
 
 [02:39:13] Caller 35 (Mike):  
 Yeah.

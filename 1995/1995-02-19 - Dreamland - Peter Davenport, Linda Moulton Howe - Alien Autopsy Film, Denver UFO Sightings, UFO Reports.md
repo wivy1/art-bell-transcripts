@@ -1328,7 +1328,7 @@ I do understand. Thank you. Stay right where you are, Peter. We'll be right back
 Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:30:01] Art Bell:  
-Here I am. "Could you please announce, Art, the call letters and frequency of the station in Houston that's going to carry Dreamland? I was discussing your show with some people on America Online, and they're interested in listening." It's KTRH Radio in Houston. They'll begin carrying the program Houston time at one o'clock tomorrow morning. And I've got a very interesting fax here for Mr. Davenport in just a moment.
+Here I am. "Could you please announce, Art, the call letters and frequency of the station in Houston that's going to carry Dreamland? I was discussing your show with some people on America Online, and they're interested in listening." It's KTRH Radio in Houston. They'll begin carrying the program Houston time at 1 o'clock tomorrow morning. And I've got a very interesting fax here for Mr. Davenport in just a moment.
 
 Reminding you, east of the Rockies, our number is 1-800-825-5033. "Art, please inform Mr. Davenport that the A-4 Skyhawk jet was the last U.S. fighter aircraft that relied totally on physical, mechanical flight surface controls, and was not susceptible to electronic interference, electromagnetic interference in surface control servos and motors. This is a good reason to use such planes in an environment where electromagnetic effects might be used against them by the UFO." Bill in Bremerton, what do you think?
 
@@ -1602,9 +1602,9 @@ Thanks very much, Art.
 [01:47:50] Art Bell:  
 Take care. That's Peter Davenport, and it was a pleasure having him on from the National UFO Reporting Center in Seattle, Washington.
 
-All right, everybody, we're about out of time here. A couple of numbers for you. Well, one number. We're going to Hong Kong on vacation. Anybody wanting to come to Hong Kong has got to act now. The number to call at eight o'clock in the morning is 1-800-633-2732. 1-800-633-2732.
+All right, everybody, we're about out of time here. A couple of numbers for you. Well, one number. We're going to Hong Kong on vacation. Anybody wanting to come to Hong Kong has got to act now. The number to call at 8 o'clock in the morning is 1-800-633-2732. 1-800-633-2732.
 
-And the other item that I want to get out: if you want a copy of this program, send $19.50 for any Dreamland program, three hours, to the CBC Network, 744 East Pine Street, like the tree P-I-N-E, Central Point. That's two words, Central Point, Oregon, zip code 97502.
+And the other item that I want to get out: if you want a copy of this program, send $19.50 for any Dreamland program, 3 hours, to the CBC Network, 744 East Pine Street, like the tree P-I-N-E, Central Point. That's two words, Central Point, Oregon, zip code 97502.
 
 On behalf of everybody who makes this program possible, thank you all, and good night.
 

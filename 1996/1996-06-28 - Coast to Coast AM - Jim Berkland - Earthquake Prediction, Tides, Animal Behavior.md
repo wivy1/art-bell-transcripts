@@ -1044,7 +1044,7 @@ Yeah,
 And that's within the next well, through July six,
 
 [01:10:28] Jim Berkland:  
-Eight days. Yes. For example, the highest tidal force in the history of the world since 1600 to the year 2200. It's in a book by Dr. Fergus Wood, a former leader with the they used to call it U.S. Coast and Geodetic Survey, and then became the National Oceanic and Atmospheric Administration. Anyway, is a genius and a master meteorologist, oceanographer, and geophysicist. Anyway, this book shows all of my seismic windows, and I didn't run across it until about 1979 after I've been doing it for 5 years. So, in that book, he described the strongest tidal force that in this 600 year period, has occurred on January 4, 1912. So as soon as I saw that date, guess what the first thing I did? Went to the earthquake records. And in the U.S. earthquake book, published every few years by the Department of Interior, they had listed for 1912, 1913 only two quakes for California, Nevada. One was in December of 1912, down near Oxnard, about a 5. But the stronger quake, the strongest in two years in two states, was near Bishop, about a 5.5. It was felt strongly in Fresno and Bakersfield, and that was on January 4, 1912, the day of the maximum tidal force in 600 years. And so I brought this information to my friends at the USGS, and they said, Jim, haven't you heard of coincidence? And I said, yes, I've also heard of corroborative evidence.
+Eight days. Yes. For example, the highest tidal force in the history of the world since 1600 to the year 2200. It's in a book by Dr. Fergus Wood, a former leader with the they used to call it U.S. Coast and Geodetic Survey, and then became the National Oceanic and Atmospheric Administration. Anyway, is a genius and a master meteorologist, oceanographer, and geophysicist. Anyway, this book shows all of my seismic windows, and I didn't run across it until about 1979 after I've been doing it for 5 years. So, in that book, he described the strongest tidal force that in this 600-year period, has occurred on January 4, 1912. So as soon as I saw that date, guess what the first thing I did? Went to the earthquake records. And in the U.S. earthquake book, published every few years by the Department of Interior, they had listed for 1912, 1913 only two quakes for California, Nevada. One was in December of 1912, down near Oxnard, about a 5. But the stronger quake, the strongest in two years in two states, was near Bishop, about a 5.5. It was felt strongly in Fresno and Bakersfield, and that was on January 4, 1912, the day of the maximum tidal force in 600 years. And so I brought this information to my friends at the USGS, and they said, Jim, haven't you heard of coincidence? And I said, yes, I've also heard of corroborative evidence.
 
 [01:11:55] Art Bell:  
 And yes, I mean, after all, Jim, you've been doing this so long now, so long now that it it is science. I mean, how can they deny that it's science?
@@ -1773,7 +1773,7 @@ Well, that's the kind of reaction that you read about in the book " When the Sna
 Yes.
 
 [01:58:42] Jim Berkland:  
-And they'd never felt a quake before. Well, it happened to be just about two months after they started pumping in this tremendous mass of chemical warfare waste. They were trying to pump down these 12,000 foot holes near Colorado, near Denver.
+And they'd never felt a quake before. Well, it happened to be just about two months after they started pumping in this tremendous mass of chemical warfare waste. They were trying to pump down these 12,000-foot holes near Colorado, near Denver.
 
 [01:58:56] Art Bell:  
 Great.
@@ -2932,7 +2932,7 @@ Yeah.
 And that accounts for where the water goes, doesn't it, Jim?
 
 [02:57:09] Jim Berkland:  
-Oh sure, that's we're the fifth wettest two year period in the history of San Jose, and that's why when my June Syzygy went out there, it was at the printers. I showed that the previous four years that double years that topped this last two. They each were accompanied by quakes of 5.5 to seven, and so I predicted we would have a five, and it happened already in May. I was 4.8.
+Oh sure, that's we're the fifth wettest 2-year period in the history of San Jose, and that's why when my June Syzygy went out there, it was at the printers. I showed that the previous four years that double years that topped this last two. They each were accompanied by quakes of 5.5 to seven, and so I predicted we would have a five, and it happened already in May. I was 4.8.
 
 [02:57:37] Art Bell:  
 So not only do we have the moon, do we have these tidal forces all coming together at once in the window that we're in right now, but we have the northwest, which took probably the biggest soaking that's had in a long time. That's an awful lot coming together.

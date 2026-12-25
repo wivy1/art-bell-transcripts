@@ -163,7 +163,7 @@ We're proposing a new service that'll be so affordable that minorities, women, p
 Now, you cannot be coming at this without quite a bit of background in piracy. My way of thinking,
 
 [00:09:15] Rodger Skinner:  
-I am familiar with all that's going on. I've researched this topic for years. I started out myself. You know, a lot of us broadcasters did with a little pirate station in the basement. It launched a 35 year career for me.
+I am familiar with all that's going on. I've researched this topic for years. I started out myself. You know, a lot of us broadcasters did with a little pirate station in the basement. It launched a 35-year career for me.
 
 [00:09:28] Art Bell:  
 Are you in broadcasting now?

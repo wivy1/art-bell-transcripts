@@ -382,7 +382,7 @@ If if we eliminate the metal from the disc, or if we go over the disc with a mag
 Yes, I do know.
 
 [00:42:52] Robert Ghost Wolf:  
-And this is when you're in a state of confusion. Anybody in the state of confusion goes through a feeling of panic. And how do we react to panic? And unfortunately, we're reacting to panic through violence. What's happened in the Pacific, which is quite well known and well established over in Europe, which is where I heard it from from Denmark, is that there is basically a seven mile hole. It was ripped open off the the coast of South America in the ocean floor, and we've got millions and millions and millions of gallons literally pouring into the inner Earth is going to do something to rectify that.
+And this is when you're in a state of confusion. Anybody in the state of confusion goes through a feeling of panic. And how do we react to panic? And unfortunately, we're reacting to panic through violence. What's happened in the Pacific, which is quite well known and well established over in Europe, which is where I heard it from from Denmark, is that there is basically a 7-mile hole. It was ripped open off the the coast of South America in the ocean floor, and we've got millions and millions and millions of gallons literally pouring into the inner Earth is going to do something to rectify that.
 
 [00:43:34] Art Bell:  
 Yes, I I've had that feeling too. Many predicted Earth changes coming. Do you know what's coming? Do you think you know what's coming?

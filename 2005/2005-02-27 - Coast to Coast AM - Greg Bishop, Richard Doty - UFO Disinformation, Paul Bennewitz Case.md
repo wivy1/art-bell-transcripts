@@ -1784,7 +1784,7 @@ That's a question I asked Richard very early on. You know, when they came in and
 Well, That's an awfully good question. In fact, I would like to understand how that vetting went. Did they actually inform? How much did they tell you, Richard?
 
 [01:45:06] Richard Doty:  
-Okay, what they did was they took me into a room, an Air Force Special Security office. There was a colonel and a civilian. There was two of us in there at that time to be briefed. They sat us down. They gave us a slide presentation of a short slide presentation of what we were going to get and some other things. And then they showed us a film. It was a 16 millimeter film, classified, code word classified-
+Okay, what they did was they took me into a room, an Air Force Special Security office. There was a colonel and a civilian. There was two of us in there at that time to be briefed. They sat us down. They gave us a slide presentation of a short slide presentation of what we were going to get and some other things. And then they showed us a film. It was a 16-millimeter film, classified, code word classified-
 
 [01:45:32] Art Bell:  
 Yes.

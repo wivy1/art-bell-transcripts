@@ -959,7 +959,7 @@ And I'll give them a little time now, but I want them to realize that why am I g
 Oh, sure.
 
 [01:12:44] Patch Adams:  
-Have a two year waiting list,
+Have a 2-year waiting list,
 
 [01:12:45] Art Bell:  
 Sure.

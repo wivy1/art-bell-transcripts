@@ -1034,7 +1034,7 @@ Hi, Joyce.
 Hi there.
 
 [01:56:23] Caller 12 (Gale):  
-Oh, you are a godsend. Let me tell you, girl. My name is Gale. I'm from Spokane, Washington. I talked to Art about a week ago that I had been diagnosed with fibromyalgia in October of 1993, right after my son got out of the army with the Gulf War. My sister has it. Both of my sisters now have it. My 13 year old daughter has it. My husband is got most of the symptoms now. My God, I can't believe this. I am so glad I'm listening tonight. They diagnosed me and told me that I was mentally retarded and autistic. It was all in my head.
+Oh, you are a godsend. Let me tell you, girl. My name is Gale. I'm from Spokane, Washington. I talked to Art about a week ago that I had been diagnosed with fibromyalgia in October of 1993, right after my son got out of the army with the Gulf War. My sister has it. Both of my sisters now have it. My 13-year-old daughter has it. My husband is got most of the symptoms now. My God, I can't believe this. I am so glad I'm listening tonight. They diagnosed me and told me that I was mentally retarded and autistic. It was all in my head.
 
 [01:57:04] Joyce Riley:  
 Well, you're not the only one. And I'm know. Now, here's what's going on right now: is they're telling all these people all over the country they're mentally ill. All the Gulf War veterans are mentally ill, and you know we have an outbreak of a disease that is not being treated. The CDC will not address it, and it's passing. I have one Gulf War veteran who said that every person I've lived with since the Gulf War is now in a wheelchair with fibromyalgia. This is nothing to kid around about.

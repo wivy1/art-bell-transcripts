@@ -332,7 +332,7 @@ Would run, I'll give you in terms of size.
 Yes, yes, yes, yes. If we were standing back and looking at it, how big would the thing be? And would it be at, would it be different sizes at different points where there might be different stresses or something?
 
 [00:44:10] William R. Forstchen:  
-Within the Earth's atmosphere, and particularly in the area of the Earth's atmosphere where we have weather, you would want something that was more beefed up. Once you're beyond the Earth's atmosphere, you can start thinning it out. And to make to get to that first step of efficient use, to be able to haul things up, I'm looking at a 20 ounce bottle of soda on my table right now. That's about the diameter.
+Within the Earth's atmosphere, and particularly in the area of the Earth's atmosphere where we have weather, you would want something that was more beefed up. Once you're beyond the Earth's atmosphere, you can start thinning it out. And to make to get to that first step of efficient use, to be able to haul things up, I'm looking at a 20-ounce bottle of soda on my table right now. That's about the diameter.
 
 [00:44:36] Art Bell:  
 Wow. All right. My next question is this: I'm trying to envision how you would get the first thread of nanotubes or whatever from geosync to Earth. Would you?
@@ -1325,7 +1325,7 @@ I would like to be in Black Mountain, North Carolina. I like. I think a small to
 Yeah, I'm sure.
 
 [01:59:20] William R. Forstchen:  
-Of being handed the hoe and go out and hoe the row of corn, and you're looking at about a 200 yard line of corn that you're going to be going up and down all day with a hand hoe. And then let's milk the cows, and let's do this, and let's do that. It ain't pretty. I mean, electrification and the advent of automobiles transformed farming.
+Of being handed the hoe and go out and hoe the row of corn, and you're looking at about a 200-yard line of corn that you're going to be going up and down all day with a hand hoe. And then let's milk the cows, and let's do this, and let's do that. It ain't pretty. I mean, electrification and the advent of automobiles transformed farming.
 
 [01:59:41] Art Bell:  
 So you want to be out in the country?

@@ -563,7 +563,7 @@ My impression and belief at that time. Then I'll answer you at this time. Now th
 And they did drop it. I remember.
 
 [00:28:05] Vance Davis:  
-Oh, they dropped it like a three pound ball.
+Oh, they dropped it like a 3-pound ball.
 
 [00:28:09] Art Bell:  
 Yeah, and the whole thing ended as a mystery. And I take it that you can't tell me what the security items are that caused them to drop this, or can you?

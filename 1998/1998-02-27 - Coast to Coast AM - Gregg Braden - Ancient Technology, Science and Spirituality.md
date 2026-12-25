@@ -1684,7 +1684,7 @@ Well, it's part of the program we do. I'll be doing this in Denver, Colorado. I 
 And there's a very straightforward answer.
 
 [02:04:58] Gregg Braden:  
-Well, I just laid out a vast array of possibilities, and I'll tell you the images over thirty thousand were taken in a five year study, and I've got sixty five of those with me now, and they are pretty awesome and open up a vast array of possibilities, and what I'd like to say, Art, is I believe that this transcends. This isn't about religion. It transcends religion, science, miracles, and carries it all to a greater height of human possibility and what we have this mystery that lives within us.
+Well, I just laid out a vast array of possibilities, and I'll tell you the images over thirty thousand were taken in a 5-year study, and I've got sixty five of those with me now, and they are pretty awesome and open up a vast array of possibilities, and what I'd like to say, Art, is I believe that this transcends. This isn't about religion. It transcends religion, science, miracles, and carries it all to a greater height of human possibility and what we have this mystery that lives within us.
 
 [02:05:34] Art Bell:  
 All right, back to the phones we go. A wild card line. You're on the air with Gregg Braden. Hi.

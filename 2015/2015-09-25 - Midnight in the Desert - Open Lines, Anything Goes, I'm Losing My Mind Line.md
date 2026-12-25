@@ -782,7 +782,7 @@ I met some researchers in Oregon in 1974, and we were all hiking. And they showe
 Okay.
 
 [00:50:30] Caller 9:  
-Oh yeah, and yeah, we sat down and we talked for a while, and then we had to go down a 1,500 foot ravine to get down to the river. So we sat up there for a while before we went down. Anyway, they talked to me all about it, and then 4 years later, in 1978, okay. So the next day, I'm just pacing the floor because I saw the dents in the trunk. I called the sheriff. He refused to come out. I called a researcher, and I don't remember who I called and researched UFO researcher, by the way, they came out, took pictures, asked us the story. You know.
+Oh yeah, and yeah, we sat down and we talked for a while, and then we had to go down a 1,500-foot ravine to get down to the river. So we sat up there for a while before we went down. Anyway, they talked to me all about it, and then 4 years later, in 1978, okay. So the next day, I'm just pacing the floor because I saw the dents in the trunk. I called the sheriff. He refused to come out. I called a researcher, and I don't remember who I called and researched UFO researcher, by the way, they came out, took pictures, asked us the story. You know.
 
 [00:51:07] Art Bell:  
 Wait, wait, wait, wait, wait! What did they take pictures of? Footprints or?
@@ -1689,7 +1689,7 @@ You're seeing things. You know, you work twelve-hour shifts. The light's playing
 Right.
 
 [01:28:24] Caller 19 (Ed):  
-So you know, fast forward a few months, I would see things out of the corner of my eye, trying to forget about it. Go to that early spring, March, Aprilish, and laying in bed again one night watching TV, and I hear a noise in the kitchen. We had just recently got a puppy, so he was in his cage because he was still wasn't housebroken yet, and I hear him moving around, so I'm thinking he's making a mess in there. So I get up to go walk in there. What do I see standing in the kitchen? A seven foot shadow figure. Yeah, and it looked up at me. He was looking down at the dog. It looked up at me like it was startled that I saw it.
+So you know, fast forward a few months, I would see things out of the corner of my eye, trying to forget about it. Go to that early spring, March, Aprilish, and laying in bed again one night watching TV, and I hear a noise in the kitchen. We had just recently got a puppy, so he was in his cage because he was still wasn't housebroken yet, and I hear him moving around, so I'm thinking he's making a mess in there. So I get up to go walk in there. What do I see standing in the kitchen? A 7-foot shadow figure. Yeah, and it looked up at me. He was looking down at the dog. It looked up at me like it was startled that I saw it.
 
 [01:29:05] Art Bell:  
 I've heard that many times about shadow people. They seem startled that we see them.

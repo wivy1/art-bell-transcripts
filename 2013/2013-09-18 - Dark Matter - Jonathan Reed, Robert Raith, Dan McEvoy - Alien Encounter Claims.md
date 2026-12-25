@@ -568,7 +568,7 @@ And we also had other people, you know, independently look at the negatives and 
 Was there any reaction? Yeah. Was there any reaction to either by the object or the creature to the photographs being taken?
 
 [00:55:49] Jonathan Reed:  
-Well, as far as I was concerned, the creature was dead. I mean, his skull was broke open. There was a two inch hole in the back of his skull. It had cracked the intracranial sac. The blood was everywhere from it, and it was red.
+Well, as far as I was concerned, the creature was dead. I mean, his skull was broke open. There was a 2-inch hole in the back of his skull. It had cracked the intracranial sac. The blood was everywhere from it, and it was red.
 
 [00:56:08] Art Bell:  
 Was it red blood like ours?

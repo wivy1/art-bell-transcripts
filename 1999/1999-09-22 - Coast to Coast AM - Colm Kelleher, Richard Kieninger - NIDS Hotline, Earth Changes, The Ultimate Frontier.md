@@ -255,7 +255,7 @@ Right.
 Is that a fair description?
 
 [00:35:39] Colm Kelleher:  
-That is a fair description. And that particular case was interesting because it was two people involved. One of which had the night vision binoculars. The second person had a 35 millimeter camera with infrared film. And he was as he was shooting or taking long exposure pictures of this activity. He was looking, and all he could see was a diffuse yellowish light, whereas the person that was with the night vision binoculars saw much more clearly what was happening. Saw the creature, literally crawling through what looked like a tunnel of light that was suspended.
+That is a fair description. And that particular case was interesting because it was two people involved. One of which had the night vision binoculars. The second person had a 35-millimeter camera with infrared film. And he was as he was shooting or taking long exposure pictures of this activity. He was looking, and all he could see was a diffuse yellowish light, whereas the person that was with the night vision binoculars saw much more clearly what was happening. Saw the creature, literally crawling through what looked like a tunnel of light that was suspended.
 
 [00:36:22] Art Bell:  
 Did you conclude anything about the difference between the two mediums, with regard to why you saw it on one and only a hint of it on the other?

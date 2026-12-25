@@ -1415,7 +1415,7 @@ Is this me?
 It is you.
 
 [01:50:51] Caller 13:  
-Awesome. I was just going to say that in she's in East Texas. My mother has some property down off of Toledo Bend in eastern Texas, and she had a her and her boyfriend had a pretty amazing experience when they were loading a boat, and it was about a 15 minute experience with a with a large male and a large female, and I don't I don't know where I don't know where that is from you, but that's you know east Texas.
+Awesome. I was just going to say that in she's in East Texas. My mother has some property down off of Toledo Bend in eastern Texas, and she had a her and her boyfriend had a pretty amazing experience when they were loading a boat, and it was about a 15-minute experience with a with a large male and a large female, and I don't I don't know where I don't know where that is from you, but that's you know east Texas.
 
 [01:51:19] Elaine:  
 Yeah, it's not far.

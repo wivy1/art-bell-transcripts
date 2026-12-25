@@ -1118,7 +1118,7 @@ Exactly. So what do we do? I set us up for the landing of Apollo 11 on the moon.
 Right.
 
 [01:26:36] Richard C. Hoagland:  
-Now we were told, as you know, part of our our briefings with Cronkite, that the astronauts had to land with the sun at about a 10 degree elevation behind them, so that as they came down from the east, moving west in orbit on their descent trajectory, the shadows of the craters and rocks and whatever would stand out in sharp relief, and they would be able to make a safe landing, avoiding obstructions.
+Now we were told, as you know, part of our our briefings with Cronkite, that the astronauts had to land with the sun at about a 10-degree elevation behind them, so that as they came down from the east, moving west in orbit on their descent trajectory, the shadows of the craters and rocks and whatever would stand out in sharp relief, and they would be able to make a safe landing, avoiding obstructions.
 
 [01:27:02] Art Bell:  
 Makes sense. Okay.

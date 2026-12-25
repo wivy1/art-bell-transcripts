@@ -809,7 +809,7 @@ And you were saying it would drop temperatures worldwide. Did you say 20 degrees
 20 degrees worldwide. Yes, that's and scientists when they've studied now because Toba at 75,000 years ago is easier for them to study, and when Toba erupted, that is what happened, and scientists believe that there were probably a lot of you know a lot of humans on the planet at that time, but that it killed probably all but a few thousand.
 
 [01:24:50] Art Bell:  
-It's hard for the average person to even contemplate a disaster of that, even imagine. I mean, a 600 mile circle of total death.
+It's hard for the average person to even contemplate a disaster of that, even imagine. I mean, a 600-mile circle of total death.
 
 [01:25:00] Robert Felix:  
 Right. It is. It is. But that is what if yellow. And I imagine that's probably why our government doesn't talk too much about Yellowstone because what could you do?
@@ -821,7 +821,7 @@ Nothing.
 Nothing.
 
 [01:25:13] Art Bell:  
-Absolutely, evacuate a 600 mile range around Yellowstone. I wonder if they would even. You've got to wonder if they would consider that at the government level.
+Absolutely, evacuate a 600-mile range around Yellowstone. I wonder if they would even. You've got to wonder if they would consider that at the government level.
 
 [01:25:22] Robert Felix:  
 This would have 10,000 times the explosive force of Mount St. Helens.
@@ -1718,7 +1718,7 @@ So if Yellowstone, yeah, but without Yellowstone, we will still have an ice age 
 Yeah, but one more quickie. So if Yellowstone does go off, are you saying that there's no place on the planet that's safe to go? Would be going.
 
 [02:23:25] Art Bell:  
-Well, let's see. There would be a 20 degree drop globally, which would have. Now you're going to get into some very interesting consequences here when you begin talking about a 20 degree drop of temperature, Robert. What would that bring with it?
+Well, let's see. There would be a 20-degree drop globally, which would have. Now you're going to get into some very interesting consequences here when you begin talking about a 20-degree drop of temperature, Robert. What would that bring with it?
 
 [02:23:40] Robert Felix:  
 Well, that the main thing it's going to bring with it is the lack of food. And again, this is a big if. But if Yellowstone goes off and you've got 7 feet of ash, you've got all of that ash landing on the rivers, and then when it rains, all of that ash is going into the rivers and washing into the seas.
@@ -2066,7 +2066,7 @@ Mean like sealed? Yeah, you mean like sealed bubble cities?
 Well, we've frequently talked about how it'll affect people personally, but not how we can create communities that can counterpose against an ice age.
 
 [02:41:48] Art Bell:  
-Got it. All right, so bubble cities, that kind of thing, Robert. Would you go to that scale? Do you think that mankind, if you know, presented with a catastrophe of a twenty degree change or something like that, those who remained would erect bubble cities and protect themselves from the environment?
+Got it. All right, so bubble cities, that kind of thing, Robert. Would you go to that scale? Do you think that mankind, if you know, presented with a catastrophe of a 20-degree change or something like that, those who remained would erect bubble cities and protect themselves from the environment?
 
 [02:42:11] Robert Felix:  
 No, I would guess that when it does come, I would say that people will start moving south. That's what has happened in the past. You know, Genghis Khan swept out of the north in sync with a little ice age cycle, and I think we'll be seeing mass migration of people moving south.

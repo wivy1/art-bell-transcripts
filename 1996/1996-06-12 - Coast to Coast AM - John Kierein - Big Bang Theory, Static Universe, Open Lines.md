@@ -2512,7 +2512,7 @@ No, no, I'm not making a prediction. This is based on a fantastic set of mathema
 I understand. Okay,
 
 [02:56:14] Caller 38:  
-But the second thing is, I've had this theory about gravity since I think back in '65. I was checking my notes, and I think '65 or '68 that gravity pushes you down instead of pulling you down. That it's the combination of all electromagnetic propagation in the universe. And you know, if that's true, then it does explain the 180 degree turns that vehicles can make because once you use that type of propulsion, you're not even aware of any movement because it pushes on every particle of your being at the same time.
+But the second thing is, I've had this theory about gravity since I think back in '65. I was checking my notes, and I think '65 or '68 that gravity pushes you down instead of pulling you down. That it's the combination of all electromagnetic propagation in the universe. And you know, if that's true, then it does explain the 180-degree turns that vehicles can make because once you use that type of propulsion, you're not even aware of any movement because it pushes on every particle of your being at the same time.
 
 [02:56:47] Art Bell:  
 It was a fascinating presentation.
@@ -2577,7 +2577,7 @@ All right.
 I wanted to ask you a question. I haven't been able to listen to you for the last couple of days, and I was wondering when you're going to have that in depth interview with Major Dames.
 
 [03:06:23] Art Bell:  
-Friday night, beginning at eleven o'clock Pacific time.
+Friday night, beginning at 11 o'clock Pacific time.
 
 [03:06:27] Caller 40:  
 Oh, excellent. If you can, I would like to get an answer to a question. He he said that he was going to be going south and west. So I

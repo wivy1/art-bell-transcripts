@@ -6,7 +6,7 @@
 [00:00:31] Art Bell:  
 From the High Desert and the Great American Southwest, I bid you all good evening or good morning, as the case may be, across all these very many time zones, from the Tahitian and Hawaiian Islands east to the U.S. Virgin Islands in the Caribbean, south well into South America, north to the North Pole. We call it Coast to Coast AM, and the title still works. Just there's more coasts. Welcome everybody. I'm Art Bell, and this is live Overnight Talk Radio, actually the largest overnight show in America. Period. It's good to be here.
 
-Now, a couple of notes. One is the late news that Harry Wu may be out, and I guess the First Lady will be in. Harry Wu may be out of jail. Got a 15 year sentence, but expelled. So I'm not sure what 15 year sentence means. It means they were angry, but you're out of here. And probably means they want the first lady to come and talk at the women's attend the women's conference in China. And I wonder how you feel about that. It does seem an odd place for it, you know, communist China, where women, I can assure you, from my recent visit, do not have one of the higher places in their society, to put it mildly. So it seems an odd place for the conference, but it was Asia's turn to have it, and communist China volunteered for whatever reason. Who knows?
+Now, a couple of notes. One is the late news that Harry Wu may be out, and I guess the First Lady will be in. Harry Wu may be out of jail. Got a 15-year sentence, but expelled. So I'm not sure what 15-year sentence means. It means they were angry, but you're out of here. And probably means they want the first lady to come and talk at the women's attend the women's conference in China. And I wonder how you feel about that. It does seem an odd place for it, you know, communist China, where women, I can assure you, from my recent visit, do not have one of the higher places in their society, to put it mildly. So it seems an odd place for the conference, but it was Asia's turn to have it, and communist China volunteered for whatever reason. Who knows?
 
 Well, it sure was fun. I did part of the morning show yesterday morning on KCMO in Kansas City, and we had a blast. Some of you may have heard that. Those of you who are up late enough, tomorrow morning, or yes, now still in this time zone, tomorrow morning, I'll be doing yet another one with WSDR in Sterling, Illinois, 1240 on the dial in Sterling. So if you're up at that time, I will be about same 30 as about same. Yeah, it'll be the same 30, 9:30 Central Time.
 
@@ -2393,7 +2393,7 @@ Yeah, well, look, I'm with you. I'm staying with 3.11 in until I get a lot of ca
 For multitasking, it would make sense from a user's point. But you know, if you're offering something to somebody, then you know, you I don't know. Like you said, if it's not broken, why mess with it? Like if the car engine's dirty, why clean it?
 
 [02:58:01] Art Bell:  
-Yeah, But you know, that's also a little like saying, it sure is fun driving my my 25 year old Lincoln. car, when you could be driving a brand new, you know, whiz bang something or another. And so, you know, you got yours
+Yeah, But you know, that's also a little like saying, it sure is fun driving my my 25-year-old Lincoln. car, when you could be driving a brand new, you know, whiz bang something or another. And so, you know, you got yours
 
 [02:58:19] Caller 40:  
 Backed up on tape. I got my Windows 3.1 and DOS 3.1 backed up on CD ROM.

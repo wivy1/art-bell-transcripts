@@ -2710,7 +2710,7 @@ The few other experiences we'd had, we had discussed with friends, and they all 
 Yeah.
 
 [02:29:44] Caller 27 (Ann):  
-So we quit sharing our experiences, and now we keep them just in the family. My children know about it. Yes, they're aware of the experiences. They too have been followed. I or I don't know how else to say it. We had a at the same time we had a sixteen year old daughter that was living with her grandmother in Utah, and she was followed constantly by what we would describe as men in black. So she encountered that many times.
+So we quit sharing our experiences, and now we keep them just in the family. My children know about it. Yes, they're aware of the experiences. They too have been followed. I or I don't know how else to say it. We had a at the same time we had a 16-year-old daughter that was living with her grandmother in Utah, and she was followed constantly by what we would describe as men in black. So she encountered that many times.
 
 [02:30:20] Art Bell:  
 All right, I very very much appreciate your call, and you don't have to hit me over the head with a hammer over this. I've got it, folks. I just don't know how to proceed with it. This obviously is much more than we thought it was, and so let me think about what we will do. But we will do something. The message is very clear. I'm Art Bell.

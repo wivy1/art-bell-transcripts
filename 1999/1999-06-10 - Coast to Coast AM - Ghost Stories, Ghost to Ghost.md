@@ -193,7 +193,7 @@ Sorry. And immediately, when he saw the silhouette appear over over the edge,
 yes,
 
 [00:15:49] Caller 1:  
-he turned on his flashlight, shining the light into the into the perpetrator's face with his gun still at spread and found it to be his own 13 year old son.
+he turned on his flashlight, shining the light into the into the perpetrator's face with his gun still at spread and found it to be his own 13-year-old son.
 
 [00:16:02] Art Bell:  
 Oh.

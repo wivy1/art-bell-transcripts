@@ -1853,7 +1853,7 @@ they're they're they're from Polaroids.
 Yes, if if you will, if you would be so kind as to send them again and just mark them UFO photos, I'll be sure to look.
 
 [02:49:58] Caller 7:  
-Okay, yeah, because there you know there one thing about Polaroids is that Luckily for me, I didn't have a 35 millimeter camera because you know those can be faked, but Polaroids can't be, at least.
+Okay, yeah, because there you know there one thing about Polaroids is that Luckily for me, I didn't have a 35-millimeter camera because you know those can be faked, but Polaroids can't be, at least.
 
 [02:50:10] Art Bell:  
 That's what I'm led to believe as well. All right, do you have a question for Don?

@@ -683,7 +683,7 @@ Well,
 This would do it. Question.
 
 [01:20:49] Art Bell:  
-Let me tell you something I know of, Richard. Evidence. There is a 50 year anniversary going on at Roswell right now. Stan Friedman, a lot of other people I know, know, friends are down there for this fiftieth anniversary of Roswell.
+Let me tell you something I know of, Richard. Evidence. There is a 50-year anniversary going on at Roswell right now. Stan Friedman, a lot of other people I know, know, friends are down there for this fiftieth anniversary of Roswell.
 
 [01:21:03] Richard C. Hoagland:  
 Isn't that a little early? Well, it was July, wasn't it?
@@ -821,7 +821,7 @@ It's a brand new item, brand new mission, 1996, and the behavior of the objects 
 All right, Richard. My question is this: After STS-48, it was widely believed that there would be no more shooting of random video out the window of the shuttle.
 
 [01:31:54] Richard C. Hoagland:  
-Well, it's not only believed, but we know that there's a 50 second delay.
+Well, it's not only believed, but we know that there's a 50-second delay.
 
 [01:31:58] Art Bell:  
 Right.
@@ -833,7 +833,7 @@ You operate on what? A 7-second delay?
 Yes, I do.
 
 [01:32:02] Richard C. Hoagland:  
-Okay. Well, NASA has put in a 50 second delay so that when you see the super on CNN or C-SPAN live NASA video, it ain't live, folks. It's almost a minute old by the time you get to see it.
+Okay. Well, NASA has put in a 50-second delay so that when you see the super on CNN or C-SPAN live NASA video, it ain't live, folks. It's almost a minute old by the time you get to see it.
 
 [01:32:15] Art Bell:  
 See it. All right, so I have several questions. All of this anomalous video from STS-80 that you're talking about, how did it get out?

@@ -2975,7 +2975,7 @@ No, no. This is this is all I've got to say on this subject. You know what? Ther
 I don't blame you. Here's here's one for you from Fairbanks, Alaska. Please ask Travis if he has any recollection of receiving food or drink during the abduction. If not, was he hungry, thirsty when he was brought back?
 
 [03:13:14] Travis Walton:  
-Yeah, all of the above. I have no memory of being fed or given fluid, but I was very hungry and quite dehydrated. I drank a lot of water. I was so thirsty in the hours right after I was returned, and was able to regain what looked to be about a 10 pound weight loss.
+Yeah, all of the above. I have no memory of being fed or given fluid, but I was very hungry and quite dehydrated. I drank a lot of water. I was so thirsty in the hours right after I was returned, and was able to regain what looked to be about a 10-pound weight loss.
 
 [03:13:35] Art Bell:  
 Wow. All right. Art, the last time Travis was on your show, you questioned him about any visits or encounters he might have had with government officials or some other authorities after the abduction. He seemed reluctant to answer, saying something like it was quote nothing that he'd want to discuss at that time. Any changes on that front?
@@ -3188,4 +3188,4 @@ Thank you.
 Take care. That's Travis Walton, and of course Mike Rogers. And there it is, folks. Fire in the Sky. The part that you had not heard, but now have.
 
 [03:26:15] Unknown Speaker 1:  
-If you've missed any part of tonight's program, five hours with Art Bell and his guests Travis Walton and Mike Rogers on the Arizona abduction case, this tape is now available for purchase on cassette. To order your copy, dial toll free 1-800-917-4278 and ask for tape number zero one zero six two nine C. The cost is $33.50 for all five hours without the commercials. That tape number once again zero one zero six two nine C. To order, call toll free 1-800-917-4278.
+If you've missed any part of tonight's program, 5 hours with Art Bell and his guests Travis Walton and Mike Rogers on the Arizona abduction case, this tape is now available for purchase on cassette. To order your copy, dial toll free 1-800-917-4278 and ask for tape number zero one zero six two nine C. The cost is $33.50 for all 5 hours without the commercials. That tape number once again zero one zero six two nine C. To order, call toll free 1-800-917-4278.

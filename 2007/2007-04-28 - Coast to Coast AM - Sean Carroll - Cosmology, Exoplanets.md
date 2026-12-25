@@ -349,7 +349,7 @@ Well, hey, Art, this is not a bootlicker. I just wanted to say hi to you, and I 
 Okay,
 
 [00:35:37] Caller 7:  
-Mr. Larry Spring, a 92 year old physicist, because I know you like scientists.
+Mr. Larry Spring, a 92-year-old physicist, because I know you like scientists.
 
 [00:35:42] Art Bell:  
 I do.

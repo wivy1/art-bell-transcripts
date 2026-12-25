@@ -56,7 +56,7 @@ Yes, good evening, Art. This is John in Scottsdale. Welcome back, my friend, to 
 Thank you, John.
 
 [00:24:10] Caller 2 (John):  
-With apologies, Emerson, Lake & Palmer. A couple things in my mind this evening. I have a 16 year old son who, like myself, has taken a great interest in a lot of the subjects that are discussed on the show. And he was wondering if this time machine that's being developed by the person who's featured on your website is something like the external Merkaba mentioned in some of Bob Frissell's works, which he kind of likes. That there's a danger in doing things externally or you know mechanically that should be done internally should be done with the mind alone.
+With apologies, Emerson, Lake & Palmer. A couple things in my mind this evening. I have a 16-year-old son who, like myself, has taken a great interest in a lot of the subjects that are discussed on the show. And he was wondering if this time machine that's being developed by the person who's featured on your website is something like the external Merkaba mentioned in some of Bob Frissell's works, which he kind of likes. That there's a danger in doing things externally or you know mechanically that should be done internally should be done with the mind alone.
 
 [00:24:50] Art Bell:  
 Well, that's kind of like what they say about drugs, right?

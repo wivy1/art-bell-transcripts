@@ -92,7 +92,7 @@ Ah, oh, wonderful. So you're here in 2004, and you came from whence?
 Third thirty thirty thirty thirty. Well, boy, you've got just all kinds of things you could tell us, or or can you not tell us for fear that you know you would set off some sort of terrible time twist?
 
 [00:19:39] Caller 3:  
-Well, to safeguard against that, they've come up with a lot of things. I'm set up here like kind of like your radio station is your seven second delay.
+Well, to safeguard against that, they've come up with a lot of things. I'm set up here like kind of like your radio station is your 7-second delay.
 
 [00:19:50] Art Bell:  
 Yes,
@@ -316,7 +316,7 @@ Hello.
 You know the apocalypse is an allegory that recycles, and I think that the recycling period is 300 years, and I think that the last we're in the one that started with the French Revolution. I think it ended. The last one ended with our revolution.
 
 [00:28:45] Art Bell:  
-But the biblical apocalypse would be more significant than a 300 year event. I think.
+But the biblical apocalypse would be more significant than a 300-year event. I think.
 
 [00:28:51] Caller 5:  
 No, I say I'm saying that the biblical apocalypse, if you examine it,

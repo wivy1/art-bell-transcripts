@@ -212,7 +212,7 @@ Well, well, when we were talking about radio, you know, when they tried to take 
 Oh, that can still be done, you know.
 
 [00:19:29] Kevin Mitnick:  
-That can still. So I remember the frequency was one fifty four point six megahertz, and I forgot the PL, the sub audible tone. But you know what you could do is when somebody would drive up to make an order, I'd be using like a five watt handheld, which would overpower their small little transceivers they'd wear on their head. Yeah. And when customers would drive up, I'd get to take their order. And you know, Kevin taking their order is a lot more entertaining than Donald taking the order.
+That can still. So I remember the frequency was one fifty four point six megahertz, and I forgot the PL, the sub audible tone. But you know what you could do is when somebody would drive up to make an order, I'd be using like a 5-watt handheld, which would overpower their small little transceivers they'd wear on their head. Yeah. And when customers would drive up, I'd get to take their order. And you know, Kevin taking their order is a lot more entertaining than Donald taking the order.
 
 [00:19:54] Art Bell:  
 You know what I'm going to tell you? What I wanted to do, I didn't do it, Kevin. But you'll appreciate it.

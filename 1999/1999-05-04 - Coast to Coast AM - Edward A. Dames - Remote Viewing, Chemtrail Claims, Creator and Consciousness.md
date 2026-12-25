@@ -1106,7 +1106,7 @@ $49.95.
 $49.95. If they want to take the whole course and they want to become a remote viewer, how much?
 
 [01:50:07] Edward A. Dames:  
-That's five tapes, eight hours of instruction, and four months of study. That's $249.95. And there is a background history tape called The Impossible Challenge that we throw in with that too.
+That's five tapes, 8 hours of instruction, and four months of study. That's $249.95. And there is a background history tape called The Impossible Challenge that we throw in with that too.
 
 [01:50:21] Art Bell:  
 Also with great- that one I've seen too.

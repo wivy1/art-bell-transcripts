@@ -134,7 +134,7 @@ I'm sorry. This is WTAQ 1360 Green Bay.
 Okay, welcome to the program.
 
 [00:27:23] Caller 2:  
-I just wanted to comment on the issue as you being a teacher of the radio. Actually, what I do is I call you the professor of all radio. I really appreciate you. I've been a 15 year loyal member.
+I just wanted to comment on the issue as you being a teacher of the radio. Actually, what I do is I call you the professor of all radio. I really appreciate you. I've been a 15-year loyal member.
 
 [00:27:39] Art Bell:  
 That's a long time, isn't it?

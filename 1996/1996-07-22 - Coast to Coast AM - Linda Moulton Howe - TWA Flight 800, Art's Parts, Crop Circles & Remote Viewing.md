@@ -3863,7 +3863,7 @@ She had a lot of clips. She was over there, and she had clips with witnesses one
 Right.
 
 [03:04:27] Caller 53:  
-He said he was watching it fly. This is ABC, middle of the day. It- [unclear] witness, and that it was flying along, and then it fell at a forty-five degree angle. Then there was the white flash, and then the orange fireball. And I was, oh my goodness! Well, that kind of proves it was a TWA situation. See, I'm way different from what my father says. And then, and then they never had that on ABC again. That witness never came back. I watched all day, six p.m., eleven p.m., and I watched Nightline, and we never saw that fat guy.
+He said he was watching it fly. This is ABC, middle of the day. It- [unclear] witness, and that it was flying along, and then it fell at a 45-degree angle. Then there was the white flash, and then the orange fireball. And I was, oh my goodness! Well, that kind of proves it was a TWA situation. See, I'm way different from what my father says. And then, and then they never had that on ABC again. That witness never came back. I watched all day, six p.m., eleven p.m., and I watched Nightline, and we never saw that fat guy.
 
 [03:04:57] Art Bell:  
 Well, there's a lot of things that have been on one time according to people like yourself, and then never back again. So I don't know what to make of that, and I'm beginning to wonder what to make of all of this period. So

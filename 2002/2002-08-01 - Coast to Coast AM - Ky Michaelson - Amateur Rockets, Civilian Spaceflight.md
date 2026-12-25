@@ -758,7 +758,7 @@ It's kind of the same deal. Well, I dare you, and there there is a little bit of
 Yeah, but even all that said, I I still want to know. Really, is it is it that? I mean, I just cannot contemplate. Well, I have done things like that, but I was much younger, dumber. I was much dumber then, and and and I did some things like that. And and how old are you now?
 
 [01:02:56] Ky Michaelson:  
-I'm 63, but I'm a pretty young 63 year old man yet.
+I'm 63, but I'm a pretty young 63-year-old man yet.
 
 [01:03:01] Art Bell:  
 So in other words, you've done this right up until the age when most people begin to notice that they are mortal.

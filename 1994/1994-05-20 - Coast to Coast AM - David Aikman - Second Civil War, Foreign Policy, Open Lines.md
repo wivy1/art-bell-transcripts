@@ -1995,7 +1995,7 @@ So also the words of Marge Schott still echoing around the country, her comments
 
 Basically, oh yes, and this Reuters report, which I mentioned to David Aikman about Clinton seeking immunity from the sex lawsuit of Paula Jones. He is indeed. It now looks like going to claim immunity from any lawsuit of this sort. How's that going to look? You remember the big whoop-de-do the Democrats had going about the what was it the perception of wrongdoing, they said. Well, the perception of wrongdoing. Boy, there's a big perception in this administration of wrongdoing, isn't there? That wasn't quite the phrase. It will occur to me in a moment. But the bottom line is, whatever prior administrations have done, that gave the wrong impression, rightly or wrongly, this administration is doing in spades.
 
-All right, I'm going to open the lines. It's Saturday morning. Anything goes until we close the doors at four o'clock Western Pacific time. That is. So to the telephones, Open Lines talk radio, and here we go on the wild card line. You're on the air. Hello.
+All right, I'm going to open the lines. It's Saturday morning. Anything goes until we close the doors at 4 o'clock Western Pacific time. That is. So to the telephones, Open Lines talk radio, and here we go on the wild card line. You're on the air. Hello.
 
 [02:19:31] Caller 31:  
 Hi there.
@@ -3633,6 +3633,6 @@ Well, I don't really believe that. You know, I think that's another thing of the
 [03:27:23] Art Bell:  
 All right. Well, you are perfect example of exactly what I was saying about the attitude in America toward royalty, and I suppose we've always had that bee in our bonnet, right? Because we had so much trouble with royalty.
 
-Okay. Well, I'm sorry, I'm out of time. Darn it. Ah, this has been fun. It's been a fun week. I want to remind everybody that we'll be here on Dreamland Sunday. Dreamland comes on seven o'clock Sunday evening. We'll be back with the regular program, live edition, on a Monday night, Tuesday morning, once again. So it is for me to say thank you for another wonderful week of talk radio. There have been so many, and we'll do it again next week. So Dreamland, the repeated show Sunday night, Monday morning, or the new live show premiering on KFYI in Phoenix Monday night, Tuesday morning. We'll see you then.
+Okay. Well, I'm sorry, I'm out of time. Darn it. Ah, this has been fun. It's been a fun week. I want to remind everybody that we'll be here on Dreamland Sunday. Dreamland comes on 7 o'clock Sunday evening. We'll be back with the regular program, live edition, on a Monday night, Tuesday morning, once again. So it is for me to say thank you for another wonderful week of talk radio. There have been so many, and we'll do it again next week. So Dreamland, the repeated show Sunday night, Monday morning, or the new live show premiering on KFYI in Phoenix Monday night, Tuesday morning. We'll see you then.
 
 I'm off to short wave, and I will make an appearance on 3890 or 92, right in there. So I'll turn one switch off and another on, and we'll go tripping into the land of short wave. That's 3.892 in all likelihood. See you up there. For the rest of you, see you next week or a Sunday. Ciao.

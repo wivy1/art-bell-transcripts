@@ -2342,7 +2342,7 @@ And I thought, you know, with all this internet stuff, the radio wave is really 
 I think that's probably right, but it's a long ways away. Internet radio is going to happen, but it hasn't happened yet.
 
 [02:49:54] Caller 9 (Mike):  
-So my thought on that is not only with when you look at the SETI project, not only do you have to search all these planets and galaxies, you have to hit that 200 year time frame perfectly.
+So my thought on that is not only with when you look at the SETI project, not only do you have to search all these planets and galaxies, you have to hit that 200-year time frame perfectly.
 
 [02:50:05] Art Bell:  
 Right.

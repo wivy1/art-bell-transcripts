@@ -1046,7 +1046,7 @@ And you know you go back again to 1992 when George Bush Sr. was running and they
 No, but you're saying there's a 90% chance there's going to be a wild card.
 
 [01:29:19] Gerald Celente:  
-Right, there's going to be a wild card. We're saying that by 2006, we're going to enter into a long. We're going to call it a great recession, a ten year period, if not longer, of a declining economic standard. Look what they're doing now. They call this another thing besides a jobless recovery. They call it a profits recession. Yeah, no kidding. Aren't they all? Again, current events form future trends. Look at the hype we heard about what a great retail Christmas this was going to be.
+Right, there's going to be a wild card. We're saying that by 2006, we're going to enter into a long. We're going to call it a great recession, a 10-year period, if not longer, of a declining economic standard. Look what they're doing now. They call this another thing besides a jobless recovery. They call it a profits recession. Yeah, no kidding. Aren't they all? Again, current events form future trends. Look at the hype we heard about what a great retail Christmas this was going to be.
 
 [01:29:54] Art Bell:  
 Yes, and to some degree, I don't know. I heard mixed reviews. Mixed reviews.

@@ -389,7 +389,7 @@ All right. And what I want my audience to consider is the following. I have no p
 Oh yes, sir. Absolutely. It's in the heart of Navajo land. You're going to get a terrific response, sir. Congratulations.
 
 [01:06:29] Art Bell:  
-Thank you. It is KTNN, and indeed, it is a 50,000 watt big clear channel radio station that has generally only broadcast traditional Native American and some country type stuff, and they're going to begin carrying the program full time on the thirty first. Little interesting point here: we'd already be on the air there, except that they just built a brand new facility on the reservation, and they they would not want to put a new program or make any changes until the medicine man has come and blessed the new building.
+Thank you. It is KTNN, and indeed, it is a 50,000-watt big clear channel radio station that has generally only broadcast traditional Native American and some country type stuff, and they're going to begin carrying the program full time on the thirty first. Little interesting point here: we'd already be on the air there, except that they just built a brand new facility on the reservation, and they they would not want to put a new program or make any changes until the medicine man has come and blessed the new building.
 
 [01:07:13] Robert Morning Sky:  
 That's correct,

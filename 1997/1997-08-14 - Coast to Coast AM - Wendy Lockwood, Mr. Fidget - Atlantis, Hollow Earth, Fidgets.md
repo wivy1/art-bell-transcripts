@@ -2883,7 +2883,7 @@ Let me describe to you how to get your own darn fidget, okay? Because there's si
 Two roller and one pin.
 
 [02:31:52] Mr. Fidget:  
-Yeah, two roller links, one pin link, and then all you got to do is get a one inch keyring, take the three links of chain, hook one end to the keyring, loop it around, hook the other end to the keyring, and then put the keyring in the middle there, and you'll have a fidget.
+Yeah, two roller links, one pin link, and then all you got to do is get a 1-inch keyring, take the three links of chain, hook one end to the keyring, loop it around, hook the other end to the keyring, and then put the keyring in the middle there, and you'll have a fidget.
 
 [02:32:04] Art Bell:  
 Okay, that's a very basic fidget, right? Thank you, ma'am.

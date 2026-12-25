@@ -2717,7 +2717,7 @@ All right. He did describe. I take it you did not hear the interview.
 No, I didn't.
 
 [02:39:22] Art Bell:  
-All right. What I recommend to you is listening tomorrow night in the one o'clock Pacific hour. I'm going to repeat that interview. All right. Because already, just a few hours out of that interview, people heard a million different things that they're now arguing about. Thank you very much. And now it's kind of like one person whispering a secret to another. And a lot of people heard things slightly incorrectly or whatever. So we will replay the interview in an hour where everybody can hear it. How's that? East of the Rockies, you're on the air.
+All right. What I recommend to you is listening tomorrow night in the 1 o'clock Pacific hour. I'm going to repeat that interview. All right. Because already, just a few hours out of that interview, people heard a million different things that they're now arguing about. Thank you very much. And now it's kind of like one person whispering a secret to another. And a lot of people heard things slightly incorrectly or whatever. So we will replay the interview in an hour where everybody can hear it. How's that? East of the Rockies, you're on the air.
 
 [02:39:59] Caller 42:  
 Good morning, Art.

@@ -1432,7 +1432,7 @@ No, I'm 35.
 Oh, 35.
 
 [01:55:20] Caller 20:  
-All right. My boyfriend has a 17 year old daughter, and supposedly she doesn't take it, but most of her friends do.
+All right. My boyfriend has a 17-year-old daughter, and supposedly she doesn't take it, but most of her friends do.
 
 [01:55:26] Art Bell:  
 I I appreciate your call, and that seems to be the repeating theme that we're hearing this morning from everybody in that age group, and we're getting a lot of calls from people in that age group. Half my friends, 75% of my friends, most of my friends. So the stats we're hearing are real. Again, I don't really, despite what I had to say to Charles, specifically blame the administration for this or the president. I blame mostly, I think, a forgetful new generation of thrill seekers, of people who want immediate satisfaction, a generation of people even more devoted to the concept of immediate satisfaction than those 30 years ago. East of the Rockies, you're on the air.
@@ -1492,7 +1492,7 @@ My guess would be 60%.
 In your class.
 
 [01:57:37] Caller 21 (Beth):  
-In my class, and and let me say this: our as most teachers, the way our system is set up, I would have in my classroom maybe a hundred to one hundred and twenty-five students a day. So over a twenty-six year period of time, I've looked at a lot of students. You know, close to four thousand now.
+In my class, and and let me say this: our as most teachers, the way our system is set up, I would have in my classroom maybe a hundred to one hundred and twenty-five students a day. So over a 26-year period of time, I've looked at a lot of students. You know, close to four thousand now.
 
 [01:57:56] Art Bell:  
 Right.

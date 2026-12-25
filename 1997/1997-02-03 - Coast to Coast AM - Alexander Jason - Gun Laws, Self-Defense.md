@@ -1577,7 +1577,7 @@ Well, sure, if it was the right vest.
 I was to, I mean, shooting the 110 grain bullet at my muzzle velocity.
 
 [02:12:24] Alexander Jason:  
-Well, I'm saying that you can make a vest that will stop anything. It might be a 200 pound vest for a certain things.
+Well, I'm saying that you can make a vest that will stop anything. It might be a 200-pound vest for a certain things.
 
 [02:12:30] Caller 11 (John):  
 Right.

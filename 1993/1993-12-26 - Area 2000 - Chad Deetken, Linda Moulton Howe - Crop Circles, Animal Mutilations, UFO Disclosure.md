@@ -616,7 +616,7 @@ All right, Chad. Let me ask this: What you're suggesting is not very far off the
 That's right.
 
 [01:11:07] Art Bell:  
-And we are now very much in a declining mode for the eleven year sun cycle. Has anybody done any research into a relationship?
+And we are now very much in a declining mode for the 11-year sun cycle. Has anybody done any research into a relationship?
 
 [01:11:19] Chad Deetken:  
 Well, Dr. Levengood, being a true conservative scientist, believes that this has to do with the sunspot activity.
@@ -644,7 +644,7 @@ And not only that, but I see different. If you would have entities or artists in
 Comparing with some of the ones I've seen in England, some are very, very sophisticated, incredibly beautifully laid down. Others are much more childlike in their nature, and maybe not quite as well laid down. And it all also there are varying amounts of energy that are applied. Some are flat to the ground. Others are maybe just a few inches off the ground. They haven't been completely pressed down, as if less energy was involved.
 
 [01:13:22] Art Bell:  
-Well, coming back to the sun cycle, I of course spots, what we call sunspots, are actually flares. And we get flares from the sun most frequently at high activity points during that eleven year cycle. But I know of no specific energy nowhere near that specific that could affect the Earth through the atmosphere. None at all. Nevertheless, what kind of parallels has he been able to make between sunspot activity and crop circle activity?
+Well, coming back to the sun cycle, I of course spots, what we call sunspots, are actually flares. And we get flares from the sun most frequently at high activity points during that 11-year cycle. But I know of no specific energy nowhere near that specific that could affect the Earth through the atmosphere. None at all. Nevertheless, what kind of parallels has he been able to make between sunspot activity and crop circle activity?
 
 [01:13:57] Chad Deetken:  
 Simply that the period around 1990 was the height in sunspot activity, and that coincides with the sheer numbers of crop circles seen.

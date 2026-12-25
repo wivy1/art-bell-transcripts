@@ -117,7 +117,7 @@ So this would happen off and on, you know. It wasn't, you know, it was just kind
 Do you your children? Do you have a little girl?
 
 [00:17:13] Ken:  
-I have an eleven year old daughter and a 12 year old son.
+I have an 11-year-old daughter and a 12-year-old son.
 
 [00:17:16] Art Bell:  
 Ah, no, no, really, little girls.

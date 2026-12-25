@@ -740,7 +740,7 @@ That's right.
 And
 
 [00:54:51] Seth Shostak:  
-And you know for people in the audience for whom you know decibels are not their cup of tea, I mean what it means is that if you were to put say a one watt transmitter here, it would be- the signal that would be radiated would be equivalent of using a transmitter of ten million watts. Okay, if you were just broadcasting in all directions.
+And you know for people in the audience for whom you know decibels are not their cup of tea, I mean what it means is that if you were to put say a 1-watt transmitter here, it would be- the signal that would be radiated would be equivalent of using a transmitter of ten million watts. Okay, if you were just broadcasting in all directions.
 
 [00:55:12] Art Bell:  
 Effective radiated power.

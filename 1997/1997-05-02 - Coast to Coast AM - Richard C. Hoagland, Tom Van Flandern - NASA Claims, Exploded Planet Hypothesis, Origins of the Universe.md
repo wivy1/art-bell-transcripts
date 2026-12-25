@@ -1620,7 +1620,7 @@ No, but the American people certainly would like to know that he's answerable to
 [02:15:46] Richard C. Hoagland:  
 But you see, this is a false question. It's not about either or. It's not do Cydonia or do nothing. You can do both. We're not being unreasonable. McDaniel, Stan McDaniel, in his list of criteria for prioritizing, you know, Cydonia and the face and the pyramids and all that, has not made unreasonable claims about bumping this up to the most important target. We would just like it to be in like the top five or the top ten. 
 
-And if out of that 1% of high resolution data of the whole planet in the two year mission, you prioritize that some orbits are going to be devoted specifically to Cydonia, you clear the memory, you make sure you got the targeting down. You know when it's going to come up. You're going to make a really good NASA-level effort, the kind of effort that got us to the moon before you know who. Then it will happen. NASA is a can-do agency. The folks in the trenches, men and women, when they are given a clear goal, they can make it happen. Over and over again, they have pulled miracles, rabbits out of hats where nobody would have given them any odds they could have pulled it off.
+And if out of that 1% of high resolution data of the whole planet in the 2-year mission, you prioritize that some orbits are going to be devoted specifically to Cydonia, you clear the memory, you make sure you got the targeting down. You know when it's going to come up. You're going to make a really good NASA-level effort, the kind of effort that got us to the moon before you know who. Then it will happen. NASA is a can-do agency. The folks in the trenches, men and women, when they are given a clear goal, they can make it happen. Over and over again, they have pulled miracles, rabbits out of hats where nobody would have given them any odds they could have pulled it off.
 
 [02:16:57] Art Bell:  
 Well, I think the reason that NASA wrote me the letter is because we are touching nerves. That's why. I mean, they they obviously don't want a bad public image, and I I don't blame them. They're a public agency. Of course, they don't want a bad public image.
@@ -2392,7 +2392,7 @@ Hi, Joseph.
 Good evening, gentlemen. I have a question for Mister Hoagland. Mister Hoagland, as far as Mission Control, after say a spacecraft, our spacecraft leaves the atmosphere, they track it just by data alone, correct?
 
 [03:02:45] Richard C. Hoagland:  
-Well, they use radio. There are large antennas for the deep space tracking located about 120 degree intervals around the world, in Australia, in the southern United States, in the Southwest, a few miles to the west of Art, in South Africa, in Spain, and as Earth rotates, these big antennas, hundreds of feet across, can track a 25 watt signal literally to the edge of the solar system.
+Well, they use radio. There are large antennas for the deep space tracking located about 120 degree intervals around the world, in Australia, in the southern United States, in the Southwest, a few miles to the west of Art, in South Africa, in Spain, and as Earth rotates, these big antennas, hundreds of feet across, can track a 25-watt signal literally to the edge of the solar system.
 
 [03:03:09] Caller 10 (Joseph):  
 I see. Now, if would it be feasible for such a craft or this data to be simulated via a computer?
@@ -2613,7 +2613,7 @@ I see.
 See. I'm sorry, 15 degrees per hour, which is the which is the rotation rate of the Earth. Okay. So think about that. I mean, that's my first inclination.
 
 [03:12:09] Caller 14:  
-I got some really good views of Hale-Bopp. I've got a 16 inch Dob, and I put a broadband filter on it and checked it out. Boy, I tell you, I even got the the waves off of it. I was.
+I got some really good views of Hale-Bopp. I've got a 16-inch Dob, and I put a broadband filter on it and checked it out. Boy, I tell you, I even got the the waves off of it. I was.
 
 [03:12:19] Richard C. Hoagland:  
 What do you think of the waves? Wait till you see the pictures I'm going to publish on the web about the waves and how they relate to Van Flandern's model.

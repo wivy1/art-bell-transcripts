@@ -34,7 +34,7 @@ This is really the first time I'll ever be able to really have ever really told 
 Sure.
 
 [00:23:34] Caller 1 (Dean):  
-And I was living in Key West, Florida, at the time. It was literally an Ernest Hemingway novel. And when I was four years old, I remember walking out the back of my grandfather's house and being literally blinded by the sun. Well, in Key West, Florida, that's nothing-nothing, you know, an occurrence or anything like that. But the thing that shocked me so much was the color of the blindness. It was almost like a rainbow effect. Well, as I turned, I remember as I was turning one way to just get that out of my vision, I was suddenly then blinded by the sun, and to me that was such a shock because the first thing I think is I'm you know seeing the sun or a rainbow effect, and even as even as a four year old child, I remember the first thing I remember doing is just automatically reacting by looking to my left and bam the sun hits me. I remember then reacting back, going back to that what I saw initially, and it was gone, and it was just until recently that I really just started to see a real clear picture of what it was.
+And I was living in Key West, Florida, at the time. It was literally an Ernest Hemingway novel. And when I was four years old, I remember walking out the back of my grandfather's house and being literally blinded by the sun. Well, in Key West, Florida, that's nothing-nothing, you know, an occurrence or anything like that. But the thing that shocked me so much was the color of the blindness. It was almost like a rainbow effect. Well, as I turned, I remember as I was turning one way to just get that out of my vision, I was suddenly then blinded by the sun, and to me that was such a shock because the first thing I think is I'm you know seeing the sun or a rainbow effect, and even as even as a 4-year-old child, I remember the first thing I remember doing is just automatically reacting by looking to my left and bam the sun hits me. I remember then reacting back, going back to that what I saw initially, and it was gone, and it was just until recently that I really just started to see a real clear picture of what it was.
 
 [00:24:26] Art Bell:  
 And what do you think it was?
@@ -1149,7 +1149,7 @@ Okay. And I tell you what, I thought maybe it was the alcohol because at the tim
 How far was it?
 
 [01:11:50] Caller 1 (Dean):  
-It was only should only been about a thirty minute drive, or an hour and a half into it. After we're listening to the Eagles' album " Long Way," you know, "Long Way Home," and I'm suddenly realizing that I'm starting to see signs for Oklahoma. Maybe there might be a slight problem there. And she's like, "Oh, well, you know, we're just talking and talking and talking." And next thing I suddenly realize that you know this is not okay. So she goes, "Well, let me actually." She goes, "I used to live up here, so we, you know, we wanted."
+It was only should only been about a 30-minute drive, or an hour and a half into it. After we're listening to the Eagles' album " Long Way," you know, "Long Way Home," and I'm suddenly realizing that I'm starting to see signs for Oklahoma. Maybe there might be a slight problem there. And she's like, "Oh, well, you know, we're just talking and talking and talking." And next thing I suddenly realize that you know this is not okay. So she goes, "Well, let me actually." She goes, "I used to live up here, so we, you know, we wanted."
 
 [01:12:13] Art Bell:  
 She said what?
@@ -1425,7 +1425,7 @@ Until we really freaked each other out. After twenty-four, we just and my brothe
 I do a lot of that too,
 
 [01:24:09] Caller 11:  
-Various ways. So what happened? Well, after he had died, I'd cleaned out his his place out in the desert. I was absolutely alone, and he had a wood burning stove. Oh, there's also a two year old girl here in a in a minute that comes into play.
+Various ways. So what happened? Well, after he had died, I'd cleaned out his his place out in the desert. I was absolutely alone, and he had a wood burning stove. Oh, there's also a 2-year-old girl here in a in a minute that comes into play.
 
 [01:24:27] Art Bell:  
 Well, a minute is right because that's about all I have.

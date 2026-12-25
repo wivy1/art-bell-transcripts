@@ -19,7 +19,7 @@ Yes, it is. I'm predicting that people will become aware about Electronic Voice 
 Really?
 
 [00:00:49] Caller 1 (Mark Russell Bell):  
-Yeah, I went to the archives and made about a three minute tape of many different EVPs of "NO." I could even play it now for you, if you like.
+Yeah, I went to the archives and made about a 3-minute tape of many different EVPs of "NO." I could even play it now for you, if you like.
 
 [00:01:01] Art Bell:  
 No, that's alright. I believe you. A "no" where there should not have been a "no," you mean?

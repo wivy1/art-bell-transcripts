@@ -2074,7 +2074,7 @@ Also, so you were talking about why does time seem to go faster and faster?
 Yes.
 
 [01:44:24] Caller 33 (Barbie):  
-Okay, when you've got a day old baby that's been alive for 24 hours, an hour of that baby's life is the same period of time to that baby that one year to a 24 year old person is.
+Okay, when you've got a day old baby that's been alive for 24 hours, an hour of that baby's life is the same period of time to that baby that one year to a 24-year-old person is.
 
 [01:44:36] Art Bell:  
 I'm. You're absolutely right. I mean, from bottle to bottle, it's an eternity.
@@ -4285,7 +4285,7 @@ Hi, yes, Art. Do your new listeners a favor, and while you're gone on vacation, 
 All right, we'll see what we can do. Thank you very much. Listen, I want to tell everybody, the object of everybody's attention and thought and my concentration, with whatever that experiment was, was a brass, actually not, I guess it is brass, figurine or statue of four, one, two, three, four dolphins leaping in the air. And the only person who got it was a fellow named Craig from Erie, Pennsylvania. Congratulations, he nailed it right on the head. All the rest of you missed it. This is CBC, and we'll be right back.
 
 [02:54:39] Art Bell:  
-It absolutely is top of the morning, everybody. Good to be with you. I'm Art Bell, and I want to remind you again tomorrow night. Graham Hancock will be here. Fingerprints of the Gods, his newest book, all about the Sphinx. It'll be a lot of fun. Eleven o'clock, beginning of the show, Pacific time, west of the Rockies. You're oh oh, I forgot about that machine being broken. I got to do something about that. I've got to do something about that. We'll see if we can make it repair itself here. Every now and then, I guess I maybe I worked it too hard or something. Do you think? Maybe I worked it too hard. I don't know. It broke. Well, anyway, I can go here. East of the Rockies, you're on the air. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning.
+It absolutely is top of the morning, everybody. Good to be with you. I'm Art Bell, and I want to remind you again tomorrow night. Graham Hancock will be here. Fingerprints of the Gods, his newest book, all about the Sphinx. It'll be a lot of fun. 11 o'clock, beginning of the show, Pacific time, west of the Rockies. You're oh oh, I forgot about that machine being broken. I got to do something about that. I've got to do something about that. We'll see if we can make it repair itself here. Every now and then, I guess I maybe I worked it too hard or something. Do you think? Maybe I worked it too hard. I don't know. It broke. Well, anyway, I can go here. East of the Rockies, you're on the air. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning.
 
 [02:55:30] Caller 184:  
 Yeah, good morning. Want to say that although in our airspace UFOs are using the sun and lining up with it for concealment. Thank you.

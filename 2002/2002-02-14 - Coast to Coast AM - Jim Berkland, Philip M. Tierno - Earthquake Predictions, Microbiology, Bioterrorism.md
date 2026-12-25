@@ -448,7 +448,7 @@ Yeah.
 So then, with all of these things coinciding, what advice would you give to people? The standard stuff, I suppose. I mean, what advice do you give?
 
 [00:33:19] Jim Berkland:  
-Well, there are numbers of things to think about. If you got ready for Y2K, then you're ready for a strong earthquake. I bought a generator and we put in a 2,500 gallon water tank, and I say you got your generators going wind and solar,
+Well, there are numbers of things to think about. If you got ready for Y2K, then you're ready for a strong earthquake. I bought a generator and we put in a 2,500-gallon water tank, and I say you got your generators going wind and solar,
 
 [00:33:36] Art Bell:  
 So power could be out for days or even longer.

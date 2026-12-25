@@ -1402,7 +1402,7 @@ Well, Linscott says they were at the right frequency. He said they changed pitch
 Right.
 
 [02:10:54] Richard C. Hoagland:  
-And at four o'clock Eastern Time this afternoon, that transmission was supposed to reach Stanford, and there were a bunch of guys in the control room recording everything and listening. Yes. They said it would not be available to everybody, you know, because of the processing time for days or even weeks.
+And at 4 o'clock Eastern Time this afternoon, that transmission was supposed to reach Stanford, and there were a bunch of guys in the control room recording everything and listening. Yes. They said it would not be available to everybody, you know, because of the processing time for days or even weeks.
 
 This evening, I got a call, and that's the call that I faxed you about from a source that I cannot reveal, but I know the source is bona fide because it came through someone that I do know is absolutely bona fide, who recommended that this person call me. Yes, the quote was, " He's the man to talk to about this Mars stuff." This individual, who's talking with NASA people involved in this whole thing, stretching from coast to coast, says to me they heard it this afternoon. That's the bombshell.
 

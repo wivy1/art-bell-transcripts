@@ -1619,7 +1619,7 @@ I was taken by train to Washington, D.C. Expected a full court martial. There wa
 
 So I was sent out there in 1947, and I was there a few hours and was told to go to a certain circle, stand there, surrounded by a large number of military personnel with drawn weapons. Said don't move. I didn't. Suddenly I was not there. I was back in the underground area of Montauk. And a very tearful von Neumann says, " I don't like what they're going to do to you, but I have nothing to say about this. I'm only a consultant here." And they're going to strip you of your memories, and they're going to send you back into the past, and you're going to start life over as somebody else.
 
-So they did. To make a long story short, strip me of all my memories, and by means of age regression techniques, which the government has, they can physically regress the age of a person, anyone they so choose, to make them much older person much younger. Like a 65 year old person can be made equivalent to 25 physically without losing any of their memory or capabilities. Very closely guarded secret. I know people have gone through it personally.
+So they did. To make a long story short, strip me of all my memories, and by means of age regression techniques, which the government has, they can physically regress the age of a person, anyone they so choose, to make them much older person much younger. Like a 65-year-old person can be made equivalent to 25 physically without losing any of their memory or capabilities. Very closely guarded secret. I know people have gone through it personally.
 
 [02:05:04] Art Bell:  
 And Al, I've got to. I want to stop you for just a second because I want to ask you a question.

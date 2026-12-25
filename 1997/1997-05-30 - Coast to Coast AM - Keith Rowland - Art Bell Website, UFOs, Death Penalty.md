@@ -3146,7 +3146,7 @@ And I just found that a fascinating theory, and that all this moisture coming in
 Well, that may be. The Van Flandern theory is of an exploding planet, specifically, and of course it may have had oceans on it, and there would have been a great deal of water dispersed. And indeed, there is now some evidence, seemingly confirming, that we are being bombarded with large amounts of moisture that easily disperse in the atmosphere. In other words, it never comes down as a meteorite or a solid rock object at all, but disperses in the atmosphere, and accounts for the water we now have on Earth. Wildcard line, you're on the air. Hi.
 
 [03:05:51] Caller 68:  
-Hi. I'm looking at video from KGTV right now of that that was there, and it could be a but I'd like details on that because I'm getting the feeling right now. The last news ten broadcast at eleven o'clock said they did not know what it was.
+Hi. I'm looking at video from KGTV right now of that that was there, and it could be a but I'd like details on that because I'm getting the feeling right now. The last news ten broadcast at 11 o'clock said they did not know what it was.
 
 [03:06:11] Art Bell:  
 Uh huh.

@@ -293,7 +293,7 @@ Absolutely right.
 I understand the timelines are difficult to call.
 
 [00:29:37] Lori Toye:  
-Yeah, and they are. And I I I've never, of course, I always hesitate to get into timelines because I think at one time we all felt well, 92 was going to be the year that we would see, you know, the tremendous changes, and then it's kind of backed up to 94, kind of goes into two year periods, and then 96. But when you're studying changes like this, and you begin to understand prophecy and how prophecy works, change is something that always starts from the inside out, and I think that we're already experiencing, as you have already commented, we're already experiencing a lot of the prelude to the more catastrophic change. And I think that that us observing that and awakening to that and understanding that is part of how maybe we can be part of a solution to not see this go so so so severely catastrophic.
+Yeah, and they are. And I I I've never, of course, I always hesitate to get into timelines because I think at one time we all felt well, 92 was going to be the year that we would see, you know, the tremendous changes, and then it's kind of backed up to 94, kind of goes into 2-year periods, and then 96. But when you're studying changes like this, and you begin to understand prophecy and how prophecy works, change is something that always starts from the inside out, and I think that we're already experiencing, as you have already commented, we're already experiencing a lot of the prelude to the more catastrophic change. And I think that that us observing that and awakening to that and understanding that is part of how maybe we can be part of a solution to not see this go so so so severely catastrophic.
 
 [00:30:28] Lori Toye:  
 But it is very true. I mean, look at the crime. That's incredible.
@@ -1454,7 +1454,7 @@ Exactly and I had a lot going for me I had no reason to really do it very
 That and that too is typical of what's happening during this time all of a sudden someone they wake up one day and they say gosh it's time for us to move we need to go to this place and it seems that things always sort of work out for people too when when they are led in that way
 
 [01:49:20] Caller 7 (Mike):  
-I'm married and I have a four year old daughter and I worry about them I've always had a feeling that something is going to happen soon before I'm into my 30s even I've always had this urge to learn how to ride a horse be able to take care of myself if there was no modern technology for me to use, growing plants, things like that, stockpiling canned goods, and I always thought I was weird in some way.
+I'm married and I have a 4-year-old daughter and I worry about them I've always had a feeling that something is going to happen soon before I'm into my 30s even I've always had this urge to learn how to ride a horse be able to take care of myself if there was no modern technology for me to use, growing plants, things like that, stockpiling canned goods, and I always thought I was weird in some way.
 
 [01:49:48] Art Bell:  
 No, you're not weird. You're not weird, and you're
@@ -1955,7 +1955,7 @@ Yes, sir.
 I was wondering if there was going to be a polar shift or a change in the axis tilt of the Earth.
 
 [02:22:22] Lori Toye:  
-Yes, there is. In the prophecies, they said that there would be three shifts of the pole, and and I don't I I don't want to get into the details exactly right now. But the the final resting place is in exactly a 90 degree angle from the existing pole as it is now, and it will exist right off of Baffin Island.
+Yes, there is. In the prophecies, they said that there would be three shifts of the pole, and and I don't I I don't want to get into the details exactly right now. But the the final resting place is in exactly a 90-degree angle from the existing pole as it is now, and it will exist right off of Baffin Island.
 
 [02:22:48] Art Bell:  
 Yeah, interesting. I was about to say. Wow.
@@ -2888,7 +2888,7 @@ Tomorrow should be an interesting day.
 As well as being like the first day of the week.
 
 [03:08:12] Art Bell:  
-Yeah, I will be, I'll be on the air at seven o'clock Pacific time.
+Yeah, I will be, I'll be on the air at 7 o'clock Pacific time.
 
 [03:08:16] Caller 34:  
 Yeah.

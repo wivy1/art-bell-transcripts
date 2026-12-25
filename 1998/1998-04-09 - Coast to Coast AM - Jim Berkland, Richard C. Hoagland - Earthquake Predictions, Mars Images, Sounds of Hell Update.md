@@ -1214,7 +1214,7 @@ Well, see, I wasn't working with the USGS, and I was working as the county geolo
 Right? But there must have been. I guess I'm asking how the suspension manifested.
 
 [01:29:22] Jim Berkland:  
-Yeah, that's right. Well, one of their leading lights sent a letter, a fax to the state of California, the state geologist. And I didn't see that fax. I did see the fax that was sent from the state geologist's office to our county office of emergency services, and it said, in essence, they had heard this morning, and I claimed I had predicted the World Series quake, and now I was calling for an eight magnitude quake to follow in the. I said there would be an eight foot tide instead of the normal four, four and a half foot at the Golden Gate. Maybe they chose to do that.
+Yeah, that's right. Well, one of their leading lights sent a letter, a fax to the state of California, the state geologist. And I didn't see that fax. I did see the fax that was sent from the state geologist's office to our county office of emergency services, and it said, in essence, they had heard this morning, and I claimed I had predicted the World Series quake, and now I was calling for an eight magnitude quake to follow in the. I said there would be an 8-foot tide instead of the normal four, four and a half foot at the Golden Gate. Maybe they chose to do that.
 
 [01:29:59] Art Bell:  
 Welcome to the club. Everything I say, I have learned long ago. With millions of people listening, inevitably misconstrued by a healthy percentage of them. I'm used to that.

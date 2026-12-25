@@ -272,7 +272,7 @@ USA Radio Network News. This is Russ Rothman. A Delta Airlines jetliner's landin
 Watching this with the crew aboard a space shuttle orbiting the Earth is a great example of how robots and humans can work together. With the Pathfinder leading the way for humans to follow its footsteps sometime in the hopefully near future.
 
 [00:55:13] Russ Rothman:  
-Now, a 27 year old man is being questioned for shooting off fireworks that set the San Bernardino National Forest on fire. 2,400 acres already charred. Containment not expected until Monday. There were some evacuations.
+Now, a 27-year-old man is being questioned for shooting off fireworks that set the San Bernardino National Forest on fire. 2,400 acres already charred. Containment not expected until Monday. There were some evacuations.
 
 [00:55:26] Debbie Hyde Sato:  
 Evacuations happened yesterday with 37 homes, and they've all returned home and there's no further threat to them either.

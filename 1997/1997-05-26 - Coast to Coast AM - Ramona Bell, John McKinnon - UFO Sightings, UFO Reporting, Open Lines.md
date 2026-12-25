@@ -3538,7 +3538,7 @@ It's off.
 Good.
 
 [03:22:09] Caller 54:  
-At any rate, I had to call. There's a TV in the background. I listen to the radio and watch TV at the same time. You're commenting on how your 35 millimeter camera wouldn't have been any good, and I just had to.
+At any rate, I had to call. There's a TV in the background. I listen to the radio and watch TV at the same time. You're commenting on how your 35-millimeter camera wouldn't have been any good, and I just had to.
 
 [03:22:20] Art Bell:  
 I mean, it would have caught a spot of light. Yeah.
@@ -3550,22 +3550,22 @@ Well, there are other things, though, especially if you underexpose it, depends 
 I had it loaded with thousand speed film.
 
 [03:22:33] Caller 54:  
-Oh, that's a drag. Yeah, because that would have been, you know, I just didn't want people out there to think that a 35 won't do any good. The size of the image and the size of the detail, it doesn't matter what kind of camera you have. A 35 millimeter camera will get a clearer image than any even high band eight millimeter. The new digital.
+Oh, that's a drag. Yeah, because that would have been, you know, I just didn't want people out there to think that a 35 won't do any good. The size of the image and the size of the detail, it doesn't matter what kind of camera you have. A 35-millimeter camera will get a clearer image than any even high band eight millimeter. The new digital.
 
 [03:22:53] Art Bell:  
-Well, but that wasn't the point. I had yeah digital zoom on my eight millimeter camera. I could have gone to 60 times zoom.
+Well, but that wasn't the point. I had yeah digital zoom on my 8-millimeter camera. I could have gone to 60 times zoom.
 
 [03:23:00] Caller 54:  
 But that's still it's electronic.
 
 [03:23:03] Art Bell:  
-No, I understand. The resolution would not have been. What I really needed was a 35 millimeter camera with about 200 ASA film and a good telephoto lens, then I would have been onto something.
+No, I understand. The resolution would not have been. What I really needed was a 35-millimeter camera with about 200 ASA film and a good telephoto lens, then I would have been onto something.
 
 [03:23:16] Caller 54:  
 Any lens over 80 millimeters would have done better than a video.
 
 [03:23:20] Art Bell:  
-I hear you. All right, thank you. I know I understand what you're saying, but I've just got the standard lens on a 35 millimeter camera, and it's got a you know like an eight to one zoom or something. Totally useless for what I would have tried to have done yesterday. But I really still think, and you're right about the resolution, but I sure could have come a lot closer with that eight millimeter if I'd only thought of that. West of the Rockies, you're on the air. Hi.
+I hear you. All right, thank you. I know I understand what you're saying, but I've just got the standard lens on a 35-millimeter camera, and it's got a you know like an eight to one zoom or something. Totally useless for what I would have tried to have done yesterday. But I really still think, and you're right about the resolution, but I sure could have come a lot closer with that eight millimeter if I'd only thought of that. West of the Rockies, you're on the air. Hi.
 
 [03:23:48] Caller 55 (Mike):  
 Oh well. Hi, how are you?

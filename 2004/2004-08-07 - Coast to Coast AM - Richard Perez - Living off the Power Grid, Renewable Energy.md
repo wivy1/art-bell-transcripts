@@ -319,7 +319,7 @@ Not lately.
 You're saying static electricity now has broken through increased broken through the humidity barrier.
 
 [00:29:04] Caller 6 (John):  
-Something like that. Uh-huh. I'm educated in electronics. I have a two year electrical engineering degree, and just completed a bachelor's in computers, but anyway, I was always led to believe that static electricity was, you know, such as it is a byproduct of your foot across the carpet, you know, it shocked the cat nose or whatever.
+Something like that. Uh-huh. I'm educated in electronics. I have a 2-year electrical engineering degree, and just completed a bachelor's in computers, but anyway, I was always led to believe that static electricity was, you know, such as it is a byproduct of your foot across the carpet, you know, it shocked the cat nose or whatever.
 
 [00:29:34] Art Bell:  
 That's right. Yes.
@@ -1143,7 +1143,7 @@ Yes, this stuff is as efficient as the compact fluorescent is to the incandescen
 Yes, they're beginning to make these folks now in 110 volt fixtures, these LED arrays, and man, they're incredible. I mean, I've got a few of them around here, and they use how much power for the equivalent of whatever?
 
 [01:15:59] Richard Perez:  
-Well, for a say a 40 watt reading lamp on your desk, you'd use a watt and a half.
+Well, for a say a 40-watt reading lamp on your desk, you'd use a watt and a half.
 
 [01:16:06] Art Bell:  
 A watt and a half.
@@ -1617,7 +1617,7 @@ It is extremely cool.
 All right, these batteries. It's a question everybody always asks. Now with the newer batteries, how long before you've got to replace them, Richard?
 
 [01:46:09] Richard Perez:  
-Toyota puts a seven year warranty on this battery.
+Toyota puts a 7-year warranty on this battery.
 
 [01:46:12] Art Bell:  
 Really?

@@ -483,7 +483,7 @@ All right, Stanton Friedman, stand by while we do the news here at the top of th
 Sure.
 
 [00:53:20] Art Bell:  
-All right. Good. Stay right there. My guest is Stanton Friedman. This is Area 2000 from Las Vegas. I'm Art Bell, and there'll be more right after the nine o'clock news.
+All right. Good. Stay right there. My guest is Stanton Friedman. This is Area 2000 from Las Vegas. I'm Art Bell, and there'll be more right after the 9 o'clock news.
 
 [00:53:45] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown. This is KDWN, Las Vegas.

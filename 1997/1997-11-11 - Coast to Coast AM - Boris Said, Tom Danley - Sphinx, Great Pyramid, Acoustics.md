@@ -266,7 +266,7 @@ Okay.
 Thank you.
 
 [00:29:45] Art Bell:  
-Ah, you're welcome. And by the way, you know, I just thought of something. I gave the exact time and I said mark, but I have a six second delay. Ha ha ha ha. And then I have about another second delay or so by satellite, so you shouldn't have made me do that. People are going to sit out there and say, "Hey, man, that clock is wrong." Sorry about that. Anyway, let us go back now to the king's chamber. And Tom, you said there was a relationship harmonically between the actual sarcophagus and the king's chamber itself. And you began to tell me about all of you running out of there. Now, was this at night?
+Ah, you're welcome. And by the way, you know, I just thought of something. I gave the exact time and I said mark, but I have a 6-second delay. Ha ha ha ha. And then I have about another second delay or so by satellite, so you shouldn't have made me do that. People are going to sit out there and say, "Hey, man, that clock is wrong." Sorry about that. Anyway, let us go back now to the king's chamber. And Tom, you said there was a relationship harmonically between the actual sarcophagus and the king's chamber itself. And you began to tell me about all of you running out of there. Now, was this at night?
 
 [00:30:31] Tom Danley:  
 Yes, this was. Yeah, sure. I think it was about. We usually started around eight o'clock or nine o'clock in the evening.
@@ -1013,7 +1013,7 @@ Okay, and by the way, you can buy that with a credit card or any which way you l
 Okay.
 
 [01:55:22] Boris Said:  
-So that's the commercial. The tape itself is a compilation of what I've done. It's a forty minute tape thereabouts that takes it introduces you to the secret chamber under the paws of the Sphinx with a seven minute excerpt from The Mystery of the Sphinx. It introduces you to Tom Danley's work. It shows his levitation work and it shows Tom Dobecki.
+So that's the commercial. The tape itself is a compilation of what I've done. It's a 40-minute tape thereabouts that takes it introduces you to the secret chamber under the paws of the Sphinx with a 7-minute excerpt from The Mystery of the Sphinx. It introduces you to Tom Danley's work. It shows his levitation work and it shows Tom Dobecki.
 
 [01:55:46] Art Bell:  
 Charlton Heston is in it.

@@ -128,7 +128,7 @@ Straight up. Yep. Well, in other shots, you're going to see this pointed at diff
 Right. Of course.
 
 [00:10:12] Richard C. Hoagland:  
-So we don't know when this was taken, except it was a few days, and we don't know what the research program was. For a matter of scale, this is a 25 meter dish. That's about 80 feet.
+So we don't know when this was taken, except it was a few days, and we don't know what the research program was. For a matter of scale, this is a 25-meter dish. That's about 80 feet.
 
 [00:10:22] Art Bell:  
 Ah. All right. Yes. That's good scale.

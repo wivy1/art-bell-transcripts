@@ -164,7 +164,7 @@ Yeah, and you know, that incident actually really made us pay attention. That ev
 Signs of predation of what?
 
 [00:13:58] Colm A. Kelleher:  
-It looked initially to the ranchers that something extremely powerful had attacked the animal because the ball and socket joints had been literally ripped apart. And even with a an eighty-seven pound calf, that is a quite a feat of strength. They thought they saw evidence of chewing on the animal, and but then when they couldn't see any sign of entrails or blood or anything around the animal, they decided something very strange had happened. And then they called NIDS in Las Vegas. Here, we were on a plane within hours, and we were standing over that animal within five or six hours of the call. And we had all of the instruments at our disposal. We had a-
+It looked initially to the ranchers that something extremely powerful had attacked the animal because the ball and socket joints had been literally ripped apart. And even with a an 87-pound calf, that is a quite a feat of strength. They thought they saw evidence of chewing on the animal, and but then when they couldn't see any sign of entrails or blood or anything around the animal, they decided something very strange had happened. And then they called NIDS in Las Vegas. Here, we were on a plane within hours, and we were standing over that animal within five or six hours of the call. And we had all of the instruments at our disposal. We had a-
 
 [00:14:47] Art Bell:  
 Was there any follow up forensic type evidence of what occurred?
@@ -935,7 +935,7 @@ No, not for me.
 So. Here you are, back in your body, and the pain of the real world suddenly crashes in. I'm sure.
 
 [01:14:50] Joyce Hawkes:  
-Yep, I have a big gash on my head, but the blood all over the top of my head is dry. This was not like a two second flash.
+Yep, I have a big gash on my head, but the blood all over the top of my head is dry. This was not like a 2-second flash.
 
 [01:14:58] Art Bell:  
 Oh, so how long dry, huh?

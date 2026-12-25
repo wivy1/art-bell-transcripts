@@ -612,7 +612,7 @@ Okay. Very simple, right? Well, what he decides to do, he believes that the grav
 That is very interesting.
 
 [01:29:24] David B. Sereda:  
-That's very interesting. So he, it's a 59 foot tower. In fact, I just emailed Lex the actual document that he holds up your webmaster, so he should put it up on your site. And he does it nine times, and it cancels out a. So I said, Boyd, that if you can cancel out even a percentage of gravity, even a percentage of it, the amount of fuel you would need for the space shuttle to go into orbit would be much less, right? Well, what happens when you amplify that effect? And what does if you look at north-north, the two north sides of a magnet or south-south, what does that look like as a waveform? It's really interesting here because when you look at it-
+That's very interesting. So he, it's a 59-foot tower. In fact, I just emailed Lex the actual document that he holds up your webmaster, so he should put it up on your site. And he does it nine times, and it cancels out a. So I said, Boyd, that if you can cancel out even a percentage of gravity, even a percentage of it, the amount of fuel you would need for the space shuttle to go into orbit would be much less, right? Well, what happens when you amplify that effect? And what does if you look at north-north, the two north sides of a magnet or south-south, what does that look like as a waveform? It's really interesting here because when you look at it-
 
 [01:30:03] Art Bell:  
 How much difference was there in when they hit the ground, and are we sure that they left at the same time?

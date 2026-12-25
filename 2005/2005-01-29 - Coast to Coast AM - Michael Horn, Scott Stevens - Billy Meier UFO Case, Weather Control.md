@@ -1079,7 +1079,7 @@ The geometry in a regular cold front, and it was regular. There were these odd s
 Okay. Do you think the U.S. is doing this? Do you think there are other countries doing it, and we are not? We're just the victims of it, or what?
 
 [01:26:11] Scott Stevens:  
-What I think, from my understanding, is that there are twenty entities, not countries, but entities. Entities, and there are countries included within that header, entities that do this, and they all have their agendas. They all have their different ways of play. You give an eight year old boy BB gun, what's he going to do with it? He's going to play with it. He's going to use it. And once this is, I mean, discovered, it's going to be played with. It's going to be experimented with.
+What I think, from my understanding, is that there are twenty entities, not countries, but entities. Entities, and there are countries included within that header, entities that do this, and they all have their agendas. They all have their different ways of play. You give an 8-year-old boy BB gun, what's he going to do with it? He's going to play with it. He's going to use it. And once this is, I mean, discovered, it's going to be played with. It's going to be experimented with.
 
 [01:26:39] Art Bell:  
 And that's what's going on out there.

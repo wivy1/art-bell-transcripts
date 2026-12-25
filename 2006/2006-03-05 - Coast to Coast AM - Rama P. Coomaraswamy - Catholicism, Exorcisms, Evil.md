@@ -2027,7 +2027,7 @@ Yes. Twice.
 Twice. All right. Do you remain homosexual?
 
 [02:07:18] Caller 22:  
-No, no, no. I I've got a low voice. I'm a 75 year old old lady.
+No, no, no. I I've got a low voice. I'm a 75-year-old old lady.
 
 [02:07:23] Art Bell:  
 Oh, I'm sorry. I thought I thought you said you were. I see. Okay.

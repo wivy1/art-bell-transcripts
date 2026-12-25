@@ -1289,7 +1289,7 @@ Who are also medical physicists, so they understand radiation dosage, et cetera.
 Yes,
 
 [01:40:58] James McCanney:  
-It starts to glow. And they took the astronauts in the shuttle one time up to about a 500 mile orbit, and their eyebrows began to glow, and they brought them down right away. But the point being here, NASA doesn't understand what's going on here. I'm going to bring up another point that's related. And at one point, NASA had a program called the Tether Program. They let a tether, a carbon tether, out of the shuttle bay, and they were going to let it out a couple kilometers.
+It starts to glow. And they took the astronauts in the shuttle one time up to about a 500-mile orbit, and their eyebrows began to glow, and they brought them down right away. But the point being here, NASA doesn't understand what's going on here. I'm going to bring up another point that's related. And at one point, NASA had a program called the Tether Program. They let a tether, a carbon tether, out of the shuttle bay, and they were going to let it out a couple kilometers.
 
 [01:41:30] Art Bell:  
 Very well aware of this experiment.

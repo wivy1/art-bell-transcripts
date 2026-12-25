@@ -1275,7 +1275,7 @@ Hi, I'd like to ask you a technical question. I'm going to be writing a book. It
 Oh, there's no ironclad rules on that at all. My advice is just sit down and begin to write. And I mean, you know, what kind of book do you want to? What's it going to be?
 
 [02:13:41] Caller 24 (Tim):  
-I have a an eight year old ghost, and she lives with me, and she goes everywhere I go, and she's like a part of my life now.
+I have a an 8-year-old ghost, and she lives with me, and she goes everywhere I go, and she's like a part of my life now.
 
 [02:13:51] Art Bell:  
 Can you prove it?

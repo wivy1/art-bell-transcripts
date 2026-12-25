@@ -1669,7 +1669,7 @@ And reputedly one of the most haunted in Ireland. And again, literally sits righ
 Yes.
 
 [01:34:14] Caller 18 (Mike):  
-And we hit it. Finally made that one mile drive up the driveway and parked in the parking lot, and just a beautiful Gothic castle, very big. And went and knocked on the door, and of course nobody answered. And so we kind of just walked the perimeter, and we noticed a lot of sawhorses and construction material around, and we figured, like a lot of old castles, it was under renovation.
+And we hit it. Finally made that 1-mile drive up the driveway and parked in the parking lot, and just a beautiful Gothic castle, very big. And went and knocked on the door, and of course nobody answered. And so we kind of just walked the perimeter, and we noticed a lot of sawhorses and construction material around, and we figured, like a lot of old castles, it was under renovation.
 
 [01:34:36] Art Bell:  
 Yes.

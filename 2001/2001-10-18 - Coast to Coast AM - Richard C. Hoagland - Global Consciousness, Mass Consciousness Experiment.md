@@ -2097,7 +2097,7 @@ Okay, it's the event that we just did on October 13th, and it's coordinated by s
 In order to accomplish what?
 
 [03:03:29] Caller 8:  
-Well, it's a global dance party for world peace. But the apex of the peak of the event is a link up time around the planet. This year there was over 120 cities around the globe that were participating. The link up time was at seven o'clock p.m. on Eastern Time, midnight in London.
+Well, it's a global dance party for world peace. But the apex of the peak of the event is a link up time around the planet. This year there was over 120 cities around the globe that were participating. The link up time was at 7 o'clock p.m. on Eastern Time, midnight in London.
 
 [03:03:45] Art Bell:  
 All right. At that time, coordinated?

@@ -2440,7 +2440,7 @@ This, thank you, has immediate response to what you were just speaking of, and o
 Right.
 
 [02:50:21] Caller 16:  
-Now, if you happen to have transferred funds out of the country, or even for this reason or that, to your children, and then later on you have to take Chapter 7 bankruptcy, which has nothing to do with the other, and this is not with consumer or big credit card debt, you can be nailed for the fraudulent transfer. And while the law says one year limit. This vanishes if they claim fraud, and then it's related back in time, and they can find some reason. Now this is the federal bankruptcy court.
+Now, if you happen to have transferred funds out of the country, or even for this reason or that, to your children, and then later on you have to take Chapter 7 bankruptcy, which has nothing to do with the other, and this is not with consumer or big credit card debt, you can be nailed for the fraudulent transfer. And while the law says 1-year limit. This vanishes if they claim fraud, and then it's related back in time, and they can find some reason. Now this is the federal bankruptcy court.
 
 [02:50:58] Edmund Pankau:  
 Right. Well, the thing is, it has to be done in anticipation of a debt. If you transfer the money before you have a financial obligation or knowledge of impending financial obligations, then you can make those transfers, and they cannot charge you or bother you under the Financial Conveyance Act.

@@ -782,7 +782,7 @@ Right. Today's atmosphere has six layers: troposphere, stratosphere, mesosphere,
 Right.
 
 [01:05:04] Kent Hovind:  
-Apparently, there used to be a seventh, either an ice ring like some of the planets have, or a vapor barrier like some of the planets have. Venus and Uranus have a vapor barrier. Jupiter have a vapor canopy, but however it was up there, there was a layer of water up there, according to scripture. This made the earth like a greenhouse, increased air pressure, and allowed the people to live longer. Explaining why the increased air pressure would explain why the dinosaurs we find have all the indications of having very small lungs and certainly having small nostrils, and yet they were huge. An eighty foot apatosaurus would have nostrils the same size as a horse.
+Apparently, there used to be a seventh, either an ice ring like some of the planets have, or a vapor barrier like some of the planets have. Venus and Uranus have a vapor barrier. Jupiter have a vapor canopy, but however it was up there, there was a layer of water up there, according to scripture. This made the earth like a greenhouse, increased air pressure, and allowed the people to live longer. Explaining why the increased air pressure would explain why the dinosaurs we find have all the indications of having very small lungs and certainly having small nostrils, and yet they were huge. An 80-foot apatosaurus would have nostrils the same size as a horse.
 
 [01:05:42] Art Bell:  
 Couldn't get enough air.
@@ -938,7 +938,7 @@ I think it was formed after the flood.
 Right.
 
 [01:13:37] Kent Hovind:  
-When they climbed Mount Everest, 1953, Edmund Hillary, at the 26,000 foot level, 3,000 feet from the top, he began finding petrified seashells.
+When they climbed Mount Everest, 1953, Edmund Hillary, at the 26,000-foot level, 3,000 feet from the top, he began finding petrified seashells.
 
 [01:13:46] Art Bell:  
 You're ahead of me because ask him how fossils can be found near the peaks of Everest.

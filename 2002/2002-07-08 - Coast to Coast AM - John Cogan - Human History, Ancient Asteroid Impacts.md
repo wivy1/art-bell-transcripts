@@ -1114,7 +1114,7 @@ No, I think we're going to get quite a bit warmer. That great Serbian mathematic
 Yes.
 
 [01:42:25] John Cogan:  
-It has a certain period. When those three things all come together to reduce the heat to the northern hemisphere in about the 65 degree latitude, then we get an ice age. And so we're in the warming cycle now. We're not in the cooling cycle, and so we can expect a lot more warming. And it's just in the cosmos. There's really nothing we can do about it.
+It has a certain period. When those three things all come together to reduce the heat to the northern hemisphere in about the 65-degree latitude, then we get an ice age. And so we're in the warming cycle now. We're not in the cooling cycle, and so we can expect a lot more warming. And it's just in the cosmos. There's really nothing we can do about it.
 
 [01:42:48] Art Bell:  
 Was 113 degrees here where I live today? Maybe. Why? Maybe 114.
@@ -1336,7 +1336,7 @@ About 2 miles deep?
 Yeah, about 10,000 feet.
 
 [01:58:02] Art Bell:  
-So a six mile rock, it would penetrate right to the bottom.
+So a 6-mile rock, it would penetrate right to the bottom.
 
 [01:58:06] John Cogan:  
 Well, I go right through it. Right, except that this one hit at an angle of about 30 degrees, and that helped us. It moved the crust of the Earth and it tilted the Earth a little bit because it's like a pool shot, you know, on a pool table.

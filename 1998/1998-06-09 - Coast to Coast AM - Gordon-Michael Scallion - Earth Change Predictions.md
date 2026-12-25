@@ -214,7 +214,7 @@ I spent a lot of time in my new book, describing that function of what I felt wa
 Right.
 
 [00:26:21] Gordon-Michael Scallion:  
-And from that perspective, we then unfold like a flower. The Kundalini rises. We now have more power access to us. So for me, is it's like I saw the future, and then for several years, I just saw the past. You know, like ancient past, Atlantis, Egypt, Lemuria, watching the pyramids being built, who built them, how they were built, could not understand why I was seeing all that, but it lasted for perhaps two years, and then it shifted to the future to the years ninety eight through the year two thousand one, a three year time frame.
+And from that perspective, we then unfold like a flower. The Kundalini rises. We now have more power access to us. So for me, is it's like I saw the future, and then for several years, I just saw the past. You know, like ancient past, Atlantis, Egypt, Lemuria, watching the pyramids being built, who built them, how they were built, could not understand why I was seeing all that, but it lasted for perhaps two years, and then it shifted to the future to the years ninety eight through the year two thousand one, a 3-year time frame.
 
 [00:26:58] Art Bell:  
 Right.

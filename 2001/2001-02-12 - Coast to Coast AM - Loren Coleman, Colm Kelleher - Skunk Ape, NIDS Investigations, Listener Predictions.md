@@ -1751,7 +1751,7 @@ So
 I think I'd probably get out myself.
 
 [03:11:29] Caller 6 (Reba):  
-Yeah, it was serious enough that I that yes, I moved here 5 years ago, and I couldn't get out fast enough, and I made sure that I was up at the 3,500 foot level when I moved.
+Yeah, it was serious enough that I that yes, I moved here 5 years ago, and I couldn't get out fast enough, and I made sure that I was up at the 3,500-foot level when I moved.
 
 [03:11:40] Art Bell:  
 And you now believe it to be very close.

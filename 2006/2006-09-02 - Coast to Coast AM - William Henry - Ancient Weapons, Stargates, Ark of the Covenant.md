@@ -616,7 +616,7 @@ I really don't have direct knowledge of what they are today. I see a proliferati
 And all of this seems to depend on the singularity that you were talking about. Is there any way to know, in the larger scheme of things, how really close we might be to some kind of singularity? I mean, if you look around the world today, it does not, on the face of it, seem close. I mean, there are hints that we're moving in, but they're only hints at this point.
 
 [01:33:35] William Henry:  
-Yeah, and that's the thing: is as Singularitarians, as they're called, they talk about the exponential growth that continues to accelerate during our time, and that ultimately the challenge here is that while scientific knowledge is growing exponentially, humankind still lives in the linear world, so we don't see all of these massive changes that are in fact happening in the background. An example they often cite is the internet that went from just tens of thousands of users over a two year period in the 80s to suddenly a decade later. Now there's 80 million people using the internet.
+Yeah, and that's the thing: is as Singularitarians, as they're called, they talk about the exponential growth that continues to accelerate during our time, and that ultimately the challenge here is that while scientific knowledge is growing exponentially, humankind still lives in the linear world, so we don't see all of these massive changes that are in fact happening in the background. An example they often cite is the internet that went from just tens of thousands of users over a 2-year period in the 80s to suddenly a decade later. Now there's 80 million people using the internet.
 
 [01:34:21] Art Bell:  
 Absolutely.
@@ -1162,7 +1162,7 @@ Okay, sorry. Thanks, Art. Yes, quick comment and question. The comment: I don't 
 Okay, you're very welcome. And what do you think about that, William? Are the Russians and the Chinese behind some of the
 
 [02:33:39] William Henry:  
-Well, It's possible. I mean, China does have a 500 year plan for the future, so they definitely operate on a much faster timescale than we do, and they could just be waiting for us to cancel each other out, and they come in and take what's left.
+Well, It's possible. I mean, China does have a 500-year plan for the future, so they definitely operate on a much faster timescale than we do, and they could just be waiting for us to cancel each other out, and they come in and take what's left.
 
 [02:33:54] Art Bell:  
 Could be. I'm not one who thinks that is necessarily so, but could be. Wildcard line, you're on the air with William Henry.

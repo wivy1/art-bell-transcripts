@@ -457,7 +457,7 @@ I looked at my partner. He looked at me. I threw it in reverse and I hit the gas
 Oh, my God.
 
 [00:35:26] Caller 4 (Chris):  
-I said, "I don't see any immigration violation happening here." I went backwards with no lights. I made a ninety degree turn, and I didn't slow down until I hit the highway.
+I said, "I don't see any immigration violation happening here." I went backwards with no lights. I made a 90-degree turn, and I didn't slow down until I hit the highway.
 
 [00:35:42] Art Bell:  
 I'm with you all the way.
@@ -2280,7 +2280,7 @@ Yeah.
 Anyway, your story.
 
 [03:16:31] Caller 34 (Joe):  
-Well, the story is, is that ten years later, almost ten years later, after that, after the death of my father, I come home, and I'm married. I have a you know one year old kid, and then two years after that, I get a divorce. Don't want to get
+Well, the story is, is that ten years later, almost ten years later, after that, after the death of my father, I come home, and I'm married. I have a you know 1-year-old kid, and then two years after that, I get a divorce. Don't want to get
 
 [03:16:57] Art Bell:  
 Sorry for all that, sir. But your story,

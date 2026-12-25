@@ -1187,7 +1187,7 @@ Oh well, now just because Dr. Hainaut called me
 Because it I mean it does point in a very weird way to the University of Hawaii.
 
 [00:55:42] Art Bell:  
-Look, I've got the interview on tape. I could play it again. Dr. Hainaut laid it all out. He said we took that photograph. That is our telescope. It could only have been taken from here within a ten minute period. And so if you're telling me that there's another photograph that is genuine that shows the companion, then you are alleging that Dr. Hainaut faked that picture or passed on a fake picture to me. Now which is it?
+Look, I've got the interview on tape. I could play it again. Dr. Hainaut laid it all out. He said we took that photograph. That is our telescope. It could only have been taken from here within a 10-minute period. And so if you're telling me that there's another photograph that is genuine that shows the companion, then you are alleging that Dr. Hainaut faked that picture or passed on a fake picture to me. Now which is it?
 
 [00:56:09] Whitley Strieber:  
 Unless the did the companion was it constantly visible with the comet?

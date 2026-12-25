@@ -533,7 +533,7 @@ No domestic terrorism threat whatsoever would prompt a rise to DEFCON four.
 Would you think that's a BS thing then?
 
 [00:53:35] Caller 5:  
-Yes I do. Especially since a year ago at the one year anniversary, there was no no change in the status whatsoever.
+Yes I do. Especially since a year ago at the 1-year anniversary, there was no no change in the status whatsoever.
 
 [00:53:43] Art Bell:  
 I I appreciate that's a very good point by the way, and I appreciate your call. I I've got to agree with him, Peter. That you know what's going on just does not make any sense that I can fathom.
@@ -1711,7 +1711,7 @@ My wife's brother is not in the service, but he's been with the government for a
 Yes,
 
 [02:10:52] Caller 19:  
-And he basically said, "Take mom and the rest of the family and get out of Louisville for this weekend." I don't know whether you realize or not, but Louisville has a derby festival this weekend. A what? It's a Kentucky Derby coming up in May. Right. We have a derby festival this weekend, and every year we have the biggest fireworks show in in the country, and that's coming up this on the nineteenth, coincidentally. Also this year, we're having the biggest air show in history on Saturday the nineteenth. Now, what is very odd is with this, ATN been missing, and we're having an air show. You know, what's to say this thing can't just come by, and people think we're gonna we're gonna draw well over a million people within a three mile radius.
+And he basically said, "Take mom and the rest of the family and get out of Louisville for this weekend." I don't know whether you realize or not, but Louisville has a derby festival this weekend. A what? It's a Kentucky Derby coming up in May. Right. We have a derby festival this weekend, and every year we have the biggest fireworks show in in the country, and that's coming up this on the nineteenth, coincidentally. Also this year, we're having the biggest air show in history on Saturday the nineteenth. Now, what is very odd is with this, ATN been missing, and we're having an air show. You know, what's to say this thing can't just come by, and people think we're gonna we're gonna draw well over a million people within a 3-mile radius.
 
 [02:11:39] Art Bell:  
 Yeah,

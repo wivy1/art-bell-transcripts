@@ -1493,7 +1493,7 @@ Well, I'll make this point about our president. He has just initiated one of the
 Now, I did hear that. As a matter of fact, that was news about three or four weeks ago.
 
 [01:32:32] Harry Braun:  
-Yeah, big news. The president himself and his senior advisers know that hydrogen represents the genuine solution, but they just don't see it in the larger context of getting here from here to there in a five year period. Well, they're on the 50-year plan.
+Yeah, big news. The president himself and his senior advisers know that hydrogen represents the genuine solution, but they just don't see it in the larger context of getting here from here to there in a 5-year period. Well, they're on the 50-year plan.
 
 [01:32:49] Art Bell:  
 But with the amount of money and the size of the project you're talking about, it's not exactly an immediate economic alternative, viable alternative, is it?

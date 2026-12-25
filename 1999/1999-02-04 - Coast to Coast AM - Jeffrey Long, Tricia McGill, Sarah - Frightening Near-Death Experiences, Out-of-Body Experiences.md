@@ -1929,7 +1929,7 @@ And I looked up at the clock, and it said 4:15. And all of a sudden, I felt like
 Yeah.
 
 [02:05:21] Caller 3 (Jan):  
-And so I kept saying, "Oh God, please, don't let me die." Because I had a 13 year old boy, you know, son, back in Greensboro, and I said, "I can't die now. He needs me. I've got to take care of it." I kept begging, "Please, I can't go now. Don't take me." And I kept, still kept trying to move something, and I couldn't. And I heard this voice, and it was a very, it was very irritated. You know, it was an irritable voice, rather gruff with me. And I think he called me dummy. I think
+And so I kept saying, "Oh God, please, don't let me die." Because I had a 13-year-old boy, you know, son, back in Greensboro, and I said, "I can't die now. He needs me. I've got to take care of it." I kept begging, "Please, I can't go now. Don't take me." And I kept, still kept trying to move something, and I couldn't. And I heard this voice, and it was a very, it was very irritated. You know, it was an irritable voice, rather gruff with me. And I think he called me dummy. I think
 
 [02:05:49] Art Bell:  
 Dummy?

@@ -334,7 +334,7 @@ He explained it away last night without fear.
 It's just going to be an anniversary, he said. Yeah, right.
 
 [00:29:46] Caller 6 (Larry):  
-And then another one starts up, and I noticed how you took that. You kind of like said, oh, so then it just starts over again. And I'm thinking, wow, that cleared up about a two year problem that we had. And I thought that was pretty interesting. But one example is this. You know, we have I-95 here up and down in Florida, and we have a lot of road rage. And yet, you think that nobody cares about anybody else. Well, the minute a car goes into a canal here, eight, nine, ten people stop, and at least half of those will dive in and pull somebody out. And it's not to be on television.
+And then another one starts up, and I noticed how you took that. You kind of like said, oh, so then it just starts over again. And I'm thinking, wow, that cleared up about a 2-year problem that we had. And I thought that was pretty interesting. But one example is this. You know, we have I-95 here up and down in Florida, and we have a lot of road rage. And yet, you think that nobody cares about anybody else. Well, the minute a car goes into a canal here, eight, nine, ten people stop, and at least half of those will dive in and pull somebody out. And it's not to be on television.
 
 [00:30:15] Art Bell:  
 And one of those people in the rescue effort might even be the person who flipped the finger that put the guy in the ditch, right?

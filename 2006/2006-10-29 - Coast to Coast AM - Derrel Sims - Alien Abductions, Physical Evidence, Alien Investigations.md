@@ -433,7 +433,7 @@ Well, I think two things happened. And look, I'm going to put my intelligence ha
 When you say they're just toasters,
 
 [01:13:19] Derrel Sims:  
-Well, they're they give you an example. Whenever I saw the entities when I was a little boy, they didn't have the entity didn't he didn't have any clothes on, and what would a four year old child look at if you were nude? It didn't have any titty. It didn't have a belly button, and it didn't have any nipples like I did. And I couldn't understand what, why that thing, that little man, didn't have anything. I couldn't understand it. But after 38 years of investigating and looking at this from genetics and other points of view, if you don't have genitalia, you don't multiply. If you don't,
+Well, they're they give you an example. Whenever I saw the entities when I was a little boy, they didn't have the entity didn't he didn't have any clothes on, and what would a 4-year-old child look at if you were nude? It didn't have any titty. It didn't have a belly button, and it didn't have any nipples like I did. And I couldn't understand what, why that thing, that little man, didn't have anything. I couldn't understand it. But after 38 years of investigating and looking at this from genetics and other points of view, if you don't have genitalia, you don't multiply. If you don't,
 
 [01:13:54] Art Bell:  
 Well, certainly not as we do.

@@ -1722,7 +1722,7 @@ This was back about 30 years ago. I was getting ready to do some Christmas promo
 Oh, of course,
 
 [02:19:01] Caller 11 (Robert):  
-The fantastic recorder, and I was using one of those. It was a reel to reel, which has sound on sound and sound with sound, and has a built-in Echoplex. And you, depending on the speed of the tape, you can talk, and then you can get either get maybe a seven second delay or a thirteen second delay when the tape rolls by. And this was at Christmas time, and I had a little Christmas tree in my house and Christmas cards and everything around, and I was getting ready to do this voiceover. I reached over to get my, and I smoked too. I reached over to get my cigarettes, and I heard back through the. You can get a wet or a dry mix on these recorders. I heard back through the recorder. I heard a child's voice, a little girl's voice, that said, "Who's here?"
+The fantastic recorder, and I was using one of those. It was a reel to reel, which has sound on sound and sound with sound, and has a built-in Echoplex. And you, depending on the speed of the tape, you can talk, and then you can get either get maybe a 7-second delay or a 13-second delay when the tape rolls by. And this was at Christmas time, and I had a little Christmas tree in my house and Christmas cards and everything around, and I was getting ready to do this voiceover. I reached over to get my, and I smoked too. I reached over to get my cigarettes, and I heard back through the. You can get a wet or a dry mix on these recorders. I heard back through the recorder. I heard a child's voice, a little girl's voice, that said, "Who's here?"
 
 [02:19:55] Art Bell:  
 Yeah.

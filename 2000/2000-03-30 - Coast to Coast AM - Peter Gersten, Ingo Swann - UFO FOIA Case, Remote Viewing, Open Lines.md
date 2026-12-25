@@ -953,7 +953,7 @@ No, no. I was told behind the scenes as early as 1973 that even if we-I was told
 Well, supposedly, yes.
 
 [01:13:08] Ingo Swann:  
-Yes. So this kind of development wasn't needed anymore because the American effort was a response to the Soviet effort, and when the Soviet effort collapsed and went away, then there was no need for it anymore in America. So now a public a publicity program had to get going, saying yes, we looked at it, but it didn't work, and hoping that the twenty year period wasn't noticed.
+Yes. So this kind of development wasn't needed anymore because the American effort was a response to the Soviet effort, and when the Soviet effort collapsed and went away, then there was no need for it anymore in America. So now a public a publicity program had to get going, saying yes, we looked at it, but it didn't work, and hoping that the 20-year period wasn't noticed.
 
 [01:13:31] Art Bell:  
 Well, I ask every remote viewer the same question, and that is, if remote viewing really works, and they had to say it didn't work, then wouldn't it be logical to conclude that it's still going on, and probably even at a higher level? And almost every remote viewer says no. Politics killed it, and I just refuse to believe that. If it really works, then we're still doing it.

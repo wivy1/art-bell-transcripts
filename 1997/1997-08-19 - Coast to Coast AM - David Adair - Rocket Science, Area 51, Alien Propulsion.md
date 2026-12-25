@@ -572,7 +572,7 @@ We took. We had three O-rings. They took out two sections of the O-rings. Right.
 Great.
 
 [00:50:16] David Adair:  
-The fire comes down, and I tell you what happened. There was a black puff of smoke at the one second mark. When the SRBs ignited, they had already ruptured. The crew's dead. There's nothing you can do for them. You can't throttle down. You can't bail out of a shuttle. They took out all the ejection seats for budget cuts. Did you know that?
+The fire comes down, and I tell you what happened. There was a black puff of smoke at the 1-second mark. When the SRBs ignited, they had already ruptured. The crew's dead. There's nothing you can do for them. You can't throttle down. You can't bail out of a shuttle. They took out all the ejection seats for budget cuts. Did you know that?
 
 [00:50:36] Art Bell:  
 No, I didn't.

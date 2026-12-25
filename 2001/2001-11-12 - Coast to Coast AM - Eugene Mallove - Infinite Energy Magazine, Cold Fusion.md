@@ -2603,7 +2603,7 @@ It was a nice video. We spent a lot of time on it, and we went all over the worl
 You would think schools would use the video as part of their educational tools.
 
 [03:56:00] Eugene Mallove:  
-You would, but frankly, you know, we tried to get this on national television. That was our objective. We have a 56 minute version that was cut for PBS stations.
+You would, but frankly, you know, we tried to get this on national television. That was our objective. We have a 56-minute version that was cut for PBS stations.
 
 [03:56:11] George Noory:  
 Sure,

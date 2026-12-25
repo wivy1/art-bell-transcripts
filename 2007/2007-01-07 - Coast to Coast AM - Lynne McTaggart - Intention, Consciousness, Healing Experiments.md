@@ -107,10 +107,10 @@ You're really a fond of the UFO story, right? You follow?
 You mean I? I UFOs are something I look into on the program. Yes, of course.
 
 [00:14:20] Caller 1 (Larry):  
-Well, I know of a 110 year old newspaper which has on the front page a UFO story.
+Well, I know of a 110-year-old newspaper which has on the front page a UFO story.
 
 [00:14:30] Art Bell:  
-A 110 year old newspaper.
+A 110-year-old newspaper.
 
 [00:14:32] Caller 1 (Larry):  
 Roger.

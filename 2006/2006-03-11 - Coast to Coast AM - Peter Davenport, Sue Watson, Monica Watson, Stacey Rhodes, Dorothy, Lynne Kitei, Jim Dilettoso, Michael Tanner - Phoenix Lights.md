@@ -1022,7 +1022,7 @@ And I actually saw seams when we were underneath it.
 Oh my God! Really?
 
 [01:06:54] Stacey Rhodes:  
-Yes, and I did have a 35 millimeter camera. I was attempting to take pictures, but the object was so huge that even one orb or one light completely filled my lens to where I couldn't even take a picture. Someone would have thought I took a close up of a light.
+Yes, and I did have a 35-millimeter camera. I was attempting to take pictures, but the object was so huge that even one orb or one light completely filled my lens to where I couldn't even take a picture. Someone would have thought I took a close up of a light.
 
 [01:07:14] Art Bell:  
 Stacey, I hear you. How close would you say the craft was to you? How high in the sky?

@@ -1793,7 +1793,7 @@ Hi, Art. Hi, Bonnie. How are you?
 Hi, I'm fine.
 
 [02:10:56] Caller 1:  
-My question, and actually, I've got a comment first. This nuclear war thing just scares the bejesus out of me. I got a 13 year old son, and I'm five months pregnant right now, and to think what our kids are growing up in or are going to grow up in just scares me to death. My question is, you had said something about going through the retinal scan.
+My question, and actually, I've got a comment first. This nuclear war thing just scares the bejesus out of me. I got a 13-year-old son, and I'm five months pregnant right now, and to think what our kids are growing up in or are going to grow up in just scares me to death. My question is, you had said something about going through the retinal scan.
 
 [02:11:18] Bonnie Ramthun:  
 Uh-huh.

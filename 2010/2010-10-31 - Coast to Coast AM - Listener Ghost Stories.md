@@ -313,7 +313,7 @@ It's a NIST. I guess it's a collection of 6,500 video clips, and it has-it's jus
 Holy smokes!
 
 [00:33:59] Caller 5 (Chris):  
-So I guess this-these different groups are kind of parsing it out and having people start to look at it and try to go through it and see if they see any strange stuff. So it's so huge. I just-I started looking at it, and I just picked this little clip. It was like a two gigabyte clip, and it had probably-I don't know-maybe 100 videos in it. So I just started going through them, and I got to video 147, and it - I didn't know what to say. It starts off, this black, like it looks like a ghost. There's no other thing to call it. This big black thing, shoots up to one of the buildings. It slides along the side of the building, then shoots down at a forty-five degree angle, shoots over to the other building, wraps around it, and then shoots down at a forty-five degree angle. And-
+So I guess this-these different groups are kind of parsing it out and having people start to look at it and try to go through it and see if they see any strange stuff. So it's so huge. I just-I started looking at it, and I just picked this little clip. It was like a two gigabyte clip, and it had probably-I don't know-maybe 100 videos in it. So I just started going through them, and I got to video 147, and it - I didn't know what to say. It starts off, this black, like it looks like a ghost. There's no other thing to call it. This big black thing, shoots up to one of the buildings. It slides along the side of the building, then shoots down at a 45-degree angle, shoots over to the other building, wraps around it, and then shoots down at a 45-degree angle. And-
 
 [00:34:53] Art Bell:  
 Holy smokes!

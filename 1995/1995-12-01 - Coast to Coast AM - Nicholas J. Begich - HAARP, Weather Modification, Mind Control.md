@@ -829,7 +829,7 @@ About three weeks ago, flying between, actually New York up over Canada to Ancho
 All right.
 
 [01:45:20] Caller 4 (Jim):  
-Okay. And the airplane turned to the left, reached about a 30 degree bank, disconnected the autopilot, tried B autopilot, same thing, C autopilot, same thing. This lasted for about 15 minutes. We were hand flying the airplane.
+Okay. And the airplane turned to the left, reached about a 30-degree bank, disconnected the autopilot, tried B autopilot, same thing, C autopilot, same thing. This lasted for about 15 minutes. We were hand flying the airplane.
 
 [01:45:37] Art Bell:  
 In other words, you had triple redundancy, and in each case they were being affected in a similar way. Nearly impossible.

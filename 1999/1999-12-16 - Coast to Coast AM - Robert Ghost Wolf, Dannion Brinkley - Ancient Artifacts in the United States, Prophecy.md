@@ -416,7 +416,7 @@ Even, you mean even at the very end, you didn't tell him.
 Never told him. He thinks somebody has a collection of stuff that was stolen. Boy, who knows that? We dug it up before 1492.
 
 [00:24:16] Art Bell:  
-My God! We're gonna have a good time with Zahi, or what? Well, I wouldn't have too good a time, Dan. You're gonna end up at the bottom of a 50 foot pit somewhere below one of the pyramids.
+My God! We're gonna have a good time with Zahi, or what? Well, I wouldn't have too good a time, Dan. You're gonna end up at the bottom of a 50-foot pit somewhere below one of the pyramids.
 
 [00:24:29] Robert Ghost Wolf:  
 He'd probably find his way out.

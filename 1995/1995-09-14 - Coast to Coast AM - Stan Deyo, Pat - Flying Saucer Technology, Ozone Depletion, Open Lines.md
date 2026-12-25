@@ -1814,7 +1814,7 @@ Oh yes, ma'am.
 I am not a baseball, football, any sports fan, maybe you know Cal Ripken, maybe did an amazing feat. But I've been at my job for 44 years, and I haven't missed a day of being a wife, a mother, a doctor, a nurse, a cook, a cleaning woman. You name it, I've been doing it.
 
 [02:40:50] Art Bell:  
-And I'll just bet nobody's given you a twenty minute standing ovation.
+And I'll just bet nobody's given you a 20-minute standing ovation.
 
 [02:40:54] Caller 24:  
 No, I mean my kids have once in a while clapped once. I mean, I

@@ -1691,7 +1691,7 @@ Okay. 1976, he publishes his book. Trevor Constable is a retired British naval o
 That would get your attention.
 
 [01:38:27] David B. Sereda:  
-That would get your attention, and of course we couldn't do 700 miles an hour in World War II because that's just beyond the sound barrier, and we didn't break it yet. So we thought the Russians or the Germans were going to collaborate. So we launched our fighters up on a clear day, very good visibility. Nothing is there yet. Radar on the ship is saying we have confirmation. You're right on top of it. Nothing there. Now those ghosts would show up on radar from time to time. So Trevor Constable goes out with a 35 millimeter camera, and he decides he's going to start taking pictures in the invisible using high-speed infrared film without red filter. You get near UV sensitivity plus infrared.
+That would get your attention, and of course we couldn't do 700 miles an hour in World War II because that's just beyond the sound barrier, and we didn't break it yet. So we thought the Russians or the Germans were going to collaborate. So we launched our fighters up on a clear day, very good visibility. Nothing is there yet. Radar on the ship is saying we have confirmation. You're right on top of it. Nothing there. Now those ghosts would show up on radar from time to time. So Trevor Constable goes out with a 35-millimeter camera, and he decides he's going to start taking pictures in the invisible using high-speed infrared film without red filter. You get near UV sensitivity plus infrared.
 
 [01:39:09] Art Bell:  
 Sure.

@@ -599,7 +599,7 @@ Yeah, let me answer those first. First, I think that they will re air probably n
 Okay, so basically just watch trailers and that kind of thing at the end of the episodes to make sure I don't miss it and that kind of thing.
 
 [00:48:19] Bryce Zabel:  
-Yeah, you know, yeah, you we do something in the TV business at the beginning of an episode called a saga sell, which is to sort of bring you up to date on what's happened in the series. So when you see the next episode of Dark Skies, you'll see one of those forty-five second blurbs previously on Dark Skies, and they'll kind of bring you up to date. So yeah, it's a it's a very user friendly show. If you miss an episode, don't feel shut out. You can always come back.
+Yeah, you know, yeah, you we do something in the TV business at the beginning of an episode called a saga sell, which is to sort of bring you up to date on what's happened in the series. So when you see the next episode of Dark Skies, you'll see one of those 45-second blurbs previously on Dark Skies, and they'll kind of bring you up to date. So yeah, it's a it's a very user friendly show. If you miss an episode, don't feel shut out. You can always come back.
 
 [00:48:44] Caller 2:  
 Yeah, we I think we pretty much got up to speed on the second episode, but nonetheless, if you ever want to have a good a good time with somebody, when you're explaining how your show operates, especially with the ganglion,
@@ -1523,7 +1523,7 @@ Absolutely, we will hopefully incorporate all of that. Although, again, you know
 Great, I personally, I like J.T. Walsh as a character actor, and I'm glad to see him establishing something for at least a set period of time. I hope you're going to continue him as one of the main characters throughout the life of the show.
 
 [01:40:43] Bryce Zabel:  
-I think J.T. is terrific. I know that I have him for a two year contract, and hopefully he'll stay with us after that. But at least, let's face it, J.T. Walsh has been seen in at least fifty feature films. He's so widely recognized. Oh, exactly. But I think this is the first time where people are going to start to know the man by his name and get to see him grow as a character.
+I think J.T. is terrific. I know that I have him for a 2-year contract, and hopefully he'll stay with us after that. But at least, let's face it, J.T. Walsh has been seen in at least fifty feature films. He's so widely recognized. Oh, exactly. But I think this is the first time where people are going to start to know the man by his name and get to see him grow as a character.
 
 [01:41:07] Art Bell:  
 All right, Bryce, hang tight. We'll be right back. You're all listening to the CBC Radio Network. I'm Art Bell. Don't move.

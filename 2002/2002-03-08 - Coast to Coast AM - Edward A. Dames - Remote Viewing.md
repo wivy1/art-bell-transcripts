@@ -1735,7 +1735,7 @@ Yes, Major Dames. Yes.
 Fire away.
 
 [02:18:29] Caller 9:  
-Yes. The question I have, I I believe myself to be clairvoyant. I'm a 25 year police officer, and I've had a real strange thing happen to me within the last five years. You familiar with mercury lights and how they come on at dusk and and and of course go off when the sun comes up.
+Yes. The question I have, I I believe myself to be clairvoyant. I'm a 25-year police officer, and I've had a real strange thing happen to me within the last five years. You familiar with mercury lights and how they come on at dusk and and and of course go off when the sun comes up.
 
 [02:18:47] Edward A. Dames:  
 Yeah. So when you get near them, they go off and they turn back on, right?

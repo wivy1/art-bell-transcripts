@@ -818,7 +818,7 @@ This is the most advanced way out there. With-
 How do you text? I'm sorry. How do you text a frequency?
 
 [00:50:31] Caller 7:  
-Well, it's a standard text message, you know, a picture image, and then we attach a vibrational specific vibrational code frequency, and then I use the telephone number as the quantum entanglement code. Thus, matching the telephone number with the image once it arrives, and you get about a ten inch field that.
+Well, it's a standard text message, you know, a picture image, and then we attach a vibrational specific vibrational code frequency, and then I use the telephone number as the quantum entanglement code. Thus, matching the telephone number with the image once it arrives, and you get about a 10-inch field that.
 
 [00:50:57] Art Bell:  
 Now you understand this sounds pretty crazy and wild, right?

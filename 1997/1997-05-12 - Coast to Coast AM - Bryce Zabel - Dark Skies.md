@@ -350,7 +350,7 @@ Yes, it is. You're all over the place. Okay. You're everywhere, Art.
 Anyways, from Mr. Bryce, I was wondering if you could maybe let us know if how the general course of the show, the direction, might have gone had it continued, maybe in another season.
 
 [00:26:40] Bryce Zabel:  
-Well, in fact, that's a that is not a simple question because when Brent Friedman, the co-creator with myself, and I set out the whole scenario, we had basically a five year plan that started with basically Roswell and picked up the story in our pilot in the '60s, with the idea being that we would catch up with real time on the eve of the millennium. That we would the show would hit 1999 in 1999.
+Well, in fact, that's a that is not a simple question because when Brent Friedman, the co-creator with myself, and I set out the whole scenario, we had basically a 5-year plan that started with basically Roswell and picked up the story in our pilot in the '60s, with the idea being that we would catch up with real time on the eve of the millennium. That we would the show would hit 1999 in 1999.
 
 [00:27:08] Art Bell:  
 Wow!

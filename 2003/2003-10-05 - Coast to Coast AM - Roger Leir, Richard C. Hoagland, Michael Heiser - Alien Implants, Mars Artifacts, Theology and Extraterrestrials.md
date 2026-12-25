@@ -596,7 +596,7 @@ And it takes them that long to kind of release this these things.
 Well, I know they they probably feel like they have to have it in their desk drawer for a period of time to age it properly.
 
 [00:48:09] Richard C. Hoagland:  
-Yeah, it was taken on the one year anniversary, exactly on the one year anniversary of the arrival of the Mars Odyssey spacecraft at Mars. And these guys remember they're into dates and anniversaries.
+Yeah, it was taken on the 1-year anniversary, exactly on the 1-year anniversary of the arrival of the Mars Odyssey spacecraft at Mars. And these guys remember they're into dates and anniversaries.
 
 [00:48:20] Art Bell:  
 So you say?
@@ -1073,7 +1073,7 @@ And he claimed he was going to take pictures of the Viking landers.
 Yeah, I remember a lot of strange things surrounding the release of pictures and all.
 
 [01:09:07] Richard C. Hoagland:  
-And then the cat box image, where he took it at the worst possible angle over his shoulder at a forty-five degree angle, with the light coming up from beneath, like you were holding a flashlight under your, you know, Halloween mask at Halloween,
+And then the cat box image, where he took it at the worst possible angle over his shoulder at a 45-degree angle, with the light coming up from beneath, like you were holding a flashlight under your, you know, Halloween mask at Halloween,
 
 [01:09:20] Art Bell:  
 Right?

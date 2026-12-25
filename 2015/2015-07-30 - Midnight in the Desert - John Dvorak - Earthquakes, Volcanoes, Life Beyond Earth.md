@@ -1062,7 +1062,7 @@ It just blew us away.
 I thought we'd get a billiard ball and a frozen one at that.
 
 [01:12:31] John Dvorak:  
-I agree. I thought that, and it'd have a bunch of craters on it, and we'd fly by and people would say, what was the big deal? It's just that's all it is. But it's a very dynamic place, and if it has those 11,000 foot mountains, glaciers made out of nitrogen, it is possible that it has an internal ocean of water. And of course, as people say, wherever there's water, there could be life out there.
+I agree. I thought that, and it'd have a bunch of craters on it, and we'd fly by and people would say, what was the big deal? It's just that's all it is. But it's a very dynamic place, and if it has those 11,000-foot mountains, glaciers made out of nitrogen, it is possible that it has an internal ocean of water. And of course, as people say, wherever there's water, there could be life out there.
 
 [01:13:07] Art Bell:  
 That's right. I was watching

@@ -68,7 +68,7 @@ And you know what's interesting? Here we are at the beginning of the month, and 
 Yes. I guess it is. Is it a miniseries?
 
 [00:25:07] Caller 2:  
-Yes, a two-day miniseries. It comes on tomorrow night at nine o'clock.
+Yes, a two-day miniseries. It comes on tomorrow night at 9 o'clock.
 
 [00:25:10] Art Bell:  
 Very important to note because I'm all set to tape it. It looked very interesting, and we'll put it on a hard drive. But I didn't know it was two parts, so you've helped me out. I might have missed the second part. Thank you.

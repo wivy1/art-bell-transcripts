@@ -918,7 +918,7 @@ Listen, hon, I want you to stop your story right there because we're coming up o
 Once again, here we are live. That's right, live overnight talk radio, right here now with sort of an international flavor, as we can get it going, the international line. Dial AT&T USA Direct. Get that number, the AT&T USA Direct number, access number. Then call 800-893-0903. 800-893-0903 internationally. Now back to a young nurse. You're back on the air again.
 
 [01:04:59] Caller 12 (Virginia):  
-Yes, I wanted understood that this was a thirty-five year old man. The patient was
+Yes, I wanted understood that this was a 35-year-old man. The patient was
 
 [01:05:05] Art Bell:  
 Okay.

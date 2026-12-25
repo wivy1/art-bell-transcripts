@@ -1295,7 +1295,7 @@ It's about time.
 Yeah, actually, the solar cycles were at the low point, and it should be ending soon.
 
 [02:06:22] Art Bell:  
-It's that's another very odd thing. While we're on the subject of odd things, the solar cycle is 22 years, actually 11 year cycles, and we should have been coming up out of this one, and for some reason we haven't yet.
+It's that's another very odd thing. While we're on the subject of odd things, the solar cycle is 22 years, actually 11-year cycles, and we should have been coming up out of this one, and for some reason we haven't yet.
 
 [02:06:36] Caller 2:  
 Yeah, the data center. That's our, you know, the geo data centers.

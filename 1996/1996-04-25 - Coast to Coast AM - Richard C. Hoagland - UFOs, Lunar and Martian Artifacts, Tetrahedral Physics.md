@@ -356,7 +356,7 @@ Yeah, it's all true. What's even more remarkable is the spacecraft, which is a 2
 Yes,
 
 [00:41:24] Richard C. Hoagland:  
-Is a tetrahedral shaped capsule. It has three panels that will fall out at 120 degrees. The rover is attached by clamps to one of these panels, and then it will literally drive off the panel onto the Martian desert. You know, the whole thing is about the size of a coffee table. the rover, the 22 pound rover, and the spacecraft itself is slightly bigger. But they're sending a tetrahedral shaped spacecraft to 19.5 degrees on Mars. Which, if you put a tetrahedron in a sphere, that's where the touch points are. 19.5 degrees, and these folks claim that we're crazy. They claim they know nothing about what we're talking about. Yet Carl Sagan has broken ranks now and claims that, well, after all these years, maybe he's wrong and maybe I'm right. What is going on, Art?
+Is a tetrahedral shaped capsule. It has three panels that will fall out at 120 degrees. The rover is attached by clamps to one of these panels, and then it will literally drive off the panel onto the Martian desert. You know, the whole thing is about the size of a coffee table. the rover, the 22-pound rover, and the spacecraft itself is slightly bigger. But they're sending a tetrahedral shaped spacecraft to 19.5 degrees on Mars. Which, if you put a tetrahedron in a sphere, that's where the touch points are. 19.5 degrees, and these folks claim that we're crazy. They claim they know nothing about what we're talking about. Yet Carl Sagan has broken ranks now and claims that, well, after all these years, maybe he's wrong and maybe I'm right. What is going on, Art?
 
 [00:42:17] Art Bell:  
 Nor the other way around. Maybe I'm wrong and maybe he's right.
@@ -591,10 +591,10 @@ Happy birthday!
 Thank you. Anyway, we have been discussing for some weeks the possibility of them taking on the not insignificant responsibility of doing for us what they are doing, and an excellent shape and fashion for you.
 
 [00:52:47] Art Bell:  
-Pretty active for a sixty-eight year old guy.
+Pretty active for a 68-year-old guy.
 
 [00:52:49] Richard C. Hoagland:  
-Who is a sixty-eight year old guy?
+Who is a 68-year-old guy?
 
 [00:52:51] Art Bell:  
 How old are you, Richard?
@@ -855,7 +855,7 @@ And the reason they're beyond belief is because they totally threw into a cockta
 Right.
 
 [01:08:19] Richard C. Hoagland:  
-The point is that there are cracks in the facade. The point is that these astronauts, Aldrin in particular, when they came back, went through hell. And in his own book, he describes how when Jay Barbree, in a in a post Apollo landing, kind of two year retrospective, asked him what it felt like to walk on the moon, Aldrin reports in his own book that for some inexplicable reason he got violently ill and was forced to go out into the alley and throw up. Now this is very peculiar for people who have gone through an extraordinary, stunningly high experience.
+The point is that there are cracks in the facade. The point is that these astronauts, Aldrin in particular, when they came back, went through hell. And in his own book, he describes how when Jay Barbree, in a in a post Apollo landing, kind of 2-year retrospective, asked him what it felt like to walk on the moon, Aldrin reports in his own book that for some inexplicable reason he got violently ill and was forced to go out into the alley and throw up. Now this is very peculiar for people who have gone through an extraordinary, stunningly high experience.
 
 [01:08:56] Art Bell:  
 It is a positive experience.

@@ -371,7 +371,7 @@ No, I guess not. But well, to me that wouldn't be upsetting. But although I can 
 Yes.
 
 [00:25:39] Caller 6:  
-His name's Bob Hunter, and he does a three minute bit on the morning news where he kind of like highlights some of the various stories that are in the daily newspapers. Yeah. We have like three or four major news daily newspapers in Toronto. Yeah. And he hasn't mentioned anything about this, which means that there's been absolutely no coverage.
+His name's Bob Hunter, and he does a 3-minute bit on the morning news where he kind of like highlights some of the various stories that are in the daily newspapers. Yeah. We have like three or four major news daily newspapers in Toronto. Yeah. And he hasn't mentioned anything about this, which means that there's been absolutely no coverage.
 
 [00:25:59] Art Bell:  
 That's quite remarkable

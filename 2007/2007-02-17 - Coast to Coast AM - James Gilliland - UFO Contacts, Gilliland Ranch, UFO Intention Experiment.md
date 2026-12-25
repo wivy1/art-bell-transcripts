@@ -209,7 +209,7 @@ Yeah, it was. Yeah, it the shadow was on the outside of the window, and when I l
 After it ducked down, part of the forehead was still showing.
 
 [00:32:59] Caller 7 (John):  
-Yes, exactly. And I didn't tell my mom or my dad or my sisters because you know I'm an eight year old child, so they would have probably thought either I was lying or I was seeing things. Now, flash forward to a couple weeks later, we was it was again like a sunny weekend day, and I went back inside, and I was sitting in the living room again in a rocking chair watching TV, and I could feel you know that feeling that you get when there's someone watching you.
+Yes, exactly. And I didn't tell my mom or my dad or my sisters because you know I'm an 8-year-old child, so they would have probably thought either I was lying or I was seeing things. Now, flash forward to a couple weeks later, we was it was again like a sunny weekend day, and I went back inside, and I was sitting in the living room again in a rocking chair watching TV, and I could feel you know that feeling that you get when there's someone watching you.
 
 [00:33:37] Art Bell:  
 Oh yes.

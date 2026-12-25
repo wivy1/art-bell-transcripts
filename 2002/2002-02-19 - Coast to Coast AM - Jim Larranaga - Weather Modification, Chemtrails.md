@@ -1078,7 +1078,7 @@ Melts all my snow, and then I'll get 50 flights in a four-hour period above me, 
 Yes, I do.
 
 [01:46:23] Caller 8:  
-And next thing you know, they're predicting two to five centimeters of snow and possible freezing rain pellets consistently all winter long, and within a few days it warms up again. The blue skies want to come back, and next thing you know, they're out there spraying again. I've come to the conclusion now the winter is almost over that this whole winter has been manufactured. Now you got to imagine I'm in a ski area here. I have three ski hills within a five minute drive of me. There is no snow here, or an inch or two on the ground, which is basically nothing, and it's what they've manufactured. And I have fully come to the conclusion that the global warming is so bad this winter that they have had to manufacture this winter in order to fool the public into believing that everything is normal and everything
+And next thing you know, they're predicting two to five centimeters of snow and possible freezing rain pellets consistently all winter long, and within a few days it warms up again. The blue skies want to come back, and next thing you know, they're out there spraying again. I've come to the conclusion now the winter is almost over that this whole winter has been manufactured. Now you got to imagine I'm in a ski area here. I have three ski hills within a 5-minute drive of me. There is no snow here, or an inch or two on the ground, which is basically nothing, and it's what they've manufactured. And I have fully come to the conclusion that the global warming is so bad this winter that they have had to manufacture this winter in order to fool the public into believing that everything is normal and everything
 
 [01:47:15] Art Bell:  
 Huh? That's really interesting.
@@ -1453,7 +1453,7 @@ And it was on CTV, a major television station outside inside Toronto, and a Sund
 Oh yes.
 
 [02:11:47] Caller 14:  
-So really, this is interesting. So I'll videotape it tonight on the eleven o'clock news. It wasn't on. So I thought about this for some time. Wrote the TV station, heard no answer. Last year, oh maybe six or eight months ago, I called him, called the newsroom. I discussed what it was. I said, "Would you happen to have a copy of this day? Can I get a tape of it? I'm interested in what these chemtrails were, right?" What the people in Brampton, which is a suburb north of Toronto, and the guy put the head of the news department on. He said, "I'm sorry, I don't know what you're talking about." And that was it.
+So really, this is interesting. So I'll videotape it tonight on the 11 o'clock news. It wasn't on. So I thought about this for some time. Wrote the TV station, heard no answer. Last year, oh maybe six or eight months ago, I called him, called the newsroom. I discussed what it was. I said, "Would you happen to have a copy of this day? Can I get a tape of it? I'm interested in what these chemtrails were, right?" What the people in Brampton, which is a suburb north of Toronto, and the guy put the head of the news department on. He said, "I'm sorry, I don't know what you're talking about." And that was it.
 
 [02:12:24] Art Bell:  
 Really?

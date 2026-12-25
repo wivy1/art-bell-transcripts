@@ -169,7 +169,7 @@ We have other people who have testified that when we tried to do certain things 
 Fascinating.
 
 [00:35:50] Steven M. Greer:  
-And this was a man who stuck his neck way back there. I mean, you know, I was a five year old kid when he said that.
+And this was a man who stuck his neck way back there. I mean, you know, I was a 5-year-old kid when he said that.
 
 [00:35:56] Art Bell:  
 So then, if you read between those lines, what do you read? The secrecy surrounding the UFO, being kept secret, or that whole thing is a threat to national security. Not the UFOs, but the secrecy is a threat. Right. Was so read between the lines. What does he mean?
@@ -930,7 +930,7 @@ Many people. And they... Now, they said the first time it did that, everybody fr
 I'm sure.
 
 [01:20:29] Neal Sibley:  
-They say they went out of the house like a covey of quail. This was this was, I don't know why at that point you would think, you know, that nothing would surprise them. Now, but probably one of the most interesting things it did though was it had total knowledge. It could tell you everything in the past, future, and then present. It also could read your mind. And during the original four year haunting, it would go to church and it would tell on everybody.
+They say they went out of the house like a covey of quail. This was this was, I don't know why at that point you would think, you know, that nothing would surprise them. Now, but probably one of the most interesting things it did though was it had total knowledge. It could tell you everything in the past, future, and then present. It also could read your mind. And during the original 4-year haunting, it would go to church and it would tell on everybody.
 
 [01:20:51] Art Bell:  
 What?

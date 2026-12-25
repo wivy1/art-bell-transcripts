@@ -36,7 +36,7 @@ Well, I certainly understand the aspect of the mind affecting the body, and you 
 [00:03:35] Heber Jentzsch:  
 Yes, I mean you know it comes from the religion comes from the word religare to bind back. Religion has always dealt with the concept of the human spirit. Nothing else has ever dealt with that, and it's always been the province of religion, at least, and Scientology certainly fits that.
 
-In fact, on October the 1st in 1993, the Church of Scientology has got full recognition by the Internal Revenue Service for all of its churches and its various public organizations, charitable organizations, recognizing that they were established and are established for religious and charitable purposes. Further, that ended a forty year war that we had had with the Internal Revenue Service. But in doing so,
+In fact, on October the 1st in 1993, the Church of Scientology has got full recognition by the Internal Revenue Service for all of its churches and its various public organizations, charitable organizations, recognizing that they were established and are established for religious and charitable purposes. Further, that ended a 40-year war that we had had with the Internal Revenue Service. But in doing so,
 
 [00:04:22] Art Bell:  
 Why did you have that war, Reverend? I mean, what was the contention of the IRS?

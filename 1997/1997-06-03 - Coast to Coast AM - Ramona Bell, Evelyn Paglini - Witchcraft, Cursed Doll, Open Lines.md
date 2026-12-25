@@ -3677,7 +3677,7 @@ Because I have a very interesting piece of information for you.
 Well, I have a guest on the air. I'm sorry. See, that's what happens when you don't listen and you just call. You don't know, and then there's a guest, and then.
 
 [03:20:48] Caller 34:  
-Well, one thing I was out playing a music gig tonight. I'm a musician, and then two, they drop you at five o'clock here in the Midwest.
+Well, one thing I was out playing a music gig tonight. I'm a musician, and then two, they drop you at 5 o'clock here in the Midwest.
 
 [03:20:55] Art Bell:  
 I understand. So call me tomorrow night.

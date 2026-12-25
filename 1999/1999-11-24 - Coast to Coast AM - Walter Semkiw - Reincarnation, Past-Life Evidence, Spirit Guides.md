@@ -432,7 +432,7 @@ Roger, extinguish your radio for us. Oh,
 I'm sorry.
 
 [00:35:56] Art Bell:  
-Sorry. Well, we're on a six second delay. It will confuse you and me.
+Sorry. Well, we're on a 6-second delay. It will confuse you and me.
 
 [00:36:00] Caller 5 (Roger):  
 Okay. Okay. I want to talk about an incident that happened to me at the beginning of this year. I was coming home from work one time, and this was in January. And as I'm coming home north on this pretty busy stretch of highway, I'm passing under this. It's an area where there's a there's like an off ramp, okay, that goes on to a major interstate, major route. And they got these really big, tall those those big street lights, like interstate lights that are kind of kind of a pinkish orange type deal.

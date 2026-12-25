@@ -472,7 +472,7 @@ Now I started to think about, you know, what am I going to do? Nobody's going to
 Or maybe you're going to be charged with murder.
 
 [00:29:09] Jonathan Reed:  
-Exactly. And all of these things went spinning in my head, and I had already been spinning with all that had happened, and tried to get enough strength up to say to myself, "What am I going to do?" And at that point, I started thinking, "Well, nobody's going to believe this. Nobody's going to see this." But I remembered that I had my cameras with me. I had a video camera with me, and I had a 35 millimeter camera with me, and I thought.
+Exactly. And all of these things went spinning in my head, and I had already been spinning with all that had happened, and tried to get enough strength up to say to myself, "What am I going to do?" And at that point, I started thinking, "Well, nobody's going to believe this. Nobody's going to see this." But I remembered that I had my cameras with me. I had a video camera with me, and I had a 35-millimeter camera with me, and I thought.
 
 [00:29:43] Art Bell:  
 And this was because you did a lot of hunting of animals with cameras. Is that right?
@@ -727,7 +727,7 @@ But he was scared off. I mean, he was fascinated. He wanted to be involved with 
 Basically, backed out without any reason, which is something that has happened many many times, including with a publisher currently. But I back to the story where we were. This the pictures that you now have, Art, are of the examination that Gary and I performed the close up topical examination. During that, I opened the eyes. I took close-up pictures of the eye, the eyelid, the mouth, as close as I could get in the mouth. I didn't have the kind of equipment necessary to do a fabulous interior capture.
 
 [00:44:39] Art Bell:  
-I recall you saying that you actually had to kind of prop the 35 millimeter camera up to be able to take these.
+I recall you saying that you actually had to kind of prop the 35-millimeter camera up to be able to take these.
 
 [00:44:46] Jonathan Reed:  
 No, no, no. During these pictures, Gary actually took the picture.

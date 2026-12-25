@@ -927,7 +927,7 @@ All right, just give me an idea. A watch battery. You know, usually my watch bat
 Well, you would expect a battery that could be recharged many, many times over again, hold the charge much longer, and not degrade over time. That would be the ultimate goal. And again, the reason is because you can now force the particles or the substrates within the battery to much more precisely align themselves. Think of it like this: in traditional chemistry, you're trying to mix together a couple of solutions, you catalyze the reaction, now the other end comes another solution. But that's only with a bulk of material, and then all the molecules are still kind of loosely flopping around inside the material. What you're hoping to do is create a much more structured, much more precise way to get all the molecules in question to form up into a pattern or to form into layers or whatever the target goal might be.
 
 [01:14:21] Art Bell:  
-Much like I'd like a much more precise answer. I I've got I've got a one year watch battery. If if if if I've got one that you're thinking of in the future, how long might it last?
+Much like I'd like a much more precise answer. I I've got I've got a 1-year watch battery. If if if if I've got one that you're thinking of in the future, how long might it last?
 
 [01:14:33] Charles Ostman:  
 It might last forever. Just depends on how how often you have to charge it and how how severe the discharge process is.

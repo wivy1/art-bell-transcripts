@@ -731,7 +731,7 @@ McPherson, thank you, family. That was abducted. The entire family abducted. It 
 Even though because they listed 22 cast members.
 
 [00:52:32] Art Bell:  
-Yeah, but see, they said the eight millimeter film was real. They brought an expert on who said no, and this couldn't be faked. This is real.
+Yeah, but see, they said the 8-millimeter film was real. They brought an expert on who said no, and this couldn't be faked. This is real.
 
 [00:52:39] Stanton Friedman:  
 He was one of the actors.

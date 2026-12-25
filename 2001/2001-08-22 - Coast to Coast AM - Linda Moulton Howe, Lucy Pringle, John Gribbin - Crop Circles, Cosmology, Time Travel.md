@@ -1917,7 +1917,7 @@ on the face is a face. I mean, you can just by. I mean,
 you yeah, it hits you right in the face, doesn't it? There's no question about it.
 
 [02:45:37] Caller 18 (Jerry):  
-That's for sure. That thing just, I mean, you you. I zoomed back on my monitor. I have a 19 inch monitor, and I zoomed back on it, and I was just like, " Whoa,
+That's for sure. That thing just, I mean, you you. I zoomed back on my monitor. I have a 19-inch monitor, and I zoomed back on it, and I was just like, " Whoa,
 
 [02:45:46] Art Bell:  
 whoa!" He was right. Yeah. If that is real, sir, what do you think it means?
@@ -3015,7 +3015,7 @@ Oh, you haven't seen these yet?
 No, I just saw a very brief picture of it on television, and they just did a. It was just a short piece. You couldn't even really get a good look at it. It was just. It was there and it was gone.
 
 [03:31:40] Art Bell:  
-Oh, CNN Headline News was running a really long piece when they when it first happened. When they first got the video, and they did almost a ten minute piece on it.
+Oh, CNN Headline News was running a really long piece when they when it first happened. When they first got the video, and they did almost a 10-minute piece on it.
 
 [03:31:50] Caller 33 (Steve):  
 Really?

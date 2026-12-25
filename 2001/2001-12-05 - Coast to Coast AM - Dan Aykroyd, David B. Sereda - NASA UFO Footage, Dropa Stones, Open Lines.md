@@ -1206,7 +1206,7 @@ You've got relativity. Sure, you can clearly see the objects are going behind th
 Many, many of them, David.
 
 [01:40:10] David B. Sereda:  
-There's many of them, and the largest, measuring the diameters of the UFOs against the 12 mile length of the tether, I estimate two to three miles in diameter minimum sizes. And if they're farther behind the tether than I think, they could be much larger than that even. These are
+There's many of them, and the largest, measuring the diameters of the UFOs against the 12-mile length of the tether, I estimate two to three miles in diameter minimum sizes. And if they're farther behind the tether than I think, they could be much larger than that even. These are
 
 [01:40:29] Art Bell:  
 But at minimum,
@@ -1224,7 +1224,7 @@ It was an energy gathering thing, right?
 It sure was. And as a matter of fact, they gathered so much energy. When we say the tether broke, that's not exactly what occurred.
 
 [01:40:56] David B. Sereda:  
-No, that's not exactly what occurred. What occurred was that the twelve mile length of the tether. First of all, they ran a charge of electricity through it, just like you would charge any antenna, and they were trying to produce energy as the tether dragged through the Earth's ionosphere, the magnetically charged part of our atmosphere, and also collecting highly charged particles that are basically permeating space in the zero plane of space all day long.
+No, that's not exactly what occurred. What occurred was that the 12-mile length of the tether. First of all, they ran a charge of electricity through it, just like you would charge any antenna, and they were trying to produce energy as the tether dragged through the Earth's ionosphere, the magnetically charged part of our atmosphere, and also collecting highly charged particles that are basically permeating space in the zero plane of space all day long.
 
 [01:41:22] Art Bell:  
 And what they got was so much more than they expected that it just literally melted.
@@ -1337,7 +1337,7 @@ There's a blank, you know. Government employees and people in aerospace and astr
 Well, I had two NASA public relations guys on the air with me, and it was very instructive. Their answers were very instructive, in essence, in essentially denying everything. I mean, just it was an obvious, full-blown: we're going to deny everything: ice crystals, propulsion, any reason at all one can give the reasons they do give, and they just flat denied everything.
 
 [01:57:55] David B. Sereda:  
-And that's what I did for this six year investigation. And again, in the middle of this conversation, I'd actually like to point out that people can buy this video, the three part three hour documentary.
+And that's what I did for this 6-year investigation. And again, in the middle of this conversation, I'd actually like to point out that people can buy this video, the three part three hour documentary.
 
 [01:58:25] Unknown Speaker 1:  
 This is a test of the Rochester, New York, emergency alert system. In the event of an emergency, this system would bring you important information. This test of the emergency alert system is now concluded.
@@ -1480,7 +1480,7 @@ Okay, I freeze frame those pulses with an incredibly accurate VCR, and I started
 With what kind of result?
 
 [02:18:34] David B. Sereda:  
-He actually levitated a 70 pound cannonball. The 70 pound cannonball starts to absorb the high frequency waves and it starts to levitate. And he's actually got it on film, and you can see it in the documentary. What is actually happening is everything Nikola Tesla basically measured the Earth vibrating at between seven six and seven hertz, or is it seven and eight hertz? It's a very low frequency state. So matter, as we know it, is just energy vibrating at a very low frequency. If you can change the frequency of mass into a lighter frequency, it actually becomes its mass is actually reducing. It's becoming less and less mass.
+He actually levitated a 70-pound cannonball. The 70-pound cannonball starts to absorb the high frequency waves and it starts to levitate. And he's actually got it on film, and you can see it in the documentary. What is actually happening is everything Nikola Tesla basically measured the Earth vibrating at between seven six and seven hertz, or is it seven and eight hertz? It's a very low frequency state. So matter, as we know it, is just energy vibrating at a very low frequency. If you can change the frequency of mass into a lighter frequency, it actually becomes its mass is actually reducing. It's becoming less and less mass.
 
 [02:19:18] Art Bell:  
 So with reference to gravity.

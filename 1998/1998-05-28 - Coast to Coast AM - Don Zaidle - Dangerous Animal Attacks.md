@@ -2039,7 +2039,7 @@ You can see that same behavior in any wild canine predator when it comes to defe
 Then explain
 
 [02:23:58] Don Zaidle:  
-How that the same behavior A hyena, the matriarch of a hyena troop, will you know attempt to face down a 400 pound African lion that is attacking the hyena pack, and but she's not doing it out of any sense of loyalty or anything like that. It is a instinctive protection.
+How that the same behavior A hyena, the matriarch of a hyena troop, will you know attempt to face down a 400-pound African lion that is attacking the hyena pack, and but she's not doing it out of any sense of loyalty or anything like that. It is a instinctive protection.
 
 [02:24:25] Art Bell:  
 All right, young lady. I've got it. All right, young lady, you said explain what now?

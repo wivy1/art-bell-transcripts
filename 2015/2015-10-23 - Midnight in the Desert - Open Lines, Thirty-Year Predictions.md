@@ -2558,7 +2558,7 @@ Oh, wait. One more thing. What frequency should people listen to?
 We are on 5085.
 
 [02:21:27] Art Bell:  
-5085\. Thank you, brother, and take care. That is our shortwave affiliate, and they really do go and go and go and go. So you might give it a try if you've got a shortwave radio around. 5085. 5.085 is where we are, and yeah, you can pretty much hear it anywhere. If you don't hear it well, then a little piece of wire or a fifty foot piece of wire attached to a tree will do wonders. But even short wave radios with just a little extension antenna do quite well. Let's go to the phones and Tampa, Florida. Hi.
+5085\. Thank you, brother, and take care. That is our shortwave affiliate, and they really do go and go and go and go. So you might give it a try if you've got a shortwave radio around. 5085. 5.085 is where we are, and yeah, you can pretty much hear it anywhere. If you don't hear it well, then a little piece of wire or a 50-foot piece of wire attached to a tree will do wonders. But even short wave radios with just a little extension antenna do quite well. Let's go to the phones and Tampa, Florida. Hi.
 
 [02:22:08] Caller 36:  
 Oh, hello. I'm on your 30 years in the future line, right?

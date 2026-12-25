@@ -1965,7 +1965,7 @@ You will see them first. We're seeing them now. We're seeing laboratory mice tha
 Has there been any experimentation on higher mammals? You know, cats, dogs, monkeys.
 
 [02:50:27] Ronald Klatz:  
-Well, my dog was a was an experiment in progress, I suppose. I mean, I didn't I didn't experiment with my dog before I I first got it worked out with my patients and my my my family members. Of course, after I was my dog, I couldn't take any chances with him. But Lex, Lex the Wonder Dog, I called him. He was a an incredible example of the powers of anti aging medical therapies. At eleven, he was an old dog with gray hair and a gray nose and clouded eyes, and we put him on an anti aging medicine program, and he, in the space of six months, reverted back to the equivalent of an eight year old Airedale. He was running and frolicking with a golden retriever down the block,
+Well, my dog was a was an experiment in progress, I suppose. I mean, I didn't I didn't experiment with my dog before I I first got it worked out with my patients and my my my family members. Of course, after I was my dog, I couldn't take any chances with him. But Lex, Lex the Wonder Dog, I called him. He was a an incredible example of the powers of anti aging medical therapies. At eleven, he was an old dog with gray hair and a gray nose and clouded eyes, and we put him on an anti aging medicine program, and he, in the space of six months, reverted back to the equivalent of an 8-year-old Airedale. He was running and frolicking with a golden retriever down the block,
 
 [02:51:12] Art Bell:  
 Really?

@@ -45,7 +45,7 @@ Well, I sent Art an email.
 I am Art.
 
 [00:18:29] Caller 1 (Bill Geddes):  
-Oh, okay. I saw a program on the Science Channel tonight, and it's going to re-air at one o'clock in the morning.
+Oh, okay. I saw a program on the Science Channel tonight, and it's going to re-air at 1 o'clock in the morning.
 
 [00:18:35] Art Bell:  
 Yes.

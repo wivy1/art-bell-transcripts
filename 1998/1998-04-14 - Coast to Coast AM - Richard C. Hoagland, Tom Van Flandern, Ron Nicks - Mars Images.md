@@ -110,7 +110,7 @@ From Nelson in Santa Ana. I think he puts it pretty well. Hi Art, a lot of excit
 Yes, sir.
 
 [00:20:25] Art Bell:  
-I'm going to hurry things along a little bit by simply reading what I see here on the website above these photographs. It quotes you, Doctor. It says, "Quote, in my considered opinion, there is no longer room for reasonable doubt of the artificial origin of the Face Mesa, and I have never concluded no room for reasonable doubt about anything underlined in my 35 year scientific career." Dr. Thomas your words, Doctor.
+I'm going to hurry things along a little bit by simply reading what I see here on the website above these photographs. It quotes you, Doctor. It says, "Quote, in my considered opinion, there is no longer room for reasonable doubt of the artificial origin of the Face Mesa, and I have never concluded no room for reasonable doubt about anything underlined in my 35-year scientific career." Dr. Thomas your words, Doctor.
 
 [00:21:02] Tom Van Flandern:  
 Yes, that's correct.

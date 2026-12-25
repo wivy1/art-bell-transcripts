@@ -25,7 +25,7 @@ I'm in Arkansas.
 In Arkansas. Uh huh. And what do you? Well, fire away.
 
 [00:04:21] Caller 1 (Virginia):  
-Okay. This happened 2 years ago. It was the end of summer, and I had taken my nine year old son down to Galveston. The idea was to, you know, lay in the sun and relax.
+Okay. This happened 2 years ago. It was the end of summer, and I had taken my 9-year-old son down to Galveston. The idea was to, you know, lay in the sun and relax.
 
 [00:04:36] Art Bell:  
 Sure.
@@ -853,7 +853,7 @@ And I'm a director of nursing for an assisted living facility.
 Oh yes.
 
 [00:49:53] Caller 7 (Colleen):  
-And where I work is a very old building. It's over 100 years old. We celebrated our 100 year anniversary this past June, and the original structure of the building was a gift from a former governor of Maine to his daughter, who was a young bride at the time, and the home has two large wings on either side of it, and this is where the residents live in this assisted living building. Right after I started working there, the residents, several of them, would come to me and complain of a young boy that kept pestering them, bothering them, telling them to go places they weren't supposed to go, pushing, you know, going in the elevator and the buttons would go up and down, and he would climb up on top of their dressers and taunt them, and he was just a bothersome.
+And where I work is a very old building. It's over 100 years old. We celebrated our 100-year anniversary this past June, and the original structure of the building was a gift from a former governor of Maine to his daughter, who was a young bride at the time, and the home has two large wings on either side of it, and this is where the residents live in this assisted living building. Right after I started working there, the residents, several of them, would come to me and complain of a young boy that kept pestering them, bothering them, telling them to go places they weren't supposed to go, pushing, you know, going in the elevator and the buttons would go up and down, and he would climb up on top of their dressers and taunt them, and he was just a bothersome.
 
 [00:50:40] Art Bell:  
 A young boy out of nowhere. I mean, this is a place where older people are assisted living, right? So

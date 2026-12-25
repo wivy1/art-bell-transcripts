@@ -2891,7 +2891,7 @@ There are plenty of products out there. They're additives. You add it to it. The
 Right?
 
 [02:45:01] Caller 22:  
-You either have to drain it and flush it, or put in stabilizer. They sell it at almost any NAPA store. But for long-term store, you know, like you want to get a 55 gallon drum, you're going to have to dump in a couple gallons of this stuff.
+You either have to drain it and flush it, or put in stabilizer. They sell it at almost any NAPA store. But for long-term store, you know, like you want to get a 55-gallon drum, you're going to have to dump in a couple gallons of this stuff.
 
 [02:45:14] Art Bell:  
 And that makes it non-malleable.

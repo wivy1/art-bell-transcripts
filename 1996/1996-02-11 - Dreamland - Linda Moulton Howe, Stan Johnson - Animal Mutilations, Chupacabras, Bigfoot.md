@@ -694,7 +694,7 @@ Yep.
 Okay, they the Sasquatch is eats nothing but vegetables, vegetarian.
 
 [00:34:00] Stan Johnson:  
-That's right, and they have an education. Four, four more. There's a sixteen year old girl that I have got her picture sketched, an Indian medicine woman sketched it by looking at me and having me to look at her and say that I think that she was this girl, and she has her education is equal to about five bachelor degrees that we get out of our college.
+That's right, and they have an education. Four, four more. There's a 16-year-old girl that I have got her picture sketched, an Indian medicine woman sketched it by looking at me and having me to look at her and say that I think that she was this girl, and she has her education is equal to about five bachelor degrees that we get out of our college.
 
 [00:34:23] Art Bell:  
 Why not just take a good thirty five millimeter camera across with you?

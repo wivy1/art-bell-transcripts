@@ -137,7 +137,7 @@ Not really. I am still convinced that this was the right verdict, and that OJ tr
 How close did the defense team come to putting O.J. Simpson on the stand?
 
 [00:19:23] Gerald Uelmen:  
-Well, if you listened carefully to Johnnie Cochran's opening statement, you would have bet money that O.J. was going to testify. That's right, and that was certainly our intention at the time. As the case developed, we realized we were succeeding in focusing the jury's attention on on June eleventh or June twelfth, and and away from all of the seventeen year prior relationship. And that's where the prosecution wanted to focus the jury's attention. I mean, they started out and they never let up on on the attempt to kind of demonize Simpson as a as a wife batterer and and to kind of keep the case in in that posture.
+Well, if you listened carefully to Johnnie Cochran's opening statement, you would have bet money that O.J. was going to testify. That's right, and that was certainly our intention at the time. As the case developed, we realized we were succeeding in focusing the jury's attention on on June eleventh or June twelfth, and and away from all of the 17-year prior relationship. And that's where the prosecution wanted to focus the jury's attention. I mean, they started out and they never let up on on the attempt to kind of demonize Simpson as a as a wife batterer and and to kind of keep the case in in that posture.
 
 [00:20:12] Art Bell:  
 Mistake and strategy, I take

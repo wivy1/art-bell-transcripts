@@ -214,7 +214,7 @@ No, no, no, no. Conventional rockets built very small.
 Okay.
 
 [00:34:23] Caller 5 (Charles Pooley):  
-Using today's technology, it is possible to develop a. Well, the rocket system would weigh something less than 1,000 pounds off the ground and project about a one pound payload to escape.
+Using today's technology, it is possible to develop a. Well, the rocket system would weigh something less than 1,000 pounds off the ground and project about a 1-pound payload to escape.
 
 [00:34:34] Art Bell:  
 Okay.

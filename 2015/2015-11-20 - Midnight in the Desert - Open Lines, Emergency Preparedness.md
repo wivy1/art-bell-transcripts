@@ -1339,7 +1339,7 @@ Okay, my clock is fasting,
 But yeah, that's close enough. Okay, I believe you.
 
 [01:30:50] Caller 17 (Tom):  
-Well, thank you. Yeah, I'm teaching English at a nice school here, so I took a one year contract for the adventure and the excitement.
+Well, thank you. Yeah, I'm teaching English at a nice school here, so I took a 1-year contract for the adventure and the excitement.
 
 [01:30:58] Art Bell:  
 Well, I know about a lot of people that go to Hong Kong and they teach English, but you're the first one up, way up in China. That's pretty cool.

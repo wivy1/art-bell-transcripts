@@ -1020,7 +1020,7 @@ We are two tired men.
 I know it's got to be what coming up on four o'clock in Washington,
 
 [01:23:17] Richard C. Hoagland:  
-And I have a nine o'clock interview tomorrow morning.
+And I have a 9 o'clock interview tomorrow morning.
 
 [01:23:19] Art Bell:  
 Oh my! Well, you both better get to bed. And I want to thank you both again for being here. The audience was starving for information. They'd been teased by all you'd said and I'd said, and then they never got to see it on C-SPAN. So I'm glad to be able to get the real story of what occurred out. And-

@@ -1796,7 +1796,7 @@ I'll have to ask what they do to water, Art. I've never thought of that.
 Probably nothing good. I mean, anything hitting that hard is going to displace a lot of water. We just had an experience with a tsunami, pretty bad one.
 
 [02:04:59] Peter Ward:  
-The thing about the 50 meter things is they never hit the ground. I mean, they totally disintegrate in the up in the atmosphere. They come down, and the reason there is an air burst, they compress the air. They're just not big enough to make it to the ground. So they
+The thing about the 50-meter things is they never hit the ground. I mean, they totally disintegrate in the up in the atmosphere. They come down, and the reason there is an air burst, they compress the air. They're just not big enough to make it to the ground. So they
 
 [02:05:13] Art Bell:  
 Well, even assuming an air burst over water,
@@ -2285,7 +2285,7 @@ Good morning. Hi, hi, Peter.
 Hi. You're going to have to yell at us a little. You're not too loud.
 
 [02:36:58] Caller 15:  
-Okay. I just had a quick question about meteorites. You said they're like a 50 meter meteorite. If it was to hit a city, would destroy the whole city. I was just wondering if it was possible for one to maybe blow up like a nuclear bomb and then have double the effect of just a meteorite hitting the city. And I'll hang up and let you answer that. Thanks.
+Okay. I just had a quick question about meteorites. You said they're like a 50-meter meteorite. If it was to hit a city, would destroy the whole city. I was just wondering if it was possible for one to maybe blow up like a nuclear bomb and then have double the effect of just a meteorite hitting the city. And I'll hang up and let you answer that. Thanks.
 
 [02:37:21] Art Bell:  
 Peter?

@@ -569,7 +569,7 @@ Absolutely not. And in fact, real interesting in this regard, because all of us 
 But we can.
 
 [01:10:09] Bruce Lipton:  
-Yes, we can, and amazing things happen, and then we call them miracles. And people try again. It's there's always these are exceptions to the rule, and sort of like, look, Roger Bannister was the first guy to run the four minute mile. He was the exception to the rule, but once he did it, other people saw that they could be exceptions to the rule and changed, and many, many people were able to run a four minute mile after he did it once.
+Yes, we can, and amazing things happen, and then we call them miracles. And people try again. It's there's always these are exceptions to the rule, and sort of like, look, Roger Bannister was the first guy to run the 4-minute mile. He was the exception to the rule, but once he did it, other people saw that they could be exceptions to the rule and changed, and many, many people were able to run a 4-minute mile after he did it once.
 
 [01:10:36] Art Bell:  
 That's true.

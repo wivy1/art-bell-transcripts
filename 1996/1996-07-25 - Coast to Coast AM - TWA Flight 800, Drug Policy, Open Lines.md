@@ -2407,7 +2407,7 @@ Right, and you said that there was a possibility that your your program might be
 We're working on it now.
 
 [02:12:43] Caller 33:  
-Great, because right now the station that carries your program from where I'm calling from doesn't—is gone. It stops carrying it at five o'clock in the morning.
+Great, because right now the station that carries your program from where I'm calling from doesn't—is gone. It stops carrying it at 5 o'clock in the morning.
 
 [02:12:54] Art Bell:  
 Oh, I see. Yes, yes, yes. It's not a sure thing yet, but they've got presently—can you imagine forty digital channels of music?
@@ -3039,7 +3039,7 @@ Ah, maybe I'll do that. Here it is for everybody. Have you got your tape recorde
 I'm, I'm still at work. I'll have to get it some other side. I'll have to get—hopefully Keith gets it up on the web page...
 
 [02:31:21] Art Bell:  
-I'll tell you what. I'll. I'll tell you what I'll do. Keith sits up and listens to the program. So if Keith is up when the program ends at four o'clock in the morning, I will send that to him, and he'll put it up there. Are you listening, Keith? If Keith, on the other hand, has gone to bed, then it will not be up until past midday in the day. So there you go.
+I'll tell you what. I'll. I'll tell you what I'll do. Keith sits up and listens to the program. So if Keith is up when the program ends at 4 o'clock in the morning, I will send that to him, and he'll put it up there. Are you listening, Keith? If Keith, on the other hand, has gone to bed, then it will not be up until past midday in the day. So there you go.
 
 [02:31:44] Caller 39 (John):  
 Thank you, Art.
@@ -3983,10 +3983,10 @@ My lips are sealed.
 Your lips are sealed. And let's see what else. I guess that's it. he's coming on at midnight tomorrow night, right?
 
 [03:09:57] Art Bell:  
-No, he's coming on at eleven o'clock.
+No, he's coming on at 11 o'clock.
 
 [03:09:59] Caller 52:  
-Eleven o'clock
+11 o'clock
 
 [03:09:59] Art Bell:  
 Pacific time. Yeah, first hour of the program.

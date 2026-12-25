@@ -56,7 +56,7 @@ That's right, and you're now going to hear from him directly. Mr. Lewis went to 
 Here it comes, finally, folks. Gag order.
 
 [00:07:55] Kimball Lewis (recording):  
-These animals had their skins removed from just behind their front shoulders, if you will, in a 360 degree pattern down to, if you can imagine, what would be the equivalent of our ankles on their hind legs, or in other words, the pastern area. And the skin was removed neatly and uniformly down to that area on these animals.
+These animals had their skins removed from just behind their front shoulders, if you will, in a 360-degree pattern down to, if you can imagine, what would be the equivalent of our ankles on their hind legs, or in other words, the pastern area. And the skin was removed neatly and uniformly down to that area on these animals.
 
 [00:08:17] Linda Moulton Howe (recording):  
 So the hide on the head and the neck was there.

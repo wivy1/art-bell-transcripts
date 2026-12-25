@@ -172,7 +172,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Rocking through the nighttime. My guest at the top of the hour is going to be Peter Novak, and the first question listed for Mister Novak is a grabber. It's what makes you think you've discovered the secret of death? What makes you think you've discovered the secret of death? Now that's the way to begin an interview. One of my favorite topics, indeed, is kind of life after death or whether there is even any. That's where we're going tonight. If you'll just stay right there. All right, then let's rock. Open lines is what it shall be. Wildcard line, you're on the air. Hi.
 
 [00:24:18] Caller 1 (Roger):  
-Hello, Art. This is Roger near Fort Wayne, Indiana, and can you go to the Mars Surveyor image on your computer to the 90 degree rotation of the close-up
+Hello, Art. This is Roger near Fort Wayne, Indiana, and can you go to the Mars Surveyor image on your computer to the 90-degree rotation of the close-up
 
 [00:24:29] Art Bell:  
 Of what?

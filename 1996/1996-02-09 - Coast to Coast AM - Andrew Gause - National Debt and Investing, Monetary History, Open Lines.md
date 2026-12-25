@@ -173,7 +173,7 @@ On the basis of figure this out, as Ross Perot so adroitly pointed out in the ca
 Right.
 
 [00:13:41] Andrew Gause:  
-Now the number of Treasury bond auctions scheduled for the coming three months is absolutely staggering. I was watching during the third leg of the refunding yesterday when they were selling the thirty year bonds.
+Now the number of Treasury bond auctions scheduled for the coming three months is absolutely staggering. I was watching during the third leg of the refunding yesterday when they were selling the 30-year bonds.
 
 [00:13:53] Art Bell:  
 There was moderate interest. They called it a moderate interest in the bonds, and so they were happy about that. And they say that's why the market went up. Would you agree with that?

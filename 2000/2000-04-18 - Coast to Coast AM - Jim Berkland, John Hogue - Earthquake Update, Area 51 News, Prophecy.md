@@ -635,7 +635,7 @@ All right. Art, I admire you tremendously, and I hope to see you again.
 Good night, my friends. Good night. This one's for you, Jim. We'll be right back.
 
 [00:53:46] Dorothy McIntyre:  
-From ABC News. I'm Dorothy McIntyre. You may recall back in February when some of the major websites were attacked. ABC News has learned a 15 year old Canadian boy who goes by the online name of Mafia Boy has been arrested in Montreal in connection with those attacks.
+From ABC News. I'm Dorothy McIntyre. You may recall back in February when some of the major websites were attacked. ABC News has learned a 15-year-old Canadian boy who goes by the online name of Mafia Boy has been arrested in Montreal in connection with those attacks.
 
 [00:54:05] Jonathan Dube (recording):  
 So much data was sent at sites like Yahoo that it basically caused a traffic jam and other users were not able to access the sites.

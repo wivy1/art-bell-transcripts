@@ -2327,7 +2327,7 @@ You know. There's just a lot of evidence that points towards it being true. Ther
 Sure.
 
 [01:58:25] Cynthia L. Turnage:  
-It just seems so so strange to me that some little five year old kid can remember when he was married to this woman and knows exactly where she's at.
+It just seems so so strange to me that some little 5-year-old kid can remember when he was married to this woman and knows exactly where she's at.
 
 [01:58:33] Art Bell:  
 You know what? I also think that I believe in reincarnation. That'll get me in a lot of trouble. Cynthia, hold on. You've done very well. We've got thirty more minutes to do. You'll make that in a cakewalk. All right?

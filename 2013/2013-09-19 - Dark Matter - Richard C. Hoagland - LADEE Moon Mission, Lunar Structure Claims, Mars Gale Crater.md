@@ -294,7 +294,7 @@ And above the brilliant beading along the horizon, and you see those little jagg
 Sure,
 
 [00:20:36] Richard C. Hoagland:  
-Those are rock shadows. The horizon here is around 2 miles away, because you're on the moon. The moon is smaller than the Earth. On the Earth, the horizon is roughly 30 miles away. If you're six foot high, and the lunar camera was on Surveyor at about a six foot elevation, human size, and then above that brilliant beading was all this light? Now they had expected if they took time exposures because these cameras actually could take a time exposure, and they could record stars down to about sixth magnitude, which is about the dimmest star that a human eye can see in a good dark place like a desert or on the ocean.
+Those are rock shadows. The horizon here is around 2 miles away, because you're on the moon. The moon is smaller than the Earth. On the Earth, the horizon is roughly 30 miles away. If you're six foot high, and the lunar camera was on Surveyor at about a 6-foot elevation, human size, and then above that brilliant beading was all this light? Now they had expected if they took time exposures because these cameras actually could take a time exposure, and they could record stars down to about sixth magnitude, which is about the dimmest star that a human eye can see in a good dark place like a desert or on the ocean.
 
 [00:21:19] Art Bell:  
 I can see stars in the shot. Yeah, sure.

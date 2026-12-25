@@ -2116,7 +2116,7 @@ And I've been listening to you for years and years and years. I've seen hundreds
 Yes.
 
 [03:17:49] Caller 21 (Kay):  
-I have a 14 year old daughter that they've been visiting her quite frequently. They've raped her. They've torn.
+I have a 14-year-old daughter that they've been visiting her quite frequently. They've raped her. They've torn.
 
 [03:17:57] Art Bell:  
 Oh my God! Raped.
@@ -2128,7 +2128,7 @@ Raped her. Yes, I didn't realize this until about six months ago. She was too em
 Well, as you know, we had many drawings done by people who saw these creatures, and we featured them on the website. She recognized some of them.
 
 [03:18:19] Caller 21 (Kay):  
-Yes, and she's drawn a couple of them. She has one that she says is eight foot tall, and he and I would get angry because I didn't I don't see them, and she would say, "Well, this demon," she's a my eight foot friend, and
+Yes, and she's drawn a couple of them. She has one that she says is eight foot tall, and he and I would get angry because I didn't I don't see them, and she would say, "Well, this demon," she's a my 8-foot friend, and
 
 [03:18:36] Art Bell:  
 Friend. Listen, we're at a break point. Can you hold on?

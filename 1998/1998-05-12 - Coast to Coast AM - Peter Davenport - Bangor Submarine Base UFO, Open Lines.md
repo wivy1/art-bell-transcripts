@@ -449,7 +449,7 @@ All right. Here we go.
 And what did you see on the twenty second of April, Peter?
 
 [00:49:56] Peter (recording):  
-Well, I saw a blue light that seemed to hover in the clouds. It was blue in the center, bright blue in the center, with a blue yoke almost around it. It hovered there for about thirty seconds, and or excuse me, about three three seconds when started to grow a tail, and it was still stable when it grew the tail, and then it shot down across the sky at about a forty-five degree angle, and that took for about five to six seconds for it to shoot down across the sky and disappear below the horizon.
+Well, I saw a blue light that seemed to hover in the clouds. It was blue in the center, bright blue in the center, with a blue yoke almost around it. It hovered there for about thirty seconds, and or excuse me, about three three seconds when started to grow a tail, and it was still stable when it grew the tail, and then it shot down across the sky at about a 45-degree angle, and that took for about five to six seconds for it to shoot down across the sky and disappear below the horizon.
 
 [00:50:37] Peter Davenport (recording):  
 And what direction do you think it was going as it left your position?

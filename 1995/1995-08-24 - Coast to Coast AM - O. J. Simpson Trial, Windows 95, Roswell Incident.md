@@ -914,7 +914,7 @@ Where it sounded like him, Bill Gates. It sounded like.
 Well, maybe it was Bill Gates. Who knows? All right, we've got to run News coming up at the top of the hour. You're listening to the best in live overnight talk radio. I'm Art Bell.
 
 [01:28:02] Art Bell:  
-Hi, everybody. Welcome. Good morning. If you are just joining us at this hour, that's too bad. We've had a couple of fun hours here, and you might call the station that carries this program and ask them to carry the beginning of it. Actually, it's five hours long. Begins at eleven o'clock Pacific time, and so we now enter the third hour, and it's just kind of an open line night, as it is going to be tomorrow night. So, if you would like to call us, here we are, talk radio at its best, it's most unexpected, spontaneous, even at times weird. Wildcard line, you're on the air. Hello.
+Hi, everybody. Welcome. Good morning. If you are just joining us at this hour, that's too bad. We've had a couple of fun hours here, and you might call the station that carries this program and ask them to carry the beginning of it. Actually, it's five hours long. Begins at 11 o'clock Pacific time, and so we now enter the third hour, and it's just kind of an open line night, as it is going to be tomorrow night. So, if you would like to call us, here we are, talk radio at its best, it's most unexpected, spontaneous, even at times weird. Wildcard line, you're on the air. Hello.
 
 [01:28:42] Caller 12:  
 Good evening, Howard. How are you?
@@ -1378,10 +1378,10 @@ Going to be the Encounters Hidden Truth program, and they're calling it Alien Au
 And what time does it come on?
 
 [01:50:56] Caller 19 (Ellen):  
-Eight o'clock Pacific time.
+8 o'clock Pacific time.
 
 [01:50:57] Art Bell:  
-Eight o'clock Pacific.
+8 o'clock Pacific.
 
 [01:50:58] Caller 19 (Ellen):  
 But it may be a different time, you know, in the other time zones.

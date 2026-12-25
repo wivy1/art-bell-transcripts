@@ -233,7 +233,7 @@ I see. I and one question. Nothing against NDEs and all that, but with all of th
 Or it's relatively safe.
 
 [00:35:37] Caller 2 (Dave):  
-Yeah, because I mean, like I got a 78 year old mother, and we don't have a lot of money, but we could move a good place with a good water source is always Arkansas. They have a lot of especially with the solar flares that Stan and everybody were talking about. They have a lot of limestone caves.
+Yeah, because I mean, like I got a 78-year-old mother, and we don't have a lot of money, but we could move a good place with a good water source is always Arkansas. They have a lot of especially with the solar flares that Stan and everybody were talking about. They have a lot of limestone caves.
 
 [00:36:03] Art Bell:  
 Well, there's a lot of ways of looking at it, and the average Joe like you and me and everybody else. One thing. There's only one thing we're all going to do. You know what that is?
@@ -374,7 +374,7 @@ Oh, listen, I've got to break away because I'm going to the top of the hour news
 Good morning. In a moment, J. Timothy Green, PhD, Dr. Green. We're going to be talking about near-death experiences because that's how he began his quest, and then he moved to OBEs and beyond. We've got a lot of fertile ground to explore with Dr. Green coming up in a moment.
 
 [00:46:12] Art Bell:  
-Now, J. Timothy Green, Ph.D., is a clinical psychologist in private practice in Irvine, California. He's a leading authority on near-death experiences. Dr. Green published one of the very first studies documenting this phenomenon in a very large group of people. Since that time, he's been involved in transpersonal psychology in general, and more specifically, lucid dreaming, out-of-body experiences, and shamanism. He has mastered the art of lucid dreaming and has learned to induce out of body experiences from the sleeping state. He is currently involved in an advanced three year program in shamanism, taught by Michael Harner. He has been widely published, and he is currently working on a book entitled "Entrance into Light," which should be published later this year. Doctor Green, welcome to the program.
+Now, J. Timothy Green, Ph.D., is a clinical psychologist in private practice in Irvine, California. He's a leading authority on near-death experiences. Dr. Green published one of the very first studies documenting this phenomenon in a very large group of people. Since that time, he's been involved in transpersonal psychology in general, and more specifically, lucid dreaming, out-of-body experiences, and shamanism. He has mastered the art of lucid dreaming and has learned to induce out of body experiences from the sleeping state. He is currently involved in an advanced 3-year program in shamanism, taught by Michael Harner. He has been widely published, and he is currently working on a book entitled "Entrance into Light," which should be published later this year. Doctor Green, welcome to the program.
 
 [00:47:10] J. Timothy Green:  
 Well, thank you. It's a pleasure to be on your program.
@@ -977,7 +977,7 @@ Oh.
 In this, how do we know that a lot of people who have died in their sleep didn't meet up with a danger and just can't come back to tell us about it?
 
 [01:40:47] J. Timothy Green:  
-Well, there's no way to know that. But if you had a group of people, for instance, who were having out-of-body experiences or lucid dreams on a regular basis, and they stop coming back. Then I think you have cause for concern. We have, for instance, Robert Monroe was a man who just died recently, but he had out of body experiences over a forty year period.
+Well, there's no way to know that. But if you had a group of people, for instance, who were having out-of-body experiences or lucid dreams on a regular basis, and they stop coming back. Then I think you have cause for concern. We have, for instance, Robert Monroe was a man who just died recently, but he had out of body experiences over a 40-year period.
 
 [01:41:10] Art Bell:  
 Yes,

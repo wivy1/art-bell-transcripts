@@ -718,7 +718,7 @@ Two years.
 Yeah.
 
 [00:50:54] Art Bell:  
-Did you read? I've got an article here from the BBC. A lot of the stuff has to come from Europe, where, by the way, Europe just got slammed with 120 mile an hour winds. I don't know if you read that in the current news, but this just came out the other day, 24 January. A 20 year study of lakes on an Antarctic island has revealed dramatic ecological changes caused by one degree Celsius rise in temperature. Scientists who carried out the research say the study provides more evidence of extreme changes in the Antarctic Peninsula region, which has warmed up faster than almost anywhere else on Earth. An increase of 2.5 degrees Celsius in the last 50 years. They have lakes up there now.
+Did you read? I've got an article here from the BBC. A lot of the stuff has to come from Europe, where, by the way, Europe just got slammed with 120 mile an hour winds. I don't know if you read that in the current news, but this just came out the other day, 24 January. A 20-year study of lakes on an Antarctic island has revealed dramatic ecological changes caused by one degree Celsius rise in temperature. Scientists who carried out the research say the study provides more evidence of extreme changes in the Antarctic Peninsula region, which has warmed up faster than almost anywhere else on Earth. An increase of 2.5 degrees Celsius in the last 50 years. They have lakes up there now.
 
 [00:51:37] Eugene Linden:  
 This is on the peninsula, and it's you're absolutely right. It's out just outside the vortex. It seals off the interior of Antarctica, but they've had rain at McMurdo Sound, and I was after going to the Antarctic. I went up to the Arctic a couple of years ago, and there the changes are just incredibly dramatic. You have what's called patchy permafrost that's melting throughout the subarctic region, and when that melts, you get an entire change of ecosystem.
@@ -769,7 +769,7 @@ And what happens, and well, this is all surmise, but and reconstructions.
 But do you want to explain in a way people can understand exactly how warming can produce cooling? A lot of people don't get that.
 
 [00:55:34] Eugene Linden:  
-I'll try to go through it simply enough. One of the ways that heat is distributed around the world is through this thing called the Great Ocean Conveyor, which is an underwater current the size of a hundred Amazon oceans, and it takes this 500 year path through the oceans with it's storing an enormous amount of heat. The Gulf Stream is a part of it, for instance, and warms all of Europe.
+I'll try to go through it simply enough. One of the ways that heat is distributed around the world is through this thing called the Great Ocean Conveyor, which is an underwater current the size of a hundred Amazon oceans, and it takes this 500-year path through the oceans with it's storing an enormous amount of heat. The Gulf Stream is a part of it, for instance, and warms all of Europe.
 
 [00:56:02] Art Bell:  
 Yes, indeed.

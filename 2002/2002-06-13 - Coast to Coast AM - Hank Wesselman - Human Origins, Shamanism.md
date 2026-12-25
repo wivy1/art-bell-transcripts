@@ -1705,7 +1705,7 @@ And you know we mentioned that just in passing, and it gave us both pause for th
 Sure.
 
 [01:49:08] Hank Wesselman:  
-People were in shock. And I talked a little bit about this phenomenon which had occurred. And one of the things that I said to my students is that I personally have been going into Africa now since 1964, which is you know 35 years or so, and I've watched the lives of the tribal people grow steadily worse over this thirty year period. For example, when I go to Addis, you know the human misery and suffering there is really quite extraordinary,
+People were in shock. And I talked a little bit about this phenomenon which had occurred. And one of the things that I said to my students is that I personally have been going into Africa now since 1964, which is you know 35 years or so, and I've watched the lives of the tribal people grow steadily worse over this 30-year period. For example, when I go to Addis, you know the human misery and suffering there is really quite extraordinary,
 
 [01:49:39] Art Bell:  
 And it's getting worse.

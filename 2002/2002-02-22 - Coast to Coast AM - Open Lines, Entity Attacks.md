@@ -13,7 +13,7 @@ You asked about entities and being attacked by them. You want to hear from us?
 So that's true. It's. I'm just simply amazed. There's so much of it out there. That's one of the reasons I asked. You know, Father Malachi Martin had told me this kind of thing was on the increase. My guest the other night spiked my interest again, and I'm getting a million emails. So I guess there's a lot of this kind of thing going on. What's your story?
 
 [00:20:19] Caller 1:  
-Well, I was on a bus to South Carolina. Actually, to Georgia, so that I could get to South Carolina. I was on an empty Greyhound bus, pretty much empty. And I was stretched out across the aisle, across two seats, and I was asleep, just a light sleep. And remember, I dreamt that I woke up, and that across the seat from me were sitting two maybe 16 year old girls. And they were like crouched on the seat with their feet on the seat, kind of perched. One was in the seat directly across me, where my legs were lying.
+Well, I was on a bus to South Carolina. Actually, to Georgia, so that I could get to South Carolina. I was on an empty Greyhound bus, pretty much empty. And I was stretched out across the aisle, across two seats, and I was asleep, just a light sleep. And remember, I dreamt that I woke up, and that across the seat from me were sitting two maybe 16-year-old girls. And they were like crouched on the seat with their feet on the seat, kind of perched. One was in the seat directly across me, where my legs were lying.
 
 [00:20:54] Art Bell:  
 Perched. Yeah. And that's an interesting word, perched.

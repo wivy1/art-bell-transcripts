@@ -1475,7 +1475,7 @@ I mean, this is just endless sort of, and you know the studies that have been do
 Yeah, apparently a real phenomenon. But but the big but, of course, is that even with the lady who disappeared for 40 minutes, and we can reasonably ask where was she? We've never had anybody come back who's been dead for. I don't know what's the world's record, Doctor.
 
 [02:49:12] Raymond Moody:  
-Well, I've heard people who've had extremely lengthy cardiac arrest. But now, one thing that gets into the picture here that's kind of befuddling is that we've all heard the thing about the five minute rule, right?
+Well, I've heard people who've had extremely lengthy cardiac arrest. But now, one thing that gets into the picture here that's kind of befuddling is that we've all heard the thing about the 5-minute rule, right?
 
 [02:49:26] Art Bell:  
 Yes.

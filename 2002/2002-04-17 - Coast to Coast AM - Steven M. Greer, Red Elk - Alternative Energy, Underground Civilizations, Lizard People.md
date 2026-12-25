@@ -440,7 +440,7 @@ Every time you find one, you find a pair. They're all over the world. Kind of we
 The nostrils of our mother.
 
 [01:11:35] Red Elk:  
-Yeah, one discharges. Excessive, oh, harmful if you want to, or like what would be viruses. You know, I'm not saying they are. It's just like you get a runny nose. One side runs, the other breathes, and so one side runs and the other breathes. Where you find one hole, you will always find another in a twenty-five mile radius. And again, they are not just here and not just down there in Nevada, and they're literally all over the earth.
+Yeah, one discharges. Excessive, oh, harmful if you want to, or like what would be viruses. You know, I'm not saying they are. It's just like you get a runny nose. One side runs, the other breathes, and so one side runs and the other breathes. Where you find one hole, you will always find another in a 25-mile radius. And again, they are not just here and not just down there in Nevada, and they're literally all over the earth.
 
 [01:12:19] Art Bell:  
 And I guess we might as well go ahead and get the rest of it. You think these holes connect to an inner Earth, correct?
@@ -1013,7 +1013,7 @@ In an address at the Virginia Military Institute, he said the Al Qaeda network h
 Efren Saldivar was sentenced to six life terms without the possibility of parole for the six killings he was convicted of, and one fifteen to life term for attempted murder. Saldivar said in court that he was deeply sorry, and family members present who chose not to speak on my set. The battle is only half won. They want the Glendale Adventist Medical Center held accountable for the so-called mercy killings that they believe date back to 1989 in Los Angeles. I'm Steve Gonzalez.
 
 [01:57:00] Jason Walker:  
-Massachusetts, the trial of Michael McDermott is winding down. He's accused of shooting to death seven coworkers. Prosecutors say McDermott was angry because the company was withholding his wages to pay back their pay back taxes to the IRS. Few details are emerging now in Lewisville, Texas, concerning the murder of a six year old child. His fifteen year old sister and eleven year old brother have confessed to the crime. This is USA Radio News. Pope John Paul calling all U.S. cardinals to the Vatican next week. Director of the Center for Justice and Peace, Sister Arlene Flaherty, says she sees it as a chance for the Church to turn things around.
+Massachusetts, the trial of Michael McDermott is winding down. He's accused of shooting to death seven coworkers. Prosecutors say McDermott was angry because the company was withholding his wages to pay back their pay back taxes to the IRS. Few details are emerging now in Lewisville, Texas, concerning the murder of a 6-year-old child. His 15-year-old sister and 11-year-old brother have confessed to the crime. This is USA Radio News. Pope John Paul calling all U.S. cardinals to the Vatican next week. Director of the Center for Justice and Peace, Sister Arlene Flaherty, says she sees it as a chance for the Church to turn things around.
 
 [01:58:12] Arlene Flaherty:  
 I think this is a great opportunity for the Church to do something substantial and significant to really look critically at itself in terms of its processes and also in terms of its structures.

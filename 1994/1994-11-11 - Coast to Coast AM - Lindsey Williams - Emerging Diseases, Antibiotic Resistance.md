@@ -172,7 +172,7 @@ No.
 No. All right, Lindsey. Well, at the beginning of that motion picture, they showed an incident in Africa, and I'm not sure how exactly how it related to AIDS, except to scare the hell out of everybody, and it did that very well. Where people began, it may have been Ebola. I am not sure. People began very quickly hemorrhaging through just about every orifice they have and dying very quickly.
 
 [00:15:26] Lindsey Williams:  
-That was Ebola Zaire, and it was on 48 hours, about four five months ago. They did probably a 20 minute section on it.
+That was Ebola Zaire, and it was on 48 hours, about four five months ago. They did probably a 20-minute section on it.
 
 [00:15:34] Art Bell:  
 What is that?

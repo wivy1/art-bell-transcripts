@@ -868,7 +868,7 @@ I'm drawing a blank, Art, and maybe one of your other listeners is more informed
 If they exist, me too. Lauren in Santa Monica, you're on with the professor.
 
 [02:10:50] Caller 20 (Lauren):  
-Hello, Art and Professor Somerville. If you'd be so kind, I have a short two-part question for you. Some scientists, after examining the ice cores, have said that there's evidence that some of the ice ages or cooling periods came on rapidly, perhaps even within a human lifetime. And I was wondering if you could please elaborate on that. And also, looking forward, let's say like 20 years. How do you think the current global climate changes could affect the 110 degree summers in the United States high desert, like Pahrump, Nevada? Basically, you know, looking forward 20 years, how hard can it? How hot can it theoretically get?
+Hello, Art and Professor Somerville. If you'd be so kind, I have a short two-part question for you. Some scientists, after examining the ice cores, have said that there's evidence that some of the ice ages or cooling periods came on rapidly, perhaps even within a human lifetime. And I was wondering if you could please elaborate on that. And also, looking forward, let's say like 20 years. How do you think the current global climate changes could affect the 110-degree summers in the United States high desert, like Pahrump, Nevada? Basically, you know, looking forward 20 years, how hard can it? How hot can it theoretically get?
 
 [02:11:33] Art Bell:  
 Okay, all right. How hot, Professor, can it theoretically get?

@@ -1843,7 +1843,7 @@ Yeah, it gets confusing, Art. So I was doing a pre-demonstration for Fox Televis
 Well, see, this sort of thing, even as far as you've described it right now, would be a very testing experience for, say, a landlord.
 
 [01:58:26] John Hutchison:  
-Oh, the landlord himself-it's more of a tourist attraction for him with all this stuff out here. Like I have an antenna farm on my balcony with a 20 millimeter anti-aircraft gun.
+Oh, the landlord himself-it's more of a tourist attraction for him with all this stuff out here. Like I have an antenna farm on my balcony with a 20-millimeter anti-aircraft gun.
 
 [01:58:34] Art Bell:  
 I beg your pardon.

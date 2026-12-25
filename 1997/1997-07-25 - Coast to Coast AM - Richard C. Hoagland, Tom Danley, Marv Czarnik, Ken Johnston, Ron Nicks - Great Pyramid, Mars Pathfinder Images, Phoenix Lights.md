@@ -602,7 +602,7 @@ No, I went straight to a flatbed. Went to a flatbed.
 Well, I started with a handheld scanner, and the handheld scanner was nice, except that if you wanted to scan large sections of print or pages or whatever, you had to have a program that would stitch the scans together.
 
 [01:00:06] Art Bell:  
-Which is exactly what NASA is doing with these 360 degree panoramas. You can tell they're stitched, and you can.
+Which is exactly what NASA is doing with these 360-degree panoramas. You can tell they're stitched, and you can.
 
 [01:00:13] Richard C. Hoagland:  
 Except they're not. They are the most atrocious stitching I've ever seen. If that's what our $150 million has bought for this program, then we ought to go back to square one.

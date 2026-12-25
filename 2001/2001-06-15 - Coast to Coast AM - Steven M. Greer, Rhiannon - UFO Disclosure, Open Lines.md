@@ -671,7 +671,7 @@ That's right. When it threatens your pocketbook or your lifestyle or whatever, I
 And the sad thing of it is, if people would only realize, there are so many other things out there.
 
 [01:29:29] Art Bell:  
-Well, let me tell you something. I have a personal. I've got the five minute Associated Press newscast that ran at the ten o'clock hour, and you know what the lead story is? This is ahead. Now this is the Associated Press. It's the hourly news drop that I get.
+Well, let me tell you something. I have a personal. I've got the 5-minute Associated Press newscast that ran at the ten o'clock hour, and you know what the lead story is? This is ahead. Now this is the Associated Press. It's the hourly news drop that I get.
 
 [01:29:48] Caller 1:  
 Okay.

@@ -434,7 +434,7 @@ All of what you presented is big news, and I think what we will present over the
 Attention, drivers! All right,
 
 [00:16:27] Peter Davenport:  
-We have. I know we have two very special guests standing by. It's late for them. They've got early morning jobs. Let's get it on. So what I would like to do is give about a thirty second preface and get right to them because they've got some fascinating stories to tell. I guess in honor of the presidential elections this year, we're going down to Texas tonight. We've got two reports from Texas. One from last Saturday night, April 1.
+We have. I know we have two very special guests standing by. It's late for them. They've got early morning jobs. Let's get it on. So what I would like to do is give about a 30-second preface and get right to them because they've got some fascinating stories to tell. I guess in honor of the presidential elections this year, we're going down to Texas tonight. We've got two reports from Texas. One from last Saturday night, April 1.
 
 [00:16:52] Art Bell:  
 I don't honor the elections. Anyway, continue.

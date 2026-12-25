@@ -722,7 +722,7 @@ Do you have any idea why it picked this boy?
 No, this is very hard to work out. You can look at karma and things like that. Anything you like. I mean, this boy came from a fairly clean, living household. You know, non-drinking, non-smoking. This normal people.
 
 [01:02:15] Art Bell:  
-I want to get the whole story. We're at the half hour mark, so hold on, stay right there, and we'll come back and we'll talk about the five year old boy and then, apparently, what happened to you. Exorcism is a very, very dangerous business.
+I want to get the whole story. We're at the half hour mark, so hold on, stay right there, and we'll come back and we'll talk about the 5-year-old boy and then, apparently, what happened to you. Exorcism is a very, very dangerous business.
 
 [01:04:39] Art Bell:  
 It is, and on the other side of the world, we're speaking with Robert Bruce, who's written a couple of very interesting books. One about astral dynamics, and the other about to be out on the market, *Practical Psychic Self-Defense*. He's way down in Australia, and he's an expert in these matters. Quite obviously, we're in the middle of a story about a five-year-old child. We'll get back to that in a moment. Just a brief bit of news for you: the sun is going berserk again, and I mean really berserk. You should see the line of M-class flares that are occurring, and they're talking about the possibility of a large X-class flare. So when we should be on the downside of things, the star that gives us all life is really going crazy up there right now.

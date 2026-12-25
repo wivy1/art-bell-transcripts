@@ -686,7 +686,7 @@ A huge cascade, which then interrupts radio transmissions. We know about sunspot
 Might even cause power blackouts.
 
 [01:15:22] Michio Kaku:  
-Ah, yeah. The we know that most interruptions of the ionosphere are caused by the sunspot cycle, which is an eleven year cycle.
+Ah, yeah. The we know that most interruptions of the ionosphere are caused by the sunspot cycle, which is an 11-year cycle.
 
 [01:15:30] Art Bell:  
 Yes.

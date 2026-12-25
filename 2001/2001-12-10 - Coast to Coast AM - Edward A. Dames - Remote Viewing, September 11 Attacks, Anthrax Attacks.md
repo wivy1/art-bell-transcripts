@@ -1115,7 +1115,7 @@ Yes.
 In your Sandwich Islands, it seems to me an island would not be necessarily an ideal place to be in the middle of such an event.
 
 [02:20:20] Edward A. Dames:  
-Everybody says that, but I'm also on the slopes of an 11,000 foot volcano. So, 11,000 feet is higher than 2,200 feet.
+Everybody says that, but I'm also on the slopes of an 11,000-foot volcano. So, 11,000 feet is higher than 2,200 feet.
 
 [02:20:29] Art Bell:  
 Right.

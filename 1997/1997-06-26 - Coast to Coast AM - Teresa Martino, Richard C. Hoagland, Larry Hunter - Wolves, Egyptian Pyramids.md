@@ -1451,7 +1451,7 @@ I thought it was 91.
 You're right. You're right. All right.
 
 [01:49:56] Richard C. Hoagland:  
-The robot was sent up. Rudolf Gantenbrink, who was a German engineer operating under the German Archaeological Institute with licenses from Dr. Hawass and supposedly the Antiquities Council, came to Egypt to the pyramid, ostensibly to use this robot to clean the shafts, the air shafts leading from the king's chamber at a 45 degree angle north and south, out to the exterior of the pyramid.
+The robot was sent up. Rudolf Gantenbrink, who was a German engineer operating under the German Archaeological Institute with licenses from Dr. Hawass and supposedly the Antiquities Council, came to Egypt to the pyramid, ostensibly to use this robot to clean the shafts, the air shafts leading from the king's chamber at a 45-degree angle north and south, out to the exterior of the pyramid.
 
 [01:50:29] Art Bell:  
 Right.
@@ -1727,7 +1727,7 @@ Several million dollars. Yeah. I've had meetings with Doctor Schor. I've had mee
 That's right, and I was going to even come with you. I recall.
 
 [02:20:47] Richard C. Hoagland:  
-That's right. Well, nothing seems to be making progress, and this has gone on for months after months, and there's been stalled. There's been Schor. Schor. Schor is fed up. He canceled a five year digging program in Egypt because of this situation, totally canceled it. Walked out and said, I don't want anything else to do with Egypt.
+That's right. Well, nothing seems to be making progress, and this has gone on for months after months, and there's been stalled. There's been Schor. Schor. Schor is fed up. He canceled a 5-year digging program in Egypt because of this situation, totally canceled it. Walked out and said, I don't want anything else to do with Egypt.
 
 [02:21:04] Art Bell:  
 So it's another case of Zahi doing what Zahi has done for years.
@@ -2315,7 +2315,7 @@ Richard, how do you think the Schor Expedition or the Schor people are going to 
 Well, I think if it opens the system, if the honest part of the Egyptian government, which of course is overwhelmingly in the majority, finally understands why the stonewalling has been taking place, that Dr. Schor and his millions of dollars will ultimately have been put to good use. Because if we hadn't had access to that independent evidence, and was it given me the heads up to get Larry over there, to get this kind of corroboration, none of this will be occurring tonight. It would still
 
 [02:58:32] Larry Hunter:  
-Be in my notes because over the last, well, ever since I exposed the sabotage against the Sphinx and almost had Hawass put in jail for this, but through a long story art in the future for the listeners, that if you ever want to bring me back and go slow and develop this meticulous eighteen year effort, you'll find some amazing things. All right,
+Be in my notes because over the last, well, ever since I exposed the sabotage against the Sphinx and almost had Hawass put in jail for this, but through a long story art in the future for the listeners, that if you ever want to bring me back and go slow and develop this meticulous 18-year effort, you'll find some amazing things. All right,
 
 [02:58:54] Art Bell:  
 Larry and Richard, hold on. We'll be back to you in a moment. So, folks, minus some of the details, you've got the story. They've been digging and digging, and nobody knew about it until now.

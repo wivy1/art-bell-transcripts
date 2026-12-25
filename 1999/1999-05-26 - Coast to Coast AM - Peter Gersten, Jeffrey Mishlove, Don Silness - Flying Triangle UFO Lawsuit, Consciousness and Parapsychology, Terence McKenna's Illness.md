@@ -2508,7 +2508,7 @@ and I hear you every day quite clearly. I want to make a quick point about the c
 Boy, it sure sure how. Okay,
 
 [03:17:59] Caller 15:  
-I think it's more like a digital copy of an old scratchy seventy eight rpm. You're getting a perfect copy of something that's that's scratchy because of its age. What they've done in the case of that sheep is to make a perfect copy of a three year old cell when the mother was three years old. So now the offspring of that
+I think it's more like a digital copy of an old scratchy seventy eight rpm. You're getting a perfect copy of something that's that's scratchy because of its age. What they've done in the case of that sheep is to make a perfect copy of a 3-year-old cell when the mother was three years old. So now the offspring of that
 
 [03:18:20] Art Bell:  
 is catching up.

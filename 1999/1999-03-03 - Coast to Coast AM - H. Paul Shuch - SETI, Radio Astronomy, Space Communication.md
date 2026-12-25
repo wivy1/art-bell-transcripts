@@ -850,7 +850,7 @@ You know that slogan I'm so fond of lately that I've been repeating so many time
 Thank you.
 
 [01:33:16] Art Bell:  
-All right, here I've got my 3.8 meter dish, my lovely, beloved 3.8 in the backyard, and despite the fact that it takes up a lot of room and it's big, I love it. And now I've got a new.
+All right, here I've got my 3.8-meter dish, my lovely, beloved 3.8 in the backyard, and despite the fact that it takes up a lot of room and it's big, I love it. And now I've got a new.
 
 [01:33:30] H. Paul Shuch:  
 I call these things big ugly dishes, and I don't know why, because I think they're beautiful.

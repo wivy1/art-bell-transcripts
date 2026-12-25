@@ -501,7 +501,7 @@ Well, I'm running on solar power with a generator augment. There's no phone line
 Boy, you're ahead! I'll tell you, you're ahead of most of us on the mainland, who suffer with horrendously slow 28.8 connections in many areas, including mine at best. And here you are, but that's why it's so neat that you're able to do that these days. Really excellent. So you're describe your surroundings. I mean, do you have neighbors?
 
 [01:11:51] Terence McKenna:  
-I live up on the slopes of the world's largest volcano, which is Mauna Loa. I live up at about the 2,000 foot level, on a five acre piece of forest that I've built a small house on. My neighbors are scattered over this mountainside. Days go by and I don't see anybody. But if a pump breaks down or we need to get together, there's a kind of community. But it's pretty spread thin. And a day a trip into town is a once or twice a week event.
+I live up on the slopes of the world's largest volcano, which is Mauna Loa. I live up at about the 2,000-foot level, on a 5-acre piece of forest that I've built a small house on. My neighbors are scattered over this mountainside. Days go by and I don't see anybody. But if a pump breaks down or we need to get together, there's a kind of community. But it's pretty spread thin. And a day a trip into town is a once or twice a week event.
 
 [01:12:27] Art Bell:  
 Do you find yourself fighting madness, Terence?

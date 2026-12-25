@@ -506,13 +506,13 @@ Well, see, people think that somehow you need some great big massive machine to 
 No, I haven't seen it.
 
 [01:09:45] Fred Alan Wolf:  
-Well, if you saw Twelve, the Twelve Monkeys, oh yes, that was a blown up two hour version of a twenty minute movie, which is a masterpiece. I highly recommend anybody to find the videotape of La Jetée and watch it. It's well. The premise,
+Well, if you saw Twelve, the Twelve Monkeys, oh yes, that was a blown up two hour version of a 20-minute movie, which is a masterpiece. I highly recommend anybody to find the videotape of La Jetée and watch it. It's well. The premise,
 
 [01:10:04] Art Bell:  
 The premise, I take it was the same
 
 [01:10:06] Fred Alan Wolf:  
-Time travel, and the premise is time travel through the mind, and the premise has to do with what would make a person do it. Marker, I mean, Marker had a vision that I think was consistent, logical, and it made perfect sense, and it was a wonderful, romantic, moving story. I mean, what more can you have for a twenty minute movie?
+Time travel, and the premise is time travel through the mind, and the premise has to do with what would make a person do it. Marker, I mean, Marker had a vision that I think was consistent, logical, and it made perfect sense, and it was a wonderful, romantic, moving story. I mean, what more can you have for a 20-minute movie?
 
 [01:10:24] Art Bell:  
 That's right. No, that's right. Oh, I have wished for time travel for so long. For so long, yeah, and still, I can't help but think that most, even theoretical physicists, would begin rebelling at the metaphysical point. They, you know, there's scientists that they would say, keep me away from that stuff.
@@ -1462,7 +1462,7 @@ Yes, they were. Yes, they were copper in color, and there were some other landsc
 Reddish.
 
 [02:01:29] Kent:  
-Reddish. Yes, yes, definite, definitely. And they were-I mean-they were high-resolution photographs. I mean, you could plainly see that they were-you know-that they were taken like if you took a picture of a of the Washington Monument with a 35 millimeter camera. That's how clear it was. And you know, it was plainly taken over an aerial from an aerial shot.
+Reddish. Yes, yes, definite, definitely. And they were-I mean-they were high-resolution photographs. I mean, you could plainly see that they were-you know-that they were taken like if you took a picture of a of the Washington Monument with a 35-millimeter camera. That's how clear it was. And you know, it was plainly taken over an aerial from an aerial shot.
 
 [02:01:56] Art Bell:  
 And this official clearly said, "We don't need the American people to see these."
@@ -2041,7 +2041,7 @@ Yes, they were. Yes, they were copper in color, and there was some other landsca
 And reddish.
 
 [02:37:55] Kent (recording):  
-Yes. Yes. Definitely. Definitely. And they were. I mean, they were high resolution photographs. I mean, you could plainly see that they were. You know, that they were taken like if you took a picture of a of the Washington Monument with a 35 millimeter camera. That's how clear is plainly taken over an aerial from an aerial shot,
+Yes. Yes. Definitely. Definitely. And they were. I mean, they were high resolution photographs. I mean, you could plainly see that they were. You know, that they were taken like if you took a picture of a of the Washington Monument with a 35-millimeter camera. That's how clear is plainly taken over an aerial from an aerial shot,
 
 [02:38:22] Art Bell (recording):  
 And this official clearly said, "We don't need the American people to see these."

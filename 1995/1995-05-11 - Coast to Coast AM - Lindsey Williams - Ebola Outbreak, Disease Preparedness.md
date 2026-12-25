@@ -937,7 +937,7 @@ It's a matter of definition.
 All right, and well, definitions are important. I, you know, the word airborne is a very frightening word when it comes to a disease like Ebola. Now, rather than engage Lindsey again, I'm going to go ahead and break here at the bottom of the hour. This- some of this very difficult to digest, very indigestible, and I'm sorry that on my last night for about ten days or so, we've got to be hip deep in, but then again, every time I've ever gone on vacation, we always are. So I don't know why I'm surprised. More on the Ebola outbreak and Zaire in a moment. Lindsey Williams is my guest.
 
 [01:43:42] Art Bell:  
-The network is already getting flooded and so am I with- yes, you can get a copy of the program you're listening to right now, or have been listening to since eleven o'clock Pacific time.
+The network is already getting flooded and so am I with- yes, you can get a copy of the program you're listening to right now, or have been listening to since 11 o'clock Pacific time.
 
 In addition, because time is short and valuable, I need to get the information out on my bulletin board. I call it my bulletin board. It's not really, but we have any number, a growing number of absolutely incredible photographs, documents, things that relate to the program that I do and Dreamland on this bulletin board, photographs and such. It's open 24 hours a day. When you get down into the inside there, to the main menu, enter J space 11, and that will take you to where all of this stuff is located. There are so many goodies there I can't take the time, and it's free. You can get in at least once a day, absolutely free of charge. So please write the number down. It will continue to operate while I'm out gone on vacation.
 

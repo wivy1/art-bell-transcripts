@@ -68,7 +68,7 @@ Unless,
 Unless they've discovered some way to make it easier for VLF to penetrate. That's isn't that interesting.
 
 [00:25:47] Caller 1 (Jason):  
-It goes back to the whole radio frequency spectrum being odd as of late. I mean, I remember you playing a tape of the twenty-four second delay of a ham radio signal.
+It goes back to the whole radio frequency spectrum being odd as of late. I mean, I remember you playing a tape of the 24-second delay of a ham radio signal.
 
 [00:25:58] Art Bell:  
 Yes.

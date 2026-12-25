@@ -2562,7 +2562,7 @@ Okay, I hope you do, but I gotta go. Sorry, we've got a break, and I have to abi
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:04:40] Art Bell:  
-You know, I just took a photograph of what the studio looks like. We're in a seven minute break, right? And the North American screen is going berserk with Skype. I mean, there are calls behind calls behind calls, and the international's going. First-time caller is going. The I'm married to an alien line is going, and right now, overseas is where we're going. Hi, Ryan.
+You know, I just took a photograph of what the studio looks like. We're in a 7-minute break, right? And the North American screen is going berserk with Skype. I mean, there are calls behind calls behind calls, and the international's going. First-time caller is going. The I'm married to an alien line is going, and right now, overseas is where we're going. Hi, Ryan.
 
 [02:05:07] Caller 33 (Ryan):  
 Hey, how you doing, Art?

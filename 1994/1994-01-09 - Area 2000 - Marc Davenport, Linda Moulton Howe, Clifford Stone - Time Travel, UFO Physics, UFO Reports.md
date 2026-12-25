@@ -8,7 +8,7 @@
 This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near-death and after-death experiences. To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:33] Art Bell:  
-Good evening, everybody. Welcome to another Area 2000. Eight o'clock Sunday night. This is the time. I'm Art Bell. You're listening to a program dedicated to an examination of two major topics: UFOs and life after death. And we will consistently be doing that week after week.
+Good evening, everybody. Welcome to another Area 2000. 8 o'clock Sunday night. This is the time. I'm Art Bell. You're listening to a program dedicated to an examination of two major topics: UFOs and life after death. And we will consistently be doing that week after week.
 
 And as usual, we'll begin the program this morning. I guess I ought to tell you we've got a particularly interesting guest tonight. His name is Marc Davenport, and we're going to be getting to him right after our glimpse of yet another reality, which comes beaming all the way from Philadelphia, Pennsylvania, with Linda Moulton Howe. So let us not waste any time. Get right underway, Linda. Good evening.
 
@@ -573,7 +573,7 @@ Sure.
 Also, different dimensions, including our own future and our own past.
 
 [00:53:35] Art Bell:  
-All right, Marc. I've got to ask that you hold tight. So we've got a five minute break here at the top of the hour, and we'll be right back to you.
+All right, Marc. I've got to ask that you hold tight. So we've got a 5-minute break here at the top of the hour, and we'll be right back to you.
 
 [00:53:41] Marc Davenport:  
 Thank you.

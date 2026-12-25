@@ -313,7 +313,7 @@ Well, and how about you, Doctor?
 How about you? Would you like to stay alive?
 
 [00:53:12] Steven Greer:  
-Well, look, I take care of folks who are, you know, 15 year old kids who've been stabbed through the left ventricle of the heart because someone patted their girlfriend on the heinie. And and yes, there are risks attendant to this, but I think they're minimal. I do want to correct one
+Well, look, I take care of folks who are, you know, 15-year-old kids who've been stabbed through the left ventricle of the heart because someone patted their girlfriend on the heinie. And and yes, there are risks attendant to this, but I think they're minimal. I do want to correct one
 
 [00:53:29] Art Bell:  
 Thing that happened while I was in Washington. They can't be minimal, doctor. Not after what you told me.

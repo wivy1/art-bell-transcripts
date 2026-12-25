@@ -1682,7 +1682,7 @@ Wanna take a ride?
 Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:46:00] Art Bell:  
-Incidentally, I should remind you one more time: we have prefeeds going on now, right now, actually three hours before every live show. We have three hours of the previous evening show. So, notice to listeners and program directors and all of you out there: three hours of the previous night show before the beginning of the live show. So that means we actually begin at seven o'clock Pacific time. Check it out.
+Incidentally, I should remind you one more time: we have prefeeds going on now, right now, actually 3 hours before every live show. We have 3 hours of the previous evening show. So, notice to listeners and program directors and all of you out there: 3 hours of the previous night show before the beginning of the live show. So that means we actually begin at 7 o'clock Pacific time. Check it out.
 
 [01:46:29] Art Bell:  
 Once again, Ginny Porter and Diana Burney, welcome back, you two.

@@ -674,7 +674,7 @@ Hit by a car. Declared dead by the emergency medical people who came to see him.
 Huh.
 
 [00:54:25] Tess Gerritsen:  
-And he ended up in the hospital. I don't think he's actually awakened from his coma. But there's a here's a four year old boy who was brought to the hospital, found unconscious, declared dead, and began to breathe. And they he's now recovering. So it is case after case. There was one woman who was actually about she was lying on the table about to be embalmed, when she began to talk.
+And he ended up in the hospital. I don't think he's actually awakened from his coma. But there's a here's a 4-year-old boy who was brought to the hospital, found unconscious, declared dead, and began to breathe. And they he's now recovering. So it is case after case. There was one woman who was actually about she was lying on the table about to be embalmed, when she began to talk.
 
 [00:54:47] Art Bell:  
 Aye, aye, aye.

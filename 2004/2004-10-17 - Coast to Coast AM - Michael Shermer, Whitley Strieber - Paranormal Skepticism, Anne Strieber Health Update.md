@@ -362,7 +362,7 @@ Well, do you think the sunspot cycle of eleven years then is actually a cycle cr
 Not necessarily. There may be a sunspot cycle, and sunspots themselves may get aggravated and exaggerated by sinful activity on Earth.
 
 [00:34:41] Art Bell:  
-I don't know if I buy that one. Maybe I'd be the skeptic on that one. Sunspots are not completely predictable at the macro level, but you know, the fuller look at this, and we can precisely tell you how the sun is going to build and wane in actually 22 year cycles, and break it down to 11 year cycles, and be quite right. For any given day or week, we can be wrong, and there can be very large amount of activity suddenly, but over an 11 year cycle, it's completely and utterly predictable. Now, whether within that cycle, mankind in some way influences the action of sunspots, I don't know. That's pretty speculative. East of the Rockies, you're on the air.
+I don't know if I buy that one. Maybe I'd be the skeptic on that one. Sunspots are not completely predictable at the macro level, but you know, the fuller look at this, and we can precisely tell you how the sun is going to build and wane in actually 22-year cycles, and break it down to 11-year cycles, and be quite right. For any given day or week, we can be wrong, and there can be very large amount of activity suddenly, but over an 11-year cycle, it's completely and utterly predictable. Now, whether within that cycle, mankind in some way influences the action of sunspots, I don't know. That's pretty speculative. East of the Rockies, you're on the air.
 
 [00:35:27] Caller 9:  
 Yes, Art. I'd like to talk about the Yucca Mountain nuclear dump site proposed dump site.

@@ -1324,7 +1324,7 @@ I'm going to be there. I don't normally go to demonstrations. I'm going to go to
 Okay.
 
 [01:31:27] Richard C. Hoagland:  
-Now the second event is going to be that evening at the DoubleTree Hotel in the nice part of Pasadena, about a mile away from JPL, we're putting on a five hour intensive that evening, starting at about seven o'clock. And Ron Nicks, who is our geologist on the project, one of them, and Ken Johnston, who's been on your program many times, former NASA expert, test pilot, currently at Boeing, will join me, and we may have a couple of surprise guests. And our discussion for the evening is going to be pretty groundbreaking because we have been since our last program several weeks ago looking intensively at the Pathfinder imagery. We have had some major breakthroughs in this fifteen year quest to find out what the heck NASA is really up to.
+Now the second event is going to be that evening at the DoubleTree Hotel in the nice part of Pasadena, about a mile away from JPL, we're putting on a five hour intensive that evening, starting at about seven o'clock. And Ron Nicks, who is our geologist on the project, one of them, and Ken Johnston, who's been on your program many times, former NASA expert, test pilot, currently at Boeing, will join me, and we may have a couple of surprise guests. And our discussion for the evening is going to be pretty groundbreaking because we have been since our last program several weeks ago looking intensively at the Pathfinder imagery. We have had some major breakthroughs in this 15-year quest to find out what the heck NASA is really up to.
 
 [01:32:14] Art Bell:  
 And that'll be all presented.
@@ -2121,10 +2121,10 @@ I know. I understand that. But what he is admitting is that the video was fake. 
 Oh, I said some of the pictures have been altered. Okay, now but here's what I'm saying. When you say the video was fake, that's such a blank of statement.
 
 [02:28:23] James Collier:  
-Well, wait, and let me point this out because as I point out in the NASA video, in my tape, was it only a paper moon? This ninety minute tape we're here talking about. Ah, can I get that eight hundred number one more time? 1-800-888-9999 $23. You can get this tape and see what I'm talking about. I took all the NASA video and it's analyzed for you right there, all seven shots. And you can.
+Well, wait, and let me point this out because as I point out in the NASA video, in my tape, was it only a paper moon? This 90-minute tape we're here talking about. Ah, can I get that eight hundred number one more time? 1-800-888-9999 $23. You can get this tape and see what I'm talking about. I took all the NASA video and it's analyzed for you right there, all seven shots. And you can.
 
 [02:28:53] Richard C. Hoagland:  
-Problem, Jim, is you didn't do what I did when I put on the UN tape the thirty minute extension of the so called STS-48 UFO footage.
+Problem, Jim, is you didn't do what I did when I put on the UN tape the 30-minute extension of the so called STS-48 UFO footage.
 
 [02:29:01] James Collier:  
 Uh huh.

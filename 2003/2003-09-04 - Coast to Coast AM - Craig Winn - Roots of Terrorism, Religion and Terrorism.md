@@ -1352,7 +1352,7 @@ No, that's counterproductive. First, depending on the whether it's an alpha or b
 Without detection.
 
 [02:05:36] Craig Winn:  
-Without detection. So if you were to take those two ingredients and surround them both by aluminum and and lead, and rather than having the coffee can the normal coffee can thickness, you put it in in the size of a of a one gallon pail, but you know constructed of the right aluminum and and lead, there is no way it could be detected. None. We have zero way in the United States to detect it. And even if we did, there is no government agency that's going around every boat that enters America and every airplane that enters America, and in checking for these things. So
+Without detection. So if you were to take those two ingredients and surround them both by aluminum and and lead, and rather than having the coffee can the normal coffee can thickness, you put it in in the size of a of a 1-gallon pail, but you know constructed of the right aluminum and and lead, there is no way it could be detected. None. We have zero way in the United States to detect it. And even if we did, there is no government agency that's going around every boat that enters America and every airplane that enters America, and in checking for these things. So
 
 [02:06:09] Art Bell:  
 Why do you think it has not yet happened?

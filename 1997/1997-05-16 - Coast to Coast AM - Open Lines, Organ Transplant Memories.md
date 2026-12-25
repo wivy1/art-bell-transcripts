@@ -1842,7 +1842,7 @@ That's right. And so are my brothers. Always been a lifetime commercial fisherma
 Yes.
 
 [01:55:34] Caller 23 (Lee):  
-And you got sores on and things that happen, but I'm out of breath now because I was in the intensive care about three three or four weeks ago, and I just come back out. Nobody couldn't understand what was wrong with my breathing and everything. But if there's any way I told my son, we on the computer line here and everything. But he's my son's out there on his 10 inch telescope out there right now looking in the sky. And if there's any way that I could get in touch with you, so you could call me back, and maybe next week I could come on the line. I get settled down, something to talk, and I could tell you of what is jokers happened.
+And you got sores on and things that happen, but I'm out of breath now because I was in the intensive care about three three or four weeks ago, and I just come back out. Nobody couldn't understand what was wrong with my breathing and everything. But if there's any way I told my son, we on the computer line here and everything. But he's my son's out there on his 10-inch telescope out there right now looking in the sky. And if there's any way that I could get in touch with you, so you could call me back, and maybe next week I could come on the line. I get settled down, something to talk, and I could tell you of what is jokers happened.
 
 [01:56:15] Art Bell:  
 All right. What I would like you to do is, I have nobody here that can pick up the phone. I you know, it's like a one man band operation here. So

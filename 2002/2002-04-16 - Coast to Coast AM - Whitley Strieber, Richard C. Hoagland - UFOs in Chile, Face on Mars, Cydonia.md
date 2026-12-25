@@ -986,7 +986,7 @@ You now boom in.
 Yeah.
 
 [01:10:47] Richard C. Hoagland:  
-Better than when it was almost line of sight to their 50,000 watt tower.
+Better than when it was almost line of sight to their 50,000-watt tower.
 
 [01:10:51] Art Bell:  
 Yeah, I know that that radio is awesome. It is awesome. They build it specifically for a low noise floor for incredible amounts of gain and rejection. You know, something that almost all modern radios ignore. That's what that radio is. So yeah, thanks for the plug.

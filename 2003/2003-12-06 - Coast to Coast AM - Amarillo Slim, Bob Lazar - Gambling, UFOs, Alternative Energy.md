@@ -1097,7 +1097,7 @@ Oh, it was pretty widespread.
 Yeah,
 
 [01:19:14] Bob Lazar:  
-It went all over the place. You know, I had seen because they interrupt. Well, I don't know if they interrupted it, but it was in the middle of the five o'clock news. Oh yeah, a live broadcast, and I've seen that exact broadcast repeated on Japanese television and you know in Germany, so it made the world fast.
+It went all over the place. You know, I had seen because they interrupt. Well, I don't know if they interrupted it, but it was in the middle of the 5 o'clock news. Oh yeah, a live broadcast, and I've seen that exact broadcast repeated on Japanese television and you know in Germany, so it made the world fast.
 
 [01:19:36] Art Bell:  
 What was the nickname you used for that interview?

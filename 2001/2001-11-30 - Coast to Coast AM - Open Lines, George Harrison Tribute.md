@@ -934,7 +934,7 @@ Yes, you do a great job, Art. We listen to you practically every night, and I wa
 Oh, incredible report! Yes.
 
 [01:08:10] Caller 17:  
-Just a comment about David Blaine. Just to one thing, I noticed when I watched those programs during his levitation act that he always seems to back himself off from his audience, immediate audience. So he requires about like a ten foot clearance from the audience before he does his levitation.
+Just a comment about David Blaine. Just to one thing, I noticed when I watched those programs during his levitation act that he always seems to back himself off from his audience, immediate audience. So he requires about like a 10-foot clearance from the audience before he does his levitation.
 
 [01:08:26] Art Bell:  
 Yeah, but even so, 10 feet isn't much. You can clearly see if someone's standing on there. Look, here I am. I can stand on one toe. I can do that. Well, I get there. I'm on one toe. But I don't even look like I'm levitating. I look like I'm standing on one toe.

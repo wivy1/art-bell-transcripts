@@ -2057,7 +2057,7 @@ Yeah.
 I'll tell you something. I have something just really trivial to ask you. When I'm calling from Shreveport, Louisiana, and whenever we get your program, it's midnight Central Time.
 
 [02:52:04] Art Bell:  
-Uh huh. Well, that's when it begins because it begins at ten o'clock Pacific Time. So you're.
+Uh huh. Well, that's when it begins because it begins at 10 o'clock Pacific Time. So you're.
 
 [02:52:09] Caller 32:  
 That's what I was thinking. And the music that you use as your introductory, your first music.

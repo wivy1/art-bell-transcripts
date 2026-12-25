@@ -629,7 +629,7 @@ Well, that will burn. That will actually, at the beginning of the launch, the ro
 Holy smokes!
 
 [00:56:46] Brian Walker:  
-Then, probably at around the twenty mile mark, actually is where I will separate the main fuel tank.
+Then, probably at around the 20-mile mark, actually is where I will separate the main fuel tank.
 
 [00:56:52] Art Bell:  
 Now, how does that acceleration rate compare to that which, let's say, the shuttle people go through?

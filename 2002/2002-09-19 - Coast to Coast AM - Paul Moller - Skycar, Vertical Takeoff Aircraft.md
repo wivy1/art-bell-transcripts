@@ -926,7 +926,7 @@ Well, we have a we have people who are already invested in our company have in m
 Sure.
 
 [01:38:08] Paul Moller:  
-Well, we did that flight. It was a flight of one minute in a very controlled manner out of ground effect, and that was the demonstration we did. We typically don't fly very long because we don't use a very large amount of fuel on board because of the danger during these test flights. A one minute flight, hovering in conditions that sometimes were very windy, was quite an accomplishment for us, and that started the ball rolling and allowed us to raise a good deal of capital from these options that have to be exercised.
+Well, we did that flight. It was a flight of one minute in a very controlled manner out of ground effect, and that was the demonstration we did. We typically don't fly very long because we don't use a very large amount of fuel on board because of the danger during these test flights. A 1-minute flight, hovering in conditions that sometimes were very windy, was quite an accomplishment for us, and that started the ball rolling and allowed us to raise a good deal of capital from these options that have to be exercised.
 
 [01:38:37] Art Bell:  
 Well, exactly. What did you do? I mean, you say you spent one minute hovering.
@@ -1700,7 +1700,7 @@ Listening to KNY-
 KNYE 95.1. Thank you.
 
 [02:39:37] Caller 14 (Gordon):  
-Yeah, I had a question for Mr. Moller. The videos on his site of his test flights, show the engine nacelles mounted at a 45 degree angle, and I was wondering why that is, because I understood it was going to be vectored and not the nacelles turning.
+Yeah, I had a question for Mr. Moller. The videos on his site of his test flights, show the engine nacelles mounted at a 45-degree angle, and I was wondering why that is, because I understood it was going to be vectored and not the nacelles turning.
 
 [02:39:59] Paul Moller:  
 Well, it is vectored and they turn. It's a combination, and there's a number of reasons we added the partial rotation. One was that we found that when the vehicles were horizontal near the ground, it tended to suck up a lot of debris, and so we found that the safest thing to do is rotate them partially, but they still the flow is still deflected in the exit by a series of vanes that are part of our patent.

@@ -32,7 +32,7 @@ And in those 6 minutes from entry, when the heat shield of this little lander hi
 Oh yeah.
 
 [00:04:49] Richard C. Hoagland:  
-And there's a 400 pound rover sitting inside those airbags, which are now being retracted even as we speak. And there's a whole automatic sequence which is going to go on in another few minutes. In about 15 minutes, Mars Odyssey, remember our old little Mars Odyssey orbiting Mars, will fly over the Spirit rover landing site.
+And there's a 400-pound rover sitting inside those airbags, which are now being retracted even as we speak. And there's a whole automatic sequence which is going to go on in another few minutes. In about 15 minutes, Mars Odyssey, remember our old little Mars Odyssey orbiting Mars, will fly over the Spirit rover landing site.
 
 [00:05:11] Art Bell:  
 Right.
@@ -1271,7 +1271,7 @@ Yeah, it's pretty frightening because you know the nine one one operators. One o
 Yeah,
 
 [00:58:16] Leland Gregory:  
-You've got people that call. I had a 14 year old boy call. He was complaining that there was stuff coming out of his stomach. So they sent paramedics out with a anti evisceration uniforms with the you know the face shields and the gloves and all that.
+You've got people that call. I had a 14-year-old boy call. He was complaining that there was stuff coming out of his stomach. So they sent paramedics out with a anti evisceration uniforms with the you know the face shields and the gloves and all that.
 
 [00:58:29] Art Bell:  
 They thought his guts were. Yeah,
@@ -2489,7 +2489,7 @@ Okay. The next one is
 Number twelve, right?
 
 [01:46:36] Leland Gregory:  
-Number twelve. I don't really know how to explain this one, other than it's an actual emergency. It's not life or death. It's kind of thumb or thumb and pain emergency, but it kind of goes back to a question I've always had: Why would anyone want to have as a pet a five foot python?
+Number twelve. I don't really know how to explain this one, other than it's an actual emergency. It's not life or death. It's kind of thumb or thumb and pain emergency, but it kind of goes back to a question I've always had: Why would anyone want to have as a pet a 5-foot python?
 
 [01:46:58] Art Bell:  
 Oh.
@@ -3877,7 +3877,7 @@ Hopefully, if someone's got anything for me, I would be glad to take it. Just go
 What would happen? What makes you decide suddenly, for example, to oh, the workplace would be good. I mean, what brings that on?
 
 [02:31:05] Leland Gregory:  
-You know, it's just kind of I get most of my best ideas while I'm sitting in the bathtub, and so that was just one of them. I thought, you know, which is actually a little bit alien to me since I work at home. You know, I don't have a boss other than you know myself and my six year old son. But I do. I thought you know that would be an interesting thing.
+You know, it's just kind of I get most of my best ideas while I'm sitting in the bathtub, and so that was just one of them. I thought, you know, which is actually a little bit alien to me since I work at home. You know, I don't have a boss other than you know myself and my 6-year-old son. But I do. I thought you know that would be an interesting thing.
 
 [02:31:26] Art Bell:  
 I know I do some of my best thinking in the shower.

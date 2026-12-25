@@ -252,7 +252,7 @@ I have in front of me something entitled "Y2K: What Can You Do, or What To Do" f
 I think that's a true key. I think my own approach to it is not only in response to Y2K, but the implications for the you know the human community in general is that it is not a bad thing to necessarily have this type of preparedness for several reasons. One, there have been a number of different disasters that have hit already, which I saw as sort of fulfillment of the Cayce prophecy, such as the '89 quake in San Francisco, the heavy quakes that had occurred in Los Angeles, and even such things as El Niño bringing in you know mudslides, et cetera, et cetera. All of which can cripple any one of the different communities.
 
 [00:53:36] Art Bell:  
-Kevin, you mentioned global warming. There was a story airing on CNN over the weekend about Greenland, and they've been doing about a ten year study on Greenland, and they are scared to death. The ice is retreating in Greenland at a frightening rate. They have just determined they checked it about 10 years ago, and then the year after that, and there was a little bit of a decrease, but then they just now checked it again, and the retreat of the ice in Greenland is frightening.
+Kevin, you mentioned global warming. There was a story airing on CNN over the weekend about Greenland, and they've been doing about a 10-year study on Greenland, and they are scared to death. The ice is retreating in Greenland at a frightening rate. They have just determined they checked it about 10 years ago, and then the year after that, and there was a little bit of a decrease, but then they just now checked it again, and the retreat of the ice in Greenland is frightening.
 
 [00:54:05] Kevin Ryerson:  
 It is because this, in particular, goes into the Edgar Cayce prophecies, and even where things that Carl Sagan had expressed concerned about. So every now and then, some of these two camps can come together and form a consensus.
@@ -1298,7 +1298,7 @@ In Tucson, Arizona.
 Okay.
 
 [02:16:31] Caller 12:  
-The Holy Spirit in me bows to the Holy Spirit in thee. I wish just as a precept here, at the twenty year level of my engineering career, I went out and lived in seclusion in the desert for seven years. In between, I did go to India and spend two turns of five months deep deep into the Himalayas at the nineteen to twenty two thousand foot level with illumined masters up around Simla. And additionally, I have been around the world many times. I spent nine years in the Air Force flying. I've been around the world many times, and so some of these other tours during that seven-year period, where I spent with deep spiritual, mystical teachers in all of major world religions, gave me even deeper insights to many things.
+The Holy Spirit in me bows to the Holy Spirit in thee. I wish just as a precept here, at the 20-year level of my engineering career, I went out and lived in seclusion in the desert for seven years. In between, I did go to India and spend two turns of five months deep deep into the Himalayas at the nineteen to twenty two thousand foot level with illumined masters up around Simla. And additionally, I have been around the world many times. I spent nine years in the Air Force flying. I've been around the world many times, and so some of these other tours during that seven-year period, where I spent with deep spiritual, mystical teachers in all of major world religions, gave me even deeper insights to many things.
 
 [02:17:26] Art Bell:  
 Based on all that, do you have a question?

@@ -743,7 +743,7 @@ Well, I have a church. I have an organization that I'm the head of. I've got a f
 Ah, that's a good answer. That's a good answer. And uh, in other words, they were offering what, a one way trip? Or.
 
 [00:58:29] Frank E. Stranges:  
-They were offering a 10 year period for me in space but I wasn't prepared to take that, right.
+They were offering a 10-year period for me in space but I wasn't prepared to take that, right.
 
 [00:58:42] Art Bell:  
 Uh, you sound uh, sane to me.
@@ -914,7 +914,7 @@ Dr. Stranges, are you still in contact with this being from Venus?
 Yes I am.
 
 [01:08:22] Caller 3 (Rick):  
-You had mentioned earlier in the program that you had an opportunity to take a ride with him over a 10 year period of time and you declined. Is that correct?
+You had mentioned earlier in the program that you had an opportunity to take a ride with him over a 10-year period of time and you declined. Is that correct?
 
 [01:08:39] Frank E. Stranges:  
 Uh, no, the question was that I ever accept an out of Earth experience with him away from this planet.
@@ -962,7 +962,7 @@ Apply for this position, I assume.
 Why not? Other people have.
 
 [01:10:16] Art Bell:  
-I'm curious, sir. Why would you want to go for a ten year period.
+I'm curious, sir. Why would you want to go for a 10-year period.
 
 [01:10:24] Caller 3 (Rick):  
 I've been, since I was a kid, I used to take my flashlight out in the middle of the night and shine the light up to the stars to want a being to come down and talk to me. I've been interested in this for the last 20 to 25 years. I'm 30 years old and it is something that I would do. I'm not married. I have no earthly ties, if you will.
@@ -1283,7 +1283,7 @@ No?
 I'm sorry I didn't.
 
 [01:23:36] Art Bell:  
-Uh. Well, I'll tell you, uh, try and catch him. He will, he'll begin the show at eleven o'clock Pacific Time. They'll do a repeat. And, uh.
+Uh. Well, I'll tell you, uh, try and catch him. He will, he'll begin the show at 11 o'clock Pacific Time. They'll do a repeat. And, uh.
 
 [01:23:51] Frank E. Stranges:  
 What night?

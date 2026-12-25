@@ -1963,7 +1963,7 @@ The only testing I'm aware of has taken place in cooperation with White Sands an
 Well, if we had an effective ICBM defense, courtesy of HAARP, then why do we need to continue trying to perfect anti-ballistic missiles?
 
 [02:07:38] Guy Cramer:  
-Because if a there's a new missile that the Russians have designed that basically goes up and makes a ninety degree turn and flies in under the ionosphere, it's a ballistic missile, but it doesn't actually go ballistic. It doesn't go outside the ionosphere and back in again.
+Because if a there's a new missile that the Russians have designed that basically goes up and makes a 90-degree turn and flies in under the ionosphere, it's a ballistic missile, but it doesn't actually go ballistic. It doesn't go outside the ionosphere and back in again.
 
 [02:07:55] Art Bell:  
 Oh, really?

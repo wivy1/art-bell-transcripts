@@ -362,7 +362,7 @@ Yes.
 And I went to India, and I made the rounds of the gurus and the gachas, and I didn't find what I was looking for. But when I went to South America to the jungles down there, I discovered that LSD was only the tip of the psychedelic iceberg, and what I had taken to be modern science and modern chemistry was actually a tradition of shamanism and religious use of psychedelic plants that was thousands and thousands of years old. And that fascinated me because I actually it worked for me. Most people who seek the mystery with
 
 [00:40:21] Art Bell:  
-Listen. Let us pick this up after the top of the hour. Now listen to me carefully. You've got about a ten minute break here, at least, and you're not going to hear anything. Don't let it bother you. Just put the phone down, grab a cup of coffee or something or another, and we'll be back to you, okay?
+Listen. Let us pick this up after the top of the hour. Now listen to me carefully. You've got about a 10-minute break here, at least, and you're not going to hear anything. Don't let it bother you. Just put the phone down, grab a cup of coffee or something or another, and we'll be back to you, okay?
 
 [00:40:36] Terence McKenna:  
 All right.

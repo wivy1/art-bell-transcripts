@@ -737,7 +737,7 @@ Oh, you're 77, Wayne, aren't you?
 Sure.
 
 [01:12:26] Art Bell:  
-You're out your mind. I once climbed a 300 foot tower, Wayne, and I went out on a horizontal beam to a station master antenna at the 300 foot level on a 3,000 foot mountain, and I will never, ever, ever, ever do that again. Ever, and you would do that at seventy-seven years old.
+You're out your mind. I once climbed a 300-foot tower, Wayne, and I went out on a horizontal beam to a station master antenna at the 300-foot level on a 3,000-foot mountain, and I will never, ever, ever, ever do that again. Ever, and you would do that at seventy-seven years old.
 
 [01:12:51] Wayne Green:  
 Oh, sure. I've had hundred foot towers, many of them, and I have no problem going up there and working on the top of them.

@@ -1409,7 +1409,7 @@ Well, let's see. This is jurisdictional borders to worry about. But if I can get
 Yeah. Well, all right then. Don't you think that let's say when you get your rocket done and you put it on some kind of trailer and haul it down to Nevada? Now, that's going to provoke right away some interest as people see this giant rocket passing them on the highway, or as they pass it, more likely I suppose. But to be hauling a rocket down the road, how are you going to do that?
 
 [01:49:36] Brian Walker:  
-Well, right now, for instance, my test rocket is on a 16 foot trailer, and it looks- I mean, you know- it looks. It has a very- I don't want to use the word menacing, but I mean it's a big, long, gray.
+Well, right now, for instance, my test rocket is on a 16-foot trailer, and it looks- I mean, you know- it looks. It has a very- I don't want to use the word menacing, but I mean it's a big, long, gray.
 
 [01:49:50] Art Bell:  
 Well, see, that's my point. Yeah. See, people since 9/11, when they see this rocket going down the road, they're probably going to imagine all kinds of things.
@@ -2030,7 +2030,7 @@ Well, if it depends how quickly after it left the launch tower. It would depend 
 But that certainly is a that's a potential right. In other words, if you didn't act at the right moment.
 
 [02:20:26] Brian Walker:  
-Yes, and there again, that's one of the reasons why the one thing I can do to ensure my survivability is the tall is having a tall launch tower. For instance, if I had a 400 foot tower, and I accelerated at 4 Gs, I would come off that tower with enough momentum to carry me to 1,600 additional feet. So from a 400 foot tower.
+Yes, and there again, that's one of the reasons why the one thing I can do to ensure my survivability is the tall is having a tall launch tower. For instance, if I had a 400-foot tower, and I accelerated at 4 Gs, I would come off that tower with enough momentum to carry me to 1,600 additional feet. So from a 400-foot tower.
 
 [02:20:49] Art Bell:  
 Yeah, that's a big safety margin.

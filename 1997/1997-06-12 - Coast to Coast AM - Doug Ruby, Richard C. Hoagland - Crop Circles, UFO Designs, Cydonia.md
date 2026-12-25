@@ -43,7 +43,7 @@ The bigger airplanes, 727s on up.
 727s and up. All right, that'll do. Okay, so your background. When did you become? I mean, here you've been flying for what twenty five, thirty years?
 
 [00:10:55] Doug Ruby:  
-Sure. Yeah, I started out knowing I wanted to fly when I was a kid. Ended up having to go to college. Didn't want to go straight in the military, but they didn't have that program at that time. So got my four year degree, then went in the Air Force. Was immediately packed off to Southeast Asia. Spent 18 months over there, or came on back, got out after five years of duty, went in the airlines, been here ever since.
+Sure. Yeah, I started out knowing I wanted to fly when I was a kid. Ended up having to go to college. Didn't want to go straight in the military, but they didn't have that program at that time. So got my 4-year degree, then went in the Air Force. Was immediately packed off to Southeast Asia. Spent 18 months over there, or came on back, got out after five years of duty, went in the airlines, been here ever since.
 
 [00:11:25] Art Bell:  
 Huh. Okay. Okay. So you've been a pilot all this time.

@@ -1412,7 +1412,7 @@ Well, the scrolls we've written about the scrolls extensively in past books, and
 How? I mean, obviously, you're on this talk program, but this is not going to imprint the message around the world. What's it going to take to do that? I mean, to accomplish what you hope for this?
 
 [02:06:29] Gregg Braden:  
-Well, the book right now, the book has been out only a year, and my experience are new ideas. It takes a year or so to really, really grab hold. The book now is in 15 different languages. We just two weeks ago completed a 90 minute documentary broadcast that it'll be shown for broadcast on science stations and things like that. That will really, I think, in a very lay person format,
+Well, the book right now, the book has been out only a year, and my experience are new ideas. It takes a year or so to really, really grab hold. The book now is in 15 different languages. We just two weeks ago completed a 90-minute documentary broadcast that it'll be shown for broadcast on science stations and things like that. That will really, I think, in a very lay person format,
 
 [02:06:58] Art Bell:  
 Good

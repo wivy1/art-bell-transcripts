@@ -221,7 +221,7 @@ I'm not surprised. I'm telling you, and I'm going to say it again and again and 
 No, I haven't felt anything, and I haven't felt a good earthquake since '89. But I'll tell you, we're due here. I know we are, and we're right on the coast. So,
 
 [00:35:05] Art Bell:  
-I, you know, when I first moved to the area where I am now, which is fairly near Death Valley, I thought it was a geologically stable place. But as we discovered, there was a 7.3 earthquake out here in the desert. I don't know, two three years ago, and it scared the you know what out of us. I mean, we were rocking and rolling. It was coming in like the ocean, like one ocean wave crashing after another. It was really bad here, and I thought about that 3,000 foot steel tower above me, and I thought, "Don't come down here, baby."
+I, you know, when I first moved to the area where I am now, which is fairly near Death Valley, I thought it was a geologically stable place. But as we discovered, there was a 7.3 earthquake out here in the desert. I don't know, two three years ago, and it scared the you know what out of us. I mean, we were rocking and rolling. It was coming in like the ocean, like one ocean wave crashing after another. It was really bad here, and I thought about that 3,000-foot steel tower above me, and I thought, "Don't come down here, baby."
 
 [00:35:45] Caller 2 (Heather):  
 Yeah, you think you have back pain now, huh?

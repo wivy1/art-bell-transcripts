@@ -485,7 +485,7 @@ Okay. Well, I've always wondered about that. I always thought that a good questi
 Well, I didn't see that report. I'd love to know what news program because they have several news programs.
 
 [00:49:04] Art Bell:  
-It was on the nine o'clock regular CNN news.
+It was on the 9 o'clock regular CNN news.
 
 [00:49:07] Richard C. Hoagland:  
 This was in the morning. Evening.

@@ -1772,7 +1772,7 @@ And remember all the thousands of wires going to every point of the pentagon sha
 Right.
 
 [01:55:10] David Adair:  
-All right. Those are wires that cause the initial blast. That has to be. That was why they had such a hard time with it. Had a 360 degree pattern blast simultaneously blowing the particles into each other.
+All right. Those are wires that cause the initial blast. That has to be. That was why they had such a hard time with it. Had a 360-degree pattern blast simultaneously blowing the particles into each other.
 
 [01:55:20] Art Bell:  
 Correct. Yes.
@@ -3389,7 +3389,7 @@ That will be in L.A.
 Well, L.A. is a big place. Do you have it right here?
 
 [03:18:12] David Adair:  
-Yeah, hold on, California Mart. And I'll be talking at eleven o'clock. Excuse me, on Sunday, which is the 23rd.
+Yeah, hold on, California Mart. And I'll be talking at 11 o'clock. Excuse me, on Sunday, which is the 23rd.
 
 [03:18:22] Caller 24 (Gabriel):  
 Great.

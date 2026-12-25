@@ -1319,7 +1319,7 @@ And so as I watched it, and I'm looking at it, another one of those freedoms, an
 Okay.
 
 [01:36:03] Dannion Brinkley:  
-And then I began to feel every feeling that I had ever felt. I mean, every emotion, every feeling, and little things. And then it would build itself into a psychology or a pattern of my behavior. Then all of a sudden, I had a 360 degree panoramic life review, holographic, from the day I was born to the day I died. I did not know I was dead and had never put that into play through all this experience until I saw the lightning strike, which was the last part of the panoramic life review.
+And then I began to feel every feeling that I had ever felt. I mean, every emotion, every feeling, and little things. And then it would build itself into a psychology or a pattern of my behavior. Then all of a sudden, I had a 360-degree panoramic life review, holographic, from the day I was born to the day I died. I did not know I was dead and had never put that into play through all this experience until I saw the lightning strike, which was the last part of the panoramic life review.
 
 [01:36:37] Art Bell:  
 So you went all the way through your whole life. I remember you telling me that, and you just said it again that you felt everything, every emotion that you imprinted on others came back, and you.

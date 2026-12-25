@@ -1853,7 +1853,7 @@ It is. I'm looking at Figure 3. Jumping. That's it.
 Jump down now to Figure Number 3.
 
 [01:32:52] Art Bell:  
-Yeah. Okay. And we're looking at a 180 degree difference from a planetary point of view, correct?
+Yeah. Okay. And we're looking at a 180-degree difference from a planetary point of view, correct?
 
 [01:33:00] Richard C. Hoagland:  
 That's right. You've got a cluster, a big cluster of stains in one place on Mars, and then if you looked at Mars as a globe, and we'll get to that in a moment, 180 degrees away on the other side of the planet, where the rest of the stains are.

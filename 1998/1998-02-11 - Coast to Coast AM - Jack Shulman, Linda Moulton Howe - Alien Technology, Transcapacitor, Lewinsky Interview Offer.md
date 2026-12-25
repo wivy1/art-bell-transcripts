@@ -107,7 +107,7 @@ I tried. I wire everything in the house, so I know how it works. And nothing. No
 Yeah, you know, I'm the same way. I've got my entire house wired, and I'm the only one who knows where all the wires are. It's.
 
 [00:24:51] Caller 2:  
-I program everything, the clocks, the whole place, you know, and I have two rabbits, two older, they're six year old rabbits.
+I program everything, the clocks, the whole place, you know, and I have two rabbits, two older, they're 6-year-old rabbits.
 
 [00:25:00] Art Bell:  
 You have rabbits?

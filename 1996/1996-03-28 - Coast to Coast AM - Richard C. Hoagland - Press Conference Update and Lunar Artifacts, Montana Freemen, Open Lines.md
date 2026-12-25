@@ -130,7 +130,7 @@ Let me tell you what they did last week. And I have not heard any of this becaus
 Sure,
 
 [00:10:08] Richard C. Hoagland:  
-Which is why we're calling this now the Enterprise Mission. You know, we don't drop below light speed until we get back to the moon. We have not heard or seen really any of the press. I've just been hearing reports, people secondhand, thirdhand. I did see the post piece in the Washington Post, which is incredibly libelous, but I had not seen or heard anything else much. And so when I heard secondhand that NPR had assigned a comedian to cover our press conference, I really was rather disappointed because I think a lot of NPR. Apparently, this 90 second piece that ran last week, a week ago, last week tonight.
+Which is why we're calling this now the Enterprise Mission. You know, we don't drop below light speed until we get back to the moon. We have not heard or seen really any of the press. I've just been hearing reports, people secondhand, thirdhand. I did see the post piece in the Washington Post, which is incredibly libelous, but I had not seen or heard anything else much. And so when I heard secondhand that NPR had assigned a comedian to cover our press conference, I really was rather disappointed because I think a lot of NPR. Apparently, this 90-second piece that ran last week, a week ago, last week tonight.
 
 [00:10:48] Art Bell:  
 I had a number of reports of it, so I.

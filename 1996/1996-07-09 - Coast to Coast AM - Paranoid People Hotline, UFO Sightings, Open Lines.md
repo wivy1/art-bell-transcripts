@@ -961,7 +961,7 @@ How do you find out about it?
 I couldn't point you in any direction particularly, but I can just tell you it is being done.
 
 [00:57:54] Caller 13 (Ann):  
-Wow, I'd be very interested. I'm a 66 year old grandmother, and
+Wow, I'd be very interested. I'm a 66-year-old grandmother, and
 
 [00:57:59] Art Bell:  
 So you could use a couple of magnets strapped to your ankles, huh?

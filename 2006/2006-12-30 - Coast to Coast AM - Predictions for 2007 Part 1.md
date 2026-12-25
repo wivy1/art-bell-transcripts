@@ -184,7 +184,7 @@ No, no, no, no, no, no, no. Where did you get that idea?
 I don't know. I just, I just heard on the radio. I mean, on TV. When millions of Mexicans come over here and they have kids in this country, that automatically becomes citizens Somehow.
 
 [00:27:13] Art Bell:  
-Oh, that is true. That that certainly is true. But they immigrate not legally. Now that's something else altogether. My wife is a legal immigrant. There's a big difference. Now to become a citizen, that's about a five year project.
+Oh, that is true. That that certainly is true. But they immigrate not legally. Now that's something else altogether. My wife is a legal immigrant. There's a big difference. Now to become a citizen, that's about a 5-year project.
 
 [00:27:29] Caller 6 (David):  
 Yeah, that's unfortunate. Actually, the way it's going right now, we're really making a big big mistake because we have a country by the millions coming into our country, and they don't even know what this country is about. Just as a joke, with me and my friend, we went out with a picture, color photograph of President George W. Bush, and we found some Mexicans that actually spoke English, and we showed a picture, and out of fifty, we couldn't find one Mexican who knew who that person was. It was a picture of the President of the United States, and we said next time we're going to videotape it and we're going to send it into a TV show. It's hilarious, but
@@ -475,7 +475,7 @@ But that's leading up to. You know, you can you can say the war because the war 
 Sure.
 
 [00:49:47] Caller 13 (Tim):  
-Because I'm a real psychic, and so when you go, when you lead up, you look at probabilities, and you say it leads up to things. No, we don't want we don't want that. We want true visions, ones that I've done over. I've done hundreds of them. I mean, I met a guy who shook his hand, and I said, "Do you have a 21 year old son?" And he says, "Yes." I said, "He's going to die today." I don't just see good ones; I see bad ones.
+Because I'm a real psychic, and so when you go, when you lead up, you look at probabilities, and you say it leads up to things. No, we don't want we don't want that. We want true visions, ones that I've done over. I've done hundreds of them. I mean, I met a guy who shook his hand, and I said, "Do you have a 21-year-old son?" And he says, "Yes." I said, "He's going to die today." I don't just see good ones; I see bad ones.
 
 [00:50:10] Art Bell:  
 God.
@@ -1016,7 +1016,7 @@ Well, that's just what that's something they're going to announce. It's a potent
 Well, I think I think you're right. I think you're right. I think that DARPA has hold of this because they have recognized it has strategic value. So you could be exactly right.
 
 [01:26:12] Caller 25 (Jason):  
-But against say a two mile comet or asteroid something big not just regular missile defense or knocking out an aircraft or anything of that nature.
+But against say a 2-mile comet or asteroid something big not just regular missile defense or knocking out an aircraft or anything of that nature.
 
 [01:26:23] Art Bell:  
 I hear you. Okay, buddy. Recorded as prediction number twenty five.

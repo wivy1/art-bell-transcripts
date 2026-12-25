@@ -229,7 +229,7 @@ Seem to matter who goes in. Where does it affect me?
 It depends on a lot of things, but as a general rule, I don't disagree with you. There is not going to be a great effect, frankly, one way or the other. I'm trying to be honest here.
 
 [00:33:34] Caller 7:  
-Yeah, I understand. I said I've just said I'm a 30 year old man. I've just recently been getting into listening to the politics of who's doing what, and I said more more than likely to me, it seems it's on both sides. It's just bashing each other. It doesn't seem to affect who's doing what or how they're doing. It's just bashing each other down.
+Yeah, I understand. I said I've just said I'm a 30-year-old man. I've just recently been getting into listening to the politics of who's doing what, and I said more more than likely to me, it seems it's on both sides. It's just bashing each other. It doesn't seem to affect who's doing what or how they're doing. It's just bashing each other down.
 
 [00:33:55] Art Bell:  
 Yeah, there's a lot of that. In other words, you're waking up to the reality of politics.

@@ -1540,7 +1540,7 @@ Well, good. our driver is on top of the boat and it's kind of like dark, and he'
 Right. Right.
 
 [02:32:39] Caller 26 (James):  
-And you have to watch very quickly because it's just a red streak behind his head, and it's coming down about like a thirty degree angle. what I did was I was watching it and it was a VHS tape, and when I was taping it, I noticed it and I said, "What the heck is that?" You know. So I rewound it and I hit the pause button, pause day button,
+And you have to watch very quickly because it's just a red streak behind his head, and it's coming down about like a 30-degree angle. what I did was I was watching it and it was a VHS tape, and when I was taping it, I noticed it and I said, "What the heck is that?" You know. So I rewound it and I hit the pause button, pause day button,
 
 [02:33:03] Art Bell:  
 Right,

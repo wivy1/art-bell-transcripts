@@ -932,7 +932,7 @@ Right.
 What brought these on? Tell us what you will of the first two first.
 
 [01:08:53] Robert Cougar:  
-Okay, like you say that they've happened within 13 years. It seems a cycle in 13 year periods, at least for this. And the other interesting part was when we discovered the Inanna myth that was also 13 years from the 1987 event, which was the hellish experience.
+Okay, like you say that they've happened within 13 years. It seems a cycle in 13-year periods, at least for this. And the other interesting part was when we discovered the Inanna myth that was also 13 years from the 1987 event, which was the hellish experience.
 
 [01:09:12] Art Bell:  
 Right. What NDEs mean exactly? That they're near death. What put you in a position where you had these?
@@ -1675,7 +1675,7 @@ Yeah, I've got a couple of quick questions about your your interview past hour.
 Yes,
 
 [02:24:07] Caller 2 (Michael):  
-I hope you can answer these. Kind of remind me. He did. He said there was a 13 year cycle. Is it 13 years between each near death experience?
+I hope you can answer these. Kind of remind me. He did. He said there was a 13-year cycle. Is it 13 years between each near death experience?
 
 [02:24:16] Art Bell:  
 That's correct. Yes.

@@ -1215,7 +1215,7 @@ Hey, good morning, Art Bell, Chuck, Mike, Federal Way, Washington, listening to 
 You bet.
 
 [01:29:38] Caller 18 (Chuck):  
-Hey, I've got a question for you about Vidian. First, I know you're on a seven second delay on the radio. But what about Vidian? Is that live? Is when you talk? Is are we hearing something different on the radio than what we're going to see your mouth doing on Vidian?
+Hey, I've got a question for you about Vidian. First, I know you're on a 7-second delay on the radio. But what about Vidian? Is that live? Is when you talk? Is are we hearing something different on the radio than what we're going to see your mouth doing on Vidian?
 
 [01:29:50] Art Bell:  
 Well, I'll put it to you this way. Vidian is not censored. In other words, Vidian, I'm feeding the audio to Vidian prior to the censor button. So if I have to push the button, and you happen to be online on Vidian, you're going to hear the whole thing.

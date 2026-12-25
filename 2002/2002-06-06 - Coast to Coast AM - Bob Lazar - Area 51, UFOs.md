@@ -1739,7 +1739,7 @@ In other words, you felt a repelling force, as in, like a wall. I mean, you just
 Yeah, I could push. Starting from probably about a foot away, I could begin to feel something, and as I got closer, it got more intense. And probably at two to three inches, it was impossible to make contact with it. And you could push on the top; your hands would slide to the bottom. It was a very intense field, and you had a golf ball there, and we even, you know, even something moving at high speed, could not penetrate the field. This was the basic gravity wave that the system produced.
 
 [01:34:43] Art Bell:  
-Did you determine it to be a 360 degree field?
+Did you determine it to be a 360-degree field?
 
 [01:34:47] Bob Lazar:  
 No, it wasn't.

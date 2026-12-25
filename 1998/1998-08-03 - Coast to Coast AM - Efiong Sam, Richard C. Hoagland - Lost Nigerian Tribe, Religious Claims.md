@@ -485,7 +485,7 @@ Yes.
 Just like the first time Christ came to the world, you know, he was a Jew.
 
 [00:56:26] Art Bell:  
-Well, I guess when I'm asking this, what I mean is, does he look like an 80 year old man?
+Well, I guess when I'm asking this, what I mean is, does he look like an 80-year-old man?
 
 [00:56:33] Efiong Sam:  
 Not much. No.
@@ -1703,7 +1703,7 @@ From Nigeria, you had Richard C. Hoagland.
 Yes.
 
 [02:16:13] Caller 12:  
-Every Saturday at seven o'clock on Cox Cable Channel 22 in Omaha.
+Every Saturday at 7 o'clock on Cox Cable Channel 22 in Omaha.
 
 [02:16:19] Art Bell:  
 Yes.

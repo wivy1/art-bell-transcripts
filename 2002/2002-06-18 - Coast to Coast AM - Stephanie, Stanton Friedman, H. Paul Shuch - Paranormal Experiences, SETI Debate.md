@@ -1377,7 +1377,7 @@ But only ten were named, and they're one of them. And I'll be there on the weeke
 Doctor, doctor, are you going to be going down to celebrate with Stan?
 
 [01:29:38] H. Paul Shuch:  
-No, unfortunately not. I'm going to be at Green Bank, West Virginia, at the National Radio Astronomy Observatory, where I have my one week a year of telescope time on the forty foot dish.
+No, unfortunately not. I'm going to be at Green Bank, West Virginia, at the National Radio Astronomy Observatory, where I have my one week a year of telescope time on the 40-foot dish.
 
 [01:29:47] Art Bell:  
 Well darn.

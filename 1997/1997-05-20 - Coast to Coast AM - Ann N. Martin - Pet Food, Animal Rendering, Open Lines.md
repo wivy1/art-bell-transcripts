@@ -1879,7 +1879,7 @@ All the stations, you mean?
 Right. You know.
 
 [01:59:53] Art Bell:  
-Well, we're already getting pretty much of an indication that the majority of the stations are going to be following us to the earlier hour. Now, not all of them will. Not all of them will. However, in cases where they don't, the break point is going to be three o'clock. In other words, it's still going to be a five-hour show. So here in the Pacific time zone, if you miss the first part of it, you're going to begin catching up at three a.m. because they're going to go into replay at three.
+Well, we're already getting pretty much of an indication that the majority of the stations are going to be following us to the earlier hour. Now, not all of them will. Not all of them will. However, in cases where they don't, the break point is going to be 3 o'clock. In other words, it's still going to be a five-hour show. So here in the Pacific time zone, if you miss the first part of it, you're going to begin catching up at three a.m. because they're going to go into replay at three.
 
 [02:00:22] Caller 18 (Alex):  
 I see. Okay.

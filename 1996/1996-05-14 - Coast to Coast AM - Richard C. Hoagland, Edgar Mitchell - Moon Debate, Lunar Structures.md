@@ -176,7 +176,7 @@ All right, gentlemen, I've got a break in here. We've got a break at the bottom 
 Okay, go ahead, Dick.
 
 [00:17:59] Richard C. Hoagland:  
-While you were in the middle of of responding to what I was laying out as the model that we can explain what we think we're seeing in these pictures, and you said something about should this not be in every picture? And we have we have dozens and dozens of pictures from Apollo 14 that we've been able to compare now against the current versions at NSSDC, which is the National Space Science Data Center outside Washington, and we were in Houston the other day at the Lunar Planetary Institute, and we have begun to look at versions of the images in in that database. And I can say that some of the same things that we are seeing in Ken Johnston's 30 year old frames, we are seeing on the modern version of the same frame, particularly 9301. And when I put out numbers, these are actual NASA official frame numbers in the archive, not the NASA headquarters numbers, but the Johnson numbers out of out of Johnson Space Center.
+While you were in the middle of of responding to what I was laying out as the model that we can explain what we think we're seeing in these pictures, and you said something about should this not be in every picture? And we have we have dozens and dozens of pictures from Apollo 14 that we've been able to compare now against the current versions at NSSDC, which is the National Space Science Data Center outside Washington, and we were in Houston the other day at the Lunar Planetary Institute, and we have begun to look at versions of the images in in that database. And I can say that some of the same things that we are seeing in Ken Johnston's 30-year-old frames, we are seeing on the modern version of the same frame, particularly 9301. And when I put out numbers, these are actual NASA official frame numbers in the archive, not the NASA headquarters numbers, but the Johnson numbers out of out of Johnson Space Center.
 
 [00:19:01] Edgar Mitchell:  
 Yeah, I can't relate to those. I don't have all those numbers. I have the well, the NASA numbers. Let me answer this question: Which types of photos are you comparing with? Okay, really only the originals here that are
@@ -998,7 +998,7 @@ Ok. And it.
 The only thing we can know is about our knowledge. We have to hang on to our knowledge.
 
 [01:36:24] Richard C. Hoagland:  
-Ok and where you're coming from, you see, I have a four year advantage, I and this team, and we've been looking intensively at this model for four years before tonight's conversation. You have come to this database very recently, and you're coming on the curve at a much earlier point, where we all started from, which is, "Come on, guys, this can't be real." And we've had four years of time to work on this that you have not yet had.
+Ok and where you're coming from, you see, I have a 4-year advantage, I and this team, and we've been looking intensively at this model for four years before tonight's conversation. You have come to this database very recently, and you're coming on the curve at a much earlier point, where we all started from, which is, "Come on, guys, this can't be real." And we've had four years of time to work on this that you have not yet had.
 
 [01:36:57] Edgar Mitchell:  
 I'll grant you that, and then I will say there's another phenomenon here.

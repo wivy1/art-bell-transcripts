@@ -431,7 +431,7 @@ And again, the timing. Ed, you would expect this to begin in a serious way, airb
 I'd say next year at the latest, or at the latest. Yeah, we're looking at kill shot events. The sun going berserk, probably at the top of the. This is solar cycle 24. That's the end game as far as predictions go, and we're at the top of the cycle is about 2011.
 
 [00:56:05] Art Bell:  
-Actually, they just saw an article that said they believe there's a one year delay, and they look for the top around 2012 now.
+Actually, they just saw an article that said they believe there's a 1-year delay, and they look for the top around 2012 now.
 
 [00:56:13] Edward A. Dames:  
 One or two years, it doesn't make any difference. What we're seeing as the grand finale is what I've called so so often the kill shot, and that is we'll have some wars in between. We'll have some wars, but wars everybody will not will be too tired to fight a war. The priorities will be changed around the time that the that this series of solar flares begins, because people will have to come and take care of their families.

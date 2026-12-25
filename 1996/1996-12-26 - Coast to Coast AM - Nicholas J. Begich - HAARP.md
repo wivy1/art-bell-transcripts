@@ -1121,7 +1121,7 @@ And then you announced it after the fact because you didn't want to announce bef
 All right, doctor. Well, we have come to the end of the program.
 
 [02:46:37] Nicholas J. Begich:  
-Amazing. We did five hours. It went by in a hurry.
+Amazing. We did 5 hours. It went by in a hurry.
 
 [02:46:40] Art Bell:  
 Whoosh, just like that. There are so many questions and so many angles to this that you could probably do 25 hours on it. At any rate, it has been a pleasure, pleasure having you here, and I wish you luck in the continuing fight and be safe.

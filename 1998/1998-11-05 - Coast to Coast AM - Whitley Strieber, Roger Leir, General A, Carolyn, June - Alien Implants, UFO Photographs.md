@@ -2697,4 +2697,4 @@ Thank you, Art.
 Don't forget, don't forget The Aliens and the Scalpel, folks. It's an extraordinary book.
 
 [03:18:01] Art Bell:  
-It is indeed. Good night, gentlemen, and for all of you out there, thank you very much. It has been another fascinating evening. Don't forget, we'll be here today at one o'clock Pacific time with Dreamland. So if you want to tune in on `broadcast.com`, here we will be. Should be a fascinating show about ghost locations all over the U.S. Perhaps right there in your town. From the high desert. Good night.
+It is indeed. Good night, gentlemen, and for all of you out there, thank you very much. It has been another fascinating evening. Don't forget, we'll be here today at 1 o'clock Pacific time with Dreamland. So if you want to tune in on `broadcast.com`, here we will be. Should be a fascinating show about ghost locations all over the U.S. Perhaps right there in your town. From the high desert. Good night.

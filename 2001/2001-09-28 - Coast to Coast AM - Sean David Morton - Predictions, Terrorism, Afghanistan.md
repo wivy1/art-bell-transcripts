@@ -122,7 +122,7 @@ He bankrolls everybody, and whoever wants to do the dirty work, he lets them do 
 Well, actually, I'm not even sure about that. I guess they are in that they have they are harboring Bin Laden and Al Qaeda and the group of little rats group in there. They're harboring them. So according to the president, yes, they are the enemy as well.
 
 [00:13:10] Caller 3 (Stephen):  
-Yeah, but I've been hearing all kinds of nonsense down here. Like airplanes aren't allowed to fly over the ballpark. They got to give it a three mile berth. 400 mile an hour aircraft. How long does it take to fly 3 miles? 22 seconds.
+Yeah, but I've been hearing all kinds of nonsense down here. Like airplanes aren't allowed to fly over the ballpark. They got to give it a 3-mile berth. 400 mile an hour aircraft. How long does it take to fly 3 miles? 22 seconds.
 
 [00:13:21] Art Bell:  
 That is true. They have airspace above sporting events cut out.

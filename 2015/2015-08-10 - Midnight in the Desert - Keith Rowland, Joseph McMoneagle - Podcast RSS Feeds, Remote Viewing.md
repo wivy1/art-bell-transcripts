@@ -372,7 +372,7 @@ Well, it surprised me as much as it did as anyone else, and I have to admit that
 Oh, all right. Now, to be clear, was this already the CIA Stargate program? Is that what you were in at that point?
 
 [00:32:23] Joseph McMoneagle:  
-No. To be clear, it was a psychic. It was a three year test and analysis of the use of psychics to collect intelligence, because we knew that the Soviet Union and the Chinese were using psychics, so we had no idea how good they were, and we certainly couldn't get someone inside their unit. So the way you deal with that is you train people to do somewhat similar work, and you target yourself, and then you have the results independently analyzed.
+No. To be clear, it was a psychic. It was a 3-year test and analysis of the use of psychics to collect intelligence, because we knew that the Soviet Union and the Chinese were using psychics, so we had no idea how good they were, and we certainly couldn't get someone inside their unit. So the way you deal with that is you train people to do somewhat similar work, and you target yourself, and then you have the results independently analyzed.
 
 [00:32:59] Art Bell:  
 At that point, Joe, who was sponsoring it, if not the CIA?
@@ -390,7 +390,7 @@ Yeah, U.S. Army intelligence was sponsoring it under INSCOM.
 Okay, so where from there? I mean, you worked for the army for a while, I guess. After the
 
 [00:33:24] Joseph McMoneagle:  
-Well, actually, we never got past the third month of training in our three year project. And we had the Iran Tehran problem.
+Well, actually, we never got past the third month of training in our 3-year project. And we had the Iran Tehran problem.
 
 [00:33:35] Art Bell:  
 Oh yes,
@@ -474,7 +474,7 @@ Before I do a remote viewing. I have to clear my head from the previous remote v
 Right?
 
 [00:40:07] Joseph McMoneagle:  
-And that takes some doing. And as a result of being the only viewer left in the project for almost a two year period, that cool down period was becoming more and more extensive because I was having to do so many remote viewings.
+And that takes some doing. And as a result of being the only viewer left in the project for almost a 2-year period, that cool down period was becoming more and more extensive because I was having to do so many remote viewings.
 
 [00:40:27] Art Bell:  
 So what is that like? I mean, do you end up with severe headaches? Are you fatigued totally?

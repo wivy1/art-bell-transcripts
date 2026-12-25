@@ -2479,7 +2479,7 @@ Right, right.
 That's what he said. 500.
 
 [02:35:44] Art Bell:  
-So, any idea, Robert, what a 500 watt halogen pointed at a human would produce?
+So, any idea, Robert, what a 500-watt halogen pointed at a human would produce?
 
 [02:35:50] Robert W. Morgan:  
 No, I don't. I can find out pretty quickly. But the ones I'm using are nearly my God. They're 50,000 candlepower ones I use. So, but I have seen.
@@ -3442,7 +3442,7 @@ Okay, thank you.
 First time caller line, you're on the air with Robert W. Morgan and Art Bell. Hello.
 
 [03:28:13] Caller 21 (Dave):  
-Hi, this is Dave from Rockaway, Oregon, and I was in the military. I'm a Vietnam vet, and I was assigned to the 25th Infantry Special Forces unit. And I know for a fact that I've been down elk hunting before, and I was using a 300 Winchester with Safari load, and I hit the elk right behind the right front shoulder, the broadside, and it took three shots to bring it down. That's well over a 300 pound animal. And so what Bugs was saying is absolutely right on, as far as I'm concerned, about how many times you'd have to shoot one of those to bring them down.
+Hi, this is Dave from Rockaway, Oregon, and I was in the military. I'm a Vietnam vet, and I was assigned to the 25th Infantry Special Forces unit. And I know for a fact that I've been down elk hunting before, and I was using a 300 Winchester with Safari load, and I hit the elk right behind the right front shoulder, the broadside, and it took three shots to bring it down. That's well over a 300-pound animal. And so what Bugs was saying is absolutely right on, as far as I'm concerned, about how many times you'd have to shoot one of those to bring them down.
 
 [03:28:43] Art Bell:  
 That sound right to you too?
@@ -3460,7 +3460,7 @@ Yes, I was there. I went from there to Vietnam. Actually, to the Oakland Transfe
 Are you familiar with that area I was talking about on Mount Rainier?
 
 [03:29:41] Caller 21 (Dave):  
-No, I'm not. In general terms, familiar. But I want to tell you of an experience we had by a place called Old Station House, Northern California. We were going on our way to Nevada, and we stopped and rested, backed up against this fence in the woods. My friend had a 22 rifle, and he was out and just messing around. I heard him shooting, so I woke up, and in the car we had a 30 caliber carbine, and I got out, and he said something had jumped the fence, and he said it was big, it was reddish brown hair. He came back up the hill from where he was, and he had about a two foot strand, and which we still have of reddish brown hair, about 2 feet long.
+No, I'm not. In general terms, familiar. But I want to tell you of an experience we had by a place called Old Station House, Northern California. We were going on our way to Nevada, and we stopped and rested, backed up against this fence in the woods. My friend had a 22 rifle, and he was out and just messing around. I heard him shooting, so I woke up, and in the car we had a 30 caliber carbine, and I got out, and he said something had jumped the fence, and he said it was big, it was reddish brown hair. He came back up the hill from where he was, and he had about a 2-foot strand, and which we still have of reddish brown hair, about 2 feet long.
 
 [03:30:16] Art Bell:  
 Oh, really?

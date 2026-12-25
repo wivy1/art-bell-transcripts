@@ -575,7 +575,7 @@ We saw them, and we did in fact capture one of them with a camera.
 With a camera,
 
 [00:59:36] Barry Taff:  
-With a 35 millimeter camera with Tri-X film, shot at a very high speed and pushed in development. What you see is a ball of light with a tail on and this depicted almost precisely what we were seeing.
+With a 35-millimeter camera with Tri-X film, shot at a very high speed and pushed in development. What you see is a ball of light with a tail on and this depicted almost precisely what we were seeing.
 
 [00:59:51] Art Bell:  
 Is that on your website?

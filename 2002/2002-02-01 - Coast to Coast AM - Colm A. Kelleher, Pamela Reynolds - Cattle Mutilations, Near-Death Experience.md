@@ -71,7 +71,7 @@ Well, that's what I thought too. I mean, this was way beyond the call of duty.
 You bet. And so, what did they do? Did they send it to you or hold it?
 
 [00:09:26] Colm Kelleher:  
-Well, yeah, they waited for a few days until the whole head and the inside of the head had froze, and then they FedExed it to us. So we got this forty pound cow's head by FedEx following morning.
+Well, yeah, they waited for a few days until the whole head and the inside of the head had froze, and then they FedExed it to us. So we got this 40-pound cow's head by FedEx following morning.
 
 [00:09:41] Art Bell:  
 Yeah, I wonder if the FedEx guy knew what he was carrying.

@@ -287,7 +287,7 @@ And also, when you start looking at the fact that in 1988 they they created a Na
 That's right.
 
 [00:28:24] John Rhodes:  
-Yeah, with a $10,000 fine and one year imprisonment for each entry.
+Yeah, with a $10,000 fine and 1-year imprisonment for each entry.
 
 [00:28:29] Art Bell:  
 That's right. It's supposedly to protect the natural resource of the caves. Isn't that correct?

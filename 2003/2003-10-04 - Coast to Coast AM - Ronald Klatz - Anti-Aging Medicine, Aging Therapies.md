@@ -424,7 +424,7 @@ But there must be more.
 [00:53:30] Ronald Klatz:  
 Well, we have better nutrition. We have better sanitation. We have vaccinations. We have, and in recent years, since the 1950s, we've been making major impacts on the incidence, at least, and the treatment of heart disease and stroke. That's going way down.
 
-We're actually beginning to impact slightly on cancer. It's not that we have better treatments, but now we have earlier diagnosis, and with early diagnosis, you can in fact get a cure rather than just you know a five year survival, so with regard to prostate and breast cancer, we're actually making some good headway on those particular cancers, basically because of early diagnosis.
+We're actually beginning to impact slightly on cancer. It's not that we have better treatments, but now we have earlier diagnosis, and with early diagnosis, you can in fact get a cure rather than just you know a 5-year survival, so with regard to prostate and breast cancer, we're actually making some good headway on those particular cancers, basically because of early diagnosis.
 
 [00:54:12] Art Bell:  
 But still, even even if all was well, I mean they say the Pentium chip is eventually going to hit a brick wall, and with

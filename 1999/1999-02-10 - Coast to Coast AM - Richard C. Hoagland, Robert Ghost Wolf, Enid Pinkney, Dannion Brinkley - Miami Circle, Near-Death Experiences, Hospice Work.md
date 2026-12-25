@@ -421,7 +421,7 @@ Yeah, I you know again I'm thinking the best thing you can do right now is appea
 I think the governor might appeal to that sense.
 
 [00:31:20] Art Bell:  
-Well, what I want, what I want, who am I? I want an examination to at least really know what's there, not just in the circle, but the 2.2 acre site. Before we proceed, now I would think Mr. Baumann, after he sits down and thinks about it, would allow that. I mean, what if he's destroying one of the most important sites we have in the whole country from an archaeological point of view? That's serious karma.
+Well, what I want, what I want, who am I? I want an examination to at least really know what's there, not just in the circle, but the 2.2-acre site. Before we proceed, now I would think Mr. Baumann, after he sits down and thinks about it, would allow that. I mean, what if he's destroying one of the most important sites we have in the whole country from an archaeological point of view? That's serious karma.
 
 [00:31:47] Robert Ghost Wolf:  
 From a financial point of view, if that's what was discovered, you realize what he could actually potentially make if it's really that.

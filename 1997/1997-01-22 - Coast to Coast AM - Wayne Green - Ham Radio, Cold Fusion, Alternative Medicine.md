@@ -3809,7 +3809,7 @@ See.
 But in there, I come up with, for instance, a reason why we should increase our foreign aid substantially, maybe five or ten times what we are now, and make an enormous profit on it. And I point out a very simple way that any government bureaucracy, any government bureau, can be cut in half in three years and have it done with complete 100% cooperation of all the people involved, and happily done.
 
 [03:21:26] Art Bell:  
-Well, how about that? That sounds like the subject for another program. In the meantime, one more time, so they can't say we have not done it. If they want to write to you, and a lot of people will write, they simply send something to Wayne Green, Peterborough, New Hampshire, ZIP code 03458. That's ZIP code 03458. Or call one of the two following 800 numbers beginning at nine o'clock Eastern time. 1-800-274-7373, 7373, or 1-800-677-8838. That's 1-800-677-8838. Is that about right?
+Well, how about that? That sounds like the subject for another program. In the meantime, one more time, so they can't say we have not done it. If they want to write to you, and a lot of people will write, they simply send something to Wayne Green, Peterborough, New Hampshire, ZIP code 03458. That's ZIP code 03458. Or call one of the two following 800 numbers beginning at 9 o'clock Eastern time. 1-800-274-7373, 7373, or 1-800-677-8838. That's 1-800-677-8838. Is that about right?
 
 [03:22:22] Wayne Green:  
 That'll do it.

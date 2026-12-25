@@ -872,7 +872,7 @@ That was my voice. Yes.
 Do you remember saying that, Marla?
 
 [01:33:56] Marla Hendricks:  
-You know, I we were so excited, you know, to see that shape appear, and that's what I wish people could see that the still, the thirty-five millimeter photo. Yes. Of it, because that's where you can see the shape, the actual shape.
+You know, I we were so excited, you know, to see that shape appear, and that's what I wish people could see that the still, the 35-millimeter photo. Yes. Of it, because that's where you can see the shape, the actual shape.
 
 [01:34:10] Art Bell:  
 Well, you get it to me, and we'll if you can get it to me, Marla, we'll get it up on the website, and people will see it.
@@ -1217,7 +1217,7 @@ Yeah, Dr. My first guest, Doctor Ring, has been at our cabin in upstate New York
 There are a lot of people, of course, who believe the NDEs or near death experiences, and a lot of ufology is mixed together. And I think I may be one of those people. I haven't made up my mind about that yet. But, Doctor, somebody at some point, I mean, here you are in a regular practice, even though you had earlier experience, must have approached you about an implant.
 
 [02:06:50] Dr. Roger Leir:  
-Well, it turned out that I was covering a UFO conference in the capacity of an investigative reporter for a MUFON periodical called the Vortex. Uh huh. And at that conference, I met a very world famous twenty-seven year researcher in the abduction phenomenon by the name of Derrel Sims.
+Well, it turned out that I was covering a UFO conference in the capacity of an investigative reporter for a MUFON periodical called the Vortex. Uh huh. And at that conference, I met a very world famous 27-year researcher in the abduction phenomenon by the name of Derrel Sims.
 
 [02:07:13] Art Bell:  
 Oh yes.

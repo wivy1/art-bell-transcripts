@@ -1847,7 +1847,7 @@ I know where you're going here. I know where you're going here, and I'm going to
 Her question was how could a five year old give such a justification?
 
 [02:49:36] Harlot the Witch:  
-Well, I put it to you simple. I had a five year old child one time. Take a knife and cut me. And if it had not been for the simple fact,
+Well, I put it to you simple. I had a 5-year-old child one time. Take a knife and cut me. And if it had not been for the simple fact,
 
 [02:49:48] Caller 15 (Naomi):  
 What did you do to that child?

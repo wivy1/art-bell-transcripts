@@ -905,7 +905,7 @@ Yeah, say 3 feet by a foot and a half.
 Right.
 
 [00:58:21] Richard Perez:  
-And it'll produce 100 watts of DC power, 12 volt power, just like in your car, and it'll do it as long as the sun is shining on it, and it'll do that for- well, they're warranted for 25 years. Jet Propulsion Laboratory, who torture tests and accelerated life cycle tests these modules, says that they'll be making probably 75% of their energy 50 to 60 years from now, and quite possibly half of that energy 100 years from now. So, but they come with a 25 year warranty, and that's really the big news: isn't that the photovoltaics have gotten substantially more powerful or substantially cheaper (they're still pretty expensive items), but that they are lasting an incredibly long time. I mean, this is an energy source that your kids are going to fight over in your will.
+And it'll produce 100 watts of DC power, 12 volt power, just like in your car, and it'll do it as long as the sun is shining on it, and it'll do that for- well, they're warranted for 25 years. Jet Propulsion Laboratory, who torture tests and accelerated life cycle tests these modules, says that they'll be making probably 75% of their energy 50 to 60 years from now, and quite possibly half of that energy 100 years from now. So, but they come with a 25-year warranty, and that's really the big news: isn't that the photovoltaics have gotten substantially more powerful or substantially cheaper (they're still pretty expensive items), but that they are lasting an incredibly long time. I mean, this is an energy source that your kids are going to fight over in your will.
 
 [00:59:22] Art Bell:  
 An energy source your kids will fight over in your will, so it'll be that important by then.
@@ -2315,7 +2315,7 @@ Well, I'm certainly it's something I'm willing to consider. What I wanted to do,
 Yes, I understand. Very energy-efficient mobile home. I lived in Indian Springs.
 
 [02:30:37] Art Bell:  
-And we've got a five ton air conditioner that's outside the house, and I wanted to put alongside that a similar unit and use the present ducting system that I have and see if that would work. And I'm going to get back to it. The fellow didn't seem to think he could do it.
+And we've got a 5-ton air conditioner that's outside the house, and I wanted to put alongside that a similar unit and use the present ducting system that I have and see if that would work. And I'm going to get back to it. The fellow didn't seem to think he could do it.
 
 [02:30:56] Caller 16 (Nancy):  
 Well, I had to have new ducts put in, and that was the major part of the cost for putting in my the big evaporative cooler I have now. It's the duct system have to be able to take that heavy blast of air because you've got that the fan that spins in there they call it the hamster wheel

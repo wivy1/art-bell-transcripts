@@ -203,7 +203,7 @@ Okay.
 I mean, if we don't give them numbers, then they don't pay tax at all, and that hurts us even more.
 
 [00:26:35] Caller 6:  
-Let me tell you how much taxes were paid in that ten year period into the treasury: $59 billion from these individuals.
+Let me tell you how much taxes were paid in that 10-year period into the treasury: $59 billion from these individuals.
 
 [00:26:44] Art Bell:  
 $59 billion?

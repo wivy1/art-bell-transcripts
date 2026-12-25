@@ -476,7 +476,7 @@ This is going to be a passenger seatbelt summer, and we're going to make some ma
 All right. The hour is about to turn, as does the worm. So stay right there. My guest, of course, is Richard C. Hoagland, and what is ahead will blow your mind. From the High Desert, I'm Art Bell, and this is CBC.
 
 [00:41:21] Caller 6 (Bob):  
-All right, Art, I would like to hear you on satellite radio C band. Which satellite and where are you? I have a 12 foot satellite dish on the Big Island.
+All right, Art, I would like to hear you on satellite radio C band. Which satellite and where are you? I have a 12-foot satellite dish on the Big Island.
 
 [00:41:33] Art Bell:  
 No problem, Bob. We are on satellite F1 or C1, depending on how you want to look at it. Transponder number five with 5.8 wideband audio. We're also on C5, but I'm not sure where exactly. I never can remember. WWTN, our affiliate Nashville, carries us and puts us up there, so you'll find us in a couple of places, actually several on C band. Now back to Richard C. Hoagland. Richard,

@@ -1897,7 +1897,7 @@ And the Pahrump one and the Las Vegas one.
 Yes.
 
 [02:37:13] Caller 10 (Frank):  
-What's very interesting about it is it's dated December 22nd, 1999. It occurred at 6:25 p.m. lasted for four hours and 57 minutes.
+What's very interesting about it is it's dated December 22nd, 1999. It occurred at 6:25 p.m. lasted for 4 hours and 57 minutes.
 
 [02:37:26] Art Bell:  
 Yes, I remember.

@@ -2637,7 +2637,7 @@ Supposedly, underneath it is the tomb of Abraham and Isaac and stuff.
 Yes.
 
 [02:19:37] Caller 26 (Mark):  
-The last person to go down there was a 12 year old girl that Moshe Diane sent down because the opening is so small.
+The last person to go down there was a 12-year-old girl that Moshe Diane sent down because the opening is so small.
 
 [02:19:43] Art Bell:  
 Yes.

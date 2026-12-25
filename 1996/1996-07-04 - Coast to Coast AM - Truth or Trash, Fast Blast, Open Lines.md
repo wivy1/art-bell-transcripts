@@ -3343,7 +3343,7 @@ Yeah, it was. You know, it was. So the story was though the jaws of life. They w
 Right.
 
 [02:19:21] Caller 92 (Martin):  
-The two women were mashed, and the three guys were dead too. But one one little boy in the back, he flew and he flew out of the car, and he was dead. But when when they pried open the on the driver's on the passenger side, a little five year old girl was down on the floor, and she was alive. And so that that was a pretty good news story. And she because they brought her to the hospital on the same floor as me.
+The two women were mashed, and the three guys were dead too. But one one little boy in the back, he flew and he flew out of the car, and he was dead. But when when they pried open the on the driver's on the passenger side, a little 5-year-old girl was down on the floor, and she was alive. And so that that was a pretty good news story. And she because they brought her to the hospital on the same floor as me.
 
 [02:19:45] Art Bell:  
 Oh.
@@ -3691,7 +3691,7 @@ Yes, Art. This is Ben Coyle from Santa Monica, California.
 Hi, Ben.
 
 [02:34:20] Caller 101 (Ben):  
-Hi. I was calling because this could be an Art Bell exclusive, thanks to the news sources not being in on the holiday and that kind of happenstance. I took my 13 year old nephew with me to the Santa Monica Bay this afternoon, and we wanted to do a little fishing because recently California had this story where the catfish were dumped in the wrong pond, and on the local news, it's been showing loads of people catching catfish out of a pond that should have supplied a lake with these catfish. So I said, " Well, let's go do some of our fishing here and in our town."
+Hi. I was calling because this could be an Art Bell exclusive, thanks to the news sources not being in on the holiday and that kind of happenstance. I took my 13-year-old nephew with me to the Santa Monica Bay this afternoon, and we wanted to do a little fishing because recently California had this story where the catfish were dumped in the wrong pond, and on the local news, it's been showing loads of people catching catfish out of a pond that should have supplied a lake with these catfish. So I said, " Well, let's go do some of our fishing here and in our town."
 
 [02:35:02] Art Bell:  
 Right.

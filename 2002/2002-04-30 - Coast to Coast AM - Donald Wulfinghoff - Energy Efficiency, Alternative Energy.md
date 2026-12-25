@@ -761,7 +761,7 @@ But not much.
 But not much. It'll be about 55 degrees. Now we're going to have to get a little bit technical here, but a very popular thing these days is what's called a ground source heat pump. And where we have to get technical is to mention that the energy efficiency of an air conditioner or a heat pump, and a heat pump is simply an air conditioner running in reverse, is proportional to the difference in temperature between the outside, inversely proportional to the temperature difference between the inside and the outside.
 
 [01:13:14] Art Bell:  
-Okay, so just to make it simple for everybody, basically, how does this work? It pumps air down through this exchanger, through this 55 degree area, and cools the air and brings it back. Is that the rough idea?
+Okay, so just to make it simple for everybody, basically, how does this work? It pumps air down through this exchanger, through this 55-degree area, and cools the air and brings it back. Is that the rough idea?
 
 [01:13:27] Donald Wulfinghoff:  
 Usually not. The problem is that the air that the 55 degrees isn't cool enough for cooling.
@@ -866,7 +866,7 @@ That the family planted there, and they did that because they like to be cool in
 And how much difference does that make to the energy usage in the house?
 
 [01:17:49] Donald Wulfinghoff:  
-Lots. I'm gonna, and we don't have good numbers on this. The Energy Efficiency Manual has a little section on tree shading and explains the pros and cons and how much it'll save you. If you're out on the prairie and the wind is not blowing, you'll save a lot. You might have a 15 degree temperature difference, which is enough to cut your cooling costs to a small fraction of what it would have been.
+Lots. I'm gonna, and we don't have good numbers on this. The Energy Efficiency Manual has a little section on tree shading and explains the pros and cons and how much it'll save you. If you're out on the prairie and the wind is not blowing, you'll save a lot. You might have a 15-degree temperature difference, which is enough to cut your cooling costs to a small fraction of what it would have been.
 
 [01:18:16] Art Bell:  
 You make a good point about the wind, though. If it's blowing, then obviously

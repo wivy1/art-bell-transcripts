@@ -200,7 +200,7 @@ Hundred ninety-nine feet.
 Seven ninety-nine. All right. Okay.
 
 [00:28:20] William S. Donaldson:  
-Is what it should have registered. Right. What happened is that it suddenly dropped, the altimeter dropped 3,672 feet and you know registering down in the 10,000 foot level. And I went, Ooh, wow, that's what happened. Obviously, the airplane didn't suddenly drop almost 4,000 feet. You look at the next column, and the airspeed indication goes from 298 knots to 100 knots. In other words, it lost 198 knots instantly in one second. That can't happen either. I mean, the airplane didn't hit a brick wall up there, right? And you go across, and there's a whole series. I won't. I'll just concentrate on these two because of time for a minute. All right. To explain this.
+Is what it should have registered. Right. What happened is that it suddenly dropped, the altimeter dropped 3,672 feet and you know registering down in the 10,000-foot level. And I went, Ooh, wow, that's what happened. Obviously, the airplane didn't suddenly drop almost 4,000 feet. You look at the next column, and the airspeed indication goes from 298 knots to 100 knots. In other words, it lost 198 knots instantly in one second. That can't happen either. I mean, the airplane didn't hit a brick wall up there, right? And you go across, and there's a whole series. I won't. I'll just concentrate on these two because of time for a minute. All right. To explain this.
 
 [00:29:05] Art Bell:  
 All right.

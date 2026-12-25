@@ -1811,7 +1811,7 @@ Oh yes. Well, see, and that gets back into what you said earlier. Anyone can do 
 This other equipment, I mean, thermal scanners. I guess you could take a thermometer. How much temperature change have you seen?
 
 [01:53:10] Brendan Cook:  
-We've actually seen some really dramatic temperature changes. One instance, I believe it was last summer, we were in a cemetery that we. It was the first time we had ever investigated it, and we haven't actually been back since, just because we haven't had the time. But I think we probably documented almost a 50 degree temperature drop in one area.
+We've actually seen some really dramatic temperature changes. One instance, I believe it was last summer, we were in a cemetery that we. It was the first time we had ever investigated it, and we haven't actually been back since, just because we haven't had the time. But I think we probably documented almost a 50-degree temperature drop in one area.
 
 [01:53:31] Art Bell:  
 50 degrees. All right. Number 15.

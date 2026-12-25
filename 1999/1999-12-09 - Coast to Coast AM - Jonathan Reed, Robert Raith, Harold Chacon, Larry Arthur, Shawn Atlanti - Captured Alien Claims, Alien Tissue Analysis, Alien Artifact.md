@@ -1690,7 +1690,7 @@ Video first, all right. That's important. The video first, very dramatic video. 
 Yes.
 
 [02:22:51] Art Bell:  
-I've seen it, and I've taken sound from it. I won't repeat that right now, but we have the sound clips on our website of you running through the woods, of you tossing your cookies at one point, and quite realistic, actually. At any rate, you also had a 35 millimeter camera.
+I've seen it, and I've taken sound from it. I won't repeat that right now, but we have the sound clips on our website of you running through the woods, of you tossing your cookies at one point, and quite realistic, actually. At any rate, you also had a 35-millimeter camera.
 
 [02:23:11] Jonathan Reed:  
 Yes.

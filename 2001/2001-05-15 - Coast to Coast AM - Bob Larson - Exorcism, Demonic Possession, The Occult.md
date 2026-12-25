@@ -329,7 +329,7 @@ Yeah, this is more than an adrenaline rush.
 More than that.
 
 [00:32:06] Bob Larson:  
-Yeah, it's more than that. I mean, I've seen a frail woman, you know, pick up a 200 pound man with one arm, just lift him in the air, and this is not again. Since I've been doing this publicly for three years, I have done hundreds and hundreds of these in front of thousands and thousands of people. So these are not just stories; these are things which have occurred in the full view of people, witnessed by thousands and scores of cities across America.
+Yeah, it's more than that. I mean, I've seen a frail woman, you know, pick up a 200-pound man with one arm, just lift him in the air, and this is not again. Since I've been doing this publicly for three years, I have done hundreds and hundreds of these in front of thousands and thousands of people. So these are not just stories; these are things which have occurred in the full view of people, witnessed by thousands and scores of cities across America.
 
 [00:32:41] Art Bell:  
 How do you eliminate or reduce the risk of whatever it is jumping to you?

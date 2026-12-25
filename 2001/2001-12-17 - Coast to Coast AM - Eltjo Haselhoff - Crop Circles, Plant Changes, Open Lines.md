@@ -113,7 +113,7 @@ They had less than a minute left.
 Yeah.
 
 [00:27:39] Caller 2 (Brandy):  
-Couch throws the ball. I forget who caught it. They called it a catch at the nine yard line, and they're running to get lined up again because they don't have any more timeouts.
+Couch throws the ball. I forget who caught it. They called it a catch at the 9-yard line, and they're running to get lined up again because they don't have any more timeouts.
 
 [00:27:46] Art Bell:  
 So it would have been a first down.
@@ -431,7 +431,7 @@ Oh.
 So, as long as that gets here, yes, they will be on tomorrow night.
 
 [00:36:29] Caller 4 (Maureen):  
-Oh, great. Also, tomorrow night on at eight o'clock on Channel Ten here in San Diego, they'll be showing Contact: Talking to the Dead.
+Oh, great. Also, tomorrow night on at 8 o'clock on Channel Ten here in San Diego, they'll be showing Contact: Talking to the Dead.
 
 [00:36:39] Art Bell:  
 Really, Contact: Talking to the Dead. Well, we also have guests here who claim to do back with the dead. It's not really so far out when you think about it. If all of this other stuff that we're beginning to read so much about is true, if we are about to prove scientifically that we actually have a soul, then that means there is survival of the consciousness after death. And if there is that, then talking to the dead would have to be considered a more carefully, wouldn't it? First time caller line, you're on the air. Hello.

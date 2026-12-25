@@ -872,7 +872,7 @@ Yeah.
 And I'm sure that they probably had no idea what to make of it. Did they think it might be an insect?
 
 [01:06:27] Jose Escamilla:  
-No, because they had done a segment on the rods. They seen the evidence, and they did a nine minute segment on us, and it's still playing. Now it's playing on Discovery Channel, but Learning Channel played the same segment of the rods for a whole year, and now it's going on two years. Now it's airing on Learning Channel and Discovery Channel. So there's definitely major interest in their show there. You know.
+No, because they had done a segment on the rods. They seen the evidence, and they did a 9-minute segment on us, and it's still playing. Now it's playing on Discovery Channel, but Learning Channel played the same segment of the rods for a whole year, and now it's going on two years. Now it's airing on Learning Channel and Discovery Channel. So there's definitely major interest in their show there. You know.
 
 [01:06:49] Art Bell:  
 Yes. Now you've done something tonight that we have not done much in the past, and that is you've put up how many video clips?

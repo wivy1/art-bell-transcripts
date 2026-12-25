@@ -794,7 +794,7 @@ Yeah.
 Okay. Have you ever felt a tug on the line, and if you did, what would you do?
 
 [00:27:14] Mel Waters:  
-Well, I don't have a hook on it. There's just a large. There's a one pound weight.
+Well, I don't have a hook on it. There's just a large. There's a 1-pound weight.
 
 [00:27:20] Art Bell:  
 Yeah, but she's saying if something obviously was pulling on the
@@ -1073,7 +1073,7 @@ Then the amount of weight down the hole increases. All right. Now, if he knows t
 That's a good point.
 
 [00:36:05] Caller 11 (Conrad):  
-The one pound weight on the end is insignificant. And he wouldn't even. It could be hung up on something and or laying on the bottom or something, and he would never know it.
+The 1-pound weight on the end is insignificant. And he wouldn't even. It could be hung up on something and or laying on the bottom or something, and he would never know it.
 
 [00:36:18] Art Bell:  
 Yeah, but he put lifesavers down 4,500 feet, so even if what you're saying is true, this is still by a long shot the deepest hole ever. Ever.
@@ -2988,7 +2988,7 @@ Oh, oh, yeah. At that distance, you can actually move the line. You could, you k
 And as you let it down, you didn't feel any turns or twists or-
 
 [02:09:53] Mel Waters:  
-No twist, no obstruction. The basically, I let the line go down freely with the weight on. I had a one pound fishing weight at the end of this line, and basically it went down and down and down and down and down on. You know, it's at the same pace basically. And so, yeah, that's that. That's at that point there when I got the line. You know, when I got all the line up there, I looked at my.
+No twist, no obstruction. The basically, I let the line go down freely with the weight on. I had a 1-pound fishing weight at the end of this line, and basically it went down and down and down and down and down on. You know, it's at the same pace basically. And so, yeah, that's that. That's at that point there when I got the line. You know, when I got all the line up there, I looked at my.
 
 [02:10:20] Art Bell:  
 You must have been scratching your head, saying, "How many feet was that again?"

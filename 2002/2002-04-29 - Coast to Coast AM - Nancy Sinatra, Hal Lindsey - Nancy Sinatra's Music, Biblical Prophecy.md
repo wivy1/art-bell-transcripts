@@ -1625,7 +1625,7 @@ Fine.
 Good, thanks.
 
 [03:18:40] Caller 3:  
-I have a question regarding the second coming and the seven year tribulation. My understanding of Hal's writings and of some others is that once the Antichrist signs the covenant with Israel regarding them rebuilding their temple, that in a sense starts a seven-year clock to Jesus' return. Right, and then I think it's Matthew 24 and some other parts of the Gospels. Jesus says that he does not know of his second coming. The angels do not know of when his second coming will be. That only the Father does, and I guess to me it seems like there's a contradiction there, and I'm just wondering what exactly I'm missing in my interpretation of that scripture.
+I have a question regarding the second coming and the 7-year tribulation. My understanding of Hal's writings and of some others is that once the Antichrist signs the covenant with Israel regarding them rebuilding their temple, that in a sense starts a seven-year clock to Jesus' return. Right, and then I think it's Matthew 24 and some other parts of the Gospels. Jesus says that he does not know of his second coming. The angels do not know of when his second coming will be. That only the Father does, and I guess to me it seems like there's a contradiction there, and I'm just wondering what exactly I'm missing in my interpretation of that scripture.
 
 [03:19:24] Art Bell:  
 Okay.

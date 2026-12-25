@@ -783,7 +783,7 @@ Which is why it would be so. It seems to me it would make so much sense if someb
 On. Well, but in his case, he at one time was not silent, so his silence now is very telling. And what it's telling me is that to discuss this or to or to it's a political death sentence.
 
 [01:32:55] Linda Moulton Howe:  
-Yes, but as Doctor Wigley said, it matters because the Earth is its own large machine, and forces are at work. Climate change is upon us. It's going to continue to evolve, regardless of what we do. As you heard Dr. Baker say, it takes you're talking about a 300 year arc on carbon dioxide to go into the atmosphere and come out. 300 year arc.
+Yes, but as Doctor Wigley said, it matters because the Earth is its own large machine, and forces are at work. Climate change is upon us. It's going to continue to evolve, regardless of what we do. As you heard Dr. Baker say, it takes you're talking about a 300-year arc on carbon dioxide to go into the atmosphere and come out. 300-year arc.
 
 [01:33:27] Art Bell:  
 Well, when you get something as startling, Linda, as a letter from the top meteorologist in the U.S. and the top meteorologist in Great Britain together deciding they had to make this really radical statement about accelerating, rapidly accelerating change. Well, one of the does that make a difference? Not yet. I mean,

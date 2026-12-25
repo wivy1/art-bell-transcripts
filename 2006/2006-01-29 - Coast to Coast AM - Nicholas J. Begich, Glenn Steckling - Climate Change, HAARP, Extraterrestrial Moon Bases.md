@@ -1326,7 +1326,7 @@ I also videotape what goes on up there.
 Understood.
 
 [02:02:02] Caller 2 (Al):  
-Well, I saw one craft that did a 180 degree turn without ever changing speed. I have seen craft brightly lit with a very dark shadow going right up the terminator of the moon, and then doing a 90 degree turn into the sunlit portion. Again, without changing speed. If people have a scope like this and are patient and watch it on a video, you will see formation flying. These are not Earth satellites.
+Well, I saw one craft that did a 180-degree turn without ever changing speed. I have seen craft brightly lit with a very dark shadow going right up the terminator of the moon, and then doing a 90-degree turn into the sunlit portion. Again, without changing speed. If people have a scope like this and are patient and watch it on a video, you will see formation flying. These are not Earth satellites.
 
 [02:02:42] Art Bell:  
 Okay, so you have video tapes of all this. Is that correct?

@@ -1441,7 +1441,7 @@ Okay.
 All right, thank you. So almost everything has almost has the same answer. But for a lot of people, you're saying that are taking some sort of pharmaceutical medication now, there could be damage by going off it too soon-
 
 [01:43:59] Lorraine Day:  
-Or too. You don't want to stop medication abruptly, but you have to you know get off of it slowly. Although I will say that even my 85 year old mother, I was able to get her off of all of her four high blood pressure medications she'd been on for 35 years. I got her off in three weeks.
+Or too. You don't want to stop medication abruptly, but you have to you know get off of it slowly. Although I will say that even my 85-year-old mother, I was able to get her off of all of her four high blood pressure medications she'd been on for 35 years. I got her off in three weeks.
 
 [01:44:14] Art Bell:  
 Well, okay. Hold it right there, doctor. We'll be right back from the high desert. This is Coast to Coast AM. That's kind of the revenge of the daughter, I guess, huh? Remember when she said you got to drink milk? Well, mom, you got to take this. I guess mom took it. Anyway, hang in and we'll be right back.

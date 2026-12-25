@@ -577,7 +577,7 @@ It was about two years after the possession.
 I'm saying spontaneously, a hole developed, and yeah, that's pretty weird. Maybe you are possessed.
 
 [00:35:36] Caller 5 (Phantom):  
-No, I apologize for all the noise in the background. I have a 24 year old cat that wants to get on your show.
+No, I apologize for all the noise in the background. I have a 24-year-old cat that wants to get on your show.
 
 [00:35:42] Art Bell:  
 Aww,

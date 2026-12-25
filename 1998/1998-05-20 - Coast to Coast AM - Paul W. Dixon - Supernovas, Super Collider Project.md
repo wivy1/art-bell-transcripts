@@ -1304,7 +1304,7 @@ Yeah, hi, Art. Hello. I had a couple of questions. I wish I caught Professor Dix
 I think that's what he said. Yes.
 
 [02:10:21] Caller 15:  
-Well, the only problem with that is a 100 watt light bulb will burn 312 million times that energy in one second. So how could that possibly produce any kind of supernova.
+Well, the only problem with that is a 100-watt light bulb will burn 312 million times that energy in one second. So how could that possibly produce any kind of supernova.
 
 [02:10:30] Art Bell:  
 Okay, well, I'm not obviously the guy to answer that.
