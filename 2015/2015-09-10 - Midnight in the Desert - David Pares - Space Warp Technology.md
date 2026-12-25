@@ -1326,7 +1326,7 @@ This is why, if you have looked on our website and to the the Facebook, the the 
 Ah, thank you, excellent show, Art. Thank you.
 
 [02:12:09] Art Bell:  
-Right, thank you, and and take care.
+Right, thank you, and take care.
 
 [02:12:12] Art Bell:  
 Let's go here. I don't know. To the phone. Hi, you're on the air.

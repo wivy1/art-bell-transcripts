@@ -2051,7 +2051,7 @@ I didn't watch the whole thing.
 Better go back and watch it.
 
 [02:23:09] Caller 20 (Joseph):  
-Oh, what what city are you in again? I heard it the other night on your on your show, and the I forgot.
+Oh, what what city are you in again? I heard it the other night on your show, and the I forgot.
 
 [02:23:14] Art Bell:  
 You're asking where I am?

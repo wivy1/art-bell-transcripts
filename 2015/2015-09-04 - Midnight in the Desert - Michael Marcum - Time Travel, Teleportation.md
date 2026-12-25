@@ -1373,7 +1373,7 @@ Yeah, I have to sit down and read the New York Times or something, I suppose. I,
 Well, that's the thing. I couldn't remember the guy's name.
 
 [01:25:51] Art Bell:  
-So. So. We're not going to reveal where you are now. We're just saying you're in a secret, secreted away location, which happens to be really true. My, my producer got you to a special place for this interview tonight, right? Don't say where it is.
+So. So. We're not going to reveal where you are now. We're just saying you're in a secret, secreted away location, which happens to be really true. My producer got you to a special place for this interview tonight, right? Don't say where it is.
 
 [01:26:10] Michael Marcum:  
 Yeah, I mean, I kind of want to keep that to myself. After, like I said, live and learn.
@@ -1515,7 +1515,7 @@ That's right. All right. Somebody wants to know because there was a rumor, Mike,
 No, I don't know where that came from. Probably somebody probably made that up due to lack of information. Because basically, after the first round of publicity, I just I more or less made up my mind. It's like, oh God, I can't stand being a celebrity. So
 
 [01:43:12] Art Bell:  
-Yeah, you don't. I know you don't seek out fame. I'm very well aware that you don't seek out fame, Mike. And and so it's an honor to have you on the show. It really is.
+Yeah, you don't. I know you don't seek out fame. I'm very well aware that you don't seek out fame, Mike. And so it's an honor to have you on the show. It really is.
 
 [01:43:24] Michael Marcum:  
 Well, yeah. No, not everybody. I mean, like like every even like every Hollywood actress or actor, actress, whatever. I mean, not all of them basically like the limelight. So I'm kind of like I kind of like I compare myself to Jodie Foster. I mean, I don't mind basically every now and then. But as far as people knocking on my door 24 seven, it's really I mean, it really it's to me it's disconcerting having having somebody I don't know run up to me and ask for my autographs. So
