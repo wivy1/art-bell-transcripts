@@ -194,7 +194,7 @@ Absolute zero.
 This is, of course, trillions of years from now, but the universe is expanding, and in fact, the universe is accelerating right now.
 
 [00:20:35] Art Bell:  
-Yeah, actually, there's another thing I heard that eventually, in other words, everything is moving away from everything else. The spaces are getting greater between systems, and eventually, we'll be sort of like out there, all by ourselves. Is is that the theory?
+Yeah, actually, there's another thing I heard that eventually, in other words, everything is moving away from everything else. The spaces are getting greater between systems, and eventually, we'll be sort of like out there, all by ourselves. Is that the theory?
 
 [00:20:53] Michio Kaku:  
 Yeah. In fact, we're going to be sort of like intergalactic homeless people huddled next to campfires. You know how homeless people light fires at night to keep warm?
@@ -611,7 +611,7 @@ There could be continents, volcanic activity. Parts of it would be frozen. Parts
 The sky would be changing radically all the time.
 
 [00:45:06] Michio Kaku:  
-Yeah, its orbit would be quite erratic, so it would pass close to the sun. It would be quite elliptical. For example, Pluto. We think that Pluto's orbit is is also quite eccentric because it got too close to Jupiter at one point.
+Yeah, its orbit would be quite erratic, so it would pass close to the sun. It would be quite elliptical. For example, Pluto. We think that Pluto's orbit is also quite eccentric because it got too close to Jupiter at one point.
 
 [00:45:19] Art Bell:  
 Yeah, I heard they're trying to take Pluto's planetary status away, by the way.

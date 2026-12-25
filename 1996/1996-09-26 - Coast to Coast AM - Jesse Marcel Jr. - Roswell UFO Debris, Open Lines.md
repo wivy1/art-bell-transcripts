@@ -401,7 +401,7 @@ Back now to Doctor Marcel. Doctor, you said your dad woke you up about one or tw
 Yes, sir.
 
 [00:23:31] Art Bell:  
-When had the crash occurred? Do you know how how how much earlier than that?
+When had the crash occurred? Do you know how much earlier than that?
 
 [00:23:37] Jesse Marcel Jr.:  
 You know, I have no knowledge of when it actually hurt occurred.
@@ -656,7 +656,7 @@ Yeah, that's right. Well, I'm tempted to dip to the phone lines, let people ask 
 Yeah, it's gonna be kind of dragging after a while.
 
 [00:36:53] Art Bell:  
-What happens, by the way, when when when people come to you, they have UFO conferences probably now once a month, someplace big ones, and I'm sure you get invited.
+What happens, by the way, when people come to you, they have UFO conferences probably now once a month, someplace big ones, and I'm sure you get invited.
 
 [00:37:05] Jesse Marcel Jr.:  
 Yes.
@@ -1821,11 +1821,8 @@ Well, now I read a fax, and we were an hour. The person who sent the fax was wro
 [01:43:26] Caller 15 (Jonathan):  
 Right, right. But luckily, my drive is about an hour long.
 
-[01:43:31] Art Bell:  
-I
-
-[01:43:32] Caller 15 (Jonathan):  
-Got home, turned on the news, about 15 minutes prior to it skating the atmosphere, and it was unbelievably spectacular.
+[01:43:31] Caller 15 (Jonathan):  
+I got home, turned on the news, about 15 minutes prior to it skating the atmosphere, and it was unbelievably spectacular.
 
 [01:43:44] Art Bell:  
 Well, I, of course, went outside. I determined to. I was watching CNN after the program, and I found out it was an hour off, and it was due to land at five thirteen. So I figured somewhere around five o'clock or 15 minutes before it would touch down, or 20 minutes, I would see it here. But we didn't see it here. I knew it was going to be seen in Seattle. What did you see, and where was it? Where did it come across the sky?
@@ -1849,7 +1846,7 @@ And I was lucky enough to be standing there when I was just struck, just dumbfou
 Mm-hmm.
 
 [01:44:47] Caller 15 (Jonathan):  
-And it followed almost a straight line across the the the horizon.
+And it followed almost a straight line across the horizon.
 
 [01:44:53] Art Bell:  
 Well, in that case, I would imagine the people up further north, in in Canada, right? And then maybe even in Alaska got quite a quite a show. It probably came right up above them.
@@ -2706,7 +2703,7 @@ I am I am suspicious of that.
 Yeah, they're going to do sort of like the X-Files. He said.
 
 [02:22:32] Art Bell:  
-Yeah, I see. All right. Well, thank you. I I am suspicious of that reenactments. I I could envision, for example, a reenactment of the the Roswell mystery, but why would that necessarily be any more accurate or reliable than anybody else's example? The the interview we did in the first hour tonight, I think, is as close to hearing what really happened as you're going to hear. That was Jesse Marcel Jr. And he told us what he really saw, and what he didn't see, and unfortunately, when you do reenactments and you're doing something for dramatic value, you know, as in a television show, you're under pressure to make it interesting. And I'm sorry, and I no reflection on Dan Aykroyd, and I'm sure that it will come out just fine. But there's you know there's pressure to make it look better than it it was, and if even the movie Roswell, which even Jesse Marcel said was fairly faithful, found it necessary to put twists in the story, the the un the unfolding foil which Jesse never saw, the piece which Jesse supposedly took or kept, which in real life he did not. And it's a little difficult to separate myth from reality. And when you're doing things in reenactments, it's I think too tempting for people in in in the TV industry to include things that ought not be. First time caller line, you're on the air. Hi.
+Yeah, I see. All right. Well, thank you. I I am suspicious of that reenactments. I I could envision, for example, a reenactment of the the Roswell mystery, but why would that necessarily be any more accurate or reliable than anybody else's example? The the interview we did in the first hour tonight, I think, is as close to hearing what really happened as you're going to hear. That was Jesse Marcel Jr. And he told us what he really saw, and what he didn't see, and unfortunately, when you do reenactments and you're doing something for dramatic value, you know, as in a television show, you're under pressure to make it interesting. And I'm sorry, and I no reflection on Dan Aykroyd, and I'm sure that it will come out just fine. But there's you know there's pressure to make it look better than it it was, and if even the movie Roswell, which even Jesse Marcel said was fairly faithful, found it necessary to put twists in the story, the the un the unfolding foil which Jesse never saw, the piece which Jesse supposedly took or kept, which in real life he did not. And it's a little difficult to separate myth from reality. And when you're doing things in reenactments, it's I think too tempting for people in the TV industry to include things that ought not be. First time caller line, you're on the air. Hi.
 
 [02:24:19] Caller 28:  
 Hi. Yeah. About the chupacabra.
@@ -3084,10 +3081,10 @@ I'll send it to you. I just this fell into my hands. My sister rounded it up for
 I suppose by now the fellow, poor fellow, is probably not pleased with the press, and probably wouldn't want to talk to me, huh?
 
 [02:44:26] Caller 31 (Corky):  
-He is not named in this article. You might have to call the newspaper to track that down. But if
+He is not named in this article. You might have to call the newspaper to track that down.
 
 [02:44:32] Art Bell:  
-Anybody can help out there, it sure would make a cool interview.
+But if anybody can help out there, it sure would make a cool interview.
 
 [02:44:36] Caller 31 (Corky):  
 Well, I will. I'll copy this and send it to you, and I'll make a couple of phone calls and alert the paper that you might call them.
@@ -3122,11 +3119,8 @@ You're probably
 [02:45:28] Caller 32:  
 Right.
 
-[02:45:28] Art Bell:  
-The
-
-[02:45:29] Caller 32:  
-Other thing is, I have a big dish, and I was doing some surfing yesterday, and you know how they'll show shows early on network feeds. and wild
+[02:45:28] Caller 32:  
+The other thing is, I have a big dish, and I was doing some surfing yesterday, and you know how they'll show shows early on network feeds. and wild
 
 [02:45:46] Art Bell:  
 Feeds are called
@@ -3237,7 +3231,7 @@ And so it depends on the event. A lot of many times, I would prefer an event to 
 Well, yeah, it is. Yeah, and it makes a lot of sense. Quick story I'd like to relate to you. I loaned a copy of your book to my brother, whose boss started listening. Oh. And when you returned the book to my brother, he said, " I asked how he liked it, and he said, ' I I really enjoyed it. There was a lot of information that I didn't know, and I said, " Yeah, there is." And he said, " For example, I didn't know Art was a ham," and I said, " Oh, yeah. The more you listen to him, he's a real cut up. He is a ham." And he started laughing. He says, " No, I meant ham radio."
 
 [02:49:42] Art Bell:  
-Absolutely, buried in ham radio all my life, and and and Busman's Holiday. Thank you very much for the call. I'm radio here. Radio really has been my life. You know, you hear people say that kind of thing, but it really has been since I was old enough to begin taking my mom's appliances apart. I took I took a lot of appliances apart. I got in a lot of trouble about that. Since that moment, and that was shortly after I could walk, I have been fascinated by electronics, by radio, and my whole life has been devoted to that. And when I'm not doing it here, then I'm doing it elsewhere. For example, when I get off here in a few minutes, you know the show's about to come to an end. I have an antenna to fix. I have an N connector to put on some coax, and I hate N connectors. Hams will know what I'm talking about. They're horrible. So, one way or the other, I'm consistently involved in radio up to my neck. First time caller line, you're on the air. Hello.
+Absolutely, buried in ham radio all my life, and Busman's Holiday. Thank you very much for the call. I'm radio here. Radio really has been my life. You know, you hear people say that kind of thing, but it really has been since I was old enough to begin taking my mom's appliances apart. I took I took a lot of appliances apart. I got in a lot of trouble about that. Since that moment, and that was shortly after I could walk, I have been fascinated by electronics, by radio, and my whole life has been devoted to that. And when I'm not doing it here, then I'm doing it elsewhere. For example, when I get off here in a few minutes, you know the show's about to come to an end. I have an antenna to fix. I have an N connector to put on some coax, and I hate N connectors. Hams will know what I'm talking about. They're horrible. So, one way or the other, I'm consistently involved in radio up to my neck. First time caller line, you're on the air. Hello.
 
 [02:50:54] Caller 34:  
 Yeah. Good morning, Art.

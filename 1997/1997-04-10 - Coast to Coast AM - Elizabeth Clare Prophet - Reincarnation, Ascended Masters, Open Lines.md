@@ -239,7 +239,7 @@ You have not.
 No.
 
 [00:28:44] Art Bell:  
-He talked about the various planes as well, and I was I was just wondering if if if you would, but apparently not.
+He talked about the various planes as well, and I was just wondering if you would, but apparently not.
 
 [00:28:51] Elizabeth Clare Prophet:  
 I should get a hold of that book. But getting back to these these individuals in this mansion.
@@ -368,7 +368,7 @@ Right.
 Now this is a grave disservice. People have bought it, and so they say, "Well, I'll just go and confess, and or maybe I won't even confess at all. I'll just take life at will, any any time, anywhere I please."
 
 [00:39:18] Art Bell:  
-Well, it's kind of like a Fat Tuesday, I guess, huh? Where you you you can go out and sin to your heart's delight, and and then you've got to get real religious for a while, and it's apparently forgiven. Or sin on Saturday and confess on Sunday. I have always had a hard time buying that concept. Once you've committed something wrong, it seems to me expressing sorrow over that doesn't change it in the end, does it?
+Well, it's kind of like a Fat Tuesday, I guess, huh? Where you can go out and sin to your heart's delight, and then you've got to get real religious for a while, and it's apparently forgiven. Or sin on Saturday and confess on Sunday. I have always had a hard time buying that concept. Once you've committed something wrong, it seems to me expressing sorrow over that doesn't change it in the end, does it?
 
 [00:39:46] Elizabeth Clare Prophet:  
 No, but we have a record of what happened, and Saint Germain has come to our rescue with his gift of the Violet Flame. And the Violet Flame of the Holy Spirit is actually an energy that transmutes our wrongs, so that we don't have to keep carrying them. So what I'm going to be teaching this coming weekend is how to use mantras, how to use dynamic decrees to call forth the Violet Flame to transmute errors that you have made. I think all of us have known a moment in our lives when we were very unkind to someone.
@@ -1285,11 +1285,8 @@ Well, I just felt that the the Catholic Church, so to speak, as an organization,
 [01:50:26] Elizabeth Clare Prophet:  
 Well,
 
-[01:50:26] Caller 10:  
-I
-
 [01:50:26] Elizabeth Clare Prophet:  
-Would, I would suggest that you take up the teachings of the Ascended Masters, so that you can come to the realization that so much has been taken out of Christianity that we have a watered-down religion that is not going to be able to serve us when we have to fight a bar a battle of Armageddon, whether within ourselves or on a planetary scale. And I think that that's what happened at the Council of Nicaea-that we lost reincarnation, so we lost our reason for being.
+I would, I would suggest that you take up the teachings of the Ascended Masters, so that you can come to the realization that so much has been taken out of Christianity that we have a watered-down religion that is not going to be able to serve us when we have to fight a bar a battle of Armageddon, whether within ourselves or on a planetary scale. And I think that that's what happened at the Council of Nicaea-that we lost reincarnation, so we lost our reason for being.
 
 [01:50:57] Art Bell:  
 Elizabeth, are there writings that live today that document what originally was in the Bible with regard to reincarnation? Are there actual writings?
@@ -1340,7 +1337,7 @@ I can give you my eight hundred number: 1-800-437-3366.
 Three seven, three three six six. Okay, that's one eight hundred four three seven three three, six
 
 [01:52:56] Caller 11 (Richard):  
-Six. And and and people are welcome to come and visit and take part if you like.
+Six. And people are welcome to come and visit and take part if you like.
 
 [01:53:01] Elizabeth Clare Prophet:  
 You're most welcome, and we'd like to see you there.
@@ -2051,16 +2048,16 @@ Right about 1:32 o'clock our time. I mean, Art, it looked like a Hollywood openi
 Well, in today's society, you might suggest it was, and people would believe it. Hollywood did it.
 
 [02:45:51] Caller 26:  
-Well, I can imagine what would happen if some of our ancient ancestors had seen that. That's true. So it was. I mean, I just stood there for a half hour and just watched it. It's about ten degrees out there too. Do
+Well, I can imagine what would happen if some of our ancient ancestors had seen that. That's true. So it was. I mean, I just stood there for a half hour and just watched it. It's about ten degrees out there too.
 
 [02:46:03] Art Bell:  
-You happen to recall, Father Martin?
+Do you happen to recall, Father Martin?
 
 [02:46:07] Caller 26:  
-Yes. Do
+Yes.
 
 [02:46:09] Art Bell:  
-You remember what he said about seven to ten days or so, something in the skies? Watch it. Correct.
+Do you remember what he said about seven to ten days or so, something in the skies? Watch it. Correct.
 
 [02:46:15] Caller 26:  
 And I don't know if that's it because, quite simply, it could have been that part of that flare that we're supposed to go through from the sun.

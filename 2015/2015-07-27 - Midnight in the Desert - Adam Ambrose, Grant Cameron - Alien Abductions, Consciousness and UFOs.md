@@ -638,7 +638,7 @@ Oh, absolutely. It as I said, it absolutely turned my whole life around. I mean,
 Well, actually, if you had two 180-degree shifts, you're right back where you began, right back where you started.
 
 [01:03:15] Grant Cameron:  
-I started before I got into UFOs. I was doing-I was interested in Edgar Cayce, and I was interested in near death studies. I had done a study at a hospital where I'd gone to study dying cancer patients and stuff like that, and asked all these questions about near death work. I've come right back to where I started back in the 1970s. I had no interest in UFOs, none whatsoever. The only reason I went out to see this UFO thing was because the whole town was seeing it. It was a-it was a viral story in the city where I lived, and I went out believing I wouldn't see anything, and when I saw it, I just literally could not believe what I had seen.
+I started before I got into UFOs. I was doing-I was interested in Edgar Cayce, and I was interested in near death studies. I had done a study at a hospital where I'd gone to study dying cancer patients and stuff like that, and asked all these questions about near death work. I've come right back to where I started back in the 1970s. I had no interest in UFOs, none whatsoever. The only reason I went out to see this UFO thing was because the whole town was seeing it. It was a viral story in the city where I lived, and I went out believing I wouldn't see anything, and when I saw it, I just literally could not believe what I had seen.
 
 [01:03:50] Art Bell:  
 Oh, I so totally get that, honest, I do, Grant. What I want you to do is hold tight. We're going to do an early break. It gives us a little more time on the other side. A religious, like an article of faith. It is that, right? How about the rest of you? Those of you who have seen something really close up, how's that affected your life? This is Midnight.
@@ -668,7 +668,7 @@ Let me give you a question. Question 185. 413 people replying. The question is, 
 Wow. Well, of course, they're probably on a site that kind of leans that way anyway, right?
 
 [01:07:55] Grant Cameron:  
-A site? Well, no, these are people that are being questioned. What's happened is they've, they've gone to the experiencers to find out the para- the, the common elements in the experiencers.
+A site? Well, no, these are people that are being questioned. What's happened is they've, they've gone to the experiencers to find out the para- the common elements in the experiencers.
 
 [01:08:05] Art Bell:  
 All right. But what I'm saying is these are experiencers, so you would expect it to be skewed in that direction. For example, if somebody were to ask me a question, I've had a close encounter, and I'm heck yeah, I'm going to answer yes. Yeah, okay, so that's fair. All right, so if you would give me this thing that I'm hearing about with you about Vice President Dick Cheney, incidentally, they just found out where he was hiding. There's something to do with Cheney and UFOs. What's up?

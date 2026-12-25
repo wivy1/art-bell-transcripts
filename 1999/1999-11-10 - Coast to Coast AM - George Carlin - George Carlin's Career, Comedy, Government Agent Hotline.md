@@ -1150,7 +1150,7 @@ Yeah.
 Well,
 
 [01:30:47] George Carlin:  
-It can. It can. It's a it's a it's a wonderful thing that we have these minds and we can consider this these things, this stuff. But it can drive you a little crazy, Art.
+It can. It can. It's a wonderful thing that we have these minds and we can consider this these things, this stuff. But it can drive you a little crazy, Art.
 
 [01:31:00] Art Bell:  
 There's a gazillion things I could think to ask you about today. The president came out today and said that Y2K is not going to be a problem. And then his own committee said that half of the 911 systems in the U.S. are not compliant. And the president said, "Our savings and our safety are intact. No problem."
@@ -1273,7 +1273,7 @@ Yes.
 What do you think of Las Vegas now?
 
 [01:37:41] George Carlin:  
-Well, I'm kind of separate from this culture here. The one good thing, and I'll get back to your the basic part of your question. The one good thing these days here is that there are really a lot of first-class restaurants now. There might be 20 to 30 restaurants where you can really count on the food, but. this is this is what it what it shows itself to be. I don't, you know, I work in theaters primarily. I do about a hundred or 120 theaters and concert halls a year. Most of them are about 2,500 seaters, and and that is my general my general career along with my HBO shows. And I come here about 10 or 12 weeks a year to give a little rest to those markets that I'm usually going to Seattle and Miami and Pittsburgh. And you have to rest them a little bit. You can't be going back every year. So I get down. I can earn a little money here, and and I can stay in one place for two or three weeks at a time. I don't have to pack every day. I can write. Oh, sure. Yeah. So that's my reason for being here. But and that's the the only reason I can tolerate it because it does something for me. It's tit for tat. I'm not a schmoozer. I'm not a hangout guy. I never hung out with show business people. I don't know many of them. I don't have a lot of industry friends. I have a small circle of friends. Most of them are unrelated to show business. So here I'm a kind of alien. There's a topic for us. I'm a kind of alien, and I—
+Well, I'm kind of separate from this culture here. The one good thing, and I'll get back to your the basic part of your question. The one good thing these days here is that there are really a lot of first-class restaurants now. There might be 20 to 30 restaurants where you can really count on the food, but. this is this is what it what it shows itself to be. I don't, you know, I work in theaters primarily. I do about a hundred or 120 theaters and concert halls a year. Most of them are about 2,500 seaters, and that is my general career along with my HBO shows. And I come here about 10 or 12 weeks a year to give a little rest to those markets that I'm usually going to Seattle and Miami and Pittsburgh. And you have to rest them a little bit. You can't be going back every year. So I get down. I can earn a little money here, and I can stay in one place for two or three weeks at a time. I don't have to pack every day. I can write. Oh, sure. Yeah. So that's my reason for being here. But and that's the only reason I can tolerate it because it does something for me. It's tit for tat. I'm not a schmoozer. I'm not a hangout guy. I never hung out with show business people. I don't know many of them. I don't have a lot of industry friends. I have a small circle of friends. Most of them are unrelated to show business. So here I'm a kind of alien. There's a topic for us. I'm a kind of alien, and I—
 
 [01:39:12] Art Bell:  
 Do you find you withdraw more and more and more?
@@ -1654,7 +1654,7 @@ I'd have to say I don't know the answer to that.
 In other words, if something happened, are you more likely to mentally reject it or embrace it?
 
 [01:58:19] George Carlin:  
-Oh no, I would be open to it. At least that's my opinion. Standing here now, I can't tell you what would happen under a given circumstance. But my feeling is, my knowledge of myself is such that I feel I would be. I would say, Oh please, come on down here. Let's talk. Can I have a shirt like that? Let me have one of those funny hats. I mean, I'm being a little flip here, but I know that I am open and willing to experience some of this because I think there is there is so much unexplained and so much potential beyond this limited human experience and this spectrum that we can perceive. This limited visual spectrum and and audio spectrum that we that we perceive, I think there's just much more, and I wish my radar were better.
+Oh no, I would be open to it. At least that's my opinion. Standing here now, I can't tell you what would happen under a given circumstance. But my feeling is, my knowledge of myself is such that I feel I would be. I would say, Oh please, come on down here. Let's talk. Can I have a shirt like that? Let me have one of those funny hats. I mean, I'm being a little flip here, but I know that I am open and willing to experience some of this because I think there is so much unexplained and so much potential beyond this limited human experience and this spectrum that we can perceive. This limited visual spectrum and audio spectrum that we perceive, I think there's just much more, and I wish my radar were better.
 
 [01:59:06] Art Bell:  
 Do you think that it's more likely that we are a product of the God of the Bible we talked about earlier, or perhaps intervention by others?
@@ -1759,7 +1759,7 @@ Well, okay, fine. Now that I agree to, I agree with. Let me let me point somethi
 All right.
 
 [02:11:13] George Carlin:  
-I have often confronted. Well, originally I confronted it for myself, but I've been confronted with the idea of you know when does one sell out? When have you sold out? Yeah. And I have a problem with people who try to make that a black or white issue. To me, the idea of compromise or adjustment is is on a scale. It's on a continuum. The most the purest person in the world would have to live in the woods and eat bark and make his own clothing to be truly pure. I mean, even Ted Kaczynski, who hated technology, used a typewriter to type his manifesto. Absolutely. And he rode buses, the interstate bus system, to go to a post office to mail the United States government to mail his bombs, which were also a form of crude technology. And certainly, no one would say, "Well, Ted's a sellout." So these things exist on a scale, a sliding scale, and each person must decide how much of an adjustment or compromise, if you will, they are going to make in order to do the thing that's important to them, in order to continue to be the person they they want to be. And I have to sell tickets. I have to sell CDs. I have to be in the commercial world. I talked about my IRS problem. That's only because I earned big, so I'm not pure. I don't, you know, I don't say that that's my scene. My scene is that I try to to keep as much of my of my values intact as I can and still exist in this world and not be some sort of a martyr when everyone else is running around taking care of their selves.
+I have often confronted. Well, originally I confronted it for myself, but I've been confronted with the idea of you know when does one sell out? When have you sold out? Yeah. And I have a problem with people who try to make that a black or white issue. To me, the idea of compromise or adjustment is is on a scale. It's on a continuum. The most the purest person in the world would have to live in the woods and eat bark and make his own clothing to be truly pure. I mean, even Ted Kaczynski, who hated technology, used a typewriter to type his manifesto. Absolutely. And he rode buses, the interstate bus system, to go to a post office to mail the United States government to mail his bombs, which were also a form of crude technology. And certainly, no one would say, "Well, Ted's a sellout." So these things exist on a scale, a sliding scale, and each person must decide how much of an adjustment or compromise, if you will, they are going to make in order to do the thing that's important to them, in order to continue to be the person they they want to be. And I have to sell tickets. I have to sell CDs. I have to be in the commercial world. I talked about my IRS problem. That's only because I earned big, so I'm not pure. I don't, you know, I don't say that that's my scene. My scene is that I try to keep as much of my values intact as I can and still exist in this world and not be some sort of a martyr when everyone else is running around taking care of their selves.
 
 [02:12:58] Art Bell:  
 Did you read? Did you ever read Kaczynski's manifesto?
@@ -1861,7 +1861,7 @@ Well, all during my album career, and before that, when I had an earlier surge o
 So you you save the controversy for the albums or the HBOs.
 
 [02:20:32] George Carlin:  
-Yeah, HBO is my real art, you know, and I refer to it as art, even though that's your first name, Art. I know it sounds pretentious sometimes for a comedian to to use the word art. It is entertainment first, but there's an artistic process on. It's a writing job, and and you are interpreting the world through your own prism. So that's an artistic process. And and I go to HBO just to show pictures of what I do. It's really essentially nothing but my theater act shown in your home, the same way a baseball game is. The baseball game happens in the stadium, but they show them at home unchanged. That's what I do for HBO.
+Yeah, HBO is my real art, you know, and I refer to it as art, even though that's your first name, Art. I know it sounds pretentious sometimes for a comedian to use the word art. It is entertainment first, but there's an artistic process on. It's a writing job, and you are interpreting the world through your own prism. So that's an artistic process. And I go to HBO just to show pictures of what I do. It's really essentially nothing but my theater act shown in your home, the same way a baseball game is. The baseball game happens in the stadium, but they show them at home unchanged. That's what I do for HBO.
 
 [02:21:10] Art Bell:  
 Do people write stuff for you, or do you write it?
@@ -1885,7 +1885,7 @@ Only time I ever had anything written was when I would be on a variety show in t
 Oh yeah.
 
 [02:21:27] George Carlin:  
-That I've that I've written everything, and that I don't need help. This is a self-contained unit.
+That I've written everything, and that I don't need help. This is a self-contained unit.
 
 [02:21:33] Art Bell:  
 Do you ever wonder? And I ask a lot of famous people about this because Ted Turner once said on a Pinnacle show I saw him, and he said, you know, having all this money, having everything, the CNN, the whole thing that I've got, he said at the end of the day, it's all kind of an empty bag. That's what he said. It's kind of an empty bag. He's got so much money, so much everything, it doesn't mean much to him anymore. It's an empty bag.
@@ -2440,7 +2440,7 @@ No, you know something. I watched it in a hotel and fell asleep in the middle of
 Well, being a skeptic of the paranormal, I would suggest that movie to you at a moment when you can stay awake. Look, it has been, boy, has it been fun having you on the air. You promised two hours, and that's exactly what you have given me, is two hours.
 
 [02:48:15] George Carlin:  
-Well, thank you. You know, I really thank you for the chance to to be myself and to show my flaws and weaknesses and to show some of my strengths and to tell you the things I feel. And I do love your show, and I hope you do it forever and ever.
+Well, thank you. You know, I really thank you for the chance to be myself and to show my flaws and weaknesses and to show some of my strengths and to tell you the things I feel. And I do love your show, and I hope you do it forever and ever.
 
 [02:48:30] Art Bell:  
 Thank you, George.

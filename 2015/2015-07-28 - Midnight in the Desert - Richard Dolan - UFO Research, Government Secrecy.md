@@ -639,7 +639,7 @@ And you know we say, well, it's the most well-known secret place in the world, b
 You bet your life, literally, if you try to get there. So
 
 [01:40:12] Richard Dolan:  
-And this is part of the this is part of the really important element of the UFO mystery, which is the secret technology program of which S-4 is a part of, and I'm sure there are other facilities that are part of it. And I really think what they're trying to do, among other things, is weaponize this technology.
+And this is part of the really important element of the UFO mystery, which is the secret technology program of which S-4 is a part of, and I'm sure there are other facilities that are part of it. And I really think what they're trying to do, among other things, is weaponize this technology.
 
 [01:40:27] Art Bell:  
 Yes.

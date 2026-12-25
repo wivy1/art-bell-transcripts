@@ -29,7 +29,7 @@ It is an adventure. That's for darn sure, Whitley. It's been a while in more way
 Oh yeah.
 
 [00:04:03] Art Bell:  
-And and it's become very hot, hasn't it? UFO wise.
+And it's become very hot, hasn't it? UFO wise.
 
 [00:04:07] Whitley Strieber:  
 Well, it's very hot. Incidentally, that Telstar 4 satellite shut down at just about nine this morning because of a short circuit in its primary power bus.
@@ -116,7 +116,7 @@ But again, to me, there you go. We've got the paranormal and ufology is sort of 
 Yeah, it's all one thing. I hate it when I see these people trying to turn this into something where we're saying, well, these are aliens from another planet. On the one hand, on the other hand, there's fascinating stuff like the Mars effect. What does it mean?
 
 [00:11:07] Art Bell:  
-Well, does it mean just the the very proximity of Mars itself has some kind of oh I don't know what would be the right word. Some sort of vibratory, dimensional effect on Earth and Earthlings, or is it, you know, something coming from Mars? Or I mean,
+Well, does it mean just the very proximity of Mars itself has some kind of oh I don't know what would be the right word. Some sort of vibratory, dimensional effect on Earth and Earthlings, or is it, you know, something coming from Mars? Or I mean,
 
 [00:11:25] Whitley Strieber:  
 We have a on our website right now. We have a fascinating paper. It's been rewritten, and the scientist who wrote it rewrote it in nontechnical terms, so it's easy to read by a particle physicist from Spain, Beatriz Gato-Rivera, who suggests that maybe we are embedded in a much larger galactic civilization, in the same way the mountain gorilla is embedded in our civilization and has only just the smallest amount of access to what's really going on. It's an interesting idea, isn't it? Now you take that with the Mars effect, and you look at the Chilbolton crop circle form crop formation.
@@ -251,7 +251,7 @@ But we ought to play that Johnny Cash, “The Highwayman.” That's all about re
 No,
 
 [00:24:47] Art Bell:  
-And he was wondering if it was, you know, similar here, and and so that was kind of interesting, and in a sort of a blind way, he just put a stamp on a lot of what you just said. It's going nuts down there.
+And he was wondering if it was, you know, similar here, and so that was kind of interesting, and in a sort of a blind way, he just put a stamp on a lot of what you just said. It's going nuts down there.
 
 [00:24:58] Whitley Strieber:  
 Ern, before we go on, I want to. People are writing me emails asking where to find this on my website. You know, the news changes every day on the site, and this is not today's news. They need to put British Columbia into the search engine, and the and the the helicopter, the the helicopter we're going to talk about, they need to put the word Brighton into the search engine, and they'll get all of those stories that way. But you know, I did not know until this moment that it's going so big down in Mexico. I knew about the UK. It's big in Canada, in the UK. It's happening across the US. There was even, as I said or alluded to earlier, a police helicopter taping a UFO in in the UK. The jury is in on this stuff, and yet the American media is dead silent. I think it's a controlled media. I don't think it's really free anymore in any sense that we used to be. And one of the things that they they don't like to talk about is this. And it could be, of course, that they don't want to talk about it because it's now obvious that they've been laughing about it for years and blowing it off, and that's wrong. They've made a mistake.
@@ -1018,7 +1018,7 @@ Magic, of course, can be used for lighter, cheerier things as well. For example,
 Yes, she can.
 
 [01:22:00] Art Bell:  
-Through the use of this this sort of thing, and this is going to perk up a lot of ears out there, I'm sure. Or the opposite, I would imagine, a man can get his woman. If you really wanted to attract somebody to you, what manner would you use? How would you do that? And how successful can you imagine it would be?
+Through the use of this sort of thing, and this is going to perk up a lot of ears out there, I'm sure. Or the opposite, I would imagine, a man can get his woman. If you really wanted to attract somebody to you, what manner would you use? How would you do that? And how successful can you imagine it would be?
 
 [01:22:24] Evelyn Paglini:  
 If you're a person that's just starting out, again, if you don't have a real good foundation in meditation and visualization. Then let's say you'd have to repeat it several times only because your power isn't there. But what you would do is use again that the psychology of color. You would use the color of red, and you would use let's say an image candle, which is a wax figure, and it comes in a gender of either a male or a female.

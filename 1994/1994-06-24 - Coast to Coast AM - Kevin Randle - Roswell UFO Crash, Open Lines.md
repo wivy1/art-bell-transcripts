@@ -22,7 +22,7 @@ Thank you. I think I'm actually in Vancouver.
 Are you, are you in Vancouver?
 
 [00:04:37] Kevin Randle:  
-I'm, I'm across the river from Portland.
+I'm across the river from Portland.
 
 [00:04:39] Art Bell:  
 Okay, very good.
@@ -90,7 +90,7 @@ All right. Down in New Mexico, Representative Schiff there, of course, has start
 [00:08:44] Kevin Randle:  
 From what we understand, that's exactly what they're doing. They're looking at this event in the context of other similar events. For example, an experimental aircraft crashes. How did the military respond to that? What did they do? How much money was spent? And putting it in that kind of a context, looking to see if they can trace the paper trail.
 
-We have we have records from flight crew members, for example, their their personal flight logs showing some of these flights. So we can document some of this ourselves. And and so from what we understand, the GAO investigation is going to look for those sorts of things, look to see what kind of records should have been created.
+We have records from flight crew members, for example, their personal flight logs showing some of these flights. So we can document some of this ourselves. And and so from what we understand, the GAO investigation is going to look for those sorts of things, look to see what kind of records should have been created.
 
 [00:09:20] Art Bell:  
 What about for, yeah? What about, for example, cargo manifests?

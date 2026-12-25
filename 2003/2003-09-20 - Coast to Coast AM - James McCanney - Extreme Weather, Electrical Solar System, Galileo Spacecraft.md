@@ -184,7 +184,7 @@ Yeah, I just I just heard about it myself.
 Yeah, they're taking a bit of a sinister twist. I mean, Gillette products are having them built in. They're almost like microdots on the products now. They're so small. Yeah, they're active throughout the lifetime of the product, and they're not just like a normal product would be a barcode, which would be the same throughout the whole range. You know, each item, not individual item, but each like the range of the thing would have the same number. Here, every single individual item has a different number.
 
 [00:34:12] Art Bell:  
-We we really live in a big brother world now, don't we?
+We really live in a big brother world now, don't we?
 
 [00:34:15] Caller 3 (Jeff):  
 Yeah, in the UK, they've even had a situation where it's a bit of a stink because people have been photographed while taking the things off the shelf, just normal purchases. They've been claiming it's an anti-shoplifting measure, but these are completely innocent people being put on videotape.
@@ -339,7 +339,7 @@ Art, I'm in Minnesota.
 Minnesota, huh? All right. Well, you were not affected or didn't feel the effects. I take it of Hurricane Isabel there.
 
 [00:46:02] James McCanney:  
-No, we we missed that one.
+No, we missed that one.
 
 [00:46:04] Art Bell:  
 I see. Okay. Well, so whose fault was it?
@@ -354,7 +354,7 @@ Yeah.
 Well, I don't. I don't really expect you to answer that.
 
 [00:46:14] Art Bell:  
-We are going to discuss the weather, aren't we? So why don't we begin by having you give us an overview of of your research? In other words, traditional weather theory, and then comparing it to what you believe to be true, so that we can get an idea of where you're coming from, and then ask questions.
+We are going to discuss the weather, aren't we? So why don't we begin by having you give us an overview of your research? In other words, traditional weather theory, and then comparing it to what you believe to be true, so that we can get an idea of where you're coming from, and then ask questions.
 
 [00:46:32] James McCanney:  
 Well, traditional weather theory for the main controllers of our Earth system, one is that the claim that solar light comes down to the Earth's surface, and then somehow magically comes up and drives the jet streams. And my concept is that the jet streams are actually electrical bands of ions and electrons in the upper atmosphere,
@@ -426,7 +426,7 @@ Almost 400 volts coming from where?
 That's the atmospheric vertical field. That's what Tesla pulled his energy from, and that's what we could be doing with our grid system. But absolutely, you have basically a small collector there, and the vertical electric field is quite large. It's just that we have a very good dielectric material called air, which holds that. Ultimately, the ionosphere, which we were talking about, up above us, at bay in a capacitor. So basically, we're sitting under a tremendous capacitor, and of course.
 
 [00:51:24] Art Bell:  
-So was was Tesla right?
+So was Tesla right?
 
 [00:51:26] James McCanney:  
 Absolutely.
@@ -512,7 +512,7 @@ Good. More. Hit it all at once, and of course, at that point, things begin to tr
 A tremendous, tremendous power surge, and that's that's the thing that nobody is talking about in the analysis. Is where did the power come from?
 
 [00:56:31] Art Bell:  
-Well, you you just told us, but I mean that's such an incredible allegation to make that, or you were, I mean, did somebody slip this under your door? Do you know this to be true from multiple sources? This how?
+Well, you just told us, but I mean that's such an incredible allegation to make that, or you were, I mean, did somebody slip this under your door? Do you know this to be true from multiple sources? This how?
 
 [00:56:47] James McCanney:  
 Well, what it's like you enter a crime scene, and the and the cat with the feather in its mouth just ate the canary, and you look at the evidence and you say, what happened here? First of all, you have to determine where a thousand megawatts of power came from.

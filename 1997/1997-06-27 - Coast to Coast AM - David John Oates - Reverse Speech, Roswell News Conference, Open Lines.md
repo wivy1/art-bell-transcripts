@@ -2110,10 +2110,10 @@ Hi, this is Dave.
 Hi, Dave.
 
 [02:46:31] Caller 8 (Dave):  
-I'm from St. Louis, Elsberry. Maybe you've heard Elsberry. We've had a few sightings out this
+I'm from St. Louis, Elsberry. Maybe you've heard Elsberry. We've had a few sightings out this way.
 
 [02:46:37] Art Bell:  
-Way. Where is that?
+Where is that?
 
 [02:46:38] Caller 8 (Dave):  
 Elsberry, Missouri. It's a little community, a little bit north of St. Louis.

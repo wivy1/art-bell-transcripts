@@ -2882,7 +2882,7 @@ I'm on the air now, or-
 Yes.
 
 [02:28:01] Caller 26:  
-Okay. Well, let's see. My story is when I, back when I was in, back when I was in college, I woke up around three o'clock in the morning one morning and there was a woman standing next to my bed and I remember exactly what she was wearing. She was wearing a like you know like a black dress and she had a navy blue polka dotted apron on, and she was holding like she was you know she had rubber gloves on, and she was like she was holding a towel in her hands, and-
+Okay. Well, let's see. My story is when I, back when I was in college, I woke up around three o'clock in the morning one morning and there was a woman standing next to my bed and I remember exactly what she was wearing. She was wearing a like you know like a black dress and she had a navy blue polka dotted apron on, and she was holding like she was you know she had rubber gloves on, and she was like she was holding a towel in her hands, and-
 
 [02:28:42] Art Bell:  
 Only a woman would remember the fashion statement made by the entity. But go ahead.

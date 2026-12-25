@@ -2733,7 +2733,7 @@ Okay.
 And once I got into the room, you know, I was so freaked out. I ran back downstairs and waited for my parents, and then I slept in the car that night.
 
 [01:35:57] Art Bell:  
-Pretty interesting, but it's very hard for a jury to judge something like that-a blue-a blue orb.
+Pretty interesting, but it's very hard for a jury to judge something like that-a blue orb.
 
 [01:36:04] Caller 39 (Frank):  
 Sure, yeah, you know, it's maybe one of the jury members had a similar experience or you know something like that.

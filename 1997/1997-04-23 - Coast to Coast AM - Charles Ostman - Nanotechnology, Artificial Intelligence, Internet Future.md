@@ -286,7 +286,7 @@ Imagine if you magnify that by an order of magnitude. I can see some very seriou
 Trouble with the military is though they'd want to influence that decision.
 
 [00:30:46] Charles Ostman:  
-Oh, of course, and I'm not. I'm not. I'm just explaining the the logic of how we're getting to where we're going.
+Oh, of course, and I'm not. I'm not. I'm just explaining the logic of how we're getting to where we're going.
 
 [00:30:51] Art Bell:  
 I understand.
@@ -388,7 +388,7 @@ Right. A bunch of them failed before they even got exposed, by the way. Some hav
 All right.
 
 [00:39:06] Charles Ostman:  
-And and I want to submit to you the following thing.
+And I want to submit to you the following thing.
 
 [00:39:09] Art Bell:  
 Well, no, let the following thing be submitted after the news. Oh, okay. Sorry,
@@ -430,7 +430,7 @@ That's about right.
 What is what is technically feasible using current engineering paradigms? What what speed can be reasonably expected before we go biological?
 
 [00:45:34] Charles Ostman:  
-Okay, and and actually you define that quite well because it's not going to be making more or faster the same. It's going to a different, entirely different process altogether. But in our current modality, you start to approach a gigahertz. Let's say then things get very funny indeed, because everything looks like an antenna. You have RF signatures which simply pollute everything and begin to distort it. I mean, people can do gallium arsenide and other specialized materials at two and plus gigahertz now, but those require very unusual packaging and routing techniques and the whole engineering subscience of that, which is not ever going to really get into
+Okay, and actually you define that quite well because it's not going to be making more or faster the same. It's going to a different, entirely different process altogether. But in our current modality, you start to approach a gigahertz. Let's say then things get very funny indeed, because everything looks like an antenna. You have RF signatures which simply pollute everything and begin to distort it. I mean, people can do gallium arsenide and other specialized materials at two and plus gigahertz now, but those require very unusual packaging and routing techniques and the whole engineering subscience of that, which is not ever going to really get into
 
 [00:46:08] Art Bell:  
 Commerce. In other words, five times the speed of the 200 megahertz.
@@ -679,7 +679,7 @@ Yes, but all things have a have an event horizon. Correct. The point being that 
 They're talking about creating an artificial event horizon. Is that
 
 [01:07:39] Charles Ostman:  
-Sense? Yes. And and but the the point I'm trying to get at is it's mostly theory now. I don't know if the folks in Finland really did this or not. It's kind of a mystery. But the point is, I've talked to lots of people that have, you know, just very elaborately worked out theories. If only we could have the materials by which to construct the device that would have the energy densities required to make this thing happen with nano technology. See, in today's world, engineering is confined to the materials and manufacturing processes currently available. In the nano world, you invert that process. You construct the molecules and or the materials with the properties to suit the design. The design drives the material, not the other way around. Therefore, I mean, chemical-based rockets and all that kind of stuff-totally ridiculous. That's like trying to, you know, walk across the continent or something. It's just not just absolutely impractical.
+Sense? Yes. And and but the point I'm trying to get at is it's mostly theory now. I don't know if the folks in Finland really did this or not. It's kind of a mystery. But the point is, I've talked to lots of people that have, you know, just very elaborately worked out theories. If only we could have the materials by which to construct the device that would have the energy densities required to make this thing happen with nano technology. See, in today's world, engineering is confined to the materials and manufacturing processes currently available. In the nano world, you invert that process. You construct the molecules and or the materials with the properties to suit the design. The design drives the material, not the other way around. Therefore, I mean, chemical-based rockets and all that kind of stuff-totally ridiculous. That's like trying to, you know, walk across the continent or something. It's just not just absolutely impractical.
 
 [01:08:35] Art Bell:  
 Blunderbuss.
@@ -1066,7 +1066,7 @@ Yep.
 It's really hard to understand where he's coming from and where he's going.
 
 [01:35:11] Art Bell:  
-Well, I I think I do sort of grasp it. I I I, I like you though, am missing parts of it, but I'm, I'm smart enough to know that what I'm hearing is right. What is your understanding? Let, let me ask you, probably
+Well, I think I do sort of grasp it. I like you though, am missing parts of it, but I'm smart enough to know that what I'm hearing is right. What is your understanding? Let, let me ask you, probably
 
 [01:35:26] Caller 5:  
 About ten percent.
@@ -1132,7 +1132,7 @@ All right. All right, Charles. Hold on. We're at the bottom of the hour. It is t
 Toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:38:54] Art Bell:  
-Stretch your mind with us a little bit this morning. What we're talking about is a whole different world, and I'll illustrate that in a moment. All right, my guest is Charles Ostman. the The subject is nanotechnology, and first I'm going to give him a very simple question, and then I'm going to give him a question he thoroughly deserves-one I don't even understand myself. Charles,
+Stretch your mind with us a little bit this morning. What we're talking about is a whole different world, and I'll illustrate that in a moment. All right, my guest is Charles Ostman. The subject is nanotechnology, and first I'm going to give him a very simple question, and then I'm going to give him a question he thoroughly deserves-one I don't even understand myself. Charles,
 
 [01:39:25] Charles Ostman:  
 Yeah.
@@ -1228,7 +1228,7 @@ Well, that's a very good question, and it's just the kind of question I try to a
 All right.
 
 [01:43:13] Charles Ostman:  
-The the one thing I can start with is saying it's not going to be a one thing. I mean, this is a really hard thing to get across because unlike say nuclear power or some other horrible poisonous thing that we created because some manufacturing process, it's not a one thing issue. It's going to be a gradation of a whole bunch of things that synergistically interact with each other. Probably the biologicals are going to be first, followed by computing changing in a way that can only begin to sort of get the essence of now, which is why I tried to communicate with you earlier. Material science is suddenly going to have a whole plethora of changes, and they'll come across in very subtle ways. You know, smart materials, things that learn about you and mold themselves. Something really simple is a class of materials called polyacrylamide gels. It's something that came out of Japan.
+The one thing I can start with is saying it's not going to be a one thing. I mean, this is a really hard thing to get across because unlike say nuclear power or some other horrible poisonous thing that we created because some manufacturing process, it's not a one thing issue. It's going to be a gradation of a whole bunch of things that synergistically interact with each other. Probably the biologicals are going to be first, followed by computing changing in a way that can only begin to sort of get the essence of now, which is why I tried to communicate with you earlier. Material science is suddenly going to have a whole plethora of changes, and they'll come across in very subtle ways. You know, smart materials, things that learn about you and mold themselves. Something really simple is a class of materials called polyacrylamide gels. It's something that came out of Japan.
 
 [01:44:00] Art Bell:  
 So in other words, we're going to be like slowly boiling frogs. The technology is going to come, and we're going to accept it as it comes.

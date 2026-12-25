@@ -762,7 +762,7 @@ Well, I guess a person would ask this about death: if it is not the end, Elaine.
 Mm-hmm.
 
 [01:00:43] Art Bell:  
-And then, then, then what you're talking about really is reincarnation. It really is reincarnation, word by any other name, still is another life, right?
+And then what you're talking about really is reincarnation. It really is reincarnation, word by any other name, still is another life, right?
 
 [01:00:53] Elaine Stevens:  
 That's right.
@@ -1418,7 +1418,7 @@ Or President Clinton. Maybe we just learned about your politics. I didn't hear n
 I thought I better shut up.
 
 [01:34:17] Art Bell:  
-In other words, we're not great people. We're, we're, we're good people, most of us, but not great. And a lot of these people who call themselves channelers. Oh yes, or sometimes hypnotherapists inevitably will tell people that seems to please stuff that pleases them. You know, you were Peter the Great in a previous lifetime, and there's too much of that going on. It is suspicious, frankly. It makes me suspicious.
+In other words, we're not great people. We're good people, most of us, but not great. And a lot of these people who call themselves channelers. Oh yes, or sometimes hypnotherapists inevitably will tell people that seems to please stuff that pleases them. You know, you were Peter the Great in a previous lifetime, and there's too much of that going on. It is suspicious, frankly. It makes me suspicious.
 
 [01:34:46] Elaine Stevens:  
 Makes me irritated. I'm glad you're only suspicious.

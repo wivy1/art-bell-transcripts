@@ -899,13 +899,13 @@ I'm not. I'm not sure that it would be because. Well, first of all, yes, it woul
 If news of that sort or a signal were actually received by SETI, do you think there would be a single blunt announcement, or do you think that it would be the information would be kind of slowly given to the public in small doses, kind of like a time-release capsule, so as not to shock?
 
 [01:35:39] Albert A. Harrison:  
-Sure. The my understanding of the desired way to go, if SETI detects something, is is to understand what it is, verify it, and verify what it is, and then get the information to the public fairly quickly, trying to you know really minimize the risk of mistakes, keep those down really really low. I have heard, of course, the excuse me, the hypothesis that there's conditioning going on, that pieces of news are being released to people, that there's movies and shows, and my only comment on that is that if in fact that's occurring, I don't think it's being done particularly skillfully.
+Sure. The my understanding of the desired way to go, if SETI detects something, is to understand what it is, verify it, and verify what it is, and then get the information to the public fairly quickly, trying to you know really minimize the risk of mistakes, keep those down really really low. I have heard, of course, the excuse me, the hypothesis that there's conditioning going on, that pieces of news are being released to people, that there's movies and shows, and my only comment on that is that if in fact that's occurring, I don't think it's being done particularly skillfully.
 
 [01:36:30] Art Bell:  
 Well, in fact, many people have accused me of being part exactly of that effort, and it is indeed very quite random. You're certainly correct, but would they be? I'm sure you've considered the social implications of a sudden announcement that a signal has been received, that information is coming, and that we are suddenly in contact. You've carefully considered the social implications of that, and so how much preparation should then be done right now?
 
 [01:37:07] Albert A. Harrison:  
-I think that people need to be educated, that agencies need to be educated, and that there needs to be some thought given to an action plan. Let me stress that the different that the different contact scenarios or versions of contact that people have in mind have very different kinds of implications. It's one thing to simply bluntly announce, “Gee, we found a radio signal, and we think it's of, we know it's extraterrestrial, and we think it's intelligent,” as compared to an announcement such as, “Well, gee, you know, 50 years ago a flying saucer crashed and we've been carrying on negotiations with this government for 50 years and they have a base in, you know, the New Mexico desert or whatever.” These are very very different kinds of situations and in the second situation, then you know some kind of gradual release of information or conditioning you know might make some sense actually.
+I think that people need to be educated, that agencies need to be educated, and that there needs to be some thought given to an action plan. Let me stress that the different contact scenarios or versions of contact that people have in mind have very different kinds of implications. It's one thing to simply bluntly announce, “Gee, we found a radio signal, and we think it's of, we know it's extraterrestrial, and we think it's intelligent,” as compared to an announcement such as, “Well, gee, you know, 50 years ago a flying saucer crashed and we've been carrying on negotiations with this government for 50 years and they have a base in, you know, the New Mexico desert or whatever.” These are very very different kinds of situations and in the second situation, then you know some kind of gradual release of information or conditioning you know might make some sense actually.
 
 [01:38:07] Art Bell:  
 All right, professor, hold on.
@@ -1658,7 +1658,7 @@ Yeah, I agree with it too. And one of the phrases I think I use in the book is t
 Well, he seemed to very much enjoy your book, and again, the book is After Contact: The Human Response to Extraterrestrial Life. Is it a big book, Doctor?
 
 [02:39:24] Albert A. Harrison:  
-Mmm, it's a-it's-it's a real-it's a real book. It's about 350 pages or so, but it's written in a way to be accessible. It is-it is-it is referenced and documented, but with little teeny footnotes in the back, not things that that annoy the reader.
+Mmm, it's a real book. It's about 350 pages or so, but it's written in a way to be accessible. It is referenced and documented, but with little teeny footnotes in the back, not things that that annoy the reader.
 
 [02:39:44] Art Bell:  
 So it's a fairly easy read.

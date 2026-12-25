@@ -224,10 +224,10 @@ I take it that you've not noted any course corrections thus far with Hale-Bopp.
 Okay, let me tell you what I believe is for the probable start of that whole business. Once the comet's discovered, the idea is what's its orbit. So, astronomers from around the world, needs to be both professional and amateur astronomers, will go out make precise measurements of its position. Then, once we have a baseline of usually two or three days, we can calculate an orbit and see what the comet's doing. Was it how far out is it? How close is it going to get to the sun or Earth, and so Hale-Bopp presented a very difficult case because it was so far out; it was very difficult to get any kind of a decent orbit for it. In fact, the first orbit, which was published, I guess, three or four days after its discovery, did indicate that it was far out and was coming in close, but that it was so uncertain. I mean, really, they had almost nothing to work with.
 
 [00:18:25] Art Bell:  
-Ah, so in other words, as they refined the the orbit of Hale-Bopp, it appeared to some people that these were course corrections.
+Ah, so in other words, as they refined the orbit of Hale-Bopp, it appeared to some people that these were course corrections.
 
 [00:18:35] Alan Hale:  
-Right. It was actually just a refinement of the orbit based on the data. It was really almost two weeks before Brian Marsden at the Central Bureau was able to finally get a valid, decent orbit out of the data he had. I mean, the the original orbit that was published a week and a half earlier was based on almost nothing. But they wanted to get some kind of an orbit out, just to have a vague idea what this thing is doing.
+Right. It was actually just a refinement of the orbit based on the data. It was really almost two weeks before Brian Marsden at the Central Bureau was able to finally get a valid, decent orbit out of the data he had. I mean, the original orbit that was published a week and a half earlier was based on almost nothing. But they wanted to get some kind of an orbit out, just to have a vague idea what this thing is doing.
 
 [00:19:00] Art Bell:  
 All right. In my lifetime, there have been a number of comets that have really been given big billing. Boy, the media just went bonkers, and this is going to be the most incredible thing you ever saw. And it poops out, and that has happened several times in my life. Hyakutake was kind of an interesting surprise, but finally we have a comet that is either meeting or exceeding the expectations, and the media, for some reason, is so silent about it, and and we'll address that bottom of the hour. That's what I want to ask you about when we come back. You remember that, folks? You remember it? It's going to be the comet of the century with these other comets, and then all of a sudden, it just sort of-it's like somebody turns the dimmer down, and it doesn't meet expectations. Well, guess what? This one does.
@@ -263,7 +263,7 @@ Okay.
 And the networks-NBC, ABC, CBS-they were all hyping it up like crazy. It's going to be incredible, and then it pooped out.
 
 [00:22:24] Alan Hale:  
-Yeah. Although I don't know how much-I don't remember how long before its actual pre-display, the the press really started coming out in the big. My experience has been the public seems to have a rather short attention span, and even though we've known about Hale-Bopp for a year and a half, and we've known that at least it possessed the potential for a decent display for that long, seemed like nobody was paying too much attention to it, with with a few exceptions. I guess you being one of them.
+Yeah. Although I don't know how much-I don't remember how long before its actual pre-display, the the press really started coming out in the big. My experience has been the public seems to have a rather short attention span, and even though we've known about Hale-Bopp for a year and a half, and we've known that at least it possessed the potential for a decent display for that long, seemed like nobody was paying too much attention to it, with a few exceptions. I guess you being one of them.
 
 [00:22:52] Art Bell:  
 Yeah.
@@ -328,7 +328,7 @@ So
 And so by the second week of April or so, the comet is well up above the horizon. It's not as close. It's higher up, and you've got at least if this comet follows the traditional thing that comets are supposed to do, whether or not this one will do it, it remains to be seen. You'll probably have our longest and our brightest tail right around that time. It seems to be the tail makes the comet more than anything else, at least to the average person.
 
 [00:25:39] Art Bell:  
-Oh, I don't know about that. I guess I would have said that before I saw yours or ours or whoever it belongs to. It is spectacular. In fact, people have no idea. Those who have been too lazy so far to get up early and lose a little sleep and go out and look. I took my wife out, who has seen a comet or two, Hyakutake and others, and I took her out about a week and a half ago, and she said, "Holy smokes!" or some derivation of that, and that's how surprised she was and how dramatic it is. I mean, it really is dramatic. now. As you know, I got a a really nice Meade for Christmas telescope, and I find less magnification more to provide a better view of the comet. I can't quite figure out why that is.
+Oh, I don't know about that. I guess I would have said that before I saw yours or ours or whoever it belongs to. It is spectacular. In fact, people have no idea. Those who have been too lazy so far to get up early and lose a little sleep and go out and look. I took my wife out, who has seen a comet or two, Hyakutake and others, and I took her out about a week and a half ago, and she said, "Holy smokes!" or some derivation of that, and that's how surprised she was and how dramatic it is. I mean, it really is dramatic. now. As you know, I got a really nice Meade for Christmas telescope, and I find less magnification more to provide a better view of the comet. I can't quite figure out why that is.
 
 [00:26:35] Alan Hale:  
 Okay, usually when you have a telescope, you're on an object this size, you're actually cutting your field down too much. You want really as wide a field as you can to grab it more of the outside detail, especially when you start looking at details on some of these maybe lower brightness structures. When you're putting on a telescope like that and putting on a magnification, you're almost looking right through it, and that really kind of tends to lessen the contrast, and you're not getting as much. Now, a telescope will certainly give you a lot of very exciting views of what's going on in the middle of the coma.
@@ -1228,7 +1228,7 @@ Specifically the infrared.
 Infrared. Okay.
 
 [01:28:09] Alan Hale:  
-Yeah, the main the installation infrared camera. I'm not directly affiliated with Hubble, but my understanding is is that there's a certain shakedown period to test the the new instruments, make sure that everything's functioning normally. You know, that there no serious problems have developed from installing the new instruments, and I presume, although I'm not really in the in the know right here, that we're still in the middle of that shakedown period as far as observing Hale-Bopp with Hubble is concerned right now. We have a problem in that you don't want to take a chance on pointing this expensive high-tech equipment at the sun and burning out all your detectors because you would do that immediately if it even got close to the sun. So there are constraints on how close can we point this instrument to the sun that we don't want to take a chance of getting anything closer. And that figure, as I understand it, is 50 degrees. And unfortunately, Hale-Bopp is within 50 degrees of the sun right now. In fact, has been for three or four months, and will continue to be within that fifty-degree forbidden zone, as it were, for another several months, and does not leave that until later this year.
+Yeah, the main the installation infrared camera. I'm not directly affiliated with Hubble, but my understanding is that there's a certain shakedown period to test the new instruments, make sure that everything's functioning normally. You know, that there no serious problems have developed from installing the new instruments, and I presume, although I'm not really in the in the know right here, that we're still in the middle of that shakedown period as far as observing Hale-Bopp with Hubble is concerned right now. We have a problem in that you don't want to take a chance on pointing this expensive high-tech equipment at the sun and burning out all your detectors because you would do that immediately if it even got close to the sun. So there are constraints on how close can we point this instrument to the sun that we don't want to take a chance of getting anything closer. And that figure, as I understand it, is 50 degrees. And unfortunately, Hale-Bopp is within 50 degrees of the sun right now. In fact, has been for three or four months, and will continue to be within that fifty-degree forbidden zone, as it were, for another several months, and does not leave that until later this year.
 
 [01:29:28] Art Bell:  
 So, when Hale-Bopp is close, we are not going to be able to point Hubble at it.
@@ -1384,7 +1384,7 @@ A step backwards, kind of, as I look at it. Yet, in a science, a society that is
 Well, here let me tell you my situation. I've been in electronics, microwave all my life, and when I began with electronics, the day those were the days when you sat down and you built your own gear, and you went out and you bought parts and you designed something, or you took somebody's circuit and put it together. Those days are long gone, and I'm long lost in terms of present-day state-of-the-art electronics, and most people are, in other words, we're down to black-box technology. If something goes wrong, you either throw it away or pull a module if it's worth enough and replace a module, but you don't understand how you fixed it. And that seems to have been what's what's happened to science. There's there's very little room anymore for the layman. It's very very specialized. Is that occurring across the spectrum?
 
 [01:38:47] Alan Hale:  
-Somewhat. I mean, I can only offer a perspective on astronomy. I guess astronomy is actually one place where the the amateur, as it were, can make contributions. I mean, we do have CCDs available these days, and there are actually quite a few amateur astronomers are making quite a few good contributions and discoveries. I can't really speak from for some of the other sciences.
+Somewhat. I mean, I can only offer a perspective on astronomy. I guess astronomy is actually one place where the amateur, as it were, can make contributions. I mean, we do have CCDs available these days, and there are actually quite a few amateur astronomers are making quite a few good contributions and discoveries. I can't really speak from for some of the other sciences.
 
 [01:39:08] Art Bell:  
 So you would encourage somebody to become an amateur astronomer, but not not necessarily pursue a full career in science.
@@ -1531,7 +1531,7 @@ Re-entering satellites.
 Sure.
 
 [01:47:33] Alan Hale:  
-Auroras. We had an aurora here a few years ago. It was like the the whole northern part of the sky is on fire. And I realize the listeners that live in the more northern latitudes go aurora, big deal.
+Auroras. We had an aurora here a few years ago. It was like the whole northern part of the sky is on fire. And I realize the listeners that live in the more northern latitudes go aurora, big deal.
 
 [01:47:44] Art Bell:  
 Yeah, I know they know all about. I lived in Anchorage. I saw you. It is a big deal, actually. It's beautiful.
@@ -1831,7 +1831,7 @@ Yes, sir.
 Well, good chance it was. And there's nothing else, Doctor. Is there in our sky right now with a long tail?
 
 [01:57:48] Alan Hale:  
-Nothing with a long tail. And there's a couple of the planets that are fairly bright. Jupiter's kind of low in the southeast right now during dawn, and that's bright. And Mars is over in the west at that time. But Hale-Bopp is in the northeast. Of course, the the two planets are just points of light. At least to the eye, they are.
+Nothing with a long tail. And there's a couple of the planets that are fairly bright. Jupiter's kind of low in the southeast right now during dawn, and that's bright. And Mars is over in the west at that time. But Hale-Bopp is in the northeast. Of course, the two planets are just points of light. At least to the eye, they are.
 
 [01:58:08] Art Bell:  
 May I ask about? We're so low on time now, but I want to ask about this. Venus, of course, is very bright. Morning sky, Venus, or evening. If you look at it and just stare at Venus with your eyes, there is an optical thing that begins to occur, and Venus looks very much like it's moving up and down, sideways, and all over the place, and it's some sort of optical illusion, I guess. That that what is it that does that?

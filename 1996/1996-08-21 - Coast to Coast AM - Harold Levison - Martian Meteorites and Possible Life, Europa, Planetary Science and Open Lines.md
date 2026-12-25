@@ -808,7 +808,7 @@ I find it very hard to believe that we've been trading material with Europa. If 
 Uh huh. All right.
 
 [01:17:18] Harold Levison:  
-I the the arguments for an ocean I think are very compelling. It's right on the hairy edge. The models show some models show it could be warm ice, and some models show it would be liquid. But if it indeed turns out to be liquid, then I think Europa is the place to really go look for life. But it's going to be tough because Europa is covered by a sheet of ice, a crust of ice.
+I the arguments for an ocean I think are very compelling. It's right on the hairy edge. The models show some models show it could be warm ice, and some models show it would be liquid. But if it indeed turns out to be liquid, then I think Europa is the place to really go look for life. But it's going to be tough because Europa is covered by a sheet of ice, a crust of ice.
 
 [01:17:50] Art Bell:  
 How thick? How thick do you think it would be?
@@ -1717,7 +1717,7 @@ That is, yeah, I think that's accepted by most scientists.
 I had a lady who called me up not long ago with a simple but interesting question. She said, "Why are the planets basically round?" And when you consider the Big Bang, she asked, "Well, were all of these planets, in essence, thrown out from the Big Bang in a liquid form, much as a drop of liquid would be thrown out if you were to just toss a glass of water up into the air?"
 
 [02:20:59] Harold Levison:  
-Well, those are very, very, very different questions. Okay, the solar system, which is the sun and the planets, formed about four billion years ago. The Big Bang is believed to have occurred something like 15 billion years ago. The number is debated by factor of two, right? It can be, you know, half as much or twice as much, depending on who you talk to. The the creation of the universe, what was believed to be created, was just a plasma, very very hot gas, and that all the stars and the planets formed through evolutionary processes that occurred inside of stars over that 10 billion years in order to set up the situation where the solar system could form. All right, so that the planets are the sun is believed to be something like third or fourth generation after the Big Bang, most of the stuff for which the rocky planets are made of actually was made inside of large stars early on.
+Well, those are very, very, very different questions. Okay, the solar system, which is the sun and the planets, formed about four billion years ago. The Big Bang is believed to have occurred something like 15 billion years ago. The number is debated by factor of two, right? It can be, you know, half as much or twice as much, depending on who you talk to. The creation of the universe, what was believed to be created, was just a plasma, very very hot gas, and that all the stars and the planets formed through evolutionary processes that occurred inside of stars over that 10 billion years in order to set up the situation where the solar system could form. All right, so that the planets are the sun is believed to be something like third or fourth generation after the Big Bang, most of the stuff for which the rocky planets are made of actually was made inside of large stars early on.
 
 [02:22:06] Art Bell:  
 That process continues now, does it not? In other words, the Hubble took recent photographs of these incredible gaseous pillars that seem to be birthing stars.
@@ -1996,7 +1996,7 @@ Hi, Scott.
 I was just going to ask the Doctor if if he if he himself actually had a chance to examine any pieces of the rock.
 
 [02:40:35] Harold Levison:  
-I'm not a meteoriticist, so I have seen and I've held Martian meteorites because at at meetings, but I have not seen this particular Martian meteorite, and I have not done any work on it.
+I'm not a meteoriticist, so I have seen and I've held Martian meteorites because at meetings, but I have not seen this particular Martian meteorite, and I have not done any work on it.
 
 [02:40:51] Caller 17 (Scott):  
 Now, okay, and Art, you do have a picture of it up on your web page, do it.
@@ -2140,7 +2140,7 @@ Well, that's a complicated question. I'm not a cosmologist, and that's not exact
 That it would not have existed
 
 [02:48:11] Harold Levison:  
-Possibly, and the the typical answer that I hear cosmologists give to that question is that there was no before.
+Possibly, and the typical answer that I hear cosmologists give to that question is that there was no before.
 
 [02:48:22] Art Bell:  
 That's hard to contemplate.

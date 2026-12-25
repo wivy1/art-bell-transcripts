@@ -438,7 +438,7 @@ Might?
 [00:40:22] John Zajac:  
 Might. Yeah. Might not. Because - not because Washington would make the decision, but rather because scientific community and people looking at looking for comets and asteroids, which by the way almost all of them are found by amateurs.
 
-All of the big telescopes have a you know very busy schedule, and they're all busy looking at at new at new formations in the sky and and distant galaxies and looking for planets around stars and so forth. They're not looking close by, and they don't have time to just sit there looking for something they may not find. They have a real agenda.
+All of the big telescopes have a you know very busy schedule, and they're all busy looking at new at new formations in the sky and distant galaxies and looking for planets around stars and so forth. They're not looking close by, and they don't have time to just sit there looking for something they may not find. They have a real agenda.
 
 [00:41:00] Art Bell:  
 So if they missed one, joke would be on us.
@@ -534,7 +534,7 @@ Could not be done?
 [00:49:19] John Zajac:  
 It's a mathematical impossibility, and we will do that. And it's spine-tingling, but you can't, you can't do it without going from beginning, middle to end.
 
-And if we have just a few minutes before the, the bottom of the hour, maybe we should close off on this, this connection thing with, with the asteroid, and that is to say the following. You know, one of the nice things about your program is it says, "Let's look at things, let's look at them intelligently, and let's look at all aspects, but let's not put it in a box."
+And if we have just a few minutes before the bottom of the hour, maybe we should close off on this, this connection thing with, with the asteroid, and that is to say the following. You know, one of the nice things about your program is it says, "Let's look at things, let's look at them intelligently, and let's look at all aspects, but let's not put it in a box."
 
 [00:49:46] Art Bell:  
 That's right.
@@ -554,9 +554,9 @@ And just because, why not? We look at John at Revelation as well, because as a g
 Well, you almost seem to apologize for its consideration. You need not do that.
 
 [00:51:13] John Zajac:  
-Well, I only preface it as I do and give John third billing, so someone wouldn't think that I am trying to be especially religious, and/or to prove the Bible. Neither of those are the case, but rather to say, let's keep an open mind and, and let's make the examination.
+Well, I only preface it as I do and give John third billing, so someone wouldn't think that I am trying to be especially religious, and/or to prove the Bible. Neither of those are the case, but rather to say, let's keep an open mind and let's make the examination.
 
-And it's kind of interesting as we approach the close of the, the bottom here of the hour, so that we'll go on to the whole new subject of the Great Pyramid - is to say, if, if what we've just described is these two people being prophets, if they foretold their future, which was now our history, accurately, then maybe we should be paying attention to what they claim our future to be.
+And it's kind of interesting as we approach the close of the bottom here of the hour, so that we'll go on to the whole new subject of the Great Pyramid - is to say, if, if what we've just described is these two people being prophets, if they foretold their future, which was now our history, accurately, then maybe we should be paying attention to what they claim our future to be.
 
 And indeed, Miguel de Nostradamus speaks of - and he's misinterpreted very widely - but speaks of great devastation happening on planet Earth because of climatic changes, great drought, and pestilence, probably due to food shortages and so forth as well, when the great comet makes its run, and that was from other quatrains shown to be in the latter part of the, the 20th century, and everyone said, "Ah, Halley's Comet. Halley's Comet. Nostradamus is predicting worldwide drought and famine in 1986."
 

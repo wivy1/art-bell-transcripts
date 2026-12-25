@@ -779,7 +779,13 @@ I know, but it rolls it all off the side of a hill if he's making it up as he go
 Well, he does that on occasion. I mean, I don't know any other way to say it. You know, if you're like I said, if you're going to translate Nephilim as he does, you got to change the word.
 
 [01:23:00] Art Bell:  
-But isn't that like for a Christian saying the Bible is well, is accurate? Every single word is accurate except for some occasions where it's sort of made up, right? Oh yeah. Hold on, Mike. Essentially, yeah, like being a little pregnant. I think. Anyway, Mike Heiser is here, and the discussion is obvious. What's not obvious is what's coming, and that is the Bible Code. Mike thinks the Bible Code is essentially so much gibberish. We're about to cover it.
+But isn't that like for a Christian saying the Bible is well, is accurate? Every single word is accurate except for some occasions where it's sort of made up, right?
+
+[01:23:13] Michael Heiser:  
+Oh yeah.
+
+[01:23:13] Art Bell:  
+Hold on, Mike. Essentially, yeah, like being a little pregnant. I think. Anyway, Mike Heiser is here, and the discussion is obvious. What's not obvious is what's coming, and that is the Bible Code. Mike thinks the Bible Code is essentially so much gibberish. We're about to cover it.
 
 [01:24:36] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

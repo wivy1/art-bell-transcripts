@@ -2208,7 +2208,7 @@ Oh, he well he had two questions. He asked about
 The website.
 
 [02:07:55] Art Bell:  
-Yep, and he asked and he asked where he could get a fidget. Of course, you know that my fax machine is burning up with people wanting to know where to get fidgets.
+Yep, and he asked where he could get a fidget. Of course, you know that my fax machine is burning up with people wanting to know where to get fidgets.
 
 [02:08:03] Mr. Fidget:  
 God only knows. Well, here's the thing, Art. I've been trying to make this happen for six years, and I've made every one until my hands are sore, as many as I can every day, and I have had a demand in excess of supply since the very moment I made the first one, and it went away from me within a few moments.
