@@ -310,7 +310,7 @@ Okay. Well, let's see.
 The headline is "Verdants' bags are packed."
 
 [00:25:38] Phillip H. Krapf:  
-Yeah, right. That that was on the book's website, the website that my publisher set up, and it says, and this was May thirtieth, I believe, or is there thirty days in September? May thirty-one days in May, I think there are.
+Yeah, right. That was on the book's website, the website that my publisher set up, and it says, and this was May thirtieth, I believe, or is there thirty days in September? May thirty-one days in May, I think there are.
 
 [00:25:54] Art Bell:  
 Right.
@@ -778,7 +778,7 @@ Hard, hardcore.
 Yeah, yeah, very hardcore. I mean, I was one of them. I was one of them.
 
 [01:00:52] Art Bell:  
-I know. All right, look, the the book is "The Contact Has Begun: The True Story of a Journalist's Encounter with Alien Beings." I recommend it to you all. We have a link on our website to `Amazon.com` when you can buy it. And Phil, we're going to have you on again.
+I know. All right, look, the book is "The Contact Has Begun: The True Story of a Journalist's Encounter with Alien Beings." I recommend it to you all. We have a link on our website to `Amazon.com` when you can buy it. And Phil, we're going to have you on again.
 
 [01:01:05] Phillip H. Krapf:  
 Okay, Art.
@@ -1866,7 +1866,7 @@ Hey.
 Just had a question. When you have other guest hosts on, they always mention their crew at the end of the show. I know it's just you in your home, but I was wondering who else is involved with broadcasting your show every night.
 
 [02:00:15] Art Bell:  
-Well, there is a crew up in Medford, Oregon, in New Jersey, in California. There are many, many people involved in in getting this broadcast from point A to point B.
+Well, there is a crew up in Medford, Oregon, in New Jersey, in California. There are many, many people involved in getting this broadcast from point A to point B.
 
 [02:00:28] Caller 17:  
 I always just kind of seems like you and your you in your back room having fun.
