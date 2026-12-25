@@ -1794,7 +1794,7 @@ Well, thank you.
 I just want to say from Oregon, a big fan and good friend of mine, Chad, is also a big fan. We're very happy to have you back on the air.
 
 [01:38:40] Art Bell:  
-It's great to be here. Are you where in Oregon are you?
+It's great to be here. Where in Oregon are you?
 
 [01:38:44] Caller 17 (Ray):  
 Eugene, actually.
