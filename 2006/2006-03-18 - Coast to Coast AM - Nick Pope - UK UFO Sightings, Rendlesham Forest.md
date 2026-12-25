@@ -445,7 +445,7 @@ They don't have claws.
 But well, yeah, but they do have teeth. Hell yeah, that's true. Trust me, they would touch. They torture that tortoise. So,
 
 [00:28:33] Caller 6 (Brad):  
-Just want to say, Art. I want to thank you for for staying on this subject here the last few weeks. I think it's a very important subject.
+Just want to say, Art. I want to thank you for staying on this subject here the last few weeks. I think it's a very important subject.
 
 [00:28:41] Art Bell:  
 Well, somebody somebody in this country's got to be talking about it,

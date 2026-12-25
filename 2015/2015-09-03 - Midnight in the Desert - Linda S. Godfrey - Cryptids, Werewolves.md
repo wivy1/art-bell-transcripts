@@ -1544,7 +1544,7 @@ All right. Well, thank you for the great education on things that I'd rather not
 Oh, it was my pleasure. Thank you so much for having me.
 
 [02:16:07] Art Bell:  
-You have a good night. Take care. What what an honor to have you on.
+You have a good night. Take care. What an honor to have you on.
 
 [02:16:10] Art Bell:  
 All right. That's it for this night. And again, you might want to pass the word. I've found Madman. He'll be with us for some period of time tomorrow night. I don't know. Madman is one of the world's unique individuals. Madman Marcum. Till then, all the time zones around the Earth. Good night. Have a wonderful night. See you tomorrow.

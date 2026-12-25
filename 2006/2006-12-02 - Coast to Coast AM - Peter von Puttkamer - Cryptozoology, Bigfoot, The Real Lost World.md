@@ -485,7 +485,7 @@ Yeah. And so, what I wanted to do on this trip, and I would say my grandest adve
 Good for you! I love high definition. It's one thing I'm missing terribly over here. High definition is an absolute new world into whatever is being shot. It's just wonderful.
 
 [01:16:39] Peter von Puttkamer:  
-Oh, it's phenomenal. I mean, we're going to be premiering the show on a big screen here in Los Angeles tomorrow night, actually, and it it's just fabulous. Even like forty, thirty, forty feet across, it still looks amazing. And no,
+Oh, it's phenomenal. I mean, we're going to be premiering the show on a big screen here in Los Angeles tomorrow night, actually, and it's just fabulous. Even like forty, thirty, forty feet across, it still looks amazing. And no,
 
 [01:16:57] Art Bell:  
 Well, Peter, I've got to I've got to ask you. Don't have to answer because the you know you're very close to the debut. But did you? I've got to try. Did you catch anything on film that you've been describing?
@@ -889,7 +889,7 @@ That's right.
 Collect any samples.
 
 [01:53:48] Peter von Puttkamer:  
-That's right. You're. You know, one of the things that's neat about this place is that they've placed. I mean, you hear about you know Chavez and all that sort of thing, but you know, they've their parks and their their areas like this was this entire area was declared a World Heritage Site right back in the '90s, and it's looked over or looked after by the local Pemón Indians, and they let the native people whose sacred mountains these are basically be the caretakers. And you don't go to this area and you don't go to the top without their say so. And we had to clear this with you meet the chiefs, you meet the shamans, and you negotiate and you know you help them out a bit, and they work as Sherpas for you and bring stuff to the top. And but they are very watchful. They don't want people picking up crystals and taking them off the mountain, they don't want someone pocketing a rare black frog, of Roraima, and taking it down with them. So they're they're watching and they make sure that people don't take things. And you can negotiate for collection permits, and it does take it can take a a year or more to get them.
+That's right. You're. You know, one of the things that's neat about this place is that they've placed. I mean, you hear about you know Chavez and all that sort of thing, but you know, they've their parks and their their areas like this was this entire area was declared a World Heritage Site right back in the '90s, and it's looked over or looked after by the local Pemón Indians, and they let the native people whose sacred mountains these are basically be the caretakers. And you don't go to this area and you don't go to the top without their say so. And we had to clear this with you meet the chiefs, you meet the shamans, and you negotiate and you know you help them out a bit, and they work as Sherpas for you and bring stuff to the top. And but they are very watchful. They don't want people picking up crystals and taking them off the mountain, they don't want someone pocketing a rare black frog, of Roraima, and taking it down with them. So they're they're watching and they make sure that people don't take things. And you can negotiate for collection permits, and it does take it can take a year or more to get them.
 
 [01:55:05] Art Bell:  
 Still, the temptation to grab a crystal, to grab something that it just must have been overwhelming.
@@ -990,7 +990,7 @@ Fascinating. Well, you know, in that area, obviously there were plants, there we
 Absolutely, I mean that's why you know it's so every day, you know, every week they're destroying hundreds of acres in the Amazon, and it could be the next cure for cancer or what have you. And in fact, Richard Schultes discovered did most of the work on the curare, which was a muscle relaxant poison, what used in blowguns, the arrow poisons of the Amazon. Very little was known about it until he went down and figured out there were at least fifteen or twenty plants involved in producing curare, and it ended up becoming the surgical anesthetic for many, many years for decades, and it's well.
 
 [02:08:19] Art Bell:  
-If you if you actually have discovered something that feeds actually feeds on silica, it's a monstrous discovery. Just gigantic. Yeah, it's going to rewrite everything we know. All right, look, let's let's. I've I've had you on here a long time. I want to let the audience chime in, but congratulations if that's really the case. My God, first time caller line. You're on the air with Peter von Puttkamer. Hi, von.
+If you if you actually have discovered something that feeds actually feeds on silica, it's a monstrous discovery. Just gigantic. Yeah, it's going to rewrite everything we know. All right, look, let's. I've had you on here a long time. I want to let the audience chime in, but congratulations if that's really the case. My God, first time caller line. You're on the air with Peter von Puttkamer. Hi, von.
 
 [02:08:45] Caller 5:  
 Hi.
