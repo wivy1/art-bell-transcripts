@@ -1746,7 +1746,7 @@ All
 Right. A lot of people want to ask about King of the Hill.
 
 [01:25:55] Willie Nelson:  
-Well, that was a great show. First of all, I didn't I didn't know that there was such a show until I was on it. You know, so the first time the first show that I saw was the one that I was on. Those guys are hilarious. Have you seen the show, Art?
+Well, that was a great show. First of all, I didn't know that there was such a show until I was on it. You know, so the first time the first show that I saw was the one that I was on. Those guys are hilarious. Have you seen the show, Art?
 
 [01:26:10] Art Bell:  
 I have. Yes.
