@@ -2950,19 +2950,28 @@ Well, no, I was referring to the one, the cloaking device. Cloaking device. Yeah
 Well, a cloaking device is very simply a device used when you wish to make your ship invisible.
 
 [02:12:34] Caller 38 (Chris):  
-Mm-hmm. I heard over in Atlantic, it disappeared for two seconds and reappeared. Mm-hmm. So.
+Mm-hmm. I heard over in Atlantic, it disappeared for two seconds and reappeared.
+
+[02:12:40] Art Bell:  
+Mm-hmm.
+
+[02:12:41] Caller 38 (Chris):  
+So -
 
 [02:12:42] Art Bell:  
 Well, it's Klingon technology.
 
-[02:12:44] Caller 38 (Chris):  
-From Star Trek?
+[02:12:45] Caller 38 (Chris):  
+Like something from Star Trek?
 
-[02:12:46] Caller 38 (Chris):  
+[02:12:46] Art Bell:  
 Well, it is.
 
+[02:12:47] Caller 38 (Chris):  
+Oh, there you go.
+
 [02:12:49] Art Bell:  
-Oh, there you go. Cloaking device, Klingons. Don't you remember? Didn't you watch Star Trek?
+Cloaking device, Klingons. Don't you remember? Didn't you watch Star Trek?
 
 [02:12:52] Caller 38 (Chris):  
 I'm not a Trekker. I don't like that.

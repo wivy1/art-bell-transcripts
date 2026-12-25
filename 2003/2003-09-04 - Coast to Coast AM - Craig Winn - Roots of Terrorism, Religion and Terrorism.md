@@ -482,19 +482,13 @@ I represented myself as a as an author who wanted to tell the story about this t
 I was going to, attempt to
 
 [00:59:00] Craig Winn:  
-Kill their their
+Kill their, their -
 
 [00:59:02] Art Bell:  
-Yes,
-
-[00:59:02] Unknown Speaker 1:  
-Yes,
+Yes, yes, yes, yes.
 
 [00:59:03] Craig Winn:  
-Yes,
-
-[00:59:03] Unknown Speaker 2:  
-Yes.
+People. Yes.
 
 [00:59:03] Art Bell:  
 They do. They kidnap people and kill them on a somewhat regular basis. So what? I mean, you must have some some few moments of reflection before you did this, about the fact that you might die.
