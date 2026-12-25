@@ -967,7 +967,7 @@ Well, it's always possible things will move more rapidly than expected, and they
 Indeed, and we're about to cover one of those. Your website, I take it, is the `foresight.org` website.
 
 [01:03:28] Ralph Merkle:  
-`Foresight.org` is the website of the Foresight Organization. Foresight's motto is preparing for nanotechnology.
+`foresight.org` is the website of the Foresight Organization. Foresight's motto is preparing for nanotechnology.
 
 [01:03:34] Art Bell:  
 All right, we've got a link to that on my website. So for anybody who wants to go up there, `artbell.com` under Program Tonight's Guest Info, and you'll be there now. Terrorism. We are currently, as you well know, facing this weird terrorist threat. We used to worry about nuclear bombs mostly, and there is still a worry. However, the little things are beginning to get more of a to be more of a worry. And by little things, I mean this biological threat. Bad as anthrax is, it's a local problem, basically a local problem. But if you set something loose that is capable of replicating itself, like the flu virus or something of that order, then you have a worldwide, perhaps a worldwide problem, and a very serious worldwide problem. Something that could even wipe out all of humanity. And I am told that there are nanotechnological solutions presently actually developed that would go after nasty little organisms and destroy them, eat them up. Is that something you know?

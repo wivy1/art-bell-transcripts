@@ -1088,7 +1088,7 @@ Is there?
 I heard that there was.
 
 [01:13:18] Art Bell:  
-They're springing up all over the place. All right, well, I'll see what I can find out. Thank you. I guess what I should have said is that for every other radio but a car radio, it works incredibly well. As I say in the advertisement, it cuts out ninety percent of the fading at night. It really does that. I've tested. You know, I went through a period of time when I was into AM reception improvement, and I tested and tested. Most of the devices that claim to improve it really don't, and they just never worked. It was very disappointing. But the Select-A-Tenna, boy, does it work! East of the Rockies, you're on the air. Good morning.
+They're springing up all over the place. All right, well, I'll see what I can find out. Thank you. I guess what I should have said is that for every other radio but a car radio, it works incredibly well. As I say in the advertisement, it cuts out 90% of the fading at night. It really does that. I've tested. You know, I went through a period of time when I was into AM reception improvement, and I tested and tested. Most of the devices that claim to improve it really don't, and they just never worked. It was very disappointing. But the Select-A-Tenna, boy, does it work! East of the Rockies, you're on the air. Good morning.
 
 [01:13:58] Caller 11 (Chris):  
 Hi, Art. This is Chris from Cleveland.

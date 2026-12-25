@@ -746,7 +746,7 @@ Right.
 The sunlight falling on something that size is equivalent to something like 85 billion watts, or 85
 
 [01:03:40] Charles Shults III:  
-gigawatts. And if we were to convert that from sunlight into electricity, and we got let's say 70 percent of that as useful electrical power. Now we're talking at almost 60 gigawatts of power, and that could be beamed down in the form of laser light and collected at the ground. And if ultimately the end, we only got 80 percent of that recovered, and that's a high figure. It may be considerably less. We'd be talking about 47 gigawatts.
+gigawatts. And if we were to convert that from sunlight into electricity, and we got let's say 70% of that as useful electrical power. Now we're talking at almost 60 gigawatts of power, and that could be beamed down in the form of laser light and collected at the ground. And if ultimately the end, we only got 80% of that recovered, and that's a high figure. It may be considerably less. We'd be talking about 47 gigawatts.
 
 [01:04:05] Art Bell:  
 All right. Now hold it right there, and we're going to come right back to this. This is so fascinating. As he points out, if you've been to the gas station lately, well, you know the importance of what we're discussing right now. Why not collect it in space and send it back to Earth from the high desert in the middle of the night? I'm Art Bell.
@@ -764,7 +764,7 @@ Well, it's because of cost mostly. And in a 1997 statement by John C. Mankins, w
 Yes.
 
 [01:08:19] Charles Shults III:  
-We could find the money for it, and we'd find it fast. I mean, if you look at the defense budget in '93, it was estimated at $281 billion, and for 2005, the defense budget was estimated at about $347 billion. Some people put it much higher, but if you just took $5 billion of that, that's only 1.4 percent.
+We could find the money for it, and we'd find it fast. I mean, if you look at the defense budget in '93, it was estimated at $281 billion, and for 2005, the defense budget was estimated at about $347 billion. Some people put it much higher, but if you just took $5 billion of that, that's only 1.4%.
 
 [01:08:37] Art Bell:  
 But I just heard the other day that we've already spent $200 billion in Iraq, something like that. $200 billion. I mean, that's real money.

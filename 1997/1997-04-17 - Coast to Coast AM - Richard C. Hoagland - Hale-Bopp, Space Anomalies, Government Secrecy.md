@@ -1220,7 +1220,7 @@ If you don't think it's valuable, you won't support it. All right, let's. Simple
 Richard. Let's try this approach. If you're new to Richard C. Hoagland and all that's being said tonight, and you were to try to recommend a good starting point for somebody to order one of your books or tapes, what would you recommend they order?
 
 [01:57:45] Richard C. Hoagland:  
-If you want to go historically and chronologically, I would order the temperature. I started in nineteen. When did I start? Nineteen eighty-three, which has now gone through four editions. We recently revised it just at the end of last year, January, and it's now in its fourth edition.
+If you want to go historically and chronologically, I would order the temperature. I started in nineteen. When did I start? 1983, which has now gone through four editions. We recently revised it just at the end of last year, January, and it's now in its fourth edition.
 
 [01:58:03] Unknown Speaker 5:  
 Okay.
@@ -1793,7 +1793,7 @@ Remember Kohoutek?
 Certainly.
 
 [02:44:40] Richard C. Hoagland:  
-The first of what were termed comets of the century. I remember the fuss everybody was making at that time. This was back in the see early nineteen seventies. All right, seventy three, seventy four, and we had crews going up Skylab right after the moon missions at that time, and it was such an extraordinary possibility of surveying a comet from airless space that I remember that the astronauts in Skylab were doing observations and relaying them down to Houston by radio, taking pictures, taking quest stars, using solar instruments to make some observations of Kohoutek, which was nowhere near as interesting as this extraordinary thing called Hale-Bopp.
+The first of what were termed comets of the century. I remember the fuss everybody was making at that time. This was back in the see early 1970s. All right, seventy three, seventy four, and we had crews going up Skylab right after the moon missions at that time, and it was such an extraordinary possibility of surveying a comet from airless space that I remember that the astronauts in Skylab were doing observations and relaying them down to Houston by radio, taking pictures, taking quest stars, using solar instruments to make some observations of Kohoutek, which was nowhere near as interesting as this extraordinary thing called Hale-Bopp.
 
 [02:45:27] Art Bell:  
 Right.

@@ -1075,7 +1075,7 @@ He's got a job. I have not. I don't think I've ever had an employee like that. I
 I know. One other thing I found out is that regarding motivation, money is not really an answer to that. In other words, if you have an employee and you give them a substantial raise, there will be a short spike in their productivity, and it will fall right back down very shortly to the same level it was at before.
 
 [01:10:14] Wayne Green:  
-This applies to every person that's listening right now. And the last time I was on, I got an awful lot of response. You know, really amazing. But I just did a survey to find out, and I found out that eighty-eight percent of those people never went to step two. In other words, I sent them a list of the booklets that I have.
+This applies to every person that's listening right now. And the last time I was on, I got an awful lot of response. You know, really amazing. But I just did a survey to find out, and I found out that 88% of those people never went to step two. In other words, I sent them a list of the booklets that I have.
 
 [01:10:39] Art Bell:  
 Yes.

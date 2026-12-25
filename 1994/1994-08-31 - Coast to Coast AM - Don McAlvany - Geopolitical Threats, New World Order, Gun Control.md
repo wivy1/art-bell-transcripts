@@ -654,7 +654,7 @@ I don't know. This thing is moving very rapidly and I wish I could be a Pollyann
 
 I don't know. I that's why my news newsletter says America at the crossroads: freedom or slavery. Unless we have a tremendous awakening, and it happens very quickly, I think between now and the end of the decade, we will lose our freedom. You know, we we you know we all took it. We all thought, oh my gosh, maybe we're turning this thing, when we, when we won the first vote in the crime bill here about three weeks ago, and then they turned around and they they trounced us. You know, over the next week or two, we you look at the makeup of the Congress, you look at the makeup of the administration, you look at how the left owns the lever.
 
-See, the political left in this country is a minority. They they probably are no more than five percent of the country, and the elitists who are pushing the New World Order are a very very small minority. You know, way less than one percent.
+See, the political left in this country is a minority. They they probably are no more than 5% of the country, and the elitists who are pushing the New World Order are a very very small minority. You know, way less than 1%.
 
 [01:18:11] Art Bell:  
 Yeah, but they're a very loud decibel level.

@@ -815,7 +815,7 @@ But it's deeper. It's philosophical. It's metaphorical and symbolic, where most 
 All right, here's another scenario, Richard, and it is that twenty or thirty years ago, the philosophical attitudes and expectations were as you stated, and the lie began then. Now, there are people who have built careers, people in government, people in the alphabet agencies, people in all kinds of powerful positions, who once the lie has been laid down, are obligated to continue it, and they have continued it. And while they are alive, it cannot change because their life, as they know it, would change if suddenly they had to come forward and say, "Well, yeah, we've been lying to you for 25 years or something." Right?
 
 [01:35:32] Richard C. Hoagland:  
-Absolutely, 100 percent right. See, this is where Stephen and I disagree, Steve Bassett. All right, because Steve thinks we're on a railroad track to disclosure, and I think people would rather die than disclose because of exactly what you just outlined.
+Absolutely, 100% right. See, this is where Stephen and I disagree, Steve Bassett. All right, because Steve thinks we're on a railroad track to disclosure, and I think people would rather die than disclose because of exactly what you just outlined.
 
 [01:35:48] Art Bell:  
 Yep.

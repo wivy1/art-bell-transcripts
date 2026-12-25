@@ -458,7 +458,7 @@ Yeah, you didn't stick your neck out on this. It's simply the way it goes when y
 That's correct. When it's done as a group, Art, and again, this is a very exotic, cutting edge. It's probably still ahead of its time technology. This animal called remote viewing, but when it's done professionally, it's as professional as any other vocation. Airline pilot driver training teacher, whatever.
 
 [01:11:17] Art Bell:  
-That good. That you know there are people who argue with that, and they say, "Oh well, no remote viewing at best hits at thirty percent of the time." I'm sure you've heard that said, right?
+That good. That you know there are people who argue with that, and they say, "Oh well, no remote viewing at best hits at 30% of the time." I'm sure you've heard that said, right?
 
 [01:11:28] Edward A. Dames:  
 Now, Art, as an individual,
@@ -476,10 +476,10 @@ How big a team? How big a team is required for a hundred percent?
 Well, you can do it with two experts, as little as two experts. For instance, on a project we'll talk about tonight, there were two experts used. Right. But we would prefer three or four.
 
 [01:12:28] Art Bell:  
-And in order to be a hundred percent, whether it's two or three or four, is it required that all agree?
+And in order to be 100%, whether it's two or three or four, is it required that all agree?
 
 [01:12:35] Edward A. Dames:  
-Correct. All must agree. The data must all must agree on the same data points. Yes, to be hundred percent. This we can guarantee to a corporate client. This is the kind of money back guarantee that we can offer to a corporate client.
+Correct. All must agree. The data must all must agree on the same data points. Yes, to be 100%. This we can guarantee to a corporate client. This is the kind of money back guarantee that we can offer to a corporate client.
 
 [01:12:50] Art Bell:  
 Money back guarantee.
@@ -584,7 +584,7 @@ No, I couldn't do it. At least in my present state, and I couldn't do it. So the
 Could be. Oh, I've seen things that people fly planes in and do all kinds of things, and I would say the same thing. I could never do that. So I know where you're coming from.
 
 [01:17:46] Art Bell:  
-All right. Well, I'll accept that you can get objective for a second session. That confirms the first, and that gives you another ten percent, huh?
+All right. Well, I'll accept that you can get objective for a second session. That confirms the first, and that gives you another 10%, huh?
 
 [01:17:54] Edward A. Dames:  
 And it gives you additional information by virtue of having more time on target.

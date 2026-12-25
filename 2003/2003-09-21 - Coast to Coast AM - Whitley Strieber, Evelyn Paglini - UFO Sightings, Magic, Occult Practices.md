@@ -1282,7 +1282,7 @@ Magic works, whether you believe it or not. It is the practitioner who makes it 
 He's taking this from voodoo, you know, where you know it is said that a person has to believe that evil can be done to them for it to be done to them, and if they don't believe it, then it's gone. It can't.
 
 [01:39:27] Evelyn Paglini:  
-Well, it's not just voodoo, Art. You know, I'm going to tell you something. In early witchcraft, they used to have a saying: sixty percent of witchcraft is suggestibility.
+Well, it's not just voodoo, Art. You know, I'm going to tell you something. In early witchcraft, they used to have a saying: 60% of witchcraft is suggestibility.
 
 [01:39:35] Art Bell:  
 Right.

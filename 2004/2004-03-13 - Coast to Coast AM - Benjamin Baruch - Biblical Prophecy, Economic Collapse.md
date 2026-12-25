@@ -2619,7 +2619,7 @@ It's certainly on the list of things to consider. I mean, if we're going to have
 Or, you know, as the old saying goes, if the hydrogen bombs are going to fall, then better to go out there and face up to them and say, "Hi, baby, I'm ready," and just go out with a flash.
 
 [02:39:17] Benjamin Baruch:  
-Well, as the saying goes, is it's actually quite ignorant. Eighty percent of the fatalities are the consequence of severe burns and dehydration, and takes up to two weeks to die. So, unless you're at ground zero, you're not going to like it.
+Well, as the saying goes, is it's actually quite ignorant. 80% of the fatalities are the consequence of severe burns and dehydration, and takes up to two weeks to die. So, unless you're at ground zero, you're not going to like it.
 
 [02:39:33] Art Bell:  
 Yeah, yeah, yeah. West of the Rockies, you're on the air with Benjamin Baruch.

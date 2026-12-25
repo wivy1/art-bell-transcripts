@@ -980,7 +980,7 @@ Well, okay. I don't know where to start. First of all, with the instruments you 
 Well, most frequently, we do find very erratic, spontaneous bursts of electromagnetic energy, and of course, that's you know commonly described in conjunction with paranormal events, especially ghostly events, and that's one of the first things that we do look for any sort of an anomalous field. And aside from that, the typical things that we find really vary a lot. Again, depending on what we're researching, but we are very active in researching the infrared environment.
 
 [01:13:06] Art Bell:  
-Yeah, all right. Let's do one at a time. With regard to magnetic measurements, what is the biggest deviation from the norm that you've seen? Do you see double, triple, a hundred percent more, three hundred percent more, five hundred? What? How big an increase in magnetic effect do you see at the height of one of these things?
+Yeah, all right. Let's do one at a time. With regard to magnetic measurements, what is the biggest deviation from the norm that you've seen? Do you see double, triple, 100% more, 300% more, 500? What? How big an increase in magnetic effect do you see at the height of one of these things?
 
 [01:13:31] Joshua P. Warren:  
 Well, generally we look at fields which are maybe 1 to 10 milligauss, and that's your TV produces maybe around 5 to 7 milligauss, something like that.

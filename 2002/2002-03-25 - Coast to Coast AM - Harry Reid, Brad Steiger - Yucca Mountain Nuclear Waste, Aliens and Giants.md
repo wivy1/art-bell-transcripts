@@ -215,13 +215,13 @@ I didn't answer your question. I should do a better job of that. First of all, A
 Wow.
 
 [00:31:27] Harry Reid:  
-We can't produce. We America can't produce our way out of it, but what we can do is conserve our way out of it. We can really do a much better job of producing on the three percent that we do have. We can. There's many things we can do. We have an energy bill that's on the Senate floor. When we get back, we worked on it already 13 days. We can do some things there. We but we need to make sure that we increase the fuel efficiency of vehicles. We need to make sure that we develop. Nevada is the Saudi Arabia of geothermal.
+We can't produce. We America can't produce our way out of it, but what we can do is conserve our way out of it. We can really do a much better job of producing on the 3% that we do have. We can. There's many things we can do. We have an energy bill that's on the Senate floor. When we get back, we worked on it already 13 days. We can do some things there. We but we need to make sure that we increase the fuel efficiency of vehicles. We need to make sure that we develop. Nevada is the Saudi Arabia of geothermal.
 
 [00:32:01] Art Bell:  
 It sure is.
 
 [00:32:01] Harry Reid:  
-So much potential here. North Dakota and Nevada are the geothermal of wind. And right now, we produce less than three percent of the energy in America today with renewable products. It's not only is it as good for producing electricity, but it saves our environment. That's where we have to go.
+So much potential here. North Dakota and Nevada are the geothermal of wind. And right now, we produce less than 3% of the energy in America today with renewable products. It's not only is it as good for producing electricity, but it saves our environment. That's where we have to go.
 
 [00:32:20] Art Bell:  
 How do we get there? How do we go there? You're right about Nevada sun and wind. I've got wind generators here and solar panels here, and I power my house that way, Senator. But it's very expensive.

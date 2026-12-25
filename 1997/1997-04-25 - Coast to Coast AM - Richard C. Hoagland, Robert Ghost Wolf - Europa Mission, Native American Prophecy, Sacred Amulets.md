@@ -1027,7 +1027,7 @@ U.S. Air Force Major Nels Running says they have found human remains believed to
 A former U.S. immigration official convicted of a passport scam in Hong Kong was freed Friday after a court said he had been convicted under the wrong law. U.S.A. John Becker reports he has been re-arrested on new charges. Hong Kong's anti-corruption agency re-arrested Jerry Wolfstuehner, a 19-year veteran of the U.S. Immigration and Naturalization Service, minutes after Hong Kong Supreme Court freed him. He was convicted of possessing false passports, but should have been tried under criminal charges of possessing equipment to make false documents. Hong Kong authorities say Sutkina was part of an international network that sold Honduran passports to citizens of China and Taiwan, enabling them to travel to and settle in the U.S. Jon Decker, USA Radio News, Washington. In San Francisco, striking garbage collectors and managers reached a tentative agreement on Friday to end a two-day-old strike for higher wages. It's the city's first strike in 57 years. This is USA Radio News.
 
 [01:58:53] Dave Michaels:  
-Existing home sales dropped in the month of March by two point eight percent. Walter Molony with the National Association of Realtors says the weather had some effect on the drop in home sales.
+Existing home sales dropped in the month of March by 2.8%. Walter Molony with the National Association of Realtors says the weather had some effect on the drop in home sales.
 
 [01:59:03] Walter Molony:  
 We, in March, did see sales down a little bit, but we think that could be more weather related. We had unusually severe weather with regards to flooding in the West and the Midwest that we think had some dampening effect in the market.
@@ -1110,7 +1110,7 @@ What have you heard about that?
 What do you mean the whales are turning?
 
 [02:18:29] Robert Ghost Wolf:  
-Well, there was just just the last night I heard that it was on the news. I don't watch television, so I have to listen to my friends. But it was on the news that they had actual footage of a whale being attacked by first. They said it was. sharks, but it turned out that was killer whales. Basically, turned around and attacked the whale and killed it. This is unheard of behavior, but it's correlated directly to the Hopi prophecies, where they said that it will reach the time where where the animals because we have lost fifty percent of the animal species in the last forty years, thirty years that we had thirty forty years ago.
+Well, there was just just the last night I heard that it was on the news. I don't watch television, so I have to listen to my friends. But it was on the news that they had actual footage of a whale being attacked by first. They said it was. sharks, but it turned out that was killer whales. Basically, turned around and attacked the whale and killed it. This is unheard of behavior, but it's correlated directly to the Hopi prophecies, where they said that it will reach the time where where the animals because we have lost 50% of the animal species in the last forty years, thirty years that we had thirty forty years ago.
 
 [02:19:08] Art Bell:  
 Few other
@@ -1290,10 +1290,10 @@ When you add up the numbers, there are more Americans killed by cigarettes every
 Vice President Al Gore in Washington on Friday. This is USA Radio News.
 
 [02:57:23] Dave Michaels:  
-The newspaper reports the Clinton administration knew the Chinese government was raising funds to influence the nineteen ninety five American elections. Newsy's White House correspondent Connie Lawn has the latest from Washington.
+The newspaper reports the Clinton administration knew the Chinese government was raising funds to influence the 1995 American elections. Newsy's White House correspondent Connie Lawn has the latest from Washington.
 
 [02:57:35] Connie Lawn:  
-The Washington Post says the FBI has substantial evidence that senior Chinese officials planned in nineteen ninety five to buy influence with American politicians. government officials say the scheme continued through last year's elections and is ongoing. Secret communications monitored between Beijing and the Chinese embassy in Washington show the influence-buying plan was sanctioned by the Chinese government. Connie Lawn, USA Radio News, Washington.
+The Washington Post says the FBI has substantial evidence that senior Chinese officials planned in 1995 to buy influence with American politicians. government officials say the scheme continued through last year's elections and is ongoing. Secret communications monitored between Beijing and the Chinese embassy in Washington show the influence-buying plan was sanctioned by the Chinese government. Connie Lawn, USA Radio News, Washington.
 
 [02:58:02] Dave Michaels:  
 Thousands of people remain out of their flooded homes along the Red River, part of Grand Forks, North Dakota, a city of 50,000 that was evacuated. Had a few people that were able to return to pick up some odds and ends from their homes. This is USA Radio News.

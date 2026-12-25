@@ -2114,7 +2114,7 @@ WIOD.
 Of course.
 
 [02:39:47] Caller 7 (Jerry):  
-I have a question. He was talking about it reaching the tilt of the globe being seventeen percent. Well, which way would it be tilting? Which degrees? Also, and how would it affect the satellites?
+I have a question. He was talking about it reaching the tilt of the globe being 17%. Well, which way would it be tilting? Which degrees? Also, and how would it affect the satellites?
 
 [02:40:06] Edward A. Dames:  
 Communication satellites and geopositioning systems would be no more. It wouldn't work anymore. And who would care anyway? And what I said was seventeen degrees, not seventeen percent. And that's just nominal. Seventeen percent,

@@ -1223,7 +1223,7 @@ Now, here the problem is: most people only have like a minute or two after they 
 That's correct. That's correct.
 
 [02:03:10] Robert Bruce:  
-Yes. Yes, where he was, and he had some success. And they had a young girl, there, a twelve year old, who had like ten times out of ten, hundred percent success. She would project. She's rigged up to monitors and meters, and she would project out and go through the door into the room opposite and read the numbers on the meters, and she got it ten times out of ten.
+Yes. Yes, where he was, and he had some success. And they had a young girl, there, a twelve year old, who had like ten times out of ten, 100% success. She would project. She's rigged up to monitors and meters, and she would project out and go through the door into the room opposite and read the numbers on the meters, and she got it ten times out of ten.
 
 [02:03:31] Art Bell:  
 Yes, I was honoured to be able to interview Robert Monroe before he passed, and boy, he was doing some very important work, wasn't he?

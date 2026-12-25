@@ -1498,7 +1498,7 @@ Well,
 Not that it matters a lot, but because it just demonstrates it. Period. But how much?
 
 [01:24:19] David Anderson:  
-Let me introduce a term because it's easier to talk about this way. If we have a field outside of the field, we call it we call the rate at which time passes the reference time rate. That's the time rate that we're seeing right now. Inside the field, we are able so far stably to accelerate the field the time rate three hundred percent inside the field, which means a factor of three times faster.
+Let me introduce a term because it's easier to talk about this way. If we have a field outside of the field, we call it we call the rate at which time passes the reference time rate. That's the time rate that we're seeing right now. Inside the field, we are able so far stably to accelerate the field the time rate 300% inside the field, which means a factor of three times faster.
 
 [01:24:40] Art Bell:  
 Lord,

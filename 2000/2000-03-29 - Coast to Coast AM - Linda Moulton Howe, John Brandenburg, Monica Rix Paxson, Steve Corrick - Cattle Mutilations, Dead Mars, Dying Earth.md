@@ -1718,7 +1718,7 @@ Cause and effect.
 It appears to be cause and effect. Maybe it was a natural cycle. Maybe it's a coincidence. However, and actually, waiting till we're 100% sure,
 
 [02:10:01] Art Bell:  
-We could be 100 percent doomed.
+We could be 100% doomed.
 
 [02:10:04] John Brandenburg:  
 Absolutely, these things take a long time. These are big. This is like the Titanic. You know, it takes a long time for that thing to slow down or turn, as they found out, a lot longer than they thought.
@@ -2594,7 +2594,7 @@ Well.
 A sudden methane release, for example, from the ocean would be sufficient energy to do it.
 
 [03:06:33] Steve Corrick:  
-And we all know, Art, that the thermohaline circulation, the Arctic circulation pattern, is definitely reducing in intensity. All the scientific scenarios indicate that it's going to be down, at very best case, to about 25 percent of its present intensity, but in about 140 years.
+And we all know, Art, that the thermohaline circulation, the Arctic circulation pattern, is definitely reducing in intensity. All the scientific scenarios indicate that it's going to be down, at very best case, to about 25% of its present intensity, but in about 140 years.
 
 [03:06:53] Art Bell:  
 Right.

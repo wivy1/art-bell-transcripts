@@ -510,10 +510,10 @@ Are you?
 Yeah.
 
 [00:36:46] Caller 6 (Gale):  
-So let's see, this is nineteen ninety-six.
+So let's see, this is 1996.
 
 [00:36:48] Art Bell:  
-I was born in nineteen forty-five.
+I was born in 1945.
 
 [00:36:51] Caller 6 (Gale):  
 God. Okay. So really, I I'm a nurse. I deal with patients. So you look younger than you are. So you haven't seen much of that desert sun.
@@ -959,7 +959,7 @@ Long distance minutes.
 Yes, sir.
 
 [00:53:19] Art Bell:  
-We've got. You mean like phone phone cards like that? Yes, sir. Uh huh. Well, that's that's the idea. Thank you. long distance minutes, huh? I just thought it'd be cool. Somebody called up. Some guy called up and said, "Man, you never advertise anything for 20 bucks or less." And I thought, well, there'd be a good business. Call it twenty bucks or less, and do a whole lot of research and come up with a whole bunch of good stuff for twenty bucks or less. And so, you know, people are working on it. I'm getting a lot of email and faxes, and someone's going to make a lot of money. East of the Rockies, you're on the air. Hi. No, you're not. West of the Rockies, you're on the air. Good morning. Hello.
+We've got. You mean like phone phone cards like that? Yes, sir. Uh huh. Well, that's that's the idea. Thank you. long distance minutes, huh? I just thought it'd be cool. Somebody called up. Some guy called up and said, "Man, you never advertise anything for 20 bucks or less." And I thought, well, there'd be a good business. Call it twenty bucks or less, and do a whole lot of research and come up with a whole bunch of good stuff for 20 bucks or less. And so, you know, people are working on it. I'm getting a lot of email and faxes, and someone's going to make a lot of money. East of the Rockies, you're on the air. Hi. No, you're not. West of the Rockies, you're on the air. Good morning. Hello.
 
 [00:54:00] Caller 13:  
 Hello.
@@ -2381,7 +2381,7 @@ Well, there's a lot of things done. lot of things done in God's name, huh?
 Well, I just I don't know the whole point behind. I mean, what what are they trying to to tell people by doing by burning those churches up?
 
 [01:53:08] Art Bell:  
-I don't know. I think I can only imagine, in my mind, that the motive is to begin a race war. To to even though white churches have also burned per capita, if you think about it, there's only 14 percent blacks in America, and there's more black churches than white that are burned. So per capita, you'd have to burn about 300 white churches to burn the same number. And so obviously, it is racially motivated, and I think it's to begin a race war.
+I don't know. I think I can only imagine, in my mind, that the motive is to begin a race war. To to even though white churches have also burned per capita, if you think about it, there's only 14% blacks in America, and there's more black churches than white that are burned. So per capita, you'd have to burn about 300 white churches to burn the same number. And so obviously, it is racially motivated, and I think it's to begin a race war.
 
 [01:53:35] Caller 36:  
 Well, I don't think that they will be successful in that because I really don't think that any any African Americans or whatever, I really don't think they're going to retaliate. I think they're going to feel sorry for these people who are doing this, and even pray for them.
@@ -2632,13 +2632,13 @@ How do you guys feel about the whole Freeman thing finally getting settled?
 It really didn't mean too much to me. Him, he is a roommate in college. Lives is originally from there.
 
 [02:03:57] Art Bell:  
-Really? Well, you know, I got a fax here saying the Freemen were sending me a million dollar check, and I'm.
+Really? Well, you know, I got a fax here saying the Freemen were sending me a $1 million check, and I'm.
 
 [02:04:05] Caller 41 (Joe):  
 I'm not sure how legitimate that is because I think most of them are in, you know.
 
 [02:04:10] Art Bell:  
-Here it is. Let me read it to you. It says, "Happy birthday, Art! Appreciation for you and your great show. We'd like to become a corporate sponsor as well as send you a birthday gift all at one time. We're forwarding to you a check for the sum of one million dollars for you to use at your discretion. Best wishes on your birthday. Signed, the Freeman." And I'm offering to endorse it over for something on the dollar. So, it is a one million dollar check from the Freeman. I could endorse it to you. How much is it worth?
+Here it is. Let me read it to you. It says, "Happy birthday, Art! Appreciation for you and your great show. We'd like to become a corporate sponsor as well as send you a birthday gift all at one time. We're forwarding to you a check for the sum of $1 million for you to use at your discretion. Best wishes on your birthday. Signed, the Freeman." And I'm offering to endorse it over for something on the dollar. So, it is a $1 million check from the Freeman. I could endorse it to you. How much is it worth?
 
 [02:04:40] Caller 41 (Joe):  
 Well, obviously, it wouldn't be worth much because all the checks they've written were illegitimate anyway, and fraud.
@@ -2700,7 +2700,7 @@ So did he invent it? I don't know. He trains in it. So a sort of yes.
 Yeah, because I was kind of getting interested, I thought, well, maybe in the years, though, if I had the money, I'd go and go down and give it a shot.
 
 [02:08:02] Art Bell:  
-Yeah, wouldn't that wouldn't that be something? Thank you very much for the call. What do you say that to go through the course is about forty five hundred bucks or something? West of the Rockies, you're on the air.
+Yeah, wouldn't that wouldn't that be something? Thank you very much for the call. What do you say that to go through the course is about 4,500 bucks or something? West of the Rockies, you're on the air.
 
 [02:08:11] Caller 42 (Terry):  
 Is this Art?
@@ -4390,10 +4390,10 @@ Well, my my dog, I thought he brought home a chupacabra. I was all excited. This
 Chewed up cobra. All right, thank you. It's Fast Blast, is like everything else, I guess. Once you get it started, you can't get it stopped. East of the Rockies, you're on the air. Hello.
 
 [02:58:30] Caller 187 (Gene):  
-Yes. Hi, Art. I was wondering if you and Major Dames could come up with some kind of a test where we can see-not see, but hear on the radio-that what he says is actually true. Because what he says, I give it a confidence factor of about nine point five out of ten. I mean, when I hear it over the radio, However, I'd like to before I take his his put down forty five hundred dollars to take his course. I'd like to make sure that what he what he is saying is he can actually do.
+Yes. Hi, Art. I was wondering if you and Major Dames could come up with some kind of a test where we can see-not see, but hear on the radio-that what he says is actually true. Because what he says, I give it a confidence factor of about nine point five out of ten. I mean, when I hear it over the radio, However, I'd like to before I take his his put down $4,500 to take his course. I'd like to make sure that what he what he is saying is he can actually do.
 
 [02:58:58] Art Bell:  
-Well, I would think that he would be the one that you would want to talk to and require the proof of not not through me. I wouldn't know how to do that. But I'll tell you this: before I plunk down forty five hundred dollars for anything, I would do my own investigation. You're darn right.
+Well, I would think that he would be the one that you would want to talk to and require the proof of not not through me. I wouldn't know how to do that. But I'll tell you this: before I plunk down $4,500 for anything, I would do my own investigation. You're darn right.
 
 [02:59:14] Caller 187 (Gene):  
 Well, I could I would say this is part of my own investigation. I thought I'd call you and see if you could maybe work something out with him where he could we could test his abilities. Oh, this is Gene in St. Louis, by the way.

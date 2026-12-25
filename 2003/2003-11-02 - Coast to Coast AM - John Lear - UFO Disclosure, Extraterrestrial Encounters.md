@@ -14,7 +14,7 @@ Well, thank you, Art. You mean I could have said no?
 Yeah, too late. Yeah, you could have said no. Sure, I'm serious. After ten years of not a peep, why now?
 
 [00:09:58] John Lear:  
-Well, you know, the government in charge of this cover up works so well at making your life miserable when you go around talking at this about this stuff that I quit, and my life quality of life improved about two hundred percent. But now the cover up is so well in place that they certainly would not be threatened by me going on the radio once and saying what I know.
+Well, you know, the government in charge of this cover up works so well at making your life miserable when you go around talking at this about this stuff that I quit, and my life quality of life improved about 200%. But now the cover up is so well in place that they certainly would not be threatened by me going on the radio once and saying what I know.
 
 [00:10:28] Art Bell:  
 Yeah, well, you lost jobs because of this.

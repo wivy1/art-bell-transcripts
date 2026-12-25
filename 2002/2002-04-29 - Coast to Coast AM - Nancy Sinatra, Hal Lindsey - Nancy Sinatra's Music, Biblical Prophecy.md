@@ -1202,7 +1202,7 @@ Right.
 Never gets a chance to open his mouth. That's all he says. He wants us destroyed. Exactly. Doesn't want us to change policy. Doesn't want us to convert. Has given up on that. On it, just wants us dead.
 
 [02:21:54] Hal Lindsey:  
-Now, when you consider that a minimum of 10 percent of the 1.3 billion Muslims in the world are Islamic fundamentalists, well, you know, just off the top, that's for 130 million people that would like see us dead.
+Now, when you consider that a minimum of 10% of the 1.3 billion Muslims in the world are Islamic fundamentalists, well, you know, just off the top, that's for 130 million people that would like see us dead.
 
 [02:22:13] Art Bell:  
 So we can't win this war.

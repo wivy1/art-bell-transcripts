@@ -1162,7 +1162,7 @@ See you later. Too weird.
 Now from KOMO News Talk One Thousand KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [01:14:41] Eric Kirschner:  
-KOMO News Time 1:29. Good morning. I'm Eric Kirschner. An early opinion poll says Americans agree with the judge's decision to drop a sexual harassment suit against the president. A CNN/USA Today/Gallup poll shows the president's approval rating up one percent to sixty-seven percent. Independent Counsel Kenneth Starr is still conducting his investigation into the president, Starr says, the judge's decision to throw out Paula Jones's sexual harassment suit has no effect on his authority. Tourist Richard Long of Scotland got a scare yesterday after a tire from a downtown Seattle monorail flew off the train and struck his rental car as he was driving on a street below the elevated track.
+KOMO News Time 1:29. Good morning. I'm Eric Kirschner. An early opinion poll says Americans agree with the judge's decision to drop a sexual harassment suit against the president. A CNN/USA Today/Gallup poll shows the president's approval rating up 1% to 67%. Independent Counsel Kenneth Starr is still conducting his investigation into the president, Starr says, the judge's decision to throw out Paula Jones's sexual harassment suit has no effect on his authority. Tourist Richard Long of Scotland got a scare yesterday after a tire from a downtown Seattle monorail flew off the train and struck his rental car as he was driving on a street below the elevated track.
 
 [01:15:16] Richard Long:  
 I was driving. Yeah, yeah. I don't know. I looked up. Saw the monorail come over. Then massive bang. Came off. Just one flat tire. Scary.

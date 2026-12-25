@@ -1445,7 +1445,7 @@ Okay. What's your bottom line?
 Well, just that 90% of what America sees, are government-based UFOs.
 
 [02:11:39] Art Bell:  
-All right, but see that leaves 10%, and it's the 10% you've got to deal with. If 90, and you know what, I don't have a hard time believing that 90% of what we see probably comes from our own experimental programs. But that leaves 10%. And that also begs the question of what kind of technology and where did the technology come from that the ninety percent are using? Wildcard line, you're on the air. Hello. Hello.
+All right, but see that leaves 10%, and it's the 10% you've got to deal with. If 90, and you know what, I don't have a hard time believing that 90% of what we see probably comes from our own experimental programs. But that leaves 10%. And that also begs the question of what kind of technology and where did the technology come from that the 90% are using? Wildcard line, you're on the air. Hello. Hello.
 
 [02:12:12] Caller 14 (Tom):  
 Hello. Yes, Tom from Pennsylvania.
@@ -1895,7 +1895,7 @@ The night shift is a better place to be.
 Yeah, and yeah, I just great show. Love some of the stories that people say love to believe-they're all true, you know. But
 
 [02:34:33] Art Bell:  
-Well, they're not. But obviously, you've got to pick and choose in your own mind what you think is true. If only ten percent of what you hear is true, you know. As we were saying earlier, with respect to the number of craft that might be alien, right? That's still a pretty big story, eh?
+Well, they're not. But obviously, you've got to pick and choose in your own mind what you think is true. If only 10% of what you hear is true, you know. As we were saying earlier, with respect to the number of craft that might be alien, right? That's still a pretty big story, eh?
 
 [02:34:52] Caller 19 (Matt):  
 Oh yeah, I mean they can't... they can't all be... they can't all be wrong, right?

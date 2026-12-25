@@ -291,7 +291,7 @@ Serious crack.
 Yeah. I was thinking if you knew anybody that would trade like the meteor for like one of those Tickle Me Elmo dolls.
 
 [00:19:23] Art Bell:  
-You want a Tickle Me Elmo? Yeah, that seems like a very cheap trade to me, sir. You're selling out cheap. I mean, NASA says if we find the big green meteorite, you get $5,000, and you could tickle yourself to death for five grand. So, I don't know. You decide. Tickle Me Elmo doll. From the high desert, this is CBC.
+You want a Tickle Me Elmo? Yeah, that seems like a very cheap trade to me, sir. You're selling out cheap. I mean, NASA says if we find the big green meteorite, you get $5,000, and you could tickle yourself to death for 5 grand. So, I don't know. You decide. Tickle Me Elmo doll. From the high desert, this is CBC.
 
 [00:19:57] Ross Mitchell (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
@@ -2121,7 +2121,7 @@ And they've got computers.
 And they've got computers,
 
 [01:49:31] Art Bell:  
-And they cost thirty and forty thousand dollars.
+And they cost $30,000 and $40,000.
 
 [01:49:34] Caller 32 (Hobner):  
 That's right, and like the what do you call it, the the brakes, the anti-lock brakes. They're saying that they don't work either.
@@ -2661,7 +2661,7 @@ Good night, Art.
 Good night. First-time caller line, you're on the air. Hello. What have been? Wild card line, you're on the air. Good morning.
 
 [02:05:38] Caller 42:  
-Hi. Good morning, Art. I have a couple of questions about cloning, but first of all, I think it's pretty obvious how much the Trilateral Commission paid you. How much? It's not very much money, but you couldn't resist the symbolic significance. Six hundred and sixty-six thousand dollars.
+Hi. Good morning, Art. I have a couple of questions about cloning, but first of all, I think it's pretty obvious how much the Trilateral Commission paid you. How much? It's not very much money, but you couldn't resist the symbolic significance. $666,000.
 
 [02:05:51] Art Bell:  
 Of course, sir. You've hit it right on the head.

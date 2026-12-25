@@ -619,7 +619,7 @@ I think it could. I think a report just came out yesterday or today in the the p
 Yeah.
 
 [01:10:07] Candice DeLong:  
-In two major airports, L.A. and and and another major one, forty percent of the time they got through with their little phony guns and bombs.
+In two major airports, L.A. and and and another major one, 40% of the time they got through with their little phony guns and bombs.
 
 [01:10:16] Art Bell:  
 Yeah, that's what I heard. Actually, Candice, what I heard is that the security's been tightened in the east coast on the east coast, Midwest, but that the West, which is particularly open and vulnerable right now, particularly L.A., has just not seen the replacement of personnel that the other areas of the country have it. You hear anything about that?
@@ -1496,7 +1496,7 @@ Yes, I think you know it's and well, let's think back the the early days after n
 Yeah, but the other side of the coin is, for example, I've seen lawsuits filed by Middle Eastern appearing people who were not allowed on airliners for whatever reason, you know, were doing a damn thing wrong. They weren't doing anything wrong. They just looked wrong, and and so now their their lawsuits flying.
 
 [02:24:56] Candice DeLong:  
-Totally ridiculous. I heard that too. This is the deal. hundred percent of the suicide pilots or homicide pilots, whatever you want to call those nineteen men.
+Totally ridiculous. I heard that too. This is the deal. 100% of the suicide pilots or homicide pilots, whatever you want to call those nineteen men.
 
 [02:25:08] Art Bell:  
 Yes.
@@ -1628,10 +1628,10 @@ Saudi Arabia is not our friend.
 No, I know, and we have. There, there have been some obvious, although they're suppressed in the news, there have been obvious evidence of of how unfriendly the Saudis really are to us. And I notice that we just play it down and spin it down, and of course, it's oil, right?
 
 [02:38:42] Candice DeLong:  
-It's, and we only get eight percent of our oil from there.
+It's, and we only get 8% of our oil from there.
 
 [02:38:45] Art Bell:  
-Yeah, but it's so important, eight percent.
+Yeah, but it's so important, 8%.
 
 [02:38:47] Candice DeLong:  
 Yeah, well, think about Prince. I forget his name. That the leader of Saudi Arabia met with George Bush a few weeks ago on the ranch in Texas, and President Bush holds a press conference and says that they had close personal bonding. This is about oil.

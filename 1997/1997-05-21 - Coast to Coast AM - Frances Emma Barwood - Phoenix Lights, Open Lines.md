@@ -3255,7 +3255,7 @@ Mhm.
 And I just darn well know that I am in some form of communication. He note I can noticeably see him relax, his ears come forward, his muscles relax. I just know it. I mean, I just know it. People will think I'm crazy, and I don't care.
 
 [03:15:59] Caller 31:  
-Oh, I I agree 100 percent with you. The other thing I wanted to to be on a more serious note, Art, I haven't been able to listen to you all the time because I, I honestly can't stay awake all night. Has anybody been calling or saying anything about the aura of the planet? I, you know how we have auras and and all plant life has auras.
+Oh, I I agree 100% with you. The other thing I wanted to to be on a more serious note, Art, I haven't been able to listen to you all the time because I, I honestly can't stay awake all night. Has anybody been calling or saying anything about the aura of the planet? I, you know how we have auras and and all plant life has auras.
 
 [03:16:27] Art Bell:  
 Right.

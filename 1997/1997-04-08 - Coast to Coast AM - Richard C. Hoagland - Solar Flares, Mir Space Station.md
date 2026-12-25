@@ -176,7 +176,7 @@ Incredible
 Amount
 
 [00:09:12] Richard C. Hoagland:  
-Of energy. All right. Well, one tenth of a percent of that is variable. That's an enormous variability. It's like having a bank account. You know, if you say that your bank account varies by a tenth of a percent, doesn't mean anything. But let's say you have an annual income of a trillion dollars. A tenth of a percent is one hell of a variability, right?
+Of energy. All right. Well, one tenth of a percent of that is variable. That's an enormous variability. It's like having a bank account. You know, if you say that your bank account varies by a tenth of a percent, doesn't mean anything. But let's say you have an annual income of $1 trillion. A tenth of a percent is one hell of a variability, right?
 
 [00:09:30] Art Bell:  
 Yes.

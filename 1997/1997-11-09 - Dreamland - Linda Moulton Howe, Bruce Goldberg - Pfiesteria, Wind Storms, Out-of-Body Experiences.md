@@ -116,7 +116,7 @@ Over the last year, we've seen an alarming increase in the amount of disease amo
 Over a 270 percent increase.
 
 [00:20:19] James Porter (recording):  
-Well, and that's in the number of places exhibiting disease. You know, the numbers that you I haven't given you yet are about the number of species exhibiting disease are equally frightening. In 1996, we were only finding nine of 44 species exhibiting disease, but by 1997, there are 28 species of the 44 that we're monitoring. That's a 211 percent increase in the number of species exhibiting disease.
+Well, and that's in the number of places exhibiting disease. You know, the numbers that you I haven't given you yet are about the number of species exhibiting disease are equally frightening. In 1996, we were only finding nine of 44 species exhibiting disease, but by 1997, there are 28 species of the 44 that we're monitoring. That's a 211% increase in the number of species exhibiting disease.
 
 [00:20:49] Linda Moulton Howe (recording):  
 So the disease is spreading, and the number that it is affecting is increasing as well.

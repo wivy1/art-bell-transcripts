@@ -582,7 +582,7 @@ Absolutely. I was raised Roman Catholic, and I have no problem with integrating 
 How many practitioners of Christianity, you know, for example, priests? Do you think might if a parishioner were to go to them and say, "Look, I'm a good Christian, Father, but I want to go and practice a little bit of witchcraft." Do you think they would be as generous in recommending this cross pollination?
 
 [00:53:50] Evelyn Paglini:  
-I would say probably 80 percent would not.
+I would say probably 80% would not.
 
 [00:53:55] Art Bell:  
 Right.

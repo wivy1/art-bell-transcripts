@@ -2069,7 +2069,7 @@ Let me tell you. Oh, look. Let me tell you the way it's going.
 Oh, you're crazy!
 
 [02:35:55] Art Bell:  
-Well, look. I'll give you the truth, whether you want it or not. Look at Iowa or New Hampshire, which is where the formation of our our nominee is going to come. Originally, Bob Dole was in some trouble. Even in Iowa, he has pulled his machine together. He has solidified at forty percent. Buchanan's fallen way down into single digits. I would say that Mr. Graham's numbers have been cut about in half. Ditto what's going on in New Hampshire? Buchanan might be a little better, but not much better. I'm telling you, the nominee is going to be dull, and Clinton is going to beat him. How's that for depression?
+Well, look. I'll give you the truth, whether you want it or not. Look at Iowa or New Hampshire, which is where the formation of our our nominee is going to come. Originally, Bob Dole was in some trouble. Even in Iowa, he has pulled his machine together. He has solidified at 40%. Buchanan's fallen way down into single digits. I would say that Mr. Graham's numbers have been cut about in half. Ditto what's going on in New Hampshire? Buchanan might be a little better, but not much better. I'm telling you, the nominee is going to be dull, and Clinton is going to beat him. How's that for depression?
 
 [02:36:44] Caller 14:  
 Well, I really, really hope and pray that you are wrong. We've got a conservative jihad going here, and I don't want to see a kneecap smashed.
@@ -2624,7 +2624,7 @@ Fine, fine. I'd like to comment this evening, if I could, about the American Ind
 Not that I know of. Some people look at me and think there is. I understand my background is English, Irish, French Indian.
 
 [03:01:29] Caller 21 (Jean):  
-I understand. Okay. No, the reason I'm calling is I find it kind of ludicrous sometimes. You know, 80 percent of the white people — I’ve done this over the years, I’m 40 years old — that I interview, as far as asking this question, most of them say yes. Either their great-grandmother was full-blooded or their great-grandfather. And I think it's kind of ludicrous that the way we've done them now, we think that it's really great and it's good to be that close to the earth and their ideals and their ways. You know, were something that we should have paid more attention to back then, but I just wanted to kind of throw that comment in there.
+I understand. Okay. No, the reason I'm calling is I find it kind of ludicrous sometimes. You know, 80% of the white people — I’ve done this over the years, I’m 40 years old — that I interview, as far as asking this question, most of them say yes. Either their great-grandmother was full-blooded or their great-grandfather. And I think it's kind of ludicrous that the way we've done them now, we think that it's really great and it's good to be that close to the earth and their ideals and their ways. You know, were something that we should have paid more attention to back then, but I just wanted to kind of throw that comment in there.
 
 [03:02:07] Art Bell:  
 All right. Well, I'm glad you did.

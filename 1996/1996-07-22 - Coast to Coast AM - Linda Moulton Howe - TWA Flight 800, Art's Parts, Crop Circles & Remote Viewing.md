@@ -1033,7 +1033,7 @@ Yeah, Art. This is Ralph from Pasadena.
 Yes, sir.
 
 [01:12:02] Caller 15 (Ralph):  
-I hear you, but talking about the hundred-dollar bill all the time.
+I hear you, but talking about the $100 bill all the time.
 
 [01:12:05] Art Bell:  
 Oh, yes, yes, yes.
@@ -1793,13 +1793,13 @@ Well, that sounds like a typical Nevada weather.
 Yes, it is at this time of year, and so I'm looking forward to your weather for a couple of weeks. It's going to really be nice, and it sounds like you're in a beautiful location.
 
 [01:40:26] Caller 24:  
-Oh, it's wonderful. Oh, the reason I called though I was curious because listening to your show back home, when we came over here, one of the things I wanted to do was check out the difference of the hundred dollar bill, like you've been talking about. You know, I've heard a lot of people say, "Well, that's different over in Europe."
+Oh, it's wonderful. Oh, the reason I called though I was curious because listening to your show back home, when we came over here, one of the things I wanted to do was check out the difference of the $100 bill, like you've been talking about. You know, I've heard a lot of people say, "Well, that's different over in Europe."
 
 [01:40:41] Art Bell:  
 Yes.
 
 [01:40:42] Caller 24:  
-So I, so I took you up on the challenge. I went down to the bank and I asked the lady for one of their, you know, new hundred dollar bills so I could compare them.
+So I, so I took you up on the challenge. I went down to the bank and I asked the lady for one of their, you know, new $100 bills so I could compare them.
 
 [01:40:49] Art Bell:  
 Right.
@@ -1820,7 +1820,7 @@ Boy, it sure is ugly, isn't it?
 Oh, it is. It's I don't know why they decided to change it so dramatically, but yeah, looking at the two different bills side side. They didn't look like they were much different.
 
 [01:41:18] Art Bell:  
-Well, maybe it is a difference that we are unable to detect. It's hard to say. I know they had intention to do that for counterfeiting. Now, since you have been gone, you would not know. But there are now plans to have 50 separate quarters. One, you know, the 25 cent piece. One for one for each state of the union. So that's no, I'm not kidding you. And I
+Well, maybe it is a difference that we are unable to detect. It's hard to say. I know they had intention to do that for counterfeiting. Now, since you have been gone, you would not know. But there are now plans to have 50 separate quarters. One, you know, the 25¢ piece. One for one for each state of the union. So that's no, I'm not kidding you. And I
 
 [01:41:42] Caller 24:  
 Want to fly. There's one more thing, though. I'd like to share with you. When you get over here, you have to check out their cellular phones. Really, you'll be just amazed at their technology that they have in their cellular phones.
@@ -1949,13 +1949,13 @@ True, but a lot of things people don't really realize that, but a lot of things 
 Like milk
 
 [01:47:37] Caller 26:  
-Costs five dollars, and
+Costs $5, and
 
 [01:47:39] Art Bell:  
-Milk costs. Wait a minute, wait a minute. Oh, whoa, whoa, whoa! Is that a half gallon of milk for five bucks?
+Milk costs. Wait a minute, wait a minute. Oh, whoa, whoa, whoa! Is that a half gallon of milk for 5 bucks?
 
 [01:47:45] Caller 26:  
-No, it's a gallon of milk for five dollars.
+No, it's a gallon of milk for $5.
 
 [01:47:47] Art Bell:  
 Still a lot of money. Give give give me another example.
@@ -1967,7 +1967,7 @@ Okay, like rent for a one bed two bedroom house.
 Yeah,
 
 [01:47:54] Caller 26:  
-Would be seven hundred and fifty dollars.
+Would be $750.
 
 [01:47:56] Art Bell:  
 Mm mm mm. You mean a two two bedroom house or apartment?
@@ -3507,7 +3507,7 @@ They were saying that a boat rental place. Have you heard that? On right in the 
 Oh!
 
 [02:48:00] Caller 47 (Betty):  
-They rented the boat. That these two men rented the boat, who were kind of suspicious, and they returned the boat later at night and never collected their sixty-six dollar deposit.
+They rented the boat. That these two men rented the boat, who were kind of suspicious, and they returned the boat later at night and never collected their $66 deposit.
 
 [02:48:12] Art Bell:  
 Oh my!
@@ -3971,7 +3971,7 @@ Okay. Back where I'm from in Dickenson County, Virginia, there's a lot of rural 
 Yes,
 
 [03:08:26] Caller 55 (Nathan):  
-Okay. One morning, about six a.m., they haul coal quite early that morning. He come into his mother's bedroom and said, "The little girl told me I better come sleep with you." And she said, "Now, Cody, go on back to bed. Go on back to bed. Everything's going to be all right." And he wouldn't go back to bed. He refused to. So she let him sleep with her. And swear to God, ten minutes later, a coal truck skipped off the curve, crashed right through his bedroom, and did about ten thousand dollars worth of damage to their house.
+Okay. One morning, about six a.m., they haul coal quite early that morning. He come into his mother's bedroom and said, "The little girl told me I better come sleep with you." And she said, "Now, Cody, go on back to bed. Go on back to bed. Everything's going to be all right." And he wouldn't go back to bed. He refused to. So she let him sleep with her. And swear to God, ten minutes later, a coal truck skipped off the curve, crashed right through his bedroom, and did about $10,000 worth of damage to their house.
 
 [03:08:59] Art Bell:  
 Oh my God. I believe these things do occur. There's no question about it. It's precognition. It's a guardian angel. It's whatever you want to call it, but it does happen. Yeah, it does. And anybody who denies it is just flat out wrong. Absolutely. I appreciate your call, sir. Bristol, Tennessee. These warnings do occur. Some people will say it was my guardian angel. Some will simply call it precognition or a psychic insight. Whatever you want to call it, I don't care. These things do occur. It has happened to me one time. That's all. My whole life, once. But there was no question about it. It wasn't an iffy situation. I knew. I saw an event, and I knew an event was coming before it occurred. In fact, it was like the only way I can describe the feeling was it was like waves washing over me, irresistible, strong, and they continued to get stronger until the event occurred. I mean, waves just washing over me, one after another after another, telling me this was about to happen. I've told this story a few times on the air. One of these days, I'll tell it again. But these things do occur. You put whatever name on them you want. Wild card line, you're on the air.

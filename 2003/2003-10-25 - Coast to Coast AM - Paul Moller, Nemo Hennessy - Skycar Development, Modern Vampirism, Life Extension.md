@@ -134,7 +134,7 @@ That's right, because it was the only thing that was out there that had a you kn
 So it might be like what buying a Mercedes, say, or what?
 
 [00:25:00] Paul Moller:  
-Yeah, depending on the model, $50,000. One of the things that people don't understand, though, that if you buy an airplane, for the most part, there's a small depreciation at the beginning, but historically, aircraft prices have made remain pretty level. So there's an average depreciation about two percent per year, where a car depreciates at ten percent. So the actual real price, the dollar that it costs you over a period of time, is much less. Even if you pay $50,000, it's probably equivalent to more like $20,000 in terms of actual depreciated cost.
+Yeah, depending on the model, $50,000. One of the things that people don't understand, though, that if you buy an airplane, for the most part, there's a small depreciation at the beginning, but historically, aircraft prices have made remain pretty level. So there's an average depreciation about 2% per year, where a car depreciates at 10%. So the actual real price, the dollar that it costs you over a period of time, is much less. Even if you pay $50,000, it's probably equivalent to more like $20,000 in terms of actual depreciated cost.
 
 [00:25:29] Art Bell:  
 What about places that you could land the Skycar? I mean, do you envision a situation where you could? I don't know. I have a friend in Rancho Cucamonga I mentioned earlier. Could I enter Rancho Cucamonga and Joanne's coordinates, let's say, on the GPS system and say you're going to land here, and it will?
@@ -236,7 +236,7 @@ Absolutely. I we don't have an option. Turbine engines would certainly deliver t
 If this engine is so good, doctor, why was it? It was in the Mazda for a little while, and then it really didn't catch on, and it sort of fell away. I had a rotary engine Mazda. I loved it.
 
 [00:32:14] Paul Moller:  
-Well, you ought to be happy. It's coming back. The RX-8 is coming back. It's got about 25 percent better mileage, which the original ones did not have. So there's enormous improvement. But it is not necessarily the ideal engine for the automobile, although it's extremely smooth, as you as I'm sure you experience.
+Well, you ought to be happy. It's coming back. The RX-8 is coming back. It's got about 25% better mileage, which the original ones did not have. So there's enormous improvement. But it is not necessarily the ideal engine for the automobile, although it's extremely smooth, as you as I'm sure you experience.
 
 [00:32:32] Art Bell:  
 Oh, sure.
@@ -464,7 +464,7 @@ Oh, absolutely. You could play computer games on the screen because, of course, 
 Well, that's right. You really, doctor, believe the future of transportation at the personal level, in America, in our lifetimes, could be air rather than ground.
 
 [00:50:21] Paul Moller:  
-I'm sure of it. I'm not saying I'm sure of it because we're going to do it necessarily. We're going to be a contributor to that, and maybe we'll give other companies a jump start in the research we've done. After all, we spent in today's dollars over a couple hundred million dollars. It's not an inexpensive technology, but it but it's coming inevitably because every system in America has always been replaced by another system. First we had canals, which then got replaced by railways. Railways got replaced by automobiles, and today, we in the last 10 years, highways have only increased by two percent, and the miles traveled has increased by 30 percent.
+I'm sure of it. I'm not saying I'm sure of it because we're going to do it necessarily. We're going to be a contributor to that, and maybe we'll give other companies a jump start in the research we've done. After all, we spent in today's dollars over a couple hundred million dollars. It's not an inexpensive technology, but it but it's coming inevitably because every system in America has always been replaced by another system. First we had canals, which then got replaced by railways. Railways got replaced by automobiles, and today, we in the last 10 years, highways have only increased by 2%, and the miles traveled has increased by 30%.
 
 [00:50:59] Art Bell:  
 Yes.
@@ -584,7 +584,7 @@ And yet it's still after they solved the initial seal problems, was a very relia
 Do you think that the seals seal problems that the early Wankel had were the reason? Was that the reason that it didn't take off in commercial development as it should have?
 
 [00:59:09] Paul Moller:  
-Well, it was that, and it was also not very good manage sports car. You may not have noticed that because you maybe weren't paying attention to it, but it did get about 20, 25 percent less mileage, which was significant to a lot of people, particularly in the 70s when it was introduced. Of course, it was a very bad timing in the middle of the 70s, coming out with an engine that was getting 25 percent pure, you know, poor mileage, was a really downside because people were standing in line to get gasoline. That's different today. We don't pay as much attention to gasoline, and also the mileage is very much increased. So I think the RX-8 is going to be a real big winner, and I think it's great. It's coming along right at this time to provide credibility for the engine.
+Well, it was that, and it was also not very good manage sports car. You may not have noticed that because you maybe weren't paying attention to it, but it did get about 20, 25% less mileage, which was significant to a lot of people, particularly in the 70s when it was introduced. Of course, it was a very bad timing in the middle of the 70s, coming out with an engine that was getting 25% pure, you know, poor mileage, was a really downside because people were standing in line to get gasoline. That's different today. We don't pay as much attention to gasoline, and also the mileage is very much increased. So I think the RX-8 is going to be a real big winner, and I think it's great. It's coming along right at this time to provide credibility for the engine.
 
 [00:59:55] Art Bell:  
 Good, because I'm sure commercial development of that engine is got to be a good thing for you, one way or the other, right?
@@ -668,7 +668,7 @@ It was always a problem because we got so many people inquiring. You know, we re
 Yeah, there's something about risk, isn't there? Like you've got to have a million dollars or be at least a millionaire to venture into something like this.
 
 [01:08:25] Paul Moller:  
-Right. It makes it very difficult to raise money because you know you've got to convince people who've already got so much money they don't need any more to go and take a risky adventure when they can go and invest it in bonds that you know get their five or ten percent.
+Right. It makes it very difficult to raise money because you know you've got to convince people who've already got so much money they don't need any more to go and take a risky adventure when they can go and invest it in bonds that you know get their 5 or 10%.
 
 [01:08:38] Art Bell:  
 Sure, sure.

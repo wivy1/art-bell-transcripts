@@ -2251,7 +2251,7 @@ I'm telling you.
 Man, oh man, big story.
 
 [04:47:48] Dannion Brinkley:  
-Wait till it comes. All right, what happened? Think of this. They're not only clearing away all that rubble. That's what the guy is seeing that they're moving because they want to get up and see what the writings are because I never knew about it before, you know. And I may not have it one hundred percent accurate, but I'm far more accurate than the story that I heard that you were putting out, because I don't have to listen to it second or third hand. It
+Wait till it comes. All right, what happened? Think of this. They're not only clearing away all that rubble. That's what the guy is seeing that they're moving because they want to get up and see what the writings are because I never knew about it before, you know. And I may not have it 100% accurate, but I'm far more accurate than the story that I heard that you were putting out, because I don't have to listen to it second or third hand. It
 
 [04:48:15] Art Bell:  
 Well, we have photographs of certain things. Now, what that means is where the difference is. They conclude they're digging down. You're saying the exact opposite. They're going above the Kings Chamber. Either they've discovered something above. But either way, it's a big story.

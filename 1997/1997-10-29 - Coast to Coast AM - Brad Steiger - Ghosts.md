@@ -1667,7 +1667,7 @@ Yes, sir. It was mentioned reincarnation, and then someone mentioned the Hebrews
 Correct, yes.
 
 [02:55:51] Caller 7 (Jim):  
-And you know something interesting about Hebrews is that it's the only book in the New Testament, at least that I know of, where the author is unknown. And there are five references to Isaiah and John the Baptist, and they're all in harmony with each other. And yet, this one in Hebrews is in harm is out of harmony with the rest, and if you read Hebrews, it's very uninspiring. It was like it was written by, inspired by a man instead of being inspired by God. And there's something else in Hebrews too that kind of endears it to preachers because it mentions you got to give ten percent of what you make to the church.
+And you know something interesting about Hebrews is that it's the only book in the New Testament, at least that I know of, where the author is unknown. And there are five references to Isaiah and John the Baptist, and they're all in harmony with each other. And yet, this one in Hebrews is in harm is out of harmony with the rest, and if you read Hebrews, it's very uninspiring. It was like it was written by, inspired by a man instead of being inspired by God. And there's something else in Hebrews too that kind of endears it to preachers because it mentions you got to give 10% of what you make to the church.
 
 [02:56:36] Art Bell:  
 That's right.

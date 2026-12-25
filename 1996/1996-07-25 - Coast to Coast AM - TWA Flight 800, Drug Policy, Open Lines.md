@@ -850,7 +850,7 @@ Now, now, let me finish. Let me finish. All right, and agreed, agreed, agreed, a
 How about this? We tax it, and we take the money from that taxation. We put it into treatment. We put it into education, rather than taking that money and put it in into a dealer's pocket.
 
 [01:00:14] Art Bell:  
-Okay. Well, you have not convinced me that we would not end up with two or three times the addicts that we have now. Alcohol alone counts for about a hundred billion dollars in lost to the economy every year. Multiply that by many times, many times, and you've got the situation you'd end up with if you had all drugs legalized. You ask me why don't I vote for Harry Browne. My answer was drugs. It remains drugs. I'm considering and thinking about this whole thing, but every time I go into a deep thought pattern about it, I come up with this answer and I can't get past it. First time caller line, you're on the air. Hi.
+Okay. Well, you have not convinced me that we would not end up with two or three times the addicts that we have now. Alcohol alone counts for about $100 billion in lost to the economy every year. Multiply that by many times, many times, and you've got the situation you'd end up with if you had all drugs legalized. You ask me why don't I vote for Harry Browne. My answer was drugs. It remains drugs. I'm considering and thinking about this whole thing, but every time I go into a deep thought pattern about it, I come up with this answer and I can't get past it. First time caller line, you're on the air. Hi.
 
 [01:01:01] Caller 13 (Ron):  
 Hi, Art. I just wanted to call you and ask you. This is Ron from Stockton, Art.

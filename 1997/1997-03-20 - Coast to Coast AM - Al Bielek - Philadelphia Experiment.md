@@ -271,7 +271,7 @@ All right, and the gravity field was rotating at two.
 The gravity field actually was not rotating per se; it was being interacted with and interlocked by the two rotating fields of the electric and magnetic field. The mathematics which says why this will happen has long since escaped me. It was very complex, and it was John von Neumann's mathematics, basically.
 
 [00:19:18] Art Bell:  
-Okay, let me come back to the RF for a second. In in that year, in nineteen forty, a hundred and sixty megahertz was pretty exotic stuff, wasn't it? That far back?
+Okay, let me come back to the RF for a second. In in that year, in 1940, a hundred and sixty megahertz was pretty exotic stuff, wasn't it? That far back?
 
 [00:19:28] Al Bielek:  
 Not really. It exotic, but it's but not beyond the range of let us say practical reality, because the Navy was already working with radar systems running at 200 megahertz.
@@ -1329,7 +1329,7 @@ Correct.
 All right, I've got you. All right, so you're seeing God, seven forty-seven.
 
 [01:30:35] Al Bielek:  
-So at this point, we said, well, maybe the old man is right. Maybe we are in nineteen eighty-three.
+So at this point, we said, well, maybe the old man is right. Maybe we are in 1983.
 
 [01:30:41] Art Bell:  
 Yeah.
@@ -1620,7 +1620,7 @@ Well, they did me in. That was the excuse for getting rid of me. There were two 
 Still operational. Yes,
 
 [01:50:55] Al Bielek:  
-And I was time transferred to nineteen eighty-three, whereupon Peterful von Neumann, who at that point was only a consultant, said, "I don't like what they're going to do to you, but they're going to totally strip you of your memory, as Edward Cameron, and they're going to age regress you and dump you back in another family in the past and hope you never remember any part of it." So they couldn't kill me because of my involvement in the time loop problems. Along with the same story is true for Duncan, and it turns out it's also true for Preston Nichols and some other people. If you've been heavily involved in time travel and time loops, you have to be kept alive until you're past the time period where you were involved, or at least past the twenty-year limit after the Philadelphia Experiment, which means August twelfth, two thousand three. You have to be kept alive.
+And I was time transferred to 1983, whereupon Peterful von Neumann, who at that point was only a consultant, said, "I don't like what they're going to do to you, but they're going to totally strip you of your memory, as Edward Cameron, and they're going to age regress you and dump you back in another family in the past and hope you never remember any part of it." So they couldn't kill me because of my involvement in the time loop problems. Along with the same story is true for Duncan, and it turns out it's also true for Preston Nichols and some other people. If you've been heavily involved in time travel and time loops, you have to be kept alive until you're past the time period where you were involved, or at least past the twenty-year limit after the Philadelphia Experiment, which means August twelfth, two thousand three. You have to be kept alive.
 
 [01:51:45] Art Bell:  
 So you're fairly you're fairly confident you'll live until then,

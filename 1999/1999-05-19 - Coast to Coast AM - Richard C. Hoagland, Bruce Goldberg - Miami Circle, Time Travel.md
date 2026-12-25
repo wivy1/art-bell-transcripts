@@ -1445,7 +1445,7 @@ Okay, well, dark matter is un-ionized matter. If it's un-ionized, no electric ch
 Yes.
 
 [01:30:06] Bruce Goldberg:  
-That's a biggie. By the way, the dark matter, because we can't see it, and it makes up almost the entire universe. It's like the conservative estimate is 90 percent. It's un-ionized. It could explain things like the way time travelers move through physical objects. It could explain teleportation, like in the Philadelphia Experiment. And guess what? It's make. It's very likely the makeup of the soul, and it's actually the fifth dimension. This dark matter.
+That's a biggie. By the way, the dark matter, because we can't see it, and it makes up almost the entire universe. It's like the conservative estimate is 90%. It's un-ionized. It could explain things like the way time travelers move through physical objects. It could explain teleportation, like in the Philadelphia Experiment. And guess what? It's make. It's very likely the makeup of the soul, and it's actually the fifth dimension. This dark matter.
 
 [01:30:28] Art Bell:  
 Huh.
@@ -1553,7 +1553,7 @@ Very simply, the- By the way, when you do an out-of-body experience, and many of
 So, in other words, you're saying she really physically went from A to B.
 
 [01:34:39] Bruce Goldberg:  
-Jean, you don't have cold feet now. I hope that you. You what you're describing. I can't. You know, you can't certify this absolutely, but I would say it's about 90 percent, which is the percentage minimum of dark matter in the universe, that that was a teleportation.
+Jean, you don't have cold feet now. I hope that you. You what you're describing. I can't. You know, you can't certify this absolutely, but I would say it's about 90%, which is the percentage minimum of dark matter in the universe, that that was a teleportation.
 
 [01:34:51] Caller 1 (Jean):  
 Oh my gosh!

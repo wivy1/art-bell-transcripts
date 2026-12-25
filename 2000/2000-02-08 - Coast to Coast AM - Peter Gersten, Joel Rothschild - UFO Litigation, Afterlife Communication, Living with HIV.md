@@ -817,7 +817,7 @@ Well, we have different opinions on that. I mean, plenty of people have told me 
 Well, I personally believe that we don't have a vengeful God, you know, a really angry God, and that if you take your own life, he punishes you for that by sending you to hell or even something in between. I just, you know, particularly in the case of somebody who has a fatal disease, and now, to me, God is not like that. But you know, that's just an opinion. Well,
 
 [01:14:50] Joel Rothschild:  
-That contact that night gave me the hope and the courage to go on living, and to live through some opportunistic infections that were 80 percent, 90 percent fatal at the time. So you know that was a very powerful experience that evening, and it's not one that's documentatable. It's not one that happened with someone else there, and it's not one that was well witnessed. And it would be very easy to chalk it up to grieving, but I can tell you, it wasn't.
+That contact that night gave me the hope and the courage to go on living, and to live through some opportunistic infections that were 80%, 90% fatal at the time. So you know that was a very powerful experience that evening, and it's not one that's documentatable. It's not one that happened with someone else there, and it's not one that was well witnessed. And it would be very easy to chalk it up to grieving, but I can tell you, it wasn't.
 
 [01:15:20] Art Bell:  
 Well, and taken with all the rest of it, too. Why are you? Why? How are you still alive today?
@@ -1167,7 +1167,7 @@ Ah, that was a good point. It was during a card game with a group of friends tha
 Well, you know, while a lot of people in my audience I know don't agree with your your lifestyle, it is my view, Joel, that love is the strongest binding force in the universe. Period. Strongest binding force. You agree with that?
 
 [01:46:32] Joel Rothschild:  
-One hundred percent. Absolutely.
+100%. Absolutely.
 
 [01:46:35] Art Bell:  
 All right. Let's see what's out there. Wildcard line, you're on there with Joel Rothschild. Hi.

@@ -383,7 +383,7 @@ I wonder how many. I wonder how many that's happening with Colm.
 That's a question we really want to know too, because we want to know if this is just a relatively new phenomenon, or was this happening in the 1970s when the mutilations were at their peak? Because remember, parallel with these cases, there's also standard cases of mutilation that are happening in multiple different states, including Canada, right now.
 
 [00:36:54] Art Bell:  
-Yeah, UFO sightings are also up. What, 42 percent? They said, or something in Canada.
+Yeah, UFO sightings are also up. What, 42%? They said, or something in Canada.
 
 [00:36:59] Colm A. Kelleher:  
 Yeah, there appears to be a lot happening.

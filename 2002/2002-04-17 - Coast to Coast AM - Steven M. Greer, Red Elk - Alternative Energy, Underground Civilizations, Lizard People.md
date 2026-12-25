@@ -1874,7 +1874,7 @@ Yeah, she has welcomed this dang thing. She has put herself in extreme danger, a
 Were these implants? When you say she welcomed them, I mean, were they something that were put there without her knowledge?
 
 [03:15:12] Red Elk:  
-As a child. Ah. And probably you ask her about missing time, many times. The majority of these people, I would say a hundred percent, that have missing time have these implants. Thank you, Mister Bell.
+As a child. Ah. And probably you ask her about missing time, many times. The majority of these people, I would say 100%, that have missing time have these implants. Thank you, Mister Bell.
 
 [03:15:26] Caller 1 (Kathleen):  
 Is there anything I can do as her friend?

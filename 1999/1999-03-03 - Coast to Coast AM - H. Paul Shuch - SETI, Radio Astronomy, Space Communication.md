@@ -1627,7 +1627,7 @@ Write this one down, Art. 14.204 megahertz.
 Fourteen two o four.
 
 [02:17:11] H. Paul Shuch:  
-Fourteen two o four in the advanced part of the twenty-meter band. That's the official SETI League frequency, chosen because it's exactly one percent of the hydrogen radiation frequency. And if you pop on there and call CQ SETI, you might get a SETI League member answering.
+Fourteen two o four in the advanced part of the twenty-meter band. That's the official SETI League frequency, chosen because it's exactly 1% of the hydrogen radiation frequency. And if you pop on there and call CQ SETI, you might get a SETI League member answering.
 
 [02:17:24] Art Bell:  
 I'll try it tomorrow. I just put up a brand new hundred-foot tower with a giant log periodic, so I'll give it a try.

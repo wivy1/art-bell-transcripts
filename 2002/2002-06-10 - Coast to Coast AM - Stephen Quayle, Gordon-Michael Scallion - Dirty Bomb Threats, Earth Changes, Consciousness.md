@@ -503,7 +503,7 @@ I'm serious. You know, I've talked to servicemen and had guys call and say, you 
 I don't remember.
 
 [00:39:48] Stephen Quayle:  
-You know. So the point that I'm saying is, is that to answer your question specifically, let's say less than one percent.
+You know. So the point that I'm saying is, is that to answer your question specifically, let's say less than 1%.
 
 [00:39:58] Art Bell:  
 God, that's incredible. I mean, because the average American thinks we pretty well. You know, we saw the tanks blow up with pieces flying everywhere, and we had pictures of that sort of thing, and you're saying, I mean, that's one mindset. What we see on TV and what we hear, and what you're saying is really radically different.

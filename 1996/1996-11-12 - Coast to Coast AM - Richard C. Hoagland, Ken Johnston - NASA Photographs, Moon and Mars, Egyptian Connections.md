@@ -119,7 +119,7 @@ Well, there was nothing hoax.
 No, not nothing at all. No, of course not. In fact, I think Richard, the lady, is the same lady that passed out the JPL badges to us the day before.
 
 [00:16:16] Richard C. Hoagland:  
-Yes, she did. And the contract of the McDonnell Douglas leaflets and the and the folders or flyers with all the McDonnell Douglas literature, espousing how you can buy the rockets for you know a cool twenty five million dollars a piece. She was a very determined lady. She was apparently she works for George Alexander, who is the head of public affairs for the Jet Propulsion Laboratory in Pasadena, California.
+Yes, she did. And the contract of the McDonnell Douglas leaflets and the and the folders or flyers with all the McDonnell Douglas literature, espousing how you can buy the rockets for you know a cool $25 million a piece. She was a very determined lady. She was apparently she works for George Alexander, who is the head of public affairs for the Jet Propulsion Laboratory in Pasadena, California.
 
 [00:16:41] Art Bell:  
 Well, why in the world would the press complain, Richard? They love this kind of stuff. They wouldn't complain. This is their bread and butter. So
@@ -369,7 +369,7 @@ Richard, I'd like to add something to that, and what a lot of people were picked
 Right. And
 
 [00:41:13] Ken Johnston:  
-Sometimes, you know, I'm still really kind of an outsider. I'm not part of that, but we were very fortunate. One person stepped forward and said, "Hey, here's a thousand bucks. See if that won't help defray some of the expenses." And those type of people, someone's looking for a way to help. I mean, gosh, you know, put your money where your mouth is.
+Sometimes, you know, I'm still really kind of an outsider. I'm not part of that, but we were very fortunate. One person stepped forward and said, "Hey, here's 1,000 bucks. See if that won't help defray some of the expenses." And those type of people, someone's looking for a way to help. I mean, gosh, you know, put your money where your mouth is.
 
 [00:41:29] Art Bell:  
 Mm-hmm. Well, that's that's very nice, and I'm glad there are people helping out. And it is interesting to hear it from a the point of view of a listener, somebody who'd just been a listener to the program and actually took the step and got motivated and went down there and became part of it. So it's very interesting. It was very interesting indeed to hear from Dana. All right, Richard. Again, for a lot of the audience here who's not caught up on what this is all about, here we go back to Mars. There's been a lot of talk lately about life on Mars at the microbial level. The British did a follow-up thing, life on Mars, they say, at the microbial level, and people are now beginning to speculate about the possibility of more. Now we've announced this mission to go kerplunk on the Europa and blow a piece of Europa into orbit about the Moon and gather it up. And a lot of strange things going on out there. And I wanted to ask you about those.

@@ -1138,10 +1138,10 @@ Yeah, I don't think there are any good answers. That's the problem. I wanted to 
 Please.
 
 [01:05:35] Lia Marie Danks:  
-And they go into all the different areas of concern, and the biggest one is healthcare. And they say 64% of hospitals have no plans to test their Y2K fixes before the date. Ninety percent of the doctors' offices are simply unaware of how exposed they are to the Y2K problem.
+And they go into all the different areas of concern, and the biggest one is healthcare. And they say 64% of hospitals have no plans to test their Y2K fixes before the date. 90% of the doctors' offices are simply unaware of how exposed they are to the Y2K problem.
 
 [01:05:52] Art Bell:  
-Six. No, we better slow down. Sixty-four percent of all hospitals have not tested their equipment.
+Six. No, we better slow down. 64% of all hospitals have not tested their equipment.
 
 [01:05:58] Lia Marie Danks:  
 Right. That's what they say. I'm just quoting from their report.
@@ -1156,7 +1156,7 @@ Yeah.
 Okay, and doctors are unaware of all this.
 
 [01:06:07] Lia Marie Danks:  
-Well, ninety percent of the doctors simply aren't aware of what the problems are going to be. They say federal payment systems for Medicare and other health insurance programs are behind schedule for repair. And their final statement in this segment says the healthcare industry is one of the worst prepared for Y2K and carries a significant potential for harm.
+Well, 90% of the doctors simply aren't aware of what the problems are going to be. They say federal payment systems for Medicare and other health insurance programs are behind schedule for repair. And their final statement in this segment says the healthcare industry is one of the worst prepared for Y2K and carries a significant potential for harm.
 
 [01:06:28] Art Bell:  
 Lia,
@@ -1744,7 +1744,7 @@ The financial mess that would result from even a fairly healthy portion of peopl
 Yeah, well, I've got a sentence in my book about, and this was last year, even way back then, thirty eight, thirty seven, or thirty eight percent of the financial planners interviewed were planning to remove their investments. And somebody said that's like watching the pilot of your plane heading for the door with a parachute.
 
 [01:31:14] Art Bell:  
-It's exactly. Did you say thirty eight percent?
+It's exactly. Did you say 38%?
 
 [01:31:17] Lia Marie Danks:  
 What I think, yeah, a huge amount.
@@ -1905,7 +1905,7 @@ Well, I know that's what I'm saying. They may have to impose that in order to fo
 Nor do I. I just I wish somebody could. It really is a problem, and it's one that they won't talk about. That's why I wanted to talk about it tonight because I know plans are being made behind the scenes. They just won't talk about it.
 
 [01:42:17] Lia Marie Danks:  
-I hope somebody has some information on this because that's a major concern to me. You take out twenty percent of the country's most critical electrical systems, and how do you make it up?
+I hope somebody has some information on this because that's a major concern to me. You take out 20% of the country's most critical electrical systems, and how do you make it up?
 
 [01:42:27] Art Bell:  
 I don't know. First time caller line, you're on the air with Lia Danks. Hi.

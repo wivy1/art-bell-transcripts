@@ -594,7 +594,7 @@ Yes,
 We have. remember when you were at March seventh? It was ninety five or ninety six. No, it was
 
 [01:02:19] Richard C. Hoagland:  
-March twenty one, nineteen ninety six. We held at the National Press Club. We brought eight of our other scientists, architects, geologists, imaging experts, inside NASA people like Ken Johnston, and we sat them down at the National Press Club, and we invited a whole bunch of the major national press, including Mister Rosenthal, who came from the AP, to spend two hours looking at the moon data for the first time in downtown Washington. His opinion of our press conference, I take it, was less than favorable. It was it
+March 21, 1996. We held at the National Press Club. We brought eight of our other scientists, architects, geologists, imaging experts, inside NASA people like Ken Johnston, and we sat them down at the National Press Club, and we invited a whole bunch of the major national press, including Mister Rosenthal, who came from the AP, to spend two hours looking at the moon data for the first time in downtown Washington. His opinion of our press conference, I take it, was less than favorable. It was it
 
 [01:02:51] Lindsey Tackett:  
 Was atrocious,

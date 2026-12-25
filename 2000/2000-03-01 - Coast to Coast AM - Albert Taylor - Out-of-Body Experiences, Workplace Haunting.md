@@ -1887,7 +1887,7 @@ I interviewed a really interesting psychic named Beverly Jaegers, and she has do
 Right,
 
 [02:02:13] Art Bell:  
-Present, whatever, right? Right. So yeah, I mean, look at the volatile Nasdaq, reaching new highs every day. If you knew what was going to go up thirty percent tomorrow or next week, you wouldn't have to be writing books about soul traveling. You'd be playing the market and winning.
+Present, whatever, right? Right. So yeah, I mean, look at the volatile Nasdaq, reaching new highs every day. If you knew what was going to go up 30% tomorrow or next week, you wouldn't have to be writing books about soul traveling. You'd be playing the market and winning.
 
 [02:02:32] Albert Taylor:  
 And that's when I was. Remember, I said about that snowball rolling downhill.
@@ -2082,7 +2082,7 @@ Very true, very true. But this is some of the questions that I get. Or what? Wha
 And what do you say?
 
 [02:16:17] Albert Taylor:  
-Well, first of all, the panoramic past life review is kind of pretty much the way the norm. I mean, that's almost ninety percent. Whatever individuals he's hurt in that life, and and even it could go on for generations. If you've hurt one person and they go out and hurt another person, and then their child does, and on and on, you get to experience all of that.
+Well, first of all, the panoramic past life review is kind of pretty much the way the norm. I mean, that's almost 90%. Whatever individuals he's hurt in that life, and and even it could go on for generations. If you've hurt one person and they go out and hurt another person, and then their child does, and on and on, you get to experience all of that.
 
 [02:16:40] Art Bell:  
 So

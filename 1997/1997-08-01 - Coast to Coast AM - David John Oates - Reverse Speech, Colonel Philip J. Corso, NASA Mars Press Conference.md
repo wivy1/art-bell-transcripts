@@ -86,7 +86,7 @@ Well over 80%. Yeah,
 Well, between seventy-it's hard to tell-but well over, yeah, I would say at least 80%. I've never actually, many years ago, I sat down and worked out the percentage, and I back in the mid-eighties when I was correlating all my notes, I chalked it down at 70%, which is what I've been stating for some time, but I believe it's I believe it to be higher than that.
 
 [00:10:34] Art Bell:  
-All right. Well, look, that's astronomical. In other words, if reverse speech was not a real phenomenon, the times that the reverse whatever it is should be congruent with what's being said forward would probably be less than one percent.
+All right. Well, look, that's astronomical. In other words, if reverse speech was not a real phenomenon, the times that the reverse whatever it is should be congruent with what's being said forward would probably be less than 1%.
 
 [00:10:48] David John Oates:  
 Oh, sure. I mean, the random factor chance. I've never done the mathematical probability stats on it, but

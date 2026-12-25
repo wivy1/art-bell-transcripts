@@ -755,7 +755,7 @@ Isn't it nice when you suddenly come into your own?
 Yeah, John Holliman. I heard tetrahedral no less than about eight or ten times.
 
 [01:34:00] Richard C. Hoagland:  
-Well, John has an entire bookcase filled with our materials, so it's very appropriate that he would do that. Look, let me get to the heart of the matter here. I I've had an extraordinarily schizophrenic day because part of me, a large part of me, wants with everyone else to celebrate the joy and the human experience and the courage and the tenacity of all of these wonderful engineers and technicians and scientists who we saw hugging each other, and I mean Donna Shirley actually cried on CNN when this thing landed. And there's no doubt in my mind that these people, 1,000 percent, believe they pulled off another technological miracle for the good old USA. And I have been there. I mean, remember, I was Cronkite's science advisor. I was at JPL in that same auditorium in 1976 at dawn, sitting in the front row between Roddenberry and Eric Burgess and a whole bunch of other people around me, experiencing the extraordinary history of the first landing, the unmanned Viking back in 1976 on the dawn of July 20, 1976. So I know the emotions, and I could resonate with the feeling, even far away from Pasadena, of these people doing it one more time.
+Well, John has an entire bookcase filled with our materials, so it's very appropriate that he would do that. Look, let me get to the heart of the matter here. I I've had an extraordinarily schizophrenic day because part of me, a large part of me, wants with everyone else to celebrate the joy and the human experience and the courage and the tenacity of all of these wonderful engineers and technicians and scientists who we saw hugging each other, and I mean Donna Shirley actually cried on CNN when this thing landed. And there's no doubt in my mind that these people, 1,000%, believe they pulled off another technological miracle for the good old USA. And I have been there. I mean, remember, I was Cronkite's science advisor. I was at JPL in that same auditorium in 1976 at dawn, sitting in the front row between Roddenberry and Eric Burgess and a whole bunch of other people around me, experiencing the extraordinary history of the first landing, the unmanned Viking back in 1976 on the dawn of July 20, 1976. So I know the emotions, and I could resonate with the feeling, even far away from Pasadena, of these people doing it one more time.
 
 [01:35:28] Art Bell:  
 So you must have sat there. You said schizophrenic. They're doing it. Oh my God, it's wonderful. No, they're not doing it. It's a cover-up.
@@ -893,7 +893,7 @@ Not know about yet.
 With okay, with respect to what you've said so far, for the sake of argument, if NASA was going to fake it, why fake it perfect? In other words, put in little flaws that make it a more believable fake, and won't allow people like you to say it's too damn perfect. I don't believe it
 
 [01:40:52] Richard C. Hoagland:  
-Because they don't care. Because most people are not going to be like me. Most people are like you, and like part of me is watching this and just going with the experience. Ninety-nine point nine nine percent of the people, particularly the network correspondents watching this, immersed in this, like John Zarrella,
+Because they don't care. Because most people are not going to be like me. Most people are like you, and like part of me is watching this and just going with the experience. 99.99% of the people, particularly the network correspondents watching this, immersed in this, like John Zarrella,
 
 [01:41:11] Art Bell:  
 Sure,
@@ -1019,7 +1019,7 @@ Very dangerous. For one thing, it's a spacewalk inside the module, and there wil
 Sure.
 
 [01:47:18] Richard C. Hoagland:  
-And so they're going to have to basically take directions from the guys on the ground who are going through the training that we've seen in the last few hours on CNN, for instance. My point is that suddenly, on the morning of the realigned, redefined, readjusted midcourse for Pathfinder, much closer to the Earth, a stunning shock to both space programs took place, and the entire world, particularly the space science reporting community, focused totally, one thousand percent, on the fate of three human beings in Earth orbit, and their fate was very perilous, as you will well remember,
+And so they're going to have to basically take directions from the guys on the ground who are going through the training that we've seen in the last few hours on CNN, for instance. My point is that suddenly, on the morning of the realigned, redefined, readjusted midcourse for Pathfinder, much closer to the Earth, a stunning shock to both space programs took place, and the entire world, particularly the space science reporting community, focused totally, 1,000%, on the fate of three human beings in Earth orbit, and their fate was very perilous, as you will well remember,
 
 [01:47:57] Art Bell:  
 Sure,
@@ -1619,7 +1619,7 @@ All right, Wildcard Line, you're on the air with Richard C. Hoagland.
 Hi.
 
 [02:30:40] Caller 3:  
-Yes, hi. I agree with you, Richard C. Hoagland, 100 percent this reason, I don't think you're really paying as much attention as you should to the deaths. Now it seemed that that happened in England, that they had a real weird stretch of murders of high what physicists in their science project. Back in the 1980s. Right. And these deaths, if you stop and think about it, why would they happen unless they were going to cover up something? And I think that just as this major was it Major Danes can stand right there in front of you and lie, and the majority of people believe him. Let's face it.
+Yes, hi. I agree with you, Richard C. Hoagland, 100% this reason, I don't think you're really paying as much attention as you should to the deaths. Now it seemed that that happened in England, that they had a real weird stretch of murders of high what physicists in their science project. Back in the 1980s. Right. And these deaths, if you stop and think about it, why would they happen unless they were going to cover up something? And I think that just as this major was it Major Danes can stand right there in front of you and lie, and the majority of people believe him. Let's face it.
 
 [02:31:20] Art Bell:  
 Well, ma'am. Wait a minute, ma'am. Ma'am. What did Major Dames lie about?

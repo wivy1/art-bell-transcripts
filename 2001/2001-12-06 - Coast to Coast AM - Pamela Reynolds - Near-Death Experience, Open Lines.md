@@ -1136,7 +1136,7 @@ Well,
 I guess if you're going to do something like this, you'd like to be with the one who knows the most about it. So absolutely, that would be good. Yes, and
 
 [00:57:37] Pamela Reynolds:  
-Imagine the nerve, the sheer nerve it would take to put a body through that process. Every time he does it, he lays himself on the line, a hundred percent.
+Imagine the nerve, the sheer nerve it would take to put a body through that process. Every time he does it, he lays himself on the line, 100%.
 
 [00:57:49] Art Bell:  
 I suppose I bet you had to sign a lot of releases, huh?

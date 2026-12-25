@@ -797,7 +797,7 @@ Oh, you can bring the speed. If I were to spend all of my time on a murder case,
 And the reliability factor when you use that many people?
 
 [01:01:19] Ed Dames:  
-Well, when you have that many people and you and working independent of each other, and then you inject controls into the where these targets are run blind initially, where the remote viewing part of the remote viewing team has no idea what the target is. This is what they've been taught to do. Their unconscious has been taught to do all the work. Then you're running upwards of a hundred percent on mutually corroborating data.
+Well, when you have that many people and you and working independent of each other, and then you inject controls into the where these targets are run blind initially, where the remote viewing part of the remote viewing team has no idea what the target is. This is what they've been taught to do. Their unconscious has been taught to do all the work. Then you're running upwards of 100% on mutually corroborating data.
 
 [01:01:47] Art Bell:  
 That is a very high average.
@@ -1565,7 +1565,7 @@ Yeah, Hawaii was like that several years ago.
 Yes.
 
 [02:04:51] Ed Dames:  
-So we're talking about at least some regions having under those circumstances having extremely high winds. So the magnetic field there's a big push on the Earth's magnetic field and a torque. So inside the Earth, the core rotates. It takes a little while because the coefficient of friction between the loose core and the Earth's mantle is it's is a degree that's not 100 percent. So the it's like an egg yolk. If you spin an egg,
+So we're talking about at least some regions having under those circumstances having extremely high winds. So the magnetic field there's a big push on the Earth's magnetic field and a torque. So inside the Earth, the core rotates. It takes a little while because the coefficient of friction between the loose core and the Earth's mantle is it's is a degree that's not 100%. So the it's like an egg yolk. If you spin an egg,
 
 [02:05:18] Art Bell:  
 Right,

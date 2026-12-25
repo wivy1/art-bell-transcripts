@@ -244,7 +244,7 @@ And he took this information and faxed back, and he said that this material woul
 Yes,
 
 [00:31:13] Linda Moulton Howe:  
-On the magnesium back in this nineteen fifties case in Brazil, which was never resolved.
+On the magnesium back in this 1950s case in Brazil, which was never resolved.
 
 [00:31:18] Art Bell:  
 This is a smaller difference than we have here.
@@ -608,7 +608,7 @@ Is there any way, and I presume there is not. I'll ask you both to date these ma
 Not to my knowledge.
 
 [01:13:24] Linda Moulton Howe:  
-I asked some of the metallurgists and the people who had worked with aluminum at Sandia and Alcoa that question also. And if you're dealing with a above 99% aluminum, you basically have an element that is that element, regardless where it is. But now, aluminum, in terms of the natural earth, is not found anywhere in nature ninety nine point nine nine percent.
+I asked some of the metallurgists and the people who had worked with aluminum at Sandia and Alcoa that question also. And if you're dealing with a above 99% aluminum, you basically have an element that is that element, regardless where it is. But now, aluminum, in terms of the natural earth, is not found anywhere in nature 99.99%.
 
 [01:13:58] Art Bell:  
 Right.
@@ -997,7 +997,7 @@ All right. Well, we appreciate it. Thank you. On the first time caller line, you
 Yes. My question is for Linda. Linda, have you dealt with Stanton Friedman at all?
 
 [01:38:56] Linda Moulton Howe:  
-Yeah, Stanton and I called tonight because he was so curious about what he'd heard about the preliminary findings. That he called me, and we had a long conversation. And after talking tonight, he is now even further intrigued. He said that if this density is in fact 1.6 times what above 99 percent aluminum should be, that that is, for his point of view, that is one of the most impressive findings that he's heard of in in a follow up.
+Yeah, Stanton and I called tonight because he was so curious about what he'd heard about the preliminary findings. That he called me, and we had a long conversation. And after talking tonight, he is now even further intrigued. He said that if this density is in fact 1.6 times what above 99% aluminum should be, that that is, for his point of view, that is one of the most impressive findings that he's heard of in in a follow up.
 
 [01:39:23] Caller 9:  
 No kidding. He is the renowned for the Roswell investigations. He's talked to everybody there, and I'm having him up here in Great Falls for a lecture. And I've talked to the man extensively. It just seems like he'd be your best bet to try and coalesce who this mystery man might be. If we

@@ -885,7 +885,7 @@ When you begin to move into physics, you will begin to realize what this song si
 All right, back now to Joe Firmage, and we were discussing gravity and what we really don't know about gravity. We know apples drop to the ground. We don't precisely know why, do we?
 
 [01:39:20] Joe Firmage:  
-No, we don't. Or at least, most of us. The interpretation of gravity has evolved like anything at the core of physics has in the past thirty years. As our insight into what quantum mechanics really means begins to speak more loudly to us, and when you study gravitation, as I mentioned earlier, you're yet you are led into a field of all sorts of anomalies in gravity, one of which is this UFO phenomenon that I mentioned. The UFO domain is littered with thousands of books, about eighty percent of which are quite worthless, and about twenty percent of which are extremely interesting.
+No, we don't. Or at least, most of us. The interpretation of gravity has evolved like anything at the core of physics has in the past thirty years. As our insight into what quantum mechanics really means begins to speak more loudly to us, and when you study gravitation, as I mentioned earlier, you're yet you are led into a field of all sorts of anomalies in gravity, one of which is this UFO phenomenon that I mentioned. The UFO domain is littered with thousands of books, about 80% of which are quite worthless, and about 20% of which are extremely interesting.
 
 [01:40:08] Art Bell:  
 Right.
@@ -894,7 +894,7 @@ Right.
 And a core of those are exceedingly interesting, very well done pieces of science or evidential testimony reported by very level-headed, sane, and very rational people.
 
 [01:40:21] Art Bell:  
-Same thing applies to photographs of the craft you were talking about, Joe. In other words, eighty or ninety percent of them you can just toss away. They're interesting, they're entertaining, but they're baloney.
+Same thing applies to photographs of the craft you were talking about, Joe. In other words, 80 or 90% of them you can just toss away. They're interesting, they're entertaining, but they're baloney.
 
 [01:40:32] Joe Firmage:  
 Correct.
@@ -1204,7 +1204,7 @@ Probably one that Carl Sagan would have appreciated.
 Yes, exactly. And it's from that macro perspective that we really need to remind ourselves with humility who we are. And yet at the same time, as small as we are in relation to everything out there, each one of us in our hearts knows that we are significant. We have meaning. We have purpose. There is a reason. There is a reason why. And I think the subject for the next broadcast show that perhaps I might join you for is to talk and fully explore what the implications of this hypothesis are on spiritual traditions. The disclaimer that I put ahead of it is that I have an ecumenical view, but one that is built on a saga that has a point that isn't random. So the pieces of the puzzle do fit, and therefore different pieces play different roles, each one being important.
 
 [02:25:29] Art Bell:  
-Okay. Let me present you with something and see how you digest this. I deal with these topics consistently on the radio and have for years on this program. I get mail that comes in bins and bins and bins. I get email that I can't control. I get more communications than you can possibly imagine. About twenty percent, Joe, of that communication, is a dogmatic, probably right-wing fundamentalist Christian outrage. Twenty percent of it, Joe, are the kind of people who, if the if a saucer came down and landed on the south lawn of the White House. These twenty percent would go down, and before any little green guy could get to the bottom of the ramp, that he'd be so full of lead he couldn't stand. And that's twenty percent. The American Revolution was accomplished with far less than twenty percent. That's a big firewall there, Joe, a big one.
+Okay. Let me present you with something and see how you digest this. I deal with these topics consistently on the radio and have for years on this program. I get mail that comes in bins and bins and bins. I get email that I can't control. I get more communications than you can possibly imagine. About 20%, Joe, of that communication, is a dogmatic, probably right-wing fundamentalist Christian outrage. 20% of it, Joe, are the kind of people who, if the if a saucer came down and landed on the south lawn of the White House. These 20% would go down, and before any little green guy could get to the bottom of the ramp, that he'd be so full of lead he couldn't stand. And that's 20%. The American Revolution was accomplished with far less than 20%. That's a big firewall there, Joe, a big one.
 
 [02:26:39] Joe Firmage:  
 You're correct, and what I hope to be able to do is to present both an intellectual and a spiritual and an emotional argument why that perspective is fundamentally incomplete, if not completely inaccurate. I understand its genesis, and I understand where it comes from, having grown up in a Christian world in a religion which is generally regarded as slightly less conservative than baptism, than the Baptist tradition.

@@ -2204,7 +2204,7 @@ Well, but, but, last I heard, man is not the issuer of souls.
 Well, I still think that lamb is a lamb. I mean, the one that was created. I mean, whatever person, what soul an animal has, it.
 
 [02:10:04] Art Bell:  
-Well, if an animal has a soul, that's why when you see the surveys, the national surveys, people are not very disturbed about the cloning of animals. They say that's okay, but like eighty-seven percent or something like that are really freaked out over the cloning of humans, and it's because most people, most religious folk don't really believe that animals have souls.
+Well, if an animal has a soul, that's why when you see the surveys, the national surveys, people are not very disturbed about the cloning of animals. They say that's okay, but like 87% or something like that are really freaked out over the cloning of humans, and it's because most people, most religious folk don't really believe that animals have souls.
 
 [02:10:30] Caller 55:  
 Well, just going back to the cloning of a person, obviously it was not. It was done later in a person's life. Obviously, when nature clones, if you will, you know, they create an identical twin done at the same time. If you cloned yourself, the person would be starting off x number of years behind you. You know,

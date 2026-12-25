@@ -519,7 +519,7 @@ On the way, he asked me if I was leaving with my watch, of which I was very hesi
 Oh yes, I recall.
 
 [00:48:31] Dan:  
-And I was concerned. You know, this is a seven hundred and fifty dollar watch. You want me to give it to you?
+And I was concerned. You know, this is a $750 watch. You want me to give it to you?
 
 [00:48:34] Art Bell:  
 Yeah.
@@ -700,7 +700,7 @@ And but it's also very elastic, which means it will stretch to four or five hund
 Right.
 
 [01:04:04] Dan:  
-Well, if it was being used, let's say it was on a jet and it was flying in a in a war zone, maybe like back in the Vietnam era, and a bullet was shot at it, and the bullet actually penetrated the surface. What would happen is the bismuth would extend to about 500 percent its size, so it would go from like two microns to about 10 microns before it would break. But with a 20-micron separation, it wouldn't allow one layer to interfere with an adjoining layer, and by setting up thirty or forty layers of this stuff, all of a sudden you can have what would look like, from an electrical standpoint, a continuous piece of bismuth. Now, because of its mass, you need to intermix it with something that's a little bit lighter than itself. Well, if we would assume that there was a very, very large charge placed on the bismuth, and I'm talking in the neighborhood of one to two million volts positive charge,
+Well, if it was being used, let's say it was on a jet and it was flying in a in a war zone, maybe like back in the Vietnam era, and a bullet was shot at it, and the bullet actually penetrated the surface. What would happen is the bismuth would extend to about 500% its size, so it would go from like two microns to about 10 microns before it would break. But with a 20-micron separation, it wouldn't allow one layer to interfere with an adjoining layer, and by setting up thirty or forty layers of this stuff, all of a sudden you can have what would look like, from an electrical standpoint, a continuous piece of bismuth. Now, because of its mass, you need to intermix it with something that's a little bit lighter than itself. Well, if we would assume that there was a very, very large charge placed on the bismuth, and I'm talking in the neighborhood of one to two million volts positive charge,
 
 [01:05:00] Art Bell:  
 Right?
@@ -1891,10 +1891,10 @@ I'll pick you up at eleven o'clock. There, I can pick him up better out of Albuq
 I've got you.
 
 [02:04:59] Caller 24 (Tucson John):  
-Okay. The other thing I wanted-did you see they are here this morning? And and the one world governments must really be kind of up in arms about it a little bit. Rather large cigarette company that got taxed for six million dollars, or six hundred? What was it? Six hundred million dollars.
+Okay. The other thing I wanted-did you see they are here this morning? And and the one world governments must really be kind of up in arms about it a little bit. Rather large cigarette company that got taxed for $6 million, or six hundred? What was it? $600 million.
 
 [02:05:20] Art Bell:  
-Six hundred million dollars-that's a lot of money.
+$600 million-that's a lot of money.
 
 [02:05:22] Caller 24 (Tucson John):  
 That's for doing business, United States revenue out of country.
@@ -1903,7 +1903,7 @@ That's for doing business, United States revenue out of country.
 That's two-thirds of a trillion dollars. I'm not sure that.
 
 [02:05:30] Caller 24 (Tucson John):  
-Right now, now I'm fairly sure that that was a correct. It was six hundred, six hundred million dollars.
+Right now, now I'm fairly sure that that was a correct. It was six hundred, $600 million.
 
 [02:05:37] Art Bell:  
 I'll look into that one.
@@ -2127,7 +2127,7 @@ Just outside of Osaka.
 Osaka. And what pray tell are you doing in Japan?
 
 [02:17:42] Caller 28:  
-I'm on business over here, but I had heard your show the other night on voter fraud, and I had a couple of firsthand experiences to see how it was done a number of years ago. And there's only one way I think you could really intimidate and stop voter fraud, and that would be for to impound a grand jury before the election, with the express purpose and notice to the public that the ballot boxes would be subpoenaed and the programmers for the computers would be subpoenaed and they would be questioned, and I would put a cold shoulder on it. But I can give you a couple of concrete examples that I have firsthand knowledge of. Early in the 1960s or 70s, when I just got out of the Navy, I was down working out of college, and I had the summer down in Southern California, and I was going with a girl who was in the soap operas, the showbox serials in the afternoon. 14 years my senior, and she was a close friend of the editor of the LA paper. The night after the election, at the first time that Alan Cranston got elected, he told us at dinner, her and I, that he had watched the Republican opponent get voted out or counted out. That's the first time I heard the phrase. And what they were doing was taking the ballots from his stack. And the last four months, Cranston upped it to one thousand dollars, and he said he needed the money because he brought a new house.
+I'm on business over here, but I had heard your show the other night on voter fraud, and I had a couple of firsthand experiences to see how it was done a number of years ago. And there's only one way I think you could really intimidate and stop voter fraud, and that would be for to impound a grand jury before the election, with the express purpose and notice to the public that the ballot boxes would be subpoenaed and the programmers for the computers would be subpoenaed and they would be questioned, and I would put a cold shoulder on it. But I can give you a couple of concrete examples that I have firsthand knowledge of. Early in the 1960s or 70s, when I just got out of the Navy, I was down working out of college, and I had the summer down in Southern California, and I was going with a girl who was in the soap operas, the showbox serials in the afternoon. 14 years my senior, and she was a close friend of the editor of the LA paper. The night after the election, at the first time that Alan Cranston got elected, he told us at dinner, her and I, that he had watched the Republican opponent get voted out or counted out. That's the first time I heard the phrase. And what they were doing was taking the ballots from his stack. And the last four months, Cranston upped it to $1,000, and he said he needed the money because he brought a new house.
 
 [02:19:07] Art Bell:  
 Well, that's that's more of the same kind of stuff we've been hearing. Are you still there?
@@ -2570,7 +2570,7 @@ Blood purifier,
 The blood purifier, electronic purifier that Wayne Green talked about.
 
 [02:34:49] Caller 34 (Lynn):  
-Right, right, and he sent off right away. And in fact, Bob Beck, I don't know if he wanted two hundred dollars for it or not, but he sent my boy one free of charge.
+Right, right, and he sent off right away. And in fact, Bob Beck, I don't know if he wanted $200 for it or not, but he sent my boy one free of charge.
 
 [02:35:00] Art Bell:  
 Bob Beck does not does not actually sell the machines. There's a fellow in Colorado that I believe builds the machines.

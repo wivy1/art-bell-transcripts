@@ -1640,7 +1640,7 @@ I know. I feel bad. I'm the Grinch who stole Urban Legend.
 Oh man. Thank you, caller. You take care. Old man is right. Eastern Rockies, heartbroken. I know you can tell. All right, East of the Rockies, you're on the air with Richard Roeper. Where are you, please?
 
 [01:48:52] Caller 6 (Mike):  
-Hi, Rich. This is Mike from Niagara Falls, USA. Okay, enjoying the show tonight. And just three quick points I wanted to make, and actually a question to follow up. Number one, Richard, not to take away from your book or anything, but there's a great website called `Snopes.com`. Absolutely terrific website, and somebody's put an awful lot of time into this because they kind of go into the psyche of the urban legends and things like that.
+Hi, Rich. This is Mike from Niagara Falls, USA. Okay, enjoying the show tonight. And just three quick points I wanted to make, and actually a question to follow up. Number one, Richard, not to take away from your book or anything, but there's a great website called `snopes.com`. Absolutely terrific website, and somebody's put an awful lot of time into this because they kind of go into the psyche of the urban legends and things like that.
 
 [01:49:16] Richard Roeper:  
 I think it's a great, probably the best urban legends website. There are tons of them out there, but Snopes is probably the best.
@@ -1808,7 +1808,7 @@ Exactly.
 So don't. I don't know what they're trying to accomplish. All right. So for the rest of all the fun and the truth about urban legends, you should get Urban Legends by Richard Roeper. You can go to my website, linked over on `amazon.com` right now, and they sell really cheap, don't they?
 
 [01:55:19] Richard Roeper:  
-I think they got a pretty good deal on Amazon there. They do about thirty percent off.
+I think they got a pretty good deal on Amazon there. They do about 30% off.
 
 [01:55:23] Art Bell:  
 Otherwise, bookstores across America. Richard, I know you've got to get up early in the morning. Thank you so much.

@@ -951,7 +951,7 @@ I believe you'll find it word for word.
 Probably.
 
 [01:00:16] Caller 10 (Forrest):  
-Since the House passed that bill, my insurance premium has gone to three hundred percent.
+Since the House passed that bill, my insurance premium has gone to 300%.
 
 [01:00:25] Art Bell:  
 Wow. Well, how could it not? I mean, if people are allowed not to get insurance until they need, it's like saying you don't have to have car insurance. But listen, if you get into a terrible accident, you go down to the Allstate or whoever, and they they're forced to sell you insurance and pay off on the accident. I don't think so.

@@ -1942,7 +1942,7 @@ All right. Look, remember a prediction you made about the A-10 aircraft.
 I remember the we took on that project to find out whether or not the pilot had absconded with the aircraft, right? And that's the reason we did that.
 
 [02:04:35] Art Bell:  
-And you said, though you though it was not something, and I remember that you said it was only eighty or ninety percent. I can't remember what you said. It wasn't a fully done project. You said you thought the pilot was dead.
+And you said, though you though it was not something, and I remember that you said it was only 80 or 90%. I can't remember what you said. It wasn't a fully done project. You said you thought the pilot was dead.
 
 [02:04:48] Ed Dames:  
 We put a hundred percent probability, a hundred percent likelihood, on the demise of the pilot and the aircraft, and an eighty percent likelihood on the location. But I think we might have the perhaps he jettisoned his bombs in northeastern Arizona. That may be why we swung on to that. But the reason we did the project was to find out whether or not lives were in danger.

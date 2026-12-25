@@ -2177,7 +2177,7 @@ I have that up on my website as well, so they can step down through that and tak
 All right, I'll try that in a few moments. We're coming up to a break. I want to finish with Dan, so we'll pick it all back up and put it back together. I hope at the bottom of the hour. So, Dan, may I ask you this? Beyond any shadow of a doubt, how convinced are you that all of this is absolutely real, Dan?
 
 [02:56:40] Dan Iaria:  
-I am absolutely one hundred percent convinced that it's real. I have no doubt at all. It's disturbing and it's hard to wrap your mind around because it doesn't really fit in the life that we've grown up with. But unfortunately, or fortunately, depending on how you look at it is one hundred percent true.
+I am absolutely 100% convinced that it's real. I have no doubt at all. It's disturbing and it's hard to wrap your mind around because it doesn't really fit in the life that we've grown up with. But unfortunately, or fortunately, depending on how you look at it is 100% true.
 
 [02:56:58] Art Bell:  
 Are there any holes in the story? I mean, you must have questioned things yourself. People ask a million questions. I'll never be able to satisfy them all. And ask, you know, on our Fast Blast here or on the phones or whatever. People will ask a million questions. I will never do them all. Service. You must have asked a million questions. Did you always get good answers?

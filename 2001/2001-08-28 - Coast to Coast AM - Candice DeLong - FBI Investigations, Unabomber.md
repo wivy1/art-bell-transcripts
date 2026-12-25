@@ -1883,7 +1883,7 @@ You know, but generally it's not premeditated. What we do know, because of study
 Yes,
 
 [01:51:53] Candice DeLong:  
-They don't kill them that way. And by the way, that almost never happens. Where siblings kill each other, even in anger, sometimes it's accidental. But I mean, you're not going to see. You rarely see a seven-year-old picking up a baseball bat and smashing the skull of a three-year-old. It happens not too often. And generally, what happens is, what we know when these things happen, the adult in the house picks up the phone and calls 911. Now, that's a very very high statistic. Ninety-five percent.
+They don't kill them that way. And by the way, that almost never happens. Where siblings kill each other, even in anger, sometimes it's accidental. But I mean, you're not going to see. You rarely see a seven-year-old picking up a baseball bat and smashing the skull of a three-year-old. It happens not too often. And generally, what happens is, what we know when these things happen, the adult in the house picks up the phone and calls 911. Now, that's a very very high statistic. 95%.
 
 [01:52:23] Art Bell:  
 It sure is.
@@ -2822,7 +2822,7 @@ Right. Right.
 That's all drug related, right?
 
 [02:46:22] Candice DeLong:  
-Yes, and something like over 50 percent of the prisoners brought into Cook County Jail in Chicago were tested, and I think it was something like 64 of them committed the crime when they were either high on drugs or alcohol. Don't ask me if I think we should legalize. Well, I do not think we should legalize drugs. I do not.
+Yes, and something like over 50% of the prisoners brought into Cook County Jail in Chicago were tested, and I think it was something like 64 of them committed the crime when they were either high on drugs or alcohol. Don't ask me if I think we should legalize. Well, I do not think we should legalize drugs. I do not.
 
 [02:46:45] Art Bell:  
 No change in our drug laws at all. Tougher if anything.

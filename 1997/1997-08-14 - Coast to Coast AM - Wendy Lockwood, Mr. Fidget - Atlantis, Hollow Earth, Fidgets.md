@@ -413,7 +413,7 @@ There's more.
 Or is that the wrong word for it?
 
 [00:30:18] Wendy Lockwood:  
-No, there's more being. There are more. There's more population of humanoids that live underground that live on the surface of the Earth. The Earth is honeycombed with great caverns and underground highways, and these caverns and underground highways are full of cities and they're teeming with life. And I guarantee you, one hundred percent, you will learn this soon. I guarantee a lot of the things I'm saying. I don't build. I don't build my teachings on anything but what I've proven is truth. No theory with me. Little scary, but
+No, there's more being. There are more. There's more population of humanoids that live underground that live on the surface of the Earth. The Earth is honeycombed with great caverns and underground highways, and these caverns and underground highways are full of cities and they're teeming with life. And I guarantee you, 100%, you will learn this soon. I guarantee a lot of the things I'm saying. I don't build. I don't build my teachings on anything but what I've proven is truth. No theory with me. Little scary, but
 
 [00:31:02] Art Bell:  
 how do you? Okay, no, interesting. How do you? How do you present it to me, in such an assured fashion? How do you know? How do you know so surely what you're saying?

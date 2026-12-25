@@ -1148,7 +1148,7 @@ You know, I'm not the first, and really, Raymond Moody was the first to do that 
 Yes, yes. You see the same conduit to the same.
 
 [01:31:40] Allan L. Botkin:  
-Yeah, I think the difference between the psychomanteum approach and the EMDR approach is my approach is just a little quicker and a little more efficient. My success rate is a little higher. When I first started doing this, I like I said, out of my first 83 patients, you know, I was getting a reliability at about a 98 percent. Nearly everybody was having this kind of experience.
+Yeah, I think the difference between the psychomanteum approach and the EMDR approach is my approach is just a little quicker and a little more efficient. My success rate is a little higher. When I first started doing this, I like I said, out of my first 83 patients, you know, I was getting a reliability at about a 98%. Nearly everybody was having this kind of experience.
 
 [01:32:00] Art Bell:  
 Ah, yeah. Speaking of patients, I have one of your patients on the line.
@@ -1364,7 +1364,7 @@ And I went back and looked in my notes in cases where people had the experience 
 Yes.
 
 [01:43:48] Allan L. Botkin:  
-Which was, I induced, accidentally at the time, a state of receptivity or what I call a receptive mode. In other words, I gave a eye movement when I got their sadness down, and I asked, I told, I instructed them just go with whatever happens. And essentially, at the time, I was giving them that last set of eye movement just to help them relax further. And it was at that point people started having these after death communications. So then I thought, well, I wonder if I added this, you know, receptive mode thing at the end with an additional set of eye movement that, you know, I could improve on it. And that's when the 15 percent jumped all the way up to 98 percent. Then virtually everybody was having it. So I had to induce this state of receptivity.
+Which was, I induced, accidentally at the time, a state of receptivity or what I call a receptive mode. In other words, I gave a eye movement when I got their sadness down, and I asked, I told, I instructed them just go with whatever happens. And essentially, at the time, I was giving them that last set of eye movement just to help them relax further. And it was at that point people started having these after death communications. So then I thought, well, I wonder if I added this, you know, receptive mode thing at the end with an additional set of eye movement that, you know, I could improve on it. And that's when the 15% jumped all the way up to 98%. Then virtually everybody was having it. So I had to induce this state of receptivity.
 
 [01:44:38] Art Bell:  
 So it's a second set of instructions given at the right moment to begin the rapid eye movement. This is after you've been through the most the sadness and

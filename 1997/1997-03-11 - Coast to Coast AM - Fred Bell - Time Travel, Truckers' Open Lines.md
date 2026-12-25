@@ -969,7 +969,7 @@ It was a commercial venture. They wanted that was called Site Six, and it was a 
 Right.
 
 [00:58:27] Fred Bell:  
-And then he bought all the land around it and created a site six became Havasu City, and that was C. V. Wood. And my dad's job was to do all the engineering and the design. And McCawley put the money up for the for the bridge itself, four hundred fifty thousand dollars. And he bought the wrong bridge. He thought he was buying the bridge in the song, but
+And then he bought all the land around it and created a site six became Havasu City, and that was C. V. Wood. And my dad's job was to do all the engineering and the design. And McCawley put the money up for the for the bridge itself, $450,000. And he bought the wrong bridge. He thought he was buying the bridge in the song, but
 
 [00:58:44] Art Bell:  
 He bought the wrong bridge.
@@ -984,7 +984,7 @@ And it wasn't.
 No, it wasn't. It was that was that was on the Thames River. It was down the road a little bit further. The tower.
 
 [00:59:00] Art Bell:  
-Wouldn't that be awfully disappointing after spending nearly half a million dollars to move a bridge brick by brick?
+Wouldn't that be awfully disappointing after spending nearly $500,000 to move a bridge brick by brick?
 
 [00:59:06] Fred Bell:  
 Yeah, I thought so. I mean, McCawley, I knew him quite well. He was a funny guy, you know. He had a lot of money, you know. He was the sixth richest man in the U.S. in 1954. You know, he died broke. But I mean, this guy he didn't really care. Oh, go get the London Bridge. Write somebody a check, and off they go. You know, my dad had to number everything, and you know, all the bricks got numbered, the stones.
@@ -2374,7 +2374,7 @@ You know, I've got the survey for Rochester, and we've been number one for a lon
 Yeah, with the stuff you do, I don't know what I would want to change up there.
 
 [02:10:27] Art Bell:  
-Well, I can tell you about the truckers, and I will. You know, I don't mind discussing this. There are a number of truckers' networks out there, and what the truckers do. First of all, let me tell you about my show. We do not charge radio stations for this program. It's what's called a barter basis, okay? And that means they get to run their commercials, and we run ours, and everybody's happy, and they don't have to pay us. The majority of syndicated radio programs are marketed that way. The truckers' networks, because of the nature of their programming, which is not necessarily all that popular to the average person. is not of interest to these radio stations, except for one thing. They pay up to up to a million dollars a year. So obviously, if a radio station gets offered a million dollars a year versus a barter show, there's no contest. And if they don't care about their ratings, then they grab the million and run, and I really can't blame them.
+Well, I can tell you about the truckers, and I will. You know, I don't mind discussing this. There are a number of truckers' networks out there, and what the truckers do. First of all, let me tell you about my show. We do not charge radio stations for this program. It's what's called a barter basis, okay? And that means they get to run their commercials, and we run ours, and everybody's happy, and they don't have to pay us. The majority of syndicated radio programs are marketed that way. The truckers' networks, because of the nature of their programming, which is not necessarily all that popular to the average person. is not of interest to these radio stations, except for one thing. They pay up to up to $1 million a year. So obviously, if a radio station gets offered $1 million a year versus a barter show, there's no contest. And if they don't care about their ratings, then they grab the million and run, and I really can't blame them.
 
 [02:11:47] Caller 16:  
 Well, the story on this one is that the Jacor flagship station here in Cincinnati carries it. I think they would like to establish a network and would like to hook on to a couple of fifty thousand waters, and they've got, they have, or it's pending. You know, beginning of WHAM in Rochester,
@@ -2386,7 +2386,7 @@ Right?
 And it might, it might not. Rumor was that it was going to go on there, and perhaps I'm telling things out of school that no, no, they don't want let out yet. You know,
 
 [02:12:21] Art Bell:  
-No, it's cool, it's cool. Look, if JCore does that, it's what they do. We're on a lot of JCore stations around the country, but as I said to you, it's really hard to fight somebody who walks in and plunks down a million bucks.
+No, it's cool, it's cool. Look, if JCore does that, it's what they do. We're on a lot of JCore stations around the country, but as I said to you, it's really hard to fight somebody who walks in and plunks down 1 million bucks.
 
 [02:12:36] Caller 16:  
 Yeah, or if the company owns it, and they say we want to establish our own network.

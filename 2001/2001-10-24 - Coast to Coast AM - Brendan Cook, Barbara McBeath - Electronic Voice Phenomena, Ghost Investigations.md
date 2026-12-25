@@ -332,7 +332,7 @@ What is his website?
 The or `enterprisemission.com`.
 
 [00:17:39] Caller 4:  
-`Enterprisemission.com`.
+`enterprisemission.com`.
 
 [00:17:40] Art Bell:  
 Yes.

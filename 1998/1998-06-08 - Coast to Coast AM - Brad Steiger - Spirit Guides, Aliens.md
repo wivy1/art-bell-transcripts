@@ -1058,7 +1058,7 @@ It samples your voice,
 Yeah,
 
 [01:38:16] Art Bell:  
-And then it looks at different stress levels, and it's so accurate and so good that 85 percent of the time, slightly under that of a polygraph, it will accurately tell you whether the person you're talking to, for any given statement, is telling a lie or telling the truth. So I'll get your comments on this when we come back, but I think it'll change the world, and I'm not sure for the better or for the worse.
+And then it looks at different stress levels, and it's so accurate and so good that 85% of the time, slightly under that of a polygraph, it will accurately tell you whether the person you're talking to, for any given statement, is telling a lie or telling the truth. So I'll get your comments on this when we come back, but I think it'll change the world, and I'm not sure for the better or for the worse.
 
 Well, all right. Now back to Brad Steiger. Brad, I wasn't kidding about this thing called the Truster. It's real and it works, and I wonder what's going to what would happen to our society if you knew if everybody knew that they had to tell everybody else the truth would it be a complete societal breakdown, do you suppose?
 

@@ -236,7 +236,7 @@ It's not predicted to rain for tomorrow. All the thunderstorms we have coming th
 Okay. Well, what are your comments, if any, on the same thing we talked about with the last caller, and that is, no snowpack or very little snowpack and very little moisture.
 
 [00:31:35] Caller 3 (Chuck):  
-I sent you an email about it Sunday actually, when it was really bad in Denver, and I was up there. And I mean, there's we're at 25, 30 percent snowpack today in Colorado Springs, looking at Pikes Peak, which normally would be covered in snow. It's a fourteener, you know.
+I sent you an email about it Sunday actually, when it was really bad in Denver, and I was up there. And I mean, there's we're at 25, 30% snowpack today in Colorado Springs, looking at Pikes Peak, which normally would be covered in snow. It's a fourteener, you know.
 
 [00:31:49] Art Bell:  
 Yes.

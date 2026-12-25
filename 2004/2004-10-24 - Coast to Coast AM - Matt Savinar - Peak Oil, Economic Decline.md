@@ -584,7 +584,7 @@ Exactly. Now we've been going the upslope of the global energy production curve 
 More people, more energy, sure.
 
 [00:48:49] Matt Savinar:  
-Exactly. Now, our financial system is based on fractional reserve banking, and I can go into how this works a little in a little more detail. But essentially, it requires an excess amount of energy with each passing year. We need an additional two to three to four percent energy each year.
+Exactly. Now, our financial system is based on fractional reserve banking, and I can go into how this works a little in a little more detail. But essentially, it requires an excess amount of energy with each passing year. We need an additional 2 to 3 to 4% energy each year.
 
 [00:49:04] Art Bell:  
 Do you mean nationally or globally?
@@ -593,7 +593,7 @@ Do you mean nationally or globally?
 Globally, the modern international monetary system to exist, because everything's based on loan. I can go into this a little more.
 
 [00:49:13] Art Bell:  
-No, no, no. It's all right. I think I clearly understand. You're saying four percent. I would have guessed even perhaps more.
+No, no, no. It's all right. I think I clearly understand. You're saying 4%. I would have guessed even perhaps more.
 
 [00:49:21] Matt Savinar:  
 It may be. It may be. But the exact number is going to vary from year, you know, from year to year. But the bottom line is, we need an extra amount of energy with each passing year.
@@ -1016,7 +1016,7 @@ Correct. That should tell your listeners who are sort of in the denial camp how 
 Well, hell, there's got to be somebody we can blame.
 
 [01:19:21] Matt Savinar:  
-You blame the previ- all the- all, you know who you blame. You look in the mirror, because for generations now, every time somebody stood up and said, "Look, guys, we need to, you know, figure out what we're going to do when we begin to run out of oil." Now that's again running out is not the problem. Is when you begin, when you pass the fifty percent mark, is when you begin to run into problems.
+You blame the previ- all the- all, you know who you blame. You look in the mirror, because for generations now, every time somebody stood up and said, "Look, guys, we need to, you know, figure out what we're going to do when we begin to run out of oil." Now that's again running out is not the problem. Is when you begin, when you pass the 50% mark, is when you begin to run into problems.
 
 [01:19:39] Art Bell:  
 Right.
@@ -1034,7 +1034,7 @@ And you know, so it's really nobody's fault but our own. And you know, if you al
 While American companies rarely think past the next quarter, and politicians aren't all that different from American companies, they just they don't think ahead. Even though you could make the case that you know a person we elect as president of the U.S. is charged with thinking ahead and doing what's best for the country, but I guess even they, like the companies, can't think long term anymore. So so this is inevitable. This cataclysm you're talking about, it's inevitable. It's going to happen.
 
 [01:20:55] Matt Savinar:  
-It's as inevitable as death, because if you look at the life of an oil field. If you look at the life of anything, whether it's a human cell, a human life, a civilization, an oil field, they all follow a bell curve. They start off kind of flat, and they reach a peak of productivity generally about fifty at the fifty percent mark of their life. This is true whether we're talking about a human being. You know, generally reaches their peak of productivity about the fifty percent mark in their life, or an oil field, which reaches its peak of productivity at about the fifty percent mark in its life.
+It's as inevitable as death, because if you look at the life of an oil field. If you look at the life of anything, whether it's a human cell, a human life, a civilization, an oil field, they all follow a bell curve. They start off kind of flat, and they reach a peak of productivity generally about fifty at the 50% mark of their life. This is true whether we're talking about a human being. You know, generally reaches their peak of productivity about the 50% mark in their life, or an oil field, which reaches its peak of productivity at about the 50% mark in its life.
 
 [01:21:25] Art Bell:  
 All right. Well, are you talking now about oil reserves that we know of? I mean, let's for a second talk about this. There's the Caspian Sea. There's I hear an awful lot of oil in Russia, and they're just beginning to crank up to exploit that. We have ANWR. We haven't touched that yet, and then there's domestic oil reserves. We haven't touched those yet. So, I mean, as you look around the world at these possible locations where drilling could begin, are you encouraged at all?
@@ -1955,7 +1955,7 @@ But see that's the whole problem. It's not that we're running out of oil. It's t
 So the only thing that's keeping the caps on those wells basically is the price of oil.
 
 [02:31:00] Matt Savinar:  
-Right now, if the price gets high enough, those wells will open up. But that doesn't solve the crisis. The crisis is high oil prices. Right. And ANWR, even if we drilled it, there's only a six month supply. And according to the Department of Energy, and this is under a you know of oil controlled administration, it will only come down 50 percent.
+Right now, if the price gets high enough, those wells will open up. But that doesn't solve the crisis. The crisis is high oil prices. Right. And ANWR, even if we drilled it, there's only a six month supply. And according to the Department of Energy, and this is under a you know of oil controlled administration, it will only come down 50%.
 
 [02:31:18] Art Bell:  
 All right, hold it right there.

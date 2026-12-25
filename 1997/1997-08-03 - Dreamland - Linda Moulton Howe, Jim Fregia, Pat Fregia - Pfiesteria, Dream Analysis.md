@@ -455,7 +455,7 @@ Well, as you're certainly aware, there are many references to dreams in the Bibl
 All right, we'll pick up on this exact point when we come back. Relax, you've got several minutes. It is the Dream Team, Pat and Jim Fregia. I'm Art Bell from the High Desert. This is Dreamland.
 
 [00:55:04] Russ Rothman:  
-Radio Network News. This is Russ Rothman. The race against the clock is underway. Teamsters and UPS negotiators are at the table trying to iron out a new contract and avoid a strike for tonight at midnight Eastern Time by some two hundred thousand members. Teamsters Matt Witt says the members voted ninety five percent to strike if needed.
+Radio Network News. This is Russ Rothman. The race against the clock is underway. Teamsters and UPS negotiators are at the table trying to iron out a new contract and avoid a strike for tonight at midnight Eastern Time by some two hundred thousand members. Teamsters Matt Witt says the members voted 95% to strike if needed.
 
 [00:55:21] Matt Witt:  
 They're prepared to stay out as long as it takes. Nobody likes to strike, but this company made a billion dollars in profits last year and they can afford to provide good full-time jobs and pensions. This UPS worker is in Louisville and hoping there won't be a strike.

@@ -520,7 +520,7 @@ Depends upon the wave height. If you get above a wave height of about ten feet, 
 That's very interesting, because when we move to even larger magnitude of effect. I mean, you've got volcanoes, you've got earthquakes. Then you also, of course, have the possibility of a great big rock, probably mostly iron, slamming in from space, coming in through the atmosphere, not burning up enough, and hitting the ocean.
 
 [00:57:18] Ted Bryant:  
-Yes, it doesn't necessarily have to be iron. Iron are only about five percent of meteorites that come into the atmosphere.
+Yes, it doesn't necessarily have to be iron. Iron are only about 5% of meteorites that come into the atmosphere.
 
 [00:57:27] Art Bell:  
 Well, I was being overly dramatic. Iron would do it.

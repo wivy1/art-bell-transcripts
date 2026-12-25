@@ -356,7 +356,7 @@ Well, that's kind of neat. So you can sometimes pick what you want and sort of s
 Absolutely.
 
 [00:50:10] Art Bell:  
-Yeah. Well, Echelon certainly is interesting, and I want to thank you for coming on tonight and talking about it. It's amazing, and I'm sure I'll get a lot of feedback, and so will you. It's David, are you? You're welcome. R-U-P-P-E, right? Yes. And I'm sure we can do a search on `ABCNews.com` and come up with all sorts of things you've done.
+Yeah. Well, Echelon certainly is interesting, and I want to thank you for coming on tonight and talking about it. It's amazing, and I'm sure I'll get a lot of feedback, and so will you. It's David, are you? You're welcome. R-U-P-P-E, right? Yes. And I'm sure we can do a search on `abcnews.com` and come up with all sorts of things you've done.
 
 [00:50:30] David Ruppe:  
 Yeah, sure.
@@ -1068,7 +1068,7 @@ Can I complete it before you rebut? The mathematician Ed Sherman has calculated 
 All right. What about the blue quarter, Mike?
 
 [02:12:48] Michael Heiser:  
-The blue quarter. Okay. Well, in that example, and this is on my website as well. Just look for the twenty-two letter notation on my website. You can go to this page that I'll be referencing. First of all, that letter sequence begins in Isaiah 53:5, and again, you can look at that on `BibleCodeDigest.com` if you want that code sequence. If I take Isaiah 53:5 and go to the end of Isaiah 53, there are sixty-three letter differences between that text and the Dead Sea Scrolls of that same passage. Now, Grant said before the break that it doesn't matter. Well, I would say if you dump sixty-three letters into that letter chain, you're only talking seven verses.
+The blue quarter. Okay. Well, in that example, and this is on my website as well. Just look for the twenty-two letter notation on my website. You can go to this page that I'll be referencing. First of all, that letter sequence begins in Isaiah 53:5, and again, you can look at that on `biblecodedigest.com` if you want that code sequence. If I take Isaiah 53:5 and go to the end of Isaiah 53, there are sixty-three letter differences between that text and the Dead Sea Scrolls of that same passage. Now, Grant said before the break that it doesn't matter. Well, I would say if you dump sixty-three letters into that letter chain, you're only talking seven verses.
 
 [02:13:36] Grant Jeffrey:  
 The question is, why would it be there?
@@ -1215,7 +1215,7 @@ Would you like to feel ten years younger in ten weeks? Now there's proof. The ef
 Mike Heiser wrote. He's author of The Bible Code Myth, and you can get a copy of that book by calling 1-800-243-1438. That's 1-800-243-1438. Now, Grant Jeffrey has written seventeen books, and to be fair, I want to give Grant an opportunity to plug the book of his choice, or all seventeen, if you would like. What book, Grant, would you most like to have my listeners read?
 
 [02:32:27] Grant Jeffrey:  
-Well, I think The Signature of God, which deals with the Bible Code and other indications of the supernatural origin of the Bible, medical statements in the Bible, over a hundred that are literally thousands of years in advance of their time. But there are three chapters that deal with the Bible Code phenomenon. In fact, this was the first book in the English speaking world that I, as far as I know, to really discuss the Bible Code. About a year before Drosnin's book came out, and they can get it by going to the website `GrantJeffrey.com`, and they can see all the various books that I've done.
+Well, I think The Signature of God, which deals with the Bible Code and other indications of the supernatural origin of the Bible, medical statements in the Bible, over a hundred that are literally thousands of years in advance of their time. But there are three chapters that deal with the Bible Code phenomenon. In fact, this was the first book in the English speaking world that I, as far as I know, to really discuss the Bible Code. About a year before Drosnin's book came out, and they can get it by going to the website `grantjeffrey.com`, and they can see all the various books that I've done.
 
 [02:33:03] Art Bell:  
 All right. Do you have an eight hundred number for your books?

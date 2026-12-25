@@ -2252,7 +2252,7 @@ We haven't looked for planets around them either, as far as I know.
 Oh, we we have not. We're beginning, of course, now to find planets, and it's now thought that planets, even Earth-like size planets around Earth-like stars, are going to turn out to be rather common.
 
 [02:36:48] H. Paul Shuch:  
-They're going to be the rule rather than the exception. Yeah. Just as I can't very easily imagine a nucleus without orbiting electrons around certain classes of stars, I just can't imagine them without their retinue of planets. We've long suspected this. In the last seven years, we've gotten abundant evidence. About seven, six to seven percent of the stars surveyed by the Marcy and Butler team, the the leading planet hunters, about six to seven percent of those stars, they've detected planets around, and they're just beginning to learn how to detect them.
+They're going to be the rule rather than the exception. Yeah. Just as I can't very easily imagine a nucleus without orbiting electrons around certain classes of stars, I just can't imagine them without their retinue of planets. We've long suspected this. In the last seven years, we've gotten abundant evidence. About 7, 6 to 7% of the stars surveyed by the Marcy and Butler team, the the leading planet hunters, about 6 to 7% of those stars, they've detected planets around, and they're just beginning to learn how to detect them.
 
 [02:37:15] Stanton Friedman:  
 Those are big planets. Smaller ones they haven't been able to detect yet.

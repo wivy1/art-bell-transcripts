@@ -366,7 +366,7 @@ Well, the question is from the Bob Lazar story. Where did those craft come from?
 Well, do you - you said you use the word folklore?
 
 [00:34:46] Glenn Campbell:  
-Ah, now this is where I differ from many other researchers. Okay, I try to collect the whole story as one unit, and I don't go off and try to check each individual detail. I look for the coherence of the story, and this is a, a different approach. This is saying that I want to spend a lot of time with a lot of people, learn what the story is that they're telling me, and eventually connections will come together that will either prove it true or false. That's why I don't say this is 100 percent truth. I say this is a mystery that's worthy of exploration.
+Ah, now this is where I differ from many other researchers. Okay, I try to collect the whole story as one unit, and I don't go off and try to check each individual detail. I look for the coherence of the story, and this is a, a different approach. This is saying that I want to spend a lot of time with a lot of people, learn what the story is that they're telling me, and eventually connections will come together that will either prove it true or false. That's why I don't say this is 100% truth. I say this is a mystery that's worthy of exploration.
 
 [00:35:22] Art Bell:  
 If I were to, you know, throw you up against the wall and say, look, you've been studying this area longer than anybody else and closer. Do you believe there are these kinds of craft up there or not? What would you? How would you?

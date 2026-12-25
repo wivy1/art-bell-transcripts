@@ -524,7 +524,7 @@ Yes.
 All national governments.
 
 [00:52:09] Gary North:  
-All national governments. If you can't collect the taxes and you can't pay the army, you don't have a government. The U.S. military has not even completed its inventory of systems as of April 28. General Accounting Office, one month ago, said the U.S. military, the Department of Defense has not completed its inventory of systems, which is the first 1 percent of the job. They don't know how many computers they've got, except it's a well, they know the number of computers. Yeah, million and a half computers, 28,000 systems. They are not at this point compliant with at least 8,000 mission-critical systems. They've admitted that they won't communicate.
+All national governments. If you can't collect the taxes and you can't pay the army, you don't have a government. The U.S. military has not even completed its inventory of systems as of April 28. General Accounting Office, one month ago, said the U.S. military, the Department of Defense has not completed its inventory of systems, which is the first 1% of the job. They don't know how many computers they've got, except it's a well, they know the number of computers. Yeah, million and a half computers, 28,000 systems. They are not at this point compliant with at least 8,000 mission-critical systems. They've admitted that they won't communicate.
 
 [00:53:00] Art Bell:  
 So the military stops.
@@ -752,7 +752,7 @@ I think it would because the Bureau of Engraving and Printing is stretched out 2
 Good Lord.
 
 [01:15:01] Gary North:  
-So my, you will have a fixed supply of paper money. Under those conditions, I think paper money probably will be at least better than electronic money because there's no guarantee with electronic money. Now, should you have some gold and silver coins? Yes, I think you should. I think that's a basic investment that people should have. But I think some cash is a good idea at this point because what are you giving up? 3 percent per annum. That's not much to give up.
+So my, you will have a fixed supply of paper money. Under those conditions, I think paper money probably will be at least better than electronic money because there's no guarantee with electronic money. Now, should you have some gold and silver coins? Yes, I think you should. I think that's a basic investment that people should have. But I think some cash is a good idea at this point because what are you giving up? 3% per annum. That's not much to give up.
 
 [01:15:32] Art Bell:  
 No, that's true. God, I, you know, I'm sure you have stopped several times before you would deliver this kind of a message to a national audience, and you've said to yourself, "Am I really sure of what I'm saying?" Are you?
@@ -869,7 +869,7 @@ I had a question for Gary. Assuming there's going to be complete societal chaos,
 All right. A safe place.
 
 [01:24:44] Gary North:  
-Well, you're in Des Moines, which is actually among cities, probably a pretty good area. I tell people, in most cases, if you get water, you've overcome your biggest problem. That is, water that is not dependent upon electricity to pump. You could probably go an hour outside of town and buy a vacation property. Call it a vacation property. You don't have to call it a survival property. Your wife wouldn't like that probably, but call it a vacation property. An hour, ninety minutes outside of town, put a mobile home on it and a well. If you were to do that, in all honesty, you would probably increase your likelihood of getting through this thing by 50, 60, 70 percent.
+Well, you're in Des Moines, which is actually among cities, probably a pretty good area. I tell people, in most cases, if you get water, you've overcome your biggest problem. That is, water that is not dependent upon electricity to pump. You could probably go an hour outside of town and buy a vacation property. Call it a vacation property. You don't have to call it a survival property. Your wife wouldn't like that probably, but call it a vacation property. An hour, ninety minutes outside of town, put a mobile home on it and a well. If you were to do that, in all honesty, you would probably increase your likelihood of getting through this thing by 50, 60, 70%.
 
 [01:25:27] Art Bell:  
 A mobile home and a well.
@@ -947,7 +947,7 @@ In the city limits?
 No, I'm 20 miles outside the city limits. Mm-hmm. I own my home, and I have a well that pumps. I have an artesian well, so I've got 100 gallons a minute.
 
 [01:28:31] Gary North:  
-I agree. Well, basically, I would tell you you've done what 99 percent of the public would like to do or will want to do in 2000. You've done it. You are in much better shape than the vast majority of Americans. My opinion is the most important thing you do get some food in and make certain that you can pump that well. It indicates that you can. I would say sit tight. It sounds to me as if you're in a much better situation than most people.
+I agree. Well, basically, I would tell you you've done what 99% of the public would like to do or will want to do in 2000. You've done it. You are in much better shape than the vast majority of Americans. My opinion is the most important thing you do get some food in and make certain that you can pump that well. It indicates that you can. I would say sit tight. It sounds to me as if you're in a much better situation than most people.
 
 [01:29:00] Caller 3 (Wanda):  
 Okay, thank you very much.
@@ -1439,7 +1439,7 @@ The federal government, I think, is lowballing it. Talking now, $5.5 billion to 
 Okay.
 
 [02:01:23] Gary North:  
-And this, in my opinion, is the big one. We haven't talked about it. That's embedded chips. The chips that are built into the microprocessors and into all kinds of telecommunications equipment and electrical equipment, the chips themselves have been programmed with the Millennium Bug in them. The latest I have seen was David Hall. By the way, it's not the David Hall of the coin selling, but David Hall, the programmer. He hit me with a new one just in the last week. He estimates 40 billion chips have been produced, and he's estimating now above 1, possibly as high as 5 percent, are defective.
+And this, in my opinion, is the big one. We haven't talked about it. That's embedded chips. The chips that are built into the microprocessors and into all kinds of telecommunications equipment and electrical equipment, the chips themselves have been programmed with the Millennium Bug in them. The latest I have seen was David Hall. By the way, it's not the David Hall of the coin selling, but David Hall, the programmer. He hit me with a new one just in the last week. He estimates 40 billion chips have been produced, and he's estimating now above 1, possibly as high as 5%, are defective.
 
 [02:02:09] Art Bell:  
 Oh my!

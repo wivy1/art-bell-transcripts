@@ -2132,7 +2132,7 @@ Well, first we would determine whether or not the individual is dead or alive.
 Yeah.
 
 [02:48:35] Edward A. Dames:  
-Okay. Then, dead or alive, we look to see where in the world we're at. Are we in? And is if it's a female, in most cases it is. Are we in some Middle Eastern country, African country, and they're a sex slave, or are we in the Pacific Northwest? So we have to establish where in the world we're at, and then what region we're at, and then what area we're at, and then where the site is. That's 50 percent of our work right there.
+Okay. Then, dead or alive, we look to see where in the world we're at. Are we in? And is if it's a female, in most cases it is. Are we in some Middle Eastern country, African country, and they're a sex slave, or are we in the Pacific Northwest? So we have to establish where in the world we're at, and then what region we're at, and then what area we're at, and then where the site is. That's 50% of our work right there.
 
 [02:49:00] Art Bell:  
 And that is done how? By looking at adjacent objects and recognizable things. I mean, I know.

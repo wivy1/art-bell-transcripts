@@ -182,7 +182,7 @@ Sure.
 I wonder about prayer a lot. There is no question in my mind; prayer works for yourself, for others. Prayer works, but I'm not sure why. And they-it's funny, Dannion, When you were at the worst, CNN was running a thing about prayer, the power of prayer, and they had a doctor on, and he said, you know, 70 to 90%, somewhere in there, of the of people who take placebos will declare there to be an improvement in whatever condition they took them for.
 
 [00:21:21] Dannion Brinkley:  
-And forty-five percent have a true and lasting result.
+And 45% have a true and lasting result.
 
 [00:21:26] Art Bell:  
 That's exactly right. He said so. I don't know if it's God, but I know it works. This was a doctor.

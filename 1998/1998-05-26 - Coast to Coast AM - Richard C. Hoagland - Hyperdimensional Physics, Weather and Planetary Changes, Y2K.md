@@ -731,7 +731,7 @@ Well, suppose gravity is changing as these experiments at major world laboratori
 Okay, so the argument says if they could be wrong about this, they could be wrong about that because of the direct connection. Isn't that about it though?
 
 [00:53:33] Richard C. Hoagland:  
-Yeah, and all right. Here's another example. There is a standard model which says that most of the universe out there now we can't see. It exists, but you can't detect it. Okay. It's the so-called dark matter mystery, right? Something like ninety to ninety-nine percent of reality is supposed to be having some kind of gravitational effect, but it's invisible. It doesn't emit light. It doesn't emit X rays. Doesn't emit gamma rays, infrared. It doesn't block things when it goes in front of them. It's invisible, but it's dark and it's there, and it basically determines the shape of the Big Bang universe.
+Yeah, and all right. Here's another example. There is a standard model which says that most of the universe out there now we can't see. It exists, but you can't detect it. Okay. It's the so-called dark matter mystery, right? Something like 90 to 99% of reality is supposed to be having some kind of gravitational effect, but it's invisible. It doesn't emit light. It doesn't emit X rays. Doesn't emit gamma rays, infrared. It doesn't block things when it goes in front of them. It's invisible, but it's dark and it's there, and it basically determines the shape of the Big Bang universe.
 
 [00:54:10] Art Bell:  
 Okay.

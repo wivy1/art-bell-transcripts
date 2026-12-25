@@ -2039,7 +2039,7 @@ But wouldn't there be a better way of doing that than destroying the dinosaurs t
 I'm not sure. I'm not. I'm not sure that I. I think that you know that there might not be a better way. There might that sort of nature, red in tooth and claw, may be part of the process by which complexity emerges and intelligence emerges.
 
 [02:37:08] Caller 23 (Jeff):  
-I would think that the designers could come up with a better plan than destroy 99 percent of all life on Earth to reach some stage of intelligence. But I've read your book. I thoroughly enjoy it. I especially like the naturalistic analysis you take.
+I would think that the designers could come up with a better plan than destroy 99% of all life on Earth to reach some stage of intelligence. But I've read your book. I thoroughly enjoy it. I especially like the naturalistic analysis you take.
 
 [02:37:22] James Gardner:  
 Thank you.

@@ -1159,7 +1159,7 @@ Oh yes, electrolyzers have been in commercial use for a hundred years.
 Yes.
 
 [01:15:34] Harry Braun:  
-And they're about 80 percent efficient. So when you say, well, does it take more energy to make hydrogen than you get from it? Yes, that's true. It does. But every energy source requires energy in order to use it. Even oil that you find, you have to go find it. You have to refine it. You have to drill it. You have to get it to the market. All of that takes energy.
+And they're about 80% efficient. So when you say, well, does it take more energy to make hydrogen than you get from it? Yes, that's true. It does. But every energy source requires energy in order to use it. Even oil that you find, you have to go find it. You have to refine it. You have to drill it. You have to get it to the market. All of that takes energy.
 
 [01:15:56] Art Bell:  
 Well, I'm still stuck on having to triple our electrical output to begin switching to hydrogen. To switch whole country to hydrogen, I'm always stuck on that.

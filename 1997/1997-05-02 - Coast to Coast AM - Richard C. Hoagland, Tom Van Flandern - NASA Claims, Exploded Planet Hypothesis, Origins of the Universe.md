@@ -520,7 +520,7 @@ Not only could it, but it is. And they gave you out of their own mouths last nig
 Yes.
 
 [00:54:44] Richard C. Hoagland:  
-Which was launched. What was it last year, Tom? That's right. And it's going to rendezvous with Eros, two forty. Is it two forty two Eros or two forty four? Two forty three Eros in nineteen ninety nine, and then it will sail halfway around the sun, orbiting Eros. And you and I discussed this art on your one of your shows one night. All right, on its way to Eros this June, it's going to fly by another asteroid called Mathilde. And Don and Ray last night divulged that in fact there's going to be a bunch of reporters. They hope at JPL and other NASA centers looking at NASA TV screens live,
+Which was launched. What was it last year, Tom? That's right. And it's going to rendezvous with Eros, two forty. Is it two forty two Eros or two forty four? Two forty three Eros in 1999, and then it will sail halfway around the sun, orbiting Eros. And you and I discussed this art on your one of your shows one night. All right, on its way to Eros this June, it's going to fly by another asteroid called Mathilde. And Don and Ray last night divulged that in fact there's going to be a bunch of reporters. They hope at JPL and other NASA centers looking at NASA TV screens live,
 
 [00:55:22] Art Bell:  
 Right?
@@ -589,7 +589,7 @@ Yes, sir. Please.
 [01:02:22] Richard C. Hoagland:  
 In the STS-48 video shot in Australia in September of '91, you're looking toward the horizon, which is roughly 2,000 miles away, and there appear to be at dawn, as the spacecraft is coming up on sunrise, a series of objects in the field of view, looking out the rear window of a station wagon. The shuttle is flying backward, so you're looking behind. And on that distant horizon, which is still in darkness, a bunch of interesting dots of light appear. One of which appears above the horizon, moves to the left, and then there's a flash of light on the screen. Actually, it's a double and that object and a bunch of others go in another direction. 
 
-The NASA explanation for that STS 48 video, which was downlinked live from the shuttle via NASA Select TV that night in September of '91, is that the flash of light is thruster firing, and the reaction of the particles in the field of view is the reaction to little tiny flecks of ice and dust and crud being swept up in the gas entrainment of an expanding cloud of vapor from the thruster. On this new video, what is so striking is that there are no, until the very end, flashes of light, and the objects appearing in the field of view not only move into and then stop and hover and change attitude and motion, but they absolutely fundamentally one thousand percent
+The NASA explanation for that STS 48 video, which was downlinked live from the shuttle via NASA Select TV that night in September of '91, is that the flash of light is thruster firing, and the reaction of the particles in the field of view is the reaction to little tiny flecks of ice and dust and crud being swept up in the gas entrainment of an expanding cloud of vapor from the thruster. On this new video, what is so striking is that there are no, until the very end, flashes of light, and the objects appearing in the field of view not only move into and then stop and hover and change attitude and motion, but they absolutely fundamentally 1,000%
 
 [01:03:55] Art Bell:  
 Violate.
@@ -711,7 +711,7 @@ No. Now the footage on STS-8. Let's see the payload bay. You got this this open 
 Okay.
 
 [01:10:22] Richard C. Hoagland:  
-That's how big that bay is. Big. It's got stuff in it. It's got experiments. Sometimes it has space lab. It's got satellites that they launch, whatever, at all four corners. Got four TV cameras, all right, which are outside, exposed to space, outside the cabin, outside the cockpit of the shuttle. They are always running. They are always under control. While ninety percent of Houston, the astronauts can be doing stuff inside, not looking out the windows, and those cameras are sending data through the TDRS satellite or putting it on onboard tape recorders. Almost all nothing zooming.
+That's how big that bay is. Big. It's got stuff in it. It's got experiments. Sometimes it has space lab. It's got satellites that they launch, whatever, at all four corners. Got four TV cameras, all right, which are outside, exposed to space, outside the cabin, outside the cockpit of the shuttle. They are always running. They are always under control. While 90% of Houston, the astronauts can be doing stuff inside, not looking out the windows, and those cameras are sending data through the TDRS satellite or putting it on onboard tape recorders. Almost all nothing zooming.
 
 [01:11:00] Art Bell:  
 Yeah,
@@ -759,7 +759,7 @@ And it has to be interactive. So
 It's got to be live, right?
 
 [01:12:31] Richard C. Hoagland:  
-So. The cameras outside that after September of nineteen ninety one, when somebody slipped in one mode of thinking and allowed us to see that event live on TDRS NASA Select. From thence on, this is what ninety ninety seven now, for six years, all the outside cameras have been on a delay, and the delay is almost a full minute.
+So. The cameras outside that after September of 1991, when somebody slipped in one mode of thinking and allowed us to see that event live on TDRS NASA Select. From thence on, this is what ninety ninety seven now, for six years, all the outside cameras have been on a delay, and the delay is almost a full minute.
 
 [01:12:57] Art Bell:  
 A full minute.

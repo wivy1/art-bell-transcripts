@@ -1802,7 +1802,7 @@ Absolutely, bigger and better.
 Yeah.
 
 [02:20:03] Caller 38:  
-And my second comment: There's been arguments over what we should do about this. Being a young individual, this is kind of pertaining to me more than some others, because I may be the one going over there. I am absolutely 100 percent ready to do whatever I have to do to protect a way of life that I consider more civilized and more courteous and better in almost every way that I can think of. Now, I'm not trying to take anything away from their religion, but that's exactly my point. That's what's so beautiful about America.
+And my second comment: There's been arguments over what we should do about this. Being a young individual, this is kind of pertaining to me more than some others, because I may be the one going over there. I am absolutely 100% ready to do whatever I have to do to protect a way of life that I consider more civilized and more courteous and better in almost every way that I can think of. Now, I'm not trying to take anything away from their religion, but that's exactly my point. That's what's so beautiful about America.
 
 [02:20:46] Art Bell:  
 Well,

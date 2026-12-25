@@ -410,7 +410,7 @@ Okay, that has a picture of the whole Earth, and there's the bottom circle down 
 Yes, yes, I do.
 
 [00:33:28] Stan Deyo:  
-And that, that's the green and the brown, the heating, cooling, but the green one's the one that you want to kind of pay attention to in this particular image, and that one's only about the size of, or maybe 85 percent the size of Texas, but that's big. Being from Texas, I've got to remind you of that.
+And that, that's the green and the brown, the heating, cooling, but the green one's the one that you want to kind of pay attention to in this particular image, and that one's only about the size of, or maybe 85% the size of Texas, but that's big. Being from Texas, I've got to remind you of that.
 
 [00:33:45] Art Bell:  
 Well, I'm just trying to get an idea of the scale. In other words, Antarctica's a pretty big place.

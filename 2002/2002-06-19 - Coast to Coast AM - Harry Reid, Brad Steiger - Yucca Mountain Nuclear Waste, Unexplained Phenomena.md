@@ -2163,13 +2163,13 @@ I didn't answer your question. I should do a better job of that. First of all, A
 Wow.
 
 [02:34:59] Harry Reid:  
-We can't produce. We America can't produce our way out of it. But what we can do is conserve our way out of it. We can really do a much better job of producing on the three percent that we do have. We there are many things we can do. We have an energy bill that's on the Senate floor. when we get back, we worked on already 13 days. We can do some things there. We but we we need to make sure that we increase the fuel efficiency of vehicles. We need to make sure that we develop. Nevada is the Saudi Arabia of geothermal.
+We can't produce. We America can't produce our way out of it. But what we can do is conserve our way out of it. We can really do a much better job of producing on the 3% that we do have. We there are many things we can do. We have an energy bill that's on the Senate floor. when we get back, we worked on already 13 days. We can do some things there. We but we we need to make sure that we increase the fuel efficiency of vehicles. We need to make sure that we develop. Nevada is the Saudi Arabia of geothermal.
 
 [02:35:31] Art Bell:  
 It sure is.
 
 [02:35:32] Harry Reid:  
-So much potential here. North Dakota and Nevada are the geothermal of wind. And right now we produce less than three percent of the energy in America today with renewable products. It not only is it just as good for producing electricity, but it saves our environment. That's where we have to go.
+So much potential here. North Dakota and Nevada are the geothermal of wind. And right now we produce less than 3% of the energy in America today with renewable products. It not only is it just as good for producing electricity, but it saves our environment. That's where we have to go.
 
 [02:35:50] Art Bell:  
 How do we get there? How do we go there? You're right about Nevada, sun and wind. I've got wind generators here and solar panels here, and I power my house that way, Senator. But it's very expensive.

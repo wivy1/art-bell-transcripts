@@ -1021,7 +1021,7 @@ Evil.
 Or should I say, a tremendous amount of greed connected with it?
 
 [00:51:09] Art Bell:  
-Greed. All right, suppose that you knew that was my motivation. I want to do that. I want to go get stock price, make a million dollars. And I came to you, I said, "That's what I want. I want, I want, I want, and I want to buy one of your machines. And that's what I'm going to do with it." Would you sell it to me under those conditions?
+Greed. All right, suppose that you knew that was my motivation. I want to do that. I want to go get stock price, make $1 million. And I came to you, I said, "That's what I want. I want, I want, I want, and I want to buy one of your machines. And that's what I'm going to do with it." Would you sell it to me under those conditions?
 
 [00:51:25] Steven Gibbs:  
 Probably not, because I know right there that the guy probably wouldn't get results.

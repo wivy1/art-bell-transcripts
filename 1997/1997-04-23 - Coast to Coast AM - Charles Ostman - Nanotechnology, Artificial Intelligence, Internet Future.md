@@ -215,7 +215,7 @@ All right, consider this: us people, us entities. It used to be until not too lo
 Right.
 
 [00:25:06] Charles Ostman:  
-In the old days, it was glyphs on pieces of paper, you know, called writing. You'd surrender yourself into a book. Well, what's about to come around the corner? Instead of the monodirectional broadcast, what's called push technology, where you have an orthogonal storyboard structure punctuated by advertising slots, and if the advertisers are lucky, they might get three percent hit rate on the return on their investment for how many people watch the show versus what kind of response they get to selling their product. Imagine a bidirectional immersive environment where instead of watching Cheers, you become part of Cheers.
+In the old days, it was glyphs on pieces of paper, you know, called writing. You'd surrender yourself into a book. Well, what's about to come around the corner? Instead of the monodirectional broadcast, what's called push technology, where you have an orthogonal storyboard structure punctuated by advertising slots, and if the advertisers are lucky, they might get 3% hit rate on the return on their investment for how many people watch the show versus what kind of response they get to selling their product. Imagine a bidirectional immersive environment where instead of watching Cheers, you become part of Cheers.
 
 [00:25:41] Art Bell:  
 Of Cheers.

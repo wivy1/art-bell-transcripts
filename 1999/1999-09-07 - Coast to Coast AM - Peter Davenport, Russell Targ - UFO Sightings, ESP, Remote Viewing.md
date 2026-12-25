@@ -893,7 +893,7 @@ Raging hormones find an outlet by breaking crockery or moving stuff around.
 Yeah,
 
 [01:53:07] Russell Targ:  
-That's 100 percent not understood, incidentally. I should say, as a physicist, when I came to Stanford after a decade at SRI, we had made great progress in understanding the psychology of psychic abilities, teaching people how to get in touch with the part of themselves that's psychic. But we had not learned a darn thing about the physics. And since Hal Puthoff and I were both physicists, that was quite disappointing.
+That's 100% not understood, incidentally. I should say, as a physicist, when I came to Stanford after a decade at SRI, we had made great progress in understanding the psychology of psychic abilities, teaching people how to get in touch with the part of themselves that's psychic. But we had not learned a darn thing about the physics. And since Hal Puthoff and I were both physicists, that was quite disappointing.
 
 [01:53:35] Art Bell:  
 Do you believe in evolution?

@@ -1061,7 +1061,7 @@ So it's like looking into the top of an extinct volcano.
 I do because of the debris and some of it is volcanic debris and the biggest clue that scientists say that it was an asteroid is that iridium, and yet that iridium can be explained as coming from volcanoes. So yeah, I think it's an earthly process.
 
 [01:42:09] Art Bell:  
-You say a modern volcano will exhibit fifty percent the amount of iridium found in the cores.
+You say a modern volcano will exhibit 50% the amount of iridium found in the cores.
 
 [01:42:15] Robert Felix:  
 Yes, some of them, the island, the volcanoes on the island of Reunion.

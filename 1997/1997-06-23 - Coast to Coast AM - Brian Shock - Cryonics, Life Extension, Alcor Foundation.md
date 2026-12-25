@@ -2477,7 +2477,7 @@ Yeah.
 Well, I don't know how the future might tax them. Currently, these people are legally dead, and so they are treated exactly the same as any other dead person. They their estates go through the same legal convolutions as anyone else's, and they just have to think in those terms.
 
 [03:10:50] Art Bell:  
-Well, but what if in some future generation the tax rate rises up to 90 percent for people with that kind of money? Then truly, they'll be taxed to death.
+Well, but what if in some future generation the tax rate rises up to 90% for people with that kind of money? Then truly, they'll be taxed to death.
 
 [03:11:00] Brian Shock:  
 That's possible. One never knows. I mean, someone once suggested, "Well, you know, a lot of people pay for this through life insurance, and if these people ever come back, maybe the life insurance company will come to them and say, ' Hey, wait a minute, we want our money back.'"

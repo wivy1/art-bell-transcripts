@@ -90,7 +90,7 @@ Yeah, yeah. That's the 64, the Great Alaska earthquake, measured 9.2. These are 
 Huh.
 
 [00:07:58] Charles Watson:  
-Yeah, these are. This is calculated on the length of the rupture of the the fault that ruptures and the amount of force or the energy that's released. And so those are some of the two largest quakes that have ever struck the world the century, and that they they fall second and third only from the the great Chilean quake, which was nineteen sixty, measured nine point six.
+Yeah, these are. This is calculated on the length of the rupture of the the fault that ruptures and the amount of force or the energy that's released. And so those are some of the two largest quakes that have ever struck the world the century, and that they they fall second and third only from the the great Chilean quake, which was 1960, measured nine point six.
 
 [00:08:25] Art Bell:  
 Whew!
@@ -162,7 +162,7 @@ Okay. In January, there were ten quakes measuring six point zero or larger. Okay
 But when you track them this way, can you discern any pattern? Is there any pattern as far back as you can look? I don't know how far back you can you can look, but is there a discernible pattern?
 
 [00:11:39] Charles Watson:  
-Oh yeah. Oh well, following April and May, I can say that definitely we're in an upswing of seismicity. It's there. There are things happening now that it's mind-boggling, and this this is what like happened in nineteen ninety five when we had the most six point zeros ever recorded during a year, and we we got 192, and I know I left a couple of them out, and there could be over 200 of them once all the final analyses are done.
+Oh yeah. Oh well, following April and May, I can say that definitely we're in an upswing of seismicity. It's there. There are things happening now that it's mind-boggling, and this this is what like happened in 1995 when we had the most six point zeros ever recorded during a year, and we we got 192, and I know I left a couple of them out, and there could be over 200 of them once all the final analyses are done.
 
 [00:12:09] Art Bell:  
 Yikes!
@@ -210,7 +210,7 @@ Yeah, there was there was a creep meter, and creep meters are they measure the t
 Sure,
 
 [00:15:14] Charles Watson:  
-I mean a a centimeter surge really isn't a whole lot, but but what happened was is there was something like seventeen centimeters that surged during a brief two to three week period down near South Fremont someplace. I forget exactly where, but it was oh something like two thousand percent over normal, and people got kind of concerned. There, one one report said that a utility line a a water water line was fractured during this surge.
+I mean a a centimeter surge really isn't a whole lot, but but what happened was is there was something like seventeen centimeters that surged during a brief two to three week period down near South Fremont someplace. I forget exactly where, but it was oh something like 2,000% over normal, and people got kind of concerned. There, one one report said that a utility line a a water water line was fractured during this surge.
 
 [00:15:47] Art Bell:  
 That, that's nothing. People feel though, because
@@ -222,7 +222,7 @@ No, no, it's a real slow, perceptible process. But you talk to geologists, and t
 Huh? Would you say that that leads you to believe there might be seismic activity, or just the opposite-that there is movement, so it won't launch?
 
 [00:16:16] Charles Watson:  
-Well, personally, I-I look at that and I-I go, well, that's different than what happened before. It's something's changed. And the top USGS seismologists are saying that the the seismic shadow, which was which is kind of a an a strain when a strain shadow was placed from the Loma Prieta earthquake in eighty nineteen eighty nine.
+Well, personally, I-I look at that and I-I go, well, that's different than what happened before. It's something's changed. And the top USGS seismologists are saying that the the seismic shadow, which was which is kind of a an a strain when a strain shadow was placed from the Loma Prieta earthquake in eighty 1989.
 
 [00:16:43] Art Bell:  
 Yes,
@@ -1134,7 +1134,7 @@ You don't. You don't. You don't think. You don't think I wouldn't do something l
 No, it surprised me when I didn't hear a thing.
 
 [01:14:21] Art Bell:  
-All right. See you later. Of course, I would do it. Art, my name is Nathan from Bristol, Virginia, I guess it is. Yeah, listen to your show overnights on WXBQ in Bristol, Virginia. It's extremely enlightening. You should be informed of another haven for UFO sightings in a small city called Wytheville, Virginia. Is it Wytheville? I believe. At the junction of Interstates eighty-one and seventy-seven, for the past few years, there have been repeated sightings treated as local hubba by the TV stations. We've even heard a bit of it here in Bristol in nineteen ninety-two. I'll tell you what. I've got a. I've got a show coming up on UFOs in West Virginia, so maybe we can cover Virginia as well, east of the Rockies. You're on the air. Hi,
+All right. See you later. Of course, I would do it. Art, my name is Nathan from Bristol, Virginia, I guess it is. Yeah, listen to your show overnights on WXBQ in Bristol, Virginia. It's extremely enlightening. You should be informed of another haven for UFO sightings in a small city called Wytheville, Virginia. Is it Wytheville? I believe. At the junction of Interstates eighty-one and seventy-seven, for the past few years, there have been repeated sightings treated as local hubba by the TV stations. We've even heard a bit of it here in Bristol in 1992. I'll tell you what. I've got a. I've got a show coming up on UFOs in West Virginia, so maybe we can cover Virginia as well, east of the Rockies. You're on the air. Hi,
 
 [01:15:18] Caller 10:  
 hi, Art.

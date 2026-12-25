@@ -847,7 +847,7 @@ It wouldn't even be tumors; it would be something a little more.
 Whatever, pulmonary. Whatever, whatever. You know, whatever. But, see, I imagine that somehow the virus that we create, this nanotechnological virus, might somehow, after it's done with Saddam, modify itself.
 
 [01:27:40] Charles Ostman:  
-I agree a thousand percent.
+I agree 1,000%.
 
 [01:27:42] Art Bell:  
 Do you, and then go after everybody, and before you know it, in just a matter of a month or two, every human being on the face of the planet could be dead, belly up.
@@ -2058,7 +2058,7 @@ No, I don't think that their interests are the interests of the population of th
 Now, yeah, but their interests are the interests of people of the United States.
 
 [03:14:51] Caller 12:  
-They certainly are not the interest of the ninety-nine percent of the population of this country who have no interest in capturing these—
+They certainly are not the interest of the 99% of the population of this country who have no interest in capturing these—
 
 [03:14:57] Art Bell:  
 Well, yeah, but that's ... isn't that your choice? Wait a minute now, wait a minute now, that's your choice. You can go invest or not.

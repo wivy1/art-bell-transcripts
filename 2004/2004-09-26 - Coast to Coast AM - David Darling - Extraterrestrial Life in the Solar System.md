@@ -2150,7 +2150,7 @@ Yes.
 And it was like planets were lighting up.
 
 [02:26:37] Art Bell:  
-Yes. Okay. I've got it. Look, millions of people, like the one we just talked to, millions and millions of them, professor, see these things, and sure, we can take. I don't know. Maybe we can take ninety percent of them and dismiss them somehow or another. Maybe even a higher percentage, but it does seem reasonable that something is happening.
+Yes. Okay. I've got it. Look, millions of people, like the one we just talked to, millions and millions of them, professor, see these things, and sure, we can take. I don't know. Maybe we can take 90% of them and dismiss them somehow or another. Maybe even a higher percentage, but it does seem reasonable that something is happening.
 
 [02:27:05] David Darling:  
 The flying triangles, the black triangles, are really interesting. I mean, they've been on the increase since the 1990s.

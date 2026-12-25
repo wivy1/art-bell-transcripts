@@ -98,7 +98,7 @@ We are launching on the actually at twelve of nine, which is just afternoon, on 
 Right.
 
 [00:08:47] Richard C. Hoagland:  
-In two years from now, in nineteen ninety eight, the second half of this dual mission will be launched, Mars Surveyor two, and it will carry the other half of the instrument component into Mars orbit. In fact, I think it's going to land a rover, a mini rover on Mars, if I'm not mistaken.
+In two years from now, in 1998, the second half of this dual mission will be launched, Mars Surveyor two, and it will carry the other half of the instrument component into Mars orbit. In fact, I think it's going to land a rover, a mini rover on Mars, if I'm not mistaken.
 
 [00:09:06] Art Bell:  
 So these are both rovers. They'll land.

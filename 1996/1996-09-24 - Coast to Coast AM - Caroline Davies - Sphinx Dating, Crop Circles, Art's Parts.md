@@ -353,7 +353,7 @@ I know.
 Well, why? You know what? What's wrong with our politicians? What? Why is everybody afraid to tackle it? I mean, if we could stop a problem by growing a crop that you know requires hardly any pesticide or fertilizer because it's self-mulching and it's a hardy weed, basically.
 
 [00:37:08] Art Bell:  
-You don't need to convince me. I'm convinced. I've been for a long time. I think marijuana should be decriminalized. I think it should be used. The Wall Street Journal a couple years ago had an article saying it would produce a half a trillion dollars in our economy on a yearly basis.
+You don't need to convince me. I'm convinced. I've been for a long time. I think marijuana should be decriminalized. I think it should be used. The Wall Street Journal a couple years ago had an article saying it would produce $500 billion in our economy on a yearly basis.
 
 [00:37:25] Caller 8:  
 Right now, yeah,

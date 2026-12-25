@@ -2466,7 +2466,7 @@ And several years ago, when my sister was a student there, there was a serial ra
 You know, I think I certainly remember that. Yes.
 
 [02:19:19] Caller 33:  
-And after they apprehended this animal, one of the psychology professors at the college gave his class an assignment, and the the assignment was to survey several thousand male students of varying ages, and they were asked one question: If you were certain you wouldn't have to go to jail, would you commit rape? And approximately ninety percent of them said yes. Many of them even offered up, "I've already got the girl picked out."
+And after they apprehended this animal, one of the psychology professors at the college gave his class an assignment, and the the assignment was to survey several thousand male students of varying ages, and they were asked one question: If you were certain you wouldn't have to go to jail, would you commit rape? And approximately 90% of them said yes. Many of them even offered up, "I've already got the girl picked out."
 
 [02:19:50] Art Bell:  
 Really, really.

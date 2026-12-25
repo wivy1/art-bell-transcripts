@@ -887,7 +887,7 @@ Excuse me.
 With a couple private investigators, maybe.
 
 [01:53:19] Peter Gersten:  
-Science, whatever we would need. Greer is advert, you know, needs support, and he and for his projects. I need support for the lawsuits. If we had Firmage's money, we can go. Not even all of it. Just 10 percent of it. We can go a long way. So if he really wants to follow up in his beliefs, then
+Science, whatever we would need. Greer is advert, you know, needs support, and he and for his projects. I need support for the lawsuits. If we had Firmage's money, we can go. Not even all of it. Just 10% of it. We can go a long way. So if he really wants to follow up in his beliefs, then
 
 [01:53:39] Richard C. Hoagland:  
 Yeah. But remember, Peter. Remember one of your CAUS Updates warned against waiting for the savior.

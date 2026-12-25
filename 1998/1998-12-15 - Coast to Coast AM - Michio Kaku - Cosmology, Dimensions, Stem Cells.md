@@ -1714,7 +1714,7 @@ Super particles. Yeah, sparticles are superparticles. These are the higher vibra
 Oh, that's exciting! And of course, we decided not to build our collider.
 
 [02:25:35] Michio Kaku:  
-That's right. Our supercollider was canceled. Congress gave us a billion dollars to build a hole, and a second billion dollars to fill up the hole. Two billion dollars to build a hole and fill it up. That's the wisdom of the United States Congress. But the point is that we may be able to verify indirectly signals from the string itself, and that's why I think that experimentally, we're going to pick up signals from the string theory in terms of our Large Hadron Collider. Also, dark matter may be made out of string material. Dark matter pervades the universe. Ninety percent of the universe is dark. It's invisible.
+That's right. Our supercollider was canceled. Congress gave us a billion dollars to build a hole, and a second billion dollars to fill up the hole. Two billion dollars to build a hole and fill it up. That's the wisdom of the United States Congress. But the point is that we may be able to verify indirectly signals from the string itself, and that's why I think that experimentally, we're going to pick up signals from the string theory in terms of our Large Hadron Collider. Also, dark matter may be made out of string material. Dark matter pervades the universe. 90% of the universe is dark. It's invisible.
 
 [02:26:13] Art Bell:  
 Well, here's a wild question. Let me follow up. Suppose we get sparticles. Suppose we get some indication of another dimension. Would it be plausible to imagine from that point, if we got that result, that communication could be established?

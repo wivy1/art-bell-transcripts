@@ -1520,7 +1520,7 @@ I think I still have a video of that if you want a copy of it.
 But boy, would I!
 
 [02:34:01] Caller 6 (Dan):  
-I really have to make a point about the aliens that I don't. I don't think is fair right now because Dr. Steven Greer is not here to defend himself, and I think he kind of got shoved off into the corner there with the, you know, the 25 percent of the information being accurate as opposed to you're pretty much agreeing down the line with John Lear. Is that correct?
+I really have to make a point about the aliens that I don't. I don't think is fair right now because Dr. Steven Greer is not here to defend himself, and I think he kind of got shoved off into the corner there with the, you know, the 25% of the information being accurate as opposed to you're pretty much agreeing down the line with John Lear. Is that correct?
 
 [02:34:19] William Louis McDonald:  
 I haven't come across anything that John Lear has said that in my overall composite.

@@ -180,7 +180,7 @@ What is that?
 [00:15:35] Lindsey Williams:  
 Well, I have before me the Dallas Morning News, dated October 30. Now this is right now, almost 1994. It's a review of the book called The Hot Zone, written by very reputable individual. I guess he wrote for the Washington Post at one time.
 
-And he says, "Quote is called the Ebola virus, and it is if it should crash into the human race as HIV has done, ninety percent of the human population could be wiped out. It is airborne. It is extremely contagious. There is no vaccine, no known cure." He says, "AIDS takes ten years to destroy its host. Ebola virus takes ten hours."
+And he says, "Quote is called the Ebola virus, and it is if it should crash into the human race as HIV has done, 90% of the human population could be wiped out. It is airborne. It is extremely contagious. There is no vaccine, no known cure." He says, "AIDS takes ten years to destroy its host. Ebola virus takes ten hours."
 
 [00:16:14] Art Bell:  
 Yes, yes, really, truly frightening. And I wonder, in Zaire, what stopped it, Lindsey? Just the isolation of the individuals involved, or why did it not travel?
@@ -1453,7 +1453,7 @@ Well, I don't see how it could not be the new form if it was that contagious. Th
 Well, they denied it, but you know, if it wasn't full-blown, you know, it looked like it wasn't. But I've seen some pretty scary stuff, and the guy who was pooing what you're seeing, he just doesn't know what's coming.
 
 [01:59:03] Lindsey Williams:  
-Well, I do know the story that was written up in Time magazine about Westminster, California, where a 16-year-old Vietnamese immigrant infected the native land. Four hundred young people, thirty percent of the school came down with it, and twelve of them were diagnosed as having the new strain that is resistant to drugs.
+Well, I do know the story that was written up in Time magazine about Westminster, California, where a 16-year-old Vietnamese immigrant infected the native land. Four hundred young people, 30% of the school came down with it, and twelve of them were diagnosed as having the new strain that is resistant to drugs.
 
 [01:59:24] Caller 15 (Doc Conservative):  
 Well, this particular lady was in Puerto Rico, and she ended up infecting about seven or eight people in a short period of time. And I have seen- I was also did work in Yale, and at times they say the hospital was 50% HIV positive.

@@ -63,7 +63,7 @@ Well, that is what is called disinformation by the by the government. That is th
 It does not. But I do want to ask you about something. There have been some incredible studies, Joyce, and I bet you know about them, in which people with various element or various problems, medical problems, symptoms, are given placebos, and a remarkable percentage of them either claim to feel better or claim to be cured. They take a pill, a placebo, nothing. It does absolutely nothing medically, and yet they are cured, which has to suggest some of it is psychological. And with all the publicity about the Gulf War disease, some of it would be psychological.
 
 [00:14:09] Joyce Riley:  
-Well, that may very well be. I've not talked to those individuals because the people I am talking to don't want to be sick. They have gone from from forty thousand dollar a year jobs down to where if they are sick and if they are able to get compensation, they may qualify for two hundred dollars a week. Now you and I both know that's not smart to think that somebody is going to sacrifice everything they've got just to get eight hundred dollars a month when they could be working and getting forty thousand dollars.
+Well, that may very well be. I've not talked to those individuals because the people I am talking to don't want to be sick. They have gone from from $40,000 a year jobs down to where if they are sick and if they are able to get compensation, they may qualify for $200 a week. Now you and I both know that's not smart to think that somebody is going to sacrifice everything they've got just to get $800 a month when they could be working and getting $40,000.
 
 [00:14:38] Art Bell:  
 Nobody wants to be sick. I agree with that certainly. I'm simply wondering, and I'm sure that you've wondered too. And as you talk to various vets, they will come up with symptoms, you know, chronic fatigue, that sort of thing. It's not always got a solid medical basis, does it? There is some percentage. How do you separate, Joyce?
@@ -186,7 +186,7 @@ By itself, Mycoplasma incognitus, what does it do? What does it produce? And I g
 Well, it is a good transfer mechanism, and by that I mean you can add other things to it. Now, what it does to you or I, if we get it, is primarily you may have heard of Mycoplasma pneumonia. That's probably the thing that we hear most about, and that's treated with erythromycin or doxycycline. So the pneumonia is, and I had that when I came back from the Gulf War. Many of the Gulf War veterans have had Mycoplasma pneumonia. It's not that common, but a lot of people do get it. We're seeing, of course, huge numbers in the Gulf War veterans.
 
 [00:34:28] Art Bell:  
-All right. Now, said then that they found forty percent of the AIDS virus or the genetic structure of the AIDS virus.
+All right. Now, said then that they found 40% of the AIDS virus or the genetic structure of the AIDS virus.
 
 [00:34:41] Joyce Riley:  
 Well, it is the HIV envelope gene, the envelope gene surrounding the AIDS virus. So it does not give you AIDS. Obviously, it is not the complete AIDS virus. And to be any more specific than that, I'd have to refer you to them because it's really not my area of expertise.
@@ -1976,7 +1976,7 @@ I was going to talk about the marijuana like that, you know, put your restrictio
 Not if people grow in their backyard.
 
 [02:35:01] Caller 30:  
-Yeah, well that's true too. Yeah, and there's more stuff like a. You don't hear about people going out and buying a joint and killing somebody over a joint. You hear them going out and killing somebody for five dollar rock, you know, piece of cocaine. so you got population control. The government says, you know, hey, they're out killing people. It's one less person. You know, most people that smoke cocaine and do that hard drugs, they're on the low totem pole anyway. So, in a way, you got population control there too.
+Yeah, well that's true too. Yeah, and there's more stuff like a. You don't hear about people going out and buying a joint and killing somebody over a joint. You hear them going out and killing somebody for $5 rock, you know, piece of cocaine. so you got population control. The government says, you know, hey, they're out killing people. It's one less person. You know, most people that smoke cocaine and do that hard drugs, they're on the low totem pole anyway. So, in a way, you got population control there too.
 
 [02:35:32] Art Bell:  
 In a way, thank you. There are a lot of people who believe the conspiratorial view that the government, to control the people, has been doing two things: one, introducing drugs to the population, particularly so with regard to the black population, and then fostering a false war against it. I don't necessarily believe in all of that, because the government is not tipping the hands, the government is not snorting the coke, nor shooting the heroin. It is the people that are doing that. East of the Rockies, no marketplace, and they couldn't possibly do it, could they? East of the Rockies, you're on the air.

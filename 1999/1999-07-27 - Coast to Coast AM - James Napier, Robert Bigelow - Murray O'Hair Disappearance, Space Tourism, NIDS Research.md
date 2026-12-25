@@ -1295,7 +1295,7 @@ And that's one of the major reasons that we haven't hesitated to disregard the z
 Sure.
 
 [01:58:57] Robert Bigelow:  
-15 or 20 percent at least, and there are drugs that mitigate that. But who wants to be dopey during the entire experience?
+15 or 20% at least, and there are drugs that mitigate that. But who wants to be dopey during the entire experience?
 
 [01:59:05] Art Bell:  
 So there would be some qualifying, but it wouldn't be as severe as the regimen that NASA puts its astronauts through. It would be, for example, you, Bob, you're a year older than I am. Would you be eligible to go if it was today?
@@ -1307,7 +1307,7 @@ Physiologically, I think I would, and I don't know whether I'm crazy or not. May
 Yes.
 
 [01:59:35] Robert Bigelow:  
-Not talking about putting somebody through that has some sort of heart problems or other kinds of serious problems. There is, however, a bright spot to this that really is unknown that may be very encouraging for people medically, and that is this: all the biomedical information that we have data on today, up to this point in time, is on zero-G environments. We really have no data as to the biomedical benefits on a partial-G environment, such as a 40 percent G, where people are not ambulatory here under a full-G environment, but they may be much more ambulatory in a 40 percent G environment. So it may be that there are other kinds of things that we don't know about that could be significant benefit medically speaking. So that's just out there as a potential hopeful, you know, saying that gee, maybe you can find ways to aid and help people in that kind of partial weightless environment that otherwise wouldn't be possible.
+Not talking about putting somebody through that has some sort of heart problems or other kinds of serious problems. There is, however, a bright spot to this that really is unknown that may be very encouraging for people medically, and that is this: all the biomedical information that we have data on today, up to this point in time, is on zero-G environments. We really have no data as to the biomedical benefits on a partial-G environment, such as a 40% G, where people are not ambulatory here under a full-G environment, but they may be much more ambulatory in a 40% G environment. So it may be that there are other kinds of things that we don't know about that could be significant benefit medically speaking. So that's just out there as a potential hopeful, you know, saying that gee, maybe you can find ways to aid and help people in that kind of partial weightless environment that otherwise wouldn't be possible.
 
 [02:00:45] Art Bell:  
 Could a healthy person, for example, in their mid-sixties, qualify and go?

@@ -901,7 +901,7 @@ But you know, yeah, I mean, I agree with you. At any time, life is so tenuous. B
 Did he see anything about people fighting over water?
 
 [01:18:26] John Hogue:  
-Oh yes, many prophets do. That in fact, water will be the cause of the wars of Armageddon, not religion. It's supposed to happen according to Ezekiel when the Euphrates dries up. Well, the Atatürk Dam project, at times when it's drawing water from the headwaters of the Euphrates, has dropped the volume 75%. So the people in the Golden Crescent, Fertile Crescent, are pretty angry about that, and it could very well. Forty percent of Israel's water comes from the West Bank.
+Oh yes, many prophets do. That in fact, water will be the cause of the wars of Armageddon, not religion. It's supposed to happen according to Ezekiel when the Euphrates dries up. Well, the Atatürk Dam project, at times when it's drawing water from the headwaters of the Euphrates, has dropped the volume 75%. So the people in the Golden Crescent, Fertile Crescent, are pretty angry about that, and it could very well. 40% of Israel's water comes from the West Bank.
 
 [01:19:01] Art Bell:  
 Oh yes.
@@ -2032,7 +2032,7 @@ Well, it might have happened because there is some. He's a bit perplexed when he
 Are there any modern day prophets that you are following and consider to be worthy of following? I guess I'll put it that way.
 
 [03:07:55] John Hogue:  
-Well, you know, it's the problem is with time, Art. It's there are many case studies I'm observing, and what I usually tell people. Who who get in contact with me? Is it give me give me some prophecies for the coming year? And if you got 75 percent accuracy,
+Well, you know, it's the problem is with time, Art. It's there are many case studies I'm observing, and what I usually tell people. Who who get in contact with me? Is it give me give me some prophecies for the coming year? And if you got 75% accuracy,
 
 [03:08:13] Art Bell:  
 yes,

@@ -1260,7 +1260,7 @@ I'm afraid I wouldn't be riding because again, you know, the skeptic in me.
 Well, that's the way most of the scientists that I have interviewed answer. You know, at least I think a lot of the honest ones.
 
 [01:38:58] Tess Gerritsen:  
-Well, what I've seen is that those who belong to the National Science Foundation, I would say, probably ninety-five percent of them are agnostic, at least. At the least, many of them are atheists, but I think most of them are agnostics.
+Well, what I've seen is that those who belong to the National Science Foundation, I would say, probably 95% of them are agnostic, at least. At the least, many of them are atheists, but I think most of them are agnostics.
 
 [01:39:12] Art Bell:  
 Seventy-five percent agnostic, and then a few complete atheists, and not a whole lot of devout believers in anything.

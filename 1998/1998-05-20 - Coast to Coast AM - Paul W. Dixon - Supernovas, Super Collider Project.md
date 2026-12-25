@@ -1190,7 +1190,7 @@ Yes, I was going to ask the people that are doing these things in Switzerland an
 Good question.
 
 [01:53:11] Paul W. Dixon:  
-Yes. Again, one of the one of my main supporters here in Hawaii has always pointed out that not only are they risking your life, but they're using your money to do so. And so, this is one of the reasons that I think the general public should become involved in Europe and CERN by treaty. I think one percent of the gross national product of most of the nations of Europe goes to this CERN activity. And so, again, this is a tax money, the public tax money, which is being supported by the general public. So again, your point is well taken, and I would say then you should be knowledgeable, and the general public should be deemed under ability to understand what's going on in this regard.
+Yes. Again, one of the one of my main supporters here in Hawaii has always pointed out that not only are they risking your life, but they're using your money to do so. And so, this is one of the reasons that I think the general public should become involved in Europe and CERN by treaty. I think 1% of the gross national product of most of the nations of Europe goes to this CERN activity. And so, again, this is a tax money, the public tax money, which is being supported by the general public. So again, your point is well taken, and I would say then you should be knowledgeable, and the general public should be deemed under ability to understand what's going on in this regard.
 
 [01:54:04] Art Bell:  
 All right, west of the Rockies, you're on the air with Professor Paul W. Dixon. Hello.

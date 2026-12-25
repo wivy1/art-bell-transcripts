@@ -878,7 +878,7 @@ And of course, and you know, if Jesus appeared today, I mean, you know, who woul
 Yeah, I've got a feeling that's exactly right. Everybody here now. Very quickly, time is gone. Okay, Delphi Associates newsletter.
 
 [02:17:21] Sean David Morton:  
-Right. 888-452-7999. 888-452-7999. 888-452-7999. All right. We've also got we got a ton of stuff up on the website too at `DelphiAssociates.org`. All new stuff.
+Right. 888-452-7999. 888-452-7999. 888-452-7999. All right. We've also got we got a ton of stuff up on the website too at `delphiassociates.org`. All new stuff.
 
 [02:17:32] Art Bell:  
 Got a link up there right now.

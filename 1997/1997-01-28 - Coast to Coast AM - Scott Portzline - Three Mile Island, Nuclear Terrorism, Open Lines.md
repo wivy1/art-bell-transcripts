@@ -880,7 +880,7 @@ Yes.
 Well, that certainly would make inverted sense, I'm
 
 [01:26:31] Scott Portzline:  
-Afraid. Yeah. Another interesting thing that just happened in Florida, August 14th last year, an insider, a worker at the St. Lucie plant, put some sort of glue-like substance into switches that you need to turn a key, a key lock switch, and then rendered that equipment disabled on a backup panel. If the plant had some sort of serious problem and they were losing control of the reactor and they needed to use the backup control panel; it was unavailable, and it could have had dire consequences. There's a ten thousand dollar reward if anybody knows who did that. I
+Afraid. Yeah. Another interesting thing that just happened in Florida, August 14th last year, an insider, a worker at the St. Lucie plant, put some sort of glue-like substance into switches that you need to turn a key, a key lock switch, and then rendered that equipment disabled on a backup panel. If the plant had some sort of serious problem and they were losing control of the reactor and they needed to use the backup control panel; it was unavailable, and it could have had dire consequences. There's a $10,000 reward if anybody knows who did that. I
 
 [01:27:07] Art Bell:  
 Take it that you are far more concerned with the possibility of internal sabotage or external terrorism than you are about an accident.
@@ -1309,7 +1309,7 @@ Yeah, he raised an incredibly good point. Even a moral issue: is it right for ou
 That is a good question. That really is a good question. A hundred thousand years. How dare we do something that's going to last a hundred thousand years?
 
 [01:55:21] Scott Portzline:  
-What if the Egyptians put something in those pyramids that we are constantly spending a billion dollars a year to maintain? We'd be mad at them, wouldn't we?
+What if the Egyptians put something in those pyramids that we are constantly spending $1 billion a year to maintain? We'd be mad at them, wouldn't we?
 
 [01:55:29] Art Bell:  
 Ah, That's an understatement. First time caller line, you're on the air with Scott Portzline. Hi. Yes, good morning,

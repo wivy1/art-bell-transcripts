@@ -652,7 +652,7 @@ We film them so that we know exactly when the dog starts waiting. On about 85% o
 Wow!
 
 [01:13:02] Rupert Sheldrake:  
-Now, about fifteen percent of cases, the dog didn't respond, and most of those were cases when there was a bitch on heat in the next apartment. So there were some when it was sick, some when it was very tired. So it's you know this is not a machine; it's a dog, and it can be distracted. I mean, bitches on heat capture its attention. So
+Now, about 15% of cases, the dog didn't respond, and most of those were cases when there was a bitch on heat in the next apartment. So there were some when it was sick, some when it was very tired. So it's you know this is not a machine; it's a dog, and it can be distracted. I mean, bitches on heat capture its attention. So
 
 [01:13:25] Art Bell:  
 Yes,

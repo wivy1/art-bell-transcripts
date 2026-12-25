@@ -530,7 +530,7 @@ Yeah, they do. And I've been on shows where they take polls, television shows an
 Right.
 
 [01:26:36] Stanton Friedman:  
-I've been on with Philip Klass. You think UFOs are real? Only eighty-three percent said yes after we went at it. So why are they astonished? The polls have been consistent for thirty years. For goodness' sake! Now, the point I was getting at is that even though most people believe that the planet's being visited, most people still think that most people don't believe, and that affects their actions. Whether they're an editor or an observer of a flying saucer, or a thesis, somebody who can have students do theses, as long as you think most people don't believe, you're not going to talk about what you've seen. You're an obvious exception, of course, and you're not going to sponsor and you're not going to look at the subject in a scientific fashion because you don't want other people to laugh at you.
+I've been on with Philip Klass. You think UFOs are real? Only 83% said yes after we went at it. So why are they astonished? The polls have been consistent for thirty years. For goodness' sake! Now, the point I was getting at is that even though most people believe that the planet's being visited, most people still think that most people don't believe, and that affects their actions. Whether they're an editor or an observer of a flying saucer, or a thesis, somebody who can have students do theses, as long as you think most people don't believe, you're not going to talk about what you've seen. You're an obvious exception, of course, and you're not going to sponsor and you're not going to look at the subject in a scientific fashion because you don't want other people to laugh at you.
 
 [01:27:25] Art Bell:  
 That's right.
@@ -638,7 +638,7 @@ I met John Alexander incidentally. I don't know what to make of John, but I don'
 Uh huh. Mr. Friedman, I just finished your book. The phones are coming, folks. In one second. Quote Top Secret/MAJIC. I found it most intriguing and compliment you on the amount of work that obviously went into it. Question: Could you name the members of the group that is currently in charge of Majestic? And if the group is still called Majestic, so that's question
 
 [01:34:13] Stanton Friedman:  
-One. I would say this: that certainly, almost 99.9 percent sure, it wouldn't be called Majestic once a code word is blown. They change it so quick, you wouldn't believe it. In other words, once it's in public and the word Majestic has been out there for a decade, more than a decade. I cannot name the current members. I mean, after all, I'm dealing with stuff that happened pre-1955. If you look at the latest document.
+One. I would say this: that certainly, almost 99.9% sure, it wouldn't be called Majestic once a code word is blown. They change it so quick, you wouldn't believe it. In other words, once it's in public and the word Majestic has been out there for a decade, more than a decade. I cannot name the current members. I mean, after all, I'm dealing with stuff that happened pre-1955. If you look at the latest document.
 
 [01:34:41] Art Bell:  
 And if you knew their names now or any of their names, would you give them out?

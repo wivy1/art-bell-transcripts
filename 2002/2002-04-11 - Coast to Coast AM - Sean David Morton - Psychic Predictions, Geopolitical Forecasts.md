@@ -668,7 +668,7 @@ That then you would then see the electromagnetic poles would then begin to slowl
 Well, they now have an anomaly going on in Africa where there's been in one area a complete reversal. Damn this thing!
 
 [01:09:11] Sean David Morton:  
-Well, I heard that in the first hour. Yeah, yeah, yeah. Freaking out. I was saying, oh my goodness, this is exactly what they were saying in this, and that then the poles themselves would then shift, and that what this would do, you know, they had a series of theories about this, and you know, the military was saying, well, you know, we need to keep a big lid on this. This is going to freak everybody out because in sixty percent of the experiments they ran out of, I'm not exactly sure how many times they actually did it, but in sixty percent of the experiments, the planet itself actually flipped over with the magnetic poles. With the-
+Well, I heard that in the first hour. Yeah, yeah, yeah. Freaking out. I was saying, oh my goodness, this is exactly what they were saying in this, and that then the poles themselves would then shift, and that what this would do, you know, they had a series of theories about this, and you know, the military was saying, well, you know, we need to keep a big lid on this. This is going to freak everybody out because in 60% of the experiments they ran out of, I'm not exactly sure how many times they actually did it, but in 60% of the experiments, the planet itself actually flipped over with the magnetic poles. With the-
 
 [01:09:41] Art Bell:  
 You mean physically tipped on its axis?
@@ -1109,7 +1109,7 @@ The Nasdaq at 1,725.24. Sean, that's the close yesterday's close.
 It'll get worse. It'll go to 1,375.
 
 [01:41:31] Art Bell:  
-Oh my God! The Dow Jones closing yesterday 205-plus points down. Standard and Poor's 2.37 percent down. You know, we get a little a good day and then a very bad day, then another bad day, then maybe a little good day. But the general direction, boy, oh boy, has it been down? And now you're saying, what did you say the Nasdaq would hit 1,375? Holy moly!
+Oh my God! The Dow Jones closing yesterday 205-plus points down. Standard and Poor's 2.37% down. You know, we get a little a good day and then a very bad day, then another bad day, then maybe a little good day. But the general direction, boy, oh boy, has it been down? And now you're saying, what did you say the Nasdaq would hit 1,375? Holy moly!
 
 [01:41:58] Sean David Morton:  
 That's the bottom of this wave.
@@ -1913,7 +1913,7 @@ Yeah, me too. Me too. Believe me, I'm sure. But I yeah. I think NASA should lose
 Well, that certainly is a Russian attitude. I don't know why we can't get loose ourselves about it.
 
 [02:41:34] Sean David Morton:  
-I think it's just ridiculous. I think it's just because of the Challenger disaster and all that. They just they don't let civilians go into space anymore. It's mostly well, and 80 percent of the shuttle missions are all military anyway.
+I think it's just ridiculous. I think it's just because of the Challenger disaster and all that. They just they don't let civilians go into space anymore. It's mostly well, and 80% of the shuttle missions are all military anyway.
 
 [02:41:44] Art Bell:  
 Make them sign a paper. Wildcard line, you're on the air with Sean David Morton. Hello.

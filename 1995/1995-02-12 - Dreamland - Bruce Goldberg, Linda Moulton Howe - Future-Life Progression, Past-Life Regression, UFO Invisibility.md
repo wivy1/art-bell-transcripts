@@ -433,7 +433,7 @@ When you when you take somebody through regression or progression, how much of w
 [00:44:29] Bruce Goldberg:  
 Well, actually, I hold back almost nothing because I don't have to hold back anything. They're telling me. I don't tell them. I'm not a psychic. I ask them the questions. It's almost like an O.J. Simpson interrogation here. I ask them the questions, and they say, “I see.” “Where are you?” “I'm in a carriage driving in London in 1921 with rhinestones on the boots,” whatever. They tell me everything.
 
-Now, the patients who will not be able to recall, where of course I will tape those sessions when they when they have what we call hypnoamnesia. Those are people who are in a fairly deep level of trance, and that's only going to be about maybe 20 percent of the population will do that, 80 percent minimum will have complete, absolute memories of everything that they do. So I don't have to withhold. I don't have to have past life regression interrupt us over anything here.
+Now, the patients who will not be able to recall, where of course I will tape those sessions when they when they have what we call hypnoamnesia. Those are people who are in a fairly deep level of trance, and that's only going to be about maybe 20% of the population will do that, 80% minimum will have complete, absolute memories of everything that they do. So I don't have to withhold. I don't have to have past life regression interrupt us over anything here.
 
 [00:45:10] Art Bell:  
 What is the process that will prevent recall? Do you suppose?

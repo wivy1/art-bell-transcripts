@@ -1812,7 +1812,7 @@ And they brought them into Washington D.C. in 1993. It's right after Clinton got
 Yes.
 
 [01:55:07] Garland Landrith:  
-And I think they got they had four different major universities or five different major universities who were involved with the methodology. So it was completely out of the research was completely out of the meditators' hands. And they, but they predicted they were going to reduce the crime while they were there. They were there for six weeks, and they reduced the crime by over 20 percent. And the reason they chose Washington D.C. is because, first of all, it had a high crime rate.
+And I think they got they had four different major universities or five different major universities who were involved with the methodology. So it was completely out of the research was completely out of the meditators' hands. And they, but they predicted they were going to reduce the crime while they were there. They were there for six weeks, and they reduced the crime by over 20%. And the reason they chose Washington D.C. is because, first of all, it had a high crime rate.
 
 [01:55:32] Art Bell:  
 This should be gigantic news.

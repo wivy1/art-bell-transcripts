@@ -386,7 +386,7 @@ Why are you doing this, Ed?
 We have two reasons. It's just not effective to train thirty people a year in this. It's just you know what in the wind. That's one reason.
 
 [00:44:29] Art Bell:  
-Yeah, I know. As a matter of fact, on the last several programs, people inevitably call and say, "How do I get into Ed's course?" And your answer has always been, "Sorry, we're booked through nineteen ninety eight or something."
+Yeah, I know. As a matter of fact, on the last several programs, people inevitably call and say, "How do I get into Ed's course?" And your answer has always been, "Sorry, we're booked through 1998 or something."
 
 [00:44:38] Ed Dames:  
 Well, what they did not know is that we were we were experimenting and beta testing tapes for years, more than a decade, to make sure that we that to to come up with effective means of guaranteeing that this could be taught using videotape, and we finally did it. It was a lot of work.
@@ -1672,7 +1672,7 @@ Seven hundred and forty thousand odd dollars.
 Yeah, it's a lot of money. Yep. Why not take up his challenge?
 
 [02:24:42] Ed Dames:  
-We picked up the gauntlet and let him know, and all the people in CSICOP know. But all their investors seem to have pulled out when they found out. Psi Tech said we can do it, and as some of your listeners know who have been on the web, Amazing Randi can't seem to respond to Psi Tech. What we think is happening is all the the CSICOP pledges who pledged ten to twenty thousand dollars to support that.
+We picked up the gauntlet and let him know, and all the people in CSICOP know. But all their investors seem to have pulled out when they found out. Psi Tech said we can do it, and as some of your listeners know who have been on the web, Amazing Randi can't seem to respond to Psi Tech. What we think is happening is all the the CSICOP pledges who pledged $10,000 to $20,000 to support that.
 
 [02:25:06] Art Bell:  
 Right.

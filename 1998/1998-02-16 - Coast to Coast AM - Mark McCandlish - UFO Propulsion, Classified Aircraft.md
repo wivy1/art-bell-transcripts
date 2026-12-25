@@ -557,7 +557,7 @@ And then they spun the three superconducting wafers in opposite directions. The 
 And the net effect was?
 
 [01:15:34] Mark McCandlish:  
-The net effect was they were seeing about a two and a half percent reduction in mass of anything that was located above this apparatus, including in objects that were several stories above it in the same building.
+The net effect was they were seeing about a 2.5% reduction in mass of anything that was located above this apparatus, including in objects that were several stories above it in the same building.
 
 [01:15:46] Art Bell:  
 Do you believe that you have the materials that you would need to actually construct a working model of a propulsion system that would defy gravity?

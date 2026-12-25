@@ -1106,7 +1106,7 @@ Actually, we've never done that. We probably should do that. In fact, ought to p
 I would assume again these are very short. It would be interesting sometime, perhaps in a future appearance, Reverend, if you were to bring a substantial portion of a very serious one to listen to.
 
 [01:37:38] Bob Larson:  
-Well, actually, when I say we don't have these clips, we do archive some of our own radio shows on our website, `BobLarson.org`, and they can download past shows in which I have played longer versions of these. And for example, we just did a show earlier this week that would be in our archives of a woman who was Polish and whose parents were put in the Hitler's death camps, and a spirit of death then followed that family, and then when they were released from the camps and immigrated to South America to Caracas, Venezuela, she then was molested as a child, and these spirits then took control of her.
+Well, actually, when I say we don't have these clips, we do archive some of our own radio shows on our website, `boblarson.org`, and they can download past shows in which I have played longer versions of these. And for example, we just did a show earlier this week that would be in our archives of a woman who was Polish and whose parents were put in the Hitler's death camps, and a spirit of death then followed that family, and then when they were released from the camps and immigrated to South America to Caracas, Venezuela, she then was molested as a child, and these spirits then took control of her.
 
 [01:38:29] Art Bell:  
 All right, we've got, I think, a very short one. We can do this is Tony in Minneapolis. What's the story on Tony?

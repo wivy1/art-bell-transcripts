@@ -2612,12 +2612,12 @@ Good morning, Art. I wanted to ask you if you'd heard about the latest. Well, I 
 No, I've not heard of it. What is it?
 
 [02:52:30] Caller 37:  
-It's where they're taking a laser beam and a microchip, and they're they're inserting it in the earlobe of customers, if that's what you want to call them. And what they're doing is they're you well, they only gave three logos: Pepsi Cola, Apple Computer, and IBM. And you, this laser and chip is put into your earlobe with the logo. When you go to a various store for a purchase, you get ten percent off the off the retail price if you have this logo.
+It's where they're taking a laser beam and a microchip, and they're they're inserting it in the earlobe of customers, if that's what you want to call them. And what they're doing is they're you well, they only gave three logos: Pepsi Cola, Apple Computer, and IBM. And you, this laser and chip is put into your earlobe with the logo. When you go to a various store for a purchase, you get 10% off the off the retail price if you have this logo.
 
 Now, my question is, well, first of all, that's kind of scary to me, but I don't understand why they have to put a computer chip in there. They could just put a tattoo on there. I guess it's the scanning device that they're going to use on your your earlobe.
 
 [02:53:15] Art Bell:  
-Now they put they put a chip in your earlobe, and if you've got the chip in your earlobe, you get ten percent off. Is that about right?
+Now they put they put a chip in your earlobe, and if you've got the chip in your earlobe, you get 10% off. Is that about right?
 
 [02:53:22] Caller 37:  
 Yes.

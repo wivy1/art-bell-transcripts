@@ -18,10 +18,10 @@ You really had to suffer through that one.
 Well, 1770.
 
 [00:03:43] James Collier:  
-I don't know who did that. nineteen seventy.
+I don't know who did that. 1970.
 
 [00:03:46] Art Bell:  
-I just took a guess. Yeah, nineteen seventy. James, everybody wants to think that their vote counts. I vote. I'm a registered voter, and I go down and do my duty, and I somehow feel that it really does count. Is it really true that it doesn't?
+I just took a guess. Yeah, 1970. James, everybody wants to think that their vote counts. I vote. I'm a registered voter, and I go down and do my duty, and I somehow feel that it really does count. Is it really true that it doesn't?
 
 [00:04:04] James Collier:  
 In most of the country, it does not count, and it's really I always hate saying that because it's the birthright of American people, and it's like kicking the pins out from under people when you say that. But the thing is, what I've been around the country. I just got back from a week long, ten day tour of Florida. Just got back two days ago. Spoke down there, and I'm going up to California in a week, and people from across this country know what I'm saying is true, and you know the people getting on the Art Bell show. When you're a writer out there, you've really got to to rise to the top. I mean, I know because the Victoria House Press has been trying to get me on, and so I suspect that so many people must have called you that you said, "Let's take a shot at this guy." So, yeah, something's happening out there.
@@ -48,7 +48,7 @@ That was Superman. He ended up getting sued, as a matter of fact, by DC Comics t
 And
 
 [00:08:08] James Collier:  
-They were ninety nine point ninety nine percent perfect. And in one case, in the state senate race, four people, They were one hundred percent perfect, right on the nose, and of course that was impossible. And what should have been the end of the book, right there in seventy, has gone on now twenty five years, and and so the day after the election, we went to the TV stations and we got the on air readout that shows what you actually saw on the air that night. And it said from NBC, it said that the criteria for calling perfect vote totals was one voting machine somewhere in Dade County, and so the people who know Dade County on the west in Pepper's district, the west is Liberty City and Overtown, which is the black area that often burns.
+They were 99.99% perfect. And in one case, in the state senate race, four people, They were 100% perfect, right on the nose, and of course that was impossible. And what should have been the end of the book, right there in seventy, has gone on now twenty five years, and and so the day after the election, we went to the TV stations and we got the on air readout that shows what you actually saw on the air that night. And it said from NBC, it said that the criteria for calling perfect vote totals was one voting machine somewhere in Dade County, and so the people who know Dade County on the west in Pepper's district, the west is Liberty City and Overtown, which is the black area that often burns.
 
 [00:09:03] Art Bell:  
 Yes.
@@ -128,7 +128,7 @@ And the ABC affiliate there was WPLG Channel Ten. Stands for Philip L. Graham, t
 And
 
 [00:13:10] James Collier:  
-This will later, as we'll get into this story, lead on to Watergate. But anyway, it ran a movie, and again in nineteen seventy-two, it ran a movie, tacitly admitting that they knew what was going on but didn't want to participate, which is criminal for a news organization to do that. And I knew all the guys up there, and they admitted it.
+This will later, as we'll get into this story, lead on to Watergate. But anyway, it ran a movie, and again in 1972, it ran a movie, tacitly admitting that they knew what was going on but didn't want to participate, which is criminal for a news organization to do that. And I knew all the guys up there, and they admitted it.
 
 [00:13:30] Art Bell:  
 Well, I still don't understand what you're saying went on. In other words, I understand you're saying that the reporting was inaccurate.
@@ -467,7 +467,7 @@ Okay. Yeah. Great. And and they they're mad. I mean, they got a city out there, 
 James, you you've reasonably documented what happened in Florida. How do you know this is going on everywhere?
 
 [00:30:16] James Collier:  
-All right, now let's get up one more step here to 1982, when the Republican National Committee put out a reward offer. It said, and it was in all the newspapers saying that we know there's election rigging in the United States. That's the RNC, and it said we'll give you five grand for every arrest and conviction you can get of people found tampering with the vote.
+All right, now let's get up one more step here to 1982, when the Republican National Committee put out a reward offer. It said, and it was in all the newspapers saying that we know there's election rigging in the United States. That's the RNC, and it said we'll give you 5 grand for every arrest and conviction you can get of people found tampering with the vote.
 
 [00:30:36] Art Bell:  
 Right.
@@ -658,7 +658,7 @@ The the tape that we got, we stole the Pat Robertson and his Seven Hundred Club,
 Oh, you did?
 
 [00:43:34] James Collier:  
-Yeah, twenty five hundred bucks he paid just to show that once on his show.
+Yeah, 2,500 bucks he paid just to show that once on his show.
 
 [00:43:38] Art Bell:  
 And so, do you retain the rights to the tape, James?
@@ -676,7 +676,7 @@ Right. All your affiliates listening, because I know people are going to be call
 An interesting number.
 
 [00:44:06] James Collier:  
-Yes, eight eight eight nine nine nine nine. The eight hundred number that's for credit cards, and you can, but you can't get the tape there. You can only get the tape. The book's ten bucks, and the tape is twenty. If you go the eight hundred number, you got to pay shipping. But if you go, if you call Victoria House Press, that's like Queen Victoria, Victoria House Press in New York City, it's in the phone book if you don't have a pencil.
+Yes, eight eight eight nine nine nine nine. The eight hundred number that's for credit cards, and you can, but you can't get the tape there. You can only get the tape. The book's 10 bucks, and the tape is twenty. If you go the eight hundred number, you got to pay shipping. But if you go, if you call Victoria House Press, that's like Queen Victoria, Victoria House Press in New York City, it's in the phone book if you don't have a pencil.
 
 [00:44:29] Art Bell:  
 Right.
@@ -688,10 +688,10 @@ It's sixty-seven Wall Street, like the Money Street, sixty-seven Wall Street, Su
 Hold it. Send them a check for what?
 
 [00:44:51] James Collier:  
-Or ten bucks for the book, or twenty bucks for the tape.
+Or 10 bucks for the book, or 20 bucks for the tape.
 
 [00:44:53] Art Bell:  
-Twenty bucks for the tape. All right. And on the tape, you've got the things you talked about last hour.
+20 bucks for the tape. All right. And on the tape, you've got the things you talked about last hour.
 
 [00:44:57] James Collier:  
 And in the book, I describe it down to every scene, including the dialogue. So, if you don't get the tape, you can. It's very picturesque in the book.
@@ -1983,7 +1983,7 @@ So tell them how to get it.
 [01:41:44] James Collier:  
 All right. The book is Votescam: The Stealing of America, and it's James and Kenneth Collier. You can go to your bookstore and they'll order it for you. If if not, you can call it a eight hundred number with your credit card. It's 1-800-888-9999. That's really easy to remember. Or Victoria House Press in New York City. It's in the phone book if you don't have a pencil.
 
-Like Queen Victoria, Victoria House Press, and the the book's ten bucks and the tape is twenty. And you can only get the tape through Victoria House in New York City. Just send them a check. And the address is sixty seven Wall Street, sixty seven Wall Street, like where the money is, Suite two four one one, Suite twenty four eleven, and that's New York one triple zero five one zero zero zero five.
+Like Queen Victoria, Victoria House Press, and the the book's 10 bucks and the tape is twenty. And you can only get the tape through Victoria House in New York City. Just send them a check. And the address is sixty seven Wall Street, sixty seven Wall Street, like where the money is, Suite two four one one, Suite twenty four eleven, and that's New York one triple zero five one zero zero zero five.
 
 [01:42:37] Art Bell:  
 All right, good. All right,
@@ -2478,7 +2478,7 @@ Oh, Collier. Does that Gillespie? Okay. Anyway, the Votescam author.
 Right.
 
 [02:13:36] Caller 25 (Harry):  
-When he mentioned how Janet Reno had used the statute of limitations to quash the investigation into the Dade County vote fraud, that brought back déjà vu all over again for me because I was part of a campaign organization that was the victim of one of the first, if not the first, cases of computer vote fraud back in the general election of nineteen sixty four.
+When he mentioned how Janet Reno had used the statute of limitations to quash the investigation into the Dade County vote fraud, that brought back déjà vu all over again for me because I was part of a campaign organization that was the victim of one of the first, if not the first, cases of computer vote fraud back in the general election of 1964.
 
 [02:13:59] Caller 25 (Harry):  
 And

@@ -418,7 +418,7 @@ And I was also a police officer in D.C. and also in Vegas. And I bring that out 
 Now you mentioned, by the way, our sheriff here in Las Vegas. He did a similar drive in Las Vegas where we had a very serious problem with prostitutes on the street. And by golly, he got them cleaned up. But I always wonder. I wonder here, and I wonder about the operation you conducted. Where do you think they go?
 
 [00:23:49] Joe Arpaio:  
-Maybe I sent them back to Vegas because fifty, sixty percent did leave the county, and that's what I wanted. I'm not sure for this county. I'm sorry if I had kick people out and they had to go somewhere else, but my responsibility is to the people that live here. But that was successful, and now we're into this other program, phase three of my operation. So this idea, we've always had a posse here, but mainly sheriffs usually use posses for search and rescue operations.
+Maybe I sent them back to Vegas because 50, 60% did leave the county, and that's what I wanted. I'm not sure for this county. I'm sorry if I had kick people out and they had to go somewhere else, but my responsibility is to the people that live here. But that was successful, and now we're into this other program, phase three of my operation. So this idea, we've always had a posse here, but mainly sheriffs usually use posses for search and rescue operations.
 
 [00:24:22] Art Bell:  
 And you simply extended that.
@@ -515,7 +515,7 @@ Sheriff, this is kind of a philosophical question, but you're a good person to a
 [00:30:41] Joe Arpaio:  
 I don't know. I think as there's a deterioration of the family and the churches in the school systems, and I don't blame the teachers and so on. It seems like every time you look at a kid crooked, you're going to be sued. I don't know. We have violence in the movies, and I think that's one of the big problems. 
 
-But, you know, I spent my whole life fighting the drug traffic. Very few people talk about drugs today, and it makes me very angry because 70 percent of the people in my jail are there for drugs or drug-related crimes.
+But, you know, I spent my whole life fighting the drug traffic. Very few people talk about drugs today, and it makes me very angry because 70% of the people in my jail are there for drugs or drug-related crimes.
 
 [00:31:13] Art Bell:  
 Exactly.

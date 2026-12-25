@@ -239,7 +239,7 @@ Do you have any thoughts?
 Five million use hydrazine sulfate and get a result.
 
 [00:32:07] Art Bell:  
-Bob, do you have any idea why cancers are increasing? I heard a stat War Two, men have had non-smoking related cancer increases of three hundred percent.
+Bob, do you have any idea why cancers are increasing? I heard a stat War Two, men have had non-smoking related cancer increases of 300%.
 
 [00:32:24] Bob Guccione:  
 Yes, I believe it.

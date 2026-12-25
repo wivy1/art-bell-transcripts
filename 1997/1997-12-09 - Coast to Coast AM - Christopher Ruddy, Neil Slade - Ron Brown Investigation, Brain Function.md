@@ -971,7 +971,7 @@ And you could put that on the right hand side. On the left hand side, you could 
 Yeah.
 
 [01:13:44] Art Bell:  
-That program will then grade you on your ability to, you know, to do that. And I have extensively played with this program, and it is astounding. I can start it off, walk out of the room, not pay any attention to it. The score will come up inevitably, very low, nine, ten, twelve, thirteen, something like that. But if I sit there and concentrate, I can consistently score 65, 75, 85, 95 percent.
+That program will then grade you on your ability to, you know, to do that. And I have extensively played with this program, and it is astounding. I can start it off, walk out of the room, not pay any attention to it. The score will come up inevitably, very low, nine, ten, twelve, thirteen, something like that. But if I sit there and concentrate, I can consistently score 65, 75, 85, 95%.
 
 [01:14:13] Neil Slade:  
 I find it very interesting, and it's - it's. I think it's something that a lot of people would find useful, and I think probably one of the reasons that it works is that it is a fairly innocuous type of endeavor. In other words, well, there's nothing to really win by doing this. It's not something you're not trying to gain monetarily by doing.
@@ -1268,7 +1268,7 @@ Our brain, most of the electrochemical activity in the brain is sent backwards i
 We are now using more of our brain.
 
 [01:34:04] Neil Slade:  
-Yes. Okay. Okay. The reptile brain and mammal brain make up 10, 15 percent of the bulk of our brain, and the rest of our brain is this huge primate brain and frontal lobes. Okay.
+Yes. Okay. Okay. The reptile brain and mammal brain make up 10, 15% of the bulk of our brain, and the rest of our brain is this huge primate brain and frontal lobes. Okay.
 
 [01:34:20] Art Bell:  
 They are the areas of intense interest for us this night, right? Particularly that outermost portion. All right, Neil, hold on. We'll be right back. We're going to break here at the bottom of the hour. Pretty interesting stuff, huh? Which way do you think your switch is this night? A lot to learn. Stick around from the high desert. I'm Art Bell, and this is the program that sort of doesn't do the same thing every night. Have you noticed? It's called Coast to Coast AM. And if you'll stick around for a while, it'll be quite an adventure. Don't move.

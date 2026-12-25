@@ -280,7 +280,7 @@ Well, you always have to read the fine print with this president, and there are 
 All right. Well, in that category, he is apparently going to propose up to a $500,000 one-time capital gains tax cut for the sale of a house.
 
 [00:28:22] Steve Forbes (recording):  
-That's typical of Washington. They take your money and then they dole it out to you, some of it, in little dribs and drabs here and there, they play like giving you an allowance or Santa Claus. But remember, those so-called targeted tax cuts, so that is from your money. They take a dollar from you, give you back 50 cents in various credits, and you're supposed to be happy with that. So we do need a genuine tax cut, but they love telling you where you can spend your money, how much of it you can take out. Give it back to us. We'll handle it.
+That's typical of Washington. They take your money and then they dole it out to you, some of it, in little dribs and drabs here and there, they play like giving you an allowance or Santa Claus. But remember, those so-called targeted tax cuts, so that is from your money. They take $1 from you, give you back 50¢ in various credits, and you're supposed to be happy with that. So we do need a genuine tax cut, but they love telling you where you can spend your money, how much of it you can take out. Give it back to us. We'll handle it.
 
 [00:28:58] Art Bell (recording):  
 This president is a true expert at that, isn't he?
@@ -2026,7 +2026,7 @@ Hi. Hi, Art.
 Hello.
 
 [01:38:45] Caller 31 (Gary):  
-Boy, I always pay about probably 10 cents every time I try to call you.
+Boy, I always pay about probably 10¢ every time I try to call you.
 
 [01:38:50] Art Bell:  
 Well, here you are.
@@ -5148,7 +5148,7 @@ Well, a few years ago, they what was going on was the squawfish was eating all t
 Oh.
 
 [03:25:50] Caller 81 (Italian Stallion):  
-And we have plenty of salmon up here and steelhead, which is plentiful, and they were eating and destroying all the habitats. So they were actually a predator fish, and that's why they were given at least I think a couple summers ago they were given about five bucks a for a fish for a squawfish.
+And we have plenty of salmon up here and steelhead, which is plentiful, and they were eating and destroying all the habitats. So they were actually a predator fish, and that's why they were given at least I think a couple summers ago they were given about 5 bucks a for a fish for a squawfish.
 
 [03:26:10] Art Bell:  
 Boy, what a racket! You just go out there where they've got the fish ladder to save the squawfish.

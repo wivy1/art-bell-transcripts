@@ -221,7 +221,7 @@ Yes, actually, I was watching a Super Bowl commercial in January nineteen ninety
 Huh.
 
 [00:23:18] Caller 1:  
-Okay, I wanted to say two other things as well. I went to `DoctorSky.com`.
+Okay, I wanted to say two other things as well. I went to `doctorsky.com`.
 
 [00:23:24] Art Bell:  
 Oh yes.
@@ -2183,7 +2183,7 @@ Yeah. Yeah. That-that's 10% of a large number is is still a large number. That-t
 It would.
 
 [02:27:23] Seth Shostak:  
-So the fact that ten percent of them are not explained, you know, you could say, "Well, that that that somehow proves aliens," but I don't think it does. I think that maybe to just to be very succinct in an answer to Larry, I personally don't think that the evidence is there that they're visiting us. But the advantage of this experiment is that we don't claim success yet. We haven't had success yet. But if we do claim success,
+So the fact that 10% of them are not explained, you know, you could say, "Well, that that that somehow proves aliens," but I don't think it does. I think that maybe to just to be very succinct in an answer to Larry, I personally don't think that the evidence is there that they're visiting us. But the advantage of this experiment is that we don't claim success yet. We haven't had success yet. But if we do claim success,
 
 [02:27:49] Art Bell:  
 It'll be the big one.

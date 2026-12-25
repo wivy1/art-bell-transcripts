@@ -925,7 +925,7 @@ In fact, let me read you what I've got.
 All right. Sure.
 
 [01:33:02] Art Bell:  
-This is a brand new story from Reuters. Quote: The ozone hole over Antarctica is as severe as ever this year. New Zealand's Institute of Water and Atmospheric Research said Friday. Institute scientists at Scott Base on the frozen continent have reported readings of the ozone layer's thickness at close to record lows, and satellite data from NASA show the ozone hole covering 9.65 million square miles. The extent and severity of the 1997 ozone hole is about the same as in each of the past five years, about 60 percent less ozone than prior to 1980. End quote.
+This is a brand new story from Reuters. Quote: The ozone hole over Antarctica is as severe as ever this year. New Zealand's Institute of Water and Atmospheric Research said Friday. Institute scientists at Scott Base on the frozen continent have reported readings of the ozone layer's thickness at close to record lows, and satellite data from NASA show the ozone hole covering 9.65 million square miles. The extent and severity of the 1997 ozone hole is about the same as in each of the past five years, about 60% less ozone than prior to 1980. End quote.
 
 [01:33:47] Caller 4 (Bill):  
 It's not looking good, Art.

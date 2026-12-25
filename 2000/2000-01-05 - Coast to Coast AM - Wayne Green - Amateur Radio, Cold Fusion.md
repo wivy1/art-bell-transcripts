@@ -1940,7 +1940,7 @@ Okay, it's very simple. There are three basic ways that you can never make much 
 No, but you better know what you're talking about. I'm.
 
 [02:08:37] Wayne Green:  
-You will have a job, and you will learn if you use that job as an opportunity to learn. Unfortunately, 99.9 percent of the people try to get by with doing the minimum that they can in their job, and they don't make an effort to learn.
+You will have a job, and you will learn if you use that job as an opportunity to learn. Unfortunately, 99.9% of the people try to get by with doing the minimum that they can in their job, and they don't make an effort to learn.
 
 [02:08:52] Art Bell:  
 I know they live for the weekend, nine-to-five. They do, as you point out, as little as. I'll tell you a little experience I had, Wayne. When I was young, one of my first jobs was for International Telephone and Telegraph, IT&T, in New Jersey, Nutley.

@@ -1253,7 +1253,7 @@ Okay.
 Oh, hi.
 
 [02:56:44] Caller 8:  
-Yeah, thought you'd recognize that, there, Dean. First of all, I'd like to say I really appreciate the show. Just got turned on to it after working some late nights, and really has opened my mind to a lot of things, and actually reaffirmed a lot of my own thoughts that I kind of thought I was by myself about, and I think you do a really good job interpreting and speaking with most of your guests, even the five percent that really don't make any sense at all. I think, but I
+Yeah, thought you'd recognize that, there, Dean. First of all, I'd like to say I really appreciate the show. Just got turned on to it after working some late nights, and really has opened my mind to a lot of things, and actually reaffirmed a lot of my own thoughts that I kind of thought I was by myself about, and I think you do a really good job interpreting and speaking with most of your guests, even the 5% that really don't make any sense at all. I think, but I
 
 [02:57:12] Art Bell:  
 Thank you.

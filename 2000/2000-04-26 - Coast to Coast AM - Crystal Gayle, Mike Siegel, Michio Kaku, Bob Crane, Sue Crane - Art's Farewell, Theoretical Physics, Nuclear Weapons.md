@@ -1956,7 +1956,7 @@ A lot of fuel.
 [03:11:35] Michio Kaku:  
 Yeah.
 
-There's no fuel to come back. It's only a one way trip. I think there are too many bugs. And all we have to do is wait a few more decades until the technology of reusable launch vehicles kicks in, before we have more dependable rockets that don't blow up on the launch pad. You know, one percent of our booster rockets blow up on launch.
+There's no fuel to come back. It's only a one way trip. I think there are too many bugs. And all we have to do is wait a few more decades until the technology of reusable launch vehicles kicks in, before we have more dependable rockets that don't blow up on the launch pad. You know, 1% of our booster rockets blow up on launch.
 
 [03:11:53] Art Bell:  
 That's true.

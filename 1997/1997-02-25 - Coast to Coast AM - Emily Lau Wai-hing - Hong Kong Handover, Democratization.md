@@ -1580,7 +1580,7 @@ Thank you. By the way, would you accept a clone to be your slave? Tell the tell 
 I think we go the way of ancient Greece.
 
 [02:27:40] Art Bell:  
-Yeah, so do I. Thank you very much. See, the audience is generally agreeing on this. they're all-all of you are being honest, and I appreciate that. I've yet to hear my first person say I wouldn't take a clone. I wouldn't be part of that. A slave? For me? No. I'm an individual. I'm an American. I'm me. I don't-I don't need a slave. I don't need anybody doing work for things for me. Not me. No, we're getting more honesty around here. I bet on the other shows, they're all decrying it. Right? I saw a survey that said eighty-I think it was seventy-eight or eighty-seven percent of the people think there ought to be a law against cloning. Wildcard line, you're on the air. Hello.
+Yeah, so do I. Thank you very much. See, the audience is generally agreeing on this. they're all-all of you are being honest, and I appreciate that. I've yet to hear my first person say I wouldn't take a clone. I wouldn't be part of that. A slave? For me? No. I'm an individual. I'm an American. I'm me. I don't-I don't need a slave. I don't need anybody doing work for things for me. Not me. No, we're getting more honesty around here. I bet on the other shows, they're all decrying it. Right? I saw a survey that said eighty-I think it was 78 or 87% of the people think there ought to be a law against cloning. Wildcard line, you're on the air. Hello.
 
 [02:28:26] Caller 20:  
 KQMS, Redding, California.

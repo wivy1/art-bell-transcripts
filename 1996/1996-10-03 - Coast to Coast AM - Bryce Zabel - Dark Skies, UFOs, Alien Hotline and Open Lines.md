@@ -104,7 +104,7 @@ Well, you know, in the you know not not episode by episode and beat by beat, but
 Chronology.
 
 [00:13:56] Bryce Zabel:  
-Yeah, the chronology was pretty strong because you know beneath Dark Skies is also a very I think unusual concept which is that we plan to let our characters grow old and we plan to let the series move forward. So we're starting in the 60s, but our intention is by New Year's Eve 1999 to have caught up with New Year's Eve, nineteen ninety-nine, in real time.
+Yeah, the chronology was pretty strong because you know beneath Dark Skies is also a very I think unusual concept which is that we plan to let our characters grow old and we plan to let the series move forward. So we're starting in the 60s, but our intention is by New Year's Eve 1999 to have caught up with New Year's Eve, 1999, in real time.
 
 [00:14:17] Art Bell:  
 Wow!
@@ -740,7 +740,7 @@ Thank you very much.
 And second of all, I like the JFK movie feel, the the faction type of feel that the show has. And third of all, try not to get out of the '60s too fast. I enjoy the '60s area, and also when you get into the '70s, I hope you can work in the UFO influence on disco music.
 
 [00:56:48] Bryce Zabel:  
-You know, you are not the first person, my friend, to bring up the disco connection. So we could hardly miss that out. Well, you know, you're right about the '60s. We are not going. We're moving on a collision course with New Year's Eve, nineteen ninety nine, for what will amount to, let's see, if this is we're coming up on New Year's of ninety six. So, and three years from now, we'll be arriving there. So that's that's our time frame. We plan to spend this season in sixty four, sixty five, and potentially getting into sixty six, and then next season we we plan to do basically the late sixties through the end of Watergate.
+You know, you are not the first person, my friend, to bring up the disco connection. So we could hardly miss that out. Well, you know, you're right about the '60s. We are not going. We're moving on a collision course with New Year's Eve, 1999, for what will amount to, let's see, if this is we're coming up on New Year's of ninety six. So, and three years from now, we'll be arriving there. So that's that's our time frame. We plan to spend this season in sixty four, sixty five, and potentially getting into sixty six, and then next season we we plan to do basically the late sixties through the end of Watergate.
 
 [00:57:29] Caller 5 (Tim):  
 Terrific. Well, and I know unfortunately ratings has a great deal to do with the success. So I hope that everyone that's listening who hasn't tuned in will take advantage and watch the show, and if they like it, make some kind of public comment about it, so the thing stays on the air.
@@ -905,7 +905,7 @@ Well, first of all, you know, you sort of have to get in the club to be one of t
 Yeah, can we ask about that? Sure. How much money did it cost to get Dark Skies on the air?
 
 [01:08:42] Bryce Zabel:  
-Well, you know, every I suppose there are some accountants somewhere over at Sony that have the actual specific figures. I know that we were budgeted at the very high end of a two hour and we probably spent over six million dollars producing our film, which is really nothing. I just read that you know John Travolta made a three-picture deal at twenty million apiece. So that means that for one for showing up for one picture, he's going to make three times what the entire Dark Skies pilot cost.
+Well, you know, every I suppose there are some accountants somewhere over at Sony that have the actual specific figures. I know that we were budgeted at the very high end of a two hour and we probably spent over $6 million producing our film, which is really nothing. I just read that you know John Travolta made a three-picture deal at twenty million apiece. So that means that for one for showing up for one picture, he's going to make three times what the entire Dark Skies pilot cost.
 
 [01:09:13] Art Bell:  
 All right. Well, here's a good question: If Dark Skies, after the end of the first season, is a big hit,
@@ -1562,7 +1562,7 @@ Yes, but Wade Bryce
 In the '60s, oh yes, you know, necessarily coming to the forefront in the '90s.
 
 [01:45:27] Art Bell:  
-Yes, but when you get to the '70s, Bryce, they did a Ted Koppel did a Nightline show, and had remote viewers on, and released the news on that show that the U.S. government had secretly been doing remote viewing, had spent twenty million dollars over the last twenty years, so
+Yes, but when you get to the '70s, Bryce, they did a Ted Koppel did a Nightline show, and had remote viewers on, and released the news on that show that the U.S. government had secretly been doing remote viewing, had spent $20 million over the last twenty years, so
 
 [01:45:47] Bryce Zabel:  
 We can definitely get into that.

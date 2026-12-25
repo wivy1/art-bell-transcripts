@@ -1292,7 +1292,7 @@ And well, and people continue, you know, to function with that particular condit
 Gone.
 
 [01:13:24] Neil Slade:  
-That's the core brain still there, but we're talking about you know ninety percent of the brain, right? But functioning just as before, so yes, we are. The potential of the brain is infinite, and we're only using an infinitely small percentage of that. So, one way of looking at things in the brain is to say, okay, we can turn on more of that potential, specifically in the frontal lobes, which is the part of the brain that computes cooperative behavior,
+That's the core brain still there, but we're talking about you know 90% of the brain, right? But functioning just as before, so yes, we are. The potential of the brain is infinite, and we're only using an infinitely small percentage of that. So, one way of looking at things in the brain is to say, okay, we can turn on more of that potential, specifically in the frontal lobes, which is the part of the brain that computes cooperative behavior,
 
 [01:13:56] Art Bell:  
 Yes,
@@ -1364,7 +1364,7 @@ Okay. When it's clicked down and backwards, okay, all the energy is stuck in the
 Actually, that represents most of a person's day.
 
 [01:16:59] Neil Slade:  
-Well, you're right. You're absolutely right. So you know, that's ultimately, you know, you get six billion, seven people doing this across the world. You get six people billion that are all clicked into reptile brain, and then it manifests itself as pollution, and it manifests itself as wars, and it manifests itself, I would say, as in bad weather, you know, and all kinds of things because it's just this negative, bleak, unproductive, uncreative energy. Okay, so the idea is now is to get people to start turning on more of that ninety percent dormancy, so maybe it's only eighty five percent dormant and eighty.
+Well, you're right. You're absolutely right. So you know, that's ultimately, you know, you get six billion, seven people doing this across the world. You get six people billion that are all clicked into reptile brain, and then it manifests itself as pollution, and it manifests itself as wars, and it manifests itself, I would say, as in bad weather, you know, and all kinds of things because it's just this negative, bleak, unproductive, uncreative energy. Okay, so the idea is now is to get people to start turning on more of that 90% dormancy, so maybe it's only 85% dormant and eighty.
 
 [01:17:46] Art Bell:  
 So see, I was right. Then Randi does cause wars, and lots of Randis out there altogether causing these negative things to happen.

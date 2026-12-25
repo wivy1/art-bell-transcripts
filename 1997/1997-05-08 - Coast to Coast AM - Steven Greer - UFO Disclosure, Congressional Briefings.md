@@ -185,7 +185,7 @@ I I don't know what to say. How do you document this? I mean, you are saying we 
 Multiple witnesses who have been there and who have worked on these systems who can be subpoenaed.
 
 [00:28:19] Art Bell:  
-All right, there was a nineteen eighty eight air show, and they flew what in front of people?
+All right, there was a 1988 air show, and they flew what in front of people?
 
 [00:28:25] Steven Greer:  
 Things that looked like a dome disc that came out and levitated and went and down and around and then back into its little place. And this was a secret air show. Oh yes, absolutely. And there were, it was a close hold group of people there, and I know the names of a few of the folks who were there because we have witnesses who were present when this happened. We also have a very good schematic sketch of both the external and internal design of this object.

@@ -938,7 +938,7 @@ Well, he said, why Bosnia, why Afghanistan, why Iraq, and why not Thailand, wher
 I agree. I agree.
 
 [01:01:01] Caller 4 (Michael):  
-Give me a minute here. This is rough. I we've got to nail the statistics down. We've got to do a program where you bring some. You can't have just one witness on this. We've got to nail these statistics down. Where does the 10 percent fall? Is it 10 percent of 268,000? Is it 10 percent of a lesser number? What is the number?
+Give me a minute here. This is rough. I we've got to nail the statistics down. We've got to do a program where you bring some. You can't have just one witness on this. We've got to nail these statistics down. Where does the 10% fall? Is it 10% of 268,000? Is it 10% of a lesser number? What is the number?
 
 [01:01:27] Art Bell:  
 Well, you know what? I wouldn't be so concerned with numbers are you? If it's one, it's too many. If it's one, it's too many, and we know it isn't. We know it's many, many, many, and the whole. I mean, what Dr. Bannon was saying was that in a case of that severity, the ends justify the means. The ends being the liquidation of people involved in that trafficking. And I must say that I was extremely conflicted, and I imagine many of you were out there, myself, about the whole thing. On the one hand, you don't ever really want to justify vigilante justice, but on the other hand, if anybody ever deserved such thing, and I'm not suggesting they do, then it would be a case of that sort. So whether it's one or many more than that, which of course we know it is, yeah, we've got to get to the bottom of it. We've got to get it stopped. You're on the air, West of the Rockies.
@@ -2901,7 +2901,7 @@ That most well maybe he would, but God then would put a brighter light, so you'd
 Yeah, but the God may have been killed by the Titans, like the mythology says, and all you're left with is Lucifer.
 
 [02:42:42] Art Bell:  
-Well, then 99.9 percent of us are dead meat because we're headed for the light. Traditionally, we all know you go to the light, right? But you have a caller like this, and darn it, you know, I'll be thinking about that now for weeks. You know his reasoning. He actually, he was pretty good. West of the Rockies, you're on the air. Hello.
+Well, then 99.9% of us are dead meat because we're headed for the light. Traditionally, we all know you go to the light, right? But you have a caller like this, and darn it, you know, I'll be thinking about that now for weeks. You know his reasoning. He actually, he was pretty good. West of the Rockies, you're on the air. Hello.
 
 [02:43:06] Caller 31 (Gary):  
 Yes, sir.

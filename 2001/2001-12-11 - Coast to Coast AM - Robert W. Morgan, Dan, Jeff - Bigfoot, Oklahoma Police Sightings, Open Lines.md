@@ -743,7 +743,7 @@ No, I have not. Have not.
 Did you report this?
 
 [01:18:11] Dan:  
-Yes, I did. I reported it with David Wilbanks on online, and he's at `SouthernBigfoot.com`, and that's where my stories, both of the stories that I just told you, are posted at. And we're we've since I've met with him in the last eight months. You know, we've been going back, and we've gotten we've casted two different size of prints, one which was fairly small.
+Yes, I did. I reported it with David Wilbanks on online, and he's at `southernbigfoot.com`, and that's where my stories, both of the stories that I just told you, are posted at. And we're we've since I've met with him in the last eight months. You know, we've been going back, and we've gotten we've casted two different size of prints, one which was fairly small.
 
 [01:18:35] Art Bell:  
 Oh, you have casted prints?
@@ -770,7 +770,7 @@ Listen, I'm going to… Robert, do you have any questions before I let Dan go?
 No, I was going to suggest that perhaps he and his friend, if they logged on to my website, there may be some information there that can help them. And it's at `trueseekers.org`.
 
 [01:19:57] Art Bell:  
-`Truthseekers.org`?
+`truthseekers.org`?
 
 [01:19:59] Robert W. Morgan:  
 T-R-U-E.
@@ -779,7 +779,7 @@ T-R-U-E.
 Trueseekers.
 
 [01:20:01] Robert W. Morgan:  
-`Trueseekers.org`. And go to the American Yeti Expedition section and see if I can be of some help to you. And then if you send me an email with your address, I will send you a copy of our audio cassette and then the new CDs that I'm coming out with, and see if that can help you.
+`trueseekers.org`. And go to the American Yeti Expedition section and see if I can be of some help to you. And then if you send me an email with your address, I will send you a copy of our audio cassette and then the new CDs that I'm coming out with, and see if that can help you.
 
 [01:20:19] Art Bell:  
 All right, tell me something, Dan. Would you have reported this if you had been alone?

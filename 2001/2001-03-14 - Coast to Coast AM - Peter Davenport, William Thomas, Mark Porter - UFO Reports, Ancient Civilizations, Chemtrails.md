@@ -1104,7 +1104,7 @@ Sure.
 Okay. Would blocking the transmission of sunlight? I mean, could that play into society's degradation, the school shootings? Has there been any kind of studies to that?
 
 [02:18:51] William Thomas:  
-I don't believe so. We're talking perhaps a one percent decrease, something that would not be noticeable to the humans physiologically.
+I don't believe so. We're talking perhaps a 1% decrease, something that would not be noticeable to the humans physiologically.
 
 [02:19:01] Caller 9 (Crazy Lou):  
 However, I am extremely concerned

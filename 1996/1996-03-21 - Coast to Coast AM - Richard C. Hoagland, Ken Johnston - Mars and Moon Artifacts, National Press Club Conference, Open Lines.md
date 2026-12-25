@@ -283,7 +283,7 @@ Which is crucial, and that's what I've been asking for from the start. Ken menti
 No, not at all. He is certainly just a private individual. He rents his own darkroom.
 
 [00:28:52] Richard C. Hoagland:  
-He represents the best and the brightest of ordinary folk who are properly motivated. Alex is a is a young man. He's going to school, going to university in up north of Seattle. He's married. He has a child, I believe. He attended one of my presentations at the at the University of Washington a couple, three years ago, and he saw this data for the first time. In fact, I think I did that right after Ohio State, and he was so taken with the photographs that he followed my recommendation. He called up NASA. He started ordering frames on a student's budget, and you remember I told you Art that they've now gone up eight hundred percent in price.
+He represents the best and the brightest of ordinary folk who are properly motivated. Alex is a is a young man. He's going to school, going to university in up north of Seattle. He's married. He has a child, I believe. He attended one of my presentations at the at the University of Washington a couple, three years ago, and he saw this data for the first time. In fact, I think I did that right after Ohio State, and he was so taken with the photographs that he followed my recommendation. He called up NASA. He started ordering frames on a student's budget, and you remember I told you Art that they've now gone up 800% in price.
 
 [00:29:31] Art Bell:  
 Yes, correct.

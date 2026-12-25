@@ -279,7 +279,7 @@ So I mean,
 You know that- you're right. I mean, it would have national security implications, and now I suddenly understand even the alien question or or the reptilian question aside, there would be national security reasons. Suddenly it dawned on me.
 
 [00:27:43] John Rhodes:  
-All the billions of dollars they had spent so far. Now they've just figured out that they've only done 50 percent of their job. So there had to be this large launch into being able to see who and what is underground at what depth and who they are. If, as I believe, there are other alien species coexisting here on this planet with us, they want to make sure not that these species are telling them where they are, but they want to be able to make sure of being able to verify themselves exactly who is where.
+All the billions of dollars they had spent so far. Now they've just figured out that they've only done 50% of their job. So there had to be this large launch into being able to see who and what is underground at what depth and who they are. If, as I believe, there are other alien species coexisting here on this planet with us, they want to make sure not that these species are telling them where they are, but they want to be able to make sure of being able to verify themselves exactly who is where.
 
 And also, when you start looking at the fact that in 1988 they they created a National Cave Resources Act, which prevents people from going into a cave.
 
@@ -453,10 +453,10 @@ Now again, here I am, my guest John Rhodes, the Human Reptilian Connection, and 
 Earthquake in the Sierra Nevada between Nevada and California of about 4.5. And before we continue with what we were doing, John, I want to ask you. This is just the latest in what has seemed like a worldwide swarm of earthquakes. I mean, it seems, John, they've been getting more frequent. Earthquakes are underground affairs. I just was-
 
 [00:42:12] John Rhodes:  
-That the low magnitude earthquakes between 1982 and 1993. Some of them, like I think it's from 2 to 3, 2 to 2.9, had increased over 8,000 percent frequency. So when you start looking at something laid out in a graphics form as as telling you how often these earthquakes are happening and how how much more they're happening every year, it tends to make one sit back and worry a little bit.
+That the low magnitude earthquakes between 1982 and 1993. Some of them, like I think it's from 2 to 3, 2 to 2.9, had increased over 8,000% frequency. So when you start looking at something laid out in a graphics form as as telling you how often these earthquakes are happening and how how much more they're happening every year, it tends to make one sit back and worry a little bit.
 
 [00:42:40] Art Bell:  
-Yes, that's what I've been doing, and and I've been doing, John, talk radio a long time now, and it is to the point now where I'm reporting one or two earthquakes a day most times. So you say there's an 8,000 percent?
+Yes, that's what I've been doing, and and I've been doing, John, talk radio a long time now, and it is to the point now where I'm reporting one or two earthquakes a day most times. So you say there's an 8,000%?
 
 [00:42:57] John Rhodes:  
 In some in some cases it is. The larger magnitude earthquakes have not increased in frequency. There's beginning to, but overall the lower magnitude earthquakes have over a ten year period or twelve year period. This shows that it's building up for massive energy release because it's got to snap somewhere along the line.

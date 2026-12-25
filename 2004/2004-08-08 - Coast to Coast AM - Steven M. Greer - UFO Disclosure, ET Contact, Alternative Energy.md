@@ -1468,7 +1468,7 @@ Good question. My opinion.
 How much do you think the church knows? How much do you think the church really knows? Do they have?
 
 [01:38:13] Steven M. Greer:  
-I think very few people. And remember, the Vatican is very much like the U.S. government. 99.9 percent of the people there don't know anything. You know, I often joke about this when I've dealt with people at the CIA. Most of those people couldn't find their ass in a well-lit room with the lights on. So, excuse my French.
+I think very few people. And remember, the Vatican is very much like the U.S. government. 99.9% of the people there don't know anything. You know, I often joke about this when I've dealt with people at the CIA. Most of those people couldn't find their ass in a well-lit room with the lights on. So, excuse my French.
 
 [01:38:28] Art Bell:  
 I didn't say that.

@@ -2278,7 +2278,7 @@ Well, yeah.
 Okay. So, so you'd only see the light going a little ways, and then it would be infinite, and you wouldn't see it.
 
 [03:13:11] Caller 34 (Mike):  
-Well, let's say you were at ninety-nine point nine nine percent of the speed of light.
+Well, let's say you were at 99.99% of the speed of light.
 
 [03:13:16] Art Bell:  
 That is what we're saying.

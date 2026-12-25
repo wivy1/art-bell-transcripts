@@ -1349,7 +1349,7 @@ As we begin to hone our own consciousness,
 That's right.
 
 [02:15:19] Russell Targ:  
-Then our intuition will give us those same answers instantaneously, and will not give you the 99 percent garbage you find on the internet. I really believe strongly that we can learn to develop our intuition and make better choices in our lives. Where intuition is a combination of all of our subconsciously stored data, plus what we derive non-locally.
+Then our intuition will give us those same answers instantaneously, and will not give you the 99% garbage you find on the internet. I really believe strongly that we can learn to develop our intuition and make better choices in our lives. Where intuition is a combination of all of our subconsciously stored data, plus what we derive non-locally.
 
 [02:15:46] Art Bell:  
 Yeah, but it might be interesting to see Google of the year 2100 or 2200. You know...

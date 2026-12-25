@@ -1438,7 +1438,7 @@ Yes, sir.
 I didn't get a chance to get through earlier. I just wanted to relate an experience I had at one time using a hallucinogen. Just during total concentration, I began to imagine molecules in the body, how they're circles and how they circle each other. And from that, I went out to a planetary scale. How this moon circles the sun, or the Earth, and the Earth circles the sun, and it went on and on. And I realized that, or I felt that circles were the key somehow to everything, the universe and everything. And I had that confirmed one time watching a program about bees and how bees, when they build their hives, they build them in well, they're hex shaped, but hex or just circles attached to each other.
 
 [02:25:07] Art Bell:  
-Did you know, sir, that let me see, let me do this. Did you know that about twenty-five? Excuse me, about ninety-five percent of all the honeybees in the world are gone.
+Did you know, sir, that let me see, let me do this. Did you know that about twenty-five? Excuse me, about 95% of all the honeybees in the world are gone.
 
 [02:25:19] Caller 12 (Aubrey):  
 I wasn't aware of that.

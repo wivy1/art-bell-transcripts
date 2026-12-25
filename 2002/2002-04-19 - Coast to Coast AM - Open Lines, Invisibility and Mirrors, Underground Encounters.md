@@ -1638,7 +1638,7 @@ So nice to know you're out there.
 Well, see, that's another thing. I suspect lots of people can do this. And you were talking about invisibility tonight.
 
 [01:47:54] Art Bell:  
-Well, I think have you ever seen these statistics on the amount of theft that is like terrible ten or twenty percent or something like that. I wonder how much of it is due to people like you.
+Well, I think have you ever seen these statistics on the amount of theft that is like terrible 10 or 20% or something like that. I wonder how much of it is due to people like you.
 
 [01:48:08] Caller 21:  
 And and I was wondering about that girl that called from Chicago.
@@ -2443,7 +2443,7 @@ I know like ten minutes, ten minutes straight of just standing and staring, and 
 I hear you. So, for what it's worth, it was a darkened room, but with some natural light getting.
 
 [02:35:33] Caller 28 (Jeremy):  
-Yeah, with some natural. It was like a five o'clock light coming from outside one window. It was kind of a dark bluish light. It was really, you know, it wasn't completely dark. I'd say maybe fifty percent dark.
+Yeah, with some natural. It was like a five o'clock light coming from outside one window. It was kind of a dark bluish light. It was really, you know, it wasn't completely dark. I'd say maybe 50% dark.
 
 [02:35:45] Art Bell:  
 Would you describe the experience as intriguing, desirable, frightening? What?

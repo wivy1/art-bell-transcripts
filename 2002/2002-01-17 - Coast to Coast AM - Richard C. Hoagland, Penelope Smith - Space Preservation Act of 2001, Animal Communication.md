@@ -519,7 +519,7 @@ Such terms include exotic weapon systems, such as electronic, psychotronic, chem
 Chemtrails.
 
 [00:35:20] Richard C. Hoagland:  
-Chemtrails. No, this guy is onto something. He's finally decided that something is rotten in Denmark. And as a representative of his constituency, he put the bill in. As I said, 6 percent usually get into law, so 94 percent don't make it. So obviously, the next step I would see is you have him on the show, and this audience, if they're interested and concerned, they ask him a bunch of questions, and then they provide evidence of support for this bill to his colleagues, and that's how you get the job done. We get a public discussion as to why we need this exotic, you know, weapon system. But I mean,
+Chemtrails. No, this guy is onto something. He's finally decided that something is rotten in Denmark. And as a representative of his constituency, he put the bill in. As I said, 6% usually get into law, so 94% don't make it. So obviously, the next step I would see is you have him on the show, and this audience, if they're interested and concerned, they ask him a bunch of questions, and then they provide evidence of support for this bill to his colleagues, and that's how you get the job done. We get a public discussion as to why we need this exotic, you know, weapon system. But I mean,
 
 [00:36:00] Art Bell:  
 Chemtrails. Chemtrails, for one thing, is a new phrase altogether, and I can think the military would sidestep that one, real easily. I mean, they would call what they have, oh, climate modification dust, you know, or something, milspec dust, whatever it is. They would call it something else. So to ban this without having agreement on what chemtrails are, is kind of a reach.

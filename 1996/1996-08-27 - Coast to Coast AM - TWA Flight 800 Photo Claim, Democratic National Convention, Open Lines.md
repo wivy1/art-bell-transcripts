@@ -142,7 +142,7 @@ But it's just like hunting, you know. If you go out and you see one deer in the 
 But law enforcement, you see, frequently requires. Now, now there were two things going on. One was pilots being a bit of entrepreneur and bringing back drugs, so they didn't have to bring back an empty airplane. I mean, there's good profit, so they do it. The other was that our DEA was had ongoing sting operations. 60 Minutes ran a big piece on that, and in the sting, they participated in undercover work. Part of that would involve allowing some shipments to get through, to get to the right people. Now, do I believe this was, as is suggested, some overall policy to hook the nation on drugs? No, I don't. Do I think there was dirty dealing going on? Yup, I do. Not a policy, but individual, and then some government-sponsored sting work that looked very much like government drug dealing. That's what I think happened. West of the Rockies, you're on the air. Hi.
 
 [00:34:48] Caller 4 (Pete):  
-Well, good evening, Art. This is Pete in lovely liberal Portland. Yes, sir. You know, I don't have my computer set up right for cruising the web. I don't have the right software or hardware, and the fifteen dollars a month for cruising. So, have you got the picture of the purported missile over on the Art Bell Nevada BBS?
+Well, good evening, Art. This is Pete in lovely liberal Portland. Yes, sir. You know, I don't have my computer set up right for cruising the web. I don't have the right software or hardware, and the $15 a month for cruising. So, have you got the picture of the purported missile over on the Art Bell Nevada BBS?
 
 [00:35:10] Art Bell:  
 No.
@@ -2258,16 +2258,16 @@ My my name is Jeff from California.
 Yes, sir.
 
 [02:45:36] Caller 41 (Jeff):  
-There was an AP story that went across the air on Monday, about Louis Farrakhan, and in a
+There was an AP story that went across the air on Monday, about Louis Farrakhan, and in-
 
 [02:45:42] Art Bell:  
-Billion dollars, right? Yes, a
+$1 billion, right?
 
 [02:45:43] Caller 41 (Jeff):  
-Billion dollars from Muammar Gaddafi,
+Yes, $1 billion from Muammar Gaddafi,
 
 [02:45:46] Art Bell:  
-And he wants to bring a billion dollars in.
+And he wants to bring $1 billion in.
 
 [02:45:48] Caller 41 (Jeff):  
 Yes, and I would like to allege that this is a payoff for TWA 800, and the Downing.
@@ -2291,7 +2291,7 @@ So.
 It was arranged for, but is it? It is interesting that it that it happens now that he asked permission from the government after the downing.
 
 [02:46:15] Art Bell:  
-Bring in the the billion dollars. Yeah.
+Bring in the the $1 billion. Yeah.
 
 [02:46:19] Caller 41 (Jeff):  
 So I don't.
@@ -2321,7 +2321,7 @@ Well, I would imagine people are looking into it.
 Yeah.
 
 [02:47:18] Art Bell:  
-I appreciate your call, sir. Thank you, and have a good morning. Billion dollars. Now Farrakhan could go a long way with a billion dollars. Was to organize the black people in America with a billion dollars. I wonder if they're going to let them bring it in. Wildcard line, you're on the air. Hi.
+I appreciate your call, sir. Thank you, and have a good morning. $1 billion. Now Farrakhan could go a long way with $1 billion. Wants to organize the black people in America with $1 billion. I wonder if they're going to let them bring it in. Wildcard line, you're on the air. Hi.
 
 [02:47:41] Caller 42:  
 Hey, is this Brent Denver?
@@ -2912,7 +2912,7 @@ All right. Well, I'm an enthusiast listener, and I got everybody here at work li
 All right. I thank you for the calls. Matter of fact, I'll tell you what I did. Probably shouldn't, but I will. It is possible when you're on a ship, which is out at sea, you know, away from land, to discern through the auspices of a scanner the ship's operating frequencies. The officers on the ship have one set of UHF radios, and the crew, which mans the lifeboats and the- so forth and so on, has a VHF group of frequencies that they use. And it is possible to discern these frequencies with a scanner and then program them into a handheld. And an individual, not that I would ever do anything like this, of course, an individual can have a great deal of fun talking to the officers and crew of a cruise ship. Again, emphasizing that I, of course, would never do anything like this. I'm just telling you what can be done. Wildcard line, you're on the air. Hello.
 
 [03:14:58] Caller 49:  
-Hello. Corporate welfare is five times a year more than helping the poor. It costs over 150 billion dollars a year, whereas helping the poor costs 30 billion or so.
+Hello. Corporate welfare is five times a year more than helping the poor. It costs over $150 billion a year, whereas helping the poor costs 30 billion or so.
 
 [03:15:15] Art Bell:  
 What is corporate welfare?
@@ -3020,7 +3020,7 @@ We can't. The '50s, there was a reasonable life for the middle class, except it-
 Now wait a minute. You're starting to jump all around here. What kind of economy do you want? I mean, what exactly do you want?
 
 [03:18:50] Caller 49:  
-I want a decent wage for the middle class, where they don't have both the husband and wife have to work, where they have less and less, where they have to run harder to stay in the same place, where the rich, where all we can see, where all the wealth is going, is going to the top few percent, five percent. That's just not right. They they not only take the money, but they take the jobs out of the country too.
+I want a decent wage for the middle class, where they don't have both the husband and wife have to work, where they have less and less, where they have to run harder to stay in the same place, where the rich, where all we can see, where all the wealth is going, is going to the top few percent, 5%. That's just not right. They they not only take the money, but they take the jobs out of the country too.
 
 [03:19:15] Art Bell:  
 What would you say to a company that's considering opening a plant, for example, in Mexico? Would you say no? You can't do that.

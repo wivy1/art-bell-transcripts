@@ -570,7 +570,7 @@ Exactly. Everyone in Escambia and Santa Rosa County, if it crosses over the peni
 And I don't even know why I believe that, but I believe that might happen, or it may turn north as they're suggesting. But right now, it sure does look like it's headed mostly west to me.
 
 [00:33:15] Caller 9:  
-That yeah, I don't like hearing that because, like I said, we don't even have a TV here because we still don't have power. We're part of the twenty-five or thirty percent of the county that has not regained its power.
+That yeah, I don't like hearing that because, like I said, we don't even have a TV here because we still don't have power. We're part of the 25 or 30% of the county that has not regained its power.
 
 [00:33:23] Art Bell:  
 Well, you obviously have telephone and you have radio because I can hear it going in the background.
@@ -900,7 +900,7 @@ It's fact, yeah. I'm saying that.
 Well, it sure is one I didn't know about. I didn't know we'd been knocked off our axis, and that would seem to be a big headline for someone to, you know, put across a newspaper: Earth knocked off axis.
 
 [01:01:06] Sean David Morton:  
-Well, when they printed it in most of the major newspapers, it was just one of those concepts that was too big for people to kind of handle. What the RAND Corporation found, and this is what I think you find the most interesting, is that when they built this huge and you know in the think tank right on in Santa Monica, you know, right off the 10 freeway there, they built this huge scale model of the planet that had the magnetic fields and magma and the whole thing. And what happened was is that when true north and magnetic north met, they actually found that their model of the Earth actually wobbled over on its side, approximately sixty percent of the time. The other forty percent of the time, the north-south magnetic poles flipped. In other words, the whole model didn't flip over, but the north-south magnetic poles actually flipped.
+Well, when they printed it in most of the major newspapers, it was just one of those concepts that was too big for people to kind of handle. What the RAND Corporation found, and this is what I think you find the most interesting, is that when they built this huge and you know in the think tank right on in Santa Monica, you know, right off the 10 freeway there, they built this huge scale model of the planet that had the magnetic fields and magma and the whole thing. And what happened was is that when true north and magnetic north met, they actually found that their model of the Earth actually wobbled over on its side, approximately 60% of the time. The other 40% of the time, the north-south magnetic poles flipped. In other words, the whole model didn't flip over, but the north-south magnetic poles actually flipped.
 
 [01:01:51] Art Bell:  
 Right.
@@ -1348,7 +1348,7 @@ Thirty,
 If you will, of about the billion Muslims worldwide.
 
 [01:47:39] Art Bell:  
-That's a gigantic number, thirty percent. Revolutions have been accomplished by far fewer than thirty percent of any group. All right, my guest is a very controversial man, a psychic, a remote viewer, Sean David Morton. I'm Art Bell.
+That's a gigantic number, 30%. Revolutions have been accomplished by far fewer than 30% of any group. All right, my guest is a very controversial man, a psychic, a remote viewer, Sean David Morton. I'm Art Bell.
 
 [01:49:10] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1584,7 +1584,7 @@ Okay, sure.
 You advertised your newsletter that goes back to '93. That's a lot of—that's a lot of record. Right. Now, if a dispassionate observer were to go through and pluck out the predictions you had made from '93 through now, what success rate would you show?
 
 [02:18:42] Sean David Morton:  
-Well, it's hard to do. It's not exactly one of those things that's been done. I mean, I would put it at, I mean, I would put it at at least eighty percent.
+Well, it's hard to do. It's not exactly one of those things that's been done. I mean, I would put it at, I mean, I would put it at at least 80%.
 
 [02:18:49] Art Bell:  
 That's very high.

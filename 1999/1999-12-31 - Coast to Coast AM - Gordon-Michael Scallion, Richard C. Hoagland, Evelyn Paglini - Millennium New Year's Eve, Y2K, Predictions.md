@@ -777,7 +777,7 @@ I would I would say that when I looked at it back two years ago, it was almost a
 Move on. Do you you assign odds to something like this? In other words, it does look like there are a lot of negative signs with regard to the next twenty-four months. How negative? What chance of passing through it unscathed? Fifty fifty, you think or what?
 
 [01:39:02] Gordon-Michael Scallion:  
-Oh, you know, I don't think anything is a hundred percent. You know, but I would have to say that in the next two years we're going to see, you know, things that will change the maps of the world, and I would have to say it's
+Oh, you know, I don't think anything is 100%. You know, but I would have to say that in the next two years we're going to see, you know, things that will change the maps of the world, and I would have to say it's
 
 [01:39:16] Art Bell:  
 Ninety percent. Ninety percent.

@@ -203,7 +203,7 @@ Only 3%. Yes, that's the Cannonsville Reservoir.
 That would mean you were seeing mud a lot in the bottom.
 
 [00:37:18] Bill Douglas (recording):  
-Oh, definitely, definitely. I think the lowest I'd ever heard it go down to in the past was approximately 17 percent. Typically, there'd be a couple feet of snow up in the Cascade Mountains, and that would come out, you know, in the spring rains of March and April and May. But right now, there's little to no snowpack in the mountains.
+Oh, definitely, definitely. I think the lowest I'd ever heard it go down to in the past was approximately 17%. Typically, there'd be a couple feet of snow up in the Cascade Mountains, and that would come out, you know, in the spring rains of March and April and May. But right now, there's little to no snowpack in the mountains.
 
 [00:37:47] Linda Moulton Howe (recording):  
 Now, what is the demand for water in the New York City area?

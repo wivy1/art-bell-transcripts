@@ -674,7 +674,7 @@ Well, you know, if it was only me, I would have to really kind of think about th
 That's right.
 
 [00:39:03] Richard C. Hoagland:  
-And the day they launched this mission, he sent that email to the manager at Lockheed Martin saying, "Go find the artifacts." Wink, wink, wink. So no, my certainty on that there is something waiting for us that is mind blowing, which of course is at the core of the film that I'm writing, is probably 99.99 percent.
+And the day they launched this mission, he sent that email to the manager at Lockheed Martin saying, "Go find the artifacts." Wink, wink, wink. So no, my certainty on that there is something waiting for us that is mind blowing, which of course is at the core of the film that I'm writing, is probably 99.99%.
 
 [00:39:24] Art Bell:  
 How's the film going?
@@ -2331,7 +2331,7 @@ Well, you're absolutely right.
 It would have before, though. We all of a sudden we're now El Al Airlines. You know, we're checking everybody for everything, and then here's another point, and this is like stupid, but a simple effect. You reach over to close your blinds. How many times you can grab the wrong cord?
 
 [02:26:24] Art Bell:  
-About fifty percent of the times.
+About 50% of the times.
 
 [02:26:27] Caller 23:  
 Yeah, well, okay, maybe 50%. No, wait, one more, last little point.

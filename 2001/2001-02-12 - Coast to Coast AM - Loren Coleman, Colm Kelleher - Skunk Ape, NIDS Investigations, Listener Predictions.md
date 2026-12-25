@@ -1664,7 +1664,7 @@ Yes.
 Well, there's the party in Alberta that wants it, and there's also right in the valley where I live. Stockwell Day-he's the leader of the opposition.
 
 [03:08:35] Art Bell:  
-Well, actually, by about a percentage of what sixty percent, it seems people there want it, right?
+Well, actually, by about a percentage of what 60%, it seems people there want it, right?
 
 [03:08:41] Caller 5:  
 Yeah. Well, I mean I'm for it. The party that's right in the valley where I live is called One Ten West, and it's accumulating huge numbers of people.

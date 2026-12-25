@@ -152,7 +152,7 @@ No, that's remembering a an image from the past, and it's as if there are three 
 Yes.
 
 [00:23:59] Courtney Brown:  
-About how the military spent. There's so much money for a hammer, so much money for a toilet seat or whatever. But I want to tell you that the military, the U.S. Army, the Defense Intelligence Agency, not the CIA, the DIA. Every branch of the government has its own spies. Even the IRS has its own spies. But the Defense Intelligence Agency, the DIA, the Pentagon invested over a couple decades only twenty million dollars at Stanford Research Institute. Now, now called SRI International. Twenty million dollars is pocket change as far as Pentagon is concerned. Sure. And for only twenty million dollars, they developed over a couple decades these protocols of remote viewing, and let me tell you that if you have no other reason for wanting these protocols around than this, listen here. What the scientists did at Stanford Research Institute, at SRI International, the most one of the the most prestigious defense scientific think tanks laboratories on the planet Earth.
+About how the military spent. There's so much money for a hammer, so much money for a toilet seat or whatever. But I want to tell you that the military, the U.S. Army, the Defense Intelligence Agency, not the CIA, the DIA. Every branch of the government has its own spies. Even the IRS has its own spies. But the Defense Intelligence Agency, the DIA, the Pentagon invested over a couple decades only $20 million at Stanford Research Institute. Now, now called SRI International. $20 million is pocket change as far as Pentagon is concerned. Sure. And for only $20 million, they developed over a couple decades these protocols of remote viewing, and let me tell you that if you have no other reason for wanting these protocols around than this, listen here. What the scientists did at Stanford Research Institute, at SRI International, the most one of the the most prestigious defense scientific think tanks laboratories on the planet Earth.
 
 What they did is give the world absolute positive proof, certifiable positive proof in laboratory conditions of the existence of the human soul. Because you see, remote viewing is not possible in the absence of a soul, because you see, you don't physically go to any of these places, but you can describe these things with extraordinarily accuracy across time, space, anywhere on the planet or beyond. Exact descriptions down to the most incredible details. And what you must understand is that the remote viewing itself, when you're doing that, we call that other side of ourselves that is human, the soul side, the subspace aspect, and that that is the component of yourself, the essential you that does not go away. That you're using when you're remote viewing, and it that component that is projecting onto the physical brain that foggier, fuzzier image. that you're using,
 
@@ -483,10 +483,10 @@ So you're saying repeatedly,
 Absolutely, 100% of the time. Bottom line,
 
 [01:16:08] Art Bell:  
-100 percent of the time.
+100% of the time.
 
 [01:16:10] Courtney Brown:  
-Well, what we're saying is the following: Like when you ride a bicycle, you fall down in the beginning. So you can you say, well, is that bicycle going to be stable 100 percent of the time? Well, in the beginning, you fall down. But you know, look at the Olympic bicyclists. You know, it's a very rare day on it's a very rare moon whenever they fall down off a bicycle, you know they're good at it. So the point is, when people do everything that we say that we have, that that we tell them to do, you know, it may be in the future that we'll find out that you know certain percentages of the targets don't work very well. But the reality is, when people become professional using this stuff, we don't, and they don't, and there's no gross mistakes being made in the procedures. We don't have a single case yet where people have completely gone off target.
+Well, what we're saying is the following: Like when you ride a bicycle, you fall down in the beginning. So you can you say, well, is that bicycle going to be stable 100% of the time? Well, in the beginning, you fall down. But you know, look at the Olympic bicyclists. You know, it's a very rare day on it's a very rare moon whenever they fall down off a bicycle, you know they're good at it. So the point is, when people do everything that we say that we have, that that we tell them to do, you know, it may be in the future that we'll find out that you know certain percentages of the targets don't work very well. But the reality is, when people become professional using this stuff, we don't, and they don't, and there's no gross mistakes being made in the procedures. We don't have a single case yet where people have completely gone off target.
 
 [01:16:57] Art Bell:  
 That's quite a claim.
@@ -507,7 +507,7 @@ Doctor? The same. Wait, Doctor. The same sort of thing that I'm going to ask you
 Right.
 
 [01:20:07] Art Bell:  
-I say, look, guys, how would you like to have the latest research, two or three years ahead of what you're doing going on in Tokyo right now, I can I can give it to you, I can give it to you, five hundred thousand dollars, a million dollars, whatever it is, I can give you this technology.
+I say, look, guys, how would you like to have the latest research, two or three years ahead of what you're doing going on in Tokyo right now, I can I can give it to you, I can give it to you, $500,000, $1 million, whatever it is, I can give you this technology.
 
 [01:20:26] Courtney Brown:  
 That's already going on. There is a a remote viewer, that a military remote viewer, Joe McMoneagle, who's out at the who can be, he often shows up in classes at the Monroe Institute, in Faber, Virginia. He's a natural psychic. He's not trained. He's a natural psychic, and he has an accuracy rate of about eighty percent. But he works for contracts for private companies all the time, and there are there are a significant number of patents out there where people hire him and some other remote viewers for technology transfer, for both from off from off planet and from the future, and patents are-you know-people are making money on patents with regard to this stuff. There's another professor, such as myself, and this is a full professor at a very prestigious, one of the most prestigious engineering universities colleges in the country. That is getting patent after patent after patent using a remote viewer, and he has actually tried to show some of his colleagues how they're getting the information. The colleagues just don't want to listen. They just say, "Just take your patents. I don't want to know how you get it." But you know, the point is that he, with the remote viewer, have found has as found an ET lab an ET library, believe it or not, a library, and their their works on the level of consciousness, and they're just tapping into it.
@@ -753,7 +753,7 @@ Well, they haven't gone after the homepage again for that particular for that gr
 Doctor, two fast questions, if I might. Sure. One, could ghosts or what we think of as ghosts actually be remote viewers?
 
 [01:42:28] Courtney Brown:  
-Actually, actually, that you could they could be misperceived as remote viewers. The point is that ghosts are just people without physical bodies, and you know a remote viewer, their the consciousness, the presence of the remote viewer, can be perceived by a very sensitive person. No, normally humans, ninety-nine percent of the time plus, are not aware that you're remote viewing them. No, that is not the same with ETs. Most ETs, like Greys and others, they know from the get-go that you're going. You're coming before you're even going there.
+Actually, actually, that you could they could be misperceived as remote viewers. The point is that ghosts are just people without physical bodies, and you know a remote viewer, their the consciousness, the presence of the remote viewer, can be perceived by a very sensitive person. No, normally humans, 99% of the time plus, are not aware that you're remote viewing them. No, that is not the same with ETs. Most ETs, like Greys and others, they know from the get-go that you're going. You're coming before you're even going there.
 
 [01:43:07] Art Bell:  
 All right, we're just about to get to the ETs, but before we do, one last question: that is, what would happen, Doctor, if during a remote viewing session you died?
@@ -1311,7 +1311,7 @@ Oh yes.
 Oh yes. Well, for all your counseling, I mean, right now on the planet, we can't even get, we can't even get along with ourselves, uh despite Rodney King's best uh, uh, pleadings, we can't get along with ourselves, so, Martians?!
 
 [02:38:44] Courtney Brown:  
-That's correct, but you know, we have -- uh, I'm an optimist with regard to us, we have a lot of growing to do, that's why we're here, remember this physical human experience, getting back to the very beginning of the show, is an education for us, and one of the things we need to learn is, sometimes growing a curve's fast, sometimes it's slow, but these next ten years on the fast track of growing, and as a species we are going to be going through some major changes with regard to our awareness of ourselves, who we are, our composite nature. Just the idea of remote viewing is changing everything. By the way, you know they did a survey, of scientists, a regular survey done by normal scientists uh about telepathy, and it's now passed the fifty percent mark. Fifty percent of all scientists now acknowledge that telepathy probably does exist. We're getting there.
+That's correct, but you know, we have -- uh, I'm an optimist with regard to us, we have a lot of growing to do, that's why we're here, remember this physical human experience, getting back to the very beginning of the show, is an education for us, and one of the things we need to learn is, sometimes growing a curve's fast, sometimes it's slow, but these next ten years on the fast track of growing, and as a species we are going to be going through some major changes with regard to our awareness of ourselves, who we are, our composite nature. Just the idea of remote viewing is changing everything. By the way, you know they did a survey, of scientists, a regular survey done by normal scientists uh about telepathy, and it's now passed the 50% mark. 50% of all scientists now acknowledge that telepathy probably does exist. We're getting there.
 
 [02:39:43] Art Bell:  
 I believe it, I don't doubt that at all. But here's a good question for you. If these Martians have been protective of their identity and their presence, then uh, forget about our government, they must be, they must be very upset with people like you.
@@ -1553,7 +1553,7 @@ But yeah,
 Thank you very much. So there is the answer, caller. All the information you need for contact is in the book, and the book is in any book, just about any bookstore.
 
 [03:13:57] Courtney Brown:  
-It's in all the bookstores. It's selling very very well, and I should also say that there eventually will be a paperback version, but that probably won't be till nineteen ninety seven.
+It's in all the bookstores. It's selling very very well, and I should also say that there eventually will be a paperback version, but that probably won't be till 1997.
 
 By the way, if a bookstore is sold out, just tell them to order it; they can get it quickly.
 

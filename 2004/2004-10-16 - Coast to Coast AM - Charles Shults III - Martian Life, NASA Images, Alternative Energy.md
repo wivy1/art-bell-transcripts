@@ -1366,7 +1366,7 @@ Okay, and then how much efficiency in getting it from space to the ground, or ho
 Even if you had a loss of 50%, you're still getting seven hundred watts of power on a continuous basis for each square meter.
 
 [02:16:24] Art Bell:  
-Is a fifty percent recovery within understandable limits.
+Is a 50% recovery within understandable limits.
 
 [02:16:31] Charles Shults III:  
 Absolutely, it is because we have quite efficient generators right now, and we have very good systems worked out for catching the microwaves and converting them back to electrical power. There are very few steps involved, and the less steps, the more efficiency you get.

@@ -757,7 +757,7 @@ Say, I'm Jeff from Rochester, New York. Yes, I really enjoyed your monologue thi
 Thank you.
 
 [00:45:51] Caller 11 (Jeff):  
-One of my biggest fears that I have regarding St. Petersburg, the city of Rochester, and this is a northern city, is comprised of 78 percent. I could be off by a couple digits of minority. Okay. My wife and I are stuck with this house that we have here in a really nice part of the city. And if something like that was to happen here in Rochester, you know, I don't know what we would do. You know.
+One of my biggest fears that I have regarding St. Petersburg, the city of Rochester, and this is a northern city, is comprised of 78%. I could be off by a couple digits of minority. Okay. My wife and I are stuck with this house that we have here in a really nice part of the city. And if something like that was to happen here in Rochester, you know, I don't know what we would do. You know.
 
 [00:46:25] Art Bell:  
 Well, the same thing other people have done, sir. I was in Las Vegas when the riots occurred there in Los Angeles over Rodney King, and then they occurred very much so in Las Vegas as well. And what you do is try to put the community back together again, and look for calmer, calmer heads.

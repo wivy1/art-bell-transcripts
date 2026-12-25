@@ -209,7 +209,7 @@ Mars in this model was always where it is, always alone, and the Sun in the begi
 Right.
 
 [00:06:33] Richard C. Hoagland:  
-How could you have liquid water on a planet at the same distance with the Sun that's thirty percent dimmer?
+How could you have liquid water on a planet at the same distance with the Sun that's 30% dimmer?
 
 [00:06:41] Art Bell:  
 Richard, in the article, the BBC article I read, they suggested that there's so much water there that under the earth at some point it might even be in a liquid state. So if you go down, then they go on to speculate that that could equal some form of life. Yes.
@@ -2456,7 +2456,7 @@ Oh, that's incredible!
 It is incredible. The whole thing is incredible.
 
 [02:03:59] James Cox:  
-And no, how much a helicopter produces? It takes ten pounds, about ten pounds per horsepower for a helicopter. So this thing is about five hundred percent increased performance over a helicopter.
+And no, how much a helicopter produces? It takes ten pounds, about ten pounds per horsepower for a helicopter. So this thing is about 500% increased performance over a helicopter.
 
 [02:04:14] Art Bell:  
 Over a helicopter, okay. That gives people some idea of what you're inferring now to the backpack if it were working today.
@@ -2633,7 +2633,7 @@ It was almost 50%. It weighed one hundred fifty pounds, so it was about seventy 
 Okay,
 
 [02:10:30] Caller 3:  
-Okay, okay, seventy pounds. Now, once you reduce the weight by a hundred percent, wouldn't it just take a matter of, say, a sneeze to move it in any direction you wanted?
+Okay, okay, seventy pounds. Now, once you reduce the weight by 100%, wouldn't it just take a matter of, say, a sneeze to move it in any direction you wanted?
 
 [02:10:45] James Cox:  
 Absolutely, you're absolutely correct. In fact, I built a two-unit system that did go to zero, and the thing was sliding off the bath scale. I mean, the scale was zero, and I couldn't keep it on the bath scale; kept sliding off. It was just floating on that scale, and it was so close.

@@ -812,28 +812,28 @@ Yes, it is.
 In other words, that's how the national debt is financed. We've got to start for many people from the beginning. There are a lot of people out there who don't know the difference between the deficit and the debt, and how the debt is financed. And I will have people call up on talk shows, and they will say that the whole debt is a mirage. We don't really owe anybody anything. Why don't we just declare it persona non grata and say it's now zero? Well, we really can't do that, can we?
 
 [01:27:30] Andrew Gause:  
-Well, that's right. Because what has happened is, over the years, the government of the United States has convinced we the people, through various maneuvers, to establish different trust funds. Now, there's some 170 different trust funds that we've established, as we the people, for various things from fixing our roads to building new airports to our Medicaid trust fund and our Social Security trust funds and our government employees' retirement funds, you have almost three trillion dollars of hard-earned money. I'm not talking about pie-in-the-sky money because each week, when you see those deductions come out of your paycheck, that's current money that you just earned, and it's remitted right into a big bucket, effectively because it's not segregated into the trust funds. What happens is the government takes all the money that comes into the trust fund every day, and they replace it with IOUs, Treasury bonds. So three trillion dollars of the national debt is owed to trust funds that are earmarked for various things. Now, if you look, for example, at the highway trust fund, first of all, the condition of our roads is deplorable.
+Well, that's right. Because what has happened is, over the years, the government of the United States has convinced we the people, through various maneuvers, to establish different trust funds. Now, there's some 170 different trust funds that we've established, as we the people, for various things from fixing our roads to building new airports to our Medicaid trust fund and our Social Security trust funds and our government employees' retirement funds, you have almost $3 trillion of hard-earned money. I'm not talking about pie-in-the-sky money because each week, when you see those deductions come out of your paycheck, that's current money that you just earned, and it's remitted right into a big bucket, effectively because it's not segregated into the trust funds. What happens is the government takes all the money that comes into the trust fund every day, and they replace it with IOUs, Treasury bonds. So $3 trillion of the national debt is owed to trust funds that are earmarked for various things. Now, if you look, for example, at the highway trust fund, first of all, the condition of our roads is deplorable.
 
 [01:28:36] Art Bell:  
 But yes, it is.
 
 [01:28:36] Andrew Gause:  
-There's 160 billion dollars sitting in the highway trust fund. Why can't we fix our roads? Because it's 160 billion dollars in IOUs in Treasury bonds, and until they mature, the money's just not there. So, although that's where those people that tell you that this whole national debt is a mirage, that's where they get it from.
+There's $160 billion sitting in the highway trust fund. Why can't we fix our roads? Because it's $160 billion in IOUs in Treasury bonds, and until they mature, the money's just not there. So, although that's where those people that tell you that this whole national debt is a mirage, that's where they get it from.
 
 [01:28:57] Art Bell:  
 All IOUs. Yeah, it's very interesting. All IOUs. Well, I've had it has been suggested there are people out on the fringe who say, look, why don't we mint a five or six dollar trillion dollar coin, and that will cancel the debt. That's silly, isn't it?
 
 [01:29:12] Andrew Gause:  
-Well, it is. It is silly. It's like the million pound banknote and in the Mark Twain story. You know, the fact of the matter is, however, that we do have a circulating money supply that is made up of five hundred billion dollars of notes, paper notes. Now that's the thing that we call money. So if you reach in your pocket and you read it, it says across the top of it, "Federal Reserve Note." Now we could issue five hundred billion dollars worth of United States notes to replace those Federal Reserve notes and save about forty-five billion dollars a year in interest. Now that's a prudent plan that can be taken without affecting any current spending programs. The only thing that
+Well, it is. It is silly. It's like the million pound banknote and in the Mark Twain story. You know, the fact of the matter is, however, that we do have a circulating money supply that is made up of $500 billion of notes, paper notes. Now that's the thing that we call money. So if you reach in your pocket and you read it, it says across the top of it, "Federal Reserve Note." Now we could issue $500 billion worth of United States notes to replace those Federal Reserve notes and save about $45 billion a year in interest. Now that's a prudent plan that can be taken without affecting any current spending programs. The only thing that
 
 [01:29:52] Art Bell:  
 That would circumvent the Fed, correct?
 
 [01:29:55] Andrew Gause:  
-Well, sure, for that portion. But you know, I'm reading in between the lines with the Fed here, and they, I've, they've actually made the following statement that we're not as concerned with the paper money supply as we are with the electronic money supply, and I can understand that because the paper money supply, like I said, it's only five hundred billion dollars, but the electronic money supply, Art, that's almost five trillion dollars. So as long as we leave them with the power to electronically create money, I think they probably wouldn't squeal too loud if we take the notes back.
+Well, sure, for that portion. But you know, I'm reading in between the lines with the Fed here, and they, I've, they've actually made the following statement that we're not as concerned with the paper money supply as we are with the electronic money supply, and I can understand that because the paper money supply, like I said, it's only $500 billion, but the electronic money supply, Art, that's almost $5 trillion. So as long as we leave them with the power to electronically create money, I think they probably wouldn't squeal too loud if we take the notes back.
 
 [01:30:27] Art Bell:  
-All right. While we're on that subject, I recall an interesting statement by John Major in England, and he said we are in extremely dangerous economic times that literally trillions or a trillion dollars or more could change hands electronically across the world, flashing across the world overnight.
+All right. While we're on that subject, I recall an interesting statement by John Major in England, and he said we are in extremely dangerous economic times that literally trillions or $1 trillion or more could change hands electronically across the world, flashing across the world overnight.
 
 [01:30:50] Andrew Gause:  
 That's right.
@@ -854,7 +854,7 @@ Yes, that's right. Well, this increase in the debt ceiling, okay?
 Yes.
 
 [01:31:51] Andrew Gause:  
-If it would have just been proposed straight and clean, an increase in the debt ceiling to five and a half trillion, I think that would have been enough to set the world on its ear. They would have just raised their eyebrow at that. So by going through these machinations, we're able to wind up in that location with a debt ceiling increase of half a trillion dollars, and no one is any more concerned. As a matter of fact, most people are breathing a sigh of relief that we're going to come to an agreement.
+If it would have just been proposed straight and clean, an increase in the debt ceiling to five and a half trillion, I think that would have been enough to set the world on its ear. They would have just raised their eyebrow at that. So by going through these machinations, we're able to wind up in that location with a debt ceiling increase of $500 billion, and no one is any more concerned. As a matter of fact, most people are breathing a sigh of relief that we're going to come to an agreement.
 
 [01:32:19] Art Bell:  
 Well, isn't it a pay me now or pay me later thing? In other words, yeah, sure, we're going to raise the debt ceiling, and that'll put it off a while longer, assuming people go out and buy the bonds.
@@ -866,7 +866,7 @@ Well, that's right.
 And so it'll put the whole thing off. But at some point, even a layman looking at the numbers knows that it's going to crash and burn.
 
 [01:32:38] Andrew Gause:  
-Well, it's inflationary, is what it is. What the Congress is saying to the people, what the people should understand, is that the Congress is saying we want to raise the debt ceiling to five and a half trillion dollars. Then we're going to print a half a trillion dollars worth of bonds, and then the Federal Reserve, if necessary, will create a half a trillion dollars in order to buy those bonds, so see, there's no shortage of money. There's no crowding out effect. There's actually an increase in the supply of money, and proportionately, you know, one man in a hundred can't figure it out. They can't diagnose what's going on. By increasing the money supply ten percent, you're going to decrease the value of the dollar by
+Well, it's inflationary, is what it is. What the Congress is saying to the people, what the people should understand, is that the Congress is saying we want to raise the debt ceiling to $5.5 trillion. Then we're going to print $500 billion worth of bonds, and then the Federal Reserve, if necessary, will create $500 billion in order to buy those bonds, so see, there's no shortage of money. There's no crowding out effect. There's actually an increase in the supply of money, and proportionately, you know, one man in a hundred can't figure it out. They can't diagnose what's going on. By increasing the money supply ten percent, you're going to decrease the value of the dollar by
 
 [01:33:18] Art Bell:  
 By that same amount.
@@ -1091,7 +1091,7 @@ That's right. It's options. Derivatives mean.
 Can you explain it?
 
 [01:49:22] Andrew Gause:  
-Yeah, I'll try to. A derivative is something that derives its value not from the item itself, but from the right to trade that item, so that if I said to you, Art, I'm going to give you the right to buy 100 ounces of gold from me in November for 425 dollars. Even if I don't have the 100 ounces of gold, even if you have no intention of buying it, we can gamble on the price of gold.
+Yeah, I'll try to. A derivative is something that derives its value not from the item itself, but from the right to trade that item, so that if I said to you, Art, I'm going to give you the right to buy 100 ounces of gold from me in November for $425. Even if I don't have the 100 ounces of gold, even if you have no intention of buying it, we can gamble on the price of gold.
 
 [01:49:48] Art Bell:  
 It's gambling on scenarios.
@@ -1112,7 +1112,7 @@ Pretty low, Andrew. True, I'm sure true. And so, boy, how did we get into this d
 Right, the Federal Reserve Bank's open market committee encourages the use of derivatives because they use them to shelter or to hide their financial maneuvers. In other words, so if the Federal Reserve Bank of New York decides that interest rates need to go down, and in order to make them go down, they should buy bonds, thereby driving down the price.
 
 [01:51:49] Andrew Gause:  
-They are driving up the price, driving down the yield. They sell or buy derivatives of bonds. They don't want to have to actually load up on bonds. They want to be able to sell options or contracts and affect the market. And the same is true with gold. So I really believe that this entire market developed this derivatives market as a way to allow the big boys to manipulate the markets so that the average guy cannot figure out what's going on. If you have a sharp rise in the price of gold, everyone panics. But if through the sale of derivatives, you're able here's an example. Let's assume everybody tomorrow panics and starts rushing out to buy gold. Normally, the price of gold would skyrocket, but if the Federal Reserve Open Market Committee can sell contracts on gold, thereby filling the demand, filling the supply, and causing the price to stay stable or at least not rise so quick, then they have the whole time that that derivative or that option runs to unwind their position. And instead of the price of gold shooting up a hundred bucks overnight, it goes up a hundred bucks over three months, and nobody figures out what's going on.
+They are driving up the price, driving down the yield. They sell or buy derivatives of bonds. They don't want to have to actually load up on bonds. They want to be able to sell options or contracts and affect the market. And the same is true with gold. So I really believe that this entire market developed this derivatives market as a way to allow the big boys to manipulate the markets so that the average guy cannot figure out what's going on. If you have a sharp rise in the price of gold, everyone panics. But if through the sale of derivatives, you're able here's an example. Let's assume everybody tomorrow panics and starts rushing out to buy gold. Normally, the price of gold would skyrocket, but if the Federal Reserve Open Market Committee can sell contracts on gold, thereby filling the demand, filling the supply, and causing the price to stay stable or at least not rise so quick, then they have the whole time that that derivative or that option runs to unwind their position. And instead of the price of gold shooting up 100 bucks overnight, it goes up 100 bucks over three months, and nobody figures out what's going on.
 
 [01:52:57] Art Bell:  
 So you know, I picture this guy. You've seen jugglers, right?
@@ -1160,7 +1160,7 @@ That's right. Everyone knows the golden rule.
 That's right.
 
 [01:55:22] Andrew Gause:  
-Whoever has the gold makes the rules. And in a system where there's financial chaos everywhere, and people are losing their shirts to stocks and bonds and other paper-type investments. Tangibles shine, and the person who has those tangibles will be able to swoop in and take advantage of bargains. I mean, I remember in 1980, entire houses trading hands for two thousand dollars in silver quarters or for a couple of twenty-dollar gold pieces. These are the types of trades that you'll be able to take advantage of if you've properly positioned yourself. Now, if you're like everybody else in stocks and bonds, you'll be trying to get out with what's left of your skin. So take a portion of your wealth and move it over to what the Constitution says is money, and that's gold or silver coins. I publish some booklets. Art, you know, I'll give them away to any of your listeners who use your name. Educate yourself. Find out what's going on out there, and then take action to protect yourself.
+Whoever has the gold makes the rules. And in a system where there's financial chaos everywhere, and people are losing their shirts to stocks and bonds and other paper-type investments. Tangibles shine, and the person who has those tangibles will be able to swoop in and take advantage of bargains. I mean, I remember in 1980, entire houses trading hands for $2,000 in silver quarters or for a couple of $20 gold pieces. These are the types of trades that you'll be able to take advantage of if you've properly positioned yourself. Now, if you're like everybody else in stocks and bonds, you'll be trying to get out with what's left of your skin. So take a portion of your wealth and move it over to what the Constitution says is money, and that's gold or silver coins. I publish some booklets. Art, you know, I'll give them away to any of your listeners who use your name. Educate yourself. Find out what's going on out there, and then take action to protect yourself.
 
 [01:56:19] Art Bell:  
 You've got a number people can call.
@@ -1181,7 +1181,7 @@ I want to know about the new money, and this is an area of your expertise.
 Sure, I wrote an article about it for the Newsmakers.
 
 [01:57:04] Art Bell:  
-What actually is going on? They printed the hundred dollar bills. We're all hearing
+What actually is going on? They printed the $100 bills. We're all hearing
 
 [01:57:08] Andrew Gause:  
 Right.
@@ -1208,7 +1208,7 @@ Yeah. I okay. I certainly can.
 I shouldn't have done that.
 
 [01:57:50] Art Bell:  
-Well, no, that's quite all right. That's what we're here for, and I don't mind you doing that. It's just that it's going to be distracting because it's going to be going on in the background all the time, and I'm not prepared to let you go. So we've got new hundred dollar bills now. Ostensibly, our government is telling us that they are printing these bills to foil the counterfeiters. And in fact, in the Bekaa Valley in Lebanon, it's my understanding that Iran and others are quickly printing up counterfeit U.S. dollars with what I heard were actual plates they got hold of somehow. What do you know about that?
+Well, no, that's quite all right. That's what we're here for, and I don't mind you doing that. It's just that it's going to be distracting because it's going to be going on in the background all the time, and I'm not prepared to let you go. So we've got new $100 bills now. Ostensibly, our government is telling us that they are printing these bills to foil the counterfeiters. And in fact, in the Bekaa Valley in Lebanon, it's my understanding that Iran and others are quickly printing up counterfeit U.S. dollars with what I heard were actual plates they got hold of somehow. What do you know about that?
 
 [01:58:31] Andrew Gause:  
 Well, actually, what happened was the East German secret service Stasi, back in the eighties, got the engravers to do the plates, and our own Bureau of Engraving and Printing sold the Shah of Iran a printing press.
@@ -1226,13 +1226,13 @@ What?
 Representative Jim McCollum revealed that to the people of the United States. I found it shocking. Not only did they sell him the press, but they sent technicians over there to align it and calibrate it. And then of course he fell out of power. The Ayatollah Khomeini came in, and the press fell into the wrong hands. And then of course the East Germans got the plates down there, and so now in the Bekaa Valley in Lebanon is a printing press that prints currency that the feds refer to as super notes because they cannot tell them apart from the authentic thing. So when the Federal Reserve Bank can't tell them apart, how on earth are you and I supposed to?
 
 [01:59:31] Art Bell:  
-Well, we can't. And you know, I hear rumors. I'm going to be traveling to Scandinavia and Russia in August, but I'm hearing rumors that in a lot of countries in Europe, they won't even take a one hundred dollar bill anymore. Is that true?
+Well, we can't. And you know, I hear rumors. I'm going to be traveling to Scandinavia and Russia in August, but I'm hearing rumors that in a lot of countries in Europe, they won't even take a $100 bill anymore. Is that true?
 
 [01:59:46] Andrew Gause:  
-That is correct. It's a very curious situation. You have Republic National Bank shipping over billions of dollars in planes out of New York in hundred dollar bills to Russia, where I understand there's over 220 billion dollars in hundred dollar bills circulating there alone, and then you have the other capitals of Europe being flooded with this counterfeit money from the Bekaa Valley. So you have so much in the way of hundred dollar bills circulating in Europe that I think that, well, they understand what's going to happen a lot better than we do. I think they're going to one day, very soon, outlaw or demonetize the old one hundred dollar bill in favor of this new one hundred dollar bill, and in doing so, they'll be able to capture like 300 billion dollars in money without ever firing a shot.
+That is correct. It's a very curious situation. You have Republic National Bank shipping over billions of dollars in planes out of New York in $100 bills to Russia, where I understand there's over $220 billion in $100 bills circulating there alone, and then you have the other capitals of Europe being flooded with this counterfeit money from the Bekaa Valley. So you have so much in the way of $100 bills circulating in Europe that I think that, well, they understand what's going to happen a lot better than we do. I think they're going to one day, very soon, outlaw or demonetize the old $100 bill in favor of this new $100 bill, and in doing so, they'll be able to capture like $300 billion in money without ever firing a shot.
 
 [02:00:39] Art Bell:  
-They are going to introduce these new hundred dollar bills without immediately taking the old ones out, aren't they?
+They are going to introduce these new $100 bills without immediately taking the old ones out, aren't they?
 
 [02:00:47] Andrew Gause:  
 That's correct. That's what I don't understand.
@@ -1256,13 +1256,13 @@ You know, you actually make me feel better because you don't seem to understand 
 Good morning, everybody. My guest is Andrew Gause. Not, he says, an economist, but a currency historian. He's been on 450 radio and television shows talking about the kind of stuff we're talking about this morning. Back now to Andrew Gause. The lines are jammed. My fax machine is going nuts. Everybody has questions. Here's one of them, dear Art. I have a theory for your guest. If the collapse of the American dollar should come, the true currency of the future would be weapons, drugs, information, and electronics-the days of paupers ransoming their gold to the nobility of the kingdom will be lost forever. And he, Steve, figures. Steve, he says at the end, I don't remember any gold in Mad Max.
 
 [02:03:18] Andrew Gause:  
-Yeah, we are a TV economy, that's for sure. I don't see anything even resembling Mad Max, folks. I, you know what I see, Art, you and me on a rocking chair porch twenty years from now, talking about how we would work all day for a hundred dollars, and our kids down on the ground laughing at us.
+Yeah, we are a TV economy, that's for sure. I don't see anything even resembling Mad Max, folks. I, you know what I see, Art, you and me on a rocking chair porch twenty years from now, talking about how we would work all day for $100, and our kids down on the ground laughing at us.
 
 [02:03:36] Art Bell:  
 Yeah, probably.
 
 [02:03:36] Andrew Gause:  
-Like they wouldn't even get up for a hundred dollars.
+Like they wouldn't even get up for $100.
 
 [02:03:40] Art Bell:  
 Well, they may be laughing, and it may turn out that way, or they may be chasing after us, old folks, and instead of the rocking chair, we'll be seeing how far and fast our feet can take us from a very angry generation ahead.
@@ -1346,7 +1346,7 @@ Yes, I'm calling from Vancouver, Washington.
 Yes, sir. Glad to have you. Yes, sir.
 
 [02:07:34] Caller 1:  
-You spoke earlier about the commodity market and the options market. What would be the worth in looking at that way? And let's say the gold is four hundred dollars an ounce, and you say you have an approximate net worth of four hundred thousand dollars, that you went into the commodity market, the options market, say a year or a year and a half out, and took a contract for a thousand ounces of gold or the equivalent in silver.
+You spoke earlier about the commodity market and the options market. What would be the worth in looking at that way? And let's say the gold is $400 an ounce, and you say you have an approximate net worth of $400,000, that you went into the commodity market, the options market, say a year or a year and a half out, and took a contract for a thousand ounces of gold or the equivalent in silver.
 
 [02:08:03] Andrew Gause:  
 Well, it's a great strategy. I don't. I mean, the problem again, the problem, my problem with the derivatives market is simply that it's an amplification of the problem. So when the boom comes or when the bust comes, it's amplified by the derivatives market. Now for the average guy to buy contracts into the future, the risky proposition. You might just as well lose all of your money as make any money. So I prefer the physical possession market. If you're going to buy gold, you buy it physical. You hold it in your hand. You store it yourself. You don't get any margin calls. The worst that can happen is if the gold price doesn't rise. At least you're holding an asset. If you buy an option to buy gold in the future and the price doesn't move, every bit of money that you put up in terms of premium is gone. So while it could amplify your returns, it could certainly amplify your losses. And that's the main reason I don't like derivatives for the average investor.
@@ -1421,7 +1421,7 @@ How you doing?
 Yeah, great show, Art. What are my risk on Krugs? I bought a lot of them, and I'm wondering, you know, if the government came down, they'd want them.
 
 [02:12:53] Andrew Gause:  
-Yeah, that's your primary risk on Krugerrands, Maple Leafs. Your primary risk there, there's two. One is IRS 6045B, which says basically, if you sell me Krugerrands, I have to have your Social Security number and I have to report it to the Treasury. The other one would be the Trading with the Enemy Act of 1917, as amended in 1934, which simply says that any time the President can outlaw the private ownership of gold bullion. In that case, Krugerrands, Maple Leafs, all of that falls under the auspices of gold bullion. So, I mean, I would urge you to trade your Krugerrands for old circulated twenty dollar gold pieces, or even low grade uncirculated twenty dollar gold pieces. The premium difference between the two. In other words, a Krugerrand is worth about four and a quarter right now, and a twenty dollar gold piece, when it's worth circulated conditions, worth about four seventy five. For that little bit of difference, you might as well go with the insurance. Right.
+Yeah, that's your primary risk on Krugerrands, Maple Leafs. Your primary risk there, there's two. One is IRS 6045B, which says basically, if you sell me Krugerrands, I have to have your Social Security number and I have to report it to the Treasury. The other one would be the Trading with the Enemy Act of 1917, as amended in 1934, which simply says that any time the President can outlaw the private ownership of gold bullion. In that case, Krugerrands, Maple Leafs, all of that falls under the auspices of gold bullion. So, I mean, I would urge you to trade your Krugerrands for old circulated $20 gold pieces, or even low grade uncirculated $20 gold pieces. The premium difference between the two. In other words, a Krugerrand is worth about four and a quarter right now, and a $20 gold piece, when it's worth circulated conditions, worth about four seventy five. For that little bit of difference, you might as well go with the insurance. Right.
 
 [02:13:49] Caller 3:  
 Can I ask another question?
@@ -1496,7 +1496,7 @@ No, no,
 Absolutely not. I mean, that's my opinion, Art. I could be wrong, but I just think that municipal bonds will suffer the same. You know, unlike stocks, bonds are all tied together with one rope. And the minute that the treasury bond yield falls, that's it. It's over. All of the other municipal bonds, corporate bonds, everything goes right along with it. Unlike the stock market, where one stock can completely collapse and the others can still continue, if there is any break in the long bond, it will drag municipal bonds, corporate bonds, just all brands of commercial paper right down the tubes with it. So I'm just not a municipal bond fan. I think anyone who buys a municipal bond at this level has to really have their head examined. You know, you're looking at 6% long rates. Thirty year money is 6%. What's inflation? 3 or 4%. You know, what's your real gain there? You're almost losing money to inflation. So I would really think carefully before I tied up my money for thirty years at 6%.
 
 [02:17:39] Art Bell:  
-Well, let's say you had forty or fifty thousand dollars cash.
+Well, let's say you had $40,000 or $50,000 cash.
 
 [02:17:46] Andrew Gause:  
 If it's in cash, you have a real problem. You really do, because what I suspect is that this currency changeover is really an attempt to flush out this underground economy. Many Americans have taken matters into their own hands. You know, the painter comes over the house, I'll paint your house for two thousand, but if you pay me in cash, I'll do it for fifteen hundred. And these people have decided to store all this cash. This money changeover, I think, will catch a great deal of that.
@@ -1613,7 +1613,7 @@ Sure.
 I have a friend that we argue about this all the time, and he says that if worst came to worst, you know, the United States government would just tell all their creditors to go take a hike. And my, what I'd like to know is what would actually happen, you know, if you allowed that as a possibility, what would be the next things that would happen?
 
 [02:26:17] Andrew Gause:  
-Okay, well the first thing that would happen is the Social Security trust fund would be broke because the number one item in Social Security trust funds are treasury bonds. So if the government defaults on its debt, then Social Security collapses immediately, not five years or seven years from now, but tomorrow, the next day. And then all the trust funds besides those, so all the civil service employee pensions are gone, all of the Federal Deposit Insurance Corporation insurance is gone, all of the every trust fund. Remember, 170 different ones with three trillion dollars in bonds, all of it United States debt. So three trillion would be wiped out of the money supply, and if the government defaulted on its debt, and this is a real technical point, if it defaulted on its debt, then technically that money is wiped out. And if you wipe three trillion out of the national money supply, a depression will ensue that will just rock the foundations of this nation.
+Okay, well the first thing that would happen is the Social Security trust fund would be broke because the number one item in Social Security trust funds are treasury bonds. So if the government defaults on its debt, then Social Security collapses immediately, not five years or seven years from now, but tomorrow, the next day. And then all the trust funds besides those, so all the civil service employee pensions are gone, all of the Federal Deposit Insurance Corporation insurance is gone, all of the every trust fund. Remember, 170 different ones with $3 trillion in bonds, all of it United States debt. So three trillion would be wiped out of the money supply, and if the government defaulted on its debt, and this is a real technical point, if it defaulted on its debt, then technically that money is wiped out. And if you wipe three trillion out of the national money supply, a depression will ensue that will just rock the foundations of this nation.
 
 [02:27:16] Caller 6 (Tim):  
 Wow, thanks a lot.
@@ -1781,10 +1781,10 @@ Hi, Art. This is Barb in Bellevue.
 Hello, Barb.
 
 [02:31:05] Caller 9 (Barb):  
-I want to confirm what I heard Andrew saying about the metals. When I look at the futures prices, can you believe that in two thousand and in December nineteen ninety nine, the gold and silver are costing more then than today? Now that is an indication of a real problem coming. What else would be?
+I want to confirm what I heard Andrew saying about the metals. When I look at the futures prices, can you believe that in two thousand and in December 1999, the gold and silver are costing more then than today? Now that is an indication of a real problem coming. What else would be?
 
 [02:31:26] Andrew Gause:  
-Exactly. Exactly. And those people, remember those people who are charged with marking those assets to the market. In other words, the guys who get to decide what they're going to sell an option for in November, December of nineteen ninety nine, they're operating with a full deck. You know, they know as much as anybody can, and that's a real good indicator, man. That's a good thing to point out.
+Exactly. Exactly. And those people, remember those people who are charged with marking those assets to the market. In other words, the guys who get to decide what they're going to sell an option for in November, December of 1999, they're operating with a full deck. You know, they know as much as anybody can, and that's a real good indicator, man. That's a good thing to point out.
 
 [02:31:46] Caller 9 (Barb):  
 And also, I see another thing. How come a year out from now, that the let's say in the corn, soybeans, that sort of thing, real commodities,

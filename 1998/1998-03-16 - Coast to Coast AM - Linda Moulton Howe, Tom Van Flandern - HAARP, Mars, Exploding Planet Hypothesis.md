@@ -404,7 +404,7 @@ Yes, well there are a lot of specific questions that arise. There is no one obje
 Very interesting. Now, would it be possible that something could collide with our Earth that would have the same rough effect on our atmosphere as whatever hit Mars had on that
 
 [01:04:03] Tom Van Flandern:  
-Lose 99 percent of your atmosphere would require a blast relatively close by. Earth is not so situated right now that that an explosion of anything except the sun itself could do that kind of damage here. So I think that we're not in danger of suffering the same fate that Mars did. But Mars was just a moon of this planet that blow up, and when your parent planet blows up, that's big trouble for the moon.
+Lose 99% of your atmosphere would require a blast relatively close by. Earth is not so situated right now that that an explosion of anything except the sun itself could do that kind of damage here. So I think that we're not in danger of suffering the same fate that Mars did. But Mars was just a moon of this planet that blow up, and when your parent planet blows up, that's big trouble for the moon.
 
 [01:04:37] Art Bell:  
 It is, but let us define big trouble. If we were hit by, say, an asteroid five miles wide made of very dense material, what would result be?
@@ -1443,7 +1443,7 @@ Right,
 and I want to know the truth. I am basically a conservative Christian, and from my point of view, I don't really think the existence of life elsewhere would preclude the existence of God. It doesn't really disturb me greatly.
 
 [02:47:31] Art Bell:  
-I would agree with you, and for me, it certainly would not. It would not preclude the existence of God. It would not disturb me. But I'm telling you, I'm telling you, just as I told Dr. Van Flandern, I get thousands of pieces of mail with a show this big. You can imagine, email, snail mail, faxes-you name it. Twenty percent of them, sir, think I'm the devil's toe jam. Devil's toe jam.
+I would agree with you, and for me, it certainly would not. It would not preclude the existence of God. It would not disturb me. But I'm telling you, I'm telling you, just as I told Dr. Van Flandern, I get thousands of pieces of mail with a show this big. You can imagine, email, snail mail, faxes-you name it. 20% of them, sir, think I'm the devil's toe jam. Devil's toe jam.
 
 [02:48:02] Caller 8 (Dale):  
 Just because you're after the truth wherever it leads.

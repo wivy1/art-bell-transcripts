@@ -1550,7 +1550,7 @@ Right. That was the problem I have with Doctor Greer because he talks about all 
 Well, he doesn't list them all on the website, and that's understandable.
 
 [02:47:36] Stephen Bassett:  
-The majority witnesses, probably 80 percent for a whole host of reasons, which are theirs and theirs alone, have no desire to be public on this at this time. They have approached people in the UFO field because obviously we listen to them, but they have no desire to go public. But and that's the way it is. I mean, that's just the way it is. And I'll tell you, I've heard enough. I've heard enough stories and seen enough that I cannot question their desire for that. I can't say, oh, you have nothing to worry about. Just come on forward. Just kind of cruise on out here. I'm not the one that's going to pay the consequences.
+The majority witnesses, probably 80% for a whole host of reasons, which are theirs and theirs alone, have no desire to be public on this at this time. They have approached people in the UFO field because obviously we listen to them, but they have no desire to go public. But and that's the way it is. I mean, that's just the way it is. And I'll tell you, I've heard enough. I've heard enough stories and seen enough that I cannot question their desire for that. I can't say, oh, you have nothing to worry about. Just come on forward. Just kind of cruise on out here. I'm not the one that's going to pay the consequences.
 
 [02:48:09] Caller 3 (Rick):  
 I understand that completely,

@@ -494,7 +494,7 @@ Yep.
 How? What percentage of the time is the reversal congruent with, in other words, contextually congruent with what is being said forward? What percentage of the time?
 
 [00:37:20] David John Oates:  
-It's at least 70%, and in actual fact, higher than that. The 70 to 80%. In the cases where it's not congruent, you will normally find that topic being discussed a few minutes later or a few minutes prior. So, if it's not contextual, right of those precise words, it's generally contextual throughout the whole conversation. Although there are occasions where they just come out of left field and totally throw me for a loop. You know, I have no idea what they're talking about. But at least 70 to 80 percent of the time,
+It's at least 70%, and in actual fact, higher than that. The 70 to 80%. In the cases where it's not congruent, you will normally find that topic being discussed a few minutes later or a few minutes prior. So, if it's not contextual, right of those precise words, it's generally contextual throughout the whole conversation. Although there are occasions where they just come out of left field and totally throw me for a loop. You know, I have no idea what they're talking about. But at least 70 to 80% of the time,
 
 [00:37:53] Art Bell:  
 All right. So 70 to 80% of the time, it is congruent, consistent with what's being said forward.
@@ -1052,7 +1052,7 @@ Okay, let's do it again. Oh, you weird! Let me say that. Oh, you weird! Let me s
 Nope. I'm having a hard time with that one.
 
 [01:18:21] David John Oates:  
-Huh? Interesting. Okay. Do the one more. Oh, you weird! Let me say that. Okay. All right. Well, there's only one reverse speech show I've done that you have me to help you hear, so. Right. So we'll just move on to the next one, and you know it's an interesting. And on that point, yeah, I don't claim to be a hundred percent correct with this. You know, I mean it. It's an acquired skill that that you learn as time goes on. I mean, I think my accuracy rate is fairly high. So do I. But you know, I mean, anyone who claims they're one hundred percent correct is needs to go and have a serious self-examination. This is an interesting reversal about Jesus himself.
+Huh? Interesting. Okay. Do the one more. Oh, you weird! Let me say that. Okay. All right. Well, there's only one reverse speech show I've done that you have me to help you hear, so. Right. So we'll just move on to the next one, and you know it's an interesting. And on that point, yeah, I don't claim to be a hundred percent correct with this. You know, I mean it. It's an acquired skill that that you learn as time goes on. I mean, I think my accuracy rate is fairly high. So do I. But you know, I mean, anyone who claims they're 100% correct is needs to go and have a serious self-examination. This is an interesting reversal about Jesus himself.
 
 [01:19:02] Harlot (recording):  
 Jesus said, every time I say that name, well, he said, the Father in heaven knows all.

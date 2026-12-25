@@ -308,13 +308,13 @@ That I have, along with many other things, have no answer for. And that's what I
 And lose a claw?
 
 [00:27:00] Roger Leir:  
-Yeah, how how did the slug get mummified to the state in which it was found? Now we just found out recently, and I haven't even published this yet. That slugs in the Bakersfield area are no longer than a half an inch. This this slug was almost three quarters of an inch in its mummified state. And when we look at the DNA again, follow the science. We got a ninety-seven percent match to a slug from New Zealand.
+Yeah, how how did the slug get mummified to the state in which it was found? Now we just found out recently, and I haven't even published this yet. That slugs in the Bakersfield area are no longer than a half an inch. This this slug was almost three quarters of an inch in its mummified state. And when we look at the DNA again, follow the science. We got a 97% match to a slug from New Zealand.
 
 [00:27:32] Art Bell:  
 New Zealand
 
 [00:27:33] Roger Leir:  
-And a ninety-four percent match to a sea slug. How did either one of those get into Gary?
+And a 94% match to a sea slug. How did either one of those get into Gary?
 
 [00:27:39] Art Bell:  
 Well, maybe whoever it was who had been conducting the abductions had a sense of humor, and you mentioned that it had recognized apparently the towel with the aluminum foil for the footprints. So maybe it just said to its little alien self, "Hey, let's have some fun. Let's drop one of these New Zealand slug claws."
@@ -422,7 +422,7 @@ Yeah, I think you hit the nail on the head, and it just goes back to what I said
 How many? This is just asking for a guess here, but how many people do you suppose are running around who are implanted, who a may not have the faintest idea themselves they've been implanted, and b nobody else knows as well. In other words, how many are out there that we don't know about versus the ones that have come and complained?
 
 [00:35:32] Roger Leir:  
-Well, let's look at the few figures that we have from the Roper poll, for example, in relation to the amount of abductees of two percent, and we're talking about quite a few million people if we multiply this on a worldwide basis. And it would seem to me that, in my experience, which is small and brief, that there's about fifteen percent that might be have objects in them for some reason, and this kind of goes along. Think about it. You know, what do we do with with our implanting? You know, lesser life forms.
+Well, let's look at the few figures that we have from the Roper poll, for example, in relation to the amount of abductees of 2%, and we're talking about quite a few million people if we multiply this on a worldwide basis. And it would seem to me that, in my experience, which is small and brief, that there's about 15% that might be have objects in them for some reason, and this kind of goes along. Think about it. You know, what do we do with with our implanting? You know, lesser life forms.
 
 [00:36:11] Art Bell:  
 Yes,

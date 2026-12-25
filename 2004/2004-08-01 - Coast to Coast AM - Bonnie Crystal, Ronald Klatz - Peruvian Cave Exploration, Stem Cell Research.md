@@ -1180,7 +1180,7 @@ And then wanted to become a human being, you'd have to implant it into a woman.
 Got that?
 
 [01:36:43] Ronald Klatz:  
-And that's what people who want to do human cloning, reproductive cloning, want to do, and there's a good argument against that, from in my opinion, from a bioethical point of view, whether we want to allow human clones. And most scientists, certainly better than 70 percent that I talk to, are against human cloning at this time for reproductive purposes.
+And that's what people who want to do human cloning, reproductive cloning, want to do, and there's a good argument against that, from in my opinion, from a bioethical point of view, whether we want to allow human clones. And most scientists, certainly better than 70% that I talk to, are against human cloning at this time for reproductive purposes.
 
 [01:37:08] Art Bell:  
 All right.

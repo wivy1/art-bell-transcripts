@@ -1691,7 +1691,7 @@ Richard, I'd like to let you know that probably as a result of the movie, the sh
 Well, it doesn't hurt for Time Magazine to say that it's an echo. You know, my book is an echo of what De Palma has put on the screen.
 
 [02:26:59] Art Bell:  
-Another sign that it's hot, Richard. You save only twenty percent, not thirty. Okay. So, gentlemen, we're about out of time here. Final words, either one of you. Tom,
+Another sign that it's hot, Richard. You save only 20%, not 30. Okay. So, gentlemen, we're about out of time here. Final words, either one of you. Tom,
 
 [02:27:15] Tom Van Flandern:  
 We need more pictures of Cydonia, Mars. The whole region is rich in anomalies and artificial-looking objects. We need to know what those are. So, fax Dan Goldin.

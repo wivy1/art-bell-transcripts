@@ -473,7 +473,7 @@ And they will not, you will not be able to operate on voice on anything but 160 
 Right.
 
 [00:30:19] Wayne Green:  
-Well, the amateur world responded by tens of thousands of hams saying, "I can't go down and take a new test. I've forgotten everything I knew, and that means I'm going to have to learn the code again." And so, tens of thousands of them put their equipment up for sale for 10¢ on the dollar. The result was that within one year, over eighty-five percent of the ham distributors in the country, the radio stores went out of business. We had when I started 73 magazine in 1960. I had over eight hundred and fifty amateur radio stores carrying it on their counters. This hit in 1963. By 1964, I was down to one hundred and twenty five stores left in the country.
+Well, the amateur world responded by tens of thousands of hams saying, "I can't go down and take a new test. I've forgotten everything I knew, and that means I'm going to have to learn the code again." And so, tens of thousands of them put their equipment up for sale for 10¢ on the dollar. The result was that within one year, over 85% of the ham distributors in the country, the radio stores went out of business. We had when I started 73 magazine in 1960. I had over eight hundred and fifty amateur radio stores carrying it on their counters. This hit in 1963. By 1964, I was down to one hundred and twenty five stores left in the country.
 
 [00:31:06] Art Bell:  
 Wow!

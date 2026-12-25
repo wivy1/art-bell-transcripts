@@ -999,7 +999,7 @@ You can not cases, not in the sense of a supernatural miracle, but we often refe
 
 There are, for example, the Greno's Doctor Peter Greno and Neil Greno in Massachusetts and in England have a process whereby they create sparks or arcs, explode water, so to speak, and get no no fancy palladium or anything in it, and they get excess energy. Okay, and they are even doing it now in air. They're making air arcs and doing that. And then we have the most amazing work of all, in my opinion, is that of Dr. Paulo and Alexandra Correa in Canada, who have literally motors and other technologies that are working off the ether. Yes, the ether, the thing that was said by contemporary twentieth century and now mainstream physicists say there is no ether.
 
-That they know everything. They've got all the laws of physics figured out. And yet, if you go to the Correa website, you know etherometry.com, you will find testimonial and explanation of the fact that ether can be tapped.
+That they know everything. They've got all the laws of physics figured out. And yet, if you go to the Correa website, you know aetherometry.com, you will find testimonial and explanation of the fact that ether can be tapped.
 
 [01:50:13] George Noory:  
 And you're not talking about the ether that they put us to sleep with.
@@ -1389,7 +1389,7 @@ And let me say this. First of all, Japan is working on it. They're not putting a
 
 And I'm sure the Chinese officials and the Chinese scientists, both in and not so in the cold fusion field, will be there listening. Let's talk about Israel. Israel has several scientists in various universities who do subscribe to our magazine, Infinite Energy. I don't know exactly what they're doing. Another very interesting Israel connection, I would say, is with ether energy. In other words, there was a time when Mr. Uri Soudak, who used to be the chief technology officer of Israel Aircraft Industries, he recommended to Israel Aircraft Industries that they further investigate the work of the Canadian group that I referred to earlier, Paulo and Alexander Correa.
 
-And if you read his letter of support on their website, Etherometry.com, that's A E T H E R O M E T R Y, you will see that he advised them to take it seriously. They didn't. They preferred, at the time, early '90s, I believe it was, to put their resources elsewhere. Of all countries that should have taken this very seriously, it wasn't a government policy issue. It was simply a bureaucratic mistake that they preferred to put their money in research in another area. And so, Mr. Soudak left Israel Aircraft Industries for that and other reasons. Now finds himself in the United States, and he is working with the Correas to see how this technology might go forward.
+And if you read his letter of support on their website, aetherometry.com, that's A E T H E R O M E T R Y, you will see that he advised them to take it seriously. They didn't. They preferred, at the time, early '90s, I believe it was, to put their resources elsewhere. Of all countries that should have taken this very seriously, it wasn't a government policy issue. It was simply a bureaucratic mistake that they preferred to put their money in research in another area. And so, Mr. Soudak left Israel Aircraft Industries for that and other reasons. Now finds himself in the United States, and he is working with the Correas to see how this technology might go forward.
 
 [02:37:58] Caller 20 (Mike):  
 But
@@ -1956,7 +1956,7 @@ Well, it turns out that the ether is the most significant part of the universe, 
 All right, and let's go through the universe with you talking as loudly as you can this time.
 
 [03:15:35] Eugene Mallove:  
-Yeah. We have just rediscovered the universe because the ether is the largest fraction, apparently, of the universe. Now, this is not to confuse it with what modern cosmologists are talking about, or shall I say, establishment cosmologists, who are saying that there's a special kind of dark matter that is either dark energy that's accelerating the universe, retarding the universe, or whatever. These are fantasies that they are have come up with. What I'm talking about are devices now and experiments described on the etherometry.com website that prove conclusively that there is an ether. Now, this ether is not a simple matter.
+Yeah. We have just rediscovered the universe because the ether is the largest fraction, apparently, of the universe. Now, this is not to confuse it with what modern cosmologists are talking about, or shall I say, establishment cosmologists, who are saying that there's a special kind of dark matter that is either dark energy that's accelerating the universe, retarding the universe, or whatever. These are fantasies that they are have come up with. What I'm talking about are devices now and experiments described on the aetherometry.com website that prove conclusively that there is an ether. Now, this ether is not a simple matter.
 
 It to get the full physics of it requires in-depth building up of a theoretical framework to describe it. Just as we have
 

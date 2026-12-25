@@ -1932,7 +1932,7 @@ And I still don't fully understand what prayer is. I just know it works, Dan. Me
 Yeah. Saved by the Light was first. How many are still available? How many are out of print? What's the deal now?
 
 [02:17:02] Dannion Brinkley:  
-Well, I mean, it's in paperback. It's in the top one percent of Amazon. It stays up there. People buy. You know, I've sold you know millions of books.
+Well, I mean, it's in paperback. It's in the top 1% of Amazon. It stays up there. People buy. You know, I've sold you know millions of books.
 
 [02:17:10] Art Bell:  
 Because what we what you heard tonight was just sort of a gloss over, even here on extended form radio, as compared to what's in the book. So can they still go get?
@@ -3151,7 +3151,7 @@ Right.
 There were a lot of them that had dates and they've seemed to point like some of this stuff was going to happen in the '90s and it never came. Is it timeline? Is it like a timeline blur or something there?
 
 [03:37:07] Dannion Brinkley:  
-Well, you know what? I keep sticking to the ones that didn't happen, which is probably you know when I look at it, it's like fifteen percent.
+Well, you know what? I keep sticking to the ones that didn't happen, which is probably you know when I look at it, it's like 15%.
 
 [03:37:16] Caller 23:  
 I'm not trying to nail you or anything.

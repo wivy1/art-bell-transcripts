@@ -1031,7 +1031,7 @@ That would be roughly about 10 to 12 inches today.
 10- to 12-inch area where time is either going faster or slowing down. Is it a cumulative process, Doctor? In other words, the longer something remains within this field, the longer the progression or regression in time?
 
 [00:49:04] David Anderson:  
-Absolutely, absolutely. Once we typically, what we do is once we establish the field and we place an object or test instrumentation inside of the field, and we adjust the time rate. That time rate, they say it's 50 percent of the rate at which time passes outside of the field.
+Absolutely, absolutely. Once we typically, what we do is once we establish the field and we place an object or test instrumentation inside of the field, and we adjust the time rate. That time rate, they say it's 50% of the rate at which time passes outside of the field.
 
 [00:49:21] Art Bell:  
 Holy smokes! Really?

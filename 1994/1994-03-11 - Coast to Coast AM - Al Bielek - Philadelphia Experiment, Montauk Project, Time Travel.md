@@ -1244,7 +1244,7 @@ But no one questioned his capability. No one at all. But it was a sort of profes
 Now we've got about three minutes before the break at the bottom of the hour. Go ahead.
 
 [01:33:04] Al Bielek:  
-Okay. With the continuing work on this, as we learned when we mentioned particularly about Tesla's name to von Neumann, he became very irate. But von Neumann himself became convinced in a short period of time that there was a potential for problems on the human element. He decided to up the power. First of all, it was a pulsed approach, ten percent duty cycle,
+Okay. With the continuing work on this, as we learned when we mentioned particularly about Tesla's name to von Neumann, he became very irate. But von Neumann himself became convinced in a short period of time that there was a potential for problems on the human element. He decided to up the power. First of all, it was a pulsed approach, 10% duty cycle,
 
 [01:33:30] Al Bielek:  
 And he decided to up the power. The transmitters, which RF transmitters, which had been half a megawatt output, he upped the boosters to two megawatts each.

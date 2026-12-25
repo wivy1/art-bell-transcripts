@@ -980,7 +980,7 @@ That's obviously a very good question, and there is you know, and obviously like
 Well, that's one. That's one good test. I mean, if you're doing this with students in the room, then do do you find that they begin hearing things that you miss because of a bias?
 
 [01:35:15] David John Oates:  
-That is true. And in point of fact, the reason why I did the face on Mars in front of the class, this particular section, because I found three or four reversals when I did it myself that were shocking to me, and I did it in front of class to get another opinion to find more. And in point of fact, we found about twenty more. And you know, it's impossible for one person to hear them all, quite frankly. Sure. I've been doing it for fourteen years, and I missed seventy percent of the most significant reversals on the NASA tape.
+That is true. And in point of fact, the reason why I did the face on Mars in front of the class, this particular section, because I found three or four reversals when I did it myself that were shocking to me, and I did it in front of class to get another opinion to find more. And in point of fact, we found about twenty more. And you know, it's impossible for one person to hear them all, quite frankly. Sure. I've been doing it for fourteen years, and I missed 70% of the most significant reversals on the NASA tape.
 
 [01:35:49] Art Bell:  
 All right. Well, please continue. Okay.
@@ -1433,7 +1433,7 @@ Yes, indeed.
 I believe in you all. Okay, there we go. And so you know, I mean, the reversals that getting are extremely congruent here.
 
 [02:15:47] Art Bell:  
-They are, and again, for those who are just beginning to listen, this is what proves reverse speech, and that is that what is said in reverse is congruent with what's being said forward. Whether it proves it to be true or a lie, it is the context is the same, and that's true in over ninety percent of all reversals that are found. Now, if you know a way around, this proving reverse speech to be a real thing, I want to hear about it.
+They are, and again, for those who are just beginning to listen, this is what proves reverse speech, and that is that what is said in reverse is congruent with what's being said forward. Whether it proves it to be true or a lie, it is the context is the same, and that's true in over 90% of all reversals that are found. Now, if you know a way around, this proving reverse speech to be a real thing, I want to hear about it.
 
 [02:16:22] David John Oates:  
 Oh, I'd like to. I'd like to hear about it too. You know, the odds are just astronot astronomical. You know, And if anything comes from this broadcast tonight, I'm hoping that people will see, yes, this really is real, and we can use this. We can actually use this to pierce the veil and find out what is really going on.

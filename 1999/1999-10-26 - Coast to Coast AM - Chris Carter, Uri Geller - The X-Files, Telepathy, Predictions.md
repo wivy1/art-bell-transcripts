@@ -1600,7 +1600,7 @@ Yeah.
 So the answer is yes to really all of it. I rather believe it to be true more than not. The old Occam's razor thing. I think it's the most likely explanation that life is very abundant everywhere, and so there's every reason to believe that we may be watched. Yeah. We have not yet really been contacted, but we're watched. I think we're watched.
 
 [02:07:57] Uri Geller:  
-Yeah. Well, Art, my answer is almost identical to yours. You know, it's hard to believe that all the sightings are true stories. But forget all the sightings. Let's concentrate on one percent. If one percent is real, then we are being visited.
+Yeah. Well, Art, my answer is almost identical to yours. You know, it's hard to believe that all the sightings are true stories. But forget all the sightings. Let's concentrate on 1%. If 1% is real, then we are being visited.
 
 [02:08:17] Art Bell:  
 Well, I'll give you a real one. Just before the program began, I got news from the UFO Reporting Center up in Seattle that two aircraft, large, heavy 747 type aircraft, in the southern tier of the U.S. have just reported seeing a gigantic, their word, gigantic triangle doing an immense speed. This was seen by two commercial aircraft crews at the same time. Uri.

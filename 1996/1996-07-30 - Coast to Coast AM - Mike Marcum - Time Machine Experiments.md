@@ -737,7 +737,7 @@ Well, lucky for me, I got like basically a real cheap generator. This guy more o
 They almost gave it. Somebody gave it to you.
 
 [00:25:53] Mike Marcum:  
-Well, almost. He sold it to me like for three hundred bucks.
+Well, almost. He sold it to me like for 300 bucks.
 
 [00:25:55] Art Bell:  
 So. How big a generator?

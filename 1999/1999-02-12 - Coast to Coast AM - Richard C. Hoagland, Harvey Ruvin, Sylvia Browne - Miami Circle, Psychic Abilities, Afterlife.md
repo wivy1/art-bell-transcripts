@@ -1626,7 +1626,7 @@ Oh man, let me tell you, Sylvia, we could-
 That then creates a massive depression because see, that's what fear does. See, fear and ignorance of things, and then you get a run on the banks.
 
 [02:34:27] Art Bell:  
-That's right. No, that's absolutely right, and they can cover all of about 2 percent of the cash requests that might be made if people wanted, even say, a quarter of their money out of the bank.
+That's right. No, that's absolutely right, and they can cover all of about 2% of the cash requests that might be made if people wanted, even say, a quarter of their money out of the bank.
 
 [02:34:36] Sylvia Browne:  
 Oh, sure.

@@ -682,13 +682,13 @@ Yes, it's even more mutatable and changeable than the influenza A virus. And inf
 In fact, some years they even miss it. It modifies itself. Everybody takes the shots, and it doesn't work.
 
 [00:56:59] Philip M. Tierno:  
-Correct. So much the same is so for a whole host of viruses. Yes, you get a change in the way it's transmitted, and germs are transmitted in four general ways. One is by contact, person to person. And in fact, there's an interesting statistic that goes with that. 80 percent of all infectious disease is transmitted by contact, by touch.
+Correct. So much the same is so for a whole host of viruses. Yes, you get a change in the way it's transmitted, and germs are transmitted in four general ways. One is by contact, person to person. And in fact, there's an interesting statistic that goes with that. 80% of all infectious disease is transmitted by contact, by touch.
 
 [00:57:27] Art Bell:  
 Wow.
 
 [00:57:28] Philip M. Tierno:  
-80 percent. So that's the primary way germs are spread. Secondly, you can get something called a common vehicle spread, in that let's say you get a foodstuff that is replete with some salmonella, and you ingest that at a picnic or at an affair, and you come down with gastroenteritis. That's another way germs spread. Of course, in the air, like tuberculosis, is a third way, and fourthly, by the wing-I call it an leg method-that is, mosquitoes and flies, you know, can provide germs.
+80%. So that's the primary way germs are spread. Secondly, you can get something called a common vehicle spread, in that let's say you get a foodstuff that is replete with some salmonella, and you ingest that at a picnic or at an affair, and you come down with gastroenteritis. That's another way germs spread. Of course, in the air, like tuberculosis, is a third way, and fourthly, by the wing-I call it an leg method-that is, mosquitoes and flies, you know, can provide germs.
 
 [00:58:07] Art Bell:  
 Like West Nile virus, right?

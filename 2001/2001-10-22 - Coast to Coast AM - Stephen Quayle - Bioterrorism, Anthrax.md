@@ -470,7 +470,7 @@ Next minute it's ten million.
 I know.
 
 [00:54:22] Stephen Quayle:  
-And what really troubles me is positioning this material around the country is you know in eight different locations. They can't respond fast enough. And Colonel Byron Weeks, who's probably the brightest man I know, dealing with I would call reality based issues as it relates to biological and chemical warfare. Chris Ruddy has been doing excellent write ups on him on `Newsmax.com`.
+And what really troubles me is positioning this material around the country is you know in eight different locations. They can't respond fast enough. And Colonel Byron Weeks, who's probably the brightest man I know, dealing with I would call reality based issues as it relates to biological and chemical warfare. Chris Ruddy has been doing excellent write ups on him on `newsmax.com`.
 
 [00:54:45] Art Bell:  
 Right?
@@ -788,7 +788,7 @@ I just it defies logic. You know, here's something that people need to know too.
 No.
 
 [01:30:28] Stephen Quayle:  
-Was exposed to what's called Crimean hemorrhagic fever. All Ebola, whether it's Ebola Marburg, those are all hemorrhagic fevers. But to my knowledge, better than 50 percent of those exposed villagers died. Now that was a showcase release. By showcase, I mean that was meant to send a message. Okay, to our intel community or to, in other words,
+Was exposed to what's called Crimean hemorrhagic fever. All Ebola, whether it's Ebola Marburg, those are all hemorrhagic fevers. But to my knowledge, better than 50% of those exposed villagers died. Now that was a showcase release. By showcase, I mean that was meant to send a message. Okay, to our intel community or to, in other words,
 
 [01:30:51] Art Bell:  
 No, I didn't hear about it. Now, right? You're telling me a hemorrhagic fever, an Ebola type fever.
@@ -806,7 +806,7 @@ Yes, I am.
 What is your reference?
 
 [01:31:28] Stephen Quayle:  
-`Newsmax.com` carried the story, and so the point that I'm trying to make is that this, you know, obviously someone like me who's watching this stuff like a hawk. When I saw that, I said, "Okay, somebody's sending a message. Who was it against?" When you can figure out who it's against, you can figure out who's sending the message. And again, you know, Doctor Weeks, and this is all on `Newsmax.com`. He's got Ebola. He's really concerned with the weaponized version of Ebola
+`Newsmax.com` carried the story, and so the point that I'm trying to make is that this, you know, obviously someone like me who's watching this stuff like a hawk. When I saw that, I said, "Okay, somebody's sending a message. Who was it against?" When you can figure out who it's against, you can figure out who's sending the message. And again, you know, Doctor Weeks, and this is all on `newsmax.com`. He's got Ebola. He's really concerned with the weaponized version of Ebola
 
 [01:31:58] Art Bell:  
 Because I thought, for example, in the various outbreaks in Africa, that a terrorist would be well served to go to Africa if they could get there and get a sample of blood. That's Ebola.
@@ -857,7 +857,7 @@ Since September 11th, I think you're going to find that there is a bigger exodus
 And by the way, that's one of the things that's happening. A unique anecdote. I talked to a real estate lady the other day, and I'm in Montana, and she basically said I was talking to a gentleman on the phone in New York as a World Trade Center was going up, and he was saying to her. He said, "Look, I'm overlooking this on the whatever 50th floor of another building." He says, "I'm out of here." What have you got? So the point is that I think you're identifying a trend. The next major biological incident or terrorist incident, are I think people are going to flee the cities because they got to realize that. And I know some people say, "Well, I've got my job," and I say, "Well, it may come down to your job or your life. What's more important?" And with the unemployment rising, maybe the issue of a job isn't going to be that much, you know, on the forefront much longer.
 
 [01:38:50] Art Bell:  
-Boy, you know something else? People can feel this happening. All of a sudden, people are not wanting to be alone. The marriage stats are going through the roof, and I guess people just feel like this is not a time to be alone, and I understand that. Listen, I'm also getting confirmation of what you said about the outbreak of Ebola in Afghanistan, Keith. If you'll check my Fast Blast, please. There are two references to articles at `Yahoo.com` confirming what Steve has said about Ebola in Afghanistan. Pick one of them and add a link up there for us, if you would, please. So that's a true story, Ebola in Afghanistan. That sounds really, really sounds like a message.
+Boy, you know something else? People can feel this happening. All of a sudden, people are not wanting to be alone. The marriage stats are going through the roof, and I guess people just feel like this is not a time to be alone, and I understand that. Listen, I'm also getting confirmation of what you said about the outbreak of Ebola in Afghanistan, Keith. If you'll check my Fast Blast, please. There are two references to articles at `yahoo.com` confirming what Steve has said about Ebola in Afghanistan. Pick one of them and add a link up there for us, if you would, please. So that's a true story, Ebola in Afghanistan. That sounds really, really sounds like a message.
 
 [01:39:35] Stephen Quayle:  
 Yeah, and it was before we were there, so it isn't something we've been doing. And you know, Art, I think this is really important. You know, you brought out on a show. Do you remember when you brought out presidential decision directive? I think it was 63, where the United States would sustain nuclear hits before retaliating.
@@ -950,7 +950,7 @@ Art. I got to tell you something. I think that it goes back to what their lady w
 No, no, no, no. I'm asking, what are they saying officially? I mean, such an action is obviously going to be considered to be provocative. I consider it quite provocative. So, what are they covering with? Why are they saying they're doing this?
 
 [01:49:53] Stephen Quayle:  
-Well, they basically are on record as stating, due to the potential threat for terrorism in the United States. That article, by the way, again is on `Newsmax.com`.
+Well, they basically are on record as stating, due to the potential threat for terrorism in the United States. That article, by the way, again is on `newsmax.com`.
 
 [01:50:04] Art Bell:  
 So they're actually saying that.
@@ -1064,7 +1064,7 @@ Talk radio 710 KCMO.
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:06:49] Art Bell:  
-It is. My guest is Steve Quayle, and let me read you a little bit of one of the references he made that we now have as a link under his name. You just go to my website `artbell.com` in case you don't believe this, and go to program tonight's guest info under the name Steve Quayle. Click on one of the two links to Yahoo or the `Newsmax.com`. Reading just a bit from that story, listen to this, folks. What has been described as the largest outbreak in history. This was written October 4th. The largest outbreak in history of lethal Ebola is killing Pakistanis in a city that borders on Afghanistan, raising the possibility that the epidemic is the work of Osama bin Laden. The disease, which causes victims to bleed to death with blood oozing out of every bodily orifice, is rampaging through the Pakistani city of Quetta. According to Britain's Daily Telegraph, at least 75 people have been felled by the outbreak. Eight victims died as of this writing. All the victims were either recent arrivals from Afghanistan or lived close to the frontier between that nation and Pakistan. According to Daily Telegraph correspondent Tim Butcher, there is evidence that the outbreak started in Afghanistan, which harbors terrorist chieftain Bin Laden, known to be seeking biological weapons for use against America and the West. It sure does sound unlikely that that would have just occurred, doesn't it? And it really, the whole thing sounds more like a message to me than anything else. I wonder if it was received. All right. On that note, in a moment, we'll get back to Steve and your calls.
+It is. My guest is Steve Quayle, and let me read you a little bit of one of the references he made that we now have as a link under his name. You just go to my website `artbell.com` in case you don't believe this, and go to program tonight's guest info under the name Steve Quayle. Click on one of the two links to Yahoo or the `newsmax.com`. Reading just a bit from that story, listen to this, folks. What has been described as the largest outbreak in history. This was written October 4th. The largest outbreak in history of lethal Ebola is killing Pakistanis in a city that borders on Afghanistan, raising the possibility that the epidemic is the work of Osama bin Laden. The disease, which causes victims to bleed to death with blood oozing out of every bodily orifice, is rampaging through the Pakistani city of Quetta. According to Britain's Daily Telegraph, at least 75 people have been felled by the outbreak. Eight victims died as of this writing. All the victims were either recent arrivals from Afghanistan or lived close to the frontier between that nation and Pakistan. According to Daily Telegraph correspondent Tim Butcher, there is evidence that the outbreak started in Afghanistan, which harbors terrorist chieftain Bin Laden, known to be seeking biological weapons for use against America and the West. It sure does sound unlikely that that would have just occurred, doesn't it? And it really, the whole thing sounds more like a message to me than anything else. I wonder if it was received. All right. On that note, in a moment, we'll get back to Steve and your calls.
 
 [02:08:46] Unknown Speaker 2 (recording):  
 KCMO.
@@ -1442,7 +1442,7 @@ Yeah. But do you think that you know these sick people like that could actually 
 Well, you could consider that something awful in candy, and I'm sure this Halloween is not going to be a big candy year. You could even consider the fact that Afghanistan is a drug producing nation. Is that not correct, Steve?
 
 [02:38:05] Stephen Quayle:  
-70 percent of the world's heroin comes from Afghanistan.
+70% of the world's heroin comes from Afghanistan.
 
 [02:38:08] Art Bell:  
 Yeah. And heroin is frequently snorted as well as injected. Correct?

@@ -1106,9 +1106,9 @@ There is not a higher power in the sense of being more powerful than that which 
 
 That's the power of God when it's focused and utilized in a collective way, and there are ways to do that. Not the least of which is prayer. By the way, let me say, having said that, 95% of what the world's organized religions teach us is, in fact, extremely valuable, very wise, insightful, and wonderful stuff. And that's why the world clings to so much of it so avidly, because we see that is, we can tell that it is, we inherently know that.
 
-You know what? This is good stuff. I'm talking here about five percent of the teachings, five percent of the belief systems that cause us to be dysfunctional with each other. And not the least of that five percent is the part of it that says our way is the only way, and we know all there is to know on this subject. There is nothing new to be added to wisdom on this subject. Just get it. We're the right ones, and we know how to get back to where we all came from.
+You know what? This is good stuff. I'm talking here about 5% of the teachings, 5% of the belief systems that cause us to be dysfunctional with each other. And not the least of that 5% is the part of it that says our way is the only way, and we know all there is to know on this subject. There is nothing new to be added to wisdom on this subject. Just get it. We're the right ones, and we know how to get back to where we all came from.
 
-And that five percent is what is killing the whole game and causing culture wars all over this planet. You know, it's a matter of history that most of the wars fought on this planet, not all of them, but most of them, have been fought over religious differences.
+And that 5% is what is killing the whole game and causing culture wars all over this planet. You know, it's a matter of history that most of the wars fought on this planet, not all of them, but most of them, have been fought over religious differences.
 
 [02:49:14] George Noory:  
 Absolutely, there's no question about that.

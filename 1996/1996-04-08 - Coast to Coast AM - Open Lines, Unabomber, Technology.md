@@ -1076,7 +1076,7 @@ As we would say in Tampa, we think he's full of cacatarlo.
 I don't want to.
 
 [01:26:22] Caller 13 (Mike):  
-Speaking of Mr. Ray Santilli, wasn't he involved with a particular diary in the nineteen seventies involving Hitler?
+Speaking of Mr. Ray Santilli, wasn't he involved with a particular diary in the 1970s involving Hitler?
 
 [01:26:30] Art Bell:  
 I don't know. He might have been. I know that that he has researched

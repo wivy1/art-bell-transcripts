@@ -1809,7 +1809,7 @@ Yes. Next week.
 Yes.
 
 [02:35:12] Caller 6 (Carl):  
-Because you know you talk about an alien invasion. I think it should be alien invasion of the billionaires. We have a hundred billionaires in the world today, and between those hundred people, they own more, they control more of the wealth than the bottom forty percent of the.
+Because you know you talk about an alien invasion. I think it should be alien invasion of the billionaires. We have a hundred billionaires in the world today, and between those hundred people, they own more, they control more of the wealth than the bottom 40% of the.
 
 [02:35:28] Art Bell:  
 I'm well aware of the WTO meeting, and if I can get a good guest on it, and I'm working on it, we'll have them on the air.

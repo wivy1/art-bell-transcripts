@@ -938,7 +938,7 @@ Oh, really?
 Yes.
 
 [01:20:18] Art Bell:  
-So you can even wind it all into that. All right. Let me only qualify Bill Cooper in the following way. I followed him for years. I've never had him as a guest, and aside from an early disagreement that I had with him, I have found that through the years, Richard, he has talked about more and more and more things, and has, in each case, almost reflected back to this these nineteen seventies briefings that he supposedly had, which become the source for so much stuff that nobody could remember all of it. Yep. That's the problem I've had with Mister Cooper,
+So you can even wind it all into that. All right. Let me only qualify Bill Cooper in the following way. I followed him for years. I've never had him as a guest, and aside from an early disagreement that I had with him, I have found that through the years, Richard, he has talked about more and more and more things, and has, in each case, almost reflected back to this these 1970s briefings that he supposedly had, which become the source for so much stuff that nobody could remember all of it. Yep. That's the problem I've had with Mister Cooper,
 
 [01:20:58] Richard C. Hoagland:  
 And the problem with people like Bill is that the more conspiracy you pile, and more conspiracy without any tangible mechanism of testing. Remember, the cornerstone of what I and my colleagues are trying to do is to provide information that can be tested.

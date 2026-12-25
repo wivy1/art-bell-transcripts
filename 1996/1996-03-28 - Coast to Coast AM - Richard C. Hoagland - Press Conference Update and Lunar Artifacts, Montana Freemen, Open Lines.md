@@ -136,7 +136,7 @@ Which is why we're calling this now the Enterprise Mission. You know, we don't d
 I had a number of reports of it, so I.
 
 [00:10:50] Richard C. Hoagland:  
-Okay, I've not heard it. Anyway, what NPR did tonight is to basically bite the bullet, and they said forthrightly that they had gotten a lot of mail, hundreds of letters, if not thousands, and that 99 percent of it was very negative and hostile, and told them basically they had been bad boys and girls, that they had not done a job on covering our press event, that was up to the standard that they expected from NPR and All Things Considered, and then to cap it, and I've got to give them credit, all right? They actually played a tape from a listener somewhere in the Midwest who said that his local paper, you know, just a two-bit local rag, had done a very fair and objective report in contrast to NPR's slipshod, demeaning effort at humor. And then they apparently, to have the last word, had the comedian come on, and he called up Buzz Aldrin, the second man on the moon,
+Okay, I've not heard it. Anyway, what NPR did tonight is to basically bite the bullet, and they said forthrightly that they had gotten a lot of mail, hundreds of letters, if not thousands, and that 99% of it was very negative and hostile, and told them basically they had been bad boys and girls, that they had not done a job on covering our press event, that was up to the standard that they expected from NPR and All Things Considered, and then to cap it, and I've got to give them credit, all right? They actually played a tape from a listener somewhere in the Midwest who said that his local paper, you know, just a two-bit local rag, had done a very fair and objective report in contrast to NPR's slipshod, demeaning effort at humor. And then they apparently, to have the last word, had the comedian come on, and he called up Buzz Aldrin, the second man on the moon,
 
 [00:11:54] Art Bell:  
 Yes,
@@ -2347,7 +2347,7 @@ I just bought a receiver. It's a great big radio. It's got an antenna tuner on i
 All right. Do you? But
 
 [02:40:42] Caller 22:  
-It says it was made in nineteen forty-seven.
+It says it was made in 1947.
 
 [02:40:44] Art Bell:  
 Forty-seven, really?

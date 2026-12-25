@@ -47,7 +47,7 @@ Would happen for you and I, lay people, you know, X-raying would be the the thin
 Well, has any of the congressional discussion on this project, HAARP, discussed the impact of these strong electromagnetic focused beams bounced back or whatever on biological systems?
 
 [00:04:17] Clare Zickuhr:  
-I have not found anything in the congressional stuff anywhere. We can barely get any of our elected legislators here to admit they know anything about it. Yet I'm somewhere in the neighborhood of 80 to 90 percent certain that Ted Stevens is getting some military monies for Alaska through this, and that's that may be as much as he knows. I'm not sure.
+I have not found anything in the congressional stuff anywhere. We can barely get any of our elected legislators here to admit they know anything about it. Yet I'm somewhere in the neighborhood of 80 to 90% certain that Ted Stevens is getting some military monies for Alaska through this, and that's that may be as much as he knows. I'm not sure.
 
 [00:04:47] Linda Moulton Howe:  
 But in the last 12 months or so, you have not gotten any kind of straightforward, articulated explanation for what HAARP's whole agenda is.

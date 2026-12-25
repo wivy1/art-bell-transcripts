@@ -1010,7 +1010,7 @@ Or they can cost as little. I mean-
 All right, your big seven-thousand-square-foot shelter. How much have you sunk into that?
 
 [01:31:46] Philip Hoag:  
-Well, that particular shelter, you know, is pretty luxurious. You know, that costs about six thousand dollars a head.
+Well, that particular shelter, you know, is pretty luxurious. You know, that costs about $6,000 a head.
 
 [01:31:54] Art Bell:  
 Wow.
@@ -1980,7 +1980,7 @@ Well, let me put it this way, sir. If you and I were going to make an exchange, 
 Huh.
 
 [02:20:07] Art Bell:  
-Okay. You had food, guns, and all the basics, and I wanted something. And I I gave you a hundred-dollar bill, you'd laugh in my face.
+Okay. You had food, guns, and all the basics, and I wanted something. And I I gave you a $100 bill, you'd laugh in my face.
 
 [02:20:17] Caller 21:  
 Right, but I probably would do the same thing with gold too, because what can I do with it? I mean, I could eat, and I can hunt with my weapons and my food.

@@ -1034,7 +1034,7 @@ Oh, I saw that.
 Because the context sucks.
 
 [01:16:15] Art Bell:  
-Big story on nurses on CNN earlier today. Forty percent of them are having terrible stress problems and
+Big story on nurses on CNN earlier today. 40% of them are having terrible stress problems and
 
 [01:16:22] Patch Adams:  
 Yeah, and most of them are over forty. What does that say? We. And yet they're dying to work for us. A day doesn't go by I don't get letters saying, "I'll do anything. What can I do? I'm a surgeon. I'm a nurse. What can I do?"

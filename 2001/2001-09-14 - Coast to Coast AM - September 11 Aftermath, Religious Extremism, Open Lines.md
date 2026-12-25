@@ -416,7 +416,7 @@ Yeah, I mean, we remember what happened to Anwar Sadat when he made a peace trea
 Yeah. Good night, Charlie Brown.
 
 [00:26:24] Caller 8:  
-Yeah, and something that occurred to me is that you know, thanks to some unwise policies, we now import sixty percent of our oil. And unlike the Gulf, this isn't going to be about oil or a land grab. It's going to be us going after these fundamentalists, and I'm just wondering, you know, that this might possibly cause a backlash, and what happens if the Middle Eastern countries unite and just cut off the oil.
+Yeah, and something that occurred to me is that you know, thanks to some unwise policies, we now import 60% of our oil. And unlike the Gulf, this isn't going to be about oil or a land grab. It's going to be us going after these fundamentalists, and I'm just wondering, you know, that this might possibly cause a backlash, and what happens if the Middle Eastern countries unite and just cut off the oil.
 
 [00:27:01] Art Bell:  
 Well, we know what'll happen. We went through that once before. You remember?

@@ -851,7 +851,7 @@ I would say percentage wise about 10%.
 Ten percent.
 
 [01:18:03] Edward A. Dames:  
-Ten percent. They've gone off to do things, and they've changed the names, and we've controlled remote viewing. In the case of one student who failed my military course, that wasn't even a graduate. Then we have scientific remote viewing, and God knows what else. And more power to the students if they use these techniques to for their own benefit to see if and to research for research reasons. But to try to attempt to to promulgate their results using these very loose protocols as being equivalent to what they learned in a professional development development courses is just not right.
+10%. They've gone off to do things, and they've changed the names, and we've controlled remote viewing. In the case of one student who failed my military course, that wasn't even a graduate. Then we have scientific remote viewing, and God knows what else. And more power to the students if they use these techniques to for their own benefit to see if and to research for research reasons. But to try to attempt to to promulgate their results using these very loose protocols as being equivalent to what they learned in a professional development development courses is just not right.
 
 [01:18:46] Art Bell:  
 All right, Wildcard Line, you're on the air with Major Ed Dames. Hi. Hi. Hi. Where are you, sir?

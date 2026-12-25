@@ -2036,7 +2036,7 @@ Hundred. If you were to call up particular law enforcement agencies and you had 
 So you just do that for to keep the edge.
 
 [01:57:04] Gabriel:  
-Yes. When you spar somebody or you do some sort of point sparring or BS like that, that's kitty's play. That's not real. That's a sheltered environment. Combat is in a sheltered situation. It's balls out, one hundred percent, and the likelihood of you dying is very good. Now, do you want to give yourself a false reality and say that no, I don't need that. I can do it. I can go into the real deal, one hundred percent, all the time, and come out. Or do you think it would be a more intelligent, prudent choice to test yourself in conditions that you can somewhat control. You're not in a foreign country, or not. Sometimes maybe you are.
+Yes. When you spar somebody or you do some sort of point sparring or BS like that, that's kitty's play. That's not real. That's a sheltered environment. Combat is in a sheltered situation. It's balls out, 100%, and the likelihood of you dying is very good. Now, do you want to give yourself a false reality and say that no, I don't need that. I can do it. I can go into the real deal, 100%, all the time, and come out. Or do you think it would be a more intelligent, prudent choice to test yourself in conditions that you can somewhat control. You're not in a foreign country, or not. Sometimes maybe you are.
 
 [01:57:54] Art Bell:  
 Yeah, I guess that makes sense. What about failed operations? Have you had any failed operations?
@@ -3056,7 +3056,7 @@ Well, you can if you're a sniper trained.
 No, listen, you are.
 
 [02:47:28] Caller 7 (Derek):  
-Let's address the ten mile an hour wind issue, which is very basic, and you're you talk you specifically mentioned that you enjoyed doping the wind, that you enjoyed working with the wind at thousand yard shots. I'm cutting that by sixty percent. I'm trying to give you an opportunity. Why don't you actually trained in this discipline? Because I am.
+Let's address the ten mile an hour wind issue, which is very basic, and you're you talk you specifically mentioned that you enjoyed doping the wind, that you enjoyed working with the wind at thousand yard shots. I'm cutting that by 60%. I'm trying to give you an opportunity. Why don't you actually trained in this discipline? Because I am.
 
 [02:47:49] Gabriel:  
 Slow down, please.

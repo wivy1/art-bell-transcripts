@@ -1478,7 +1478,7 @@ Right. Right. Right. Exactly.
 Now, I don't believe this is a worry myself. Okay. The reason I don't think that's a worry because we already share something like 98 percent of our DNA with other mammals. But the closer we get to the primates, the closer it is. The closer we are to the great apes, the closer we are to the chimps.
 
 [02:00:39] Art Bell:  
-Yeah, but if we decide to suddenly share, say, 99 percent, oh boy, what a big I mean, two percent makes a lot of difference right now. So one percent seems to me half of that make a lot of difference, and you could end up with a whole new.
+Yeah, but if we decide to suddenly share, say, 99%, oh boy, what a big I mean, 2% makes a lot of difference right now. So 1% seems to me half of that make a lot of difference, and you could end up with a whole new.
 
 [02:00:53] Ronald Munson:  
 It could be, it could be. But think of what we're talking about now. What we're talking about are small modifications. But the pig case is a very interesting case because you know, despite the fact that there's been a lot of talk about transgenic animals, pigs in particular, this really hasn't worked. People have worked very hard to get transplantable organs out of pigs by tinkering with the genetic code of the pig, and it has not worked. And Lisa is right. There are dangers there, but they're not the dangers I think that she's worried about blurring about the species boundary. The dangers are more real than that because pigs have got viruses that are intertwined in their DNA.

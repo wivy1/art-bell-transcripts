@@ -716,7 +716,7 @@ And I think I've got an example. Is years ago when I was in high school, my mom 
 No, I do understand. Phil, into what category would you put that?
 
 [01:20:33] Phil Cousineau:  
-Love synchronicity. I was quite surprised at the proliferation of animal stories as they came to me by mail through the fax machine, by email, and so on over the last few years. Probably twenty percent of the stories that have come my way and are in my book have to do with animals. So I thought about this for quite a while, and then I remembered something. Again, my old mentor Joe Campbell said that throughout human history, animals have been used as messengers in stories. The messenger, the animal appears, a sly fox, a band of deer. Deers are enormously important in mythology all around the world.
+Love synchronicity. I was quite surprised at the proliferation of animal stories as they came to me by mail through the fax machine, by email, and so on over the last few years. Probably 20% of the stories that have come my way and are in my book have to do with animals. So I thought about this for quite a while, and then I remembered something. Again, my old mentor Joe Campbell said that throughout human history, animals have been used as messengers in stories. The messenger, the animal appears, a sly fox, a band of deer. Deers are enormously important in mythology all around the world.
 
 [01:21:14] Art Bell:  
 Just one important question, caller.

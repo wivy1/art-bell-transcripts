@@ -828,7 +828,7 @@ Yeah. You have to. It's kind of like we're living in a paradigm that's been fed 
 All right, from Florida Today. Now let me read you this: Associated Press. Astronomers have detected a small galaxy, 12.3 billion light years from Earth, the most distant object ever seen, and say they're on the brink of seeing things even farther away and closer to the Big Bang, beginning of the universe. Quoting an astronomer from the University of Hawaii, "We've already got some candidate objects that are even farther away. We are looking now about 94 percent of the distance back to the Big Bang."
 
 [01:19:41] Paul LaViolette:  
-Let's see, 94 percent. Let's say 95 percent. So that's 20 to one. So if the universe was what 10 billion or so, maybe a little more, talking about 600,000-year-old galaxy. This is what I was talking about. How is it that you get such a fully developed galaxy in such a short time with a Big Bang theory? Now, with a continuous creation theory, where you don't put a wall on time, because that's what the Big Bang theory is doing. It's kind of like with Big Bang, we're still in the Aristotelian crystalline sphere. You're familiar with that concept?
+Let's see, 94%. Let's say 95%. So that's 20 to one. So if the universe was what 10 billion or so, maybe a little more, talking about 600,000-year-old galaxy. This is what I was talking about. How is it that you get such a fully developed galaxy in such a short time with a Big Bang theory? Now, with a continuous creation theory, where you don't put a wall on time, because that's what the Big Bang theory is doing. It's kind of like with Big Bang, we're still in the Aristotelian crystalline sphere. You're familiar with that concept?
 
 [01:20:21] Art Bell:  
 No, I'm not.

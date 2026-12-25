@@ -644,7 +644,7 @@ No, I don't think so. And I said, in fact, let me tell you something. All right.
 Yes.
 
 [00:35:54] Art Bell:  
-We had a 2,400 percent. You know, we're always displaced for ball games.
+We had a 2,400%. You know, we're always displaced for ball games.
 
 [00:36:03] Caller 8 (Marty):  
 Oh, I didn't know that.
@@ -674,7 +674,7 @@ Yeah.
 Well, and I realize I'm in the minority, but I just couldn't believe.
 
 [00:36:38] Art Bell:  
-Well, to soothe you, a 2,400 percent increase is almost unheard of in the broadcast industry. I mean, it's unbelievable.
+Well, to soothe you, a 2,400% increase is almost unheard of in the broadcast industry. I mean, it's unbelievable.
 
 [00:36:49] Caller 8 (Marty):  
 It is, and you deserve every bit of it, my friend.

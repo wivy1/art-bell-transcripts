@@ -684,7 +684,7 @@ It only takes 2% to create a revolution anywhere, anytime.
 I know.
 
 [01:03:30] Richard C. Hoagland:  
-So all we need is two percent of that 10 percent who are going to follow what we're going to recommend that we do this morning. Dan Goldin and Bill Clinton and the House and the Senate and the and the presidential candidates, particularly, who are vying for our votes and our attention a year from now as to who's going to lead this country in the new millennium. Well, believe me, if we can't have honest data coming from space about what's really out there, if we have been snookered and seduced and bought and paid for behind our back because we didn't really want to know who was taking from the till, then we deserve what's going to happen. But I happen to believe we're made of sterner stuff. I happen to believe that you're right. People would like to do something; they just don't know what to do.
+So all we need is 2% of that 10% who are going to follow what we're going to recommend that we do this morning. Dan Goldin and Bill Clinton and the House and the Senate and the and the presidential candidates, particularly, who are vying for our votes and our attention a year from now as to who's going to lead this country in the new millennium. Well, believe me, if we can't have honest data coming from space about what's really out there, if we have been snookered and seduced and bought and paid for behind our back because we didn't really want to know who was taking from the till, then we deserve what's going to happen. But I happen to believe we're made of sterner stuff. I happen to believe that you're right. People would like to do something; they just don't know what to do.
 
 [01:04:15] Art Bell:  
 That's right.

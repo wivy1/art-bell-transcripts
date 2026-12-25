@@ -907,7 +907,7 @@ All right. It is duly registered. You're number 59.
 And I hope you have a great new year.
 
 [00:37:06] Art Bell:  
-Well, it's about an hour and six minutes away or so. Thank you very much. I hope it's a good year too. However, if one peruses the predictions made, we have one good one here about the USA basketball team winning the gold. But you know they're very Spartan. In we've taken what 59 predictions now, and I can tell you that at least 90 percent of them are pretty negative, actually. West of the Rockies, you are on the air. Hello.
+Well, it's about an hour and six minutes away or so. Thank you very much. I hope it's a good year too. However, if one peruses the predictions made, we have one good one here about the USA basketball team winning the gold. But you know they're very Spartan. In we've taken what 59 predictions now, and I can tell you that at least 90% of them are pretty negative, actually. West of the Rockies, you are on the air. Hello.
 
 [00:37:36] Caller 14:  
 Yes, hello.
@@ -1432,7 +1432,7 @@ That's okay.
 Because I mean, if there wasn't, then I'd be saying what everybody else is saying and feeling what they're feeling, but I'm not.
 
 [00:59:47] Art Bell:  
-Well, then take into consideration the fact that they seem to be, in other words, at least like 90 percent of the people are definitely on the negative side. Why do you think that is?
+Well, then take into consideration the fact that they seem to be, in other words, at least like 90% of the people are definitely on the negative side. Why do you think that is?
 
 [01:00:00] Caller 22 (Michael):  
 Why do I think that is? Well, again, I don't want to ruffle any feathers or anything, but I think to put it bluntly, I think 9/11 served its purpose.

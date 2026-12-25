@@ -575,7 +575,7 @@ Yeah, and that's kind of what I've used for my website.
 I see. Now, now it is worth asking you, Crunchman, Captain Crunch, how a person who is now without a home, and that's a long story we began to tell, has a website.
 
 [00:42:50] John Draper:  
-Oh well, I've been on the well ever since the well started back in nineteen eighty two, eighty three, or eighty four, somewhere in that general area.
+Oh well, I've been on the well ever since the well started back in 1982, '83, or '84, somewhere in that general area.
 
 [00:42:59] Art Bell:  
 So you jumped right on the computer bandwagon.
@@ -3991,10 +3991,10 @@ Pretty good stuff.
 Excellent, excellent. I'm going to go back up there and read the Esquire article right now.
 
 [02:39:30] Art Bell:  
-All right. Well, listen. Thank you for the call, Captain. With the end of the hour, I'll tell you, I got one more hour of show. If you don't have anything to do, I'll keep. What
+All right. Well, listen. Thank you for the call, Captain. With the end of the hour, I'll tell you, I got one more hour of show. If you don't have anything to do, I'll keep-
 
 [02:39:37] John Draper:  
-Time is it now?
+What time is it now?
 
 [02:39:38] Art Bell:  
 It's three o'clock almost.
@@ -4012,19 +4012,25 @@ Can do it, Captain.
 Stay right there.
 
 [02:40:02] Unknown Speaker 13:  
-To purchase all five hours of tonight's interview with Hacker Captain Crunch, all without commercial interruptions, dial 1-800-917-4278 and ask for tape number nine seven zero two zero six cost is thirty three dollars and fifty cents. That number is 1-800-917-4278. And now back to the best of Art Bell.
+To purchase all five hours of tonight's interview with Hacker Captain Crunch, all without commercial interruptions, dial 1-800-917-4278 and ask for tape number nine seven zero two zero six C. The cost is $33.50. That number is 1-800-917-4278. And now back to the best of Art Bell.
 
 [02:40:42] Art Bell:  
-Now back to Captain Crunch. Captain, are you there? Yep. All right. I've got a fax here from. It says, " Good morning, Art. I work as a telephone operator doing the graveyard shift at the Grand. Well, a hotel in San Francisco. I'm not going to give the name. I can always tell," she says, " when a PBX hacker is calling in to access a hotel line. Most common way is they pose as a Pac Bell or AT and T employee, and they say they're having a problem calling his or her office, and will call our hotel and ask to be connected to an operator with a telephone company. Oh, I see what they're doing now. I see what they're doing. So is that is that a new a new way to hack to get free calls? Apparently so. Oh,
+Now back to Captain Crunch. Captain, are you there?
+
+[02:40:45] John Draper:  
+Yep.
+
+[02:40:46] Art Bell:  
+All right. I've got a fax here from. It says, " Good morning, Art. I work as a telephone operator doing the graveyard shift at the Grand. Well, a hotel in San Francisco. I'm not going to give the name. I can always tell," she says, " when a PBX hacker is calling in to access a hotel line. Most common way is they pose as a Pac Bell or AT and T employee, and they say they're having a problem calling his or her office, and will call our hotel and ask to be connected to an operator with a telephone company. Oh, I see what they're doing now. I see what they're doing. So is that is that a new a new way to hack to get free calls? Apparently so. Oh,
 
 [02:41:37] John Draper:  
 I've known quite some time that ever since they did the 10 xxx codes, so it's like 10288 for AT&T. You know, the A dial before the number.
 
 [02:41:47] Art Bell:  
-Yes. A
+Yes.
 
 [02:41:49] John Draper:  
-Lot of the hotel PBXs were programmed to ignore those, and turns out that a lot of hackers would would go to a hotel phone and do one oh xx seven, and dial out on the hotel phone. It would know it wouldn't know how to handle it, so it just put the call through.
+A lot of the hotel PBXs were programmed to ignore those, and turns out that a lot of hackers would would go to a hotel phone and do one oh xx seven, and dial out on the hotel phone. It would know it wouldn't know how to handle it, so it just put the call through.
 
 [02:42:07] Art Bell:  
 So in other words, that that guy whose hotel manager was going crazy probably was correct. That's how they did it.

@@ -257,7 +257,7 @@ That's right.
 I think that's insane. I think that the problem is that look at how many thousands of deaths are created by alcoholism in America, and for them to say, " Well, let's just give people drugs now and go full blast with that. What they're saying is, so let's kill a few thousand more. What the heck? You know, it works with alcohol. Well, the main add another piece to that devastation,
 
 [00:30:53] Art Bell:  
-Right? Right, but the main argument appears to be our jails are full. We now have just short of one million people in jail in America. About sixty percent of them are in there on drug-related offenses. America, Reverend, is falling apart.
+Right? Right, but the main argument appears to be our jails are full. We now have just short of one million people in jail in America. About 60% of them are in there on drug-related offenses. America, Reverend, is falling apart.
 
 [00:31:08] Heber Jentzsch:  
 It's a very good point you bring up, Art. There are seven hundred and fifty thousand prisoners in America. By the way, the highest per capita of any place in the world. We put more people in prison than anyone else.
@@ -268,7 +268,7 @@ Actually, the, actually, Reverend, the late figures are nine over nine hundred t
 [00:31:24] Heber Jentzsch:  
 Wow. Well, okay. I'm probably two years behind you, which is a horrendous horrendous point. Let me bring out a couple of points on that.
 
-In California, it's 44 percent of the people who go to prison are being put in there for drug and drug-related crimes. I don't think that. See, I don't think you have to criminalize it that way. I think what you have to do is offer workable programs that show that you can take somebody off of drugs and stay off of drugs. And I think that that starts to change the society. I mean, we've taken 100,000 people or more off of drugs now. We have a recidivism rate that's one of the lowest that I know of in the world. By independent studies in Sweden and in Spain, for example, we're talking about 75 and 78% success rates. That's quite something.
+In California, it's 44% of the people who go to prison are being put in there for drug and drug-related crimes. I don't think that. See, I don't think you have to criminalize it that way. I think what you have to do is offer workable programs that show that you can take somebody off of drugs and stay off of drugs. And I think that that starts to change the society. I mean, we've taken 100,000 people or more off of drugs now. We have a recidivism rate that's one of the lowest that I know of in the world. By independent studies in Sweden and in Spain, for example, we're talking about 75 and 78% success rates. That's quite something.
 
 We're 100% drug free religion. That means it is possible to be drug free. I think for people to say let's just go back and give drugs to people and let them take it is is devastation. I think that's what destroys a culture. And if you look at all the historical perspectives, cultures that went into heavy drugs did not survive. So, but I'm saying with 100% drug free religion, I think that others can do it.
 

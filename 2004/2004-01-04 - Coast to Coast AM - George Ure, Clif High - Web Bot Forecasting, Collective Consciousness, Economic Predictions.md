@@ -2408,7 +2408,7 @@ Probably,
 Yeah,
 
 [02:42:34] George Ure:  
-Yeah. But but we would we would want to do it. I mean, if we were going to do it with a private investment group, it would be you know kind of like twenty five percent of the profit, normal hedge fund terms. But that's not our concern. Our concern is kind of bigger than that because when you read the outlets, we got issues like terrorism and how far does a dollar fall.
+Yeah. But but we would we would want to do it. I mean, if we were going to do it with a private investment group, it would be you know kind of like 25% of the profit, normal hedge fund terms. But that's not our concern. Our concern is kind of bigger than that because when you read the outlets, we got issues like terrorism and how far does a dollar fall.
 
 [02:42:53] Art Bell:  
 No, I'm with you all the way. Look, we're out of program. You two been absolutely fascinating.

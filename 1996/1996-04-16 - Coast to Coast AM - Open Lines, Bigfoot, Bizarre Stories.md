@@ -624,7 +624,7 @@ Right, right. Well, when we first seen what it was, we seen the eyes. It was bas
 Wow!
 
 [00:49:58] Caller 11 (Bugs):  
-We back in nineteen seventy three. We did this basically professionally because we were hunting coyotes, bobcats, coons, that sort of thing, because they were bringing a lot of money.
+We back in 1973. We did this basically professionally because we were hunting coyotes, bobcats, coons, that sort of thing, because they were bringing a lot of money.
 
 [00:50:09] Art Bell:  
 I've got you.
@@ -879,7 +879,7 @@ Right.
 Do you have those?
 
 [01:02:20] Caller 11 (Bugs):  
-I don't have my three. They burned in my house, burned in nineteen seventy nine. My friends still have theirs.
+I don't have my three. They burned in my house, burned in 1979. My friends still have theirs.
 
 [01:02:26] Art Bell:  
 All right.

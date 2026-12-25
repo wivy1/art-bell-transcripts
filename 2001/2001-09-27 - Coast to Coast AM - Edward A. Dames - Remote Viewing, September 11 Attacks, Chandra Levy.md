@@ -395,7 +395,7 @@ And this, I was reading that this was a hoax within some shoestring magazine, Z 
 Sir, it was propaganda.
 
 [00:27:02] Caller 6:  
-Yeah, `ZMag.org` website.
+Yeah, `zmag.org` website.
 
 [00:27:04] Art Bell:  
 No, no, no, no, no.
@@ -839,7 +839,7 @@ Yeah, and programs like that, documentaries like that, outline really the histor
 Right. Okay. Well, with respect to the information that you're giving to us tonight about this planned attack, Ed, what sort of a percentage of probability can we assign to it?
 
 [01:04:27] Edward A. Dames:  
-On the attack itself, we can't assign any probability on the location, and that's the reason the remote viewing target was detect is that team that's on the loose that that a team is on the loose is 100 percent, that they are moving toward a target now. As far as we're concerned, ours is 100 percent. That the attack will go down is problematic because that's in the future. What we remote viewed is their planned attack point. We did not- this is not a forecast, this is not a prediction, this is not anything that a seer would do. This is their actual plans.
+On the attack itself, we can't assign any probability on the location, and that's the reason the remote viewing target was detect is that team that's on the loose that that a team is on the loose is 100%, that they are moving toward a target now. As far as we're concerned, ours is 100%. That the attack will go down is problematic because that's in the future. What we remote viewed is their planned attack point. We did not- this is not a forecast, this is not a prediction, this is not anything that a seer would do. This is their actual plans.
 
 [01:05:04] Art Bell:  
 But you're saying with respect to the fact that they exist and they are on the move toward a target is 100 percent 100 percent.
@@ -1742,10 +1742,10 @@ And have they responded? And why have we not seen this, or anybody has talked ab
 Well, you would honestly expect the government to admit that, would you?
 
 [02:09:54] Caller 18:  
-At this point, I don't know what I'm expecting out of my government. In all honesty, you know, and I hope Major Dames does not take it the wrong way. I'm simply playing the other half of the, you know, 30 percent out there that are saying, you know, what is this guy really about?
+At this point, I don't know what I'm expecting out of my government. In all honesty, you know, and I hope Major Dames does not take it the wrong way. I'm simply playing the other half of the, you know, 30% out there that are saying, you know, what is this guy really about?
 
 [02:10:09] Edward A. Dames:  
-Skeptical. Oh, it's probably closer to 40 percent.
+Skeptical. Oh, it's probably closer to 40%.
 
 [02:10:12] Caller 18:  
 Okay. Yep. Well, I hope you're not taking offense to that. I just a little curious and a little, I guess, concerned. I hope you're wrong, and I'm not.

@@ -491,7 +491,7 @@ That's correct. So it gives us opportunity to take out these capabilities all ar
 Well, George, turn your radio off for me, if you would please. That's really a very important thing to do at the beginning of these calls. Do you think that? What do you think the likelihood is that we face some sort of biological or chemical attack? We will before this is over.
 
 [00:40:21] Caller 11 (George):  
-Unfortunately, I think it's a hundred percent.
+Unfortunately, I think it's 100%.
 
 [00:40:23] Art Bell:  
 Do you own a gas mask?
@@ -1739,7 +1739,7 @@ I'm not saying that everything about Osama bin Laden that he's an angel, and I'm
 Well, if somebody were to express such a view, it's considered clearly anti-American. Listen, we're way out of time, Craig O. Thompson. You're not a knucklehead, and I appreciate your being here.
 
 [02:45:37] Craig O. Thompson:  
-First of all, they're very good people. There, he has some good points in regard to how we treat people overseas, and certainly how we treat the culture. We need to understand them more. There's no question about it. But again, I just want to reemphasize before we leave. If anyone wants to send an email to request some wonderful websites on how they can get involved, it's brightomar, B-R-I-G-H-T-O-M-A-R, `brightomar@aol.com`. Maybe a few days because we're receiving hundreds of letters, but we'll definitely get back to you. Project Vote Smart, get involved in it. `VoteSmart.org`, `vote-smart.org`. You can go in there and watch and track 40,000 politicians and where they stand on various issues. Get involved and find out and become a part of the process.
+First of all, they're very good people. There, he has some good points in regard to how we treat people overseas, and certainly how we treat the culture. We need to understand them more. There's no question about it. But again, I just want to reemphasize before we leave. If anyone wants to send an email to request some wonderful websites on how they can get involved, it's brightomar, B-R-I-G-H-T-O-M-A-R, `brightomar@aol.com`. Maybe a few days because we're receiving hundreds of letters, but we'll definitely get back to you. Project Vote Smart, get involved in it. `votesmart.org`, `vote-smart.org`. You can go in there and watch and track 40,000 politicians and where they stand on various issues. Get involved and find out and become a part of the process.
 
 [02:46:17] Art Bell:  
 We're out of time. Thank you very much, my friend.

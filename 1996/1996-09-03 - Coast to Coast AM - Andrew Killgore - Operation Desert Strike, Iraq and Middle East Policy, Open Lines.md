@@ -98,7 +98,7 @@ He is.
 Yeah, there he is, and that's that's what General Schwarzkopf said last night on NBC. Incredibly, there he still is. But again, what are we doing this time? In other words, what is our mission this time? Are we? The president said the attack had limited objectives, and I can't figure out what makes us think that squeezing Saddam, and that's what we're doing. We're squeezing him. We're probably trying to make him angry. You know, we're shrinking his country, his control and autonomy. What makes us think this will achieve anything other than getting him really angry and retaliating in some way? Because every assassination attempt, every coup attempt, has ended up with his enemies having bullets in the back of their heads.
 
 [00:17:35] Andrew Killgore:  
-Well, I think that I don't think it really will weaken Saddam Hussein. The the move to ship the two billion dollars worth of Iraqi oil every quarter, every three months, to buy food and medicine is on hold. I believe.
+Well, I think that I don't think it really will weaken Saddam Hussein. The the move to ship the $2 billion worth of Iraqi oil every quarter, every three months, to buy food and medicine is on hold. I believe.
 
 [00:17:53] Art Bell:  
 Right.
@@ -143,7 +143,7 @@ You know, the interesting thing is that Massoud Barzani, who is the head of the 
 Yes,
 
 [00:22:08] Andrew Killgore:  
-Is the son of Mullah Mustafa Barzani, who died here in McLean, Virginia, near CIA, because basically he lost out in in a battle with the with the Iraqi army. Although we had encouraged him, the whole point. If you go back to the time I was political counselor at the American Embassy in Tehran, nineteen seventy-two to nineteen seventy-four,
+Is the son of Mullah Mustafa Barzani, who died here in McLean, Virginia, near CIA, because basically he lost out in in a battle with the with the Iraqi army. Although we had encouraged him, the whole point. If you go back to the time I was political counselor at the American Embassy in Tehran, 1972 to 1974,
 
 [00:22:37] Art Bell:  
 Interesting time.
@@ -1124,7 +1124,7 @@ Well, it did. It bumped up, but then it came back down again, though.
 Well, it's not saying that in the financial things. It says it's at all-time high in the last six years.
 
 [01:45:50] Art Bell:  
-Well, they were going to let them sell a billion dollars worth of oil.
+Well, they were going to let them sell $1 billion worth of oil.
 
 [01:45:53] Caller 11:  
 Right, and
@@ -1622,7 +1622,7 @@ All right, my friend. I really
 Do miss you.
 
 [02:15:24] Art Bell:  
-All right, thank you. Bye. Very kind. Glad you're able to pick us up. But WTIX is considering the program I know, so they would be one source to talk to. Now another big monster down there is WWL, and they may they may have I didn't realize they had four stations, really four. These things occur, but we will end up landing in New Orleans somewhere because, as of the last survey, this program had a nine hundred percent increase in audience. So obviously, somebody in in New Orleans is going to be wise to pick it up. It's a matter of where. Ah, let me see. To the first time caller line, you're on the air. Hi.
+All right, thank you. Bye. Very kind. Glad you're able to pick us up. But WTIX is considering the program I know, so they would be one source to talk to. Now another big monster down there is WWL, and they may they may have I didn't realize they had four stations, really four. These things occur, but we will end up landing in New Orleans somewhere because, as of the last survey, this program had a 900% increase in audience. So obviously, somebody in in New Orleans is going to be wise to pick it up. It's a matter of where. Ah, let me see. To the first time caller line, you're on the air. Hi.
 
 [02:16:12] Caller 19 (Doctor Independent):  
 Well, Mr. Bell, it's good to talk to you.

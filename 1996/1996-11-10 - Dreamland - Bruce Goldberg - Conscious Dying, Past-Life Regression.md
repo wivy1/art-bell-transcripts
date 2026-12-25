@@ -480,7 +480,7 @@ Of problems spiritually.
 I agree with you. I agree with you, doctor. And I too want to know how to do it. I said at the beginning the half hour. I don't have the proper body parts to do it because I I just refuse to let go. But let's say that somebody wants to do it. They want to let go. What is the process they use to very simply?
 
 [00:34:08] Bruce Goldberg:  
-I I developed a very simple self hypnotic technique which I call the conscious out of body experience, which is a marrying of two major techniques that I use. One is the super conscious mind tap, which is a way of accessing the higher self, and the other is a standard out of body experience. If you grasp the two together, two thirds super conscious, one third out of body experience, you get what I call the C O B E or conscious out of body experience. Now let me just go over this system just for a moment, and then this will really give you a much better understanding. Normally, when you when you die, whether it's a near death experience leading to death, which is the usual pattern, sometimes you don't necessarily have to have that, or do I? I do feel you do. You you die, and then because you haven't consciously died, which is ninety nine point nine nine percent of the population, what you do is enter what we call unconscious dying. Near death experiences are examples of unconscious dying. This is not what you want to do. What you do then is go to what we call the you experience the disorienting forces of the karmic cycle, which is very very confusing to say the least.
+I I developed a very simple self hypnotic technique which I call the conscious out of body experience, which is a marrying of two major techniques that I use. One is the super conscious mind tap, which is a way of accessing the higher self, and the other is a standard out of body experience. If you grasp the two together, two thirds super conscious, one third out of body experience, you get what I call the C O B E or conscious out of body experience. Now let me just go over this system just for a moment, and then this will really give you a much better understanding. Normally, when you when you die, whether it's a near death experience leading to death, which is the usual pattern, sometimes you don't necessarily have to have that, or do I? I do feel you do. You you die, and then because you haven't consciously died, which is 99.99% of the population, what you do is enter what we call unconscious dying. Near death experiences are examples of unconscious dying. This is not what you want to do. What you do then is go to what we call the you experience the disorienting forces of the karmic cycle, which is very very confusing to say the least.
 
 [00:35:11] Art Bell:  
 Yes, sir. Can I just one second stop you? Is among that group of people, is that how we end up with what we call ghosts?
@@ -690,7 +690,7 @@ Let's go to twenty ten because the chances are good that Dr. Goldberg and Art Be
 Why don't we make it twenty twelve? That's when the Mayans feel the please. Twenty
 
 [00:49:21] Art Bell:  
-Twelve. You got it. Twenty twenty twelve. All right. I'm willing to bet you a thousand dollars that there will be an earthquake greater than seven zero in California, or the Western U S. Before
+Twelve. You got it. Twenty twenty twelve. All right. I'm willing to bet you $1,000 that there will be an earthquake greater than seven zero in California, or the Western U S. Before
 
 [00:49:34] Bruce Goldberg:  
 There are no laws against betting on the radio. Off, but you're on.
@@ -702,7 +702,7 @@ I don't really care.
 You're on.
 
 [00:49:38] Art Bell:  
-A thousand bucks, twenty twelve.
+1,000 bucks, twenty twelve.
 
 [00:49:40] Bruce Goldberg:  
 As long as James Randi doesn't hold it, we're you're on. You're on. This is on the air and this is live.

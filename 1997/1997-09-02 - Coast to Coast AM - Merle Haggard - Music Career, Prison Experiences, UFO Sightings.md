@@ -461,7 +461,7 @@ Yeah, so we just let it kind of, you know, the cheap way of making what we calle
 That was some kind of, uh, what was that officially? Isolation?
 
 [00:47:56] Merle Haggard:  
-The—it was a turning point for me. It was that it was isolation. It was actually where my life turned around. I never went back. I never had any more problems. I came out and I was one of the two percent that go to jail and come out and was fortunate in the fact that I was able to prove my worth out here with my talent and had it catch hold early on in my parole and was able to get off parole and then later on President Reagan gave me a full and unconditional pardon.
+The—it was a turning point for me. It was that it was isolation. It was actually where my life turned around. I never went back. I never had any more problems. I came out and I was one of the 2% that go to jail and come out and was fortunate in the fact that I was able to prove my worth out here with my talent and had it catch hold early on in my parole and was able to get off parole and then later on President Reagan gave me a full and unconditional pardon.
 
 [00:48:34] Art Bell:  
 What do you think of jails? I mean, you said you're among the two percent, but you also said that you know you learned a lot about how to commit crimes in jail. So you must have some views on jail in general. Are these just training places for, in other words, should the young be separated from the hard criminals? Should there not be jail the way we know it? How would you change?

@@ -38,7 +38,7 @@ Yes, there was some. So this was very unusual. We reported it. We we got got mai
 This on the same day, March 16th, 1967? Yes. So you're saying that maybe at least five in your command, and ten and another, so for a total of at least fifteen missiles went down.
 
 [00:03:57] Robert Salas:  
-Yes. That Air Force has been on record, and I've got copies of what they have stated that no UFO incident has ever had any impact on the national security of the United States. And that that is false. That is false. Absolutely. And this was a statement made by the Air Force in nineteen sixty-nine. This happened in nineteen sixty-seven.
+Yes. That Air Force has been on record, and I've got copies of what they have stated that no UFO incident has ever had any impact on the national security of the United States. And that that is false. That is false. Absolutely. And this was a statement made by the Air Force in 1969. This happened in 1967.
 
 [00:04:28] Linda Moulton Howe:  
 Well, why do you think they chose a policy of lying about it?

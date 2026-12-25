@@ -1801,7 +1801,7 @@ That's correct. I don't think it's responding to his question.
 In what percentage of the EVPs do you consider? Do you keep track of these things? Do you consider the responses to be relevant to something you have said?
 
 [01:59:08] Brendan Cook:  
-I would say it's about sixty percent. I mean, it's over half the time. Either of what we're talking or what we're doing.
+I would say it's about 60%. I mean, it's over half the time. Either of what we're talking or what we're doing.
 
 [01:59:17] Art Bell:  
 Huh. All right, let's finish with this prison. We're not done with prisons, but we're done with this prison. With the next one, which is quite simple, I think.

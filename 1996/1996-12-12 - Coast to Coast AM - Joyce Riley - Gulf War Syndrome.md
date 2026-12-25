@@ -8,7 +8,7 @@
 From the high desert and the great American Southwest, I bid you all good evening, good morning, or whatever as the case may be, across all these many, many time zones. From the Hawaiian and Tahitian island chains in the west, racing across this great land to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell. Hi there, everybody. Great to be with you. Coming up this morning, a kind of a sequel to the whole Gulf War syndrome. In case you thought the Gulf War was only the problem of those who were there, how sadly mistaken you are. It's in the news everywhere, and I've got Joyce Riley with me this morning, and she will tell you what's going on with the Gulf War. The answer is a whole bunch. I know you've seen a lot about it in the last week. What you may not know is that it may affect all of us, not just those that were there. And so Joyce Riley coming up in a moment.
 
 [00:02:40] Art Bell:  
-All right, Joyce Riley. Who is she? Graduated from the University of Kansas in nineteen seventy one, Bachelor of Science in Nursing. Has held positions in nursing education, Doctor of Nursing, and most recently a staff nurse in a heart, liver, and kidney transplant unit. Became a flight nurse, USAF Reserve, the Air Force 78 to 80 volunteered in 91 for Desert Storm, did not go to theater of operations though because the ceasefire, as you recall, came very quickly. Flew active duty missions with the Air Force from January, make that yes January to July of 91. Then Joyce became ill, no doubt as a result of those she had treated, and was hospitalized in December of 91. Has given seminars and lectures at the NIH, that's the National Institutes of Health, House of Representatives, Duncan Hunter's committee, University of Texas School of Law, and has done national seminars on the nurse advocate. She presently is the spokesperson for the American Gulf War Veterans Association, and full-time nursing consultant for nursing and medical malpractice issues. Here from, I think, Idaho is Joyce Riley. Hi, Joyce.
+All right, Joyce Riley. Who is she? Graduated from the University of Kansas in 1971, Bachelor of Science in Nursing. Has held positions in nursing education, Doctor of Nursing, and most recently a staff nurse in a heart, liver, and kidney transplant unit. Became a flight nurse, USAF Reserve, the Air Force 78 to 80 volunteered in 91 for Desert Storm, did not go to theater of operations though because the ceasefire, as you recall, came very quickly. Flew active duty missions with the Air Force from January, make that yes January to July of 91. Then Joyce became ill, no doubt as a result of those she had treated, and was hospitalized in December of 91. Has given seminars and lectures at the NIH, that's the National Institutes of Health, House of Representatives, Duncan Hunter's committee, University of Texas School of Law, and has done national seminars on the nurse advocate. She presently is the spokesperson for the American Gulf War Veterans Association, and full-time nursing consultant for nursing and medical malpractice issues. Here from, I think, Idaho is Joyce Riley. Hi, Joyce.
 
 [00:04:04] Joyce Riley:  
 Good evening, Art.
@@ -245,7 +245,7 @@ Well, the place that he has lied is with respect to his information that he had 
 What was it, Khamisiyah? We know chemicals were at Khamisiyah. Were there other things at Khamisiyah? That's a logical question.
 
 [00:37:36] Joyce Riley:  
-Well, that I can't answer, and that I don't have an answer for. I have talked two nights ago. I talked with the NBC NCO in charge. That's the nuclear, biological, and chemical NCO in charge of that unit at Khamisiyah in the 37th Engineering Battalion. Now, this is a unit that is quite ill right now. They have had five of their troops are now dead, and about seventy percent of them report to be ill. In fact, I gave a program here in Idaho last night, and one of those young men was at the program from the 37th. Now, here's what they're not telling you, Art. They want you to believe there was one little bunker that blew up in one place in Iraq, and oh my goodness, there's the responsibility for all of this. There is the accountability for why everybody's sick.
+Well, that I can't answer, and that I don't have an answer for. I have talked two nights ago. I talked with the NBC NCO in charge. That's the nuclear, biological, and chemical NCO in charge of that unit at Khamisiyah in the 37th Engineering Battalion. Now, this is a unit that is quite ill right now. They have had five of their troops are now dead, and about 70% of them report to be ill. In fact, I gave a program here in Idaho last night, and one of those young men was at the program from the 37th. Now, here's what they're not telling you, Art. They want you to believe there was one little bunker that blew up in one place in Iraq, and oh my goodness, there's the responsibility for all of this. There is the accountability for why everybody's sick.
 
 [00:38:20] Art Bell:  
 Right.
@@ -353,7 +353,7 @@ There are a hundred pages of them. I don't have all of them, but in different pl
 And I guess you're trying to put those together.
 
 [00:50:42] Joyce Riley:  
-Well, absolutely. Let me read you another one of those logs. This one's dated twenty-seven February of nineteen ninety-one.
+Well, absolutely. Let me read you another one of those logs. This one's dated 27 February of 1991.
 
 [00:50:49] Art Bell:  
 Okay.
@@ -1145,7 +1145,7 @@ Sure, and you're like most of the guys, really, because when these little things
 That's what happened to me. They keep coming back, or it leaves a scar, a real hard scar.
 
 [02:03:01] Joyce Riley:  
-That's right, and some of these cysts are turning into tumors. There has now been, and I don't want to scare you all, but I want to tell you there is a confidential not for release, document from the VA that shows that there is over a 600 percent increase in the tumor rates in the active duty military from '91 to '94. Now that is horrendous. That is horrendous that you haven't been told about that. And Representative Shays has that information. But yes, tumors and cysts-it's a-it's a very big problem. We don't know why. Again, is-is it biological? Is it chemical? Is it depleted uranium? I don't know.
+That's right, and some of these cysts are turning into tumors. There has now been, and I don't want to scare you all, but I want to tell you there is a confidential not for release, document from the VA that shows that there is over a 600% increase in the tumor rates in the active duty military from '91 to '94. Now that is horrendous. That is horrendous that you haven't been told about that. And Representative Shays has that information. But yes, tumors and cysts-it's a-it's a very big problem. We don't know why. Again, is-is it biological? Is it chemical? Is it depleted uranium? I don't know.
 
 [02:03:34] Caller 15 (Mike):  
 What kind of worries me is that I have a rash on my calves. Also, sometimes at night my arms go numb, and I wake up and my whole arm is just numb.
@@ -1229,7 +1229,7 @@ All right. So back to the phones. Not a lot of time.
 The numbers here. There are two numbers. One is if you are a Gulf War vet, and that number is, and you will receive a copy of this video for free if you're a Gulf War vet. The number is two eight one five eight seven five four three seven two eight one five eight seven five four three seven. The other is for everybody or anybody else who would like to receive the video. There is a charge. What is that charge, by the way?
 
 [02:06:48] Joyce Riley:  
-It's twenty dollars plus shipping and handling, and then ten dollars for the document package. The documents I've been telling you about. Not all of them are in there, but the majority of them are.
+It's $20 plus shipping and handling, and then $10 for the document package. The documents I've been telling you about. Not all of them are in there, but the majority of them are.
 
 [02:06:57] Art Bell:  
 All right, and that number is one eight hundred two zero one seven eight nine two extension forty again one eight hundred two zero one seven eight nine two extension forty.
@@ -1244,7 +1244,7 @@ Hi, this is Minnie from Denver, Colorado.
 Yes.
 
 [02:07:20] Caller 18 (Minnie):  
-I have a daughter was in the Gulf War, and I worked for the VA during the Agent Orange thing. And they have this problem that the veteran can't sue the government if he pays the lawyer more than ten dollars. We've got to get rid of that law, and I suggest everybody call the congressmen and the senators, write letters, and object to that, so that lawyers could go to work on behalf of the veterans.
+I have a daughter was in the Gulf War, and I worked for the VA during the Agent Orange thing. And they have this problem that the veteran can't sue the government if he pays the lawyer more than $10. We've got to get rid of that law, and I suggest everybody call the congressmen and the senators, write letters, and object to that, so that lawyers could go to work on behalf of the veterans.
 
 [02:07:53] Art Bell:  
 Well, there is that, and then there is the question to you, Joyce, and that is, a lot of people are sitting out there this morning, absolutely horrified at all this. How do they help?
@@ -2240,7 +2240,7 @@ Well, it just came to mind that this week has been something on your show. It's 
 Yeah, I know. It's actually worn me down. I I appreciate your call, sir. Thank you. Richard Hoagland may be here tomorrow night. He may be here tomorrow night. Depends. He's got news that he's trying to confirm about Egypt. So his presence depends on that confirmation. All right, here comes " P.S. I Love You," and it's a little sugary, I admit. But you know, if you want to give something different for Christmas that really does have an emotional impact, and you know anything at all about the female mind, then you should know this is going to go down very well. " P.S. I Love You" will create a song for her, using her her name and information that only you know about her, sung by professional vocalists with a very lush orchestration in the background. It is a very emotional, very powerful gift, and this is what it sounds like. An exact
 
 [03:11:49] Art Bell:  
-example of what you can get. Not precise, in other words, it will differ, but it's just twenty nine dollars and ninety five cents. And you get the cassette and you get the lyric sheet with it. P.S. I love you is the name of the company. The number to call is one eight hundred seven two five S O N G. That's one eight hundred seven two five song S O N G. One eight hundred seven two five S O N G. West of the Rockies, you're on the air. Good morning.
+example of what you can get. Not precise, in other words, it will differ, but it's just $29.95. And you get the cassette and you get the lyric sheet with it. P.S. I love you is the name of the company. The number to call is one eight hundred seven two five S O N G. That's one eight hundred seven two five song S O N G. One eight hundred seven two five S O N G. West of the Rockies, you're on the air. Good morning.
 
 [03:12:20] Caller 41 (Vicki):  
 Hi, Art. This is Vicki in Honolulu.

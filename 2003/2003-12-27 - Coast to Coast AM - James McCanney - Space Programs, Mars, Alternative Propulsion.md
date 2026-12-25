@@ -533,13 +533,13 @@ They have a very direct mission, that is to take people up on the ultimate rolle
 All right, where let's follow the money. That's always a good thing to do. I mean, where is the money in space? How is somebody going to make a profit by going to space?
 
 [00:48:09] James McCanney:  
-Well, let's put it this way: the let's look at what has happened in the U.S. space program. We spend $15 billion a year. Ninety-five percent of that does not go into space. That goes into salaries and facilities here on Earth.
+Well, let's put it this way: the let's look at what has happened in the U.S. space program. We spend $15 billion a year. 95% of that does not go into space. That goes into salaries and facilities here on Earth.
 
 [00:48:27] Art Bell:  
 Right.
 
 [00:48:27] James McCanney:  
-So, right there, let's take the five percent that's left over. Not a whole lot goes into space.
+So, right there, let's take the 5% that's left over. Not a whole lot goes into space.
 
 [00:48:34] Art Bell:  
 No. What I meant is, when you consider the world of privateers, people who might develop a rocket and launch it either into low Earth orbit, on into I don't know higher orbit or even the moon or Mars or you know whatever a space effort privately might be. How is somebody going to make money at it?

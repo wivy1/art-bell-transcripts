@@ -1721,7 +1721,7 @@ Okay. So you start doing that, and then above this initial 10%, other thing, oth
 I bet the military hated that.
 
 [02:10:53] Ingo Swann:  
-Yes. Well, everybody hated it. You know, I mean, I this just takes down all the walls and barriers, you know. And so the only defense against this from happening is for the powerful few, the power structures, and so forth and so on, is to discredit 90 percent of our sensing systems.
+Yes. Well, everybody hated it. You know, I mean, I this just takes down all the walls and barriers, you know. And so the only defense against this from happening is for the powerful few, the power structures, and so forth and so on, is to discredit 90% of our sensing systems.
 
 [02:11:19] Art Bell:  
 The only problem with that is that they know that people like you are still out there.

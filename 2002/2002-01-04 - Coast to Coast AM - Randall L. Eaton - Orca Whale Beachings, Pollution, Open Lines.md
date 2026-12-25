@@ -1408,7 +1408,7 @@ Yes, Adam. Extinguish your radio.
 Oh yes. Thank you. Yeah, I've noticed the delay. Okay, first you mentioned something about stem cells. First, as Satan, I would clone as many homosexuals that I can, just to make every single Roman Catholic and Christian religion in the world mad.
 
 [01:50:42] Art Bell:  
-Yeah, but that would be counterproductive. If you cloned homosexuals to the point where there were, you know, whatever we have now, what ten percent, something like that.
+Yeah, but that would be counterproductive. If you cloned homosexuals to the point where there were, you know, whatever we have now, what 10%, something like that.
 
 [01:50:52] Caller 20 (Adam):  
 Yes, there would be estimated.

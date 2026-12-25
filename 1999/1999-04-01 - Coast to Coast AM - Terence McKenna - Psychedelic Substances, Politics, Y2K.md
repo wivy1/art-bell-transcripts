@@ -1227,13 +1227,13 @@ And the simple answer is there's a lot to be said for going back and looking at 
 So your answer is the people that have gone the wrong way have had the wrong attitude. That's kind of what it boils down to, right?
 
 [02:21:58] Terence McKenna:  
-Been in with the wrong people in the wrong places at the wrong time. That doesn't cover 100 percent of all unpleasant experiences. I mean, some people are on prescription drugs that tangle with these things unpleasantly.
+Been in with the wrong people in the wrong places at the wrong time. That doesn't cover 100% of all unpleasant experiences. I mean, some people are on prescription drugs that tangle with these things unpleasantly.
 
 [02:22:12] Art Bell:  
 Sure.
 
 [02:22:13] Terence McKenna:  
-And some people, you know, if psychedelics dissolve boundaries, there's probably 2 or 3 percent of the population that is involved in trying to maintain boundaries, and those people should stay away from psychedelics. They have a different agenda.
+And some people, you know, if psychedelics dissolve boundaries, there's probably 2 or 3% of the population that is involved in trying to maintain boundaries, and those people should stay away from psychedelics. They have a different agenda.
 
 [02:22:29] Art Bell:  
 All right, let's grab one before the top of the hour. East of the Rockies, you're on the air with Terence McKenna and Art Bell. Good morning to you.

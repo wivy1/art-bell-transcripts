@@ -777,7 +777,7 @@ Right,
 And so they can do what our CIA can't, and they can share that information with us.
 
 [01:25:49] Nicholas J. Begich:  
-Absolutely, and what is what it has allowed, and what is currently happening, is virtually you can you can guarantee a hundred percent communications are being monitored with the state of the technologies and the computing power that's available to these various organizations,
+Absolutely, and what is what it has allowed, and what is currently happening, is virtually you can you can guarantee 100% communications are being monitored with the state of the technologies and the computing power that's available to these various organizations,
 
 [01:26:03] Art Bell:  
 I had a CIA chief on the other day, Dr. Begich. Did you hear any of that?

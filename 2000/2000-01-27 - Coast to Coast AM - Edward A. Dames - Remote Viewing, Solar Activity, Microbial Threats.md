@@ -1922,7 +1922,7 @@ Good morning, Art Ed. Good morning. A couple programs ago, Ed, you had Art. Art,
 Yes.
 
 [02:33:42] Caller 16:  
-And it was quoting scientists at the Rutherford Appleton Lab in the United Kingdom basically said that interplanet. They have found out that the interplanetary field has increased forty percent since 1964, and has doubled since 1900. And they attribute this to a more energetic sun, proving that it's putting out way more energy in recent years.
+And it was quoting scientists at the Rutherford Appleton Lab in the United Kingdom basically said that interplanet. They have found out that the interplanetary field has increased 40% since 1964, and has doubled since 1900. And they attribute this to a more energetic sun, proving that it's putting out way more energy in recent years.
 
 [02:34:07] Art Bell:  
 Yes,

@@ -2103,7 +2103,7 @@ Well, it's a global dance party for world peace. But the apex of the peak of the
 All right. At that time, coordinated?
 
 [03:03:47] Caller 8:  
-Yeah, it's totally synchronized. At that time, all of the DJs that are involved with it play a track, which is a prayer for world peace, and that occurred this Saturday, October 13th. And of course, they haven't synced up on the- There's actually a website that I encourage you to look at: `Earthdance.org`.
+Yeah, it's totally synchronized. At that time, all of the DJs that are involved with it play a track, which is a prayer for world peace, and that occurred this Saturday, October 13th. And of course, they haven't synced up on the- There's actually a website that I encourage you to look at: `earthdance.org`.
 
 [03:04:06] Art Bell:  
 Well, I don't suppose I should rudely point out to you that we've been bombing the hell out of Afghanistan since that day, roughly.

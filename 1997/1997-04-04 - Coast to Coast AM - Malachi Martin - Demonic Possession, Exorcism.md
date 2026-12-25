@@ -260,7 +260,7 @@ Since 1970.
 Since 1970.
 
 [00:25:19] Art Bell:  
-Eight hundred percent since 1970. Eight hundred percent.
+800% since 1970. 800%.
 
 [00:25:22] Malachi Martin:  
 And then we have new phenomena that we never met that time. For instance, we now have a series of twenty-somethings and thirty-somethings, mainly men, but some women, but mainly young men, successful men in brokerage, in medicine, in science, in architecture, in politics, who come and say, "Look, Father, I wanted such and such a thing. I wanted a job. I wanted a salary. I wanted a position in this university. I wanted that lady, that woman." And I, finally, in my desperation, I made a pact with the devil, and I got what I wanted. But now he won't let me go. Please help me. We never had that before. That's a very new phenomenon, and they're all twenty-somethings and thirty-somethings.
@@ -386,7 +386,7 @@ And after all of these hundreds and hundreds and hundreds of years, how can that
 Well, that is the prime question being asked today. And Catholics will say when they study it, they will say, "Well, God is not giving the grace, His grace, His favor. It is an entity, a thing He gives." called grace. It helps you to overcome temptation. It helps you to be good. It helps you to help your fellow man and to do your duty. If he withdraws that grace, and it's a supernatural entity, it's a supernatural ability. If he withdraws that from you because you're unworthy of it, then my friend, you can't act virtuously. You fall. And the terrible thing is that once you lose that faith, once you lose that grace, you don't get it back automatically by saying, "Help me." You don't.
 
 [00:36:32] Art Bell:  
-Well, Father, if this is happening to the church, yes, and if the need for exorcisms has arisen eight hundred percent,
+Well, Father, if this is happening to the church, yes, and if the need for exorcisms has arisen 800%,
 
 [00:36:39] Malachi Martin:  
 I know. I know. You can picture our difficulty. Then

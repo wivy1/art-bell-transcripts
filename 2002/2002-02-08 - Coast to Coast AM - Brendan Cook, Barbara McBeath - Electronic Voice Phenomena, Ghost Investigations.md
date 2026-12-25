@@ -1792,7 +1792,7 @@ Yes, we have infrared video cameras, thermal scanner, EMF detector.
 Oh wow! How frequently can you correlate? Go back and correlate something recorded on the EMF detector, or in infrared, or anything else, with what you heard.
 
 [02:14:19] Brendan Cook:  
-To be honest, I really do not know. My guess would be maybe 30 percent of the time there's an actual correlation that we can, you know, physically see comparing the EVP to the EMF detector.
+To be honest, I really do not know. My guess would be maybe 30% of the time there's an actual correlation that we can, you know, physically see comparing the EVP to the EMF detector.
 
 [02:14:33] Art Bell:  
 Fascinating. All right, wildcard line. You're on the air with GIS. Hello. Hello. Oh no, I didn't push the button. Now I have wildcard line. Now you're on the air. Sorry about that.

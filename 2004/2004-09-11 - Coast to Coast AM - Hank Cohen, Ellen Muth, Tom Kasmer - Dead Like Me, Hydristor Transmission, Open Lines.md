@@ -239,7 +239,7 @@ Ellen, remember the episode where you guys were having to monitor people's quote
 Yeah.
 
 [00:14:42] Hank Cohen:  
-And it was such a great episode because when they categorized them, it was like seventy five percent of people the last thought they had was a regret. Right. So the whole point was, you know, what? Don't regret. Live your life and do what it is you're setting out to do, and don't wish you had done it.
+And it was such a great episode because when they categorized them, it was like 75% of people the last thought they had was a regret. Right. So the whole point was, you know, what? Don't regret. Live your life and do what it is you're setting out to do, and don't wish you had done it.
 
 [00:14:57] Art Bell:  
 That's another thing, isn't it? I mean, almost every show has a really strong moral message.

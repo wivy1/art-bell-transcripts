@@ -676,7 +676,7 @@ That's right, and I'm familiar with his story. That's absolutely right. German s
 Would make sense,
 
 [00:49:20] Bill Miller:  
-Right? It it came to the surface, and this just happens to be it was Halloween night in nineteen forty two, and it was late in the evening, and it had been under, it had been submerged all day, running on batteries, and it came to the surface just before dark to charge its batteries. And it just so happened that a U.S. naval blimp was in the area and saw it surface, and of course they radioed headquarters right away, and headquarters radioed out to a destroyer escort to attack the sub, track it down, and attack it.
+Right? It it came to the surface, and this just happens to be it was Halloween night in 1942, and it was late in the evening, and it had been under, it had been submerged all day, running on batteries, and it came to the surface just before dark to charge its batteries. And it just so happened that a U.S. naval blimp was in the area and saw it surface, and of course they radioed headquarters right away, and headquarters radioed out to a destroyer escort to attack the sub, track it down, and attack it.
 
 [00:49:53] Art Bell:  
 Of course.
@@ -938,7 +938,7 @@ All right. Here's another one for you, Captain. You're just not going to believe
 Sharp guy. He's a good researcher too, and it's fun when when you discover things like this. And certainly he he's on the ball with that.
 
 [01:03:45] Art Bell:  
-Boy, I had never, never heard that, and that is in the log of the Spirit of St. Louis. Anyway, another item, very quick fax, Captain. Maybe these people who spontaneously combust have actually died, and their souls have gone to hell. The the intense heat of hell, if you believe it, would explain how a human body, which is seventy percent water, could be consumed so quickly. And I think I'll just leave that one alone, and we'll go to the wild card line. You're on the air with Captain Bill Miller. Hi.
+Boy, I had never, never heard that, and that is in the log of the Spirit of St. Louis. Anyway, another item, very quick fax, Captain. Maybe these people who spontaneously combust have actually died, and their souls have gone to hell. The the intense heat of hell, if you believe it, would explain how a human body, which is 70% water, could be consumed so quickly. And I think I'll just leave that one alone, and we'll go to the wild card line. You're on the air with Captain Bill Miller. Hi.
 
 [01:04:22] Caller 6 (Tony):  
 Hi, Art. How are you doing? This is Tony in Las Vegas.

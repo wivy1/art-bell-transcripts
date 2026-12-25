@@ -776,7 +776,7 @@ All right, well, here's a good question: Is the president, in effect, being puni
 Well, it's obviously he's being neutralized. I mean, you know, rightly, wrongly, whatever. Let's face it. Look what's happening right now. I mean, you know, the whole, the media in the is leading the charge, and everybody's concerned over his sexual peccadilloes. Who's minding the store in the meantime?
 
 [01:36:29] Art Bell:  
-Well, yes, they are, and no, they're not. On the one hand, over 60 percent of the American public does not think the president ought to have to leave office if it's just purely a sexual matter with a 21-year-old
+Well, yes, they are, and no, they're not. On the one hand, over 60% of the American public does not think the president ought to have to leave office if it's just purely a sexual matter with a 21-year-old
 
 [01:36:47] Jim Marrs:  
 Not that- That can't be the grounds for impeachment anyway. The grounds for impeachment would have to be this, you know, suborning of testimony to try to get her to lie.

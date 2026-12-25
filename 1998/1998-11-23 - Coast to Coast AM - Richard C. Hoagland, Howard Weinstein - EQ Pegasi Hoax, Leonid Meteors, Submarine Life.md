@@ -1064,7 +1064,7 @@ Yes.
 I don't know if I could do that. I guess. How many people wash out of school before they ever get into a submarine?
 
 [00:57:33] Howard Weinstein:  
-Well, Art, I almost washed out of submarine school. I had a serious sinus infection and almost didn't pass the pressure test, but I stayed on and got through. I would say back when I went through submarine school, back in the middle and late '70s, washout rate was maybe 20, 25 percent.
+Well, Art, I almost washed out of submarine school. I had a serious sinus infection and almost didn't pass the pressure test, but I stayed on and got through. I would say back when I went through submarine school, back in the middle and late '70s, washout rate was maybe 20, 25%.
 
 [00:57:56] Art Bell:  
 Now, going back to The Hunt for Red October, because I've got to draw from that a lot and other sub movies I've seen. When you would detect a Russian nuclear sub, what would standard operating procedure be? I mean, would you try to get behind this thing, as they did in the movie, and follow it so they don't know you're behind them?

@@ -334,7 +334,7 @@ When I get a scientist on the air, which is fairly frequently, I inevitably ask 
 Well, there are lots of scientists that would espouse to the God of the Bible. We're networked with hundreds of them across the world.
 
 [00:33:10] Fuz Rana:  
-Yeah, in fact, Nature Magazine published maybe about two years ago now a survey in which, based on their results, over forty percent of scientists believe in a personal God. So the belief among scientists is quite high.
+Yeah, in fact, Nature Magazine published maybe about two years ago now a survey in which, based on their results, over 40% of scientists believe in a personal God. So the belief among scientists is quite high.
 
 [00:33:30] Art Bell:  
 They are not very vocal about it.
@@ -407,13 +407,13 @@ Now, when you have an incomplete data set, if all you have, in fact, in some cas
 All right, I can understand your argument. Let's examine then modern evidence, some more modern evidence that we can get in hand readily, and that is the difference between genetically between, say, a chimpanzee and a human being is so small genetically, so small, so tiny. It's in the high nineties. I forget the precise.
 
 [00:45:41] Hugh Ross:  
-Yeah, it's about ninety eight percent similar genetic material
+Yeah, it's about 98% similar genetic material
 
 [00:45:45] Art Bell:  
 That that would seem to give a hint, wouldn't it?
 
 [00:45:49] Hugh Ross:  
-Well, that two percent difference is enormous, and trying to get that two percent in a brief period of time is just not going to happen through natural causation. Moreover, we would expect a great degree of similarity. I mean, here are three propositions: no creator at all, one creator, or many creators. If you've got no creator, many creators, we'd expect a lot more differentiation of genetic material. The similarity we see demonstrates we're looking at a creator that conserves his miraculous input, so he uses templates for a variety of different life forms. So we would expect, for example, that primates would share a lot in common. The big question is, can you explain the differences without appealing to the supernatural? And that's where we're bringing out data to the effect that that's not going to work. You do have to bring in the supernatural to explain the differences that we see between, say, the three large primates and human beings on the face of the earth today.
+Well, that 2% difference is enormous, and trying to get that 2% in a brief period of time is just not going to happen through natural causation. Moreover, we would expect a great degree of similarity. I mean, here are three propositions: no creator at all, one creator, or many creators. If you've got no creator, many creators, we'd expect a lot more differentiation of genetic material. The similarity we see demonstrates we're looking at a creator that conserves his miraculous input, so he uses templates for a variety of different life forms. So we would expect, for example, that primates would share a lot in common. The big question is, can you explain the differences without appealing to the supernatural? And that's where we're bringing out data to the effect that that's not going to work. You do have to bring in the supernatural to explain the differences that we see between, say, the three large primates and human beings on the face of the earth today.
 
 [00:46:52] Art Bell:  
 Are you comfortable with the concept of macro evolution?
@@ -884,7 +884,7 @@ Yeah, we've written about that in a book called The Genesis Question, has just c
 You would say that you wouldn't give any credence to to the the the flood of reports of of abductions, the the sightings, et cetera, to to possibly think that he's using the same old methods, the same ships that he that Gabriel came down with.
 
 [01:38:19] Hugh Ross:  
-Don't get me wrong, I do believe that there is a Satan. I believe that he is a number of fallen angels working with him, and that these fallen angels are busy trying to supernaturally manifest themselves to peoples of the earth in a variety of ways. I think that explains that one percent residual, the UFO phenomena. I think it explains what goes on in seances and occult practices. So yes, there are supernatural beings beyond our space-time dimension that are attempting to communicate with us. On the other hand, as a pastor and as a scientist, I say that probably ninety percent of the claims I hear for some supernatural manifestation of that nature are simply psychologically induced. They're not real.
+Don't get me wrong, I do believe that there is a Satan. I believe that he is a number of fallen angels working with him, and that these fallen angels are busy trying to supernaturally manifest themselves to peoples of the earth in a variety of ways. I think that explains that 1% residual, the UFO phenomena. I think it explains what goes on in seances and occult practices. So yes, there are supernatural beings beyond our space-time dimension that are attempting to communicate with us. On the other hand, as a pastor and as a scientist, I say that probably 90% of the claims I hear for some supernatural manifestation of that nature are simply psychologically induced. They're not real.
 
 [01:39:12] Art Bell:  
 And if you really are in communication with an entity, you're not talking to who you think you are, right?

@@ -296,7 +296,7 @@ Ma'am, ma'am. Does it surprise you that it's our anthrax?
 I don't believe it. I believe it's possible. I don't. I don't have any proof otherwise. But
 
 [00:23:11] Art Bell:  
-All right. Well, listen. Listen. Just again to about a paragraph of this, all right? You want to see it? It's on `DrudgeReport.com`, my friend Matt Drudge, `DrudgeReport.com`, and it comes from the New Scientist. As anthrax continues to turn up in U.S. postal facilities and postal workers, evidence is emerging that it is an American product. Not only are the bacteria genetically close to the strain the U.S. used in its own anthrax weapons in the 1960s, but New Scientist can reveal that the spores also seem to have been prepared according to the secret U.S. weaponization recipe. So, if you want to read the whole story, you know it's on the Drudge Report, but that seems pretty damning evidence. Wildcard line, you're on the air.
+All right. Well, listen. Listen. Just again to about a paragraph of this, all right? You want to see it? It's on `drudgereport.com`, my friend Matt Drudge, `drudgereport.com`, and it comes from the New Scientist. As anthrax continues to turn up in U.S. postal facilities and postal workers, evidence is emerging that it is an American product. Not only are the bacteria genetically close to the strain the U.S. used in its own anthrax weapons in the 1960s, but New Scientist can reveal that the spores also seem to have been prepared according to the secret U.S. weaponization recipe. So, if you want to read the whole story, you know it's on the Drudge Report, but that seems pretty damning evidence. Wildcard line, you're on the air.
 
 [00:24:06] Caller 7:  
 Good morning.
@@ -566,7 +566,7 @@ Well, maybe the private conclusion is that it's the only thing keeping the Afgha
 Yeah, absolutely, because it couldn't be anything among sane people but a popular idea. I mean, if they have such a drug war, it would seem that that would be you know one of the first things they would have done.
 
 [00:37:57] Art Bell:  
-60 percent. Yeah, I mean, most of it has got to be going for weapons and the war effort and so forth. Now, so yeah, I agree completely. Absolutely. All right, thank you.
+60%. Yeah, I mean, most of it has got to be going for weapons and the war effort and so forth. Now, so yeah, I agree completely. Absolutely. All right, thank you.
 
 [00:38:06] Caller 11 (Larry):  
 Thank you, sir.
@@ -1247,7 +1247,7 @@ All right, well you've totally freaked me out. Hold on, it's the top of the hour
 Back now to Kathleen Keating. Kathleen, you're back on the air.
 
 [01:18:08] Kathleen Keating:  
-Oh, thanks, Art. Hey, your code is now up on the page at `KathleenKeating.com`. If you want to go take a look, it is.
+Oh, thanks, Art. Hey, your code is now up on the page at `kathleenkeating.com`. If you want to go take a look, it is.
 
 [01:18:17] Art Bell:  
 Okay, I'm going to do exactly that.
@@ -1379,7 +1379,7 @@ They're not ready, and but we know in the end that the gates of hell will not pr
 I have a feeling that you would not accept an anthrax vaccination, is that correct?
 
 [01:21:46] Kathleen Keating:  
-No, I wouldn't. Would you? I mean, there is 80 percent chance that you could have some serious problems if you take the vaccine.
+No, I wouldn't. Would you? I mean, there is 80% chance that you could have some serious problems if you take the vaccine.
 
 [01:21:55] Art Bell:  
 Well, listening to Tommy Thompson tonight, he did say that in a million, some would die, one would die, some would have brain damage and other problems. But it's all a number. Life is and death. It's all a numbers game.

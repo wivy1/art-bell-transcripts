@@ -3030,7 +3030,7 @@ Do you think that?
 Yeah.
 
 [02:25:25] Art Bell:  
-Well, I guess well when I said suffer horribly, I meant insurance rates will have to plummet. I mean, if you think you'd get a lower insurance rate for an airbag or a seatbelt or something, imagine what you'd get for almost 99.9 percent accident-free probability. My God, they'd have to drop the rates right into the basement.
+Well, I guess well when I said suffer horribly, I meant insurance rates will have to plummet. I mean, if you think you'd get a lower insurance rate for an airbag or a seatbelt or something, imagine what you'd get for almost 99.9% accident-free probability. My God, they'd have to drop the rates right into the basement.
 
 [02:25:48] Ron Fink:  
 Well, I see that being a strong incentive for people to put the technology in their cars because the insurance rate will go down for those cars.

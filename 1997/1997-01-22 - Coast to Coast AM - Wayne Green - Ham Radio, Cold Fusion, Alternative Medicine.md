@@ -687,7 +687,7 @@ I would recommend it as a preventative. Why? Why wait? Why wait? I said, for hea
 All right.
 
 [00:46:06] Wayne Green:  
-Better yet, wait until you're almost dead from cancer or crippled with arthritis, and then spend the twelve dollars.
+Better yet, wait until you're almost dead from cancer or crippled with arthritis, and then spend the $12.
 
 [00:46:14] Art Bell:  
 Now, this is not your book. You're just recommending it, right?
@@ -717,7 +717,7 @@ Yes, colloidal silver. Silver. It's easy to make. My gosh, I've got a little gla
 Right. It's claimed that in the body, it it it kills
 
 [00:48:15] Wayne Green:  
-It kills what? Well, it kills virtually any microbes and so forth. And this is viruses. Yeah, viruses. Viruses. Yeah. Even the AIDS virus. Well, yes, I believe so. No, I have not seen any documentation on that. There is a book that's on my list, going to be added to my list, called "Plague Makers" by Dr. Jeffrey Fisher, and I found this at four dollars at Barnes and Noble, marked down from twenty-three. Plague Makers, The Plague Makers, and by Simon and Schuster, and it's explaining how we are creating catastrophic new epidemics. Doctors have been overusing antibiotics, with the result that more and more germs and viruses have developed resistance strains. Take tuberculosis, for instance. It was almost eliminated. Now it's back and killing over three million people a year.
+It kills what? Well, it kills virtually any microbes and so forth. And this is viruses. Yeah, viruses. Viruses. Yeah. Even the AIDS virus. Well, yes, I believe so. No, I have not seen any documentation on that. There is a book that's on my list, going to be added to my list, called "Plague Makers" by Dr. Jeffrey Fisher, and I found this at $4 at Barnes and Noble, marked down from twenty-three. Plague Makers, The Plague Makers, and by Simon and Schuster, and it's explaining how we are creating catastrophic new epidemics. Doctors have been overusing antibiotics, with the result that more and more germs and viruses have developed resistance strains. Take tuberculosis, for instance. It was almost eliminated. Now it's back and killing over three million people a year.
 
 [00:49:16] Art Bell:  
 It's true.
@@ -1399,7 +1399,7 @@ All right. Now you made an offer, I think, on the last program, if somebody woul
 Well, at that time it was 49 and it wasn't too expensive. I've since put a price of $5 on that.
 
 [01:29:31] Art Bell:  
-I see. Five bucks, huh?
+I see. 5 bucks, huh?
 
 [01:29:32] Wayne Green:  
 Well, you see, that helps me buy more books, and your listeners have been just marvelous in writing back and saying, "Hey, try this one. Here's a book that you missed." All right. And so I have about 100 books backed up here that I bought and that I'm reading as fast as I can that have been recommended by your listeners.
@@ -1486,7 +1486,7 @@ And you know, with a great deal of clarity.
 Dannion's a good friend, right?
 
 [01:37:33] Wayne Green:  
-And if you recall back in what was it, nineteen seventy six, he explained that we were going to have the Middle East War. Who was going to be in it, and what was going to happen?
+And if you recall back in what was it, 1976, he explained that we were going to have the Middle East War. Who was going to be in it, and what was going to happen?
 
 [01:37:46] Art Bell:  
 There is one great quote: "If time travel is possible, then where are the time travelers?"
@@ -2199,7 +2199,7 @@ Wayne Green, Peterborough, New Hampshire, 03458.
 Right.
 
 [02:15:17] Art Bell:  
-Right. It's five bucks, right, Wayne?
+Right. It's 5 bucks, right, Wayne?
 
 [02:15:20] Wayne Green:  
 Yep. Well, no, the list of the stuff that I have is free. That's a free- a 12-page list.

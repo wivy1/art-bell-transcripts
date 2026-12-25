@@ -538,7 +538,7 @@ That's right. You know, already we can double the lifespan of many animals. We c
 Wow!
 
 [00:41:23] Michio Kaku:  
-This mouse lives 35 percent longer just by tweaking one gene, and the age genes are now being unraveled. We have about three or four of them now that affect some animals and a few that affect humans. One of them is called progeria. In the National Enquirer, they always show pictures of children that age prematurely and are going to die of old age.
+This mouse lives 35% longer just by tweaking one gene, and the age genes are now being unraveled. We have about three or four of them now that affect some animals and a few that affect humans. One of them is called progeria. In the National Enquirer, they always show pictures of children that age prematurely and are going to die of old age.
 
 [00:41:46] Art Bell:  
 Yes, I've seen them.
@@ -1258,7 +1258,7 @@ Well, why isn't part of that hope, for example, making people smarter? Well,
 Because
 
 [01:38:23] Art Bell:  
-Instead of 10 percent of the brain, utilize 70, 80 percent, whatever.
+Instead of 10% of the brain, utilize 70, 80%, whatever.
 
 [01:38:27] Michio Kaku:  
 Yeah, we realize that a good chunk of the genes in our body handle the nervous system, and there's probably not one smart gene. There are probably hundreds, hundreds of genes which affect our intellectual ability, and so it may take us many, many decades before we can tease apart these genes. At the present time, we can only figure out the purpose of one gene at a time. We knock out one gene, and then we look at what happens. Right? Intelligence may require hundreds, thousands of genes acting in concert, and that's why the mystery of intelligence will be a mystery for maybe another century, because it'll take a many many decades before we begin to figure out how these genes interact to create the human nervous system.

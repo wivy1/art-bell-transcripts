@@ -248,7 +248,7 @@ Well, I don't need the aggravation. You can reach me through Design Seventy Thre
 Don't.
 
 [00:26:46] Wayne Green:  
-No, I got involved with radio teletype back in nineteen forty nine, and helped pioneer that. Published the first articles and then the first books on the subject, and that's what got me into publishing. And I, it was just like email at the time, where we had you know maybe fifty amateurs all around the greater New York City, and you could sit there with a teletype and talk to any of them at any time, day or night. And I kind of got that out of my system. It was a been there, done that thing for me.
+No, I got involved with radio teletype back in 1949, and helped pioneer that. Published the first articles and then the first books on the subject, and that's what got me into publishing. And I, it was just like email at the time, where we had you know maybe fifty amateurs all around the greater New York City, and you could sit there with a teletype and talk to any of them at any time, day or night. And I kind of got that out of my system. It was a been there, done that thing for me.
 
 [00:27:21] Art Bell:  
 You're not on the ARRL board of directors, right?
@@ -278,7 +278,7 @@ Well, the reason it's slipping is because 30 years ago, our blessed, our beloved
 Wow!
 
 [00:29:19] Wayne Green:  
-And it killed off almost all of the ham radio clubs back in the nineteen late forties and all through the nineteen fifties. We had over five thousand school radio clubs around the country, and these were responsible for getting new hams. And at those and in those days, the ARRL did a poll and they found that 80% of all newcomers to amateur radio were teenagers. Indeed, 50% we were either fourteen or fifteen years old because they were in high school, and this is where the clubs were. Well, this whole infrastructure got blown away within a year by that proposed rule change, And we've never rebuilt it.
+And it killed off almost all of the ham radio clubs back in the nineteen late forties and all through the 1950s. We had over five thousand school radio clubs around the country, and these were responsible for getting new hams. And at those and in those days, the ARRL did a poll and they found that 80% of all newcomers to amateur radio were teenagers. Indeed, 50% we were either fourteen or fifteen years old because they were in high school, and this is where the clubs were. Well, this whole infrastructure got blown away within a year by that proposed rule change, And we've never rebuilt it.
 
 [00:30:02] Art Bell:  
 All right, it's actually something that was called incentive licensing.
@@ -2152,7 +2152,7 @@ How then do you account for the increased skin cancer?
 Well, I think we're having increased reports of it. I'm not sure that the the amount of skin cancer is actually increasing.
 
 [01:54:02] Art Bell:  
-There was also a report that men, cancer for men since World War II, all cancers have increased non-smoking related Wayne by three hundred percent since World War II.
+There was also a report that men, cancer for men since World War II, all cancers have increased non-smoking related Wayne by 300% since World War II.
 
 [01:54:15] Wayne Green:  
 Right now, if you'll read some of the books, you'll find that this ties right in with the increase of dioxin and the increase in fluorides in our water, and that these go hand in hand. And our water is being fluorided all over the country, and the result of this seems to be an increase in cancer all over the country. And of course, dioxin has been put into our groundwater everywhere.

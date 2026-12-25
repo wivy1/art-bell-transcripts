@@ -257,7 +257,7 @@ That would be me. And by the way, two things about my website. Number one, it we
 Back now to Charles, and Charles, we were discussing why atmosphere doesn't almost immediately dissipate ball lightning.
 
 [00:22:47] Charles Cagle:  
-Okay. Well, the simple answer really is that ball lightning is reason it has escaped everyone in the sense of people knowing what it was and why there are forty different theories, because it, you know, as I said, as soon as it passes through a piece of sheet metal, 99 percent of what we understand about physics falls off on this side of the sheet metal. And but yet it keeps going, and the reason is because what we know about physics or what we have known, a lot of it has just been wrong. And
+Okay. Well, the simple answer really is that ball lightning is reason it has escaped everyone in the sense of people knowing what it was and why there are forty different theories, because it, you know, as I said, as soon as it passes through a piece of sheet metal, 99% of what we understand about physics falls off on this side of the sheet metal. And but yet it keeps going, and the reason is because what we know about physics or what we have known, a lot of it has just been wrong. And
 
 [00:23:20] Art Bell:  
 Are these things that Nikola Tesla understood or had some level of understanding that we do not today?
@@ -377,7 +377,7 @@ Well, no, not always, but typically it's always produced by, you know the scenar
 Which occurs most frequently during a thunderstorm or around a thunderstorm.
 
 [00:30:17] Charles Cagle:  
-Okay. Yeah, and they did actually a study at Oak Ridge National Laboratories among seventeen, I think it was seventeen or eighteen thousand workers that they had there a few years back, and they found that just a survey who had seen ball lightning and actually found out like 3 percent of the people had seen it, so it's not as uncommon as people might think. In fact, it's as common as being very near a lightning strike. In other words, typically people are not, you know, a hundred yards away from a lightning strike. I mean, it happens certainly.
+Okay. Yeah, and they did actually a study at Oak Ridge National Laboratories among seventeen, I think it was seventeen or eighteen thousand workers that they had there a few years back, and they found that just a survey who had seen ball lightning and actually found out like 3% of the people had seen it, so it's not as uncommon as people might think. In fact, it's as common as being very near a lightning strike. In other words, typically people are not, you know, a hundred yards away from a lightning strike. I mean, it happens certainly.
 
 [00:30:49] Art Bell:  
 Sure.

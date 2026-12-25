@@ -1292,7 +1292,7 @@ We're going to be back. You know, this you can't just be the only. We're the lar
 Right.
 
 [01:26:40] Mark McLaughlin:  
-And so the Europeans are showing some very forthright and aggressive action. I don't know how they're actually going to pull it off. Germany has outlawed nuclear power. They intend to phase it out. Right now, they get 32 percent of their electricity from nuclear power plants.
+And so the Europeans are showing some very forthright and aggressive action. I don't know how they're actually going to pull it off. Germany has outlawed nuclear power. They intend to phase it out. Right now, they get 32% of their electricity from nuclear power plants.
 
 [01:26:57] Art Bell:  
 I'll tell you how they're going to pull it off. They're socialists.
@@ -1421,7 +1421,7 @@ I don't know. After hearing what you said about hydrogen, I don't have the sligh
 I felt like I burst the bubble there, you know. Plus, the fuel cells themselves use, you know, platinum and things, a very expensive metal, and they're a little bit pricey. So, but over time, they will come down, and you know, they probably are better and more fuel-efficient. Like we didn't talk about the hybrid vehicles, you know, that are better out now.
 
 [01:31:52] Art Bell:  
-That good. I would like to talk about the hybrids. I have most of my driving, even though I have two. We have two other cars that are sort of muscle cars that I have because I like them. So there, I get a lot of criticism about that. I don't care. Most of the time, ninety percent of our driving, I have a Geo Metro, and we do ninety percent of our driving in that Geo Metro. Only time we drive the other cars is for pure d power beneath me fun. If you follow,
+That good. I would like to talk about the hybrids. I have most of my driving, even though I have two. We have two other cars that are sort of muscle cars that I have because I like them. So there, I get a lot of criticism about that. I don't care. Most of the time, 90% of our driving, I have a Geo Metro, and we do 90% of our driving in that Geo Metro. Only time we drive the other cars is for pure d power beneath me fun. If you follow,
 
 [01:32:22] Mark McLaughlin:  
 Got it.
@@ -2408,7 +2408,7 @@ That's how I understand it. Yes, sir.
 And so to perform as today's cars advertise, everybody loves them to perform zero to sixty and whatever it is. You know, if that's your trip, then it's going gonna, it's still gonna use gasoline, folks. West of the Rockies, you're on the air.
 
 [02:23:20] Caller 19:  
-I'll try to be quick, but I have a question and a comment. First of all, do you know in this country we use five percent more power each year, so maybe solar power isn't such a bad idea, anyways. And maybe ever heard of saltwater power?
+I'll try to be quick, but I have a question and a comment. First of all, do you know in this country we use 5% more power each year, so maybe solar power isn't such a bad idea, anyways. And maybe ever heard of saltwater power?
 
 [02:23:37] Art Bell:  
 Saltwater power?

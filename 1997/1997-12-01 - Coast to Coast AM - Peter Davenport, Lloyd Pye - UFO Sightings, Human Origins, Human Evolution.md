@@ -1418,7 +1418,7 @@ Lloyd, and younger than an idiot savant. How do we know that they're using all o
 Oh no, no, no. They're not at all. Don't. I. I thought I made it clear. And let me reiterate. They're only using a narrow finger of ability. They, in other words, they have. If you imagine the partition is just a screen, there's a little tear, like a hole in it, where they can reach in and do these phenomenal things in math, in music, whatever.
 
 [02:39:43] Art Bell:  
-But they're not accessing the whole ninety percent?
+But they're not accessing the whole 90%?
 
 [02:39:45] Lloyd Pye:  
 No, no, just a narrow finger of light shining through the hole. They can go in there and see to that extent, but to us, it's blindingly phenomenal what they can do. Their abilities so much outstrip our normal geniuses, it's not even.

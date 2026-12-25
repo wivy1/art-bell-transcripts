@@ -257,7 +257,7 @@ Yeah. Well, well, all right.
 I be-
 
 [00:35:53] Art Bell:  
-Sure. I suppose if all the demons were exorcised, then there'd be nobody left to do the evil that is so rampant out there right now. And Father Martin did say that the speed with which evil is increasing in the world is frightening indeed. And that was some time ago. He was referring to about an 800 percent increase in New York alone, and it seems to be on the increase everywhere. So, hmm, that fellow might have something. First time caller line, you are on the air. Hello.
+Sure. I suppose if all the demons were exorcised, then there'd be nobody left to do the evil that is so rampant out there right now. And Father Martin did say that the speed with which evil is increasing in the world is frightening indeed. And that was some time ago. He was referring to about an 800% increase in New York alone, and it seems to be on the increase everywhere. So, hmm, that fellow might have something. First time caller line, you are on the air. Hello.
 
 [00:36:29] Caller 5 (Garrett):  
 Hey, how's it going?
@@ -1202,7 +1202,7 @@ Next to Archie Bunker territory?
 What do you think we ought to be doing? In other words, if you could reshape America and the world's policy on the peaceful uses of nuclear power, how would you have it set up?
 
 [01:39:18] Michio Kaku:  
-Well, I think we should first of all admit that the Atoms for Peace program let the cat out of the bag. I'm a physicist. There's no law of physics really separating commercial from weapons technology. It's the same technology. You just increase the enrichment level from three percent to ninety percent. That's it. That's the difference. The Indians discovered this. That's why they detonated their first bomb in the 1970s using an experimental CANDU reactor. They took this Atoms for Peace program, which was never designed to make bombs, but the physics is the same. The Indians were not stupid; they surreptitiously refined the nuclear waste, and they detonated their first bomb in the 1970s.
+Well, I think we should first of all admit that the Atoms for Peace program let the cat out of the bag. I'm a physicist. There's no law of physics really separating commercial from weapons technology. It's the same technology. You just increase the enrichment level from 3% to 90%. That's it. That's the difference. The Indians discovered this. That's why they detonated their first bomb in the 1970s using an experimental CANDU reactor. They took this Atoms for Peace program, which was never designed to make bombs, but the physics is the same. The Indians were not stupid; they surreptitiously refined the nuclear waste, and they detonated their first bomb in the 1970s.
 
 [01:40:02] Art Bell:  
 That's true.

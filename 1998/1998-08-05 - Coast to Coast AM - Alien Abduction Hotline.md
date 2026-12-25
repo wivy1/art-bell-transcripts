@@ -1612,7 +1612,7 @@ A SeaFirst bank branch was robbed in Shoreline. FBI agent Shawn Johnson says the
 In Seattle, most of our bank robbers tend to be drug addicts, predominantly heroin.
 
 [02:10:52] Eric Kirschner:  
-So far this year, there have been 154 bank robberies in Washington. In 1997, there were a total of 328 heists. Johnson says about 90 percent of those that commit the crimes are eventually caught. A federal judge may decide today how much testimony is needed from Microsoft chairman Bill Gates. KOMO's George Lynn reports.
+So far this year, there have been 154 bank robberies in Washington. In 1997, there were a total of 328 heists. Johnson says about 90% of those that commit the crimes are eventually caught. A federal judge may decide today how much testimony is needed from Microsoft chairman Bill Gates. KOMO's George Lynn reports.
 
 [02:11:10] George Lynn:  
 Gates is a busy man, so busy that the company says he cannot provide two days of videotaped testimony before trial begins. Federal and state antitrust officials have asked a judge to order Gates to be available for two days of testimony, but the company says one eight-hour session is good enough. Microsoft says Gates has already answered everyone's questions. Trial is set to begin September eighth. George Lynn, Seattle.

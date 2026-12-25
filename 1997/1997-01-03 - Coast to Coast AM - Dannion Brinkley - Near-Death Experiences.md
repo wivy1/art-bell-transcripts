@@ -2391,7 +2391,7 @@ Man. That's serious work because I know your books are in all the bookstores, di
 Well, $16.24.
 
 [03:24:57] Art Bell:  
-24 cents.
+24¢.
 
 [03:24:57] Dannion Brinkley:  
 And cost me $1.24 to send it to you. And this is the hardback. This is not paperback. This is the hardback. These are hardback... are *Saved by the Light* and *At Peace in the Light*.

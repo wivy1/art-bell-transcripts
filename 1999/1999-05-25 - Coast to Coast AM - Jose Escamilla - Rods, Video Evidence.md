@@ -1585,7 +1585,7 @@ Would be the only thing that would allow it to do it.
 That's a good observation.
 
 [01:36:20] Jose Escamilla:  
-I agree, hundred percent. But we only have one shot. The only thing - the only one against a tornadic wind or a tornadic cyclone. If I had an overabundance of evidence and video,
+I agree, 100%. But we only have one shot. The only thing - the only one against a tornadic wind or a tornadic cyclone. If I had an overabundance of evidence and video,
 
 [01:36:30] Art Bell:  
 In other words, as a researcher, I understand you're trying to - anything that is not repeatable in terms of observation and video, you put into your gray basket.

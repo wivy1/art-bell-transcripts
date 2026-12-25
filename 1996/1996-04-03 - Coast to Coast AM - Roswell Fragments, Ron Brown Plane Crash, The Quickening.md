@@ -2180,13 +2180,13 @@ Yeah. Well, on on the top of a roof. What do you What do you think about about a
 Well, in general, the higher you can get, the better. But but anything at all is better than say a whip antenna. Yeah. If
 
 [02:36:29] Caller 28 (Rod):  
-You no, oh no, that's what I mean because right now I got Have you heard of ever heard of a Hallicrafters radio back in nineteen sixty?
+You no, oh no, that's what I mean because right now I got Have you heard of ever heard of a Hallicrafters radio back in 1960?
 
 [02:36:38] Art Bell:  
 Sir, I've owned several. I had a Hallicrafters S-32, S-38.
 
 [02:36:44] Caller 28 (Rod):  
-Okay, I got like an SW101 or something from like nineteen fifty nine, all tube radio. I got it in my closet. The AM don't work, but all the shortwave bands work.
+Okay, I got like an SW101 or something from like 1959, all tube radio. I got it in my closet. The AM don't work, but all the shortwave bands work.
 
 [02:36:54] Art Bell:  
 Yes,

@@ -35,7 +35,7 @@ Well, you've got some really shocking news now. Let me ask you this: Is everythi
 No, it does not change it. Other than I believe that we can change the percentage of the reasons why we have the Gulf War illness right now. We talked initially about biological and chemical being a certain percentage of the problem. I believe now that biological, if you include the vaccines, now to cause about 70% of the problems Gulf War veterans are having right now, then the remaining 30% would be related to depleted uranium, the chemical and biological issues.
 
 [00:06:12] Art Bell:  
-So about seventy percent of all the problems you believe now are biological in nature, not chemical.
+So about 70% of all the problems you believe now are biological in nature, not chemical.
 
 [00:06:18] Joyce Riley:  
 That's correct, and I think that what the Pentagon is doing with the chemical issues surrounding Khamisiyah et cetera are just nothing but red herrings. They're wanting people to focus on these issues. They are not the issue. The chemical issue does not spread a disease into the general population, and we are seeing a spread of this disease.
@@ -311,7 +311,7 @@ Yes, they are able to do that. But most Gulf War veterans, I will tell you, don'
 But have you seen it in cases of Mike? I can never say it. Microplasma incognitus.
 
 [00:30:03] Joyce Riley:  
-I have heard, yes, I have gotten reports of it. Yes, I have. And Dr. Nicolson has told me about this also. Certainly, he has is much more in tune with the lab results than I am. And yes, he is seeing that a decrease. There is an assault to the immune system. We are finding these patients that are getting overwhelming infections similar to what you would get with HHV6, human herpes virus six. They are getting. I can tell you right now that about 50 percent of the Gulf War veterans I talk to now have herpes, and swear to me they have not been unfaithful. They have condylomata. They have different types of sexually transmitted diseases without being.
+I have heard, yes, I have gotten reports of it. Yes, I have. And Dr. Nicolson has told me about this also. Certainly, he has is much more in tune with the lab results than I am. And yes, he is seeing that a decrease. There is an assault to the immune system. We are finding these patients that are getting overwhelming infections similar to what you would get with HHV6, human herpes virus six. They are getting. I can tell you right now that about 50% of the Gulf War veterans I talk to now have herpes, and swear to me they have not been unfaithful. They have condylomata. They have different types of sexually transmitted diseases without being.
 
 [00:30:42] Art Bell:  
 Wait a minute. What percentage of Gulf War veterans have herpes.
@@ -422,7 +422,7 @@ Yes, it is. Lyme disease. Yes, it is. And we're finding that a lot of these dise
 All right, here's another fact for you. I remember Joyce saying in a previous interview that the Gulf War syndrome seems to be contagious. Is that true? And if so, does she have any kind of information on AIDS being contagious? I have seen recent evidence of it being possibly transmitted through sweat. We heard recently of a kiss transmitting AIDS. Has she heard or talked with Dr. Len Horowitz? I remember him on your show saying he had proof that the Sloan Foundation created AIDS, and possibly Ebola. So let's move back. Do you still believe that whatever this is is contagious?
 
 [00:49:00] Joyce Riley:  
-Absolutely, not a doubt in my mind. Over eighty percent of the people that contact us at the American Gulf War Veterans Association now report having transferred the disease to at least one other person.
+Absolutely, not a doubt in my mind. Over 80% of the people that contact us at the American Gulf War Veterans Association now report having transferred the disease to at least one other person.
 
 [00:49:11] Art Bell:  
 80%.
@@ -818,7 +818,7 @@ Well, yes, yes. The basis of it was the El Niño effect, which has broadened int
 Right.
 
 [01:31:32] Stan Deyo:  
-As you recall, probably two or three months ago, we noticed on the naval maps of the sea surface temperature maps that something very unusual was building up, and we didn't realize at the time it was going to get quite as bad as it has. But we knew it was unusual. It was already at something like three hundred percent of what it was the year before for the same time. Now I haven't done the exact figures, but I know we're up close to five hundred percent of what it was last year at the worst, and we thought that was bad. You know, back in May of last year, already coffee and wheat prices on the futures exchange are starting to soar, which is an indicator that down line everyone else is thinking we're going to have crop failures from flooding and hail and drought and we're already feeling it here in Australia. There's our southern Australian crops are already endangered. Just got the news yesterday from the exchange.
+As you recall, probably two or three months ago, we noticed on the naval maps of the sea surface temperature maps that something very unusual was building up, and we didn't realize at the time it was going to get quite as bad as it has. But we knew it was unusual. It was already at something like 300% of what it was the year before for the same time. Now I haven't done the exact figures, but I know we're up close to 500% of what it was last year at the worst, and we thought that was bad. You know, back in May of last year, already coffee and wheat prices on the futures exchange are starting to soar, which is an indicator that down line everyone else is thinking we're going to have crop failures from flooding and hail and drought and we're already feeling it here in Australia. There's our southern Australian crops are already endangered. Just got the news yesterday from the exchange.
 
 [01:32:26] Art Bell:  
 Okay, we have been having right here in my little town storm after storm, dumping not only rain but hail as well. It's horrendous, absolutely horrendous, Stan. And it looks like there's no immediate relief in sight. I mean, cars floating down the street, that kind of thing. I would take it that would be just the beginning.

@@ -550,7 +550,7 @@ I do believe we are in a religious war. I think that's been happening since '93 
 Right.
 
 [00:40:08] Caller 12 (Christine):  
-It's a world war. It's a religious war, and I totally disagree with that Lutheran pastor. I don't think we brought it on ourselves at all, but I think freedom comes with a very high price. And my father paid the price. My husband paid the price. And I just support our men and women over there 100 percent. I don't really think we're getting the truth of what the troops are really going through.
+It's a world war. It's a religious war, and I totally disagree with that Lutheran pastor. I don't think we brought it on ourselves at all, but I think freedom comes with a very high price. And my father paid the price. My husband paid the price. And I just support our men and women over there 100%. I don't really think we're getting the truth of what the troops are really going through.
 
 [00:40:35] Art Bell:  
 Why do you think there is so much spreading hatred against America in the Islamic world?

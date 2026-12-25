@@ -1057,7 +1057,7 @@ Oh, sure will.
 Thank you.
 
 [01:02:33] Caller 15 (Jim):  
-Okay, a couple things. First off, in case you haven't heard, ID Four has brought in approximately ninety-four million dollars in the first week. That includes the sneak day, the day before, when a bunch of theaters had it.
+Okay, a couple things. First off, in case you haven't heard, ID Four has brought in approximately $94 million in the first week. That includes the sneak day, the day before, when a bunch of theaters had it.
 
 [01:02:47] Art Bell:  
 Right.
@@ -1201,7 +1201,7 @@ Okay,
 It's a terrible idea. Why? Gold, because gold, for example, needs to be stored. It costs to store. It does not provide a return on your investment. It may hedge you against inflation, but Pat Robertson has been saying for two years that gold is going to go to $500 an ounce, and it's done nothing but go down. And
 
 [01:08:09] Art Bell:  
-Yes, but yes, but the stock market has been going up, and when that is the case, and everything is relatively hunky-dory. That's right. Gold either hangs around just below four hundred dollars, or even drops. But let a hint of trouble come along, and believe me, sir, you look down a road a few years, and it's a common.
+Yes, but yes, but the stock market has been going up, and when that is the case, and everything is relatively hunky-dory. That's right. Gold either hangs around just below $400, or even drops. But let a hint of trouble come along, and believe me, sir, you look down a road a few years, and it's a common.
 
 [01:08:29] Caller 17:  
 I disagree with you completely. Even if it is, gold is an inappropriate investment for for the individual investor. It's just there's just so many things out there that are better.
@@ -3048,7 +3048,7 @@ Seven dogs.
 You should be on my paranoid line, not here. You have thirty-nine cats and seven dogs. That's impossible.
 
 [02:14:58] Caller 39 (Kevin):  
-Well, that's how many I have, and it takes it takes probably about forty dollars worth of food a week to feed them.
+Well, that's how many I have, and it takes it takes probably about $40 worth of food a week to feed them.
 
 [02:15:04] Art Bell:  
 How did you end up with that many cats?

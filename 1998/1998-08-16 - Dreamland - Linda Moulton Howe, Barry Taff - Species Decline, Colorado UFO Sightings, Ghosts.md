@@ -1046,7 +1046,7 @@ The activists were handing out pro democracy leaflets. Meanwhile, balloonist Ste
 We're pretty close to 090, which is due east, and so the maneuver it did succeed, and we're very happy with it.
 
 [01:57:24] Russ Rothman:  
-Alan Blount is Fossett's director of mission control. Fossett's over the Indian Ocean. He hopes to hit Australia in a couple of days. This is USA Radio News. Union maintenance workers for Conrail struck the railroad, 3,400 walking off the job over the use of outside contractors. Conrail contends that strike is illegal and is now seeking a court order to end the walkout. The producer price index suggests an increase of two tenths of one percent. Cynthia Latta is with Standard & Poor's DRI.
+Alan Blount is Fossett's director of mission control. Fossett's over the Indian Ocean. He hopes to hit Australia in a couple of days. This is USA Radio News. Union maintenance workers for Conrail struck the railroad, 3,400 walking off the job over the use of outside contractors. Conrail contends that strike is illegal and is now seeking a court order to end the walkout. The producer price index suggests an increase of two tenths of 1%. Cynthia Latta is with Standard & Poor's DRI.
 
 [01:58:25] Cynthia Latta:  
 It was another boring number. 0.2 percent may seem high when you've seen minus point one and zero, but most of that reflected an increase in auto prices, and that's simply an artifact of the fact that incentive programs and buyer loyalty discount coupons all expired at the end of June.
@@ -1217,7 +1217,7 @@ This one got to me a little bit. God, if I would feel a cat jump in my lap, I kn
 I guess because see, if something isn't a direct or implied threat, it doesn't bother me. If something put the gun to my head, I'm going to jump. If I see a knife coming at me, I'm going to run. If I see a car plunging towards me, or I'm going to, you know, move. But these things, I'm not. Well, except for one of the cases we discussed earlier, generally are not threatening. It's just that we don't know what it is, so we have a fight or flight response.
 
 [02:15:58] Art Bell:  
-You bet. Now, things flying through the air, knives, that sort of thing, or a book chasing me. I just, I absolutely couldn't handle that. Would you say again? This represents this kind of real physical manifestation that we're talking about here. Represents what? About ten percent of the cases.
+You bet. Now, things flying through the air, knives, that sort of thing, or a book chasing me. I just, I absolutely couldn't handle that. Would you say again? This represents this kind of real physical manifestation that we're talking about here. Represents what? About 10% of the cases.
 
 [02:16:17] Barry Taff:  
 Probably five.

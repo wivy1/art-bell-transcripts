@@ -310,7 +310,7 @@ Yep.
 All right, Vinny. you're gonna have to get good and close to the phone and speak up so everybody can hear you. let's have it.
 
 [00:27:14] Caller 6 (Vinny):  
-All right. I used to drive a taxi cab for a company here in Burlington, and one of the drivers found a duffel bag full of hundred dollar bills, and he turned it into the company owner.
+All right. I used to drive a taxi cab for a company here in Burlington, and one of the drivers found a duffel bag full of $100 bills, and he turned it into the company owner.
 
 [00:27:25] Art Bell:  
 Really?
@@ -322,7 +322,7 @@ He did.
 And right there, right there, a lot of people are gonna have a problem. A whole duffel bag full of hundreds. Oh man.
 
 [00:27:33] Caller 6 (Vinny):  
-Hundred dollar bills. Yeah. And he turned it over to the company owner, who said that he was gonna wait and see if the money was claimed, and apparently the money was never claimed, and he gave a portion of the money to this guy and kept the rest, and now he seems to be buying up a lot of the other companies, like a limo company and other airport taxi services.
+$100 bills. Yeah. And he turned it over to the company owner, who said that he was gonna wait and see if the money was claimed, and apparently the money was never claimed, and he gave a portion of the money to this guy and kept the rest, and now he seems to be buying up a lot of the other companies, like a limo company and other airport taxi services.
 
 [00:27:57] Art Bell:  
 Wait a minute! Now the taxi driver turned it over to his boss. The boss waited for somebody to claim it. Uh huh. Nobody did, and then he kept a lot of the money.
@@ -358,7 +358,7 @@ Let me ask your caller there.
 All right.
 
 [00:28:49] Caller 7:  
-I mean, this is such a stupid story. Did the hundred-dollar bills have Howard Stern on them or something?
+I mean, this is such a stupid story. Did the $100 bills have Howard Stern on them or something?
 
 [00:28:57] Art Bell:  
 No, I take it they were real hundreds, right, sir? Vinnie. Excuse me. They were real hundreds, right?
@@ -367,7 +367,7 @@ No, I take it they were real hundreds, right, sir? Vinnie. Excuse me. They were 
 Yes.
 
 [00:29:04] Art Bell:  
-Real hundred-dollar bills. Yes, they were. That's what I thought. All right, west of the Rockies, you're on the air. Vinnie's story: truth or trash?
+Real $100 bills. Yes, they were. That's what I thought. All right, west of the Rockies, you're on the air. Vinnie's story: truth or trash?
 
 [00:29:11] Caller 8:  
 Truth.
@@ -1073,7 +1073,7 @@ Sure.
 So I went to the casino, came back out, and as I was coming out, I was walking by some bushes, and I saw some money laying there. So I picked it up, and it was $40. You know, it was no big deal. So I thought, well, you know, I got a got another week before I get paid, before I get my first paycheck. So I kept $20 to get me through, and I went back into the casino, and you know, I like to play slot machines every now and then. Sure. And they had one of the one of their slot machines was a was a progressive quarter machine, and the jackpot was was up to like $72,000. Wow! So I went in there and I got $20 in in quarters, and on the third, my third pull, I hit the progressive jackpot $72,000. Wow! No kidding. Okay, now this is only the first part of the story.
 
 [00:52:56] Art Bell:  
-All right. So you hit a seventy two thousand dollar jackpot, right? With found with found money.
+All right. So you hit a $72,000 jackpot, right? With found with found money.
 
 [00:53:02] Caller 25 (Roger):  
 Exactly. All right. Like I said, I kept twenty for myself.
@@ -2420,7 +2420,7 @@ Yeah, they are. They're about twenty twenty five bucks a piece.
 Figures, yeah.
 
 [01:47:03] Caller 71 (Angel Eyes):  
-And he couldn't go after my neon tetras for four bucks, right? He had to go after the good one.
+And he couldn't go after my neon tetras for 4 bucks, right? He had to go after the good one.
 
 [01:47:08] Art Bell:  
 Yeah.
@@ -3514,7 +3514,7 @@ Oh, no, I understand, but in money,
 it's a lot.
 
 [02:28:22] Art Bell:  
-Let's see, an ounce of gold is worth something short of four hundred dollars right now, right?
+Let's see, an ounce of gold is worth something short of $400 right now, right?
 
 [02:28:26] Caller 95 (Seth):  
 That's right. Times sixteen.

@@ -78,7 +78,7 @@ Right, and Dr. Sky headed up on his website for five days prior to the blackout 
 Maybe we ought to talk to Doctor Sky. All right. Well, now, how do you tie this into Phoenix?
 
 [00:27:06] Caller 1 (Steve):  
-In Phoenix, we had a pipeline running from Tucson into Phoenix that provided thirty percent of our fuel, one hundred thousand barrels of fuel a day, are used in the Phoenix area. It only provided thirty percent of that fuel. When the pipeline broke, they immediately got the truck lines moving and bringing in the fuel through alternate sources. And according to the local news reports, they were bringing in one hundred and eighty thousand barrels of fuel a day. But yet, the price of gas jumped to four dollars a gallon.
+In Phoenix, we had a pipeline running from Tucson into Phoenix that provided 30% of our fuel, one hundred thousand barrels of fuel a day, are used in the Phoenix area. It only provided 30% of that fuel. When the pipeline broke, they immediately got the truck lines moving and bringing in the fuel through alternate sources. And according to the local news reports, they were bringing in one hundred and eighty thousand barrels of fuel a day. But yet, the price of gas jumped to four dollars a gallon.
 
 [00:27:36] Art Bell:  
 Oh, sure. Well, they raise it. You know, if the sun comes up at an odd angle, they raise the price on gasoline. So, I mean, but what does that have to do with the East Coast?
@@ -875,7 +875,7 @@ I mean, a billion dollars a day of black gold. That black gold is being spent to
 It is. So go ahead.
 
 [01:33:33] Craig Winn:  
-Okay, let me read the the definition right out of the the Koran. It's eighty percent of the mosques in America, in fact, in the free world, are built by the. the Fahd family in Saudi Arabia. So this definition that I'm going to read is out of the Quran that the Fahd family not only translated but is in all of the mosques in the in the in the Western world.
+Okay, let me read the the definition right out of the the Koran. It's 80% of the mosques in America, in fact, in the free world, are built by the. the Fahd family in Saudi Arabia. So this definition that I'm going to read is out of the Quran that the Fahd family not only translated but is in all of the mosques in the in the in the Western world.
 
 [01:33:58] Art Bell:  
 All right.
@@ -947,7 +947,7 @@ Nationalized. They were they were taken from American shareholders without any c
 So then you would have our military take back the oil.
 
 [01:38:41] Craig Winn:  
-I would, and what I would make certain is that 100 percent of the money for that oil goes to positive humanitarian things, and that zero percentage of it goes to manufacture more terrorists. And if you were to do that, you'd have a profound impact on terrorism because literally it runs on money.
+I would, and what I would make certain is that 100% of the money for that oil goes to positive humanitarian things, and that zero percentage of it goes to manufacture more terrorists. And if you were to do that, you'd have a profound impact on terrorism because literally it runs on money.
 
 [01:38:58] Art Bell:  
 Well, then, are you proposing we invade Saudi Arabia, for example?
@@ -1568,7 +1568,7 @@ But what does that have to do with the price of tea in Palestine?
 They embrace no. They embrace any gesture of of moral and cultural acceptance.
 
 [02:20:09] Art Bell:  
-Okay, fine. But you see, Craig admits that a good ninety or ninety-five percent would be of the persuasion you're discussing. We're talking about, you know, a small percentage of fundamentalists who have, I will use the word, interpreted the Koran in in a way that suggests that infidels should simply be killed. Those are the folks that I'm talking about, caller.
+Okay, fine. But you see, Craig admits that a good 90 or 95% would be of the persuasion you're discussing. We're talking about, you know, a small percentage of fundamentalists who have, I will use the word, interpreted the Koran in in a way that suggests that infidels should simply be killed. Those are the folks that I'm talking about, caller.
 
 [02:20:32] Caller 9 (Michael):  
 Well, actually, the people, the 19 hijackers, when you read their diaries,

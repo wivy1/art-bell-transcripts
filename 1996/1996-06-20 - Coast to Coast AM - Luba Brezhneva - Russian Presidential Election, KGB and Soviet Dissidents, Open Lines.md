@@ -495,7 +495,7 @@ Oh, please, please be careful. Don't trust people around you because a lot of cr
 Really?
 
 [00:56:55] Luba Brezhneva:  
-Yes. One of my friends spent four months in the hospital. just because he had three hundred dollars in his pocket, and I don't know.
+Yes. One of my friends spent four months in the hospital. just because he had $300 in his pocket, and I don't know.
 
 [00:57:07] Art Bell:  
 So better not carry large amounts of money.
@@ -1255,7 +1255,7 @@ Okay, well, I'll grant you that.
 And I'm not saying, look, I'm not saying that it may not change. I'm just saying that with the revelations over the last oh I don't know two or three weeks there was a dip in the president's popularity and it popped right back again.
 
 [02:00:53] Caller 19 (JD):  
-Right. Well, I agree. That's that's kind of disturbing. And anytime you have a poll that shows a, you know, 60 percent or 70 percent or whatever it is doesn't don't trust him, you know, and but 50 something percent will still vote for him. That is very disturbing. And I think, but I do think I'll stand by. I think that that the polls are flawed at this point. And I think maybe as we get a little closer, maybe more people will be inclined to participate. But I think at this point, I think you have so many people, and I think they're basically conservatives that are just not wanting to to opt into the into the poll.
+Right. Well, I agree. That's that's kind of disturbing. And anytime you have a poll that shows a, you know, 60% or 70% or whatever it is doesn't don't trust him, you know, and but 50 something percent will still vote for him. That is very disturbing. And I think, but I do think I'll stand by. I think that that the polls are flawed at this point. And I think maybe as we get a little closer, maybe more people will be inclined to participate. But I think at this point, I think you have so many people, and I think they're basically conservatives that are just not wanting to to opt into the into the poll.
 
 [02:01:29] Art Bell:  
 Well, sir, I would say to you, if it feels better for you to believe that, I'm happy for you, and have a good night.

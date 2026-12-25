@@ -1881,7 +1881,7 @@ And the thing is, a bank here in the United States today will pay you 3, 4, mayb
 Correct.
 
 [01:41:01] Edmund Pankau:  
-In most of these countries, where your money is just as, if not more, secure, you get nine or ten percent, and you don't have to go to somebody that says we'll set this up for you. You can very legitimately go to one of the major banks, like a Barclays Bank in Belize, open an account. It's all in your name. It's all yours to do. You manage it. You direct it. It's just like a bank account in the U.S.
+In most of these countries, where your money is just as, if not more, secure, you get 9 or 10%, and you don't have to go to somebody that says we'll set this up for you. You can very legitimately go to one of the major banks, like a Barclays Bank in Belize, open an account. It's all in your name. It's all yours to do. You manage it. You direct it. It's just like a bank account in the U.S.
 
 [01:41:30] Art Bell:  
 Interesting, but of course now South America is in the middle of a financial crisis.

@@ -2136,7 +2136,7 @@ Yeah, definitely. That would be better because I've got the Baygen with the ligh
 You know, it's not designed to be the world's answer to light the darkness of the night, but it will. It will light. I mean, if your power went off and it was dark in the house, it'd beat the hell out of a candle.
 
 [02:56:07] Caller 10 (Daryl):  
-Oh, I totally agree. Hundred percent. Yeah, yeah. Now, is that eight light array on the new flashlight? Is that the same deal as the thirty bucks or whatever?
+Oh, I totally agree. 100%. Yeah, yeah. Now, is that eight light array on the new flashlight? Is that the same deal as the thirty bucks or whatever?
 
 [02:56:19] Art Bell:  
 Yeah, it's just thirty. I forget what it is. Maybe it's more. You'd have to call Bob Crane and ask. Yeah, it's just out catalog. It's just out. I mean,

@@ -905,7 +905,7 @@ Granted.
 So for me, it's perfectly okay to just say I don't know. We don't know. We don't have a good explanation for it. Let's just leave it at that.
 
 [01:09:57] Art Bell:  
-But see, that's not perfectly okay to say that. It's perfectly okay to say there's ten percent we cannot explain. But wouldn't that justify a serious scientific investigation of that? Was a yes?
+But see, that's not perfectly okay to say that. It's perfectly okay to say there's 10% we cannot explain. But wouldn't that justify a serious scientific investigation of that? Was a yes?
 
 [01:10:09] Michael Shermer:  
 Yeah.
@@ -1498,7 +1498,7 @@ Right. That's very important.
 There's a good article in today's New York Times Magazine about the faith of George W. Bush, and he shows the article shows that when you have a deep faith commitment that you're absolutely right no matter what, then you cannot be steered in a different direction no matter what the evidence is, and that's scary. That's not what you want in a political leader in a complex world that's always changing. You need somebody who's flexible. There's plenty I like about George Bush, but this is really a serious problem. You know that's
 
 [01:53:55] Art Bell:  
-Really cool. In a political leader, you know, before I even asked, I got so much more in terms of an answer to that question than I expected. Only forty percent of the audience hated you before I asked that question. Now sixty percent of the audience hates you. Oh, okay. You've made a definitive and strong political statement that I didn't expect.
+Really cool. In a political leader, you know, before I even asked, I got so much more in terms of an answer to that question than I expected. Only 40% of the audience hated you before I asked that question. Now 60% of the audience hates you. Oh, okay. You've made a definitive and strong political statement that I didn't expect.
 
 [01:54:16] Michael Shermer:  
 Well, it's on a specific question, though.

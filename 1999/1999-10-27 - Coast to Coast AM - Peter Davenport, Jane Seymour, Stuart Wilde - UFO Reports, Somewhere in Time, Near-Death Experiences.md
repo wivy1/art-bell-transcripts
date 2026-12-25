@@ -1478,7 +1478,7 @@ At the Crowne Plaza Hotel tomorrow night at six o'clock.
 Ooh. All right. And then?
 
 [02:19:37] Stuart Wilde:  
-And then down in San Diego, I don't know the address, but people can check it out at `Powersource.com` forward slash Wilde, W-I-L-D-E.
+And then down in San Diego, I don't know the address, but people can check it out at `powersource.com` forward slash Wilde, W-I-L-D-E.
 
 [02:19:46] Art Bell:  
 Okay. All right. But at least you know where you're going to be in San Francisco. Wildcard line, you're on the air with Wilde. Hello.

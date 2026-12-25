@@ -188,7 +188,7 @@ Well, I guess, but once again, that that deals with the whole morality of the co
 Yes.
 
 [00:20:09] Sean David Morton:  
-It's not that Clinton is immoral. I mean, I could handle it if he was immoral. It's that he's amoral. Amoral. Is that he doesn't even know that, and it's like asking people today. Well, if you did a wrong thing and you didn't get caught, is it all right? And you know, 70 percent of the people will probably say, well, as long as I didn't get caught, it's fine. You know, I mean, I think that has a lot to say with the rather sorry state of the country.
+It's not that Clinton is immoral. I mean, I could handle it if he was immoral. It's that he's amoral. Amoral. Is that he doesn't even know that, and it's like asking people today. Well, if you did a wrong thing and you didn't get caught, is it all right? And you know, 70% of the people will probably say, well, as long as I didn't get caught, it's fine. You know, I mean, I think that has a lot to say with the rather sorry state of the country.
 
 [00:20:33] Art Bell:  
 Well, look at Nixon. I mean, look at Nixon. Now, had he burned the tapes in the first place, we would never have been aware. He would have, to all the world, seemed a wonderful president who opened up China and did a lot of other good things and was a firm hand at the helm and all the rest of it would have been regarded very differently by history.

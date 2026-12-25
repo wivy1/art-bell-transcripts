@@ -1634,7 +1634,7 @@ There are a number of practical reasons, but the best way to use it is to look a
 You bet.
 
 [01:55:25] Edward A. Dames:  
-That's what we. That's what I use remote viewing for. It doesn't mean you're going to be a hundred percent happy or fulfilled, but you're going to be a whole lot more so than if you didn't, if you weren't equipped or armed with that kind of knowledge. It's coming from a very, it's coming from the universal mind, what we call the matrix, and that's why the tool can be so very powerful.
+That's what we. That's what I use remote viewing for. It doesn't mean you're going to be 100% happy or fulfilled, but you're going to be a whole lot more so than if you didn't, if you weren't equipped or armed with that kind of knowledge. It's coming from a very, it's coming from the universal mind, what we call the matrix, and that's why the tool can be so very powerful.
 
 [01:55:47] Art Bell:  
 You are about to get married.

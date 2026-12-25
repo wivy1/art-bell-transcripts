@@ -1277,7 +1277,7 @@ Exactly. You've been talking this in for quite some time. The format of your sho
 Yeah, that might be one way of looking at it. I suppose. Yeah, I suppose. I suppose I can think of it that way. That I've been doing this for some years now, and.
 
 [01:33:27] Mark Hazlewood:  
-I mean, a lot of the people, the listeners of your show, that they're rare. They probably have fifty percent of what is to be known to realize this. Fifty plus percent, some have a hundred.
+I mean, a lot of the people, the listeners of your show, that they're rare. They probably have 50% of what is to be known to realize this. Fifty plus percent, some have a hundred.
 
 [01:33:40] Art Bell:  
 All right.

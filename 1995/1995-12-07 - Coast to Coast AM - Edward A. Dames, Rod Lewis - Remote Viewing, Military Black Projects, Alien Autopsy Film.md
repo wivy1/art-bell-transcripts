@@ -1479,7 +1479,7 @@ To induce a out-of-body experience. And some of his clients, I believe, the Depa
 Well, when I saw the Nightline program the other night, I, you know, this whole Roswell, Socorro business, right? The government, of course, originally said it's a flying saucer. Then they said it's a weather balloon. Then, for many years, decades, they said nothing. Then all of a sudden, they came out and said, "Well, we lied. It was a different kind of balloon."
 
 [02:16:15] Dr. Rod Lewis:  
-Well, I believe them. Oddly enough, I believe it. Ninety percent,
+Well, I believe them. Oddly enough, I believe it. 90%,
 
 [02:16:18] Art Bell:  
 Maybe so. But in in a way, the program the other night on Nightline reminded me of that explanation. It's like all of a sudden, here we are announcing, "Yes, our government has been doing this kind of work, but we're not doing it now."

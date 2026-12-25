@@ -2165,7 +2165,7 @@ And if those people are walking amongst us at this time.
 All right.
 
 [02:26:23] Red Elk:  
-Well, first of all, sir, you're one of those people. So is Mr. Bell, and so am I, and so is everyone else on this earth. Are there breeds, you know, that have you know like half lizards, half human, half Martians, half humans? Yes, I eat with them. I camp with them. And it's certainly now. Let me add a little something. Science says we use 10, 12, even up to 15 percent of our brains. Correct, Mr. Bell?
+Well, first of all, sir, you're one of those people. So is Mr. Bell, and so am I, and so is everyone else on this earth. Are there breeds, you know, that have you know like half lizards, half human, half Martians, half humans? Yes, I eat with them. I camp with them. And it's certainly now. Let me add a little something. Science says we use 10, 12, even up to 15% of our brains. Correct, Mr. Bell?
 
 [02:26:51] Art Bell:  
 Yes.

@@ -323,7 +323,7 @@ And we came up with a fairly high number that we whittled down in a slightly arb
 Of the totality of the number of abductees, how many reported by percentage sexual contact?
 
 [00:40:40] David M. Jacobs:  
-Well, you see, the problem is is that is that they know they've been abducted. They might remember being on board a UFO and having missing time. They might remember little snippets, bits and pieces of that, but sexual contact, they're not necessarily going to remember. As they're not going to remember, maybe 99 percent of everything else that's happened to them without competent investigation.
+Well, you see, the problem is is that is that they know they've been abducted. They might remember being on board a UFO and having missing time. They might remember little snippets, bits and pieces of that, but sexual contact, they're not necessarily going to remember. As they're not going to remember, maybe 99% of everything else that's happened to them without competent investigation.
 
 [00:41:05] Art Bell:  
 Sure.

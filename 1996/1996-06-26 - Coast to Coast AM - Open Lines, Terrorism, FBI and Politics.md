@@ -1495,7 +1495,7 @@ It was so ironic to have her- I mean, birds of a feather are flocking together a
 Yeah, but Americans do not seem prepared to dig below the surface. Again, I hold up to you this poll that says seven out of ten Americans just about believe they're using this for foul purposes. These files, and yet still favor Clinton by seventeen points.
 
 [01:48:42] Caller 23 (Michael):  
-And it's those exact same people, sir, that when able to attempt to cheat on their tax, when they get a ten dollar bill back instead of a five at the market, they don't return it.
+And it's those exact same people, sir, that when able to attempt to cheat on their tax, when they get a $10 bill back instead of a five at the market, they don't return it.
 
 [01:48:55] Art Bell:  
 Sure,
@@ -1546,7 +1546,7 @@ So do I.
 You know.
 
 [01:50:14] Art Bell:  
-In fact, I just gave an example. Answer honestly. If you went to the supermarket and instead of a five-dollar bill in change, somebody gave you a ten by mistake, would you take it?
+In fact, I just gave an example. Answer honestly. If you went to the supermarket and instead of a $5 bill in change, somebody gave you a ten by mistake, would you take it?
 
 [01:50:29] Caller 24 (Mike):  
 Probably. Yeah.
@@ -1608,7 +1608,7 @@ I can understand how that happened. Yes.
 Anyway, welcome to the program.
 
 [01:52:02] Caller 25 (Jean):  
-Thank you. Tried to reach you a couple of times. You just made a comment about how many people would give the ten-dollar bill back. There was an article in Reader's Digest a couple of months ago, and they went around and did a study on how honest are people in the United States.
+Thank you. Tried to reach you a couple of times. You just made a comment about how many people would give the $10 bill back. There was an article in Reader's Digest a couple of months ago, and they went around and did a study on how honest are people in the United States.
 
 [01:52:20] Art Bell:  
 Right.
@@ -1689,7 +1689,7 @@ And anyway, thank you very much, Art, for having him on. And if you could have h
 [01:56:29] Art Bell:  
 All right, sir. Thank you. Yes, we will schedule Norio on again. As you know, I am the closest broadcast facility to Area 51, and live in a little town called Pahrump, which is not far from it. And a lot of people who work in that area live here. And a lot of things that fly from that area fly over this valley. And a lot of people who live in this valley get to see these things. And a lot of people don't talk about them. But you can be sure of one thing: they're out there. 
 
-As a matter of fact, when I was younger, it was a safer day in America-not completely safe, but safer. And I can remember, at 16 years of age, hitchhiking literally across the country, and I can remember being dead broke, dead broke, and making a phone call and having seven dollars and thirty four cents, thirty five cents, I guess, come absolutely cascading out of this telephone in the middle of nowhere, out in the middle of Missouri somewhere, I think it was. And I thought, God, divine intervention. Now, did I feel guilt? Did I try to locate an AT&T person to return this money to? Not only no, but hell no. I think I bought a hamburger and a candy bar. West of the Rockies, you're on the air. Hi.
+As a matter of fact, when I was younger, it was a safer day in America-not completely safe, but safer. And I can remember, at 16 years of age, hitchhiking literally across the country, and I can remember being dead broke, dead broke, and making a phone call and having $7.34, 35¢, I guess, come absolutely cascading out of this telephone in the middle of nowhere, out in the middle of Missouri somewhere, I think it was. And I thought, God, divine intervention. Now, did I feel guilt? Did I try to locate an AT&T person to return this money to? Not only no, but hell no. I think I bought a hamburger and a candy bar. West of the Rockies, you're on the air. Hi.
 
 [01:58:19] Caller 27 (Monterey Dave):  
 This is the Economist in Monterey, Monterey Dave.
@@ -1832,7 +1832,7 @@ Well, I I agree with you on that. That's the last thing I want to see too. And I
 [02:05:37] Art Bell:  
 Disgusted-that is the key word this morning. I am disgusted with politics, the whole political process, both sides right now. Disgusted. Now, what could revive me? Well, I don't know. I suppose polls showing the American people-they're disgusted too. They're upset. They don't like what's going on, but that isn't what I see. What I see is the American people knowing what's going on, as reflected by 68 saying that the Clinton administration is using these files for political ends, personal FBI files for political ends. That's what they said. The poll, same poll, 17 point lead for Bill Clinton over Bob Dole. If you, you know, I'll tell you something. If you run into somebody who's not disgusted over this, you should suspect their motives. That's what I think. 
 
-Have you seen the new hundred dollar bills? You should suspect motives here too. North American Trading certainly does. The new bills, ostensibly the hundreds first, and then the rest of the the bills to come, were introduced to prevent counterfeiting, which has already occurred. Now, what else might they do with these new bills? Now, let us think. Well, reportedly, the ones seen in Russia and overseas are different than the domestic bills. That would allow them to devalue domestic currency while holding up the value of international currency. Ah, but they wouldn't do that, would they? They really have no choice. And if you want to get the rest of the story about what's going on, I suggest you call up North American Trading. I'm going to give you a free number, and without obligation, they will send you free information, and you can come to whatever conclusion you want. The number is 1-800-877-9799. Anybody who wants their political, excuse me, economic head in the sand, don't bother to call this number, 1-800-877-9799. 
+Have you seen the new $100 bills? You should suspect motives here too. North American Trading certainly does. The new bills, ostensibly the hundreds first, and then the rest of the the bills to come, were introduced to prevent counterfeiting, which has already occurred. Now, what else might they do with these new bills? Now, let us think. Well, reportedly, the ones seen in Russia and overseas are different than the domestic bills. That would allow them to devalue domestic currency while holding up the value of international currency. Ah, but they wouldn't do that, would they? They really have no choice. And if you want to get the rest of the story about what's going on, I suggest you call up North American Trading. I'm going to give you a free number, and without obligation, they will send you free information, and you can come to whatever conclusion you want. The number is 1-800-877-9799. Anybody who wants their political, excuse me, economic head in the sand, don't bother to call this number, 1-800-877-9799. 
 
 Art, the Republicans really don't understand the American people, who are considered the swing vote of which I am one. I personally voted in '92 to stop Feinstein and Schumer. Now in '96, I'm facing a difficult choice. I do not like Clinton or what he stands for, but the thought of a Republican-controlled House, Senate, and White House is frightening. The fanatic religious right is far too prominent in the Republican Party. I will not have anyone's religion rammed down my gullet or my children forced to pray in school. All you have to do is count the new federal offenses that have pumped up in the last three years. By the way, the newest of those was voted on by the Senate yesterday, and the House probably in the next day or so, and that is to make burning churches a federal crime, punishable by yet bigger penalties. He says one party with so much power and questionable motives is unthinkable. Paul in San Jose. Well, I don't wholly disagree with that, Paul. I'm not altogether comfortable with the religious right right now and their position with the Republican Party. I watched Ralph Reed, and I've watched Ralph Reed recently, and I'm not too comfortable with Ralph Reed. He is going for Dole, and it's kind of strange. I see Mister Reed politically assuming the compromise stance of Dole when I don't think normally Reed would do that. So it's sort of political convenience on the part of what really is a religious organization. Now, I personally happen to favor those exceptions, so I agree with Mr. Dole's position. As a matter of fact, but I kind of question Ralph Reed's agreeing with it. So I'm not altogether comfortable with what's going on. 
 
@@ -2047,7 +2047,7 @@ Well, the problem is, is that since since all these years, the mother's been in 
 Fact that you've been paying something you don't know.
 
 [02:24:54] Caller 32 (Clyde):  
-Right, but they're still coming after me for thirty thousand dollars that I can't pay.
+Right, but they're still coming after me for $30,000 that I can't pay.
 
 [02:24:59] Art Bell:  
 Get a lawyer.
@@ -2409,7 +2409,7 @@ Well, I have a guilty conscience because I have done the same thing where I've g
 Yep.
 
 [02:41:35] Caller 39 (Bryant):  
-Here's a lady at twenty, and I've got twelve fifty in gas. She gave me back ten dollars. Too much.
+Gave the lady a twenty, and I've got twelve fifty in gas. She gave me back $10. Too much.
 
 [02:41:42] Art Bell:  
 Really.
@@ -2424,10 +2424,10 @@ It was eating away at you.
 Yeah, it was.
 
 [02:41:51] Art Bell:  
-You started to say to yourself, "Why should I give away my soul for ten dollars?"
+You started to say to yourself, "Why should I give away my soul for $10?"
 
 [02:41:55] Caller 39 (Bryant):  
-No, it's like not my soul; it's just my conscience because I know that that her register was going to come up short ten dollars.
+No, it's like not my soul; it's just my conscience because I know that that her register was going to come up short $10.
 
 [02:42:03] Art Bell:  
 That is your soul.

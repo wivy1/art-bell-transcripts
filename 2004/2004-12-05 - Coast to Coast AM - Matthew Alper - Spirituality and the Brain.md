@@ -114,7 +114,7 @@ Well, here's on behalf of the whole audience, I would like to ask you. Obviously
 In truth, first of all, I just because I'm in the subliminal field, I don't know how many dishonest people there are out there. But just by hearsay, I would say, perhaps up to one percent of people are surreptitiously putting things on there that you're not aware of. It really does happen.
 
 [00:27:38] Art Bell:  
-Oh, I know. I so surreptitiously, at least one percent, huh?
+Oh, I know. I so surreptitiously, at least 1%, huh?
 
 [00:27:44] Caller 1:  
 I would say.

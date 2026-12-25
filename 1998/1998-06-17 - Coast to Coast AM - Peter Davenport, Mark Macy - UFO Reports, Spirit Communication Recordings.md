@@ -1469,7 +1469,7 @@ It'll take a while to cue that up. Okay. Yeah, just a second.
 No problem.
 
 [02:04:40] Mark Macy:  
-Okay. No problem. In the meantime, I should point out I was going to mention that the technical development for this the for this project, the actual ITC expertise, I guess, technical expertise is about one hundred percent on the spirit side right now. We don't really have the technology on Earth to make this happen without the help of very advanced beings who have a lot of knowledge on this subject. So for that reason, I think it's the unfoldment of ITC on Earth is a pretty safe bet right now. It's in the hands of beings who really want it to unfold on Earth for the good of humanity. In other words,
+Okay. No problem. In the meantime, I should point out I was going to mention that the technical development for this the for this project, the actual ITC expertise, I guess, technical expertise is about 100% on the spirit side right now. We don't really have the technology on Earth to make this happen without the help of very advanced beings who have a lot of knowledge on this subject. So for that reason, I think it's the unfoldment of ITC on Earth is a pretty safe bet right now. It's in the hands of beings who really want it to unfold on Earth for the good of humanity. In other words,
 
 [02:05:24] Art Bell:  
 So that we might know there is something else, so that we might change the way we live our lives. They want this veil to drop.

@@ -2370,7 +2370,7 @@ Non- absolutely non-terrestrial?
 That's correct.
 
 [03:02:36] Whitley Strieber:  
-One that we studied- that at the Communion Foundation that Dr. Leir did not take out, and I don't- I believe you've studied one that was similar, a crystalline one, was made of 99.3 percent silica, heated to a very high temperature, and something done to the surface of this apparently made it; it caused it to be able to conduct electricity, which silica cannot do. It's a unusual one, quite different from the metallic ones that Dr. Leir has taken out.
+One that we studied- that at the Communion Foundation that Dr. Leir did not take out, and I don't- I believe you've studied one that was similar, a crystalline one, was made of 99.3% silica, heated to a very high temperature, and something done to the surface of this apparently made it; it caused it to be able to conduct electricity, which silica cannot do. It's a unusual one, quite different from the metallic ones that Dr. Leir has taken out.
 
 [03:03:17] Roger Leir:  
 Now we had the three also that were nonmetallic. They were three small, grayish white balls, and these contained as many as 22 different elements.
