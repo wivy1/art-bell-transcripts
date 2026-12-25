@@ -359,7 +359,7 @@ Well, this is. I don't know quite how to explain it. This dimension, this dimens
 The one we're in. You're talking about the one—
 
 [00:15:42] Caller 2 (Robert):  
-Yes, yes, the the one that we're in currently, Senator. Yes.
+Yes, yes, the one that we're in currently, Senator. Yes.
 
 [00:15:47] Art Bell:  
 Stop with the senator stuff already.

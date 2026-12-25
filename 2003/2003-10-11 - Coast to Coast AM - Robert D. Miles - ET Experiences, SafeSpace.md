@@ -406,7 +406,7 @@ And built that in Portland, Oregon, with my partner, and we sailed down the Oreg
 There you go.
 
 [00:48:18] Robert D. Miles:  
-We weren't experienced sailors, and and so we learned a lot. We we missed San Francisco completely. It blew us into Monterey, and then we went on down to San Diego, and then sailed over to Hawaii, and lived aboard the boat for a long period of time.
+We weren't experienced sailors, and so we learned a lot. We missed San Francisco completely. It blew us into Monterey, and then we went on down to San Diego, and then sailed over to Hawaii, and lived aboard the boat for a long period of time.
 
 [00:48:33] Art Bell:  
 Now that alone must have been one hell of a cruise from the coast all the way to Hawaii.
@@ -462,13 +462,13 @@ And that was a ship that I designed and it was constructed of wooden fiberglass 
 Now, would you declare that to have been your business? You were in the shipbuilding business or what had you done prior to that? I mean, what what's your background like?
 
 [00:50:44] Robert D. Miles:  
-Well, really, it was never my business. It was always my desire and to experience the adventure and to to seek out the unknown.
+Well, really, it was never my business. It was always my desire and to experience the adventure and to seek out the unknown.
 
 [00:50:55] Art Bell:  
 But you spent what thirty years in motion picture writing and producing, right,
 
 [00:51:00] Robert D. Miles:  
-And also in in basic video production, doing lots of television commercials and corporate videos.
+And also in basic video production, doing lots of television commercials and corporate videos.
 
 [00:51:08] Art Bell:  
 Okay, I know that world a little bit. So, how do you get from that world to building ships?
@@ -522,13 +522,13 @@ Well, we were in the Hawaiian Islands and we were aboard that first vessel, and 
 The hard life. You were enduring, yes.
 
 [00:53:23] Robert D. Miles:  
-Yeah, but it actually began to to seem like there wasn't a lot to it, and I and I started asking myself the question: There's got to be more to life than this. There's got to be some greater meaning there. There has to be something. I just didn't seem to have a feeling that I wanted to to make the trip to sail around the world.
+Yeah, but it actually began to seem like there wasn't a lot to it, and I and I started asking myself the question: There's got to be more to life than this. There's got to be some greater meaning there. There has to be something. I just didn't seem to have a feeling that I wanted to make the trip to sail around the world.
 
 [00:53:43] Art Bell:  
 And this perfect island that I'm on, with an absolute paradise at my fingertips, the beautiful women in bikinis, the boats, the the surfing. God, there's got to be more to life. But what?
 
 [00:53:56] Robert D. Miles:  
-But what? Yeah. And being able to live for basically fifty cents a day because there was lots of food and there was you know lots of opportunity to eat dinner and and those kind of things, but I finally decided that I wanted to sell the boat and I, my partner and I agreed to do that and we had made the decision to sell the boat and I was about to deliver the boat and the morning that we were to deliver the boat, I woke up very very early. I woke up about four thirty in the morning.
+But what? Yeah. And being able to live for basically fifty cents a day because there was lots of food and there was you know lots of opportunity to eat dinner and those kind of things, but I finally decided that I wanted to sell the boat and I, my partner and I agreed to do that and we had made the decision to sell the boat and I was about to deliver the boat and the morning that we were to deliver the boat, I woke up very very early. I woke up about four thirty in the morning.
 
 [00:54:25] Art Bell:  
 Yes.
@@ -552,7 +552,7 @@ Absolutely.
 Okay.
 
 [00:55:10] Robert D. Miles:  
-Okay, and I was wide awake, and I'd been wide awake, and I was looking out through the skylight as the the morning was dawn was breaking there, and I looked at my clock, and it was just a couple of minutes after five, and I knew that I had to get up and and get with it pretty quick.
+Okay, and I was wide awake, and I'd been wide awake, and I was looking out through the skylight as the the morning was dawn was breaking there, and I looked at my clock, and it was just a couple of minutes after five, and I knew that I had to get up and get with it pretty quick.
 
 [00:55:29] Art Bell:  
 Sure.

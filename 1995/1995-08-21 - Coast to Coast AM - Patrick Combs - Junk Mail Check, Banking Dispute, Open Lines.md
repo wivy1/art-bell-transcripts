@@ -215,7 +215,7 @@ Do you watch soaps?
 No, I don't watch daytime soaps because I said they're not reality. But now with the OJ case, I guess they're not any more outlandish than that.
 
 [00:40:46] Art Bell:  
-I mean, I don't know whether that's about a slam on the soaps or OJ Simpson. I I disagree with you anyway. OJ Simpson is much better than the soaps. When the OJ Simpson trial concludes, and I no longer have it to look forward to, I wonder how life can even continue. Of course it will, but for me, because I'm off on those hours, it is it is at times very exciting. How many of you have noticed, as I said last week, it is far more interesting when when they don't have a witness on the stand. Now that may change, OJ, you know, his witness. But right now, watching the the attorneys go at each other and Judge Ito trying to control it all is downright entertaining. Wildcard line, you're on the air. Hello.
+I mean, I don't know whether that's about a slam on the soaps or OJ Simpson. I I disagree with you anyway. OJ Simpson is much better than the soaps. When the OJ Simpson trial concludes, and I no longer have it to look forward to, I wonder how life can even continue. Of course it will, but for me, because I'm off on those hours, it is at times very exciting. How many of you have noticed, as I said last week, it is far more interesting when when they don't have a witness on the stand. Now that may change, OJ, you know, his witness. But right now, watching the the attorneys go at each other and Judge Ito trying to control it all is downright entertaining. Wildcard line, you're on the air. Hello.
 
 [00:41:39] Caller 6 (Jim):  
 Hey, Art. It's Jim calling from Houston.
@@ -618,7 +618,7 @@ You. This is the best. This is the best radio interview that I've done yet. In i
 Thank you.
 
 [01:02:00] Patrick Combs:  
-So so I want. I'm going to ask you a question that I that I haven't asked anybody before.
+So so I want. I'm going to ask you a question that I haven't asked anybody before.
 
 [01:02:05] Art Bell:  
 All right.
@@ -762,7 +762,7 @@ So again, getting back to what you want at this point, you just want a bank vice
 Give us our money back.
 
 [01:12:14] Patrick Combs:  
-No, see, yeah. The more I think about it, the more I think you know. I've got I've got to stop saying you know what I want the bank to do because this is all about what I the way I want to live my life and I don't want to live my life allowing anybody to rule me by fear or intimidation. So I'm just going to do what I have to do to not be ruled by fear and intimidation. And if the bank comes on in any way like that, then I'm going to stand my ground. And I am fully, you know, I'm going to stand my ground. And if the bank doesn't, if if that fear and intimidation factor goes by, then you're going to see me give a check back.
+No, see, yeah. The more I think about it, the more I think you know. I've got to stop saying you know what I want the bank to do because this is all about what I the way I want to live my life and I don't want to live my life allowing anybody to rule me by fear or intimidation. So I'm just going to do what I have to do to not be ruled by fear and intimidation. And if the bank comes on in any way like that, then I'm going to stand my ground. And I am fully, you know, I'm going to stand my ground. And if the bank doesn't, if if that fear and intimidation factor goes by, then you're going to see me give a check back.
 
 [01:12:48] Art Bell:  
 All right, let's take a couple of calls, see what people have to say about this. East of the Rockies, you're on the air with Patrick Combs. Where are you, please?
@@ -978,7 +978,7 @@ And in other words, you wanted your account restored.
 Yes.
 
 [01:22:27] Art Bell:  
-Well, that seems that seems amicable, and
+Well, that seems amicable, and
 
 [01:22:31] Patrick Combs:  
 That's pretty easy for ninety five thousand.
@@ -1147,7 +1147,7 @@ I do. I think a judge, because I mean, if the guy who wrote the law book himself
 Well, then maybe maybe there is a society in America, I believe, that fights junk mail. Have they contacted you?
 
 [01:32:41] Patrick Combs:  
-No, I tried contacting the Direct Mail Association. If there is a society, or I would, I would truly like to know who they are, and I would contact them myself. All right. While while we were on commercial,
+No, I tried contacting the Direct Mail Association. If there is a society, or I would truly like to know who they are, and I would contact them myself. All right. While while we were on commercial,
 
 [01:32:52] Art Bell:  
 Yes,
@@ -1769,13 +1769,13 @@ If they push it that far, I would doubt. I believe the bank has a bigger legal s
 By a lawyer or two. All very interesting. You're just one of those people who have done one of those things that it will be at least in your life a footnote. Look, I'm giving you a chance to plug your book. You've spent two hours with me, and that's above and beyond the call of duty out in your time zone. It was the NBC story that caught my attention last night, so I could not resist. So, plug your book.
 
 [02:08:03] Patrick Combs:  
-Art, my book is called Major in Success. It it's about being successful in your career and in your life. And the highest compliment that I that I keep receiving since it's been published is people write to me every week about my book, and what they say is, I read the whole thing cover to cover without putting it down. It's the first book I've ever done that on. And you know, when I published that book, I fully expected that it might fall into the category that all books do, which 90% of books aren't read.
+Art, my book is called Major in Success. It it's about being successful in your career and in your life. And the highest compliment that I keep receiving since it's been published is people write to me every week about my book, and what they say is, I read the whole thing cover to cover without putting it down. It's the first book I've ever done that on. And you know, when I published that book, I fully expected that it might fall into the category that all books do, which 90% of books aren't read.
 
 [02:08:30] Art Bell:  
 Right.
 
 [02:08:31] Patrick Combs:  
-People read the whole thing, and it only takes a couple hours. But at the end, they say that it changed their life. That it's the first book that really made sense to them on how to how to how to become successful and find a job that they love and tap back into that passion for something that they've always wanted to do but didn't think was possible. They're all doable steps.
+People read the whole thing, and it only takes a couple hours. But at the end, they say that it changed their life. That it's the first book that really made sense to them on how to become successful and find a job that they love and tap back into that passion for something that they've always wanted to do but didn't think was possible. They're all doable steps.
 
 [02:08:49] Art Bell:  
 All right. So how do they get your book? Where is it?

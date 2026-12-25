@@ -479,7 +479,7 @@ Yes.
 If you get back too far, people can claim it was just a trick of light and shadow.
 
 [00:32:56] Art Bell:  
-No, no, no. A good example is I have a desk in front of me where you know it's wood grain, and you can see the grain running through the wood. Well, if you back far enough, you see the wood grain, but it's obvious that it's a desk. If you take a a macro lens and just go in on the wood grain, you'll begin to see pictures of Jesus in there. You know, so it's the same kind of thing.
+No, no, no. A good example is I have a desk in front of me where you know it's wood grain, and you can see the grain running through the wood. Well, if you back far enough, you see the wood grain, but it's obvious that it's a desk. If you take a macro lens and just go in on the wood grain, you'll begin to see pictures of Jesus in there. You know, so it's the same kind of thing.
 
 [00:33:18] Richard C. Hoagland:  
 Now, if you go into a newspaper print and you look at the dots that make up a picture,
@@ -635,7 +635,7 @@ Now, if that fiery extrusion that we're looking at right there had been aimed in
 Well, it would depend on really whether there was a large coronal mass ejection, whether a large amount of hot gas, electrically charged gas, was thrown out of the sun. It would also depend on how fast it was traveling and how strong the magnetic field is, you could have everything from nothing happening to a major magnetic storm. So it's really hard to tell.
 
 [00:50:24] Art Bell:  
-Okay, I I read you know talking about airline passengers, people flying in airplanes. As as bad as it is today, from a lot of points of view, there is something that when I read it, it sent little chills down my spine. And I know the sun. I'm a ham operator. I depend on these sun cycles for really good communication or really bad communication, depending on what the sun does. But there is a chart, Dr. Lopez, that that will show the effect on airline passengers at high altitude at varying degrees of a sun eruption. Now, there is a very high degree, I forget what they call it, a super flare or something like that. We had one of those a few, a couple years ago, super flare. And when you read the effect on passengers, should there be a super flare at altitude, it said you would take something like a hundred chest X-rays instantly.
+Okay, I I read you know talking about airline passengers, people flying in airplanes. As bad as it is today, from a lot of points of view, there is something that when I read it, it sent little chills down my spine. And I know the sun. I'm a ham operator. I depend on these sun cycles for really good communication or really bad communication, depending on what the sun does. But there is a chart, Dr. Lopez, that that will show the effect on airline passengers at high altitude at varying degrees of a sun eruption. Now, there is a very high degree, I forget what they call it, a super flare or something like that. We had one of those a few, a couple years ago, super flare. And when you read the effect on passengers, should there be a super flare at altitude, it said you would take something like a hundred chest X-rays instantly.
 
 [00:51:21] Ramon E. Lopez:  
 That is a possibility. It's a pretty extreme possibility, but you know, extreme events do happen.
@@ -1178,7 +1178,7 @@ That's right. And there are other effects which wouldn't affect ham operators, b
 Right.
 
 [01:36:26] Ramon E. Lopez:  
-And so there's a lot of background radio noise in that direction as well. Actually, be the other way around because you want to be pointing, have the sun pointing at the tower. So actually, you'd want the tower to be east of you, but you wouldn't, I should say, because the tower is going to have a hard time sorting out your signal from the radio noise from the sun. There was a paper published just just some months ago by colleagues of mine, actually, that looked at historical data of solar radio noise and compared it to, you know, what cell phones are using in terms of their power and how much signal to noise you've got to have to be able to to get a clear signal from from the from the towers. And they determined that in fact a lot of times that our cell phones just aren't don't seem to be working right. It's probably radio noise. And in fact, during solar maximum, when there's more radio noise and radio noise bursts from the sun, it could be, you know, every few days that there would be significant cell phone problems, depending on where the sun was, where you are, where the tower
+And so there's a lot of background radio noise in that direction as well. Actually, be the other way around because you want to be pointing, have the sun pointing at the tower. So actually, you'd want the tower to be east of you, but you wouldn't, I should say, because the tower is going to have a hard time sorting out your signal from the radio noise from the sun. There was a paper published just just some months ago by colleagues of mine, actually, that looked at historical data of solar radio noise and compared it to, you know, what cell phones are using in terms of their power and how much signal to noise you've got to have to be able to get a clear signal from from the from the towers. And they determined that in fact a lot of times that our cell phones just aren't don't seem to be working right. It's probably radio noise. And in fact, during solar maximum, when there's more radio noise and radio noise bursts from the sun, it could be, you know, every few days that there would be significant cell phone problems, depending on where the sun was, where you are, where the tower
 
 [01:37:33] Art Bell:  
 Is. Yeah, I had never thought of that. Now, I'm a, I've been a big satellite dish aficionado. I've got about six satellite dishes here at home, and I know that at equinox, when the sun lines up with the low noise amplifier at the focal point of the dish, and you know it lines up, everything goes dead. I mean, the sun takes over, and there's so much noise that the satellite is just simply it doesn't exist while it's lined up. And so you're, it's really sort of the same thing with cell phones, isn't it? Same,
@@ -1289,7 +1289,7 @@ Tell you something: if you go to my website and over on the left-hand side, down
 Thanks, Art.
 
 [01:47:56] Art Bell:  
-So, do you ever see a day when the the American public, other than say those going to fly over the pole, will be concerned enough, or will get technological enough that we'll be so concerned with the space weather that we might get it almost like a weather forecast.
+So, do you ever see a day when the American public, other than say those going to fly over the pole, will be concerned enough, or will get technological enough that we'll be so concerned with the space weather that we might get it almost like a weather forecast.
 
 [01:48:14] Ramon E. Lopez:  
 Some people might. It depends on what they're doing. You know, we think about the weather forecast, and there are these prediction centers within the National Weather Service. One of them is the Space Environment Center in Boulder. Space weather is already part of the National Weather Service, and they issue reports. And people whose business or livelihoods or activity in some way depend on space weather are already paying attention to those reports. It's like here, living in Texas, I don't really pay attention to the predictions from the National Hurricane Prediction Center, but if I lived in Florida, I would pay attention.
@@ -1751,7 +1751,7 @@ No, magnetic fields are produced by electric charges in motion,
 Right? But isn't
 
 [02:24:48] Ramon E. Lopez:  
-That or changing changing electric fields in in space and time, and that is independent of the size of the object. I mean, Earth, for all practical purposes, is neutrally charged. There are equal number of positive and negative charges, and the same thing with Jupiter and the other planets. It's motions of conducting material inside these planets, and that's that's driven more by the history of the planet. Is this is the center of the planet still molten? So so that metals and other conductors can flow around and create electric currents. I mean, that those are really the questions of how planetary magnetism is generated.
+That or changing changing electric fields in space and time, and that is independent of the size of the object. I mean, Earth, for all practical purposes, is neutrally charged. There are equal number of positive and negative charges, and the same thing with Jupiter and the other planets. It's motions of conducting material inside these planets, and that's that's driven more by the history of the planet. Is this is the center of the planet still molten? So so that metals and other conductors can flow around and create electric currents. I mean, that those are really the questions of how planetary magnetism is generated.
 
 [02:25:31] Art Bell:  
 Okay. East of the Rockies, you're on the air with Dr. Lopez. Hello.
@@ -1787,13 +1787,13 @@ That's kind of amazing.
 It is. Your other question?
 
 [02:26:15] Caller 3:  
-They know why, if the surface is only eight thousand degrees, why the corona is a million degrees or whatever it is?
+They know why, if the surface is only 8,000 degrees, why the corona is a million degrees or whatever it is?
 
 [02:26:23] Art Bell:  
 Good. If you hadn't asked that, I would have called her. Thank you. Yes, I've been. That just puzzles the heck out of me too, doctor.
 
 [02:26:29] Ramon E. Lopez:  
-Oh, it it puzzled scientists for a long time. In fact, when the first coronal observations were made, suggesting that the corona was really that hot, people didn't believe it because how can you start, you know, get get the atmosphere to a million degrees when the surface is only six thousand degrees? And this is all in Kelvin.
+Oh, it it puzzled scientists for a long time. In fact, when the first coronal observations were made, suggesting that the corona was really that hot, people didn't believe it because how can you start, you know, get get the atmosphere to a million degrees when the surface is only 6,000 degrees? And this is all in Kelvin.
 
 [02:26:45] Art Bell:  
 Exactly.
@@ -2036,7 +2036,7 @@ Well, at any time means at any time in geological history, and these reversals t
 How quickly is it weakening?
 
 [02:43:39] Ramon E. Lopez:  
-Oh, with some some small percentage or fraction of a percent per year. It's even if you extrapolate from from the last fifty or hundred years of data and then draw a line, still a long ways away. It's not something that's going to happen in our lifetime or our grandchildren's lifetime. These the reversals are estimated to occur over the course of a few thousand years.
+Oh, with some some small percentage or fraction of a percent per year. It's even if you extrapolate from the last fifty or hundred years of data and then draw a line, still a long ways away. It's not something that's going to happen in our lifetime or our grandchildren's lifetime. These the reversals are estimated to occur over the course of a few thousand years.
 
 [02:44:06] Art Bell:  
 The geologic records somehow confirm. How do we know that?

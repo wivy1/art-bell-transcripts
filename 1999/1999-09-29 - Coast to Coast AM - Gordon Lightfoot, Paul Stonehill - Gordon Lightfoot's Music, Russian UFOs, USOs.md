@@ -2291,7 +2291,7 @@ As long as you accept that, then your view is fine. I mean,
 The thing that I wonder, you know, we have brothers and sisters. Why can't he? I know that our Bible teaches that there's one and only. But what if we went to another planet and we found a Bible there that had the Adam and Eve story that was similar?
 
 [03:05:40] Art Bell:  
-Then, then, then the average Christian would be ecstatic. But that's not the likelihood, frankly.
+Then the average Christian would be ecstatic. But that's not the likelihood, frankly.
 
 [03:05:47] Caller 18:  
 Well, I guess that's true. I.

@@ -1543,7 +1543,7 @@ I see. That may not be strictly true. It may be good for some things. Population
 We're talking about what hit Earth, according to John Cogan, 10,500 years ago, dead smack in the middle of the Atlantic Ocean, and the results were virtually the extinction of everything, or the near extinction of everything. Man just barely squeaked through. He says has become what we are now in 10,500 years. We'll get right back to it.
 
 [02:13:45] Art Bell:  
-Once again, here's John Cogan. You understand, don't you, John, that a lot of people are going to have some doubt about what you're saying? And, and, and of course, it's academia. I mean, they've been pounding that into our heads how it all has happened all our lives, right?
+Once again, here's John Cogan. You understand, don't you, John, that a lot of people are going to have some doubt about what you're saying? And of course, it's academia. I mean, they've been pounding that into our heads how it all has happened all our lives, right?
 
 [02:14:03] John Cogan:  
 Yes.

@@ -119,7 +119,7 @@ But they kept saying they were hearing a lot of wild stories and a lot of wild r
 Which was a major bomb.
 
 [00:07:38] David Giammarco:  
-Exactly, and was one of the you know worst films you know of of the early nineties. There, and yet
+Exactly, and was one of the you know worst films you know of the early nineties. There, and yet
 
 [00:07:44] Richard C. Hoagland:  
 He's Bruce Willis, sorry,
@@ -143,7 +143,7 @@ A conspiracy exposed.
 No way. And so I asked the audience to send the trailers, and I got all the other trailers, but I didn't get the one that we now finally have. And by God, it says twenty-five years of cover-up ending. Now, how can that be?
 
 [00:08:43] David Giammarco:  
-And and one other note is the face that they showed the images of of the face on Mars.
+And and one other note is the face that they showed the images of the face on Mars.
 
 [00:08:50] Art Bell:  
 Yes.
@@ -179,7 +179,7 @@ Oh yes,
 Disney did a series of films with Wernher von Braun and the early von Braun, Peenemünde, Paperclip NASA scientists or Nazi scientists that were brought over, in excruciating detail on missions to Mars, how to go to the moon, the creation of the huge rockets. There has been a very strong, overwhelming connection between the foundations of NASA and Walt Disney and the Disney Corporation for literally almost fifty years, which makes this even more unbelievable.
 
 [00:10:12] David Giammarco:  
-Even in the early sixties, you know, further to what Richard's talking about, Walt Disney was shut down by J. Edgar Hoover because J. Edgar Hoover didn't approve of a film, a comedy in the early sixties that he felt the FBI agents portrayed in the film were bungling or bumbling, I should say, and asked for them to change the the agents from FBI to just generic government agents.
+Even in the early sixties, you know, further to what Richard's talking about, Walt Disney was shut down by J. Edgar Hoover because J. Edgar Hoover didn't approve of a film, a comedy in the early sixties that he felt the FBI agents portrayed in the film were bungling or bumbling, I should say, and asked for them to change the agents from FBI to just generic government agents.
 
 [00:10:36] Art Bell:  
 Did they?
@@ -436,7 +436,7 @@ That's a
 Whole other evening. Okay, you've not heard the last of John McCain, but that's a whole other evening.
 
 [00:24:00] Art Bell:  
-No, let me ask David, Richard, as as you have gone through this, David, what is your, you know, like your final conclusion? I mean, the two trailers, the two possible endings, the the nobody's talking, the the no interviews from the director, NASA won't talk. I mean, what does all this probably mean?
+No, let me ask David, Richard, as you have gone through this, David, what is your, you know, like your final conclusion? I mean, the two trailers, the two possible endings, the the nobody's talking, the the no interviews from the director, NASA won't talk. I mean, what does all this probably mean?
 
 [00:24:19] David Giammarco:  
 It could mean a number of things. One, you know, it could be that people are trying to distance themselves from the film, that they don't want to speak because there's been an advanced bad buzz from the critics. But you know what? This has happened so many times before, and directors, good or bad, will get out there and defend their film,
@@ -514,7 +514,7 @@ Last year, when we did the Lost Tomb special, remember I was in Seattle for a we
 Yes.
 
 [00:29:22] Richard C. Hoagland:  
-Okay. Well, the folks at the Other Side, who really are creative geniuses, a whole bunch of ex-fighter jocks, and they've turned their you know time and attention to creating some amazing 3D simulations. What they did is they worked on with us a three-dimensional simulation of going to Cydonia, and we worked out the interiors. I mean, these guys came up with some amazing things with some input from me and some science and whatever. Well, lo and behold, in one of the major scenes on the film, David, as I gleaned from the trailer this evening, that recreation that the folks at the Other Side and I did of what's inside the the structures on Mars appears in Mission to Mars, and on and on and on. So what I'd like to do is to make a little pact. We will not discuss any more content of the film, but we urge everyone between now and next Tuesday, you better go out and see this, because if you don't, by next week we're going to come back with some more surprises and discuss all the little points and relationship between the fiction and the reality, and NASA's weird reaction, and Disney turning around and you know giving the finger to its former best Washington friend, etc. etc. So if you want to be unsurprised, you better see a film this weekend.
+Okay. Well, the folks at the Other Side, who really are creative geniuses, a whole bunch of ex-fighter jocks, and they've turned their you know time and attention to creating some amazing 3D simulations. What they did is they worked on with us a three-dimensional simulation of going to Cydonia, and we worked out the interiors. I mean, these guys came up with some amazing things with some input from me and some science and whatever. Well, lo and behold, in one of the major scenes on the film, David, as I gleaned from the trailer this evening, that recreation that the folks at the Other Side and I did of what's inside the structures on Mars appears in Mission to Mars, and on and on and on. So what I'd like to do is to make a little pact. We will not discuss any more content of the film, but we urge everyone between now and next Tuesday, you better go out and see this, because if you don't, by next week we're going to come back with some more surprises and discuss all the little points and relationship between the fiction and the reality, and NASA's weird reaction, and Disney turning around and you know giving the finger to its former best Washington friend, etc. etc. So if you want to be unsurprised, you better see a film this weekend.
 
 [00:30:40] Art Bell:  
 Yeah, and you better listen to the trailer we've got up on your website right now, too, David. Richard had a really serious brush with the Grim Reaper. He had a heart attack. I guess you know about that, right?

@@ -499,7 +499,7 @@ No,
 I never have. It's just that the skeptics always use that as the big, the big challenge to anybody claiming psychic ability. Well, then why aren't you predicting the stock market? Well, you have.
 
 [00:25:08] Beverly Jaegers:  
-Yeah, we have. We do, and it's for nine years I've been doing a thing for a gentleman in New York who does a a newsletter called Financial Foresight. He has me run the Dow for each month of the following year, and he has sent out a letter all over Heaven's Gone that I have a ninety percentile correct ratio on that.
+Yeah, we have. We do, and it's for nine years I've been doing a thing for a gentleman in New York who does a newsletter called Financial Foresight. He has me run the Dow for each month of the following year, and he has sent out a letter all over Heaven's Gone that I have a ninety percentile correct ratio on that.
 
 [00:25:35] Art Bell:  
 Ninety percent.
@@ -550,7 +550,7 @@ Yes.
 Which is when I became an Art Bell listener.
 
 [00:26:22] Art Bell:  
-Really? That was the the whole group of publicly known remote viewers.
+Really? That was the whole group of publicly known remote viewers.
 
 [00:26:31] Beverly Jaegers:  
 Right. Now I did not learn the military way. I learned different. It came from an earlier time, and it came right out of the Soviet. So it was different. I'm not a military remote viewer. I don't pretend to be. But we have a close association, and that's why I spoke at the conference last year, and I'll be speaking at the next.
@@ -883,7 +883,7 @@ I've never been good at shutting things off. That's why I did not stay a dispatc
 Well, it does happen to people that would like to be part of the group, and for that very reason, they may drop out because they can't handle that kind of. There is an adrenaline rush when you're working a case, especially a big case, and it it carries you. You don't sleep, you don't eat until you've got something you can give them.
 
 [00:50:08] Art Bell:  
-Yeah, yeah. Well, I guess that's what I mean. That's a pretty heavy endeavor to to begin, and and once you have acquired that ability. Now, let's talk about. I guess you're saying that everybody has the ability.
+Yeah, yeah. Well, I guess that's what I mean. That's a pretty heavy endeavor to begin, and and once you have acquired that ability. Now, let's talk about. I guess you're saying that everybody has the ability.
 
 [00:50:26] Beverly Jaegers:  
 Yes.
@@ -1060,7 +1060,7 @@ I'm so old, you know.
 The ageless. So anyway, then the answer to that is we really don't know about the nature of time, not completely. We know we know something about it, but not.
 
 [01:02:36] Beverly Jaegers:  
-No, in in many of my books, I've tried to address that subject. Not that I know any more than anyone else does. When Lyn Buchanan and some of us have an ongoing discussion about that, I guess we're going to wring all the juice out of it someday and know what the truth is. But some of our quantum people are coming in with some answers that may very well apply. We have some knowledge of what they're talking about, which is hard enough to start with. But it does. I would say the closest was Einstein, who said that time wasn't a railroad track from there to there to the end of the future, and the past, present, and future were all one. And I think he came closer to that than anyone else.
+No, in many of my books, I've tried to address that subject. Not that I know any more than anyone else does. When Lyn Buchanan and some of us have an ongoing discussion about that, I guess we're going to wring all the juice out of it someday and know what the truth is. But some of our quantum people are coming in with some answers that may very well apply. We have some knowledge of what they're talking about, which is hard enough to start with. But it does. I would say the closest was Einstein, who said that time wasn't a railroad track from there to there to the end of the future, and the past, present, and future were all one. And I think he came closer to that than anyone else.
 
 [01:03:27] Art Bell:  
 So there could, I suppose, the track could take some detours, but in the end, it still ends up in San Francisco or wherever it terminates. Right. There's
@@ -1210,7 +1210,7 @@ So I happened to have my briefcase with me, and I opened it up and I took out a 
 Right.
 
 [01:12:36] Beverly Jaegers:  
-Finally, he began by saying, "East of the Mississippi," and he continued to tell me very evidential details about an ancient civilization, Aboriginal type people, building and living in in a very, very prehistoric type of civilization. Now, every time he said something, I told him correct. Finally, I think his eyes were as big as teacups, and he asked me where the sample had come from, and I told him that it had come from Cahokia Mounds, Illinois, which is one of the largest prehistoric areas in this country.
+Finally, he began by saying, "East of the Mississippi," and he continued to tell me very evidential details about an ancient civilization, Aboriginal type people, building and living in a very, very prehistoric type of civilization. Now, every time he said something, I told him correct. Finally, I think his eyes were as big as teacups, and he asked me where the sample had come from, and I told him that it had come from Cahokia Mounds, Illinois, which is one of the largest prehistoric areas in this country.
 
 [01:13:18] Art Bell:  
 I've heard that.
@@ -2097,7 +2097,7 @@ That's not hard to answer.
 All right, Beverly. Any.
 
 [01:53:57] Beverly Jaegers:  
-What we've seen is that it's not going to be near as bad as as some people are afraid of. When we were asked about what was Y two K, I said at the time I didn't see anything Armageddony at all. I think it's very intelligent to put away a certain amount of supplies. In fact, I believe the Mormon Church specifies this, don't they?
+What we've seen is that it's not going to be near as bad as some people are afraid of. When we were asked about what was Y two K, I said at the time I didn't see anything Armageddony at all. I think it's very intelligent to put away a certain amount of supplies. In fact, I believe the Mormon Church specifies this, don't they?
 
 [01:54:21] Art Bell:  
 Oh yes.
@@ -2193,7 +2193,7 @@ Good night. Do I want to do a show on that subject? We're going to do one tomorr
 Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, the wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:59:49] Art Bell:  
-A pretty song. Good morning, everybody. We're headed back into open lines toward the end of the program here. Anything you want to talk about is fair game. Anything brought up in the first hour or successive hours with a very good guest, Beverly Jaegers. It's all fair game, and it's what Open Lines is all about. Next. All right, Open Lines, and anything you would like to talk about certainly is fair game, including the results of the political race yesterday, which I thought was amazing and a very happy event for me. John McCain winning both Michigan and Arizona. So, anything from that to a millionaire. You've been watching. How many of the rest of you are junkies for that? I certainly am. It's going to be four nights of it this week. Who wants to be a millionaire? And I like Regis, and I like the show, and I'm stuck on it, and I admit it. And I think that I'm part of a a very large group in this country right now. You know what I'm collecting though? I'm collecting the goofs that they make. Like 21 had a big mistake the other day. Who wants to marry millionaires? Had a couple, and I've been collecting them. They're being very, very ultra careful, as you might imagine, to avoid any hint of impropriety, because of what happened the last time, America did go. Believe me, I was there. The sixty-four thousand dollar question-I remember. Then they did a movie on it called Quiz Show, about the quiz shows. It was a mania, and you're experiencing it again. Maybe all that is old is new, but America is now experiencing this whole mania again, and it's kind of interesting. This time, they're going to try and be really careful, but despite all that, things still happen. These quiz shows-it's a-it's really something to watch, and I'm not sure what exactly what the attraction is. I, you know, most television leaves me cold. Most of the whipped up for TV comedies and the whipped up dramas, they mostly leave me cold. I don't watch. But somehow I did watch Who Wants to Be a Millionaire, and I got hooked on that and 21. And I got so manic about it that I even began to watch Winning Lines for a while. And I thought, man, that's one tough show. And of course, it's going off. And I think I can see why watching it, but I still watched it. What is the mania associated with quiz shows? It's really interesting. Wildcard Line, you're on the air. Good morning.
+A pretty song. Good morning, everybody. We're headed back into open lines toward the end of the program here. Anything you want to talk about is fair game. Anything brought up in the first hour or successive hours with a very good guest, Beverly Jaegers. It's all fair game, and it's what Open Lines is all about. Next. All right, Open Lines, and anything you would like to talk about certainly is fair game, including the results of the political race yesterday, which I thought was amazing and a very happy event for me. John McCain winning both Michigan and Arizona. So, anything from that to a millionaire. You've been watching. How many of the rest of you are junkies for that? I certainly am. It's going to be four nights of it this week. Who wants to be a millionaire? And I like Regis, and I like the show, and I'm stuck on it, and I admit it. And I think that I'm part of a very large group in this country right now. You know what I'm collecting though? I'm collecting the goofs that they make. Like 21 had a big mistake the other day. Who wants to marry millionaires? Had a couple, and I've been collecting them. They're being very, very ultra careful, as you might imagine, to avoid any hint of impropriety, because of what happened the last time, America did go. Believe me, I was there. The sixty-four thousand dollar question-I remember. Then they did a movie on it called Quiz Show, about the quiz shows. It was a mania, and you're experiencing it again. Maybe all that is old is new, but America is now experiencing this whole mania again, and it's kind of interesting. This time, they're going to try and be really careful, but despite all that, things still happen. These quiz shows-it's a-it's really something to watch, and I'm not sure what exactly what the attraction is. I, you know, most television leaves me cold. Most of the whipped up for TV comedies and the whipped up dramas, they mostly leave me cold. I don't watch. But somehow I did watch Who Wants to Be a Millionaire, and I got hooked on that and 21. And I got so manic about it that I even began to watch Winning Lines for a while. And I thought, man, that's one tough show. And of course, it's going off. And I think I can see why watching it, but I still watched it. What is the mania associated with quiz shows? It's really interesting. Wildcard Line, you're on the air. Good morning.
 
 [02:02:55] Caller 9 (Andy):  
 Hi, Art. This is Andy from Largo, Florida.
@@ -2586,7 +2586,7 @@ As the old saying goes, don't touch that dial.
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255 East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Ghost to Ghost AM with Art Bell from the Kingdom of Nye.
 
 [02:19:00] Art Bell:  
-You might tell your friends tonight, Ghost to Ghost AM. I call it. It's nothing but ghost stories all night long, all night long tonight. And it was by request. Somebody requested last week we do it. I thought, sure, why not? It's been a while. About time to do it again. It's a very interesting show to hear for a variety of reasons, and the chief in my mind being that if there is something that comes after this life, this is one of the the definite areas of proof that is before us, if we listen, and if you listen tonight, you will come away convinced that we are more than our physical selves, because the evidence is really quite strong. All right, final segment coming up.
+You might tell your friends tonight, Ghost to Ghost AM. I call it. It's nothing but ghost stories all night long, all night long tonight. And it was by request. Somebody requested last week we do it. I thought, sure, why not? It's been a while. About time to do it again. It's a very interesting show to hear for a variety of reasons, and the chief in my mind being that if there is something that comes after this life, this is one of the definite areas of proof that is before us, if we listen, and if you listen tonight, you will come away convinced that we are more than our physical selves, because the evidence is really quite strong. All right, final segment coming up.
 
 [02:20:00] Art Bell:  
 Here we go. First-time caller line, you're on the air. Hello.

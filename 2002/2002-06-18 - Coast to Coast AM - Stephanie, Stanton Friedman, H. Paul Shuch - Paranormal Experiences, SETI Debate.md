@@ -1425,7 +1425,7 @@ Well, I'm willing to say that we certainly were testing space vehicles of our ow
 No, no, I didn't say that. And
 
 [01:31:38] H. Paul Shuch:  
-Probably with with some sort of primates aboard. So certainly, if we have monkeys on a captured German A four and it crashes, we're going to recover bodies that look humanoid.
+Probably with some sort of primates aboard. So certainly, if we have monkeys on a captured German A four and it crashes, we're going to recover bodies that look humanoid.
 
 [01:31:48] Art Bell:  
 Stan,
@@ -1511,7 +1511,7 @@ Do you believe in, do you believe in... physical, the radio, or perhaps the spir
 Do you, Dr. Shuch, believe in God?
 
 [01:36:20] H. Paul Shuch:  
-I believe in a form of God. Now, I was raised Jewish, and I have a lot of trouble accepting the Old Testament God, the wrathful, vengeful God. My my vision of of my supreme being is a little more gentle and a little bit more forgiving. But but
+I believe in a form of God. Now, I was raised Jewish, and I have a lot of trouble accepting the Old Testament God, the wrathful, vengeful God. My my vision of my supreme being is a little more gentle and a little bit more forgiving. But but
 
 [01:36:36] Art Bell:  
 So you're you're sort of a cherry picker then.
@@ -1550,7 +1550,7 @@ You do know we haven't been sending out signals. In other words, other than the 
 There have been two attempts.
 
 [01:39:33] Art Bell:  
-Even all right, even two. Who cares? Two very short attempts. I'm talking about a sustained, high output transmission, Just to to bang away at the universe and send a signal. Now we're not doing that. Do you two agree on why?
+Even all right, even two. Who cares? Two very short attempts. I'm talking about a sustained, high output transmission, Just to bang away at the universe and send a signal. Now we're not doing that. Do you two agree on why?
 
 [01:39:51] H. Paul Shuch:  
 I first of all don't agree that we shouldn't be sending out signals. Now many in the SETI community think that we can't give our position away. I think it's too late to worry about that. Yeah, they know we're here.
@@ -1673,7 +1673,7 @@ Doctor is is Seth Shostak a responsible scientist?
 Yes, I would say he is. Even though he and I disagree on many details of how to do research.
 
 [01:52:00] Art Bell:  
-More details than you disagree with with regard to Stan?
+More details than you disagree with regard to Stan?
 
 [01:52:04] H. Paul Shuch:  
 Oh, I'd say it's on a par.
@@ -1931,7 +1931,7 @@ Hi, my name's John. I'm calling from 610 WTVN listening area in Columbus.
 Hey, John.
 
 [02:08:03] Caller 9 (John):  
-Hi. Well, it's kind of a two part question. Given the brain's capacity for for storing information, it seems like forever, and the way the universe goes on forever. I was wondering if anyone had thought that maybe they were complementary creations.
+Hi. Well, it's kind of a two part question. Given the brain's capacity for storing information, it seems like forever, and the way the universe goes on forever. I was wondering if anyone had thought that maybe they were complementary creations.
 
 [02:08:22] Stanton Friedman:  
 I'm not sure what complementary creation means.
@@ -2165,7 +2165,7 @@ All right, give give the address again. Nobody ever gets it first time.
 Yeah, Post Office Box nine five eight, Houlton H O U L T O N, Maine M E O four seven three zero dash O nine five eight. And my web address is my website address is on yours of `www.v-j-enterprises.com/sfpage.html`.
 
 [02:30:43] Art Bell:  
-Oh my God, go to my website. Yeah, hit the link. Listen, Raymond in San Leandro asks both of you, " What about nobody ever seems to talk about these ocean cases? We have people who have been on Navy ships, aircraft carriers, who have seen large UFOs emerge from or or dive into our ocean. Now you've got to remember we've got more water than we've got land on the world, and and this is a whole separate class of of UFOs. Comments?
+Oh my God, go to my website. Yeah, hit the link. Listen, Raymond in San Leandro asks both of you, " What about nobody ever seems to talk about these ocean cases? We have people who have been on Navy ships, aircraft carriers, who have seen large UFOs emerge from or or dive into our ocean. Now you've got to remember we've got more water than we've got land on the world, and and this is a whole separate class of UFOs. Comments?
 
 [02:31:17] H. Paul Shuch:  
 I need to comment that when people ask, "Do UFOs exist?", I have to say, absolutely. By definition, UFO means something that is in the sky that you cannot identify, and certainly this phenomenon fits that description. Whether it is an extraterrestrial manifestation or not, I don't know. But certainly, it is unknown, unidentified. It is a flying object, therefore worthy of study.
@@ -2216,7 +2216,7 @@ Yeah, not in great health. I know. But I was the first to publish about the star
 All right. Well, let's ask Dr. Shuch. Doctor, Zeta Reticuli really does seem like a fertile ground, and and since you're separate from the SETI Institute and and you have your fellow ham operators and members of the SETI League who are down under, why not send out a message that we want that looked at, and and could they please point that direction and do some real careful listening?
 
 [02:35:06] H. Paul Shuch:  
-Well, of course, the SETI League has no direct influence on the star targets, the the catalogs.
+Well, of course, the SETI League has no direct influence on the star targets, the catalogs.
 
 [02:35:12] Art Bell:  
 No, no, no, no. Forget the forget the institute. I'm talking about the SETI league itself down under.

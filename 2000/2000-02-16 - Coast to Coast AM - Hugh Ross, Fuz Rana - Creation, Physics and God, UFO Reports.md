@@ -269,7 +269,7 @@ And man's appearance on Earth.
 Man's appearance on Earth, if you were to appeal to a biblical date, would be very roughly 10,000 to 60,000 years ago. genealogies in the Bible are not complete. If you're looking for scientific dates, we've published a book, The Genesis Question, which lists six independent dates you can use through scientific investigation to get the origin of human beings, and they fall from 30,000 years ago to above 50,000 years ago.
 
 [00:28:55] Art Bell:  
-So then you take the the literal view of of Genesis and and creation.
+So then you take the literal view of Genesis and and creation.
 
 [00:29:02] Hugh Ross:  
 Yes, but we need to understand that a literal reading of the six days of creation could be six 12-hour periods, six 24-hour periods, or six long periods of time. All three of those are a literal reading of the text. We believe because of what you see in the Genesis text, it can only be six consecutive long periods of time. After all
@@ -363,7 +363,7 @@ Now, when I went off to graduate school and was studying biochemistry specifical
 Now, and through a number of unrelated events, ultimately became came to the point that I was open to reading the Bible for myself, objectively seeing if it was true or not for the first time when I was 23 years old. And through that experience, accepted the words of the Bible as being true. But since then I've continued to evaluate and examine the interplay between science and the Christian faith. And to me, the evidence is overwhelming, and it's a weight of evidence. It's not a single observation or a single fact, if you will, but it's everything as a collective whole. How do you account for a transcendent beginning to the universe? How do you account for the fine tuning you see in the universe? How do you account for the fine tuning you see with respect to our galaxy, our sun, our solar system, our Earth, our Earth Moon system? How do you account for the rapid appearance of life on the surface of the Earth under conditions in which it should not have originated? How do you account for information in biological systems, how do you account for the Cambrian explosion? How do you account for the nature of the fossil record, where we don't see gradual evolutionary transformations?
 
 [00:37:39] Art Bell:  
-Well, I was going to ask about that, and I was going to ask how do you account for the the dating and and the fossil record that would seem to indicate hundreds of thousands, millions of years of of mankind, as opposed to the much shorter amount that you you believe.
+Well, I was going to ask about that, and I was going to ask how do you account for the dating and and the fossil record that would seem to indicate hundreds of thousands, millions of years of mankind, as opposed to the much shorter amount that you you believe.
 
 [00:37:57] Hugh Ross:  
 Well, there's no problem with millions of years for primitive life up through birds and mammals. The Bible would simply say that humanity is recent, and so there's certainly no problem with life being abundant on the planet for the past four billion years. fact, Fuz and I see that as supportive of a testable creation model.
@@ -381,7 +381,7 @@ Gentlemen, listen, we're at the hour, so let's pick up on this after the break. 
 Art.
 
 [00:40:36] Art Bell:  
-And we have with us this night the internationally known organization called Reasons to Believe, with Doctor Hugh Ross and Doctor Fuz Rana. We'll get right back to them. All right, Doctors Hugh Ross and Fuz Rana, back once again, and we were talking about the the fossil record, I think, and you know the how many years, hundreds of thousands or millions of years, and you don't think that man, as we know him now, or even remotely as we know him now, has been around that long?
+And we have with us this night the internationally known organization called Reasons to Believe, with Doctor Hugh Ross and Doctor Fuz Rana. We'll get right back to them. All right, Doctors Hugh Ross and Fuz Rana, back once again, and we were talking about the fossil record, I think, and you know the how many years, hundreds of thousands or millions of years, and you don't think that man, as we know him now, or even remotely as we know him now, has been around that long?
 
 [00:41:15] Hugh Ross:  
 Bipedal primates,
@@ -558,7 +558,7 @@ And you know, maybe there it could be an aircraft, but they're telling you it's 
 I mean, I had that same experience as an astronomer up in Canada, and we were observing on a telescope that was close to NORAD headquarters. And this is back in the early 70s. We had an aircraft overfly our telescope. It's a radio telescope, so it's 150 feet across. It's in the middle of the Canadian wilderness, so I can imagine a pilot flying over would get rather curious. But the thing we noticed is that this fast flying craft would stop over our site and hover, and was messing up our observations. And so, figuring, well, we're just 60 miles from NORAD headquarters. Let's call them and see if we can discourage them from having their pilots fly over our site. And they denied that they were flying any such aircrafts. We don't have any aircraft with that kind of capability. And but the flights continued, so we were able to get rid of it by calling the Ottawa newspapers, because you know there you got the Russian embassy, and very quickly we did not have any more flights over our telescope. And of course today we realize that at that time the American military indeed did have aircraft with that kind of capability. They just didn't want to talk about it. So you know that does explain a number of UFOs, strange craft under development by our governments on purpose, secret, and when they're discovered, they'll say, " Well, you know, we don't have such items," or " What you're really seeing is X," when in fact you're sitting there in the ground and saying, " Well, I know it's not X; it's got to be Y," but nobody wants to tell you that.
 
 [01:07:47] Art Bell:  
-Doctors, when you look into God's firmament and all the stars, and now we are finding out planets are more likely than not revolving around these stars. Despite the the recent announcement by some scientists that they believe there may be no life out there, that is very recent. Is it not logical, as was suggested again in contact by Jodie Foster, I think that if there are not others out there, what a giant waste of space! I think she said, and that seemed logical. How do you come down on this subject of extraterrestrial life?
+Doctors, when you look into God's firmament and all the stars, and now we are finding out planets are more likely than not revolving around these stars. Despite the recent announcement by some scientists that they believe there may be no life out there, that is very recent. Is it not logical, as was suggested again in contact by Jodie Foster, I think that if there are not others out there, what a giant waste of space! I think she said, and that seemed logical. How do you come down on this subject of extraterrestrial life?
 
 [01:08:24] Hugh Ross:  
 Well, Carl had the different actors and actresses. I'm talking about Carl Sagan in that movie, Contact. Repeat that line. It's all such a waste of words. The only ones.
@@ -801,7 +801,7 @@ Good evening.
 Good evening, Yale
 
 [01:32:20] Caller 2:  
-Attis. Good evening, gentlemen. I have a couple of questions. One of the the first question is is that a while ago, what ten dimensions were mentioned? I was interested in what the names and properties of the six dimensions beyond height, width, depth, and time were.
+Attis. Good evening, gentlemen. I have a couple of questions. One of the first question is is that a while ago, what ten dimensions were mentioned? I was interested in what the names and properties of the six dimensions beyond height, width, depth, and time were.
 
 [01:32:34] Hugh Ross:  
 Well, you're going to love this. They call them dimensions five, six, seven, eight, nine, and ten. Another appellation you find in literature is dimensions EFGHIJK. So this is such a new development in physics that we've not developed any names like length, width, height, and time. We really don't need to just to work up the mathematics. It's simply necessary to put subscripts or superscripts on these dimensions.
@@ -957,7 +957,7 @@ And yeah, thanks for taking my call.
 Sure.
 
 [01:47:38] Caller 4 (Daniel):  
-I had a question about the commonality between free will that we think all acknowledge that we have free will as humans, and that angels, as the Bible teaches explicitly, that angels have the free will to choose to follow or not, and that's kind of the predicament we're in, is based on choices made by first angels and then us, and I think that we all kind of walk around, especially a lot of Christians, and they don't really think about that on a day-to-day basis. How this is battles being played out, and I just wanted to ask him about your guest about the in the gospel it says Jesus says, but as the days of Noah were, so also will the coming of the Son of Man be the second coming. He's talking about, and I wanted to make that reference to the days of Noah as in the the fallen angels coming to Earth. Actually, the Bible calls them the Nephilim.
+I had a question about the commonality between free will that we think all acknowledge that we have free will as humans, and that angels, as the Bible teaches explicitly, that angels have the free will to choose to follow or not, and that's kind of the predicament we're in, is based on choices made by first angels and then us, and I think that we all kind of walk around, especially a lot of Christians, and they don't really think about that on a day-to-day basis. How this is battles being played out, and I just wanted to ask him about your guest about the in the gospel it says Jesus says, but as the days of Noah were, so also will the coming of the Son of Man be the second coming. He's talking about, and I wanted to make that reference to the days of Noah as in the fallen angels coming to Earth. Actually, the Bible calls them the Nephilim.
 
 [01:48:48] Art Bell:  
 Well, we sort of covered that. They thought they were here and are not here now. Correct, Doctors?
@@ -1138,7 +1138,7 @@ It's really a blessing to speak to everybody tonight. It's really I have to echo
 Yes,
 
 [02:05:13] Caller 6 (Mark):  
-I believe he's a staunch atheist. and I know in the Bible we really can't know God. It says we can't know God without Him revealing Himself to us. But one of His key questions is, "Prove to me God exists." And I'm just wondering how y'all would approach that scientifically, you know, with intelligent design of the universe. But I would think that you would really have to cry out or ask God to reveal Himself to you to get the the truth.
+I believe he's a staunch atheist. and I know in the Bible we really can't know God. It says we can't know God without Him revealing Himself to us. But one of His key questions is, "Prove to me God exists." And I'm just wondering how y'all would approach that scientifically, you know, with intelligent design of the universe. But I would think that you would really have to cry out or ask God to reveal Himself to you to get the truth.
 
 [02:05:46] Art Bell:  
 All right, let's let's ask. I mean, Matthew Alper, the gentleman I referred to, that wrote the book, "The God Part of the Brain," would indeed is indeed a devout atheist and would say, "Prove to me that God exists." To which you would reply?

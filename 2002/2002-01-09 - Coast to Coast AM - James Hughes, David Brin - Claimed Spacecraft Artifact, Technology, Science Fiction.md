@@ -149,7 +149,7 @@ It's about two inches long by an inch and a half wide, and is roughly the shape 
 Really?
 
 [00:11:54] James Hughes:  
-Yeah, not not an accurate pyramid like in in Egypt, but very roughly.
+Yeah, not not an accurate pyramid like in Egypt, but very roughly.
 
 [00:12:02] Art Bell:  
 What about what about it makes you think that it has unusual properties? I mean, does it look like any sort of mechanism or machine, or is it smooth metal or what? We don't.
@@ -298,7 +298,7 @@ That's right.
 Yes.
 
 [00:21:15] Art Bell:  
-That's all correct. How did you and why did you decide to try and sell this for for nine million dollars?
+That's all correct. How did you and why did you decide to try and sell this for nine million dollars?
 
 [00:21:26] James Hughes:  
 Well, first of all, it's worth if it is if it represents the science of the future, then essentially its value is infinite.
@@ -415,7 +415,7 @@ Well, Channel Six. Oh, tomorrow. This is tomorrow now, but
 It is, yes.
 
 [00:25:27] James Hughes:  
-Yeah, Florida Today is going to have to have a a feature article, a feature,
+Yeah, Florida Today is going to have to have a feature article, a feature,
 
 [00:25:34] Art Bell:  
 And they're going to have a picture of it.
@@ -502,10 +502,10 @@ I was wondering if I could talk you into a favor.
 Okay.
 
 [00:26:55] Art Bell:  
-You obviously would know how to do this. if you already have any, what I'd like to do is get a couple of JPEGs sent to me of of this item. Would that be something you could do?
+You obviously would know how to do this. if you already have any, what I'd like to do is get a couple of JPEGs sent to me of this item. Would that be something you could do?
 
 [00:27:08] Paul:  
-Sure. As a matter of fact, if if you like the the video footage that we took the day that we we met with Jim, that didn't turn out as well as as we would have liked to. I guess the the lighting in the in the place that we took the pictures wasn't sufficient.
+Sure. As a matter of fact, if if you like the video footage that we took the day that we we met with Jim, that didn't turn out as well as we would have liked to. I guess the lighting in the place that we took the pictures wasn't sufficient.
 
 [00:27:27] Art Bell:  
 Right.
@@ -865,7 +865,7 @@ In other words, you get way out there, like an Edgar Cayce sort of.
 Well, yeah.
 
 [00:45:58] Art Bell:  
-Only you can write it. You don't have to write it in in some sort of mysterious way. You can just lay it right out.
+Only you can write it. You don't have to write it in some sort of mysterious way. You can just lay it right out.
 
 [00:46:03] David Brin:  
 I try to make my novels as accessible as possible, so people can enjoy them.
@@ -955,7 +955,7 @@ Of course. You don't need to have any imagination.
 Well, yes, the large busted young teenager goes to the basement, of course.
 
 [00:50:04] David Brin:  
-Yes, and and the the fundamental rule in Hollywood movies today is thou shalt never show any Americans with any brains or any American institution's functioning,
+Yes, and and the fundamental rule in Hollywood movies today is thou shalt never show any Americans with any brains or any American institution's functioning,
 
 [00:50:16] Art Bell:  
 And she's usually undressed just prior to being dismembered.
@@ -991,7 +991,7 @@ Same same thing. I saw the internet because I was a scientist, so I saw it early
 Why aren't you rich? And also, why didn't you bitch at Al Gore?
 
 [00:51:43] David Brin:  
-Hey, invented it. No, the the web pages in Earth, not one of them had a banner ad because it just never occurred to me.
+Hey, invented it. No, the web pages in Earth, not one of them had a banner ad because it just never occurred to me.
 
 [00:51:52] Art Bell:  
 No banner ads.
@@ -1971,7 +1971,7 @@ Yeah,
 He sure was.
 
 [01:57:46] David Brin:  
-But the thing that that he absolutely nailed was the basic, basic decency and the basic moral heart of what I was trying to say. He didn't catch capture very much of the intelligence of the book, but it's visually a gorgeous movie, just almost as as beautiful visually as Dances with Wolves, and I think it should have been treated better.
+But the thing that that he absolutely nailed was the basic, basic decency and the basic moral heart of what I was trying to say. He didn't catch capture very much of the intelligence of the book, but it's visually a gorgeous movie, just almost as beautiful visually as Dances with Wolves, and I think it should have been treated better.
 
 [01:58:08] Art Bell:  
 Were you present while it was unfolded?

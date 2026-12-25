@@ -78,7 +78,7 @@ Now, the fear is that in the heat of a serious crisis, Russian military and civi
 You know, it's kind of cool because they can't. We can see them. That is on other than Y2K days, I guess. But they can't see us. Well, it's not so cool that they can't see us. It's kind of a dangerous situation. And I thought you should know about it. It goes on, but basically,
 
 [00:25:24] Art Bell:  
-I just gave you the the genesis of this entire thing. You think about that a little bit. Hours and hours every day, the Russians cannot see whether or not we have launched ICBMs against them. And with respect to the most important part of our triad, in my view, our submarines, they have no warning-zero, none.
+I just gave you the genesis of this entire thing. You think about that a little bit. Hours and hours every day, the Russians cannot see whether or not we have launched ICBMs against them. And with respect to the most important part of our triad, in my view, our submarines, they have no warning-zero, none.
 
 [00:25:49] Art Bell:  
 This is an extremely, extremely dangerous situation. God, it's dangerous. Anyway, listen. At the top of the hour, Linda Moulton Howe will be here, and she will expand upon a report she did on Sunday with regard to global warming, with regard to sudden climate change, with regard to what's going on all around us right now. Finally, got cold in New York. After I left, it got cold, even snowed.
@@ -439,7 +439,7 @@ Yeah, this is what I was just going to say. There have been three massive storms
 So people have an idea of scale. That's one third of all the trees in France.
 
 [00:45:38] Linda Moulton Howe:  
-Yes. In in this one blow by blow, two storms back to back. No one disputes the polar wind shift data, but as always, there is argument about whether it's a result of a natural perturbation in the Earth's climate cycles, or directly linked to human-produced greenhouse gases that have been pouring into the atmosphere from industry since the 1970s. But scientists reported that if winters continue to be more warm than normal, quote, it would be enough to convince most scientists that the changes are human-induced, that they are not going to go away, and that they may be an indicator of even bigger changes to come. Unquote. And here are some recent global warming facts. 1998 was the warmest year on record globally, 1999 was the second warmest year on record for both the United States and England. The Earth warmed one degree Fahrenheit between 1900 and 2000. The Earth is projected to get two to six degrees Fahrenheit warmer by 2100. Ocean levels rose four to ten inches between 1900 and 2000. Ocean levels will rise at least eighteen to possibly thirty-six inches higher by 2100.
+Yes. In this one blow by blow, two storms back to back. No one disputes the polar wind shift data, but as always, there is argument about whether it's a result of a natural perturbation in the Earth's climate cycles, or directly linked to human-produced greenhouse gases that have been pouring into the atmosphere from industry since the 1970s. But scientists reported that if winters continue to be more warm than normal, quote, it would be enough to convince most scientists that the changes are human-induced, that they are not going to go away, and that they may be an indicator of even bigger changes to come. Unquote. And here are some recent global warming facts. 1998 was the warmest year on record globally, 1999 was the second warmest year on record for both the United States and England. The Earth warmed one degree Fahrenheit between 1900 and 2000. The Earth is projected to get two to six degrees Fahrenheit warmer by 2100. Ocean levels rose four to ten inches between 1900 and 2000. Ocean levels will rise at least eighteen to possibly thirty-six inches higher by 2100.
 
 [00:47:03] Art Bell:  
 Oh my!
@@ -451,7 +451,7 @@ In December, various scientific reports confirmed that 40% of the Arctic North P
 Linda, one thing that so many in the audience don't understand, maybe you can make it simple, is why global warming, and they get that fixed in their mind a little bit warmer all the time, ultimately would cause cold. They can't figure that out.
 
 [00:48:19] Linda Moulton Howe:  
-It has to do with the the relationship between air and water. When air becomes warmer, it can absorb and hold more water, and when you have more water in warmer air, the rain can be drenching. Some areas will be much drier, and in fact, the you can have greater snow. But why would Europe get cooler? That has to do with the fact that the North Atlantic Drift, for as long as humankind has had civilization, it has brought warm water from the tropics up to the England and Europe area in latitudes that are like upper Canada and southern Siberia.
+It has to do with the relationship between air and water. When air becomes warmer, it can absorb and hold more water, and when you have more water in warmer air, the rain can be drenching. Some areas will be much drier, and in fact, the you can have greater snow. But why would Europe get cooler? That has to do with the fact that the North Atlantic Drift, for as long as humankind has had civilization, it has brought warm water from the tropics up to the England and Europe area in latitudes that are like upper Canada and southern Siberia.
 
 [00:49:02] Art Bell:  
 Sure.
@@ -978,7 +978,7 @@ If the ozone layer is so important, and we know how to generate ozone. Why could
 Well, you know, I'm really glad you asked about that. Thank you, Linda. One of the latest pet theories about these contrails has been laid out recently that would suggest that the contrails that we see that we're calling chemtrails and complaining about might be a secondary effect of an attempt to mediate the ozone problem. In other words, they're putting something in the atmosphere, part of which is going up, but part of which inevitably is coming down, and that's just somebody's guess, but it's a good one.
 
 [01:46:31] Linda Moulton Howe:  
-Well, without confirmation from somebody doing it, it remains speculation, and I would not have any data to support that. But I can tell you, I have talked with a physicist in California who went so far as to make plans for how ozone generating equipment could be put up into the upper atmosphere. There has been that kind of concern at a scientific level, but I do have some good news on the ozone front. One of the laboratories, there are about seven major laboratories around the world in various countries that are involved with collecting data having to do with the air, the land, and the water on an ongoing basis, and putting together computer projections. And one of those is an installation at Columbia University in New York. It's known as GISS, which has to do with space and science and the study of the atmosphere. And one of the the areas that they have been studying is related to this whole question of art. I just had one of those where I was reading and thinking of something, and just get me back on the track of her question.
+Well, without confirmation from somebody doing it, it remains speculation, and I would not have any data to support that. But I can tell you, I have talked with a physicist in California who went so far as to make plans for how ozone generating equipment could be put up into the upper atmosphere. There has been that kind of concern at a scientific level, but I do have some good news on the ozone front. One of the laboratories, there are about seven major laboratories around the world in various countries that are involved with collecting data having to do with the air, the land, and the water on an ongoing basis, and putting together computer projections. And one of those is an installation at Columbia University in New York. It's known as GISS, which has to do with space and science and the study of the atmosphere. And one of the areas that they have been studying is related to this whole question of art. I just had one of those where I was reading and thinking of something, and just get me back on the track of her question.
 
 [01:47:55] Art Bell:  
 Good news on ozone.
@@ -1597,7 +1597,7 @@ Actually, it's getting pretty cluttered in here.
 It is. It's only it's about three feet by two. It is the ultimate alien poster. It it's absolutely fantastic. I'm looking at it here because I bought two.
 
 [02:18:07] Art Bell:  
-It would have to be awfully damn good to replace the Raider cheerleaders poster that was personally signed by the the Raiders cheerleaders.
+It would have to be awfully damn good to replace the Raider cheerleaders poster that was personally signed by the Raiders cheerleaders.
 
 Now, if you can top that, send it.
 

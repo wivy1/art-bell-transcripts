@@ -387,7 +387,7 @@ Would it be your view that these these talents, psychic talents, are long forgot
 Maybe both. Certainly we don't, as a general rule, have them. But there's there's lots of anthropological work about the you know the older and more so-called to use the word in quotes, I wouldn't use it that way, 'primitive' - the civilizations and the societies and the tribes the aborigines and the bushmen of Africa and so on they seem to have these capacities still and I mean to them it's nothing very special they just have them we've lost them maybe we're in the process of regaining reconnecting yeah well it looks that way in other words a lot of this stuff hard to judge I mean now everybody you know, everyone you know, your local friendly neighborhood channeler is summoning up beings and the Pleiades and stuff like that. Now I'm. I mean, I don't know how to take that with a grain of salt, or how you know. I just don't know. It's not.
 
 [00:51:58] Art Bell:  
-I do. I'm. I'm. I'm a little iffy on channeling, John. I
+I do. I'm a little iffy on channeling, John. I
 
 [00:52:01] John Anthony West:  
 Don't know. I don't know either.
