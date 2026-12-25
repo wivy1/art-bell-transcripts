@@ -3037,7 +3037,10 @@ Right. Now what happens is when they fall asleep, they can't intellectualize tha
 Oh yeah.
 
 [02:53:48] Joseph DeLouise:  
-Sure, because they believe it. It's there.
+Sure, because they believe it.
+
+[02:53:50] Art Bell:  
+It's there.
 
 [02:53:52] Art Bell:  
 So, I guess that's where we'll leave it. You know, we're out of time, but Joseph, it really has been a giant pleasure having you on the program. And is there any way for people to contact you?

@@ -1555,7 +1555,13 @@ All right.
 Satan is just something I can't check.
 
 [01:42:42] Art Bell:  
-Well, at least not yet. Not yet. West of the Rockies, you're on the air with Glenn Campbell. Hi.
+Well, at least not yet.
+
+[01:42:44] Glenn Campbell:  
+Not yet.
+
+[01:42:45] Art Bell:  
+West of the Rockies, you're on the air with Glenn Campbell. Hi.
 
 [01:42:49] Caller 16:  
 Yeah, I have a question for Glenn.

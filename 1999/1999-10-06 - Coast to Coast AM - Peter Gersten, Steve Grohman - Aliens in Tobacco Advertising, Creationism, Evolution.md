@@ -923,7 +923,13 @@ Well, he didn't say it in that exact tone, but what he did say is he made the su
 I've got you, but Steve, imagine this for a second, and we've been toying with this idea for the last couple of days: an alien lands on Earth, maybe on the south lawn of the White House. God help it! And it comes out, and in its hand is roughly a copy of our Bible. Your attitude would be what?
 
 [01:08:54] Steve Grohman:  
-Well, I don't know. I'd have to wait till that would happen, I think. But of course, it would depend. I mean, at first, I would probably assume it to be not true, not real, a hoax. Yes, and it wouldn't certainly be the first time that not necessarily in that issue, on that issue, but just the evolutionist in general have built up a lot of you know hopeful examples of things.
+Well, I don't know. I'd have to wait till that would happen, I think. But of course, it would depend. I mean, at first, I would probably assume it to be not true, not real.
+
+[01:09:03] Art Bell:  
+A hoax.
+
+[01:09:05] Steve Grohman:  
+Yes, and it wouldn't certainly be the first time that not necessarily in that issue, on that issue, but just the evolutionist in general have built up a lot of you know hopeful examples of things.
 
 [01:09:18] Art Bell:  
 But I was, I was giving you an example that I would think would please you. In other words, well, one small mistake. God may have created not just this world, but all that is, and that may mean other intelligent life who received God's word just the way we did. Isn't that possible for you to contemplate?

@@ -1603,7 +1603,10 @@ People don't believe this is real. I've talked about it on the air. The research
 Well, it's because you know they can't relate it to their ordinary experience.
 
 [02:06:11] Art Bell:  
-I guess, I guess that's right.
+I guess.
+
+[02:06:12] Alan Vaughan:  
+I guess that's right.
 
 [02:06:14] Alan Vaughan:  
 But I think it's probably because also they haven't paid attention to their ordinary experience. That there are some very extraordinary things going on all the time, and they just you know don't observe them. Just say, oh well, it must be coincidence, or I must be mistaken about that. For instance, well, phenomena like teleportation, which fascinated me, physicists don't like to think that that might exist on a large scale level.

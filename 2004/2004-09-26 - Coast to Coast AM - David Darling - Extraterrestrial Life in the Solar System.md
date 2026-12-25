@@ -2084,10 +2084,10 @@ It's not enough. I thank you for the call, but it's you see, it's not enough. We
 Yeah, and I think you know you've got to be reasonable about it too. I mean, some in some ways that's a sensible approach if you want to get at the hard truth. You want to be a little bit sort of careful about what evidence you are prepared to tolerate. You know, but what I'm saying is that most science is a little bit too intolerant. You know. We've got to. If a guy has got video of an alien in his freezer, well, you know, let's have a bit more than that. You know, why can't we actually have a sample to deal with as well? You know, so I think a reasonable scientist would say, okay, now I've got the video. That's interesting. Now, if you've got this guy in your freezer, can I have a little bit of sample of his tissue to look at as well, please? You know, that's not unreasonable.
 
 [02:25:08] Art Bell:  
-Absolutely, absolutely. First time caller line, you're on the air with Professor Darling. Hello.
+Absolutely, absolutely. First time caller line, you're on the air with Professor Darling.
 
 [02:25:15] Caller 13:  
-Yes, I was wanting to talk to Art about the Black Triangle.
+Hello. Yes, I was wanting to talk to Art about the Black Triangle.
 
 [02:25:20] Art Bell:  
 Well, we have a guest right now, sir. Do you have a question for my guest?

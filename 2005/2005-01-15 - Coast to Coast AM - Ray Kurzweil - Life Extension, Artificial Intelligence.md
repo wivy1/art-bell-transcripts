@@ -1659,10 +1659,10 @@ Boy.
 There's actually a lot more we can do already right now with today's knowledge. This is what we call Bridge One in Fantastic Voyage, to really dramatically slow down these disease and aging processes. Very few people really need to get a heart attack. You can, we can avoid the vast majority of these degenerative diseases, you know, through nutrition, through a sensible supplement program, exercise, and so on. And we describe that in a lot of detail in the book.
 
 [02:37:27] Art Bell:  
-All right, a lot of people want to speak. So, east of the Rockies, you're on the air with Ray Kurzweil. Hi.
+All right, a lot of people want to speak. So, east of the Rockies, you're on the air with Ray Kurzweil.
 
 [02:37:31] Caller 14 (Keith):  
-Oh yes, hello, Art.
+Hi. Oh yes, hello, Art.
 
 [02:37:34] Art Bell:  
 Hi. Turn your radio off, please.

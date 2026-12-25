@@ -317,7 +317,10 @@ Well, they have paid programming.
 I know that's what this hell person explained to me.
 
 [00:39:01] Art Bell:  
-That's correct. All right, dear. Thank you.
+That's correct. All right, dear.
+
+[00:39:02] Caller 4 (Kathy):  
+Thank you.
 
 [00:39:03] Caller 4 (Kathy):  
 Thank you, Art.

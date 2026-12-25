@@ -3227,4 +3227,10 @@ Sure has been an interesting interview, Gabriel.
 I wish you the best of health and many years of incredible radio.
 
 [02:54:02] Art Bell:  
-Oh well, the same to you, short of the radio part. The very same to you, Gabriel. It's probably unlikely, but I wish you the same. I hope to be in touch with you at some point in the future. Good night, my friend. Bye bye. Well, I don't know. You all can make up your own minds. That was really interesting, wasn't it? Anyway, that's the week from the high deserts. I'm Art Bell. Temperature normal. Feeling so much better. It's you have no idea how great it is to be here, and I mean here. Good night.
+Oh well, the same to you, short of the radio part. The very same to you, Gabriel. It's probably unlikely, but I wish you the same.
+
+[02:54:10] Gabriel:  
+I hope to be in touch with you at some point in the future.
+
+[02:54:12] Art Bell:  
+Good night, my friend. Bye bye. Well, I don't know. You all can make up your own minds. That was really interesting, wasn't it? Anyway, that's the week from the high deserts. I'm Art Bell. Temperature normal. Feeling so much better. It's you have no idea how great it is to be here, and I mean here. Good night.
