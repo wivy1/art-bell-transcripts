@@ -1307,7 +1307,7 @@ Okay.
 Well, thank you.
 
 [01:45:09] Art Bell:  
-Right. Thank you, and and take care. So you haven't had much luck in the few times you have reached out. You have not felt satisfied with the response.
+Right. Thank you, and take care. So you haven't had much luck in the few times you have reached out. You have not felt satisfied with the response.
 
 [01:45:23] Elaine:  
 Well, I was either insulted or people come and try to find me without even asking if they can come to my home, and I finally realized, well, these people can't do anything for me, you know. They can't. I don't know why they even say they're researchers. Most of them, maybe never even seen a Bigfoot.
@@ -1721,7 +1721,7 @@ Thank you very much.
 Thank you for my call.
 
 [02:12:58] Art Bell:  
-All right, you're, you're. Thank you for making it. and you were a little breaking up there, but, but okay. Let's let's stick with the phone for a moment and go to Pennsylvania. Hello there. You're on the air with Elaine. Hello, Pennsylvania.
+All right, you're, you're. Thank you for making it. and you were a little breaking up there, but okay. Let's stick with the phone for a moment and go to Pennsylvania. Hello there. You're on the air with Elaine. Hello, Pennsylvania.
 
 [02:13:18] Caller 18:  
 Dooby dooby doo. On Bigfoot looking at you. I mean, look, look. Elaine sounds like a very nice woman, but she's either a pathological liar or a complete kook. I mean, she said earlier in the interview, right, that the Bigfoot sits there so long in one particular area that it actually kills the grass. But she can't get a photograph of it. There's just no way. We get photographs of celebrities. We get photographs of obscure, rare creatures of all you know sizes and shapes. I just can't buy that she can't get a clear shot of this Bigfoot for years.

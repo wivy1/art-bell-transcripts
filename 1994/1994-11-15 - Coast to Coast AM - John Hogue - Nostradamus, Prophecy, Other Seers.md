@@ -1249,7 +1249,7 @@ That came from a Philippine newspaper, which predicts events in 1995. And if you
 Oh, that'd be great. Be usually there's so much of a wealth of prophecies out there, and then I have to go through a process where once I get it, then I have to verify where it's really from.
 
 [02:00:52] Art Bell:  
-Of course, yeah. All right. Well, let's let's go back to the phone. A lot of people on here on the toll-free line. You're on the air with John Hogue. Where are you calling from, please?
+Of course, yeah. All right. Well, let's go back to the phone. A lot of people on here on the toll-free line. You're on the air with John Hogue. Where are you calling from, please?
 
 [02:01:00] Caller 7:  
 Evans, Colorado.
@@ -2021,7 +2021,7 @@ Certainly, my own rules of interpreting Nostradamus, because the trial has becom
 Now one has to wonder if you actually go looking for something like that with the volume of the quatrains, if you're not almost sure to find something.
 
 [02:53:45] John Hogue:  
-Well, this is this is another aspect of my work, which I start with this second book in Nostradamus, is the fanaticism of interpretation.
+Well, this is another aspect of my work, which I start with this second book in Nostradamus, is the fanaticism of interpretation.
 
 [02:53:53] Art Bell:  
 Yes.

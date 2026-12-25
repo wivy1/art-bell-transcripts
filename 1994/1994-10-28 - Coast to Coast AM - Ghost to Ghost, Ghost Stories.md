@@ -1859,7 +1859,7 @@ And I thought, I'm going to try this. You know, I believed in guardian angels as
 And my daughter was on her way to school that morning. She was on the way to the bus stop, and she said, "Mom, it was so weird." She said, "It was blowing and everything, and all of a sudden it was just like somebody turned off the switch." So I knew it wasn't my imagination. So that's just a couple of incidents.
 
 [02:08:54] Art Bell:  
-Couple of very good stories, and I- I thank you.
+Couple of very good stories, and I thank you.
 
 [02:08:57] Caller 26 (Therese):  
 Well, thank you. I love the program. I'm listening with rapt attention. I got all my lights on. Though-
