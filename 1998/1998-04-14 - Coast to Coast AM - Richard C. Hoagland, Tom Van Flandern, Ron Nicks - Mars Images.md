@@ -461,7 +461,13 @@ All right. In the meantime, geologist Ron Nicks is here. Ron, welcome to the pro
 Hello, Art. Thank you.
 
 [01:15:55] Art Bell:  
-I take it that you have had a first blush look at the barely enhanced raw data of the brand new photographs of what's known as the city area, correct? Yes. What do you conclude? What do you see?
+I take it that you have had a first blush look at the barely enhanced raw data of the brand new photographs of what's known as the city area, correct?
+
+[01:16:07] Ron Nicks:  
+Yes.
+
+[01:16:09] Art Bell:  
+What do you conclude? What do you see?
 
 [01:16:11] Ron Nicks:  
 Well, they're pretty stunning. They're just as I had anticipated, which is sort of what Dr. Van Flandern had said earlier that it's nice if you can sort of predict ahead of time what it is you might find, and sure enough, you find these same rectilinear patterns in places where it's difficult to explain them. They're there. There are a couple of interesting. They look like craters, but they're hexagonal. I don't know how you get a hexagonal crater, or again, like you said, it's a first blush evaluation of that image. But there are also craters that look round. So there are some things that are just absolutely fascinating to me geologic-wise. When all the frustration over the photo came down, or the image came down of the face, I didn't let that bother me too much. The first thing I wanted to do was go see. Well, what can this camera do? And it had taken some earlier images that I did look at on there on the NASA photo journal. There are some fascinating things up there that are difficult to explain naturally. Again, it's the geometry of the things that you see on the sides of hills, things that look like spires that are actually casting very long shadows that are in the same direction and with the same orientation. You'd expect based on sun angle and that sort of thing.
@@ -1097,7 +1103,13 @@ Oh, Brad, you are brilliant. All right, are you following what he's saying?
 Yes, I think so.
 
 [02:10:38] Richard C. Hoagland:  
-Okay, Tom and I have this wonderful little, you know, debate going. Was the face on Mars in Cydonia ever at the equator, like Tom believes it was? Right. And was it straight up and down, north, south, etc.?
+Okay, Tom and I have this wonderful little, you know, debate going. Was the face on Mars in Cydonia ever at the equator, like Tom believes it was?
+
+[02:10:48] Art Bell:  
+Right.
+
+[02:10:49] Richard C. Hoagland:  
+And was it straight up and down, north, south, etc.?
 
 [02:10:51] Art Bell:  
 Right.

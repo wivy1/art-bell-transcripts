@@ -1355,10 +1355,10 @@ Falls mainly on the satellite antenna.
 Yeah, that's it. All right. Got him sick of rain, Richard. I'm really sick of it.
 
 [02:26:14] Richard C. Hoagland:  
-We had snow. Actually. Well, we're in the higher desert,
+We had snow. Actually. Well, we're in the higher desert, so what do you expect?
 
-[02:26:16] Art Bell:  
-So what do you expect? Yeah, listen. All right, you've got a couple things you want to.
+[02:26:17] Art Bell:  
+Yeah, listen. All right, you've got a couple things you want to.
 
 [02:26:20] Richard C. Hoagland:  
 Let me.

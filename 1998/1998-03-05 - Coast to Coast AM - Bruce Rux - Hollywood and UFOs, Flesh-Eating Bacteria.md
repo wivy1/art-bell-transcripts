@@ -1186,7 +1186,19 @@ All right.
 Point, from what I can tell, after about 12 years in the industry, I've never been approached by anybody that seems suspicious regarding any connection of what Hollywood produces and what is perceived to be some type of conspiracy theory of the government influencing Hollywood. Hollywood is influenced by one thing, and that's money. Money. And saying now that aliens make money, regardless of what some special effects artists have said about the alien autopsy film, you know, most everybody else in the industry has said, you know, anybody could do that. It wasn't that good of a plot.
 
 [01:14:54] Art Bell:  
-I agree with you. I think it was shoddy. Really? Really? Yeah. Yes, but I mean, this man is saying to you, Bruce, that come on, I mean, get real. The reason that the reason they're making these movies just make money.
+I agree with you.
+
+[01:14:55] Bruce Rux:  
+I think it was shoddy.
+
+[01:14:57] Art Bell:  
+Really? Really?
+
+[01:14:58] Bruce Rux:  
+Yeah.
+
+[01:14:59] Art Bell:  
+Yes, but I mean, this man is saying to you, Bruce, that come on, I mean, get real. The reason that the reason they're making these movies just make money.
 
 [01:15:08] Bruce Rux:  
 Yeah. Oh no. Well, you know, of course they're paying attention to that naturally. But and if someone were to approach anyone in the industry, it probably would be someone higher up on the production level. They don't go to every single person involved in the making of a movie and say, "This is our program, and this is what we want you to do." It's just the person at the very top knows.
@@ -2104,7 +2116,19 @@ Sure.
 It went nowhere. He ran into roadblocks. Now Chupacabra, and all sweat of his brow, of course. But I mean, things are working, things are going, things are moving, and that's the way a lot of people,
 
 [01:54:53] Bruce Rux:  
-When they first got started out. Actually, Gene Roddenberry is an excellent case in point. You've got Star Trek, which has numerous accurate ufological elements in it, which was not common knowledge at that time. Oh yes. And Gene Roddenberry, I can prove was hooked up with the CIA because he was the personal protege of LAPD Chief William Parker right before he did Star Trek. Really? Yeah. And William Parker was hooked up with the CIA. That's testified to by Victor Marchetti. He didn't name Parker specifically, but he did say that the major members, the highest up people in various local police departments, did come down to Camp Peary and train with the CIA.
+When they first got started out. Actually, Gene Roddenberry is an excellent case in point. You've got Star Trek, which has numerous accurate ufological elements in it, which was not common knowledge at that time.
+
+[01:55:01] Art Bell:  
+Oh yes.
+
+[01:55:02] Bruce Rux:  
+And Gene Roddenberry, I can prove was hooked up with the CIA because he was the personal protege of LAPD Chief William Parker right before he did Star Trek.
+
+[01:55:10] Art Bell:  
+Really?
+
+[01:55:11] Bruce Rux:  
+Yeah. And William Parker was hooked up with the CIA. That's testified to by Victor Marchetti. He didn't name Parker specifically, but he did say that the major members, the highest up people in various local police departments, did come down to Camp Peary and train with the CIA.
 
 [01:55:28] Art Bell:  
 Well, I think you're starting to get to me. First time caller line, actually Hollywood line. You're on the air with Bruce Rux. Hello.

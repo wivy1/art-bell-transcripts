@@ -62,7 +62,13 @@ In fact, up to and including Mars. But we're going to have to wait till they com
 All right. We've got an awful lot to cover tonight, and the first thing I want to ask you about, I have been bitching for two weeks now. I've been getting story after story after story, Richard, that the Japanese well, they've already launched a probe to Mars, and they're talking about a manned mission to Mars. And when I heard about the probe to Mars, I said to myself, What the hell are they doing? We've sent probes. The Russian the Russians have sent probes. Now, why would they spend very scarce, undervalued yen, with the Asian crisis going on, to send a probe to Mars to duplicate, no doubt, what we have done or the Russians have done? Why are they starting a space program?
 
 [00:02:15] Richard C. Hoagland:  
-You mean an interplanetary space program? Yeah, yeah, yeah. Well, I mean these are all exquisitely interesting questions, and the most profound question no one has asked because they're not into the arcana of spaceflight the way some of us are. The real mystery, Art, is not why they're going, but why they're going early. It's kind of like that joke about the drunk, you know, who loses his keys, and he's searching around under the street lamp, and the cop comes by and he says, "What are you doing?" And the guy says, "I'm looking for my keys." He says, "Where'd you lose them?" "Well, over there," and he points out in the dark. And the cop says, "Why are you looking under the light?" He says, "Well, light's better over here." The Japanese have launched, Art, five months early.
+You mean an interplanetary space program?
+
+[00:02:17] Art Bell:  
+Yeah, yeah, yeah.
+
+[00:02:20] Richard C. Hoagland:  
+Well, I mean these are all exquisitely interesting questions, and the most profound question no one has asked because they're not into the arcana of spaceflight the way some of us are. The real mystery, Art, is not why they're going, but why they're going early. It's kind of like that joke about the drunk, you know, who loses his keys, and he's searching around under the street lamp, and the cop comes by and he says, "What are you doing?" And the guy says, "I'm looking for my keys." He says, "Where'd you lose them?" "Well, over there," and he points out in the dark. And the cop says, "Why are you looking under the light?" He says, "Well, light's better over here." The Japanese have launched, Art, five months early.
 
 [00:03:03] Art Bell:  
 Really?
@@ -152,7 +158,13 @@ Small to zero. I mean, this data, as you know, is shared freely and has been sha
 Don't they trust our photographs?
 
 [00:07:29] Richard C. Hoagland:  
-Well, that does raise an interesting set of ideas, doesn't it? Yes. Yeah. Now, one of our listeners faxed me a couple of days ago, and I don't remember their names, but someone heard a news story apparently from Japan, either the day of the launch or a day after the launch. You know, it was kind of a translation over the Japanese video of the launch.
+Well, that does raise an interesting set of ideas, doesn't it? Yes.
+
+[00:07:33] Art Bell:  
+Yeah.
+
+[00:07:34] Richard C. Hoagland:  
+Now, one of our listeners faxed me a couple of days ago, and I don't remember their names, but someone heard a news story apparently from Japan, either the day of the launch or a day after the launch. You know, it was kind of a translation over the Japanese video of the launch.
 
 [00:07:51] Art Bell:  
 Yeah.
