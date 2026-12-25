@@ -28,14 +28,14 @@ They had alarms, Joyce, in the field, and they would go off. And I remember ther
 [00:05:46] Joyce Riley:  
 No, they would not. Now let's differ here when we're talking between chemical and biological weapons.
 
-[00:05:51] Unknown Speaker 1:  
+[00:05:51] Art Bell:  
 Right.
 
 [00:05:51] Joyce Riley:  
-The United States had in its arsenal both chemical and biological weapons. The United States provided both to Saddam Hussein. There is evidence of that. For those who say, "Oh, the United States would never do that," well, I'm sorry, they did. It is fully documented in the Regal report, and I can give you the sites on those that were presented
+The United States had in its arsenal both chemical and biological weapons. The United States provided both to Saddam Hussein. There is evidence of that. For those who say, "Oh, the United States would never do that," well, I'm sorry, they did. It is fully documented in the Regal report, and I can give you the sites on those that were presented to the Senate.
 
 [00:06:12] Art Bell:  
-To the Senate. Why did we give these things to Iraq?
+Why did we give these things to Iraq?
 
 [00:06:16] Joyce Riley:  
 That's a good question, and I cannot answer that. That is one I do not know. The chemical and biological weapons, the chemical specific, were provided in my evidence from 1983 through 1989. I do have evidence coming that shows that they were provided through 1990 and possibly 1992. Now, here is where the rub is. The problem is that we violated Geneva Convention regulations of 1972. Not only the United States, but Iraq was a signatory to this agreement. The United States provided to an unstable third world country biological weapons that had the ability, literally, to annihilate our military or to make them sick, to give them a time release disease that they would bring home and share with their families. Now, the biological weapons are not addressed by the media right now. You did not hear about biological weapons on Sixty Minutes last night. You are not hearing about them on Nightline tonight, as we spoke. The problem with biological weapons, to tell all your listeners, is that it is a communicable disease.
@@ -304,7 +304,7 @@ Apparently, all right. Let me stop you there, and now ask you this: because ther
 [00:35:20] Joyce Riley:  
 Well, first of all, of course, we have to look at a Senate document, one hundred three dash nine hundred, and I would encourage everyone to get these documents. I speak about one hundred three dash nine hundred is a report by Senator Regal, in which on February ninth of nineteen ninety four, he went to the Senate and he stated the following, and this is very important. He stated, " Our troops are sick and dying." He didn't talk about joint pains and rash. He said, " Our troops are sick and dying." Biologicals and chemicals were used on our troops. They were sold by the United States, and he said, " This is a communicable illness. It is a communicable illness, and it is a public health hazard. Already, he stated, seventy-five percent of the troops have affected one other person in their family with this disease.
 
-[00:36:11] Unknown Speaker 1:  
+[00:36:11] Art Bell:  
 Wow!
 
 [00:36:11] Joyce Riley:  
@@ -316,13 +316,13 @@ Do we know anything about how it spread?
 [00:36:45] Joyce Riley:  
 Yes, we do, and we have asked that the American Association of Blood Banks stop taking donations of blood from Gulf War veterans. However, they have not done this. After the war, there was a brief moratorium on the taking of Gulf War veterans' blood.
 
-[00:37:02] Unknown Speaker 2:  
+[00:37:02] Art Bell:  
 Right.
 
 [00:37:02] Joyce Riley:  
 However, and I would submit to you that on February 9th of 1994, this information was passed to the Senate. It was told to the Senate Majority Leader Bob Dole. Bob Dole's wife Elizabeth controls over 50% of the blood donations in this country.
 
-[00:37:20] Unknown Speaker 1:  
+[00:37:20] Art Bell:  
 Right.
 
 [00:37:20] Joyce Riley:  
@@ -358,11 +358,8 @@ Well, the world saw what Saddam Hussein did to the Kurds. He gasped. We saw the 
 [00:42:26] Joyce Riley:  
 No, we didn't. And you know, the sad part is that there has been evidence since 1991 that chemicals were used back into February. I have you in, or I have. I'm sorry, documents that are the NBC logs. Now, I want to go back to to focus on these NBC logs because they are so critical.
 
-[00:42:46] Unknown Speaker 3:  
-Sure.
-
 [00:42:46] Art Bell:  
-Well, of course.
+Sure. Well, of course.
 
 [00:42:47] Joyce Riley:  
 Central Command kept a running log of everything that happened in the war with regard to nuclear and biological chemical incidents.
@@ -421,11 +418,8 @@ Military, the military is tested for drugs.
 [00:49:12] Joyce Riley:  
 Yes, absolutely. And the hemorrhagic disorders are something that we are seeing among Gulf War veterans right now. We can go into that a little bit later, but the troops are now told, "Well, you must do cocaine, and that's why you're bleeding." Well, these men don't do cocaine, and yes, they were tested, but they put it in their official record. The VA now is placing our troops on the following drugs, and I wish that Gulf War veterans would call in and confirm this: Prozac, Halcyon, yes sir, Prozac, Halcyon, Busbar, Zoloft, Ativan, and Paxil.
 
-[00:49:44] Unknown Speaker 4:  
-Okay,
-
-[00:49:45] Art Bell:  
-Prozac and Halcyon; these are psycho
+[00:49:44] Art Bell:  
+Okay, Prozac and Halcyon; these are psycho
 
 [00:49:51] Joyce Riley:  
 Psychotropic drugs.
@@ -539,10 +533,7 @@ Joyce, I want to take some calls. We're at the bottom of the hour. Hold tight. W
 Certainly.
 
 [00:57:58] Art Bell:  
-All right. We'll be right back. My guest is Joyce Riley.
-
-[00:58:04] Unknown Speaker 5:  
-Good morning.
+All right. We'll be right back. My guest is Joyce Riley. Good morning.
 
 [00:58:47] Art Bell:  
 Back now to Joyce Riley. Joyce, you're back on the air.
@@ -821,10 +812,7 @@ Well, I think at this point I need to tell you something very important that pro
 So the answer, the answer might be they just don't have the right test.
 
 [01:21:39] Joyce Riley:  
-Absolutely.
-
-[01:21:40] Unknown Speaker 6:  
-Absolutely.
+Absolutely. Absolutely.
 
 [01:21:41] Art Bell:  
 All right, Wildcard Line, you're on the air with Joyce Riley. Hello.
@@ -1028,16 +1016,16 @@ Yeah, this is Joe calling you from East Los Angeles from KABC AM Radio.
 Yes, hi Joe.
 
 [01:33:29] Caller 7 (Joe):  
-Yes, hi there, Riley. I'm kind of shaking up, so please forgive my my voice here. But could you please give us more information on Peter Kowaja's investigation update on on Ishan Barduti International with the joint venture with the U with with the United States of America. Could you please give us an update on that, Mr. Do you know what he's talking about, Joyce?
+Yes, hi there, Riley. I'm kind of shaking up, so please forgive my my voice here. But could you please give us more information on Peter Kowaja's investigation update on on Ishan Barduti International with the joint venture with the U with with the United States of America. Could you please give us an update on that, Mr.
+
+[01:33:51] Art Bell:  
+Do you know what he's talking about, Joyce?
 
 [01:33:52] Joyce Riley:  
 I know what he's talking about. Dr. Ishaan Barbuti is the primary supplier of chemical weapons to Saddam Hussein. Dr. Ishaan Barbuti hails from Boca Raton, Florida. He is an Iraqi national. However, he started the Pharma One Hundred and Fifty plant in Rabdelipia for Moammar Gadhafi. That plant, that chemical warfare plant, was then cloned in the United States in Boca Raton, Florida. There were chemicals that were provided to Saddam Hussein with full recognition of the U.S. government. I have a newspaper article right here that appeared in the Houston Chronicle, in which George Bush was was asked to come forward for a deposition to be questioned about his involvement, George Bush's involvement with Dr. Ishaan Barbuti. This was in 1993. The Department of Justice stepped in and said he would not need to testify. But yes, Dr. Ishaan Barbuti unfortunately has died. He supposedly died in 1990. This is the second time he has died, and he is believed to be alive. His son Hider Barbuti lives in Houston, and there is much information.
 
-[01:35:01] Unknown Speaker 7:  
-Wait,
-
 [01:35:01] Art Bell:  
-Wait, wait! The second time he died?
+Wait, wait, wait! The second time he died?
 
 [01:35:03] Joyce Riley:  
 That's correct.
@@ -1045,14 +1033,11 @@ That's correct.
 [01:35:04] Art Bell:  
 You want to fill that in for me?
 
-[01:35:06] Unknown Speaker 8:  
-Seems
-
 [01:35:06] Joyce Riley:  
-To die whenever there is a lot of heat on him. I
+Seems to die whenever there is a lot of heat on him.
 
 [01:35:09] Art Bell:  
-See.
+I see.
 
 [01:35:09] Joyce Riley:  
 And he has died under eight feet of concrete right now in London for burial for religious purposes, so it is said. However, there are reports of him being spotted throughout the world. But I will say that this is a very important part of this whole story, which we haven't gotten into, because the chemicals are a very real issue, as well as the fact that Ishan Barbuti and the United States government had full knowledge of all of this, and much more about this is going to be coming out in the near future. Joyce,
@@ -1154,10 +1139,13 @@ Oh, you are. Where are you, please?
 Right now.
 
 [01:40:05] Art Bell:  
-Yes, sir. Right now. I'm in Kentucky. Kentucky. All
+Yes, sir. Right now.
 
-[01:40:08] Unknown Speaker 9:  
-Right.
+[01:40:05] Caller 9:  
+I'm in Kentucky.
+
+[01:40:06] Art Bell:  
+Kentucky. All right.
 
 [01:40:09] Caller 9:  
 I was assigned to the 101st during the Gulf War, and I do not have a lot of the symptoms. I got, you know, I get the rashes. I do get joint aches. My wife and children seem to be getting quite a bit of them.
@@ -1337,12 +1325,12 @@ And if so, is it possible that mosquitoes could carry it also?
 Yes. In fact, one of the Senate reports that I have addresses the fact that it is believed to be transferred via mosquito. So that is addressed in the Senate report. I did not say that, but they did.
 
 [01:50:34] Art Bell:  
-Joyce, if all or even a good portion of what you suspect is true, it's too late. Well,
+Joyce, if all or even a good portion of what you suspect is true, it's too late.
 
 [01:50:45] Joyce Riley:  
-I don't want to say that because there are Gulf War veterans out there that are listening right now and hearing this for the first time. They're sick. Maybe their spouse is sick. Their child is sick.
+Well, I don't want to say that because there are Gulf War veterans out there that are listening right now and hearing this for the first time. They're sick. Maybe their spouse is sick. Their child is sick.
 
-[01:50:54] Unknown Speaker 10:  
+[01:50:54] Art Bell:  
 Right.
 
 [01:50:54] Joyce Riley:  

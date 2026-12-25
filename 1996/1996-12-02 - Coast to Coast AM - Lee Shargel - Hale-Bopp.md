@@ -421,13 +421,10 @@ All right, good enough. You know we'll get them up on the web, and that's okay w
 That's fine.
 
 [00:25:43] Art Bell:  
-And get the more people
+And get them in our newsletter.
 
 [00:25:44] Lee Shargel:  
-See
-
-[00:25:45] Lee Shargel:  
-It, the more people will know.
+The more people that see it, the more people will know.
 
 [00:25:46] Art Bell:  
 Yeah. All right. Let's take a few calls from the audience. First time caller line. You're on the air with Doctor Lee Shargel.

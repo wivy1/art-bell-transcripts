@@ -2469,13 +2469,13 @@ They're quick.
 Oh, I know. Listen, Keith is so fast. He gets stuff up there sometimes before I even ask, and this is another case of that.
 
 [02:08:55] Caller 23:  
-But Check it out. Last I knew, there wasn't one. There wasn't a one eight hundred number for it, it when I dial it from my computer at work to set the time on the machine. If I leave the modem on, it
+But Check it out. Last I knew, there wasn't one. There wasn't a one eight hundred number for it, it when I dial it from my computer at work to set the time on the machine. If I leave the modem on,
+
+[02:09:07] Art Bell:  
+Uh-huh.
 
 [02:09:07] Caller 23:  
-Sounds
-
-[02:09:08] Caller 23:  
-Like that.
+It sounds like that.
 
 [02:09:09] Art Bell:  
 All right, sir. Thank you very much. My I know my modem does not sound like that. No modem sounds like that. It may be that an alarm system look sounds like that, but modems are very distinctive. Slower speed modems with what appears to sound like a single tone, a very different sound for the higher speed modems. It's also not a fax tone. We'll be back.

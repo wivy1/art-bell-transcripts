@@ -2106,13 +2106,10 @@ Well, that's what we're going to talk about.
 It's well that you wouldn't because you're wrong. I look. I appreciate your call, but you're dead wrong. You study that issue a little bit. I can, you know, it's clear you're a Clinton fan. You're not totally wrong about the economy. It's in pretty good shape at the moment. That'll get him reelected. That's how politics works. The American people vote their pocketbook. Period. But the assault rifle ban is asinine. It's just plain asinine. I'm sorry. It means nothing. It's utterly meaningless. It's a feel-good kind of thing. Stupid. So you're wrong about that. You go study this assault rifle ban, and and then if what do you want to do? You want to ban all semi-automatic hunting rifles? Well, you're going to have to. And if you don't, then the ban they do have in place is meaningless, totally, utterly meaningless. East of the Rockies, you're on the air. Hello.
 
 [02:18:49] Caller 33 (Darren):  
-Yeah, this is Darren calling
+Yeah, this is Darren calling from Nashville.
 
 [02:18:51] Art Bell:  
-From Nashville. Nashville, yes, sir. You're
-
-[02:18:55] Art Bell:  
-On the air.
+Nashville, yes, sir. You're on the air.
 
 [02:18:56] Caller 33 (Darren):  
 Yeah, I was wanting to call on your comment about the presidential promise.

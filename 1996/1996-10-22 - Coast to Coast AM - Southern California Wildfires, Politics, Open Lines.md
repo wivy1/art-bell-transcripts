@@ -1668,7 +1668,7 @@ I we have
 To have some government.
 
 [01:14:56] Art Bell:  
-Yep. I I do agree, sir. I believe me, I do agree. I am very much in the middle, and I do agree. I am not able to embrace libertarian philosophy, and I really, really, really, really like Harry Brown. He is the real thing. He believes in what he says. I just happen not to agree with all of it. Two important, non-trivial points. One is legalized drugs, very bad idea in my opinion, and the other is open borders. We have every right to control our borders, and we should be doing so. That is my view. East of the Rockies, you're on the air. Hello.
+Yep. I I do agree, sir. I believe me, I do agree. I am very much in the middle, and I do agree. I am not able to embrace libertarian philosophy, and I really, really, really, really like Harry Browne. He is the real thing. He believes in what he says. I just happen not to agree with all of it. Two important, non-trivial points. One is legalized drugs, very bad idea in my opinion, and the other is open borders. We have every right to control our borders, and we should be doing so. That is my view. East of the Rockies, you're on the air. Hello.
 
 [01:15:33] Caller 25 (Steve):  
 Hi, Art. Steve from South Dakota.

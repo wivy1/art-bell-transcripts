@@ -1084,13 +1084,28 @@ Yes, I am.
 All right. Back to the lines. Let's see what we've got. First-time caller line. You're on the air with Scott Portzline. Hi.
 
 [01:42:04] Caller 14:  
-Well, hi, Scott. Yes. I wanted to ask that 85 percent release. Yes. What was the measurement of that? I don't
+Well, hi, Scott.
+
+[01:42:06] Scott Portzline:  
+Yes.
+
+[01:42:06] Caller 14:  
+I wanted to ask, that 85 krypton release?
+
+[01:42:10] Scott Portzline:  
+Yes.
+
+[01:42:11] Caller 14:  
+What was the measurement of that?
+
+[01:42:13] Scott Portzline:  
+I don't know.
 
 [01:42:13] Art Bell:  
-Know. Where are you, Miss?
+Where are you, ma'am?
 
 [01:42:15] Caller 14:  
-Oh, I'm calling you from Azabaster.
+Oh, I'm calling you from Anchorage, Alaska.
 
 [01:42:17] Art Bell:  
 All right.
@@ -1099,22 +1114,34 @@ All right.
 All I know is it was ruled illegal by the United States District Court.
 
 [01:42:22] Caller 14:  
-Okay. I'm concerned. Is in fact, I'm part of a task force that's investigating the radiation releases from Amchitka Island off the Aleutian Chain.
+Okay. I'm concerned with, in fact, I'm part of a task force that's investigating the radiation releases from Amchitka Island off the Aleutian Chain.
 
 [01:42:37] Scott Portzline:  
-Not familiar with that. I know who would be. The Nuclear Information Resource Services in Washington D.C. And you can get to them through a link on my page. Okay,
+Not familiar with that. I know who would be. The Nuclear Information Resource Services in Washington D.C. And you can get to them through a link on my page.
 
 [01:42:48] Caller 14:  
-But we're doing-we are the task force who's doing the investigation. We just, in fact, we just met with a committee today. Oh, great! We have an ongoing investigation right now. Well, what do you know? Quite a bit. There, and and there has been heavy leakage out there. In fact, a test was conducted by Greenpeace during this last summer, and there was news release at the end of October regarding their findings. Is that a military reactor? Ah, no. Those were the three atomic test sites that were actually the creation of the Spartan Warhead. Oh, okay. And these were the largest ever conducted by the United States. But so these are
+Okay, but we're doing-we are the task force who's doing the investigation. We just, in fact, we just met with a committee today. Oh, great! We have an ongoing investigation right now. Well, what do you know? Quite a bit. There, and and there has been heavy leakage out there. In fact, a test was conducted by Greenpeace during this last summer, and there was news release at the end of October regarding their findings.
+
+[01:43:14] Scott Portzline:  
+Is that a military reactor?
+
+[01:43:16] Caller 14:  
+Ah, no. Those were the three atomic test sites that were actually the creation of the Spartan Warhead.
+
+[01:43:23] Scott Portzline:  
+Oh, okay.
+
+[01:43:25] Caller 14:  
+And these were the largest ever conducted by the United States. But-
 
 [01:43:28] Scott Portzline:  
-These
+So these are, these test sites are leaking. It's an environment.
 
-[01:43:28] Caller 14:  
-Test sites are leaking. It's an environment, right? And they are they are leaking, definitely. All right.
+[01:43:30] Caller 14:  
+Right. And they are they are leaking, definitely.
 
 [01:43:34] Art Bell:  
-Well, I hope you will keep Scott informed, and definitely please keep me informed. Wildcard line, you're on the air with Scott Portzline. Hi.
+All right. Well, I hope you will keep Scott informed, and definitely please keep me informed. Wildcard line, you're on the air with Scott Portzline. Hi.
 
 [01:43:42] Caller 15:  
 How you doing, Art? Nice to meet you, Scott. Real quick, I'm in Arizona, Phoenix, right now. Two questions. One on the topic. We have a nuclear power plant here west of Phoenix called Palo Verde.
@@ -1690,13 +1717,10 @@ Yeah,
 I'd just like to see nuclear power be done away with, but I don't know.
 
 [02:25:09] Art Bell:  
-Well, I don't look. I don't know if I take that position. I've always been kind of a friend to nuclear power, but I I absolutely agree with Scott that this possibility of sabotage or worse yet terrorism is horrible, absolutely horrible. I mean, do we want to see a hundred thousand dead. Do we want to see something the size of Pennsylvania uninhabitable for years in this country? Uh huh. Yeah. Is it possible? Yes. Yeah. So should we do something now, or should we have Senate hearings after it occurs? Oh well, I think it's going to happen after it occurs. Yeah. So do I. That's the way it works in this country. I know. I see. See, see, that's exactly what I envisioned. Wildcard line, you're on the air. Hello. Yes.
+Well, I don't look. I don't know if I take that position. I've always been kind of a friend to nuclear power, but I I absolutely agree with Scott that this possibility of sabotage or worse yet terrorism is horrible, absolutely horrible. I mean, do we want to see a hundred thousand dead. Do we want to see something the size of Pennsylvania uninhabitable for years in this country? Uh huh. Yeah. Is it possible? Yes. Yeah. So should we do something now, or should we have Senate hearings after it occurs? Oh well, I think it's going to happen after it occurs. Yeah. So do I. That's the way it works in this country. I know. I see. See, see, that's exactly what I envisioned. Wildcard line, you're on the air. Hello.
 
 [02:26:01] Caller 32 (Jerry):  
-Good
-
-[02:26:02] Caller 32 (Jerry):  
-Evening.
+Yes, good evening.
 
 [02:26:02] Art Bell:  
 Good evening.

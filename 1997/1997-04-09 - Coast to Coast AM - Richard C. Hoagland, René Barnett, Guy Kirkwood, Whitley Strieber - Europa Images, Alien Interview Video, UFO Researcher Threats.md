@@ -109,13 +109,13 @@ Bless your heart and congratulations.
 Thank you.
 
 [00:10:02] Art Bell:  
-Take care. That's Richard C. Hoagland in Manhattan. I think that I'm going to bring first Rene Barnett from Strange Universe on, and the subject we're about to tackle is a strange film that somehow showed up, and we're about to find out how. That's why she's here, apparently or allegedly, and I hope I'm getting this right. Smuggled out of Area 51, the the apparent or alleged interrogation of an alien creature. Renee, are you there?
+Take care. That's Richard C. Hoagland in Manhattan. I think that I'm going to bring first René Barnett from Strange Universe on, and the subject we're about to tackle is a strange film that somehow showed up, and we're about to find out how. That's why she's here, apparently or allegedly, and I hope I'm getting this right. Smuggled out of Area 51, the the apparent or alleged interrogation of an alien creature. René, are you there?
 
 [00:10:42] René Barnett:  
 I'm right here. Hi. Hi. How are you?
 
 [00:10:44] Art Bell:  
-Fine. Welcome to the program. Renee is a segment researcher. Is that correct? And producer.
+Fine. Welcome to the program. René is a segment researcher. Is that correct? And producer.
 
 [00:10:50] René Barnett:  
 Producer and director of research.
@@ -217,7 +217,7 @@ Eyewitnesses, yes, that's right.
 Who are strange beings?
 
 [00:16:03] Art Bell:  
-All right, very good, Renee. Hold on. When we come back, we're joined by Whitley Strieber, who was there, and a couple of more questions for Renee. That's all coming up, folks, on Strange Universe this coming Monday from Great American Products. All right. Once again, here is Renee Barnett. Renee, welcome back.
+All right, very good, René. Hold on. When we come back, we're joined by Whitley Strieber, who was there, and a couple of more questions for René. That's all coming up, folks, on Strange Universe this coming Monday from Great American Products. All right. Once again, here is René Barnett. René, welcome back.
 
 [00:16:22] René Barnett:  
 Thank you.
@@ -235,7 +235,7 @@ Hello there, my friend.
 Hi.
 
 [00:16:34] Art Bell:  
-You were in the group of people mentioned by Renee.
+You were in the group of people mentioned by René.
 
 [00:16:39] Whitley Strieber:  
 Yes.
@@ -247,13 +247,13 @@ That saw this video. I take it they took you in individually first, Whitley.
 Yes, that's correct. We each of us saw it individually, and then we saw it again together as a group.
 
 [00:16:52] Art Bell:  
-We'll get your impressions in depth here in in a few moments. Renee doesn't have a lot of time, so I'd kind of like to finish up with her. But I want you here, Whitley, so that you stop me if we are going down a wrong or incorrect path or say something wrong.
+We'll get your impressions in depth here in in a few moments. René doesn't have a lot of time, so I'd kind of like to finish up with her. But I want you here, Whitley, so that you stop me if we are going down a wrong or incorrect path or say something wrong.
 
 [00:17:07] Whitley Strieber:  
 Okay.
 
 [00:17:08] Art Bell:  
-Now, Renee, I had a call tonight from Doctor Leir.
+Now, René, I had a call tonight from Doctor Leir.
 
 [00:17:15] René Barnett:  
 Yes.
@@ -295,7 +295,7 @@ I see. And
 Anyone else that Rocket Pictures has shown the video to outside of that group, they had special nondisclosure agreements which they signed. There wasn't one of those on hand, and so that was the deal. It was unfortunate. I would have personally liked for Doctor Lair to have taken a look at it, and of course Strange Universe had no objection to it, but it was a legal matter, and we just had no control over it that that day.
 
 [00:19:41] Art Bell:  
-Gotcha. All right, Renee, what is your take? Before I get Whitley's, you've seen it probably more times than anybody else, I would imagine, since it's now in your hands or anybody else I can talk to. So I'd like to know just your impressions, Renee. What do you think of this video?
+Gotcha. All right, René, what is your take? Before I get Whitley's, you've seen it probably more times than anybody else, I would imagine, since it's now in your hands or anybody else I can talk to. So I'd like to know just your impressions, René. What do you think of this video?
 
 [00:19:59] René Barnett:  
 Gosh, you know, not being an expert, it's hard for me to say. I mean, it's very interesting. It's very compelling. It's I think Whitley is ultimately much more qualified to answer that question than I am, and actually, he's seen it, the video in its entirety, as many times as I have, and probably was able to study it a little more closely.
@@ -307,7 +307,7 @@ Believe me, believe me. We'll get Whitley's impressions here shortly. But I, you
 It's hard for me to say. As I said, it was it was very interesting. It was very compelling, somewhat disturbing, and I think you'll find out more about that from Whitley. The being that was portrayed in the video was seemed somewhat distressed, and you know, to think that possibly that this might be our first glimpse, you know, as a as a nation at a from somewhere else, and to obviously see it in distress and and you know in captivity was was very disturbing in some ways.
 
 [00:21:36] Art Bell:  
-All right, Renee, I'm looking forward to the broadcast. I know a lot of other people are looking forward to the broadcast. Are you going to be in it?
+All right, René, I'm looking forward to the broadcast. I know a lot of other people are looking forward to the broadcast. Are you going to be in it?
 
 [00:21:46] René Barnett:  
 No, I won't be in it. I'm a behind the scenes kind
@@ -319,7 +319,7 @@ Of person. Behind the scenes, huh? How do you? I would like to get one more impr
 Well, I know only you know what I've been told by Rocket Pictures and what I've seen now on their particular documentary, and part of this will be shown on on Strange Universe on Monday. We see the gentleman that brought this video to to Rocket Films, and although we see him in shadow and his his voice has been manipulated somewhat, it's almost as though you know you can kind of see the the person and you can get the outline of his face and. But I think that his identity and hopefully we'll get more close to it in the future. We're certainly going to be following it up on Strange Universe at at some later date. But at this time, I have not been allowed to speak personally with the gentleman. He identifies himself only as Victor, which I don't believe is his real first name.
 
 [00:23:19] Art Bell:  
-Okay, Renee, why does this gentleman? Why why do you think he felt compelled to not come forward with his, you know, just come on camera and say, okay, here I am, Harry so and so?
+Okay, René, why does this gentleman? Why why do you think he felt compelled to not come forward with his, you know, just come on camera and say, okay, here I am, Harry so and so?
 
 [00:23:32] René Barnett:  
 Well, Area 51, as we know, is a is a top secret installation, and he knocked the video out of Area 51, and therefore apparently he's broken the law.
@@ -331,7 +331,7 @@ Here, here.
 So I guess he has some concerns as to you know possible prosecution for what he's done. Plus, you know, he might be possibly in fear of his life if if this is true. I would imagine he he should be in fear of his life.
 
 [00:23:59] Art Bell:  
-Yes, there's a lot of strange things going on out there in the community right now with regard to threats and people have been burned out, threatening people to be burned out, and we're going to get into that a little bit next hour. All right, Renee, it should be a hell of a show. It's going to be Monday. It'd be a strange universe, the 14th at whatever time your local TV guide says it's on. Is that about right?
+Yes, there's a lot of strange things going on out there in the community right now with regard to threats and people have been burned out, threatening people to be burned out, and we're going to get into that a little bit next hour. All right, René, it should be a hell of a show. It's going to be Monday. It'd be a strange universe, the 14th at whatever time your local TV guide says it's on. Is that about right?
 
 [00:24:26] René Barnett:  
 That's right. I want to watch the following Monday also when we'll finally be showing our segment on Mel's Hole. Oh.
@@ -355,16 +355,16 @@ I'm really looking forward to that.
 Right.
 
 [00:24:45] Art Bell:  
-All right, Rene Barnett. Thank you so very, very much. Unless Whitley, do you have any questions or anything I didn't cover that you would like to cover?
+All right, René Barnett. Thank you so very, very much. Unless Whitley, do you have any questions or anything I didn't cover that you would like to cover?
 
 [00:24:54] Whitley Strieber:  
 No, I think that
 
 [00:24:55] Whitley Strieber:  
-It was it was fine. We could go on at this point. I don't have any questions for Rene.
+It was it was fine. We could go on at this point. I don't have any questions for René.
 
 [00:25:00] Art Bell:  
-All right, Rene. Thank you.
+All right, René. Thank you.
 
 [00:25:02] René Barnett:  
 And you.
@@ -553,7 +553,7 @@ All right, Whitley, hold tight. We're at the top of the hour. We'll be right bac
 Yes.
 
 [00:35:30] Art Bell:  
-Whitley, we're going to take a little detour and come back to the the video that'll be shown Monday. But I've got something that I want you to listen to, Whitley, so that you can react to it. Okay. This is really serious stuff. Here it is, folks. Here's what happened. David John Oates got burned out. His house was burned to the ground. He was warned. He got calls. He had people who were supposedly trying to make deliveries, trying to get his address. He finally, unfortunately, gave his address to one person. His house, within hours, was burned to the ground. He escaped with his life and smoke damaged some equipment. He's living in a hotel. He doesn't have a house. Fortunately, it was a rented home, and it is was drastically uninsured. But that does not lessen the impact of what was done to David John Oates. He was burned out, folks, for what he's doing. And I think tonight we've got proof of that fact because I'm now. How many of you know Stephen Greer, Doctor Stephen Greer? Raise your hands. Thank you, Doctor Greer, is in Washington. I suspect now was at the Pentagon. Doctor Greer came on this program, and as you know, he was gathering together a group of experts, military people, other people, to prove conclusively in testimony in Washington that there really are visitors. They really are here. That UFOs are real, not the figment of somebody's imagination. One of the people that was due to go back to Washington and testify is a man named Guy Kirkwood, and I've got Guy on the line. I think Guy, are you there?
+Whitley, we're going to take a little detour and come back to the the video that'll be shown Monday. But I've got something that I want you to listen to, Whitley, so that you can react to it. Okay. This is really serious stuff. Here it is, folks. Here's what happened. David John Oates got burned out. His house was burned to the ground. He was warned. He got calls. He had people who were supposedly trying to make deliveries, trying to get his address. He finally, unfortunately, gave his address to one person. His house, within hours, was burned to the ground. He escaped with his life and smoke damaged some equipment. He's living in a hotel. He doesn't have a house. Fortunately, it was a rented home, and it is was drastically uninsured. But that does not lessen the impact of what was done to David John Oates. He was burned out, folks, for what he's doing. And I think tonight we've got proof of that fact because I'm now. How many of you know Steven Greer, Doctor Steven Greer? Raise your hands. Thank you, Doctor Greer, is in Washington. I suspect now was at the Pentagon. Doctor Greer came on this program, and as you know, he was gathering together a group of experts, military people, other people, to prove conclusively in testimony in Washington that there really are visitors. They really are here. That UFOs are real, not the figment of somebody's imagination. One of the people that was due to go back to Washington and testify is a man named Guy Kirkwood, and I've got Guy on the line. I think Guy, are you there?
 
 [00:37:25] Guy Kirkwood:  
 Yes, I am.
@@ -568,7 +568,7 @@ Nice to be here.
 Guy, Guy, if you could briefly tell us about yourself, who are you?
 
 [00:37:34] Guy Kirkwood:  
-Well, I'm a retired pilot. The and as you know, Stephen Greer had requested that I attend the meetings in Washington D.C. to testify into the congressional hearings. This was several months ago. A few weeks ago, I received the package of itinerary and travel arrangements.
+Well, I'm a retired pilot. The and as you know, Steven Greer had requested that I attend the meetings in Washington D.C. to testify into the congressional hearings. This was several months ago. A few weeks ago, I received the package of itinerary and travel arrangements.
 
 [00:37:56] Art Bell:  
 All right. May I ask, in other words, what would the nature of your testimony have been? You're a retired pilot. Did you see something or capture something on?
@@ -664,7 +664,7 @@ Oh no, no, no, it hadn't received any widespread exposure.
 In until my show. All right, Guy, it doesn't even stop there. There was another woman who worked with Doctor Greer who was also threatened. Can you tell us about that?
 
 [00:41:37] Guy Kirkwood:  
-I Monday morning attempted to contact Stephen Greer to bring him up to date on on circumstances, and he was at that point en route from his home in South Carolina to Washington D.C. So I did not reach him. I then called his assistant associate in Colorado, Sherry Adamick, and informed her of the event that had taken place the prior evening, her statement was that she wished that she could respond with surprise, but unfortunately that she had received the same type of threats, and that the threats had been carried out. And although in error, they apparently burned the wrong condominium. They burned the neighbor's condominium instead of hers.
+I Monday morning attempted to contact Steven Greer to bring him up to date on on circumstances, and he was at that point en route from his home in South Carolina to Washington D.C. So I did not reach him. I then called his assistant associate in Colorado, Sherry Adamick, and informed her of the event that had taken place the prior evening, her statement was that she wished that she could respond with surprise, but unfortunately that she had received the same type of threats, and that the threats had been carried out. And although in error, they apparently burned the wrong condominium. They burned the neighbor's condominium instead of hers.
 
 [00:42:20] Art Bell:  
 My God, so she received the similar threats, and in fact they did do it. So based on that much information, you obviously decided not to go to Washington.
@@ -676,7 +676,7 @@ That decision was made in meetings with the FBI.
 Guy, do you have any idea of the number of people that were due to go to Dr. Greer's?
 
 [00:42:41] Guy Kirkwood:  
-According to Stephen Greer, in the area of 20 to 22 people.
+According to Steven Greer, in the area of 20 to 22 people.
 
 [00:42:46] Art Bell:  
 How many? Do you have any idea how
@@ -1096,7 +1096,7 @@ That gets to the to the possibility that the film may be a hoax.
 All right, and what what points did you see that would lead you to believe it might be a hoax?
 
 [01:13:34] Whitley Strieber:  
-Well, there were a couple of things. The first one was the way the creature moved as it collapsed. Is Steve Neal, who is the was the the special effects man who was there, said it looked like a badly controlled puppet. There was also around the creature's mouth a a lack of I would say of a sense of life about the face, the part of the area around the mouth that would suggest that it was a rubber mask of some kind. On the contrary, the eyes were incredibly. They were riveted. They really looked incredible. I just extraordinary. The most telling things to suggest a hoax were actually the statements that were made by the anonymous individual who we saw in. Renee described as Renee described sort of saw him in shadow and heard his voice altered.
+Well, there were a couple of things. The first one was the way the creature moved as it collapsed. Is Steve Neal, who is the was the the special effects man who was there, said it looked like a badly controlled puppet. There was also around the creature's mouth a a lack of I would say of a sense of life about the face, the part of the area around the mouth that would suggest that it was a rubber mask of some kind. On the contrary, the eyes were incredibly. They were riveted. They really looked incredible. I just extraordinary. The most telling things to suggest a hoax were actually the statements that were made by the anonymous individual who we saw in. René described as René described sort of saw him in shadow and heard his voice altered.
 
 [01:14:40] Art Bell:  
 Was that supposed

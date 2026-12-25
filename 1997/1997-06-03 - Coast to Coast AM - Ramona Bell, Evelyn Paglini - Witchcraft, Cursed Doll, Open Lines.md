@@ -3299,10 +3299,10 @@ I'm in my forties. I have lectured all over the United States.
 Have you?
 
 [02:58:25] Evelyn Paglini:  
-I have founded the International Psychic Center in 1972. In fact, I'm a friend of Renee Barnett. I was on Strange Universe a week before you were, and it was about the Sheryl Crow story, the curse.
+I have founded the International Psychic Center in 1972. In fact, I'm a friend of René Barnett. I was on Strange Universe a week before you were, and it was about the Sheryl Crow story, the curse.
 
 [02:58:40] Art Bell:  
-Ah, you know what? I missed that one. Darn it! Ah, but you know Renee.
+Ah, you know what? I missed that one. Darn it! Ah, but you know René.
 
 [02:58:46] Evelyn Paglini:  
 Yes, I do very well.

@@ -2697,7 +2697,7 @@ Yeah. Well, so do I. But you know, I think maybe try to get it back in the cente
 I'm I I've got to be honest. I I'm not really behind any of the candidates to speak of. I'm not really happy with the present field at all, and I wish there would be somebody else.
 
 [02:40:52] Caller 39 (Dan):  
-Yeah, like Harry Brown, maybe.
+Yeah, like Harry Browne, maybe.
 
 [02:40:55] Art Bell:  
 No, I have more disagreements with Harry than I do Pat. Oh my! No, I'm not a radical, sir. I on the other hand, I went for Ross Perot because of the same reason that you're going for Pat. I thought Ross would go to the White House and shake them all up, and it'd be a good thing.

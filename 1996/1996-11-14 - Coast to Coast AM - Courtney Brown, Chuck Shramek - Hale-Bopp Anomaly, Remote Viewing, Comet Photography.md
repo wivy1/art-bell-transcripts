@@ -1513,11 +1513,11 @@ Doctor, the comet starting to break up.
 [02:44:00] Courtney Brown:  
 Yeah. Well, whenever you see a large corona like that,
 
-[02:44:03] Courtney Brown:  
-That's
+[02:44:03] Art Bell:  
+Yeah.
 
-[02:44:04] Courtney Brown:  
-Part of the comet breaking up.
+[02:44:03] Courtney Brown:  
+That's part of the comet breaking up.
 
 [02:44:05] Art Bell:  
 All right, but

@@ -170,13 +170,13 @@ Okay, this is the statement by Goldin, and the spokesperson there is Arden Albee
 This was the article ten twenty one ninety six.
 
 [00:13:13] Richard C. Hoagland:  
-Yep. Okay, so we are talking the same thing now. According to sources I have, Golden a couple days ago retreated from that position and claimed that they were not going to provide what they call near virtual real time imagery. That means that as soon as it gets back from the spacecraft at the speed of light, they'll put it up on the net
+Yep. Okay, so we are talking the same thing now. According to sources I have, Golden a couple days ago retreated from that position and claimed that they were not going to provide what they call near virtual real time imagery. That means that as soon as it gets back from the spacecraft at the speed of light, they'll put it up on the net-
+
+[00:13:34] Art Bell:  
+Right.
 
 [00:13:34] Richard C. Hoagland:  
-And put it up
-
-[00:13:35] Richard C. Hoagland:  
-On on TV.
+And put it up on on TV.
 
 [00:13:36] Art Bell:  
 Well, what detail are they going to do with it?

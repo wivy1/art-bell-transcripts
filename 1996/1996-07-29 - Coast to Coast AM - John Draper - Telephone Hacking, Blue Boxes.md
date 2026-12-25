@@ -4396,16 +4396,13 @@ Have any backdoors.
 So the source code of PGP is available.
 
 [02:54:48] Art Bell:  
-Yeah, but I'm talking. We're now talking about the later versions. The
+Yeah, but I'm talking. We're now talking about the later versions.
 
 [02:54:51] Caller 34 (Doctor Kat):  
-Later versions of PGP, the commercial versions of PGP, I would tend to not trust as much because usually commercial versions of software do
-
-[02:55:00] Caller 34 (Doctor Kat):  
-Not provide you with source
+The later versions of PGP, the commercial versions of PGP, I would tend to not trust as much because usually commercial versions of software do not provide you with source code.
 
 [02:55:01] Art Bell:  
-Code. That's right. They don't. All right. First time caller line, you're on the air with Captain Crunch. Hello.
+That's right. They don't. All right. First time caller line, you're on the air with Captain Crunch. Hello.
 
 [02:55:07] Caller 35 (Bill):  
 Hi. This is Bill, and I'm calling from area code six hundred two. I love doing that. I have two questions. One is the commercial devices that you can buy in stores that'll tell you if your phone is bugged.
