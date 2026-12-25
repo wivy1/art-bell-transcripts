@@ -760,13 +760,16 @@ All right. Well, I've been giving you some hard stuff. Here's an easy one from J
 I would love to be able to if I can. Yes, certainly. Yes, you can. We have some people in an office who will be taking care of the calls. We do have a new number. A lot of people who have reached us in the past have the old number, but our new number, which is the phone and fax, there's an automatic switch to accept either. It's area code 602-404-8050.
 
 [01:15:26] Art Bell:  
-Give it again.
-
-[01:15:27] Art Bell:  
-Six zero two.
+Give it again. 602.
 
 [01:15:28] Robert Morning Sky:  
-Area code six zero two four zero four. Right. Eight zero five zero.
+Area code 602-404.
+
+[01:15:29] Art Bell:  
+Right.
+
+[01:15:30] Robert Morning Sky:  
+8050.
 
 [01:15:33] Art Bell:  
 Have you yet produced a morning sky effigy that people could possibly order and burn?

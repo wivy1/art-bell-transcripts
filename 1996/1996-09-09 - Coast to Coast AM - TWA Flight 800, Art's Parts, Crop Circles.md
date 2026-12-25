@@ -301,10 +301,7 @@ Understand.
 I understand. I've got a sort of an ultimate conspiracy theory here about the crop circles.
 
 [00:33:41] Art Bell:  
-You
-
-[00:33:42] Art Bell:  
-Know what? Somebody did. Somebody sent me a fax a little earlier tonight and said they think crop circles are HAARP. They also think that Saddam Hussein is going to be found with a with red burn marks all over him in the middle of a crop circle in Iraq.
+You know what somebody did? Somebody sent me a fax a little earlier tonight and said they think crop circles are HAARP. They also think that Saddam Hussein is going to be found with a with red burn marks all over him in the middle of a crop circle in Iraq.
 
 [00:33:58] Caller 5 (James):  
 This has nothing to do with people on Earth. I'm talking about, I guess, interplanetary conspiracy.
@@ -997,10 +994,7 @@ Well, the thing is, I have so many pieces, and they're just sitting here. And I 
 Yeah.
 
 [01:09:15] Caller 12 (Al):  
-I
-
-[01:09:16] Caller 12 (Al):  
-Have some stone carvings that are shaped like the Sphinx. I have others that remind me of Amun-Ra, the sun god.
+I have some stone carvings that are shaped like the Sphinx. I have others that remind me of Amun-Ra, the sun god.
 
 [01:09:24] Art Bell:  
 Well, I'll tell you what. Why don't you take some photographs and send me some photographs?
@@ -2737,13 +2731,10 @@ Mister Bell, and my my debater here. The Democratic Party backed the Family Leav
 You think that's anything spectacular? I've been going to college for six years. I've had a whole a full time job the whole time, and I've been going full time college. I've been working my butt off and going to college, and I don't get any government assistance. I don't get any federal grants. I don't get any federal.
 
 [02:34:53] Caller 32 (Socialist from Kansas City):  
-Okay, so I suppose that you think you put in all this study time and all this, and and then you're going to go get a job. It's your money, right? You don't have to earn any. You don't have to give any of it to taxes. Do
+Okay, so I suppose that you think you put in all this study time and all this, and and then you're going to go get a job. It's your money, right? You don't have to earn any. You don't have to give any of it to taxes.
 
 [02:35:02] Caller 33 (Ben):  
-You know how much taxes I
-
-[02:35:04] Caller 33 (Ben):  
-Give? I give 32% of my wages go to taxes. 32%. I'm a college student. I'm single.
+Look, do you know how much taxes I give? I give 32% of my wages go to taxes. 32%. I'm a college student. I'm single.
 
 [02:35:09] Caller 32 (Socialist from Kansas City):  
 The United States pays less amount of taxes than any of the industrialized nations in the world.

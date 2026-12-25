@@ -2972,13 +2972,19 @@ That's why it's wrong for human beings to have to live like that.
 Yeah, but the canopy, dear, is the McDonnell Douglas and the R. J. Reynolds, and the little guys down at the bottom, the ones that are trickled upon.
 
 [03:17:20] Caller 49:  
-Trickled up. The wealth has gone up. There's been 60% increase in our economy. Okay,
+Trickled up. The wealth has gone up. There's been 60% increase in our
+
+[03:17:27] Art Bell:  
+But the wealth is...
+
+[03:17:28] Caller 49:  
+economy.
 
 [03:17:28] Art Bell:  
-But the wealth
+Okay, but the wealth is supposed to...
 
 [03:17:29] Caller 49:  
-Is. And that has all gone to the rich.
+And that has all gone to the rich.
 
 [03:17:31] Art Bell:  
 But it's supposed to go up. That's the way it works.
@@ -2990,13 +2996,13 @@ No, it's not. It's supposed to be democratic. It's supposed to be spread around.
 Well, you see, when it when it rains heavily on the canopy, then it it it drops on down, and that's how it works. That's its biological nature.
 
 [03:17:44] Caller 49:  
-People, you hear this? Do you see that this is wrong? That this is not right for a country. We're a country of all family and everyone working together. It's not right.
+People, you hear this? Do you see that this is wrong? That this is not right for a country. We're a country of all family and everyone working together. It's not right
 
 [03:17:56] Art Bell:  
-Have
+Have you seen...
 
 [03:17:56] Caller 49:  
-You seen? Have you become so rich they don't even care about?
+that people become so rich they don't even care about it.
 
 [03:17:58] Art Bell:  
 Hey, dear. Have you look? You look at socialist states around the world, and they don't look so hot.
