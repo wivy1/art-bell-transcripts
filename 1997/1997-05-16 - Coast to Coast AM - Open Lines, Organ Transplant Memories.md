@@ -2120,14 +2120,14 @@ Never.
 [02:08:57] Caller 27 (Juanita):  
 There's been a lot, you know. I give my own blood to myself.
 
-[02:09:02] Unknown Speaker 1:  
+[02:09:02] Art Bell:  
 Yeah,
 
 [02:09:02] Caller 27 (Juanita):  
-There's a lot of people that won't take other people's blood, and what are the Jehovah Witnesses and a couple other religions? Oh
+There's a lot of people that won't take other people's blood, and what are the Jehovah Witnesses and a couple other religions?
 
 [02:09:09] Art Bell:  
-Yes,
+Oh yes,
 
 [02:09:10] Caller 27 (Juanita):  
 Won't even take blood because apparently they believe there's something.

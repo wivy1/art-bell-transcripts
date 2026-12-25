@@ -1088,10 +1088,10 @@ And sometimes it's about stuff that really doesn't matter much. But when somethi
 Mm-hmm.
 
 [02:19:11] Stephen Bassett:  
-And gets in a vulnerable position. Then they go after it. They run it down and they eat it alive. Now, on the other hand, if something in that herd confronts them, or the herd itself confronts them, it can defend itself. They
+And gets in a vulnerable position. Then they go after it. They run it down and they eat it alive. Now, on the other hand, if something in that herd confronts them, or the herd itself confronts them, it can defend itself.
 
 [02:19:24] Art Bell:  
-take off. Yeah.
+They take off. Yeah.
 
 [02:19:26] Stephen Bassett:  
 They just basically split and run off in the night.

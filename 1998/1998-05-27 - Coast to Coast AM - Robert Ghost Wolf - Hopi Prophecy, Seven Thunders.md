@@ -1583,10 +1583,10 @@ Why that wouldn't surprise me. Russia right now, the stock market there is down 
 No, I think it's happening. We can read about it.
 
 [02:20:44] Art Bell:  
-Okay, here's what I'd like to do. I'd like to come
+Okay, here's what I'd like to do. I'd like to-
 
 [02:20:47] Robert Ghost Wolf:  
-back and read the rest of them after the break.
+Come back and read the rest of them after the break.
 
 [02:20:49] Art Bell:  
 Yeah, that's it. So stay right where you are, and then we're going to take phone calls. All right. I want to get some phone calls in. So, if you have a question or a comment for Robert Ghost Wolf, now would be a good time to come. I'm Art Bell, and whether it was the Gary North program, Richard Hoagland last night, or Robert Ghost Wolf, tonight, to get a copy of a program that we run, you can call 1-800-917-4278. Be sure you specify which program you want again. 1-800-917-4278. We'll be right back.
@@ -1625,10 +1625,10 @@ I know.
 We see forced containment for the untreatably afflicted people. The diseases will become so rampant in the cities that they will literally block the cities off. They will prevent people from coming out, and they will tell us that it is for our own good. And so the cities will become armed encampments, Actually, we're seeing the fact that sometime between 1998 and 1999, the U.S. government, as we now know it, will collapse and no longer be. The devastating storms and volcanoes will begin to erupt in the Mediterranean. Russia will pollute the Bering Sea with canisters from radioactive chemicals, which will kill literally all of the sea life in that area, and will start to infect their own water supplies that they get from under the ground from that area. We will see the U.S. government will infect millions with killer viruses. We will see that there will be a breakup into five regions of the U.S. The Southwest will no firestorms, and there will be a combustible fuel burn ban. You will not be able to start cars or any motors like that because the gases that will start erupting from the earth, very similar to what's going on right now in Mexico, as it begins to fissure and crack, will release all of these very volatile gases. So they're going to put a ban on using fuel. So a horse would be good to consider. They will. We will experience severe six-month winters. Strange animals and insects created by radioactive pollution will appear in the deserts. The Antichrist will appear, and an uprising against government controls and his religion will last until the year two thousand. People born between the years 1943 and 1947 will begin to have full memory of Atlantis and the fall of Atlantis. And many of these people will come up and have survival solutions because of their past experience. World power will reveal the truth of extraterrestrials; it will no longer be a secret. The Middle East will realize deadly devices. There will be three warnings given. There will be a holographic image that will appear in the heavens to halt the aggression. If this does not work, the battlefields will be frozen to expose them. In other words, literally, people will be standing in the fields and they will be frozen in time, as we are shown that time is manipulated. It is an illusion. It is not a real thing. So people will be like if you're in a dream state and they're just frozen in whatever position they were in. That we will then they will see the dematerialization of many of these people if this doesn't land if this doesn't happen and the great light ships will appear in the skies and then we can expect major ice storms to happen around the year 2001 worldwide where we will see literally strange sheets of ice falling. They would say like it was like blankets of ice falling upon the earth, especially up in the northeastern regions of the United States. This will be very prominent because the waters there are so polluted that there's nothing that can be done at this point to reverse them. So that's 24 of 300 prophecies.
 
 [02:30:41] Art Bell:  
-I appreciate you reading those. And in a moment, we're going to go to the phones. There is one thing in the last show that you and I did, Robert. You of course went into the Rockies for quite a period of time, and you found a Sphinx. You found a lot of strange formations that were not
+I appreciate you reading those. And in a moment, we're going to go to the phones. There is one thing in the last show that you and I did, Robert. You of course went into the Rockies for quite a period of time, and you found a Sphinx. You found-
 
-[02:31:03] Robert Ghost Wolf:  
-normally formed.
+[02:31:00] Robert Ghost Wolf:  
+A lot of strange formations that were not normally formed.
 
 [02:31:03] Art Bell:  
 Right. And we had some pictures up the last time you were on the program on the website. And thank you, bless you. You kept your word and you sent me copies of the photographs. And I rescanned one of them. I take it you've been up there and had an opportunity to see the rescan.

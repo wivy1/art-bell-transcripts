@@ -155,10 +155,10 @@ Listen, people have no idea this is still the Wild West out here, isn't it, sir?
 Oh yes, it's crazy. It's kind of crazy, and you know, I can understand the people that they're really far out, right wing, you know, being concerned about their guns, but
 
 [00:31:33] Art Bell:  
-There's guns everywhere here. I
+There's guns everywhere here.
 
 [00:31:35] John Liebert:  
-Don't think we need assault rifles, you know.
+I don't think we need assault rifles, you know.
 
 [00:31:40] Art Bell:  
 Well, I don't know. I mean, if the guy trying to get you has an assault rifle, probably
@@ -266,10 +266,10 @@ Hello. Hi. Hi, Art. Art, this is a terrible day.
 Yeah, it is.
 
 [00:41:15] Caller 4:  
-It's a terrible day. I'm just praying for those people who lost their lives today. Well, I'm glad I live in the desert because I live actually in a smaller town than Bend, up the road, Redmond, and something like that can't happen here because we haven't been. I'm
+It's a terrible day. I'm just praying for those people who lost their lives today. Well, I'm glad I live in the desert because I live actually in a smaller town than Bend, up the road, Redmond, and something like that can't happen here because we haven't been-
 
 [00:41:35] Art Bell:  
-Sorry, I shouldn't laugh. Of course, it can happen there.
+I'm sorry, I shouldn't laugh. Of course, it can happen there.
 
 [00:41:39] Caller 4:  
 Yeah, but not for long.
@@ -872,10 +872,10 @@ I think they could handle metal detectors, but if it gets to the degree that it 
 Exactly, and like I say, I use New York as the example because that seventy second Street was the benchmark for me. When I saw them relieving stress by drinking and smoking and increasing their partying, and then going to a ghost town down below, you could see the tension levels were through the roof.
 
 [01:28:04] Art Bell:  
-Look, you're a caller, and you're one of the best callers I've ever had. But I'm going to have to go become a regular caller. I
+Look, you're a caller, and you're one of the best callers I've ever had. But I'm going to have to go. Become a regular caller.
 
 [01:28:12] Caller 9 (John):  
-Called last night for the first time in a while, so I'm glad I have played you back on the air. I spoke to you during Todd's visit last night. It was very interesting.
+I called last night for the first time in a while, so I'm glad I have played you back on the air. I spoke to you during Todd's visit last night. It was very interesting.
 
 [01:28:21] Art Bell:  
 Thank you, and thank thank you, brother, for calling. I mean that. All right, very quickly, John. Thank you to my producer. John Liebert, MD, PC, is a forensic psychiatrist, and the author of *Suicidal Mass Murderers*, a criminological study of why they kill, *Hearts of Darkness*: Why Kids Are Becoming Mass Murderers, and is a specialist dealing with the homicidally insane terrorist attacks that are going on. And so here he is. If I press the right button, I hope, John, Doctor, welcome to the show.
@@ -941,34 +941,46 @@ She committed suicide too. I consider the suicidal mass murderer. These people c
 Do you think they did know they were going to die? And do you think there's a chance
 
 [01:33:55] John Liebert:  
-They had to know they were going to
+They had to know they were going to die.
 
 [01:33:57] Art Bell:  
-Die? Chance they were going to try and commit another attack when they got.
+Chance they were going to try and commit another attack when they got.
 
 [01:34:01] John Liebert:  
 I think they. Oh, I think that they planned to have another attack, but I don't think that they plan to live. I mean, I don't think that they were. You know, I don't think that they were. You know, completing their had completed their mission. But if they really wanted to, do some national damage, make a footprint nationally. The intersection of two hundred and fifteen and Highway ten, and I was expecting to read about them passing through Phoenix on our evening news. That would have been just about the right time. It's not that hard to get from that intersection to Phoenix in that amount of time.
 
 [01:34:50] Art Bell:  
-They could have made it to where I am. They
+They could have made it to where I am.
 
 [01:34:54] John Liebert:  
-Could. They if they had gone up two hundred and fifteen, they could have. If they had gone east on ten, they could have come where I
+They could. They if they had gone up two hundred and fifteen, they could have. If they had gone east on ten, they could have come where I am.
 
 [01:35:03] Art Bell:  
-Am. Okay, I have a
+Okay, I have a big-
 
 [01:35:03] John Liebert:  
-Big. They hit right. They hit at a. At a. I thought they selected their target based on logistics. That does not appear to be correct,
+They hit right. They hit at a. At a. I thought they selected their target based on logistics. That does not appear to be correct,
 
 [01:35:14] Art Bell:  
-Doctor, you're an expert at this sort of thing, and the United States has a very large number of what you know what I call headshakers, mass murders, where generally the person committing is going to they know they're going to end up dead, and usually by their own hand. It's almost unique to America. It's mostly involving males, not so many females involved, so it is unusual from that point of view. Here's my question for you. I also, as an adult, have lived many years in the Philippines, where conditions are much worse economically than here, and when I say much worse, I mean people survive like on two dollars a day, but they don't have mass murders other than military action once in a while. They don't have mass murderers, and there's some cultural difference between here and there that I would love to see
+Doctor, you're an expert at this sort of thing, and the United States has a very large number of what you know what I call headshakers, mass murders, where generally the person committing is going to they know they're going to end up dead, and usually by their own hand. It's almost unique to America. It's mostly involving males, not so many females involved, so it is unusual from that point of view. Here's my question for you. I also, as an adult, have lived many years in the Philippines, where conditions are much worse economically than here, and when I say much worse, I mean people survive like on two dollars a day, but they don't have mass murders other than military action once in a while. They don't have mass murderers, and there's some cultural difference between here and there that I would love to see examined.
 
 [01:36:23] John Liebert:  
-Examined. True in the south
+Is that true in the south?
 
 [01:36:27] Art Bell:  
-Of the Philippines, yeah, you go down to the southern part of the Philippines, and Abu Sayyaf may well grab you and chop your head off. But what I'm, you know, that's a political, contentious, military kind of thing. What I'm talking about is people who just decide to go berserk and go out and kill as many people as they can before they are themselves killed. Yeah, yeah. There's not much that going on, doctor, and I wonder why in that you know it's 94 million people or more now, so it's a big sample. Why don't they have it, and we have so much of it? Any thoughts?
+Of the Philippines?
+
+[01:36:29] John Liebert:  
+Mm-hmm.
+
+[01:36:30] Art Bell:  
+Yeah, you go down to the southern part of the Philippines, and Abu Sayyaf may well grab you and chop your head off. But what I'm, you know, that's a political, contentious, military kind of thing. What I'm talking about is people who just decide to go berserk and go out and kill as many people as they can before they are themselves killed.
+
+[01:36:49] John Liebert:  
+Yeah.
+
+[01:36:49] Art Bell:  
+Yeah. There's not much that going on, doctor, and I wonder why in that you know it's 94 million people or more now, so it's a big sample. Why don't they have it, and we have so much of it? Any thoughts?
 
 [01:37:04] John Liebert:  
 Well, you know, if you're looking at it from the perspective of transcultural psychiatry, comparing one society and culture to another, you know, you can dial back to the Society Islands back in the. There's a literature out of there back in the 70s during the Vietnam War when we were again during that period of time, we were interested in violence because.
@@ -995,16 +1007,22 @@ And the theory being that there were three factors: symmetry, intensity, and com
 Okay, let's leave those islands for a moment and leave the Philippines as well, Doctor. Let's talk for a second about Japan. Japan is one of the most intensely, from a business perspective, it's one of the most intensely competitive countries in the world. I know Japanese very well, and they're really, really competitive. But they too almost never commit mass murder.
 
 [01:40:03] John Liebert:  
-Well, they of course they had that very bizarre incident with the sarin gas. They did. That was a cult,
+Well, they of course they had that very bizarre incident with the sarin gas.
+
+[01:40:10] Art Bell:  
+They did.
+
+[01:40:11] John Liebert:  
+That was a cult,
 
 [01:40:13] Art Bell:  
 Right?
 
 [01:40:15] John Liebert:  
-And of course, again, you have to. I
+And of course, again, you have to-
 
 [01:40:19] Art Bell:  
-Mean, I admit we're competitive.
+I mean, I admit we're competitive.
 
 [01:40:20] John Liebert:  
 A lot of this stuff gets screened out. We have a little bit more transparency here, but yeah, I would say that that Japan is is probably I feel safer walking around the streets there, but you got synergy there. Japan, they're a pretty you know, except for the Korean population, which is pretty small. They're all Japanese, you know. I think that what's the North Korean population?
@@ -1148,10 +1166,10 @@ I know.
 And I don't think everybody carrying weapons would. That's not controllable. We're going to have criminals running around
 
 [01:53:51] Art Bell:  
-Now. Yeah, look, we've got the Second Amendment. People are going to own weapons. How
+Now. Yeah, look, we've got the Second Amendment. People are going to own weapons.
 
 [01:53:56] Caller 11 (Dale):  
-About concealed carry? Let's let's encourage people to get the training.
+How about concealed carry? Let's let's encourage people to get the training.
 
 [01:54:01] Art Bell:  
 Agreed.

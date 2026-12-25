@@ -1983,7 +1983,7 @@ You're on the air.
 [02:39:39] Caller 12:  
 Oh, great! Yeah, I just found a really interesting their comments about the Pleiades and the idea of deceiving, and it reminded me of my dad's book I'd read several years ago that had the big glossy photos of some guy in Europe that was taking pictures of UFOs that were supposedly from the Pleiades.
 
-[02:40:02] Unknown Speaker 2:  
+[02:40:02] Mark Eastman:  
 Billy Meier.
 
 [02:40:03] Caller 12:  

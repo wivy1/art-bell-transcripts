@@ -3771,66 +3771,75 @@ You know, it occurs to me that I've got all these oldies, and I think I've got a
 Well, I'm
 
 [04:30:27] Art Bell:  
-Very sorry to be reporting a fatality in Las Vegas. It seems a young man fell off a light pole and died instantly. I'm told in Las Vegas just over the hill. And I guess there's going to be some of that sort of thing going on. There have been some arrested and so forth and so But that's kind of a yearly event in Las Vegas. Usually people don't die who fall off light poles. But it depends, I suppose, on how you land. So that's very sad. Yeah, that's it. Anybody can do this. And name every every song on any given CD, and I have selected one here. You've already got one of the songs on it. If you can name the others, I will send you a personal check, an Art Bell, a Motabelle personal checking account check for a hundred dollars. Do I feel safe? I hear my wife laughing in the other room. It was either a laugh or a scream. I can't tell which. What? You think anybody could do that? I don't. That's what I think too. Money's safe. First time caller line, you're on the air. Hi. Hello. Art
+Very sorry to be reporting a fatality in Las Vegas. It seems a young man fell off a light pole and died instantly. I'm told in Las Vegas just over the hill. And I guess there's going to be some of that sort of thing going on. There have been some arrested and so forth and so But that's kind of a yearly event in Las Vegas. Usually people don't die who fall off light poles. But it depends, I suppose, on how you land. So that's very sad. Yeah, that's it. Anybody can do this. And name every every song on any given CD, and I have selected one here. You've already got one of the songs on it. If you can name the others, I will send you a personal check, an Art Bell, a Motabelle personal checking account check for a hundred dollars. Do I feel safe? I hear my wife laughing in the other room. It was either a laugh or a scream. I can't tell which. What? You think anybody could do that? I don't. That's what I think too. Money's safe. First time caller line, you're on the air. Hi.
 
-[04:31:32] Caller 31 (Jeff):  
-Bell.
+[04:31:31] Caller 31 (Jessica):  
+Hello.
+
+[04:31:31] Art Bell:  
+Hello.
+
+[04:31:32] Caller 31 (Jessica):  
+Art Bell?
 
 [04:31:32] Art Bell:  
 Yes, yes.
 
-[04:31:33] Caller 31 (Jeff):  
-Hi, my name is Jeff. Come from Southgate, Michigan.
+[04:31:33] Caller 31 (Jessica):  
+Hi, my name is Jessica. I'm from Southgate, Michigan.
 
 [04:31:36] Art Bell:  
-Southgate, Michigan. Turn your radio off.
+Southgate, Michigan. Hon, turn your radio off.
 
-[04:31:39] Caller 31 (Jeff):  
+[04:31:39] Caller 31 (Jessica):  
 Okay.
 
 [04:31:39] Art Bell:  
 That's what you got to do when you get on the air. Oh, I hear a little one there too.
 
-[04:31:45] Art Bell:  
-Yes. And that little one doesn't sound too happy.
+[04:31:45] Caller 31 (Jessica):  
+Yes.
 
-[04:31:49] Caller 31 (Jeff):  
+[04:31:45] Art Bell:  
+And that little one doesn't sound too happy.
+
+[04:31:49] Caller 31 (Jessica):  
 I heard earlier someone called from I believe it was Columbus and said that the power was out.
 
 [04:31:53] Art Bell:  
 They did, yes.
 
-[04:31:54] Caller 31 (Jeff):  
-Yeah, well, around twenty after one, also here in East Point, the east side of Detroit,
+[04:31:54] Caller 31 (Jessica):  
+Yeah, well, around twenty after one, also here in East Point, the east side of Detroit, the power was out.
 
 [04:32:00] Art Bell:  
-The power was out. Oh, it was.
+Oh, it was?
 
-[04:32:01] Caller 31 (Jeff):  
-Yeah, it was on the news. They said it also didn't have anything to do with Y
+[04:32:01] Caller 31 (Jessica):  
+Yeah, it was on the news. They said it also didn't have anything to do with Y two K.
 
 [04:32:04] Art Bell:  
-Two K. Of course it didn't. That's a lot of power failures that have nothing to do with Y two K.
+With Y two K. Of course it didn't. That's a lot of power failures that have nothing to do with Y two K.
 
-[04:32:10] Caller 31 (Jeff):  
+[04:32:10] Caller 31 (Jessica):  
 That's what I said.
 
 [04:32:13] Art Bell:  
 Well, would they lie to us?
 
-[04:32:16] Caller 31 (Jeff):  
+[04:32:16] Caller 31 (Jessica):  
 You want to know the truth?
 
 [04:32:17] Art Bell:  
 Yeah, absolutely.
 
-[04:32:19] Caller 31 (Jeff):  
-Yeah. Yeah,
+[04:32:19] Caller 31 (Jessica):  
+Yeah?
 
 [04:32:20] Art Bell:  
-They would. You're right. You want to make a prediction?
+Yeah, they would. You're right. You want to make a prediction?
 
-[04:32:22] Caller 31 (Jeff):  
+[04:32:22] Caller 31 (Jessica):  
 I can't really think of anything. I think that there's something going to go on with Russia within the next ninety days, but I don't know what it's going to be.
 
 [04:32:31] Art Bell:  

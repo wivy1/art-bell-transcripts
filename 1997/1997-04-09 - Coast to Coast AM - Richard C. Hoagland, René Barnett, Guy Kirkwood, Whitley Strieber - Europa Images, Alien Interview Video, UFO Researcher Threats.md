@@ -1044,7 +1044,7 @@ Really?
 [01:10:21] Whitley Strieber:  
 Yeah. It certainly it wasn't wouldn't have been they wouldn't have been treating a prisoner of war like that under the Geneva Convention. so it was, it was a lower level prisoner of war than a human being would have been. It's true that it could be that what we were looking at there was something that's incredibly dangerous to us,
 
-[01:10:44] Unknown Speaker 1:  
+[01:10:44] Art Bell:  
 Yeah.
 
 [01:10:44] Whitley Strieber:  

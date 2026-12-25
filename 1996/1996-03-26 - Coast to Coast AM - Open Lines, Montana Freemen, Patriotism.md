@@ -524,10 +524,16 @@ Do you work for yourself?
 No. Well, yes. I. There's a. When you say you work for yourself, that means you, or that implies that you're self-employed.
 
 [00:50:32] Art Bell:  
-Well, all right, I'll make it very clear to you. Do you get 1099 forms? No.
+Well, all right, I'll make it very clear to you. Do you get 1099 forms?
+
+[00:50:37] Caller 7 (Chris):  
+No.
+
+[00:50:38] Art Bell:  
+No.
 
 [00:50:38] Caller 7 (Chris):  
-No. I don't participate in social security. That's another way they get you in.
+I don't participate in social security. That's another way they get you in.
 
 [00:50:43] Art Bell:  
 Huh. In what manner are you paid?

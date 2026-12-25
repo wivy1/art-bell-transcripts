@@ -2167,7 +2167,13 @@ I'll let him know that.
 Thank you. I am rarely rarely blown away by movies. I mean, just flat blown away. This movie was so intense. I'm not kidding you, folks. I had to stop it about three times and just take a rest. I literally had to stop the movie and take a rest. You know, it was so intense that I just really couldn't go on with it. So I would stop it, take a little rest, and come back to it. And I've seen it all. Believe me, I collect movies. Wildcard line, you're on the air. Hi.
 
 [02:34:32] Caller 20 (Rio):  
-How you doing? Okay. This is Rio from California.
+How you doing?
+
+[02:34:33] Art Bell:  
+Okay.
+
+[02:34:33] Caller 20 (Rio):  
+This is Rio from California.
 
 [02:34:36] Art Bell:  
 Yes, sir.

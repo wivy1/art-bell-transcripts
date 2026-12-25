@@ -1462,11 +1462,17 @@ All right.
 [02:44:54] Caller 14 (Stephen):  
 My name is Stephen. I'm a pastor at Research Universal Life Church.
 
-[02:44:58] Unknown Speaker 2:  
+[02:44:58] Art Bell:  
 Uh-huh.
 
 [02:45:01] Caller 14 (Stephen):  
-I have two quick things I'd like to talk about. The first one's for you, Art, and it has to do with remote viewing that you discussed with a rebroadcast yesterday. Yes. With Major Ed Dames.
+I have two quick things I'd like to talk about. The first one's for you, Art, and it has to do with remote viewing that you discussed with a rebroadcast yesterday.
+
+[02:45:10] Art Bell:  
+Yes.
+
+[02:45:11] Caller 14 (Stephen):  
+With Major Ed Dames.
 
 [02:45:12] Art Bell:  
 Dames, D- A-M-E-S.

@@ -1219,9 +1219,15 @@ It's really true.
 What about Bentwaters?
 
 [01:47:05] Kevin Randle:  
-Bentwaters, I think, is a very very important case. We have we have an Air Force Lieutenant Colonel, for example, sending a letter to the Ministry of Defense in Great Britain talking about the events. Right. We have we have physical evidence left on the ground. We have some very highly credible people telling a story of what happened to them at Bentwaters. I think it's a highly significant case, and and that it should be pursued. And what most people don't know is there was a case that took place in 1956 from the Bentwaters area, a radar case.
+Bentwaters, I think, is a very very important case. We have we have an Air Force Lieutenant Colonel, for example, sending a letter to the Ministry of Defense in Great Britain talking about the events.
 
-[01:47:36] Unknown Speaker 1:  
+[01:47:17] Art Bell:  
+Right.
+
+[01:47:17] Kevin Randle:  
+We have we have physical evidence left on the ground. We have some very highly credible people telling a story of what happened to them at Bentwaters. I think it's a highly significant case, and and that it should be pursued. And what most people don't know is there was a case that took place in 1956 from the Bentwaters area, a radar case.
+
+[01:47:36] Art Bell:  
 Oh.
 
 [01:47:37] Kevin Randle:  

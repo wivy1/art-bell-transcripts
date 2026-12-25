@@ -2987,10 +2987,28 @@ Okay. Well, whatever, Gordon.
 It's going to be Thursday night, and he is the guy that they patterned, he says, the movie Conspiracy Theory after.
 
 [02:47:14] Caller 30 (Tom):  
-I see. It's interesting that you mentioned something about the Phoenix program. He'll be talking about that. Okay, because I have an interesting story relating to my father. He was stationed in Chau Doc Province in Vietnam, which is on the border of Vietnam and Cambodia, at I think between 1967 and 1969. This is a really difficult thing to talk about because of the nature of what exactly happened. But he was working for the USA, which I understand is a a wing of the CIA, and had control over a cash box, which was used to run operations. He was working for the Courts Four program, which I'm sure you may have heard before. And on numerous occasions, I've asked various people involved with the CIA that have come out. Most notably, I'm not sure. Have you interviewed either David Marks or Martin Lee? No, you haven't. Martin Lee, in charge of, I guess. Well, he's not in charge of, but he was. He did some work related to mind control experiments. No, I have not. Okay. Anyway, what happened was a couple years ago. There's some suspicions about how he died, and I was reading in a letter that he wrote to my mother, dated August 2nd of 1968. That describes an experience that he had, which basically he was-he came down with some sort of illness, and what happened was he was met back to somewhere. I think it was south of Saigon, and put into a hospital, hooked up to an IV for about two weeks while he was while he was recovering. And during the time, he noticed that he started to hallucinate, and a woman doctor who wasn't part of the hospital staff kept coming in, taking readings. All right, we're almost
+I see. It's interesting that you mentioned something about the Phoenix program.
+
+[02:47:20] Art Bell:  
+He'll be talking about that.
+
+[02:47:21] Caller 30 (Tom):  
+Okay, because I have an interesting story relating to my father. He was stationed in Chau Doc Province in Vietnam, which is on the border of Vietnam and Cambodia, at I think between 1967 and 1969. This is a really difficult thing to talk about because of the nature of what exactly happened. But he was working for the USA, which I understand is a a wing of the CIA, and had control over a cash box, which was used to run operations. He was working for the Courts Four program, which I'm sure you may have heard before. And on numerous occasions, I've asked various people involved with the CIA that have come out. Most notably, I'm not sure. Have you interviewed either David Marks or Martin Lee?
+
+[02:48:16] Art Bell:  
+No.
+
+[02:48:17] Caller 30 (Tom):  
+You haven't. Martin Lee, in charge of, I guess. Well, he's not in charge of, but he was. He did some work related to mind control experiments.
+
+[02:48:24] Art Bell:  
+No, I have not.
+
+[02:48:25] Caller 30 (Tom):  
+Okay. Anyway, what happened was a couple years ago. There's some suspicions about how he died, and I was reading in a letter that he wrote to my mother, dated August 2nd of 1968. That describes an experience that he had, which basically he was-he came down with some sort of illness, and what happened was he was met back to somewhere. I think it was south of Saigon, and put into a hospital, hooked up to an IV for about two weeks while he was while he was recovering. And during the time, he noticed that he started to hallucinate, and a woman doctor who wasn't part of the hospital staff kept coming in, taking readings.
 
 [02:49:11] Art Bell:  
-out of time now.
+All right, we're almost out of time now.
 
 [02:49:12] Caller 30 (Tom):  
 Okay. Basically, kept taking readings and asked him a couple questions with regards to his experiences and Specifically, what would happen if he couldn't tell or distinguish between reality and fantasy? At which point he said, " I'd probably go crazy." I have a reason to believe that he was tested with BZ or with some other powerful hallucinogen, and I'm wondering if there's a possibility of being able to. I'll try to call in on Thursday night.

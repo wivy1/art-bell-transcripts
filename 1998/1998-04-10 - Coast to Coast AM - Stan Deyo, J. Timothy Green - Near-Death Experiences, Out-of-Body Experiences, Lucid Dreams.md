@@ -2831,10 +2831,7 @@ I think it's all because of the old Hawaiian legends and all that. I mean, there
 Maybe it's that Hawaii is such a really neat place most of the time that when spirits die, they don't want to leave.
 
 [03:35:37] Caller 22 (Paul):  
-Mm-hmm. Last week I heard we were on sightings and some other show one time.
-
-[03:35:42] Unknown Speaker 2:  
-Um.
+Mm-hmm. Matter of fact, I heard we were on sightings and some other show one time. Um.
 
 [03:35:42] Art Bell:  
 Well, listen, I'm go—my program's over. The week has ended. You get the honors from Hawaii.

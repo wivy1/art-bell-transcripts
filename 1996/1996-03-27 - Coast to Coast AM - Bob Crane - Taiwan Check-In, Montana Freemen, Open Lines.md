@@ -137,7 +137,19 @@ On what charge?
 Leaving the county.
 
 [00:25:19] Art Bell:  
-Leaving the county? Yeah. No, that's not against the law. No, I know. Well, no, no. And wait, come on now! Don't just fluff over this. People don't issue warrants for no reason. Now, were you ordered to stay in the county because of some prior offense?
+Leaving the county?
+
+[00:25:20] Caller 1:  
+Yeah.
+
+[00:25:20] Art Bell:  
+No, that's not against the law.
+
+[00:25:22] Caller 1:  
+No, I know.
+
+[00:25:23] Art Bell:  
+Well, no, no. And wait, come on now! Don't just fluff over this. People don't issue warrants for no reason. Now, were you ordered to stay in the county because of some prior offense?
 
 [00:25:33] Caller 1:  
 Well, they were trying to say that yes, there was an order. That order, if you get into the situation of the Emergency War Powers Act, I don't know if you're familiar with.
@@ -200,7 +212,13 @@ I was not convicted of anything.
 You were not convicted of anything?
 
 [00:28:15] Caller 1:  
-No. What was what did happen? Yeah. Was it stemmed from an issue of a no driver's license?
+No. What was what did happen?
+
+[00:28:19] Art Bell:  
+Yeah.
+
+[00:28:19] Caller 1:  
+Was it stemmed from an issue of a no driver's license?
 
 [00:28:25] Art Bell:  
 Aha! So you had no driver's license?
@@ -2795,7 +2813,13 @@ Good morning. You know, Art, listen, you know, I got to say that, you know, this
 You've been listening through the night?
 
 [03:11:04] Caller 30:  
-Yeah, I have. I have. I now, like I said, I don't know the full details of what actually is occurring up there, but I do know one thing with the Ruby Ridge and the Waco, and since I would hope the same folks aren't gathering together up there. And can I address the vote, the vote deal that a lot of Buchanan folks are talking about? Sure. The reason that I think there is some voter fraud, especially in Arizona, is about six thirty our time out here in the Pacific. They interrupted Larry King to say that Pat Buchanan and Steve Forbes were battled in a neck-to-neck race, but they were sure of one thing: that Bob Dole would finish third. Now, as I was leaving my house at eight o'clock, they had Pat Buchanan at thirty-four percent, Steve Forbes at thirty-one percent, and Bob Dole at twenty-six percent.
+Yeah, I have. I have. I now, like I said, I don't know the full details of what actually is occurring up there, but I do know one thing with the Ruby Ridge and the Waco, and since I would hope the same folks aren't gathering together up there. And can I address the vote, the vote deal that a lot of Buchanan folks are talking about?
+
+[03:11:27] Art Bell:  
+Sure.
+
+[03:11:27] Caller 30:  
+The reason that I think there is some voter fraud, especially in Arizona, is about six thirty our time out here in the Pacific. They interrupted Larry King to say that Pat Buchanan and Steve Forbes were battled in a neck-to-neck race, but they were sure of one thing: that Bob Dole would finish third. Now, as I was leaving my house at eight o'clock, they had Pat Buchanan at thirty-four percent, Steve Forbes at thirty-one percent, and Bob Dole at twenty-six percent.
 
 [03:12:04] Art Bell:  
 Yeah.

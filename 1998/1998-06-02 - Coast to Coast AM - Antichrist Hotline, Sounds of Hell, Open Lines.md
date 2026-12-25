@@ -3670,10 +3670,10 @@ I mean that that even that requires. I mean, my antichrist line is ringing off t
 It shows there's a lot of people either want to have some fun or they're a lot of kooky people.
 
 [02:32:52] Art Bell:  
-Well, there. At any rate, I mean, there's a certain percentage that obviously have been coos, but there's a bunch of other people. That first
+Well, there. At any rate, I mean, there's a certain percentage that obviously have been coos, but there's a bunch of other people.
 
 [02:32:58] Caller 41:  
-call was believable, but I feel I feel I know who the Antichrist is. But it may be slanderous to say it on the air. But as soon as I say it, you're going to realize that that's probably who it is. And so I don't want to say it for that reason, because I feel like, first of all, I feel like eyes have been on my back the entire time that I'm trying to get through to you, as if this person knows that I'm about to tell
+That first call was believable, but I feel I feel I know who the Antichrist is. But it may be slanderous to say it on the air. But as soon as I say it, you're going to realize that that's probably who it is. And so I don't want to say it for that reason, because I feel like, first of all, I feel like eyes have been on my back the entire time that I'm trying to get through to you, as if this person knows that I'm about to tell
 
 [02:33:25] Art Bell:  
 who he is.
@@ -3727,10 +3727,16 @@ He's very high up in our country. Very high up in his name gives it away totally
 You're not talking about Ronald Reagan, are you?
 
 [02:34:33] Caller 41:  
-No, not Ronald Reagan. He is currently-they
+No, not Ronald Reagan. He is currently-
 
 [02:34:36] Art Bell:  
-called him the Teflon Man. Remember? Right. Certainly, it is not Ronald Reagan. Ronald Reagan is a pure good person.
+They called him the Teflon Man. Remember?
+
+[02:34:38] Caller 41:  
+Right.
+
+[02:34:38] Art Bell:  
+Certainly, it is not Ronald Reagan. Ronald Reagan is a pure good person.
 
 [02:34:42] Caller 41:  
 Right. Ronald Reagan was trying to prevent this person from coming to power, and Ken Starr is currently trying to prevent this person from coming to power.

@@ -370,7 +370,6 @@ So, kind of like Fear Factor. Some ways.
 Fear Factor was scripted in the sense of we knew what the stunts would be, but as far as the reactions, yes, exactly.
 
 [00:31:04] Art Bell:  
-
 All right. Staying or extending from DMT, I understand that you have been. This really interests me, Joe. You experiment with sensory deprivation chambers. True.
 
 [00:31:17] Joe Rogan:  

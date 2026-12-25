@@ -934,7 +934,7 @@ All right, that's one eight eight eight, eight one four six four nine four, and 
 [01:25:40] Lee Elders:  
 We have a what we call the Mexico trilogy. The first tape was produced in ’92 and it covers through ’94 the activity. Then we thought it was all over with. Then the second wave started, and that led to the second video, which is called Masters of the Stars, and that wave lasted two years. And then we started the third tape, which is Voyagers, which we were talking about the other night with you.
 
-[01:26:06] Unknown Speaker 1:  
+[01:26:06] Art Bell:  
 Huh.
 
 [01:26:06] Lee Elders:  
