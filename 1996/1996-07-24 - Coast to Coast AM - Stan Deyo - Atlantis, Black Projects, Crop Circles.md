@@ -3378,7 +3378,7 @@ I'll tell you this time out. This time of the year out here, even your camel nee
 We'll be right back.
 
 [02:57:45] Art Bell:  
-Good morning, everybody from the high desert. I'm Art Bell, and this is Coast to Coast AM. And there's something that I want to do again tonight, just ' cause I feel like doing it. I want you to listen very carefully to the words. Listen now. This is really something else. You gotta listen.
+Good morning, everybody from the high desert. I'm Art Bell, and this is Coast to Coast AM. And there's something that I want to do again tonight, just 'cause I feel like doing it. I want you to listen very carefully to the words. Listen now. This is really something else. You gotta listen.
 
 [03:00:51] Art Bell:  
 You know, every now and then there's a song that just expresses your attitude about life, and that's the one. West of the Rockies, you're on the air. Hi.

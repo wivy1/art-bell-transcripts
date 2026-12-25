@@ -1904,7 +1904,19 @@ Yeah, because there was a lot of money involved.
 Uh huh. All right, sir. I I've got to run. Thank you very much. But you see, you you say that was a moral debate, huh? Well, you say that it was settled by the money argument. The moral debate was settled by the the money argument. Should we inform the public of what we're about to do here, or the dangers of what we're about to do here? There's an awful lot going on they're not telling us about. I don't like it. Cold war is over, sort of, and we should try and figure out a way to get more honesty, more openness from government. particularly when something is not absolutely locked up into national security. All right, medical experiments, the AIDS virus, and I'm all for fighting it. It's a horrible disease. Or energy to replace the forms of energy we have now, which we've got to work on. All of these things, I am not against them. I simply want to be informed about them. Is that a reasonable position to take? I'm not against them necessarily. I simply want to understand them and have a chance to consider it and talk with all of you about it and have it laid out, and so that we understand, I mean, look, all of life is a risk. There are risks involved in many bold ventures, but we're not collectively that dumb. And I think we can know. Sounds like a plea, doesn't it? East of the Rockies, you're on the air. Hello.
 
 [02:30:06] Caller 12:  
-Good morning, Art. Hello. Another fascinating show, I have to admit. Yes. And also, I appreciate your sarcasm. It's greatly needed at times during your show. As far as us being confronted or asked about anything, the last forty years, when when have when have we been asked about any major?
+Good morning, Art.
+
+[02:30:07] Art Bell:  
+Hello.
+
+[02:30:08] Caller 12:  
+Another fascinating show, I have to admit.
+
+[02:30:10] Art Bell:  
+Yes.
+
+[02:30:11] Caller 12:  
+And also, I appreciate your sarcasm. It's greatly needed at times during your show. As far as us being confronted or asked about anything, the last forty years, when when have when have we been asked about any major?
 
 [02:30:27] Art Bell:  
 Okay, but the last forty years have been wrapped into the Cold War, things are, after all, changing. I mean, we're staging what we're going to do in Bosnia from Hungary. That's
@@ -2985,7 +2997,13 @@ Yes.
 Messes with your mind. Yes, sir. Where are you?
 
 [03:14:31] Caller 25:  
-I am in Mountain View, California. Okay. And I think you have a really great show on a very broad variety of subjects.
+I am in Mountain View, California.
+
+[03:14:32] Art Bell:  
+Okay.
+
+[03:14:33] Caller 25:  
+And I think you have a really great show on a very broad variety of subjects.
 
 [03:14:38] Art Bell:  
 It is that.

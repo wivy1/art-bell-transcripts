@@ -2495,7 +2495,13 @@ I'm pretty well.
 Hi.
 
 [02:45:22] Caller 43 (Anthony):  
-This is Anthony from Cottonwood, California. Hi. Okay. I had an interesting thought here. You're talking about a Newt Gingrich possibly running for the presidency.
+This is Anthony from Cottonwood, California.
+
+[02:45:24] Art Bell:  
+Hi.
+
+[02:45:25] Caller 43 (Anthony):  
+Okay. I had an interesting thought here. You're talking about a Newt Gingrich possibly running for the presidency.
 
 [02:45:31] Art Bell:  
 I would love it.
@@ -2543,7 +2549,13 @@ I'm on the air right now?
 As opposed to some other time, you mean? Yes, you're on right now.
 
 [02:47:24] Caller 44 (Carl):  
-My name is Carl. I just wanted to throw my two cents in. Okay. I don't think that Gingrich is. I don't think he's going to run right now. This '96 year coming in, but I think he'll he'll gear up for the next election after that.
+My name is Carl. I just wanted to throw my two cents in.
+
+[02:47:28] Art Bell:  
+Okay.
+
+[02:47:29] Caller 44 (Carl):  
+I don't think that Gingrich is. I don't think he's going to run right now. This '96 year coming in, but I think he'll he'll gear up for the next election after that.
 
 [02:47:42] Art Bell:  
 Well, that's the conventional wisdom, but I think he's starting to change his mind.

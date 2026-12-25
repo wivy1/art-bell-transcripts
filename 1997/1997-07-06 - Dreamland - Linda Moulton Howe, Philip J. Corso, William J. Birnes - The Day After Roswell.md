@@ -1135,7 +1135,7 @@ And the counsel called me. And I came up. I was still in uniform. I went up ther
 Colonel,
 
 [02:47:07] Philip J. Corso:  
-Well, let me say just real quick. So during the course of discussions I had with him, ' cause I went up more than once, you first came up, and I told some of the stories to Attorney General Robert Kennedy. Now, I don't know this; I can't verify it. It was his affair, not mine. I think he discussed this with his brother, the president. So that's a story that I have to say of my relationship with the two Kennedys, and especially Attorney General Robert Kennedy. And all I have to say is I wish he had become president.
+Well, let me say just real quick. So during the course of discussions I had with him, 'cause I went up more than once, you first came up, and I told some of the stories to Attorney General Robert Kennedy. Now, I don't know this; I can't verify it. It was his affair, not mine. I think he discussed this with his brother, the president. So that's a story that I have to say of my relationship with the two Kennedys, and especially Attorney General Robert Kennedy. And all I have to say is I wish he had become president.
 
 [02:47:41] Art Bell:  
 Linda, I wanted to ask the Colonel one other question very quickly.

@@ -2391,7 +2391,13 @@ Does that help?
 Is there a way that you sound when you get to be fifty?
 
 [02:22:00] Caller 32 (Judy):  
-Oh, I think so. Yeah. Yeah, I really do. Oh, anyway, I was going to say, you know, with the glass half empty and half full.
+Oh, I think so.
+
+[02:22:01] Art Bell:  
+Yeah?
+
+[02:22:02] Caller 32 (Judy):  
+Yeah, I really do. Oh, anyway, I was going to say, you know, with the glass half empty and half full.
 
 [02:22:07] Art Bell:  
 Yes.

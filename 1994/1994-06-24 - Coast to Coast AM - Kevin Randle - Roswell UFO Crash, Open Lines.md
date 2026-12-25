@@ -1551,7 +1551,13 @@ I should say a sad Spokane, in light of the -
 Yes, of course.
 
 [01:56:14] Caller 21 (James):  
-Just the last week, it's bizarre. Twilight Zone. In regards to this ubiquitous 911 phone call. Yes. I've been listening to it just out of the fact that it's on every channel.
+Just the last week, it's bizarre. Twilight Zone. In regards to this ubiquitous 911 phone call.
+
+[01:56:25] Art Bell:  
+Yes.
+
+[01:56:25] Caller 21 (James):  
+I've been listening to it just out of the fact that it's on every channel.
 
 [01:56:30] Art Bell:  
 You couldn't miss it. That's right.
@@ -2442,7 +2448,7 @@ Thank you very much for the call.
 Thank you, sir.
 
 [02:38:41] Art Bell:  
-Take care. I do. I really do. I find what he said yesterday in St. Louis to be nothing short of ominous. Ominous because there is no point in saying what he said unless you have plans to do something about it, unless you're laying the groundwork to do something about it. Otherwise. to acknowledge your enemy in the manner that he did is only to empower your enemy. In this case, Rush Limbaugh or and or other conservative talk show hosts. I think he took ' em all on. So there's got to be method to your madness. Oh, is that too strong? There's got to be method to your ideologically based statement, or why even bother? It's just waste time. Empowers your enemy. So I that I say ominous because I think that he has plans to do something about it. That was just the first volley. On the wild card line, you're on the air. Hello.
+Take care. I do. I really do. I find what he said yesterday in St. Louis to be nothing short of ominous. Ominous because there is no point in saying what he said unless you have plans to do something about it, unless you're laying the groundwork to do something about it. Otherwise. to acknowledge your enemy in the manner that he did is only to empower your enemy. In this case, Rush Limbaugh or and or other conservative talk show hosts. I think he took 'em all on. So there's got to be method to your madness. Oh, is that too strong? There's got to be method to your ideologically based statement, or why even bother? It's just waste time. Empowers your enemy. So I that I say ominous because I think that he has plans to do something about it. That was just the first volley. On the wild card line, you're on the air. Hello.
 
 [02:39:45] Caller 34:  
 Good morning.

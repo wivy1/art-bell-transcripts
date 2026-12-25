@@ -1100,13 +1100,31 @@ It indeed is, on a Friday night, Saturday morning, anything goes kind of night. 
 
 Well, I find some of that somewhat indigestible. And then this: "Hi, Art, sending this fax to help out the alien who's trying to get the chemical to preserve their water supply on their planet. My suggestion would be to not drill 3,000 miles into the Earth, but to take his or her spaceship over to the other side of the Earth and drill less than 25 miles. This would save a lot of time and drilling on their part."
 
-That's from Doc Barry down in Phoenix. Good thinking, Doc. East of the Rockies, you're on the air.
+That's from Doc Barry down in Phoenix. Good thinking, Doc. East of the Rockies, you're on the air. Hello there.
 
-[01:00:54] Caller 13:  
-Hello there. Hello, Art. Yes. Yeah. I just wanted to, you know, make a suggestion for a question for your alien line. Yes. All right. like. Well,
+[01:00:55] Caller 13:  
+Hello, Art.
+
+[01:00:56] Art Bell:  
+Yes.
+
+[01:00:56] Caller 13:  
+Yeah. I just wanted to, you know, make a suggestion for a question for your alien line.
+
+[01:01:02] Art Bell:  
+Yes. All right.
+
+[01:01:03] Caller 13:  
+Like.
 
 [01:01:04] Art Bell:  
-Look, I can do better than that. You want to talk to an alien? Sure. Show us how you would do it.
+Well, look, I can do better than that. You want to talk to an alien?
+
+[01:01:07] Caller 13:  
+Sure.
+
+[01:01:08] Art Bell:  
+Show us how you would do it.
 
 [01:01:09] Caller 13:  
 Sure.
@@ -2141,7 +2159,13 @@ And I just wanted to know. I heard the lady from California earlier on the line 
 Yes.
 
 [01:39:54] Caller 25 (Kim):  
-And I have to say that in the last, I would say last couple months, I have felt the same way. Really. And I'm not, you know, fidgety or anything. I'm not, you know, like real.
+And I have to say that in the last, I would say last couple months, I have felt the same way.
+
+[01:40:01] Art Bell:  
+Really?
+
+[01:40:01] Caller 25 (Kim):  
+And I'm not, you know, fidgety or anything. I'm not, you know, like real.
 
 [01:40:07] Art Bell:  
 Are you? Are- are you midlifeish?

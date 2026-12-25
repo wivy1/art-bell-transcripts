@@ -11,10 +11,16 @@ From the high desert in the Great American Southwest, I bid you all good evening
 Top of the morning, everybody. Saturday night special. Ed in San Diego says, "Art, it's gun the cost between twenty five and a hundred dollars, and I guess you can only use it on Saturday night, huh?" Look, I know they're talking about cheap guns, small cheap guns, but I just don't see how you can declare something to be banable based on a low price. But that's what they're going to try to do in Hollywood. Crazy. They do a lot of crazy things in Hollywood, don't they? All right, and then this from Ronald and Shana. Art, just think of it. We can defend the Muslims in Bosnia and fight them in the Golan Heights. Seems to be some equality there. Question mark. Have a nice day. 1320 Super Talk up in Salt Lake City. So there you are. What I'm going to do is get the lines open now. Let's go ahead and do a little bit of two-way talk. And at midnight we will explore the world of the psychic spy and find out hopefully what's really going on east of the Rockies. You're on the air. Hi.
 
 [00:22:22] Caller 1:  
-Hello, Art. Hello. Yeah. How big is that comet going to get? It's
+Hello, Art.
+
+[00:22:22] Art Bell:  
+Hello.
+
+[00:22:23] Caller 1:  
+Yeah. How big is that comet going to get?
 
 [00:22:25] Art Bell:  
-Well, it's as big as Sir. It's as big as it's going to get right now.
+It's- well, it's as big as Sir. It's as big as it's going to get right now.
 
 [00:22:29] Caller 1:  
 Really?
@@ -2322,10 +2328,10 @@ Okay. It was the one that had the stuff about Farrakhan on it. Remember, I told 
 Oh, yes, yes, circled. Yes, I saw it.
 
 [02:58:00] Caller 26:  
-Right. Okay. Yeah, I had circled some things on there because. Right.
+Right. Okay. Yeah, I had circled some things on there because.
 
 [02:58:03] Art Bell:  
-I was well aware of Farrakhan's statement.
+Right. I was well aware of Farrakhan's statement.
 
 [02:58:06] Caller 26:  
 Okay, but look at Daniel eleven and how closely it resembles what the wilful king says in Daniel eleven.

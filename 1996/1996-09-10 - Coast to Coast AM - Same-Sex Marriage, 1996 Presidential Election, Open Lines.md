@@ -1894,7 +1894,7 @@ But over while I'm saying overall, we have a great country. I think gay in gener
 All sir. Thank you. Again, you're wrong. It will come when society recognizes, or, or probably, more accurately, when the courts get to deal with this. When the U.S. Supreme Court gets it, it's going to be in the same position as the Hawaiian Supreme Court. Period. I see no way around it. They're going to look at this constitutionally, and they're not going to find any reason to prohibit it, and they're going to strike the law down. I'll bet you. I'll bet you. If you were a Supreme Court justice, and a case came in front of you involving gay marriage, and you were required to sit there and adjudicate constitutionally on the question, not with your own personal prejudice, not with your religious view, but constitutionally-that's what the court has to do. You tell me what you'd-you'd be forced to do. You tell me.
 
 [02:34:47] Caller 27:  
-Well, I'll tell you, I'd rule against it in a second, ' cause I don't believe in it.
+Well, I'll tell you, I'd rule against it in a second, 'cause I don't believe in it.
 
 [02:34:51] Art Bell:  
 Well, that is not the way the justices look at an argument, is it? First-time caller line, you're on the air. Hi.
@@ -1906,7 +1906,7 @@ Hi. This is Margaret from Denver.
 Hi, Margaret.
 
 [02:35:08] Art Bell:  
-You're gonna have to get close to the phone and yell at us, ' cause you're not too loud, Margaret.
+You're gonna have to get close to the phone and yell at us, 'cause you're not too loud, Margaret.
 
 [02:35:12] Caller 28 (Margaret):  
 I'm sorry. Is this any better?

@@ -509,7 +509,13 @@ And then E-Systems, interestingly, got gobbled up in April of this year by a com
 Oh yes.
 
 [01:09:02] Nicholas J. Begich:  
-And the and is a major weapon system manufacturer. In fact, the Patriot missile system is theirs. Absolutely. And they were interestingly enough one of the original bidders on the HAARP project, and they didn't get the contract, but now they got it.
+And the and is a major weapon system manufacturer. In fact, the Patriot missile system is theirs.
+
+[01:09:08] Art Bell:  
+Absolutely.
+
+[01:09:08] Nicholas J. Begich:  
+And they were interestingly enough one of the original bidders on the HAARP project, and they didn't get the contract, but now they got it.
 
 [01:09:15] Art Bell:  
 Oh, so they absorbed Raytheon absorbed the project.

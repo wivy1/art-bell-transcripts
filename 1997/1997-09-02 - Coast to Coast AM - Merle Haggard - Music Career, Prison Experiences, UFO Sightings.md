@@ -1679,7 +1679,7 @@ It's a design that I came about after, you know, all the tearing and they're jus
 Yeah, well, I tell you, the music that you wrote and sang and this is just incredible. I tell you, and there's nobody now that has any amount of soul, or I mean, the stuffs writing and your singing altogether as a pack to me the be you know for rock and roll. Much, it's often been an inspiration.
 
 [02:29:59] Art Bell:  
-All right, well, call. You know, I'm not about certain electrons. I'll take ' em. I won't let them go. I keep. I don't turn them away like or did something or another. Is there? It's you know, I'm a radio. I'm just so into radio. Merle's crazy that way. And is it that way with the guitar? I mean, do you get matched?
+All right, well, call. You know, I'm not about certain electrons. I'll take 'em. I won't let them go. I keep. I don't turn them away like or did something or another. Is there? It's you know, I'm a radio. I'm just so into radio. Merle's crazy that way. And is it that way with the guitar? I mean, do you get matched?
 
 [02:30:23] Merle Haggard:  
 Well, there's a lot of years of playing guitars that weren't quite right, and what wasn't right, I could fix it. And that's kind of what this new guitar this guy's talking about. It's a Connell Gibson. It's a

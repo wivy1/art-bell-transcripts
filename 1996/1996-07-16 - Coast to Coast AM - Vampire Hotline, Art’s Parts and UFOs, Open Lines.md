@@ -2020,7 +2020,7 @@ Though. Well, yeah, they said what there is no good and evil. so I'm not sure th
 Yeah, it made sense.
 
 [02:10:39] Art Bell:  
-It did to me too. All right, well, we're gonna break here at the top of the hour, and then maybe we'll do some more of this. Here it comes, ' cause I need it.
+It did to me too. All right, well, we're gonna break here at the top of the hour, and then maybe we'll do some more of this. Here it comes, 'cause I need it.
 
 [02:12:14] Art Bell:  
 Fairly scary stuff, isn't it? You know why? Because it begins to sound real, all too real. Now back to my vampire line. You're on the air. Hello.

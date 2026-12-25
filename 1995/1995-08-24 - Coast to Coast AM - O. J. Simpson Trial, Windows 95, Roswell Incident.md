@@ -1723,10 +1723,16 @@ Take care. Yeah, you know he's got a good point there. They were. Do you remembe
 Hi, Artie. How you doing?
 
 [02:06:10] Art Bell:  
-I'm doing good.
+I'm doing.
 
 [02:06:12] Caller 24:  
-You know, we got a couple things, but the the comet. I keep hearing you guys talking about the comet. Right. I read a book. It's out. No, you can find it in a Catholic bookstore. It's called The Three Days of Darkness. It's written by a priest.
+Good. You know, we got a couple things, but the the comet. I keep hearing you guys talking about the comet.
+
+[02:06:19] Art Bell:  
+Right.
+
+[02:06:19] Caller 24:  
+I read a book. It's out. No, you can find it in a Catholic bookstore. It's called The Three Days of Darkness. It's written by a priest.
 
 [02:06:28] Art Bell:  
 Yes.

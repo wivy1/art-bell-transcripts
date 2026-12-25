@@ -2117,7 +2117,7 @@ Yeah. I tell you what. No matter how the election went.
 Yes.
 
 [02:09:29] Caller 37 (Larry):  
-I'm still doing what I always have been doing-stocking up food and ammo. Oh. ' Cause I tell you what-I still think we might be in trouble yet.
+I'm still doing what I always have been doing-stocking up food and ammo. Oh. 'Cause I tell you what-I still think we might be in trouble yet.
 
 [02:09:37] Art Bell:  
 Well, look-stocking up on food, ammo, guns, radios, emergency supplies, medical kits, all the rest of it-that's a good idea, no matter who's in and who's out.

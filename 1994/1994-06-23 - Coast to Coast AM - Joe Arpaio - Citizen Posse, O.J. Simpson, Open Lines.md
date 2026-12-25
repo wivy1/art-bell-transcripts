@@ -1406,7 +1406,13 @@ He has a theory about what happened with O.J. He thinks that somebody was follow
 You mean, you mean following Goldman around?
 
 [01:34:35] Caller 20 (Mike):  
-Yeah, and you know Nicole Simpson was just a witness, and because that guy got stabbed 22 times. Yep. You know, it seems like all the rage was pointed at him.
+Yeah, and you know Nicole Simpson was just a witness, and because that guy got stabbed 22 times.
+
+[01:34:44] Art Bell:  
+Yep.
+
+[01:34:44] Caller 20 (Mike):  
+You know, it seems like all the rage was pointed at him.
 
 [01:34:48] Art Bell:  
 So you think then there still is a possibility that O.J. is either being framed or is just plain innocent?

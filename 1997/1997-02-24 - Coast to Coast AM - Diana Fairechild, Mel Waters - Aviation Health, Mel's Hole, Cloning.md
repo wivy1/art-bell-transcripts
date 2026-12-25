@@ -3021,7 +3021,7 @@ All right, sir.
 Have a good night.
 
 [02:59:10] Art Bell:  
-Take care. I understand your skepticism. You have every right to be skeptical about anything you hear on the radio, and you should be. Now, does that mean that I will stop doing the unusual, the strange, the bizarre? No, exactly the opposite. I'm more likely to go in this direction more and more and more. ' Cause I like it. ' Cause it's interesting. First time skeptical? Yes, you should be skeptical. First time caller line. You're on the air. Hi. Hello. Hello.
+Take care. I understand your skepticism. You have every right to be skeptical about anything you hear on the radio, and you should be. Now, does that mean that I will stop doing the unusual, the strange, the bizarre? No, exactly the opposite. I'm more likely to go in this direction more and more and more. 'Cause I like it. 'Cause it's interesting. First time skeptical? Yes, you should be skeptical. First time caller line. You're on the air. Hi. Hello. Hello.
 
 [02:59:44] Caller 29 (Max):  
 Max out of Salt Lake.

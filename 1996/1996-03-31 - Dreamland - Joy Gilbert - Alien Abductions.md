@@ -1377,12 +1377,12 @@ Yeah, yeah. You can feel it. You can see it. There's a lot more people like me c
 Miracles. There was a show on earlier tonight about that, about miracles and about angels that sort of thing. More and more, it's true. The public is becoming more conscious of all of this, and the media is beginning to treat it. I won't say totally objectively, but more objectively than it has in the past, and more frequently. East of the Rockies, you're on the air with Joy Gilbert. Hi. Hi. All right, where are you?
 
 [01:18:22] Caller 9:  
-I'm in El Paso, Texas, and I'm calling from the east side of town. I'm east side. Okay. Yeah, ' cause we got the you know we got the last of the Mohicans of the Rockies running through El Paso.
+I'm in El Paso, Texas, and I'm calling from the east side of town. I'm east side. Okay. Yeah, 'cause we got the you know we got the last of the Mohicans of the Rockies running through El Paso.
 
 [01:18:35] Art Bell:  
 Yes, sir. And if you're on the west side of town, well, obviously you're in the west side of town.
 
-Well, we must have you divided up right then, ' cause you're on the right line. So go ahead, sir.
+Well, we must have you divided up right then, 'cause you're on the right line. So go ahead, sir.
 
 [01:18:44] Caller 9:  
 A What I'm curious on these, when she got abducted, or Joy, when you first got abducted, was this like in your home, and if it was, did they materialize, did they manifest themselves physically, or was it a different connection or a spiritual remedy?

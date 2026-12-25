@@ -2304,7 +2304,7 @@ Yeah, you know, and it would just create a black market in the United States if 
 I know. Thank you very much for the call. I'm livid about this last little slice or big slice of gun control.
 
 [01:55:15] Art Bell:  
-You know, you know what got that done? The president who wanted to mollify some of his liberal critics, ' cause he had to go and do the back shuffle on the MFN for China. The White House feared so much criticism that they threw in a gun ban just to quiet the left. Us, this this guy's getting to be too much. This guy's getting to be too much. Wildcard line, you're on the air. Hello.
+You know, you know what got that done? The president who wanted to mollify some of his liberal critics, 'cause he had to go and do the back shuffle on the MFN for China. The White House feared so much criticism that they threw in a gun ban just to quiet the left. Us, this this guy's getting to be too much. This guy's getting to be too much. Wildcard line, you're on the air. Hello.
 
 [01:55:49] Caller 23 (Bronx Brother):  
 Good morning, Art.
