@@ -2151,7 +2151,7 @@ Yes, you're obviously not Mel, are you?
 No, no, I am not. I am Marilyn, and good evening, Art. I am calling you to let you know about Egyptian magic with the-
 
 [02:37:47] Art Bell:  
-Well, listen, I appreciate the call, but you're going to have to call on another line. This is the Mel line. I want to talk to Mel, the guy with the hole in the ground. So call me on another line. This is the Mel line. The Mel- Only Mel call. Area code 702-727-1222. Until I say otherwise, it's the Mel line. It's the guy with the hole in the ground. Hello?
+Well, listen, I appreciate the call, but you're going to have to call on another line. This is the Mel line. I want to talk to Mel, the guy with the hole in the ground. So call me on another line. This is the Mel line. Only Mel call. Area code 702-727-1222. Until I say otherwise, it's the Mel line. It's the guy with the hole in the ground. Hello?
 
 [02:38:14] Announcer:  
 Call us toll-free at 1-800-618-8255.
