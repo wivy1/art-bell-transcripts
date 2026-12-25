@@ -2753,7 +2753,7 @@ Sure.
 Okay. Hello there. Have you made a deal with the devil?
 
 [01:49:49] Caller 31:  
-I have. I was about fourteen years old after my father had passed away, and well, I grew up in kind of a party house and had some crazy role models and whatnot. And when I was younger, we went ahead and we started cutting ourselves, you know, and our left wrist and drawing the blood out onto a piece of paper.
+I have. I was about 14 years old after my father had passed away, and well, I grew up in kind of a party house and had some crazy role models and whatnot. And when I was younger, we went ahead and we started cutting ourselves, you know, and our left wrist and drawing the blood out onto a piece of paper.
 
 [01:50:10] Art Bell:  
 Yes.

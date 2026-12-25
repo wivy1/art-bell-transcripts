@@ -240,7 +240,7 @@ Well, you certainly will have one, my friend.
 All right. First of all, I guess a little background on Brad Steiger. How'd you get started with an interest in all of this?
 
 [00:19:02] Brad Steiger:  
-I suppose I'd have to go back to the fact that I was reared in a haunted house, and then I had a near-death experience at age eleven.
+I suppose I'd have to go back to the fact that I was reared in a haunted house, and then I had a near-death experience at age 11.
 
 [00:19:15] Art Bell:  
 Oh boy!
@@ -990,7 +990,7 @@ Mm-hmm.
 I believe that's possible. Mm-hmm. I think there might be like mandalas.
 
 [01:18:12] Brad Steiger:  
-Very much like. I did not, at the age of eleven, know mandala, but certainly I have seen some mandalas since that did resemble some of the Sufi art, some of even some Persian rugs, if you will, have come somewhat close. And I wondered if maybe some of those rugs were designed in an altered state of consciousness. You know?
+Very much like. I did not, at the age of 11, know mandala, but certainly I have seen some mandalas since that did resemble some of the Sufi art, some of even some Persian rugs, if you will, have come somewhat close. And I wondered if maybe some of those rugs were designed in an altered state of consciousness. You know?
 
 [01:18:36] Caller 1:  
 Yeah, yeah. I'm kind of a symmetrical being. You know, my right half and left side, or you know, they have they do things like I'll get a pimple on my right cheek, and a few days later it'll appear in the left cheek, same side.

@@ -206,7 +206,7 @@ Oh no!
 Oh oh yes. So if you don't clip the leads, you know, you end up with stuff that sticks. You know, a couple inches. It's a sad story. Anyway, go ahead. Now you can resume.
 
 [00:19:06] Kevin Mitnick:  
-Well, well, when we were talking about radio, you know, when they tried to take my ham ticket, you know, I am glad they didn't know about something that I did in my younger years. Because remember, I got my amateur radio license about thirteen. Is I used to have so much fun when I was about sixteen years old. I guess I was a junior in high school, taking over McDonald's drive up windows.
+Well, well, when we were talking about radio, you know, when they tried to take my ham ticket, you know, I am glad they didn't know about something that I did in my younger years. Because remember, I got my amateur radio license about thirteen. Is I used to have so much fun when I was about 16 years old. I guess I was a junior in high school, taking over McDonald's drive up windows.
 
 [00:19:27] Art Bell:  
 Oh, that can still be done, you know.

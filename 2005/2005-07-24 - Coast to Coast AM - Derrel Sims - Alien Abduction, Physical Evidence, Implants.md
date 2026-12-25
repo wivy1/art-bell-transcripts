@@ -608,7 +608,7 @@ Well, there again. Then the second event, I didn't know much other than I tried 
 You hit my spine, I'd wake up.
 
 [00:49:43] Derrel Sims:  
-But you bet. Age at age twelve, I do remember a lot more about the event, and I'll give you an illustration there. I again switched on. Twelve years old, 1305 Ohio Street, Alamogordo, New Mexico, outside Holloman Air Force Base and White Sands Missile Range. I lived there for 13 years. I go outside, thinking I had heard my brother- mother's voice, which my mom was sound asleep. Know that for sure. I went outside and saw something. It was quite bright. This is my backyard, and it looked like a star, but I couldn't figure out. I've never seen a star that bright so close to the level of the ground, and it came at me very quickly and just about like the movie. I hate to use a movie as an illustration, but the light was so bright the way it came.
+But you bet. Age at age 12, I do remember a lot more about the event, and I'll give you an illustration there. I again switched on. Twelve years old, 1305 Ohio Street, Alamogordo, New Mexico, outside Holloman Air Force Base and White Sands Missile Range. I lived there for 13 years. I go outside, thinking I had heard my brother- mother's voice, which my mom was sound asleep. Know that for sure. I went outside and saw something. It was quite bright. This is my backyard, and it looked like a star, but I couldn't figure out. I've never seen a star that bright so close to the level of the ground, and it came at me very quickly and just about like the movie. I hate to use a movie as an illustration, but the light was so bright the way it came.
 
 [00:50:35] Art Bell:  
 It's all right. I do it all the time.

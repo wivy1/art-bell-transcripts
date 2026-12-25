@@ -259,7 +259,7 @@ Yeah. Okay. Sure. Yeah, we'll rattle them off here. If it's taking too long, jum
 No, no, it's long form radio.
 
 [00:47:50] Jeffrey Long:  
-Oh, okay. Well, certainly, crystal clear consciousness occurs during near-death experiences. Now, Art, if you consider what happens during a cardiac arrest when the heart stops, of course, immediately when the heart stops beating, blood stops flowing to the brain. Ten to twenty seconds after the blood stops flowing to the brain, the electroencephalogram or EEG, which is a measure of brain electrical activity, goes absolutely flat. It should be absolutely impossible to have a conscious experience, and yet these are this is a time that people very often report out of body experiences, observing their own resuscitation at a time when we know during cardiac arrest, measure and lack of blood flow to the brain, consciousness should be measurably impossible to happen.
+Oh, okay. Well, certainly, crystal clear consciousness occurs during near-death experiences. Now, Art, if you consider what happens during a cardiac arrest when the heart stops, of course, immediately when the heart stops beating, blood stops flowing to the brain. 10 to 20 seconds after the blood stops flowing to the brain, the electroencephalogram or EEG, which is a measure of brain electrical activity, goes absolutely flat. It should be absolutely impossible to have a conscious experience, and yet these are this is a time that people very often report out of body experiences, observing their own resuscitation at a time when we know during cardiac arrest, measure and lack of blood flow to the brain, consciousness should be measurably impossible to happen.
 
 [00:48:38] Art Bell:  
 Right.

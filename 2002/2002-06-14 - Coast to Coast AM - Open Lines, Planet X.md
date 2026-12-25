@@ -2391,7 +2391,7 @@ And just get rid of everything.
 Yeah. Well, I mean, some people believe that whether they believe the biblical one third, one third, one third, or they believe Planet X or whatever it is. Maybe it's metaphoric for Planet X, or Planet X is metaphoric for that who knows either way, a lot of people do believe as you do that nine out of ten gone. Hey, better world.
 
 [02:15:51] Caller 31:  
-I mean, I grew up as a Southern Baptist missionary kid, and I, after seeing my second UFO at the age of eleven, I felt no connection to the religion whatsoever.
+I mean, I grew up as a Southern Baptist missionary kid, and I, after seeing my second UFO at the age of 11, I felt no connection to the religion whatsoever.
 
 [02:16:01] Art Bell:  
 Really? Yep. A seeing UFOs destroyed your faith?

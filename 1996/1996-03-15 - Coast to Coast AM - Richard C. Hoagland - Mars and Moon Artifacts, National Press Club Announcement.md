@@ -1585,7 +1585,7 @@ I was thrown into the lion's den in the middle of these people at the most augus
 Yes, yes.
 
 [02:00:46] Richard C. Hoagland:  
-I've got some war stories. You know, they dragged me to Hurley's Bar. You know, which is the watering hole of New York City. I know whereof I speak when I say that at the age of twenty-three, what appalled me, horrified me, simultaneous with being entranced at being in this heady, stratospheric environment of working with the Mister Cronkite and CBS News, and you know, being in on all that we were doing. What appalled me was the attitude of those producers and reporters and others, except for Walter. Walter was the exception. I gotta say that absolutely emphatically, because all the people around Walter thought the space program was the biggest waste of time that had ever been invented. It was irrelevant to the human condition.
+I've got some war stories. You know, they dragged me to Hurley's Bar. You know, which is the watering hole of New York City. I know whereof I speak when I say that at the age of 23, what appalled me, horrified me, simultaneous with being entranced at being in this heady, stratospheric environment of working with the Mister Cronkite and CBS News, and you know, being in on all that we were doing. What appalled me was the attitude of those producers and reporters and others, except for Walter. Walter was the exception. I gotta say that absolutely emphatically, because all the people around Walter thought the space program was the biggest waste of time that had ever been invented. It was irrelevant to the human condition.
 
 [02:01:39] Art Bell:  
 Well, I think a lot of the media still believes that

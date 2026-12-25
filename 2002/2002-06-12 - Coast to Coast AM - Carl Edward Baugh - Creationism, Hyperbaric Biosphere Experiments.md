@@ -946,7 +946,7 @@ Now that demonstrates the genetic potential. Max Palmer was a friend of mine.
 That's a big girl.
 
 [01:22:24] Carl Edward Baugh:  
-Until he died, yes, big girl, and she had not even reached her growth spurt yet at age thirteen. You know?
+Until he died, yes, big girl, and she had not even reached her growth spurt yet at age 13. You know?
 
 [01:22:29] Art Bell:  
 Wow.

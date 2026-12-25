@@ -2021,7 +2021,7 @@ It's a pleasure to speak with you, Art.
 Thank you.
 
 [02:08:57] Caller 10 (Rod):  
-Sir Charles. My question: Rod, calling from Canada. My father has Alzheimer's at the age of sixty. What application does nanotechnology have or will have with regeneration of cells for Alzheimer's or Parkinson's patients?
+Sir Charles. My question: Rod, calling from Canada. My father has Alzheimer's at the age of 60. What application does nanotechnology have or will have with regeneration of cells for Alzheimer's or Parkinson's patients?
 
 [02:09:19] Charles Shults III:  
 In the short term, it appears that they can culture neurons and inject them in the brain, and they have the ability to replace damaged neurons. They're studying the ability of neural tissue to target the area it's supposed to be in. Technically, they've made a great deal of advances in it, and they hope to have a sort of a vaccine that can inject neurons into your brain and replace damaged cells or tissues in the near future, like within a couple of years. I don't know where the clinical trials stand right now, but they may be able to take a sample of your own tissue, grow neurons, and then inject them into your own brain and do the repairs that way.

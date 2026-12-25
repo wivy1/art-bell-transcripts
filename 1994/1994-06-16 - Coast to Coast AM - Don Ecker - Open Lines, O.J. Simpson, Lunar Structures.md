@@ -2095,7 +2095,7 @@ Well, you see how they do every everything else that comes out in the news. They
 Ah, yeah, but this one's going to make the Menendez case.
 
 [01:49:16] Caller 24 (Marilyn):  
-Well, I feel really bad. I honestly do because he is a hero, and I have a boy that's twenty years old now, and you know this affects them. You know, they use it today when you see your heroes come down. That's pretty bad.
+Well, I feel really bad. I honestly do because he is a hero, and I have a boy that's 20 years old now, and you know this affects them. You know, they use it today when you see your heroes come down. That's pretty bad.
 
 [01:49:31] Art Bell:  
 That's pretty bad. I agree, ma'am. I've got to go. I appreciate the call. I really do. This is going to be a gigantic story. Oh God, it's a giant story. As you look at them and judge them, for example, as she just suggested, even against the Menendez case, or almost any other case I can think of recently, this is going to be a monster, a monster, and you can only imagine what a trial will be like. Oh, brother. So it's a gigantic story, and I don't even know if the debate is proper. In other words, should it be told the way it is? Oh, I suppose you could complain about some of the police leaks, but it's inevitable. The country wants to know. He's a public figure. Wildcard line, you're on the air.

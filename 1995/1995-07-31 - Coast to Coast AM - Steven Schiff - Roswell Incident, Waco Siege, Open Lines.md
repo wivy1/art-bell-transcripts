@@ -927,7 +927,7 @@ I- to answer your specific question, the the GAO was unable to find any other re
 Seems to me there's some things we're never going to know about. I said the other day on the air if somebody today came up with a film showing a rifleman on the grassy knoll taking his shot at Kennedy, it would be just one more piece of evidence for people to doubt. It's like the Roswell film. Nearly anything can be done faked. It can turn up to be a fraud, and after a while, like with the Kennedy conspiracy, there becomes so much that if the absolute truth were presented by somebody such as yourself who stood up on the congressional floor, it would be just one more theory.
 
 [01:15:26] Steven Schiff:  
-Well, the Roswell incident now is getting near fifty years old, and it's hard to believe that this will be resolved to everyone's satisfaction. The GAO report shows what what they could come up with, which you've described accurately. It's one more piece of information that still leaves people, I think, pretty much believing what they believed before.
+Well, the Roswell incident now is getting near 50 years old, and it's hard to believe that this will be resolved to everyone's satisfaction. The GAO report shows what what they could come up with, which you've described accurately. It's one more piece of information that still leaves people, I think, pretty much believing what they believed before.
 
 [01:15:45] Art Bell:  
 Exactly. East of the Rockies, You're on the air with Congressman Steve Schiff from New Mexico. Hi.

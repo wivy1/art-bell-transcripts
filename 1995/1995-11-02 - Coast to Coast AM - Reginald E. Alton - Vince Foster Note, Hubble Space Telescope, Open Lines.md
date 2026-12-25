@@ -2905,7 +2905,7 @@ Well, did you, did you read the article that came out last week about the juror,
 No.
 
 [03:07:35] Caller 32:  
-Same as Hoppy Heidelberg, fifty-five years old. Yeah. He was one of the grand jurors, and he was thrown off because he said that there's a lot of evidence that's being covered up by the government of a grand conspiracy of many more people than the two that they've arrested.
+Same as Hoppy Heidelberg, 55 years old. Yeah. He was one of the grand jurors, and he was thrown off because he said that there's a lot of evidence that's being covered up by the government of a grand conspiracy of many more people than the two that they've arrested.
 
 [03:07:51] Art Bell:  
 Well, I would say that grand juror might have been out of line. Without... I

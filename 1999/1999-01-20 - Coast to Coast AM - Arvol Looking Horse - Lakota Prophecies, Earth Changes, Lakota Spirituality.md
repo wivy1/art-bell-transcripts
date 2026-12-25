@@ -85,7 +85,7 @@ The way we believe is like up there in the sky. There's a it's called the Milky 
 What are the four stages of our life?
 
 [00:13:18] Arvol Looking Horse:  
-Our stories and ceremonies goes way back into the first creation. So there's a lot of stories that from the first creation to then so the four stages of our life is that the becoming a spirit that comes upon Mother Earth and then the spirit the family that the father and mother or a man and a woman would pray for the spirit to come and then so the spirit would a child would come and then the first stage is wakanyeja. Wakanyeja is a sacred being, and the second stage is become a young man or young woman, and there's a ceremony that is done at the age of twelve where you become a young man or young woman, and the third one is sacrificing yourself to the tree of life, which is the sun dance, and because we honor this cycle of life, and we are part of the cycle of life, and we are part of a spirit of our relatives, so and there's- Before we pray or after we pray, we say, "Mitakuye Oyasin." That means all of our relatives. So that's the way we believe this cycle of life, and we are part of Mother Nature.
+Our stories and ceremonies goes way back into the first creation. So there's a lot of stories that from the first creation to then so the four stages of our life is that the becoming a spirit that comes upon Mother Earth and then the spirit the family that the father and mother or a man and a woman would pray for the spirit to come and then so the spirit would a child would come and then the first stage is wakanyeja. Wakanyeja is a sacred being, and the second stage is become a young man or young woman, and there's a ceremony that is done at the age of 12 where you become a young man or young woman, and the third one is sacrificing yourself to the tree of life, which is the sun dance, and because we honor this cycle of life, and we are part of the cycle of life, and we are part of a spirit of our relatives, so and there's- Before we pray or after we pray, we say, "Mitakuye Oyasin." That means all of our relatives. So that's the way we believe this cycle of life, and we are part of Mother Nature.
 
 [00:15:16] Art Bell:  
 So then, the fourth cycle is?
@@ -340,7 +340,7 @@ All right, Chief, hold on. Chief Arvol Looking Horse is my guest. What you're li
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:41:45] Art Bell:  
-Well, good morning. It is a distinct honor to have with us Chief Arvol Looking Horse, who is the spiritual leader of the Lakota, Dakota, and Nakota nations. Became so at the age of twelve, and we're talking really about our world, and we'll be right back. Chief Arvol Looking Horse, Chief, welcome back.
+Well, good morning. It is a distinct honor to have with us Chief Arvol Looking Horse, who is the spiritual leader of the Lakota, Dakota, and Nakota nations. Became so at the age of 12, and we're talking really about our world, and we'll be right back. Chief Arvol Looking Horse, Chief, welcome back.
 
 [00:42:10] Arvol Looking Horse:  
 Aho.

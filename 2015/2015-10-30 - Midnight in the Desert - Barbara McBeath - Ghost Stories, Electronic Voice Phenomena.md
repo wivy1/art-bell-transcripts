@@ -377,7 +377,7 @@ Good evening, Art. It's Ed from New Jersey. How you doing?
 Hi, Ed. New Jersey, back to the East Coast again. All right.
 
 [00:32:56] Caller 2 (Ed):  
-Good to be talking to you again, sir. Okay. Well, my story takes place in the mid-'80s. I was about ten years old. I was at a buddy's house after school. His father was doing some yard work, and digging pretty deep for what he was doing. And he came across something. Didn't know what it was. Ended up being a coffin.
+Good to be talking to you again, sir. Okay. Well, my story takes place in the mid-'80s. I was about 10 years old. I was at a buddy's house after school. His father was doing some yard work, and digging pretty deep for what he was doing. And he came across something. Didn't know what it was. Ended up being a coffin.
 
 [00:33:16] Art Bell:  
 A what?

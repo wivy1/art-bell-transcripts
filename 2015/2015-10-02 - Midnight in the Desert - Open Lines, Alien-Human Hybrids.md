@@ -825,7 +825,7 @@ Sitting on the window near the wing, and I decided I was going to try and do an 
 And you wanted the sign while you were in the middle of a of probably at 30,000 feet.
 
 [00:48:50] Caller 11 (Mark):  
-Yes, and we were just about to go over the Pyrenees, and I concentrated for about fifteen to twenty minutes, and I was sitting next to the left wing, and about 20 minutes after I was really seriously concentrating on this,
+Yes, and we were just about to go over the Pyrenees, and I concentrated for about 15 to 20 minutes, and I was sitting next to the left wing, and about 20 minutes after I was really seriously concentrating on this,
 
 [00:49:04] Art Bell:  
 Yes,

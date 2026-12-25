@@ -579,7 +579,7 @@ Hi, honey. This is certainly a happy and auspicious occasion. Your fiftieth birt
 My mom.
 
 [00:48:10] Jane Bell (recording):  
-I find it almost impossible to believe that you're fifty years old today.
+I find it almost impossible to believe that you're 50 years old today.
 
 [00:48:14] Art Bell:  
 Me too.
@@ -1494,7 +1494,7 @@ Art, you are the greatest. You have reached me in a place where others have fail
 Art, you're the best man. Happy birthday from David Masters.
 
 [01:34:15] Roger Fredinburg (recording):  
-Ah, yes, Art Bell. Happy birthday, fifty years old. Art, you're fifty years old. I even talked to Ramona, and guess what? She told me you're not as good as you once were, but you're as good once as you ever were. The regular guy says, "Happy birthday."
+Ah, yes, Art Bell. Happy birthday, 50 years old. Art, you're fifty years old. I even talked to Ramona, and guess what? She told me you're not as good as you once were, but you're as good once as you ever were. The regular guy says, "Happy birthday."
 
 [01:34:27] Stephanie Smith (recording):  
 Hey, Art, fifty, sexy. Isn't that what they call an oxymoron? Well, I guess when I'm fifty, I'll look at it differently too. Happy birthday, Art. Stephanie Smith.

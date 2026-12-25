@@ -1544,7 +1544,7 @@ Did a hypnotic induction on a group of people he was teaching. He was in a unive
 All right, what about the way he said he brought it on? I thought that very interesting. I've never heard anybody say before that they began all this by, in effect, giving themselves up not to God or to good, but to evil of all things. Now, I've never considered that as a path, but could it as easily be? It is a surrendering of the ego every bit as much, is it not?
 
 [02:29:28] J. Timothy Green:  
-Yeah, quite frankly, I've never looked into that. I have one story that's quite is somewhat similar to that. Man, I interviewed a lady years ago who, at age ten, her mother had died, her father had remarried. There were a number of stepchildren. She was very very upset by this whole thing. Her mother was apparently emotionally unstable, and she thought that her stepmother was going to kill her father, and so she decided to kill her stepmother.
+Yeah, quite frankly, I've never looked into that. I have one story that's quite is somewhat similar to that. Man, I interviewed a lady years ago who, at age 10, her mother had died, her father had remarried. There were a number of stepchildren. She was very very upset by this whole thing. Her mother was apparently emotionally unstable, and she thought that her stepmother was going to kill her father, and so she decided to kill her stepmother.
 
 [02:29:57] Art Bell:  
 Wow!

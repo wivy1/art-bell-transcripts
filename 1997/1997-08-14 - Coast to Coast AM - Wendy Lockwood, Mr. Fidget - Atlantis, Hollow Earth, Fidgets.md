@@ -2850,7 +2850,7 @@ Oh, I tell you what. Ah, that almost describes my husband's life.
 Ah, great minds think alike.
 
 [02:30:17] Caller 18 (Marcia):  
-I'm just the opposite. I lived in the same house from the time I was born until I got married the first time at the age of twenty three.
+I'm just the opposite. I lived in the same house from the time I was born until I got married the first time at the age of 23.
 
 [02:30:24] Mr. Fidget:  
 Well, you know what? I bet the two of us could learn something from each other because you have the consistency that I need in order to be able to want to show up in this world on a daily basis, and I may have the diversity that you need in order to be able to look at things from not always the same way.

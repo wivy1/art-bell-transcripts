@@ -404,7 +404,7 @@ Well, it seemed like it to me. It seemed like there were it was a little communi
 It may well be that heaven for all of us is a very different place. It would almost have to be.
 
 [00:51:47] Brad Steiger:  
-We may take our own conceptions and desires. But I regained consciousness. Then I was in a Roman Catholic hospital, and I remember the child in the room with me was sensed that I had been there. And they asked me, at eleven years old, with my head completely covered with bandages and just a little piece for me to speak, to tell those parents where their little girl was going, and that it was a beautiful place. Yes, I began my ministry in that hospital room at age eleven, comforting the parents as they sat by the bedside of their dying daughter. This they seemed very conversant, and I hadn't said that much. They just seemed to sense that I had been there and back.
+We may take our own conceptions and desires. But I regained consciousness. Then I was in a Roman Catholic hospital, and I remember the child in the room with me was sensed that I had been there. And they asked me, at eleven years old, with my head completely covered with bandages and just a little piece for me to speak, to tell those parents where their little girl was going, and that it was a beautiful place. Yes, I began my ministry in that hospital room at age 11, comforting the parents as they sat by the bedside of their dying daughter. This they seemed very conversant, and I hadn't said that much. They just seemed to sense that I had been there and back.
 
 [00:52:44] Art Bell:  
 Wow. What I mean is, the nuns obviously deal with this kind of thing pretty basic, so they must have known that you knew.

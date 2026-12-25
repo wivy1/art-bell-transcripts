@@ -156,7 +156,7 @@ Of course, we couldn't do this when we started this project back in 1998, becaus
 Wow.
 
 [00:19:28] Dean Radin:  
-And we'd also decided that it would be nice to put these devices all around the world, but we're pumping out so much data that it would be difficult to actually support it by the internet. So we said we need to go to an event where there's tens of thousands of people, pretty isolated from the rest of the world, where there are at least one moment of twenty or thirty minutes where everybody is all engaged in the same thing. And it became obvious to us what that was going to be. It was the Burning Man festival.
+And we'd also decided that it would be nice to put these devices all around the world, but we're pumping out so much data that it would be difficult to actually support it by the internet. So we said we need to go to an event where there's tens of thousands of people, pretty isolated from the rest of the world, where there are at least one moment of 20 or 30 minutes where everybody is all engaged in the same thing. And it became obvious to us what that was going to be. It was the Burning Man festival.
 
 [00:20:01] Art Bell:  
 The Burning Man.

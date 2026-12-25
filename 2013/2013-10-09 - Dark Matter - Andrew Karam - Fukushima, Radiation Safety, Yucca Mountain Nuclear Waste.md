@@ -1301,7 +1301,7 @@ Okay, then I would say Florida would be good.
 Oh really?
 
 [01:53:03] Andrew Karam:  
-Well, actually, it's not quite that dire. I used to live less than five miles away from a nuclear power plant when I lived in upstate New York, and the biggest impact was that we got free calendars with really good photography every year, and plus when they tested the sirens, it was kind of annoying.
+Well, actually, it's not quite that dire. I used to live less than 5 miles away from a nuclear power plant when I lived in upstate New York, and the biggest impact was that we got free calendars with really good photography every year, and plus when they tested the sirens, it was kind of annoying.
 
 But to be a little bit more serious or less flippant, is that up to several miles away, you can have dangerously high levels of radiation for a short period of time, and by short I mean maybe for days to weeks. But that depends on first of all how much of the radioactivity is released, and second how steady the winds are, and well and also how much it gets out into the environment. So under the worst case, you can have dangerously high levels of radiation up to several miles away, and like I said, that can last for days or weeks, and it would be a longer period of time. You know, as we're seeing with Fukushima and as we've seen with Chernobyl, before the dose rates and the radioactivity would naturally decay to the point where you'd be allowed to go back into the area.
 

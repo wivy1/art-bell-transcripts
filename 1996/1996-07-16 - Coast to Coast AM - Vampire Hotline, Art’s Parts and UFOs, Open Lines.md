@@ -1789,7 +1789,37 @@ What is it?
 The chupacabra.
 
 [01:55:18] Art Bell:  
-I well, obviously, we all were thinking that two marks on the dogs on the dog, right? Yes. What he said. So it could have been. Boy, I wonder if the chupa's in Nashville. It could be. moving further north and east. And east, yeah. We will stand by for more reports from Nashville, but it doesn't sound good. Yeah. Alrighty. All right. You take care. Thank you. Yeah. Pretty weird. There is a story about a man again whose porch was scratched or damaged in some manner. His dog was bitten. He saw an alien. He saw some kind of craft. He's willing to take a lie detector test, and this apparently is in the Nashville press. And the first I heard of it was a fax I got, and then several successive calls confirming the story. Very odd. Wildcard line, you're on the air. Hello. Hello. Hello. Yes, it is. Turn your radio off, please.
+I well, obviously, we all were thinking that. Two marks on the dogs, on the dog, right?
+
+[01:55:24] Caller 22 (Mike):  
+Yes.
+
+[01:55:25] Art Bell:  
+That's what he said. So it could have been. Boy, I wonder if the chupa's in Nashville.
+
+[01:55:29] Caller 22 (Mike):  
+It could be. It's moving further north.
+
+[01:55:32] Art Bell:  
+Mm-hmm. And east?
+
+[01:55:34] Caller 22 (Mike):  
+And east, yes.
+
+[01:55:38] Art Bell:  
+We will stand by for more reports from Nashville, but it doesn't sound good.
+
+[01:55:43] Caller 22 (Mike):  
+Yeah. Alrighty.
+
+[01:55:44] Art Bell:  
+All right.
+
+[01:55:45] Caller 22 (Mike):  
+You take care.
+
+[01:55:45] Art Bell:  
+Thank you. Yeah. Pretty weird. There is a story about a man again whose porch was scratched or damaged in some manner. His dog was bitten. He saw an alien. He saw some kind of craft. He's willing to take a lie detector test, and this apparently is in the Nashville press. And the first I heard of it was a fax I got, and then several successive calls confirming the story. Very odd. Wildcard line, you're on the air. Hello. Hello. Hello. Yes, it is. Turn your radio off, please.
 
 [01:56:24] Caller 23:  
 Okay, sure. You know this immortality thing. I wrote you a letter or sent you a fax. You were asking about time travel and immortality.

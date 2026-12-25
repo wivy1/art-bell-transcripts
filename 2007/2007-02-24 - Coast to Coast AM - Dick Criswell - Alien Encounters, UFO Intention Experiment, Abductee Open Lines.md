@@ -614,7 +614,7 @@ Art, I'm 100% sure that this happened to me.
 Okay. Was there any overriding important message or thing they told you that we should know?
 
 [00:52:38] Dick Criswell:  
-One of the things that they told me that has bothered me clear to this day was the fact that we would be going through some troubling times, and they said that I would understand it fully when I become at the age of fifty. Well, that's come and went, so you know, I don't know what to make of that, other than the fact that I think that it might have been this Earth coming changes that I know about.
+One of the things that they told me that has bothered me clear to this day was the fact that we would be going through some troubling times, and they said that I would understand it fully when I become at the age of 50. Well, that's come and went, so you know, I don't know what to make of that, other than the fact that I think that it might have been this Earth coming changes that I know about.
 
 [00:53:13] Art Bell:  
 Coming Earth changes of what kind?

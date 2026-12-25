@@ -1052,7 +1052,7 @@ No.
 Okay.
 
 [01:35:37] William R. Forstchen:  
-But let's take a city like Phoenix or Las Vegas. Where does it get its water? Those cities become uninhabitable within a matter of hours. So you have, first of all, a breakdown of water supply across almost the entire nation. Item two: food. Average community only has on hand enough food for about twenty to twenty-five days. That counts what you have in your fridge to what's being backed up to the rear of your supermarket during the night. Item three: command and control, safety. Your public safety system is going to collapse instantly, and what we've witnessed in the last year or two, say in Ferguson or Baltimore, well, forget the reasons behind those. It's just simply the bad guys and the nut jobs like the one you have in your community at this very moment.
+But let's take a city like Phoenix or Las Vegas. Where does it get its water? Those cities become uninhabitable within a matter of hours. So you have, first of all, a breakdown of water supply across almost the entire nation. Item two: food. Average community only has on hand enough food for about 20 to 25 days. That counts what you have in your fridge to what's being backed up to the rear of your supermarket during the night. Item three: command and control, safety. Your public safety system is going to collapse instantly, and what we've witnessed in the last year or two, say in Ferguson or Baltimore, well, forget the reasons behind those. It's just simply the bad guys and the nut jobs like the one you have in your community at this very moment.
 
 [01:36:29] Art Bell:  
 Yes,
@@ -1559,7 +1559,7 @@ Yeah, that's right. So, yeah, a detonation, and you've got a big brick on your h
 And another key thing to remember with solar flares, we would have eight to twenty-four hours warning that it's coming because it travels slower than the speed of light.
 
 [02:11:05] Art Bell:  
-Actually, I had heard twenty-four to thirty-six hours for the heavier particles. Would that be about right?
+Actually, I had heard 24 to 36 hours for the heavier particles. Would that be about right?
 
 [02:11:11] William R. Forstchen:  
 Yes, sir. So there would be warning, and that's a major question. We have not really sat down and at least tabled how to shut the power grid down and how to get a civilian population ready for such an event.

@@ -2638,7 +2638,7 @@ I find it. I find his power comes from a great and powerful source.
 How long have you been aware of what and who you are?
 
 [02:03:53] Caller 34 (Nick):  
-Since the age of twelve.
+Since the age of 12.
 
 [02:03:55] Art Bell:  
 And your age now?

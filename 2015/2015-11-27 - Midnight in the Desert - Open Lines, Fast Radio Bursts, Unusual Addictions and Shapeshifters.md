@@ -2744,7 +2744,7 @@ So when I was a child, I was fishing with my dad, and he was doing a project for
 Okay, real quick because we have to go to.
 
 [02:11:05] Caller 31 (Doctor Strange):  
-Okay. Anyways, we saw this thing, and it looked like it was spiraling. Like I thought it was dolphins jumping, but I was eleven years old.
+Okay. Anyways, we saw this thing, and it looked like it was spiraling. Like I thought it was dolphins jumping, but I was 11 years old.
 
 [02:11:13] Art Bell:  
 Sure.

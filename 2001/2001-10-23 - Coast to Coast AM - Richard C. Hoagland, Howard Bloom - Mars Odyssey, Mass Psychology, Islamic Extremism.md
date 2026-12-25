@@ -1070,7 +1070,7 @@ Seventy virgins on the spot.
 Now this is the first time I've had any understanding at all for their attitude.
 
 [01:43:23] Howard Bloom:  
-Well, you know that in these strict fundamentalist Islamic societies, men are segregated from women, and you know what happens to young men at the age of thirteen when their hormones kick in? Yes, they become horny as all hell, and it's one of the greatest-it's one of the greatest tortures men ever go through.
+Well, you know that in these strict fundamentalist Islamic societies, men are segregated from women, and you know what happens to young men at the age of 13 when their hormones kick in? Yes, they become horny as all hell, and it's one of the greatest-it's one of the greatest tortures men ever go through.
 
 [01:43:38] Art Bell:  
 Oh yeah.

@@ -747,7 +747,7 @@ All right, back to Greg Long. Greg, are you there?
 Yes, I'm still here.
 
 [01:25:17] Art Bell:  
-“Art, I grew up in Yakima. My dad, who was fifty six years old when I was born, mentioned seeing these balls of light several times while hunting the lower valley well before I was born in 1949, he thought little of them. He simply referred to them as lightning balls, no big deal deal to him or his hunting buddies.”
+“Art, I grew up in Yakima. My dad, who was 56 years old when I was born, mentioned seeing these balls of light several times while hunting the lower valley well before I was born in 1949, he thought little of them. He simply referred to them as lightning balls, no big deal deal to him or his hunting buddies.”
 
 So apparently a lot of people have seen these, but lightning balls again that requires lightning, doesn't it?
 

@@ -546,7 +546,7 @@ But at least between the two of us and the other 6 billion people on this planet
 Well, there's a theory out there that universes, you know, and civilizations get going and they come and go -
 
 [00:43:55] Howard Bloom:  
-And they collapse. And I came up with one of those theories. You know, I got into science at the age of ten. By the time I was sixteen, and working in a cancer research lab, I spent a whole summer coming up with a theory of the universe. And that theory of the universe - I know this sounds nuts - that theory of the universe has played out. It predicted that at a certain point, we would go over a kind of a hump, and the universe would begin to accelerate away from itself.
+And they collapse. And I came up with one of those theories. You know, I got into science at the age of 10. By the time I was sixteen, and working in a cancer research lab, I spent a whole summer coming up with a theory of the universe. And that theory of the universe - I know this sounds nuts - that theory of the universe has played out. It predicted that at a certain point, we would go over a kind of a hump, and the universe would begin to accelerate away from itself.
 
 [00:44:19] Art Bell:  
 Yes.

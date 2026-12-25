@@ -676,7 +676,7 @@ On on one side,
 On and but if we destroy this, if we if we don't make it past this critical juncture, that's it. No one will ever know this ever happened. At least we won't be able to prove that anyone knew. And then you know you get into the idea that if our music is traveling through the spheres and through the cosmos, you know does somebody hear it out there somewhere and think, wow, that you know I want to go find out where this music is coming from.
 
 [01:35:38] Art Bell:  
-Well, while you're on the subject of music, an icon, James Brown - breaking news - has just passed away at age seventy-three.
+Well, while you're on the subject of music, an icon, James Brown - breaking news - has just passed away at age 73.
 
 [01:35:45] David B. Sereda:  
 Oh my god!
@@ -736,7 +736,7 @@ Coming up. All right.
 Sure.
 
 [01:40:14] Art Bell:  
-So that's exactly what we're going to do. I'm sure many of you have questions. We've covered an awful lot of territory. We'll come back with the phone numbers, giving you an opportunity to ask David Sereda any question you would like. He's been looking into this UFO phenomena for a long time. What do you guys think? You think we're a pearl in otherwise a giant empty desert? Do you think this is a prized place or just a big accident? I'm Art Bell. Well, this part of the ride for James Brown, sadly, has ended. At the beginning of the program, I told you, quoting from the Associated Press, "James Brown was hospitalized with pneumonia on Sunday, but he hopes to be able to perform again next weekend, according to his agent. Brown, 73, admitted to Emory Crawford Long Hospital, said his agent, Frank Copsidas of Intrigue Music." Now, that was at the beginning of the program, and now just a few moments ago, sadly reporting to you that James Brown died. He's dead at the age of seventy-three. So, an American music icon is gone, and this part of the ride for James, take care, buddy, is gone. Somebody, David, calling himself Hawk from St. Louis, not the guts to use his own name, says, "Art, your guest is full of, well, you know, tell him to go back to the Stone Age with Mother Gore." You want to respond to that kind of thing?
+So that's exactly what we're going to do. I'm sure many of you have questions. We've covered an awful lot of territory. We'll come back with the phone numbers, giving you an opportunity to ask David Sereda any question you would like. He's been looking into this UFO phenomena for a long time. What do you guys think? You think we're a pearl in otherwise a giant empty desert? Do you think this is a prized place or just a big accident? I'm Art Bell. Well, this part of the ride for James Brown, sadly, has ended. At the beginning of the program, I told you, quoting from the Associated Press, "James Brown was hospitalized with pneumonia on Sunday, but he hopes to be able to perform again next weekend, according to his agent. Brown, 73, admitted to Emory Crawford Long Hospital, said his agent, Frank Copsidas of Intrigue Music." Now, that was at the beginning of the program, and now just a few moments ago, sadly reporting to you that James Brown died. He's dead at the age of 73. So, an American music icon is gone, and this part of the ride for James, take care, buddy, is gone. Somebody, David, calling himself Hawk from St. Louis, not the guts to use his own name, says, "Art, your guest is full of, well, you know, tell him to go back to the Stone Age with Mother Gore." You want to respond to that kind of thing?
 
 [01:42:01] David B. Sereda:  
 Me, he's talking about Al Gore.

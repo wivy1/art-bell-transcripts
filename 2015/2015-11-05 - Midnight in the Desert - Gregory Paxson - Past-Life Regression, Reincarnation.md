@@ -2110,7 +2110,7 @@ That's a conversation for another time. I think.
 Surely, every now and then you'd run into a new soul. I mean, you know, a first incarnation. Maybe not frequently, but I bet it would eventually happen.
 
 [02:08:36] Gregory Paxson:  
-The only one I remember is an extraterrestrial guy who flew his ship into the Earth. It made a corkscrew motion, and he next described being born into a physical body, and that was his last lifetime. And in his current life, at the age of thirty-one, he was the tech vice president of a major corporation in Chicago that would be familiar to anyone.
+The only one I remember is an extraterrestrial guy who flew his ship into the Earth. It made a corkscrew motion, and he next described being born into a physical body, and that was his last lifetime. And in his current life, at the age of 31, he was the tech vice president of a major corporation in Chicago that would be familiar to anyone.
 
 [02:09:03] Art Bell:  
 Cool.

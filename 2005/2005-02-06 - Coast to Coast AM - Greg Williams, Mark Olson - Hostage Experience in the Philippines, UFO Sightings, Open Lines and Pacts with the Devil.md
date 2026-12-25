@@ -2865,7 +2865,7 @@ The first time that they came out, I was under the age of twelve.
 Under the age of twelve-that's a little early. Maybe even not legally old enough to.
 
 [02:52:15] Caller 19:  
-Not man's law, sir. God's law. At the age of twelve, the agreements that you make between God and or the devil gives you a trend.
+Not man's law, sir. God's law. At the age of 12, the agreements that you make between God and or the devil gives you a trend.
 
 [02:52:23] Art Bell:  
 Oh, is that really the age of consent? As far as God and the devil are concerned, twelve years old, and boom-you can make a deal.

@@ -2581,7 +2581,19 @@ Oh, there's absolutely thank you. There's no question about it. And I, I was don
 Who writes this stuff?
 
 [02:52:53] Art Bell:  
-First time caller line, you're on the air. Hi. Hello. Hello. Yes, it is.
+First time caller line, you're on the air. Hi. Hello.
+
+[02:52:56] Caller 32 (Geneva):  
+Hi.
+
+[02:52:57] Art Bell:  
+Hello.
+
+[02:52:57] Caller 32 (Geneva):  
+Art Bell?
+
+[02:52:58] Art Bell:  
+Yes, it is.
 
 [02:52:59] Caller 32 (Geneva):  
 Hi, this is Geneva, and I'm from Medford, Oregon.

@@ -587,7 +587,7 @@ Just, just follow me for this train of thought for a second.
 Yes.
 
 [00:50:49] Ronald Klatz:  
-If you can accept the the the popularly held notion in this fossil record that that man in one form or another has been around for 3.2 million years, well, for 3.1 million of those years, life expectancy for mankind was only about twenty years of age. Our, you know, our cousins the Neanderthals and Neanderthals and caveman and early man rarely lived beyond the age of twenty-five or twenty-six. As a matter of fact, the oldest bones that have been excavated from Neanderthal graveyards were was a woman at age forty-six.
+If you can accept the the the popularly held notion in this fossil record that that man in one form or another has been around for 3.2 million years, well, for 3.1 million of those years, life expectancy for mankind was only about twenty years of age. Our, you know, our cousins the Neanderthals and Neanderthals and caveman and early man rarely lived beyond the age of twenty-five or twenty-six. As a matter of fact, the oldest bones that have been excavated from Neanderthal graveyards were was a woman at age 46.
 
 [00:51:25] Art Bell:  
 Okay, but they were exposed to the elements. They oh, they killed each other. They. I mean, there's a million reasons why they died early.
@@ -998,7 +998,7 @@ True.
 Because most people end up at what 65 years of age with nothing but.
 
 [01:26:44] Ronald Klatz:  
-Right. I mean, that's the reality. Versus, I I understand that, Art, but I'm just saying that it doesn't have to be the reality any more than the population explosion has to be the reality. These are social and political issues. We have the technology to stop the population explosion today. If the governments of this world and the political powers of this world were to desire it, with proper education, with people having a long-term plan, you know, when I was growing up, I'm sure as when you were growing up, you know, people were old by age thirty, and there was a common saying, "Don't trust anyone over thirty." This was during the time of Vietnam.
+Right. I mean, that's the reality. Versus, I I understand that, Art, but I'm just saying that it doesn't have to be the reality any more than the population explosion has to be the reality. These are social and political issues. We have the technology to stop the population explosion today. If the governments of this world and the political powers of this world were to desire it, with proper education, with people having a long-term plan, you know, when I was growing up, I'm sure as when you were growing up, you know, people were old by age 30, and there was a common saying, "Don't trust anyone over thirty." This was during the time of Vietnam.
 
 [01:27:27] Art Bell:  
 I said it.

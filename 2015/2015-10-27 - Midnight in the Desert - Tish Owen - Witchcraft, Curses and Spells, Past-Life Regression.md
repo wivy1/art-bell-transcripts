@@ -1080,7 +1080,7 @@ And so I said to her because it's very helpful to see how you die, to help you p
 Oh, good lord!
 
 [01:05:19] Tish Owen:  
-And she said- she- so when she got done and I brought her out of trance. And she said she was in foster care, and she was ten years old before she was adopted. The family into which she was adopted, the grandfather was the man, and I get chills talking about it. Was the man that ran over her. And she said he made me everything I am. He taught me everything I know. He waited for me. And I mean, I was just blown. I'm right here. I got chills running up and down my arms right now. Just recanting that story.
+And she said- she- so when she got done and I brought her out of trance. And she said she was in foster care, and she was 10 years old before she was adopted. The family into which she was adopted, the grandfather was the man, and I get chills talking about it. Was the man that ran over her. And she said he made me everything I am. He taught me everything I know. He waited for me. And I mean, I was just blown. I'm right here. I got chills running up and down my arms right now. Just recanting that story.
 
 [01:05:57] Art Bell:  
 I can imagine. Yes, amazing. I really can imagine. All right, so big question for you. This is an area of intense interest to me. This regression into prior lives. So, is it possible that a person under hypnosis, under such conditions, especially seeking you out and wanting this, has a preconception of what their prior life was? And I guess I'm saying, is there any way for you to be sure that when they're under, they're telling you the truth?

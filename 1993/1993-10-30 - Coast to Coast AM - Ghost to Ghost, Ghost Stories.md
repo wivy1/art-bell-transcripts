@@ -1806,7 +1806,7 @@ Hello, you there?
 I'm here.
 
 [02:18:21] Caller 31:  
-I just wanted to say I had an incident happen about four years ago. I went to my mother's house, and my mother has her grandmother. At the time, was her mother was living with her, and she was approximately about ninety years old, and pretty well bedridden. I mean, she couldn't get out past the kitchen.
+I just wanted to say I had an incident happen about four years ago. I went to my mother's house, and my mother has her grandmother. At the time, was her mother was living with her, and she was approximately about 90 years old, and pretty well bedridden. I mean, she couldn't get out past the kitchen.
 
 [02:18:39] Art Bell:  
 Sure.

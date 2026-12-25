@@ -1244,7 +1244,7 @@ Wonderful gadgets. So we're forecasting continuously from the morning when the f
 How many times have you come close to dying?
 
 [01:22:30] Warren Faidley:  
-Well, my first storm chase, believe it or not, at age twelve, I got the wacky idea here in the desert to go out. As you know, there when it rains, being flat out here, the little washes, as we call them, fill up with water, and I got the bright idea to go out and have my first storm chase. Well, unfortunately, a part of the bank gave way, and I was swept down this flooded ravine. Went through the, you know, the near death experience and little movie. What movie there was at age twelve flashed before me.
+Well, my first storm chase, believe it or not, at age 12, I got the wacky idea here in the desert to go out. As you know, there when it rains, being flat out here, the little washes, as we call them, fill up with water, and I got the bright idea to go out and have my first storm chase. Well, unfortunately, a part of the bank gave way, and I was swept down this flooded ravine. Went through the, you know, the near death experience and little movie. What movie there was at age 12 flashed before me.
 
 [01:23:01] Art Bell:  
 Oh, really?

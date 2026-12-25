@@ -767,7 +767,7 @@ The one thing about my mother is she was incredibly intelligent. Was sharp as a 
 Right.
 
 [01:09:12] Kent Walker:  
-The only thing I ever heard to come close to explain her behavior is they showed me a bar graph, and one is your age chronologically, and one is your age emotionally, and hers kind of leveled off at the age of fifteen, but then her IQ and intelligent level is extremely high. So you took someone who's very beautiful, someone who was very intelligent, but emotionally not prepared to handle those deals. That's kind of the only explanation I could have. The sad part about it is I've not had any behavioral therapists tell me any reason for it, and I've come to the realization it's just what she is.
+The only thing I ever heard to come close to explain her behavior is they showed me a bar graph, and one is your age chronologically, and one is your age emotionally, and hers kind of leveled off at the age of 15, but then her IQ and intelligent level is extremely high. So you took someone who's very beautiful, someone who was very intelligent, but emotionally not prepared to handle those deals. That's kind of the only explanation I could have. The sad part about it is I've not had any behavioral therapists tell me any reason for it, and I've come to the realization it's just what she is.
 
 [01:09:50] Art Bell:  
 But a really good con person requires some training, and unless it's all OJT,

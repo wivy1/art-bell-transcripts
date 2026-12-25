@@ -1609,7 +1609,7 @@ Yes.
 Now I didn't think they let children in.
 
 [01:26:48] Caller 22 (Sasha):  
-Well, I was a remarkable child. I grew up under Tesla and Einstein. They both did their work on a southwestern ranch in the Southwest in the desert. I grew up watching them do. So my first priority was to become a scientist. At age ten, I had a revelation.
+Well, I was a remarkable child. I grew up under Tesla and Einstein. They both did their work on a southwestern ranch in the Southwest in the desert. I grew up watching them do. So my first priority was to become a scientist. At age 10, I had a revelation.
 
 [01:27:19] Art Bell:  
 How old are you now?

@@ -2606,13 +2606,25 @@ Really?
 Oh yes, $70,000. If you have your primary residence outside the United States and follow the guidelines as prescribed by the law, and there's some you've got to do, but they're not you know insurmountable.
 
 [02:19:35] Art Bell:  
-Yeah, but suppose you want to go to Belize and stay and not pay any taxes at all. Well, can you go do it? And you become a Belizean. Belizean.
+Yeah, but suppose you want to go to Belize and stay and not pay any taxes at all
+
+[02:19:39] Edmund Pankau:  
+Well,
+
+[02:19:39] Art Bell:  
+here?
+
+[02:19:39] Edmund Pankau:  
+then you go do it.
+
+[02:19:41] Art Bell:  
+And you become a Belizeani. Belizean.
 
 [02:19:43] Edmund Pankau:  
-Belizean. Yes. Belizean.
+A Belizean, yes.
 
 [02:19:44] Art Bell:  
-Yeah, I guess that would be.
+Belizean. Yeah, I guess that would be.
 
 [02:19:46] Edmund Pankau:  
 The Attorney General of Belize is a good friend of mine, and I promise you, he will welcome you with open arms.

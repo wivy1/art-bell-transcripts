@@ -488,7 +488,7 @@ It did freak me out, and I said, especially in three dimensions in a statue. He 
 That's incredible. What do you think that entity wanted? What do you think that its purpose was?
 
 [00:48:44] Brad Steiger:  
-Boy, I've had all kinds of theories presented to me, like checking up on certain little children that were growing. You know, I don't know. It would only be conjecture, but that and then my near death experience when I died at age eleven. You know, having those two experiences happen at age five and age eleven, you know, just again
+Boy, I've had all kinds of theories presented to me, like checking up on certain little children that were growing. You know, I don't know. It would only be conjecture, but that and then my near death experience when I died at age 11. You know, having those two experiences happen at age five and age eleven, you know, just again
 
 [00:49:11] Art Bell:  
 Set you on a course.
@@ -1426,7 +1426,7 @@ Well, we have just completed a book called "Touched by Heaven's Light,"
 Really,
 
 [02:09:31] Brad Steiger:  
-And it deals with these types of things we're talking about tonight. Well, of course, we're talking about, as we always do, a myriad of topics. But what we're talking about now, and I'm convinced that we create our own heaven. When I went to "quote unquote" heaven at age eleven, it was a heaven that I would love and expect to see. I think when Jesus says, "Lay up your treasures on earth," I think He's saying we're creating, we're gathering the materials and the substance for our afterlife, for the heaven that we will conceptualize.
+And it deals with these types of things we're talking about tonight. Well, of course, we're talking about, as we always do, a myriad of topics. But what we're talking about now, and I'm convinced that we create our own heaven. When I went to "quote unquote" heaven at age 11, it was a heaven that I would love and expect to see. I think when Jesus says, "Lay up your treasures on earth," I think He's saying we're creating, we're gathering the materials and the substance for our afterlife, for the heaven that we will conceptualize.
 
 [02:10:15] Art Bell:  
 Then there can be no single heaven, but many, many.

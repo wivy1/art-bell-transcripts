@@ -740,7 +740,7 @@ Certainly does, and so does Goldie Hawn and Cher.
 Really?
 
 [01:16:43] Ronald Klatz:  
-And you know, look at Mick Jagger, you know, running around on stage at age sixty.
+And you know, look at Mick Jagger, you know, running around on stage at age 60.
 
 [01:16:47] Art Bell:  
 It's true. It's true. I mean, it really is true that some of these people don't seem to age, or for certainly defy our traditional views of aging,

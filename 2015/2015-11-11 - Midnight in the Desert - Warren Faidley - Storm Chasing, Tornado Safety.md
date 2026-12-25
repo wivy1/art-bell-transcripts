@@ -857,7 +857,7 @@ No, I did not.
 Oh my, I'm sorry. You should join what we call the Time Travelers, which allows you to listen to past shows. I have this doctor, Doctor Jacobs, who believes that yes, abductions are real, and the purpose of them is to put what are called hybrids or hubrids on Earth half Human, and well, I don't know if it's half, but part alien, and that it's a virtual invasion of our planet, and he thinks that's going on.
 
 [01:44:25] Caller 7 (Joe):  
-Okay. Now, here's what makes this story extremely interesting. Here's how this whole thing would usually go down: it would be me, a little kid, waking up in the middle of the night, and there would usually be at least one being at the foot of my bed. And I don't know if this was telepathically because, you know, I mean, this is I'm fifty years old now, so this is when I was like four years old.
+Okay. Now, here's what makes this story extremely interesting. Here's how this whole thing would usually go down: it would be me, a little kid, waking up in the middle of the night, and there would usually be at least one being at the foot of my bed. And I don't know if this was telepathically because, you know, I mean, this is I'm 50 years old now, so this is when I was like four years old.
 
 [01:44:49] Art Bell:  
 I get it. Yes.

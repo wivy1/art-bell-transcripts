@@ -536,7 +536,7 @@ And no, he was like right out of FAO Schwarz when he walked. You thought he was 
 My daughter would say rainbows, but sure, go ahead.
 
 [00:37:51] Ronald Klatz:  
-Anyway, when I was involved from the very beginning in my medical practice, even though I did internal medicine, I did sports medicine, pain management, and rehabilitative medicine, and I had a large practice there in Wisconsin, and my practice was out of a farmhouse, a converted farmhouse, and my dog was right there in the front yard, and so all my patients got to see my dog, and you know they noticed that at you know at age you know at age eleven you know he was an Airedale, a big dog, and big dogs tend to get old around age ten, eleven, twelve. They don't last much longer than that, frankly.
+Anyway, when I was involved from the very beginning in my medical practice, even though I did internal medicine, I did sports medicine, pain management, and rehabilitative medicine, and I had a large practice there in Wisconsin, and my practice was out of a farmhouse, a converted farmhouse, and my dog was right there in the front yard, and so all my patients got to see my dog, and you know they noticed that at you know at age you know at age 11 you know he was an Airedale, a big dog, and big dogs tend to get old around age ten, eleven, twelve. They don't last much longer than that, frankly.
 
 [00:38:31] Art Bell:  
 Right.
