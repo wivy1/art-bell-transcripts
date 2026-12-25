@@ -173,7 +173,7 @@ Well, it's pretty sad. In fact, their most prominent one was the Parkfield exper
 I remember that. What a flop!
 
 [00:12:55] Jim Berkland:  
-Yeah, for a six magnitude or better to hit by the end of nineteen ninety-two, and it still has not happened. And that almost was the end of the USGS. They almost lost their funding a couple of years ago with this, what I call the contraction of America.
+Yeah, for a six magnitude or better to hit by the end of 1992, and it still has not happened. And that almost was the end of the USGS. They almost lost their funding a couple of years ago with this, what I call the contraction of America.
 
 [00:13:10] Art Bell:  
 Well, so you you either would go to the press, the press would more likely come to you,
@@ -736,7 +736,7 @@ A three and a half to six magnitude earthquake, and people, you don't necessaril
 So, and that could be our part of the Ring of Fire
 
 [00:47:32] Jim Berkland:  
-Too. Oh sure, oh absolutely. Just like in nineteen eighty nine, I said the same thing. 85% confident that we would have. Originally, I said a three and a half to six magnitude quake within one degree of San Jose, and then as we approached that critical period of October 14th through 21st, 1989, the highest tidal force in three years, strange things began to happen. We began to have a tremendous number of missing pets. The lost and found column about quadrupled in length, much as it would after the Fourth of July or after a very severe thunderstorm. Well, we didn't have the Fourth of July in October or a thunderstorm here, and so when I saw the missing cats go from an average of four or five to 27, and the dogs go from an average of 20 to 58, I knew something was up.
+Too. Oh sure, oh absolutely. Just like in 1989, I said the same thing. 85% confident that we would have. Originally, I said a three and a half to six magnitude quake within one degree of San Jose, and then as we approached that critical period of October 14th through 21st, 1989, the highest tidal force in three years, strange things began to happen. We began to have a tremendous number of missing pets. The lost and found column about quadrupled in length, much as it would after the Fourth of July or after a very severe thunderstorm. Well, we didn't have the Fourth of July in October or a thunderstorm here, and so when I saw the missing cats go from an average of four or five to 27, and the dogs go from an average of 20 to 58, I knew something was up.
 
 Well, we have that same situation developing now. The Los Angeles Times yesterday had 58 missing dogs, which is one of the highest totals they've ever had. And here in San Jose, the Mercury News had a total of 37 missing dogs, which is the highest since Groundhog Day back in February.
 
@@ -762,7 +762,7 @@ Yes, there is probably a 25% chance there because they don't have as many quakes
 It's just when they get them, it's not good.
 
 [00:51:05] Jim Berkland:  
-Well, the big one in 1812 was on the the day after the new moon, on December sixteenth of eighteen twelve, and that indicates the idea works there too because you don't need the ocean tides. The solid Earth moves up and down too under the gravitational stress of the sun and moon. Not the stars and planets. I don't use those at all because they have less than one thousandth the effect. Jupiter and Venus have about one thousandth the gravitational effect that the moon has.
+Well, the big one in 1812 was on the the day after the new moon, on December 16th of 1812, and that indicates the idea works there too because you don't need the ocean tides. The solid Earth moves up and down too under the gravitational stress of the sun and moon. Not the stars and planets. I don't use those at all because they have less than one thousandth the effect. Jupiter and Venus have about one thousandth the gravitational effect that the moon has.
 
 [00:51:37] Art Bell:  
 So then, what about these people that talk about when all the planets align? You know, that
@@ -774,7 +774,7 @@ Means nothing. Means nothing. The Jupiter effect is ineffectual, and it was show
 Yes,
 
 [00:51:54] Jim Berkland:  
-On Good Friday of nineteen sixty four, was on the day of the full moon, and it occurred when the Cook Inlet was extremely low tide. The tide varied thirty five feet, and it was at the time of day when it was extremely low, and that differential stress probably helped to trigger that quake. It would have happened anyway in a few days or weeks, but the actual extreme tides helped to pick that day. And on that day at Seward, I had a call from a lady who said, "Stick with what you're doing." I was in Seward, and there were no seagulls flying over the waterfront. They all disappeared, and there were rats and mice running around in the streets in the daytime.
+On Good Friday of 1964, was on the day of the full moon, and it occurred when the Cook Inlet was extremely low tide. The tide varied thirty five feet, and it was at the time of day when it was extremely low, and that differential stress probably helped to trigger that quake. It would have happened anyway in a few days or weeks, but the actual extreme tides helped to pick that day. And on that day at Seward, I had a call from a lady who said, "Stick with what you're doing." I was in Seward, and there were no seagulls flying over the waterfront. They all disappeared, and there were rats and mice running around in the streets in the daytime.
 
 [00:52:36] Art Bell:  
 All right, and before people think you've totally lost your mind, there is there's good science behind this. In other words, animals, as as do people, by the way, have a little area. Identify that for us again, if you would. Different animals and humans, I guess, of magnetic influence in their head.
@@ -867,7 +867,7 @@ It's also never to expect any quake of greater than five magnitude. And then aft
 So where I am, what what should I, what could I expect? Am I in a relatively safe place, or
 
 [00:59:59] Jim Berkland:  
-Well, if you get close to bedrock, that's usually a better situation. Certainly, in nineteen fifty four, you had a couple of middle seven magnitude earthquakes there.
+Well, if you get close to bedrock, that's usually a better situation. Certainly, in 1954, you had a couple of middle seven magnitude earthquakes there.
 
 [01:00:08] Art Bell:  
 Oh,
@@ -2042,7 +2042,7 @@ at least three.
 L.A., San Francisco area, and Washington near Seattle, in the in this period between now and July 6th, so that's really sticking your neck out.
 
 [02:13:35] Jim Berkland:  
-Sure. Well, I've been doing it monthly, but this one just happens to be the most probable. See, the the when the window is really transparent like this one with extremely high tides, the record tides of the year, the probabilities go up, but not necessarily the magnitudes. But if there are other indications as to the magnitudes, for example, if we saw a hundred missing dogs here instead of what I see now, 38, which is the highest in a couple of months, if I saw a hundred missing dogs, then boy, I would be calling every person that's called me in the past with all of these 50 different methods to try to pin down just where and how big. There be no doubt in my mind that something big was in the offing. Now, to show how this works in the lost and found column, the maximum number of missing dogs in the Mercury News ever was was July ninth, nineteen eighty, when there were eighty eight missing dogs in the ads. And then in nineteen eighty two, on July ninth, there were eighty five missing dogs, but there was no quake to account for that. But the previous week, we know what happened to the dogs. They their senses were assailed by tremendous phenomenon called Independence Day, and it's just
+Sure. Well, I've been doing it monthly, but this one just happens to be the most probable. See, the the when the window is really transparent like this one with extremely high tides, the record tides of the year, the probabilities go up, but not necessarily the magnitudes. But if there are other indications as to the magnitudes, for example, if we saw a hundred missing dogs here instead of what I see now, 38, which is the highest in a couple of months, if I saw a hundred missing dogs, then boy, I would be calling every person that's called me in the past with all of these 50 different methods to try to pin down just where and how big. There be no doubt in my mind that something big was in the offing. Now, to show how this works in the lost and found column, the maximum number of missing dogs in the Mercury News ever was was July 9th, 1980, when there were eighty eight missing dogs in the ads. And then in 1982, on July 9th, there were eighty five missing dogs, but there was no quake to account for that. But the previous week, we know what happened to the dogs. They their senses were assailed by tremendous phenomenon called Independence Day, and it's just
 
 [02:14:53] Art Bell:  
 like that's right. All the all the firecrackers.
@@ -3221,7 +3221,7 @@ Well, then, then the six was a foreshock, yes. But you don't, you, you never can
 Oh, they do.
 
 [03:13:13] Jim Berkland:  
-Yeah, about half of them. And they, like, like that Long Beach quake in nineteen thirty-three. The day before, there was about a three point eight. Loma Prieta had two quakes of over five magnitude. One the year before, and one two months before. Interesting too. I got a call from a fellow on Santa Cruz Mountains who got was bedridden. He could he could hardly stand for a couple of weeks prior to that quake, he moved away to the to get closer to a hospital and he got better real fast. He went back on the mountain and he had a relapse. So, his friend was walking along the beach at Santa Cruz with a boyfriend,
+Yeah, about half of them. And they, like, like that Long Beach quake in 1933. The day before, there was about a three point eight. Loma Prieta had two quakes of over five magnitude. One the year before, and one two months before. Interesting too. I got a call from a fellow on Santa Cruz Mountains who got was bedridden. He could he could hardly stand for a couple of weeks prior to that quake, he moved away to the to get closer to a hospital and he got better real fast. He went back on the mountain and he had a relapse. So, his friend was walking along the beach at Santa Cruz with a boyfriend,
 
 [03:13:52] Caller 22 (Melissa):  
 Right?

@@ -128,7 +128,7 @@ Ah, no one first, just the area code number.
 Correct, and it would re-connect you to another number.
 
 [00:25:57] Art Bell:  
-Cool, really cool. I I don't know why people think it's cool the cheap phone company, except that the phone company. Now, in my I got to be very careful here, John, because I have a wonderful relationship with AT and T. Yeah. They they they have provided me with the first ever international toll free, 800 number. So it should be. Please bear in mind, everybody, that what what John is explaining and what he did. The the the well, you did go to jail, didn't you?
+Cool, really cool. I I don't know why people think it's cool the cheap phone company, except that the phone company. Now, in my I got to be very careful here, John, because I have a wonderful relationship with AT&T. Yeah. They they they have provided me with the first ever international toll free, 800 number. So it should be. Please bear in mind, everybody, that what what John is explaining and what he did. The the the well, you did go to jail, didn't you?
 
 [00:26:28] John Draper:  
 Yeah, I was eventually caught,
@@ -362,13 +362,13 @@ Correct. There was only one phone company, the big phone company.
 Huh.
 
 [00:35:17] Art Bell:  
-The best. By the way, do you still favor? Do you favor? Do you have favorite? AT and T still your favorite?
+The best. By the way, do you still favor? Do you favor? Do you have favorite? AT&T still your favorite?
 
 [00:35:25] John Draper:  
 No, I don't use AT&T.
 
 [00:35:28] Art Bell:  
-You don't use AT and T? No.
+You don't use AT&T? No.
 
 [00:35:29] John Draper:  
 You know why?
@@ -377,7 +377,7 @@ You know why?
 No why?
 
 [00:35:30] John Draper:  
-They charge that eighty cent ridiculous surcharge on calling card calls.
+They charge that 80¢ ridiculous surcharge on calling card calls.
 
 [00:35:35] Art Bell:  
 Oh, I see. So you
@@ -551,7 +551,7 @@ Yeah, I am enjoying the freedom, and I'm making the best of it.
 John, John, hold on. We're at the top of the hour. Just hang in there. We'll be right back. This is CBC.
 
 [00:41:26] Unknown Speaker 1:  
-Purchase all five hours of tonight's interview with hacker Captain Crunch, all without commercial interruptions, dial 1-800-917-4278 and ask for tape number nine seven zero two zero six C. The cost is thirty three dollars and fifty cents. That number is 1-800-917-4278. And now that's the best of Art Bell.
+Purchase all five hours of tonight's interview with hacker Captain Crunch, all without commercial interruptions, dial 1-800-917-4278 and ask for tape number nine seven zero two zero six C. The cost is $33.50. That number is 1-800-917-4278. And now that's the best of Art Bell.
 
 [00:41:54] Art Bell:  
 All right, back now to the captain, Captain Crunch, who found out a way years ago, many years ago now, to defeat the telephone company's internal system, and he did things like locking up trunk systems, having meetings with his friends in these big party chat trunk basements. He was so far into the phone company it wasn't even funny. John, are you there?
@@ -1244,7 +1244,7 @@ Yeah.
 What kind of deal?
 
 [01:04:14] John Draper:  
-I was offered a one thousand dollar fine and probation for five years.
+I was offered a $1,000 fine and probation for five years.
 
 [01:04:19] Art Bell:  
 Yes.
@@ -1798,7 +1798,7 @@ Parents call me Trey.
 Well, okay,
 
 [01:25:11] Art Bell:  
-Trey, Trey, Trey. That's right, Trey. Look, I'll tell you what I'm going to do. Let me put you back on hold, okay? Let me see if I can get the captain back on the line. Obviously, we've run into some difficulty here. So stand by. Captain Crunch has been disconnected. No big surprise there, I'm afraid. We're going to see if we can get them back on the line. so, Captain, if you're out there, get the line back open or something. And I've got a couple of good relevant facts too. So let's see if we can get Captain back. Maybe not. If you would like a very special radio for yourself or a friend, consider the following: the best radio ever made to date. The ATS Zan Gene 909. It's got a five-star rating from World Radio TV Handbook and deserved every star it got. I have, and I am a connoisseur of radios, and I took this radio and tested it against two radios that I have a great deal of respect for. The Sony 2010 and the Grundig Satellite 700. And folks, this is my personal comment. It put them both in the dirt. Period. It's small, eight inches long, five inches high, very very portable. Good if you travel. It's got, for example, one button you can press in a new city, and it logs in all the AM and FM stations into the memories just like that. The audio quality can only be described as exquisite. AM, FM, all of the shortwave band, of course, operates on four AA batteries. Will use an inside or outside antenna. Has sensitivity and selectivity that simply. has no comparison. It is the best. It has 40 hertz resolution in sideband, individual upper and lower sideband filtering, RDS reception in FM. That means it puts the call letters up there if the FM station is using the RDS or their little logo, whatever it is. I mean, this is the radio. It's two hundred and eighty nine dollars and ninety five cents worth every penny. If you're a person who likes the best, then forget the rest. This is the one. With it, you get the 1997 passport to world band radio, the virtual bible for world band listening. And if you want one of these, they're in a short supply. Call Bob Crane in the morning at 1-800-522-8863 1-800-522-8863. Well, guess what? We've got the captain back. I think, Captain.
+Trey, Trey, Trey. That's right, Trey. Look, I'll tell you what I'm going to do. Let me put you back on hold, okay? Let me see if I can get the captain back on the line. Obviously, we've run into some difficulty here. So stand by. Captain Crunch has been disconnected. No big surprise there, I'm afraid. We're going to see if we can get them back on the line. so, Captain, if you're out there, get the line back open or something. And I've got a couple of good relevant facts too. So let's see if we can get Captain back. Maybe not. If you would like a very special radio for yourself or a friend, consider the following: the best radio ever made to date. The ATS Zan Gene 909. It's got a five-star rating from World Radio TV Handbook and deserved every star it got. I have, and I am a connoisseur of radios, and I took this radio and tested it against two radios that I have a great deal of respect for. The Sony 2010 and the Grundig Satellite 700. And folks, this is my personal comment. It put them both in the dirt. Period. It's small, eight inches long, five inches high, very very portable. Good if you travel. It's got, for example, one button you can press in a new city, and it logs in all the AM and FM stations into the memories just like that. The audio quality can only be described as exquisite. AM, FM, all of the shortwave band, of course, operates on four AA batteries. Will use an inside or outside antenna. Has sensitivity and selectivity that simply. has no comparison. It is the best. It has 40 hertz resolution in sideband, individual upper and lower sideband filtering, RDS reception in FM. That means it puts the call letters up there if the FM station is using the RDS or their little logo, whatever it is. I mean, this is the radio. It's $289.95 worth every penny. If you're a person who likes the best, then forget the rest. This is the one. With it, you get the 1997 passport to world band radio, the virtual bible for world band listening. And if you want one of these, they're in a short supply. Call Bob Crane in the morning at 1-800-522-8863 1-800-522-8863. Well, guess what? We've got the captain back. I think, Captain.
 
 [01:28:03] Caller 2 (Steve):  
 Yeah, I'm here.
@@ -1870,7 +1870,7 @@ All right. Now, is this? Is this? He says it's somebody who bugged the Republica
 He was going
 
 [01:29:55] Art Bell:  
-To. Going to. I see. All right. Does that ring any AT and T bells for you, Captain.
+To. Going to. I see. All right. Does that ring any AT&T bells for you, Captain.
 
 [01:30:03] John Draper:  
 Not that I recall. Can you give me more details?
@@ -2077,7 +2077,7 @@ Mean, there are many phone companies now, right?
 Yeah.
 
 [01:37:00] Art Bell:  
-That's not. That's not exactly nice. In fact, even AT and T isn't so happy about being split apart. So. I mean, there must be surely there must be one nice thing you could say, but one nice thing. I mean, they. How about this? I'll help you, John.
+That's not. That's not exactly nice. In fact, even AT&T isn't so happy about being split apart. So. I mean, there must be surely there must be one nice thing you could say, but one nice thing. I mean, they. How about this? I'll help you, John.
 
 [01:37:15] John Draper:  
 Okay.
@@ -2653,13 +2653,13 @@ Ah, I'm calling from Hawaii.
 From Hawaii. All right.
 
 [01:59:26] Caller 13:  
-Now, my question had to do with red boxes and AT and T.
+Now, my question had to do with red boxes and AT&T.
 
 [01:59:29] Art Bell:  
 All right. And
 
 [01:59:30] Caller 13:  
-I was wondering, I was using a red box, and I was wondering if you think AT and T listens into the conversations all the time?
+I was wondering, I was using a red box, and I was wondering if you think AT&T listens into the conversations all the time?
 
 [01:59:38] Art Bell:  
 You mean of people using the boxes?
@@ -3718,7 +3718,7 @@ I'm on Oahu, sir. I'm in Oahu.
 Okay.
 
 [02:32:42] Caller 25 (Mike):  
-Very briefly, I work at a small hotel here, and we had a crew we go had a meeting with the general manager, and he was ranting and raving. It's a small hotel, so there's only one person that staffs the front desk and does everything: answers phone, checks people in, checks out, concierge, right? You get real busy. So the gentleman is walking around and he's waving this phone bill in his hand, and he just hit. I mean, he's really mad. And so what he says is that there's a scam going on, and people are calling in and getting to a room in a hotel, and getting talking to the person in the room to taking the phone off the hook, and leaving it off the hook. And he says what happens is at that point they can then call around the world. And he shows us the phone bill, and it was three separate calls on the same day to Vietnam, totaling eight hundred and seventy dollars.
+Very briefly, I work at a small hotel here, and we had a crew we go had a meeting with the general manager, and he was ranting and raving. It's a small hotel, so there's only one person that staffs the front desk and does everything: answers phone, checks people in, checks out, concierge, right? You get real busy. So the gentleman is walking around and he's waving this phone bill in his hand, and he just hit. I mean, he's really mad. And so what he says is that there's a scam going on, and people are calling in and getting to a room in a hotel, and getting talking to the person in the room to taking the phone off the hook, and leaving it off the hook. And he says what happens is at that point they can then call around the world. And he shows us the phone bill, and it was three separate calls on the same day to Vietnam, totaling $870.
 
 [02:33:37] Art Bell:  
 My God,
@@ -4021,7 +4021,7 @@ Now back to Captain Crunch. Captain, are you there?
 Yep.
 
 [02:40:46] Art Bell:  
-All right. I've got a fax here from. It says, " Good morning, Art. I work as a telephone operator doing the graveyard shift at the Grand. Well, a hotel in San Francisco. I'm not going to give the name. I can always tell," she says, " when a PBX hacker is calling in to access a hotel line. Most common way is they pose as a Pac Bell or AT and T employee, and they say they're having a problem calling his or her office, and will call our hotel and ask to be connected to an operator with a telephone company. Oh, I see what they're doing now. I see what they're doing. So is that is that a new a new way to hack to get free calls? Apparently so. Oh,
+All right. I've got a fax here from. It says, " Good morning, Art. I work as a telephone operator doing the graveyard shift at the Grand. Well, a hotel in San Francisco. I'm not going to give the name. I can always tell," she says, " when a PBX hacker is calling in to access a hotel line. Most common way is they pose as a Pac Bell or AT&T employee, and they say they're having a problem calling his or her office, and will call our hotel and ask to be connected to an operator with a telephone company. Oh, I see what they're doing now. I see what they're doing. So is that is that a new a new way to hack to get free calls? Apparently so. Oh,
 
 [02:41:37] John Draper:  
 I've known quite some time that ever since they did the 10 xxx codes, so it's like 10288 for AT&T. You know, the A dial before the number.
@@ -4531,7 +4531,7 @@ And I used to whistle the 2600 cycle tone, and I used to listen to the other ton
 All right, that that is a fair question. I don't want to get into any freaking modern details because we'll get into freaking trouble. So, imagine the the phone companies do bill differently, don't they? In other words, I see a lot of advertisements. Some some guys bill you for seconds, minutes, rounded off to the nearest minute, that kind of thing.
 
 [03:00:50] John Draper:  
-Well, okay, Pac Bell and AT&T bill you for the first minute, whether or not you talk for the first minute. They also, if you're using a calling card, they also will bill you, I believe, eighty cents for every call. That's AT&T's rates. At least that's what AT&T's rates were last time I checked. Now they may have changed. And don't quote me
+Well, okay, Pac Bell and AT&T bill you for the first minute, whether or not you talk for the first minute. They also, if you're using a calling card, they also will bill you, I believe, 80¢ for every call. That's AT&T's rates. At least that's what AT&T's rates were last time I checked. Now they may have changed. And don't quote me
 
 [03:01:12] Caller 36:  
 On this, please.
@@ -4899,7 +4899,7 @@ Where is that? And it says
 Southern California.
 
 [03:13:07] Caller 44:  
-Okay. You were the news. What I got a problem with? I've got a phone bill for 185 dollars.
+Okay. You were the news. What I got a problem with? I've got a phone bill for $185.
 
 [03:13:15] Art Bell:  
 And you didn't make the calls.

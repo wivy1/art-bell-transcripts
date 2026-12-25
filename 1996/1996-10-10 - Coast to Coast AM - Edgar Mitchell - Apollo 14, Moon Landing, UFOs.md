@@ -1454,7 +1454,7 @@ I'm calling on behalf of my son. He's asleep. He's a 17 year old high school sen
 I'm not prepared to answer that exactly in the way. I'd have to. We'd have to be more specific. That is quite true. Photons are not charged particles. But what we're talking about here is the magnetic permeability and the electrostatic permittivity as affecting the speed of light, and those are electrostatic qualities of deep space. and I don't have a reference exactly where he might look that up. But Doctor, I have a paper on it, but it's not-it's a not a published paper. Oh yes, it is. Right, right, right, right. It's in Physics Essays, Volume 9, Number 1, March, 1996.
 
 [01:53:34] Caller 7:  
-Volume one, Volume Nine, Number One, nineteen
+Volume 1, Volume 9, Number 1, nineteen
 
 [01:53:38] Edgar Mitchell:  
 Ninety-six. Physics Essays.

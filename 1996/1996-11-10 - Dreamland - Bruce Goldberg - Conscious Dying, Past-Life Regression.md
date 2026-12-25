@@ -684,10 +684,10 @@ Wait a minute. Wait a minute. I want to bet here.
 Right.
 
 [00:49:12] Art Bell:  
-Let's go to twenty ten because the chances are good that Dr. Goldberg and Art Bell will be alive in twenty ten.
+Let's go to 2010 because the chances are good that Dr. Goldberg and Art Bell will be alive in 2010.
 
 [00:49:19] Bruce Goldberg:  
-Why don't we make it twenty twelve? That's when the Mayans feel the please. Twenty
+Why don't we make it 2012? That's when the Mayans feel the please. Twenty
 
 [00:49:21] Art Bell:  
 Twelve. You got it. Twenty twenty twelve. All right. I'm willing to bet you $1,000 that there will be an earthquake greater than seven zero in California, or the Western U S. Before
@@ -702,7 +702,7 @@ I don't really care.
 You're on.
 
 [00:49:38] Art Bell:  
-1,000 bucks, twenty twelve.
+1,000 bucks, 2012.
 
 [00:49:40] Bruce Goldberg:  
 As long as James Randi doesn't hold it, we're you're on. You're on. This is on the air and this is live.
@@ -714,16 +714,16 @@ All right, that's right. It's the easiest thousand I ever made.
 Now again, the same time, you're going to have to do a lot of commercials for me.
 
 [00:49:52] Art Bell:  
-All look, I expect to make it long before twenty twelve. Okay.
+All look, I expect to make it long before 2012. Okay.
 
 [00:49:55] Bruce Goldberg:  
 All right.
 
 [00:49:56] Bruce Goldberg:  
-And and by the way, and still, if you're if you're somehow alive in year twenty fifty, we can we can then add the the multi factorials on that.
+And and by the way, and still, if you're if you're somehow alive in year 2050, we can we can then add the the multi factorials on that.
 
 [00:50:06] Art Bell:  
-I'll be collecting before twenty fifty. No problem. Okay. I'm happy with twenty twelve.
+I'll be collecting before 2050. No problem. Okay. I'm happy with 2012.
 
 [00:50:10] Bruce Goldberg:  
 It's a debt.

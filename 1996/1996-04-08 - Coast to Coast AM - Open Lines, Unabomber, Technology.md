@@ -1172,15 +1172,22 @@ But also, probably nine out of ten, you know the way that they do their cute lit
 Of course, we can't say that for fact. Well, gee, if that was true, then wouldn't you think after the program, Stan Winston would have gone to all the papers and said they took me out of context? I didn't say any such thing.
 
 [01:28:25] Caller 13 (Mike):  
-Nah, I don't think he wouldn't.
+Nah, I don't think-
 
-Nah, he'd let a misstatement like that stand.
+[01:28:26] Art Bell:  
+He wouldn't?
+
+[01:28:26] Caller 13 (Mike):  
+Nah.
+
+[01:28:27] Art Bell:  
+He'd let a misstatement like that stand?
 
 [01:28:29] Caller 13 (Mike):  
 Sure, why not?
 
 [01:28:30] Art Bell:  
-Oh well, all right. Well, listen, I gotta go. That's a little hard to deal with. Here's a fax from somebody in AT&T. That's cool, aren't I? Wonder what the Unabomber's remedy would be-a 10 by 12 cabin without running water and electricity. Hey, that's smart. Thought I'd give you a blast from the past. Hee hee hee, ha! Down and out in the wonderful Banana Republic of the state of Louisiana. Signed, Makin. Then it says recycled paper at the bottom. didn't print recycled paper on this side. West of the Rockies, you're on the air. Hello.
+Oh well, all right. Well, listen, I gotta go. That's a little hard to deal with. Here's a fax from somebody in AT&T. That's cool. "Art, I wonder what the Unabomber's remedy would be. A 10 by 12 cabin without running water and electricity." Hey, that's smart. Thought I'd give you a blast from the past. Hee hee hee, ha! Down and out in the wonderful Banana Republic of the state of Louisiana. Signed, Makin. Then it says recycled paper at the bottom. didn't print recycled paper on this side. West of the Rockies, you're on the air. Hello.
 
 [01:29:22] Caller 14:  
 Yeah, Art. I'd like to make a comment about the North South Korea situation.

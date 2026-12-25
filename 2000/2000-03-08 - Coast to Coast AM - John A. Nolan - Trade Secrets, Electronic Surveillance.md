@@ -1769,25 +1769,28 @@ Yeah. Started out in like $18.70, then apparently
 It's. It says you save one dollar and thirty cents, 5%.
 
 [01:48:43] John A. Nolan:  
-My goodness. You.
+My goodness.
 
 [01:48:46] Art Bell:  
-Be a really special case, John.
+You must be a really special case, John.
 
 [01:48:48] John A. Nolan:  
-I don't know what the story
+I don't know what the story is.
 
 [01:48:51] Art Bell:  
-Is. All right, I
+All right.
 
 [01:48:54] John A. Nolan:  
-Should pay more attention to that kind of
+I guess I should pay more attention to that kind of stuff.
 
 [01:48:55] Art Bell:  
-Stuff. Yeah, you really should. First on
+Yeah, you really should. First time-
 
-[01:48:57] Art Bell:  
-The production side, not on the other side.
+[01:48:57] John A. Nolan:  
+I'm on the production side, not on the other side.
+
+[01:48:59] Art Bell:  
+I understand.
 
 [01:49:00] Art Bell:  
 First time caller line, you're on the air with John Nolan.

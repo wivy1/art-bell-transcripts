@@ -1590,10 +1590,22 @@ I do have a question for you, though, Art.
 Sure.
 
 [03:11:49] Caller 19 (Brian):  
-This something I keep on asking everybody. I'm just average Joe, but on our debt, I keep on hearing that commercial all the time. How we're going, we pay interest like $1 billion a day. I want to know something
+This something I keep on asking everybody. I'm just average Joe, but on our debt, I keep on hearing that commercial all the time. How we're going, we pay interest like $1 billion a day.
 
-[03:12:02] Art Bell:  
-about the interest part about it. $1 billion a day. $1 billion is roughly what is added to the debt. Is that now? Is that interest that we have to pay to it? Because it is a debt. No, no, that no, no, that is that is added to the principal, and I think actually it's $1 billion a month added to the principal. Is it $1 billion a month?
+[03:12:01] Art Bell:  
+Mm-hmm.
+
+[03:12:02] Caller 19 (Brian):  
+I want to know something about the interest part about it.
+
+[03:12:04] Art Bell:  
+$1 billion a day. $1 billion is roughly what is added to the debt.
+
+[03:12:11] Caller 19 (Brian):  
+Is that, now is that interest that we have to pay to it? Because it is a debt, we have to pay interest on debt?
+
+[03:12:15] Art Bell:  
+No, no, that, no, no, that is, that is added to the principal, and I think actually it's $1 billion a month added to the principal. Is it $1 billion a month?
 
 [03:12:26] Caller 19 (Brian):  
 So we don't actually pay interest to money that we owe, right?

@@ -43,23 +43,14 @@ I'm just fine.
 [00:26:43] Caller 1 (Dean):  
 My name is Dean, and I was calling to see if you'd be interested in appearing on.
 
-[00:26:51] Unknown Speaker 1:  
-Dean,
-
-[00:26:52] Art Bell:  
-Number one. Would you turn your radio off, please?
+[00:26:51] Art Bell:  
+Dean, number one. Would you turn your radio off, please?
 
 [00:26:54] Caller 1 (Dean):  
 Oh, I'm sorry.
 
 [00:26:55] Art Bell:  
-That's all right. I've got to tell everybody that it's like a
-
-[00:26:58] Caller 1 (Dean):  
-It's
-
-[00:26:59] Art Bell:  
-Like a regular instruction.
+That's all right. I've got to tell everybody that it's like a- it's like a regular instruction.
 
 [00:27:01] Caller 1 (Dean):  
 Ah, yes. Actually, that was from the internet.
@@ -71,7 +62,13 @@ Okay.
 I'd like to invite you to show up to the `us.undernet.org` chat room we have.
 
 [00:27:13] Art Bell:  
-`us.undernet.org`. That's correct. Uh huh. What, what is there?
+`us.undernet.org`.
+
+[00:27:16] Caller 1 (Dean):  
+That's correct.
+
+[00:27:17] Art Bell:  
+Uh huh. What, what is there?
 
 [00:27:19] Caller 1 (Dean):  
 We have two things. We have a UFO channel. That there's quite a few interested parties, as well as a Art Bell channel. Right now, we've got about thirty people in there listening to your show and chatting back and forth.
@@ -266,12 +263,12 @@ No.
 Agnostic, more than not that I think he doesn't exist. It's that I don't know if he does. I like that fact you got from somebody about ten minutes ago or fifteen minutes ago, where he was doing his own search. He said in college, wanted to come up with his own internal beliefs.
 
 [00:36:16] Art Bell:  
-Yeah, I've been doing that for many years. I
+Yeah, I've been doing that for many years.
 
 [00:36:18] Caller 5 (Mike):  
-Have. I have never reached the point where I could say yes, I believe. So I'm waiting. I don't discourage anybody who has faith from continuing on.
+I have. I have never reached the point where I could say yes, I believe. So I'm waiting. I don't discourage anybody who has faith from continuing on.
 
-[00:36:29] Unknown Speaker 2:  
+[00:36:29] Art Bell:  
 Huh.
 
 [00:36:30] Caller 5 (Mike):  
@@ -530,19 +527,19 @@ Yeah, that's it. It's such a slam. So I don't know. I think they're funny, but I
 I wonder. Do you think that vehicles so equipped, displaying such a symbol, are keyed more or less frequently than other vehicles?
 
 [00:52:16] Caller 8 (Lyle):  
-I don't know. I wonder.
+I don't know. I wonder. Okay, and I I think that's wrong. And I when I feel that way, I think what what a jerk.
 
-[00:52:18] Art Bell:  
-Okay, and
-
-[00:52:19] Caller 8 (Lyle):  
-I I think that's wrong. And I when I feel that way, I think what what a jerk.
-
-[00:52:23] Unknown Speaker 3:  
+[00:52:23] Art Bell:  
 Yeah.
 
 [00:52:24] Caller 8 (Lyle):  
-Anyway, I had I had a question for you. Yes. Talking about this, all the web stuff, I'm pretty much kind of in the stone age as far as computers go.
+Anyway, I had I had a question for you.
+
+[00:52:26] Art Bell:  
+Yes.
+
+[00:52:27] Caller 8 (Lyle):  
+Talking about this, all the web stuff, I'm pretty much kind of in the stone age as far as computers go.
 
 [00:52:34] Art Bell:  
 Yes,
@@ -769,11 +766,8 @@ Yes,
 [01:10:47] Caller 11 (Craig):  
 But but it brought him back down to earth.
 
-[01:10:49] Unknown Speaker 4:  
-Something
-
-[01:10:51] Art Bell:  
-Like something like lithium or some sort of class of drug like that.
+[01:10:49] Art Bell:  
+Something like something like lithium or some sort of class of drug like that.
 
 [01:10:54] Caller 11 (Craig):  
 Something like that,
@@ -961,10 +955,10 @@ I know. All right, I've got to run, sir. Thank you very much for the call. More 
 [01:23:10] Ross Mitchell:  
 Together,
 
-[01:23:19] Unknown Speaker 5:  
+[01:23:19] Unknown Speaker 1:  
 Together,
 
-[01:23:58] Unknown Speaker 6:  
+[01:23:58] Unknown Speaker 2:  
 Don't give up the struggle. Together, together, don't give up
 
 [01:24:56] Art Bell:  
@@ -1123,13 +1117,16 @@ Yes, ma'am.
 Wanted to tell you that the last two news broadcasts on the radio-that's ABC Radio.
 
 [01:40:44] Art Bell:  
-Yes.
-
-[01:40:45] Unknown Speaker 7:  
-Yes.
+Yes. Yes.
 
 [01:40:45] Caller 18:  
-Were were telling us that from the comet, that sounds like with a Japanese name, that NASA is saying we're getting X rays, and they said they have never received X rays from a comet before. Really? And that's the end of their statement.
+Were were telling us that from the comet, that sounds like with a Japanese name, that NASA is saying we're getting X rays, and they said they have never received X rays from a comet before.
+
+[01:41:03] Art Bell:  
+Really?
+
+[01:41:03] Caller 18:  
+And that's the end of their statement.
 
 [01:41:05] Art Bell:  
 Really?
@@ -1182,7 +1179,7 @@ The other night there was a stories of the CHP where a couple Caucasians were ru
 [01:44:31] Art Bell:  
 Yeah, of course, sir. Somebody sent me a fax yesterday that said, "Hey, Art, just for the mental exercise of it, imagine for a second that a bunch of white guys get in a beat-up old pickup truck, crash through the Mexican border at Tijuana, and proceed to throw things at the Mexican police that would then be chasing them, sideswiping Mexican cars, and so forth. What do you think would happen to them when the policeier caught them?" We will be right back.
 
-[01:45:57] Unknown Speaker 8:  
+[01:45:57] Unknown Speaker 3:  
 There are times that you feel you're part of the scenery.
 
 [01:46:58] Art Bell:  

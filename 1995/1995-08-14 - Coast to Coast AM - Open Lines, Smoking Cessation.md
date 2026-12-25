@@ -2894,7 +2894,7 @@ With the ionosphere itself, from the particles from it, and go into outer space.
 [02:34:04] Art Bell:  
 Well, I guess you can expect some guys knocking on your door. Thanks for the call. I don't know if I believe that. I mean, refuel what? Ionospheric what? I don't know. You hear all the people like this say these things, but you know who really knows?
 
-Art, our local baseball team here in Seattle is giving the voters of our county an ultimatum. Either give us $268 million, a one percent tax increase, for a new outdoor stadium with a retractable top, or we'll sell the team next season. Nobody likes being pushed around up here when it comes to our sports teams, especially since none of them seem to go very far, if at all, in the postseason. Tell Nintendo of Japan to go ahead and sell them. Matt in Washington.
+Art, our local baseball team here in Seattle is giving the voters of our county an ultimatum. Either give us $268 million, a 1% tax increase, for a new outdoor stadium with a retractable top, or we'll sell the team next season. Nobody likes being pushed around up here when it comes to our sports teams, especially since none of them seem to go very far, if at all, in the postseason. Tell Nintendo of Japan to go ahead and sell them. Matt in Washington.
 
 East of the Rockies, you're on the air. Hello.
 

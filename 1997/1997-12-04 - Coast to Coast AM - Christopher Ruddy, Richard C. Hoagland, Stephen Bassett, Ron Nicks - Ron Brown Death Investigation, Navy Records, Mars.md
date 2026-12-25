@@ -1093,7 +1093,7 @@ All right, Richard has found some shocking things in some of these photographs. 
 Let me give you a qualified short answer, okay? And give me the opportunity to explain briefly the qualifications. Sure. The qualified short answer is 90%.
 
 [02:34:53] Art Bell:  
-Ninety percent.
+90%.
 
 [02:34:56] Ron Nicks:  
 That's correct. What I will do here, also to cut to the chase because time is short, and for your listeners, most of what I discuss you can find on a little four-page presentation that I put together to be put on the web. And in that presentation, you will find at the end of it five conclusions. And if you like, Art, we can launch on any one of these particular conclusions, and I can discuss them whichever ones interest you more.

@@ -608,7 +608,7 @@ Well, there has there have been reports of people who describe near-death experi
 10 or 20%.
 
 [00:50:25] Sam Parnia:  
-Ten to twenty, depends on the studies that have been carried out. There have been four studies carried out now, all published in the last few years in scientific and medical journals.
+10 to 20, depends on the studies that have been carried out. There have been four studies carried out now, all published in the last few years in scientific and medical journals.
 
 [00:50:34] Art Bell:  
 Well, that still certainly represents a large number of people who have had this experience. Now, I have seen various stories on, oh, 60 Minutes and other programs where you know, to get the negative side of the NDE, they usually will have a physician who basically says nonsense. You know, just absolute nonsense. The brain begins dying from the outside in, and so these people who report the white light are simply reporting what they're, what they perceived as their brain began dying from the outside, moving inward. You know, I've heard statements like that. How would you respond to that?

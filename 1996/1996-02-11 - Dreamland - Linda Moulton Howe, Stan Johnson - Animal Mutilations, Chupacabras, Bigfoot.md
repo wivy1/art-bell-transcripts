@@ -1532,19 +1532,19 @@ So you'll send them an autographed version.
 Yeah, they.
 
 [01:11:06] Art Bell:  
-All right. What is the number there, Stan? It's
+All right. What is the number there, Stan?
 
 [01:11:08] Stan Johnson:  
-Stan Johnson, 6059 State Highway 138 West, that's Oakland, Oregon, 97462, or they can call me at 541- They just changed their area code.
+It's Stan Johnson, 6059 State Highway 138 West, that's Oakland, Oregon, 97462, or they can call me at 541- They just changed their area code.
 
 [01:11:32] Art Bell:  
-Yeah, I know 541. One
+Yeah, I know 541.
 
 [01:11:33] Stan Johnson:  
-459-3109, and the book is $12.50,
+One, 459-3109, and the book is $12.50, postpaid.
 
 [01:11:42] Art Bell:  
-Postpaid. Okay, Stan, it has been a pleasure having you on the air, and I thank you. I didn't necessarily buy everything that Stan had to say. I must say, but we'll be back with open lines in a moment.
+Okay, Stan, it has been a pleasure having you on the air, and I thank you. I didn't necessarily buy everything that Stan had to say. I must say, but we'll be back with open lines in a moment.
 
 [01:11:56] Art Bell:  
 Out of control. Shortly after the sightings, as yet, no debris from any exploded objects has been found. So there you have it. That's kind of the latest news, and a lot of what we're working on. We will continue to try to find, for your edification, a guest with regard to Bigfoot. It is something I'm following very carefully. I have got Cliff Crook's photograph of Bigfoot, and of course you never have any way of truly judging anybody. I think the problem with Stan was, as I suggested to him on the air, that any one of these individual things that he talked about might be explored by themselves, but he has strung so many things together that the probability and the credibility of the way it was presented suffered. As did we all. West of the Rockies, you're on the air.

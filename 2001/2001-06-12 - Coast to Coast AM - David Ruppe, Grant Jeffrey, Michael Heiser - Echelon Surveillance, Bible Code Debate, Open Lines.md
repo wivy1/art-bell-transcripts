@@ -356,7 +356,19 @@ Well, that's kind of neat. So you can sometimes pick what you want and sort of s
 Absolutely.
 
 [00:50:10] Art Bell:  
-Yeah. Well, Echelon certainly is interesting, and I want to thank you for coming on tonight and talking about it. It's amazing, and I'm sure I'll get a lot of feedback, and so will you. It's David, are you? You're welcome. R-U-P-P-E, right? Yes. And I'm sure we can do a search on `abcnews.com` and come up with all sorts of things you've done.
+Yeah. Well, Echelon certainly is interesting, and I want to thank you for coming on tonight and talking about it. It's amazing, and I'm sure I'll get a lot of feedback, and so will you. It's David, are you?
+
+[00:50:23] David Ruppe:  
+You're welcome.
+
+[00:50:24] Art Bell:  
+R-U-P-P-E, right?
+
+[00:50:25] David Ruppe:  
+Yes.
+
+[00:50:25] Art Bell:  
+And I'm sure we can do a search on `abcnews.com` and come up with all sorts of things you've done.
 
 [00:50:30] David Ruppe:  
 Yeah, sure.

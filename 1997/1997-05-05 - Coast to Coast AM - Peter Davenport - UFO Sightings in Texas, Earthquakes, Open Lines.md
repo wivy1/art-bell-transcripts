@@ -904,7 +904,7 @@ A young man, he was asthmatic.
 Yes.
 
 [01:03:44] Caller 18:  
-Okay. the CIA operator never had a problem with it. What?
+Okay. The CIA operator never had a problem with it. What?
 
 [01:03:50] Art Bell:  
 Huh?
@@ -1357,7 +1357,7 @@ I I do, and I recall getting an awful lot of calls too. Now, what does that say 
 Yeah, I guess we have egos,
 
 [01:26:21] Art Bell:  
-Don't we? and in addition, fifty, what was it, 58% of all men report having had sex with a woman that they actively dislike. Have you ever had sex with a woman you don't like?
+Don't we? And in addition, fifty, what was it, 58% of all men report having had sex with a woman that they actively dislike. Have you ever had sex with a woman you don't like?
 
 [01:26:32] Caller 29:  
 I don't want to talk about it.

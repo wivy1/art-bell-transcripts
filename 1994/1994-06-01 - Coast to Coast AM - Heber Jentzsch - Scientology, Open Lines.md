@@ -340,7 +340,7 @@ Of course, it it sounds like you lean toward that view.
 [00:39:42] Heber Jentzsch:  
 Well, I'm terribly worried about it because I don't have an exact document on it. But you know, when I see these documents of disease after disease and targeting ethnic minorities in America for decimation and developing the weapons and spending who knows hundreds of millions of dollars to do it, it bothers me.
 
-I have a letter here from January one nineteen ninety from Channel Nine KUSA up in Denver to a couple of our folks, and he writes at the end of this something which really disturbs me. This is nineteen ninety, by the way.
+I have a letter here from January 1 1990 from Channel Nine KUSA up in Denver to a couple of our folks, and he writes at the end of this something which really disturbs me. This is 1990, by the way.
 
 In case you're interested in the current Defense Department research in this field as chemical biological warfare, I'm enclosing an extra copy of the environmental impact statement for the Army Biological Defense Program. The Army is spending more than $100 million a year to experiment with and even to genetically alter some of the most dangerous pathogens known, everything from encephalitis to snake toxin. And he goes on.
 
@@ -1013,7 +1013,7 @@ We can't even handle the ones coming across now.
 [01:42:38] Caller 14:  
 Well, I think they're going to have to get their population under control. We can't be the drain for the world's population problem, and I think that's Mexico's population.
 
-I was in Mozambique and Rhodesia, and I studied the population of Red China when it collapsed. It had the same ratio of population that El Salvador had, and Angola had, and in Rhodesia had, and now Mexico has. Once the 65, 67% of the population is less than eighteen years of age, the country starts to disintegrate quite rapidly, and that's the point that Mexico is at now. It had twenty-seven million people in nineteen forty-nine. It has ninety million today, 65% less than seventeen years of age, and the entire population will double in fourteen years.
+I was in Mozambique and Rhodesia, and I studied the population of Red China when it collapsed. It had the same ratio of population that El Salvador had, and Angola had, and in Rhodesia had, and now Mexico has. Once the 65, 67% of the population is less than eighteen years of age, the country starts to disintegrate quite rapidly, and that's the point that Mexico is at now. It had twenty-seven million people in 1949. It has ninety million today, 65% less than seventeen years of age, and the entire population will double in fourteen years.
 
 [01:43:30] Art Bell:  
 Wow. All right, I appreciate your call, sir. I've got to run. Thank you very much. But wow is my response. That's a big population burden. There is no question about it. And what'll happen, I think, before it doubles again. On the toll free line, you're on the air. Hello.

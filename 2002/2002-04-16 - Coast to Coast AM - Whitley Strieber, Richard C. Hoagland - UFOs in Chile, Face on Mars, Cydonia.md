@@ -653,7 +653,7 @@ Right.
 And there are other scientists who are recording reduced flow in ocean currents in both the Atlantic and the Pacific now, which is of course one of a big part of our scenario. The one in the Atlantic they reported has slowed by 40%.
 
 [00:46:33] Art Bell:  
-Forty percent.
+40%.
 
 [00:46:34] Whitley Strieber:  
 Well, see that could lead to the superstorm scenario appearing sometime quite soon.
@@ -1712,7 +1712,7 @@ They used a minimal amount of air power, and the fact of the matter is, having s
 But Hamas attorney Stanley Cohen says reporters tell him that a large number of civilians were killed.
 
 [01:55:14] Stanley Cohen:  
-I'll settle for what the journalists are saying. I spent the two weeks in the Middle East, had a lot of discussions with journalists that have been in Jenin. Thirty to forty percent of the population is either displaced, dead, or missing.
+I'll settle for what the journalists are saying. I spent the two weeks in the Middle East, had a lot of discussions with journalists that have been in Jenin. 30 to 40% of the population is either displaced, dead, or missing.
 
 [01:55:25] Jason Walker:  
 This is USA Radio

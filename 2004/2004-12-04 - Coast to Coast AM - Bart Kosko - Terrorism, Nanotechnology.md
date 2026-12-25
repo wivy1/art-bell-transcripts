@@ -666,7 +666,7 @@ All right, let me trail back to the question I asked. Mathematically, let's say 
 I would bet at least 90%.
 
 [01:01:31] Art Bell:  
-90 percent?
+90%?
 
 [01:01:32] Bart Kosko:  
 Sure, 90 percent. I mean, as someone who writes science fiction and speculative fiction, I have a novel, Nanotime, about World War III. You could trigger that kind of thing if you start looking how easy it is to do so many unanticipated things from poisons and bombings and a lot of other ways of cyber attacks. Now those things will come. In some sense, though, Art, that's sort of the price of doing business. We're an open society, and most of the rest of the world is not. The real question is: Have we gone to some different mode here, the so-called this war on terrorism, where the attacks are a lot higher than we thought? That's what I don't see. Having you know, will the annual deaths from terrorism rise substantially above a thousand per year? Maybe it'll go up to 10,000. Maybe it goes up to 100,000, Art, but that's a far cry, I think, from the kind of picture that we heard during the three presidential debates.

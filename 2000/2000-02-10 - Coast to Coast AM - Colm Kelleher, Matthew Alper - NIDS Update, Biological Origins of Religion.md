@@ -1332,10 +1332,16 @@ Because you'll be shot in the head. Because you'll be
 Shot in the head, and they'll be showing
 
 [01:56:13] Matthew Alper:  
-Your bloody body on television on Fox News, an hour later.
+Your bloody body on television on Fox News, an hour later. That's why.
 
 [01:56:17] Art Bell:  
-That's why. Well, not everybody robs banks. About 80%, I think, get caught. Oh, really? Maybe even a little better. But you, why not conclude? Take your best shot. It's dirt to dirt. So what's the difference? A few years here and there. I'm going to live the high life. I'm going to hit a bank, take a lot of money, and go live the high life. And there will be no repercussion because I'm going to be dirt.
+Well, not everybody robs banks. About 80%, I think, get caught.
+
+[01:56:25] Matthew Alper:  
+Oh, really?
+
+[01:56:25] Art Bell:  
+Maybe even a little better. But you, why not conclude? Take your best shot. It's dirt to dirt. So what's the difference? A few years here and there. I'm going to live the high life. I'm going to hit a bank, take a lot of money, and go live the high life. And there will be no repercussion because I'm going to be dirt.
 
 [01:56:42] Matthew Alper:  
 Well, there there won't be eternal repercussion, no. And you know, again, it's part of the reason that this impulse was planted in us.

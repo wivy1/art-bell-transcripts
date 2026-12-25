@@ -661,16 +661,13 @@ Well, the the window that I that I published in ninety one and wrote about it ex
 Sure.
 
 [01:27:56] Gordon-Michael Scallion:  
-The clues that I had was that between '98 and 2002, it's a four-year time period. It would be a high-stress area where we would see major weather changes. I mean, it would just be off the top of the chart. '98 was record breaker. '99 beat
+The clues that I had was that between '98 and 2002, it's a four-year time period. It would be a high-stress area where we would see major weather changes. I mean, it would just be off the top of the chart. '98 was record breaker. '99 beat that.
 
 [01:28:16] Art Bell:  
-That. Oh yeah, we've got that now.
+Oh yeah, we've got that now. No argument.
 
 [01:28:18] Gordon-Michael Scallion:  
-We're halfway
-
-[01:28:19] Gordon-Michael Scallion:  
-Through that cycle. Then in 2000 and 2001, those two years were the times where I saw the sun flaring up Unbelievably, and so that's like the first phase of it, but I see it continuing on, in in a lesser or even a more advanced level, all the way to the year 2012. But the next four, the next two years are the crucial years. This year, 2000 and 2001, and since the sunspot cycle is peaked in 2000, since we have these alignments in 2000, you know, there's enough logical things that we can look at, scientific things we know are going on that say these could be the trigger. Sometimes triggers for events delay things, like we have the in August, and I had said that wherever the eclipse passes through the Balkans, through Turkey, through Syria,
+We're halfway through that cycle. Then in 2000 and 2001, those two years were the times where I saw the sun flaring up Unbelievably, and so that's like the first phase of it, but I see it continuing on, in in a lesser or even a more advanced level, all the way to the year 2012. But the next four, the next two years are the crucial years. This year, 2000 and 2001, and since the sunspot cycle is peaked in 2000, since we have these alignments in 2000, you know, there's enough logical things that we can look at, scientific things we know are going on that say these could be the trigger. Sometimes triggers for events delay things, like we have the in August, and I had said that wherever the eclipse passes through the Balkans, through Turkey, through Syria,
 
 [01:29:24] Art Bell:  
 Yes,
@@ -3324,13 +3321,13 @@ I know, related. Yeah, that's right. I know.
 Right, related.
 
 [04:17:07] Art Bell:  
-Including some pretty big power outages too. Yeah,
+Including some pretty big power outages too.
 
 [04:17:09] Caller 26 (Chris):  
-That's what I've heard. That I've been hearing about.
+Yeah, that's what I've heard.
 
 [04:17:11] Art Bell:  
-All right, thank you very much. Yeah, that's true. I guess there's a kind of a bias to toward not reporting problems, but as surprisingly, than earlier, the Pentagon was reporting some sort of communication difficulty, which I found really surprising. Because if you're going to avoid reporting things that are occurring in the general population that are really not so serious, why would you go to the Pentagon? And why would they report something? Odd, huh? East of the Rockies, you're on the air.
+That I've been hearing about. All right, thank you very much. Yeah, that's true. I guess there's a kind of a bias to toward not reporting problems, but as surprisingly, than earlier, the Pentagon was reporting some sort of communication difficulty, which I found really surprising. Because if you're going to avoid reporting things that are occurring in the general population that are really not so serious, why would you go to the Pentagon? And why would they report something? Odd, huh? East of the Rockies, you're on the air.
 
 [04:17:44] Caller 27:  
 Hi. Art Bell.
@@ -4437,33 +4434,25 @@ There's no way.
 You think they're going to make it through that, for example, or say that, for example? No way. They're not. No way. West of the Rockies, you're on the air. Hello.
 
 [04:44:14] Caller 37:  
-Is an update from Anchorage.
+Yeah, this is an update from Anchorage.
 
-Yes, sir. I guess there was a bomb threat at downtown
+[04:44:16] Art Bell:  
+Yes, sir.
 
-[04:44:19] Caller 37:  
-Anchorage about thirty minutes ago.
+[04:44:17] Caller 37:  
+I guess there was a bomb threat at downtown Anchorage about thirty minutes ago.
 
 [04:44:22] Art Bell:  
-There was a bomb threat in Anchorage. Yep. Do you know anything of the about the nature
+There was a bomb threat in Anchorage?
+
+[04:44:24] Caller 37:  
+Yep.
+
+[04:44:26] Art Bell:  
+Do you know anything of the about the nature of the threat?
 
 [04:44:28] Caller 37:  
-Of the threat? It was at
-
-[04:44:29] Caller 37:  
-The PAC downtown Performing Arts
-
-[04:44:32] Caller 37:  
-Center. I guess they're going to have like some bands playing
-
-[04:44:34] Caller 37:  
-There, and
-
-[04:44:36] Caller 37:  
-Somebody
-
-[04:44:37] Art Bell:  
-Called in a bomb threat, and they evacuated the whole downtown area.
+It was at the PAC downtown, Performing Arts Center. I guess they're going to have like some bands playing there, and somebody called in a bomb threat, and they evacuated the whole downtown area.
 
 [04:44:39] Art Bell:  
 Oh brother!
@@ -6073,17 +6062,35 @@ On the reggae expression " dread," which means the beard or cool. So a dread man
 [06:07:15] Art Bell:  
 I know. I was so honored by that. I mean, ZZ Top. That's a sort of a way of being immortalized.
 
-[06:07:23] Art Bell:  
-Sure. You
+[06:07:23] Caller 54:  
+Sure.
 
 [06:07:25] Art Bell:  
-Know, so I was very honored. Sure thing. And I, I'm pleased that he has such good taste as to listen to the same radio as I do. Oh, that's kind. But I did not know it was in that magazine.
+You know, so I was very honored.
+
+[06:07:26] Caller 54:  
+Sure thing. And I, I'm pleased that he has such good taste as to listen to the same radio as I do.
+
+[06:07:33] Art Bell:  
+Oh, that's kind. But I did not know it was in that magazine.
 
 [06:07:37] Caller 54:  
-Oh
+Oh yeah.
 
 [06:07:37] Art Bell:  
-Yeah, I'll be. Okay. Yes, sir. Thank you. Thank you. Thanks for the information. Wildcard line, you're on the air.
+I'll be darned.
+
+[06:07:39] Caller 54:  
+Okay.
+
+[06:07:39] Art Bell:  
+Yes, sir. Thank you.
+
+[06:07:40] Caller 54:  
+Thank you.
+
+[06:07:41] Art Bell:  
+Thanks for the information. Wildcard line, you're on the air.
 
 [06:07:44] Caller 55 (Tony):  
 Hi. Ah, hello, Art. This is Tony from Gary, Indiana.

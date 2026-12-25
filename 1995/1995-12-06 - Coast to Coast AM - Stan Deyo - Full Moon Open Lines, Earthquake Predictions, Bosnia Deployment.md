@@ -2079,6 +2079,9 @@ It is true that a lot of regular science is beginning to talk about earth moveme
 [02:23:03] Caller 32:  
 Yeah. Well, in relation to the size of the earthquakes that they have in what they call Cascadia, the Cascade Range.
 
+[02:23:10] Art Bell:  
+Mm-hmm.
+
 [02:23:10] Caller 32:  
 One thing I was going to say, not on that subject, but you know, I was really suspicious when Clinton wanted to send in the first division-you know, the the big red one,
 

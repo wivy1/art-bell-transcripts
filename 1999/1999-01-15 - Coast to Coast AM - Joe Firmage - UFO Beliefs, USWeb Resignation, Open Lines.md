@@ -489,7 +489,7 @@ Right,
 And one of the executives of WorldCom, saying that by 2002 or 2003, voice traffic will comprise 5% of world tele of world telecom bandwidth. Okay, 5%.
 
 [01:00:39] Art Bell:  
-Five percent.
+5%.
 
 [01:00:40] Joe Firmage:  
 The problem with internet economics as they apply to telephone companies, is that you don't have to pay for your local calls, and therefore the bulk of the telephone system infrastructure is now carrying, or will soon be carrying, internet traffic.

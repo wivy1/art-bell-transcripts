@@ -244,10 +244,10 @@ It has been told to me intuitively that it's going to blow in the second week of
 Really, yeah. So it's going to be a very large explosion.
 
 [00:35:03] Caller 7:  
-Yeah, it's going to take 22% of the. Yes. Yes.
+Yeah, it's going to take 22% of the-
 
 [00:35:08] Art Bell:  
-What kind of batting average do you have with regard to predictions?
+Yes. Yes. What kind of batting average do you have with regard to predictions?
 
 [00:35:12] Caller 7:  
 Oh boy.
@@ -259,7 +259,7 @@ Oh boy.
 I'd say over 60 on certain things. Okay. All right. In general, 80% probably, or 90%, 90. Well, I wouldn't go as high as that. I would say 82.
 
 [00:35:36] Art Bell:  
-Eighty-two percent. All right. Well, that that was quite a range you jumped through there. Anyway, there you have it. Well, I guess Mount St. Helens is bound to blow, right? One eventually, it's going to go again, and probably sooner than later. West of the Rockies, you are on the air. Hello.
+82%. All right. Well, that that was quite a range you jumped through there. Anyway, there you have it. Well, I guess Mount St. Helens is bound to blow, right? One eventually, it's going to go again, and probably sooner than later. West of the Rockies, you are on the air. Hello.
 
 [00:35:56] Caller 8:  
 Oh hi.

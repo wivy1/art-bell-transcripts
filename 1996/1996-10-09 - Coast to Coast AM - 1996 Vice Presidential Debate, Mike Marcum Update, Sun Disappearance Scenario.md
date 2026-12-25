@@ -1044,7 +1044,7 @@ Houston, Texas.
 Houston. All right.
 
 [01:23:43] Caller 15:  
-Hey. listen. I got a question. Did we fund? How much did spending? Did did Perot get 50 million dollars to do his to run for president?
+Hey. listen. I got a question. Did we fund? How much did spending? Did did Perot get $50 million to do his to run for president?
 
 [01:23:53] Art Bell:  
 No. Not 50 million. No.
@@ -2191,7 +2191,7 @@ So you might want to pass that along.
 All right,
 
 [02:28:37] Caller 31 (Donna):  
-for people you know that don't have a thousand dollars.
+for people you know that don't have $1,000.
 
 [02:28:39] Art Bell:  
 Libraries. That's right. That's a good idea. Very good idea. Listen, if they, if a scientist came to you, or even even a group of them, and said, "Look, we've got this sperm from a woolly mammoth."
@@ -2293,7 +2293,7 @@ Know, talking to people. Nah, nah, nah, nah. I didn't
 Think So.
 
 [02:30:47] Art Bell:  
-My guest who was on had one, and I think he said it sold for around fifty bucks or Something. That's a lot different, isn't it? Fifty dollars.
+My guest who was on had one, and I think he said it sold for around 50 bucks or Something. That's a lot different, isn't it? $50.
 
 [02:30:57] Caller 33:  
 Oh Yeah. I wonder where you can get them.

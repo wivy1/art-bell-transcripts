@@ -3042,10 +3042,10 @@ It would simply transfer it at reasonable rates.
 Yeah, it would certainly cut down on the cost of moving it around.
 
 [02:25:41] Art Bell:  
-It sure would. But
+It sure would.
 
 [02:25:42] Wayne Green:  
-If you can generate it at home, you don't have to have wires anymore.
+But if you can generate it at home, you don't have to have wires anymore.
 
 [02:25:46] Art Bell:  
 Yeah, that's a very good point. First time caller line, you're on the air with Wayne Green. Where are you, please?
@@ -3063,16 +3063,16 @@ Oh, okay, I got my radio going, so I'm going to go.
 Well, turn it off.
 
 [02:25:57] Caller 16:  
-Okay, it's off. God, I just I have the whole list of stuff in front of me, so I'm going to try to turn it down. So have I been listening to you forever? My first question is, I'm kind of like, why would the government want to perpetrate such a sham on us as as a phony moon landing, and forty
+Okay, it's off. God, I just I have the whole list of stuff in front of me, so I'm going to try to turn it down. So have I been listening to you forever? My first question is, I'm kind of like, why would the government want to perpetrate such a sham on us as as a phony moon landing, and-
 
-[02:26:19] Caller 16:  
-Billion dollars.
+[02:26:19] Wayne Green:  
+$40 billion.
 
 [02:26:20] Caller 16:  
-Pardon me.
+Pardon me?
 
-[02:26:21] Caller 16:  
-Four zero $40 billion.
+[02:26:21] Wayne Green:  
+Four zero, $40 billion.
 
 [02:26:24] Caller 16:  
 Yeah, that that makes sense to me. The money does, but I'm looking at maybe some other angles. I realize they have to justify the funds, so they're going to set up a studio somewhere and and shoot it. And I have a very open mind. I haven't decided what I believe yet. And a matter of fact, I'm getting really in my old age here, Art. You're killing me off. I thought I was a strongly convicted person, and all of a sudden I'm the. I am. I have no convictions at all. I change my mind from one minute to the next here with your show.

@@ -358,10 +358,7 @@ Right.
 All right, René Barnett. Thank you so very, very much. Unless Whitley, do you have any questions or anything I didn't cover that you would like to cover?
 
 [00:24:54] Whitley Strieber:  
-No, I think that
-
-[00:24:55] Whitley Strieber:  
-It was it was fine. We could go on at this point. I don't have any questions for René.
+No, I think that it was it was fine. We could go on at this point. I don't have any questions for René.
 
 [00:25:00] Art Bell:  
 All right, René. Thank you.
@@ -1003,10 +1000,7 @@ Idea what any of that means.
 Was that was that present through the entire video?
 
 [01:07:33] Whitley Strieber:  
-Yes, it is, and there's also
-
-[01:07:35] Whitley Strieber:  
-A counter reading out along the bottom. Let me get back to the description of the video, if I may.
+Yes, it is, and there's also a counter reading out along the bottom. Let me get back to the description of the video, if I may.
 
 [01:07:43] Art Bell:  
 Go ahead.

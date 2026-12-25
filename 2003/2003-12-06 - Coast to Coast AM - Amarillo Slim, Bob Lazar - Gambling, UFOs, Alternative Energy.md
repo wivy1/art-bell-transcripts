@@ -1130,7 +1130,7 @@ Wasn't the Testor company that makes models came out with a model of a UFO of a 
 Oh, 100%.
 
 [01:21:18] Art Bell:  
-A hundred percent.
+100%.
 
 [01:21:19] Bob Lazar:  
 Yeah, yeah. John Andrews from Testors just sat down and said, "Hey, we want to make a model of this, and you want to help us or not?" I said, "Yeah, okay. This is it." And they brought a couple guys in, and you know, off the top of my head, I tried to remember some dimensions, and we did some initial drawings, and the craft just didn't look right. And he had a couple friends that were, I don't quite remember what they were. They were skilled in, but in any case, they were able to get the correct dimensions by me recognizing the sizes of known objects at various distances.

@@ -963,7 +963,7 @@ Yeah, there've been some. There really have been some tremendous.
 Excellent show.
 
 [01:19:52] Art Bell:  
-Thank you. Yeah, I want to go see Uncle So and So. Quickly, call him. Tell him to stay in bed today. I don't think it works like that, though. Do you? I think that things that are going to happen happen. Don't you? Or do you think that that? That with the help of somebody who's been around before, some things that might happen otherwise would not or can be avoided, like the lady with the story about the brakes. Line three, you're on the air. Hello, line three. No, you're not. Wild card, line three, you're on the air.
+Thank you. Yeah, I want to go see Uncle So and So. Quickly, call him. Tell him to stay in bed today. I don't think it works like that, though. Do you? I think that things that are going to happen happen. Don't you? Or do you think that that? That with the help of somebody who's been around before, some things that might happen otherwise would not or can be avoided, like the lady with the story about the brakes. Line three, you're on the air. Hello, line three. No, you're not. Wild card, line three, you're on the air. Good morning.
 
 [01:20:36] Caller 18:  
 Art?

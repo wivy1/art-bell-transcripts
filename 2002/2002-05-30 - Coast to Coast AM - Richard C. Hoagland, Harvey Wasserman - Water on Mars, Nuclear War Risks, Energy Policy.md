@@ -1710,19 +1710,7 @@ Absolutely correct. I mean, and you know, you didn't have to be a crystal ball g
 I got I got a recent statement from my my broker, and I didn't even know I had Enron stock. I lost thousands of dollars in Enron. I'd like to strangle somebody.
 
 [01:51:15] Harvey Wasserman:  
-Yeah, I'll go. Be my guest. You know, but the the reality is that there was never an energy crisis in California that was real. But the the the good news is that in the wake of the disaster, the economic disaster that occurred in California,
-
-[01:51:31] Art Bell:  
-They
-
-[01:51:31] Harvey Wasserman:  
-Are actually using 15%, one five percent less electricity than they did a couple years ago because they did go to conservation
-
-[01:51:39] Art Bell:  
-And
-
-[01:51:39] Harvey Wasserman:  
-Efficiency, and they're doing great.
+Yeah, I'll go. Be my guest. You know, but the the reality is that there was never an energy crisis in California that was real. But the the the good news is that in the wake of the disaster, the economic disaster that occurred in California, they are actually using 15%, one five percent less electricity than they did a couple years ago because they did go to conservation and efficiency, and they're doing great.
 
 [01:51:42] Art Bell:  
 A lot of times, though, Harvey, conservation seems to have the opposite effect. In other words, you would think the law of supply and demand would say that if you conserve, then prices are going to go down. But actually, so many times the exact opposite has happened, and people conserve and the price goes up.

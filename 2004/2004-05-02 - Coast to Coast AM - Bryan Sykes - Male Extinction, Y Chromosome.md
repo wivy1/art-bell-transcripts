@@ -567,7 +567,7 @@ Did you say 7%?
 7%.
 
 [01:00:11] Art Bell:  
-Seven percent, all right.
+7%, all right.
 
 [01:00:12] Bryan Sykes:  
 7% of men, and of those, between 1 and 2%-that's not of the 7%, but between 1 and 2% of men-are their infertility or subfertility, if you like, is caused by mutations on the Y chromosome. So that's very, very high, and because clearly their fathers could not have been infertile, these must be new mutations that are happening, or many of them, new mutations that are happening in these men themselves. So it's very startling.

@@ -1619,10 +1619,10 @@ Right.
 If you allow the readings to be sort of normal, and what I mean by sort of normal is that you allow the mediums to ask yes or no questions, their average accuracy, if you can believe this, is over 80%.
 
 [01:42:40] Art Bell:  
-Over 80 percent. Over 80 percent.
+Over 80%.
 
 [01:42:42] Gary E. Schwartz:  
-If you make it stringent. In other words, if you make it to the point where they're not allowed to ask any questions, it's completely blind. Then the accuracy drops down to about 50%.
+Over 80%. If you make it stringent. In other words, if you make it to the point where they're not allowed to ask any questions, it's completely blind. Then the accuracy drops down to about 50%.
 
 [01:42:55] Art Bell:  
 Still, when you're dealing with this-

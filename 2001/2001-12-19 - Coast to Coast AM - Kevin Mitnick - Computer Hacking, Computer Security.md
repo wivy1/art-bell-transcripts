@@ -1034,7 +1034,19 @@ Well, a lot of it was a combination. When for those that don't know, social engi
 Getting next to a secretary and get the password, whatever.
 
 [01:43:27] Kevin Mitnick:  
-Right, but it's really not that simple. Just simply calling up a secretary. I mean, there's it gets to be you know a real, it becomes like a real confidence game. But what in my attacks it was largely a combination of both technical and social engineering. But so in the social engineering, I was pretty much you know, I'd use maybe you know 60 to 80% in the attacks that I've done. But also you'd have to get to use the technical you'd have to use your technical skills to. Okay. I think I'll elevate your privileges.
+Right, but it's really not that simple. Just simply calling up a secretary. I mean, there's it gets to be you know a real, it becomes like a real confidence game. But what in my attacks it was largely a combination of both technical and social engineering. But so in the social engineering, I was pretty much you know, I'd use maybe you know 60 to 80% in the attacks that I've done. But also-
+
+[01:43:56] Art Bell:  
+60 to 80 per-
+
+[01:43:56] Kevin Mitnick:  
+You'd have to get to use the technical you'd have to use your technical skills to-
+
+[01:44:00] Art Bell:  
+Okay.
+
+[01:44:00] Kevin Mitnick:  
+What they call elevate your privileges.
 
 [01:44:02] Art Bell:  
 60 to 80% was social engineering.

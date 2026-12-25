@@ -721,7 +721,13 @@ Those I can't. There weren't that many. There were a couple, though. But one of 
 Huh.
 
 [01:19:24] Edward A. Dames:  
-And I assumed that when we found this person, I won't mention gender, when we found this person, that the person would be sent to prison. When we found the person, the person was murdered.
+And I assumed that when we found this person, I won't mention gender, when we found this person, that the person would be sent to prison. When we found the person,
+
+[01:19:32] Art Bell:  
+At least.
+
+[01:19:32] Edward A. Dames:  
+the person was murdered.
 
 [01:19:34] Art Bell:  
 Murdered.
