@@ -2320,10 +2320,10 @@ You know about six or seven years ago, I don't know if you're aware that the spa
 Yes,
 
 [02:48:10] Caller 35 (Ron):  
-I don't know if that would help you out because you know, do you remember that? I
+I don't know if that would help you out because you know, do you remember that?
 
 [02:48:15] Art Bell:  
-Remember such experiments and experiments with the manufacture of crystals and other things. Yes.
+I remember such experiments and experiments with the manufacture of crystals and other things. Yes.
 
 [02:48:21] Caller 35 (Ron):  
 Yeah, they said that they were going to pour these two ingredients together, and it was going to be as like hard as steel, but like aluminum. And I was wondering if that would help you out. Any you know, far back
