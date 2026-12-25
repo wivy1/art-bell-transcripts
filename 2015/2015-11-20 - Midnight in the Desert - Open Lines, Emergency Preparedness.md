@@ -2310,11 +2310,8 @@ Okay, I'm good with the four-day work week thing. Hello there. You're on the air
 [02:23:12] Caller 45:  
 Hey Art. Yes. Just wanted to call and say that I got to talk to Art Bell,
 
-[02:23:15] Art Bell:  
-And
-
-[02:23:16] Caller 45:  
-So glad you came back on the air.
+[02:23:15] Caller 45:  
+And so glad you came back on the air.
 
 [02:23:17] Art Bell:  
 Thank you, brother. Absolutely great, 16-year listener. Thank you for calling, and you're on the air. Hello.
