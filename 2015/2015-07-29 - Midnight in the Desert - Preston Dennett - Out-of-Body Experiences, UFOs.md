@@ -1216,13 +1216,22 @@ I love being here. Thank you very much.
 And we've got an international caller, I believe, on the line. Hello. Hello there. Are you there? Going once. Come on. I know you're there. Brendan. Brandon. Is that right? Brandon, are you there? No. I guess Brandon's not going to say anything. Okay. No problem. We can move on. And we've got a million calls here, so not sure where to go.
 
 [01:25:16] Art Bell:  
-Let's go to the phones and say hello there. You are on Midnight. Hello. Yes.
+Let's go to the phones and say hello there. You are on Midnight. Hello.
+
+[01:25:23] Caller 2 (Gary):  
+Yeah, Art?
+
+[01:25:23] Art Bell:  
+Yes.
 
 [01:25:25] Caller 2 (Gary):  
 Yeah. Hi. This is Gary out in Phoenix and some Roswells over there.
 
 [01:25:32] Art Bell:  
-Thank you for it.
+Thank you.
+
+[01:25:32] Caller 2 (Gary):  
+For you.
 
 [01:25:36] Caller 2 (Gary):  
 Yeah, this is one of my favorite subjects. I was back in. I've had like four out of body experiences. The first one was back in 1996 or 97, and I was having that sleep paralysis thing with the vibration, and I was always be terrified. It happened periodically throughout my life, and then I actually heard your program, and I forget who you had on there, but he was saying about directing your energy
