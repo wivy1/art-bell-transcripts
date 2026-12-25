@@ -130,7 +130,7 @@ Yes.
 Hold on.
 
 [00:31:26] Art Bell:  
-All right. Well, I'm, I'm going to give you about five seconds to get that radio turned off, sir.
+All right. Well, I'm going to give you about five seconds to get that radio turned off, sir.
 
 [00:31:30] Caller 2:  
 Okay. Yeah. Okay. Can you hear me now?
