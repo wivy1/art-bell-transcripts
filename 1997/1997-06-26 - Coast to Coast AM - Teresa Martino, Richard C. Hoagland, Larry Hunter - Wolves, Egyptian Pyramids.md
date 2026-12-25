@@ -1697,7 +1697,7 @@ October twentieth.
 It was October twentieth between nine thirty and noon. All right? So I didn't, I had never told Larry that the I had two other dates. The other date, and I again looked at the computer tonight just to refresh my memory. The dates and the times that this guard reported correspond exactly to the stellar cartography for the opening of that chamber or looking into it in October twentieth between nine thirty and noon, Cairo time.
 
 [02:16:12] Larry Hunter:  
-Richard, a piece that that intrigues me is is that they already know what's on the other side. The activity to me of Mister El Baz seems that he was either activating tonal or doing something in the way that was just not to fulfill Gantenbrink because to me Hawass already knew of the room down in the bottom and how it goes up over 250 feet. Okay, he had already seen on the other side. But this was a game that to me is being played by Hawass to milk the public and all these little things to get the hype up, but let them only see a little bit and then keep going and going into it.
+Richard, a piece that intrigues me is that they already know what's on the other side. The activity to me of Mister El Baz seems that he was either activating tonal or doing something in the way that was just not to fulfill Gantenbrink because to me Hawass already knew of the room down in the bottom and how it goes up over 250 feet. Okay, he had already seen on the other side. But this was a game that to me is being played by Hawass to milk the public and all these little things to get the hype up, but let them only see a little bit and then keep going and going into it.
 
 [02:16:51] Richard C. Hoagland:  
 All right, let me have you pause there. When Larry came back and reported this to me, my first question, as it would have been yours, Art, is, well, did you get the guard on tape? And Larry said, no.
@@ -1754,7 +1754,7 @@ Very good. They put bars up over the entry into the secret room of which has bee
 All right, but we had information. I'm going to do this. If you're not Richard,
 
 [02:22:57] Richard C. Hoagland:  
-Well, one one of the pieces of information was there was video, and in tracking through with this source, when the video was shot, what the video was shot of, it became apparent to me that the Schor people themselves had filmed and not realized they had filmed the digging in the late fall of 1996 of a shaft or a tunnel attempting to reach this so-called ISIS chamber from above.
+Well, one of the pieces of information was there was video, and in tracking through with this source, when the video was shot, what the video was shot of, it became apparent to me that the Schor people themselves had filmed and not realized they had filmed the digging in the late fall of 1996 of a shaft or a tunnel attempting to reach this so-called ISIS chamber from above.
 
 [02:23:29] Art Bell:  
 In other words, coming from digging a tunnel from the king's chamber.
@@ -1781,7 +1781,7 @@ Yep. Me too.
 They were up there in April of '96 with film cameras as part of Schor's expedition, right? And reported nothing unusual in the chamber just above the King's Chamber, right? In November of '96, when they were up there, they reported and they actually recorded certain tests, certain sound tests, that there was a long tunnel about 60 feet long, that had been dug parallel to the south wall of the Davison chamber, which fronts on that secret room about 100 feet beyond, if our calculations are correct. And it's what's below that passage that I have.
 
 [02:25:01] Larry Hunter:  
-That when Richard's doing his, I have mine, and when Richard's feeding me information, I'm seeing things that that I haven't revealed by the modern workers as to what he's really up to.
+That when Richard's doing his, I have mine, and when Richard's feeding me information, I'm seeing things that I haven't revealed by the modern workers as to what he's really up to.
 
 [02:25:13] Richard C. Hoagland:  
 Okay, so the sequence is important because remember, according to Larry's guard, his source in December of '96, El Baz and company went in on October 20th, and the Schor people reported that the digging didn't start until November, a few days later. So that's what got me very excited, and I've been attempting to get more of this video to verify it. I've now got some of it. I've actually been provided some of the Schor video, and yes, there is something going on this existing video. There were
@@ -1829,7 +1829,7 @@ Right now, I've got a fax coming to you or an email with three or more pictures 
 In other words, you have proof. They're rocks, yeah. Yeah, I've got one here. You have proof, and these are the rocks that they would have somehow disgorged from their position as they dig toward this chamber secretly.
 
 [02:29:17] Larry Hunter:  
-Right, but now the part that I was discussing with Richard is is that these rocks may be the last opening before they go in.
+Right, but now the part that I was discussing with Richard is that these rocks may be the last opening before they go in.
 
 [02:29:27] Art Bell:  
 So in other words, they may be just about to go in, or
@@ -1847,7 +1847,7 @@ Well, it's November of ninety six to June of ninety seven,
 And we just finally got the proof we need.
 
 [02:29:43] Larry Hunter:  
-Now, well, there's more. All right. So after I had got these photographs, and then I got to Richard. Part of the effort was to get me up there or my persons up there to video it, so that we had a cooperating of course evidence to go along with what Richard already had, but this was proved to be more difficult than you could imagine. Even with all my sources and the arrangements of things that that I could have done, it seemed to just shut down all around us.
+Now, well, there's more. All right. So after I had got these photographs, and then I got to Richard. Part of the effort was to get me up there or my persons up there to video it, so that we had a cooperating of course evidence to go along with what Richard already had, but this was proved to be more difficult than you could imagine. Even with all my sources and the arrangements of things that I could have done, it seemed to just shut down all around us.
 
 [02:30:14] Art Bell:  
 I understand you were followed in Egypt. Is that correct?
@@ -1904,7 +1904,7 @@ Yes, by the tourist police, of which I eventually went to and gave them the phot
 So you gave them the proof that Zahi was digging illegally.
 
 [02:32:37] Larry Hunter:  
-Well, I didn't say. Now you Art, be careful here. This is alleged in the way. All I can say is is that Hawass's signature is the only one that will allow that ladder to go up. Your inferences can go anywhere they want.
+Well, I didn't say. Now you Art, be careful here. This is alleged in the way. All I can say is that Hawass's signature is the only one that will allow that ladder to go up. Your inferences can go anywhere they want.
 
 [02:32:48] Art Bell:  
 All right, but Richard, you said earlier that Zahi is going to be greeted with the plea by the. Well,
@@ -1988,7 +1988,7 @@ Exactly, of which was supposed to have been done seven years ago.
 All right. Before we lose and before we lose the affiliates, there's a key thing here: the assistant managing editor of the Al-Wafd newspaper,
 
 [02:37:14] Larry Hunter:  
-Mohammed Sabri of Al-Wafd newspaper, which is one of the key Cairo newspapers, and the one to follow Hawass for a lot of years over the sabotage against the Sphinx that I reported years ago, that was broken by the people of Hawass, and because of the powerful foreplays of the minister Culture and several others. That that whole thing was suppressed, and the truth ever to be known will prove that the antiquities officials also broke the shoulder of the Sphinx to remove the only good man in antiquities, a doctor Ahmed Kudry.
+Mohammed Sabri of Al-Wafd newspaper, which is one of the key Cairo newspapers, and the one to follow Hawass for a lot of years over the sabotage against the Sphinx that I reported years ago, that was broken by the people of Hawass, and because of the powerful foreplays of the minister Culture and several others. That whole thing was suppressed, and the truth ever to be known will prove that the antiquities officials also broke the shoulder of the Sphinx to remove the only good man in antiquities, a doctor Ahmed Kudry.
 
 [02:37:43] Richard C. Hoagland:  
 Anyway, here this man, this assistant managing editor, is a longtime friend of Larry Hunter. Larry left a set of this evidence with Mohammed. I placed a call to his home phone this morning, Art, and what I'm going to attempt to do is to arrange an interview between you and this editor of this key Cairo newspaper, who has now launched his own investigation into this secret tunneling.
@@ -2123,7 +2123,7 @@ No, wait a minute. Back up, Larry. All right, you're talking about your sources 
 Absolutely, and I've got guards that have seen that, and I can give you background detail before you want to go on air with it.
 
 [02:48:14] Art Bell:  
-Well, how would he have gone into the room if he couldn't go up the tunnel and he had not yet dug the long tunnel that that we have revealed tonight? Off the grotto, on the descending passage
+Well, how would he have gone into the room if he couldn't go up the tunnel and he had not yet dug the long tunnel that we have revealed tonight? Off the grotto, on the descending passage
 
 [02:48:27] Larry Hunter:  
 Is the entrance that has been used for years. All right, and they have just recently installed iron bars over that to keep everyone out.
@@ -2282,7 +2282,7 @@ Well, I'm sure that causes a twitch in Richard's eye when he hears it,
 And a raised eyebrow at the very least.
 
 [02:54:59] Larry Hunter:  
-Now, I've done the broadcast a couple of years or last year or so on public television, of which it went bicycling, and I have no idea who ever saw it. But it was a program called Things You Should Know, and I discussed a lot of this on that program. But I know that the majority of very maybe few people have ever seen it. But I have copies of both of those TV tapings. It was two half-hour shows that that I did to cover the secret room and concept, and then the
+Now, I've done the broadcast a couple of years or last year or so on public television, of which it went bicycling, and I have no idea who ever saw it. But it was a program called Things You Should Know, and I discussed a lot of this on that program. But I know that the majority of very maybe few people have ever seen it. But I have copies of both of those TV tapings. It was two half-hour shows that I did to cover the secret room and concept, and then the
 
 [02:55:30] Richard C. Hoagland:  
 Area of my research. So the key thing here is that up until this night on your program, Art, this was hearsay. This is sources that cannot stand in front of a TV camera because pretty nasty things might happen. And a reliable, you know, independent Indiana Jones type archaeologist who can only come on media and discuss what he's been told, but he can't reveal the sources. So it basically is a stalemate. But tonight we have actual evidence of secret tunneling by a key director general of the you know Giza Plateau.

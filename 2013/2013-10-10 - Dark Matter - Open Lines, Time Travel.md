@@ -607,7 +607,7 @@ Oh, that's quite all right. Everybody's going to have their radio on. I know. Th
 I'm just calling about there was caves in the Midwest that you reported on years ago that they found like Egyptian artifacts. Whatever. Whatever become of that?
 
 [00:47:38] Art Bell:  
-I don't know. People are going to ask me these questions, and I, I'm sorry, I can't say. Well, you know, they're in a museum now, and you can see them. I don't know. I don't know. It's not a good, satisfying answer, but it's the only one I have.
+I don't know. People are going to ask me these questions, and I'm sorry, I can't say. Well, you know, they're in a museum now, and you can see them. I don't know. I don't know. It's not a good, satisfying answer, but it's the only one I have.
 
 [00:47:52] Caller 13:  
 Okay, Art. Thank you, sir.
@@ -664,7 +664,7 @@ Oh, it's Premiere Radio.
 Yeah, yeah. And is there any chance that you would be able to get that back? In any way whatsoever?
 
 [00:49:25] Art Bell:  
-No, no way, no way. In fact, they won't even stop playing my Saturday show If they keep playing my Saturday show, I'm gonna, I'm gonna sort of keep. I'm gonna send them email and email and email until they tag it with for modern, up to date material. Please tune to Sirius XM 109 after the Saturday show. You know,
+No, no way, no way. In fact, they won't even stop playing my Saturday show If they keep playing my Saturday show, I'm gonna sort of keep. I'm gonna send them email and email and email until they tag it with for modern, up to date material. Please tune to Sirius XM 109 after the Saturday show. You know,
 
 [00:49:45] Caller 14 (Andy):  
 I would actually love it if you had a 24/7 Art Bell channel on Sirius where you played your live shows, a mix of the old shows. I think would be great.
@@ -855,7 +855,7 @@ I know they had bad weather.
 Yeah,
 
 [01:01:30] Art Bell:  
-I know, but you-you would think, though, you would-wouldn't you think that, you know, I mean, cattle are used to weathering storms, right?
+I know, but you would think, though, you would-wouldn't you think that, you know, I mean, cattle are used to weathering storms, right?
 
 [01:01:38] Caller 18:  
 Well, you get that cold and that-that much snow, they can't move around. They can't move around. They can't get any blood flowing. They can't get no blood flowing. They can't stay warm. They all huddle together, but they-they do freeze. I'm not-that happened in the out in the West a lot back back in the olden days. The reason I called tonight, I'm one of them lucky people. I have seen a Bigfoot, a Sasquatch.

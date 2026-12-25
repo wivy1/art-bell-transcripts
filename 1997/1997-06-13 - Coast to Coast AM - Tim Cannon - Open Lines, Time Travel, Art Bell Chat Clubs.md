@@ -1308,7 +1308,7 @@ My God! Influence our elections?
 Yes.
 
 [01:28:04] Art Bell:  
-You're as bad as a Chinese. Well, listen. I I've got to run. But I am honored to have spoken to you. And again, you are from the year
+You're as bad as a Chinese. Well, listen. I've got to run. But I am honored to have spoken to you. And again, you are from the year
 
 [01:28:15] Caller 14 (Mike):  
 2055\.
@@ -1878,7 +1878,7 @@ Oh my!
 That I really didn't get.
 
 [01:55:19] Art Bell:  
-Oh my! Ah, so so what happened?
+Oh my! Ah, so what happened?
 
 [01:55:24] Caller 21:  
 Well, I just kind of sat in my car for a little while, trying to you know work something out in my mind, and I just thought you know, it's no good for me to turn around.
@@ -2237,7 +2237,7 @@ All right,
 You'll know.
 
 [02:16:37] Art Bell:  
-All right, you've given us lots to go on. Thank you very much. Wow. Well, we don't have long to wait to find out about some of this, huh? He was reading and omitting a name from a newspaper days from now. Wow. I'm sorry, folks. Sometimes I do things that that blow me away. It's the nature of the programs. I did not expect what I'm getting. That's the way to wow.
+All right, you've given us lots to go on. Thank you very much. Wow. Well, we don't have long to wait to find out about some of this, huh? He was reading and omitting a name from a newspaper days from now. Wow. I'm sorry, folks. Sometimes I do things that blow me away. It's the nature of the programs. I did not expect what I'm getting. That's the way to wow.
 
 [02:17:14] Art Bell:  
 East of the Rockies, you're on the air. Hi.
@@ -2345,7 +2345,7 @@ You mean Americans can win without answering it?
 Yes.
 
 [02:20:17] Art Bell:  
-Hey, that that really sucks.
+Hey, that really sucks.
 
 [02:20:19] Caller 26:  
 I know. I found it really weird, but the equation is multiply twenty four by six, then add three eighty eight, divide that by seven, and subtract thirty eight. You know what that comes up to?
@@ -2369,7 +2369,7 @@ Which means what?
 I have no idea.
 
 [02:20:40] Art Bell:  
-Well, anyway, so so at least we've given the Canadians the right answers, so they don't have to fool around with us. I mean, that's not fair.
+Well, anyway, so at least we've given the Canadians the right answers, so they don't have to fool around with us. I mean, that's not fair.
 
 [02:20:48] Caller 26:  
 I just found it very odd. I didn't know if you would find it kind of odd that maybe you know that Kinko's would put that kind of a I don't know what you want to call it. Is it a
@@ -2474,7 +2474,7 @@ I mean, like two and two, something like that.
 I guess we're making it tough on ourselves, but they're all they all look something like that. They all come out looking like three or four different equations to get to an answer. It's very, very common up here.
 
 [02:25:14] Art Bell:  
-Ah, so you're all all the way over in Montreal, Quebec, right? What station do you manage to hear us on there?
+Ah, so you're all the way over in Montreal, Quebec, right? What station do you manage to hear us on there?
 
 [02:25:21] Caller 28 (Dave):  
 I get you on 620 out of Burlington, Vermont.
@@ -2525,7 +2525,7 @@ Yes, sir.
 If you think I'm wasting my time or your time, why are you listening?
 
 [02:27:51] Caller 29:  
-Because I'm addicted to your show, but that's beside the point. What my my point was that there is no yesterday. There is no tomorrow.
+Because I'm addicted to your show, but that's beside the point. What my point was that there is no yesterday. There is no tomorrow.
 
 [02:27:59] Art Bell:  
 How do you know?
@@ -2558,7 +2558,7 @@ I've heard a lot of phrases.
 Yeah. Well, I like I said, it's just my two cents worth. But
 
 [02:28:21] Art Bell:  
-well, no, I'm I'm happy for you to throw in your two cents worth. But how can you be sure? Well, I just-I mean, that's an honest question. How can you be sure?
+well, no, I'm happy for you to throw in your two cents worth. But how can you be sure? Well, I just-I mean, that's an honest question. How can you be sure?
 
 [02:28:33] Caller 29:  
 Well, the if you stay up all night, you realize that there is no yesterday and tomorrow. It just keeps going round and round, and it's just now.
@@ -2645,7 +2645,7 @@ Oh my, Tim! Do they have meeting places and dates for Las Vegas and L.A.?
 Las Vegas, yes, it's up on our website. Again, you can call our 800 number. Let me explain what happens when you call the 800 hundred number, you'll get the—
 
 [02:35:28] Art Bell:  
-Well, I, I can tell you one thing that'll happen: you're going to get charged a lot of money.
+Well, I can tell you one thing that'll happen: you're going to get charged a lot of money.
 
 [02:35:33] Tim Cannon:  
 Well, what happens is, is you'll get the individual clubs in the area that you're located in, and the local number that you can contact each individual.
@@ -2750,7 +2750,7 @@ No, but let me write that down. That sounds like a good idea.
 All right, give out the eight hundred national number again.
 
 [02:38:17] Tim Cannon:  
-Again, this is the eight hundred number. If you're interested in forming a club in your in your area of the country, or you might just keep the the number handy and check on it from time to time because, like I said, we have clubs that are in the process of forming, and as soon as they get all their their paperwork done and are ready to take off, you can call and get hooked up with those folks. And the number is 1-800-881. Excuse me, 881-4515.
+Again, this is the eight hundred number. If you're interested in forming a club in your area of the country, or you might just keep the number handy and check on it from time to time because, like I said, we have clubs that are in the process of forming, and as soon as they get all their paperwork done and are ready to take off, you can call and get hooked up with those folks. And the number is 1-800-881. Excuse me, 881-4515.
 
 [02:38:49] Art Bell:  
 Do it again.
@@ -2912,7 +2912,7 @@ Ah, not really.
 That's why I hung up on you.
 
 [02:44:00] Caller 17 (Pat):  
-Oh, well, I was calling on the on the eight hundred line too.
+Oh, well, I was calling on the eight hundred line too.
 
 [02:44:03] Art Bell:  
 Well, you didn't get through on that line, though. You were through on this line, and the reason I hung up on you is because this is for time travelers only.
@@ -3175,7 +3175,7 @@ Catch it out of the corner of your eye, sure.
 That is how, because I actually saw myself. I caught a glimpse of myself go by. Six months ago, I saw myself go by. What years ago? But it was a glimpse of a shadow. And then my past person went upstairs and saw my kids, and actually gave one of them a whack in the butt. And that's when, and the kid felt it, and that's when I was, you know, as my old self. That's kind of I was amazed that she could feel it, that she felt it.
 
 [03:00:52] Art Bell:  
-That is absolutely astounding. I want to thank you very much for calling. We're getting beginning to get woefully short on time here. Sorry, but you know I've always thought that that if you could travel in time, you might not be able to be seen. And yet he said you could get a glimpse, or there could be a physical touch. Fascinating. East of the Rockies, you're on the air. Hi.
+That is absolutely astounding. I want to thank you very much for calling. We're getting beginning to get woefully short on time here. Sorry, but you know I've always thought that if you could travel in time, you might not be able to be seen. And yet he said you could get a glimpse, or there could be a physical touch. Fascinating. East of the Rockies, you're on the air. Hi.
 
 [03:01:27] Caller 34:  
 Good morning, Art Bell, and I am visible.
@@ -3229,7 +3229,7 @@ Wait a minute, I've got it! I've got it! I've got it! `www.artbell.com`
 Not quite close. But the Antichrist would be coming to save the world, the Earth.
 
 [03:03:14] Art Bell:  
-Yeah, well that that would be that would be the story.
+Yeah, well that would be the story.
 
 [03:03:17] Caller 34:  
 Well, this is what I'm saying. But what I'm getting at, Art, this thing has so much logic in it; it is scary. I mean, it's frightening, and that's why.

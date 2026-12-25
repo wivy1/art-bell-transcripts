@@ -785,7 +785,7 @@ Ah, so all the minerals then,
 Everything. Yeah, well, everything except the hydrogen, and the helium, basically, a little bit of lithium, beryllium, but basically everything else was formed in the center of a star, blown out into space, and then came back together again to form our solar system. We're all stardust.
 
 [00:59:37] Art Bell:  
-Dr. Lopez, our scientists, and you're one of them, have always thought that our sun was sort of a middle or small, relatively smaller sun that was extremely stable. In other words, that we didn't have to worry about it going one day berserk, in one form or another. But then, then a couple, few years ago, I began to hear That scientists were finding other suns that they thought were stable, just like ours, that suddenly would go kind of berserk and belch at belch out into space, and obviously, if there were planets, they would be consumed, destroyed. Well, suns just like ours.
+Dr. Lopez, our scientists, and you're one of them, have always thought that our sun was sort of a middle or small, relatively smaller sun that was extremely stable. In other words, that we didn't have to worry about it going one day berserk, in one form or another. But then a couple, few years ago, I began to hear That scientists were finding other suns that they thought were stable, just like ours, that suddenly would go kind of berserk and belch at belch out into space, and obviously, if there were planets, they would be consumed, destroyed. Well, suns just like ours.
 
 [01:00:20] Ramon E. Lopez:  
 Sun-like stars. Actually, people have been studying them for about thirty or so years, looking at stars of similar mass and luminosity as our sun, and there are variation in behaviors, and we do know that some are more variable than our own star. Our star is a fairly stable star, but even our own sun is variable. I mean, it does change over time. It does have these eruptions, like that prominence and the coronal mass ejections that go out into space. They're not powerful enough to cause any serious damage to planets, unless you, of course, you got humans with technology that could be damaged. That's a different story. But we do know that other stars, like our sun, do have variable outputs, and our own sun has a variable output. But
@@ -815,7 +815,7 @@ No, you wouldn't think so.
 It's not. Yeah, it's going to be a very very small effect.
 
 [01:02:27] Art Bell:  
-All right, doctor, hold hold tight. We're at the bottom of the hour. We'll be right back. Doctor Ramon E. Lopez is my guest, and we're talking about what else? The sun up there. You ought to see this photo. Nice.
+All right, doctor, hold tight. We're at the bottom of the hour. We'll be right back. Doctor Ramon E. Lopez is my guest, and we're talking about what else? The sun up there. You ought to see this photo. Nice.
 
 [01:04:30] Art Bell:  
 Dr. Ramon E. Lopez is here. He's a distinguished professor in the Department of Physics, University of Texas El Paso, and we're talking about the sun. And one of the reasons we're talking about sun is what happened today. You go take a look. We've got it on the website right now. There was an eruption on the sun thirty times the size of Earth. Fortunately, it doesn't look like it was aimed at us, but it could as easily have been. It's like letting a gun fall on the floor and a bullet just goes, you know, wherever it goes, right? Hopefully, it won't be into you, but you never know that for sure. It's kind of a little like that.
@@ -1148,7 +1148,7 @@ There are, yeah, there's a lot of people who think there's there's evidence of t
 Was or is? Yeah, bacterial life. I I would be surprised if there was anything that would leave large fossils. But bacteria leave their own kind of fossils, and I think that we will find that there was bacterial life on Mars, and there may still be bacterial life on Mars. I think that when we go to Europa, one of the moons of Jupiter, that has an ocean underneath a layer of ice, we we are going to go there. We are going to get something to drill through the ice or melt its way through the ice and explore that ocean. I think we're going to find life there too.
 
 [01:33:58] Art Bell:  
-There was this story about I don't know three weeks a month ago, doctor, that said that it's possible that Mars ice caps are going to melt. And I was thinking about that. And did did you happen to see that story?
+There was this story about I don't know three weeks a month ago, doctor, that said that it's possible that Mars ice caps are going to melt. And I was thinking about that. And did you happen to see that story?
 
 [01:34:17] Ramon E. Lopez:  
 No, I didn't. But the Martian ice caps do go through phases where they really shrink dramatically.
@@ -1160,7 +1160,7 @@ Now, wouldn't that relate back to the sun, perhaps?
 Yes and no. I mean, it's just the Martian seasons. The Martian seasons are more accentuated than ours, but I don't think it's because of any significant change in the sun. Well,
 
 [01:34:40] Art Bell:  
-That's what the story seemed to attribute it to, and and I thought, gee whiz, if there you know that much change is going to occur on Mars, what's going to happen here? They didn't mention that in the story. So
+That's what the story seemed to attribute it to, and I thought, gee whiz, if there you know that much change is going to occur on Mars, what's going to happen here? They didn't mention that in the story. So
 
 [01:34:48] Unknown Speaker 7:  
 Yeah,
@@ -1319,7 +1319,7 @@ Right.
 And that event actually, you know, made CBS Evening News.
 
 [01:50:03] Art Bell:  
-I know, and you know, though they they're very reluctant to ever admit that that happens. How come?
+I know, and you know, though they're very reluctant to ever admit that that happens. How come?
 
 [01:50:10] Ramon E. Lopez:  
 Well, it's really hard to determine, first of all, why a satellite fails unless you can go out and grab it and bring it back. The scientific community is fairly convinced that Telstar 401 and Galaxy 4 and a few of these others are space weather related. But insurance companies often have a clause about acts of God and things like that. Space weather is still considered to be an act of God. It's a lot safer to claim it's engineering issues rather than the environment because you want your insurance company to pay up.
@@ -1385,7 +1385,7 @@ Of course.
 And the heavens were there, and I'm sure that from the very earliest times, people looked up and wondered what this was, and did it have some effect on us, or was there a way of telling the future? Chinese astrologers used to observe sunspots as part of their regimen of astronomical data collection, not for science as we know it, but for casting the horoscope for the emperor. So, people are always in search of explanations.
 
 [01:54:59] Art Bell:  
-Well, there you go. That that goes to behavior, right? Or let's see, maybe behavior is the right word. Ah, predicted effect on behavior.
+Well, there you go. That goes to behavior, right? Or let's see, maybe behavior is the right word. Ah, predicted effect on behavior.
 
 [01:55:10] Ramon E. Lopez:  
 But here again, where does you know the role of self fulfilling prophecy? If you tell people now is the time that you should launch an attack on the neighboring kingdom because the stars are right, well then the king might actually do it, and then people say, "Aha! You see, the stars were right, and so we had a war."
@@ -1718,7 +1718,7 @@ Is the ozone above North America still thinning as we speak, or has it begun to 
 Sorry, Art, you're outside of my expertise. I had read some stuff about the Antarctic ozone hole, but I really don't know about the Northern Hemisphere observations, so I can't really answer that.
 
 [02:23:03] Art Bell:  
-I see. Well, yes, there has been a depletion, I know, across North America, but I'll I'll ask around about that one. And again, going back to we were discussing. Remember, Gravity and magnetic field. There's no relationship, as far as you know, between gravity and the magnetic field of a given planet.
+I see. Well, yes, there has been a depletion, I know, across North America, but I'll ask around about that one. And again, going back to we were discussing. Remember, Gravity and magnetic field. There's no relationship, as far as you know, between gravity and the magnetic field of a given planet.
 
 [02:23:24] Ramon E. Lopez:  
 That's correct. Now, now, how? Well, although the outer planets have got bigger magnetic fields...
@@ -1964,7 +1964,7 @@ That's fine.
 And to some degree, they're based in science. But like all of us, you know, we all have our own point of view around politics and what we think we should be doing. And I tend to be a supporter of the administration in general.
 
 [02:41:01] Art Bell:  
-Okay, all right, so so you you sort of you may disagree scientifically if it's suggested to you that a man's hand has no effect on what's going on right now.
+Okay, all right, so you sort of you may disagree scientifically if it's suggested to you that a man's hand has no effect on what's going on right now.
 
 [02:41:19] Ramon E. Lopez:  
 I would disagree scientifically. Yes.

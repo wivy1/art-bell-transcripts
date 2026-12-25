@@ -794,7 +794,7 @@ Give me the righteous way.
 Well, I'm basically saying that it's you shouldn't believe me. That the test of these spiritual teachings is not whether Granddaddy told Daddy told you. The test is does it work in your life?
 
 [01:52:52] Art Bell:  
-Yes, yes. All right. So, so there you are behind the slow guy. What should be done?
+Yes, yes. All right. So there you are behind the slow guy. What should be done?
 
 [01:52:56] Stan Tenen:  
 Well, what you can do, and you can adapt this to your own circumstances, is the first thing you do is you form in your mind clearly, without just being random and aggressive, that you really want to pass this guy. That this you notice that that you're going slow, and you form a thought that you know it'd be really nice if we get past this guy, and you look around for alternatives, and you obviously find that you can't pass, or there's a cop. That's, it's a cop you're following. You know, you can't pull out the Tommy gun, right? Or you shouldn't. Anyway, so you first you do the mental work, then you basically do the physical work. You follow this person. You don't try to blow them away. You don't try to cut around them. You actually put the effort into drive safely behind them.
@@ -1427,13 +1427,13 @@ Yeah, it's about two blocks from where I live, and I drove by there. And there's
 Really? All right. Well, why don't you go into the building and ask? Okay.
 
 [02:47:42] Caller 8:  
-I also had one one thing for you. Do you do you have get Nickelodeon? That the Cartoon Channel thing that.
+I also had one thing for you. Do you have get Nickelodeon? That the Cartoon Channel thing that.
 
 [02:47:51] Art Bell:  
 Yes, I have it.
 
 [02:47:52] Caller 8:  
-There's a show on there I wanted to recommend to you. That's a really wild cartoon show called Kablam! But they have like five different cartoon features that are on there on every one. And there's one that's called Prometheus and Bob. That is a it's an a gray alien who this is done in claymation who is trying to teach a Neanderthal man different things, and the titles of the episodes are done like in crop circles. It's it's really interesting. It's on Friday and Saturday evenings, and you got to check it out. It's pretty it's pretty entertaining.
+There's a show on there I wanted to recommend to you. That's a really wild cartoon show called Kablam! But they have like five different cartoon features that are on there on every one. And there's one that's called Prometheus and Bob. That is a it's an a gray alien who this is done in claymation who is trying to teach a Neanderthal man different things, and the titles of the episodes are done like in crop circles. It's really interesting. It's on Friday and Saturday evenings, and you got to check it out. It's pretty entertaining.
 
 [02:48:33] Art Bell:  
 All right, if I get a chance, I certainly will. Thank you very much for the call. I had heard that might be the new AudioNet building in Dallas. That may or may not be true, but it is intriguing. A first time caller line, you're on the air. Hi.
@@ -1547,7 +1547,7 @@ Hey, I heard you heard most of the program with Stan.
 Yes.
 
 [02:52:06] Caller 11 (Kevin):  
-There is just a few facts that people are are missing. I mean, I've researched this real heavily. As I have tried to tell you in the past, I've got a lot of information for you.
+There is just a few facts that people are missing. I mean, I've researched this real heavily. As I have tried to tell you in the past, I've got a lot of information for you.
 
 [02:52:16] Art Bell:  
 Yes.
@@ -1658,7 +1658,7 @@ I've heard of it. Yes.
 Okay. Well, I have information. I didn't know if the woman. It was found in 1927 by an explorer in British Honduras when they were looking for the lost continent of Atlantis, and they found a city there, covered over Incan city, but of course it wasn't Atlantis. And on the explorer's stepdaughter's 17th birthday, she saw a light glistening out of the forest. The forest was very thick and dense; it had been covered over for hundreds or thousands of years, almost like a laser beam. Winds up the sun was hitting the skull inside of a temple. They excavated. It took them several days, and it took them two days to get the rocks off the altar, and they found this skull, which under the microscope shows no polishing, completely unexplainable.
 
 [02:57:53] Art Bell:  
-Oh, I know. I, I've had, uh, thank you, guests on my show, a gal from Texas who is in possession of a crystal skull, thought to be about thirteen thousand years old, and as a matter of fact, there is a picture. I think it still might be on the website of that crystal skull. I scanned it, and it is quite remarkable. And it is thought that if ever these crystal skulls, mythology for you, are gathered together in one place, something very special will occur. It's just mythology, but they are very, very unusual. First-time caller line, you're on the air. Hi,
+Oh, I know. I've had, uh, thank you, guests on my show, a gal from Texas who is in possession of a crystal skull, thought to be about thirteen thousand years old, and as a matter of fact, there is a picture. I think it still might be on the website of that crystal skull. I scanned it, and it is quite remarkable. And it is thought that if ever these crystal skulls, mythology for you, are gathered together in one place, something very special will occur. It's just mythology, but they are very, very unusual. First-time caller line, you're on the air. Hi,
 
 [02:58:34] Caller 13:  
 hi. I'm really into the works of Zecharia Sitchin.
@@ -1667,7 +1667,7 @@ hi. I'm really into the works of Zecharia Sitchin.
 Yes, I've had him as a guest several times.
 
 [02:58:40] Caller 13:  
-Yes, I've heard him once on your show. he's he's really great. what I find is like all these things with Mars and everything that's going on. I think that that difference between church and science they kind of really explain themselves out if you think of the kind of the link that Zecharia Sitchin kind of did. Because when I don't know if it makes a lot of sense to me about you know the planets and everything. If a fallen angel fell from a planet that came in closer to us, like the 12th planet.
+Yes, I've heard him once on your show. he's really great. what I find is like all these things with Mars and everything that's going on. I think that that difference between church and science they kind of really explain themselves out if you think of the kind of the link that Zecharia Sitchin kind of did. Because when I don't know if it makes a lot of sense to me about you know the planets and everything. If a fallen angel fell from a planet that came in closer to us, like the 12th planet.
 
 [02:59:09] Art Bell:  
 Sure.
@@ -1985,7 +1985,7 @@ Mm-hmm.
 And one of the things that he mentioned was that he's basically pissed off right now that that they didn't land in Cydonia, and he did pretty much acknowledge that that the Pathfinder is doing its job. He said he's pretty upset about the fact that it's pretty much a replay of the ' 70s mission, and he also spoke of his of the lack of acknowledgement for the people who were recently killed under mysterious circumstances, who worked for NASA. And
 
 [03:21:14] Art Bell:  
-well, I'm surprised if if that is his attitude that he didn't that he hasn't called me. I would find that very surprising. So he acknowledged that Pathfinder has in fact landed on Mars.
+well, I'm surprised if that is his attitude that he didn't that he hasn't called me. I would find that very surprising. So he acknowledged that Pathfinder has in fact landed on Mars.
 
 [03:21:27] Caller 19 (Ray):  
 Yeah, his exact words were, "I'm I'm peeved about that," and that really surprised me too because I know that he's been giving a lot of scoops to your show and he's been spending a lot of time talking to you and about this particular mission and and I've been keeping up with this as much as I can on your show. So I guess my concern was that, that you know, with his statements on a, on another show about the, the people and the possible conspiracy with their deaths and everything that, that he's putting himself in a pretty, pretty risky position too.

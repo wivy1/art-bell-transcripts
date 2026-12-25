@@ -38,7 +38,7 @@ Well, I like his story already because that's what I would have done if I if I e
 Howdy, Art.
 
 [00:07:41] Art Bell:  
-Howdy. Do you want to give your first name or any name, or just just be Mr. X, or what do you want to do?
+Howdy. Do you want to give your first name or any name, or just be Mr. X, or what do you want to do?
 
 [00:07:48] Witness X:  
 Yeah, that's fine. You can. I'll just be anonymous.
@@ -374,7 +374,7 @@ All right. Good night, Mister X, who doesn't want to be known, nor does he want 
 Tell you what, you be honest with yourself. What would you have done in that man's position, anything really different? Would you have been brave? Would you have walked up to this creature and talked to it? Well, you may be telling yourself that, but I wouldn't have done it, and I doubt many of you would either. So, I found his reactions to be right on the money.
 
 [00:25:25] Art Bell:  
-Now there it is, by direct order. All right. Once again, we have the story we just heard from Witness X about Bigfoot. Make of it what you will. Peter Davenport remains on the line with us, and now Peter brings us an expert in Bigfoot. As a matter of fact, I guess he's a representative of the Bigfoot Field Researchers Organization. He he heads it. His name is Matthew Moneymaker, which is a really cool name from Orange County, California. And are you Matthew? Are you you're not you're not related Alan Greenspan or anything, are you? Matthew, are you there?
+Now there it is, by direct order. All right. Once again, we have the story we just heard from Witness X about Bigfoot. Make of it what you will. Peter Davenport remains on the line with us, and now Peter brings us an expert in Bigfoot. As a matter of fact, I guess he's a representative of the Bigfoot Field Researchers Organization. He heads it. His name is Matthew Moneymaker, which is a really cool name from Orange County, California. And are you Matthew? Are you you're not you're not related Alan Greenspan or anything, are you? Matthew, are you there?
 
 [00:26:13] Matthew Moneymaker:  
 Yes. Can you hear me?
@@ -647,7 +647,7 @@ What did you stumble into?
 Well, because of the the book and the attention that it brought, some people who were the owners of a skull, a very special skull, contacted me and asked if they could have a meeting with me. They wanted to show it to me. They were of the opinion that it might be not entirely human, and they wanted some verification from somebody who would know a little bit more about it than they did, because of my book. As as you know, it it deals a lot with both bones and genetics, and so that was the two things that were pretty much required to find out what this skull really was. So they showed it to me, and as soon as I laid eyes on it, I was absolutely enthralled, particularly with the eye sockets, which is what I saw first. My father was an optometrist. I know what eyes are about. I know what eyes are supposed to look like, and I knew that these were absolutely unearthly eyes.
 
 [00:53:01] Art Bell:  
-Okay, let let me stop you before we even get any further.
+Okay, let me stop you before we even get any further.
 
 [00:53:04] Lloyd Pye:  
 Sure,

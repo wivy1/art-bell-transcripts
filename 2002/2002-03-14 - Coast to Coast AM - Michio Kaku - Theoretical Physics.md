@@ -794,7 +794,7 @@ If my webmaster was at home, he's en route right now.
 Oh, send me email then, and just...
 
 [00:53:44] Art Bell:  
-I would be glad to do that. But but I mean, you must admit that's very interesting when you're talking about a non-locality, non-local universe that there could be an anticipatory rise prior to an event of that sort. Would suggest all kinds of interesting things about time and.
+I would be glad to do that. But I mean, you must admit that's very interesting when you're talking about a non-locality, non-local universe that there could be an anticipatory rise prior to an event of that sort. Would suggest all kinds of interesting things about time and.
 
 [00:54:00] Unknown Speaker 4:  
 Right.
@@ -818,7 +818,7 @@ Well, `mkaku.org`, `m-k-a-k-u.org` is my webpage, and my email address is on it.
 Oh, by the way, I'm getting a lot of Fast Blast computer messages here as we're on the air, saying that there are a bunch of people in. I guess you have a chat room on your website?
 
 [00:54:50] Michio Kaku:  
-That's right. People can chat on my on my web page.
+That's right. People can chat on my web page.
 
 [00:54:54] Art Bell:  
 So I guess they're in there right now talking, and I imagine now that we have mentioned it, there's going to be a lot of people in there. That's `mkaku.org`. Yeah, m
@@ -827,7 +827,7 @@ So I guess they're in there right now talking, and I imagine now that we have me
 K a k u. Dot org. Right, it's a chat room there, so you can be in contact with other people who like to talk about these weird things.
 
 [00:55:10] Art Bell:  
-And that's going on right now, folks. If you've got a computer, and we've got a link to `mkaku.org` on my website, if you want to go that direction, right under a Dr. Kaku's name. Okay. So back for a second to this this internet because I wanted to finish up there. Here we have this professor getting ready to put the chip in. It's the first step. How do you look at the possibility of eventually humans interfacing directly with the internet?
+And that's going on right now, folks. If you've got a computer, and we've got a link to `mkaku.org` on my website, if you want to go that direction, right under a Dr. Kaku's name. Okay. So back for a second to this internet because I wanted to finish up there. Here we have this professor getting ready to put the chip in. It's the first step. How do you look at the possibility of eventually humans interfacing directly with the internet?
 
 [00:55:44] Michio Kaku:  
 Well, I think that there's nothing technically preventing it. There are technical hurdles. For example, the human neurons are very small compared to squid neurons. They dry up very quickly. You have to bathe them constantly in fluids and nutrients. It's very hard to keep alive human neurons. But there's no stumbling block. There's no nothing in the laws of physics that says you can't hook up the central nervous system to a chip. The problem is we have not deciphered the spinal cord. Think of all the cables that go into New York City. If you were to cut all the cables that went into New York City, and you were to have to resplice them, it would take you 100 years to try to figure out where each wire went into another wire into New York City, right?

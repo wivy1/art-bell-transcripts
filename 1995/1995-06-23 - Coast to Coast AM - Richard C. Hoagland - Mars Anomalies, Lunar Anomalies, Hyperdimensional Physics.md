@@ -1122,7 +1122,7 @@ Amazing you should notice that. And the fact that NASA has been run by scientist
 You know what I'm basically painting here is where a few have made decisions for the many, in in a manner in which Thomas Jefferson I'm sure is spinning in his grave tonight, because the upside of walking into these ruins of of basically reading the libraries, of putting this extraordinary legacy to use for the benefit of Americans and all mankind, we have paid dearly for thirty years of retarded information and lack of progress in so many fields. Given even a look at one of the so-called books in this library, of which there have to be many, because you can't build the kind of civilization that we seem to be seeing in terms of these ruins without incredible long-term recording and preservation of information, i.e., libraries.
 
 [01:07:49] Art Bell:  
-Sure. All right. So then, I guess that theory extends across from the the remains, the ruins on Mars, to what you have now found on the moon.
+Sure. All right. So then, I guess that theory extends across from the remains, the ruins on Mars, to what you have now found on the moon.
 
 [01:08:02] Richard C. Hoagland:  
 Well, we haven't finished with Mars Observer.
@@ -1291,7 +1291,7 @@ And maybe what happened to the missing Mars Observer.
 Uh huh.
 
 [01:20:13] Richard C. Hoagland:  
-Anyway, let me continue. When this thing happened, which was the May- in the spring of 1990, when when Hubble was launched in April, and a few weeks later they they announced that this mirror had this incredible flaw, that they just didn't get around to catching.
+Anyway, let me continue. When this thing happened, which was the May- in the spring of 1990, when Hubble was launched in April, and a few weeks later they announced that this mirror had this incredible flaw, that they just didn't get around to catching.
 
 I and a number of other people who have worked with with amateurs to make telescope mirrors, you know, frankly, didn't buy it because, you know, we we live in an era where every imaginable test was and could have been performed on this mirror. It was the heart of the system.
 
@@ -1409,7 +1409,7 @@ And you know that in the wake of Challenger, this nation, in the words of Scotty
 That's true.
 
 [01:25:48] Richard C. Hoagland:  
-All right, we had pegged all our hopes, we meaning the country, on the shuttle, which is called technically the Space Transportation System, which is why shuttle missions have numbers. Like the the current mission of the shuttle, which was supposed to have been launched this afternoon and is being held up at the Cape because of bad weather, is called STS-71, which for Space Transportation System number 71.
+All right, we had pegged all our hopes, we meaning the country, on the shuttle, which is called technically the Space Transportation System, which is why shuttle missions have numbers. Like the current mission of the shuttle, which was supposed to have been launched this afternoon and is being held up at the Cape because of bad weather, is called STS-71, which for Space Transportation System number 71.
 
 [01:26:11] Art Bell:  
 Right.
@@ -1760,7 +1760,7 @@ Well, either way, Richard.
 That mirror and that telescope.
 
 [01:43:21] Art Bell:  
-Either way, they they fixed it, right?
+Either way, they fixed it, right?
 
 [01:43:23] Richard C. Hoagland:  
 No, no, no, no, no, no, no. They did not fix it.
@@ -1784,7 +1784,7 @@ No, understand that.
 The mirror will have the flaw.
 
 [01:43:31] Art Bell:  
-I understand that, but they, they, they claim to have put in corrective lenses.
+I understand that, but they claim to have put in corrective lenses.
 
 [01:43:35] Richard C. Hoagland:  
 Well, it's basically spyglass.
@@ -1840,7 +1840,7 @@ Yes,
 And beam the lasers down the tube like the little can and the candle. You can test it in orbit, provided somebody really wants to.
 
 [01:45:09] Art Bell:  
-All right. All right. Now let, let us leave this for a second, and let me ask you this: The Hubble is now sending back high-resolution photographs, so stunning images, so better
+All right. All right. Now let us leave this for a second, and let me ask you this: The Hubble is now sending back high-resolution photographs, so stunning images, so better
 
 [01:45:19] Richard C. Hoagland:  
 Than they were designed.
@@ -2021,10 +2021,10 @@ Comets have lots of water, and nobody could detect any water in these impacts. N
 Okay.
 
 [01:52:09] Richard C. Hoagland:  
-The, the bottom line is that there are two space programs. There's the program for the insiders, and then there's the one we get to see. There's the fun and games of going up and visiting the Russians.
+The bottom line is that there are two space programs. There's the program for the insiders, and then there's the one we get to see. There's the fun and games of going up and visiting the Russians.
 
 [01:52:18] Art Bell:  
-Yeah, I, I can really believe that. I mean, I'm sure.
+Yeah, I can really believe that. I mean, I'm sure.
 
 [01:52:21] Richard C. Hoagland:  
 Well, the data is showing us.
@@ -2091,7 +2091,7 @@ Oh, no, no, no, no, no! That's a complete-
 That's a misquote.
 
 [01:53:45] Richard C. Hoagland:  
-Yeah, that, that is a misquote.
+Yeah, that is a misquote.
 
 [01:53:46] Art Bell:  
 Okay.
@@ -2109,7 +2109,7 @@ For a variety of private reasons, and to reinvent the wheel with a thirteenth mi
 I'd like to know some of those reasons. I mean, what did anybody ever find on the moon that was valuable, or that was marketable, or that was commercially viable? Why would private companies want to go to the moon?
 
 [01:54:17] Richard C. Hoagland:  
-Well, for instance, there is a company in Washington called LunaCorp, which had a press conference about a year ago, and as staffed and has a board of directors loaded with ex-NASA folks who are very tired of NASA and, and the bureaucracy and the fact that the program is so big and so expensive and is not doing anything.
+Well, for instance, there is a company in Washington called LunaCorp, which had a press conference about a year ago, and as staffed and has a board of directors loaded with ex-NASA folks who are very tired of NASA and the bureaucracy and the fact that the program is so big and so expensive and is not doing anything.
 
 They put together a program called LunaCorp, and they want to basically build a robot rover, land it on the moon, designed Carnegie Mellon by a very good robotic scientist over there. That at least I know him by reputation.
 
@@ -2137,7 +2137,7 @@ Before we get to the moon, let me clear up a couple of things that have just com
 All right.
 
 [01:56:37] Richard C. Hoagland:  
-A Mars mission member in Portland, James Warren, has asked me to, to answer a couple things on the air.
+A Mars mission member in Portland, James Warren, has asked me to answer a couple things on the air.
 
 [01:56:43] Art Bell:  
 Okay.
@@ -2146,7 +2146,7 @@ Okay.
 He has been picking off NASA press releases from the internet, and he just sent me two: one on Mars Surveyor, and the other on the Ulysses mission.
 
 [01:56:51] Art Bell:  
-Why don't you- Why don't- Why don't you give out your fax number? And, and so your, your fax machine can burn up for a change.
+Why don't you- Why don't- Why don't you give out your fax number? And so your fax machine can burn up for a change.
 
 [01:56:57] Richard C. Hoagland:  
 Oh, thanks. Okay. Well, the Mars mission fax is 201-271-1703. That's 201-271-1703.
@@ -2188,7 +2188,7 @@ I'm holding it in my hand.
 And it's got 13 color plates, and it's an analysis of a Clementine frame that's come to us courtesy of some patriotic Americans who wanted us to see what the Pentagon really found at the moon last year.
 
 [01:57:58] Art Bell:  
-And, and I should add, and I should add, I want to add just below it or above it, the photographs. It says, "the- their regularity, complexity, and distribution would be hard to explain except by life and intelligence." And the quote, the quote is from Carl Sagan. Is that right?
+And I should add, and I should add, I want to add just below it or above it, the photographs. It says, "the- their regularity, complexity, and distribution would be hard to explain except by life and intelligence." And the quote, the quote is from Carl Sagan. Is that right?
 
 [01:58:18] Richard C. Hoagland:  
 By using his criteria established in terms of satellite imagery of intelligence on Earth, you know when you look at these images, which have stunning geometric regularity, and in color now, as we'll talk about in a few minutes,
@@ -2400,7 +2400,7 @@ You and I go on a vacation. You know, we go to Buenos Aires or whatever, or we g
 True.
 
 [02:10:18] Richard C. Hoagland:  
-If we had taken them of a place with such an enormous amount of real estate, but all we're getting from NASA and have gotten for the last 30 years is basically the same five pictures. And I can I can show you. Open any textbook, and you'll see the same stupid shots that were released a few days after the Apollo 11 landing. That's it. That's what you see, either from orbit or from the ground.
+If we had taken them of a place with such an enormous amount of real estate, but all we're getting from NASA and have gotten for the last 30 years is basically the same five pictures. And I can show you. Open any textbook, and you'll see the same stupid shots that were released a few days after the Apollo 11 landing. That's it. That's what you see, either from orbit or from the ground.
 
 [02:10:37] Art Bell:  
 Well, it's true that the common person wouldn't pay a lot of attention. The moon's the moon. You see the moon. It looks barren. It's got holes and you know craters and so forth, and that's all you notice. But there's a lot of people out there who are scientists,
@@ -2505,7 +2505,7 @@ But remember, the astronauts deliberately were sent to land in the dull places, 
 Right.
 
 [02:17:47] Richard C. Hoagland:  
-I would like to add a couple of images to your BBS from Mars from from the from the moon, if you would like to do that.
+I would like to add a couple of images to your BBS from Mars from the from the moon, if you would like to do that.
 
 [02:17:55] Art Bell:  
 I would love that.
@@ -2546,7 +2546,7 @@ Okay.
 Is it a secret, Art? Can't you tell us?
 
 [02:18:29] Art Bell:  
-Well, no, I I don't have it in front of-
+Well, no, I don't have it in front of-
 
 [02:18:30] Richard C. Hoagland:  
 Oh, you don't know?
@@ -2570,13 +2570,13 @@ Well, yeah, it's allowed on the board.
 Okay. In the break, maybe you can find out.
 
 [02:18:43] Art Bell:  
-You know, this may well be somebody who took several of the photographs and did, you know, I think in the in the picture in the in the a GIF picture there are several photographs with arrows pointing to each thing and identifying it, kind of a Cydonia region study.
+You know, this may well be somebody who took several of the photographs and did, you know, I think in the picture in the a GIF picture there are several photographs with arrows pointing to each thing and identifying it, kind of a Cydonia region study.
 
 [02:19:01] Richard C. Hoagland:  
 Okay.
 
 [02:19:02] Art Bell:  
-So that's that's all I can recall at the moment.
+So that's all I can recall at the moment.
 
 [02:19:04] Richard C. Hoagland:  
 All right. Well, we are going to have our own internet address for the Mars mission shortly. I've been working with a number of people in the computer industry and with some provider services to design the system that will allow people to see the data in many different forms and to exchange information and to discuss it and to compare raw data with processed data and computer enhancements and all that.
@@ -2605,13 +2605,13 @@ And the third theory was that the Earth formed as a planet, and in the collapse 
 That would have been something to see.
 
 [02:20:32] Richard C. Hoagland:  
-Oh, yeah. In fact, there's that there is a great movie called Journey. It's Journey to the Center of the Earth. No, the the Crack in the World, which you might want to watch on cable some night.
+Oh, yeah. In fact, there's that there is a great movie called Journey. It's Journey to the Center of the Earth. No, the Crack in the World, which you might want to watch on cable some night.
 
 [02:20:41] Art Bell:  
 All right.
 
 [02:20:41] Richard C. Hoagland:  
-Which basically winds up with with a piece of the Pacific being ejected as a new moon in this process, and the special effects are kind of interesting, and the story's not too hokey, and it's kind of a fun movie to watch.
+Which basically winds up with a piece of the Pacific being ejected as a new moon in this process, and the special effects are kind of interesting, and the story's not too hokey, and it's kind of a fun movie to watch.
 
 [02:20:52] Art Bell:  
 Okay.

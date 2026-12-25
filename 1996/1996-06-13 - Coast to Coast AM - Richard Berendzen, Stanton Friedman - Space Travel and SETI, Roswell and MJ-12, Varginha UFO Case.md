@@ -161,7 +161,7 @@ Yes.
 In nineteen ninety two, it was turned on in a major way in the 500th anniversary of the landing of Columbus in this hemisphere. But then, just a few months later, it was cut off again because of the budget squeeze here in Washington. Well, I'm a member of the board of the Planetary Society, and you know we're a very large space-oriented organization. And through private philanthropy, they provided the money so that a team up at Harvard is running what's called the billion-channel analyzer. So it is scanning up and down the radio dial, literally looking at a billion different frequency bands.
 
 [00:24:16] Art Bell:  
-Years ago, you'd be the perfect person to answer this. Really, there was something called the Brookings Report, and I bet you're familiar with it. If not, in brief, it simply says if we were to con if we were contacted or visited by an intelligence greater than ours, and that information got out, that it would so destroy religious scientific paradigms as to cause anarchy, people giving up on faiths, all that sort of crazy thing. What do what do you think?
+Years ago, you'd be the perfect person to answer this. Really, there was something called the Brookings Report, and I bet you're familiar with it. If not, in brief, it simply says if we were to con if we were contacted or visited by an intelligence greater than ours, and that information got out, that it would so destroy religious scientific paradigms as to cause anarchy, people giving up on faiths, all that sort of crazy thing. What do you think?
 
 [00:24:49] Richard Berendzen:  
 I don't buy that kind of thinking at all. First of all, it may or may not be true, and nobody knows, and it's just terribly hard to know because we don't have any case study to compare it with. And by being more advanced, the beings elsewhere might be one year more advanced or a billion years more advanced. We would not normally carry on a lively conversation with a flatworm, and yet the extraterrestrials could be that much more advanced than we are, or maybe we're more advanced than they are. If we assume that we're roughly in the same stage of advancement, or maybe they're only a hundred years more advanced, would that be utterly traumatizing to us? And would this be something that we should fear?
@@ -887,7 +887,7 @@ Unidentified.
 Unidentified, indeed. But ninety, ninety-five percent of them end up being explained, and now there's a residual five or ten percent, which some people want to explain in terms of extraterrestrials coming to visit us. But my personal hunch is that fully a hundred percent are explicable in terms of natural, normal terrestrial phenomena of one sort or another.
 
 [01:28:02] Art Bell:  
-If we are being watched, and there is always that possibility that we are being observed by some some group, I think if I were up there observing and looking at the social structure down here presently, I wouldn't land.
+If we are being watched, and there is always that possibility that we are being observed by some group, I think if I were up there observing and looking at the social structure down here presently, I wouldn't land.
 
 [01:28:17] Richard Berendzen:  
 Maybe not. Is there intelligence on Earth?
@@ -998,7 +998,7 @@ No, I haven't. But those kind of things have happened before, and they can happe
 So apparently, our climate, according to scientists, is far more fragile than we previously thought it was. In other words, small change, big effect.
 
 [01:39:39] Richard Berendzen:  
-Well, you know, this is one of the outcomes of chaos theory, and we are beginning to get more refined on being able to predict these kind of seemingly unpredictable phenomena. I don't think the listeners, though, in the Midwest, should panic about this. I really think an alarmist sound here would would be unwarranted. I think what it suggests is that meteorology and very careful study of this is warranted, and I hope the federal government will do that. What we have known in geological times in the past is that regions have changed dramatically. Where there have been no deserts, deserts have formed. We can find very compelling evidence that regions of the world today, where you would never think there would have ever been a desert, there used to be deserts.
+Well, you know, this is one of the outcomes of chaos theory, and we are beginning to get more refined on being able to predict these kind of seemingly unpredictable phenomena. I don't think the listeners, though, in the Midwest, should panic about this. I really think an alarmist sound here would be unwarranted. I think what it suggests is that meteorology and very careful study of this is warranted, and I hope the federal government will do that. What we have known in geological times in the past is that regions have changed dramatically. Where there have been no deserts, deserts have formed. We can find very compelling evidence that regions of the world today, where you would never think there would have ever been a desert, there used to be deserts.
 
 [01:40:26] Art Bell:  
 Yes.
@@ -1348,7 +1348,7 @@ You know, that's right.
 I got that directly from him. That isn't made up, reconstructed, suggested by the evidence. He told me that face to face.
 
 [02:09:28] Art Bell:  
-Well, there's there's more. There's Goldwater and Lemay. I've got that on tape.
+Well, there's more. There's Goldwater and Lemay. I've got that on tape.
 
 [02:09:33] Stanton Friedman:  
 Yeah, I mean, you know, there are outstanding people involved, and even Major Jesse Marcel, the intelligence officer for the 509th. Now, there have been four different television programs. They all portrayed the wrong notion of how his story came to light, making him sound like an angry old man who wanted to vindicate himself because he was treated badly in '47.
@@ -1842,7 +1842,7 @@ Sure,
 But it's the latest on Varginha that's available anyway. It's in English, and it may open a few eyes. And this is a story that's ongoing.
 
 [02:54:19] Art Bell:  
-All right, let me help you out here because I know Stan from experience. It's the middle of the night in a lot of the nation, and people are are racing for a pencil or a pen. So let me repeat it. Send it to Stan Friedman, and that's F R I E D M A N. Right. And I assume, Stan, that your post office is like mine, and if it just comes UFO, it gets to Stan Friedman.
+All right, let me help you out here because I know Stan from experience. It's the middle of the night in a lot of the nation, and people are racing for a pencil or a pen. So let me repeat it. Send it to Stan Friedman, and that's F R I E D M A N. Right. And I assume, Stan, that your post office is like mine, and if it just comes UFO, it gets to Stan Friedman.
 
 [02:54:47] Stanton Friedman:  
 Well, yeah, but it's nice to put in the post office box number, 958.

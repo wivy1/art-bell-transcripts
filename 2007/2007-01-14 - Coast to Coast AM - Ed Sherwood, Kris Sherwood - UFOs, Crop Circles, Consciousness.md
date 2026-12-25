@@ -110,7 +110,7 @@ Since Ed Edna has left, He needs help.
 Well, right now, currently, he's trying to ask people in the IRS to find out where she is, and I don't want to be part of that. Me personally, I'd like to say on the air that I'd like to quit his organization because his obsession of you and Mr. Noory is doggone pathetic. I remember listening to the show before I was recruited. I mean, one of the very first things that he does is make me change my last name.
 
 [00:27:30] Art Bell:  
-Might I know how how you met the infamous J.C.
+Might I know how you met the infamous J.C.
 
 [00:27:34] Caller 3:  
 Over the internet?
@@ -188,7 +188,7 @@ They call them the skunk ape.
 That's right.
 
 [00:29:44] Caller 4 (the Gator):  
-The smell is indescribable, and you have that one howl that you play. That is the real McCoy. I have heard that, Art. That that's genuine.
+The smell is indescribable, and you have that one howl that you play. That is the real McCoy. I have heard that, Art. That's genuine.
 
 [00:29:53] Art Bell:  
 Yeah, it is a real thing.
@@ -197,7 +197,7 @@ Yeah, it is a real thing.
 All right, buddy. Have a good evening.
 
 [00:29:56] Art Bell:  
-Yeah, you have a good evening too, and and take care. I wonder. I wonder. I'll have to work on that. I can probably get those sounds on the air. I still have them here. In fact, they spent the eight months that I was in the Philippines here. Wildcard line one, Mike in Kentucky, you're on the air.
+Yeah, you have a good evening too, and take care. I wonder. I wonder. I'll have to work on that. I can probably get those sounds on the air. I still have them here. In fact, they spent the eight months that I was in the Philippines here. Wildcard line one, Mike in Kentucky, you're on the air.
 
 [00:30:16] Caller 5 (Mike):  
 Yes, Art. Welcome back.
@@ -346,7 +346,7 @@ Okay, and Santa Monica actually is the exact area where you have been seeing, an
 That's correct. We have videotaped more than forty daylight UFO sightings above our apartment and immediate neighborhood since June of last year.
 
 [00:38:57] Art Bell:  
-Okay, that that's a very, very populated area, so one would expect to see newspaper headlines about this sort of thing. Or are they just barely visible to the naked eye?
+Okay, that's a very, very populated area, so one would expect to see newspaper headlines about this sort of thing. Or are they just barely visible to the naked eye?
 
 [00:39:10] Ed Sherwood:  
 Not at all, barely visible. These are very visible objects, although perhaps half of them are just above where most people would look up as they're walking down the street. You know,
@@ -496,7 +496,7 @@ Oh, no, yes, we had a power outage but you're not connecting to me on the teleph
 Oh, I see. Oh, gosh. Okay. Well, maybe there's some local problem going on that we're not aware of.
 
 [00:58:38] Art Bell:  
-Yeah. Listen, I I've got to say again, I've got to be honest with you. These first images on page one, I'm sent images by people all the time of one thing or another because it's the kind of work I do. And if I were sent these first, let's see, two, four, six, eight, ten images, I would just dismiss them out of hand. I honestly would because you just can't see what they're just blurbs.
+Yeah. Listen, I've got to say again, I've got to be honest with you. These first images on page one, I'm sent images by people all the time of one thing or another because it's the kind of work I do. And if I were sent these first, let's see, two, four, six, eight, ten images, I would just dismiss them out of hand. I honestly would because you just can't see what they're just blurbs.
 
 [00:59:07] Ed Sherwood:  
 Well, they're just showing you the form of the object. They're a cropped image. They're not showing you the whole view. It's not possible to put multiple images on a page that small and really show you what the object is, unless I crop it, blow it up, and you need to read the report. And then there's an MPEG with some of these that can be watched. And we are very careful at what we put out. And
@@ -601,7 +601,7 @@ I know, I understand that, and it works. My question, Ed and Kris, is why, if th
 Well, there's all kinds of contact going on. Plus, multiple extraterrestrial civilizations have been testing our sociological response for decades with sightings over major centers of population. In many cases, they can see how we are. I mean, we're a very aggressive species, and we're full of unresolved issues of our own. I mean, the issue of the subject of contact is an extremely delicate thing. I think, from their perspective, especially since if you're really advanced, then you do not want to offend free will. You do not want to just arrive and start revealing how it all is, or how it is for you, and in such a way that it would make us feel very insignificant. I think that they have demonstrated now for decades, and this is something that's accelerating, increasing, and I think that we are all heading towards a global mass externalization of UFOs in our near future. I don't know when; I'm not putting any time on that. But just watching what is happening and looking at what's happened over the last few decades, seeing that UFOs are an increasing phenomenon, increasing over centuries of population, too. I mean, they obviously want to be seen. Some of these intelligences. I mean, how can they do some of the things we would like them to do if we cannot even acknowledge they exist? I mean, you and I and many of the listeners to this show acknowledge they exist, but
 
 [01:11:33] Art Bell:  
-Well, one of the one of the reasons it's hard to acknowledge they exist is because we get fuzzy little pictures, or even even some pretty good video. And I acknowledge that you've got some pretty good video, but that's it's not enough in the modern world, and you and I both know it. People don't accept what they cannot prove, and we have not yet proven it.
+Well, one of the reasons it's hard to acknowledge they exist is because we get fuzzy little pictures, or even even some pretty good video. And I acknowledge that you've got some pretty good video, but that's it's not enough in the modern world, and you and I both know it. People don't accept what they cannot prove, and we have not yet proven it.
 
 [01:11:56] Kris Sherwood:  
 Well, well, we all know also that the evidence most likely exists in vast quantities. It's just not being given to us. Well, it's not being
@@ -640,7 +640,7 @@ Not surprised if that's true. There's a lot of evidence around the world of diff
 Do you think we're created? Do you think the two of you were created beings?
 
 [01:19:12] Ed Sherwood:  
-No. I do think, though. I've always felt that when someone says why why do ETS look like a lot of the ETS that I've seen and witnessed look like us, I think really the question should be why do we look like them, and that they preceded us in their history and very likely seeded us. I do think though that the planet Earth has its own natural, you know, over time over millennia was able to produce a hominid form, and they just may have come here, seen that, or known about it beforehand, and tinkered with the DNA to accelerate its development.
+No. I do think, though. I've always felt that when someone says why do ETS look like a lot of the ETS that I've seen and witnessed look like us, I think really the question should be why do we look like them, and that they preceded us in their history and very likely seeded us. I do think though that the planet Earth has its own natural, you know, over time over millennia was able to produce a hominid form, and they just may have come here, seen that, or known about it beforehand, and tinkered with the DNA to accelerate its development.
 
 [01:20:07] Art Bell:  
 Okay, well, surely there is a time in evolution that was very very fast, a time they cannot account for, when an awful lot of fast things happened. That's probably what you're talking about.
@@ -664,7 +664,7 @@ Yes, we definitely feel that the crop circles, the genuine non-manmade crop circ
 Most of them.
 
 [01:20:53] Kris Sherwood:  
-Yes, most of them, and that there were many messages and much information contained in that communication, and what we have devoted most of our effort toward documenting what we have gleaned from what we've seen in these formations, from the beginning through through the cycle, through the completion of the communication.
+Yes, most of them, and that there were many messages and much information contained in that communication, and what we have devoted most of our effort toward documenting what we have gleaned from what we've seen in these formations, from the beginning through the cycle, through the completion of the communication.
 
 [01:21:18] Art Bell:  
 Okay, that's a general answer. Give me a specific.
