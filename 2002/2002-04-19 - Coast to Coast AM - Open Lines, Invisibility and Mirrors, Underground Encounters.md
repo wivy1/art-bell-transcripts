@@ -2256,10 +2256,10 @@ All right, that comes under the category of an entity attack, sir. heart.
 First time caller line, you're on the air. Hello.
 
 [02:24:01] Caller 2 (recording):  
-How are you? I'm
+How are you?
 
 [02:24:02] Art Bell (recording):  
-All right. How old are you?
+I'm all right. How old are you?
 
 [02:24:04] Caller 2 (recording):  
 I'm thirteen.
@@ -2632,7 +2632,13 @@ Bye.
 Take care. Ooh, somebody willing to actually go frame by frame. All right, then we're going to need a little bit of help. Is there anybody out there who knows offhand in the stock footage, which she can get hold of, of the inaugural, where and about when in in all of that that occurred? And I suppose for her in her investigation, it would be perhaps worthwhile if you can go to or get an archive of, say, Crossfire that did a program on that and had the man, then you'd have his face, which you would need for a reference, right? Invisibility. Wildcard line, you're on the air. Hello.
 
 [02:42:07] Caller 30:  
-Hi. Hi, Art. Hi. I'm talking about invisibility.
+Hi. Hi, Art.
+
+[02:42:08] Art Bell:  
+Hi.
+
+[02:42:09] Caller 30:  
+I'm talking about invisibility.
 
 [02:42:11] Art Bell:  
 Okay.

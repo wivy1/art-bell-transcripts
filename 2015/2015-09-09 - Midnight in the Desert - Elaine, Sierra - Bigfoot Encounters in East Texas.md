@@ -167,7 +167,13 @@ His son.
 And well, there's, yeah, he has. A little foot. He has a son. Yeah, he has a junior, and I think that it was born around the time I got here because I've just watched the changes, you know, throughout the years. And he's about my size now, so that would make him, you know, pretty young. But
 
 [00:18:29] Art Bell:  
-Huh? Yeah. May I inquire of your age?
+Huh?
+
+[00:18:29] Elaine:  
+Yeah.
+
+[00:18:30] Art Bell:  
+May I inquire of your age?
 
 [00:18:33] Elaine:  
 Yeah, I'm sixty-nine. Well, do I have to tell the real age?
@@ -533,7 +539,13 @@ I can't, you know, especially with the violence that has happened. albeit maybe 
 Yeah, because sometimes I don't go outside anymore after a certain time, and I used to always go work on my cars. You know, there's no problem to go out to your garage in Hawaii at one in the morning. There was no change in how you felt. Right. But here, you go outside. It's spooky, and you know it's something genuinely real, and it's scary enough to make you want to go back inside, and just not not even want to go out late because of everything from the disappearances you hear to what it's. I no longer want to just go down a back road because you just never know.
 
 [00:45:19] Art Bell:  
-All right, have you seen its scat? Yeah. Yeah. Is there any way to describe? I mean, I don't want to sit here and do a detailed description of somebody's scat, but some things got it. How big is it? Is it the size of human scat or bigger?
+All right, have you seen its scat?
+
+[00:45:23] Sierra:  
+Yeah.
+
+[00:45:23] Art Bell:  
+Yeah? Is there any way to describe? I mean, I don't want to sit here and do a detailed description of somebody's scat, but some things got it. How big is it? Is it the size of human scat or bigger?
 
 [00:45:37] Sierra:  
 Both, larger.

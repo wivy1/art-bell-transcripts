@@ -1468,7 +1468,7 @@ Pluto,
 And it's available also through bookstores. Though at this point in time, I don't think most of the big chains stock it. You'd have to go in and and ask them to order it.
 
 [02:07:47] Art Bell:  
-A lot of people that listen to me are very computer oriented, so they're very likely to go either to your website or `Amazon.com`, one of the two.
+A lot of people that listen to me are very computer oriented, so they're very likely to go either to your website or `amazon.com`, one of the two.
 
 [02:07:56] Walter Semkiw:  
 But what I was going to say with James Van Praagh and another part of the project is the astrology part, and most of astrology that's out there, I don't believe, and I don't believe that the natal horoscope actually determines your personality. But there is a part of astrology that I think is real, and it's called the the. I mean, the the part that I'm thinking of or talking about is the transits, and the transits are the real planets orbiting in space as they make angles to your natal planets. And when these these geometric angles form, things are supposed to happen in your life.

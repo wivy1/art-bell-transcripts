@@ -2313,7 +2313,13 @@ Well, think of it like this: a lot of times people say that. How can you do both
 Well, I appreciate whatever you do that way.
 
 [03:18:52] Dannion Brinkley:  
-Well, listen, I get them good, but I am a part. I believe in working within the system to improve it.
+Well, listen, I get them good, but
+
+[03:18:55] Caller 16 (Phil):  
+I hope so.
+
+[03:18:56] Dannion Brinkley:  
+I am a part. I believe in working within the system to improve it.
 
 [03:19:02] Art Bell:  
 All right.
@@ -2688,7 +2694,19 @@ Well, I have two really great books. One's called Saved by the Light. One's call
 Okay.
 
 [03:45:11] Dannion Brinkley:  
-And so I mean, you know, go to the bookstore, okay, or you know, send me the money and I'll send you the book. Okay, remember this: when a person is in transition, they need love. I promise you this: when they leave this world, they go through what's called a near-death experience. The more you know about that, the more calm that the family can make the decisions and be close to her. Remember, you will see her again, and it's only a very short trip that each of us take.
+And so I mean, you know, go to the bookstore.
+
+[03:45:15] Caller 18 (Dean):  
+Okay.
+
+[03:45:16] Dannion Brinkley:  
+Or you know, send me the money and I'll send you the book.
+
+[03:45:20] Caller 18 (Dean):  
+Okay, I'll do that.
+
+[03:45:21] Dannion Brinkley:  
+Remember this: when a person is in transition, they need love. I promise you this: when they leave this world, they go through what's called a near-death experience. The more you know about that, the more calm that the family can make the decisions and be close to her. Remember, you will see her again, and it's only a very short trip that each of us take.
 
 [03:45:51] Art Bell:  
 Why isn't that the truth?

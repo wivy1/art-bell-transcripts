@@ -1545,7 +1545,7 @@ Doctor, you said you've got a book coming out. If if you were to recommend one b
 Well, Hyperspace, talking about higher dimensions, and Visions, talking about the world of 2020 and 2050.
 
 [01:43:56] Art Bell:  
-And folks, those are all available. If you go to my website, we've got links to all of his books over at `Amazon.com`. So if you liked what you heard tonight, go read some more and grab one of those books. Doctor, as always, what a pleasure to have you on the air.
+And folks, those are all available. If you go to my website, we've got links to all of his books over at `amazon.com`. So if you liked what you heard tonight, go read some more and grab one of those books. Doctor, as always, what a pleasure to have you on the air.
 
 [01:44:11] Michio Kaku:  
 Oh, my pleasure, Art. Anytime.

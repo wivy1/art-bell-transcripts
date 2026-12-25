@@ -3716,16 +3716,16 @@ And it was saying they found documents saying like one in six of the demonstrato
 Well, all right, I I see where you're headed. You're trying to say the government is doing it, the CIA is out here sponsoring it, encouraging it, whatever. I don't think so. Or if there's something to that, there's not much to it. You can't really create hatreds that aren't there. They're really there. That's an attempt to shift blame. Say, I'm not doing it. I, I don't. You know, it's not people out there really hating each other. It's the CIA making them do it. I don't believe in that. Sorry. East of the Rockies, you're on the air. Hello.
 
 [03:27:10] Caller 48 (Mike):  
-Well, good morning, Art. Good morning. It's Mike in Blair, Nebraska.
+Well, good morning, Art.
+
+[03:27:12] Art Bell:  
+Good morning.
+
+[03:27:12] Caller 48 (Mike):  
+It's Mike in Blair, Nebraska.
 
 [03:27:13] Art Bell:  
-Well,
-
-[03:27:13] Caller 48 (Mike):  
-I'll be doggone,
-
-[03:27:15] Art Bell:  
-Mike. You're going to get the honors this morning because this program, it seems to be ending.
+Well, I'll be doggone, Mike. You're going to get the honors this morning because this program, it seems to be ending.
 
 [03:27:21] Caller 48 (Mike):  
 Oh. Well, the one thing I wanted to say first was white supremacist Christian is an oxymoron.

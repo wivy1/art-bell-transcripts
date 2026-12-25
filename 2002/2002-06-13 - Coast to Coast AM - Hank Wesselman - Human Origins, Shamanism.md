@@ -313,7 +313,13 @@ But she does. Is a little bit nutty in the sense that she was almost gleeful tha
 Well, I'm not sure that I'd use the word gleeful. I would say zest-filled presentation.
 
 [00:28:54] Caller 3 (Paul):  
-Art. Yes. Your book, The Source.
+Art.
+
+[00:28:55] Art Bell:  
+Yes.
+
+[00:28:55] Caller 3 (Paul):  
+Your book, The Source.
 
 [00:28:56] Art Bell:  
 Yes.

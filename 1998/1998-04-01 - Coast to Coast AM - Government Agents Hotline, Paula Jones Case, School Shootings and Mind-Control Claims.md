@@ -717,8 +717,14 @@ I'm sure if we knew the truth about all the presidents, it would be quite a stor
 [00:49:14] Eric Kirschner:  
 Jones's attorney says the decision will be appealed. Jones herself is reportedly deeply saddened at the ruling. Clinton, on the other hand, was elated at the news. The Seattle City Council is questioning the effectiveness of new fire chief James Sewell, who's being accused of not considering the safety of firefighters as his top priority, the matter concerns the computerized mapping of over a thousand buildings in the city that are considered high risk for fire. The mapping program began following the Pang warehouse blaze that killed four firefighters in 1995. To date, only 400 of the 1,052 high risk buildings have been mapped. And fire department captain Bruce Amel says Chief Sewell and the city are not taking safety issues seriously.
 
-[00:49:52] Unknown Speaker 6:  
-It's more of a burden than a priority at this point. So you're just not satisfied by what you heard. Well, I don't think we're being honest with ourselves.
+[00:49:52] Bruce Amel (recording):  
+It's more of a burden than a priority at this point.
+
+[00:49:55] Unknown Speaker 6 (recording):  
+So you're just not satisfied by what you heard?
+
+[00:49:58] Bruce Amel (recording):  
+Well, I don't think we're being honest with ourselves.
 
 [00:49:59] Eric Kirschner:  
 Chief Sewell says the firefighters' union, which is leading the charge against him, is angry at negotiations concerning a new labor contract. The Washington State Ferry System says two new boats under construction should be in service by the summer tourist season, even though the vessels should have been delivered to the state by now. The 460-foot super jumbo ferry Wenatchee should have been undergoing sea trials by now, but won't be delivered from Todd Pacific Shipyards until the end of the month. Paul Green is the ferry systems director.
@@ -1176,13 +1182,13 @@ We do morning and evening checks on these trains on all the tires. We do periodi
 [01:15:50] Eric Kirschner:  
 Thousands of U.S. West customers throughout the state will no longer have to dial as many numbers when using directory assistance.
 
-[01:15:56] Unknown Speaker 7:  
+[01:15:56] Kilani (recording):  
 This is Kilani. What city?
 
 [01:15:58] George Lynn:  
 Washington and Oregon are the last two states in the country to use the three-digit system for directory assistance. The new number replaces an eleven-digit number consisting of 1, the area code, and 555-1212. And the change comes as a big inconvenience to some people in the Seattle area who are getting used to new area codes.
 
-[01:16:16] Unknown Speaker 8:  
+[01:16:16] Unknown Speaker 7 (recording):  
 It's like we have to have four two five two five three three six zero four one one. I mean, they have to give us a directory. We have to click on our phone for every little area that we have to call. Now 411. That's kind of hard.
 
 [01:16:27] George Lynn:  
@@ -1620,14 +1626,17 @@ You're listening to ABC News. KOMO News Talk 1000, Seattle's news, traffic, and 
 [01:47:00] Eric Kirschner:  
 KOMO News Time 2:02. Good morning. I'm Eric Kirschner with this hour's top local stories. Puget Sound area residents have mixed feelings concerning a federal judge's decision yesterday to throw out that sexual harassment case brought on by Paula Jones. The judge said Clinton's alleged actions with Jones in an Arkansas hotel room did not constitute sexual harassment. On the streets of Seattle, we got this reaction:
 
-[01:47:22] Unknown Speaker 9:  
+[01:47:22] Unknown Speaker 8 (recording):  
 I don't think it's right because there's too many people that have allegations against him for it to be dropped.
 
 [01:47:27] Eric Kirschner:  
 But this man said, regardless of his party affiliation, he supports the president.
 
-[01:47:30] Unknown Speaker 10:  
-I'm a Republican, but he's doing a good job, and you know, it says I believe that Dow Jones wrote it in there, the Paula Jones. The first reaction from the president, as was said, was he thought it was an April Fool's joke.
+[01:47:30] Unknown Speaker 9 (recording):  
+I'm a Republican, but he's doing a good job, and you know, it says I believe in the Dow Jones rather than the Paula Jones.
+
+[01:47:40] Eric Kirschner:  
+The first reaction from the president, as was said, was he thought it was an April Fool's joke.
 
 [01:47:44] Eric Kirschner:  
 No injuries. Wednesday afternoon, a first small float plane had to make an emergency landing at Seattle's Boeing Field. The plane's wheels were in the up position when the pilot tried to bring the aircraft down, but he missed a grassy spot and landed on the runway with the plane's pontoons taking the brunt of the impact. The incident closed the runway, but airport officials say the plane was removed and the runway reopened early yesterday evening. The pilot was uninjured, but the plane did sustain some damage. Piper Jaffray in Seattle is suing a client after taking a five-point-three million dollar loss involving stock transactions. Here's George Lynn.

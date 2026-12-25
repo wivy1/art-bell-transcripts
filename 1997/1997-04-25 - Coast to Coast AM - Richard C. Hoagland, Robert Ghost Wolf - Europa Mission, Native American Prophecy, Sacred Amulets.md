@@ -2102,7 +2102,13 @@ And you must have a Canadian background.
 Maybe. West of the Rockies, you're on the air with Robert Ghost Wolf. Good morning. Hello there. Going once, going twice, gone. First time caller line. You're on the air with Robert Ghost Wolf. Hi.
 
 [04:17:17] Caller 17 (Mark):  
-Hi, Art. Yes. This is Mark in San Jose.
+Hi, Art.
+
+[04:17:18] Art Bell:  
+Yes.
+
+[04:17:18] Caller 17 (Mark):  
+This is Mark in San Jose.
 
 [04:17:19] Art Bell:  
 Yes, Mark. You're going to have to speak up good and loud.

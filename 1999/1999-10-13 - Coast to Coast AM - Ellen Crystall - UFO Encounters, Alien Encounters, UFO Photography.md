@@ -3078,7 +3078,7 @@ I'll bet.
 There's one biography, Tesla: Man Out of Time, and there's another one. It's in that I found that information some place. I can't remember where offhand, but I mean I have all that information, but I.
 
 [03:41:49] Art Bell:  
-All right, look. I want to be able to give you your address. Obviously, your book Silent Invasion is available on `Amazon.com`. We've got a link to that. Okay. That's one way to get it. The other is to go to a bookstore and order it. Silent Invasion by Dr. Ellen Crystall.
+All right, look. I want to be able to give you your address. Obviously, your book Silent Invasion is available on `amazon.com`. We've got a link to that. Okay. That's one way to get it. The other is to go to a bookstore and order it. Silent Invasion by Dr. Ellen Crystall.
 
 [03:42:06] Ellen Crystall:  
 St. Martin's Press.

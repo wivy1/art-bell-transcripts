@@ -326,7 +326,19 @@ Yeah, I remember those days.
 Yes, and I would imagine you were well with some of the information you had. You must have been kind of like a king back then.
 
 [00:31:25] Kevin Mitnick:  
-Well, I didn't really associate with many people. I had a few, you know, close friends that also were into the same type of hobby, and we just wanted to learn everything there was. So we would, you know, we would talk to others more to, you know, acting like a sponge to get more information. Yeah. But we weren't really. It wasn't like I'd sit there and hang out on these conference lines just to talk to people. That wasn't really interesting. Also, what I wanted to do was learn the information. How can I get better at gaining more control over telephone company computer systems to pull pranks? Yeah. That was really the initial goal back in those days.
+Well, I didn't really associate with many people. I had a few, you know, close friends that also were into the same type of hobby, and we just wanted to learn everything there was. So we would, you know, we would talk to others more to, you know, acting like a sponge to get more information.
+
+[00:31:42] Art Bell:  
+Yeah.
+
+[00:31:42] Kevin Mitnick:  
+But we weren't really. It wasn't like I'd sit there and hang out on these conference lines just to talk to people. That wasn't really interesting. Also, what I wanted to do was learn the information. How can I get better at gaining more control over telephone company computer systems to pull pranks?
+
+[00:31:58] Art Bell:  
+Yeah.
+
+[00:31:58] Kevin Mitnick:  
+That was really the initial goal back in those days.
 
 [00:32:01] Art Bell:  
 All right. A couple of myths, possibly about you or not myths, you can clear them up. The whistling you've already covered. But was there something about nuclear weapons? Really?
@@ -1664,19 +1676,19 @@ Yeah, in fact, I remember that my friends, you know, Steve Wozniak, he when righ
 Same here.
 
 [01:59:29] Kevin Mitnick:  
-Yeah, yeah, exactly. And now that we're in the digital world, we're kind of stuck, you know, with whatever provider that
+Yeah, yeah, exactly. And now that we're in the digital world, we're kind of stuck, you know, with whatever provider that, you know, we're going with.
 
 [01:59:36] Art Bell:  
-You know we're going with. Yes, yes, and no. I mean, they've eventually got to move more toward the pin drop era. And right now, you could drop a hammer, and you might only hear it as a little distortion on a cell phone.
+Yes, yes, and no. I mean, they've eventually got to move more toward the pin drop era. And right now, you could drop a hammer, and you might only hear it as a little distortion on a cell phone.
 
 [01:59:51] Kevin Mitnick:  
 Yeah, yeah. Well, I have no idea of when these cellular providers are going to actually improve the quality of their voice calls.
 
 [02:00:00] Art Bell:  
-Well, the first one that does will get my business. I'll tell you that. I've heard T-Mobile was making a few moves in the bandwidth era. I
+Well, the first one that does will get my business. I'll tell you that. I've heard T-Mobile was making a few moves in the bandwidth era.
 
 [02:00:11] Kevin Mitnick:  
-Haven't kept my ear close to the ground on that issue. I just figured when it happens, I'll be happy. And until it does, you know, I'm just stuck using when I'm stuck on AT&T. Unfortunately,
+I haven't kept my ear close to the ground on that issue. I just figured when it happens, I'll be happy. And until it does, you know, I'm just stuck using when I'm stuck on AT&T. Unfortunately,
 
 [02:00:21] Art Bell:  
 Well, me too. But when it does happen, you'll hear it. Mike on Skype, you're on the air.
@@ -1694,10 +1706,10 @@ Two quick questions. One is, I keep my passwords in a file, and I cut and paste 
 Well, I mean, if some attacker has a keylogger on on your system, they've obviously could do much more than just simply keylogging. So they could probably just open up the file. I think it's a bad idea to simply have an Excel spreadsheet or a text file and cut and paste. Okay. And the key. Let me finish. The other issue is I think it's much better rather than you choosing your own passwords that you use a password manager. You know, there's free ones like KeePass and Password Safe, for example. And that way you randomly generate passwords for all the different you know sites that you're visiting, for example, and then you protect that with a master password. But again, if there's malware that ends up on your machine, the attacker could steal the database, keylog your master password, and it's game over. If you're, you know, if you're, yeah. So, so there you go.
 
 [02:01:37] Caller 5 (Mike):  
-Well, thank you. The second question is: Has anybody, either maliciously or trying to impress you, tried to hack you or your company? I
+Well, thank you. The second question is: Has anybody, either maliciously or trying to impress you, tried to hack you or your company?
 
 [02:01:47] Kevin Mitnick:  
-Always get that question. Well, we actually successfully hacked our web server that was managed by a third party company. We were back in the day. We were paying like fifty bucks a month to this third party company that you know where we hosted our web server, and it was completely separate from our network, and we didn't even have root administrative access to the web server. We were able to upload, you know, and download files, you know, through FTP. And this third company kept getting compromised, and I think one of the reasons they were kept getting compromised is because they handled our web server. So after dealing with that a couple times, and what we decided to do is we moved over to Firehost, which is now called Armor, and they've done a really a stellar job at making sure at least the they're not going to get hacked, so we end up getting hacked after.
+I always get that question. Well, we actually successfully hacked our web server that was managed by a third party company. We were back in the day. We were paying like fifty bucks a month to this third party company that you know where we hosted our web server, and it was completely separate from our network, and we didn't even have root administrative access to the web server. We were able to upload, you know, and download files, you know, through FTP. And this third company kept getting compromised, and I think one of the reasons they were kept getting compromised is because they handled our web server. So after dealing with that a couple times, and what we decided to do is we moved over to Firehost, which is now called Armor, and they've done a really a stellar job at making sure at least the they're not going to get hacked, so we end up getting hacked after.
 
 [02:02:43] Art Bell:  
 Well,
@@ -1712,10 +1724,10 @@ Thank you very much, and thank you for the call. I'm thinking of going backwards
 Well, that's you know that's Firefox nowadays, right? So, so that's not going to help you.
 
 [02:03:05] Art Bell:  
-Yeah, I
+Yeah.
 
 [02:03:06] Kevin Mitnick:  
-Think the Firefox browser is one of the most vulnerable browsers out there. In fact, the NSA has these Fox Acid servers that they try to redirect you as their target.
+I think the Firefox browser is one of the most vulnerable browsers out there. In fact, the NSA has these Fox Acid servers that they try to redirect you as their target.
 
 [02:03:17] Art Bell:  
 Oh,
@@ -1781,16 +1793,16 @@ Hello. How are you?
 Fine.
 
 [02:11:49] Caller 7 (Root User):  
-We'll just call me root user. Okay. Anyways. Okay,
+We'll just call me root user. Okay. Anyways.
 
 [02:11:52] Art Bell:  
-User.
+Okay, User.
 
 [02:11:53] Caller 7 (Root User):  
-I would root
+I would-
 
 [02:11:53] Kevin Mitnick:  
-User. Yeah. Okay.
+Root User. Yeah. Okay.
 
 [02:11:56] Caller 7 (Root User):  
 Anyways, art great intro to the show with the Tommy Chong Easter egg exploit.
@@ -1808,10 +1820,10 @@ Yeah, apparently he's got something wrong. All right, you're going to have to se
 Okay, well, when you put in when you try to put in the super user password, right? Because I have elevated it, right? Because the operating system wasn't a Linux-based operating system at the time. So when you put in the super user password when it's plugged in, it's it just fails and fails. You put it on battery and then it'll go in the first time you put in the password. Could that be a power grid type of attack?
 
 [02:13:08] Kevin Mitnick:  
-I've never heard of such a crazy thing. I
+I've never heard of such a crazy thing.
 
 [02:13:10] Art Bell:  
-Haven't either.
+I haven't either.
 
 [02:13:11] Kevin Mitnick:  
 Yeah, it sounds like you have a unique issue. And so wait a second, you didn't even identify the operating system that you're running with. Yeah. So I think with this caller, it's like a very weird call.
@@ -1831,11 +1843,8 @@ Oh, okay. Originally, when I believe that it got injected, it was Windows Seven.
 [02:13:39] Art Bell:  
 Injected?
 
-[02:13:39] Caller 7 (Root User):  
-What do you mean
-
 [02:13:40] Kevin Mitnick:  
-Injected?
+What do you mean, injected?
 
 [02:13:41] Art Bell:  
 Yeah, injected. What does that mean?
@@ -1856,10 +1865,10 @@ Yeah, sort of. Well, it could have been SQL injected somehow, or you know what I
 And what makes you think that somebody used a SQL injection to compromise your Windows Seven laptop? I think you said you had. Well,
 
 [02:14:08] Caller 7 (Root User):  
-I don't. But I just thought it was a like because when you take it off of like power and put in the put it in on battery. Well, it's
+I don't. But I just thought it was a like because when you take it off of like power and put in the put it in on battery.
 
 [02:14:15] Art Bell:  
-Obvious to me, sir, that it's coming through the power line. It's a UFO. It's a it's an injected thing through the power line, saying alien.
+Well, it's obvious to me, sir, that it's coming through the power line. It's a UFO. It's a it's an injected thing through the power line, saying alien.
 
 [02:14:27] Kevin Mitnick:  
 Yeah, yeah, yeah. Well,
@@ -1925,25 +1934,25 @@ Okay, let's go to Kurt. Kurt, hello.
 Hey, Art, how you doing? It's Kurt in Tolleson, Arizona.
 
 [02:15:54] Art Bell:  
-Yes, hi. I
+Yes, hi.
 
 [02:15:54] Caller 9 (Kurt):  
-Wanted to ask him. Just today, it was announced here in Phoenix that T-Mobile was hacked. About a million customers, all their information, everything about everybody.
+I wanted to ask him. Just today, it was announced here in Phoenix that T-Mobile was hacked. About a million customers, all their information, everything about everybody.
 
 [02:16:06] Art Bell:  
-Wow. Is
+Wow.
 
 [02:16:06] Caller 9 (Kurt):  
-There a way that he can trace back to who did that? With his, in
+Is there a way that he can trace back to who did that? With his-
 
 [02:16:13] Art Bell:  
-Other words, forensic work.
+In other words, forensic work.
 
 [02:16:15] Kevin Mitnick:  
-Yeah. Well, I couldn't tell you. It's called incident response. So when a client gets compromised, they'll hire us to do an incident response. And in some cases, you know, you can't find who the attacker is because it's so easy to make it look like it, you know, it's coming from anywhere in the world. Or imagine, you know, you have the attacker compromises one company system and then uses that as a jumping off point to attack a second company. So, so it all depends. You know, it depends on you know a lot of factors, and you know, I can't really say yes or no to whether you know I could actually trace back who hacked into. If
+Yeah. Well, I couldn't tell you. It's called incident response. So when a client gets compromised, they'll hire us to do an incident response. And in some cases, you know, you can't find who the attacker is because it's so easy to make it look like it, you know, it's coming from anywhere in the world. Or imagine, you know, you have the attacker compromises one company system and then uses that as a jumping off point to attack a second company. So, so it all depends. You know, it depends on you know a lot of factors, and you know, I can't really say yes or no to whether you know I could actually trace back who hacked into T-Mobile.
 
 [02:16:52] Art Bell:  
-They were really good, probably not.
+If they were really good, probably not.
 
 [02:16:54] Caller 9 (Kurt):  
 Yeah. All right.
@@ -2000,22 +2009,34 @@ Yes, Mister Bell, Mister Mitnick. I was just curious if you were familiar with a
 Do you have any idea what he's speaking about, Kevin?
 
 [02:20:22] Kevin Mitnick:  
-Yeah, well, James Bamford is an author of. Right. Well, I remember he authored Puzzle Palace, and I'm not familiar with any new works that he's done. But he's asking something about Bamford, and I'm unclear what he's trying
+Yeah, well, James Bamford is an author of.
+
+[02:20:25] Art Bell:  
+Right.
+
+[02:20:25] Kevin Mitnick:  
+Well, I remember he authored Puzzle Palace, and I'm not familiar with any new works that he's done. But he's asking something about Bamford, and I'm unclear what he's trying to ask.
 
 [02:20:34] Art Bell:  
-To. Yeah, well, that was my perfect example of what a cell phone sounds like. Probably in a marginal coverage area, but nevertheless, that's what it sounds like, and that is, and has been one of my major complaints now for years. They're going to get better. Maybe
+Yeah, well, that was my perfect example of what a cell phone sounds like. Probably in a marginal coverage area, but nevertheless, that's what it sounds like, and that is, and has been one of my major complaints now for years. They're going to get better.
 
 [02:20:51] Kevin Mitnick:  
-They'll move back to amps or damps. You know, go back to analog.
+Maybe they'll move back to amps or damps. You know, go back to analog.
 
 [02:20:56] Art Bell:  
-No, they're not going to go back to analog. I'm kidding. Aren't going to. You know, they can allocate more bandwidth, and they can make it sound much better. I mean, if Skype can sound as good as it sounds, you're not going to tell me that there's not a way for the cell phones to sound better. It's just that they're trying to squeeze a bazillion of us in a very tiny little pipe. Is that fair?
+No, they're not going to go back to analog.
+
+[02:20:58] Kevin Mitnick:  
+I'm kidding, Art.
+
+[02:20:58] Art Bell:  
+But doggone it, you know, they can allocate more bandwidth, and they can make it sound much better. I mean, if Skype can sound as good as it sounds, you're not going to tell me that there's not a way for the cell phones to sound better. It's just that they're trying to squeeze a bazillion of us in a very tiny little pipe. Is that fair?
 
 [02:21:20] Kevin Mitnick:  
-Yeah. No, I agree with
+Yeah. No, I agree with you.
 
 [02:21:21] Art Bell:  
-You. All right. Hello there. You're on the air with Kevin Mitnick.
+All right. Hello there. You're on the air with Kevin Mitnick.
 
 [02:21:27] Caller 12:  
 Hello, Art, and hello, Kevin. Kevin, could you talk about the fun times you used to have on four three five? It was a radio repeater. Your ham radio days. You used to shut up. How you used to shut up, Art? Have you ever heard of four three five?
@@ -2042,10 +2063,10 @@ Anyway,
 Anyway, when I was during my younger years, me and Burton used to go at it, and I think at one time I turned off his phone or something when I was like fifteen. But anyway, that's a longer story.
 
 [02:22:32] Art Bell:  
-Yes, you know the FCC is beginning to shut down a bunch of field offices. A lot of people are not all that happy about that fact, and then of course there's others in Southern California that are happy. I
+Yes, you know the FCC is beginning to shut down a bunch of field offices. A lot of people are not all that happy about that fact, and then of course there's others in Southern California that are happy.
 
 [02:22:42] Kevin Mitnick:  
-Remember I had to like do the code and everything, and now it's just so much easier. Surprising,
+I remember I had to like do the code and everything, and now it's just so much easier. Surprising,
 
 [02:22:47] Art Bell:  
 I know it's too easy. Kevin, my friend, as always, thank you for being here. It has been a pleasure, and once again, you're going to have a new book, right?
@@ -2057,13 +2078,7 @@ Yeah, it's called The Art of Invisibility. It hopefully will be out in under a y
 That's quite agreeable. All right, my friend, thank you, and we'll do it again one day, of course.
 
 [02:23:30] Kevin Mitnick:  
-Thank you for having me on your show, Art.
-
-[02:23:31] Art Bell:  
-It's
-
-[02:23:31] Kevin Mitnick:  
-Always a pleasure.
+Thank you for having me on your show, Art. It's always a pleasure.
 
 [02:23:32] Art Bell:  
 Kevin Mitnick, take care. A pleasure indeed. That was a lot of fun. All right, well, wow, it's Thursday already. So tomorrow is open lines. If you have a special line that you think would be particular fun, you can email me. The correct email address is Art Bell at k n y e. That's kilowatt Nancy Yokohama Easy. Don't get this. Most people get dyslexic and do it the wrong way. So it's Art Bell at k n y e dot com. From the high desert to the world's time zones and all of you living within. Good night.

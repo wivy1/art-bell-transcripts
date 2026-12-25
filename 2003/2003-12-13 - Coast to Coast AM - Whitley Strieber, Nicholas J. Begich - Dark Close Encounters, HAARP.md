@@ -1226,7 +1226,7 @@ Yes, in fact, what they agreed to do in settling the case is they agreed to not 
 Well, that's the other thing I wanted to let you do was plug your book, and you sort of did that. But that's the latest, Earth Rising 2.
 
 [02:14:42] Nick Begich:  
-Earth Rising 2, the one that precedes it is Earth Rising: The Revolution, and those are available through Earthpulse and also on `Amazon.com`, which we're linked up to through you guys tonight. And you can also get them toll free from us, and that's at two seven seven.
+Earth Rising 2, the one that precedes it is Earth Rising: The Revolution, and those are available through Earthpulse and also on `amazon.com`, which we're linked up to through you guys tonight. And you can also get them toll free from us, and that's at two seven seven.
 
 [02:15:03] Art Bell:  
 A couple of weeks ago, a week ago, well, no, two weeks ago now. I was interviewing Bob Lazar. And I Bob Lazar is sort of a guy who told about Area 51 and S4 and allegedly saw saucers and all that sort of thing. And I just asked him. I said, you know, actually asking him was my downfall. I asked the audience, look, if there's more Bob Lazars out there, come forward, send me an email, call me, whatever. And I made the mistake then of asking Bob Lazar if he thought that it would be a good idea for people like himself, to come forward and tell what they knew. And he said absolutely not, absolutely not. But I mean, there must be lots of people who know about experiments and science going on in the areas that we're talking about right now, that do have information. And I guess you don't want them to come forward to you either.

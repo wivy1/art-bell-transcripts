@@ -74,10 +74,34 @@ Yes.
 And I was just wondering, why would they bug your phone if they can just turn on the radio and listen to your program on the radio? I think that Whitley.
 
 [00:24:20] Art Bell:  
-Well, what makes you think that mine is bugged? It could be mine, or it could be Whitley's, or it could be both, or it could be neither one. Yeah, I just I. In other words, there are conversations that occur on these lines, sir, at times when it's not on the air. If you follow me. Oh, okay. Had you thought of that? Ah, no, sir. Uh huh. That's a good thing to think of. In other words, they're used for more than just a three-hour interview every few months.
+Well, what makes you think that mine is bugged? It could be mine, or it could be Whitley's, or it could be both, or it could be neither one.
+
+[00:24:29] Caller 2:  
+Yeah, I just I.
+
+[00:24:30] Art Bell:  
+In other words, there are conversations that occur on these lines, sir, at times when it's not on the air. If you follow me.
+
+[00:24:37] Caller 2:  
+Oh, okay.
+
+[00:24:38] Art Bell:  
+Had you thought of that?
+
+[00:24:39] Caller 2:  
+Ah, no, sir.
+
+[00:24:40] Art Bell:  
+Uh huh. That's a good thing to think of. In other words, they're used for more than just a three-hour interview every few months.
 
 [00:24:49] Caller 2:  
-Oh, I thought that you might had one telephone that you specifically use for your guests. No. Okay.
+Oh, I thought that you might had one telephone that you specifically use for your guests.
+
+[00:24:55] Art Bell:  
+No.
+
+[00:24:56] Caller 2:  
+Okay.
 
 [00:24:56] Art Bell:  
 Nope. All right. Thank you. So I hope that answers your question. Obviously, there could be taps. I've always you know what I don't care as long as they don't bug me. I don't care. Let them listen. Whoever they are, let them listen. Who cares? I say nothing that I should be concerned about. On my international line, you're on the air. Good morning. Where are you, please?

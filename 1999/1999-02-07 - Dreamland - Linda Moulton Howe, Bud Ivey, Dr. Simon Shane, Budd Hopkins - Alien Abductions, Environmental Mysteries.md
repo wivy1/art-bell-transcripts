@@ -487,7 +487,7 @@ All right.
 1-800-905-8367, 905-8367. It's an eight hundred number, and they actually can take calls as we continue with the program because they're set up with operators to handle.
 
 [00:58:00] Art Bell:  
-All right, we also have links on the website to each and every one of your books and your website and `Amazon.com`. All of that's on my website now, as people are used to. So if you want to get there, folks,
+All right, we also have links on the website to each and every one of your books and your website and `amazon.com`. All of that's on my website now, as people are used to. So if you want to get there, folks,
 
 [00:58:13] Budd Hopkins:  
 That's terrific because I think that you know if people have a chance to read the books, they can get a far more rounded picture. Obviously, we're sort of dipping in and out of a vast subject. Obviously, in my opinion, the most important subject that any human being could be talking about right now, actually, and one other thing, we are going to have for people in the New York City area or wherever, we're going to have a conference on April 10th with a number of people have been guests of yours. Stanton Friedman is coming. David Jacobs, myself, of course, Jerome Clark, Jerry Clark, who's edited this wonderful UFO encyclopedia, and Carol Rainey, who is doing a piece on at the conference on April 10th about how the media has responded to this. She's- there's going to be a little bit of an inside story on the infamous Nova program about abductions.

@@ -1831,22 +1831,16 @@ I am not in the band. I'm the lighting director and the keyboard technician.
 Well, have you enjoyed your trip to Japan?
 
 [03:12:43] Caller 8 (David):  
-I certainly have. I wish I could have spent more time in Japan. But we came over Friday, so I've just spent a lot of time on aircraft and saw some airports. Well, have you noticed
+I certainly have. I wish I could have spent more time in Japan. But we came over Friday, so I've just spent a lot of time on aircraft and saw some airports.
 
-[03:12:54] Art Bell:  
-The prices
+[03:12:53] Art Bell:  
+Well, have you noticed the prices there?
 
 [03:12:56] Caller 8 (David):  
-There? The prices?
+The prices?
 
 [03:12:57] Art Bell:  
-Yes, the prices
-
-[03:12:58] Caller 8 (David):  
-Of you
-
-[03:12:58] Art Bell:  
-Know when you buy things.
+Yes, the prices of, you know, when you buy things.
 
 [03:12:59] Caller 8 (David):  
 I inquired about gasoline, about dollar twenty a gallon.
@@ -1981,16 +1975,16 @@ Hey Art, this is Tyler in Oregon.
 How you doing?
 
 [03:23:33] Caller 9 (Tyler):  
-I'm doing pretty good, man.
+I'm doing pretty good, man. How about you?
 
 [03:23:36] Art Bell:  
-How about you? Just fine.
+Just fine.
 
 [03:23:38] Caller 9 (Tyler):  
-All right. I'd like to make a prediction that I think World War III is going to break out. World War
+All right. I'd like to make a prediction that I think World War III is going to break out.
 
 [03:23:43] Art Bell:  
-III?
+World War III?
 
 [03:23:44] Caller 9 (Tyler):  
 Yeah.
@@ -2643,10 +2637,10 @@ This is Robert in Boulder, Colorado.
 Hi, Robert.
 
 [03:50:57] Caller 17 (Robert):  
-And it's pretty uneventful night down here. So
+And it's pretty uneventful night down here.
 
 [03:51:01] Art Bell:  
-Far, so good, pretty much.
+So far, so good, pretty much.
 
 [03:51:03] Caller 17 (Robert):  
 Yeah, I was just watching the guy on the news try the ATM machines, and I think the big news around here is going to be how few people actually went out on New Year's Eve, whether or not they're just anticipating trouble or they didn't feel like going out or whatever.
@@ -2661,13 +2655,7 @@ Yeah. And you know, Art, I never regretted buying some food because one time I d
 Gone. Well, you know that's exactly. Well, you might've done a little early here, but that's what I told people. You're never going to go wrong stocking up on food because you can always eat your investment. I mean, big deal.
 
 [03:51:58] Caller 17 (Robert):  
-Especially
-
-[03:51:58] Art Bell:  
-If you
-
-[03:51:58] Caller 17 (Robert):  
-Buy the good stuff.
+Especially if you buy the good stuff.
 
 [03:51:59] Art Bell:  
 That's right. Yeah. No, that's exactly right.
@@ -3180,10 +3168,10 @@ San Francisco. Yeah. the the thing about terrorism is, thank God we haven't had 
 Well, I I was
 
 [04:12:16] Art Bell:  
-And all of us have got to stay on the alert. Yeah, I
+And all of us have got to stay on the alert.
 
 [04:12:19] Caller 24:  
-Was commuting on that bridge that collapsed and left town right before that happened back
+Yeah, I was commuting on that bridge that collapsed and left town right before that happened back
 
 [04:12:26] Art Bell:  
 In the bigger earthquake. You were commuting. I'm hearing something. What's all that in the background?
@@ -5740,10 +5728,10 @@ And put into other areas so we can still get their residual income.
 Wow.
 
 [05:48:47] Caller 49 (Chris):  
-Yeah, so they're actually starting to think ahead now, which is pretty impressive. They're trying to cap it this year, but they voted
+Yeah, so they're actually starting to think ahead now, which is pretty impressive. They're trying to cap it this year, but they voted against it.
 
 [05:48:56] Art Bell:  
-Against it. This is really something. What's going on with population in Alaska? Is it continuing to increase, or decrease, or remaining roughly stable, or what's going on?
+This is really something. What's going on with population in Alaska? Is it continuing to increase, or decrease, or remaining roughly stable, or what's going on?
 
 [05:49:07] Caller 49 (Chris):  
 Well, I guess Anchorage is increasing pretty much, but up here in Fairbanks, it fluctuates. One year it's larger, one year it's lower. Depends on how many people are at the military, how many are up at the college, that type of thing.
@@ -5915,16 +5903,10 @@ Oh, I think the people of the U.S. have long now realized that. Or at least, I d
 Yeah, I see where you're coming from. Just from a a medicinal standpoint, I believe that marijuana should should at least be legalized from that point of view. Well, of course, there have been ballots, ballot initiatives, as you know. Sure.
 
 [06:01:17] Art Bell:  
-And there probably is going to be
+And there probably is going to be more of that. I mean, eventually it's going to move that way.
 
-[06:01:18] Caller 51 (Chris):  
-More
-
-[06:01:18] Art Bell:  
-Of that. I mean, eventually it's going
-
-[06:01:20] Caller 51 (Chris):  
-To move that way. So we just can't seem to cross the line to get it finalized.
+[06:01:21] Caller 51 (Chris):  
+So we just can't seem to cross the line to get it finalized.
 
 [06:01:23] Art Bell:  
 Yeah, I hear you.
@@ -5969,16 +5951,10 @@ As far as we
 Know, that's true.
 
 [06:02:42] Art Bell:  
-Well, yeah, ripping its organs out on on need or request,
-
-[06:02:47] Caller 51 (Chris):  
-You know, it's not going to go over real well
-
-[06:02:48] Art Bell:  
-With that person. I
+Well, yeah, ripping its organs out on on need or request, you know, it's not going to go over real well with that person.
 
 [06:02:50] Caller 51 (Chris):  
-Think the the problem that a lot of people have is they assume that the clone will automatically be enabled with a soul. And by looking at it that way, I can see where, from a vantage point of like religion, it's a touchy subject for people. But well, I
+I think the the problem that a lot of people have is they assume that the clone will automatically be enabled with a soul. And by looking at it that way, I can see where, from a vantage point of like religion, it's a touchy subject for people. But well, I
 
 [06:03:05] Art Bell:  
 Know if it was me, I'd say I have a soul. Keep your hands off my liver. True,

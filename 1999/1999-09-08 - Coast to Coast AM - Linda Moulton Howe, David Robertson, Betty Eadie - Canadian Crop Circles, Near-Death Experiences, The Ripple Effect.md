@@ -2509,10 +2509,10 @@ Let me tell you. The Ripple Effect is your latest book, will be available shortl
 On the 27th this month.
 
 [03:37:25] Art Bell:  
-On the 27th. In the meantime, people can probably go. Can they go to `Amazon.com` and order?
+On the 27th. In the meantime, people can probably go. Can they go to `amazon.com` and order?
 
 [03:37:31] Betty Eadie:  
-They can order it at `Amazon.com`. Actually, Amazon can give them a 30% discount.
+They can order it at `amazon.com`. Actually, Amazon can give them a 30% discount.
 
 [03:37:36] Art Bell:  
 That's what I've heard.

@@ -363,7 +363,13 @@ Well, I just you know I've enjoyed your show for many many months, and I've told
 That's what keeps up because certainly suits me. Thank you. Yes, I going places we have not gone before. Society certainly is taking us in those directions, isn't it? Cloning. All of a sudden, cloning. I mean, out of nowhere, cloning. The stuff of science fiction novels only. Scientists squarely stating, of course. Well, it'll we're years and years away from that. You can talk about cloning if you want, but years and years away. Whoa, surprise! Now they've cloned monkeys. West of the Rockies, you're on the air. Hi.
 
 [00:24:15] Caller 5:  
-Hi, Art. Hello. How about truth or trash?
+Hi, Art.
+
+[00:24:16] Art Bell:  
+Hello.
+
+[00:24:16] Caller 5:  
+How about truth or trash?
 
 [00:24:17] Art Bell:  
 Mmm. Maybe.

@@ -420,10 +420,13 @@ And then now we're mixing. We're mixing movies. Yeah. Television shows. No, you'
 Already? Yeah. Exactly.
 
 [00:29:28] Art Bell:  
-So that's how much you're leaving.
+So that's how much you believe it.
 
-[00:29:30] Unknown Speaker 1:  
-Huh.
+[00:29:29] Caller 5 (Ronald):  
+We're leaving.
+
+[00:29:30] Art Bell:  
+Uh-huh.
 
 [00:29:30] Caller 5 (Ronald):  
 My wife and I had our packing list two days ago. We just went shopping yesterday and today. We've got all our supplies, and we're getting our tent ready. We're going to
@@ -1983,7 +1986,7 @@ So, what are you one of those new wave kooks?
 [01:33:20] Caller 23 (His Holiness Junior):  
 Yes, I'm a new wave kook. Yes.
 
-[01:33:22] Unknown Speaker 2:  
+[01:33:22] Caller 15 (Matt):  
 Okay.
 
 [01:33:22] Caller 23 (His Holiness Junior):  
@@ -2022,7 +2025,7 @@ So I,
 [01:34:04] Caller 23 (His Holiness Junior):  
 If you do not believe in God, please do not act like God.
 
-[01:34:07] Unknown Speaker 3:  
+[01:34:07] Art Bell:  
 All right.
 
 [01:34:08] Caller 15 (Matt):  
@@ -2218,10 +2221,13 @@ And this should affect my atheist in what way?
 Well, he believes in the Big Bang theory, and I just said, how is that any?
 
 [01:45:25] Art Bell:  
-Actually, I don't know that he does. He's supernatural. We haven't asked him that,
+Actually, I don't know that he does. He's-
 
-[01:45:29] Unknown Speaker 4:  
-Atheist.
+[01:45:26] Caller 26 (Don):  
+Than a supernatural-
+
+[01:45:27] Art Bell:  
+We haven't asked him that. Atheist?
 
 [01:45:29] Caller 26 (Don):  
 Well, that's the only explanation science has to offer for the creation of the universe at this point in time.

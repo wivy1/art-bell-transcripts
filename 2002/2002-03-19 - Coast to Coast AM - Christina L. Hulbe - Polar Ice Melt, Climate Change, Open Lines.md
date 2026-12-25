@@ -1089,7 +1089,19 @@ Exactly, and would you might consider too if if we have some more dramatic chang
 Well, I forget what the percentages are, sir, but we use a lion's share of the energy on Earth here in the U.S. By far and away, the lion's share. Now there's, you know, it's a finite amount, and we're going to run out of this eventually. As I was saying before the call, we will pump all the oil that's pumpable out of the Earth and basically put it into the atmosphere. Now, will this have a profound effect on the normal oscillations that Christina was describing? she indicated it certainly could, and would we have any precedent or way of understanding what we're about to face as a result of doing that? And the answer to that is probably no. Now they're doing computer modeling as best they can, but there's no real way to know for sure. East of the Rockies, you're on the air. Hello.
 
 [01:58:50] Caller 14:  
-Good morning, Art. Hello. How are you? Okay. Okay. What I'd like to say first of all is, is I'm calling you from where Flight 11 first originated from.
+Good morning, Art.
+
+[01:58:51] Art Bell:  
+Hello.
+
+[01:58:51] Caller 14:  
+How are you?
+
+[01:58:52] Art Bell:  
+Okay.
+
+[01:58:53] Caller 14:  
+Okay. What I'd like to say first of all is, is I'm calling you from where Flight 11 first originated from.
 
 [01:59:03] Art Bell:  
 East. Yes, Boston.

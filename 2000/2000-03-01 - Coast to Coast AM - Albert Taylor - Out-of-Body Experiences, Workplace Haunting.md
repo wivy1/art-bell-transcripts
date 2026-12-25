@@ -2277,7 +2277,7 @@ Yes, you do.
 Okay, good.
 
 [02:30:30] Albert Taylor:  
-And there's a link to `Amazon.com`, and you can get it there. Barnes and Noble, Borders, it's still nationwide at all the major.
+And there's a link to `amazon.com`, and you can get it there. Barnes and Noble, Borders, it's still nationwide at all the major.
 
 [02:30:37] Art Bell:  
 I know, but boy, when you get it in Amazon, they give you a 30% off.

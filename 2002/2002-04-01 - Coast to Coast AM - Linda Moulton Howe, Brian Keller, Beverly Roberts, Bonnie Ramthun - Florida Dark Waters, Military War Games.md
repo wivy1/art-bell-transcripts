@@ -2528,7 +2528,13 @@ Right, waiting for orders. Yeah, hopefully being disrupted one by one, but we do
 Uh-huh. First-Time Caller line. You're on the air with Bonnie Ramthun. Hi.
 
 [02:41:45] Caller 10:  
-Yes. Hello, Art. Hi. And hello, Bonnie.
+Yes. Hello, Art.
+
+[02:41:46] Art Bell:  
+Hi.
+
+[02:41:47] Caller 10:  
+And hello, Bonnie.
 
 [02:41:48] Bonnie Ramthun:  
 Hi.

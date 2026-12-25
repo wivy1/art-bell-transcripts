@@ -14,7 +14,13 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Well, all right, everybody. So we're going into the open line business right now. Just one little thing here. Remember the anti-missile missile that we had cooked up called Brilliant Pebbles that would throw a whole bunch of pebbles, and the velocity the pebbles would kill the incoming missile. Well, now the U.S. is exploring the idea of nuclear tipped interceptors again. Otherwise called Big Pebble. No, I'm kidding about that Big Pebble thing. As Secretary of Defense Donald H. Rumsfeld has reopened the door to possible use of nuclear-tipped interceptors, the National Missile Defense System, reviving an idea that U.S. authorities rejected three decades ago as technically problematic and politically unacceptable. Well, I guess it's technically possible now and politically acceptable because here we go down the road. They have not so named it, but I thought, after Brilliant Pebbles, I thought that maybe the name for this program ought to be Big Pebble. Open lines coming up. Right, into the night of the land of unknown calls, we now plunge. Top of the hour, Sean David Morton. Lots of really, really interesting topics tonight. In fact, I'll sort of headline what we're going to do with Sean just before we get on with Sean. Wildcard line, you are on the air. Welcome.
 
 [00:23:37] Caller 1:  
-Hi, Art. Hello. Hi. Your news headlines tonight, and something I've been reading in my journalism news group. This made me realize how important it is to take an analytical approach to these things rather than a judgmental one. I think.
+Hi, Art.
+
+[00:23:38] Art Bell:  
+Hello.
+
+[00:23:39] Caller 1:  
+Hi. Your news headlines tonight, and something I've been reading in my journalism news group. This made me realize how important it is to take an analytical approach to these things rather than a judgmental one. I think.
 
 [00:23:51] Art Bell:  
 Well, which you're referring to? Generally, you mean to generally UFOs, karma, etc.
@@ -2009,7 +2015,13 @@ Okay, I'm getting reports now. MSNBC is saying that the quake hit a town in Afgh
 Okay. It's not on the map that I've got. But if it's Khost, is right on the Pakistan border, north and east of Kabul.
 
 [02:45:02] Art Bell:  
-There you go, caller. Best we can do, right? Okay, thank you very much. You bet. It's breaking news, so sorry. It's the best that we can do. I don't know where this Nahrin. I presume is close to Kabul somewhere, so it's all in the vicinity. West of the Rockies. You're on the air with Sean David Morton. Hello.
+There you go, caller. Best we can do, right?
+
+[02:45:03] Caller 10:  
+Okay, thank you very much.
+
+[02:45:05] Art Bell:  
+You bet. It's breaking news, so sorry. It's the best that we can do. I don't know where this Nahrin. I presume is close to Kabul somewhere, so it's all in the vicinity. West of the Rockies. You're on the air with Sean David Morton. Hello.
 
 [02:45:19] Caller 11 (Lee):  
 Hello.

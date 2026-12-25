@@ -41,7 +41,13 @@ Well,
 I appreciate your call, though, sir. Thank you. So there might have been something seen behind the president. I received a bunch of emails on that, and then of course this call. All right, now I'm going to say this again. Only those of you out there with Kreskin need call right now. That's all. Only if you're out there with Kreskin. Everybody else, hang up, so we can find out what's going on. On the first time caller line, you're on the air. Hello.
 
 [00:21:45] Caller 2 (Joel):  
-Hi, Art. Hi there. I'm out here at the Kreskin deal.
+Hi, Art.
+
+[00:21:46] Art Bell:  
+Hi there.
+
+[00:21:48] Caller 2 (Joel):  
+I'm out here at the Kreskin deal.
 
 [00:21:50] Art Bell:  
 Okay, you are out there.

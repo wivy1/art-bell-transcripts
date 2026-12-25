@@ -562,7 +562,7 @@ And look for the Cobra event, and you'll find my email address. And go ahead and
 All right, my webmaster, I'm sure, is listening, so he will get the specific address for the Cobra event, and
 
 [01:01:41] Richard Preston:  
-Also go to `Amazon.com` where you can find a lot about the Cobra event.
+Also go to `amazon.com` where you can find a lot about the Cobra event.
 
 [01:01:45] Art Bell:  
 Okay, but Random House has a specific area for the Cobra event.

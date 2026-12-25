@@ -980,7 +980,13 @@ Or selling.
 Well, if they're going to sell nuclear weapons to somebody, they're probably going to sell nuclear weapons to the Saudis because the Saudis are very, very concerned about this whole Iran deal, and if they and one of the options the Saudis have made very clear that they are considering is basically just buying a nuclear arsenal from Pakistan. In other words, they won't bother to develop their own weapons; they'll just send a boatload of cash to Pakistan, and they will get a turnkey nuclear force, probably with Pakistani staff operating in the kingdom. Now, I mean, the danger in Pakistan is that somebody's going to steal it. There's going to be an attack on a base. Somebody's going to take a warhead, or you're going to have military or security personnel that are sympathetic to the insurgents who would grab a weapon and hand it over. I mean, near term, that's what people really worry about.
 
 [01:56:13] Art Bell:  
-Can I throw out one more thing, Charles? Sure. When you talk about nuclear weapons, obviously, if there were a full exchange, we're cooked. It's pretty well we're all done. But what I do worry about is the possibility of a high altitude burst that would essentially give off a magnetic pulse strong enough to kill most electronics within a certain region. And a number of them exploded thusly could pretty well send us back to the Stone Age. Yes.
+Can I throw out one more thing, Charles?
+
+[01:56:15] Charles Faddis:  
+Sure.
+
+[01:56:16] Art Bell:  
+When you talk about nuclear weapons, obviously, if there were a full exchange, we're cooked. It's pretty well we're all done. But what I do worry about is the possibility of a high altitude burst that would essentially give off a magnetic pulse strong enough to kill most electronics within a certain region. And a number of them exploded thusly could pretty well send us back to the Stone Age. Yes?
 
 [01:56:52] Charles Faddis:  
 Right. So you were talking about EMP.

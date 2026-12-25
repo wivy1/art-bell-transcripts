@@ -796,7 +796,7 @@ You too, Art.
 [00:40:59] Art Bell:  
 Thanks. Take care. They're police are a total different, just totally a different breed. They're incredible people. I worked with them as a police dispatcher solidly for a year. Speaking of the police and law enforcement, that's coming up next as we visit with the FBI, how's your memory? It used to be so carefree. Now we contemplate the fate of the whole human race. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
 
-[00:42:22] Ross Mitchell:  
+[00:42:22] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:43:32] Art Bell:  
@@ -1102,7 +1102,7 @@ If his ego hadn't gotten in the way of his planning and his intellect, he might 
 [01:02:00] Art Bell:  
 That's right. All right, Candice, hold on. We're at the bottom of the hour. We'll be right back. This is where you get to take a break. My guest is an ex-FBI agent, 20 years as a special agent. I'm Art Bell. This is Coast to Coast AM.
 
-[01:03:54] Ross Mitchell:  
+[01:03:54] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:04:30] Art Bell:  
@@ -1432,7 +1432,7 @@ I don't know that she'll come up through the ranks as Louis Freeh did. But yeah,
 [01:23:33] Art Bell:  
 Things really have changed. Hold it right there. We'll be right back. Top of the hour. I'm Art Bell.
 
-[01:24:17] Ross Mitchell:  
+[01:24:17] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:25:44] Art Bell:  
@@ -2164,7 +2164,7 @@ Absolutely. I have, you know, and getting back to the mental ill. Before we get 
 [02:05:30] Art Bell:  
 Nor do I. Listen, we're right at the top of the hour, and we'll pick up on this when we get back. Stay right there, Candice DeLong. Her book is Special Agent: My Life on the Front Lines as a Woman in the FBI. Check it out on `amazon.com` through my website right now. I'm Art Bell.
 
-[02:06:28] Ross Mitchell:  
+[02:06:28] Ross Mitchell (recording):  
 Take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:08:00] Art Bell:  
@@ -2458,7 +2458,7 @@ And that is because of the Tylenol murders of 1982.
 [02:25:41] Art Bell:  
 You know, we'll probably only have time when we get back. But one way, sometimes the only way to catch the bad guy is to take somebody who committed maybe some kind of horrible crime and plea bargain with him instead of life in prison or the death penalty. You know, you're talking 25 or 20 years or 15 years or even 10 years. Listen, hold on. We'll get to this when we get back. I'm Art Bell. And oh yes, this is Coast to Coast AM.
 
-[02:27:59] Ross Mitchell:  
+[02:27:59] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:28:37] Art Bell:  

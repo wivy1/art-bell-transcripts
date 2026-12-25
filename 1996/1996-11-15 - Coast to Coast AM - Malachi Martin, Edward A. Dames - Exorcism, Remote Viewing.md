@@ -2304,28 +2304,28 @@ Sure.
 If I perceive plausible, I mean, you know, if I if I if I receive plausible, intelligent thoughts, should I perceive that as divine intervention?
 
 [02:39:45] Malachi Martin:  
-If you if you receive plausible what
+If you if you receive plausible what?
 
-[02:39:47] Edward A. Dames:  
+[02:39:47] Caller 11:  
 Intelligent thoughts. You know?
 
 [02:39:50] Malachi Martin:  
 Thoughts,
 
 [02:39:51] Caller 11:  
-Thoughts, T H O U G H. All
+Thoughts, T H O U G H.
 
 [02:39:53] Malachi Martin:  
-Thoughts.
-
-[02:39:54] Caller 11:  
-Sorry.
-
-[02:39:55] Malachi Martin:  
-Yeah.
+Oh, thoughts. Sorry. Yeah.
 
 [02:39:55] Caller 11:  
-Right. Should I perceive that as divine intervention?
+Right.
+
+[02:39:56] Malachi Martin:  
+If you do-
+
+[02:39:56] Caller 11:  
+Should I perceive that as divine intervention?
 
 [02:39:58] Malachi Martin:  
 Yes, on one or two conditions. First of all, that the thoughts don't recommend you to do something sinful. Number one, and number two, that they don't bring disturbance to your soul; they bring you peace.
@@ -2334,7 +2334,22 @@ Yes, on one or two conditions. First of all, that the thoughts don't recommend y
 Right.
 
 [02:40:10] Malachi Martin:  
-If they do that, if they fulfills those two conditions, then you can go ahead. One more thing. If I'm not baptized, does that mean my soul is doomed? No, it does not. But it means you've got a job of work to do, because baptism is necessary for salvation. If you and you know about it, and you can't say I didn't know about it, well, so you should go to a good priest and ask his advice. Thank you very much.
+If they do that, if they fulfills those two conditions, then you can go ahead.
+
+[02:40:16] Caller 11:  
+One more thing. If I'm not baptized, does that mean my soul is doomed?
+
+[02:40:21] Malachi Martin:  
+No, it does not. But it means you've got a job of work to do,
+
+[02:40:24] Caller 11:  
+Right.
+
+[02:40:24] Malachi Martin:  
+Because baptism is necessary for salvation. If you and you know about it, and you can't say I didn't know about it, well, so you should go to a good priest and ask his advice.
+
+[02:40:34] Caller 11:  
+Thank you very much.
 
 [02:40:35] Art Bell:  
 All right, thank you. First time caller line, you're on the air with Dr. Martin.
@@ -2642,13 +2657,25 @@ Any normal bookstore, huh?
 And if they want to order it, they can order it at 1-800-323-9872.
 
 [02:50:36] Art Bell:  
-Wait a minute. One eight hundred seven two. One eight hundred three two three.
+Wait a minute. 9872.
+
+[02:50:38] Malachi Martin:  
+1-800.
+
+[02:50:40] Art Bell:  
+1-800-323?
 
 [02:50:42] Malachi Martin:  
-Nine eight seven two.
+9872.
 
 [02:50:44] Art Bell:  
-Nine eight seven two. Now everybody's going to be driving me crazy to have a way to contact you.
+9872.
+
+[02:50:45] Malachi Martin:  
+Yes.
+
+[02:50:45] Art Bell:  
+Now everybody's going to be driving me crazy to have a way to contact you.
 
 [02:50:50] Malachi Martin:  
 Well, just let them write to the following address, Art.

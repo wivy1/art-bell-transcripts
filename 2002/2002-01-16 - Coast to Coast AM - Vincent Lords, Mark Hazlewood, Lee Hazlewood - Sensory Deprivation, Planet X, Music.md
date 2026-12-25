@@ -1586,10 +1586,10 @@ It could be a tie into the other sun, the dark sun.
 Yeah, could be. So many things we just don't know. First time caller line. You're on the air with Mark Hazlewood. Hi.
 
 [01:51:43] Caller 5 (Brandon):  
-Hi there.
+Hi there. How you doing?
 
 [01:51:43] Art Bell:  
-How you doing? Okay.
+Okay.
 
 [01:51:44] Caller 5 (Brandon):  
 This is Brandon Click or Brandon from Ashland.

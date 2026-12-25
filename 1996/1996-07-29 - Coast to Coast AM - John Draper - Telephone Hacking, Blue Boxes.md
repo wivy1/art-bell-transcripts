@@ -608,13 +608,13 @@ Did you build the first blue box?
 Ah, probably not the first one, but one of the first ones.
 
 [00:44:05] Art Bell:  
-One of the first ones. The blue box was a a technical improvement on the whistle, right? Correct. Well, because it
+One of the first ones. The blue box was a a technical improvement on the whistle, right?
 
-[00:44:13] John Draper:  
-Basically all the blue boxes is a multi-frequency tone
+[00:44:11] John Draper:  
+Correct. Well, because it basically all the blue boxes is a multi-frequency tone generator.
 
 [00:44:18] Art Bell:  
-Generator. Okay.
+Okay.
 
 [00:44:19] John Draper:  
 That's all it is.

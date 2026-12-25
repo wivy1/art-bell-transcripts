@@ -143,7 +143,13 @@ It's a really good word, cannasseurs. Oh, that's great.
 And they can look at a bud and pretty much very accurately tell you what the strain is, and there are hundreds and hundreds of strains of marijuana. And to be able to look at it and at least get really close to the genetics on that is very impressive to me. But in addition, people can smell, especially medical patients. They don't necessarily know the name of the strain they want, but they smell it, and something happens, and they say, "Yes, this is what I want. This will work for me."
 
 [00:10:54] Art Bell:  
-Oh, isn't that fascinating? Yeah. So, how many of them are? I mean, who's the best at it? Do you have somebody who can actually virtually identify almost every strain?
+Oh, isn't that fascinating?
+
+[00:10:57] Sally Vander Veer:  
+Yeah.
+
+[00:10:58] Art Bell:  
+So, how many of them are? I mean, who's the best at it? Do you have somebody who can actually virtually identify almost every strain?
 
 [00:11:08] Sally Vander Veer:  
 No, my brother Pete and I would say I employ 70 people, and they're all passionate about marijuana, and I would say probably at least 50% of them have that ability as well. So they're consumed by marijuana, and I'm not saying they consume all the time, but they're consumed or passionate about the plant.

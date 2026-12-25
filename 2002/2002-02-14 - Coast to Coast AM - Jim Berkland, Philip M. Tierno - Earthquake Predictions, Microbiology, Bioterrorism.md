@@ -1630,4 +1630,4 @@ I hope you sell lots and lots of books, and I'm sure you will. Good night, sir.
 Thank you, and good night to you all.
 
 [02:47:56] Art Bell:  
-And that was Dr. Philip M. Tierno Jr. His book's available at `Amazon.com` through my website link to his book, and you certainly may want to read "Protect Yourself Against Bioterrorism" or "The Secret Life of Germs." Sounds fascinating. From the High Desert, you know who I am. Tata.
+And that was Dr. Philip M. Tierno Jr. His book's available at `amazon.com` through my website link to his book, and you certainly may want to read "Protect Yourself Against Bioterrorism" or "The Secret Life of Germs." Sounds fascinating. From the High Desert, you know who I am. Tata.

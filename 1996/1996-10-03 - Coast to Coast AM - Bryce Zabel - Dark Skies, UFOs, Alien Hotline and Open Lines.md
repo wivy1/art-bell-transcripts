@@ -914,7 +914,13 @@ See, that's good. You just stopped a bunch of eighteen year olds from packing fr
 Well, first of all, you know, you sort of have to get in the club to be one of the people that they want to sort of trust, you know, writing a pilot for for a TV series because it's a very it's a it requires a whole list of skills that are are learned skills about what it takes to meet these these crushing deadlines and to keep the thing on and the networks are investing so and sort of the studios investing so much money in in television especially our television can we can't afford to take too many chances.
 
 [01:08:35] Art Bell:  
-Yeah, can we ask about that? Sure. How much money did it cost to get Dark Skies on the air?
+Yeah, can we ask about that?
+
+[01:08:37] Bryce Zabel:  
+Sure.
+
+[01:08:37] Art Bell:  
+How much money did it cost to get Dark Skies on the air?
 
 [01:08:42] Bryce Zabel:  
 Well, you know, every I suppose there are some accountants somewhere over at Sony that have the actual specific figures. I know that we were budgeted at the very high end of a two hour and we probably spent over $6 million producing our film, which is really nothing. I just read that you know John Travolta made a three-picture deal at twenty million apiece. So that means that for one for showing up for one picture, he's going to make three times what the entire Dark Skies pilot cost.

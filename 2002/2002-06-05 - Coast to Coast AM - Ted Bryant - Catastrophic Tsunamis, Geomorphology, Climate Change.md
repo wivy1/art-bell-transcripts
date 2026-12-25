@@ -1054,7 +1054,13 @@ You're being complimentary, thank you. Students here are very parochial. I've ac
 Yeah, it's funny. You really do remind me of that scientist from On the Beach. You have sort of an attitude about you. All right, all right. Let's let the audience ask a few questions. East of the Rockies, you're on the air with Ted Bryant in New South Wales. Where are you, please?
 
 [02:04:44] Caller 6 (Eddie):  
-Ah, this is Eddie from New York. Good morning, Art, and good evening, Ted. How are you? All right. I'll ask my question, and then I'll let you respond. Okay. I saw a report recently regarding I don't know if it was the Canaries, a volcanic island off the west coast of Spain, and they said if these volcanoes should ever become active, that the stored water would heat up, causing the western slopes of the volcano to just fall right into the sea, which would cause a tsunami. They said a super tsunami heading towards the east coast of America. I was wondering how devastating would it would be, what kind of warning, and if Ted was familiar with it at all.
+Ah, this is Eddie from New York. Good morning, Art, and good evening, Ted. How are you? All right. I'll ask my question, and then I'll let you respond.
+
+[02:04:51] Art Bell:  
+Okay.
+
+[02:04:52] Caller 6 (Eddie):  
+I saw a report recently regarding I don't know if it was the Canaries, a volcanic island off the west coast of Spain, and they said if these volcanoes should ever become active, that the stored water would heat up, causing the western slopes of the volcano to just fall right into the sea, which would cause a tsunami. They said a super tsunami heading towards the east coast of America. I was wondering how devastating would it would be, what kind of warning, and if Ted was familiar with it at all.
 
 [02:05:23] Ted Bryant:  
 Yes, Martin, I'm familiar with that one. And you don't necessarily have to have that volcano erupting to have a collapse of the flanks. The Canary Island volcanoes are very steep sided and quite high, and they're built on unstable foundations because you have lava flows over time covering older ones which have weathered, and you get unbalanced materials slipping a bit, and they're full of cracks, so they're typical high volcanoes that are not very stable. And by not very stable, over a period of a million years, you can guarantee that about four or five chunks will drop off the side of the flanks of the Canary Islands. As I mentioned to Art, unfortunately, most of the flows that have come off the Canary Islands have gone westwards or to the northwest, and that directs them into the North Atlantic Ocean. You would have a warning of these things for certain because the Canary Islands are inhabited.

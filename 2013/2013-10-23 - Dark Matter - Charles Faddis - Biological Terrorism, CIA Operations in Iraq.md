@@ -232,7 +232,7 @@ So we went in and worked with the Kurds. You know, that gives us, if you will, s
 [00:41:26] Art Bell:  
 All right, Charles, you're incredible. Stay right where you are. We're going to take a break. You can relax for a moment, and we'll be right back. The C. Crane Company would like to offer you a way to record this program with impunity and easily. It's called the CC Witness Plus, and all it is is a little MP3 digital recorder and player. It's very, very high quality. So what you can do is just plug this baby into your computer, or your phone, or whatever. It'll record my four-hour show, and you can listen at your leisure. Or, of course, plug it into the Sirius XM radio. The CC Witness comes with a couple of gigabytes of storage on board. You can put as many as four gigs in it. Comes with twenty timers. It's easy to program. It produces CD quality recordings. It's got an AM/FM radio and mic built in, so if you want to record a conversation, obviously you can do that. And it's got stereo speakers, and it'll fit in your pocket. So you never ever need miss another one of these shows. The CC Witness Plus by you can get it by ordering one right now. Not cheap, but worth every penny. I love mine. One forty nine ninety five. One forty nine ninety five, and it's all stored digitally, and you can do it again and again. Simply call them at 1-800-522-8863. And somebody said, Art, tell them C Crane is not C as in S E A, but it's C as in Charles Crane. C Crane dot com. You can go to their website and take a look. And again, you can also call them at 1-800-522-8863. I'm Art Bell. This is Dark Matter. Raging in the
 
-[00:46:03] Ross Mitchell:  
+[00:46:03] Ross Mitchell (recording):  
 Number in the Sirius XM universe for intelligent dark matter conversation. Dial when the spirit moves. 855-REAL-UFO. That's 855-732-5836.
 
 [00:46:14] Art Bell:  
@@ -430,7 +430,7 @@ And I think that's not a valid assumption to make. So there's that issue, and th
 [01:11:41] Art Bell:  
 I'm sure it is, Charles. Hold tight. Gonna take a break. This has got to be one of the best ever. Charles Faddis is my guest. X C I A. Oh yeah, this is dark matter raging in the night.
 
-[01:13:54] Ross Mitchell:  
+[01:13:54] Ross Mitchell (recording):  
 Sirius XM master switch has been thrown. Skynet is active. Call now before a city you care about disappears behind the Terminator. Save them now by calling 855-REAL-UFO. That's 855-732-5836.
 
 [01:14:08] Art Bell:  
@@ -526,7 +526,7 @@ That was. They said it with. They said it five years ago that it would happen wi
 [01:34:34] Art Bell:  
 I would like to ask you if you have any advice for those listening now. When it does happen, hold it right there. That's a good place to break, and you can relax for about five minutes or so. Let me talk to you all about Wi-Fi. Wi-Fi is wonderful stuff. I mean, we all depend on it for our portable phones, our iPads, our computers. However, weak Wi-Fi is no fun at all. You, it cuts out. You lose data. You can't log on. Whatever, so Wi-Fi is pretty darn important. Now comes the Super USB Wi-Fi Antenna 3. If you're a trucker, just as an example, if you're a trucker, and I know I'm talking to plenty of truckers, this thing is about nine inches long, if that, maybe less. Yeah, less, maybe seven or eight inches, and it's got suction cups on each end. It trails a 15-foot wire. Now, as a trucker, you can pull into a truck stop, you can go get it wet, stick it on the window, plug the USB into your computer, and you'll be seeing Wi-Fi signals. Way far away, or let's say you're just at home. You're not a trucker. You've got a computer that doesn't have Wi-Fi, and you want Wi-Fi. Or you've got a computer that, well, it's not receiving the Wi-Fi very well. Well, forget what's in the computer. Use the Super Wi-Fi Antenna 3 because not only will you see your own Wi-Fi, but you'll see neighbors. You'll see their Wi-Fi. In other words, this thing receives DX Wi-Fi. That means very distant Wi-Fi. It's quite a piece of technology, and it's only ninety nine dollars and ninety five cents. The Super USB Wi-Fi Antenna can be ordered right now for ninety nine ninety five by calling 1-800-522-8863. That's 1-800-522-8863. The C Crane Company, of course, online at ccrane.com. If you don't have one of these, you certainly ought to. Dark matter. I'm Art Bell.
 
-[01:39:53] Ross Mitchell:  
+[01:39:53] Ross Mitchell (recording):  
 We're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:40:05] Art Bell:  
@@ -934,7 +934,7 @@ Yeah, we're tired of waiting for the world end, so we'll just make it happen. Ye
 [02:54:10] Art Bell:  
 Interestingly, the Pope just said, essentially, "God save us from ideological Christians." Stay right where you are, Charles. We're going to open the phone lines are open and quite filled. 1-855-REAL-UFO. If you have a question, we'll try and get an answer for you. I'm Art Bell, and this is Dark Matter Raging in the Night.
 
-[02:55:57] Ross Mitchell:  
+[02:55:57] Ross Mitchell (recording):  
 Sirius XM master switch has been thrown. Skynet is active. Call now before a city you care about disappears behind the Terminator. Save them now by calling 855-REAL-UFO. That's 855-732-5836.
 
 [02:56:12] Art Bell:  
@@ -1141,7 +1141,7 @@ And the earthquake did not crack the reactors open. What happened was they lost 
 [03:20:30] Art Bell:  
 There are so many ways, aren't there? We're going to break here. It's our final break. You've been a real trooper. So stand by, relax for a few moments, and then we'll do the final segment. My guest is Charles Faddis, and his book is Kaffa, C-A-F-F-A. It's a book you're going to want to grab A S A P. This is Dark Matter.
 
-[03:22:18] Ross Mitchell:  
+[03:22:18] Ross Mitchell (recording):  
 Your input. Come to us before we are forced to come to you by quickly calling 855-REAL-UFO. That's 855-732-5836.
 
 [03:22:29] Art Bell:  

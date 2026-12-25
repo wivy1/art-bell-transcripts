@@ -1054,7 +1054,13 @@ I think they did a show on that Virgin Mary or a segment on it.
 I'll have to look for it. I appreciate your call. World comes to an end. Late night talk show host to blame. Yeah, that's about right. I can read that headline now. Oh my. Well, look, we're trying to hold this East of the Rockies line open for people listening to Philadelphia, our newest affiliate in Philadelphia. Some of them are probably going, huh? It's a long story, folks. Hale-Bopp and the companion story, which I'm not going to burden everybody with by retelling right now, despite the freshness of the folks in Philadelphia. You will learn as time goes on. WPHT-AM, 1210 AM in Philadelphia. It's a big new one, so we're going to be holding the East of the Rockies line open for a while for them. East of the Rockies, you're on the air. Hi.
 
 [01:12:46] Caller 22 (Brian):  
-Hello, Art. Hi. My name's Brian. I'm calling you from Michigan.
+Hello, Art.
+
+[01:12:48] Art Bell:  
+Hi.
+
+[01:12:48] Caller 22 (Brian):  
+My name's Brian. I'm calling you from Michigan.
 
 [01:12:50] Art Bell:  
 Yes, sir.

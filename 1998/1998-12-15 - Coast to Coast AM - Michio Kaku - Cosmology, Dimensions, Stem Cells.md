@@ -372,7 +372,7 @@ It was discovered by accident in 1968. The first inkling of strings came in 1968
 Yes.
 
 [00:33:12] Michio Kaku:  
-I was in part six, and in part six, Ed Witten, who's the leader of the field, and myself explained what this theory is. This is probably the greatest theory ever formulated in the history of humankind, the crowning achievement of 2,000 years of work on the nature of matter and space and time. But we were careful to say that it's not finished yet. We can't solve the equations. We're not smart enough yet. We're not clever enough to solve these equations. But if you want to see what these equations look like, you can go to `Amazon.com` and see references to my book, Introduction to Superstrings, which have all these equations listed for you.
+I was in part six, and in part six, Ed Witten, who's the leader of the field, and myself explained what this theory is. This is probably the greatest theory ever formulated in the history of humankind, the crowning achievement of 2,000 years of work on the nature of matter and space and time. But we were careful to say that it's not finished yet. We can't solve the equations. We're not smart enough yet. We're not clever enough to solve these equations. But if you want to see what these equations look like, you can go to `amazon.com` and see references to my book, Introduction to Superstrings, which have all these equations listed for you.
 
 [00:33:53] Art Bell:  
 They would definitely be Greek to me, and I suppose most people. But there are a lot of people, I'm sure, who would like to see them.

@@ -316,10 +316,16 @@ All right. Well, I'll tell you. I'll tell you a story. I had an incredible calle
 It's a beautiful night in the high desert outside right now, almost 70 degrees. My little town is beautiful. Good morning, everybody. I'm Art Bell, and this is Coast. And listen, we're doing three things specifically tonight, but of course, open lines and anything in general is fine, but we're asking anybody out there if they've been sexually attacked by an entity. And I know that one's way over the edge there, but I'm going to ask it anyway because I know sexual encounters, even in the real world, are not reported for the most part, and of the sort we're talking about, probably almost never reported. We're asking anybody who's had an actual first person, just like that young lady in the last hour, a first person experience with a monster to call. And monster covers a lot of territory, doesn't it? And then finally, we're taking predictions for the next six weeks only. Something you think is going to occur very quickly. Some large event doesn't have to be connected to terrorism. I know that's on everybody's mind. How could it not be? But it doesn't have to involve that at all. This could be a prediction involving anything at all. And so, when you call, I will give it a number, and within six weeks we'll know how y'all fared. So far, very innocuous stuff. Lakers, he says, in seven. Sarah Fisher wins the Indy. You know, not much. It may be to be a nice, quiet six weeks, but then again, we haven't taken that many calls yet, have we?
 
 [00:44:16] Art Bell:  
-Here we go again. Open lines all the way. Wild, make that first-time caller line. You're on the air.
+Here we go again. Open lines all the way. Wild, make that first-time caller line. You're on the air. Hello.
 
 [00:44:42] Caller 5 (Terry):  
-Hello. Hello, Art. Hi. My name is Terry, and I've been listening to you on 1240 AM up in Susanville, California.
+Hello, Art.
+
+[00:44:43] Art Bell:  
+Hi.
+
+[00:44:44] Caller 5 (Terry):  
+My name is Terry, and I've been listening to you on 1240 AM up in Susanville, California.
 
 [00:44:49] Art Bell:  
 Yes, ma'am.

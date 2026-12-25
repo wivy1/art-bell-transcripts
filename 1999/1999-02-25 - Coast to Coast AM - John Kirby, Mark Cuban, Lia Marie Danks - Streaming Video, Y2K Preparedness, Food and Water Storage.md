@@ -1390,7 +1390,7 @@ All right, Lia. What we're going to do is take a break here at the top of the ho
 Okay.
 
 [01:15:52] Art Bell:  
-All right, Lia Danks is my guest. If you want to know more, there's a link on my website to Lia's. Take a look there. You can also go to `Amazon.com` through my website by clicking on Lia's name and go get her book. It sounds like it's good sound advice. I'm Art Bell, and this is Coast to Coast AM.
+All right, Lia Danks is my guest. If you want to know more, there's a link on my website to Lia's. Take a look there. You can also go to `amazon.com` through my website by clicking on Lia's name and go get her book. It sounds like it's good sound advice. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:16:47] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -2022,7 +2022,7 @@ Good lord!
 It's a fascinating little thing. I learned. I found some really interesting stuff that I've listed in my book. It gives you more options than most people realize.
 
 [01:46:13] Art Bell:  
-All right, it is time to ask you about your book. Obviously, the computer folks can go to `Amazon.com` and get it there. Is your book in bookstores?
+All right, it is time to ask you about your book. Obviously, the computer folks can go to `amazon.com` and get it there. Is your book in bookstores?
 
 [01:46:22] Lia Marie Danks:  
 Actually, no. It's privately published, and it wasn't even intended to be a hard copy at first. I was going to just put it up on the net and you know relax, and that didn't work very well. It you know went to a lot of demand, so I'm publishing it myself.

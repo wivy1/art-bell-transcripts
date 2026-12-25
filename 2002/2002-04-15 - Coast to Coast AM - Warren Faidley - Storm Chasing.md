@@ -359,7 +359,19 @@ I know. I tried to tell people get out, take pictures of damage, you know, for i
 Yeah, I'm going to do that tomorrow too.
 
 [00:35:39] Art Bell:  
-Which hopefully they have. All right, thank you very much. You bet. You take care. Bye bye. That's here in Pahrump. When they actually start giving streets, you know, right here in town, they're listening to KNYE, and we are holding the line open for people in town here at 727-1222. You're on the air at, uh, I was saying KNYE all day. Hello, where are you, sir?
+Which hopefully they have. All right, thank you very much.
+
+[00:35:42] Caller 5:  
+You bet.
+
+[00:35:42] Art Bell:  
+You take care.
+
+[00:35:43] Caller 5:  
+Bye bye.
+
+[00:35:43] Art Bell:  
+Bye bye. That's here in Pahrump. When they actually start giving streets, you know, right here in town, they're listening to KNYE, and we are holding the line open for people in town here at 727-1222. You're on the air at, uh, I was saying KNYE all day. Hello, where are you, sir?
 
 [00:36:02] Caller 6:  
 Right now, I'm in Colorado, but I did go through your storm.
@@ -575,13 +587,25 @@ I'll tell you, my friend, we're going into a time when weather is-it's going to 
 One of the first times I ever heard your show was when Ed Dames was on there talking about the wind, how many years ago now?
 
 [00:41:17] Art Bell:  
-Well, you remember all those years ago, sir. What he said was, for the first time, the jet stream will begin to touch down. Yep. Well, I think it came down and touched us a bit.
+Well, you remember all those years ago, sir. What he said was, for the first time, the jet stream will begin to touch down.
+
+[00:41:25] Caller 10 (Wild Bill):  
+Yep.
+
+[00:41:26] Art Bell:  
+Well, I think it came down and touched us a bit.
 
 [00:41:29] Caller 10 (Wild Bill):  
 It sure hammered, didn't it?
 
 [00:41:31] Art Bell:  
-Yeah. Thank you. You bet. Take care, Salt Lake. Yeah, that would make sense as it roared south. But boy, I'll tell you, when it got off into the high desert, you know, when it started rising up into the high desert, which is where we are, it was unbelievable. On our local line, you're on the air. Hello.
+Yeah. Thank you.
+
+[00:41:32] Caller 10 (Wild Bill):  
+You bet.
+
+[00:41:32] Art Bell:  
+Take care, Salt Lake. Yeah, that would make sense as it roared south. But boy, I'll tell you, when it got off into the high desert, you know, when it started rising up into the high desert, which is where we are, it was unbelievable. On our local line, you're on the air. Hello.
 
 [00:41:52] Caller 11:  
 Hello, Art.

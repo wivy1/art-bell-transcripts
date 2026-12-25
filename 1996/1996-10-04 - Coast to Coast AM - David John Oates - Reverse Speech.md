@@ -203,7 +203,13 @@ All right. Let's do Neil Armstrong, and everybody's going to be hearing this fir
 Correct.
 
 [00:22:19] Art Bell:  
-And then in reverse, and then so they can hear it properly. I think three different speeds of reverse. First the normal, and then what? Right. And then what do you do?
+And then in reverse, and then so they can hear it properly. I think three different speeds of reverse. First the normal, and then what?
+
+[00:22:27] David John Oates:  
+Right.
+
+[00:22:27] Art Bell:  
+And then what do you do?
 
 [00:22:28] David John Oates:  
 Well, I'll run it forwards first and I'll play it at the three speeds and then probably what I'll do, I'll play it forwards and backwards and forwards and backwards successively, so you can just hear how it's constructed.

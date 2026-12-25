@@ -36,7 +36,7 @@ You can bring down a nation without dropping hard bombs, smart or dumb, and kill
 [00:06:28] John B. Alexander:  
 I think you can certainly have impact on complex targets such as that, but you know, difficult to do.
 
-[00:06:38] Unknown Speaker 1:  
+[00:06:38] Art Bell:  
 Right
 
 [00:06:39] John B. Alexander:  
@@ -382,7 +382,7 @@ No blinding systems.
 [00:49:13] John B. Alexander:  
 For instance, well, you can't maim. Some people don't know it. You know the M sixteen rifle that we brought in during the Vietnam era.
 
-[00:49:22] Unknown Speaker 2:  
+[00:49:22] Art Bell:  
 Yes.
 
 [00:49:23] John B. Alexander:  
@@ -436,7 +436,7 @@ Sure.
 [00:52:58] John B. Alexander:  
 You can take that away because of so much illumination on the outside. So if a pilot were trying to attack a target, they just couldn't see it very well. It's a very good method for warning. It's one of the things that one of the NATO studies I was involved in was non-lethal means for working on non-cooperative aircraft. Basically, how do you enforce a no-fly zone?
 
-[00:53:25] Unknown Speaker 2:  
+[00:53:25] Art Bell:  
 Yes.
 
 [00:53:26] John B. Alexander:  
@@ -460,7 +460,7 @@ All right. Lasers again. Lasers. I understand that it would be possible to pulse
 [00:55:47] John B. Alexander:  
 I think the best bet for space-based systems, or even high-altitude systems, are things like missile defense. And the idea is not to try and burn holes through the atmosphere. What you were alluding to before is exactly right. Atmosphere causes big problems. The lower you get, the more power it takes, and the more potential is to dissipate the energy. However, if you're firing laterally, say against ICBMs that are being launched-it's probably going to be effective in those areas. There was a model that was done looking at airborne lasers. You know, the Airborne Laser Lab that the Air Force now has.
 
-[00:56:34] Unknown Speaker 3:  
+[00:56:34] Art Bell:  
 Yes.
 
 [00:56:34] John B. Alexander:  
@@ -768,11 +768,8 @@ Well, let's say we wanted to understand the implications of exposure to plutoniu
 [01:35:52] John B. Alexander:  
 John, no, we're getting a bit far afield from things that I, you know, the
 
-[01:35:57] Unknown Speaker 4:  
-Yeah,
-
 [01:35:57] Art Bell:  
-I understand.
+Yeah, I understand.
 
 [01:35:58] John B. Alexander:  
 My personal experience has has always been that boards and things have tended to be conservative. Having said that, I acknowledge. I mean, you'd be naive if you didn't say there have been abuses.
@@ -813,7 +810,7 @@ Really.
 [01:37:54] John B. Alexander:  
 To be involved in weather modification, there are international treaties that get to be extremely difficult. Because, as you know, if if I cause rain to fall in one place, that means it's not going to fall someplace else. You're not really making rain. We're only discussing where the precipitation is going to occur.
 
-[01:38:21] Unknown Speaker 5:  
+[01:38:21] Art Bell:  
 Yes.
 
 [01:38:21] John B. Alexander:  
@@ -858,7 +855,7 @@ It is something, though. I think it has strategic importance.
 [01:42:21] Art Bell:  
 All right. Well, then we will talk about it. Good. All right. My guest is Dr. John Alexander, generally known as the father of non-lethal weapons, and yes, associated with the Council on Foreign Relations' non-lethal warfare study. So we'll talk a little bit about that.
 
-[01:42:58] Unknown Speaker 6:  
+[01:42:58] Unknown Speaker 1:  
 Ooh.
 
 [01:43:47] Art Bell:  
@@ -1089,7 +1086,7 @@ I knew.
 [02:09:54] John B. Alexander:  
 But the kinds of things you probably don't know are you know how good is it and under what circumstances might they be used and just how efficient you know what are the technical specifications and that that sort of thing.
 
-[02:10:08] Unknown Speaker 5:  
+[02:10:08] Art Bell:  
 Huh.
 
 [02:10:08] John B. Alexander:  

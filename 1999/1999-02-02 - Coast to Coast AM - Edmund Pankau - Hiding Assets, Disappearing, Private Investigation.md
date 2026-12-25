@@ -1365,7 +1365,7 @@ All right, I would like to go to the phones and see what people have to say abou
 It amazes me. My book doesn't come out for two weeks yet, but it's already on some of the top lists on Amazon.
 
 [01:20:50] Art Bell:  
-That figures. That figures. By the way, folks, you can get it through my website. Just scroll down to Ed's name and click on the link, and you go over to `Amazon.com`, which is exactly where you can get that book. All right, first-time caller line, you're on the air with Ed Pankau. Hi.
+That figures. That figures. By the way, folks, you can get it through my website. Just scroll down to Ed's name and click on the link, and you go over to `amazon.com`, which is exactly where you can get that book. All right, first-time caller line, you're on the air with Ed Pankau. Hi.
 
 [01:21:07] Caller 9 (Joe):  
 Hi, this is Joe from Valley Forge, Pennsylvania.
@@ -3975,7 +3975,7 @@ You've heard rumors.
 Okay.
 
 [03:12:07] Art Bell:  
-Well, all right. Thank you very much, Ed. You have done such a stupendous job tonight. I guess first of all, your book-the book that is just about to come out, the one you can get by going to my website and then going over to `Amazon.com`-Hide Your Assets and Disappear.
+Well, all right. Thank you very much, Ed. You have done such a stupendous job tonight. I guess first of all, your book-the book that is just about to come out, the one you can get by going to my website and then going over to `amazon.com`-Hide Your Assets and Disappear.
 
 [03:12:25] Edmund Pankau:  
 Right.

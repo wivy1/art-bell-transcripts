@@ -2283,7 +2283,13 @@ All right.
 Well, listen. Thank you very, very much for calling all the way from Bangkok, Thailand. It's a that's a wild land. Bangkok is a. And he was talking about. He mentioned Patpong. Patpong is a bar district in Bangkok known for the sex trade. And so that's what he was talking about. If he's right near Patpong, that's a wild area. You've got to have. You've got to have a strong constitution to go anywhere near that area. Wildcard line, you're on the air. Hello.
 
 [02:13:28] Caller 31:  
-Hi, Art. Hi. Actually, there's another reason I called. But actually, I'm trading in my internet business for a large catamaran. I'm sailing to either the Philippines or to Indonesia area. So I might make it up to Thailand.
+Hi, Art.
+
+[02:13:29] Art Bell:  
+Hi.
+
+[02:13:29] Caller 31:  
+Actually, there's another reason I called. But actually, I'm trading in my internet business for a large catamaran. I'm sailing to either the Philippines or to Indonesia area. So I might make it up to Thailand.
 
 [02:13:43] Art Bell:  
 So you're going to sell your internet business, get a catamaran, and you're gone, huh?
@@ -2795,7 +2801,13 @@ But before this would come, I would like to be able to do this now. Start this a
 It is. It it certainly is. It if you look at it from space, it is an oasis, indeed. To our eyes, now it may be that if you're a Martian, Earth looks like trouble. I mean, if you're a Martian and you breathe the thin, nearly non-existent atmosphere of Mars and crawl around up there somehow, eking out a subsistent, possibly thawing ice. I don't know. And you look at Earth; it may not look good at all. From our perspective, we are a blue, green oasis in space of life. And so that lady is certainly correct. East of the Rockies, you're on the air. Hello.
 
 [02:37:04] Caller 38 (Kathy):  
-Hi, Art. Hi. Real quick, happy birthday.
+Hi, Art.
+
+[02:37:05] Art Bell:  
+Hi.
+
+[02:37:05] Caller 38 (Kathy):  
+Real quick, happy birthday.
 
 [02:37:06] Art Bell:  
 Well,

@@ -830,7 +830,7 @@ A lot of them. So if people will go to my site and just scroll down to the name 
 Right.
 
 [00:45:42] Art Bell:  
-Absolutely excellent. And so my folks can go down and read much more about you and your book, and even order it at `Amazon.com` right through my website. Being wired is wonderful, huh?
+Absolutely excellent. And so my folks can go down and read much more about you and your book, and even order it at `amazon.com` right through my website. Being wired is wonderful, huh?
 
 [00:45:57] Alex Heard:  
 It's fun. Tell me when the ghost picture is.
@@ -2510,7 +2510,7 @@ Well, maybe it'll come out and absolutely captivate the mind of everybody who re
 I hope so.
 
 [02:05:08] Art Bell:  
-That's the spirit. So it's not in bookstores yet, but they can go to `Amazon.com` and order it there.
+That's the spirit. So it's not in bookstores yet, but they can go to `amazon.com` and order it there.
 
 [02:05:14] Alex Heard:  
 Yep.

@@ -1742,7 +1742,7 @@ Well, I'm going to look for you.
 I have to go flog myself.
 
 [01:47:40] Art Bell:  
-I'm going to look for you here in a minute. I'm going to log onto my own website if I can, go down and go over to `Amazon.com` and see how much they want for your book now. Maybe because you haven't done a show in a while, they have taken it back to its original price. Let's find out.
+I'm going to look for you here in a minute. I'm going to log onto my own website if I can, go down and go over to `amazon.com` and see how much they want for your book now. Maybe because you haven't done a show in a while, they have taken it back to its original price. Let's find out.
 
 [01:47:58] John A. Nolan:  
 I think when it first came out, it was $18.70, and then somebody told me just before Christmas that that they'd put it up to 26, and they said their explanation for it was one of the book people said that they have a man.

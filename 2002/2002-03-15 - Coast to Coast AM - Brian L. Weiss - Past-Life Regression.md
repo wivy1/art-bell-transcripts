@@ -1727,7 +1727,7 @@ Oh,
 It's in my new book, and you can order it right through Art Bell's website.
 
 [02:30:50] Art Bell:  
-And it goes over to `Amazon.com`, I'm sure, where they discount all like crazy. I don't know how they stay in business, but so the CD is part of the book.
+And it goes over to `amazon.com`, I'm sure, where they discount all like crazy. I don't know how they stay in business, but so the CD is part of the book.
 
 [02:30:59] Brian L. Weiss:  
 Yes, it's right in the book.
