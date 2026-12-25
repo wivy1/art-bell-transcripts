@@ -690,1873 +690,1873 @@ But anyway, when the third or fourth time we'd called a priest over the years, o
 [01:14:25] Art Bell:  
 Right.
 
-[01:14:26] Caller 7:  
+[01:14:27] Caller 7:  
 And my dad came down the stairs, and I was standing in the doorway watching. The priest was apologizing, saying, "Sorry, you know, I'm going to have to send somebody else because whatever is there, I can feel it. It's quite bad." And he goes, "I, I, I can't, I can't handle this," and he left.
 
-[01:14:44] Art Bell:  
+[01:14:45] Art Bell:  
 He was scared.
 
-[01:14:44] Caller 7:  
+[01:14:45] Caller 7:  
 He didn't want to come in.
 
-[01:14:46] Art Bell:  
+[01:14:47] Art Bell:  
 Now that's really bad. I mean, the priest arrives to do something for the house, and it's so bad that he leaves. He left.
 
-[01:14:54] Caller 7:  
+[01:14:55] Caller 7:  
 So we had this other guy. He sent him out, and he was so he felt very bad. He was apologizing a lot, and he even phoned back a few times to apologize. He felt really bad about leaving us there.
 
-[01:15:06] Art Bell:  
+[01:15:07] Art Bell:  
 I understand. It's kind of like a doctor getting up and walking away from some guy who's bleeding on the street, you know?
 
-[01:15:13] Caller 7:  
+[01:15:14] Caller 7:  
 Yeah. So, we had things like that going on all the time, and I don't know. It just seemed to continue, and then one day, when everyone was older, when the children weren't children anymore, it seemed to just go went away. So.
 
-[01:15:35] Art Bell:  
+[01:15:36] Art Bell:  
 Well, it may. Thank you very much. It may have been the children that brought it in the first place, a particularly teenage girls, I don't know why, but particularly teenage girls have a propensity for attracting these things, or creating them, or summoning them, or being the source of them. We don't exactly know which is true, but we just know the phenomena tends to occur frequently around teenage girls. Now, why do you suppose that might be? Wildcard line, you're on the air. Good morning.
 
-[01:16:14] Caller 8:  
+[01:16:15] Caller 8:  
 Hello.
 
-[01:16:14] Art Bell:  
+[01:16:15] Art Bell:  
 Hello there.
 
-[01:16:15] Caller 8:  
+[01:16:16] Caller 8:  
 How's it going?
 
-[01:16:16] Art Bell:  
+[01:16:17] Art Bell:  
 Okay, where are you?
 
-[01:16:17] Caller 8:  
+[01:16:18] Caller 8:  
 I am Waterloo, Illinois.
 
-[01:16:19] Art Bell:  
+[01:16:20] Art Bell:  
 Waterloo, Illinois.
 
-[01:16:20] Caller 8:  
+[01:16:21] Caller 8:  
 Ah,
 
-[01:16:21] Art Bell:  
+[01:16:22] Art Bell:  
 I just played Waterloo.
 
-[01:16:24] Caller 8:  
+[01:16:25] Caller 8:  
 Well, my buddy called last year. Okay, for your ghost stories.
 
-[01:16:28] Art Bell:  
+[01:16:29] Art Bell:  
 Yes.
 
-[01:16:29] Caller 8:  
+[01:16:30] Caller 8:  
 And his parents had bought a sports complex, okay. And when we were remodeling this place, we would feel very cold spots in this place, you know. So over the course of the year, you know, the place came up and running. And well, late at night when we would all show up there and you know skate around. It's a roller hockey rink. And we started hearing strange stuff. But one night we had come out the locker room and went upstairs, and my friend Randy was downstairs in the locker room yet, and he come out. And well, first of all, he came up the steps, and he was white as a ghost. I was like, "What's wrong with you?" And he's telling me that he's seen this black mass that looked like a man that was seven feet tall, and it's not he couldn't see through it, but it was just a black mass.
 
-[01:17:24] Art Bell:  
+[01:17:25] Art Bell:  
 Very bad.
 
-[01:17:25] Caller 8:  
+[01:17:26] Caller 8:  
 Walked towards an exit, or it went towards an exit away from him and went out the door. Okay, three weeks later, my friend Aaron is this is his parents' place. He was you know locking up, and we weren't there, but he was going to the office door and he seen something out of the back of, you know, corner of his eye, and he turned around and this thing was reaching for him.
 
-[01:17:51] Art Bell:  
+[01:17:52] Art Bell:  
 Mm mm mm mm.
 
-[01:17:52] Caller 8:  
+[01:17:53] Caller 8:  
 As he turned around, it disappeared. I mean, like jumped and blinked and it disappeared. But since then, there's only one person that, besides them too, that have seen it, and he's like a, you know, I know it's true because he like just plays there, you know, he don't know us or nothing. He came up and he goes, "I seen something really weird in the locker room downstairs," and he told us what it was. He explained it to us to the T.
 
-[01:18:22] Art Bell:  
+[01:18:23] Art Bell:  
 Well, there you are, yet another story of an entity. Now, as I told somebody earlier today, you can take any one of these stories, and I think you can rather easily dismiss them one way or another. You know, as you think them through, you can dismiss them, but collectively, you cannot take all the stories you're hearing, and the lines are, you know, as always, just absolutely loaded. And it could go on and on and on and on and on and on. And when you don't chuckle at people when they tell you a story, then people are unafraid to come forward as they hear others and tell their stories. So collectively, how can you possibly deny that these things must be true? That there must be something to it. Singly, perhaps, collectively, not a chance. Not if you're an objective person and you listen carefully. East of the Rockies, you're on the air.
 
-[01:19:27] Caller 9 (Fred):  
+[01:19:28] Caller 9 (Fred):  
 Hi, hi, Art. This is Fred from McKeesport, Pennsylvania, and welcome back from vacation.
 
-[01:19:33] Art Bell:  
+[01:19:34] Art Bell:  
 Thank you.
 
-[01:19:34] Caller 9 (Fred):  
+[01:19:35] Caller 9 (Fred):  
 I got a ghost story for you that's confirmed by three different people. And first of all, I'd like to ask you a question. Did you get my letter about the MUFON report that I sent to you with the triangle and the line on my thumb?
 
-[01:19:48] Art Bell:  
+[01:19:49] Art Bell:  
 Yes, I did.
 
-[01:19:49] Caller 9 (Fred):  
+[01:19:50] Caller 9 (Fred):  
 You did?
 
-[01:19:49] Art Bell:  
+[01:19:50] Art Bell:  
 I did.
 
-[01:19:49] Caller 9 (Fred):  
+[01:19:50] Caller 9 (Fred):  
 Thank you. Okay, great. Well, here's my ghost story. Bought this house back in 1972. My mother did. And one of my family's religious practices is once they move into a new house, they call in the priest and have him bless the house and all that whole ball of wax. I have never done that. Well, she did that. I've never. You know, I don't subscribe to that anymore, myself. But she got remarried after my dad had died. He'd been dead about a year, and she remarried this bozo, and subsequently got divorced. But when she got remarried, she moved out. So I decided, hey, I've got this whole house to myself. I'm moving into the master bedroom instead of my little tiny little bedroom that I had in the back part of the house.
 
-[01:20:45] Art Bell:  
+[01:20:46] Art Bell:  
 How old were you?
 
-[01:20:46] Caller 9 (Fred):  
+[01:20:47] Caller 9 (Fred):  
 I'd been back from Vietnam. I was 22.
 
-[01:20:49] Art Bell:  
+[01:20:50] Art Bell:  
 So it's like party time. You've got your own place.
 
-[01:20:52] Caller 9 (Fred):  
+[01:20:53] Caller 9 (Fred):  
 Oh, you know it. All right. So I'm listening to late night talk radio. Unfortunately, this is back to 1972. I don't think I was listening to you at that time, but I was listening to the radio, and I turned it off and I was getting ready to go to bed. All of a sudden, you know, we have a lot of at that time we had a lot of factories going on around here. I mean, steel mills were all still going on. You know, great guns. Sure, but now they're all dead. But the thing that is, I'm laying in bed, and I start hearing what sounded like breathing, labored breathing.
 
-[01:21:33] Art Bell:  
+[01:21:34] Art Bell:  
 Of course, labored,
 
-[01:21:35] Caller 9 (Fred):  
+[01:21:36] Caller 9 (Fred):  
 And it sounded like it was, I mean, you know, somebody sounded like had pneumonia or emphysema or something like that.
 
-[01:21:42] Art Bell:  
+[01:21:43] Art Bell:  
 Yes,
 
-[01:21:43] Caller 9 (Fred):  
+[01:21:44] Caller 9 (Fred):  
 And I thought, well, okay, it's one of the factories, you know, and I'm just laying there, and all of a sudden it starts getting louder and louder. Yeah, right. And I say, what? The windows started popping. Of course it did. And you know, me being just back from Vietnam, I grabbed my .45 from underneath my pillow. I had it cocked and locked, sitting on my chest, and I said, anybody that comes through this damn door is dead. And believe it or not, I don't know if you've ever experienced this, but you're lying in bed. I've got a streetlight outside my window in the master bedroom.
 
-[01:22:22] Art Bell:  
+[01:22:23] Art Bell:  
 We must hurry now. We're coming up.
 
-[01:22:24] Caller 9 (Fred):  
+[01:22:25] Caller 9 (Fred):  
 Okay. Yeah, the whole room got really, really dark. The whole room got really, really dark, and all of a sudden, I started a pressure pushing on my body. Great. I mean, pushing me into the mattress like it was almost I couldn't, I could not breathe. Right. And I got, I'll tell you what, I got the hell out of that room. I have never been back in that room. I will not sleep in that room. My when my mother was still married, her son-in-law and wife come over and stayed at our house because they were living in the other house. And he confirmed something in the house. This guy was a CIA analyst. I mean, we're talking, you know, black suit guy. And after my mother, her sister died.
 
-[01:23:12] Art Bell:  
+[01:23:13] Art Bell:  
 About ten seconds.
 
-[01:23:13] Caller 9 (Fred):  
+[01:23:14] Caller 9 (Fred):  
 Okay, she took care of her sister, her niece, and come over. And her niece only spent one night in the house, and then boogied. She would not spend another night in this house.
 
-[01:23:23] Art Bell:  
+[01:23:24] Art Bell:  
 Yet another haunted house. I guess the party was canceled. Oh boy! Ghost stories from the high desert. This is Ghost to Ghost AM.
 
-[01:29:43] Ross Mitchell:  
+[01:29:44] Ross Mitchell:  
 Taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222, 702-727-1222. This is Coast to Coast AM with Art Bell.
 
-[01:30:08] Art Bell:  
+[01:30:09] Art Bell:  
 It is good morning. We are telling ghost stories this night as Coast to Coast AM continues in overtime because of the way Halloween is arrayed on a Friday going into a Saturday. It was absolutely irresistible. All right, back to the phones we go, and the ghost stories continue. First time caller line, you're on the air. Good morning.
 
-[01:33:38] Caller 10 (Cindy):  
+[01:33:39] Caller 10 (Cindy):  
 Good morning, Art. Hi. Cindy, calling from Salt Lake.
 
-[01:33:42] Art Bell:  
+[01:33:43] Art Bell:  
 It's interesting, Cindy. Apparently, you just had a snowstorm in Salt Lake. Is that correct?
 
-[01:33:49] Caller 10 (Cindy):  
+[01:33:50] Caller 10 (Cindy):  
 We had one last Friday.
 
-[01:33:51] Art Bell:  
+[01:33:52] Art Bell:  
 All right. Well, I've got an article from the Salt Lake Tribune that says the storm started with a bang-a clap of thunder that started and scared people all across Salt Lake City in the valley.
 
-[01:34:04] Caller 10 (Cindy):  
+[01:34:05] Caller 10 (Cindy):  
 Yes.
 
-[01:34:04] Art Bell:  
+[01:34:05] Art Bell:  
 And then a snowstorm.
 
-[01:34:08] Caller 10 (Cindy):  
+[01:34:09] Caller 10 (Cindy):  
 Yep. I have never heard such thunder in my life. We thought it was an earthquake.
 
-[01:34:12] Art Bell:  
+[01:34:13] Art Bell:  
 Yeah, I've got the article here, and so it's strange you should call. And I, you know, the picture. I'm going to hold it up on my studio cam and let everybody see it. But I've got the newspaper picture, and it shows this witch with a broom about halfway up a pole, with all the snow below, you know, trying to get away.
 
-[01:34:34] Caller 10 (Cindy):  
+[01:34:35] Caller 10 (Cindy):  
 Oh yeah.
 
-[01:34:35] Art Bell:  
+[01:34:36] Art Bell:  
 Yeah, that's really interesting. Anyway,
 
-[01:34:36] Caller 10 (Cindy):  
+[01:34:37] Caller 10 (Cindy):  
 Strange around here.
 
-[01:34:38] Art Bell:  
+[01:34:39] Art Bell:  
 Uh huh.
 
-[01:34:38] Caller 10 (Cindy):  
+[01:34:39] Caller 10 (Cindy):  
 Well, this little story happened in 1981. Four of my friends and I were coming home from California, from a graduation trip, a high school graduation trip, coming home to Salt Lake. We were leaving Palm Springs in the night because it was so hot. It's about 120 during the day, so we decided to travel at night. We were on the road outside of Palm Springs. I can't remember exactly where we were going. It was a, it was just a two way road, and a sign. There was a sign that said no services for a certain amount of miles, so we knew we were going into quite a desolate part of the desert. And here we were-you know, five young girls, never really experienced anything like we're going to experience, and never have. But about an hour into the desert, we were getting tired. A few of us were asleep. The driver, my friend, that was driving, said, "What is that up ahead? There's someone off to the side of the road." And we one at a time woke up, and the minute we started looking at it, we all got the most horrible feeling. It was just an awful feeling, and we couldn't figure out what was going on. As we got closer, she slowed down, and we noticed there was a woman off about maybe ten feet off of the road. She was. She had white hair, long white hair, white skin, this long flowing white robe, a dress, holding a white dog on a chain, in the middle of nowhere. Art, we had not even seen any cars for a long, long time. There were no, you know, homes or we had not gone through any towns. And as we got closer, we realized what it was. And the wind hadn't even been blowing that night, but her dress was blowing, her hair was blowing, and she looked at us with the most evil eyes I have never seen. She didn't look human. Her skin was so pale and white, and she looked at us to the left. And as we went by her slowly. Her head turned so far. There's no way any human head could turn that far to follow us. And it was freaky. My first thing I've ever heard.
 
-[01:36:56] Art Bell:  
+[01:36:57] Art Bell:  
 Shades of The Exorcist.
 
-[01:36:57] Caller 10 (Cindy):  
+[01:36:58] Caller 10 (Cindy):  
 Ah, it was just unreal. We were so upset for a long time after that. And every time we get together now, after all these years, we always talk about that white lady in a light dress with her dog in the middle of nowhere.
 
-[01:37:13] Art Bell:  
+[01:37:14] Art Bell:  
 There you are.
 
-[01:37:14] Caller 10 (Cindy):  
+[01:37:15] Caller 10 (Cindy):  
 There you are.
 
-[01:37:15] Art Bell:  
+[01:37:16] Art Bell:  
 There you are. Thank you very much for the call and the story, and what I said and she just confirmed is true. Horrendous claps of thunder above Salt Lake, followed by a snowstorm. And if you will go to my website right now, and take a quick look at the live studio cam, which normally shows a live shot of me sitting here doing the show, catching me in heaven knows what sort of poses, I've held up the picture from the Salt Lake Tribune, showing a witch with a broom, a part way up a phone pole, and of course you'll recall Patty Harlot, if you will, who was from Salt Lake City, and will be repeated tomorrow night, Saturday night, Sunday morning. You're not going to want to miss that if you didn't catch it first time. That's really scary. The person included a little caption here of their own that says, "Hey, Art, look at what happened to Patsy the witch the other night." You'll see that photograph up there. Wild card line, you're on the air. Good morning.
 
-[01:38:26] Caller 11:  
+[01:38:27] Caller 11:  
 Good morning.
 
-[01:38:27] Art Bell:  
+[01:38:28] Art Bell:  
 Good to have you. Where are you?
 
-[01:38:29] Caller 11:  
+[01:38:30] Caller 11:  
 I'm in Reno.
 
-[01:38:30] Art Bell:  
+[01:38:31] Art Bell:  
 Reno. Okay.
 
-[01:38:31] Caller 11:  
+[01:38:32] Caller 11:  
 My story is it actually comes out of the '70s from Bremerton, Washington.
 
-[01:38:36] Art Bell:  
+[01:38:37] Art Bell:  
 All right, you're going to have to get into that phone and yell out his. Okay. Okay.
 
-[01:38:39] Caller 11:  
+[01:38:40] Caller 11:  
 All right, I tended bar off and on for the American Legion in Bremerton, Washington, back in the '70s.
 
-[01:38:45] Art Bell:  
+[01:38:46] Art Bell:  
 Right.
 
-[01:38:46] Caller 11:  
+[01:38:47] Caller 11:  
 And the building that the American Legion is in was originally across the street inside the shipyard. It was a servicemen's club. And back in the '40s, they moved the building from the shipyard across the street to where it is now.
 
-[01:39:00] Art Bell:  
+[01:39:01] Art Bell:  
 Right.
 
-[01:39:01] Caller 11:  
+[01:39:02] Caller 11:  
 During the move, there was a man who was crushed under the building. For several years, while I was tending bar, anybody in that was in there heard noises. We had secured locked doors. Every once in a while, a door would open. The alarms would go off. We all got very used to it and decided this was the man who had been crushed, and we nicknamed him George because we didn't know, you know, what his name was. And he was kind of mischievous, but he never really did anything bad. But upstairs in this building is a huge hall where they hold bingo and convention dinners. On a Thursday night, I was tending bar, and the post commander and vice commander were upstairs setting up the hall for a convention dinner for the next night, and they had all the chairs and tables nicely arranged, everything done. And about 11 p.m. they came downstairs to the bar, and I was closing things down. They sat down to have a beer, and we heard a lot of scraping noises upstairs. So they went back upstairs, and a few of the chairs had been moved. And they thought someone was in the building. They looked all around, couldn't find anybody. Came back downstairs. I was almost finished closing out, and it was like thunder and scraping, and it was just horrendous noise upstairs. This time the post commander went up the stairs from inside the building. The vice commander went outside the building up the fire escape, just in case there was somebody there trying to get out. When they got up there, all of the tables had been moved, all of the chairs, the wheelchairs that had been in a storage room, which also was locked, were in the middle of the room. They came back downstairs, just white as ghosts. Sure. And we, I didn't even finish putting my money away. We left. Locked the building. Left.
 
-[01:41:02] Art Bell:  
+[01:41:03] Art Bell:  
 Wise move.
 
-[01:41:03] Caller 11:  
+[01:41:04] Caller 11:  
 Yes, I think so. In the morning, they came back to rearrange everything. It was all fixed.
 
-[01:41:11] Art Bell:  
+[01:41:12] Art Bell:  
 It was all rearranged. Tell me something. This is just sort of a what if, but if you died and you found yourself trapped here on Earth as a spirit, in other words, you could move about and do what you wanted to do, but nobody would see you, nor sense you, nor feel you, nor have any chance of knowing that you're even there, save an occasional rattle or something. In other words, you could be a ghost, or you could be a spirit, or you could. What would you do?
 
-[01:41:49] Caller 11:  
+[01:41:50] Caller 11:  
 Oh boy!
 
-[01:41:51] Art Bell:  
+[01:41:52] Art Bell:  
 You're on Earth. You're a spirit. You're among the living, but you're not. What would you do?
 
-[01:42:01] Caller 11:  
+[01:42:02] Caller 11:  
 That's really hard. First of all, I don't think I'd want to be there.
 
-[01:42:06] Art Bell:  
+[01:42:07] Art Bell:  
 Oh no, I didn't ask you. Yeah, but I didn't ask you where you wanted to be. I said if that was the case.
 
-[01:42:13] Caller 11:  
+[01:42:14] Caller 11:  
 I think I would like to be the fly on the wall in the White House.
 
-[01:42:19] Art Bell:  
+[01:42:20] Art Bell:  
 Good for you. All right for you. That's a good one. Any of the rest of you who would like to consider that might do so. If you in effect woke up dead and found yourself surrounded by the living, but utterly invisible to them, unable to affect their actions, what would you do? Her answer was a pretty good one. Either fly on the wall at the White House, but even that I suppose would be boring after a while. East of the Rockies, you're on the air on Ghost to Ghost AM. Hello.
 
-[01:42:52] Caller 12:  
+[01:42:53] Caller 12:  
 Good morning, Art.
 
-[01:42:53] Art Bell:  
+[01:42:54] Art Bell:  
 Good morning. Where are you?
 
-[01:42:55] Caller 12:  
+[01:42:56] Caller 12:  
 Well, Elvis says Hall.
 
-[01:42:57] Art Bell:  
+[01:42:58] Art Bell:  
 Elvis says Memphis, huh? Uh huh. All right.
 
-[01:43:01] Caller 12:  
+[01:43:02] Caller 12:  
 By the way, my wife is very jealous. She says that you spend more nights with me than she does, which I'm a truck driver and I listen to you all the time. But getting down to brass tacks, it seems as though I've been a magnet all my life for I don't know supernatural experiences or whatever.
 
-[01:43:20] Art Bell:  
+[01:43:21] Art Bell:  
 We'll be all right. Just keep your hand off my knee.
 
-[01:43:24] Caller 12:  
+[01:43:25] Caller 12:  
 I won't touch it. I promise. I keep both hands on the wheel of the car most of the time, anyway. Except for occasional times that I doze off, but I don't.
 
-[01:43:34] Art Bell:  
+[01:43:35] Art Bell:  
 You know, it's funny you should mention that because that does happen to a lot of truck drivers, doesn't it? And they even when they don't crash, they fall asleep and they wake up, and there they are still going down the road.
 
-[01:43:49] Caller 12:  
+[01:43:50] Caller 12:  
 Well, you have mind lapses, you know, which is like I don't know if you really go to sleep, but
 
-[01:43:58] Art Bell:  
+[01:43:59] Art Bell:  
 You're sort of hypnotized.
 
-[01:43:59] Caller 12:  
+[01:44:00] Caller 12:  
 You lose whole towns, you know, like states, you know, towns, pieces of highway.
 
-[01:44:05] Art Bell:  
+[01:44:06] Art Bell:  
 Yeah, I drive. I drive a little Geo Metro, and it's just us Metro people really like hearing that about the giant eighteen wheelers. Anyway, go ahead with your story.
 
-[01:44:16] Caller 12:  
+[01:44:17] Caller 12:  
 Okay. When I was twelve years old, my father died, and we were very. I was born raised in a very rural area, and we were very very poor. And I had wondered, after my father died, you know, how we were going to do things. He was sixty seven years old when I was born, so they can give you some idea of his age. And Dad always wore overalls and the old A type undershirts. Oh yes, and he always wore a felt hat and smoked Prince Albert cigarettes. And I woke up one night, which you know a lot of people say that it was you know due to the fact that my father had passed away and all this, and I was wide awake, and my father was standing at the foot of the bed, and he always called me Bubba, and he said, Bubba, said, "Don't worry about it." He said, "You know, everything will be all right." And ever since that time, I've never felt really scared of being around certain things. But I had rented a house in the northeastern part of Memphis. Oh, this had been about four or five years ago, and I had a roommate. And I would be gone for anywhere from a week to two weeks, and I'd come back home, and he'd tell me about these strange things that happened in the house while I was gone. And I came home one time, and he was gone. He was gone. He was gone. He decided to leave. So I was at the house for, I reckon, a month or two by myself. And I was dating a woman that had a key to the house. I was in the shower one night taking shower. The doors locked. There's burglar bars on the windows. There's burglar bars on the doors.
 
-[01:45:55] Art Bell:  
+[01:45:56] Art Bell:  
 Right.
 
-[01:45:56] Caller 12:  
+[01:45:57] Caller 12:  
 All the doors were locked. I'm in the shower taking shower, and the light switch goes on and off. And I figured, okay, you know, she's in
 
-[01:46:05] Art Bell:  
+[01:46:06] Art Bell:  
 She's in the apartment messing around, right?
 
-[01:46:07] Caller 12:  
+[01:46:08] Caller 12:  
 You know, she's going to come over, you know, try to scare me because you know I'd heard certain things and felt certain things in the house. And I got out of the shower and dried off, you know, just kind of casually walked through the living room and looked around and wasn't anybody there. And there was a time when in the springtime I had windows that I would open and draw the curtains back and use a ceiling fan. And I woke up one morning about one thirty or two, which is nothing unusual when I'm at home. And I lit a cigarette and was sitting there smoking it or laying there, and I felt somebody sit down on the bed. It's a water bed, and there's a mirrored headboard. Yes. So I look at the headboard, you know, because I'm kind of curious because I'm the only one there, and there's no one there. But you could feel the bed move. You know, we're talking about a full motion mattress.
 
-[01:47:06] Art Bell:  
+[01:47:07] Art Bell:  
 Oh, I know. I know. You could feel the displacement of the water. There would be no doubt about the fact that something was on the bed.
 
-[01:47:14] Caller 12:  
+[01:47:15] Caller 12:  
 Right. Lumps where there wasn't lumps before, you know.
 
-[01:47:17] Art Bell:  
+[01:47:18] Art Bell:  
 Yeah.
 
-[01:47:17] Caller 12:  
+[01:47:18] Caller 12:  
 And like I said, this ghost or spirit or whatever you choose to call it had never shown any signs of you know being aggressive or whatever. And I sit there and finish smoking my cigarette, and I said, "Look, either get up or lay down, one of the two. But I make I need to get some rest, okay? Just do whatever you got to do." Now-
 
-[01:47:42] Art Bell:  
+[01:47:43] Art Bell:  
 I see. I that's hard to believe. I mean, you have something on your waterbed, and you're telling it, "Look, either get up or lay down," because I'm going to sleep. How could you do that?
 
-[01:47:52] Caller 12:  
+[01:47:53] Caller 12:  
 Well, the thing is, this you know we heard things. I sit there and played hide and seek with it one night.
 
-[01:47:57] Art Bell:  
+[01:47:58] Art Bell:  
 Yeah.
 
-[01:47:58] Caller 12:  
+[01:47:59] Caller 12:  
 You know this thing. This.
 
-[01:48:00] Art Bell:  
+[01:48:01] Art Bell:  
 I guess people react very differently to these things. That's all.
 
-[01:48:03] Caller 12:  
+[01:48:04] Caller 12:  
 Well, I said ever since my father had passed away and I had seen him, I have never felt as though they were bad. Now you know, of course, I've never had knives fly through the air or, you know, wake up with my head and, you know, under a guillotine or things like that either. But I have never really felt that
 
-[01:48:26] Art Bell:  
+[01:48:27] Art Bell:  
 That they were bad.
 
-[01:48:27] Caller 12:  
+[01:48:28] Caller 12:  
 That they were bad. You know, it's always been you know like okay, you know, they're here, I'm here.
 
-[01:48:31] Art Bell:  
+[01:48:32] Art Bell:  
 Anyway, what happened?
 
-[01:48:32] Caller 12:  
+[01:48:33] Caller 12:  
 Well, I felt the bed move again. I put the cigarette out and I slept with one foot out from underneath the sheets.
 
-[01:48:41] Art Bell:  
+[01:48:42] Art Bell:  
 Ha!
 
-[01:48:41] Caller 12:  
+[01:48:42] Caller 12:  
 And I, you know, got my nest made and I'm laying there, you know, just going off into dreamland, and something reached down and grabbed my ankle and shook it like, okay, you know, I'm up, but you know, I've had the last say. But these were things that not only I experienced, but the lady that I was dating experienced. My roommate, as a matter of fact, he still lives in the house which I've moved out of. I have since gotten married, and my wife was sitting at the computer one night playing solitaire, and our
 
-[01:49:12] Art Bell:  
+[01:49:13] Art Bell:  
 And it's still going on. Let me guess.
 
-[01:49:14] Caller 12:  
+[01:49:15] Caller 12:  
 Yeah, our daughter was laying on the bed and laying on the floor. They had she had an overnight friend come over. My wife was sitting there on the computer playing on the computer, and she kept hearing my daughter say, "We can leave my foot alone." Ha ha! And she thought this.
 
-[01:49:29] Art Bell:  
+[01:49:30] Art Bell:  
 You've got a ghost with a foot fetish.
 
-[01:49:31] Caller 12:  
+[01:49:32] Caller 12:  
 I think that's what it is.
 
-[01:49:33] Art Bell:  
+[01:49:34] Art Bell:  
 Well, I've got a toe. That's great. I just can't imagine. I just, I don't know if I believe that. I don't know if I believe that. I realize people react differently to different things. I've got a water bed. It's not free flow. This guy is baffled. But I'll tell you right now that if something jumped on, sat on, laid next to me on the water bed, there is no way in hell that I'm going to sleep. No way I'm going to sleep. And then it grabs his ankle, and he's still going to sleep. I can't buy that, even for Bubba. I can't buy that. There's just no way. There's no way an unseen force grabs your ankle on a bed and you're gonna go back to sleep. I don't think so. West of the Rockies, you're on the air. Hello.
 
-[01:50:32] Caller 13:  
+[01:50:33] Caller 13:  
 How you doing, Art?
 
-[01:50:32] Art Bell:  
+[01:50:33] Art Bell:  
 I'm doing all right.
 
-[01:50:33] Caller 13:  
+[01:50:34] Caller 13:  
 Yeah, I got through. I can't believe it. This is great, man. I this just happened to me the other night. The demon.
 
-[01:50:39] Art Bell:  
+[01:50:40] Art Bell:  
 All right, where are you?
 
-[01:50:41] Caller 13:  
+[01:50:42] Caller 13:  
 I'm out of Paso Robles, California.
 
-[01:50:43] Art Bell:  
+[01:50:44] Art Bell:  
 All right,
 
-[01:50:43] Caller 13:  
+[01:50:44] Caller 13:  
 KPRL.
 
-[01:50:44] Art Bell:  
+[01:50:45] Art Bell:  
 What happened?
 
-[01:50:45] Caller 13:  
+[01:50:46] Caller 13:  
 Oh man, you were talking the other night about a door slamming or you know,
 
-[01:50:50] Art Bell:  
+[01:50:51] Art Bell:  
 Oh no,
 
-[01:50:50] Caller 13:  
+[01:50:51] Caller 13:  
 Strange noise.
 
-[01:50:51] Art Bell:  
+[01:50:52] Art Bell:  
 No, no, big bang on my door. Yes.
 
-[01:50:53] Caller 13:  
+[01:50:54] Caller 13:  
 Yes. Yeah. What time was that approximately? Think it was 12:30, 1:30 over there in Nevada.
 
-[01:51:00] Art Bell:  
+[01:51:01] Art Bell:  
 It seems to me it was like between twelve thirty and one, but I don't remember precisely. It scared the hell out of me.
 
-[01:51:05] Caller 13:  
+[01:51:06] Caller 13:  
 That night, something happened to me. I was in my shop. I like to work on rocks and jewelry and stuff, you know. When I'm off in the evening, sure. I like listening to you once in a while,
 
-[01:51:15] Art Bell:  
+[01:51:16] Art Bell:  
 Sure.
 
-[01:51:15] Caller 13:  
+[01:51:16] Caller 13:  
 And I was listening, and you said something about that, and all of a sudden I heard a thump. I mean, it must been like after midnight because that would be hallow hallow.
 
-[01:51:26] Art Bell:  
+[01:51:27] Art Bell:  
 That's right. That's right. It was all hallow. That's right.
 
-[01:51:30] Caller 13:  
+[01:51:31] Caller 13:  
 And I heard creaking, and the lights kind of were starting to like a power surge or something.
 
-[01:51:36] Art Bell:  
+[01:51:37] Art Bell:  
 Yes.
 
-[01:51:37] Caller 13:  
+[01:51:38] Caller 13:  
 And I looked to my right, and here is this object that is just hanging by its neck, and its neck stretched out about a foot long.
 
-[01:51:46] Art Bell:  
+[01:51:47] Art Bell:  
 What?
 
-[01:51:47] Caller 13:  
+[01:51:48] Caller 13:  
 Yeah.
 
-[01:51:48] Art Bell:  
+[01:51:49] Art Bell:  
 And when you say transparent, you mean like a being?
 
-[01:51:52] Caller 13:  
+[01:51:53] Caller 13:  
 It was hanging there, looking at me, watching me. I felt this.
 
-[01:51:56] Art Bell:  
+[01:51:57] Art Bell:  
 Like a human or what? What is the face?
 
-[01:51:59] Caller 13:  
+[01:52:00] Caller 13:  
 Yes, it was. Yes, it was a an old man. An old man, and his neck was stretched out. Yes, and I mean, I like looked at him and I said, you know, I don't mind hanging around or with you or whatever, but you know what? It's your pad. Just leave me alone, and you can hang around all you want.
 
-[01:52:17] Art Bell:  
+[01:52:18] Art Bell:  
 All right. Well, I find that as hard to believe. There's a guy who went to sleep with the something or another in his water bed, grabbing his ankle. If I saw a man's head stretched out, old man's head stretched out in front of me, hanging in midair. I'm out of there. From the high desert, this is Ghost to Ghost AM.
 
-[01:55:00] Heather Fraley:  
+[01:55:01] Heather Fraley:  
 Radio Network News. This is Heather Fraley. A teenage British au pair was sentenced to life in prison Friday in Massachusetts. 19-year-old Louise Woodward was convicted of murdering eight-month-old Matthew Eappen in February. Attorney F. Lee Bailey told CNN's Larry King Live he thinks the verdict should be thrown out by the judge after a defense motion is presented Tuesday.
 
-[01:55:22] F. Lee Bailey:  
+[01:55:23] F. Lee Bailey:  
 This is a blight on Massachusetts justice, and we're being held up to ridicule in the country that taught us what justice
 
-[01:55:30] Heather Fraley:  
+[01:55:31] Heather Fraley:  
 Woodward's conviction stands, she'll be eligible for parole in 15 years. Chinese President Jiang Zemin traveled to New York Friday with the end of his U.S. visit nearing. He received less of a welcome as Governor George Pataki and New York City Mayor Rudy Giuliani snubbed his visit. George Washington University professor David Shambaugh says Jiang's historic trip has been uncharacteristic of a Chinese leader.
 
-[01:55:54] David Shambaugh:  
+[01:55:55] David Shambaugh:  
 He has appeared spontaneous. He's taken questions from the press. He's met with American people. He's done things he's never done before, and he's gambled in doing so.
 
-[01:56:04] Heather Fraley:  
+[01:56:05] Heather Fraley:  
 On Friday, Jiang rang the opening bell of the New York Stock Exchange. On Wall Street this week, it was the busiest week for stock trading in history, with 3.99 billion shares changing hands. The hectic week ended on an upbeat note. The Dow Jones average gained 60 points to close the week at 7442. This is USA Radio News. UN weapons inspectors in Iraq will resume their activities Monday after a brief suspension earlier this week. Baghdad ordered the expulsion of U.S. members of the inspection team, but they'll be returning to work as well. Former French Middle East ambassador Eric Rouleau says Saddam Hussein has no problem challenging the U.S.
 
-[01:57:48] Eric Rouleau:  
+[01:57:49] Eric Rouleau:  
 I think he has reached the conclusion, which was not difficult to reach, as a matter of fact, that the UNSCOM, the United Nations Commission, will never end its inquiry in Iraq, and that the Americans will prevent any lifting of the sanctions. So he thinks he has nothing to lose.
 
-[01:58:07] Heather Fraley:  
+[01:58:08] Heather Fraley:  
 UN weapons chief Richard Butler announced plans to resume the inspections Friday. The commission is in charge of neutralizing Iraq's weapons of mass destruction. The chairman of the U.S. Senate Committee investigating campaign fundraising abuses has suspended public hearings. You're listening to USA Radio News. Members of Ross Perot's grassroots campaign are meeting at a convention in Kansas City. U.S.A.'s Mac Rogers reports.
 
-[01:59:05] Mike Rogers:  
+[01:59:06] Mike Rogers:  
 The one thousand delegates attending this convention face a number of challenges. Chief among them, the very survival of the party. The Reform Party has a declining membership base, very little money, and an unpopular founder, Ross Perot. A recent CNN USA Today poll places Perot's favorable rating at 35 percent and his unfavorable rating at 49 percent. While these delegates credit Perot with creating the party in 1992, many now believe he's destroying it. Mike Rogers, USA Radio News, Kansas City.
 
-[01:59:35] Heather Fraley:  
+[01:59:36] Heather Fraley:  
 The Texas separatist leader who held off police for seven days earlier this year in a mountain hideout was convicted Friday on charges of organized criminal activity. A jury in Alpine, Texas, found Richard McLaren and his lieutenant Robert White Eagle Otto guilty at the end of a five-day trial. This is Heather Fraley on the USA Network.
 
-[02:00:04] Ross Mitchell:  
+[02:00:05] Ross Mitchell:  
 Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio
 
-[02:02:05] Ross Mitchell (recording):  
+[02:02:06] Ross Mitchell (recording):  
 Ghost to Ghost AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, 800-893-0903, 800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now, again, here is Art Bell.
 
-[02:02:40] Art Bell:  
+[02:02:41] Art Bell:  
 Once again, here I am. Good morning. Yes, the tradition continues into the night dark hours as we tell ghost stories, and there seem to be plenty of them out there. As I told the earlier audience, one might easily dismiss any single story or laugh it off or chuckle it off with a nervous little laugh. But collectively, just keep listening. All right. Now back to our lines. I do have one thing that I feel I should read you. I have received, you know, over the last couple of days, countless communications from police officers and those kinds of people, and most of them beg me not to read them on the air because they would be identified. Here's one who will allow me at least to read it. It reads, " Dear Art, I thought I'd take a second to send you a fax concerning several ghost sightings in our area. I am a border patrol agent who wishes to remain nameless, of course, as my career might be adversely affected. During the past few years, we've had the misfortune of losing two of our agents in the line of duty. In both circumstances, they died by falling off cliffs in our area here in San Diego. In these same locations, several illegal aliens have also died trying to enter the U.S. One night, I was working in the same area where one of our agents died. It was during the middle of the night. A thick fog was beginning to cover the valley floor and moved toward my location. When the fog came and surrounded my area, a feeling of dread came over me, and I began to get very uneasy. As I was preparing to leave the area, I saw what I can only describe as several shadowy figures running through the fog, being trailed by another about 25 yards behind it, I immediately called to other officers to see if anyone was pursuing these aliens. I didn't get any answer, so I moved toward the area where I had seen these figures and began to check the area for the presence of aliens. I knew they couldn't have gone far as there were cliffs on three sides of me, and I was covering the only direction out. I searched the ground, found the tracks, and followed them to the edge of the cliff. The footprints stopped at the edge, and not seeing any others in any other direction, I proceeded to the bottom of the canyon, expecting to find the worst. After I went to the bottom, I couldn't find any sign or presence of anyone. I believe what I saw was the spiritual remnants of those lost souls. I know that this is probably the case, as others have told me they've seen similar things. Thanks for your time, and please don't use my name on the radio. Okay, I shall not. Though you did give it to me, so there you are. Another case of apparently this endless tape loop business as it regards spirits. You can easily imagine that border agents or aliens who had literally run off a cliff would experience a quick, violent, horrible death, and that somehow that death would be repeated endlessly in this horrid little tape loop that appears to accompany some spirit presence. Quite a story, and one of just many that I get from law enforcement. First time caller line, you're on the air. Good morning.
 
-[02:11:05] Caller 14 (Connie):  
+[02:11:06] Caller 14 (Connie):  
 Hello.
 
-[02:11:05] Art Bell:  
+[02:11:06] Art Bell:  
 Hi.
 
-[02:11:06] Caller 14 (Connie):  
+[02:11:07] Caller 14 (Connie):  
 Hi, I'm Connie from Redding, California.
 
-[02:11:09] Art Bell:  
+[02:11:10] Art Bell:  
 Hello, Connie.
 
-[02:11:09] Caller 14 (Connie):  
+[02:11:10] Caller 14 (Connie):  
 Hi. Am I on right now?
 
-[02:11:11] Art Bell:  
+[02:11:12] Art Bell:  
 You better be, or we're in trouble.
 
-[02:11:13] Caller 14 (Connie):  
+[02:11:14] Caller 14 (Connie):  
 Okay. Well. I moved in with my boyfriend and his grandfather, as he was living with his grandfather before in the house. His grandfather died on the couch in the front room. Okay, well, I move in with my daughter at the time; she's about 11 years old, and we've been here a while. And she was sleeping in the bedroom, which the door open door to it, and her bed would be, you know, where she's lying. If she sat up, she could see into the front room. And Grandpa, oh, we still had some of the furniture, you know, from them, and he had a recliner chair, and it was, and I rearranged it anyway. It was sitting to where, if she sat up in bed, you could see right to it. Anyway, she had never met Grandpa, and I have never met him. The next day, I get up and she says, " Mom, I had a bad dream last night." And I said, " You did? Well, why didn't you wake me up?" And she said, " Well, because I sat up and I was scared. I sat up and looked up, and there was an old man in the chair. And he said, " It's okay, honey." And he was from Arkansas, and he talked, " It's okay, honey. Go back to sleep." And I said, " Why?" And I said, " Joey, that's my boyfriend." I said, " Come here and listen to this." And so she explained it to him, and Joey said, " Well, what did he look like, Jane?" And she described him to a tee because he wore sweat suits all the time because he had lost a leg, you know, and it was easy for him to wear, and he was old. She described his gray sweat suit. Described his looks to the T. She didn't feel scared of it, and you know we thought that was weird. But I've never gotten scared feelings of any of this.
 
-[02:12:55] Art Bell:  
+[02:12:56] Art Bell:  
 Sure.
 
-[02:12:56] Caller 14 (Connie):  
+[02:12:57] Caller 14 (Connie):  
 That other guy told you earlier.
 
-[02:12:58] Art Bell:  
+[02:12:59] Art Bell:  
 Yes.
 
-[02:12:58] Caller 14 (Connie):  
+[02:12:59] Caller 14 (Connie):  
 And I
 
-[02:13:00] Art Bell:  
+[02:13:01] Art Bell:  
 I find that just incredible. I.
 
-[02:13:02] Caller 14 (Connie):  
+[02:13:03] Caller 14 (Connie):  
 Well, I know I don't know how to really explain it. Like well like that guy said now someone sat on the bed like that you know.
 
-[02:13:11] Art Bell:  
+[02:13:12] Art Bell:  
 Or grabbed your.
 
-[02:13:12] Caller 14 (Connie):  
+[02:13:13] Caller 14 (Connie):  
 Or grabbed or something.
 
-[02:13:13] Art Bell:  
+[02:13:14] Art Bell:  
 Come on, folks.
 
-[02:13:14] Caller 14 (Connie):  
+[02:13:15] Caller 14 (Connie):  
 That would freak me out.
 
-[02:13:15] Art Bell:  
+[02:13:16] Art Bell:  
 I'm sure. Would you go to sleep?
 
-[02:13:17] Caller 14 (Connie):  
-No.
-
-[02:13:18] Art Bell:  
-No.
-
 [02:13:18] Caller 14 (Connie):  
+No.
+
+[02:13:19] Art Bell:  
+No.
+
+[02:13:19] Caller 14 (Connie):  
 That's why I called him. I thought it was so weird, and she explained it. Well, then one night I don't know how far in between within the same six months or a year, nobody was home. I was pregnant, so I went to sleep, took a nap, and I woke up because I knew everybody was gone for the day. And I woke up, and the reclining chair, Grandpa's chair, was one of the kind where if you wanted the foot thing to come up,
 
-[02:13:44] Art Bell:  
+[02:13:45] Art Bell:  
 Sure, you got to lean back.
 
-[02:13:46] Caller 14 (Connie):  
+[02:13:47] Caller 14 (Connie):  
 Well, no, it doesn't come up by leaning back. You have to grab that wooden handle on the side of your chair.
 
-[02:13:50] Art Bell:  
+[02:13:51] Art Bell:  
 I know the type.
 
-[02:13:51] Caller 14 (Connie):  
+[02:13:52] Caller 14 (Connie):  
 Right, and it makes the noise, right? Yes. And I wake up to hearing that noise up and then going down,
 
-[02:13:59] Art Bell:  
+[02:14:00] Art Bell:  
 Yeah,
 
-[02:13:59] Caller 14 (Connie):  
+[02:14:00] Caller 14 (Connie):  
 Up and down.
 
-[02:14:00] Art Bell:  
+[02:14:01] Art Bell:  
 Oh no!
 
-[02:14:01] Caller 14 (Connie):  
+[02:14:02] Caller 14 (Connie):  
 I thought what, and I got up. Everything was the same. Not nobody had been home, and there the chair sat just fine. But I still, honestly, you know, I knew that's what I heard. I mean, wasn't dreaming. I was right awake, but I didn't fear to have scary feelings at the thought of Grandpa.
 
-[02:14:21] Art Bell:  
+[02:14:22] Art Bell:  
 All right, here's the question for you that I asked another young lady a little while ago. I thought a good one tonight. If you were to wake up tomorrow, dead, you wouldn't realize it right away, but soon, quickly, you would realize nobody sees you. Your body's lying dead on the bed. You died in your sleep. You're walking around. You're still on Earth. You can see everybody else. They can't see you. You can't touch them. You can't affect them, except perhaps in some minor haunting way. Right. You know, just the way we've been.
 
-[02:14:54] Caller 14 (Connie):  
+[02:14:55] Caller 14 (Connie):  
 Like the one you asked the lady that was a bartender.
 
-[02:14:57] Art Bell:  
+[02:14:58] Art Bell:  
 My question is, what would you?
 
-[02:14:59] Caller 14 (Connie):  
+[02:15:00] Caller 14 (Connie):  
 I was hoping you'd ask me that. I was going to add to that.
 
-[02:15:01] Art Bell:  
+[02:15:02] Art Bell:  
 Yes.
 
-[02:15:02] Caller 14 (Connie):  
+[02:15:03] Caller 14 (Connie):  
 You know what I would do is similar to what the guy did, the one, the lady that was the bartender story, about three stories before mine.
 
-[02:15:10] Art Bell:  
+[02:15:11] Art Bell:  
 Right.
 
-[02:15:11] Caller 14 (Connie):  
+[02:15:12] Caller 14 (Connie):  
 The way he moved the furniture, and they all left, and the next day, when they came back, it was put back. Some way of making a point, but not to really scare anybody, to let them know I was there.
 
-[02:15:21] Art Bell:  
+[02:15:22] Art Bell:  
 That it was you.
 
-[02:15:22] Caller 14 (Connie):  
+[02:15:23] Caller 14 (Connie):  
 Yeah. You know what I mean? In some kind of way, just because it would be frustrating not to be able to, you know.
 
-[02:15:29] Art Bell:  
+[02:15:30] Art Bell:  
 All right. You have then answered the $64 million question. We get so many stories about people who have done exactly that. That's why I thought I would ask because it is the logical thing that a spirit here on earth would do, try to find some way to assure those who are left behind who would know the signs that it's them.
 
-[02:15:54] Caller 14 (Connie):  
+[02:15:55] Caller 14 (Connie):  
 Yeah, just some. I mean, it doesn't have to be evil or anything, just to let them know, you know, no, it's not something you're mad. No, it was, you know, that something.
 
-[02:16:03] Art Bell:  
+[02:16:04] Art Bell:  
 I appreciate your call. You see what I mean, folks? When you reverse the question and you apply it to yourself, now you understand why we get the stories we get. Now, granted, there are other classes of very evil presence, poltergeist activity, and worse. But in the majority of so-called ghost stories, it's dear departed ones that are leaving some sort of sign that indicates to the person receiving it beyond any shadow of a doubt that they are present. So you try and answer the question yourself. If you literally, you know, literally woke up dead, found yourself unable to affect things in any real material way, what would you do? The answer tells you why we're getting the kinds of stories we're getting right now. Wildcard line, you're on the air. Hi.
 
-[02:17:02] Caller 15:  
+[02:17:03] Caller 15:  
 Good morning.
 
-[02:17:03] Art Bell:  
+[02:17:04] Art Bell:  
 Good morning to you. Where are you?
 
-[02:17:04] Caller 15:  
+[02:17:05] Caller 15:  
 I'm in North Louisiana. I'm a truck driver. Lives in Denham Springs.
 
-[02:17:08] Art Bell:  
+[02:17:09] Art Bell:  
 All right, Louisiana. All right, good.
 
-[02:17:12] Caller 15:  
+[02:17:13] Caller 15:  
 This is kind of an ongoing story here. It started when I was about 15. First started dating my wife. We lived in a roundhouse. The ceilings didn't go all the way up to the roof.
 
-[02:17:25] Art Bell:  
+[02:17:26] Art Bell:  
 Uh huh.
 
-[02:17:26] Caller 15:  
+[02:17:27] Caller 15:  
 She was in my bedroom. I was in the living room.
 
-[02:17:29] Art Bell:  
+[02:17:30] Art Bell:  
 I've seen round houses. They're neat.
 
-[02:17:32] Caller 15:  
+[02:17:33] Caller 15:  
 Yeah, they had one on the Gulf Coast, but it was a round fiberglass house.
 
-[02:17:36] Art Bell:  
+[02:17:37] Art Bell:  
 Uh huh.
 
-[02:17:36] Caller 15:  
+[02:17:37] Caller 15:  
 And she was in the bedroom, and she kept saying, "You know, stop that, stop that." And then she turned around, and when I seen her from the living room, she kind of got scared. And I said, "What's wrong?" She said, "Well, something was hitting me. Something kept bumping my leg." So that went on a couple times in that bedroom in that house, and I told her that was just Charlie, our ghost. I named him Charlie. And we got married.
 
-[02:18:02] Art Bell:  
+[02:18:03] Art Bell:  
 Didn't upset you that Charlie was messing with your wife's legs?
 
-[02:18:05] Caller 15:  
+[02:18:06] Caller 15:  
 No, we wasn't married yet.
 
-[02:18:07] Art Bell:  
+[02:18:08] Art Bell:  
 I see.
 
-[02:18:08] Caller 15:  
+[02:18:09] Caller 15:  
 But we got married. We moved out, went into one trailer, and nothing happened. The second trailer we moved in, he came back, moved things around, he hid things, and he bumped both of us. And then we moved out of that trailer. We was living in New Orleans at the time. Then we moved to where I'm at now.
 
-[02:18:29] Art Bell:  
+[02:18:30] Art Bell:  
 But didn't it occur to you that Charlie was not in one place, but rather was with you?
 
-[02:18:35] Caller 15:  
+[02:18:36] Caller 15:  
 That's what we've done figured out. He must be following me.
 
-[02:18:38] Art Bell:  
+[02:18:39] Art Bell:  
 This took several moves though for you to figure it out. Okay.
 
-[02:18:41] Caller 15:  
+[02:18:42] Caller 15:  
 And we're in, like I said, we're in Denham Springs now. I've been here five years, and about the last two years, he's been showed up again.
 
-[02:18:48] Art Bell:  
+[02:18:49] Art Bell:  
 So you've got Charlie back again.
 
-[02:18:50] Caller 15:  
+[02:18:51] Caller 15:  
 I got him back. I got eleven-year-old daughter now.
 
-[02:18:52] Art Bell:  
+[02:18:53] Art Bell:  
 Was this your wife's first marriage?
 
-[02:18:55] Caller 15:  
+[02:18:56] Caller 15:  
 Yes.
 
-[02:18:55] Art Bell:  
+[02:18:56] Art Bell:  
 She never had any old boyfriends named Charlie.
 
-[02:18:58] Caller 15:  
+[02:18:59] Caller 15:  
 No, that's just the name I picked out of the air. I don't get where even got it from.
 
-[02:19:03] Art Bell:  
+[02:19:04] Art Bell:  
 All right.
 
-[02:19:03] Caller 15:  
+[02:19:04] Caller 15:  
 Think some TV program. But I have eleven-year-old daughter now. Just I found out today. That's why I called you. Is let's see. What I found out Friday, Tuesday night she was taking a bath, my daughter, and something grabbed her on the shoulder and actually left a mark on her shoulder.
 
-[02:19:21] Art Bell:  
+[02:19:22] Art Bell:  
 Oh my!
 
-[02:19:22] Caller 15:  
+[02:19:23] Caller 15:  
 And we told her that you know it must have been Charlie. That's the only thing we could figure out. And then my wife also told me last week that her and the daughter was sleeping in my bedroom because I work nights. And she woke up, and there's a nightlight in the living room that shines through the doorway.
 
-[02:19:39] Art Bell:  
+[02:19:40] Art Bell:  
 Yes.
 
-[02:19:40] Caller 15:  
+[02:19:41] Caller 15:  
 And she saw a figure there, and the dogs were in the bedroom, and she woke up. Nothing said anything. The cat went running to the other room, and she said the figure just kind of went off. And she went looking through the house and couldn't find anything. Apparently Charlie's back again, and I don't know.
 
-[02:20:00] Art Bell:  
+[02:20:01] Art Bell:  
 How do you feel about this? I mean, is it something you're willing to put up with, or do you want Charlie to move on?
 
-[02:20:06] Caller 15:  
+[02:20:07] Caller 15:  
 Well, he doesn't really bother us, and I kind of get a kick out of him. He's just a little annoying every now and then when he makes you know move stuff and you can't find it. Only thing I'm worried about is with the scratch on my daughter's shoulder. I hope he doesn't get a little more physical, like they had that one on the television program.
 
-[02:20:21] Art Bell:  
+[02:20:22] Art Bell:  
 Ah, yes, indeed. All right. Well, good luck to you. And of course, if it gets too bad, you're going to need to consult an exorcist. Now, there's a big dividing line between a little caress on the leg or a push, and something that begins to leave marks. When it leaves marks, then you need to begin to think about professional assistance in the form of a priest, an exorcist, something, because perhaps like the a lion that gets a taste for human beings. You know, it doesn't get better; it gets worse, and you've got to eliminate that lion before it gets to you. East of the Rockies, you're on the air. Hello. Oh, I'm sorry, I didn't push the button there. East of the Rockies, now you're on the air. Hello.
 
-[02:21:14] Caller 16 (Joy):  
+[02:21:15] Caller 16 (Joy):  
 This is Joy from Wisconsin, Wells, Wisconsin.
 
-[02:21:17] Art Bell:  
+[02:21:18] Art Bell:  
 Hello, Joy.
 
-[02:21:19] Caller 16 (Joy):  
+[02:21:20] Caller 16 (Joy):  
 My husband and I and our two little kids lived in a house, an old farm house, and there were so many things that happened in this house. One of them was I was sitting on the couch one night, and from out in the kitchen, a voice said, "Just as clear as day, hi, Joy." I left. I left that night.
 
-[02:21:40] Art Bell:  
+[02:21:41] Art Bell:  
 Now, see, that's sensible.
 
-[02:21:43] Caller 16 (Joy):  
+[02:21:44] Caller 16 (Joy):  
 I took. I had just a little boy at the time, and we left. My husband drives truck at night, and we went to the yard and met him. And one of the other things that happened was, above the stove, there's a the range hood with the light on it.
 
-[02:21:58] Art Bell:  
+[02:21:59] Art Bell:  
 Yes, of course.
 
-[02:21:59] Caller 16 (Joy):  
+[02:22:00] Caller 16 (Joy):  
 I used to leave that on at night for a nightlight, and I'd turn it off in the morning. And for a month, every night when I'd go to turn it back on, I'd have to screw the light bulb back in. My husband, I think, thought I was nuts until he was home one night and I had to do it. We never turned the fan on, so it somehow unloosened by itself. One other night, I was sitting in the living room, and I had emptied all the trash bags into one big garbage bag, and no windows were open, and the bag moved, and you could smell perfume. Now the big thing is, in January of '96, we had a fire in the house, and we called the fire department 7:30 in the morning. Got everybody out. Called the fire department.
 
-[02:22:48] Art Bell:  
+[02:22:49] Art Bell:  
 Only got a few seconds left.
 
-[02:22:50] Caller 16 (Joy):  
+[02:22:51] Caller 16 (Joy):  
 Okay. First fireman that came out said, "You're going to lose your house totally. Everything is going to be gone." We got nervous. Firemen started coming out, and they saved everything. All that burned was the furnace. The furnace was a tan color. In the furnace, after my husband and I went down there, there is a face burnt perfectly into the furnace.
 
-[02:23:14] Art Bell:  
+[02:23:15] Art Bell:  
 Oh my!
 
-[02:23:15] Caller 16 (Joy):  
+[02:23:16] Caller 16 (Joy):  
 Took pictures of it. It looks just-you can see the eyes.
 
-[02:23:18] Art Bell:  
+[02:23:19] Art Bell:  
 If you have photographs of that, send them to me.
 
-[02:23:22] Caller 16 (Joy):  
+[02:23:23] Caller 16 (Joy):  
 How do I get them to you?
 
-[02:23:23] Art Bell:  
+[02:23:24] Art Bell:  
 All right, you listen after the break, and I'll give my address. But I really want those photographs. All right.
 
-[02:23:28] Caller 16 (Joy):  
+[02:23:29] Caller 16 (Joy):  
 I will get them to you.
 
-[02:23:29] Art Bell:  
+[02:23:30] Art Bell:  
 All right, then you get a paper and a pencil, and after the break, I'll give my address. Okay. Okay. Thanks for the call. A face in the furnace. We'll be right back. Me, Art Bell, and you can hear my show, Coast to Coast. Join me as we explore the world and the universe around us, from the terrestrial to the extraterrestrial. Coast to Coast is the only show you don't want to miss. Delve into some intriguing subjects with me, Art Bell. I'm Art Bell. I just happened to be in the neighborhood, so I dropped by to extend a special invitation for you to join me Sunday for Dreamland. It should be a great show. My guest will be Dr. Eldon Taylor. The topic: Subliminal Perception. Don't miss Sunday Dreamland, right here on everybody's favorite radio station.
 
-[02:29:59] Ross Mitchell:  
+[02:30:00] Ross Mitchell:  
 The Kingdom of Nye with Art Bell.
 
-[02:30:05] Art Bell:  
+[02:30:06] Art Bell:  
 Anybody out there ever try to make a deal with the devil? I've already talked to several. I wouldn't do that. Consummation is immediately, almost immediately apparent. It's a done deal. A little earlier, I asked the general audience a couple of callers, but the general audience, what would you do if you, in effect, woke up one morning, dead, single, married, wouldn't matter. Family nearby, not, wouldn't matter. You wake up, you get up, and you realize as the day wears on. Nobody can see you. You're not part of what's happening anymore. Only you're still there. You're dead, but you're here on Earth. What would you do? It's a very, very intriguing question that leads to all kinds of conclusions about what you hear when you hear ghost stories. Well, here's another answer. All right, I would look for one of those pretty teenage girls, preferably Scandinavian or Hawaiian, and just kind of hang around with her, and perhaps on occasion give her the impression that she has supernatural powers. Boy! West of the Rockies, you're on the air. Good morning.
 
-[02:34:36] Caller 17 (Mike):  
+[02:34:37] Caller 17 (Mike):  
 Good morning, Art. This is Mike. I'm calling from L.A. I used to live up in the Truckee area. That's near Donner Pass, where the cannibals were.
 
-[02:34:44] Art Bell:  
+[02:34:45] Art Bell:  
 Oh yes. Well, you know, when you say cannibals, be kind, because of course they were not cannibals by choice. Right.
 
-[02:34:53] Caller 17 (Mike):  
+[02:34:54] Caller 17 (Mike):  
 They were nice cannibals.
 
-[02:34:54] Art Bell:  
+[02:34:55] Art Bell:  
 Well, they were cannibals without any other choice. You know, we dealt with that one night. If you were stranded, if you were going to die, and the only choice was to eat or not eat, what would you do?
 
-[02:35:10] Caller 17 (Mike):  
+[02:35:11] Caller 17 (Mike):  
 I wouldn't eat people.
 
-[02:35:11] Art Bell:  
+[02:35:12] Art Bell:  
 Oh yeah. Well, you say that now.
 
-[02:35:13] Caller 17 (Mike):  
+[02:35:14] Caller 17 (Mike):  
 Yeah. Okay. Anyway, I've got a good story. I lived up there, and I didn't believe anything. I wasn't going to call you tonight at all. These are bunch of hoo-ha stories. But less than a year ago, it happened to me, and I heard two of your other callers, two big guys, feel something moving on their bed.
 
-[02:35:29] Art Bell:  
+[02:35:30] Art Bell:  
 Yeah, you're going in. Hoo-ha stories until it happens to you, huh?
 
-[02:35:32] Caller 17 (Mike):  
+[02:35:33] Caller 17 (Mike):  
 Exactly. And I don't believe in any of that stuff. But I was home alone. This went on over a span of about two and a half weeks, and it was during the day because I had taken time off work. And I wasn't when I was sleeping, and it wasn't during the dark. It was in the middle of the afternoon.
 
-[02:35:49] Art Bell:  
+[02:35:50] Art Bell:  
 Yes.
 
-[02:35:50] Caller 17 (Mike):  
+[02:35:51] Caller 17 (Mike):  
 And I'd be taking naps. It would be I waking up from a nap, and there was that paralysis that I've heard you guys talk about before.
 
-[02:35:57] Art Bell:  
+[02:35:58] Art Bell:  
 Yes.
 
-[02:35:57] Caller 17 (Mike):  
+[02:35:58] Caller 17 (Mike):  
 And the paralysis, and somebody would sit on my bed. Well, it's just me. Doors locked, windows locked, dogs outside, and this went on. And I could, if I just moved a muscle, this thing would go away. And then that was not a problem. But it culminated after about two and a half weeks. One afternoon, this is absolutely the truth: is something sits on my bed, and I was more conscious, more aware of it than ever before. And I remember the time of day. The sun was out, no problem. And I had just been taking a nap, and I'm wide awake. There is a woman reclining on the side of my bed on the corner, and I go, "Oh, I am in trouble now," because I'd never seen a ghost before. I'd never, and this was for real, for real, for real.
 
-[02:36:42] Art Bell:  
+[02:36:43] Art Bell:  
 No, I hear you.
 
-[02:36:43] Caller 17 (Mike):  
+[02:36:44] Caller 17 (Mike):  
 I jump up out of bed, shoot for the back door. I've got my hand on the deadbolt. Open the deadbolt. Open the door a crack, and I look back at the bed, and she's right. But she's talking to me in a man's voice, and she says, "Pull them out." Pull them out. Well, I knew what she meant, even though it made no sense. And I feel with my right hand on the top of my head, and there are three nails, old rough nails, that have been pounded into the top of my head. Oh my God! And when I look back at the bed, my body is laying in the bed, and I'm looking at her laying next to me, and I'm going, "Oh, jeez, Louise." Well, I knew enough, and you'd actually said it about fifteen minutes ago. Never make a deal with the devil.
 
-[02:37:26] Art Bell:  
+[02:37:27] Art Bell:  
 Yes.
 
-[02:37:27] Caller 17 (Mike):  
+[02:37:28] Caller 17 (Mike):  
 And I realize, okay, I knew enough that this is some kind of demon or some kind of devil or a soldier or something. If I pull them out, then I'm acknowledging. If I run out of the house, then I'm not dealing with it. So I just said, "Hey, I've got to face this now, or this is going to go on forever." And I didn't want to move, but anyway, I just looked over and I said, "I realized that moment, just in a moment of clarity, I just looked at this woman, and it was a woman talking like a man, which was scary." And I said no, and I just remember walking back and laying back down into my body, and it never came again, and that ended it. Wow! But it was as real as anything.
 
-[02:38:13] Art Bell:  
+[02:38:14] Art Bell:  
 At the very least, you should have followed up with a tetanus shot.
 
-[02:38:16] Caller 17 (Mike):  
+[02:38:17] Caller 17 (Mike):  
 Well, I moved, but anyway, I got out of that house. If I had woke up dead, I would book a flight on 800, and then go find a psychic, forensic engineer to call you and tell you what really happened.
 
-[02:38:34] Art Bell:  
+[02:38:35] Art Bell:  
 Well, that would imply, of course, that you could travel in time as a dead person.
 
-[02:38:40] Caller 17 (Mike):  
+[02:38:41] Caller 17 (Mike):  
 Well, hey, you didn't say I couldn't.
 
-[02:38:42] Art Bell:  
+[02:38:43] Art Bell:  
 Ah, you're absolutely correct. I don't make the rules. Thank you very much for talking. Right, everybody else has a hokey story, but here he wakes up with three rusty nails driven into his head, and a young lady on his bed to give him instructions in a man's voice. Right ho. Okay, on my international line, you're on the air. Good morning.
 
-[02:39:07] Caller 18 (Bill):  
+[02:39:08] Caller 18 (Bill):  
 Good afternoon.
 
-[02:39:09] Art Bell:  
+[02:39:10] Art Bell:  
 Good afternoon. Hold on. Let me get rid of the echo here. Let me see if I can get rid of the echo. Good afternoon. Where are you, pray tell?
 
-[02:39:16] Caller 18 (Bill):  
+[02:39:17] Caller 18 (Bill):  
 I'm in Taiwan.
 
-[02:39:18] Art Bell:  
+[02:39:19] Art Bell:  
 You're in Taiwan. Oh, no kidding.
 
-[02:39:19] Caller 18 (Bill):  
+[02:39:20] Caller 18 (Bill):  
 Yes. Town by the name of Kaohsiung.
 
-[02:39:22] Art Bell:  
+[02:39:23] Art Bell:  
 Kaohsiung. Kaohsiung, Taiwan. Where is that with respect to Taipei? Yes.
 
-[02:39:28] Caller 18 (Bill):  
+[02:39:29] Caller 18 (Bill):  
 It's south.
 
-[02:39:31] Art Bell:  
+[02:39:32] Art Bell:  
 And what are you doing in Taiwan?
 
-[02:39:33] Caller 18 (Bill):  
+[02:39:34] Caller 18 (Bill):  
 Well, I came down here for a wedding. My name is Bill, and I live in Salt Lake City, Utah.
 
-[02:39:39] Art Bell:  
+[02:39:40] Art Bell:  
 Ah, normally.
 
-[02:39:41] Caller 18 (Bill):  
+[02:39:42] Caller 18 (Bill):  
 Normally. But I have been traveling to the Far East for quite some time.
 
-[02:39:44] Art Bell:  
+[02:39:45] Art Bell:  
 Taiwan is a beautiful place, that's for sure.
 
-[02:39:49] Caller 18 (Bill):  
+[02:39:50] Caller 18 (Bill):  
 It is a beautiful place, and it is growing like the Far East is.
 
-[02:39:52] Art Bell:  
+[02:39:53] Art Bell:  
 I know, I know. Anyway, do you perchance have a ghost story for us?
 
-[02:39:59] Caller 18 (Bill):  
+[02:40:00] Caller 18 (Bill):  
 A ghost story?
 
-[02:40:00] Art Bell:  
+[02:40:01] Art Bell:  
 We're telling ghosts. You see, back here it's Halloween.
 
-[02:40:03] Caller 18 (Bill):  
+[02:40:04] Caller 18 (Bill):  
 It is Halloween today. Last night it was Halloween here.
 
-[02:40:07] Art Bell:  
+[02:40:08] Art Bell:  
 Ah, that's right. Yes, that's right. It's afternoon there.
 
-[02:40:10] Caller 18 (Bill):  
+[02:40:11] Caller 18 (Bill):  
 Yeah, see, it is Saturday evening, roughly about four thirty in the afternoon.
 
-[02:40:16] Art Bell:  
+[02:40:17] Art Bell:  
 Well, it must be that must be pretty rough because it's twelve forty-five here, so it must be something forty-five there.
 
-[02:40:23] Caller 18 (Bill):  
+[02:40:24] Caller 18 (Bill):  
 It should. That's right. Well, my clock is a little over. Now, no, right at the present time, I don't have a Halloween story, other than the fact that the people in Taiwan are a little suspicious of what's been going on in Washington. But other than that, well, the people in it's going to get.
 
-[02:40:42] Art Bell:  
+[02:40:43] Art Bell:  
 I understand the people in Taiwan should worry more about what's going on in China.
 
-[02:40:48] Caller 18 (Bill):  
+[02:40:49] Caller 18 (Bill):  
 Well, they are because of the way the United States is acting with the premier that came over.
 
-[02:40:55] Art Bell:  
+[02:40:56] Art Bell:  
 Well, that's right.
 
-[02:40:55] Caller 18 (Bill):  
+[02:40:56] Caller 18 (Bill):  
 But on the other hand, why it's a growing world and things will work out.
 
-[02:41:01] Art Bell:  
+[02:41:02] Art Bell:  
 Well, that's certainly one way of looking at it. But China has Hong Kong back now, and they've got their sights clearly set on Taiwan. Yeah, you bet they do.
 
-[02:41:11] Caller 18 (Bill):  
+[02:41:12] Caller 18 (Bill):  
 Unfortunately, I think you're right.
 
-[02:41:14] Art Bell:  
+[02:41:15] Art Bell:  
 I listen. I really appreciate your call. When are you coming home?
 
-[02:41:18] Caller 18 (Bill):  
+[02:41:19] Caller 18 (Bill):  
 I'm coming home on this next weekend.
 
-[02:41:20] Art Bell:  
+[02:41:21] Art Bell:  
 This next weekend. Well,
 
-[02:41:21] Caller 18 (Bill):  
+[02:41:22] Caller 18 (Bill):  
 Tonight.
 
-[02:41:22] Art Bell:  
+[02:41:23] Art Bell:  
 It's quite a flight, and from somebody who just took a 15-hour plane flight-that's me from Europe-I warn you: take every precaution on the aircraft you can, not to come home and get sick.
 
-[02:41:35] Caller 18 (Bill):  
+[02:41:36] Caller 18 (Bill):  
 Oh, absolutely. But I take precautions.
 
-[02:41:39] Art Bell:  
+[02:41:40] Art Bell:  
 All right. Well, you take care. That's all the way from Taiwan. And again, let me give out the international number. If you are somewhere way out there, in Europe or in Asia or wherever, we have a toll-free line. You can call us, and it will not cost you one penny. And the way you accomplish it is, you call the AT&T operator, call your local operator, and have her connect you with AT&T, and then tell the AT&T operator you want to call toll-free to the U.S. a special number, which is 800-893-0903. That's 800-893-0903, and you'll get through. East of the Rockies, you are on the air.
 
-[02:42:36] Caller 19:  
+[02:42:37] Caller 19:  
 Hello, Art. Hello. My story takes place outside in the woods. I was coon hunting one fall night, and I was, you know, down Pennsylvania, you know where the hills and stuff are,
 
-[02:42:47] Art Bell:  
+[02:42:48] Art Bell:  
 And is that where you are now?
 
-[02:42:48] Caller 19:  
+[02:42:49] Caller 19:  
 Yeah, Pennsylvania,
 
-[02:42:49] Art Bell:  
+[02:42:50] Art Bell:  
 Uh-huh.
 
-[02:42:50] Caller 19:  
+[02:42:51] Caller 19:  
 Verdunia, exactly. And my dogs were running up a hill, you know. They stop, you know, they were chasing a coon, and I'm way behind them. And I get up to there, and there's this strange glowing. So I was wondering what it was.
 
-[02:43:05] Art Bell:  
+[02:43:06] Art Bell:  
 Right.
 
-[02:43:06] Caller 19:  
+[02:43:07] Caller 19:  
 So me being brave and all, I walk up the hill, you know, and there are six figures, looked like figures, and they were all like real low, low. Hard to hear, like chanting. And to me, they looked so real that I asked them what they were doing, and they turned, they didn't, they just turned to me and looked at me. So, you know, I was really gung-ho, and I said, you know, I told them to leave, you know, since they were on my property, and they didn't-they didn't even move. Like, you know, they were looking at me, but like looking through me, like you know. So the dogs, they ran down the hill because they were-I don't know what they were seeing-but I was getting kind of ticked off, so I let off a round in the air, you know, and that didn't even faze them. You know, a normal person would be running, you know, someone shooting. So I told him one more time to leave, or I'll shoot. So I took aim at one, shot him, and after that, they disappeared. And he like really freaked me out.
 
-[02:44:06] Art Bell:  
+[02:44:07] Art Bell:  
 Just like gone, huh?
 
-[02:44:07] Caller 19:  
+[02:44:08] Caller 19:  
 Just like gone. Like it was. I don't go hunting anymore at night.
 
-[02:44:15] Art Bell:  
+[02:44:16] Art Bell:  
 I hear that. I very much appreciate your call, sir.
 
-[02:44:19] Caller 19:  
+[02:44:20] Caller 19:  
 Okay, thank you.
 
-[02:44:19] Art Bell:  
+[02:44:20] Art Bell:  
 Thank you and take care. We'll be right back. First time caller line, you're on the air. Hi.
 
-[02:47:32] Caller 20 (Tom):  
+[02:47:33] Caller 20 (Tom):  
 Hi, Art. This is Tom from St. Louis.
 
-[02:47:34] Art Bell:  
+[02:47:35] Art Bell:  
 Yes, sir.
 
-[02:47:35] Caller 20 (Tom):  
+[02:47:36] Caller 20 (Tom):  
 Just discovered your show about a week ago. It's very good. Like listening to it every night.
 
-[02:47:39] Art Bell:  
+[02:47:40] Art Bell:  
 Thank you.
 
-[02:47:40] Caller 20 (Tom):  
+[02:47:41] Caller 20 (Tom):  
 And my story starts in Flint, Michigan. Uh huh. I worked at a place called the Capitol Theatre. The old theater had a balcony, a covered-over orchestra pit.
 
-[02:47:49] Art Bell:  
+[02:47:50] Art Bell:  
 Right.
 
-[02:47:50] Caller 20 (Tom):  
+[02:47:51] Caller 20 (Tom):  
 And they ran a bar in the lobby. And it was known to be haunted. In fact, there was one person that I didn't believe it, but everybody told me that there was three ghosts that haunted the place, and supposedly was built by the masons several years ago. And lad, the architecture seemed to add up to sixes and threes. It kind of had an eerie place to begin with.
 
-[02:48:12] Art Bell:  
+[02:48:13] Art Bell:  
 The poor masons. The masons have everything leveled at them now. Ghosts.
 
-[02:48:17] Caller 20 (Tom):  
+[02:48:18] Caller 20 (Tom):  
 Well, that's what they say. I don't know a lot about the masons except that both my uncle and grandpa are. But my uncle just died, and I haven't had much chance to talk about it with my grandpa.
 
-[02:48:26] Art Bell:  
+[02:48:27] Art Bell:  
 Mm-hmm.
 
-[02:48:27] Caller 20 (Tom):  
+[02:48:28] Caller 20 (Tom):  
 But we used to play laser tag in the theater part. It was mostly, you know, closed down.
 
-[02:48:33] Art Bell:  
+[02:48:34] Art Bell:  
 Right.
 
-[02:48:34] Caller 20 (Tom):  
+[02:48:35] Caller 20 (Tom):  
 And we'd actually play through the whole area in the lobby area, was somewhat lit up. This is after hours after the bar is closed. This is all the bouncers' staff. And I'd seen one guy. He kind of protected the place.
 
-[02:48:45] Art Bell:  
+[02:48:46] Art Bell:  
 Yes.
 
-[02:48:45] Caller 20 (Tom):  
+[02:48:46] Caller 20 (Tom):  
 You catch him out of the corner eye, and everybody said it was a guy that used to work there, and this whole place was night security. And you would catch him every once in a while. You could see him around. That kind of got me interested. I thought, well, you know, maybe there is something to ghosts. And next, while we were playing laser tag, I walked into the dark area, and I could feel something like right behind me.
 
-[02:49:07] Art Bell:  
+[02:49:08] Art Bell:  
 Yes.
 
-[02:49:08] Caller 20 (Tom):  
+[02:49:09] Caller 20 (Tom):  
 I thought, okay, you know, one of the other guys are stalking me from behind.
 
-[02:49:11] Art Bell:  
+[02:49:12] Art Bell:  
 Sure.
 
-[02:49:12] Caller 20 (Tom):  
+[02:49:13] Caller 20 (Tom):  
 And well, I was kind of hiding my lights on my laser tag, so he couldn't see me very well. And I could hear footsteps. I could feel breathing. I stopped. It stopped. I was like, okay, he's right close. I looked around. I didn't see his light. I was like, well, he's got to be in here. I started walking again. I could hear the footsteps and then the breathing over my shoulder again. Now I'm getting a little spooky because I can't tell anybody, so I stopped real quick. Thought the person would run into me. Yep. Nope. Nothing hit me. Except it all stopped again. So I thought, okay, I'm getting a little scared now, and I had a flashlight with me, but the rules of the game was you don't use it unless you're caught in a bad situation.
 
-[02:49:54] Art Bell:  
+[02:49:56] Art Bell:  
 Yes.
 
-[02:49:55] Caller 20 (Tom):  
+[02:49:57] Caller 20 (Tom):  
 Didn't want to do that, and I started walking again, and the dark eeriness just kept getting worse and worse, and it seemed like the actual darkness of the room was getting darker.
 
-[02:50:06] Art Bell:  
+[02:50:08] Art Bell:  
 Mm-hmm.
 
-[02:50:06] Caller 20 (Tom):  
+[02:50:08] Caller 20 (Tom):  
 And I look over towards the balcony. I thought I saw somebody's light. I pulled my gun out and shot at it, and never got a return like a hit noise.
 
-[02:50:18] Art Bell:  
+[02:50:20] Art Bell:  
 Yes.
 
-[02:50:18] Caller 20 (Tom):  
+[02:50:20] Caller 20 (Tom):  
 And I thought, okay, well, if somebody's in here, they'll shoot at me. I just held my gun up to be shot at, you know, so they could see the light.
 
-[02:50:25] Art Bell:  
+[02:50:27] Art Bell:  
 Right.
 
-[02:50:26] Caller 20 (Tom):  
+[02:50:28] Caller 20 (Tom):  
 Nobody shot. And so now I'm really scared. I turned my flashlight on and shined it up towards the balcony where I saw the light.
 
-[02:50:34] Art Bell:  
+[02:50:36] Art Bell:  
 And.
 
-[02:50:35] Caller 20 (Tom):  
+[02:50:37] Caller 20 (Tom):  
 And it was a guy smoking a cigarette, and he proceeded to tumble off the balcony onto the main floor.
 
-[02:50:42] Art Bell:  
+[02:50:44] Art Bell:  
 Oh my!
 
-[02:50:43] Caller 20 (Tom):  
+[02:50:45] Caller 20 (Tom):  
 And then just disappeared.
 
-[02:50:45] Art Bell:  
-Disappeared.
-
-[02:50:46] Caller 20 (Tom):  
-Disappeared.
-
 [02:50:47] Art Bell:  
-Fell and disappeared.
+Disappeared.
 
 [02:50:48] Caller 20 (Tom):  
+Disappeared.
+
+[02:50:49] Art Bell:  
+Fell and disappeared.
+
+[02:50:50] Caller 20 (Tom):  
 Fell and disappeared. I'm really freaked out now, and I ran back into the lobby part and tried to find some of my friends. Found them, and they said, "Oh, you met the usher."
 
-[02:51:00] Art Bell:  
+[02:51:02] Art Bell:  
 The usher.
 
-[02:51:01] Caller 20 (Tom):  
+[02:51:03] Caller 20 (Tom):  
 The usher had supposedly died in the building, and he'd either fallen off or been thrown off. It was never really decided. And he tumbled over the balcony in that way. And the years passed.
 
-[02:51:12] Art Bell:  
+[02:51:14] Art Bell:  
 I see. And so there we have yet again, folks, another repeating tape loop type entity presence. How can you listen to all of this and doubt? Do you think we remain? Do you think we come back again and again and again?
 
-[02:54:44] Heather Fraley:  
+[02:54:46] Heather Fraley:  
 Radio Network News. This is Heather Fraley. Iraq says it will not bow to U.S. pressure against Baghdad's decision not to allow Americans to take part in U.N. arms inspection activities in the country. The U.N. team suspended operations earlier this week after Iraq's demands. Friday, arms inspector Richard Butler said negotiations over the weekend will attempt to resolve the situation.
 
-[02:55:23] Richard Butler:  
+[02:55:25] Richard Butler:  
 The weekend will see the beginning of the full range of diplomatic activity at all levels and from any interested participants to try to deal with some of the larger problems that have been raised by Iraq's policy decision of 29 October.
 
-[02:55:39] Heather Fraley:  
+[02:55:41] Heather Fraley:  
 The United States has not ruled out military action against Iraq, officials said Thursday. That Baghdad had made a mistake by turning away members of the weapons inspection team. Chinese President Jiang Zemin visited the capitalist heart of the United States Friday, ringing the opening bell on Wall Street. Jiang is trying to steer his communist country of 1.2 billion people through difficult economic reforms. The communist leader was snubbed by New York's top political leaders protesting China's human rights record. A British au pair convicted of murdering an eight-month-old baby was sentenced to life in prison Friday. Medical experts testified during the trial, though, that the baby's injuries, said to have caused his death, were likely to have been sustained two weeks prior to his death. This is USA News. The chairman of the U.S. Senate committee investigating campaign fundraising abuses suspended public hearings Friday. Senator Fred Thompson says he's proud of the role the hearings have played in the investigation of campaign finance.
 
-[02:57:40] Fred Thompson:  
+[02:57:42] Fred Thompson:  
 We know that there was a plan. It involved high levels of the Chinese government to affect our electoral process, and we know that it started out as a counter-espionage investigation and is now a criminal investigation. That's pretty significant to me.
 
-[02:57:54] Heather Fraley:  
+[02:57:56] Heather Fraley:  
 Thompson's investigation will continue up to the cutoff date, and he's reserved the right to call further hearings in November or December if there are any new developments. Federal officials say diabetes is at a record high in the United States. About 7.5 million men and 8.1 million women had diabetes this year, and about a third of those are undiagnosed. Many say a change in lifestyle and diet may prevent further development of the disease. You're listening to USA News. Scientists have voted to keep saccharin on a list of cancer-causing substances. The move angered those who say the artificial sweetener is perfectly safe. But Michael Jacobson, executive director of the Center for Science in the Public Interest, had urged the panel to keep saccharin on the list.
 
-[02:59:14] Michael Jacobson:  
+[02:59:16] Michael Jacobson:  
 The closeness of the vote indicated that this is not a clear-cut case. The evidence is certainly not overwhelming on either side, but I think there's plenty of evidence from studies of humans and studies on animals to warrant saccharin being called a carcinogen, a cancer-causing chemical.
 
-[02:59:36] Heather Fraley:  
+[02:59:38] Heather Fraley:  
 The subcommittee of the National Toxicology Program's Board of Scientific Counselors voted four to three to keep saccharin on the government's list. Under fire for opposing a global landmine ban, the U.S. has announced a plan to raise up to a billion dollars annually to clear landmines. This is Heather Fraley on the USA Radio Network.
 
-[03:00:07] Ross Mitchell:  
+[03:00:09] Ross Mitchell:  
 To Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[03:01:27] Ross Mitchell (recording):  
+[03:01:29] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from east of the Rockies. Dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
-[03:02:06] Art Bell:  
+[03:02:08] Art Bell:  
 The following is from the Electronic Telegraph. It is UK United Kingdom news, and I'm going to read this to you. Says, patients near death see visions of hell. By Robert Matthews, science correspondent. Terrifying accounts of gravely ill people who claim to have been dragged to the very gates of hell by demons are now to be studied scientifically for the first time by a British psychologist. The existence of so-called near-death experiences, or NDEs, in which dying people report having mystical sensations before being resuscitated, is now widely accepted by doctors and scientists. Their cause is unknown, but they typically involve the feeling of deep peace, followed by a sensation of floating up through a tunnel toward a bright light and into a beautiful kingdom. But it is now becoming clear that for some people, NDEs are very far from blissful. Instead, a feeling of floating upwards, they report being pulled down toward a pit inhabited by demons. So there you go, folks. I've been waiting for this one. And typically, when you talk to somebody who has had an NDE, nearly always they will tell you, " Oh, there's no bad experiences." And you will ask NDE researchers, " Well, have you ever heard of anybody going anyplace not so pleasant? And sometimes they will. I mean, very occasionally they say, " Well, I've heard some rumors or a couple of reports of that kind of thing," but basically, no. And I always felt that that was more or less baloney. And this story confirms that fact. There are many apparently now. Obviously, people don't talk about that. I mean, if you had an NDE and you went down instead of up, you might do a lot of internalizing about it. You might change your lifestyle. You might do a lot of things, but one thing you probably wouldn't do is tell the story publicly. Well, get an M.D. Only I went to hell. No, you wouldn't talk about it. And I always thought there would be a bunch of those because there are a bunch of not so nice people around, but they just don't tell the stories. Here's proof that I was right. Anyway, back to Ghost to Ghost AM in a moment. Boy, this study-I have got to talk to this guy. West of the Rockies, you are on the air. Good morning.
 
-[03:07:51] Caller 21 (Carrie):  
+[03:07:53] Caller 21 (Carrie):  
 Hi, Art. This is Carrie, Colorado Springs.
 
-[03:07:54] Art Bell:  
+[03:07:56] Art Bell:  
 How you doing?
 
-[03:07:55] Caller 21 (Carrie):  
+[03:07:57] Caller 21 (Carrie):  
 Good. I have a ghost story. It's not a scary story, but it's a ghost story.
 
-[03:07:59] Art Bell:  
+[03:08:01] Art Bell:  
 All right.
 
-[03:08:00] Caller 21 (Carrie):  
+[03:08:02] Caller 21 (Carrie):  
 My mother died in March of '96, and my first the birthday afterwards of mine. You know, I was real sad that you know she wasn't going to be around, and she always made a point of calling her kids on their birthday, even if she had to track him down at work, she always called.
 
-[03:08:18] Art Bell:  
+[03:08:20] Art Bell:  
 Right.
 
-[03:08:19] Caller 21 (Carrie):  
+[03:08:21] Caller 21 (Carrie):  
 And so the night before my birthday, I was kind of sad, and I was like, "Come on, mom, just something, show me that you're still around." And the next day, I, you know, went about my day, and you know, wasn't thinking a whole lot about it. And I went to a bookstore, and I was looking through the used books, and there was a book there that I had been wanting for quite a while for like five dollars, and I'm like, "Oh, how neat!" And went to another section and found another book that I wanted, very cheap, and bought them. And off I went to my sister's house, and I'm thumbing through this book, and something flies out of it, you know, like a paper or something.
 
-[03:09:01] Art Bell:  
+[03:09:03] Art Bell:  
 Right.
 
-[03:09:01] Caller 21 (Carrie):  
+[03:09:03] Caller 21 (Carrie):  
 And I reach down and I pick it up off the floor and I turn it over and it's a photograph, an old photograph, black and white, of this little girl about five, and this man sitting there with a guitar on his lap.
 
-[03:09:17] Art Bell:  
+[03:09:19] Art Bell:  
 Right.
 
-[03:09:18] Caller 21 (Carrie):  
+[03:09:20] Caller 21 (Carrie):  
 Just like my mother's relatives, you know. And I turned it over and on the back it said, "Mary and Willie, October 1955." And October 1955 was the month and year of my birth. And I just thought it was her way of telling me that yeah, I am still around and here's the truth.
 
-[03:09:45] Art Bell:  
+[03:09:47] Art Bell:  
 Oh, that's incredible!
 
-[03:09:46] Caller 21 (Carrie):  
+[03:09:48] Caller 21 (Carrie):  
 Yeah, and also the names was Mary, which is pretty close to Carrie.
 
-[03:09:51] Art Bell:  
+[03:09:53] Art Bell:  
 Uh huh.
 
-[03:09:52] Caller 21 (Carrie):  
+[03:09:54] Caller 21 (Carrie):  
 And Willie, and my grand, my mother's father's name was William.
 
-[03:09:57] Art Bell:  
+[03:09:59] Art Bell:  
 Now, had that actually been a picture of either you or your mother at a young age, that'd be fall over on the floor.
 
-[03:10:07] Caller 21 (Carrie):  
+[03:10:09] Caller 21 (Carrie):  
 Yeah, I probably wouldn't be. I probably wouldn't be able to tell you about it.
 
-[03:10:10] Art Bell:  
+[03:10:12] Art Bell:  
 I'd be dead. I appreciate the story. Thank you.
 
-[03:10:14] Caller 21 (Carrie):  
+[03:10:16] Caller 21 (Carrie):  
 Thank you.
 
-[03:10:14] Art Bell:  
+[03:10:16] Art Bell:  
 Say, Carrie. Oh, yes, that's pretty good. Give me a sign. How many of you have ever asked for a sign, you know, from up there or even down there, and received one? I've counted quite a few people already who appear to have. So this of course would come under the category of being careful what you wish for. First time caller line, you're on the air.
 
-[03:10:39] Caller 22:  
+[03:10:41] Caller 22:  
 Hi, Art. This story starts when I'm about four years old. My father had taken me to visit my grandfather, who lived in the woods. My aunt, who was young then, was home from college visiting, and my grandfather lived in a two-story clapboard house, hand-built. There was an old wood stove in the kitchen. There was only two rooms in the first floor: kitchen and a living room. And in the living room was a coal stove. And I can remember that was the first basic recollection I have of my dad's dad and my aunt. And she was home from college. She had a pair of shoe skates, and they thought it'd be really kind of neat to put those on me, and being four years old, push me around and such. And I didn't know what they were doing. They were putting them on, and I started to cry, and it got kind of turned ugly at that point. And they just looked at me and said, " Well, look, put him down. Let him sit on the couch right here, and we'll go outside when he calms down. We'll come back in and push him around." So they walked outside, and I was sitting there sobbing. You know how a little kid just kind of tear yourself a little bit there. And now my grandfather's house. The ceiling was about seven feet high in this old home, and there was the old paper wallpaper stripes and flowers and things. And he had an old closet that really didn't have a door, but a curtain on it. And as I was sitting there trying to get these skates off, this curtain opened, and an old woman walked out. And she was dressed very nicely. She had her hair up in the buns on the side of each of her head, and she had a little brooch on her. I had no idea who this woman was. She came out, and she never said a word to me. She smiled at me, and she helped me off with the skates, and she put my shoes on and tied them. And she tickled me under the chin and made a cooing sound. And you know, I can't tell you how long this all lasted, but I can remember hearing my dad and saying, " Well, he sounds like he's quieted down. Let's go back inside." Well, at that point, the old woman walked back towards the closet, pulled the curtain up, walked in, and before she let it fall, she looked at me, smiled, and let it go. Boy, I was over there in a flash, opened it up, and there was nothing in there-just nothing. My grandpa had a couple of suits and things, and that was it. Well, they came in and said, " Hey, how did you get the skates off? And I started crying again. And I said, this lady came out, and I described who it was. And my grandfather said, it's grandma. And I said, no, it's not, because the only grandma I knew was my mom's mom.
 
-[03:12:56] Art Bell:  
+[03:12:58] Art Bell:  
 Sure.
 
-[03:12:56] Caller 22:  
+[03:12:58] Caller 22:  
 And so they got very quiet and let it go. And I can remember as I was growing, as I grew older, I would come into the house and always go to that closet. At 13 years of age, I was upstairs. This had all gone by. My dad was going through his cedar chest, pulled out an old army picture, and I was eating the ice cream. Oh, I can remember it. I just about dropped it. He opened it up, and this there he was in his army uniform, World War II, and he had his hands standing up behind this man and this woman. Well, I recognized him. I recognized my grandpa.
 
-[03:13:27] Art Bell:  
+[03:13:29] Art Bell:  
 Oh boy.
 
-[03:13:28] Caller 22:  
+[03:13:30] Caller 22:  
 And the woman.
 
-[03:13:29] Art Bell:  
+[03:13:31] Art Bell:  
 And there she was. There
 
-[03:13:30] Caller 22:  
+[03:13:32] Caller 22:  
 She was. Now the story was completed the day before I was married. All my relatives were visiting the house, and my aunt from Wisconsin. I told her this exact same story, and she said, " Do you know why?" She didn't say anything, and I said, " No." She said, " She had a lot of grandchildren, great grandchildren, and she said she couldn't make any sound because she was dying at that point, and cancer had taken her throat. The only thing she could do was tickle her children, and she couldn't stand to hear her grandchildren cry.
 
-[03:14:00] Art Bell:  
+[03:14:02] Art Bell:  
 Oh boy!
 
-[03:14:01] Caller 22:  
+[03:14:03] Caller 22:  
 All she could do was tickle them under the chin and make a cooing sound.
 
-[03:14:04] Art Bell:  
+[03:14:06] Art Bell:  
 And that. Now, see, that story bothers me for a lot of reasons. Thank you, and I'll tell you why. In my own mind, and we discussed this with Brad the other night, Brad Steiger, in some detail. I prefer to think of ghosts or spirits as a sort of weak shadows of their former selves. Not really the spirit, not really the soul of the dearly departed, but rather sort of an echo that repeats perhaps endlessly, but is not really a trapped soul on earth. But what that man just described, and what many others have described, is proactive in the sense that it's not a tape loop, and it would indicate that souls really do remain on Earth in some cases, and in a lot of ways, no matter how interesting you think it might be, to be trapped on Earth eternally, able to roam, able to do what you want, might temporarily sound kind of neat, but in fact, it would be a living hell. So I don't want really to think that that spirits, souls, are trapped here on Earth. Why? Because of course I could become one of them. So could you. So as you listen to these ghost stories, the easier ones are the ones that sort of would show a repetitive action, like from the border patrol officer that I read earlier, not the ones like the one you just heard. A wild card line, you're on the air. Hi. Hello there.
 
-[03:15:55] Caller 23:  
+[03:15:56] Caller 23:  
 Hi.
 
-[03:15:56] Art Bell:  
+[03:15:57] Art Bell:  
 Hello.
 
-[03:15:57] Caller 23:  
+[03:15:58] Caller 23:  
 Hi.
 
-[03:15:58] Art Bell:  
+[03:15:59] Art Bell:  
 Yes, hello.
 
-[03:15:59] Caller 23:  
+[03:16:00] Caller 23:  
 Oh, you're talking to me.
 
-[03:16:00] Art Bell:  
+[03:16:01] Art Bell:  
 Yes, I am.
 
-[03:16:00] Caller 23:  
+[03:16:01] Caller 23:  
 Oh, terrific! I just heard a slight beep, and that was it.
 
-[03:16:03] Art Bell:  
+[03:16:04] Art Bell:  
 I heard a beep too. Where are you?
 
-[03:16:05] Caller 23:  
+[03:16:06] Caller 23:  
 I'm calling from Vancouver, British Columbia, Canada.
 
-[03:16:07] Art Bell:  
+[03:16:08] Art Bell:  
 Ah, BC. All right.
 
-[03:16:08] Caller 23:  
+[03:16:09] Caller 23:  
 Yeah, on CFUN. Anyways, great show. I like that last story because I like to think that spirits are wherever heaven, whatever, but they can transcend whatever time.
 
-[03:16:19] Art Bell:  
+[03:16:20] Art Bell:  
 You mean come back down?
 
-[03:16:20] Caller 23:  
+[03:16:21] Caller 23:  
 Sure, yeah. Transition from there to here.
 
-[03:16:23] Art Bell:  
+[03:16:24] Art Bell:  
 Right. That'd be all right. It's that would be better to think. It's getting stuck here that I'm.
 
-[03:16:28] Caller 23:  
+[03:16:29] Caller 23:  
 That's right. Yeah, who wouldn't? That would be awful. I've got two ghost stories. My first one.
 
-[03:16:33] Art Bell:  
+[03:16:34] Art Bell:  
 Well, I can only allow one. Your best. That's fine. Yeah.
 
-[03:16:36] Caller 23:  
+[03:16:37] Caller 23:  
 All right. I can shorten this one.
 
-[03:16:37] Art Bell:  
+[03:16:38] Art Bell:  
 All right.
 
-[03:16:38] Caller 23:  
+[03:16:39] Caller 23:  
 My brother and I both saw it. I was about four or five. My brother's three and a half years older than me. We came to town, Vancouver. Here, we weren't living here, and to visit our, I guess, godparents. And we'd been watching TV upstairs in the house. Our parents and their parents, like they have kids, were playing canasta in the kitchen. And at that time, ten o'clock came around. All the good shows were over, and all the news came on. So kids weren't interested in that. We decided to go see what our cousin was doing. We called him cousins downstairs. He had a bedroom in the basement. It was an unfinished basement, basically just a rectangle of the house with just two walls built into the corner to make his room. The rest of it was bare, open basement. So we go through the kitchen where his parents were playing, and had to go down these steps to go down to the basement. And we go past them and down the steps. We are halfway down. We look across to where his room is, and there's a ghost, a white shadowy type that you can see through, you know, transparent and all that, just like Ghostbusters. And he's spying on our cousin. We could see through him. He's a young guy. I'd say now I'm thinking about it in his late twenties.
 
-[03:17:51] Art Bell:  
+[03:17:52] Art Bell:  
 Do you think he knew? Do you think he knew that you could see him?
 
-[03:17:55] Caller 23:  
+[03:17:56] Caller 23:  
 No, this is how why it gets good. Exactly. There's more to this. So we see a ghost. We can see he's wearing a suit. He's got you know a loose style, like old style suit, you know, like the '40s or whatever.
 
-[03:18:06] Art Bell:  
+[03:18:07] Art Bell:  
 Sure.
 
-[03:18:06] Caller 23:  
+[03:18:07] Caller 23:  
 And he's peering around a doorframe, the doorframe of going entering into the room, as if you know he didn't want to be seen, right?
 
-[03:18:14] Art Bell:  
+[03:18:15] Art Bell:  
 Yeah.
 
-[03:18:14] Caller 23:  
+[03:18:15] Caller 23:  
 Peeking around like a human would.
 
-[03:18:16] Art Bell:  
+[03:18:17] Art Bell:  
 Sure.
 
-[03:18:16] Caller 23:  
+[03:18:17] Caller 23:  
 You can see the doorframe through him. You know, it's just like Ghostbusters. You see details, but it's all white.
 
-[03:18:21] Art Bell:  
+[03:18:22] Art Bell:  
 Yes.
 
-[03:18:21] Caller 23:  
+[03:18:22] Caller 23:  
 You can see shades of white, right, to differentiate different things. And we can also see part of a dartboard that his left shoulder was covering through him too. And instantly, I was the first one down the steps. I turned to go up the steps. My brother's looking at me now, and we both yelled " ghost" at the same time, right? And this thing swung around. We surprised it. Oh. We looked back at the ghost. He swings around now, and he's looking right at us with his big wide eyes, like we scared it, right?
 
-[03:18:49] Art Bell:  
+[03:18:50] Art Bell:  
 Yeah, that's a twist on.
 
-[03:18:50] Caller 23:  
+[03:18:51] Caller 23:  
 Yeah, and then so anyways, then he just turns to the very end of the house. He was at one end, and at the other end was a swinging door that went out to a mushroom room that my godparents grew mushrooms, and then out to the backyard into the back alley. Another door went out that way. He just ran for that door, and he just crossed this house in half a second. He went so fast you could see a blur of legs and arms as he was running. He left a white streak as tall as he was, right from where he started to where he went out this door. And the door didn't-he didn't go through it. It swung open real quick and shut. Tootoom, you're like free. Tootoom, and that was it. He was gone.
 
-[03:19:22] Art Bell:  
+[03:19:23] Art Bell:  
 Ah.
 
-[03:19:23] Caller 23:  
+[03:19:24] Caller 23:  
 And we were just about to turn to go back up the steps, and our parents are already at the top of the steps looking down. And I was like, "What's going on?" And we told them the story, and we went out to the backyard, checked out. I guess they assumed it was a burglar that we saw, right?
 
-[03:19:34] Art Bell:  
+[03:19:35] Art Bell:  
 Sure.
 
-[03:19:35] Caller 23:  
+[03:19:36] Caller 23:  
 And there was nothing. So that was it. That scared. It didn't scare us. We were pretty calm about it. It was like, wow, neat. After you know, five minutes after it happened, right?
 
-[03:19:42] Art Bell:  
+[03:19:43] Art Bell:  
 Well, it is the first instance I've ever heard of human scaring ghosts, and I like it. It is possible. Who knows what makes a ghost visible? And it is kind of nice to think that occasionally, without their knowledge, they become visible, doing their usually invisible snooping, and we catch them. If you can see my studio cam, I've got this really cool. On the island of Rhodes, when we were there. Ramona found this really neat. I don't know what it is. It's like a tube with a hand on it. I guess it's basically a back scratcher, although the hand looks a little eerie. And when you turn the tube over, it makes a weird sound. Hear that? And I was having more fun with this thing on the cruise because it makes such an obscene little sound. And I will hold this up so that you can see it on the studio cam. Strange. All right, West of the Rockies. You're on the air. Good morning.
 
-[03:20:59] Caller 24:  
+[03:21:00] Caller 24:  
 Good morning, Art. I'm glad I got through. First of all, do you believe that dogs can see ghosts?
 
-[03:21:05] Art Bell:  
+[03:21:06] Art Bell:  
 I have a feeling that dogs and cats and animals in general see things that we don't that move among us. Now, are they ghosts? Yes, maybe, but there's something that they see that we don't. It's obvious. If you watch their behavior, you can tell when they see them.
 
-[03:21:26] Caller 24:  
+[03:21:27] Caller 24:  
 Well, exactly. And we're having that problem in our house right now.
 
-[03:21:30] Art Bell:  
+[03:21:31] Art Bell:  
 Oh.
 
-[03:21:31] Caller 24:  
+[03:21:32] Caller 24:  
 And well, last December, my wife's ex-husband was killed in a really bad car wreck, and ever since then, we've had a lot of odd things happening, such as our little dog barking at the air and growling.
 
-[03:21:48] Art Bell:  
+[03:21:49] Art Bell:  
 Now dogs sometimes bark at the air, but rarely growl. Now growl indicates presence of something they don't like.
 
-[03:21:56] Caller 24:  
+[03:21:57] Caller 24:  
 And the other night I was laying upstairs next to my wife.
 
-[03:22:01] Art Bell:  
+[03:22:02] Art Bell:  
 Yes.
 
-[03:22:02] Caller 24:  
+[03:22:03] Caller 24:  
 And I felt a tap on my shoulder, and I looked up, and at the end of my bed there was a big dark entity there.
 
-[03:22:10] Art Bell:  
+[03:22:11] Art Bell:  
 Aha.
 
-[03:22:11] Caller 24:  
+[03:22:12] Caller 24:  
 And this entity was trying to pull. It seemed to pull my soul out of my body.
 
-[03:22:20] Art Bell:  
+[03:22:21] Art Bell:  
 And it pulled your soul.
 
-[03:22:22] Caller 24:  
+[03:22:23] Caller 24:  
 It was trying to pull my soul out.
 
-[03:22:24] Art Bell:  
+[03:22:25] Art Bell:  
 Listen, can you hold on?
 
-[03:22:26] Caller 24:  
+[03:22:27] Caller 24:  
 Yeah.
 
-[03:22:26] Art Bell:  
+[03:22:27] Art Bell:  
 During the break, all right, fine. I'm going to leave you right there, and I keep getting requests to play this, so I shall. This, of course, is Crystal Gayle.
 
-[03:22:50] Art Bell:  
+[03:22:51] Art Bell:  
 It's pretty easy on the ears. Good morning.
 
-[03:29:14] Ross Mitchell:  
+[03:29:15] Ross Mitchell:  
 Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-12- Coast to Coast AM with Art Bell.
 
-[03:30:04] Art Bell:  
+[03:30:05] Art Bell:  
 You are back on the air, sir.
 
-[03:31:50] Caller 24:  
+[03:31:51] Caller 24:  
 Yes, sir. And another thing, this has let me reevaluate my whole entire life. I thought I was a decent guy, and after this has happened, it has scared the hell out of me. And I'm kind of thinking where I'm going to go after I do.
 
-[03:32:09] Art Bell:  
+[03:32:10] Art Bell:  
 Maybe it scared you out of hell, actually.
 
-[03:32:11] Caller 24:  
+[03:32:12] Caller 24:  
 Well, it seriously scared me very bad, and at the same time, we are taking care of his two children that he left behind. One was born after he had died.
 
-[03:32:26] Art Bell:  
+[03:32:27] Art Bell:  
 Well, there you are, and it sort of bolsters, thank you, the story that I read about the study they are conducting in England. I just I knew it. I mean, I've interviewed so many NDE researchers, and almost universally, they will say, "Oh no, you know, these are just rumors." You barely ever hear a report of anybody going to hell. I knew that was wrong. I knew it was wrong. I feel it is wrong. Deep down inside of me, I know it's wrong. If there's God, if there's heaven, if there's good, then there is the opposite, antithesis of that, and there is a hell. And it's about time somebody really began to study that phenomena, as they study the other ones. So obviously that study is now underway. First time caller line, you're on the air. Good morning.
 
-[03:33:30] Caller 25:  
+[03:33:31] Caller 25:  
 Good morning. How you doing, Art?
 
-[03:33:31] Art Bell:  
+[03:33:32] Art Bell:  
 All right.
 
-[03:33:31] Caller 25:  
+[03:33:32] Caller 25:  
 Hey, I finally bought your book, The Quickening.
 
-[03:33:34] Art Bell:  
+[03:33:35] Art Bell:  
 Congratulations.
 
-[03:33:35] Caller 25:  
+[03:33:36] Caller 25:  
 Upon arrival back home from work, I had to get some milk and candy for Halloween. So I set the book on the porch table. When I got home, it was gone.
 
-[03:33:44] Art Bell:  
+[03:33:45] Art Bell:  
 Oh no.
 
-[03:33:44] Caller 25:  
+[03:33:45] Caller 25:  
 Yeah, I live alone. The next day, I overheard a neighbor telling another neighbor if he'd heard of Art Bell. Damn jerk!
 
-[03:33:51] Art Bell:  
+[03:33:52] Art Bell:  
 Ha ha ha ha! But so he took your book.
 
-[03:33:56] Caller 25:  
+[03:33:57] Caller 25:  
 I think he did, and I'm bent on revenge now. But I got a story here for you. All right. My story happening Canon City, Colorado, was going to school at a religious school.
 
-[03:34:07] Art Bell:  
+[03:34:08] Art Bell:  
 Yes.
 
-[03:34:08] Caller 25:  
+[03:34:09] Caller 25:  
 And every weekend I'd go to this nativity shop a couple miles down the road for this, you know, just for something to do for the sake of diversity. One day in particular, I passed a farm that had a flock of sheep, and the little buggers were kind of cool. I'd never seen sheep before outside the realm of TV. So I observed a sheep was standing in the corner of the fenced-in area.
 
-[03:34:31] Art Bell:  
+[03:34:32] Art Bell:  
 Have you? Are you a city boy?
 
-[03:34:33] Caller 25:  
+[03:34:34] Caller 25:  
 Yeah, I am.
 
-[03:34:34] Art Bell:  
+[03:34:35] Art Bell:  
 Must be.
 
-[03:34:36] Caller 25:  
+[03:34:37] Caller 25:  
 And I observed the sheep standing in the corner of the fenced-in area, still as a statue, while the entirety the other part of the flock was stuffing their face in a typical sheep-like manner. Sure. A couple of days later, I saw same thing. Flock together munching, strange statue-like sheep on the other side of field not eating. So the next week, the same thing, but this time that rancher was there. So I asked him, you know, why the statue-like sheep was so weird? Did someone clock in the head or something? It's the darnest sheep, he said. That sheep won't eat in the daytime, only at night. I said, bizarre. He said, you can say that again. It's so scared of other. It's also scared other sheep, but product is product, and that's what counts. I said that's for sure. So that one night I was coming back from the party, and I was walking by, and I could see a lone sheep that the lone sheep eating or chewing in the moonlight. All the other sheep, needless to say, were sleeping. But I couldn't see the sheep put its head down to pull up grass or hay. You know what's going on here? I was kind of really was weird.
 
-[03:35:38] Art Bell:  
+[03:35:39] Art Bell:  
 You mean it was eating in midair?
 
-[03:35:40] Caller 25:  
+[03:35:41] Caller 25:  
 Yeah, it was eating in midair. It was totally bizarre. I couldn't understand. So one evening I had just purchased some night vision goggles on the back black market for a tidy price, tidy in the sense that it was cheap. I thought I'd walk by the sheep again that night. I looked through my goggles as I was approaching the sheep to test them out, since it was absolutely dark and there was no moonlight that night, to speak of.
 
-[03:36:01] Art Bell:  
+[03:36:02] Art Bell:  
 Yes.
 
-[03:36:01] Caller 25:  
+[03:36:02] Caller 25:  
 Looking through the night vision goggles, I checked my goggles, thinking they might be lemons, because of what I was seeing. I tried again, and there it was again. The sheep was stretching out its neck, standing on its hind legs. There, to my absolute amazement, was this neon green image of an upside down man holding his hand high, apparently hand feeding the sheep. And around him were other people walking upside down, with an occasional neon image of what looked like dogs.
 
-[03:36:26] Art Bell:  
+[03:36:27] Art Bell:  
 Wow.
 
-[03:36:27] Caller 25:  
+[03:36:28] Caller 25:  
 Yeah, yeah. This is totally bizarre. I sat there and tried to keep my composure for several minutes until I couldn't help myself. I picked up a rock and threw it at the neon image of the upside down man feeding the sheep. The rock hit the sheep instead that was that he was feeding, and the upside down man stopped abruptly. He looked over my way, apparently spotting me. Yeah, yeah. He made some hand gestures to the others that were walking around him, and they all disappeared. When I took the goggles down to start running, I saw several baseball-sized red dots coming at me. I ran as fast as my feet could carry me. Somehow, lost them hiding in a combine. I stayed there for about three hours, with an occasional red dot passing by. After about three hours, I got out of the combine and ran like you would not believe back to my dorm in complete terror.
 
-[03:37:17] Art Bell:  
+[03:37:18] Art Bell:  
 Of course, moral of this story: never throw stones at ghosts.
 
-[03:37:22] Caller 25:  
+[03:37:23] Caller 25:  
 And it's true too, Art. Absolutely.
 
-[03:37:25] Art Bell:  
+[03:37:26] Art Bell:  
 I appreciate the story, sir. Thank you. What a remarkable story. And so the sheep only eating at night, fed by spirits, up on its hind legs, reaching as its. Oh man, what a story! That was great. Wildcard line, you're on the air. Hello. Hello. Hello.
 
-[03:37:47] Caller 26:  
+[03:37:48] Caller 26:  
 Hi, Art. Hi. I have a ghost story from the journal of my great grandfather. All right. I thought you might find interesting. He was a leader in the early Mormon Church in Missouri before they even went out to Utah.
 
-[03:38:01] Art Bell:  
+[03:38:02] Art Bell:  
 Yes.
 
-[03:38:02] Caller 26:  
+[03:38:03] Caller 26:  
 And he said that he was riding a horse about a hundred yards in front of a group of other men. They were together, but he had just gotten out in front of them. And he was about six feet tall. He figured on his full-size horse, his head was about nine to ten feet off the ground.
 
-[03:38:20] Art Bell:  
+[03:38:21] Art Bell:  
 I would imagine, sure.
 
-[03:38:21] Caller 26:  
+[03:38:22] Caller 26:  
 And that's significant because just what happened next is this man or this creature approached him out of the bushes and walked up to him. And this creature or this man-it was a man who was covered from head to toe in hair-and when he walked up to him, they were eyeball to eyeball. And this thing was standing on the ground, and this creature identified himself as Cain of Cain and Abel, and said that he was had been condemned to walk the earth in misery. He was searching for death as a relief from his misery, but he could not find it, and the men behind him saw that he was talking to someone, but they couldn't see who was there. About like I say, a hundred yards behind him, and after short conversation, he just left and wandered away. And he said his impressions were this is the most miserable creature he'd ever met, the most unhappy, the saddest, and the biggest. And when I read that, you know, it often made me wonder if that is explanation for some of the Bigfoot sightings because the description matches, and also the behavior. Bigfoot is huge, but is never threatening to anyone. At least in many of the stories I've heard.
 
-[03:39:37] Art Bell:  
+[03:39:38] Art Bell:  
 Is there any way you could copy that journal and send me a copy?
 
-[03:39:42] Caller 26:  
+[03:39:43] Caller 26:  
 Oh yeah, I could do that.
 
-[03:39:43] Art Bell:  
+[03:39:44] Art Bell:  
 All right, then listen on the air, and this goes for an earlier caller, which I didn't manage to get my address out for. You recall the picture of the face in the oven? Well, hopefully, you're still poised with your pencil and paper. And for you, sir, my address, particularly for any unusual photographs or copies of very ancient journals, like the one we just heard about, fire it off to me, Art Bell, A-R-T B-E-L-L, just like the one that rings. The address is P.O. Box 4755, 4755, in a town called Pahrump, not to laugh as I spell it. That's P as in Paul, A-H-R-U-M-P, Pahrump, Nevada. And the zip code here, the short way to do Nevada is NV, and the zip code would be 89041-4755. You know, the last thing that you would want to see in a furnace would be a face, literally burned into the furnace wall, a human face. East of the Rockies, you're on the air. Good morning.
 
-[03:41:23] Caller 27:  
+[03:41:24] Caller 27:  
 Good morning.
 
-[03:41:23] Art Bell:  
+[03:41:24] Art Bell:  
 Good morning to you. Where are you, please?
 
-[03:41:26] Caller 27:  
+[03:41:27] Caller 27:  
 I'm in Bridgeport, Connecticut.
 
-[03:41:28] Art Bell:  
+[03:41:29] Art Bell:  
 Bridgeport.
 
-[03:41:28] Caller 27:  
+[03:41:29] Caller 27:  
 All right.
 
-[03:41:29] Art Bell:  
+[03:41:30] Art Bell:  
 Good. Welcome.
 
-[03:41:32] Caller 27:  
+[03:41:33] Caller 27:  
 And I wanted to tell you a different kind of ghost story.
 
-[03:41:37] Art Bell:  
+[03:41:38] Art Bell:  
 It's all right.
 
-[03:41:38] Caller 27:  
+[03:41:39] Caller 27:  
 I think I know a little bit about the fact that I'm eventually going to be a ghost.
 
-[03:41:44] Art Bell:  
+[03:41:45] Art Bell:  
 You are going to be a ghost.
 
-[03:41:45] Caller 27:  
+[03:41:46] Caller 27:  
 Yes. I'm growing up to be a ghost.
 
-[03:41:48] Art Bell:  
+[03:41:49] Art Bell:  
 Ah, you're quite right. This is a new twist. What? What makes you think that?
 
-[03:41:52] Caller 27:  
+[03:41:53] Caller 27:  
 Well, I'm going to try to keep this very tight here. I am a ham radio operator, and of course, I know you are.
 
-[03:42:01] Art Bell:  
+[03:42:02] Art Bell:  
 Yes.
 
-[03:42:02] Caller 27:  
+[03:42:03] Caller 27:  
 And as you know, we have each of us a call sign.
 
-[03:42:07] Art Bell:  
+[03:42:08] Art Bell:  
 Correct.
 
-[03:42:07] Caller 27:  
+[03:42:08] Caller 27:  
 It's like a telephone number. It's got letters and numbers.
 
-[03:42:10] Art Bell:  
+[03:42:11] Art Bell:  
 Right. It is unique. There is none other to match it in the world, like a fingerprint. Yes.
 
-[03:42:15] Caller 27:  
+[03:42:16] Caller 27:  
 Exactly. Now, one of the things that oh, probably every ham goes through every ham's mind at some point is that somebody might, and they always call it bootlegging. Somebody might bootleg his call sign.
 
-[03:42:27] Art Bell:  
+[03:42:28] Art Bell:  
 Sure.
 
-[03:42:27] Caller 27:  
+[03:42:28] Caller 27:  
 He might use it. Right. He might else might use it. Make.
 
-[03:42:30] Art Bell:  
+[03:42:31] Art Bell:  
 Particularly in a way the FCC would frown upon.
 
-[03:42:33] Caller 27:  
+[03:42:34] Caller 27:  
 That's right. Mm-hmm. Well, I come home from work every day, and I go to lie down on my day bed here, take a nap, and almost every day I would dream that I was down in my basement at my bench with my ham stuff, and somebody's on there using my call sign. And in the dream, I feel, you know, this time it's not a dream. This time it's really happening. But about two minutes later, I'd wake up and there I'd be on the bed, knowing darn well that it hadn't happened.
 
-[03:43:07] Art Bell:  
+[03:43:08] Art Bell:  
 Right.
 
-[03:43:08] Caller 27:  
+[03:43:09] Caller 27:  
 Well, one day I was talking to a fellow about this over the air as it happened, and I said, I told him about it, and he said, "Oh, you know, it's a psychanalytical thing. You think you're losing your identity, or you feel threatened, somebody's going to beat you, or something like that."
 
-[03:43:26] Art Bell:  
+[03:43:27] Art Bell:  
 Yes.
 
-[03:43:27] Caller 27:  
+[03:43:28] Caller 27:  
 Yeah, curbstone analysis, and all of a sudden, this insight came to me, and I said, " I interrupted him. I said, ' Bob, that's not it. I'll tell you what it is. In my dream, I'm dead, and I'm wherever dead people are, quote dead, unquote, and I'm wherever dead people are, and I'm listening to this. I'm hearing a guy using my call sign because it's been reissued.
 
-[03:43:55] Art Bell:  
+[03:43:56] Art Bell:  
 As you know, that happened. Now, years after, I forget how long it is, but shortly after your death, a year or two or five or whatever, they're able then to reissue your call. Yes.
 
-[03:44:05] Caller 27:  
+[03:44:06] Caller 27:  
 Yes, and that's just-it's like giving somebody a telephone number again, God, as you know. Well, you know, from that time on, I never had that dream again. Ever.
 
-[03:44:17] Art Bell:  
+[03:44:18] Art Bell:  
 In other words, that realization stopped the dream, which means it's true, which means it's really going to happen, which means you will be a ghost.
 
-[03:44:29] Caller 27:  
+[03:44:30] Caller 27:  
 Got it.
 
-[03:44:31] Art Bell:  
+[03:44:32] Art Bell:  
 Great. Well, 73s.
 
-[03:44:35] Caller 27:  
+[03:44:36] Caller 27:  
 Okay.
 
-[03:44:36] Art Bell:  
+[03:44:37] Art Bell:  
 73 to you. See you later. There's a horrid little ham story for you. He's right. That's a terrifying thought. And that the dream ceased probably means it was resolved, which means it's going to happen, which means he's going to be a ghost. Ah, but all good hams go to heaven. Well, except for a few of them on 40 meters. West of the Rockies, you're on the air. Hello.
 
-[03:45:05] Caller 28 (Anita):  
+[03:45:06] Caller 28 (Anita):  
 Hello.
 
-[03:45:06] Art Bell:  
+[03:45:07] Art Bell:  
 Hello there.
 
-[03:45:07] Caller 28 (Anita):  
+[03:45:08] Caller 28 (Anita):  
 I'm actually on the air.
 
-[03:45:08] Art Bell:  
+[03:45:09] Art Bell:  
 You're actually on the air. Yes.
 
-[03:45:10] Caller 28 (Anita):  
+[03:45:11] Caller 28 (Anita):  
 Well, hello. My name's Anita.
 
-[03:45:12] Art Bell:  
+[03:45:13] Art Bell:  
 Anita.
 
-[03:45:13] Caller 28 (Anita):  
+[03:45:14] Caller 28 (Anita):  
 And I'm from Sacramento, California.
 
-[03:45:14] Art Bell:  
+[03:45:15] Art Bell:  
 All right.
 
-[03:45:15] Caller 28 (Anita):  
+[03:45:16] Caller 28 (Anita):  
 And
 
-[03:45:16] Art Bell:  
+[03:45:17] Art Bell:  
 Oh, you know, I was on the air in Sacramento earlier today.
 
-[03:45:19] Caller 28 (Anita):  
+[03:45:20] Caller 28 (Anita):  
 Were you, really?
 
-[03:45:19] Art Bell:  
+[03:45:20] Art Bell:  
 Yes, I was.
 
-[03:45:21] Caller 28 (Anita):  
+[03:45:22] Caller 28 (Anita):  
 Wonderful. You know, you're talking about ghost stories, right?
 
-[03:45:25] Art Bell:  
+[03:45:26] Art Bell:  
 Oh, yes.
 
-[03:45:26] Caller 28 (Anita):  
+[03:45:27] Caller 28 (Anita):  
 And I was coming home from a Halloween party, and I love listening to your show. And I just had to-I had to call because there was-it's not a scary story, but it's a really special story.
 
-[03:45:37] Art Bell:  
+[03:45:38] Art Bell:  
 Okay.
 
-[03:45:37] Caller 28 (Anita):  
+[03:45:38] Caller 28 (Anita):  
 And but it was is that I'm single and I can't have children, and there is an adoption that I was trying to go through, a private adoption, and it was really a scary procedure because the girl kept going, you know, one month yes, one month no, you know, and so it was just very difficult. And I had really been pondering and wondering, well, should I go through with this or not? And I was lying on my sofa one night. I'd fallen asleep, and I had, you know, I was, I kind of had woken up a little bit. I wasn't really, I was in that daze, you know, that in and out kind of sleep. Sure. And it was really strange because I had drifted off again, and I hadn't really been thinking about this too, you know, too much that night or anything. So it wasn't like I went to I fell asleep with this on my mind, and it was the most incredible feeling. I woke up to a little girl kissing my cheek.
 
-[03:46:46] Art Bell:  
+[03:46:47] Art Bell:  
 Really?
 
-[03:46:46] Caller 28 (Anita):  
+[03:46:47] Caller 28 (Anita):  
 Yes, and it was just it was such a physical thing. I could see, and she had long, pretty long blonde hair, and it was the most loving. It just enveloped my whole body, and it was like this is my daughter, and she was just wanting to let me know that she loved me and that she appreciated me wanting her so much. And I didn't know whether it was the little girl that I was trying to adopt, or this is a little girl that is waiting for me, and it just it was just an incredible from head to toe feeling of absolute love.
 
-[03:47:24] Art Bell:  
+[03:47:25] Art Bell:  
 Any resolution? Any any resolution to it yet?
 
-[03:47:28] Caller 28 (Anita):  
+[03:47:29] Caller 28 (Anita):  
 No, not to that. I unfortunately that adoption didn't go through. But I'll tell you something: if it was that baby, then she knew how much I had been working hard, trying to get her, and how much I loved her and wanted her. And it was either a thank you, or it was like I said before,
 
-[03:47:47] Art Bell:  
+[03:47:48] Art Bell:  
 Either that or it was a premonition. Now, when you finally end up adopting, which I bet you will.
 
-[03:47:52] Caller 28 (Anita):  
+[03:47:53] Caller 28 (Anita):  
 Well, someday I hope so.
 
-[03:47:55] Art Bell:  
+[03:47:56] Art Bell:  
 Yes, if it happens to be the spitting image of that little girl, Then I'm going to want to get a return call.
 
-[03:48:03] Caller 28 (Anita):  
+[03:48:04] Caller 28 (Anita):  
 You betcha. You betcha. And you know what else?
 
-[03:48:06] Art Bell:  
+[03:48:07] Art Bell:  
 What else?
 
-[03:48:06] Caller 28 (Anita):  
+[03:48:07] Caller 28 (Anita):  
 I have. I've been looking for that. Have you ever heard of The Cremation of Sam McGee?
 
-[03:48:13] Art Bell:  
+[03:48:14] Art Bell:  
 You know I have.
 
-[03:48:14] Caller 28 (Anita):  
+[03:48:15] Caller 28 (Anita):  
 Yeah. Well, I have a copy of that. So if you want me to tell that.
 
-[03:48:17] Art Bell:  
+[03:48:18] Art Bell:  
 That's the Alaskan story, right?
 
-[03:48:20] Caller 28 (Anita):  
+[03:48:21] Caller 28 (Anita):  
 Yes.
 
-[03:48:22] Art Bell:  
+[03:48:23] Art Bell:  
 Do you know that story was told to us when we were in Alaska about two or three months ago?
 
-[03:48:29] Caller 28 (Anita):  
+[03:48:30] Caller 28 (Anita):  
 Oh, are you serious?
 
-[03:48:30] Art Bell:  
+[03:48:31] Art Bell:  
 Oh yes, I'm serious. It's a widely told story in Alaska. Do you think you can tell it fairly quickly?
 
-[03:48:37] Caller 28 (Anita):  
+[03:48:38] Caller 28 (Anita):  
 Oh yes, I have right here. If you want me to repeat it on this Halloween.
 
-[03:48:42] Art Bell:  
+[03:48:43] Art Bell:  
 Oh yes, go ahead.
 
-[03:48:45] Caller 28 (Anita):  
+[03:48:46] Caller 28 (Anita):  
 That's me. Do you want to put me on hold or anything?
 
-[03:48:49] Art Bell:  
+[03:48:50] Art Bell:  
 No, no, I want you to do it. Got to do it.
 
-[03:48:52] Caller 28 (Anita):  
+[03:48:53] Caller 28 (Anita):  
 Okay, okay. I am here. It is all right. Let me get on this.
 
-[03:48:59] Art Bell:  
+[03:49:00] Art Bell:  
 Call the Wild Card Lines, area 702-727-1295. Now you're hitting touch-tones. You can't do that.
 
-[03:49:07] Caller 28 (Anita):  
+[03:49:08] Caller 28 (Anita):  
 Oh no no no! I accident.
 
-[03:49:09] Art Bell:  
+[03:49:10] Art Bell:  
 I understand. Okay.
 
-[03:49:12] Caller 28 (Anita):  
+[03:49:13] Caller 28 (Anita):  
 It's called The Cremation of Sam McGee. There are strange things done in the midnight sun by the men who moil for gold. The Arctic trails have their secret tales that would make your blood run cold. The Northern Lights have seen queer sights, but the queerest they ever did see was the night on the margin of Lake Lebarge, I cremated Sam McGee. Now Sam McGee was from Tennessee, where the cotton blooms and blows. Where he left his home in the South to roam ' round the pole, God only knows. He was always cold, but the land of gold seemed to hold him like a spell. Though he'd often say, in his homely way, that he'd sooner live in the hell. On a Christmas day, we were mushing our way over the Dawson Trail. Talk of your cold through the parka's fold it stabbed like a driven nail. If our eyes were would close, then the lashes froze, so sometimes we couldn't see. It wasn't much fun, but the only one to whimper was Sam McGee. And that very night, as we lay packed tight in our robes beneath the snow, and the dogs were fed, the stars o'erhead were dancing heel and toe. He turns to me and Cap, he says, " I'll cash in this trip, I guess. And if I do, I'm asking that you won't refuse my last request." Well, he seemed so low that I couldn't say no. Then he says, with a sort of a moan, " It's a cursed cold, and it's got right hold till I'm chilled clean through to the bone. Yet being dead, it's my awful dread of the icy grave that pains. So I want you to swear that, foul or fair, you'll cremate my last remains. A pal's last need is a thing to heed, so I swore that I would not fail. And we started on at the streak of dawn. But God, he's ghastly pale. He crouched on the he crouched on the sleigh and he raved all day of his home in Tennessee. And before nightfall, a corpse was all that was left of Sam McGee. There wasn't a breath in that land of death, and I hurried, horror driven, where the corpse had hid that I couldn't get rid because of a promise given. It was lashed to a sleigh, and it seemed to say, " You may tax your brawn and brains, but you promise true, and it's up to you to cremate those last remains." That promise made is a debt unpaid, and the trail has its own stern code. In the days to come, though my lips were dumb, in my heart how I cursed that load. In the long, long night by the lone firelight, while the huskies round in a ring howled out their woes to the homeless snows, oh God, how I loathed that thing! And every day that quiet place seemed to heavy and heavier grow, and on I went though the dogs were spent and the grub was getting low. The trail was dead, and I felt half mad. But I swore I would not give in, and I did. And I often sang to that hateful thing, and it hearkened with a grin. Till I came to the margin of Lake Lebarge, and a derelict there lay. It was jammed in the ice, but I saw it twice. It was called the Alice May, and I looked at it, and I thought a bit. And I looked at my frozen chum. Then here said I, with a sudden cry, is my crematorium. Some plank I tore from the cabin floor, and I lit that boiler fire. Some coal I found that was lying around, and heaped that fuel up higher. The flames just soared, and the furnace roared such a blaze you seldom see. And I burrowed a hole in the glowing coal, and I stuffed in Sam McGee. Then I made a hike, for I didn't like to hear him sizzle so, and the heavens growled and the huskies howled and the wind began to blow. It was icy cold, but the hot sweat rolled down my cheeks and I don't know why.
 
-[03:52:39] Art Bell:  
+[03:52:40] Art Bell:  
 Hold it right there.
 
-[03:54:57] Heather Fraley:  
+[03:54:58] Heather Fraley:  
 USA Radio Network News. This is Heather Fraley. Nineteen-year-old Louise Woodward was convicted Friday of murdering eight-month-old Matthew Eappen. Woodward is a British au pair, which is different from a nanny. Sheilagh Roth is the executive director of the English Nanny and Governess School in Chagrin Falls, Ohio. She says there's a big difference between the two occupations.
 
-[03:55:21] Sheilagh Roth:  
+[03:55:22] Sheilagh Roth:  
 If a mother is working, it is so important to children that they don't have caregivers changing in their lives. When this happens, they don't bond with the caregiver. They have been hurt so many times that they seem to go into a shell, and they don't want to be affectionate with anybody.
 
-[03:55:35] Heather Fraley:  
+[03:55:36] Heather Fraley:  
 Defense lawyers will begin to pursue all avenues of appeal Tuesday, when the judges schedule to hear motions. If the sentence is upheld, Woodward would spend 15 years in a Massachusetts prison before she's eligible for parole. Public hearings into campaign financing have been suspended in the Senate. Chairman of the hearings, Senator Fred Thompson, says the deadline of December 31st has become a roadblock.
 
-[03:55:58] Fred Thompson:  
+[03:55:59] Fred Thompson:  
 I am disappointed that we will not be able to lift the restriction of the cutoff date when it was imposed on us last year. I said it was a mistake.
 
-[03:56:10] Heather Fraley:  
+[03:56:11] Heather Fraley:  
 Thompson said there was no way he could secure the 60 votes needed in the Senate to extend the investigation, he did reserve the right to call further hearings and live new developments in December or November. You're listening to USA Radio News. U.N. inspections of Iraqi weapons of mass destruction will resume next week. On Wednesday, Baghdad gave U.S. members of the team one week to get out of the country, but U.S. ambassador to the U.N. Bill Richardson put pressure on Iraq to allow American inspectors full access to weapons.
 
-[03:57:45] Bill Richardson:  
+[03:57:46] Bill Richardson:  
 The ball is in the Iraqi court. It would be a very serious violation. They have already proceeded with many serious non-compliance violations.
 
-[03:57:58] Heather Fraley:  
+[03:57:59] Heather Fraley:  
 The UN commission is in charge of neutralizing Iraq's weapons of mass destruction and inspecting suspicious sites. A federal judge in Little Rock has given Whitewater special prosecutor Kenneth Starr another six months to continue the grand jury investigation of President Clinton's business affairs. The jury was scheduled to be dismissed on November 7th, but Starr filed a motion Friday saying they needed more time to study the evidence. This is USA Radio News. A federal judge has issued a gag order on both sides of Paula Jones sexual harassment lawsuit against President Clinton. From Washington, USA's Jon Decker has more.
 
-[03:59:07] Jon Decker:  
+[03:59:08] Jon Decker:  
 U.S. District Judge Susan Webber Wright made the ruling, saying the publicity surrounding the case was eroding the chances for both Clinton and Mrs. Jones to get fair trial. The order also applies to Clinton's co-defendant Danny Ferguson, as well as attorneys and potential witnesses. Court papers also are to be filed under seal. In a separate order, Wright said Clinton's motion to halt depositions aimed at his sex life have been resolved, although she did not say how. Jon Decker, USA Radio News, Washington.
 
-[03:59:35] Heather Fraley:  
+[03:59:36] Heather Fraley:  
 The FBI is investigating the possible criminal violations by California law enforcement agents who smeared pepper spray into the eyes of environmental protesters. The protesters had chained themselves together to protest the possible destruction of an old growth stand of redwood trees. This is Heather Fraley on the USA Radio Network.
 
-[04:00:06] Ross Mitchell:  
+[04:00:07] Ross Mitchell:  
 To Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[04:01:34] Ross Mitchell (recording):  
+[04:01:35] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
-[04:01:52] Art Bell:  
+[04:01:53] Art Bell:  
 It is, and we are now going to go back, and we are going to hear the remains, so to speak, of the cremation of Sam McGee. A promise made is a promise that must be kept, and here was this fellow loading the remains of Sam McGee until finally, in the cold and the wind-whipped cold of the Alaska tundra, he found a location where he could cremate, as promised, the remains of Sam McGee, who was terrified of being cold even in death. And so I suggest we pick up the Sam McGee saga at about the crackling point, as he was being cremated. So pick it up there.
 
-[04:02:39] Caller 28 (Anita):  
+[04:02:40] Caller 28 (Anita):  
 Okay. Then I made a hike, for I didn't like to hear him sizzle. So and the heavens scowled, and the huskies howled, and the wind began to blow. It was icy cold, but the hot sweat rolled down my cheeks, and I don't know why. And the greasy smoke in an inky cloak went streaking down the sky. I do not know how long in the snow I wrestled with grisly fear. But the stars came out and they danced about. Ere again I ventured near, I was sick with dread. But I bravely said, " I'll just take a peek inside." I guess he's cooked, and it's time I looked. Then the door I opened wide, and there sat Sam, looking cool and calm in the heat of the furnace roar. And he wore a smile you could see a mile, and he said, " Please close that door. It's fine in here, but I greatly fear that you'll let in the cold and storm. Since I left Plumtree in Tennessee, it's the first time I've been warm. There are strange things done in the midnight sun by the men who moil for gold. The Arctic trails have their secret tales that would make your blood run cold. The northern lights have seen queer sights, but the queerest they've ever did see was the night on the marge of Lake Lebarge. I cremated Sam McGee.
 
-[04:03:55] Art Bell:  
+[04:03:56] Art Bell:  
 Ah, thank you for that, my dear.
 
-[04:03:57] Caller 28 (Anita):  
+[04:03:58] Caller 28 (Anita):  
 Thank you.
 
-[04:03:59] Art Bell:  
+[04:04:00] Art Bell:  
 They told us that when we were in Alaska. It's a fine tale indeed, and might be true. Back now to our ghost stories and our callers. First time caller line, you're on the air. Hi.
 
-[04:09:26] Caller 29:  
+[04:09:27] Caller 29:  
 All right.
 
-[04:09:27] Art Bell:  
+[04:09:28] Art Bell:  
 Where are you?
 
-[04:09:28] Caller 29:  
+[04:09:29] Caller 29:  
 I'm in Kentucky.
 
-[04:09:29] Art Bell:  
+[04:09:30] Art Bell:  
 All right. Turn your radio off there in Kentucky and.
 
-[04:09:33] Caller 29:  
+[04:09:34] Caller 29:  
 Leaving the room. Is that okay?
 
-[04:09:36] Art Bell:  
+[04:09:37] Art Bell:  
 Well, I guess it's an option. Sure.
 
-[04:09:39] Caller 29:  
+[04:09:40] Caller 29:  
 All right.
 
-[04:09:39] Art Bell:  
+[04:09:40] Art Bell:  
 So anyway, what have you for us?
 
-[04:09:42] Caller 29:  
+[04:09:43] Caller 29:  
 Well, I was hoping you can help me with some. When I was seventeen, right before I went to military, I went to visit my grandfather, say goodbye, and I was asleep in my uncle's room. It was pitch black because he's on the mountain side, and he had windows boarded up from the rocks sliding down through it. And I woke up tingling all over; had a tingling sensation.
 
-[04:10:08] Art Bell:  
+[04:10:09] Art Bell:  
 Yes,
 
-[04:10:09] Caller 29:  
+[04:10:10] Caller 29:  
 And it woke me up, and I noticed something at the foot of my bed.
 
-[04:10:15] Art Bell:  
+[04:10:16] Art Bell:  
 What?
 
-[04:10:16] Caller 29:  
+[04:10:17] Caller 29:  
 Well, at first I thought it was a coat hanging on the coat tree there, and the more I looked, the clearer it got, and it was a person, and it was white, and the robe it had hung just like drapes hang,
 
-[04:10:32] Art Bell:  
+[04:10:33] Art Bell:  
 Yes.
 
-[04:10:32] Caller 29:  
+[04:10:33] Caller 29:  
 And I started making out the hair, and I couldn't tell if it's male or female.
 
-[04:10:37] Art Bell:  
+[04:10:38] Art Bell:  
 Yes.
 
-[04:10:38] Caller 29:  
+[04:10:39] Caller 29:  
 And when I finally realized it was really something at the foot of my bed, it was like a side view. I raised up and I said, "Who the hell are you?" And it turned, and it looked at me just like it pierced right through me with his eyes.
 
-[04:10:55] Art Bell:  
+[04:10:56] Art Bell:  
 Yes.
 
-[04:10:56] Caller 29:  
+[04:10:57] Caller 29:  
 And well, it didn't scare me a bit. I thought, well, how about that? And I laid back down, and I got up next morning. I was trying to tell my grandfather about it, and he got mad. "The boy, you try and tell me my house is haunted," and left the breakfast table. Well, I went down to my aunt, and I told her she's very religious woman, and she said, "Lola, if you ever see anything like that again, say in the name of the Father, Son, and Holy Ghost, be gone."
 
-[04:11:26] Art Bell:  
+[04:11:27] Art Bell:  
 Yes.
 
-[04:11:26] Caller 29:  
+[04:11:27] Caller 29:  
 What do you want? And they will talk to you.
 
-[04:11:29] Art Bell:  
+[04:11:30] Art Bell:  
 Well, look, I hate to cast the shadow of skepticism on your story, but I refuse to believe that anybody, anybody would see a ghost, a spirit, a presence at the foot of their bed, and then would turn around and go to sleep. I refuse to believe that. Now, that may be my own prejudice. I fully admit. But in my case, to see such a thing, to go to sleep, to go to sleep, give me a break. The thing I would more likely do to the bed is to wet it. I mean, I just that would just scare the heck out of me. At the minimum, and I sure as heck wouldn't go to sleep. Now, I have talked to no less than three or four people tonight who have had their ankles pulled, have had presences on the bed with them, and in each case, they have said, "I went to sleep. I just can't buy it." Now, you think about it, you people who have had some even little thing happen to you, like the big bang on my door the other night. It's still bothering me, and at the time that it occurred, I had an adrenaline rush that could only be compared with, you know, perhaps in encountering a burglar, or coming to blows with somebody who was breaking in your house, something like that. And so I find it just totally beyond the realm that anybody would have their ankle yanked on or some apparition at the foot of their bed and go, just sort of slide off to sleep. I have a really hard time with that. First time caller line, you're on the air.
 
-[04:13:32] Caller 30 (Dixie):  
+[04:13:33] Caller 30 (Dixie):  
 This is Dixie in Houston.
 
-[04:13:33] Art Bell:  
+[04:13:34] Art Bell:  
 Dixie in Houston. Hello there.
 
-[04:13:36] Caller 30 (Dixie):  
+[04:13:37] Caller 30 (Dixie):  
 Hello. This is a story that my mother always told about Fort Washita, which was, I guess, a frontier fort just north of the Red River in Central Oklahoma. Yes. And the story went that an officer caught his wife in a compromising situation with another officer, and he beheaded both of them with his saber. And the story from that day on, that if you rode your horse through that area at night, Aunt Jane, which was the officer's wife, rode on the back of your horse with you through the area where the fort was. Very few people would get out and ride
 
-[04:14:23] Art Bell:  
+[04:14:24] Art Bell:  
 With or without a head.
 
-[04:14:24] Caller 30 (Dixie):  
+[04:14:25] Caller 30 (Dixie):  
 Without a head,
 
-[04:14:26] Art Bell:  
+[04:14:27] Art Bell:  
 Naturally. I appreciate your call, ma'am, and your story. And I have always rather disliked headless stories, but they proliferate in the world of ghost stories. Headless stories, bodies without heads. Wildcard line, you're on the air. Good morning.
 
-[04:14:52] Caller 31:  
+[04:14:53] Caller 31:  
 Yes, I have a book having to do with near death experiences.
 
-[04:14:56] Art Bell:  
+[04:14:57] Art Bell:  
 You do.
 
-[04:14:57] Caller 31:  
+[04:14:58] Caller 31:  
 Yes, I do. It was written by a physician Who is not particularly religious, but he had to recount what happened when he would have surgeries on his patients, and they come back in some case absolutely screaming in terror.
 
-[04:15:11] Art Bell:  
+[04:15:12] Art Bell:  
 What is the name of this physician?
 
-[04:15:14] Caller 31:  
+[04:15:15] Caller 31:  
 The name of the physician is Doctor Maurice S. Rawlings, R-A-W-L-I-N-G-S.
 
-[04:15:20] Art Bell:  
+[04:15:21] Art Bell:  
 I am indeed familiar with Doctor Rawlings. I think, though, that book was written pretty much from the from a religious perspective.
 
-[04:15:32] Caller 31:  
+[04:15:33] Caller 31:  
 You know, it might be. It's called To Hell and Back.
 
-[04:15:35] Art Bell:  
+[04:15:36] Art Bell:  
 Yes, that's right. Yes, I know about it. It's written pretty much from a religious perspective. Now, I find very interesting the fact that legitimate mainstream science in Britain is going to begin studying NDEs that apparently resulted in people going to a place that we would think of as hell, and I'm looking forward to the result of that study.
 
 [04:15:59] Caller 31:  

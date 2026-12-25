@@ -1238,3 +1238,6 @@ My pleasure.
 
 [01:32:45] Art Bell:  
 Take care, Robert Monroe of the Monroe Institute. To order copies of this program or any other Dreamland program, area code 503-664-7966. It has been a pleasure. Thank you all, and good night.
+
+[01:33:14] Art Bell (recording):  
+This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.

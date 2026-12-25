@@ -1770,3 +1770,6 @@ Oh, I'd mark it.
 
 [01:55:30] Richard C. Hoagland:  
 It's exactly 10,000 nights since we...
+
+[01:55:34] Art Bell:  
+That's it, folks. That's all the time we've got tonight. We really have a wonderful lineup of guests coming up, and you can see them on my website right now, assuming the power holds. That's www.artbell.com, and yes, I will be on Millennium tonight. From the high desert, night all.

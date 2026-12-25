@@ -864,641 +864,641 @@ Right. If you go up to the website, The Bible Code Myth.
 [01:48:50] Michael Heiser:  
 Right. The Bible Code Myth. All the links are there. I have some comments by a guy named Dr. Randall Ingermanson, who is a computational physicist. He's a friend that I met after the first time I was on for this topic. He has taken my Isaiah document that I'm referencing you guys to, and this is what he says. He does all the letter, the number crunching there. He says what this means, you know, the text results in practical terms is that just about any three-letter word you could name is essentially certain to be found somewhere in this passage at some skip. And Grant would admit that he talked about you know the accidental hits. For example, one expects to find the four-letter word Yeshua more than six times strictly by chance. There isn't a stretch of even fifty letters without a deletion, and that means here. This is his term. Virtually every ELS sequence in this passage, except a few short ones at small skips, are corrupt. Now, this is a computational physicist. That the numbers mean nothing once you look at the condition of the text, and this is my contention in the whole book. The entire enterprise is flawed because you are working with the wrong data set. The wrong letters.
 
-[01:50:02] Grant Jeffrey:  
+[01:50:01] Grant Jeffrey:  
 Well, how can you explain, Michael, something like the Bible code found in Isaiah fifty-three? It's got twenty-two letters. It's the longest one that I know of that has ever been verified.
 
-[01:50:13] Michael Heiser:  
+[01:50:12] Michael Heiser:  
 That's the one that begins at Isaiah fifty three five.
 
-[01:50:15] Grant Jeffrey:  
+[01:50:14] Grant Jeffrey:  
 Yeah, gushing from above, Yeshua was my mighty name, and the clouds rejoiced. Wow. Now, Ed Sherman, who is a mathematician, has a
 
-[01:50:24] Michael Heiser:  
+[01:50:23] Michael Heiser:  
 But not a text scholar.
 
-[01:50:26] Grant Jeffrey:  
+[01:50:25] Grant Jeffrey:  
 No, but
 
-[01:50:28] Michael Heiser:  
+[01:50:27] Michael Heiser:  
 There are sixty three letter differences.
 
-[01:50:30] Art Bell:  
+[01:50:29] Art Bell:  
 Excuse me, gentlemen.
 
-[01:50:32] Grant Jeffrey:  
+[01:50:31] Grant Jeffrey:  
 But that doesn't matter,
 
-[01:50:32] Art Bell:  
+[01:50:31] Art Bell:  
 Gentlemen, hold on.
 
-[01:50:35] Michael Heiser:  
+[01:50:34] Michael Heiser:  
 It certainly does matter.
 
-[01:50:35] Art Bell:  
+[01:50:34] Art Bell:  
 Hold on, gentlemen. Hold on. Hold on.
 
-[01:50:36] Grant Jeffrey:  
+[01:50:35] Grant Jeffrey:  
 It doesn't matter to what I'm saying, right?
 
-[01:50:38] Art Bell:  
+[01:50:37] Art Bell:  
 Time, time, time, time, time. What was that sentence again, please?
 
-[01:50:42] Grant Jeffrey:  
+[01:50:41] Grant Jeffrey:  
 Gushing from above, Yeshua was my mighty name, and the clouds rejoiced.
 
-[01:50:47] Michael Heiser:  
+[01:50:46] Michael Heiser:  
 That's also on my website too.
 
-[01:50:49] Art Bell:  
+[01:50:48] Art Bell:  
 That's incredible. Right, gentlemen. Listen, we're at a break. When we come back, we'll pick up from this point, and we'll let Grant plug what he would like to plug if he has a book. He's written seventeen. He ought to have one, huh? I'm Art Bell.
 
-[01:53:26] Jim Chenevey:  
+[01:53:25] Jim Chenevey:  
 CBS News. I'm Jim Chenevey. President Bush en route to Brussels and a gathering of NATO ministers. CBS News correspondent Mark Knoller reports.
 
-[01:53:46] Mark Knoller:  
+[01:53:45] Mark Knoller:  
 Though he may not change any minds, the president says he's looking forward to arguing his case for a missile defense program to the leaders of the 18 other member nations of the NATO alliance. In his view, a missile defense shield can protect the U.S. and its allies from the post-Cold War threat of rogue nations and terrorist groups with missiles, the president on a six-day five-nation tour of Europe.
 
-[01:54:07] Jim Chenevey:  
+[01:54:06] Jim Chenevey:  
 Palestinian leaders have now joined Israeli officials in agreeing to a ceasefire plan brokered by CIA director George Tenet. Charles Wolfson reports.
 
-[01:54:15] Charles Wolfson:  
+[01:54:14] Charles Wolfson:  
 A senior State Department official says the deal Tenet has brokered calls for Israelis and Palestinians to resume cooperation on security-related issues, a big first step needed to end more than eight months of violence. The senior officials say Tenet will stay in Israel overnight and plans to hold a meeting with both Israeli and Palestinian security officials tomorrow before ending his week-long diplomatic mission. Charles Wolfson, CBS News, the State Department.
 
-[01:54:41] Jim Chenevey:  
+[01:54:40] Jim Chenevey:  
 Indictments are expected in the 1996 terror bombing of a U.S. military barracks in Saudi Arabia, an attack that killed 19 Americans. CBS News has learned that 13 men are to be indicted, most of them Saudis, along with one Lebanese chemist suspected of making the bomb. The indictment mentions Iran, but no Iranians are to be among those charged. The Bush administration may be ready to accept some level of price controls for the California wholesale power market. Sources telling CBS News the Federal Energy Regulatory Commission will consider price mitigation, effectively price caps, without calling them as much. Senator Dianne Feinstein.
 
-[01:55:17] Dianne Feinstein:  
+[01:55:16] Dianne Feinstein:  
 This is a way for them to get around the word price cap or cost-based rate and say it's mitigation. That's all right with me. I don't much care what they call it as long as they get the job done,
 
-[01:55:30] Jim Chenevey:  
+[01:55:29] Jim Chenevey:  
 The EPA has refused to relax clean air rules for California, which would allow it to do without some gasoline additives. Governor Gray Davis says it could cost California another fifty cents a gallon. Burger King has agreed to replace the netting it uses to enclose its playgrounds at some 650 restaurants. This after a four-year-old boy became entangled and died. Jane Francis of the Consumer Product Safety Commission.
 
-[01:55:54] Jane Francis:  
+[01:55:53] Jane Francis:  
 They're going to install no-climb netting that'll prevent any access to no-climb areas, prevent kids from climbing up the net, and prevent kids from getting into areas of the play structure that could be dangerous to them.
 
-[01:56:08] Jim Chenevey:  
+[01:56:07] Jim Chenevey:  
 Just released government figures suggest fewer teenagers are having sex and more are using birth controls. According to the data, 9.4 percent of all girls aged 15 to 19 became pregnant in 1997, down about 4 percent from the previous year and down 19 percent from the peak in 1991. In Hutchins, Texas, Barbara Calhoun and her husband Kenneth Atkinson have been arrested for allegedly keeping their eight-year-old daughter locked up in a closet for four months. This is CBS News.
 
-[01:57:35] Jim Chenevey:  
+[01:57:34] Jim Chenevey:  
 A hearing over the fate of Dale Earnhardt's autopsy photos resumes this morning in Daytona Beach. Rory O'Neill reports.
 
-[01:57:44] Rory O'Neill:  
+[01:57:43] Rory O'Neill:  
 Teresa Earnhardt says that if the autopsy photos of her late husband are made public, then she would spend the rest of her life living in fear.
 
-[01:57:50] Teresa Earnhardt:  
+[01:57:49] Teresa Earnhardt:  
 Any day it could pop up on the TV, it could pop up at the grocery store, it could pop up at school. It's just not right.
 
-[01:58:00] Rory O'Neill:  
+[01:57:59] Rory O'Neill:  
 The operator of a local website and the student newspaper from the University of Florida are trying to access the photos, saying there is much to be learned about the accident that killed Dale Earnhardt. Rory O'Neill for CBS News, Daytona Beach.
 
-[01:58:12] Jim Chenevey:  
+[01:58:11] Jim Chenevey:  
 What's the most thrilling film you've ever seen? Psycho, Alfred Hitchcock's 1960 horror classic, topped the list as compiled by the American Film Institute. Jaws was second, followed by The Exorcist, North by Northwest and Silence of the Lambs rounding out the top five. Jim Chenevey, CBS News.
 
-[02:00:32] Ross Mitchell:  
+[02:00:31] Ross Mitchell:  
 Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295, and to call us on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
-[02:01:06] Art Bell:  
+[02:01:05] Art Bell:  
 Good morning, Grant Jeffrey is here, one of the world's leading authorities on the Bible Code, along with Mike Heiser, who wrote a book called The Bible Code Myth. And we will continue with these gentlemen in a moment. Stay right where you are.
 
-[02:01:24] Art Bell:  
+[02:01:23] Art Bell:  
 Well, you've certainly heard me talk about Lear Financial on my show, haven't you? That's because I believe in what they're offering. And if you haven't received their free information, then listen to me carefully. Last year, Lear was telling their clients to buy platinum. Well, guess what? Platinum is now up seventy percent. Lear is now seeing the same opportunity with gold. In today's market, everybody's got to be diversified. Or, well, there's lots of stories out there, right? I personally own gold, and that's why I can say with confidence that you need to call my friends at Lear Financial and request their newly updated gold profit guide. And you'll learn things in this guide that you may need immediately. And you certainly won't hear anyplace else. Don't be fooled by more hype of a healthy economy, you've got eyes. You can see, and it may get worse, much worse. But know that you can protect and increase your savings and retirement. It can be done. They'll tell you how. Call Lear Financial now. 1-800-474-4259. Best call during the day, but if you want, call now and leave your number. Free Gold Profit Guide at 1-800-474-4259. Mention my name, and Lear will indeed also send you a free subscription to their highly acclaimed investment newsletter. A $59 value, free of charge. That's really a good deal. Free is a good word. 1-800-474-4259. All right. Let us issue the sound of the return to debate. That's not really the sound, but that's the sound. Thank you. All right, here we go, gentlemen. This is a very-it's a pedestrian question, but I think I'll ask it. Randy in Pittsburg, California, asks, "Who exactly wrote the Bible anyway?"
 
-[02:04:29] Grant Jeffrey:  
+[02:04:28] Grant Jeffrey:  
 Well, we have about forty-some individuals over a period of sixteen hundred years were inspired by God. Christians and Jews believed to record these sixty-six different books, and so over a sixteen hundred-year period, we have people from kings to shepherds to tax collectors, all of them individually claiming that they were inspired by God. Wrote the individual books that have now been brought together as both the Old and New Testament.
 
-[02:05:03] Art Bell:  
+[02:05:02] Art Bell:  
 But it was all individual inspiration.
 
-[02:05:05] Grant Jeffrey:  
+[02:05:04] Grant Jeffrey:  
 Yes,
 
-[02:05:06] Art Bell:  
+[02:05:05] Art Bell:  
 From God.
 
-[02:05:07] Grant Jeffrey:  
+[02:05:06] Grant Jeffrey:  
 From God, we believe.
 
-[02:05:10] Michael Heiser:  
+[02:05:09] Michael Heiser:  
 Or, Art, by that question, did you mean that the words were sort of fed into the person's head by God. Is that why you asked that?
 
-[02:05:19] Art Bell:  
+[02:05:18] Art Bell:  
 Well, that seemed to be the essence of the answer.
 
-[02:05:22] Michael Heiser:  
+[02:05:21] Michael Heiser:  
 Well, inspiration also involves writers using sources too. For instance, Luke in his gospel in the first four verses tells us you know that he used source material. So it's not you know something that is divorced from doing the work of a historian or a scholar or something like that. It's you know those things are involved too.
 
-[02:05:44] Art Bell:  
+[02:05:43] Art Bell:  
 Actually, I'm not sure I'm satisfied. I got the answer to the question: Who originally wrote the Bible?
 
-[02:05:50] Michael Heiser:  
+[02:05:49] Michael Heiser:  
 Well, I thought Grant did a good job answering that.
 
-[02:05:54] Art Bell:  
+[02:05:53] Art Bell:  
 So it was no single person?
 
-[02:05:55] Michael Heiser:  
+[02:05:54] Michael Heiser:  
 No, it's no single person. I can tell you the modern Scholarly view, which is, I guess, is that around 450 B.C., roughly in the lifetime of Ezra the scribe, and a book of the Bible is named after him. He was a real historical person. Most rabbis would say that it was during Ezra's time that all the manuscript data was gathered. And when I say manuscript data, I mean the pages of the individual books. If I can use a modern term like page instead of scroll, and Ezra supervised the final editing and collation and getting it into a good readable form for posterity. So that you know, if you want to put somebody at the head of a process like that, that's what most
 
-[02:06:43] Art Bell:  
+[02:06:42] Art Bell:  
 And this was excuse me, 500 BC. 450 BC.
 
-[02:06:47] Michael Heiser:  
+[02:06:46] Michael Heiser:  
 450 BC. Now, now the books were composed much earlier than that, and Grant and I would. Some of the books were composed much earlier than that. Grant and I would certainly agree there. But as far as someone within the prophetic community saying it's done now, and here's what we're going to go with, and here's what we want copied when we go back to the land of Israel, they were in captivity. Going back, usually people consider that person to be Ezra. And that may or may not be true. You know, it's a scholarly guess.
 
-[02:07:20] Art Bell:  
+[02:07:19] Art Bell:  
 But it's a guess.
 
-[02:07:21] Michael Heiser:  
+[02:07:20] Michael Heiser:  
 Yeah, it's a guess as far as his work, but the actual composition of the books occurred, like Grant said, over a vast you know period of time, centuries.
 
-[02:07:30] Art Bell:  
+[02:07:29] Art Bell:  
 Boy, it seems amazing to somebody like myself that the preservation, in the manner that you described, and all those involved, that the preservation would be anywhere near accurate enough. Now here I go tipping the other way to support the translation of a code.
 
-[02:07:51] Michael Heiser:  
+[02:07:50] Michael Heiser:  
 Well, it is remarkable. I mean, you know, Grant and I would agree that that there, you know, let's face it, in the ancient world there is nothing like the Bible. You look at Caesar's Gallic Wars. You know, there's a dozen copies of those of that or so. If you just take New Testament, let's just leave the Old Testament out of this. You take New Testament. There's over five thousand copies. Now that that could be the whole thing, or it could be part of a book, or you know, some scrap of a manuscript, but you know, fifty-four hundred, fifty-five hundred versus eleven. Okay, you know, there's just nothing like the Old and New Testament for the commitment to perpetuate the text. And you know, the letter differences that we're talking about. When you get up to about oh, hundred A.D., there were at Qumran. There's evidence for three different versions of the Old Testament, and again, it's not like one guy was copying the phone book and the other guy's copying the Old Testament. I mean, they're ninety-eight percent the same anyway. But you can go across the board and pick a passage, and there might be differences, three different kinds of differences, a word here or there. So you know, we have evidence for three sets, and so about a hundred A.D., the scribes get together, kind of like I wish people would do today, and say, "Hey, there's 150 English translations. Let's just narrow it down a little bit." And they said, "Let's pick a text that we want to go to." Now, that decision was motivated to a great degree by the Christian use of the Septuagint in their debates with the Jews over Christ and different things like that. The Septuagint was the Greek translation of a particular Hebrew text into Greek. But around 100 AD, the rabbis thought, "Hey, let's settle on one," and they settled on one that became known as the Masoretic text, which is very very similar to again Dead Sea Scroll material. A lot of it, like we're talking about. So you know, one's called pre-Masoretic and the other one's Masoretic, but they're all in the same family. And so from about 100 AD up through the late Middle Ages, they're copying the same text.
 
 And in the late Middle Ages, they said, Hey, let's take out these letters, these consonants, because Hebrew didn't originally have vowels. And so what the Hebrews were doing, and they started this about the 7th century BC, was they would use consonants to do double duty, to act as vowels in the text to preserve the correct pronunciation. And so in the Middle Ages, they said, Well, let's get rid of this system. It's just kind of old and clunky. And let's put little dots and dashes in. And so they began removing these extra consonants. And that's what I'm saying is, look,
 
-[02:10:20] Art Bell:  
+[02:10:19] Art Bell:  
 Deadly.
 
-[02:10:20] Michael Heiser:  
+[02:10:19] Michael Heiser:  
 That's deadly to the code, unless you want to give the rabbis who did that the credit for arranging the code.
 
-[02:10:27] Art Bell:  
+[02:10:26] Art Bell:  
 On a grant,
 
-[02:10:28] Michael Heiser:  
+[02:10:27] Michael Heiser:  
 And they're not divine.
 
-[02:10:29] Art Bell:  
+[02:10:28] Art Bell:  
 That's pretty heavy item to overcome.
 
-[02:10:35] Grant Jeffrey:  
+[02:10:34] Grant Jeffrey:  
 Well, if the Masoretic text that the Orthodox Jews use, well, all Jews use throughout the world, and was used primarily by those who translated the Bible, the King James Bible, for example, if it is full of errors and changes,
 
-[02:10:51] Michael Heiser:  
+[02:10:50] Michael Heiser:  
 They're not errors. They're not errors. Errors, various spelling updating.
 
-[02:10:56] Grant Jeffrey:  
+[02:10:55] Grant Jeffrey:  
 Yeah. Okay. Well, some of them would be errors too. I mean, it's not as if everything's just a
 
-[02:11:00] Michael Heiser:  
+[02:10:59] Michael Heiser:  
 There are manuscript manuscript disagreements. You and I both believe in inerrancy, Grant. Yeah.
 
-[02:11:07] Grant Jeffrey:  
+[02:11:06] Grant Jeffrey:  
 Well, let me make my point I've been trying to make for about ten minutes.
 
-[02:11:10] Michael Heiser:  
+[02:11:09] Michael Heiser:  
 Well, I don't think you should use the word error.
 
-[02:11:12] Art Bell:  
+[02:11:11] Art Bell:  
 Well, let them go ahead. Go ahead.
 
-[02:11:14] Grant Jeffrey:  
+[02:11:13] Grant Jeffrey:  
 Masoretic text that the Bible code scholars and researchers use is not the correct text, how in the world can we explain the discovery in Isaiah 53 of the longest Bible code so far of 22 letters gushing from above? Yeshua was my mighty name, and the clouds are asking.
 
-[02:11:35] Michael Heiser:  
+[02:11:34] Michael Heiser:  
 Can I-
 
-[02:11:35] Grant Jeffrey:  
+[02:11:34] Grant Jeffrey:  
 Can I complete it before you rebut? The mathematician Ed Sherman has calculated that the chance of this 22 letter ELS appearing anywhere in the entire Old Testament is one chance out of 685 billion times one billion. That's anywhere, and they did not discover it by chance anywhere in the whole of the Tanakh, except in Isaiah 53, which specifically is a prophecy about the Messiah. Just to put that number one hundred one out of six hundred eighty-five billion times a billion in context, he uses the illustration that if you covered the entire continental U.S. with quarters stacked four hundred fifty feet high, and you took one of those quarters and painted it blue, and you set somebody blindfolded to go search for it, and when they think they're in the right state, the right county, they dig down as deep as they want, they'd have the same chance of finding that blue quarter as this twenty-two letter ELS would have of appearing anywhere in the Tanakh, the Old Testament, let alone even more unlikely that it would appear in Isaiah fifty-three.
 
-[02:12:47] Art Bell:  
+[02:12:46] Art Bell:  
 All right. What about the blue quarter, Mike?
 
-[02:12:49] Michael Heiser:  
+[02:12:48] Michael Heiser:  
 The blue quarter. Okay. Well, in that example, and this is on my website as well. Just look for the twenty-two letter notation on my website. You can go to this page that I'll be referencing. First of all, that letter sequence begins in Isaiah 53:5, and again, you can look at that on `BibleCodeDigest.com` if you want that code sequence. If I take Isaiah 53:5 and go to the end of Isaiah 53, there are sixty-three letter differences between that text and the Dead Sea Scrolls of that same passage. Now, Grant said before the break that it doesn't matter. Well, I would say if you dump sixty-three letters into that letter chain, you're only talking seven verses.
 
-[02:13:37] Grant Jeffrey:  
+[02:13:36] Grant Jeffrey:  
 The question is, why would it be there?
 
-[02:13:38] Michael Heiser:  
+[02:13:37] Michael Heiser:  
 It matters. I'll tell you why it would be there. Okay, why does the code, quote unquote, work? Generally, I would say the code works because it's not scientific. And here's what I mean. All right, here's an illustration. If you flip a coin a thousand times and record the sequence, you know heads, tails, whatever order they're in.
 
-[02:13:58] Art Bell:  
+[02:13:57] Art Bell:  
 Right.
 
-[02:13:59] Michael Heiser:  
+[02:13:58] Michael Heiser:  
 The odds that you would get the particular sequence that you do when you're done are, according to mathematicians, ten to the three hundredth power to one. But you and I both know that's no miracle. Why? Because all you did was flip a coin and write down the results. Now, here's what you need for a miracle: if you predict beforehand that the thousand coin flips would result in that particular sequence,
 
-[02:14:23] Art Bell:  
+[02:14:22] Art Bell:  
 Then you have a miracle.
 
-[02:14:24] Michael Heiser:  
+[02:14:23] Michael Heiser:  
 Then you've got a miracle. Now, what Bible code practitioners don't do is they don't tell us beforehand what they're going to get. They don't list the names beforehand that they're going to find. Not only that, but they don't decide on.
 
-[02:14:39] Art Bell:  
+[02:14:38] Art Bell:  
 But according to Grant, you would never know ahead of time. He made that case rather strongly that.
 
-[02:14:44] Michael Heiser:  
+[02:14:43] Michael Heiser:  
 But if you know the well, you in other words, I know who the disciples were.
 
-[02:14:47] Art Bell:  
+[02:14:46] Art Bell:  
 In 1920, we would not have known the names.
 
-[02:14:50] Michael Heiser:  
+[02:14:49] Michael Heiser:  
 Right, but I know who the disciples were. Okay, I know who the disciples were. Hey, I can list the disciples' names, and I can give I can postulate you know the scientific method-a hypothesis. Here's the twelve disciples. Here's, you know, twenty other people associated with the life of Christ. Here's the way their names were spelled, and you got to pick your language. Okay, Grant doesn't do this in his book. He doesn't pick Hebrew or Aramaic, and Aramaic was, of course, the language that was spoken during Jesus' day. He also doesn't pick Greek, that was the language of the New Testament. You got to pick a language, and let's say it's Hebrew. The other problem is he doesn't. The Bible code practitioners will use modern Hebrew vocabulary and count something as a hit, and then they'll turn around and use ancient Hebrew vocabulary for a hit. You got to specify what the names are, how they're spelled, what language, what stage of the language, and then eliminate the accidental hits that Grant talked about earlier-the really short ones. You know, try to get something, you know five letters or above, and then you know finally, and here's where I come in. Get establish the right text, the right data set. If you can do all of that beforehand, and then out on the other end, you get what you hypothesized. That is significant. Okay, what we have is we have people feeding the Hebrew letter sequence into a computer, and then the computer spits out according to whatever you know parameters you put in, and then they go looking. They don't tell you beforehand what they're going to find, and how it's spelled and what language.
 
-[02:16:20] Art Bell:  
+[02:16:19] Art Bell:  
 But Mike, even you, having said all that, looking at a sequence as relevant as the one that Grant read,
 
-[02:16:27] Michael Heiser:  
+[02:16:26] Michael Heiser:  
 Well, I would say it's not relevant because twenty two I'm going to dump 63 letters in there and throw the whole thing up on.
 
-[02:16:33] Art Bell:  
+[02:16:32] Art Bell:  
 Nevertheless, when you first saw it, it must have taken you aback a bit.
 
-[02:16:37] Michael Heiser:  
+[02:16:36] Michael Heiser:  
 Well, it takes me back because it's so awkward. I mean, the first word, gushing, is is the Hebrew shaqaq. If you look shaqaq up in a standard biblical Hebrew dictionary, Brown-Driver-Briggs, is the standard. And I looked. I did a computer search for this word. It's only used in six verses, and it never refers to cloud activity or rain. It always refers to terrestrial activity of animals, chariots. It means rushing. Okay, so I mean, if you're going to just say, well, I got a cloud here in the sentence, and I got a, I got clouds rejoicing. Okay, that's poetic. You know, boy, I need something for the first word here that that pertains to this parallelism here, while gushing, you know, that that that sort of, you know, it's the same activity as rushing. I think Bible code practitioners of this sort are guilty of forcing translations when they need one. But the real issue is the letter sequence. You know, it's so awkward. It doesn't conform to any of the rules of Hebrew parallelism. It would be chiastic, which means you know, there's a hinge point in the middle, but there's no Hebrew parallelism here either.
 
-[02:17:41] Art Bell:  
+[02:17:40] Art Bell:  
 I take it, I take it, Mike, that if you could find the same code meaning in two different languages, that would give you some pause.
 
-[02:17:53] Michael Heiser:  
+[02:17:52] Michael Heiser:  
 What do you mean by code meaning?
 
-[02:17:54] Art Bell:  
+[02:17:53] Art Bell:  
 Code meaning, in other words, if you could come up with a code as significant as the 22 words and find that in two different translations, would that give you pause?
 
-[02:18:08] Michael Heiser:  
+[02:18:07] Michael Heiser:  
 Well, if you could eliminate the two and three letter words from this, this is 22 letters.
 
-[02:18:13] Art Bell:  
+[02:18:12] Art Bell:  
 You came up with the same meanings in two different translations, two different languages.
 
-[02:18:17] Michael Heiser:  
+[02:18:16] Michael Heiser:  
 All the words in this sequence, and you can look at this if you go to my website. All of the words, there's seven words. All of them have at least two of the most common Hebrew letters in them, except for "az." That's only a two-letter. So there
 
-[02:18:32] Art Bell:  
+[02:18:31] Art Bell:  
 Is there is then the commonality.
 
-[02:18:34] Michael Heiser:  
+[02:18:33] Michael Heiser:  
 Right.
 
-[02:18:34] Grant Jeffrey:  
+[02:18:33] Grant Jeffrey:  
 Well, any common letters are common letters. You can't spell out anything without using the common letters.
 
-[02:18:40] Michael Heiser:  
+[02:18:39] Michael Heiser:  
 Right. But the point is, as you yourself pointed out at the beginning, you can expect at no odds greater than chance that you can get certain two and three and you even said four letter words meaningful you know letter combinations that that go into words you can expect that by chance.
 
-[02:18:59] Grant Jeffrey:  
+[02:18:58] Grant Jeffrey:  
 But not twenty two letters. Well, that that that is what is is astonishing.
 
-[02:19:04] Michael Heiser:  
+[02:19:03] Michael Heiser:  
 When you throw the sixty three letters in there, you are using a rabbinic text. If you want to say that the rabbis divinely produced this code, I mean I don't like.
 
-[02:19:13] Art Bell:  
+[02:19:12] Art Bell:  
 All right, gentlemen, I have a I have an important question. I think if we took the Webster's dictionary or one of my books or your book, Mike, The Bible Code Myth, that'd be a really good one to take. And we went searching. We went. We went a searching for meaningful phrases.
 
-[02:19:37] Michael Heiser:  
+[02:19:36] Michael Heiser:  
 You'd probably get the-
 
-[02:19:39] Art Bell:  
+[02:19:38] Art Bell:  
 Okay, the
 
-[02:19:41] Michael Heiser:  
+[02:19:40] Michael Heiser:  
 Sure. You'd get. You'd get. You know, other three and four letter. You know, words that were meaningful. But again.
 
-[02:19:47] Art Bell:  
+[02:19:46] Art Bell:  
 But would we find a phrase like Mike Heiser's eternal soul is in big trouble?
 
-[02:19:54] Michael Heiser:  
+[02:19:53] Michael Heiser:  
 No, especially if you dump, especially in the space of a third of a page or about seven verses long. If you dump sixty three more letters into it, then you wouldn't get it.
 
-[02:20:04] Art Bell:  
+[02:20:03] Art Bell:  
 But would we find meaningful phrases? Oh sure. Yes. Oh yes.
 
-[02:20:09] Michael Heiser:  
+[02:20:08] Michael Heiser:  
 Yeah, and in the back of my book, I have an appendix where mathematicians have done this. You know. Again, the and it does include phrases, and it does include letters. You know, this from a statistical point of view, again. And Randall Ingermanson's book is the book for this. If you're a techie, okay, if you're a number cruncher kind of person, he says, and he should know. He's the computational physicist that the hits that people are getting, okay, including this, because the letters in here are so small, and you get to divide them up. You know how you won all that stuff, but most of them are so small that that the hits are not beyond chance.
 
-[02:20:53] Art Bell:  
+[02:20:52] Art Bell:  
 Well, couldn't that be established by looking at another book or a series of books?
 
-[02:20:58] Michael Heiser:  
+[02:20:57] Michael Heiser:  
 Well, I would think so. I mean, somebody's going to have to
 
-[02:21:00] Art Bell:  
+[02:20:59] Art Bell:  
 Grant in support. All right, all right. Grant, in support of the Bible code, has that been tried?
 
-[02:21:06] Grant Jeffrey:  
+[02:21:05] Grant Jeffrey:  
 They have tried. They've tried it. Interesting. Who are they? Art. Well, people like Brendan McKay and that have tried it, and they have found that the best they found anywhere was seven words dealing with Hanukkah, and that was at least on what has been published that I have seen. No one has ever found any more than that, and that just doesn't compare. That compares like an apple to an orchard compared to what has been discovered.
 
-[02:21:35] Art Bell:  
+[02:21:34] Art Bell:  
 Mathematically, it would be an apple to an orchard, I guess.
 
-[02:21:38] Grant Jeffrey:  
+[02:21:37] Grant Jeffrey:  
 Like just for example, in Isaiah 52 and 53, that almost all scholars, certainly Christian scholars, admit is a prophecy of the Messiah. Here's what we find aside from that incredible long 22 letter one. You have Nazarene, Messiah, Shiloh, Passover, Galilee, Herod, Caesar, Caiaphas, Annas, the other high priest, three Marys, and there of course three Marys at the crucifixion. The word disciples, Peter, Matthew, John, Andrew, Philip, Thomas, James, Second James, Simon, Matthias. The phrase let him be crucified.
 
-[02:22:15] Art Bell:  
+[02:22:14] Art Bell:  
 How about Arthur or Harry or Mike or Grant?
 
-[02:22:20] Michael Heiser:  
+[02:22:19] Michael Heiser:  
 We didn't look for those.
 
-[02:22:22] Grant Jeffrey:  
+[02:22:21] Grant Jeffrey:  
 Well, we did look for some of them. We didn't find those. We you know we did do some random things searching. Most this was actually discovered not by computer. I verified it with computer, but most of that particular one, Isaiah fifty-three, was discovered by Yacov Rambsel just manually looking at the thing. He doesn't even use the computer.
 
-[02:22:42] Art Bell:  
+[02:22:41] Art Bell:  
 All right, gentlemen, listen. We're at the bottom of the hour here. We'll pick up when we get back. Mike Heiser and Grant Jeffrey are my guests, and we're talking about the Bible Code.
 
-[02:28:29] Ross Mitchell:  
+[02:28:28] Ross Mitchell:  
 East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
-[02:28:56] Art Bell:  
+[02:28:55] Art Bell:  
 I'd say it's pretty non-trivial debate, wouldn't you? Grant Jeffrey, one of the world's leading authorities on the Bible Code, and Mike Heiser, author of The Bible Code Myth, are on tap right now. We'll go to open lines at the top of the hour. It was a two-hour set debate, so that's coming up. Stay right where you are.
 
-[02:29:38] Art Bell:  
+[02:29:37] Art Bell:  
 Would you like to feel ten years younger in ten weeks? Now there's proof. The effects of aging can be slowed down and even reversed with HGH human growth hormone. For some time now, you've heard me talk about the incredible age reversing benefits of HGH. Well, according to thousands of articles, higher HGH levels can help you look and feel younger. That's why I take Ultimate HGH, a natural formula to help boost my body's own production of HGH. If your goal is to help improve energy, stamina, lose unwanted fat, diminish wrinkles, enhance memory, immune function, and vision, then Ultimate. Why let Mother Nature get the best of you? Call today and order Ultimate HGH. And when you order two bottles of Ultimate HGH, you get the third absolutely free. About $33 a month. Now that's a tremendous savings off the typical $100 a month for comparable products. Plus, with your order, you'll receive a free book on HGH, a $20 value, absolutely free. So, call my good friends at Great American Products and order Ultimate HGH today at 1-800-557-4627. That's 1-800-557-4627. 1-800-557-4627.
 
-[02:32:00] Art Bell:  
+[02:31:59] Art Bell:  
 Mike Heiser wrote. He's author of The Bible Code Myth, and you can get a copy of that book by calling 1-800-243-1438. That's 1-800-243-1438. Now, Grant Jeffrey has written seventeen books, and to be fair, I want to give Grant an opportunity to plug the book of his choice, or all seventeen, if you would like. What book, Grant, would you most like to have my listeners read?
 
-[02:32:28] Grant Jeffrey:  
+[02:32:27] Grant Jeffrey:  
 Well, I think The Signature of God, which deals with the Bible Code and other indications of the supernatural origin of the Bible, medical statements in the Bible, over a hundred that are literally thousands of years in advance of their time. But there are three chapters that deal with the Bible Code phenomenon. In fact, this was the first book in the English speaking world that I, as far as I know, to really discuss the Bible Code. About a year before Drosnin's book came out, and they can get it by going to the website `GrantJeffrey.com`, and they can see all the various books that I've done.
 
-[02:33:04] Art Bell:  
+[02:33:03] Art Bell:  
 All right. Do you have an eight hundred number for your books?
 
-[02:33:06] Grant Jeffrey:  
+[02:33:05] Grant Jeffrey:  
 Yes, 800-883-1812.
 
-[02:33:10] Art Bell:  
+[02:33:09] Art Bell:  
 883-1812. 800. That's 800-883-1812. And the title of the book you recommended again?
 
+[02:33:16] Grant Jeffrey:  
+The Signature of God.
+
+[02:33:17] Art Bell:  
+The Signature of God.
+
 [02:33:17] Grant Jeffrey:  
-The Signature of God.
-
-[02:33:18] Art Bell:  
-The Signature of God.
-
-[02:33:18] Grant Jeffrey:  
 And there's another one called The Mysterious Bible Codes. Solely on the Bible codes.
 
-[02:33:23] Art Bell:  
+[02:33:22] Art Bell:  
 Okay. Okay. You gentlemen have one segment left, so bring out your big guns and go wherever you want to go.
 
-[02:33:27] Grant Jeffrey:  
+[02:33:26] Grant Jeffrey:  
 Well, there's a real interesting factor that really puzzled me when I first began looking at this because I'm a skeptic and I wondered why in the world there would be a code in the Bible at all, and it struck me in my research that there actually is another code that is acknowledged by most Bible commentators, and it's found in Jeremiah chapter 51, verse 41, and also in Jeremiah 25, verse 26. And here's what it reads: How is Sheshach taken? And how is the praise of the whole earth surprised? How is Babylon become an astonishment among the nations? Well, the commentators realize and quote the fact that Sheshach is actually a cryptogram, a code where, if it was in English, A becomes Z, B becomes Y. You reverse the letters of the alphabet, and Sheshach actually translates into Babylon. And it appears that in the Book of Jeremiah, in two different places, there's actually this code. They called it. They use the word Atbash, and the Jewish Talmud talks about these kind of strange codes that exist. Even in the New Testament, you have something that's somewhat similar in that the mark of the beast is going to be 666, the number of his name. And so it is intriguing, and it at least sort of gives you a context. So the biblical phenomena might be that strange.
 
-[02:34:52] Art Bell:  
+[02:34:51] Art Bell:  
 Yeah. So in other words, you're saying the Bible code is not by itself that there are codes throughout, Mike.
 
-[02:35:01] Michael Heiser:  
+[02:35:00] Michael Heiser:  
 Well, I would reference your listeners to go up to the website and about the 41 encoded names and hits that Grant is talking about.
 
-[02:35:12] Art Bell:  
+[02:35:11] Art Bell:  
 Good for people with computers.
 
-[02:35:14] Michael Heiser:  
+[02:35:13] Michael Heiser:  
 Good for people with computers, but again, just so it's really there, so people know I'm not making it up. You can go visually look at it, or get the book. This is the kind of thing that's in the book. What Grant is describing is a whole lot different than ELS sequencing. Now you take the name of the list of names here, the 41. If you delete the ones that we would both consider accidental, the short ones, that you chop off 10, you're left with 31. Then you get to the problem of spelling of the names. And again, this is all cataloged up there. For instance, I think this might be a typo actually in Grant's book, but I do list here Herod. For some reason, he has the o vowel in the wrong place. But there's a problem with the spelling of Herod. There's a problem with the spelling of Caiaphas. Peter, he's using the Aramaic kefa. In Aramaic, that's actually spelled completely differently. Two letter differences. I go through every name, and once you weed out the spelling problems, you're left with 25. And then you get to what I call vocabulary problems, where, you know, sometimes it's biblical Hebrew vocabulary that's used for hit. Other times it's modern Hebrew, and I think you need to be consistent. There are words like for cross, halav, which does not even occur in the Hebrew Bible. It's a completely modern word. You delete those, and you're down to 20. And then you're left with a very short list, and you got half the list left. And if you look at all the words there, every one of those words except one has at least two of the most common letters in the Hebrew alphabet, so I think it's far less spectacular than you know what is being conveyed here. I think you know you have to be consistent. You got to be upfront. What are we looking for? What language are we using? What spelling are we using? All that kind of thing.
 
 I guess if I could have one last question of Grant, why is Grant not using the text that is closest to the time of inspiration, the Dead Sea Scroll text? Because if you use that text, all the work that's been done in codes just I think is just obliterated because of these dramatic, very dramatic letter differences. And I haven't even gotten to the notes that the scribes left themselves.
 
-[02:37:29] Art Bell:  
+[02:37:28] Art Bell:  
 All right, good question. Would you agree it is the closest text to the time? The closest event, the closest
 
-[02:37:39] Grant Jeffrey:  
+[02:37:38] Grant Jeffrey:  
 In time, yes. But certainly, many Bible scholars would not agree that the Dead Sea Scroll text is always to be to preferred to any other text. The Orthodox Jews, and in fact Jews throughout the world who use the Jewish scriptures, they use the Masoretic text that is used by virtually all the Bible code researchers, without exception. And most of them would find, I think they would find kind of a puzzling argument that Michael uses because they believe that the text they use in their Bibles is the inspired word of God, and this was certainly until 1947. In the discovery of the Dead Sea Scrolls, I think virtually all Christian scholars would have said that the text that you know was used by the King James and subsequent, you know, they felt that was inspired word of God.
 
-[02:38:30] Art Bell:  
+[02:38:29] Art Bell:  
 How many of those? How many of those scholars would say that now?
 
-[02:38:34] Grant Jeffrey:  
+[02:38:33] Grant Jeffrey:  
 Well, I think that most would still say that the text we have is the inspired. And as Michael said, most of the differences are spelling differences. But because there are variants among the Dead Sea Scrolls themselves to the same passage, to take the kind of position as almost implied, but I don't think Michael would say this: that the particular Dead Sea Scroll variants or manuscripts-they're-they're the absolute perfect.
 
-[02:39:05] Michael Heiser:  
+[02:39:04] Michael Heiser:  
 No,
 
-[02:39:05] Grant Jeffrey:  
+[02:39:04] Grant Jeffrey:  
 I don't think he would say that.
 
-[02:39:07] Michael Heiser:  
+[02:39:06] Michael Heiser:  
 Here's what I would say. Here's what I would say. If the code is put into the text by God, and God had the prophet write, okay, the Dead Sea Scroll material is the way the prophets wrote. This is an archaeological fact. It is a scientific fact. You can these manuscripts are real. You can go to museums. They won't let you touch them, but you can see them. This is the material that most closely resembles what the prophets produced.
 
-[02:39:40] Art Bell:  
+[02:39:39] Art Bell:  
 Yeah, that's a good question.
 
-[02:39:41] Michael Heiser:  
+[02:39:40] Michael Heiser:  
 Okay, and if it's given by God, why are we saying the rabbis better spellers.
 
-[02:39:46] Art Bell:  
+[02:39:45] Art Bell:  
 All right, may I ask a question, please? If we're debating here about the fact that the Dead Sea Scrolls should have been used, what happens when you use them?
 
-[02:39:55] Michael Heiser:  
+[02:39:54] Michael Heiser:  
 Well, nobody's done that.
 
-[02:39:56] Grant Jeffrey:  
+[02:39:55] Grant Jeffrey:  
 That's right. You know, by knowledge, none of the Israeli researchers have done it. They're certainly aware of it. They're in Jerusalem.
 
-[02:40:03] Art Bell:  
+[02:40:02] Art Bell:  
 Wouldn't that help settle your argument?
 
-[02:40:05] Grant Jeffrey:  
+[02:40:04] Grant Jeffrey:  
 I think it would be interesting to have it done.
 
-[02:40:08] Michael Heiser:  
+[02:40:07] Michael Heiser:  
 Yeah, if there was a scientific let me just be clear here. I'm not opposed inherently. You know, I try not to put the words God and can't in too many sentences. All right, juxtapose. I'm not opposed inherently to the idea that God could have done something like this, like Grant is describing. Okay, but the Dead Sea Scrolls are just one aspect. I mean, the scribes themselves. Let me use the example. One of the examples in the book. There are 33 letters in the Torah. This is just in the first five books. But the scribes themselves, who produced the Masoretic text, who took out the consonants I'm arguing about, and they put dots over the letters. Okay, those dots signified that that letter was suspect and should be erased. Okay, there's another place where there's there are thousands. You know, some scholars say you know 1,800. Others say a little bit lower, of letters that are confused because they look similar. The scribes noted this. They're aware of it. They're constantly aware of it. They produce notes. They produced reams of material telling this. The people who do Bible code research don't incorporate any of this? I mean, nothing, nada. Okay, they just use the modern Masoretic text, which was developed during the Middle Ages, a thousand or more years removed from the event of inspiration. And my argument is, if the code is from God, you use the text that the prophets produced.
 
-[02:41:31] Grant Jeffrey:  
+[02:41:30] Grant Jeffrey:  
 I do believe that there are Bible code researchers that use the BHS. And what is interesting-
 
-[02:41:38] Michael Heiser:  
+[02:41:37] Michael Heiser:  
 That's a modern text built on the medieval work of the Masoretes.
 
-[02:41:41] Grant Jeffrey:  
+[02:41:40] Grant Jeffrey:  
 But it's a variant from the Masoretic text used by the Jews and their Bible. And what is interesting is that they find that there are codes, but there are less codes per section. Where, let's say, they find twelve codes about Hitler and the Holocaust in the Masoretic text, they find maybe eight in the BHS. We talked a lot about Isaiah 53, but just so our listeners get an example of some other types of codes that are fascinating. One of the most interesting ones, statistically, and by the way, anyone's interested on the internet, go to Bible Code Critic and take a look at the Holocaust codes in Deuteronomy chapter eight to twelve. I talked about them in my book, and here's what they found initially. They found the name Hitler every 22 letters, Auschwitz, Belsen, another death camp, Berlin, King of the Nazis, Levi, an evil house rose up, Eichmann, and a people crying murder and slaughter. And there's a whole lot more. They found that that particular internet site goes into it, and also a statistical analysis. I think you'd find it fascinating.
 
-[02:42:54] Michael Heiser:  
+[02:42:53] Michael Heiser:  
 And I would say the same criticism applies. You take those passages, look at the Septuagint, look at the Dead Sea Scrolls, and look at the scribal notations there. Put you know work on the text. Put the letters.
 
-[02:43:05] Grant Jeffrey:  
+[02:43:04] Grant Jeffrey:  
 Much less variance, though, in your Isaiah passage.
 
-[02:43:08] Michael Heiser:  
+[02:43:07] Michael Heiser:  
 Well, you haven't you haven't looked. I mean, you were guessing, and you know to be fair, you know, I didn't get this anywhere. I just did this and you know in preparation for the show. So I'm not saying it's out there anywhere to find. But since the spelling practices are the same, the material comes from Qumran. No, they're going to spell consistently. I mean, that we've had 50 years to study the Dead Sea Scrolls, and Malachi Martin's dissertation was on scribal practices. Art. This is a known fact. This is how they spelled. Okay, they're a word. You know, this is how they did it. You know, British English to our English. It's the same kind of phenomena going on. It's everywhere in the Hebrew Bible. No matter where it is, I don't care if it's in Deuteronomy or Isaiah 53. This is how they did it. And I still don't think I've received a satisfactory answer from Grant. That if the code is divine, why are we preferring a medieval text, medieval spelling, as opposed to what the prophets actually produced?
 
-[02:44:06] Grant Jeffrey:  
+[02:44:05] Grant Jeffrey:  
 Well, the fact of the matter is, the research that has been done is on the Masoretic text, and it has found codes that, according to some of the mathematicians, ones, like the twenty-two letter one, are of such improbability that it's billions to one against it happening by chance. And so, the question and I there's lots of questions about Bible codes. I don't think anyone's got all the answers at all. But the question is, if the Masoretic text is faulty because of spelling changes, in terms of why would such statistically impossible almost codes be found?
 
-[02:44:45] Art Bell:  
+[02:44:44] Art Bell:  
 May I interject?
 
-[02:44:46] Grant Jeffrey:  
+[02:44:45] Grant Jeffrey:  
 Maybe they're involved. Maybe they're in the Dead Sea Scrolls.
 
-[02:44:48] Art Bell:  
+[02:44:47] Art Bell:  
 May I interject? If God is the infallible that we believe Him to be, then would He not know ahead of time what languages we would use, what changes we would make, and where exactly we would be in the year 2001.
 
-[02:45:08] Michael Heiser:  
+[02:45:07] Michael Heiser:  
 Obviously, in terms of his intellectual capabilities, of course.
 
-[02:45:12] Art Bell:  
+[02:45:11] Art Bell:  
 Well, in terms of how we would have changed things, or how the inspired word would have been changed for little words, letters here or there. Oh, God would know all this, and the code would be intact. If God,
 
-[02:45:25] Michael Heiser:  
+[02:45:24] Michael Heiser:  
 I would say the answer to your question is is of course God knows. The problem is is that we are not omniscient. How do we know which manuscript to use? How do we know whether we should use a mixture of Dead Sea Scroll material with later material? How do how should we know if we should use the Septuagint?
 
-[02:45:43] Art Bell:  
+[02:45:42] Art Bell:  
 Now, my argument was that he would know what he
 
-[02:45:46] Michael Heiser:  
+[02:45:45] Michael Heiser:  
 Would know. He would know.
 
-[02:45:48] Art Bell:  
+[02:45:47] Art Bell:  
 Yes.
 
-[02:45:49] Michael Heiser:  
+[02:45:48] Michael Heiser:  
 But why hasn't he given us the list? Okay, here are the list of manuscripts that accurately produce the letter chain.
 
-[02:45:55] Art Bell:  
+[02:45:54] Art Bell:  
 Right.
 
-[02:45:55] Michael Heiser:  
+[02:45:54] Michael Heiser:  
 Why hasn't he told us? The problem is we're not omniscient, you know, to establish a secure letter sequence for the sake of a code, it requires omniscience to be sure that what you're looking at is the right data set.
 
-[02:46:10] Grant Jeffrey:  
+[02:46:09] Grant Jeffrey:  
 Well, the Bible does, you know, have phrases such as that not one jot or tittle is a word of the law.
 
-[02:46:15] Michael Heiser:  
+[02:46:14] Michael Heiser:  
 That doesn't pertain to a code, Grant, and you know that.
 
-[02:46:18] Grant Jeffrey:  
+[02:46:17] Grant Jeffrey:  
 I'm not talking about code. I'm just saying that God has affirmed in numerous ways that all Scripture is inspired, given by inspiration, that there are verses which strongly imply God's preservation, not only inspiration but preservation.
 
-[02:46:31] Michael Heiser:  
+[02:46:30] Michael Heiser:  
 Then why do we have manuscript differences?
 
-[02:46:34] Grant Jeffrey:  
+[02:46:33] Grant Jeffrey:  
 Well, obviously you get spelling differences.
 
-[02:46:36] Michael Heiser:  
+[02:46:35] Michael Heiser:  
 Okay, spelling differences.
 
-[02:46:39] Grant Jeffrey:  
+[02:46:38] Grant Jeffrey:  
 But I believe God.
 
-[02:46:39] Michael Heiser:  
+[02:46:38] Michael Heiser:  
 What about actual manuscript differences? For instance, the Book of Jeremiah is probably the most dramatic example. The Septuagint of the Book of Jeremiah is one seventh shorter than the Masoretic text. Right. Now, how do we know whether the Masoretic text is too long or the Septuagint is too short? The answer is we don't. And if you're talking about Jeremiah, which is 52 chapters long, one seventh of that book-that is hundreds of verses and thousands, if not tens of thousands, of letters difference.
 
-[02:47:08] Grant Jeffrey:  
+[02:47:07] Grant Jeffrey:  
 But that only.
 
-[02:47:08] Michael Heiser:  
+[02:47:07] Michael Heiser:  
 How do we know that?
 
-[02:47:09] Grant Jeffrey:  
+[02:47:08] Grant Jeffrey:  
 That only affects Bible codes, which are within that area or depend on.
 
-[02:47:14] Michael Heiser:  
+[02:47:13] Michael Heiser:  
 No,
 
-[02:47:14] Grant Jeffrey:  
+[02:47:13] Grant Jeffrey:  
 It would be over that area.
 
-[02:47:15] Michael Heiser:  
+[02:47:14] Michael Heiser:  
 It would affect meaning if it's one seventh difference. Now I picked the most dramatic example, and quite frankly, nobody knows what to do with that problem, because we don't-we're not omniscient. We don't know whether the Septuagint reflects the accurate text or the Masoretic text does. I mean, it's a in that place it's a conundrum, you know, because there's such a wide, you know, difference there. Most of the time, it's just a word or two. You know, so so who cares? You know, it there are differences like this that that are real, and this is what textual critics do, and Bible-believing textual critics wrestle with these problems and try to come up with the best solution, you know, that is faithful to a doctrine of preservation.
 
-[02:47:56] Grant Jeffrey:  
+[02:47:55] Grant Jeffrey:  
 How does the Dead Sea Scroll?
 
-[02:47:57] Michael Heiser:  
+[02:47:56] Michael Heiser:  
 That's the most difficult example.
 
-[02:47:59] Grant Jeffrey:  
+[02:47:58] Grant Jeffrey:  
 How does the Dead Sea Scroll Jeremiah manuscript compare with the Septuagint?
 
-[02:48:04] Michael Heiser:  
+[02:48:03] Michael Heiser:  
 Most of the time, this is a generalization. Now, most of the time, the Dead Sea Scroll material agrees with the Septuagint. Okay, you know, obviously, I just said most of the time. For instance, in Isaiah 53, though, I think the Masoretic text, where it disagrees with the Septuagint, I would, you know, go with the Masoretic readings on on just text critical study principles. But this is a generalization. Most of the time, the Septuagint will side with the Dead Sea Scroll material, and there are places in Samuel that were complete gibberish, you know, in the Masoretic text, and people had to guess, you know, what the meanings were, and then when the Dead Sea Scrolls were found, they validated the Septuagint readings, and new and translators were able to, you know, put that in and produce better translations. And you know, I kidded a while ago about there being too many English translations. Actually, this is a worthwhile work because people are just struggling with this, and Bible believers are really trying to make the best effort possible to produce the most accurate text in terms of meaning that they possibly can. And these guys are committed. Some of them devote their whole lives to this.
 
-[02:49:14] Art Bell:  
+[02:49:13] Art Bell:  
 Gentlemen, I have a question, and that is as follows: You said that the Bible originates from the inspired word of God received by perhaps several many, right? Forty some guy. Yeah, forty. All right. Yeah. I you know I get letters in the mail all the time, and email that purports to be the inspired word of God. Laugh as you will.
 
-[02:49:37] Michael Heiser:  
+[02:49:36] Michael Heiser:  
 None of them have my name on it, Artie.
 
-[02:49:39] Art Bell:  
+[02:49:38] Art Bell:  
 Indeed, but why? Why shouldn't we wonder about the original inspiration? Why? Why should we even have faith that it's other than something that's very, very old and has been passed down. How do we know it's inspired by anything?
 
-[02:49:53] Grant Jeffrey:  
+[02:49:52] Grant Jeffrey:  
 Well, there's a number of answers to that. One of the ones that I would give, and gave in my book, Signature of God, is that if God, as a supernatural being, was the inspire and ultimate author of the Bible, you would expect that it would bear His signatures. There would be something about it that couldn't have been produced by normal human beings, right? And what I argue in the book is that there are a number of things. For example, there are hundreds of detailed prophecies made in the Bible that have come true centuries after they were made with absolute precision.
 
-[02:50:28] Art Bell:  
+[02:50:27] Art Bell:  
 Mike, I take it you would agree with that.
 
-[02:50:30] Michael Heiser:  
+[02:50:29] Michael Heiser:  
 Yeah.
 
-[02:50:30] Art Bell:  
+[02:50:29] Art Bell:  
 Then we are going to end, then gentlemen, on a note of agreement. I want to thank you both for being here tonight.
 
-[02:50:38] Michael Heiser:  
+[02:50:37] Michael Heiser:  
 Thank you.
 
-[02:50:39] Art Bell:  
+[02:50:38] Art Bell:  
 Thank you, Grant, too. Thank you, Mike.
 
-[02:50:41] Grant Jeffrey:  
+[02:50:40] Grant Jeffrey:  
 Enjoyed it.
 
-[02:50:41] Art Bell:  
+[02:50:40] Art Bell:  
 Okay, we'll have you both back, actually, individually. I'm Art Bell. This is Coast to Coast AM.
 
-[02:53:37] Jim Chenevey:  
+[02:53:36] Jim Chenevey:  
 CBS News. I'm Jim Chenevey. A U.S. brokered ceasefire agreement is gaining momentum in the Middle East. CBS News correspondent Robert Berger reports live from Jerusalem.
 
-[02:53:45] Robert Berger:  
+[02:53:44] Robert Berger:  
 Both Israel and the Palestinians have signed on to the ceasefire, and security chiefs will meet with a CIA official today to work out a timetable for implementation. Israeli officials say the U.S. plan calls for six weeks of calm followed by confidence-building measures such as Israel lifting its blockade of the West Bank and Gaza Strip. The Palestinians are supposed to arrest Islamic militants and prevent terrorist attacks. Live in Jerusalem, I'm Robert Berger, CBS News.
 
-[02:54:15] Jim Chenevey:  
+[02:54:14] Jim Chenevey:  
 Federal prosecutors are expected to file charges in a terror bombing five years ago that left 19 American GIs dead in Saudi Arabia. CBS News correspondent Jim Stewart has learned 13 men, most of them Saudi citizens, will be indicted in connection with the Khobar Towers attack. But Stewart says there's frustration within the FBI over the names left off the list.
 
-[02:54:36] Jim Stewart:  
+[02:54:35] Jim Stewart:  
 Already, finger pointing is going on. Accusations are being made here that there's been a that the Iranians are getting a free ride. You put all that against the background of the United States desperately wanting to improve its relations with this very very powerful and oil rich country, and law enforcement agents would have you believe that in this case justice has come up a little short.
 
-[02:55:01] Jim Chenevey:  
+[02:55:00] Jim Chenevey:  
 President Bush due to arrive in Brussels within the hour, the second stop on his six day European tour. He's to meet with NATO leaders today. Correspondent Mark Knoller.
 
-[02:55:09] Mark Knoller:  
+[02:55:08] Mark Knoller:  
 In arguing for the idea of a missile defense shield, Mr. Bush intends to tell the other leaders of NATO that the alliance must abandon what he describes as a Cold War mentality. He says a missile shield is needed not to defend against Russia, but against the 21st century threat posed by nuclear missiles in the hands of rogue nations and terrorist groups.
 
-[02:55:29] Jim Chenevey:  
+[02:55:28] Jim Chenevey:  
 The EPA has refused to ease clean air rules for California to help keep the price of gasoline down. That means refiners will have to begin using ethanol as an oxygenate to help lower vehicle emissions. Governor Gray Davis says it could add another fifty cents to the price of gas per gallon. CBS News has learned that the Federal Energy Regulatory Commission is ready to consider at least some level of price controls for wholesale electricity. Congresswoman Maxine Waters.
 
-[02:55:54] Maxine Waters:  
+[02:55:53] Maxine Waters:  
 Prices are outrageous, and I believe that even with what we're doing, blackouts are predicted. So we need to find a way to buy energy at a reasonable cost and stop the bleeding.
 
-[02:56:09] Jim Chenevey:  
+[02:56:08] Jim Chenevey:  
 A drugstore chain has been ordered by a Seattle federal judge to include contraceptives for women in its employee health insurance plan, pharmacist Jennifer Erickson charged that the company covers all drugs and devices used by men, including Viagra. Bartell CFO Jean Bartell.
 
-[02:56:24] Jean Bartell:  
+[02:56:23] Jean Bartell:  
 I can only speak for our plan, and I believe it has been an excellent, non-discriminatory plan.
 
-[02:56:31] Jim Chenevey:  
+[02:56:30] Jim Chenevey:  
 The case marks the first federal challenge to employers who don't cover birth control. This is CBS News.
 
-[02:57:38] Jim Chenevey:  
+[02:57:37] Jim Chenevey:  
 A pair of federal lawsuits have been filed in California charging that state and the American Dental Association with engaging in unfair business practices by not disclosing that common silver fillings can contain 50% mercury. Attorney Shawn Khorrami.
 
-[02:57:51] Shawn Khorrami:  
+[02:57:50] Shawn Khorrami:  
 The ADA has essentially, over a very significant period of time, undertaken an active role in concealing the fact that mercury is in dental amalgam in very significant amounts.
 
-[02:58:03] Jim Chenevey:  
+[02:58:02] Jim Chenevey:  
 Lori Reed of the California Dental Association.
 
-[02:58:05] Lori Reed:  
+[02:58:04] Lori Reed:  
 There's been many, many scientific research studies done, and that has not been proven that to use it in this, you know, form is detrimental in any way.
 
-[02:58:16] Jim Chenevey:  
+[02:58:15] Jim Chenevey:  
 New census figures suggest the number of U.S. households with same-sex partners is skyrocketing. Data from just two states are in: Delaware and Vermont. But Delaware showed a 900% increase. Vermont, a more than 500% jump. Jim Chenevey, CBS News.
 
-[03:00:37] Ross Mitchell (recording):  
+[03:00:36] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903.
 
-[03:00:51] Art Bell:  
+[03:00:50] Art Bell:  
 Good morning. How are you? Ready to move the earth? I'll roll over that again. This is such an incredible proposal. It deserves our attention, doesn't it? Yes, they are. And eventually, I guess we'll be joining them, huh? Stay right there. Open lines are directly ahead.
 
-[03:02:25] Art Bell:  
+[03:02:24] Art Bell:  
 Well, if you were in a very dark place, and I guess we could describe all kinds of very dark places, couldn't we? What would you want to have, assuming a rolling blackout came rolling over you? And it was nighttime, and there was no light, and you could not see. What would you want to have with you? A regular flashlight or the CC trek light? Hey, no brainer. CC trek light. How come? Well, a regular flashlight has a bulb, right? Drop it once, probably gone, broken, no light. It has batteries, correct? Thirty, forty-five minutes at tops if they're brand new, and it's gone. But if you have a CC trek light and the lights go out, what do you have? Well, how about one to two years of normal use on one set of batteries? I didn't say thirty minutes or forty-five. I said one to two years of normal use on one set of batteries, same batteries as in a regular flashlight, right? How about unbreakable bulbs? Drop the CC trek light, still works. Matter of fact, the LED array producing the light will probably outlive you. Waterproof? Huh? You can put it down underwater and turn it on. Shockproof? Twist on, twist off. You know, just really a gigantic advance in light. Think about it. Which would you rather have? No brainer, huh? CC trek lights, ninety five cents each if you buy four. They give you the fifth one free of charge. They're $29.95 each, but you get that fifth one free when you buy four. So the gift of light is good. Call the C. Crane Company. They've got it. 1-800-522-8863. In the morning you can call them at 6:30 a.m. Pacific time, 9:30 in the East. Adjust for points in between. People in Guam, I don't know what you do. 1-800-522-8863, or visit them on the web at `ccrane.com`. That's `ccrane.com`. They really are a gigantic advance.
 
 Okay, we're about to go to open lines, but before we do, I want to mention a couple of things that I mentioned at the top of the show. One is we have a new UFO photograph, not just, in fact, more than a photograph. What we have is a JPEG taken, I believe, from an MPEG, and we've got both on the site. It's a still photograph of awfully. It's just awfully good. And then when you click on the picture, you'll get to see the MPEG, which has some moving video of the same item, sent by Norm, Clacoda, who we're trying to get hold of to talk to. And when we do, we will. So we've got that up there right now. We've also got some of the most incredible photographs of some of the flooding. In Texas, we've got a Texas mall, and I'm telling you, you're not going to believe these photographs. If you want to know how serious the flooding was in Houston, this will make you sick. It'll absolutely make you sick. It was a storm that nobody saw coming, except when it got there. It was a storm that overstayed its welcome. Unbelievably, I mean, it was such a surprise that the national media-there, there is a good way to frame it. The national media, you may have noticed, didn't even begin to cover it until they began to understand the magnitude of the damage being done. It was, to say the least, an odd, suspicious storm. It formed as they forecast it, or they forecast it as it formed, depending on how you want to look at it. And then it did something that storms rarely ever do, because there's almost always some kind of weather to push a storm one way or the other. This one just hung in, went away, came back, decimated. Part of our scary weather. Speaking of scary, in Romeo and Juliet, I want to read this to you. I did it earlier, but I just I would love to get some comments on it. It just strikes me as one of these perhaps not great ideas. NASA aims to move Earth. Now, that's the play on word. NASA aims. NASA aims to move Earth. Scientist answer to global warming: nudge the planet farther from the sun. This is the science editor of the Observer, Robin McKie, M-C-K-I-E, who wrote this. And here it is: Scientists have found an unusual way to prevent our planet from overheating. Move it to a cooler spot. All you have to do is hurl a few comets at Earth, and its orbit will be altered. Now that doesn't mean they're going to hit Earth. Our world will then be sent spinning. They say into a safer, colder part of the solar system. In other words, you move. This startling idea of improving our interplanetary neighborhood is the brainchild of a group of NASA engineers and American astronomers who say their plan could add another six billion years to the useful lifetime of our planet, effectively doubling its working life. "The technology is not all that far-fetched," said Dr. Greg Laughlin of the NASA Ames Research Center in California. It involves the same techniques that people now suggest could be used to deflect asteroids or comets heading toward Earth. We don't need raw power to move Earth; we just require delicacy of planning and maneuvering. We wouldn't want to make a mistake here. That's my quote. The plan put forward by Dr. Laughlin and his colleagues, Don Korjunki and Fred Adams, involved carefully directing a comet or an asteroid so that it sweeps close to our planet and transfers some of its gravitational energy to Earth. Earth's orbital speed would increase as a result, and we would move to a higher orbit away from the sun. Laughlin said, "Engineers would then direct their comet so that it passed close to Jupiter or Saturn, where the reverse process would occur. It would pick up energy from one of these giant planets. Later, its orbit would bring it back to Earth, and in the process, would be repeated. So, there you have it. And I wonder what you think of that plan. I don't. I was kind of shocked. I don't think a whole lot of it.
@@ -1509,1418 +1509,1418 @@ James Randi, the Amazing Randi, has basically, in response apparently to our inv
 
 So there you have it. Oh, by the way, Germany is-you know-Germany was said to be the smart one. Germany was going for nuclear power. Remember that? Well, guess what? Germany has now decided they are going to dump nuclear power in favor of. Are you ready? Wind power. Berlin, June 11th. The German government has unveiled plans for massive development of offshore wind power to help the country reconcile its climate protection goals with its nuclear phase-out policy. A deal between the German government and German utilities to shut down the country's 19 nuclear power plants has been in the works for years. Finally sealed today, as Chancellor Schroeder and executives of four power companies signed an agreement in Berlin. So, Germany, so dedicated to nuclear power, is going to get rid of all its nuclear power plants, and they're going to go to what some people in this country are terming the useless wind. Wind power, they say, is useless. It can't do anything. Well, in this case, it's going to power a country, Germany. So I'd toss that out for your consideration. West of the Rockies, you are on the air. Good morning.
 
-[03:16:51] Caller 1 (Albert):  
+[03:16:50] Caller 1 (Albert):  
 Hello.
 
-[03:16:51] Art Bell:  
+[03:16:50] Art Bell:  
 All right. Turn your radio off, please.
 
-[03:16:53] Caller 1 (Albert):  
+[03:16:52] Caller 1 (Albert):  
 It's off.
 
-[03:16:54] Art Bell:  
+[03:16:53] Art Bell:  
 Okay. Good. You're on.
 
-[03:16:55] Caller 1 (Albert):  
+[03:16:54] Caller 1 (Albert):  
 Hi, this is Albert in San Diego.
 
-[03:16:57] Art Bell:  
+[03:16:56] Art Bell:  
 Yes, Albert.
 
-[03:16:58] Caller 1 (Albert):  
+[03:16:57] Caller 1 (Albert):  
 Yeah. I just wanted to say in regards to Grant and Mike. Yes. The thing is about Grant is that he didn't state that the Bible code theory is not a universally accepted doctrine in Christianity. You know, the Catholics don't accept it. The Eastern Orthodox and mainline Protestants.
 
-[03:17:18] Art Bell:  
+[03:17:17] Art Bell:  
 Well, I think that went without saying.
 
-[03:17:20] Caller 1 (Albert):  
+[03:17:19] Caller 1 (Albert):  
 Yeah, it's basically a new theory, and I we just we disagree with him on this. You have to excuse me; I'm a little nervous because you totally caught me off guard. I'm totally not prepared for this.
 
-[03:17:32] Art Bell:  
+[03:17:31] Art Bell:  
 Well, when you call, you should be prepared.
 
-[03:17:34] Caller 1 (Albert):  
+[03:17:33] Caller 1 (Albert):  
 I'm prepared, but I mean,
 
-[03:17:36] Art Bell:  
+[03:17:35] Art Bell:  
 I mean, you know, you might get on the air, right?
 
-[03:17:38] Caller 1 (Albert):  
+[03:17:37] Caller 1 (Albert):  
 Right. That's why. Anyway, yeah. Anyway, it's not universally accepted, and a lot of Christian scholars and slash philosophers are against it, like Dr. Norman Geisler and Dr.
 
-[03:17:49] Art Bell:  
+[03:17:48] Art Bell:  
 I know, sir. Right. Thank you. I have no argument with that. I think both of my guests had no argument with that at all. It is not. We all know it's not universally accepted, and that was merely a debate over the Bible Code itself, which, again, I think everybody would acknowledge is not universally accepted, not by a long shot. So, sure, first time caller, line, you're on the air.
 
-[03:18:15] Caller 2 (Dennis):  
+[03:18:14] Caller 2 (Dennis):  
 Hi, hi, Art. This is Dennis in Louisville, Kentucky. Hi, I sent you some emails to have you get Grant on a couple of weeks back when you were calling out for somebody who's a Bible Code expert.
 
-[03:18:26] Art Bell:  
+[03:18:25] Art Bell:  
 Right. Well, there he was.
 
-[03:18:28] Caller 2 (Dennis):  
+[03:18:27] Caller 2 (Dennis):  
 Yeah, I was glad to see him. I missed the first ten minutes. I couldn't believe it.
 
-[03:18:32] Art Bell:  
+[03:18:31] Art Bell:  
 Well, it happens.
 
-[03:18:33] Caller 2 (Dennis):  
+[03:18:32] Caller 2 (Dennis):  
 But yeah, but anyway, it was great, and I really would enjoy hearing Grant, you know, do a whole show.
 
-[03:18:40] Art Bell:  
+[03:18:39] Art Bell:  
 Well, then you heard me tell them that I would bring them on individually.
 
-[03:18:44] Caller 2 (Dennis):  
+[03:18:43] Caller 2 (Dennis):  
 Yeah, I heard that, and you know there was one thing that they were talking about. They kept on going back to the Dead Sea Scrolls.
 
-[03:18:51] Art Bell:  
+[03:18:50] Art Bell:  
 Yes, and
 
-[03:18:52] Caller 2 (Dennis):  
+[03:18:51] Caller 2 (Dennis):  
 I think Mike was sort of assuming that since that's the oldest text known, that that would be more original.
 
-[03:19:02] Art Bell:  
+[03:19:01] Art Bell:  
 Yes.
 
-[03:19:03] Caller 2 (Dennis):  
+[03:19:02] Caller 2 (Dennis):  
 Yeah, but actually, just because that's the oldest text that we know about, surely there were other texts that have been lost.
 
-[03:19:14] Art Bell:  
+[03:19:13] Art Bell:  
 Yes, but isn't it reasonable? Wouldn't a reasonable person say probably the most accurate would be the oldest? I mean that's a fairly reasonable assumption.
 
-[03:19:24] Caller 2 (Dennis):  
+[03:19:23] Caller 2 (Dennis):  
 Well, well, yeah, but see that the Dead Sea Scroll is not necessarily the oldest text. There were other texts that have been lost, and that the Masoretic well.
 
-[03:19:35] Art Bell:  
+[03:19:34] Art Bell:  
 So then we can't talk about those; they're lost.
 
-[03:19:38] Caller 2 (Dennis):  
+[03:19:37] Caller 2 (Dennis):  
 Right, they've been copied and copied and copied. And what I'm saying is that's a wrong assumption to assume that the Dead Sea Scrolls is more accurate.
 
-[03:19:47] Art Bell:  
+[03:19:46] Art Bell:  
 What bothers me is that the whole Bible itself, if I heard correctly, was constructed by the divine inspiration of humans, about forty of them at least. Right. True. And the only difference, what is the difference between now and then? I mean, as I told them, gee, I've got people sending me the divine word of God all the time. So you know, I don't mean to be flippant here, but why couldn't there have been thirty or forty people then, as now, who claimed to have the divine word of God? How do we know it's divine?
 
-[03:20:26] Caller 2 (Dennis):  
+[03:20:25] Caller 2 (Dennis):  
 I tell you, Art, it's tough. Right. The only way I know is from the experience I've had of having a spiritual experience with God, through actually being born again.
 
-[03:20:39] Art Bell:  
+[03:20:38] Art Bell:  
 Okay. Okay. Well, born again. I have no no comeback for that, and nor would I attempt to assault your faith in any way whatsoever. And you believe what you believe. It's just that when I heard that, I went, You should see some of the letters I Now, I'm sure that you have had an experience that is beyond question for you and supports your faith. I have never had that, and when I hear that, when I hear that it was the divine word of God that came to these people that actually accounted for the origin of the Bible in the first place. Well, I'm just telling you what I get in the mail, and what is the difference? Time, 2,450 years, something like that. East of the Rockies, you're on the air. Hello.
 
-[03:21:44] Caller 3:  
+[03:21:43] Caller 3:  
 Hi, Art. Hello. Hey, I was.
 
-[03:21:48] Art Bell:  
+[03:21:47] Art Bell:  
 Where are you?
 
-[03:21:48] Caller 3:  
+[03:21:47] Caller 3:  
 I'm in Fort. Ah.
 
-[03:21:52] Art Bell:  
+[03:21:51] Art Bell:  
 Fort, Fort, Fort, Fort. What?
 
-[03:21:57] Caller 3:  
+[03:21:56] Caller 3:  
 Oh crap.
 
-[03:21:59] Art Bell:  
+[03:21:58] Art Bell:  
 Come on, Fort. You know the town. I know where you live. Fort Walton Beach. Very good.
 
-[03:22:02] Caller 3:  
+[03:22:01] Caller 3:  
 Hi, is it Art if I talk about a different subject?
 
-[03:22:08] Art Bell:  
+[03:22:07] Art Bell:  
 Of course.
 
-[03:22:09] Caller 3:  
+[03:22:08] Caller 3:  
 Cool. I was wondering if you heard anything on the fungus from the Mir space station.
 
-[03:22:15] Art Bell:  
+[03:22:14] Art Bell:  
 Oh. You mean you didn't hear about the islands?
 
-[03:22:19] Caller 3:  
+[03:22:18] Caller 3:  
 Ah no, we've been moving around.
 
-[03:22:20] Art Bell:  
+[03:22:19] Art Bell:  
 You didn't hear about the 700 people? Eh. You haven't heard about the 700 people?
 
-[03:22:28] Caller 3:  
+[03:22:27] Caller 3:  
 No.
 
-[03:22:29] Art Bell:  
+[03:22:28] Art Bell:  
 Oh. Listen, can you hold on?
 
-[03:22:32] Caller 3:  
+[03:22:31] Caller 3:  
 Yeah.
 
-[03:22:32] Art Bell:  
+[03:22:31] Art Bell:  
 All right, we're at the bottom of the hour, so hold it right there.
 
-[03:28:29] Ross Mitchell (recording):  
+[03:28:28] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
-[03:29:43] Art Bell:  
+[03:29:42] Art Bell:  
 Ah, falling love with songs all over again. Just falling love all over again. Do it all the time. This is one that I'm in love with again. So nice. Good morning, everybody. So that I don't keep him waiting, here once again is my caller from Fort Walton Beach, right caller?
 
-[03:30:02] Caller 3:  
+[03:30:01] Caller 3:  
 Yep.
 
-[03:30:03] Art Bell:  
+[03:30:02] Art Bell:  
 Oh yeah. All right. So you wanted to know about the Mir mold?
 
-[03:30:07] Caller 3:  
+[03:30:06] Caller 3:  
 Yes, sir.
 
-[03:30:07] Art Bell:  
+[03:30:06] Art Bell:  
 The mold that was eating away substantial portions of metal that should not have ever been eaten at all by anything on Mir, but then plunged into Pacific Ocean. You'll recall. Well, when of course it reached the nutrient-rich Pacific Ocean, the mold, hungry and barely surviving on human flakens, found lots of nutrients. And then of course there was that chain of islands, chain islands, or pellagos. I believe it wasn't a pellagos. The seven hundred, all they found was bones. Now there were stories about something that crawled ashore with big teeth that kept saying, "Mir, Mir," which translates to Mir mold. Now doesn't do those people any good. Sad, huh?
 
-[03:31:02] Caller 3:  
+[03:31:01] Caller 3:  
 Yeah.
 
-[03:31:03] Art Bell:  
+[03:31:02] Art Bell:  
 No, actually, it's a total lie, sir. The thing is at the bottom of the Pacific Ocean right now, and we don't know what it's doing. The nutrient part could be true. It could be growing, but we won't know it for a while. The seven hundred are safe.
 
-[03:31:17] Caller 3:  
+[03:31:16] Caller 3:  
 Okay.
 
-[03:31:18] Art Bell:  
+[03:31:17] Art Bell:  
 All right. Appreciate the call. Thank you very much, and we will be back for more open lines in a moment. Folks, you've heard me talk about Lear Financial on my show. That's because I believe in what they're offering, and if you haven't received their free information, please listen carefully. Last year, Lear was telling their clients to buy platinum. Platinum is now up seventy percent. Currently, Lear is seeing the same opportunity with gold. In today's market, you need to be diversified. I personally own gold, and that's why I can say with confidence that you should call my friends at Lear Financial and request their newly updated gold profit guide. You're going to learn things in this guide you may not hear anywhere else. Don't be fooled by more hype of a healthy economy. You know as well as I do we're in difficult times, and it could get worse, much worse. However, Lear will show you how you can protect, in fact, increase your savings and retirement. Call Lear Financial now 1-800-474-4259. Mention my name and Lear will also send you a free subscription to their highly acclaimed investment newsletter, a $59 value, absolutely free. Free gold profit guide, free newsletter. 1-800-474-4259. I personally own gold, and Lear Financial is a company you can trust. Call now 1-800-474-4259.
 
-[03:33:47] Art Bell:  
+[03:33:46] Art Bell:  
 Dear Lord, dear Lord, dear Lord. All right, back to it we go. Anything you want to talk about? Fair game. Let's go to the first-time caller line. You're on the air. Hello. Hello. Hello.
 
-[03:34:00] Caller 4:  
+[03:33:59] Caller 4:  
 I'm doing okay, sir.
 
-[03:34:02] Art Bell:  
+[03:34:01] Art Bell:  
 Where are you?
 
-[03:34:03] Caller 4:  
+[03:34:02] Caller 4:  
 I'm in St. Louis.
 
-[03:34:04] Art Bell:  
+[03:34:03] Art Bell:  
 St. Louis. All right. Listening to us on FM?
 
-[03:34:08] Caller 4:  
+[03:34:07] Caller 4:  
 Yes, I am.
 
-[03:34:09] Art Bell:  
+[03:34:08] Art Bell:  
 Indeed. All right.
 
-[03:34:11] Caller 4:  
+[03:34:10] Caller 4:  
 I was calling about the Bible code stuff.
 
-[03:34:14] Art Bell:  
+[03:34:13] Art Bell:  
 Yeah, the Bible code stuff.
 
-[03:34:16] Caller 4:  
+[03:34:15] Caller 4:  
 Yeah, I have studied it quite a bit over the past few years. I mean, I haven't done any of the studying for a few years, so it's not really fresh. But
 
-[03:34:27] Art Bell:  
+[03:34:26] Art Bell:  
 It's a good. All I can say is it's a good thing the Bible code wasn't or the Bible text was not transferred by cell phone.
 
-[03:34:33] Caller 4:  
+[03:34:32] Caller 4:  
 Correct.
 
-[03:34:33] Art Bell:  
+[03:34:32] Art Bell:  
 Yeah.
 
-[03:34:34] Caller 4:  
+[03:34:33] Caller 4:  
 Anyway, the people that originally found some of this stuff, Eli Rips and Doron Witztum, and they have a lot of information that is contrary to what you know. Jeffrey's and the other fellow, they would refute a lot of the things that they said. There was there's problems with both of the things that they were saying.
 
-[03:35:01] Art Bell:  
+[03:35:00] Art Bell:  
 I think there's a problem with the whole thing. And what do I mean by that? I mean the whole thing. Now refute this. I was told. I you know maybe it was a dumb question, but it's not really a dumb question, is it? The Bible was the inspired word of God at what, roughly 450 BC. Now, I would like it explained to me, and I'm not being flippant. I'm being honest. I would like it explained to me how human beings, thirty or forty of them, forty more likely, received the inspired word of God, and how we are to know that is the inspired word of God any more than we are to know that when I get a letter, one of my listeners, one of you receives the inspired word of God, that that would not be correct, or that it couldn't have happened roughly in that same way then. So, big doubter me asks that question. I think that was as important as anything else. And then, if you take any text of a similar length, can you not find support for what you want? Hundred monkey style. West of the Rockies. You're on the air.
 
-[03:36:15] Caller 5 (Robert):  
+[03:36:14] Caller 5 (Robert):  
 Hey, Art. Let me just turn down my radio.
 
-[03:36:17] Art Bell:  
+[03:36:16] Art Bell:  
 Yes, turn it off, actually. And everybody, have your radio near your phone so you can twist it off right away when you get on the air.
 
-[03:36:23] Caller 5 (Robert):  
+[03:36:22] Caller 5 (Robert):  
 Okay. Okay. This is Robert in San Diego.
 
-[03:36:25] Art Bell:  
+[03:36:24] Art Bell:  
 Yes, Rob.
 
-[03:36:27] Caller 5 (Robert):  
+[03:36:26] Caller 5 (Robert):  
 Sort of a voice from the past. I went with you on the Orient trip back in 1995.
 
-[03:36:30] Art Bell:  
+[03:36:29] Art Bell:  
 Oh, was that a blast?
 
-[03:36:31] Caller 5 (Robert):  
+[03:36:30] Caller 5 (Robert):  
 It sure was.
 
-[03:36:32] Art Bell:  
+[03:36:31] Art Bell:  
 That was great.
 
-[03:36:33] Caller 5 (Robert):  
+[03:36:32] Caller 5 (Robert):  
 I got to tell you, I came back and studied Thai language for three years after that trip.
 
-[03:36:37] Art Bell:  
+[03:36:36] Art Bell:  
 Oh, Bangkok was. It was just so excellent. It was. It was such. It was like walking into a different universe, huh?
 
-[03:36:45] Caller 5 (Robert):  
+[03:36:44] Caller 5 (Robert):  
 It really was. It was great. So I wanted to thank you for that for a long time ago.
 
-[03:36:48] Art Bell:  
+[03:36:47] Art Bell:  
 Sure.
 
-[03:36:50] Caller 5 (Robert):  
+[03:36:49] Caller 5 (Robert):  
 Secondly, about your question.
 
-[03:36:52] Art Bell:  
+[03:36:51] Art Bell:  
 Wait, before we go on, did you go up into Communist China with us?
 
-[03:36:55] Caller 5 (Robert):  
+[03:36:54] Caller 5 (Robert):  
 Yes, I did.
 
-[03:36:56] Art Bell:  
+[03:36:55] Art Bell:  
 You did. Oh, all right. Anyway, go ahead.
 
-[03:36:58] Caller 5 (Robert):  
+[03:36:57] Caller 5 (Robert):  
 Sure. There was the main question that you have about you know your guests and about the divine inspiration. Yes. For the Bible, I think it's it really is the basic question about any of the sacred texts that we find, and to answer the question, from my opinion, I think it's fair to take a sort of pragmatic view of it and simply state the truth as we can and at least evidently prove, which is that that men wrote the Bible. That. Can't prove that it came from anywhere but man's mind.
 
-[03:37:34] Art Bell:  
+[03:37:33] Art Bell:  
 Right,
 
-[03:37:34] Caller 5 (Robert):  
+[03:37:33] Caller 5 (Robert):  
 And given that, it kind of can allow another view of the text of the Bible, because it can be seen as an expression of the mind, in an attempt to explain itself. To look for another explanation besides that is is really to move into imagination, in one way or another. You know, that's not to say that there may not be other forms of existence. You know, on like a spiritual plane, but I know that that when I write something down, it's really no no different than when whoever was James was.
 
-[03:38:12] Art Bell:  
+[03:38:11] Art Bell:  
 Well, that's the point that I was trying to make.
 
-[03:38:14] Caller 5 (Robert):  
+[03:38:13] Caller 5 (Robert):  
 Mm-hmm.
 
-[03:38:15] Art Bell:  
+[03:38:14] Art Bell:  
 You know, if I receive a 54-page letter, and I get lots of them, believe me, from people in regular life to people in jail, all of which claim to be the divine word of God as processed through, you know, the brain in jail, and I'm really not being flippant here. In what way does that differ from I don't know 450 BC?
 
-[03:38:39] Caller 5 (Robert):  
+[03:38:38] Caller 5 (Robert):  
 I don't think it differs at all, except for that men will explain it differently. Men will explain it.
 
-[03:38:44] Art Bell:  
+[03:38:43] Art Bell:  
 Well, does the amount of time that goes by put the stamp of what would be the right word infallibility on it?
 
-[03:38:53] Caller 5 (Robert):  
+[03:38:52] Caller 5 (Robert):  
 No, absolutely not. That's the delusion. That's the trick. That that you know that something is older it more validity. I mean, it's like whatever we read, whatever information we find, I think of it as sort of like nourishment for our mind. But the ordinary explanation is that the older that it is, the better it is.
 
-[03:39:12] Art Bell:  
+[03:39:11] Art Bell:  
 Exactly, exactly.
 
-[03:39:13] Caller 5 (Robert):  
+[03:39:12] Caller 5 (Robert):  
 But
 
-[03:39:13] Art Bell:  
+[03:39:12] Art Bell:  
 But you know, and I would also like to say that in no way affects or in any way takes away from the fact that I still think there's a creator.
 
-[03:39:24] Caller 5 (Robert):  
+[03:39:23] Caller 5 (Robert):  
 No, it doesn't have to. I mean, to posit the notion of a creator doesn't at all, I think, defeat that idea. It's just saying that that what man produces out of his mind is is simply that,
 
-[03:39:37] Art Bell:  
+[03:39:36] Art Bell:  
 Right,
 
-[03:39:38] Caller 5 (Robert):  
+[03:39:37] Caller 5 (Robert):  
 And nothing more. And it can be you know you can learn from it in that way. I think.
 
-[03:39:42] Art Bell:  
+[03:39:41] Art Bell:  
 Yeah, but again, the. God part of my brain is really cooking. No problem there. I appreciate your call. Thank you. Take care. Yes, we had a incredible trip to the Orient: Japan, Hong Kong, up into communist China, down into Thailand. It was really something. First time caller line, you're on the air. Hello.
 
-[03:40:07] Caller 6:  
+[03:40:06] Caller 6:  
 I'm not exactly a first time caller.
 
-[03:40:09] Art Bell:  
+[03:40:08] Art Bell:  
 Well, then you can't exactly use this line, sir. Sorry. That's the absolute rule. Why would we have a first time caller line? It's for first time callers so they can get through. Let me try again. First time caller line, you're on the air.
 
-[03:40:28] Caller 7 (Lane):  
+[03:40:27] Caller 7 (Lane):  
 Hello, my name is Lane. I'm calling from Falls Church, Virginia.
 
-[03:40:32] Art Bell:  
+[03:40:31] Art Bell:  
 How are you?
 
-[03:40:33] Caller 7 (Lane):  
+[03:40:32] Caller 7 (Lane):  
 I'm just fine.
 
-[03:40:34] Art Bell:  
+[03:40:33] Art Bell:  
 Are you a legitimate first time ever caller?
 
-[03:40:36] Caller 7 (Lane):  
+[03:40:35] Caller 7 (Lane):  
 Yes, I am.
 
-[03:40:37] Art Bell:  
+[03:40:36] Art Bell:  
 And you qualify.
 
-[03:40:39] Caller 7 (Lane):  
+[03:40:38] Caller 7 (Lane):  
 I want to tell you that I heard something very interesting when you're discussing the Bible.
 
-[03:40:44] Art Bell:  
+[03:40:43] Art Bell:  
 Yes.
 
-[03:40:44] Caller 7 (Lane):  
+[03:40:43] Caller 7 (Lane):  
 I heard that Shakespeare wrote the 46th Psalm, and to prove it, on his 46th birthday, the 40, the first 46 words, you count from the first to the 46th word, and it will say Shakespeare. You go to the end of the 46th Psalm, count by 46, and it will say Shakespeare. That's how he gave his code.
 
-[03:41:10] Art Bell:  
+[03:41:09] Art Bell:  
 I'll be darned. Oh, check it out. All right, well, thank you, but what does it mean? It's a hundred monkeys. Could be a hundred thousand monkeys, right? And a hundred thousand monkeys would really get the job done. Wildcard line, you're on the air. Hello.
 
-[03:41:30] Caller 8:  
+[03:41:29] Caller 8:  
 Hi. Hi. I was sorry. Coming off guard, listening to the radio, and it sounded completely different.
 
-[03:41:40] Art Bell:  
+[03:41:39] Art Bell:  
 That's because you're not supposed to listen to the radio. You're supposed to turn it off the minute I say hello. You're on the air.
 
-[03:41:44] Caller 8:  
+[03:41:43] Caller 8:  
 Yeah, I ran across the room. Okay. Two things. I just want to touch on very, very, very briefly. But one was I was handed an article that I think it might have been out of Popular Science or Mechanics. It's a couple years old, and it was about Area 51 relocating, or that Area 51 was being shut down and going.
 
-[03:42:05] Art Bell:  
+[03:42:04] Art Bell:  
 Oh, I know. And they were moving it into Utah. They said, if ever there was an disinformation article, in my opinion, that was it. Do you know that they have taken more land, annexed more land around Area 51, so you can't get close to it now the way you used to be able to do? It's a it's disinformation, sir.
 
-[03:42:24] Caller 8:  
+[03:42:23] Caller 8:  
 They bothered to gobble up those two mountains.
 
-[03:42:26] Art Bell:  
+[03:42:25] Art Bell:  
 Haven't you seen the pictures of Area 51? Give me a break. It's active. There are hangars everywhere. There's stuff everywhere. You can see pictures. Russian took pictures and sent them to us.
 
-[03:42:38] Caller 8:  
+[03:42:37] Caller 8:  
 Yeah. What I found interesting is is I read it and it made me take a different look at that publication because it certainly, I mean, for the author to say that he drove up there and didn't run into anybody, wrong. I doubt that happened.
 
-[03:42:54] Art Bell:  
+[03:42:53] Art Bell:  
 Wrong. You go onto the land up there. You know, particularly the area where it says "use of deadly force authorized." Right. And that is what it says on the signs: "use of deadly force authorized." That means something. Yeah. And you will immediately meet somebody who will meet you, and you will either leave immediately, or if you're too far in, you will be under arrest.
 
-[03:43:18] Caller 8:  
+[03:43:17] Caller 8:  
 Yeah, it seemed like a pretty weak attempt to try and turn attention away from Area 51. I agree. With the Bible code, can you do this real quick? Yeah, sure. What's? I guess the one question that I can't sort of get through my head is why.
 
-[03:43:34] Art Bell:  
+[03:43:33] Art Bell:  
 Oh, I thought the answer to that was elegant. I really thought it was an elegant answer.
 
-[03:43:40] Caller 8:  
+[03:43:39] Caller 8:  
 Oh, I must have missed it.
 
-[03:43:41] Art Bell:  
+[03:43:40] Art Bell:  
 Oh, you must have. I'll give it to you, Grant Jeffrey, who was the Bible code champion, finally answered that with the first good answer I've ever had to the question. Everybody asks, "Well, why would God put a code in there?" Ridiculous. God would want us to just read the words. Well, answer is that by the time two thousand plus years had gone by, man would begin to doubt. Man would get cynical. God would know that man would begin to develop computers and other high tech things that would be godlike. And the only way for modern man to be certain that the Bible was real would be for modern man, with his computers, to discover something that verified the Bible absolutely. Interesting. That being the Bible code, so God would know that we'd become cynical and non-believers as time went on. That was the answer he gave, and I thought it was pretty good.
 
-[03:44:37] Caller 8:  
+[03:44:36] Caller 8:  
 Would certainly make it divine, because I know if three of us are in a meeting and we walk out and compare our notes, it's like we weren't even in the same room.
 
-[03:44:45] Art Bell:  
+[03:44:44] Art Bell:  
 Exactly. Exactly. I appreciate the call, sir. Okay, thank you. East of the Rockies, you're on the air. Hi.
 
-[03:44:51] Caller 9 (William):  
+[03:44:50] Caller 9 (William):  
 Hello, Art. Hello, William from Houston. I was the detective that talked to you about Bugs' problem.
 
-[03:44:59] Art Bell:  
+[03:44:58] Art Bell:  
 Oh yes, of course.
 
-[03:45:02] Caller 9 (William):  
+[03:45:01] Caller 9 (William):  
 I sent you an email. I don't know if you got it or not. But if you need me, use me. As far as Bugs is concerned, I'll be happy to help in any way I can. I've also talked to several lawyer friends of mine, and if it ever did come to charges, they would be more than happy to defend him, gratis.
 
-[03:45:20] Art Bell:  
+[03:45:19] Art Bell:  
 Well, I think that's the major problem. Now, I'm going to check with Bugs shortly. I'm trying to give him some number of days because this is so serious, for potentially for him and for everybody involved. That I want to be sure that I understand Bugs' intentions. After the emotion of being on the air, it was pretty emotional, and I want to be sure that he comes up with a thoughtful decision on the matter, and then we will proceed.
 
-[03:45:46] Caller 9 (William):  
+[03:45:45] Caller 9 (William):  
 Well, I just wanted you to know that there are a lot of people down here in Texas that want to help this man. It is heartbreaking what he went through. It's heartbreaking what he's been through over the past thirty years, and it has moved many of us. And even those that are still active in the law enforcement community try and help this man because there's a lot of police officers that listen to your show.
 
-[03:46:08] Art Bell:  
+[03:46:07] Art Bell:  
 I've been really enjoying a show lately called Law and Order. You ever watch that?
 
-[03:46:12] Caller 9 (William):  
+[03:46:11] Caller 9 (William):  
 Yes, I do. When I'm home.
 
-[03:46:14] Art Bell:  
+[03:46:13] Art Bell:  
 Okay. Well, in one one of the recent repeats of Law and Order, they showed the program began with an archaeological dig.
 
-[03:46:23] Caller 9 (William):  
+[03:46:22] Caller 9 (William):  
 Correct.
 
-[03:46:24] Art Bell:  
+[03:46:23] Art Bell:  
 And they found suddenly the remains of they thought a human being in this archaeological dig, and before you could say yellow tape, they had the whole thing cordoned off. The police were there. The investigation had begun, and there was a murder investigation underway. Now, I think that's how it works. If you find bones and they appear to be human, or seem to be human, or probably might be human, or humanoid, there's going to be a murder investigation. I mean, I just I don't see how you get around that.
 
-[03:47:07] Caller 9 (William):  
+[03:47:06] Caller 9 (William):  
 One of the things that's good about Texas is that in the Constitution of Texas, it clearly lays out that the police cannot act until invited, they have to be invited into that archaeological dig, even when bones are found. Now, there have been there's an archaeological dig going on not too far away from the place that I'm sitting right now, where they have found unmarked graves. The police haven't been called in on it. Some of these bones, from what I've seen of the archaeologist pictures, could look like modern humans, and the police haven't even thought about getting involved.
 
-[03:47:48] Art Bell:  
+[03:47:47] Art Bell:  
 And
 
-[03:47:50] Caller 9 (William):  
+[03:47:49] Caller 9 (William):  
 If it's treated and with a friend of mine at the district attorney's office, I won't name him. He said if it's treated like an archaeological dig, until such a time as the police are invited onto this property, which I would assume is private property, there's nothing that the police can do.
 
-[03:48:07] Art Bell:  
+[03:48:06] Art Bell:  
 Well, that's actually I appreciate the call. That's a good point. I don't know that it's private property. I don't know the nature of the property. It might even be a BLM or something like that, a Bureau of Land Management property or something. I have no idea. That's one thing I don't know the answer to. But we will have Bugs' answer, and I think in the next few days, before I head off on vacation, I think we'll try and get an answer. And I just I want to be sure because it's so serious for everybody involved that he is sure of his own decision. That's all. West of the Rockies, you're on the air. Hello.
 
-[03:48:43] Caller 10 (Dan):  
+[03:48:42] Caller 10 (Dan):  
 Yeah, this is Dan in Idaho Falls.
 
-[03:48:45] Art Bell:  
+[03:48:44] Art Bell:  
 Hi, Dan.
 
-[03:48:46] Caller 10 (Dan):  
+[03:48:45] Caller 10 (Dan):  
 NASA is talking about the comets. There are four planet-sized comets inbound for Earth.
 
-[03:48:52] Art Bell:  
+[03:48:51] Art Bell:  
 Now, where do you hear about that?
 
-[03:48:53] Caller 10 (Dan):  
+[03:48:52] Caller 10 (Dan):  
 I gave the details to NASA.
 
-[03:48:58] Art Bell:  
+[03:48:57] Art Bell:  
 You gave the U.S. government. You gave the details to NASA?
 
-[03:49:02] Caller 10 (Dan):  
+[03:49:01] Caller 10 (Dan):  
 Yes.
 
-[03:49:02] Art Bell:  
+[03:49:01] Art Bell:  
 Somehow, you would think that
 
-[03:49:03] Caller 10 (Dan):  
+[03:49:02] Caller 10 (Dan):  
 January 1999.
 
-[03:49:05] Art Bell:  
+[03:49:04] Art Bell:  
 You would think that NASA would know about this on their own.
 
-[03:49:09] Caller 10 (Dan):  
+[03:49:08] Caller 10 (Dan):  
 Yes, they've sent ships out to see the comet. They got their course.
 
-[03:49:15] Art Bell:  
+[03:49:14] Art Bell:  
 You said four comets.
 
-[03:49:17] Caller 10 (Dan):  
+[03:49:16] Caller 10 (Dan):  
 Four planet-sized comets. Planet-sized comets. Expect the first on the 27th of January, if they've altered it according to the course I gave them.
 
-[03:49:27] Art Bell:  
+[03:49:26] Art Bell:  
 Might I ask how you found these?
 
-[03:49:30] Caller 10 (Dan):  
+[03:49:29] Caller 10 (Dan):  
 Crop circles, I decode crop circles. There was a colliding comet.
 
-[03:49:35] Art Bell:  
+[03:49:34] Art Bell:  
 Crop circle? Yeah, you haven't actually seen the comets. In other words, you're not an astronomer.
 
-[03:49:42] Caller 10 (Dan):  
+[03:49:41] Caller 10 (Dan):  
 No, I'm a decoder.
 
-[03:49:43] Art Bell:  
+[03:49:42] Art Bell:  
 A decoder of crop circles. So when you approached NASA and said, "Hey NASA, I've decoded these crop circles and the comets are on the way," what did they say?
 
-[03:49:51] Caller 10 (Dan):  
+[03:49:50] Caller 10 (Dan):  
 I didn't get a response.
 
-[03:49:57] Art Bell:  
+[03:49:56] Art Bell:  
 Are you surprised you didn't get a response?
 
-[03:50:00] Caller 10 (Dan):  
+[03:49:59] Caller 10 (Dan):  
 No, but they're talking about it now. You read a news story about it?
 
-[03:50:05] Art Bell:  
+[03:50:04] Art Bell:  
 No. No, I didn't. You weren't listening. See, you heard what you wanted to hear. What they said, they didn't refer to any specific comets. They said that moving the Earth orbit would be possible if you could move comets and direct them as you would, and have one do a close flyby of Earth. Anyway, that's. I'm not real surprised that you didn't get an answer. Listen to the words of this, because you know really this is how I conduct my life.
 
-[03:53:30] Frank Settipani:  
+[03:53:29] Frank Settipani:  
 CBS News. This is Frank Settipani. Score one for Central Intelligence Director George Tenet. Both sides have signed on to Tenet's plan for a ceasefire aimed at ending nine months of Palestinian Israeli bloodshed. Even though both sides say they doubt the plan will work, Israeli Cabinet Member Limor Livnat says it all depends on Yasser Arafat's willingness to crack down on Palestinian extremists.
 
-[03:53:56] Limor Livnat:  
+[03:53:55] Limor Livnat:  
 We will see in the next few days, next few hours, next few days up to his promises or not.
 
-[03:54:03] Frank Settipani:  
+[03:54:02] Frank Settipani:  
 Hamas spokesman Ismail Haniyeh accuses the U.S. and Israel of ganging up on Arafat.
 
-[03:54:12] Ismail Haniyeh:  
+[03:54:11] Ismail Haniyeh:  
 We understand the enormous pressure against Arafat and the Palestinian Authority. This pressure is not solving the real problem.
 
-[03:54:20] Frank Settipani:  
+[03:54:19] Frank Settipani:  
 The Palestinians objected to a proposed buffer zone between Israel and the West Bank. They apparently failed to get a timetable for an Israeli troop pullback to positions they held before the trouble broke out. CBS News has learned that a federal grand jury is set to return indictments in the 1995 bombing in Saudi Arabia that killed 19 American airmen. 13 suspects are to be named, but the indictments will not name any Iranian government officials, CBS News correspondent David Martin says that all that rules out military action against Iran.
 
-[03:54:51] David Martin:  
+[03:54:50] David Martin:  
 If you launch a military strike in retaliation for Iran's alleged role in the Khobar Towers bombing, the question is who are you hurting more: the terrorist faction in Iran, or are you hurting the moderate faction's attempts to develop better relations with the U.S.?
 
-[03:55:11] Frank Settipani:  
+[03:55:10] Frank Settipani:  
 President Bush has just arrived in Brussels for a NATO meeting that's sure to get into sharp differences on missile defense. CBS News correspondent Mark Knoller is with the president.
 
-[03:55:20] Mark Knoller:  
+[03:55:19] Mark Knoller:  
 Though he differs with NATO leaders on the idea of a missile defense system, Mr. Bush will use his meeting with them to offer assurances of a strong U.S. commitment to the alliance. Mr. Bush doesn't want his call for a missile defense shield, which many in NATO oppose, to be misinterpreted as a U.S. move away from the alliance.
 
-[03:55:38] Frank Settipani:  
+[03:55:37] Frank Settipani:  
 House and Senate committees hold hearings in a few hours on what can be done to hold the line on rising energy costs. Most witnesses called to testify by Democrats who control the Senate support government price controls. Energy Secretary Spencer Abraham called by Republicans who control the House favors stepped up production. The latest research on Lyme disease suggests it may be less of a threat than most people believe. One study by Dr. Robert Nadelman finds it's easy to stop Lyme disease with just one dose of the antibiotic doxycycline.
 
-[03:56:06] Robert Nadelman:  
+[03:56:05] Robert Nadelman:  
 In the several studies that have been done previously, nobody was able to show that antibiotics worked, and probably we were able to it because we were able to enter more people in our study than in any of the other studies.
 
-[03:56:19] Frank Settipani:  
+[03:56:18] Frank Settipani:  
 Two other studies confirm suspicions that most people complaining of Lyme disease symptoms don't have the disease at all. The CBS Market Watch S&P futures are unchanged. This is CBS News.
 
-[03:59:59] Ross Mitchell:  
+[03:59:58] Ross Mitchell:  
 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
-[04:01:00] Art Bell:  
+[04:00:59] Art Bell:  
 Certainly is. Well, thank you. That song I'm in love with was Gerry Rafferty, and I found that out during the break. It's great to be here, and if you'll stay right where you are, we've got another hour of open lines directly ahead. Devil woman and all.
 
-[04:03:49] Art Bell:  
+[04:03:48] Art Bell:  
 All right, back into the dark mist of the unknown of the night we go with unscreened callers. Who all should be turning off their radio when I say, "Good morning." East of the Rockies, you're on the air.
 
-[04:04:04] Caller 11 (Orson):  
+[04:04:03] Caller 11 (Orson):  
 Hello, Art.
 
-[04:04:04] Art Bell:  
+[04:04:03] Art Bell:  
 Yes.
 
-[04:04:06] Caller 11 (Orson):  
+[04:04:05] Caller 11 (Orson):  
 My name is Orson.
 
-[04:04:07] Art Bell:  
+[04:04:06] Art Bell:  
 Orson, are you any relationship to the great Mister Wells?
 
-[04:04:11] Caller 11 (Orson):  
+[04:04:10] Caller 11 (Orson):  
 Oh, I don't think so.
 
-[04:04:12] Art Bell:  
+[04:04:11] Art Bell:  
 Okay.
 
-[04:04:13] Caller 11 (Orson):  
+[04:04:12] Caller 11 (Orson):  
 I don't think.
 
-[04:04:13] Art Bell:  
+[04:04:12] Art Bell:  
 I wonder if you were named after him.
 
-[04:04:15] Caller 11 (Orson):  
+[04:04:14] Caller 11 (Orson):  
 Probably so. I think my parents were fans. Ever since Citizen Kane.
 
-[04:04:20] Art Bell:  
+[04:04:19] Art Bell:  
 Oh, yeah, he was something else.
 
-[04:04:21] Caller 11 (Orson):  
+[04:04:20] Caller 11 (Orson):  
 Oh, yeah.
 
-[04:04:21] Art Bell:  
+[04:04:20] Art Bell:  
 Orson was something else. Anyway, Orson, welcome.
 
-[04:04:24] Caller 11 (Orson):  
+[04:04:23] Caller 11 (Orson):  
 Thank you. I would like to talk a little bit about the Bible Code or something concerning the Bible Code.
 
-[04:04:28] Art Bell:  
+[04:04:27] Art Bell:  
 What about it?
 
-[04:04:29] Caller 11 (Orson):  
+[04:04:28] Caller 11 (Orson):  
 I think that there might be something to it. Actually, there might be. In my religion, it's a small church, but we're growing. In our religious text, the church is called the Loving Church of Bronson Pinchot.
 
-[04:04:44] Art Bell:  
+[04:04:43] Art Bell:  
 Is called what?
 
-[04:04:45] Caller 11 (Orson):  
+[04:04:44] Caller 11 (Orson):  
 The Loving Church of Bronson Pinchot.
 
-[04:04:48] Art Bell:  
+[04:04:47] Art Bell:  
 Okay.
 
-[04:04:49] Caller 11 (Orson):  
+[04:04:48] Caller 11 (Orson):  
 And our text is called the Early Life and Wanderings of Bronson Pinchot. And in that text, using the same Bible code technique, actually in the Book of Tibet, in chapter three, we find the words Balki, Immortal, Oxman, and coincidentally Orson. All of these words having to do with
 
-[04:05:07] Art Bell:  
+[04:05:06] Art Bell:  
 Orson,
 
-[04:05:08] Caller 11 (Orson):  
+[04:05:07] Caller 11 (Orson):  
 With our religious figure of Bronson Pinchot.
 
-[04:05:11] Art Bell:  
+[04:05:10] Art Bell:  
 Yes. Wow, that's remarkable. Well. Don't know. I'm going to say this again. I really would like to see some serious work done with other texts. In other words, modern texts. The Bible Code Myth would be a good. Now I was joking with Mike in a way, but in a way I'm not. You take something that is written to disprove the Bible Code and go through that, and I'm I would wager you that we would find a number of meaningful words, if not perhaps a whole sentence. I don't know. I heard the debate. I listened to the debate, and I kind of went back and forth. Which I guess, as it was a pretty good debate, but I went back and forth in what I was thinking in my own mind about it. I first had very serious doubts about the Bible code, but then listening to twenty-two letters in a row in a meaningful sentence-that's fairly impressive. I don't know. I kind of went back and forth, but I guess that means it was a good debate. Both sides, I thought, had good ammo. West of the Rockies, you're on the air. Hello.
 
-[04:06:26] Caller 12 (Tom):  
+[04:06:25] Caller 12 (Tom):  
 Yeah, Art.
 
-[04:06:27] Art Bell:  
+[04:06:26] Art Bell:  
 Yes, that would be me.
 
-[04:06:27] Caller 12 (Tom):  
+[04:06:26] Caller 12 (Tom):  
 Oh, I got straight through to you.
 
-[04:06:29] Art Bell:  
+[04:06:28] Art Bell:  
 That's how it works, sir. I don't have a call screener.
 
-[04:06:32] Caller 12 (Tom):  
+[04:06:31] Caller 12 (Tom):  
 Oh, thanks, Art.
 
-[04:06:35] Art Bell:  
+[04:06:34] Art Bell:  
 Turn your radio off if it's not off. Turn it.
 
-[04:06:37] Caller 12 (Tom):  
+[04:06:36] Caller 12 (Tom):  
 Yeah, it's off.
 
-[04:06:38] Art Bell:  
+[04:06:37] Art Bell:  
 Okay.
 
-[04:06:38] Caller 12 (Tom):  
+[04:06:37] Caller 12 (Tom):  
 I'm Tom from L.A. on KFI.
 
-[04:06:41] Art Bell:  
+[04:06:40] Art Bell:  
 KFI. You bet.
 
-[04:06:42] Caller 12 (Tom):  
+[04:06:41] Caller 12 (Tom):  
 Yeah. Hey, Art. I got an idea for you for like a segment on your show.
 
-[04:06:47] Art Bell:  
+[04:06:46] Art Bell:  
 Yes.
 
-[04:06:48] Caller 12 (Tom):  
+[04:06:47] Caller 12 (Tom):  
 Maybe you could set up like once a week, like a world government watch. One world government watch. You know where people could report in. What do you think?
 
-[04:06:56] Art Bell:  
+[04:06:55] Art Bell:  
 What do you think about the one world government?
 
-[04:06:58] Caller 12 (Tom):  
+[04:06:57] Caller 12 (Tom):  
 Oh, I believe it.
 
-[04:07:01] Art Bell:  
+[04:07:00] Art Bell:  
 I believe it's coming. Maybe it's a good thing.
 
-[04:07:02] Caller 12 (Tom):  
+[04:07:01] Caller 12 (Tom):  
 Yeah, biblically no. Otherwise, biblical probably. All right, but probably yes. But well,
 
-[04:07:10] Art Bell:  
+[04:07:09] Art Bell:  
 Yes. In other words, one world means no more wars, right?
 
-[04:07:16] Caller 12 (Tom):  
+[04:07:15] Caller 12 (Tom):  
 Mm-hmm.
 
-[04:07:17] Art Bell:  
+[04:07:16] Art Bell:  
 Wouldn't no more wars be good?
 
-[04:07:18] Caller 12 (Tom):  
+[04:07:17] Caller 12 (Tom):  
 Oh sure, sure.
 
-[04:07:20] Art Bell:  
+[04:07:19] Art Bell:  
 But wouldn't people being fed be good and having health care? Absolutely, be good.
 
-[04:07:25] Caller 12 (Tom):  
+[04:07:24] Caller 12 (Tom):  
 Absolutely.
 
-[04:07:27] Art Bell:  
+[04:07:26] Art Bell:  
 Now everybody, for some reason, always assumes that one world government would mean retraining camps. It would mean concentration camps, and Americans would be thrown into concentration camps, as seen by pilots flying over the U.S. and all of that kind of thing would happen because not everybody would agree with the new one world order, right?
 
-[04:07:48] Caller 12 (Tom):  
+[04:07:47] Caller 12 (Tom):  
 Yeah, yeah. Anyway, I had one other thing. What do you think about that idea that we could watch for that, like give a report once a week or something like that? You know, like Lindsey does. The one world order. Yeah. Moment. Yeah, it's just an idea. The other thing I wanted to ask you was, are you ever going to rerun any of those Malachi Martin?
 
-[04:08:09] Art Bell:  
+[04:08:08] Art Bell:  
 Of course.
 
-[04:08:09] Caller 12 (Tom):  
+[04:08:08] Caller 12 (Tom):  
 Good. I'm waiting for him. The one question I had, I don't know if you can answer it or not or will, but Windswept House?
 
-[04:08:17] Art Bell:  
+[04:08:16] Art Bell:  
 Yes.
 
-[04:08:17] Caller 12 (Tom):  
+[04:08:16] Caller 12 (Tom):  
 Do you remember the first chapter with that ritual that was in the Vatican?
 
-[04:08:23] Art Bell:  
+[04:08:22] Art Bell:  
 Yes.
 
-[04:08:24] Caller 12 (Tom):  
+[04:08:23] Caller 12 (Tom):  
 I won't talk about it. Do you believe that actually happened?
 
-[04:08:27] Art Bell:  
+[04:08:26] Art Bell:  
 Yes.
 
-[04:08:28] Caller 12 (Tom):  
+[04:08:27] Caller 12 (Tom):  
 Oh my God. Oh my God. I've called several talk show hosts on that, and they don't believe it. But I wanted your opinion because you knew the man. Yes, I believe it. Yeah. Oh boy. Okay. Oh well, you've got a great show, Art. Thank. Oh, by the way. Yeah, Art.
 
-[04:08:45] Art Bell:  
+[04:08:44] Art Bell:  
 If you were a big time official in the new one world government, uh huh. What would you proclaim? What would you do?
 
-[04:08:52] Caller 12 (Tom):  
+[04:08:51] Caller 12 (Tom):  
 What would I do? Yes. I'd give everybody a copy of the Bible.
 
-[04:08:57] Art Bell:  
+[04:08:56] Art Bell:  
 All right. Thank you. Give everybody a copy of the Bible. Don't you think that? See, then we'd be back to war, because all the Koran carriers, well, they're not going to like that. The I wonder what happened to the Taliban. Now the Taliban, they'd be really upset. They're already saying that women can't drive and have to wear veils, and oh gosh, all kinds of things. So I don't think that'd go over too well. First time caller line, you are on the air. Hello.
 
-[04:09:29] Caller 13 (Chris):  
+[04:09:28] Caller 13 (Chris):  
 Yes, this is Chris from Richmond, Virginia.
 
-[04:09:33] Art Bell:  
+[04:09:32] Art Bell:  
 Hello, Chris. You are a first time caller, right?
 
-[04:09:36] Caller 13 (Chris):  
+[04:09:35] Caller 13 (Chris):  
 Yes, I am. All right. You were talking about the forty authors of the Bible.
 
-[04:09:42] Art Bell:  
+[04:09:41] Art Bell:  
 Yes.
 
-[04:09:42] Caller 13 (Chris):  
+[04:09:41] Caller 13 (Chris):  
 And if you take in consideration that it was written in three continents by different people at different times, and the fact that these people were all able to have the same basic message to not contradict each other, yes, to come in the same sequence is amazing and unique in itself.
 
-[04:10:04] Art Bell:  
+[04:10:03] Art Bell:  
 Well, you know, the teachings of a lot of sacred texts, the Quran and others, have really the base same basic tenets in them.
 
-[04:10:15] Caller 13 (Chris):  
+[04:10:14] Caller 13 (Chris):  
 Yes, it doesn't mean they're wrong, though, either.
 
-[04:10:18] Art Bell:  
+[04:10:17] Art Bell:  
 And it doesn't mean they're right. Well, but I mean, they really these are things that I think would occur to the mind of man, perhaps divinely, but to the mind of man who was seeking some sort of pure thought? I mean, how to treat others as we would treat ourselves, and you know these other basic tenets. Yes, they seem common.
 
-[04:10:42] Caller 13 (Chris):  
+[04:10:41] Caller 13 (Chris):  
 But don't forget that a lot of the authors and stuff were very much persecuted.
 
-[04:10:48] Art Bell:  
+[04:10:47] Art Bell:  
 Sure.
 
-[04:10:48] Caller 13 (Chris):  
+[04:10:47] Caller 13 (Chris):  
 Thousands were killed for what they believed in.
 
-[04:10:50] Art Bell:  
+[04:10:49] Art Bell:  
 Of course, people were killed over our Constitution and other important documents. Right. Lots of people died as a result of that.
 
-[04:10:56] Caller 13 (Chris):  
+[04:10:55] Caller 13 (Chris):  
 That's true.
 
-[04:10:57] Art Bell:  
+[04:10:56] Art Bell:  
 Okay, sir. I'm going to scoot. I appreciate the call, and I certainly understand what you're talking about. But why is it unreasonable? I mean, frequently in the world, for example, they say great minds think alike, right? Is that something they say great minds think alike? And frequently, a major leaps in technology, for example, are achieved many places in the world at roughly the same time. Ideas that you would not imagine, or would occur simultaneously, do occur to people of great a great thinking ability, and so a lot of inventions have been argued over because, frankly, people had the same idea at about the same time and began developing these things. So there have been vicious fights about things like that. Wildcard line, you're on the air. Hello.
 
-[04:11:52] Caller 14:  
+[04:11:51] Caller 14:  
 Well, thank you, Art, and boy, your audience is sharp. The bulk of them, at least, I mean, like a nun. I'm trying to dial. No, the hour you're having the phenomenal debate, and that debate format is excellent.
 
-[04:12:07] Art Bell:  
+[04:12:06] Art Bell:  
 Yes, wasn't bad at all, was it? Now, of course, the majority of the audience being sharp, it means probably that you agree with the majority of them, or they agree with you.
 
-[04:12:19] Caller 14:  
+[04:12:18] Caller 14:  
 Well, I was dialing, and I mean, when there was no chance to get on, I had no opposition. But as soon as there was a reasonable chance that you would pick up on the line, your line started to sizzle. They were so hot, I don't even know how I got through.
 
-[04:12:32] Art Bell:  
+[04:12:31] Art Bell:  
 Well, here you are. It's all chance, which probably says that you should be out buying some lottery tickets.
 
-[04:12:40] Caller 14:  
+[04:12:39] Caller 14:  
 I should be that lucky. Anyway, I'm disappointed, as many are, that the Amazing Randi won't join up with that debate.
 
-[04:12:51] Art Bell:  
+[04:12:50] Art Bell:  
 Yeah, I thought his answer was a little weak, didn't you? I mean, I didn't tell any lies about him. I said like that, like, "Hey, chicken, come on on." But I would treat him well. I think most of my audience would attest to the fact that I treat my guests well.
 
-[04:13:07] Caller 14:  
+[04:13:06] Caller 14:  
 I attest. You are very fair-minded with your guests, very.
 
-[04:13:11] Art Bell:  
+[04:13:10] Art Bell:  
 So, I mean, his answer is just not a proper answer that we tell lies about him, and then he's not going to play our game. Well, we haven't told lies about him.
 
-[04:13:19] Caller 14:  
+[04:13:18] Caller 14:  
 On the Bible Code issue, I studied the Bible. In fact, I had three years, my first three years of school, Our Savior Lutheran Parochial School. I study the Bible daily, and I also have a heavy training in probability and statistics. So I would tend to support the myth side. The Bible code myth. Yeah, but as a Lutheran, we were taught that, unlike other faiths, only the individual has the right to determine what the Bible really means.
 
-[04:13:59] Art Bell:  
+[04:13:58] Art Bell:  
 Now, I'm a Lutheran too. A whole clan of cherry pickers, I guess. I appreciate the call, sir. A clan. East of the Rockies, You're on the air. Hello.
 
-[04:14:10] Caller 15:  
+[04:14:09] Caller 15:  
 Hi.
 
-[04:14:11] Art Bell:  
+[04:14:10] Art Bell:  
 Hi.
 
-[04:14:12] Caller 15:  
+[04:14:11] Caller 15:  
 Is it? I'm now on the air?
 
-[04:14:15] Art Bell:  
+[04:14:14] Art Bell:  
 In all likelihood.
 
-[04:14:16] Caller 15:  
+[04:14:15] Caller 15:  
 I'm sorry, Art. First of all, I just think your program is wonderful.
 
-[04:14:20] Art Bell:  
+[04:14:19] Art Bell:  
 Well, it is different.
 
-[04:14:21] Caller 15:  
+[04:14:20] Caller 15:  
 And I love your point of view, especially with everything that's going on and the changes right now in the world. There's such complicated times in history. Please take good care of yourself and get good vacation, so we don't lose you like before.
 
-[04:14:37] Art Bell:  
+[04:14:36] Art Bell:  
 Well, that's what I'm going to do. I'm going to take a vacation. Here's how it works out. We have survey periods, you know, times when, like on television, they call them the May sweeps. In radio, we have the equivalent. It's a survey period, and about June 21st, I think the one we're in right now ends, and then there's about a week's. Believe it or not, one whole week of a time when there's not a survey, and so that's how I chose to take my vacation at that one week of nobody out there asking, "What are you listening to?"
 
-[04:15:16] Caller 15:  
+[04:15:15] Caller 15:  
 Well, I think it's just great. I just don't want to lose you like we did before, because no one can do what you do.
 
-[04:15:22] Art Bell:  
+[04:15:21] Art Bell:  
 Well, yes, they can.
 
-[04:15:23] Caller 15:  
+[04:15:22] Caller 15:  
 No, they can't.
 
-[04:15:24] Art Bell:  
+[04:15:23] Art Bell:  
 Yes, they can. I tried to say that before. Yes, they can.
 
-[04:15:28] Caller 15:  
+[04:15:27] Caller 15:  
 Not with your finesse, not with your fairness, not with your intellect.
 
-[04:15:33] Art Bell:  
+[04:15:32] Art Bell:  
 That's very kind.
 
-[04:15:33] Caller 15:  
+[04:15:32] Caller 15:  
 And but now I want to say something about the Bible Code.
 
-[04:15:36] Art Bell:  
+[04:15:35] Art Bell:  
 Yeah.
 
-[04:15:37] Caller 15:  
+[04:15:36] Caller 15:  
 What I wanted to say is, since this is a book that's so old and so well preserved in its content, I think that you had a brilliant idea when you said God would probably realize that at this time in history, most books would be taken from the Masoretic text, and thus the use he chose the use of that. Kathleen Keating and I think thought of Malachi has mentioned the hidden book that there's a hidden book of the Bible that would come to light in the last days, and I think that this is the way God is trying to tell us because the things that come up so often and seem miraculous are all these words about World War II and the evil that came to light through us, and the things that will come to light about the Antichrist and there are words in there about the Antichrist that they didn't even get to tonight.
 
-[04:16:34] Art Bell:  
+[04:16:33] Art Bell:  
 I'm sure there are.
 
-[04:16:36] Caller 15:  
+[04:16:35] Caller 15:  
 Also, you know this World War II watch. I'm for it. Not World War II. I'm sorry. New World Order watch. I'm really for it. I think that would be a wonderful thing for you to do.
 
-[04:16:46] Art Bell:  
+[04:16:45] Art Bell:  
 A World War II watch minute.
 
-[04:16:48] Caller 15:  
+[04:16:47] Caller 15:  
 No, no, no, no.
 
-[04:16:49] Art Bell:  
+[04:16:48] Art Bell:  
 I'm sorry. A New World Order minute. You confused.
 
-[04:16:52] Caller 15:  
+[04:16:51] Caller 15:  
 New World. You know, one world government, which is the New World Order. Here, interchangeable. And I think you know if you had a special line of some kind for that, it would be. Oh, it would be very fascinating. All right. And I think what we will lose by that is our freedom. All right. We'll lose our Constitution. And boy.
 
-[04:17:12] Art Bell:  
+[04:17:11] Art Bell:  
 Well, all right, but you know, here's what I say to all the New World Orderlies all the time. Suppose the New World Order embraced our constitution.
 
-[04:17:23] Caller 15:  
+[04:17:22] Caller 15:  
 But it won't.
 
-[04:17:24] Art Bell:  
+[04:17:23] Art Bell:  
 Well, yeah. Well, okay.
 
-[04:17:25] Caller 15:  
+[04:17:24] Caller 15:  
 But if it did, I'd be all for it.
 
-[04:17:27] Art Bell:  
+[04:17:26] Art Bell:  
 You would.
 
-[04:17:28] Caller 15:  
+[04:17:27] Caller 15:  
 I would. All right. But it won't. There are all kinds of signs now. And bring guests on and talk about that.
 
-[04:17:34] Art Bell:  
+[04:17:33] Art Bell:  
 And the question is, what would we do with the people who didn't agree with our new constitution?
 
-[04:17:40] Caller 15:  
+[04:17:39] Caller 15:  
 Our new constitution. Well,
 
-[04:17:41] Art Bell:  
+[04:17:40] Art Bell:  
 I. Well, I. I like the world constitution. I'm. I'm assuming that it would be our constitution. All right. Fine.
 
-[04:17:46] Caller 15:  
+[04:17:45] Caller 15:  
 But it. It won't. It won't, especially with the extreme left, who's going towards socialism and communism.
 
-[04:17:55] Art Bell:  
+[04:17:54] Art Bell:  
 Well, we couldn't have an extreme left anymore. Thank you. We couldn't have an extreme right anymore. We could only have the new world order, right? Whatever it would be, that's all we could have. There would be no extreme left, nor would there be any extreme right. All those people would be getting abrasions on their knuckles because of the barbed wire, right? West of the Rockies, you're on the air. Hello. That switch, you know, this West of the Rockies button is going to have to. West of the Rockies. Now you're on the air. Hello.
 
-[04:18:26] Caller 16:  
+[04:18:25] Caller 16:  
 Hi, I would like to suggest an opinion that can reconcile the two opinions on the Bible code. I didn't hear anybody mention that. If, for example, if I was writing a code that nobody can respond to, I would try to put some sort of forward error correction, so that whoever decodes it can account for bits and pieces that are getting lost in the code.
 
-[04:18:56] Art Bell:  
+[04:18:55] Art Bell:  
 Well, yes, but if God was writing this, there would be a divine error correction, which would account for all the time that has gone between what 450 BC and today. In other words, God would know what changes were made, and that would be the error correction. And so it would be el perfecto today.
 
-[04:19:19] Caller 16:  
+[04:19:18] Caller 16:  
 Well, there was talking about
 
-[04:19:21] Art Bell:  
+[04:19:20] Art Bell:  
 God's error correction, sir, is not like Microsoft's.
 
-[04:19:26] Caller 16:  
+[04:19:25] Caller 16:  
 No, by far not. But they were talking about differences in spelling and letters here and there that from the different spelling can change the sure and offset the code sure. And if we have error correction, then differences in the spelling will probably not result in a change in the code unless it's a really big difference.
 
-[04:19:44] Art Bell:  
+[04:19:43] Art Bell:  
 I know exactly what you're saying, but again, God's error correction would be infallible, and it would anticipate all the changes, deletions, little dots that were in there, and all the rest of it. God's error correction would be delivering a totally workable text to us at any given moment because it would be God's error correction. First time caller line, you're on the air. Hello.
 
-[04:20:10] Caller 17:  
+[04:20:09] Caller 17:  
 Hi, Art. How are you doing this evening?
 
-[04:20:12] Art Bell:  
+[04:20:11] Art Bell:  
 I'm all right, and you're on a cell phone located roughly where?
 
-[04:20:15] Caller 17:  
+[04:20:14] Caller 17:  
 I'm in the state of Oklahoma, headed towards Oklahoma City. I have a two-part quit.
 
-[04:20:20] Art Bell:  
+[04:20:19] Art Bell:  
 That's one that I would rather not address on the air, sir.
 
-[04:20:28] Caller 17:  
+[04:20:27] Caller 17:  
 Okay. And the second thing is, have you heard of the series Left Behind?
 
-[04:20:34] Art Bell:  
+[04:20:33] Art Bell:  
 Ah, left is that Left Behind?
 
-[04:20:37] Caller 17:  
+[04:20:36] Caller 17:  
 Left Behind by Tim LaHaye and Jerry Jenkins.
 
-[04:20:39] Art Bell:  
+[04:20:38] Art Bell:  
 No, I haven't. What's in that?
 
-[04:20:42] Caller 17:  
+[04:20:41] Caller 17:  
 Okay, it's a end time series. It's a fictional portrayal of the Book of Revelations, according to the interpretation of the authors.
 
-[04:20:52] Art Bell:  
+[04:20:51] Art Bell:  
 No, I'm not familiar with it, but it sounds pretty interesting. Okay,
 
-[04:20:56] Caller 17:  
+[04:20:55] Caller 17:  
 And I just thought I'd ask you about that and see how that was doing and your motorhome.
 
-[04:21:04] Art Bell:  
+[04:21:03] Art Bell:  
 Yes.
 
-[04:21:04] Caller 17:  
+[04:21:03] Caller 17:  
 Can you tell a little bit about your motorhome on the air?
 
-[04:21:10] Art Bell:  
+[04:21:09] Art Bell:  
 Well, it's really hard to tell about. I'll do what I can. It's 37 feet long. It's a diesel motorhome, a diesel pusher, and as I said, it's 37 feet long. And I've got some pictures of it on the website, and it's about to get some use instead of sitting out there just sort of gathering a moss. It's about to get some use. The best way I think I could describe it is have Keith put a little, maybe Keith could put it up there because I actually put the photographs up a long time ago and I think a lot of you probably will never have seen them, so let me see if I can do that. Keith, could you possibly put a what's new pointer to it, so everybody could find it? Why not? Let's do it. I took those photos a long time ago. I could take a fresh set of photos, I suppose, and I'll get those up. But I think the ones that I put up earlier some months ago would do, Keith, if you would be so kind as to put a what's new pointer on the website to my motorhome pictures, and it's been kind of sitting out there, and every now and then I go out and I start it up and I roll it forward and then I roll it in reverse. That's about the most I get to do with it because of the pressure of the time, of course, to do this program. And so I am going to take a few days, and we are going to escape in the motor home, while we have somebody sit here and babysit the house, which is what we've got to do because of who we are. But I'll see if I can get Keith to get those photographs up for me. Keith, if you would please. I'm Art Bell, and this is Coast to Coast AM.
 
-[04:28:41] Ross Mitchell:  
+[04:28:40] Ross Mitchell:  
 East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
-[04:29:13] Art Bell:  
+[04:29:12] Art Bell:  
 Ah, it is indeed. I've got to have the best webmaster in the world, Keith Rowland. During the last break, the photos went up. So if you go to my site right now, under What's New, you'll see caller asks for pictures of RV, and there are two pages of pictures of my RV. The only things that you don't see there, really, are the ham rig. Yes, I've got a ham rig in there, and I can go on all the HF bands. In addition to that, two meters and 440. I've got a CB radio in there, so I can talk to truckers. And there's a really cool instrument that, and really is cool too, that will tell me to turn right or turn left, and it scrolls. It's GPS with a scrolling map, and it shows you as a vehicle going along the road, you know, and it shows all the little intersections and everything. So you don't see some of the electronics that are in there, but I've done an awful lot to it. So there's about how many are there? Let's see, one, two, three, four. There's going to be about a total of eight photographs of it up on the website right now. So if you want to know what my getaway mobile is, that's it. And what we'll probably do is take a series of short trips. At any rate, should you see me on the highway or out and about, you'll know. Caller asks. It goes up during a break. Not bad, good Keith. Because we had such a response from listeners about the shadow people, it made sense to do a cover story on them in the After Dark newsletter. Stories, drawings, and speculation about where these creatures come from. Also, just as shadow people appear, real people disappear. Are they connected? Find out in the June issue of After Dark for only $39.95. You'll receive this colorful June issue along with a year long subscription. Subscribe today by calling 1-888-727-5505. You'll get two free issues. That's fourteen for the price of twelve. Or log on to the secure server on `artbell.com`. Just hit library and choose After Dark from the menu, or call toll free 1-888-727-5505. That's 1-888-727-5505. Don't miss another fabulous edition of the After Dark newsletter.
 
-[04:32:50] Art Bell:  
+[04:32:49] Art Bell:  
 Back into the night we go, and to our Wildcard line, you're on the air. Hello.
 
-[04:33:00] Caller 18:  
+[04:32:59] Caller 18:  
 Hello, hello.
 
-[04:33:01] Art Bell:  
+[04:33:00] Art Bell:  
 Goodbye. East of the Rockies, you're on the air. Good morning.
 
-[04:33:04] Caller 19:  
+[04:33:03] Caller 19:  
 Yes, Art.
 
-[04:33:05] Art Bell:  
+[04:33:04] Art Bell:  
 That would be me.
 
-[04:33:06] Caller 19:  
+[04:33:05] Caller 19:  
 Art in Nashville, Tennessee, 1510 AM, WLAC.
 
-[04:33:11] Art Bell:  
+[04:33:10] Art Bell:  
 That's the one in Nashville. Yes, sir.
 
-[04:33:12] Caller 19:  
+[04:33:11] Caller 19:  
 Yes, sir. Several things for you. If I don't lose my train of thought, you were mentioning recent day literature that had had test run on the equal letter sequence distancing.
 
-[04:33:24] Art Bell:  
+[04:33:23] Art Bell:  
 Yes.
 
-[04:33:24] Caller 19:  
+[04:33:23] Caller 19:  
 The Gettysburg Address. It has messages in it referring to Abraham Lincoln. Moby Dick. It has messages in it referring to Ahab. I believe it is.
 
-[04:33:37] Art Bell:  
+[04:33:36] Art Bell:  
 Yes.
 
-[04:33:38] Caller 19:  
+[04:33:37] Caller 19:  
 And those battle points that they talk about.
 
-[04:33:41] Art Bell:  
+[04:33:40] Art Bell:  
 Right.
 
-[04:33:42] Caller 19:  
+[04:33:41] Caller 19:  
 That is a toss up. You can sort of read into that whatever you might want to. One example I heard given was where it talks about where Bean was shot. It says Bean bang bang with the vowel points. If you move them around correctly, you could say Rabino bang bang a hit man. He had two successful hits. Also, you're talking about what distinguishes the biblical literature from the letters you get: statistical probability or predictive prophecy. The birthplace of Christ, Tebe Bethlehem. It was Bethlehem of Judea, Bethlehem Ephratah. Five hundred years before.
 
-[04:34:21] Art Bell:  
+[04:34:20] Art Bell:  
 Yeah, but here's the only problem with that whole theory, and that is that the letters that I'm getting today could be prophetic, but we wouldn't know that for four or five hundred years or a thousand years. So who's to say they're not prophetic? Nobody until it happens. So what is written today, if a thousand years from now turns out to be prophetic, would be seen as divine, inspirational material, wouldn't it? I think. West of the Rockies, you're on the air. Turn your radio off, please.
 
-[04:34:53] Caller 20:  
+[04:34:52] Caller 20:  
 Oh, okay. How you doing, Art?
 
-[04:34:55] Art Bell:  
+[04:34:54] Art Bell:  
 Better when your radio's off.
 
-[04:34:57] Caller 20:  
+[04:34:56] Caller 20:  
 Okay, it's off. Good for you. I'm sitting out here in my driveway listening to you. I had a suggestion for you. Maybe that could help, Bud.
 
-[04:35:08] Art Bell:  
+[04:35:07] Art Bell:  
 Okay.
 
-[04:35:09] Caller 20:  
+[04:35:08] Caller 20:  
 And what I was thinking was maybe to send him an edited copy of the tape from the show the other night, and put that in a player where he could put it out on his back porch or something and blast it so that maybe the Bigfoots could hear it.
 
-[04:35:28] Art Bell:  
+[04:35:27] Art Bell:  
 So they could hear it, huh?
 
-[04:35:29] Caller 20:  
+[04:35:28] Caller 20:  
 Yeah. And
 
-[04:35:33] Art Bell:  
+[04:35:32] Art Bell:  
 And you know, but wait, what if the Bigfoots haven't really known exactly that he was the one who killed Grandma and Grandpa? Once the show is out there, there wouldn't be any doubt left about it, would there?
 
-[04:35:46] Caller 20:  
+[04:35:45] Caller 20:  
 That's true.
 
-[04:35:47] Art Bell:  
+[04:35:46] Art Bell:  
 So you know, we could find him and the tape machine all bent around a phone pole somewhere.
 
-[04:35:53] Caller 20:  
+[04:35:52] Caller 20:  
 Yeah, we wouldn't want that either.
 
-[04:35:54] Art Bell:  
+[04:35:53] Art Bell:  
 I appreciate the suggestion, though. Thank you very much. First-time caller line, you're on the air. Hello.
 
-[04:36:01] Caller 21 (Colin):  
+[04:36:00] Caller 21 (Colin):  
 Hello, my name is Colin. Currently in Springfield, Missouri area.
 
-[04:36:07] Art Bell:  
+[04:36:06] Art Bell:  
 Okay, I can barely understand you. You're on a cell phone.
 
-[04:36:10] Caller 21 (Colin):  
+[04:36:09] Caller 21 (Colin):  
 Yes, I am. I'm in Springfield, Missouri area. Currently listening to on 1200 WOAI.
 
-[04:36:15] Art Bell:  
+[04:36:14] Art Bell:  
 That's a little better. Okay, WOAI.
 
-[04:36:16] Caller 21 (Colin):  
+[04:36:15] Caller 21 (Colin):  
 I'm sorry.
 
-[04:36:17] Art Bell:  
+[04:36:16] Art Bell:  
 WOAI San Antonio.
 
-[04:36:21] Caller 21 (Colin):  
+[04:36:20] Caller 21 (Colin):  
 Yes, sir. Oh, first-time caller, of course. Actually, on this line, been with you for about four years, though. Stuck with Coast to Coast during your little break there.
 
-[04:36:31] Art Bell:  
+[04:36:30] Art Bell:  
 Yes.
 
-[04:36:33] Caller 21 (Colin):  
+[04:36:32] Caller 21 (Colin):  
 Just glad to have you back, and love hearing your show. You keep me going many nights out here on the open road. Kind of curious, just in case I run across your RV out here, run along the road. Do you have a handle that you can find, CB?
 
-[04:36:47] Art Bell:  
+[04:36:46] Art Bell:  
 I haven't picked one yet.
 
-[04:36:49] Caller 21 (Colin):  
+[04:36:48] Caller 21 (Colin):  
 No.
 
-[04:36:49] Art Bell:  
+[04:36:48] Art Bell:  
 No, I haven't. I'll try and pick one. I'll tell you what. I'll try and pick one before I leave. How's that?
 
-[04:36:54] Caller 21 (Colin):  
+[04:36:53] Caller 21 (Colin):  
 Okay, that sounds like a good idea.
 
-[04:36:56] Art Bell:  
+[04:36:55] Art Bell:  
 And I'll get it on there. It would have to be something somewhat distinctive.
 
-[04:37:01] Caller 21 (Colin):  
+[04:37:00] Caller 21 (Colin):  
 Oh, of course.
 
-[04:37:02] Art Bell:  
+[04:37:01] Art Bell:  
 I'll figure out. I'll figure out some.
 
-[04:37:04] Caller 21 (Colin):  
+[04:37:03] Caller 21 (Colin):  
 Okay, that'd be great. Yeah, I keep trying to get my better half to call you. She's got a really interesting shadow person story, but I don't know. I think she's kind of nervous, but I'll get her on here one day.
 
-[04:37:16] Art Bell:  
+[04:37:15] Art Bell:  
 All right.
 
-[04:37:18] Caller 21 (Colin):  
+[04:37:17] Caller 21 (Colin):  
 In any case, the other question that I have for you, though, was I'm sure it's probably already been announced, but probably on a night that I wasn't able to catch the show. I was just kind of curious as to what did happen to Mike.
 
-[04:37:31] Art Bell:  
+[04:37:30] Art Bell:  
 Mike, Mike, you mean Mike Siegel?
 
-[04:37:35] Caller 21 (Colin):  
+[04:37:34] Caller 21 (Colin):  
 Uh-huh.
 
-[04:37:35] Art Bell:  
+[04:37:34] Art Bell:  
 Mike Siegel, I believe now is filling in or is about to be for Mike Reagan.
 
-[04:37:40] Caller 21 (Colin):  
+[04:37:39] Caller 21 (Colin):  
 Mike Reagan.
 
-[04:37:40] Art Bell:  
+[04:37:39] Art Bell:  
 Okay.
 
-[04:37:40] Caller 21 (Colin):  
+[04:37:39] Caller 21 (Colin):  
 Okay. I was just kind of curious about that. Wanted to call and let you know that I love your show.
 
-[04:37:46] Art Bell:  
+[04:37:45] Art Bell:  
 Thank you very much.
 
-[04:37:47] Caller 21 (Colin):  
+[04:37:46] Caller 21 (Colin):  
 And three years now.
 
-[04:37:47] Art Bell:  
+[04:37:46] Art Bell:  
 Okay, sir. Take care.
 
-[04:37:49] Caller 21 (Colin):  
+[04:37:48] Caller 21 (Colin):  
 Okay, you too. Right.
 
-[04:37:50] Art Bell:  
+[04:37:49] Art Bell:  
 That's. I think his next appearance is going to be filling in for Mike Reagan. Wildcard line, you're on the air. Hello.
 
-[04:37:57] Caller 22:  
+[04:37:56] Caller 22:  
 That's me. Aloha. How are you?
 
-[04:37:59] Art Bell:  
+[04:37:58] Art Bell:  
 I'm fine.
 
-[04:38:00] Caller 22:  
+[04:37:59] Caller 22:  
 Okay. We don't have to talk about Bible code today, right? Open mind.
 
-[04:38:04] Art Bell:  
+[04:38:03] Art Bell:  
 No, of course. You can talk about anything you want.
 
-[04:38:06] Caller 22:  
+[04:38:05] Caller 22:  
 Okay. Great. All right. Here's my question. Is it possible? If he hasn't answered it already, the next time you have Ed Dames on, or even the next remote viewer that you mentioned earlier. Yes. If there's anything anybody can do to keep from being spied on by a remote viewer, I mean now when I walk down the street and get that funny feeling of being watched, I have to wonder, is there a remote viewer looking at me? You know, are there these invisible eyes in the sky watching what I'm doing?
 
-[04:38:33] Art Bell:  
+[04:38:32] Art Bell:  
 Well, though, but if you listen to programs done with remote viewers, it's not like they're watching you on a spy camera or something. Remote viewers take on targets. Now, I suppose that you could be a target for a remote viewer, but I don't think the information would be particularly specific. In other words, a remote viewer might be able to sit in Moscow and draw you, or draw you doing something that you're doing.
 
-[04:38:58] Caller 22:  
+[04:38:57] Caller 22:  
 Exactly. That's what I'm worried about. I mean, I could be an anonymous person. Well, no, I couldn't be anonymous because they'd have to be targeting me.
 
-[04:39:05] Art Bell:  
+[04:39:04] Art Bell:  
 You know what? I'm a lot more worried about Echelon than I am remote viewers.
 
-[04:39:10] Caller 22:  
+[04:39:09] Caller 22:  
 But you're not a woman.
 
-[04:39:13] Art Bell:  
+[04:39:12] Art Bell:  
 Telling me that remote viewers can be perverts? Oh. So. Oh, I see.
 
-[04:39:19] Caller 22:  
+[04:39:18] Caller 22:  
 Yeah. So you're not a woman. You don't think like a woman, right?
 
-[04:39:22] Art Bell:  
+[04:39:21] Art Bell:  
 No, I don't. Oh.
 
-[04:39:23] Caller 22:  
+[04:39:22] Caller 22:  
 Okay. So. I let you go, but it's great to have you back.
 
-[04:39:26] Art Bell:  
+[04:39:25] Art Bell:  
 Okay. Well, thank you very much.
 
-[04:39:28] Caller 22:  
+[04:39:27] Caller 22:  
 Aloha.
 
-[04:39:29] Art Bell:  
+[04:39:28] Art Bell:  
 Take care. Aloha. Yeah, I guess it could be a detailed sketch of you in the shower. Or who knows, right? You know, I am going to have a remote viewer on tomorrow night. I think I'll ask about that. West of the Rockies, you're on the air. Hello.
 
-[04:39:46] Caller 23 (Dave):  
+[04:39:45] Caller 23 (Dave):  
 Yeah, Art. This is Dave from Las Vegas.
 
-[04:39:47] Art Bell:  
+[04:39:46] Art Bell:  
 Hi, Dave.
 
-[04:39:48] Caller 23 (Dave):  
+[04:39:47] Caller 23 (Dave):  
 How you doing?
 
-[04:39:49] Art Bell:  
+[04:39:48] Art Bell:  
 Fine.
 
-[04:39:50] Caller 23 (Dave):  
+[04:39:49] Caller 23 (Dave):  
 First of all, I got a question for you. Why does my phone only ring your number say twenty times, and then I get this operator coming on saying your party does not answer?
 
-[04:39:59] Art Bell:  
+[04:39:58] Art Bell:  
 Part of the new world order.
 
-[04:40:01] Caller 23 (Dave):  
+[04:40:00] Caller 23 (Dave):  
 It just is irritating.
 
-[04:40:02] Art Bell:  
+[04:40:01] Art Bell:  
 No, it's actually the phone company did that some number of years ago to ensure that people would not tie up their equipment ringing numbers for days on end. You know, like boyfriends trying to get hold of their girlfriends who aren't there, and so they just let it ring until they answer, even if it's twenty four hours later, three weeks
 
-[04:40:25] Caller 23 (Dave):  
+[04:40:24] Caller 23 (Dave):  
 Later.
 
-[04:40:25] Art Bell:  
+[04:40:24] Art Bell:  
 Yeah, that's right. That's that's the reason.
 
-[04:40:27] Caller 23 (Dave):  
+[04:40:26] Caller 23 (Dave):  
 Irritating. You think they go more than? I mean, if somebody tries to call your number, there's no way. Well, I got through, but there's usually no way.
 
-[04:40:36] Art Bell:  
+[04:40:35] Art Bell:  
 Here's the way I let me tell you how I look at it. All right, believe it or not, even though this is not going to satisfy you, it's the truth. If you're out there dialing and dialing and dialing and trying to get through, your odds of making it through are just as good the way I do it as if I were to, for example, have some call screener who took all the calls and put them on hold, and I just took one after another, and somebody was on hold for thirty or forty five minutes. Right. Your odds are exactly as good.
 
-[04:41:05] Caller 23 (Dave):  
+[04:41:04] Caller 23 (Dave):  
 Sure, sure, because I spent thirty five minutes at least trying to call you.
 
-[04:41:08] Art Bell:  
+[04:41:07] Art Bell:  
 Yeah, there you go. You bet. Hey, listen. This way. You see, the bottom line is, if you're on one of the non-toll lines, you're not getting charged for ringing, right? At least not yet. That'll probably be next. You watch. The phone companies will start charging people for ringing. I'll have to get a better job, I guess. For sure, we all will have.
 
-[04:41:26] Caller 23 (Dave):  
+[04:41:25] Caller 23 (Dave):  
 Yeah. Hey, listen. The reason I called you before about chaff up in the air, a local newscast. This one was black mold. Black mold. Yeah. Channel five, local station. In Las Vegas, yes.
 
-[04:41:41] Art Bell:  
+[04:41:40] Art Bell:  
 That's the Fox affiliate.
 
-[04:41:43] Caller 23 (Dave):  
+[04:41:42] Caller 23 (Dave):  
 Yes, it is. They had to move. I believe it was an elderly folks' home, and they had to move people out.
 
-[04:41:50] Art Bell:  
+[04:41:49] Art Bell:  
 Yeah, this thing is no joke. And you know, the answer you get from people when you ask them about black mold is, "Oh, you know, it's been around forever." Well, maybe, but you know what? It hasn't been having buildings evacuated. This is going on throughout the country. It's real serious stuff.
 
-[04:42:08] Caller 23 (Dave):  
+[04:42:07] Caller 23 (Dave):  
 Well, they called it on the news. They called it deadly. Deadly, yeah, is what they called it. Absolutely deadly, and no, but they didn't explain what it was. Other than black mold, I mean, they don't tell you anything. You know, where did it come from? That's right. What it is?
 
-[04:42:22] Art Bell:  
+[04:42:21] Art Bell:  
 You're absolutely right. And I don't remember when I was younger a whole lot of black mold stories. Do you?
 
-[04:42:28] Caller 23 (Dave):  
+[04:42:27] Caller 23 (Dave):  
 No, no, no, not at all. No, this is real recent. And I wish, you know, if you get a chance, you know, do a show or something. You know, because it's nationwide. I don't think it's just Las Vegas.
 
-[04:42:41] Art Bell:  
+[04:42:40] Art Bell:  
 Well, the problem is that when you consult the experts, they say yes, and they can identify the type of mold, but they act as though it's always been around. And I say, no, no, bull stuff. It has not, not, not at the magnitude we have it now.
 
-[04:42:57] Caller 23 (Dave):  
+[04:42:56] Caller 23 (Dave):  
 And what is it? And where did it come from? You know, those are real good questions.
 
-[04:43:01] Art Bell:  
+[04:43:00] Art Bell:  
 Well, behind your fridge. This is a fairly recent phenomena at this scale. There's absolutely no question about it. I've had I cannot tell you how many emails and faxes people describing buildings that have had to have been literally torn down because of this mold. It's awfully prolific, and I think awfully new. Wildcard line, you're on the air. Hello. Emails. I can't deal with that. First time caller line. You're on the air. Hello.
 
-[04:43:34] Caller 24 (Ray):  
+[04:43:33] Caller 24 (Ray):  
 Yes, this is Ray from Indianapolis.
 
-[04:43:37] Art Bell:  
+[04:43:36] Art Bell:  
 Ray, extinguish your radio, please.
 
-[04:43:38] Caller 24 (Ray):  
+[04:43:37] Caller 24 (Ray):  
 Yes, sir.
 
-[04:43:39] Art Bell:  
+[04:43:38] Art Bell:  
 Okay, go ahead.
 
-[04:43:40] Caller 24 (Ray):  
+[04:43:39] Caller 24 (Ray):  
 How are you this morning, Art?
 
-[04:43:41] Art Bell:  
+[04:43:40] Art Bell:  
 Fine, just fine.
 
-[04:43:42] Caller 24 (Ray):  
+[04:43:41] Caller 24 (Ray):  
 I just started listening to you not long ago. I'm from Indianapolis. Yes, sir. WIBC 1070.
 
-[04:43:47] Art Bell:  
+[04:43:46] Art Bell:  
 Right. There you go.
 
-[04:43:48] Caller 24 (Ray):  
+[04:43:47] Caller 24 (Ray):  
 And I didn't get to hear very much of your show this morning.
 
-[04:43:52] Art Bell:  
+[04:43:51] Art Bell:  
 Okay.
 
-[04:43:53] Caller 24 (Ray):  
+[04:43:52] Caller 24 (Ray):  
 But evidently it was very interesting.
 
-[04:43:55] Art Bell:  
+[04:43:54] Art Bell:  
 Very interesting. We do have some very interesting shows. I try.
 
-[04:44:00] Caller 24 (Ray):  
+[04:43:59] Caller 24 (Ray):  
 Have you ever talking about the Bible?
 
-[04:44:03] Art Bell:  
+[04:44:02] Art Bell:  
 You know, just before we get to that, people always accuse me of that. They say, "Oh, you're just trying to get ratings, and that's why you." Duh. Of course we're trying to get ratings. This is a radio program, and its advertisers and the network and everybody else likes ratings. So do television shows. So does all forms of media like ratings. And do we try to present interesting shows so we can get ratings? Yes, we do. No mystery there. So in answer to that accusation, I always say, "Duh." Mm-hmm. You know they level it like an allegation. You know, you're just trying to get ratings.
 
-[04:44:47] Caller 24 (Ray):  
+[04:44:46] Caller 24 (Ray):  
 Hey,
 
-[04:44:47] Art Bell:  
+[04:44:46] Art Bell:  
 Right, you are.
 
-[04:44:49] Caller 24 (Ray):  
+[04:44:48] Caller 24 (Ray):  
 I definitely did not mean it that way. Don't want you to take me out of context. Okay. I think your shows are very very interesting. Although I don't agree with everything I hear. Neither do I. You know, I'm a very open-minded person.
 
-[04:45:02] Art Bell:  
+[04:45:01] Art Bell:  
 I do. That's the whole point. I don't agree with everything I hear either.
 
-[04:45:06] Caller 24 (Ray):  
+[04:45:05] Caller 24 (Ray):  
 Mm-hmm.
 
-[04:45:06] Art Bell:  
+[04:45:05] Art Bell:  
 Anybody who would listen to my program collectively and agree with everything should be examined.
 
-[04:45:13] Caller 24 (Ray):  
+[04:45:12] Caller 24 (Ray):  
 Well, there's a saying: open-mindedness is mankind's ultimate virtue. Moreover, admitting his errors is mankind's most virtuous achievement.
 
-[04:45:22] Art Bell:  
+[04:45:21] Art Bell:  
 And the detractors would say, "And your mind should not be so open that your brains fall out."
 
-[04:45:27] Caller 24 (Ray):  
+[04:45:26] Caller 24 (Ray):  
 That's true.
 
-[04:45:27] Art Bell:  
+[04:45:26] Art Bell:  
 Anyway, go go ahead.
 
-[04:45:29] Caller 24 (Ray):  
+[04:45:28] Caller 24 (Ray):  
 Well, you know, this is I'm a first-time caller, and I've only listened to your show maybe for a couple of months, but I really do like it.
 
-[04:45:38] Art Bell:  
+[04:45:37] Art Bell:  
 Thank you.
 
-[04:45:38] Caller 24 (Ray):  
+[04:45:37] Caller 24 (Ray):  
 Even though a lot of it I consider a little bit of mystical, but there's a lot of things we don't have the answers to.
 
-[04:45:44] Art Bell:  
+[04:45:43] Art Bell:  
 That's for sure.
 
-[04:45:45] Caller 24 (Ray):  
+[04:45:44] Caller 24 (Ray):  
 Your show this evening or this morning, or it had something to do with the Bible and the Bible code.
 
-[04:45:50] Art Bell:  
+[04:45:49] Art Bell:  
 That's right. We had a debate among two scholars.
 
-[04:45:53] Caller 24 (Ray):  
+[04:45:52] Caller 24 (Ray):  
 A couple of years ago, I read a book called Jesus the Man. Has anyone ever mentioned that to you by Barbara Thiering?
 
-[04:46:02] Art Bell:  
+[04:46:01] Art Bell:  
 No.
 
-[04:46:04] Caller 24 (Ray):  
+[04:46:03] Caller 24 (Ray):  
 Well, she is a theologian, a professor of theology at the University of Sydney, or she was for twenty-one years.
 
-[04:46:10] Art Bell:  
+[04:46:09] Art Bell:  
 Right.
 
-[04:46:10] Caller 24 (Ray):  
+[04:46:09] Caller 24 (Ray):  
 It's an exceptionally interesting book, and she studied the Dead Sea Scrolls, the Septuagint, and several other things. And she's a PhD. Okay. And it she came up with an answer and a theory about there is a code, but it's not the code that the people are talking about on your show this morning.
 
-[04:46:29] Art Bell:  
+[04:46:28] Art Bell:  
 What is it?
 
-[04:46:30] Caller 24 (Ray):  
+[04:46:29] Caller 24 (Ray):  
 Well, it's a secret technique of writing, and it actually is an underlying way of writing, so the Romans would not know what they were talking to themselves about. The Nazis were being put out, especially in the gospel era, the good news era, which is what gospel means. And I just think if I get a chance, I'll call you back about this again and give you a little bit more information. But I'm just not prepared to do that at the time.
 
-[04:47:00] Art Bell:  
+[04:46:59] Art Bell:  
 All right, no, that's fine. By all means, gather together and hit me again.
 
-[04:47:03] Caller 24 (Ray):  
+[04:47:02] Caller 24 (Ray):  
 And so that the book is called Jesus the Man, that was sold in the United States as Jesus and the Riddle of the Dead Sea Scrolls.
 
-[04:47:12] Art Bell:  
+[04:47:11] Art Bell:  
 Oh, I'll be darned!
 
-[04:47:13] Caller 24 (Ray):  
+[04:47:12] Caller 24 (Ray):  
 And it came out in 1992.
 
-[04:47:16] Art Bell:  
+[04:47:15] Art Bell:  
 Well, you would need that title to go and find it on Amazon or wherever. Yeah,
 
-[04:47:19] Caller 24 (Ray):  
+[04:47:18] Caller 24 (Ray):  
 `Amazon.com`. It's been out of print for a long time. But she wrote two other books. One in 1996 called Jesus and the Apocalypse, and then the last one in '98 is the one I have in front of me here called The Book That Jesus Wrote, which is John's Gospel.
 
-[04:47:34] Art Bell:  
+[04:47:33] Art Bell:  
 All right, my friend. Thank you very much. Well, they. I don't know about Jesus writing it. If I heard everything correctly, it was about forty divinely inspired people. Wildcard line, you're on the air. Hello.
 
-[04:47:51] Caller 25:  
+[04:47:50] Caller 25:  
 Hi there. Hi. You were looking a while back while I was listening last night for an explanation of definition of time. Oh yes. Well, how about very simply a progression of events. Oh, calendar or
 
-[04:48:09] Art Bell:  
+[04:48:08] Art Bell:  
 Okay, a progression of events. Yeah. That's fair, I guess, but it still doesn't tell us about the nature of time. No. What I really want to know is, can we travel to previous? What would be the right word? It's previous linear, linear, linear presentation of events and future presentation of events. Does the nature of time include the ability to move within it?
 
-[04:48:40] Caller 25:  
+[04:48:39] Caller 25:  
 It would seem to me that eventually we will be able to figure that out. However, I think it may take us a while.
 
-[04:48:48] Art Bell:  
+[04:48:47] Art Bell:  
 Well, but here's the hook. If we're eventually going to be able to figure it out, even if it's a thousand years in our future, then if the nature of time is is like that, that means there are already people traveling back in time.
 
-[04:49:07] Caller 25:  
+[04:49:06] Caller 25:  
 Quite possibly, so.
 
-[04:49:08] Art Bell:  
+[04:49:07] Art Bell:  
 Right. Even to our current time, right?
 
-[04:49:14] Caller 25:  
+[04:49:13] Caller 25:  
 Mm-hmm. That's oh, even more to figure out to think about.
 
-[04:49:17] Art Bell:  
+[04:49:16] Art Bell:  
 Yeah, there would already be time travelers. Mm-hmm. So we only now have to decide what are the rules for the time travelers. Can they mess around with events, or are they just forced by the nature of time travel to observe events, essentially being invisible in any time other than their own.
 
-[04:49:37] Caller 25:  
+[04:49:36] Caller 25:  
 Yeah, because if they were happen to do something in a past time, would they eliminate themselves in the future?
 
-[04:49:46] Art Bell:  
+[04:49:45] Art Bell:  
 Yeah, or just change some little stupid thing that ends up being a cascade of events that changes eventually everything.
 
-[04:49:54] Caller 25:  
+[04:49:53] Caller 25:  
 Yeah,
 
-[04:49:54] Art Bell:  
+[04:49:53] Art Bell:  
 And or if you listen to our modern physicists, they will tell you no, they wouldn't change everything. What they would do is essentially create a new universe with the new events that occur, while we go sailing off happily into our predictable future. Predictable? Well, sure. Predictable. In other words, there's no way you can change in this universe what's going to happen. But if you go back and change something, you essentially, according to Doctor Kaku, last time he was on, right, would create a whole new universe where things happen differently. Listen, I got to scoot. Show's over. Tell everybody out there good night. Good night to the world. That's the way to do it. And maybe once the new world order is here, that'll be the only way you can do it. Good night to the world. All right. Well, that is it for this night. At any rate, thank you all. Tomorrow night, don't forget. This is really important. You don't want to miss the first hour of the program tomorrow night. If you're curious about what lies under the water off the coast of Cuba, tomorrow night at ten o'clock, Linda Moulton has a couple of interviews that'll blow you away from the high desert. Tata.
