@@ -209,7 +209,7 @@ It is fun, isn't it?
 And I've had a lot of adventures as a result of my interest in amateur radio. It also is the key to success in this life because I think there's any argument that the world is becoming more and more high tech. And amateur radio provides a youngster with the opportunity to get into high tech and to enjoy it and have fun at the same time as learning things that are going to be of enormous value as far as a career is concerned.
 
 [00:09:50] Art Bell:  
-No, I'll tell you something, Wayne. And this, I bet, is not discussed too frequently. But amateur radio is is kind of an old boys club, and there's a lot of networking that goes on. And I can tell you, in my career, Wayne, I know for a fact that I've received a number of jobs because I was a ham.
+No, I'll tell you something, Wayne. And this, I bet, is not discussed too frequently. But amateur radio is kind of an old boys club, and there's a lot of networking that goes on. And I can tell you, in my career, Wayne, I know for a fact that I've received a number of jobs because I was a ham.
 
 [00:10:10] Wayne Green:  
 Oh, so have I.
@@ -320,7 +320,7 @@ No, it hasn't. And anybody who's read your editorials in 73 for years knows that
 Well, I have a couple of them. One of the reasons that I enjoy putting out the magazine so much is that I have this defective gene which says, "Gee, if you're enjoying something, let's get some other people to enjoy it too, and have them have fun." And so that's a big part of my putting out 73 is because I am having so much fun, and I just have to share it.
 
 [00:16:21] Art Bell:  
-Well, look, if somebody wanted to get into ham radio, one of the very first questions you always get is, and it's a it's a valid question these days. I can't afford it. Old
+Well, look, if somebody wanted to get into ham radio, one of the very first questions you always get is, and it's a valid question these days. I can't afford it. Old
 
 [00:16:30] Wayne Green:  
 Fiddlesticks. Yeah, and I'm being polite.

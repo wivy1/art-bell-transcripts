@@ -1940,7 +1940,7 @@ Tampa's a pretty good sized market.
 Yes,
 
 [01:32:56] Art Bell:  
-If I'm a rock and roll broadcaster in Tampa and a commercial broadcaster, and I've got to pause every now and then to have a commercial broad broadcast that will finance what I'm doing.
+If I'm a rock and roll broadcaster in Tampa and a commercial broadcaster, and I've got to pause every now and then to have a commercial broadcast that will finance what I'm doing.
 
 [01:33:08] Pat Murphy:  
 That's right.
