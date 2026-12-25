@@ -1606,7 +1606,7 @@ Boy, we come in very well in Dawson Creek.
 Hi.
 
 [01:43:34] Art Bell:  
-What, what station do you listen to in Dawson Creek?
+What station do you listen to in Dawson Creek?
 
 [01:43:36] Caller 23 (Christopher):  
 I listen to KOMO out of Seattle.

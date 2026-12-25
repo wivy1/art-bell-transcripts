@@ -2228,7 +2228,7 @@ Well, I want to say something that's a little bit of a different tone, and then 
 David, we didn't make get make it happen tonight in terms of getting Dennis Tito on the air. We were actually close. I hope you'll keep working on it for me.
 
 [03:00:58] David Livingston:  
-Absolutely, definitely. I think that that your forum would be the absolute best for an interview with Dennis, and I hope I can help you make it happen.
+Absolutely, definitely. I think that your forum would be the absolute best for an interview with Dennis, and I hope I can help you make it happen.
 
 [03:01:06] Art Bell:  
 Okay.

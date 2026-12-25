@@ -2865,7 +2865,7 @@ When I answer the telephone and I say you're on the air, this has meaning.
 Oh, all right.
 
 [02:00:27] Art Bell:  
-Words have meaning. You're on the air means you're on the air, so you can't use language like that on the on the air.
+Words have meaning. You're on the air means you're on the air, so you can't use language like that on the air.
 
 [02:00:31] Caller 21 (Casey):  
 Oh, I'm sorry.
@@ -3011,7 +3011,7 @@ Oh, Madison, Wisconsin. Yes, Mike.
 And, well, one quick question and then a longer one. Does your Milwaukee station - is that going to carry you all the way to the end of the program because they chop you off for an hour here.
 
 [02:12:58] Art Bell:  
-Well, it's a matter of time zones, Mike. In other words, the program here on the, on the Pacific Coast goes until 4:00 a.m. There it would be 6, and most radio stations begin their, you know, their morning shows, right? Wake-up shows around 5. Yeah. So that's what happens.
+Well, it's a matter of time zones, Mike. In other words, the program here on the Pacific Coast goes until 4:00 a.m. There it would be 6, and most radio stations begin their, you know, their morning shows, right? Wake-up shows around 5. Yeah. So that's what happens.
 
 [02:13:16] Caller 24 (Mike):  
 Yeah, it's kind of sad because we never, you know, I never know what's going on for that final period of time and well, irrelevant.

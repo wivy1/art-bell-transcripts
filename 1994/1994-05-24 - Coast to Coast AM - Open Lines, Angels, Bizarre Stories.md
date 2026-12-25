@@ -2574,7 +2574,7 @@ When I said socially irresponsible, Art, I mean I am a firm believer that of gov
 All right. Well, let's even throw in motherhood and apple pie and done with it? And now let's let's see what you mean by socially irresponsible.
 
 [02:27:18] Caller 30:  
-Well, yes. I'm calling you from Seattle. Now I've switched over in my little radio that I got from your your company back there. That little port of Portavision or whatever it's called.
+Well, yes. I'm calling you from Seattle. Now I've switched over in my little radio that I got from your company back there. That little port of Portavision or whatever it's called.
 
 [02:27:29] Art Bell:  
 C. Crane.

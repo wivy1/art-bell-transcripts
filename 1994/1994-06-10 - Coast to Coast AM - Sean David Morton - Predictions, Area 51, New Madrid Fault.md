@@ -675,7 +675,7 @@ I can arrange it.
 I know Coast to Coast Productions. I think is putting it together, and I've had some people try to get in touch with them. If you could, if you could, if you could arrange it, I'd certainly love to be on, Art. If you have any pull over there, I'd really appreciate it.
 
 [01:07:56] Art Bell:  
-Well, I know the director of the program is a fan of the of the show, and he's listening right now. How's that?
+Well, I know the director of the program is a fan of the show, and he's listening right now. How's that?
 
 [01:08:02] Sean David Morton:  
 Okay, great. Well, I sent them off a package of newsletters in which I'd predicted the Northridge quake. I predicted the actions that are happening in Korea. I had predicted.
@@ -915,7 +915,7 @@ Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK
 It absolutely is. Good morning everybody, and a lot of stations now join us, and so I'm going to have to do a little catch up here. I will begin by, I guess, warning you that I have a guest. It is a warning. His name is Sean Morton, and it is a warning because of some of the because of the nature of some of the things that he's saying, predicting and talking about. If you are disturbed by hearing predictions, if you are disturbed by hearing things that challenge you, then this would be a good opportunity for you to tune out. This is a very interesting individual, a BA in political science, a Bachelor of Fine Arts in drama, the London Academy of Music and Dramatic Arts, the British University of Cairo, Egypt, and a man who lived in a Tibetan monastery at the foot of Mount Everest for seven months, a man who spent time with lived in the compound with the Dalai Lama, somebody who's worked on Star Trek and Star Trek: The Next Generation, and has been intimately involved in any number of UFO issues, the Billy Meier case, for one. He has a psychic background, and he's just a fascinating individual. His name is Sean Morton, and we're going to go back to him right now. We've been talking for two hours. It would be impossible to catch you up on everything. We spent an hour, the first, on Area 51. The second has been spent primarily in discussing predictions. I should tell you that Sean has co-authored a book with my guest the other evening, Vance, who was one of the military six. He's co-author of a book with Vance, and now once again Sean Morton. Sean, I had to go through that because we've got a lot of affiliates just joining.
 
 [01:28:45] Sean David Morton:  
-Well, thank you, Art, and like I say, I'm just thoroughly enjoying myself. You're you're just I once again I can't state I can't say enough nice things about you. You're you're a fabulous host and a very very talented man, and I really do appreciate you having me on the show.
+Well, thank you, Art, and like I say, I'm just thoroughly enjoying myself. You're you're just I once again I can't state I can't say enough nice things about you. You're a fabulous host and a very very talented man, and I really do appreciate you having me on the show.
 
 [01:28:57] Art Bell:  
 Thank you. Two questions, both of them in by fax, Sean.
@@ -978,7 +978,7 @@ Okay. This is what I'm laying down, and this is basically what I'm writing the n
 Oh, by all means, please do.
 
 [01:33:59] Sean David Morton:  
-Okay, because I just got a I got I got a call from Channel Nine. I have a an old girlfriend that runs the news desk over there, and she called me and said, Ah, I've got a witness of somebody that actually saw this happen. So she's going to interview her, and then I'll get a hold of her, and then I'll I'll slide her over to you.
+Okay, because I just got a I got I got a call from Channel Nine. I have a an old girlfriend that runs the news desk over there, and she called me and said, Ah, I've got a witness of somebody that actually saw this happen. So she's going to interview her, and then I'll get a hold of her, and then I'll slide her over to you.
 
 [01:34:12] Art Bell:  
 Please do, and touch on one other thing for me, Sean.
@@ -2028,7 +2028,7 @@ I presume. I Wendell, you know Wendell prints the books himself, and he only mak
 Oh, because we have followed the thing with Billy Meier since 1980, and I mean the whole thing is just totally fascinating. And you know they've had a real hard time trying to debunk any of his stuff, even you know under scientific evaluation.
 
 [02:42:18] Sean David Morton:  
-Oh, there's so much proof. There's metal samples, scientists. There's you know there's all kinds of stuff. And and plus, like I said, we're we're in the process of putting the movie together now with two of the biggest producers in in Hollywood.
+Oh, there's so much proof. There's metal samples, scientists. There's you know there's all kinds of stuff. And plus, like I said, we're in the process of putting the movie together now with two of the biggest producers in Hollywood.
 
 [02:42:30] Caller 15 (Carol):  
 So any idea when that might be coming out?

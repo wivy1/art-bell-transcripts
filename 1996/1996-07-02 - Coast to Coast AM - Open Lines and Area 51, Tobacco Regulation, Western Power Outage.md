@@ -809,7 +809,7 @@ And it'd be a pretty amazing bunch of information because I also reference back 
 Yes, sir.
 
 [01:08:00] Caller 15:  
-And it seems like that that may have some aspect to it as well. And I just want to say a cheerio to Keith because he's doing a great job on your your website.
+And it seems like that that may have some aspect to it as well. And I just want to say a cheerio to Keith because he's doing a great job on your website.
 
 [01:08:11] Art Bell:  
 He certainly is.

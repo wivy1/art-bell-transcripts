@@ -1478,7 +1478,7 @@ Well, that's, that's the interpretation some people have made of the film. It's 
 All right, the phone lines are burning up, so let's try it again. East of the Rockies, you're on the air with Bob Shell.
 
 [01:29:00] Caller 8:  
-Yeah, can I, can I cut my radio down?
+Yeah, can I cut my radio down?
 
 [01:29:02] Art Bell:  
 Yeah, just cut it down. Turn it off, actually, please, and then tell us from where you are calling.
@@ -2265,7 +2265,7 @@ Yes, hello.
 Yes.
 
 [02:17:35] Art Bell:  
-Turn your, turn your radio off for us, please.
+Turn your radio off for us, please.
 
 [02:17:37] Caller 18:  
 Yes, it's off.
