@@ -3341,7 +3341,7 @@ Yes.
 And I noticed on the Global Surveyor pictures, especially that when you look at it from the west, it looks oddly symmetrical, not perfectly so. But when you look at each of the slopes of it, it looks like it maybe was symmetrical. Also, looks like it took a huge pounding from the right, almost a hole in it. I don't know. You can especially again see it from the Global Surveyor. Anyway, I was just wondering if you had happened to notice that or had any comments on that?
 
 [03:42:29] Richard C. Hoagland:  
-There's a lot of things in the Cydonia region that we haven't had time to look at carefully and plot out mathematically. But I would not be surprised if that's another reshaped or former ruin or something of that nature. I mean, this whole region is so interesting and is so exquisitely interconnected mathematically that I don't think we've mined maybe ten percent of what's ultimately there.
+There's a lot of things in the Cydonia region that we haven't had time to look at carefully and plot out mathematically. But I would not be surprised if that's another reshaped or former ruin or something of that nature. I mean, this whole region is so interesting and is so exquisitely interconnected mathematically that I don't think we've mined maybe 10% of what's ultimately there.
 
 [03:42:51] Art Bell:  
 All right, on the international line, you're on the air with Richard C. Hoagland. Where are you calling from, please?

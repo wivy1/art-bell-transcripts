@@ -2122,7 +2122,7 @@ Yeah, and I think there's some truth to that, don't you?
 There may well be. I know I'm nowhere near it.
 
 [01:51:06] Caller 31 (Sharon):  
-Well, I do have to say something too. Well, just maybe it's kind of these shows kind of opened my mind a little more. I just recently became a Roman Catholic earlier this year. I'm an adult, obviously, but was baptized as an adult. And i'm learning. I'm still learning about the faith to a large degree. There's so much to learn, but this is something that I never really considered because this gentleman seemed to be so insightful. He had quite the career before he decided to write this book as a doctor, and some of the things he was saying just really made me stop and think about how, for example, ignorance leads to knowledge, or suffering leads to bliss.
+Well, I do have to say something too. Well, just maybe it's kind of these shows kind of opened my mind a little more. I just recently became a Roman Catholic earlier this year. I'm an adult, obviously, but was baptized as an adult. And I'm learning. I'm still learning about the faith to a large degree. There's so much to learn, but this is something that I never really considered because this gentleman seemed to be so insightful. He had quite the career before he decided to write this book as a doctor, and some of the things he was saying just really made me stop and think about how, for example, ignorance leads to knowledge, or suffering leads to bliss.
 
 [01:51:54] Art Bell:  
 Ignorance leads to knowledge, and suffering leads to bliss.

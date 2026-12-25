@@ -1331,7 +1331,7 @@ We really don't know, but it is whether I often think it was if it was an accide
 We don't know, but we sure know it was a murder.
 
 [01:02:44] David B. Sereda:  
-But it's one thing I'll tell you about cold fusion, and this is a concern for national security. And Hoagland brought the point up, but didn't finish it. And that is that cold fusion, deuterium-deuterium is 3.67 MeV, but 33 percent radioactive neutrons, and when you have a new a radioactive neutron source, you can use it to potentially breed plutonium from uranium. But I don't know if the neutrons are strong enough in cold fusion. 3.67 MeV. It would take an awfully long time, but you could probably do it, and that would mean it would pose a security threat for terrorism. You wouldn't want a rogue nation learning how to build one of these and having their own neutron source. But with helium-3, there are no neutrons. There's no gamma rays. There's no X rays. There's nothing other than pure energy.
+But it's one thing I'll tell you about cold fusion, and this is a concern for national security. And Hoagland brought the point up, but didn't finish it. And that is that cold fusion, deuterium-deuterium is 3.67 MeV, but 33% radioactive neutrons, and when you have a new a radioactive neutron source, you can use it to potentially breed plutonium from uranium. But I don't know if the neutrons are strong enough in cold fusion. 3.67 MeV. It would take an awfully long time, but you could probably do it, and that would mean it would pose a security threat for terrorism. You wouldn't want a rogue nation learning how to build one of these and having their own neutron source. But with helium-3, there are no neutrons. There's no gamma rays. There's no X rays. There's nothing other than pure energy.
 
 [01:03:35] Art Bell:  
 Well, you know who heads up CSETI, right?
@@ -2135,7 +2135,7 @@ And I have been on this project for approximately the last five and a half years
 Five and a half years, David. This is a very unusual opportunity. I mean, what would you say? I mean, here you are, my guest. What do you say to a caller like this?
 
 [02:17:52] David B. Sereda:  
-Well, I try to be 100 percent open-minded. I would ask him. I'd ask you that: Have you seen the craft do anything, or is it dismantled? Does it activate in any kind of a state? Has it anyone done studies onto it into its energy and propulsion system?
+Well, I try to be 100% open-minded. I would ask him. I'd ask you that: Have you seen the craft do anything, or is it dismantled? Does it activate in any kind of a state? Has it anyone done studies onto it into its energy and propulsion system?
 
 [02:18:09] Caller 1 (John Doe):  
 As far as I can tell from the propulsion systems, I'm no expert, but from the scientists that I've seen studying it, if you will, they tell me that the propulsion system is dead. That apparently, when it crashed, it was on its last legs, if you will, and it was more or less. I guess when it entered our atmosphere, it was more or less on its last legs, and it. What they from what I've heard, they said that it was basically a trinium and hydrogen combination that powered it. I've no scientists, but that's what I overheard them say.

@@ -740,7 +740,7 @@ Yes.
 You know, some of those have built-in filters. Obviously, they have to be able to filter viruses, and you can buy those for 8 to 10 bucks, and I think people should carry those literally with them if they're going to be in, you know, going to work. No one needs to know you've got it, but even that inhalation anthrax is going to be the most difficult part to deal with. The two postal workers who died, and you know, look at that-they know it's anthrax. They're saying they're waiting for the test.
 
 [01:22:03] Art Bell:  
-Yeah, what do they say about the? It's 90 percent fatal, or something like that.
+Yeah, what do they say about the? It's 90% fatal, or something like that.
 
 [01:22:08] Stephen Quayle:  
 Actually, it's more. You know, all the fatality figures, and I've talked these. Most of people say without heroic efforts, it's almost 100% fatal. That's pretty scary. Pneumonic plague, meaning you're inhaling it as opposed to just getting it into your bloodstream, is 100% fatal.

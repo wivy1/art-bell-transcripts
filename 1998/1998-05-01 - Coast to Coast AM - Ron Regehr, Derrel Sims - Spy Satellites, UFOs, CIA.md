@@ -925,7 +925,7 @@ Good morning, Art. It's Darren in Winnipeg.
 Hello.
 
 [00:47:50] Caller 12 (Darren):  
-Hello. Yeah. a few things I wanted to throw your way there. first of all, a suggestion for a guest to get somebody calling on about Jack Van Impe.
+Hello. Yeah. A few things I wanted to throw your way there. First of all, a suggestion for a guest to get somebody calling on about Jack Van Impe.
 
 [00:48:00] Art Bell:  
 Yes.
@@ -1117,7 +1117,7 @@ I just want to say about your show, and I want to say something about how you ca
 Okay.
 
 [00:53:09] Caller 14:  
-I was at a Columbia physics seminar recently. it was the Robert Serber Memorial Symposium. The opening remarks were given by the physics chairman, and there were four other guys who talked about particle physics.
+I was at a Columbia physics seminar recently. It was the Robert Serber Memorial Symposium. The opening remarks were given by the physics chairman, and there were four other guys who talked about particle physics.
 
 [00:53:24] Art Bell:  
 Yes.

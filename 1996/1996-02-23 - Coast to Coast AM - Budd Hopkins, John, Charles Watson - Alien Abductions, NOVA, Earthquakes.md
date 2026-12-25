@@ -479,7 +479,7 @@ Yes, I did, and they never. You think that a science program investigating somet
 Um, any history, John, of mental illness?
 
 [01:07:41] John Velez:  
-No, sir. I'm a 47-year-old man i have i've been married for 27 years i've raised uh two beautiful children to adulthood. My daughter's 23. She just recently made me a granddad. My son is 21. I've earned a living as a graphic artist most of my adult life. I'm a homeowner. I've lived my life in an almost aggressively normal way. The only unusual thing going on in my life has to do with these alien encounters. Other than that, you couldn't tell me apart from John Q. on the street.
+No, sir. I'm a 47-year-old man. I have I've been married for 27 years. I've raised uh two beautiful children to adulthood. My daughter's 23. She just recently made me a granddad. My son is 21. I've earned a living as a graphic artist most of my adult life. I'm a homeowner. I've lived my life in an almost aggressively normal way. The only unusual thing going on in my life has to do with these alien encounters. Other than that, you couldn't tell me apart from John Q. on the street.
 
 [01:08:22] Art Bell:  
 All right, you two, listen. We've only got a few moments left, but I want to let a couple of people ask questions. West of the Rockies, you're on the air with Budd Hopkins and John. Where are you, please?

@@ -506,7 +506,7 @@ Oh, I can show you how to boost a remote control. That's not so hard.
 I don't know if they're coded to individual devices to avoid crosstalk. You have to in people with pacemakers. You have to pay a lot of attention that you're not affecting the pacemaker if you're going to use a spinal cord stimulator in the same patient, you need to make sure that the two devices are not keyed by the same remote.
 
 [00:36:52] Art Bell:  
-Yeah. Oh, that makes absolute sense. This device does not perhaps have as much application in men, or do men just not have as much of a problem in this area? Thirty percent of women over thirty don't orgasm or never do. Then what about men? Are there any stats about men?
+Yeah. Oh, that makes absolute sense. This device does not perhaps have as much application in men, or do men just not have as much of a problem in this area? 30% of women over thirty don't orgasm or never do. Then what about men? Are there any stats about men?
 
 [00:37:12] T. Stuart Meloy:  
 I don't know. I guess the you know you'd be looking at things like ejaculatory incontinence that sort of thing. Frankly, I don't know the statistics on that from the anecdotes in my field. It is effective in men. I personally have never observed it in a man. So, you know, other than just saying I've heard other people tell me yes, it works in men. That's the best I can do.

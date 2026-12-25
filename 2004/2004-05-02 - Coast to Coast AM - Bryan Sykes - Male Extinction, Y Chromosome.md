@@ -576,10 +576,10 @@ Seven percent, all right.
 Well, that is startling. And is it going to be a linear deterioration, or will the process at some point go through a sudden acceleration? Or between now and 100- or 125,000 years, is going to be linear, more and more and more infertile men?
 
 [01:01:16] Bryan Sykes:  
-Yes, I think so. I think it will. If Y chromosomes are completely rendered completely infertile by mutation, then they won't get further because they clearly won't have any sons. But there are mutations which reduce fertility, and those are the ones that will get through to the next generation. But will produce males that are less fertile than their fathers, and that's the accumulated effect, which I believe will mean that in that sort of time frame that we've been talking about, that fertility will decrease to a level of about one percent of what it is now. And I've when that point is reached, I'd call that a day for the Y chromosome.
+Yes, I think so. I think it will. If Y chromosomes are completely rendered completely infertile by mutation, then they won't get further because they clearly won't have any sons. But there are mutations which reduce fertility, and those are the ones that will get through to the next generation. But will produce males that are less fertile than their fathers, and that's the accumulated effect, which I believe will mean that in that sort of time frame that we've been talking about, that fertility will decrease to a level of about 1% of what it is now. And I've when that point is reached, I'd call that a day for the Y chromosome.
 
 [01:02:06] Art Bell:  
-Those are going to be a very popular one percent, aren't they? And there's going to be a lot of times.
+Those are going to be a very popular 1%, aren't they? And there's going to be a lot of times.
 
 [01:02:13] Bryan Sykes:  
 Well, I don't know. I mean, I don't know. They're going to be there. That's that. There's going to be men around, but they're not going to be. They're going to be very infertile.

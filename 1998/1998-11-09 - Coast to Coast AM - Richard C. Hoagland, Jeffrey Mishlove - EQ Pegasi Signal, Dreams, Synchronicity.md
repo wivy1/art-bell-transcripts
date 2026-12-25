@@ -1405,7 +1405,7 @@ Anything goes, huh?
 Yeah.
 
 [01:35:50] Art Bell:  
-All right. Well, I must warn you that I don't screen calls, and so that's exactly what you're going to get is anything. If you're ready, let's try it. First-time caller line, You're on the air with Dr. Mishlove. Hi.
+All right. Well, I must warn you that I don't screen calls, and so that's exactly what you're going to get is anything. If you're ready, let's try it. First-time caller line, you're on the air with Dr. Mishlove. Hi.
 
 [01:36:02] Caller 1 (Kim):  
 Hi. My name is Kim. I'm from Sylmar.
@@ -2659,7 +2659,7 @@ Wow, that is completely bizarre. In other words, doctor, opposite side of the ba
 There is a phenomenon known as mutual dreaming, where people can enter into each other's dreams. And in fact, there's a book out about the subject. I did a television interview with the author, Linda Magallón. But what I haven't ever heard of are people who are having mutual dreams and also talking in their sleep to each other. That's a new wrinkle on the phenomenon, but it sounds to me plausible.
 
 [02:55:13] Art Bell:  
-Wow, that sure is a new wrinkle. Wildcard line, You're on the air with Dr. Mishlove. Hi.
+Wow, that sure is a new wrinkle. Wildcard line, you're on the air with Dr. Mishlove. Hi.
 
 [02:55:18] Caller 22 (Marie):  
 Hello.

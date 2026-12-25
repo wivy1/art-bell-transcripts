@@ -254,7 +254,7 @@ Yeah, I oh good. Okay, you're able to do. Yeah, please do that. It's under what'
 Right.
 
 [00:28:20] Art Bell:  
-Okay. Good. Back to these, whatever they are. you know, we are obviously being visited, or there's some concern about us, or oh, you know, I mean, who knows? Maybe we're a tourist stop or something.
+Okay. Good. Back to these, whatever they are. You know, we are obviously being visited, or there's some concern about us, or oh, you know, I mean, who knows? Maybe we're a tourist stop or something.
 
 [00:28:36] Brad Steiger:  
 Sure, sure.

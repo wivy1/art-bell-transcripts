@@ -97,7 +97,7 @@ Yes.
 I kind of enjoyed it.
 
 [00:27:28] Art Bell:  
-Oh yeah, it's a lot of fun. it is a lot of fun. Now, what I've noticed is that, in Europe and in even in Asia,
+Oh yeah, it's a lot of fun. It is a lot of fun. Now, what I've noticed is that, in Europe and in even in Asia,
 
 [00:27:36] Caller 2 (Mike):  
 yes,

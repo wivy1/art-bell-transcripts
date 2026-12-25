@@ -3379,7 +3379,7 @@ Good. I appreciate your candidness, and you're just not satisfied with topical a
 No.
 
 [03:16:22] Caller 43:  
-I was listening to your guest on earlier, and he's typical of so many religious leaders. you know, they never really address the real questions in life.
+I was listening to your guest on earlier, and he's typical of so many religious leaders. You know, they never really address the real questions in life.
 
 [03:16:34] Art Bell:  
 Like what?

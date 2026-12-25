@@ -1168,7 +1168,7 @@ Happy fiftieth.
 Yes, yes,
 
 [01:18:29] Caller 15 (Frances):  
-Yes. Yeah, and You know that black cape-it's par for the course.
+Yes. Yeah, and you know that black cape-it's par for the course.
 
 [01:18:32] Art Bell:  
 And
@@ -1267,7 +1267,7 @@ And
 I am sending the materials tomorrow,
 
 [01:21:15] Art Bell:  
-As we speak. all right. Listen, are you still working?
+As we speak. All right. Listen, are you still working?
 
 [01:21:20] Caller 16 (The Conservative Nightmare):  
 Oh yes.

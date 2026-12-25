@@ -894,7 +894,7 @@ Yes. Anyway, reason I'm calling is about my daughter.
 Your daughter.
 
 [01:02:59] Caller 7 (Ken):  
-Yes. she talked to her grandmother. Her grandmother has been dead for five years now.
+Yes. She talked to her grandmother. Her grandmother has been dead for five years now.
 
 [01:03:06] Art Bell:  
 Have you, have you seen the sixth sense yet?
@@ -1333,7 +1333,7 @@ The Grim Reaper. The only thing I could think of. I used to laugh when people te
 Ho
 
 [01:20:28] Art Bell:  
-Ho ho! Well then, ho ho ho! Indeed, the Grim Reaper, no face. you you know what that would mean to me if I was you?
+Ho ho! Well then, ho ho ho! Indeed, the Grim Reaper, no face. You you know what that would mean to me if I was you?
 
 [01:20:37] Caller 10:  
 I don't know.
@@ -1820,7 +1820,7 @@ Thank you so much for the call, hon.
 You're welcome. Thank you for letting us do this.
 
 [01:41:58] Art Bell:  
-Yeah, you bet. Take care. Oh man. oh man, and there was no arm in it. West of the Rockies, you're on the air without a lot of time here.
+Yeah, you bet. Take care. Oh man. Oh man, and there was no arm in it. West of the Rockies, you're on the air without a lot of time here.
 
 [01:42:10] Caller 15:  
 Hello.
@@ -2057,7 +2057,7 @@ And there's two incidents. One that happened before he passed away, and another 
 Okay.
 
 [01:50:34] Caller 17 (Valerie):  
-The one Brian was eight years old when he died of leukemia last February. Oh. he was diagnosed when he was three, and so of course he spent lots of his life in the hospital.
+The one Brian was eight years old when he died of leukemia last February. Oh. He was diagnosed when he was three, and so of course he spent lots of his life in the hospital.
 
 [01:50:43] Art Bell:  
 Sure.

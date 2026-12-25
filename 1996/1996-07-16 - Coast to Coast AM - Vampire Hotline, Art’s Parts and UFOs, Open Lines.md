@@ -3609,7 +3609,7 @@ Hi. Yeah. You're right about the the pyramid. They said that they did not pour m
 That's
 
 [03:20:53] Caller 53:  
-Right. And about the head and the beard. they said that the word beard derived from something meaning head, and they mistook it for head.
+Right. And about the head and the beard. They said that the word beard derived from something meaning head, and they mistook it for head.
 
 [03:20:59] Art Bell:  
 Ah, good, good, because I wouldn't touch that one with a ten foot pole.

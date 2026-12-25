@@ -74,7 +74,7 @@ Good evening.
 Good evening.
 
 [00:21:43] Caller 2 (Jim):  
-Art, it's been a long time since I talked to you. this is Jim from the Bradshaw Mountains of Arizona.
+Art, it's been a long time since I talked to you. This is Jim from the Bradshaw Mountains of Arizona.
 
 [00:21:47] Art Bell:  
 Hi, Jim.
@@ -1308,7 +1308,7 @@ All right. I got prepared for bed and I went to bed and I woke up and I was in i
 A ship.
 
 [01:24:43] Caller 18:  
-And They they aren't the way that people say that they were mean and cruel to them, you know.
+And they they aren't the way that people say that they were mean and cruel to them, you know.
 
 [01:24:51] Art Bell:  
 They.

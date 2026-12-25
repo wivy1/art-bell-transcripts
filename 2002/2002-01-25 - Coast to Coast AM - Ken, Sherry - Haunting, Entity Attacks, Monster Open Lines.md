@@ -695,7 +695,7 @@ It did. Greg and Jamie had moved out, and that was the point where it started ge
 Okay.
 
 [00:39:39] Ken:  
-And after he had left, the activity started picking up. this one friend of ours, she come over and had like some ideas on how to get rid of, you know, the ghost in the house or whatever it was.
+And after he had left, the activity started picking up. This one friend of ours, she come over and had like some ideas on how to get rid of, you know, the ghost in the house or whatever it was.
 
 [00:39:52] Art Bell:  
 Right.

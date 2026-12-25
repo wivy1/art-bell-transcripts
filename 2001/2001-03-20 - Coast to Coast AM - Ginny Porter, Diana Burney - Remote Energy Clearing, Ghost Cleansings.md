@@ -2663,7 +2663,7 @@ It was probably was a pile of something with eyes in it.
 Something that I didn't want to hang out to find out.
 
 [02:35:05] Art Bell:  
-Now I don't like glowing red eyes, sir, and I appreciate the story. And I also appreciate the fact that you walked away. By the way, here's a 2051 headline: Dick Clark to host 2051 New Year's Eve celebration in Times Square. First-time caller line, You're on the air.
+Now I don't like glowing red eyes, sir, and I appreciate the story. And I also appreciate the fact that you walked away. By the way, here's a 2051 headline: Dick Clark to host 2051 New Year's Eve celebration in Times Square. First-time caller line, you're on the air.
 
 [02:35:24] Caller 20:  
 Yes, you know I was listening from Park City, Utah, off the internet.

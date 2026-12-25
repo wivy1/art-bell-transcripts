@@ -3065,7 +3065,7 @@ Yeah. No, he has a picture book. He does. He has a picture. He went into the des
 Really?
 
 [02:50:25] Caller 39:  
-And he's selling it for twenty five bucks or something. I don't know.
+And he's selling it for 25 bucks or something. I don't know.
 
 [02:50:28] Art Bell:  
 The Don Imus Rock Book.

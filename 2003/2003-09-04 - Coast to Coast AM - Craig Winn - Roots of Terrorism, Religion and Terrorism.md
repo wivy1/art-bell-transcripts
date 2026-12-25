@@ -356,7 +356,7 @@ Good evening, boy. It's my pleasure to be with you. You're the king of late nigh
 It is an honor to be here, actually. Thank you. I'm probably going to twist all of your questions out of the proper order here. The first thing I'm really quite curious about is *Tea with Terrorists*. Why? Why would you? Why did you decide? Well, no. Even before I ask you that, let me go back. What the hell is a vapor billionaire? I mean, you were a billionaire for a little while.
 
 [00:48:28] Craig Winn:  
-I was indeed. Well, that's that's what my stock certificates said. Anyway, if you when you found a company, you you own 100% of the shares, and you gradually give up a percentage as you raise money. I raised 300 million dollars for for Value America, and by the time I had finished raising money, I owned about forty-five percent of the of the company, and when we went public, if you multiply my number of shares times the, I think it was seventy some odd dollars a share, I was worth well over a billion dollars.
+I was indeed. Well, that's that's what my stock certificates said. Anyway, if you when you found a company, you you own 100% of the shares, and you gradually give up a percentage as you raise money. I raised 300 million dollars for for Value America, and by the time I had finished raising money, I owned about 45% of the of the company, and when we went public, if you multiply my number of shares times the, I think it was seventy some odd dollars a share, I was worth well over a billion dollars.
 
 [00:48:57] Art Bell:  
 What does that feel like?
@@ -833,7 +833,7 @@ All right,
 And then I think the American people would have been patient enough if the President United States had said, "I'm going to read to you from these books, and I'm going to tell you why these guys are killing us." Now that does not mean that we need to go out and hate Muslims. Absolutely the opposite. In fact, we need to love Muslims. We've got to love Muslims enough to free them from this.
 
 [01:30:39] Art Bell:  
-Well, you've already qualified what you've said sufficiently. I think. I mean, if 95 percent understanding it in very fundamentalist way would walk away from it. Then, then you're not casting them all. No, but that's fine. Then I love it. Okay, so then, still, understand with the understanding you now have, Craig, how would you have us, should you be president, deal with this threat? What should we be doing versus what we have done?
+Well, you've already qualified what you've said sufficiently. I think. I mean, if 95% understanding it in very fundamentalist way would walk away from it. Then, then you're not casting them all. No, but that's fine. Then I love it. Okay, so then, still, understand with the understanding you now have, Craig, how would you have us, should you be president, deal with this threat? What should we be doing versus what we have done?
 
 [01:31:09] Craig Winn:  
 Well, the first thing that you would do is to understand the nature of the doctrine that causes men to behave such so madly.

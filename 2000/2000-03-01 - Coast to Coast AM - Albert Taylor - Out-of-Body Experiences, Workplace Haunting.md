@@ -1219,7 +1219,13 @@ In other words, that the nature of contrails has.
 Or altitude or.
 
 [01:15:56] Art Bell:  
-No, that would you agree that some contrails aren't aren't just contrails? Yes. Yes. You do you do agree?
+No, that would you agree that some contrails aren't aren't just contrails?
+
+[01:16:04] Albert Taylor:  
+Yes. Yes.
+
+[01:16:06] Art Bell:  
+You do you do agree?
 
 [01:16:06] Albert Taylor:  
 Yes. Yes. There there's a the contrail that you would see off the tips of the wing of a passenger liner.

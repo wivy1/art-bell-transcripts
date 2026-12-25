@@ -2627,7 +2627,7 @@ Okay, Ben. You know what you're up against here, right?
 Yeah.
 
 [02:29:11] Art Bell:  
-Kansas City Socialist. All right. here he is, Kansas City socialist, on the left. Are are we ready on the right? Yep.
+Kansas City Socialist. All right. Here he is, Kansas City socialist, on the left. Are are we ready on the right? Yep.
 
 Ready on the left?
 

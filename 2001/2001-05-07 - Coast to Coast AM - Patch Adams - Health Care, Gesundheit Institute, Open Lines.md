@@ -77,7 +77,7 @@ And the message of our society, and implied in the statement of the show, *Who W
 Well, I'm not. You know what? I'm not sure that's as universally true as it was. I think it's generally true, but I think that there are changes that are beginning to take place in... with regard to people's spirituality. You notice any of that?
 
 [00:07:38] Patch Adams:  
-Well, I mean, on the microcosm, one could say they see a lot of it. But we could take people, number of people that said they belong to the Christian Church, and I wouldn't take that as figure as to be the number of people who are actually Christians. That for me probably less than five percent of Christians actually are, because Christ's message is to serve, to live a life in service and caring for others. So unless you're doing that, you're not really a Christian. You're just hovering. And I think the same is true. I think there is a hunger for people to have meaning in their life, and the spiritual life is one area to have meaning.
+Well, I mean, on the microcosm, one could say they see a lot of it. But we could take people, number of people that said they belong to the Christian Church, and I wouldn't take that as figure as to be the number of people who are actually Christians. That for me probably less than 5% of Christians actually are, because Christ's message is to serve, to live a life in service and caring for others. So unless you're doing that, you're not really a Christian. You're just hovering. And I think the same is true. I think there is a hunger for people to have meaning in their life, and the spiritual life is one area to have meaning.
 
 [00:08:22] Art Bell:  
 So you think ninety-five percent of Christians are just hovering?
@@ -296,7 +296,7 @@ How many doctors, when they get out of medical school, are do you think on a pat
 Well, most of them can't be on a path to do what I'm doing. I would say many more want to now than when I graduated from medical school, partly because it's half women. The problem is medical education. One problem is that medical education has become so expensive that the average person, when they graduate, owes $85,000. So how can they go out to serve humanity? They're not going to do what I did, which is just ignore the debt and go do it anyway. And so they're in a trap that makes them owe a huge amount of money. There are also practically no models in the United States where a person can step into a service oriented model. They can say, "Look, I didn't enter medicine to get rich. I wanted to enter medicine to serve my community." But where's the hospital or the community that's got that kind of clinic where I can do that?
 
 [00:28:53] Art Bell:  
-You wrote that about 25 percent of all costs are paper pushing.
+You wrote that about 25% of all costs are paper pushing.
 
 [00:28:58] Patch Adams:  
 Well, that's I mean those figures are pretty common. Administrative.

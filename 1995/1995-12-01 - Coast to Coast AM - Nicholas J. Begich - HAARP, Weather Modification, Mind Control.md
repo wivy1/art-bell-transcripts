@@ -1632,7 +1632,7 @@ Okay, this is Steve from Pacific, Washington, just south of Seattle.
 Ah, Steve, I appreciate the warning.
 
 [02:44:32] Caller 22 (Steve):  
-Yeah, yeah, yeah. Oh yeah, I got to tell you, it's a pleasure being on here. first time I tried, first time I got on.
+Yeah, yeah, yeah. Oh yeah, I got to tell you, it's a pleasure being on here. First time I tried, first time I got on.
 
 [02:44:41] Art Bell:  
 See, it can happen.
@@ -1935,7 +1935,7 @@ Thanks for the warning.
 An evil entity and the king of his people.
 
 [02:56:17] Art Bell:  
-That that probably is true. you are king of all Steves.
+That that probably is true. You are king of all Steves.
 
 [02:56:21] Caller 26 (Steve):  
 This is true. And great show tonight, Art. By the way.

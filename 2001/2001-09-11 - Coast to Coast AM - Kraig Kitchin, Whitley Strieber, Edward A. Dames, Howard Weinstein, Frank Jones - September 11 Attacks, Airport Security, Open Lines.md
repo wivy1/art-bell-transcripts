@@ -873,7 +873,7 @@ Right?
 But I can tell you that no one is getting near New London, Connecticut. The boats are vigilant; they're on duty, and they are properly deployed. That's a quote from a high-ranking Navy officer. The boats, basically, when there's a problem, you know, the United States Navy puts to sea.
 
 [01:10:31] Art Bell:  
-Howard, the majority of the American people, about 55 percent, think that it's not over; that there's more coming.
+Howard, the majority of the American people, about 55%, think that it's not over; that there's more coming.
 
 [01:10:39] Howard Weinstein:  
 I unfortunately have to agree. That I unfortunately have to agree. I may have been exposed to a little bit more information than some people, but what we're getting on CNN is pretty good. I've got CNN on mute in front of me. I've got you. I've got you on the AM muted, and then I brought down the old Zenith Trans-Oceanic, and I've been listening to the BBC and Kol Israel on shortwave. It's a it's amazing how I think we have forgotten the friends that we do have in the world and the way that they are responding to this.

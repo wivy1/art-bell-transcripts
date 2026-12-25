@@ -1383,7 +1383,7 @@ Does that help?
 Yeah. Yes, it does.
 
 [02:13:49] Art Bell:  
-All right. All right. Thank you very much for the call. Wildcard line, You're on the air with Sylvia Browne and Art Bell. Good morning. Hello there.
+All right. All right. Thank you very much for the call. Wildcard line, you're on the air with Sylvia Browne and Art Bell. Good morning. Hello there.
 
 [02:13:56] Caller 8:  
 Hello.

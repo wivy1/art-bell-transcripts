@@ -771,7 +771,7 @@ Yep.
 Now, I can't fathom. I mean, after all, a rock is a rock is a rock, and it's dark. It's not emitting any light as it courses across whatever path it's on. How the hell do you find them using a telescope? How?
 
 [00:46:23] Roy A. Tucker:  
-Ah, well, much of it is attributable to modern CCD technology. The development of the charge-coupled device about 20 years ago, a little over 20 years ago, has produced an absolute revolution in astronomical research. In my backyard, I've got a little observatory. It's got a 14-inch aperture telescope, the Celestron 14, which is commercially available. It's an amateur-sized telescope, and these CCD imaging devices are terribly sensitive to light. They will convert- a good one will convert like 90 percent of the light that strikes it into a detectable signal that will register as a star image on the display screen. And with this telescope, I'm able to see things as faint as the 200-inch telescope used to see 20 years ago.
+Ah, well, much of it is attributable to modern CCD technology. The development of the charge-coupled device about 20 years ago, a little over 20 years ago, has produced an absolute revolution in astronomical research. In my backyard, I've got a little observatory. It's got a 14-inch aperture telescope, the Celestron 14, which is commercially available. It's an amateur-sized telescope, and these CCD imaging devices are terribly sensitive to light. They will convert- a good one will convert like 90% of the light that strikes it into a detectable signal that will register as a star image on the display screen. And with this telescope, I'm able to see things as faint as the 200-inch telescope used to see 20 years ago.
 
 [00:47:16] Art Bell:  
 My, my.

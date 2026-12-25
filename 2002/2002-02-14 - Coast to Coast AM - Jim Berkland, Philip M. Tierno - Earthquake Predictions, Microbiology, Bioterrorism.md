@@ -1339,7 +1339,7 @@ But here we're, I mean, we're fighting nature here, human nature, because if you
 It's true, but as I say, if we have a paradigm change, that is, instead of treating infections with antibiotics, we look to nature to treat the infection. Like probiotics, for example, is perfect example. You take good bacteria like lactobacilli. People take yogurt and cultures when they're on antibiotics to protect their body from flora that will be lost with the antibiotics, and allow those good bacteria to reside in our intestines and thereby protect us. By the same, in the same way, we can take those antibiotics when we have a gastroenteritis. And I'm sorry, probiotics. We take those bacterial cultures, and we can ingest them, and that will help maintain the normal flora state of the intestines, thereby eliminating the pathogenic germ.
 
 [02:22:48] Art Bell:  
-But how do you get this paradigm shift that says we need to begin treating in a different way 90 percent of the time or better?
+But how do you get this paradigm shift that says we need to begin treating in a different way 90% of the time or better?
 
 [02:22:56] Philip M. Tierno:  
 Well, that's the hard part.

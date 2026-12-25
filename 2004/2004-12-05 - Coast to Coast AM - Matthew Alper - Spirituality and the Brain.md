@@ -1988,7 +1988,7 @@ Okay.
 Yeah. I mean, he's arguably the smartest man to have ever lived, and he and I'm just paraphrasing here. I believe he said something to the effect of pure energy can never die. And I'm just wondering if you can you know comment on all my three comments.
 
 [02:31:20] Matthew Alper:  
-Well, I agree that Albert Einstein probably was one of the smartest men to ever live, and it's also true that Albert Einstein was a theist that he believed in God. I don't believe that being a mathematical genius precludes having a strong spiritual proclivity. They're just two regions in the brain, and he was gifted in both, I suppose. Which is why a lot of scientists are theists. Brilliant mathematicians, even evolutionists, still try and reconcile their belief systems. But Scientific American found that like 85 percent of MDs and PhDs in the sciences are theists, believe in some type of higher power.
+Well, I agree that Albert Einstein probably was one of the smartest men to ever live, and it's also true that Albert Einstein was a theist that he believed in God. I don't believe that being a mathematical genius precludes having a strong spiritual proclivity. They're just two regions in the brain, and he was gifted in both, I suppose. Which is why a lot of scientists are theists. Brilliant mathematicians, even evolutionists, still try and reconcile their belief systems. But Scientific American found that like 85% of MDs and PhDs in the sciences are theists, believe in some type of higher power.
 
 [02:32:06] Art Bell:  
 On that note, hold on, it's the bottom of the hour from the high desert in the middle of the night with Matthew Alper. I'm Art Bell.

@@ -580,7 +580,7 @@ Well, he wrote me an email in the guise of her, saying that you know whatever I 
 Wow.
 
 [01:19:25] David Jacobs:  
-Or to talk about her, and so We did it in a way that was we went to instant messaging.
+Or to talk about her, and so we did it in a way that was we went to instant messaging.
 
 [01:19:38] Art Bell:  
 Oh,

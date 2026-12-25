@@ -2713,7 +2713,7 @@ That sounds good to me.
 [02:50:39] Art Bell:  
 The moths go toward the light, huh? And they're grabbed or they, they fry themselves.
 
-On the first-time caller line, You're on the air with John Lear. Good morning.
+On the first-time caller line, you're on the air with John Lear. Good morning.
 
 [02:50:48] Caller 35 (Mike):  
 Good morning. This is Mike from Kansas on KCMO.
@@ -3409,7 +3409,7 @@ All right, thank you. And at Mach 15.
 Yeah. People say Mach 7 or 8, but it's not. It's Mach-
 
 [03:20:16] Art Bell:  
-Mach 15. Wow. Toll-free line, You're on the air with John Lear. Hello.
+Mach 15. Wow. Toll-free line, you're on the air with John Lear. Hello.
 
 [03:20:21] Caller 49 (Dana):  
 Hey, this is Dana in Eugene.

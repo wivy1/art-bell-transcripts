@@ -1158,7 +1158,7 @@ Absolutely, and I mean, I'm just absolutely amazed, and I'm just you know, I'm j
 And how was everybody else in the craft reacting? The other two passengers and the crew, and all the rest during the... How can you describe the length of the flight?
 
 [01:22:24] Robert D. Miles:  
-The length of the flight was very short. I would say the flight took probably What I would consider to be two to three minutes.
+The length of the flight was very short. I would say the flight took probably what I would consider to be two to three minutes.
 
 [01:22:32] Art Bell:  
 Two to three minutes.

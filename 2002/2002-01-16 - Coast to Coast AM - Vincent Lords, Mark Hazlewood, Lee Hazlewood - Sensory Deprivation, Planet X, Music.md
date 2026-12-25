@@ -311,7 +311,7 @@ Very much a sense of tingling. No, no physical or no mental thought. Rather, the
 So then there's more of that than there is of weightlessness.
 
 [00:22:08] Vincent Lords:  
-Right. It's sort of like a dream, but it's kind of like I you couldn't really describe it as weightlessness because my mind is just 100% clear. It's not wow, this is weird. I'm levitating because the first time I did that, I told you I felt myself physically fall. I mean, I'm not floating twenty feet in the air, you know, twelve inches or whatnot. So it's hard to describe the feeling because my mind is a hundred percent blank, and that's why I questioned my sanity. I was scared. I didn't know if this was a dream. What was going on until I did document it. I have had witnesses.
+Right. It's sort of like a dream, but it's kind of like I you couldn't really describe it as weightlessness because my mind is just 100% clear. It's not wow, this is weird. I'm levitating because the first time I did that, I told you I felt myself physically fall. I mean, I'm not floating twenty feet in the air, you know, twelve inches or whatnot. So it's hard to describe the feeling because my mind is 100% blank, and that's why I questioned my sanity. I was scared. I didn't know if this was a dream. What was going on until I did document it. I have had witnesses.
 
 [00:22:49] Art Bell:  
 Right. All right. Nine days buried alive. Twelve days without food. Now this is going to do things to you, as we discussed earlier. It's going to do things to you. There's no question about it. Right. And I'm sure that your doctor warned you of that, didn't he?
@@ -1133,7 +1133,7 @@ Future ocean bottom. It's well, yeah. Orlando, Florida.
 Orlando. So, an obvious question for you is, what are you planning on doing about this personally, and when?
 
 [01:20:46] Mark Hazlewood:  
-I, for whatever reason, I have a family member here. My mother holds the deed to my property, and I've been bugging her. She has it on her files to bring it over because I'm going to sell it, I'm probably going to move, maybe back to my home state of Arizona, or more than likely, there's actually a group of us here that want to look into Canada because, for whatever reason, the best indicators I'm getting is that this is kind of strange. Ninety percent of the people in Canada are supposed to survive without even paying attention to this, just because of where they are tectonically and where they're supposed to end up. I mean, they're supposed to end up like where Southern California is in relative to the new equator.
+I, for whatever reason, I have a family member here. My mother holds the deed to my property, and I've been bugging her. She has it on her files to bring it over because I'm going to sell it, I'm probably going to move, maybe back to my home state of Arizona, or more than likely, there's actually a group of us here that want to look into Canada because, for whatever reason, the best indicators I'm getting is that this is kind of strange. 90% of the people in Canada are supposed to survive without even paying attention to this, just because of where they are tectonically and where they're supposed to end up. I mean, they're supposed to end up like where Southern California is in relative to the new equator.
 
 [01:21:39] Art Bell:  
 Now that for some of my, you see, this is not horrendous news for everybody. I have we're covered totally coast to coast in Canada.

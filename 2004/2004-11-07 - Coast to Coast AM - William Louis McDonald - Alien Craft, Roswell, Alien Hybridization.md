@@ -1600,7 +1600,7 @@ But you don't always get Donald, right?
 For every Donald, I get you know 50 not-so-tolerant people who label themselves as Christians.
 
 [02:20:25] Art Bell:  
-Wildcard line, You're on the air with Bill McDonald. Hello.
+Wildcard line, you're on the air with Bill McDonald. Hello.
 
 [02:20:30] Caller 13 (David):  
 Hello, Art. This is David. I'm one of your truck drivers who's been listening for a long time.

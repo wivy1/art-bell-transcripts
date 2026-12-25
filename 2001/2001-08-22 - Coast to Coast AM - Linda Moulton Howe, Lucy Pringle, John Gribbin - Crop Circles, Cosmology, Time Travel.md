@@ -2673,7 +2673,7 @@ That's why you sound so calm. If you'd already seen this, believe me, you'd be f
 Yeah. And another thing, I wish we could hurry up and make contact because these people have beings have probably examined us in every way possible. And me being paraplegic for 19 years, I think they could probably do something for me.
 
 [03:21:15] Art Bell:  
-Maybe you wouldn't like what you wish for, sir. I mean, there's at least a 50 percent possibility, probability, even, that if contact were made, it would be made because we had finally done something we really should not be doing, like putting nuclear weapons in space. You know, they're not going to like that. You just know they're not going to like that. That's got to be bad, even for an alien. Even if a nuclear weapon is, by comparison to what they may have, a matchstick, they're still not going to like it. Because even if you're an alien, a thermonuclear device detonating near you probably has serious consequences. West of the Rockies, you're on the air. Hello.
+Maybe you wouldn't like what you wish for, sir. I mean, there's at least a 50% possibility, probability, even, that if contact were made, it would be made because we had finally done something we really should not be doing, like putting nuclear weapons in space. You know, they're not going to like that. You just know they're not going to like that. That's got to be bad, even for an alien. Even if a nuclear weapon is, by comparison to what they may have, a matchstick, they're still not going to like it. Because even if you're an alien, a thermonuclear device detonating near you probably has serious consequences. West of the Rockies, you're on the air. Hello.
 
 [03:22:04] Caller 29:  
 Good morning, Art.

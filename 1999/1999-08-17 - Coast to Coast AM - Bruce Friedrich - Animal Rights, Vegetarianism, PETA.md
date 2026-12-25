@@ -1402,7 +1402,7 @@ I know you're going to just drive this home and drive this home, but I'm on your
 Well, visit one of these factory farms. Visit one of these slaughterhouses.
 
 [01:29:42] Art Bell:  
-But see, I'm trying to make You reach out mentally, Bruce. I want you to reach out mentally and imagine all of that changed.
+But see, I'm trying to make you reach out mentally, Bruce. I want you to reach out mentally and imagine all of that changed.
 
 [01:29:50] Bruce Friedrich:  
 Okay.
@@ -3685,7 +3685,7 @@ Right, right, right.
 I mean, right on down the line, everything and almost every word he said was totally wrong. I mean, goes against all factual knowledge.
 
 [03:28:41] Art Bell:  
-Well, yeah, all right. Thank you. What he was doing was putting together statistics to bolster his argument. Right, I agree with you. I mean, you go to the store and you buy extra lean meat. You don't get thirty percent fat. No way. So he was putting together arguments like everybody does to bolster his whole view, which is don't eat meat, eat vegetables. And I don't have a problem with people who want to eat vegetables. It's a free country. Do whatever you want. But I do find a number of inconsistencies with the truly radical arguments that he was making. I'm not-I just-I'm not comfortable with that kind of extremism. But it made for interesting talk, for sure. Wildcard line, you're on the air.
+Well, yeah, all right. Thank you. What he was doing was putting together statistics to bolster his argument. Right, I agree with you. I mean, you go to the store and you buy extra lean meat. You don't get 30% fat. No way. So he was putting together arguments like everybody does to bolster his whole view, which is don't eat meat, eat vegetables. And I don't have a problem with people who want to eat vegetables. It's a free country. Do whatever you want. But I do find a number of inconsistencies with the truly radical arguments that he was making. I'm not-I just-I'm not comfortable with that kind of extremism. But it made for interesting talk, for sure. Wildcard line, you're on the air.
 
 [03:29:36] Caller 23:  
 Well, hello, Mister Bell. It's a pleasure to talk to you.

@@ -1018,7 +1018,7 @@ No. There was only approximately six or eight people, as I remember now. There w
 So in other words, you'd created a gigantic field. How much bigger was the field than the ship?
 
 [01:14:14] Al Bielek:  
-Ah. it was actually about three times the size of the ship.
+Ah. It was actually about three times the size of the ship.
 
 [01:14:21] Art Bell:  
 So, did it really need to be that big?
@@ -1371,7 +1371,7 @@ That's about all. Yeah.
 Right.
 
 [01:32:55] Art Bell:  
-All right. So for for some reason, though, it had to be you That went back. So, so
+All right. So for for some reason, though, it had to be you that went back. So, so
 
 [01:33:03] Al Bielek:  
 Then sent us back to the Eldridge, and we found some axes and with heavy insulated gloves on because.

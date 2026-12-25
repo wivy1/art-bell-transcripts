@@ -1260,7 +1260,7 @@ Biological research. Yeah. What about disease?
 The main purpose that I know that that they caused the problems at least was through they use the anti gravity environment as a cloning environment.
 
 [01:25:21] Art Bell:  
-Okay, okay. Let's jump to cloning now. In this day, we are just on the verge of cloning. As a matter of fact, I've got to tell you, I've got a, I've got an article here somewhere. I don't know where. In the Bahamas, for about two hundred thousand dollars, you can get cloned. Now they're doing it. There, you know, we're passing laws here, but in the Bahamas, for 200 grand, you can get cloned. So I'm naturally curious what the future holds for cloning.
+Okay, okay. Let's jump to cloning now. In this day, we are just on the verge of cloning. As a matter of fact, I've got to tell you, I've got a, I've got an article here somewhere. I don't know where. In the Bahamas, for about $200,000, you can get cloned. Now they're doing it. There, you know, we're passing laws here, but in the Bahamas, for 200 grand, you can get cloned. So I'm naturally curious what the future holds for cloning.
 
 [01:25:50] Caller 14 (Mike):  
 The main problem with cloning right now is they, it'll start out. They'll start, they'll. It's going. The actual problem is not so much cloning, but genetic therapies and genetic. For example, they can cure leukemia through genetic therapies.
@@ -2558,7 +2558,13 @@ I've heard a lot of phrases.
 Yeah. Well, I like I said, it's just my two cents worth. But
 
 [02:28:21] Art Bell:  
-well, no, I'm happy for you to throw in your two cents worth. But how can you be sure? Well, I just-I mean, that's an honest question. How can you be sure?
+Well, no, I'm happy for you to throw in your two cents worth. But how can you be sure?
+
+[02:28:29] Caller 29:  
+Well, I just-
+
+[02:28:30] Art Bell:  
+I mean, that's an honest question. How can you be sure?
 
 [02:28:33] Caller 29:  
 Well, the if you stay up all night, you realize that there is no yesterday and tomorrow. It just keeps going round and round, and it's just now.

@@ -1414,7 +1414,7 @@ That's exactly what they call it, and I'm trying to find the reference for it in
 That was more like a digital devil.
 
 [01:57:39] Ronald Klatz:  
-There You are.
+There you are.
 
 [01:57:40] Art Bell:  
 It very well may be. That's kind of scary, frankly. Why would somebody with that sort of technology name it something they know would inflame the group that we all know we're talking about here, the digital angel?

@@ -11,16 +11,16 @@ We have so much to talk about with my guests, Dr. Thomas Van Flandern, and Richa
 Well, there were um, there was a video taken at one particular location, not far, by the way from where our group was, and there were some odd things in those frames. They looked to me like artifacts rather than objects out there. The fact is that if they were objects in space they would have to have been gigantic.
 
 [03:02:28] Art Bell:  
-Allright, allright. That being said, hold on a second. Let me see if I can get Richard back. I just, I can't believe this has happened. I don't know where I put his phone number now. Why do these things happen? Here it is, allright. So I'm going to try to get Richard back, and we'll be right back.
+All right, all right. That being said, hold on a second. Let me see if I can get Richard back. I just, I can't believe this has happened. I don't know where I put his phone number now. Why do these things happen? Here it is, all right. So I'm going to try to get Richard back, and we'll be right back.
 
 [03:02:52] Art Bell:  
-Allright. Richard, you didn't disconnect to avoid that question, did you?
+All right. Richard, you didn't disconnect to avoid that question, did you?
 
 [03:02:56] Richard C. Hoagland:  
 Oh, of course not. I heard the whole question. I was kind of wondering when you'd notice that I was not there.
 
 [03:03:05] Art Bell:  
-Well, allright. So anyway, you're back. So, you called me originally, right? And you, at that point, were pretty convinced that something horrible was going to happen November 7th.
+Well, all right. So anyway, you're back. So, you called me originally, right? And you, at that point, were pretty convinced that something horrible was going to happen November 7th.
 
 [03:03:16] Richard C. Hoagland:  
 Let's say that I was suspicious of every aspect of this. But look. Our form of public policy is: you can't avoid and ignore something of enormous import just because you don't like the way it might come out. You've got to pursue it, you've got to investigate it. And we have, in the last six weeks since you and I did the show, and since you had Lloyd Albright on -- remember the NASA scientist who went and hid in a cave, who was the computer guy?
@@ -38,13 +38,13 @@ Yup. Totally bizarre story.
 Yeah. Well, we have been doing our due diligence literally day and night. And I have had calls from intelligence agents that I know; I have had calls from intelligence agents that I don't know. I've had sources from as far away as Europe looking. I've talked with people who have had first-hand meetings with NASA astronomers that they've known for years and years. I have talked with former members of the national security council, who are looking into this, and who have had their own, you know, misgivings and disquietude around this whole thing. And frankly, tonight we do not have an answer yet. It is an open question.
 
 [03:04:48] Art Bell:  
-Allright, lets go back.
+All right, let's go back.
 
 [03:04:50] Richard C. Hoagland:  
 It is a serious question.
 
 [03:04:52] Art Bell:  
-Yeah, lets go back to the genesis. Now, there were objects seen during the eclipse. Which, and I asked Tom about that when I found out you weren't there, and he said they had to be artifacts because if they were actual objects they would be enormous.
+Yeah, let's go back to the genesis. Now, there were objects seen during the eclipse. Which, and I asked Tom about that when I found out you weren't there, and he said they had to be artifacts because if they were actual objects they would be enormous.
 
 [03:05:10] Richard C. Hoagland:  
 He's absolutely right. Now, let me clarify. You know, this why I don't like doing this science in real time on the radio or television. Because to really understand what's going on, to get to the truth, requires a lot of hard work and elbow grease and thinking and cross-correlating, and throwing out noise. And in this arena, you have the problem that scientists don't normally have. I mean, Tom is a scientist. Tom does not deal with what you and I, Art, deal with every single day, which is disinformation.
@@ -74,7 +74,7 @@ Right. But, you know, it eventually became so rampant on the internet, that I ha
 I do not know. But, we are avidly pursuing this. It is a definite priority. It's -- the stakes are serious. I can tell you that, you know, we've reached into the Pentagon, we've reached into the Clinton White House press conference this afternoon. We've left no stone unturned. And there are elements of this that unfortunately seem to be more substantial than just a rumor. Now, we have Tom with us, so I'd like to run through a couple of things with Tom.
 
 [03:06:52] Art Bell:  
-Allright.
+All right.
 
 [03:06:53] Richard C. Hoagland:  
 First of all, Tom is correct. If those objects seen on that video had been real objects in space, somewhere beyond the sun or beyond it, in let's say the Beta Taurid stream orbit, they would have been humongous to be seen. So that was my first clue that they could not be real objects. But they could be -- and this is going to get difficult to explain briefly -- they could be symbolic objects. And what do I mean by that? If somebody is trying to let us gently know that something is coming, in terms of an outer space extra-terrestrial prime directive scenario, where they don't interfere, but they kind of give you clues, they might show up in this fashion. Now, what we did find in looking at this model, is an image taken from the Mir spacecraft.
@@ -92,7 +92,7 @@ And?
 There are two bright objects hovering over Turkey in orbit. And we -- I have the image. I will send you the image.
 
 [03:08:11] Art Bell:  
-Allright.
+All right.
 
 [03:08:12] Richard C. Hoagland:  
 The geometry is such that if you're standing on the ground, they are at, by the way, thirty-three degrees, looking up toward the sun, you would have seen these objects near the sun. They were relatively close, you know, a couple hundred miles upstairs if this is a correct model, if this is a correct model of what we're seeing. The Soviets put out this image. Of all the images they could have put out. Oh, not the Soviets, the Russians.
@@ -143,7 +143,7 @@ Yes, that's right.
 And I've asked other people who went. The only cameras where these objects showed up were the cameras at that one location. Well, that immediately, if you're not looking at, you know, reflections or some kind of aberration in the optical system -- and they way the objects changed during the eclipse kind of moved me away from that idea -- it would mean it was local, meaning it somehow was between those observers and the sun. And the fact that one of them appeared to be between the moon and the earth, which of course is impossible for an object in space beyond the sun. So that made me think that there was something in that line of sight designed to be picked up by the official NASA camera located at that latitude and longitude.
 
 [03:11:32] Art Bell:  
-Allright. But at this point there's no reason for anybody in this audience who's listening to believe that anything is going on at all, other than a lot of heavy rumors on the internet. And.
+All right. But at this point there's no reason for anybody in this audience who's listening to believe that anything is going on at all, other than a lot of heavy rumors on the internet. And.
 
 [03:11:46] Richard C. Hoagland:  
 Well, lets, let me do a couple of the numbers here. The asteroid searches that are being conducted by people that feed their data into Marsden are limited by the brightness and distance of the objects they can detect. In other words, the farther away and the smaller the object, the less likely it is you're going to find it in these open, above-board searches.
@@ -191,7 +191,7 @@ We have checked with congressmen. It turns out he's a real person. We checked. Y
 And it could also easily be total disinformation. After all, it has happened to us before.
 
 [03:13:41] Richard C. Hoagland:  
-Oh, of course it's happened before. But you cannot -- you know, it's like everytime the police get a bomb scare, you can't ignore it.
+Oh, of course it's happened before. But you cannot -- you know, it's like every time the police get a bomb scare, you can't ignore it.
 
 [03:13:51] Art Bell:  
 That's right.
@@ -233,5 +233,5 @@ I know.
 I found out a few days ago from a correspondent who called me from Rome, that Stephen and Robert Dean were at a conference in Rome earlier this year in April, about a month after my heart attack. So I was not paying attention at that point to anything. And apparently, Stephen Greer, in the open conference said there were three objects headed this way, obviously from his Pentagon contacts. Now my question to everyone, and to Stephen, and to you, is why didn't he tell you this the other night? Why didn't he tell me when I met with him in San Francisco, and why hasn't he talked about this openly in any conference in this country?
 
 [03:15:53] Art Bell:  
-Allright. We'll let all that hang in the air and we'll let Stephen answer it. By the way, switching topics again because we can't go any further with this. I mean, not really, not until we get some substantive answers and we vet this gentleman who we've been talking to.
+All right. We'll let all that hang in the air and we'll let Stephen answer it. By the way, switching topics again because we can't go any further with this. I mean, not really, not until we get some substantive answers and we vet this gentleman who we've been talking to.
 

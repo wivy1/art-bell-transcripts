@@ -1068,7 +1068,7 @@ How are you doing tonight?
 Very well, thank you.
 
 [01:46:41] Caller 15:  
-I was calling in reference to your gentleman that called earlier. they were trying to ban school prayer in his area.
+I was calling in reference to your gentleman that called earlier. They were trying to ban school prayer in his area.
 
 [01:46:49] Art Bell:  
 That's right. Well, actually, it's been done. A federal judge ruled. Well,

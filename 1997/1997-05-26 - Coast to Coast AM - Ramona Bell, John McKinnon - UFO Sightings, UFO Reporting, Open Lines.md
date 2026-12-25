@@ -1785,7 +1785,7 @@ Ah, doing quite well. How's, how's the? Oh, I got a fax from the chat club.
 You did?
 
 [01:51:05] Art Bell:  
-In San Antonio, somewhere here, about Victor, and here it is. Ah, let's see. Was this? Yeah. here here it is. I'll read it to you. It's from Alex.
+In San Antonio, somewhere here, about Victor, and here it is. Ah, let's see. Was this? Yeah. Here here it is. I'll read it to you. It's from Alex.
 
 [01:51:18] Caller 27 (Floyd):  
 Right.
@@ -2397,7 +2397,7 @@ You know, I'm totally jealous. You have other goddesses calling you. I'm just li
 It's a big country, you know.
 
 [02:19:54] Caller 35:  
-I know, and heaven knows everybody has their own god. you know that guy that you had on tonight, the TV station manager?
+I know, and heaven knows everybody has their own god. You know that guy that you had on tonight, the TV station manager?
 
 [02:20:03] Art Bell:  
 Yes.
@@ -2724,7 +2724,7 @@ I'm serious, though.
 You're out of your mind.
 
 [02:28:39] Caller 39 (Carl):  
-Well, that's how sure I am that they're going to win. Oh, my roommate said he's going to bet a million dollars. He don't have a million dollars. So he's borrowing money from me every week.
+Well, that's how sure I am that they're going to win. Oh, my roommate said he's going to bet $1 million. He don't have $1 million. So he's borrowing money from me every week.
 
 [02:28:50] Art Bell:  
 Yeah, don't say things that you know. Be careful what you wish for. I mean, your roommate is absolutely right. Don't make such guarantees. You want to tell people to go out and bet on Silver Charm. Be my guest, but don't guarantee to refund their bets if you're wrong.

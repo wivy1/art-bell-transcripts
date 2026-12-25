@@ -1860,7 +1860,13 @@ What about an email address? Do you all have one?
 We do. It's `gis@ghostpix.com`, and you can also just go to the website, and it's at the bottom of the website.
 
 [02:45:51] Art Bell:  
-Okay, wait a minute. Some people don't get it, so it's G-I-S at ghostpix. That's P-I-X, right? Yes. So it's G-H-O-S-T-P-I-X dot com.
+Okay, wait a minute. Some people don't get it, so it's G-I-S at ghostpix. That's P-I-X, right?
+
+[02:46:01] Brendan Cook:  
+Yes.
+
+[02:46:01] Art Bell:  
+So it's G-H-O-S-T-P-I-X dot com.
 
 [02:46:04] Brendan Cook:  
 Exactly.

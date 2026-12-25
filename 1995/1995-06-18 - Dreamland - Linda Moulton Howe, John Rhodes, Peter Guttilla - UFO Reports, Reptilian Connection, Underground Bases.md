@@ -1145,7 +1145,7 @@ It really would.
 And we've got to remember that the reptiles, primarily, people think of them as giving birth to an egg. Well, there's the reptile, like the adder, the snake, the sea adder, that actually gives birth to its young without the egg. So, you know, I think that- Wow, whoever sent that fax, and please get in touch with me.
 
 [01:43:12] Art Bell:  
-Well, the person sending the fax is named Don from Redmond, Washington. So be so notified, Don. He'd like to hear from you. On the wildcard line, You're on the air with John Rhodes.
+Well, the person sending the fax is named Don from Redmond, Washington. So be so notified, Don. He'd like to hear from you. On the wildcard line, you're on the air with John Rhodes.
 
 [01:43:23] Caller 5 (Michael):  
 Yes, this is Michael in Wichita, Kansas.

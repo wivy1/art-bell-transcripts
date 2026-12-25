@@ -1382,7 +1382,7 @@ In the next cycle, can you imagine that there would be things would develop much
 Well, so it's not identical in the sense of just a rerun. What's created are the same sort of general conditions that made stars and galaxies today, and eventually led to life. Those conditions would be repeated, but all the details would be different.
 
 [02:16:18] Art Bell:  
-Okay, let's take a few phone calls, see what's on minds out there. First-time caller line, You're on the air with Professor Steinhardt. Hello.
+Okay, let's take a few phone calls, see what's on minds out there. First-time caller line, you're on the air with Professor Steinhardt. Hello.
 
 [02:16:27] Caller 1 (Robert):  
 Hello, Professor. Wonderful program.

@@ -2073,43 +2073,52 @@ And and
 It's this: if he remote views the price of gold, no, just for what? Because they're doing it with silver now.
 
 [02:47:04] Art Bell:  
-No, I chuckled, but I mean it's really quite a good idea. Because you
+No, I chuckled, but I mean it's really quite a good idea. Because-
 
 [02:47:07] Caller 5:  
-Start at 350, like it is today, yep. And you say, okay, will the price of gold be above or below 400 or above 400, say in by July 15th.
+Okay, you start at 350, like it is today.
+
+[02:47:10] Art Bell:  
+Yep.
+
+[02:47:10] Caller 5:  
+And you say, okay, will the price of gold be
+
+[02:47:13] Art Bell:  
+Mm-hmm.
+
+[02:47:13] Caller 5:  
+Above or below 400 or above 400, say in-
+
+[02:47:16] Art Bell:  
+Mm-hmm.
+
+[02:47:17] Caller 5:  
+By July 15th?
 
 [02:47:18] Art Bell:  
-Yeah, it's a great indicator. Do that, that you can go up or down.
+Yeah, it's a great indicator.
+
+[02:47:19] Caller 5:  
+Then once you do that, that you can go up or down.
 
 [02:47:21] Art Bell:  
-Or
+Or-
 
-[02:47:21] Caller 5:  
-Well, we
+[02:47:21] Edward A. Dames:  
+Well, we can't do that because we-
 
 [02:47:22] Art Bell:  
-Can't do that.
-
-[02:47:22] Caller 5:  
-Or
-
-[02:47:23] Art Bell:  
-What if you were to look and see the price of gold at 12 or 13 dollars? Or well,
+Or, or what if you were to look and see the price of gold at $12 or $13? Or-
 
 [02:47:28] Caller 5:  
-You're just going 15 days out.
+Well, you're just going 15 days out.
 
 [02:47:30] Edward A. Dames:  
-Yeah.
-
-[02:47:30] Caller 5:  
-No, no,
-
-[02:47:31] Edward A. Dames:  
-We cannot. That's often the merits and think in calendrical time are abstracts. The price, for instance, what
+Yeah. No, no, we cannot. That's- Alphanumerics and think in calendrical time are abstracts. The price, for instance, the idea-
 
 [02:47:37] Art Bell:  
-Am I saying? Twelve, three, a thousand, twelve hundred, thirteen hundred dollars, fourteen hundred dollars.
+What am I saying? Twelve, three, a thousand, twelve hundred, $1,300, $1,400.
 
 [02:47:42] Edward A. Dames:  
 The idea.
@@ -2118,7 +2127,7 @@ The idea.
 Ed, do you have a radio on in the background? Or somebody did. All right. Well, anyway,
 
 [02:47:50] Edward A. Dames:  
-The idea of price art is a totally abstract thing.
+The idea of price, Art, is a totally abstract thing.
 
 [02:47:54] Art Bell:  
 Well, why in the case of gold though, Ed? If there's a disaster, if something awful happens, the price of gold is going to go right up through the roof. It always happens. Always.

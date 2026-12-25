@@ -4292,7 +4292,7 @@ This is Chris from Templeton, California.
 Hi, Chris.
 
 [02:57:52] Caller 63 (Chris):  
-God, I'm so excited. one thing that I have always been wondering. no one ever brings up nutrition when they're on your show.
+God, I'm so excited. One thing that I have always been wondering. No one ever brings up nutrition when they're on your show.
 
 [02:58:03] Art Bell:  
 Really?

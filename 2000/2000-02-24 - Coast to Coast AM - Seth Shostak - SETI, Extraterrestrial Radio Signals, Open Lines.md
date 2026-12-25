@@ -83,7 +83,7 @@ Most of the software actually that checks for Y2K, if you used it, also checked 
 I was afraid of Y2Ks, but since there's been no Y2Ks, I don't think there'll be any February 29th problems.
 
 [00:16:27] Art Bell:  
-All right. Listen, I want to hear the rest of your five. so hold on. All right.
+All right. Listen, I want to hear the rest of your five. So hold on. All right.
 
 [00:16:30] Caller 1:  
 All right, I'll hold on.

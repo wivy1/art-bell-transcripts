@@ -1188,7 +1188,7 @@ Well, because if we run into one or one runs into us, I don't know, it'd be a ba
 You won't even know it happened.
 
 [01:18:42] Art Bell:  
-Well, there is that, but There is that.
+Well, there is that, but there is that.
 
 [01:18:46] John Dvorak:  
 If you fell into a black hole, you wouldn't even know it happened to you.

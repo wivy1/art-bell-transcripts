@@ -1668,7 +1668,7 @@ Would you fax that to me?
 I'm really not able to because I'm.
 
 [02:09:38] Art Bell:  
-All right. then fine. Let me just ask that somebody fax it to me, and I guarantee they will, and as soon as they do, we'll talk about it.
+All right. Then fine. Let me just ask that somebody fax it to me, and I guarantee they will, and as soon as they do, we'll talk about it.
 
 [02:09:48] Caller 18 (Tim):  
 Okay.

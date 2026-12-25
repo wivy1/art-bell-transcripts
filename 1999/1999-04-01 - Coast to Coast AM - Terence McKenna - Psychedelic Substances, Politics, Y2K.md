@@ -1320,7 +1320,7 @@ It is indeed for the time we are here. Terence is hanging in there with us. We'r
 Yes, I'm glad we're still hanging on, Art.
 
 [02:32:36] Art Bell:  
-Here's somebody in- You're hanging on. So, in Smith County, Tennessee, and he too had a power failure. Went out for about five minutes, two hours ago. No storms, no winds. So kind of strange. First-time caller line, You're on the air with Terence McKenna and Art Bell. Hi there.
+Here's somebody in- You're hanging on. So, in Smith County, Tennessee, and he too had a power failure. Went out for about five minutes, two hours ago. No storms, no winds. So kind of strange. First-time caller line, you're on the air with Terence McKenna and Art Bell. Hi there.
 
 [02:32:55] Caller 10:  
 Art?
@@ -1683,7 +1683,7 @@ You are there. Good.
 I am. I am.
 
 [02:53:19] Art Bell:  
-All right. All right. Here we go. Hopefully, first-time caller line, You're on the air with Terence McKenna and Art Bell on a weird night, but fun. Hello.
+All right. All right. Here we go. Hopefully, first-time caller line, you're on the air with Terence McKenna and Art Bell on a weird night, but fun. Hello.
 
 [02:53:27] Caller 16 (Frank):  
 Hi. Hi. Hi. This is Frank from Cotati, California. It's Sonoma County.

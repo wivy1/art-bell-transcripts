@@ -788,7 +788,7 @@ That's right. In other words, starting back at least in our part of the world, s
 I mean, we do. It's true.
 
 [01:15:06] Hal Lindsey:  
-When there is a breakdown in discipline in the home and a breakdown of love and care given to children, it results in anxiety and anger. And so many, you know, I think it's something like 65 percent of parents today. Both parents work, and so there's not even anything resembling the traditional family relationship anymore. And you can't just children can't be left to themselves. They have to be guided. They have to be disciplined. But you can't discipline them out of just being angry and trying to relieve yourself of being troubled. You have to discipline them with love and with consistency.
+When there is a breakdown in discipline in the home and a breakdown of love and care given to children, it results in anxiety and anger. And so many, you know, I think it's something like 65% of parents today. Both parents work, and so there's not even anything resembling the traditional family relationship anymore. And you can't just children can't be left to themselves. They have to be guided. They have to be disciplined. But you can't discipline them out of just being angry and trying to relieve yourself of being troubled. You have to discipline them with love and with consistency.
 
 [01:15:56] Art Bell:  
 But you know, Hal, there must be some other difference because even in quote in quotes here, the good old days, lots of people came from broken and dysfunctional families and proceeded to be okay anyway. These days, many fewer number coming from broken and dysfunctional families, and frankly, some coming from very good families.

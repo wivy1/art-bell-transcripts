@@ -2536,7 +2536,7 @@ One of my four. Well, for sitting in the in the, the driveway of the nuclear pla
 Really?
 
 [02:40:32] Harvey Wasserman:  
-Very very civilized. It was a lot of fun, and You know, sometimes you gotta take a stand in a nonviolent way.
+Very very civilized. It was a lot of fun, and you know, sometimes you gotta take a stand in a nonviolent way.
 
 [02:40:39] Art Bell:  
 It was fun.

@@ -692,7 +692,7 @@ Is there any question in your mind that hundreds or thousands or millions of min
 Yes, absolutely. And don't think that the Taliban and that regime out there is not using it because they are. They're very much into ceremonial ritualistic magic.
 
 [00:48:25] Art Bell:  
-Well, I do believe they get down a few times a day and bow to the east, don't they? And So forth.
+Well, I do believe they get down a few times a day and bow to the east, don't they? And so forth.
 
 [00:48:31] Evelyn Paglini:  
 They do more than that.
@@ -1157,7 +1157,13 @@ Sure, that's definitely I believe going on.
 Well, that's why what we are doing as practitioners around the world is we are using our energy and our knowledge of the elements and the forces, so that we can combat it.
 
 [01:15:49] Art Bell:  
-The elements of nature, strong forces, right? Yes. Earth, wind, air,
+The elements of nature, strong forces, right?
+
+[01:15:53] Evelyn Paglini:  
+Yes.
+
+[01:15:53] Art Bell:  
+Earth, wind, air,
 
 [01:15:56] Evelyn Paglini:  
 Fire, as well as other things, beings, entities. I can, Art, show you and your own audience because you've already done your experiments. That with five names of power, that I would utter, you in the audience would feel the energy and the power of it. It would be transmitted.

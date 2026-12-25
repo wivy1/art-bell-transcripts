@@ -2228,7 +2228,7 @@ Through their eyes, huh? Well, I'll tell you something. I have four cats. We hav
 And that's why magically they are used so often as protectant,
 
 [02:27:01] Art Bell:  
-Yes. so they can be your eyes, and and what else? I mean,
+Yes. So they can be your eyes, and and what else? I mean,
 
 [02:27:08] Evelyn Paglini:  
 And they can also be like I had used before, the panther.

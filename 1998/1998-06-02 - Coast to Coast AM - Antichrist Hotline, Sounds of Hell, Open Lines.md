@@ -4711,7 +4711,7 @@ All right.
 Take care.
 
 [03:10:32] Art Bell:  
-All right, here we go again. The Antichrist line, You're on the air.
+All right, here we go again. The Antichrist line, you're on the air.
 
 [03:10:42] Caller 51 (Pat):  
 Hello, my name is Pat.

@@ -2542,7 +2542,7 @@ Yes, I have a book having to do with near death experiences.
 You do.
 
 [04:14:58] Caller 31:  
-Yes, I do. It was written by a physician Who is not particularly religious, but he had to recount what happened when he would have surgeries on his patients, and they come back in some case absolutely screaming in terror.
+Yes, I do. It was written by a physician who is not particularly religious, but he had to recount what happened when he would have surgeries on his patients, and they come back in some case absolutely screaming in terror.
 
 [04:15:12] Art Bell:  
 What is the name of this physician?

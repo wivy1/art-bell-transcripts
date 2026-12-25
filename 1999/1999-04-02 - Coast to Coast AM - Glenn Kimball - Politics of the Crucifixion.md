@@ -257,7 +257,7 @@ My mother was a general, but a very benign general and when we were young we use
 My Mom too.
 
 [00:24:51] Jon Voight:  
-Every day we had the same thing everytime we ate! To me, I was so happy to get those meals, I never knew that there were other tastes in the world.
+Every day we had the same thing every time we ate! To me, I was so happy to get those meals, I never knew that there were other tastes in the world.
 
 [00:25:03] Art Bell:  
 You mean there are other people who have variety? Oh my God!

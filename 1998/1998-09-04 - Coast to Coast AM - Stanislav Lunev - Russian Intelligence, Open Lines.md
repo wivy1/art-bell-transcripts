@@ -2036,7 +2036,7 @@ Hi. I was wanted to make a comment about something that Stan had made.
 Okay.
 
 [03:05:19] Caller 16:  
-Well. my point is, is that he had said something about underground bases currently being planned in Russia.
+Well. My point is, is that he had said something about underground bases currently being planned in Russia.
 
 [03:05:27] Art Bell:  
 Currently being built.
@@ -2408,7 +2408,7 @@ It's Howard. I'm in my truck. Out from the Detroit area.
 Okay, welcome. That would be CKLW, I imagine.
 
 [03:22:52] Caller 23 (Howard):  
-Ah, right now I'm listening. No, CKLW don't carry you for the last hour. right now I'm listening to you out of
+Ah, right now I'm listening. No, CKLW don't carry you for the last hour. Right now I'm listening to you out of
 
 [03:22:59] Art Bell:  
 WLS. Where?

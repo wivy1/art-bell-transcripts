@@ -804,7 +804,13 @@ Well, I'm going to have to think about the logistics of this.
 Yeah, I mean, this exactly. Because believe me, I did two national tests in Omni some years back, and it's there's a lot of logistics to this kind of thing. But it's a fascinating idea.
 
 [01:23:57] Art Bell:  
-Okay, as it would be for you personally, if you have a team that would is looking for something to do. Yeah. Listen. I know you're going to be talking about Egypt when you come to Las Vegas, which is now in just in hours. Let's see, it's probably almost three in the morning there, isn't it? Yes. Leaving at six o'clock. Six o'clock. You're on an airplane. Will you talk a little bit about Egypt tonight?
+Okay, as it would be for you personally, if you have a team that would is looking for something to do. Yeah. Listen. I know you're going to be talking about Egypt when you come to Las Vegas, which is now in just in hours. Let's see, it's probably almost three in the morning there, isn't it?
+
+[01:24:16] Stephan A. Schwartz:  
+Yes, yes, very close.
+
+[01:24:16] Art Bell:  
+Leaving at six o'clock. Six o'clock. You're on an airplane. Will you talk a little bit about Egypt tonight?
 
 [01:24:23] Stephan A. Schwartz:  
 Sure.
@@ -2947,7 +2953,7 @@ Yeah, but one book in the New Testament, that's Hebrews.
 Yes.
 
 [03:25:36] Caller 26 (Tim):  
-And people say, well, some people say, well, Paul wrote it, but if you look at styles, you may remember styles, Paul didn't write it, and it came from a. I mean, I read. I read it, and it came from a really arrogant person. And in you can see it, and in this is where they establish 10 percent. There's the sacred duty of the priesthood of Melchizedek to collect this money, and they also say, in so many words, there's no reincarnation. Where, in other places, in other books, they speak of reincarnation.
+And people say, well, some people say, well, Paul wrote it, but if you look at styles, you may remember styles, Paul didn't write it, and it came from a. I mean, I read. I read it, and it came from a really arrogant person. And in you can see it, and in this is where they establish 10%. There's the sacred duty of the priesthood of Melchizedek to collect this money, and they also say, in so many words, there's no reincarnation. Where, in other places, in other books, they speak of reincarnation.
 
 [03:26:16] Art Bell:  
 Well, and in fact, we all know the Catholic Church essentially voted out reincarnation. Voted out humans, people, voted out reincarnation. Right, the Vatican. They wrote it. They voted it out. So these are the actions of people. And again, I'm not. I'm not really saying that as a result of this, I don't necessarily believe that the Bible is some sort of authentic document. I'm just saying that reasoned people can question its origins, can't they? East of the Rockies, you're on the air. Good morning.

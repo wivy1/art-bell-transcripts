@@ -530,7 +530,7 @@ Vegetarians, they're fine.
 But people have seen it. There have been photos taken of it, and of course, he belonged to the blurry quality photo category.
 
 [00:50:19] Art Bell:  
-Well, you know, I still think these things might have come out of labs somewhere. I've got this horrible feeling. I mean, I just know, Scott. I know. For example, right now in the Bahamas, despite what our president has said, there is a company that, for two hundred thousand dollars, will clone a human being. Now, if they're doing that, imagine the experimentation that must have been going on privately in labs and by governments in places like Puerto Rico.
+Well, you know, I still think these things might have come out of labs somewhere. I've got this horrible feeling. I mean, I just know, Scott. I know. For example, right now in the Bahamas, despite what our president has said, there is a company that, for $200,000, will clone a human being. Now, if they're doing that, imagine the experimentation that must have been going on privately in labs and by governments in places like Puerto Rico.
 
 [00:50:53] Scott Corrales:  
 Well, I concur wholeheartedly there. Particularly, I think we were informed by television a couple of years ago. Just the extent that genetic research had finally achieved. I remember people being completely shaken by a photo in Time magazine of a mouse with a human ear growing out of its back.

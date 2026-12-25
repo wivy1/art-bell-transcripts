@@ -1179,7 +1179,7 @@ Listening. Okay. And that's hello.
 Yeah.
 
 [01:18:39] Caller 20 (Dwayne):  
-I'm sorry. And that's good. What I think about this bombing is a lot of people out here in this so-called America don't feel like a part of America. I'm a black man here in Chicago myself, born and raised on the South Side. All I've seen is images. 70 percent of the images I've seen on the television are white faces, white heroes, white. And I know I'm gonna get a beaten for that, but so be it. You see so much of. Don't get me wrong. I know somebody's gonna call in and say, "Well, hey, you know, we saw a Bryant Gumbel here, or you know, granted." Understandable. No, no, no, no.
+I'm sorry. And that's good. What I think about this bombing is a lot of people out here in this so-called America don't feel like a part of America. I'm a black man here in Chicago myself, born and raised on the South Side. All I've seen is images. 70% of the images I've seen on the television are white faces, white heroes, white. And I know I'm gonna get a beaten for that, but so be it. You see so much of. Don't get me wrong. I know somebody's gonna call in and say, "Well, hey, you know, we saw a Bryant Gumbel here, or you know, granted." Understandable. No, no, no, no.
 
 [01:19:22] Art Bell:  
 Wait a minute. Even I'll jump in here and have my little say. Okay. I've seen now a million pictures of the workers. You know those heroes down there pulling all that rubble apart, and I've seen every kind of color. And New York is every kind of color. Come on, New York is. Yes. It's just a total melting pot. Walk down the streets of New York, sir. You're going to run into everything.

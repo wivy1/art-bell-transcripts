@@ -550,7 +550,7 @@ We live to two thousand in the event I saw from I went to the year two thousand 
 Yes. Okay,
 
 [00:57:37] Dannion Brinkley:  
-All that stuff points toward an event. Right now, our consciousness is is accelerating. we are becoming far more intuitive, and and our perspectives are changing right now.
+All that stuff points toward an event. Right now, our consciousness is is accelerating. We are becoming far more intuitive, and and our perspectives are changing right now.
 
 [00:57:50] Art Bell:  
 Yes,

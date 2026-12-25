@@ -247,7 +247,7 @@ It's really a tricky problem. Clearly, slavery was wrong, totally unacceptable b
 All right, and on that note, Michael, hold tight for just a second. We didn't because of a piece of equipment here going berserk. We didn't get our first break in. We're going to do that right now and be right back. Once again, Michael Badnarik, who is the Libertarian Party's candidate for the presidency of the United States, and Michael, you would eliminate the IRS altogether, and that's something I've never been totally clear on myself. It sounds good, eliminate the IRS, but wow, we do have functions in government that must be funded. Our defense, I know, libertarians believe that the country must be defended. That costs money, roads and things like that. And so, how do you eliminate the IRS and still have a functional government?
 
 [00:39:35] Michael Badnarik:  
-Well, the money that is collected by the IRS is less than 15 percent of the national budget, and eliminating it would stimulate the economy.
+Well, the money that is collected by the IRS is less than 15% of the national budget, and eliminating it would stimulate the economy.
 
 [00:39:48] Art Bell:  
 Oh yes,
@@ -262,7 +262,7 @@ Right.
 The cost of goods and services is about 20% of that cost. Goes to IRS regulations for the companies that have to withhold the money and stuff. So not only would people have more money in their take-home pay, the cost of goods and services would drop, and that would allow people to pay off credit cards, buy a better car, get their children a better school, and because of all this surplus money, small companies would spring up all over the place, providing goods and services to attract some of that extra capital, and the economy would just flourish almost immediately.
 
 [00:40:37] Art Bell:  
-Well, it certainly would. I mean, if everybody had 30 percent or so more money every payday, that's there'd be a flourishing, all right. But
+Well, it certainly would. I mean, if everybody had 30% or so more money every payday, that's there'd be a flourishing, all right. But
 
 [00:40:45] Michael Badnarik:  
 And there, first of all, the Constitution establishes a limited federal government. There are a short list of things that government is allowed to do.

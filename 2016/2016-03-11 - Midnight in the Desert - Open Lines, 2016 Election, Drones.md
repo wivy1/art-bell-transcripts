@@ -622,7 +622,7 @@ Right. Thank you. I anyway, I get where you're coming from.
 Okay.
 
 [00:55:36] Art Bell:  
-I just don't agree with it, but that's all Right.
+I just don't agree with it, but that's all right.
 
 [00:55:39] Caller 8 (Heather):  
 Okay.

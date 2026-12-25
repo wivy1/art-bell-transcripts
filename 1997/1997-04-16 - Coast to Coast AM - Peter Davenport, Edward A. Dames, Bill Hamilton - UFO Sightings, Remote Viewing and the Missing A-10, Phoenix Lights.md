@@ -878,7 +878,7 @@ I'm off post right now. I'm heading into work.
 Yeah. Yeah.
 
 [01:13:50] Art Bell:  
-All right. thank you very much. Is there anything else you can tell us, or will tell us, or is that it?
+All right. Thank you very much. Is there anything else you can tell us, or will tell us, or is that it?
 
 [01:13:56] Caller 12:  
 I've seen your website, and I've never seen anything like this before in my life.

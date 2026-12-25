@@ -56,7 +56,7 @@ The only way I can view it is that I had several friends of mine who were parame
 Yes.
 
 [00:09:19] Sean David Morton:  
-And said we don't know what's going on with the county, but they're spending fifty to seventy five thousand dollars keeping the choppers up in the air. We're on what they call twelve-twelve call, where they go up for twelve they're working for twelve hours and then are off for twelve hours, and I got a whole number of people calling me saying, look, we don't know what's going on, but the county has actually declared an emergency many days before the quake actually happened. It was very interesting the date of the quake when it occurred because it was actually January seventeenth, which was Martin Luther King Day, which actually then would subside the possibility of maybe rioting or looting in certain sections of Los Angeles. And the other aspect of this was is that directly after the quake, you had about 100,000 people outside with no water and no power, and they began spraying them with malathion. I mean, literally the morning after the quake, and it was raining. And if you actually spray a population with malathion, and you mix malathion with water, you get malaoxon, which is actually Agent Orange. It's actually a suppressant. So all I can tell you is that what I saw originally was that the quake was somehow artificially induced. The Camarillo fault, which ruptured.
+And said we don't know what's going on with the county, but they're spending $50,000 to $75,000 keeping the choppers up in the air. We're on what they call twelve-twelve call, where they go up for twelve they're working for twelve hours and then are off for twelve hours, and I got a whole number of people calling me saying, look, we don't know what's going on, but the county has actually declared an emergency many days before the quake actually happened. It was very interesting the date of the quake when it occurred because it was actually January seventeenth, which was Martin Luther King Day, which actually then would subside the possibility of maybe rioting or looting in certain sections of Los Angeles. And the other aspect of this was is that directly after the quake, you had about 100,000 people outside with no water and no power, and they began spraying them with malathion. I mean, literally the morning after the quake, and it was raining. And if you actually spray a population with malathion, and you mix malathion with water, you get malaoxon, which is actually Agent Orange. It's actually a suppressant. So all I can tell you is that what I saw originally was that the quake was somehow artificially induced. The Camarillo fault, which ruptured.
 
 [00:10:19] Art Bell:  
 Wait a minute. I don't understand. Why spray them? To what end? And Agent Orange is was or is a defoliant.
@@ -292,7 +292,7 @@ Popular Mechanics.
 Right? Is that disinformation?
 
 [00:37:06] Sean David Morton:  
-It is and it isn't because they're talking about Area 6413, which is up in White Sands, and White Sands has always been a missile testing range. And what they've moved is they've moved the new space shuttle program up to 6413, which is specifically the X-33 and the very cheap maneuverable million-dollar rockets that can go.
+It is and it isn't because they're talking about Area 6413, which is up in White Sands, and White Sands has always been a missile testing range. And what they've moved is they've moved the new space shuttle program up to 6413, which is specifically the X-33 and the very cheap maneuverable $1 million rockets that can go.
 
 [00:37:25] Art Bell:  
 We've got photographs of those on the website. All right, Sean, hold on. We'll be right back. This is CBC.
@@ -502,7 +502,7 @@ This is the great mystery involved in the government hosting of these beings sin
 Sure.
 
 [00:58:48] Victor:  
-And this is one of the elements of the entire black program related to alien visitors that I find amusing. I believe that many, if not all, of the telepaths who have been recruited or who have cleverly managed to get themselves recruited into this program are largely the same sort of charlatans you can call late at night, you know, at ninety-nine cents a minute or whatever it is.
+And this is one of the elements of the entire black program related to alien visitors that I find amusing. I believe that many, if not all, of the telepaths who have been recruited or who have cleverly managed to get themselves recruited into this program are largely the same sort of charlatans you can call late at night, you know, at 99¢ a minute or whatever it is.
 
 [00:59:27] Art Bell:  
 So, in other words, you're not trusting of whatever information they think they might have gleaned.

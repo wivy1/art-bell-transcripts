@@ -1617,7 +1617,7 @@ Yeah, it's a big engine. Someone asked, would you ask the major please if the cr
 That's the intervention I'm talking about, which appears to be not a natural cycle, but something that is modulated by an intelligent force. Now, I don't like to say that as a as a science guy, a science science and technology guy. That is not something I like to say. In fact, for business, that's pretty bad.
 
 [02:14:42] Edward A. Dames:  
-But you know, you have to call it like you see it, Art. And that's the one thing about technical remote viewing. When you employ the skill, you got to keep your ego out of of the collection process. If it gets in the way, you'll ruin the entire session. at the in the end of a 45-minute session, you have some data. You may not like what that data says about your target at all, but if you if you conducted if you perform the skill well, it's the truth, you know. And and with only a fifteen a ten to fifteen percent error rate, and it may not always be the answer that you want.
+But you know, you have to call it like you see it, Art. And that's the one thing about technical remote viewing. When you employ the skill, you got to keep your ego out of of the collection process. If it gets in the way, you'll ruin the entire session. at the in the end of a 45-minute session, you have some data. You may not like what that data says about your target at all, but if you if you conducted if you perform the skill well, it's the truth, you know. And and with only a fifteen a 10 to 15% error rate, and it may not always be the answer that you want.
 
 [02:15:22] Art Bell:  
 Right. Well, that's right. You don't always get the answer you want.

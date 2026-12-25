@@ -2500,7 +2500,7 @@ That's that's great. That's just great. I sorry. I'd rather talk about the chupa
 West of the Rockies, West of the Rockies, you're on the air.
 
 [02:55:34] Caller 38:  
-Oh Yeah, very good. Listen, Art, two things. Number one, my study of prophecy leads me to believe that there is an outside possibility of a limited nuclear war in the Middle East around the end of February next year, and we'll just go ahead mention that cursively. If it happens, I'll get back to you and tell you what. On this,
+Oh yeah, very good. Listen, Art, two things. Number one, my study of prophecy leads me to believe that there is an outside possibility of a limited nuclear war in the Middle East around the end of February next year, and we'll just go ahead mention that cursively. If it happens, I'll get back to you and tell you what. On this,
 
 [02:55:57] Art Bell:  
 You're not by any chance the same man who who predicted Editor's Note would win? Oh

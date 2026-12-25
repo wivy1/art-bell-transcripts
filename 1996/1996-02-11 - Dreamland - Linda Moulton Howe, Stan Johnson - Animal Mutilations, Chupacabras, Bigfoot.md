@@ -956,7 +956,7 @@ The hill. Well, Stan, they're waiting for you. Goodbye, Stan.
 Yeah, thank you, sir.
 
 [00:43:45] Art Bell:  
-All right. you know that man, do you, Stan?
+All right. You know that man, do you, Stan?
 
 [00:43:49] Stan Johnson:  
 I. That voice, I think I. I'm not for sure. But I do or not.

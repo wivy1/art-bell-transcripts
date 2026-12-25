@@ -4046,7 +4046,7 @@ It's you know, meow. Its front paws hanging over over the top, looking in.
 Oh, that's too cute.
 
 [03:14:14] Caller 47:  
-Oh yes. so it caused a facial expression in me, I'm sure, which encouraged it to go ahead and jump on over, and it came over and it plopped itself down on the floor there in front of me.
+Oh yes. So it caused a facial expression in me, I'm sure, which encouraged it to go ahead and jump on over, and it came over and it plopped itself down on the floor there in front of me.
 
 [03:14:25] Art Bell:  
 Really?

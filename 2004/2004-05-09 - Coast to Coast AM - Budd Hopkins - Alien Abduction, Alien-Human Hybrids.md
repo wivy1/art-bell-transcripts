@@ -190,7 +190,7 @@ And hopefully. And-
 I and I'm but understand clearly what I'm saying. I'm saying that the real tragedy so far with what I've seen is that these pictures got out at all. The incompetence displayed is incredible. I mean, you've got eight. This is the CIA and everybody else in the world over there. You've got military police everywhere, and how in the hell could they let people take posed photographs like that? Good lord, that
 
 [00:18:55] Caller 3 (Ron):  
-Is just crazy. And I would think that you know that the Arab world-I can understand their frustrations. That little, you know, they always say in the military, it's always that one or two percent that screw everything up for everybody. Hopefully, this can be rectified later on. I guess somebody at the White House will have to do something, and I don't know what at this point. But I don't know.
+Is just crazy. And I would think that you know that the Arab world-I can understand their frustrations. That little, you know, they always say in the military, it's always that 1 or 2% that screw everything up for everybody. Hopefully, this can be rectified later on. I guess somebody at the White House will have to do something, and I don't know what at this point. But I don't know.
 
 [00:19:19] Art Bell:  
 Well, I heard that the president was going to give them money. I went, "Oh my God, he's going to compensate them."

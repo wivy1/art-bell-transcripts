@@ -836,7 +836,7 @@ Oil's big business, and it's also dangerous business and dirty business, you kno
 Well, I mean, there's really a lot of trouble. The whole mess over in the far east, or in the near east, rather, Middle East. God, I'll get it. Middle East is really the war. War is certainly possible as resources begin to dry up, or if somebody decided to restrict the resources from a power-hungry America. There's going to be a war. Every president has said it. We'd go to war to protect the oil flow.
 
 [01:02:40] Mark McLaughlin:  
-Well, you know, you think that the U.S. would have put together that coalition to protect Kuwait if Kuwait didn't have any, if they weren't worried about the stability of that area and everything. You know, Iraq has 10 percent of the proven oil reserves. And sometimes I make the joke. I say, yeah, we bomb them into oblivion. That way, it's like the fifty-first state. I mean, they have all the oil underground. It's just sitting there, waiting for us to get it when we need it. I mean, it's a it's kind of a callous view.
+Well, you know, you think that the U.S. would have put together that coalition to protect Kuwait if Kuwait didn't have any, if they weren't worried about the stability of that area and everything. You know, Iraq has 10% of the proven oil reserves. And sometimes I make the joke. I say, yeah, we bomb them into oblivion. That way, it's like the fifty-first state. I mean, they have all the oil underground. It's just sitting there, waiting for us to get it when we need it. I mean, it's a it's kind of a callous view.
 
 [01:03:07] Art Bell:  
 You're not recommending, actually, that we.
@@ -1142,7 +1142,7 @@ Surcharge on your fuel bills and your energy bills, and part of that money goes 
 That is how I'm trying to look at it, and if it doesn't make an economic sense for them to do that, I mean, applaud them for doing it and so forth. But it's not going to be widespread. So right. So this kind of thing isn't going to be financially feasible, or is not financially really feasible, except in a special case like that. Yet, so how's anything going to change?
 
 [01:19:52] Mark McLaughlin:  
-And here's one way: you get Congress. All right, I know this is a bad start. You get Congress to mandate that the U.S. government, which is the largest consumer of energy in this country, mandates that they have to buy 20 percent of their juice from renewable power sources. Once you do that, that means companies are going to start ramping up. This is what they did with the microprocessors and the silicon chips.
+And here's one way: you get Congress. All right, I know this is a bad start. You get Congress to mandate that the U.S. government, which is the largest consumer of energy in this country, mandates that they have to buy 20% of their juice from renewable power sources. Once you do that, that means companies are going to start ramping up. This is what they did with the microprocessors and the silicon chips.
 
 [01:20:17] Art Bell:  
 That's just going to cost the taxpayer money, though, right? I mean, you're going to be subsidizing something that really ultimately isn't profitable right now.

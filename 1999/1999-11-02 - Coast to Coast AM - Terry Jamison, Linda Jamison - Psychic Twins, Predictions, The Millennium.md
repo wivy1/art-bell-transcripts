@@ -1899,7 +1899,7 @@ However, when I close my eyes, I do see a child in your life.
 Yes, there is. He just woke up.
 
 [02:00:10] Art Bell:  
-All Right, thank you very much.
+All right, thank you very much.
 
 [02:00:11] Unknown Speaker 53:  
 Very noisy.

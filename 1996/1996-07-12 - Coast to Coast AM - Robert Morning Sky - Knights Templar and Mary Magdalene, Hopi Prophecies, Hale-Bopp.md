@@ -622,7 +622,7 @@ And so I'm
 Not offended by by their position.
 
 [01:01:29] Art Bell:  
-All right. all right. West of the Rockies, you're on the air with Robert Morning Sky. Hello.
+All right. All right. West of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
 [01:01:34] Caller 7 (Jay):  
 Good morning, gentlemen.
@@ -1628,7 +1628,7 @@ Yes.
 I I'm experiencing some somewhat of a spiritual crisis here. Hello.
 
 [02:17:59] Art Bell:  
-Yes. please go ahead.
+Yes. Please go ahead.
 
 [02:18:01] Caller 30:  
 I'm talking through my Macintosh computer.

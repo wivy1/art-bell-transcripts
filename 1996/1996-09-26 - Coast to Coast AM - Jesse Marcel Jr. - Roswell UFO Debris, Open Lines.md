@@ -1450,7 +1450,7 @@ Okay.
 All right.
 
 [01:24:09] Caller 11:  
-All Right,
+All right,
 
 [01:24:10] Art Bell:  
 Thank you. We're talking about the recollections, I believe accurate and honest, of a young man who saw his father come home with what Doctor Marcel firmly today believes were pieces of an extraterrestrial craft, described calmly and as best he was able to recall. By the way, for those of you who did not hear it, and have seen the movie, no, I asked him about the material. You know, that supposedly crumpled and then opened right back up again, and Dr. Marcel recalls no such material, and did not personally attempt to do that, and did not see anybody else who did it. So, short of the movie, which I'm disinclined to to buy, I mean, I think it was had took some dramatic license. After all, they suggested that Dr. Marcel had a piece that he kept, which he did not. So it is possible that that supposed material that crumpled really never was, and that may be urban legend, myth, ufology myth, or something. At any rate, there you are. It was a very interesting, honest, open interview. We'll be right back.

@@ -3267,7 +3267,7 @@ Yeah.
 What anything recent?
 
 [03:02:30] Art Bell:  
-As a matter of fact, yes. you know, within the lifetime of the caller, I mean, that's recent.
+As a matter of fact, yes. You know, within the lifetime of the caller, I mean, that's recent.
 
 [03:02:35] Caller 17 (Dago Dave):  
 Well, yeah, I'm thinking.

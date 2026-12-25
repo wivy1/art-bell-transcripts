@@ -1211,7 +1211,7 @@ And certainly, I think we're a few years away from having some understanding tha
 But but in another aspect, Arthur C. Clarke said it best in one of his sequels to 2001. I think 2060 or something, where he said the - when they discovered that there was life on Jupiter in his fictional story, overnight all - a lot of the people solved their differences on national levels and became a global body. The UN overnight became the law of the of the of the Earth, simply because now there's someone out there that we have to deal with.
 
 [01:58:31] Art Bell:  
-A lot of people fear that right now. A lot of talk about it on talk shows. On the toll-free line, You're on the air with John Hogue. Good morning. Where are you calling from, please?
+A lot of people fear that right now. A lot of talk about it on talk shows. On the toll-free line, you're on the air with John Hogue. Good morning. Where are you calling from, please?
 
 [01:58:39] Caller 6 (Vinny):  
 Good morning, gentlemen. This is Vinny in Wichita.

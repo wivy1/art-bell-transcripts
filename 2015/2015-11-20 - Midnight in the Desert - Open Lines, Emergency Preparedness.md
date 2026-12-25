@@ -1072,7 +1072,7 @@ Only at the calling of the name.
 Yikes!
 
 [01:20:55] Caller 14 (Barbara):  
-Which means that possibly residual hauntings Are not just somebody repeating something over and over again, a visual loop. That there could be someone there.
+Which means that possibly residual hauntings are not just somebody repeating something over and over again, a visual loop. That there could be someone there.
 
 [01:21:08] Art Bell:  
 That's really creepy.

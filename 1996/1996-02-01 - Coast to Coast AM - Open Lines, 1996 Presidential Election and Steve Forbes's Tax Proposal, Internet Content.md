@@ -2789,7 +2789,7 @@ For people who qualify for it.
 Understood.
 
 [02:16:56] Caller 28 (Mark):  
-Okay. so it kind of makes me mad that because the government is subsidizing everything, it's driving my housing cost up. Okay.
+Okay. So it kind of makes me mad that because the government is subsidizing everything, it's driving my housing cost up. Okay.
 
 [02:17:07] Art Bell:  
 Okay. Okay.

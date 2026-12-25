@@ -118,8 +118,17 @@ What have you got going on the internet? How can people help out? What can they 
 [00:11:24] Bryce Zabel:  
 Well, great question. Lots of places to get involved. I'll tell you what. Let me just give you just a tiny bit of background. You'll see what you can do. When I started checking my email box a few weeks ago, I found it overflowing. Not probably as much as as as yours does, but maybe because I was harder to find. But there were all kinds of fans saying that I should do something to help save the show. And of course, my response is an executive producer can't save a show. Only the fans can really do that. And I wanted to talk to people and tell them what they could do, but I didn't have time to answer everybody individually. So I composed kind of an open letter to the fans and sent it off to these people. Well, before long, this open letter has been posted on anywhere from eight to a dozen websites internationally, where people and it's got the addresses in it where you can write and the names of the people who you should write to and their phone numbers and their email addresses. So it's really news you can use. And and more than that, these this open letter ended up becoming kind of an electronic chain letter. One guy sent it to ten thousand people on his list.
 
+[00:12:32] Art Bell:  
+Oh my.
+
 [00:12:33] Bryce Zabel:  
-And it's chasing around the world right now. And and I have a feeling that there are a lot of network executives that are getting a lot of letters. And what we've been urging people to do is to send snail mail opposed to email, because you can always delete email, but when and you can't dump it on somebody's desk. That's right. If you show the commitment to buy a thirty-two cent stamp and to write a letter, that will raise their consciousness because they have to deal with that letter. They have to figure out who's going to read it, how to answer it, and when they're getting hundreds or thousands of them, that really can make a big difference. So, the answer to your question, what can people do? Is they can either try to find that letter with the addresses, which is posted on a number of websites. One of them right now that comes to mind is the sixty greatest conspiracies website. But you know what? If we could get it on your website, then people could download it from there.
+And it's chasing around the world right now. And and I have a feeling that there are a lot of network executives that are getting a lot of letters. And what we've been urging people to do is to send snail mail opposed to email, because you can always delete email, but when and you can't dump it on somebody's desk.
+
+[00:12:52] Art Bell:  
+That's right.
+
+[00:12:53] Bryce Zabel:  
+If you show the commitment to buy a 32¢ stamp and to write a letter, that will raise their consciousness because they have to deal with that letter. They have to figure out who's going to read it, how to answer it, and when they're getting hundreds or thousands of them, that really can make a big difference. So, the answer to your question, what can people do? Is they can either try to find that letter with the addresses, which is posted on a number of websites. One of them right now that comes to mind is the sixty greatest conspiracies website. But you know what? If we could get it on your website, then people could download it from there.
 
 [00:13:27] Art Bell:  
 Well, believe me, we can. If I know where to go and get it, I would be glad to post it.

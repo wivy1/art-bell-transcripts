@@ -85,7 +85,7 @@ Core samples. There you go.
 Right.
 
 [00:13:43] Caller 1 (Christian):  
-And They were stating that it's funny how they don't know why, but in the past 15,000 years,
+And they were stating that it's funny how they don't know why, but in the past 15,000 years,
 
 [00:13:49] Art Bell:  
 yes,

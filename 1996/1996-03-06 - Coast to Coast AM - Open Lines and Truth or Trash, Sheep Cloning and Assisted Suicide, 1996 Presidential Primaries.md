@@ -1252,7 +1252,7 @@ Is this me?
 Well, only you know that for sure.
 
 [01:30:18] Caller 22:  
-Oh gosh. maybe it's just the way you told the story so well, but I would have to say it's Truth.
+Oh gosh. Maybe it's just the way you told the story so well, but I would have to say it's Truth.
 
 [01:30:24] Art Bell:  
 Truth. All right. We have a dead tie. Where are you, dear?

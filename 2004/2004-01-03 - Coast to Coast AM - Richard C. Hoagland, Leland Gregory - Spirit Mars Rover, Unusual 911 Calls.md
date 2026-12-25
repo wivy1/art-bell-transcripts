@@ -590,7 +590,7 @@ Of course, there's no neighborhoods or houses anywhere.
 Right.
 
 [00:31:04] Caller 5:  
-Excuse me, kind of cold. we dug for approximately six feet into the ground with the trenches. They went on for about two miles up the hill.
+Excuse me, kind of cold. We dug for approximately six feet into the ground with the trenches. They went on for about two miles up the hill.
 
 [00:31:17] Art Bell:  
 Yes,

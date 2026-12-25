@@ -2182,7 +2182,7 @@ Okay, very good. East of the Rockies, you're on the air with Major Ed Dames.
 Hi. Hi. This is Jolene from Waterloo, Nebraska.
 
 [02:49:02] Art Bell:  
-All Right.
+All right.
 
 [02:49:04] Caller 19 (Jolene):  
 I have a question. You know about MRSA?

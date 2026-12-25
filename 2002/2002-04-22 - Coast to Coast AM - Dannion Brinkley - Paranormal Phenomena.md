@@ -1722,7 +1722,7 @@ Speaking at a congressional fundraiser in Orlando, Florida, the vice president e
 President Bush observing the thirty-second anniversary of Earth Day with an appearance in upstate New York. USA's Connie Lawn reports.
 
 [01:56:37] Connie Lawn:  
-President Bush proposed new Clean Skies legislation, which will, if passed, set tough new standards to reduce air pollution. The president said it would use market-based rewards, promoting innovation, a reduction of costs, and guaranteed results. He wants to mandate limits on air pollution, reduce smog, mercury emissions, and acid rain. President also calls for 38 percent more grants to states to promote clean air, land, and water, and he calls on farmers and ranchers to be on the front line of conservation. Connie Lawn, USA Radio News, Washington.
+President Bush proposed new Clean Skies legislation, which will, if passed, set tough new standards to reduce air pollution. The president said it would use market-based rewards, promoting innovation, a reduction of costs, and guaranteed results. He wants to mandate limits on air pollution, reduce smog, mercury emissions, and acid rain. President also calls for 38% more grants to states to promote clean air, land, and water, and he calls on farmers and ranchers to be on the front line of conservation. Connie Lawn, USA Radio News, Washington.
 
 [01:57:13] Jason Walker:  
 U.S. Cardinal set to meet with Pope John Paul in a few hours at the Vatican. That conference, called by the Pontiff to discuss the sex abuse scandal, Pope has already said he will not bend the rules regarding priest vow of celibacy. This is USA Radio News.
@@ -1968,7 +1968,7 @@ Art. I could move objects in those early years. I mean, there are legends about 
 Is it continuing to fade?
 
 [02:20:07] Dannion Brinkley:  
-Well, to a certain point, thank God. Now I only know ninety percent of everybody's business, you know, but I don't have the the the power of the mind skills that I had when I could move objects and I could you know affect electricity. These are things in the first two years, like seventy six and seventy seven, I could do. I could change and put my hand over watches and like LED watches, not like you know like making watches stop or start. It have to be electronic. But those things have subsided. But the intuitive thing is, since I focus so much in end of life care, I believe that I can teach people how to do what I do. That's what Dannion dot com is about, and that's what you allow me to talk about. I because
+Well, to a certain point, thank God. Now I only know 90% of everybody's business, you know, but I don't have the the the power of the mind skills that I had when I could move objects and I could you know affect electricity. These are things in the first two years, like seventy six and seventy seven, I could do. I could change and put my hand over watches and like LED watches, not like you know like making watches stop or start. It have to be electronic. But those things have subsided. But the intuitive thing is, since I focus so much in end of life care, I believe that I can teach people how to do what I do. That's what Dannion dot com is about, and that's what you allow me to talk about. I because
 
 [02:20:51] Art Bell:  
 How do you how do you think that you can really teach people to do what you do without them having had the profound experience that you

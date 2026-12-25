@@ -1861,7 +1861,7 @@ Absolutely. Well, you know, honestly, in our hearts, you know, we we all sit aro
 Well, in that area, just as an example, wouldn't there be great benefit to reversing time so that a disease that had progressed to a certain level could be, in essence, regressed?
 
 [01:53:48] David Anderson:  
-Yes, absolutely. As a matter of fact, that's the one one of the the biggest areas, and that this is really I got to tell you, sixty percent of our research is on refining the technology and developing it so it can be used for this. Initially, it'll be used in medical for accelerating cure times in research in test experiments for development of cures and treatments for diseases. Eventually, though, the hope is that you will actually be able to use it on a living person for the stasis or the regression of a disease.
+Yes, absolutely. As a matter of fact, that's the one one of the the biggest areas, and that this is really I got to tell you, 60% of our research is on refining the technology and developing it so it can be used for this. Initially, it'll be used in medical for accelerating cure times in research in test experiments for development of cures and treatments for diseases. Eventually, though, the hope is that you will actually be able to use it on a living person for the stasis or the regression of a disease.
 
 [01:54:24] Art Bell:  
 Yes. You know why haven't you been on Good Morning America? Why haven't you been on the Today show? Why haven't you been on the NBC Evening News? Twenty twenty. I don't know all of them.

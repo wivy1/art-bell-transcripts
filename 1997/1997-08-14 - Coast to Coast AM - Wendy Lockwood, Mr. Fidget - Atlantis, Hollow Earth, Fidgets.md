@@ -2445,7 +2445,7 @@ I'd like to ask you a question.
 Okay, sure.
 
 [02:17:47] Mr. Fidget:  
-And Now, if somebody's behavior doesn't affect you poorly, okay, it may not enrich you, but it doesn't hurt you.
+And now, if somebody's behavior doesn't affect you poorly, okay, it may not enrich you, but it doesn't hurt you.
 
 [02:17:58] Caller 16 (Bill):  
 Doesn't hurt me.

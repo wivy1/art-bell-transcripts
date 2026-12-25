@@ -1427,7 +1427,7 @@ Right.
 And so you could use these in cars or to power homes, or whatever, right?
 
 [01:40:31] Bob Lazar:  
-Right. Well, you can use these things, and their car of the future has fuel cells and an electric motor, and that's how the car is powered. Now, that's very efficient. It's around 35 percent efficient overall, and that is pretty neat. However, all the technology's not there. The vehicles will be fantastically expensive. None really exist right now in production. And what about the billion cars that are on the road now? What is everybody going to dish out $175,000 for a new car? And on top of that, they want to just replace gasoline pumps with hydrogen pumps and sell you the fuel again.
+Right. Well, you can use these things, and their car of the future has fuel cells and an electric motor, and that's how the car is powered. Now, that's very efficient. It's around 35% efficient overall, and that is pretty neat. However, all the technology's not there. The vehicles will be fantastically expensive. None really exist right now in production. And what about the billion cars that are on the road now? What is everybody going to dish out $175,000 for a new car? And on top of that, they want to just replace gasoline pumps with hydrogen pumps and sell you the fuel again.
 
 [01:41:12] Art Bell:  
 All right. Let's get back to refuting this. In other words, no matter how it works, Bob, and it sounds like you're almost more on the negative than the positive side of this. But I mean, no matter how it works, aren't conventional fuels going to have to be used in copious amounts to produce these cylinders of hydrogen?

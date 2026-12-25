@@ -1613,7 +1613,7 @@ Yeah. They have video games and virtuality games and everything right on Times S
 Really?
 
 [01:55:54] Caller 15 (Jim):  
-And you pay. I think it was six dollars for a half hour, and I needless to say, I had to do it because I don't have a computer or web TV and haven't had the money to do it.
+And you pay. I think it was $6 for a half hour, and I needless to say, I had to do it because I don't have a computer or web TV and haven't had the money to do it.
 
 [01:56:03] Art Bell:  
 Oh, that's.

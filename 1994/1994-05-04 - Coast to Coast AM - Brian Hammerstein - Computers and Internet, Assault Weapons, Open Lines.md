@@ -743,7 +743,7 @@ Is that right?
 Yeah.
 
 [01:02:13] Caller 9:  
-Yes. my question pertains to the the map that you've been talking about. This district ten district map, the U.S.
+Yes. My question pertains to the the map that you've been talking about. This district ten district map, the U.S.
 
 [01:02:24] Art Bell:  
 I have not been talking about that.

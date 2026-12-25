@@ -180,7 +180,7 @@ Connected with the Missouri.
 I do.
 
 [00:27:20] Caller 3 (Sharon):  
-All right. It was about six months after those floods that they started finding all these deformed frogs And professionals in the area had it figured that the floods washed all the the chemicals and whatnot that the farmers were putting on all the crops in the midstates.
+All right. It was about six months after those floods that they started finding all these deformed frogs. And professionals in the area had it figured that the floods washed all the the chemicals and whatnot that the farmers were putting on all the crops in the midstates.
 
 [00:27:44] Art Bell:  
 That's possible.
@@ -3124,7 +3124,7 @@ Yes, very impressive.
 What impressed you?
 
 [03:08:14] Caller 45:  
-I would say the man is probably would be an extremely good debater. he has his facts down. I mean, just hands down, facts down.
+I would say the man is probably would be an extremely good debater. He has his facts down. I mean, just hands down, facts down.
 
 [03:08:24] Art Bell:  
 Hands down, facts down.

@@ -2061,7 +2061,7 @@ I know. I was just watching it tonight on CNN or MSNBC.
 MSNBC.
 
 [03:01:37] Howard Bloom:  
-So one of the major points was made by those who really know the Afghani society is that you buy your armies, you buy your allies in Afghanistan. Well, there's 50 percent of the population that people are not thinking of buying. While they're thinking of buying various Pashtun subgroups, they're not thinking of buying the women of Afghanistan. And by buying the women of Afghanistan, I mean giving the insurgent organizations that want women's liberation in Afghanistan, and these are organizations run by Afghani women, giving them enough money to have an extremely powerful outreach, because there's got to be a significant portion of the women in Afghanistan who are used to the Western freedoms, when they were living under the Russian regime.
+So one of the major points was made by those who really know the Afghani society is that you buy your armies, you buy your allies in Afghanistan. Well, there's 50% of the population that people are not thinking of buying. While they're thinking of buying various Pashtun subgroups, they're not thinking of buying the women of Afghanistan. And by buying the women of Afghanistan, I mean giving the insurgent organizations that want women's liberation in Afghanistan, and these are organizations run by Afghani women, giving them enough money to have an extremely powerful outreach, because there's got to be a significant portion of the women in Afghanistan who are used to the Western freedoms, when they were living under the Russian regime.
 
 [03:02:19] Art Bell:  
 So then, how about parachuting in some women's libbers? That might be a two-front victory. Anyway, it would absolutely destroy them.

@@ -758,7 +758,7 @@ Well, okay, but that that's not the same as doomed to run out.
 Well, okay, I overstated it there.
 
 [01:43:50] Art Bell:  
-I see. Okay, all right. What I'd like to do is go to the phones and see what the audience wants to ask you. So let's do that. Wildcard line, You're on the air with Micheal Sunanda, Sunanda.
+I see. Okay, all right. What I'd like to do is go to the phones and see what the audience wants to ask you. So let's do that. Wildcard line, you're on the air with Micheal Sunanda, Sunanda.
 
 [01:44:00] Micheal Sunanda:  
 Yeah.

@@ -287,7 +287,13 @@ Richard, let's for a second- you're imagining The Andromeda Strain, sort of. So 
 Yeah, basically, or the scenario for 2001.
 
 [00:18:21] Art Bell:  
-Well, one scenario at a time. If there really was an out-of-control infection, and it was life-threatening, and I assume they don't go in with airplanes for anything less at this time of year, right? Right. Then, wouldn't the authorities consider other options as well? In other words, if you've got something brand new- this is all just speculation, folks. But if you've got something brand new, would you really want to cart it into New Zealand? The last thing-
+Well, one scenario at a time. If there really was an out-of-control infection, and it was life-threatening, and I assume they don't go in with airplanes for anything less at this time of year, right?
+
+[00:18:34] Richard C. Hoagland:  
+Right.
+
+[00:18:35] Art Bell:  
+Then, wouldn't the authorities consider other options as well? In other words, if you've got something brand new- this is all just speculation, folks. But if you've got something brand new, would you really want to cart it into New Zealand? The last thing-
 
 [00:18:53] Richard C. Hoagland:  
 Art, you put your finger on the problem with this whole story, because the last thing you want to do is to bring those people to a terminus that will communicate it to the rest of the world.

@@ -579,7 +579,7 @@ Well, I have a guest here, sir. Do you have a question for my guest?
 Well, I just wanted to, if you'd repeat that Friday night thing about the new money and the, and the Federal Reserve.
 
 [01:05:25] Art Bell:  
-All right, but not right now, sir. Sorry about that, Doctor Boylan. They seem to have other things going here. On the wild card line, You're on the air with Doctor Boylan. Hello.
+All right, but not right now, sir. Sorry about that, Doctor Boylan. They seem to have other things going here. On the wild card line, you're on the air with Doctor Boylan. Hello.
 
 [01:05:34] Caller 3 (Mark):  
 Hello, Art. This is Mark, Palo Cedro, listening to you on KQMS

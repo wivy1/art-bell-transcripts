@@ -4162,7 +4162,7 @@ Okay, well it is there, sir, because we've had no less than about forty or fifty
 Maybe I'll give her another shot and do her over again.
 
 [03:14:46] Art Bell:  
-All right, thank you. That's the way you bring it into Windows. Wildcard line, You're on the air with Ma Bell. Hi.
+All right, thank you. That's the way you bring it into Windows. Wildcard line, you're on the air with Ma Bell. Hi.
 
 [03:14:51] Caller 56 (Pete):  
 Oh, hi, Art. Hi, Ma Bell.

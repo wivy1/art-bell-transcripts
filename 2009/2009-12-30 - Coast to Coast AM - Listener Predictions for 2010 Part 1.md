@@ -2147,7 +2147,7 @@ Well, we do. A lot of the electric infrastructure in the United States now is ve
 Yeah, yeah. So okay. Anyway, all right. That's what I saw and thought I'd call it in and Happy New Year! And again, thanks for taking my call.
 
 [02:13:14] Art Bell:  
-Take care, sir. Very interesting prediction. A major blackout hits Las Vegas. Well, I'll tell you what would happen. A lot of the casinos, of course, have generators, and they'd fire them up, and a lot of the people sitting playing would barely even notice what's going on. On the international line, You are on the air. Hello.
+Take care, sir. Very interesting prediction. A major blackout hits Las Vegas. Well, I'll tell you what would happen. A lot of the casinos, of course, have generators, and they'd fire them up, and a lot of the people sitting playing would barely even notice what's going on. On the international line, you are on the air. Hello.
 
 [02:13:33] Caller 47 (Keith):  
 Oh, hi, Art. You might remember through the years, I claimed a big streak-ten, zero, eleven, zero, twelve, zero-to name a few. I said an actress murdered, a wrestling tragedy, Chris Benoit, race riots, and I said it'd be a year of school shootings. This year, my streak ended, I believe, but I wanted to kind of plead my case. It was number thirteen.

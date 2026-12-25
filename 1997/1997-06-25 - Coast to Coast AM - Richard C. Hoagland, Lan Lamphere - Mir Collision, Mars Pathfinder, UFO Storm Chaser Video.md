@@ -1271,7 +1271,7 @@ He was talking about the Gulf War syndrome.
 Yes.
 
 [02:04:19] Caller 10 (Paula):  
-It really amazes me as to what the government can do to the people of the United States. He read off a law Where the Department of Defense can test a any biological
+It really amazes me as to what the government can do to the people of the United States. He read off a law where the Department of Defense can test a any biological
 
 [02:04:37] Art Bell:  
 It's U.S. Title 50.

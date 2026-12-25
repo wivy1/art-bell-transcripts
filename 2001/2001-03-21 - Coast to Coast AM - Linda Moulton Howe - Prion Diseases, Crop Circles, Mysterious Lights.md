@@ -677,7 +677,13 @@ Yes.
 That there are areas where they repeat over and over again, almost as if something comes down and then another thing comes down. In what I describe in the book are layers of points and counterpoints, and that one of the associations that you begin to feel the deeper you get into this is that long ago, let's take it back even thirty- 20,000, 30,000 years ago. There have been these influences of what some people call megalithic cultures that have built in gigantic stones, whether they were the huge stones of the circles of Stonehenge or the big stone sculptures on Easter Island or Mesopotamia, Egypt. There has been a period on the Earth where things were built on a very large scale, and in the opening of my book, I raise some of the questions that I hope that you and the readers will think about as we start through this journey tonight, and the issues of a very troubled earth, and something interacting with crops and with lights that don't fall into any structure category. They are universally described as being like flickering brightnesses. And tonight, in fact, I will share with you one of my own eyewitness experiences in England this past summer with one of these.
 
 [01:13:21] Art Bell:  
-You did go to England. You did go to England, didn't you? Yes. Spent a lot of time actually investigating all of this.
+You did go to England. You did go to England, didn't you?
+
+[01:13:23] Linda Moulton Howe:  
+Yes.
+
+[01:13:23] Art Bell:  
+Spent a lot of time actually investigating all of this.
 
 [01:13:26] Linda Moulton Howe:  
 Yes, and I- both '99 and 2000, and I have some very dramatic experiences to describe. But there are some questions that I think that everybody should think about because, on the science side, you have at least one biophysicist who has been writing in journals and papers saying that he thinks that the energy that is creating the formations is a spinning plasma vortex. And what is the trigger that would repeatedly produce them in many different countries around the world, from Australia to Spain to Russia, France, the United States, Canada, and Europe?

@@ -720,7 +720,13 @@ All right, hold tight right there. We're at the bottom of the hour already, and 
 All right, I think we've made a connection. So we'll catch you up. Some pretty shocking info on chemtrails coming up from a couple of sources next.
 
 [01:06:10] Art Bell:  
-Okay, I realize we're about to get an update from William Thomas on the chemtrails, but in order to understand the update, I now understand it's been so long since you've heard this that perhaps the original information would be required once again to get out. So we go to a source that we have. William, you're there, right? Yes. Okay, our source is S. T. Brendt. That's the only way we're going to identify this source as S. T. Brendt. We're going to allow S. T. Brendt right now to tell you basically who she is and what she does and how she got what she got. Then she's going to play a couple of tapes for you-a tape or two. S. T. Brendt, hello there.
+Okay, I realize we're about to get an update from William Thomas on the chemtrails, but in order to understand the update, I now understand it's been so long since you've heard this that perhaps the original information would be required once again to get out. So we go to a source that we have. William, you're there, right?
+
+[01:06:29] William Thomas:  
+Yes.
+
+[01:06:29] Art Bell:  
+Okay, our source is S. T. Brendt. That's the only way we're going to identify this source as S. T. Brendt. We're going to allow S. T. Brendt right now to tell you basically who she is and what she does and how she got what she got. Then she's going to play a couple of tapes for you-a tape or two. S. T. Brendt, hello there.
 
 [01:06:49] S. T. Brendt:  
 Hello, Art. How are you this evening?

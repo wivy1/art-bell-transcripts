@@ -158,7 +158,7 @@ Yes.
 Yeah, the ranch is an area where paranormal type things were occurring on a pretty regular basis. Bob Bigelow bought the ranch and then put investigators on the ranch, and that's what you're hearing about. These investigators were doing their work and ran into what you just heard about, and I never had heard about the dog part. Wow.
 
 [00:13:13] Colm A. Kelleher:  
-Yeah, and you know, that incident actually really made us pay attention. That every other investigation we ever went on in that particular area, we always had dogs with us because we knew that they were capable of sensing beyond the usual human perceptions. So, anyway, the ranchers came upon this animal. There was not a single drop of blood either on the animal or on the grass. Remember, pretty well, 60 percent of the body weight of the animal was gone in forty-five minutes in broad daylight, on a bright sunny day, you know, in the morning. And
+Yeah, and you know, that incident actually really made us pay attention. That every other investigation we ever went on in that particular area, we always had dogs with us because we knew that they were capable of sensing beyond the usual human perceptions. So, anyway, the ranchers came upon this animal. There was not a single drop of blood either on the animal or on the grass. Remember, pretty well, 60% of the body weight of the animal was gone in forty-five minutes in broad daylight, on a bright sunny day, you know, in the morning. And
 
 [00:13:56] Art Bell:  
 Signs of predation of what?

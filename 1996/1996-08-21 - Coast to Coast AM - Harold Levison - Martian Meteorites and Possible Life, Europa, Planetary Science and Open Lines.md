@@ -2512,7 +2512,7 @@ Oh, hold on a moment. First of all, I cannot put your last name on the air.
 You cannot put the last name on the air.
 
 [03:21:59] Art Bell:  
-No, sir, I can't. First-time callers call area 702-727-1222. Can't put that on the air either. all I need is a first name. So give us a first name only.
+No, sir, I can't. First-time callers call area 702-727-1222. Can't put that on the air either. All I need is a first name. So give us a first name only.
 
 [03:22:13] Caller 25 (Jason):  
 Jason.

@@ -164,7 +164,7 @@ Okay. Can you hear me better now?
 Yeah, as long as you're not moving, I think.
 
 [00:15:47] Peter Gersten:  
-Okay, I'll stay still. All Right, all right.
+Okay, I'll stay still. All right, all right.
 
 [00:15:50] Art Bell:  
 I know it's exciting, but you Guys.

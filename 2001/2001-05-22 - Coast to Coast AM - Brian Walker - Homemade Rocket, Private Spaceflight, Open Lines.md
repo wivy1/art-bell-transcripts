@@ -611,7 +611,7 @@ Yep, I'm going to launch above the dry lakebed, go straight up like an arrow, tu
 Still, this is-I mean-you're basically sitting on top of a possible bomb.
 
 [00:54:20] Brian Walker:  
-Well, actually, that's one of the reasons I've chosen the type of propulsion system using peroxide. Hydrogen peroxide in this purity, a 90% purity, is a very reactive chemical, and its reaction obviously is to produce lots of steam. And when it comes in contact with the catalyst, it produces, it expands 600 percent and comes out in the form of 1,300 degree steam. But it actually represents a very small chance of a catalytic type explosion. The fuel itself could leak out, but you can't really ignite it. It won't spontaneously combust itself unless it's acting with an oxidizer. So it's not quite as dangerous as sitting on top of like a bipropellant type rocket.
+Well, actually, that's one of the reasons I've chosen the type of propulsion system using peroxide. Hydrogen peroxide in this purity, a 90% purity, is a very reactive chemical, and its reaction obviously is to produce lots of steam. And when it comes in contact with the catalyst, it produces, it expands 600% and comes out in the form of 1,300 degree steam. But it actually represents a very small chance of a catalytic type explosion. The fuel itself could leak out, but you can't really ignite it. It won't spontaneously combust itself unless it's acting with an oxidizer. So it's not quite as dangerous as sitting on top of like a bipropellant type rocket.
 
 [00:55:07] Art Bell:  
 I didn't know hydrogen peroxide. I knew that in its pure form, it's extremely reactive. There's no question about that. What do you cause it to react with?

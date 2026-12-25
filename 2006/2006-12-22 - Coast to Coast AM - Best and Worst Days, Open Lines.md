@@ -19,7 +19,7 @@ This is Anthony calling from the Santa Cruz Mountains in California.
 Right, got it.
 
 [00:18:07] Caller 1 (Anthony):  
-Anyway, my aunt knows an osteopath named Bruce. so Bruce came to her house with an EMF meter, and the meter detected a very high level of energy in one of the walls.
+Anyway, my aunt knows an osteopath named Bruce. So Bruce came to her house with an EMF meter, and the meter detected a very high level of energy in one of the walls.
 
 [00:18:25] Art Bell:  
 Oh.

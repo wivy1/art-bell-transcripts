@@ -2013,7 +2013,7 @@ Okay.
 You can order the Al Bielek.
 
 [02:08:08] Caller 23 (Steve):  
-Yeah. How Do you spell his name? By by by right by the way. you know.
+Yeah. How do you spell his name? By by by right by the way. you know.
 
 [02:08:13] Art Bell:  
 No, I don't want to try it because I'll get it wrong. Okay, that's fine. As long as you can pronounce it, they can. Okay,

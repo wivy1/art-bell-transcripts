@@ -944,7 +944,7 @@ Well, so then, what good the advice of Lindsey Williams to bolster your immune s
 Well, I personally would like to be one of the survivors. Hi, I think there are millions of other Americans there that don't know what to do, that if they knew what to do, would likewise like to be amongst that group that do survive and make it through. Because after all, what a wonderful world it's going to be after all that's over with. So yes, I definitely feel that there are many people listening to your program tonight who would like to be amongst the survivors.
 
 [01:27:44] Art Bell:  
-I'd say it's probably a safe bet. On the toll free line, You're on the air with Lindsey Williams. Where are you calling from, please? Hello there.
+I'd say it's probably a safe bet. On the toll free line, you're on the air with Lindsey Williams. Where are you calling from, please? Hello there.
 
 [01:27:51] Caller 6:  
 Hello.

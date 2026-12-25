@@ -923,7 +923,7 @@ Yes. So you make your own decisions, but you have to. I want everyone to realize
 All right, west of the Rockies, you're on the air with Alex Jason. Hi.
 
 [01:19:40] Caller 4 (Renee):  
-Hi. this is Renee from Spokane, Washington.
+Hi. This is Renee from Spokane, Washington.
 
 [01:19:43] Art Bell:  
 Hello, Renee. Hi,

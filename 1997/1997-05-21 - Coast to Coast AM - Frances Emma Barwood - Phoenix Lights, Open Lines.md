@@ -1275,7 +1275,7 @@ Hi, this is Patrick in Boise, Idaho, listening on KIDO.
 Hi, Patrick.
 
 [01:35:27] Caller 10 (Patrick):  
-All right, I had two things. first one's really quick. I just want to vouch for you. I've listened to the show for quite a while now, and you do always answer your own phones.
+All right, I had two things. First one's really quick. I just want to vouch for you. I've listened to the show for quite a while now, and you do always answer your own phones.
 
 [01:35:36] Art Bell:  
 Oh yeah, I do.
@@ -1506,10 +1506,16 @@ Okay.
 I'm not aware of that. That would be a lesser disciplinary measure in which rank could be taken.
 
 [01:51:31] Caller 13 (Scott):  
-Yeah. If anybody else has heard of that, you know, this thing has just been bugging me to death. I couldn't sleep tonight. I was I was in the Air Force, and and I when I came back from overseas, I made a reference to a new female that had just come in the Air Force, and I said the word " babe." I said, "Hey, babe, shut the trunk." You know, she was walking off to the post because she didn't shut the trunk, and I couldn't drive the car off. Well, yeah. Just that little that little escapade there cost me 150 dollars to spend it. Bust. They took my weapon away from me for six months, and took my driver's license away from me, and I didn't get all that reinstated till a month before I got out of service.
+Yeah. If anybody else has heard of that, you know, this thing has just been bugging me to death. I couldn't sleep tonight. I was I was in the Air Force, and and I when I came back from overseas, I made a reference to a new female that had just come in the Air Force, and I said the word " babe." I said, "Hey, babe, shut the trunk." You know, she was walking off to the post because she didn't shut the trunk, and I couldn't drive the car off. Well-
+
+[01:51:57] Art Bell:  
+Yeah.
+
+[01:51:58] Caller 13 (Scott):  
+Just that little that little escapade there cost me $150, suspended bust. They took my weapon away from me for six months, and took my driver's license away from me, and I didn't get all that reinstated till a month before I got out of service. You know, it-
 
 [01:52:11] Art Bell:  
-You know. Well, I look. Let me tell you something. I I have serious questions about women in the military, period. And I have asked these questions before, and I get a lot of argument about it. And I and I know they now comprise a significant percentage of our military and are very necessary to what we do. But in combat situations, I don't know that I'm. Have any of you seen a movie? It's currently making the pay-per-view rounds, and I'm sitting here trying to think of the the name of it right now. It's a very good movie. It'll occur to me shortly, about the Gulf War and about a captain who flew a helicopter. And actually, it portrayed her. Well, I, you know, I don't want to tell you the plot of the movie. But it's worth seeing in view of what is going on right now. I highly recommend it, and I will go and get the name of the movie, or somebody will fax it to me. A very very good movie, by the way. West of the Rockies. You're on the air. Hello.
+Well, I look. Let me tell you something. I I have serious questions about women in the military, period. And I have asked these questions before, and I get a lot of argument about it. And I and I know they now comprise a significant percentage of our military and are very necessary to what we do. But in combat situations, I don't know that I'm. Have any of you seen a movie? It's currently making the pay-per-view rounds, and I'm sitting here trying to think of the the name of it right now. It's a very good movie. It'll occur to me shortly, about the Gulf War and about a captain who flew a helicopter. And actually, it portrayed her. Well, I, you know, I don't want to tell you the plot of the movie. But it's worth seeing in view of what is going on right now. I highly recommend it, and I will go and get the name of the movie, or somebody will fax it to me. A very very good movie, by the way. West of the Rockies. You're on the air. Hello.
 
 [01:53:24] Caller 14:  
 Yes, that would be Courage Under Fire.
@@ -1793,7 +1799,7 @@ I mean, it's like it's like should should we be watching Russian submarines off 
 I love you, baby.
 
 [02:02:22] Art Bell:  
-Thank you. Take care. All right. That'll be a hundred dollar fine. I love you, baby. We'll be right back.
+Thank you. Take care. All right. That'll be a $100 fine. I love you, baby. We'll be right back.
 
 [02:03:23] Unknown Speaker 1 (recording):  
 Now, here again, Art Bell.
@@ -2105,7 +2111,7 @@ In 1949, which they completely liquidated. Now, with the Japanese banks and the 
 Yes.
 
 [02:20:30] Caller 20 (Mike):  
-Should Hong Kong become liquidated at this point in time, as fragile as the world economy is, we'd lose maybe twenty trillion dollars in value.
+Should Hong Kong become liquidated at this point in time, as fragile as the world economy is, we'd lose maybe $20 trillion in value.
 
 [02:20:41] Art Bell:  
 Well, we would be hurt. The Japanese might be hurt. The world economy, to some degree, might be hurt. The Chinese economy would be decimated. So I think what they're going to do is probably bring it on very slowly. Trying to keep the economic end of it viable, because frankly, sir, they need the money.
@@ -2234,7 +2240,7 @@ Well, right, but like I like I did last time, I picked the first three horses an
 Yeah, I know.
 
 [02:25:32] Caller 21 (Carl):  
-Well, it was like a twenty-dollar bet, you know.
+Well, it was like a $20 bet, you know.
 
 [02:25:34] Art Bell:  
 I know. We are all starting to wonder about you, sir.

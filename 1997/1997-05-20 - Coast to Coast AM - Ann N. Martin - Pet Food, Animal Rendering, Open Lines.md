@@ -268,7 +268,7 @@ Exactly. Exactly.
 So you would think definitely they they would be cremated. But you're telling me, in what percentage of the cases are they not cremated?
 
 [00:17:36] Ann N. Martin:  
-Well, here in London, the fact was that if you took your pet to the vet and you paid extra, say fifty dollars extra, the pet would be cremated. But
+Well, here in London, the fact was that if you took your pet to the vet and you paid extra, say $50 extra, the pet would be cremated. But
 
 [00:17:49] Art Bell:  
 You would even have to know to ask that.

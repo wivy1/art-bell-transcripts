@@ -997,7 +997,7 @@ Well, it's not so much of a prediction as a as an observation.
 All right. Well, then I'm not going to write it down as prediction. Okay. What do you think about mad cow?
 
 [01:13:01] Caller 14 (Joseph):  
-Well, I think it's going to be a factor, and by 2006, I don't know, 30, 40 percent of the population of North America is going to have it.
+Well, I think it's going to be a factor, and by 2006, I don't know, 30, 40% of the population of North America is going to have it.
 
 [01:13:18] Art Bell:  
 Brother. All right. Thank you very much. Thankfully, that's not a vision. And I've thought about it many times. I have no idea what I would do if beef was not available to be eaten. If it was scary or impossible to eat beef, I'd be in terrible trouble. Terrible trouble. I mean, I just absolutely love beef. Give me a burger. Give me a beef sandwich. Give me a barbecue beef sandwich. Give me a French dip. Give me beef. Give me beef. Give me beef any way at all. I love beef. If beef were taken away, it would be a personal tragedy as well as a giant national tragedy. But personally, for me, it would be a gigantic, a big thick steak. I mean, give me beef. East of the Rockies, you're on the air. Hello.

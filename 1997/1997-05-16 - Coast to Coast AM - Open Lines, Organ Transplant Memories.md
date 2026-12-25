@@ -2516,7 +2516,13 @@ I specialize in doing those things.
 I noticed.
 
 [02:29:24] Art Bell:  
-I mean, you're saying, "I'm a pagan." Yeah. Okay. So, what's a pagan? What do you believe? What do you believe that causes you to say "I'm a pagan"? Forget the dictionary definition. Let's hear Ten's definition of what a pagan is. Somebody who has broken all Ten Commandments?
+I mean, you're saying, "I'm a pagan."
+
+[02:29:27] Caller 30 (Ten):  
+Yeah.
+
+[02:29:28] Art Bell:  
+Okay. So, what's a pagan? What do you believe? What do you believe that causes you to say "I'm a pagan"? Forget the dictionary definition. Let's hear Ten's definition of what a pagan is. Somebody who has broken all Ten Commandments?
 
 [02:29:45] Caller 30 (Ten):  
 No.
@@ -2561,7 +2567,7 @@ Heck yeah.
 Yeah, I've got a little shrine for a hundred here, you know.
 
 [02:30:25] Caller 30 (Ten):  
-Hey, I have the dollar bill or the hundred dollar bill with your face on it right above here.
+Hey, I have the dollar bill or the $100 bill with your face on it right above here.
 
 [02:30:30] Art Bell:  
 Is

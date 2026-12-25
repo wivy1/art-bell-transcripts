@@ -1143,7 +1143,7 @@ And I wanted to talk a little bit about something I read in Details magazine. I 
 Details.
 
 [01:33:16] Caller 18 (Charles):  
-Yeah, it's a men's magazine. It was a quote that I found kind of shocking, and it has to do with race relations. it was from John Pike, who's the head of CBS late night programming.
+Yeah, it's a men's magazine. It was a quote that I found kind of shocking, and it has to do with race relations. It was from John Pike, who's the head of CBS late night programming.
 
 [01:33:29] Art Bell:  
 Yes.

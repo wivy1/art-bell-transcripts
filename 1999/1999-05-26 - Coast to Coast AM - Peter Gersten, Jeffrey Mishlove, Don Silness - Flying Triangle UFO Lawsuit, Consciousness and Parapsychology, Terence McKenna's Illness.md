@@ -1155,7 +1155,7 @@ As I now am. And what I am discovering is that by looking at the stock market, I
 So, then, what is your view, specific view, with regard to that? In other words, do you share the Fed chairman's caution that there's irrational exuberance and things could come crashing down? He didn't really say that. He said irrational exuberance, and that, of course, would lead a person to believe that at some point there is going to be a mighty hefty correction, or that the good times are going to keep on rolling?
 
 [01:27:17] Jeffrey Mishlove:  
-Well, I think they're both true, in a way. But there will be many, many disappointments in the market. There are many stocks that are grossly overinflated, and some of them are already down 30 or 40 percent since the beginning of the year.
+Well, I think they're both true, in a way. But there will be many, many disappointments in the market. There are many stocks that are grossly overinflated, and some of them are already down 30 or 40% since the beginning of the year.
 
 [01:27:33] Art Bell:  
 Oh yes, I know the Nasdaq's had a really rough run lately, and it's because the luster has come off the internet IPOs. You know, I mean, things worth- they're, what, hundred- hundreds of times earnings. It's pretty incredible.

@@ -2397,7 +2397,7 @@ Good. Good. It's Rog from Edmonton, Alberta, Canada.
 Edmonton. Yes, sir. A lot of calls from Edmonton, Alberta.
 
 [03:15:38] Caller 22 (Rog):  
-Oh, good. you mean tonight or
+Oh, good. You mean tonight or
 
 [03:15:40] Art Bell:  
 Always. I mean, we must be really catching on up there in Edmonton.

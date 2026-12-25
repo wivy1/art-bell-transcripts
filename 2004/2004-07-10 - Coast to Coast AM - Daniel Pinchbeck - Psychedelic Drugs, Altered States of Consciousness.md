@@ -974,7 +974,7 @@ You know, leads to enough oil to support the U.S. kind of demand for oil for som
 To be fair, Daniel, it's not just the oil companies. Listen, they're building. The government will build a road, for example, in Brazil through the rainforest, and then farmers will come along, and they'll burn down part of the rainforest and plant it. And it's good for two or three years, and then the soil is no longer any good, so they've got to burn down more of it and more of it. So it's not just the oil companies that are contributing to the destruction of the rainforest. It's
 
 [01:38:50] Daniel Pinchbeck:  
-And it's not just the rainforest. I mean, as we know, you know, a year ago there were all these articles about how the oceans are 90 percent fished out and entire oceanic food chains have disappeared, but you know when I walk around New York, I don't notice people consuming less marine life. You know, people are sitting at restaurants eating gigantic swordfish and tuna and everything else.
+And it's not just the rainforest. I mean, as we know, you know, a year ago there were all these articles about how the oceans are 90% fished out and entire oceanic food chains have disappeared, but you know when I walk around New York, I don't notice people consuming less marine life. You know, people are sitting at restaurants eating gigantic swordfish and tuna and everything else.
 
 [01:39:13] Art Bell:  
 Oh yes.

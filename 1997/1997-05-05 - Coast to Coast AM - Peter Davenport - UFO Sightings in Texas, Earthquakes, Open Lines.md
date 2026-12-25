@@ -466,7 +466,7 @@ You mean? Are you talking about the budget agreement they reached? Yeah. Well, L
 Swampland too. Yeah, legal drugs and open borders are looking better every day, aren't they?
 
 [00:39:07] Art Bell:  
-Well, even even if you assume that what they say is correct, and we were to reach a balanced budget in five years, what they don't tell you is we have a five trillion dollar debt. And if they managed to reach a balanced budget in five years, that would simply mean at that point they had stopped adding to the debt. But you know, to the debt, everybody gets the deficit, which is the yearly amount and the debt mixed up. That's right, and the unfunded social security that that we're all going to so when they sit there and they say they thank you, they've reached some sort of agreement. It's ludicrous to even listen to it and imagine that it means anything real. They have not, will not, in five years, in my opinion, have reduced the budget to zero. And even if magically they did, that is not going to change what lies ahead because of the size of the the debt, the five trillion dollar debt. Now, if interest rates go up, there is no way on God's green earth that we're going to be able to afford to pay the amount of interest that we're going to owe on that five trillion dollar debt, as long as interest rates remain low, and things keep going along okay, it's going to be all right. But if interest rates should rise, even several points, we are in sudden, big, deep doo doo. East of the Rockies, you're on the air. Hi.
+Well, even even if you assume that what they say is correct, and we were to reach a balanced budget in five years, what they don't tell you is we have a $5 trillion debt. And if they managed to reach a balanced budget in five years, that would simply mean at that point they had stopped adding to the debt. But you know, to the debt, everybody gets the deficit, which is the yearly amount and the debt mixed up. That's right, and the unfunded social security that that we're all going to so when they sit there and they say they thank you, they've reached some sort of agreement. It's ludicrous to even listen to it and imagine that it means anything real. They have not, will not, in five years, in my opinion, have reduced the budget to zero. And even if magically they did, that is not going to change what lies ahead because of the size of the the debt, the $5 trillion debt. Now, if interest rates go up, there is no way on God's green earth that we're going to be able to afford to pay the amount of interest that we're going to owe on that $5 trillion debt, as long as interest rates remain low, and things keep going along okay, it's going to be all right. But if interest rates should rise, even several points, we are in sudden, big, deep doo doo. East of the Rockies, you're on the air. Hi.
 
 [00:40:49] Caller 10:  
 Hey, how you doing?
@@ -2219,7 +2219,13 @@ Uh huh. That's brilliant.
 So
 
 [02:19:06] Art Bell:  
-somebody can make a million dollars from all of this. In the meantime, whenever you're lonely, just cozy up to a light bulb, and there I'll be.
+Somebody can make $1 million from all of this.
+
+[02:19:09] Caller 41:  
+Mm-hmm.
+
+[02:19:09] Art Bell:  
+In the meantime, whenever you're lonely, just cozy up to a light bulb, and there I'll be.
 
 [02:19:14] Caller 41:  
 That's right.

@@ -519,7 +519,7 @@ Okay.
 [00:49:51] Art Bell:  
 Okay. All right.
 
-Remember. Okay. Thanks. Right. Hate Steves. And if we get a good focus of hate going here, we'll move to Bobs. If Steves are insufficient, then, then it's going to be Bobs. Wildcard line, You're on the air. Hello.
+Remember. Okay. Thanks. Right. Hate Steves. And if we get a good focus of hate going here, we'll move to Bobs. If Steves are insufficient, then, then it's going to be Bobs. Wildcard line, you're on the air. Hello.
 
 [00:50:09] Caller 7 (Jerry):  
 Oh hi.

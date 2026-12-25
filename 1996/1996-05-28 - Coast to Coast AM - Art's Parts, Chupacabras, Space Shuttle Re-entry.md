@@ -3712,7 +3712,7 @@ Is it?
 It's freezing.
 
 [03:11:14] Art Bell:  
-Now Just just hold your phone toward the birds for a second. All right.
+Now just just hold your phone toward the birds for a second. All right.
 
 [03:11:20] Caller 58:  
 Did you hear that?
