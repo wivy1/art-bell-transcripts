@@ -1239,28 +1239,31 @@ That's correct. All right, and there will always be a three-tiered system, sort 
 [01:44:35] Art Bell:  
 Yeah, they're the ones that I'm worried about. First time caller line, you're on the air with Charles Ostman. Hi. I can barely hear you, sir.
 
-[01:44:42] Charles Ostman:  
+[01:44:42] Caller 7 (Tom):  
 Can you hear me out?
 
 [01:44:43] Art Bell:  
 That's
 
 [01:44:43] Charles Ostman:  
-Better. Yeah, a little bit. Tom from Denver.
+Better. Yeah, a little bit.
+
+[01:44:44] Caller 7 (Tom):  
+Tom from Denver.
 
 [01:44:45] Art Bell:  
 Yes.
 
-[01:44:46] Caller 7:  
+[01:44:46] Caller 7 (Tom):  
 And I don't know. I'm a very new listener. I've only been listening about two months now, and I think this is the best program you've had on.
 
 [01:44:52] Art Bell:  
 Glad you enjoyed it.
 
-[01:44:54] Caller 7:  
+[01:44:54] Caller 7 (Tom):  
 It's wonderful.
 
-[01:44:55] Caller 7:  
+[01:44:55] Caller 7 (Tom):  
 My question is, I've been listening to you. To as Charles, I think, expanded your reality concepts and all of our reality concepts, is that I just wondered: Have you ever thought maybe this is a natural evolution? That this has happened before? That we have absolutely believe that?
 
 [01:45:11] Charles Ostman:  

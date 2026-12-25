@@ -1824,7 +1824,7 @@ Thank you.
 [01:55:22] Art Bell:  
 All right, thank you very much for the call. East of the Rockies, you're on the air with Burt Kearns. Good morning.
 
-[01:55:26] Burt Kearns:  
+[01:55:26] Caller 4 (Panther Guy):  
 Good morning.
 
 [01:55:27] Art Bell:  
