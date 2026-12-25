@@ -2234,7 +2234,7 @@ Hello, Art. How you doing? This is Randy.
 Hi, Randy.
 
 [02:00:02] Caller 28 (Randy):  
-Hey, man! It's it is so good to have you back on the air. Thanks for coming back. We really missed you.
+Hey, man! It is so good to have you back on the air. Thanks for coming back. We really missed you.
 
 [02:00:07] Art Bell:  
 Thanks. It's good to be here.

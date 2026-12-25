@@ -3751,13 +3751,13 @@ You have.
 Yes, two or three times.
 
 [03:02:06] Caller 51:  
-Why don't you put her on your show to help you with all the calls and and to add feedback to your show? Well, be very interesting.
+Why don't you put her on your show to help you with all the calls and to add feedback to your show? Well, be very interesting.
 
 [03:02:14] Art Bell:  
 You mean kind of like Robin Quivers?
 
 [03:02:16] Caller 51:  
-Ah, no, not like that. You know, she'd she'd probably be pretty interesting on your show.
+Ah, no, not like that. You know, she'd probably be pretty interesting on your show.
 
 [03:02:22] Art Bell:  
 I, you know, I will do that one night. All right.
@@ -3967,7 +3967,7 @@ Straight straight across over towards Sydney, which would include Adelaide and M
 Well, join the crowd. I think it's worldwide. How do you manage to hear us? I take it you listen on the internet.
 
 [03:09:19] Caller 52 (Mark):  
-I listen on the internet. When I was doing some work for a company up in Hawaii, I picked you up off of the the Honolulu station. Got totally addicted, and since then I've just been plugging in every every day actually to listen to you. Or if I have to miss it, I pull it down off the the internet archives. I only wish, and this is for the wonderful people at AudioNet. Please put the Art Bell show on a 28.8 stream feed instead of a 14.4 because sometimes it gets a little echoey, echoey, echoey down here.
+I listen on the internet. When I was doing some work for a company up in Hawaii, I picked you up off of the Honolulu station. Got totally addicted, and since then I've just been plugging in every every day actually to listen to you. Or if I have to miss it, I pull it down off the internet archives. I only wish, and this is for the wonderful people at AudioNet. Please put the Art Bell show on a 28.8 stream feed instead of a 14.4 because sometimes it gets a little echoey, echoey, echoey down here.
 
 [03:09:57] Art Bell:  
 I know. Well, I'm sure they're listening in Dallas. They're good people. They're very good people, and they do a lot of work.
