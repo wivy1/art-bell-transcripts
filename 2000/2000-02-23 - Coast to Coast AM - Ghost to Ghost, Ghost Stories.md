@@ -1017,7 +1017,7 @@ Well, I thank you for the story, and I wish you your daughter well. And if you e
 Okay, I will.
 
 [01:06:08] Art Bell:  
-All right. All right. Thank you very much, and take care. How many of you by now have seen Sixth Sense? It it is a movie, I guarantee that will leave your chin on your chest. That's really all I'll say about it. Really awesome. First time caller line, you're on the air. Good morning.
+All right. All right. Thank you very much, and take care. How many of you by now have seen Sixth Sense? It is a movie, I guarantee that will leave your chin on your chest. That's really all I'll say about it. Really awesome. First time caller line, you're on the air. Good morning.
 
 [01:06:36] Caller 8:  
 Yes.

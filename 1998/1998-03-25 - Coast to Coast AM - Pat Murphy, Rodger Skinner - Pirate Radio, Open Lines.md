@@ -2932,7 +2932,7 @@ They sure do.
 They sure do.
 
 [02:26:43] Art Bell:  
-What What are they likely to hear? What's being broadcast up there?
+What are they likely to hear? What's being broadcast up there?
 
 [02:26:46] Pat Murphy:  
 Well, we've got Friday Radio, which is a station that comes on early on Fridays and talks about Fridays.

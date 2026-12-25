@@ -219,7 +219,7 @@ Great. That's fine. Okay.
 But he's the guy who's flown around you know, and they do a slew of movies and they review them all,
 
 [00:14:13] Art Bell:  
-and and he's he's seen the movie, right?
+and he's seen the movie, right?
 
 [00:14:15] Richard C. Hoagland:  
 He's seen the movie, and he's going to see it again tomorrow night.
@@ -425,7 +425,7 @@ For twenty five years. The government has concealed evidence of lifelike formati
 Precisely. So what you're doing is not only making the agency look bad, but you're taking one of your own key consultants and making him look like a fool, because you're saying officially from Disney, this man's a damn liar.
 
 [00:26:47] Art Bell:  
-But but why are we saying? That I mean, De Palma, why is he not giving interviews? There are two possibilities. One is that he's not getting his way and he's angry, and that he's not getting the ending that he wants in the movie. That's
+But why are we saying? That I mean, De Palma, why is he not giving interviews? There are two possibilities. One is that he's not getting his way and he's angry, and that he's not getting the ending that he wants in the movie. That's
 
 [00:27:01] Richard C. Hoagland:  
 True,
@@ -452,7 +452,7 @@ Yes.
 When Kubrick went, he had he had a screening in New York, and the critics really didn't like it. They didn't get it. They didn't understand it. So he on a train between New York and Los Angeles for the L.A. premiere, he re-edited the film.
 
 [00:27:33] Art Bell:  
-On on the train.
+On the train.
 
 [00:27:34] Richard C. Hoagland:  
 On the train.
@@ -776,7 +776,7 @@ Well, this is supposed to be this is supposed to be what according to legend, so
 Exactly, that they've been able to do that, so that you know, to cut down on costs. Of course, it's no good for you. And people are always citing this New Hampshire study, and they'll even, you know, the emails will include these very realistic-looking press releases or excerpts from the study. I'm telling you, every day, Art, I hear from somebody who tells me about the Kentucky KFC study.
 
 [00:49:03] Art Bell:  
-Well, if if some newspaper falls for it somewhere and they do a story on it, then that feeds the legend itself.
+Well, if some newspaper falls for it somewhere and they do a story on it, then that feeds the legend itself.
 
 [00:49:11] Richard Roeper:  
 Absolutely.
@@ -2235,7 +2235,7 @@ Really?
 Once for about twenty minutes, it got really cold.
 
 [02:16:32] Art Bell:  
-Did you? The desert has unique characteristics. In other words, during the day it warms up very nicely, and it's like a spring day in most places a lot of times. And then at night, the minute the sun goes down, as you must well know, it it gets cold out there, baby. And if the wind's blowing, it's really cold.
+Did you? The desert has unique characteristics. In other words, during the day it warms up very nicely, and it's like a spring day in most places a lot of times. And then at night, the minute the sun goes down, as you must well know, it gets cold out there, baby. And if the wind's blowing, it's really cold.
 
 [02:16:51] Chad Martin:  
 Oh, you know it. I've never I've never seen temperature extremes swing like that. You know, I'm watching this beautiful beautiful sunset setting over these volcanic cinder cones. I'm standing out there going, this is beautiful. It's about 55 degrees. The second I can't see the sun, it feels like it's twenty degrees. I couldn't believe it. I'm just freezing to death.
@@ -2592,7 +2592,7 @@ And anyway, but but they they don't think you're unbalanced.
 You know, yeah, they joke about it. They say you know you must have a chemical imbalance in your brain or something. But you know, I have a good time, and I don't worry about what other people. If you go through life worrying about what other people think about you, you're an old man, and you've never done anything you really want to do because you're worried about what another human being is going to think of you. You're right. Oh no, you're right. Yeah, you can't live like that.
 
 [02:31:34] Art Bell:  
-I think what you do is cool. Now, I I can have Keith. I'm going to give your website out here again.
+I think what you do is cool. Now, I can have Keith. I'm going to give your website out here again.
 
 [02:31:41] Chad Martin:  
 Sure.
@@ -2709,7 +2709,7 @@ And get some sleep.
 I'll try.
 
 [02:35:17] Art Bell:  
-Right. Well, there it is. Not an urban legend, but really the the real thing. Crazy Desert Chad who sits out in the middle of nowhere and answers phone calls from all over the world. I'm Art Bell and this is Coast to Coast AM.
+Right. Well, there it is. Not an urban legend, but really the real thing. Crazy Desert Chad who sits out in the middle of nowhere and answers phone calls from all over the world. I'm Art Bell and this is Coast to Coast AM.
 
 [02:35:52] Ross Mitchell:  
 When the wind blows. Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -3727,7 +3727,7 @@ Yeah. So in other words, the next time he's out there, I could probably call the
 That's what I was thinking about too early when I was coming home from work.
 
 [03:13:45] Art Bell:  
-Yeah. Actually, I'd probably be crazy enough to go out there and take a few calls and and see what's going on. It sounds like kind of like fun.
+Yeah. Actually, I'd probably be crazy enough to go out there and take a few calls and see what's going on. It sounds like kind of like fun.
 
 [03:13:54] Caller 21 (Mark):  
 Yeah, that ain't very far for you to go, Ben.

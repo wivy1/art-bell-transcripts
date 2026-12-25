@@ -2085,7 +2085,7 @@ I guess.
 It was about, I guess, around three years ago, late September, early October of 2000. I was visiting my father in Louisville, Kentucky. It was during a time where my grandfather had had passed away, and I was in Ohio for his funeral, and then I decided to you know travel down to see my father. Well, while I was at my father's house one evening, my father was at work, and I was at the house with my brother and stepmother, which they had went out that evening to go run a couple of errands, and then they came back around a half hour later. My brother Derek had told me that on their way out, he had seen this strange object in the sky, not far from where my dad's house was, a little piece out in the neighborhood. And I asked him, "Well, was this object still in the sky when they came back home?" And he said, "Yeah." So we we kind of estimated that it was at least there for a half an hour. So he and I took the notion to walk down through the neighborhood to you know maybe see if this thing was still there.
 
 [02:06:36] Art Bell:  
-On on that note, hold it right there. Can you afford to hold on?
+On that note, hold it right there. Can you afford to hold on?
 
 [02:06:39] Caller 24 (Sean):  
 Yes, I sure can.
@@ -2404,7 +2404,7 @@ Yeah. Oh yes, and many and others have as well. It's a fascinating theory. Poach
 Of course there is the prime directive, like in *Star Trek*, and only deception can be used. In other words, there can be no interference, but they can use deception. And I believe that the UFOs and the crop circles are based basically the deceptive interference.
 
 [02:23:44] Art Bell:  
-At any rate, the real issue at hand would be the soul of man. That's that's what all of this is about. Turn turn your radio off. You don't need to hear that. So, the real issue at hand here is the soul of mankind.
+At any rate, the real issue at hand would be the soul of man. That's that's what all of this is about. Turn your radio off. You don't need to hear that. So, the real issue at hand here is the soul of mankind.
 
 [02:23:59] Caller 28 (Paul):  
 Right, and if you remember *Independence Day*,
@@ -2884,7 +2884,7 @@ Exactly.
 However, what I was and I know I don't have time to go through my whole big list, but just to give you an idea of the things that we went through in our house, we have to get the. I'm a Catholic, and we have to get the church involved in this. And I have never told this story to any radio show or anything. In fact, I'm not even. I'm using my middle name because
 
 [02:43:57] Art Bell:  
-That's that's fine. But we don't have a lot of time, so tell it to us.
+That's fine. But we don't have a lot of time, so tell it to us.
 
 [02:44:00] Caller 35:  
 Okay. Disembodied arm pulled down my sheet very slowly. I stood up to grab the arm. It went up into the ceiling. It had a very distinctive pajama pattern on it. The next day, my mother

@@ -3801,7 +3801,7 @@ It sure looks that way.
 And I'm going to start getting my edited books out for you.
 
 [03:46:49] Art Bell:  
-All right. Thank you, my friend, and and take care. West of the Rockies, you are on the air. Hello.
+All right. Thank you, my friend, and take care. West of the Rockies, you are on the air. Hello.
 
 [03:46:55] Caller 37:  
 Hi. Is it me, Art?

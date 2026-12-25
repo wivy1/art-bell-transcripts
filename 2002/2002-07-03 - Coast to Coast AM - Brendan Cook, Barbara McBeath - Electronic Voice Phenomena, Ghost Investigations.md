@@ -20,7 +20,7 @@ I'm doing okay. You're in a truck, I bet, somewhere.
 Yeah, I'm rolling north through the Tar Heel.
 
 [00:21:43] Art Bell:  
-Oh, all right, in the in in Carolina.
+Oh, all right, in the in Carolina.
 
 [00:21:45] Caller 1:  
 Yep.
@@ -671,7 +671,7 @@ Well, I'm just surprised that he thought about it at all because of his age.
 Well, doing what you guys do, how could you not think about it? Oh well, and listen, we've got a break coming up, and then we'll start with EVP. We've got recordings coming up that, again, whether you consider them to be ghosts, the dearly departed or not so dearly departed, you know, we were glad to see him go. Whether you think it's that or whether you think it's some sort of evil entity, either way, it's pretty freaky stuff. So prepare yourself, tie down, buckle in, and after the break, we enter the world of EVP.
 
 [00:55:42] Art Bell:  
-Literally, into the night now we go with Brendan Cook and Barbara McBeath of GIS. All right, you two, here we go. What what leads it off tonight?
+Literally, into the night now we go with Brendan Cook and Barbara McBeath of GIS. All right, you two, here we go. What leads it off tonight?
 
 [00:55:54] Brendan Cook:  
 All right. Well, we decided we'd start this off with a kid's voice.

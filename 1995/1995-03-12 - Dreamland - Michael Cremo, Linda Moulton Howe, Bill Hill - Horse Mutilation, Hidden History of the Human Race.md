@@ -41,7 +41,7 @@ Hey, Linda, I'm curious. How does it feel to go to a big bookstore and see your 
 Well, it was, so to use the phrase, it made my heart sing because I don't think anybody could possibly know how difficult the last fifteen years of my life have been because I have chosen to explore these subjects.
 
 [00:02:39] Art Bell:  
-I'm certain that's true, but I mean, to to see your own work there in a major bookstore must have been a serious thrill.
+I'm certain that's true, but I mean, to see your own work there in a major bookstore must have been a serious thrill.
 
 [00:02:48] Linda Moulton Howe:  
 It was. It is, and I hope our listeners will continue to call on Barnes & Noble and their other bookstores because the more that people ask for books like Glimpses of Other Realities and An Alien Harvest, the more we'll be able to sustain keeping those books in these bookstores.
@@ -700,7 +700,7 @@ West of the Rockies, you're on the air with Michael Cremo. Good evening.
 Good evening. I have just- I have two quick questions.
 
 [01:01:02] Art Bell:  
-All right, where, where are you?
+All right, where are you?
 
 [01:01:03] Caller 2:  
 Tacoma, Washington.
@@ -869,7 +869,7 @@ I understand. All right, Michael, let's, let's stay with the phones here. East o
 Hello.
 
 [01:10:50] Art Bell:  
-Hello. Where, where are you, sir?
+Hello. Where are you, sir?
 
 [01:10:53] Caller 5:  
 Sarasota, Florida.
@@ -1337,7 +1337,7 @@ Where we think that everything goes from the simple to the more complex without 
 This idea of cyclical time that I was talking about may be a more accurate reflection of what happens over the long term in human history. And as I was suggesting just a moment ago, we may be in a little bit of a of a downswing right at the moment. Now, as far as what you were mentioning, Art-
 
 [01:42:09] Art Bell:  
-Well, socially, Michael, it seems like socially we may be in a downswing, but technologically, we we appear to be chugging right along, and that's a fairly recent development. The last 50 years, technologically, it's really taken off.
+Well, socially, Michael, it seems like socially we may be in a downswing, but technologically, we appear to be chugging right along, and that's a fairly recent development. The last 50 years, technologically, it's really taken off.
 
 [01:42:24] Michael Cremo:  
 Well, one way to look at this is that previously, a lot of the things that we do now with machines were previously done directly by people. In other words, they had the ability to see things at a distance. Now, some people appear to have that even today as a- one of the extrasensory, you know, powers.

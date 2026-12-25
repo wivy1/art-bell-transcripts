@@ -215,7 +215,7 @@ Not.
 Not.
 
 [00:12:39] Art Bell:  
-Okay, so that's that's a for sure thing. That's easy to remember. Yeah,
+Okay, so that's a for sure thing. That's easy to remember. Yeah,
 
 [00:12:41] Jesse Marcel Jr.:  
 That's the thing that really brings home that boy, they're trying to do something here.
@@ -1486,7 +1486,7 @@ And this thing, these stones weigh tons.
 Tons, tons, and there's primitive blocks and tackle there. Supposedly, he did it all by himself with primitive blocks and tackle, and they say he is he has known the secrets of how the pyramids were built.
 
 [01:32:36] Art Bell:  
-Well, is that a myth or is is there some documentation?
+Well, is that a myth or is there some documentation?
 
 [01:32:40] Stu:  
 No, there's absolutely no documentation.
@@ -1849,7 +1849,7 @@ Mm-hmm.
 And it followed almost a straight line across the horizon.
 
 [01:44:53] Art Bell:  
-Well, in that case, I would imagine the people up further north, in in Canada, right? And then maybe even in Alaska got quite a quite a show. It probably came right up above them.
+Well, in that case, I would imagine the people up further north, in Canada, right? And then maybe even in Alaska got quite a quite a show. It probably came right up above them.
 
 [01:45:05] Caller 15 (Jonathan):  
 Right, it was it was my time. It was 4:42, and then I followed the CNN report from NASA, and it landed exactly 35 minutes later in Florida.
@@ -2853,7 +2853,7 @@ Well, those those are questions I don't have answers for. Yeah. Okay.
 Well,
 
 [02:28:32] Art Bell:  
-I I haven't heard about New England. Where has it been seen there?
+I haven't heard about New England. Where has it been seen there?
 
 [02:28:36] Caller 28:  
 Well, I thought I heard in Massachusetts or something.
@@ -3303,7 +3303,7 @@ That'd be bad too. All right, sir. Well, I appreciate the call. I hope she enjoy
 Good morning. Our pleasure to talk to you. I just had to respond on the Holly class. I think that guy should be hung up like a pinata.
 
 [02:52:35] Art Bell:  
-I I do understand.
+I do understand.
 
 [02:52:36] Caller 35:  
 And I think he should be beat senseless. I think he's a piece of.

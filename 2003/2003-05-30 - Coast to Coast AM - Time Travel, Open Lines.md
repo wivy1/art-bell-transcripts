@@ -995,7 +995,7 @@ The white witchcraft, right?
 Well, personally, my belief in that is magic is in the intent of the heart of the witch. It's neither white nor black. It's the intent in which you send it out.
 
 [01:08:08] Art Bell:  
-Well, now, what kind of Wiccan are you? Most Wiccans, I do believe, think that there is no such thing as what I call a real broom-riding cauldron-stirring witch, they-they don't think there's any such thing. Only Wicca, right?
+Well, now, what kind of Wiccan are you? Most Wiccans, I do believe, think that there is no such thing as what I call a real broom-riding cauldron-stirring witch, they don't think there's any such thing. Only Wicca, right?
 
 [01:08:20] Caller 10 (Kimberly):  
 Well, I-it's-I happen to be very open to all forms of witchcraft that are out there. Although Wicca is the religion part of it, but I mean, I would-I personally don't believe in casting harm on someone, but if it was deemed necessary, I could try to find a safe way to do it without harming too many people,
@@ -2297,7 +2297,7 @@ Yeah.
 And there is no basis for why this man has done this. He was a jubilant, single man and is 59, 60 years old, I would say. I think it was fifty nine if my memory is right. But anyway, and that was it. I mean, that was you know.
 
 [02:18:00] Art Bell:  
-Story. That's plenty story. That's that's plenty of story, sir. Now, you think that you were either shifted geographically or shifted in time?
+Story. That's plenty story. That's plenty of story, sir. Now, you think that you were either shifted geographically or shifted in time?
 
 [02:18:10] Caller 22:  
 Oh, no doubt.

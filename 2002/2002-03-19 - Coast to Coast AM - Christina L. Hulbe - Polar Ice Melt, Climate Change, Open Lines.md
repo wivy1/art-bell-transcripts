@@ -405,7 +405,7 @@ Excuse me. I'm sorry. Now, Larsen B is gone.
 Right.
 
 [00:51:55] Art Bell:  
-And in in the story here, they're saying they're now getting a look at Larsen C, and it doesn't look too good.
+And in the story here, they're saying they're now getting a look at Larsen C, and it doesn't look too good.
 
 [00:52:01] Christina L. Hulbe:  
 Well, that's an open question, and I'll come to that in a second. But the thing that's important in thinking about time scales is that Larsen A, the far northern part, the seafloor sediment record suggests that 2,000 years ago it wasn't there. So, on geologic time scales, it's a relatively young thing. But Larsen B, the one that that disintegrated at the beginning of March, apparently the early analysis. So there was a scientific team out sailing around there just this past spring, some months ago, collecting sediment samples. And what they suggest is that that ice shelf, that whole system, has been there since the last glacial maximum, so maybe 20,000 years ago at the least. So this is really a pretty profound event on long timescales. This is an ice shelf that's been there for millennia.
@@ -735,7 +735,7 @@ Absolutely, but that's still a long time ago.
 Well, I mean, I'm a geologist; I can't help it.
 
 [01:34:58] Art Bell:  
-Okay, but but I mean, from a human perspective, I mean, most of us live what an average of 70, 75 years, whatever it is these days. That's really short.
+Okay, but I mean, from a human perspective, I mean, most of us live what an average of 70, 75 years, whatever it is these days. That's really short.
 
 [01:35:07] Christina L. Hulbe:  
 That's true. That's true. Yeah. No, these are the things that are going on around the Antarctic Peninsula right now are definitely profound. That's really the best word for it. Yeah, and there are observable, measurable changes system-wide.
@@ -1591,7 +1591,7 @@ Good evening, sir.
 I was hoping you'd get your lady guest to answer the telephone. So I'm sorry she didn't.
 
 [02:32:36] Art Bell:  
-Yeah, she had. We we brought her on at the last moment. She promised promised an hour and a half, and so that's all we had.
+Yeah, she had. We brought her on at the last moment. She promised an hour and a half, and so that's all we had.
 
 [02:32:45] Caller 25:  
 Well, see, I was wondering what this ice shelf is going to do to the salinity of the water down there.

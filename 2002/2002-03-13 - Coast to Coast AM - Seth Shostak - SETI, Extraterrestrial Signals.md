@@ -567,7 +567,7 @@ Sure, sure.
 And Jill fits the model of the character Ellie Arroway rather closely. That's not coincidence. She is the prototype. And in fact, I might say that Jill is actually observing now. We we split the observing. I observe till midnight. She observes after midnight. And she's at the telescope controls right now. In fact, people who tune in our SETI Cam can see Jill sitting there in a dark jacket and looking at the data.
 
 [00:53:53] Art Bell:  
-Yeah. In other words, let me see. Let me look at the links here. Book website. Where where should I go?
+Yeah. In other words, let me see. Let me look at the links here. Book website. Where should I go?
 
 [00:54:00] Seth Shostak:  
 You can always go to `www.seti.org`.
@@ -1344,7 +1344,7 @@ Yes.
 It's because the computers are actually much better than you would be. These these signals are buried deep in the noise, right? The computers can average out the noise and find signals that you don't see with your eye and you wouldn't hear with your ears. And as it turned out, this signal was not it. But you know, in terms of what would happen if we found it right here, that's that's another misconception of the films.
 
 [01:53:24] Art Bell:  
-Would would the show be ending?
+Would the show be ending?
 
 [01:53:28] Seth Shostak:  
 Would the show be ending?
@@ -2140,7 +2140,7 @@ The end of the week.
 Yes, and there will be my colleagues will be here for yet another week. Ah.
 
 [02:52:48] Art Bell:  
-All right. Well, be sure to say hello to the operator for us and and to Jill and you know as always I really want to thank you and you consider it consider that debate be fun.
+All right. Well, be sure to say hello to the operator for us and to Jill and you know as always I really want to thank you and you consider it consider that debate be fun.
 
 [02:52:59] Seth Shostak:  
 Great.

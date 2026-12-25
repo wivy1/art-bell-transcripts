@@ -559,7 +559,7 @@ You both would say again without equivocation that the the video footage with th
 Well, we have as proof of that, you could you could watch NASA TV when we have press conferences with reporters on the ground, which we have on a fairly regular basis when a shuttle mission is up. I would say on a more than daily basis, the the reporters ask a question. You know, you have the the minor delay if it has to go through satellite connections or whatever that you would have. In fact, even in a transatlantic phone call, you know, just the the amount of time it takes for the message to get there and back. The the astronauts answer the questions. You know, you there's there's no delay of anything more than a second or two that it takes for the signal to to get there and then for them to do their answer and then come back.
 
 [01:18:17] Art Bell:  
-All right. Well, that's that's a good straight answer. All right. This is going to be a tougher one. If you can explain NASA's position about data and theories that favor alternatives to the Big Bang model for the origin and nature of the universe.
+All right. Well, that's a good straight answer. All right. This is going to be a tougher one. If you can explain NASA's position about data and theories that favor alternatives to the Big Bang model for the origin and nature of the universe.
 
 [01:18:30] Ray Villard:  
 Oh boy, I want to say that. I don't think there's any official NASA theories. The the astronomy community, of course, is using Hubble to help pursue evidence favoring or or disfavoring the Big Bang. I can say unequivocally, everything Hubble has come up with has nicely supported the notion of the Big Bang, which basically says we've lived in an expanding and an evolving universe.
@@ -748,7 +748,7 @@ Yes.
 Any one of those fragments hitting the Earth would have caused tremendous devastation.
 
 [01:47:54] Art Bell:  
-So your your answer sounds like a qualified probably not at the moment. Well,
+So your answer sounds like a qualified probably not at the moment. Well,
 
 [01:47:58] Don Savage:  
 I don't know. There's been some studies on that. The the Department of Defense and working with other agencies is studying various ways that comets and asteroids could be diverted or or destroyed. And there's a number of of ideas that they proposed. You know, it's so we're not short of ideas. I think we we just don't really know what's going to work because first of all, we don't know enough about these bodies to know how densely packed they are. So what what's really going to work? We we've never really gotten a good close look at a comet nucleus. We did have one spacecraft, actually, the European Space Agency and other agencies around the world sent spacecraft to study Halley back in 1986. They they were not able to really determine the kinds of characteristics that may bear on this, whether or not it's you know densely packed enough, or would fly apart, or could we stop it? Would you know? Would an explosion do it?
@@ -955,7 +955,7 @@ Yes, sir.
 And I was dying to get through, but I couldn't because last night Kevin Randle had said you should ask what the astronauts saw. Now I was toning down your show once in a while for something else, but did you mention Gordon Cooper or Edgar Mitchell to them?
 
 [02:20:11] Art Bell:  
-Well, sir, I've interviewed Edgar Mitchell, and I I've asked him what he saw.
+Well, sir, I've interviewed Edgar Mitchell, and I've asked him what he saw.
 
 [02:20:16] Caller 5 (Martin):  
 Yeah,
