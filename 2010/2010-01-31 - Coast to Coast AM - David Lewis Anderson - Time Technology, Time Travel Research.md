@@ -621,7 +621,7 @@ Okay, all right, Brian in Los Angeles, you're on the air with Dr. David Anderson
 Hello, Art. I would like to sincerely thank you for your service to this country and this planet, and I want to thank my college teacher who told his entire class of about 300 people to listen to Coast to Coast for the first time. So thank you, Art.
 
 [02:23:46] Art Bell:  
-Thank- thank you both.
+Thank you both.
 
 [02:23:48] Caller 7 (Brian):  
 Well, I just wanted to point out that there is something that I think you guys would both enjoy watching. It's a Simpsons episode, a Treehouse of Horror from season six, where Grandpa tells Homer in a flashback sequence, "If you ever travel back in time, don't step on anything because even the tiniest change can alter the future in ways you cannot imagine." And I'm telling you, you guys will laugh and enjoy it. So please check it out. It's a- Anyhow, I have two questions. One, how could you possibly use the scientific method to test a technology this powerful? And number two, could a rapidly expanding universe and dark matter be due to alternate universes that have been created by changes made through time travel? Thank you.

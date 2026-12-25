@@ -835,7 +835,7 @@ Well, professor, you brought up the word, not me. Soul.
 Which word?
 
 [01:34:47] Art Bell:  
-Soul. That soul word. That soul word. So you dismiss the concept of a soul as pop- understood in the popular world?
+Soul. That soul word. That soul word. So you dismiss the concept of a soul as understood in the popular world?
 
 [01:35:03] Marcus Hutter:  
 Yeah, I'm not sure what the soul actually is. I mean, it usually has a religious connotation. I mean, I don't dismiss the concept of consciousness and self-awareness and qualia, but as explained before, this seems to be emergent phenomena. I mean, it is still absolutely fascinating, and I don't want to downplay this phenomenon. Why-
@@ -988,7 +988,7 @@ Yeah, but it's related enough.
 So I think that's a valid question. Okay. So, but I can always, you know, it's always interesting to transfer these questions back to humans. You know, somebody has a child and trains it to be a serial killer, right? What do we do about it? And that is definitely a possibility, and that happens. So, and others raise their children in a benign way, and they become useful citizens. And depending again on the approach we have for AI, that can happen for these robots too. So, you will buy a household robot, and you train this robot to do your dishes and cleaning and so on, and it becomes a friendly helper. You give the same robot to the military and train it to fight in a war, and it will become a fighter. And this is of course a severe risk if these machines are very powerful, and there is where the government then has to step in and come up with regulations and with laws and so on.
 
 [01:49:43] Caller 5 (Zoe):  
-You know, my personal opinion, like the rob- the robot would have no soul, and for me, a soul helps govern our decisions and usually for the good of all. And without the soul, it seems robot is then again left up just to the programmer.
+You know, my personal opinion, like the robot would have no soul, and for me, a soul helps govern our decisions and usually for the good of all. And without the soul, it seems robot is then again left up just to the programmer.
 
 [01:49:59] Art Bell:  
 Well, again, young lady, you're speaking to a man who believes the soul is not a thing as we understand it.

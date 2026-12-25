@@ -791,10 +791,10 @@ Yes, sir. Charles. Where are you?
 I'm in Tecopa Hot Springs, right over the border from you, 32 miles southwest.
 
 [00:47:05] Art Bell:  
-Yes, sir. And
+Yes, sir.
 
 [00:47:06] Caller 15 (Charles):  
-I'm picking you up on KNYE.
+And I'm picking you up on KNYE.
 
 [00:47:09] Art Bell:  
 Way to go.
