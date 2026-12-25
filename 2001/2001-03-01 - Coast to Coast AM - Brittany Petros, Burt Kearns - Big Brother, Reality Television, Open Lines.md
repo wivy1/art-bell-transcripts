@@ -2389,7 +2389,7 @@ People don't like to hear that. People don't like to see where the bodies are bu
 Documentaries,
 
 [02:25:21] Burt Kearns:  
-And there are a lot of good people out there who have given me work and hired me because of my book because they liked what I wrote, and I have to thank them for it. As I thank you for you know for putting me on the air and many people know about the book.
+And there are a lot of good people out there who have given me work and hired me because of my book because they liked what I wrote, and I have to thank them for it. As I thank you, you know, for putting me on the air and many people know about the book.
 
 [02:25:37] Art Bell:  
 Well, isn't tabloid TV and reality TV always walking that fine line between the best story you can tell and a possible disaster? I mean, it's always kind of near that line, isn't it?

@@ -2900,7 +2900,7 @@ Oh, there's a gigantic interest in this.
 Yeah, and you know, we all kind of grew up watching, you know, the In Search of shows and the Arthur C. shows, and there really hasn't been a lot in my mind that's been provocative and interesting. And I wanted to do something different that looked at the monster hunters and used the latest technology and night vision and all the hardware we've got now to make a really fascinating and entertaining show. And that's what we set out to do.
 
 [03:50:34] Art Bell:  
-Well, you certainly set out to do it tonight and achieved it, Jason. I want to thank Jason, and I want to thank you, certainly Peter, for everything tonight and providing all those cuts. And kind of as a, you know, a teaser for the show coming up on TLC, I'll be there on May 7th on TLC, as I hope my audience will. Thank you so much.
+Well, you certainly set out to do it tonight and achieved it, Jason. I want to thank Jason, and I want to thank you, certainly Peter, for everything tonight and providing all those cuts. And kind of as, you know, a teaser for the show coming up on TLC, I'll be there on May 7th on TLC, as I hope my audience will. Thank you so much.
 
 [03:50:54] Peter von Puttkamer:  
 Thank you very much.
