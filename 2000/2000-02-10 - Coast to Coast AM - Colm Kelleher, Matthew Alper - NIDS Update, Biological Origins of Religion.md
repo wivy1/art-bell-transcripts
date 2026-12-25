@@ -1371,7 +1371,7 @@ So the tribal instinct, really, right?
 Mm-hmm.
 
 [01:58:29] Art Bell:  
-I sure wish I could shoot more holes in all this. I I tell you what, after the top of the hour here, why don't we open the telephone lines and see what we get? Remember, nobody quotes the Bible here but me. That's art's law. Hold on, Matthew, and we'll continue with this. You've got to admit this is very challenging. It's called the God Part of the Brain, `Amazon.com`, and nationwide now in bookstores by Matthew Alper. I'm Art Bell, and this is a provocative coast to coast AM.
+I sure wish I could shoot more holes in all this. I I tell you what, after the top of the hour here, why don't we open the telephone lines and see what we get? Remember, nobody quotes the Bible here but me. That's art's law. Hold on, Matthew, and we'll continue with this. You've got to admit this is very challenging. It's called the God Part of the Brain, `Amazon.com`, and nationwide now in bookstores by Matthew Alper. I'm Art Bell, and this is a provocative Coast to Coast AM.
 
 [02:03:00] Art Bell:  
 Maybe he was just a little ahead of his time. So, actually, I think it's back a little bit. Let me just come back just a little bit. Where was it? Okay, let's come back like this. Like this should do. Yeah,
