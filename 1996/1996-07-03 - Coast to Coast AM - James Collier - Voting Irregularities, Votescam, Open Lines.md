@@ -670,10 +670,10 @@ Yeah, but excerpts of it are on the video. Can I give a number?
 Yeah, absolutely. In other words, people can get this videotape or excerpts from it on a videotape. And how do they get it?
 
 [00:43:52] James Collier:  
-Right. All your affiliates listening, because I know people are going to be calling. I'm sure. Them take this down. The eight hundred number is eight eight eight nine nine nine nine. That's
+Right. All your affiliates listening, because I know people are going to be calling. I'm sure. Them take this down. The eight hundred number is 888-9999.
 
 [00:44:05] Art Bell:  
-An interesting number.
+That's an interesting number.
 
 [00:44:06] James Collier:  
 Yes, eight eight eight nine nine nine nine. The eight hundred number that's for credit cards, and you can, but you can't get the tape there. You can only get the tape. The book's 10 bucks, and the tape is twenty. If you go the eight hundred number, you got to pay shipping. But if you go, if you call Victoria House Press, that's like Queen Victoria, Victoria House Press in New York City, it's in the phone book if you don't have a pencil.

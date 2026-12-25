@@ -212,13 +212,25 @@ You're welcome. I wish it had rained for forty days and forty nights and ship al
 Hey, I have all your phone numbers except for your fax line. Can I get that number?
 
 [00:35:04] Art Bell:  
-Ah, you are not a first time caller.
+Ah, you are not a first time caller?
 
 [00:35:06] Caller 4:  
-Yeah,
+Yeah, I am.
 
 [00:35:06] Art Bell:  
-I am. Okay, sure. It's my fax number is area code seven o two, seven two seven, eight four nine nine. Thank you. You're welcome. Somebody wanting to fax me, and you are, of course, welcome to do that. Wildcard line, you're on the air. Hi.
+Okay, sure. It's my fax number is area code 702.
+
+[00:35:12] Caller 4:  
+Uh huh.
+
+[00:35:12] Art Bell:  
+727-8499.
+
+[00:35:17] Caller 4:  
+Thank you.
+
+[00:35:18] Art Bell:  
+You're welcome. Somebody wanting to fax me, and you are, of course, welcome to do that. Wildcard line, you're on the air. Hi.
 
 [00:35:24] Caller 5 (Mike):  
 Hi, Art. Mike in San Francisco. Hi,

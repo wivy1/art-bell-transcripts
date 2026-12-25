@@ -2408,10 +2408,16 @@ Oh boy. yeah. It's eight hundred.
 Okay.
 
 [02:04:55] Art Bell:  
-Eight nine three. Zero zero nine zero three.
+893. Zero, 0903.
 
 [02:05:00] Caller 42 (Robert):  
-Zero nine zero three. When will you be going?
+0903. Okay.
+
+[02:05:01] Art Bell:  
+Mm-hmm.
+
+[02:05:02] Caller 42 (Robert):  
+When will you be going?
 
 [02:05:04] Art Bell:  
 I'm going about August second.

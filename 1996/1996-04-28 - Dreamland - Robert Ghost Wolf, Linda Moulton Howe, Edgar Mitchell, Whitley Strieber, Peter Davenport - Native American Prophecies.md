@@ -224,7 +224,10 @@ Oh my! Well, it's hot. We'll have you on as a guest in the meantime. give us the
 It is area code two zero six seven two two three thousand, and people can get our email address by going through your website.
 
 [00:22:40] Art Bell:  
-All right, it's up. It seems like everything's on my website. All right, two zero six seven two two three thousand. Right, that is correct.
+All right, it's up. It seems like everything's on my website. All right, 206-722-3000, right?
+
+[00:22:46] Peter Davenport:  
+That is correct.
 
 [00:22:47] Art Bell:  
 Peter Davenport, thank you.
@@ -665,10 +668,10 @@ Well, we just went up on the net, so they can get us at RyanNet r y a n n e t do
 Or they can call us at three six zero three seven six six zero eight one.
 
 [01:11:58] Art Bell:  
-I'm sorry, give it again, please. Three
+I'm sorry, give it again, please.
 
 [01:11:59] Robert Ghost Wolf:  
-Six zero
+360.
 
 [01:12:00] Art Bell:  
 Yes
@@ -683,13 +686,19 @@ What will people get at that number?
 Right now they get an answering machine because I'm over here in Spokane talking to you.
 
 [01:12:09] Art Bell:  
-Okay, very good. That's three six zero
+Okay, very good. That's 360.
 
 [01:12:14] Robert Ghost Wolf:  
-Three six zero
+360.
 
 [01:12:15] Art Bell:  
-Three seven six six zero eight one.
+376.
+
+[01:12:15] Robert Ghost Wolf:  
+376.
+
+[01:12:16] Art Bell:  
+6081.
 
 [01:12:17] Robert Ghost Wolf:  
 Correct.

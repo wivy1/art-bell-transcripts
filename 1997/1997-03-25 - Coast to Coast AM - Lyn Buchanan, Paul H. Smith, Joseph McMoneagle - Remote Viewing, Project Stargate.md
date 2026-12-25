@@ -1751,10 +1751,10 @@ Well, since you haven't been there and done that, I don't know. You can say that
 Oh, my question is about time travel itself. What has any remote viewing been done on the existence of time travel?
 
 [02:42:54] Art Bell:  
-That's a good question. All right, remote viewing, in its own way, is time travel. Sort of. Yes,
+That's a good question. All right, remote viewing, in its own way, is time travel. Sort of.
 
 [02:43:02] Lyn Buchanan:  
-it is. One of the things that's been pretty well shown is that beginning remote viewing students view their feedback instead of the actual target. In fact, part of the training along the way is to wean them of the convenience of feedback and make them start going to the target site. If you're viewing your feedback, then basically what you're doing is viewing 30 minutes into the future, and
+Yes, it is. One of the things that's been pretty well shown is that beginning remote viewing students view their feedback instead of the actual target. In fact, part of the training along the way is to wean them of the convenience of feedback and make them start going to the target site. If you're viewing your feedback, then basically what you're doing is viewing 30 minutes into the future, and
 
 [02:43:34] Art Bell:  
 is it possible through remote viewing, or has anybody viewed whether physical time travel itself is possible? I think that's what his question probably was.

@@ -1309,28 +1309,22 @@ Living in a suitcase.
 That's right.
 
 [01:13:17] Joy Gilbert:  
-Yeah, and I try and space it so I have two weeks on the road and two weeks off. I can be with my family. But if you want to call 505 eight two zero zero one zero five. There's a young lady named Leslie, and she does all my bookings and engagements and keeps track of where I am. So you you have someone do that for you, I'm sure.
-
-[01:13:41] Art Bell:  
-Yeah.
+Yeah, and I try and space it so I have two weeks on the road and two weeks off. I can be with my family. But if you want to call 505 eight two zero zero one zero five. There's a young lady named Leslie, and she does all my bookings and engagements and keeps track of where I am. So you you have someone do that for you, I'm sure. Yeah?
 
 [01:13:42] Art Bell:  
-Okay, that's area code
-
-[01:13:42] Joy Gilbert:  
-Five zero five.
-
-[01:13:44] Art Bell:  
-Uh huh.
+Okay, that's area code 505.
 
 [01:13:44] Joy Gilbert:  
-Eight two zero. Zero one zero five.
+Uh huh. 820.
 
-[01:13:48] Art Bell:  
-Zero five.
+[01:13:46] Art Bell:  
+0105.
+
+[01:13:47] Joy Gilbert:  
+0105, yeah.
 
 [01:13:49] Art Bell:  
-Yeah. All right. Is there any way people can communicate with you otherwise, or is that the only way?
+All right. Is there any way people can communicate with you otherwise, or is that the only way?
 
 [01:13:54] Joy Gilbert:  
 People could call area code five four one nine three five five two five six if they want to leave a message. I try and get back to my calls, but you know how difficult it is on the road a lot. The other thing, people can mail me letters. faithfully on airplanes, faithfully return you know letters to people because they are the most precious thing to me is receiving a letter from someone.

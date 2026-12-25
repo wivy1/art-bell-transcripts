@@ -743,10 +743,10 @@ And my brother is a truck driver. He drives a milk tank truck between Riverside 
 Any questions, Peter?
 
 [01:10:08] Peter Davenport:  
-Very interesting report. In fact, I'd like to put out an appeal to anybody who may live in the vicinity of a military base to keep their eyes open. If they see what they think is unusual activity, make a record of it: the time, the type of aircraft, what condition the aircraft are in, whether they're carrying weapons or have pylons on their wings, and so on and so
+Very interesting report. In fact, I'd like to put out an appeal to anybody who may live in the vicinity of a military base to keep their eyes open. If they see what they think is unusual activity, make a record of it: the time, the type of aircraft, what condition the aircraft are in, whether they're carrying weapons or have pylons on their wings, and so on and so forth.
 
 [01:10:31] Art Bell:  
-Forth.
+That's a good point.
 
 [01:10:32] Peter Davenport:  
 We need hard information more than just rumors and surmise.
@@ -767,10 +767,10 @@ So it wasn't it wasn't a touchdown, circle, touchdown practice kind of deal.
 Exactly.
 
 [01:11:00] Art Bell:  
-They were
+Yep.
 
 [01:11:00] Caller 9 (Steve):  
-Coming in and parking.
+They were coming in and parking.
 
 [01:11:01] Art Bell:  
 I've got you. All right. Thank you. Thank you very much. First time caller line, you're on the air with Peter Davenport and Art Bell.

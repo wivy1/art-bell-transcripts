@@ -4398,7 +4398,37 @@ Yes. Should I give you the number?
 Yeah, if you could.
 
 [03:08:37] Art Bell (recording):  
-All right. It's one eight hundred. Uh huh. Are you writing? Uh huh. One eight hundred. Uh huh. Nine one seven. Nine one seven. Four two seven eight. Four two seven eight. Four two seven eight. All righty. Thanks, guy. All right. Take care. What is it with this alien line, everybody loves the alien line. East of the Rockies, you're on the air. Hello.
+All right. It's 1-800.
+
+[03:08:42] Caller 61 (recording):  
+Uh huh.
+
+[03:08:42] Art Bell (recording):  
+Are you writing?
+
+[03:08:43] Caller 61 (recording):  
+Uh huh. 1-800.
+
+[03:08:44] Art Bell (recording):  
+Uh huh. 917.
+
+[03:08:45] Caller 61 (recording):  
+917.
+
+[03:08:46] Art Bell (recording):  
+4278.
+
+[03:08:49] Caller 61 (recording):  
+4278.
+
+[03:08:50] Art Bell (recording):  
+4278.
+
+[03:08:52] Caller 61 (recording):  
+All righty. Thanks a lot, guy.
+
+[03:08:53] Art Bell (recording):  
+All right. Take care. What is it with this alien line, everybody loves the alien line. East of the Rockies, you're on the air. Hello.
 
 [03:09:01] Caller 62 (Mike) (recording):  
 Hello, Art.

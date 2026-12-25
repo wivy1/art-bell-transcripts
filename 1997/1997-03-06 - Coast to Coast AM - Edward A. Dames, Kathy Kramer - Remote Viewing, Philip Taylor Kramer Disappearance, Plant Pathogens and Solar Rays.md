@@ -2301,10 +2301,10 @@ Turn your radio.
 Give my support to Ed. I've been trying for hours now,
 
 [03:10:40] Art Bell:  
-Oh, yes. and
+Oh, yes.
 
 [03:10:42] Caller 20 (Charles):  
-amazed. Actually, I've been trying for the last few nights to get through. And hey, great show tonight. Sorry, some of the people were rude to my mentor there.
+And amazed. Actually, I've been trying for the last few nights to get through. And hey, great show tonight. Sorry, some of the people were rude to my mentor there.
 
 [03:10:52] Art Bell:  
 Well, well, I am too, and I'm sorry that people feel that they have to be rude to get across a point. In other words, you can ask a hard, biting question. You can even accuse somebody of prevaricating, or you can come at them a million different ways without being rude.

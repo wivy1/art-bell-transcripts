@@ -399,7 +399,7 @@ And I'm getting a better connection with you all the way in London, Rupert, than
 [00:47:48] Rupert Sheldrake:  
 Well, the book actually is about that and a range of other phenomena of the extended mind. And I think what's important about the sense of being stared at is, first of all, that it's very common. Secondly, it happens in animals as well. I think it's a basic biological thing. Thirdly, I think it has an evolutionary background. I think it's to do with predator-prey relationships.
 
-[00:48:12] Unknown Speaker 1:  
+[00:48:12] Art Bell:  
 Yeah.
 
 [00:48:12] Rupert Sheldrake:  
@@ -610,10 +610,16 @@ No, they don't. And that was very, very clear in my debate with the skeptic, Pro
 Yes, well, Professor, on American television, and I can't remember the name of the program, but it was one of the magazine shows, the big ones, like Twenty Twenty or something like that. And they had they showed the experiments with these dogs, and they would they'd not they put a camera on the dog in the house, and the owner would be away at work, and they would start the owner coming home early, at an unexpected time, and I'll be damned! But every time that dog, every time the owner would start home, the dog would start agitating, jumping at the door. That dog knew the owner was coming home. Now, those are some of your experiments, aren't they?
 
 [01:10:35] Rupert Sheldrake:  
-They are. Yes. Yes, I've done a lot of work with animals, and one reason I've worked with animals a lot is because I think, in terms of things like telepathy, they're much better than people. They're more sensitive. They haven't been educated to believe it doesn't happen, and also you get quite repeatable results. When it comes to things like telepathy, a lot of the human research has been with rather boring tasks. The classic ones were guessing meaningless cards that someone else was looking at, and people get bored with those, and the scores fall off. But when it's a question of a dog knowing when its owner's coming home, luckily dogs never get bored with their owners coming home, so they go on anticipating it over and over again. So you can do really repeatable experiments that give extremely clear-cut positive results.
+They are. Yes. Yes, I've done a lot of work with animals, and one reason I've worked with animals a lot is because I think, in terms of things like telepathy, they're much better than people. They're more sensitive. They haven't been educated to believe it doesn't happen, and also you get quite repeatable results. When it comes to things like telepathy, a lot of the human research has been with rather boring tasks. The classic ones were guessing meaningless cards that someone else was looking at, and people get bored with those, and the scores fall off. But when it's a question of a dog knowing when its owner's coming home, luckily dogs never get bored with their owners coming home, so they go on anticipating it over and over again. So you can do really repeatable experiments
 
-[01:11:22] Unknown Speaker 2:  
-Yeah,
+[01:11:20] Art Bell:  
+Yes.
+
+[01:11:20] Rupert Sheldrake:  
+That give extremely clear-cut
+
+[01:11:22] Art Bell:  
+Yes.
 
 [01:11:23] Rupert Sheldrake:  
 Positive results.
@@ -900,7 +906,7 @@ Yes,
 [01:45:07] Rupert Sheldrake:  
 In the business world where you have to make decisions with incomplete information, you know you have to hire people, fire them, you have to guess with the way the markets are going to go, you have to have a feeling of whether something's going to work out or not.
 
-[01:45:21] Unknown Speaker 3:  
+[01:45:21] Art Bell:  
 Right.
 
 [01:45:21] Rupert Sheldrake:  
@@ -1023,11 +1029,8 @@ Well,
 [02:00:32] Rupert Sheldrake:  
 There were twenty different words, and we did seventy-two trials with in which the parrot said one of these key words. The success rate was about thirty-five percent. I mean, it was way, way above chance. Oh yes, hugely significant. So, we well, we had all the videotapes independently transcribed. We had a professor of statistics independently do the statistics. It's hugely significant. This was published recently in the Journal of Scientific Exploration. So, it's also described in my book, The Sense of Being Stared At. So, these experiments worked in the sense they gave dramatically good evidence for telepathy. This parrot was much better than most human subjects in telepathy tests. And you know, the whole thing's on film, so we've got the entire experiment objectively recorded. So, I think that the evidence for this parrot being telepathic is overwhelmingly strong, and it's probably the most remarkable case of animal telepathy I've ever come across.
 
-[02:01:37] Unknown Speaker 4:  
-Whew!
-
 [02:01:37] Art Bell:  
-And then, of course, there would be dolphins, for example. I'm sure experiments could be done there. I've got this email that I'd like to read, dear. Please ask Dr. Sheldrake about his other works. He has fascinating stuff on reaching critical mass in the mass consciousness of any species. For example, they showed monkeys how to wash their fruit at a beach on one island, and soon they were all doing it. But then it spread to other islands through apparently mass consciousness once critical mass had been reached, that's pretty incredible. Is that true, Professor?
+Whew! And then, of course, there would be dolphins, for example. I'm sure experiments could be done there. I've got this email that I'd like to read, dear. Please ask Dr. Sheldrake about his other works. He has fascinating stuff on reaching critical mass in the mass consciousness of any species. For example, they showed monkeys how to wash their fruit at a beach on one island, and soon they were all doing it. But then it spread to other islands through apparently mass consciousness once critical mass had been reached, that's pretty incredible. Is that true, Professor?
 
 [02:02:24] Rupert Sheldrake:  
 Well, this is the hundredth monkey story. It's often called. It's a story that illustrates the principle I'm talking about, which I call morphic resonance, a kind of collective memory, mass consciousness.
@@ -1476,7 +1479,7 @@ No. All right, west of the Rockies, you're on the air with Professor Sheldrake. 
 [02:46:25] Caller 13:  
 Hi. The intuitions and all are a constant part of my life. I've had them forever, and also I deal a lot with animals, where I've dealt with rescued animals and special needs animals for years, and I also run a lost and found and counseling line here in Arizona, and we see the normal spikes where animals will get lost because, of course, fireworks or storms, that sort of thing. But I had never really done anything checking, you know, events that had happened, and I wouldn't be surprised if animals sometimes even pick up on the earthquakes over in California. But I have noticed we've taken in special needs animals where someone was dying or something, and all of a sudden I'll see the animal moping around some and realize that something's going on, and I'll confirm that the owner is in the process of or has just passed away.
 
-[02:47:21] Unknown Speaker 1:  
+[02:47:21] Art Bell:  
 Yeah,
 
 [02:47:22] Caller 13:  

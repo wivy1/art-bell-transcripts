@@ -4009,7 +4009,13 @@ All right,
 It's HAARP. HAARP may need to be done. How would you tell the world when they wake up tomorrow everything would be different? And I just thought if Clinton could pardon Hillary to one of the country club prisons, there could be more golf, state dinners with experts.
 
 [02:47:34] Art Bell:  
-Jeez. Our fax number area code seven zero two seven two seven eight four nine nine wild card line, you're on the air. First time caller line, you're on the air. I built. Yes.
+Jeez. Our fax number area code seven zero two seven two seven eight four nine nine wild card line, you're on the air. First time caller line, you're on the air.
+
+[02:47:48] Caller 160:  
+Art Bell?
+
+[02:47:49] Art Bell:  
+Yes.
 
 [02:47:50] Caller 160:  
 The chupacabra came to the back door and the head turned around and it was Janet Reno.

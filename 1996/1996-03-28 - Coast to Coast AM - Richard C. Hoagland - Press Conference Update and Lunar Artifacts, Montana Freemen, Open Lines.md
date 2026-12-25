@@ -534,19 +534,25 @@ We're woefully out of time, Richard. Look, we will continue to get updates from 
 Two zero one two seven one one seven zero three.
 
 [00:38:31] Art Bell:  
-Do it again. Two zero
+Do it again. 201.
 
 [00:38:33] Richard C. Hoagland:  
-One. Two zero one. Right. Two seven one. Two
+201.
+
+[00:38:34] Art Bell:  
+Right.
+
+[00:38:34] Richard C. Hoagland:  
+271.
 
 [00:38:35] Art Bell:  
-Seven
+271.
 
-[00:38:35] Richard C. Hoagland:  
-One. One seven zero three.
+[00:38:36] Richard C. Hoagland:  
+1703.
 
 [00:38:37] Art Bell:  
-One seven zero three. And you would like anybody's help with either information or where?
+1703. And you would like anybody's help with either information or where?
 
 [00:38:43] Richard C. Hoagland:  
 Well, we have had additional NASA people write to us and fax us. If you are a NASA person, either with the agency or formerly, remember there are people inside who are helping us because they know we're not crazy. We are not kooks. We are very serious,

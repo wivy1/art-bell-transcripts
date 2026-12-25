@@ -1285,7 +1285,13 @@ Well, let's start with my fax number.
 All right.
 
 [02:00:23] Linda Moulton Howe:  
-That's area code two one five four nine one nine eight four two. I'll repeat that one more time. Okay. Area code two one five four nine one nine eight four two.
+That's area code 215-491-9842. I'll repeat that one more time.
+
+[02:00:33] Art Bell:  
+Okay.
+
+[02:00:34] Linda Moulton Howe:  
+Area code 215-491-9842.
 
 [02:00:41] Art Bell:  
 Okay.

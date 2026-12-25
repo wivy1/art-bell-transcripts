@@ -4456,26 +4456,29 @@ Somebody
 [04:44:37] Art Bell:  
 Called in a bomb threat, and they evacuated the whole downtown area.
 
-[04:44:39] Unknown Speaker 33:  
-Oh
+[04:44:39] Art Bell:  
+Oh brother!
 
 [04:44:39] Caller 37:  
-Brother! All it takes is one person.
+All it takes is one person.
 
 [04:44:41] Art Bell:  
 Yeah, apparently so. I take it that no bomb has been found. It's just somebody wanted apparently to ruin the the night.
 
-[04:44:48] Unknown Speaker 34:  
-Ah,
-
 [04:44:48] Caller 37:  
-Probably. Yeah, they haven't said anything more about it.
+Ah, probably. Yeah, they haven't said anything more about it.
 
 [04:44:52] Art Bell:  
-Well, I'm sure. Sorry to hear that. Yes, ma'am. Okay, thank you for the report, sir. All right,
+Well, I'm sure sorry to hear that.
 
-[04:44:57] Unknown Speaker 33:  
-Thank you.
+[04:44:54] Caller 37:  
+Yes, me too.
+
+[04:44:55] Art Bell:  
+Okay, thank you for the report, sir.
+
+[04:44:57] Caller 37:  
+All right, thank you.
 
 [04:44:57] Art Bell:  
 Take care. You know, of all the the major cities that have gone by without a problem, to have a problem like that in Anchorage is amazing to me. Because Anchorage is a pretty, well, of course it's changed since I was there, but it's generally a pretty closed community. Now, what do I mean by closed? Well, not really closed, but I mean close, a close community, or at least it was. Now, I guess Anchorage is now really a big city, and so I guess you can expect it like anywhere else. But I'm sorry to hear that. West of the Rockies, you're on the air.
@@ -4651,7 +4654,7 @@ All right.
 [04:48:42] Art Bell:  
 See you later.
 
-[04:48:45] Unknown Speaker 35:  
+[04:48:45] Unknown Speaker 33:  
 We're going to be running up on the year 2000 in Anchorage, Fairbanks...
 
 [04:48:49] Art Bell:  
@@ -4660,7 +4663,7 @@ Anchorage, Fairbanks? Are you sure? I thought they were two hours. They're just 
 [04:49:24] Unknown Speaker 4 (recording):  
 AM 840 KXNT.
 
-[04:49:25] Unknown Speaker 36:  
+[04:49:25] Unknown Speaker 34:  
 How much longer are you going to wait?
 
 [04:49:29] David Dow:  
@@ -4852,7 +4855,7 @@ You Got Your Troubles, I Got Mine. Fortunes.
 [05:01:33] Art Bell:  
 Oh, you're scaring me here. He's exactly right.
 
-[05:01:39] Unknown Speaker 37:  
+[05:01:39] Unknown Speaker 35:  
 All right. Oh no!
 
 [05:01:43] Art Bell:  
@@ -5218,7 +5221,7 @@ So yeah, hit me with your rhythm stick.
 [05:22:23] Art Bell:  
 All right. Here it comes. Listen very carefully. Oh, that's Blueway by Joe Kennedy. Oh boy, you said that awful fast. Every tone do I have to get? That worries me. All right.
 
-[05:22:36] Unknown Speaker 38:  
+[05:22:36] Unknown Speaker 36:  
 Sways with a…
 
 [05:22:40] Caller 46 (Tom):  
@@ -5368,7 +5371,7 @@ You're a dangerous person.
 [05:26:07] Art Bell:  
 Thank you. There ain't no. Let's hang thank God!
 
-[05:26:24] Unknown Speaker 33:  
+[05:26:24] Unknown Speaker 37:  
 Every time it's me. You are the one. Oh, that's right. You only got a few to go here. Okay. All right. "Honky Tonk Women," the Stones. Wendy. Wendy is right. I
 
 [05:26:46] Art Bell:  
@@ -5419,7 +5422,7 @@ You got to admit he's good.
 [05:28:30] Art Bell:  
 The guy's good, right? All right. Well, you get to take his name and address and write out the check. I can't believe it. In the last minute here.
 
-[05:28:40] Unknown Speaker 39:  
+[05:28:40] Unknown Speaker 38:  
 For my contest, I'd be [unclear: crap] right now.
 
 [05:28:45] Art Bell:  
@@ -5428,7 +5431,7 @@ I can't believe that guy. He was really too good. Honolulu, Honolulu. Yes, comin
 [05:28:54] Art Bell:  
 And down in the Tahitian Islands. Coming up. All right. Well, I don't feel like saying anything else. I just lost $100.
 
-[05:29:04] Unknown Speaker 40:  
+[05:29:04] Unknown Speaker 39:  
 That's the best contest you'll ever have.
 
 [05:29:06] Art Bell:  
@@ -5818,7 +5821,7 @@ Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. E
 [05:58:44] Art Bell:  
 Well, this absolutely marks my longest show. It's going to be an eight-hour show in about twenty-four and a half minutes, and it will be the new year in Samoa, which is the last time zone at the top of this coming hour, and we will have gone all the way around.
 
-[05:59:03] Unknown Speaker 41:  
+[05:59:03] Unknown Speaker 40:  
 I know your daddies are so petty.
 
 [05:59:05] Art Bell:  

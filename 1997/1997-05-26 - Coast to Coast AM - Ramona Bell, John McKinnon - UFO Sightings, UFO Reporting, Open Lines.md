@@ -1797,10 +1797,10 @@ Dear Art, today the San Antonio, Texas Art Bell Chat Club met at the Unlimited T
 Right.
 
 [01:51:25] Art Bell:  
-One of our members brought some advanced audio processing equipment, and we attempted to remove the electronic distortion from the tapes of the show with Victor. Although we could not clear up all of it, we were able to very clearly determine that Victor is definitely not Whitley Strieber. While on first hearing, it bears some similarity to Whitley's speech pattern, the cadence, idiomatic usage, word usage, choice, regional inflections, and other factors lead us to believe the speaker was not Whitley. Well, you
+One of our members brought some advanced audio processing equipment, and we attempted to remove the electronic distortion from the tapes of the show with Victor. Although we could not clear up all of it, we were able to very clearly determine that Victor is definitely not Whitley Strieber. While on first hearing, it bears some similarity to Whitley's speech pattern, the cadence, idiomatic usage, word usage, choice, regional inflections, and other factors lead us to believe the speaker was not Whitley.
 
 [01:51:57] Caller 27 (Floyd):  
-you take the words right from my mouth.
+Well, you you take the words right from my mouth.
 
 [01:52:00] Art Bell:  
 Okay,
@@ -2136,10 +2136,10 @@ Who knows? You know, we didn't know, and so I was leaning over the table at the 
 You mean you had a psychic vision?
 
 [02:01:54] Caller 30:  
-Don't ask me what it was. Were
+Don't ask me what it was.
 
 [02:01:56] Art Bell:  
-you watching the dryer go around?
+Were you watching the dryer go around?
 
 [02:01:58] Caller 30:  
 No, I was.
@@ -2427,13 +2427,13 @@ Zen. She's a Buddhist. My mom is a Buddhist.
 Yeah.
 
 [02:20:41] Caller 35:  
-And so the one sister got mad at the other sister, you know, and called up and said, " This it's my cousin. We were raising my cousin, and you know, she had taken him across state lines. Whatever the legal implications were, I'm I'm not sure. Well,
+And so the one sister got mad at the other sister, you know, and called up and said, " This it's my cousin. We were raising my cousin, and you know, she had taken him across state lines. Whatever the legal implications were, I'm I'm not sure.
 
 [02:20:54] Art Bell:  
-that's where the FBI would get involved. Yes,
+Well, that's where the FBI would get involved. Yes.
 
 [02:20:56] Caller 35:  
-that's right. But she said magic words, and they they arrested my mom and put her in jail. And the court went. The case went to the Supreme Court in the state of Rhode Island.
+That's right. But she said magic words, and they they arrested my mom and put her in jail. And the court went. The case went to the Supreme Court in the state of Rhode Island.
 
 [02:21:06] Art Bell:  
 Wow.
@@ -2511,22 +2511,22 @@ The invasion's coming. You know, in my email said you know tanks, jets,
 Canadian tanks,
 
 [02:23:27] Caller 37:  
-Canadian tanks, Canadian
+Canadian tanks.
 
 [02:23:29] Art Bell:  
-jets,
+Canadian jets?
 
 [02:23:29] Caller 37:  
-Canadian jets. They're jets-they're-they're-they're coming after us, Art. Us,
+Canadian jets. They're jets-they're-they're-they're coming after us, Art.
 
 [02:23:35] Art Bell:  
-sir.
+Us, sir?
 
 [02:23:35] Caller 37:  
-Well, I'm-I'm assuming. Oh, are-are
+Well, I'm-I'm assuming.
 
 [02:23:37] Art Bell:  
-you in Canada or here?
+Oh, are-are you in Canada or here?
 
 [02:23:38] Caller 37:  
 No, no, no, no. I got an email from a friend in Canada.
@@ -2535,10 +2535,10 @@ No, no, no, no. I got an email from a friend in Canada.
 I see.
 
 [02:23:41] Caller 37:  
-Yeah, he's-he's. So he's
+Yeah, he's-he's.
 
 [02:23:42] Art Bell:  
-admitting that they're preparing to invade the U.S.
+So he's admitting that they're preparing to invade the U.S.
 
 [02:23:44] Caller 37:  
 Yeah, that's what it seems like.

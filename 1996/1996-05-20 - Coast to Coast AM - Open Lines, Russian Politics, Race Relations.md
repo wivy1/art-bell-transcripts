@@ -2142,25 +2142,19 @@ Okay.
 Seven two seven eight four nine nine.
 
 [02:09:19] Caller 33:  
-Eight
+8499.
 
 [02:09:20] Art Bell:  
-Four
-
-[02:09:20] Caller 33:  
-Nine nine.
-
-[02:09:20] Art Bell:  
-Eight four nine nine. And there is there is a three page limit.
+8499. And there is there is a three page limit.
 
 [02:09:24] Caller 33:  
 Yeah, I know. Okay, thanks.
 
 [02:09:26] Art Bell:  
-All right. Love
+All right.
 
 [02:09:27] Caller 33:  
-Your show.
+Love your show.
 
 [02:09:27] Art Bell:  
 Thank you. You're welcome. See you later. East of the Rockies, you're on the air. Hello.

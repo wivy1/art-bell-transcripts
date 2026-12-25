@@ -3384,10 +3384,10 @@ I do. We bring it back in tubs.
 Right. I'm still getting letters every day, from when I was on in November.
 
 [02:39:29] Art Bell:  
-No kidding. No kidding. Now you're going to get lots more mail, and your fax number again. Six zero
+No kidding. No kidding. Now you're going to get lots more mail, and your fax number again.
 
 [02:39:36] Wayne Green:  
-Three.
+603.
 
 [02:39:37] Art Bell:  
 Send as many pages as you want.
