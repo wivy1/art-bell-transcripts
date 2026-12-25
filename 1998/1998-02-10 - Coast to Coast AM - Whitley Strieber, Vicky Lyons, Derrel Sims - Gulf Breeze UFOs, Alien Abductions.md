@@ -2048,7 +2048,13 @@ Yes.
 Okay, well, I guess whoever it was, we lost him. First time caller line. You're on the air with Derrel Sims. Hi.
 
 [02:50:00] Caller 10 (Spike):  
-Hi Art. Hello. This is Spike up in St. Paul.
+Hi Art.
+
+[02:50:01] Art Bell:  
+Hello.
+
+[02:50:02] Caller 10 (Spike):  
+This is Spike up in St. Paul.
 
 [02:50:04] Art Bell:  
 Yes, Spike.

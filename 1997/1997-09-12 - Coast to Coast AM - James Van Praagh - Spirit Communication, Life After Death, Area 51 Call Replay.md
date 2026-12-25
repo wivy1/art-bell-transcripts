@@ -3468,7 +3468,13 @@ Okay, that's pretty much all I wanted to say.
 Well, pretty much. There's your answer. Depend on it. Of course, we will do that. David, you are doing that, right? I'm sure he is. There's no way David could not do that. And for that matter, not just that caller, but a whole array of callers who called about Area 51. Very articulate. A very provocative. And so, yes, of course, of course, of course, of course, of course, we'll get that reversed. And again, if you want a copy of last night's program, so many people contacted the network that I got a call from the network saying, "Yes, we'll make it available." It's very unusual that we would do that, but we're going to make it available. You can get it by calling 1-800-917-4278. You want to ask about the Area 51 program? 1-800-917-4278. East of the Rockies, you're on the air.
 
 [02:46:18] Caller 20:  
-Hello, Art. Hello. Since you had some time to think over what happened last night and conduct your investigation with your web server, Ken, what is the theory as now what caused your web server to crash website?
+Hello, Art.
+
+[02:46:19] Art Bell:  
+Hello.
+
+[02:46:20] Caller 20:  
+Since you had some time to think over what happened last night and conduct your investigation with your web server, Ken, what is the theory as now what caused your web server to crash website?
 
 [02:46:33] Art Bell:  
 My website didn't crash.

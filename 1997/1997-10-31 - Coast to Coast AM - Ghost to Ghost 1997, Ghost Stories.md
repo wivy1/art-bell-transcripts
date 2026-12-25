@@ -1627,7 +1627,13 @@ Oh, absolutely. But I take precautions.
 All right. Well, you take care. That's all the way from Taiwan. And again, let me give out the international number. If you are somewhere way out there, in Europe or in Asia or wherever, we have a toll-free line. You can call us, and it will not cost you one penny. And the way you accomplish it is, you call the AT&T operator, call your local operator, and have her connect you with AT&T, and then tell the AT&T operator you want to call toll-free to the U.S. a special number, which is 800-893-0903. That's 800-893-0903, and you'll get through. East of the Rockies, you are on the air.
 
 [02:42:37] Caller 19:  
-Hello, Art. Hello. My story takes place outside in the woods. I was coon hunting one fall night, and I was, you know, down Pennsylvania, you know where the hills and stuff are,
+Hello, Art.
+
+[02:42:38] Art Bell:  
+Hello.
+
+[02:42:39] Caller 19:  
+My story takes place outside in the woods. I was coon hunting one fall night, and I was, you know, down Pennsylvania, you know where the hills and stuff are,
 
 [02:42:48] Art Bell:  
 And is that where you are now?

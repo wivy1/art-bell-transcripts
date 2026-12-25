@@ -23,7 +23,7 @@ I thought I was involved. I just would say, " Hey, this is crazy."
 [00:02:47] Art Bell:  
 22 years brings us to about 1989, and I think the beginning of your relationship with Linda Howe. Doctor, I must ID the radio station. So stand by, just one moment. We'll be right back to you. You're listening to Dr. Altshuler, who, by the way, is with us from his home in Englewood, Colorado, and we'll be right back to him.
 
-[00:03:21] Unknown Speaker 1:  
+[00:03:21] Unknown Speaker 1 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:03:27] Art Bell:  
@@ -584,7 +584,7 @@ The only abnormality that I can envision would possibly occur would be a thinnin
 [01:04:12] Art Bell:  
 Indeed. All right, doctor. We're going to quickly identify the station here at the bottom of the hour. Stand by, just one second. Good evening, everybody. My guest is Dr. Altshuler, and we'll be right back.
 
-[01:04:30] Unknown Speaker 1:  
+[01:04:30] Unknown Speaker 1 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [01:04:37] Art Bell:  

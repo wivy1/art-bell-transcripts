@@ -73,7 +73,7 @@ I do. I do, sir. Because I think I look at it this way: it's an amazing the way 
 All right. Well, maybe listen. I kind of like this guy's theory. I really do, and I'm. I'd like to have him on the air. Is what I'd like. After all, I'll say it again. Isn't natural selection the engine that has driven evolution? As conditions change, when we were exposed to those conditions, we changed or died. I mean, to put it bluntly, we either changed or died. And throughout the world's history, as the Earth has changed and the environment has changed, humans have changed. Now we have artificial environments. We live inside, protect ourselves against the heat and the cold and the rain and the elements. We protect ourselves against disease, and many of the things that would have continued the process of natural selection in the past, don't we? So, if evolution is dependent on natural selection, then this scientist could be correct. East of the Rockies, you're on the air. Hello.
 
 [00:28:47] Caller 2:  
-Yeah, our your guest you had back oh a couple weeks ago. He said where he's seen a calendar flapping and it stopped on February 7th. He said there would be earthquakes.
+Yeah, Art, your guest you had back, oh, a couple weeks ago. He said where he's seen a calendar flapping and it stopped on February 7th. He said there would be earthquakes.
 
 [00:28:59] Art Bell:  
 Oh yes.

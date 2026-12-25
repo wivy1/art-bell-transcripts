@@ -1989,7 +1989,13 @@ It's very uncontrollable. I mean, things have to be absolutely perfect to do tha
 All right, Wildcard Line, you're on the air with Ky Michaelson. Hello.
 
 [02:19:37] Caller 7:  
-Hi, Art Bell. Yes. Hi, how are you?
+Hi, Art Bell.
+
+[02:19:39] Art Bell:  
+Yes.
+
+[02:19:40] Caller 7:  
+Hi, how are you?
 
 [02:19:40] Art Bell:  
 I'm fine.

@@ -1033,16 +1033,16 @@ Black Alert. Yep. That's a book that we advertised for a while, written by Julia
 Okay.
 
 [01:11:02] Art Bell:  
-It's area code five four one.
+It's area code 541.
 
 [01:11:05] Caller 5:  
-Okay. Six
+Okay.
 
 [01:11:06] Art Bell:  
-Six four. Eight eight two nine.
+664-8829.
 
 [01:11:13] Caller 5:  
-Eight two nine.
+829.
 
 [01:11:13] Art Bell:  
 Yes.
@@ -1051,10 +1051,10 @@ Yes.
 Okay.
 
 [01:11:14] Art Bell:  
-And the last
+Okay, and they'll be-
 
 [01:11:16] Caller 5:  
-Name is H U D S O N.
+And the last name is H U D S O N.
 
 [01:11:18] Art Bell:  
 Yes.

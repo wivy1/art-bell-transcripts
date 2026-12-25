@@ -3466,7 +3466,13 @@ And part of what our newfound friends in NASA have been providing is a documenta
 All right. Well, I indeed will contact Graham and we'll set something up with him. In the meantime, we're short on time. I know you've got tapes and stuff. How do people get them?
 
 [03:03:51] Richard C. Hoagland:  
-You call 1-800-424-0031, and just ask for operator 12. All right, 1-800-424-0031. Ask for operator 12.
+You call 1-800.
+
+[03:03:53] Art Bell:  
+Mm-hmm.
+
+[03:03:54] Richard C. Hoagland:  
+424-0031, and just ask for operator 12. All right, 1-800-424-0031. Ask for operator 12.
 
 [03:04:04] Art Bell:  
 And when you get operator 12, what do you want?

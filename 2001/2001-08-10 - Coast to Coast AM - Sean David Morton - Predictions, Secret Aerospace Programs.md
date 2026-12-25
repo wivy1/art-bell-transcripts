@@ -623,10 +623,10 @@ But tonight's special on the Delphi Association.
 Tonight's special is that for one time only, we're gonna offer you $10 off the newsletter. You have to mention Art Bell and call 888-452-7999.
 
 [01:46:59] Art Bell:  
-Wait a minute, 888-4
+Wait a minute, 888-452.
 
 [01:47:01] Sean David Morton:  
-52-7999
+452-7999.
 
 [01:47:04] Art Bell:  
 7999\.
@@ -647,10 +647,10 @@ Well, we'll see.
 We get through with the $50 rate; it's $10 off, and this is for new subscribers only.
 
 [01:47:30] Art Bell:  
-We've broken a lot of banks lately. That's 888-4
+We've broken a lot of banks lately. That's 888-452-7999.
 
 [01:47:34] Sean David Morton:  
-52-7999. 888-452-7999. $50 to the flat rate. You got to mention Art Bell and say I heard Sean on Art Bell, and I want to subscribe to the Delphi Associates newsletter. The special will go on through Monday, so if there's some problem tonight, you can go all the way through Monday and get on. So thank you very much for that.
+452-7999. 888-452-7999. $50 to the flat rate. You got to mention Art Bell and say I heard Sean on Art Bell, and I want to subscribe to the Delphi Associates newsletter. The special will go on through Monday, so if there's some problem tonight, you can go all the way through Monday and get on. So thank you very much for that.
 
 [01:47:54] Art Bell:  
 All right, you bet.

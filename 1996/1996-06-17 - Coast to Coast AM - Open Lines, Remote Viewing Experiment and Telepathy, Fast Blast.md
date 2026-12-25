@@ -4465,13 +4465,37 @@ The Fourth Reich rules. I wasn't aware that it had built up yet.
 It's here.
 
 [03:00:35] Art Bell:  
-It's here, and you're part of it. That's right. I thought so. Are you a Nazi? That's right. Hung up. I thought Nazis were braver than that. West of the Rockies, you're on the air.
+It's here, and you're part of it?
+
+[03:00:37] Caller 188:  
+That's right.
+
+[03:00:38] Art Bell:  
+I thought so. Are you a Nazi?
+
+[03:00:40] Caller 188:  
+That's right.
+
+[03:00:45] Art Bell:  
+Hung up. I thought Nazis were braver than that. West of the Rockies, you're on the air.
 
 [03:00:51] Caller 189:  
 Hi, I just want to make a comment. Billy Graham is one of the greatest Christians on earth, and he never offends anyone. That's because he respects everyone's opinion. And. I just these people that come up with this horrible Jesus as Lord that what they're doing is is they're just they've got an attitude and they they forget that people would die for their faith and it says Jesus like the humble and contrite heart and that's all I have to say.
 
 [03:01:24] Art Bell:  
-All right, well there's there's nothing wrong. I I you know what's the matter with saying Jesus is Lord? We've got a sign here in our town. When you come in town, says Jesus is Lord over Pahrump. So what? Why is why would that be offensive to anybody? Wildcard line, you're on the air. Hello, hello. Yes, this art. It is.
+All right, well there's there's nothing wrong. I I you know what's the matter with saying Jesus is Lord? We've got a sign here in our town. When you come in town, says Jesus is Lord over Pahrump. So what? Why is why would that be offensive to anybody? Wildcard line, you're on the air. Hello.
+
+[03:01:43] Caller 190:  
+Hello?
+
+[03:01:43] Art Bell:  
+Yes.
+
+[03:01:44] Caller 190:  
+This Art?
+
+[03:01:44] Art Bell:  
+It is.
 
 [03:01:45] Caller 190:  
 Oh, I was wondering what your size of shirt was because I found some Chupacabra T-shirts.

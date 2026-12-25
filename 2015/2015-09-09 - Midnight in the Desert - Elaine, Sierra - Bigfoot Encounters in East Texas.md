@@ -247,11 +247,8 @@ Are you, Elaine? Are you isolated where you are? How close is the next residence
 [00:22:24] Elaine:  
 Well, this is like a little tiny rural community, and when we moved here, there weren't very many people at all. There was about in city talk, it would be a trailer house about a block and a half down the way.
 
-[00:22:43] Unknown Speaker 1:  
-Pretty isolated.
-
-[00:22:44] Art Bell:  
-Yeah.
+[00:22:43] Art Bell:  
+Pretty isolated. Yeah.
 
 [00:22:45] Elaine:  
 Yeah. And then there was like a house in the back, which would be like a quarter of a mile down the road behind us. But and back then he was very active. He'd go running around at night and getting tin and hitting sheds and screaming and quacking and doing everything because one of the guys was deaf and so apparently he thought he could make all the noise he wanted. And one of our neighbors was deaf, you know, so things were kind of radical back then, and he's changed a lot throughout the years.
@@ -1849,7 +1846,7 @@ Hi.
 [02:21:51] Caller 22:  
 Hi. I'm sorry. I have not been on the radio before either. I actually was told to call in, or actually listen to your show for the first time by a gentleman named David Ellis. He's part of the Olympic Project, and he thought I would be very interested in this story because I have the same thing happening here at my place.
 
-[02:22:07] Unknown Speaker 12:  
+[02:22:07] Art Bell:  
 Really?
 
 [02:22:08] Caller 22:  

@@ -2682,283 +2682,283 @@ Yeah. Anyway, that's all I have to say. Later.
 [03:27:16] Art Bell:  
 All right, take care. Eventually, you do. You ever notice Bob Dole always refers to himself as Bob Dole? Bob Dole would do this. Bob Dole would do. I finally gave up and thought, well, Art Bell will do this or do that or maybe he'll ask this or ask that, and he just seemed inclined to go along with it. So at some point, the show must go on, as they say. Wildcard line, you're on the air. Hello.
 
-[03:27:41] The digital man (caller):  
+[03:27:41] Caller 27 (The digital man):  
 Hey, Art.
 
 [03:27:42] Art Bell:  
 Hello. It sounds like you're underwater, way under, way under a moon of Jupiter somewhere.
 
-[03:27:48] The digital man (caller):  
+[03:27:48] Caller 27 (The digital man):  
 It's me again. It's the digital man.
 
 [03:27:51] Art Bell:  
 Well, you've got to do something about that. It sounds terrible.
 
-[03:27:54] The digital man (caller):  
+[03:27:54] Caller 27 (The digital man):  
 Well, it's just digital, you know.
 
 [03:27:55] Art Bell:  
 I mean, somehow I feature you as swimming around under a thick ice cap.
 
-[03:28:00] The digital man (caller):  
+[03:28:00] Caller 27 (The digital man):  
 Swimming around.
 
 [03:28:02] Art Bell:  
 Now it's getting worse.
 
-[03:28:04] The digital man (caller):  
+[03:28:04] Caller 27 (The digital man):  
 Okay, hold on.
 
 [03:28:05] Art Bell:  
 I'm I can't really I let's hear it. Is it any better?
 
-[03:28:12] The digital man (caller):  
+[03:28:12] Caller 27 (The digital man):  
 How's that moon tonight, huh?
 
 [03:28:13] Art Bell:  
 I don't know. I haven't been out to look yet. It's about a half moon, isn't it?
 
-[03:28:16] The digital man (caller):  
+[03:28:16] Caller 27 (The digital man):  
 Yeah, it's beautiful.
 
 [03:28:18] Art Bell:  
 Huh.
 
-[03:28:18] The digital man (caller):  
+[03:28:18] Caller 27 (The digital man):  
 Beautiful.
 
 [03:28:19] Art Bell:  
 Well, anyway, what can I do for you?
 
-[03:28:21] The digital man (caller):  
+[03:28:21] Caller 27 (The digital man):  
 Well, nothing actually. Unless you get the tomorrow night's winning lot numbers.
 
 [03:28:24] Art Bell:  
 I what?
 
-[03:28:25] The digital man (caller):  
+[03:28:25] Caller 27 (The digital man):  
 Unless you have the winning lot numbers for Saturday night. Not a damn thing you can do for me.
 
 [03:28:30] Art Bell:  
 All right. Well then, have a good morning. First time caller line, you're on the air.
 
-[03:28:35] Caller 27:  
+[03:28:35] Caller 28:  
 Hello.
 
 [03:28:35] Art Bell:  
 Hello.
 
-[03:28:36] Caller 27:  
+[03:28:36] Caller 28:  
 Hello, Art. How are you doing?
 
 [03:28:37] Art Bell:  
 Okay.
 
-[03:28:37] Caller 27:  
+[03:28:37] Caller 28:  
 Oh, I'm glad you're glad you're back home.
 
 [03:28:40] Art Bell:  
 Oh, it's good to be here.
 
-[03:28:41] Caller 27:  
+[03:28:41] Caller 28:  
 I missed you. Hey, I noticed the other last night you were speaking about that gentleman who helped the gene pool with the Jado bottle.
 
 [03:28:48] Art Bell:  
 Yeah. Well, I also mentioned the fellow who won the award the year before for pulling the Coke machine down on himself and expiring while trying to get a free Coke.
 
-[03:28:58] Caller 27:  
+[03:28:58] Caller 28:  
 Yes, I happen. My boyfriend happens to work for a flight school, and he. I read the report on that Jado bottle, and that guy just had way too much spare time on his hands. You know, I just it was just unbelievable when I read that report.
 
 [03:29:13] Art Bell:  
 Well, you've got to admire his initiative and stupidity.
 
-[03:29:16] Caller 27:  
+[03:29:16] Caller 28:  
 This is true. This is very true. Awful too. I wanted to ask you. My father lives in Sarasota, Florida, and I was.
 
 [03:29:23] Art Bell:  
 So does so does mine.
 
-[03:29:25] Caller 27:  
+[03:29:25] Caller 28:  
 What radio station do you have a affiliate there?
 
 [03:29:28] Art Bell:  
 W. Oh Oh boy, you would ask me when I can't remember. I'm sorry. I'll have to dig it out. WKXY.
 
-[03:29:38] Caller 27:  
+[03:29:38] Caller 28:  
 WKXY.
 
 [03:29:40] Art Bell:  
 Yes.
 
-[03:29:41] Caller 27:  
+[03:29:41] Caller 28:  
 One other question: How is your wife doing?
 
 [03:29:44] Art Bell:  
 Not very well. She's about three days behind me in this horrible little illness that we contracted.
 
-[03:29:51] Caller 27:  
+[03:29:51] Caller 28:  
 Yes.
 
 [03:29:52] Art Bell:  
 And so she's pretty sick right now.
 
-[03:29:54] Caller 27:  
+[03:29:54] Caller 28:  
 Yes, I was I was mentioning about the time when you guys had redid your driveway. She has asthma or something. And oh yes. Yeah. My father went to Russia a few years ago, and I know that the stories he told me was pretty much pretty much like yours. And about 1970, I went to Saigon, and I remember we got off the airplane. We, in order to get through customs, we had to put a carton of cigarettes on the top of our, you know, on the top of the luggage. You know, when they opened it up,
 
 [03:30:21] Art Bell:  
 yes,
 
-[03:30:21] Caller 27:  
+[03:30:21] Caller 28:  
 and you know, liquor and stuff like that, and they let us through. But the people who didn't have anything and fought, they just took them away. And you know, it just amazes me how people put down America so much, and they don't understand how how it is a very good country. You
 
 [03:30:35] Art Bell:  
 know. Well, when I went to the Far East about a little over a year ago now, I almost went to Saigon.
 
-[03:30:41] Caller 27:  
+[03:30:41] Caller 28:  
 Huh.
 
 [03:30:42] Art Bell:  
 I just I came that close. I mean, I was down in Bangkok, and it would have been a short little hop over to Saigon. Yeah. And I just I came that close, but I had very mixed emotions. I flew over Vietnam.
 
-[03:30:53] Caller 27:  
+[03:30:53] Caller 28:  
 Huh.
 
 [03:30:53] Art Bell:  
 And just even looking down at the city of Hue, which we flew over, I had very mixed emotions. You know.
 
-[03:30:59] Caller 27:  
+[03:30:59] Caller 28:  
 Yes. Yes. I I got to go there just before it fell, and I used to go visit my father a month at a time when I went to you know Bangkok, Thailand. It's a very beautiful country, but you know, like I said, I love America, and I'm glad you're back. And I'm just happy to hear that I don't have to hear the reruns anymore.
 
 [03:31:18] Art Bell:  
 All right, thank you very much, hon.
 
-[03:31:19] Caller 27:  
+[03:31:19] Caller 28:  
 Thank you. Bye bye.
 
 [03:31:20] Art Bell:  
 Take care. I came that close, you know. Actually, almost made the reservations to go into Saigon, but then I didn't. And anyway, there's a whole story there. First time caller line, you're on the air. Good morning,
 
-[03:31:37] Caller 28 (Gene):  
+[03:31:37] Caller 29 (Gene):  
 Art Bell.
 
 [03:31:37] Art Bell:  
 That's me.
 
-[03:31:38] Caller 28 (Gene):  
+[03:31:38] Caller 29 (Gene):  
 Hi, I just want to tell you, I'm Gene from Las Vegas.
 
 [03:31:42] Art Bell:  
 Yes, sir.
 
-[03:31:43] Caller 28 (Gene):  
+[03:31:43] Caller 29 (Gene):  
 Ah, I thought your show with Courtney Brown.
 
 [03:31:48] Art Bell:  
 Yes, sir.
 
-[03:31:48] Caller 28 (Gene):  
+[03:31:48] Caller 29 (Gene):  
 That was a great show.
 
 [03:31:49] Art Bell:  
 It was good, wasn't it? We will have Courtney Brown, of course, on again.
 
-[03:31:53] Caller 28 (Gene):  
+[03:31:53] Caller 29 (Gene):  
 Yeah, you know, I commute to where you live every once in a while. Just kind of question off to the side. Have you ever been to Cathedral Canyon?
 
 [03:32:02] Art Bell:  
 Oh yes.
 
-[03:32:04] Caller 28 (Gene):  
+[03:32:04] Caller 29 (Gene):  
 It's a great place, isn't it?
 
 [03:32:04] Art Bell:  
 Yeah. Oh, there are many great places in the desert, sir.
 
-[03:32:08] Caller 28 (Gene):  
+[03:32:08] Caller 29 (Gene):  
 Yeah. Okay, I just wanted to ask you about that. Yeah, I've been there a couple days ago. So.
 
 [03:32:14] Art Bell:  
 All right. Well, if you get a chance, you might give the people at KVEG a call, where we are now a big number one in this timeslot in Las Vegas. I mean, not nobody else is even close.
 
-[03:32:24] Caller 28 (Gene):  
+[03:32:24] Caller 29 (Gene):  
 Yeah, I know.
 
 [03:32:25] Art Bell:  
 Thank you very much.
 
-[03:32:26] Caller 28 (Gene):  
+[03:32:26] Caller 29 (Gene):  
 All right, thank you.
 
 [03:32:27] Art Bell:  
 Take care. West of the Rockies, you're on the air. Good morning.
 
-[03:32:29] Caller 29:  
+[03:32:29] Caller 30:  
 Good morning, Art.
 
 [03:32:30] Art Bell:  
 Hi. Where are you?
 
-[03:32:32] Caller 29:  
+[03:32:32] Caller 30:  
 Blaine, Washington.
 
 [03:32:32] Art Bell:  
 All right.
 
-[03:32:33] Caller 29:  
+[03:32:33] Caller 30:  
 I was reading in the front page of the Seattle PI about chemical weapons detected in Gulf War. It's kind of funny that five years later they're finally admitting to it. Maybe some of those veterans will finally get what they deserve and medical treatment.
 
 [03:32:47] Art Bell:  
 Well, maybe they will. There's been a great controversy about it, and you're right; they finally believe they have detected the presence of chemical weapons.
 
-[03:32:56] Caller 29:  
+[03:32:56] Caller 30:  
 It says even in the first week of the war. I mean, they've been denying it for how long now?
 
 [03:33:02] Art Bell:  
 Well, since the war.
 
-[03:33:03] Caller 29:  
+[03:33:03] Caller 30:  
 Yeah. One other thing I have to say is with this drug study that they have out on the survey or whatever,
 
 [03:33:11] Art Bell:  
 right?
 
-[03:33:11] Caller 29:  
+[03:33:11] Caller 30:  
 With teenagers, yeah, I don't agree with teenagers smoking pot at school, but I still think it should be legal because it's you know so beneficial to you know people suffering from you know all kinds of disease. Even I think even bulimic people could benefit from it. But
 
 [03:33:32] Art Bell:  
 well, I think the major benefit from decriminalizing marijuana would be to separate it from the other drugs instead of making it inclusive with the other drugs, and then causing youngsters who try marijuana and don't immediately notice their brain is fried and they're ruined for life to go on to other drugs. So you know we. I made
 
-[03:33:52] Caller 29:  
+[03:33:52] Caller 30:  
 a different with that that remark because I know very few people that have fried brains from smoking pot.
 
 [03:33:58] Art Bell:  
 Well, that's what I just said. You misheard me. I said we need to tell the truth about marijuana and separate it from the other drugs because now you know a kid will smoke a, a little bit of pot. He'll say, " Gee, that didn't hurt me," and then it makes it so easy for him to go on and say, " Well, then they're lying about crack too," and and try crack. You see what I'm saying?
 
-[03:34:20] Caller 29:  
+[03:34:20] Caller 30:  
 Yeah, I
 
 [03:34:21] Art Bell:  
 understand. So if we tell the truth, we'll have a lot fewer people climbing the ladder. I appreciate the call. Thank you, and we're almost out of time. Wildcard line, hello, you're on the air.
 
-[03:34:30] Caller 30:  
+[03:34:30] Caller 31:  
 Hi, good morning.
 
 [03:34:31] Art Bell:  
 Good morning. Where are you?
 
-[03:34:32] Caller 30:  
+[03:34:32] Caller 31:  
 I'm in Riverside, California.
 
 [03:34:34] Art Bell:  
 Well, Riverside, eh? Listen, my program is over.
 
-[03:34:37] Caller 30:  
+[03:34:37] Caller 31:  
 Oh well.
 
 [03:34:38] Art Bell:  
 So you get the honors.
 
-[03:34:40] Caller 30:  
+[03:34:40] Caller 31:  
 Buen noches, America.
 
 [03:34:42] Art Bell:  

@@ -234,7 +234,7 @@ A nice little book by Peterson called "The Secret Life of Kids" describes the pa
 [00:24:13] Art Bell:  
 All right, Doctor, hold for just one second while we ID the station here. You're listening to Doctor Leo Sprinkle. This, of course, is Area 2000, 8:30 Pacific Time.
 
-[00:24:29] Unknown Speaker 2:  
+[00:24:29] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:24:35] Art Bell:  
@@ -539,7 +539,7 @@ Thank you,
 [00:53:28] Art Bell:  
 Doctor Leo Sprinkle is my guest, all the way from Wyoming, and we'll get back to him in a moment. You're listening, of course, to Area 2000. I'm Art Bell, reminding you we will continue with another program when Area 2000 ends. It is going to be called Dreamland. We'll be back
 
-[00:53:49] Unknown Speaker 2:  
+[00:53:49] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:54:09] Art Bell:  
@@ -831,7 +831,7 @@ Thank you.
 [01:18:11] Art Bell:  
 All right, you're listening to Area 2000 from Las Vegas on a Sunday night. I'm Art Bell.
 
-[01:18:28] Unknown Speaker 2:  
+[01:18:28] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [01:18:36] Art Bell:  

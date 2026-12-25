@@ -1167,10 +1167,16 @@ Good enough. And even having said that on CBN, Richard, they still didn't want t
 Well, no, I don't know actually whether the piece ever ran. I have a copy of the tape. I know the piece that the reporter produced. In fact, let me correct that. I do know that it ran. I know that after Robertson saw it, that's when his displeasure was exemplified, and that's
 
 [01:55:49] Art Bell:  
-When he said no more. Exactly. All right, east of the Rockies, you're on the air with Richard C. Hoagland. Hi. Hello. Going once, twice, gone. West of the Rockies, you're on the air with Richard C. Hoagland. Hello. Yes,
+When he said no more. Exactly. All right, east of the Rockies, you're on the air with Richard C. Hoagland. Hi. Hello. Going once, twice, gone. West of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
-[01:56:02] Caller 8:  
-Arthur. Yeah. I have a question for Richard. are you? May we talk about this? Is it? I this is on Dreamland with the doctor I was on. Mentioning possibly something just calling from my part KABC. I'm sorry. Was it that possibly Clinton might come on the air saying something about you know UFOs and kind of all that?
+[01:56:02] Caller 8 (Chris):  
+Yes, Art Bell?
+
+[01:56:03] Art Bell:  
+Yes.
+
+[01:56:03] Caller 8 (Chris):  
+I have a question for Richard. are you? May we talk about this? Is it? I guess, was it on Dreamland with the doctor that was on? Mentioned possibly something about... Oh, this is Chris calling from Monterey Park, KABC. I'm sorry. Was it that possibly Clinton might come on the air saying something about you know UFOs and kind of all that?
 
 [01:56:25] Art Bell:  
 All right.
@@ -1178,7 +1184,13 @@ All right.
 Well, that that is reference to a program we're going to be doing on Thursday night, Friday morning, sir, with Dr. Courtney Brown. East of the Rockies. You're on the air with Richard C. Hoagland. Hi.
 
 [01:56:34] Caller 9 (Scott):  
-Hi, doing, Art. All right. Long time no see. Scott from Kansas City.
+How you doing, Art?
+
+[01:56:35] Art Bell:  
+All right.
+
+[01:56:35] Caller 9 (Scott):  
+Long time no see. Scott from Kansas City.
 
 [01:56:37] Art Bell:  
 Yes, sir.

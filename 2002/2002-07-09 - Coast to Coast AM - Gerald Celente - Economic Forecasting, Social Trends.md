@@ -628,7 +628,13 @@ Well, I'm a Mormon too. I know what he was talking about. He's saying they belie
 I see. All right. Thank you very much. It was hard to understand. It was hard. Somehow it just didn't sink in with me. West of the Rockies, you're on the air. Hello.
 
 [00:40:05] Caller 12:  
-Yes. Hi, Art. Hi. I would give it a. I don't know if I'll accept this as a number, but my number would be 0.00001.
+Yes. Hi, Art.
+
+[00:40:06] Art Bell:  
+Hi.
+
+[00:40:06] Caller 12:  
+I would give it a. I don't know if I'll accept this as a number, but my number would be 0.00001.
 
 [00:40:16] Art Bell:  
 No, I'd have to call. Okay. For my purposes, I'm going to call it a one.

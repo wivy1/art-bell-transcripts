@@ -776,7 +776,13 @@ Well, I could just say that if they talk to somebody who had the experience, the
 Exactly. Wildcard line, you're on the air with Budd Hopkins. Hi.
 
 [01:36:57] Caller 2:  
-Good evening, Art. Good evening. This is a little, maybe a little off the topic. Colonel Corso, when he was on your show, and I just remember fleeting references to this, and you may be able to fill in more detail.
+Good evening, Art.
+
+[01:36:58] Art Bell:  
+Good evening.
+
+[01:37:00] Caller 2:  
+This is a little, maybe a little off the topic. Colonel Corso, when he was on your show, and I just remember fleeting references to this, and you may be able to fill in more detail.
 
 [01:37:10] Art Bell:  
 Okay.

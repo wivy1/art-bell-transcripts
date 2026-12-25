@@ -1912,7 +1912,19 @@ Yeah.
 Yeah, me too. I think this would work. It sounds like it would work, but it certainly would change the world. Thank you very much. First time caller line, you're on the air with Ray Alden. Hello.
 
 [02:22:23] Caller 5:  
-Hi. Hi, Art. Hello. Hi, Ray. Hi. I just wanted to follow up on a previous caller's possibility of cloaking and terrorism, and the first part of my question would be: What other countries do you think have this technology? Because I'm more inclined to agree with Art already that he's more in line with what the they would call the wackos that he mentioned in this key that the media had reported after the first day of killings. At least he hadn't shot any kids, and then boom, a kid was shot. And then I heard these talking heads on TV saying this serial killer has a god complex, so then he kills the kid. And I guarantee that that tarot card note with that so-called warning or message? I bet had a question mark at the end of it. So he's maybe mocking the media and the police. And I'm wondering if there's any tie-in with oil and espionage, since so many of them were shot at gas stations.
+Hi. Hi, Art.
+
+[02:22:24] Art Bell:  
+Hello.
+
+[02:22:24] Caller 5:  
+Hi, Ray.
+
+[02:22:25] Ray Alden:  
+Hi.
+
+[02:22:26] Caller 5:  
+I just wanted to follow up on a previous caller's possibility of cloaking and terrorism, and the first part of my question would be: What other countries do you think have this technology? Because I'm more inclined to agree with Art already that he's more in line with what the they would call the wackos that he mentioned in this key that the media had reported after the first day of killings. At least he hadn't shot any kids, and then boom, a kid was shot. And then I heard these talking heads on TV saying this serial killer has a god complex, so then he kills the kid. And I guarantee that that tarot card note with that so-called warning or message? I bet had a question mark at the end of it. So he's maybe mocking the media and the police. And I'm wondering if there's any tie-in with oil and espionage, since so many of them were shot at gas stations.
 
 [02:23:30] Art Bell:  
 You're kind of drifting here, caller. How does this relate to my guest?
@@ -2227,7 +2239,19 @@ Also business plan is out there.
 All right, first time caller line. You're on the air with Ray Alden. Hello.
 
 [02:40:46] Caller 10:  
-Hello, Art. Yes. Hi, Ray. Hi, Art. You might think this is in line with something you said before, like with Area 51, and when they developed the stealth bombers, that technology is said to be 25 years old. And I was wondering if Ray thought that it's possible that the government already has this technology.
+Hello, Art.
+
+[02:40:46] Art Bell:  
+Yes.
+
+[02:40:47] Caller 10:  
+Hi, Ray.
+
+[02:40:48] Ray Alden:  
+Hi.
+
+[02:40:49] Caller 10:  
+Art, you might think this is in line with something you said before, like with Area 51, and when they developed the stealth bombers, that technology is said to be 25 years old. And I was wondering if Ray thought that it's possible that the government already has this technology.
 
 [02:41:08] Art Bell:  
 Yeah, I mean that really is valid question. I'm sure it's one Ray has thought about a lot.

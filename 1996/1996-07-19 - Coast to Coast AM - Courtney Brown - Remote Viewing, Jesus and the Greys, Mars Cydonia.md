@@ -1675,19 +1675,7 @@ Oh, sure. Actually, the the best way is to write us, though, because we're overw
 All right.
 
 [03:19:19] Courtney Brown:  
-The fax number is often good because something physically written, like a letter or a fax, is always better because we have an address we can clearly get. And the fax number is four zero four six three six five one four eight four zero four six three six five one four eight. And if you fax us your address and so on like that, then we can get information packets to you. The regular phone number, and if the secretary is not in, there'll be a computer voicemail system that will allow you to leave address and so on. Like that is four zero four three two zero two zero zero seven. Four
-
-[03:19:56] Caller 5:  
-Zero
-
-[03:19:56] Courtney Brown:  
-Four three two zero two zero zero seven. But it's much better
-
-[03:20:00] Caller 5:  
-To
-
-[03:20:00] Courtney Brown:  
-Rather than leave a voice message. It's much better to actually write us at Farsight Institute, F A R S I G H T, one word. I like seeing far at PO Box four nine two four three four nine two four three. That's PO Box four nine two four three, Atlanta, Georgia three zero three five nine. Now that's zip Atlanta, Georgia three zero three five nine. The address for that is in the back of the book, Cosmic Voyage. And for people who are interested in remote viewing training, the very good first step is often just to get the book and ask us for an information packet, and we send it right out. And those people who do have internet access, of course, you can get immediate satisfaction by just zipping to our homepage.
+The fax number is often good because something physically written, like a letter or a fax, is always better because we have an address we can clearly get. And the fax number is four zero four six three six five one four eight four zero four six three six five one four eight. And if you fax us your address and so on like that, then we can get information packets to you. The regular phone number, and if the secretary is not in, there'll be a computer voicemail system that will allow you to leave address and so on like that, is 404-320-2007, 404-320-2007. But it's much better to, rather than leave a voice message, it's much better to actually write us at Farsight Institute, F A R S I G H T, one word. I like seeing far at PO Box four nine two four three four nine two four three. That's PO Box four nine two four three, Atlanta, Georgia three zero three five nine. Now that's zip Atlanta, Georgia three zero three five nine. The address for that is in the back of the book, Cosmic Voyage. And for people who are interested in remote viewing training, the very good first step is often just to get the book and ask us for an information packet, and we send it right out. And those people who do have internet access, of course, you can get immediate satisfaction by just zipping to our homepage.
 
 [03:20:49] Art Bell:  
 So, Doctor, you are right now at the home of the Olympics, which have just gotten underway. You have not taken a look at whether they're going to be safe, have you?

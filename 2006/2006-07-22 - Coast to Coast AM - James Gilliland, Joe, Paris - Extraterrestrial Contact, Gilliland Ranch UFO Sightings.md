@@ -976,10 +976,10 @@ Okay, I'm convinced very quickly. If you want to, is there a phone number or som
 Yes, the best way is to go to the website when it gets back up, which is ECETI, E-C-E-T-I dot org, or they - or they can go to call 509-395-2092.
 
 [02:02:20] Art Bell:  
-509-395-209 -
+509-395. What was the rest of it?
 
 [02:02:25] James Gilliland:  
-2.
+2092.
 
 [02:02:26] Art Bell:  
 2092.

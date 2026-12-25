@@ -413,7 +413,13 @@ The Apollo 17.
 Yeah, yeah, yeah. Yeah. Seen it. I know. I know, but you know, as NASA would say themselves, a trick of light and shadows. If you want to put a case together, saying, "Well, look, we've got James McCanney coming up, and he's going to talk about it," so, so we'll see why. And he's a pretty doggone bright guy. Let me make sure of that. You know, I'm pretty sure that he's got down here that he does not believe that we went to the moon. Pretty far down in the list of stuff that we were going to talk about, but it's in here someplace. I think. I hope I'm not attributing something to him that is not true. But we'll see. East of the Rockies, you're on the air. Hello.
 
 [00:38:09] Caller 10 (Jay):  
-Hi, Art. Hi. This is Jay from Cleveland, Ohio.
+Hi, Art.
+
+[00:38:10] Art Bell:  
+Hi.
+
+[00:38:11] Caller 10 (Jay):  
+This is Jay from Cleveland, Ohio.
 
 [00:38:13] Art Bell:  
 Yes, Jay.

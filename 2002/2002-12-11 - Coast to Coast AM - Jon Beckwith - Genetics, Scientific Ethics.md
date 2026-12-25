@@ -281,10 +281,28 @@ All right, sir. Thank you very much. West of the Rockies, you're on the air. Hel
 Hello, Art.
 
 [00:37:59] Art Bell:  
-Hello. How are you?
+Hello.
+
+[00:38:00] Caller 6 (Joe):  
+How are you?
+
+[00:38:01] Art Bell:  
+Well,
 
 [00:38:01] Caller 6 (Joe):  
-Well, Art. Yes. Hi. Hi. Joe out of Arizona.
+Art.
+
+[00:38:02] Art Bell:  
+Yes.
+
+[00:38:03] Caller 6 (Joe):  
+Hi.
+
+[00:38:03] Art Bell:  
+Hi.
+
+[00:38:04] Caller 6 (Joe):  
+Joe out of Arizona.
 
 [00:38:06] Art Bell:  
 Yes, sir.

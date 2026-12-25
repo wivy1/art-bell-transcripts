@@ -389,7 +389,13 @@ All right, take care. There's a lot of things about school that seem like déjà
 West of the Rockies, you're on the air. Hello.
 
 [00:38:04] Caller 7:  
-Hi, Art. Hello. On the topic of the Al Qaeda prisoners.
+Hi, Art.
+
+[00:38:05] Art Bell:  
+Hello.
+
+[00:38:06] Caller 7:  
+On the topic of the Al Qaeda prisoners.
 
 [00:38:08] Art Bell:  
 Yes.

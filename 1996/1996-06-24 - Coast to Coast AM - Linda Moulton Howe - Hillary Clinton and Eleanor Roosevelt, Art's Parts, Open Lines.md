@@ -2219,10 +2219,10 @@ Yes.
 Why is it that when the bad guys are shooting at Superman, he like stands straight up, but when they throw the gun at him, he ducks?
 
 [01:58:28] Art Bell:  
-You know, that's a very good question. Why, indeed? That's right. When they'd shoot at him, Superman would stand there and take the bullet, right? And it would bounce off him. But when they would throw the gun, he would duck. I never thought of that before. Intriguing question. First-time caller line. You're on the air.
+You know, that's a very good question. Why, indeed? That's right. When they'd shoot at him, Superman would stand there and take the bullet, right? And it would bounce off him. But when they would throw the gun, he would duck. I never thought of that before. Intriguing question. First-time caller line. You're on the air. Hi.
 
 [01:58:53] Caller 39:  
-Hi. Hi. Is this Art?
+Hi. Is this Art?
 
 [01:58:54] Art Bell:  
 Yes.

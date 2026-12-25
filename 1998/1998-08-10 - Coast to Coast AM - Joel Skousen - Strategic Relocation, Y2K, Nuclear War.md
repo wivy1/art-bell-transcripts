@@ -818,7 +818,7 @@ You'll be dead.
 You'll be dead. Yeah. Period. All right. West of the Rockies, you're on the air with Joel Skousen. Hi. Hello. Going, going, gone. East of the Rockies, you're on the air with Joel Skousen. Hello. Okay, we've got somebody with a radio. Going, going, gone. Wildcard line, you're on the air with Joel Skousen. Hi.
 
 [01:07:47] Caller 3 (Frank):  
-Hey, our pleasure to talk to you. Frank from Marietta. This whole Y2K thing really intrigues me, and what I'd like to ask the guest is, what's going to happen to our military and our intelligence community during that the first two weeks?
+Hey, Art. Pleasure to talk to you. Frank from Marietta. This whole Y2K thing really intrigues me, and what I'd like to ask the guest is, what's going to happen to our military and our intelligence community during that the first two weeks?
 
 [01:08:02] Art Bell:  
 Oh, all right. Joel,

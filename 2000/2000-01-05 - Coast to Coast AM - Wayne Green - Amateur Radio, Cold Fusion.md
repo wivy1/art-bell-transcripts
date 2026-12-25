@@ -3113,7 +3113,7 @@ All right. Take care, sir. Here, this actually says it pretty well. I'm Art Bell
 Open lines directly ahead. Anything you want to talk about, as I'm famous for saying, is fair game. Well, that was an Orville Redenbacher commercial. You know, it's true, popcorn is really irresistible. I mean, the smell of popping popcorn is probably, it's like coffee. There are certain smells in the world that are absolutely. In fact, we should do a thing on that one night that are irresistible: popcorn, coffee, cigarettes. If you haven't had one in a long time, let's see what else. There are others. There are weird ones. You know what I used to really like? Know what I like the smell of? Vacuum cleaners. Now is that weird or what? My mom used to vacuum. Whenever she'd vacuum, it was this great smell. I don't know what it was. Maybe some sort of. It's not just dust. It's dust being collected by a vacuum cleaner. Now, I don't know why that would be particularly good, but I always enjoyed it, which shows you how weird I am. Vacuum cleaner operation. I don't even want to say it's the dust. It's a. It's some special smell that is produced by a vacuum cleaner vacuuming. I don't know what it is. International line, you're on the air. Hello.
 
 [03:04:22] Caller 25 (Ron):  
-Hey, Arch. We know you're weird, but that's the point. It's Ron from Dafoe, Saskatchewan, calling.
+Hey, Art. We know you're weird, but that's beside the point. It's Ron from Dafoe, Saskatchewan, calling.
 
 [03:04:29] Art Bell:  
 Do you like the smell of vacuum cleaners?
@@ -3149,7 +3149,7 @@ Oh, that sounds interesting. And how would be the reception in the truck?
 Very good.
 
 [03:05:33] Caller 25 (Ron):  
-It would be.
+It would be, eh?
 
 [03:05:34] Art Bell:  
 Yep. Excellent, actually.

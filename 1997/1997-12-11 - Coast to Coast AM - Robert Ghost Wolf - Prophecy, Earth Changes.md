@@ -1316,7 +1316,13 @@ I know. I know. I'm sorry. That's why I'm getting to the point. Okay, Art. All r
 All right, David. Thank you. We'll hold it right there because you're repeating yourself. I get a lot of faxes, and to call me up on the air and ask me without giving me your name or the subject, did you get my letter, Art, or did you get my fax? It's a numbing question. There is no way I can possibly answer that question without understanding some of the nature of the material, or in some way. I mean, you just didn't give me enough. I'm sorry. East of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
 
 [02:23:32] Caller 7:  
-Hi, Art. Hi. I just have one question for your guest. Where does he? What does he use to base his information on? What? Where does he get his information?
+Hi, Art.
+
+[02:23:33] Art Bell:  
+Hi.
+
+[02:23:33] Caller 7:  
+I just have one question for your guest. Where does he? What does he use to base his information on? What? Where does he get his information?
 
 [02:23:43] Art Bell:  
 All right, that's a fair question.

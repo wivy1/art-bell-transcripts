@@ -166,11 +166,17 @@ That was live.
 [00:26:44] Caller 1:  
 And I was trying to get a hold of you then to tell you about my ghost because this has not yet happened. But it's just something that you know I've been hearing things and I like I'll be looking into the screen of my my computer or my machine,
 
-[00:26:55] Unknown Speaker 1:  
+[00:26:55] Art Bell:  
 Right?
 
 [00:26:56] Caller 1:  
-And I'll see stuff in the in the screen that's not really there. Really, and it reminds me so much of like something out of a Stephen King movie. I just don't want to be the victim, you know, and then and I put in my notice today. And things.
+And I'll see stuff in the in the screen that's not really there.
+
+[00:27:00] Art Bell:  
+Really?
+
+[00:27:00] Caller 1:  
+And it reminds me so much of like something out of a Stephen King movie. I just don't want to be the victim, you know, and then and I put in my notice today. And things.
 
 [00:27:10] Art Bell:  
 So in other words, you're out of there. You're quitting. I I don't blame you for a minute. What What have you seen, you know, on a computer screen that that shouldn't be there?
@@ -224,10 +230,16 @@ And that, ironically, that's what I run is all mills. Just kidding. There's only
 But don't you know this is how all every horror story you've ever heard how it begins?
 
 [00:29:08] Caller 1:  
-Right. That's see. That's the freaky part. And I just attributed the the sounds and stuff to you know my mind playing tricks on me. I really, I tried to find some sort of a common sense reason for this happening.
+Right. That's see. That's the freaky part. And I just attributed the the sounds and stuff to you know my mind playing tricks on me.
 
-[00:29:20] Unknown Speaker 2:  
-Huh.
+[00:29:17] Art Bell:  
+Uh-huh.
+
+[00:29:17] Caller 1:  
+I really, I tried to find some sort of a common sense reason for this happening.
+
+[00:29:20] Art Bell:  
+Uh-huh.
 
 [00:29:21] Caller 1:  
 But tonight, you know, I couldn't, I couldn't say. Well, it was a muscle spasm, or I got in the upper back. I got hit so hard, it actually made me stumble while I was walking, and I turned immediately around.
@@ -1791,19 +1803,13 @@ So you're saying then that an out-of-body experience is like an acid trip, set a
 All of a sudden you're. It's like having magical powers almost. You're having it.
 
 [01:52:54] Art Bell:  
-Really, it's like having a bad acid trip, Right?
+Really, it's like having a bad acid trip, right? Right?
 
 [01:52:57] Albert Taylor:  
-Right.
-
-[01:52:57] Unknown Speaker 3:  
-It's
-
-[01:52:58] Albert Taylor:  
-Not. It can be very, very frightening. Well,
+It's not. It can be very, very frightening.
 
 [01:53:01] Art Bell:  
-People who have taken LSD in in negative circumstances have extremely negative experiences.
+Well, people who have taken LSD in in negative circumstances have extremely negative experiences.
 
 [01:53:07] Albert Taylor:  
 Yeah, you can because you're open to extreme emotional levels, be it fear or love, and and when you get into a fear mode, which most of us set off with that foot first, unfortunately, that that sets the tone for the experience, and and when that happens, all of a sudden your imagination, because that's something that you really have to control in the out of body experience, because you can really have a negative experience if your if your imagination runs amok.
@@ -1826,7 +1832,7 @@ So then you are backing off a little.
 [01:54:28] Albert Taylor:  
 But I no, but I can't say this that there are a lot of experiences that you can misinterpret, especially if you've only done it once or been there once, that you would definitely think were negative and real, but it doesn't mean that it's real. It's taken me, and this is why I say this, because here it is, all these years later, that I haven't had any more negative experiences once I understood how to control it. So if there was something negative to experience, I still should be having them, but that doesn't happen anymore. And I and I talk to a lot of people who have had out of body experiences. Bill Buhlman is one of my my dear friends,
 
-[01:55:04] Unknown Speaker 1:  
+[01:55:04] Art Bell:  
 Right?
 
 [01:55:04] Albert Taylor:  
@@ -2331,16 +2337,13 @@ Sure, definitely. They can write me, and I answer all my email. You can either g
 S O L Soul Traveler
 
 [02:33:17] Albert Taylor:  
-At
+Mm-hmm.
 
 [02:33:18] Art Bell:  
-`aol.com`.
+At `aol.com`.
 
-[02:33:18] Unknown Speaker 4:  
-That's it.
-
-[02:33:20] Albert Taylor:  
-That's it, and I answer all my email. I just have to be patient because I, your show, you have so many wonderful listeners out there that they really rally when when you support someone. So it just takes me a while to get to them.
+[02:33:18] Albert Taylor:  
+That's it. That's it, and I answer all my email. I just have to be patient because I, your show, you have so many wonderful listeners out there that they really rally when when you support someone. So it just takes me a while to get to them.
 
 [02:33:34] Art Bell:  
 But you will.
@@ -2576,20 +2579,23 @@ I'm in Boston.
 [02:41:52] Art Bell:  
 Okay.
 
-[02:41:53] Caller 9:  
-Hello. Excuse me.
+[02:41:53] Albert Taylor:  
+Hello.
+
+[02:41:54] Caller 9:  
+Excuse me.
 
 [02:41:55] Albert Taylor:  
 I said hello.
 
 [02:41:55] Caller 9:  
-Oh, hi.
+Oh, hi. How are you, Mr. Taylor?
 
-[02:41:56] Unknown Speaker 5:  
-How are you, ma'am?
+[02:41:56] Albert Taylor:  
+Pretty good.
 
-[02:41:56] Caller 9:  
-Pretty good. It's been an interesting show as usual, Art.
+[02:41:57] Caller 9:  
+It's been an interesting show as usual, Art.
 
 You guys have been touching on a lot of stuff that directly impacts my ever-changing worldview. Well, actually, in fact, the truth behind the entire paranormal field and the, you know, the truth behind the ET UFO phenomenon is also crucial to my worldview. But astral projection and the things that you're talking about tonight are kind of interesting to me because I've had several people close to me tell me about some things that I'm fairly skeptical of, and in particular, I've also talked to some remote viewers who ultimately didn't convince me. But you know, they said some really interesting things, but I still remain skeptical of the whole thing. but instead of getting to all that, and instead of like debating a lot of, I'm next. I come from a an ex-Protestant background, so I really I enjoyed your your joke art about how do you know you don't you're not being bamboozled by by an entity. But instead of getting into oh,
 
@@ -2644,7 +2650,7 @@ You know how this energizes me.
 [02:46:56] Art Bell:  
 I do actually. All right, the book, folks. `Amazon.com` is where you can get what 30% discount. It's called Soul Traveler. You can go look it up. It's linked on my website right now, or you can email Dr. Albert Taylor at Soul Traveler. That's S O L S O L, traveler, common spelling at aol dot com, soul traveler at aol dot com, or by all means, trust me when I tell you, get this book, and you will be able to do this. Now, you may want to decide whether you want to do it beforehand. That's a decision that's all yours. But I'm telling you, it can be done, and I'm telling you, this book will teach you how to do it. It's up to you.
 
-[02:48:28] Unknown Speaker 6:  
+[02:48:28] Unknown Speaker 1:  
 We'll be right back.
 
 [02:49:55] Art Bell:  
@@ -2674,7 +2680,7 @@ Oh shoot. And one night, I was sitting with my sister, and we went to bed. We we
 [02:53:30] Albert Taylor:  
 There you go. That's awesome. Yeah, that was a great experience. The body has this automatic recall thing, so no matter how much you want to fight it, someone. I'm in the Grassy Knoll, Art. I was telling you, someone asked me how what's the longest that I've ever stayed out of body.
 
-[02:53:45] Unknown Speaker 1:  
+[02:53:45] Art Bell:  
 Right.
 
 [02:53:45] Albert Taylor:  
@@ -3038,15 +3044,15 @@ And and he your caller just made a statement. They're always there. I've only se
 But that might be like being a little bit pregnant.
 
 [03:15:48] Albert Taylor:  
-I don't know. I know that. In other words,
+I don't know. I know that.
 
 [03:15:50] Art Bell:  
-If you've seen
+In other words, if you've seen them once
 
 [03:15:50] Albert Taylor:  
-Them once, remember when I said I I had those fearful experiences in the beginning, and then I after a while, after I understood what was happening, I didn't.
+Let me say this. Remember when I said I I had those fearful experiences in the beginning, and then I after a while, after I understood what was happening, I didn't.
 
-[03:15:58] Unknown Speaker 7:  
+[03:15:58] Art Bell:  
 Right.
 
 [03:15:58] Albert Taylor:  
@@ -3186,11 +3192,8 @@ You would be snapped back right away.
 [03:23:02] Albert Taylor:  
 Right, it would be like crashing in from the ceiling. But you know, there's, I'm gonna, I can say this clearly, and and it's.
 
-[03:23:09] Unknown Speaker 8:  
-Well,
-
 [03:23:09] Art Bell:  
-You know, Albert, this is the part where I say, yeah, but, a lot of people, you know, that you frequently hear the the phrase, he died peacefully in his sleep, right? Huh. Well, how do you know he died peacefully in his sleep? He was alone. Maybe he woke up and went, Oh my God! Raising terrible pain, but you never know it, and they report later he died peacefully in his sleep. What do they know? Okay, so if you're out of your body and you start having an immediate, you know, terminal condition, then then what favor is done by snapping back into that?
+Well, you know, Albert, this is the part where I say, yeah, but, a lot of people, you know, that you frequently hear the the phrase, he died peacefully in his sleep, right? Huh. Well, how do you know he died peacefully in his sleep? He was alone. Maybe he woke up and went, Oh my God! Raising terrible pain, but you never know it, and they report later he died peacefully in his sleep. What do they know? Okay, so if you're out of your body and you start having an immediate, you know, terminal condition, then then what favor is done by snapping back into that?
 
 [03:23:47] Albert Taylor:  
 I can really answer that question, Art.
@@ -3306,11 +3309,14 @@ Hello.
 [03:27:56] Caller 19:  
 My name? Well, I'm not going to say my name.
 
-[03:27:58] Unknown Speaker 9:  
-Okay.
+[03:27:58] Art Bell:  
+Okay. So you're a
 
-[03:27:59] Art Bell:  
-So you're a secret name at a secret location.
+[03:28:00] Caller 19:  
+Anonymous.
+
+[03:28:00] Art Bell:  
+Secret name at a secret location.
 
 [03:28:02] Caller 19:  
 Yes.

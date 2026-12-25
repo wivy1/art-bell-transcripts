@@ -3722,7 +3722,13 @@ Okay. Thank you.
 All right. Thank you. On my utility line, you're on the air. Good morning.
 
 [02:59:23] Caller 28:  
-Hello, Art. Hello. Cut my radio off. I wanted to talk to you about that infrared technology that Lieutenant Philip J. Corso was talking about.
+Hello, Art.
+
+[02:59:25] Art Bell:  
+Hello.
+
+[02:59:25] Caller 28:  
+Cut my radio off. I wanted to talk to you about that infrared technology that Lieutenant Philip J. Corso was talking about.
 
 [02:59:34] Art Bell:  
 No, this is listen. Unless you're a man in black, a time traveler, or own a time machine,

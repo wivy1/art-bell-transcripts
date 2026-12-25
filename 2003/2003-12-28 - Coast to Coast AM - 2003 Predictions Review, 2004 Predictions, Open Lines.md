@@ -3364,10 +3364,22 @@ He's not had any sharp blows to the head lately, or anything like that.
 Just a few I've given him.
 
 [02:43:47] Art Bell:  
-All right. Thanks for calling. Yeah. Take care. Well, that was nice of her to stay up and carry that prediction. I mean, it's going on four o'clock there. East of the Rockies, you're on the air. Hello.
+All right. Thanks for calling.
+
+[02:43:48] Caller 45:  
+Uh-huh.
+
+[02:43:49] Art Bell:  
+Yeah. Take care. Well, that was nice of her to stay up and carry that prediction. I mean, it's going on four o'clock there. East of the Rockies, you're on the air. Hello.
 
 [02:44:01] Caller 46 (Jacob):  
-Hi, Art. Hi. It's great to be talking to you finally.
+Hi, Art.
+
+[02:44:02] Art Bell:  
+Hi.
+
+[02:44:02] Caller 46 (Jacob):  
+It's great to be talking to you finally.
 
 [02:44:04] Art Bell:  
 Thank you. Where are you?

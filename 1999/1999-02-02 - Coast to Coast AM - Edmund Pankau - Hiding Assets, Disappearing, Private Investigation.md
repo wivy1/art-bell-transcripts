@@ -2618,10 +2618,10 @@ Yeah, I guess that would be.
 The Attorney General of Belize is a good friend of mine, and I promise you, he will welcome you with open arms.
 
 [02:19:52] Art Bell:  
-Wildcard line, you're on the air with Ed Pankau.
+Wildcard line, you're on the air with Ed Pankau. Hello.
 
 [02:19:58] Caller 20 (David):  
-Hello. Artis.
+Art, is...
 
 [02:19:59] Art Bell:  
 Yes.

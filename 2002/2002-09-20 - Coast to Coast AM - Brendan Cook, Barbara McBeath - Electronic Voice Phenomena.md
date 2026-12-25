@@ -287,7 +287,13 @@ Yeah, that's right. All right, thank you. I think the mirror is just an adjunct.
 East of the Rockies, you're on the air. Hello.
 
 [00:30:13] Caller 6 (Glenn):  
-Hi, Art. Hello. Hi, this is Glenn down in South Texas.
+Hi, Art.
+
+[00:30:14] Art Bell:  
+Hello.
+
+[00:30:15] Caller 6 (Glenn):  
+Hi, this is Glenn down in South Texas.
 
 [00:30:17] Art Bell:  
 Yes, Glenn.

@@ -2917,7 +2917,13 @@ Raven, I would, I man, I'll tell you, I'd trash that plant. Raven, that's a hell
 I'm going to say truth.
 
 [02:03:08] Art Bell:  
-Truth. You believe that, huh? Yep. Well, he he sounded pretty shook, didn't he?
+Truth. You believe that, huh?
+
+[02:03:10] Caller 79:  
+Yep.
+
+[02:03:10] Art Bell:  
+Well, he he sounded pretty shook, didn't he?
 
 [02:03:13] Caller 79:  
 Yep.

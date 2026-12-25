@@ -3729,7 +3729,19 @@ You're welcome, Art.
 Take care. All right, there at the center of the present controversy, Wilmington. We'll be into that next week. Believe me. A 1950s vintage car falling from the sky. Anybody have any thoughts on that one? So there apparently is something to it. East of the Rockies, you're on the air. Hi.
 
 [02:34:20] Caller 57:  
-Hello, Art Bell. Hi. Okay, let me grab my notes here. All right. First of all, I would like to say tonight, with Ron Goldman's dad, I would like to say to him, congratulations. I enjoyed his views of the whole trial throughout, ever since it started, and wish him luck for the future. And definitely hope everything goes good with that. And second, on January 23rd, there was supposed to be a special event happen. I think you had a couple psychics on like six months ago that predicted a major event to happen then, and I know that there was an earthquake down in Argentina like a 6.4.
+Hello, Art Bell.
+
+[02:34:21] Art Bell:  
+Hi.
+
+[02:34:22] Caller 57:  
+Okay, let me grab my notes here.
+
+[02:34:24] Art Bell:  
+All right.
+
+[02:34:25] Caller 57:  
+First of all, I would like to say tonight, with Ron Goldman's dad, I would like to say to him, congratulations. I enjoyed his views of the whole trial throughout, ever since it started, and wish him luck for the future. And definitely hope everything goes good with that. And second, on January 23rd, there was supposed to be a special event happen. I think you had a couple psychics on like six months ago that predicted a major event to happen then, and I know that there was an earthquake down in Argentina like a 6.4.
 
 [02:35:03] Art Bell:  
 That's true.

@@ -340,7 +340,10 @@ I'm in St. Louis, Missouri. My name is Justin.
 Okay.
 
 [00:16:26] Caller 1 (Justin):  
-Well, first of all, I want to apologize for the oh wow, I had the opportunity to talk to you on the off air, actually. This is the second time I've called you. Unfortunately, Chuck's not here. I can't talk to him now. But Whitley, I have a question. Sure.
+Well, first of all, I want to apologize for the oh wow, I had the opportunity to talk to you on the off air, actually. This is the second time I've called you. Unfortunately, Chuck's not here. I can't talk to him now. But Whitley, I have a question.
+
+[00:16:46] Whitley Strieber:  
+Sure.
 
 [00:16:46] Caller 1 (Justin):  
 Now there are a lot of people out there who say, "Who knows what the hell this thing is?" But do you have anything? What do you think this thing is?

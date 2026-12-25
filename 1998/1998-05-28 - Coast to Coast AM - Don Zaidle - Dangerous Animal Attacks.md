@@ -2345,7 +2345,19 @@ Right.
 748-2048. Preferably call 9 to 5. For non-autographed versions, you can call 1-800.
 
 [02:37:12] Art Bell:  
-Right. 451. Right. 47. 88. Got it. What a pleasure, Don. We'll have you back.
+Right.
+
+[02:37:13] Don Zaidle:  
+451.
+
+[02:37:14] Art Bell:  
+Right.
+
+[02:37:15] Don Zaidle:  
+4788.
+
+[02:37:17] Art Bell:  
+Got it. What a pleasure, Don. We'll have you back.
 
 [02:37:20] Don Zaidle:  
 All right. Thank you so much.

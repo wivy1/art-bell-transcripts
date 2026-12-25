@@ -584,7 +584,13 @@ Well, start nagging her.
 All right. All right. Thank you, dear. There's a half hour change in Newfoundland. They're on the half hour mark. I used to laugh about that. People would call and tell me they were in a place where it wasn't eleven o'clock. It was eleven thirty. It'd be eleven o'clock here, and they'd say it's eleven thirty. Can't be. Or two thirty, or any half hour mark. Can't be. But it is true there are such time zones west of the Rockies. You're on the air.
 
 [00:39:54] Caller 12 (John):  
-Hey Art. Hey. This is John from Sacramento listening to you on KSTE 650 AM. Dreamland's great. Your book is great.
+Hey Art.
+
+[00:39:55] Art Bell:  
+Hey.
+
+[00:39:55] Caller 12 (John):  
+This is John from Sacramento listening to you on KSTE 650 AM. Dreamland's great. Your book is great.
 
 [00:40:02] Art Bell:  
 That's the way. That's the way to do a promo.
@@ -614,7 +620,13 @@ Oh, I agree with that. I was just wondering if the number of sightings and a sen
 Yes.
 
 [00:41:12] Caller 12 (John):  
-What was? Can you refresh me and your listeners on that? I can. That blew me away.
+What was? Can you refresh me and your listeners on that?
+
+[00:41:15] Art Bell:  
+I can.
+
+[00:41:16] Caller 12 (John):  
+That blew me away.
 
 [00:41:17] Art Bell:  
 All right, I can. Yes, there was a GOES-9 satellite photograph of something that was apparently twenty five miles in size. It was noted not only on the standard camera shot, but on the infrared portion of the GOES-9 satellite photography as well. And now there was a great disagreement about whether it was some sort of error, some sort of bit error in the GOES-9 transmission. The argument against that, of course, is that both cameras saw exactly the same thing, and it showed an object to be 25 miles in size. I had the photograph, and I had it up on the website. And personally, I do think it was an artifact, but that's just me. West of the Rockies, you're on the air.

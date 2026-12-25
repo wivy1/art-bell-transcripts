@@ -2246,7 +2246,7 @@ Yes.
 [02:30:28] Brendan Cook:  
 And pretty much left the building at this point, and you know, you go back on audio a day later and look at the spectrograph, you know, to see.
 
-[02:30:41] Unknown Speaker 15:  
+[02:30:41] Art Bell:  
 Sure.
 
 [02:30:41] Brendan Cook:  
@@ -2928,7 +2928,7 @@ We'd actually encourage it. Yeah,
 [03:15:01] Brendan Cook:  
 It's. I mean, we got to a point where there was one location that we had done originally. The owner had said, "Okay, you know what? Talk about it. Go ahead, promote it. Whatever it is."
 
-[03:15:14] Unknown Speaker 6:  
+[03:15:14] Art Bell:  
 Right.
 
 [03:15:14] Brendan Cook:  

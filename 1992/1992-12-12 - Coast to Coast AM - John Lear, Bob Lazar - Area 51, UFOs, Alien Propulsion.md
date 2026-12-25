@@ -320,7 +320,7 @@ Well, for instance, you know, you talked about the October surprise and you made
 [00:42:14] Art Bell:  
 John, hold on. We'll come right back to this. Hold on. I want to talk about that. Stay right there.
 
-[00:42:19] Unknown Speaker 3:  
+[00:42:19] Unknown Speaker 3 (recording):  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:42:47] Art Bell:  
@@ -558,7 +558,7 @@ Well, they might be getting ready just to clean out the petri dish themselves an
 [00:59:21] Art Bell:  
 And just why? That's a good place to hold it, John. We're at a break. Stand by. I'm going to think that one over. Good morning, everybody. You're listening to the CBC and BRN radio networks. I'm Art Bell with John Lear.
 
-[00:59:43] Unknown Speaker 3:  
+[00:59:43] Unknown Speaker 3 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:59:49] Art Bell:  

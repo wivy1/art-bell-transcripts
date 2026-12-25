@@ -1429,7 +1429,13 @@ You bet. Oh yeah, we're going to get hit again. It's just a question of when and
 All right, let's keep mining the public field. First time caller line, you're on the air with John Cogan. Hello.
 
 [02:04:41] Caller 11 (Tom):  
-Hi, Art. Hi. Hi, this is Tom. I'm calling from Benavides, Texas.
+Hi, Art.
+
+[02:04:41] Art Bell:  
+Hi.
+
+[02:04:42] Caller 11 (Tom):  
+Hi, this is Tom. I'm calling from Benavides, Texas.
 
 [02:04:46] Art Bell:  
 Yes, sir.

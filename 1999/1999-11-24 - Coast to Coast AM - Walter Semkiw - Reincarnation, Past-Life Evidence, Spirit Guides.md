@@ -1579,10 +1579,10 @@ This is the office number, I hope.
 Yeah.
 
 [02:18:04] Art Bell:  
-Okay. Eight
+Okay.
 
 [02:18:04] Walter Semkiw:  
-Zero four nine two four two two eight one.
+804-924-2281.
 
 [02:18:09] Art Bell:  
 I have interviewed Dr. Stevenson.
