@@ -179,7 +179,7 @@ Included a chapter which really didn't belong in the astrology book, which has i
 All right. Well, I take it your view of the age of Egypt is very different than that of the traditional geologists or Egyptologists. Is that correct?
 
 [00:23:13] John Anthony West:  
-Well, yes and no. Dynastic Egypt, the Egypt that everyone knows about, of the temples and the tombs and so on. No, that that basically arises around 3000 BC when the Egyptologists and the archaeologists say it arose. However, the Sphinx and it's complicated. But the present pyramids actually almost certainly date from when they're supposed to date, about 2500 BC.
+Well, yes and no. Dynastic Egypt, the Egypt that everyone knows about, of the temples and the tombs and so on. No, that basically arises around 3000 BC when the Egyptologists and the archaeologists say it arose. However, the Sphinx and it's complicated. But the present pyramids actually almost certainly date from when they're supposed to date, about 2500 BC.
 
 [00:23:41] Art Bell:  
 Okay.
@@ -203,7 +203,7 @@ Hello.
 Hi, John. Give us a little primer. Those of us who don't know a lot about it, what is the Sphinx?
 
 [00:25:08] John Anthony West:  
-Ah, what is the Sphinx? It's a gigantic statue, two hundred and forty feet long. I think it's the largest statue on Earth, sixty-six feet high, carved out of solid bedrock out of the limestone. It's the body of a lion and the head of a human being, usually assumed to be male, but maybe not. Could well could could be female, and there it is, you know, Titanic statue. Hard to imagine anybody doesn't actually know, hasn't seen pictures of the Sphinx, what it signifies, what it's meant to represent. Big arguments about the ancient Egyptians themselves never.
+Ah, what is the Sphinx? It's a gigantic statue, two hundred and forty feet long. I think it's the largest statue on Earth, sixty-six feet high, carved out of solid bedrock out of the limestone. It's the body of a lion and the head of a human being, usually assumed to be male, but maybe not. Could well could be female, and there it is, you know, Titanic statue. Hard to imagine anybody doesn't actually know, hasn't seen pictures of the Sphinx, what it signifies, what it's meant to represent. Big arguments about the ancient Egyptians themselves never.
 
 [00:25:48] Art Bell:  
 What do you lean toward?
@@ -217,7 +217,7 @@ But even without the even without the astronomical astrological interpretation, 
 The great cat is always a solar symbol, and seems to represent the manifest power of the sun. And the human head would seem to be the ability of the physical to become spiritual. In other words, to unite again with the celestial or divine source. And so, there seems symbolically the Sphinx could be that there was a kind of a metaphysical teaching in and of itself.
 
 [00:27:35] Art Bell:  
-All right. Well, there there is where I want to interrupt you for a second.
+All right. Well, there is where I want to interrupt you for a second.
 
 [00:27:39] John Anthony West:  
 Oh, definitely.
@@ -226,7 +226,7 @@ Oh, definitely.
 As we have evidence of the Egyptians remaining today, is there anything to indicate that the Egyptians recorded anything from any previous civilizations as we are now digging into and trying to record what we can find out about the Egyptians?
 
 [00:27:57] John Anthony West:  
-Well, depending on how you look at things, you see the Egyptians themselves never recorded history. I mean, it's a very peculiar thing that we know as much as we do about Egypt from all of those temples and tombs and so on, and yet there there's virtually not a shred of history.
+Well, depending on how you look at things, you see the Egyptians themselves never recorded history. I mean, it's a very peculiar thing that we know as much as we do about Egypt from all of those temples and tombs and so on, and yet there's virtually not a shred of history.
 
 Mostly, the Egyptians are concerned with what my friend Graham Hancock in Fingerprints of the Gods calls the science of immortality. I mean, the Egyptians weren't really interested in facts the way that we are. The Egyptians were interested, basically, in the meaning of our human existence, which is from their point of view, the return to the source, and so what what Graham calls the science of immortality, is what all of those temples and all of those tombs are dedicated to. So, by inference, there are there are there are you know kind of hints and mentions of earlier times that that kind of surface through the text if you read them carefully.
 
@@ -234,7 +234,7 @@ Mostly, the Egyptians are concerned with what my friend Graham Hancock in Finger
 Okay, well, here is what I was leading to. As we record today on computers, today on paper, and the Egyptians recorded on stone or into stone and on tablets, is there the possibility that a previous civilization of some sort did not record as we understand recording, but was more of a metaphysical kind of civilization that may have communicated directly without words as we know them?
 
 [00:29:32] John Anthony West:  
-Well, that's that's also possible, but I think more likely is that they didn't give a damn about what we call facts. I mean, that it doesn't really matter. You know, who cares about history? What matters is what you do with your own life this moment on a day-to-day basis. And I'm inclined to think that that was more their focus, although they did write into things.
+Well, that's also possible, but I think more likely is that they didn't give a damn about what we call facts. I mean, that it doesn't really matter. You know, who cares about history? What matters is what you do with your own life this moment on a day-to-day basis. And I'm inclined to think that that was more their focus, although they did write into things.
 
 And this is this newest work just in the last five years. Robert Bauval and other people are doing this work. They wrote it in myth and in symbol and in astronomy. Basically, I mean things are astronomically aligned, and one of the ways in which we're able now not just our work is geological, but Bauval's work, which is astronomical, showing that that temples and pyramids and so on were were aligned very very precisely to certain stars and star systems and constellations at certain periods of time, and there's still more work coming out. I mean it's all breaking now. It's funny we were talking earlier how how things are suddenly happening in such a such a barrage that you can't keep up with them. Whereas 20 years ago it'd be a bit here and a bit there, and you always wondered what was found and what wasn't. All of a sudden, there's a ton of information coming through, and now, with the astronomy, it's getting clear that if you read the old texts correctly, what looked like funny stories and myths being told, if you read it correctly, you see that very often is quite precise scientific information, often astronomical information.
 
@@ -261,7 +261,7 @@ Oh, yeah, I can shine a lot of light on that. It's not a tomb, actually. It's a 
 Now our next big move is, I mean, this is part of our video. The whole world wants to know what's in that chamber, including us. But so far we haven't been able to get permission to go look into it. And I mean, really, we wouldn't do that. I mean, we're not archaeologists; we're geologists, renegades basically. But you know, we a team of archaeologists, either theirs or ours, could look into that. And prior to looking, all you have to do is drill a hole through the through the bedrock and stick in a fiber optic camera and see if there's something there.
 
 [00:33:39] Art Bell:  
-Is somebody is somebody going to get an opportunity? Do you think?
+Is somebody going to get an opportunity? Do you think?
 
 [00:33:43] John Anthony West:  
 Well, we hope so. You can imagine that, I mean, we're basically we're upsetting the whole apple cart of ancient history, and so the people who make a living selling apples aren't too happy to have us around.
@@ -270,7 +270,7 @@ Well, we hope so. You can imagine that, I mean, we're basically we're upsetting 
 Of course.
 
 [00:33:54] John Anthony West:  
-On the other hand, you know it's solid stuff. We're we're dealing with highly credentialed geophysicists and geologists, and it's all done according to standard operating procedure. And of course, it's very public now. Millions of people have seen this, and everybody wants to know what's in that chamber. So we're I'm kind of hoping that we can get, if not necessarily some allies over there, at least people who recognize that we really are doing things according to standard operating procedure. And there's some if there's something in there we'd like to know, and it's of interest not just to us but to them as well and to the whole world, and so we'll see.
+On the other hand, you know it's solid stuff. We're dealing with highly credentialed geophysicists and geologists, and it's all done according to standard operating procedure. And of course, it's very public now. Millions of people have seen this, and everybody wants to know what's in that chamber. So we're I'm kind of hoping that we can get, if not necessarily some allies over there, at least people who recognize that we really are doing things according to standard operating procedure. And there's some if there's something in there we'd like to know, and it's of interest not just to us but to them as well and to the whole world, and so we'll see.
 
 But in fact, with or without the Library of Atlantis in that chamber, we're we're in fact quite certain that if we can get back there with our seismographs and all of our equipment, and there's a whole bunch of there now dating techniques where you can use the isotopic dating, you can date stone in a somewhat analogous way to the way you date organic material with carbon dating. Whether or not that technique is good enough to give you thousands of years rather than geological billions of years, that we don't know yet either. But the point is that there's a lot. on just even even just a couple of months over there wouldn't even be very expensive to mount such an expedition. We're sure we'd come up with a lot of very very interesting information. And as I said, the chamber is there exactly where Cayce said it was. And curiously enough, some of those nasty reviews that came up following our show said that West is completely discredited because he mentions Edgar Cayce. The fact that Cayce in fact predicted the chamber right where there is a chamber. I mean, our you know Cayce was giving this information. I mean, then called what mediumship, but now called transchanneling.
 
@@ -337,7 +337,7 @@ Well, no. This is - yes and no. I mean, obviously, this is a major tomb of the s
 Right.
 
 [00:41:10] John Anthony West:  
-What they find in there, in other words, if everything's been rifled, then no. It's I mean interesting historically. Here you have a great tomb that you know with inscriptions on the wall. Presumably, it's not going to teach them anything new. If they come in, if they come, if they find any any bit or piece of it that's unplundered, well then they might come up with all kinds of marvelous. Who knows? Gold, jewelry, and things of that sort. You know, similar to perhaps Tutankhamun's tomb. They don't seem to think that there's much chance of that. 
+What they find in there, in other words, if everything's been rifled, then no. It's I mean interesting historically. Here you have a great tomb that you know with inscriptions on the wall. Presumably, it's not going to teach them anything new. If they come in, if they come, if they find any bit or piece of it that's unplundered, well then they might come up with all kinds of marvelous. Who knows? Gold, jewelry, and things of that sort. You know, similar to perhaps Tutankhamun's tomb. They don't seem to think that there's much chance of that. 
 
 From what I understand, from my point of view, even if they found that, well that's more of the same, and it's very interesting historically. Doesn't teach us anything new. To me, the interesting thing would be a text on astronomy or a text on mathematics or something like that. Well, who knows? I mean, you know, things are coming up all the time. So it's certainly a you know a major discovery and something of intense interest. But it I'd be surprised if it took our knowledge of Egypt any deeper or further. And that aspect of things, particularly the depth rather than the extent, that interests me.
 
@@ -358,7 +358,7 @@ Sure.
 The question is the following: Is man evolving or devolving?
 
 [00:44:37] John Anthony West:  
-Good question. I cannot say that I can answer it with assurance. All I can do is give you my opinion. In one sense, I would say evolving in the sense that that the processes of life are organic and universal. In other words, everything is born, goes through. you know, becomes an infant and then a toddler and then a child and then an adolescent and then maturity and then senescence and death and renewal and so on. So I would think that what applies to the individual applies to the race and applies to the planet, the galaxy, and so on.
+Good question. I cannot say that I can answer it with assurance. All I can do is give you my opinion. In one sense, I would say evolving in the sense that the processes of life are organic and universal. In other words, everything is born, goes through. you know, becomes an infant and then a toddler and then a child and then an adolescent and then maturity and then senescence and death and renewal and so on. So I would think that what applies to the individual applies to the race and applies to the planet, the galaxy, and so on.
 
 Now, is a healthy six year old who becomes a drugged out adolescent evolving or devolving or simply not taking advantage of opportunities that are that are presented? I think with us, I mean, we're in a we're in a big we're in a we're in a big fix, you know. And when you look at ancient civilizations, the further back you go, I mean, this is these people didn't think the way we do. I mean, they didn't have our kind of terrible problems. They lived in a different level of serenity and accomplishment than ourselves. I mean, we're very very clever, but incredibly destructive, and obviously in a state of tremendous chaos. And it would, I would, my guess would be that we're kind of we're kind of juvenile delinquents. So in one sense, we have capacities that maybe the ancients didn't have, but we've botched those capacities and are now in a terrible pickle.
 
@@ -381,7 +381,7 @@ And then what are you going to do about that? I mean that went down almost certa
 However, from a totally other point of view, there's some very interesting work being done now by some very brainy guys at Princeton and other other other universities. The next is an organization called the SSE, Society for Scientific Exploration, and Schoch, my geologist, and myself gave a lecture there. One of the presentations at a recent meeting, but these people are interested in they they're looking into and using very hard nosed scientific methods things like psychokinesis and telepathy and so on and they're finding out using very delicate instrumentation that it is in fact possible and provable that that you can influence effectively the throw of the dice by will and by by thinking. Now, by extension, I mean this is a very delicate scientific experiment. You know, that shows itself up in very minute statistics, but the implications are enormous. In other words, how we think and how we feel and how we behave.
 
 [00:50:56] Art Bell:  
-Would it be your view that these these talents, psychic talents, are long forgotten or now developing?
+Would it be your view that these talents, psychic talents, are long forgotten or now developing?
 
 [00:51:07] John Anthony West:  
 Maybe both. Certainly we don't, as a general rule, have them. But there's there's lots of anthropological work about the you know the older and more so-called to use the word in quotes, I wouldn't use it that way, 'primitive' - the civilizations and the societies and the tribes the aborigines and the bushmen of Africa and so on they seem to have these capacities still and I mean to them it's nothing very special they just have them we've lost them maybe we're in the process of regaining reconnecting yeah well it looks that way in other words a lot of this stuff hard to judge I mean now everybody you know, everyone you know, your local friendly neighborhood channeler is summoning up beings and the Pleiades and stuff like that. Now I'm. I mean, I don't know how to take that with a grain of salt, or how you know. I just don't know. It's not.
@@ -458,7 +458,7 @@ Wait a minute, wait. The first or the second Caesar?
 Yeah.
 
 [00:55:07] John Anthony West:  
-Now went up into the heavens in a spaceship? Yeah. No, wait, hold on. One, if it's the first or the second Caesar, we're talking about Egypt. I mean, there's almost no Egypt left because because under under the Romans, there's no independent Egypt that the civilization of Egypt was still going on.
+Now went up into the heavens in a spaceship? Yeah. No, wait, hold on. One, if it's the first or the second Caesar, we're talking about Egypt. I mean, there's almost no Egypt left because under the Romans, there's no independent Egypt that the civilization of Egypt was still going on.
 
 [00:55:27] Caller 2:  
 No, maybe it was the pharaoh then.
@@ -489,13 +489,13 @@ Now to John Anthony West. Here is a fax, John. 'Art. Some studiers of Egypt clai
 Okay. Yes. Very familiar with the prophecies. I must say it's the sort of thing that's kind of hard to disprove because you can jiggle around the numbers and come up with all sorts of things. My gut sense of the whole business is that I cannot for the life of me imagine why the ancient Egyptians should be interested in foretelling World War One or World War Two or who wins the Super Bowl.
 
 [00:59:34] John Anthony West:  
-You know what about the Buddhists and India and China and all the rest of it? It simply doesn't seem you know what about Egyptian history? They don't seem to have the birth of Muhammad in there or the you know or the or the British conquest of Egypt. It just it seems to me a very Eurocentric way of looking at the pyramid to do something that I don't think the pyramid was designed to do, but as I said, I'm willing enough to be proved wrong. But by jiggling around with those passages, it really is one of those instances where where you can make the numbers do anything you want, and at the same time, the numbers are very significant in the pyramid.
+You know what about the Buddhists and India and China and all the rest of it? It simply doesn't seem you know what about Egyptian history? They don't seem to have the birth of Muhammad in there or the you know or the or the British conquest of Egypt. It just it seems to me a very Eurocentric way of looking at the pyramid to do something that I don't think the pyramid was designed to do, but as I said, I'm willing enough to be proved wrong. But by jiggling around with those passages, it really is one of those instances where you can make the numbers do anything you want, and at the same time, the numbers are very significant in the pyramid.
 
 [01:00:15] Art Bell:  
 Yes, well, that's what I was going to ask, John. What very simply, what were the pyramids designed to do?
 
 [01:00:21] John Anthony West:  
-Ah, well, again, since they never told us, we have to deduce it. Now, my sense of it is that that these really are gigantic technological spiritual instruments. I think that they are designed to facilitate to getting into certain states of higher consciousness, which is, I think, quite frankly, is what I what I think we're on this earth for. I mean, we're what Schwaller de Lubicz who worked out the what I call the symbolist interpretation of Egypt, which is my basic interest.
+Ah, well, again, since they never told us, we have to deduce it. Now, my sense of it is that these really are gigantic technological spiritual instruments. I think that they are designed to facilitate to getting into certain states of higher consciousness, which is, I think, quite frankly, is what I what I think we're on this earth for. I mean, we're what Schwaller de Lubicz who worked out the what I call the symbolist interpretation of Egypt, which is my basic interest.
 
 We haven't got around to talking much about what this all of this knowledge means and where it leads us. But my sense is that what Egypt was talking was talking about was the attainment of a higher state of consciousness that is, in effect, not subject to time or design. And I think that the pyramid, not just the Great Pyramid, but the other pyramids on the Giza plateau and at Dahshur, are in some way or another designed to put people who've done their homework and are suitably prepared into an altered state of consciousness where they actually have these experiences.
 
@@ -514,13 +514,13 @@ I mean, you know, I lead trips to Egypt all the time. Yes, mostly my living come
 So, so I think that the purpose of the pyramids is when the Egyptians talk about, you know, the pharaoh. That question that came at me just before of going in a spaceship to the stars. Well, I don't think it's a spaceship so much, a physical spaceship. I really do believe that the pyramids are designed in order to give us access to these to these higher consciousness, spiritual states symbolized by the by the stars.
 
 [01:02:49] Art Bell:  
-All right, we're we're at our break point here, John. Okay. My interruption, and I'm sorry I interrupted you.
+All right, we're at our break point here, John. Okay. My interruption, and I'm sorry I interrupted you.
 
 [01:02:56] John Anthony West:  
 That's okay.
 
 [01:02:56] Art Bell:  
-Was to ask you whether that higher state of consciousness had any parallels to what Mr. Monroe at the Monroe Institute has been teaching for so long, and we'll we'll take that up when we get back.
+Was to ask you whether that higher state of consciousness had any parallels to what Mr. Monroe at the Monroe Institute has been teaching for so long, and we'll take that up when we get back.
 
 [01:03:09] John Anthony West:  
 How long will we be, by the way? Can I?
@@ -571,7 +571,7 @@ Hi. All right. This is Karen in Houston. How are you and John?
 Hello. How are you?
 
 [01:06:50] Caller 3 (Karen):  
-Fine. Fine. I've I've got a little response to your question about the evolution of mankind.
+Fine. Fine. I've got a little response to your question about the evolution of mankind.
 
 [01:06:57] Art Bell:  
 Yes. Yes.
@@ -601,7 +601,7 @@ Okay, the evolution of things from the spirit and all this. Okay, Nikola Tesla h
 All right. Well, thank you. Crystal Gayle sang about brown eyes turning blue too. Any response to that? Make anything out of that more than I did?
 
 [01:09:29] John Anthony West:  
-No, it was very interesting, but it it's not actually germane to the question of evolution or has there been or hasn't there been? I mean, it's interesting in the sense that there are moments of higher consciousness, and if that reflects in eyes that are brown turning blue, well, so be it.
+No, it was very interesting, but it's not actually germane to the question of evolution or has there been or hasn't there been? I mean, it's interesting in the sense that there are moments of higher consciousness, and if that reflects in eyes that are brown turning blue, well, so be it.
 
 [01:09:45] Art Bell:  
 Are there? Do you think that, arguably, there are more moments now of increased consciousness or fewer? And our great technological civilization-boy, we've got cellular phones, television, we've got the internet, we've got the web, we've got all of this-is this masking it and hiding it and causing us to not raise our level of consciousness as we should in quiet contemplation and obscuring a message that we ought to be getting right now?
@@ -615,7 +615,7 @@ So, in other words, if technology is understood as not a means, an end in itself
 So you're not saying here. You're not saying good or evil. You're saying both.
 
 [01:11:43] John Anthony West:  
-I'm not. I'm saying actually neither. In other words, if it's, it's a, it's a, it's a, it's a means toward an end. If it's used intelligently, it facilitates things. But if it simply something if it if it I mean obviously what's communicated is what counts. If it's rubbish is communicated, well, then that's what you're going to get. I mean, what does it say? What is it? Garbage in, garbage out.
+I'm not. I'm saying actually neither. In other words, if it's a means toward an end. If it's used intelligently, it facilitates things. But if it simply something if it if it I mean obviously what's communicated is what counts. If it's rubbish is communicated, well, then that's what you're going to get. I mean, what does it say? What is it? Garbage in, garbage out.
 
 [01:12:06] Art Bell:  
 That's what they say.
@@ -624,7 +624,7 @@ That's what they say.
 But nevertheless, as a means of accessing information, it's brilliant. However, information is just information. It's not understanding, and understanding isn't wisdom. The machine isn't going to give you wisdom. Only study and work, and lots of stuff is going to give you wisdom.
 
 [01:12:23] Art Bell:  
-All right, let's let's go back to the phones. First time caller line. You're on the air with John Anthony West.
+All right, let's go back to the phones. First time caller line. You're on the air with John Anthony West.
 
 [01:12:29] Caller 4:  
 Hi. Yes, hi. Hello. You know, in the Secrets of the Great Pyramid, he discusses in that book that once the pyramids were faced with granite stone and perhaps coated with a gold film and topped with a crystal, and I just wonder if your guest has any information on that.
@@ -660,7 +660,7 @@ It's gone.
 How about a broader definition as conductor of some sort of energy?
 
 [01:13:56] John Anthony West:  
-Yeah, that that you know as I said, I mean it is in my understanding, it's hard to imagine, particularly when you're inside the thing. I mean, it it doesn't feel like a temple and it doesn't feel like a tomb. It feels like a an absolutely fabulous technological instrument of some sort that has a tremendous emotional impact. You see, if you go inside any of our technology, it's pretty impressive, but it doesn't move you. And you get inside the pyramid, and you feel like you're in the inside of a symphony. It's very difficult to describe, but everybody has this sense. So, yes, it's an instrument transmitter, a transducer, a condenser receiver. What a receiver! Who knows?
+Yeah, that that you know as I said, I mean it is in my understanding, it's hard to imagine, particularly when you're inside the thing. I mean, it doesn't feel like a temple and it doesn't feel like a tomb. It feels like a an absolutely fabulous technological instrument of some sort that has a tremendous emotional impact. You see, if you go inside any of our technology, it's pretty impressive, but it doesn't move you. And you get inside the pyramid, and you feel like you're in the inside of a symphony. It's very difficult to describe, but everybody has this sense. So, yes, it's an instrument transmitter, a transducer, a condenser receiver. What a receiver! Who knows?
 
 But it has this profound effect. And when you go into that King's Chamber or any of the other chambers and go quiet and get into a meditative state. You can't do it when there's a whole bunch of people around. It's like listening to Bach when you're in the middle of the Super Bowl. When you go in there and you really listen, you get hit with something inexplicable, and almost everybody gets hit. I think the only way you don't get hit is if you're dead inside. If you're really dead, you probably do get hit. I think that's how what they were used for. But so yes, they're instruments, whether or not they're you know in the sense of our radio transmitter or something like that. Who knows? But they certainly served some some kind of incredible technological function that we don't really understand. That we're just beginning to understand.
 
@@ -689,7 +689,7 @@ Hard to say, actually. I mean, you know, in a sense, I would agree it is some so
 All right, your sense is though that I think you said in the next three or four year time period there will be great new discoveries.
 
 [01:16:46] John Anthony West:  
-Yeah, I'm pretty sure there will be. Actually, I mean, just even even I mean, our work is, you know, is very in a way, even though it it kind of blows all of history out out the window, it's very orthodox. It's geology and geophysics, and you know, very hard nosed science. And of course, if we find the object, if we get into that chamber between the poles of the things, and we actually find something that that the opposition cannot deny, that in and of itself blows all of history out out
+Yeah, I'm pretty sure there will be. Actually, I mean, just even even I mean, our work is, you know, is very in a way, even though it kind of blows all of history out the window, it's very orthodox. It's geology and geophysics, and you know, very hard nosed science. And of course, if we find the object, if we get into that chamber between the poles of the things, and we actually find something that the opposition cannot deny, that in and of itself blows all of history out out
 
 [01:17:15] Art Bell:  
 Blows all of history out. All right. Well, there's a good line to hang on. We are at the break point. You've got about four minutes. We'll be right back. This is Dreamland.
@@ -766,16 +766,16 @@ My prized possession. I don't loan it out. And I wish you would have elaborated 
 Yeah.
 
 [01:20:59] Caller 6 (Mark):  
-You said you you're interested in astrology.
+You said you're interested in astrology.
 
 [01:21:01] John Anthony West:  
 Yes.
 
 [01:21:01] Caller 6 (Mark):  
-And that that one previous caller mentioned Sitchin. Now you're right on one thing about his. He's a little scattered on the Egyptian stuff, but he mentions the placement of the planets and stars and that. And and Art mentioned earlier about Hale-Bopp. And word has it from from people that work on the Hubble that this thing is a planet. And where did
+And that that one previous caller mentioned Sitchin. Now you're right on one thing about his. He's a little scattered on the Egyptian stuff, but he mentions the placement of the planets and stars and that. And Art mentioned earlier about Hale-Bopp. And word has it from people that work on the Hubble that this thing is a planet. And where did
 
 [01:21:26] Art Bell:  
-Where where did you get that, please?
+Where did you get that, please?
 
 [01:21:27] John Anthony West:  
 Comet? You mean?
@@ -805,7 +805,7 @@ And maybe take it further, but that is the word from one person that's working o
 All right. Yes.
 
 [01:21:49] Caller 6 (Mark):  
-And they say this thing is three thousand miles across, or something. Now, it seems like something you know, like Halley's Comet, that comes through every, I don't know how how often. Wouldn't something this big have come through before?
+And they say this thing is three thousand miles across, or something. Now, it seems like something you know, like Halley's Comet, that comes through every, I don't know how often. Wouldn't something this big have come through before?
 
 [01:22:01] Art Bell:  
 Oh yes,
@@ -814,7 +814,7 @@ Oh yes,
 We got to sort of think about Zecharia Sitchin again.
 
 [01:22:05] Art Bell:  
-There are there are present estimates of two- to three-thousand-year orbit.
+There are present estimates of two- to three-thousand-year orbit.
 
 [01:22:10] John Anthony West:  
 Yeah. Yeah. Yeah. It's not you know it's not impossible. I mean, Pluto is whatever it is, three hundred and sixty some odd years, and they never would have discovered Pluto without you know without fairly major telescopes. So yes, I mean that's not the part of. I have no argument about that. In other words, that's there to be demonstrated. I mean, I can't say yes or no, myself.

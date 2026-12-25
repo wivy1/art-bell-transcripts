@@ -1940,7 +1940,7 @@ You know. Well, I appreciate that, ladies. You said you know what that means. Wh
 Oh, I guess that would be me.
 
 [02:28:13] Art Bell:  
-That'd be you. You're the only one left. I just pushed the wrong button, and I knocked my other guest off. So you-you've got to jump on this one.
+That'd be you. You're the only one left. I just pushed the wrong button, and I knocked my other guest off. So you've got to jump on this one.
 
 [02:28:22] Lauri Quinn Loewenberg:  
 Okay. You of course know that this is a foreign situation to you, having to deal with this. And I think this dream, Art, also shows that dreams aren't just random misfirings of the brain. It's showing that he is having to battle with something in his daily life. It's a pun. Dreams are very punny. He's grappling with his wife's situation, and it's foreign to him. That's why he dreams of aliens attacking.
@@ -2243,7 +2243,7 @@ I have no proof.
 Well, the body has a good way of making up for lost time, and when you went back to sleep, this is very similar to a study done with some college students, where they, in a sleep laboratory, they were allowed to go to sleep, but once they entered that REM state, they were woken up. So they were able to sleep, but not able to dream, and they became cranky, moody. They hallucinated, had signs of psychosis.
 
 [02:51:13] Art Bell:  
-One one last question, and I mentioned this going into the bottom of the hour, and we're almost out of time. But some people wake up really happy, and other people wake up like the wicked witch of the north. Why? What controls that? Do you have any idea?
+One last question, and I mentioned this going into the bottom of the hour, and we're almost out of time. But some people wake up really happy, and other people wake up like the wicked witch of the north. Why? What controls that? Do you have any idea?
 
 [02:51:30] Katia Romanoff:  
 Well, it depends. If you mean they regularly, habitually wake up,

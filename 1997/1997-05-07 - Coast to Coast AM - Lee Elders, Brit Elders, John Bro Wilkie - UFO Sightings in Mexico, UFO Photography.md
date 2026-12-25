@@ -68,7 +68,7 @@ Yeah, I'll never be able.
 Well, it took us about a year, so don't feel bad.
 
 [00:06:19] Art Bell:  
-Let's call it Poco for my benefit. You were headed to Mount Poco or to the base of it, to set up an encampment, and it's a long story regarding UFOs in Mexico, and a lot of the audience out there has not heard it, so I guess we'll have to fill in the background. But anyway, you were you were there to look for some of these UFOs that seem attracted to the area volcanoes. Correct?
+Let's call it Poco for my benefit. You were headed to Mount Poco or to the base of it, to set up an encampment, and it's a long story regarding UFOs in Mexico, and a lot of the audience out there has not heard it, so I guess we'll have to fill in the background. But anyway, you were there to look for some of these UFOs that seem attracted to the area volcanoes. Correct?
 
 [00:06:48] Lee Elders:  
 Absolutely. That has been a hot zone for five years, six years in that area. We first got wind of it when a police comandante of the Puebla task force set up a investigation one night. He thought there was some drug planes flying between the two volcanoes. Ah,
@@ -83,7 +83,7 @@ Yeah, he thought some DC run DC three runs were taking place. So they set up an 
 Well, describe as best you can what occurred.
 
 [00:07:58] Brit Elders:  
-Well, we had stayed one night in Atlixco, and we were going into an area where we could be closer to the volcano and really watch what was going on. A little place called Campo Marconi. We'd been there many times before. We'd had several sightings there, so we thought this is great. The only thing was, was the volcano, which had been steaming in the in the morning, erupted, and it sent ash and and all this debris and everything else all over. We were camped seven miles from the base of it as it was going off, and all night long we had hot ash falling in our faces. So it was a phenomenal experience. It's something that most people say were crazy, but
+Well, we had stayed one night in Atlixco, and we were going into an area where we could be closer to the volcano and really watch what was going on. A little place called Campo Marconi. We'd been there many times before. We'd had several sightings there, so we thought this is great. The only thing was, was the volcano, which had been steaming in the morning, erupted, and it sent ash and all this debris and everything else all over. We were camped seven miles from the base of it as it was going off, and all night long we had hot ash falling in our faces. So it was a phenomenal experience. It's something that most people say were crazy, but
 
 [00:08:43] Art Bell:  
 What is that like? I mean, you said hot ash falling in your face. What is it? Wouldn't the my well, that's me. I would run. I would say. I mean, at that point, how could you know you were not in the middle of a major Eruption, something that that might have killed you.
@@ -125,10 +125,10 @@ Ah, now during a solar eclipse, it's the only thing everybody does.
 That's right.
 
 [00:12:37] Art Bell:  
-Ah, so you're looking at a place you would not normally ever intentionally look, and one has to wonder if there is not something to this. I mean, this guy who took the photographs I've got on the website now, in the Corona of the Sun, has been pounding on me for a long time, saying, "This really is going on," and it may well be that these craft use the sun as some sort of a way to generally not be seen. Is that is that reasonable to conclude?
+Ah, so you're looking at a place you would not normally ever intentionally look, and one has to wonder if there is not something to this. I mean, this guy who took the photographs I've got on the website now, in the Corona of the Sun, has been pounding on me for a long time, saying, "This really is going on," and it may well be that these craft use the sun as some sort of a way to generally not be seen. Is that reasonable to conclude?
 
 [00:13:09] Lee Elders:  
-Oh yes, because we have so much footage now out of Mexico, and Jaime brought this up to us one day. He said they use the clouds as camouflage at times when they don't want to be seen. They use cloud cover, and they're experts at doing it. So I would say the the sun theory is very right on.
+Oh yes, because we have so much footage now out of Mexico, and Jaime brought this up to us one day. He said they use the clouds as camouflage at times when they don't want to be seen. They use cloud cover, and they're experts at doing it. So I would say the sun theory is very right on.
 
 [00:13:29] Art Bell:  
 Well, I during dogfights, it was a favorite tactic, I believe, to come diving down on your enemy right out of the sun.
@@ -137,7 +137,7 @@ Well, I during dogfights, it was a favorite tactic, I believe, to come diving do
 Right.
 
 [00:13:39] Art Bell:  
-So, this really does make some sense, and I'm beginning to become more than just mildly interested based on this photograph. Now, anyway, some of the photographs that that you came back with from Mexico, the video footage, very similar, not similar craft, but similar in nature.
+So, this really does make some sense, and I'm beginning to become more than just mildly interested based on this photograph. Now, anyway, some of the photographs that you came back with from Mexico, the video footage, very similar, not similar craft, but similar in nature.
 
 [00:14:02] Lee Elders:  
 Well, we to date, Art, we have classified over 12 different shapes and types of unknowns over Mexico. This is over a six-year period. We have hat shape, we have hockey puck shape, we have cigar shape, and on and on and on. We have domes. We have flying saucer with low domes, no domes, high domes. You name it. I mean, there seems to be a conference going on over Mexico City right now over Mexico.
@@ -164,7 +164,7 @@ Easily, tens of thousands of people in the street, including police, military, e
 All right. Well, I'm more curious. I would say more than curious about the subject. It's getting to the point of frustration for me that I want proof, and we're get. It seems like we're getting closer and closer. Dr. Greer, who's going to be on tomorrow night, is pushing for congressional hearings, and he's getting close. We'll have all that tomorrow night. But I'm curious. How do you two feel about that prospect? A full set of congressional hearings on what's going on?
 
 [00:16:28] Lee Elders:  
-I definitely think it's time that something like this did occur. For example, after the January first, nineteen ninety-three flap over Mexico City, the following day on January second, every major newspaper in Mexico City covered the event on the front page. All the radio, television, talk shows were covering the the event.
+I definitely think it's time that something like this did occur. For example, after the January first, nineteen ninety-three flap over Mexico City, the following day on January second, every major newspaper in Mexico City covered the event on the front page. All the radio, television, talk shows were covering the event.
 
 [00:16:51] Art Bell:  
 Right.
@@ -179,13 +179,13 @@ Well, that that's the next question, Lee. Ah, yes. All that coverage in Mexico, 
 Well, we have the proverbial ostrich with the head in the sand situation, and I think we have to go back a number of years to understand why, because 30, 40 years ago we had more coverage on the events than we do now, and I think maybe media burned out on it. I don't know. Maybe they're looking for this hard evidence, a smoking gun, that that we can't seem to find. I mean, videotape is great, congressional hearings is fine, but until we get some really hard evidence, so many people don't believe it because it has such a stigma attached to it, and that's in part with press and that's in part with Hollywood. This has been going on for many, many years. I hope it changes. Maybe Mexico and what's happening in Arizona and Ohio and Wisconsin Texas and New Mexico right now, will get a lot of people to wake up and demand some sort of press coverage on it.
 
 [00:18:07] Art Bell:  
-All right. Well, here's something I don't understand. Look, in the last week or so, we had Robin Cook's invasion on NBC, a two-night gigantic movie, which, by the way, got great ratings. We've had Independence Day, and we have had I don't know how many films, science fiction about this or about the possibility of this, and so the media is full of that. But when you try to present to them real occurrences, real things that are happening, and God knows there's a ton of footage with regard to Mexico City, nothing, nothing. I just I don't understand that. If the public is interested at one level, then why not the the level of reality?
+All right. Well, here's something I don't understand. Look, in the last week or so, we had Robin Cook's invasion on NBC, a two-night gigantic movie, which, by the way, got great ratings. We've had Independence Day, and we have had I don't know how many films, science fiction about this or about the possibility of this, and so the media is full of that. But when you try to present to them real occurrences, real things that are happening, and God knows there's a ton of footage with regard to Mexico City, nothing, nothing. I just I don't understand that. If the public is interested at one level, then why not the level of reality?
 
 [00:18:57] Brit Elders:  
 It's a fascinating question because we don't have an answer to it. We've tried to figure it out since 1991, and we really can't find an adequate response that satisfies us. We've been told that it's not close enough to the United States. It's a third world nation. All of this has been has been presented to us as an excuse for not carrying it in the media here, because the only media that is covered has been sightings, and that's all the television program. So it doesn't make any sense to us why people wouldn't want to really find out what's going on and to know what's happening in our sister country? And this is just south of our border, and it's moving north now. Now it's in Arizona, Texas, New Mexico. The same type of sightings. A pattern seems to be developing.
 
 [00:19:49] Art Bell:  
-Huh. What? Of course, we had the recent sightings in in Arizona while you all were in Mexico. I'm sure that one drove you nuts. And by now, you've probably examined some of the footage. I hope you've seen it of what was over Phoenix. What do you all make of that?
+Huh. What? Of course, we had the recent sightings in Arizona while you all were in Mexico. I'm sure that one drove you nuts. And by now, you've probably examined some of the footage. I hope you've seen it of what was over Phoenix. What do you all make of that?
 
 [00:20:10] Lee Elders:  
 Well, Phoenix resembles Mexico City, 91, 92, early 93, the flap down there, with the exception of the July 11, 91, solar eclipse. Right after that occurred, the flap moved into the heart of the volcano zone, and it led us into the volcano zone at that time. But at that, for a period of about six, seven months, all that was being taken was night footage, intense bright balls of light, and a lot of people listening will probably say, "Well, it could be ball lightning. It could be something else." But these balls of light, we have footage showing docking, four objects coming together, forming one. Yes, we have four minutes of footage taken near the volcano Popocatépetl, by a professional cameraman of Channel Three out of Puebla, that zeroed in on it. And first there were two that joined, became one intense light. Then two more came in and joined those. Then they formed a triangle, and flew off at a great rate of speed, which tells us we have onboard intelligence working. It's not just a random light show of some kind. And the Phoenix footage resembles what we saw down there in 91, 92. I talked to the man today that filmed the famous what we call the Ark footage over Phoenix, and what it is is seven intense bright lights that come on at different stages. They almost form a flange of maybe a huge ship, but then there's a small light that gets intense that's farther below them.
@@ -248,10 +248,10 @@ So you know, I have to go back to what the Japanese call it. The Japanese say it
 Well, how would you suggest? I mean, I'm going to be talking to Dr. Greer from CSETI tomorrow night, but how would you suggest we proceed? Is he on the right track, or do we do we have to come up with some body or some piece of physical evidence? How do we proceed?
 
 [00:27:12] Lee Elders:  
-Well, I you know there's there's been stories around for over 20 years that we do have captured discs,
+Well, I you know there's been stories around for over 20 years that we do have captured discs,
 
 [00:27:19] Art Bell:  
-And that is the the way that Dr. Greer is going after it.
+And that is the way that Dr. Greer is going after it.
 
 [00:27:23] Lee Elders:  
 Yes, and last count I heard we had over 20 at one time. Now this is going back into the 40s. One crashed in Mexico, I understand. American troops. In fact, we talked to a school teacher of a remote village who told us an amazing story that in 1969, I think it was somewhere in that period of time, that American soldiers came in, sealed off everything. They were working with the Mexican army, of course, and they told everybody stay in their homes. They brought in trucks, helicopters, and the whole thing, and they took out a lot of dirt and something under a large something under a tarp, and they still talk about the crash that occurred up there. Now this is almost 20 years ago, in a remote area near Veracruz. So that's just one, and of course we've heard the famous Roswell incident. We've heard rumors that one crashed in Paradise Valley, close to Phoenix, back at that period of time.
@@ -353,7 +353,7 @@ Imagine that you would get video artifacts, and so I sort of dismissed it. I adm
 Partial, maybe a partial, yes.
 
 [00:36:57] Lee Elders:  
-Okay. It was the the week after that, though, that it it really got intense there. When we were there that night, we noticed about a third of the way down from the cone, there was two red objects. At first, we thought we might have some UFO activity, but later on, we discovered that apparently a lava tube has formed one third of the way down. This would be facing Puebla, the fourth largest city in Mexico, which is very close to it.
+Okay. It was the week after that, though, that it really got intense there. When we were there that night, we noticed about a third of the way down from the cone, there was two red objects. At first, we thought we might have some UFO activity, but later on, we discovered that apparently a lava tube has formed one third of the way down. This would be facing Puebla, the fourth largest city in Mexico, which is very close to it.
 
 [00:37:27] Art Bell:  
 Okay.
@@ -569,7 +569,7 @@ Right.
 Right around the mid 40s, 1947, in that area, is that about right? So what I'm getting at here, folks, is sort of a theory, a pet theory, and that is that we have done something in our development to key their interest if they are observing us without wanting to contact us. The old Star Trek prime directive. That when we began to enter the nuclear age, they began to get very interested. Does that make any sense?
 
 [00:55:12] Brit Elders:  
-It makes a lot of sense to me because if you believe that the universe is is this vast expanse that goes on and on and on, what we would do here would have some type of an effect. It's the ripple effect, like dropping a pebble in a pond.
+It makes a lot of sense to me because if you believe that the universe is this vast expanse that goes on and on and on, what we would do here would have some type of an effect. It's the ripple effect, like dropping a pebble in a pond.
 
 [00:55:28] Art Bell:  
 Right.
@@ -824,7 +824,7 @@ If something close by went past us, we shouldn't have any hard edges or any kind
 Right.
 
 [01:19:47] John Bro Wilkie:  
-And art, these pictures are a dime a dozen. I've seen so much of this that I'm, I'm just jaded by it. The hardest part is not finding the UFOs. The hardest part is showing it to you and convincing people that they don't have to take my word for this.
+And art, these pictures are a dime a dozen. I've seen so much of this that I'm just jaded by it. The hardest part is not finding the UFOs. The hardest part is showing it to you and convincing people that they don't have to take my word for this.
 
 [01:20:04] Art Bell:  
 Yeah, here it is. So what do you make out of this? I mean, what am I looking at here?
@@ -881,7 +881,7 @@ No insect
 To jump through there.
 
 [01:21:42] Lee Elders:  
-It almost looks like a platform of some kind. Did did that thought enter your head when you first got a clear look at it?
+It almost looks like a platform of some kind. Did that thought enter your head when you first got a clear look at it?
 
 [01:21:51] John Bro Wilkie:  
 Well, we, you know, I've got so many pictures, and my friend has gotten so many pictures. This is just another one of a large series. You know, I'm almost to the point like, oh yeah, there's another one of those.
@@ -893,7 +893,7 @@ Well, I'm not to that point, and this one floored me. This is no artifact. I don
 I would also like to say that I'm an ex-Air Force flight line mechanic. I was an engine mechanic on the F-15s down in Eglin Air Force Base in Florida, by the way, which is Gulf Breeze. Basically, I know the difference between a bug and cottonwood, and what is an aircraft.
 
 [01:22:40] Art Bell:  
-Yeah, these these are not bugs. If they're bugs, I don't ever want to see them. I know these are not bugs. These appear to be metallic craft of some description, clearly metallic. And another thing that Lee commented on that I would like to ask you about, John, is the sun is masked, just barely masked. You can tell, and these craft appear to be lit from the side of the camera, which is kind of unusual. Any Any any thoughts on that at all?
+Yeah, these are not bugs. If they're bugs, I don't ever want to see them. I know these are not bugs. These appear to be metallic craft of some description, clearly metallic. And another thing that Lee commented on that I would like to ask you about, John, is the sun is masked, just barely masked. You can tell, and these craft appear to be lit from the side of the camera, which is kind of unusual. Any thoughts on that at all?
 
 [01:23:17] John Bro Wilkie:  
 Well, what we're doing is eliminating the direct light and catching the angled light. And as that light is bouncing in all kind of you know spread out directions, it seems to be revealing something that if we did not direct block out the direct light would not be visible to us.
@@ -917,7 +917,7 @@ Yeah, please do that, and please be very careful because you're dealing with pos
 Oh, absolutely. It could make you absolutely go blind. Or it could ruin your equipment very quickly.
 
 [01:24:42] Art Bell:  
-All right, John. Listen, we're out of time. I've got to run, John. but thank you, and we'll have you on. The photographs and the video photography done by Brit and Lee Elders seem to me to be the kind of things we need if we are going to go to Washington and get a congressional hearing. This kind of evidence, at at the very least, you've got some incredible videotapes, you two. How do we? How how do people get them? I want to give you a chance to promo those tapes. How do they get them?
+All right, John. Listen, we're out of time. I've got to run, John. but thank you, and we'll have you on. The photographs and the video photography done by Brit and Lee Elders seem to me to be the kind of things we need if we are going to go to Washington and get a congressional hearing. This kind of evidence, at the very least, you've got some incredible videotapes, you two. How do we? How do people get them? I want to give you a chance to promo those tapes. How do they get them?
 
 [01:25:09] Lee Elders:  
 Okay, it's very simple, Art. We have a direct toll free number in the Phoenix. You can call and order the tapes through that number, Visa, Mastercard. The number is one eight eight eight eight one four six four nine four.
@@ -953,7 +953,7 @@ All right, it's going to be hard for people to choose. If you were to say right 
 I would say Voyagers of the Sixth Sun. That's their newest, that has the best footage to date, and it gives the story of the pilots and the collision that took place. Really. The air traffic controllers, they're on camera, they're backlit, but they talk about what's happening over their skies, what they're tracking on radar.
 
 [01:26:45] Art Bell:  
-All right, so there you have it, folks, and that number again is one eight eight eight eight one four six four nine four. Voyagers of the Sixth Sun would be the recommended tape. Let's take a few calls with with the remaining time. West of the Rockies, you're on the air with Lee and Brit Elders. Hi.
+All right, so there you have it, folks, and that number again is one eight eight eight eight one four six four nine four. Voyagers of the Sixth Sun would be the recommended tape. Let's take a few calls with the remaining time. West of the Rockies, you're on the air with Lee and Brit Elders. Hi.
 
 [01:27:06] Caller 1:  
 Hi.
@@ -1004,19 +1004,19 @@ Okay. And the second one is, I've been studying, you know, astronomy. I'd say fo
 Yes.
 
 [01:27:45] Caller 1:  
-And I've seen three crafts that that are very familiar to me. I'd say during the last two years they've been appearing more and more. And I was just wondering if they could tell me any kind of orange craft or this first one is the orange one. The second one is more of a blue and red and green.
+And I've seen three crafts that are very familiar to me. I'd say during the last two years they've been appearing more and more. And I was just wondering if they could tell me any kind of orange craft or this first one is the orange one. The second one is more of a blue and red and green.
 
 [01:28:10] Art Bell:  
 Are these like glowing things?
 
 [01:28:13] Caller 1:  
-Well no they really don't glow. I mean the closer they get I'd say the orange one is very you can see it not with the naked eye but you have to have you know good telescope whatever you. But the one that that does glow sparkles like a diamond kind of. Yep. That's the red and the blue and the green, like fluorescent green. And the third one is, it's like they look like stars, but they're in a triangular form.
+Well no they really don't glow. I mean the closer they get I'd say the orange one is very you can see it not with the naked eye but you have to have you know good telescope whatever you. But the one that does glow sparkles like a diamond kind of. Yep. That's the red and the blue and the green, like fluorescent green. And the third one is, it's like they look like stars, but they're in a triangular form.
 
 [01:28:41] Art Bell:  
-All right. Well, that's what we're getting a lot of these days. You two, what do you have to say? Triangular form. That seems to be a repeating. as Phoenix, Mexico City, Belgium. The one Belgium. the the only sighting I ever had was an absolute triangle. Mine was close, very close. And so repeating, again and again and again, triangles. Why triangles?
+All right. Well, that's what we're getting a lot of these days. You two, what do you have to say? Triangular form. That seems to be a repeating. as Phoenix, Mexico City, Belgium. The one Belgium. the only sighting I ever had was an absolute triangle. Mine was close, very close. And so repeating, again and again and again, triangles. Why triangles?
 
 [01:29:07] Brit Elders:  
-I have no idea why triangles. it's just so common. Sometimes they seem to be three objects creating a triangular form, and sometimes it seems to be a triangular-shaped object. So I don't know what it is with triangles that that they have an attraction to, but they do have one. I would like to say that on the orange craft, we have several reports and several videos from Mexico. There's also several reports out of Arizona, of orange spherical craft. In fact, we've had a professor in Mexico that took some remarkable video footage and still photographs of one, and that sounds very similar to what she's seeing.
+I have no idea why triangles. it's just so common. Sometimes they seem to be three objects creating a triangular form, and sometimes it seems to be a triangular-shaped object. So I don't know what it is with triangles that they have an attraction to, but they do have one. I would like to say that on the orange craft, we have several reports and several videos from Mexico. There's also several reports out of Arizona, of orange spherical craft. In fact, we've had a professor in Mexico that took some remarkable video footage and still photographs of one, and that sounds very similar to what she's seeing.
 
 [01:29:50] Art Bell:  
 Sure does. All right, east of the Rockies, you're on the air with Lee and Brit Elders. Hi.

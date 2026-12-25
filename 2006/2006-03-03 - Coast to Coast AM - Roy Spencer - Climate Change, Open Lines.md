@@ -14,7 +14,7 @@ I've got a really nice long article here on the dustup that Dr. Hansen just had,
 Hey, Art, how are you doing?
 
 [00:02:27] Art Bell:  
-I'm doing very well, thank you. And I'm really appreciative of this opportunity to have you on. You you at one time worked for NASA, correct?
+I'm doing very well, thank you. And I'm really appreciative of this opportunity to have you on. You at one time worked for NASA, correct?
 
 [00:02:38] Roy Spencer:  
 Yes, I well, I've been working with NASA either as a contractor or as a NASA employee for the last 20 years. 14 of those years was where as a NASA employee, and then four years ago, I resigned from NASA and took a position at the local university here. But I still do all the same work that I used to do when I was a NASA employee,
@@ -35,7 +35,7 @@ You're allowed to, but you're supposed to go through channels through management
 Right. Okay. Understandable, but if you have made requests and they've not been fully granted or in a way that satisfies you, and you're not able to speak out, and the issue is so damn big, I mean, how do you weigh that out?
 
 [00:04:12] Roy Spencer:  
-Well, I think okay, on Jim's side, I would say that if I were in his position and believed as he does, I probably would have done exactly what he's doing. When I worked for NASA, and it's the the rules are still the same now. You are allowed to speak authoritatively as a NASA employee on the science that you study. If you have opinions related to what the policy should be,
+Well, I think okay, on Jim's side, I would say that if I were in his position and believed as he does, I probably would have done exactly what he's doing. When I worked for NASA, and it's the rules are still the same now. You are allowed to speak authoritatively as a NASA employee on the science that you study. If you have opinions related to what the policy should be,
 
 [00:04:43] Art Bell:  
 Right?
@@ -56,13 +56,13 @@ Got it.
 And the more you can make it look like these are important things to be done, the more money you can get, and the bigger your program grows. So for a lot of years, Jim Hansen basically was singing the tune that NASA wanted him to sing anyway, even though they knew that he was sort of going off and sometimes ignoring. I think you know the channels that he was supposed to go through. Now it could be that what's happened lately is it may well have been, and I don't know. It may well have been that the administration came in and said, "Hey, we want you to start forcing Jim to abide by these rules, which have always been in place." But to him, it feels like pressure because now all of a sudden he's being asked to abide by rules that in the past you could just sort of you know get by with without worrying too much about them. But like I said, if I believed as Jim does, you know that it's as serious of a problem as he thinks global warming is, and I don't think it is, and he believes that there are certain policy solutions that we can implement to fix the problem, which I don't think there are. But I'm saying, if I was in his position, I might well have done exactly what he's done. He's got a lot of political power. I mean, he's worked in this area since the '60s, or worked for NASA since I think the late '60s. He's Mister Climate Change as far as NASA is concerned. He's a great scientist, and like I said, I'm. If I was in his shoes, I may well have done exactly the same thing he did.
 
 [00:07:12] Art Bell:  
-Well, there's a lot in what you just had to to explore. But it's my understanding that some years ago, as a result of you know speaking out, there there was there was some wrath that came down in the form of cut budgets in his department, and so he went through a pretty rough period because of that earlier, didn't he?
+Well, there's a lot in what you just had to explore. But it's my understanding that some years ago, as a result of you know speaking out, there was some wrath that came down in the form of cut budgets in his department, and so he went through a pretty rough period because of that earlier, didn't he?
 
 [00:07:35] Roy Spencer:  
 I had never heard that, so that would be news to me.
 
 [00:07:38] Art Bell:  
-I see. All right, let's define what it is Dr. Hansen believes, and then the the difference in in what you believe.
+I see. All right, let's define what it is Dr. Hansen believes, and then the difference in what you believe.
 
 [00:07:49] Roy Spencer:  
 Okay, basically, what Jim believes-I mean, I hate to speak for him, but I always try to be able to present the other side as well as I can. I think basically what Jim Hansen believes is that the current warm period we're in, the warming that we've seen in the last hundred years, can largely be explained, especially let's say since the nineteen forties, through both aerosols that have been produced by mankind through pollution,
@@ -71,7 +71,7 @@ Okay, basically, what Jim believes-I mean, I hate to speak for him, but I always
 Yes,
 
 [00:08:20] Roy Spencer:  
-Which causes a cooling, and then now now we don't have so much aerosols anymore, but we have more and more carbon dioxide, which causes warming. And Jim has put together a quantitative explanation for how the global temperature has changed in the last however many decades. That is based mostly on mankind. I think it is one possible explanation. I think that he's ignoring other possible explanations, which includes a combination of natural influences and mankind.
+Which causes a cooling, and then now we don't have so much aerosols anymore, but we have more and more carbon dioxide, which causes warming. And Jim has put together a quantitative explanation for how the global temperature has changed in the last however many decades. That is based mostly on mankind. I think it is one possible explanation. I think that he's ignoring other possible explanations, which includes a combination of natural influences and mankind.
 
 [00:08:54] Art Bell:  
 Okay, well that's got to be possible, doesn't it, Doctor? In other words, we all know that.
@@ -86,7 +86,7 @@ Okay, but you would agree that he does believe that there are, obviously there a
 Yes, yeah, he believes there's natural cycles. He just thinks that this current really warm period we're in right now, let's say the warming in the last 30 years, can all be explained by mankind. And I think, in my view, until we understand all the natural cycles, we really can't say how much is due to mankind. But I'm willing to admit that you know at least I would guess probably half at least half of it is due to mankind.
 
 [00:09:56] Art Bell:  
-Oh, oh well, that's that's still very significant. I mean, if you take a natural cycle that might go to some point that we can't define right now, and then you enhance it by half with the addition of mankind, I mean that's 50% of the process. So you've got if that's what you believe.
+Oh, oh well, that's still very significant. I mean, if you take a natural cycle that might go to some point that we can't define right now, and then you enhance it by half with the addition of mankind, I mean that's 50% of the process. So you've got if that's what you believe.
 
 [00:10:14] Roy Spencer:  
 Oh yeah, yeah, I'm willing to admit that there's a good chance that mankind is a significant part of the warmth that we're experiencing right right now. The big question is well, there's a number of big questions.
@@ -146,7 +146,7 @@ All right, let's look at examples. Then one of the examples of feedback that the
 That's one of the positive feedbacks that's hypothesized to amplify the warming. Yes, that's the ice albedo feedback, and it operates exactly the way you said it.
 
 [00:16:09] Art Bell:  
-Yes. Is is it likely to be correct?
+Yes. Is it likely to be correct?
 
 [00:16:12] Roy Spencer:  
 Well, there's no doubt there is a positive feedback. The question is, why has it warmed up there? You see, there's in the climate system, you've got it's like it's like a whole bunch of weights on springs. You've got fluctuations up and down, back and forth. you know, and and they're all interacting in complicated nonlinear ways, but they're still constrained like a like a weight on a spring. You know, it will only go so far down, and then it pops back up, and then it pops up higher than its equilibrium position, and then it falls back down. So what I'm saying is is you know one of the theories is that the current warmth we're in is at least you know half due to natural cycles. For instance, if you look at how the ice in the Arctic has changed in the last 40 years, it tracks almost perfectly a large planetary scale northern hemispheric natural circulation shift that has also changed in the last forty years. That happens with or without mankind. It's like the whole hurricane thing in the Atlantic. You know, it wasn't that all of a sudden there was a bunch of hurricanes on the Earth last year. It was about a normal year. It just is. There were hardly, you know, there were very few in the Pacific, and we had a whole bunch in the Atlantic. It's a regional shift that we know happens. It's been warned about for twenty years. So again, we're getting back to this issue of how much of what we've seen is due to natural cycles versus mankind.
@@ -176,7 +176,7 @@ How come?
 Well, we don't know. Some people think they know. I guess someday I'm what I've got. I've had this idea rolling around in my head. I think someday I'm gonna I'm gonna make Jim Hansen a bet, like maybe $1,000.
 
 [00:19:46] Art Bell:  
-Once again, Dr. Roy Spencer, Doctor, how big a wager would you make that, and what what would be the terms if you could set it up?
+Once again, Dr. Roy Spencer, Doctor, how big a wager would you make that, and what would be the terms if you could set it up?
 
 [00:19:54] Roy Spencer:  
 Well, the thing I'd been kicking around in my head is a bet of $1,000 on whether the year 2015 is warmer or colder than the year 2005 was. Can't go too far out in the future because you know Jim's getting close to retirement, and you know I'm not as close as he is, but it won't be that much longer. You know.
@@ -206,7 +206,7 @@ Yes,
 Is just so profound, and that means rain systems. And in order to build rain systems, they have to extend up through miles of the atmosphere. Otherwise, they don't occur. You know, you just can't. You can't. You can't do it on a smaller scale.
 
 [00:22:46] Art Bell:  
-Well, I know you worked in the oceanic area a little bit, and so while we're on the subject of ocean currents, you know, there is this theory. Actually, it's a bit more than a theory now that this current, which warms Europe or keeps Europe relatively temperate, is beginning to splinter and slow up. Now, again, this could, of course, be a natural cycle or something. But if it were to stop, then I guess Europe would be about like Labrador. Is that is that accurate or inaccurate?
+Well, I know you worked in the oceanic area a little bit, and so while we're on the subject of ocean currents, you know, there is this theory. Actually, it's a bit more than a theory now that this current, which warms Europe or keeps Europe relatively temperate, is beginning to splinter and slow up. Now, again, this could, of course, be a natural cycle or something. But if it were to stop, then I guess Europe would be about like Labrador. Is that accurate or inaccurate?
 
 [00:23:18] Roy Spencer:  
 Well, you know, if if the current were to stop, yeah, there would be huge changes. I'm one of the people that believes that that's simply not possible. Partly because the fluid of the atmosphere and ocean is a gigantic heat engine, and one of the one of the functions of this heat engine is to take excess excess energy that's built up in the tropics from the extra sunlight in the tropics and transport it to the poles. And as long as the Earth keeps turning, and as long as the tropics, you know, keep getting more sunlight than the poles, I just don't see any way to stop that. Now, that's not to say that there can't be changes in all of these currents, you know, all of the little smaller structures that are occurring, you know, like the Labrador Current, right? You know, there's all these different currents that are part of the ocean circulation, and those can meander and change on all kinds of time scales-weeks, months, years, even decades.
@@ -245,7 +245,7 @@ All they can tell is like just from the this past century, we really only have s
 Well, if you were in the Senate, in front of the Senate, testifying, and they were to ask you about the advisability of rebuilding New Orleans at the same location and not getting the levees past the protection point where they failed in this last large hurricane, and you were to speak to them from a scientific point of view, what would you tell them?
 
 [00:27:42] Roy Spencer:  
-You're saying if they just went ahead and rebuilt and and just repaired the levees and kept the levees at the same height.
+You're saying if they just went ahead and rebuilt and just repaired the levees and kept the levees at the same height.
 
 [00:27:48] Art Bell:  
 Yes, it's more or less my understanding that that's exactly the situation. And of course, they're going to be bulldozing and rebuilding the Ninth Ward and you know most of the city. They're going to just rebuild it, but it's not protected to a point past which it already failed.
@@ -278,7 +278,7 @@ Yes, sir. In other words, in another twenty or thirty years, in what different w
 Okay. Well, if I'm right, I think we're going to see some modest warming in the coming decades, and I would hate to say anything beyond a few decades because I don't think we know what energy source we're going to be using in thirty years. But I, I, you know, I would predict modest warming enough that we could, little enough to where mankind is basically going to be able to adapt to it, although there will be negative effects in some areas. You know, a net negative effect in some areas. If Jim Hansen's right, it's going to just keep warming, and you know, in another fifty or sixty years, we're going to have some serious problems coping with the change in climate, with the rising sea levels. You know, it's going to get to the point where some man-made structures along the coasts, the low-lying areas, will have to be abandoned. But you know, this is something that's going to be occurring, even if it does happen over a long period of time.
 
 [00:30:39] Art Bell:  
-But not not really. I mean, you know, when you're talking about say, I don't know, forty or fifty years, that seems like a lot of time to a mortal man, because we don't last that long. But in the in in the wider sort of whole Earth type picture, I mean, you think of things happening in tens of thousands, hundreds of thousands, millions of years.
+But not not really. I mean, you know, when you're talking about say, I don't know, forty or fifty years, that seems like a lot of time to a mortal man, because we don't last that long. But in the wider sort of whole Earth type picture, I mean, you think of things happening in tens of thousands, hundreds of thousands, millions of years.
 
 [00:31:00] Roy Spencer:  
 Oh yeah, there's no question that if this were to happen, if this does happen, if Jim Hansen is right, it is happening faster than the Earth has ever let's say the Earth has ever seen it before. I'm pretty skeptical of what we know has happened in the past. I think we have a hard enough time trying to figure out how the heck the climate system works in the last hundred years, let alone figuring out what happened ten thousand years ago based on sediments in some remote part of the Earth.
@@ -323,7 +323,7 @@ Well, of course, that's the area that I've worked in for the last fifteen years.
 Oh yes,
 
 [00:33:51] Roy Spencer:  
-It doesn't help too much. What satellites really help us do, and this is with a bunch of different satellite instruments, is to understand processes on a global basis because it's the only way we can get truly global measurements. And to understand the Earth, you really got to have global measurements. Satellites are really the only way to do it, so they provide some really unique measurements. They can't do what you can do from the ground, like you know, they can't provide the detail that you can get from a weather balloon. But at least you got the measurements everywhere on the Earth. So they really help us improve our understanding of how the climate system works. I don't think they're that good at telling us how much it's warmed or not, partly because it's only 26 years, and as it is, you know that what the satellites are telling us now is is roughly consistent with the surface thermometers. That's a finding that's going to come out in the coming few months that you'll be hearing about in the news when it comes out.
+It doesn't help too much. What satellites really help us do, and this is with a bunch of different satellite instruments, is to understand processes on a global basis because it's the only way we can get truly global measurements. And to understand the Earth, you really got to have global measurements. Satellites are really the only way to do it, so they provide some really unique measurements. They can't do what you can do from the ground, like you know, they can't provide the detail that you can get from a weather balloon. But at least you got the measurements everywhere on the Earth. So they really help us improve our understanding of how the climate system works. I don't think they're that good at telling us how much it's warmed or not, partly because it's only 26 years, and as it is, you know that what the satellites are telling us now is roughly consistent with the surface thermometers. That's a finding that's going to come out in the coming few months that you'll be hearing about in the news when it comes out.
 
 [00:34:50] Art Bell:  
 No kidding,
@@ -353,13 +353,13 @@ Yeah, well, to within you know our ability to measure these things, you know, th
 What was the argument, Doctor, of those who were arguing that there was an inconsistency between the two? What were they trying to suggest?
 
 [00:35:45] Roy Spencer:  
-Okay, the the argument was that the way we understand the atmosphere to work on monthly or longer time scales over big areas, if the surface warms, the troposphere, the lowest part of the atmosphere, let's say the bottom 10 kilometers, should warm at least that much. In other words, the warming gets amplified with height in the atmosphere.
+Okay, the argument was that the way we understand the atmosphere to work on monthly or longer time scales over big areas, if the surface warms, the troposphere, the lowest part of the atmosphere, let's say the bottom 10 kilometers, should warm at least that much. In other words, the warming gets amplified with height in the atmosphere.
 
 [00:36:09] Art Bell:  
 Right.
 
 [00:36:10] Roy Spencer:  
-And what we were seeing was the opposite. If we took the thermometer data and the satellite data at face value, it looked like the satellite was warming much less than the thermometer data. And some we were the only ones for a long time, John and I, that that did this global temperature monitoring. It was a kind of thing that was too important for only to have one have only one group work on it.
+And what we were seeing was the opposite. If we took the thermometer data and the satellite data at face value, it looked like the satellite was warming much less than the thermometer data. And some we were the only ones for a long time, John and I, that did this global temperature monitoring. It was a kind of thing that was too important for only to have one have only one group work on it.
 
 [00:36:35] Art Bell:  
 Sure.
@@ -413,7 +413,7 @@ I think when he finally put together a model explanation that basically highligh
 Of course,
 
 [00:40:39] Roy Spencer:  
-He assumes there are certain positive feedbacks going on in the climate system, and then you know you you run these models out into the future to see how much it's going to warm. Well, you know, depending on what you put in for the feedbacks, you can get warming from anywhere from 2 degrees Fahrenheit to you know 12 degrees Fahrenheit by the end of this century. It's a huge range.
+He assumes there are certain positive feedbacks going on in the climate system, and then you know you run these models out into the future to see how much it's going to warm. Well, you know, depending on what you put in for the feedbacks, you can get warming from anywhere from 2 degrees Fahrenheit to you know 12 degrees Fahrenheit by the end of this century. It's a huge range.
 
 [00:41:00] Art Bell:  
 Well, let's talk about feedbacks a little bit. I mentioned the one with the water melting at the North Pole. What other possible feedbacks would be considered in that kind of modeling, Doctor?
@@ -458,7 +458,7 @@ Sure.
 And he's worked on this a long time and put a lot of work into his model, so I can completely understand him believing it. And in fact, his may be the best model out of the twenty or so models that are run around the world, you know, to tackle this problem.
 
 [00:44:30] Art Bell:  
-Well, is there any objective evidence that it is the best? I've seen it referred to as the best by some. Is that is that likely?
+Well, is there any objective evidence that it is the best? I've seen it referred to as the best by some. Is that likely?
 
 [00:44:39] Roy Spencer:  
 Well, I don't know how you would say best because you know if the trouble is is that you know we've had some up and down temperature fluctuations in the last hundred years. Just a few, they can be explained in probably an infinite number of ways, but since we really don't know the natural variability, what we do is we use the tools that we have, which is basically increasing carbon dioxide, changes in aerosols, either man-made aerosols or volcanic aerosols, and a few other processes that we think we understand. And if you put them together in a certain way, you can pretty much explain what's happened in the last hundred years globally, for the global average temperature fluctuations. Now, is that really what caused it? We don't know. You know, you come up with one possible explanation, but the system is the climate system. I think is so complex. I don't have a whole lot of faith that that is the the what's going on. Also, even and even if it is, it could be that in the future, once we warm up a certain amount more, that some unknown feedback kicks in and brings us back toward equilibrium. I think that there's just a lot of uncertainty.
@@ -467,13 +467,13 @@ Well, I don't know how you would say best because you know if the trouble is is 
 Well, I've heard it say Mother Nature doesn't get angry; she gets even. And you know,
 
 [00:46:01] Roy Spencer:  
-So well that's that's a that's a cute phrase. But I think, for the most part, the climate system is pretty darn resilient.
+So well that's a cute phrase. But I think, for the most part, the climate system is pretty darn resilient.
 
 [00:46:08] Art Bell:  
 Well, it kind of referred to what you said, though. It really means there's no actual intelligence saying, "Look, I've got to correct this." It's just a system, as you put it, of feedback that once something is out of balance in one way, I guess the climate finds a way to reverse that process.
 
 [00:46:28] Roy Spencer:  
-Yes, right. That's that's my belief.
+Yes, right. That's my belief.
 
 [00:46:31] Art Bell:  
 Getting even, that's what the getting even part is. And I, you know, I guess we can all hope that's true. Although I don't know what Mother Nature might do to restore that balance from our perspective. I suppose that could be not not a happy situation.
@@ -488,7 +488,7 @@ Yes,
 You know so many people think, oh well, they want to blame global warming for the whole thing. Well, I'm sorry. Category four and five hurricanes have always occurred. They always will occur. They're going to hit land occasionally. Maybe they'll get worse with global warming. Maybe they won't. But I could see that that maybe they will. But you still have to be prepared for a category four or five hurricane because they're going to hit with or without the help of mankind.
 
 [00:47:42] Art Bell:  
-I'm sure you're correct. But I I recall watching who I thought was a very good meteorologist on CNN, though somewhat temperamental, but very good, and he was just astounded at the rapid pressure drop. In fact, down at one point to a pressure that had never been measured before, and how quickly it got there, he was just shaking his head, going, "Oh my God!" And it's aimed, you know, right at this warm water ahead of it, and so forth and so on.
+I'm sure you're correct. But I recall watching who I thought was a very good meteorologist on CNN, though somewhat temperamental, but very good, and he was just astounded at the rapid pressure drop. In fact, down at one point to a pressure that had never been measured before, and how quickly it got there, he was just shaking his head, going, "Oh my God!" And it's aimed, you know, right at this warm water ahead of it, and so forth and so on.
 
 [00:48:13] Roy Spencer:  
 Yeah, well, that's happened. That typically happens more in the Pacific. There's been, you know, that's where the biggest hurricanes, and of course they're called typhoons there, have occurred. You know, with those rapid pressure drops and the lowest pressures ever recorded. But remember, it hasn't been that many years that they've been flying into these things and measuring these pressures. I think we really don't know how many tropical storms there were before, let's say around 1970, when we were starting to get more routine satellite data.
@@ -521,7 +521,7 @@ But because of the effects of water and weather systems, we have what we current
 So weather is very, very important to our survival.
 
 [00:50:29] Roy Spencer:  
-Yeah. So you you got to have hurricanes.
+Yeah. So you got to have hurricanes.
 
 [00:50:32] Art Bell:  
 Yes. Well,
@@ -536,13 +536,13 @@ I guess some nice
 When they hit you.
 
 [00:50:36] Art Bell:  
-Yeah, they're not. And and some people, doctor, would say, well, that's why we're having these really horrible hurricanes because it is warmer and so the air conditioner is cranked up harder. But but of course you would say nonsense.
+Yeah, they're not. And some people, doctor, would say, well, that's why we're having these really horrible hurricanes because it is warmer and so the air conditioner is cranked up harder. But of course you would say nonsense.
 
 [00:50:52] Roy Spencer:  
 Well, I would say okay. So mankind has made it warmer in the Atlantic, but not in the Pacific, because you know they're below normal for typhoons. Again, we know that there's been these cycles, these natural cycles in the net in the general circulation of the atmosphere that changes not just the temperature, but the wind shear conditions. It takes more than warm sea surface temperatures to build a hurricane. Otherwise, they'd have hurricanes in the Arabian Sea, in the Mediterranean Sea, and in other areas where there aren't ever any hurricanes because the wind shear conditions aren't right. So it just was, you know, this last year everything came together perfect, if you want to put it that way, for a lot of hurricanes.
 
 [00:51:36] Art Bell:  
-Yeah, this story from the Boston Globe ends this way. It says you can argue with Hansen if you want, but you better bring along pretty a pretty big data set with you. He's been right so far. Now, is that is that fair to say?
+Yeah, this story from the Boston Globe ends this way. It says you can argue with Hansen if you want, but you better bring along pretty a pretty big data set with you. He's been right so far. Now, is that fair to say?
 
 [00:51:52] Roy Spencer:  
 Yeah, he. I think he's been predicting increasing, sort of you know increasing temperatures for the last ten years. That you know each on average each year was probably going to be warmer than the previous one.
@@ -587,7 +587,7 @@ Yeah. Well, the
 Nothing can go wrong.
 
 [00:54:12] Roy Spencer:  
-Yeah. Okay. Well, I I will predict quite firmly that we will never have that technology. Oh, that's my prediction.
+Yeah. Okay. Well, I will predict quite firmly that we will never have that technology. Oh, that's my prediction.
 
 [00:54:21] Art Bell:  
 Really?
@@ -596,7 +596,7 @@ Really?
 Yes.
 
 [00:54:22] Art Bell:  
-And and you base that on what the expense to get it there, or the or the danger?
+And you base that on what the expense to get it there, or the danger?
 
 [00:54:27] Roy Spencer:  
 The danger. Maybe they can get around the danger, but they can't get around the expense. You know, maybe someday they'll put up some test thing. You know, that only covers you know a few hundred square yards or something like that of collector area. I mean, face it, you need to have huge areas covered to get any amount of of energy, you know the the amount of sunlight falling on a square foot of area, even out in outer space, isn't that big. You know you got to have huge areas of collectors to make a dent in our energy needs. I just attended an annual briefing by ExxonMobil, and this is done by all of the petroleum companies, where they predict where they think energy use is going to go in the next 25 years, what countries are going to be growing in their needs, and where that energy is going to come from. And basically, petroleum, coal is are the two major things. The renewables are going to be increasing rapidly. You know, like solar and wind.
@@ -620,7 +620,7 @@ Two cars in every garage in Shanghai, and you know wherever. I'm sure that's wha
 Yeah.
 
 [00:56:20] Art Bell:  
-So. It it comes down to, I guess, a matter of who's right. There's one other thing I want to ask you about. We're we're at a break point. Can you afford to, just stay a few more moments?
+So. It comes down to, I guess, a matter of who's right. There's one other thing I want to ask you about. We're at a break point. Can you afford to, just stay a few more moments?
 
 [00:56:32] Roy Spencer:  
 Sure.
@@ -629,7 +629,7 @@ Sure.
 Okay. Not fret. Open lines coming up directly after this segment with Dr. Spencer. Just way too good an opportunity not to take advantage of. And by the way, Dr. Spencer, you have a website, don't you?
 
 [00:56:58] Roy Spencer:  
-Ah, yeah, I've got a few. I guess the two that I enjoy the most these days, one is called `ecoenquirer.com`, which is sort of an environmental satire website. All the stories there-they're-they're faux news stories on environmental topics, and it's up to the people reading them to see whether they're true or not. I'll give you a hint: I made them all up, but people can't tell half the time which ones are made up. And then also `weatherstreet.com` is a nice forecasting site that me and another guy put together. It doesn't have all those flashing ads and stuff that bug you so much on the big weather website. So those are the two, `ecoenquirer.com` and `weatherstreet.com`.
+Ah, yeah, I've got a few. I guess the two that I enjoy the most these days, one is called `ecoenquirer.com`, which is sort of an environmental satire website. All the stories there-they're faux news stories on environmental topics, and it's up to the people reading them to see whether they're true or not. I'll give you a hint: I made them all up, but people can't tell half the time which ones are made up. And then also `weatherstreet.com` is a nice forecasting site that me and another guy put together. It doesn't have all those flashing ads and stuff that bug you so much on the big weather website. So those are the two, `ecoenquirer.com` and `weatherstreet.com`.
 
 [00:57:47] Art Bell:  
 `weatherstreet.com`. Well, they'll take a lot of hits now, so I hope you're ready.
@@ -638,7 +638,7 @@ Ah, yeah, I've got a few. I guess the two that I enjoy the most these days, one 
 Yeah, please don't bring down the servers, though.
 
 [00:57:53] Art Bell:  
-We we have brought down some of the best, doctor.
+We have brought down some of the best, doctor.
 
 [00:57:56] Roy Spencer:  
 Oh, I'll bet you have.
@@ -674,13 +674,13 @@ Exactly.
 And if somebody could identify a system, you know, in the right stage where you didn't know which way it was going to go, if you put enough energy in there in the right places with, and all I can think of is nuclear weapons, which you wouldn't want to do, it might be possible to nudge it in one direction. So that's the only reason why I'm willing to admit that yes, you might be able to do something in the future, but to make it do what you want it to do, I don't know.
 
 [01:02:18] Art Bell:  
-Okay, and that leads me to another question: whether it's HAARP or whether it's an attempt to control the weather or anything else that science does. How comfortable are you with the oversight and the ethics? I've I've seen scientists do some pretty strange things. It's kind of like when you get down to the very end and you're ready to push the button. Do you press it or not? And more times, you know, the scientists without thinking about possible larger societal consequences inevitably push the button.
+Okay, and that leads me to another question: whether it's HAARP or whether it's an attempt to control the weather or anything else that science does. How comfortable are you with the oversight and the ethics? I've seen scientists do some pretty strange things. It's kind of like when you get down to the very end and you're ready to push the button. Do you press it or not? And more times, you know, the scientists without thinking about possible larger societal consequences inevitably push the button.
 
 [01:02:52] Roy Spencer:  
 Oh well, they don't give me any buttons to push at work, so I don't get to do that fun stuff.
 
 [01:02:58] Art Bell:  
-But but but you see the basis of my question.
+But you see the basis of my question.
 
 [01:03:01] Roy Spencer:  
 Yeah, I see what you're saying. Well, there's no question that. Well, okay. In a general sense, I will say that probably just about any technology that we've developed can be used for good or evil.
@@ -728,10 +728,10 @@ I had a guest on. I had a guest on who said, "Look, it was nothing more than som
 That sounds like the most plausible explanation to me, based on my experience with NASA.
 
 [01:06:26] Art Bell:  
-You think he'll? Do you think he he will now even even further increase the strident tone that he's had lately, or how do you?
+You think he'll? Do you think he will now even even further increase the strident tone that he's had lately, or how do you?
 
 [01:06:35] Roy Spencer:  
-He's had a pretty strident tone lately. Oh yeah. Hard for me to imagine it getting more severe than it is now, but who knows? You know, he's on a mission. He's he's trying to save the world. I understand what he's what he's trying to do.
+He's had a pretty strident tone lately. Oh yeah. Hard for me to imagine it getting more severe than it is now, but who knows? You know, he's on a mission. He's trying to save the world. I understand what he's trying to do.
 
 [01:06:49] Art Bell:  
 Well, there has to be some percentage of chance that he is right, and if he is right.
@@ -740,7 +740,7 @@ Well, there has to be some percentage of chance that he is right, and if he is r
 I have no idea what that percentage is, though.
 
 [01:06:57] Art Bell:  
-Well, right, but but if he is right, then of course the world is in some degree of fairly serious trouble, and raising his voice to that degree, you said it earlier. You'd probably have done the same thing if you believed as he did or does.
+Well, right, but if he is right, then of course the world is in some degree of fairly serious trouble, and raising his voice to that degree, you said it earlier. You'd probably have done the same thing if you believed as he did or does.
 
 [01:07:12] Roy Spencer:  
 I think I would. I think I would. I would step out there and take the chance like he did. Yes.
@@ -749,7 +749,7 @@ I think I would. I think I would. I would step out there and take the chance lik
 Since you're not testifying now before Congress, you really could answer that question here if you wish to.
 
 [01:07:26] Roy Spencer:  
-Well, no, actually I I can because now that I've you know given testimony. Now, since I'm a university employee, you know, university people, as you can tell from the news lately, get to say whatever they want to, right?
+Well, no, actually I can because now that I've you know given testimony. Now, since I'm a university employee, you know, university people, as you can tell from the news lately, get to say whatever they want to, right?
 
 [01:07:39] Art Bell:  
 Yeah, sure. Huh? Absolutely, yes. Just whisper it in my ear.
@@ -761,7 +761,7 @@ Oh.
 No, I no, I I have definite feelings about policy, and that is, let's see if I can put it in a nutshell. In order to solve this energy problem, to where we have energy sources that don't produce a lot of carbon dioxide, it is going to take research and development. It is going to take technological advancement. Which countries of the world can afford that? It's the countries that have built enough wealth to where we can invest the money into that. Now, my feeling of current legislation about restricting CO2 production; those things are going to hardly put a dent in the problem, but they are going to hurt the economies and therefore hurt our ability to do research and development to find the to finally solve these problems about how we're going to solve our energy needs in the next fifty to a hundred years.
 
 [01:08:42] Art Bell:  
-Isn't that though kind of a negative feedback situation? In other words, that the size of the problem is so gigantic that, from your point of view, what what we're doing right now is just virtually insignificant in moving towards solving it. So we aren't
+Isn't that though kind of a negative feedback situation? In other words, that the size of the problem is so gigantic that, from your point of view, what we're doing right now is just virtually insignificant in moving towards solving it. So we aren't
 
 [01:08:58] Roy Spencer:  
 Going to solve it until we develop energy technologies that are much cleaner. For instance, there are a couple of coal-fired power plants that are working now. I think one is in Texas, one is in North Dakota, that removes most of the carbon dioxide during the burning of coal. It's called a clean coal technology, and then they just pump the carbon dioxide back into the ground. So that's one possibility. And then you've heard about hydrogen, and that technology is actually farther out than I think most people realize. There are too many technical problems with it. Not the least of which is you know where do you get the hydrogen? It doesn't occur naturally. You have to make it, and that takes energy.
@@ -770,7 +770,7 @@ Going to solve it until we develop energy technologies that are much cleaner. Fo
 Well, isn't that true of most of these? In other words, even even solar panels, in mass, take energy to produce. It's oh, it's almost always going to take energy. It seems like.
 
 [01:09:52] Roy Spencer:  
-Well, now, not for solar panels. I mean, not it's all virtually all the energy you're getting. You know, you're you're not having to put energy into the system, whereas hydrogen, you know, you have to put for all the energy that you're going to get out of the hydrogen, you have to put in to create it in the first place.
+Well, now, not for solar panels. I mean, not it's all virtually all the energy you're getting. You know, you're not having to put energy into the system, whereas hydrogen, you know, you have to put for all the energy that you're going to get out of the hydrogen, you have to put in to create it in the first place.
 
 [01:10:11] Art Bell:  
 Hear, hear, the the president was touting for a time, and I guess still is the hydrogen economy. He calls it. You you feel it's not in the short term anyway.
@@ -794,7 +794,7 @@ Does it deserve? Do you think it might deserve something along the lines of a Ma
 Well, I think that makes a certain amount of sense. Yes.
 
 [01:11:50] Art Bell:  
-Huh. All right. Have you have you written? You've done a lot of writing for a lot of journals, very prestigious journals. Do you write about this sort of thing?
+Huh. All right. Have you written? You've done a lot of writing for a lot of journals, very prestigious journals. Do you write about this sort of thing?
 
 [01:12:03] Roy Spencer:  
 On policy, just in generalities. One technology that I've been real interested in, and which is apparently they're going to start construction of it in Australia soon, is called a solar chimney or solar tower.
@@ -898,7 +898,7 @@ Instead of asking questions, why don't you try and define what you say is contra
 Well, first of all, I'm not going to argue that climate change doesn't occur; it does. The issue I have with Spencer is he's blaming carbon dioxide, and what I learned back in the 70s is that the quantum physics derived from the great physics people back then, which still exist and are the greatest today. Come from Albert Einstein, Max Planck, all the people that derive the radiation of physics we use in atmospheric science.
 
 [01:20:22] Art Bell:  
-Well, but quantum physics, sir, is just-it's-it's sort of an imaginary, almost science. We're not even really there yet.
+Well, but quantum physics, sir, is just-it's sort of an imaginary, almost science. We're not even really there yet.
 
 [01:20:29] Caller 1:  
 Well, I'll just explain briefly what try to try to make this as simple as I can.
@@ -916,10 +916,10 @@ Well, Doctor Spencer did talk quite a bit about water vapor, actually.
 Well, then I must have missed that part of the conversation. However, I gathered from him that we have to do something about CO2 emissions, and I disagree with that because water vapor in the atmosphere is a hundred times more in concentration, even more than a hundred times in carbon dioxide, and the radiation physics between fourteen and six would dictate that water vapor absorbs far more than carbon dioxide, and carbon dioxide could never exceed it unless you were choking on it.
 
 [01:21:40] Art Bell:  
-Well, no, you missed that part. I mean, he really did cover that. Well, all right, With what you believe, then try and answer my question. With all that's happening, and there is a lot happening by any measure. I mean, it's now undeniable. Where do you think this is all leading, and and when?
+Well, no, you missed that part. I mean, he really did cover that. Well, all right, With what you believe, then try and answer my question. With all that's happening, and there is a lot happening by any measure. I mean, it's now undeniable. Where do you think this is all leading, and when?
 
 [01:21:57] Caller 1:  
-Well, I wish I could answer the question. There's there's so much that we don't know about what goes on in the atmosphere and from you know the sun. All of these things are very complex interactions. But there's a lot of other people that have come forth since the theories about CO2 that offer more plausible explanations than he did. And I'm referring to the latest studies that deal with cosmic rays, different radiative outputs from the sun. All these things are very likely culprits to climate change.
+Well, I wish I could answer the question. There's so much that we don't know about what goes on in the atmosphere and from you know the sun. All of these things are very complex interactions. But there's a lot of other people that have come forth since the theories about CO2 that offer more plausible explanations than he did. And I'm referring to the latest studies that deal with cosmic rays, different radiative outputs from the sun. All these things are very likely culprits to climate change.
 
 [01:22:27] Art Bell:  
 Well, I agree. I look. I don't disagree with you. I just I'm curious how strongly you feel that there's a profound change underway.
@@ -931,7 +931,7 @@ Well, there, there. I'm not convinced that it's profound because a lot of the pe
 Right,
 
 [01:23:47] Caller 1:  
-And and that was before the industrial revolution, where we were all worried about the CO2 thing. So
+And that was before the industrial revolution, where we were all worried about the CO2 thing. So
 
 [01:23:53] Art Bell:  
 All right, I think I've clearly got it. Thank you very much. Now here's what I think, and this is only my opinion. It is no more than the opinion of a talk show host. That's all it is. I think that whether you want to blame it on man or you want to blame it on natural cycles, and both are possible. That we are headed for a profound change, a big change, and I think soon, and I can feel it in every bone in my body. I felt it coming for years, and I can feel it literally in every bone in my body. A profound change in a big one, I think, is on the way. But again, that is only the opinion of a talk show host. Probably worth that and ten cents or twenty or thirty, whatever, fifty cents for a cup of coffee these days. I don't know. First time caller line, you're on the air. Good morning.
@@ -952,16 +952,16 @@ Yes.
 And they actually taught me a little bit about Earth changes.
 
 [01:25:11] Art Bell:  
-Yes. Yes. Well, I, I too have chatted with the Hopi elders, for example, and what they have to say makes what I've even said I feel in my bones almost nothing. I mean, they really see it coming.
+Yes. Yes. Well, I too have chatted with the Hopi elders, for example, and what they have to say makes what I've even said I feel in my bones almost nothing. I mean, they really see it coming.
 
 [01:25:28] Caller 2:  
 April 12, 2012, was the date that I was told. Regardless of whether that's happened or is going to happen or not.
 
 [01:25:41] Art Bell:  
-Well, what what is it you were told would happen on that date?
+Well, what is it you were told would happen on that date?
 
 [01:25:44] Caller 2:  
-Basically, that the the polarity of the Earth would shift on that date.
+Basically, that the polarity of the Earth would shift on that date.
 
 [01:25:50] Art Bell:  
 I see.
@@ -982,7 +982,7 @@ Thank you.
 Yeah, great guest yet tonight. Now, there's nothing more important topic than our environment.
 
 [01:26:57] Art Bell:  
-I believe that is true. Now, it is the most important topic. How do you feel about it? You know the question of where do you think all of this is is leading, and when?
+I believe that is true. Now, it is the most important topic. How do you feel about it? You know the question of where do you think all of this is leading, and when?
 
 [01:27:10] Caller 3:  
 Yeah, good good good good question. What what I feel is that you have a lot of people who've done a lot of research, a lot of people working for the government, and all of them have the same thing in common. They're all gagged. Okay, now a lot of them can't talk about it. Now, if it was a good thing and we're safe, they'd be talking. But they're all gagged, so that tells you there's something really wrong.
@@ -994,10 +994,10 @@ Well, they do seem to be gagged. I mean, if you listened carefully to Dr. Spence
 Exactly.
 
 [01:27:45] Art Bell:  
-You know, they're to some degree gagged. I I guess they can say the science unless their particular science points to something too dire, and then shouldn't talk about it.
+You know, they're to some degree gagged. I guess they can say the science unless their particular science points to something too dire, and then shouldn't talk about it.
 
 [01:27:57] Caller 3:  
-Exactly, and from what I can see, I've been looking at maps for many years on the internet, and and I've looked at the I don't know if you've looked at the polar caps and looked at how the white widening of the so called hole in ozone is widening. Okay.
+Exactly, and from what I can see, I've been looking at maps for many years on the internet, and I've looked at the I don't know if you've looked at the polar caps and looked at how the white widening of the so called hole in ozone is widening. Okay.
 
 [01:28:12] Art Bell:  
 Yes.

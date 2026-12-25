@@ -151,7 +151,7 @@ He was a really, really hot property.
 Oh, he! Everybody in the world wanted him.
 
 [00:15:59] Art Bell:  
-Well, then the question, obvious question, is this movie that was before its time. How in the world did Chris- did Chris view it the same way when he was presented with the script?
+Well, then the question, obvious question, is this movie that was before its time. How in the world did Chris view it the same way when he was presented with the script?
 
 [00:16:10] Stephen Simon:  
 He did, and he was so wonderful about it. You know, when you get to be- when you have that kind of mercurial rise, you're surrounded by a lot of people who want to protect you, and in so doing, protect themselves.
@@ -1018,7 +1018,7 @@ I had that watch, and it disappeared.
 It disappeared.
 
 [01:33:24] Stephen Simon:  
-I had that watch, and it disappeared. And I, I'm not going to make any more of it than that. I'm just going to say that it disappeared.
+I had that watch, and it disappeared. And I'm not going to make any more of it than that. I'm just going to say that it disappeared.
 
 [01:33:32] Art Bell:  
 Okay, we'll leave it at that. Oh my! First-time caller line. You're on the air with Stephen Simon. Hi.

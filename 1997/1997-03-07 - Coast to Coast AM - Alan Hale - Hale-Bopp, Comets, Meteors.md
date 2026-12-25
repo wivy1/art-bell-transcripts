@@ -95,7 +95,7 @@ The I did one other check is I wanted to see if there were any known comets in t
 I bet.
 
 [00:09:16] Alan Hale:  
-I've got I've got an object. It doesn't seem to be anything listed at that position either-galaxies or or comets or anything. I actually did send a tentative email to the Central Bureau telling them I had a possible comet at that point, and then I went outside and looked through the eyepiece of the telescope, and I saw beyond all doubt that the thing had moved. So I knew I had a comet at this point.
+I've got I've got an object. It doesn't seem to be anything listed at that position either-galaxies or comets or anything. I actually did send a tentative email to the Central Bureau telling them I had a possible comet at that point, and then I went outside and looked through the eyepiece of the telescope, and I saw beyond all doubt that the thing had moved. So I knew I had a comet at this point.
 
 [00:09:36] Art Bell:  
 So now you know you've got a comet. At this point, one question would be: Why does Alan Hale get to discover a comet when there's all these great big university telescopes out there, I mean gigantic telescopes, and yet Alan Hale in his backyard is finding this comet, and they're not. How come?
@@ -137,7 +137,7 @@ But too
 Excited, I'm sure.
 
 [00:11:29] Alan Hale:  
-Yeah, but we had a. I had an unfair advantage over Tom. I, I work at home. My computer is here. I went inside and sent an email. I mean, it's pretty quick. Tom was in the desert, 90 miles away from anywhere, and had to hop into his car and drive home and send a telegram. So my report beat his by a few hours.
+Yeah, but we had a. I had an unfair advantage over Tom. I work at home. My computer is here. I went inside and sent an email. I mean, it's pretty quick. Tom was in the desert, 90 miles away from anywhere, and had to hop into his car and drive home and send a telegram. So my report beat his by a few hours.
 
 [00:11:45] Art Bell:  
 Ah. So I take it at some point then, after they had come back to you and told you, oh yes, you found a comet. Guess what, folks? You found a comet. Then how do they arbitrate? What the comet is to be called, who, the namesake, how it all shakes out, who arbitrates that?
@@ -179,7 +179,7 @@ So and
 So that be it.
 
 [00:15:06] Alan Hale:  
-We had a handle within a month or so. That yeah, the the activity we're seeing is driven by carbon monoxide. The question that I think was in a lot of my minds then was, well, is this really just a carbon monoxide rich comet? How's the water ratio compared to carbon monoxide? So we had to wait about a year before we really started seeing water kick in in earnest, which it did.
+We had a handle within a month or so. That yeah, the activity we're seeing is driven by carbon monoxide. The question that I think was in a lot of my minds then was, well, is this really just a carbon monoxide rich comet? How's the water ratio compared to carbon monoxide? So we had to wait about a year before we really started seeing water kick in in earnest, which it did.
 
 [00:15:28] Art Bell:  
 How big is Hale-Bopp?
@@ -209,7 +209,7 @@ Still a pretty big piece of ice. Again, 40 was the most likely value. Again, put
 Mm-hmm.
 
 [00:17:04] Alan Hale:  
-But it could be quite a bit smaller. Depends on how much the surface is active, and and a lot of things that we really can't tell. We had to make a few assumptions.
+But it could be quite a bit smaller. Depends on how much the surface is active, and a lot of things that we really can't tell. We had to make a few assumptions.
 
 [00:17:13] Art Bell:  
 All right. To dispel all rumors that have been floating around on the internet for a long time, I have a little stack of them here that talk about course corrections.
@@ -251,7 +251,7 @@ I'm not sure I entirely agree with that contention, although I guess I have a bi
 Well, when I said that, I guess I meant I don't see it. Well, all right, you give me the name. What was the name of that big comet that pooped out?
 
 [00:22:10] Alan Hale:  
-You-you may be referring to Comet Kohoutek back in the early 1970s.
+You may be referring to Comet Kohoutek back in the early 1970s.
 
 [00:22:14] Art Bell:  
 I certainly am.
@@ -269,10 +269,10 @@ Yeah. Although I don't know how much-I don't remember how long before its actual
 Yeah.
 
 [00:22:53] Alan Hale:  
-Until fairly recently, now my my experience is now is that the press is discovering this thing, and I have had the phone calls and interviews with CNN. With I've had discussions with and some of the networks already, some of the major news magazines and so on. So it is starting to get some publicity right now. Of course, here we are approaching peak display within the next month or so.
+Until fairly recently, now my experience is now is that the press is discovering this thing, and I have had the phone calls and interviews with CNN. With I've had discussions with and some of the networks already, some of the major news magazines and so on. So it is starting to get some publicity right now. Of course, here we are approaching peak display within the next month or so.
 
 [00:23:18] Art Bell:  
-All right, that that is the next question. What what is your what what's forecast? If you can do a comet forecast,
+All right, that is the next question. What is your what what's forecast? If you can do a comet forecast,
 
 [00:23:25] Alan Hale:  
 Okay. Keep in mind, there's always an amount of guesswork involved, and as my good friend David Levy, who's the Levy in Shoemaker-Levy 9, by the way, he has a quote that I really love to use, and that's, "Comets are like cats; they have tails and they do whatever they want." And there's a lot of truth to that.
@@ -314,7 +314,7 @@ True.
 Also, usually a comet will have its best dust tail development after it has rounded the sun and is heading back out.
 
 [00:24:46] Art Bell:  
-Can I ask a dumb pedestrian question? When when you're looking at the comet and it is closer to the horizon, would it be true that you're looking through an awful lot more atmosphere than when it gets up higher and you're looking more or less not straight up but more or less vertically?
+Can I ask a dumb pedestrian question? When you're looking at the comet and it is closer to the horizon, would it be true that you're looking through an awful lot more atmosphere than when it gets up higher and you're looking more or less not straight up but more or less vertically?
 
 [00:25:05] Alan Hale:  
 Yes. So comet is, and for all objects in the sky for that matter, are more prominent when they're above the horizon. So you're not looking through as much crud.
@@ -340,10 +340,10 @@ Exactly.
 Yeah, if you've got
 
 [00:27:11] Art Bell:  
-Actually, actually, it was brighter and much more of a pinpoint with the telescope, more like a star, frankly. With and then, of course, I could see the coma, but I was right in the middle of it. So, so you're correct about that.
+Actually, actually, it was brighter and much more of a pinpoint with the telescope, more like a star, frankly. With and then, of course, I could see the coma, but I was right in the middle of it. So, you're correct about that.
 
 [00:27:23] Alan Hale:  
-Yeah, in fact, if you if you you might have also seen there's a lot of jets going off in in that comet, incredible amount of activity going on.
+Yeah, in fact, if you if you you might have also seen there's a lot of jets going off in that comet, incredible amount of activity going on.
 
 [00:27:31] Art Bell:  
 As a matter of fact, Doctor, the recent space shuttle mission, there was radio commentary, and others have said that they see two tails. Can that be?
@@ -370,7 +370,7 @@ Fascinating.
 Yeah.
 
 [00:29:01] Art Bell:  
-And there were some early pictures taken of the comet that could use some explaining. One was on the Hale-Bopp dot com site itself, called Hale-Bopp's Eyes. What's What's your best take? what that was. It seemed to show two equally bright comets side by side.
+And there were some early pictures taken of the comet that could use some explaining. One was on the Hale-Bopp dot com site itself, called Hale-Bopp's Eyes. What's your best take? what that was. It seemed to show two equally bright comets side by side.
 
 [00:29:21] Alan Hale:  
 I took a brief look at that picture. My feeling is that that was just probably an artifact in the electronic CCD camera that was used. I happened to be looking at the comet that very same night that that photo was taken, and I didn't see anything unusual about it. So, more than likely, at least my my feeling is, is that it was just an artifact, a cosmic ray hits, an artifact in the processing of CCD images. I'm not an expert really in taking CCD images, but I've taken some, and a lot of cosmic ray hits, just glitches in the software can produce things like this. So, it's not not all that unusual.
@@ -436,7 +436,7 @@ Although, depending on how the results are, the Martian fossils that were putati
 Creation, evolution, common, not rare. okay. Enter the comet. Now, is it possible that a comet? Remember when you were a kid and you had a daisy and you went and the seeds went everywhere? is a comet possibly a sort of a Johnny, a universal Johnny Appleseed, delivering the seeds of life?
 
 [00:36:44] Alan Hale:  
-Oh, that idea has been batted around occasionally. I don't think there's a lot of support or a lot of evidence for that particular idea. One idea which does have some support among among a lot of astronomers is we know that one of the primary constituents of a comet is water.
+Oh, that idea has been batted around occasionally. I don't think there's a lot of support or a lot of evidence for that particular idea. One idea which does have some support among a lot of astronomers is we know that one of the primary constituents of a comet is water.
 
 [00:37:02] Art Bell:  
 Right.
@@ -445,7 +445,7 @@ Right.
 We know that the Earth has a fair amount of water, and we know that the Earth was formed by the colliding of these chunks that I was referring to a few minutes ago over a period of tens to hundreds of millions of years. And of course, during millions of years, but that have elapsed since its formation, we know that comets have hit it, and the comets have delivered water. They must have delivered water since that's what they're made of to the Earth, so it is very possible that at least some amount of the Earth's water that we have right now is due to cometary impacts over its history.
 
 [00:37:39] Art Bell:  
-Is there any other way you can imagine that there what there there appears to be water on the Moon?
+Is there any other way you can imagine that there what there appears to be water on the Moon?
 
 [00:37:45] Alan Hale:  
 That seems that would be the by far the most likely source of it. Keeping in mind that the reports that came out last year, which I'm sure are the ones that you're referring to, the Clementine data.
@@ -454,7 +454,7 @@ That seems that would be the by far the most likely source of it. Keeping in min
 Huh. We haven't verified that that's water ice yet. We've got an interesting radar signal. In fact, it was the result of a deliberate search, but that's really all it is right now. Now, the Lunar Prospector mission, which is supposed to be launched later this year, is designed to verify that one way or the other, whether or not we're actually seeing water ice on the at the Moon's south pole, if we do, cometary impacts is almost certainly where that water came from.
 
 [00:38:21] Art Bell:  
-How how big were the chunks of Shoemaker-Levy 9 as compared to what we believe the size of Hale-Bopp to be?
+How big were the chunks of Shoemaker-Levy 9 as compared to what we believe the size of Hale-Bopp to be?
 
 [00:38:31] Alan Hale:  
 Hale-Bopp appears to be much larger.
@@ -469,7 +469,7 @@ Yeah, the largest chunk which hit Jupiter from Shoemaker-Levy 9, there's been I'
 One kilometer.
 
 [00:38:47] Alan Hale:  
-Yeah, not not all that big, really. Of course, there was twenty some chunks of various sizes, and that was about the largest one. So the overall object may have been three or four kilometers or so.
+Yeah, not all that big, really. Of course, there was twenty some chunks of various sizes, and that was about the largest one. So the overall object may have been three or four kilometers or so.
 
 [00:38:58] Art Bell:  
 Okay, well check me if I'm wrong, but I believe that I read somewhere that the marks left on Jupiter that we were able to observe from these impacts were some of which were the size of Earth.
@@ -577,13 +577,13 @@ And
 All right, comets are said. Now this this is mythology and legend and Native American lore, but obviously comets are said to be harbingers of change. And I'm sure you get a lot of that. Could there, you know, at the basis, at the bottom of a lot of what is called myth, there's some grain of truth. And let's see, comets as harbingers of change. Where might such a myth have come from?
 
 [00:46:19] Alan Hale:  
-Actually, it's not that hard to understand. Put yourself back in the shoes of someone who was living, say, five or six hundred years ago. there the people then were familiar, of course, with the the normal nighttime star patterns that we that they saw and that we see today.
+Actually, it's not that hard to understand. Put yourself back in the shoes of someone who was living, say, five or six hundred years ago. there the people then were familiar, of course, with the normal nighttime star patterns that we that they saw and that we see today.
 
 [00:46:34] Art Bell:  
 Right.
 
 [00:46:35] Alan Hale:  
-They were familiar with the planets. They knew the planets moved against the background stars, but people had known of the planets for centuries at a time. Their motions were understood. Now imagine here's this bright, impressive comet. You you yourself are well aware of how impressive Hale-Bopp has been.
+They were familiar with the planets. They knew the planets moved against the background stars, but people had known of the planets for centuries at a time. Their motions were understood. Now imagine here's this bright, impressive comet. You yourself are well aware of how impressive Hale-Bopp has been.
 
 [00:46:51] Art Bell:  
 Oh yes.
@@ -733,7 +733,7 @@ Well, I'm not really sure I can comment on that because I'm not really familiar 
 Yes.
 
 [00:55:10] Alan Hale:  
-Would not the the Sun produce energy because the Sun itself is traveling through space?
+Would not the Sun produce energy because the Sun itself is traveling through space?
 
 [00:55:15] Art Bell:  
 Yes, I would think so.
@@ -745,7 +745,7 @@ Yeah, and of course we do. We do know the Sun gives off X rays, but that's throu
 Well, if it's a snowball and there's water and there's various things. It's just hard to imagine where X rays would come from. They're a very short wavelength. Yeah,
 
 [00:55:39] Alan Hale:  
-It probably has to do with some of the ionization processes that are going on. Again, as these substances like the water, some of the other substances like carbon monoxide and these other volatiles that I was talking about, as they ionize, we may be seeing an ionization effect. But I'm just kind of speculating in the dark right here, so don't don't put too much.
+It probably has to do with some of the ionization processes that are going on. Again, as these substances like the water, some of the other substances like carbon monoxide and these other volatiles that I was talking about, as they ionize, we may be seeing an ionization effect. But I'm just kind of speculating in the dark right here, so don't put too much.
 
 [00:56:00] Art Bell:  
 Oh, that's fine. Oh, look, this is the home of that. Feel free. What do you think of the idea of a space mission? We don't seem to have many space goals these days anymore.
@@ -763,7 +763,7 @@ I think it'd be fascinating. That has been investigated in some of the better sc
 Could it be done?
 
 [00:56:45] Alan Hale:  
-It certainly could be. The question is: Is do we have the willpower to to do so?
+It certainly could be. The question is: Is do we have the willpower to do so?
 
 [00:56:54] Art Bell:  
 The political will-that's and the money-that's an entirely different question.
@@ -772,7 +772,7 @@ The political will-that's and the money-that's an entirely different question.
 Yes, it is.
 
 [00:56:58] Art Bell:  
-Are you are you saddened as I am by the the great pullback that we've made since the Apollo days,
+Are you saddened as I am by the great pullback that we've made since the Apollo days,
 
 [00:57:05] Alan Hale:  
 I would certainly have to say that I am. Of course, I was-I'm giving away a secret here-but I was 11 years old when Armstrong and Apollo, or Armstrong and Apollo, Armstrong and Aldrin. It's early in the morning here. Walked on the moon, and of course I was raised during-I was in elementary school during the '60s, and of course this was after Sputnik, and which kind of scared the pants off for the Americans.
@@ -793,7 +793,7 @@ Yeah, in fact, I'm, I am right now. I'm about a month or two older than Neil Arm
 Well, that's true.
 
 [00:58:39] Alan Hale:  
-Yeah, it was driven by politics. Beat the Russians. I mean, that was the whole goal of Apollo: was beat the Russians. And we we got a lot of tremendous good science from Apollo, but that was not the reason it was done.
+Yeah, it was driven by politics. Beat the Russians. I mean, that was the whole goal of Apollo: was beat the Russians. And we got a lot of tremendous good science from Apollo, but that was not the reason it was done.
 
 [00:58:51] Art Bell:  
 There also was a news story in the last couple of days. Just in case we do happen to go back to Mars, and we're making some attempts now, and collect samples, that those samples on return would have to be quarantined because they're worried about infection of Earth by some microbial agent from Mars. Is that is that a prudent thing to do?
@@ -835,7 +835,7 @@ Yeah, you're not going to blow it to smithereens. The best you could probably do
 Oh, really?
 
 [01:05:07] Alan Hale:  
-That's something. Once once you identify an object and you calculate its orbit, you can compute its orbit for an indefinite period of time to the future.
+That's something. Once you identify an object and you calculate its orbit, you can compute its orbit for an indefinite period of time to the future.
 
 [01:05:14] Art Bell:  
 All right. I've never been shot with a bullet, but I am told that when you are, you you never hear the the rifle shot from the bullet that hits you, and and and the asteroids might be a little bit like that ones that are headed directly for you. Are they harder to see?
@@ -865,7 +865,7 @@ That's oversimplified because the moon is a fairly black object, but it does ref
 It's true,
 
 [01:06:06] Alan Hale:  
-But it only-I don't remember the exact percentage here, but I think it's something like-it's less than ten percent, maybe as low as four percent of the the light that the sunlight that goes on the moon. So yeah, the moon is still a bright object in our sky.
+But it only-I don't remember the exact percentage here, but I think it's something like-it's less than ten percent, maybe as low as four percent of the light that the sunlight that goes on the moon. So yeah, the moon is still a bright object in our sky.
 
 [01:06:19] Art Bell:  
 You know something about our space program? If there were an object out there, and let's say we had weeks of warning, several weeks of warning might be reasonable. Are we? And it occurred right now, today we found it. Would we be able to do anything significant about it?
@@ -937,7 +937,7 @@ You know, I get that question all the time, and I never really sit and bother to
 Oh, that's really fast.
 
 [01:10:18] Alan Hale:  
-When it's closest to the sun at the beginning of April, that that will increase to I believe 26 miles per second.
+When it's closest to the sun at the beginning of April, that will increase to I believe 26 miles per second.
 
 [01:10:23] Art Bell:  
 Mmm.
@@ -976,7 +976,7 @@ All right, there have been reports of of radio emissions, and I'm not now talkin
 Yes. And and almost all objects in space emit radio waves. The sun, Jupiter, numerous stars, and and so on, and comets as well. In fact, as the comet is getting closer to the sun and starts to feel sun's heat, we have some physical and chemical activity going on, and some of the emissions that we see are actually in the radio part of the spectrum. In fact, it was observations in that part of the spectrum which were the first indications we had that it was carbon monoxide that was giving and producing the activity. We detected carbon monoxide lines in the radio part of the spectrum.
 
 [01:13:01] Art Bell:  
-Can you tell us what part of the radio spectrum those emissions were were most easily observed in?
+Can you tell us what part of the radio spectrum those emissions were most easily observed in?
 
 [01:13:07] Alan Hale:  
 Oh boy, I don't have that off the top of my head. I believe it was in what we would almost call the microwave part of the spectrum. If any of my astronomy friends are hearing me, they might be groaning because I just honestly don't have that information in my head right now. But it's somewhere I think in a neighborhood of a few gigahertz.

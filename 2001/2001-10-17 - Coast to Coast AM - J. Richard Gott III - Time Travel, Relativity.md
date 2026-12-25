@@ -734,7 +734,7 @@ What does that mean for him? Really, nothing, right?
 Well, it's a small amount. You might say, well, human beings would have a hard time detecting it, but it's the sort of thing that can be detected very easily with an atomic clock. In fact, scientists in the '70s took an atomic clock on a plane trip east around the Earth, so that the airplane's speed added to the rotational velocity of the Earth, and when the plane came back, its atomic clock was 59 nanoseconds slow. That's a nanosecond is a billionth of a second, but this was easy for them to measure, and it was in accord with what Einstein's theory would have predicted.
 
 [00:51:25] Art Bell:  
-So, so even Einstein says time travel is possible to the future at least.
+So even Einstein says time travel is possible to the future at least.
 
 [00:51:31] J. Richard Gott III:  
 That's true. That was in Einstein's theory of special relativity, which he brought out in 1905. Time travel to the future was possible, and his theory of curved space-time, though his general theory of relativity, which is his theory that explains gravity as being a curvature of space and time, that theory opens the door, opens the possibility for time travel to the past, even.
@@ -883,13 +883,13 @@ Yeah.
 And so Thorne looked into the physics of that and with his two colleagues, and he found that if you manipulated the wormhole mouths correctly, you could make a time machine out of that. And so that's what got this great interest in time travel to the past possible, which is possible under Einstein's theory of curved spacetime.
 
 [01:05:23] Art Bell:  
-So, so then it is. I mean, the whole thing is at least scientifically plausible.
+So then it is. I mean, the whole thing is at least scientifically plausible.
 
 [01:05:31] J. Richard Gott III:  
 Yes, the way this works is that if you go faster and faster, you know, towards the speed of light, your time slows down. But there's a famous limerick that says, "There was a young lady named Bright. She traveled far faster than light. She left one day in a relative way and returned home the previous night." And so, the trouble is in special relativity, you can't beat a light beam; it's sort of the ultimate speed limit in the universe. But in general relativity, where space and time are curved, you can beat a light beam by taking a shortcut through a wormhole, or as I found, by going around the other side, going around an opposite side of a cosmic string, and you can beat a light beam to its destination.
 
 [01:06:23] Art Bell:  
-So, so again, if you were sitting in Jodie Foster's seat in front of that panel,
+So again, if you were sitting in Jodie Foster's seat in front of that panel,
 
 [01:06:27] J. Richard Gott III:  
 Yeah,
@@ -1123,7 +1123,7 @@ Fine. Then when then movies where there is travel to the past prior to when any 
 Yeah.
 
 [01:22:12] Art Bell:  
-Therefore, therefore, paradox questions are baloney. To even
+Therefore, paradox questions are baloney. To even
 
 [01:22:16] J. Richard Gott III:  
 No, well, no, paradox questions are not baloney because if I go from the year 3002
@@ -1501,7 +1501,7 @@ Well, let me ask you the question that I ask everybody and never get a good answ
 Yes.
 
 [01:53:28] Art Bell:  
-Well, my mind doesn't understand that, and I don't think many minds do understand that. How can so much come possibly from so little? It just-it-it doesn't work in the world of physics, does it?
+Well, my mind doesn't understand that, and I don't think many minds do understand that. How can so much come possibly from so little? It just doesn't work in the world of physics, does it?
 
 [01:53:44] J. Richard Gott III:  
 Well, again,

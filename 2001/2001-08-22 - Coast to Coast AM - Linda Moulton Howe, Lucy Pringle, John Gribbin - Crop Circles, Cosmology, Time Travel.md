@@ -1191,7 +1191,7 @@ Yes, hello, Art. My name is Cindu Casper. I'm from a town near San Diego, Califo
 Yes, sir.
 
 [02:13:03] Caller 7:  
-I just said two things. One thing, really quick, is I I do think it looks like a face.
+I just said two things. One thing, really quick, is I do think it looks like a face.
 
 [02:13:08] Art Bell:  
 Oh yeah.
@@ -1413,13 +1413,13 @@ I think it means that you know, we're there. Know that we're here. I mean, they 
 Well, now I would say, if you believe that, we know they are here.
 
 [02:26:01] Caller 11 (Lisa):  
-Vice versa, exactly. It's quite interesting. I know it's it's it's very vague of what I'm saying, but I'm this is the first time I've ever called in, and my boyfriend's a huge fan. But just looking at it, I mean, I've become very intrigued with your show and all the fascinating things that you do and say on your show. And just by looking at it, just it's it's something that I have honestly never seen before in my life. And
+Vice versa, exactly. It's quite interesting. I know it's very vague of what I'm saying, but I'm this is the first time I've ever called in, and my boyfriend's a huge fan. But just looking at it, I mean, I've become very intrigued with your show and all the fascinating things that you do and say on your show. And just by looking at it, just it's something that I have honestly never seen before in my life. And
 
 [02:26:29] Art Bell:  
 does it? Would you say it intrigues you? It scares you? You find it humorous? How? What kind of reaction do you have?
 
 [02:26:37] Caller 11 (Lisa):  
-More or less intriguing, maybe a little bit frightening because it's what what do other people see that we don't see?
+More or less intriguing, maybe a little bit frightening because it's what do other people see that we don't see?
 
 [02:26:45] Unknown Speaker 1:  
 Chemtrails!
@@ -1539,7 +1539,7 @@ Right. Yeah, I listened.
 Or if he did, I you know I forgot to follow up with him. My fault.
 
 [02:34:46] Caller 12:  
-Okay, and that-that's all I had.
+Okay, and that's all I had.
 
 [02:34:48] Art Bell:  
 All right, I appreciate the call, and of course, I still have the—I have all the Bugs information. Somewhere, where nobody else can get to it. I don't know. I don't know what I'm going to do about that, but I-I'm-I'm-I've been in rather deep contemplation about that for some time now. First-time caller line, you're on the air. Hello.
@@ -1602,13 +1602,13 @@ Yeah, it's very, very. You refer to the face.
 Yeah. Very unique. There, we not only share this planet with other people. You know, I'm just amazed.
 
 [02:35:54] Art Bell:  
-Okay, let's let's go back to the very first hour tonight when we had Linda Moulton Howe and the other gal from England, and we were talking about what crop circles are, and they said they think that the thinking of what crop circles are has evolved to some degree. That no, no longer, I think Linda said, do we think it's little green men necessarily-that it is-it represents some sort of consciousness, perhaps from the planet, perhaps some just sort of disincarnate intelligence of some kind. Why would such an intelligence be sending us faces?
+Okay, let's go back to the very first hour tonight when we had Linda Moulton Howe and the other gal from England, and we were talking about what crop circles are, and they said they think that the thinking of what crop circles are has evolved to some degree. That no, no longer, I think Linda said, do we think it's little green men necessarily-that it is-it represents some sort of consciousness, perhaps from the planet, perhaps some just sort of disincarnate intelligence of some kind. Why would such an intelligence be sending us faces?
 
 [02:36:37] Caller 13 (Tiffany):  
 To probably warn us that you know that they're actually here, but you-we don't know much about them. But they're-they're just giving us clues, maybe. You know, I-I talked to this one.
 
 [02:36:51] Art Bell:  
-So you-you really saw the face. It. Yeah. No mistaking it, right? It's a face.
+So you really saw the face. It. Yeah. No mistaking it, right? It's a face.
 
 [02:36:55] Caller 13 (Tiffany):  
 No.
@@ -1821,7 +1821,7 @@ Yeah. That like the exact same thing happened on a cartoon called Dragon Ball Z.
 You think they lifted that from a cartoon?
 
 [02:43:05] Caller 16 (Bobby):  
-I, I couldn't tell ya.
+I couldn't tell ya.
 
 [02:43:07] Art Bell:  
 The story I heard said that there was chuckling going on in the background.
@@ -1917,7 +1917,7 @@ on the face is a face. I mean, you can just by. I mean,
 you yeah, it hits you right in the face, doesn't it? There's no question about it.
 
 [02:45:37] Caller 18 (Jerry):  
-That's that's for sure. That thing just, I mean, you you. I zoomed back on my monitor. I have a 19 inch monitor, and I zoomed back on it, and I was just like, " Whoa,
+That's for sure. That thing just, I mean, you you. I zoomed back on my monitor. I have a 19 inch monitor, and I zoomed back on it, and I was just like, " Whoa,
 
 [02:45:46] Art Bell:  
 whoa!" He was right. Yeah. If that is real, sir, what do you think it means?
@@ -1986,7 +1986,7 @@ Same here.
 And to me, I'm like you. It looks like the head on Mars.
 
 [02:48:01] Art Bell:  
-Yeah, it does look just like the face on Mars. If you if you imagine a little erosion to go with it, as we've seen the close-ups of the new photograph with the kind of you know half feline aspects to it.
+Yeah, it does look just like the face on Mars. If you imagine a little erosion to go with it, as we've seen the close-ups of the new photograph with the kind of you know half feline aspects to it.
 
 [02:48:13] Caller 19 (Mary):  
 Uh huh.
