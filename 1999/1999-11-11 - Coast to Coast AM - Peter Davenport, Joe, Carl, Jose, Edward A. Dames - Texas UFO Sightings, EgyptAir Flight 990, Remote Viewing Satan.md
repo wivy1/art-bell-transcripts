@@ -20,10 +20,16 @@ I I have similar concerns every once in a while, but it occurs to me that we we 
 Yeah, we're going to be talking ultimately to two major airline pilots, well, pilot and I think co-pilot, who saw the same thing. I mean, this is really serious. Close encounters of the third kind. You want to report one of those things? No, not me. Or whatever it was they said. Well, tonight we're actually having the pilots, the FAA controller, who are going to report one of these things. I don't think it's ever been done before. So, at any rate, Peter, before we get to all of that, you have some even closer in breaking news, right?
 
 [00:06:32] Peter Davenport:  
-You know, yeah, I do. And when I went to bed last night at about 1:00 a.m. this morning, I was looking forward to getting up and preparing for this program. I was looking forward to a simple day. Little did I know that my wake-up call was going to be yet another call from the FAA. We have a very distinguished guest standing by, but I would like to take just a minute to share with our listeners what we might be talking about later in the program. This morning at 8 a.m. Central Central Standard Time, the FAA had a report from two executive jet pilots, and what I'd like to do is play a very short audio clip, only about 15, 16 seconds long, to share with our listeners tonight what my wake-up call was at 06:22 this morning. This was a report from Kansas City Center reporting what one of their air traffic controllers received from two executive jets, they were at one was at 39,000 feet, the other at 37,000 feet over southwestern, southeastern Missouri, just about 60 miles south of St. Louis, Missouri, my birthplace. This is what was reported to us at 0620 hours this morning. Here we go. All right.
+You know, yeah, I do. And when I went to bed last night at about 1:00 a.m. this morning, I was looking forward to getting up and preparing for this program. I was looking forward to a simple day. Little did I know that my wake-up call was going to be yet another call from the FAA. We have a very distinguished guest standing by, but I would like to take just a minute to share with our listeners what we might be talking about later in the program. This morning at 8 a.m. Central Central Standard Time, the FAA had a report from two executive jet pilots, and what I'd like to do is play a very short audio clip, only about 15, 16 seconds long, to share with our listeners tonight what my wake-up call was at 06:22 this morning. This was a report from Kansas City Center reporting what one of their air traffic controllers received from two executive jets, they were at one was at 39,000 feet, the other at 37,000 feet over southwestern, southeastern Missouri, just about 60 miles south of St. Louis, Missouri, my birthplace. This is what was reported to us at 0620 hours this morning. Here we go.
+
+[00:07:47] Art Bell:  
+All right.
 
 [00:07:47] Recorded Kansas City Center Controller:  
-Center, I've had two aircraft report a UFO sighting on frequency this morning, and I can only give you a brief description of what they saw. I do have it all on tape. I have it all on tape.
+Center, I've had two aircraft report a UFO sighting on frequency this morning, and I can only give you a brief description of what they saw. I do have it all on tape.
+
+[00:08:03] Peter Davenport:  
+I have it all on tape.
 
 [00:08:04] Art Bell:  
 Uh huh.
@@ -130,14 +136,11 @@ Why did this one get reported? Or how?
 [00:15:15] Joe:  
 Well, they have when the when we were looking for some way to report it, we've never had this come up before, and the pilot indicated they wanted to report it. The watch supervisor came up with the number to the National UFO Reporting Center, and right as he was walking up, I was thinking, "Boy, I wish I knew the number to that UFO Reporting Center." And he walked up with it, and
 
-[00:15:42] Unknown Speaker 1:  
-Well,
-
-[00:15:43] Art Bell:  
-That's great. Now and
+[00:15:42] Art Bell:  
+Well, that's great. Now-
 
 [00:15:44] Joe:  
-The ball got rolling from there.
+And the ball got rolling from there.
 
 [00:15:47] Art Bell:  
 You work for the federal government, in essence, right?
@@ -199,7 +202,7 @@ Yeah.
 [00:18:02] Art Bell:  
 All right. What I'd like to do is ask you and Peter to hold on for a moment. We'll take a break here at the bottom of the hour. I know we are running a little late, and we're going to do that in this instance because I want to be sure to get it all, all the information on the air for you. I'm Art Bell. This is Coast to Coast AM.
 
-[00:18:42] Unknown Speaker 2:  
+[00:18:42] Unknown Speaker 1:  
 All right, let's go. We'll be right back.
 
 [00:19:36] Ross Mitchell (recording):  
@@ -365,10 +368,19 @@ What I'd like to do, Art, is go back to this incident that occurred over Missour
 Right.
 
 [00:29:50] Peter Davenport:  
-This incident to sort of fill in the gaps. The first tape I played was just the original report that we received. That was followed by several hours of conversations and investigation and all sorts of things. Let me, if I may, play about an 81 second cut. This is an edited conversation I had with a supervisor who was on duty in the Kansas City Center this morning, and this is what he had to report to us after he'd been briefed on what had been reported by the actual aircraft to Kansas City Center. This is the conversation I had with a supervisor. Here we go. Good.
+This incident to sort of fill in the gaps. The first tape I played was just the original report that we received. That was followed by several hours of conversations and investigation and all sorts of things. Let me, if I may, play about an 81 second cut. This is an edited conversation I had with a supervisor who was on duty in the Kansas City Center this morning, and this is what he had to report to us after he'd been briefed on what had been reported by the actual aircraft to Kansas City Center. This is the conversation I had with a supervisor. Here we go.
 
-[00:30:35] Recorded Kansas City Center Supervisor:  
-Slightly southwest of Frankton, Missouri, a massive contrail and target. It says a puff of smoke with a puff of smoke to east, thought it was a missile. The second aircraft, this number at 37,000 feet, reported the same traffic on TCAS, but no visual. Position of second aircraft was approaching 270 or 250 radial and 20 miles off of an intersection down there called Welz. Pilots were pretty, pretty energetic, shall we say, about their their discussion. And of course, that's all on tape here at the center. If they got it on TCAS, the object must have had a transponder. Well, Sue, that's what I said. And the controller selected his all primary to try to see if he could track it primary, and he was getting no return of any sort near these aircraft that were at the visual on this airplane, object whatever it was. He said that in fact the one airplane came back to his frequency after he was given another frequency and said, "I hope you don't think we're we're goofy about this and breathing funny oxygen." But he said we definitely, everybody in the airplane saw this, and the guy said, "Well, no, that other pilot indicated he'd seen it as well."
+[00:30:35] Art Bell:  
+Good.
+
+[00:30:35] Unknown Speaker 2 (recording):  
+Slightly southwest of Frankton, Missouri, a massive contrail and target. It says a puff of smoke with a puff of smoke to east, thought it was a missile. The second aircraft, this number at 37,000 feet, reported the same traffic on TCAS, but no visual. Position of second aircraft was approaching 270 or 250 radial and 20 miles off of an intersection down there called Welz. Pilots were pretty, pretty energetic, shall we say, about their their discussion. And of course, that's all on tape here at the center.
+
+[00:31:18] Peter Davenport (recording):  
+If they got it on TCAS, the object must have had a transponder.
+
+[00:31:21] Unknown Speaker 2 (recording):  
+Well, see, that's what I said. And the controller selected his all primary to try to see if he could track it primary, and he was getting no return of any sort near these aircraft that were at the visual on this airplane, object whatever it was. He said that in fact the one airplane came back to his frequency after he was given another frequency and said, "I hope you don't think we're we're goofy about this and breathing funny oxygen." But he said we definitely, everybody in the airplane saw this, and the guy said, "Well, no, that other pilot indicated he'd seen it as well."
 
 [00:31:57] Peter Davenport:  
 What this gentleman was describing, he you can almost tell he is reading from handwritten notes that had been given to him by the actual controller who talked to these aircraft, and I'll play that tape here in just a second.
@@ -391,13 +403,13 @@ So it was close to both of them. Now something like that has got to shake the he
 [00:32:59] Peter Davenport:  
 Apparently, the crews thought this was a significant event. So he used the word energetic. Energetic was the description. I think I would be energetic too. The object looked like a missile. I don't know what that means. Of course, there are many different types of missiles. But in these few remaining minutes before the top of the hour, right? Let me go to about a minute and forty-second long cut. This is what the air traffic controller actually had to report to us. He is the gentleman who actually talked to the two flight crews this morning. This is what he had to report about the incident. So here we go.
 
-[00:33:39] Recorded Kansas City Center Controller:  
+[00:33:39] Unknown Speaker 3 (recording):  
 Well, I was working the sector, and this Learjet asked if I had any traffic out ahead for him, and I said no. So I've got something about thousand feet below coming right at me, you know. And I said there's no traffic in the area, and he said looked like a missile coming at him. And I asked if anybody else in the area there's another aircraft in the area. I didn't see anything, and he also said that he thought he saw something too, but he thought it was a little bit lower than that. And it all happened kind of fast, and that was about it. There was no traffic in the area other than those two aircraft, and at 39 and 37 thousand feet, and that was about it.
 
 [00:34:24] Peter Davenport (recording):  
 And the object was just below him, huh?
 
-[00:34:26] Recorded Kansas City Center Controller:  
+[00:34:26] Unknown Speaker 3 (recording):  
 Well, the aircraft 39 thousand feet said it was about thousand feet below him, and you know he didn't know what it was. He said he kept looking for it on TCAS, you know, they had that onboard radar, and he said it never would pick it up. That's what he asked me, and that was about it.
 
 [00:34:41] Peter Davenport (recording):  
@@ -409,25 +421,25 @@ No, huh?
 [00:34:43] Peter Davenport (recording):  
 That suggests either the object didn't have a transponder or it was turned off, I gather. Is that the case?
 
-[00:34:48] Recorded Kansas City Center Controller:  
+[00:34:48] Unknown Speaker 3 (recording):  
 Well, I would guess so. I would, yeah, that's what I would presume.
 
 [00:34:51] Peter Davenport (recording):  
 I presume he checked radar. Was any? Is there anything?
 
-[00:34:54] Recorded Kansas City Center Controller:  
+[00:34:54] Unknown Speaker 3 (recording):  
 Yeah, I did. No, I. In fact, we have a where we can pick up targets without transponders, and I couldn't pick anything up in the area. I put. Yeah, said that you know one guy that first talked to me, you know, he's he's pretty excited about it, he's kind of shook up about it.
 
 [00:35:07] Peter Davenport (recording):  
 Yeah,
 
-[00:35:07] Recorded Kansas City Center Controller:  
+[00:35:07] Unknown Speaker 3 (recording):  
 And you know we went on, we shifted to another frequency. You know he, you know they're going along pretty fast, and he calls back up on my frequency about two seven or eight minutes after it happened, and you know you can tell he's still concerned, asking about you know was there a military operating area there?
 
 [00:35:23] Peter Davenport (recording):  
 Yeah,
 
-[00:35:23] Recorded Kansas City Center Controller:  
+[00:35:23] Unknown Speaker 3 (recording):  
 You know wouldn't know what it was, and he you know gets talking about it. He said they just can't couldn't quit. You know he was pretty shook up about it. Sound like I don't know for you know I'm wondering what it was. You know he'd never seen anything like it before under the cruiser.
 
 [00:35:37] Peter Davenport:  

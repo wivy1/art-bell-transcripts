@@ -278,10 +278,10 @@ Ah, yeah, traveling westbound on I-10. Listen, on Ron Paul. I know it's Rupert M
 Well, I kind of think the same thing. That there would be too much trouble for, in other words, some of Ron Paul's ideas are so radical and so interesting and so cool that the other candidates would have no idea how to respond to it.
 
 [00:23:59] Caller 7:  
-Exactly. Exactly. He's probably one of the most honest people we have out there. I'm just so tired of all these cookie cutter politician types. You know, it's the same thing over and over again, and then you finally get somebody, and I can't believe they will never even mention
+Exactly. Exactly. He's probably one of the most honest people we have out there. I'm just so tired of all these cookie cutter politician types. You know, it's the same thing over and over again, and then you finally get somebody, and I can't believe they will never even mention his name.
 
 [00:24:16] Art Bell:  
-His name. And it's listen, it's thank you very much. It's very rare that you would see that you would see politics over ratings. Now, what do I mean by that? Well, you see, having Ron Paul as part of the debate would be really an incredibly interesting thing, and that that would equal ratings. So we have a very rare situation. Normally, ratings rule, right? No matter what, ratings equal money, and that rules. What could trump that? Well, I guess politics. That'd be my guess, anyway. Wildcard line three, you're on the air.
+And it's listen, it's thank you very much. It's very rare that you would see that you would see politics over ratings. Now, what do I mean by that? Well, you see, having Ron Paul as part of the debate would be really an incredibly interesting thing, and that that would equal ratings. So we have a very rare situation. Normally, ratings rule, right? No matter what, ratings equal money, and that rules. What could trump that? Well, I guess politics. That'd be my guess, anyway. Wildcard line three, you're on the air.
 
 [00:25:02] Caller 8 (Steve):  
 Yes, Arthur, how are you?
@@ -668,10 +668,10 @@ That it'll go human to human?
 No, to quarantine a country.
 
 [00:53:52] Gary C. Ridenour:  
-Well, in theory, let's say that, but you know, it's you can't stop people from moving things in and out of countries and it would probably be financially very tough on them. But you know, we can't. We just can't quarantine anything. You know, one of. I mean, my God, a couple years ago, the U.S. government finally realized that we were still shipping F-16 jet parts to Iraq. You know, I mean, we just found that out two years ago. We were still sending them
+Well, in theory, let's say that, but you know, it's you can't stop people from moving things in and out of countries and it would probably be financially very tough on them. But you know, we can't. We just can't quarantine anything. You know, one of. I mean, my God, a couple years ago, the U.S. government finally realized that we were still shipping F-16 jet parts to Iraq. You know, I mean, we just found that out two years ago. We were still sending them equipment.
 
 [00:54:26] Art Bell:  
-Equipment. All right. Something you said at the beginning of the program was one of the first things for a virus, a lethal virus like this, is not to kill the host. This would appear to violate that tenet.
+All right. Something you said at the beginning of the program was one of the first things for a virus, a lethal virus like this, is not to kill the host. This would appear to violate that tenet.
 
 [00:54:42] Gary C. Ridenour:  
 Yeah, that's the problem. Is is that the 1918 avian flu had a death rate of maybe 5 to 10%. Currently, this avian flu with a death rate of 60% isn't going to go into a pandemic because of the fact that people will go down and die so quickly that it won't be spread.
@@ -800,10 +800,10 @@ Yeah, lungs and things like that. My uncle had asthma-like symptoms for the rest
 I see.
 
 [01:06:56] Gary C. Ridenour:  
-But there were a lot of other people that I said that were incapacitated. It ended the First World War. I mean, that's just to give you an idea of how bad it was. In less than a year, it stopped the First World
+But there were a lot of other people that I said that were incapacitated. It ended the First World War. I mean, that's just to give you an idea of how bad it was. In less than a year, it stopped the First World War.
 
 [01:07:10] Art Bell:  
-War. Ebola is an interesting virus. It does the same thing we were talking about earlier, right? It it's so lethal it just burns out.
+Ebola is an interesting virus. It does the same thing we were talking about earlier, right? It it's so lethal it just burns out.
 
 [01:07:21] Gary C. Ridenour:  
 Yeah, that's the thing is that the Ebola is the same thing. It gets loose in one area, it just kills the whole village, right? It's over. But our little avian friend. Just
@@ -860,10 +860,10 @@ And may keep coming in back and forth. And that in 1918, they did note that they
 At least the first wave, but then another wave.
 
 [01:13:18] Gary C. Ridenour:  
-There's a possibility of another wave. The problem is is that the damage to the infrastructure will be we'll lose power first, electrical power, and because electricity brokered every day, and the brokers will be dead, sick, or not be able to get to work, or they'll be staying home with their kids because the schools will all be closed, and the people that deliver the fuel or run the plants won't be there, and so you know we'll get a rolling blackout that'll take out most of the country, and from there, then you know communication goes down very
+There's a possibility of another wave. The problem is is that the damage to the infrastructure will be we'll lose power first, electrical power, and because electricity brokered every day, and the brokers will be dead, sick, or not be able to get to work, or they'll be staying home with their kids because the schools will all be closed, and the people that deliver the fuel or run the plants won't be there, and so you know we'll get a rolling blackout that'll take out most of the country, and from there, then you know communication goes down.
 
 [01:13:52] Art Bell:  
-Quickly. This country is not at all equipped to live without power.
+Very quickly. This country is not at all equipped to live without power.
 
 [01:13:56] Gary C. Ridenour:  
 Our power system, our backup systems, and designs to catch overloads are over 45 years old. So I mean, a few years ago in Ohio, we almost came up to within 30 seconds of a massive blackout of the entire East Coast because of an overload.
@@ -1184,13 +1184,25 @@ There's no plan. The government has no plan to take care of us. We're on our own
 Yeah, I was going to say, with what?
 
 [01:42:14] Gary C. Ridenour:  
-With what? Yeah, and not only that, they think the vaccine will require one injection and then a booster about six or eight weeks later. Well, who's going to be around to give the booster? No idea. Because a lot of the people will die before they get the booster.
+With what? Yeah, and not only that, they think the vaccine will require one injection and then a booster about six or eight weeks later. Well, who's going to be around to give the booster?
+
+[01:42:27] Art Bell:  
+No idea.
+
+[01:42:27] Gary C. Ridenour:  
+Because a lot of the people will die before they get the booster.
 
 [01:42:31] Art Bell:  
-What's this can of beans
+What's this can of beans theory?
 
 [01:42:33] Gary C. Ridenour:  
-Theory? Well, we're so used of today of just going to a store and you go to pick up your favorite can of beans and it's not there, and you talk to someone, and they say, "No problem, we'll be here tomorrow." And you go back in; your beans are there.
+Oh, the can of beans theory?
+
+[01:42:34] Art Bell:  
+Yeah, yeah.
+
+[01:42:35] Gary C. Ridenour:  
+Well, we're so used of today of just going to a store and you go to pick up your favorite can of beans and it's not there, and you talk to someone, and they say, "No problem, we'll be here tomorrow." And you go back in; your beans are there.
 
 [01:42:51] Art Bell:  
 That's right.
@@ -1352,10 +1364,10 @@ Yeah, and I'm going like, Oh my God! They went up and got. That's where they got
 Alive after all that time? Just in other words, frozen and
 
 [01:56:26] Gary C. Ridenour:  
-Happy. They just stay. Yeah, they'll stay frozen. And that's what the German researchers said. They said, " We went, my God, freezing doesn't kill this stuff because the theory was that you know you cold your chickens and then maybe you could freeze them right away and it would get rid of the virus. Well, it doesn't. You know, you have to destroy the chickens. So the
+Happy. They just stay. Yeah, they'll stay frozen. And that's what the German researchers said. They said, " We went, my God, freezing doesn't kill this stuff because the theory was that you know you cold your chickens and then maybe you could freeze them right away and it would get rid of the virus. Well, it doesn't. You know, you have to destroy the chickens.
 
 [01:56:48] Art Bell:  
-Chances this year of it going human to human are roughly one in three, and that would stand for next year and the year after that as well.
+So the chances this year of it going human to human are roughly one in three, and that would stand for next year and the year after that as well.
 
 [01:56:56] Gary C. Ridenour:  
 It is, and while we're waiting for someone to come up with a virus, but or a vaccine, then the vaccine will require 12 times the amount of vaccine that we currently can produce, and will have to be available in two shots, and we'll only have to order six billion doses.
@@ -1424,10 +1436,10 @@ Maybe we can settle something now. I have heard it said that we have never cured
 Yeah, basically, the vax, our vaccines just prevent the virus from infecting us. You know, we the Tamiflu and the other neuramidases, the only anti-neuramidases, all they do is prevent the virus from breaking out and going and contaminating another cell, it doesn't kill the virus. So,
 
 [02:01:34] Art Bell:  
-So it reduces the viral
+So it reduces the viral load?
 
 [02:01:35] Gary C. Ridenour:  
-Load. Yeah, it reduces your viral load, so that you get better. You know, and that's it. But even our viral, antiviral medication we got today, one third of the patients it has no effect on. Okay, the virus just ignores it.
+Yeah, it reduces your viral load, so that you get better. You know, and that's it. But even our viral, antiviral medication we got today, one third of the patients it has no effect on. Okay, the virus just ignores it.
 
 [02:01:50] Art Bell:  
 Right. Let's go west of the Rockies. You're on the air with Doctor Ridenour. Hi. West of the Rockies.
@@ -1769,10 +1781,10 @@ Hey, good morning, gentlemen. Thank you for an interesting show. I wanted to giv
 Doctor,
 
 [02:28:33] Gary C. Ridenour:  
-Yeah, that's interesting. I like elderberry wine. Yeah, the I haven't heard from that, and I will, you know, make it, you know, right after I get off the air here, get on the net and take a look at that. And you know, I appreciate the update on that. And I'd also like to thank the lady that sent me the email that said that I am full of crap. She must know my wife. East
+Yeah, that's interesting. I like elderberry wine. Yeah, the I haven't heard from that, and I will, you know, make it, you know, right after I get off the air here, get on the net and take a look at that. And you know, I appreciate the update on that. And I'd also like to thank the lady that sent me the email that said that I am full of crap. She must know my wife.
 
 [02:28:58] Art Bell:  
-Of the Rockies, you're on the air with Doctor Ridenour. Hello. It would be Keith in Maine.
+East of the Rockies, you're on the air with Doctor Ridenour. Hello. It would be Keith in Maine.
 
 [02:29:06] Caller 29 (Keith):  
 Yeah, hi. Hi, this is Keith. I was wondering if aquarium antibiotics would be safe to use in an emergency. Is that an antibiotic?

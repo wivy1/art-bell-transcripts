@@ -328,7 +328,13 @@ Yeah.
 I didn't know they had had them out there. That's good to know.
 
 [00:41:16] Caller 6 (Steve):  
-It's sponsored by ICAAR. It's out of New Hampshire. It's a nationwide thing. It was on your web page for Stan McDaniel. Oh, that that would be the jump to Stan's right. Yes, right. And you know, are you going to have that picture of that crop circle in your newsletter? Absolutely. Good. Good. Good. Good.
+It's sponsored by ICAAR. It's out of New Hampshire. It's a nationwide thing. It was on your web page for Stan McDaniel. Oh, that that would be the jump to Stan's right. Yes, right. And you know, are you going to have that picture of that crop circle in your newsletter?
+
+[00:41:37] Art Bell:  
+Absolutely.
+
+[00:41:38] Caller 6 (Steve):  
+Good. Good. Good. Good.
 
 [00:41:39] Art Bell:  
 In the meantime, thank you. I want to urge everybody to go up there and get it. Can you believe this person sent me a faxed as a perfectly good, accurate picture of Stonehenge? But they have, they've obviously computer generated this crop circle, which proves to me that no matter how good the evidence of anything would be, there would be people who would doubt it. I mean, if this is not absolute proof of that, I don't know what is. Now, I'm not saying this is absolute proof of ETs, but I'll tell you one thing for sure: that crop circle absolutely is there. This is no computer manifestation of or trickery or anything like that. And yet, that's exactly what this person said. A lot of fun, but obviously a fake. Well, it's not obviously a fake. It's not a fake at all. That crop circle really is there. You need to take a look at it. It is astounding. It's on my webpage, which is w w w. dot That's `www.artbell.com`. We break here at the top of the hour. Who knows what lies ahead? Uncharted, uncharted talk waters. I would say
@@ -583,7 +589,13 @@ A feeling of euphoria is the only thing I can say. Euphoria,
 Yeah.
 
 [01:02:42] Caller 11 (Wade):  
-Well, that was just totally beyond anything I had ever expected. I'm 42. It's were you seduced? Absolutely.
+Well, that was just totally beyond anything I had ever expected. I'm 42. It's-
+
+[01:02:49] Art Bell:  
+Were you seduced?
+
+[01:02:50] Caller 11 (Wade):  
+Absolutely.
 
 [01:02:51] Art Bell:  
 Did you promise your soul in return for this seduction?
@@ -1309,7 +1321,25 @@ I don't know.
 All right. Well, listen. I appreciate the confirmation, sir, and I thank you for the call on my Vampire line. You're on the air.
 
 [01:38:46] Caller 18 (Peter):  
-Good morning, Mr. Bell. Good morning. You wanted to speak to a vampire? That's right. A real one. That's correct. You're talking to one. Name's Peter. I have been a vampire since October 21st, 1927.
+Good morning, Mr. Bell.
+
+[01:38:47] Art Bell:  
+Good morning.
+
+[01:38:48] Caller 18 (Peter):  
+You wanted to speak to a vampire?
+
+[01:38:50] Art Bell:  
+That's right.
+
+[01:38:51] Caller 18 (Peter):  
+A real one.
+
+[01:38:51] Art Bell:  
+That's correct.
+
+[01:38:52] Caller 18 (Peter):  
+You're talking to one. Name's Peter. I have been a vampire since October 21st, 1927.
 
 [01:38:59] Art Bell:  
 Wait a minute. October 21st, 1927.
@@ -1672,7 +1702,49 @@ Enjoy
 This at all. Then why did you get into it then?
 
 [01:51:48] Caller 21:  
-I had no choice. Well, tell me. I give you a small and short history. All right, as much as I can remember. Go right ahead. The early twentieth century, somewhere I don't remember exactly-nineteen nine, ten, somewhere around there. I played professional baseball in New York City on a team, the New York Nine, one of the very first professional ball clubs here in the United States of America. Okay. Upon that team were several players who had homosexual tendencies. Okay. Anyone who tells you that a damn soul's life has nothing to do with sex is a liar, Mister Belt. Avidity and lust feeds the fire. Every part of my life details with sex and lust and desire. And that was the. I was taking. I was taken by one of my teammates. I don't remember exactly. A person never does. Right now, your papers talk about repressed memory syndrome. I believe I have a repressed memory syndrome. I can remember several details. Excuse me, several details of being indoctrinated. But since then, much of it's a blur. I hear you smoke. You have a compulsion to smoke. Is that correct? Yes. My compulsion is similar to yours. You cannot go without a cigarette for a day or so. I cannot go without a life force or nourishment for longer than 24 hours. The longer I live, the worse it becomes. I can tell you what it's like in detail. How the life force is taking. Would you be interested? Go ahead. I will tell you one thing. Once you spill the blood, once you've tasted the blood, and I'm calling up blood right now because that is what your folklore and your history has provided. I have the soul. You become that person. You take that soul. Now,
+I had no choice.
+
+[01:51:50] Art Bell:  
+Well, tell me.
+
+[01:51:50] Caller 21:  
+I give you a small and short history.
+
+[01:51:52] Art Bell:  
+All right.
+
+[01:51:52] Caller 21:  
+As much as I can remember.
+
+[01:51:54] Art Bell:  
+Go right ahead.
+
+[01:51:56] Caller 21:  
+The early twentieth century, somewhere I don't remember exactly-nineteen nine, ten, somewhere around there. I played professional baseball in New York City on a team, the New York Nine, one of the very first professional ball clubs here in the United States of America.
+
+[01:52:12] Art Bell:  
+Okay.
+
+[01:52:14] Caller 21:  
+Upon that team were several players who had homosexual tendencies.
+
+[01:52:18] Art Bell:  
+Okay.
+
+[01:52:20] Caller 21:  
+Anyone who tells you that a damn soul's life has nothing to do with sex is a liar, Mister Belt. Avidity and lust feeds the fire. Every part of my life details with sex and lust and desire. And that was the. I was taking. I was taken by one of my teammates. I don't remember exactly. A person never does. Right now, your papers talk about repressed memory syndrome. I believe I have a repressed memory syndrome. I can remember several details. Excuse me, several details of being indoctrinated. But since then, much of it's a blur. I hear you smoke. You have a compulsion to smoke. Is that correct?
+
+[01:53:19] Art Bell:  
+Yes.
+
+[01:53:21] Caller 21:  
+My compulsion is similar to yours. You cannot go without a cigarette for a day or so. I cannot go without a life force or nourishment for longer than 24 hours. The longer I live, the worse it becomes. I can tell you what it's like in detail. How the life force is taking. Would you be interested?
+
+[01:53:45] Art Bell:  
+Go ahead.
+
+[01:53:47] Caller 21:  
+I will tell you one thing. Once you spill the blood, once you've tasted the blood, and I'm calling up blood right now because that is what your folklore and your history has provided. I have the soul. You become that person. You take that soul. Now,
 
 [01:54:07] Art Bell:  
 And that nourishes you, feeds you.

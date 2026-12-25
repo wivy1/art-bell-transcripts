@@ -1057,7 +1057,13 @@ If that is the kind of thing that a president has to bear, then I'll tell you th
 Oh, I don't know why anybody would want to be president.
 
 [01:02:52] Art Bell:  
-I wonder about it myself. Thank you. Can you imagine, folks? Let us just say there is some national security strategic reason, a why we would have to have maintained silence, knowing that our troops were being exposed to biological and chemical weapons, and that you, as president, were aware of that fact. You would have to live with that, and it seems to me that's something that I could not live with. How about you? Could you face the American people at all, knowing that sort of information? I think not. East of the Rockies, you're on the air. Hello. Yeah, Artel. Yeah, that's me. All right, and I'm fine.
+I wonder about it myself. Thank you. Can you imagine, folks? Let us just say there is some national security strategic reason, a why we would have to have maintained silence, knowing that our troops were being exposed to biological and chemical weapons, and that you, as president, were aware of that fact. You would have to live with that, and it seems to me that's something that I could not live with. How about you? Could you face the American people at all, knowing that sort of information? I think not. East of the Rockies, you're on the air. Hello.
+
+[01:03:39] Caller 17:  
+Yeah, Art Bell. How are you?
+
+[01:03:40] Art Bell:  
+Yeah, that's me, all right, and I'm fine.
 
 [01:03:42] Caller 17:  
 Good. I have a theory on these frog things.
@@ -1075,16 +1081,16 @@ Chernobyl.
 What was that called again? Chernobyl.
 
 [01:03:55] Art Bell:  
-Chernobyl. But if that were the case, then shouldn't there be a bunch of deformed frogs around Chernobyl? Well,
+Chernobyl. But if that were the case, then shouldn't there be a bunch of deformed frogs around Chernobyl?
 
 [01:04:02] Caller 17:  
-Possibly, but radiation goes up into the clouds and rains, carries all over the world, etc.
+Well, possibly, but radiation goes up into the clouds and rains, carries all over the world, etc.
 
 [01:04:09] Art Bell:  
-That is. Also have
+That is.
 
 [01:04:10] Caller 17:  
-Acid rain.
+Also have acid rain.
 
 [01:04:11] Art Bell:  
 Well, that is true, sir. But the the fallout that was in the rain from Chernobyl affected Scandinavia.
@@ -1093,7 +1099,13 @@ Well, that is true, sir. But the the fallout that was in the rain from Chernobyl
 Huh.
 
 [01:04:19] Art Bell:  
-It killed a bunch of reindeer. Uh huh. It did very serious damage in that area where it was very strong.
+It killed a bunch of reindeer.
+
+[01:04:21] Caller 17:  
+Uh huh.
+
+[01:04:22] Art Bell:  
+It did very serious damage in that area where it was very strong.
 
 [01:04:25] Caller 17:  
 Uh huh.
@@ -1114,25 +1126,25 @@ True.
 So their frogs ought to be a real mess.
 
 [01:04:40] Caller 17:  
-Maybe they don't have
+Maybe they don't have any.
 
 [01:04:41] Art Bell:  
-Any. You've got a point there. Maybe they don't. I have no idea.
+You've got a point there. Maybe they don't. I have no idea.
 
 [01:04:46] Caller 17:  
 You never know.
 
 [01:04:47] Art Bell:  
-You never know. Anyways,
+You never know.
 
 [01:04:48] Caller 17:  
-We're up here in Manitoba, Canada.
+Anyways, we're up here in Manitoba, Canada.
 
 [01:04:49] Art Bell:  
-Oh, you're in
+Oh, you're in Manitoba!
 
 [01:04:50] Caller 17:  
-Manitoba. Yes, sir.
+Yes, sir.
 
 [01:04:51] Art Bell:  
 Cool. Is it getting cold up there?

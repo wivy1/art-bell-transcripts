@@ -2166,7 +2166,13 @@ Yeah, that's right. And where are the big tanks?
 Ha ha! Underground, right? Right. Well, listen, it's great talking to you.
 
 [01:40:00] Art Bell:  
-And to you as well, sir. Take care. Bye. And stay, stay alert. There. We'll be right back.
+And to you as well, sir. Take care.
+
+[01:40:03] Caller 28 (Joe):  
+Bye.
+
+[01:40:03] Art Bell:  
+And stay, stay alert. There. We'll be right back.
 
 [01:41:29] Art Bell:  
 All right, now here's an interesting fact. Art, I chose to fax rather than call because I know your phone is tapped as well as my own. Please try to decode this cry for help. The mouse is in the trap. The spider in the web. That's all I can say for now. I know you will try to help me in turn helping yourself. Please notify the proper authorities and be extremely cautious of imposters. Don't try to contact me. I will contact you. Then we've got this. Art. Just because someone is paranoid does not necessarily mean that they are not out to get them. Frank in Marysville. And this, Art. Talk about paranoid. I met a friend in line at the grocery store. He had just seen Independence Day. He was sure that an elite inside government was selling the rest of us out to the aliens for technology and their own independence. He thinks HAARP is going to be used to put us all asleep and load us on UFOs. He wanted to know how to fight back. I pointed out that it would be like Germany at the end of World War II. Do I want to surrender to the Grays or the Blues? He got upset and insisted there must be a way to know who was who. I know he is a fan of yours, so I said, "Just wait for marching orders from Art Bell." Think about it. Art's underground army of the right, acting under the cloak of darkness with trained chupacabras. Wait for my signal. Don't do anything until you get my signal, sir. First-time caller line. You're on the air. That's my paranoid line, actually.

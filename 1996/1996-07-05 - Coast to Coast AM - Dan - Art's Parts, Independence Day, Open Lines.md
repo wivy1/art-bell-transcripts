@@ -226,7 +226,13 @@ All right. When did this Tinsel incident happen?
 Today.
 
 [00:32:26] Art Bell:  
-Oh, you mean when did it originally occur? Yeah. In 1956.
+Oh, you mean when did it originally occur?
+
+[00:32:29] Caller 4:  
+Yeah.
+
+[00:32:30] Art Bell:  
+In 1956.
 
 [00:32:32] Caller 4:  
 Oh, okay.

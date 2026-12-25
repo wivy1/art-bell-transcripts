@@ -526,7 +526,7 @@ That's that's almost all of Israel.
 [01:01:04] Craig Winn:  
 That and they're they're pointed at me because they're expecting me.
 
-[01:01:08] Unknown Speaker 3:  
+[01:01:08] Art Bell:  
 Oh,
 
 [01:01:09] Craig Winn:  
@@ -734,12 +734,12 @@ So you're really saying that if they properly understood the scriptures, they'd 
 Well,
 
 [01:18:51] Art Bell:  
-Is that not
+Is that
 
 [01:18:52] Craig Winn:  
-Necessarily if they if they knew them and applied them?
+Not necessarily. If they if they knew them and applied them,
 
-[01:18:55] Unknown Speaker 4:  
+[01:18:55] Art Bell:  
 Yes.
 
 [01:18:56] Craig Winn:  
@@ -1069,11 +1069,8 @@ Right.
 [01:50:03] Craig Winn:  
 Second is defense. If the Japanese attack us in Pearl Harbor,
 
-[01:50:08] Unknown Speaker 5:  
-Well,
-
 [01:50:08] Art Bell:  
-Sure,
+Well, sure,
 
 [01:50:09] Craig Winn:  
 It's a real smart thing for us to go and attack the Japanese. Now we were attacked on 9/11, but that does not mean you go off and attack somebody who was not responsible for 9/11. Iraq was not responsible for nine eleven.
@@ -1103,19 +1100,16 @@ We didn't, though.
 I know we didn't. But, but would I believe that when it when it gets to the point we're talking about millions, like it is in the Sudan, like it is, like it was in Cambodia, like it was in Nazi Germany, at that point, boy, it's awful hard to justify not doing anything allowing millions of people to die.
 
 [01:52:49] Art Bell:  
-I I know, and that's probably what the UN is for, if it's for anything. But, but, but again, that is. But you do
+I I know, and that's probably what the UN is for, if it's for anything. But, but, but again, that is.
 
 [01:52:55] Craig Winn:  
-That collectively. I mean, you do that as a world.
+But you do that collectively. I mean, you do that as a world.
 
 [01:52:56] Art Bell:  
 Yeah, yeah, that's right.
 
-[01:52:57] Unknown Speaker 6:  
-You can't do.
-
 [01:52:57] Craig Winn:  
-You don't do that as one nation.
+You can't do. You don't do that as one nation.
 
 [01:52:58] Art Bell:  
 That's right.
@@ -1492,7 +1486,7 @@ All right, all right. I'm going to hold it right there. All right, let me instea
 [02:15:47] Craig Winn:  
 That's utter nonsense. I mean, the fact of the matter is that that if there was such a secret, it could not be held. Now, I you are right. You brought this up, and the fact is that America has routinely manufactured its own enemies. Our State Department runs on Sun Tzu's philosophy of the enemy of my enemy is my friend.
 
-[02:16:05] Unknown Speaker 7:  
+[02:16:05] Art Bell:  
 Yes,
 
 [02:16:05] Craig Winn:  
@@ -1922,13 +1916,10 @@ Okay, a friend of mine did tell me that he will return.
 No, they have Christ. He's first, they alamize him. They Christ is destroyed in the in the Quran, literally destroy him, and they destroy the Gospels. They destroy his message. They say he was not crucified, and yet they say he was resurrected. It's a it's the most odd thing in the world. And they say that that Christ himself has devised a plot against all of those who called him the Messiah, and that he will personally judge and punish all of those who called him the Messiah.
 
 [02:41:10] Caller 13:  
-Oh, interesting. Yeah, but I do find the Quran very hypocritical because they say that they follow Christ's teachings, but
-
-[02:41:18] Unknown Speaker 8:  
-Yes,
+Oh, interesting. Yeah, but I do find the Quran very hypocritical because they say that they follow Christ's teachings, but yet
 
 [02:41:18] Craig Winn:  
-They don't. There's not a single one of Christ's teachings in the Quran. Not a single one of his teachings are in the Quran. Not one.
+No, they don't. There's not a single one of Christ's teachings in the Quran. Not a single one of his teachings are in the Quran. Not one.
 
 [02:41:24] Caller 13:  
 The Bible itself says that there's going to be a false prophet in the end days. It'll turn one third of the heads on the earth.

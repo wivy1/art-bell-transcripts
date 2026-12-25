@@ -618,7 +618,7 @@ Okay.
 [01:04:55] Ed Dames:  
 So these things are happening down here now, and there's actually a coup de grâce coming. There's a special delivery package associated with that comet. And to backtrack a little, when when we are in training or when I give calibration targets to my professionals, sometimes I send them just a target to work, just to make sure they're still online and their skills are up. Well, when we use comets as training targets, I generally expect a sketchback of an icy, hot, rocky thing way out in space, a natural object.
 
-[01:05:32] Unknown Speaker 1:  
+[01:05:32] Art Bell:  
 Sure.
 
 [01:05:32] Ed Dames:  
@@ -636,7 +636,7 @@ Yes.
 [01:07:16] Ed Dames:  
 You're familiar with the idea that comets produce meteor showers. The comet goes away, and then in the ensuing months, you have meteor showers. The meteor showers are are a result of debris that breaks off from the comet and as it passes through the solar system, and then Earth passes through that debris, and we have meteor showers that are associated with comets.
 
-[01:07:38] Unknown Speaker 2:  
+[01:07:38] Art Bell:  
 Correct.
 
 [01:07:39] Ed Dames:  
@@ -1758,8 +1758,8 @@ Well, I think that's about what Ed is saying, is
 [02:26:38] Caller 10:  
 Right, and that Christianity is, in a way, teaching destruction by saying in First John chapter two, verse fifteen, about the lovers of the world deny the love of the Father, and that maybe this new spirituality that's coming about might be the religion of animism, that we are not better than any other creature.
 
-[02:26:58] Unknown Speaker 3:  
-Ed,
+[02:26:58] Art Bell:  
+Ed?
 
 [02:27:00] Ed Dames:  
 All I can hark back upon is the idea of being anthropocentric. We we fail to realize that the Earth is our mother. You know, not to wax into Native American eschatology or cosmology too much, but that we we're we're trampling our mother, the mother spirit, if you will.
@@ -1911,11 +1911,8 @@ Bakersfield.
 [02:32:31] Art Bell:  
 All right, you're going to have to speak up, good and loud. You're not too loud for somebody.
 
-[02:32:34] Unknown Speaker 4:  
-Hard
-
 [02:32:34] Caller 13:  
-To ask, Mr. Sergeant Ed.
+Hard to ask, Mr. Sergeant Ed.
 
 [02:32:36] Art Bell:  
 No, not Sergeant. That's a big demotion. He's Major Ed Dames.
@@ -2208,8 +2205,8 @@ A pathogenic disease that is not treatable.
 [02:49:30] Art Bell:  
 I'm sorry I'm not a physician I I'm not familiar with it.
 
-[02:49:34] Unknown Speaker 5:  
-Well,
+[02:49:37] Caller 19 (Jolene):  
+Well, I am.
 
 [02:49:38] Art Bell:  
 What what is your point? What are you trying to ask here?
@@ -2343,7 +2340,7 @@ So, yeah, all of that I speculative, but I'll lay it out on the table for you. N
 [03:00:09] Art Bell:  
 All right, caller.
 
-[03:00:10] Unknown Speaker 6:  
+[03:00:10] Caller 23 (Joe):  
 Thank you.
 
 [03:00:14] Art Bell:  
@@ -2494,13 +2491,13 @@ Sure you've thought it out. You know, by going this public, you've thought it ou
 I think that if anybody's listening to your show, those are the type of people that would probably act.
 
 [03:10:59] Art Bell:  
-Well,
+Well, that's a good answer.
 
-[03:11:00] Unknown Speaker 6:  
-That's a good answer. Once they're already connected to something, or they're insane. We're all insane.
+[03:11:00] Ed Dames:  
+The ones that are already connected to something, or they're insane. We're all insane. And this is mass hysteria.
 
-[03:11:04] Art Bell:  
-This is necessary. It's a good answer. East of the Rockies, you're on the air with Major Ed Dames.
+[03:11:05] Art Bell:  
+It's a good answer. East of the Rockies, you're on the air with Major Ed Dames.
 
 [03:11:09] Caller 26:  
 Hi, Art. Hi, Ed. Hi there. Was listening in in Minneapolis on KSTP, but they cut away. They have
@@ -2691,10 +2688,7 @@ Yes. Well, this may sound strange, however, I find this kind of a relief to hear
 Now you need to do something, and that's to find like-minded people, people like yourself.
 
 [03:21:59] Caller 29 (Lisa):  
-Yes,
-
-[03:22:00] Unknown Speaker 7:  
-Yeah,
+Yes, yeah.
 
 [03:22:00] Ed Dames:  
 And I mean, actually, be with them during these times because those are the type of people that will survive.
