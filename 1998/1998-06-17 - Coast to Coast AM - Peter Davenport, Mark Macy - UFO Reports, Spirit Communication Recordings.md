@@ -1489,8 +1489,17 @@ Fire away.
 [02:05:48] Mark Macy:  
 Okay, here it goes. This is a conversation between myself and Konstantin Raudive about a year ago on the telephone.
 
-[02:06:00] Unknown Speaker 6 (recording):  
-The Progress here in Colorado is my group. How soon will people be able to expand into television contacts and computer contacts while we've been stuck with voice for quite a while? I'm thinking of incorporating several energy technologies into the system on my system. See you next time. Thank you, Bob. I got 40 years, and you both have to wait for the uh, thought you, um, you will have to wait for the, uh, thank you that, uh, you can tell me.
+[02:06:00] Mark Macy (recording):  
+The progress here in Colorado with my group. How soon do you think we'll be able to expand into television contacts and computer contacts, or are we gonna stick with voice for quite a while?
+
+[02:06:21] Unknown Speaker 6 (recording):  
+will come through in the fall this year, and it will develop on that.
+
+[02:06:28] Mark Macy (recording):  
+Interesting. I'm thinking of incorporating subtle energy technologies into the system on my side. Do these things sound like a good idea?
+
+[02:06:39] Unknown Speaker 6 (recording):  
+That's a very good, uh, thought here. Um, you will have to wait for the, uh, thank you that, uh, you can tell me.
 
 [02:06:56] Mark Macy (recording):  
 Okay. Um, can you tell me about the equipment that you use to produce such a perfect, almost perfect, voice? That must take a lot of work on your side.
