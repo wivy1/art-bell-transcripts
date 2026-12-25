@@ -1499,7 +1499,7 @@ Well, my original study, which describes the technique and has a few cases in it
 Yes.
 
 [01:54:11] Allan L. Botkin:  
-So, but anyway, that that was my first and only published work so far. Right now, we have a book proposal out there, and we're trying to get a publishing deal. If any publishers are out there, please give me a call.
+So, but anyway, that was my first and only published work so far. Right now, we have a book proposal out there, and we're trying to get a publishing deal. If any publishers are out there, please give me a call.
 
 [01:54:23] Art Bell:  
 Well, that would have been a friendly publication. I was kind of looking for the mainstream psychiatric community. Are they aware of your work?

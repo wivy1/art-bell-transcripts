@@ -1367,7 +1367,7 @@ I've got it. It'll be tomorrow.
 So yeah. Okay. Fine. Let's keep that private. John, thank you so very much.
 
 [02:09:26] Caller 8 (John):  
-Well, thank you for all your work, and and you too, Mr. Carey, and keep it up.
+Well, thank you for all your work, and you too, Mr. Carey, and keep it up.
 
 [02:09:30] Tom Carey:  
 My pleasure.

@@ -714,7 +714,7 @@ If I were able, Brad, at the top of the hour, and we go into the top of the hour
 Well, no, I think Sherry has hers on.
 
 [01:16:48] Art Bell:  
-Oh, she can. So, so during the break, you think Sherry can get it on?
+Oh, she can. So, during the break, you think Sherry can get it on?
 
 [01:16:52] Brad Steiger:  
 Sure, sure.
