@@ -1232,7 +1232,7 @@ Well, there was so many attractions. I'll put it that way: attractions, just wal
 It's true. It's a challenge to put people on stage that are stranger than the ones that are watching it.
 
 [01:43:54] Art Bell:  
-Yeah, I can imagine. All right, I forgot to give out a number. By the way, we do have a first time caller line. I'm trying to give that out now every show. So if you if you're a first time caller to the show, it's area code 775-285-5800, 775-285-5800. And if you can't get through there, you can try area code 575-208-7787. I've got a lot of lines. I might as well make use of them. Let's go to, I think West Virginia. Howdy.
+Yeah, I can imagine. All right, I forgot to give out a number. By the way, we do have a first time caller line. I'm trying to give that out now every show. So if you're a first time caller to the show, it's area code 775-285-5800, 775-285-5800. And if you can't get through there, you can try area code 575-208-7787. I've got a lot of lines. I might as well make use of them. Let's go to, I think West Virginia. Howdy.
 
 [01:44:30] Caller 3 (Kevin):  
 Hi, this is Kevin. I have a real quick story to share, and then a question for your guest.

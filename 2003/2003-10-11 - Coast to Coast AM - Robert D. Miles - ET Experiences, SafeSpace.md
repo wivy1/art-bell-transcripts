@@ -474,7 +474,7 @@ And also in basic video production, doing lots of television commercials and cor
 Okay, I know that world a little bit. So, how do you get from that world to building ships?
 
 [00:51:13] Robert D. Miles:  
-Well, actually, it went the other way. I went from building the boats to having to have a way to support the boats. And the media was very interested in those of us that were adventuresome back in those days, and they they were always asking questions and wanting to you know do interviews and those kind of things. And so I had to start learning how to write press releases.
+Well, actually, it went the other way. I went from building the boats to having to have a way to support the boats. And the media was very interested in those of us that were adventuresome back in those days, and they were always asking questions and wanting to you know do interviews and those kind of things. And so I had to start learning how to write press releases.
 
 [00:51:36] Art Bell:  
 I see.
