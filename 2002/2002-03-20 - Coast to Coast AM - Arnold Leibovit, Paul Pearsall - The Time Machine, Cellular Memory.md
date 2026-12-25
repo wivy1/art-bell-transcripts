@@ -20,7 +20,7 @@ Well, I guess you know everything starts from the beginning, and I guess it was 
 Huh.
 
 [00:05:07] Arnold Leibovit:  
-And I had done a project early on back in the late seventies, and I took it to George, and you know I got to meet my hero, my my matinee hero, film film hero. And
+And I had done a project early on back in the late seventies, and I took it to George, and you know I got to meet my hero, my matinee hero, film hero. And
 
 [00:05:23] Art Bell:  
 So you were pitching the idea.
@@ -194,7 +194,7 @@ You mean at the end of the day?
 Yeah, at the end of the day, for real, yes. Who gets it?
 
 [00:19:38] Arnold Leibovit:  
-Well, that that is not an answered question. I mean, my hope is that that time machine is going to end up being used for a sequel or for a television series or for some ongoing adventure.
+Well, that is not an answered question. I mean, my hope is that that time machine is going to end up being used for a sequel or for a television series or for some ongoing adventure.
 
 [00:19:52] Art Bell:  
 I was going to ask you about TV. You wouldn't rule out sort of a Star Trek version on TV, huh?
@@ -404,7 +404,7 @@ What?
 That's right.
 
 [00:33:06] Arnold Leibovit:  
-So, you know, you talk about H. G. Wells. I'm glad you mentioned Wells himself because you know Wells. They they say Wells invented tomorrow. I mean, you think about what Wells did. I mean he he wrote him. He wrote a book in 1895 called The Time Machine. When talking about time travel, when there weren't even working toilets.
+So, you know, you talk about H. G. Wells. I'm glad you mentioned Wells himself because you know Wells. They say Wells invented tomorrow. I mean, you think about what Wells did. I mean he he wrote him. He wrote a book in 1895 called The Time Machine. When talking about time travel, when there weren't even working toilets.
 
 [00:33:28] Art Bell:  
 That's a good point.
@@ -1946,7 +1946,7 @@ Right. Listen, a million people are going to want to contact you. Is there any w
 It's hard, and we're swamped, and I want to protect the company. But you know, the best way to do is just get a hold of some of the books, and I think some contacts might be done that way through the publisher.
 
 [02:30:25] Art Bell:  
-Okay, and of course we've got a link to all the books on on the website right now. I would like to bring a couple of few callers on here if I can.
+Okay, and of course we've got a link to all the books on the website right now. I would like to bring a couple of few callers on here if I can.
 
 [02:30:32] Paul Pearsall:  
 Sure,
@@ -2363,7 +2363,7 @@ There's tons. I know that they didn't want to get into the miracle issue today, 
 Well, we should do an entire program on that, is what I am blatantly suggesting.
 
 [02:47:28] Paul Pearsall:  
-I, I think it would be a really important follow-up to this show.
+I think it would be a really important follow-up to this show.
 
 [02:47:31] Art Bell:  
 Okay, and so there is contact information if people will go to your books, and your books are on my website, linked, all linked on my website.
