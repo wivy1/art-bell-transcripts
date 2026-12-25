@@ -2017,7 +2017,7 @@ a program.
 A program, and he is currently out. But I was curious if I could possibly write write my story. I'm not I'm not plugging a website. I'm not plugging a book. I just think it'd be interesting to have you know have a format where people could hear the things that I experienced. The shadow people. When I was 11 years old, my cousin revealed to me that he was able to do these things because a man had come to visit him, and that man would was not you know evident to us, but he would see the things that we were looking at, and he would merely tell him, and he could physically see this man. I didn't believe him.
 
 [02:46:23] Art Bell:  
-Well, what what is it you're wanting to do? Write a book?
+Well, what is it you're wanting to do? Write a book?
 
 [02:46:26] Caller 12 (Steve):  
 No, I'm not I'm not looking to write a book. I've my wife has told me that I should. I've been a fan of yours since I was a young kid. 27 years old, and I'd just like to tell the story. And my wife, I tried to get to you last night, but unfortunately, I couldn't. And
