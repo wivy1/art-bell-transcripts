@@ -1913,7 +1913,13 @@ No, I'll tell you what I do think, sir. Honestly, and you're asking for my perso
 That's one thing that that also makes me wonder. Then, could it possibly be Lucifer that makes me think that I don't want to be prepared for?
 
 [02:45:19] Malachi Martin:  
-Yes, of course it is. It's a temptation. But I'll tell you, the fact that you even talk about it means that Christ is speaking in your heart and giving you the grace. Do you understand me? Yes. And of course, listen, you and I, and I'm sure ours would agree. It's impossible for us to know what's happening financially because we don't know how the finances of the world are going. If they seem to be marvelous, and then suddenly, you know, Mister Greenspan speaks and there are difficulties, and we don't know how what the money is going to be like. There is a quickening also economically because now we're globalized in everything.
+Yes, of course it is. It's a temptation. But I'll tell you, the fact that you even talk about it means that Christ is speaking in your heart and giving you the grace. Do you understand me?
+
+[02:45:30] Caller 7 (Jack):  
+Yeah.
+
+[02:45:30] Malachi Martin:  
+And of course, listen, you and I, and I'm sure Art would agree. It's impossible for us to know what's happening financially because we don't know how the finances of the world are going. If they seem to be marvelous, and then suddenly, you know, Mister Greenspan speaks and there are difficulties, and we don't know how what the money is going to be like. There is a quickening also economically because now we're globalized in everything.
 
 [02:45:54] Art Bell:  
 Oh yes.

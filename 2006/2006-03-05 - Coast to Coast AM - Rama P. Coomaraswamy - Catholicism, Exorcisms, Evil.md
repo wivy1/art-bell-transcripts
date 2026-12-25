@@ -464,13 +464,37 @@ Well, you're going to have to contact. You're going to have to start to do some 
 Oh, I've been doing that quite a bit.
 
 [00:34:54] Art Bell:  
-Yeah, and begin to investigate the cost of solar panels. Begin to investigate. Be be very careful when you get to the inverters you're going to use. Assuming that you're going to use the power instead of selling it back, is that correct? Yes. Uh huh. So if you're going to use the power, you've got to be very careful about the inverters you get. You want to get true sine wave inverters, and if you get the right ones, and I don't want to, you know, give a company name here, but if you give get the right ones, you'll have better power, a more pure sine wave, better for your equipment, you know, like CD players and that kind of thing. Then, right, yeah, then the power company could ever deliver to you in a million years.
+Yeah, and begin to investigate the cost of solar panels. Begin to investigate.
+
+[00:35:00] Caller 9 (Thomas):  
+Very expensive.
+
+[00:35:02] Art Bell:  
+Be be very careful when you get to the inverters you're going to use. Assuming that you're going to use the power instead of selling it back, is that correct?
+
+[00:35:11] Caller 9 (Thomas):  
+Yes.
+
+[00:35:12] Art Bell:  
+Uh huh. So if you're going to use the power, you've got to be very careful about the inverters you get. You want to get true sine wave inverters, and if you get the right ones, and I don't want to, you know, give a company name here, but if you give get the right ones, you'll have better power, a more pure sine wave, better for your equipment, you know, like CD players and that kind of thing. Then,
+
+[00:35:33] Caller 9 (Thomas):  
+Right, yeah,
+
+[00:35:33] Art Bell:  
+Then the power company could ever deliver to you in a million years.
 
 [00:35:38] Caller 9 (Thomas):  
 Now, the sine wave-that's the nice round wave and not a square wave.
 
 [00:35:42] Art Bell:  
-Well, a sine wave is exactly that, sir-a sine wave. But what I'm saying is the purity, the purity of the power that you'll get will exceed that which the local power company can deliver to you many times. There will be-it'll be kind of dirty. There'll be some, you know, type interruptions very quick. That's bad for electronics. So, if you get the right inverters, you will enjoy very pure power. Indeed, wildcard line, you're on the air. Hi. Hello.
+Well, a sine wave is exactly that, sir-a sine wave. But what I'm saying is the purity,
+
+[00:35:45] Caller 9 (Thomas):  
+Right.
+
+[00:35:46] Art Bell:  
+The purity of the power that you'll get will exceed that which the local power company can deliver to you many times. There will be-it'll be kind of dirty. There'll be some, you know, type interruptions very quick. That's bad for electronics. So, if you get the right inverters, you will enjoy very pure power. Indeed, wildcard line, you're on the air. Hi. Hello.
 
 [00:36:11] Caller 10:  
 Art.

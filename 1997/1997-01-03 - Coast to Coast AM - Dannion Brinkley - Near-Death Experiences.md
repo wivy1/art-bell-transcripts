@@ -1704,7 +1704,13 @@ You had mentioned something about reincarnation that you weren't sure whether yo
 Right.
 
 [02:30:27] Caller 8 (Dick):  
-Is that correct? Yeah. A lot of what you say reinforces reincarnation.
+Is that correct?
+
+[02:30:27] Dannion Brinkley:  
+Yeah.
+
+[02:30:28] Caller 8 (Dick):  
+A lot of what you say reinforces reincarnation.
 
 [02:30:30] Dannion Brinkley:  
 I understand that.

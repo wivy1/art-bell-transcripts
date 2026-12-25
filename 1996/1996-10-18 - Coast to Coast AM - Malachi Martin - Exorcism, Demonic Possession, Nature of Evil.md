@@ -880,7 +880,13 @@ Doctor, doctor, hold tight, relax, and I can use a moment of relaxation as well,
 My guest is Doctor Malachi Martin, and he'll be back in a moment. in New York City, and wherever you are, you're going to want to sit down by your radio and pay very close attention.
 
 [02:05:43] Art Bell:  
-Well, all right. There are stations that are just joining us now. You have missed two very important hours, and it's going to be impossible to catch you up, but we'll try. Malachi Martin, my guest, is an ex-Jesuit, former exorcist for many, many years, and one-time advisor to three popes, he is now a best-selling author as a premier investigator of the clandestine politics and unlikely alliances of popes and cardinals. Dr. Martin offers rare insights in his books into the men who guide nearly a billion people in faith and broker the destinies of countries and continents. As a member of the Vatican intelligence network under Pope John the Twenty-Third, Martin helped extend the Church into Iron Curtain countries. In 1964, concerned about the corrupting influences of power, Martin was released from his vows of poverty and obedience after 25 years as a Jesuit. He left Rome for New York, where he did odd jobs until a Guggenheim Fellowship enabled him to write his first bestseller, *Hostage to the Devil*, followed by *The Final Conclave*, *Vatican*, *Three Popes and the Cardinal*, *The Keys of This Blood*, *The Jesuits*, and others. He has been reviewed by many, many, many, many. Forbes said, "No spiritual journey is complete without a Vatican page turner." By Malachi Martin, Sacramento Bee said, "It is to Martin's credit that his real-life fictional cardinals have flesh, bone, and blood. Sometimes, the heart of a South Chicago ward heeler." The Dallas Morning News said, "In biblical times, they would have called him a prophet." He just described in in great detail what exorcisms are like. Doctor, are you there? Yes. How you've held up through great exorcisms? How are you holding up this morning?
+Well, all right. There are stations that are just joining us now. You have missed two very important hours, and it's going to be impossible to catch you up, but we'll try. Malachi Martin, my guest, is an ex-Jesuit, former exorcist for many, many years, and one-time advisor to three popes, he is now a best-selling author as a premier investigator of the clandestine politics and unlikely alliances of popes and cardinals. Dr. Martin offers rare insights in his books into the men who guide nearly a billion people in faith and broker the destinies of countries and continents. As a member of the Vatican intelligence network under Pope John the Twenty-Third, Martin helped extend the Church into Iron Curtain countries. In 1964, concerned about the corrupting influences of power, Martin was released from his vows of poverty and obedience after 25 years as a Jesuit. He left Rome for New York, where he did odd jobs until a Guggenheim Fellowship enabled him to write his first bestseller, *Hostage to the Devil*, followed by *The Final Conclave*, *Vatican*, *Three Popes and the Cardinal*, *The Keys of This Blood*, *The Jesuits*, and others. He has been reviewed by many, many, many, many. Forbes said, "No spiritual journey is complete without a Vatican page turner." By Malachi Martin, Sacramento Bee said, "It is to Martin's credit that his real-life fictional cardinals have flesh, bone, and blood. Sometimes, the heart of a South Chicago ward heeler." The Dallas Morning News said, "In biblical times, they would have called him a prophet." He just described in in great detail what exorcisms are like. Doctor, are you there?
+
+[02:07:38] Malachi Martin:  
+Yes.
+
+[02:07:38] Art Bell:  
+How... you've held up through great exorcisms. How are you holding up this morning?
 
 [02:07:43] Malachi Martin:  
 Very well, very well indeed. I mean, this has been an exhilarating experience, Art.
@@ -1924,7 +1930,13 @@ They really are.
 But there's a price in that. Ah,
 
 [03:22:34] Malachi Martin:  
-There's a huge price. There's no doubt about it. And if that's where good celibacy comes in, if you are really a celibate, you don't dry up like a fake, and become hard and emotionless and insensitive to human feeling. Do you understand me? Yes. It's such a difficult thing to attain. But if you do attain it, boy, people find it so useful, so practical, so helpful.
+There's a huge price. There's no doubt about it. And if that's where good celibacy comes in, if you are really a celibate, you don't dry up like a fig, and become hard and emotionless and insensitive to human feeling. Do you understand me?
+
+[03:22:52] Art Bell:  
+Yes.
+
+[03:22:53] Malachi Martin:  
+It's such a difficult thing to attain. But if you do attain it, boy, people find it so useful, so practical, so helpful.
 
 [03:22:59] Art Bell:  
 And some of those who don't end up perhaps as pedophiles or other,
