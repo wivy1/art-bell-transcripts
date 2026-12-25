@@ -1864,7 +1864,7 @@ Yes, sir. Thank you for the call.
 And thank you very much for a wonderful show. I've been listening for years.
 
 [02:47:26] Art Bell:  
-You take care. I, I again caution everybody, whether it's my program or any other program, it's just a talk show, folks. So don't adopt. You know, we explore all kinds of ideas. Some of them are pretty outlandish, and I would be the very first to tell you to be wary and careful and not adopt any information you hear here or anywhere else as gospel, because it simply isn't. And when you talk to the really conservative scientists, like the one I had on tonight, even then you must take it in perspective. There are places that a conservative conservative scientist simply will not go. Somebody like myself goes there easily, and you've got to draw your own conclusions about all of this. That's that's what we do. You're on the air with just a few seconds on the wild card line. Hello.
+You take care. I again caution everybody, whether it's my program or any other program, it's just a talk show, folks. So don't adopt. You know, we explore all kinds of ideas. Some of them are pretty outlandish, and I would be the very first to tell you to be wary and careful and not adopt any information you hear here or anywhere else as gospel, because it simply isn't. And when you talk to the really conservative scientists, like the one I had on tonight, even then you must take it in perspective. There are places that a conservative conservative scientist simply will not go. Somebody like myself goes there easily, and you've got to draw your own conclusions about all of this. That's that's what we do. You're on the air with just a few seconds on the wild card line. Hello.
 
 [02:48:19] Caller 30 (Ziggy):  
 Hey, how you doing?
