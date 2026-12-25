@@ -2532,7 +2532,7 @@ Ah, there absolutely is, and I just every time I look at these other talk show h
 Well, yeah, but there's always temptations, especially when you get as popular as you are. They're going to be firing at you, you know, to have your own daily TV commentary show.
 
 [01:59:31] Art Bell:  
-Yeah, I know. They're talking to me about all that kind of stuff, and I'm I have been resisting, and I've said no more times. And these these television people, these movie people, they are very persistent people.
+Yeah, I know. They're talking to me about all that kind of stuff, and I'm I have been resisting, and I've said no more times. And these television people, these movie people, they are very persistent people.
 
 [01:59:45] Willie Nelson:  
 Yeah,
