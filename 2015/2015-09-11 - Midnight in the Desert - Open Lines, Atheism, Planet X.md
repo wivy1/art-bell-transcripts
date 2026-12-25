@@ -651,7 +651,7 @@ I think he wants to make a movie.
 I don't know if you want to hear those reasons.
 
 [00:38:51] Art Bell:  
-Well, all right, sure, I'll I'll listen. Bunch of hype, why?
+Well, all right, sure, I'll listen. Bunch of hype, why?
 
 [00:38:55] Caller 8:  
 Well, I mean, where do you want to start?
@@ -1146,7 +1146,7 @@ Okay, all right, hold on then. All right, now I want somebody to debate that. I 
 Hey, I just Johnny from PA. I don't particularly want to argue with the atheist. Not because I couldn't.
 
 [00:58:15] Art Bell:  
-No, it's fine. It's fine. I'll I'll let him languish there until I find the right person. No problem. What's up?
+No, it's fine. It's fine. I'll let him languish there until I find the right person. No problem. What's up?
 
 [00:58:22] Caller 16 (Johnny):  
 Well, I'd like to talk a little bit more about the 923 thing.
