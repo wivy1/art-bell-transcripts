@@ -1014,7 +1014,7 @@ Michael Gingrich.
 Right.
 
 [00:55:57] Art Bell:  
-G I N G R I C H. And you deserve the credit because man, that thing is awesome. So now it's back up at the top of the page, Michael, and everybody can go over to `ArtBell.com` right now and take a look.
+G I N G R I C H. And you deserve the credit because man, that thing is awesome. So now it's back up at the top of the page, Michael, and everybody can go over to `artbell.com` right now and take a look.
 
 [00:56:10] Caller 13 (Mike Gingrich):  
 Well, I you know I really the thing I appreciated is that you liked it and that Keith liked it, and I really appreciate that.
@@ -1026,7 +1026,7 @@ No, I didn't like it. I loved it, and so did Keith. Keith sent me a text saying,
 Thank you.
 
 [00:56:33] Art Bell:  
-Take care, buddy. That's Michael Gingrich. Wow, the guy who did that animation. You've got to see that animation. Seriously, it's at `ArtBell.com`. By now, I would probably suspect Keith has it to the top of the page, but it was really cool. Really, really cool. Phoenix, Arizona. You're on the air on the phone. Hi.
+Take care, buddy. That's Michael Gingrich. Wow, the guy who did that animation. You've got to see that animation. Seriously, it's at `artbell.com`. By now, I would probably suspect Keith has it to the top of the page, but it was really cool. Really, really cool. Phoenix, Arizona. You're on the air on the phone. Hi.
 
 [00:56:56] Caller 14 (Ryan):  
 Hello, Art.

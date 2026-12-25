@@ -965,7 +965,7 @@ But there is a web page address of a group in Florida, the Florida Coalition for
 Florida Coalition for-
 
 [01:04:02] Michio Kaku:  
-For Peace and Justice in Gainesville, Florida. They have a web page. In fact, you can even dial Cassini in `Yahoo.com` and get their web page.
+For Peace and Justice in Gainesville, Florida. They have a web page. In fact, you can even dial Cassini in `yahoo.com` and get their web page.
 
 [01:04:13] Art Bell:  
 Okay, are you listening, Keith?

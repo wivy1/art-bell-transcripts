@@ -239,7 +239,7 @@ There's been an increase in I think, commercials that have ETs. I was watching t
 I know.
 
 [00:25:55] Peter Gersten:  
-And there's one what long-distance calls, ATT, one eight hundred collect. They have an alien in telephone booth.
+And there's one what long-distance calls, ATT, 1-800-COLLECT. They have an alien in telephone booth.
 
 [00:26:01] Art Bell:  
 Yeah. Yeah, I saw that.

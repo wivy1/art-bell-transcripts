@@ -360,7 +360,7 @@ And that's the critical short-term thing.
 Well, that's good.
 
 [00:38:49] Richard C. Hoagland:  
-In the longer term, there's been a very important grassroots development here. The Native American community has gotten very heavily involved and have set up here in Miami something called `MiamiCircle.org`, which is the name of that website, which is linked through Enterprise.
+In the longer term, there's been a very important grassroots development here. The Native American community has gotten very heavily involved and have set up here in Miami something called `miamicircle.org`, which is the name of that website, which is linked through Enterprise.
 
 [00:39:09] Art Bell:  
 Mm-hmm.
@@ -426,13 +426,13 @@ Simply ask him what the hell is this and who put it there, unless it was faked b
 Well, I'll tell you what Zahi'd probably say. If he was really pushed into a corner on anti-gravitic craft and technological stuff, he would say, "Well, just like we have Richard C. Hoagland, Robert Bauval, and Graham Hancock today, then we had lots of science fictiony, imaginative, fantasy-filled people then as well, but they were everyday Egyptians." That's what Zahi would say. I know he would.
 
 [00:45:29] Richard C. Hoagland:  
-Which you, of course, can concoct out of whole cloth Apache helicopter sitting in the ceiling of his temple. If you go to the website right now, if you log on to `Artbell.com`
+Which you, of course, can concoct out of whole cloth Apache helicopter sitting in the ceiling of his temple. If you go to the website right now, if you log on to `artbell.com`
 
 [00:45:38] Art Bell:  
 Yes.
 
 [00:45:39] Richard C. Hoagland:  
-Or `EnterpriseMission.com`, courtesy of Scotty Rowland,
+Or `enterprisemission.com`, courtesy of Scotty Rowland,
 
 [00:45:42] Art Bell:  
 Yes.

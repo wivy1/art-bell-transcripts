@@ -365,7 +365,7 @@ They have been. They are the ones that are responsible for this video that is sh
 Okay,
 
 [00:30:40] Vicki Lyons:  
-But Project Awareness staffers are pursuing this investigation, and we also have a website, and we're putting all this on there, all the updates. It's `ProjectAwareness.com`, and we'll have all this on there. But that is the video that you are actually seeing tonight. But I wanted to preface that with a description of my sighting because that is what I saw. And unfortunately, I didn't have a video camera in my car. But I was thrilled when I saw this on the news. You know, I just started jumping up and down. That's it.
+But Project Awareness staffers are pursuing this investigation, and we also have a website, and we're putting all this on there, all the updates. It's `projectawareness.com`, and we'll have all this on there. But that is the video that you are actually seeing tonight. But I wanted to preface that with a description of my sighting because that is what I saw. And unfortunately, I didn't have a video camera in my car. But I was thrilled when I saw this on the news. You know, I just started jumping up and down. That's it.
 
 [00:31:11] Art Bell:  
 Of course, there's what I saw.

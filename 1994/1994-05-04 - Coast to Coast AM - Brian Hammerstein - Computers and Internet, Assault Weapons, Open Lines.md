@@ -3464,7 +3464,7 @@ Thank you.
 Thank you.
 
 [02:55:42] Art Bell:  
-See you later. Well, there you go. All right. Tell you what, give me one person right now who wants to argue in favor of the assault ban. If you are in favor of the assault ban, call me right now at area code 702-727-1222. Area codes 702-727-1222 one two two two. If you're a gun grabber, call area code 702-727-1222. If you hate guns and think they're ugly and evil, call area code 702-727-1222.
+See you later. Well, there you go. All right. Tell you what, give me one person right now who wants to argue in favor of the assault ban. If you are in favor of the assault ban, call me right now at area code 702-727-1222. Area codes 702-727-1222, 1222. If you're a gun grabber, call area code 702-727-1222. If you hate guns and think they're ugly and evil, call area code 702-727-1222.
 
 I should tell you, I've got none other than His Highness, who got booted off last time, Charlie, on the first-time caller line. Anti-gunner, whoever thinks they can take on Charlie, come now.
 

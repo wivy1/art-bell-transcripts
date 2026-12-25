@@ -3072,7 +3072,7 @@ Not totally.
 That's your site.
 
 [02:37:17] Richard C. Hoagland:  
-That's on `EnterpriseMission.com`.
+That's on `enterprisemission.com`.
 
 [02:37:19] Art Bell:  
 So if people go to `enterprisemission.com`, which they can do through my site, which they can do directly,

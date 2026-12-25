@@ -355,7 +355,7 @@ Well, hey, buddy, you've got freedom of speech too, and you abuse it all the tim
 I do not. How dare you do so? Was I not correct about global warming? Now the methane bubbles are bubbling up from the boiling pits of sewage. They're pipeline up, and now
 
 [00:33:01] Art Bell:  
-You never called that global warming. You were talking about the pits of sewage in hell. You never connected that to global warming. Don't be twisting words, J.C.. Come on, don't be twisting words, J.C.. Come on.
+You never called that global warming. You were talking about the pits of sewage in hell. You never connected that to global warming. Don't be twisting words, J.C. Come on, don't be twisting words, J.C. Come on.
 
 [00:33:14] Caller 8 (J.C. Webster III):  
 Sir. We know that these methane bubblers are coming from the center of hell, directly from hell, where all the dirty pornographers are. I want to talk about Mel Gibson who has the courage to make Christian movies about Jesus. He won't make the filth that Hollywood wants. They want these movies with gay cowboys that give them Academy Awards. And now I that movie has forever. It was a direct attack on the American icon, a direct attack on America itself, because the image of the cowboy is America.
@@ -475,7 +475,7 @@ Oh, J.C., how can you be so full of hate?
 I am not full of hate. I am full of love because I'm watching you.
 
 [00:36:58] Art Bell:  
-You are full of hate, J.C.. It comes spewing forth from your lips like the methane out of the ocean bottom. I said it comes.
+You are full of hate, J.C. It comes spewing forth from your lips like the methane out of the ocean bottom. I said it comes.
 
 [00:37:06] Caller 8 (J.C. Webster III):  
 I just want to give love and purity to come back to America. I'm saying your listeners were so disgusting they turned Edna against me. She's on the run with a biker.
@@ -559,7 +559,7 @@ Hey, wait a minute, Edna. I'm getting a vision that is to say, J.C., of Edna rig
 Oh no, she took off with a dirty biker.
 
 [00:39:43] Art Bell:  
-All right, J.C.. Thanks for the call. We've got a break. How unfortunate! We could have continued with this. See you later, J.C., from Manila in the Philippines. I'm definitely fully awake now. I'm Art Bell. This is Coast to Coast AM.
+All right, J.C. Thanks for the call. We've got a break. How unfortunate! We could have continued with this. See you later, J.C., from Manila in the Philippines. I'm definitely fully awake now. I'm Art Bell. This is Coast to Coast AM.
 
 It is indeed from Manila in the Philippines, the land of 7,107 islands. We're now going to have to make a switch that's just about impossible, and that's from J.C. to Howard Bloom. Hi, I don't know how we're going to do that, but we'll give it a good old college try here. Howard Bloom is founder of the International Paleopsychology Project and the Big Bang Tango Media Lab, and in addition, is a founding board member of the Epic of Evolution Society-that's an interesting name-and the Darwin Project. He's also a member of the New York Academy of Sciences, the American Association for the Advancement of Science, the American Psychological Society, the Academy of Political Science, Human Behavior and Evolution Society, and the International Society for Human Ethology. Yikes! That's a lot. Now we're going to talk with Howard about NASA. He's got a lot to say about NASA, and that's a bit of a different topic for him. But before we do that, I mean, obviously, with the world news the way it is, the war in the Middle East escalating like crazy, minute by minute. I'm not going to be able to afford not to ask him some questions in that area first. So in a moment, Howard Bloom. Now again, we've got Howard Bloom scheduled. In fact, he's here right now. And normally, we've spent many hours talking about terrorism with Howard. But gee whiz, and we are going to talk about NASA. But Howard, welcome to the program with what's going on, Howard, in the Middle East, it's absolutely unavoidable. I just can't not ask you about it. I spent, I think, about an hour and a half watching Fox News. God bless the cable company here; they carry Fox News before I came on the air, and it looks absolutely awful. I want to get your take on the Middle East, and is this just sort of a big flurry of activity prior to some kind of actual peace, or is that could it be as Newt Gingrich suggested, the opening flurry of World War III?
 

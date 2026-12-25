@@ -4522,7 +4522,7 @@ And I used to whistle the 2600 cycle tone, and I used to listen to the other ton
 All right, that that is a fair question. I don't want to get into any freaking modern details because we'll get into freaking trouble. So, imagine the the phone companies do bill differently, don't they? In other words, I see a lot of advertisements. Some some guys bill you for seconds, minutes, rounded off to the nearest minute, that kind of thing.
 
 [03:00:50] John Draper:  
-Well, okay, Pac Bell and AT and T bill you for the first minute, whether or not you talk for the first minute. They also, if you're using a calling card, they also will bill you, I believe, eighty cents for every call. That's AT and T's rates. At least that's what AT and T's rates were last time I checked. Now they may have changed. And don't quote me
+Well, okay, Pac Bell and AT&T bill you for the first minute, whether or not you talk for the first minute. They also, if you're using a calling card, they also will bill you, I believe, eighty cents for every call. That's AT&T's rates. At least that's what AT&T's rates were last time I checked. Now they may have changed. And don't quote me
 
 [03:01:12] Caller 36:  
 On this, please.

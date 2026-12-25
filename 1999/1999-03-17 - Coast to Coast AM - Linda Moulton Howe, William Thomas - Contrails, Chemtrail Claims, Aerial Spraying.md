@@ -931,7 +931,7 @@ Okay, my website. We might repeat that one more time.
 Sure.
 
 [02:14:06] William Thomas:  
-`Islandnet.com`, forward slash, tilde - a little wavy mark - W-I-L-C-O. So it's `www.islandnet.com/~wilco`.
+`islandnet.com`, forward slash, tilde - a little wavy mark - W-I-L-C-O. So it's `www.islandnet.com/~wilco`.
 
 [02:14:26] Art Bell:  
 All right, and your email address, if anybody in the media would like to get hold of you, or there are any really very, very important stories that need to get to you, you want to give it out?
@@ -1630,7 +1630,7 @@ I got. I think I have a question. I have some comments. I definitely wanted to e
 I've read that book, yes, sir.
 
 [03:08:58] Caller 10 (Patrick):  
-And then the other book, I think, that really, really corroborates at least the history of what you've been talking about on these three broadcasts, as far as spraying over populated areas, is called " Clouds of Secrecy: The Army's Germ Warfare Tests Over Populated Areas," which came out in ' 89 by Leonard Cole.
+And then the other book, I think, that really, really corroborates at least the history of what you've been talking about on these three broadcasts, as far as spraying over populated areas, is called " Clouds of Secrecy: The Army's Germ Warfare Tests Over Populated Areas," which came out in '89 by Leonard Cole.
 
 [03:09:15] William Thomas:  
 An excellent reference. It's on my list to purchase. I do have extracts of Leonard Cole's work on my computer.

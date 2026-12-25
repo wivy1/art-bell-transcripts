@@ -1174,7 +1174,7 @@ Nah, he'd let a misstatement like that stand.
 Sure, why not?
 
 [01:28:30] Art Bell:  
-Oh well, all right. Well, listen, I gotta go. That's a little hard to deal with. Here's a fax from somebody in AT and T. That's cool, aren't I? Wonder what the Unabomber's remedy would be-a 10 by 12 cabin without running water and electricity. Hey, that's smart. Thought I'd give you a blast from the past. Hee hee hee, ha! Down and out in the wonderful Banana Republic of the state of Louisiana. Signed, Makin. Then it says recycled paper at the bottom. didn't print recycled paper on this side. West of the Rockies, you're on the air. Hello.
+Oh well, all right. Well, listen, I gotta go. That's a little hard to deal with. Here's a fax from somebody in AT&T. That's cool, aren't I? Wonder what the Unabomber's remedy would be-a 10 by 12 cabin without running water and electricity. Hey, that's smart. Thought I'd give you a blast from the past. Hee hee hee, ha! Down and out in the wonderful Banana Republic of the state of Louisiana. Signed, Makin. Then it says recycled paper at the bottom. didn't print recycled paper on this side. West of the Rockies, you're on the air. Hello.
 
 [01:29:22] Caller 14:  
 Yeah, Art. I'd like to make a comment about the North South Korea situation.

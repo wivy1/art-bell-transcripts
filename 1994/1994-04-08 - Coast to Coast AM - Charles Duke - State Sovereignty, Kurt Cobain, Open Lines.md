@@ -43,7 +43,7 @@ Okay, one last item, and again, I want to remind you: at at midnight, or that is
 
 So I wonder, would you be for or against a debit card? Is that a good idea or a bad idea? A lot of people are going to regard it as 1984. In 1994, I know, but it is at least one idea, one way to cut down on crime that does not involve, at least initially, the police breaking through your door unannounced to take a look around.
 
-All right. Well, we'll dive into open line talk radio here in just a moment. Here are the relevant telephone numbers. Take them down to get on the air. Call our first time caller line if you have never called before at area code 702-727-1222. that's area code seven o two, seven two seven one triple two, or the wildcard lines at area code 702-727-1295. That's the wildcard lines at area code seven o two, seven two seven twelve ninety five.
+All right. Well, we'll dive into open line talk radio here in just a moment. Here are the relevant telephone numbers. Take them down to get on the air. Call our first time caller line if you have never called before at area code 702-727-1222. that's area code 702-727-1222, or the wildcard lines at area code 702-727-1295. That's the wildcard lines at area code 702-727-1295.
 
 And finally, if you're east of the Rocky Mountains, that's right. For a while this morning, we're going to hold our toll-free line open for anybody east of the Rocky Mountains. That number is 1-800-618-8255. Once again, if you're east of the Great Rocky Mountains, it's 1-800-618-8255. Back with a full night of talk radio next.
 
@@ -1000,7 +1000,7 @@ In Wheat Ridge, W H E A T R I D G E, Colorado, zip code eight zero zero three th
 That is correct, and there is a phone number there. Did you?
 
 [01:24:08] Art Bell:  
-There is area code three zero three six two zero seven one zero zero. Right. Is that correct? All right. Good.
+There is area code 303-620-7100. Right. Is that correct? All right. Good.
 
 [01:24:18] Charles Duke:  
 That is all correct.
@@ -1586,7 +1586,7 @@ Wheat Ridge.
 Wheat Ridge. I beg your pardon. Wheat Ridge. I get Denver on my mind sometimes. It's kind of hard to get it out. And then you have the zip there.
 
 [02:04:49] Art Bell:  
-Yes, I do. It's eight zero zero three three, and there is a telephone number which is area code three o three, six two zero seven one zero zero. And what will they get if they write to representative? What will they get in return?
+Yes, I do. It's eight zero zero three three, and there is a telephone number which is area code 303-620-7100. And what will they get if they write to representative? What will they get in return?
 
 [02:05:04] Charles Duke:  
 They'll get a copy of the resolution as it passed the Colorado House, and they will also get a little a flyer that says here's how to contact your legislator and and what to look for.
@@ -1721,7 +1721,7 @@ I'll give it. I'll give it. All right. Where are you calling from?
 I'm in Campbell, California.
 
 [02:13:55] Art Bell:  
-Okay. Listen on the air. Then I'll give it one more time. It is the Tenth Amendment Committee of Colorado, Post Office Box One, Zero Zero One, Wheat Ridge. That's W H E A T R I D G E, Wheat Ridge, Colorado, zip code eight zero zero three three, and the telephone number is area code three zero three six two zero seven one zero zero. So that's it. I hope you got it.
+Okay. Listen on the air. Then I'll give it one more time. It is the Tenth Amendment Committee of Colorado, Post Office Box One, Zero Zero One, Wheat Ridge. That's W H E A T R I D G E, Wheat Ridge, Colorado, zip code eight zero zero three three, and the telephone number is area code 303-620-7100. So that's it. I hope you got it.
 
 On the toll free line, you're on the air. Good morning. Call us toll free at 1-800-618-8255. Okay, I'm glad to have you with us, sir. But we we don't use last names on the air, so just give us your first name if you wouldn't tell us again where you're calling from.
 
@@ -3140,7 +3140,7 @@ Oh, I'm sorry.
 [03:15:46] Art Bell:  
 That's all right. Thank you very much for the call and good morning. We're trying to hold it open. It doesn't seem as though it's going to be possible, though. Well, I try that from time to time. I try and hold lines open, and then I just can't do it. If you're in Ohio, it's 1-800-618-8255. If you're not in Ohio, please give those folks a chance to get through.
 
-Let's see. There was something else on my mind. Oh, somebody called and wanted our bulletin board number. We do have a computer bulletin board, and if you have a modem and a computer and you're so inclined, it is area code seven o two seven two seven seven zero nine one. Let me give that again. Area code seven o two, seven two seven seven zero nine one.
+Let's see. There was something else on my mind. Oh, somebody called and wanted our bulletin board number. We do have a computer bulletin board, and if you have a modem and a computer and you're so inclined, it is area code 702-727-7091. Let me give that again. Area code 702-727-7091.
 
 On our second wildcard line, you're on the air. Hello. Hello there. No, you're not. On the third wildcard line, you're on the air. Good morning.
 

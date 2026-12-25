@@ -1628,7 +1628,7 @@ Yeah, yeah. Well, I have no idea of when these cellular providers are going to a
 Well, the first one that does will get my business. I'll tell you that. I've heard T-Mobile was making a few moves in the bandwidth era. I
 
 [02:00:11] Kevin Mitnick:  
-Haven't kept my ear close to the ground on that issue. I just figured when it happens, I'll be happy. And until it does, you know, I'm just stuck using when I'm stuck on AT and T. Unfortunately,
+Haven't kept my ear close to the ground on that issue. I just figured when it happens, I'll be happy. And until it does, you know, I'm just stuck using when I'm stuck on AT&T. Unfortunately,
 
 [02:00:21] Art Bell:  
 Well, me too. But when it does happen, you'll hear it. Mike on Skype, you're on the air.

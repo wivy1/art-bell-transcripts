@@ -3809,7 +3809,7 @@ All right. Next time you call, if you can, have one of your tapes out, would you
 Oh, sure.
 
 [03:06:22] Art Bell:  
-All right. Well, I appreciate the call, and I don't know what to tell you other than it sounds kind of like a case of possession. We're going to do another OBE type thing here soon. All right. One more time, we are testing our international lines, so you can be of service no matter where you are in the world, because what we suspect is that there are certain parts of the world, certain countries, that are able to get through, and that perhaps the majority of the countries cannot get through. It's on a case by case basis. The phone company actually has to put together the software. Actually, do you know that we had the first international line in the world on this program, first one, and the phone company has specific software for it, and they've got to go through it country by country by country, and in essence, give software permission for that country to be able to call. So now you know why we're testing this. Germany, Hong Kong, and Great Britain so far, but if you're out there somewhere in the world, do us a favor and give it a try. Get hold of your AT&T operator right now, right this minute while we're live, and have her call eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero three. And if you are unable to get through, then email me. Let me know what country you're in, and I will have you turned on, so to speak. We'll get hold of the AT and T operator, the software gal, and she'll turn you on. Send your email to Art Bell. That's me, A R T B E L L at mindspring dot com. East of the Rockies, you're on the air. Hi.
+All right. Well, I appreciate the call, and I don't know what to tell you other than it sounds kind of like a case of possession. We're going to do another OBE type thing here soon. All right. One more time, we are testing our international lines, so you can be of service no matter where you are in the world, because what we suspect is that there are certain parts of the world, certain countries, that are able to get through, and that perhaps the majority of the countries cannot get through. It's on a case by case basis. The phone company actually has to put together the software. Actually, do you know that we had the first international line in the world on this program, first one, and the phone company has specific software for it, and they've got to go through it country by country by country, and in essence, give software permission for that country to be able to call. So now you know why we're testing this. Germany, Hong Kong, and Great Britain so far, but if you're out there somewhere in the world, do us a favor and give it a try. Get hold of your AT&T operator right now, right this minute while we're live, and have her call eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero three. And if you are unable to get through, then email me. Let me know what country you're in, and I will have you turned on, so to speak. We'll get hold of the AT&T operator, the software gal, and she'll turn you on. Send your email to Art Bell. That's me, A R T B E L L at mindspring dot com. East of the Rockies, you're on the air. Hi.
 
 [03:08:13] Caller 37 (Donna):  
 Hi. This is Donna in Lake Jackson, Texas.
@@ -3932,7 +3932,7 @@ zero zero zero nine one one.
 Yep, and then I dialed in your eight hundred eight ninety three zero nine zero three,
 
 [03:15:36] Art Bell:  
-and it went through that. That's a doggone thing. All right, well maybe people don't have to get hold of the AT and T operator. Maybe the answer is that they can do as you did and just put in a country code, and then away they go.
+and it went through that. That's a doggone thing. All right, well maybe people don't have to get hold of the AT&T operator. Maybe the answer is that they can do as you did and just put in a country code, and then away they go.
 
 [03:15:46] Caller 38:  
 Yeah.
@@ -4001,7 +4001,7 @@ I am just north of Gatwick Airport in Dorking.
 Okay. As a matter of curiosity, how were you able to? What did you have to do to dial this number?
 
 [03:18:02] Caller 39:  
-Well, I followed the directions actually off the website. I dialed the AT and T, which is O eight hundred eight nine double O double one. When your line is busy, an operator comes, and then I dialed your number.
+Well, I followed the directions actually off the website. I dialed the AT&T, which is 0800 89 0011. When your line is busy, an operator comes, and then I dialed your number.
 
 [03:18:19] Art Bell:  
 Right.

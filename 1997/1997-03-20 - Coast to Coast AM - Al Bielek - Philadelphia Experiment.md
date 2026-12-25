@@ -1512,7 +1512,7 @@ And I said, "You're going to go back to the future, and you're going to bring ba
 Can you tell me any about about that time travel that you did? It was by then refined. In what way did it differ than what you had done? The sort of blunder blunderbuss experiment you did with the Eldridge.
 
 [01:40:27] Al Bielek:  
-What was different was that it was specifically tuned to send a person or an object through time, and how we calibrated it to come out in the right era, I don't know. But it was a Neumann's design, and it was the first crude attempt at a true time machine, and it worked. And after he had his proof, he abandoned that, and of course went on to the Los Alamos project, the bomb project, in October of ' 43, intermittently from that point on.
+What was different was that it was specifically tuned to send a person or an object through time, and how we calibrated it to come out in the right era, I don't know. But it was a Neumann's design, and it was the first crude attempt at a true time machine, and it worked. And after he had his proof, he abandoned that, and of course went on to the Los Alamos project, the bomb project, in October of '43, intermittently from that point on.
 
 [01:40:57] Art Bell:  
 So what you're telling me is we have, and have had, time travel for a long time.

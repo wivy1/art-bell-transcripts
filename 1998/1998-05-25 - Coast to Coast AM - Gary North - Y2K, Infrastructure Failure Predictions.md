@@ -1874,7 +1874,7 @@ We'll hope so.
 Okay, you can find, by the way, everybody. If you have a computer, you can find Gary North's website either by going to my website and simply scrolling down to Gary North's name and clicking on it, or going to his website directly, which will save my site a little bit. And Gary's website is `www.garynorth.com`.
 
 [02:33:00] Gary North:  
-That's it, just like the direction. `Garynorth.com`.
+That's it, just like the direction. `garynorth.com`.
 
 [02:33:03] Art Bell:  
 Good, good and simple. Almost out of time. First time caller line. You're on the air with Gary North. Hi.

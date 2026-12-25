@@ -3052,7 +3052,7 @@ That's it.
 Well, it was. I wanted to say that this camping ground was was the most beautifully preserved saguaro cactus forest I'd ever seen because nobody goes out there. They say only about a hundred people.
 
 [02:09:42] Art Bell:  
-Okay, Rich, but that is not a story for truth or trash. I thank you, but it's not a story. It's interesting, but not not exactly truth or trash quality, Rich. Most interesting part of it was that your life's dream is to stand next to a nuclear device. You know, when you think about it, that's I don't know if it's a good life's dream, but it's weird. Now it'd be pretty cool to stand next to a hydrogen bomb that was active, with the button, and you could put your finger on the button. Now that would be cool. I'm not saying you'd push it,But it would be kind of cool, wouldn't it? All right, let's see if we can get a truth or trash quality story here. You're on the air. Hello.
+Okay, Rich, but that is not a story for truth or trash. I thank you, but it's not a story. It's interesting, but not not exactly truth or trash quality, Rich. Most interesting part of it was that your life's dream is to stand next to a nuclear device. You know, when you think about it, that's I don't know if it's a good life's dream, but it's weird. Now it'd be pretty cool to stand next to a hydrogen bomb that was active, with the button, and you could put your finger on the button. Now that would be cool. I'm not saying you'd push it, but it would be kind of cool, wouldn't it? All right, let's see if we can get a truth or trash quality story here. You're on the air. Hello.
 
 [02:10:26] Caller 85 (Ron):  
 Yes. My name is Ron.
@@ -3067,7 +3067,7 @@ Yes. Well, I have to relay a story that I had, and you know, I was born in Japan
 Yes.
 
 [02:10:35] Caller 85 (Ron):  
-As a Japanese American, and my father was an army civilian, so he had access to all these homes in Japan. And so, anyway, what happened was, you know, we got a place for ourselves, our family. But you know, it was kind of weird. Well, I thought from the beginning, you know, we have four rooms, and you know, it was a big house and whatever. But anyway, you know, it just seemed somewhat awkward to me,And you know, I had a lot of nightmares at that time. Meaning, like I, you know, I kept seeing an old man that that came that came upon my my body, and so you know, I didn't know you know what the hell is going on. And you know, I used to tell my mother that the ceiling of her room, the master bedroom, was very very weird. I mean, it had a shape of a dog's. What do you call those? It seemed like there was a dog's pattern on the ceiling.
+As a Japanese American, and my father was an army civilian, so he had access to all these homes in Japan. And so, anyway, what happened was, you know, we got a place for ourselves, our family. But you know, it was kind of weird. Well, I thought from the beginning, you know, we have four rooms, and you know, it was a big house and whatever. But anyway, you know, it just seemed somewhat awkward to me, and you know, I had a lot of nightmares at that time. Meaning, like I, you know, I kept seeing an old man that that came that came upon my my body, and so you know, I didn't know you know what the hell is going on. And you know, I used to tell my mother that the ceiling of her room, the master bedroom, was very very weird. I mean, it had a shape of a dog's. What do you call those? It seemed like there was a dog's pattern on the ceiling.
 
 [02:11:43] Art Bell:  
 Okay, where are we going with this, Ron?
@@ -3391,7 +3391,7 @@ Jake, and I'm over here in KMZZ Country.
 All right, Jake. Let's hear it.
 
 [02:21:49] Caller 93 (Jake):  
-Over here in Old Ray. Well, as you know, I'm a sheepherder. I've called in a couple times, and this particular story starts in outside of Cortez, herding sheep there. I'd had a pretty rough day that day. Came in after dark. I unsaddled my horse and stuff, and went in and got my flashlight, turned on the lantern there, and I had all the food and dishes and everything else. The place looked like it'd been trashed,And I'm cussing, what have you, and look over there on the bunk, and looks like, well, what I thought at the time was that my camp tender over there drunk, passed out sleeping in my sleeping bag. So I go over there and poke him with my rifle and start cussing at him and tell him, you know, what a mess he's made and everything.
+Over here in Old Ray. Well, as you know, I'm a sheepherder. I've called in a couple times, and this particular story starts in outside of Cortez, herding sheep there. I'd had a pretty rough day that day. Came in after dark. I unsaddled my horse and stuff, and went in and got my flashlight, turned on the lantern there, and I had all the food and dishes and everything else. The place looked like it'd been trashed, and I'm cussing, what have you, and look over there on the bunk, and looks like, well, what I thought at the time was that my camp tender over there drunk, passed out sleeping in my sleeping bag. So I go over there and poke him with my rifle and start cussing at him and tell him, you know, what a mess he's made and everything.
 
 [02:22:39] Art Bell:  
 Yeah.

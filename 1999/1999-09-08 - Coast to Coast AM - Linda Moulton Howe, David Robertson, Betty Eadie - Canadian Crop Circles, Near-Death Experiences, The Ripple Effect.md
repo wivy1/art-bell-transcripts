@@ -246,7 +246,7 @@ David, how perfect were these circles?
 Well, I know I couldn't draw them that perfect myself if I put a peg in the center of the ground and went around with a string.
 
 [00:36:02] Linda Moulton Howe:  
-And you'll see these pictures when we get them uploaded at `EarthFiles.com`. We are finally getting them, starting to get them assembled. The surveyor has just been taking the photographs, and she's done some excellent work.
+And you'll see these pictures when we get them uploaded at `earthfiles.com`. We are finally getting them, starting to get them assembled. The surveyor has just been taking the photographs, and she's done some excellent work.
 
 [00:36:15] Art Bell:  
 Are they going to be aerial photographs, or-
@@ -1481,10 +1481,10 @@ The Ripple Effect actually will not be out until the 27th of this month.
 Oh.
 
 [02:23:58] Betty Eadie:  
-But if people wanted to pre-order it, they could go to their favorite bookstore, or they could pre-order on my website at `EmbracedByTheLight.com`.
+But if people wanted to pre-order it, they could go to their favorite bookstore, or they could pre-order on my website at `embracedbythelight.com`.
 
 [02:24:06] Art Bell:  
-I believe we've got - I'm sure we've got a link up. If we don't, we will momentarily. `EmbracedByTheLight.com`.
+I believe we've got - I'm sure we've got a link up. If we don't, we will momentarily. `embracedbythelight.com`.
 
 [02:24:13] Betty Eadie:  
 Oh, thank you.

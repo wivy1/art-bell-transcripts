@@ -3225,7 +3225,7 @@ Yeah, it's a morning show. You know, they're trying to be Howard Stern.
 Yeah. Right. Well, that's fine. When one of them comes up missing, trying to get to the radio station early before the sun comes up, and they find his body bereft of all blood. That'll be the last time they joke.
 
 [02:50:58] Caller 50:  
-Yeah, sure will. Anyways, love your show, and surprise-I got through. I usually get the AT and T lady also, and
+Yeah, sure will. Anyways, love your show, and surprise-I got through. I usually get the AT&T lady also, and
 
 [02:51:05] Art Bell:  
 I know
@@ -3252,13 +3252,13 @@ If they get her looking any any cuter, I'm just not going to be able to handle i
 They probably listen to your show.
 
 [02:51:20] Art Bell:  
-I want to interview her. I don't know why. Actually, I would like to interview the MCI girl, and I would especially like to interview the AT and T girl who cuts people off. Now, wouldn't you like to have a go at her?
+I want to interview her. I don't know why. Actually, I would like to interview the MCI girl, and I would especially like to interview the AT&T girl who cuts people off. Now, wouldn't you like to have a go at her?
 
 [02:51:33] Caller 50:  
 I think so, but I'd have to, you know, have some visual aid. I think.
 
 [02:51:38] Art Bell:  
-All right, thank you. Well, you know, whoever the operator is, whether she's with AT and T or MCI or whatever phone company you've got, you can visualize the one who cuts you off as ugly and mean, like the meanest teacher you ever had, and then when you get through, why God bless the phone company, right? Right. First time caller line, you're on the air. Hello.
+All right, thank you. Well, you know, whoever the operator is, whether she's with AT&T or MCI or whatever phone company you've got, you can visualize the one who cuts you off as ugly and mean, like the meanest teacher you ever had, and then when you get through, why God bless the phone company, right? Right. First time caller line, you're on the air. Hello.
 
 [02:52:00] Caller 51:  
 Hi, Art.

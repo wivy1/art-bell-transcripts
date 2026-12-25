@@ -43,7 +43,7 @@ Art, with respect to whether Hillary ought to go to Beijing, I'm reminded of one
 
 Hi, Art. Is it true that Judge Ito canceled court proceedings yesterday because he's busy installing Windows 95 on his computer? Regards, Jed. No, Jed. He attended a funeral.
 
-Actually, I've got I've got I've got so much more stuff here. Not time for it. Let us open the lines, and let's just have a good old fashioned night of you name it. We'll talk about it. Talk radio, and I'll kind of fit some of the rest of this in as I can. Boy, I've got some wild stuff here. So here we go. If you would like to call for the first time ever, the number is area code seven o two seven two seven one two two two. That's if you've never called before. And that lines, you know, it's a little easier to. Well, actually, it's hard to get in on now, even now. But it is a little easier than the other ones. The wild card lines: direct dial, area code 702-727-1295 twelve ninety five. Then a toll free west of the Rockies. It's 1-800-618-8255 one eight hundred six one eight eighty two fifty five. East of the Rockies, it's 1-800-825-5033. So easy, even a talk show host can understand it. Boy, that rankles me. Come on, Bill. I should have tried to get Bill Gates on, huh? And interviewed him. 1-800-825-5033. East of the Rockies. East of the Rockies is where we're going. You're on the air, number one. Hi.
+Actually, I've got I've got I've got so much more stuff here. Not time for it. Let us open the lines, and let's just have a good old fashioned night of you name it. We'll talk about it. Talk radio, and I'll kind of fit some of the rest of this in as I can. Boy, I've got some wild stuff here. So here we go. If you would like to call for the first time ever, the number is area code 702-727-1222. That's if you've never called before. And that lines, you know, it's a little easier to. Well, actually, it's hard to get in on now, even now. But it is a little easier than the other ones. The wild card lines: direct dial, area code 702-727-1295, 1295. Then a toll free west of the Rockies. It's 1-800-618-8255, 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. So easy, even a talk show host can understand it. Boy, that rankles me. Come on, Bill. I should have tried to get Bill Gates on, huh? And interviewed him. 1-800-825-5033. East of the Rockies. East of the Rockies is where we're going. You're on the air, number one. Hi.
 
 [00:27:17] Caller 1 (Tony):  
 Hello, Art.
@@ -388,7 +388,7 @@ No,
 I'm not a television.
 
 [01:01:09] Art Bell:  
-Have you ever seen the little girl who works for one of the other phone companies, and she peeks out from behind a computer, and she says, "AT and T, you're not going to like this."
+Have you ever seen the little girl who works for one of the other phone companies, and she peeks out from behind a computer, and she says, "AT&T, you're not going to like this."
 
 [01:01:22] Caller 7 (Crystal):  
 Oh, I hate that commercial.
@@ -460,7 +460,7 @@ Listen, Crystal, I'm out of time. Send me a picture, and I'll let you know if I 
 Oh, I'm a nine and a half. I'm taking off a half a point because my age.
 
 [01:04:20] Art Bell:  
-Goodbye, Crystal. Bye-bye. Anybody else know the girl I'm talking about in that commercial? And then the crowning moment is after she's delivered this message to AT&T, she she has this little smile, and I can only figure the AT and T executives absolutely go bonkers when they see it. It's sort of a gotcha, have a nice day, AT and T kind of smile, and I just I think she's cute as button. We'll be right back.
+Goodbye, Crystal. Bye-bye. Anybody else know the girl I'm talking about in that commercial? And then the crowning moment is after she's delivered this message to AT&T, she she has this little smile, and I can only figure the AT&T executives absolutely go bonkers when they see it. It's sort of a gotcha, have a nice day, AT&T kind of smile, and I just I think she's cute as button. We'll be right back.
 
 [01:06:32] Art Bell:  
 You know, here is the fax that I would have read. Actually, it's pretty good fax. It's from Jack of California, but Jack made a big mistake. He wrote at the end of the fax, "You can't deny this truth, and don't dare read this on the air." Jack. I don't rise to that bait anymore. You know what I do with faxes that say you won't dare read this on the air.
@@ -1103,7 +1103,7 @@ Well, you know, it's a very good point that you make when you talk about the Won
 I know, I know. I like I say, I big conflict. Asking for some attention or something, but flirting is what I call it rather than harassment. And I think a lot of these cases that that they're being men are being sued and such and are not really harassed.
 
 [01:35:28] Art Bell:  
-I I appreciate your call. Yeah, there was a day when you could flirt. It didn't mean you pawed. It didn't mean that you French kissed. It just meant that you flirted. But you know that, of course, today has become a subject for arbitration and courts and attorneys and just unbelievable. Sad, actually, sad. So so there you are. It's the present state of the world, and I don't care. I think she's cute as a button. The minute you say something like that, somebody calls you up and accuses you of being sexist or something. She is, she is cute as a button. I'm talking about the little girl who peeks out from behind the computer in the MCI commercial and says, "AT and T, are you there? Are you listening?" You know, and then at the very end, she gives him this sort of in your ear smile that must drive AT and T execs absolutely bananas. Wildcard line, you're on the air. Hello.
+I I appreciate your call. Yeah, there was a day when you could flirt. It didn't mean you pawed. It didn't mean that you French kissed. It just meant that you flirted. But you know that, of course, today has become a subject for arbitration and courts and attorneys and just unbelievable. Sad, actually, sad. So so there you are. It's the present state of the world, and I don't care. I think she's cute as a button. The minute you say something like that, somebody calls you up and accuses you of being sexist or something. She is, she is cute as a button. I'm talking about the little girl who peeks out from behind the computer in the MCI commercial and says, "AT&T, are you there? Are you listening?" You know, and then at the very end, she gives him this sort of in your ear smile that must drive AT&T execs absolutely bananas. Wildcard line, you're on the air. Hello.
 
 [01:36:37] Caller 15 (Radio Free Oklahoma):  
 Radio Free Oklahoma.
@@ -1486,7 +1486,7 @@ I do remember that, as a matter of fact, and you're right; she was also very cut
 Well, I can't deny that.
 
 [01:55:37] Art Bell:  
-And you know what can? How how does AT and T answer? I'm sure they're sitting in their boardrooms now, and the advertising agencies are scratching their heads trying to figure out how they answer that.
+And you know what can? How how does AT&T answer? I'm sure they're sitting in their boardrooms now, and the advertising agencies are scratching their heads trying to figure out how they answer that.
 
 [01:55:49] Caller 20 (Joe):  
 Well, they better go back and get that other little girl. She was so cute.

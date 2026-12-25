@@ -1115,7 +1115,7 @@ At that point, I went to investigate. I found that there wasn't any rats and the
 What?
 
 [01:36:16] Jonathan Reed:  
-He was still alive!and moving and screaming!
+He was still alive! And moving and screaming!
 
 [01:36:22] Art Bell:  
 At this point, I'd be screaming!

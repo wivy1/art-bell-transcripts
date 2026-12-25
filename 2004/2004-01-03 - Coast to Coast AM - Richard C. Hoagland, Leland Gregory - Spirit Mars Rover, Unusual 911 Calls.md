@@ -1508,7 +1508,7 @@ Really? Okay, let's take a listen.
 Nine one one emergency.
 
 [01:09:55] Caller 9 (recording):  
-Okay, mostly you people are a bunch of bull . But if you'd like to do something that's really worthwhile, get it on to under the TV news stations at six o'clock and let the public know where in the hell all these butterflies came from today. Is that clear enough?
+Okay, mostly you people are a bunch of bull. But if you'd like to do something that's really worthwhile, get it on to under the TV news stations at six o'clock and let the public know where in the hell all these butterflies came from today. Is that clear enough?
 
 [01:10:21] Unknown Speaker 5 (recording):  
 Butterflies?
@@ -3194,7 +3194,7 @@ That came up from a 400 pound man.
 This is a 400 pound man. Either that or gorilla. Okay. I'm driving this car right to my lawyer's office, and I'm gonna let the whole world see. You're gonna be on the news this evening, buddy. I'm get seven on my side. Watch, you gonna be on the news.
 
 [02:08:18] Unknown Speaker 24 (recording):  
-Can you describe the the piece of ? I mean, what's it look like?
+Can you describe the the piece of? I mean, what's it look like?
 
 [02:08:22] Caller 18 (recording):  
 You know what it is. It came out your ass.

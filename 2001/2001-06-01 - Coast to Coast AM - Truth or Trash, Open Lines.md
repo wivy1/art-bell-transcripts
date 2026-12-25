@@ -4165,7 +4165,7 @@ Yes, sir.
 Okay.
 
 [02:44:02] Caller 86 (Gino):  
-Okay, back in the late ' 50s, early ' 60s, growing up here, we had for our trash they had the 35-gallon, 76 Union oil drums.
+Okay, back in the late '50s, early '60s, growing up here, we had for our trash they had the 35-gallon, 76 Union oil drums.
 
 [02:44:14] Art Bell:  
 I remember those.

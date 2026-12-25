@@ -218,7 +218,7 @@ Yes, I understand that that has happened. That they were English army helicopter
 The videotape is certainly impressive, Linda. We're very short on time. Give us your address and contact.
 
 [00:13:35] Linda Moulton Howe:  
-All right. I welcome communication on all kinds of subjects to Linda Moulton Howe, Post Office Box 538, and that's Huntingdon Valley, Pennsylvania, spelled H U N T I N G. D is in dog. O N Huntingdon Valley, PA. The ZIP code is 19006, and my fax number is area code 215, 491-9842. For those of you who have asked about my books and videos, you can contact for information also at that address and phone number, or check with your local bookstore.
+All right. I welcome communication on all kinds of subjects to Linda Moulton Howe, Post Office Box 538, and that's Huntingdon Valley, Pennsylvania, spelled H U N T I N G. D is in dog. O N Huntingdon Valley, PA. The ZIP code is 19006, and my fax number is area code 215-491-9842. For those of you who have asked about my books and videos, you can contact for information also at that address and phone number, or check with your local bookstore.
 
 [00:14:22] Art Bell:  
 Since they're in all the big bookstores now,

@@ -1102,7 +1102,7 @@ You know, the ones that are the really mysterious ones are, and you can tell you
 Yep.
 
 [01:10:55] Albert Taylor:  
-Virtually in the dark of the sky, even if the sun is out,Those are the ones that I find fascinating, and just think about this: the U-2 the R model was developed you know a long long long time ago. It flew at a great distance, let's say approximately ninety thousand or so, or plus. The SR-71, which also was a Skunk Works aircraft, and I also was I was stationed in the same squadron in the military.
+Virtually in the dark of the sky, even if the sun is out, those are the ones that I find fascinating, and just think about this: the U-2 the R model was developed you know a long long long time ago. It flew at a great distance, let's say approximately ninety thousand or so, or plus. The SR-71, which also was a Skunk Works aircraft, and I also was I was stationed in the same squadron in the military.
 
 [01:11:26] Art Bell:  
 Yeah,
@@ -1186,7 +1186,7 @@ maybe a one or two man vehicle
 better than the old tile technology on the shuttle. Oh
 
 [01:14:43] Albert Taylor:  
-yeah, even on the shuttle, they've they've improved that technology to blankets, and that was quite a while ago. That was still back in the with the late early ' 90s and late ' 80s. So, and I mean the wonders, the things that we have now with the vehicles that they're producing now are just so incredible. But you know you got that big label that everything is under, and it's called national security. So no matter how wondrous it is, you know a lot of us aren't going to hear about this until the technology is fairly old, unfortunately. But we are definitely in the front of our game. Let's say we're out there, and I and I there was never one day that I didn't go into these programs and be amazed at what we had.
+yeah, even on the shuttle, they've they've improved that technology to blankets, and that was quite a while ago. That was still back in the with the late early '90s and late '80s. So, and I mean the wonders, the things that we have now with the vehicles that they're producing now are just so incredible. But you know you got that big label that everything is under, and it's called national security. So no matter how wondrous it is, you know a lot of us aren't going to hear about this until the technology is fairly old, unfortunately. But we are definitely in the front of our game. Let's say we're out there, and I and I there was never one day that I didn't go into these programs and be amazed at what we had.
 
 [01:15:29] Art Bell:  
 Well, the other okay. The other half of the contrail question is chemtrail. Do you think it possible that they are doing something of that sort? That in other words, that have you observed that the nature of contrails has changed? Of some of them.

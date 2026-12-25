@@ -122,7 +122,7 @@ Oh yes. Yes. Yes. This is not in my estimation from my study of angelic beings a
 Sort of, "I'm from the federation and here to help you."
 
 [00:07:35] Frank E. Stranges:  
-Yes. Do you remember that movie, not too long ago, I believe it was on Outer Limits or someone, they were giving our people a big cookbook to serve mankind?. Do you remember that?
+Yes. Do you remember that movie, not too long ago, I believe it was on Outer Limits or someone, they were giving our people a big cookbook to serve mankind? Do you remember that?
 
 [00:07:53] Art Bell:  
 Uh, I do recall that Dr.
@@ -734,7 +734,7 @@ The offer WAS made!
 Yes.
 
 [00:57:33] Art Bell:  
-Uh. My, my, my! I've often wondered about that. Now, if such an offer were to be made to me, I don't know that I would refuse. Why did you?.
+Uh. My, my, my! I've often wondered about that. Now, if such an offer were to be made to me, I don't know that I would refuse. Why did you?
 
 [00:57:54] Frank E. Stranges:  
 Well, I have a church. I have an organization that I'm the head of. I've got a family. I've got loved ones practically all over the place.
@@ -1970,7 +1970,7 @@ And the second goal is to look for underground tunnels, uh, and caverns.
 Yes.
 
 [02:06:58] Art Bell:  
-And I thought that really odd! Really odd, uh, to look underground as though they suspect, obviously, that there's a lot more there than does not meet the eye.
+And I thought that really odd! Really odd, uh, to look underground as though they suspect, obviously, that there's a lot more there than does not meet the eye.
 
 [02:07:15] Frank E. Stranges:  
 They do more than suspect because the United States Government with our satellites were able to detect certain openings in and around the poles as well as in Alaska and many other, many other places of which they had no rational explanation. This stuff is still top.
@@ -2348,7 +2348,7 @@ OK. Yeah. I wanted to say I think I'm in agreement with you in what you were say
 That's right. Cast down into the planet earth.
 
 [02:21:47] Caller 19:  
-They come now. OK, here. My theory has been for years that we, that this, the planet earth here is Hell. We are in Hell. We are the people who were thrown to Hell. We just weren't told, uh, told that. But we are suffering in Hell right now. So that to me would make sense.
+They come now. OK, here. My theory has been for years that we, that this, the planet earth here is Hell. We are in Hell. We are the people who were thrown to Hell. We just weren't told, uh, told that. But we are suffering in Hell right now. So that to me would make sense.
 
 [02:22:18] Frank E. Stranges:  
 You can't tell that to people who are vacationing in Hawaii.

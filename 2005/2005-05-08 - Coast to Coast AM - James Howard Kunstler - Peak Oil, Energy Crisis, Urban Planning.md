@@ -207,7 +207,7 @@ I want to get back. You're trying to get me off topic from the pornographers.
 No.
 
 [00:30:13] Caller 4 (JC):  
-The pornographers that are destroying this nation, and pornography is simply produced for one thing, and that is to induce self-abuse..
+The pornographers that are destroying this nation, and pornography is simply produced for one thing, and that is to induce self-abuse.
 
 [00:30:20] Art Bell:  
 Well, I

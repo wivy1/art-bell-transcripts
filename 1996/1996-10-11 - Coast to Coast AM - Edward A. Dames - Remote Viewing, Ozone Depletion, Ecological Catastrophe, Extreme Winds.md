@@ -464,7 +464,7 @@ That was my next question.
 Yeah.
 
 [03:36:18] Art Bell:  
-How many?uh, how many?
+How many? Uh, how many?
 
 [03:36:21] Edward A. Dames:  
 In the Out years, perhaps 20 years from now, we're not exactly sure, we're looking at a loss, probably, of 80% of humans.

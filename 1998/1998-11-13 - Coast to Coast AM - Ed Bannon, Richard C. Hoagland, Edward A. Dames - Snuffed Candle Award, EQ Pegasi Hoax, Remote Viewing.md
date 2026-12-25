@@ -620,7 +620,7 @@ Something else. What? What if they know there's something else coming, and that'
 Right.
 
 [00:37:05] Richard C. Hoagland:  
-One is to your site, `ArtBell.com`.
+One is to your site, `artbell.com`.
 
 [00:37:07] Art Bell:  
 Yeah, they link to us. Now, isn't that bizarre? And one to Enterprise. Why would they do that?

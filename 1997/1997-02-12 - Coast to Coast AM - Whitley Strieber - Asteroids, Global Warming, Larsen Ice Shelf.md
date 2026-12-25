@@ -2140,7 +2140,7 @@ Well, you see, by the time that they listen to you, it'll be disaster, and nobod
 There, there is that. I said there is that.
 
 [03:02:22] Caller 23 (Virginia):  
-I have a book called The Flood, written in the ' 60s, and I'm telling you, it is so astonishingly real coming into what you're talking about that it just knocks my socks off. I've got it on the kitchen table, and I turn to it back and forth a lot every time I hear something new. And
+I have a book called The Flood, written in the '60s, and I'm telling you, it is so astonishingly real coming into what you're talking about that it just knocks my socks off. I've got it on the kitchen table, and I turn to it back and forth a lot every time I hear something new. And
 
 [03:02:39] Art Bell:  
 the flood. All right. Well, look, ma'am. I'm sure that while Noah was building his boat, and while he was talking about what's coming and telling people why there was going to be a flood, and all the rest of it, they were saying that Noah is crazy as a loon. However, once the flood came and people were trying to get on and get a ride, it was a very different story. So, crazy is as crazy does. First-time caller line. You're on the air. Hi.

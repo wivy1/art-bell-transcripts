@@ -2111,7 +2111,7 @@ I won't be able to get hold of it tonight.
 All right, all right. Well, it's there as an internal link, I'm sure. Nevertheless, Ed, what is the address?
 
 [02:55:16] Edward A. Dames:  
-`Www.trv-psitech.com`. Otherwise, we do have it as a regular link, so
+`www.trv-psitech.com`. Otherwise, we do have it as a regular link, so
 
 [02:55:29] Art Bell:  
 No problem, folks. Just go to `www.artbell.com` and you'll see Ed's.

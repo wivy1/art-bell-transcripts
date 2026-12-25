@@ -1577,7 +1577,7 @@ Okay. Well, I would only agree with maybe one or two of those points. I would di
 What about the drive toward a single currency? Is is is something like this eventually, if not this time, going to trip that?
 
 [03:14:45] Don McAlvany:  
-Yeah, it could very well. You know, they're moving towards a single currency in ' 98 or ' 99 over in Europe called the euro.
+Yeah, it could very well. You know, they're moving towards a single currency in '98 or '99 over in Europe called the euro.
 
 [03:14:50] Art Bell:  
 Oh, I know.

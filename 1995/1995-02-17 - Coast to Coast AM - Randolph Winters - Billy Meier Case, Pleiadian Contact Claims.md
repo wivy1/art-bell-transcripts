@@ -1046,7 +1046,7 @@ What does NASA say about it?
 Yeah!
 
 [01:26:35] Randolph Winters:  
-Well, NASA's a funded agency, and for the most part,uh, has no comment, and uh, but although you probably know, I don't think there's been any astronaut that has gone up there that hasn't come back with, uh, out seeing some sort of unidentified flying thing.
+Well, NASA's a funded agency, and for the most part, uh, has no comment, and uh, but although you probably know, I don't think there's been any astronaut that has gone up there that hasn't come back with, uh, out seeing some sort of unidentified flying thing.
 
 [01:26:54] Randolph Winters:  
 Can tell you an interesting story about, uh, NASA, about five or six.

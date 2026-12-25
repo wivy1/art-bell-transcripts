@@ -1494,7 +1494,7 @@ This is Olan in Culver City, California.
 Yes, Olan.
 
 [02:28:27] Caller 9 (Olan):  
-A week and a half ago, George Noory interviewed Mark Purdey in Great Britain about his research on mad cow disease. Mark Purdey said that mad cow disease is caused by barium metal in the brain , facilitated by organophosphate insecticides, weakening the blood-brain barrier, like malathion. Now, this is like human Alzheimer's disease, which is caused by aluminum in the brain. So,
+A week and a half ago, George Noory interviewed Mark Purdey in Great Britain about his research on mad cow disease. Mark Purdey said that mad cow disease is caused by barium metal in the brain, facilitated by organophosphate insecticides, weakening the blood-brain barrier, like malathion. Now, this is like human Alzheimer's disease, which is caused by aluminum in the brain. So,
 
 [02:28:57] Art Bell:  
 Which is something that was mentioned earlier as one of the contaminants,

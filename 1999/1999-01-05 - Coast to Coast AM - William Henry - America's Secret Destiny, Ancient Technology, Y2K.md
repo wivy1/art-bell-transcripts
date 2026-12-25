@@ -2034,7 +2034,7 @@ One two seven seven
 One two seven seven.
 
 [02:22:27] William Henry:  
-Or and I've just been informed that they can go to `WilliamHenry.net` through my IP address at the moment, and that's 209.150.147.250.
+Or and I've just been informed that they can go to `williamhenry.net` through my IP address at the moment, and that's 209.150.147.250.
 
 [02:22:42] Art Bell:  
 Okay, hold on, we'll be right back.

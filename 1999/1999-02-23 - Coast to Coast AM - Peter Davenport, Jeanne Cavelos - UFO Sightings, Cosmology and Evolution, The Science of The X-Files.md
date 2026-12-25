@@ -226,7 +226,7 @@ If they send them via the internet, and I'll be back in touch again in a week or
 All right. Well, what's in Nevada?
 
 [00:21:12] Peter Davenport:  
-The UFO Congress. I've been invited to speak down there. I'm delighted to be there. It's in process now. If anybody would like to know about it, they can find it on the web. It's just `www.ufocongress.com`. `Ufocongress.com`. In Las Vegas, Nevada. And it's the first time ever that people will be able to hear a major UFO symposium over the internet. They can get details by going to the `ufocongress.com` website.
+The UFO Congress. I've been invited to speak down there. I'm delighted to be there. It's in process now. If anybody would like to know about it, they can find it on the web. It's just `www.ufocongress.com`. `ufocongress.com`. In Las Vegas, Nevada. And it's the first time ever that people will be able to hear a major UFO symposium over the internet. They can get details by going to the `ufocongress.com` website.
 
 [00:21:40] Art Bell:  
 All right.

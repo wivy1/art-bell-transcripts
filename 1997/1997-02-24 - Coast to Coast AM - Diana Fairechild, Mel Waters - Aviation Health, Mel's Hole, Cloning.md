@@ -1761,7 +1761,7 @@ Oh gosh, you'd have to travel. Oh gosh, I would say it's from the access road. K
 Before you began dropping this monofilament line into the hole with a weight, you threw an entire refrigerator down. Yeah, down this hole, and then listened and listened and listened and never heard a thing.
 
 [01:53:07] Mel Waters:  
-Nothing. Nothing. I mean, again, you know, the refrigerator. I didn't hear anything. I mean, I expected, you know, I mean, something that massive, you know, and that, you know,, I expected something, but you know, I've thrown things there that I knew would make interesting sounds, like television tubes, picture tubes.
+Nothing. Nothing. I mean, again, you know, the refrigerator. I didn't hear anything. I mean, I expected, you know, I mean, something that massive, you know, and that, you know, I expected something, but you know, I've thrown things there that I knew would make interesting sounds, like television tubes, picture tubes.
 
 [01:53:23] Art Bell:  
 Yeah, they explode.
@@ -3090,7 +3090,7 @@ Yeah, that's quite possible.
 Now, now maybe that's, you know, maybe that maybe I've dealt with too many stories of this kind, and I'm getting to the point where I see conspiracy behind everything. But yeah,
 
 [03:03:27] Caller 30:  
-well, no, I don't think so. I think I, I, I mean, I,I would rather be overly paranoid than naive about things. You know, I would rather say I knew it.
+well, no, I don't think so. I think I, I, I mean, I, I would rather be overly paranoid than naive about things. You know, I would rather say I knew it.
 
 [03:03:37] Art Bell:  
 Yeah.

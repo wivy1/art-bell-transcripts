@@ -2437,7 +2437,7 @@ Okay. My name's Kurt. I'm from Southern Oregon.
 Yes, Kurt.
 
 [02:34:53] Caller 37 (Kurt):  
-And wow, you sound different over the phone. In any case, I wanted to talk, make a few points. One about the interracial relationships. My wife is Alaska Native, and I wouldn't trade her for a billion dollars. Of course, I wouldn't give you a dollar for five more just like her. But in any case, the chupacabra. Back in ' 93, I watched the Discovery Channel a lot. They had a documentary on mining down in South America.
+And wow, you sound different over the phone. In any case, I wanted to talk, make a few points. One about the interracial relationships. My wife is Alaska Native, and I wouldn't trade her for a billion dollars. Of course, I wouldn't give you a dollar for five more just like her. But in any case, the chupacabra. Back in '93, I watched the Discovery Channel a lot. They had a documentary on mining down in South America.
 
 [02:35:26] Art Bell:  
 Yes.

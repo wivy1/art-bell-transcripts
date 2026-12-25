@@ -2806,7 +2806,7 @@ Oh no, I don't actually. Jimmy Carter was-I think I was maybe two or three when 
 Oh, you're very young.
 
 [02:11:29] Caller 35:  
-Well, I don't know. I was born in ' 71. Put it that way.
+Well, I don't know. I was born in '71. Put it that way.
 
 [02:11:33] Art Bell:  
 All right.

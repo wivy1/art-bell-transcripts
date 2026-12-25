@@ -389,7 +389,7 @@ As well as science, I turn to Jim.
 How come only guys who are retired can really speak?
 
 [00:27:09] Richard C. Hoagland:  
-You know, I was thinking that just tonight. He's actually working on his memoirs in California. Anyway, I got him to look at our site, and by the way, for anybody who wants to see this data, you go to either `ArtBell.com` or `enterprisemission.com`, and there are links to the site that's kind of the clearinghouse at GeoCities Cape Canaveral for this data coming in from England and from other parts of the world. So you can see the screen dumps, and you can see the plots and the press conference.
+You know, I was thinking that just tonight. He's actually working on his memoirs in California. Anyway, I got him to look at our site, and by the way, for anybody who wants to see this data, you go to either `artbell.com` or `enterprisemission.com`, and there are links to the site that's kind of the clearinghouse at GeoCities Cape Canaveral for this data coming in from England and from other parts of the world. So you can see the screen dumps, and you can see the plots and the press conference.
 
 [00:27:39] Art Bell:  
 Yeah, it's all on the website. Absolutely. Richard, is there any chance all this could still be a hoax?
@@ -755,7 +755,7 @@ Well, he looked at the Japanese signal, which is posted on our website and also 
 Right.
 
 [00:48:20] Richard C. Hoagland:  
-`ArtBell.com`.
+`artbell.com`.
 
 [00:48:21] Art Bell:  
 Right.

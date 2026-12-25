@@ -1511,7 +1511,7 @@ Sure, it does. Absolutely.
 Yeah.
 
 [02:50:14] Caller 10:  
-Sure, it does. Then this evening in that in the program this evening, I was very interested, and I can't wait till he's back. I'd like to talk about some of the pattern experiences that I went through when I probably made the great mistake of taking a little something strange many years ago, back in the early ' 60s. Yeah, well, and of course it scared the daylights out of me.
+Sure, it does. Then this evening in that in the program this evening, I was very interested, and I can't wait till he's back. I'd like to talk about some of the pattern experiences that I went through when I probably made the great mistake of taking a little something strange many years ago, back in the early '60s. Yeah, well, and of course it scared the daylights out of me.
 
 [02:50:39] Art Bell:  
 Yes.
@@ -1982,7 +1982,7 @@ And he was on a different show earlier this evening.
 Mm-hmm.
 
 [03:20:42] Caller 19 (Ray):  
-And one of the things that he mentioned was that he's basically pissed off right now that that they didn't land in Cydonia, and he did pretty much acknowledge that that the Pathfinder is doing its job. He said he's pretty upset about the fact that it's pretty much a replay of the ' 70s mission, and he also spoke of his of the lack of acknowledgement for the people who were recently killed under mysterious circumstances, who worked for NASA. And
+And one of the things that he mentioned was that he's basically pissed off right now that that they didn't land in Cydonia, and he did pretty much acknowledge that that the Pathfinder is doing its job. He said he's pretty upset about the fact that it's pretty much a replay of the '70s mission, and he also spoke of his of the lack of acknowledgement for the people who were recently killed under mysterious circumstances, who worked for NASA. And
 
 [03:21:14] Art Bell:  
 well, I'm surprised if that is his attitude that he didn't that he hasn't called me. I would find that very surprising. So he acknowledged that Pathfinder has in fact landed on Mars.

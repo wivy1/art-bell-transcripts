@@ -1844,7 +1844,7 @@ All right.
 Hey, keep in touch.
 
 [01:42:49] Art Bell:  
-You take care. Bye bye, Finland. I never can remember to give that number out. If you would like to reach us from any overseas place, you can do it like that man. Here's how you do it. It it's simple. It really is. All you do is call the AT and T operator for the country you're in, and get the AT and T USA direct number. There is a USA direct code, country code, or if you can't do that, call the AT and T operator, and then call our international toll free number, which is 800-893-0903. Let me give that again. 800-893-0903. And for you, it will be toll-free from anywhere in the whole world, as far as I know. We're the only ones who have a true toll-free international line. Again, that number: 800-893-0903. Wildcard line, you're on the air. Hi.
+You take care. Bye bye, Finland. I never can remember to give that number out. If you would like to reach us from any overseas place, you can do it like that man. Here's how you do it. It it's simple. It really is. All you do is call the AT&T operator for the country you're in, and get the AT&T USA direct number. There is a USA direct code, country code, or if you can't do that, call the AT&T operator, and then call our international toll free number, which is 800-893-0903. Let me give that again. 800-893-0903. And for you, it will be toll-free from anywhere in the whole world, as far as I know. We're the only ones who have a true toll-free international line. Again, that number: 800-893-0903. Wildcard line, you're on the air. Hi.
 
 [01:44:06] Caller 25 (Michael):  
 Hi, I'm Michael, KEX.

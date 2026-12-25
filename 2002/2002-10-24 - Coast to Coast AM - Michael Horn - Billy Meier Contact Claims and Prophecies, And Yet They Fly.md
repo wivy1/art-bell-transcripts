@@ -407,7 +407,7 @@ And you've got some of the sounds on the website.
 We've got them there, and I think they may have given you a link to it there. If not,
 
 [00:35:37] George Noory:  
-Yeah, it should be all set up. All you have to do is go to `ArtBell.com`, and if you click on Program Tonight's Guest, there you go. We'll link right up with And Yet They Fly's website, and then they should be able to find the sound. People can listen to them to their heart's content.
+Yeah, it should be all set up. All you have to do is go to `artbell.com`, and if you click on Program Tonight's Guest, there you go. We'll link right up with And Yet They Fly's website, and then they should be able to find the sound. People can listen to them to their heart's content.
 
 [00:35:51] Michael Horn:  
 And if they can duplicate them and get see, here's the kicker: 24 of those sounds were in the audible range, but they only recognized eight of them as existing because they were showing on the oscilloscopes and spectrum analyzers, but they were not audible. So that's a pretty good trick for a guy with, you know, outdoor cassette machine. And not only that, 15 to 18 people total were witnesses because people were coming from the surrounding area when they were hearing these strange sounds. They couldn't see the sound source. It appeared to be, you know, coming from above everybody, but the craft was invisible.

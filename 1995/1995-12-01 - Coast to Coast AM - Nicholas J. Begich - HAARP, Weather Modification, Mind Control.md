@@ -1425,7 +1425,7 @@ For example, even though they talk about large numbers of megawatts and gigawatt
 Correct.
 
 [02:34:35] Caller 19 (Jim):  
-And similarly, if you look into the amount of energy in the aurora that they're underneath up in Alaska,Calculations show that it's something on the order of a megaton per hour. A lot of the alarmists try to, you know, come on.
+And similarly, if you look into the amount of energy in the aurora that they're underneath up in Alaska, calculations show that it's something on the order of a megaton per hour. A lot of the alarmists try to, you know, come on.
 
 [02:34:59] Art Bell:  
 Yeah, but it's not. It's not focus, sir. And what they're talking about with respect to HAARP is a new technology that that allows an inverse focusing of RF energy at and to a certain point.
@@ -1974,7 +1974,7 @@ that's right.
 Never in my wildest dreams would I have imagined, after a wonderful show like this, it would be a Steve who would get the great honor.
 
 [02:57:46] Caller 26 (Steve):  
-Well, of course, you have to know the people at the Underground AT and T Center.
+Well, of course, you have to know the people at the Underground AT&T Center.
 
 [02:57:52] Art Bell:  
 So, from the King of All Steves,

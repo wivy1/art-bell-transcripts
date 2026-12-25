@@ -2487,7 +2487,7 @@ But I don't want you to take me the wrong way. I mean, I'm not some right wing g
 Oh,
 
 [02:40:50] Caller 34:  
-there were things about him. There were things about him that I didn't care for, as far as some of his policies. But I thought Congress would put a stop to the things that I didn't like. But it is not happening. Especially being now that Dole is thinking about running for, you know, ' 96, he's caving in on everything.
+there were things about him. There were things about him that I didn't care for, as far as some of his policies. But I thought Congress would put a stop to the things that I didn't like. But it is not happening. Especially being now that Dole is thinking about running for, you know, '96, he's caving in on everything.
 
 [02:41:07] Art Bell:  
 I know.

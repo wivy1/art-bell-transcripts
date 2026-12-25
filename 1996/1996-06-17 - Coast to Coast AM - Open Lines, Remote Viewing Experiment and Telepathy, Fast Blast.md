@@ -1384,7 +1384,7 @@ No, no, no. That's the first ring.
 The first
 
 [01:14:11] Caller 18 (Salim):  
-Ring was. I got off. Yes, I got the AT and T number off your web page and the international number, and that's my first dial when I got you. Are you able
+Ring was. I got off. Yes, I got the AT&T number off your web page and the international number, and that's my first dial when I got you. Are you able
 
 [01:14:22] Art Bell:  
 To get the web

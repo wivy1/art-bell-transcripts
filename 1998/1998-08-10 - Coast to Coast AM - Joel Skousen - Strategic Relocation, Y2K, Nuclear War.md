@@ -935,7 +935,7 @@ Okay,
 I'm with Ceausescu.
 
 [01:17:43] Art Bell:  
-Okay, I'm pressing you because this is no trivial matter you're talking about here. Now, here's somebody who sent me the following facts: Art Executive Order search of `Whitehouse.gov` for documents relating to nuclear Executive Order search of `Whitehouse.gov` for anything relating to nuclear launch on warning policies, and there only have been six such things. Document one: Executive order on weapons of mass destruction, number six two four eight. Number two: Executive order on federal information technology, twenty one zero one six. Number three: Executive order on mass destruction weapons proliferation, one three four two nine. Four: Executive order on NAFTA, one one three two six. Five: Executive order on China MFN, that's four two three eight. And six: Nuclear cooperation executive Order One Five Seven Eight. Is it any of those?
+Okay, I'm pressing you because this is no trivial matter you're talking about here. Now, here's somebody who sent me the following facts: Art Executive Order search of `whitehouse.gov` for documents relating to nuclear Executive Order search of `whitehouse.gov` for anything relating to nuclear launch on warning policies, and there only have been six such things. Document one: Executive order on weapons of mass destruction, number six two four eight. Number two: Executive order on federal information technology, twenty one zero one six. Number three: Executive order on mass destruction weapons proliferation, one three four two nine. Four: Executive order on NAFTA, one one three two six. Five: Executive order on China MFN, that's four two three eight. And six: Nuclear cooperation executive Order One Five Seven Eight. Is it any of those?
 
 [01:18:50] Joel Skousen:  
 No, it's not an executive order. Art, executive orders have only to do with agencies outside the military. Military never gets their orders through executive orders.
@@ -1148,7 +1148,7 @@ And I can read a section of it for you if you like.
 Would you please? You're reading from what now?
 
 [01:31:11] Keith Rowland:  
-This is a page on a website called `ArmsControl.org`, and this was sent to me by Jeff, who emailed it to me rather quickly. I want to thank him. And I looked it up. I'm going to read you the introductory paragraph and then the section on the launch on warning.
+This is a page on a website called `armscontrol.org`, and this was sent to me by Jeff, who emailed it to me rather quickly. I want to thank him. And I looked it up. I'm going to read you the introductory paragraph and then the section on the launch on warning.
 
 [01:31:25] Art Bell:  
 All right.

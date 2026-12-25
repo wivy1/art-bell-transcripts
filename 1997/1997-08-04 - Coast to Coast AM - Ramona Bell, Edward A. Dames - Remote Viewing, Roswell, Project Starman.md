@@ -2492,7 +2492,7 @@ That's correct. In my chat room on my website.
 All right, which is accessible through mine, or what is your web address?
 
 [03:11:09] Ed Dames:  
-`Www.trv-psitech.com`. Oh, well, those of you who didn't get that,
+`www.trv-psitech.com`. Oh, well, those of you who didn't get that,
 
 [03:11:19] Art Bell:  
 Go to my website and click on Ed's name there, and it'll take you right over. Ed, thank you.

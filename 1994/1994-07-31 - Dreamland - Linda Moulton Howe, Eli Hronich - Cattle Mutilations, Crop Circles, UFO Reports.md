@@ -676,7 +676,7 @@ All right, write down this number then. Okay to give it out, Linda?
 Yes, please.
 
 [01:10:23] Art Bell:  
-Area code 215, 491-9840. Read it back.
+Area code 215-491-9840. Read it back.
 
 [01:10:33] Caller 5:  
 Okay, 215-491-9840.

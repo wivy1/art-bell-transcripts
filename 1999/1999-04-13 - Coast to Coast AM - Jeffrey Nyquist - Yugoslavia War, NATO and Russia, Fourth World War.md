@@ -1077,7 +1077,7 @@ Yeah.
 Otherwise, how do they get? It's `newsmax.com`.
 
 [01:23:56] Jeffrey Nyquist:  
-Yeah. It's Newsmax `www.Newsmax.com` and they can explore the site. And my name is there on the left-hand column with all the articles I've done. And then Chris Ruddy has done some articles. And for those who can't get on Newsmax, we have a magazine that comes out every month. It's called Vortex, and they can call 1-800-NEWSMAX. That's 1-800-N-E-W-S-M-A-X. And they can ask for the Vortex magazine. They can ask for the Russia Y2K package, in which there's a video that I appear in, and there's a video also with Colonel Lunev.
+Yeah. It's Newsmax `www.newsmax.com` and they can explore the site. And my name is there on the left-hand column with all the articles I've done. And then Chris Ruddy has done some articles. And for those who can't get on Newsmax, we have a magazine that comes out every month. It's called Vortex, and they can call 1-800-NEWSMAX. That's 1-800-N-E-W-S-M-A-X. And they can ask for the Vortex magazine. They can ask for the Russia Y2K package, in which there's a video that I appear in, and there's a video also with Colonel Lunev.
 
 [01:24:36] Art Bell:  
 All right, that's 1-800-NEWSMAX. Do you have the numbers for that, Jeffrey?

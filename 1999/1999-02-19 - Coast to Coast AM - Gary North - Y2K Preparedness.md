@@ -655,7 +655,7 @@ Gary, `www.garynorth.com`.
 And we've got a link up, of course.
 
 [01:05:27] Gary North:  
-It's my top posting of the day. The city of Portland, Oregon, the mayor, Mrs. Katz of Portland, Oregon, has gone public about Y2K now. First major mayor really to get her act together, and she says we have to have block by block in our communities. We have to be ready. We have to have some sort of public responses, responsible responses, which implies food and water and some degree of social order and cooperation. And she said this city has got to do it. They're talking about an allocation of $150,000 specifically for Y2K awareness to begin to organize the city geographically to get communities working together. That story appeared in the Oregonian today, and I've got a website link to it on `GaryNorth.com`. I really strongly tell people if you want an example of what your mayor ought to be doing, that's what leadership ought to be doing. But the problem is leadership is in short supply on this issue.
+It's my top posting of the day. The city of Portland, Oregon, the mayor, Mrs. Katz of Portland, Oregon, has gone public about Y2K now. First major mayor really to get her act together, and she says we have to have block by block in our communities. We have to be ready. We have to have some sort of public responses, responsible responses, which implies food and water and some degree of social order and cooperation. And she said this city has got to do it. They're talking about an allocation of $150,000 specifically for Y2K awareness to begin to organize the city geographically to get communities working together. That story appeared in the Oregonian today, and I've got a website link to it on `garynorth.com`. I really strongly tell people if you want an example of what your mayor ought to be doing, that's what leadership ought to be doing. But the problem is leadership is in short supply on this issue.
 
 [01:06:40] Art Bell:  
 But at the local level, again going back to the banks, what do you say to the public that will calm them? In what if you say, ladies and gentlemen, your money is safe in the bank, which is what the banks say. Your money will be available from the banks when you want it, and all that sort of thing. If you say that, you're going to provoke the opposite psychological response from the average depositor.
@@ -792,7 +792,7 @@ Now they can come and say, "Well, we want you to save money in space." But if th
 All right, fine. Here's one. I'm an ex law enforcement officer that's driven a semi truck for the past six years. In the past, I've sat at a large food warehouse for over 30 hours waiting for a computer problem to be fixed. Art, I was with about 85 other truck drivers, and we would walk into the warehouse and look and count our respective loads, but we were not allowed to load it onto our trucks. The managers in the warehouses said the food did not exist until the computer said it did. My truck is controlled by a computer. I don't plan to work during the months of December and January of 2000. Please tell the people to begin tomorrow to buy a little extra food each time they go shopping. Good advice, I guess.
 
 [01:26:34] Gary North:  
-Yeah, that's that really is very good advice. Karen Anderson has the site that I like, just called `Y2KWomen.com`, and that's one of the strategies she deals, she recommends to the wives and the mothers, not to get frantic, but every time you go to the store, on the items that you know you're going to buy, you know you're going to need later, buy two, buy extras, put them aside, or if you can't afford it, then allocate say 20% of your money. Well, over a year's time, you build up an inventory.
+Yeah, that's that really is very good advice. Karen Anderson has the site that I like, just called `y2kwomen.com`, and that's one of the strategies she deals, she recommends to the wives and the mothers, not to get frantic, but every time you go to the store, on the items that you know you're going to buy, you know you're going to need later, buy two, buy extras, put them aside, or if you can't afford it, then allocate say 20% of your money. Well, over a year's time, you build up an inventory.
 
 [01:27:11] Art Bell:  
 Sure.
@@ -1308,7 +1308,7 @@ Okay, and I'm wondering exactly what that is, and I do know that my religious be
 All right. Well, one at a time, Gary.
 
 [02:07:00] Gary North:  
-Well, the first one. I don't want to spend a whole lot of time on. I have a site. It's called `FreeBooks.com`.
+Well, the first one. I don't want to spend a whole lot of time on. I have a site. It's called `freebooks.com`.
 
 [02:07:06] Caller 5:  
 Okay.
@@ -1560,7 +1560,7 @@ In Pahrump?
 Yeah, and they seem to think there is no problems. I says, " Well, all you have to do is go to the power company and ask them, or your bank and ask them." And she says, " Well, I did. We've gone to the power local power company here, and they stated to her, and this is strictly hearsay, but they stated to her that our power company is totally Y2K compliant. The people who supply power to them, because we are a co op, they can't guarantee, and they won't guarantee power on the first because they don't know if their suppliers are Y2K compliant, but they are Y2K compliant. I says, " Okay, that's all fine and dandy." Go to the bank. She says, " Well, it's just like the power company. They're not going to guarantee you power tomorrow, let alone on January first." I says, " And you think the bank is going to guarantee you money? Not guarantee you money tomorrow, but they will on the first." She says, " No, they won't guarantee it on the first any more than they will tomorrow." So, I ran into a dilemma because I'm trying to find information for her, and I was wondering, Gary, do you have a website that is strictly Y2K material that I can refer to?
 
 [02:22:27] Gary North:  
-Sure yeah. Gary North, it's `GaryNorth.com`. Let's- One thing you really ought to understand is that Nevada was the first state in the United States almost two years ago to pass a law that said you may not sue any state agency relating to the systemic breakdown of computer systems that take place in the state of Nevada as a result of any state decision.
+Sure yeah. Gary North, it's `garynorth.com`. Let's- One thing you really ought to understand is that Nevada was the first state in the United States almost two years ago to pass a law that said you may not sue any state agency relating to the systemic breakdown of computer systems that take place in the state of Nevada as a result of any state decision.
 
 [02:22:55] Art Bell:  
 Great.

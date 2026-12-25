@@ -1299,7 +1299,7 @@ All right. Well, to give you a little background, I'm a, I have a bachelor's deg
 Right.
 
 [01:19:14] Caller 10:  
-Okay. And this group caught my attention about oh eight or nine years ago, if I remember right, right around the mid ' 80s. And I was kind of a bit interested in them, so I spent a great deal of time interviewing some of their leaders at that time, if you want to call them leaders.
+Okay. And this group caught my attention about oh eight or nine years ago, if I remember right, right around the mid '80s. And I was kind of a bit interested in them, so I spent a great deal of time interviewing some of their leaders at that time, if you want to call them leaders.
 
 [01:19:32] Art Bell:  
 All right. What would you state their basic belief to be?
@@ -1832,7 +1832,7 @@ But it's you know it's. I'm
 Disgusted by it. I mean, how can you how can you believe whites to be all supreme and then at the same time be a good Christian? It doesn't make sense to me. I don't understand it. We right.
 
 [01:49:19] Caller 18:  
-But in between the church bombings in Birmingham in ' 67, I think it was. I've forgotten the year. My father almost threw me out of the house because I had the audacity to be disturbed that children were killed in church. Really? I mean, he was so so pleased with what had happened and so upset with me.
+But in between the church bombings in Birmingham in '67, I think it was. I've forgotten the year. My father almost threw me out of the house because I had the audacity to be disturbed that children were killed in church. Really? I mean, he was so so pleased with what had happened and so upset with me.
 
 [01:49:40] Art Bell:  
 Oh my God!

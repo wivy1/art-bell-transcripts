@@ -863,7 +863,7 @@ Don't open this. Or if you see, and you know, again, I think you know they're tr
 Or they'll have little things like, "Don't open Party Hardy" or " Don't open Happy Days." Or actually, Happy Days was one. I'm not sure, but how I know was Happy99.exe, which is a stupid little virus. So there are stupid little viruses out there, but 99 percent of the warnings are all complete and total BS. Richard, we're at the bottom of this hour, so hold on. We'll be right back. There's a million of them out there. Richard Roeper is my guest, and we're discussing urban legends. Every now and then there is a little bit truth behind some of these. So it's not 100 untrue, and they they're interesting to listen to. Imagine waking up in the ice. Call 911.
 
 [00:56:19] Ross Mitchell (recording):  
-Take a ride? Well, call Art Bell. From west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Take a ride? Well, call Art Bell. From west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:56:54] Art Bell:  
 Or if you're in a bathtub full of ice right now and you have a note for God's sakes, call nine one one, not me. Urban legends is what we're talking about. The Chicago Sun-Times’ Richard Roeper is my guest, and there are so many urban legends. We're going to get to more of them. I wonder how many you have heard. What we are going to discuss is, by its very nature, adult oriented, and so you know, if you have children in the room, whisk them away. They ought not be up at this hour anyway. shouldn't be here anyway. So get them out of the room because some of it is definitely adult-oriented. Richard, welcome back.
@@ -1070,7 +1070,7 @@ Yeah, I'm afraid I'm going to have to tell you it's not true.
 You know, I've seen the picture, so we'll find out in a moment. Stay where you are, Richard. I'm Art Bell. And this is Coast to Coast AM talking about urban legends. Are they true? Not usually.
 
 [01:16:31] Ross Mitchell (recording):  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:17:05] Art Bell:  
 Oh, it just has to be true. It has to be. From Three Men and a Baby, we all know there's a ghost in that movie because we've all heard it. And then about a month or two ago, somebody sent me the exact frame, the single one frame in which a little boy appears behind a curtain in Three Men and a Baby. I'm going to have Richard, who's written a book all about urban legends, go and look at this photograph now before he decides to blow this up.
@@ -1349,7 +1349,7 @@ Know, that's that's what I said when I watched it, Art. Because to tell you the 
 Boy, so many bubbles burst. All right, hold on, Richard. We're at the bottom of another hour. They go very quickly. So many urban legends. So little time. I'm Art Bell, and of course, this is the unpredictable, unpredictable Coast to Coast AM.
 
 [01:35:16] Ross Mitchell (recording):  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:35:54] Art Bell:  
 You know I'm still not sure about Three Men and a Baby. That that picture is very suspicious. So you know, if you think about it, even I am not quite convinced that it's total bunk. Believe it or not, but I guess it is. That's what we're talking about right now: is urban legends. My guest is Richard Roeper. He wrote a book on the subject called Urban Legends. You can get it. Go to my website, scroll down to his name. It'll take you to `amazon.com` where you can get it real cheap. Well, total bummer. We've only got Richard till the top of the hour because he's got to get up like really early in the morning and do something. So I'm going to ask him about two that you have faxed to me, two urban legends, and then actually three, very quickly, and then we're going to go to the phones. Richard?
@@ -1823,7 +1823,7 @@ Good night. So next time you hear something that sounds like it should be true, 
 Wanna take
 
 [01:56:00] Ross Mitchell (recording):  
-A ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
+A ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:56:35] Art Bell:  
 And you know what? This one is not an urban legend. They played this again and again and again at Waco. And if you listen to the words, it's pretty chilling. They played it again and again and again. You got to sit and actually have to listen to the words of this.
@@ -2175,7 +2175,7 @@ Oh, you sweet thing. Anybody out there? No, Chad. What? Will I?
 What? Of course I will. Oh, baby, you know what I like. We'll be right back.
 
 [02:13:35] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:14:11] Art Bell:  
 Well, Richard Roeper from the Chicago Sun-Times, who wrote Urban Legends, said I’m an urban legend. I am, and so is my guest, Desert Chad. Can you imagine sitting out there in the middle of the night, in the cold, in the desert, by a phone booth that nobody knows about, or maybe everybody knows about, and taking calls from all over the world for who knows what reason, except to have a lot of fun. Desert Chad, he’s my guest.
@@ -2712,7 +2712,7 @@ I'll try.
 Right. Well, there it is. Not an urban legend, but really the real thing. Crazy Desert Chad who sits out in the middle of nowhere and answers phone calls from all over the world. I'm Art Bell and this is Coast to Coast AM.
 
 [02:35:52] Ross Mitchell:  
-When the wind blows. Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+When the wind blows. Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:36:32] Art Bell:  
 Well, it's all true. Desert Chad's website is linked from our site now, and there are very good photographs of the phone booth out in the middle of nowhere where Chad goes. And I suggest you go take a look. Plus, this is such a catchy tune. You'll find it going through your brain again and again. If you go to the site, the urban legend site that was mentioned, we've got a link up there. You will see the bare-breasted photograph or frame that was referenced in the discussion we had a little while ago. It is one of several, many actually, that are there. But we have the the link to that website as well. So there you are. In a moment, we will we'll begin open lines. Anything you want to talk about? Fair game. I've got just a couple of things, but then we'll move to open lines. Once again, as far as the elections are concerned, I don't care. You know, if it's come down to Bush and Gore, you know what? I just don't care. Right back to where I was. Any little glimmer of hope that there could be some change, Bradley, maybe McCain, gone.
@@ -3067,7 +3067,7 @@ There's a great BBC news article on the glaciers melting. If you want to check y
 All right, I'll take a look at it. I don't need to though. I know what's happening. The climate is changing, and apparently, even NASA doesn't know why. I'm Art Bell. This is Coast to Coast AM.
 
 [02:55:17] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:56:05] Art Bell:  
 Richard Roeper said I was an urban legend. Am I really an urban legend? I've been thinking about that, and that would mean that I'm not real. But then again, I'm sure many of you have thought that for a long time now, right?

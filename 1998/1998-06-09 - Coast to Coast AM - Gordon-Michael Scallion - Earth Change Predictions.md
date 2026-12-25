@@ -679,10 +679,10 @@ And you can see the map, and you can click on you can click on the continent, so
 All right, we're going to get that link up right now. What is it?
 
 [01:46:32] Gordon-Michael Scallion:  
-It's `EarthChanges.com`.
+It's `earthchanges.com`.
 
 [01:46:35] Art Bell:  
-That's clear. Enough. `EarthChanges.com`, and how do you get to the area where the map is?
+That's clear. Enough. `earthchanges.com`, and how do you get to the area where the map is?
 
 [01:46:42] Gordon-Michael Scallion:  
 On the homepage, there's a little navigation button that says "Future Maps." You click on " Future Maps," and it'll take you there. There's another button you can click on for any updates, anything I think it's important that people need to know about. They can click on that. It's called bulletins. There's also daily Earth Changes events. What we do is we have researchers around the world who feed us data. We then verify every piece of data through USGS or any other government agency or private agencies. Once we confirm an event, we post that, and then I comment on it when I think it's appropriate. So that I'm kind of like the weather person, kind of like what you, what you've done in the past in emergencies, things you just talked about.
@@ -697,10 +697,10 @@ And so I kind of fine tune that, and you have to go in there and read excerpts f
 We also have a link up right now to `matrixinstitute.com`. So you've got, I guess, a
 
 [01:47:57] Gordon-Michael Scallion:  
-We have, we kind were kind of forced to put up eight aliases, eight addresses points to the same place. And the reason we were forced to do that is that we found that people were creating webpages and claiming they were us. And so we had to spend about three months with getting web providers to get those people off the sites and then took the Russians as a vessel. People can get there from my name. They can get there from the newsletter's name and my institute's name. `EarthChanges.com` is the primary site, though.
+We have, we kind were kind of forced to put up eight aliases, eight addresses points to the same place. And the reason we were forced to do that is that we found that people were creating webpages and claiming they were us. And so we had to spend about three months with getting web providers to get those people off the sites and then took the Russians as a vessel. People can get there from my name. They can get there from the newsletter's name and my institute's name. `earthchanges.com` is the primary site, though.
 
 [01:48:36] Art Bell:  
-All right, I just talked to my webmaster. He's fast. He's really fast, and we now have a link to `EarthChanges.com`. So if you're used to going to my website, folks, If you want to see the map, I've got a full. How big is that map?
+All right, I just talked to my webmaster. He's fast. He's really fast, and we now have a link to `earthchanges.com`. So if you're used to going to my website, folks, If you want to see the map, I've got a full. How big is that map?
 
 [01:48:50] Gordon-Michael Scallion:  
 The map is five feet by four feet.
@@ -804,7 +804,7 @@ Ah, I've never been able to do that. I have. I think I started publishing the ne
 [01:56:49] Art Bell:  
 Oh, brother! All right, hold on right there. Gordon-Michael Scallion is my guest. To get a copy of this program, the one you're hearing now, you can call 1-800-917-4278. That's 1-800-917-4278. Twenty-four hours a day. We'll take a break and be right back. This is Coast to Coast AM.
 
-See Gordon's map, and you can click on specific continents so that you can have your questions answered. If you have a computer, go to my website at `www.artbell.com`. Scroll down until you see our guest area. You'll see the name Gordon-Michael Scallion. There are several links there. Notes from the Cosmos, A Futurist's Insights into the World of Dream Prophecy and Intuition, `matrixinstitute.com`, and then a third link, `EarthChanges.com`. Click on that, and you will get to the map. Back now to Gordon-Michael Scallion. Gordon?
+See Gordon's map, and you can click on specific continents so that you can have your questions answered. If you have a computer, go to my website at `www.artbell.com`. Scroll down until you see our guest area. You'll see the name Gordon-Michael Scallion. There are several links there. Notes from the Cosmos, A Futurist's Insights into the World of Dream Prophecy and Intuition, `matrixinstitute.com`, and then a third link, `earthchanges.com`. Click on that, and you will get to the map. Back now to Gordon-Michael Scallion. Gordon?
 
 [01:57:56] Gordon-Michael Scallion:  
 Yes.
@@ -1287,7 +1287,7 @@ That'd be my advice.
 All right, thank you.
 
 [02:23:54] Art Bell:  
-Thank you, and take care. And if you want to do that, you can go to my website and simply go to `www.artbell.com`. Scroll down to the guest listings. You will find the name Gordon-Michael Scallion, and you will see a link there, which says `EarthChanges.com`. Click on that. Go over and take a look at the specific part of the map that concerns you. So, although Gordon produces that map and has for years commercially, you'll notice he's got it on the web, and you can look for yourself. If you don't have a computer, get to a friend or go to a library and get there that way. West of the Rockies, you're on the air. Hi. Hello there. Going once. Going twice, on east of the Rockies. You're on the air. All right. Hello.
+Thank you, and take care. And if you want to do that, you can go to my website and simply go to `www.artbell.com`. Scroll down to the guest listings. You will find the name Gordon-Michael Scallion, and you will see a link there, which says `earthchanges.com`. Click on that. Go over and take a look at the specific part of the map that concerns you. So, although Gordon produces that map and has for years commercially, you'll notice he's got it on the web, and you can look for yourself. If you don't have a computer, get to a friend or go to a library and get there that way. West of the Rockies, you're on the air. Hi. Hello there. Going once. Going twice, on east of the Rockies. You're on the air. All right. Hello.
 
 [02:24:54] Caller 12 (Ben):  
 Art.

@@ -1811,7 +1811,7 @@ I don't think so. Now, to be fair about this, I have not viewed beyond that simp
 Have you ever found out what the whole? This is the important last question: What the important reason for the cosmos becoming conscious of itself and spreading out and fertilizing the whole universe and galaxies and planets? Is there any kind of like final thing of once we get to a certain point, we can all just get along and be happy and have a wonderful existence? I mean, what is the final thing?
 
 [02:46:52] Lyn Buchanan:  
-I would certainly hope so. I know that when when done properly, when done sanely, the remote viewing does change people in very positive ways. And excuse me, I believe very much in the collective consciousness.Oh, as a result, I believe that that part of us which does the remote viewing tends not to want to hurt itself.
+I would certainly hope so. I know that when when done properly, when done sanely, the remote viewing does change people in very positive ways. And excuse me, I believe very much in the collective consciousness. Oh, as a result, I believe that that part of us which does the remote viewing tends not to want to hurt itself.
 
 [02:47:26] Caller 8 (Pat):  
 Does that that brings me to a question? Has anybody remote viewed the Big Bang?

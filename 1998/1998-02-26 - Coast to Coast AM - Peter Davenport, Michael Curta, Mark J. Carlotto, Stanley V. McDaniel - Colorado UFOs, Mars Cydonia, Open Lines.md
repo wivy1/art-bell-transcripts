@@ -3167,7 +3167,7 @@ Mm-hmm. Okay, what if the aliens that are here?
 Maybe that was Cayce. I'm not sure. Anyway, the aliens that are here.
 
 [03:19:06] Caller 23:  
-Correct. If they are here and do not want us to destroy ourselves,Okay, be it biological warfare. Earthquakes, whatever triggers that.
+Correct. If they are here and do not want us to destroy ourselves, okay, be it biological warfare. Earthquakes, whatever triggers that.
 
 [03:19:19] Art Bell:  
 Well, there's been a hell of a lot of damage lately, and nobody I've seen helping.

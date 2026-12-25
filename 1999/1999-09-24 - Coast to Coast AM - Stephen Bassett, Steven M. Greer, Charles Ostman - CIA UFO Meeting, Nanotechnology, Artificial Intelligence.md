@@ -1830,7 +1830,7 @@ and this is something that sort of fell into my lap a few years ago. My mom move
 That's quite a culture shock.
 
 [03:05:03] Caller 8:  
-Oh boy, is it ever! But a beautiful place, incredible wilderness, and I was there for Christmas of ' 97, and I had a very odd experience. I mean, not X-Files odd or you know implants or anything like that bizarre. But
+Oh boy, is it ever! But a beautiful place, incredible wilderness, and I was there for Christmas of '97, and I had a very odd experience. I mean, not X-Files odd or you know implants or anything like that bizarre. But
 
 [03:05:19] Art Bell:  
 where are you now, as a matter of curiosity?

@@ -403,7 +403,7 @@ Ooh,
 Pretty, pretty antisocial, right?
 
 [00:24:17] Caller 3:  
-Are you? Are you? I don't know. I can't smell you over the phone. We don't have AT and T.
+Are you? Are you? I don't know. I can't smell you over the phone. We don't have AT&T.
 
 [00:24:22] Art Bell:  
 AT&T will have smell-a-phones shortly. I'm sure.
@@ -1857,7 +1857,7 @@ Yeah, Art. I was wondering if there's anybody in the audience that would like to
 Heck yeah!
 
 [01:35:02] Caller 19 (Ryan):  
-Okay. The good thing is, is that all you have to do is go to `ArtBell.com` and look up Roger Leir's show and look at the material that he presented on his show that day,
+Okay. The good thing is, is that all you have to do is go to `artbell.com` and look up Roger Leir's show and look at the material that he presented on his show that day,
 
 [01:35:15] Art Bell:  
 Doctor Leir,
@@ -3068,7 +3068,7 @@ Into a file on my desktop.
 Hello. Going once.
 
 [02:19:00] Caller 52:  
-Hello, Art?.
+Hello, Art?
 
 [02:19:01] Art Bell:  
 Going twice. Yes, hello.

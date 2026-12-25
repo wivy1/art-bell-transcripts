@@ -692,7 +692,7 @@ Well, the newest one, Glimpses of Other Realities: Facts and Eyewitnesses, is fo
 
 That book is out and available, along with a brand new documentary that I did this year called Strange Harvests 1993, and that looked at cases in the United States and other parts of the world just in the year nineteen ninety-three. Prior to that, are other videos and books, which, in the interest of time, I can describe in another program.
 
-But people can also write to me for information about this work at Linda Moulton Howe, Post Office Box five three eight, Huntingdon Valley, Pennsylvania, zip code one nine zero zero six. That's Post Office Box five three eight, Huntingdon, H U N T I N G D is in dog O N Valley, P A one nine zero zero six, and the fax number there is area code two one five four nine one nine eight four two.
+But people can also write to me for information about this work at Linda Moulton Howe, Post Office Box five three eight, Huntingdon Valley, Pennsylvania, zip code one nine zero zero six. That's Post Office Box five three eight, Huntingdon, H U N T I N G D is in dog O N Valley, P A one nine zero zero six, and the fax number there is area code 215-491-9842.
 
 And in your upcoming guest, Michael Lindemann, I just want to say I am very excited and enthusiastic about ISCNI. I will be contributing as a faculty member, news stories, and hope that our listeners will join us in cyberspace with what may be in the future some very very interesting dialogue classes and the crossroads where more and more people can come with some confidence that they can have dialogue about facts and with some credibility.
 

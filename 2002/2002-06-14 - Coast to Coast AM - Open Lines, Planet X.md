@@ -2247,7 +2247,7 @@ And the world, and that's why, in this lifetime, your roundtable is more like a 
 How hard is it to get through from Bangkok?
 
 [02:10:54] Caller 30 (Paul):  
-There's a expense. like this international phone here. you just push a button and it gets AT and T direct.
+There's a expense. like this international phone here. you just push a button and it gets AT&T direct.
 
 [02:11:02] Art Bell:  
 Ah, all right. Well, have you? Are you aware of what we're discussing tonight?

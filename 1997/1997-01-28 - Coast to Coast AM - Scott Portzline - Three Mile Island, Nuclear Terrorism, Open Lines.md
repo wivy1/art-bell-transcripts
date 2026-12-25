@@ -155,7 +155,7 @@ Within half an hour, according to the Rogovin Commission. Rogovin Commission was
 American people, and I'm one of them, have always thought that unlike Chernobyl and the Russian reactors, with poor containment, that our containment facilities for nuclear reactors were-you know-I don't like to use the word fail-safe, but that we were protected, that nothing like that really could ever happen with an American nuclear reactor, and that just, I guess, is not true.
 
 [00:22:51] Scott Portzline:  
-No, that's not true. It could happen, but not for the same reasons that it happened in Chernobyl. In fact, I just talked to a reactor engineer today, Dr. Richard Webb, who was telling me about experiments in the ' 60s where they deliberately overpressurized the containment building and blew the dome 1,400 feet into the air.
+No, that's not true. It could happen, but not for the same reasons that it happened in Chernobyl. In fact, I just talked to a reactor engineer today, Dr. Richard Webb, who was telling me about experiments in the '60s where they deliberately overpressurized the containment building and blew the dome 1,400 feet into the air.
 
 [00:23:09] Art Bell:  
 Whoa! So
@@ -209,7 +209,7 @@ Well, what we think happened was somebody associated with the cult was involved 
 A cult?
 
 [00:26:30] Scott Portzline:  
-Yes, there was a cult in the Harrisburg area, even in the mid ' 70s, which was very surprising because nobody would have thought, especially in your own hometown, that there's a cult living right next door to everyday people. And I had a Boy Scout troop that met only half a block away from where this cult lived. And the cult leader was arrested for sexually molesting children, and he was arrested on the 10th of April 1975 and put in state penitentiary for more than 20 years, where he's still located now. And what they did before the accident was issue warnings to some of their members, and some of their members tipped off other relatives to leave Harrisburg, sooner before April of 1979. One of the relatives sent a portion of a letter to the Paxton Herald newspaper, who printed the a portion of the letter. And let me read that to you.
+Yes, there was a cult in the Harrisburg area, even in the mid '70s, which was very surprising because nobody would have thought, especially in your own hometown, that there's a cult living right next door to everyday people. And I had a Boy Scout troop that met only half a block away from where this cult lived. And the cult leader was arrested for sexually molesting children, and he was arrested on the 10th of April 1975 and put in state penitentiary for more than 20 years, where he's still located now. And what they did before the accident was issue warnings to some of their members, and some of their members tipped off other relatives to leave Harrisburg, sooner before April of 1979. One of the relatives sent a portion of a letter to the Paxton Herald newspaper, who printed the a portion of the letter. And let me read that to you.
 
 [00:27:39] Art Bell:  
 All right.
@@ -311,7 +311,7 @@ Well, Edward Teller suggested that we should build all nuclear plants undergroun
 Good Lord.
 
 [00:35:00] Scott Portzline:  
-You can see that barrier on my website, which is at http://. There's no www here. That's the odd thing about this. Pages.prodigy.com slash nuclear terrorism so that's http pages.prodigy.com slash nuclear terrorism you can see a picture of the gate you could drive the truck bomb within about 75 feet
+You can see that barrier on my website, which is at http://. There's no www here. That's the odd thing about this. pages.prodigy.com slash nuclear terrorism so that's http pages.prodigy.com slash nuclear terrorism you can see a picture of the gate you could drive the truck bomb within about 75 feet
 
 [00:35:30] Art Bell:  
 Oh boy
@@ -398,7 +398,7 @@ Within half an hour, according to the Rogovin Commission. Rogovin Commission was
 The American people, and I'm one of them, have always thought that unlike Chernobyl and the Russian reactors With poor containment, that our containment facilities for nuclear reactors were-you know-I don't like to use the word fail-safe, but that we were protected, that nothing like that really could ever happen with an American nuclear reactor, and that just, I guess, is not true.
 
 [00:46:06] Scott Portzline:  
-No, that's not true. It could happen, but not for the same reasons that it happened in Chernobyl. In fact, I just talked to a reactor engineer today, Dr. Richard Webb, who was telling me about experiments in the ' 60s where they deliberately overpressurized the containment building and blew the dome 1,400 feet into the air.
+No, that's not true. It could happen, but not for the same reasons that it happened in Chernobyl. In fact, I just talked to a reactor engineer today, Dr. Richard Webb, who was telling me about experiments in the '60s where they deliberately overpressurized the containment building and blew the dome 1,400 feet into the air.
 
 [00:46:24] Art Bell:  
 Whoa!
@@ -452,7 +452,7 @@ Well, what we think happened was somebody associated with the cult was involved 
 A cult?
 
 [00:49:44] Scott Portzline:  
-Yes, there was a cult in the Harrisburg area even in the mid ' 70s, which was very surprising because nobody would have thought, especially in your own hometown, that there's a cult living right next door to everyday people. And I had a Boy Scout troop that met only half a block away from where this cult lived. And the cult leader was arrested for sexually molesting children, and he was arrested on the 10th of April 1975, and put in state penitentiary for more than 20 years, where he's still located now. And what they did before the accident was issue warnings to some of their members, and some of their members tipped off other relatives to leave Harrisburg, owner before April of 1979. One of the relatives sent a portion of the letter to the Paxton Herald newspaper, who printed the a portion of the letter. And let me read that to you. This paper has read a letter. By the way, the owner and writer editor for the Paxton Herald, was the Deputy Attorney General's wife, a former Deputy Attorney General of Pennsylvania. This paper has read a letter written by and named the lady to her sister who lives in this area, warning of a tragedy that will take place on or before April of 1979. The letter tells her sister to leave the area, and describes the area of future tragedy. Then it gives the geographic locations, including the area visible from the Dauphin County courthouse. The letter warns of danger and says, " Please do not take this letter lightly." This paper strongly points out that there are nuts in the world who make predictions and then work hard at making tragedy happen, and then it says we asked the district attorney's office, the police department, and Three Mile Island to redouble their security and make a determined effort to clean up this local cult. Now notice the only place that she mentioned was Three Mile Island.
+Yes, there was a cult in the Harrisburg area even in the mid '70s, which was very surprising because nobody would have thought, especially in your own hometown, that there's a cult living right next door to everyday people. And I had a Boy Scout troop that met only half a block away from where this cult lived. And the cult leader was arrested for sexually molesting children, and he was arrested on the 10th of April 1975, and put in state penitentiary for more than 20 years, where he's still located now. And what they did before the accident was issue warnings to some of their members, and some of their members tipped off other relatives to leave Harrisburg, owner before April of 1979. One of the relatives sent a portion of the letter to the Paxton Herald newspaper, who printed the a portion of the letter. And let me read that to you. This paper has read a letter. By the way, the owner and writer editor for the Paxton Herald, was the Deputy Attorney General's wife, a former Deputy Attorney General of Pennsylvania. This paper has read a letter written by and named the lady to her sister who lives in this area, warning of a tragedy that will take place on or before April of 1979. The letter tells her sister to leave the area, and describes the area of future tragedy. Then it gives the geographic locations, including the area visible from the Dauphin County courthouse. The letter warns of danger and says, " Please do not take this letter lightly." This paper strongly points out that there are nuts in the world who make predictions and then work hard at making tragedy happen, and then it says we asked the district attorney's office, the police department, and Three Mile Island to redouble their security and make a determined effort to clean up this local cult. Now notice the only place that she mentioned was Three Mile Island.
 
 [00:52:01] Art Bell:  
 Yes. Well, that should have been enough for the FBI to grab that and run. Why didn't they?
@@ -536,7 +536,7 @@ Well, Edward Teller suggested that we should build all nuclear plants undergroun
 Good Lord.
 
 [00:58:15] Scott Portzline:  
-You can see that barrier on my website, which is at http://. There's no www here. That's the odd thing about this. Pages.prodigy.com slash nuclear terrorism, so that's http pages.prodigy.com slash nuclear terrorism, and you can see a picture of the gate. You could drive the truck bomb within about 75 feet
+You can see that barrier on my website, which is at http://. There's no www here. That's the odd thing about this. pages.prodigy.com slash nuclear terrorism, so that's http pages.prodigy.com slash nuclear terrorism, and you can see a picture of the gate. You could drive the truck bomb within about 75 feet
 
 [00:58:45] Art Bell:  
 Of
@@ -892,7 +892,7 @@ Yes, that's my concern. I'm convinced there's going to be another accident too, 
 Of course. Wildcard line, you're on the air with Scott Portzline in Harrisburg, Pennsylvania.
 
 [01:27:36] Caller 9 (Jim):  
-Hi, this is Jim, and I used to work at Hanford in the mid ' 80s.
+Hi, this is Jim, and I used to work at Hanford in the mid '80s.
 
 [01:27:40] Art Bell:  
 Yes, Jim,
@@ -1669,7 +1669,7 @@ Due to the fact that, as I've said before, science is a religion, and anything t
 To mess with. You're exactly right. Thank you very much, sir. Okay, take care. We'll be right back.
 
 [02:22:30] Art Bell:  
-Tomorrow night, no, actually tonight. This is always very confusing. Tonight, Kathy Kramer will be here, along with her dad. Now, who is Kathy Kramer? Kathy is the sister of the bass player for Iron Butterfly back in the ' 60s and ' 70s. He's missing, missing, and it's a-he's got a very strange story. I mean, this man, a dropped out, left Iron Butterfly. Maybe you remember " In-A-Gadda-Da-Vida," one of the great songs back then. Was part of that. Then dropped out, went back to school, got a 4.0 in electrical engineering. Worked at Northrop Aerospace. Headed the team that designed the inertial guidance system for the MX missile. I said headed the team. His father is a professor emeritus of electrical engineering, currently continuing his research on gravity waves. And at the time he came up missing, he was working on faster-than-light travel, and he suddenly disappeared, gone off the face of the earth. We're going to have both Kathy and her father on tomorrow night, and we are going to discuss this. It is a fascinating case. As a matter of fact, I believe a TV show is due to do something on this shortly. We'll find out about that tomorrow night, but that's coming tonight. Excuse me, tonight. West of the Rockies, you're on the air.
+Tomorrow night, no, actually tonight. This is always very confusing. Tonight, Kathy Kramer will be here, along with her dad. Now, who is Kathy Kramer? Kathy is the sister of the bass player for Iron Butterfly back in the '60s and '70s. He's missing, missing, and it's a-he's got a very strange story. I mean, this man, a dropped out, left Iron Butterfly. Maybe you remember " In-A-Gadda-Da-Vida," one of the great songs back then. Was part of that. Then dropped out, went back to school, got a 4.0 in electrical engineering. Worked at Northrop Aerospace. Headed the team that designed the inertial guidance system for the MX missile. I said headed the team. His father is a professor emeritus of electrical engineering, currently continuing his research on gravity waves. And at the time he came up missing, he was working on faster-than-light travel, and he suddenly disappeared, gone off the face of the earth. We're going to have both Kathy and her father on tomorrow night, and we are going to discuss this. It is a fascinating case. As a matter of fact, I believe a TV show is due to do something on this shortly. We'll find out about that tomorrow night, but that's coming tonight. Excuse me, tonight. West of the Rockies, you're on the air.
 
 [02:24:20] Caller 31 (PJ):  
 Hi. Hi, Art. It's PJ from Canyon Country.

@@ -194,7 +194,7 @@ Right. Listen, listen. I have a break coming up. I'm going to ask you to hold on
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [00:22:18] Art Bell:  
-Thank you and welcome back, everybody. Just confirmed, you'll want to know Al Bielek will be here in about 25 minutes or so, right after the top of the hour news, and I think you're going to find that to be a crushingly fascinating period of time. So don't go away. Stay right where you are. Once again, here are the telephone numbers. Please write them down. There are new numbers. The old numbers aren't any good anymore. The old address isn't any good anymore. So if you want to call me, first-time callers, call now at area code 702-727-1222. And remember, if you're east of the Rockies, you can also use that number. Wildcard Direct Dial Lines, area code seven o two seven two seven twelve ninety five seven o two seven two seven one two nine five. And finally, toll-free. It's 1-800-618-8255 1-800-618-8255. Now you're back on the air from Denver once again, sir.
+Thank you and welcome back, everybody. Just confirmed, you'll want to know Al Bielek will be here in about 25 minutes or so, right after the top of the hour news, and I think you're going to find that to be a crushingly fascinating period of time. So don't go away. Stay right where you are. Once again, here are the telephone numbers. Please write them down. There are new numbers. The old numbers aren't any good anymore. The old address isn't any good anymore. So if you want to call me, first-time callers, call now at area code 702-727-1222. And remember, if you're east of the Rockies, you can also use that number. Wildcard Direct Dial Lines, area code 702-727-1295, 702-727-1295. And finally, toll-free. It's 1-800-618-8255 1-800-618-8255. Now you're back on the air from Denver once again, sir.
 
 [00:23:27] Caller 2 (Jeff):  
 Correct.
@@ -1775,7 +1775,7 @@ All right. What I want to do now, Al, is open up the telephone lines and begin t
 Sure.
 
 [02:17:47] Art Bell:  
-All right. Then here are the phone numbers very quickly, everybody. If you're a first-time caller to the program or east of the Rockies, it is area code 702-727-1222. Let me repeat that. Area code 702-727-1222. The wildcard lines are area code 702-727-1295 twelve ninety five, and the toll free line is 1-800-618-8255 1-800-618-8255. And now, Al, if you're ready, let's try a few calls.
+All right. Then here are the phone numbers very quickly, everybody. If you're a first-time caller to the program or east of the Rockies, it is area code 702-727-1222. Let me repeat that. Area code 702-727-1222. The wildcard lines are area code 702-727-1295, 1295, and the toll free line is 1-800-618-8255 1-800-618-8255. And now, Al, if you're ready, let's try a few calls.
 
 [02:18:28] Al Bielek:  
 Okay.
