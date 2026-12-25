@@ -131,7 +131,7 @@ Good morning, Art. Hi. How you doing?
 Ah, very well. Thank you.
 
 [00:24:29] Caller 2:  
-I've been listening to your show, and I got the guys at work here in in Washington here, KVI, listening, and yeah, you're excellent.
+I've been listening to your show, and I got the guys at work here in Washington here, KVI, listening, and yeah, you're excellent.
 
 [00:24:38] Caller 2:  
 I wanted to bring up that I haven't heard you talk too much about the power surge that we had.
@@ -1312,7 +1312,7 @@ Well, you really do have a good point there. And who would want to go to Mars? I
 I mean, NASA isn't- space exploration isn't the only thing, but we need to, as a people and as a species, we need to do things.
 
 [01:07:15] Art Bell:  
-How about if it was only Shannon Faulkner that was going? I, I've got to go, sir. Thank you very much for the call. Have a good morning.
+How about if it was only Shannon Faulkner that was going? I've got to go, sir. Thank you very much for the call. Have a good morning.
 
 West of the Rockies, you're on the air. Hello.
 
@@ -1497,7 +1497,7 @@ Okay. But
 Anybody who wants to start an Art Bell web page has my permission.
 
 [01:12:09] Caller 19:  
-Huh. Ah, well, I don't really have much to say. Your show is is great, and I listen to it every chance I get.
+Huh. Ah, well, I don't really have much to say. Your show is great, and I listen to it every chance I get.
 
 [01:12:16] Art Bell:  
 It is different, isn't it?
