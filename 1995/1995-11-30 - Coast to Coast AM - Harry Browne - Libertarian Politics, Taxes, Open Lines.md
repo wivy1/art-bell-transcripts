@@ -661,11 +661,8 @@ Yes.
 [01:24:35] Art Bell:  
 Great, welcome back. Now, Harry, there is a currency change on the way. They've already shown us the form of the new hundred dollar bill,
 
-[01:24:44] Harry Browne:  
-And
-
 [01:24:44] Art Bell:  
-They say the other denominations are going to follow. Can you give us any information on this?
+And they say the other denominations are going to follow. Can you give us any information on this?
 
 [01:24:50] Harry Browne:  
 Yes, I have to say that I believe that the government is telling the truth in this case. There is a problem with counterfeiting because of the technological changes that have taken place in the last couple of decades in copying machines, printing machines, and

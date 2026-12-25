@@ -476,10 +476,10 @@ Well, guy, I'll put it more strongly, Richard. If they'll screw with you once, t
 Well, the thing that was so interesting to me is that there we are at Cape Canaveral. We're surrounded by working members of the press. We have our own camera crew. You know, we have lights, we have sound, we have technicians, we have directors. I'm, you know, doing basically network kind of standup pieces in front of the rocket. And this officious JPL person tries to get me to get rid of a quote offending prop because she and her boss cannot stand that the other members of the press will see this and will maybe ask questions. As I said to many of the people who interviewed me that afternoon, if the system was totally honest, why would this person have been doing what she was trying to do? What is it about this data which is so disturbing to so many people in the agency that someone would attempt to literally intervene in the First Amendment process and to censor and to get the Air Force to throw us off the site?
 
 [00:58:51] Art Bell:  
-Well, why don't you answer that yourself? What in that is so offending that they would do that, Richard? It's
+Well, why don't you answer that yourself? What in that is so offending that they would do that, Richard?
 
 [00:58:56] Richard C. Hoagland:  
-The truth. It's Brookings. It's what the Brookings report twenty years ago was highlighting, more than thirty years ago, which was this official NASA study commissioned when NASA was first formed, which basically forecast that at some point, as part of NASA's future activities from the perspective of 1959, that the agency might find evidence of ruins or actual intelligent beings elsewhere in the solar system, and then the same report, as we've said on the show many, many, many times, except for the folks in Chicago, it recommended that NASA not tell us if, in fact, it found such evidence, because it said there would be several major social groups that would be extremely disenchanted and disturbed by such information.
+It's the truth. It's Brookings. It's what the Brookings report twenty years ago was highlighting, more than thirty years ago, which was this official NASA study commissioned when NASA was first formed, which basically forecast that at some point, as part of NASA's future activities from the perspective of 1959, that the agency might find evidence of ruins or actual intelligent beings elsewhere in the solar system, and then the same report, as we've said on the show many, many, many times, except for the folks in Chicago, it recommended that NASA not tell us if, in fact, it found such evidence, because it said there would be several major social groups that would be extremely disenchanted and disturbed by such information.
 
 [00:59:47] Art Bell:  
 I agree with that, as you know.
@@ -951,11 +951,8 @@ Hi. I just like to make a comment. Sure. I do believe that there was a higher ad
 [01:46:25] Richard C. Hoagland:  
 If you if you read the Egyptian texts, you know this stuff is written down. Scholars have decoded this. You know the hieroglyphs are no longer a mystery. We can actually read Egyptian. If you read the pyramid texts, if you read some of these earlier translations, the the honest ones a hundred years ago, what you find is that the so-called Sons of Horus, or the followers of Horus, believed that they were endowed and trusted by God, by Osiris, to reconstruct, to reconstitute, to rebuild a civilization, as rich and as astonishing as the original, from the Zeptepi, from the first time, from the catastrophe, from in some versions a flood. Right. All we're saying is that if you have a brotherhood believing in these traditions, and they are in the late 20th century, and they have the ability to assemble a technology that can go off planet and go to the moon and find archives of knowledge that that has not been ours for a very long time, it seems logical to say it's part of this longer tradition. And in fact, that's what the intended purpose of this whole exercise apparently was. Until it got sidetracked, and instead of making this knowledge available to the world and to mankind, a few people, a handful of people, have kept it for themselves and kept us all in the dark. Who ultimately paid for
 
-[01:47:58] Caller 3:  
-The
-
 [01:47:58] Richard C. Hoagland:  
-Missions?
+The missions?
 
 [01:48:00] Caller 3:  
 But I see all of that. The problem I have is that, according to the Bible, the Egyptian processes and the Egyptian mythology is all an apostate version of the original priesthood as it was presented by God. Now I can see that that's been perverted by some people, by a few who are trying to gain power. I don't know what the direction is with that, but I can see that either way that knowledge can be detrimental. Uh huh. If it if it's hidden from from the populace, yeah, because that knowledge which

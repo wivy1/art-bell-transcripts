@@ -372,10 +372,10 @@ Oh, did they really?
 Yeah. So they come along, and this jet's got this, you know, supposedly abandoned airstrip, and it's all lit up for him, like an honor guard of cars all up and down the strip.
 
 [00:34:41] Art Bell:  
-Must have been the damnedest sight anybody ever saw. It
+Must have been the damnedest sight anybody ever saw.
 
 [00:34:44] Caller 4 (Eric):  
-Sure must have been, yeah. And actually, what they did was they repaired the aircraft, loaded it up with fuel, and it just flew away and took off. Yep, I know it's an amazing,
+It sure must have been, yeah. And actually, what they did was they repaired the aircraft, loaded it up with fuel, and it just flew away and took off. Yep, I know it's an amazing,
 
 [00:34:52] Art Bell:  
 Amazing story. And when I first heard it, like a lot of other things, I went, "Oh, give me a break! Yeah, can't be true."

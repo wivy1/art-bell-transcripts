@@ -1845,10 +1845,22 @@ Yes, the prices
 Of you
 
 [03:12:58] Art Bell:  
-Know when you buy things. I
+Know when you buy things.
 
 [03:12:59] Caller 8 (David):  
-Inquired about gasoline, about dollar twenty a gallon. About a dollar twenty a gallon? Yes. Well, that's not bad at all. Not bad at all. They also do something interesting over here. As far as your vehicles, you pay taxes on your vehicles according to the displacement of the engine. In other words, the more it pollutes, the more you pay.
+I inquired about gasoline, about dollar twenty a gallon.
+
+[03:13:04] Art Bell:  
+About a dollar twenty a gallon?
+
+[03:13:06] Caller 8 (David):  
+Yes.
+
+[03:13:07] Art Bell:  
+Well, that's not bad at all.
+
+[03:13:09] Caller 8 (David):  
+Not bad at all. They also do something interesting over here. As far as your vehicles, you pay taxes on your vehicles according to the displacement of the engine. In other words, the more it pollutes, the more you pay.
 
 [03:13:22] Art Bell:  
 The bigger the engine, the more you pay?
@@ -3788,13 +3800,10 @@ Hi, my name is Jeff. Come from Southgate, Michigan.
 Southgate, Michigan. Turn your radio off.
 
 [04:31:39] Caller 31 (Jeff):  
-Okay. That's
+Okay.
 
 [04:31:39] Art Bell:  
-What you got to do when you get on the air. Oh, I hear a little one there
-
-[04:31:45] Caller 31 (Jeff):  
-Too.
+That's what you got to do when you get on the air. Oh, I hear a little one there too.
 
 [04:31:45] Art Bell:  
 Yes. And that little one doesn't sound too happy.
@@ -5697,13 +5706,13 @@ Well, my prediction is that by the end of this year, there's going to be some ne
 Really?
 
 [05:47:58] Caller 49 (Chris):  
-Mm-hmm. I
+Mm-hmm.
 
 [05:48:00] Art Bell:  
-Hope you're right. You better be right because things are changing
+I hope you're right. You better be right because things are changing fast.
 
 [05:48:04] Caller 49 (Chris):  
-Fast. Yeah, it'll be nice too when it happens because it'll get us off. Everybody up here in Alaska is worried about oil and stuff, kind of base the economy on fossil fuel. Luckily, the university's trying to push it for like satellite launching systems.
+Yeah, it'll be nice too when it happens because it'll get us off. Everybody up here in Alaska is worried about oil and stuff, kind of base the economy on fossil fuel. Luckily, the university's trying to push it for like satellite launching systems.
 
 [05:48:21] Art Bell:  
 A lot of people in the lower forty-eight here don't understand that people who live in Alaska for a certain amount of time get a check every year, an oil royalty. Are they still doing that?
