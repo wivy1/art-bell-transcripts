@@ -518,7 +518,7 @@ As am I. It's just something that I noticed having moved to the other side of th
 It came out in May. It's been well, you know, I've got to say I put thirty years worth of thought into this book. It's really kind of a distillation of my decades of being exposed to science, being part of the scientific community, writing research papers, and mulling over the same questions I've thought ever since I left the seminary-is there a God? What is the purpose of my life? What's the purpose of the universe? And so I've really tried to distill the 30 years of seeing things from both sides of the fence into a book that proposes something that I do think you can believe in if you want to. You don't have to.
 
 [01:38:34] Art Bell:  
-How how has your book been greeted by your colleagues?
+How has your book been greeted by your colleagues?
 
 [01:38:38] Bernard Haisch:  
 You know I don't really hold the book up to my colleagues and say here look at this because I realize that as I said when we started the interview 93 percent of the members of the National Academy of Sciences reject God so I assume probably 93 percent of my colleagues probably feel the same way so I don't put my book up in their face and say look what I wrote you know I kind of have gotten myself into enough hot water perhaps by writing it in the first place.
