@@ -920,7 +920,7 @@ But I have something else to bring up too, just to show you where people are com
 All right. Why don't we go ahead and tell them, first of all, how do we get your book? How do we get your tapes?
 
 [01:31:34] Bruce Goldberg:  
-Okay. But the the older book, Past Lives, Future Lives, is a Ballantine book. It's available anywhere. And the the new book, The Search for Grace, is hot off the press, so it might not be in the stores or the malls for a few weeks yet. But they can always contact 1-800-KARMA-4-U or 1-800-527-6248. And if you call my number, and that number will even be open tomorrow, I'll be able to. I'll be happy to send you information about the various tapes, about the books. You can order the books directly from me if they're not in your bookstore, and you can get them autographed that way.
+Okay. But the the older book, Past Lives, Future Lives, is a Ballantine book. It's available anywhere. And the new book, The Search for Grace, is hot off the press, so it might not be in the stores or the malls for a few weeks yet. But they can always contact 1-800-KARMA-4-U or 1-800-527-6248. And if you call my number, and that number will even be open tomorrow, I'll be able to. I'll be happy to send you information about the various tapes, about the books. You can order the books directly from me if they're not in your bookstore, and you can get them autographed that way.
 
 And you can also get some more information. I'll be doing on October 1 in Los Angeles. I'll be doing a workshop on taking people into future lives at the at Marina del Rey, and I'll be happy to send them specific information about that and upcoming an upcoming speaking engagement.
 

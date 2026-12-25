@@ -933,7 +933,7 @@ If it destroyed a seventy-five thousand dollar camera,
 That's a very good point. A very large electromagnetic field could wreak havoc with a very expensive camera. No doubt about it.
 
 [00:48:59] John Hutchison:  
-But they got the permission. We did our show and it aired on on the national news there, and we got a great reception from it. Had all kinds of visitors coming in, and the same journalist actually appeared on. This is back in 1985. The same journalist appeared on a recent Fox television show, talking about those great old days.
+But they got the permission. We did our show and it aired on the national news there, and we got a great reception from it. Had all kinds of visitors coming in, and the same journalist actually appeared on. This is back in 1985. The same journalist appeared on a recent Fox television show, talking about those great old days.
 
 [00:49:20] Art Bell:  
 Well, let me ask you. This combination of technology that you used to produce this effect. What do you believe the Hutchison effect is, John. What do you what do you think you're doing?

@@ -1091,7 +1091,7 @@ Redding.
 Redding, California. Okay. Go ahead, sir.
 
 [01:28:12] Caller 7:  
-Okay. I I'm a first time caller. I'm a second time listener. I was in Ely, Nevada, on April 17 of '87. I was in a place that was working for Nevada Department of Forestry, out of the prison system. I was out in the desert. It was a clear day, and to this day, I don't know if I'll cry when I tell you this, but there was something that was about a hundred yards away from me, in the desert, and it was making no noise at all. And it was flying at a slow rate of speed. It was a light tan color with like tiger stripes going across it. It made no noise at all. It stopped. It sat there, and then took off again, and I just shook. I didn't know what I seen.
+Okay. I'm a first time caller. I'm a second time listener. I was in Ely, Nevada, on April 17 of '87. I was in a place that was working for Nevada Department of Forestry, out of the prison system. I was out in the desert. It was a clear day, and to this day, I don't know if I'll cry when I tell you this, but there was something that was about a hundred yards away from me, in the desert, and it was making no noise at all. And it was flying at a slow rate of speed. It was a light tan color with like tiger stripes going across it. It made no noise at all. It stopped. It sat there, and then took off again, and I just shook. I didn't know what I seen.
 
 To this day, my father has been listening to you for a long time, and he told me maybe I should call you and ask what it was that I seen because it's bothered me since.
 

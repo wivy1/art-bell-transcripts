@@ -1027,7 +1027,7 @@ Call. Collinsville, Illinois.
 Yes, Art. What was your source on the Hale-Bopp breakaway?
 
 [01:39:55] Art Bell:  
-I'm sorry. It would take me a few minutes to dig it up. It's the London. I believe it's the London Observatory. I read it on on the show. If you're going to get a repeat of my Coast show tonight at beginning in about an hour after this, I'll dig it out. I'll have it for you tomorrow night. But I did read it on the Coast show, so listen for that.
+I'm sorry. It would take me a few minutes to dig it up. It's the London. I believe it's the London Observatory. I read it on the show. If you're going to get a repeat of my Coast show tonight at beginning in about an hour after this, I'll dig it out. I'll have it for you tomorrow night. But I did read it on the Coast show, so listen for that.
 
 [01:40:18] Caller 9 (Mark):  
 Okay, Mr. Joseph.

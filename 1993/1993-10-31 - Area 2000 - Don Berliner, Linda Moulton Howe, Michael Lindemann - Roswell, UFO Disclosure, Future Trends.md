@@ -1337,7 +1337,7 @@ Hello.
 [01:40:16] Caller 15:  
 Good evening. I just have two questions, and it's hard to answer it. First of all, I think just very briefly, I think this is from Vegas, Las Vegas, obviously, North Las Vegas. But anyway, I think that the UFOs are real, and I think we have been genetically sort of imbrated, maybe thousands of years ago, and I don't think we would be so speeded up in our technology. That's my thought today.
 
-But I want to ask two questions. I'll let you answer that on the on the air. One, we haven't gone back to the moon. They tell us it's too expensive. Now I've asked this before, but I don't know. We have a big rock out there, and I was wondering. Number one, are there some bases maybe, or some type of alien activity on the moon?
+But I want to ask two questions. I'll let you answer that on the air. One, we haven't gone back to the moon. They tell us it's too expensive. Now I've asked this before, but I don't know. We have a big rock out there, and I was wondering. Number one, are there some bases maybe, or some type of alien activity on the moon?
 
 And number two, for years people have who have seen a UFO. Supposedly they have a blackout, you know, naturally, like they see a light and then they don't remember an hour or two. They're put under hypnosis. Policemen, people that don't have a maybe emotional instability, and then they have seen definitely something being examined, you know, and then an ugly-looking humanoid type of people, and maybe it's shock. But there's so much similarities. I like to know what you think of that and the moon question. And let's keep up space research. Thank you.
 
