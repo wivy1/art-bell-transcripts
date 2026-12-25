@@ -1473,7 +1473,7 @@ Well, yeah. You guys had a forum up with the post post name.
 Oh, I see.
 
 [01:41:23] Caller 30 (Florida Jim):  
-Yeah, Keith Rand, and he struck me as a anti government kind of guy. But he made an interesting offer. He said, "Listen, I'm going back to 1998. If you want to email yourself, you know, three years in the past, send it to me." I was like, "Yeah, it's an interesting idea." So I did that. Ever since then, I keep experiencing timeline changes that nobody around me has any awareness of.
+Yeah, Keith Rand, and he struck me as a anti government kind of guy. But he made an interesting offer. He said, "Listen, I'm going back to 1998. If you want to email yourself, you know, 3 years in the past, send it to me." I was like, "Yeah, it's an interesting idea." So I did that. Ever since then, I keep experiencing timeline changes that nobody around me has any awareness of.
 
 [01:41:53] Art Bell:  
 All right, now we're off to the races here. When you say timeline changes, explain it to me.

@@ -105,7 +105,7 @@ Yeah, and in the audience was Bob Shell, editor of Shutterbug magazine for the p
 Everybody should know Bob Shell, who I interviewed on Coast, did photo analytical work for the FBI and for a lot of other people. He is not a lightweight.
 
 [00:07:52] Linda Moulton Howe:  
-That's right. He's been in photography and doing the magazine for 24 years, and editor the last eight years on Shutterbug. He knows a lot about film and cameras.
+That's right. He's been in photography and doing the magazine for 24 years, and editor the last 8 years on Shutterbug. He knows a lot about film and cameras.
 
 [00:08:04] Art Bell:  
 Right.

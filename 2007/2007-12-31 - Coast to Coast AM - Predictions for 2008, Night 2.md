@@ -1491,7 +1491,7 @@ Well, the contract for peace in the Middle East, and then it'll be three and a h
 Oh.
 
 [01:19:15] Caller 31:  
-And the reason I believe this is because, according to Revelation 12, there is a constellation given of when Yeshua was born, and someone went back and looked at NASA and asked NASA when this was, when this constellation was the day, and it was on 9/11 of the year of one of when Yeshua was born. So we're actually our calendar is off by three years. So it's actually 2005, and if the Son of Righteousness returns with the Mayan calendar, which I believe it will because the anomalies all fit, then that would make us exact timeline of 2008, which would be 2005 to 2012.
+And the reason I believe this is because, according to Revelation 12, there is a constellation given of when Yeshua was born, and someone went back and looked at NASA and asked NASA when this was, when this constellation was the day, and it was on 9/11 of the year of one of when Yeshua was born. So we're actually our calendar is off by 3 years. So it's actually 2005, and if the Son of Righteousness returns with the Mayan calendar, which I believe it will because the anomalies all fit, then that would make us exact timeline of 2008, which would be 2005 to 2012.
 
 [01:20:02] Art Bell:  
 Okay, got it. Your prediction is number 86, and I'm sorry we had to cut that a little short. That particular phone connection had enough echo on it to make it about halfway around the world all on its own. Wildcard line, you're on the air. Hi,

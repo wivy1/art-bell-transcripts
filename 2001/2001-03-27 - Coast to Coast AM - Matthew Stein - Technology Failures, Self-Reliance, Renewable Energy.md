@@ -1607,7 +1607,7 @@ I mean, when you take two years of time and you got a family and a business,
 It took you two years to write this.
 
 [02:07:44] Matthew Stein:  
-Well, I have... it was 3 years from conception to publication. I figured there's two years of labor in it, but there was a nine-month period where I basically pushed my engineering to the side, did about 10 hours a week in engineering, and I put 70 hours a week on the average into writing the books.
+Well, I have... it was 3 years from conception to publication. I figured there's 2 years of labor in it, but there was a nine-month period where I basically pushed my engineering to the side, did about 10 hours a week in engineering, and I put 70 hours a week on the average into writing the books.
 
 [02:08:01] Art Bell:  
 Holy smokes!

@@ -464,7 +464,7 @@ Five to ten years.
 Well, that's a lot of work.
 
 [00:53:33] William R. Forstchen:  
-Well, we remember Jack Kennedy making a challenge in May in 1961, and not much more than eight years later, we were on the surface of the moon.
+Well, we remember Jack Kennedy making a challenge in May in 1961, and not much more than 8 years later, we were on the surface of the moon.
 
 [00:53:41] Art Bell:  
 Good point.

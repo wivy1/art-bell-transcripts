@@ -1157,7 +1157,7 @@ But I'll tell you who built it though. It was built by the most of the people wh
 Four years?
 
 [01:13:36] Bruce Goldberg:  
-The majority- I say the majority was built in four years, not 100,000 slaves in 20 years, as you hear about. That's all garbage. It was built in four years.
+The majority- I say the majority was built in 4 years, not 100,000 slaves in 20 years, as you hear about. That's all garbage. It was built in 4 years.
 
 [01:13:44] Art Bell:  
 Boy, have I got to introduce you to Doctor Hawass. He'd love your butt. I'll tell you.

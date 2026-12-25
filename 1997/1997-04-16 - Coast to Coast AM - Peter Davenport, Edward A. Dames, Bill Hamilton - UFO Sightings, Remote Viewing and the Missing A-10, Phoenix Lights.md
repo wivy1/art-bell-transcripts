@@ -1705,7 +1705,7 @@ I'm calling from a phone booth. I've been in a phone booth most of the night. I 
 Yes, sir.
 
 [02:10:23] Caller 19:  
-My wife's brother is not in the service, but he's been with the government for about 12 years. And about four years ago, he took a position where he told the family. All he told us was he would contact us once or twice a year just to let him let us know that he was okay. My wife got a very strange phone call from him this afternoon, early this afternoon, probably at 1:30. And he didn't say much. He didn't even identify himself. He just called her a name that she was called when you know when they were young.
+My wife's brother is not in the service, but he's been with the government for about 12 years. And about 4 years ago, he took a position where he told the family. All he told us was he would contact us once or twice a year just to let him let us know that he was okay. My wife got a very strange phone call from him this afternoon, early this afternoon, probably at 1:30. And he didn't say much. He didn't even identify himself. He just called her a name that she was called when you know when they were young.
 
 [02:10:52] Art Bell:  
 Yes,

@@ -2922,7 +2922,7 @@ Yeah.
 Well, that's because the jet stream is sweeping down over that part of the country.
 
 [02:46:50] Caller 39:  
-Yeah. Well, it was real strange. We hardly even got a drop during November. It's like in the past 50 years, it's like there's only been four years like that.
+Yeah. Well, it was real strange. We hardly even got a drop during November. It's like in the past 50 years, it's like there's only been 4 years like that.
 
 [02:47:01] Art Bell:  
 Yeah.

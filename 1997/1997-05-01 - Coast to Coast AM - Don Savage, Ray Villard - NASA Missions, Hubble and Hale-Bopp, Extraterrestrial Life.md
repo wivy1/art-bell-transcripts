@@ -425,7 +425,7 @@ Well, the latest I heard, we have a mission, a space shuttle mission that will b
 Right.
 
 [00:58:40] Don Savage:  
-And astronaut Mike Foale will will then join the crew of Mir and stay there for I guess for roughly four and a half months. I'm not totally certain how long that is. So yes, it is. It's an old station given its design life was only five years and it's now over 11 years old and they've done a tremendous job given the the kinds of resources they have at hand. They basically can't just run out to the corner hardware store and buy what they need. They have to to make do when when a situation comes up with what they have there to fix it with.
+And astronaut Mike Foale will will then join the crew of Mir and stay there for I guess for roughly four and a half months. I'm not totally certain how long that is. So yes, it is. It's an old station given its design life was only 5 years and it's now over 11 years old and they've done a tremendous job given the the kinds of resources they have at hand. They basically can't just run out to the corner hardware store and buy what they need. They have to to make do when when a situation comes up with what they have there to fix it with.
 
 [00:59:21] Art Bell:  
 Don, how critical is the situation on Mir?

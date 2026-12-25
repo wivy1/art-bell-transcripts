@@ -73,7 +73,7 @@ No, I wasn't. No, not at all. One of the hunters, original hunters up there, the
 Okay, you've seen a huge track. Have you actually seen a Bigfoot ever?
 
 [00:13:31] Ron Morehead:  
-I did. Yes, I did. Me and another gentleman one night. They're very stealthy creatures, so it's very unusual. But they did interact with us three years after '71, 1974, and I got to see them. At least one of them jumping between trees, going so fast. And at that time, they were making their sounds too. So that's one of the first times you got to see what was making the sounds we had been recording.
+I did. Yes, I did. Me and another gentleman one night. They're very stealthy creatures, so it's very unusual. But they did interact with us 3 years after '71, 1974, and I got to see them. At least one of them jumping between trees, going so fast. And at that time, they were making their sounds too. So that's one of the first times you got to see what was making the sounds we had been recording.
 
 [00:13:58] Art Bell:  
 All right, and that's the final question I've got for you before I move on to Scott for a second. And how did you record? I've got what seven sounds I'm going to be playing, I think, tonight. And I'm wondering how you got them.

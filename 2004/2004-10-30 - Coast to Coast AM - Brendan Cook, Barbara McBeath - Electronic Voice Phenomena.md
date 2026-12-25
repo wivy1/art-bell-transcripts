@@ -126,7 +126,7 @@ Okay, this is a story from Granny's closet. My grandmother was an RN. Long story
 Yeah.
 
 [00:17:34] Caller 3:  
-They took her license away. She had, you know, a watch with a second hand that was her nurse's watch. It stopped exactly the same time that they took her license away, at 8:23, and she died two years ago at 8:23, 25 years apart.
+They took her license away. She had, you know, a watch with a second hand that was her nurse's watch. It stopped exactly the same time that they took her license away, at 8:23, and she died 2 years ago at 8:23, 25 years apart.
 
 [00:17:51] Art Bell:  
 Well, 8:23 was a bad time for that lady. No question about it. In fact, I suppose every hour as the minute hand swept around. Well, wild card line, you're on the air. Hello.

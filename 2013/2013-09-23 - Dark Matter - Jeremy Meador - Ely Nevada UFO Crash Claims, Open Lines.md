@@ -719,7 +719,7 @@ And the pictures also are there. Some of them are of the of a, I guess you could
 A base made around the, okay, go ahead.
 
 [01:13:48] Jeremy Meador:  
-Well, it gets weirder. In 1955, with 1955, I think it was. Yeah, three years later, the government actually built a, I guess you could call it. They built it's called Project High Range. What it was supposedly was to track and monitor the X-15 rocket plane, which is a plane that could take off like a conventional airplane,
+Well, it gets weirder. In 1955, with 1955, I think it was. Yeah, 3 years later, the government actually built a, I guess you could call it. They built it's called Project High Range. What it was supposedly was to track and monitor the X-15 rocket plane, which is a plane that could take off like a conventional airplane,
 
 [01:14:11] Art Bell:  
 Right,

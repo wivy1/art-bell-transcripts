@@ -221,7 +221,7 @@ A great pleasure to be with you.
 Thank you. I'm a moderately successful talk show host, and I have started to make a little bit of money. And this question will serve, I think, for many in the audience. I've watched the market over the last year, and it has been amazing, absolutely amazing. And I have a financial advisor. My financial advisor comes to my home and tries to convince me why I should put money into the market. Says, "Oh, look, no matter what happens, in the long run, the market is going to make you money, no matter what." And I say, "But I think there's this big correction coming. I think it's oversold." And we argue back and forth. What do you think, Mr. Forbes?
 
 [00:23:06] Steve Forbes (recording):  
-Well, the market certainly has reached extraordinary heights in the last two years. There's never been anything like it in the last 50 years, and so your caution is understandable. Your advisor is right that if you are around for enough years, even if you get a correction, you're going to do fine. The problem with market timing is not just getting out of the market. The problem is when you get back in.
+Well, the market certainly has reached extraordinary heights in the last 2 years. There's never been anything like it in the last 50 years, and so your caution is understandable. Your advisor is right that if you are around for enough years, even if you get a correction, you're going to do fine. The problem with market timing is not just getting out of the market. The problem is when you get back in.
 
 [00:23:28] Art Bell (recording):  
 Yeah.

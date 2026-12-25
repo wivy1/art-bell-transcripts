@@ -680,13 +680,13 @@ Well, the Chinese have announced that around 2020 they expect to put Chinese ast
 Well, I hope we do. I'm worried. I'm just worried about our relative inactivity. I mean, we barely have anything to replace the shuttle, which is coming to the end of its useful life.
 
 [01:43:47] Michio Kaku:  
-Yeah, it's going to be phased out in 2010, and then we're going to be without a dependable access to space for about five years, until around 2015 when the Orion and the Ares booster rocket come online. So that's causing a lot of people to get nervous that we're going to be depending on the Russians and the Europeans, and their good graces.
+Yeah, it's going to be phased out in 2010, and then we're going to be without a dependable access to space for about 5 years, until around 2015 when the Orion and the Ares booster rocket come online. So that's causing a lot of people to get nervous that we're going to be depending on the Russians and the Europeans, and their good graces.
 
 [01:44:10] Art Bell:  
 Well, yeah. Somebody recently said that it's going to be like we're throwing the Russians the keys to the International Space Station and just saying we'll be out of it for you know a decade or so.
 
 [01:44:22] Michio Kaku:  
-Yeah, for five years. That's why they want to speed it up to 2014. But that's just taking one year off and making a four-year gap. But it is a problem. The old space shuttle is really nearing the end of its useful life, and we've had you know two major accidents with regards to the space shuttle. And I personally think it was a mistake to go to the space shuttle. We should have gone to the space plane instead. The space plane was a sleek device which would allow you access to outer space within a matter of a few days, rather than six months. You know, for the space shuttle,
+Yeah, for 5 years. That's why they want to speed it up to 2014. But that's just taking one year off and making a four-year gap. But it is a problem. The old space shuttle is really nearing the end of its useful life, and we've had you know two major accidents with regards to the space shuttle. And I personally think it was a mistake to go to the space shuttle. We should have gone to the space plane instead. The space plane was a sleek device which would allow you access to outer space within a matter of a few days, rather than six months. You know, for the space shuttle,
 
 [01:44:59] Art Bell:  
 Was it a matter of you know the ability to lift how much we could lift?

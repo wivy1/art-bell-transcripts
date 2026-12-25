@@ -1277,7 +1277,7 @@ Well, the ones that come to mind are the ones made from the space shuttle, where
 Actually, I would probably say that the sightings really took off after we exploded the first atomic bomb, and that's about right.
 
 [01:54:11] Seth Shostak:  
-Well, that's okay too. All right, so that's another two years, right? 1945. So we've had sixty years of this, a little more than 60 years. Add sixty years to 1492, right? So now we're talking about you know 1552, and start asking the North American natives, "Do you think you're being visited by Europeans?" You know, they probably wouldn't be sitting around debating it and arguing the merits of the case. They knew.
+Well, that's okay too. All right, so that's another 2 years, right? 1945. So we've had sixty years of this, a little more than 60 years. Add sixty years to 1492, right? So now we're talking about you know 1552, and start asking the North American natives, "Do you think you're being visited by Europeans?" You know, they probably wouldn't be sitting around debating it and arguing the merits of the case. They knew.
 
 [01:54:41] Art Bell:  
 No. Although, actually, you can go right back to the Stone Age, and there were some interesting scrawlings, very interesting scrawlings in stone. So, these sightings may have been going on for as long as we're able to record them.

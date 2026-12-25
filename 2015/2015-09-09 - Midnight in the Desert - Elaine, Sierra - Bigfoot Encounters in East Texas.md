@@ -857,7 +857,7 @@ And when I came across the field to the other end, she realized that it wasn't a
 Well, that's the same thing. Elaine said that this thing covered an acre in just a few seconds, right?
 
 [01:13:05] Caller 3 (John):  
-Yes, yes. I believe every word she says. I want to corroborate her story. Like I said, for about two years, from '74 to 1976, us as teenage boys encountered one of these. I guess, for lack of a better way to explain it, migrated through Danville, Virginia, and lived here for a couple of years. And then once we, the reason we never seen it again, once we all got our driver's licenses and we got street bikes and hot rods, you know, we didn't go in the woods anymore.
+Yes, yes. I believe every word she says. I want to corroborate her story. Like I said, for about 2 years, from '74 to 1976, us as teenage boys encountered one of these. I guess, for lack of a better way to explain it, migrated through Danville, Virginia, and lived here for a couple of years. And then once we, the reason we never seen it again, once we all got our driver's licenses and we got street bikes and hot rods, you know, we didn't go in the woods anymore.
 
 [01:13:35] Art Bell:  
 I understand. All right, well, listen. Thank. We're going to scoot, but thank you very much. I see no reason. No reason for Elaine to make any of this up. It is weird. I'll give you that. The shirt part is weird. The way it's acted is weird. The possible crime that was committed is certainly scary and everything about it. But it's

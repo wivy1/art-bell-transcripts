@@ -576,7 +576,7 @@ Rockets, rockets, rockets, rockets, rockets, rockets. Yeah. Basically, you've go
 Right.
 
 [00:43:10] Howard Bloom:  
-Israel is doing the West's dirty work. The Iranians founded Hezbollah in 1982. They founded it only three years after establishing the Iranian Revolutionary Constitution. The Iranian Revolutionary Constitution says that Islam is dominant over all other religions, and that basically Islam must rule the earth. And it's taken quite a while for Iran to get to the position where it now has mid-range ballistic missiles with a 1,200-mile range, where it now, in all probability, has nuclear warheads. And if it doesn't have them now, the figure we're being given is 10 years. Art, I cannot believe that figure for a minute. If it's 10 months, it wouldn't surprise me. And if they,
+Israel is doing the West's dirty work. The Iranians founded Hezbollah in 1982. They founded it only 3 years after establishing the Iranian Revolutionary Constitution. The Iranian Revolutionary Constitution says that Islam is dominant over all other religions, and that basically Islam must rule the earth. And it's taken quite a while for Iran to get to the position where it now has mid-range ballistic missiles with a 1,200-mile range, where it now, in all probability, has nuclear warheads. And if it doesn't have them now, the figure we're being given is 10 years. Art, I cannot believe that figure for a minute. If it's 10 months, it wouldn't surprise me. And if they,
 
 [00:43:58] Art Bell:  
 Yeah, wouldn't surprise me either.

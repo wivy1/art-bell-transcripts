@@ -434,7 +434,7 @@ The material came through the Canadian embassy in Washington D.C. through the mi
 Okay, so Arnauld Wright told you this?
 
 [00:44:14] Grant Cameron:  
-Arnauld Wright told it to Wilbert Smith, who ran the Canadian government flying saucer program from 1950 to 1954. Wilbert Smith put it in a top secret document, which was a part of the Department of Transport flying saucer investigation, which took place for the four years from 1950 to 1954.
+Arnauld Wright told it to Wilbert Smith, who ran the Canadian government flying saucer program from 1950 to 1954. Wilbert Smith put it in a top secret document, which was a part of the Department of Transport flying saucer investigation, which took place for the 4 years from 1950 to 1954.
 
 [00:44:34] Art Bell:  
 Kind of like our Blue Book.

@@ -899,7 +899,7 @@ Good morning, gentlemen.
 Good morning.
 
 [01:18:23] Caller 2 (Bill):  
-I got to relate a story to you, and I'll try to do it as quickly as possible. Approximately four years ago, within a period of 14 months, I lost every member of my family.
+I got to relate a story to you, and I'll try to do it as quickly as possible. Approximately 4 years ago, within a period of 14 months, I lost every member of my family.
 
 [01:18:33] Art Bell:  
 Ooh.

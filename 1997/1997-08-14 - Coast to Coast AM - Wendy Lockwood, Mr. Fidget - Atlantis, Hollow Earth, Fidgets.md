@@ -1860,7 +1860,7 @@ And my life has been a blur ever since.
 Well, it's kind of strange because my wife earlier today said, "This would be a way to quit smoking."
 
 [01:49:54] Mr. Fidget:  
-Absolutely, 100% guaranteed. My mother quit after 29 years smoking as a long haul truck driver. She's been quit for four years. She quit using the fidget and the nicotine patch. And here's the 100% guaranteed method. All you have to do is promise to fidget instead of smoke and keep your promise. Well, if you break your promise, you got to treat it like a laundry promise. You know, I'm going to do laundry today, and then you don't do it.
+Absolutely, 100% guaranteed. My mother quit after 29 years smoking as a long haul truck driver. She's been quit for 4 years. She quit using the fidget and the nicotine patch. And here's the 100% guaranteed method. All you have to do is promise to fidget instead of smoke and keep your promise. Well, if you break your promise, you got to treat it like a laundry promise. You know, I'm going to do laundry today, and then you don't do it.
 
 [01:50:15] Art Bell:  
 Okay, but there's got to be more to the fidget than that. There is something that relates to travel in time, or it alters a present reality of some sort.

@@ -738,7 +738,7 @@ Yeah, theoretically, yes. Now I got another question for you. Why in the world d
 To build public support?
 
 [00:53:38] Howard Bloom:  
-I think it was in addition to get personal power. It was to unite the Shiite and Sunni populations, which were beginning to war with each other. They're beginning to war with each other in Iraq. The reason why, if Pakistan, which very self-consciously went after getting a nuclear weapon in 1992, and called it the Islamic bomb six years before it ever exploded its first bomb. If this is the Islamic bomb to be shared by the entire Islamic community worldwide, why doesn't Iran have a nuclear weapon yet? Do you have any idea why haven't they given it to Iran?
+I think it was in addition to get personal power. It was to unite the Shiite and Sunni populations, which were beginning to war with each other. They're beginning to war with each other in Iraq. The reason why, if Pakistan, which very self-consciously went after getting a nuclear weapon in 1992, and called it the Islamic bomb 6 years before it ever exploded its first bomb. If this is the Islamic bomb to be shared by the entire Islamic community worldwide, why doesn't Iran have a nuclear weapon yet? Do you have any idea why haven't they given it to Iran?
 
 [00:54:16] Art Bell:  
 Ah, I don't know.

@@ -1118,7 +1118,7 @@ Let's see. At this time, thirteen, almost fourteen. Almost. When I was right aro
 How long did you work on this?
 
 [01:15:00] David Adair:  
-I worked on it for about four years, up until I was 17 years old.
+I worked on it for about 4 years, up until I was 17 years old.
 
 [01:15:05] Art Bell:  
 Did you have help?

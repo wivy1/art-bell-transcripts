@@ -699,7 +699,7 @@ That song was pessimistic, wasn't it? I mean, we're going to-
 So it's the technology is increasing exponentially.
 
 [01:11:12] Terry Grossman:  
-Exponentially, the rate of change is increasing, so that from 2000 to 2020, we'll accomplish 100 years' progression. Then again, from 2020 to 2034, 14 years, we'll do another 100 years. Then in seven years we'll do another 100 years. So-
+Exponentially, the rate of change is increasing, so that from 2000 to 2020, we'll accomplish 100 years' progression. Then again, from 2020 to 2034, 14 years, we'll do another 100 years. Then in 7 years we'll do another 100 years. So-
 
 [01:11:33] Art Bell:  
 To what-

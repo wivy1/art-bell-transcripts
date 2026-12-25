@@ -782,7 +782,7 @@ I met some researchers in Oregon in 1974, and we were all hiking. And they showe
 Okay.
 
 [00:50:30] Caller 9:  
-Oh yeah, and yeah, we sat down and we talked for a while, and then we had to go down a 1,500 foot ravine to get down to the river. So we sat up there for a while before we went down. Anyway, they talked to me all about it, and then four years later, in 1978, okay. So the next day, I'm just pacing the floor because I saw the dents in the trunk. I called the sheriff. He refused to come out. I called a researcher, and I don't remember who I called and researched UFO researcher, by the way, they came out, took pictures, asked us the story. You know.
+Oh yeah, and yeah, we sat down and we talked for a while, and then we had to go down a 1,500 foot ravine to get down to the river. So we sat up there for a while before we went down. Anyway, they talked to me all about it, and then 4 years later, in 1978, okay. So the next day, I'm just pacing the floor because I saw the dents in the trunk. I called the sheriff. He refused to come out. I called a researcher, and I don't remember who I called and researched UFO researcher, by the way, they came out, took pictures, asked us the story. You know.
 
 [00:51:07] Art Bell:  
 Wait, wait, wait, wait, wait! What did they take pictures of? Footprints or?

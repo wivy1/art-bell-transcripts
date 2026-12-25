@@ -1447,7 +1447,7 @@ Am I on the air?
 Oh, you're on the air, Tommy. There's no screener. You're on the air.
 
 [01:39:30] Caller 31 (Tommy):  
-Okay. Hey, all right. I- oh, it's good. By the way, it's good hearing you again. I really love to listen to you. But what I wanted to predict was in 2010, whatever is supposed to happen by that Mayan calendar in 2012 will happen in 2010 because I truly believe that our calendar runs two years behind the Mayan calendar. Let me see, and in essence, next year is actually 2012 by the Mayan calendar. You understand what I'm saying?
+Okay. Hey, all right. I- oh, it's good. By the way, it's good hearing you again. I really love to listen to you. But what I wanted to predict was in 2010, whatever is supposed to happen by that Mayan calendar in 2012 will happen in 2010 because I truly believe that our calendar runs 2 years behind the Mayan calendar. Let me see, and in essence, next year is actually 2012 by the Mayan calendar. You understand what I'm saying?
 
 [01:40:09] Art Bell:  
 Yeah, yeah, sure. What do you think? Just a matter of curiosity. Will actually happen as a result of the Mayan calendar date coming up?

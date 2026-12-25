@@ -98,10 +98,10 @@ And we need alternatives. And free energy, I think, is the answer. Free energy i
 All right, you're speaking somewhat in generalities. Give me a specific of some sort of free energy source that we could very shortly develop, or we could move toward production with right now. Is there anything out there?
 
 [00:15:58] Brian O'Leary:  
-Well, very soon, I think we're going to have cold fusion devices. We're going to have devices that are that of so-called cold fusion, which Eugene Mallove and Infinite Energy magazine has produced, and there are other things too: magnetic wheels, solid state devices. We're get developed, developed, developed, not create energy, energy, energy, and we're going to be able to develop free energy, and I'd say it's another five to ten years.
+Well, very soon, I think we're going to have cold fusion devices. We're going to have devices that are that of so-called cold fusion, which Eugene Mallove and Infinite Energy magazine has produced, and there are other things too: magnetic wheels, solid state devices. We're get developed, developed, developed, not create energy, energy, energy, and we're going to be able to develop free energy, and I'd say it's another 5 to 10 years.
 
 [00:16:39] Art Bell:  
-Five or ten years?
+5 or 10 years?
 
 [00:16:40] Brian O'Leary:  
 Yeah.

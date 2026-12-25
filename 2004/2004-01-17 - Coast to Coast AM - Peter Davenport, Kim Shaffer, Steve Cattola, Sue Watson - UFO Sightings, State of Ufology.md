@@ -1348,7 +1348,7 @@ Who knew- yeah, who knew Barry Goldwater quite well. They were colleagues in the
 Yeah, I'll buy that.
 
 [01:58:47] Peter Davenport:  
-But I think I used to work in a top secret capacity in the U.S. Army. I have seen it from the inside as well, and most of the nonsense that is classified really is nothing but bureaucratic momentum. It achieves very little or nothing. I worked in that capacity for four years, and I was horrified by the inefficiency of it 30 years ago when I was in the army, it's probably gotten many times worse.
+But I think I used to work in a top secret capacity in the U.S. Army. I have seen it from the inside as well, and most of the nonsense that is classified really is nothing but bureaucratic momentum. It achieves very little or nothing. I worked in that capacity for 4 years, and I was horrified by the inefficiency of it 30 years ago when I was in the army, it's probably gotten many times worse.
 
 [01:59:20] Art Bell:  
 Ah, probably has. I just don't realistically see though. I mean, what you're talking about is a grassroots effort in a community right now, ufology, that is so split in itself that it can barely function.
