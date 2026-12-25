@@ -968,7 +968,13 @@ Okay, you've got a radio on, don't you, Holly?
 Yeah.
 
 [01:43:06] Art Bell:  
-Turn it off. Okay. All right. Tum tum. We'll wait while Holly tries to get to the radio. Have it close by, folks, so you can turn it off right away.
+Turn it off.
+
+[01:43:07] Caller 11 (Holly):  
+Okay. All right.
+
+[01:43:12] Art Bell:  
+Tum tum. We'll wait while Holly tries to get to the radio. Have it close by, folks, so you can turn it off right away.
 
 [01:43:18] Caller 11 (Holly):  
 Okay.

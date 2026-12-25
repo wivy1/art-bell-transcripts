@@ -1106,7 +1106,13 @@ Back now to our guests, and we're reduced now to one telephone. So here is Dr. T
 Yes, we'll get you, Tricia, right here.
 
 [01:37:52] Art Bell:  
-Okay, Dr. Long. Hello. Hi, Tricia.
+Okay, Dr. Long.
+
+[01:37:54] Tricia McGill:  
+Hello.
+
+[01:37:54] Art Bell:  
+Hi, Tricia.
 
 [01:37:55] Tricia McGill:  
 Hi.

@@ -27,8 +27,11 @@ Wasilla, Alaska. Hello there. Yes.
 [00:31:10] Caller 1 (Alexander):  
 Oh, okay. Wait a minute. Turn my radio off.
 
+[00:31:12] Caller 1 (Alexander):  
+Let me turn my radio off.
+
 [00:31:14] Art Bell:  
-Let me turn my radio off. Bad move.
+Bad move.
 
 [00:31:15] Caller 1 (Alexander):  
 Okay. You know, I listened to your program last night about the weather change. I didn't listen to it all.

@@ -2510,7 +2510,13 @@ Okay, sir. Where are you?
 Well, I'm in Murfreesboro.
 
 [02:53:32] Art Bell:  
-Please turn your radio off. That's number one. Okay, sir. Hold while you do that.
+Please turn your radio off. That's number one.
+
+[02:53:35] Caller 11 (Bill):  
+Okay, sir.
+
+[02:53:36] Art Bell:  
+Hold while you do that.
 
 [02:53:38] Caller 11 (Bill):  
 I'm sorry about that.

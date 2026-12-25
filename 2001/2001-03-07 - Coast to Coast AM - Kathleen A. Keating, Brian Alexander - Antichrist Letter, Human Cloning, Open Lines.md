@@ -491,7 +491,19 @@ Yeah. Somehow that wildcard line is rolling to the international line, we're goi
 Thank you.
 
 [00:36:53] Art Bell:  
-Turn your radio off. No problem. Number one, going off right now. Everybody, remember to turn your radio off, or you'll sound silly on the air because you'll be listening to yourself. Absolutely. All right. So, what's on your mind?
+Turn your radio off.
+
+[00:36:55] Caller 6:  
+No problem.
+
+[00:36:55] Art Bell:  
+Number one,
+
+[00:36:56] Caller 6:  
+going off right now.
+
+[00:36:57] Art Bell:  
+Everybody, remember to turn your radio off, or you'll sound silly on the air because you'll be listening to yourself. Absolutely. All right. So, what's on your mind?
 
 [00:37:06] Caller 6:  
 Well, is Art Bell got a question for you? Correlation between Cydonia region and Giza.

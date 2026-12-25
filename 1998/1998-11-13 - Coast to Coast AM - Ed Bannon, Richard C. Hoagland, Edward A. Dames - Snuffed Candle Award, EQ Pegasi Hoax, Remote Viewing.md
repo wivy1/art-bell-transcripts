@@ -173,7 +173,13 @@ By the way, everybody, if you want to see the latest on the EQ Peg hoax, questio
 Good morning, Art.
 
 [00:09:17] Art Bell:  
-Good morning, and good morning to New York. Ah, yes, indeed. Thank you, Curtis.
+Good morning.
+
+[00:09:17] Richard C. Hoagland:  
+And good morning to New York.
+
+[00:09:19] Art Bell:  
+Ah, yes, indeed. Thank you, Curtis.
 
 [00:09:24] Richard C. Hoagland:  
 Where do you want to start?

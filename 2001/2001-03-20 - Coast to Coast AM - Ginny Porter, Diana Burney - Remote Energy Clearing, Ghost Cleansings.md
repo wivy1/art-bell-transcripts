@@ -221,7 +221,13 @@ Ah, good morning. How are you? Somebody eternally asking in the fast blast, "Do 
 Hi. I'd like to talk to Art Bell.
 
 [00:24:18] Art Bell:  
-Okay. That might be possible. You of course, you know, he would tell you to turn your radio down right away. Yeah, I know. I know. Uh huh. But then the radio would be going off.
+Okay. That might be possible. You of course, you know, he would tell you to turn your radio down right away.
+
+[00:24:23] Caller 4:  
+Yeah, I know. I know.
+
+[00:24:26] Art Bell:  
+Uh huh. But then the radio would be going off.
 
 [00:24:28] Caller 4:  
 Oh. Oh. It is you. Okay. I'm calling from Florida, and I agree with you totally about the power situation, and it really angers me. You know, we live out in the country, and we have about five acres, and right before Y2K. I called a solar company. Good for you. And had yeah, but unfortunately, to do my house would have cost me about $30,000. Yep. So it's incredibly expensive.

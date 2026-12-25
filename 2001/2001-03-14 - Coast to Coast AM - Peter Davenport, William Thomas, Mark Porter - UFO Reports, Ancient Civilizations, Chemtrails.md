@@ -64,7 +64,13 @@ Bless your heart, Peter.
 Thank you very much, Art.
 
 [00:30:17] Art Bell:  
-Thank you, my friend. Good night. All right, that's Peter Davenport at the National UFO Reporting Center in Seattle. So maybe we've got kind of a flap going on here, and these things seem to go in cycles. Maybe we're on the upside of a cycle at the moment. All right, to the lines. First-time caller line, you're on the air. Good morning.
+Thank you, my friend.
+
+[00:30:17] Peter Davenport:  
+Good night.
+
+[00:30:18] Art Bell:  
+All right, that's Peter Davenport at the National UFO Reporting Center in Seattle. So maybe we've got kind of a flap going on here, and these things seem to go in cycles. Maybe we're on the upside of a cycle at the moment. All right, to the lines. First-time caller line, you're on the air. Good morning.
 
 [00:30:38] Caller 1 (Ralph):  
 Hi, Art. How are you?

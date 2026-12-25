@@ -2996,7 +2996,10 @@ Yes.
 Yes.
 
 [02:42:37] Art Bell:  
-Extinguish your radio for me, please. Okay.
+Extinguish your radio for me, please.
+
+[02:42:40] Caller 66:  
+Okay.
 
 [02:42:41] Caller 66:  
 Hold on. Hold it.

@@ -1393,8 +1393,11 @@ All right, Harmony. Very quickly, somewhere in the world, you're on the air with
 [02:01:25] Caller 13 (Harmony):  
 Hi Travis. Hi Art.
 
-[02:01:27] Art Bell:  
-Can you hear me? You're too loud. Just back away a little bit and tell us where you're calling. Where are you calling from?
+[02:01:27] Caller 13 (Harmony):  
+Can you hear me?
+
+[02:01:28] Art Bell:  
+You're too loud. Just back away a little bit and tell us where you're calling. Where are you calling from?
 
 [02:01:35] Caller 13 (Harmony):  
 I'm ringing from New Zealand.

@@ -1156,8 +1156,11 @@ Hey, Mike.
 [02:26:22] Caller 9 (Mike):  
 Two quick ones. There's been a longstanding debate in philosophy, mostly about whether reality is objective or subjective. I'm wondering what the remote viewers' take on that would be from your experience.
 
-[02:26:33] Art Bell:  
-Okay. Number two. Hold on. Okay. Hold on. Number two, Russell.
+[02:26:33] Caller 9 (Mike):  
+Okay. Number two.
+
+[02:26:34] Art Bell:  
+Hold on. Okay. Hold on. Number two, Russell.
 
 [02:26:36] Russell Targ:  
 The remote viewers would say that you give all the meaning to your experience that there is. That is, reality has certain elemental aspects, but beyond, and that's what the remote viewer wants to describe. Beyond that, there's all the problems of your conditioned awareness, where you tend to name things and describe it from your past experience, your past suffering, your past teaching, so I could say that's why adults are better remote viewers than children. Children may be more psychic, but adults have the vocabulary and the discipline and skill to be able to say, "I'm looking at something that looks like a cylinder. There's a line halfway up, and it looks blue," rather than saying it's a glass of water.

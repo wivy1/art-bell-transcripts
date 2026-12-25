@@ -1731,10 +1731,10 @@ Yes, sir. Hope it's okay.
 Well, it's a semi.
 
 [02:51:34] Art Bell:  
-Okay, go ahead. Okay,
+Okay, go ahead.
 
 [02:51:37] Caller 15 (Ken):  
-Is this art?
+Okay, is this art?
 
 [02:51:37] Art Bell:  
 Yes.

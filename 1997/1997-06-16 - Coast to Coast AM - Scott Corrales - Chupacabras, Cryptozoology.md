@@ -1079,7 +1079,10 @@ Exactly. There is a new virus off the coast, the east coast now, of America. As 
 It serves as a catalyst then to bring these things.
 
 [01:38:00] Art Bell:  
-A catalyst. Ah, thank you. That's the word. East of the Rockies, you're on the air with Scott Corrales. Hi. Hello there. Going once. Going twice. Go on. West of the Rockies, you're on the air. Hi.
+A catalyst. Ah, thank you. That's the word. East of the Rockies, you're on the air with Scott Corrales. Hi. Hello there. Going once. Going twice. Go on. West of the Rockies, you're on the air.
+
+[01:38:14] Caller 7 (Chris):  
+Hi.
 
 [01:38:15] Caller 7 (Chris):  
 Hello.
@@ -1316,7 +1319,10 @@ Do they? All right, then here's a good question: Do the researchers come to simi
 They all agree on the reality of the phenomenon, and by and large, they do agree on its origin. I think most of Puerto Rican researchers believe that it's an extraterrestrial phenomenon, and some way related to the strong presence of allegedly alien beings on the island. As I said, you could just you could write an entire book.
 
 [01:55:01] Art Bell:  
-Well, you know, again, Scott, people used to you know scoff a lot at the sort of thing, but here we have a survey done this last weekend by CNN and USA Today that shows that eight out of ten Americans believe the U.S. government is hiding information about contact with aliens. That's eight out of ten. That's a higher percentage than support abortion, for example. As a matter of fact, eight out of ten is rarely taken as agreement. Well, I think we had it in the Gulf War, maybe. But Americans rarely agree to that percentage on anything. So I thought that was amazing. Wildcard line, you're on the air with Scott Corrales. Hi.
+Well, you know, again, Scott, people used to you know scoff a lot at the sort of thing, but here we have a survey done this last weekend by CNN and USA Today that shows that eight out of ten Americans believe the U.S. government is hiding information about contact with aliens. That's eight out of ten. That's a higher percentage than support abortion, for example. As a matter of fact, eight out of ten is rarely taken as agreement. Well, I think we had it in the Gulf War, maybe. But Americans rarely agree to that percentage on anything. So I thought that was amazing. Wildcard line, you're on the air with Scott Corrales.
+
+[01:55:42] Caller 11:  
+Hi.
 
 [01:55:43] Caller 11:  
 Hi. I'm so excited to get on. Hi, Scott. Hi. How are you doing? Hi. I'm researching and investigating the chupacabras. I moved to Puerto Rico in '95, and the chupacabras has been a part of my life. Not exactly personal, but you know, just being exposed to it. It's interesting that the indigenous people there had a myth of a bat-like creature that represented death, and it was called ibi. And also another thing geographically about the island is that it's just a great big catacomb. When I was there, I went to classes and I did some cave exploring. And there's just one place called Camuy, where there are 2,000 caves in the area, and only 200 have been explored. Right. And it's just a great big catacomb. Anything can be down there. And the fact that you mentioned that
@@ -1376,10 +1382,10 @@ I know these are all environmental difficulties that are plaguing us, but I just
 That's of course, as long as we continue discussing the subject of genetics, certainly. And an SCP from a lab, However, there's been no huge manhunt for the creature that I can tell. Of course, there were rumors that the creature had in fact been captured by the civil defense in the early weeks of the phenomenon, the Puerto Rican stage of the phenomenon. But nothing ever came of that; it just remained hearsay. Which, unfortunately, there's been too much of in the whole phenomenon. But that's what we're dealing with.
 
 [02:01:56] Art Bell:  
-Well, as I said, if one were captured, I think it very unlikely the military would go and get it and take it away, and they would dissect it, trying to find out if it was alien or what it was. If they weren't the ones that created it, and they're trying to see how it works. That's exactly right, and cut it into little pieces. I'm sure. First time caller line, you're on the air with Scott Corrales. Hi.
+Well, as I said, if one were captured, I think it very unlikely the military would go and get it and take it away, and they would dissect it, trying to find out if it was alien or what it was. If they weren't the ones that created it, and they're trying to see how it works. That's exactly right, and cut it into little pieces. I'm sure. First time caller line, you're on the air with Scott Corrales.
 
 [02:02:22] Caller 13:  
-Hi. How you doing?
+Hi. Hi. How you doing?
 
 [02:02:23] Art Bell:  
 Okay. Where are you?
@@ -1454,10 +1460,10 @@ That's horrible. They cut open a cat to give it wings.
 It's astounding. What will go on? But people will sometimes sink to chupacabras-like levels.
 
 [02:04:10] Art Bell:  
-Ah, yes. East of the Rockies, you're on the air with Scott Corrales. Hello.
+Ah, yes. East of the Rockies, you're on the air with Scott Corrales.
 
 [02:04:14] Caller 14 (Chuck):  
-Yes, this is Chuck from Nashville, Tennessee.
+Hello. Yes, this is Chuck from Nashville, Tennessee.
 
 [02:04:17] Art Bell:  
 Hi, Chuck.
@@ -1875,7 +1881,10 @@ Well, occasionally, about two three times a year, it turns me into a pretzel for
 Yeah, I'm having that problem now. I'm a long haul truck driver, Art, and you keep me going quite a bit. All right, must be making two some nights. You have a good morning and a good day,
 
 [02:39:08] Art Bell:  
-Huh? You take care. Yeah, I have a bad back. Now, I created my own bad back. I fell off a pole. I did what in the industry is called burning a pole. You know what burning a pole is? You have two choices when you burn a pole. You can either have you ever seen a phone pole up close? Have you ever seen? Well, they have little things sticking out of them. So when you fall off a pole, you have two choices. You can either grab the pole and slide down it, in essence, and they will be picking things out of your body for months to come, and you'll generally get poisoned, or you can push away from the pole and fall. I chose to push away from the pole and fall, and I came down on my butt and my elbow, and when I did, it compressed two of my vertebrae, L4 and L5, so that every now and then they reach out and touch the adjacent nerve, and when they do, I become like a pretzel for a few days, and that is my bad back. West of the Rockies, you're on the air. Hi.
+Huh? You take care. Yeah, I have a bad back. Now, I created my own bad back. I fell off a pole. I did what in the industry is called burning a pole. You know what burning a pole is? You have two choices when you burn a pole. You can either have you ever seen a phone pole up close? Have you ever seen? Well, they have little things sticking out of them. So when you fall off a pole, you have two choices. You can either grab the pole and slide down it, in essence, and they will be picking things out of your body for months to come, and you'll generally get poisoned, or you can push away from the pole and fall. I chose to push away from the pole and fall, and I came down on my butt and my elbow, and when I did, it compressed two of my vertebrae, L4 and L5, so that every now and then they reach out and touch the adjacent nerve, and when they do, I become like a pretzel for a few days, and that is my bad back. West of the Rockies, you're on the air.
+
+[02:40:23] Caller 22:  
+Hi.
 
 [02:40:24] Caller 22:  
 Yeah, is this still the free calling?

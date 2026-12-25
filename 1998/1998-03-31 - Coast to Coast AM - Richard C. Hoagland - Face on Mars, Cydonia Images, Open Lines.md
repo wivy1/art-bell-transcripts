@@ -77,7 +77,13 @@ I should say
 I love your show and lets me know what's going on in the world. Thank you.
 
 [00:25:26] Art Bell:  
-Wait a minute. Wait a minute. Yeah. What does your science teacher say about me?
+Wait a minute. Wait a minute.
+
+[00:25:28] Caller 2 (Jeff):  
+Yeah.
+
+[00:25:28] Art Bell:  
+What does your science teacher say about me?
 
 [00:25:31] Caller 2 (Jeff):  
 Oh, he just talks about like Mel's hole sometimes and stuff like that.

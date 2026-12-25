@@ -309,7 +309,10 @@ No, well, I've got that. It's hard to believe that there would be a legal form o
 Hello.
 
 [00:25:31] Art Bell:  
-Yes, turn your radio off, please. Right away.
+Yes, turn your radio off, please.
+
+[00:25:33] Caller 9:  
+Right away.
 
 [00:25:35] Caller 9:  
 Got it.
