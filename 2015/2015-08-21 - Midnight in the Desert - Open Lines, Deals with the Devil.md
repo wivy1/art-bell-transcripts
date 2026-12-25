@@ -283,7 +283,7 @@ Lake Charles, Louisiana.
 Yes, sir. How are you?
 
 [00:18:14] Art Bell:  
-I'm. I'm just fine.
+I'm just fine.
 
 [00:18:16] Caller 4 (Mike):  
 I've been on hold, so I haven't been able to be hearing the show. I've had my radio off, but
@@ -322,7 +322,7 @@ I did not hear anything. It's just silence.
 Oh man, that's not cool. That's not cool. You're supposed to be getting program audio when you're on hold.
 
 [00:18:55] Caller 4 (Mike):  
-Sure was. There, there's none at all.
+Sure was. There's none at all.
 
 [00:18:57] Art Bell:  
 Okay, that's. Thank you for informing me.
