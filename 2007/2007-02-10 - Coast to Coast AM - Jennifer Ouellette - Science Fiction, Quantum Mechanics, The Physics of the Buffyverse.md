@@ -461,7 +461,7 @@ Yeah, I see it as a total possibility, and it also raises—
 A good one or a bad one, sir?
 
 [00:38:45] Caller 8:  
-It's-it's like a previous caller said. It's a two-edged sword. Double-it's a double-edged blade. I mean, pretty much all technology is like that.
+It's like a previous caller said. It's a two-edged sword. Double-it's a double-edged blade. I mean, pretty much all technology is like that.
 
 [00:38:55] Art Bell:  
 Yes, it is.

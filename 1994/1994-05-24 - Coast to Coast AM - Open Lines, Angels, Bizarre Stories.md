@@ -1427,7 +1427,7 @@ Right
 And he says this city is is like smack dab in the middle like where you'd want it to be to look straight down on us
 
 [01:35:51] Art Bell:  
-All right well we'll we'll all know soon thank you very much for the call and we'll be back in flash.
+All right well we'll all know soon thank you very much for the call and we'll be back in flash.
 
 [01:35:59] Art Bell:  
 On the wild card line, you're on the air.

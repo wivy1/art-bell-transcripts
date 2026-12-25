@@ -179,7 +179,7 @@ Free?
 Free. If they'll just call the office, we we have people standing by even right now, and we'll be glad to give a free copy of the little book. Warning: Revelation is about to be fulfilled. Absolutely free, without any obligation whatsoever. Just as a way.
 
 [00:23:09] Art Bell:  
-No, I think you better be careful. I've I've got a copy of that book here. It's let me see. It's 140 pages.
+No, I think you better be careful. I've got a copy of that book here. It's let me see. It's 140 pages.
 
 [00:23:17] Larry Wilson:  
 Yeah.

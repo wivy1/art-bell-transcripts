@@ -1616,7 +1616,7 @@ No, I said that I saw the interview on sixty minutes.
 Oh, okay. And I beg your pardon. I'm sorry. I I but you did interview. I'm just wondering what sort of man is he? I mean,
 
 [01:46:38] Art Bell:  
-That's that's why I did the interview, sir.
+That's why I did the interview, sir.
 
 [01:46:40] Caller 2:  
 Yeah.

@@ -2215,7 +2215,7 @@ Ah, I just want to let you know the enthusiasm and anticipation your new book ha
 Well, what else could it have been, Tim?
 
 [03:08:59] Caller 26 (Tim):  
-Well, exactly. It was a real logical step. It wasn't really hard to figure out once you announced what you that you were doing. Another book. It has to be the quickening. It's your catchphrase. It's it's what we always talk about when we talk about Art Bell.
+Well, exactly. It was a real logical step. It wasn't really hard to figure out once you announced what you that you were doing. Another book. It has to be the quickening. It's your catchphrase. It's what we always talk about when we talk about Art Bell.
 
 [03:09:14] Art Bell:  
 Well, it's a lot more than a phrase, and sure, it could have been about nothing else. So I took a lot of time with it, Tim. I've been working on it a long time quietly. And that's just the way it is, and I'm very proud of it. So I can't wait till you see it.

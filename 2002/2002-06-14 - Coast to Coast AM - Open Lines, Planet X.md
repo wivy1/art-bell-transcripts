@@ -2597,7 +2597,7 @@ Well, it was interesting. They just said it would be the emergence of a new worl
 Yeah.
 
 [02:24:39] Caller 34 (Ray):  
-But it's hard to interpret what they said because I've I've got the book here somewhere that
+But it's hard to interpret what they said because I've got the book here somewhere that
 
 [02:24:44] Art Bell:  
 You've got to wonder if they weren't talking about the phoenix from the ashes.

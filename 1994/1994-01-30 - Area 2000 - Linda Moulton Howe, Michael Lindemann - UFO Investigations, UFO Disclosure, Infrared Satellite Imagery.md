@@ -1294,7 +1294,7 @@ It's hard to know why exactly, except that maybe his very deep, covert connectio
 But that's a that's a guess. I don't know. The man's mind is extremely twisted.
 
 [01:44:04] Art Bell:  
-Yeah, it is amazing. All right, we're we're woefully short on time. Let me try to get one more in here on the first-time caller line. You're on the air with Michael Lindemann. Good evening.
+Yeah, it is amazing. All right, we're woefully short on time. Let me try to get one more in here on the first-time caller line. You're on the air with Michael Lindemann. Good evening.
 
 [01:44:14] Caller 4 (Philip):  
 Hello, Art. This is Philip from Bonanza. I have a question.

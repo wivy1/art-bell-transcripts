@@ -1691,7 +1691,7 @@ In other words, listen to yourself.
 Listen to yourself, and the other thing is, is learn to become part of your community. Community is going to what's going to make the difference when when difficult times come.
 
 [02:36:21] Art Bell:  
-Gordon, I appreciate the world record interview. As always, you're you're great to interview. This has been a classic, Gordon. Thank you.
+Gordon, I appreciate the world record interview. As always, you're great to interview. This has been a classic, Gordon. Thank you.
 
 [02:36:33] Gordon-Michael Scallion:  
 You're welcome.

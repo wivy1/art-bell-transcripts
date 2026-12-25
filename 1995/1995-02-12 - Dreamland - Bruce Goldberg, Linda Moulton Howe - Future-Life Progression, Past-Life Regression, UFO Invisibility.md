@@ -304,7 +304,7 @@ Oh, that's a fascinating concept. Have you been able to document the death of an
 Oh, oh, sure. Oh, as a matter of fact, I had. I'll tell you a very interesting case. So this is one where I was working with this gentleman who is an attorney from the East Coast.
 
 [00:33:18] Art Bell:  
-Okay, hold on. That's that's a good hook. Let me take a break here. We'll be right back with Dr. Goldberg.
+Okay, hold on. That's a good hook. Let me take a break here. We'll be right back with Dr. Goldberg.
 
 [00:33:23] Bruce Goldberg:  
 I've been let me tell you what happened. This attorney wanted to know what his ideal future was, so he was was using my progression tapes that I always give a patient when I work with them, and he perceived himself having his ideal future where his wife was going to die in a car accident on the Capital Beltway in Washington in a snowy February night. And he said, Doctor, he says this is a great frequency, but my wife dies. And I said, Well, it's your choice, he says. Well, is this like murder? And I said, no. I mean, your wife, she chooses her death. If that's what you want, she will choose her death. You don't you don't let the brake line of a of a car. You just you just progress yourself into the future.
@@ -554,7 +554,7 @@ Well, with the amount of evidence, I calculate he is either A, guilty, or B, was
 Yeah, I agree with that too. But my point here is that he was definitely obsessed. He was obsessed with his football career. If you talk to any of his fellow athletes.
 
 [00:54:45] Art Bell:  
-All right, we're we're gonna have to hold it there. We're at the bottom of the hour. But basically, you gave me the answer I wanted. Thank you very much, Dr. Goldberg. Back in a flash. You're listening to
+All right, we're gonna have to hold it there. We're at the bottom of the hour. But basically, you gave me the answer I wanted. Thank you very much, Dr. Goldberg. Back in a flash. You're listening to
 
 [00:54:53] Ross Mitchell:  
 Dreamland.
