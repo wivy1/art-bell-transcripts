@@ -977,7 +977,7 @@ I'm going to go plug into a different room.
 Okay.
 
 [01:21:28] Nancy Lieder:  
-Can you give me about thirty seconds?
+Can you give me about 30 seconds?
 
 [01:21:30] Art Bell:  
 And call you back once again.
@@ -1085,7 +1085,7 @@ Wake up your sister.
 Yeah, I could try yet a different room, but this is a different line going through.
 
 [01:29:44] Art Bell:  
-No, this is it's really pretty bad, and I really, really, really want to get this material on. This is really important. Ten minutes I could give you if you think. I mean, I don't, and you know, I don't want to put you on the wrong side of your sister here. I tell you what we'll do. We could do it maybe at the bottom of the hour.
+No, this is it's really pretty bad, and I really, really, really want to get this material on. This is really important. 10 minutes I could give you if you think. I mean, I don't, and you know, I don't want to put you on the wrong side of your sister here. I tell you what we'll do. We could do it maybe at the bottom of the hour.
 
 [01:30:05] Nancy Lieder:  
 Yeah.
@@ -1301,7 +1301,7 @@ I recall, yes.
 Yes. Well, the same thing is true of the Hubble. My goodness, the taxpayer pays for it.
 
 [01:45:15] Art Bell:  
-In fact, actually, you know what, Nancy? I've got something on my website: STS-909 UFO on NASA Select TV. And the striking thing about this is, frankly, it looks like a piece of space junk to me. But here's this ongoing feed from NASA, and you can tell, you know, the camera on the shuttle focuses on this whatever in the hell it is tumbling in space, and you can tell that the guy doing the narration, who's talking about some spacewalk they're about to do or some function they're about to do, you can tell the guy is beginning to freak out. You know, his voice is beginning to change because he's seeing this on the screen. And then, about twenty seconds later, you suddenly the feed disappears and you go back to the typical shot of the control room. And when they finally go back to it again, no more shot of this tumbling whatever the hell it is, and they're all of a sudden back to work. And it was so obviously cut. I mean, it was obviously cut.
+In fact, actually, you know what, Nancy? I've got something on my website: STS-909 UFO on NASA Select TV. And the striking thing about this is, frankly, it looks like a piece of space junk to me. But here's this ongoing feed from NASA, and you can tell, you know, the camera on the shuttle focuses on this whatever in the hell it is tumbling in space, and you can tell that the guy doing the narration, who's talking about some spacewalk they're about to do or some function they're about to do, you can tell the guy is beginning to freak out. You know, his voice is beginning to change because he's seeing this on the screen. And then, about 20 seconds later, you suddenly the feed disappears and you go back to the typical shot of the control room. And when they finally go back to it again, no more shot of this tumbling whatever the hell it is, and they're all of a sudden back to work. And it was so obviously cut. I mean, it was obviously cut.
 
 [01:46:22] Nancy Lieder:  
 Yeah, here's the interesting thing. Here comes France taking an infrared shot on the 19th, and the blob is no longer where it was on the fifth. It's moved down to a new place. In declination, it moved, but not in right angle. Now on the fifth, where it is on the nineteenth is nothing there. On the nineteenth, where it was on the fifth is not there. These are both and. And the guy in France on the nineteenth got the original camera FITS file, which we've made available to the world. Interesting thing when that broke the news in February because they waited till they had all this information well in hand and we had many copies around the globe, right?

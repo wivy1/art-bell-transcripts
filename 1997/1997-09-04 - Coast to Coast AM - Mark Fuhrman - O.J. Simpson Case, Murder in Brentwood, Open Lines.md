@@ -245,7 +245,7 @@ That's who we are. Good morning, everybody. Great to be here. Mark Fuhrman is my
 Well, thanks, Mark.
 
 [00:27:20] Art Bell:  
-How did you last twenty years, Mark?
+How did you last 20 years, Mark?
 
 [00:27:23] Mark Fuhrman:  
 Carefully. You know, it's a good question, really.

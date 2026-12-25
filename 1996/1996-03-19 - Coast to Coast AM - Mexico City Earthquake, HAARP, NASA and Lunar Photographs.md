@@ -73,7 +73,7 @@ All right, well listen, thank you.
 Thank you, and somebody took my name. I was going to tell you to call him Cosmo. I think that's perfect.
 
 [00:25:44] Art Bell:  
-Cosmo. All right, thank you. It's so sixtyish though. but yeah, it it is certainly cosmic. Cosmic. Hey Art, with tensions rising steadily every day with China, where is this country's civil defense? You know the civil defense we used to have. It has been at least ten years since I've been a designated. I've seen any sort of designated fallout shelter. It's true, huh? If the country at this time is that ill-equipped to deal with this kind of national emergency, even if the country doesn't take a direct nuclear strike, dozens of nuclear warheads detonated surely could spread radiation over the jet stream. You know that's true. When was the last time anybody saw a designated shelter? Maybe they're just politically incorrect. West of the Rockies, you're on the air. Hi.
+Cosmo. All right, thank you. It's so sixtyish though. but yeah, it it is certainly cosmic. Cosmic. Hey Art, with tensions rising steadily every day with China, where is this country's civil defense? You know the civil defense we used to have. It has been at least 10 years since I've been a designated. I've seen any sort of designated fallout shelter. It's true, huh? If the country at this time is that ill-equipped to deal with this kind of national emergency, even if the country doesn't take a direct nuclear strike, dozens of nuclear warheads detonated surely could spread radiation over the jet stream. You know that's true. When was the last time anybody saw a designated shelter? Maybe they're just politically incorrect. West of the Rockies, you're on the air. Hi.
 
 [00:26:48] Caller 2:  
 How are you, sir?
@@ -1489,7 +1489,7 @@ Oh yeah, well they're very very streetwise by then. I found these two when they 
 Well, there you are. So see, it's going to be interesting, as you point out. This one has got to be pretty streetwise, and it's going to be interesting to see how the hierarchy stacks up. You know, watching cats is really something.
 
 [01:40:04] Caller 24:  
-Oh, I know. I've had them for over twenty years.
+Oh, I know. I've had them for over 20 years.
 
 [01:40:07] Art Bell:  
 Various ones.
@@ -2735,7 +2735,7 @@ Which is is not easy in the Willamette Valley with all the clouds we had. I was 
 Well, it's going to be brighter over the next few days, and brighter and brighter, and then it's headed north. And we're going to be getting calls, I'm sure, from people saying, "This is it! It's coming!"
 
 [02:39:15] Caller 42:  
-It is, but maybe nine million miles away. It's coming our way.
+It is, but maybe 9,000,000 miles away. It's coming our way.
 
 [02:39:19] Art Bell:  
 Did you hear the guy who called a little while ago and say, "I saw it change course"?

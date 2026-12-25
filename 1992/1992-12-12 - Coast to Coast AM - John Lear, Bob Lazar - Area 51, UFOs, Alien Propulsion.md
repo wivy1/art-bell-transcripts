@@ -1493,7 +1493,7 @@ Yes.
 What was the fuel of these craft, Bob? There had to be some sort of fuel, energy burned, expended, used, right?
 
 [02:14:56] Bob Lazar:  
-Yeah, the fuel was. Well, let me digress for a moment here. That there are three types of nuclear reactions. One's the fission reaction, which everyone's familiar with. It's essentially how atomic bombs work. It's the splitting of atoms and causing a chain reaction. It releases X amount of energy. Another, more efficient reaction is a fusion reaction, which releases a little more energy. Both of these, for instance, when put in bombs, whether the thermonuclear, the hydrogen bomb, or the fission bomb, an atomic bomb, they use about nine tenths of 1% of that fuel gets converted into the actual explosive energy. Now, if you really think about that, when you're dealing with a plutonium bomb, for instance, you're dealing with oh, somewhere on the order of about eight pounds of plutonium, which is about the size is a little bigger than a golf ball. Now, eight tenths of 1% of that makes that giant explosion that you see. All the other material is wasted. That's how efficient that explosion is. Now, an annihilation reaction, which is a conversion, the direct conversion of matter to energy, is a hundred percent efficient all the time. And you can see if that were put into a bomb. I made a tape explaining this, so I didn't have to.
+Yeah, the fuel was. Well, let me digress for a moment here. That there are three types of nuclear reactions. One's the fission reaction, which everyone's familiar with. It's essentially how atomic bombs work. It's the splitting of atoms and causing a chain reaction. It releases X amount of energy. Another, more efficient reaction is a fusion reaction, which releases a little more energy. Both of these, for instance, when put in bombs, whether the thermonuclear, the hydrogen bomb, or the fission bomb, an atomic bomb, they use about nine tenths of 1% of that fuel gets converted into the actual explosive energy. Now, if you really think about that, when you're dealing with a plutonium bomb, for instance, you're dealing with oh, somewhere on the order of about 8 pounds of plutonium, which is about the size is a little bigger than a golf ball. Now, eight tenths of 1% of that makes that giant explosion that you see. All the other material is wasted. That's how efficient that explosion is. Now, an annihilation reaction, which is a conversion, the direct conversion of matter to energy, is a hundred percent efficient all the time. And you can see if that were put into a bomb. I made a tape explaining this, so I didn't have to.
 
 [02:16:31] Art Bell:  
 So you didn't have to explain it all the time to people like me.
@@ -1996,7 +1996,7 @@ That was supposedly the what people call the Grays, the race from Zeta Reticuli.
 Okay. Let's just keep moving here. Good morning. You're on the air, Coast to Coast AM, with Art Bell, John Lear, and Bob Lazar.
 
 [02:55:19] Caller 17:  
-Yes, this question's for Bob Lazar. I was reading an article in the Los Angeles Times for November, and it was regarding a experiment going on approximately two miles inside Mount Andyrchi in southern Russia with Vladimir Gavrin regarding the neutrino. Are you familiar with that at all?
+Yes, this question's for Bob Lazar. I was reading an article in the Los Angeles Times for November, and it was regarding a experiment going on approximately 2 miles inside Mount Andyrchi in southern Russia with Vladimir Gavrin regarding the neutrino. Are you familiar with that at all?
 
 [02:55:44] Bob Lazar:  
 I'm familiar with a neutrino, but not the experiment they're conducting.
@@ -3343,7 +3343,7 @@ Do you have one last comment?
 [04:07:06] John Lear:  
 Yeah, one last comment.
 
-Okay. Even if you planted rye for the winter, be sure and fertilize every six weeks, about five pounds per thousand, and be sure and water early so that the lawn has a chance to dry in case there's a freeze at night.
+Okay. Even if you planted rye for the winter, be sure and fertilize every six weeks, about 5 pounds per thousand, and be sure and water early so that the lawn has a chance to dry in case there's a freeze at night.
 
 [04:07:18] Art Bell:  
 And please don't forget my suggestion about the disc lighted on your lawn. John, it's as always. It's been a great pleasure. Thank you for attracting, like magnetism or gravity or something. You brought Bob Lazar to us, and that was something else.

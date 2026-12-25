@@ -571,7 +571,7 @@ Actually, where is that documentation?
 Well, I mean, you know, the parting of the Red Sea, the you know, all the rest of it. I mean, walking on water.
 
 [00:59:32] John Hogue:  
-Well, well, it is as documented, to be fair, to the Christians, as the Buddhist myth that says that Buddha fell from his mother's womb and walked seven feet and then declared I'm the most enlightened person ever lived and every footprint flowers sprouted from.
+Well, well, it is as documented, to be fair, to the Christians, as the Buddhist myth that says that Buddha fell from his mother's womb and walked 7 feet and then declared I'm the most enlightened person ever lived and every footprint flowers sprouted from.
 
 [00:59:48] Art Bell:  
 Is that what Buddha supposedly did?
@@ -892,7 +892,7 @@ Well, it's interesting. Factually speaking, his son attempted to write prophecie
 But again, with respect to Nostradamus himself,
 
 [01:22:25] John Hogue:  
-Well, after studying him for thirty years, I simply know from my own understanding that it seems that many of these prophecies do come true. The problem is trying to kind of clean them of first Nostradamus's cultural filters and then the interpreter's cultural filters.
+Well, after studying him for 30 years, I simply know from my own understanding that it seems that many of these prophecies do come true. The problem is trying to kind of clean them of first Nostradamus's cultural filters and then the interpreter's cultural filters.
 
 [01:22:46] Art Bell:  
 Yes.

@@ -406,7 +406,7 @@ Yes.
 Wonderful. What an incredible operation. How long had you been doing this, Sheriff, before the press began to catch on to what you were doing?
 
 [00:23:07] Joe Arpaio:  
-Oh, I- By the way, I've been the sheriff for about a year and a half. I used to be with the Federal Drug Enforcement Administration for thirty years. I was a director in Mexico and South America and Turkey and all over the country. So I do have a little law enforcement experience.
+Oh, I- By the way, I've been the sheriff for about a year and a half. I used to be with the Federal Drug Enforcement Administration for 30 years. I was a director in Mexico and South America and Turkey and all over the country. So I do have a little law enforcement experience.
 
 [00:23:23] Art Bell:  
 Right?

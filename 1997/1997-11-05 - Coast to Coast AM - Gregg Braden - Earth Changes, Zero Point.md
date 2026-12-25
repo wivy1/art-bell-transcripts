@@ -450,7 +450,7 @@ Art, you are asking the perfect question because the magnetics appear to be fall
 Wow.
 
 [00:35:48] Gregg Braden:  
-In the last one hundred years.
+In the last 100 years.
 
 [00:35:50] Art Bell:  
 Now earlier you said that there comes a time when there is no magnetic field.

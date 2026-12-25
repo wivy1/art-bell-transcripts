@@ -1279,7 +1279,7 @@ But well, for example, they were investigating a medium, an Italian medium named
 Yes.
 
 [01:47:10] Michael Cremo:  
-Pierre Curie says he saw a table floating four feet in the air in the middle of the room in broad daylight with nothing touching it. Now, for a Nobel Prize-winning physicist to testify to that and write letters to his physicist friends about it and say it's absolutely true.
+Pierre Curie says he saw a table floating 4 feet in the air in the middle of the room in broad daylight with nothing touching it. Now, for a Nobel Prize-winning physicist to testify to that and write letters to his physicist friends about it and say it's absolutely true.
 
 [01:47:25] Art Bell:  
 Yeah, we don't hear about that in school, do we?

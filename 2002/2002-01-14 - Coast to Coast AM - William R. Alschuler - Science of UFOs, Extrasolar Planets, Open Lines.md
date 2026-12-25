@@ -708,7 +708,7 @@ I'm not sure I want to commit myself on that, but I think the number of planetoi
 Okay.
 
 [00:48:00] William R. Alschuler:  
-Well, and how many of those will actually hit us? I don't think anybody's really tried to make an estimate. It's more like, what is the rate of strike over the past history? And there's a fair amount of controversy about that. But the ones we're worried about, which are say five miles across or larger,
+Well, and how many of those will actually hit us? I don't think anybody's really tried to make an estimate. It's more like, what is the rate of strike over the past history? And there's a fair amount of controversy about that. But the ones we're worried about, which are say 5 miles across or larger,
 
 [00:48:19] Art Bell:  
 Yes,

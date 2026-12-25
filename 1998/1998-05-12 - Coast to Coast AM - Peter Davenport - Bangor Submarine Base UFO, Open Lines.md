@@ -524,7 +524,7 @@ Very bright guy. He's lived in his area virtually all of his adult life. He know
 Right.
 
 [00:55:14] Peter Davenport:  
-In addition to the eleven major reports that we've received so far, there have been other minor reports that tend to corroborate this incident. Again, in the first report we heard, the young lad reporting at twenty miles north of Seattle, he reports that it was blue. It is also blue over the submarine base. A matter of a few seconds later, we estimate. Later on, it turned green. It maneuvered. It went down. It went up. It streaked. It slowed, and it turned about 120 degrees to the left and shot up to Yakima.
+In addition to the eleven major reports that we've received so far, there have been other minor reports that tend to corroborate this incident. Again, in the first report we heard, the young lad reporting at 20 miles north of Seattle, he reports that it was blue. It is also blue over the submarine base. A matter of a few seconds later, we estimate. Later on, it turned green. It maneuvered. It went down. It went up. It streaked. It slowed, and it turned about 120 degrees to the left and shot up to Yakima.
 
 [00:55:48] Art Bell:  
 Well, no meteorite I can imagine could do any of that.
@@ -719,7 +719,7 @@ Yeah, I've got it set just in case you would have called. So.
 All right. First, then tell us a little bit of history about what we're going to hear. When did you get this? How did you get it? What happened?
 
 [01:09:21] Caller 6 (Sandy):  
-Well, it's been about ten years ago, and we lived in a house. My daughter was eleven or twelve at the time, and kind of so nervous.
+Well, it's been about 10 years ago, and we lived in a house. My daughter was eleven or twelve at the time, and kind of so nervous.
 
 [01:09:33] Art Bell:  
 Just relax.
@@ -2729,7 +2729,7 @@ First comes the warning. The comet will start coming. You said by the end of the
 So you think this is near the end now?
 
 [02:41:47] Caller 29 (Doctor Strange Groove):  
-This is it. All right. I've been living this for ten years. You get it? I've been living this for ten years. I'm a long-haired hippie rock musician.
+This is it. All right. I've been living this for 10 years. You get it? I've been living this for 10 years. I'm a long-haired hippie rock musician.
 
 [02:41:54] Art Bell:  
 But I mean, how can you absolutely know this is it?

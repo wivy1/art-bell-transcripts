@@ -38,7 +38,7 @@ Well, that's what we ought to talk about: whether there is a "there" there. Now,
 Well, about that, yeah. I got interested in the subject in the mid 1960s, and by the late '60s, I was subscribing to Flying Saucer Review, and then I joined NICAP and APRO, and became a quote field investigator end quote for APRO back in the late '60s and early '70s, and that's when I- where I published my first words on the subject was through APRO, actually. And
 
 [00:10:16] Art Bell:  
-Well, you know, if after thirty-five years, Doctor, there's not something to this, then what are you doing?
+Well, you know, if after 35 years, Doctor, there's not something to this, then what are you doing?
 
 [00:10:23] David M. Jacobs:  
 That's an excellent question. You know, I ask myself that question every day.
@@ -2000,7 +2000,7 @@ And I had I thought I was perhaps pregnant
 Right,
 
 [02:41:49] Caller 13 (Lynn):  
-And I my periods are all screwed up and lo and behold I had a ovarian it was a cyst attached to my fallopian tube it weighed two pounds and it was like a water balloon.
+And I my periods are all screwed up and lo and behold I had a ovarian it was a cyst attached to my fallopian tube it weighed 2 pounds and it was like a water balloon.
 
 [02:42:01] Art Bell:  
 My God!

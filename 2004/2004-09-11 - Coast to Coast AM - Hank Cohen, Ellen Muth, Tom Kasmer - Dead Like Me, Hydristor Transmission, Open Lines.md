@@ -1498,7 +1498,7 @@ And they start somebody releases the information about it, and suddenly they're 
 I know. I've been reading every word.
 
 [01:33:50] Caller 7 (Steve):  
-I don't understand where the thinkers have gone from SETI. How hard would it be if there's an intelligent civilization out there that they could put a transmitter somewhere else that might be moving at the speed that that thing's moving at, away from like they say it's moving something like ten thousand miles per hour in one direction and then suddenly shifting.
+I don't understand where the thinkers have gone from SETI. How hard would it be if there's an intelligent civilization out there that they could put a transmitter somewhere else that might be moving at the speed that that thing's moving at, away from like they say it's moving something like 10,000 miles per hour in one direction and then suddenly shifting.
 
 [01:34:17] Art Bell:  
 Yes.
@@ -2184,7 +2184,7 @@ I'm not really a regular listener. Only when customers get me out in the middle 
 They may well have. I don't know.
 
 [02:11:19] Caller 16:  
-But getting to Kerry, you can't pin him down to nothing. He won't talk about his last twenty years in the Senate. And his last twenty years that he has been in the Senate, he wants to take from everybody and give to the people that don't want to work.
+But getting to Kerry, you can't pin him down to nothing. He won't talk about his last 20 years in the Senate. And his last 20 years that he has been in the Senate, he wants to take from everybody and give to the people that don't want to work.
 
 [02:11:37] Art Bell:  
 You're, I take it, a Bush supporter.

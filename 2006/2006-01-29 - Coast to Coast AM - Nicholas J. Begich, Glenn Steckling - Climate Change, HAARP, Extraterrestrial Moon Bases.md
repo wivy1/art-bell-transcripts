@@ -1782,7 +1782,7 @@ It can be, yes, because it's easily twisted. I give you a brief example here. Th
 Oh yes.
 
 [02:28:20] Glenn Steckling:  
-Had talked very expressly and very specifically what happened. Two days later, 48 hours later, the same report came out in Western European press, and now they were no longer humanoid-looking. They were ten feet tall with three arms. By the time the same report got to this country, also the report had been fabricated around again, so it made the whole story look not believable.
+Had talked very expressly and very specifically what happened. Two days later, 48 hours later, the same report came out in Western European press, and now they were no longer humanoid-looking. They were 10 feet tall with three arms. By the time the same report got to this country, also the report had been fabricated around again, so it made the whole story look not believable.
 
 [02:28:42] Art Bell:  
 Well, there you have it. You've exactly answered my question. Isn't it easily handled? And you just showed us how easily handled it really is.

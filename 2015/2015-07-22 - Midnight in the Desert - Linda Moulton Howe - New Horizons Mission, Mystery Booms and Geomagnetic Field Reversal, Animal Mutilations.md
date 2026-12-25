@@ -174,7 +174,7 @@ Well, whatever they are, bright
 Whatever.
 
 [00:38:50] Linda Moulton Howe:  
-Bright spots, 55-mile-diameter crater, six miles of these bright spots. It's still a mystery, and this week the Dawn spacecraft started going down. It's a spiraling orbit, and it will continue now until about the first of August. And it is going to go down to 932 miles above the surface.
+Bright spots, 55-mile-diameter crater, 6 miles of these bright spots. It's still a mystery, and this week the Dawn spacecraft started going down. It's a spiraling orbit, and it will continue now until about the first of August. And it is going to go down to 932 miles above the surface.
 
 [00:39:15] Art Bell:  
 And we're going to get really good pictures.

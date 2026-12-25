@@ -769,7 +769,7 @@ Perhaps. You know, I recently tried to get a hold of Doctor L. A. Kuhn just to g
 Oh yes. Let's get to that. The gelification of metals. Somewhere in the same. I assume it's the same process that you described a little while ago that causes levitation. Also can cause the gelification of metals. First, define gelification of metals. What can you do?
 
 [01:09:16] John Hutchison:  
-On video, what happens is these metal samples, which can be three-inch diameter stainless steel bars, about eighteen inches long,
+On video, what happens is these metal samples, which can be three-inch diameter stainless steel bars, about 18 inches long,
 
 [01:09:24] Art Bell:  
 Solid steel,
@@ -1015,7 +1015,7 @@ Micro Casimir plates metal because basically the zero-point energy was discovere
 Yes
 
 [01:20:51] John Hutchison:  
-And mix it in with a very electrically active minerals which it did do with water and then boil out all the hydro components from this material and put in a little container, and see if I basically, if I could charge it with about twenty thousand volts of direct current, give it a memory.
+And mix it in with a very electrically active minerals which it did do with water and then boil out all the hydro components from this material and put in a little container, and see if I basically, if I could charge it with about 20,000 volts of direct current, give it a memory.
 
 [01:21:11] Art Bell:  
 You really start out big, don't you?
@@ -1120,7 +1120,7 @@ And they were once used basically for sonar.
 Sonar. So
 
 [01:24:16] John Hutchison:  
-This material, barium titanate, is actually classified by the Aircraft Safety Commission people as a self-reactive material. So if I go back and study self-reactive materials, I understand that Westinghouse, for instance, would make common tar and wax self-reactive through vaporization process and pass it through a high tension direct current, maybe forty thousand volts, and it's re-liquefied in a capacitor. so I have one of these old self-reactive capacitors.
+This material, barium titanate, is actually classified by the Aircraft Safety Commission people as a self-reactive material. So if I go back and study self-reactive materials, I understand that Westinghouse, for instance, would make common tar and wax self-reactive through vaporization process and pass it through a high tension direct current, maybe 40,000 volts, and it's re-liquefied in a capacitor. so I have one of these old self-reactive capacitors.
 
 [01:24:49] Art Bell:  
 So then they get what? They get something that produces a voltage.

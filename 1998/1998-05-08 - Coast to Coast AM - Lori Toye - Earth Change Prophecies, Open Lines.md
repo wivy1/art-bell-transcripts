@@ -131,7 +131,7 @@ Well, I listed my home with a realtor, and part of that, Art, I really had a lot
 Well, yeah, I mean, your children, your husband. When you said family meeting, listen, I've decided, or I need to, or I want to publish this map, and for that purpose, we're going to sell the house, you know, and raise money and produce this map. How were you greeted?
 
 [00:12:54] Lori Toye:  
-Well, it was really interesting because I listed the house and it sold in less than twenty four hours. So I guess that was sort of my response.
+Well, it was really interesting because I listed the house and it sold in less than 24 hours. So I guess that was sort of my response.
 
 [00:13:06] Art Bell:  
 Gee whiz, not too many people had a lot of time to think about it.
@@ -335,7 +335,7 @@ Well, it runs from Lake Okeechobee. Okeechobee, I hope I'm pronouncing that righ
 No, but it sure does make eerie sense later on, doesn't
 
 [00:31:57] Lori Toye:  
-It? It really does, and you know, every person are working with this information now for ten years about, and it's very interesting to draw the little correlations, and I also enjoy hearing other people's visions and the other prophecies that it seems to correlate with as well.
+It? It really does, and you know, every person are working with this information now for 10 years about, and it's very interesting to draw the little correlations, and I also enjoy hearing other people's visions and the other prophecies that it seems to correlate with as well.
 
 [00:32:17] Art Bell:  
 Was the manner of these changes shown to you? Obviously, we're talking about Earth movement of a gigantic magnitude. But did these changes occur all at once? Was it an ongoing process that took years? What do you know about timelines, if anything, or how it unfolds?
@@ -827,7 +827,7 @@ Oh, Friday. Okay. There's the. I didn't know if you were going to come by ship o
 I'm going to come by plane and leave by ship. All right.
 
 [01:20:13] Caller 2 (Art):  
-That'll be interesting. If I run into you, that'll be fine. I live four miles south at the homestead in the little house there. Anyway, I was just out here looking at the sky. The moon's out. I can see the water reflecting. You know, the moon reflecting in the water. I just had a question. A friend of mine said there's a vortex in this area, and I wondered if Lori had any comment on that. And we're the first town in Ketchikan. I mean, in Alaska, Ketchikan's the first town in Alaska.
+That'll be interesting. If I run into you, that'll be fine. I live 4 miles south at the homestead in the little house there. Anyway, I was just out here looking at the sky. The moon's out. I can see the water reflecting. You know, the moon reflecting in the water. I just had a question. A friend of mine said there's a vortex in this area, and I wondered if Lori had any comment on that. And we're the first town in Ketchikan. I mean, in Alaska, Ketchikan's the first town in Alaska.
 
 [01:20:40] Lori Toye:  
 So the question is, is there a vortex in Ketchikan?
@@ -1238,7 +1238,7 @@ Yes.
 No, I haven't heard anything about that.
 
 [01:46:49] Caller 6 (Alfred):  
-No, it was a documentary. It was, you know, they showed all the old explorers and everything else, and they showed what was going on there now, and they took an aerial view of this crater that was four miles wide of all this, you know, the ice that had melted away.
+No, it was a documentary. It was, you know, they showed all the old explorers and everything else, and they showed what was going on there now, and they took an aerial view of this crater that was 4 miles wide of all this, you know, the ice that had melted away.
 
 [01:47:03] Art Bell:  
 Volcanoes, sir, under the ice are not all that rare. As a matter of fact, there was one. I, it's either Nova Scotia or Newfoundland last year, which melted so much ice that several towns were inundated and flooded. Were you aware of that?

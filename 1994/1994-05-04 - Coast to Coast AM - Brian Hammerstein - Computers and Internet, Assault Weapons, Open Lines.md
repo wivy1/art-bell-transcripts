@@ -481,7 +481,7 @@ No, and you don't need to learn a computer language to make business from using 
 See, that that really is it. That's what I'm trying to do here. Is I'm trying to remove some of the fear that so many people who actually they have a prejudice. I guess you've run into them, Brian. They have a prejudice against computers, and it's born of an ignorance and and almost a fear, and so they're almost anti-computer, Brian. Do you know those kind of people?
 
 [00:38:17] Brian Hammerstein:  
-Well, my mother used to be one of those people, and I-I sent her a PowerBook, an Apple PowerBook, against her will, and I-I said I really love you to try this, so you can understand the kinds of things that I do. And she was extremely reluctant. Now, my father is complaining because he can't tear her away from it. She just loves it, and she's just doing word processing and spreadsheets and so on. She's organized all of her financial affairs on it. And this is a woman who taught elementary school for for twenty years.
+Well, my mother used to be one of those people, and I-I sent her a PowerBook, an Apple PowerBook, against her will, and I-I said I really love you to try this, so you can understand the kinds of things that I do. And she was extremely reluctant. Now, my father is complaining because he can't tear her away from it. She just loves it, and she's just doing word processing and spreadsheets and so on. She's organized all of her financial affairs on it. And this is a woman who taught elementary school for for 20 years.
 
 [00:38:51] Art Bell:  
 So a lot of times, it's really an irrational fear.
@@ -511,7 +511,7 @@ I'm about to go in the army, and I'm thinking about and there's not a lot of tim
 All right.
 
 [00:39:31] Brian Hammerstein:  
-Yes, I think that's just starting up. I think that there is at least one academic institution that is offering college credit over the phone, and the kind of computer that I'd recommend you get is one of those new subnotebooks that are under four pounds, and that would be very convenient for you being in the service. You could take it anywhere.
+Yes, I think that's just starting up. I think that there is at least one academic institution that is offering college credit over the phone, and the kind of computer that I'd recommend you get is one of those new subnotebooks that are under 4 pounds, and that would be very convenient for you being in the service. You could take it anywhere.
 
 [00:39:49] Art Bell:  
 I I don't know what those are. Sub note. I know what a laptop is, Brian. What's a sub notebook?
@@ -2349,7 +2349,7 @@ I mean, my Ruger twenty-two with a clip holds thirty.
 That's an extended clip.
 
 [02:04:49] Caller 30:  
-Well, yeah, it's well, it's a whole three inches long. But the whole point is, is what difference does it make if I want a banana clip with four billion rounds of ammunition attached to it? As long as I'm not doing anything illegal with it, it's none of the government's business what I do with it.
+Well, yeah, it's well, it's a whole 3 inches long. But the whole point is, is what difference does it make if I want a banana clip with four billion rounds of ammunition attached to it? As long as I'm not doing anything illegal with it, it's none of the government's business what I do with it.
 
 [02:05:08] Caller 29:  
 But if you don't have the gun to begin with, with that kind of firepower in your mind, if you get some crazy hair that you want to go do something,
@@ -2377,7 +2377,7 @@ All right, gentlemen, I've got to break in because we have a time restraint. You
 
 Well, good morning. Welcome back to the best talk radio in the night time. And if you're in Eugene, Oregon, surprise, surprise, we're still on the air. KPNW will be carrying us now until five o'clock in the morning, from eleven o'clock at night till five o'clock in the morning. Thank you, and love to hear from some people up in the Eugene, Oregon area listening to KPNW.
 
-And I'll tell you what-you know what else I want to hear from? For the next ten minutes, guys, give me ten minutes, will you please? I'm dying of curiosity when I get affiliates that I didn't even know were on the air. it kills me. I don't know how it happens, but I want to find out if KUGR in Green River, Wyoming, is actually on the air.
+And I'll tell you what-you know what else I want to hear from? For the next 10 minutes, guys, give me 10 minutes, will you please? I'm dying of curiosity when I get affiliates that I didn't even know were on the air. it kills me. I don't know how it happens, but I want to find out if KUGR in Green River, Wyoming, is actually on the air.
 
 So if you're listening to KUGR in Green River, Wyoming, would you call me please at one eight hundred? And everybody else, hold off for just a little while. Let the Green River people get through, if they're really there. Let's find out. The number is 1-800-618-8255. If you're listening to KUGR in Green River, Wyoming, I don't know why I want to say Oregon, but it's Wyoming. 1-800-618-8255. only if you're in Green River. Everybody, hold off for a little while.
 
@@ -2576,7 +2576,7 @@ Well, you got quite a following here. There's a bunch of us that listen to it ev
 How long have you been listening?
 
 [02:16:26] Caller 33:  
-Well, we just went on to the graveyard shift about ten days ago. So for the last ten days, we've been keeping up with it pretty well.
+Well, we just went on to the graveyard shift about 10 days ago. So for the last 10 days, we've been keeping up with it pretty well.
 
 [02:16:32] Art Bell:  
 Oh, that's remarkable. Well, I'm happy about that. Listen, as a police officer, since I've got you, what do you think about this impending assault ban, assault rifle ban?

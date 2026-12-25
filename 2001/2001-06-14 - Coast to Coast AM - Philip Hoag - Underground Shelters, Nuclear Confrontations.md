@@ -1172,7 +1172,7 @@ I can't.
 Well, yes, you can. What do we have that's in violation of treaty? Are we orbiting nuclear weapons?
 
 [01:23:34] Philip Hoag:  
-Well, I don't know that we're orbiting nuclear weapons. I know for a while, you know, I happen to know an installation where they put in a laser cannon that could take out anything for forty miles around, which is in violation of a treaty.
+Well, I don't know that we're orbiting nuclear weapons. I know for a while, you know, I happen to know an installation where they put in a laser cannon that could take out anything for 40 miles around, which is in violation of a treaty.
 
 [01:23:47] Art Bell:  
 In space?

@@ -1388,7 +1388,7 @@ No, no, no. I'm saying that everybody's thinking that this area off of Cuba sank
 Well, but there are some things we know about. I mean, the ice age, for example, we know that the change there, right, Linda?
 
 [02:22:14] Linda Moulton Howe:  
-Yes, and it was an average of a hundred feet down lower than it is now. But there were parts of the Earth that were four hundred feet exposed land compared to today.
+Yes, and it was an average of a hundred feet down lower than it is now. But there were parts of the Earth that were 400 feet exposed land compared to today.
 
 [02:22:25] Art Bell:  
 But that was the most we know of.

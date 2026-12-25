@@ -1379,7 +1379,7 @@ Howard? Howard from Los Angeles, KFI listener, and I discovered you when you cam
 Yes, sir. Thank you.
 
 [02:18:05] Caller 10 (Howard):  
-Well, I listened to the Sarah story, and this one tonight is incredible, and it's far more reaching than my simple story. But I had the hell experience of about five times in the past ten years.
+Well, I listened to the Sarah story, and this one tonight is incredible, and it's far more reaching than my simple story. But I had the hell experience of about five times in the past 10 years.
 
 [02:18:19] Art Bell:  
 Most people who five times.
@@ -1541,7 +1541,7 @@ Called an incomplete burn. Right. No, that'll be familiar.
 Yes.
 
 [02:26:06] Caller 12 (Eric):  
-One thing I want to say, I have to back up. I've studied these things for thirty years. NDEs. I've got degrees in psychology. You name it. I am a real. You know, I'm off on a limb because I'm intensely interested in these things, and my professional or student colleagues never were. One thing struck me. I have to say, when when the Reverend Storm mentioned that he—and I took notes verbatim—quote, felt I'd gone down the sewer pipe of the universe. I was broken and torn. I and thought about his life.
+One thing I want to say, I have to back up. I've studied these things for 30 years. NDEs. I've got degrees in psychology. You name it. I am a real. You know, I'm off on a limb because I'm intensely interested in these things, and my professional or student colleagues never were. One thing struck me. I have to say, when when the Reverend Storm mentioned that he—and I took notes verbatim—quote, felt I'd gone down the sewer pipe of the universe. I was broken and torn. I and thought about his life.
 
 [02:26:35] Art Bell:  
 Yes,

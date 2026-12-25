@@ -566,7 +566,7 @@ One of the reasons I suspect it was a setup is because when I first heard about 
 Yes.
 
 [01:12:23] Richard C. Hoagland:  
-I looked at the latitudes. I tend to do that these days. I know. And I said, "Oh my gosh," because it looked as if the deaths occurred at 33 degrees. Well, some colleagues have provided me now with site survey maps from the city of San Diego, of Rancho Santa Fe, and Art, that house that they rented, it's precisely at thirty three degrees north latitude.
+I looked at the latitudes. I tend to do that these days. I know. And I said, "Oh my gosh," because it looked as if the deaths occurred at 33 degrees. Well, some colleagues have provided me now with site survey maps from the city of San Diego, of Rancho Santa Fe, and Art, that house that they rented, it's precisely at 33 degrees north latitude.
 
 [01:12:55] Art Bell:  
 Which means what?
@@ -1106,7 +1106,7 @@ Yes, unequivocally. Look, I've been talking about a changing physics. We have pr
 Right?
 
 [01:49:58] Richard C. Hoagland:  
-Why in the last twenty four years have we had to add twenty leap seconds to the atomic clock to keep it in synchronization with the rotation of the Earth?
+Why in the last 24 years have we had to add twenty leap seconds to the atomic clock to keep it in synchronization with the rotation of the Earth?
 
 [01:50:12] Art Bell:  
 And the answer is
@@ -1724,7 +1724,7 @@ Yes. So dinner comes and dinner is served, and eventually my grandmother, you kn
 Well, I'll have some more.
 
 [02:39:08] Richard C. Hoagland:  
-We have known Mr. Koppel for some years, and his interest in our work has been more than casual behind the scenes. He's been looking at this. He told me once that he could not believe that there could be the kind of conspiracy that I am talking about, because since he's been in Washington for twenty five years, if anything like this had been going on, he would know about it. You know, this is an extremely interesting position because it implies that just because you're Ted Koppel, you know everything that's going on. It's a very dangerous position. In fact, that's how media are manipulated by giving them the illusion, you know, that if it's something important, they will be notified. They will. They will. It'll be leaked to them.
+We have known Mr. Koppel for some years, and his interest in our work has been more than casual behind the scenes. He's been looking at this. He told me once that he could not believe that there could be the kind of conspiracy that I am talking about, because since he's been in Washington for 25 years, if anything like this had been going on, he would know about it. You know, this is an extremely interesting position because it implies that just because you're Ted Koppel, you know everything that's going on. It's a very dangerous position. In fact, that's how media are manipulated by giving them the illusion, you know, that if it's something important, they will be notified. They will. They will. It'll be leaked to them.
 
 [02:39:58] Art Bell:  
 Yes.

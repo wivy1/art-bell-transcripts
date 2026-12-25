@@ -179,7 +179,7 @@ The eyes were. I can't remember what they. In the documentation, we're referring
 And any indication of size?
 
 [00:15:33] Clifford Stone (recording):  
-Between three and a half to four feet tall.
+Between 3.5 to 4 feet tall.
 
 [00:15:37] Linda Moulton Howe (recording):  
 How many of these sort of popped out of the flashes of light?

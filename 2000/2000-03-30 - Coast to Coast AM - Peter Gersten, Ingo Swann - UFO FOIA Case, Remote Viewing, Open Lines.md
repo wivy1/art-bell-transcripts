@@ -1595,7 +1595,7 @@ No, no, no. Well, I mean, you could say that, but Puthoff and Targ didn't know w
 Randomly, oh my, really?
 
 [02:03:05] Ingo Swann:  
-And then gave them to Puthoff and Targ, and then they had to go two miles in order to open one. So I mean, the telepathy thing explanation doesn't get very far, and
+And then gave them to Puthoff and Targ, and then they had to go 2 miles in order to open one. So I mean, the telepathy thing explanation doesn't get very far, and
 
 [02:03:17] Art Bell:  
 That would be Hal Puthoff and Russell Targ, right?

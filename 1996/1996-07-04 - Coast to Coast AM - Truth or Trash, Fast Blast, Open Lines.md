@@ -52,7 +52,7 @@ I flew. Yes, I did.
 Wow. All right.
 
 [00:17:48] Caller 1 (Marv):  
-And it was a bad weather day, but we finally got the cloud ceiling to rise high enough for takeoff. So as we were climbing out through the weather, the hinge pin in the right jump door came out, and the door swung out about ninety degrees.
+And it was a bad weather day, but we finally got the cloud ceiling to rise high enough for takeoff. So as we were climbing out through the weather, the hinge pin in the right jump door came out, and the door swung out about 90 degrees.
 
 [00:18:01] Art Bell:  
 Excuse me. What is a jump door?
@@ -110,7 +110,7 @@ Now, since the C-123 only has two engines, it became very quiet, and we started 
 Yes.
 
 [00:19:45] Caller 1 (Marv):  
-Our main gear touched down on an asphalt runway overrun, about forty feet short of the runway, and we bounced up and forward just enough to land on the concrete runway, and we came rolling to a stop. We then had to be towed into the parking ramp with a tug.
+Our main gear touched down on an asphalt runway overrun, about 40 feet short of the runway, and we bounced up and forward just enough to land on the concrete runway, and we came rolling to a stop. We then had to be towed into the parking ramp with a tug.
 
 [00:19:59] Art Bell:  
 So you actually glided in, really?
@@ -2072,7 +2072,7 @@ I was going down the highway and I seen this car pulled over, and so I pulled ov
 A real gentleman.
 
 [01:34:43] Caller 61 (Ron):  
-And she wanted to give me some money, and I told her no, it's okay, you know, and didn't refuse to take the money. And so she says, "Well, why don't you give me your address, and I'll send you a Christmas card." So I said, "Okay." So I gave her my address and everything. About two weeks later, this great big old truck pulls up. These guys come out and they bring out this great big old twenty-five inch color TV.
+And she wanted to give me some money, and I told her no, it's okay, you know, and didn't refuse to take the money. And so she says, "Well, why don't you give me your address, and I'll send you a Christmas card." So I said, "Okay." So I gave her my address and everything. About two weeks later, this great big old truck pulls up. These guys come out and they bring out this great big old 25 inch color TV.
 
 [01:35:07] Art Bell:  
 You're kidding!
@@ -3529,7 +3529,7 @@ That's right. Times sixteen.
 Times six point two.
 
 [02:28:30] Caller 95 (Seth):  
-Well, four hundred per ounce times sixteen ounces in a pound. I found six point two pounds.
+Well, four hundred per ounce times 16 ounces in a pound. I found six point two pounds.
 
 [02:28:36] Art Bell:  
 Good heavens to Betsy! What a story! All right, we'll put that one to the panel. Now that's cool. That is really cool. I've got to know one thing, Seth.
@@ -3679,7 +3679,7 @@ This is a true, true story. I'm a disabled and artist, and have an ugly accent. 
 Why are they boycotting you? I don't understand.
 
 [02:33:18] Caller 100 (Nancy):  
-I don't know. God knows. Because whatever I did, I got up middle of the nowhere, unknown person, and started organizing and did a really good job. My directories are better than anyone else. They've been in the business for twenty years, and now discrimination stretching over my head. And after my directory published, they started boycotting and going on online and discriminating and slandering, and they called me unstable. And what do you think about it? And
+I don't know. God knows. Because whatever I did, I got up middle of the nowhere, unknown person, and started organizing and did a really good job. My directories are better than anyone else. They've been in the business for 20 years, and now discrimination stretching over my head. And after my directory published, they started boycotting and going on online and discriminating and slandering, and they called me unstable. And what do you think about it? And
 
 [02:34:00] Art Bell:  
 well, I think it's not a story that I would submit to the panel. It's not a truth or trash kind of story, Nancy. I'm sorry that you're being discriminated against, but it's not in the spirit of what we're doing here, Nancy. Sorry, truth or trash line. You're on the air. Good morning.

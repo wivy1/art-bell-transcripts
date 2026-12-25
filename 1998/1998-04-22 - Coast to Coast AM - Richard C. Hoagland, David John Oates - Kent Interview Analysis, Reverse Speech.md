@@ -173,7 +173,7 @@ To continue the protection and you know just being visible. My whole thesis is t
 Right.
 
 [00:14:39] Richard C. Hoagland:  
-So in the last twenty four hours, I've been waiting for a call that he was here. Tonight, he called, and in the interim, some several of the developments took place. How close are we getting to the bottom of the hour?
+So in the last 24 hours, I've been waiting for a call that he was here. Tonight, he called, and in the interim, some several of the developments took place. How close are we getting to the bottom of the hour?
 
 [00:14:54] Art Bell:  
 We've got about six minutes now. Well, five minutes or so.

@@ -826,7 +826,7 @@ Well, we went to scientists for the Serpent Grail, a few in America. I can't rem
 All in the book, as it were. Okay, so you've been travelling 24 hours. You just landed from Great Britain, or what?
 
 [01:31:55] Philip Gardiner:  
-No, I landed - I landed a day ago, but I really haven't caught up yet. Do you know what I mean? I'm completely jet-lagged. It took twenty-four hours.
+No, I landed - I landed a day ago, but I really haven't caught up yet. Do you know what I mean? I'm completely jet-lagged. It took 24 hours.
 
 [01:32:05] Art Bell:  
 Trust me, as somebody who's made three fast flights across the Pacific Ocean, I know exactly what you mean.

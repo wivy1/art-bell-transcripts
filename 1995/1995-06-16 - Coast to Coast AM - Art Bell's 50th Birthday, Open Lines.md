@@ -45,7 +45,7 @@ Chechnya, the government of Russia has told the Chechen rebels, get this now, it
 Late news from Reuters: Russian troops reportedly have stormed the hospital where Chechen rebels are holding some 1,000 hostages. What they say now? About 200 hostages, many ill or suffering from shock, were reportedly freed from the hospital after troops moved in, and both sides were said to have agreed to a brief cease fire Saturday to let women and children leave. Sure wish we'd done that at Waco, huh? Anyway, the rebels had said they were prepared to kill hostages and blow up the building if demands, including the withdrawal of Russian troops from breakaway Chechnya, weren't met. So, there you've got it. There is reportedly smoke pouring from the building. So that story, ladies and gentlemen, shall continue.
 
 [00:22:36] Art Bell:  
-Countdown's underway. I figure either this, I die in the next twenty five minutes, or they got to give me another fifty years. That's the way it works, right? Just kidding.
+Countdown's underway. I figure either this, I die in the next 25 minutes, or they got to give me another fifty years. That's the way it works, right? Just kidding.
 
 Oklahoma City, ABC, ABC had an explosion. The only story they had on Oklahoma City last night was an audio recording of the explosion, or what it sounded like, directly across the street. And it sounded exactly like you would think it would-a big explosion, big, one, sustained. At least that's the way it sounded to me. So for whatever it's worth, they ran that and no other story. 
 

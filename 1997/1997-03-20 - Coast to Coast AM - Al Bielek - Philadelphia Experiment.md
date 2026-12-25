@@ -664,7 +664,7 @@ Very large electric drive motor, a 750 horsepower. Gearboxes, a 8 megawatt diese
 Four Tesla coils.
 
 [00:47:06] Al Bielek:  
-Yes, actually of a very unusual design. It was a primary only, and it was tapered. It was about 18 inches across at the top. Single turn, copper tubing about an inch and three quarters in diameter, hollow and liquid cooled. At the base, it stood just slightly over six foot high, and at the base, it's fanned out. It was a linear taper, but it fanned out to a little over three feet, about actually about four feet. And the power feeds are at the top and the bottom.
+Yes, actually of a very unusual design. It was a primary only, and it was tapered. It was about 18 inches across at the top. Single turn, copper tubing about an inch and three quarters in diameter, hollow and liquid cooled. At the base, it stood just slightly over 6 foot high, and at the base, it's fanned out. It was a linear taper, but it fanned out to a little over 3 feet, about actually about 4 feet. And the power feeds are at the top and the bottom.
 
 [00:47:37] Art Bell:  
 So that really was conical shaped.
@@ -1665,7 +1665,7 @@ It didn't. You see, you have to look at not the time span we were Jumping throug
 As a matter of fact, the generator was only running for what, Al? Four hours?
 
 [01:53:26] Al Bielek:  
-Approximately four hours in terms of Philadelphia time. But from von Neumann's standpoint, it was running for forty years.
+Approximately four hours in terms of Philadelphia time. But from von Neumann's standpoint, it was running for 40 years.
 
 [01:53:32] Art Bell:  
 From his standpoint, yes.

@@ -580,7 +580,7 @@ Okay.
 See you later.
 
 [00:43:05] Art Bell:  
-You take care. That's right. About ooh thirteen. Anyway, thirteen years ago, I would say. Kind of a long time, huh?
+You take care. That's right. About ooh thirteen. Anyway, 13 years ago, I would say. Kind of a long time, huh?
 
 [00:43:16] Art Bell:  
 East of the Rockies, you're on the air. Hi. Hello.

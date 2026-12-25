@@ -1874,7 +1874,7 @@ That's for sure. I almost met you in Las Vegas once.
 You almost met me.
 
 [03:17:33] Caller 17:  
-You were sitting eight feet from me, but I was having such a good night. I went on a real run, and I ran out of it with my money. That half an hour later, I was like, "Oh, I was going to talk to him."
+You were sitting 8 feet from me, but I was having such a good night. I went on a real run, and I ran out of it with my money. That half an hour later, I was like, "Oh, I was going to talk to him."
 
 [03:17:49] Art Bell:  
 So you were on a bender in Vegas, and I see.

@@ -239,7 +239,7 @@ Well, I mean, what happened to Billy Meier? How was he contacted by people from 
 Yes, that occurred later, for ten years after his Middle East ventures, he didn't have any contacts until 1975. Then his contact began, and about 1977, we began to hear about it from the people who had investigated the case the most.
 
 [00:23:46] Art Bell:  
-All right, but the Talmud of Jmmanuel came from the Middle East about ten years prior to those, very now very famous.
+All right, but the Talmud of Jmmanuel came from the Middle East about 10 years prior to those, very now very famous.
 
 [00:23:53] James W. Deardorff:  
 Well, it was discovered in 1963. Yeah.

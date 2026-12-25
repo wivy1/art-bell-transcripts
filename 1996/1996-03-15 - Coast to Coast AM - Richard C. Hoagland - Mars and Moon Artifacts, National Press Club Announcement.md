@@ -253,7 +253,7 @@ Yes, sir.
 All right. It really does sound as though you've got the goods this time, and not that you didn't, but there was always some room for you know a little controversy or a little picking apart of this or that, or gee whiz. What about these new photographs? Is this going to cinch it?
 
 [00:22:40] Richard C. Hoagland:  
-Well, I think so because not only do we have the photographs, but for the first time, we have something that everybody has been saying they wanted all along, which is folks inside standing up with us who basically say this is what's been going on for thirty years.
+Well, I think so because not only do we have the photographs, but for the first time, we have something that everybody has been saying they wanted all along, which is folks inside standing up with us who basically say this is what's been going on for 30 years.
 
 [00:22:54] Art Bell:  
 What kind of people are going to be there?
@@ -609,7 +609,7 @@ You get a round black sheath. You get a bright copper thing in the center. That'
 Correct. That's right. Yes.
 
 [00:52:16] Richard C. Hoagland:  
-The only place where it can see space, it can see the ion cloud, and the whole 13 miles is the end of the tether. That's the other spark, brilliantly glowing, as bright as the five-foot satellite at the top thirteen miles above it. I rest my case.
+The only place where it can see space, it can see the ion cloud, and the whole 13 miles is the end of the tether. That's the other spark, brilliantly glowing, as bright as the five-foot satellite at the top 13 miles above it. I rest my case.
 
 [00:52:34] Art Bell:  
 Oh.
@@ -987,7 +987,7 @@ The press is like this. This is called pack journalism.
 I know. I know how it works.
 
 [01:14:19] Richard C. Hoagland:  
-This is insanity. This is why we've been living under this dark ceiling for thirty years. Nobody has the courage to investigate themselves. They're all looking to see if somebody else is going to do it first.
+This is insanity. This is why we've been living under this dark ceiling for 30 years. Nobody has the courage to investigate themselves. They're all looking to see if somebody else is going to do it first.
 
 [01:14:32] Art Bell:  
 Well, what kind of coverage are you looking for at this point, with no, without the additional pressure? And I'm sure my audience will help you. Let me,
@@ -1158,7 +1158,7 @@ Now the reason that we have this photo is because it was squirreled away 30 year
 He will stand up and say that that he had these photographs.
 
 [01:28:24] Richard C. Hoagland:  
-Absolutely, he took them to a private university because his conscience so pained him that he was given an order by his superiors to destroy what the American taxpayers paid for, so he took them and put them in a private file, and he gave them to this investigation after he saw a presentation in a major city. He works for a major aerospace company, and he saw our Clementine data, and he invited us to his home, and we saw you know what he had been accumulating for thirty years, and that's when he told us, well, in addition to all this, guys, I've got some photographs I gave to my alma mater, and we gave him an airplane ticket to go and get them, and he brought them back, and they turned out to be surface photographs taken of Apollo 14, the Alan Shepard flight, and that of course throws light on what happened to 13, because remember, fourteen was retargeted to go to the same landing site as Apollo thirteen.
+Absolutely, he took them to a private university because his conscience so pained him that he was given an order by his superiors to destroy what the American taxpayers paid for, so he took them and put them in a private file, and he gave them to this investigation after he saw a presentation in a major city. He works for a major aerospace company, and he saw our Clementine data, and he invited us to his home, and we saw you know what he had been accumulating for 30 years, and that's when he told us, well, in addition to all this, guys, I've got some photographs I gave to my alma mater, and we gave him an airplane ticket to go and get them, and he brought them back, and they turned out to be surface photographs taken of Apollo 14, the Alan Shepard flight, and that of course throws light on what happened to 13, because remember, fourteen was retargeted to go to the same landing site as Apollo thirteen.
 
 [01:29:19] Art Bell:  
 Supposed to go to yes, and by while now you talk about forgetting things. Let's come back for a second to Apollo thirteen. Yep. You said all the evidence is not in, but what is it you think really happened?

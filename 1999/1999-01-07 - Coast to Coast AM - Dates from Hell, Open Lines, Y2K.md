@@ -1549,7 +1549,7 @@ Yes. A gentleman I had known for oh, ten, fifteen years asked me out on a date, 
 No, I haven't. But is it a Freddy Krueger kind of thing?
 
 [01:13:00] Caller 18:  
-You should rent it sometime. It's. I thought it was horrible, and he laughed through the whole thing. But the twist is, we've been married almost twenty years.
+You should rent it sometime. It's. I thought it was horrible, and he laughed through the whole thing. But the twist is, we've been married almost 20 years.
 
 [01:13:09] Art Bell:  
 Oh, so really?
@@ -3922,7 +3922,7 @@ Sure, I'd love to.
 All right, good, good, good. I've got to hear the rest of this. Rarely do I get to talk to a centerfold for the second most popular men's magazine. This has really been some night. I'm Art Bell, and this is Coast to Coast AM. As the old saying goes, "Don't touch that dial."
 
 [03:01:00] Art Bell:  
-Good morning, everybody from the high desert where it's about forty five degrees out there right now. Actually, rather moderate. That's plus Fahrenheit forty five degrees. All right. I want you to listen to me very, very carefully now. All right. I'm about to tell you of two things that you should have for whatever may come this way. One of them is storable food, and I it's been I've been waiting and waiting and waiting and waiting to be able to tell you about this. No, you know what? I've got a young lady on the line who's on a cellular, and she's a centerfold, and you don't keep centerfolds waiting. So I will tell you about all of this after we go back to her, because I'm really curious. So get out your pen and pencil and give you time to get that all together. Are you still there?
+Good morning, everybody from the high desert where it's about 45 degrees out there right now. Actually, rather moderate. That's plus Fahrenheit 45 degrees. All right. I want you to listen to me very, very carefully now. All right. I'm about to tell you of two things that you should have for whatever may come this way. One of them is storable food, and I it's been I've been waiting and waiting and waiting and waiting to be able to tell you about this. No, you know what? I've got a young lady on the line who's on a cellular, and she's a centerfold, and you don't keep centerfolds waiting. So I will tell you about all of this after we go back to her, because I'm really curious. So get out your pen and pencil and give you time to get that all together. Are you still there?
 
 [03:01:59] Caller 41 (Kaya):  
 Yes, I'm here.

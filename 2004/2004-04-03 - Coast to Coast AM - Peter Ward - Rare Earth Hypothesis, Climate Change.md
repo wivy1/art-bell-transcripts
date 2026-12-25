@@ -1833,7 +1833,7 @@ Yes. This is Tim. I'm in Pendleton, Oregon. You probably, Art probably remembers
 Yes, sir.
 
 [02:45:00] Caller 16 (Tim):  
-Okay, I seen ships the same day, three of them. There were six of us here that seen them, and I'm quite amazed after seventy years of living that there are still a lot of people, supposedly educated people, who have never seen them and can't believe in them. When I've been aboard seven times myself, and I have five implants.
+Okay, I seen ships the same day, three of them. There were six of us here that seen them, and I'm quite amazed after 70 years of living that there are still a lot of people, supposedly educated people, who have never seen them and can't believe in them. When I've been aboard seven times myself, and I have five implants.
 
 [02:45:21] Art Bell:  
 All right. Well, that's a pretty heavy record there, Peter. Just generally respond to that. I mean, there are, of course, thousands of sightings. Some of them quite spectacular. It's got to at least cause one a little pause and say, well, yeah, hey, what if we are being? Maybe we are being visited.

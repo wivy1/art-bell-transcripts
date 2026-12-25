@@ -2081,7 +2081,16 @@ Oh, okay. Thank you.
 A group of people who talk in Latin. Cool. Thank you very much, caller. Well, didn't have long to wish for that one, did we? All right. Here we go. Wildcard line. You're on the air with GIS members.
 
 [02:37:49] Caller 7 (Jeff):  
-Hi. Hi. Hi. Hi, Art. Congrats on the 100 million.
+Hi.
+
+[02:37:50] Art Bell:  
+Hi.
+
+[02:37:50] Barbara McBeath:  
+Hi.
+
+[02:37:50] Caller 7 (Jeff):  
+Hi, Art. Congrats on the 100 million.
 
 [02:37:53] Art Bell:  
 Oh yeah, that's something, isn't it?

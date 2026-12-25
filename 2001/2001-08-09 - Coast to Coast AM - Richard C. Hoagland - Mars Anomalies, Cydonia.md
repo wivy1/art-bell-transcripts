@@ -3371,7 +3371,7 @@ Okay.
 I'm awaiting.
 
 [02:33:06] Richard C. Hoagland:  
-Okay. The point is that with water, known supply, able to be seen on the images, where you can land there on the map and know you can drill down three feet and get to it. You have licked the problem of the man Mars problem, and you have made it incredibly cheap. Zubrin has got a neat idea. By the way, you ever talked to him? Ever had him on the show?
+Okay. The point is that with water, known supply, able to be seen on the images, where you can land there on the map and know you can drill down 3 feet and get to it. You have licked the problem of the man Mars problem, and you have made it incredibly cheap. Zubrin has got a neat idea. By the way, you ever talked to him? Ever had him on the show?
 
 [02:33:30] Art Bell:  
 No.

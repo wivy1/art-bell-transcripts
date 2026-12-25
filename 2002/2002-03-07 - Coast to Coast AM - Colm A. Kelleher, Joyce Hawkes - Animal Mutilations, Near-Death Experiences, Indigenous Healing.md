@@ -158,7 +158,7 @@ Yes.
 Yeah, the ranch is an area where paranormal type things were occurring on a pretty regular basis. Bob Bigelow bought the ranch and then put investigators on the ranch, and that's what you're hearing about. These investigators were doing their work and ran into what you just heard about, and I never had heard about the dog part. Wow.
 
 [00:13:13] Colm A. Kelleher:  
-Yeah, and you know, that incident actually really made us pay attention. That every other investigation we ever went on in that particular area, we always had dogs with us because we knew that they were capable of sensing beyond the usual human perceptions. So, anyway, the ranchers came upon this animal. There was not a single drop of blood either on the animal or on the grass. Remember, pretty well, 60% of the body weight of the animal was gone in forty-five minutes in broad daylight, on a bright sunny day, you know, in the morning. And
+Yeah, and you know, that incident actually really made us pay attention. That every other investigation we ever went on in that particular area, we always had dogs with us because we knew that they were capable of sensing beyond the usual human perceptions. So, anyway, the ranchers came upon this animal. There was not a single drop of blood either on the animal or on the grass. Remember, pretty well, 60% of the body weight of the animal was gone in 45 minutes in broad daylight, on a bright sunny day, you know, in the morning. And
 
 [00:13:56] Art Bell:  
 Signs of predation of what?
@@ -182,7 +182,7 @@ Yeah. Well, we went through a whole bunch of predation scenarios, and even a bea
 Yeah.
 
 [00:16:02] Colm A. Kelleher:  
-In forty five minutes flat, you know, without a break, essentially. Not only that, but not leaving any mess whatsoever on the ground. And we really went after the looking for occult blood, blood under the animal, blood even on the animal's hide or on the grass, and was not a drop. Now there was another element to this, and that was one of the femurs, like I had mentioned, had been forcibly ripped out. That's one of the bones in the leg.
+In 45 minutes flat, you know, without a break, essentially. Not only that, but not leaving any mess whatsoever on the ground. And we really went after the looking for occult blood, blood under the animal, blood even on the animal's hide or on the grass, and was not a drop. Now there was another element to this, and that was one of the femurs, like I had mentioned, had been forcibly ripped out. That's one of the bones in the leg.
 
 [00:16:31] Art Bell:  
 Yes.

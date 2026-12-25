@@ -1021,7 +1021,7 @@ Absolutely.
 Yeah. I would.
 
 [01:37:51] Jonathan Reed:  
-I mean, there was nothing of mine left worth even packing up. Everything that I had was gone. I mean, I had two fire filing cabinets that are you know five feet tall.
+I mean, there was nothing of mine left worth even packing up. Everything that I had was gone. I mean, I had two fire filing cabinets that are you know 5 feet tall.
 
 [01:38:04] Art Bell:  
 Right.
@@ -1645,7 +1645,7 @@ And and I I thought how strange that was because normally you hear sounds, and a
 I inappropriately called it a ship. Obviously, to scale, it's not large enough. It would seem to be a ship, and you corrected me in an earlier broadcast and said no, not a ship. I don't know what it was. I called it the obelisk. You said right, it was a craft, a craft, whatever, in midair, hanging in midair.
 
 [02:20:24] Jonathan Reed:  
-Right. When I first saw it, I could not see it. I could not see underneath it. I was kind of up above. It was down in a little bit of a valley, and there was a lot of brush between me and it, probably seventy-five feet. So I kind of walked around that brushy area, down more toward the front of it,
+Right. When I first saw it, I could not see it. I could not see underneath it. I was kind of up above. It was down in a little bit of a valley, and there was a lot of brush between me and it, probably 75 feet. So I kind of walked around that brushy area, down more toward the front of it,
 
 [02:20:45] Art Bell:  
 Right,
@@ -1916,7 +1916,7 @@ Well, at the time that I was at the site, and when I went to roll up the creatur
 Right,
 
 [02:34:06] Jonathan Reed:  
-And hide it, I realized that about three feet away from its body, kind of buried a little bit under some ferns, was this shiny-looking object that was, at the time, had some dirt across it, and I just reached down and picked it up. I thought it was something maybe that a camper had left, or almost like a pop can and silver in color,
+And hide it, I realized that about 3 feet away from its body, kind of buried a little bit under some ferns, was this shiny-looking object that was, at the time, had some dirt across it, and I just reached down and picked it up. I thought it was something maybe that a camper had left, or almost like a pop can and silver in color,
 
 [02:34:31] Art Bell:  
 Right?
@@ -2102,7 +2102,7 @@ Right, and there was no one there.
 So you went home.
 
 [02:42:01] Jonathan Reed:  
-I was violently sick. I proceeded to go home. I had to stop probably every ten miles and get out of the car to throw up and to try to regain some strength. And I on my way home. And I got home. I drove myself basically into my carport. I sat there thinking, you know, has anything of this? Has this really happened? You know, was this just a bad dream or a nightmare or a bad trip?
+I was violently sick. I proceeded to go home. I had to stop probably every 10 miles and get out of the car to throw up and to try to regain some strength. And I on my way home. And I got home. I drove myself basically into my carport. I sat there thinking, you know, has anything of this? Has this really happened? You know, was this just a bad dream or a nightmare or a bad trip?
 
 [02:42:27] Art Bell:  
 Right.

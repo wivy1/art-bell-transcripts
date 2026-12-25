@@ -437,7 +437,7 @@ So, what are your personal?
 So, it's not a contradiction in philosophy. I don't make an absolute statement about anything that I can't know for sure. What I gave with respect to 9/11 was my opinion. I said that if it was an inside job, if the U.S. government, if we did this to ourselves, then I'm living in a country I don't want to live in anymore. That's what I said.
 
 [00:56:15] Caller 5:  
-Well, it's not actually that we did it to ourselves. It's just a rogue faction of government. I mean, you have to take in account Building Number Seven and the NORAD stand down. The whole-I'm sure you saw the whole scripted BBC piece on Building Seven where they called it that it fell twenty minutes before it actually did. I mean, Larry Silverstein saying "pull it" the free fall speed and dozens-
+Well, it's not actually that we did it to ourselves. It's just a rogue faction of government. I mean, you have to take in account Building Number Seven and the NORAD stand down. The whole-I'm sure you saw the whole scripted BBC piece on Building Seven where they called it that it fell 20 minutes before it actually did. I mean, Larry Silverstein saying "pull it" the free fall speed and dozens-
 
 [00:56:35] Art Bell:  
 All of that I've seen. Yes.
@@ -995,7 +995,7 @@ Right. I mean, for example, in late '80s and early '90s, what happened? It wasn'
 Yeah, and I think we've begun to make bartenders responsible. If somebody gets drunk and goes out and gets in a car and kills somebody, we'd take it all the way back to the bartender that served the booze.
 
 [01:48:09] Caller 20 (Terry):  
-Right, exactly. And whether it had anything to do with religion or morals and values, I don't know. But you look at some other classic examples. In the mid-'90s, we had a president of the United States who was engaged in some things that weren't exactly right. Yes, and you know he wasn't held accountable. I don't believe he was held accountable for it. And most recently, I think it was last year. I don't remember the state, but the woman who put her baby and microwaved it to death, and it wasn't her fault. No, it couldn't be her fault because she had postpartum depression, and all I know is women have been giving birth for thousands of years, and what in the last twenty years this thing has come up, and now it's just okay for women to do that.
+Right, exactly. And whether it had anything to do with religion or morals and values, I don't know. But you look at some other classic examples. In the mid-'90s, we had a president of the United States who was engaged in some things that weren't exactly right. Yes, and you know he wasn't held accountable. I don't believe he was held accountable for it. And most recently, I think it was last year. I don't remember the state, but the woman who put her baby and microwaved it to death, and it wasn't her fault. No, it couldn't be her fault because she had postpartum depression, and all I know is women have been giving birth for thousands of years, and what in the last 20 years this thing has come up, and now it's just okay for women to do that.
 
 [01:48:57] Art Bell:  
 Well, now there's an excuse for everything, isn't there?

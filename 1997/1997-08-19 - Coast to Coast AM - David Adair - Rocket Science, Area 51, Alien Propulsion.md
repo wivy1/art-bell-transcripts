@@ -1583,7 +1583,7 @@ People heard I was real quiet about it, but about nine months ago, I talked to a
 How did Greer vet you? In other words, how did he dig into your story?
 
 [02:14:00] David Adair:  
-Oh man, he I felt like I went through a sieve with the guy. He had hundreds of questions. We talked for about two solid months before the testimony, and the more he would ask, and he'd ask things, and come back and ask more things, and I'd send him paperwork. Then he'd ask this, not send paper trails, and finally he must have a file about nine feet thick only by now.
+Oh man, he I felt like I went through a sieve with the guy. He had hundreds of questions. We talked for about two solid months before the testimony, and the more he would ask, and he'd ask things, and come back and ask more things, and I'd send him paperwork. Then he'd ask this, not send paper trails, and finally he must have a file about 9 feet thick only by now.
 
 [02:14:27] Art Bell:  
 But I'll bet he did because to take this story to Congress, Greer had his butt on the line big time.

@@ -1585,7 +1585,7 @@ Well, at this point, I believe that it's more beneficial for me to be the human 
 Murdered you?
 
 [02:08:26] Caller 15:  
-Murdered me, and I lay dormant in spirit and forgotten for nearly seven thousand years. And I was reborn again into this generation, which is marked by many beliefs. Many people believe as the end times, and it is the end times because it is in the marks of time by various deities such as Buddha, Jesus, et cetera. The times and Yahweh; those times are marked from the day of their proposed creation. So whenever they say end times, they mean the
+Murdered me, and I lay dormant in spirit and forgotten for nearly 7,000 years. And I was reborn again into this generation, which is marked by many beliefs. Many people believe as the end times, and it is the end times because it is in the marks of time by various deities such as Buddha, Jesus, et cetera. The times and Yahweh; those times are marked from the day of their proposed creation. So whenever they say end times, they mean the
 
 [02:08:59] Art Bell:  
 Listen, I'm at a break. You can either hold on, or do you feel like you've said it all?

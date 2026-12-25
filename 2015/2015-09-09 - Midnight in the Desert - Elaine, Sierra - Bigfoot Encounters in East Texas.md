@@ -902,7 +902,7 @@ Hey. Hey. I'll refer to him as a trip. He was. He was. I don't know him much. I 
 Are they far from you?
 
 [01:16:10] Sierra:  
-They were probably about not even two miles away.
+They were probably about not even 2 miles away.
 
 [01:16:14] Art Bell:  
 Not even two miles. Wow. Broken bones, huh?
@@ -1577,7 +1577,7 @@ Yeah, they did.
 Veroom was a sound I made when I was about eight years old and was practicing driving. Vroom, vroom. Well,
 
 [02:02:13] Elaine:  
-That's the sound they made, and they hovered right over me and Sierra. And they come across the field, and you could hear them coming. There were three of them, and they hovered right over the corral. And they were so close, you could throw a rock and hit them. They weren't no more than fifteen feet off the ground.
+That's the sound they made, and they hovered right over me and Sierra. And they come across the field, and you could hear them coming. There were three of them, and they hovered right over the corral. And they were so close, you could throw a rock and hit them. They weren't no more than 15 feet off the ground.
 
 [02:02:30] Art Bell:  
 Really,

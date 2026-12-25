@@ -1775,13 +1775,13 @@ Yes.
 Anything else?
 
 [02:25:06] Caller 12 (Randy):  
-Yeah, I did have well one other question. Anyway, a person just having at least maybe five feet of earth berm all the way around them, and enough of a water supply, and that could last being and hold out say for a month or two, and what would be the duration of the successive shots?
+Yeah, I did have well one other question. Anyway, a person just having at least maybe 5 feet of earth berm all the way around them, and enough of a water supply, and that could last being and hold out say for a month or two, and what would be the duration of the successive shots?
 
 [02:25:36] Art Bell:  
 Right, that's a very good question. In other words, Ed, I understand.
 
 [02:25:40] Edward A. Dames:  
-I think that five feet, if you're in the wrong place, is not enough. Five feet, if you're in those belts and zones that are near the major areas where crop circles have been laid historically, are probably enough. But you still have to protect yourself in the winds. I've talked, I've sat down with NOAA scientists in the past, and they've done some back-of-the-envelope calculations, and it looks like high winds for at least two weeks subsiding thereafter, going from quickly from 150, 200, 300 miles an hour, worst case, back down over a period of two weeks to 90 degrees and very dark skies for quite a while.
+I think that 5 feet, if you're in the wrong place, is not enough. 5 feet, if you're in those belts and zones that are near the major areas where crop circles have been laid historically, are probably enough. But you still have to protect yourself in the winds. I've talked, I've sat down with NOAA scientists in the past, and they've done some back-of-the-envelope calculations, and it looks like high winds for at least two weeks subsiding thereafter, going from quickly from 150, 200, 300 miles an hour, worst case, back down over a period of two weeks to 90 degrees and very dark skies for quite a while.
 
 [02:26:19] Art Bell:  
 So, short of being in those fortunate areas, you, for example, in Polynesia, going to be in your cave. It's going to take a cave or something like it, right?

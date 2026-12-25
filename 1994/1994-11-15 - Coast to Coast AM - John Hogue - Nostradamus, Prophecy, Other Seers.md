@@ -47,7 +47,7 @@ But what we could probably get a sense of is what directions we are going, that 
 Yes.
 
 [00:04:56] John Hogue:  
-I am a firm believer. After twenty years of studying the world's different prophetic traditions, above their particular or hopefully beyond their particular religious biases and expectations. What I gather is that there is indeed quantum futures, many, many different ways we can go down certain roads by collective decisions. Well, for instance, like we go down a different road now since Tuesdays last last week.
+I am a firm believer. After 20 years of studying the world's different prophetic traditions, above their particular or hopefully beyond their particular religious biases and expectations. What I gather is that there is indeed quantum futures, many, many different ways we can go down certain roads by collective decisions. Well, for instance, like we go down a different road now since Tuesdays last last week.
 
 [00:05:24] Art Bell:  
 I'll say.
@@ -127,7 +127,7 @@ I would say that, of course, Nostradamus would have to be one of them, simply be
 All right, let me tell you, John. I've been doing this show now for about nine years. Not not in syndication that long, but altogether for about nine years in a row now. And in the last, I'm going to say, eight months, I've been getting a raft of calls, John. People saying, "Boy, do I have a feeling of impending doom, or impending occurrence, or impending something?" People just calling, saying, "Something really big is going to happen." And I wonder if you've noticed that. I wonder if it's just millennium fever. You know, as we approach the beginning of something new or the end of this, whatever. Have you noticed that also? A kind of a widespread feeling of something.
 
 [00:12:34] John Hogue:  
-I've been watching it build for about ten years, and I've also tried to find correlations in prophetic traditions about it, and there are many, especially in the native peoples of the world. Many of the American Indian seers that I've studied and met tell me that the Earth's energy goes through a cycle of where it increases. In one case, one one man from the Yellowknife tribes of the northern Canada told me that he believed that a 35% increase in the energy of the world will begin in the '90s and peak in the year 2012.
+I've been watching it build for about 10 years, and I've also tried to find correlations in prophetic traditions about it, and there are many, especially in the native peoples of the world. Many of the American Indian seers that I've studied and met tell me that the Earth's energy goes through a cycle of where it increases. In one case, one one man from the Yellowknife tribes of the northern Canada told me that he believed that a 35% increase in the energy of the world will begin in the '90s and peak in the year 2012.
 
 2012 is also the end of the Mayan calendar, the most accurate calendar of the ancients, a calendar that does not have a loss of a day or a leap day or something for three hundred twenty thousand years. It's so accurate.
 
@@ -668,7 +668,7 @@ What a shame!
 [01:09:20] John Hogue:  
 But it, but it - there are times when through meditation, through the practice of the science of self-observation, I can get detached from my emotions and my feelings and be able to watch them. And in that state, there are times, even in my daily meditation, where I feel the gap of, of that same state is possible, is there?
 
-And so, I mean, for twenty years now, I've been a practitioner of meditation techniques. Many of them I describe in the narrative for the new book, because there are many prophecies concerning meditation as the next step after superstitious and orthodox religions.
+And so, I mean, for 20 years now, I've been a practitioner of meditation techniques. Many of them I describe in the narrative for the new book, because there are many prophecies concerning meditation as the next step after superstitious and orthodox religions.
 
 [01:10:04] Art Bell:  
 All right. Well, I still want to get through this. You said, you said -

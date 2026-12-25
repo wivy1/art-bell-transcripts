@@ -191,7 +191,7 @@ Sure, it's stone for about 15 feet down.
 Yeah,
 
 [00:08:47] Mel Waters:  
-And then after that, it you know it's you know soil, dirt, and then you know further down rock. You know, so but I can only see to the extent of you know really powerful flashlight. I brought halogen lights out there to try to get a better look down there, but the visibility really isn't there. You cannot see much after a while. But it's a you know it's a retaining wall. I'd say it's about a three and a half foot retaining wall, and it goes down about fifteen feet, and then it's
+And then after that, it you know it's you know soil, dirt, and then you know further down rock. You know, so but I can only see to the extent of you know really powerful flashlight. I brought halogen lights out there to try to get a better look down there, but the visibility really isn't there. You cannot see much after a while. But it's a you know it's a retaining wall. I'd say it's about a three and a half foot retaining wall, and it goes down about 15 feet, and then it's
 
 [00:09:21] Art Bell:  
 Well. I'll tell you this much: no matter how powerful a light, and I was even thinking about a laser. When you're talking about 80,000 feet, forget it.
@@ -2778,10 +2778,10 @@ Well, I don't know. He'd pick them up from you know wherever had them you know i
 Now let's describe the hole. Was the hole just a hole in the ground, or was it a well?
 
 [02:01:47] Mel Waters:  
-Well, well, you know, if you looked at it, you know, if you were walking up to it, you'd say, "Huh, this is kind of interesting-looking." Well, what it was is about nine feet across.
+Well, well, you know, if you looked at it, you know, if you were walking up to it, you'd say, "Huh, this is kind of interesting-looking." Well, what it was is about 9 feet across.
 
 [02:01:57] Art Bell:  
-Nine feet across,
+9 feet across,
 
 [02:01:59] Mel Waters:  
 And there was stone work around it, and I don't know when the stone work got put into it, but it was sort of
@@ -2793,10 +2793,10 @@ It was round, then?
 Yes, it was. It was perfectly round,
 
 [02:02:07] Art Bell:  
-And you're saying it was nine feet in diameter?
+And you're saying it was 9 feet in diameter?
 
 [02:02:10] Mel Waters:  
-The diameter of was nine feet, and what I did is I built a metal cover for the top, so when it wasn't being used as a garbage disposal, for lack of a better term, it was covered up because I didn't want any problems, you know, people falling into it, kids falling into it, whatever, you know. I was.
+The diameter of was 9 feet, and what I did is I built a metal cover for the top, so when it wasn't being used as a garbage disposal, for lack of a better term, it was covered up because I didn't want any problems, you know, people falling into it, kids falling into it, whatever, you know. I was.
 
 [02:02:30] Art Bell:  
 Oh yeah, you'd be charged with a crime or something.
@@ -3252,7 +3252,7 @@ That is weird.
 Yeah, that is the that is a totally and.
 
 [02:22:23] Art Bell:  
-Let me ask you this, Mel. It's pretty wide hole, nine feet. Could you take a real high-powered light?
+Let me ask you this, Mel. It's pretty wide hole, 9 feet. Could you take a real high-powered light?
 
 [02:22:28] Mel Waters:  
 Yes, I did. I did. I did shine lights down there, and really didn't get very far with the lights that I had.
@@ -3687,7 +3687,7 @@ And so you know, we moved him down there and all of that, and we got him down he
 The last thing you remember about what do you mean?
 
 [02:40:07] Mel Waters:  
-Was it about twelve days later? I found myself in San Francisco.
+Was it about 12 days later? I found myself in San Francisco.
 
 [02:40:13] Art Bell:  
 Somebody hit you? Did what did you give you?
@@ -3711,7 +3711,7 @@ This is exactly what happened.
 And you lost how many days?
 
 [02:40:45] Mel Waters:  
-Twelve days.
+12 days.
 
 [02:40:49] Art Bell:  
 From an altercation on a bus.
@@ -3720,7 +3720,7 @@ From an altercation on a bus.
 That's- I was told that they wanted to talk to me about it, and they were willing to take me back to Olympia from there. So you know, I got onto the little transit van. That's the last thing I remember.
 
 [02:41:03] Art Bell:  
-So twelve days gone. When you God knows what were knocked out or kept in some kind of coma or.
+So 12 days gone. When you God knows what were knocked out or kept in some kind of coma or.
 
 [02:41:12] Mel Waters:  
 When I woke up there, you know, I had nothing on me. I had no identification. I had no wallet. I had no keys. I had the clothes I had when I was, you know, moving. They were still as grubby and filthy as, you know, after you get after you move, you get all grubby and filthy.

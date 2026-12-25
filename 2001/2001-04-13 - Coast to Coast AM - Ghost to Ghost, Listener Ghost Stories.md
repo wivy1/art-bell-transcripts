@@ -1546,7 +1546,7 @@ Exactly. I looked back towards the house and to the shack, and I saw big, bright
 Yeah, yeah, yeah.
 
 [01:44:04] Caller 22 (Leonard):  
-Oh man, we left about three inches of tire on the road getting out of there. I'm surprised we didn't run into a tree and have a wreck.
+Oh man, we left about 3 inches of tire on the road getting out of there. I'm surprised we didn't run into a tree and have a wreck.
 
 [01:44:12] Art Bell:  
 Well, you could have done that, ghost or not, but who?

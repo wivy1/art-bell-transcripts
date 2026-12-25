@@ -504,7 +504,7 @@ I'm doing fine.
 Oh, that's great. I was in Okinawa back in 1975, and boy, that's one country that I wanted to go to. While I was there, I was there for over a year, and boy, I sure miss Okinawa.
 
 [01:09:39] Art Bell:  
-It was nice. I spent ten years on Okinawa.
+It was nice. I spent 10 years on Okinawa.
 
 [01:09:41] Caller 12 (Jeff):  
 Did you? Was you?

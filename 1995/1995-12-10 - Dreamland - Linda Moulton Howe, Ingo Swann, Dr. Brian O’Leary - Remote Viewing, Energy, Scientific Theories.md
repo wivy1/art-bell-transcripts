@@ -480,7 +480,7 @@ I'm calling from San Diego. My name is Chat.
 Yes, sir.
 
 [00:56:18] Caller 1:  
-I'm wondering if you're familiar with the work that Joe Newman's done with. We don't have to go overseas to see over unity devices. Joe's got one. He's been working with for thirty years now.
+I'm wondering if you're familiar with the work that Joe Newman's done with. We don't have to go overseas to see over unity devices. Joe's got one. He's been working with for 30 years now.
 
 [00:56:29] Art Bell:  
 Yeah, he was on Johnny Carson with it or something. I

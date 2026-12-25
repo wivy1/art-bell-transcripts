@@ -2006,10 +2006,7 @@ Yeah, that's. I think so, Clif.
 I would say that that's very fair. That in fact at this stage, I actually saw the real value in this technology being able to be applied as, say, an overlay to what the FBI or NSA or somebody might be doing on a specific level.
 
 [02:12:10] Art Bell:  
-Absolutely,
-
-[02:12:11] Art Bell:  
-Sure.
+Absolutely, sure.
 
 [02:12:11] Clif High:  
 Say, don't waste your time looking at that particular area. Go and look at this area. It's more likely to find profit for you.
@@ -2090,7 +2087,7 @@ I do all the time. Believe me, I do all the time, and so I know. I understand yo
 And see, we have to be intellectually honest about this. If we're going to make a prediction, we've got to lay out everything we can and say we can't go any further because we just don't have enough data.
 
 [02:16:55] Art Bell:  
-You were pretty specific about this particular incident, and again, with regard to timetable, it's inside sixty days. Your suggestion?
+You were pretty specific about this particular incident, and again, with regard to timetable, it's inside 60 days. Your suggestion?
 
 [02:17:06] Clif High:  
 So within this one that we've been talking about today, I would say it was within a week. Within week, it may come out that over the next week we find out that the reason that they withheld the British Airways flights may have been because they were looking for a man and a woman, and what we're picking up now could be that's hidden.

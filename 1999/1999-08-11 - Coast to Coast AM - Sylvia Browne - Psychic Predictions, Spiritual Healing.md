@@ -803,7 +803,7 @@ It is strange, and you know they even tell stories of, you know Napoleon spendin
 There was a man in Florida, who built a place called the Coral Castle. It was a single man, who did this as he became more and more frail, and he moved stones no single man could move. It simply couldn't be done, and yet he did it, and he left hints, and it's a big mystery, and nobody knows exactly how it was built, kind of like the pyramids. He did it all in secret, but one man somehow in Florida moved these incredible stones that he could not possibly have moved. He did that.
 
 [01:17:30] Sylvia Browne:  
-Well, see, then we could get into other aspects of it. They're like, you know, the Russians have been, you know, extending with this for ten years. It moves my mind. I myself even get into it. There's no white hand. You know about Uri Geller? Some of the ancient civilizations, the ancient, the gold over men. It moves the mind.
+Well, see, then we could get into other aspects of it. They're like, you know, the Russians have been, you know, extending with this for 10 years. It moves my mind. I myself even get into it. There's no white hand. You know about Uri Geller? Some of the ancient civilizations, the ancient, the gold over men. It moves the mind.
 
 [01:17:48] Art Bell:  
 All right. Hello. Good morning.

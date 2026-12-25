@@ -3787,7 +3787,7 @@ No, no, I have nothing bad to say about Newark or.
 When you said that, I felt like it was.
 
 [02:43:50] Caller 31 (Mike):  
-Well, no, no, I, I'm not prejudiced, pro or con or any other ways. But no, I've lived in Phoenix for ten years and I moved back down to Delaware. But Delaware is like a large fishbowl. You know somebody who knows somebody because there's only 600,000 of us. And when we leave the state, we have to make sure.
+Well, no, no, I, I'm not prejudiced, pro or con or any other ways. But no, I've lived in Phoenix for 10 years and I moved back down to Delaware. But Delaware is like a large fishbowl. You know somebody who knows somebody because there's only 600,000 of us. And when we leave the state, we have to make sure.
 
 [02:44:10] Art Bell:  
 You're kidding. You mean there's only 600,000 people in all of Delaware?
@@ -3799,7 +3799,7 @@ Yes.
 There's more people than that in Las Vegas.
 
 [02:44:16] Caller 31 (Mike):  
-Yeah, I know. I've lived in Vegas and I've lived in Phoenix, and I lived in Phoenix for ten years. And I'm moving back there as soon as I can get my wares about together and move back out there again.
+Yeah, I know. I've lived in Vegas and I've lived in Phoenix, and I lived in Phoenix for 10 years. And I'm moving back there as soon as I can get my wares about together and move back out there again.
 
 [02:44:28] Art Bell:  
 Well, all right for you. All right, thank you very much.

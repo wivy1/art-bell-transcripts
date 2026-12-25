@@ -1895,7 +1895,7 @@ Yes. And you were talking about the city buried beneath the ocean.
 That's right.
 
 [02:35:19] Caller 14:  
-I do believe in that. You know, when people lived for nine hundred years, they weren't just doing nothing. We had an advanced civilization before the flood that the Bible says buried the world. And another thing, there is a true ghost story recorded in the Bible. Did you know that?
+I do believe in that. You know, when people lived for 900 years, they weren't just doing nothing. We had an advanced civilization before the flood that the Bible says buried the world. And another thing, there is a true ghost story recorded in the Bible. Did you know that?
 
 [02:35:39] Art Bell:  
 No.

@@ -590,7 +590,7 @@ Really, really, Keith, you're listening. Please, once again, put that up for my.
 Not in this room. The computer's in my office, but I visualize quite readily.
 
 [00:56:46] Art Bell:  
-All right. Well, this was a photograph taken during the 9/11 crisis, and this giant pterodactyl apparently. You'd have to see the photograph, and and maybe during a break, you'll have like fifteen minutes. I mean, you could go in and take a look, right?
+All right. Well, this was a photograph taken during the 9/11 crisis, and this giant pterodactyl apparently. You'd have to see the photograph, and and maybe during a break, you'll have like 15 minutes. I mean, you could go in and take a look, right?
 
 [00:57:03] Carl Edward Baugh:  
 Well, it's across the county to my office.
@@ -1314,7 +1314,7 @@ At the time of the flood, according to the seventeenth chapter of Psalms, there 
 Probably all the people drowning.
 
 [01:54:19] Carl Edward Baugh:  
-Well, you may have something there, but in addition to that, you have the tremendous rupture of the fountains of the great deep. The velocity would have been such with such a rupture. We've actually calculated that that the Earth would have had microscopic ripage, and the velocity that we see in the rupture of a boiler would have been realized, and thus you would reach speeds that would exceed the necessary seventeen thousand miles per hour to lose space, lose gravity.
+Well, you may have something there, but in addition to that, you have the tremendous rupture of the fountains of the great deep. The velocity would have been such with such a rupture. We've actually calculated that that the Earth would have had microscopic ripage, and the velocity that we see in the rupture of a boiler would have been realized, and thus you would reach speeds that would exceed the necessary 17,000 miles per hour to lose space, lose gravity.
 
 [01:54:57] Art Bell:  
 So, in other words, put simply, if it's there, it came from here.
@@ -1368,7 +1368,7 @@ An inference of planets, a slight wobble. Yep. And of course, we could discuss t
 Yes,
 
 [01:57:55] Carl Edward Baugh:  
-And I said, "Well, let's get down serious and consider this." And we're talking about an original context prior to the flood, which generated tremendous growth. For instance, in the today, the lycopod club moss gets only about sixteen to eighteen inches tall, but, Art, in the fossil record that very same plant got up to one hundred twenty feet in stature. So, I hold a patent on the world's first hyperbaric biosphere. After now, it's forty years of research. I need to update some of the data. It's not just thirty years; it's forty years of research, and this technology. holds tremendous potential in deep space exploration. So, I commend deep space exploration, but I think we should guard that exploration with truth, embracement, and data.
+And I said, "Well, let's get down serious and consider this." And we're talking about an original context prior to the flood, which generated tremendous growth. For instance, in the today, the lycopod club moss gets only about sixteen to eighteen inches tall, but, Art, in the fossil record that very same plant got up to one hundred twenty feet in stature. So, I hold a patent on the world's first hyperbaric biosphere. After now, it's 40 years of research. I need to update some of the data. It's not just thirty years; it's forty years of research, and this technology. holds tremendous potential in deep space exploration. So, I commend deep space exploration, but I think we should guard that exploration with truth, embracement, and data.
 
 [01:58:53] Art Bell:  
 So then, from your point of view, then, Doctor, if there are reports of abductions and aliens and craft seen here on Earth, your explanation for them would have to be that they are they are probably demons of some sort.
@@ -1611,7 +1611,7 @@ You know that bothered me for years, and I had to find the answer to that. Okay,
 That's still, but but but still, I mean, someone was joking on a previous show and said you couldn't even, no, couldn't even shovel all the poop.
 
 [02:24:53] Carl Edward Baugh:  
-Okay, let's address that. John Woodmorappe, a friend of mine, published an entire book on that. He found that if you take those by twos and sevens, you have at the outside thirty-five thousand vertebrate life forms necessary, plus plus some insects, et cetera. Thirty-five thousand. Is there space on the ark for that? The ark was five hundred feet long, eighty-five feet wide, fifty-two feet high, three levels. If you take even the great dinosaurs and average those, the sauropod was one hundred forty feet long. You know, incredibly big. You take two of each of those. You average through the little mice and the smaller creatures, the average comes out to be the size of a sheep. Art, there's room on one level of the ark for all thirty-five thousand. Now to the poop. During a storm, normally a lion will not attack a chicken. In a storm, there is hibernation potential or estivation potential. Estivation is simply a stupor. Hibernation is when we assume the temperature around us. Not all creatures have the ability to hibernate, but most creatures have the ability of going into a stupor.
+Okay, let's address that. John Woodmorappe, a friend of mine, published an entire book on that. He found that if you take those by twos and sevens, you have at the outside thirty-five thousand vertebrate life forms necessary, plus plus some insects, et cetera. Thirty-five thousand. Is there space on the ark for that? The ark was 500 feet long, 85 feet wide, 52 feet high, three levels. If you take even the great dinosaurs and average those, the sauropod was one hundred forty feet long. You know, incredibly big. You take two of each of those. You average through the little mice and the smaller creatures, the average comes out to be the size of a sheep. Art, there's room on one level of the ark for all thirty-five thousand. Now to the poop. During a storm, normally a lion will not attack a chicken. In a storm, there is hibernation potential or estivation potential. Estivation is simply a stupor. Hibernation is when we assume the temperature around us. Not all creatures have the ability to hibernate, but most creatures have the ability of going into a stupor.
 
 [02:26:22] Art Bell:  
 So you're saying they essentially slept through the trip.

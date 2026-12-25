@@ -9,7 +9,7 @@ From the high desert and the great American Southwest, I bid you all good mornin
 
 All right. With that in mind, a few things before we get started. Number one, I direct your attention to the `coasttocoastam.com` website. We got a beaut for you here, folks. I mean, we really got a beaut. A Dr. Mark Olson of Sonora Sightings writes. I've attached footage, Art, of the triangular UFO that I videotaped while I while you were on the air, while I was on the air. And you'll hear sound in the background. It was August 8, 2004. The UFO appeared over Lyons Bald Mountain and flew over my head very slowly, heading south. No sound. It was awesome. No question. It was a triangle. No question. On that very night, synchronistically, I was on the air talking about triangles, black triangles with callers, while ABC was here filming a documentary. Now this thing is incredible. This looks like what my wife and I saw it at a closer range. But what this man filmed while I was on the air that night is awesomely like what we saw, kind of in miniature to my eyes. But there's no question about it. There's no FAA type lights. There are three lights. It is a triangle, and you can hear the audio. As well, you're not going to be able to hear it here. Yeah, you can actually hear the guy talking about it. A triangle. Oh my God, he says as this thing is zipping along. You can actually see it in movement in the sky. No question about it. A flying triangle, very clearly defined triangle at the synchronistic moment that I was talking about it on ABC. And by the way, with regard to that ABC special, while you go up to the website and take a look at this incredible video - video is good. You know, it's one of those things you can put your hands on and say, " Yeah, baby, look at that. That's a real McCoy," and that guy got it on tape. Congratulations to you, my friend. And so, if he calls tonight, certainly I'd like to speak with him. Anybody who has a presence of mind to get out a video camera and nail the proof is my kind of guy. All right, so we've got one line reserved away for people who have made pacts with the devil. You know that's going to be interesting, and then we have a number of people that have told me stories ahead of time that I already have waiting to tell them, and then we have all of you. It's going to be an extremely interesting night. Stay right there. I've got a little more before the phones. Trust me, that footage up on the website right now is worth watching. I mean, it really is. I would call that prima facie evidence. I mean, good evidence-the kind that people with video cameras can get. Here he was, listening to the program we were doing with ABC, and it happened.
 
-And speaking of that documentary, as you know, ABC was here for a couple of days. Now that's probably going to boil down to about thirty seconds of video. But this, I think, we've got to give them credit. It's the UFO phenomena. Seeing is believing, is what they're titling it. The UFO phenomena. Seeing is believing. Two hours prime time on ABC Television, Thursday, February 24 at eight o'clock. And let's read a little bit of this. February 4, 2005. Almost 50% of Americans, that'd be half of us, according to recent polls, and millions of people elsewhere in the world believe that UFOs are real. For many, it is a deeply held belief. For decades there have been sightings of UFOs by millions and millions of people. It is a mystery that only science can solve, and yet the phenomena remains largely unexamined. Most of the reporting on the subject by the mainstream media holds those who claim to have seen UFOs up to ridicule. On February 24, Peter Jennings reporting UFOs, seeing is believing, takes a fresh look at the UFO phenomena. As a journalist says, Jennings, I began this project with a healthy dose of skepticism and an open mind as possible. After almost 150 interviews with scientists, investigators, and many of those who claim to have witnessed unidentified flying objects, there are important questions that have not been completely answered and a great deal not fully explained. Peter Jennings reporting UFOs, seeing is believing airs Thursday, February 24, 8 to 10 p.m. Eastern on ABC. The program will be broadcast in high definition. By the way, so probably I'll have you know all of thirty seconds on it or something, but they did record out here for a couple of days, so it's going to be very interesting to see what shows up. They interviewed many, many, many of the very best, and so giving them credit. Here is a major U.S. network actually going out there and doing a serious show on UFOs. Mark it down on your calendar, February 24, 8 o'clock. I don't know the rest of them. Central, Pacific, you know, you add it up for your area. Check your guide and all that.
+And speaking of that documentary, as you know, ABC was here for a couple of days. Now that's probably going to boil down to about 30 seconds of video. But this, I think, we've got to give them credit. It's the UFO phenomena. Seeing is believing, is what they're titling it. The UFO phenomena. Seeing is believing. Two hours prime time on ABC Television, Thursday, February 24 at eight o'clock. And let's read a little bit of this. February 4, 2005. Almost 50% of Americans, that'd be half of us, according to recent polls, and millions of people elsewhere in the world believe that UFOs are real. For many, it is a deeply held belief. For decades there have been sightings of UFOs by millions and millions of people. It is a mystery that only science can solve, and yet the phenomena remains largely unexamined. Most of the reporting on the subject by the mainstream media holds those who claim to have seen UFOs up to ridicule. On February 24, Peter Jennings reporting UFOs, seeing is believing, takes a fresh look at the UFO phenomena. As a journalist says, Jennings, I began this project with a healthy dose of skepticism and an open mind as possible. After almost 150 interviews with scientists, investigators, and many of those who claim to have witnessed unidentified flying objects, there are important questions that have not been completely answered and a great deal not fully explained. Peter Jennings reporting UFOs, seeing is believing airs Thursday, February 24, 8 to 10 p.m. Eastern on ABC. The program will be broadcast in high definition. By the way, so probably I'll have you know all of thirty seconds on it or something, but they did record out here for a couple of days, so it's going to be very interesting to see what shows up. They interviewed many, many, many of the very best, and so giving them credit. Here is a major U.S. network actually going out there and doing a serious show on UFOs. Mark it down on your calendar, February 24, 8 o'clock. I don't know the rest of them. Central, Pacific, you know, you add it up for your area. Check your guide and all that.
 
 The New England Patriots must seen it, right? Don't have to proclaim greatness. The NFL record book does that for them. The Patriots won their third Super Bowl in four years Sunday, 24-21 over the Eagles, and now indeed they are challenging history. It was their ninth straight postseason victory, equaling Vince Lombardi's Green Bay Packers. It was Coach Belichick's tenth playoff victory in 11 games, tenth playoff victory in 11 games, one better than the great Lombardi, and it matched Dallas's run of three championships in four years in the early 1990s. So, twas good. Gunmen waylaid a minibus Sunday carrying foreign technicians to their jobs at a mobile telephone company in western Baghdad, seizing four Egyptians in the second kidnapping of foreigners in the Iraqi capital within a week. We're going to be talking to somebody in a moment who was kidnapped, as a matter of fact, by Al Qaeda. Pope John Paul II blessed the faithful from his hospital window Sunday, looking frail, speaking with difficulty, but determined to show he can still lead the Roman Catholic Church. He's hanging in there. Nobody, but nobody, was worried when Paul McCartney stripped off his jacket midway through his halftime performance at the Super Bowl. He, in fact, all was revealed, was a slaw of - long-sleeved shirt, and nothing malfunctioned, and all went well. And the legend that is McCartney did a wonderful halftime performance. Kenny Young is dead, folks. He's. He's going to be very much missed in the UFO community. This is from Whitley Strieber's `UnknownCountry.com`. One of America's most skilled and important UFO investigators, Kenny Young, has died of cancer at just age 38. Kenny has had the disease for some time, but requested that Whitley, who followed his career closely, not disclose his illness publicly. And of course, Whitley did not. Kenny was a sober, careful, skeptical UFO researcher, and Whitley believed him to be among the very best of the younger generation whose work is characterized by just the facts approach. It doesn't attempt to fit findings to theories, but simply seeks to prove what is real. Goodbye, Kenny. You will be missed.
 
@@ -186,7 +186,7 @@ Okay.
 And it's called Thirteen Days of Terror, and I tell people not to be fooled by the title because it really is a. I wrote the book to be an inspirational book about you know how you can rise from the ashes, so to speak, which I did. And.
 
 [00:26:00] Art Bell:  
-Or, in at one point, it seemingly ashes to ashes. I don't know. From Miami and a wrecked life to an island with a bag over your head. Anyway, what happened during those thirteen days?
+Or, in at one point, it seemingly ashes to ashes. I don't know. From Miami and a wrecked life to an island with a bag over your head. Anyway, what happened during those 13 days?
 
 [00:26:12] Greg Williams:  
 Well, and in the beginning, they hang they hung me up with my arms behind me, and hung me up from a palm tree facing down. And they did things like poke me and stick knives in my face and give me rice with ants in it. Of course, I was sunburned and mosquitoes were bad. It was.
@@ -255,7 +255,7 @@ Exactly, they certainly weren't godly people. And but during the height of that,
 They beheaded your friend?
 
 [00:31:10] Greg Williams:  
-Yeah. Well, after that, yeah. After that, when they couldn't get anything out of me, then they brought my friend up, who I hadn't seen in eleven days, and they brought him in front of me and just immediately lopped his head off right in front of me. And you know, obviously, it did have an effect on me. It scared the crap out of me. And
+Yeah. Well, after that, yeah. After that, when they couldn't get anything out of me, then they brought my friend up, who I hadn't seen in 11 days, and they brought him in front of me and just immediately lopped his head off right in front of me. And you know, obviously, it did have an effect on me. It scared the crap out of me. And
 
 [00:31:27] Art Bell:  
 I-I'm sure they chopped his head off.
@@ -501,7 +501,7 @@ So we were having dinner, and we got a call, and some woman out in Inyokern once
 Try me. Give me the best description.
 
 [00:53:08] Caller 1 (Kate):  
-It was about seven feet tall. Daryl was about-he's been deceased for a while, but he was six three. So I know this thing had to have been seven feet, about seven feet. It was upright like a man. It had greenish brown fur all over it. It wasn't ape like. It was definitely a male, and I don't think I need to tell you how I knew that. But it smelled terrible of blood, urine, feces. It was terrible, but it made no apparent action towards us. It was like oh you know, audience went back to dumpster diving. He pulled out a sack of Carl's Jr. hamburger stuff and was eating. He didn't care that we were standing there.
+It was about 7 feet tall. Daryl was about-he's been deceased for a while, but he was six three. So I know this thing had to have been 7 feet, about 7 feet. It was upright like a man. It had greenish brown fur all over it. It wasn't ape like. It was definitely a male, and I don't think I need to tell you how I knew that. But it smelled terrible of blood, urine, feces. It was terrible, but it made no apparent action towards us. It was like oh you know, audience went back to dumpster diving. He pulled out a sack of Carl's Jr. hamburger stuff and was eating. He didn't care that we were standing there.
 
 [00:54:01] Art Bell:  
 Yes.
@@ -1044,7 +1044,7 @@ No, I didn't catch what happened. Is when I'm looking at this object, I said the
 Okay, we're going to have to go. So, anything else you want to add?
 
 [01:21:08] Caller 3 (Bill):  
-Another one after that disappeared, like a luminescent disc. Then, as I grabbed the camera again to record it, after I got in the car, a gray one was there, and right across the road, like three feet, was hovering two feet off the road, and you know, from then on, back to New York City, we didn't have a further incidents. But later on, in the year, I had helicopters hovering over the house. Yes, sir.
+Another one after that disappeared, like a luminescent disc. Then, as I grabbed the camera again to record it, after I got in the car, a gray one was there, and right across the road, like 3 feet, was hovering 2 feet off the road, and you know, from then on, back to New York City, we didn't have a further incidents. But later on, in the year, I had helicopters hovering over the house. Yes, sir.
 
 [01:21:35] Art Bell:  
 Okay, but the film you got, the video you got, was examined by Bruce Maccabee, you said?
@@ -1542,7 +1542,7 @@ Well, I think I can remember two things very distinctly. One was this one man th
 What do you think happened?
 
 [01:46:28] Caller 7 (Laura):  
-It's been thirty years, and I haven't thought of it greatly a lot. In fact, only in the last two years I've heard it twice. Other stories like mine on yours.
+It's been 30 years, and I haven't thought of it greatly a lot. In fact, only in the last two years I've heard it twice. Other stories like mine on yours.
 
 [01:46:36] Art Bell:  
 I have had other stories like that.
@@ -1701,7 +1701,7 @@ And he served at the fort, and he went on many expeditions up into the North Cou
 So how did you get to this hole?
 
 [01:56:54] Caller 9 (Kimberly):  
-This well, it came down through inheritance. My father, the, my we stayed in Manitoba. Like myself, my brother ended up going out east. My father was born in Manitoba, so we stayed here. So through inheritance, there was just only about eight acres left of the land.
+This well, it came down through inheritance. My father, the, my we stayed in Manitoba. Like myself, my brother ended up going out east. My father was born in Manitoba, so we stayed here. So through inheritance, there was just only about 8 acres left of the land.
 
 [01:57:18] Art Bell:  
 So when did you first go to this place?
@@ -1725,7 +1725,7 @@ Because, well-
 All right. Go ahead and describe, if you would, the hole we're talking about here.
 
 [01:57:52] Caller 9 (Kimberly):  
-Okay. I haven't seen it for a few years, but what I remembered as a child, when my brother and I would, we were allowed by the time we were old enough. I mean, when you were young, you were not allowed to go near the thing, till we were about maybe thirteen or fourteen. Then we were supposedly supposed to be smart enough, you know, not to do anything stupid. But I and now I saw it a couple years ago, but it's about probably closer to thirty feet. It's very round.
+Okay. I haven't seen it for a few years, but what I remembered as a child, when my brother and I would, we were allowed by the time we were old enough. I mean, when you were young, you were not allowed to go near the thing, till we were about maybe thirteen or fourteen. Then we were supposedly supposed to be smart enough, you know, not to do anything stupid. But I and now I saw it a couple years ago, but it's about probably closer to 30 feet. It's very round.
 
 [01:58:25] Art Bell:  
 Thirty foot round hole.
@@ -1773,7 +1773,7 @@ Yeah, but Manitoba, you do get rocks aren't like cream colors.
 I understand. So how far back did you go? Did you get?
 
 [01:59:56] Caller 9 (Kimberly):  
-It was about two feet thick. So then we figure out where the edge came to after pulling the dirt and the sod away, and then we started going down on, like you know what I mean, on the other side, the outside part of the hole.
+It was about 2 feet thick. So then we figure out where the edge came to after pulling the dirt and the sod away, and then we started going down on, like you know what I mean, on the other side, the outside part of the hole.
 
 [02:00:10] Art Bell:  
 Yes.
@@ -2148,7 +2148,7 @@ No, I'm serious. Out there in the middle of the oil field.
 Yes.
 
 [02:20:22] Caller 12 (Beach):  
-And he was the head of the water company there. And the problem with that whole area was that when they tried to drill for water there, they either hit oil or the water was so nasty it was undrinkable. So what they ended up having to do is go about sixty miles, sort of northeast towards the mountains, into the middle of this dry lake bed and drill a whole bunch of wells.
+And he was the head of the water company there. And the problem with that whole area was that when they tried to drill for water there, they either hit oil or the water was so nasty it was undrinkable. So what they ended up having to do is go about 60 miles, sort of northeast towards the mountains, into the middle of this dry lake bed and drill a whole bunch of wells.
 
 [02:20:44] Art Bell:  
 Yes.

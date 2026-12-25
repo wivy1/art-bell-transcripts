@@ -422,7 +422,7 @@ That's right. Well, and that those actually were the sort of charges that we had
 Now that doesn't make sense because Great Britain is traditionally a very damp, dank kind of place with a lot of mist and rain and so forth. So where would you get static electricity?
 
 [00:31:48] Colin Andrews:  
-Well, that is indeed the question. What we found was that the grid lines that were left there for everyone to see, those very narrow lines of I suppose about four inches or so, measured a plus voltage of 80 volts.
+Well, that is indeed the question. What we found was that the grid lines that were left there for everyone to see, those very narrow lines of I suppose about 4 inches or so, measured a plus voltage of 80 volts.
 
 [00:32:06] Art Bell:  
 My God, 80 volts.
@@ -1147,7 +1147,7 @@ Yes, we picked up the radio signals from that on our super heterodyne electric r
 Wow.
 
 [01:26:35] J. Eager Heaver (recording):  
-We believe this to be a natural phenomenon and have closed the books on the Big Bang broadcaster after seventeen years of intensive investigation.
+We believe this to be a natural phenomenon and have closed the books on the Big Bang broadcaster after 17 years of intensive investigation.
 
 [01:26:44] Tommy (recording):  
 But Mr. Heaver, can I tell you about Bob now?
@@ -1201,7 +1201,7 @@ Like it, Bob? You keep it. Just remember your friend Uncle Mouth when you need b
 Then something really awful started happening to Bob, Mr. Heaver.
 
 [01:28:26] Unknown Speaker 3 (recording):  
-Jay Eager Heaver had heard this story billions and billions of times before, this Uncle Mouth was just another of that breed of scum sucker, the radio pusher. This slimy piece of crud will give an innocent teenager a so-called legal transmitter with a few milliwatts of power. Before the poor kid realizes what is happening to him, he's hooked. Soon, a few milliwatts doesn't give him propagation he needs, so he gets a transmitter that runs on AC current. This is called mainlining. One watt, ten watts, one hundred watts. Soon the intense radio waves eat up the brain, and the pirate dies, a hideous death.
+Jay Eager Heaver had heard this story billions and billions of times before, this Uncle Mouth was just another of that breed of scum sucker, the radio pusher. This slimy piece of crud will give an innocent teenager a so-called legal transmitter with a few milliwatts of power. Before the poor kid realizes what is happening to him, he's hooked. Soon, a few milliwatts doesn't give him propagation he needs, so he gets a transmitter that runs on AC current. This is called mainlining. One watt, 10 watts, 100 watts. Soon the intense radio waves eat up the brain, and the pirate dies, a hideous death.
 
 [01:29:13] Tommy (recording):  
 Then he quit the football team, started wearing really strange clothing, and he even uses bad grammar. He doesn't want to be called Bob anymore. He claims his name is Doctor Hot Dog. He's so far gone. To support his habit, he shoplifts, steals, and drugs. Even sells advertising.
@@ -1702,7 +1702,7 @@ Yeah, generally the limit is considered to be 100 milliwatts of power, which gen
 So that's a third. That's actually a little less than a third of the max or the maximum legal power you could run. So you could run 100 milliwatts legally, but then there probably are antenna restrictions as well, huh?
 
 [02:09:05] Andrew Yoder:  
-Yeah, it's let's see, I don't have all the information. The short, it the regulations differ between shortwave and FM. I believe on FM it's ten feet for the antenna total length. I'm not sure what it is on shortwave.
+Yeah, it's let's see, I don't have all the information. The short, it the regulations differ between shortwave and FM. I believe on FM it's 10 feet for the antenna total length. I'm not sure what it is on shortwave.
 
 [02:09:24] Art Bell:  
 Oh, so it might be more, huh?
@@ -1729,7 +1729,7 @@ Oh my gosh!
 And
 
 [02:09:55] Art Bell:  
-Ten kilowatts.
+10 kilowatts.
 
 [02:09:57] Andrew Yoder:  
 Yeah, they've been heard, and for some of these stations, they announce powers, and you're not so sure about how much of it's true. But they received on some broadcasts, they received reports from as far away as Greece and New Zealand with very good signals, and so you know that it's probably true.

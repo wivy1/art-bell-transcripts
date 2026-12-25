@@ -1184,7 +1184,7 @@ That's right. Okay. Well, we'll save the technical discussion for later. Then. N
 Okay.
 
 [02:08:11] Bob Lazar:  
-You know, I had to be led through everything. The first demonstration that was presented to me was the actual operation of the reactor. Now, this in itself is nothing short of a miracle. We're dealing with something extremely small, maybe two foot square, maybe six inches high, just on outside dimensions. And the power output of something like this is equivalent to a little nuclear power plant. I mean, it's very impressive. Also, the fact that it's not producing any waste heat, which is a violation of well the laws of thermodynamics.
+You know, I had to be led through everything. The first demonstration that was presented to me was the actual operation of the reactor. Now, this in itself is nothing short of a miracle. We're dealing with something extremely small, maybe 2 foot square, maybe 6 inches high, just on outside dimensions. And the power output of something like this is equivalent to a little nuclear power plant. I mean, it's very impressive. Also, the fact that it's not producing any waste heat, which is a violation of well the laws of thermodynamics.
 
 [02:08:54] Art Bell:  
 You bet, Bob.

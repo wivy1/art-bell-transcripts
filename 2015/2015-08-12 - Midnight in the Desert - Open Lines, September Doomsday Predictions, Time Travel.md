@@ -2052,7 +2052,7 @@ Okay. What are you calling on?
 Well, I'm while I was calling on a tablet. I'm
 
 [01:37:29] Art Bell:  
-Okay. Here's what you got. Here's what you've got to do to sound really good. Find the place on your tablet. It's probably like a little hole. You know where the mic is, and talk about two inches away from that in just a normal voice, and you'll sound really good.
+Okay. Here's what you got. Here's what you've got to do to sound really good. Find the place on your tablet. It's probably like a little hole. You know where the mic is, and talk about 2 inches away from that in just a normal voice, and you'll sound really good.
 
 [01:37:43] Caller 18 (Janice):  
 Okay.

@@ -140,7 +140,7 @@ Well, I had been at a point in my career where I was getting a little bored with
 I don't have a really good background on you, or if I do, I haven't found it. You were an investigative journalist for a mainstream kind of newspaper.
 
 [00:22:07] Sue Kovach:  
-Well, I've been a freelance journalist for about ten years.
+Well, I've been a freelance journalist for about 10 years.
 
 [00:22:10] Art Bell:  
 Ten years, all right. Doing no mainstream work.

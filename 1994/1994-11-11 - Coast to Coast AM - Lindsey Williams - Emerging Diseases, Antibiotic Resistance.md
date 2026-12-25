@@ -24,7 +24,7 @@ Yes, thought because when we finally do get home, sometimes we like some privacy
 I do understand. Believe me, Lindsey. Why are you- why were- what got you interested in all of this?
 
 [00:02:36] Lindsey Williams:  
-Well, fourteen years ago, I published my first book, and since then, I've been lecturing literally around the world. Every place I went, I heard the same story: cancer, leukemia, heart problems, arthritis. But yet, I would travel outside of the United States of America, and I would hear the exact opposite. Send us your sick, and we'll send them home.
+Well, 14 years ago, I published my first book, and since then, I've been lecturing literally around the world. Every place I went, I heard the same story: cancer, leukemia, heart problems, arthritis. But yet, I would travel outside of the United States of America, and I would hear the exact opposite. Send us your sick, and we'll send them home.
 
 Well, she'll never forget. Doctor Ernesto Contreras said to me one day in a beautiful hospital outside of America, he said, "Lindsey, send me anyone who's been diagnosed as having leukemia, but yet has never been given chemotherapy." And he said, "I promise you that within six weeks' time, I'll send them home to live a normal life to a ripe old age without any recurrence." Then I met a doctor in Scottsdale, Arizona, who has had some amazing histories of of doing away with prostate cancer, and on and on we go with things like that.
 

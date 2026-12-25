@@ -173,7 +173,7 @@ Yeah. Concerning immigration.
 I would assume so. No, I'm not. But go ahead.
 
 [00:24:30] Caller 6:  
-1955, 1956, I believe it was. President Eisenhower signed an executive order ordering the Justice Department, in cooperation of the Interior Department, to approximately... There were over four million, they assumed at that time, where in less than fifteen months, over two million of them were deported. And the funny thing about it was that those who came from Mexico, they actually bused them back. Those from the Caribbean, they actually put them on ships in South America, put them on planes. In other words, it was something that can be done if you apply yourself. Now, just one more thing about immigration. Are you familiar with the something called an ITIN?
+1955, 1956, I believe it was. President Eisenhower signed an executive order ordering the Justice Department, in cooperation of the Interior Department, to approximately... There were over four million, they assumed at that time, where in less than 15 months, over two million of them were deported. And the funny thing about it was that those who came from Mexico, they actually bused them back. Those from the Caribbean, they actually put them on ships in South America, put them on planes. In other words, it was something that can be done if you apply yourself. Now, just one more thing about immigration. Are you familiar with the something called an ITIN?
 
 [00:25:17] Art Bell:  
 No.
@@ -394,7 +394,7 @@ Thanks.
 Let's begin with AI. I'm very curious. But by the way, I asked a guest a couple of weeks ago when we were on this topic. Did you see that movie, Artificial Intelligence?
 
 [00:41:39] Daniel H. Wilson:  
-Yeah, sure. I really liked it, except for the second ending that they tacked on. It kind of went on for an extra fifteen minutes, I think.
+Yeah, sure. I really liked it, except for the second ending that they tacked on. It kind of went on for an extra 15 minutes, I think.
 
 [00:41:48] Art Bell:  
 Yes, I thought the whole thing was really, really excellent. Is that in our future?
@@ -1037,7 +1037,7 @@ Really?
 There are some other drawbacks that you know. And I try not to focus on you know why we shouldn't have jetpacks, but just where are they and where can I get one or steal one or build one if I need it. But another drawback is that you know it's shooting out superheated steam, so it's really hot. You got to get one of those white Elvis jumpsuits, really flashy, heat resistant, and also it's really loud. So
 
 [01:46:14] Art Bell:  
-Well, yeah, but you know if they had been working on it all this time, it seems to me that we really would have a practical jetpack that probably would give you more than thirty seconds.
+Well, yeah, but you know if they had been working on it all this time, it seems to me that we really would have a practical jetpack that probably would give you more than 30 seconds.
 
 [01:46:25] Daniel H. Wilson:  
 Yeah, I completely believe that too. And in fact, Wendell Moore did get additional funding from DARPA. In 1969, he made another. He made a legitimate jetpack. The Bell Rocket Belt is technically a rocket, so it's technically a rocket pack. He built a jetpack, which was a jet engine on your back, and this thing was more substantial. It was a lot bigger, and it had a you know it had a parachute on it because it lasted. I think, geez, I mean, ten times as long. I mean, a hundred times as long. It lasted maybe a half hour or something.
@@ -1049,7 +1049,7 @@ Wow.
 The problem is again. Well, actually, the problem is that Wendell Moore passed away, had a heart attack, and passed away during the course of this research, which caused the funding to get cut, and then it was, you know, broken down, used in a different flying device, and that was that.
 
 [01:47:18] Art Bell:  
-Half an hour is a long time. Half an hour, thirty minutes, long time.
+Half an hour is a long time. Half an hour, 30 minutes, long time.
 
 [01:47:22] Daniel H. Wilson:  
 Yeah, I think if you want to see it, it appeared in an Ovaltine commercial. So that was the era for that.

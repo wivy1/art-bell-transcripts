@@ -586,7 +586,7 @@ Depending upon your launch windows, but obviously that number is iconized in ter
 Right.
 
 [00:32:30] Richard C. Hoagland:  
-If you believe what Tom Jacobson said in the interviews to you, David, and his brother worked with us for ten years. I mean, this is not rocket science. This is pretty straightforward.
+If you believe what Tom Jacobson said in the interviews to you, David, and his brother worked with us for 10 years. I mean, this is not rocket science. This is pretty straightforward.
 
 [00:32:42] Art Bell:  
 David, I have a question for you. As a journalist, could you follow up and find out who produced this second incredible trailer that is running, and maybe somebody would talk?

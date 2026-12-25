@@ -1264,7 +1264,7 @@ I think that people will become more peaceful, and that they will begin to surre
 Right.
 
 [02:01:56] Russell Targ:  
-When you get quiet, you begin to discover things about yourself and your own noise that makes you a less violent, less aggressive, less materialistic person. And what the Buddhists say is, just give it a try. It's like a lab report. You don't have to believe anything. If you'll just sit down, take a ten-day meditation retreat, where the objective is to sit down and shut up for ten days, it'll change your life because you have a chance to finally boil off your story and get in touch with your non-local awareness. It's a life-changing experience.
+When you get quiet, you begin to discover things about yourself and your own noise that makes you a less violent, less aggressive, less materialistic person. And what the Buddhists say is, just give it a try. It's like a lab report. You don't have to believe anything. If you'll just sit down, take a ten-day meditation retreat, where the objective is to sit down and shut up for 10 days, it'll change your life because you have a chance to finally boil off your story and get in touch with your non-local awareness. It's a life-changing experience.
 
 [02:02:41] Art Bell:  
 Do you think that many millions of people would have any effect on the non-local mind itself? Would there be sort of an awareness of so many more minds?

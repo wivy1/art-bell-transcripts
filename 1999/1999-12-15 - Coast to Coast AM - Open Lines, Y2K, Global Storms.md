@@ -2028,7 +2028,7 @@ They had a thing in the Buffalo News here saying that's called a seiche. That's 
 And it actually pushes it a couple of feet higher on one side than the other.
 
 [02:20:40] Caller 23 (Sean):  
-Right. Actually, Toledo, according to the article here, the lake water in Toledo, Ohio, is actually five feet deeper than it is in Buffalo.
+Right. Actually, Toledo, according to the article here, the lake water in Toledo, Ohio, is actually 5 feet deeper than it is in Buffalo.
 
 [02:20:49] Art Bell:  
 Wow.

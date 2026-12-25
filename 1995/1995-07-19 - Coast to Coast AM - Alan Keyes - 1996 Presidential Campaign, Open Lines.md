@@ -517,7 +517,7 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. E
 [01:03:18] Art Bell:  
 All right, the following is from Timbo in Sun Prairie, Wisconsin, listening to WTDY. "Art, good morning. Are you planning on having your bulletin board system hooked up to the Internet, like Telnet?" The answer is yes. To go on, he says, "I must say you are becoming very popular on the Internet. For your listeners who use computers, I suggest visiting the IRC channel pound sign art dash bell. The dash in the middle, I guess that's pound sign art dash bell. It's full of listeners right now, from coast to coast and beyond. It's a sort of virtual reality feedback session about your show. Ha ha ha! Keep up the good work. OJ guilty? Go, Marcia, go. Susan Smith guilty? Execute," says Timbo, up in Sun Prairie.
 
-Art, have seen the alien photos and caught the interview with the gentleman who has the rights to the film. Interesting that all the creatures were female. Maybe they heard we had freshly cut flowers here on Earth, huh? But that was forty-seven, which brings me to this. After forty-eight years, are we any more prepared to meet our extraterrestrial neighbors or treat their remains with some respect? That's an interesting question.
+Art, have seen the alien photos and caught the interview with the gentleman who has the rights to the film. Interesting that all the creatures were female. Maybe they heard we had freshly cut flowers here on Earth, huh? But that was forty-seven, which brings me to this. After 48 years, are we any more prepared to meet our extraterrestrial neighbors or treat their remains with some respect? That's an interesting question.
 
 There is more news, but I guess I better get started on the on the phone lines. Oh, well. God, there's Waco. I need to comment on Waco. We'll get it in. Let me open the phone lines. There's more. Actually, more than Waco. I, I - it's getting to the point where the amount of research I do. Maybe I need to cut down. It seems like I come in, you know, prepared to do about two shows.
 
@@ -907,7 +907,7 @@ Yes. Well, I've got a little bit more news for you that might kill you a little 
 Great. What?
 
 [01:34:47] Caller 6 (Travis):  
-I knew about this ten years ago.
+I knew about this 10 years ago.
 
 [01:34:52] Art Bell:  
 You did?
@@ -1170,7 +1170,7 @@ That.
 What do they know or not? It doesn't make any difference.
 
 [01:45:37] Caller 8 (Charles):  
-Less than it was, say, thirty years ago. You agree with that?
+Less than it was, say, 30 years ago. You agree with that?
 
 [01:45:39] Caller 9 (DJ):  
 For you, Charlie, there is no law against racism.

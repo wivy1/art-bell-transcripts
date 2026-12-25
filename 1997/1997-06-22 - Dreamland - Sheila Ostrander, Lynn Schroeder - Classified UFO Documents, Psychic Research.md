@@ -5,7 +5,7 @@
 **Topics:** Classified UFO Documents, Psychic Research  
 
 [00:00:02] Lynn Schroeder:  
-Okay, this is fascinating. Also, the man you're talking about was called Břetislav Kafka. He was a very well-known sculptor in Czechoslovakia. He also was a master hypnotist and supposedly had hypnotized over sixteen thousand people, and chose seven of them to be his psychics, or sensitives, as he called them. And he trained these people and kept them in trance, which is why you're not going to do this anymore, for about fourteen to fifteen hours a day for some twenty years, which wasn't perhaps what you might call the most humane approach. But one of his psychics in particular was very good at the moment of death and the moments leading up to it. And they postulated something they called soul fluid. I don't know what it was, but some finer substance. And the psychic would start to say when he'd be taken into sick wards, which one was going to live and which one was going to die, because the soul fluid, so to speak, was withdrawing.
+Okay, this is fascinating. Also, the man you're talking about was called Břetislav Kafka. He was a very well-known sculptor in Czechoslovakia. He also was a master hypnotist and supposedly had hypnotized over sixteen thousand people, and chose seven of them to be his psychics, or sensitives, as he called them. And he trained these people and kept them in trance, which is why you're not going to do this anymore, for about fourteen to fifteen hours a day for some 20 years, which wasn't perhaps what you might call the most humane approach. But one of his psychics in particular was very good at the moment of death and the moments leading up to it. And they postulated something they called soul fluid. I don't know what it was, but some finer substance. And the psychic would start to say when he'd be taken into sick wards, which one was going to live and which one was going to die, because the soul fluid, so to speak, was withdrawing.
 
 [00:00:55] Art Bell:  
 I can't quite hear what you're saying. Soul fluid?
@@ -245,7 +245,7 @@ Who were the research subjects? And in fact, one of the big fights that went on 
 Well, you almost wonder if they have not attempted long distance killing that sort of thing. I've always wondered, for example, if it would not be possible, at a great distance, Saddam Hussein is not one of our favorite guys. All you would have to do is weaken one little blood vessel in the brain, and if you, and then, you know, he'd be gone. Now, I believe that even our government. In fact, I have an easier time these days believing that our government has engaged in this kind of research. This is not your area. You, I know, talk about Russia and the Iron Curtain and all that. But do either one of you know how much we have done in these areas?
 
 [00:22:41] Lynn Schroeder:  
-Yeah, we've done quite a bit. That was what was interesting, Dust. When you're talking about influencing somebody at a distance, it is the premier Russian experiment. They did it for seventy years, like that.
+Yeah, we've done quite a bit. That was what was interesting, Dust. When you're talking about influencing somebody at a distance, it is the premier Russian experiment. They did it for 70 years, like that.
 
 [00:22:51] Art Bell:  
 Remote influencing, right?
@@ -713,7 +713,7 @@ Have heard it, yes.
 Yeah, it's really it does hit the spot. All right. With respect to concentration on and then contact from beyond, a tap on the shoulder. What do you think?
 
 [00:56:49] Lynn Schroeder:  
-I don't know. It could be or it couldn't be. That's one of the problems with this. It's the person themselves. I think has to decide which way they want to go with this. But there is something new that more or less new that we did not get from the Russians, but from some other people, which is electronic way to try to communicate with the dead. And this has been going on in Europe like crazy for. Electronic. Yes, it's called electronic voice phenomena. It's been going on in Europe for about twenty years. It's even on television over there.
+I don't know. It could be or it couldn't be. That's one of the problems with this. It's the person themselves. I think has to decide which way they want to go with this. But there is something new that more or less new that we did not get from the Russians, but from some other people, which is electronic way to try to communicate with the dead. And this has been going on in Europe like crazy for. Electronic. Yes, it's called electronic voice phenomena. It's been going on in Europe for about 20 years. It's even on television over there.
 
 [00:57:17] Art Bell:  
 Is this the business where you take a tape recorder?

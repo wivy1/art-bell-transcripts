@@ -210,7 +210,7 @@ Yeah, there was there was a creep meter, and creep meters are they measure the t
 Sure,
 
 [00:15:14] Charles Watson:  
-I mean a a centimeter surge really isn't a whole lot, but but what happened was is there was something like seventeen centimeters that surged during a brief two to three week period down near South Fremont someplace. I forget exactly where, but it was oh something like 2,000% over normal, and people got kind of concerned. There, one one report said that a utility line a a water water line was fractured during this surge.
+I mean a a centimeter surge really isn't a whole lot, but but what happened was is there was something like 17 centimeters that surged during a brief two to three week period down near South Fremont someplace. I forget exactly where, but it was oh something like 2,000% over normal, and people got kind of concerned. There, one one report said that a utility line a a water water line was fractured during this surge.
 
 [00:15:47] Art Bell:  
 That, that's nothing. People feel though, because
@@ -315,7 +315,7 @@ Yeah.
 I I get information from you, boom, just like that. Oh, by the way, this Aleutian quake, how deep was it?
 
 [00:22:23] Charles Watson:  
-Well, there have been two estimates, both of which are really shallow. USGS put it at about six kilometers. Thrusting kind of earthquake, that's really shallow. I can't see those boys on a deck, you know, standing on their feet. So, but the the Harvard group put it at about 24 kilometers, which probably may be more realistic. Anyway, it it ruptured 100 miles. Okay.
+Well, there have been two estimates, both of which are really shallow. USGS put it at about 6 kilometers. Thrusting kind of earthquake, that's really shallow. I can't see those boys on a deck, you know, standing on their feet. So, but the the Harvard group put it at about 24 kilometers, which probably may be more realistic. Anyway, it it ruptured 100 miles. Okay.
 
 [00:22:50] Art Bell:  
 Wow.
@@ -3456,7 +3456,7 @@ I've got more on this in a moment.
 Watson.
 
 [03:08:13] Art Bell:  
-Let's continue with this for a moment, shall we? The Kevorkian business-I'm no great fan of Kevorkians-that's for sure. And I don't think his way is the way. I think what he's doing is trying to create a debate. He certainly accomplished that. I do think that my life is my own. And toward the end, if I decided that I wasn't going to-well, look at our Medicare budget. Everybody's out there freaking out over Medicare right now. One third of the total, $200 billion yearly expenditure in Medicare is spent in the last ten days of anybody's life. The last ten days, keeping them awake, many times not even awake, not conscious, but alive, ticking, drawing like the chupacabra draws blood from a goat. The money from the family and the heirs and the estate, and keeping them alive for what? 
+Let's continue with this for a moment, shall we? The Kevorkian business-I'm no great fan of Kevorkians-that's for sure. And I don't think his way is the way. I think what he's doing is trying to create a debate. He certainly accomplished that. I do think that my life is my own. And toward the end, if I decided that I wasn't going to-well, look at our Medicare budget. Everybody's out there freaking out over Medicare right now. One third of the total, $200 billion yearly expenditure in Medicare is spent in the last 10 days of anybody's life. The last 10 days, keeping them awake, many times not even awake, not conscious, but alive, ticking, drawing like the chupacabra draws blood from a goat. The money from the family and the heirs and the estate, and keeping them alive for what? 
 
 Now, I think it should be a person's choice. You want to spend all your money to stay alive a few more days? That's fine. You go right ahead and do it. I might make a different choice, and I'm not even saying I would, but I would say, don't try and stand in my way, or you might be tread upon as you try, and and certainly the government shouldn't. If I decide that I'm going to end my life because I'm in horrible mind wracking pain, or even if I decide that my life has lost its usefulness and I wish to end it, I know you might say I'm wrong, but I don't. I don't care. It's my life. It's not yours. It's not President Clinton's. It's not the the want to be President Dole's. It's my life for whatever that's worth, and I will make that decision. Simple as that. 
 

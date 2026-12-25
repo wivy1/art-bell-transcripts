@@ -3980,7 +3980,7 @@ This is Rick from Reno area. I want to know if you want some more particulars on
 Yes, Rick, I do.
 
 [03:11:02] Caller 46 (Rick):  
-Okay, it's Mailin Stafford. She's three and a half years old, Asian female. She looks Spanish. Thirty-three pounds, very thin, brown hair, brown eyes, a gap in the bottom teeth. Excuse me, wearing blue shirt with cartoon characters and pink pajama bottoms.
+Okay, it's Mailin Stafford. She's three and a half years old, Asian female. She looks Spanish. 33 pounds, very thin, brown hair, brown eyes, a gap in the bottom teeth. Excuse me, wearing blue shirt with cartoon characters and pink pajama bottoms.
 
 [03:11:25] Art Bell:  
 Okay. And then the description of her mother being in the shower at the time is accurate?

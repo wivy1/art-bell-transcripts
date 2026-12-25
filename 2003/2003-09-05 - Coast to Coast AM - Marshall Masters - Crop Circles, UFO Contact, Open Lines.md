@@ -758,7 +758,7 @@ What did they tell me?
 That's right.
 
 [00:58:40] Caller 4:  
-Well, I had to make it down to the beach, way, way far away, about four miles towards Pacifica, Daly City, to get far away from people. So I'm walking, exhausted. I took a nap. Right as there were three crafts, you know, following me, and I knew I was going to make contact. So you know, I just wait. Right, and
+Well, I had to make it down to the beach, way, way far away, about 4 miles towards Pacifica, Daly City, to get far away from people. So I'm walking, exhausted. I took a nap. Right as there were three crafts, you know, following me, and I knew I was going to make contact. So you know, I just wait. Right, and
 
 [00:59:06] Art Bell:  
 In the interest of time, try and answer my question. What did they tell you?
@@ -1046,7 +1046,7 @@ Hi there. Last week, George Noory had an update interview with Robert Felix, the
 Ah, yes.
 
 [01:14:56] Caller 9 (Olin):  
-He said that the Tuvalu Islands are nine feet above sea level, and they started measuring seawater level and found out that the water level has gone down two and a quarter inches in the last few years. Now I think
+He said that the Tuvalu Islands are 9 feet above sea level, and they started measuring seawater level and found out that the water level has gone down two and a quarter inches in the last few years. Now I think
 
 [01:15:10] Art Bell:  
 I don't think I'd want to live on an island named Tuteloo. I mean, it just sounds like bye guy.
@@ -1807,7 +1807,7 @@ This happened in Gaithersburg, Maryland.
 Okay.
 
 [01:52:37] Caller 20 (Gary):  
-I noticed a wobbly, wavy ripple effect, like water, and all of a sudden, a elongated opening appeared in the lower section of the craft, and a very bright, white, intense light came out of it. And then, a larger opening then appeared, and then a very small ramp elongated out of the craft to the ground. Immediately, and from my thirty years of research since that encounter, I can honestly say that the occupant that departed the craft was a typical gray, very short, large head, dark eyes. Approached us and stopped within ten feet of us, and then I also noticed two other humanoid forms on each side of the doorway peering out, and they appeared to be wearing jumpsuits. they had long hair. I couldn't distinguish the color. It was pretty dark, even though they were in the white, very bright white light. But anyway, the occupant of the craft basically immediately gave me, I imagine, telepathically because I didn't see its mouth move, and its mouth was no more than a slit. Gave me an equation. and then immediately, I would say within thirty seconds, panicked and turned and literally ran back into the craft. And according to the people that are investigating my cases currently,
+I noticed a wobbly, wavy ripple effect, like water, and all of a sudden, a elongated opening appeared in the lower section of the craft, and a very bright, white, intense light came out of it. And then, a larger opening then appeared, and then a very small ramp elongated out of the craft to the ground. Immediately, and from my 30 years of research since that encounter, I can honestly say that the occupant that departed the craft was a typical gray, very short, large head, dark eyes. Approached us and stopped within ten feet of us, and then I also noticed two other humanoid forms on each side of the doorway peering out, and they appeared to be wearing jumpsuits. they had long hair. I couldn't distinguish the color. It was pretty dark, even though they were in the white, very bright white light. But anyway, the occupant of the craft basically immediately gave me, I imagine, telepathically because I didn't see its mouth move, and its mouth was no more than a slit. Gave me an equation. and then immediately, I would say within 30 seconds, panicked and turned and literally ran back into the craft. And according to the people that are investigating my cases currently,
 
 [01:54:23] Art Bell:  
 You've got the
@@ -2292,10 +2292,7 @@ Yes,
 The cat. You mean? That poor cat. It's that second one that gets me.
 
 [02:20:13] Caller 27 (Mark):  
-I know,
-
-[02:20:14] Caller 27 (Mark):  
-Huh?
+I know, huh?
 
 [02:20:14] Art Bell:  
 Yeah.
@@ -2664,7 +2661,7 @@ Boy, I tell you, that's a scary sound. I tell you.
 It is, yes.
 
 [02:34:42] Caller 32 (Frank):  
-Well, I tell you, I got a story about I was I was visited by aliens. Last summer, I was out that in the backyard, and and I got there's just lights. It was late at night. There's lights going all around, and pretty soon, what happened is is they started to converge right in right in the middle, and they came down and it was like a ship, and landed right in my field. I got about ten acres out there.
+Well, I tell you, I got a story about I was I was visited by aliens. Last summer, I was out that in the backyard, and and I got there's just lights. It was late at night. There's lights going all around, and pretty soon, what happened is is they started to converge right in right in the middle, and they came down and it was like a ship, and landed right in my field. I got about 10 acres out there.
 
 [02:35:11] Art Bell:  
 Yes, sir.

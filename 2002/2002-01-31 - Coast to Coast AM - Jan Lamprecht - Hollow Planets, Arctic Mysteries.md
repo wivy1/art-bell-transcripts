@@ -86,7 +86,7 @@ This is causing heat and that's where your volcano your lava is coming from.
 All right, and you say 20 miles, right? You said 20 miles.
 
 [00:12:38] Jan Lamprecht:  
-Twenty miles is not much.
+20 miles is not much.
 
 [00:12:40] Art Bell:  
 Well, how far have we drilled into the earth? I've heard reports of the Russians going that we went 30,000 feet, maybe, and the Russians have gone farther than that, but not much farther. So, do you know how far we've gone into the earth?

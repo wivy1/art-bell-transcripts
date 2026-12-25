@@ -1370,7 +1370,7 @@ No, but that's a weather-related thing, Art.
 Weather-related? That's a weather-related anomaly. Which sea lately has parted because of any weather that we know of?
 
 [01:15:31] Caller 8:  
-Well, I can't really tell you, but the sea was only six inches tall.
+Well, I can't really tell you, but the sea was only 6 inches tall.
 
 [01:15:36] Art Bell:  
 Well, I wouldn't
@@ -2594,7 +2594,7 @@ No, that's really the strange thing. You know, pictures candid on the wall, stuf
 Which is why because what you were directly in its line or in the waves or
 
 [01:57:19] Art Bell:  
-Well a lot closer to it. In other words, they it scared the you know what out of people in Vegas and we are 65 miles west of there and eight miles from the California border, and it occurred in the California desert, the high desert.
+Well a lot closer to it. In other words, they it scared the you know what out of people in Vegas and we are 65 miles west of there and 8 miles from the California border, and it occurred in the California desert, the high desert.
 
 [01:57:31] Caller 20 (Terry):  
 Right, thank God for that. Well, I mean maybe not for you but for L.A. the Sherman you know the Northridge quake.

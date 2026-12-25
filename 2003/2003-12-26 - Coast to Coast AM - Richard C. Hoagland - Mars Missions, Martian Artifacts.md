@@ -620,7 +620,7 @@ It literally got there safely. It's in perfect health. It carries among its inst
 Okay.
 
 [00:37:51] Richard C. Hoagland:  
-For the first time in the history of the space program, Art, mankind, the Europeans this time have sent a real radar to Mars. And what it's going to do is to probe up to three miles beneath the surface, looking at the whole globe over the next couple of years.
+For the first time in the history of the space program, Art, mankind, the Europeans this time have sent a real radar to Mars. And what it's going to do is to probe up to 3 miles beneath the surface, looking at the whole globe over the next couple of years.
 
 [00:38:11] Art Bell:  
 So then one would presume they would find very quickly the Martian cities.
@@ -956,7 +956,7 @@ He's inside JPL. He is working for the MRO project. He is a senior engineer on t
 Okay,
 
 [00:56:15] Richard C. Hoagland:  
-Which is the Mars Reconnaissance Orbiter, which is the next NASA mission, unmanned mission, going into orbit around Mars in 2005, and it will be able to photograph in color and in stereo, Art, objects five inches across.
+Which is the Mars Reconnaissance Orbiter, which is the next NASA mission, unmanned mission, going into orbit around Mars in 2005, and it will be able to photograph in color and in stereo, Art, objects 5 inches across.
 
 [00:56:34] Art Bell:  
 And what say your source?
@@ -1226,7 +1226,7 @@ Notice how regular it looks. Notice how geometric it looks.
 It does. Yes.
 
 [01:12:32] Richard C. Hoagland:  
-Right. So then we go to the next picture. This is now an image from Mars Odyssey that was taken oh a couple of years ago, maybe a year and a half ago, and it demonstrated that there was all kinds of symmetries in this D&M pyramid. By the way, the scale, the short sides are about a mile long, and the long side is almost two miles long, not counting the red extension up above, which shows now there's a platform.
+Right. So then we go to the next picture. This is now an image from Mars Odyssey that was taken oh a couple of years ago, maybe a year and a half ago, and it demonstrated that there was all kinds of symmetries in this D&M pyramid. By the way, the scale, the short sides are about a mile long, and the long side is almost 2 miles long, not counting the red extension up above, which shows now there's a platform.
 
 [01:13:04] Art Bell:  
 Right,
@@ -1619,7 +1619,7 @@ And this kind of took Ross aback, because obviously he had never really come up 
 Richard, why would our Martian origins make us grander than if you took the literal meaning of Genesis?
 
 [01:35:58] Richard C. Hoagland:  
-Well, I'm speaking now directly to what the data is saying. For someone to build an inhabited structure a mile on a side, two miles long,
+Well, I'm speaking now directly to what the data is saying. For someone to build an inhabited structure a mile on a side, 2 miles long,
 
 [01:36:09] Art Bell:  
 Yes,
@@ -2906,7 +2906,7 @@ Indeed.
 One of the things that we found over the years in looking at this physics is that there are potential explanations that are alternatives to evolution for the biology that we see in the fossil record here on planet Earth. When it comes to Homo sapiens, it's very clear now that we have not been left alone. That there has been something happening. I mean, this is the story of *2001*. That something from outside has influenced our evolution, as it were. And the only thing now left is to figure out exactly what did happen and who was involved. Major parts of this story, I think, are on Mars and on the Moon, and in the rest of the solar system. And if we can ever get some honest scientists and government people in charge of the space program to tell us what they're really finding, we'll know a lot more of the story. But if we're continually, you know, kept in the dark politically, then scientifically we can make no progress. And that's why we've got to solve the politics first.
 
 [02:48:32] Art Bell:  
-All right, Richard, I would like to give you another chance. I, you know, the debate that occurred with Dr. Ross and many others. How many hours of tapes? Thirteen hours. Thirteen hours of tapes. That would be very very interesting. I'm looking forward to getting my copies of them, Richard. So those who would like to get copies of the tapes would do so by calling a magical 800 number, right?
+All right, Richard, I would like to give you another chance. I, you know, the debate that occurred with Dr. Ross and many others. How many hours of tapes? 13 hours. 13 hours of tapes. That would be very very interesting. I'm looking forward to getting my copies of them, Richard. So those who would like to get copies of the tapes would do so by calling a magical 800 number, right?
 
 [02:48:59] Richard C. Hoagland:  
 Yep.
@@ -2939,7 +2939,7 @@ Well, it's on the Enterprise Mission website. Just go to `www.enterprisemission.
 Oh, you found it.
 
 [02:49:27] Richard C. Hoagland:  
-1-800-350-4639. 1-800-350-4639, and you can still go to Enterprise and copy it down at your leisure. And as I said during the month of January, I will finish editing with Lauri Hakola, who is my editor, who is a stunningly talented guy. This thirteen hours, and I guarantee you will not be disappointed.
+1-800-350-4639. 1-800-350-4639, and you can still go to Enterprise and copy it down at your leisure. And as I said during the month of January, I will finish editing with Lauri Hakola, who is my editor, who is a stunningly talented guy. This 13 hours, and I guarantee you will not be disappointed.
 
 [02:49:52] Art Bell:  
 All right, I tell you what I would like to do, Richard. In addition to that, now I give you a great big fat plug, right?

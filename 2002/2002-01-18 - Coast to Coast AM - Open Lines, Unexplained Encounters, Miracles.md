@@ -253,7 +253,7 @@ Now you're hurting the animal.
 They're saying. Think they're saying, "Shot that thing."
 
 [00:36:58] Art Bell:  
-You know. You know what? What was that? You know. You know. I said. You know what my comment is. He didn't. That dog wasn't even fazed with the four hundred thousand volts, but that harmonica that hurt. That obviously put that poor animal into pain. Oh boy, the nighttime. Wildcard line. You are on the air. Hello.
+You know. You know what? What was that? You know. You know. I said. You know what my comment is. He didn't. That dog wasn't even fazed with the 400,000 volts, but that harmonica that hurt. That obviously put that poor animal into pain. Oh boy, the nighttime. Wildcard line. You are on the air. Hello.
 
 [00:37:29] Caller 5 (Richard):  
 Hi.
@@ -889,7 +889,7 @@ And that I just kind of wanted to add to that and validate it too.
 Well, it means something. I'm unwilling to believe that it's sort of the brain shutting down. Baloney. These stories are too consistent. They're seeing people that they've never seen before-total strangers-in the physical, as you point out, in hallways, in the room where they are. They're seeing them all around them. No, no, this means something.
 
 [01:17:10] Caller 17:  
-Absolutely. Another kind of weird thing are is when I was very young, we had a close friend of the family who lived with my grandparents, and my brother woke up one morning. He couldn't have been more than five years old, and said, "I saw Clinton flying." We got a call twenty minutes later that he had passed away that night.
+Absolutely. Another kind of weird thing are is when I was very young, we had a close friend of the family who lived with my grandparents, and my brother woke up one morning. He couldn't have been more than five years old, and said, "I saw Clinton flying." We got a call 20 minutes later that he had passed away that night.
 
 [01:17:37] Art Bell:  
 Who's Clinton?

@@ -495,7 +495,7 @@ I don't know. I broke mine. Where'd you break it?
 Right at the elbow. I broke. Matter of fact, I have pins right now in my elbow.
 
 [00:33:07] Art Bell:  
-Really? I broke mine two inches above the elbow.
+Really? I broke mine 2 inches above the elbow.
 
 [00:33:11] Albert Taylor:  
 Ah.

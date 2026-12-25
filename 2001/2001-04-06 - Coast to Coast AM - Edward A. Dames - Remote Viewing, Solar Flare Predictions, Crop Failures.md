@@ -641,7 +641,7 @@ Yeah, really. Yeah. It was rather comical because I didn't, you know, I was thin
 Yeah.
 
 [00:39:57] Caller 7 (Scott):  
-And then, and then just another road trip. I'm just north of Edwards, or I mean, when George Air Force Base was there back in '87, I'm just north there, about eight miles. And after I saw that, I kept my eyes peeled north.
+And then, and then just another road trip. I'm just north of Edwards, or I mean, when George Air Force Base was there back in '87, I'm just north there, about 8 miles. And after I saw that, I kept my eyes peeled north.
 
 [00:40:14] Art Bell:  
 And.

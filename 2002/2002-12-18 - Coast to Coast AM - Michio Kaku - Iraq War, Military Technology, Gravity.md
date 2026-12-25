@@ -19,7 +19,7 @@ This, I think, is in view of the war and what's going on with the scientists who
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:37] Art Bell:  
-It is indeed, and I thought, yes, we might have a little chat about war, perhaps. If you're interested, those are the numbers, and we'll be in open lines in the next thirty minutes. Then comes one of the greatest minds in the world right now, Dr. Michio Kaku, and we're going to talk to him of many, many things, very many interesting things, and I'm sure war as well. Stay right there. All right, here we go into the night. If you're ready, on the wild card line, you're on the air. Hello.
+It is indeed, and I thought, yes, we might have a little chat about war, perhaps. If you're interested, those are the numbers, and we'll be in open lines in the next 30 minutes. Then comes one of the greatest minds in the world right now, Dr. Michio Kaku, and we're going to talk to him of many, many things, very many interesting things, and I'm sure war as well. Stay right there. All right, here we go into the night. If you're ready, on the wild card line, you're on the air. Hello.
 
 [00:23:13] Caller 1 (Nick):  
 Yes, this is Nick, Los Angeles.

@@ -239,7 +239,7 @@ Well, anything's possible. Listen, you are a listener, obviously to 77 WABC. Do 
 Oh yeah, he's funny.
 
 [00:34:46] Art Bell:  
-Yeah, he's funny. Curtis is real funny. Listen to this: reputed mafia members indicted in murder attempt on talk radio host. After twelve years, John Gotti Jr. has been indicted for planning the attempted hit on WABC talk show host Curtis Sliwa. Three other reputed mafia members were also indicted along with him for attempted murder. All picked up last night. This is a few days ago now, except for Gotti, who is still in prison for earlier crimes. It was June of 1992 when Curtis was coming to work at WABC to do his morning show around 5 a.m. Got in cab outside his Greenwich Village apartment. A masked gunman was hiding in the front seat. Rose up and shot Curtis five times in the lower abdomen. While Curtis struggled with the gun, the cab wrecked into the curb. While Curtis crawled out of the back window, rather bleeding, hope hoping yet I guess yelling as best he could for help. The gunman and cab driver, apparently both mafia hitmen, ran off thinking that he was a dead man. Well, Curtis wasn't dead, and to this very day is on WABC in New York. I met him when I was there. Curtis and I had sort of a little tiff going for a while about certain hours of airtime. So that's little history on Curtis. Wildcard Line, you're on the air. Hello.
+Yeah, he's funny. Curtis is real funny. Listen to this: reputed mafia members indicted in murder attempt on talk radio host. After 12 years, John Gotti Jr. has been indicted for planning the attempted hit on WABC talk show host Curtis Sliwa. Three other reputed mafia members were also indicted along with him for attempted murder. All picked up last night. This is a few days ago now, except for Gotti, who is still in prison for earlier crimes. It was June of 1992 when Curtis was coming to work at WABC to do his morning show around 5 a.m. Got in cab outside his Greenwich Village apartment. A masked gunman was hiding in the front seat. Rose up and shot Curtis five times in the lower abdomen. While Curtis struggled with the gun, the cab wrecked into the curb. While Curtis crawled out of the back window, rather bleeding, hope hoping yet I guess yelling as best he could for help. The gunman and cab driver, apparently both mafia hitmen, ran off thinking that he was a dead man. Well, Curtis wasn't dead, and to this very day is on WABC in New York. I met him when I was there. Curtis and I had sort of a little tiff going for a while about certain hours of airtime. So that's little history on Curtis. Wildcard Line, you're on the air. Hello.
 
 [00:36:20] Caller 6 (Kevin):  
 Hey, Art. How you doing?
@@ -551,7 +551,7 @@ Same as one I saw.
 Yeah, you saw one similar to that, then?
 
 [01:03:17] Art Bell:  
-Oh, yes, indeed. And I would describe it as defying gravity. Flight requires a speed that would sustain something of that size in the air, right? You know, with enough air going over it. Right, the airlifter on the wing, thirty miles an hour or so. And anyway, Jim, listen, I want to thank you for the report.
+Oh, yes, indeed. And I would describe it as defying gravity. Flight requires a speed that would sustain something of that size in the air, right? You know, with enough air going over it. Right, the airlifter on the wing, 30 miles an hour or so. And anyway, Jim, listen, I want to thank you for the report.
 
 [01:03:35] Caller 10 (Jim):  
 Oh, you bet.
@@ -1457,7 +1457,7 @@ Absolutely, and that's my objective. Art, the philosophy of the National UFO Rep
 But Peter, if you were able to resolve relatively small things, and you were seeing what our military is seeing with regard to what passes over our skies and our airspace up above where there's even any air, then, and you're dispensing that information in real time, then you're giving that information virtually to everybody, including other countries and whatever.
 
 [02:48:34] Peter Davenport:  
-Yeah. Yeah, that's a national defense issue. Perhaps if we don't do it in real time, but there's a time delay of a few minutes or whatever, we can avoid that problem. But one of the interesting angles, an interesting facet to what I've proposed, is for the last fifty years, half a century, we mere citizens and mere UFO investigators have pleaded with organizations like Cheyenne Mountain, the Air Defense Command, for information about UFOs.
+Yeah. Yeah, that's a national defense issue. Perhaps if we don't do it in real time, but there's a time delay of a few minutes or whatever, we can avoid that problem. But one of the interesting angles, an interesting facet to what I've proposed, is for the last 50 years, half a century, we mere citizens and mere UFO investigators have pleaded with organizations like Cheyenne Mountain, the Air Defense Command, for information about UFOs.
 
 [02:49:14] Art Bell:  
 Yes.

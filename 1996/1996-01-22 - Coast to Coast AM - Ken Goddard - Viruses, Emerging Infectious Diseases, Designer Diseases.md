@@ -13,7 +13,7 @@ All right, now a quick fax. Art, we've lived in the Phoenix area, known as the V
 Yeah, I I love the desert. That was my first duty assignment of the Riverside, San Bernardino County Sheriff's Department. I spent a lot of time out in the desert doing crime scene work, and early in the morning, there I don't think there's anything more beautiful than the desert. But it's so fragile, so easily destroyed.
 
 [00:01:40] Art Bell:  
-You know, you know where I am. I'm in a little place called Pahrump, Nevada, about sixty-five miles west of Las Vegas. Ah,
+You know, you know where I am. I'm in a little place called Pahrump, Nevada, about 65 miles west of Las Vegas. Ah,
 
 [00:01:47] Ken Goddard:  
 Okay.

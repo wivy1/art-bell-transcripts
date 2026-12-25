@@ -53,7 +53,7 @@ And it was approximately nine ten p.m. And our flight path crosses the northeast
 Right.
 
 [00:03:48] Carolyn:  
-And I was serving first class, and as I was bent over serving one A, which is on the left side of the aircraft, I noticed that my eyes indicated this movement coming up on us. I'd say at least seven hundred miles an hour, which was faster quite a bit than we what we were doing, which is something I very rarely ever see, if anything. And
+And I was serving first class, and as I was bent over serving one A, which is on the left side of the aircraft, I noticed that my eyes indicated this movement coming up on us. I'd say at least 700 miles an hour, which was faster quite a bit than we what we were doing, which is something I very rarely ever see, if anything. And
 
 [00:04:09] Art Bell:  
 Probably something you don't want to see.
@@ -1652,7 +1652,7 @@ Right, Tom. A question: Will these, a smaller pieces that have been orbiting and
 Yeah, they already are. They already are, and you can tell that they came from orbit because of roll marks. You can see the trail where they came in and skid or rolled across the surface.
 
 [02:22:18] Richard C. Hoagland:  
-There are furrows going halfway around the moon, and then you come to this huge big boulder, which is really a small mountain because Eros is like twenty miles across or twenty miles long.
+There are furrows going halfway around the moon, and then you come to this huge big boulder, which is really a small mountain because Eros is like 20 miles across or 20 miles long.
 
 [02:22:27] Tom Van Flandern:  
 A year ago, I said exploded planet hypothesis will predict that we'll see roll marks leading up to boulders, and the very first image from orbit showed a big crater on Eros with a trail starting out on the plain of Eros, going up the side of a crater wall, down the inside, and ending in a boulder in the crater.

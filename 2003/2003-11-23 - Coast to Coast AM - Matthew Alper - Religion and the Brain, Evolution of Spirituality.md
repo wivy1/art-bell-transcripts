@@ -1261,7 +1261,7 @@ No, it was pretty much to my own to figure this stuff out.
 That you're rebelling from nothing like that.
 
 [01:56:52] Matthew Alper:  
-No, I wasn't even rebelling. I if anything, I was just very curious, and I wanted to get to the bottom of you know, is there life? Really, for me, it was like, is there life after death? I remember when I first conceived as a child of my own mortality-that like I'm gonna die-it shook me to the bone. I couldn't, you know, I hyperventilated in front of my mother for ten minutes. I couldn't catch my breath.
+No, I wasn't even rebelling. I if anything, I was just very curious, and I wanted to get to the bottom of you know, is there life? Really, for me, it was like, is there life after death? I remember when I first conceived as a child of my own mortality-that like I'm gonna die-it shook me to the bone. I couldn't, you know, I hyperventilated in front of my mother for 10 minutes. I couldn't catch my breath.
 
 [01:57:16] Art Bell:  
 Do you honestly believe, Matthew, that you've given your nemesis, the paranormal, a fair study before rejecting it?

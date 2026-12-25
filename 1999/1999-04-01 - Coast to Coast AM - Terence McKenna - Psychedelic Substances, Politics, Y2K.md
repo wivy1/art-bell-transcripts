@@ -396,7 +396,7 @@ Well, go to a party, of course.
 Really? You're gonna go to a party, really?
 
 [01:04:45] Terence McKenna:  
-Well, fortunately, the party is only about three miles away. I can, I assume, I can fight my way back here in the confusion afterwards.
+Well, fortunately, the party is only about 3 miles away. I can, I assume, I can fight my way back here in the confusion afterwards.
 
 [01:04:55] Art Bell:  
 Did you know, Terence, the Communist Chinese government has ordered all of the management personnel of all of the airlines to be in the air in a Chinese aircraft, flying the 31st into the 1st. An interesting-

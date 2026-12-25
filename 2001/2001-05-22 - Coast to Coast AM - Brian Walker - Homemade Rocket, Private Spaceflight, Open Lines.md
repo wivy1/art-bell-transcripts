@@ -1457,10 +1457,10 @@ It just yeah, it's a series of little stays that allow, over a period of about t
 From the moment you launch until the moment you touch down, what roughly would you calculate would be the total flight time?
 
 [01:41:32] Brian Walker:  
-It should be about fifteen minutes.
+It should be about 15 minutes.
 
 [01:41:34] Art Bell:  
-Fifteen minutes, and most of that will be pretty good.
+15 minutes, and most of that will be pretty good.
 
 [01:41:37] Brian Walker:  
 That'll mostly be underneath the parachute. I mean, the single- If you look at the different phases, like the power phase, the coast phase, the descent phase, the longest one particular phase will probably be the time underneath the parachute, depending on how high I open.
@@ -1709,7 +1709,7 @@ Because the only part that I have to do, I know I need to be able to launch the 
 Yes.
 
 [01:58:04] Brian Walker:  
-Once I get up there, okay, true, there's no air up there. Well, if you go two inches under water, there's no air down there either.
+Once I get up there, okay, true, there's no air up there. Well, if you go 2 inches under water, there's no air down there either.
 
 [01:58:11] Art Bell:  
 That's right.
@@ -1931,7 +1931,7 @@ And I think the idea of going to Mars is great, but personally, I think we shoul
 Oh, no disagreement for me. But again, the question really is, how do you think NASA will handle the- I don't know. It's kind of it's a sure embarrassment for them.
 
 [02:06:29] Brian Walker:  
-Well, if I went up and knocked on the door of the International Space Station with a bottle of vodka and caviar and said, "Hey, let me in." I can understand them really, really having a cow at that point. But going up thirty-five miles and coming back down, you know, there'll probably be very little that they will actually say.
+Well, if I went up and knocked on the door of the International Space Station with a bottle of vodka and caviar and said, "Hey, let me in." I can understand them really, really having a cow at that point. But going up 35 miles and coming back down, you know, there'll probably be very little that they will actually say.
 
 [02:06:50] Art Bell:  
 Well, I mean, they did the rough equivalent of that, and what did it cost them?
@@ -2090,7 +2090,7 @@ What about the impact?
 Well, the impact is going to be similar to a skydiver landing.
 
 [02:14:23] Caller 8:  
-Yeah, I did that already, so I knew what that. It's like jumping off a truck at eight miles an hour or something.
+Yeah, I did that already, so I knew what that. It's like jumping off a truck at 8 miles an hour or something.
 
 [02:14:28] Brian Walker:  
 Well, not
@@ -2837,7 +2837,7 @@ United States and other places around the world have specific launch locations, 
 Oh, that you might start World War III is what he's asking.
 
 [02:49:40] Brian Walker:  
-I won't be going high enough to be able to trigger early warning. In fact, my heat signature probably wouldn't even be, since I'm using steam, probably wouldn't even be detectable from space. But this is going to be such a publicized event, and it's going to be happening within such a very small territorial area. Because, stop and think about it again. Thirty-five miles seems so high, but if you think about how far thirty-five miles is, it's not really that far in the grand scale of things.
+I won't be going high enough to be able to trigger early warning. In fact, my heat signature probably wouldn't even be, since I'm using steam, probably wouldn't even be detectable from space. But this is going to be such a publicized event, and it's going to be happening within such a very small territorial area. Because, stop and think about it again. 35 miles seems so high, but if you think about how far 35 miles is, it's not really that far in the grand scale of things.
 
 [02:50:08] Art Bell:  
 Nevertheless, we have very sensitive satellites, so the Russians. Oh well. I mean, wouldn't you feel horrible if you got right up there to the highest point and you saw all of these rockets in the boost phase down below you?
@@ -3455,7 +3455,7 @@ Having the money, having the time, having the skills. You know, building my litt
 Oh my gosh!
 
 [03:21:42] Brian Walker:  
-And I lived there '86 and '87, building a little two-man recreational submarine. And it was designed to just take two people below the surface in an airtight bubble, and then there was a large tail that stuck up the back to a float. So once you got to an eye level depth of about four feet underwater, the float stopped on the surface and kept you suspended there.
+And I lived there '86 and '87, building a little two-man recreational submarine. And it was designed to just take two people below the surface in an airtight bubble, and then there was a large tail that stuck up the back to a float. So once you got to an eye level depth of about 4 feet underwater, the float stopped on the surface and kept you suspended there.
 
 [03:22:00] Art Bell:  
 Did it work?
@@ -3518,7 +3518,7 @@ Yes and no. The budget's gone up a bit. For instance, I had never really put in 
 I see. Larry in Santa Clara asks via computer, "Art, at what minimum altitude would Brian call the launch a success?"
 
 [03:26:52] Brian Walker:  
-I mean, if I went to a certain point and came back. Yes. Well, I'll tell you what. If I launched this thing and it actually went up and only went to, well, I would call it a success if I got thirty-five miles high and come back. I will call it a. I'm trying to think of a word that would be not success, but not anything close to failure. If this thing goes twenty miles high, I'm going to be probably just exactly as thrilled as I'd be if it went 35, and I'd probably feel the same way if it went 10 miles, and if the thing went up 5,000 feet, and I still managed to make it down safely and walk away, I probably have just as much of a feeling of pride as if I'd gone the full distance.
+I mean, if I went to a certain point and came back. Yes. Well, I'll tell you what. If I launched this thing and it actually went up and only went to, well, I would call it a success if I got 35 miles high and come back. I will call it a. I'm trying to think of a word that would be not success, but not anything close to failure. If this thing goes 20 miles high, I'm going to be probably just exactly as thrilled as I'd be if it went 35, and I'd probably feel the same way if it went 10 miles, and if the thing went up 5,000 feet, and I still managed to make it down safely and walk away, I probably have just as much of a feeling of pride as if I'd gone the full distance.
 
 [03:27:39] Art Bell:  
 Is there any chance that you could go significantly higher than you think you're going to go? In other words, that without a full bore test, what if you went a lot higher than you thought?

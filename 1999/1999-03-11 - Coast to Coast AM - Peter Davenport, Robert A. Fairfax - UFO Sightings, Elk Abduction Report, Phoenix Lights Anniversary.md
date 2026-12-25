@@ -2444,10 +2444,10 @@ I said another truck crossing the wilds of the north.
 Yeah, yeah, you hit the nail right on the head that time. Yeah, yeah, I'm up here in northern Alberta. A longtime listener, Art. I really enjoy your program. Listen, Art, you used to be a disc jockey, did you not?
 
 [02:46:17] Art Bell:  
-Yes. Spinning records for twenty years.
+Yes. Spinning records for 20 years.
 
 [02:46:19] Caller 19:  
-For twenty years.
+For 20 years.
 
 [02:46:20] Art Bell:  
 Yep.

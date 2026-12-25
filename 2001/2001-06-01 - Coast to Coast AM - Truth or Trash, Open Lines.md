@@ -5266,7 +5266,7 @@ I have a shadow person story, as a matter of fact.
 Okay.
 
 [03:24:33] Caller 100:  
-I've actually had this experience since I've been a small child, and it's about six feet tall, and darker than anything I've ever seen, as far as black. It's really wild.
+I've actually had this experience since I've been a small child, and it's about 6 feet tall, and darker than anything I've ever seen, as far as black. It's really wild.
 
 [03:24:49] Art Bell:  
 How old are you? How old are you now?
@@ -5284,7 +5284,7 @@ Seen it since I was about six.
 Okay. And it's 6 feet tall.
 
 [03:24:59] Caller 100:  
-Yeah, it's good, even six feet.
+Yeah, it's good, even 6 feet.
 
 [03:25:02] Art Bell:  
 Most shadow people have been said, you know, are said to be small. Yours is a really big one.

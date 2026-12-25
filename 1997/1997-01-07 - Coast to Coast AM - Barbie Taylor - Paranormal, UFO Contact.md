@@ -2971,7 +2971,7 @@ Well, at that point we decided to leave, but before I left, I said, "You got to 
 Right.
 
 [03:10:21] Caller 42 (Joshua):  
-And they had been there for forever. They were huge, at least six feet trunk in diameter, and I got up looking for the perfect spot to inscribe my name, and I couldn't find it on the first tree in the hammock formation. So I started walking around the second tree.
+And they had been there for forever. They were huge, at least 6 feet trunk in diameter, and I got up looking for the perfect spot to inscribe my name, and I couldn't find it on the first tree in the hammock formation. So I started walking around the second tree.
 
 [03:10:39] Art Bell:  
 Yeah, we got to hurry here.

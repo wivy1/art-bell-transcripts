@@ -997,7 +997,7 @@ And another quick thing about Chupacabra.
 Yes.
 
 [01:16:03] Caller 18:  
-I can remember about fifteen years ago, someone reported seeing something like this in the Cascade Mountains here in Washington State. But I can't remember the details. I think this thing flew, but I I really can't be sure.
+I can remember about 15 years ago, someone reported seeing something like this in the Cascade Mountains here in Washington State. But I can't remember the details. I think this thing flew, but I I really can't be sure.
 
 [01:16:17] Art Bell:  
 Well, it may be a a pet to Bigfoot.
@@ -1009,7 +1009,7 @@ Or it could be something like the Jersey Devil. I don't know.
 Could be.
 
 [01:16:23] Caller 18:  
-This happened like about fifteen years ago.
+This happened like about 15 years ago.
 
 [01:16:25] Art Bell:  
 Whatever it is, it's really out there.
@@ -3382,7 +3382,7 @@ Now you're talking chupacabra shoes. Now there you'd have something.
 Yeah. Really, I think this thing, if it is, if it does exist as they say, it got to be have some type of intelligence to to move from place to place like it's moving and avoid the, avoid the.
 
 [03:11:31] Art Bell:  
-Well, if it look, if it can move with the ease they say it can move and the speed, fifty, sixty miles an hour or faster, and it can fly, then it's understandable that it has not yet been caught by anybody.
+Well, if it look, if it can move with the ease they say it can move and the speed, 50, 60 miles an hour or faster, and it can fly, then it's understandable that it has not yet been caught by anybody.
 
 [03:11:45] Caller 54 (Charles):  
 Yeah, and it can avoid the public.

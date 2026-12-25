@@ -3749,7 +3749,7 @@ Well,
 I believe he was. I think you have a couple of callers tonight who were absolutely for real.
 
 [02:53:00] Art Bell:  
-I say, yeah, me too. I say it again. I've been broadcasting for thirty years, and in thirty years, I have never seen what happened happen. In thirty years, I never have had a call quite like the one that I had when this occurred.
+I say, yeah, me too. I say it again. I've been broadcasting for 30 years, and in thirty years, I have never seen what happened happen. In thirty years, I never have had a call quite like the one that I had when this occurred.
 
 [02:53:14] Caller 33:  
 Mm-hmm. Well, I remember Jimmy Joe Bob or whatever.

@@ -1826,7 +1826,7 @@ Well, since we never see them, we don't know.
 Oh, we never see them coming or going.
 
 [02:05:48] Peter Ward:  
-No, not the fifty meter size things. But we can model. We again, we have this rough model that once a century they hit the planet, the fifty meters, and cause this kind of boom against Siberia was the unlucky victim last time. It took them many, many years to figure out what that was. I even read a science fiction book that said we ran into a black hole. A guy named David Brin. That was pretty idiotic, but he sold a lot of books.
+No, not the fifty meter size things. But we can model. We again, we have this rough model that once a century they hit the planet, the 50 meters, and cause this kind of boom against Siberia was the unlucky victim last time. It took them many, many years to figure out what that was. I even read a science fiction book that said we ran into a black hole. A guy named David Brin. That was pretty idiotic, but he sold a lot of books.
 
 [02:06:14] Art Bell:  
 You know these big ones where we had that few days scare.

@@ -41,7 +41,7 @@ That's right. The lights just from the brightness they were. All of a sudden, th
 Yeah. Did you pick up anything on TCAS at all?
 
 [00:10:22] Unknown Speaker 2 (recording):  
-No, I had it up. Our TCAS is good to forty miles out, and so I had it up, pulled it up instantly to see if there was anything there, and there was nothing on our scope, and so I couldn't tell. Well, if it's not within 40 miles, it's pretty large to be outside of 40 miles with lights that bright, then
+No, I had it up. Our TCAS is good to 40 miles out, and so I had it up, pulled it up instantly to see if there was anything there, and there was nothing on our scope, and so I couldn't tell. Well, if it's not within 40 miles, it's pretty large to be outside of 40 miles with lights that bright, then
 
 [00:10:42] Peter Davenport (recording):  
 Or else it didn't have a transponder on it.

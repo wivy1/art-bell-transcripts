@@ -94,10 +94,10 @@ I'm calling from Indio, California, so it's not very far when you look on a nati
 Oh, that's right. It's exactly right. Well -
 
 [00:19:37] Caller 1 (Michael):  
-Out here in the desert, we really had like three inches of rain in about two days' time. And remember, here in the Palm Springs area, three inches of rain is usually like a year's rainfall.
+Out here in the desert, we really had like 3 inches of rain in about two days' time. And remember, here in the Palm Springs area, 3 inches of rain is usually like a year's rainfall.
 
 [00:19:47] Art Bell:  
-Yeah, that's right. Well, actually, you know, I heard some areas got up to ten inches or something absolutely incredible like that.
+Yeah, that's right. Well, actually, you know, I heard some areas got up to 10 inches or something absolutely incredible like that.
 
 [00:19:54] Caller 1 (Michael):  
 Such as the La Conchita area, they said something about eight to nine inches, and it's right on the coast.
@@ -805,7 +805,7 @@ That's true.
 So it has both sides to it, certainly. This kind of talk gets me in trouble, but I'm honest. I always tell people what I actually believe.
 
 [01:25:26] Art Bell:  
-Do me a favor, as a reporter, go look into something called the Human Consciousness Project at Princeton. This is using computers. They've got computers scattered all over the world, and Michael, they've shown the graph. These computers all report back to Princeton, and the computer at Princeton, you know, normally spitting out random numbers. Thirty minutes before 9/11, it went off the charts. Looking at other big human events prior to their actual occurrence, these like a seismograph, it goes off the charts. This is verifiable, Michael, and it's through time. It's through time, so it's worth looking at as a reporter when you're talking about consciousness and prayer and all the rest of that. This thing at Princeton is worth your investigation, and that that might modify some of your views in this area, only because it's scientifically verifiable. Listen, hold on. When we come back, we're going to move on to Howard Hughes. God, what a fascinating, absolutely fascinating man Howard Hughes was, and how much influence he had. Here, in fact, I'll read you the back of Citizen Hughes when we get back from the High Desert. Stay right where you are.
+Do me a favor, as a reporter, go look into something called the Human Consciousness Project at Princeton. This is using computers. They've got computers scattered all over the world, and Michael, they've shown the graph. These computers all report back to Princeton, and the computer at Princeton, you know, normally spitting out random numbers. 30 minutes before 9/11, it went off the charts. Looking at other big human events prior to their actual occurrence, these like a seismograph, it goes off the charts. This is verifiable, Michael, and it's through time. It's through time, so it's worth looking at as a reporter when you're talking about consciousness and prayer and all the rest of that. This thing at Princeton is worth your investigation, and that that might modify some of your views in this area, only because it's scientifically verifiable. Listen, hold on. When we come back, we're going to move on to Howard Hughes. God, what a fascinating, absolutely fascinating man Howard Hughes was, and how much influence he had. Here, in fact, I'll read you the back of Citizen Hughes when we get back from the High Desert. Stay right where you are.
 
 [01:28:15] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1208,7 +1208,7 @@ And what was the state of his descent?
 And at that point, what was the descent state of his descent into madness?
 
 [01:57:29] Michael Drosnin:  
-Oh, it was total. By then, he'd already spent ten years building himself up to this point.
+Oh, it was total. By then, he'd already spent 10 years building himself up to this point.
 
 [01:57:35] Art Bell:  
 So -
@@ -1418,7 +1418,7 @@ None, as close as one of us can get.
 Could ever be, because you could manipulate everybody.
 
 [02:06:40] Michael Drosnin:  
-It is the ultimate "money doesn't buy happiness" story. Howard Hughes did not have a moment of happiness in those last twenty years of his life.
+It is the ultimate "money doesn't buy happiness" story. Howard Hughes did not have a moment of happiness in those last 20 years of his life.
 
 [02:06:53] Art Bell:  
 That's

@@ -28,7 +28,7 @@ Not too bad. So I heard some of the Atlantis show last night.
 Yes, sir.
 
 [00:12:58] Caller 1 (James):  
-We're about three miles from the radio station where I work overnight. For some reason, we always lose you the last couple hours. Huh? Just bad reception doesn't come in.
+We're about 3 miles from the radio station where I work overnight. For some reason, we always lose you the last couple hours. Huh? Just bad reception doesn't come in.
 
 [00:13:07] Art Bell:  
 Radio conditions have been very, very, very odd lately due to the activity on the sun.

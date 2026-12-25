@@ -859,7 +859,7 @@ You would like it?
 Well, there's a certain weird side of me that well, I chase them, so yeah, I guess in a way.
 
 [00:49:36] Caller 11 (Jude):  
-Yeah, because they the sirens go off and some of my family get terrified, and it doesn't even faze me. And we've had some bad we've had some bad ones. A fellow got killed about seven miles from here. A tree thawed on his.
+Yeah, because they the sirens go off and some of my family get terrified, and it doesn't even faze me. And we've had some bad we've had some bad ones. A fellow got killed about 7 miles from here. A tree thawed on his.
 
 [00:49:50] Art Bell:  
 Well, I okay. Yeah. How can it not faze you if the sirens are going off? This means someone spotted a tornado.
@@ -3292,7 +3292,7 @@ And 74 feet wide across the beam. And anyway, we had diesel electric engines tha
 Okay, I've kind of got the picture. Big, big.
 
 [02:37:35] Caller 47 (Douglas):  
-Anyway, we could cruise through the Antarctic ice that was two feet thick at 12 knots.
+Anyway, we could cruise through the Antarctic ice that was 2 feet thick at 12 knots.
 
 [02:37:43] Art Bell:  
 Wow.

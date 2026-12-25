@@ -1888,7 +1888,7 @@ Absolutely.
 Until we get to the bottom of it, it's a big story. Now maybe it'll turn out to be nothing, but it is insufficient to get an explanation that they found some foreign compound or substance in their blood and urine. And I'm unwilling to let it drop there. And I'm going to know before this is over what this is.
 
 [01:46:17] Caller 17 (Frank):  
-Without a doubt. And then, just like you think, say you'd think that with 50 people getting sick, there's several other stories in the last fifteen years where something's occurred, and you continue to hear about it, and they go to you. Get to the bottom of what actually happened.
+Without a doubt. And then, just like you think, say you'd think that with 50 people getting sick, there's several other stories in the last 15 years where something's occurred, and you continue to hear about it, and they go to you. Get to the bottom of what actually happened.
 
 [01:46:33] Art Bell:  
 Yep,

@@ -89,7 +89,7 @@ This is an amazing day. There's no question about it. Everybody must be experien
 Well, you know this entry of whatever it is. Is there any way, Peter, that you can imagine something, a fireball, so described, or several of them, could take a minute to two minutes to traverse? I mean, I've seen meteors all my life. We all have, and I've even seen fireballs. But nothing that could ever approach enough time for someone, for example, as I read in the first hour, to call his family outside and say, "Come here and look at this."
 
 [00:05:32] Peter Gersten:  
-You know what a depressing thought is? That probably we're never going to get an explanation as to what this is. There are things that have been flying in the sky for at least fifty years that no one has explained. And after fifty years, don't you think we need an explanation? And here's something else: Do you think we're really going to find out what this is unless it decides to expose itself fully in the daylight? Openness.
+You know what a depressing thought is? That probably we're never going to get an explanation as to what this is. There are things that have been flying in the sky for at least 50 years that no one has explained. And after 50 years, don't you think we need an explanation? And here's something else: Do you think we're really going to find out what this is unless it decides to expose itself fully in the daylight? Openness.
 
 [00:05:56] Art Bell:  
 Yeah, the way things are going, it probably hit the power plant here in Pahrump.

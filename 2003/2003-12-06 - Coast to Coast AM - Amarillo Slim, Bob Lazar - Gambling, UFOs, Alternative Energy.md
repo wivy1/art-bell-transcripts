@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Good to be here, Bud. What's going on?
 
 [00:04:39] Art Bell:  
-You at the moment, my friend. I spent eighteen months in your fair city back in the days when you used to have an Air Force base there, Amarillo Air Force Base.
+You at the moment, my friend. I spent 18 months in your fair city back in the days when you used to have an Air Force base there, Amarillo Air Force Base.
 
 [00:04:47] Amarillo Slim:  
 Well, yeah, but when Lyndon Johnson failed to kill it, Potter County, where our Air Force base got phased out.
@@ -146,13 +146,13 @@ There's a little bit of deceit, a little bit of.
 Was going to say grifting.
 
 [00:13:32] Amarillo Slim:  
-Well, yeah, because see, some of the things-the only one I ever did that was just an out-and-out-I'd call damn near a swindle-was about that eating a quail a day for thirty days.
+Well, yeah, because see, some of the things-the only one I ever did that was just an out-and-out-I'd call damn near a swindle-was about that eating a quail a day for 30 days.
 
 [00:13:46] Art Bell:  
 Yeah, what was that all about?
 
 [00:13:48] Amarillo Slim:  
-Well, all my life I've heard that you couldn't eat a no one could eat a quail a day for thirty days.
+Well, all my life I've heard that you couldn't eat a no one could eat a quail a day for 30 days.
 
 [00:13:54] Art Bell:  
 Why not?
@@ -164,7 +164,7 @@ Well, that meat's too strong. You get to where you can't even walk in the room w
 A quail a day,
 
 [00:14:01] Amarillo Slim:  
-Thirty days.
+30 days.
 
 [00:14:02] Art Bell:  
 Yeah.
@@ -218,7 +218,7 @@ Quail.
 Yeah.
 
 [00:16:05] Amarillo Slim:  
-So anyway, that night where we went up, we had adjoining suites, and about two o'clock in the morning, Benny come in. He said, "Slim, you awake?" I said, "The hell, no." Going back and go to bed. Let's get some sleep. He says, "I got a chore for you." I said, "What's that?" He said, "You got to find a way where a man can eat a quail a day for thirty days." I said, "Benny, you can't do it." I said, "I know a lot of people have tried." He said, "I've heard that all my life." But he said, "Now you will find some way for a man to eat a quail a day." I said, "I don't know." He said, "Well, I'm designating you a job to find a way to do it." So about four or five months later, by sheer accident, I was in Roswell, New Mexico, trying out a new cutting horse. I had him in a round pen there, and I told the cowboy that brought the horse over there. I said, "Open that gate there, farmer, and let me show him a little bit of country." He said, "Well, Slim, just go down when you get out the gate, turn to the right there in that pasture, and said, 'You're going into about a three-section pasture.'" I said, "I'll see you later." So I loped down at the end of that lane, started to step off of the horse to get open the gate, and this guy said, "Oh, Mr. Slim, let me get that gate for you." So this guy opens the gate, where I go out in that big pasture, and I said, "How in the hell did you beat me down here?" He says, "What are you talking about?" I said, "Well, you just let me out of that round pen down there about a quarter of a mile." Or he says, "That's my twin brother, identical twin." I said, "Lordy, Lordy, Lordy, look here." Now the light really come on.
+So anyway, that night where we went up, we had adjoining suites, and about two o'clock in the morning, Benny come in. He said, "Slim, you awake?" I said, "The hell, no." Going back and go to bed. Let's get some sleep. He says, "I got a chore for you." I said, "What's that?" He said, "You got to find a way where a man can eat a quail a day for 30 days." I said, "Benny, you can't do it." I said, "I know a lot of people have tried." He said, "I've heard that all my life." But he said, "Now you will find some way for a man to eat a quail a day." I said, "I don't know." He said, "Well, I'm designating you a job to find a way to do it." So about four or five months later, by sheer accident, I was in Roswell, New Mexico, trying out a new cutting horse. I had him in a round pen there, and I told the cowboy that brought the horse over there. I said, "Open that gate there, farmer, and let me show him a little bit of country." He said, "Well, Slim, just go down when you get out the gate, turn to the right there in that pasture, and said, 'You're going into about a three-section pasture.'" I said, "I'll see you later." So I loped down at the end of that lane, started to step off of the horse to get open the gate, and this guy said, "Oh, Mr. Slim, let me get that gate for you." So this guy opens the gate, where I go out in that big pasture, and I said, "How in the hell did you beat me down here?" He says, "What are you talking about?" I said, "Well, you just let me out of that round pen down there about a quarter of a mile." Or he says, "That's my twin brother, identical twin." I said, "Lordy, Lordy, Lordy, look here." Now the light really come on.
 
 [00:17:41] Art Bell:  
 So apparently, you can eat a quail every other day.
@@ -434,7 +434,7 @@ When we sat down to play, she played me a $100,000 freezeout. We, you had to pla
 Sure.
 
 [00:31:59] Amarillo Slim:  
-So prior to playing, they're going after the chips. Well, it takes a little while to get a couple hundred thousand dollars worth of chips and get a couple of decks and the dealer and everything. So as I said, I'm a coffee hound anyway. I said, Betty, I'm going to have a cup of coffee. Would you like something to drink? She said, Well, thank you." Slim said, " I would. I'd like some hot tea." So they brought her some hot tea. While they're getting all this ready, and I'd finished my coffee, I looked at her and I said, " Betty, how was your tea?" " Ooh, the tea was very nice, Slim. Thank you very much. I enjoyed it." Well, in about forty minutes after that, well, a pot come up that a show dog couldn't jump over. I mean, it's really in technicolor. You know what I'm saying?
+So prior to playing, they're going after the chips. Well, it takes a little while to get a couple hundred thousand dollars worth of chips and get a couple of decks and the dealer and everything. So as I said, I'm a coffee hound anyway. I said, Betty, I'm going to have a cup of coffee. Would you like something to drink? She said, Well, thank you." Slim said, " I would. I'd like some hot tea." So they brought her some hot tea. While they're getting all this ready, and I'd finished my coffee, I looked at her and I said, " Betty, how was your tea?" " Ooh, the tea was very nice, Slim. Thank you very much. I enjoyed it." Well, in about 40 minutes after that, well, a pot come up that a show dog couldn't jump over. I mean, it's really in technicolor. You know what I'm saying?
 
 [00:32:40] Art Bell:  
 Yeah.
@@ -830,7 +830,7 @@ It's a gravity propulsion system, something that's completely alien to us, if yo
 That's good word.
 
 [00:56:38] Bob Lazar:  
-The instead of an action-reaction system, I guess the analogy I always use is if you go put a bowling ball in the middle of your bed and three feet away from it, push your fist into the bed and push down really hard, the bowling ball rolls towards it.
+The instead of an action-reaction system, I guess the analogy I always use is if you go put a bowling ball in the middle of your bed and 3 feet away from it, push your fist into the bed and push down really hard, the bowling ball rolls towards it.
 
 [00:56:55] Art Bell:  
 That's correct.
@@ -1349,7 +1349,7 @@ Oh, sure, instantaneously.
 Instantaneously. All right. Now, why did you move? I mean, you've been a very long time desert rat out here in the Las Vegas area, nearby me, and of course the infamous Area 51, S-4, and all the rest. I mean, you lived here so long. Why did you move?
 
 [01:34:31] Bob Lazar:  
-You know, after a while, Las Vegas gets to you. I was there, and certainly working at the test site was fascinating. And a little bit of the work I did there when I initially moved to Las Vegas. But after that, being out of the scientific field, I really went stagnant and really didn't produce or do anything that I really considered worthwhile. And just needed to get out of the Las Vegas environment completely. And New Mexico, especially around the Albuquerque area, you know, you have two of the most prominent national nuclear labs here: Los Alamos and Sandia, and you know the cities here are filled with PhD scientists, and it just felt good to get back into the mainstream of things. And you know, in the short time I was here, in the first eighteen months, I just began to actually produce what I considered decent work. I started filing for patents, and as you know, working on the hydrogen system and
+You know, after a while, Las Vegas gets to you. I was there, and certainly working at the test site was fascinating. And a little bit of the work I did there when I initially moved to Las Vegas. But after that, being out of the scientific field, I really went stagnant and really didn't produce or do anything that I really considered worthwhile. And just needed to get out of the Las Vegas environment completely. And New Mexico, especially around the Albuquerque area, you know, you have two of the most prominent national nuclear labs here: Los Alamos and Sandia, and you know the cities here are filled with PhD scientists, and it just felt good to get back into the mainstream of things. And you know, in the short time I was here, in the first 18 months, I just began to actually produce what I considered decent work. I started filing for patents, and as you know, working on the hydrogen system and
 
 [01:35:42] Art Bell:  
 Yeah, I want to talk a little bit about that. As a matter of fact, yeah, patents and on hydrogen fuel systems, and I know you've had them in your car. You run your car on hydrogen, did it for a long time, right?
@@ -2162,7 +2162,7 @@ Yeah, excellent question. Because for all from all indications, the propagation 
 Bob, you said you actually measured no delay at all. How carefully was that measured? I mean, no delay at all is quite a statement to make. You could measure this, right?
 
 [02:25:19] Bob Lazar:  
-Right. There was no delay at all, and we again envisioned other potential uses. You know, here's a look at communication to Mars. It's still a flat twenty minutes between our little robot orbiters and things of that sort. You know, here you have the potential, if in fact there is instantaneous propagation of gravitational waves. You know, here's a fantastic communication device where there's no delay, where you can talk in real time at great distances. So the you know obviously there's just tremendous implications if this technology
+Right. There was no delay at all, and we again envisioned other potential uses. You know, here's a look at communication to Mars. It's still a flat 20 minutes between our little robot orbiters and things of that sort. You know, here you have the potential, if in fact there is instantaneous propagation of gravitational waves. You know, here's a fantastic communication device where there's no delay, where you can talk in real time at great distances. So the you know obviously there's just tremendous implications if this technology
 
 [02:25:57] Art Bell:  
 Even time travel.

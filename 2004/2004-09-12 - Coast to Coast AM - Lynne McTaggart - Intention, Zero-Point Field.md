@@ -610,7 +610,7 @@ It's about a penny per mile to run a small vehicle. Do you have no golf cart or 
 No, I have some small electric. Oh, I don't know what you'd call them. Scooters? Yeah, scooters. I guess
 
 [00:37:44] Caller 12:  
-Those things are like next to nothing. You have to realize a car weighs under two thousand pounds is about a penny a mile to run. If you get a four thousand pound vehicle, it's about two cents per mile.
+Those things are like next to nothing. You have to realize a car weighs under 2,000 pounds is about a penny a mile to run. If you get a four thousand pound vehicle, it's about two cents per mile.
 
 [00:37:54] Caller 12:  
 The RAV4. Are you familiar with the RAV4 EV?

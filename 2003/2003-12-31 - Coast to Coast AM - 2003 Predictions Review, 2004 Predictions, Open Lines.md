@@ -1621,7 +1621,7 @@ No. What? What? Is something a little more clandestine than that?
 What? What?
 
 [01:09:45] Caller 25:  
-Well, actually, this will be for one of the three banks that I'm talking about. This will be the third time in the last fifteen years that this has been done, and it's not an accident. Basically, it's a
+Well, actually, this will be for one of the three banks that I'm talking about. This will be the third time in the last 15 years that this has been done, and it's not an accident. Basically, it's a
 
 [01:09:59] Art Bell:  
 Spill it, sir. Spill it.
@@ -3493,7 +3493,7 @@ Well, my prediction is that thing they sent up to Mars.
 Yes.
 
 [02:37:31] Caller 60 (Lenny):  
-That they're going to see like three miles into the surface. They're going to find that ancient civilization up there.
+That they're going to see like 3 miles into the surface. They're going to find that ancient civilization up there.
 
 [02:37:39] Art Bell:  
 Well, that certainly will shake things up, won't it? Really? Huh. How will you react?

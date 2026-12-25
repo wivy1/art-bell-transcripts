@@ -59,7 +59,7 @@ This boat was a civilian boat. It was bright orange and white. It's a civilian r
 Okay, well that's passive. They're not-
 
 [00:08:35] Dick Allgire:  
-That's passive. Now, directly below the boat, they have a hole in the middle of the boat, and we went and watched this. They call it, I believe, the moon hole or something. Three hundred feet down, they have huge speakers that came. I'm 6 feet tall, and they came up to about my waist.
+That's passive. Now, directly below the boat, they have a hole in the middle of the boat, and we went and watched this. They call it, I believe, the moon hole or something. 300 feet down, they have huge speakers that came. I'm 6 feet tall, and they came up to about my waist.
 
 [00:08:53] Art Bell:  
 Oh.

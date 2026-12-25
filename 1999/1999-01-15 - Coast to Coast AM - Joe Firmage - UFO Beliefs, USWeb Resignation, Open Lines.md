@@ -390,10 +390,10 @@ They are as close to being forced onto the web as they are to their own decline.
 Yeah, that's right, that's right. So, you built this company beginning of how long ago?
 
 [00:50:24] Joe Firmage:  
-It was started three years just under. We launched it publicly just under three years ago. It went public. Goodness, fourteen months ago.
+It was started three years just under. We launched it publicly just under three years ago. It went public. Goodness, 14 months ago.
 
 [00:50:34] Art Bell:  
-Fourteen months ago. Yeah.
+14 months ago. Yeah.
 
 [00:50:36] Joe Firmage:  
 And it's really a stunningly phenomenal company. A 2,100 brilliant people who it's certainly been my pleasure to serve with. They will do great things.
@@ -522,7 +522,7 @@ No, I'm certainly not. I think that, as we all know, any intelligent Homo sapien
 I'm getting a lot of. I've got more faxes than I can handle. It's going to break my fax machine. I'm going to have to turn it off. Most of them are thanking you for your courage and understand what you have done. But this might be more useful to confront you with. Somebody writes, "If Joe's so bright and intelligent, why the hell would he step down from a job like the one he had to go into ufology? That's just beyond stupidity."
 
 [01:03:20] Joe Firmage:  
-It is beyond stupidity. It has nothing to do with stupidity. It has to do with love. I love my nieces and nephews. I love the children of my friends. I am genuinely concerned for our generations that follow us. We are leaving them an inheritance of a broken biosphere, a misplaced social value system, and all of it in the name of a rather mindless praise of wealth. I can speak from experience because I come from having earned my wealth. So, what one of the messages that I want to make sure people understand here is that there is a point beyond just focusing on paranoid quote unquote secrets. I want to make sure that people understand that the stakes of questions like the ones that I'm raising, very much like the ones I'm raising, are, in my judgment, after ten years in business and 28 years as a want to be scientist, we have serious challenges confront over the next fifty years, and your children will be in their prime when they're living through them. What do you want to do between now and then to help change the course of society?
+It is beyond stupidity. It has nothing to do with stupidity. It has to do with love. I love my nieces and nephews. I love the children of my friends. I am genuinely concerned for our generations that follow us. We are leaving them an inheritance of a broken biosphere, a misplaced social value system, and all of it in the name of a rather mindless praise of wealth. I can speak from experience because I come from having earned my wealth. So, what one of the messages that I want to make sure people understand here is that there is a point beyond just focusing on paranoid quote unquote secrets. I want to make sure that people understand that the stakes of questions like the ones that I'm raising, very much like the ones I'm raising, are, in my judgment, after 10 years in business and 28 years as a want to be scientist, we have serious challenges confront over the next fifty years, and your children will be in their prime when they're living through them. What do you want to do between now and then to help change the course of society?
 
 [01:04:42] Art Bell:  
 The present course of society is, I think, catastrophic. Environmentally, it's certainly catastrophic, and we're not paying attention to a lot of what's going on around us. The signs are everywhere, and I talk about them constantly, but we're not paying attention.
@@ -594,7 +594,7 @@ Cosmos by Carl Sagan was simply the pinnacle of my youth, my early youth, becaus
 I saw every one of them.
 
 [01:11:43] Joe Firmage:  
-Yeah, it will go down in history as one of the finest broadcasts ever. Certainly, the a milestone in science. And it was in watching these programs that I saw glimpses of things that stirred the same emotions in me that stir the emotions in religious believers. Ah, here is an answer to the question why. Look at the majesty of this cosmos we live in, the vastness of the distances, the beauty of the creation, the meticulousness of order, and yet the unpredictability of it all. Ah, that was something beautiful to me. So I spent the next ten years of my life in a very passionate pursuit of science. I bought a telescope with my lawn mowing money, and I really began to study it and ultimately even photograph the heavens. I was an early avid astrophotographer, very arcane hobby for a 13-year-old.
+Yeah, it will go down in history as one of the finest broadcasts ever. Certainly, the a milestone in science. And it was in watching these programs that I saw glimpses of things that stirred the same emotions in me that stir the emotions in religious believers. Ah, here is an answer to the question why. Look at the majesty of this cosmos we live in, the vastness of the distances, the beauty of the creation, the meticulousness of order, and yet the unpredictability of it all. Ah, that was something beautiful to me. So I spent the next 10 years of my life in a very passionate pursuit of science. I bought a telescope with my lawn mowing money, and I really began to study it and ultimately even photograph the heavens. I was an early avid astrophotographer, very arcane hobby for a 13-year-old.
 
 [01:12:43] Art Bell:  
 It is.

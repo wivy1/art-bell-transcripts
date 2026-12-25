@@ -492,7 +492,7 @@ And again, babe, everything that you have been saying in The Day After Tomorrow 
 Well, yeah, you know, as the weather changes now, obviously, in areas where there should be moisture, there is not. So that means you're going to get all kinds of perfect conditions for fire. And if you've got somebody or somebodies out there, as you just talked about, willing to set them, then you're going to get a lot of fire. So you see a year of fire ahead.
 
 [00:47:09] Evelyn Paglini:  
-I see the next eighteen months, not just the next year ahead. The next eighteen months, I'm seeing nothing but fires, and I don't like it. I'm really worried because, like I said, there's a deliberateness to some of them. Now, I'll tell you what we talked about also a year ago, which I have gotten so many letters and so many emails from people that heeded when I talked about the economy and what was going to be happening to housing, and especially those who had adjustable rate mortgages.
+I see the next 18 months, not just the next year ahead. The next 18 months, I'm seeing nothing but fires, and I don't like it. I'm really worried because, like I said, there's a deliberateness to some of them. Now, I'll tell you what we talked about also a year ago, which I have gotten so many letters and so many emails from people that heeded when I talked about the economy and what was going to be happening to housing, and especially those who had adjustable rate mortgages.
 
 [00:47:42] Art Bell:  
 That's right.
@@ -1320,7 +1320,7 @@ Ah, good morning. Hi. I had called you last year and talked to you about this. I
 I remember that call.
 
 [01:59:44] Caller 15 (Billy):  
-Okay, and when he did this, it's like after I sat and thought about it, I was like, I could feel the energy coming from him. But also, after he had grabbed me like that, the whole left side of my body had tingled for about thirty minutes afterwards, and it's like I can't get past this. And it's like I'm just wondering what does it represent? I mean, is the Grim Reaper a devil? Is he a demon? Is he what? What is he?
+Okay, and when he did this, it's like after I sat and thought about it, I was like, I could feel the energy coming from him. But also, after he had grabbed me like that, the whole left side of my body had tingled for about 30 minutes afterwards, and it's like I can't get past this. And it's like I'm just wondering what does it represent? I mean, is the Grim Reaper a devil? Is he a demon? Is he what? What is he?
 
 [02:00:14] Evelyn Paglini:  
 Well, if it was the real Grim Reaper, that is the person who is either giving you a warning of death to come. It may not also be you. It could be a family member or somebody that is close to you.

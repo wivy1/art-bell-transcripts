@@ -1202,7 +1202,7 @@ Yeah, you know, I'm not putting them down. Don't get me wrong.
 No, no, but they're like they are trying so hard. They are the enthusiasts.
 
 [01:08:54] Neil Slade:  
-But who sees the UFO? The one guy who's just removed, who doesn't care one way or the other. In fact, is kind of skeptical of it. He's driving down the street, and this thing is fifty feet away from him, and he gets it on videotape, right? And then it happens again and again and again. And when I talk to him about it, he said, "You know, this is getting scary. Even I don't necessarily want to see these things, right? But I am seeing them."
+But who sees the UFO? The one guy who's just removed, who doesn't care one way or the other. In fact, is kind of skeptical of it. He's driving down the street, and this thing is 50 feet away from him, and he gets it on videotape, right? And then it happens again and again and again. And when I talk to him about it, he said, "You know, this is getting scary. Even I don't necessarily want to see these things, right? But I am seeing them."
 
 [01:09:30] Art Bell:  
 All right. So obviously, you're leading toward thinking that Stan is a conduit.
@@ -1799,7 +1799,7 @@ Yes, and you're talking about HAARP.
 All HAARP is just one example. They're investigating all kinds of what they call non-lethal weapons, which affect which transmit those frequencies and affect a person's ability to mentally function.
 
 [01:59:15] Neil Slade:  
-Yes. Well, you know the one thing this particular Davis laboratory was finding, and they were talking about, well, you know, how is that even possible? And what they found was that when you're talking about the regular brain wave cycles of one to fifty, you can't transmit data very far. You know, it's like a one to fifty; you can go about two hundred feet, and then it's dead.
+Yes. Well, you know the one thing this particular Davis laboratory was finding, and they were talking about, well, you know, how is that even possible? And what they found was that when you're talking about the regular brain wave cycles of one to fifty, you can't transmit data very far. You know, it's like a one to fifty; you can go about 200 feet, and then it's dead.
 
 [01:59:39] Art Bell:  
 Right.

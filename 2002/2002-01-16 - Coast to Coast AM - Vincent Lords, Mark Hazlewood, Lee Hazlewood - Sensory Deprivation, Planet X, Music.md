@@ -104,7 +104,7 @@ Well, I had a trucker's tube for number one, and then I cleaned my system out th
 Gotcha, gotcha. Okay.
 
 [00:11:42] Vincent Lords:  
-So I mean, there was there's quite a bit of preparation. What I say was I fasted for twelve days because I had to fast three days before I went in.
+So I mean, there was there's quite a bit of preparation. What I say was I fasted for 12 days because I had to fast three days before I went in.
 
 [00:11:50] Art Bell:  
 Gotcha.
@@ -221,7 +221,7 @@ On your website? Well, I didn't even know you had a website.
 Right.
 
 [00:16:04] Art Bell:  
-So you see, Vincent and I are really talking, with the exception of about ten seconds, for the first time right now, right, Vincent?
+So you see, Vincent and I are really talking, with the exception of about 10 seconds, for the first time right now, right, Vincent?
 
 [00:16:10] Vincent Lords:  
 Right. Absolutely.
@@ -311,10 +311,10 @@ Very much a sense of tingling. No, no physical or no mental thought. Rather, the
 So then there's more of that than there is of weightlessness.
 
 [00:22:08] Vincent Lords:  
-Right. It's sort of like a dream, but it's kind of like I you couldn't really describe it as weightlessness because my mind is just 100% clear. It's not wow, this is weird. I'm levitating because the first time I did that, I told you I felt myself physically fall. I mean, I'm not floating twenty feet in the air, you know, twelve inches or whatnot. So it's hard to describe the feeling because my mind is 100% blank, and that's why I questioned my sanity. I was scared. I didn't know if this was a dream. What was going on until I did document it. I have had witnesses.
+Right. It's sort of like a dream, but it's kind of like I you couldn't really describe it as weightlessness because my mind is just 100% clear. It's not wow, this is weird. I'm levitating because the first time I did that, I told you I felt myself physically fall. I mean, I'm not floating 20 feet in the air, you know, 12 inches or whatnot. So it's hard to describe the feeling because my mind is 100% blank, and that's why I questioned my sanity. I was scared. I didn't know if this was a dream. What was going on until I did document it. I have had witnesses.
 
 [00:22:49] Art Bell:  
-Right. All right. Nine days buried alive. Twelve days without food. Now this is going to do things to you, as we discussed earlier. It's going to do things to you. There's no question about it. Right. And I'm sure that your doctor warned you of that, didn't he?
+Right. All right. Nine days buried alive. 12 days without food. Now this is going to do things to you, as we discussed earlier. It's going to do things to you. There's no question about it. Right. And I'm sure that your doctor warned you of that, didn't he?
 
 [00:23:03] Vincent Lords:  
 Absolutely.
@@ -767,10 +767,10 @@ Well, there was a lot of speculation at the time as to what exactly he said, but
 I don't know. Does it remain virtually where it is until a certain tug of war takes place, and then it begins moving, or is it moving now? Or what do we know?
 
 [00:47:12] Mark Hazlewood:  
-Well, as from what I understand, you might call it a dual sun slingshot orbit. In other words, you know, a pendulum, you know, goes fast, it pauses at the end, stops, comes back the other direction. So at a certain point, it starts to speed up, and that would be, I suppose, right in the middle. And it's already past that, so it's already started to speed up. The slingshot part of it has already released, so it should be getting here rather quickly within, let's say, sixteen months.
+Well, as from what I understand, you might call it a dual sun slingshot orbit. In other words, you know, a pendulum, you know, goes fast, it pauses at the end, stops, comes back the other direction. So at a certain point, it starts to speed up, and that would be, I suppose, right in the middle. And it's already past that, so it's already started to speed up. The slingshot part of it has already released, so it should be getting here rather quickly within, let's say, 16 months.
 
 [00:47:48] Art Bell:  
-Sixteen months.
+16 months.
 
 [00:47:49] Mark Hazlewood:  
 Yeah.

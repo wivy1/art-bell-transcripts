@@ -746,7 +746,7 @@ Well, he the next weekend was Armed Forces Day, and he said you're going to be p
 Did your friend who took the photographs tell you when this craft had what landed or crashed or what?
 
 [00:50:04] George Green:  
-Art, I did not get any details. That was just my first contact. If he went to with an alien vehicle that's ten feet away from me, no, that was just make me aware of what happened, and I like a dutiful, you know, military personnel. I didn't say another word about it within a very short period of time. However, I was transferred off the base.
+Art, I did not get any details. That was just my first contact. If he went to with an alien vehicle that's 10 feet away from me, no, that was just make me aware of what happened, and I like a dutiful, you know, military personnel. I didn't say another word about it within a very short period of time. However, I was transferred off the base.
 
 [00:50:26] Art Bell:  
 Can you recall how many details of the craft? Can you recall?

@@ -542,7 +542,7 @@ But again, I think what we're talking about is probably visitors. You see, we ca
 Well, they may have been coming then, as they came now, or maybe they were here in great numbers at that point. Or, gosh, who knows? This is total speculation. But what's not speculation are the artifacts.
 
 [00:54:21] Brad Steiger:  
-The artifacts, the pots, the pans, the weapons, the swords, the hatchets, the axes, and these incredible skeletons-some eight feet tall, some with horns, and some with double rows of teeth.
+The artifacts, the pots, the pans, the weapons, the swords, the hatchets, the axes, and these incredible skeletons-some 8 feet tall, some with horns, and some with double rows of teeth.
 
 [00:54:35] Art Bell:  
 Horns?
@@ -566,7 +566,7 @@ With double rows of teeth, and some in Death Valley, they were found with the on
 Death Valley, here where I am. You mean that Death Valley?
 
 [00:54:52] Brad Steiger:  
-Yeah, Death Valley, which was once a harbor, which was once a very lush area, and they found huge skeletons there of seven feet tall females, and their spines had buds, which indicated they had tails.
+Yeah, Death Valley, which was once a harbor, which was once a very lush area, and they found huge skeletons there of 7 feet tall females, and their spines had buds, which indicated they had tails.
 
 [00:55:12] Art Bell:  
 Tails?
@@ -590,7 +590,7 @@ Yes, there is.
 Brad, hold on. We're up at the top of the hour. Tails. There's a scientist who says he can give us tails now. Not only wings but tails too. That's another story. So we'd be getting our tails again. Once again, here is Brad Steiger. Brad, when you talk about giants and you know seven and eight feet tall giants, and I don't know about horns and tails, but giants certainly would call to mind. I mean, what are all these reports of Bigfoot? After all, if not either a relative of, a relic of, or in some way related to what we're talking about right now, what do you think?
 
 [00:56:18] Brad Steiger:  
-I think we have to think about that. That we were hoping the special would be ninety minutes long, but Discovery Learning Channel said an hour, and in the half hour you won't see, we did go into the Bigfoot giant link.
+I think we have to think about that. That we were hoping the special would be 90 minutes long, but Discovery Learning Channel said an hour, and in the half hour you won't see, we did go into the Bigfoot giant link.
 
 [00:56:39] Art Bell:  
 So unfortunately, Bigfoot suffered on the cutting room floor when you had to go to an hour.
@@ -614,7 +614,7 @@ Well, there again, I'm glad you brought that up because we have to distinguish t
 Right.
 
 [00:59:39] Brad Steiger:  
-So you see, at that time, then there would have been more favorable atmospheric conditions. There would have been the greater oxygen. There would have the ozone layer wouldn't have been perforated. Would have been a lot thicker. Now he has then simulated what he thinks would be our prehistoric environment and has put species of fish and so forth in there, and is creating giants. What would be normally a three or four inch fish is now twenty two inches long in this particular environment. Oh,
+So you see, at that time, then there would have been more favorable atmospheric conditions. There would have been the greater oxygen. There would have the ozone layer wouldn't have been perforated. Would have been a lot thicker. Now he has then simulated what he thinks would be our prehistoric environment and has put species of fish and so forth in there, and is creating giants. What would be normally a three or four inch fish is now 22 inches long in this particular environment. Oh,
 
 [01:00:11] Art Bell:  
 Really?
@@ -1375,7 +1375,7 @@ Good morning.
 Hi.
 
 [01:40:16] Caller 3:  
-Hi, Brad. Hi. Hi, Art. You're talking about people with tails. I have a pair of extra nipples, and they're only teeny tiny, like way even littler than baby size. I bet they're quarter inch across, maybe. But they're just two inches under regular ones, and they never grew, thankfully. But they're there.
+Hi, Brad. Hi. Hi, Art. You're talking about people with tails. I have a pair of extra nipples, and they're only teeny tiny, like way even littler than baby size. I bet they're quarter inch across, maybe. But they're just 2 inches under regular ones, and they never grew, thankfully. But they're there.
 
 [01:40:40] Art Bell:  
 And as for example, a dog would have a whole line of nipples, right?
@@ -1554,7 +1554,7 @@ Yeah, I do.
 Can you get them to me?
 
 [01:48:30] Caller 5 (John):  
-I sent the wheel to you just about ten minutes ago.
+I sent the wheel to you just about 10 minutes ago.
 
 [01:48:35] Art Bell:  
 Okay,
@@ -1996,7 +1996,7 @@ I think it's more risky.
 More risky,
 
 [02:15:17] Harry Reid:  
-And and I believe that, especially since September 11th, we've got to be very careful. We we have a Congressman Ed Markey, who's a long time member of Congress today, spoke out saying the nuclear facilities, they don't even check when someone goes to work there if they're a terrorist. They let them work there for thirty days while they're running the test to find out if they're qualified to work there.
+And and I believe that, especially since September 11th, we've got to be very careful. We we have a Congressman Ed Markey, who's a long time member of Congress today, spoke out saying the nuclear facilities, they don't even check when someone goes to work there if they're a terrorist. They let them work there for 30 days while they're running the test to find out if they're qualified to work there.
 
 [02:15:41] Art Bell:  
 Aye, aye, aye.

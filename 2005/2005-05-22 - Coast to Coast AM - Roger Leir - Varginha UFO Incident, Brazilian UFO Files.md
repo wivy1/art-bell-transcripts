@@ -136,7 +136,7 @@ Matter of fact, we live in the path of the airport.
 Well, then, what are you still doing there?
 
 [00:17:34] Caller 2:  
-Well, well, no place else to go, really. I mean, we're about oh, probably about two miles from Metro Detroit Airport.
+Well, well, no place else to go, really. I mean, we're about oh, probably about 2 miles from Metro Detroit Airport.
 
 [00:17:42] Art Bell:  
 Do me a favor, send me an email, will you? And give me your real name. That way, I'll be able to identify the fact that your dream. I mean, you might not be around, and the audience would want to know.
@@ -1090,7 +1090,7 @@ And you know, there's some virus that's now attacking the poor guy's immune syst
 Don't they have to list the cause of death, or is Brazil not like America in that regard? They say, "Well, he died."
 
 [01:33:52] Roger Leir:  
-Brazil. They do not have to do anything they don't want to do. Cause of death unknown. In less than twenty days, three bacteria attacked the officer. It was written, one was in his arm. Some days before he was cured. Afterwards, he had a urinary tract infection with Enterobacter. Now that came back from the lab reports. That they say he caused his death, which was a lie. There was also another infection in his lungs. That is another bacteria, and this was all indicated by Dr. Furtado. Now, when you look at the lab reports, which I have done, and you take that with the testimony of his sister, you got a whole different picture because his sister describes these high spiking fevers, his thirst, loss of appetite, emaciated appearance, strange color in skin, and what's more important, what she describes, engorgement of his eyes with blood.
+Brazil. They do not have to do anything they don't want to do. Cause of death unknown. In less than 20 days, three bacteria attacked the officer. It was written, one was in his arm. Some days before he was cured. Afterwards, he had a urinary tract infection with Enterobacter. Now that came back from the lab reports. That they say he caused his death, which was a lie. There was also another infection in his lungs. That is another bacteria, and this was all indicated by Dr. Furtado. Now, when you look at the lab reports, which I have done, and you take that with the testimony of his sister, you got a whole different picture because his sister describes these high spiking fevers, his thirst, loss of appetite, emaciated appearance, strange color in skin, and what's more important, what she describes, engorgement of his eyes with blood.
 
 [01:34:57] Art Bell:  
 Oh my God!

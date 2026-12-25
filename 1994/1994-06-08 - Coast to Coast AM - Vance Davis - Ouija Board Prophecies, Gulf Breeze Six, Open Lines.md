@@ -1240,7 +1240,7 @@ Keep looking up there.
 [00:53:39] Art Bell:  
 All right, thanks, Fritz. Boy, that's we are the center of that, Vance. There's no question about it.
 
-You can go out, and this is the truth. On almost any clear night, I actually live about sixty-five miles west of Las Vegas, a little tiny town called Pahrump, and we are immediately adjacent to an area known as Dreamland. It is just over the hill here.
+You can go out, and this is the truth. On almost any clear night, I actually live about 65 miles west of Las Vegas, a little tiny town called Pahrump, and we are immediately adjacent to an area known as Dreamland. It is just over the hill here.
 
 [00:54:02] Vance Davis:  
 Area 51.
@@ -3526,7 +3526,7 @@ Yeah.
 Okay. Yeah. I had. No, I hadn't heard anything about putting it in the ear.
 
 [02:27:43] Art Bell:  
-Oh yeah. They tie you down on a cot. They bring a needle out. Sucker's about eighteen inches. Naturally, they don't put all that in, but and they just inject it with a needle.
+Oh yeah. They tie you down on a cot. They bring a needle out. Sucker's about 18 inches. Naturally, they don't put all that in, but and they just inject it with a needle.
 
 [02:27:57] Caller 29:  
 Now, that they've already started doing this, or

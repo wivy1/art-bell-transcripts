@@ -2333,7 +2333,7 @@ Up just a little bit between the eight-foot statues and the four golden rooms wi
 Yes.
 
 [02:08:15] Glenn Kimball:  
-We're coming along there with an electromagnetic reader, following the caverns just nicely, just as nice as punch, easy as pie, and all of a sudden we look on the surface and something. We're looking at the surface of the ground now. The grass is like eleven inches high, but there's like a circle with nothing there. It's kind of barren, almost like a spaceship landed on this thing and burned it off. Okay, and it's right in the path of our GPR equipment. We take the GPR equipment on over it and the other equipment over it, and my gosh, Art, if we go down two pictures below the map, we'll see those little indentations with the yellow circles.
+We're coming along there with an electromagnetic reader, following the caverns just nicely, just as nice as punch, easy as pie, and all of a sudden we look on the surface and something. We're looking at the surface of the ground now. The grass is like 11 inches high, but there's like a circle with nothing there. It's kind of barren, almost like a spaceship landed on this thing and burned it off. Okay, and it's right in the path of our GPR equipment. We take the GPR equipment on over it and the other equipment over it, and my gosh, Art, if we go down two pictures below the map, we'll see those little indentations with the yellow circles.
 
 [02:08:59] Art Bell:  
 Yes,

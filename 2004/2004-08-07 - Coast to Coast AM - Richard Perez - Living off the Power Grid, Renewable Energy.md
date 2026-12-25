@@ -505,7 +505,7 @@ Your fellow listener doesn't want to live in a concrete bunker. I live in one.
 You're not going to dig a hole. Oh, you already live in one.
 
 [00:36:41] Caller 10:  
-Walls are four feet thick, and I have a steel ceiling, heavy gauge steel ceiling.
+Walls are 4 feet thick, and I have a steel ceiling, heavy gauge steel ceiling.
 
 [00:36:50] Art Bell:  
 What is it? Why have you done this? What-
@@ -718,7 +718,7 @@ Oh well, great talking to you, sir.
 You sound just like you do on the radio.
 
 [00:41:49] Art Bell:  
-Thank you for that. Have you ever noticed when people call me? There must be something about the, you know, the quality of a telephone line that simply will not allow them to believe that it is me. On the other hand, along finally came that caller who said, "You actually do sound like yourself." Well, about thirty seconds, you're on the air, first time caller line. Hello.
+Thank you for that. Have you ever noticed when people call me? There must be something about the, you know, the quality of a telephone line that simply will not allow them to believe that it is me. On the other hand, along finally came that caller who said, "You actually do sound like yourself." Well, about 30 seconds, you're on the air, first time caller line. Hello.
 
 [00:42:11] Caller 12 (Jack):  
 Hello, Art. My name is Jack. I'm calling from Los Angeles.
@@ -810,7 +810,7 @@ Yes, extremely expensive. Not including the legal work that goes up front into o
 I know,
 
 [00:52:49] Richard Perez:  
-Not in my backyard. And believe me, I can see their point. You know, I live way off grid, six miles from the nearest place where you could plug in a light off the grid.
+Not in my backyard. And believe me, I can see their point. You know, I live way off grid, 6 miles from the nearest place where you could plug in a light off the grid.
 
 [00:53:03] Art Bell:  
 Oh, well, then you're if you're that far from even a connection to the grid, then you had no choice.
@@ -834,7 +834,7 @@ Candles, kerosene lights. I hauled our water by hand.
 I see. And when did that change?
 
 [00:53:37] Richard Perez:  
-Oh, about six or seven years into the process, I decided that hey, it was time to join the 20th century because 1880s life is just too damn tough. Mm-hmm. It's hauling water gets very, very old. But even though I'm six miles from the end of the nearest you know 120 volt light socket, I have a high voltage line running three quarters of a mile from my house.
+Oh, about six or seven years into the process, I decided that hey, it was time to join the 20th century because 1880s life is just too damn tough. Mm-hmm. It's hauling water gets very, very old. But even though I'm 6 miles from the end of the nearest you know 120 volt light socket, I have a high voltage line running three quarters of a mile from my house.
 
 [00:54:02] Art Bell:  
 All right. Oh, really?
@@ -948,7 +948,7 @@ Into solar collectors on the roof, flat plate collectors.
 Right.
 
 [00:59:23] Richard Perez:  
-Four, four by eight foot, four feet wide, eight foot long panels on the roof.
+Four, four by eight foot, 4 feet wide, eight foot long panels on the roof.
 
 [00:59:29] Art Bell:  
 And then how does it transfer that heat to your home?
@@ -1281,7 +1281,7 @@ Well, number one, I wouldn't recommend going off the grid.
 Oh, that's interesting.
 
 [01:23:57] Richard Perez:  
-Well, I'm off the grid because I'm six miles from the end of the power line.
+Well, I'm off the grid because I'm 6 miles from the end of the power line.
 
 [01:24:01] Art Bell:  
 Yeah, I got that. Why not? Why not recommend it? Why not?
@@ -1293,7 +1293,7 @@ Well, the grid needs your help. I'm serious. It does. We now have 38 states with
 That's fair.
 
 [01:24:34] Richard Perez:  
-That is extremely fair. And the point here is that I'm off grid by six miles. I mean, I asked the power company how much to run the lines in? I had to do it. I knew I couldn't afford it, but I had to ask, and they said, "Oh, about $200,000." This was in the mid-'70s.
+That is extremely fair. And the point here is that I'm off grid by 6 miles. I mean, I asked the power company how much to run the lines in? I had to do it. I knew I couldn't afford it, but I had to ask, and they said, "Oh, about $200,000." This was in the mid-'70s.
 
 [01:24:53] Art Bell:  
 Yeah.
@@ -1311,7 +1311,7 @@ Well, no, it was per mile, and they said, well, if there's like mountains and cr
 Uh-huh.
 
 [01:25:10] Richard Perez:  
-So I thought $280,000, fine. So, and we've got roughly about oh, $30,000 invested in our system over the last twenty years, and so I figure in my case, hey, it saved me a lot of money right off. But there are times during the summer, many times during the summer, when we've got electricity coming out of our nose, we just we've sized our systems such that during partially cloudy days and during the winter, we can get full quick and we have plenty of energy.
+So I thought $280,000, fine. So, and we've got roughly about oh, $30,000 invested in our system over the last 20 years, and so I figure in my case, hey, it saved me a lot of money right off. But there are times during the summer, many times during the summer, when we've got electricity coming out of our nose, we just we've sized our systems such that during partially cloudy days and during the winter, we can get full quick and we have plenty of energy.
 
 [01:25:43] Art Bell:  
 All right, Richard, hold tight right there. We're at the top of the hour, and we'll be right back and continue with Richard Perez from Home Power.
@@ -2340,7 +2340,7 @@ My question though for you is what is your opinion of the small wind industry?
 Right. Oh, that's such a very good question. I have the same question, Richard. The small wind industry-it is a small industry-and I too have had a couple of wind generators up, albeit beta testing for the companies. But you know, I've had a little trouble, and I had to pull down, put up new ones. Where are we today?
 
 [02:43:50] Richard Perez:  
-Well, I wish I could say these things were trouble-free. They are not. I've had three wind generators in the last ten years. They break.
+Well, I wish I could say these things were trouble-free. They are not. I've had three wind generators in the last 10 years. They break.
 
 [02:43:58] Art Bell:  
 Yeah.

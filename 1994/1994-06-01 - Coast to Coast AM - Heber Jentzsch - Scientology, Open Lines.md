@@ -146,7 +146,7 @@ We now have over eight million members internationally. We are located in 102 co
 I could imagine Scientology would grow very quickly indeed in Russia. It's very troubled right now. There have not been a lot of traditional religions there, and so it just would thrive. It would make sense that it would thrive in Russia.
 
 [00:16:10] Heber Jentzsch:  
-Well, there have been seventy years of the teachings of no religion, except for some of the folks who've you know lived through that time, and there really has not been a religion in Russia per se. But at the same time, you'll find that Russians are-they are concerned. They have a sort of a Western approach in terms of science. They want something which works, and so they are inquisitive in that direction.
+Well, there have been 70 years of the teachings of no religion, except for some of the folks who've you know lived through that time, and there really has not been a religion in Russia per se. But at the same time, you'll find that Russians are-they are concerned. They have a sort of a Western approach in terms of science. They want something which works, and so they are inquisitive in that direction.
 
 But there is a resurgence in religion in Russia, and certainly there are the conflicts where the Russian Orthodox Church coming back into power is concerned about other religions. But of course, Russia has always been a place of many different ethnicities and different religions. If one looks at the traditions going back through the centuries, so it certainly isn't something new.
 
@@ -1610,7 +1610,7 @@ It is all night long. Ah, come on, Larry, stay up late. I thought some of you mi
 
 Art Bell, I thought you might like to hear our strange story, the case of the unscrewed light bulbs.
 
-It happened mid last summer at my daughter's house, which is a large two-story Georgian-style mansion with a full basement. The house is about sixty years old. It's got high ceilings, ten, twelve feet. They've lived in it for about twenty-seven years. Last summer, the lights, some lamps and some ceiling flush fixtures with a frame which has to be pried off to change a bulb, these lights started not working here and there in different rooms. Thinking they were burnt-out bulbs, when she went to change them, she found out they were unscrewed.
+It happened mid last summer at my daughter's house, which is a large two-story Georgian-style mansion with a full basement. The house is about sixty years old. It's got high ceilings, ten, twelve feet. They've lived in it for about 27 years. Last summer, the lights, some lamps and some ceiling flush fixtures with a frame which has to be pried off to change a bulb, these lights started not working here and there in different rooms. Thinking they were burnt-out bulbs, when she went to change them, she found out they were unscrewed.
 
 I need to mention here she has three boys, ages thirteen, eleven, and nine at the time.
 

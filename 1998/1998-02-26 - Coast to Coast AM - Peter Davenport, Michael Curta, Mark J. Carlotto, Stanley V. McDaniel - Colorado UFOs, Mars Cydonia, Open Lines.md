@@ -824,7 +824,7 @@ Which is pretty amazing. The point is
 Who pays for all this?
 
 [01:16:10] Mark J. Carlotto:  
-Well, we all do. But the point is this: that this is a perfect opportunity for them to take some preview images. This is not the highest resolution situation. We're looking at images that are probably more like ten meters rather than a meter in resolution. So you won't be seeing eyelashes, but you're going to be getting confirming pictures. This is a perfect opportunity to take those preview images clandestinely, if you want. I'll use that term. I don't like to use it, but let me use it.
+Well, we all do. But the point is this: that this is a perfect opportunity for them to take some preview images. This is not the highest resolution situation. We're looking at images that are probably more like 10 meters rather than a meter in resolution. So you won't be seeing eyelashes, but you're going to be getting confirming pictures. This is a perfect opportunity to take those preview images clandestinely, if you want. I'll use that term. I don't like to use it, but let me use it.
 
 [01:16:40] Art Bell:  
 Sorry.
@@ -1067,7 +1067,7 @@ But there's one other that really makes me crazy. I mean, that
 Jack up the price of coffee.
 
 [01:39:44] Art Bell:  
-No, okay. Our speed limit here on the open highways is seventy miles an hour. Now, tell me why a cop who is not chasing somebody or does not have his lights and siren going should be going past you like a tornado, doing probably about ninety five.
+No, okay. Our speed limit here on the open highways is 70 miles an hour. Now, tell me why a cop who is not chasing somebody or does not have his lights and siren going should be going past you like a tornado, doing probably about ninety five.
 
 [01:40:03] Caller 3 (Paul):  
 Well, because they can. Who's you know who's policing the police? You know, but I don't have anything bad to say about them. But I mean, no, I know what you're saying.
@@ -1367,7 +1367,7 @@ And gone back into private life.
 I think people are going to be able to figure out who it is based on that kind of a hint.
 
 [02:03:31] Caller 7:  
-And that individual, he's out there. He's kept secret successfully for more than thirty years.
+And that individual, he's out there. He's kept secret successfully for more than 30 years.
 
 [02:03:38] Art Bell:  
 You want to force him out? That's what this.

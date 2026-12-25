@@ -230,7 +230,7 @@ Haven't heard a word of it.
 Apparently, U.S. helicopters are flying over the crash site, and U.S. troops have sealed the entire area off and not allowing civilians in. Now, I have not one source on this, but about five folks. So something big is happening down in Puerto Rico. Nobody knows whether it's ours or not, but the military is definitely present. I've got this from about five separate messaging sources. Doesn't mean it's true, but I'd say there's a good chance something's going on.
 
 [00:26:00] Brit Elders:  
-Well, wouldn't surprise me because Puerto Rico has been a hotspot now for about ten years. There's been a lot of activity, a lot of good footage coming out of there, and a lot of excellent reports from qualified witnesses.
+Well, wouldn't surprise me because Puerto Rico has been a hotspot now for about 10 years. There's been a lot of activity, a lot of good footage coming out of there, and a lot of excellent reports from qualified witnesses.
 
 [00:26:12] Art Bell:  
 Well, I want to know desperately what we're dealing with, I know that puts me in the same category with a lot of other people, but this is getting too serious. What do you guys think that we're dealing with here?

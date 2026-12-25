@@ -963,7 +963,7 @@ But we've got them on Buckingham Road down here by Lehigh Acres. Really. And you
 Well, how many? How many of these things have you seen?
 
 [00:55:51] Caller 18:  
-Three. You've seen, but they're always together. It's like a family, and they actually talk. I mean, they'd be out in the cow pasture because out there, the zoning laws-you've got to have at least five acres-and they actually have like a language. I mean, the thing sounded like it was saying-you'll laugh at it, but it sounded like it was saying "loop a lobby lord."
+Three. You've seen, but they're always together. It's like a family, and they actually talk. I mean, they'd be out in the cow pasture because out there, the zoning laws-you've got to have at least 5 acres-and they actually have like a language. I mean, the thing sounded like it was saying-you'll laugh at it, but it sounded like it was saying "loop a lobby lord."
 
 [00:56:16] Art Bell:  
 Repeat that.

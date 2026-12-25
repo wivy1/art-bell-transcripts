@@ -1595,7 +1595,7 @@ By accepting faxes, purported to be from listeners, after requesting the worst o
 Mr. Is, but you know, if I started out an article tonight, then according to sources high up, that Mr. Rosenthal is an alien, and he's reported that his slander and cover up of these faxes because he is an alien, and you know, just put that that news out, didn't say anything else, and you put it out over the air, would would he be upset?
 
 [02:18:39] Richard C. Hoagland:  
-Yeah, his wife would be. They've been married forty years.
+Yeah, his wife would be. They've been married 40 years.
 
 [02:18:44] Caller 8 (John):  
 Yes, probably so. I mean, turn right around without any justification, without any higher up sources, turn right around and and and come off with all these facts. Now, on this other subject you're coming up with, I'm I am having a little difficulty following you.

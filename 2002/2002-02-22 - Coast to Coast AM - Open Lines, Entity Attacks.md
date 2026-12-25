@@ -169,7 +169,7 @@ All righty, but I'm a truck driver, and I was running up to Albany, Georgia, abo
 Right.
 
 [00:30:04] Caller 4 (Frank):  
-And it was about three o'clock in the morning. It's a four-lane road going into Albany. I was going about sixty. No other cars on the road at all. And I saw this thing dart across the road at me. It must have been going about sixty miles an hour. And I had to literally stand up in my seat and look to my head to the window. And this thing was not human. It was. It
+And it was about three o'clock in the morning. It's a four-lane road going into Albany. I was going about sixty. No other cars on the road at all. And I saw this thing dart across the road at me. It must have been going about 60 miles an hour. And I had to literally stand up in my seat and look to my head to the window. And this thing was not human. It was. It
 
 [00:30:31] Art Bell:  
 That well now? Let me understand. You said in front of you. Do you mean that it just kind of cut across the road in front of you?
@@ -496,10 +496,10 @@ Yeah. Oh yes.
 I believe him.
 
 [00:52:15] Art Bell:  
-Oh well, I absolutely thank you. I absolutely believed Colonel Corso as well. Now there was a remarkable man for whom nobody has any explanation. Nobody shoots any big holes in what the colonel said. What the colonel said stands. He is now, of course, passed away, as you probably know. But fortunately, he wrote a book about what he did before he passed. And I've never heard any challenge to any of that which he claimed. Not a shred. Wildcard line, you're on the air.
+Oh well, I absolutely thank you. I absolutely believed Colonel Corso as well. Now there was a remarkable man for whom nobody has any explanation. Nobody shoots any big holes in what the colonel said. What the colonel said stands. He is now, of course, passed away, as you probably know. But fortunately, he wrote a book about what he did before he passed. And I've never heard any challenge to any of that which he claimed. Not a shred. Wildcard line, you're on the air. Hello.
 
 [00:52:55] Caller 9:  
-Hello. Hello, Art.
+Hello, Art.
 
 [00:52:58] Art Bell:  
 Yes, that.
@@ -1060,7 +1060,7 @@ Oh. You know, I could swear that earlier a trucker called and described what sou
 I didn't catch that, but someone brought to my attention on the Fantastic Four
 
 [01:14:37] Art Bell:  
-Said he was down on all fours, sort of human looking, big muscled, but on all fours and doing at least sixty miles an hour. I don't know what to call that.
+Said he was down on all fours, sort of human looking, big muscled, but on all fours and doing at least 60 miles an hour. I don't know what to call that.
 
 [01:14:52] Caller 13:  
 I don't think of myself as an expert on demonic possession or even mental illness, but I do believe that a mental illness can make anybody think that they have the power to turn into a werewolf. There haven't been any actual cases.
@@ -1303,7 +1303,13 @@ Absolutely.
 I've had it. Appreciate the call. Thank you. I understand the theory, and I've heard it before. That only when a certain relationship is there will a nuclear weapon detonate? Of course, you wouldn't want to personally test that theory at all. You know, I'm still stuck on J.C. watching The Addams Family. Now that just, you know, that really disappoints me. Why would J.C. watch The Addams Family? I mean, in his spare time, in his recreational J.C. time, to spend time watching The Addams Family. West of the Rockies, you're on the air. Hello.
 
 [01:26:02] Caller 17 (Dan):  
-Hello. Hello. J.C. needs his own Bible-thumping program. You said something which brought up. You said you thought that a lot of people ought to know. It had to do with he said that he thought this thing away. You remember? Just got through with it?
+Hello.
+
+[01:26:03] Art Bell:  
+Hello.
+
+[01:26:03] Caller 17 (Dan):  
+J.C. needs his own Bible-thumping program. You said something which brought up. You said you thought that a lot of people ought to know. It had to do with he said that he thought this thing away. You remember? Just got through with it?
 
 [01:26:19] Art Bell:  
 Yes, sir. The thing that was sort of strangling his throat or whatever was doing to him. Yes.
@@ -1618,7 +1624,13 @@ Well, I used to work at an airport. I'm a certified aircraft mechanic. I don't d
 Listen, I couldn't agree more with you. And if we can get somebody who can get us a sample, then I'm all for it. I'm all for it. I guess you would have to get several before you'd have anything absolutely conclusive, wouldn't you? You'd have to get several samples. But getting one at altitude would be probably the ultimate way to do it, because for all we know, it's mixed at some other point. I mean, who knows? All I know is that what used to be contrails are definitely not what we have today. We have something utterly different now. Could that be a change in atmospherics? I tend to think not, but I suppose you can't rule that one out either. In other words, jet fuel or jet exhaust is reacting with the atmosphere in some way that it did not previously. But one thing's for damn sure: whatever it is that's up there is doing what people are saying. I've seen it myself so many times. It's not even funny. It turns into a kind of a weird, hazy, gloomy sort of day where the sun is barely making it through, and all this grows from what you know begins as what we think of as contrails. I mean, it's just a natural fact. It's going on, and it's either because of a change in the atmosphere itself, or because of a change of what's being put into the atmosphere. First time caller line, you're on the air. Hello.
 
 [01:39:12] Caller 20:  
-Hello. Hello. Hi.
+Hello.
+
+[01:39:12] Art Bell:  
+Hello.
+
+[01:39:13] Caller 20:  
+Hi.
 
 [01:39:13] Art Bell:  
 Hi.
@@ -1720,7 +1732,7 @@ Yeah, I figured that airplane mechanic left it in the landing gear bay, and when
 Well, was he in a flight path?
 
 [01:42:32] Caller 21 (Michael):  
-He's eight miles from the airport, is what he says on his email back to me.
+He's 8 miles from the airport, is what he says on his email back to me.
 
 [01:42:35] Art Bell:  
 In the flight path?
@@ -1786,7 +1798,7 @@ And then the last thing, I'm a computer geek, and I actually used. You remember 
 Oh yes.
 
 [01:44:31] Caller 21 (Michael):  
-I used a war dialer to get through to you tonight. I entered all your numbers in there, and I set the millisecond pulse to forty five milliseconds, so I just had to dial and dial, and it finally got through to you. It took me thirty four minutes.
+I used a war dialer to get through to you tonight. I entered all your numbers in there, and I set the millisecond pulse to forty five milliseconds, so I just had to dial and dial, and it finally got through to you. It took me 34 minutes.
 
 [01:44:42] Art Bell:  
 All right. I appreciate your.
@@ -2290,7 +2302,7 @@ No, I wasn't at all.
 And we're not even really solidly in the window yet.
 
 [02:03:07] Caller 25:  
-I'm crossing my toes and my fingers and everything else, and hoping that I-I was seven miles away from the fault line when it hit. It's really awful.
+I'm crossing my toes and my fingers and everything else, and hoping that I-I was 7 miles away from the fault line when it hit. It's really awful.
 
 [02:03:20] Art Bell:  
 It's terrifying, isn't it?
@@ -2488,7 +2500,7 @@ Okay, my orders were just to take this box and install it, and these various tow
 And these boxes were going to just simply be littered about, or what?
 
 [02:09:13] Caller 26:  
-Ah, they're-I don't know what they were. When I was looking at the egghead that was that I was working with, said I wouldn't stare at that if I was you, and I said why? Well, you'd fry your retinas. I'm like, oh great, I've been looking at for fifteen minutes, you know.
+Ah, they're-I don't know what they were. When I was looking at the egghead that was that I was working with, said I wouldn't stare at that if I was you, and I said why? Well, you'd fry your retinas. I'm like, oh great, I've been looking at for 15 minutes, you know.
 
 [02:09:25] Art Bell:  
 Wait. When did this occur?

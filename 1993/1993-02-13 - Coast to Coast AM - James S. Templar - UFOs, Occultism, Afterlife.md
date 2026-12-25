@@ -319,7 +319,7 @@ Oh, Reno, Nevada.
 Reno and KOH. Our affiliate, KOH, in Reno. Ah, all right. Well, you're an interesting person, Mister Templar. How long have you been studying all of this?
 
 [00:20:22] James S. Templar:  
-Well, I've been studying this for about twenty years myself, and of course, I have. I'm in communication with people all around the world that are feeding me information.
+Well, I've been studying this for about 20 years myself, and of course, I have. I'm in communication with people all around the world that are feeding me information.
 
 [00:20:31] Art Bell:  
 Why? Why did you begin to study it?

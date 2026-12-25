@@ -43,7 +43,7 @@ Well-
 Are you?
 
 [00:13:41] Nick Redfern:  
-It has been fifteen years.
+It has been 15 years.
 
 [00:13:43] Art Bell:  
 Are you yet saying y'all?

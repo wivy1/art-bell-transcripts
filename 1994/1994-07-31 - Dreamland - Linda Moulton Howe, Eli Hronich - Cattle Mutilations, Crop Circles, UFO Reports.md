@@ -32,7 +32,7 @@ Now, I'm going to request you to do that. Tell us who you are and why you're doi
 [00:02:10] Linda Moulton Howe:  
 All right.
 
-Well, my- I guess my journey into all of these unexplained phenomena began back in 1979. I was director of special projects at the CBS affiliate in Denver. Had been a television producer for ten years by then, having graduated from Stanford University with a master's degree in communications, in which I did my master's film on both science and medical projects at Stanford University, and went on in my television career to do live studio programs, documentaries, and news reports about science, medicine, and the environment.
+Well, my- I guess my journey into all of these unexplained phenomena began back in 1979. I was director of special projects at the CBS affiliate in Denver. Had been a television producer for 10 years by then, having graduated from Stanford University with a master's degree in communications, in which I did my master's film on both science and medical projects at Stanford University, and went on in my television career to do live studio programs, documentaries, and news reports about science, medicine, and the environment.
 
 And that's what led me in the fall of 1979 to start investigating the strange bloodless deaths of animals, especially cattle, throughout the United States, Canada, and other parts of the world, all found with essentially the same parts taken: an ear missing, an eye taken, the jawbone stripped. Sometimes the teeth and jawbone removed in very smooth oval cuts. The genitals removed in male or female, almost 100% of the time, and the rectums poured out. And sometimes even the tails of these animals removed in a vertical smooth cut at the base of the spine. And in many of the cases, probably another majority excision was the removal of tongues in a very smooth vertical cut deep within the throat of an animal, something that predators do not do. And all of this added up together to a mystery that seemed to have something to do with a contamination, perhaps in the environment.
 
@@ -44,13 +44,13 @@ And now it's 1994, some 14 years later. I have done productions on child surviva
 
 But throughout the last 14 years, it has been a constant challenge to me to try to keep up with what appears to be an expanding and complex series of phenomena that now range from the crop circles, the animal mutilations, the human abductions, issues about mind control, the increasing number of Marian apparitions, apparitions of the Virgin Mary around the world, and the whole big question: What does the government of the United States and other governments know, and why have they chosen a policy of silence, basically, about all these unexplained and unidentified phenomena, while people in the grassroots - and I know many of our Dreamland listeners fall in that category - are having encounters, whether it was yesterday or last week or last month? I know from the letters that I receive and that other investigators receive that people are having personal experiences, encounters. And I know from the physical traces that we are all investigating, whether it's crop circles or the mutilations or some other phenomenon, that these mysteries continue to date in the United States and other parts of the world.
 
-And being Dreamland and in my work as a television producer and a writer, I am trying as best I can to bring to focus the best hard physical evidence, the best firsthand eyewitnesses, because I think that is the part that is not being addressed in the mainstream media, that we do have many people, many events, many experiences that are unexplained, but the world in general is not aware that even ten miles in the next town, that several of these events could be happening on one night, and nobody hears about it unless we report it on Dreamland or programs like this.
+And being Dreamland and in my work as a television producer and a writer, I am trying as best I can to bring to focus the best hard physical evidence, the best firsthand eyewitnesses, because I think that is the part that is not being addressed in the mainstream media, that we do have many people, many events, many experiences that are unexplained, but the world in general is not aware that even 10 miles in the next town, that several of these events could be happening on one night, and nobody hears about it unless we report it on Dreamland or programs like this.
 
 [00:08:02] Art Bell:  
 Well, with all of that conventional background and then sort of a plunge into the Strange Harvest, if you will, that's, that's quite a change, Linda, and I'm kind of wondering what your colleagues, as you began to explore these other possibilities, began to say. You've been very conventional. Did they start kind of chuckling behind your back, or what's the reaction?
 
 [00:08:26] Linda Moulton Howe:  
-Well, I think I had won too many Emmys, had participated in a national Peabody, station Peabody Award, had received the highest honors in the journalism Sigma Chi. I had just won too many journalism awards in the ten years prior to when I did A Strange Harvest. It was very difficult for people to basically to attack me or my work. Fortunately, I had ten years under my belt by the time I started on A Strange Harvest.
+Well, I think I had won too many Emmys, had participated in a national Peabody, station Peabody Award, had received the highest honors in the journalism Sigma Chi. I had just won too many journalism awards in the 10 years prior to when I did A Strange Harvest. It was very difficult for people to basically to attack me or my work. Fortunately, I had ten years under my belt by the time I started on A Strange Harvest.
 
 I do remember one day on the sidewalk going to lunch that a reporter from a newspaper in Denver that I knew came up to me and said, "I hear that you're looking into these animal mutilations." And I said, "That's right." And he said, "Why are you doing that?" He said, "All you're going to end up doing is hurting your credibility. Don't you know that this is just all foolish? There's nothing to it but predator."
 
@@ -145,7 +145,7 @@ Art.
 Yes, you've got a report for us.
 
 [00:21:28] Linda Moulton Howe:  
-Yes, and so people will know again, this is from a rancher who has been ranching for over thirty years in an area that is east of Taos, New Mexico. He is comparing and describing, as the tape starts, the 11 cattle mutilations that he has had since 1993, of which I've been able to get tissue from three of them to John Altshuler since early this spring.
+Yes, and so people will know again, this is from a rancher who has been ranching for over 30 years in an area that is east of Taos, New Mexico. He is comparing and describing, as the tape starts, the 11 cattle mutilations that he has had since 1993, of which I've been able to get tissue from three of them to John Altshuler since early this spring.
 
 And on the two that we found May 14, Dr. Altshuler's report in pathology findings was a number of excisions in which the hemoglobin had been cooked on both of those steers on May 14. He is getting the tissue from last Sunday's, and I'll probably be able to report on that next Dreamland.
 
@@ -216,7 +216,7 @@ So there's even unusual predator reaction to this mutilation today.
 Yeah, the first one I had last year, the very first one I found, the bones and hide are still just- you know, it just kind of decayed and mummified. The predators never did do nothing with it.
 
 [00:26:56] Linda Moulton Howe:  
-So that's firsthand from a rancher who has dealt with eleven of- has been ranching for over thirty years, and you heard him say, "I know at least damn well on this one, it's not predator."
+So that's firsthand from a rancher who has dealt with eleven of- has been ranching for over 30 years, and you heard him say, "I know at least damn well on this one, it's not predator."
 
 [00:27:06] Art Bell:  
 Sure.

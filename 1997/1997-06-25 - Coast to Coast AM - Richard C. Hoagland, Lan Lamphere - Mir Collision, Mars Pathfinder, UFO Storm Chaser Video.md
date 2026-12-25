@@ -347,7 +347,7 @@ I was arguing with Tom Filiaogi, to be honest with you.
 So you guys had video just rolling, right?
 
 [00:51:55] Lan Lamphere:  
-We had set up a film camera on this storm. It was a very nice, very tight RFD coming into this storm. Was a rear flanking downdraft was punching into this meso, and we were on Highway 53, about five miles west of Loco, Oklahoma. Clear as a bell, real nice. We had a really nice cue or cumulus going up in front of us. The RFD was kicking in, so I decided, excuse me, to set the still camera up and time lapse camera up on it.
+We had set up a film camera on this storm. It was a very nice, very tight RFD coming into this storm. Was a rear flanking downdraft was punching into this meso, and we were on Highway 53, about 5 miles west of Loco, Oklahoma. Clear as a bell, real nice. We had a really nice cue or cumulus going up in front of us. The RFD was kicking in, so I decided, excuse me, to set the still camera up and time lapse camera up on it.
 
 [00:52:33] Art Bell:  
 Right.
@@ -635,7 +635,7 @@ Yeah, yeah, Texas is. There should have been a lot more activity as far as the s
 How long? How close to a tornado have you been?
 
 [01:21:47] Lan Lamphere:  
-The last tornado I was on Highway Nine, about nine miles south of Norman, actually, and it was moving towards Norman. As a matter of fact, I talked with my wife on the cell phone, and the sirens were going off while I was talking with her, and I was telling her that I was behind this tornado, and it was the tornado that hit Purcell. At this time, it was forming near Blanchard, and it was a great big long white tube, and it just-I was right in the back of it, less than a quarter mile from it.
+The last tornado I was on Highway Nine, about 9 miles south of Norman, actually, and it was moving towards Norman. As a matter of fact, I talked with my wife on the cell phone, and the sirens were going off while I was talking with her, and I was telling her that I was behind this tornado, and it was the tornado that hit Purcell. At this time, it was forming near Blanchard, and it was a great big long white tube, and it just-I was right in the back of it, less than a quarter mile from it.
 
 [01:22:15] Art Bell:  
 If it was a white tube, it probably had not yet.
@@ -1319,7 +1319,7 @@ Okay.
 And dug some of those canals. Canals, yes.
 
 [02:06:13] Caller 11:  
-They dug them all, I believe, and using just digging with clamshells or whatever, were only off by five degrees, and then they disappeared suddenly without a trace. And perhaps they were space travelers who needed to set down for a while.
+They dug them all, I believe, and using just digging with clamshells or whatever, were only off by 5 degrees, and then they disappeared suddenly without a trace. And perhaps they were space travelers who needed to set down for a while.
 
 [02:06:33] Art Bell:  
 Perhaps.
@@ -1757,7 +1757,7 @@ And how quick, how fast did they appear to be going?
 They appeared to be going slower than a Cessna, than a small single-engine plane.
 
 [02:36:13] Art Bell:  
-All right, the one I saw was doing about thirty miles an hour. There's nothing that I know of that will support itself in aerodynamic flight at that speed. Way, way, way below the stall speed of just even a hang glider.
+All right, the one I saw was doing about 30 miles an hour. There's nothing that I know of that will support itself in aerodynamic flight at that speed. Way, way, way below the stall speed of just even a hang glider.
 
 [02:36:25] Caller 16 (Craig):  
 Yeah, well, I saw a program where two guys described the same thing that I saw, and they said it was called the Black Manta TR3A. I don't know if that.

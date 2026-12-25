@@ -1245,7 +1245,7 @@ Thanks to you, Art, for getting this out on the air. It's like getting a lottery
 Yeah.
 
 [02:20:32] Caller 15:  
-Okay. You're getting so big. You're so successful. Anyway, listen, this is the state that experienced possibly the ELF project in a big way. The first time they turned it on, we had huge downburst winds, sixty miles an hour. We had thunderstorms. We had lightning and thunder, even in the winter. And you know, I'm wondering what the correlation between Project ELF here and Project HAARP there is. Are they really identical projects? What you have here. And one other question too. But go Ahead.
+Okay. You're getting so big. You're so successful. Anyway, listen, this is the state that experienced possibly the ELF project in a big way. The first time they turned it on, we had huge downburst winds, 60 miles an hour. We had thunderstorms. We had lightning and thunder, even in the winter. And you know, I'm wondering what the correlation between Project ELF here and Project HAARP there is. Are they really identical projects? What you have here. And one other question too. But go Ahead.
 
 [02:21:01] Art Bell:  
 Well, one at a time.

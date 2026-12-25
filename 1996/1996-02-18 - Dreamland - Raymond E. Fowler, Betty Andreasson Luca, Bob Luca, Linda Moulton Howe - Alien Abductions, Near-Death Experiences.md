@@ -778,7 +778,7 @@ And the saucer hovers.
 How big?
 
 [01:36:40] Unknown Speaker 4 (recording):  
-Well, in diameter, I'd say fifty, sixty, seventy, eighty feet, something like that.
+Well, in diameter, I'd say 50, 60, 70, 80 feet, something like that.
 
 [01:36:47] Linda Moulton Howe (recording):  
 Okay. And at the tree top level,
@@ -843,7 +843,7 @@ And I think that this man is describing exactly what happened to him, and it und
 Absolutely, fascinating. You said there was more. Yes,
 
 [01:41:29] Linda Moulton Howe:  
-After this, because this story had so many parts to it, I thought tonight I would just admit that these beings then just walk off. They have absolutely shocked him to his core. He is standing there numb. They walk off. He thinks it's all over. Sure. And here comes a Bigfoot, eight foot tall, four inch long, solid black hair, doesn't even look at him and just goes striding right by him, standing there numb as can be, and the continues right behind those beings.
+After this, because this story had so many parts to it, I thought tonight I would just admit that these beings then just walk off. They have absolutely shocked him to his core. He is standing there numb. They walk off. He thinks it's all over. Sure. And here comes a Bigfoot, 8 foot tall, 4 inch long, solid black hair, doesn't even look at him and just goes striding right by him, standing there numb as can be, and the continues right behind those beings.
 
 [01:42:07] Art Bell:  
 Oh boy!

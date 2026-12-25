@@ -815,7 +815,7 @@ Also, in the well, the Bible describes that. Also, there have been two and three
 That's a good point.
 
 [00:59:15] Steve Grohman:  
-You see, they would get really big. Today, they'll only live about thirty years, and they still grow every day of their life, and they'll get between five and six feet. And you know, everything is scaled down. They have found twelve-foot human skeletons also in the fossil record. Well, we don't get twelve feet anymore either. So, you know, there are a number of issues at stake here, and we cover in great detail on maybe our session too on these types of issues also.
+You see, they would get really big. Today, they'll only live about thirty years, and they still grow every day of their life, and they'll get between five and six feet. And you know, everything is scaled down. They have found twelve-foot human skeletons also in the fossil record. Well, we don't get 12 feet anymore either. So, you know, there are a number of issues at stake here, and we cover in great detail on maybe our session too on these types of issues also.
 
 [00:59:43] Art Bell:  
 That's amazing. When you show these to people, what do they say?

@@ -140,7 +140,7 @@ And I registered, and you received it. They had prompt there.
 I'm sure we have it. Yes.
 
 [00:28:39] Caller 3 (Ed):  
-Yeah, and I took ten years of research, and I broke that code. And in that book, you'll find all the information as to why that code is in there.
+Yeah, and I took 10 years of research, and I broke that code. And in that book, you'll find all the information as to why that code is in there.
 
 [00:28:52] Art Bell:  
 Well, I've got a question for you. If that's the case.
@@ -1829,7 +1829,7 @@ Yes.
 Was because of the fuel factor.
 
 [02:34:52] Art Bell:  
-Six hundred pounds of fuel.
+600 pounds of fuel.
 
 [02:34:53] Richard C. Hoagland:  
 That's right, and too much fuel for the weight of the spacecraft it carried. I recall. It's beginning to look as if technically now, totally apart from David's work, there may in fact be two Pathfinder missions carried in the same nose cone and deployed separately a few days out from Mars. Land at this site and the other one to go to Cydonia.

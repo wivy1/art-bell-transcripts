@@ -1331,7 +1331,7 @@ And we have not had a mechanism, and I am very grateful to two people, Stan McDa
 Naturally. So you're really going to do that?
 
 [02:23:41] Richard C. Hoagland:  
-Art, I never bluff. Not on this issue. This is important. How many times must I say it? You really think that I've had nothing better to do for fifteen years but twiddle my thumbs to come up to where they can fake it and say, "Okay, go home, boys and girls. It was all a sham." That is not going to happen.
+Art, I never bluff. Not on this issue. This is important. How many times must I say it? You really think that I've had nothing better to do for 15 years but twiddle my thumbs to come up to where they can fake it and say, "Okay, go home, boys and girls. It was all a sham." That is not going to happen.
 
 [02:23:59] Art Bell:  
 Right. Are you ready to face the people that have been listening to all this, see what they have to say?
@@ -1511,7 +1511,7 @@ Yeah, Richard, with all this talk about the with NASA giving us all this differe
 All right. In other words, go back to Apollo, Richard.
 
 [02:34:40] Richard C. Hoagland:  
-Well, we have documented, and in fact, we are planning, as you know, Art, a show sometime in the next month. Probably, we'll get out of this Mars stuff because that's going to take precedence. But while we've been focused on Mars and Pathfinder and Surveyor, there have been other members of this team who have been quietly looking and analyzing the Apollo data and the Lunar Orbiter data from the previous missions to the Moon, and they have found a set of artifacts which are astonishingly well represented in this data set, and they have now sent them to some of the geology members of Enterprise, who are equally astonished and perplexed and baffled and amazed. And at the appropriate time, which will decide in terms of the news cycles, we intend to do a show not only on our show but also put the photographs on the web that will address the question: What was an ethical program to go to the moon really all about? Because you see, when I did my briefing at Ohio State, what I laid out was a scenario that NASA, in part, has known for thirty years that the moon has stuff on it.
+Well, we have documented, and in fact, we are planning, as you know, Art, a show sometime in the next month. Probably, we'll get out of this Mars stuff because that's going to take precedence. But while we've been focused on Mars and Pathfinder and Surveyor, there have been other members of this team who have been quietly looking and analyzing the Apollo data and the Lunar Orbiter data from the previous missions to the Moon, and they have found a set of artifacts which are astonishingly well represented in this data set, and they have now sent them to some of the geology members of Enterprise, who are equally astonished and perplexed and baffled and amazed. And at the appropriate time, which will decide in terms of the news cycles, we intend to do a show not only on our show but also put the photographs on the web that will address the question: What was an ethical program to go to the moon really all about? Because you see, when I did my briefing at Ohio State, what I laid out was a scenario that NASA, in part, has known for 30 years that the moon has stuff on it.
 
 [02:35:48] Art Bell:  
 That's why it's a good relevant question because obviously it would have had to have been the knowledge would have been there for all that time and the cover up therefore would have been in place all that time.
@@ -1880,7 +1880,7 @@ You will see on television, madam. You will see on television a picture, and NAS
 I know you haven't either. So let's give it a try.
 
 [02:56:42] Richard C. Hoagland:  
-I have spent fifteen years studying the data in hand. I know Cydonia as well as I know Morristown, where I was born, if not better. The fact is, unless you do your homework, which is why I'm strongly recommending everybody get this book and get the videos and bone up on this, so that when you see these pictures, you have some basis to make that decision for yourselves.
+I have spent 15 years studying the data in hand. I know Cydonia as well as I know Morristown, where I was born, if not better. The fact is, unless you do your homework, which is why I'm strongly recommending everybody get this book and get the videos and bone up on this, so that when you see these pictures, you have some basis to make that decision for yourselves.
 
 [02:57:06] Art Bell:  
 That's fair. That's fair. And that eight hundred number is 1-888-338-8581, and that's where all the materials are. And I think it is fair that you comment that without the basics, you have no ground in which grounding to make any sort of decision at all about what you're seeing. It's true. Wildcard line, you're on the air with Richard C. Hoagland. Hello.
@@ -2006,7 +2006,7 @@ Yeah. Can I come and look through it?
 I don't know of anything that does that.
 
 [03:04:30] Richard C. Hoagland:  
-No, and I don't know of any reports historically. The most common anomaly that amateur astronomers with you know six inch telescopes or twelve inch telescopes see on the moon are these incredible sparkles of light called transient lunar phenomena.
+No, and I don't know of any reports historically. The most common anomaly that amateur astronomers with you know 6 inch telescopes or 12 inch telescopes see on the moon are these incredible sparkles of light called transient lunar phenomena.
 
 [03:04:46] Art Bell:  
 Yes.

@@ -549,7 +549,7 @@ There's other than the restaurants. There's beer drinking establishments. There'
 I've got you.
 
 [00:41:26] Mike:  
-Okay. Basically, we contacted them and said, not only have we placed them with McVeigh, now we have placed them inside driving a brown Chevy pickup by a credible witness that was within, as she put it, I believe four to six feet, her face to his face, as he turned a corner driving that car, John Doe No. 2 lookalike, and remembered the features of him. And if you saw the man, if you saw the stills, if you saw the video, his features you would not forget. He is a very angry-looking man, and that is how she remembered him.
+Okay. Basically, we contacted them and said, not only have we placed them with McVeigh, now we have placed them inside driving a brown Chevy pickup by a credible witness that was within, as she put it, I believe 4 to 6 feet, her face to his face, as he turned a corner driving that car, John Doe No. 2 lookalike, and remembered the features of him. And if you saw the man, if you saw the stills, if you saw the video, his features you would not forget. He is a very angry-looking man, and that is how she remembered him.
 
 [00:41:59] Art Bell:  
 Well, she was almost hit by him, wasn't she?
@@ -811,10 +811,10 @@ KEX. I tell you, this guy mentioned earlier a lot of nerve, Mike. I think you're
 Well, sir, if you were listening to the last hour, were you?
 
 [01:00:32] Caller 1 (Bill):  
-I've been listening to the last twenty minutes.
+I've been listening to the last 20 minutes.
 
 [01:00:34] Art Bell:  
-The last twenty minutes - that's not enough. During the last hour, he described in some great detail the specific grounds he's built this on.
+The last 20 minutes - that's not enough. During the last hour, he described in some great detail the specific grounds he's built this on.
 
 [01:00:43] Caller 1 (Bill):  
 Yeah,

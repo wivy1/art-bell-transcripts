@@ -2224,7 +2224,7 @@ I believe Barbara has an old reel-to-reel recorder.
 I do have a reel to reel.
 
 [02:40:30] Art Bell:  
-Well, they require a ton, and they require a big modification too, in order to separate the record and the play head. But it can be done. A device could be rigged to do this, which would allow you an immediate interaction. In other words, at all times, you'd be listening to what happened ten seconds ago, or what was recorded ten seconds ago. Now, think about it, because it would open up a whole new aspect of what you're doing.
+Well, they require a ton, and they require a big modification too, in order to separate the record and the play head. But it can be done. A device could be rigged to do this, which would allow you an immediate interaction. In other words, at all times, you'd be listening to what happened 10 seconds ago, or what was recorded 10 seconds ago. Now, think about it, because it would open up a whole new aspect of what you're doing.
 
 [02:40:59] Brendan Cook:  
 It would. It's something that should be definitely looked into.

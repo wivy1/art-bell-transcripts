@@ -216,7 +216,7 @@ That was the remains of Dr. Bentley's self cremated body. Gosnell ran from the h
 Possible.
 
 [00:29:05] Larry Arnold:  
-That is quintessential spontaneous human combustion, in our view, and it certainly cannot be explained, so far as we've been able to ascertain in our twenty years of research, by the so-called human candle wick or dropped cigarette theory.
+That is quintessential spontaneous human combustion, in our view, and it certainly cannot be explained, so far as we've been able to ascertain in our 20 years of research, by the so-called human candle wick or dropped cigarette theory.
 
 [00:29:16] Art Bell:  
 All right, look, the human body and I-I can't pull the figure, but we're more liquid, blood, whatever, water, than we are anything else, aren't we?

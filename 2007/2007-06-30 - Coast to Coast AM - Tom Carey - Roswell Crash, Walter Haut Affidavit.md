@@ -638,7 +638,7 @@ Oh, geez, I'd have to sit down. I mean, it's like over ten, maybe twenty. I'd ha
 Ten to twenty, somewhere in there. That's a lot of people. Yes. All right. Can you give me your best shot at describing what they described, please?
 
 [01:11:49] Tom Carey:  
-Yes. Three and a half to four feet tall, maybe forty pounds. Very frail, but the overwhelming, the overriding feature is the large head. Everyone describes a large, hairless head, shaped like an inverted pear or an inverted egg. Slightly slanted eyes, not like these big black ovals that you see, you know, in the abduction
+Yes. Three and a half to four feet tall, maybe 40 pounds. Very frail, but the overwhelming, the overriding feature is the large head. Everyone describes a large, hairless head, shaped like an inverted pear or an inverted egg. Slightly slanted eyes, not like these big black ovals that you see, you know, in the abduction
 
 [01:12:22] Art Bell:  
 In the Grays, the supposed Grays, right?

@@ -1079,7 +1079,7 @@ Yeah, that night I came back with lights out and pulled back there and used bino
 Yes.
 
 [01:40:10] Richard Boylan:  
-These were discoid shaped craft with a glowing orangish reddish goldish kind of ionization field all the way around them. They're very intense glow. Sit there hovering, and then after a bit slowly start tracking downrange at a constant altitude, maybe thirty miles an hour, which, as you know, is not a Piper Cub stall speed.
+These were discoid shaped craft with a glowing orangish reddish goldish kind of ionization field all the way around them. They're very intense glow. Sit there hovering, and then after a bit slowly start tracking downrange at a constant altitude, maybe 30 miles an hour, which, as you know, is not a Piper Cub stall speed.
 
 [01:40:44] Art Bell:  
 Doctor, I've seen them myself.

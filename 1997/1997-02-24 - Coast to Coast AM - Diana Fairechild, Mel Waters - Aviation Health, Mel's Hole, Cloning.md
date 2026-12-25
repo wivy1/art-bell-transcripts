@@ -1269,7 +1269,7 @@ Well, I you know I think that you want your pilots not to be incapacitated first
 Well, I don't argue that they got to get the airplane down if there's a problem. Yeah, that's fair. That's fair. But I mean, when you talk about the quality of cabin air for passengers, I've been doing a lot of flying, Captain, lately. And what's your attitude about what Diana is saying?
 
 [01:19:55] Caller 8:  
-I think that she's she's pretty close to target on a lot of what she's saying. There are minor technical inaccuracies, but but not of a substantive nature. The the recycling of the air is is really not a good thing. In actuality, the cabin air is supposed to be different from the cockpit air. But on the newer generation airplanes, the aircraft. aircraft probably don't meet the letter of the law in that the pilots do get the same air or a portion of the same air that's been recycled as the passengers. At the particular airline that I work for, we've had a no smoking policy in the in the cockpit now for about ten years, and our pilots don't smoke. And in some cases, the passengers are smoking in the back, and the pilots don't smoke.
+I think that she's she's pretty close to target on a lot of what she's saying. There are minor technical inaccuracies, but but not of a substantive nature. The the recycling of the air is is really not a good thing. In actuality, the cabin air is supposed to be different from the cockpit air. But on the newer generation airplanes, the aircraft. aircraft probably don't meet the letter of the law in that the pilots do get the same air or a portion of the same air that's been recycled as the passengers. At the particular airline that I work for, we've had a no smoking policy in the in the cockpit now for about 10 years, and our pilots don't smoke. And in some cases, the passengers are smoking in the back, and the pilots don't smoke.
 
 [01:20:44] Art Bell:  
 Captain, do you get a bonus if you save fuel?
@@ -2181,7 +2181,7 @@ We'd actually heard of this. This was back, oh, 1990, 1989.
 Oh.
 
 [02:14:28] Caller 13 (Scott):  
-Sometime about there, and we even heard that. And the one thing that really surprises me, this guy that was saying, "Well, I took a gun in the media up there." What a lot of people don't realize, Art, and I think that most most people don't realize is he lives about oh, depending on where the hole is, between five and ten miles away from one of the largest military reservations in the Pacific Northwest, possibly the Western United States.
+Sometime about there, and we even heard that. And the one thing that really surprises me, this guy that was saying, "Well, I took a gun in the media up there." What a lot of people don't realize, Art, and I think that most most people don't realize is he lives about oh, depending on where the hole is, between 5 and 10 miles away from one of the largest military reservations in the Pacific Northwest, possibly the Western United States.
 
 [02:14:53] Mel Waters:  
 It is humongous. The

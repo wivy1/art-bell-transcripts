@@ -463,7 +463,7 @@ Praying mantis leg things on the wall.
 Yeah. Okay, so small like you would have on the wall or big?
 
 [00:45:13] Caller 4:  
-No, it was like eight feet tall. I mean, it was terrible.
+No, it was like 8 feet tall. I mean, it was terrible.
 
 [00:45:16] Art Bell:  
 Oh, sure. I just relax away with that.
@@ -1616,7 +1616,7 @@ No, no. Yeah, exactly. I went to the Indianapolis 500 on Salvia divinorum, and I
 Really?
 
 [01:48:41] Caller 20:  
-I see the last lap, the checkered flag. This is coming down. People are going crazy in the stands, waving their flags, and turn to the left, and I can see these old cars coming. I'm like, "Wow, man, this is too much." I'm not even really a race fan. I'm thinking this is fantastic. And I wanted to tap somebody on the shoulder and say, "Here's my phone number. Call me in ten minutes. I'll be back."
+I see the last lap, the checkered flag. This is coming down. People are going crazy in the stands, waving their flags, and turn to the left, and I can see these old cars coming. I'm like, "Wow, man, this is too much." I'm not even really a race fan. I'm thinking this is fantastic. And I wanted to tap somebody on the shoulder and say, "Here's my phone number. Call me in 10 minutes. I'll be back."
 
 [01:49:05] Art Bell:  
 Okay.

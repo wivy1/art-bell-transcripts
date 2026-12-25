@@ -2417,7 +2417,7 @@ But my background is in medicine and science, and in history. In the last 15 yea
 Yes,
 
 [02:25:43] Caller 29 (Amos):  
-I'm in my eighty-fourth year, and I'm very, very adamant about the great lie that's being promoted for fifty-one years now. That is, according to Doctor Henry Morris, the basis of all harmful philosophies and evil practices in the world
+I'm in my eighty-fourth year, and I'm very, very adamant about the great lie that's being promoted for 51 years now. That is, according to Doctor Henry Morris, the basis of all harmful philosophies and evil practices in the world
 
 [02:25:58] Art Bell:  
 Today. Which is what?
@@ -2945,7 +2945,7 @@ No, I think you should come on earlier in the night and stay on longer.
 You do, huh?
 
 [02:44:49] Caller 32 (Phil):  
-Yes, sir. It's really refreshing and delightful. I've studied all the subjects that you talk about for over twenty-five years now.
+Yes, sir. It's really refreshing and delightful. I've studied all the subjects that you talk about for over 25 years now.
 
 [02:44:57] Art Bell:  
 You really think I'd come on early? I'll tell you what I want you to okay?

@@ -718,7 +718,7 @@ That's the newest one we have.
 That's the newest one.
 
 [00:41:36] Dale Brown:  
-Yep. But the thing about the B-52, of course, is that for most of their life, up until about 1991, about the middle of 1991, they didn't fly very much. Their job was to pull alert, and that's what I did on them for four years. They sat for ten months out of the year getting ready to fight World War III. So before they started flying a more regularly, like an Operation Desert Storm, they had very few hours on the airframe. So they're they were still almost new jets.
+Yep. But the thing about the B-52, of course, is that for most of their life, up until about 1991, about the middle of 1991, they didn't fly very much. Their job was to pull alert, and that's what I did on them for four years. They sat for 10 months out of the year getting ready to fight World War III. So before they started flying a more regularly, like an Operation Desert Storm, they had very few hours on the airframe. So they're they were still almost new jets.
 
 [00:42:09] Art Bell:  
 I see. I can't even imagine what it was like sitting in a B-52. And I guess now, do you always know when it's a training exercise or not?
@@ -1030,7 +1030,7 @@ Nowadays, they're anywhere from one kiloton or even a half a kiloton. I understa
 Well not so much in megatonnage. I mean, actual physical size, physical size. For example, the gravity bombs that you guys carried on B-52s. How big were those?
 
 [01:09:46] Dale Brown:  
-They were. Let's see. I would say they're about 15 feet long, about two feet in diameter. This was the big ones. The B eighty ones were about 18 inches to two feet in diameter, 15, 16 feet long, probably weighed about 2,500 pounds. On a rotary launcher, you could carry eight of them.
+They were. Let's see. I would say they're about 15 feet long, about 2 feet in diameter. This was the big ones. The B eighty ones were about 18 inches to two feet in diameter, 15, 16 feet long, probably weighed about 2,500 pounds. On a rotary launcher, you could carry eight of them.
 
 [01:10:11] Art Bell:  
 Wow.
@@ -1102,7 +1102,7 @@ Red Flag ranges.
 Yeah, I can't even imagine what the ground looks like going by at about what speed?
 
 [01:16:43] Dale Brown:  
-Well, to the B-52s, relatively slow, about six miles a minute.
+Well, to the B-52s, relatively slow, about 6 miles a minute.
 
 [01:16:48] Art Bell:  
 That's still fast.
@@ -1912,7 +1912,7 @@ Then why bother to target ice floes?
 Well, I think that's more of a political decision. Ah. So the question is whether or not you want to take the missiles out of the ocean completely, or just do something else to keep them still on alert, but not a threat to anybody. And I think the answer was on both sides was to leave the missiles in the ocean. Leave the missiles in the silos, but don't have them targeted at any at a real target.
 
 [02:25:38] Art Bell:  
-So we need what about twenty minutes, Dale?
+So we need what about 20 minutes, Dale?
 
 [02:25:41] Dale Brown:  
 I think even less than that. Less than to retarget them.

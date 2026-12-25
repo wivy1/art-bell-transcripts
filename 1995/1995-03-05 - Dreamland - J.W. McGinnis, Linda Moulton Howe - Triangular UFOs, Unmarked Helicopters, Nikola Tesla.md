@@ -312,7 +312,7 @@ Okay, there are- this is this is what gives so so many people so much to talk ab
 Sure,
 
 [00:29:19] J.W. McGinnis:  
-Is number one. We have the case of our government withholding information from the public, and if it if it made sense, Art, I could understand it. But the man's been dead for fifty years, and in spite of that,
+Is number one. We have the case of our government withholding information from the public, and if it if it made sense, Art, I could understand it. But the man's been dead for 50 years, and in spite of that,
 
 [00:29:33] Art Bell:  
 Well, is there any indication that his technology is being used or was developed further based on what was-
@@ -342,7 +342,7 @@ Well, it completes a circuit. We, we have a negative charge coming from the from
 From from a ground plane, you mean the Earth, or do you mean right? Simply the Earth or a ground?
 
 [00:30:58] J.W. McGinnis:  
-No, simply the Earth is is what would be used under his original concept. He was to have one of these magnifying transmitters, variously at about every fifty miles. They would be effective in a twenty-five-mile radius.
+No, simply the Earth is is what would be used under his original concept. He was to have one of these magnifying transmitters, variously at about every 50 miles. They would be effective in a 25-mile radius.
 
 [00:31:13] Art Bell:  
 Okay, but but again, you you say from from the Earth now? Did he have some sort of ground ground plane, ground wires running here to establish a ground, or how did he do that?

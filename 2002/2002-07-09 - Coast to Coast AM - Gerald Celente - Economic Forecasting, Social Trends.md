@@ -1455,7 +1455,7 @@ Well, I just think generally drugs are viewed as anti-capitalistic.
 Yeah, you're probably right, but you know, didn't they just I think decriminalize it in England today?
 
 [01:56:44] Art Bell:  
-Did they really? Yeah, I'm holding on to a story about the attempt to decriminalize up to three ounces in my own state of Nevada. I almost fell out of my chair when I read this. They've actually got enough signatures to get it on the ballot. I've got it here somewhere. Yeah, voters in Nevada, which up until last year had the nation's strictest marijuana law, will decide November whether to let adults legally possess small amounts of a pot. Now they're talking about up to three ounces of pot, you know, being able to legally possess here in Nevada. I almost fell out of my chair when I saw this. I cannot believe it, but here you go, Nevada of all places.
+Did they really? Yeah, I'm holding on to a story about the attempt to decriminalize up to 3 ounces in my own state of Nevada. I almost fell out of my chair when I read this. They've actually got enough signatures to get it on the ballot. I've got it here somewhere. Yeah, voters in Nevada, which up until last year had the nation's strictest marijuana law, will decide November whether to let adults legally possess small amounts of a pot. Now they're talking about up to 3 ounces of pot, you know, being able to legally possess here in Nevada. I almost fell out of my chair when I saw this. I cannot believe it, but here you go, Nevada of all places.
 
 [01:57:22] Gerald Celente:  
 Yeah, if this war on drugs is a real loser, as I said, $250 billion a year spent, and it's just getting worse. It's you know,

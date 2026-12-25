@@ -1953,7 +1953,7 @@ And then going native. Now I spent
 That could happen.
 
 [01:44:32] Art Bell:  
-That could happen. I spent ten years on the island of Okinawa. I lived on Okinawa.
+That could happen. I spent 10 years on the island of Okinawa. I lived on Okinawa.
 
 [01:44:37] Edmund Pankau:  
 Kadena, Gate 4, Chibana. I was there. Yeah.
@@ -3570,16 +3570,16 @@ Thanks.
 Okay. Thank you very much for the call and take care. A lot of people want to learn things that I guess a lot of people shouldn't find out. I mean, a lot of people want to know about their past, and when they find out, they're kind of sorry they asked. Have you run into that, Ed, doing jobs for
 
 [02:57:09] Edmund Pankau:  
-Once in a great while. Most people are very happy to, and it gives them a real sense of accomplishment. I did a media event like this with a friend of mine, and a woman called in. She was a twin. She'd been looking for her twin brother for seventeen years. They were separated at two years old,
+Once in a great while. Most people are very happy to, and it gives them a real sense of accomplishment. I did a media event like this with a friend of mine, and a woman called in. She was a twin. She'd been looking for her twin brother for 17 years. They were separated at two years old,
 
 [02:57:36] Art Bell:  
 Right?
 
 [02:57:36] Edmund Pankau:  
-And she couldn't find him, and we found him in fifteen minutes.
+And she couldn't find him, and we found him in 15 minutes.
 
 [02:57:39] Art Bell:  
-Fifteen minutes. Well, do you give out? Now I warn you, you better be careful about this. But is it possible to email you from your website, or do you wish to give out an email address?
+15 minutes. Well, do you give out? Now I warn you, you better be careful about this. But is it possible to email you from your website, or do you wish to give out an email address?
 
 [02:57:53] Edmund Pankau:  
 Oh no, as I say, my email address is E-J-P-A-N-K-A-U at AOL dot com.

@@ -2279,7 +2279,7 @@ One of the university students.
 Yes.
 
 [02:39:27] Caller 19 (Bill):  
-They ought to be authors. Write books because I think their dialect and their speech put them right in today's time. I believe he mentioned one guy that had written a book for you, not for you personally, but he wrote a book and said he just released it recently, and that put him in today's time for him to release it recently for us to read. And a guy in the three thousand. If you look back over the last two hundred years of the English language, how much has changed? How much do you think it would change in a thousand years?
+They ought to be authors. Write books because I think their dialect and their speech put them right in today's time. I believe he mentioned one guy that had written a book for you, not for you personally, but he wrote a book and said he just released it recently, and that put him in today's time for him to release it recently for us to read. And a guy in the three thousand. If you look back over the last 200 years of the English language, how much has changed? How much do you think it would change in a thousand years?
 
 [02:40:05] Art Bell:  
 I don't know.

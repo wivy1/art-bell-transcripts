@@ -248,7 +248,7 @@ But well, I'm not. I don't think I can shrug at it. And I and I, you know, I thi
 Well, all of the coast really. I mean, if you had I don't know somebody ought to actually do a chart and show what, say, six feet of additional ocean rise would look like. How it would impact land.
 
 [00:34:41] Whitley Strieber:  
-Yeah, four feet, three feet. I mean, any even a few inches makes a significant difference. There's a reason that you can't get insurance if you live on coasts anymore. They're not fools; they see what's coming.
+Yeah, 4 feet, 3 feet. I mean, any even a few inches makes a significant difference. There's a reason that you can't get insurance if you live on coasts anymore. They're not fools; they see what's coming.
 
 [00:34:54] Art Bell:  
 Yeah, watch the insurance companies. That's for sure.

@@ -704,13 +704,13 @@ Well, Mr. John Byrnes, back in January of 1961, was sitting on top of the statio
 Yeah.
 
 [01:06:31] Michio Kaku:  
-And he was told never ever remove central control rod number nine more than six inches.
+And he was told never ever remove central control rod number nine more than 6 inches.
 
 [01:06:38] Art Bell:  
 Right.
 
 [01:06:38] Michio Kaku:  
-Because if you remove the control rod, which regulates the chain reaction, dampens the chain reaction. If you remove central control rod number nine more than six inches, the reactor would go supercritical, and it would in fact explode.
+Because if you remove the control rod, which regulates the chain reaction, dampens the chain reaction. If you remove central control rod number nine more than 6 inches, the reactor would go supercritical, and it would in fact explode.
 
 [01:06:53] Art Bell:  
 That seems like an extremely serious warning.
@@ -722,7 +722,7 @@ That's right. Yes, you would get supercriticality. The heating would occur. Wate
 Very bad. Yes.
 
 [01:07:06] Michio Kaku:  
-Well, that's what happened. Reconstructions of the accident show that he tampered with central control rod number nine, and removed it two feet. Two feet. We're not-
+Well, that's what happened. Reconstructions of the accident show that he tampered with central control rod number nine, and removed it 2 feet. 2 feet. We're not-
 
 [01:07:16] Art Bell:  
 Do we have any idea why he would do something with such a strong warning attached to it? Why would he do that?
@@ -746,7 +746,7 @@ There are two theories. The dominant theory is that he slipped. He was making ro
 Oh.
 
 [01:07:52] Michio Kaku:  
-And he slipped. It was New Year's. It was right after New Year's. He was probably a little tipsy, and he removed the rod and then slipped and it jerked two feet out of the reactor, blowing him to pieces. I mean, it shot him right through the ceiling of the reactor. He was impaled.
+And he slipped. It was New Year's. It was right after New Year's. He was probably a little tipsy, and he removed the rod and then slipped and it jerked 2 feet out of the reactor, blowing him to pieces. I mean, it shot him right through the ceiling of the reactor. He was impaled.
 
 [01:08:09] Art Bell:  
 Yeah, you said he was impaled by the rod itself, and it hit the ceiling. Well, then what?

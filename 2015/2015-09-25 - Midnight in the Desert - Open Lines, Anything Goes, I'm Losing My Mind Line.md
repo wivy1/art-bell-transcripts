@@ -381,7 +381,7 @@ You know, somebody that you know that that gets their hands greasy, and we can y
 Yes.
 
 [00:34:48] Caller 6 (Craig):  
-So we talked for a few minutes, and you know, and I've about you know I was going to go get a refill, and my cup is empty. So I stand up by the side table and I said, "Hey, can I get you a cup of coffee?" Because he hadn't gone to get one, and he said, "No," he said, "I don't have much time." He said, "I and I really need to be going." He said, "But I need to tell you something." He said, "And I know this is going to sound crazy." He said, "But and I can't tell you how I know, and it's the-" And it was really weird. And he started to get all serious, looking right into my eyes, and his tears started to well up in his eyes, and he says, "Do not go to Alaska in October." And I, you know, and I probably go. I'm a geologist. I go work all over the Western U.S. and I go to Alaska five, six, seven times a year. And I don't didn't have a trip planned, but and I kind of laughed. And he said, "You know," he said, "I can't tell you how you know I know this, but I just need to tell you, do not go." And you know, and tears were in his eyes, and he reached out and grabbed around me and gave me a big hug, and he whispered something while he was hugging me, and I was so kind of taken aback. And you know how sometimes when you hear something, and it takes a little while to-I didn't understand what he said. And he let go of me, and said, "Remember that." And he turned and strode towards the door, and I saw him go out the door and past the windows, and I sat there for about ten seconds processing what did he say? And suddenly, I it came to me. He said, "Love you, Grandpa." And
+So we talked for a few minutes, and you know, and I've about you know I was going to go get a refill, and my cup is empty. So I stand up by the side table and I said, "Hey, can I get you a cup of coffee?" Because he hadn't gone to get one, and he said, "No," he said, "I don't have much time." He said, "I and I really need to be going." He said, "But I need to tell you something." He said, "And I know this is going to sound crazy." He said, "But and I can't tell you how I know, and it's the-" And it was really weird. And he started to get all serious, looking right into my eyes, and his tears started to well up in his eyes, and he says, "Do not go to Alaska in October." And I, you know, and I probably go. I'm a geologist. I go work all over the Western U.S. and I go to Alaska five, six, seven times a year. And I don't didn't have a trip planned, but and I kind of laughed. And he said, "You know," he said, "I can't tell you how you know I know this, but I just need to tell you, do not go." And you know, and tears were in his eyes, and he reached out and grabbed around me and gave me a big hug, and he whispered something while he was hugging me, and I was so kind of taken aback. And you know how sometimes when you hear something, and it takes a little while to-I didn't understand what he said. And he let go of me, and said, "Remember that." And he turned and strode towards the door, and I saw him go out the door and past the windows, and I sat there for about 10 seconds processing what did he say? And suddenly, I it came to me. He said, "Love you, Grandpa." And
 
 [00:36:30] Art Bell:  
 Oh my god! Oh my god!
@@ -1214,7 +1214,7 @@ And this thirst for blood is this sickness that I'm feeling right now.
 How yes, I get it. How long ago? How long ago did this attack occur?
 
 [01:06:00] Caller 14:  
-All right. This has been just in the past twenty-four hours.
+All right. This has been just in the past 24 hours.
 
 [01:06:03] Art Bell:  
 Oh my God!
@@ -1310,7 +1310,7 @@ Bunch of good people.
 Well, they may be a bunch of good people, but now they know they have among them.
 
 [01:08:39] Caller 14:  
-I hope not. I'm a big supporter, but what happened? This is only the past twenty four hours.
+I hope not. I'm a big supporter, but what happened? This is only the past 24 hours.
 
 [01:08:45] Art Bell:  
 Well, make a posting. Maybe somebody will volunteer. Thank you for the call. You ever wonder if there's real vampires? I think you might have been one, Jason. Hello.
@@ -2268,7 +2268,7 @@ Things of this nature. Well, I had something really odd happen to me back when I
 I recall.
 
 [01:54:00] Caller 28 (Howard):  
-Okay, and I had one of these, and we had a pretty large backyard, and I was it was a summer day. I was having a good time tossing this thing around, and I gave it a toss, and it made a big circle and landed out in the grass, right behind a small clump of weeds out there, about twenty feet away. And I just made a beeline right for it, ran over there, wasn't there. I must have spent the better part of an hour out there just scouring every square inch of ground.
+Okay, and I had one of these, and we had a pretty large backyard, and I was it was a summer day. I was having a good time tossing this thing around, and I gave it a toss, and it made a big circle and landed out in the grass, right behind a small clump of weeds out there, about 20 feet away. And I just made a beeline right for it, ran over there, wasn't there. I must have spent the better part of an hour out there just scouring every square inch of ground.
 
 [01:54:37] Art Bell:  
 So, in other words, it
@@ -2436,7 +2436,7 @@ Well, so many people died during the war, right? And then so many others came af
 So, as you look out over crowds of young people now, you see them as a bunch of soulless. I don't know what to call them.
 
 [02:01:14] Caller 30 (Quake Guy):  
-I see in some youth, not all of them, definitely not the majority anymore. But I see in some youth, I see the look in their eyes where they have an old soul. You know, where they're they look, but they also see. They're not just looking and passing and then forgetting like a goldfish. Ten seconds later, they're actually paying attention. They have that spark. That's the only way I can describe it. That spark, and I know that they're going to be all right. And hopefully, they're the ones that become the politicians and not the ones with the ten seconds span
+I see in some youth, not all of them, definitely not the majority anymore. But I see in some youth, I see the look in their eyes where they have an old soul. You know, where they're they look, but they also see. They're not just looking and passing and then forgetting like a goldfish. 10 seconds later, they're actually paying attention. They have that spark. That's the only way I can describe it. That spark, and I know that they're going to be all right. And hopefully, they're the ones that become the politicians and not the ones with the ten seconds span
 
 [02:01:47] Art Bell:  
 And the bad souls. But how many of them these days look like well, goldfish? Goldfish eyes.
@@ -2752,7 +2752,7 @@ All right. So I knew it was going to be busy on Labor Day weekend. So I took thi
 Right.
 
 [02:15:39] Caller 34 (Brian):  
-I went about a mile and set up camp. It was the middle of day, and I went out exploring in all directions. There was like nobody around. So nighttime hits. It was probably about seven thirty, eight o'clock, and I see these flashes of lights start appearing in the forest. You know, it was like maybe twenty feet up in the trees. It would be white,
+I went about a mile and set up camp. It was the middle of day, and I went out exploring in all directions. There was like nobody around. So nighttime hits. It was probably about seven thirty, eight o'clock, and I see these flashes of lights start appearing in the forest. You know, it was like maybe 20 feet up in the trees. It would be white,
 
 [02:16:06] Art Bell:  
 Sounding like Rendlesham, actually.
@@ -2764,7 +2764,7 @@ Yeah, this is up kind of where Travis Walton was abducted in that area.
 Oh, totally.
 
 [02:16:13] Caller 34 (Brian):  
-So, and you know, it would be like white lights and then an orange lights, and twenty feet up, and then ground level. It would go on for like twenty minutes in this area, and then it would stop. And you know, about half hour go by, and it would start again. Well, I had my phone with me. I didn't have a gun or anything, no GPS, you know. And when I got back, I heard the story about people disappearing in the national forest. I wish I would have known that when I went, but
+So, and you know, it would be like white lights and then an orange lights, and 20 feet up, and then ground level. It would go on for like 20 minutes in this area, and then it would stop. And you know, about half hour go by, and it would start again. Well, I had my phone with me. I didn't have a gun or anything, no GPS, you know. And when I got back, I heard the story about people disappearing in the national forest. I wish I would have known that when I went, but
 
 [02:16:40] Art Bell:  
 Sure.

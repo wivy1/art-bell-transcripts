@@ -1860,7 +1860,7 @@ And the second thing I'd like to talk to you about is your back problems.
 Ah, well, that's a sore subject.
 
 [02:38:24] Caller 21 (Richard):  
-Yes, sir, it is. I've had chronic back problems for about fifteen years, and I don't refer to it as a bad back. I refer to it as a problem back because if it's if I get to thinking it's a bad back, it'll just get me down and keep me down.
+Yes, sir, it is. I've had chronic back problems for about 15 years, and I don't refer to it as a bad back. I refer to it as a problem back because if it's if I get to thinking it's a bad back, it'll just get me down and keep me down.
 
 [02:38:40] Art Bell:  
 It's a bad back. Mine's a bad back.

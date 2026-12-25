@@ -230,7 +230,7 @@ I'll tell you how I do that. Now I went in and I picked up the tarp, and I saw t
 And what do you recall seeing? You say you saw a body, Colonel.
 
 [00:28:32] Philip J. Corso:  
-I saw an extraterrestrial, skinny arms, skinny legs, under five feet, had a fairly large head-not large, but compared to the body, it was large-and the eyes. They were slanted eyes, no nose, no mouth, no ears, and it was floating in some liquid, and it was a gray color. And that's what I saw. Then I merely dismissed it. I figured I don't know what it is until I can corroborate it with intelligence. Maybe later. And later on, I was able to prove what it was.
+I saw an extraterrestrial, skinny arms, skinny legs, under 5 feet, had a fairly large head-not large, but compared to the body, it was large-and the eyes. They were slanted eyes, no nose, no mouth, no ears, and it was floating in some liquid, and it was a gray color. And that's what I saw. Then I merely dismissed it. I figured I don't know what it is until I can corroborate it with intelligence. Maybe later. And later on, I was able to prove what it was.
 
 [00:29:02] Art Bell:  
 Do you know what that liquid was?
@@ -344,7 +344,7 @@ I can't answer that.
 Okay. Where is that sergeant now? Do you know?
 
 [00:32:37] Philip J. Corso:  
-It's been fifty years, Art. I don't know.
+It's been 50 years, Art. I don't know.
 
 [00:32:38] Art Bell:  
 I wish I did know. Because he was

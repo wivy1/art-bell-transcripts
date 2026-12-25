@@ -2296,7 +2296,7 @@ My name's Todd.
 Todd. All right.
 
 [02:08:07] Caller 53 (Todd):  
-Let's see. About two years ago. Well, it was right during the Nicole Brown Simpson trial thing. Me and a bunch of buddies were camping in one of the most remote places in Oregon, up there, Three Sisters Wilderness, Metolius River area. Okay. Let me see. How do I start? Well, okay. You got to take four wheel drives to get up there. The roads really ready. It's about thirty miles of ready roads. takes about two hours to get up to where we go.
+Let's see. About two years ago. Well, it was right during the Nicole Brown Simpson trial thing. Me and a bunch of buddies were camping in one of the most remote places in Oregon, up there, Three Sisters Wilderness, Metolius River area. Okay. Let me see. How do I start? Well, okay. You got to take four wheel drives to get up there. The roads really ready. It's about 30 miles of ready roads. takes about two hours to get up to where we go.
 
 [02:08:32] Art Bell:  
 Right.
@@ -2728,7 +2728,7 @@ Trash. All right. Let me tell you something. You're all wrong. I'll bet you any 
 Exactly right. That story is true.
 
 [02:24:02] Art Bell:  
-You see, I lived on Okinawa for ten years, Milo. I know exactly what the case was. But I'd have blown it for you, and you-you certainly-you took them down one, two, three, Milo.
+You see, I lived on Okinawa for 10 years, Milo. I know exactly what the case was. But I'd have blown it for you, and you-you certainly-you took them down one, two, three, Milo.
 
 [02:24:13] Caller 64 (Milo):  
 I'm so proud.
@@ -2767,7 +2767,7 @@ Right, and in the northern northern hemisphere, they're both really hurricanes o
 That's right. All right. So anyway, well,
 
 [02:25:51] Caller 70 (Dave):  
-Yeah. So the story was this: is when I was about in 1964, I was 17, and a friend and I were out at sea, and we had learned that there was a Russian spy ship sitting out, and there was a three mile limit in those days.
+Yeah. So the story was this: is when I was about in 1964, I was 17, and a friend and I were out at sea, and we had learned that there was a Russian spy ship sitting out, and there was a 3 mile limit in those days.
 
 [02:26:06] Art Bell:  
 Correct.

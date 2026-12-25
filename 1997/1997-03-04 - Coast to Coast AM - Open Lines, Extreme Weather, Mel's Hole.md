@@ -1908,7 +1908,7 @@ Oh, excuse me, a volunteer.
 Well, not a volunteer either. I just had my radio on. I heard, I answered the call, and I went, and they came. And the first two times I saw fighting, I logically said, " Oh, those are shooting stars. When they were in touch with me telepathically, I was very comfortable.
 
 [01:40:35] Art Bell:  
-Well, there's the reason for our war right there. They're messing with our teenage girls. She's thirty something. She's had it for twenty years. They obviously enticed her away. I won't say abducted because she said she sort of volunteered. So there's a good reason for a war. They're messing with our teenage girls, taking our teen girls. Let's get out the tanks. West of the Rockies, you're on the air. Going once, going twice, gone. East of the Rockies, you're on the air.
+Well, there's the reason for our war right there. They're messing with our teenage girls. She's thirty something. She's had it for 20 years. They obviously enticed her away. I won't say abducted because she said she sort of volunteered. So there's a good reason for a war. They're messing with our teenage girls, taking our teen girls. Let's get out the tanks. West of the Rockies, you're on the air. Going once, going twice, gone. East of the Rockies, you're on the air.
 
 [01:41:12] Caller 30:  
 Our bill?

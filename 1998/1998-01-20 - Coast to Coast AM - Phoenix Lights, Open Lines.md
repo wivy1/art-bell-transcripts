@@ -130,7 +130,7 @@ Well, you know, at the time, Art, I didn't. I didn't think a lot of it, except f
 And again, well, can you make it? Can you make a judgment or even a guess about how far away you think they were from you? Is there a way to do that?
 
 [00:10:15] Caller 1 (David Johnson):  
-All I could say is they were on the other side of South Mountain, and from where I was at, South Mountain was probably eight to ten miles away.
+All I could say is they were on the other side of South Mountain, and from where I was at, South Mountain was probably 8 to 10 miles away.
 
 [00:10:25] Art Bell:  
 Okay, eight to ten miles plus then. Yes, and how large to the eye would these lights be? I mean, if you were to hold your thumb out as far as you could hold it, as large as your thumb, as large as a dime, a quarter-is there any reference you can give us?

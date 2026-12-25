@@ -140,7 +140,7 @@ Give him any airtime.
 Yeah, but it's not the point.
 
 [00:16:03] Caller 3 (Phil):  
-Oh, I know. It's not right, but I think that's the main reason. You know, they're very conservative there. The other thing is, I have it on good authority that Edna is working in a strip bar in Vegas, doing favors in the back. And also, you talk about the environment, weather change here. Just another thing, real quick. Twenty-nine degrees the other morning here in Florida, I work overnight. I'm part of your.
+Oh, I know. It's not right, but I think that's the main reason. You know, they're very conservative there. The other thing is, I have it on good authority that Edna is working in a strip bar in Vegas, doing favors in the back. And also, you talk about the environment, weather change here. Just another thing, real quick. 29 degrees the other morning here in Florida, I work overnight. I'm part of your.
 
 [00:16:33] Art Bell:  
 Yeah, I heard there was a frost, but it didn't really damage any crops. Apparently,
@@ -149,7 +149,7 @@ Yeah, I heard there was a frost, but it didn't really damage any crops. Apparent
 No, it didn't hold for a long time, but it really got down there. World changing. Well, I let you go. Just
 
 [00:16:44] Art Bell:  
-Twenty-nine degrees in Florida. All right, thank you very much for the call, and a, I guess a guess about Edna. Wildcard line one, you're on the air. Hello, wildcard line one, going once, going twice, going three times, gone like the wind. Wildcard line two, you're on the air.
+29 degrees in Florida. All right, thank you very much for the call, and a, I guess a guess about Edna. Wildcard line one, you're on the air. Hello, wildcard line one, going once, going twice, going three times, gone like the wind. Wildcard line two, you're on the air.
 
 [00:17:10] Caller 4 (Tim):  
 Hey, Art, Tim from L.A.
@@ -590,7 +590,7 @@ Well, that was the original theory. Was is to give it to people over the age of 
 Right.
 
 [00:47:39] Gary C. Ridenour:  
-After twenty years of looking at it, last year they said we don't think that's really what's happening. And so, because when you get your flu shot this year, you're not really getting the virus that's going to be coming around that year. Two years ago, I had my flu shot. Spent five days in the hospital with the flu, and because the virus was different than what the vaccine was made for.
+After 20 years of looking at it, last year they said we don't think that's really what's happening. And so, because when you get your flu shot this year, you're not really getting the virus that's going to be coming around that year. Two years ago, I had my flu shot. Spent five days in the hospital with the flu, and because the virus was different than what the vaccine was made for.
 
 [00:48:08] Art Bell:  
 What do you know about this year's?
@@ -854,7 +854,7 @@ One of the fears is is that this may become the predominant flu for the next ten
 I see.
 
 [01:12:31] Gary C. Ridenour:  
-And may keep coming in back and forth. And that in 1918, they did note that they started making people in the United States wear a cloth mask, and to they didn't have funerals. They didn't want people to get together. They stopped meetings and parades and everything. And they found out that the virus came into a town with a horrible death rate, and within a week to ten days, it was gone. And so, like I said in my book, is the best theory is that if you can stay indoors for ten days and stay away from everybody, you got a good chance of surviving it. At least
+And may keep coming in back and forth. And that in 1918, they did note that they started making people in the United States wear a cloth mask, and to they didn't have funerals. They didn't want people to get together. They stopped meetings and parades and everything. And they found out that the virus came into a town with a horrible death rate, and within a week to ten days, it was gone. And so, like I said in my book, is the best theory is that if you can stay indoors for 10 days and stay away from everybody, you got a good chance of surviving it. At least
 
 [01:13:14] Art Bell:  
 At least the first wave, but then another wave.

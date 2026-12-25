@@ -629,7 +629,7 @@ Right.
 Why do you think they're here?
 
 [01:18:03] Michael Hesemann:  
-You know, in after fifty years of UFO research, I mean, not by myself, but by the governments and the UFO community, we did not find any real indication of a hostile intention that they are preparing an invasion or whatever. We do have a lot of indication that they are here on a kind of, let me say, scientific, even experimental mission. I mean, even the abduction phenomenon and the cattle mutilation phenomenon rather indicate a scientific project, like we do experiments with animals.
+You know, in after 50 years of UFO research, I mean, not by myself, but by the governments and the UFO community, we did not find any real indication of a hostile intention that they are preparing an invasion or whatever. We do have a lot of indication that they are here on a kind of, let me say, scientific, even experimental mission. I mean, even the abduction phenomenon and the cattle mutilation phenomenon rather indicate a scientific project, like we do experiments with animals.
 
 [01:18:44] Art Bell:  
 Yes.
@@ -812,7 +812,7 @@ They did
 All the way through each of the events up to the you know deployment of the high gain antenna and the acquisition of the Earth with that when the planet had rotated and the Earth had risen higher was tracked from the ground from JPL as these events took place.
 
 [01:38:34] Art Bell:  
-All right, but it's arguable, Richard. I track NOAA satellites here from my home, and I get down to the 5% horizon look angle, and I get a sporadic signal, but usable at five degrees. Now I understand what you're saying about the little hill on Mars, but we can't know the precise placement. So let's assume it is possible that they got a squeaky little signal with a gigantic high gain antenna. It's possible.
+All right, but it's arguable, Richard. I track NOAA satellites here from my home, and I get down to the 5% horizon look angle, and I get a sporadic signal, but usable at 5 degrees. Now I understand what you're saying about the little hill on Mars, but we can't know the precise placement. So let's assume it is possible that they got a squeaky little signal with a gigantic high gain antenna. It's possible.
 
 [01:38:59] Richard C. Hoagland:  
 What I'm saying is, I will track through each of these details. Okay. Any one detail, it's one of those things where you can say, Ah, okay, you know, we got lucky. But we got lucky so many times today that even the engineers involved in the project ran out of superlatives for how lucky they got.

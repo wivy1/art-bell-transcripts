@@ -755,7 +755,7 @@ Well, $15 an hour because if you're working in McDonald's getting what do they g
 I don't know. I honestly don't know. Not much. I guess.
 
 [01:00:18] Caller 9:  
-Yeah, I mean, think about that though. You work forty hours at say $9 an hour, and then by the time the government's done taking everything out, you get $280. How are you going to support a family or doing anything?
+Yeah, I mean, think about that though. You work 40 hours at say $9 an hour, and then by the time the government's done taking everything out, you get $280. How are you going to support a family or doing anything?
 
 [01:00:29] Art Bell:  
 Oh, that's true.
@@ -911,7 +911,7 @@ Oh, I agree too.
 Good.
 
 [01:10:04] Caller 12 (Mike):  
-I just, I kind of think that the whole system, though, is... In the last twenty years, it's been stacked against people in general. And I hate to say it's been aimed at the middle class to kind of tone us back, so we don't have a voice anymore. I think they've taken too many liberties with.
+I just, I kind of think that the whole system, though, is... In the last 20 years, it's been stacked against people in general. And I hate to say it's been aimed at the middle class to kind of tone us back, so we don't have a voice anymore. I think they've taken too many liberties with.
 
 [01:10:27] Art Bell:  
 Okay, so do you have this famous anger, sir? I mean, would you, or maybe your wife? Your wife angry?

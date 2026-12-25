@@ -107,10 +107,10 @@ Well, you've got miles and miles of.
 Yeah, I think. Well, I'm going. I'm measuring it by feet. You know, I convert feet to yards, so I don't know how many miles that is. I assume that's it's a fair number of miles, though.
 
 [00:07:07] Art Bell:  
-Well, five thousand two hundred eighty feet is a mile, so you got. You really think you've got eighty thousand?
+Well, 5,280 feet is a mile, so you got. You really think you've got eighty thousand?
 
 [00:07:12] Mel Waters:  
-Yes. Yeah, I get line in five thousand yard spools, and so I'm. I've gone through that many.
+Yes. Yeah, I get line in 5,000 yard spools, and so I'm. I've gone through that many.
 
 [00:07:22] Art Bell:  
 Well, you have got a hole then that goes. Well, you know, you can't say to the center of the earth, but you've got a hole that goes miles and miles into the earth. I would think a university would be out there, boom, just like that.
@@ -122,7 +122,7 @@ Well, my wife does work for a local university here, and you know we've been tal
 Have you ever thought of winding it all back up again?
 
 [00:07:56] Mel Waters:  
-Well, when I let out the first fifteen hundred yards of line, I reeled all of that back in, and I wanted to know if I had hit water down there because I thought that's a lot of that's a lot of feet. You bet. It's forty-five hundred feet of line. Did I hit water? So I did. What I did is I sent down a roll of lifesavers.
+Well, when I let out the first 1,500 yards of line, I reeled all of that back in, and I wanted to know if I had hit water down there because I thought that's a lot of that's a lot of feet. You bet. It's forty-five hundred feet of line. Did I hit water? So I did. What I did is I sent down a roll of lifesavers.
 
 [00:08:24] Art Bell:  
 Lifesavers.
@@ -740,10 +740,10 @@ Yeah, just trying to find out where the bottom is.
 Yeah, that's my that was my main question. It's like, how deep is this thing? Where does it go? You know, well, it goes into the earth, but you know, how far does it go before it'll stop? You know.
 
 [00:29:27] Art Bell:  
-All right, thank you, ma'am. I think that a light and a video camera. I mean, Mel, you could have a special as you got down past what did they say was the deepest hole, sixteen hundred feet.
+All right, thank you, ma'am. I think that a light and a video camera. I mean, Mel, you could have a special as you got down past what did they say was the deepest hole, 1,600 feet.
 
 [00:29:44] Mel Waters:  
-Eighteen hundred feet.
+1,800 feet.
 
 [00:29:44] Art Bell:  
 As you got down past 1,600 feet, you'd have a network special on your hands, Mel.
@@ -974,7 +974,7 @@ Well, I switched it because I've Mel.
 Oh well. Anyway, as far as the hole goes, isn't it possible there could be like an aquifer or something, and the there water or something?
 
 [00:35:46] Art Bell:  
-Well, Mel has not found any water. Any water at all. He lowered lifesavers in, and the lifesavers came back, and that was how far, Mel? Forty-five hundred feet. Four thousand five hundred feet, and the lifesavers came back intact, right?
+Well, Mel has not found any water. Any water at all. He lowered lifesavers in, and the lifesavers came back, and that was how far, Mel? 4,500 feet. 4,500 feet, and the lifesavers came back intact, right?
 
 [00:36:00] Mel Waters:  
 Oh yeah, they were absolutely dry. They weren't dissolved. They were just perfect.
@@ -1019,7 +1019,7 @@ Well, that's that assumes it's even that deep. The one thought that you had that
 Well, that's what they. I think that's right, isn't it?
 
 [00:37:46] Caller 11 (Conrad):  
-Oh yes, of course. By the time it's down four thousand feet in the ground, the temperature would probably be well over a hundred degrees Fahrenheit.
+Oh yes, of course. By the time it's down 4,000 feet in the ground, the temperature would probably be well over a hundred degrees Fahrenheit.
 
 [00:37:56] Art Bell:  
 If the a hundred, well, the monofilament and the lead would certainly survive a hundred degrees just fine. You're probably right. That is interesting. Mel, I say that we got to put a person down there, a volunteer.
@@ -1694,7 +1694,7 @@ Oh, did she? All right. Well, close enough then. So you may have driven the Bigf
 Ah, be unfortunate.
 
 [01:24:47] Art Bell:  
-Yeah, unfortunate. Ten or twelve feet tall. Mm-hmm. Ah, hairy.
+Yeah, unfortunate. 10 or 12 feet tall. Mm-hmm. Ah, hairy.
 
 [01:24:54] Caller 13 (Dan Doty):  
 Very.
@@ -2279,7 +2279,7 @@ And with a couple.
 Yep.
 
 [01:57:03] Caller 17:  
-And I do believe him because my father used to travel a lot. He was a truck driver, and he had told me one time that he thought there was an animal on the side of the road, which he thought was a deer that was crouched down. He seen the eyes, you know, like a deer with the headlights was hit the eyes, and then it got up and walked on all on its two feet, and it was around seven foot tall. And matter of fact, from that day on, he was an avid Bigfoot fan. I mean, he you know bought magazines and researched on his own a lot.
+And I do believe him because my father used to travel a lot. He was a truck driver, and he had told me one time that he thought there was an animal on the side of the road, which he thought was a deer that was crouched down. He seen the eyes, you know, like a deer with the headlights was hit the eyes, and then it got up and walked on all on its two feet, and it was around 7 foot tall. And matter of fact, from that day on, he was an avid Bigfoot fan. I mean, he you know bought magazines and researched on his own a lot.
 
 [01:57:47] Art Bell:  
 Sure, it would drive you to that, I'm sure.

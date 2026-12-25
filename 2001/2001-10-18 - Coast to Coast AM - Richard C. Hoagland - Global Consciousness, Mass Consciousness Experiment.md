@@ -1602,7 +1602,7 @@ It's been too long since we talked, and you know he's he Arthur never changes. Y
 Well, the only thing that I could think of right now that would actually upstage the current terror news, so saturating our national media, would be something like this: to suddenly announce, yes, there was or is life on Mars. Yes, there is water. Yes, there is foliage. Whatever it is that might come out of all this. That might just upstage what's going on right now.
 
 [02:34:33] Richard C. Hoagland:  
-And I find it intriguing that the keeper of the secrets for ten years just resigned. And I am hoping, I am desperately hoping, that you know, as some of my compatriots told me even before the election, that if Bush was elected, we would have a new broom and an openness. And you know, I don't know whether we ever discussed this, but back when George Senior was president, and on that July 20th, another ceremonial date, in 1989, stood on the steps of the Smithsonian and announced the Moon Mars Initiative.
+And I find it intriguing that the keeper of the secrets for 10 years just resigned. And I am hoping, I am desperately hoping, that you know, as some of my compatriots told me even before the election, that if Bush was elected, we would have a new broom and an openness. And you know, I don't know whether we ever discussed this, but back when George Senior was president, and on that July 20th, another ceremonial date, in 1989, stood on the steps of the Smithsonian and announced the Moon Mars Initiative.
 
 [02:35:06] Art Bell:  
 Right.
@@ -1626,7 +1626,7 @@ Exactly, but here's an interesting thing. There are fifty zillion aerospace pund
 Because they know you're a radical.
 
 [02:36:29] Richard C. Hoagland:  
-Because they knew I would say things about Cydonia. I would show the pictures of the face and all that. They knew. In other words, they wanted that on the air. So here was the spin before the election. My compatriots, looking at that data, said if George Senior wanted to do that and was cut off at the knees and not allowed to, maybe George Junior is going to try to pick up where Dad left off and will complete the mission. And to do that, you have to give Dan Goldin the heave-ho because under the Clinton folks, he was the keeper of the secrets and sitting on the crown for ten years. He was the one who was in the White in the in NASA, which basically helped cut off.
+Because they knew I would say things about Cydonia. I would show the pictures of the face and all that. They knew. In other words, they wanted that on the air. So here was the spin before the election. My compatriots, looking at that data, said if George Senior wanted to do that and was cut off at the knees and not allowed to, maybe George Junior is going to try to pick up where Dad left off and will complete the mission. And to do that, you have to give Dan Goldin the heave-ho because under the Clinton folks, he was the keeper of the secrets and sitting on the crown for 10 years. He was the one who was in the White in the in NASA, which basically helped cut off.
 
 [02:37:09] Art Bell:  
 All right, Richard, when do you expect? When do you expect to see the three puffs of smoke from Houston? You know, which is the

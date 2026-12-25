@@ -1367,7 +1367,7 @@ You think that that might be close to the real thing?
 I'd say 60-40. I, you know, I'd want more info. I think like any of these films, any of these tapes, I'd like to hear more about who put them together and who's sending them in.
 
 [01:30:22] Art Bell:  
-Okay. A question for you: Do you have any knowledge about sightings of quote big black birds? Now, this is from John in New Jersey. These, where I live, Loren, we have the biggest birds I have ever seen in my entire life. I mean, these are monsters. They're probably twenty, thirty pound birds. They're gigantic. They're so big that half the time they can't get themselves off the ground. You know, it's like
+Okay. A question for you: Do you have any knowledge about sightings of quote big black birds? Now, this is from John in New Jersey. These, where I live, Loren, we have the biggest birds I have ever seen in my entire life. I mean, these are monsters. They're probably 20, 30 pound birds. They're gigantic. They're so big that half the time they can't get themselves off the ground. You know, it's like
 
 [01:30:53] Loren Coleman:  
 Yeah,

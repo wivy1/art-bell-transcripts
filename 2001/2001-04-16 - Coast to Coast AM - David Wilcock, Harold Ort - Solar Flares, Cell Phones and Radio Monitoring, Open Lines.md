@@ -938,7 +938,7 @@ They probably had ones that might have been mislabeled on the box. They certainl
 I've tried to monitor my own spread spectrum 900 phones, and I can't monitor them. And no, only thing I notice is a little more white noise if you get the scanner really close to the transmitter. That's about it.
 
 [01:01:11] Harold Ort:  
-Within about five feet, I heard like you know, again the white noise, the rushing, and not much of that either. But-
+Within about 5 feet, I heard like you know, again the white noise, the rushing, and not much of that either. But-
 
 [01:01:16] Art Bell:  
 Nothing that even approximated human voice. Not even digital. I mean, just not there. Period.

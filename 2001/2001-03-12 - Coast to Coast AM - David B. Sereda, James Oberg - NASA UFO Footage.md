@@ -723,7 +723,7 @@ Okay, hold on, David. Let me tell you a little story, all right, very quickly. O
 Yeah.
 
 [01:09:28] Art Bell:  
-And on a windy day, that wire will generate enough electricity just from the wind going across the copper to draw a blue arc of electricity about two inches long. I know because I've been the recipient of its ugly little charge a number of times it knocked me on my butt.
+And on a windy day, that wire will generate enough electricity just from the wind going across the copper to draw a blue arc of electricity about 2 inches long. I know because I've been the recipient of its ugly little charge a number of times it knocked me on my butt.
 
 [01:09:49] David B. Sereda:  
 Exactly.
@@ -1561,7 +1561,7 @@ I have all the video uncut, and I'm willing to show it. I just don't have a way 
 The video that shows stars, a star field going out of focus and appearing as a set of disks with notches in them. You got that video too?
 
 [02:10:49] David B. Sereda:  
-Yeah, that's your. That's a very radical interpretation of what you're saying, I James. My stepfather is also from Texas and gave me a telescope when I was nine years old. I've been a professional photographer on the side for twenty years. No, I'm going to go back to it. I have been looking through lenses, in telescopes, and video cameras, and other cameras for twenty years. I have never seen the apparitions of these Airy disks with square notches in my life. I've never seen also an Airy disc appear to go behind a distant background object, which is called a field reversal effect. I've never seen it. I don't know how you can say that these discs are passing in front of the tether when they're clearly passing behind it.
+Yeah, that's your. That's a very radical interpretation of what you're saying, I James. My stepfather is also from Texas and gave me a telescope when I was nine years old. I've been a professional photographer on the side for 20 years. No, I'm going to go back to it. I have been looking through lenses, in telescopes, and video cameras, and other cameras for 20 years. I have never seen the apparitions of these Airy disks with square notches in my life. I've never seen also an Airy disc appear to go behind a distant background object, which is called a field reversal effect. I've never seen it. I don't know how you can say that these discs are passing in front of the tether when they're clearly passing behind it.
 
 [02:11:31] James Oberg:  
 Well, because they're because of the visual characteristics of the camera.

@@ -197,7 +197,7 @@ And I started to build it, but I didn't read the manual sufficiently. And in the
 Yeah.
 
 [00:18:33] Art Bell:  
-Because all the leads were you know like two inches long, so they were all sticking out. And when I put it in the case before I gave it a try, it squished them all down. So when I plugged it in, well, you can imagine. Close your eyes and imagine. But there was smoke and fire.
+Because all the leads were you know like 2 inches long, so they were all sticking out. And when I put it in the case before I gave it a try, it squished them all down. So when I plugged it in, well, you can imagine. Close your eyes and imagine. But there was smoke and fire.
 
 [00:18:56] Kevin Mitnick:  
 Oh no!
@@ -242,7 +242,7 @@ So anyway, when I was playing with this McDonald's, you know, people would drive
 Right?
 
 [00:21:10] Kevin Mitnick:  
-And then he didn't see anything, right? So then his next move was to walk up to the drive-up window speaker, and he actually bends down to look inside, like somebody was like hiding inside. And of course, a key down the mic, a what the hell you looking at? And this guy flies back about ten feet. I mean, hands down, I would say that was my favorite kind of radio trick. But I'm glad the FCC never knew about it.
+And then he didn't see anything, right? So then his next move was to walk up to the drive-up window speaker, and he actually bends down to look inside, like somebody was like hiding inside. And of course, a key down the mic, a what the hell you looking at? And this guy flies back about 10 feet. I mean, hands down, I would say that was my favorite kind of radio trick. But I'm glad the FCC never knew about it.
 
 [00:21:35] Art Bell:  
 Moreover, it should be pointed out the statute of limitations has long run out on that.

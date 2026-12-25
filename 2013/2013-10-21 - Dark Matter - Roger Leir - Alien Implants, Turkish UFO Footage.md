@@ -51,7 +51,7 @@ It's a real pleasure being on the show again, and takes me back a few years.
 Well, incredibly happy to have you. It is a whole new ballgame up here, buddy. We have time-you just wouldn't believe how much time we have and how few commercials we have, baby. It's something else. All right, you have done some of the most incredible work in ufology. Period. It's as simple as that. I mean, taking implants out of people, and of course, at the same time, you've been a ufologist. So you're a doctor. You're a ufologist. I don't know. You tell me about yourself.
 
 [00:26:48] Roger Leir:  
-Well, I got real busy. I was interrupted for a bit with a very nasty, nasty virus, which today is called shingles, which led to a seven-hour surgery and about twenty days in the hospital, so that kind of put me out of commission for a while. But I'm back.
+Well, I got real busy. I was interrupted for a bit with a very nasty, nasty virus, which today is called shingles, which led to a seven-hour surgery and about 20 days in the hospital, so that kind of put me out of commission for a while. But I'm back.
 
 [00:27:11] Art Bell:  
 You know, I have heard that shingles are the single most painful thing that can happen to a human being. Is that?
@@ -725,7 +725,7 @@ No, I'm nowhere near the dial pad.
 Really?
 
 [01:43:14] Roger Leir:  
-Absolutely not. I'm at least six feet away from on an extended cord.
+Absolutely not. I'm at least 6 feet away from on an extended cord.
 
 [01:43:20] Art Bell:  
 Damn NSA! What's the matter with those people? All right.

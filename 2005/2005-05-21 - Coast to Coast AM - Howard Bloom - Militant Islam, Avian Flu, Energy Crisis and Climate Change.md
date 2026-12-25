@@ -1086,7 +1086,7 @@ Yeah, because frankly, that's how bacteria do it. Bacteria live in cities that m
 That is pretty amazing.
 
 [01:43:04] Howard Bloom:  
-They float, drift. They're working right now, two miles beneath your feet and mine. They are eating granite, Art. They are turning granite into biomass. They are turning granite into fuel. Three miles below the ocean, and you know that the ocean trenches go down four or five miles.
+They float, drift. They're working right now, 2 miles beneath your feet and mine. They are eating granite, Art. They are turning granite into biomass. They are turning granite into fuel. 3 miles below the ocean, and you know that the ocean trenches go down four or five miles.
 
 [01:43:20] Art Bell:  
 Oh yes.
@@ -1821,7 +1821,7 @@ And their laziness.
 Yeah.
 
 [02:42:27] Howard Bloom:  
-I mean, after all, what is the primary responsibility of both the press and a scientist? It's the truth at any price, including the price of your life. It means going diligently, using all the energy you possibly can use in order to find out truth and bring them to people's attention. And the people that I've worked with in the press over the course of the last thirty years, do not have that kind of diligence at all.
+I mean, after all, what is the primary responsibility of both the press and a scientist? It's the truth at any price, including the price of your life. It means going diligently, using all the energy you possibly can use in order to find out truth and bring them to people's attention. And the people that I've worked with in the press over the course of the last 30 years, do not have that kind of diligence at all.
 
 [02:42:49] Caller 19:  
 You're right. Thank you very much for making that point.

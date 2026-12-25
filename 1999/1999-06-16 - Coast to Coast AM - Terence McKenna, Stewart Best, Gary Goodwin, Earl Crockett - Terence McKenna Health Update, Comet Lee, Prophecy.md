@@ -26,7 +26,7 @@ I thought I had the flu, and after four days of headaches, I went into the bathr
 All right, this is a tumor in your frontal lobe region.
 
 [00:04:13] Terence McKenna:  
-That's right. As far as I can tell, about three inches behind the eyes. And once in Honolulu, they did what they call a stereotactic assay, where they basically bolt a metal frame to your head and drill in to get a piece of this thing.
+That's right. As far as I can tell, about 3 inches behind the eyes. And once in Honolulu, they did what they call a stereotactic assay, where they basically bolt a metal frame to your head and drill in to get a piece of this thing.
 
 [00:04:32] Art Bell:  
 Oh my God!

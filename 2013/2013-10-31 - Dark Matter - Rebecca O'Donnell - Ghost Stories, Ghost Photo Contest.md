@@ -901,7 +901,7 @@ Yeah, I think he could maybe hear my thoughts or feel my emotions or somehow was
 Sure.
 
 [01:10:59] Caller 10 (Sam):  
-But it creeped me out. I mean, I was just scared half to death because, you know, this guy is here following me home, and I don't know how to help him. And eventually, I said that out loud. I'm like, I don't know how to help you. I'm sorry, and this went on for about thirty minutes. And I remember thinking, boy, I wish my mom was here or somebody else was here on the farm. And I thought about them all being in Dallas.
+But it creeped me out. I mean, I was just scared half to death because, you know, this guy is here following me home, and I don't know how to help him. And eventually, I said that out loud. I'm like, I don't know how to help you. I'm sorry, and this went on for about 30 minutes. And I remember thinking, boy, I wish my mom was here or somebody else was here on the farm. And I thought about them all being in Dallas.
 
 [01:11:27] Art Bell:  
 Right.

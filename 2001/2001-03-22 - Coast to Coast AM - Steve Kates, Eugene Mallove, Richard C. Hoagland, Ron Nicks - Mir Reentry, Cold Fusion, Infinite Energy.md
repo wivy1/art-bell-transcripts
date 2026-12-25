@@ -1145,7 +1145,7 @@ And realize. Well, they're just beginning to get there. They're not desperate ye
 Oh, you need to travel west, young man. There's some pretty ticked off people in California, and there's businesses that are getting ready to leave.
 
 [02:02:23] Richard C. Hoagland:  
-I mean, there have been for ten years because I used to drive through there, spinning windmills in Altamont Pass, huge windmill farms generating wind power from the Pacific, you know, trade.
+I mean, there have been for 10 years because I used to drive through there, spinning windmills in Altamont Pass, huge windmill farms generating wind power from the Pacific, you know, trade.
 
 [02:02:35] Art Bell:  
 Oh yeah, sure, I've seen them.

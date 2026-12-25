@@ -718,7 +718,7 @@ For you know, people who are anti-abortion, people who are strongly Judeo-Christ
 Would it be wrong? Well, it might be wrong, but one way to say it is: as soon as the unique genetic combination has been made, that would be unique. Certainly, maybe not life, but there are those who would say that unique combination of genetics is a new life.
 
 [01:07:36] Ronald Klatz:  
-There are those who believe that as well. There are other religions that believe that life doesn't begin until sometime later in the process of the gestational period. Many Muslims believe that life doesn't begin until about forty days of gestation. There are other people who don't believe that believe that life doesn't begin until birth, until you deliver a viable human being outside the body. Are other people who believe that life doesn't begin until about this, the end of the second trimester, beginning of the third trimester, when the fetus could be viable on its own if it was to be birthed. So there's a large spectrum of belief systems as to when human life actually does begin.
+There are those who believe that as well. There are other religions that believe that life doesn't begin until sometime later in the process of the gestational period. Many Muslims believe that life doesn't begin until about 40 days of gestation. There are other people who don't believe that believe that life doesn't begin until birth, until you deliver a viable human being outside the body. Are other people who believe that life doesn't begin until about this, the end of the second trimester, beginning of the third trimester, when the fetus could be viable on its own if it was to be birthed. So there's a large spectrum of belief systems as to when human life actually does begin.
 
 [01:08:36] Art Bell:  
 And what's your religion?
@@ -982,10 +982,10 @@ No, after the five day period.
 How much after?
 
 [01:21:36] Ronald Klatz:  
-About fourteen days.
+About 14 days.
 
 [01:21:38] Art Bell:  
-Fourteen days. Is there any way that you can remove stem cells from a developing fetus, without destroying it?
+14 days. Is there any way that you can remove stem cells from a developing fetus, without destroying it?
 
 [01:21:47] Ronald Klatz:  
 Yes, you can take amniotic fluid.

@@ -113,7 +113,7 @@ And so this yields an optical illusion that my God, that thing was 22 a half fee
 That's what it looked like.
 
 [00:12:01] Don Zaidle:  
-Six feet tall, stood over my car, slobbered on the windshield. You know, they look enormous, especially seen in the wild like that. Once you get up close to one, they kind of tend to suffer what hunters call ground shrinkage.
+6 feet tall, stood over my car, slobbered on the windshield. You know, they look enormous, especially seen in the wild like that. Once you get up close to one, they kind of tend to suffer what hunters call ground shrinkage.
 
 [00:12:18] Art Bell:  
 I wouldn't get close to one.
@@ -1185,7 +1185,7 @@ Yeah, you are the pack leader. And so, guess who he's going to challenge?
 Yeah.
 
 [01:17:51] Art Bell:  
-Interesting. Interesting. I once had. I tend to have big cats. I tend to have cats that go over twenty pounds, I once had a cat whose name was Yaesu, and this is a true story, Don. Yaesu and I got into a fight. You know we would roughhouse a lot.
+Interesting. Interesting. I once had. I tend to have big cats. I tend to have cats that go over 20 pounds, I once had a cat whose name was Yaesu, and this is a true story, Don. Yaesu and I got into a fight. You know we would roughhouse a lot.
 
 [01:18:09] Don Zaidle:  
 I can believe that.
@@ -1559,7 +1559,7 @@ Yes, sir. And believe me, when I first saw it, I ran into my dad's room and I sa
 Wow!
 
 [01:51:41] Caller 7:  
-And the thing that my dad noticed, He says they are attempting a siege. He says they got two iron gates, and the front iron gate, which was the main one, was only eight feet tall. And we noticed four dogs that were. They looked like they were about the size of Great Danes, and but most of them were like short-haired dogs. And these four dogs that were at the main gate would attempt to jump and leap up and get on, get their hooves hooked on to the gate, and you could hear the scratching of their back paws that they were trying to get up there. It was like
+And the thing that my dad noticed, He says they are attempting a siege. He says they got two iron gates, and the front iron gate, which was the main one, was only 8 feet tall. And we noticed four dogs that were. They looked like they were about the size of Great Danes, and but most of them were like short-haired dogs. And these four dogs that were at the main gate would attempt to jump and leap up and get on, get their hooves hooked on to the gate, and you could hear the scratching of their back paws that they were trying to get up there. It was like
 
 [01:52:14] Art Bell:  
 That is freaky.

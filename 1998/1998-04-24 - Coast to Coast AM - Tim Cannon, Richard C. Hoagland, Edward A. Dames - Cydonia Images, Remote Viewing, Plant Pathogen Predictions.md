@@ -1091,7 +1091,7 @@ Art, I can't do that. I'm in my VP's office, and she's got this place wired in a
 I understand. All right. Well, we're we'll get some reaction tonight. Boy, what remarkable photographs! I mean, you would look at these, Ed, and you'd go, "Well, you'd say something we couldn't repeat on the air."
 
 [02:03:55] Edward A. Dames:  
-Oh, don't forget, Art. I've been looking at that structure for fifteen years.
+Oh, don't forget, Art. I've been looking at that structure for 15 years.
 
 [02:03:59] Art Bell:  
 But, Ed,

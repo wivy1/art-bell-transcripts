@@ -835,7 +835,7 @@ So we have a real overlap. In other words, these are not like looking at a terre
 The most startling photograph up here, folks, is number one, and it's got a picture of Cairo, downtown Cairo, from the air, and it's got a picture of Mars from the air, actually from the vacuum above Mars.
 
 [00:56:11] Richard C. Hoagland:  
-Yeah, it's about two hundred miles up in the air.
+Yeah, it's about 200 miles up in the air.
 
 [00:56:13] Art Bell:  
 About 200 miles up, which is out of the air on Mars, right?

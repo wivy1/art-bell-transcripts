@@ -5,7 +5,7 @@
 **Topics:** Seattle Earthquake, Ghost to Ghost  
 
 [00:00:00] Art Bell:  
-This is Coast to Coast AM, and I'm Art Bell. Back from the flu, sort of. And I say sort of because I've still got a temperature running around a hundred. But we've got a lot to do, so let's get down to it. A powerful earthquake, as you know by now, rocked the Northwest today, shattering windows, showering bricks into sidewalks, sending terrified crowds running into the streets of Seattle and Portland, Oregon. Despite the 6.8 magnitude, damage and injuries were relatively minor, which experts attribute to the quake's depth. About 75 people treated in hospitals in Seattle and Olympia. There was one fatality, they're attributing to a heart attack. Still, the quake temporarily shut down the Seattle airport, knocked out power for hundreds of thousands of people. Cracked the dome atop the state Capitol in Olympia and briefly trapped about 30 people atop the swaying Space Needle, 605 feet above the city. That must have been quite a ride for those folks. Let's get straight to it. We've got a number of people lined up to talk to you. First is Jim Berkland. You know Jim very well, indeed. He was the county geologist for Santa Clara County for twenty years, as far as I know. Back then, the only official county geologist. And I want to get a word or two from Jim about what happened today. Jim Berkland. Hey, how are you doing?
+This is Coast to Coast AM, and I'm Art Bell. Back from the flu, sort of. And I say sort of because I've still got a temperature running around a hundred. But we've got a lot to do, so let's get down to it. A powerful earthquake, as you know by now, rocked the Northwest today, shattering windows, showering bricks into sidewalks, sending terrified crowds running into the streets of Seattle and Portland, Oregon. Despite the 6.8 magnitude, damage and injuries were relatively minor, which experts attribute to the quake's depth. About 75 people treated in hospitals in Seattle and Olympia. There was one fatality, they're attributing to a heart attack. Still, the quake temporarily shut down the Seattle airport, knocked out power for hundreds of thousands of people. Cracked the dome atop the state Capitol in Olympia and briefly trapped about 30 people atop the swaying Space Needle, 605 feet above the city. That must have been quite a ride for those folks. Let's get straight to it. We've got a number of people lined up to talk to you. First is Jim Berkland. You know Jim very well, indeed. He was the county geologist for Santa Clara County for 20 years, as far as I know. Back then, the only official county geologist. And I want to get a word or two from Jim about what happened today. Jim Berkland. Hey, how are you doing?
 
 [00:01:24] Jim Berkland:  
 Howdy, Art. Well, this is pretty big news, and those that watch the website know that it was predicted by my site master, Will Fletcher.
@@ -332,7 +332,7 @@ All right, Jim. Thank you so much for coming.
 My pleasure, Art.
 
 [00:20:06] Art Bell:  
-Sure, great to have you back. Thank you very much. Good night, Jim. That's Jim Berkland, who was the county geologist, the official one for Santa Clara County for twenty years, and I don't know what to tell you up there in Seattle. Hang on, folks. I'm Art Bell, and from the high desert, this is Coast to Coast AM.
+Sure, great to have you back. Thank you very much. Good night, Jim. That's Jim Berkland, who was the county geologist, the official one for Santa Clara County for 20 years, and I don't know what to tell you up there in Seattle. Hang on, folks. I'm Art Bell, and from the high desert, this is Coast to Coast AM.
 
 [00:21:38] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
@@ -2172,7 +2172,7 @@ We left the dogs. The dogs having no part of this. They were gone.
 Uh-huh.
 
 [02:25:43] Caller 16:  
-And I know this may sound amusing on one hand, but believe me, it was very terrifying. We got into the truck, got completely out of the hunting. It was about five miles back to the main highway, and we had to stop several times. It's only a 30-mile trip from our club back into the city of Columbia. We had to stop several times, fear of wrecking, and we were both very sick, very ill.
+And I know this may sound amusing on one hand, but believe me, it was very terrifying. We got into the truck, got completely out of the hunting. It was about 5 miles back to the main highway, and we had to stop several times. It's only a 30-mile trip from our club back into the city of Columbia. We had to stop several times, fear of wrecking, and we were both very sick, very ill.
 
 [02:26:10] Art Bell:  
 So this was no dream.

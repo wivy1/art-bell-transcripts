@@ -1403,7 +1403,7 @@ Going back in, we're going to go back in. We're going to do the hired gun work, 
 So back to the really private stuff, huh?
 
 [02:50:52] Edward A. Dames:  
-Yeah, it's been eighteen years, and I'm going back to the private sector.
+Yeah, it's been 18 years, and I'm going back to the private sector.
 
 [02:50:57] Art Bell:  
 All right, I'd like to get the phone open for the next hour a little bit, Ed, and I want to talk to you about the collective consciousness a little bit too. So stay right there. I'm Art Bell. This, of course, is Coast to Coast AM roaring through the nighttime.

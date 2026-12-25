@@ -56,7 +56,7 @@ That's right. The five squares are exactly
 Perfect
 
 [00:03:28] Linda Moulton Howe (recording):  
-Squares, and they exactly weigh 160 milligrams each, and they are machined. The edges of each one of those little squares, when you look at, and this comes to your question, he used a scanning electron microscope, which is used with a scanning electron microscope, is used with the energy dispersive spectroscopy. Now, what this all means, these big words, is that they have the ability now with scanning electron microscope to take something. Let's say this is six millimeters wide, which is just a little bit over a quarter of an inch,
+Squares, and they exactly weigh 160 milligrams each, and they are machined. The edges of each one of those little squares, when you look at, and this comes to your question, he used a scanning electron microscope, which is used with a scanning electron microscope, is used with the energy dispersive spectroscopy. Now, what this all means, these big words, is that they have the ability now with scanning electron microscope to take something. Let's say this is 6 millimeters wide, which is just a little bit over a quarter of an inch,
 
 [00:04:11] Art Bell (recording):  
 And

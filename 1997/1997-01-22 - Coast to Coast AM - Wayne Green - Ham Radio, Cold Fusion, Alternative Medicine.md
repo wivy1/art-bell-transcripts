@@ -675,7 +675,7 @@ Okay.
 Will it actually? Is it claimed?
 
 [00:44:15] Wayne Green:  
-What it says. Here's what I say. This is written by Dr. William Lane. I said Lane makes a very convincing case for shark cartilage being able to cure just about any cancer, as well as arthritis, psoriasis, and macular degeneration. As with any other non-pharmaceutical remedies, the medical industry has been fighting this as quackery. Lane points out how reactionary the industry is, despite endless claims for the Heimlich maneuver for choking victims. The American Red Cross refused to accept it for ten years, continuing to endorse back slapping, which causes the stuck object to be even tighter stuck in the throat. The money in the trillion-dollar medical industry, the most profitable industry in the U.S. is in drugs, which can be patented. So, if an illness isn't to be cured with a drug, there is no organization to research to proposed cure. Well, you ask, how about the National Cancer Institute? Surely they'll check out any proposed cancer cure, right? Wrong. Oh, it turns out that the NCI quote does not deal in cures for cancer, but only in the mechanisms of cancer. Unquote. That's from NCI. Maybe that helps explain why so many reported cancer cures have been completely ignored by the NCI. And since about 50% of us are going to have a personal brush with cancer at some time in our lives, maybe we need to better educate ourselves and depend less religiously on our doctors.
+What it says. Here's what I say. This is written by Dr. William Lane. I said Lane makes a very convincing case for shark cartilage being able to cure just about any cancer, as well as arthritis, psoriasis, and macular degeneration. As with any other non-pharmaceutical remedies, the medical industry has been fighting this as quackery. Lane points out how reactionary the industry is, despite endless claims for the Heimlich maneuver for choking victims. The American Red Cross refused to accept it for 10 years, continuing to endorse back slapping, which causes the stuck object to be even tighter stuck in the throat. The money in the trillion-dollar medical industry, the most profitable industry in the U.S. is in drugs, which can be patented. So, if an illness isn't to be cured with a drug, there is no organization to research to proposed cure. Well, you ask, how about the National Cancer Institute? Surely they'll check out any proposed cancer cure, right? Wrong. Oh, it turns out that the NCI quote does not deal in cures for cancer, but only in the mechanisms of cancer. Unquote. That's from NCI. Maybe that helps explain why so many reported cancer cures have been completely ignored by the NCI. And since about 50% of us are going to have a personal brush with cancer at some time in our lives, maybe we need to better educate ourselves and depend less religiously on our doctors.
 
 [00:45:45] Art Bell:  
 Is this something that you would do only after you have become aware that you have some sort of cancer, or as a a preventative measure?
@@ -3608,7 +3608,7 @@ Turn your radio off, please.
 Yeah, about the person that weighed the body, and then they weighed it later.
 
 [03:16:01] Art Bell:  
-No, it was a scientific experiment in which the body was weighed at the moment of death and lost three ounces.
+No, it was a scientific experiment in which the body was weighed at the moment of death and lost 3 ounces.
 
 [03:16:08] Wayne Green:  
 Yeah, it was either a doctor or a father MacDougall, wasn't it? About 12 or 13? About the turn of the century.

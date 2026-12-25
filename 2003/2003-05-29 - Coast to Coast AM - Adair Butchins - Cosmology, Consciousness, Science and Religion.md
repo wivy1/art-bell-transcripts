@@ -295,7 +295,7 @@ I am tickled pink to talk to you. I'd like to talk to you about the Pan Am flyin
 You want to save them for what? Historical reasons.
 
 [00:40:12] Caller 4 (Ron):  
-Yes, sir. But they can be rebuilt again. The engines and the sites need to have historical designations, and we need to save a little bit of history. San Diego's harbor is just incredible. We have the largest aviation history anywhere in the country, yet it's been forgotten. Twenty years before the Wright brothers, John J. Montgomery was flying gliders. From twenty years before the Wright brothers, up to three thousand feet. But the San Diego's harbor is incredible. I know you've been here, and the seaplane ramp and the Coast Guard station go back.
+Yes, sir. But they can be rebuilt again. The engines and the sites need to have historical designations, and we need to save a little bit of history. San Diego's harbor is just incredible. We have the largest aviation history anywhere in the country, yet it's been forgotten. Twenty years before the Wright brothers, John J. Montgomery was flying gliders. From twenty years before the Wright brothers, up to 3,000 feet. But the San Diego's harbor is incredible. I know you've been here, and the seaplane ramp and the Coast Guard station go back.
 
 [00:40:47] Art Bell:  
 No, it's beautiful. It's a beautiful place.

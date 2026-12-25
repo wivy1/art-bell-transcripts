@@ -98,7 +98,7 @@ Well, close to it. I'm in the suburbs.
 Okay.
 
 [00:27:38] Caller 2:  
-They have the PD, the LAPD, has a microphone system spread out all over this vast, wide area, tied into a computer system, so that when a gangbanger caps off a shot, the computers triangulate from all these microphones exactly where the shot came from, within like five feet of the spot.
+They have the PD, the LAPD, has a microphone system spread out all over this vast, wide area, tied into a computer system, so that when a gangbanger caps off a shot, the computers triangulate from all these microphones exactly where the shot came from, within like 5 feet of the spot.
 
 [00:27:58] Art Bell:  
 God, that's really interesting.
@@ -1094,7 +1094,7 @@ Or Whitley Strieber, right?
 Really?
 
 [01:32:21] Roger Leir:  
-This case, and Whitley's quite familiar with the case, is just replete with physical evidence, and amongst the things happens to be a claw that is about three quarters of an inch long. It's about, I would say, four millimeters in width, has a canal that runs from one end to the other, and it comes complete with three elongated black hairs that come out of the back of it.
+This case, and Whitley's quite familiar with the case, is just replete with physical evidence, and amongst the things happens to be a claw that is about three quarters of an inch long. It's about, I would say, 4 millimeters in width, has a canal that runs from one end to the other, and it comes complete with three elongated black hairs that come out of the back of it.
 
 [01:32:51] Art Bell:  
 You're telling me you have this?
@@ -1652,7 +1652,7 @@ The being was, I think, what they were, what the colonel called him was a gray. 
 About how tall?
 
 [02:33:02] Kewper (recording):  
-Probably about five feet, something like that.
+Probably about 5 feet, something like that.
 
 [02:33:05] Linda Moulton Howe (recording):  
 Could you see its feet? And was it wearing any clothes?

@@ -74,7 +74,7 @@ That's correct. But it’s not for want of trying, I've tried all means and he's
 All right. Now,
 
 [00:04:49] Richard C. Hoagland:  
-Mr. Dore, that is flatly and uncontestably not true. I had a friend of mine for thirty years in London attempt to get hold of you personally. Her name is Andromeda Williams. She sent you email. You emailed her back. I have your response, which I would like to read because it is very curious. It is very inconsistent in terms of your actions subsequent to what you told my friend, and I just think you ought to hear, you know, from the get go that things are not as they are being portrayed. You said to her, "Dear Andromeda, thank you for your offer. I will not be taking this up as I am growing tired of the whole affair." This is on the seventeenth of November of this year. "I have no wish to perpetrate this hoax, perpetuate rather. My only wish was to find out who used my name and who used my CV to start this whole thing, since it caused me a great deal of harassment, which I do not find amusing."
+Mr. Dore, that is flatly and uncontestably not true. I had a friend of mine for 30 years in London attempt to get hold of you personally. Her name is Andromeda Williams. She sent you email. You emailed her back. I have your response, which I would like to read because it is very curious. It is very inconsistent in terms of your actions subsequent to what you told my friend, and I just think you ought to hear, you know, from the get go that things are not as they are being portrayed. You said to her, "Dear Andromeda, thank you for your offer. I will not be taking this up as I am growing tired of the whole affair." This is on the seventeenth of November of this year. "I have no wish to perpetrate this hoax, perpetuate rather. My only wish was to find out who used my name and who used my CV to start this whole thing, since it caused me a great deal of harassment, which I do not find amusing."
 
 [00:05:44] Art Bell:  
 Did you write that, Paul?
@@ -377,7 +377,7 @@ Let me finish. You have been pointing fingers from the other side of Atlantic to
 Yes, but go ahead, Richard.
 
 [00:22:38] Richard C. Hoagland:  
-The point of having a face-to-face meeting with someone that I have known for thirty years was I wanted to cut the virtual part out of this reality. I wanted a real face-to-face meeting with a real guy who could look in a friend's eyes and tell her what he felt was really going on.
+The point of having a face-to-face meeting with someone that I have known for 30 years was I wanted to cut the virtual part out of this reality. I wanted a real face-to-face meeting with a real guy who could look in a friend's eyes and tell her what he felt was really going on.
 
 [00:22:55] Art Bell:  
 All right, Richard. Paul, Paul and Richard. Paul and Richard. Hold on a second, Richard. Do you have email proving that Andromeda contacted Paul in behalf of you? And now I hear my name as well. I hadn't heard that before. But is that what happened?

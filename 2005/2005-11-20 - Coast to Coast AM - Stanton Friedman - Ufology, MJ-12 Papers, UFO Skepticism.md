@@ -77,7 +77,7 @@ Oh yeah, yeah. In the video, you could see kind of like a darker band in the fro
 All right. So, what do you think you saw? Do you think you saw an extraterrestrial craft? Do you think you saw a U.S. government operation? What do you think you saw?
 
 [00:26:57] Caller 1 (Chris):  
-Well, it hovered there for about fifteen minutes, and then it shot off towards our airport.
+Well, it hovered there for about 15 minutes, and then it shot off towards our airport.
 
 [00:27:03] Art Bell:  
 Mm hmm.
@@ -986,7 +986,7 @@ Yes. As a matter of fact, I do a monthly column for the MUFON Journal.
 How did you handle it?
 
 [01:35:34] Stanton Friedman:  
-And what I said, I gave him compliments for being probably the most effective propagandist of the past fifty years, anyway, by single-handedly convincing the scientific and journalistic communities that there was nothing to UFOs, leave it to Phil. There's nothing there. All sightings have prosaic explanations. There's no cover-up, etc. And that is quite a feat, as a matter of fact.
+And what I said, I gave him compliments for being probably the most effective propagandist of the past 50 years, anyway, by single-handedly convincing the scientific and journalistic communities that there was nothing to UFOs, leave it to Phil. There's nothing there. All sightings have prosaic explanations. There's no cover-up, etc. And that is quite a feat, as a matter of fact.
 
 [01:36:01] Art Bell:  
 And is there going to be another Phil Klass?

@@ -342,7 +342,7 @@ Are you asking me, or
 I'm asking anybody who wants to answer.
 
 [00:39:39] Stephen Bassett:  
-Well, I'll say this: that they they can do anything they want. The point is they will do it in front of the American people. the House and the Senate, the presidency have had a free ride on this for forty years. They've never even had to go on record. The public has not even been in position to really ask them questions. They've had to say nothing on the subject. Let's hear what they have to say. And if it's to make a joke out of it, then that's what they do. But I think you know, and I know, there's a lot of people in this country that will not be happy about candidates for office trying to blow this off because we're far beyond that point. And I invite Dr. Harder to comment what she thinks would happen.
+Well, I'll say this: that they they can do anything they want. The point is they will do it in front of the American people. the House and the Senate, the presidency have had a free ride on this for 40 years. They've never even had to go on record. The public has not even been in position to really ask them questions. They've had to say nothing on the subject. Let's hear what they have to say. And if it's to make a joke out of it, then that's what they do. But I think you know, and I know, there's a lot of people in this country that will not be happy about candidates for office trying to blow this off because we're far beyond that point. And I invite Dr. Harder to comment what she thinks would happen.
 
 [00:40:15] Heather Anne Harder:  
 Well, first of all, I don't think they'd have the nerve to do this because they've done polls already that show more people in this country believe in the existence of UFOs than believe that they'll ever see a Social Security check. I think the media does the blowing off for them and tries to discount and make the issue go away. The candidates are very mute on the topic because they don't want to alienate any voters. But the Democratic Party is the party of the people. What's happened over time is the party is only representing such a very very small percentage of the people. Most of the people out there don't use their political voice at any level. We need to get those people back engaged in the political system, and then what happens is the elected officials then have to address all people. It is our we have removed ourselves from the political system and thus given our power by proxy to a very very small percentage of the people to represent us.
@@ -783,7 +783,7 @@ Well, they they talk about political questions the same as as suing the governme
 Well then, Peter, do you think your approach is going to continue to meet with brick walls? And the better idea right now is to try to inject this whole issue into the political campaign ongoing.
 
 [01:26:50] Peter Gersten:  
-Well, my my position on disclosure has been consistent. It's a practical impossibility. It's never going to happen. If you if you step back and think about it for any length of time, you realize that it's not going to happen. No one in authority is going to going to admit that the American people have been lied to for fifty years, because if they did, it would create a media frenzy. It would make the OJ trial and the impeachment hearings look like a minor diversion.
+Well, my my position on disclosure has been consistent. It's a practical impossibility. It's never going to happen. If you if you step back and think about it for any length of time, you realize that it's not going to happen. No one in authority is going to going to admit that the American people have been lied to for 50 years, because if they did, it would create a media frenzy. It would make the OJ trial and the impeachment hearings look like a minor diversion.
 
 [01:27:14] Art Bell:  
 Okay, then here is my question. Remember earlier, Stephen, you said that Monica Lewinsky came and everything else stopped. Maybe I could phrase that in a better way.
@@ -1263,7 +1263,7 @@ You're in the desert, okay?
 Yes.
 
 [02:03:25] Richard C. Hoagland:  
-But I mean, it's not state of the art. It's been state of the art for fifty years.
+But I mean, it's not state of the art. It's been state of the art for 50 years.
 
 [02:03:28] Art Bell:  
 We have out here UHF translators that give us the Los Angeles station. So there you are.

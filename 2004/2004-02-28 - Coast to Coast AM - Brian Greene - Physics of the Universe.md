@@ -971,7 +971,7 @@ Yes.
 And therefore, you can do whatever: word processing, play video games, whatever. A quantum computer would be a computer which inherently does many, many operations simultaneously. Because in quantum mechanics, if you remember when we were discussing this 20 minutes ago, there are many possible outcomes in a given experiment. As I was saying, right? You can say 20% chance of this, 30% chance of that, and so forth. A quantum computer makes use of that range of potential outcomes to do many calculations in each of those potential outcomes simultaneously, and then you, the user, are able to pick out from this wealth of simultaneous calculations the one that's of interest to you. But in this way, the computer can perform many, many more calculations per second than one of the conventional computers on your desk, and that way, problems that would be completely insurmountable for a standard computer might be cracked by one of these quantum computers.
 
 [01:18:13] Art Bell:  
-Well, then, is sentience, for example, merely a matter of processing speed and storage? And when it finally gets fast enough and big enough, we will have what we were talking about-something rivaling the human brain or greater. I mean, is it just that simple? As we make advances every eighteen months, whatever it is, doubling.
+Well, then, is sentience, for example, merely a matter of processing speed and storage? And when it finally gets fast enough and big enough, we will have what we were talking about-something rivaling the human brain or greater. I mean, is it just that simple? As we make advances every 18 months, whatever it is, doubling.
 
 [01:18:33] Brian Greene:  
 Sure.

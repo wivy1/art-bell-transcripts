@@ -189,7 +189,7 @@ Well, I'm 6 feet.
 Okay, right, huh? And which isn't really when you consider our average human span from some of our basketball players and their feet, you can see well. There's no big stretch of the imagination to get a Bigfoot out of it.
 
 [00:20:28] Art Bell:  
-It's seven foot. Interesting. I, you describe them then really as humans. In other words, I almost imagine that a bigfoot could either be part of society or just be a human being, not caring one bit for society and living in the wild as other animals live in the wild. Could that?
+It's 7 foot. Interesting. I, you describe them then really as humans. In other words, I almost imagine that a bigfoot could either be part of society or just be a human being, not caring one bit for society and living in the wild as other animals live in the wild. Could that?
 
 [00:20:52] Ray Crowe:  
 Yes and no, but we're talking about two different species.

@@ -416,7 +416,7 @@ We're trying to fix the part we can with record supply coming online and record 
 Mother Nature kicking up trouble again Tuesday. 80 mile per hour winds raking parts of Utah. Dave Eccleson of Utah Power, which had more than 60,000 customers without juice.
 
 [00:56:26] Dave Eccleson:  
-25 poles were blown over. The the poles were broken off about two feet above the ground, which indicates a very violent wind.
+25 poles were blown over. The the poles were broken off about 2 feet above the ground, which indicates a very violent wind.
 
 [00:56:35] Jim Chenevey:  
 This is CBS News.
@@ -2734,7 +2734,7 @@ Irritating. You think they go more than? I mean, if somebody tries to call your 
 Here's the way I let me tell you how I look at it. All right, believe it or not, even though this is not going to satisfy you, it's the truth. If you're out there dialing and dialing and dialing and trying to get through, your odds of making it through are just as good the way I do it as if I were to, for example, have some call screener who took all the calls and put them on hold, and I just took one after another, and somebody was on hold for thirty or forty five minutes. Right. Your odds are exactly as good.
 
 [04:41:04] Caller 23 (Dave):  
-Sure, sure, because I spent thirty five minutes at least trying to call you.
+Sure, sure, because I spent 35 minutes at least trying to call you.
 
 [04:41:07] Art Bell:  
 Yeah, there you go. You bet. Hey, listen. This way. You see, the bottom line is, if you're on one of the non-toll lines, you're not getting charged for ringing, right? At least not yet. That'll probably be next. You watch. The phone companies will start charging people for ringing. I'll have to get a better job, I guess. For sure, we all will have.
@@ -2866,7 +2866,7 @@ A couple of years ago, I read a book called Jesus the Man. Has anyone ever menti
 No.
 
 [04:46:03] Caller 24 (Ray):  
-Well, she is a theologian, a professor of theology at the University of Sydney, or she was for twenty-one years.
+Well, she is a theologian, a professor of theology at the University of Sydney, or she was for 21 years.
 
 [04:46:09] Art Bell:  
 Right.

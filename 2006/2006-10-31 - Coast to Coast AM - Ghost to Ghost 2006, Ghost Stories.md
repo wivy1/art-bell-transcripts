@@ -499,7 +499,7 @@ I smelled the banana, and I'm laying in bed, and I've got the cover.
 Why aren't you on the phone calling 911?
 
 [01:07:14] Caller 9 (Beatrice):  
-He was in the kitchen, and the kitchen was only like five feet away.
+He was in the kitchen, and the kitchen was only like 5 feet away.
 
 [01:07:18] Art Bell:  
 That's where the phone was. Okay, I got it. Yeah, yeah.
@@ -1060,7 +1060,7 @@ On Ghost to Ghost, I had an encounter with a couple of strangers back when I was
 And that's what you were, frozen?
 
 [02:17:25] Caller 26 (Mike):  
-For about ten seconds. I was just frozen.
+For about 10 seconds. I was just frozen.
 
 [02:17:28] Art Bell:  
 No, I think that's also a natural reaction. For example, if you're near a wild animal, a lot of times frozen is the best thing you can be. Running is the worst thing you can do. So frozen is perhaps okay and is perhaps a natural reaction. It shows an unthreatening stance.

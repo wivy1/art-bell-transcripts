@@ -1847,7 +1847,7 @@ Yeah. Hi, Art. This Jerry in Anchorage listening to the mighty KENI.
 Anchorage, Alaska. Yes, sir.
 
 [02:59:08] Caller 13 (Jerry):  
-I've got two questions. The second question, which is in two parts. Question one: do you remember that chamber that that passageway they found inside the pyramid that's about eight inches square?
+I've got two questions. The second question, which is in two parts. Question one: do you remember that chamber that that passageway they found inside the pyramid that's about 8 inches square?
 
 [02:59:23] Art Bell:  
 Yes. Yes. Yes. Boris can tell you about that. What about it?

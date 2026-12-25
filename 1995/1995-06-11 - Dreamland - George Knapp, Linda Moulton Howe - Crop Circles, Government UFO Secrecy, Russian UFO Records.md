@@ -251,7 +251,7 @@ That's true.
 And so you might want to start a little before that and kind of carry us through who you are and where you've been, because you know I've got a lot of new affiliates and they don't know you.
 
 [00:16:04] George Knapp:  
-Well, I was with KLAS-TV here in Las Vegas for ten years, general reporter, general assignment reporter, then investigative reporter, then anchorman. I left for three years to pursue the UFO stuff full time, producing documentaries, and recently returned to KLAS in March, and I'm back as an anchor in the one of our evening newscasts. I'm also doing investigative reporting and twice-weekly commentaries, but I've always kept a hand in the UFO stuff on many fronts.
+Well, I was with KLAS-TV here in Las Vegas for 10 years, general reporter, general assignment reporter, then investigative reporter, then anchorman. I left for three years to pursue the UFO stuff full time, producing documentaries, and recently returned to KLAS in March, and I'm back as an anchor in the one of our evening newscasts. I'm also doing investigative reporting and twice-weekly commentaries, but I've always kept a hand in the UFO stuff on many fronts.
 
 [00:16:36] Art Bell:  
 I'm - I'm curious, George. Since you've been such a mainline journalist for so many years, when you began to look into the UFO business, I know you you produced UFOs: The Best Evidence, which is one of the best things ever done on the subject. And how did how did Channel Eight react then when all of this was thought of in not quite the friendly light that it is today?

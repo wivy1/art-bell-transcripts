@@ -158,7 +158,7 @@ And the first thing I turned around, I asked him, I asked the sergeant on duty, 
 So in other words, the resources you had were occupied sub hunting.
 
 [00:09:02] Chris:  
-Some about two thousand miles away. Yes. Uh-huh. And next thing that what happened is I said to them, "Well, where is the F1 Mirage?" I don't know if you can explain to your audience what that is. That's a French built fighter jet.
+Some about 2,000 miles away. Yes. Uh-huh. And next thing that what happened is I said to them, "Well, where is the F1 Mirage?" I don't know if you can explain to your audience what that is. That's a French built fighter jet.
 
 [00:09:19] Art Bell:  
 I would imagine South Africa purchased them from France.
@@ -332,7 +332,7 @@ It took the helicopter about— It was about 1,200 miles away from me, where I'm
 Gotcha.
 
 [00:16:59] Chris:  
-The helicopter came, developed some mechanical problems just about two miles away from it, and it had to land. But there was incision group. We had Recces on board. We had four Recces on board. They can investigate. That's like a Green Beret.
+The helicopter came, developed some mechanical problems just about 2 miles away from it, and it had to land. But there was incision group. We had Recces on board. We had four Recces on board. They can investigate. That's like a Green Beret.
 
 [00:17:20] Art Bell:  
 General, General, do you recall the nature of the mechanical problems, and do you think it was related to what had crashed?
@@ -470,7 +470,7 @@ Yes, I put my attention to it. He says, I don't know if it. I hope there's no ho
 How many of you were there?
 
 [00:26:05] Chris:  
-We were approximately. There was the patrols. They normally go out on what we call patrols, the border patrols. The people who do the footwork. The actual fact is, I lift my hat up for those guys because they had a hundred-pound backpack to carry, and they had some of them had to walk around about six hundred miles in thirty days, patrol the border.
+We were approximately. There was the patrols. They normally go out on what we call patrols, the border patrols. The people who do the footwork. The actual fact is, I lift my hat up for those guys because they had a hundred-pound backpack to carry, and they had some of them had to walk around about 600 miles in 30 days, patrol the border.
 
 [00:26:29] Art Bell:  
 About how many, General?
@@ -2474,7 +2474,7 @@ Which I'm sure I don't have to tell you the kinds of things that went on there. 
 Oh.
 
 [02:33:06] Brendan Cook:  
-For two, this is a woman's voice, and it sounds like she's screaming, saying, "Oh God." Now, what's weird about this, and almost creepy in a way, is this was recorded by a tape recorder that was just left in the maximum security section of the prison. There was nobody around when this was recorded. It was silent for about twenty minutes until this voice came in, and it was silent afterwards.
+For two, this is a woman's voice, and it sounds like she's screaming, saying, "Oh God." Now, what's weird about this, and almost creepy in a way, is this was recorded by a tape recorder that was just left in the maximum security section of the prison. There was nobody around when this was recorded. It was silent for about 20 minutes until this voice came in, and it was silent afterwards.
 
 [02:33:32] Art Bell:  
 Really. Ah, all right. Here we go. Not good at all, not at all. That's an echo. You know, I just said something interesting. An echo. That's something somebody else fast blasted me a little while ago. Instead of being a real time event from a consciousness on the other side, perhaps aware or not aware of the passage of time, could it be an echo, something not real but something left like a molecular memory of some sort, or I don't know, you know,

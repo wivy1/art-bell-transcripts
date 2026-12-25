@@ -230,7 +230,7 @@ Yeah, I know. I know.
 Uh huh. But then the radio would be going off.
 
 [00:24:28] Caller 4:  
-Oh. Oh. It is you. Okay. I'm calling from Florida, and I agree with you totally about the power situation, and it really angers me. You know, we live out in the country, and we have about five acres, and right before Y2K. I called a solar company. Good for you. And had yeah, but unfortunately, to do my house would have cost me about $30,000.
+Oh. Oh. It is you. Okay. I'm calling from Florida, and I agree with you totally about the power situation, and it really angers me. You know, we live out in the country, and we have about 5 acres, and right before Y2K. I called a solar company. Good for you. And had yeah, but unfortunately, to do my house would have cost me about $30,000.
 
 [00:24:56] Art Bell:  
 Yep.
@@ -1694,10 +1694,10 @@ Thank you.
 Here's a question: If the universe decides with the pendulum whether or not you should proceed, Chris in Eugene asks, "Couldn't a malevolent spirit mess with the pendulum? How would you know that it's the good guys that are answering?"
 
 [01:46:51] Diana Burney:  
-Because I have a column of light, and I have protection. I've got all the angelic beings around me protecting me, and I ask for only truth to come through the pendulum, and it hasn't forsaken me now for ten years.
+Because I have a column of light, and I have protection. I've got all the angelic beings around me protecting me, and I ask for only truth to come through the pendulum, and it hasn't forsaken me now for 10 years.
 
 [01:47:07] Art Bell:  
-Huh? That's a good answer, I guess. It's been reliable for ten years now, huh?
+Huh? That's a good answer, I guess. It's been reliable for 10 years now, huh?
 
 [01:47:11] Ginny Porter:  
 Well, the other thing we do, Art, is before we even start, we always check to see that if we either of us need to be cleared too.
@@ -1733,7 +1733,7 @@ High maintenance.
 Yeah, it can be very dangerous actually, and that's why Diana's actually taught this in a number of states, and people don't continue because they have to maintain such protection every single day with their families and their animals and their homes, and that's a real situation. But we, this is what we have chosen to do, and it is our life, and we can see so much help as far as benefits for so many people until there is no other alternative for us.
 
 [01:48:38] Art Bell:  
-And you've been doing this now for ten years.
+And you've been doing this now for 10 years.
 
 [01:48:41] Diana Burney:  
 About, yeah, 1992.
@@ -2810,7 +2810,7 @@ Somewhere along there. So I've had a lot of sky time.
 You see anything?
 
 [02:40:21] Caller 21 (Dave):  
-Well, years ago, when radar wasn't quite as good as it is today, we used to have a few reports. You know, when we were solid IFR, of what we have contributed to phantom targets. ATC may say, "Well, do you see anything off your left wing?" Right. You know, maybe three miles or something, and we wouldn't. But of course, it was IFR, so you couldn't see three miles. And if it was there, we wouldn't see it. But back in those days, the older radars, sometimes you would get a phantom target beside you.
+Well, years ago, when radar wasn't quite as good as it is today, we used to have a few reports. You know, when we were solid IFR, of what we have contributed to phantom targets. ATC may say, "Well, do you see anything off your left wing?" Right. You know, maybe 3 miles or something, and we wouldn't. But of course, it was IFR, so you couldn't see 3 miles. And if it was there, we wouldn't see it. But back in those days, the older radars, sometimes you would get a phantom target beside you.
 
 [02:40:58] Art Bell:  
 That's all you think it was. You never really saw anything you could not explain.

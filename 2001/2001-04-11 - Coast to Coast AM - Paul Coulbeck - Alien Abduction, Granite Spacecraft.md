@@ -755,7 +755,7 @@ Really?
 No.
 
 [01:02:49] Art Bell:  
-It's impossible that he could have moved these heavy stones, but he did it. Nobody really knows how. The guy was like 100 pounds and five feet tall, and he moved 20-ton stones. You know, like the Egyptians move stones.
+It's impossible that he could have moved these heavy stones, but he did it. Nobody really knows how. The guy was like 100 pounds and 5 feet tall, and he moved 20-ton stones. You know, like the Egyptians move stones.
 
 [01:03:02] Paul Coulbeck:  
 Yes,
@@ -1043,7 +1043,7 @@ Three sets.
 Three. These are the small rings. There's another set of rings that he's already built that are larger, and there's another set of rings that are even larger than that. And he has the- and he's- let me see.
 
 [01:18:27] Art Bell:  
-I, you know, I'm looking at the man and I'm looking at the rings. They must be at least twelve feet in diameter, somewhere around there.
+I, you know, I'm looking at the man and I'm looking at the rings. They must be at least 12 feet in diameter, somewhere around there.
 
 [01:18:32] Paul Coulbeck:  
 Yes,
@@ -2228,7 +2228,7 @@ I can imagine. Well, again, I can't believe that you've never heard of the Coral
 No, I have.
 
 [02:19:58] Art Bell:  
-Because I mean, here's a little 100-pound guy, five feet tall, who was moving 20-ton pieces of granite, and nobody, nobody knows how he did it, but he built this granite castle, and it sounds like-I mean, obviously, some ancient, advanced ancient slash advanced technology allowed him to do this.
+Because I mean, here's a little 100-pound guy, 5 feet tall, who was moving 20-ton pieces of granite, and nobody, nobody knows how he did it, but he built this granite castle, and it sounds like-I mean, obviously, some ancient, advanced ancient slash advanced technology allowed him to do this.
 
 [02:20:24] Paul Coulbeck:  
 Yes.
@@ -3113,7 +3113,7 @@ Yes, I am here. I am here, Art.
 I understand, but you were not actually on the air before the break. That's the person I was looking for. Anyway, you're there, so go on.
 
 [02:57:22] Caller 15 (Daniel):  
-Okay. My brother was abducted, and he was taken up and given plans for a very similar motor, and we have built one of these. This motor weighs thirty-eight pounds. This model that we have built. When we engaged this, the first one that we engaged went down to thirty-two pounds. I'm a truck driver, and we were down near Carlsbad Caverns, and we engaged it down near the caverns, and this thing took off and destroyed itself. And so I'm really curious. I'm wondering if
+Okay. My brother was abducted, and he was taken up and given plans for a very similar motor, and we have built one of these. This motor weighs 38 pounds. This model that we have built. When we engaged this, the first one that we engaged went down to 32 pounds. I'm a truck driver, and we were down near Carlsbad Caverns, and we engaged it down near the caverns, and this thing took off and destroyed itself. And so I'm really curious. I'm wondering if
 
 [02:57:53] Art Bell:  
 wait, wait, wait, wait, wait. Are you saying that you built virtually the same engine from plans that are out there?

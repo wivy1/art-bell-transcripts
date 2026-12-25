@@ -2642,7 +2642,7 @@ Well not only that — I've got laryngitis. I'm sorry, Art, I sound so terrible.
 That's alright. That's —
 
 [03:49:01] Caller 17:  
-But I want to tell you what I did. I stopped at the nearest community which was about twenty miles down the road. And I decided to stay there overnight because I was going to go back to the spot and see it in the daytime to see what kind of footprints. And I've been asked this question before: "Were there claws?" No, there weren't claws. "What size was the male foot?" I'd say about a size 12 times two, at least.
+But I want to tell you what I did. I stopped at the nearest community which was about 20 miles down the road. And I decided to stay there overnight because I was going to go back to the spot and see it in the daytime to see what kind of footprints. And I've been asked this question before: "Were there claws?" No, there weren't claws. "What size was the male foot?" I'd say about a size 12 times two, at least.
 
 [03:49:32] Caller 17:  
 That's the male. And then the mother —
@@ -3149,7 +3149,7 @@ It — yeah. Like it had a spirit with it or something connected to it.
 Yep. Where is it now?
 
 [04:16:44] Caller 22 (Travis):  
-So, okay, the bottle was like sitting in my cousin's room when all this was going on because we brought it in earlier. Then we just decided to take a ride up the road about twelve miles. And then on the way on that right it's like the lights just turned on bright automatically by themselves because I had it on dim.
+So, okay, the bottle was like sitting in my cousin's room when all this was going on because we brought it in earlier. Then we just decided to take a ride up the road about 12 miles. And then on the way on that right it's like the lights just turned on bright automatically by themselves because I had it on dim.
 
 [04:17:08] Art Bell:  
 Yes?
@@ -3467,7 +3467,7 @@ I have a pathology report that proves that I at one time had two brains.
 That you had two brains?
 
 [04:27:26] Caller 26 (Sandra):  
-Yes, sir. I found out — I actually broke a Guinness World Book of Records by containing my own twin inside of me for eighteen years.
+Yes, sir. I found out — I actually broke a Guinness World Book of Records by containing my own twin inside of me for 18 years.
 
 [04:27:36] Art Bell:  
 You're kidding?

@@ -361,7 +361,7 @@ He has been investigating a technology based on the work of Michael Faraday. Mic
 Okay.
 
 [00:25:12] Richard C. Hoagland:  
-Because what Faraday found, unlike what you are taught in every textbook everywhere in the world, from MIT to Milan, from Moscow to to Minsk, is that you do not need to have the field of a magnet rotating relative to a conductor, a wire, in order to generate an electric current. What Faraday found, and what DePalma has spent twenty-five years trying to figure out and put to use as a practical power generation technology for so-called free energy. I hate that term because it's not free. It it demeans it to say it's free.
+Because what Faraday found, unlike what you are taught in every textbook everywhere in the world, from MIT to Milan, from Moscow to to Minsk, is that you do not need to have the field of a magnet rotating relative to a conductor, a wire, in order to generate an electric current. What Faraday found, and what DePalma has spent 25 years trying to figure out and put to use as a practical power generation technology for so-called free energy. I hate that term because it's not free. It it demeans it to say it's free.
 
 [00:25:53] Art Bell:  
 It makes it easy to criticize.
@@ -461,7 +461,7 @@ And you, yes, and you will find it. We actually uploaded these tonight. We had t
 Yeah.
 
 [00:31:47] Richard C. Hoagland:  
-Let me read to you from NASA's own history. August 26, 1981. "As the Voyager spacecraft reemerged from behind Saturn at 11:58 p.m." This is now fifteen years ago. "Its radio signals were received at the Deep Space Network station in Australia, and transmitted directly to JPL." That's the NASA Jet Propulsion Laboratory in Pasadena. "Mission managers," I'm still quoting from this official mission SP. The SP number, by the way, if you want to get this in your library and read about it,
+Let me read to you from NASA's own history. August 26, 1981. "As the Voyager spacecraft reemerged from behind Saturn at 11:58 p.m." This is now 15 years ago. "Its radio signals were received at the Deep Space Network station in Australia, and transmitted directly to JPL." That's the NASA Jet Propulsion Laboratory in Pasadena. "Mission managers," I'm still quoting from this official mission SP. The SP number, by the way, if you want to get this in your library and read about it,
 
 [00:32:18] Art Bell:  
 Yes,

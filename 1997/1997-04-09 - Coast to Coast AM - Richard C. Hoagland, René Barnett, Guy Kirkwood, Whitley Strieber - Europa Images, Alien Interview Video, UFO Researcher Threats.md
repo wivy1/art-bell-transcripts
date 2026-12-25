@@ -595,7 +595,7 @@ They were discs.
 Discs.
 
 [00:38:50] Guy Kirkwood:  
-They were approximately the saber jets, thirty six foot wingspan, and the objects were very close to the same in diameter, about thirty five feet diameter.
+They were approximately the saber jets, 36 foot wingspan, and the objects were very close to the same in diameter, about 35 feet diameter.
 
 [00:38:59] Art Bell:  
 Okay, so you've got some pretty serious evidence. I understand why Dr. Greer would want you testifying in Washington. So you got a package. You had your travel plans. You had your ticket. You were ready to go back and testify.

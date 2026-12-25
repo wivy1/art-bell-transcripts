@@ -1681,7 +1681,7 @@ Huh.
 And this I have encountered from people around the world. Something very interesting is going on.
 
 [02:29:17] Caller 10:  
-Thank you so much. I've wondered about that hand for forty years.
+Thank you so much. I've wondered about that hand for 40 years.
 
 [02:29:20] Brad Steiger:  
 Well, you should have asked me sooner.

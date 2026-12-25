@@ -1135,10 +1135,10 @@ Because your speed is way up.
 That's right.
 
 [02:00:15] Art Bell:  
-However, what is it to go to Mars now? Eighteen months.
+However, what is it to go to Mars now? 18 months.
 
 [02:00:19] Charles Shults III:  
-Eighteen months is pretty typical. But if you had, let's say, one g of thrust-the same amount of force you feel standing on the ground-yes, you could do it in just about five days or so.
+18 months is pretty typical. But if you had, let's say, one g of thrust-the same amount of force you feel standing on the ground-yes, you could do it in just about five days or so.
 
 [02:00:28] Art Bell:  
 Five days. Yes, but isn't there a thing here where about halfway through the trip you are accelerating like crazy, but then you've got to begin to slow down?

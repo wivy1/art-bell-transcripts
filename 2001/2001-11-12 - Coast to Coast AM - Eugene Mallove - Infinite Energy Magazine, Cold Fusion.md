@@ -900,7 +900,7 @@ And every house, by the way, is already perfectly set up for this kind of reacto
 Yeah… you've got your air conditioning pipes, your condenser, everything's there.
 
 [01:32:40] Eugene Mallove:  
-The pipes… they're there… you don't need… Yeah, everything's there. Okay, the wiring through the house is there for your lights. All you need is a nice little generator down in your basement. Now, sometimes when we have power failures here in New Hampshire, I go out and I click on our five kilowatt electric generator that runs by gasoline. Now, if it were working by cold fusion, I wouldn't click it on. It would be always on, and it's very small. And a cold fusion generator, I wouldn't expect to be a heck of a lot bigger than that. I'd want ten kilowatts, not not five kilowatts.
+The pipes… they're there… you don't need… Yeah, everything's there. Okay, the wiring through the house is there for your lights. All you need is a nice little generator down in your basement. Now, sometimes when we have power failures here in New Hampshire, I go out and I click on our five kilowatt electric generator that runs by gasoline. Now, if it were working by cold fusion, I wouldn't click it on. It would be always on, and it's very small. And a cold fusion generator, I wouldn't expect to be a heck of a lot bigger than that. I'd want 10 kilowatts, not not 5 kilowatts.
 
 [01:33:15] George Noory:  
 How much do you think the generator would cost?
@@ -1340,7 +1340,7 @@ Right, but you have to do it properly. So we've made a reactor based on his syst
 Not a lot, right?
 
 [02:31:16] Eugene Mallove:  
-Not a lot. All right, but 28 watts was coming out, so we had almost nine watts of free energy, and it would have continued for a long time. We just were very interested in testing it in other modes, so we kind of stop that particular experiment. The interesting thing about that experiment is it's measured very, very carefully. The error on the signal, okay, that nine watts of free energy, the error on that signal was only about two tenths of a watt. So, in other words, we could take it to the bank, so to speak. We fully believe that we have that excess energy, and we believe that it will be possible to make that or a similar level emerge on demand.
+Not a lot. All right, but 28 watts was coming out, so we had almost 9 watts of free energy, and it would have continued for a long time. We just were very interested in testing it in other modes, so we kind of stop that particular experiment. The interesting thing about that experiment is it's measured very, very carefully. The error on the signal, okay, that 9 watts of free energy, the error on that signal was only about two tenths of a watt. So, in other words, we could take it to the bank, so to speak. We fully believe that we have that excess energy, and we believe that it will be possible to make that or a similar level emerge on demand.
 
 We've had about three very successful runs in a row, and it's looking like we could take this and put it into a device that would be good for a laboratory use. In other words,
 
@@ -1930,7 +1930,7 @@ Oh, of course they're denying it. That's the whole point. They're they're in com
 Don't hold back. Don't hold back at all. Just tell me how you feel. All right.
 
 [03:09:11] Eugene Mallove:  
-All right. They're right. They're being paid to do white collar academic welfare. This is what it is. You know, the hot fusion program has been going on for fifty years now, and it's over fifteen billion dollars, and they have not produced anything of except physics experiments.
+All right. They're right. They're being paid to do white collar academic welfare. This is what it is. You know, the hot fusion program has been going on for 50 years now, and it's over fifteen billion dollars, and they have not produced anything of except physics experiments.
 
 [03:09:29] George Noory:  
 Well, next hour, I'm going to find out, and I hope you will too. A little bit more about ether science and technology. Just what is that Doctor Mallove has been talking about? Ether. And again, it's not the stuff that they put us to sleep with. This is spelled A E T H E R, ether. And we'll continue to take your phone calls only on Coast to Coast AM. Don't go away.
@@ -2288,7 +2288,7 @@ Very interesting subjects on these two pills being dropped into water inside an 
 Carbide.
 
 [03:40:54] Caller 28 (Jim):  
-One of my favorite programs on television is called One Step Beyond. Normally, it's a half-hour program, but in this case, they have just, I mean, which is all in one subject. In this case, it's just the first fifteen minutes. The second fifteen minutes, they talk about stones falling out of the sky from Chico, which is authenticated San Francisco Chronicle, but anyway, could I have your email address so I can tell you how you can get more information on this, and then I'll tell you what the story is on One Step Beyond.
+One of my favorite programs on television is called One Step Beyond. Normally, it's a half-hour program, but in this case, they have just, I mean, which is all in one subject. In this case, it's just the first 15 minutes. The second 15 minutes, they talk about stones falling out of the sky from Chico, which is authenticated San Francisco Chronicle, but anyway, could I have your email address so I can tell you how you can get more information on this, and then I'll tell you what the story is on One Step Beyond.
 
 [03:41:26] George Noory:  
 Okay, why don't you spit out that email address? Well, I'll tell you what: just go to his website as well as Art Bell's, but his is infinite-energy.com. Okay, infinite-energy.com. And now tell me your story. Where did he go?

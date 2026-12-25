@@ -847,7 +847,7 @@ They're not shuttles. They are based on what's called electrogravitic technology
 Yes.
 
 [01:00:11] Richard C. Hoagland:  
-It's the ultimate. You know, it's not warp drive, but it's pretty close to it. I believe that what Charlie's picking up is the side effect, electronic signature, of the engines of these things, and they're big. Think of the thing that flew over Phoenix, two miles across. Think how massive and how big an engine or set of engines you would need to power a thing like that.
+It's the ultimate. You know, it's not warp drive, but it's pretty close to it. I believe that what Charlie's picking up is the side effect, electronic signature, of the engines of these things, and they're big. Think of the thing that flew over Phoenix, 2 miles across. Think how massive and how big an engine or set of engines you would need to power a thing like that.
 
 [01:00:36] Art Bell:  
 You'd need a lot of power.

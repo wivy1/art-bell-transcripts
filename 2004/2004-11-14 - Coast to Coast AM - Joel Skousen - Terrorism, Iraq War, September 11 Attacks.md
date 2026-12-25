@@ -1834,7 +1834,7 @@ No, not possible.
 Not possible.
 
 [02:23:57] Joel Skousen:  
-It just flies in the face of all of the evidence, especially the ones that have come across, you know, in the past twenty years. But in any case, what I'm saying is that if government can whitewash one investigation, they can whitewash two or three. So we need a real independent investigation, in my opinion.
+It just flies in the face of all of the evidence, especially the ones that have come across, you know, in the past 20 years. But in any case, what I'm saying is that if government can whitewash one investigation, they can whitewash two or three. So we need a real independent investigation, in my opinion.
 
 [02:24:15] Art Bell:  
 Okay, west of the Rockies, you're on the air with Joel Skousen. Hello.

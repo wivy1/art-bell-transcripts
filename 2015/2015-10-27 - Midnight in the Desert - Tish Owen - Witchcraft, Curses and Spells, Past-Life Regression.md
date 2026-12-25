@@ -1188,7 +1188,7 @@ Yes. Yes.
 Gee, that could almost give you PTSD, huh?
 
 [01:12:39] Tish Owen:  
-I mean, I have people cry. You know, absolutely. But I have people. I do readings for people and make them cry. So you know, if I regress them, they're going to cry. But I mean, I have people cry over what they saw or what they didn't see or what they lost or whatever, and I help them make the resolution with it, so that they're not sobbing uncontrollably for forty-five minutes and you can't get them to come back.
+I mean, I have people cry. You know, absolutely. But I have people. I do readings for people and make them cry. So you know, if I regress them, they're going to cry. But I mean, I have people cry over what they saw or what they didn't see or what they lost or whatever, and I help them make the resolution with it, so that they're not sobbing uncontrollably for 45 minutes and you can't get them to come back.
 
 [01:13:03] Art Bell:  
 All right, well, that's pretty powerful. I think evidence that there are prior lives; therefore, there are there is reincarnation.
@@ -2259,7 +2259,7 @@ Dark Matter Network News. This is Amy Martin. From science fiction to reality, a
 
 According to JPL, NASA's Cassini spacecraft will sample the ocean of Saturn's moon Enceladus on Wednesday, October 28, when it flies through the moon's plume of icy spray. Cassini launched in 1997 and entered orbit around Saturn in 2004. Since then, it has been studying the huge planet, its rings, and its magnetic field. Enceladus is an icy moon of Saturn, which has remarkable geologic activity, including a towering plume of ice, water vapor, and organic molecules spraying from its south polar region. Cassini later determined that the moon has a global ocean and likely hydrothermal activity, meaning it could have the ingredients needed to support simple life. The scheduled flyby will be Cassini's deepest ever dive through the Enceladus plume, which is thought to come from the ocean below. The spacecraft has flown close to the surface of Enceladus before, but never this low, directly through the active plume.
 
-A salon manager in Las Vegas has been reported dead this week, as her body was discovered frozen in a cryotherapy chamber. According to reports, medical examiners think she died within seconds of entering the chamber, though she was discovered ten hours later. Cryotherapy makes health and beauty claims of treating everything from sore muscles to alleging weight loss with air blasts as cold as negative 240 degrees Fahrenheit. This has been Amy Martin for Dark Matter Network News.
+A salon manager in Las Vegas has been reported dead this week, as her body was discovered frozen in a cryotherapy chamber. According to reports, medical examiners think she died within seconds of entering the chamber, though she was discovered 10 hours later. Cryotherapy makes health and beauty claims of treating everything from sore muscles to alleging weight loss with air blasts as cold as negative 240 degrees Fahrenheit. This has been Amy Martin for Dark Matter Network News.
 
 [02:04:07] Art Bell:  
 My guest is a witch, Tish Owen, and very, very interesting witch at that. Somebody from Colorado named Joe wants to know. So, Tish, what did you do for Dell, Dell Computers?

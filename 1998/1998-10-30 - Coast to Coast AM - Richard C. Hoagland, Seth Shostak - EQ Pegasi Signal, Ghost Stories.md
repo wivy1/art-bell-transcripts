@@ -519,10 +519,10 @@ And I presume they'll have wonderful Doppler plots, and at that point, unless so
 Okay, and once again, we also now know, or think we know, that Harvard, which was posting results of its work, what, on an hourly basis?
 
 [00:54:09] Richard C. Hoagland:  
-Every ten minutes.
+Every 10 minutes.
 
 [00:54:09] Art Bell:  
-Ten minutes, excuse me, is now doing so only once a day. I got a message saying, "Guess what, Art? Harvard is looking at Pegasus."
+10 minutes, excuse me, is now doing so only once a day. I got a message saying, "Guess what, Art? Harvard is looking at Pegasus."
 
 [00:54:18] Richard C. Hoagland:  
 Well, they're down tonight. I can't even get in. Their site has been taken down.
@@ -639,7 +639,7 @@ Yes, now, but I don't think so. But it isn't so much because of what Mr. Benton 
 Well, I have the original email, and there's a misprint. It is 4.5 meters.
 
 [01:01:06] Seth Shostak:  
-It is 4.5. Okay, well, now at 1453 megahertz, which is where he's tuning on the dial to hear this putative ET, that means that the beam, that is the area of sky that he's sensitive to, is roughly three degrees across. Imagine a circle on the sky about three degrees, and for those who can't quite picture what three degrees means, it's something like 35 or 36 full moons packed together there on the sky. Now that's a pretty big chunk of sky.
+It is 4.5. Okay, well, now at 1453 megahertz, which is where he's tuning on the dial to hear this putative ET, that means that the beam, that is the area of sky that he's sensitive to, is roughly 3 degrees across. Imagine a circle on the sky about 3 degrees, and for those who can't quite picture what 3 degrees means, it's something like 35 or 36 full moons packed together there on the sky. Now that's a pretty big chunk of sky.
 
 [01:01:36] Art Bell:  
 Yes, it is.

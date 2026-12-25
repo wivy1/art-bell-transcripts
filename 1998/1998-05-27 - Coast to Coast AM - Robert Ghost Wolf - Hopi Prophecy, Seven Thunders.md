@@ -1637,7 +1637,7 @@ Right. And we had some pictures up the last time you were on the program on the 
 Yes,
 
 [02:31:22] Art Bell:  
-and a lot of people have been asking about it. And if they go up there tonight, right now, to my website, sometime between tonight tomorrow, I assume it'll be up for twenty four hours easily.
+and a lot of people have been asking about it. And if they go up there tonight, right now, to my website, sometime between tonight tomorrow, I assume it'll be up for 24 hours easily.
 
 [02:31:32] Robert Ghost Wolf:  
 They can link right over to my site.

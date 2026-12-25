@@ -32,7 +32,7 @@ Scott.
 Scott. Okay, Scott. I've you know I've done a lot of world travel, but I've never been to New Orleans. I've never been to your area. Tell me about where you are with respect to the area of New Orleans.
 
 [00:11:25] Caller 1 (Scott):  
-Okay, right across. We're actually maybe two miles away from the Huey P. Long Bridge.
+Okay, right across. We're actually maybe 2 miles away from the Huey P. Long Bridge.
 
 [00:11:32] Art Bell:  
 Oh boy.
@@ -1085,7 +1085,7 @@ Yeah, yeah, and that happens during the early hours of the morning. And unfortun
 Shockingly quickly,
 
 [01:41:49] Whitley Strieber:  
-Ten hours faster than the original National Weather Service prediction.
+10 hours faster than the original National Weather Service prediction.
 
 [01:41:54] Art Bell:  
 Absolutely.
@@ -2108,7 +2108,7 @@ Yes, sir.
 And been on the road about 15 hours, and just getting close to en route to Beaumont.
 
 [02:57:48] Art Bell:  
-Fifteen hours on the road. You're probably beginning to get just about punch drunk by now.
+15 hours on the road. You're probably beginning to get just about punch drunk by now.
 
 [02:57:55] Caller 12 (Tom):  
 Oh yeah, I'm well in my third thermos of coffee.
@@ -2123,7 +2123,7 @@ Oh, I'm afraid it's just gonna it's gonna be gone. You know the way the eye of t
 Yes, sir.
 
 [02:58:31] Caller 12 (Tom):  
-And the levee on that side, they say it's only good for seven feet. You know they're talking 20, 30 feet of water coming over. So.
+And the levee on that side, they say it's only good for 7 feet. You know they're talking 20, 30 feet of water coming over. So.
 
 [02:58:42] Art Bell:  
 Yeah. So.

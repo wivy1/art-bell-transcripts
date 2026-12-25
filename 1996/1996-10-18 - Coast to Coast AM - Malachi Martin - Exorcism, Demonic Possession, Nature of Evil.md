@@ -98,7 +98,7 @@ Cairo, Egypt. I was there. I originally started off as an archaeologist, and I w
 Well, it was my. It is my understanding. Again, I'm operating from total ignorance here, other than the movies that I've seen. Yes, yes. It may be all wrong, but my understanding is the Catholic Church does not lightly undertake to do an exorcism. No. No. How does it decide?
 
 [00:16:34] Malachi Martin:  
-It decides this way. All right. So somebody comes to the church authorities and saying, "Look, my uncle, my brother, my wife, my sister, my whatever it is, they are showing very funny signs." And there's usually in every good, well-run diocese, there's an exorcist that is a priest appointed by the local bishop to deal with this. So the first thing you do is examine them, get them examined by a doctor, and find out are they physically sound. Certainly. There are ailments like latre syndrome, or Huntington's chorea, or a simple tumor on the brain which produces phenomena. produces events in a person's life that look very like possession, but are not. So you must first of all satisfy yourself that there is nothing physical, no physical basis. Then one or two expert psychiatrists, usually people who don't believe in God, by the way, because they're skeptical, must must tackle you and find out: Are you just playing loony, or or is there something they don't understand? And if they come back with a report saying, "Well, the pattern is normal, we can't explain it," then the church authorities generally say, "Okay, let's try exorcism." And in the first twenty minutes, believe you me, in the first twenty minutes, everybody at an exorcism knows at an exorcism ceremony knows whether it's genuine or not. It's quite clear.
+It decides this way. All right. So somebody comes to the church authorities and saying, "Look, my uncle, my brother, my wife, my sister, my whatever it is, they are showing very funny signs." And there's usually in every good, well-run diocese, there's an exorcist that is a priest appointed by the local bishop to deal with this. So the first thing you do is examine them, get them examined by a doctor, and find out are they physically sound. Certainly. There are ailments like latre syndrome, or Huntington's chorea, or a simple tumor on the brain which produces phenomena. produces events in a person's life that look very like possession, but are not. So you must first of all satisfy yourself that there is nothing physical, no physical basis. Then one or two expert psychiatrists, usually people who don't believe in God, by the way, because they're skeptical, must must tackle you and find out: Are you just playing loony, or or is there something they don't understand? And if they come back with a report saying, "Well, the pattern is normal, we can't explain it," then the church authorities generally say, "Okay, let's try exorcism." And in the first 20 minutes, believe you me, in the first 20 minutes, everybody at an exorcism knows at an exorcism ceremony knows whether it's genuine or not. It's quite clear.
 
 [00:18:05] Art Bell:  
 In the longest or the hardest exorcisms, how long typically might it go on?
@@ -179,7 +179,7 @@ Oh my!
 It all depends. The variation is tremendous, and nobody, see, Art. This is a very dirty, unhealthy, inhuman, insalubrious, wicked, and unnatural process and event, and nobody should touch it with a barge pole except somebody trained, and even then to be very careful because it's highly dangerous. For instance, if you start any nonsense, real exorcism, and a lot of people don't know the difference between that and therapy, the difference between that and prayer, a healing prayer, deliverance prayer, as they call it. But if you start something like that and don't finish it, you're going to have trouble for the rest of your life.
 
 [00:23:07] Art Bell:  
-Well, I was going to ask you about the danger to yourself, and I will do that when we come back, Doctor Martin. Stand by. We'll come back to you in a moment. We're at the bottom of the hour. My guest is Dr. Malachi Martin. For thirty years, he did exorcisms and was in the hierarchy of the Catholic Church. It's going to be a very interesting evening. I suggest you stay right where you are.
+Well, I was going to ask you about the danger to yourself, and I will do that when we come back, Doctor Martin. Stand by. We'll come back to you in a moment. We're at the bottom of the hour. My guest is Dr. Malachi Martin. For 30 years, he did exorcisms and was in the hierarchy of the Catholic Church. It's going to be a very interesting evening. I suggest you stay right where you are.
 
 [00:28:47] Art Bell:  
 Once again, here I am. Good evening, good morning, whatever the case may be. My guest is Doctor Malachi Martin, and we'll get back to him in a moment. The After Dark newsletter has been reporting subjects that we talked about right here on the show, and just like the show, After Dark has been evolving and changing and keeping folks guessing. You never know what you're going to get next, but it's always a lot of fun. Give yourself a treat and subscribe. Just log onto my website artbell.com. Go to the library link on the left. You'll find the After Dark link in the menu there. Click and you can subscribe on the secure server. Or call any time of the day or night, toll free 1-888-727-5505. That's 1-888-727-5505 for only thirty nine ninety five. You'll receive this four color magazine every month for a year. Subscribe right now and you'll get two free issues, fourteen for the price of twelve. Subscribe online at artbell.com or call right now 1-888-727-5505. That's 1-888-727-5505.
@@ -434,7 +434,7 @@ Aha! It's generational.
 Passed on.
 
 [00:50:44] Malachi Martin:  
-It's passed on by training, and it's a dreadful thing when somebody comes in, with perfectly respectable, good, normal American families, and they have reared their children to be Satanists and to accept possession. and they they would unless they're stopped, unless they stop themselves, pass it on to their children, and it's been going on for well over two hundred years.
+It's passed on by training, and it's a dreadful thing when somebody comes in, with perfectly respectable, good, normal American families, and they have reared their children to be Satanists and to accept possession. and they they would unless they're stopped, unless they stop themselves, pass it on to their children, and it's been going on for well over 200 years.
 
 [00:51:09] Art Bell:  
 All right, doctor, hold it right there. Relax. You've got eight or nine minutes. I need eight or nine minutes after this, and we'll be right back. And when we come back, we will ask you about that, and we will ask you about an actual exorcism. Doctor Malachi Martin is my guest. I think I'm glad we're taking a break. We're going to do that right now. We'll be back with more. You're listening to the American CBC Radio Network.
@@ -688,7 +688,7 @@ That's right, and everybody in that room has troubles, and the troubles can be c
 Oh boy!
 
 [01:36:03] Malachi Martin:  
-Yes, yes, we've been through that too, and sometimes it's a lie, sometimes it's true, sometimes it's an exaggeration. Anyway, but after the first twenty minutes, what happens in that twenty minutes? The following happens. Now, the temperature of the room may change. There may be a horrible smell. There may not be a horrible smell. All those are incidental things, the olfactory experience or the the heat and the cold experience. But here's the the the real point. At a certain moment, if it's really an exorcism, and if we are in the presence of a possessing spirit or a threatening spirit, demon, everybody in the room, the priest and his assistant and the assistants, they, they know. And I, I can only call on some some experiences of people listening to me, and you yourself are. You know, there's something in the room that wants you dead, but dead, dead, dead. I mean, I've only been twice in my life threatened with real death, but really threatened once was in Czechoslovakia, and once was in America. And it's a horrible feeling knowing that unless something happens, you are going to die now.
+Yes, yes, we've been through that too, and sometimes it's a lie, sometimes it's true, sometimes it's an exaggeration. Anyway, but after the first 20 minutes, what happens in that 20 minutes? The following happens. Now, the temperature of the room may change. There may be a horrible smell. There may not be a horrible smell. All those are incidental things, the olfactory experience or the the heat and the cold experience. But here's the the the real point. At a certain moment, if it's really an exorcism, and if we are in the presence of a possessing spirit or a threatening spirit, demon, everybody in the room, the priest and his assistant and the assistants, they, they know. And I, I can only call on some some experiences of people listening to me, and you yourself are. You know, there's something in the room that wants you dead, but dead, dead, dead. I mean, I've only been twice in my life threatened with real death, but really threatened once was in Czechoslovakia, and once was in America. And it's a horrible feeling knowing that unless something happens, you are going to die now.
 
 [01:37:18] Art Bell:  
 Yes,
@@ -1021,7 +1021,7 @@ One other time, I was listening to a talk radio program, and a woman was on who 
 Yes.
 
 [02:12:06] Caller 1 (Eva):  
-And I gave my name and my my my age and so on. And she said, you know, she said, there's a very strong presence of a man who's been with you for about ten years, and you really need to do something about that.
+And I gave my name and my my my age and so on. And she said, you know, she said, there's a very strong presence of a man who's been with you for about 10 years, and you really need to do something about that.
 
 [02:12:18] Malachi Martin:  
 And was it was it accurate?
@@ -2257,7 +2257,7 @@ In in the process of doing what these remote viewers do, do and it it is very in
 Yes.
 
 [03:47:01] Art Bell:  
-And it turns out our own government, for twenty years, has been involved in remote viewing.
+And it turns out our own government, for 20 years, has been involved in remote viewing.
 
 [03:47:10] Malachi Martin:  
 Oh yeah. Oh yeah.

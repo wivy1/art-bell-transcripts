@@ -163,7 +163,7 @@ You know. And this picture was beautiful. And I said I had to have it. You know,
 Oh darn! I was gonna guess she came to you in the night.
 
 [00:36:39] Caller 3:  
-Well, let me finish. Let me finish. All right. It totally blew me away. I was getting up out of bed, and the lamp was still on. Right, and there was a reflection on a TV on a dark TV screen, and the reflection was about six inches by six inches. And? And it was some mad character, a devious-looking smile. Reflect. It wasn't me. It was coming. It was coming from the wall where I placed this picture of the girl that played Marie Laveau. And by just moving, putting the picture in a certain way with a poster behind it and whatnot.
+Well, let me finish. Let me finish. All right. It totally blew me away. I was getting up out of bed, and the lamp was still on. Right, and there was a reflection on a TV on a dark TV screen, and the reflection was about 6 inches by 6 inches. And? And it was some mad character, a devious-looking smile. Reflect. It wasn't me. It was coming. It was coming from the wall where I placed this picture of the girl that played Marie Laveau. And by just moving, putting the picture in a certain way with a poster behind it and whatnot.
 
 [00:37:23] Art Bell:  
 Yes.
@@ -2158,7 +2158,7 @@ Hi, Art. Hi. I have a ghost story from the journal of my great grandfather. All 
 Yes.
 
 [03:38:03] Caller 26:  
-And he said that he was riding a horse about a hundred yards in front of a group of other men. They were together, but he had just gotten out in front of them. And he was about six feet tall. He figured on his full-size horse, his head was about nine to ten feet off the ground.
+And he said that he was riding a horse about a hundred yards in front of a group of other men. They were together, but he had just gotten out in front of them. And he was about 6 feet tall. He figured on his full-size horse, his head was about 9 to 10 feet off the ground.
 
 [03:38:21] Art Bell:  
 I would imagine, sure.

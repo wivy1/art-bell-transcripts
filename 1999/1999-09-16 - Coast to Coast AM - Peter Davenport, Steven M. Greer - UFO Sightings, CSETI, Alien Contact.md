@@ -134,7 +134,7 @@ Yeah. But what I'd like to do looks like we have a few more minutes here. I woul
 All right.
 
 [00:15:45] Peter Davenport:  
-15 minutes later, this first sighting occurred at 21:30 hours, 9:30 on Wednesday, the first of September. But about fifteen minutes later, as he and his girlfriend are going to the south, continuing south on I-5, they spot something hovering off to the west side of I-5 that just absolutely flabbergasted them. So they had not one but two sightings of two separate, completely different objects. And here is his description of what they saw at 9:45 p.m.
+15 minutes later, this first sighting occurred at 21:30 hours, 9:30 on Wednesday, the first of September. But about 15 minutes later, as he and his girlfriend are going to the south, continuing south on I-5, they spot something hovering off to the west side of I-5 that just absolutely flabbergasted them. So they had not one but two sightings of two separate, completely different objects. And here is his description of what they saw at 9:45 p.m.
 
 [00:16:17] Art Bell:  
 All right.

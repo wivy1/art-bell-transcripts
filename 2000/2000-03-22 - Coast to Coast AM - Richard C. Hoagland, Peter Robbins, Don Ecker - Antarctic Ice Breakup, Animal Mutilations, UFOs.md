@@ -143,7 +143,7 @@ Well, look at the parts that are taken. There are. See, this gets into the sexua
 What in your way of thinking, Richard, could cause them for a judge to put a gag order on something like this?
 
 [00:10:08] Richard C. Hoagland:  
-Because somebody's wise up to what the message is. Finally, after almost twenty years, and this is the most interesting new wrinkle because this has been going on, and you know, FBI agents have been called in, and sheriffs have tried to get investigations, and medical people, and Linda has been all over this. You know, written a couple of books on it.
+Because somebody's wise up to what the message is. Finally, after almost 20 years, and this is the most interesting new wrinkle because this has been going on, and you know, FBI agents have been called in, and sheriffs have tried to get investigations, and medical people, and Linda has been all over this. You know, written a couple of books on it.
 
 [00:10:24] Art Bell:  
 I know, years and years.

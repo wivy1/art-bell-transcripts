@@ -817,7 +817,7 @@ Oh, that's why I'm calling. That was quite a spiritual experience.
 Thanks.
 
 [01:09:32] Caller 7 (Dan):  
-You have quite a lot of assistance. I was able to see your aura, and I normally don't see things like that unless there are special occasions where there's a connection made, and there was you're on this huge stage. I guess it must have been about twenty feet long, but all in the upper part of the stage, you could just see the purple. I could see the purple and the magenta light pouring down, you know, through you.
+You have quite a lot of assistance. I was able to see your aura, and I normally don't see things like that unless there are special occasions where there's a connection made, and there was you're on this huge stage. I guess it must have been about 20 feet long, but all in the upper part of the stage, you could just see the purple. I could see the purple and the magenta light pouring down, you know, through you.
 
 [01:10:00] Dannion Brinkley:  
 Dan, you're like the fifth person who told me about that same magenta light.

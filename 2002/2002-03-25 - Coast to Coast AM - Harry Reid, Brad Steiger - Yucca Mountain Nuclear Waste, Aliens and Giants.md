@@ -170,7 +170,7 @@ You know, after 9/11, I would think you all would be real concerned about what y
 Well, first of all, I have a brother that lives in Amargosa Valley, and he's concerned because he's closer than you are. Right. The we know that from the work that's been done at the Nevada Test Site that there is movement of water. We know that from some of the work that's been done there, which has been a lot of the work. So we are concerned about that, and we have to be. I don't know if it takes a great deal of understanding. Yeah, you don't. They say you don't have to be a rocket scientist to know that if you have the most poisonous substance known to man, put it in the ground, and something happens. You talk about earthquakes. Yes, we have had earthquakes. In fact, if you if we could view now earthquake zones in the United States, there's only one other place in the whole United States that has more earthquakes than we do here, where the test site is, the Yucca Mountain is. They're very close together. We've had 11 during the last three years. 11 earthquakes right at the Yucca Mountain. So I don't. I think this is kind of a well. And let me just say one other thing, Art. That originally you were going to have to have three different sites the president would look at. They would characterize three sites, different rock formations. 1987, they decided to get rid of Texas and Washington and just stick with Nevada. But the scientists have determined, the DOE scientists have determined, that it cannot be geologically placed in Yucca Mountain. So what they're going to do, ninety percent of the Yucca Mountain will be a something to hold the nuclear waste. While I'm saying it won't be in the ground because the ground's not safe. So most people say, well, if that's the case, why do you need to do it there? You build it in the middle of New York City if you're going to put it in a case and store it away. So they've got all kinds of problems, but they're sticking their head in the sand like the ostrich and saying these problems don't exist. But American people are not going to let the stuff travel through 43 different states.
 
 [00:26:15] Art Bell:  
-About gosh, I don't know, Senator. It might have been a year ago on Good Morning America. They had this incredible, incredible demonstration. A man took some really awful nuclear waste, put it through a process while they were actually on the air on Good Morning America, and within thirty minutes had cut the amount of radiation coming from it by half. You wonder what happens to things like this. I mean, that was pretty high profile on Good Morning America. Do you know anything about that?
+About gosh, I don't know, Senator. It might have been a year ago on Good Morning America. They had this incredible, incredible demonstration. A man took some really awful nuclear waste, put it through a process while they were actually on the air on Good Morning America, and within 30 minutes had cut the amount of radiation coming from it by half. You wonder what happens to things like this. I mean, that was pretty high profile on Good Morning America. Do you know anything about that?
 
 [00:26:45] Harry Reid:  
 Mean to reduce the impact of radiation?
@@ -680,7 +680,7 @@ But again, I think what we're talking about is probably visitors. You see, we ca
 Well, they may have been coming then, as they came now, or maybe they were here in great numbers at that point. Or, gosh, who knows? This is total speculation. But what's not speculation are the artifacts.
 
 [01:23:13] Brad Steiger:  
-The artifacts, the pots, the pans, the weapons, the swords, the hats, the axes, and these incredible skeletons-some eight feet tall, some with horns, and some with double rows of teeth.
+The artifacts, the pots, the pans, the weapons, the swords, the hats, the axes, and these incredible skeletons-some 8 feet tall, some with horns, and some with double rows of teeth.
 
 [01:23:28] Art Bell:  
 Horns?
@@ -698,7 +698,7 @@ Yes, with double rows of teeth, and some in Death Valley. They were found with t
 Death Valley here, where I am, you mean? Not Death Valley?
 
 [01:23:45] Brad Steiger:  
-Yeah, Death Valley, which was once a harbor, which was once a very lush area, and they found huge skeletons there of seven feet tall females, and their spines had buds, which indicated they had tails.
+Yeah, Death Valley, which was once a harbor, which was once a very lush area, and they found huge skeletons there of 7 feet tall females, and their spines had buds, which indicated they had tails.
 
 [01:24:06] Art Bell:  
 Tails. Tails. Well, gee, there's one illusionist.
@@ -719,7 +719,7 @@ Brad, hold on. We're up at the top of the hour. Tails. The scientist says he can
 We're talking about giants. Some with horns, some with tails. Who may have been here very, very, very long ago. And when you say giants, there's something else that comes to mind, and we'll get to that in a moment. Once again, here is Brad Steiger. Brad, when you talk about giants, and you know, seven and eight feet tall giants, and I don't know about horns and tails, but giants certainly would come to mind. I mean, what are all these reports of Bigfoot? After all, if not either a relative of, a relic of, or in some way related to what we're talking about right now, what do you think?
 
 [01:27:20] Brad Steiger:  
-I think we have to think about that. That we were hoping the special would be ninety minutes long, but Discovery Learning Channel said an hour, and in the half hour you won't see. We did go into the Bigfoot giant link.
+I think we have to think about that. That we were hoping the special would be 90 minutes long, but Discovery Learning Channel said an hour, and in the half hour you won't see. We did go into the Bigfoot giant link.
 
 [01:27:41] Art Bell:  
 So unfortunately, Bigfoot suffered on the cutting room floor when he had to go to an hour.
@@ -1601,7 +1601,7 @@ Yeah, I do.
 Can you get them to me?
 
 [02:28:17] Caller 5 (John):  
-I sent the wheel to you just about ten minutes ago. Okay.
+I sent the wheel to you just about 10 minutes ago. Okay.
 
 [02:28:20] Art Bell:  
 That's

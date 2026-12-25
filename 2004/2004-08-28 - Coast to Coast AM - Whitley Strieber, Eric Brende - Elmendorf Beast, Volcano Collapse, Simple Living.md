@@ -1412,7 +1412,7 @@ Well, I before going to the main midwife's house, I my wife suggested, in the mi
 So that's what you were going to use the car for?
 
 [02:03:46] Eric Brende:  
-Well, yes, I used that car to go there, and I had to jog the last half a mile to that house and get in her horse and buggy, and it was in the middle of the night, and then come back, and luckily my wife had not given birth yet, but that took about ten minutes.
+Well, yes, I used that car to go there, and I had to jog the last half a mile to that house and get in her horse and buggy, and it was in the middle of the night, and then come back, and luckily my wife had not given birth yet, but that took about 10 minutes.
 
 [02:04:05] Art Bell:  
 Well, while you were sitting in that horse and buggy on the way back with midwife,

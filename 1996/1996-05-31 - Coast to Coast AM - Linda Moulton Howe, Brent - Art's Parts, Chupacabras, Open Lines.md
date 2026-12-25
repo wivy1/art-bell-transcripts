@@ -96,7 +96,7 @@ I've heard nine nine nine nine.
 [00:12:40] Linda Moulton Howe:  
 Yeah, the the Alcoa aluminum people will refer to it as four nines aluminum. Now, one of the small rectangles with the tiny slits in it showed about 1% manganese. So it was at least it had a trace of another element in it.
 
-And there were some very small grains of silicon, about one to two microns in diameter, attached to two of the metal fragments. But they were not alloyed within the aluminum. It was perhaps contact. This might come into contact if if the pieces had been on the ground. And
+And there were some very small grains of silicon, about 1 to 2 microns in diameter, attached to two of the metal fragments. But they were not alloyed within the aluminum. It was perhaps contact. This might come into contact if if the pieces had been on the ground. And
 
 [00:13:18] Art Bell:  
 I heard I heard the word striations too.
@@ -120,9 +120,9 @@ Yeah, that's right. And second, when the five little squares were weighed and me
 160 milligrams, okay.
 
 [00:14:44] Linda Moulton Howe:  
-And we reported that on our first report about this, and there was a very sharp listener in Denver, Pennsylvania, who faxed me and said, " If those measurements are correct, six by six by one millimeters, then and it's a 99% and above aluminum, then it should weigh ninety-seven milligrams, not a hundred and sixty. And this was based on the fact that the density of aluminum is two point seven grams per cubic centimeter.
+And we reported that on our first report about this, and there was a very sharp listener in Denver, Pennsylvania, who faxed me and said, " If those measurements are correct, six by six by one millimeters, then and it's a 99% and above aluminum, then it should weigh 97 milligrams, not a hundred and sixty. And this was based on the fact that the density of aluminum is two point seven grams per cubic centimeter.
 
-Density relates to how tightly atoms are packed into a specific space, while weight measures the whole mass of something. That's what we put in a scale to weigh. Well, density is relating to how tightly the atoms are packed into a specific space. In the case of the little squares of that specific size, six by six by one millimeters, they should have weighed ninety-seven milligrams, not a hundred and sixty. And the discrepancy in weight means that each little square's density is four point four grams per cubic centimeter, and that is one point six times more dense than one would expect for more than 99% aluminum.
+Density relates to how tightly atoms are packed into a specific space, while weight measures the whole mass of something. That's what we put in a scale to weigh. Well, density is relating to how tightly the atoms are packed into a specific space. In the case of the little squares of that specific size, six by six by one millimeters, they should have weighed 97 milligrams, not a hundred and sixty. And the discrepancy in weight means that each little square's density is four point four grams per cubic centimeter, and that is one point six times more dense than one would expect for more than 99% aluminum.
 
 [00:16:13] Art Bell:  
 Is that one point six? In other words, a hundred and sixty percent? No.
@@ -244,13 +244,13 @@ Mm-hmm.
 [00:25:22] Linda Moulton Howe:  
 When he looked at the bright silver side with the EDS, the elemental composition is greater than 95% magnesium.
 
-The other element that showed up was about 1 to 3% zinc mixed with that shiny magnesium. On the dark charcoal side, the EDS showed 60% magnesium and 40% bismuth. Well, when the lab prepared a polished cross section of this piece, this is what they found. And now we're going to go back into that mind of seeing this cake analogy that we're looking at of about 15 or so very thin layers. The microscope and the EDS showed layers of magnesium about 100 to 200 microns thick, glued or stuck together by a very thin and wavy film of bismuth that's only one to two microns thick.
+The other element that showed up was about 1 to 3% zinc mixed with that shiny magnesium. On the dark charcoal side, the EDS showed 60% magnesium and 40% bismuth. Well, when the lab prepared a polished cross section of this piece, this is what they found. And now we're going to go back into that mind of seeing this cake analogy that we're looking at of about 15 or so very thin layers. The microscope and the EDS showed layers of magnesium about 100 to 200 microns thick, glued or stuck together by a very thin and wavy film of bismuth that's only 1 to 2 microns thick.
 
 [00:26:22] Art Bell:  
 What is bismuth?
 
 [00:26:24] Linda Moulton Howe:  
-Okay, bismuth is one of the elements. It is next on the periodic chart beyond lead, therefore it is very heavy. It is not a good conductor of heat or electricity, and it has a relatively low melting temperature. And we'll get to that in just a moment. But think about these layers. That if a blood cell is seven microns in diameter, the bismuth is basically a film that is one. seventh the size of a blood cell.
+Okay, bismuth is one of the elements. It is next on the periodic chart beyond lead, therefore it is very heavy. It is not a good conductor of heat or electricity, and it has a relatively low melting temperature. And we'll get to that in just a moment. But think about these layers. That if a blood cell is 7 microns in diameter, the bismuth is basically a film that is one. seventh the size of a blood cell.
 
 [00:27:03] Art Bell:  
 My God!
@@ -364,7 +364,7 @@ To the drawings and the photo.
 Okay.
 
 [00:40:01] Linda Moulton Howe:  
-The photo he he dismissed more quickly. And if your communicator on that photograph has more information, more detailed information, how was this photo taken? From what distance are we looking at something that is six inches tall close up with a macro?
+The photo he he dismissed more quickly. And if your communicator on that photograph has more information, more detailed information, how was this photo taken? From what distance are we looking at something that is 6 inches tall close up with a macro?
 
 [00:40:19] Art Bell:  
 Yes.
@@ -701,7 +701,7 @@ No.
 The question is, do do you know of any current use for this supposed outside skin that we have? This the the way it's layered and so forth and so on. Is there any current use for that?
 
 [01:17:04] Brent:  
-Well, there may have been forty years ago for an ablative shield for spacecraft nose cones or bodies trying to maneuver through the atmosphere, the ICBMs and things like that. But it would be on the launch side. Reentry uses typically different materials, such as phenolic carbon and plastics that burn away. So here you'd have a need for a material that has structure to weather the elements and provide some sort of protection for the inner vehicle. the The way the material is laid out, you get a very poor heat conduction through the sample, and very good heat conduction along the sample. So it has a tendency to dissipate the the heat of friction through the atmosphere out over the entire surface, which is good. You want to spread that heat off the nose cone or off the leading edge of your vehicle as far back as you can, so that you can radiate it.
+Well, there may have been 40 years ago for an ablative shield for spacecraft nose cones or bodies trying to maneuver through the atmosphere, the ICBMs and things like that. But it would be on the launch side. Reentry uses typically different materials, such as phenolic carbon and plastics that burn away. So here you'd have a need for a material that has structure to weather the elements and provide some sort of protection for the inner vehicle. the The way the material is laid out, you get a very poor heat conduction through the sample, and very good heat conduction along the sample. So it has a tendency to dissipate the the heat of friction through the atmosphere out over the entire surface, which is good. You want to spread that heat off the nose cone or off the leading edge of your vehicle as far back as you can, so that you can radiate it.
 
 [01:18:11] Art Bell:  
 All right. Well, whatever all of this is, the the early thoughts were that somebody was hoaxing us and just sending us a bunch of junkyard stuff. It isn't that, is it?

@@ -533,7 +533,7 @@ Yes.
 So a person of incredible ruthlessness.
 
 [00:55:30] Andrew Killgore:  
-A a a kind of madman, really. Although with a certain obviously ability to surround himself with with this kind of security, where he has dominated a nation of twenty million people now for how many years has he been there? Well, he's been more or less a dominant force for twenty five years.
+A a a kind of madman, really. Although with a certain obviously ability to surround himself with with this kind of security, where he has dominated a nation of twenty million people now for how many years has he been there? Well, he's been more or less a dominant force for 25 years.
 
 [00:55:50] Art Bell:  
 Well, sure, lots of U.S. presidents have gone gone, and Saddam's remained in place west of the Rockies. You're on the air with Ambassador Andrew Killgore. Hi, where are you?
@@ -2588,13 +2588,13 @@ Hi. I just love your show, and you're a lifeline for me because the. Oh, I'm sor
 Right.
 
 [03:10:12] Caller 34 (Flora):  
-You You make sense of my life. With like remote viewing, I've known about that for about thirty years.
+You You make sense of my life. With like remote viewing, I've known about that for about 30 years.
 
 [03:10:19] Art Bell:  
 Well, I don't know how I make sense of your life, and I can't even make sense of my own.
 
 [03:10:23] Caller 34 (Flora):  
-Well, yeah, but I've been talking about this stuff for thirty years, and nobody believes me.
+Well, yeah, but I've been talking about this stuff for 30 years, and nobody believes me.
 
 [03:10:29] Art Bell:  
 Well, they still might not.

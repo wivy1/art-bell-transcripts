@@ -71,7 +71,7 @@ But anyway, I sure love your program, and I've ordered your books, and I love yo
 Well, thank you. You're really going to love Global Superstorm.
 
 [00:08:50] Caller 1:  
-Oh, I got to get that, but I right now my car is it's on the blink, and I'm five miles from Smith's. If you know what I mean, I walk.
+Oh, I got to get that, but I right now my car is it's on the blink, and I'm 5 miles from Smith's. If you know what I mean, I walk.
 
 [00:08:59] Art Bell:  
 You walk to Smith's?
@@ -392,7 +392,7 @@ Hi. How are you doing?
 Good. How are you? You're here in Pahrump, I take.
 
 [00:23:37] Caller 5 (Dave):  
-Yeah, this is Dave. I'm about five miles north of you right now.
+Yeah, this is Dave. I'm about 5 miles north of you right now.
 
 [00:23:41] Art Bell:  
 Okay. Hey, Dave. How are you doing in the wind?

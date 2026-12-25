@@ -90,7 +90,7 @@ This would be a few balloons too many.
 Yeah, I'd say so.
 
 [00:09:08] Art Bell (recording):  
-But see, my dream was always to sort of hover, maybe a hundred feet above the trees, or something like fifty feet above the tree level, something like that.
+But see, my dream was always to sort of hover, maybe a hundred feet above the trees, or something like 50 feet above the tree level, something like that.
 
 [00:09:17] Mark Barry (recording):  
 That was his intentions. In fact, if you read my website, it talks exactly about that. How he his plan was to lazily float around the L.A. area.
@@ -1265,7 +1265,7 @@ Yes.
 Okay.
 
 [01:18:28] Gary E. Schwartz:  
-But here's the critical thing in this experiment: for the first ten minutes, the sitter doesn't say a word, and John's not allowed to talk to them.
+But here's the critical thing in this experiment: for the first 10 minutes, the sitter doesn't say a word, and John's not allowed to talk to them.
 
 [01:18:39] Art Bell:  
 They just sit there and stare at each other.

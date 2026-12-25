@@ -478,7 +478,7 @@ I am a science journalist in Philadelphia, and I have been trying to identify so
 Uh-huh. And
 
 [00:44:59] Linda Moulton Howe (recording):  
-I I was referenced to Sandia from many people as being possibly an area that might have more information about this than I've been able to find out so far. And I'll tell you what we've learned, and then maybe you could give me your insights. They have two pieces that are approximately one and a half inches long, by about one inch wide, and the thickness is approximately two to three millimeters because it is not perfectly even. Then, in a scanning electron microscope EDS analysis so far, it is made up of fifteen or twenty layers alternating this way, one to two microns of what appears so far to be pure bismuth, and the next layer is 100 to 200 microns of magnesium zinc, and the percentage of magnesium zinc appears at this point. They're going to do some more refined analysis to be approximately 95 to 96% magnesium, and maybe 3% or so zinc. That's why they're going to do some more analysis because they're a little puzzled.
+I I was referenced to Sandia from many people as being possibly an area that might have more information about this than I've been able to find out so far. And I'll tell you what we've learned, and then maybe you could give me your insights. They have two pieces that are approximately one and a half inches long, by about one inch wide, and the thickness is approximately 2 to 3 millimeters because it is not perfectly even. Then, in a scanning electron microscope EDS analysis so far, it is made up of fifteen or twenty layers alternating this way, 1 to 2 microns of what appears so far to be pure bismuth, and the next layer is 100 to 200 microns of magnesium zinc, and the percentage of magnesium zinc appears at this point. They're going to do some more refined analysis to be approximately 95 to 96% magnesium, and maybe 3% or so zinc. That's why they're going to do some more analysis because they're a little puzzled.
 
 [00:46:14] Unknown Speaker 2 (recording):  
 Yeah.
@@ -1313,7 +1313,7 @@ You're a hard got to get through to.
 Yes, sir. What? Where are you, by the way?
 
 [01:24:03] Caller 24:  
-Well, I live in the country. I guess the town you might know would be Nebraska City. Sure. South of Omaha, fifty, sixty miles.
+Well, I live in the country. I guess the town you might know would be Nebraska City. Sure. South of Omaha, 50, 60 miles.
 
 [01:24:11] Art Bell:  
 Oh, absolutely.
@@ -1361,7 +1361,7 @@ I can be 50, 60 miles from it from Omaha and not even get it. It's just over or 
 No, there is a reason. Generally, directional 50,000-watters go north and south. Not always, but a general rule is they do. So if you travel east or west, you would tend to lose them very quickly. Traveling north or south, you might hold on to them for thousands of miles.
 
 [01:25:56] Caller 24:  
-Oh, that must be the reason because I do. I go east of Omaha, you know, an hour or two, and as soon as I get forty miles or so east, it just like it disappears.
+Oh, that must be the reason because I do. I go east of Omaha, you know, an hour or two, and as soon as I get 40 miles or so east, it just like it disappears.
 
 [01:26:05] Art Bell:  
 That's right. Well,

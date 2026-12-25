@@ -2264,7 +2264,7 @@ I'll give you a better one.
 Yeah.
 
 [02:42:53] Art Bell:  
-When I was on the island of Okinawa, I spent ten years there, and I worked in radio for the only commercial broadcast rock and roll station in the Far East, the only one that ever existed, in fact.
+When I was on the island of Okinawa, I spent 10 years there, and I worked in radio for the only commercial broadcast rock and roll station in the Far East, the only one that ever existed, in fact.
 
 [02:43:05] Caller 17 (James):  
 Uh huh.

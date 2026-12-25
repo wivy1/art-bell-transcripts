@@ -3792,7 +3792,7 @@ Yeah, I didn't know that.
 Well, it's true.
 
 [02:38:17] Caller 48 (Roger):  
-Yeah, I went to get it out today. I gave my money, and I have to wait five days to get my .357 Magnum back, which I've owned for almost fifteen years.
+Yeah, I went to get it out today. I gave my money, and I have to wait five days to get my .357 Magnum back, which I've owned for almost 15 years.
 
 [02:38:28] Art Bell:  
 I know it's lunacy, isn't it?

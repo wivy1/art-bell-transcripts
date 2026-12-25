@@ -158,7 +158,7 @@ Right.
 You know, it's not like it is down in this part of the world. You might really encounter something. So she shined the flashlight. First, the reason they, as soon as they stopped before she did the flashlight, they saw a triangle of stars in the sky, which were moving slowly along, and it immediately, as soon as I heard her say that to me, I knew what was going to happen because that triangle of stars-it means that these little gray guys are coming. That's what it always-I mean, they often, not always, but they often show up with this triangular formation and these groups of three that are so much a part of what they do. Anyway, they see the triangle of stars, and they're not really thinking UFO at all. They're just-it's unusual-and they, she turns on the flashlight to check the area so that to be sure that they're safe. And to her horror, they see off in the brush beside the road, five sets of eyes glowing bright green, slanted eyes, about four feet off the ground, and they were absolutely flabbergasted and terrified. They could see the bulbous gray head of one of these creatures, and they started to move. And they were just beside themselves. They were screaming, "Get back in the car!" They couldn't move quickly. They were like slowed down somehow. They got back in the car and drove home. Now you notice I didn't say they were abducted or anything, right?
 
 [00:16:20] Whitley Strieber:  
-It was totally seamless. Problem is that instead of the one or two minutes passing that should have passed, thirty-five minutes had mysteriously disappeared from their lives.
+It was totally seamless. Problem is that instead of the one or two minutes passing that should have passed, 35 minutes had mysteriously disappeared from their lives.
 
 [00:16:33] Art Bell:  
 Well, you said they began to slow down as if time had slowed.
@@ -378,7 +378,7 @@ Because they obviously want this to be secret, and they, in order to do it in a 
 Yes.
 
 [00:35:37] Whitley Strieber:  
-Thirty-six hours of testing, the machine never found it. We recalibrated, tested the machine again and again. That piece of iron was X-ray invisible.
+36 hours of testing, the machine never found it. We recalibrated, tested the machine again and again. That piece of iron was X-ray invisible.
 
 [00:35:48] Art Bell:  
 Why? Iron is not invisible.

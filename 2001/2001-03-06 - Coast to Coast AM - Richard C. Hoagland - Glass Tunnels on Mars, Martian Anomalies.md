@@ -439,7 +439,7 @@ If you look at the left-hand side, that's the full MGS image.
 Yes.
 
 [00:27:42] Richard C. Hoagland:  
-Which is about oh three miles wide and maybe twelve miles long. So just take a ruler and measure it, and you can get the width. The tunnel, the feature we're focusing in on in the close-up on the right, is about 600 feet wide, and it's around 4,500 to 5,000 feet long. All right, at an image scale of 3 meters per pixel. So we're looking at a very large structure. Now, what makes it stand out in my mind as soon as I saw it, and I was going through this 60,000 images that Malin had dumped, and I didn't pick this image at random. I was actually beginning to do a survey around Cydonia.
+Which is about oh three miles wide and maybe 12 miles long. So just take a ruler and measure it, and you can get the width. The tunnel, the feature we're focusing in on in the close-up on the right, is about 600 feet wide, and it's around 4,500 to 5,000 feet long. All right, at an image scale of 3 meters per pixel. So we're looking at a very large structure. Now, what makes it stand out in my mind as soon as I saw it, and I was going through this 60,000 images that Malin had dumped, and I didn't pick this image at random. I was actually beginning to do a survey around Cydonia.
 
 [00:28:24] Art Bell:  
 Yes.
@@ -475,7 +475,7 @@ That back when Mars had oceans and atmosphere and was warm and wet, as the geolo
 Right?
 
 [00:30:02] Richard C. Hoagland:  
-So I'm looking at these images, and they're little tiny strips. You know, I mean, 12 miles by two miles is a very small area. So I'm looking at this and popping them up and enlarging them, and suddenly my eye falls on this crack at the bottom of one of these images, out to the northwest of Cydonia, and I enlarged it, and there was this whopping big… it looked like the Lincoln Tunnel.
+So I'm looking at these images, and they're little tiny strips. You know, I mean, 12 miles by 2 miles is a very small area. So I'm looking at this and popping them up and enlarging them, and suddenly my eye falls on this crack at the bottom of one of these images, out to the northwest of Cydonia, and I enlarged it, and there was this whopping big… it looked like the Lincoln Tunnel.
 
 [00:30:30] Art Bell:  
 Lincoln Tunnel.
@@ -955,7 +955,7 @@ And then on the right, we have a close-up of the front of it.
 Yes.
 
 [00:49:55] Richard C. Hoagland:  
-That teardrop shape is about two miles long, and that structure is absolutely not geology. There's no geological mechanism that Ron or anybody else has come up with to explain that. The closest we could come were some kind of organic remains, like bone structures, or if you do thin sections of oh, and that's where the plasma is generated.
+That teardrop shape is about 2 miles long, and that structure is absolutely not geology. There's no geological mechanism that Ron or anybody else has come up with to explain that. The closest we could come were some kind of organic remains, like bone structures, or if you do thin sections of oh, and that's where the plasma is generated.
 
 [00:50:23] Art Bell:  
 Yes.
@@ -967,7 +967,7 @@ White blood cells and all that,
 Right?
 
 [00:50:26] Richard C. Hoagland:  
-This damn thing looked like something that I would never have imagined I would ever see on Mars. Certainly not on this scale, two miles long. It looked biological. So I'm looking at this, and Mike and I are discussing it, and you know, Robin looked at it, and you know, with her medical background, she instantly realized it looked much more biological.
+This damn thing looked like something that I would never have imagined I would ever see on Mars. Certainly not on this scale, 2 miles long. It looked biological. So I'm looking at this, and Mike and I are discussing it, and you know, Robin looked at it, and you know, with her medical background, she instantly realized it looked much more biological.
 
 [00:50:47] Art Bell:  
 It does kind of look that way, but I'm not sure I can make that jump.

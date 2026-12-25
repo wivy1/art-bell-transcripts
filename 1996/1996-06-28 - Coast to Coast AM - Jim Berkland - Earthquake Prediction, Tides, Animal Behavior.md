@@ -251,7 +251,7 @@ Which is the second full moon in a single month, and it's only eight hours, I gu
 Eighteen hours.
 
 [00:18:53] Jim Berkland:  
-And this is producing tides all up and down the coast that will be the highest of the year, and the tide changes from high to low in just a six-hour period, and as this water comes sweeping up the estuaries and the bays, each foot of water weighs nearly one million tons per square mile.
+And this is producing tides all up and down the coast that will be the highest of the year, and the tide changes from high to low in just a six-hour period, and as this water comes sweeping up the estuaries and the bays, each foot of water weighs nearly 1,000,000 tons per square mile.
 
 [00:19:11] Art Bell:  
 All right.
@@ -849,7 +849,7 @@ I don't know if it relates at all, but I just have to think of that when you wer
 Please.
 
 [00:59:07] Art Bell:  
-And what people will do when we take calls is they will ask you about their area, inevitably, selfishly, wanting to know, and I don't blame them a bit. So I'm going to get the jump on them. I happen to live out here in southern Nevada. I live about sixty-five miles west of Las Vegas, about eight miles from the California border, not far from what's called Area 51, and I think I live in a pretty cool, earthquake-proof place. But I, I don't do it. That's
+And what people will do when we take calls is they will ask you about their area, inevitably, selfishly, wanting to know, and I don't blame them a bit. So I'm going to get the jump on them. I happen to live out here in southern Nevada. I live about 65 miles west of Las Vegas, about 8 miles from the California border, not far from what's called Area 51, and I think I live in a pretty cool, earthquake-proof place. But I, I don't do it. That's
 
 [00:59:34] Jim Berkland:  
 Why Yucca Mountain was selected as a site for the nuclear waste repository site.
@@ -2048,7 +2048,7 @@ Sure. Well, I've been doing it monthly, but this one just happens to be the most
 like that's right. All the all the firecrackers.
 
 [02:14:55] Jim Berkland:  
-Yeah, drives them batty. Our family had ripped out our screen door a few years ago on the evening of the Fourth of July. I raised in the country, and I know what hunting dogs do. Young dogs go out and they hear a volley of shots, and they go ki-yi-ing away, and you might, might run for twenty miles.
+Yeah, drives them batty. Our family had ripped out our screen door a few years ago on the evening of the Fourth of July. I raised in the country, and I know what hunting dogs do. Young dogs go out and they hear a volley of shots, and they go ki-yi-ing away, and you might, might run for 20 miles.
 
 [02:15:09] Art Bell:  
 I had a golden retriever, Jim. Supposed to be a hunting dog, right? At the slightest gunshot, would go and get into bathtub and not get out.
@@ -2884,7 +2884,7 @@ Yeah,
 Really bad.
 
 [02:55:00] Jim Berkland:  
-And it was doing that ten years ago, I guess, 1980, when they had a series of six magnitude quakes at the same time as Mount St. Helens erupted, and I think there was some relationship there.
+And it was doing that 10 years ago, I guess, 1980, when they had a series of six magnitude quakes at the same time as Mount St. Helens erupted, and I think there was some relationship there.
 
 [02:55:13] Art Bell:  
 I wouldn't like that. I wouldn't like ground swelling. West of the Rockies, you're on the air with Jim Berkland. Hi.

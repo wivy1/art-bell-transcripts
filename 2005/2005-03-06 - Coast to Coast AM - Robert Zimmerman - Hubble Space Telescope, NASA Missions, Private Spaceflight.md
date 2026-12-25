@@ -890,7 +890,7 @@ They haven't lost that generation for decades in terms of science education and 
 Right.
 
 [00:58:32] Robert Zimmerman:  
-Going to Mars, we have had a terrible gap in engineers now for the last fifteen years.
+Going to Mars, we have had a terrible gap in engineers now for the last 15 years.
 
 [00:58:37] Art Bell:  
 Man, I just -
@@ -1148,7 +1148,7 @@ They have tested and have actually done some tests that can do some science, rea
 Pretty good.
 
 [01:25:28] Robert Zimmerman:  
-You know, tens of thousands of recharges. I can't even give you the number, and they work, but they slowly, the slow decline, and they, they've based on the decline, they think they're going to fail sometime. They originally used to say '08, now they're beginning to say we might actually be able to stretch it to '09. They're really working that well. Now the gyros, if the gyros fail, you can't do science, but you can put the telescope in safe mode and bring it back to life. If the batteries fail within fifteen minutes, it becomes a pile of junk because they need to heat the structure of Hubble to keep it precise. Once the batteries are gone, they don't have the power to heat it, and basically the hot and cold of orbits would just tear it up.
+You know, tens of thousands of recharges. I can't even give you the number, and they work, but they slowly, the slow decline, and they, they've based on the decline, they think they're going to fail sometime. They originally used to say '08, now they're beginning to say we might actually be able to stretch it to '09. They're really working that well. Now the gyros, if the gyros fail, you can't do science, but you can put the telescope in safe mode and bring it back to life. If the batteries fail within 15 minutes, it becomes a pile of junk because they need to heat the structure of Hubble to keep it precise. Once the batteries are gone, they don't have the power to heat it, and basically the hot and cold of orbits would just tear it up.
 
 [01:26:06] Art Bell:  
 Can the batteries be replaced?

@@ -373,7 +373,7 @@ And he lived through that. Guy's really strange, man. I'm telling you, you know,
 He was now. Now wait a minute. All the rest of it possible, but when you get hit by a train, you're done.
 
 [00:39:38] Caller 5:  
-Well, that's what you'd think. He was trying to, you know, like the barriers to come down. When he tried to run through it, and actually tried to like beat the train, and he got carried down the track like some three hundred feet or so.
+Well, that's what you'd think. He was trying to, you know, like the barriers to come down. When he tried to run through it, and actually tried to like beat the train, and he got carried down the track like some 300 feet or so.
 
 [00:39:49] Art Bell:  
 Oh my God!
@@ -1939,7 +1939,7 @@ Yes, sir. Huh. That's when they're having problems with the rotors and had to ke
 And you were in it.
 
 [01:54:55] Caller 23:  
-Mm-hmm. I just took my break from tank driving for eighteen hours, and just jumped in there. And some semi came after us, aimed right at us. And after we bounced around a quarter mile down the roadies out there, I killed Americans. I killed Americans. And if I could have got up, I would have. Never mind.
+Mm-hmm. I just took my break from tank driving for 18 hours, and just jumped in there. And some semi came after us, aimed right at us. And after we bounced around a quarter mile down the roadies out there, I killed Americans. I killed Americans. And if I could have got up, I would have. Never mind.
 
 [01:55:19] Art Bell:  
 Clocked him at least, yeah. Oh.
@@ -2515,7 +2515,7 @@ And the bathroom was big enough to where, if he was sitting on the toilet or any
 You'd have seen, yeah.
 
 [02:29:10] Caller 32:  
-Yeah, and there was nothing there, so I opened up the door, and there was nobody in there at all. You know. And I was like, that kind of freaked me out. And then other time, my bus stop when I was a little kid was across the street, and I went, I was sitting over there, and I looked back, and my mom sitting, standing out on the porch with her arms folded, watching me, and I wave at her and everything. She didn't wave, you know, kind of acknowledged that I wasn't there, but she stared at me, and I saw her for probably about ten minutes. And the bus came, picked me up, took me to school. I came home and asked my mom, I go, why were you watching me? You know, why were you staring at me? She's like, I wasn't watching you. It was never her. Kind of trippy, huh?
+Yeah, and there was nothing there, so I opened up the door, and there was nobody in there at all. You know. And I was like, that kind of freaked me out. And then other time, my bus stop when I was a little kid was across the street, and I went, I was sitting over there, and I looked back, and my mom sitting, standing out on the porch with her arms folded, watching me, and I wave at her and everything. She didn't wave, you know, kind of acknowledged that I wasn't there, but she stared at me, and I saw her for probably about 10 minutes. And the bus came, picked me up, took me to school. I came home and asked my mom, I go, why were you watching me? You know, why were you staring at me? She's like, I wasn't watching you. It was never her. Kind of trippy, huh?
 
 [02:29:49] Art Bell:  
 Yeah.
@@ -2887,7 +2887,7 @@ It's dark, so I'm carrying the garbage out, and right as I walk out the garage, 
 Yeah, I know the feeling.
 
 [02:44:14] Caller 38:  
-And the house that's next to me is vacant, and for some reason, the realtor has got all the lights on and everything. And as I'm carrying the garbage cans out, I see this image. This is a big boy pass between me. It's probably about fifty yards away, and he's like screaming, "Ooh!" And was not human.
+And the house that's next to me is vacant, and for some reason, the realtor has got all the lights on and everything. And as I'm carrying the garbage cans out, I see this image. This is a big boy pass between me. It's probably about 50 yards away, and he's like screaming, "Ooh!" And was not human.
 
 [02:44:57] Art Bell:  
 What do you? And so, what do you think it was?

@@ -260,7 +260,7 @@ Oh, it's just overwhelming, and I was able to. She was here long enough during t
 Okay, exactly. Describe, Sarah.
 
 [00:12:23] Tom:  
-Well, she was about four feet tall. Appeared to be a young girl, child, maybe six, seven, eight years old. Wearing what I would consider to be nineteenth-century clothing, kind of like Little House on a Prairie type of dresses. She had long brown hair and she had brown eyes.
+Well, she was about 4 feet tall. Appeared to be a young girl, child, maybe six, seven, eight years old. Wearing what I would consider to be nineteenth-century clothing, kind of like Little House on a Prairie type of dresses. She had long brown hair and she had brown eyes.
 
 [00:12:42] Art Bell:  
 Wow. And she was there for how long? Just an instant?
@@ -497,7 +497,7 @@ Solid, like I like to call it, within that bag of salt water.
 Okay, that's right.
 
 [00:24:53] Tom:  
-And appeared to be about four feet tall, young girl, maybe six or seven years old, long brown hair and dark eyes, and was wearing what I would consider to be nineteenth-century clothing that a young girl would wear.
+And appeared to be about 4 feet tall, young girl, maybe six or seven years old, long brown hair and dark eyes, and was wearing what I would consider to be nineteenth-century clothing that a young girl would wear.
 
 [00:25:11] Art Bell:  
 Did she have any expression on her face?
@@ -770,7 +770,7 @@ Hey, listen, I've had an experience. And first off, I want to tell you that befo
 Sure, it is.
 
 [00:53:29] Caller 3 (Steve):  
-But I left during the day, so I wasn't too concerned. Well, when I left, there was a little bit of fog in Manhattan Beach, not much. I drove all the way there, no problem. Went to the party, left about two, and it was the thickest fog out that I'd ever seen. I've lived in Frisco, up and down the coast. I mean, you couldn't see twenty feet in front of you.
+But I left during the day, so I wasn't too concerned. Well, when I left, there was a little bit of fog in Manhattan Beach, not much. I drove all the way there, no problem. Went to the party, left about two, and it was the thickest fog out that I'd ever seen. I've lived in Frisco, up and down the coast. I mean, you couldn't see 20 feet in front of you.
 
 [00:53:53] Art Bell:  
 Been there, yeah.
@@ -2796,7 +2796,7 @@ And there was a there. It was like a thrumming noise.
 But are you describing it as a craft?
 
 [02:38:36] Caller 29 (Ken):  
-It was a craft. It was about maybe six feet off the floor with nothing but umbilicals that were attached to the top of it.
+It was a craft. It was about maybe 6 feet off the floor with nothing but umbilicals that were attached to the top of it.
 
 [02:38:45] Art Bell:  
 Oh.

@@ -1010,10 +1010,10 @@ Well, I can tell you the most common illustration of this other energy field of 
 Well, is that is that precognition, or did you cause Bill to call you?
 
 [01:21:01] Robert Monroe:  
-You caused him to call. You were thinking on his on in his energy field, and you imprinted him. And I must have had that happen, oh, at least five hundred times in the last fifty years.
+You caused him to call. You were thinking on his on in his energy field, and you imprinted him. And I must have had that happen, oh, at least five hundred times in the last 50 years.
 
 [01:21:15] Art Bell:  
-And in the last fifty years, how frequently have you sat down and wondered about the ethics of that?
+And in the last 50 years, how frequently have you sat down and wondered about the ethics of that?
 
 [01:21:20] Robert Monroe:  
 Well, that's a good question, isn't it?

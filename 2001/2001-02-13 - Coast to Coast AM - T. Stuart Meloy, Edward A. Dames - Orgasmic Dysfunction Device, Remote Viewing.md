@@ -656,7 +656,7 @@ Oh, you're on Maui.
 Yes, a former home of yours, if I'm not mistaken.
 
 [00:48:51] Art Bell:  
-That's right. I lived on Maui for six months. It was a poor choice. I was coming back from the island of Oahu, where I'd spent about ten years, and I decided to stop on Maui, like I hadn't had enough island punishment, you know. Spent six months there, and Maui was not all that developed then, and it was a it was paradise. However, after you'd been to the beaches the first twenty or thirty times, fifty times, there wasn't a lot else. Now, now I understand Maui is quite something.
+That's right. I lived on Maui for six months. It was a poor choice. I was coming back from the island of Oahu, where I'd spent about 10 years, and I decided to stop on Maui, like I hadn't had enough island punishment, you know. Spent six months there, and Maui was not all that developed then, and it was a it was paradise. However, after you'd been to the beaches the first twenty or thirty times, fifty times, there wasn't a lot else. Now, now I understand Maui is quite something.
 
 [00:49:22] Ed Dames:  
 Oh yeah, it's very developed. The traffic problem is a problem now. In fact, I was hit on my bicycle the other day. It had stitches in my hand, and the fourth time I had my bicycle totaled, two of them here on the island. So I think I'll walk from now on.

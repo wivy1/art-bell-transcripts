@@ -780,7 +780,7 @@ Well, what's been found off the coast of India? You have two separate sites. You
 Gee whiz, just like in Cuba,
 
 [01:22:09] Graham Hancock:  
-Just like in Cuba. Side scan sonar. However, it's gone a lot further than that. So back in May last year, they were doing this survey and they started to notice very regular geometric geometrical formations on the seabed. They had geologists with them and they just couldn't understand what these things were. They were about 120 feet down, and they were very extensive. And they focused their survey in that area, followed this up, and they found that what they seemed to be sitting on top of were two cities, roughly five miles long and about a mile wide, laid out alongside of ancient riverbeds parallel to each other but about fifteen miles apart. And to give a sense of the size of these cities, if you added them both together, you would have a city the size of Manhattan.
+Just like in Cuba. Side scan sonar. However, it's gone a lot further than that. So back in May last year, they were doing this survey and they started to notice very regular geometric geometrical formations on the seabed. They had geologists with them and they just couldn't understand what these things were. They were about 120 feet down, and they were very extensive. And they focused their survey in that area, followed this up, and they found that what they seemed to be sitting on top of were two cities, roughly 5 miles long and about a mile wide, laid out alongside of ancient riverbeds parallel to each other but about 15 miles apart. And to give a sense of the size of these cities, if you added them both together, you would have a city the size of Manhattan.
 
 [01:22:56] Art Bell:  
 My God.

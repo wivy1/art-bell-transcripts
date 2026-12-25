@@ -92,7 +92,7 @@ I am absolutely certain of that. Yes, I am. Atlantis should begin to rise very s
 Really, what would we detect first, Doctor?
 
 [00:12:22] Wendy Lockwood:  
-Well, I've heard various stories. My teacher, my guru, told me that the first thing that would rise would be the twenty miles square pyramid that's on the island of Unal. That would be the first to rise, and that will be would be a sight to behold in itself.
+Well, I've heard various stories. My teacher, my guru, told me that the first thing that would rise would be the 20 miles square pyramid that's on the island of Unal. That would be the first to rise, and that will be would be a sight to behold in itself.
 
 [00:12:42] Art Bell:  
 It certainly would. Atlantis was then a real place. What I hardly even know where to go here. What sank Atlantis? Was it as I suggested?
@@ -908,7 +908,7 @@ Okay, I did give methods of proof. I told you to get out there and research, and
 All right, where does a beginner begin?
 
 [01:03:06] Wendy Lockwood:  
-Well, you go. You just go to your public library. And start studying Atlantis, ancient civilizations. Study Thoth, the Atlantean. Study the ancient. A lot of the ancient mythology. In fact, all ancient mythology is based upon truth, and it's the way they preserved the truth down through the aeons of time. But you have to go into the ancient history teachings. You have to. You have. You can't be afraid of the metaphysical teachings. You can't be. You have to be incredibly brave, courageous, and don't let your religious calling get in your way. If it's strong enough, it won't interfere anyway. So, that I mean, I give you many good methods. I won't. I wouldn't believe anything that I did not prove for myself. I've been in this work for forty years. I've studied extremely deeply every day. I have my nose in studies.
+Well, you go. You just go to your public library. And start studying Atlantis, ancient civilizations. Study Thoth, the Atlantean. Study the ancient. A lot of the ancient mythology. In fact, all ancient mythology is based upon truth, and it's the way they preserved the truth down through the aeons of time. But you have to go into the ancient history teachings. You have to. You have. You can't be afraid of the metaphysical teachings. You can't be. You have to be incredibly brave, courageous, and don't let your religious calling get in your way. If it's strong enough, it won't interfere anyway. So, that I mean, I give you many good methods. I won't. I wouldn't believe anything that I did not prove for myself. I've been in this work for 40 years. I've studied extremely deeply every day. I have my nose in studies.
 
 [01:04:00] Art Bell:  
 All right. If I were to come to you and I say, I all right, fine. I want to investigate this. I do want to learn more. Give me the title of the first book I ought to read.
@@ -1782,7 +1782,7 @@ Yeah, they're tearing apart a bridge right now.
 And you swear on all that's holy that you don't know this guy. You just came down there.
 
 [01:47:49] Caller 12:  
-I'm listening to you on the radio. I'm wondering, are you going to have another repeat tonight? I think. Well, is this a repeat? I just kind of came into it. Now wait a minute. The day before yesterday, you were talking about these things. Now the guy, I walk up to the guy. He says, "Yeah, I'm the guy," and he hands me one. He made it in front of my eyes. He hands me one. There's another guy who came about eight miles. He was handed another one. So this is for real.
+I'm listening to you on the radio. I'm wondering, are you going to have another repeat tonight? I think. Well, is this a repeat? I just kind of came into it. Now wait a minute. The day before yesterday, you were talking about these things. Now the guy, I walk up to the guy. He says, "Yeah, I'm the guy," and he hands me one. He made it in front of my eyes. He hands me one. There's another guy who came about 8 miles. He was handed another one. So this is for real.
 
 [01:48:14] Art Bell:  
 All right. It's strange.
@@ -2841,7 +2841,7 @@ Let me ask you this, ma'am.
 Okay.
 
 [02:29:50] Mr. Fidget:  
-If if you had been born and showed up in life, and by the time you were four, your parents hit the road, and by the time you were ten, you'd been to school in five states more than once, and then you had three sets of foster parents plus your real parents, and then the last set kicked you out when you were sixteen. You spent ten years on the road, on the street, learning lessons of life the hard way. Wouldn't you feel a little bit ambiguous?
+If if you had been born and showed up in life, and by the time you were four, your parents hit the road, and by the time you were ten, you'd been to school in five states more than once, and then you had three sets of foster parents plus your real parents, and then the last set kicked you out when you were sixteen. You spent 10 years on the road, on the street, learning lessons of life the hard way. Wouldn't you feel a little bit ambiguous?
 
 [02:30:10] Caller 18 (Marcia):  
 Oh, I tell you what. Ah, that almost describes my husband's life.
@@ -3273,7 +3273,7 @@ The two rings and all the links in between.
 Yeah.
 
 [02:53:38] Mr. Fidget:  
-Yeah, that's the one my mom used to quit smoking after twenty nine years smoking every day.
+Yeah, that's the one my mom used to quit smoking after 29 years smoking every day.
 
 [02:53:42] Art Bell:  
 Is that right?
@@ -3906,7 +3906,7 @@ How you doing?
 Real good, and thank you for.
 
 [03:12:19] Art Bell:  
-Why would you drive forty miles?
+Why would you drive 40 miles?
 
 [03:12:22] Caller 27 (Perry):  
 Well, it was really interesting, and this gentleman, Mr. Fidget, here is a very interesting person. We're standing in a parking lot, as you well know, in the middle of the night at four to three in the morning. And I have my twelve-year-old boy with me. It was his idea, by the way. We're parked up top of my. And he said, "Dad, come on, let's go see Mr. Fidget." Yeah, can you say hello to my real question? Second, come here. His name's
@@ -4179,7 +4179,7 @@ It needs to be studied, and I put the call out there. Hey, I'm available to prov
 Yeah, I wish you could really get it out quick, but it sounds like something everybody.
 
 [03:19:13] Mr. Fidget:  
-I'm working on it, and after this broadcast, I am very confident that many circumstances will come to bear that I could not even have imagined, forty eight hours ago.
+I'm working on it, and after this broadcast, I am very confident that many circumstances will come to bear that I could not even have imagined, 48 hours ago.
 
 [03:19:22] Caller 31 (Susan):  
 Well, I'm gonna write you and see if I can't help in, I don't know, producing them, getting them out there, but just for kids' sake. Exactly. I want to say, you know, I listen to you almost every single night.

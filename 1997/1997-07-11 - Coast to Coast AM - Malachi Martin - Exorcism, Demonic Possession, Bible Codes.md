@@ -215,7 +215,7 @@ All right. I want to ask you about something very recent on the horizon, Father.
 Yes,
 
 [00:33:45] Art Bell:  
-And he has for thirty years been working on the ancient Aramaic.
+And he has for 30 years been working on the ancient Aramaic.
 
 [00:33:50] Malachi Martin:  
 Yes,

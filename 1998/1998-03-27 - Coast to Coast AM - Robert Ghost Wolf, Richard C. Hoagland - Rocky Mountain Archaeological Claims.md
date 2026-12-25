@@ -1459,7 +1459,7 @@ Well, they would go to a different site. They would go to a different area. We w
 Oh, quite a large area.
 
 [02:28:28] Robert Ghost Wolf:  
-And we're talking about a couple of, you know, probably the whole site is probably a good two, three mile area.
+And we're talking about a couple of, you know, probably the whole site is probably a good 2, 3 mile area.
 
 [02:28:38] Art Bell:  
 All right. So obviously a lot more research has got to be done. But look, I'm telling you folks, we're at the top of the hour. We're going to break here. Get up to my website and take a look. I believe it's cleared enough. You can get in now at `www.artbell.com`. Scroll down to Robert Ghost Wolf's name. Click on the link, and you won't believe your eyes. We'll be right back.

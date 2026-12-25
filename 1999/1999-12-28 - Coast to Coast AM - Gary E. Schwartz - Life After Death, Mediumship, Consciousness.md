@@ -173,7 +173,7 @@ What's that?
 What is the essence of the article?
 
 [00:37:27] Caller 3 (Jason):  
-It says that at least three people. It mentions at least three people noticed. Quote: a large object on fire, that was flying across the sky with sparks behind it. They said it landed in the marsh behind a boat launch, and apparently set the marsh on fire. That caused a fire that was a mile wide. I mean, I'm amazed. I live less than ten miles from here.
+It says that at least three people. It mentions at least three people noticed. Quote: a large object on fire, that was flying across the sky with sparks behind it. They said it landed in the marsh behind a boat launch, and apparently set the marsh on fire. That caused a fire that was a mile wide. I mean, I'm amazed. I live less than 10 miles from here.
 
 [00:37:51] Art Bell:  
 How do you set a marsh on fire?
@@ -2267,7 +2267,7 @@ It's a very interesting question. The answer is, we have no data on that. In ord
 I would like to also suggest that you do a variable experiment on those religious traditions which encourage or use spiritual contact versus those which are closed to it. You might find some interesting variations.
 
 [03:17:47] Art Bell:  
-Oh, wonderful question. It is, for example, the I lived in Japan, Okinawa, actually, for ten years, for a decade, and their religion consists of primarily of ancestor worship.
+Oh, wonderful question. It is, for example, the I lived in Japan, Okinawa, actually, for 10 years, for a decade, and their religion consists of primarily of ancestor worship.
 
 [03:18:00] Gary E. Schwartz:  
 Which group is this?

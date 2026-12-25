@@ -437,7 +437,7 @@ Yes.
 Couldn't get my garden up.
 
 [00:31:10] Art Bell:  
-Yeah, I'll tell you, it's the same here right now. As you know, it's been in the news a lot. Southern California is being drenched with storm after storm after storm, and we're getting here in the desert where we had two inches the other day. I'll tell you what, two inches in the desert is like pouring water on marble. You know, it doesn't sink in. It just sort of swashes around, and so we get flooding. It's not good. Anyway-
+Yeah, I'll tell you, it's the same here right now. As you know, it's been in the news a lot. Southern California is being drenched with storm after storm after storm, and we're getting here in the desert where we had 2 inches the other day. I'll tell you what, 2 inches in the desert is like pouring water on marble. You know, it doesn't sink in. It just sort of swashes around, and so we get flooding. It's not good. Anyway-
 
 [00:31:35] Caller 6 (Lena):  
 I was lucky enough once back in 1996 to travel in your area there near Las Vegas and down to Mexico, and I seen areas where the road was just washed out.
@@ -2633,7 +2633,7 @@ Stephen.
 Stephen, welcome to Coast to Coast AM Prediction Show. Where are you, Stephen?
 
 [02:19:20] Caller 40 (Stephen):  
-Lynden, Washington, three miles from Canada.
+Lynden, Washington, 3 miles from Canada.
 
 [02:19:22] Art Bell:  
 Excellent. Okay, and you have come to us with a vision of something.

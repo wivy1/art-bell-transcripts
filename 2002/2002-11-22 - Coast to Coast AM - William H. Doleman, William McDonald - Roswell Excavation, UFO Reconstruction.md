@@ -146,7 +146,7 @@ Well, I've got the archaeologist Sci Fi hat on tonight. Fascinating man, Dr. Bil
 Doctor, welcome back. You were talking about small animals, how they burrow.
 
 [00:24:02] William H. Doleman:  
-The process is known to archaeologists and biologists as bioturbation, and there's actually an awful lot of research into the degree to which bioturbation affects artifacts on the surface and in the ground, and it's a subject of great interest to archaeologists, obviously, because they want to know how much the things that they're digging up have been messed with by animals and moved around. Yeah, you know, if you basically if you could sort of do a high speed video, you know, one of those time lapse videos of the desert surface over the say for the period of 55 years we're talking about, you know, it would look like a giant dust cloud because these guys are kicking up dirt and digging it up on a regular basis, and archaeologists have actually even gone out, buried things, and then waited ten years and gone back to see how much they've moved around, and they've often moved around an awful lot.
+The process is known to archaeologists and biologists as bioturbation, and there's actually an awful lot of research into the degree to which bioturbation affects artifacts on the surface and in the ground, and it's a subject of great interest to archaeologists, obviously, because they want to know how much the things that they're digging up have been messed with by animals and moved around. Yeah, you know, if you basically if you could sort of do a high speed video, you know, one of those time lapse videos of the desert surface over the say for the period of 55 years we're talking about, you know, it would look like a giant dust cloud because these guys are kicking up dirt and digging it up on a regular basis, and archaeologists have actually even gone out, buried things, and then waited 10 years and gone back to see how much they've moved around, and they've often moved around an awful lot.
 
 [00:24:55] Art Bell:  
 Wow!
@@ -362,7 +362,7 @@ Yeah, like you know, think of your flying saucer and the edge hitting it, or may
 How far down?
 
 [00:36:45] William H. Doleman:  
-It went down to a depth of about, I'd say, 18 to 20 inches, and it was maybe a little over three feet wide.
+It went down to a depth of about, I'd say, 18 to 20 inches, and it was maybe a little over 3 feet wide.
 
 [00:36:52] Art Bell:  
 18 to 20 inches down.
@@ -383,7 +383,7 @@ Right.
 You know, I'm not gonna say oh, 10 feet is exactly what it was because we're talking third-hand hearsay evidence that's 55 years old.
 
 [00:37:16] Art Bell:  
-Now again, you're giving me good, solid, scientific evidence right now about what you found, but you know, it occurs to me as you're speaking. Gee, two, as much as, say, two feet down, this thing may have gone, and I'm thinking a kite made of aluminum foil and balsa wood. No matter its velocity, would not impact the ground to two feet, or would it?
+Now again, you're giving me good, solid, scientific evidence right now about what you found, but you know, it occurs to me as you're speaking. Gee, two, as much as, say, 2 feet down, this thing may have gone, and I'm thinking a kite made of aluminum foil and balsa wood. No matter its velocity, would not impact the ground to 2 feet, or would it?
 
 [00:37:45] William H. Doleman:  
 Not the pictures I've seen in the Project Mogul balloons, and certainly not the payloads that go with weather balloons today. They showed me those when I went to the National Weather Service, and their payloads are light. They're little styrofoam containers with a few little lightweight electronic components in them. Now, in 1947, they might have been heavier, but not much.
@@ -569,7 +569,7 @@ And so he said, "I felt it. I got out. I looked at it. I pointed it out to the s
 And one possibility again is that the doing what was done might have destroyed a lot of the evidence.
 
 [00:50:18] William H. Doleman:  
-It could be, but in since if we're in the right place, if the orientation of the furrow that was pointed out to us was more or less correct, yes, you know, to the southeast. If now we jump into the realm of speculation, but if the blow was a glancing blow that created more than just a pockmark, then either it was only three feet wide and we just happened to get the only three feet that were there, or else there's more to it.
+It could be, but in since if we're in the right place, if the orientation of the furrow that was pointed out to us was more or less correct, yes, you know, to the southeast. If now we jump into the realm of speculation, but if the blow was a glancing blow that created more than just a pockmark, then either it was only 3 feet wide and we just happened to get the only 3 feet that were there, or else there's more to it.
 
 [00:50:52] Art Bell:  
 That just doesn't seem real likely, does it?

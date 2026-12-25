@@ -177,7 +177,7 @@ Yes.
 In order to earn a dollar or create wealth, it ultimately must start by turning over the soil, digging for oil, digging out the gold, in order to create wealth. Now, the most money I ever made in a year was about twenty-five thousand Canadian, which is about twenty thousand American. And when I made that much money, I was able to eat good. I was able to go out on the weekend. I had a decent car to drive. You know, life wasn't too bad. You know, I I I couldn't go kangaroo hunting in Australia today and then skiing in the Swiss Alps tomorrow.
 
 [00:19:45] Art Bell:  
-I've got the idea, sir. We've got about forty seconds.
+I've got the idea, sir. We've got about 40 seconds.
 
 [00:19:49] Caller 4 (Andy):  
 Okay. Okay. People are turning over the earth to create wealth, in which they put away for some period, fifty years down the road, and then have to turn over more earth to feed themselves now. And you, you people, talk of a three-day supply of food.
@@ -495,7 +495,7 @@ Okay. Is this a little better?
 I guess.
 
 [00:37:14] Caller 11:  
-Okay, I'm sorry, but could it possibly be that after seven years, and he finally came to the realization that his wife was dying, that he decided he would fulfill his wife's wish and spent fifteen years trying to do the one thing, the last thing that he could do for his wife, what she wanted done, and what does he get for it?
+Okay, I'm sorry, but could it possibly be that after seven years, and he finally came to the realization that his wife was dying, that he decided he would fulfill his wife's wish and spent 15 years trying to do the one thing, the last thing that he could do for his wife, what she wanted done, and what does he get for it?
 
 [00:37:35] Art Bell:  
 Wait a minute. You mean it took him seven? Did I just hear you say it took him seven years to come to the realization that that was her wish? Is that what I heard?
@@ -1491,7 +1491,7 @@ Well, of course, whenever a microbiologist or somebody in one of these fields is
 I well, it's funny. I was actually at the Bio 2004 conference last year, which is a huge conference, the largest biotech conference in the world. If you go to `bio.org`, you can get a download of all.
 
 [01:48:19] Art Bell:  
-Thirty seconds.
+30 seconds.
 
 [01:48:20] Charles Ostman:  
 Sure. I went to the security seminar within that conference and had a you know a few moments with some of the top security chiefs in the sort of bio defense world.

@@ -311,7 +311,7 @@ And it's just it's on the Columbia River, just about 20 miles from the Columbia 
 And a lot of people are going to want to know what do they have to do to get an invite to come see?
 
 [00:20:18] James Gilliland:  
-Well, the best thing to do is just call us or send us an email. Right now we're closed because we've got a lot of snow on the ground and it's six degrees up here with about 60-mile-an-hour wind.
+Well, the best thing to do is just call us or send us an email. Right now we're closed because we've got a lot of snow on the ground and it's 6 degrees up here with about 60-mile-an-hour wind.
 
 [00:20:28] Art Bell:  
 I see. So that'll discourage watching.
@@ -1135,7 +1135,7 @@ So if Space Adventures or SpaceX wants to do it, it's not our business to tell t
 No, I agree with that. I absolutely agree with that. I just think there's going to be a big no anyway.
 
 [01:31:10] Robert Zimmerman:  
-Well, that's partly because one of my, you know, one of the things I learned in writing Leaving Earth and talking about the Russians' culture and space program of the last thirty years in the United States is how much the United States has become like the Soviet Union. We think it's our right to say no to these things, and it's not. Freedom says people can dream, and if those people can fulfill their dreams, all power to them.
+Well, that's partly because one of my, you know, one of the things I learned in writing Leaving Earth and talking about the Russians' culture and space program of the last 30 years in the United States is how much the United States has become like the Soviet Union. We think it's our right to say no to these things, and it's not. Freedom says people can dream, and if those people can fulfill their dreams, all power to them.
 
 [01:31:29] Art Bell:  
 No, I agree. You wrote a book about the Hubble, right?
@@ -1213,7 +1213,7 @@ You mean as a nation?
 Yes, sir.
 
 [01:37:46] Robert Zimmerman:  
-I don't disagree with you there. I mean, well, yes and no. I mean, and sometimes I agree entirely with you because of the general lack of interest. People are much more you know popular. When China sent up astronauts, I was going to do a radio interview their first astronauts, and I got a call ten minutes before the radio interview at in L.A. saying, "Look, we decided not to cover it because there was a garbage strike." And like you know, it's China sending its first astronaut up. How can you say such a you know? They're both important, I guess, but you know. So in some ways, I agree with you, but then other times I don't. And the web is an example of that. And talk radio and your show, there's now opportunities to get in. The main media doesn't really care about this subject very much.
+I don't disagree with you there. I mean, well, yes and no. I mean, and sometimes I agree entirely with you because of the general lack of interest. People are much more you know popular. When China sent up astronauts, I was going to do a radio interview their first astronauts, and I got a call 10 minutes before the radio interview at in L.A. saying, "Look, we decided not to cover it because there was a garbage strike." And like you know, it's China sending its first astronaut up. How can you say such a you know? They're both important, I guess, but you know. So in some ways, I agree with you, but then other times I don't. And the web is an example of that. And talk radio and your show, there's now opportunities to get in. The main media doesn't really care about this subject very much.
 
 [01:38:27] Art Bell:  
 No, they don't.

@@ -3287,7 +3287,7 @@ Yeah, so we're talking about 34. I'm assuming a downtown area. There's usually f
 Right.
 
 [02:55:48] Caller 37:  
-And so we're talking about 64. If we're talking about four miles by four miles by four blocks per mile, we're talking about 64 square blocks.
+And so we're talking about 64. If we're talking about 4 miles by 4 miles by four blocks per mile, we're talking about 64 square blocks.
 
 [02:55:57] Art Bell:  
 Okay, but we're not.
@@ -3962,7 +3962,7 @@ This is Captain Terry.
 Okay.
 
 [03:20:45] Caller 47 (Terry):  
-The equivalent of one kiloton yield, by the way, is two million pounds of TNT, and this is roughly equivalent to the blast of the ammonium nitrate ship that was in the harbor at Halifax during World War One, when it blew up and destroyed the entire city.
+The equivalent of one kiloton yield, by the way, is 2,000,000 pounds of TNT, and this is roughly equivalent to the blast of the ammonium nitrate ship that was in the harbor at Halifax during World War One, when it blew up and destroyed the entire city.
 
 [03:21:05] Art Bell:  
 Well, I'll ask you the same question. What do you think the odds are that one of those things is somewhere in the country now?

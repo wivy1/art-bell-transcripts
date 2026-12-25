@@ -287,7 +287,7 @@ Sometime around 4:15 in the morning, I guess that's Friday morning. We had like 
 Well, what do you think they were doing?
 
 [00:32:47] Caller 5 (Tom):  
-Well, they were after these white lights, and the reason I know this about 17 or 18 minutes into us watching this, my wife and I, out the window, two of them came close enough that we could just see what they were. They were just white circles. We couldn't see any you know anything physical there. And as one of the Sikorsky helicopters peeled off to turn around towards it, they just took off for it. They were gone. And there were quite a few over. And you know we thought well we'd see something on the news here or something, but nothing was ever played. But that they were up there for about an hour and a half. And the activity lasted probably over forty minutes.
+Well, they were after these white lights, and the reason I know this about 17 or 18 minutes into us watching this, my wife and I, out the window, two of them came close enough that we could just see what they were. They were just white circles. We couldn't see any you know anything physical there. And as one of the Sikorsky helicopters peeled off to turn around towards it, they just took off for it. They were gone. And there were quite a few over. And you know we thought well we'd see something on the news here or something, but nothing was ever played. But that they were up there for about an hour and a half. And the activity lasted probably over 40 minutes.
 
 [00:33:36] Art Bell:  
 Well, that's bizarre. Maybe somebody will call in with an explanation. You know, some kind of exercise going on or something. West of the Rockies, you're a dial tone, so we'll not talk to you. First-time caller line, you're on the air. Hi.
@@ -467,7 +467,7 @@ Yes.
 How do you?
 
 [00:38:54] Caller 9 (Keith):  
-Yep, it happened about. I remember my dad kept telling me, "Grandpa's dead," and I kept saying no. And I go up to my dad and try to give him a hug. He pushes away. Keith, your grandfather's dead. I said no. And I woke up from the dream, it was like twenty after four in the morning. And I got to go to school in the morning and tell my mom about it. And probably just ten minutes later, phone rang. And my mom took it and went to the bathroom, and came out and said, Keith, your dad wants to talk to you. My parents were divorced.
+Yep, it happened about. I remember my dad kept telling me, "Grandpa's dead," and I kept saying no. And I go up to my dad and try to give him a hug. He pushes away. Keith, your grandfather's dead. I said no. And I woke up from the dream, it was like twenty after four in the morning. And I got to go to school in the morning and tell my mom about it. And probably just 10 minutes later, phone rang. And my mom took it and went to the bathroom, and came out and said, Keith, your dad wants to talk to you. My parents were divorced.
 
 [00:39:22] Art Bell:  
 Okay, well, I think there and then he told you. I think there's absolutely no question that the human mind does receive these kinds of messages in the form of a dream or even in a waking state. I think there's no question about it. At least none in my mind. The only question remaining in my mind, and it'll probably forever be there is what's over on the other side of this physical existence. But the fact that we have increased abilities that we don't yet understand in our brains, I think, is almost simply without question. The living human brain, without question, has qualities that I think we'll not know about for decades or perhaps a hundred years yet. First-time caller line, you're on the air. Hi.
@@ -602,7 +602,7 @@ Well, what makes it even more exciting, Art, this project that, as you mentioned
 All right. Well, what is exactly the God Code?
 
 [00:50:42] Gregg Braden:  
-The God Code is it is the result of twelve years of research, began when I was an engineer in the defense industry during the last years of the Cold War, looking for a what I suspected was a universal principle of peace that exists in all life, and once recognized, my hope is that that message would prevent us from finding ourselves in the kinds of wars that we found ourselves in so many times in the twentieth century.
+The God Code is it is the result of 12 years of research, began when I was an engineer in the defense industry during the last years of the Cold War, looking for a what I suspected was a universal principle of peace that exists in all life, and once recognized, my hope is that that message would prevent us from finding ourselves in the kinds of wars that we found ourselves in so many times in the twentieth century.
 
 [00:51:13] Art Bell:  
 Well, the fact that we have found ourselves in so many wars, Gregg, what does that say? Does that say the message is not clear, or there are conflicting messages, or what?

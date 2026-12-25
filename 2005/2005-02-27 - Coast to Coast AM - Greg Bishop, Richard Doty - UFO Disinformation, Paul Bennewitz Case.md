@@ -2609,7 +2609,7 @@ Yeah, there was a researcher called I think it was Michael Karlinski uncovered t
 Suicided.
 
 [02:39:28] Greg Bishop:  
-Nobody's been able to back that up. That's just one conspiracy rumor that's come out in the last ten years.
+Nobody's been able to back that up. That's just one conspiracy rumor that's come out in the last 10 years.
 
 [02:39:33] Richard Doty:  
 I heard that ironic little aside light here. I was stationed in Germany, and one of our things we did over there was counterespionage, and we were debriefing a former KGB agent, and one of the questions that was presented to him was about John F. Kennedy, and he said, "That's what he said. He said, 'Well, you guys killed him because he was going to talk about the UFOs.'" And we and this came from a KGB agent.

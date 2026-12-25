@@ -751,7 +751,7 @@ No, the no. You know what? That was the weird. The only person hurt was me. I ha
 I'm sure you did.
 
 [01:34:07] Caller 15 (Jim):  
-Fifteen days in the Grey Bar Motel, you know, and you know, and and and you know, I to this day I say to myself, I deserved it. You know, but you know, I mean, yeah, I had a sleep problem and stuff like that. But what a time to take the wrong medicine with alcohol.
+15 days in the Grey Bar Motel, you know, and you know, and and and you know, I to this day I say to myself, I deserved it. You know, but you know, I mean, yeah, I had a sleep problem and stuff like that. But what a time to take the wrong medicine with alcohol.
 
 [01:34:21] Art Bell:  
 I hear you. Well, that's that's definitely qualifying as a bad day, Jim. Definitely driving into a house. My God. I wonder how many of us get warnings of a bad day. I mean, could we become so sensitive that instead of proceeding into the day, we just decide, no, you know, this feels everything about this day. Have you had one of those? Everything about this day feels wrong. I'm just going to stay home, lay on the couch, and watch a little TV. I'm not going to expose myself to the possibility. No, most of us don't do that, do we? Wonder how many people have saved themselves. Of course, you never really know, would you? Even if you had that feeling and you took it easy and nothing happened, you would say, "Well, that was you know, I was kind of dumb, wasn't I? That was dumb. I just I thought it was going to be a bad day and I stayed home and nothing happened." Well, you'll never know, will you? Whether it would have been an awful day, whether it could have been the day you would die, you wouldn't know. A wild card line, number four, I think it is, Christopher in Pueblo, Colorado.
@@ -813,7 +813,7 @@ Okay.
 [01:43:22] Caller 17 (Sean):  
 I get off. I get off at the rest area, and I clean up. I'm wearing white shorts. Shows completely. It doesn't. Yeah, I clean it up. Get back on the road. Now, I don't know. I exit forty. I see a sign for a sign, you know, Rite Aid or something like that. I'm like, I'll get some Maine shorts or something. They closed at like four p.m. on a Sunday because this is the sticks of Maine. They're right back on the road. I see a sign for Walmart. Like, yes, they're always open. I pull off. The Walmart hadn't been built yet.
 
-Art, I get back on that road. I accelerate, and I hear, Art, my transmission died on my car with stained shorts. Now it gets better because not only I don't have AAA, and she's ten minutes behind me.
+Art, I get back on that road. I accelerate, and I hear, Art, my transmission died on my car with stained shorts. Now it gets better because not only I don't have AAA, and she's 10 minutes behind me.
 
 [01:44:23] Art Bell:  
 Huh.
@@ -858,7 +858,7 @@ Yeah. Remember, I was the one that was doing my Ross Mitchell impersonation, and
 I do recall.
 
 [01:45:57] Caller 18 (Rick):  
-Yeah. And anyway, mine is kind of along the same lines as the last fellow there. I spent twenty years in broadcasting.
+Yeah. And anyway, mine is kind of along the same lines as the last fellow there. I spent 20 years in broadcasting.
 
 [01:46:06] Art Bell:  
 Yeah.
@@ -1119,7 +1119,7 @@ Hey, Art. How are you doing this morning?
 Okay.
 
 [02:09:12] Caller 25 (Carol):  
-Good. Listen, I was told to tell you that I just got out of the hospital three days ago after being on the ventilator for ten days.
+Good. Listen, I was told to tell you that I just got out of the hospital three days ago after being on the ventilator for 10 days.
 
 [02:09:19] Art Bell:  
 Oh my gosh.
@@ -1196,7 +1196,7 @@ I got on the plane and I went upstairs to the 747 has a sleeping room upstairs, 
 Wow.
 
 [02:24:00] Caller 28 (Julie):  
-They used on the airplanes, and I was I was disabled by it. And in the last eleven years, I got to be one of those chemically sensitive people that goes state to state, living outside because they can't go in buildings and such like that. And it was tough. But this year, I finally found a house that was I could breathe in and non toxic outside of Santa Fe, New Mexico. I found it in about March. And to backtrack just a little bit, I had lived in Colorado when I was flying, and I had at the same a couple months before I got sick on the airplane. I had bought a Samoyed puppy to use to do avalanche search and rescue work, and when I got sick, she ended up. I trained her to be my service dog, and she's just been great. Been through a lot of stuff, and been the best service dog. So anyway, found this fabulous, fabulous place to live in Santa Fe, where I can breathe, and I was healing, and just doing great. And bought the house, I guess, in March. And in July, I came home one night and opened the car door, and literally fell on the ground. And felt like I was being poisoned, which made no sense since I owned my house and I owned my property, and none of my neighbors used anything toxic. We all did organic gardening. Well, what happened is mistakenly an exterminator had treated my house. They were supposed to be at somebody else's house, so I got really sick from that. It was the same chemical that I had run into on the airplane. You know what a fluke! And both myself and my service dog got really sick, and I ended up not being able to be in buildings again and living outside for the last five months. And we had a couple nights; it was like ten degrees below zero, and it was really, really tough. And my service dog, Kush, had gotten she had diabetes. Came down with diabetes last year. She had cataracts, and when she got sick from the incident that happened at our house this summer, she just went totally blind. And
+They used on the airplanes, and I was I was disabled by it. And in the last 11 years, I got to be one of those chemically sensitive people that goes state to state, living outside because they can't go in buildings and such like that. And it was tough. But this year, I finally found a house that was I could breathe in and non toxic outside of Santa Fe, New Mexico. I found it in about March. And to backtrack just a little bit, I had lived in Colorado when I was flying, and I had at the same a couple months before I got sick on the airplane. I had bought a Samoyed puppy to use to do avalanche search and rescue work, and when I got sick, she ended up. I trained her to be my service dog, and she's just been great. Been through a lot of stuff, and been the best service dog. So anyway, found this fabulous, fabulous place to live in Santa Fe, where I can breathe, and I was healing, and just doing great. And bought the house, I guess, in March. And in July, I came home one night and opened the car door, and literally fell on the ground. And felt like I was being poisoned, which made no sense since I owned my house and I owned my property, and none of my neighbors used anything toxic. We all did organic gardening. Well, what happened is mistakenly an exterminator had treated my house. They were supposed to be at somebody else's house, so I got really sick from that. It was the same chemical that I had run into on the airplane. You know what a fluke! And both myself and my service dog got really sick, and I ended up not being able to be in buildings again and living outside for the last five months. And we had a couple nights; it was like ten degrees below zero, and it was really, really tough. And my service dog, Kush, had gotten she had diabetes. Came down with diabetes last year. She had cataracts, and when she got sick from the incident that happened at our house this summer, she just went totally blind. And
 
 [02:26:13] Art Bell:  
 Well, it's odd that you and your dog wouldn't have the same sensitivity.

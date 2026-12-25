@@ -719,7 +719,7 @@ Well, what I'm saying is that the communists basically use this word in order to
 All of that is absolutely true, sir. And yet it's prevailing. How do you account for it?
 
 [01:01:09] Art Bell:  
-Dear Art, do you think this nation could go through another four years of William Clinton without armed conflict? I don't think so. I've been a firearms dealer for twelve years and have seen the change in attitude of gun buyers since Clinton came to power. The same guys that were buying bolt-action hunting rifles turned to buying high-capacity semi-automatics. I have sold weapons to people who I had previous gun control arguments with. These people did not buy them for sport. The quickening is a good term. I'm afraid. Love the show, Greg, radical gun dealer, and he gives his last name in Alaska. I won't give it. Then this. I doubt if Dr. Mitchell will just mop the floor with Mr. Hoagland. It will be more like a public exhibition of cannibalism. Dr. Mitchell will chew him up so fine there'll be nothing left to spit out. From Ivan in Pullman, Washington. Well, I don't know, Ivan. You're underestimating Richard Hoagland. I make no predictions myself about the the outcome. or even for sure if it will occur, I believe it will. They have both accepted, but it seems an unlikely debate, and yet a good one. As someone said earlier, one that you wouldn't, for all the tea in China, miss. It'll occur tomorrow morning at 1 a.m. Assuming all things are equal, which of course they sometimes are not, it will be fascinating. I make no predictions. Ten seconds, thirty seconds, five minutes-it's hard to tell. You're on the air, coast to coast, AM with Art Bell. Good morning. Let me try it here. Are you there?
+Dear Art, do you think this nation could go through another four years of William Clinton without armed conflict? I don't think so. I've been a firearms dealer for 12 years and have seen the change in attitude of gun buyers since Clinton came to power. The same guys that were buying bolt-action hunting rifles turned to buying high-capacity semi-automatics. I have sold weapons to people who I had previous gun control arguments with. These people did not buy them for sport. The quickening is a good term. I'm afraid. Love the show, Greg, radical gun dealer, and he gives his last name in Alaska. I won't give it. Then this. I doubt if Dr. Mitchell will just mop the floor with Mr. Hoagland. It will be more like a public exhibition of cannibalism. Dr. Mitchell will chew him up so fine there'll be nothing left to spit out. From Ivan in Pullman, Washington. Well, I don't know, Ivan. You're underestimating Richard Hoagland. I make no predictions myself about the the outcome. or even for sure if it will occur, I believe it will. They have both accepted, but it seems an unlikely debate, and yet a good one. As someone said earlier, one that you wouldn't, for all the tea in China, miss. It'll occur tomorrow morning at 1 a.m. Assuming all things are equal, which of course they sometimes are not, it will be fascinating. I make no predictions. Ten seconds, thirty seconds, five minutes-it's hard to tell. You're on the air, coast to coast, AM with Art Bell. Good morning. Let me try it here. Are you there?
 
 [01:02:51] Caller 18 (Doc Democrat):  
 Yeah, I'm here, Art. Can you hear me?
@@ -1373,7 +1373,7 @@ Well, I'm working right now.
 You know, it would bother me walking around in the dark in an area where the goat sucker had been seen. I don't think I would. I really don't think I would.
 
 [01:47:10] Caller 30 (Mike):  
-I actually, I work at a campground out here, and it's pretty out in the mountains, in the foothill mountains of Santa Clarita and Sylmar. It's probably like two miles Sylmar itself.
+I actually, I work at a campground out here, and it's pretty out in the mountains, in the foothill mountains of Santa Clarita and Sylmar. It's probably like 2 miles Sylmar itself.
 
 [01:47:19] Art Bell:  
 I mean, look, you could have a 12-gauge loaded with double-aught at your side, and a creature that can go 60, 70 miles an hour would be on you before you could raise it.
@@ -1978,7 +1978,7 @@ Directly. All right.
 Okay.
 
 [02:13:49] Art Bell:  
-Okay. Thank you. It is a copyrighted affair, and we're not going to be posting it. I've got it, though. God, it's beautiful. It is gigantic. It's like four or five feet long. It's by four or five feet. I mean, it's really, really big, and encased in plastic and really beautiful. I've got a very special place for it. East of the Rockies, you're on the air. Hi.
+Okay. Thank you. It is a copyrighted affair, and we're not going to be posting it. I've got it, though. God, it's beautiful. It is gigantic. It's like 4 or 5 feet long. It's by 4 or 5 feet. I mean, it's really, really big, and encased in plastic and really beautiful. I've got a very special place for it. East of the Rockies, you're on the air. Hi.
 
 [02:14:12] Caller 43:  
 Right. I've got a couple of things to talk about if you've got time, but I'm interested in this chupacabra thing that seems to sprung up all of a sudden.
@@ -2361,7 +2361,7 @@ All right, my friend. Thank you very, very much.
 You're welcome.
 
 [02:32:00] Art Bell:  
-Take care. There, St. Petersburg. Rush quarter to three. Quarter three. Wow. So there's what eleven hours difference. Eleven hours difference to St. Petersburg. Yikes. That'll be interesting. So, in other words, with an appropriate satellite hookup, and I'm not making any promises, but well, I don't want to say anything about that yet. First time caller line, you're on the air. Hello.
+Take care. There, St. Petersburg. Rush quarter to three. Quarter three. Wow. So there's what 11 hours difference. 11 hours difference to St. Petersburg. Yikes. That'll be interesting. So, in other words, with an appropriate satellite hookup, and I'm not making any promises, but well, I don't want to say anything about that yet. First time caller line, you're on the air. Hello.
 
 [02:32:32] Caller 50:  
 Yes. Good evening, sir.

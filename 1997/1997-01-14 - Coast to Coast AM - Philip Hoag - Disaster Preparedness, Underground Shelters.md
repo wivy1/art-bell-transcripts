@@ -1163,7 +1163,7 @@ Yeah, yeah, this thing is amazing though. It's like real sleek and everything el
 Or it may have been then the B-2 bomber.
 
 [01:40:08] Caller 7 (Dick):  
-Anyway, I was able to get a photograph, but anyway, my question is, I don't know if you can answer this or not, but I've got some a couple acres down by Mexico. It's about six miles from the border there, here in Arizona, and I was wondering, you know, a lot of people told me that Mexico is a sleeping giant, and I was wondering, you think maybe one day is that property there? You think maybe it might be in a war zone at one time, or I don't know. What do you think?
+Anyway, I was able to get a photograph, but anyway, my question is, I don't know if you can answer this or not, but I've got some a couple acres down by Mexico. It's about 6 miles from the border there, here in Arizona, and I was wondering, you know, a lot of people told me that Mexico is a sleeping giant, and I was wondering, you think maybe one day is that property there? You think maybe it might be in a war zone at one time, or I don't know. What do you think?
 
 [01:40:37] Philip Hoag:  
 Well,

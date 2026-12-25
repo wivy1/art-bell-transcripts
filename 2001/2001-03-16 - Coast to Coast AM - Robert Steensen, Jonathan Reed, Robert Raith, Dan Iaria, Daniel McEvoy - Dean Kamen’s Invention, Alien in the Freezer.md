@@ -182,7 +182,7 @@ I believe it could probably do this.
 Yes, it looks like the way it's arranged, the way Dean Kamen was speaking about how just walking is a controlled fall, and if you look at the design of the chair, it almost looks like it would go up steps.
 
 [00:40:24] Robert Steensen:  
-That is true. The platform from the picture on the website, you notice that his feet are elevated about probably almost two feet off the ground.
+That is true. The platform from the picture on the website, you notice that his feet are elevated about probably almost 2 feet off the ground.
 
 [00:40:31] Art Bell:  
 Right.
@@ -284,7 +284,7 @@ Absolutely, this is what's so good about it is you have two axles stacked on top
 Right?
 
 [00:46:07] Robert Steensen:  
-They could squeeze into a very narrow area because you're only working with a tire that's nine inches wide. You're not dealing with a large wheelchair with a large, you know, eighteen, twenty, you know, inch wheelbase.
+They could squeeze into a very narrow area because you're only working with a tire that's 9 inches wide. You're not dealing with a large wheelchair with a large, you know, eighteen, twenty, you know, inch wheelbase.
 
 [00:46:18] Art Bell:  
 My God.
@@ -605,7 +605,7 @@ Well, considering when he first came in, he said this is Ginger, and I didn't se
 99%. All right. Then once again, what is depicted in the? I don't know the underground video that you have there that you managed to.
 
 [01:03:41] Robert Steensen:  
-The video. It's just a small little conference hall with about maybe 30 people in it. He comes in and he goes up on a podium, which is elevated, maybe about five feet up a ramp. He travels up a ramp.
+The video. It's just a small little conference hall with about maybe 30 people in it. He comes in and he goes up on a podium, which is elevated, maybe about 5 feet up a ramp. He travels up a ramp.
 
 [01:03:51] Art Bell:  
 So you had a secret video camera then?
@@ -1004,10 +1004,10 @@ And I wielded this thing as hard as I could and hit this creature in the head, s
 I assume at this point it began to not vibrate so much.
 
 [01:34:16] Jonathan Reed:  
-Well, it fell back and fell about four feet from where it was standing. I almost missed it.
+Well, it fell back and fell about 4 feet from where it was standing. I almost missed it.
 
 [01:34:23] Art Bell:  
-So you missed it. You whacked it four feet away.
+So you missed it. You whacked it 4 feet away.
 
 [01:34:24] Jonathan Reed:  
 Yeah, but I almost missed it.
@@ -1031,7 +1031,7 @@ Okay, so at the point you smacked the alien, your dog was nothing but ash.
 That's right.
 
 [01:34:51] Art Bell:  
-You hit the alien. It fell back four feet. You I guess fractured its skull.
+You hit the alien. It fell back 4 feet. You I guess fractured its skull.
 
 [01:34:57] Jonathan Reed:  
 Yes. As far as I was concerned, I killed it.
@@ -1673,7 +1673,7 @@ That's right.
 At this point, you still got you've got the alien, you've got the photographs, at least some of them left, and you've got the video.
 
 [02:22:20] Jonathan Reed:  
-Right, and I had one more thing that I haven't mentioned. When I went to roll the alien into the thermal blanket in the woods, I saw something under the brush, about three feet away from where his body lay, and it looked at first like a can of soda pop, like a silvery can through the brush. And as I moved the ferns away, I found out that it was not a can. It was a bent piece, what looked like a bent piece of aluminum or silver-colored metal that had some strange markings on it. It was approximately four inches long, three and a half inches wide, and about three sixteenths inches in thickness. It looked almost like an ornamental piece of jewelry, so I picked it up and put it in with the body, folded it up, and brought it home.
+Right, and I had one more thing that I haven't mentioned. When I went to roll the alien into the thermal blanket in the woods, I saw something under the brush, about 3 feet away from where his body lay, and it looked at first like a can of soda pop, like a silvery can through the brush. And as I moved the ferns away, I found out that it was not a can. It was a bent piece, what looked like a bent piece of aluminum or silver-colored metal that had some strange markings on it. It was approximately 4 inches long, three and a half inches wide, and about three sixteenths inches in thickness. It looked almost like an ornamental piece of jewelry, so I picked it up and put it in with the body, folded it up, and brought it home.
 
 [02:23:25] Art Bell:  
 Right, and it has symbols on it, right?

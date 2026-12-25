@@ -1000,7 +1000,7 @@ from the crop circles that I've seen, the ones that are really mysterious.
 Right, but what I would really like to hear about is what could be done. You said there would be burning, so would it be a very small, tight beam?
 
 [01:06:08] Albert Taylor:  
-Well, well, no. I think it would probably be fairly wide, maybe approximately five feet or more.
+Well, well, no. I think it would probably be fairly wide, maybe approximately 5 feet or more.
 
 [01:06:16] Art Bell:  
 That's pretty.
@@ -3115,7 +3115,7 @@ All right. See, I wasn't sure whether I should be talking to to Doctor Taylor or
 Mmm, fascinating.
 
 [03:18:56] Caller 16 (Steve):  
-Something was on my front lawn. There was something parked out on the front lawn. I thought it was a car, and I see these people standing in there looking in my front window. Now the odd thing is the front window is about four feet tall. These heads are looking in, maybe about four and a half feet tall, and I start yelling at them, get off my grass.
+Something was on my front lawn. There was something parked out on the front lawn. I thought it was a car, and I see these people standing in there looking in my front window. Now the odd thing is the front window is about 4 feet tall. These heads are looking in, maybe about four and a half feet tall, and I start yelling at them, get off my grass.
 
 [03:19:15] Art Bell:  
 You should be talking to Whitley.

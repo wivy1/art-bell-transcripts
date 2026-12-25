@@ -1369,10 +1369,10 @@ Oh man, that's pretty high already. 14,000 feet. That's way up there. That's.
 You breathe a little bit hard when you're climbing a rope down in a cave at that high of altitude.
 
 [01:49:33] Art Bell:  
-I'm sure that's what two miles. Better than two miles up.
+I'm sure that's what 2 miles. Better than 2 miles up.
 
 [01:49:36] Bonnie Crystal:  
-Yeah, and we it's like three miles, and so you go down this rope, and there's this rock that was sort of wedged on the side of the initial shaft as I went down into the pit.
+Yeah, and we it's like 3 miles, and so you go down this rope, and there's this rock that was sort of wedged on the side of the initial shaft as I went down into the pit.
 
 [01:49:52] Art Bell:  
 Yeah.

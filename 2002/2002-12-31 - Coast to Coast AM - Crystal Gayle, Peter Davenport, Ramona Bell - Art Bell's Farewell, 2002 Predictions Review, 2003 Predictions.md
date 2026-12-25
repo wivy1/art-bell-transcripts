@@ -512,7 +512,7 @@ Six months. What's it like? Is that your first trip overseas?
 Yeah, yeah, it's my first trip. Well, I had been to Switzerland before because I have some family there, but it's my first trip to Asia, and it's great. I am on a year contract to teach English, but I might end up renewing and staying another year.
 
 [01:01:18] Art Bell:  
-Oh, no kidding! I spent ten years of my adult life in the Far East, predominantly on Okinawa, so I'm very familiar with it. It's a gigantic culture shock, and you sound like you're doing very well. Teaching English is a great thing to do over there, and a very good job.
+Oh, no kidding! I spent 10 years of my adult life in the Far East, predominantly on Okinawa, so I'm very familiar with it. It's a gigantic culture shock, and you sound like you're doing very well. Teaching English is a great thing to do over there, and a very good job.
 
 [01:01:38] Caller 7 (Christina):  
 Yeah, yeah, it pays well too, so that does not hurt.
@@ -1420,7 +1420,7 @@ Not a bad thing to do, I'm telling you. This, I think that Pahrump is going to b
 And got their own water.
 
 [02:13:24] Art Bell:  
-And we've got superb water. We could bottle the water out here. We've got the second largest aquifer in the U.S., right about thirty feet underground, and if Bugsy Siegel had come here instead of Las Vegas, Las Vegas would be here and it would have water. So I, you know, I think that definitely something to think about. Yeah, I think you know if you get a chance to grab some property here, it's a good move.
+And we've got superb water. We could bottle the water out here. We've got the second largest aquifer in the U.S., right about 30 feet underground, and if Bugsy Siegel had come here instead of Las Vegas, Las Vegas would be here and it would have water. So I, you know, I think that definitely something to think about. Yeah, I think you know if you get a chance to grab some property here, it's a good move.
 
 [02:13:55] Caller 23 (Scott):  
 You know, we're definitely looking into it.
@@ -1771,7 +1771,7 @@ I'm great, thanks. I do have a prediction for a friend of mine.
 All right.
 
 [02:30:07] Caller 30 (Jeff):  
-Who? Well, he's just entering retirement after fifteen years in the radio broadcasting business with a show with over 530 affiliates. You know the song. Well, I reckon he's going to build a time machine. What do you think, Art?
+Who? Well, he's just entering retirement after 15 years in the radio broadcasting business with a show with over 530 affiliates. You know the song. Well, I reckon he's going to build a time machine. What do you think, Art?
 
 [02:30:22] Art Bell:  
 Well, I'll tell you this. If I could, I would. And if I can, I will. How's that?

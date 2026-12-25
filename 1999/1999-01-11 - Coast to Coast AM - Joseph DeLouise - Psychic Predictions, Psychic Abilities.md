@@ -1513,7 +1513,7 @@ One is a volcano is going to blow its top soon. Don't ask me where. That's all I
 Good Lord.
 
 [01:44:12] Joseph DeLouise:  
-Assembled. Wait a minute. It's not going to hit the White House. It might be a mile away, but it's going to be shot from about forty miles away. It's going to be assembled in a truck, and it's going to be aimed toward that way. If they could hit it, they would hit it. But I just don't feel
+Assembled. Wait a minute. It's not going to hit the White House. It might be a mile away, but it's going to be shot from about 40 miles away. It's going to be assembled in a truck, and it's going to be aimed toward that way. If they could hit it, they would hit it. But I just don't feel
 
 [01:44:28] Art Bell:  
 You don't think it's going to hit.
@@ -2368,7 +2368,7 @@ I was like from the old country, and you know, she was always at church, and she
 Now, there's a fact I didn't know about you. You were a minister,
 
 [02:27:40] Joseph DeLouise:  
-Right? For about thirty years. But
+Right? For about 30 years. But
 
 [02:27:44] Art Bell:  
 Wow!

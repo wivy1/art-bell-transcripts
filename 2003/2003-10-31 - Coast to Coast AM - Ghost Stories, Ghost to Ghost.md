@@ -55,7 +55,7 @@ That's true.
 Yeah.
 
 [00:05:39] Caller 1 (Virginia):  
-And I kept looking for something, you know. And he wanted to go back after about the first twenty minutes. After we'd been down there about an hour, with me saying, "No, let's just walk a little bit more." I had heard him say the words, "Mom, what's that?" about a million times already, but he said it again, and it sounded different. You know, his voice changed, and I stood up and you know straightened up and shined the light down the beach. We were headed back west at this time, and I saw first. I saw feet, you know, and as I took a few more steps, you know, there was you know the rest of this man laying right where the water meets the sand, laying on his back, his feet towards us, laying right where the water meets the sand, and so I
+And I kept looking for something, you know. And he wanted to go back after about the first 20 minutes. After we'd been down there about an hour, with me saying, "No, let's just walk a little bit more." I had heard him say the words, "Mom, what's that?" about a million times already, but he said it again, and it sounded different. You know, his voice changed, and I stood up and you know straightened up and shined the light down the beach. We were headed back west at this time, and I saw first. I saw feet, you know, and as I took a few more steps, you know, there was you know the rest of this man laying right where the water meets the sand, laying on his back, his feet towards us, laying right where the water meets the sand, and so I
 
 [00:06:40] Art Bell:  
 Apparently alive or dead?
@@ -601,7 +601,7 @@ My name is Robert. I am in Albany, New York, listening on News Talk Radio 810 WG
 Welcome to the program.
 
 [00:36:07] Caller 5 (Robert):  
-I don't know why I'm on the international line, other than the fact that I'm five miles from Albany International Airport.
+I don't know why I'm on the international line, other than the fact that I'm 5 miles from Albany International Airport.
 
 [00:36:12] Art Bell:  
 Well, that's because I called you and I got to choose the line. So what's up?
@@ -3046,7 +3046,7 @@ And I'm guessing it's about ten to twelve thousand square feet. Huge building. I
 Right.
 
 [02:55:07] Caller 30 (Cynthia):  
-About forty bedrooms, and my floor was on the third floor, overlooking the Millrace. It's this river that runs through campus, kind of up in the trees. And my room had a bed that was built up, kind of built in. It was about four feet off the ground.
+About forty bedrooms, and my floor was on the third floor, overlooking the Millrace. It's this river that runs through campus, kind of up in the trees. And my room had a bed that was built up, kind of built in. It was about 4 feet off the ground.
 
 [02:55:22] Art Bell:  
 Yeah.
@@ -3280,7 +3280,7 @@ Oh no, it's not.
 So proceed.
 
 [03:05:18] Caller 32 (Terry):  
-Well, I was entering high school one year, and when my grandmother died, and well, let me jump ahead here because I know you don't have that much time. Anyway, I was in a car wreck, and a girlfriend of mine and I went to Lawrence, Kansas, to do some shopping, and on our way back from Lawrence, we were about five minutes outside of Lawrence when I decided. Well, I had realized that I hadn't had my seatbelt on in the car, and so anyway, I had just made a conscious thought that I wasn't going to put it on because we'd be home in about twenty minutes, and I wanted to go through all the packages of everything that I had bought that day. So anyway, I'm going through all my packages and looking at everything that I bought, and then a few minutes later down the road, all of us were coming up alongside a truck, a large truck that was just directly ahead of us. And anyway, so I'm sitting there looking at my things, and all of a sudden I hear a voice, and my grandmother had been dead for about 10 years when this happened.
+Well, I was entering high school one year, and when my grandmother died, and well, let me jump ahead here because I know you don't have that much time. Anyway, I was in a car wreck, and a girlfriend of mine and I went to Lawrence, Kansas, to do some shopping, and on our way back from Lawrence, we were about five minutes outside of Lawrence when I decided. Well, I had realized that I hadn't had my seatbelt on in the car, and so anyway, I had just made a conscious thought that I wasn't going to put it on because we'd be home in about 20 minutes, and I wanted to go through all the packages of everything that I had bought that day. So anyway, I'm going through all my packages and looking at everything that I bought, and then a few minutes later down the road, all of us were coming up alongside a truck, a large truck that was just directly ahead of us. And anyway, so I'm sitting there looking at my things, and all of a sudden I hear a voice, and my grandmother had been dead for about 10 years when this happened.
 
 [03:06:28] Art Bell:  
 Yes.
@@ -3508,7 +3508,7 @@ Well, that's kind of why I left because it was just too bizarre. And we were goi
 Right.
 
 [03:19:59] Caller 34 (Stephanie):  
-Well, we get up and we're walking up the porch to the house. They've got a raging fire in the fireplace. I know the house is warm when you open the door. Well, his girlfriend opens the door to greet us, and something ice cold that felt just like a knife, stabbed right through my chest. It was probably about six inches wide, you know, from top to bottom.
+Well, we get up and we're walking up the porch to the house. They've got a raging fire in the fireplace. I know the house is warm when you open the door. Well, his girlfriend opens the door to greet us, and something ice cold that felt just like a knife, stabbed right through my chest. It was probably about 6 inches wide, you know, from top to bottom.
 
 [03:20:24] Art Bell:  
 Yes.
@@ -3538,7 +3538,7 @@ And needless to say, I did not walk into that house. Nineteen or otherwise, I tu
 Now there is a rational reaction.
 
 [03:20:55] Caller 34 (Stephanie):  
-And I have never been a distance runner in my life. I've never been a sprinter. I ran five miles that night.
+And I have never been a distance runner in my life. I've never been a sprinter. I ran 5 miles that night.
 
 [03:21:01] Art Bell:  
 Covered a lot of territory real quick.

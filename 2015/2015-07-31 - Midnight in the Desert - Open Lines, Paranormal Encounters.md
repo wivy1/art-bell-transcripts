@@ -291,7 +291,7 @@ It's all right. But in that same house, two more things of note for that house. 
 Yeah.
 
 [00:24:11] Caller 2 (Disconnected Seventy Six):  
-And my mom, I saw this, and I have a fairly vivid memory of it. My mother was also there, and insists that my memory is not mistaken. That she got thrown across the room into the wall, which was about eight feet away from the shower curtains.
+And my mom, I saw this, and I have a fairly vivid memory of it. My mother was also there, and insists that my memory is not mistaken. That she got thrown across the room into the wall, which was about 8 feet away from the shower curtains.
 
 [00:24:25] Art Bell:  
 Oh, see, now that's way into the paranormal, no question. Yes.

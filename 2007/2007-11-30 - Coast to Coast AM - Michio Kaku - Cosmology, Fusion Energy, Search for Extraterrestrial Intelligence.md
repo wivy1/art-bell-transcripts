@@ -1334,7 +1334,7 @@ We physicists can come up with all sorts of cockamamie ideas, but ultimately nat
 Even that said, are you a bit on pins and needles? This beginning to get so close.
 
 [02:16:11] Michio Kaku:  
-Yeah, we're taking bets. We're very. It was supposed to be turned on this year, but there was a problem with the magnets, so it got delayed a few months. So the christening won't take place for a few more months. And when it's turned on, we're very anxious to find what we're going to, well, what new particles or what new physics could come out. Physics has been pretty much at a standstill for the last thirty years. High energy physics because we've had no new machine in thirty years. This is our first big machine.
+Yeah, we're taking bets. We're very. It was supposed to be turned on this year, but there was a problem with the magnets, so it got delayed a few months. So the christening won't take place for a few more months. And when it's turned on, we're very anxious to find what we're going to, well, what new particles or what new physics could come out. Physics has been pretty much at a standstill for the last 30 years. High energy physics because we've had no new machine in thirty years. This is our first big machine.
 
 [02:16:39] Art Bell:  
 Truly exciting, then.

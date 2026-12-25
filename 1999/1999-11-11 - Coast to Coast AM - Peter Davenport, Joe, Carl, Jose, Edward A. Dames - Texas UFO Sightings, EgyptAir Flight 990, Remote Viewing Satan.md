@@ -650,7 +650,7 @@ Oh, it differed quite a bit. Refueling lights on the bottom coming in on DC tens
 So you're both saying they were 30, 40% brighter or more.
 
 [00:52:47] Jose:  
-Oh yeah, definitely. Not a light you normally see, unless you're sitting about five feet in front of it, and one of the airliners turns on their taxi light.
+Oh yeah, definitely. Not a light you normally see, unless you're sitting about 5 feet in front of it, and one of the airliners turns on their taxi light.
 
 [00:52:58] Art Bell:  
 For the two of you, if nothing else, is this a big safety issue? If something's out there flying around like this that nobody can identify, that close to commercial airliners?
@@ -949,7 +949,7 @@ Well, the aircrew member just said it'd be such a terrible waste of space. Peter
 Yeah, thank you, Art. I'd like to say on those hours, prefer eight a.m. to midnight. And this has been a seventeen hour day for me. So if it's non emergency tonight, I'd ask that people delay their calls until a later day if they could.
 
 [01:15:41] Art Bell:  
-In other words, unless you've got a saucer twenty feet away, Peter wants to get some sleep tonight.
+In other words, unless you've got a saucer 20 feet away, Peter wants to get some sleep tonight.
 
 [01:15:46] Peter Davenport:  
 Unless they're small and gray and on your hood ornament, don't call me tonight.
@@ -964,7 +964,7 @@ Thanks, Art. And been a pleasure.
 Good night.
 
 [01:15:59] Art Bell:  
-Well, all right. We only have a couple of moments before the top of the hour, but as many of you know, most of you know, the U.S. government for twenty years conducted with twenty million dollars or more a secret experiment in the ability of the human mind to be able to detect things and objects at a great distance, the other side of the world, gas canisters in Iraq, what have you? It was called and is called remote viewing. And we're about to we're about to embark into the world of Major Ed Dames. And so I will warn you, as if the last couple of hours did not, that we're going to be dealing with topics that are pretty far out there. In fact, in some cases, really far out there. And so if you have children in the room, I suggest you dispatch them to something more comforting. If you, if even you yourself, are subject to being scared by a prediction, and I know that Ed would chafe at the at the word prediction. It's not prediction as far as Ed is concerned. It is simply what is seen, and we'll describe a little bit of that to you as we talk about remote viewing in general. But what we've got coming up for you is going to be nothing short of absolutely fascinating. For example, the two pilots that you just heard on the pilot and co-pilot of different major aircraft flying in the skies over Texas earlier today. I guess I should tell you I asked asked Ed to take a look at this situation for me, and he has done that. I presume he has also looked at Flight 990, EgyptAir Flight 990, now more of a mystery than ever. The more we find out about this, the more we realize we don't know. So coming up after the break, it's SciTech's Major Ed Dames, and we're going to cover all kinds of ground. So be warned, some pretty strange stuff lies directly ahead. In the meantime, I'm Art Bell, and this is Coast to Coast AM.
+Well, all right. We only have a couple of moments before the top of the hour, but as many of you know, most of you know, the U.S. government for 20 years conducted with twenty million dollars or more a secret experiment in the ability of the human mind to be able to detect things and objects at a great distance, the other side of the world, gas canisters in Iraq, what have you? It was called and is called remote viewing. And we're about to we're about to embark into the world of Major Ed Dames. And so I will warn you, as if the last couple of hours did not, that we're going to be dealing with topics that are pretty far out there. In fact, in some cases, really far out there. And so if you have children in the room, I suggest you dispatch them to something more comforting. If you, if even you yourself, are subject to being scared by a prediction, and I know that Ed would chafe at the at the word prediction. It's not prediction as far as Ed is concerned. It is simply what is seen, and we'll describe a little bit of that to you as we talk about remote viewing in general. But what we've got coming up for you is going to be nothing short of absolutely fascinating. For example, the two pilots that you just heard on the pilot and co-pilot of different major aircraft flying in the skies over Texas earlier today. I guess I should tell you I asked asked Ed to take a look at this situation for me, and he has done that. I presume he has also looked at Flight 990, EgyptAir Flight 990, now more of a mystery than ever. The more we find out about this, the more we realize we don't know. So coming up after the break, it's SciTech's Major Ed Dames, and we're going to cover all kinds of ground. So be warned, some pretty strange stuff lies directly ahead. In the meantime, I'm Art Bell, and this is Coast to Coast AM.
 
 [01:19:52] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1224,10 +1224,7 @@ It was a it was a male.
 It was a male that attacked the pilot from behind. Yes, either either a crew member or or possibly a flight attendant. It was not one of the passengers. The passengers were oblivious to this until until the plane descended.
 
 [01:44:35] Art Bell:  
-Wow,
-
-[01:44:37] Art Bell:  
-I don't know what to say to that. That's
+Wow, I don't know what to say to that. That's
 
 [01:44:39] Edward A. Dames:  
 Well, it will come out. I'm pretty sure they've got a lock on the cockpit voice recorders. If they retrieve that, it's going to have to come out. And the reason that it would have to come out is because simply to to better screen crew members in the future for stability, you know, emotional mental stability. I think that even something like that would have to occur. We do that in our our armed forces when in submarine crews, for instance. I know we do. The same criteria should be applied.

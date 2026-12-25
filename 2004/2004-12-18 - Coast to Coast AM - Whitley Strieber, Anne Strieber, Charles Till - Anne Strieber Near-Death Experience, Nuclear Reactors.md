@@ -1280,7 +1280,7 @@ Yes.
 What isn't as obvious is whether that really is having any effect on the temperatures around the world. Every climate environmentalist will say, well, we've had a half a degree in the last 50 years or something like that, and which is, although those measurements are difficult to make, I accept them. On the other hand, in the previous 50 years, there was probably half a degree of cooling. So it isn't, in my view as absolutely clear as the way it's being used in the political situation, particularly internationally. It is not clear in my mind. On the other hand, there are other things that are acid rain and so on and so on. Those things just have to be taken care of.
 
 [01:59:32] Art Bell:  
-Yes. What does seem clear, though, is that about 40% of the polar ice has gone in the last fifty years you mentioned. And down south, we're getting a lot of calving. The Ross Ice Field may or may not be stable. There are indications now that it may not be as stable as I thought it was, and of course that would be serious trouble because that ice is all on land. Should it melt or slide, why the ocean levels would get very unacceptably high with not good results.
+Yes. What does seem clear, though, is that about 40% of the polar ice has gone in the last 50 years you mentioned. And down south, we're getting a lot of calving. The Ross Ice Field may or may not be stable. There are indications now that it may not be as stable as I thought it was, and of course that would be serious trouble because that ice is all on land. Should it melt or slide, why the ocean levels would get very unacceptably high with not good results.
 
 [02:00:06] Charles Till:  
 No, no, of course not. And the question is whether that's man-made.
@@ -1508,10 +1508,10 @@ Correct.
 Now, when we were thinking about safe in those days, I don't think we were thinking a whole lot about a guy with a shoulder-fired armor-piercing missile in his hand shooting at one of the containments. But today, we are thinking about that because we have no shortage of people apparently willing to give their lives in an effort to kill lots of us. So, if a person had a shoulder-fired armor-piercing missile and was firing at a containment, what would the probable outcome be, or would it just bounce off the containment?
 
 [02:17:07] Charles Till:  
-I don't know. I can tell you that in addition to the containment. Once you're inside the containment, you're looking at least seven feet of reinforced concrete between that and the you know the reactor core. At least seven feet.
+I don't know. I can tell you that in addition to the containment. Once you're inside the containment, you're looking at least 7 feet of reinforced concrete between that and the you know the reactor core. At least 7 feet.
 
 [02:17:30] Art Bell:  
-Seven feet.
+7 feet.
 
 [02:17:30] Charles Till:  
 Of it. Yeah, that's just there for shielding purposes, but it is also an extremely strong structure.

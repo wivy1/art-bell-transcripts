@@ -896,7 +896,7 @@ And I was like, "What the heck was going on? Who are these people?" And I'd like
 Okay,
 
 [01:21:02] Todd Robbins:  
-And I looked at him like what? And I just said, "Well, okay, you got any money?" And we played for about ten minutes, and I beat him out of one hundred and fifty bucks. At which, at the end of it, I threw it back at him, and I said, "It's a scam. It's a con. It's a game. You can't win." Three hours this went on. I was engaged for three hours to do this stuff, and it was a torturous affair, beginning to end.
+And I looked at him like what? And I just said, "Well, okay, you got any money?" And we played for about 10 minutes, and I beat him out of one hundred and fifty bucks. At which, at the end of it, I threw it back at him, and I said, "It's a scam. It's a con. It's a game. You can't win." Three hours this went on. I was engaged for three hours to do this stuff, and it was a torturous affair, beginning to end.
 
 [01:21:33] Art Bell:  
 All little kings of the world, right?
@@ -1680,7 +1680,7 @@ When you eat the light bulbs, do you have a meal or a base that binds the glass 
 Yeah, what helps? What helps? I mean, you mentioned you have a special diet.
 
 [02:10:07] Todd Robbins:  
-Yeah, you know that first year out in Coney Island, I put on about fifteen pounds because I there was a little Italian restaurant around the corner, a family-owned place that would deliver, and I would eat pasta almost every day for lunch. And it's part of the perils of doing glass eating is that you have a tendency to put on a lot of weight because of all the pasta and things that need to be eaten.
+Yeah, you know that first year out in Coney Island, I put on about 15 pounds because I there was a little Italian restaurant around the corner, a family-owned place that would deliver, and I would eat pasta almost every day for lunch. And it's part of the perils of doing glass eating is that you have a tendency to put on a lot of weight because of all the pasta and things that need to be eaten.
 
 [02:10:33] Art Bell:  
 Not the light bulbs.

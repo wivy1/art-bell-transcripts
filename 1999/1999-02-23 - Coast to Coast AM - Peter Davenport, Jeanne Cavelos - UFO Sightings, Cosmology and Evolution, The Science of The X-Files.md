@@ -1097,7 +1097,7 @@ Meaning that there are these long periods of equilibrium where a species will re
 And at this moment, it may well be we should be blunt with what we're saying to people here: that a lot of people would not make it through the change. Some would survive and adapt, and that would create this punctuated change you're talking about.
 
 [02:33:32] Jeanne Cavelos:  
-Well, you're really talking about two different things. A person adapting during his lifetime is something called developmental plasticity, and that means you know, say the climate got colder, we could all put on ten pounds of fat or more to help us insulate ourselves against a change in climate.
+Well, you're really talking about two different things. A person adapting during his lifetime is something called developmental plasticity, and that means you know, say the climate got colder, we could all put on 10 pounds of fat or more to help us insulate ourselves against a change in climate.
 
 [02:33:55] Art Bell:  
 Well, that must be happening. I mean, look around.

@@ -3171,7 +3171,7 @@ Well, where- where are you again, Lodi?
 Lodi, California.
 
 [03:20:26] Art Bell:  
-Absolutely, I'll come in like a ton of bricks, and I'll be there in about ten minutes. Give me about ten minutes.
+Absolutely, I'll come in like a ton of bricks, and I'll be there in about 10 minutes. Give me about 10 minutes.
 
 [03:20:31] Caller 43 (Pat):  
 I'm looking forward to dialing it in then.

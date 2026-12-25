@@ -86,7 +86,7 @@ On that night?
 Right.
 
 [00:02:31] Art Bell:  
-So you had the advantage of being off shore - let's see, six miles more or less west of the missile launch point and it says here you watched it go from the surface into the cloud and then observed two explosions? Is that correct?
+So you had the advantage of being off shore - let's see, 6 miles more or less west of the missile launch point and it says here you watched it go from the surface into the cloud and then observed two explosions? Is that correct?
 
 [00:02:49] Bill Lisle:  
 Well, everything is correct. What I saw was after it got up into the cloud cover I saw a large flash up in the clouds and then after that like another large flash and then you know I saw stuff coming down

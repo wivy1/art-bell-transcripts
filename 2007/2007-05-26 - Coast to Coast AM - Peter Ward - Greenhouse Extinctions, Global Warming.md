@@ -476,7 +476,7 @@ Right. And so is Michael Army Airfield. In the last three years, the government 
 And what do you think they're doing?
 
 [00:36:56] Caller 12:  
-I think what they're talking about that system that can they can launch anywhere in the United anywhere in the world in fifteen minutes. I believe that's what they're developing there, because the airspace associated with that airfield goes from the surface to flight level five eight zero fifty eight thousand feet. Nowhere else in the United States is that airspace controlled like that.
+I think what they're talking about that system that can they can launch anywhere in the United anywhere in the world in 15 minutes. I believe that's what they're developing there, because the airspace associated with that airfield goes from the surface to flight level five eight zero fifty eight thousand feet. Nowhere else in the United States is that airspace controlled like that.
 
 [00:37:18] Art Bell:  
 Wow.

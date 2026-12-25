@@ -237,7 +237,7 @@ Which is between approximately 3,000 and 9,000 feet deep-
 Yeah, that's right.
 
 [00:23:20] Linda Moulton Howe (recording):  
-Which is nearly two miles deep at its deepest.
+Which is nearly 2 miles deep at its deepest.
 
 [00:23:23] Ted Scambos (recording):  
 That's right.
@@ -880,7 +880,7 @@ Well, it's mostly through magnetic energy rather than electrical energy.
 Really?
 
 [01:11:11] Bonnie Crystal:  
-And we use big coils, on- you know, a coil about three feet in diameter that's collapsible. It's in a little backpack, and we have a radio that's like a walkie-talkie, and the radio hooks up to these coils. And then we, when we get to the spot where we want to communicate, let's say we're 1,000 feet under the surface or something.
+And we use big coils, on- you know, a coil about 3 feet in diameter that's collapsible. It's in a little backpack, and we have a radio that's like a walkie-talkie, and the radio hooks up to these coils. And then we, when we get to the spot where we want to communicate, let's say we're 1,000 feet under the surface or something.
 
 [01:11:32] Art Bell:  
 Right.

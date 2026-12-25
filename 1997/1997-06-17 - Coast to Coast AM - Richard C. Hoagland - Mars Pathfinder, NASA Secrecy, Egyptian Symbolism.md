@@ -722,7 +722,7 @@ Up, crawl up the shaft on little tractor treads.
 Right.
 
 [00:56:48] Richard C. Hoagland:  
-And spotted with this closed circuit camera, this door, four. I'm sorry, eight inch wide door in an eight inch wide shaft extending up at about a thirty-five, forty-degree angle from the Queen's Chamber, hundreds of feet up through the pyramid, about one hundred eighty feet.
+And spotted with this closed circuit camera, this door, four. I'm sorry, 8 inch wide door in an 8 inch wide shaft extending up at about a thirty-five, forty-degree angle from the Queen's Chamber, hundreds of feet up through the pyramid, about 180 feet.
 
 [00:57:05] Art Bell:  
 Yes,
@@ -913,7 +913,7 @@ Normal journeys to Mars take almost a year. This was an ultra fast mission. In f
 How did it do that?
 
 [01:15:54] Richard C. Hoagland:  
-Because it was going faster, and it's following a shorter arc. The Pathfinder spacecraft weighs less, you know, less mass than the Surveyor spacecraft. Surveyor spacecraft weighs about two thousand pounds, and I think Pathfinder is down around six hundred or eight hundred, something like that.
+Because it was going faster, and it's following a shorter arc. The Pathfinder spacecraft weighs less, you know, less mass than the Surveyor spacecraft. Surveyor spacecraft weighs about 2,000 pounds, and I think Pathfinder is down around six hundred or eight hundred, something like that.
 
 [01:16:12] Art Bell:  
 Huh.
@@ -1177,7 +1177,7 @@ Is this little 22 pound rover with two TV cameras, color, and some other gadgets
 Right.
 
 [01:41:58] Richard C. Hoagland:  
-When the thing goes from under a thousand feet up down to the surface, down to the desert in that four minutes, and after the parachutes are popped, and after the retro rockets briefly fire, and it then free falls. The last, let me look at my graph here. It free falls from oh, what is it, thirty meters up, right? Which is what ninety feet, a hundred feet. Right. It bounces on these bags, these air bags that are surrounding it, and bounces, and they're claiming that it will take probably five or six minutes to stop bouncing. All right.
+When the thing goes from under a thousand feet up down to the surface, down to the desert in that four minutes, and after the parachutes are popped, and after the retro rockets briefly fire, and it then free falls. The last, let me look at my graph here. It free falls from oh, what is it, 30 meters up, right? Which is what 90 feet, a hundred feet. Right. It bounces on these bags, these air bags that are surrounding it, and bounces, and they're claiming that it will take probably five or six minutes to stop bouncing. All right.
 
 [01:42:41] Art Bell:  
 All right.
@@ -1425,7 +1425,7 @@ At that moment, when Sirius on the moon for Neil and Buzz was 19.5 above the hor
 All right.
 
 [01:52:21] Richard C. Hoagland:  
-So there's a huge integrated plan, and this plan has been carried out by men, human beings, in service to something so big and so grand, that has been driving the show behind the scenes, magically as part of a secret ceremony, a secret tradition, a secret ritual, for over a generation, for at least thirty years, and maybe a lot longer. Because this, of course, brings up: Why does Phoenix have the name it does, and who put Phoenix where it is? Because you can't move these data points around. In other words, if this is all going to work, all these places have to be related celestially. You're not moving planets around; you're simply moving dots on a map on the surface around, and making things coincide at a certain time according to a celestial clock, which a computer can calculate. Or an ancient text can predict from a previous computer that calculated it.
+So there's a huge integrated plan, and this plan has been carried out by men, human beings, in service to something so big and so grand, that has been driving the show behind the scenes, magically as part of a secret ceremony, a secret tradition, a secret ritual, for over a generation, for at least 30 years, and maybe a lot longer. Because this, of course, brings up: Why does Phoenix have the name it does, and who put Phoenix where it is? Because you can't move these data points around. In other words, if this is all going to work, all these places have to be related celestially. You're not moving planets around; you're simply moving dots on a map on the surface around, and making things coincide at a certain time according to a celestial clock, which a computer can calculate. Or an ancient text can predict from a previous computer that calculated it.
 
 [01:53:22] Art Bell:  
 All right. Please let me ask a question. Please,
@@ -1553,7 +1553,7 @@ What we're seeing here, I believe, is a war between the new and the old. Now let
 I sent him a high quality tape for that purpose, and he did, and the results were absolutely staggering. Even Mr. Oates, well, he called me. I'll tell you privately, Richard, or here on the air now, that he called me and he said, "Art, these are so amazing, so staggering, that I'm almost afraid to play them on the air." I said, "No, David, let's rock."
 
 [02:03:56] Richard C. Hoagland:  
-Well, what's important for everyone to know, yourself included, is that I have been quietly aware of the science. I'm going to use that term specifically: the science of reverse speech, separate from David Oates and his efforts for about ten years. And I know that it is being utilized in some very sensitive government functions. And I can tell you two specific places where I encountered it, where it was being used in negotiations and in the analysis of intelligence.
+Well, what's important for everyone to know, yourself included, is that I have been quietly aware of the science. I'm going to use that term specifically: the science of reverse speech, separate from David Oates and his efforts for about 10 years. And I know that it is being utilized in some very sensitive government functions. And I can tell you two specific places where I encountered it, where it was being used in negotiations and in the analysis of intelligence.
 
 [02:04:30] Art Bell:  
 Okay,
@@ -2045,7 +2045,7 @@ This is based on the Great Pyramid itself, and the mathematics contained.
 So this is the pyramid inch, and the inch equivalent to a year, and all that, right?
 
 [02:45:23] Caller 9:  
-Well, that's part of it. Okay. It also has to do with the fact that the only way that the pyramid could be lined up, such as it is, true north, true south, and so forth, is for it to have had a as a reference point a polar star. There are only two times in the last six thousand years when we've had a polar star exactly where it had to be to line up that pyramid, one was June 21st, 2144 BC, which is right around the commonly accepted time for the construction, beginning of construction of the pyramid. The other is June 21, 3434 BC, and there's a lot of evidence to support the pyramid being around at that time, having to do with Native American cultures. There's a stone type used in the pyramid, using the capstone, using used to build the capstone and the sarcophagus, which is only found in one other part of the world, and that happens to be just a few miles outside of Racine, Wisconsin.
+Well, that's part of it. Okay. It also has to do with the fact that the only way that the pyramid could be lined up, such as it is, true north, true south, and so forth, is for it to have had a as a reference point a polar star. There are only two times in the last 6,000 years when we've had a polar star exactly where it had to be to line up that pyramid, one was June 21st, 2144 BC, which is right around the commonly accepted time for the construction, beginning of construction of the pyramid. The other is June 21, 3434 BC, and there's a lot of evidence to support the pyramid being around at that time, having to do with Native American cultures. There's a stone type used in the pyramid, using the capstone, using used to build the capstone and the sarcophagus, which is only found in one other part of the world, and that happens to be just a few miles outside of Racine, Wisconsin.
 
 [02:46:34] Richard C. Hoagland:  
 Well, the problem is there is no capstone. There's a missing.

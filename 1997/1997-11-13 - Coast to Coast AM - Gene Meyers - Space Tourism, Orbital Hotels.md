@@ -263,7 +263,7 @@ No, or you could fly all the way up to Mars in about three months. I'm sorry, in
 My God, Gene,
 
 [00:41:14] Gene Meyers:  
-Which is striking thing, and once you put it in this figure eight orbit between the Earth and the Moon, where it swings around the backside of the Earth for forty five minutes, and then breaks orbit and heads out to the Moon for three days.
+Which is striking thing, and once you put it in this figure eight orbit between the Earth and the Moon, where it swings around the backside of the Earth for 45 minutes, and then breaks orbit and heads out to the Moon for three days.
 
 [00:41:27] Art Bell:  
 Yes,
@@ -416,7 +416,7 @@ The big advantage of these ring stations is that people could go back to their s
 Activities.
 
 [00:55:19] Gene Meyers:  
-Pleasurable activities, right? One of the other things that that a lot of seniors find not seniors, but I guess guys my age, I hate to say, from their 50s on up, find fascinating is that when you're in zero g, all of the astronauts have commented on this. The blood that gravity normally pulls down to your legs, right, floats up to your upper body. So your chest fills out. The astronauts' chests expand by two to three inches, which I would think would be fascinating to women in their forties and beyond.
+Pleasurable activities, right? One of the other things that that a lot of seniors find not seniors, but I guess guys my age, I hate to say, from their 50s on up, find fascinating is that when you're in zero g, all of the astronauts have commented on this. The blood that gravity normally pulls down to your legs, right, floats up to your upper body. So your chest fills out. The astronauts' chests expand by 2 to 3 inches, which I would think would be fascinating to women in their forties and beyond.
 
 [00:55:54] Art Bell:  
 You mean they suddenly bloom?
@@ -452,7 +452,7 @@ Yes, and by selling the tank, in effect, to you know to this consortium that was
 Cabin
 
 [00:59:03] Gene Meyers:  
-Of the cabin itself. A ten by twenty foot cabin, with you know that was about seven and a half to eight feet tall, high. Right. Would if you were going to pay for the whole station through tourist income, would be something on the order of $3,000, $2,000 to $3,000 per day.
+Of the cabin itself. A 10 by 20 foot cabin, with you know that was about 7.5 to 8 feet tall, high. Right. Would if you were going to pay for the whole station through tourist income, would be something on the order of $3,000, $2,000 to $3,000 per day.
 
 [00:59:28] Art Bell:  
 That's not much.
@@ -680,7 +680,7 @@ Or take a hundred, you know, scientists from JPL and put them on board one of th
 Hoagland would stow away if he had.
 
 [01:18:43] Gene Meyers:  
-Give him a Brownie camera and let him get a shot of all those towers and the things he talks about. Because when the when a station like that swings over the moon, because there's no atmosphere, it could actually come down to maybe five or six miles off the surface. So you get some dramatic, dramatic shots of these things. You've been on the Alaska cruises and you know what they're like going through the glaciers and.
+Give him a Brownie camera and let him get a shot of all those towers and the things he talks about. Because when the when a station like that swings over the moon, because there's no atmosphere, it could actually come down to maybe 5 or 6 miles off the surface. So you get some dramatic, dramatic shots of these things. You've been on the Alaska cruises and you know what they're like going through the glaciers and.
 
 [01:19:04] Art Bell:  
 Oh yes.
@@ -755,7 +755,7 @@ Yes, it is.
 Joined into a circle that would resemble the space station that you saw in the movie 2001, or the one that is seen in the current Deep Space Nine television show. So they, over the next ten years, from about '75 to '85, did a great deal of design work on this. A lot of these engineers did it on their own time, off the clock, and to figure out exactly how, what sort of connections you could put together, how you could divide these this ring up into three internal decks that would end up looking pretty much like the interior of a cruise ship. And they went through the numbers. Once they started launching the shuttles, they got some pretty cost estimates on what it takes to launch a shuttle into orbit, and we know how much the tanks cost to build. And you know, we know what even commercial space shuttles could be built for. These would be second generation shuttles that had a passenger compartment in the cargo bay.
 
 [01:29:30] Art Bell:  
-And so you would be able to fit about eighty people or more into each space shuttle cargo compartment, which would be converted with seats, kind of like a an airliner, I guess.
+And so you would be able to fit about 80 people or more into each space shuttle cargo compartment, which would be converted with seats, kind of like a an airliner, I guess.
 
 [01:29:44] Gene Meyers:  
 It would actually look. It would actually be a cargo pod that fit into that that central section of the fuselage. The people would actually get climbing into this passenger compartment when it was detached from the shuttle. Right. And then this thing would be dropped into the cargo bay of the shuttle, and then the shuttle would be launched. Oh, so that way the shuttle, that particular shuttle, could be used for either carrying cargo up in that section, or you could put one of these passengers or people.
@@ -1382,7 +1382,7 @@ Well, yeah, because this blood flows up into these into the women's
 We get the idea.
 
 [02:21:47] Gene Meyers:  
-Guys are about two or three inches taller.
+Guys are about 2 or 3 inches taller.
 
 [02:21:49] Art Bell:  
 We'll be right back.
@@ -1610,7 +1610,7 @@ Yeah, we've thought about issuing stock. Frankly, we'd like to keep, you know, k
 Yeah, as a matter of fact, there you go, everybody. I hope you have personally taken down that number. I forgot about that. All of you out there listening, take that number down. Call your local newspaper and have them get hold of Gene Meyers. That number is area code 626-338-3656. And it's been my dream all my life to be able to do something like this. And frankly, Gene, I have I began to conclude that it would not be possible in my lifetime. Now, after hearing you, I think it is.
 
 [02:52:16] Gene Meyers:  
-I know it is. I mean, this is not you know some passing fancy for me. I've spent fifteen years going over this thing in detail, and there's no problem with the engineering. Now that the shuttles are working quite well, there's no problem getting up there, the problem is just the getting the public to know about it, and once the public gets excited, then the marketing departments of these sponsoring companies are going to be tripping over themselves. I think to
+I know it is. I mean, this is not you know some passing fancy for me. I've spent 15 years going over this thing in detail, and there's no problem with the engineering. Now that the shuttles are working quite well, there's no problem getting up there, the problem is just the getting the public to know about it, and once the public gets excited, then the marketing departments of these sponsoring companies are going to be tripping over themselves. I think to
 
 [02:52:41] Art Bell:  
 I agree

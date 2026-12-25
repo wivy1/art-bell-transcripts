@@ -9,7 +9,7 @@ Has anybody noticed that the advertisements for Windows 10 are getting bigger an
 
 So, the news of the day. The first thing I'm going to read you is not news of the day. This is a pretty freaky story, and let me tell you about it. It came to me from a nurse, and I know her name, and we know how to reach her. But I will not give you her name for privacy reasons. We also know who the patient is here, or we're on her trail. My producer is trying to produce this.
 
-This was sent to me by the nurse, and so without naming her, Hi, Art. I just wanted to tell you about a patient that I recently had in the ER. Was a young mother who had already presented twice previously since confirming pregnancy ten weeks ago. On those visits, she said she felt uneasy about her pregnancy, and was concerned for the baby's well-being each time. We did blood work and an ultrasound to confirm that everything was as it should be. On the third visit, she presented to stating that she just didn't feel pregnant, and could we please ensure that everything was okay? Upon obtaining blood work, her hCG levels were those of a non-pregnant woman. Her pelvic ultrasound revealed no fetus, no evidence of any recent pregnancy. We knew this was not correct because we had done recent ultrasound showing a live single fetus within the uterine cavity. This time, though, there was no fetus present. The patient did not show any signs or symptoms of miscarriage. Just quit feeling pregnant. Oh, as you can imagine, she was apprehensive about this pregnancy right from the start, and now, the pregnancy had vanished. A documented and photographed via ultrasound fetus was now missing, with no signs of where it went. I couldn't help but immediately think of your guest, Doctor Jacobs. That would be talking about the hybrids and hubrids. Could this be a case of a pregnancy that was removed from the mother, as your guest had suggested? Sure, sounded eerily familiar. So, as you can imagine, we are working on this case. That doesn't happen. Fetuses don't just vanish. HCG levels back to normal doesn't happen. So this was the nurse, and again, we're going to keep her name for now, private, as well as of course the patient. We can't go another step now, really, without the patient's permission or interview.
+This was sent to me by the nurse, and so without naming her, Hi, Art. I just wanted to tell you about a patient that I recently had in the ER. Was a young mother who had already presented twice previously since confirming pregnancy 10 weeks ago. On those visits, she said she felt uneasy about her pregnancy, and was concerned for the baby's well-being each time. We did blood work and an ultrasound to confirm that everything was as it should be. On the third visit, she presented to stating that she just didn't feel pregnant, and could we please ensure that everything was okay? Upon obtaining blood work, her hCG levels were those of a non-pregnant woman. Her pelvic ultrasound revealed no fetus, no evidence of any recent pregnancy. We knew this was not correct because we had done recent ultrasound showing a live single fetus within the uterine cavity. This time, though, there was no fetus present. The patient did not show any signs or symptoms of miscarriage. Just quit feeling pregnant. Oh, as you can imagine, she was apprehensive about this pregnancy right from the start, and now, the pregnancy had vanished. A documented and photographed via ultrasound fetus was now missing, with no signs of where it went. I couldn't help but immediately think of your guest, Doctor Jacobs. That would be talking about the hybrids and hubrids. Could this be a case of a pregnancy that was removed from the mother, as your guest had suggested? Sure, sounded eerily familiar. So, as you can imagine, we are working on this case. That doesn't happen. Fetuses don't just vanish. HCG levels back to normal doesn't happen. So this was the nurse, and again, we're going to keep her name for now, private, as well as of course the patient. We can't go another step now, really, without the patient's permission or interview.
 
 So now, looking at a little news of the day, the elbows-out GOP presidential contest appeared on Wednesday to have entered a kinder, gentler phase, kind of eleven, you know, like the eleventh commandment had taken hold. Jeb Bush was a little more energetic, I thought. Rubio did very well. He's probably the one in waiting, in my opinion. Rubio's the guy. I bet you. We'll see. Anyway, it was an okay debate. The Donald didn't say too much.
 
@@ -166,7 +166,7 @@ So you know they've been good, but you know I've had had some problems lately wi
 There's no shortage of those anymore, right?
 
 [00:29:23] Warren Faidley:  
-Well, yeah, we could talk about that for the next ten hours, but the you know that's one of the problems. They embraced that, ironically, a couple years ago, and it almost killed their crew when they were out chasing Mike Bettes, the El Reno tornado that ended up unfortunately killing three researchers out there. But and I think they learned their lesson because the Tornado Hunt never resurfaced after that year. But they got really caught up in that chasertainment of promoting chasing, you know, chasing this misrepresented as something legitimate when it's not, and I think a lot of people saw that. And I think it ended up hurting the Weather Channel in the long run that they kind of adopted that as a legitimate way of promoting weather.
+Well, yeah, we could talk about that for the next 10 hours, but the you know that's one of the problems. They embraced that, ironically, a couple years ago, and it almost killed their crew when they were out chasing Mike Bettes, the El Reno tornado that ended up unfortunately killing three researchers out there. But and I think they learned their lesson because the Tornado Hunt never resurfaced after that year. But they got really caught up in that chasertainment of promoting chasing, you know, chasing this misrepresented as something legitimate when it's not, and I think a lot of people saw that. And I think it ended up hurting the Weather Channel in the long run that they kind of adopted that as a legitimate way of promoting weather.
 
 [00:30:12] Art Bell:  
 Well, you know, look, they're in the ratings business. Like every TV channel up there, they're in the ratings business, and so I get it, but I also get what it drove people to and the danger of it. So I get both sides of it. In other words, look, the Weather Channel needs ratings. It's as simple as that. Now, how far do they go to get ratings? It's not a taxpayer-supported channel. It's not a government supported channel. They get their money from commercials, so it is indeed a fine line they walk, Warren. A fine line. You think though they stepped over it?
@@ -554,7 +554,7 @@ It's thermals. You know, generally when you have a hot day, you have the rising 
 Oh yeah,
 
 [01:20:39] Warren Faidley:  
-Pick up tumbleweeds and all kinds of stuff, and but they're generally not a menace. Now I actually saw a wreck a few years ago when I was leaving town. I was only about ten minutes out on my chase trip when a dust devil crossed the road in front of me, and a woman panicked and hit another car and caused a pretty bad accident because of the dust generated by one, so they can be dangerous. They hit trucks or cars, especially trucks, high profile vehicles. They can be a real menace.
+Pick up tumbleweeds and all kinds of stuff, and but they're generally not a menace. Now I actually saw a wreck a few years ago when I was leaving town. I was only about 10 minutes out on my chase trip when a dust devil crossed the road in front of me, and a woman panicked and hit another car and caused a pretty bad accident because of the dust generated by one, so they can be dangerous. They hit trucks or cars, especially trucks, high profile vehicles. They can be a real menace.
 
 [01:21:08] Art Bell:  
 I sometimes wonder when a storm chaser gets his vehicle pounded by giant hail, and it looks awful, and he's standing there talking to the insurance guy. I wonder how that conversation goes.
@@ -695,7 +695,7 @@ It's a good PR story, though.
 Well, yeah, it's a great PR story because everybody started building refineries to keep the tornadoes away.
 
 [01:32:14] Art Bell:  
-That's right. We are being protected by that refinery. I've got something like that going on here where I live. I've got thirteen towers up, Warren. Thirteen tall towers. One of them a hundred feet. The rest seventy-six feet tall, covering five acres. We get lightning storms all the time, but you know what? I've never been hit by lightning. I've never had one of the towers hit, and I have come to believe that these thirteen towers, all of which are grounded, actually protect me. I don't know if that's true, but I believe they discharge before the strike.
+That's right. We are being protected by that refinery. I've got something like that going on here where I live. I've got thirteen towers up, Warren. Thirteen tall towers. One of them a hundred feet. The rest 76 feet tall, covering 5 acres. We get lightning storms all the time, but you know what? I've never been hit by lightning. I've never had one of the towers hit, and I have come to believe that these thirteen towers, all of which are grounded, actually protect me. I don't know if that's true, but I believe they discharge before the strike.
 
 [01:32:53] Warren Faidley:  
 That could be very true because you have buildings now that have lightning systems on it where it'll discharge the lightning, of course, into the ground, or you know, protect the building. So it's very possible, though, that storm is making that connection between the ground and the cloud through those towers. That's quite possible.
@@ -725,7 +725,7 @@ All right, my friend. Take care. That's Warren Faidley. So coming up, we're goin
 Hey, Art. Hi. That's pretty strange about the nurse. How far along was the woman?
 
 [01:37:40] Art Bell:  
-Okay, let me see here. She was many weeks. Let's see. I had an ER. Okay, young mother who had already presented twice previously since confirming pregnancy ten weeks ago. Okay, so the pregnancy was confirmed ten weeks ago. At the point she first went to the hospital. Yeah.
+Okay, let me see here. She was many weeks. Let's see. I had an ER. Okay, young mother who had already presented twice previously since confirming pregnancy 10 weeks ago. Okay, so the pregnancy was confirmed 10 weeks ago. At the point she first went to the hospital. Yeah.
 
 [01:38:07] Caller 5 (Adam):  
 Don't know what to say there. Hey, I heard the comment earlier about the lightning protection, and I just wanted to say that we had a company come in and put a system in for us, and it was sort of the booklet really described how it works, and it was pretty interesting. They put up these things called spline ball ionizers. It looks like a dandelion.
@@ -1522,7 +1522,7 @@ Oh well, yeah. Well, you know, this was something I was told about.
 I'm a guy with 13 towers in the air, sir. How could I not think about lightning rods?
 
 [02:21:15] Caller 17:  
-No, I remember you mentioning that earlier tonight on five acres or something like that.
+No, I remember you mentioning that earlier tonight on 5 acres or something like that.
 
 [02:21:19] Art Bell:  
 Yeah.
@@ -1645,4 +1645,4 @@ And say good night, America.
 Good night, America.
 
 [02:24:44] Art Bell:  
-There you go. It's only been about I don't know twenty years since I've done that, right? From the high desert and the great American Southwest to all you twenty-five time zones out there. Good night.
+There you go. It's only been about I don't know 20 years since I've done that, right? From the high desert and the great American Southwest to all you twenty-five time zones out there. Good night.

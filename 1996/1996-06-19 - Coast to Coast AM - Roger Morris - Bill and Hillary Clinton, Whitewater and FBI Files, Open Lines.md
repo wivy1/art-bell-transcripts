@@ -1339,7 +1339,7 @@ And
 I just kind of floated to to a cab, and got in a cab and went back to the ship. Now, for about three days after that, on the ship, Art, when I was walking on the deck, I felt like I wasn't touching the floor. You know,
 
 [01:51:42] Art Bell:  
-Maybe you weren't, and maybe you were levitating. Well, there you go. Boy, you talk about levitation, and here come the levitators. Just walked, just floated about six inches above that teak deck, huh? West of the Rockies, you're on the air. Hello.
+Maybe you weren't, and maybe you were levitating. Well, there you go. Boy, you talk about levitation, and here come the levitators. Just walked, just floated about 6 inches above that teak deck, huh? West of the Rockies, you're on the air. Hello.
 
 [01:51:57] Caller 20:  
 Hi, Art. I was trying to call you for like forty minutes to find out what the object was you were doing with the viewing.

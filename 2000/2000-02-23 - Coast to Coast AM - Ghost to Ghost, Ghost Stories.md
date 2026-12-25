@@ -639,7 +639,7 @@ And the snow was falling and slushy. And all of a sudden, there was this figure 
 It was a her.
 
 [00:54:06] Caller 5 (George):  
-It was a lady, and at first I noticed her, and I told my girlfriend, I said, "You see what I see? This girl walking out here in midnight, and it's probably about thirty degrees out there." Right. And the closer we got, the more detail I can make out. And in fact, I was going to roll down my window and say, "Hey, listen, you need some help or anything."
+It was a lady, and at first I noticed her, and I told my girlfriend, I said, "You see what I see? This girl walking out here in midnight, and it's probably about 30 degrees out there." Right. And the closer we got, the more detail I can make out. And in fact, I was going to roll down my window and say, "Hey, listen, you need some help or anything."
 
 [00:54:26] Art Bell:  
 Sure.
@@ -1369,7 +1369,7 @@ I'll never. That was the summertime in June, and I'll never forget it like it ha
 Of course, of course, you wouldn't forget
 
 [01:21:13] Caller 10:  
-That. That thing was at least seven feet tall.
+That. That thing was at least 7 feet tall.
 
 [01:21:19] Art Bell:  
 And you never saw it again.
@@ -1859,7 +1859,7 @@ Yeah, he had a lot of horses.
 Okay, you're picking up some hay.
 
 [01:43:07] Caller 15:  
-So we we drove all about fifteen miles away. We're getting some hay, and we're just talking, and he'd tell me about these stories every so often. And you know, I just think that you know he was you know just off a little. Yeah. Well, or we're
+So we we drove all about 15 miles away. We're getting some hay, and we're just talking, and he'd tell me about these stories every so often. And you know, I just think that you know he was you know just off a little. Yeah. Well, or we're
 
 [01:43:21] Art Bell:  
 So short on time, so you've got to you've got to get to it real quick.

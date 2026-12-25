@@ -326,7 +326,7 @@ Hello, Art. I want to tell you four things for your retirement.
 Well, real quick.
 
 [00:38:49] Caller 10:  
-Okay, a common vehicle can go eighty miles on a gallon of straight gasoline. A common car can be converted to run off of water. If the U.S. really wanted to extend its fuel supply. It could be our gasoline could be mixed with 50% water. This is existing technology. And the other one slipped my mind. Oh, we could we can run our vehicles with current technology closed loop. The exhaust could go back into the intake. There's no need to test cars for emissions. It's all a scam.
+Okay, a common vehicle can go 80 miles on a gallon of straight gasoline. A common car can be converted to run off of water. If the U.S. really wanted to extend its fuel supply. It could be our gasoline could be mixed with 50% water. This is existing technology. And the other one slipped my mind. Oh, we could we can run our vehicles with current technology closed loop. The exhaust could go back into the intake. There's no need to test cars for emissions. It's all a scam.
 
 [00:39:22] Art Bell:  
 Do you have a car that does this?
@@ -1034,16 +1034,16 @@ That's right.
 Well, the same thing applies even right down at the battlefield level now, where we're seeing the utilization of robots, ground crawlers, small flyers, all sorts of things that give our soldiers an immense advantage.
 
 [01:46:22] Art Bell:  
-Yeah, somebody can literally sit in the mainland U.S. with a what amounts to a fancy joystick and and fight a war. What kind of weapon is the U.S. developing that can strike anywhere on Earth? You say in thirty minutes.
+Yeah, somebody can literally sit in the mainland U.S. with a what amounts to a fancy joystick and and fight a war. What kind of weapon is the U.S. developing that can strike anywhere on Earth? You say in 30 minutes.
 
 [01:46:38] Charles R. Smith:  
-Well, that's one of those little things that not a lot of people pay attention to. As they start looking at where the budget is, the guys over at Northrop Grumman have come up with a launch vehicle. Think of it as just kind of like a conventionally armed ICBM, except this ICBM, once you let it go, it doesn't have a nuclear warhead. It actually has a smart submunition warhead that can range all the way on the other side of the planet and release a shower or array of miniature robots, each one of them armed with its own personal explosive. The basic idea here is instead of worrying about sending a battle group in to cut off a Chinese invasion of, say, Taiwan, I could sit on the mainland here and launch a couple of these things, and each one of those submunitions would hunt out either a small ship or a landing craft and destroy them. And thirty minutes or less. Think of it as like pizza delivery; it's still hot at the other end. There are a number of different munitions that they're designing for this. One munition, frankly, has no explosive warhead at all. It's nothing but a gigantic block of concrete, and again, the idea here is I want to destroy a bunker or an underground tunnel. Let's say Osama is - we found him in his tunnel in Afghanistan. We know he's going to be there for, say, the next thirty minutes, but that's it. You pop one of these out, it reenters at about fifteen thousand miles an hour and dives straight down into the side of the mountain, and of course, with brilliant accuracy, plus or minus three feet.
+Well, that's one of those little things that not a lot of people pay attention to. As they start looking at where the budget is, the guys over at Northrop Grumman have come up with a launch vehicle. Think of it as just kind of like a conventionally armed ICBM, except this ICBM, once you let it go, it doesn't have a nuclear warhead. It actually has a smart submunition warhead that can range all the way on the other side of the planet and release a shower or array of miniature robots, each one of them armed with its own personal explosive. The basic idea here is instead of worrying about sending a battle group in to cut off a Chinese invasion of, say, Taiwan, I could sit on the mainland here and launch a couple of these things, and each one of those submunitions would hunt out either a small ship or a landing craft and destroy them. And thirty minutes or less. Think of it as like pizza delivery; it's still hot at the other end. There are a number of different munitions that they're designing for this. One munition, frankly, has no explosive warhead at all. It's nothing but a gigantic block of concrete, and again, the idea here is I want to destroy a bunker or an underground tunnel. Let's say Osama is - we found him in his tunnel in Afghanistan. We know he's going to be there for, say, the next 30 minutes, but that's it. You pop one of these out, it reenters at about fifteen thousand miles an hour and dives straight down into the side of the mountain, and of course, with brilliant accuracy, plus or minus three feet.
 
 [01:48:33] Art Bell:  
 Right. It is a very interesting concept. One question: How do we? How do we assure other countries around the world that you know what we're obviously launching in an ICBM trajectory is not a nuclear weapon aimed at them.
 
 [01:48:54] Charles R. Smith:  
-Two ways: one, their computers, if they see it, along with their radar, will probably know where the target is within the first fifteen minutes. Because once you get to the the apex of the ballistic flight, it's pretty much a done deal. So they'll know: a, this isn't heading for downtown Moscow; two, they're not going to be coming from the regular ICBM sites. So you're not going to be seeing a thousand Minutemen climbing into the air.
+Two ways: one, their computers, if they see it, along with their radar, will probably know where the target is within the first 15 minutes. Because once you get to the the apex of the ballistic flight, it's pretty much a done deal. So they'll know: a, this isn't heading for downtown Moscow; two, they're not going to be coming from the regular ICBM sites. So you're not going to be seeing a thousand Minutemen climbing into the air.
 
 [01:49:21] Art Bell:  
 You do you do see the concern there, though, right?
@@ -1472,7 +1472,7 @@ Yes, the oh, I have a question for your guests. Now, I was going to ask you abou
 All right, part of the information war, Charles.
 
 [02:28:46] Charles R. Smith:  
-The U.S. Air Force Red Team, based in South Carolina, ran a exercise two years ago where they were able to penetrate into the power grid of the West Coast and the entire satellite communications network for the military, and they were able to do this in seventy two hours. So, if you can think of a professional team in China doing the same thing, yes, you can. I actually published the 305th and the 301st and the second division in PLA military intelligence department. That's one of the reasons why they don't like me is I happen to name names.
+The U.S. Air Force Red Team, based in South Carolina, ran a exercise two years ago where they were able to penetrate into the power grid of the West Coast and the entire satellite communications network for the military, and they were able to do this in 72 hours. So, if you can think of a professional team in China doing the same thing, yes, you can. I actually published the 305th and the 301st and the second division in PLA military intelligence department. That's one of the reasons why they don't like me is I happen to name names.
 
 [02:29:28] Art Bell:  
 Right. Your book Deception, I guess, is available online, right?

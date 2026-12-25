@@ -152,10 +152,10 @@ Well, I don't know. He'd pick them up from you know wherever had them. You know,
 Now let's describe the hole. Was the hole just a hole in the ground, or was it a well?
 
 [00:06:48] Mel Waters:  
-Well, well, you know, if you looked at it, you know, if you were walking up to it, you'd say, "Oh, this is kind of an interesting looking well." What it was is about nine feet across.
+Well, well, you know, if you looked at it, you know, if you were walking up to it, you'd say, "Oh, this is kind of an interesting looking well." What it was is about 9 feet across.
 
 [00:06:59] Art Bell:  
-Nine feet across,
+9 feet across,
 
 [00:07:00] Mel Waters:  
 And there was stonework around it. And I don't know when the stonework got put into it, but it was sort of-
@@ -167,10 +167,10 @@ It was round then.
 Yes, it was. It was perfectly round.
 
 [00:07:09] Art Bell:  
-And you're saying it was nine feet in diameter?
+And you're saying it was 9 feet in diameter?
 
 [00:07:11] Mel Waters:  
-The diameter of was nine feet, and what I did is I built a metal cover for the top, so when it wasn't being used as a garbage disposal, for lack of a better term, it was covered up because I didn't want any problems. You know, people falling into it, kids falling into it, whatever you know. I was.
+The diameter of was 9 feet, and what I did is I built a metal cover for the top, so when it wasn't being used as a garbage disposal, for lack of a better term, it was covered up because I didn't want any problems. You know, people falling into it, kids falling into it, whatever you know. I was.
 
 [00:07:32] Art Bell:  
 Oh yeah, you'd be charged with a crime or something.
@@ -194,7 +194,7 @@ Oh yeah, cows. I used to- one of my favorite things to chuck in there was like t
 If you, and it was big enough so you could drop it. In other words, the hole- I take it for as far as one could see or hear- went straight down. It must have.
 
 [00:08:22] Mel Waters:  
-I would, if I would hold something over, like towards the center of the hole, I couldn't go all the way to the center because, you know, going by nine feet across, that's more than four feet, four and a half feet across. But sure, if I held something out like the size of a picture tube, you know, 19-inch picture tube from an old TV set and drop that in there, I would never hear it hit anything. It would just fall
+I would, if I would hold something over, like towards the center of the hole, I couldn't go all the way to the center because, you know, going by 9 feet across, that's more than four feet, four and a half feet across. But sure, if I held something out like the size of a picture tube, you know, 19-inch picture tube from an old TV set and drop that in there, I would never hear it hit anything. It would just fall
 
 [00:08:45] Art Bell:  
 And fall and fall and fall.
@@ -626,7 +626,7 @@ That is weird.
 Yeah, that is a totally-
 
 [00:27:25] Art Bell:  
-Let me ask you this, Mel. It's pretty wide hole, nine feet. Could you take a real high powered light?
+Let me ask you this, Mel. It's pretty wide hole, 9 feet. Could you take a real high powered light?
 
 [00:27:30] Mel Waters:  
 Yes, I did shine lights down there and really didn't get very far with the lights that I had.

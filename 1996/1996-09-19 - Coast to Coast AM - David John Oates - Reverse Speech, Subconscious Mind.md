@@ -323,7 +323,7 @@ Oh, all right, we'll see if we can find it for you. But if you, boy, would I lov
 I have got so many mysteries for you guys.
 
 [00:20:51] David John Oates:  
-I've been doing this for thirteen years.
+I've been doing this for 13 years.
 
 [00:20:54] Art Bell:  
 I understand, David. Hold tight. David John Oates is my guest. Reverse speech is the topic. We'll be right back.
@@ -752,7 +752,7 @@ I have twins.
 Yeah. And so, being into the hobby you are, I guess a hobby now turning into a business?
 
 [00:47:33] David John Oates:  
-Oh yes, yeah, yeah. Well, I've been doing this for a living now for ten years.
+Oh yes, yeah, yeah. Well, I've been doing this for a living now for 10 years.
 
 [00:47:38] Art Bell:  
 Ten years.
@@ -931,11 +931,17 @@ Can you name which wire service that is?
 [00:58:54] David John Oates:  
 Gee whiz, I don't know offhand. I know my publisher's listening to this in to you tonight. He might like to call in and let you know. I'm not too sure. My book's coming out in six weeks' time. In point of fact, I've got four. I'm releasing four books. So for the next year, that release all my findings, and we've already contacted the wire services. They have agreed to carry the story.
 
-[00:59:24] David John Oates:  
-Maybe
+[00:59:24] Art Bell:  
+Hmm.
 
-[00:59:25] David John Oates:  
-I'd like to put up my 1-800 number if anyone wants to buy the book, by the way. Absolutely. Yes, 1-800-231-1776. That's 800-231-1776, and you can get an advance copy of the book. Also, *A Strange Universe* filmed a special on reverse speech this week.
+[00:59:24] David John Oates:  
+Maybe I'd like to put up my 1-800 number if anyone wants to buy the book, by the way.
+
+[00:59:31] Art Bell:  
+Absolutely.
+
+[00:59:32] David John Oates:  
+Yes, 1-800-231-1776. That's 800-231-1776, and you can get an advance copy of the book. Also, *A Strange Universe* filmed a special on reverse speech this week.
 
 [00:59:50] Art Bell:  
 Oh, they did. When will that air?

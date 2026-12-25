@@ -614,7 +614,7 @@ Uh huh.
 And that's exactly what Corso reported as technology that was dispersed from the Roswell crash into industry. So I thought that was pretty interesting. Well, let's ask Frank what the craft was like as best he can remember. Right. Can you describe the craft in as much detail as you remember, Frank?
 
 [00:58:51] Frank Kaufmann (recording):  
-Well, as much as I can remember, the craft was about oh maybe twenty twenty four feet twenty twenty four feet in length, by twelve fourteen feet in width, and approximately six feet in height. Ah. It wasn't round with a dome type. It was almost like a V shape, or well, similar to a stealth bomber. And that that order of design. There was a glow still around the craft itself, but it diminished quite rapidly by the time we got there. And one the chemical boys, I imagine they were examining it, I guess, for about forty five minutes, if I can remember it, before we were allowed to get close to it.
+Well, as much as I can remember, the craft was about oh maybe twenty twenty four feet twenty twenty four feet in length, by twelve fourteen feet in width, and approximately six feet in height. Ah. It wasn't round with a dome type. It was almost like a V shape, or well, similar to a stealth bomber. And that that order of design. There was a glow still around the craft itself, but it diminished quite rapidly by the time we got there. And one the chemical boys, I imagine they were examining it, I guess, for about 45 minutes, if I can remember it, before we were allowed to get close to it.
 
 [00:59:45] John Kirby (recording):  
 Did you have the opportunity to look inside the craft, and did you see anything?

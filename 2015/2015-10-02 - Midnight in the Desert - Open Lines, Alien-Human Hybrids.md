@@ -282,10 +282,10 @@ So a firefly.
 It scared the crap out of me.
 
 [00:25:30] Art Bell:  
-Okay, I'll let that go. So a firefly blew up into something two feet wide. Is that right?
+Okay, I'll let that go. So a firefly blew up into something 2 feet wide. Is that right?
 
 [00:25:37] Caller 6 (Mike):  
-Yes, two feet wide in front of my face, and I could feel the sentience coming off of it.
+Yes, 2 feet wide in front of my face, and I could feel the sentience coming off of it.
 
 [00:25:42] Art Bell:  
 Yes. Well, next time you're going to want to swat it faster.
@@ -822,10 +822,10 @@ Right.
 Sitting on the window near the wing, and I decided I was going to try and do an experiment. And I'm not claiming causality, but I looked out the window after about an hour into the flight, and I looked up and I concentrated and I said, "If there are aliens out there, please give me a sign."
 
 [00:48:45] Art Bell:  
-And you wanted the sign while you were in the middle of a of probably at thirty thousand feet.
+And you wanted the sign while you were in the middle of a of probably at 30,000 feet.
 
 [00:48:50] Caller 11 (Mark):  
-Yes, and we were just about to go over the Pyrenees, and I concentrated for about fifteen to twenty minutes, and I was sitting next to the left wing, and about twenty minutes after I was really seriously concentrating on this,
+Yes, and we were just about to go over the Pyrenees, and I concentrated for about fifteen to twenty minutes, and I was sitting next to the left wing, and about 20 minutes after I was really seriously concentrating on this,
 
 [00:49:04] Art Bell:  
 Yes,

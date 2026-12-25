@@ -3455,7 +3455,7 @@ Well, naturally, you never should point it at an eye, including your cat's eye.
 A lot of people don't realize. They think it's just a toy, you know.
 
 [03:10:17] Art Bell:  
-No, it's a serious. These lasers are very serious. This, as a matter of fact, the one I'm advertising is very powerful. But I'm telling you, cats are absolutely, utterly convinced it is a red bug. And you know you can move it around just like a bug moves, you know. Yeah. And you can make it go up the wall, and their little eyes just follow it right up the wall, and they try and jump. I've got a cat that can do a five foot jump.
+No, it's a serious. These lasers are very serious. This, as a matter of fact, the one I'm advertising is very powerful. But I'm telling you, cats are absolutely, utterly convinced it is a red bug. And you know you can move it around just like a bug moves, you know. Yeah. And you can make it go up the wall, and their little eyes just follow it right up the wall, and they try and jump. I've got a cat that can do a 5 foot jump.
 
 [03:10:40] Caller 53 (Dan):  
 Drives them crazy, doesn't it?

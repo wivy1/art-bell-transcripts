@@ -2048,7 +2048,7 @@ Hi, Rex.
 Hi, David. What do you recommend for a person to start getting involved with reverse speech?
 
 [03:02:09] David John Oates:  
-Well, I'm glad you asked that question. I suggest that first of all you get a hold of a reversing machine, which we sell at my office. You can call 1-800-669-5789. Get hold of my book, which we also sell. And if you're serious about it, I've been doing. I've been training people in reverse speech now for about ten years. I have a year long training program, one weekend a month, that I begin every year in San Diego. But the training program is now available as a correspondence course, so you can roll in and learn how to do it correctly, and you'll become certified at the end of a year. The first step obviously is to get a machine, and you can get them through us.
+Well, I'm glad you asked that question. I suggest that first of all you get a hold of a reversing machine, which we sell at my office. You can call 1-800-669-5789. Get hold of my book, which we also sell. And if you're serious about it, I've been doing. I've been training people in reverse speech now for about 10 years. I have a year long training program, one weekend a month, that I begin every year in San Diego. But the training program is now available as a correspondence course, so you can roll in and learn how to do it correctly, and you'll become certified at the end of a year. The first step obviously is to get a machine, and you can get them through us.
 
 [03:03:05] Caller 7 (Rex):  
 Okay. How much is a machine?

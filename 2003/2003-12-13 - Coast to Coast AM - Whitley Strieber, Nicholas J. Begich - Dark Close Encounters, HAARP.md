@@ -614,7 +614,7 @@ And yet, in a coherent signal within the right frequency range, you can trigger 
 Would the implication there be that what the Earth emits normally affects our behavior? Hence, if the radiation from the Earth were to, in some way, change, our behavior would change with it. Would that be?
 
 [01:02:36] Nick Begich:  
-Well, not necessarily, because the Earth, the energy coming off of the Earth is not necessarily a coherent signal. It's more random and scattered across a range of the spectrum. We're talking about a man-made signal that maintains a pulse rate for a specific period of time to allow those reactions to occur. Something that nature normally doesn't do. A good example of this, and to take it on a different scale, you know, people think about a television set as being pretty harmless. You know, you sit back ten feet from the TV and you're watching the television, and the light emitting from the TV is very low density by the time you're ten feet away. I mean, there's not much energy striking you, right? Yet, if you remember back in Japan a few years back, around '97, there was this episode where these kids were watching a cartoon, and 700 of them went to the hospital with epileptic seizures.
+Well, not necessarily, because the Earth, the energy coming off of the Earth is not necessarily a coherent signal. It's more random and scattered across a range of the spectrum. We're talking about a man-made signal that maintains a pulse rate for a specific period of time to allow those reactions to occur. Something that nature normally doesn't do. A good example of this, and to take it on a different scale, you know, people think about a television set as being pretty harmless. You know, you sit back 10 feet from the TV and you're watching the television, and the light emitting from the TV is very low density by the time you're 10 feet away. I mean, there's not much energy striking you, right? Yet, if you remember back in Japan a few years back, around '97, there was this episode where these kids were watching a cartoon, and 700 of them went to the hospital with epileptic seizures.
 
 [01:03:23] Art Bell:  
 That's right.
@@ -716,7 +716,7 @@ Missile defense is the big issue right now. At least that's what's masking a lot
 Right,
 
 [01:16:23] Nick Begich:  
-And these are under ideal conditions, and you have to consider how fast you know intercontinental ballistic missile at its optimum speed, re-entering is going to maybe get thirty thousand miles an hour.
+And these are under ideal conditions, and you have to consider how fast you know intercontinental ballistic missile at its optimum speed, re-entering is going to maybe get 30,000 miles an hour.
 
 [01:16:34] Art Bell:  
 Oh yeah, I heard a rumor, doctor, that there was some hanky panky going on with the testing in the sense that some of the test vehicles that were to be destroyed were transmitting some sort of signal that would enable the interceptor to home right in.
@@ -1376,7 +1376,7 @@ Yeah, I don't disagree with that. In fact, probably the most difficult material 
 How come there weren't like after she said that like big congressional investigative hearings into this sort of thing with some kind of result at the other end? You're right. I mean, she just came out and said it, and it. No one did a thing. Everybody was shocked. It ran on the evening news. Everybody went, "Wow!" And that was it.
 
 [02:28:35] Nick Begich:  
-And that was it. We never even got to find out who the five hundred thousand people were that they admit to, so they might be able to at least have some relief in their life. The fact is, experimentation, I think, does go on. They try and get what they call informed consent, and every once in a while they get caught because they didn't inform people quite right. So this does go on, but the places where technologies get tested are in the battle environments. I mean, right now in Iraq, I'm sure that we're trying every technical technology that we have available to us in order to see how they work. In terms of individual people in the United States being victimized by these kinds of systems, I hear from probably three to four people every week that make that assertion.
+And that was it. We never even got to find out who the 500,000 people were that they admit to, so they might be able to at least have some relief in their life. The fact is, experimentation, I think, does go on. They try and get what they call informed consent, and every once in a while they get caught because they didn't inform people quite right. So this does go on, but the places where technologies get tested are in the battle environments. I mean, right now in Iraq, I'm sure that we're trying every technical technology that we have available to us in order to see how they work. In terms of individual people in the United States being victimized by these kinds of systems, I hear from probably three to four people every week that make that assertion.
 
 [02:29:19] Art Bell:  
 I bet you do.

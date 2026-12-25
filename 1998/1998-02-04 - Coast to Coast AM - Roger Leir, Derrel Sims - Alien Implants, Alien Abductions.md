@@ -20,7 +20,7 @@ I think so. We've had a beautiful day today and a chance to dry up and have all 
 All right. If you would not mind, I did not retain your bio, so if you would fill the audience in a little bit on your background, it would be helpful.
 
 [00:01:02] Roger Leir:  
-Well, it's quite simple, Art. I've been in private practice as a podiatric surgeon for about thirty-three years. I've had since childhood a interest in ufology. I remember my father walking into the kitchen that interesting day in 1947 and throwing a newspaper down on the table and reading the headline to my mother about the U.S. Air Force capturing a flying disc, he expounded on that to such a great extent. I guess it left a permanent impression on my mind. And I have been a private pilot for a number of years. I have 1,700 hours collected in both multi-engine and single-engine aircraft. I was IFR rated, instrument flight rated.
+Well, it's quite simple, Art. I've been in private practice as a podiatric surgeon for about 33 years. I've had since childhood a interest in ufology. I remember my father walking into the kitchen that interesting day in 1947 and throwing a newspaper down on the table and reading the headline to my mother about the U.S. Air Force capturing a flying disc, he expounded on that to such a great extent. I guess it left a permanent impression on my mind. And I have been a private pilot for a number of years. I have 1,700 hours collected in both multi-engine and single-engine aircraft. I was IFR rated, instrument flight rated.
 
 [00:02:00] Art Bell:  
 A lot of doctors fly, don't they?

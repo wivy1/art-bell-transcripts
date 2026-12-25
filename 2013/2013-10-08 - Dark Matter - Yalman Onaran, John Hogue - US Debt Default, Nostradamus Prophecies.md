@@ -703,7 +703,7 @@ But you can look at my documentations, and you'll find that they are about 80% r
 All right, give me a sense of your 80% hits. What have you been right about?
 
 [02:07:42] John Hogue:  
-Twelve and zero on the predictions for presidents. I make the prediction at least eighteen months in print before the election. I base it on the popular vote, and so that's one. That's twelve of them right there. I predicted in this book twenty twelve twenty thirteen twenty fourteen that the using the astrology, I said there was, and I said this in early April of this year. I said there was going to be a chemical weapons attack in early May and late May. That would be used as an excuse to try to get into Syria. But for NATO,
+Twelve and zero on the predictions for presidents. I make the prediction at least 18 months in print before the election. I base it on the popular vote, and so that's one. That's twelve of them right there. I predicted in this book twenty twelve twenty thirteen twenty fourteen that the using the astrology, I said there was, and I said this in early April of this year. I said there was going to be a chemical weapons attack in early May and late May. That would be used as an excuse to try to get into Syria. But for NATO,
 
 [02:08:21] Art Bell:  
 You made that prediction when?

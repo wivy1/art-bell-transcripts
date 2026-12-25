@@ -26,7 +26,7 @@ Yes, 400,000 people attempted to get online to see those events happen, and we f
 You just got those stats?
 
 [00:07:21] Steven M. Greer:  
-We just now got them out of the system, and what? Here's another interesting stat we just got because it's something that has just been given to us by our carrier, and that is that over 1 million people have downloaded and streamed the video of the National Press Club event that took place on May 9th, and that is also a world record. The other interesting thing is that it's been the largest requested for bandwidth issue that has ever been requested through this largest of all servers that provide this kind of service to the world. What we're finding, in other words, is that even as some of the mainstream media has tried to shut this down, what that's done is shunted it through this alternate media thing that's been created in the sort of new media age, and that's the internet. So it's interesting because `disclosureproject.org`, which is our website, is pushing in the ten million range for hits. But what is more important are the number of people who've taken the time to try to see this incredible testimony from these heroic military people who came forward about eleven months ago.
+We just now got them out of the system, and what? Here's another interesting stat we just got because it's something that has just been given to us by our carrier, and that is that over 1 million people have downloaded and streamed the video of the National Press Club event that took place on May 9th, and that is also a world record. The other interesting thing is that it's been the largest requested for bandwidth issue that has ever been requested through this largest of all servers that provide this kind of service to the world. What we're finding, in other words, is that even as some of the mainstream media has tried to shut this down, what that's done is shunted it through this alternate media thing that's been created in the sort of new media age, and that's the internet. So it's interesting because `disclosureproject.org`, which is our website, is pushing in the ten million range for hits. But what is more important are the number of people who've taken the time to try to see this incredible testimony from these heroic military people who came forward about 11 months ago.
 
 [00:08:31] Art Bell:  
 What do you think, Doctor? What do you think that those kind of numbers can mean? You know, disclosure is your thing, and so you understand very well what the kind of numbers you're talking about mean.
@@ -44,7 +44,7 @@ I think it will be, and I think it will be because some things that are happenin
 If we've got enough people to force it as an issue, how would you go about forcing it as an issue? For example, in the next presidential race, I mean, what would you logistically do to attempt to do that?
 
 [00:11:36] Steven M. Greer:  
-Well, I think we're going. We're going to do some things that we're continuing to ramp up. For example, at the website, there's a link from `disclosureproject.org` within the website where people can fax the president and members of Congress, so they don't have to go through snail mail or email, both of which aren't very effective. And they can fax right into the office of the president and right into their senator or congressman's office a letter that says we want hearings and we want this issue dealt with. That's one way of growing this sort of mass movement. But the other is to bring forward greater and greater levels of testimony. One of the things that we've just released is that we've put together four-hour summary of these military witnesses' testimony that people can get now. They can get it on our website or at 888-DR-GREER, which is a toll free number they can call. And this four-hour tape is again only about a thirtieth of the testimony we have on digital videotape. What we're going to start doing is putting all of that testimony we have boiled down to about thirty-five hours of militaries and various generals and colonels and air traffic controllers and people like this, and it's going to start going up on our website for people who know how to see video streaming on their computers, so that literally thousands and millions of people can see the complete testimony of these people instead of just a smaller sort of snapshot of their testimony.
+Well, I think we're going. We're going to do some things that we're continuing to ramp up. For example, at the website, there's a link from `disclosureproject.org` within the website where people can fax the president and members of Congress, so they don't have to go through snail mail or email, both of which aren't very effective. And they can fax right into the office of the president and right into their senator or congressman's office a letter that says we want hearings and we want this issue dealt with. That's one way of growing this sort of mass movement. But the other is to bring forward greater and greater levels of testimony. One of the things that we've just released is that we've put together four-hour summary of these military witnesses' testimony that people can get now. They can get it on our website or at 888-DR-GREER, which is a toll free number they can call. And this four-hour tape is again only about a thirtieth of the testimony we have on digital videotape. What we're going to start doing is putting all of that testimony we have boiled down to about 35 hours of militaries and various generals and colonels and air traffic controllers and people like this, and it's going to start going up on our website for people who know how to see video streaming on their computers, so that literally thousands and millions of people can see the complete testimony of these people instead of just a smaller sort of snapshot of their testimony.
 
 [00:13:03] Art Bell:  
 How about getting into a situation where somehow there's enough interest generated that somebody, some major reporter, you know, at a White House news conference, should he ever want to have one again, will ask stand up and ask a question about the field, giving him an opportunity to say at least something.
@@ -1415,7 +1415,7 @@ I see what you're doing.
 You get into a hot area and the dang thing dies.
 
 [02:40:16] Art Bell:  
-You know, you've got a crank for about thirty seconds.
+You know, you've got a crank for about 30 seconds.
 
 [02:40:20] Red Elk:  
 Yeah, you crank like crazy.
@@ -1439,7 +1439,7 @@ Oh, a few years back. Well, there you are. You've got one of the very old models
 I love one with that flashlight.
 
 [02:40:49] Art Bell:  
-Now listen to me. Now the newer models, yeah, with the LED light will last. In fact, thirty five minutes for thirty seconds of cranking. That's how far the technology has come since you bought yours.
+Now listen to me. Now the newer models, yeah, with the LED light will last. In fact, 35 minutes for 30 seconds of cranking. That's how far the technology has come since you bought yours.
 
 [02:41:00] Red Elk:  
 It works.
@@ -2012,7 +2012,7 @@ The greys, sir, in the first place, these little ones that everybody's seeing, t
 And they have no soul. These are created beings created by.
 
 [03:22:47] Red Elk:  
-They're thinking plant beings, just as most of their crafts are made out of plants and can expand or extract. Come in little at sixteen feet, go out big at two hundred and fifty feet, pulling our oars.
+They're thinking plant beings, just as most of their crafts are made out of plants and can expand or extract. Come in little at 16 feet, go out big at two hundred and fifty feet, pulling our oars.
 
 [03:23:05] Caller 3:  
 That's. Will we wake in the news media and the respectable people about what's going on?
@@ -2057,7 +2057,7 @@ People make a mistake and type in com.
 I know. Well, everything's com, you know. I'm glad you're an org.
 
 [03:34:33] Red Elk:  
-Next time, if there ever is, sir, at your command, if there is a next time, I would like to literally take about ten minutes, and people come on board with pen and pencil, a pencil and paper, and I will tell how to practice on-demand mental telepathy. We will break AT&T, and our government will not be able to trace masses of people's thoughts, and they won't be listening in. They just can't do it. They haven't got the manpower, and it's a matter of practice.
+Next time, if there ever is, sir, at your command, if there is a next time, I would like to literally take about 10 minutes, and people come on board with pen and pencil, a pencil and paper, and I will tell how to practice on-demand mental telepathy. We will break AT&T, and our government will not be able to trace masses of people's thoughts, and they won't be listening in. They just can't do it. They haven't got the manpower, and it's a matter of practice.
 
 [03:35:14] Art Bell:  
 All right.

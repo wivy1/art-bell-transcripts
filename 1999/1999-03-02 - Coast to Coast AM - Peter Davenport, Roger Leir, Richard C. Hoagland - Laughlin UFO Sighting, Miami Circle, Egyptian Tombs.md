@@ -486,7 +486,7 @@ Made it their feature news peg on the whole show.
 Really?
 
 [00:49:44] Richard C. Hoagland:  
-Zahi notwithstanding. So opening and showing old, dusty, moldy linen in a pine box, you know, thirteen feet down, didn't quite have the same oomph as seeing hieroglyphics depicting technological things in a place where no one should have considered building flying machines thousands of years ago. So the answer to your question is when you put all these bits and pieces together, you know Robert and Graham and me and all the other people like Charles Hapgood, who wrote this book Map of the Ancient Sea Kings 30 years ago,
+Zahi notwithstanding. So opening and showing old, dusty, moldy linen in a pine box, you know, 13 feet down, didn't quite have the same oomph as seeing hieroglyphics depicting technological things in a place where no one should have considered building flying machines thousands of years ago. So the answer to your question is when you put all these bits and pieces together, you know Robert and Graham and me and all the other people like Charles Hapgood, who wrote this book Map of the Ancient Sea Kings 30 years ago,
 
 [00:50:21] Art Bell:  
 Mm-hmm.
@@ -588,7 +588,7 @@ And I think that they are concerned that it might happen again. And I'm coming s
 I know.
 
 [00:55:57] Richard C. Hoagland:  
-I think if the dating of what else is on this little two acres is correct, if there is a 60-foot shaft that you can't dig at the mouth of the ocean now because the ocean is a few feet down, but could only have been dug between 10,000 and 13,000 years ago. Remember the dating of tonight's show.
+I think if the dating of what else is on this little 2 acres is correct, if there is a 60-foot shaft that you can't dig at the mouth of the ocean now because the ocean is a few feet down, but could only have been dug between 10,000 and 13,000 years ago. Remember the dating of tonight's show.
 
 [00:56:16] Art Bell:  
 Yeah, indeed.

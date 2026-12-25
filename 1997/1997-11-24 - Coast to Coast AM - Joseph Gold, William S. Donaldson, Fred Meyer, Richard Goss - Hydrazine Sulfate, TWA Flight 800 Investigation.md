@@ -423,7 +423,7 @@ Not necessarily.
 All right. The
 
 [01:03:28] Fred Meyer:  
-Although it's a gray area. Now we were scheduled fly on an air refueling route. What this is is a direct course and speed and altitude. They're all predetermined. They're filed with the local air route traffic control of the Federal Aviation. They know that we're going to be flying approximately two miles south of the beach on a course parallel to the beach at an altitude, a preset altitude.
+Although it's a gray area. Now we were scheduled fly on an air refueling route. What this is is a direct course and speed and altitude. They're all predetermined. They're filed with the local air route traffic control of the Federal Aviation. They know that we're going to be flying approximately 2 miles south of the beach on a course parallel to the beach at an altitude, a preset altitude.
 
 [01:04:01] Art Bell:  
 So, in other words, had there been something going on, if they had not viewed it as a possible conflict to your flight plan, you might not have been notified.
@@ -755,7 +755,7 @@ No.
 No.
 
 [01:34:42] William S. Donaldson:  
-The reason is that when that aircraft was certified thirty some years ago, they go into unbelievable depth into testing. Okay, number one, and when they do that, they create documents that go to maintenance people, and they create documents that go to pilots, and the document that goes to pilots specifically says due to the testing that was done thirty some years ago, that extended meaning long periods of time of air conditioning unit operation on the ground may raise the temperature ten to twenty degrees Fahrenheit in the center wing tank
+The reason is that when that aircraft was certified thirty some years ago, they go into unbelievable depth into testing. Okay, number one, and when they do that, they create documents that go to maintenance people, and they create documents that go to pilots, and the document that goes to pilots specifically says due to the testing that was done thirty some years ago, that extended meaning long periods of time of air conditioning unit operation on the ground may raise the temperature 10 to 20 degrees Fahrenheit in the center wing tank
 
 [01:35:23] Art Bell:  
 From the ambient

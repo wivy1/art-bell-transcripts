@@ -529,7 +529,7 @@ I don't remember, but I was told by my parents.
 I see. Okay.
 
 [00:43:14] Caller 11:  
-Yeah. So the gas on the stove would turn on at random times during the evening, and the toilets would flush at random times, and nobody was in the bathroom. And there was a room upstairs that it can be cold as hell outside, and it'd be warm, like ninety degrees. And when it was warm outside, it'd be cold as heck in that room.
+Yeah. So the gas on the stove would turn on at random times during the evening, and the toilets would flush at random times, and nobody was in the bathroom. And there was a room upstairs that it can be cold as hell outside, and it'd be warm, like 90 degrees. And when it was warm outside, it'd be cold as heck in that room.
 
 [00:43:51] Art Bell:  
 That's pretty weird. I'm afraid that if you know my gas was coming on by itself, I'd be thinking somebody was trying to do me in.
@@ -1769,7 +1769,7 @@ And you have to gear that up. And once you gear that up, the other half of that 
 Man, I've got another question. A couple of questions. Hold on. A couple of questions. How big is this thing that you built in diameter? Let's say.
 
 [02:14:03] Caller 38 (Spirit Walker):  
-Okay, the one that I made was almost three feet in diameter. It was just an experimental.
+Okay, the one that I made was almost 3 feet in diameter. It was just an experimental.
 
 [02:14:10] Art Bell:  
 Okay. All right, and you used what? And you used what to turn it?

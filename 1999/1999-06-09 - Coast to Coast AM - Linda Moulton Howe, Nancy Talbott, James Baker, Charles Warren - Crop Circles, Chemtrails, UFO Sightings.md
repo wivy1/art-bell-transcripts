@@ -169,10 +169,10 @@ Thanks, Charles. You're on with Art Bell and Linda Moulton Howe.
 And Chuck, you live south of the Philadelphia International Airport, right?
 
 [00:25:44] Charles Warren:  
-That's correct. I live about ten miles south of it.
+That's correct. I live about 10 miles south of it.
 
 [00:25:45] Linda Moulton Howe:  
-And I understand that you've been seeing air traffic and contrails for at least ten years there. So what was unusual back on March 17th when you took those first photos?
+And I understand that you've been seeing air traffic and contrails for at least 10 years there. So what was unusual back on March 17th when you took those first photos?
 
 [00:25:57] Charles Warren:  
 Well, the air traffic here is quite normal, departures and arrivals and flyovers. But on March 17th at 9:00 a.m., I walked outside my back door and was instantly amazed at an enormous checkerboard pattern to the south of my house. When I looked to the west, I noticed dozens upon dozens of contrails stretching from horizon to horizon, running north to south, and this went on until approximately 4 p.m. and it just turned out to be a completely cloudy day, and it actually started out to be the nicest day of the year.

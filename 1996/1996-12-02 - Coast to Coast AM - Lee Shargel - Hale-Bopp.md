@@ -29,7 +29,7 @@ And it's late.
 Yeah, it's after four o'clock in the morning in Fort Lauderdale. Would you fill us in, please, first on your background? You have a doctorate in what?
 
 [00:03:00] Lee Shargel:  
-I have a doctorate in materials science and also in robotics. That's primarily what I worked in. I worked for NASA and the Department of Defense for over twenty years until I left to become a full-time author and lecturer. And when I formed the Galactic Observer Foundation, as the more or less frontman scientists for a group of other scientists that are still employed by those various agencies.
+I have a doctorate in materials science and also in robotics. That's primarily what I worked in. I worked for NASA and the Department of Defense for over 20 years until I left to become a full-time author and lecturer. And when I formed the Galactic Observer Foundation, as the more or less frontman scientists for a group of other scientists that are still employed by those various agencies.
 
 [00:03:30] Art Bell:  
 And where where are your doctorates from?

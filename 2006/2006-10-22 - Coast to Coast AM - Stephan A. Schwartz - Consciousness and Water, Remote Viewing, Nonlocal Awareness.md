@@ -792,7 +792,7 @@ Which group of special interests are going to be able to get access to that? Wat
 It's true. So there's the answer to the question. It certainly is political, and eventually it's going to be water wars. That's been predicted for a number of years that there would be wars about water.
 
 [01:50:43] Stephan A. Schwartz:  
-Oh, I see it happening. Let me give you another one. It takes a thousand tons of water to grow a ton of grain. So when you when grain moves around the world, what's really moving around the world is water. And when that water is not available to grow that grain. What's going to happen? There are huge, huge problems that are coming along. As the ice melts, the current predictions are that if the ice sheets completely melt, that the sea will rise 21 feet. They are now talking that by the end of this century, it will rise three feet. Now that doesn't sound like very much, but if you look, if you hold your feet, you hold your hand three feet off the ground, and you imagine that the water is now that deep, and you see a plane going out in all directions, you will be astonished at how much of it covers. I mean, I live in Virginia Beach, and I live on the water, and if the water came up three feet, my living room would be a swimming pool.
+Oh, I see it happening. Let me give you another one. It takes a thousand tons of water to grow a ton of grain. So when you when grain moves around the world, what's really moving around the world is water. And when that water is not available to grow that grain. What's going to happen? There are huge, huge problems that are coming along. As the ice melts, the current predictions are that if the ice sheets completely melt, that the sea will rise 21 feet. They are now talking that by the end of this century, it will rise 3 feet. Now that doesn't sound like very much, but if you look, if you hold your feet, you hold your hand 3 feet off the ground, and you imagine that the water is now that deep, and you see a plane going out in all directions, you will be astonished at how much of it covers. I mean, I live in Virginia Beach, and I live on the water, and if the water came up 3 feet, my living room would be a swimming pool.
 
 [01:51:48] Art Bell:  
 Well, I think that's
@@ -801,7 +801,7 @@ Well, I think that's
 You live in Manila, for instance. The Philippines are going to be devastated by the rise in seawater.
 
 [01:51:57] Art Bell:  
-No question about it. I can see the water from my window, and three feet would probably put it at the base of my building.
+No question about it. I can see the water from my window, and 3 feet would probably put it at the base of my building.
 
 [01:52:04] Stephan A. Schwartz:  
 Yes, you'd be doing the show in a bathing suit.

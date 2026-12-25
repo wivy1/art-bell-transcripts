@@ -623,7 +623,7 @@ Well, I'm Millennium Master. Glad.
 Well, I put up the website for him, and you know, we put up a number of things on that website that he wanted me to put up there. There's several things that I didn't put up there because I didn't feel they were appropriate, but in any case, after his show with you, I believe that was December 30th. Many people started to wonder, well, what's up with this guy?
 
 [00:44:51] Art Bell:  
-Any idea, out of curiosity, Michael, why it took my program for people to start to wonder? In other words, my understanding is that Mr. Stephens was out doing other programs and pretty active on the internet and other radio shows for like eighty days. Eighty days-that's a long time.
+Any idea, out of curiosity, Michael, why it took my program for people to start to wonder? In other words, my understanding is that Mr. Stephens was out doing other programs and pretty active on the internet and other radio shows for like 80 days. 80 days-that's a long time.
 
 [00:45:12] Michael Theroux:  
 Yes, he was.
@@ -2542,10 +2542,10 @@ Our mission is oh it's manyfold. We're trying to incorporate the idea that the q
 Well, I hope everybody will take the opportunity to fly to your website and take a look at what you're doing. You've been a great guest. It's been an extremely enjoyable evening, and two hours ago, free information. My goodness. The number is 1-888-825-2773. Is that a twenty-four-hour number, Michael, or just during the day, or when should people call it?
 
 [03:12:27] Michael Theroux:  
-Basically, our hours are nine to five, but there is an answering machine, so it's twenty-four hours.
+Basically, our hours are nine to five, but there is an answering machine, so it's 24 hours.
 
 [03:12:33] Art Bell:  
-Twenty-four hours. Okay. Well, it has been a real pleasure having you with us tonight, and we will have you back again, Michael.
+24 hours. Okay. Well, it has been a real pleasure having you with us tonight, and we will have you back again, Michael.
 
 [03:12:41] Michael Theroux:  
 All right, thanks, Art.

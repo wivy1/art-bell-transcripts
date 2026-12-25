@@ -238,13 +238,13 @@ Hi, Art. This is Jeff, the record cat from Milwaukee, six twenty WTMJ.
 Yes, sir.
 
 [00:35:35] Caller 3 (Jeff):  
-Yeah, just wanted to inform you, just in case somebody didn't call you about the weather down here. Yesterday, topped out about fifty three degrees about noonish. The temperature fell, and by about ten o'clock at night, it was about 10 degrees with a windchill about twenty five below.
+Yeah, just wanted to inform you, just in case somebody didn't call you about the weather down here. Yesterday, topped out about 53 degrees about noonish. The temperature fell, and by about ten o'clock at night, it was about 10 degrees with a windchill about twenty five below.
 
 [00:35:52] Art Bell:  
 Huh. What about now?
 
 [00:35:58] Caller 3 (Jeff):  
-It's still-it's not quite as cold. It's-I would say-it's like ten, fifteen degrees below zero.
+It's still-it's not quite as cold. It's-I would say-it's like 10, 15 degrees below zero.
 
 [00:36:07] Art Bell:  
 Well, I don't know what to say about that except better thee than me.
@@ -253,7 +253,7 @@ Well, I don't know what to say about that except better thee than me.
 Yeah,
 
 [00:36:14] Art Bell:  
-It's been running up to about sixty-five, seventy degrees here during the day. It's been really hard to take.
+It's been running up to about 65, 70 degrees here during the day. It's been really hard to take.
 
 [00:36:22] Caller 3 (Jeff):  
 Well, seems like really nice compared to here.
@@ -394,7 +394,7 @@ Surely would. You know that guy from this big planet that you were speculating o
 Yeah.
 
 [00:40:47] Caller 5 (Pete):  
-He might be a superman, but he'd also be only fifteen inches tall and about six feet wide.
+He might be a superman, but he'd also be only 15 inches tall and about 6 feet wide.
 
 [00:40:53] Art Bell:  
 Well, that also would be. I don't know if I'd enjoy that at all either. Now, I mean, who's to say though? They, they might. Well, you're right. They would need a wide, strong base of support.
@@ -569,7 +569,7 @@ All right, Right now, well, this is in this is in Canadian metric stuff, so okay
 43 degrees, 43 degrees below zero.
 
 [00:55:44] Caller 6:  
-We have a little wind about 35 kilometers an hour, which is about 20 miles per hour down there, and in the last 10 days or so, we've had eight inches of snow per day, so we're up around two meters, which would be about six feet of snow, and it just seems to keep coming down, and it basically hasn't even stopped a school bus down up here yet, so so we're not really too worried about the weather, but you have to dress for it.
+We have a little wind about 35 kilometers an hour, which is about 20 miles per hour down there, and in the last 10 days or so, we've had 8 inches of snow per day, so we're up around 2 meters, which would be about 6 feet of snow, and it just seems to keep coming down, and it basically hasn't even stopped a school bus down up here yet, so so we're not really too worried about the weather, but you have to dress for it.
 
 [00:56:16] Art Bell:  
 How much at this time of year? How much daylight are you getting every day?
@@ -656,7 +656,7 @@ Ah, not so many nowadays. Not as I used to, you know, twenty, thirty years ago.
 Tell me something. I I visited Mazatlan, as you may have heard if you listen. Yeah, I was there about six months ago. And the the people I talked to in Mazatlan felt that a revolution would come in Mexico. That it was probably inevitable. What are your feelings about that?
 
 [01:00:23] Caller 7 (Jim):  
-It's quite a question. I've been living in Mexico for about thirty-five years now. The situation isn't really very good. I would say that at least 50% of Mexicans are in a very, very poor situation, close to starvation. It's pretty bad, but Mexicans are sort of a noble type, you know. They're not a fighting type. If this was Europe or Argentinos, I mean, something probably would be done about it. The big problem here is the two problems actually: ignorance and corruption. You know, ignorance allows corruption, and that's the way it goes.
+It's quite a question. I've been living in Mexico for about 35 years now. The situation isn't really very good. I would say that at least 50% of Mexicans are in a very, very poor situation, close to starvation. It's pretty bad, but Mexicans are sort of a noble type, you know. They're not a fighting type. If this was Europe or Argentinos, I mean, something probably would be done about it. The big problem here is the two problems actually: ignorance and corruption. You know, ignorance allows corruption, and that's the way it goes.
 
 [01:01:05] Art Bell:  
 Well, I know there is a big problem with corruption in Mexico, so big that many of the people that we talked to said it simply will have to end. And they're very suspicious, of course, about the shootings that occurred prior to the election. And they said this is not going to last. There's going to be trouble. Would you generally agree or disagree?
@@ -1340,7 +1340,7 @@ we like to use the more highfaluting term staterooms.
 Staterooms, okay.
 
 [01:31:25] Paul Niskanen:  
-They're they're very comfortable. A typical ship that many people have been on might be one hundred and thirty, one hundred and forty square feet, which is pretty compact. Most of these rooms are going to be very close to two hundred square feet.
+They're they're very comfortable. A typical ship that many people have been on might be one hundred and thirty, one hundred and forty square feet, which is pretty compact. Most of these rooms are going to be very close to 200 square feet.
 
 [01:31:38] Art Bell:  
 So they're way above the industry standard.
@@ -1442,7 +1442,7 @@ well, that's a good question. Booking means calling, getting a stateroom or a pl
 Right.
 
 [01:36:07] Paul Niskanen:  
-The deposit, $650, as I recall, and that's all you have to put up until we get about eighty five days before departure.
+The deposit, $650, as I recall, and that's all you have to put up until we get about 85 days before departure.
 
 [01:36:19] Art Bell:  
 Oh, okay. Then

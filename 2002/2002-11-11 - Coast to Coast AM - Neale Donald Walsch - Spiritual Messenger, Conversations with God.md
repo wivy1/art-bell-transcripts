@@ -426,7 +426,7 @@ And they had a North Vietnamese soldier come out in the middle there, you know, 
 He disappeared.
 
 [00:45:05] Caller 6 (Michael):  
-I swear to God, it wasn't there. I mean, we'd seen it, and if you'd have looked, you'd have said it's real. And it wasn't three D; it was four D. I mean, it was there. And then all of a sudden, a great big genie come up by the podium, at least twenty feet tall. It was color. You know how you see the television shows today with the cartoon characters?
+I swear to God, it wasn't there. I mean, we'd seen it, and if you'd have looked, you'd have said it's real. And it wasn't three D; it was four D. I mean, it was there. And then all of a sudden, a great big genie come up by the podium, at least 20 feet tall. It was color. You know how you see the television shows today with the cartoon characters?
 
 [00:45:27] George Noory:  
 Yeah, yeah, that huge thing.
@@ -444,7 +444,7 @@ No, I'm not pulling your leg. I swear to God, I've always tried to figure out, a
 With the genie like puffed out of what a lamp or something?
 
 [00:45:47] Caller 6 (Michael):  
-No, it just appeared. It was like a little some smoke, you know, there by the podium. Then all of a sudden, it appeared, and it was like twenty feet tall, and it was moving and talking. Its lips were moving, its eyes, and it was really weird.
+No, it just appeared. It was like a little some smoke, you know, there by the podium. Then all of a sudden, it appeared, and it was like 20 feet tall, and it was moving and talking. Its lips were moving, its eyes, and it was really weird.
 
 [00:46:01] George Noory:  
 What was? Well, you think it was like a hologram? Maybe they.
@@ -528,7 +528,7 @@ Good. Wanted to call and tell you about a storm experience that I had and a lot 
 All right, make it a fast stormy story.
 
 [00:50:26] Caller 8:  
-Hurricane Hugo. Hurricane Hugo came to shore down in Charleston, South Carolina. I live around Charlotte, North Carolina, which is about 200 miles inland from where it came to shore. When it got to us, it was still a Category Three hurricane. It got two hundred miles.
+Hurricane Hugo. Hurricane Hugo came to shore down in Charleston, South Carolina. I live around Charlotte, North Carolina, which is about 200 miles inland from where it came to shore. When it got to us, it was still a Category Three hurricane. It got 200 miles.
 
 [00:50:47] George Noory:  
 Pretty good size, wasn't it?
@@ -683,7 +683,7 @@ You know, I've read Conversations with God, and it's remarkable. More importantl
 [01:19:20] Neale Donald Walsch:  
 A very good question. About one third of the way into what became Book One, which for me was, let me explain that this dialogue that I was having went on for the entire night. It was for the next four hours or so. It was eight thirty in the morning on a Saturday morning. This began on a Friday in the Friday Saturday morning time, and by Saturday morning at eight thirty, I had been sitting there for four hours writing.
 
-And you know, ordinarily, if I was writing a letter to someone, my hand would get tired after about twenty minutes.
+And you know, ordinarily, if I was writing a letter to someone, my hand would get tired after about 20 minutes.
 
 [01:19:53] George Noory:  
 Yeah.
@@ -943,7 +943,7 @@ Well, on the appearance of national media, they would look at that. But you neve
 [02:13:49] Neale Donald Walsch:  
 It was the furthest thing from my mind. I can't even. First of all, I was astonished that anybody would publish it to begin with. And after a small publisher on the East Coast agreed to publish it never occurred to me that more than a few thousand. I thought you know I'm going to sell three or four thousand copies of this thing, and wouldn't that be satisfying? Wouldn't that be nice to know that you know three or four thousand people have shared the experience that I was given to share in this way, and so I would-I was going to be immensely satisfied with that.
 
-It never, of course, it never occurred to me that many people would buy the book in the first three weeks, and that ultimately, in the first year, over fifty thousand copies would be sold in the first twelve months, which made it an instant bestseller, and it wound up being on the bestseller list for over two and a half years. And every other book in the With God series has made the New York Times bestseller list as well.
+It never, of course, it never occurred to me that many people would buy the book in the first three weeks, and that ultimately, in the first year, over fifty thousand copies would be sold in the first 12 months, which made it an instant bestseller, and it wound up being on the bestseller list for over two and a half years. And every other book in the With God series has made the New York Times bestseller list as well.
 
 So, no, no, no one-no one can dream of such a thing. No one can plan such a thing. No one could even-I don't think-reasonably hope for such a thing. I mean, there are very few people who have had seven New York Times bestsellers in a period of seven years. That's-that's almost unheard of in the publishing business. And by the way, I don't say that arrogantly or boastfully, because the credit does not belong to me, and frankly, it doesn't even belong to my co-author.
 

@@ -895,7 +895,7 @@ Well, twice in the past eight months, they've been under ninety-day warning.
 Really?
 
 [01:04:44] Caller 9:  
-That it could go any time in the next ninety days.
+That it could go any time in the next 90 days.
 
 [01:04:47] Art Bell:  
 God, you know, living near something like that would be freaky, wouldn't?
@@ -1183,7 +1183,7 @@ Exactly. But it had a little bit of a glow around it. That was the only differen
 Oh.
 
 [01:18:44] Caller 12:  
-Its mouth was full of them, and I could see its tongue, and I could see it breathing, and it just kept getting closer to my face, its face closer to my face, and it got to within very slowly, within about four inches of my face, and I couldn't stand it anymore. I had to do something, even though it hadn't made an aggressive move towards me.
+Its mouth was full of them, and I could see its tongue, and I could see it breathing, and it just kept getting closer to my face, its face closer to my face, and it got to within very slowly, within about 4 inches of my face, and I couldn't stand it anymore. I had to do something, even though it hadn't made an aggressive move towards me.
 
 [01:19:08] Art Bell:  
 Well, that's what I call aggressive. It's four inches from you. Is really in your space.
@@ -1837,7 +1837,7 @@ Well, that's exactly what we did, and we were both looking, and all of a sudden,
 What was this a human creature or how much detail could you see of the?
 
 [01:55:50] Caller 18:  
-Okay, Art, we were standing probably about three feet from this being. I prefer not to say creature or monster, but I feel like this is the first time I've put this story out. Actually, the person that was with me, I forced him not to tell anybody about it.
+Okay, Art, we were standing probably about 3 feet from this being. I prefer not to say creature or monster, but I feel like this is the first time I've put this story out. Actually, the person that was with me, I forced him not to tell anybody about it.
 
 [01:56:06] Art Bell:  
 So he saw too.

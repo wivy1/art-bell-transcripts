@@ -1282,7 +1282,7 @@ Your batting average.
 Stop.
 
 [01:31:12] Art Bell:  
-Yeah, you got to stop. Thank you, thank you, Kathy. You got to stop. Have you seen these photographs of Buffalo? Seven feet of snow. Good God! Seven feet of snow, and maybe more on the way. Yeah, you know what? I somebody from Buffalo is never going to get through. So why don't I do this? One of y'all in Buffalo, fast blast me your phone number. I really would like to chat for a minute with somebody sitting in seven feet of snow. I cannot fathom that. I mean, I remember big, big snowstorms when I was a kid. You know, Connecticut, New Jersey, but mostly up in Connecticut. You know, we had some doozers, but seven feet of snow-that's that's really over the top in more ways than one. And so, if somebody in Buffalo would fast blast me their phone number, I will call you because obviously the odds of your being able to get through here are kind of slim. West of the Rockies, you're on the air. Hello.
+Yeah, you got to stop. Thank you, thank you, Kathy. You got to stop. Have you seen these photographs of Buffalo? 7 feet of snow. Good God! 7 feet of snow, and maybe more on the way. Yeah, you know what? I somebody from Buffalo is never going to get through. So why don't I do this? One of y'all in Buffalo, fast blast me your phone number. I really would like to chat for a minute with somebody sitting in 7 feet of snow. I cannot fathom that. I mean, I remember big, big snowstorms when I was a kid. You know, Connecticut, New Jersey, but mostly up in Connecticut. You know, we had some doozers, but 7 feet of snow-that's that's really over the top in more ways than one. And so, if somebody in Buffalo would fast blast me their phone number, I will call you because obviously the odds of your being able to get through here are kind of slim. West of the Rockies, you're on the air. Hello.
 
 [01:32:19] Caller 12 (Kayla):  
 Hi, Art. This is Kayla from Harrisburg, Oregon.
@@ -1648,19 +1648,19 @@ That's that. But that's how much snow again?
 That's total for the season.
 
 [01:43:20] Art Bell:  
-Well, what do you figure? How do you figure? Buffalo must have really ticked off somebody high up. I mean, seven feet of snow, sir.
+Well, what do you figure? How do you figure? Buffalo must have really ticked off somebody high up. I mean, 7 feet of snow, sir.
 
 [01:43:30] Caller 16 (Tim):  
 The wind, the winds went the entire length of Lake Erie. Usually, they come across Lake Erie, and I'm in a traditional snow belt area. And usually, we have more snow than Buffalo.
 
 [01:43:44] Art Bell:  
-Well, can you imagine seven feet?
+Well, can you imagine 7 feet?
 
 [01:43:47] Caller 16 (Tim):  
 I can imagine it. Only imagine it.
 
 [01:43:51] Art Bell:  
-I mean, that's up to seven feet. That's like covering people's windows and stuff.
+I mean, that's up to 7 feet. That's like covering people's windows and stuff.
 
 [01:43:57] Caller 16 (Tim):  
 Yes, I have old photos of our home where the driveway has like ten foot on each side.
@@ -1699,7 +1699,7 @@ Well, I know.
 I mean, do you dig out? Do you open the door and start digging out?
 
 [01:47:58] Caller 17 (Carol):  
-Well, it's cumulative, so we've been able to keep on top of it that way, so that it would snow for like a foot, two feet, three feet, and use snow plow and you know shovel and everything, and so that you keep on top of it that way, so that when you open the door, it's not the seven feet; it might be two or three feet, but then the next day some more falls and you clear that out, so that the snow piles are maybe ten, twelve feet high sometimes because of having to pile it up and up and up. That type of thing, yeah.
+Well, it's cumulative, so we've been able to keep on top of it that way, so that it would snow for like a foot, 2 feet, three feet, and use snow plow and you know shovel and everything, and so that you keep on top of it that way, so that when you open the door, it's not the 7 feet; it might be two or three feet, but then the next day some more falls and you clear that out, so that the snow piles are maybe ten, twelve feet high sometimes because of having to pile it up and up and up. That type of thing, yeah.
 
 [01:48:23] Art Bell:  
 You don't, you know, they don't have snow like this up where the Eskimos come from.
@@ -1738,7 +1738,7 @@ All right, thank you, hon, for coming on the air. Thank you very much. Take care
 All right.
 
 [01:49:46] Art Bell:  
-So there's a voice from down under. Down under, seven feet of snow with a couple more coming. That's absolutely amazing, and we're going to hear more stories like that as the weather becomes more severe all the way around, which it is barely doing right now. First time caller line, you're on the air. Hello.
+So there's a voice from down under. Down under, 7 feet of snow with a couple more coming. That's absolutely amazing, and we're going to hear more stories like that as the weather becomes more severe all the way around, which it is barely doing right now. First time caller line, you're on the air. Hello.
 
 [01:50:07] Caller 18 (Mark):  
 Hi, Art.
@@ -2587,7 +2587,7 @@ And where are you, Fred?
 Knik, Alaska.
 
 [02:19:53] Art Bell:  
-Knik, Alaska. All right. Do you have seven feet of snow in Knik?
+Knik, Alaska. All right. Do you have 7 feet of snow in Knik?
 
 [02:19:58] Caller 29 (Fred):  
 No, y'all got all our snow. You know, we ours been melting off.

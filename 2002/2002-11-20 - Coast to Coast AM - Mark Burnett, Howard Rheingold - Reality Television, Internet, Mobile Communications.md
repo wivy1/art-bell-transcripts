@@ -149,7 +149,7 @@ I mean, here remember, Eco-Challenge is far more of a true event than is a TV sh
 Yes, I've covered that.
 
 [00:16:13] Mark Burnett:  
-And so you know, those people would do that with or without the TV cameras. It's like climbing Everest. Eco-Challenge is clearly one of the toughest competitions in the world. It is on the par of climbing Everest, and it's worse in some ways because it's you know twelve days straight, teams of four, reliant on other people more than just yourself, and it's almost a holy grail of adventure sports.
+And so you know, those people would do that with or without the TV cameras. It's like climbing Everest. Eco-Challenge is clearly one of the toughest competitions in the world. It is on the par of climbing Everest, and it's worse in some ways because it's you know 12 days straight, teams of four, reliant on other people more than just yourself, and it's almost a holy grail of adventure sports.
 
 [00:16:41] Art Bell:  
 It's not the money, is it? I mean, I forget what it was. It's some paltry amount of money to win Eco-Challenge, right?
@@ -209,7 +209,7 @@ If we left the registration open, you know, for a week or a month, oh my god, I 
 Well, then how do you possibly pick from among such a gigantic group?
 
 [00:19:05] Mark Burnett:  
-Well, some of them are repeat who we know, and some of it is first come first served, and a few of them basically put all the names we got in that twenty minutes into a hat and make it into a lottery. So there's a number of different ways that people get in.
+Well, some of them are repeat who we know, and some of it is first come first served, and a few of them basically put all the names we got in that 20 minutes into a hat and make it into a lottery. So there's a number of different ways that people get in.
 
 [00:19:18] Art Bell:  
 Does having won a previous Eco-Challenge automatically qualify you?
@@ -717,7 +717,7 @@ No, this is really something that apparently goes back decades before the intern
 I don't know. I mean, you were starting to talk about South America before the break. You mentioned the coup in South America.
 
 [01:11:56] Howard Rheingold:  
-Well, yes, the official coup was backed by the mass media. So every twenty minutes on the television, on the radio, go and demonstrate. The other side, they only had the text messages, the cell phones, and the email. So they were able through their grassroots to organize counter demonstrations. But the point of this being that we're just seeing the first signs of a kind of decentralized collective action that emerges because we have a new way to coordinate our activities. And that got me to thinking. Well, we're seeing some other signs. Napster. Now there's an issue about stealing music.
+Well, yes, the official coup was backed by the mass media. So every 20 minutes on the television, on the radio, go and demonstrate. The other side, they only had the text messages, the cell phones, and the email. So they were able through their grassroots to organize counter demonstrations. But the point of this being that we're just seeing the first signs of a kind of decentralized collective action that emerges because we have a new way to coordinate our activities. And that got me to thinking. Well, we're seeing some other signs. Napster. Now there's an issue about stealing music.
 
 [01:12:41] Art Bell:  
 Napster, yeah, but now it's file sharing, right?
@@ -1938,7 +1938,7 @@ Yes, I do. And I'll tell you, there's one word: insurance. If your bank guarante
 And your bank does that for you?
 
 [02:46:00] Howard Rheingold:  
-If my bank does that for me, it's pretty good. Insurance companies, they know exactly how much fraud is going on out there and how much they need to charge for a premium to cover that. So as long as the insurance companies are covering, I mean, after all, how many people go into a restaurant every day? They give their credit card to some teenager who takes it into a back room and disappears for ten minutes.
+If my bank does that for me, it's pretty good. Insurance companies, they know exactly how much fraud is going on out there and how much they need to charge for a premium to cover that. So as long as the insurance companies are covering, I mean, after all, how many people go into a restaurant every day? They give their credit card to some teenager who takes it into a back room and disappears for 10 minutes.
 
 [02:46:24] Art Bell:  
 I know that. You know that's the point I've tried to make to some of my friends who say I'll never buy anything on the internet? I'll never do it. Well, you pointed out once you've put that credit card in somebody's hand and they go into the back room to check it out, that's probably less secure than going over the internet, isn't it?

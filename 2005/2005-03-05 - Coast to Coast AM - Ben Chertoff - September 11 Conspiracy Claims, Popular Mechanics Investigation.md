@@ -64,7 +64,7 @@ I just have a question about the molten steel.
 Oh well, go. You're a little early. I mean, the guy to really answer this is about to be on the air. But what is your question?
 
 [00:40:56] Caller 1:  
-Well, the pools of molten steel were burning seventy feet below the street level for about a hundred days after 9/11, and jet fuel burns off within a couple of minutes, and so that's why we saw the black plumes of smoke rising because it was the fires were starving. My question is, if it takes 5,182 degrees Fahrenheit to make steel into a liquid molten state, then I would like to know how these how hydrocarbon fires, which can't burn in an oxygen-starved environment, as these underground fires did, how this could have happened. How does he explain the pools of molten steel burning seventy feet below street level?
+Well, the pools of molten steel were burning 70 feet below the street level for about a hundred days after 9/11, and jet fuel burns off within a couple of minutes, and so that's why we saw the black plumes of smoke rising because it was the fires were starving. My question is, if it takes 5,182 degrees Fahrenheit to make steel into a liquid molten state, then I would like to know how these how hydrocarbon fires, which can't burn in an oxygen-starved environment, as these underground fires did, how this could have happened. How does he explain the pools of molten steel burning 70 feet below street level?
 
 [00:41:38] Art Bell:  
 All right, I can assure you, we're going to get to all of that. We are going to get to all of that. We're going to talk about the temperature that steel will begin to melt at, and more importantly, we're going to talk about the temperature at which steel will begin to weaken.
@@ -474,7 +474,7 @@ Exactly, and that's not uncommon. When we talk to a whole bunch of crash investi
 Further.
 
 [01:24:01] Ben Chertoff:  
-In a case in Alaska, I mean the point is the NTSB investigators found nothing unusual here. The plane was coming in somewhere between 500 and 600 miles an hour, and it crashed in a space of thirty feet. And you've got the engine, which is extremely dense. One of the engines was augered into the ground; the other rolled along down a hill into a catchment basin, and it's directly in line with where the flight is going.
+In a case in Alaska, I mean the point is the NTSB investigators found nothing unusual here. The plane was coming in somewhere between 500 and 600 miles an hour, and it crashed in a space of 30 feet. And you've got the engine, which is extremely dense. One of the engines was augered into the ground; the other rolled along down a hill into a catchment basin, and it's directly in line with where the flight is going.
 
 [01:24:29] Art Bell:  
 Isn't there audio? Plenty of audio, or at least quite a bit of audio evidence. People on cell phones with relatives and others describing that the passengers were going to take control of this airplane. I mean, was that wrong?
@@ -552,7 +552,7 @@ Of course, the World Trade Center had spray-on fireproofing, and when steel gets
 So it bends,
 
 [01:31:45] Ben Chertoff:  
-Yeah, exactly, exactly, and it becomes softer and it loses its structural integrity. And you've got to realize that these buildings are put together very carefully and very tightly, so that when you've got structural components that are changing shape, that are expanding, it's going to do quite a bit to the structural integrity of the building itself. But one of the most important takeaways from the whole thing is that the jet fuel didn't burn for that long. What happened was the planes went in. The jet fuel burned for about ten minutes, and you had this very intense heat for ten minutes, and that set everything else that was on those floors on fire, and so you've got that fire, and that burned for quite a while until the towers actually collapsed.
+Yeah, exactly, exactly, and it becomes softer and it loses its structural integrity. And you've got to realize that these buildings are put together very carefully and very tightly, so that when you've got structural components that are changing shape, that are expanding, it's going to do quite a bit to the structural integrity of the building itself. But one of the most important takeaways from the whole thing is that the jet fuel didn't burn for that long. What happened was the planes went in. The jet fuel burned for about 10 minutes, and you had this very intense heat for 10 minutes, and that set everything else that was on those floors on fire, and so you've got that fire, and that burned for quite a while until the towers actually collapsed.
 
 [01:32:27] Art Bell:  
 You mean like all the furniture and the
@@ -684,7 +684,7 @@ Right, that the size was too small. What happened was the one of the wings hit t
 Right.
 
 [01:39:50] Ben Chertoff:  
-So what you have is this very compact. What does you know to a certain extent resemble a missile? Of course, it's a passenger jet. That's what actually entered the Pentagon, and they and of course they did find the plane. It was part of it was halfway into the basement at the end, and it was compacted into about twenty feet. And there was also enormous amounts of small debris littering the lawn of the Pentagon.
+So what you have is this very compact. What does you know to a certain extent resemble a missile? Of course, it's a passenger jet. That's what actually entered the Pentagon, and they and of course they did find the plane. It was part of it was halfway into the basement at the end, and it was compacted into about 20 feet. And there was also enormous amounts of small debris littering the lawn of the Pentagon.
 
 [01:40:15] Art Bell:  
 Well, there were photographs of that, and not only photographs, but eyewitness testimony of people who said they were holding plane pieces in their hand.
@@ -1254,7 +1254,7 @@ But Jamie McIntyre for CNN was right there live, stating there was no significan
 Right, there wasn't, which is what you would expect when a plane is very thin aluminum, and the thing was going extremely quickly, and it's hitting reinforced concrete. The energy involved is enormous.
 
 [02:29:57] Caller 7:  
-What about the lamp standards given the altitude of the structure, The first floor being the major impact site. The lampstand is on the highway, not more than say forty yards from the building. How do you get a plane to do a left turn, nose in, into a building?
+What about the lamp standards given the altitude of the structure, The first floor being the major impact site. The lampstand is on the highway, not more than say 40 yards from the building. How do you get a plane to do a left turn, nose in, into a building?
 
 [02:30:12] Ben Chertoff:  
 I you know to be perfectly honest, we didn't deal with the lampstands. It's something that we might look at.

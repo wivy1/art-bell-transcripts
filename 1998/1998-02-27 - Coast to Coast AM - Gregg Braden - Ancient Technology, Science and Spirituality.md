@@ -829,7 +829,7 @@ Sure. Well, the a lot of people are asking. We have a free newsletter that talks
 You have a free newsletter?
 
 [00:58:36] Gregg Braden:  
-It's been free for twelve years now. 1-800-637.
+It's been free for 12 years now. 1-800-637.
 
 [00:58:43] Art Bell:  
 Wait a minute. 1-800

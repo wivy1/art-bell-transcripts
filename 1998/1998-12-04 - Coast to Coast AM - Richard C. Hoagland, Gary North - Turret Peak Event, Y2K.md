@@ -803,7 +803,7 @@ You guys?
 Well, you know, as far as radio announcers and TV and everything like that,
 
 [00:35:10] Art Bell:  
-I've been doing it for fourteen years straight on this program alone.
+I've been doing it for 14 years straight on this program alone.
 
 [00:35:13] Caller 7:  
 I've been listening since the other radio station here in Phoenix, but I look at it as I know I'm a little on the nervous side.
@@ -1453,7 +1453,7 @@ Those four words, the computer is down.
 Right.
 
 [01:32:39] Gary North:  
-I believe are the most dangerous four words that we have faced in the last fifty years, and maybe ever. The computer is down. That four-word phrase always serves in a normal circumstance of buying time, and the person says, "Oh well, I understand." I mean, everybody nods. If the magic phrase "the computer is down," the average American at that point he quits yelling, because if the computer is down, what can he say? He can't yell at the computer, and doesn't do any good to yell at the girls.
+I believe are the most dangerous four words that we have faced in the last 50 years, and maybe ever. The computer is down. That four-word phrase always serves in a normal circumstance of buying time, and the person says, "Oh well, I understand." I mean, everybody nods. If the magic phrase "the computer is down," the average American at that point he quits yelling, because if the computer is down, what can he say? He can't yell at the computer, and doesn't do any good to yell at the girls.
 
 [01:33:13] Art Bell:  
 That's right.

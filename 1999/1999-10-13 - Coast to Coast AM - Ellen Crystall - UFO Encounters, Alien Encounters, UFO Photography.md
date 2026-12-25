@@ -3702,7 +3702,7 @@ God, that's scary.
 And it has to do with underground water.
 
 [04:13:19] Art Bell:  
-Yeah. Nothing. Thank you. Nothing scares me in the world like the concept of being of having the ground open, and being sucked in and buried alive. Maybe it wouldn't be as bad if you were in your car. Maybe to be worse, have all that oxygen to sit there and turn on your headlights and nothing would happen. There you are, thirty feet underground, waiting for the little air to give way, and that's it. You're buried in your car. Horrible. Absolutely horrible. International line, you are on the air. Hello.
+Yeah. Nothing. Thank you. Nothing scares me in the world like the concept of being of having the ground open, and being sucked in and buried alive. Maybe it wouldn't be as bad if you were in your car. Maybe to be worse, have all that oxygen to sit there and turn on your headlights and nothing would happen. There you are, 30 feet underground, waiting for the little air to give way, and that's it. You're buried in your car. Horrible. Absolutely horrible. International line, you are on the air. Hello.
 
 [04:14:00] Caller 20:  
 Hello. I want to talk to Art.

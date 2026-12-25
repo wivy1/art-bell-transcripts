@@ -1212,7 +1212,7 @@ Well, they used suits in Fukushima, for instance. Why are these space suits so g
 Entirely different situation. The kind of radiation, the energy levels of the radiation, and the duration of staying there, living there. I was going to say, but Fukushima is entirely different kind of situation. High energy gamma rays from nuclear fuel. That was a mess.
 
 [02:00:43] Jay Weidner:  
-Of course, even then, even then, at Fukushima, there's a farmer that only lives two miles away. He's still there because he wanted to take care of his animals, and the animals are all still alive, and he's still alive. Just saying, you know, he's only two miles away.
+Of course, even then, even then, at Fukushima, there's a farmer that only lives 2 miles away. He's still there because he wanted to take care of his animals, and the animals are all still alive, and he's still alive. Just saying, you know, he's only 2 miles away.
 
 [02:00:57] Stanton Friedman:  
 You're right. It's not totally deadly because there's an accident and a large release of radiation. Doesn't mean everybody keels over. This is not Hiroshima or Nagasaki. Entirely different situation.

@@ -594,7 +594,7 @@ We actually the military remote viewing team. I was the operations officer, and 
 Ten years ago,
 
 [01:16:16] Edward A. Dames:  
-About ten years ago, and of course that kind of that kind of work had nothing to do with national defense issues. So we didn't spend a lot of time with it. We were looking at the Russians and the Chinese and other potential adversaries.
+About 10 years ago, and of course that kind of that kind of work had nothing to do with national defense issues. So we didn't spend a lot of time with it. We were looking at the Russians and the Chinese and other potential adversaries.
 
 [01:16:30] Art Bell:  
 So it was really then, when you moved into the civilian sector, that you begin to begin to concentrate on this.

@@ -393,7 +393,7 @@ A little background first. There was I played college football in the South, and
 Yes.
 
 [00:35:45] Caller 5 (Frank):  
-And a teammate of mine invited me and another player who was out of state to his parents' house on a Sunday for some pizza and to watch some NFL games. The guy there from that state, told us that about three miles from his house, there was a place where that where on the road there was a lot of weird activity happened right there.
+And a teammate of mine invited me and another player who was out of state to his parents' house on a Sunday for some pizza and to watch some NFL games. The guy there from that state, told us that about 3 miles from his house, there was a place where that where on the road there was a lot of weird activity happened right there.
 
 [00:36:10] Art Bell:  
 What do you mean? What do you mean by weird?
@@ -489,7 +489,7 @@ Yeah, I mean it's- I know it's a crazy story, but the this woman, which I'm gonn
 Wait, wait, wait, wait, wait, wait. She did you say she got to your door or in your door?
 
 [00:39:57] Caller 5 (Frank):  
-She got to my door. My door was locked, and she got to my door, right in front of my door, probably three feet away.
+She got to my door. My door was locked, and she got to my door, right in front of my door, probably 3 feet away.
 
 [00:40:03] Art Bell:  
 Huh.
@@ -2238,7 +2238,7 @@ When we have time from our schedule, we'll go to the cemeteries and use the Ghos
 Seriously.
 
 [01:59:13] Caller 30 (Sylvia):  
-Seriously, I mean, there was-I'll give you one example. We were in the cemetery. We came up to a grave that belonged to a young girl who had passed away. I would say maybe she was six years old. And we just stood there for maybe fifteen seconds, and then the Ghost Radar brought up a word, and it said "Move."
+Seriously, I mean, there was-I'll give you one example. We were in the cemetery. We came up to a grave that belonged to a young girl who had passed away. I would say maybe she was six years old. And we just stood there for maybe 15 seconds, and then the Ghost Radar brought up a word, and it said "Move."
 
 [01:59:35] Art Bell:  
 Wow.

@@ -562,7 +562,7 @@ I'm sorry, I have a cold. I'm not really trying not to be. It's just I do see th
 So the Middle East calms down.
 
 [00:50:56] Caller 9 (Colleen):  
-It does, and actually, what it does for the people from the United States is it gives them it's like this apple it's almost like an apple with a really really you know overbaked crust that comes out of the oven and there's this amazing stuff underneath that and I really see the American people having an opportunity to play a role globally that they haven't had a chance to do in the past and it's a really significant role and the next eighteen months we're going to see a real shift in American enthusiasm and we're going to see some really really good times I think for the United States I don't see the Sears Tower dropping maybe that maybe that's just not there for me but I really see something quite positive.
+It does, and actually, what it does for the people from the United States is it gives them it's like this apple it's almost like an apple with a really really you know overbaked crust that comes out of the oven and there's this amazing stuff underneath that and I really see the American people having an opportunity to play a role globally that they haven't had a chance to do in the past and it's a really significant role and the next 18 months we're going to see a real shift in American enthusiasm and we're going to see some really really good times I think for the United States I don't see the Sears Tower dropping maybe that maybe that's just not there for me but I really see something quite positive.
 
 [00:51:38] Art Bell:  
 All right. Well, I would like to ask you as I have asked others how this information is imparted to you.

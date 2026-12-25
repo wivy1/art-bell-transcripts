@@ -674,7 +674,7 @@ Thank you.
 Okay, so you've got it to the point where you actually, truly, this time, and and there was you sort of made the same declaration not long ago that you would, you know, actually nail down a way for the where the exact where of things.
 
 [00:57:18] Edward A. Dames:  
-Get it down to within ten miles, and then the the system started to get it. It became unwieldy, and there were mistakes that we were making in the process as well. But we fixed that. We fixed that in no uncertain terms.
+Get it down to within 10 miles, and then the the system started to get it. It became unwieldy, and there were mistakes that we were making in the process as well. But we fixed that. We fixed that in no uncertain terms.
 
 [00:57:32] Art Bell:  
 All right. Well, this will also extend then apparently to some gold. Tell me about this.
@@ -1280,7 +1280,7 @@ Oh, great! Well, they can give me their best shot, but before they do, I'd like 
 Right?
 
 [01:35:19] Edward A. Dames:  
-And Charles Nungesser and François Coli, his navigator, these were these were decorated airmen. Nungesser was the number two ace in World War One, French ace. So these were not lightweights. When they they took off, they took off from Paris and were out to New York to win this prize, but disappeared. And that disappearance was a great loss to the French people, sort of like the loss of Saint-Exupéry. It was a great loss to them. But they welcomed Charles Lindbergh twelve days later with open arms when he landed in Paris after having taken off from New York. What what what my team is saying is that that that flight, the Oiseau blanc flight, made it to North America. They did not. The crew did not make it to New York. We're saying that they crashed about 400 kilometers north of New York City, into the mountains in New Hampshire, just across the Maine border. Lex may have—your webmaster may have placed my map of the area near New Hampshire's Lake.
+And Charles Nungesser and François Coli, his navigator, these were these were decorated airmen. Nungesser was the number two ace in World War One, French ace. So these were not lightweights. When they they took off, they took off from Paris and were out to New York to win this prize, but disappeared. And that disappearance was a great loss to the French people, sort of like the loss of Saint-Exupéry. It was a great loss to them. But they welcomed Charles Lindbergh 12 days later with open arms when he landed in Paris after having taken off from New York. What what what my team is saying is that that that flight, the Oiseau blanc flight, made it to North America. They did not. The crew did not make it to New York. We're saying that they crashed about 400 kilometers north of New York City, into the mountains in New Hampshire, just across the Maine border. Lex may have—your webmaster may have placed my map of the area near New Hampshire's Lake.
 
 [01:36:29] Art Bell:  
 So somebody could go and look for the remains of the aircraft.
@@ -1298,7 +1298,7 @@ Oh, exactly. And that operation is scheduled for September.
 Well, see, you can close the deal with something of this magnitude. You know what I mean by close the deal?
 
 [01:36:53] Edward A. Dames:  
-Yes, I do. But it isn't just. This is not just the solution to a mystery. For instance, like like finding Amelia Earhart's remains or her aircraft, that that brings closure to something. This changes the pages of history, because it proves that the French beat Lindbergh by twelve days, and that and even though they would not have been eligible for the Orteig Prize, they really did accomplish a transatlantic mission, and we also recover by recovering the aircraft. We may be lucky enough, depending on the location and and degree of degradation, the remains of the crew as well, and return them to the French. So it's a big thing for us. It's our flagship project, and it's a whole lot more fun than finding dead kids.
+Yes, I do. But it isn't just. This is not just the solution to a mystery. For instance, like like finding Amelia Earhart's remains or her aircraft, that that brings closure to something. This changes the pages of history, because it proves that the French beat Lindbergh by 12 days, and that and even though they would not have been eligible for the Orteig Prize, they really did accomplish a transatlantic mission, and we also recover by recovering the aircraft. We may be lucky enough, depending on the location and and degree of degradation, the remains of the crew as well, and return them to the French. So it's a big thing for us. It's our flagship project, and it's a whole lot more fun than finding dead kids.
 
 [01:37:35] Art Bell:  
 Yeah, I suppose so. I certainly hope that you nail one of these soon, Ed. You really need it.
@@ -2074,7 +2074,7 @@ What would the caller?
 I mean, the caller is right. I mean, if you called the government, someone in the government said Osama bin Laden is here, and you hit it, that'd be a good one.
 
 [02:14:24] Edward A. Dames:  
-How how do how do we how do they know I'm going to hit it? The last time I have a direct line to to MacDill Air Force Base to Special Operations Command. Forty eight hours. Forty eight hours after nine eleven, we delivered extremely detailed maps of the command post where that particular attack was planned. I wanted to know who funded, who paid for that attack, and where the command post was.
+How how do how do we how do they know I'm going to hit it? The last time I have a direct line to to MacDill Air Force Base to Special Operations Command. 48 hours. 48 hours after nine eleven, we delivered extremely detailed maps of the command post where that particular attack was planned. I wanted to know who funded, who paid for that attack, and where the command post was.
 
 [02:14:50] Art Bell:  
 Right.

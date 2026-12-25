@@ -2348,7 +2348,7 @@ Hi, Art. This is Anthony in Fairbanks.
 Hello, Anthony. Way up in Fairbanks. Yes. Is it good and cold up there now?
 
 [03:32:08] Caller 14 (Anthony):  
-Ah, no, it's not too bad. It's been snowing Sunday night to Monday. It snowed. We got around four inches, so it's not been too cold.
+Ah, no, it's not too bad. It's been snowing Sunday night to Monday. It snowed. We got around 4 inches, so it's not been too cold.
 
 [03:32:15] Art Bell:  
 Oh, all right.

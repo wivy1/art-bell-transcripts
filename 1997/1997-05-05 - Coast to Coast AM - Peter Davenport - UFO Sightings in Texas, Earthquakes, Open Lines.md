@@ -1500,7 +1500,7 @@ Yeah, and I'm listening to you on eleven ten, but I turned to twelve ten just fo
 And guess what?
 
 [01:44:17] Caller 32:  
-And I'm from. I grew up in New Jersey, so I listened to twelve ten news for the first twenty six years of my life, and kind of neat that I turned on twelve ten and I didn't even realize I can get it here.
+And I'm from. I grew up in New Jersey, so I listened to twelve ten news for the first 26 years of my life, and kind of neat that I turned on twelve ten and I didn't even realize I can get it here.
 
 [01:44:32] Art Bell:  
 Well, as I well, it's an amazing signal. I grew up. Part of my early life was in a place called Media, Pennsylvania, outside Philadelphia. So sure, I used to listen to WCAU, and that's one of the reasons I've got a case of the heebie jeebies tonight because I guess you know that was one of those heroic radio stations of your childhood, and now here I am on it.
@@ -2522,7 +2522,7 @@ So you want to let me go then, or can I go ahead and talk?
 Well, I'll give you a couple of seconds because we're about out of time for all this anyway. I give up. All right. So what do you want to say?
 
 [02:30:38] Caller 47 (Third Trick Rick):  
-Okay. You know, I'm about ten miles away from somebody near and dear to your where they grew up, near and dear to your heart.
+Okay. You know, I'm about 10 miles away from somebody near and dear to your where they grew up, near and dear to your heart.
 
 [02:30:45] Art Bell:  
 Really?
@@ -2651,7 +2651,7 @@ Okay, in Utah.
 I know about them. Yes.
 
 [02:33:42] Caller 48 (Terry):  
-Okay, and he didn't release anything to me for ten years.
+Okay, and he didn't release anything to me for 10 years.
 
 [02:33:49] Art Bell:  
 About what?
@@ -3605,7 +3605,7 @@ Leave the vessels. Yeah, that's it. But the thing, in fact, it came up on your s
 The answer usually is that if that's the case, you didn't really want to do it.
 
 [03:12:03] Caller 64 (Tony):  
-Oh, I did, I did. The only the only thing that stopped me was the fact that someone found me. Had they not found me, I would have succeeded. And then they wanted to lock me up in a hospital and oh, seventy two hours. Oh, sure, observation. And you tell them a simple lie and you walk out of the hospital like a happy John Doe, which I was able to do. And I've come close a couple of times since, but luckily I have not, and I say luckily because I know I don't want to.
+Oh, I did, I did. The only the only thing that stopped me was the fact that someone found me. Had they not found me, I would have succeeded. And then they wanted to lock me up in a hospital and oh, 72 hours. Oh, sure, observation. And you tell them a simple lie and you walk out of the hospital like a happy John Doe, which I was able to do. And I've come close a couple of times since, but luckily I have not, and I say luckily because I know I don't want to.
 
 [03:12:30] Art Bell:  
 Why not?

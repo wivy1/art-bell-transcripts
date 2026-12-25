@@ -47,7 +47,7 @@ Well, I don't know about the Gulf, but if I lived in her or in Tornado Alley, I 
 I'd rather have a tornado than a hurricane.
 
 [00:16:45] Art Bell:  
-No. No, no, no. You really wouldn't. Trust me on this. You would not. The winds from tornadoes can get upwards of three hundred miles an hour, and so essentially you're going from twenty or thirty or forty in a thunderstorm to three hundred, and that just absolutely destroys everything, sir.
+No. No, no, no. You really wouldn't. Trust me on this. You would not. The winds from tornadoes can get upwards of 300 miles an hour, and so essentially you're going from twenty or thirty or forty in a thunderstorm to three hundred, and that just absolutely destroys everything, sir.
 
 [00:17:04] Caller 1:  
 Well, well, the reason I said that a hurricane force winds last for so long.
@@ -101,7 +101,7 @@ Oh, well, there may be more signs than that. Did you hear about all the earthqua
 No, not recently. I haven't.
 
 [00:18:32] Art Bell:  
-Well, try the last forty eight hours and about three hundred and fifty of them. I'd say something big might be about to happen or not.
+Well, try the last 48 hours and about three hundred and fifty of them. I'd say something big might be about to happen or not.
 
 [00:18:40] Caller 2 (Dan):  
 I would agree. I would agree. If you don't mind, one more.
@@ -215,7 +215,7 @@ And anyway, he put a message on his answering machine about a half an hour befor
 Yes,
 
 [00:27:06] Caller 5 (Mark):  
-And to give his wife a message of some kind. So he gets home, and about ten minutes after he gets home, he hears his own voice
+And to give his wife a message of some kind. So he gets home, and about 10 minutes after he gets home, he hears his own voice
 
 [00:27:17] Art Bell:  
 Delivering the message
@@ -383,7 +383,7 @@ I don't know.
 You know, come on. What are you going to do with tones like that?
 
 [00:33:50] Art Bell:  
-Why look? Why? Why screw with somebody's modem? No, that many billions of dollars. Those towers rising off the Alaskan floor, seventy feet, pumping up to a billion watts ultimately into the ionosphere. No, they're not trying to screw with somebody's modem. Uh huh. It's bigger than that. Believe me, it's bigger than that. Whatever it is, we can discuss, and we have discussed what we think it might be, and it's going to be one of those, in all probability, and that's a lot bigger than screwing with somebody's modem. East of the Rockies, you're on the air. Hi.
+Why look? Why? Why screw with somebody's modem? No, that many billions of dollars. Those towers rising off the Alaskan floor, 70 feet, pumping up to a billion watts ultimately into the ionosphere. No, they're not trying to screw with somebody's modem. Uh huh. It's bigger than that. Believe me, it's bigger than that. Whatever it is, we can discuss, and we have discussed what we think it might be, and it's going to be one of those, in all probability, and that's a lot bigger than screwing with somebody's modem. East of the Rockies, you're on the air. Hi.
 
 [00:34:23] Caller 9 (Steve):  
 Good morning, Art.
@@ -734,7 +734,7 @@ Yeah, certainly. With any medical phenomena or psychological or any kind of para
 All right. Well, let's talk about that number for a second. Of that number, doctor, how many commonalities are found in the stories they tell.
 
 [00:54:46] Jeffrey Long:  
-That's one of the most evidential things to me about near-death experience. Is that unlike dreams or hallucinations, or just random experiences that people might have, the pattern of near-death experience is very, very ordered. Of course, there's the associated life-threatening event. Their heart stops, or they stop breathing. After about ten seconds of your heart not beating, blood no longer flows to the brain. Within about ten seconds, if you measure an electroencephalogram, that's a measure of electrical activity in the brain, it goes to zero. These people are not capable of thinking, and yet at this time, they may have their consciousness apart from the body. Very often, above their body, looking down at their resuscitation efforts. This happens in about half the near-death experiences. They're able to hear and see what's going on down below them at a time they're clinically dead.
+That's one of the most evidential things to me about near-death experience. Is that unlike dreams or hallucinations, or just random experiences that people might have, the pattern of near-death experience is very, very ordered. Of course, there's the associated life-threatening event. Their heart stops, or they stop breathing. After about 10 seconds of your heart not beating, blood no longer flows to the brain. Within about ten seconds, if you measure an electroencephalogram, that's a measure of electrical activity in the brain, it goes to zero. These people are not capable of thinking, and yet at this time, they may have their consciousness apart from the body. Very often, above their body, looking down at their resuscitation efforts. This happens in about half the near-death experiences. They're able to hear and see what's going on down below them at a time they're clinically dead.
 
 [00:55:36] Art Bell:  
 What could possibly, possibly, is there any medical explanation for people seeing the tools that were used to work on them, things that were said by nurses and doctors in the in those fleeting, incredible seconds? I mean, it's just impossible, isn't it?
@@ -770,7 +770,7 @@ Yeah, maybe, maybe. But the bottom line is, what I hear the near-death experienc
 Okay, is there any way that you can explain medically how a patient could hear themselves pronounced "dead"? Is there anything that we could hang our hook on that would explain that?
 
 [00:57:14] Jeffrey Long:  
-No, if your heart has stopped, and doctors are very good at determining if there's no heartbeat, ten seconds later there is no brain electrical activity that can be measured at all, even by our most sensitive equipment. You cannot be thinking. You cannot have a conscious act. That's why these people are literally unconscious, as the name implies, no potential for even any kind of a conscious thought at all. And yet, what they're describing is so vivid, so detailed. It's just absolutely medically inexplicable.
+No, if your heart has stopped, and doctors are very good at determining if there's no heartbeat, 10 seconds later there is no brain electrical activity that can be measured at all, even by our most sensitive equipment. You cannot be thinking. You cannot have a conscious act. That's why these people are literally unconscious, as the name implies, no potential for even any kind of a conscious thought at all. And yet, what they're describing is so vivid, so detailed. It's just absolutely medically inexplicable.
 
 [00:57:44] Art Bell:  
 And your colleagues, Doctor, obviously, since you talk about this so much, you must be a topic of conversation among your colleagues. How do they, when you discuss this with them, how do they process this information?
@@ -899,7 +899,7 @@ Too much oxygen. I was only in the womb 22 weeks, and my eyes are totally atroph
 Wow, you were really a preemie.
 
 [01:08:34] Vicki Noratuk:  
-Yes, I was down below one pound 14 ounces. I was three pounds when I was born, and then I went down below one 14.
+Yes, I was down below one pound 14 ounces. I was 3 pounds when I was born, and then I went down below one 14.
 
 [01:08:40] Art Bell:  
 My God, you almost disappeared before you came back.
@@ -1283,13 +1283,10 @@ Just sort of, out.
 Yeah, it was just like it was like. Well, this is the end. It was. It sort of reminded me of toast popping out of a toaster.
 
 [01:33:23] Vicki Noratuk:  
-Like,
-
-[01:33:25] Vicki Noratuk:  
-Well, this is the end for you. Yes.
+Like, "Well, this is the end for you. Bye."
 
 [01:33:26] Art Bell:  
-Uh huh. So you popped out,
+Yes. Uh huh. So you popped out,
 
 [01:33:29] Vicki Noratuk:  
 And I ended up in this area where there was. I landed on some huge flowers, and I was worried about hurting them. But it was communicated to me mentally, I guess you could say, that I didn't hurt them, and they instantly sprang back.
@@ -1610,7 +1607,7 @@ Well, I'm just trying to translate that into whether it be enough. It would be e
 It was taken away from me when I came back.
 
 [02:00:51] Jeffrey Long:  
-Yeah, you know, I think again, what people have when they're having near-death experiences is, you know, of course, these are at times of when the heart stops, when people are stopped breathing. There's really no, you know, ten seconds after a cardiac arrest, there's no blood flow to the brain, and the brain function ceases as measured by electroencephalograms. So, I think that what people are having during near-death experiences, I think it's described visually because I think that's and there is clearly visual components to that, but it's probably something above and beyond vision. In other words, it's sort of like the communication they have. Described as talking, but it really isn't, Vicki. I mean, it's more of an understanding. It's sharing. It's not physical talking like the way we're talking now.
+Yeah, you know, I think again, what people have when they're having near-death experiences is, you know, of course, these are at times of when the heart stops, when people are stopped breathing. There's really no, you know, 10 seconds after a cardiac arrest, there's no blood flow to the brain, and the brain function ceases as measured by electroencephalograms. So, I think that what people are having during near-death experiences, I think it's described visually because I think that's and there is clearly visual components to that, but it's probably something above and beyond vision. In other words, it's sort of like the communication they have. Described as talking, but it really isn't, Vicki. I mean, it's more of an understanding. It's sharing. It's not physical talking like the way we're talking now.
 
 [02:01:35] Vicki Noratuk:  
 Intuitive is the only word I can think of to describe it.

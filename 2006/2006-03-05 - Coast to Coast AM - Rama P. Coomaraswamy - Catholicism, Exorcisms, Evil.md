@@ -914,7 +914,7 @@ There are passages in Scripture. I can't quote them off the top of my head, but 
 Yes, Father. The destruction of the Christian tradition is indeed the title of your book. The destruction of the Christian tradition. Can you give me a capsule view of what you mean by the destruction?
 
 [01:00:52] Rama P. Coomaraswamy:  
-Well, in essence, I think the Christian tradition, which includes scripture, has been under attack for the last three hundred years, and it has been all but destroyed. It cannot be completely destroyed because it speaks to the truth, and you can't destroy the truth. But certainly, the ordinary way in which the church presents itself has been drastically changed, and ever since Vatican II, which is also discussed in The Destruction of the Christian Tradition. Ever since then, the kind of destructive forces have been, as it were, officially put into the middle of the church.
+Well, in essence, I think the Christian tradition, which includes scripture, has been under attack for the last 300 years, and it has been all but destroyed. It cannot be completely destroyed because it speaks to the truth, and you can't destroy the truth. But certainly, the ordinary way in which the church presents itself has been drastically changed, and ever since Vatican II, which is also discussed in The Destruction of the Christian Tradition. Ever since then, the kind of destructive forces have been, as it were, officially put into the middle of the church.
 
 [01:01:44] Art Bell:  
 Wow! Again, kind of in agreement then with Father Martin.

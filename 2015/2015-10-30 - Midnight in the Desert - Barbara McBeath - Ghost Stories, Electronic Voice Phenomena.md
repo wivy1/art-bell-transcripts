@@ -2168,7 +2168,7 @@ And you know, it was like three o'clock in the morning or two o'clock.
 Yes.
 
 [02:15:18] Caller 13:  
-So she's like, "Okay, well," she got really upset and she said, "Sir, are you joking with me? Because you could get arrested for giving a fake ticket." So he's like, "No, no, actually, I mean, a cop actually wrote a ticket up for me for going thirty miles over."
+So she's like, "Okay, well," she got really upset and she said, "Sir, are you joking with me? Because you could get arrested for giving a fake ticket." So he's like, "No, no, actually, I mean, a cop actually wrote a ticket up for me for going 30 miles over."
 
 [02:15:37] Art Bell:  
 Let me guess, that's a cop that had died, perhaps even on that road.

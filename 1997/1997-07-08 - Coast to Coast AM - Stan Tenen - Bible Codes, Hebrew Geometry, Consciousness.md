@@ -185,7 +185,7 @@ We're talking about these codes not being prophecy per se, but rather a navigati
 Have you reached it?
 
 [00:28:33] Stan Tenen:  
-Well, I can tell you, I've had certain experiences, but I'm not that saintly a person. When I first came on this, I'll tell you exactly what happened. I had been studying these patterns in the text of Genesis for about ten years, and I read at one point that some of the teachings were that if you were just able to master the letters of the alphabet, sometimes you could have a kabbalistic experience, whatever that might be.
+Well, I can tell you, I've had certain experiences, but I'm not that saintly a person. When I first came on this, I'll tell you exactly what happened. I had been studying these patterns in the text of Genesis for about 10 years, and I read at one point that some of the teachings were that if you were just able to master the letters of the alphabet, sometimes you could have a kabbalistic experience, whatever that might be.
 
 [00:29:03] Art Bell:  
 Right.
@@ -503,7 +503,7 @@ Me too. Me too.
 You too.
 
 [01:19:29] Stan Tenen:  
-I mean, people say, Stan, haven't you done these meditations? You've been working on this for thirty years. I say, look, there are a lot of things that are really important in life that take more than thirty years to work on. I'm a coward with regards to pushing the limits here.
+I mean, people say, Stan, haven't you done these meditations? You've been working on this for 30 years. I say, look, there are a lot of things that are really important in life that take more than thirty years to work on. I'm a coward with regards to pushing the limits here.
 
 [01:19:45] Art Bell:  
 Me too.
@@ -1790,7 +1790,7 @@ On the flip side, that makes Mars very attractive as a possible retirement home.
 The scientists don't seem to understand it, though. There, I mean, the big scientists are saying we don't know where the water went.
 
 [03:09:55] Caller 15 (Marcos):  
-Yeah, the thing that I want to find out also is why has NASA or the federal government, generally Congress, outlawed the ability of private citizens to pass above what is it? I think sixty five thousand feet above the Earth's surface is the lawful ceiling for private aircraft.
+Yeah, the thing that I want to find out also is why has NASA or the federal government, generally Congress, outlawed the ability of private citizens to pass above what is it? I think 65,000 feet above the Earth's surface is the lawful ceiling for private aircraft.
 
 [03:10:13] Art Bell:  
 I wasn't aware of that.

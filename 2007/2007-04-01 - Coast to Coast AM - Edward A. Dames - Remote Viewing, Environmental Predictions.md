@@ -45,7 +45,7 @@ Oh, it's entirely possible. Sure, Dannion is - he knows he's welcome any time.
 Okay, great. Thank you.
 
 [00:19:08] Art Bell:  
-Oh, you're very welcome. Hey, by the way, before you go, did you hear the first thirty minutes of the program?
+Oh, you're very welcome. Hey, by the way, before you go, did you hear the first 30 minutes of the program?
 
 [00:19:15] Caller 1 (Dorothy):  
 No, I didn't. I was out walking my dogs.

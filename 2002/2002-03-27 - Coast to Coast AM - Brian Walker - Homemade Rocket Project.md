@@ -173,7 +173,7 @@ Well, when it almost hit us coming across the highway, this is the strange part.
 All right, now pause, take a deep breath, and try and tell me again how big this object was.
 
 [00:34:47] Caller 4 (Steve):  
-Judging by the spacing of the lights, there was about thirty feet between the lights, and the object itself wasn't much bigger than its light spread. It was very thin. It made absolutely no noise. I'm an aircraft mechanic.
+Judging by the spacing of the lights, there was about 30 feet between the lights, and the object itself wasn't much bigger than its light spread. It was very thin. It made absolutely no noise. I'm an aircraft mechanic.
 
 [00:35:04] Art Bell:  
 Sir, I have seen almost exactly what you are describing. Flew right over my head.
@@ -203,7 +203,7 @@ Just my immediate friends and family, and they all believe me. You know, because
 Oh, I believe you. I'm just suggesting that you should pursue this now and report it. Okay. Okay. There are any number of reporting agencies you can go to. So.
 
 [00:36:09] Caller 4 (Steve):  
-Well, I have a theory, and basically, when we were watching this thing, it was looked like it was searching for something in that field. It was flying very very low and slow, and at one point it looked like about half a mile out it landed. About fifteen seconds later, it took off almost straight up, made absolutely no sound. Now I used to be an airplane mechanic.
+Well, I have a theory, and basically, when we were watching this thing, it was looked like it was searching for something in that field. It was flying very very low and slow, and at one point it looked like about half a mile out it landed. About 15 seconds later, it took off almost straight up, made absolutely no sound. Now I used to be an airplane mechanic.
 
 [00:36:34] Art Bell:  
 Right.
@@ -221,7 +221,7 @@ I know the sound of engines. There was nothing. I mean nothing, and I was close 
 I had the same experience, sir. Came straight over my head, and it was the weirdest thing.
 
 [00:36:53] Caller 4 (Steve):  
-And at which point, was searching this. We watched it for a good ten minutes. Yeah. And then it took when after went straight up, it flew, and it was moving pretty quick, and then stopped, started heading back towards right at my van. At which point, my friend and I were just standing there looking.
+And at which point, was searching this. We watched it for a good 10 minutes. Yeah. And then it took when after went straight up, it flew, and it was moving pretty quick, and then stopped, started heading back towards right at my van. At which point, my friend and I were just standing there looking.
 
 [00:37:12] Art Bell:  
 Maybe at that point, it had noticed you were there as witnesses.
@@ -737,7 +737,7 @@ You hold a clipboard out, and at 60 miles an hour, you lose control of it if you
 That's right.
 
 [01:12:07] Brian Walker:  
-So the fins on the rocket, there's four large fins that are there for the full length. But when I launch, there's a section that actually doubles the surface of the each fin. It's like an overlay, and so the moment the rocket comes off the launcher at thirty miles an hour, the surface area of the fins are so large that it would actually take some other action to cause the rocket to not go straight. You see what I'm saying?
+So the fins on the rocket, there's four large fins that are there for the full length. But when I launch, there's a section that actually doubles the surface of the each fin. It's like an overlay, and so the moment the rocket comes off the launcher at 30 miles an hour, the surface area of the fins are so large that it would actually take some other action to cause the rocket to not go straight. You see what I'm saying?
 
 [01:12:34] Art Bell:  
 I do.
@@ -833,7 +833,7 @@ He knows what he's doing, and I don't have. You know, it doesn't make any sense 
 In other words, why reinvent the wheel?
 
 [01:17:16] Brian Walker:  
-Exactly, but I enjoy doing the building. For instance, the fuel tank setup- that thing is- that's really I enjoy doing that. It's extremely laborious and time-consuming, and yet the kind of a Zen thing of getting out there and starting with these raw materials and turning out something. And that tank, is that tank? I'm getting ready to do tests on it, but I wouldn't be surprised if that thing would be able to take three to four thousand pounds of air pressure, and it only weighs ten pounds.
+Exactly, but I enjoy doing the building. For instance, the fuel tank setup- that thing is- that's really I enjoy doing that. It's extremely laborious and time-consuming, and yet the kind of a Zen thing of getting out there and starting with these raw materials and turning out something. And that tank, is that tank? I'm getting ready to do tests on it, but I wouldn't be surprised if that thing would be able to take three to four thousand pounds of air pressure, and it only weighs 10 pounds.
 
 [01:17:46] Art Bell:  
 Well, are you married?
@@ -1103,7 +1103,7 @@ It's kind of like packing your own parachute, right?
 Well, yes. I mean, there's a lot of things that I just. This has been my baby and my project forever, and I want to do as much of it as I can. And there may become a point in time where I decide to bring in some more help. You know, as I've already done in certain parts, like the rocket motors and things.
 
 [01:32:37] Art Bell:  
-Now, going back to the full scale model, if you're up thirty miles, essentially there's no air, right?
+Now, going back to the full scale model, if you're up 30 miles, essentially there's no air, right?
 
 [01:32:46] Brian Walker:  
 There's no air.
@@ -1793,7 +1793,7 @@ Well, the.
 In that spacesuit, could you? Do you think you could survive?
 
 [02:09:23] Brian Walker:  
-No, I wouldn't go up thirty miles because the biggest problem I'm going to have from that kind of altitude would be and you know the when I actually last year when I went over to fly the MiG I actually met with the guys at the factory that build the Russian spacesuits and their major problem was at a certain speed the materials of course begin to melt
+No, I wouldn't go up 30 miles because the biggest problem I'm going to have from that kind of altitude would be and you know the when I actually last year when I went over to fly the MiG I actually met with the guys at the factory that build the Russian spacesuits and their major problem was at a certain speed the materials of course begin to melt
 
 [02:09:43] Art Bell:  
 Melt, yes.
@@ -2177,13 +2177,13 @@ Yeah, it's going to be a long free fall because
 That's cool.
 
 [02:28:37] Brian Walker:  
-A typical free fall from 12,000 feet to 13,000 feet in skydiving. A typical free fall is about sixty seconds.
+A typical free fall from 12,000 feet to 13,000 feet in skydiving. A typical free fall is about 60 seconds.
 
 [02:28:44] Art Bell:  
 Right.
 
 [02:28:45] Brian Walker:  
-And of course, you reach a average terminal velocity is around 120 miles an hour. Starting from that altitude, though, since there is no air, the acceleration just continues and continues. Colonel Joseph Kittinger set the world's record parachute jump back in 1960 from a balloon gondola at sixteen miles high, and he came very close to breaking the sound barrier.
+And of course, you reach a average terminal velocity is around 120 miles an hour. Starting from that altitude, though, since there is no air, the acceleration just continues and continues. Colonel Joseph Kittinger set the world's record parachute jump back in 1960 from a balloon gondola at 16 miles high, and he came very close to breaking the sound barrier.
 
 [02:29:11] Art Bell:  
 Really?

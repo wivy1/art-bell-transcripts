@@ -347,13 +347,13 @@ He says, "Hey, enough is enough." So he moves in with one of his brothers.
 Yes.
 
 [00:13:24] Mel Waters:  
-And they were over there, and about a month later he goes back to the cabin to show it to his brothers, and they find that the stove had sunk to like five feet into the ground.
+And they were over there, and about a month later he goes back to the cabin to show it to his brothers, and they find that the stove had sunk to like 5 feet into the ground.
 
 [00:13:35] Art Bell:  
 This thing's on its way.
 
 [00:13:36] Mel Waters:  
-It's five feet into the ground, and it is still generating heat.
+It's 5 feet into the ground, and it is still generating heat.
 
 [00:13:41] Art Bell:  
 And still going.

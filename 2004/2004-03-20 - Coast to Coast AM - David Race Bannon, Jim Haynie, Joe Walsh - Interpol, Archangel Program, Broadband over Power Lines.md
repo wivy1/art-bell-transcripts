@@ -650,7 +650,7 @@ Yeah, and we were designed specifically to locate those who buy and sell childre
 So you think that, but just for the sake of the question, the problem of trade in children and child pornography is no, not necessarily any worse by magnitudes than it ever was, just more publicized.
 
 [01:13:47] David Race Bannon:  
-I think more publicized as time goes by. There are occasionally officers, for example, just last July there was a special agent with the FBI who said that the numbers in the past ten years have increased threefold, and perhaps that number is accurate. I do know that because the nature of humanity is such that we often turn away from this type of atrocity. It can grow right before our eyes, and we continue to deny it.
+I think more publicized as time goes by. There are occasionally officers, for example, just last July there was a special agent with the FBI who said that the numbers in the past 10 years have increased threefold, and perhaps that number is accurate. I do know that because the nature of humanity is such that we often turn away from this type of atrocity. It can grow right before our eyes, and we continue to deny it.
 
 [01:14:19] Art Bell:  
 When Archangel would find people involved in this kind of trade, what sorts of actions would ensue?

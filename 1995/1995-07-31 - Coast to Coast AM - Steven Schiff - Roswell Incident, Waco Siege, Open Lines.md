@@ -1137,7 +1137,7 @@ All right, we're going to break here at the bottom of the hour. I've got new aff
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:48:19] Art Bell:  
-Okay, we're back. Here's the deal. For the next twenty five minutes, it is an honor we bestow on new affiliates. You never know last-minute technical troubles or not whether you get on the air or not, as they say. But we are welcoming WARA in Attleboro, Massachusetts, transmitting on into Providence, Rhode Island, and WAZL in Hazleton, Pennsylvania. So if you're listening to either one of those two affiliates, we're holding a special line open for you, and only you, for about 25 minutes here. It's 1-800-825-5033, 1-800-825-5033, and then we'll open it up wide at the top of the hour for anybody east of the Rockies. Normally, that's what that line is for. First-time caller line, you're on the air. Hi. Hello there.
+Okay, we're back. Here's the deal. For the next 25 minutes, it is an honor we bestow on new affiliates. You never know last-minute technical troubles or not whether you get on the air or not, as they say. But we are welcoming WARA in Attleboro, Massachusetts, transmitting on into Providence, Rhode Island, and WAZL in Hazleton, Pennsylvania. So if you're listening to either one of those two affiliates, we're holding a special line open for you, and only you, for about 25 minutes here. It's 1-800-825-5033, 1-800-825-5033, and then we'll open it up wide at the top of the hour for anybody east of the Rockies. Normally, that's what that line is for. First-time caller line, you're on the air. Hi. Hello there.
 
 [01:49:20] Caller 5 (Ray):  
 Art.
@@ -1214,7 +1214,7 @@ And they want to get hold of fax. They can go. Lots of people can go to what you
 And send a fax.
 
 [01:51:56] Caller 6 (The Shadow):  
-Right, right. Some of them are open twenty four hours.
+Right, right. Some of them are open 24 hours.
 
 [01:51:58] Art Bell:  
 Sure. Oh, that's right.
@@ -1679,7 +1679,7 @@ There's no comparison between Waco and Nazi Germany. That's number one. What hap
 
 She was also told that there was a high likelihood that those kids were being molested on the inside. And after 51 days of giving David Koresh every chance in the world to surrender, she put all the facts together, all the information that she had, and she came up with a decision. To me, was very logical.
 
-Just because David Koresh decided to commit suicide, he shot some of those kids in the back of the head. By the way, there were bullet holes in their skulls. It's proven now. Even the Republicans admit that he started the fire in three different places on the inside. So the government's aggression did not start that fire, which resulted in the deaths of ninety people. And she's going to prove that today.
+Just because David Koresh decided to commit suicide, he shot some of those kids in the back of the head. By the way, there were bullet holes in their skulls. It's proven now. Even the Republicans admit that he started the fire in three different places on the inside. So the government's aggression did not start that fire, which resulted in the deaths of 90 people. And she's going to prove that today.
 
 And as far as this false accusation, Mr. Zeliff, whatever his name is, has absolutely no proof that Bill Clinton made that decision. He was informed of what was going on. Yes, but he said from the very beginning he left the decision in the proper hands of the Attorney General because that's where the jurisdiction lies. And it's all going to be proven. The Republicans have found nothing that they can hang Reno or Clinton on, and they're upset. They're frustrated, so they're, they're reaching for stars. They're speculating, and it's not going to sell with American people.
 
@@ -2904,7 +2904,7 @@ Well, all I'd like to say that Doc Dumbbell and and Charlie Chump, I'd like to s
 A good 10 minutes of solid inhaling.
 
 [03:24:23] Caller 35 (Mike):  
-Yes, sir. Oh, you couldn't last a good ten seconds of solid inhaling.
+Yes, sir. Oh, you couldn't last a good 10 seconds of solid inhaling.
 
 [03:24:26] Art Bell:  
 I know. Thank you very much for the call. Have a good morning.

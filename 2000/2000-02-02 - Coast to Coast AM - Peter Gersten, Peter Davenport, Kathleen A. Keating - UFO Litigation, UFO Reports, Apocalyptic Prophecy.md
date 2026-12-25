@@ -1003,13 +1003,7 @@ Yeah, we're in Nebraska in ranch country, and this guy is in a three thousand do
 Wasn't Christopher Walken, was it?
 
 [01:03:25] Kathleen A. Keating:  
-No, no, you know this guy's much too good looking for that.
-
-[01:03:28] Art Bell:  
-No offense, Christopher,
-
-[01:03:30] Art Bell:  
-But creepy nonetheless.
+No, no, you know this guy's much too good looking for that. No offense, Christopher, but creepy nonetheless.
 
 [01:03:33] Kathleen A. Keating:  
 And then I realized who it was from a picture that I had seen, and to me right then it was like Holy Mary, Mother of God, you know what did I get myself into this time? and I stepped further behind the door and I started to close the door.
@@ -1733,7 +1727,7 @@ Yes. Did you hear that interview?
 Yes.
 
 [01:46:24] Art Bell:  
-Did you hear? She of course she was coming home from church on a bicycle, got slammed by a truck and thrown sixty feet. She was dead,
+Did you hear? She of course she was coming home from church on a bicycle, got slammed by a truck and thrown 60 feet. She was dead,
 
 [01:46:36] Art Bell:  
 And she went to. You know, do I want to say hell? She saw. She said. Parts of the place that she went to. Had to be hell. And she was also with the light. It was a remarkable, remarkable thing to hear that interview, and. She talked about. Agonizing thousands and millions of bodies and agony and that sort of thing. Is. Is that the hell you think you know?

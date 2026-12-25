@@ -266,7 +266,7 @@ Yeah, exactly. And so basically, the United States and most of Western Europe mi
 Wonderful,
 
 [00:36:49] Douglas Mulhall:  
-Exactly. So, but the wonderful news is that this shows that you know more than 25 years ago, nanomedicine innovation was going on, has been saving lives, has been proven. So it's not something in the future. It's been going on for quite some time. Our challenge is to acknowledge that and to scale it up as quickly as possible in order to get it to as many people as possible. And that brings us back to what can people do right now? You know, what can people do in their ordinary lives or unordinary lives, depending on how you see yourself? What can each of us do to benefit from nanotechnology? And from the last twenty years that I've been looking at this, the conclusion that I came to was that this is it. That nanomedicine is at the point where we now have the proven capacity to go from shotgun solutions that are at best only marginally effective and have terrible side effects in things like cancer, heart disease, etc.
+Exactly. So, but the wonderful news is that this shows that you know more than 25 years ago, nanomedicine innovation was going on, has been saving lives, has been proven. So it's not something in the future. It's been going on for quite some time. Our challenge is to acknowledge that and to scale it up as quickly as possible in order to get it to as many people as possible. And that brings us back to what can people do right now? You know, what can people do in their ordinary lives or unordinary lives, depending on how you see yourself? What can each of us do to benefit from nanotechnology? And from the last 20 years that I've been looking at this, the conclusion that I came to was that this is it. That nanomedicine is at the point where we now have the proven capacity to go from shotgun solutions that are at best only marginally effective and have terrible side effects in things like cancer, heart disease, etc.
 
 [00:38:11] Art Bell:  
 Really terrible. Yeah.
@@ -737,7 +737,7 @@ Yeah. So the Defense Advanced Research Projects Agency, which you know well as D
 Oh yes.
 
 [01:17:40] Douglas Mulhall:  
-For years they've been working on smart dust, and it does exist. It's basically, as I said, drones on steroids because it has the camera and the levitation gear. It's you know conventional stuff, but just miniaturized. That allows it to effectively float on air because it just has minimal propulsion requirements because it's so light. So that's basically smart dust, and you can see from the saturation that has occurred in the past ten years of drones around the world and some of the beneficial and nasty uses of them. This is, you know, years ago when we were talking about smart dust, everyone was going gee whiz, and today it's like "Oh, yeah."
+For years they've been working on smart dust, and it does exist. It's basically, as I said, drones on steroids because it has the camera and the levitation gear. It's you know conventional stuff, but just miniaturized. That allows it to effectively float on air because it just has minimal propulsion requirements because it's so light. So that's basically smart dust, and you can see from the saturation that has occurred in the past 10 years of drones around the world and some of the beneficial and nasty uses of them. This is, you know, years ago when we were talking about smart dust, everyone was going gee whiz, and today it's like "Oh, yeah."
 
 [01:18:35] Art Bell:  
 No, no, I'm still gee whiz. What is smart dust? I mean,

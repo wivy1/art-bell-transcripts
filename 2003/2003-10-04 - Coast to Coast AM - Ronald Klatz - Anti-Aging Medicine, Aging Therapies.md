@@ -281,7 +281,7 @@ Ah, you mean the one here in Pahrump, Nevada?
 Yeah.
 
 [00:41:21] Art Bell:  
-Well, should you happen to be coming through Pahrump, Nevada, it is ninety five point one, and you'll hear you'll hear it like for about fifty miles around. It's KNYE at ninety five point one, and you're a good guy for asking.
+Well, should you happen to be coming through Pahrump, Nevada, it is ninety five point one, and you'll hear you'll hear it like for about 50 miles around. It's KNYE at ninety five point one, and you're a good guy for asking.
 
 [00:41:38] Caller 6 (Tom):  
 All right, yeah, because I was wondering. You know, I go through Vegas a lot. I should be able to pick it up in the Vegas area, can't I?
@@ -1858,7 +1858,7 @@ And it has among its other whatever all it does, it is an anti-inflammatory.
 Yes, it is.
 
 [02:22:57] Art Bell:  
-And I guess I've been aware of aspirin most of my life too, but I've always kind of wondered. The Celebrex really helped my back. That losing fifty pounds really helped my back, and I've often wondered if the anti-inflammatory aspect of it would be perhaps beneficial in other ways too.
+And I guess I've been aware of aspirin most of my life too, but I've always kind of wondered. The Celebrex really helped my back. That losing 50 pounds really helped my back, and I've often wondered if the anti-inflammatory aspect of it would be perhaps beneficial in other ways too.
 
 [02:23:17] Ronald Klatz:  
 Well, they're reporting now that people who have been on ibuprofen, which is another anti-inflammatory,

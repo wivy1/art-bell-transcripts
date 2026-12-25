@@ -70,7 +70,13 @@ Well, I was thinking, what would that mean with the South Pole receding, with th
 Oh well, that will be made very clear in the next hour. My guest coming up. Listen, I can even. I was sort of joking, you know, about Waterworld. But not exactly. If the Ross Ice Shelf, you know, follows on. Then you have such massive amounts of ice that was on land in water that a lot of the cities you know that we pride ourselves on. Oh, actually, that's you know where the population has gone. It's gone to the east coast along the coast and the west coast along the coast, and that's where the massive. If you ever look at a population map, it's massive on the coast and then rather spartan as you move inland compared to the totality of the population on the coasts. All of those people on the coasts are going to have to be concerned about these events, because if the Ross Ice Shelf were to follow, they would be underwater, clearly underwater. West of the Rockies, you're on the air. Hello.
 
 [00:27:47] Caller 3 (Michael):  
-Hello. Hello. Oh, I'm on.
+Hello.
+
+[00:27:48] Art Bell:  
+Hello.
+
+[00:27:48] Caller 3 (Michael):  
+Oh, I'm on.
 
 [00:27:50] Art Bell:  
 It would seem so.
@@ -360,7 +366,7 @@ Well, so I mean, there are a variety of ways that we can look at this. In terms 
 It's a lot of ice, then.
 
 [00:48:03] Christina L. Hulbe:  
-But you know, when you think about it in terms of kind of human dimensions, I've been talking with local here in Portland media about it, and if we were to stack all this ice up on the Portland city limits, it would be about two kilometers of ice. So when you think of it on a human scale, it's quite a lot of ice. I did a kind of silly conversion. It's 29 trillion bags of party ice.
+But you know, when you think about it in terms of kind of human dimensions, I've been talking with local here in Portland media about it, and if we were to stack all this ice up on the Portland city limits, it would be about 2 kilometers of ice. So when you think of it on a human scale, it's quite a lot of ice. I did a kind of silly conversion. It's 29 trillion bags of party ice.
 
 [00:48:27] Art Bell:  
 29 trillion.

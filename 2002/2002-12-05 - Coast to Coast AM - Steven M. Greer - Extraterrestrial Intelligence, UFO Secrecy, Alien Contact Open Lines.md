@@ -2373,7 +2373,7 @@ Yes. Yes, sir.
 Well, what sort of encounter?
 
 [02:34:15] Caller 20 (Reuben):  
-And I was marveling at what might have happened, and there seemed to be a little time warp, but there was a lady appeared, and a very beautiful lady, and she got in the hot water with me, and she was there smiling at me for a few minutes, maybe ten minutes. It's hard to know, and with much compassion and very beautiful.
+And I was marveling at what might have happened, and there seemed to be a little time warp, but there was a lady appeared, and a very beautiful lady, and she got in the hot water with me, and she was there smiling at me for a few minutes, maybe 10 minutes. It's hard to know, and with much compassion and very beautiful.
 
 [02:34:46] Art Bell:  
 And so this was your alien hot tub experience.

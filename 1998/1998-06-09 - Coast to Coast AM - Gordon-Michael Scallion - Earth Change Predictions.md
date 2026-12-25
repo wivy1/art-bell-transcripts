@@ -703,7 +703,7 @@ We have, we kind were kind of forced to put up eight aliases, eight addresses po
 All right, I just talked to my webmaster. He's fast. He's really fast, and we now have a link to `earthchanges.com`. So if you're used to going to my website, folks, If you want to see the map, I've got a full. How big is that map?
 
 [01:48:50] Gordon-Michael Scallion:  
-The map is five feet by four feet.
+The map is 5 feet by 4 feet.
 
 [01:48:53] Art Bell:  
 Five feet out, giant.

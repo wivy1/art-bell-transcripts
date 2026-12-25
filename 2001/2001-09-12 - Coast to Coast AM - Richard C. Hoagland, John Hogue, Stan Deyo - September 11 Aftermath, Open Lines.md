@@ -321,7 +321,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [00:43:05] Art Bell:  
 It certainly is. Good morning. We are not going to have a parade of experts on this show, nor a plethora of guests. However, if you have been a past guest on this show and have something you wish to contribute to the conversation, I will speak briefly with you. As I said last night, and that would apply, I suppose, to anybody in the category of some kind of expert or somebody who has something to contribute of exceptional quality. If that would be you, then you're welcome to call our network tonight. They're going to screen calls for me. I should have mentioned this last hour, and occasionally we may put somebody on. So my network in Medford, Oregon is area code 541-664-8829. You may call that number now, and they're going to act as kind of a screener for those that really do have a reason to be on the air. That's area code 541-664-8829. Otherwise, it'll be open lines all night long.
 
-In a moment, I've got a couple of very important things for you. Just breaking: Associated Press. They're now saying that they believe as many as fifty-I repeat, fifty-people were involved in this plot to do what was done in New York. Now, you think about that a little bit: fifty people involved. How could they possibly have kept anything quiet with fifty people involved, and yet that's what they're saying? All right, here we go. Very briefly, going to the mountains of New Mexico, and Richard C. Hoagland, who has once say a word or two, and has an announcement. Richard, hi.
+In a moment, I've got a couple of very important things for you. Just breaking: Associated Press. They're now saying that they believe as many as fifty-I repeat, fifty-people were involved in this plot to do what was done in New York. Now, you think about that a little bit: 50 people involved. How could they possibly have kept anything quiet with 50 people involved, and yet that's what they're saying? All right, here we go. Very briefly, going to the mountains of New Mexico, and Richard C. Hoagland, who has once say a word or two, and has an announcement. Richard, hi.
 
 [00:44:50] Richard C. Hoagland:  
 Art, hi. It's been one hell of the last couple of days.
@@ -1180,7 +1180,7 @@ Well, where we live out here in southern Colorado, for instance, they have put e
 So you're seeing lots of security.
 
 [01:47:56] Stan Deyo:  
-Oh, lots, and there's a whole big oh, like mustard gas and chemical warfare storage depot south. That was about twenty miles, with hundreds of buried, oh, well, you know, mustard gas things and other things they had.
+Oh, lots, and there's a whole big oh, like mustard gas and chemical warfare storage depot south. That was about 20 miles, with hundreds of buried, oh, well, you know, mustard gas things and other things they had.
 
 [01:48:11] Art Bell:  
 Yeah, suppose they suppose they'd hit a dove a plane into that, or one of our nuclear plants, or something.
@@ -1538,7 +1538,7 @@ Yes. And how are we going to go after Bin Laden without causing a an army of his
 You know. What is your since you're in the city? What is your sense of how the city's doing now?
 
 [02:18:00] Caller 21:  
-Art, it is. I've been down to as close as I can get, Art. I got to tell you, you mentioned that you have not shed a tear. It's hard not to. I haven't shed a tear, but it's emotional. People are walking around. They are they're shell shocked. I can't believe walking down. For twenty years I've been in the city. I've never been able to reach you on the show, as interesting as your shows are on UFOs and out of bodies and shadow people and vampires and Bigfoot. You know the history of your show. To finally get through and finally, Art. I got to tell you, the city is and we're shocked. Just go down there and see the buildings. They're not there. They're not there.
+Art, it is. I've been down to as close as I can get, Art. I got to tell you, you mentioned that you have not shed a tear. It's hard not to. I haven't shed a tear, but it's emotional. People are walking around. They are they're shell shocked. I can't believe walking down. For 20 years I've been in the city. I've never been able to reach you on the show, as interesting as your shows are on UFOs and out of bodies and shadow people and vampires and Bigfoot. You know the history of your show. To finally get through and finally, Art. I got to tell you, the city is and we're shocked. Just go down there and see the buildings. They're not there. They're not there.
 
 [02:18:49] Art Bell:  
 I know. I listen. I appreciate your call. I saw exactly what you're describing. One of the reporters from Fox got escorted in just very nearly Ground Zero, and they took video of blocks in either direction, and it was un-blanking-believable. It was just not. It was surreal. The damage was so comprehensive, so awful. It was absolutely surreal. God, it was incredible. That that almost brought me there. This whole thing over the voting in the aircraft to do with those very very very brave patriotic Americans did in that aircraft that got me pretty close. I tend to internalize things and I don't cry very frequently about anything. On my international line, you're on the air. Hello. Well, we lost you. That's too bad. East of the Rockies, you're on the air. Hello.

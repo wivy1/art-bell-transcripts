@@ -1408,7 +1408,7 @@ Okay.
 Now I'd really appreciate an email from you.
 
 [02:46:37] Caller 9:  
-Actually, there are two locations that are involved, and they're close together. The black triangles are about seven miles north of the location that other entities' craft would leave the Earth.
+Actually, there are two locations that are involved, and they're close together. The black triangles are about 7 miles north of the location that other entities' craft would leave the Earth.
 
 [02:46:58] Art Bell:  
 And all right, well, if you would please follow up with email, we're not heavy on time here. West of the Rockies, you're on the air with Colm Kelleher. Hello.

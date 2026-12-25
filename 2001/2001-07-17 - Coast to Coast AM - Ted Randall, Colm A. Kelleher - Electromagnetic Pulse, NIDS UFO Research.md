@@ -470,7 +470,7 @@ It was about 10 acres.
 And about how far were you located from the nuclear power site?
 
 [00:33:18] Dave (recording):  
-We're approximately about two miles from there.
+We're approximately about 2 miles from there.
 
 [00:33:20] Ted Randall (recording):  
 Okay. Now, what was it you had happen? You discovered this by accident, but well,

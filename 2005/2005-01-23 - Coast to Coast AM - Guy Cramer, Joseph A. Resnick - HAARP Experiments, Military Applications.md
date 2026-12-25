@@ -17,7 +17,7 @@ A lot of news tonight. Nearly three decades before the September 11th attacks, a
 
 The U.S. ambassador to Iraq acknowledged serious problems ahead of next weekend's election, but he gives assurances that great efforts are being made so every single Iraqi can vote. In an audio tape posted on the web, a speaker claiming to be Iraq's most feared terrorist declared, "Fierce war on democracy," raising the stakes in the vote. Fierce war against democracy, huh? Rebels who have vowed to disrupt the balloting through blew up rather a designated polling station near Baghdad and stormed a police station in Ramadi, west of the capital.
 
-So, what I did from the time I got up until oh I don't know about thirty minutes before airtime, I watched playoff games. And in Pittsburgh, nobody apparently beats Brady and Belichick in a big game, and they sure didn't get beaten 41-27. So, New England, a dynasty, question mark, meets up with Philadelphia, and that was 27 - Falcons lost 27-10. So there you've got it. It's going to be New England and Philadelphia in the Super Bowl.
+So, what I did from the time I got up until oh I don't know about 30 minutes before airtime, I watched playoff games. And in Pittsburgh, nobody apparently beats Brady and Belichick in a big game, and they sure didn't get beaten 41-27. So, New England, a dynasty, question mark, meets up with Philadelphia, and that was 27 - Falcons lost 27-10. So there you've got it. It's going to be New England and Philadelphia in the Super Bowl.
 
 And also another death. Rose Mary Woods, the devoted secretary to President Nixon, who said she inadvertently erased part of a crucial Watergate tape. That would be the famous or infamous eighteen and one half minute gap. Has died. She died at 87 years of age. In a moment, we've got more. Are you in on? I want to get to the phones fairly quickly.
 
@@ -2512,7 +2512,7 @@ Oh yeah, man, it's real nice out here. I got a little fishing boat that I have o
 Well, well, great to hear from Bermuda. We don't frequently hear from Bermuda, so great. Ask a quick question because we're -
 
 [02:31:27] Caller 10 (Ed):  
-Okay, I was curious how this place that supposedly does not exist? How do they camouflage it where you cannot see it from sixty feet up? I just can't understand that.
+Okay, I was curious how this place that supposedly does not exist? How do they camouflage it where you cannot see it from 60 feet up? I just can't understand that.
 
 [02:31:37] Art Bell:  
 All right, maybe the answer will help you out, gentlemen.

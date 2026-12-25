@@ -1207,7 +1207,7 @@ Oh no! Reality TV has morphed into quite a different beast than it was 10 years 
 You think we're getting close to seeing the soothsayer on a network show somewhere? Network TV news show?
 
 [01:20:46] Burt Kearns:  
-Oh, most definitely. I think we've had a few soothsayers in the last ten years.
+Oh, most definitely. I think we've had a few soothsayers in the last 10 years.
 
 [01:20:49] Art Bell:  
 Yeah.
@@ -2377,7 +2377,7 @@ And that's one reason why my book has been kept a bit quiet, and ultimately blac
 What's good? What's this going to do to your career?
 
 [02:24:12] Burt Kearns:  
-Well, I'll tell you, it didn't help my career when the book came out. I was sort of laying low for about six months. My career was at a standstill because I had to. A lot of people were offended by what I wrote because I do name names and I have documentation and point out what happened over the past ten years of news and how we got to the state we are in today. How a show like A Current Affair would lead to a show like Dateline, which would lead to a journalist like Bryant Gumbel, who was so much against tabloid television, becoming the basically the announcer for Survivor every morning.
+Well, I'll tell you, it didn't help my career when the book came out. I was sort of laying low for about six months. My career was at a standstill because I had to. A lot of people were offended by what I wrote because I do name names and I have documentation and point out what happened over the past 10 years of news and how we got to the state we are in today. How a show like A Current Affair would lead to a show like Dateline, which would lead to a journalist like Bryant Gumbel, who was so much against tabloid television, becoming the basically the announcer for Survivor every morning.
 
 [02:24:59] Art Bell:  
 That's a very good point.

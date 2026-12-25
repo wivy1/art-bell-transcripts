@@ -485,7 +485,7 @@ Well, because people don't want to have a lot of old tires around. They want to 
 Oh hell, Stan! They're about to drag tons of radioactive waste that we've got to maintain for hundreds of thousands of years into a mountain up here in Nevada. What do we care about tires?
 
 [00:35:56] Stan Abrams:  
-Well, they do care about it. Why? And we get permits for that, and we do regulations. Ours is a heavily regulated thing, but we do know how to go through the regulations, do it properly, and get it done safely. There really isn't a lot of negatives, other than the education of the public, so that they understand we're not going to destroy their environment. We're going to help clean up the environment, and we're going to make sure that our we have continuous monitoring on our stack, so that we never if we go out of sort, if you will, for less than fifteen minutes, it shuts our plant down. So you know we're going to be very careful with what we do, and we're regulated, and we get fined for things like that.
+Well, they do care about it. Why? And we get permits for that, and we do regulations. Ours is a heavily regulated thing, but we do know how to go through the regulations, do it properly, and get it done safely. There really isn't a lot of negatives, other than the education of the public, so that they understand we're not going to destroy their environment. We're going to help clean up the environment, and we're going to make sure that our we have continuous monitoring on our stack, so that we never if we go out of sort, if you will, for less than 15 minutes, it shuts our plant down. So you know we're going to be very careful with what we do, and we're regulated, and we get fined for things like that.
 
 [00:36:36] Art Bell:  
 I would assume, and again, bad word to use, but I would think that the biggest expense that you would have would be the scrubbers that you no doubt have to have in order to have a clean output, right?
@@ -782,7 +782,7 @@ Prior to the show tonight, Dr. Mayewski and myself both got a similar, in fact, 
 Once again, the very highly credentialed Dr. Paul Mayewski. Doctor, I got an email that says, "Please, Art, ask that good doctor to explain the shortest time frame for an ice age compared to the instantaneous freezing of mammoths with fresh, undigested tropical vegetation in their mouths and stomachs in Siberia. These animals were frozen so quickly; they were totally unaware that it was even happening to them. No expression of fear, none of them fleeing. It occurred in the blink of an eye." Doctor, where does that fit into the thousands of years, or even shorter, cycle? Where does that fit in?
 
 [01:08:34] Paul Mayewski:  
-Well, it would certainly be operating at a much faster rate than the events that we're talking about. But we are talking about very dramatic changes in climates that are occurring in less than ten years and lasting several hundred years and going away in less than ten years. And these are such dramatic changes in climates that it would be the equivalent of, for example, on the east coast of or the northeast coast of the United States, going from a winter condition today of maybe two to three months to winters that lasted probably twelve months, and that would be a dramatic change in your life. It wouldn't necessarily freeze you in place, but it would be a dramatic change in your life.
+Well, it would certainly be operating at a much faster rate than the events that we're talking about. But we are talking about very dramatic changes in climates that are occurring in less than ten years and lasting several hundred years and going away in less than ten years. And these are such dramatic changes in climates that it would be the equivalent of, for example, on the east coast of or the northeast coast of the United States, going from a winter condition today of maybe two to three months to winters that lasted probably 12 months, and that would be a dramatic change in your life. It wouldn't necessarily freeze you in place, but it would be a dramatic change in your life.
 
 [01:09:18] Art Bell:  
 Nevertheless, where could this possibly fit in? Is this like the pyramids, just an eternal mystery in the kind of study that you do? In other words, nobody knows, or is there any scientific explanation for what occurred?
@@ -962,7 +962,7 @@ Thousand feet down.
 Yep.
 
 [01:26:31] Art Bell:  
-So that's well over two miles. Well over two miles down. All right, hold on, doctor. Doctor, Doctor Paul Mayewski is my guest. That's incredible when you consider how far down that is. And there's a lake down there. There may be things living down there. There may be little things, or gee, you never know. Maybe not so little. We'll be back.
+So that's well over 2 miles. Well over 2 miles down. All right, hold on, doctor. Doctor, Doctor Paul Mayewski is my guest. That's incredible when you consider how far down that is. And there's a lake down there. There may be things living down there. There may be little things, or gee, you never know. Maybe not so little. We'll be back.
 
 [01:29:07] Art Bell:  
 So you gotta wonder, they're gonna find us a few million years from now, like mid-stride, you know, with a Quarter Pounder in our mouths, frozen instantly, and if they do, what do you think they'll make of that?

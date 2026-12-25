@@ -526,7 +526,7 @@ Three days.
 Yes, they took me down to the sick bay.
 
 [00:24:24] Art Bell:  
-Well, all right, that follows. But I mean, surely you were cured of whatever illed you in at least twenty four hours. Why didn't they release you? And what happened during the next two days?
+Well, all right, that follows. But I mean, surely you were cured of whatever illed you in at least 24 hours. Why didn't they release you? And what happened during the next two days?
 
 [00:24:33] Caller 4:  
 They keggered me some more.
@@ -781,7 +781,7 @@ Well, I got the whine right here on my line.
 I know, but I mean, why are you worried? Well, you haven't said anything yet that they would care about. We'll be right back.
 
 [00:35:33] Art Bell:  
-This frequently, but let me read you yet another fax I have, and I will try making a call. All right, Art. I worked at Area 51 for fifteen years, and would like to talk to you about what really went on there. I worked in base ops. I'm also involved in the class action suit against the government. I can be reached tonight at the phone. He gives me a number, which, by the way, is a Nevada number, a work number. Please, he says, don't give out my number, which I certainly will not do. But I am now going to try to place a call to this gentleman, and we'll see if there's anything to it. Nothing like radio on the fly, huh? Now let's see if we can get him. Hold on here. We'll try. Anything's worth a shot here. This may go go nowhere at all. But his name is Fred, or he calls himself Fred. We'll see if he's really at the number. He suggests he's at ABC. Hello there.
+This frequently, but let me read you yet another fax I have, and I will try making a call. All right, Art. I worked at Area 51 for 15 years, and would like to talk to you about what really went on there. I worked in base ops. I'm also involved in the class action suit against the government. I can be reached tonight at the phone. He gives me a number, which, by the way, is a Nevada number, a work number. Please, he says, don't give out my number, which I certainly will not do. But I am now going to try to place a call to this gentleman, and we'll see if there's anything to it. Nothing like radio on the fly, huh? Now let's see if we can get him. Hold on here. We'll try. Anything's worth a shot here. This may go go nowhere at all. But his name is Fred, or he calls himself Fred. We'll see if he's really at the number. He suggests he's at ABC. Hello there.
 
 [00:36:42] Caller 7 (Fred):  
 Yeah.

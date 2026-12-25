@@ -258,7 +258,7 @@ You know, and he goes, ' Listen, he goes, one night my buddy and I were driving 
 Yeah, I know. You know,
 
 [00:51:56] Caller 4 (Alex):  
-And he looked. And he looked me right in the eye. He goes, "This thing. He goes. It must have stretched for miles, and it followed above our car on that road. And as the valley drop, the valley floor kind of dropped down, and they went to some can. He said it followed them for a good twenty minutes. And there, he had never been that scared in his life.
+And he looked. And he looked me right in the eye. He goes, "This thing. He goes. It must have stretched for miles, and it followed above our car on that road. And as the valley drop, the valley floor kind of dropped down, and they went to some can. He said it followed them for a good 20 minutes. And there, he had never been that scared in his life.
 
 [00:52:15] Art Bell:  
 All right. Well,
@@ -348,7 +348,7 @@ Okay. Yeah, we could do that. But I was going to talk about the weird weather in
 What about the weird weather in California? Other than the tornado that wasn't?
 
 [00:56:38] Caller 5 (Bob):  
-Right. Seriously, I was on the freeway, and I saw a huge dirt devil to the right of me. It was probably about forty feet high, and I knew it was coming towards me. I said, "Oh my god!" I gripped the steering wheel really hard.
+Right. Seriously, I was on the freeway, and I saw a huge dirt devil to the right of me. It was probably about 40 feet high, and I knew it was coming towards me. I said, "Oh my god!" I gripped the steering wheel really hard.
 
 [00:56:47] Art Bell:  
 Where was that?
@@ -366,7 +366,7 @@ Oh, that was heading towards L.A. I was on the 110 freeway.
 You know, maybe that's what. Maybe somebody made some kind of report that got forwarded in the National Weather Service or something. Who knows?
 
 [00:57:03] Caller 5 (Bob):  
-Yeah, maybe that's what they saw because I saw it was a little tornado, and I grabbed my steering wheel. It basically a dirt devil, you know, something forty feet tall. It was dirt just spinning around, heading towards the freeway. I said, "My God, it's going to hit me!" You know, and I was driving, but luckily it didn't hit me because you know, you get a wind that powerful, it could knock your vehicle over in the freeway.
+Yeah, maybe that's what they saw because I saw it was a little tornado, and I grabbed my steering wheel. It basically a dirt devil, you know, something 40 feet tall. It was dirt just spinning around, heading towards the freeway. I said, "My God, it's going to hit me!" You know, and I was driving, but luckily it didn't hit me because you know, you get a wind that powerful, it could knock your vehicle over in the freeway.
 
 [00:57:21] Art Bell:  
 Absolutely, yes.
@@ -1909,7 +1909,7 @@ Okay. Many years ago, a girlfriend and I were driving toward Victoria, which is 
 Mm-hmm.
 
 [02:23:05] Caller 24 (Crystal):  
-And we were going out on a Saturday evening, and we started out really late. We worked late, and it was almost midnight, and we were going to a dance, and it was going to stay open until three. And we were on a just a regular road, and it was out in the country and very flat, and nothing much around. And about twenty miles out of Victoria, you could see the city lights. It was, you know, pretty big city, and you could see the lights.
+And we were going out on a Saturday evening, and we started out really late. We worked late, and it was almost midnight, and we were going to a dance, and it was going to stay open until three. And we were on a just a regular road, and it was out in the country and very flat, and nothing much around. And about 20 miles out of Victoria, you could see the city lights. It was, you know, pretty big city, and you could see the lights.
 
 [02:23:39] Art Bell:  
 Sure.

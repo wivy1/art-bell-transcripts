@@ -545,7 +545,7 @@ We actually the military remote viewing team. I was the operations officer, and 
 Ten years ago.
 
 [00:52:44] Edward A. Dames (recording):  
-About ten years ago, and of course that kind of work had nothing to do with national defense issues. So we didn't spend a lot of time with it. We were looking at the Russians and the Chinese and other potential adversaries.
+About 10 years ago, and of course that kind of work had nothing to do with national defense issues. So we didn't spend a lot of time with it. We were looking at the Russians and the Chinese and other potential adversaries.
 
 [00:52:58] Art Bell (recording):  
 So it was really then when you moved into the civilian sector that you began to concentrate on this.
@@ -1007,7 +1007,7 @@ And he-he was talking about-I forget which cycle ended, but it was with vast amo
 Well, my trees, though doing very well, aren't big enough yet, and I can sort of picture myself hanging horizontally from one of my half-grown trees, and both of us taking off like human jet planes.
 
 [01:18:23] Caller 12 (Chris):  
-Yeah, that three hundred miles an hour though-it's hard to see anybody hanging on for that.
+Yeah, that 300 miles an hour though-it's hard to see anybody hanging on for that.
 
 [01:18:31] Art Bell:  
 Well, we'd all be sort of a mixed-up soup flying through the air, huh?

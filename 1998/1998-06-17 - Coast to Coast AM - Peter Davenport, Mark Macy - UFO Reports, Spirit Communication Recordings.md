@@ -236,7 +236,7 @@ And it had like a greenish tint to it.
 Mm-hmm.
 
 [00:33:31] Caller 3 (Mike):  
-And we were noticing at the streetlights how, due the fact, even though it's probably about thirty miles from where we were judging by the mountains and the different locations, and it was brighter than the streetlights When you put your thumb up and compare them,
+And we were noticing at the streetlights how, due the fact, even though it's probably about 30 miles from where we were judging by the mountains and the different locations, and it was brighter than the streetlights When you put your thumb up and compare them,
 
 [00:33:46] Art Bell:  
 Right.
@@ -563,7 +563,7 @@ Hi, Bob. How's Fort Lauderdale? I hear it's been hotter than hell down there.
 Yes, sir. We set a record last week at ninety seven on last Wednesday.
 
 [00:43:13] Art Bell:  
-Ninety seven degrees with roughly what percentage of humidity?
+97 degrees with roughly what percentage of humidity?
 
 [00:43:18] Caller 9 (Bob):  
 Roughly, it feels like a hundred and fifty percent. So much water around us, but it's upper eighties, the low nineties. Wow! Unbearable sweltering heat.
@@ -683,7 +683,7 @@ The floods of 1993 are still etched in the memories of many Iowans. But for one 
 This is very awesome. Scares me, and I'm not afraid anything.
 
 [00:49:57] Jim Sciutto:  
-Flooding in Hamburg engulfed roads and forced hundreds of people to flee their homes. 120 miles northeast in the state capital of Des Moines, it was the Raccoon River causing trouble. After heavy rains pushed it eight feet above flood stage, swamping many downtown streets and buildings. Meteorologists expect Iowa to see even more rain in the coming days. Jim Sciutto, ABC News.
+Flooding in Hamburg engulfed roads and forced hundreds of people to flee their homes. 120 miles northeast in the state capital of Des Moines, it was the Raccoon River causing trouble. After heavy rains pushed it 8 feet above flood stage, swamping many downtown streets and buildings. Meteorologists expect Iowa to see even more rain in the coming days. Jim Sciutto, ABC News.
 
 [00:50:18] Joe Born:  
 You're listening to ABC News.
@@ -1862,7 +1862,7 @@ Yeah, yeah. They concluded basically that it's an objective form of spirits tryi
 Wow. Do you have any other really good ones that you would like to play?
 
 [02:55:21] Mark Macy:  
-Yeah, I'd like to play one now that I'm not the only person in this country who's been receiving phone calls from Konstantin Raudive. George Meek has received some Sarah Estep. Now Sarah is the president of the American Association for Electronic Voice Phenomenon, or AA-EVP. And EVP voices are the same as Raudive voices, which you mentioned earlier. So she's been doing this for over ten years from Maryland. She's got a network of people around the country who study these voices, right? Well, she received her first phone call from Konstantin Raudive about three years ago. She was kind of unprepared for it mentally, although technologically she's been prepared. She keeps a tape recorder near the telephone so that whenever she wants to record a voice, she just pushes the record button.
+Yeah, I'd like to play one now that I'm not the only person in this country who's been receiving phone calls from Konstantin Raudive. George Meek has received some Sarah Estep. Now Sarah is the president of the American Association for Electronic Voice Phenomenon, or AA-EVP. And EVP voices are the same as Raudive voices, which you mentioned earlier. So she's been doing this for over 10 years from Maryland. She's got a network of people around the country who study these voices, right? Well, she received her first phone call from Konstantin Raudive about three years ago. She was kind of unprepared for it mentally, although technologically she's been prepared. She keeps a tape recorder near the telephone so that whenever she wants to record a voice, she just pushes the record button.
 
 [02:56:14] Art Bell:  
 Sure.
@@ -2747,7 +2747,7 @@ Well, maybe then I'll get through, and I could ask for somebody perhaps would as
 Indeed, boy, you've got a neat accent.
 
 [04:04:19] Caller 24 (Samantha):  
-I do after twenty two years.
+I do after 22 years.
 
 [04:04:21] Art Bell:  
 You have to work at holding on to it.

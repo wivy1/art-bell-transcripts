@@ -1531,7 +1531,7 @@ Yes, we do. Yeah, so if you want to download it, you can do that if you have a c
 That sounds good. Say, what do you think about say that that T. rex theory?
 
 [02:06:33] Art Bell:  
-Oh, isn't that something that T. rex is apparently more than a theory? Well, I guess it's still a theory, but they redid in New York all the T. rexes so that they're now walking on four feet instead of standing on two without the tail dragging on the ground, and T. rex stood about seven feet tall.
+Oh, isn't that something that T. rex is apparently more than a theory? Well, I guess it's still a theory, but they redid in New York all the T. rexes so that they're now walking on four feet instead of standing on two without the tail dragging on the ground, and T. rex stood about 7 feet tall.
 
 [02:06:50] Caller 28:  
 It really put a you know the Jurassic Park. They're supposed to be making part two. If they come out with that, you know the new design, you know.

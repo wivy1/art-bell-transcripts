@@ -2022,7 +2022,7 @@ Well, he did say that essentially. He said that it will not be possible, in- and
 He also said something on the CD Alien Dreamtime that the psychedelic experience was something that brought you into a hyperspace in which you could look down upon the past and the present, which is not the same.
 
 [02:49:44] Art Bell:  
-Okay, but that's not quite to say you're traveling. That is to say, you are observing. If you could imagine, if you could imagine, you are not traveling. Imagine a highway, okay, and you're not on the highway. You're in a helicopter way up there, and you can see cars five miles back and five miles ahead.
+Okay, but that's not quite to say you're traveling. That is to say, you are observing. If you could imagine, if you could imagine, you are not traveling. Imagine a highway, okay, and you're not on the highway. You're in a helicopter way up there, and you can see cars 5 miles back and 5 miles ahead.
 
 [02:50:07] Caller 23 (Reed):  
 But

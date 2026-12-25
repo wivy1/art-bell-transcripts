@@ -174,7 +174,7 @@ Yeah, that was on Sunday.
 That's right. Okay.
 
 [00:12:37] Daryl Smith:  
-And so the following day was that Monday, and so we basically headed up 17 on our way to Turret Peak to kind of like see if there was going to be anything there. We didn't know, weren't expecting anything in particular, but we were just curious. So we basically headed up there, and approximately we got to our final destination in the Turret Peak area at approximately twelve o'clock midnight. That was a. Turret Peak is approximately about fifteen, sixteen miles of fairly bad off road off roading off of I-17.
+And so the following day was that Monday, and so we basically headed up 17 on our way to Turret Peak to kind of like see if there was going to be anything there. We didn't know, weren't expecting anything in particular, but we were just curious. So we basically headed up there, and approximately we got to our final destination in the Turret Peak area at approximately twelve o'clock midnight. That was a. Turret Peak is approximately about 15, 16 miles of fairly bad off road off roading off of I-17.
 
 [00:13:16] Art Bell:  
 Appropriate for a Humvee.
@@ -204,7 +204,7 @@ Well, as we were going down that road, we came up to kind of a barbed wire fence
 Gotcha.
 
 [00:14:37] Daryl Smith:  
-As we're going through there, about literally 30 seconds later, Kevin heard a sound, a hissing noise, and he said, "Is there something wrong with the tire?" And I said, "No, I don't think it is." And I looked down at my pressure gauge, and everything looked fine. And then a few seconds later, I looked down, and my pressure gauge and all four tires had dropped from approximately forty pounds down to like five pounds.
+As we're going through there, about literally 30 seconds later, Kevin heard a sound, a hissing noise, and he said, "Is there something wrong with the tire?" And I said, "No, I don't think it is." And I looked down at my pressure gauge, and everything looked fine. And then a few seconds later, I looked down, and my pressure gauge and all four tires had dropped from approximately 40 pounds down to like 5 pounds.
 
 [00:15:05] Art Bell:  
 You were getting four flat tires.
@@ -306,7 +306,7 @@ Well, so the first thing we did is immediately I got out of the car to isolate t
 Sure.
 
 [00:20:31] Daryl Smith:  
-So we started the other three tires inflating while we started pulling out all the tools so we could start getting that one tire off. And as we started putting the jack under the car, our biggest problem then became finding stable ground because the jack wasn't working too well trying to lift 7,000-pound car in the mud and ice. So we drove the car approximately about around ten yards down a little bit further where the ground had become a little bit more firm since it was starting to get below freezing, and we started to jack the car up. Well, we got the car jacked up, and we started working on getting the tire off. And during the process of getting the tire off, Occasionally I kept hearing kind of a little thumping or thud type of a noise, and I would ask Kevin, did he hear anything? And he didn't hear anything, and we'd keep on working, and then all of a sudden he would hear something, and then I didn't. And for a while, for quite a while, we really didn't think anything of it until about forty five minutes into the process of getting the tire off and changing it, we started both hearing the same thing, and that's when -
+So we started the other three tires inflating while we started pulling out all the tools so we could start getting that one tire off. And as we started putting the jack under the car, our biggest problem then became finding stable ground because the jack wasn't working too well trying to lift 7,000-pound car in the mud and ice. So we drove the car approximately about around ten yards down a little bit further where the ground had become a little bit more firm since it was starting to get below freezing, and we started to jack the car up. Well, we got the car jacked up, and we started working on getting the tire off. And during the process of getting the tire off, Occasionally I kept hearing kind of a little thumping or thud type of a noise, and I would ask Kevin, did he hear anything? And he didn't hear anything, and we'd keep on working, and then all of a sudden he would hear something, and then I didn't. And for a while, for quite a while, we really didn't think anything of it until about 45 minutes into the process of getting the tire off and changing it, we started both hearing the same thing, and that's when -
 
 [00:21:42] Art Bell:  
 Describe that sound a little better. Thumping?
@@ -384,7 +384,7 @@ Exactly, we were just shy of 6,000. We're about 5,700, 5,800 feet at the point w
 Mm-hmm.
 
 [00:25:23] Daryl Smith:  
-And so we got the tire. So we're cycling the engine on and off and doing that, and we got the tire back on, and the frequency of the sounds kept getting greater and greater. But it never, but the duration was never shorter than approximately about 15 seconds. Well, we got the tire back on, got ready to get into the car, and the car had been off for approximately about thirty minutes. And we had the lights on so we could see what was going on, and also by then the temperature had dropped below freezing. It was probably just shy of 32. It was around 30, 31 degrees. Well, we got into the car, got everything all packed up, and I got ready to turn the ignition and turn the ignition. Waited for the glow plugs to glow to warm up so we could start the car. And as soon as it said okay, tried to start the car and it went rrrrr, and then I looked over at Kevin and he looked at me and we kind of like said the old S-word and tried it again and lo and behold we were out of luck. Battery was gone. So we're -
+And so we got the tire. So we're cycling the engine on and off and doing that, and we got the tire back on, and the frequency of the sounds kept getting greater and greater. But it never, but the duration was never shorter than approximately about 15 seconds. Well, we got the tire back on, got ready to get into the car, and the car had been off for approximately about 30 minutes. And we had the lights on so we could see what was going on, and also by then the temperature had dropped below freezing. It was probably just shy of 32. It was around 30, 31 degrees. Well, we got into the car, got everything all packed up, and I got ready to turn the ignition and turn the ignition. Waited for the glow plugs to glow to warm up so we could start the car. And as soon as it said okay, tried to start the car and it went rrrrr, and then I looked over at Kevin and he looked at me and we kind of like said the old S-word and tried it again and lo and behold we were out of luck. Battery was gone. So we're -
 
 [00:26:34] Art Bell:  
 Great night, Daryl.
@@ -405,7 +405,7 @@ And as soon as I turned that ignition and saw that we weren't going anywhere, it
 So you were going to hike your way out?
 
 [00:27:26] Daryl Smith:  
-We were going to hike our way out. At first, our original intention was to go about seven miles down the road, down the mountain, to see if we could find any signs of people whatsoever. Whether it was somebody in a car, somebody camping, anything, any signs of anything. And after going about seven miles, we're going to call that kind of like the no-return point, meaning that if we went further than that we would just have to be committed keep on going, or we would come back and stay at the car.
+We were going to hike our way out. At first, our original intention was to go about 7 miles down the road, down the mountain, to see if we could find any signs of people whatsoever. Whether it was somebody in a car, somebody camping, anything, any signs of anything. And after going about 7 miles, we're going to call that kind of like the no-return point, meaning that if we went further than that we would just have to be committed keep on going, or we would come back and stay at the car.
 
 [00:27:58] Art Bell:  
 Right.
@@ -1226,7 +1226,7 @@ It was the MJ-12 original document,
 Right.
 
 [01:14:20] Peter Gersten:  
-Whether it was the autopsy, whether it was the interview, I said, give me a break, and I even dropped out for about ten years, saying this field is just full of nonsense.
+Whether it was the autopsy, whether it was the interview, I said, give me a break, and I even dropped out for about 10 years, saying this field is just full of nonsense.
 
 [01:14:29] Art Bell:  
 Well, it is. As a matter of fact, you mentioned the alien autopsy. Are you aware that Fox, which originally presented that as fact or fiction, and trying to sell it commercially as fact, now is going to do a show shortly exposing all hoaxes and including their own presentation of the alien autopsy as a hoax?
@@ -1348,7 +1348,7 @@ All right, let me ask you: Does this sound like a person that believes that you 
 I don't. I've never doubted that.
 
 [01:29:20] Peter Gersten:  
-Well, then you know it's almost like Richard hasn't even gotten into it yet. But it's almost like remember CNN during the Persian Gulf War? Gulf War? They were on almost twenty four hours.
+Well, then you know it's almost like Richard hasn't even gotten into it yet. But it's almost like remember CNN during the Persian Gulf War? Gulf War? They were on almost 24 hours.
 
 [01:29:32] Art Bell:  
 Sure.
@@ -1357,7 +1357,7 @@ Sure.
 You should be on ten hours a day with this story until we find out exactly what's going on. I think this is a very important story. There is evidence to suggest that something very significant is happening and possibly about to increase.
 
 [01:29:51] Richard C. Hoagland:  
-Well, Peter, we have even more evidence because one of the things that my friend Stan Tenen has said over the years, and Art has interviewed Stan, head of the Meru Foundation, a couple three times. Stan told me years ago that what kept him going for his twenty five years of research through Meru was the difference between fake stuff and real stuff. Is that when you turn the crank on fake stuff, eventually the crank stops turning. It's like a engine runs down. When you turn the crank on real stuff, new information pops out. And the new information on the Turret Peak Pegasus EQ Paul Dore mystery was that we wound up looking at these radar plots not just from Sky Harbor for Arizona, but for the whole damn country.
+Well, Peter, we have even more evidence because one of the things that my friend Stan Tenen has said over the years, and Art has interviewed Stan, head of the Meru Foundation, a couple three times. Stan told me years ago that what kept him going for his 25 years of research through Meru was the difference between fake stuff and real stuff. Is that when you turn the crank on fake stuff, eventually the crank stops turning. It's like a engine runs down. When you turn the crank on real stuff, new information pops out. And the new information on the Turret Peak Pegasus EQ Paul Dore mystery was that we wound up looking at these radar plots not just from Sky Harbor for Arizona, but for the whole damn country.
 
 [01:30:33] Art Bell:  
 And I believe that you said that you thought that Paul Dore was giving a coded message that you decoded a message from Paul Dore that led you down this path. Is that accurate?

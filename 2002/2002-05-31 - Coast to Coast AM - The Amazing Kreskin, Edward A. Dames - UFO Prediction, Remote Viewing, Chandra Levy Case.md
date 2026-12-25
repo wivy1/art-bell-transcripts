@@ -479,7 +479,7 @@ All right, I appreciate it. Thank you. East of the Rockies, you might have a lit
 Hi, Art. first time caller. Wondering about whether or not Major Ed Dames has been contacted with respect to Chandra Levy's issue. And and his prediction that
 
 [00:36:22] Art Bell:  
-Wait wait wait wait wait Major Dames is coming on in like ten minutes.
+Wait wait wait wait wait Major Dames is coming on in like 10 minutes.
 
 [00:36:26] Caller 7:  
 Was that right? Yeah. Good.
@@ -1744,7 +1744,7 @@ He is. Yeah, but I'm just not that familiar with with dreams.
 Well, is the I guess what I'm asking is, if there's a collective consciousness and unconsciousness, I suppose, isn't it possible that that it is, it's reaching many human beings at some level, perhaps in their dreams.
 
 [02:08:34] Edward A. Dames:  
-Oh, absolutely. The problem is that when it gets trashed, it's like a snowball. The the the seed, the original seed, that the collective unconscious in connection with one's personal mind, personal unconscious, like a snowball that starts at the top of a hill. That that original seed is correct. The unconscious will get the right information through into your brain and find a match somewhere in your memory. But by the time you wake up, it gets trashed with all the stuff you have to process in the junk of the day and that kind of stuff. Yes, and so you don't have the right answer by the time you wake up. Sometimes you do within the first thirty seconds, but it gets it doesn't go in the long term memory.
+Oh, absolutely. The problem is that when it gets trashed, it's like a snowball. The the the seed, the original seed, that the collective unconscious in connection with one's personal mind, personal unconscious, like a snowball that starts at the top of a hill. That that original seed is correct. The unconscious will get the right information through into your brain and find a match somewhere in your memory. But by the time you wake up, it gets trashed with all the stuff you have to process in the junk of the day and that kind of stuff. Yes, and so you don't have the right answer by the time you wake up. Sometimes you do within the first 30 seconds, but it gets it doesn't go in the long term memory.
 
 [02:09:13] Art Bell:  
 But still, if many, many, many, many, many people are experiencing the sense of impending catastrophic occurrence, that would be worth. Correct,

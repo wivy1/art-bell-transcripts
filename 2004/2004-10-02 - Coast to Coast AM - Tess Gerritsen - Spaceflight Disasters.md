@@ -633,7 +633,7 @@ That's why it's not called zero gravity, right?
 But they float around, nevertheless, as though it was zero gravity, right?
 
 [00:57:36] Tess Gerritsen:  
-Right. Well, there are a lot of changes that happen to the human body, and most of them are not too good. From the very beginning, within the first twenty-four hours after being launched in space, a lot of people get what they call space sickness. It's a sense of disorientation. They're tired, they're clumsy. If they're first timers, they are bouncing off the walls, literally.
+Right. Well, there are a lot of changes that happen to the human body, and most of them are not too good. From the very beginning, within the first 24 hours after being launched in space, a lot of people get what they call space sickness. It's a sense of disorientation. They're tired, they're clumsy. If they're first timers, they are bouncing off the walls, literally.
 
 [00:57:58] Art Bell:  
 Is it like seasickness?

@@ -2327,7 +2327,7 @@ I know it's getting close to the end of the show, but I've been troubled by this
 What thing?
 
 [03:09:41] Caller 25 (Tim):  
-This thing that I'm 43 years of age. I'm an old guy, and like from Canada, you haven't heard too many war stories, like crazy things. But about four or five years ago, my hair started falling out the back of my head. I'm getting old. It's like they call it up here, growing a balding cap. You know, you understand. And one of my friends noticed. He said, "Tim, that's a hell of a scar you've got in the back of your head." I said, "What are you talking about? I've got a scar that's like over four inches on the back of my head."
+This thing that I'm 43 years of age. I'm an old guy, and like from Canada, you haven't heard too many war stories, like crazy things. But about four or five years ago, my hair started falling out the back of my head. I'm getting old. It's like they call it up here, growing a balding cap. You know, you understand. And one of my friends noticed. He said, "Tim, that's a hell of a scar you've got in the back of your head." I said, "What are you talking about? I've got a scar that's like over 4 inches on the back of my head."
 
 [03:10:13] Art Bell:  
 Really?

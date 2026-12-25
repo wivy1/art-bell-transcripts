@@ -445,7 +445,7 @@ So you may have driven the Bigfoot her way.
 Ah, be unfortunate.
 
 [00:15:03] Art Bell:  
-Yeah, unfortunate. Yeah, ten or twelve feet tall.
+Yeah, unfortunate. Yeah, 10 or 12 feet tall.
 
 [00:15:07] Unknown Speaker 2:  
 Mm-hmm.

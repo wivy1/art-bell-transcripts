@@ -1690,7 +1690,7 @@ My plan was, I've got an eleven and a half kilowatt generator. I'm fortunate tha
 Right,
 
 [01:28:19] Art Bell:  
-And then I've got forty gallons sitting there ready for use, and I can turn the generator off.
+And then I've got 40 gallons sitting there ready for use, and I can turn the generator off.
 
 [01:28:24] Lia Marie Danks:  
 Yeah, now you've got a good setup. That brings up something I wanted to. I would like to make two comments to Robin. One, I was speaking recently at a local group, and I asked it was a fairly large group, and I asked them, "Who among you has family or friends that thinks you're crazy for preparing for the year 2000?" And every single hand in the room went up.
@@ -2499,13 +2499,13 @@ Yeah.
 That's exactly right. And so once a failure occurs, you've got to go to an immediate saving mode, and that means that you've got forty or fifty gallons, whatever you've got in a water heater, and that's quite a bit of water.
 
 [02:08:50] Lia Marie Danks:  
-Oh yeah, you can last quite a while on that. That's two gallons a day per person.
+Oh yeah, you can last quite a while on that. That's 2 gallons a day per person.
 
 [02:08:54] Art Bell:  
 Mm-hmm.
 
 [02:08:56] Lia Marie Danks:  
-And you know you don't even have to use two gallons a day per person if you don't do any washing or bathing.
+And you know you don't even have to use 2 gallons a day per person if you don't do any washing or bathing.
 
 [02:09:01] Art Bell:  
 Now there's a lot of people who think. For example, I have propane here that I cook with.
@@ -2967,7 +2967,7 @@ I'd really like to know
 People who have wells everywhere. Thank you. Because one thing that people with wells can afford to do is to share water with others, and water is so prime for life that if you have a way of removing a well water, you can really help a lot of people. You'd agree with that, Lia?
 
 [02:29:04] Lia Marie Danks:  
-Oh, absolutely. I think a good well and also a large filter. We've gotten the largest filter that they make that'll do thirteen thousand gallons before it needs a change of filters, and I figure that even if you don't use that yourself, you can always provide others.
+Oh, absolutely. I think a good well and also a large filter. We've gotten the largest filter that they make that'll do 13,000 gallons before it needs a change of filters, and I figure that even if you don't use that yourself, you can always provide others.
 
 [02:29:22] Art Bell:  
 Right, you are. All right, east of the Rockies, you're on the air with Lia Danks and Art Bell.

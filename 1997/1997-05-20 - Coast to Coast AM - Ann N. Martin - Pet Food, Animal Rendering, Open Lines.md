@@ -610,7 +610,7 @@ And again, we've been touching on mad cow disease and a lot of other things. Hey
 Right.
 
 [00:45:22] Art Bell:  
-And then from the Summer '96 Earth Island Journal, the rendering plant a floor is piled high with raw product. Thousands of dead dogs, cats, head, hooves from cattle, sheep, pigs, horses, whole skunks, rats, raccoons, all waiting to be processed in the ninety degree heat. The piles of dead animals seem to have a life of their own as millions of maggots swarm over the carcasses. And and you're telling me without naming products, we obviously can't do that.
+And then from the Summer '96 Earth Island Journal, the rendering plant a floor is piled high with raw product. Thousands of dead dogs, cats, head, hooves from cattle, sheep, pigs, horses, whole skunks, rats, raccoons, all waiting to be processed in the 90 degree heat. The piles of dead animals seem to have a life of their own as millions of maggots swarm over the carcasses. And and you're telling me without naming products, we obviously can't do that.
 
 [00:45:53] Ann N. Martin:  
 No, no.
@@ -901,7 +901,7 @@ New York.
 Ah, yes, sir. Welcome.
 
 [00:58:35] Caller 4:  
-Yeah, I I listen to your show and that's when the I worked at a rendering plant for seventeen years.
+Yeah, I I listen to your show and that's when the I worked at a rendering plant for 17 years.
 
 [00:58:41] Art Bell:  
 Yes, sir.
@@ -3247,7 +3247,7 @@ Yeah, Washington State, Olympic Peninsula.
 All right. Speak into that phone, good and loud for us.
 
 [03:15:29] Caller 38 (Don):  
-Okay. Well, tonight's program was fascinating. I wish it had been tonight's program if nights had been last night's because I bought three hundred pounds of dog food today. Oh,
+Okay. Well, tonight's program was fascinating. I wish it had been tonight's program if nights had been last night's because I bought 300 pounds of dog food today. Oh,
 
 [03:15:42] Art Bell:  
 well, I let your conscience be your guide. I don't know what to tell you.

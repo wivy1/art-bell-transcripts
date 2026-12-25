@@ -712,7 +712,7 @@ But like I said, I originally thought it was a bear. I did not even. I had no id
 A growl.
 
 [00:58:02] Bugs:  
-Yeah, and again, at this point, we thought, well, it's a bear. We didn't find the bear up here, so I got elected. I had a .44 Magnum pistol. I climbed into the plum thicket, and I got in, oh, probably twenty feet at the most. And Art, this thing come up at me. I mean, it couldn't have been over. I'd say six or seven feet from me. I didn't even see it until it was there, and it raised up and let out a sound that just is very similar to the one you have on your tape, and when it did,
+Yeah, and again, at this point, we thought, well, it's a bear. We didn't find the bear up here, so I got elected. I had a .44 Magnum pistol. I climbed into the plum thicket, and I got in, oh, probably 20 feet at the most. And Art, this thing come up at me. I mean, it couldn't have been over. I'd say six or seven feet from me. I didn't even see it until it was there, and it raised up and let out a sound that just is very similar to the one you have on your tape, and when it did,
 
 [00:58:45] Art Bell:  
 You're talking about as he grabs for it. This one, I presume. Anything like that?
@@ -1219,7 +1219,7 @@ I don't know, Art. That's right. I don't know. I just can't. I can't place.
 How many that? How many statute miles are you from there? From the site?
 
 [01:29:25] Bugs:  
-Well, that creek's approximately six miles.
+Well, that creek's approximately 6 miles.
 
 [01:29:27] Robert W. Morgan:  
 About 6 miles away.
@@ -2776,7 +2776,7 @@ Okay.
 Because there are, you know, there are possible ramifications. I won't kid you. I think.
 
 [02:47:59] Bugs:  
-I know. I know that, Art. I know that. But you know, it's been thirty years nearly. Pretty hard to live with something like that. And like I heard some of the listeners say, if this is what it is, then it's going to rewrite history.
+I know. I know that, Art. I know that. But you know, it's been 30 years nearly. Pretty hard to live with something like that. And like I heard some of the listeners say, if this is what it is, then it's going to rewrite history.
 
 [02:48:18] Robert W. Morgan:  
 Yes, it is. Bugs, just relax. I think and just kick back, book out for a little short time. Let me do some research on my own, and maybe we could even work an immunity situation. I don't know. Let me think too. Let me do some thinking also.

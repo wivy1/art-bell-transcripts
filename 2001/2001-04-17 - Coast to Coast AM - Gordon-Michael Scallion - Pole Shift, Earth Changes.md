@@ -401,7 +401,7 @@ And this one day, I took a path that led to this sort of marble Greek-style pati
 Right.
 
 [00:35:10] Caller 6 (David):  
-Off to the side, and there's this guy. Traditional old guy with the beard and robe, and he's gesturing to me to look at this, and it's got this big granite globe. It's about three feet in diameter or something, and it's sitting on a, like, stone kind of rib going around like the planet Earth does.
+Off to the side, and there's this guy. Traditional old guy with the beard and robe, and he's gesturing to me to look at this, and it's got this big granite globe. It's about 3 feet in diameter or something, and it's sitting on a, like, stone kind of rib going around like the planet Earth does.
 
 [00:35:35] Art Bell:  
 Rotating.

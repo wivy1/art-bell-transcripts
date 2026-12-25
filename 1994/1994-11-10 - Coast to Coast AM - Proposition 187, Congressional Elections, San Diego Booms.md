@@ -1233,10 +1233,10 @@ Oh no! Oh, another another news here. I talked to Linda Howe this weekend.
 Oh, you did?
 
 [01:22:19] Caller 21 (John Vasquez):  
-Yeah, for ten hours on the phone.
+Yeah, for 10 hours on the phone.
 
 [01:22:22] Art Bell:  
-Ten hours?
+10 hours?
 
 [01:22:22] Caller 21 (John Vasquez):  
 Yeah.
@@ -2102,7 +2102,7 @@ Yeah, there's going to be some.
 Everybody's got to keep an eye out for for this guy because it'll he he will probably do the same thing that Byrd has done.
 
 [02:08:40] Art Bell:  
-Probably. Ah, good point, man. All right, thank you very much for the call. Good point. Of course, you've got to watch, but still, there's a very great deal of hope because remember, the Democrats have had the power now in the House for about forty years. Forty years, so there's bound to be a good change. Yes, of course. Given enough time, the Republicans would eventually fall into the exact same trap that the Democrats have been in. But finally, we've made our move, and there is a change-a big change in the wind. So have hope. On the toll-free line, you're on the air. Good morning.
+Probably. Ah, good point, man. All right, thank you very much for the call. Good point. Of course, you've got to watch, but still, there's a very great deal of hope because remember, the Democrats have had the power now in the House for about 40 years. Forty years, so there's bound to be a good change. Yes, of course. Given enough time, the Republicans would eventually fall into the exact same trap that the Democrats have been in. But finally, we've made our move, and there is a change-a big change in the wind. So have hope. On the toll-free line, you're on the air. Good morning.
 
 [02:09:20] Caller 37 (Larry):  
 Hello, Art. Yes. That's Larry from Omaha.
@@ -3589,7 +3589,7 @@ Allegedly for expansion of the Postal Service, then they put another couple of m
 Refurbished. So, in other words, you get them coming and going.
 
 [03:06:33] Caller 57 (Dave):  
-Yeah, and now you try to understand why 29¢ stamp, and you still can't get mail delivered in less than twenty four days.
+Yeah, and now you try to understand why 29¢ stamp, and you still can't get mail delivered in less than 24 days.
 
 [03:06:40] Art Bell:  
 Yeah, well, fax, fax is coming on strong, sir. Okay, doc. Thanks for the call.

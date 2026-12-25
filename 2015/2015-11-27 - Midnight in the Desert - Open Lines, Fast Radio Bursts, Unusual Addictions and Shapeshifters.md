@@ -235,7 +235,7 @@ Hello.
 Hello. How are you?
 
 [00:19:50] Art Bell:  
-Turn your device down and off, please. See, that's in the past. Sounds like about thirty seconds in the past. Can you get it turned off?
+Turn your device down and off, please. See, that's in the past. Sounds like about 30 seconds in the past. Can you get it turned off?
 
 [00:20:05] Caller 3:  
 Yeah, I can. I can turn my phone off. Yeah.
@@ -1015,7 +1015,7 @@ Outside Tokyo, do you know that McDonald's in the Philippines delivers? You when
 Do they really?
 
 [00:56:43] Art Bell:  
-Oh yeah, it goes in a keep it warm sack on the back of a motorcycle, and you got it in about ten minutes.
+Oh yeah, it goes in a keep it warm sack on the back of a motorcycle, and you got it in about 10 minutes.
 
 [00:56:50] Caller 11 (Michelle):  
 Yeah, a lot of places here do do that, but not McDonald's.
@@ -1908,7 +1908,7 @@ Yes, thank you.
 You're the well, you're the best radio host, and I love you. It's awesome.
 
 [01:37:18] Art Bell:  
-All right, thank you. Look, that is such a false flag four times now. If you're going to call the I hate Art Bell line, for God's sakes, get up a little bit of real hate. Put some pizzazz into it. Don't use it just as a reason to get through. Yeah, I know it's easier to get through. And by the way, we will do during the last ten minutes of the show tonight. People are asking for it. I've been doing it, so tonight we will do Fast Blast during about the last ten minutes. And that means everybody gets to call. You get about ten seconds if you're lucky on the air. Maybe a sentence. I felt I should explain Fast Blast. Maybe a sentence. So if you have something you want to get across and it's really important, form it into a single sentence and get ready to say it during Fast Blast. All right, let's go to Kennewick. I think Washington. Hello.
+All right, thank you. Look, that is such a false flag four times now. If you're going to call the I hate Art Bell line, for God's sakes, get up a little bit of real hate. Put some pizzazz into it. Don't use it just as a reason to get through. Yeah, I know it's easier to get through. And by the way, we will do during the last 10 minutes of the show tonight. People are asking for it. I've been doing it, so tonight we will do Fast Blast during about the last ten minutes. And that means everybody gets to call. You get about 10 seconds if you're lucky on the air. Maybe a sentence. I felt I should explain Fast Blast. Maybe a sentence. So if you have something you want to get across and it's really important, form it into a single sentence and get ready to say it during Fast Blast. All right, let's go to Kennewick. I think Washington. Hello.
 
 [01:38:18] Caller 21:  
 Teecha chaka no Wookiee, boon wanna teepi Art Bell. Ho, ho, ho, ho, ho!
@@ -2013,7 +2013,7 @@ Yes.
 Well, either you don't smoke a lot, or you really drink lots and lots and lots of milk.
 
 [01:43:59] Caller 22 (Cynthia):  
-Both. I drink about three gallons a week.
+Both. I drink about 3 gallons a week.
 
 [01:44:03] Art Bell:  
 And how much do you smoke?
@@ -2636,7 +2636,7 @@ All right. So I kind of wanted to call in on the soulless person line, but I tho
 Well, you say you have moments of soul.
 
 [02:06:48] Caller 30:  
-Moments of soul. It all started about eighteen months ago. I was just at work. I'm currently self employed, but at one time I worked for somebody else. I came home and started to have a lot of different symptoms, symptoms that were unexplainable.
+Moments of soul. It all started about 18 months ago. I was just at work. I'm currently self employed, but at one time I worked for somebody else. I came home and started to have a lot of different symptoms, symptoms that were unexplainable.
 
 [02:07:09] Art Bell:  
 Like what?

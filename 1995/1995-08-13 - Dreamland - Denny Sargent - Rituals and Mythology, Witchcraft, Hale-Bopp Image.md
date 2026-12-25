@@ -51,7 +51,7 @@ I'm calling from Chalmette, Louisiana.
 All right.
 
 [00:03:55] Caller 1:  
-It's about two or three miles outside of New Orleans.
+It's about 2 or 3 miles outside of New Orleans.
 
 [00:03:58] Art Bell:  
 Yes, sir.

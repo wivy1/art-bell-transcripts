@@ -1719,7 +1719,7 @@ I went to some of the Red Beckman gatherings before they went and tore down Red 
 Yes.
 
 [02:01:19] Caller 13 (Frank):  
-Red Beckman is a person that had fighting them on taxes for eighteen years. Has had his case in court.
+Red Beckman is a person that had fighting them on taxes for 18 years. Has had his case in court.
 
 [02:01:27] Art Bell:  
 Yes, I'm familiar with Red Beckman and his case, but I don't believe he was a member of the Freemen.

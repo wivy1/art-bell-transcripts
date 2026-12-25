@@ -36,7 +36,7 @@ Yeah, but we'd been separated a number of years, amicably, but definitely living
 Okay.
 
 [00:08:57] Travis Walton:  
-November 5, 1975. You know, in some ways, it's like yesterday. You know, it seems. You know, the emotional impact, in particular, but the memories are so fresh, it's hard to believe it's been nearly forty years.
+November 5, 1975. You know, in some ways, it's like yesterday. You know, it seems. You know, the emotional impact, in particular, but the memories are so fresh, it's hard to believe it's been nearly 40 years.
 
 [00:09:13] Art Bell:  
 Travis, has this thing defined your life ever since? I mean, I can't imagine that it hasn't. It's kind of defined your life.
@@ -480,7 +480,7 @@ Yeah.
 So that part of it, actually, I mean, there's a classic gray that you just described, hairless, pretty small generally. Any idea how tall they were?
 
 [00:44:34] Travis Walton:  
-Shorter than four feet for sure.
+Shorter than 4 feet for sure.
 
 [00:44:37] Art Bell:  
 So small.
@@ -959,7 +959,7 @@ I don't know. If that were a security measure, then okay. But I don't know. You 
 I saw one of them, Travis. A big triangular craft. Scott, anything else?
 
 [01:33:51] Caller 3 (Scott):  
-Well, yes. Yeah, actually, I live over here in Massachusetts. Actually, I had a sighting myself, actually, but it was more of a ring of light. Have either you, Art, or Travis, heard of like a ring of light that would float above somebody? Because that's actually what I saw above myself. It came, I don't know, about ten feet above my vehicle, actually, and it was. It came really close, and it floated really close, and then it just ascended right up in the sky. I was.
+Well, yes. Yeah, actually, I live over here in Massachusetts. Actually, I had a sighting myself, actually, but it was more of a ring of light. Have either you, Art, or Travis, heard of like a ring of light that would float above somebody? Because that's actually what I saw above myself. It came, I don't know, about 10 feet above my vehicle, actually, and it was. It came really close, and it floated really close, and then it just ascended right up in the sky. I was.
 
 [01:34:25] Art Bell:  
 Okay, well, that would be a big no for me. What about you, Travis? Any rings?

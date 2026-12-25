@@ -368,10 +368,10 @@ $49.95.
 $49.95. That's right. So you can order that, or you can order the entire set of tapes that will teach you everything if you really want to know this kind of information. It's rather expensive, but I think you've got a sale now - $70 off or something.
 
 [00:34:24] Edward A. Dames:  
-It's six videotapes, and it's ten hours of instruction.
+It's six videotapes, and it's 10 hours of instruction.
 
 [00:34:27] Art Bell:  
-Ten hours.
+10 hours.
 
 [00:34:28] Edward A. Dames:  
 A four-month course.

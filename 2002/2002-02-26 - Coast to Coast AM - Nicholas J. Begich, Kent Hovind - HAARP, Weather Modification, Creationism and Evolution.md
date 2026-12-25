@@ -1106,7 +1106,7 @@ Well, you're right. The Bible teaches that God made this world in six days for a
 Yeah, but that choice has to be the right one, or else, right?
 
 [01:16:38] Kent Hovind:  
-Well, my gorgeous wife is standing here next to me, and we've been married 28 years, and she's five feet tall, and I'm six-one.
+Well, my gorgeous wife is standing here next to me, and we've been married 28 years, and she's 5 feet tall, and I'm six-one.
 
 [01:16:44] Art Bell:  
 You believe in love, right?
@@ -2501,10 +2501,10 @@ Look at them. You look at the.
 But I know. I taught earth science. So when you look at the Pangaea map, you know they put all the continents together and it looks really cute. The problem is they had to shrink Africa about 35% to make them fit. They took out all of Mexico, all of Central America. They twisted Africa one way, twisted Europe the other way. And people ask me all the time, "Do you think the continents were ever connected?" I say, "What do you mean, were they? They still are." There's never been a time when they weren't. You know, the low places are full of water. That's all. It doesn't mean it's hollow down there.
 
 [02:26:20] Art Bell:  
-That's true. That's true. All right. First-time caller line. Time is close to up, but you're on the air with Dr. Kent Hovind.
+That's true. That's true. All right. First-time caller line. Time is close to up, but you're on the air with Dr. Kent Hovind. Hi. Hello.
 
-[02:26:27] Caller 16:  
-Hi. Hello. Good Lord, how you doing?
+[02:26:30] Caller 16:  
+Hello, Art, how you doing?
 
 [02:26:31] Art Bell:  
 Okay, sir. Where are you?

@@ -1568,7 +1568,7 @@ The first response is, even when you have data which appears to be good, you let
 Well, I'll be darned. I didn't know that.
 
 [01:52:34] Dean Radin:  
-Yeah, so it turned out. Well, the crews of sailors were told that you have to eat this lime whether you like it or not because it prevented scurvy. But it took seventy years before the British admirals said, "Okay, I think it's okay now that we ought to give our sailors some limes to eat." The reason they prevented it from being a something that must be done is because there wasn't any explanation. No one knew why a lime would prevent this disease, and so they simply ignored the fact, which was demonstrable. So that's one case,
+Yeah, so it turned out. Well, the crews of sailors were told that you have to eat this lime whether you like it or not because it prevented scurvy. But it took 70 years before the British admirals said, "Okay, I think it's okay now that we ought to give our sailors some limes to eat." The reason they prevented it from being a something that must be done is because there wasn't any explanation. No one knew why a lime would prevent this disease, and so they simply ignored the fact, which was demonstrable. So that's one case,
 
 [01:53:08] Art Bell:  
 And not much has changed.

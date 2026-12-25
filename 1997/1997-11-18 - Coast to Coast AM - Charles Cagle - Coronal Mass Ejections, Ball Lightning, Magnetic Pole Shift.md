@@ -1106,7 +1106,7 @@ Well, I'd say that could start next week. You know, it could start. It might not
 Gotcha.
 
 [01:29:24] Charles Cagle:  
-Anywhere where the sun is still emitting CMEs, we don't know how long it'll last. We know that the sun, for example, in the 1600s went into a minimum, where, you know, for eighty years didn't have it. Nobody even saw a sunspot. It's like the sun never went back to a solar max. You know that there was never a current reversal on it. So we know that it's not, you know, it's not always perfectly cyclic.
+Anywhere where the sun is still emitting CMEs, we don't know how long it'll last. We know that the sun, for example, in the 1600s went into a minimum, where, you know, for 80 years didn't have it. Nobody even saw a sunspot. It's like the sun never went back to a solar max. You know that there was never a current reversal on it. So we know that it's not, you know, it's not always perfectly cyclic.
 
 [01:29:52] Art Bell:  
 Okay, let's go to the phones and see what people say. Wildcard Line, you are on the air with Charles Cagle. Good morning to you.

@@ -137,7 +137,7 @@ Once again, here I am. My guest, of course, is Robert Ghost Wolf. And I somebody
 These are people with too much time on their hands and obviously a lot of talent. Pretty cute, huh? That's it. Thank you, Douglas. That was very nice. All right, now it's time to get serious again, and this is really serious. We were talking about the various environmental disasters that are amalgamating themselves about the planet right now, as outlined in my book. And I was, you know, when we were doing sort of a pre-show interview with Robert, he said, "You won't believe what's going on out there right now, Art," with regard to hunting. And it was the doggonest thing I ever heard. Robert, you want to tell it to them roughly as you're telling it to me?
 
 [00:24:32] Robert Ghost Wolf:  
-Yeah, basically, I was out elk hunting in Montana, and you know how hunters are-they all stand around and talk at the local store, and you always meet the old guys who've been hunting for fifty years.
+Yeah, basically, I was out elk hunting in Montana, and you know how hunters are-they all stand around and talk at the local store, and you always meet the old guys who've been hunting for 50 years.
 
 [00:24:45] Art Bell:  
 Everybody gets there and tells each other lots of lies. They got like more tales than you can believe.

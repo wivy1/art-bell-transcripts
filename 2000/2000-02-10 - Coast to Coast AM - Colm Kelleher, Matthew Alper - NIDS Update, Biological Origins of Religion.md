@@ -44,7 +44,7 @@ Well, there is some discrepancy between the eyewitnesses about the size, but if 
 Uh huh. That's big.
 
 [00:06:19] Colm Kelleher:  
-Triangular, possibly just arrowhead shape. We think it may have made a slight detour to the northwest very briefly around Shiloh, but then it regained its southwesterly direction to Millstadt, Illinois, and just just after Millstadt, it seems to have gained altitude to about ten thousand feet. And all of these are approximate.
+Triangular, possibly just arrowhead shape. We think it may have made a slight detour to the northwest very briefly around Shiloh, but then it regained its southwesterly direction to Millstadt, Illinois, and just just after Millstadt, it seems to have gained altitude to about 10,000 feet. And all of these are approximate.
 
 [00:06:44] Art Bell:  
 Sure.
@@ -1215,10 +1215,7 @@ You mean the thing I signed last month?
 Huh? Oh,
 
 [01:49:29] Matthew Alper:  
-Oh,
-
-[01:49:30] Matthew Alper:  
-That document! I didn't think anyone knew.
+Oh, that document! I didn't think anyone knew.
 
 [01:49:32] Art Bell:  
 I'm

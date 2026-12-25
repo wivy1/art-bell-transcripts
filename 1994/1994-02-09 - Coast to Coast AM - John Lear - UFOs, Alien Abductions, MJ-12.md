@@ -1735,7 +1735,7 @@ Well, here's what we got. We're looking at times ten to the minus thirty-third, 
 Yeah.
 
 [01:54:51] Caller 24:  
-And this is a concept that Thorne has been preaching for about ten years, and I, of course, I think is a wacko. And it's a viable concept, a wormhole, and you know that we got a black hole in our vicinity. Well.
+And this is a concept that Thorne has been preaching for about 10 years, and I, of course, I think is a wacko. And it's a viable concept, a wormhole, and you know that we got a black hole in our vicinity. Well.
 
 [01:55:09] John Lear:  
 Supposedly every galaxy has its own black hole, and as far as wormholes, I don't think that's how it works. But go ahead.
@@ -1902,7 +1902,7 @@ You're saying that most of the information in the books that you read are not oc
 No.
 
 [02:01:18] Caller 27:  
-No, because I read a book about ten years ago called The Cosmic Trigger: Final Secret of the Illuminati,
+No, because I read a book about 10 years ago called The Cosmic Trigger: Final Secret of the Illuminati,
 
 and how they were going to duplicate the Second Coming of Christ with the, with the alien deal, that people would believe that they were going to be saved by aliens.
 

@@ -506,7 +506,7 @@ I can agree with you.
 Yeah, it's exactly what they want, and we cannot let that happen. I'm not sure what political cojones we've got to work up to get the right group of countries together to get this done, but it's got to get done.
 
 [00:54:44] John Batchelor:  
-It's seventy years since Hiroshima, Nagasaki. I just did a story with Charles Pellegrino, very detailed story of what those bombs meant. August 6, August 9, 45, to the people on the ground, to the survivors, to the single and double survivors.
+It's 70 years since Hiroshima, Nagasaki. I just did a story with Charles Pellegrino, very detailed story of what those bombs meant. August 6, August 9, 45, to the people on the ground, to the survivors, to the single and double survivors.
 
 [00:54:58] Art Bell:  
 Oh yes.

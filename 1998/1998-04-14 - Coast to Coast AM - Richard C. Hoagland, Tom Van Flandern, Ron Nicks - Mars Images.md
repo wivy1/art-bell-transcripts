@@ -1115,7 +1115,7 @@ And was it straight up and down, north, south, etc.?
 Right.
 
 [02:10:52] Richard C. Hoagland:  
-And we now know, because of our twenty years of work, or more or less, that the Cydonia site in the north latitude at 41 degrees is not accidental. There is an exquisite relationship between where this complex is on Mars and the so-called hyperdimensional tetrahedral mathematical model, and the sighting of sacred sites here on Earth. Is this interrelationship, like it, like a spiderweb, inextricably connecting all these points. So how do you wind up with a planet which used to be a satellite of a bigger planet that blew up, where the complex was at the equator, and now it just accidentally, because it was kicked by debris from the exploding planet,
+And we now know, because of our 20 years of work, or more or less, that the Cydonia site in the north latitude at 41 degrees is not accidental. There is an exquisite relationship between where this complex is on Mars and the so-called hyperdimensional tetrahedral mathematical model, and the sighting of sacred sites here on Earth. Is this interrelationship, like it, like a spiderweb, inextricably connecting all these points. So how do you wind up with a planet which used to be a satellite of a bigger planet that blew up, where the complex was at the equator, and now it just accidentally, because it was kicked by debris from the exploding planet,
 
 [02:11:34] Art Bell:  
 Yes,

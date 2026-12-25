@@ -233,7 +233,7 @@ Right. Well, I was just looking here in my encyclopedia, and just for informatio
 So, that would be how high again, please?
 
 [00:33:24] Caller 1:  
-It says here on the average, the troposphere extends about five miles over the north and south poles, and about ten miles over the equator.
+It says here on the average, the troposphere extends about 5 miles over the north and south poles, and about 10 miles over the equator.
 
 [00:33:33] Art Bell:  
 So it would vary in a linear fashion from the poles down to the equator, 5 to 10 miles.
@@ -242,7 +242,7 @@ So it would vary in a linear fashion from the poles down to the equator, 5 to 10
 Right.
 
 [00:33:40] Peter Davenport:  
-I was doing the same thing during the break. I agree with this gentleman, and thank you very much for correcting us. The troposphere is the lowest stratum in the atmosphere, and it again goes up to about ten or eleven miles only. So, this object that we're talking about, Art, must have been pretty high, but relatively
+I was doing the same thing during the break. I agree with this gentleman, and thank you very much for correcting us. The troposphere is the lowest stratum in the atmosphere, and it again goes up to about 10 or 11 miles only. So, this object that we're talking about, Art, must have been pretty high, but relatively
 
 [00:33:59] Caller 1:  
 Close to the surface, within let's say five to ten miles of the surface. that makes it very interesting, in my opinion.
@@ -311,7 +311,7 @@ That's my assessment too, Art. huh. Again, he was. I won't. I won't emphasize th
 Ever seen. Now, this is something that I would think NORAD would be concerned with, rather than somebody with a truck bomb, or even an A ten or something like that, but something of this magnitude. occupying that kind of airspace. Now that would get NORAD's, or should get NORAD's attention, shouldn't it?
 
 [00:37:12] Peter Davenport:  
-I would hope so. If we have an object that is roughly twenty miles on the side, on the each side, fifty or so miles off the coast of San Francisco, I would hope that our military would get excited and agitated over that.
+I would hope so. If we have an object that is roughly 20 miles on the side, on the each side, 50 or so miles off the coast of San Francisco, I would hope that our military would get excited and agitated over that.
 
 [00:37:27] Art Bell:  
 West of the Rockies, you're on the air with Peter Davenport. Hello.
@@ -452,10 +452,10 @@ Troposphere.
 Yes,
 
 [00:49:04] Art Bell:  
-Which is somewhere between five and ten or eleven miles high.
+Which is somewhere between 5 and 10 or 11 miles high.
 
 [00:49:08] Peter Davenport:  
-Yes, and the individual said that they had done an analysis of the temperature of the object. Apparently, from satellites, you can distinguish between one and two degrees of centigrade temperature degrees centigrade.
+Yes, and the individual said that they had done an analysis of the temperature of the object. Apparently, from satellites, you can distinguish between 1 and 2 degrees of centigrade temperature degrees centigrade.
 
 [00:49:23] Art Bell:  
 Right.

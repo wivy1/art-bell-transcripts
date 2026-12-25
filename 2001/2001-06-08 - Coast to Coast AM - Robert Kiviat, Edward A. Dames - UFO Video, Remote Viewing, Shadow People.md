@@ -206,10 +206,10 @@ You know, it's one of the most amazing videos to date, and I don't think there's
 Well, there you are. See, that's what happens to me, Bob. These things are like the one I've got up there tonight. They're dropped in my lap, you know, and no providence. Here it is, Bud.
 
 [00:25:32] Robert Kiviat:  
-Well, those are the cases that, unfortunately, most TV producers and journalists alike, and being both, I have to tell you that we tend to shy away from anonymousness, but- or anonymity, if you were. But I will say this: that that does not mean you throw it out. You have to look at it. You have to say why would someone send in? In this case, the one I guess on their website, what is twenty seconds?
+Well, those are the cases that, unfortunately, most TV producers and journalists alike, and being both, I have to tell you that we tend to shy away from anonymousness, but- or anonymity, if you were. But I will say this: that that does not mean you throw it out. You have to look at it. You have to say why would someone send in? In this case, the one I guess on their website, what is 20 seconds?
 
 [00:25:53] Art Bell:  
-About twenty seconds.
+About 20 seconds.
 
 [00:25:55] Robert Kiviat:  
 If only the people at home knew what you could do with 20 seconds of video, or how little it would cost to create something very powerful.
@@ -518,7 +518,7 @@ It's actually not a problem. One has to become very aware of the ego. You're rig
 How hard has it been for you to learn to send your ego out the door?
 
 [00:49:55] Ed Dames:  
-It pops up in the basic course and in basic training. And I'm the director, as you know, of the Technical Remote Viewing Institute, which is a center for excellence. But there's twenty years of research, government. Indeed. And it once it goes out the door, it's out. Once you recognize the damage that it can cause in terms of destroying your ability to describe a remote target. You'll never let it enter a session again. So we train that away. In other words, we train the student to recognize when it's entering into the description of a target. We train that in the first week of training. The other higher level courses, TRV 200 and 300 at the institute, it's gone. It's no longer a problem.
+It pops up in the basic course and in basic training. And I'm the director, as you know, of the Technical Remote Viewing Institute, which is a center for excellence. But there's 20 years of research, government. Indeed. And it once it goes out the door, it's out. Once you recognize the damage that it can cause in terms of destroying your ability to describe a remote target. You'll never let it enter a session again. So we train that away. In other words, we train the student to recognize when it's entering into the description of a target. We train that in the first week of training. The other higher level courses, TRV 200 and 300 at the institute, it's gone. It's no longer a problem.
 
 [00:50:38] Art Bell:  
 So you can do that completely.
@@ -584,7 +584,7 @@ The phenomenon that, or class of phenomena that you call and you have been calli
 Shadow people. I thought that was going to be the hard one. I thought that was going to be the interesting one.
 
 [00:52:41] Ed Dames:  
-It's very difficult. As a remote viewer, it takes it took all of my expertise. It took almost twenty years of experience and all the tools I could pull out of my toolbox to get a handle on that. In fact, for a while, I thought it was beyond my ken, but we finally nailed it.
+It's very difficult. As a remote viewer, it takes it took all of my expertise. It took almost 20 years of experience and all the tools I could pull out of my toolbox to get a handle on that. In fact, for a while, I thought it was beyond my ken, but we finally nailed it.
 
 [00:52:57] Art Bell:  
 Really?

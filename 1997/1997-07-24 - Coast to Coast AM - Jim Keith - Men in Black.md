@@ -971,7 +971,7 @@ Okay. Well, John, the head engineer, had worked on this device for like six mont
 Yes.
 
 [01:17:46] Caller 9 (Sue):  
-And all of a sudden it was done. It was tested, and these three men in black came, and they were solemn. And you should have seen. I mean, everyone was running when they come in, and they took everything that we had done, all our work, our blueprints, this mechanism, and they left. And so I asked John afterwards, "John, who were these men in black?" And they told us this device that we had worked on was for fuel, getting over fifty miles or better of fuel consumption on cars.
+And all of a sudden it was done. It was tested, and these three men in black came, and they were solemn. And you should have seen. I mean, everyone was running when they come in, and they took everything that we had done, all our work, our blueprints, this mechanism, and they left. And so I asked John afterwards, "John, who were these men in black?" And they told us this device that we had worked on was for fuel, getting over 50 miles or better of fuel consumption on cars.
 
 [01:18:18] Art Bell:  
 Ah, petroleum men in black.
@@ -1730,7 +1730,7 @@ Oh yeah.
 I found that really kind of intriguing. What do you think about that?
 
 [02:23:32] Art Bell:  
-Well, it made me wonder whether I want to take up this invitation to be able to stroll through the labyrinth seven miles under the Vatican in the dark catacombs of secrecy. Yeah, and I actually have an invitation to do that. Would you do it?
+Well, it made me wonder whether I want to take up this invitation to be able to stroll through the labyrinth 7 miles under the Vatican in the dark catacombs of secrecy. Yeah, and I actually have an invitation to do that. Would you do it?
 
 [02:23:46] Caller 21 (Vince):  
 I think I would. Like you say, you only live once. I would do it, and I know if Malachi Martin asked you if you wanted to do that, he would arrange it. Yeah, I would take him up on that.

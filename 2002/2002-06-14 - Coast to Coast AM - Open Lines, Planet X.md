@@ -1744,7 +1744,7 @@ Yeah, a couple of comments on Planet X. I try to have an open mind about it. My 
 What would you do?
 
 [01:50:24] Caller 25 (Mary):  
-I think. Well, I would probably be one the one person that would probably want to survive, but don't know that I would. The way they say it's going to happen, because we live like forty miles off the coast of Galveston, here in Houston, Texas. Oh. So I don't know. Unless I have a boat ready to float, I don't know that I would have a chance. So I would have to prepare.
+I think. Well, I would probably be one the one person that would probably want to survive, but don't know that I would. The way they say it's going to happen, because we live like 40 miles off the coast of Galveston, here in Houston, Texas. Oh. So I don't know. Unless I have a boat ready to float, I don't know that I would have a chance. So I would have to prepare.
 
 [01:50:48] Art Bell:  
 Well, I mean, you could move. You could. Right. You could move way up into the center part of the U.S.
@@ -2849,7 +2849,7 @@ Yeah, I think it would. I think it would.
 Maybe put a big boulder in front of their door or something?
 
 [02:37:45] Caller 38 (Kathy):  
-Yeah, that would probably work. I'd try to convince my family first of all that it was real. If I became convinced, give them the option to join my husband and myself out on the ten acres we own on pretty high ground in Missouri to try to survive the situation. Probably the next thing I do is try to find David in Bullhead City and take him out. And
+Yeah, that would probably work. I'd try to convince my family first of all that it was real. If I became convinced, give them the option to join my husband and myself out on the 10 acres we own on pretty high ground in Missouri to try to survive the situation. Probably the next thing I do is try to find David in Bullhead City and take him out. And
 
 [02:38:09] Art Bell:  
 Before David
@@ -2888,7 +2888,7 @@ All right. I'll tell you. I tell you what we'll do. we'll keep them on there thr
 Oh, that well, I'm not gonna be home till next week.
 
 [02:38:57] Art Bell:  
-Oh, really? I mean, I see. I was ready to stretch it. I said twenty-four hours. I could keep it through the weekend.
+Oh, really? I mean, I see. I was ready to stretch it. I said 24 hours. I could keep it through the weekend.
 
 [02:39:04] Caller 38 (Kathy):  
 Yeah, I guess I'll just have to wait for another time then.

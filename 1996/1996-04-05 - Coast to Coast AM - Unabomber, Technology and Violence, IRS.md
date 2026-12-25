@@ -534,7 +534,7 @@ I'm from Page, California.
 Okay, well, you try and make it here, and I'll let you put on the butter, and I'll watch.
 
 [00:49:46] Caller 9:  
-Oh, I've had cats for thirty years, and every time I move them from one place to another.
+Oh, I've had cats for 30 years, and every time I move them from one place to another.
 
 [00:49:51] Art Bell:  
 This is a wild cat, dear.

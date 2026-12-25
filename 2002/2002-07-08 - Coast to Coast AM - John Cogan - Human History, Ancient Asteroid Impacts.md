@@ -599,7 +599,7 @@ Yeah, we got smaller and dumber, and our lifespan shortened. We're poorer eyesig
 Describe man prior to the.
 
 [01:02:05] John Cogan:  
-Oh, he was a great big guy, like the Cro-Magnons. He was over six feet tall on the average, and had a bigger head, bigger brain. Probably was smarter than we are.
+Oh, he was a great big guy, like the Cro-Magnons. He was over 6 feet tall on the average, and had a bigger head, bigger brain. Probably was smarter than we are.
 
 [01:02:15] Art Bell:  
 Better IQ, better IQ, right?
@@ -860,7 +860,7 @@ But now if it's put into a bullet and shot, now the speed is so great that's wha
 And so it is with asteroids.
 
 [01:23:19] John Cogan:  
-That's right, and that's why they do-they're so deadly because they're going so fast. I have to laugh at the academians that talk about an asteroid impact, and especially this one that from 1980 that said the dinosaurs got it. It says what? What happened? Well, it hit. It threw a bunch of dust up in the air that circled the world, stayed there for about sixty days. The dinosaurs all died because they couldn't find food. Well, that's ridiculous. That's you know they-they're displaying a total lack of understanding of geophysics.
+That's right, and that's why they do-they're so deadly because they're going so fast. I have to laugh at the academians that talk about an asteroid impact, and especially this one that from 1980 that said the dinosaurs got it. It says what? What happened? Well, it hit. It threw a bunch of dust up in the air that circled the world, stayed there for about 60 days. The dinosaurs all died because they couldn't find food. Well, that's ridiculous. That's you know they-they're displaying a total lack of understanding of geophysics.
 
 [01:23:54] Art Bell:  
 Okay, what do you think happened?
@@ -1315,7 +1315,7 @@ Oh, sure could. Yes, absolutely. And that's what happened here with the asteroid
 And the destructive power should it hit land compared to sea is not nearly so much, huh?
 
 [01:57:25] John Cogan:  
-That's right. Sea is would probably be the worst. And the crust of the earth is the thinnest there and the weakest there. It's only nine miles thick, whereas under the continents it averages 20 to 25 miles thick.
+That's right. Sea is would probably be the worst. And the crust of the earth is the thinnest there and the weakest there. It's only 9 miles thick, whereas under the continents it averages 20 to 25 miles thick.
 
 [01:57:38] Art Bell:  
 That's good.
@@ -1327,10 +1327,10 @@ So the continents are a lot more stable and can take a lot more punishment than 
 Well, how deep is the ocean at approximately that latitude and longitude?
 
 [01:57:56] John Cogan:  
-It's it. Let's just say it averages two miles deep.
+It's it. Let's just say it averages 2 miles deep.
 
 [01:58:00] Art Bell:  
-About two miles deep?
+About 2 miles deep?
 
 [01:58:01] John Cogan:  
 Yeah, about 10,000 feet.
@@ -1672,7 +1672,7 @@ Yeah, but it mushrooms.
 And
 
 [02:19:12] John Cogan:  
-It does vaporize, but if it vaporizes, you know, nine miles into the earth, that's another story. The I don't know how you pronounce your crater there, the one in Yucatan.
+It does vaporize, but if it vaporizes, you know, 9 miles into the earth, that's another story. The I don't know how you pronounce your crater there, the one in Yucatan.
 
 [02:19:23] Caller 12:  
 Yeah,

@@ -342,7 +342,7 @@ Mars. You know you see the volcanoes. We have recreated our own version with Cyd
 Mentioned? Now that you mention it, no. So where is all this stuff?
 
 [00:28:29] Richard C. Hoagland:  
-Well, they dare not show it to you because it contains evidence, stunning evidence of artificial structures that they, and we'll get to who they might be, have not wanted you to see for thirty years. Brookings has been in full force, and we have been living a lie, Art, and that's what I showed the crowd at Ohio State University, and that's why they gave me a standing ovation because we've finally broken the lie.
+Well, they dare not show it to you because it contains evidence, stunning evidence of artificial structures that they, and we'll get to who they might be, have not wanted you to see for 30 years. Brookings has been in full force, and we have been living a lie, Art, and that's what I showed the crowd at Ohio State University, and that's why they gave me a standing ovation because we've finally broken the lie.
 
 [00:28:57] Art Bell:  
 Richard, the moon is not one pixel from Earth.
@@ -697,7 +697,7 @@ What makes you think they don't already have it? What makes you think they have 
 But it has not been applied, and it's the application to society as a whole, the Baconian tradition of science, Art, where we have fallen woefully short. Remember the mandate of NASA. NASA's charter was to explore space and to create the technologies and the knowledge base to apply that wisdom and knowledge for the benefit of all mankind. There has been a woeful gap between that vision and what, in fact, has taken place.
 
 [00:41:56] Richard C. Hoagland:  
-But so maybe the science has been done by somebody, but it has not been applied to the benefit of society on the on this planet, and that's what has to happen now. We have to reinvent the Earth using this knowledge, which someone has been sitting on for over thirty years.
+But so maybe the science has been done by somebody, but it has not been applied to the benefit of society on the on this planet, and that's what has to happen now. We have to reinvent the Earth using this knowledge, which someone has been sitting on for over 30 years.
 
 [00:42:11] Art Bell:  
 What if the answer, though, Richard, is so awful-something that would, for example, deny or the existence of God, or cause people to believe that what they've always thought, their deepest faiths, are shattered? I have to tell you, Richard, if I were a government guy, and I had that information, I'd sit long and hard before I released it.
@@ -743,7 +743,7 @@ I am here.
 Good. Let's get into a little bit of detail. Exactly what is it you found on the moon?
 
 [00:45:33] Richard C. Hoagland:  
-Well, we found a range of things. What led us to this site was extensions of our work on Mars. As you know, we have been looking at the monuments on Mars for about ten years.
+Well, we found a range of things. What led us to this site was extensions of our work on Mars. As you know, we have been looking at the monuments on Mars for about 10 years.
 
 [00:45:45] Art Bell:  
 Yes.
@@ -1052,7 +1052,7 @@ Yes. See, we've been living, Art, with the illusion of openness. We have been co
 I know that. Yes.
 
 [01:00:30] Richard C. Hoagland:  
-I'm doing this because this data has got to get out, and I'm going to be seeing some Hollywood people, producers, media types, and I'm just using the opportunity en route to another conference in Hawaii to show people in various parts of the country what their government has taken from them and not let them see for thirty years.
+I'm doing this because this data has got to get out, and I'm going to be seeing some Hollywood people, producers, media types, and I'm just using the opportunity en route to another conference in Hawaii to show people in various parts of the country what their government has taken from them and not let them see for 30 years.
 
 [01:00:49] Art Bell:  
 Richard, what about the networks? I mean, right now, what about the networks?
@@ -1612,7 +1612,7 @@ I found papers that were decrying the lack of what they call wrinkle ridges on t
 Yeah, as it cools.
 
 [01:26:43] Richard C. Hoagland:  
-As it cools, it forms these little wrinkle ridges. Well, these papers were decry. These are from geologists that have been looking at the lunar data for thirty years. They're decrying the fact that on the orbital pictures, they can't find the wrinkle ridges that they're supposed to exist if the maria are lava lakes. Surprise, guys?
+As it cools, it forms these little wrinkle ridges. Well, these papers were decry. These are from geologists that have been looking at the lunar data for 30 years. They're decrying the fact that on the orbital pictures, they can't find the wrinkle ridges that they're supposed to exist if the maria are lava lakes. Surprise, guys?
 
 [01:27:02] Art Bell:  
 And so instead, you're beginning to conclude it may be the remnants of a city.

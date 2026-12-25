@@ -1077,7 +1077,7 @@ On the lost civilization subject, yeah.
 That's right. And so -
 
 [02:04:46] Graham Hancock:  
-It's Underworld. It's called Underworld. And Art again, can I mention to your audience? I am giving a series of talks with slides across America, and the details of those talks, which take place during the next ten days, are all on my website, which is `www.grahamhancock.com`, on the Underworld page at the top of the Underworld page. And I hope to see some of your great listeners at those talks.
+It's Underworld. It's called Underworld. And Art again, can I mention to your audience? I am giving a series of talks with slides across America, and the details of those talks, which take place during the next 10 days, are all on my website, which is `www.grahamhancock.com`, on the Underworld page at the top of the Underworld page. And I hope to see some of your great listeners at those talks.
 
 [02:05:12] Art Bell:  
 Indeed, I'm sure you will, Graham. Thank you so much.

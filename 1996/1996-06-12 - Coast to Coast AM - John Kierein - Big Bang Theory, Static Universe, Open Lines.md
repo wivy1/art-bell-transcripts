@@ -25,7 +25,7 @@ You got it perfect.
 All right. You are a physicist. You have been in this field how long, John?
 
 [00:08:25] John Kierein:  
-Oh well, I've worked in physics or physics-related areas of aerospace for about forty years.
+Oh well, I've worked in physics or physics-related areas of aerospace for about 40 years.
 
 [00:08:32] Art Bell:  
 And that is indeed your present field of employment, actually.
@@ -146,7 +146,7 @@ Well, I think there's more, and what what happens is light, as you look out fart
 Yes.
 
 [00:19:50] John Kierein:  
-And and you made a very very nice correlation with the number of electrons along the line of sight. Well, about the same time that I published this, and I said, well, you know, the redshift for cosmology, the general redshift that Hubble discovered could also be due to the Compton effect. There was a paper published by Grote Reber that said that the general redshift could be due to the Compton effect, and he had an entirely different reason for thinking that. I've been worrying about quasars. It turns out Grote was the very first radio astronomer, and he was the only radio astronomer for about ten years in the 1930s to early 1940s. And he had, in more recent times, been decided to extend his astronomy measurements out to very, very long wavelengths, oh 100 to 500 meters wavelength. And he built a very large antenna down in Tasmania, which is this island south of Australia, in which he tried to make these measurements. And he found that the ionosphere opened up and created a hole there that he was able to get this this long wavelength radiation to to be measured. And he discovered that the night sky was bright up at the pole of the galaxy.
+And and you made a very very nice correlation with the number of electrons along the line of sight. Well, about the same time that I published this, and I said, well, you know, the redshift for cosmology, the general redshift that Hubble discovered could also be due to the Compton effect. There was a paper published by Grote Reber that said that the general redshift could be due to the Compton effect, and he had an entirely different reason for thinking that. I've been worrying about quasars. It turns out Grote was the very first radio astronomer, and he was the only radio astronomer for about 10 years in the 1930s to early 1940s. And he had, in more recent times, been decided to extend his astronomy measurements out to very, very long wavelengths, oh 100 to 500 meters wavelength. And he built a very large antenna down in Tasmania, which is this island south of Australia, in which he tried to make these measurements. And he found that the ionosphere opened up and created a hole there that he was able to get this this long wavelength radiation to to be measured. And he discovered that the night sky was bright up at the pole of the galaxy.
 
 [00:21:02] Art Bell:  
 All right, listen, hold on, we got to go on. We'll come right back to it. We've got a break here at the bottom of the hour, and we will indeed be right back. John Kierein, a physicist, back with us in a moment.
@@ -1504,7 +1504,7 @@ I'm in Kansas, about north of Liberal, Kansas, right now, coming off of a drilli
 Aha! The new American desert. Yeah,
 
 [02:12:39] Caller 24:  
-Yeah. Well, it's always been rather dry out here. About fifteen, twenty inches average rainfall a year, anyway, in this area. Beaver, you know, down into Oklahoma, Texas, Panhandle, so.
+Yeah. Well, it's always been rather dry out here. About 15, 20 inches average rainfall a year, anyway, in this area. Beaver, you know, down into Oklahoma, Texas, Panhandle, so.
 
 [02:12:50] Art Bell:  
 Well, in that case, it won't take very much less rain to turn it into a total desert.

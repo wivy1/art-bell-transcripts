@@ -1783,7 +1783,7 @@ So, I mean, you've got time to go places, but you have the places that you go to
 What about caves?
 
 [01:50:45] Edward A. Dames:  
-Yeah, caves would work, and any subway systems would work, things like that. But you still have to have fresh water and a couple weeks' supply of food to sit that out. So, and then we're not talking about the whole Earth being affected too. We're talking about belts. In the Killshot DVD, I and I've mentioned on your show that interestingly, the areas that are more eminently survivable appear to be those areas where the concentration of crop circles has been over the last twenty years. That's north of I think 48 degrees or 50 degrees, something like that. It's in a belt, a band that stretches pretty far from North America across through Eastern Europe.
+Yeah, caves would work, and any subway systems would work, things like that. But you still have to have fresh water and a couple weeks' supply of food to sit that out. So, and then we're not talking about the whole Earth being affected too. We're talking about belts. In the Killshot DVD, I and I've mentioned on your show that interestingly, the areas that are more eminently survivable appear to be those areas where the concentration of crop circles has been over the last 20 years. That's north of I think 48 degrees or 50 degrees, something like that. It's in a belt, a band that stretches pretty far from North America across through Eastern Europe.
 
 [01:51:36] Art Bell:  
 Where in North America is this belt?

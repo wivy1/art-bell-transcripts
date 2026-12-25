@@ -578,7 +578,7 @@ And it sounded as if it were right on top of me, which was very startling becaus
 What were they doing?
 
 [00:26:38] K. T. Frankovich:  
-They totally ignored the sound. There was no indication that anyone was around. It was very quiet. They stood quietly, and again, we heard this, or I heard this, chop, and it was right on top of me. So I turned, and I looked through three rows of trees. Now, if you've ever been in a grove, there's a row of trees, and there's about ten feet where they can mow the grass, and then there's another row of trees.
+They totally ignored the sound. There was no indication that anyone was around. It was very quiet. They stood quietly, and again, we heard this, or I heard this, chop, and it was right on top of me. So I turned, and I looked through three rows of trees. Now, if you've ever been in a grove, there's a row of trees, and there's about 10 feet where they can mow the grass, and then there's another row of trees.
 
 [00:27:13] Art Bell:  
 Sure, it makes sense.
@@ -608,7 +608,7 @@ I saw when I initially looked at this, it was very shocking. So you have to reme
 Suspending belief, sort of.
 
 [00:28:16] K. T. Frankovich:  
-Right. I had nothing to identify this with. Nothing. This being stood, I would say about four feet nine inches tall. I'm five three, and it was smaller than I am. The thing that initially struck me was the head because I was looking at that level. The head was an odd shape. The circumference area around the temporal and the occipital lobe was much larger in proportion to what ours is, and it came
+Right. I had nothing to identify this with. Nothing. This being stood, I would say about 4 feet 9 inches tall. I'm five three, and it was smaller than I am. The thing that initially struck me was the head because I was looking at that level. The head was an odd shape. The circumference area around the temporal and the occipital lobe was much larger in proportion to what ours is, and it came
 
 [00:28:56] Art Bell:  
 Indicating a larger brain cranial area.
@@ -2012,7 +2012,7 @@ Okay, the more interesting arcane interpretation is that you had a DOD mission, 
 
 Now we're going to try to do that because what NASA's done on their website up at Ames is to put live data from Prospector, the gamma ray readouts and the neutron readouts and the reflectometer readouts and all that. They will not let you download this data. One of our guys the other day called them or emailed them and said, "Why don't you allow you know downloading?" And they said, "Well, we don't want the public to have too much control over this data." A bizarre statement from the webmaster at NASA Ames. But there are ways to do screen capture, and I would heartily recommend to folks that are listening to us tonight, for God's sake, get a dedicated computer, get a read-write CD-ROM, set up your program so you do a screen capture, and every 20 seconds as this data is coming in from Prospector, download and save the data, and then make a copy and send it to us, because we don't have the wherewithal. Because we're up to our eyebrows in these legal problems, we don't have the two grand that it would require to do a dedicated system. That's how we've been backed into a corner. We're not quite at the half million level mark like poor David tonight, but we're having our own legal problems, and we could use some help on this. And we ought to diversify and democratize this anyway.
 
-The point of fact is that it's all irrelevant if we've been quarantined. If NASA really is calling a shuttering halt to any plans to go beyond low Earth orbit with men, then what the heck are we doing up there? Why is John Glenn going to go up and risk his life? Why are we? Why is Bill Clinton painting this expansive picture about a space station which is going to basically go around and around and around and around and around, and do nothing, when the solar system beckons and we are basically killing all means of going out there and doing anything beyond we've been doing for thirty years here at Earth.
+The point of fact is that it's all irrelevant if we've been quarantined. If NASA really is calling a shuttering halt to any plans to go beyond low Earth orbit with men, then what the heck are we doing up there? Why is John Glenn going to go up and risk his life? Why are we? Why is Bill Clinton painting this expansive picture about a space station which is going to basically go around and around and around and around and around, and do nothing, when the solar system beckons and we are basically killing all means of going out there and doing anything beyond we've been doing for 30 years here at Earth.
 
 [02:28:42] Art Bell:  
 Indeed, west of the Rockies, you're on the air with Richard C. Hoagland. Hello.

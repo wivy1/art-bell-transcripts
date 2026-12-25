@@ -157,7 +157,7 @@ Sorry about that.
 Well, that's okay. I mean, there's slips here and there. So, Area 52 is near you, and you think they're harboring Bigfoot?
 
 [00:19:37] Caller 3:  
-Yeah, Bigfoot, Yeti, Sasquatch, whatever you want to call it. They're about eight feet tall. They're dark colored, hairy, very fast, real big.
+Yeah, Bigfoot, Yeti, Sasquatch, whatever you want to call it. They're about 8 feet tall. They're dark colored, hairy, very fast, real big.
 
 [00:19:48] Art Bell:  
 And what is the military doing with them?

@@ -65,7 +65,7 @@ Those are the only two levels that I know of. Oh, I don't know of any other leve
 Is that the way you did your job as a cop?
 
 [00:12:11] Ralph Sarchie:  
-No, no, that was the total opposite of the spectrum. You know, I worked in the 46th Precinct, then I also worked in East New York, Brooklyn, which was what we called a police service area number two. It was the New York City Housing Police at the time, and I spent ten years in East New York, Brooklyn, and it was just as violent and just as bad as the Bronx is. Wow. And you know, unfortunately, I had to do things sometimes that wasn't nice. I didn't take pleasure in it.
+No, no, that was the total opposite of the spectrum. You know, I worked in the 46th Precinct, then I also worked in East New York, Brooklyn, which was what we called a police service area number two. It was the New York City Housing Police at the time, and I spent 10 years in East New York, Brooklyn, and it was just as violent and just as bad as the Bronx is. Wow. And you know, unfortunately, I had to do things sometimes that wasn't nice. I didn't take pleasure in it.
 
 [00:12:54] Art Bell:  
 I completely understand. I you know, I did a lot of I did a lot of ride-alongs. I was a police dispatcher in Monterey, California. So all my friends were cops. All my other friends stopped being my friends. And so I know of what you speak. And I don't know, you know, if you had the right intentions, no matter what you had to do, probably you'll make the level you want.

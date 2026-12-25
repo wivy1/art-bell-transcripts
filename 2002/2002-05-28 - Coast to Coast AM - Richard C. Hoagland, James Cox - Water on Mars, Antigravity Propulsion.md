@@ -26,19 +26,19 @@ Got it.
 The deep blue areas in the polar regions are believed to contain up to 50% water ice in the upper one meter, three feet of soil.
 
 [00:00:57] Art Bell:  
-Three feet of soil
+3 feet of soil
 
 [00:00:58] Richard C. Hoagland:  
-In the upper three feet of soil.
+In the upper 3 feet of soil.
 
 [00:01:00] Art Bell:  
 I was the measurement. The measurements of that satellite look down only
 
 [00:01:06] Richard C. Hoagland:  
-About three feet.
+About 3 feet.
 
 [00:01:06] Art Bell:  
-Only about three feet.
+Only about 3 feet.
 
 [00:01:07] Richard C. Hoagland:  
 Because the neutrons and the gamma rays are only coming out from the surface, so there could be a huge amount of ice below that that they're not seeing.
@@ -968,7 +968,7 @@ Yes.
 Wow. Can you tell me a little bit about what you think at 3,000 RPM? The rough effects would be. I mean, would you go straight up? Would you begin floating? In what way would you? I understand that you could come off the ground. How fast would you go up? Extremely high, if you wanted to. Would it make any difference? Could you move forward? How could you navigate? How do you imagine you might navigate?
 
 [00:47:47] James Cox:  
-Basically, in a practical application, the thing is pulsating in force. The thrust is not continuous. The thrust actually only lasts for about sixty degrees of rotation. Okay, and actually I have two rotors that are opposed to one another. Each one produces sixty degrees, so the combined duration of thrust is one hundred and twenty degrees, or about one third of a cycle.
+Basically, in a practical application, the thing is pulsating in force. The thrust is not continuous. The thrust actually only lasts for about 60 degrees of rotation. Okay, and actually I have two rotors that are opposed to one another. Each one produces 60 degrees, so the combined duration of thrust is one hundred and twenty degrees, or about one third of a cycle.
 
 [00:48:15] Art Bell:  
 That's
@@ -980,7 +980,7 @@ Still being three hundred and sixty degrees.
 That's still pretty good.
 
 [00:48:18] James Cox:  
-Okay, it's a pulsating force, but it's the magnitude of the force is about four hundred pounds.
+Okay, it's a pulsating force, but it's the magnitude of the force is about 400 pounds.
 
 [00:48:24] Art Bell:  
 All right, again, translate it to me in a way that you think it could have a practical application. Would you slowly rise from the ground? Would you jump up and then just sort of keep on going? Would you go up like a rocket ship? What?
@@ -1073,7 +1073,7 @@ All right. Try to keep a low profile. James, hold on. Good morning, everybody. J
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:53:47] Art Bell:  
-You know James is just the kind of guy who actually might come up with what he says he's got. In this world, you just never know. God knows he's got a hell of a background. Now, I'm telling you to go to my website, `artbell.com`. All right. When you get to my website, go to let me see. Program tonight's guest info, and you'll see the name James Cox under Richard C. Hoagland. There are two things that you've got to see. Actually, several. Number one, he's got a diagram of his device up there. So, a complete diagram of exactly how this thing looks and works, the internals of it, and then he's got another picture of the backpack itself. This is really incredible. I mean, I guess I can understand James' neighbors feeling perhaps the way they do. Some older folks there going, well, this James over here is going to kill us all. Or maybe he'll fly. I don't know, but he's really serious, and this is my dream. I have always, in all my life, I don't know about the rest of you, but I've always dreamed of flying like a bird, and this is exactly what it really offers. I mean, you really could fly like a bird. One can imagine as unsafe as some people worry the skies are right now, with everybody zipping around at sixty miles an hour or so, and you know they're going to go faster than that. What kind of world it would be like out there? The human collisions occurring at say ten thousand feet-that'd be about right. You don't need oxygen there. Ten thousand feet, going about sixty miles an hour. Anyway, we'll get back to James in a moment. Crazy or a genius, or both? I-I don't know. You've got to get the picture of this backpack on your screen. This backpack is incredible. I'm looking at the picture of the backpack right now, James. By the way, what do you think? Do you think your neighbors think you're crazy or a genius or probably both?
+You know James is just the kind of guy who actually might come up with what he says he's got. In this world, you just never know. God knows he's got a hell of a background. Now, I'm telling you to go to my website, `artbell.com`. All right. When you get to my website, go to let me see. Program tonight's guest info, and you'll see the name James Cox under Richard C. Hoagland. There are two things that you've got to see. Actually, several. Number one, he's got a diagram of his device up there. So, a complete diagram of exactly how this thing looks and works, the internals of it, and then he's got another picture of the backpack itself. This is really incredible. I mean, I guess I can understand James' neighbors feeling perhaps the way they do. Some older folks there going, well, this James over here is going to kill us all. Or maybe he'll fly. I don't know, but he's really serious, and this is my dream. I have always, in all my life, I don't know about the rest of you, but I've always dreamed of flying like a bird, and this is exactly what it really offers. I mean, you really could fly like a bird. One can imagine as unsafe as some people worry the skies are right now, with everybody zipping around at 60 miles an hour or so, and you know they're going to go faster than that. What kind of world it would be like out there? The human collisions occurring at say 10,000 feet-that'd be about right. You don't need oxygen there. 10,000 feet, going about 60 miles an hour. Anyway, we'll get back to James in a moment. Crazy or a genius, or both? I-I don't know. You've got to get the picture of this backpack on your screen. This backpack is incredible. I'm looking at the picture of the backpack right now, James. By the way, what do you think? Do you think your neighbors think you're crazy or a genius or probably both?
 
 [00:56:14] James Cox:  
 Well, probably crazy.
@@ -1244,7 +1244,7 @@ Right. If you run into something, or you lose total power, and you start falling
 Like you could run into a building, even
 
 [01:03:16] James Cox:  
-Right. This would you could have it manually triggered yourself, or you could have some kind of sensor that would explode this toroid bag. It would be a donut-shaped bag that would go around your waist, maybe four feet in diameter.
+Right. This would you could have it manually triggered yourself, or you could have some kind of sensor that would explode this toroid bag. It would be a donut-shaped bag that would go around your waist, maybe 4 feet in diameter.
 
 [01:03:32] Art Bell:  
 Uh-huh.
@@ -1832,7 +1832,7 @@ Issues here.
 My question still stands: Is there any area of danger, or anything you've, you know, as you've thought about it over all these years, been concerned about?
 
 [01:38:13] James Cox:  
-I've never had a rotor blown off, and incidentally, I have built fifty, sixty oscillators, right, and two dozen, almost twenty-four thrust models over the last thirty years of active investigation. And you've never, never, never once have has a rotor been thrown off the axle.
+I've never had a rotor blown off, and incidentally, I have built fifty, sixty oscillators, right, and two dozen, almost twenty-four thrust models over the last 30 years of active investigation. And you've never, never, never once have has a rotor been thrown off the axle.
 
 [01:38:36] Art Bell:  
 That's a pretty good record.
@@ -2633,7 +2633,7 @@ It was almost 50%. It weighed one hundred fifty pounds, so it was about 70 pound
 Okay,
 
 [02:10:30] Caller 3:  
-Okay, okay, seventy pounds. Now, once you reduce the weight by 100%, wouldn't it just take a matter of, say, a sneeze to move it in any direction you wanted?
+Okay, okay, 70 pounds. Now, once you reduce the weight by 100%, wouldn't it just take a matter of, say, a sneeze to move it in any direction you wanted?
 
 [02:10:45] James Cox:  
 Absolutely, you're absolutely correct. In fact, I built a two-unit system that did go to zero, and the thing was sliding off the bath scale. I mean, the scale was zero, and I couldn't keep it on the bath scale; kept sliding off. It was just floating on that scale, and it was so close.
@@ -2687,7 +2687,7 @@ You know, I'm thinking if you go back a hundred years ago at the turn of the las
 And they all came.
 
 [02:12:36] James Cox:  
-Now, all these technologies, after one hundred years, have been perfected and are part of our infrastructure.
+Now, all these technologies, after 100 years, have been perfected and are part of our infrastructure.
 
 [02:12:44] Art Bell:  
 And they all came from just a dream.
@@ -3017,7 +3017,7 @@ Turning radius.
 Oh, the turning radius on the device. That's good.
 
 [02:26:27] James Cox:  
-The rotor itself is the is three inches. What I found out is that smaller radius is the way to go. It takes it's more efficient design.
+The rotor itself is the is 3 inches. What I found out is that smaller radius is the way to go. It takes it's more efficient design.
 
 [02:26:37] Art Bell:  
 Why?
@@ -3110,7 +3110,7 @@ If somebody hasn't won it already.
 No, I believe it's still available.
 
 [02:32:09] James Cox:  
-Yeah, and so I think I have a good shot at getting $10 million at the same time going into space, and I wouldn't have any problem meeting their requirements. What they're saying is, you have to do is you have to come back, and then two weeks within two weeks take three men back up to a hundred kilometers or sixty-two miles. That's the requirement. I don't think I'd have any problem.
+Yeah, and so I think I have a good shot at getting $10 million at the same time going into space, and I wouldn't have any problem meeting their requirements. What they're saying is, you have to do is you have to come back, and then two weeks within two weeks take three men back up to a hundred kilometers or 62 miles. That's the requirement. I don't think I'd have any problem.
 
 [02:32:30] Art Bell:  
 I don't think you would either. I mean, how long would it take you to reach that kind of altitude?

@@ -650,7 +650,7 @@ And and it had cleared up, and but to my amazement, these three of these small U
 Yes, yes. Well, I'd want my glasses first too, provided I wasn't here in Manila. Now I suppose on an island off Cebu, you can do that, but but it wouldn't be advised here in Manila.
 
 [01:23:28] Caller 8 (Joseph):  
-Right. So we got to watch them for about twenty minutes. The big orange one, though, once we were standing there watching them for about five minutes, the big orange one moved down and kind of hid itself through the trees, hid behind the trees.
+Right. So we got to watch them for about 20 minutes. The big orange one, though, once we were standing there watching them for about five minutes, the big orange one moved down and kind of hid itself through the trees, hid behind the trees.
 
 [01:23:46] Art Bell:  
 Oh, so it actually virtually landed almost.

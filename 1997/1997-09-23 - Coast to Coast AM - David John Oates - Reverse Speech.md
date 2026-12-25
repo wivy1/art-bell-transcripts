@@ -1955,7 +1955,7 @@ And that's basically it. All right. The clear reversals I found on the Area 51 r
 All right. Why don't we run the test? Do you have time?
 
 [01:57:50] David John Oates:  
-Yeah, we've got ten minutes. I don't know whether we'll get it in ten minutes.
+Yeah, we've got 10 minutes. I don't know whether we'll get it in 10 minutes.
 
 [01:57:54] Art Bell:  
 Oh no, no, no! It's going to take ten minutes.

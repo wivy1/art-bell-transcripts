@@ -1226,7 +1226,7 @@ Sasquatches.
 Sasquatches, right? And they had been killed for their fur, and then they were trapped in this lake, and I was just appalled. And these poor little Sasquatch spirits had to have somebody help them cross, and I had to go find out where their home was.
 
 [01:48:23] Art Bell:  
-Well, in life, if you'll excuse me, in life, Sasquatches are about eight feet tall, generally described as.
+Well, in life, if you'll excuse me, in life, Sasquatches are about 8 feet tall, generally described as.
 
 [01:48:29] Laura Lee Mistycah:  
 Mhm.

@@ -2561,7 +2561,7 @@ I did this twice. I enjoyed it.
 I guess so.
 
 [03:02:27] Caller 25:  
-And when you when you get to the top and you start back down, it lifts you up out of your seat about three or four inches for about three seconds, and that simulates anti gravity. And it's really a it's really a thrill.
+And when you when you get to the top and you start back down, it lifts you up out of your seat about 3 or 4 inches for about three seconds, and that simulates anti gravity. And it's really a it's really a thrill.
 
 [03:02:42] Art Bell:  
 Well, in Las Vegas, they have some similar rides.
@@ -2615,7 +2615,7 @@ Yeah, I heard that. That was beautiful.
 Yeah.
 
 [03:04:03] Caller 26 (Scott):  
-I've been having a recurring dream. I was trying to find somebody to give me the answer to. I was hoping to try to get on with Major Dames tomorrow, but here's what happens. It's been happening for about ten years now. Ten
+I've been having a recurring dream. I was trying to find somebody to give me the answer to. I was hoping to try to get on with Major Dames tomorrow, but here's what happens. It's been happening for about 10 years now. Ten
 
 [03:04:17] Art Bell:  
 Years.

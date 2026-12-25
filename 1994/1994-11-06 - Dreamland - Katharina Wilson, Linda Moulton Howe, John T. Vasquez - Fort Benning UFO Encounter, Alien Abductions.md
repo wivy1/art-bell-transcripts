@@ -440,7 +440,7 @@ Right.
 You know, I said, "Well, hospitals are always losing people's babies." Where, where did I get that idea? You know.
 
 [00:40:05] Katharina Wilson:  
-And so I went to another room and there was a a woman, a human woman, lying in a bed. And there was another glass box, you know, two to three feet square. And she had a child in in her box, and and I picked him up. He had blonde, white hair, and I picked him up and he opened his eyes and they were gold, golden eyes.
+And so I went to another room and there was a a woman, a human woman, lying in a bed. And there was another glass box, you know, 2 to 3 feet square. And she had a child in in her box, and and I picked him up. He had blonde, white hair, and I picked him up and he opened his eyes and they were gold, golden eyes.
 
 [00:40:26] Art Bell:  
 Wow.

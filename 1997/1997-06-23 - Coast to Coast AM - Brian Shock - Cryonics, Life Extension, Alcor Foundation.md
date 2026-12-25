@@ -1338,7 +1338,7 @@ This is. You were mentioning earlier about the human head having awareness after
 Yes.
 
 [02:03:10] Caller 9 (Greg):  
-Well, this is information I've kept in my brain, useless knowledge for thirty years, just to answer your question. But and it just be hearsay because I don't even remember where I read the article. It was the Scientific American, I believe. But a French doctor who had the same capacity as I suppose an American doctor with the stethoscopic, after electrocution, was following the people that are executed by the guillotine.
+Well, this is information I've kept in my brain, useless knowledge for 30 years, just to answer your question. But and it just be hearsay because I don't even remember where I read the article. It was the Scientific American, I believe. But a French doctor who had the same capacity as I suppose an American doctor with the stethoscopic, after electrocution, was following the people that are executed by the guillotine.
 
 [02:03:36] Art Bell:  
 Yes.

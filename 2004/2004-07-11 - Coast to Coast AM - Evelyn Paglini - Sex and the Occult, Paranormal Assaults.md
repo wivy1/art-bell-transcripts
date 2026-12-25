@@ -1023,7 +1023,7 @@ Yes, yes, I hear it all the time, Art.
 Oh.
 
 [01:18:29] Evelyn Paglini:  
-And I have for the last forty-five years.
+And I have for the last 45 years.
 
 [01:18:33] Art Bell:  
 Well, of course, you've been dead center in the middle of it, but the average citizen doesn't, for the most part, hear a word about this. I mean, unless they're hearing this program tonight, Evelyn, I can guarantee that last little ritual you took us through. Most people haven't heard about it. I guarantee, or at least I.

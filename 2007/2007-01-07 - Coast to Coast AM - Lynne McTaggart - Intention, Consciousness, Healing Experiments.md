@@ -595,7 +595,7 @@ Most everybody can do it, but there are times, there are places. I mean, this is
 Right,
 
 [01:02:58] Lynne McTaggart:  
-And that was not what I found. When one of the things I wanted to look at was what happens with people like monks. You know, Buddhist monks are the biggest intent. You know, they're master intender intenders. They're able to take their minds and bring their metabolism down by up to about 60%. I mean, that should be impossible. Or there, you know, they have been known to bring their temperature up by about twenty degrees.
+And that was not what I found. When one of the things I wanted to look at was what happens with people like monks. You know, Buddhist monks are the biggest intent. You know, they're master intender intenders. They're able to take their minds and bring their metabolism down by up to about 60%. I mean, that should be impossible. Or there, you know, they have been known to bring their temperature up by about 20 degrees.
 
 [01:03:29] Art Bell:  
 My God!
@@ -876,7 +876,7 @@ With the control, will be somewhere hidden away where people won't be able to se
 Oh, so they'll actually, it'll be video, and they can go to the website.
 
 [01:49:30] Lynne McTaggart:  
-It'll be on a webcam. Yeah, you'll be able to see it, and we'll do that all the time. I mean, if we have a child, we're going to send an intention to. You'll see the picture of that child on it. We'll send. We'll put it on real time on the webcam, so we'll actually see it. And there was one study I wanted to try to do that was really interesting that got carried out in Gary Schwartz's lab at University of Arizona. They had some healers. They took two leaves off the same plant and they measured them so that they were identical in every way, even their biophoton emissions. And they then measured. They then clipped the leaves. They stuck them in two pots of plant. You know, pots of dirt, and of course this is a cut leaf, so it's going to die soon. and they found that the leaf they had the control leaf was died in about two days. Then they had healers send an healing intention to the other leaf, and the other leaf lived for ten days.
+It'll be on a webcam. Yeah, you'll be able to see it, and we'll do that all the time. I mean, if we have a child, we're going to send an intention to. You'll see the picture of that child on it. We'll send. We'll put it on real time on the webcam, so we'll actually see it. And there was one study I wanted to try to do that was really interesting that got carried out in Gary Schwartz's lab at University of Arizona. They had some healers. They took two leaves off the same plant and they measured them so that they were identical in every way, even their biophoton emissions. And they then measured. They then clipped the leaves. They stuck them in two pots of plant. You know, pots of dirt, and of course this is a cut leaf, so it's going to die soon. and they found that the leaf they had the control leaf was died in about two days. Then they had healers send an healing intention to the other leaf, and the other leaf lived for 10 days.
 
 [01:50:31] Art Bell:  
 Wow!
@@ -915,7 +915,7 @@ And of course, nine eleven.
 Nine eleven, the biggest shift of all. So these are, but these are again, are lots of people thinking the same thought, but not making an intention to change. And so my intention experiment is really to start looking at you know intention to change and what we you know what we can do with it.
 
 [01:56:36] Art Bell:  
-All right. Well, what what blew me away about the nine eleven measurements at Princeton were that it occurred about thirty minutes before the actual event. And I've been running that through my head and running that through my head. I guess we all know the quantum world defies time as we understand it. How does that settle out with you? The fact that this great spike occurred just before, time-wise, thirty minutes before the actual event.
+All right. Well, what what blew me away about the nine eleven measurements at Princeton were that it occurred about 30 minutes before the actual event. And I've been running that through my head and running that through my head. I guess we all know the quantum world defies time as we understand it. How does that settle out with you? The fact that this great spike occurred just before, time-wise, thirty minutes before the actual event.
 
 [01:57:07] Lynne McTaggart:  
 There's a lot of evidence, Art, that we have an anticipatory effect here. When we're picking up news and bad news, we pick it up early, and they found that with a lot of studies, it's like you hear this signal early. There's no, there's no question that there's good evidence for precognition, is what they call it.

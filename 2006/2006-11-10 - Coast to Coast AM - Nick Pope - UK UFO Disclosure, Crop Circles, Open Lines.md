@@ -1392,7 +1392,7 @@ Yeah.
 The American people are voicing their apparent disapproval of it with the election we just went through. So what now?
 
 [02:33:47] Caller 15 (Kevin):  
-If we pull out now, it's going to be worse than what Afghanistan was when the Soviets pulled out. And you've got to look at history. You've got to look at geographical thinking of people. You being in the military and you being in the overseas in Asia a lot, I think you kind of understand that. I spent ten years in the Orient myself. If we pull out, it's going to be worse than Afghanistan was when Soviets pulled out. You're going to have a caliphate started by the Sunnis, and they're going to end up fighting the Shiites. And the Persians next door are going to get into it with the Arab Shiites. It's going to be a total mess.
+If we pull out now, it's going to be worse than what Afghanistan was when the Soviets pulled out. And you've got to look at history. You've got to look at geographical thinking of people. You being in the military and you being in the overseas in Asia a lot, I think you kind of understand that. I spent 10 years in the Orient myself. If we pull out, it's going to be worse than Afghanistan was when Soviets pulled out. You're going to have a caliphate started by the Sunnis, and they're going to end up fighting the Shiites. And the Persians next door are going to get into it with the Arab Shiites. It's going to be a total mess.
 
 [02:34:23] Art Bell:  
 And I think that's all correct.

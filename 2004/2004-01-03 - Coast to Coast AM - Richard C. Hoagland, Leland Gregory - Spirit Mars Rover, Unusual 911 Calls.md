@@ -914,7 +914,7 @@ So we wrote it, and he published it. Before it hit the stands, I moved to Chicag
 Yeah,
 
 [00:46:32] Leland Gregory:  
-You know, not knowing what that meant. And he wrote the story, and three weeks later, the book was on the New York Times bestseller list and stayed there for seventeen weeks. And I thought, hey, I think I found a new job.
+You know, not knowing what that meant. And he wrote the story, and three weeks later, the book was on the New York Times bestseller list and stayed there for 17 weeks. And I thought, hey, I think I found a new job.
 
 [00:46:44] Art Bell:  
 There is gold in stupidity.
@@ -2585,7 +2585,7 @@ Big strong. I can't get her to release her hold.
 Okay, okay, hang on just a minute. Okay. How how big is the snake?
 
 [01:48:05] Caller 14 (recording):  
-She's about five feet long.
+She's about 5 feet long.
 
 [01:48:07] Unknown Speaker 19 (recording):  
 Okay.
@@ -2732,7 +2732,7 @@ I can't get her to release her hold.
 Okay, okay, hang on just a minute. Okay. How big is the snake?
 
 [01:50:30] Caller 14 (recording):  
-She's about five feet long.
+She's about 5 feet long.
 
 [01:50:31] Unknown Speaker 19 (recording):  
 Okay.

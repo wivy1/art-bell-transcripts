@@ -331,7 +331,7 @@ Yeah, we're pretty far away in terms of raw processing. The brain has about one 
 Yeah, Moore's law. Now, sure, if Moore's law remains in effect, in other words, if Moore, I think Moore himself fairly recently suggested that his own law may break down and may break down pretty soon. What do you know about that?
 
 [00:48:50] Bart Kosko:  
-I think he has quite rightly and cautiously said that, as they say, every ten years, people say that. I have a bet with a colleague that it will go on at least ten more years. And for the last thirty years, I recall people saying it won't last thirty years. But I think you could say it won't last with respect to today's technology. But when you look at the alternatives coming down the pipeline, different kinds of molecular engineering, nano engineering, and even a little farther out, quantum computing. There's lots of alternatives. There's a massive, there's a large, passive patent race, for example, to try to capture that in advance as best they can with modern patent law. So I think that there's a lot of reasons to believe that that will continue at least ten years. I would think twenty or thirty. Some people argue much further than that.
+I think he has quite rightly and cautiously said that, as they say, every ten years, people say that. I have a bet with a colleague that it will go on at least ten more years. And for the last 30 years, I recall people saying it won't last thirty years. But I think you could say it won't last with respect to today's technology. But when you look at the alternatives coming down the pipeline, different kinds of molecular engineering, nano engineering, and even a little farther out, quantum computing. There's lots of alternatives. There's a massive, there's a large, passive patent race, for example, to try to capture that in advance as best they can with modern patent law. So I think that there's a lot of reasons to believe that that will continue at least ten years. I would think twenty or thirty. Some people argue much further than that.
 
 [00:49:31] Art Bell:  
 For those who don't know what Moore's Law is, explain it.
@@ -1072,7 +1072,7 @@ There were some interesting experiments that were done, and they did measure. I 
 Something like that. Yeah.
 
 [02:32:59] Art Bell:  
-Something like three ounces. All right, Dennis in Meridian, Mississippi. Your turn.
+Something like 3 ounces. All right, Dennis in Meridian, Mississippi. Your turn.
 
 [02:33:04] Caller 16 (Dennis):  
 It's a pleasure to talk to you, Art and Mister Kosko.

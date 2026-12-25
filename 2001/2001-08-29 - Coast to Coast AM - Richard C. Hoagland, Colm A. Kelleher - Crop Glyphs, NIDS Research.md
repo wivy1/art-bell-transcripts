@@ -655,7 +655,7 @@ That's right. And the smallest was less than a foot in diameter, and we think it
 Dark.
 
 [01:09:08] Colm Kelleher:  
-In the dark. So every 48 seconds a circle, whether it's 70 feet in diameter or six inches, but it would have needed to be done without mistakes.
+In the dark. So every 48 seconds a circle, whether it's 70 feet in diameter or 6 inches, but it would have needed to be done without mistakes.
 
 [01:09:19] Art Bell:  
 All right, caller. Anything else?

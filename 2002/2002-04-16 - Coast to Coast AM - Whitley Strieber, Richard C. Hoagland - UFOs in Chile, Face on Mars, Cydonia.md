@@ -1595,13 +1595,13 @@ And then you're braking.
 And then you turn around halfway and you brake into orbit when you get where you want to go.
 
 [01:47:56] Art Bell:  
-So now I see an application here, Richard, for very space travel, obviously you could get up near the speed of light, but in a trip to Mars, just as an example, what is it normally? Eighteen months?
+So now I see an application here, Richard, for very space travel, obviously you could get up near the speed of light, but in a trip to Mars, just as an example, what is it normally? 18 months?
 
 [01:48:11] Richard C. Hoagland:  
 No, it's about eight or nine months.
 
 [01:48:13] Art Bell:  
-Eight or nine months. Okay, round trip, eighteen months. All right, that's right. So, how much faster with this kind of engine?
+Eight or nine months. Okay, round trip, 18 months. All right, that's right. So, how much faster with this kind of engine?
 
 [01:48:20] Richard C. Hoagland:  
 Depending, well, you'd have to look at all the numbers and you know the various sizings and all that, but I would say ballpark, you could probably cut it by a third.

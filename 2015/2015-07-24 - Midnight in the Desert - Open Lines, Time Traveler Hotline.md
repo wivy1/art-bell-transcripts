@@ -1428,7 +1428,7 @@ Long time no talk to you.
 I'm very glad you called. Where are you?
 
 [01:28:20] Caller 14 (Donna):  
-I'm in Arizona, about two miles north of the Mexican border.
+I'm in Arizona, about 2 miles north of the Mexican border.
 
 [01:28:24] Art Bell:  
 Oh, okay. You could have almost used my international. Anyway.

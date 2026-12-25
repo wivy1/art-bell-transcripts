@@ -32,7 +32,7 @@ At area code 21-491-9842. That's 215-491-9842 to fax me. And for those of you wh
 Oh, you bet. Thank you, Linda. You know how I work; it's all on the fly. Tonight is a very good example.
 
 [00:05:21] Linda Moulton Howe:  
-Yes, and what listeners will find surprising is that I'm now going to do a report about Mars, and that what will follow will be extremely relevant. And all of this has happened just this evening. Now, geologist Michael Malin told me in February he would try to photograph the Cydonia face after aerobraking of NASA's Mars Global Surveyor stopped in April, and he got one. But when it was released, April 5th, the face looked so erased that the mainstream media announced the controversy about artificial structures on Mars was over, but the case is not closed for Dr. Mark Carlotto, a computer image processing expert who does contract work for DARPA, the Defense Advanced Research Projects Agency in Washington D.C. Dr. Carlotto is also author of a book entitled The Martian Enigmas, which clearly details his processing techniques that he's been doing for the ten years since I first met him in 1988, and explains why he has hypothesized that the unusual features in Cydonia have a high probability of not being natural. The past two weeks, Mark Carlotto has been trying to make sense of this new face photograph. First, I ask him questions that you have asked Art about why this new picture resolution was only 1,024 pixels per line instead of 2,048 used in earlier Mars images. Yes. Now, Doctor Carlotto.
+Yes, and what listeners will find surprising is that I'm now going to do a report about Mars, and that what will follow will be extremely relevant. And all of this has happened just this evening. Now, geologist Michael Malin told me in February he would try to photograph the Cydonia face after aerobraking of NASA's Mars Global Surveyor stopped in April, and he got one. But when it was released, April 5th, the face looked so erased that the mainstream media announced the controversy about artificial structures on Mars was over, but the case is not closed for Dr. Mark Carlotto, a computer image processing expert who does contract work for DARPA, the Defense Advanced Research Projects Agency in Washington D.C. Dr. Carlotto is also author of a book entitled The Martian Enigmas, which clearly details his processing techniques that he's been doing for the 10 years since I first met him in 1988, and explains why he has hypothesized that the unusual features in Cydonia have a high probability of not being natural. The past two weeks, Mark Carlotto has been trying to make sense of this new face photograph. First, I ask him questions that you have asked Art about why this new picture resolution was only 1,024 pixels per line instead of 2,048 used in earlier Mars images. Yes. Now, Doctor Carlotto.
 
 [00:07:05] Art Bell:  
 All right, here it comes.
@@ -940,7 +940,7 @@ Yeah, I think I'm all those, but I'm not dumb, but I'm not tenured.
 No,
 
 [01:36:57] Fred Alan Wolf:  
-I mean I'm in pretty good shape. I run three miles every day. I really take care of my health. I'm pretty much a vegetarian. I'm happily married. I really believe in taking care of this body and taking care of my body, people I come in contact with. I believe it's important to be positive, to be uplifting, to encourage kids to think, etc. I'm generally a happy person.
+I mean I'm in pretty good shape. I run 3 miles every day. I really take care of my health. I'm pretty much a vegetarian. I'm happily married. I really believe in taking care of this body and taking care of my body, people I come in contact with. I believe it's important to be positive, to be uplifting, to encourage kids to think, etc. I'm generally a happy person.
 
 [01:37:23] Art Bell:  
 Of these things that we talked about this evening, what do you suppose we will see in our lifetimes? We're here for such a short time.
@@ -1126,10 +1126,10 @@ How long was I employed there?
 Yes, sir.
 
 [01:44:34] Kent:  
-I was employed there for approximately ten months.
+I was employed there for approximately 10 months.
 
 [01:44:37] Art Bell:  
-Ten months. All right. Something obviously got in the way of continued employment at JPL. So, I guess it's time for you to tell that story. You were given something for Federal Express. Is is that right?
+10 months. All right. Something obviously got in the way of continued employment at JPL. So, I guess it's time for you to tell that story. You were given something for Federal Express. Is is that right?
 
 [01:44:58] Kent:  
 Yes. One of my duties was to Federal Express out photographs, and the day in question, I had I was given a. When they give us photographs, they're in between two thin sheets of cardboard.
@@ -1705,10 +1705,10 @@ How long was I employed there?
 Yes, sir.
 
 [02:19:59] Kent (recording):  
-I was employed there for approximately ten months.
+I was employed there for approximately 10 months.
 
 [02:20:03] Art Bell (recording):  
-Ten months. All right. Something obviously got in the way of continued employment at JPL. So, I guess it's time for you to tell that story. You were given something for Federal Express. Is is that right?
+10 months. All right. Something obviously got in the way of continued employment at JPL. So, I guess it's time for you to tell that story. You were given something for Federal Express. Is is that right?
 
 [02:20:24] Kent (recording):  
 Yes. One of my duties was to Federal Express out photographs. And the day in question, I had I was given a when they give us photographs, they're in between two thin sheets of cardboard.

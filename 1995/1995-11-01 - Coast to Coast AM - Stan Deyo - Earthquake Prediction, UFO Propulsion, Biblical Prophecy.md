@@ -2124,7 +2124,7 @@ I hope so. I hope so. Well, listen. Thank you for the call. And
 the best of success. I hope you have a great career.
 
 [01:54:23] Art Bell:  
-Thank you very much. Take care. Actually, though we're new there in Rochester, I've been doing this particular show for about eleven years. So I'm sort of an old timer. New to a lot of you, but kind of an old timer in the radio biz. That's the way you do it. That's the way I did it anyway, and I'm sure you can still do it that way. Hang around a radio station, bug the hell out of them until one day somebody will get sick and they'll say, " Hey, kid, you know, come here. Want to try this?" And of course, you will say, " Nah." East of the Rockies, you're on the air. Hello.
+Thank you very much. Take care. Actually, though we're new there in Rochester, I've been doing this particular show for about 11 years. So I'm sort of an old timer. New to a lot of you, but kind of an old timer in the radio biz. That's the way you do it. That's the way I did it anyway, and I'm sure you can still do it that way. Hang around a radio station, bug the hell out of them until one day somebody will get sick and they'll say, " Hey, kid, you know, come here. Want to try this?" And of course, you will say, " Nah." East of the Rockies, you're on the air. Hello.
 
 [01:55:04] Caller 25:  
 Yes, Art.

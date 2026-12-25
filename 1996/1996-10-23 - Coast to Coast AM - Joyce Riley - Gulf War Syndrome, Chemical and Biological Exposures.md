@@ -1400,7 +1400,7 @@ Already five hundred and fifty thousand of them have been separated from the mil
 And they're geographically spread out everywhere.
 
 [01:56:14] Joyce Riley:  
-That's correct. But I would submit to you they are being medically separated because I am receiving phone calls from E fours all the way up to lieutenant colonels that are being separated after eighteen years of military service with no retirement, no compensation.
+That's correct. But I would submit to you they are being medically separated because I am receiving phone calls from E fours all the way up to lieutenant colonels that are being separated after 18 years of military service with no retirement, no compensation.
 
 [01:56:29] Art Bell:  
 Brother.

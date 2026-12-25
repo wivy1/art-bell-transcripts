@@ -633,7 +633,7 @@ Thank you. Bye bye.
 Bye bye. That's Graham Hancock. I'm Art Bell. This is Coast to Coast AM.
 
 [01:22:00] Caller 6:  
-I'm not a geologist, and maybe it would be to your advantage to maybe contact, you know, talk to listeners and see if any geologists are out there. But in my opinion, if you drilled nine miles-
+I'm not a geologist, and maybe it would be to your advantage to maybe contact, you know, talk to listeners and see if any geologists are out there. But in my opinion, if you drilled 9 miles-
 
 [01:22:14] Art Bell:  
 Mm-hmm.

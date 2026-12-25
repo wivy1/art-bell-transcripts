@@ -1217,7 +1217,7 @@ And a door.
 And how was this creature described by the girls?
 
 [01:39:30] Roger Leir:  
-The creature was described as being less than about five feet tall, with a large head, no hair, big red eyes that were upturned, a very brown and oily skin, and a set of what they considered external blood vessels, almost like varicose veins, which coursed the shoulders and up into the neck.
+The creature was described as being less than about 5 feet tall, with a large head, no hair, big red eyes that were upturned, a very brown and oily skin, and a set of what they considered external blood vessels, almost like varicose veins, which coursed the shoulders and up into the neck.
 
 [01:39:58] Art Bell:  
 Well, what a nice picture!
@@ -1508,7 +1508,7 @@ Yeah, he was not told what this was. It was some emergency. There was military i
 Not a human.
 
 [02:01:07] Roger Leir:  
-And he described it very similar as to what the girls described: a creature that was about almost five feet in length, with a large head, a thin neck, brown, oily-colored skin, no body hair, no facial hair, no mustache, a tiny little nose.
+And he described it very similar as to what the girls described: a creature that was about almost 5 feet in length, with a large head, a thin neck, brown, oily-colored skin, no body hair, no facial hair, no mustache, a tiny little nose.
 
 [02:01:26] Art Bell:  
 And he gave it to you in that detail?

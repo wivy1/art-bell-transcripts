@@ -763,7 +763,7 @@ Okay. Do you remember the town years ago, about 1985, when those killers were th
 No.
 
 [00:52:52] Caller 15 (Dorothy):  
-You don't remember that? Well, your radio show was just about starting then, probably three years into it. And these killers had up the road about three miles. They had a concrete bunker and had all these people killed, murdered, and they buried them up. And the police caught them one day them one day driving away, and arrested one. But one took a cyanide pill, which was Leonard Lake, and he died a horrible death in the hospital.
+You don't remember that? Well, your radio show was just about starting then, probably three years into it. And these killers had up the road about 3 miles. They had a concrete bunker and had all these people killed, murdered, and they buried them up. And the police caught them one day them one day driving away, and arrested one. But one took a cyanide pill, which was Leonard Lake, and he died a horrible death in the hospital.
 
 [00:53:24] Art Bell:  
 Okay, what what is your point here?
@@ -2791,7 +2791,7 @@ They're having some small some problems. Basically, the handover went very very 
 I'm surprised you went over to just look to observe the handover, and you've ended up in the other special economic zone, going to work to teach English. How did you come to make that decision?
 
 [02:53:26] Caller 36 (Betty Story):  
-Art, I'm a travel agent, and I've been coming to Hong Kong with groups three, four times a year for about the last ten years. I'm from Sacramento. If I might put a plug in for my town.
+Art, I'm a travel agent, and I've been coming to Hong Kong with groups three, four times a year for about the last 10 years. I'm from Sacramento. If I might put a plug in for my town.
 
 [02:53:38] Art Bell:  
 Yes, you may.
@@ -2980,7 +2980,7 @@ Oh okay. That's right. You know, had a comment about that and also a question fo
 Uh huh.
 
 [03:05:07] Caller 38 (Deborah):  
-The problem is they consider that an experimental procedure, although it's been around for over ten years, and they won't pay for it.
+The problem is they consider that an experimental procedure, although it's been around for over 10 years, and they won't pay for it.
 
 [03:05:14] Art Bell:  
 So no insurance, huh?

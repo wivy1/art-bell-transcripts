@@ -974,7 +974,7 @@ And didn't see any activity of of military. There are women and some younger fol
 Well, that's been a point of dispute, and I said I'd heard reports there were women there and children, and there may in fact be. I don't know.
 
 [01:18:26] Caller 14 (Steve):  
-Well, I can guarantee that there are. I was just there on Sunday, Saturday, and Sunday. Yes. They give a school a class usually once a week. That they usually have twenty five people or so that come out to the class, and and teach from their point of view what's going on. Another point that might be interesting for you is that they're not writing bad checks. What they have done is perfected a number of Uniform Commercial Code type liens against many different kind of people that they feel have trumped on their constitutional rights. These liens have been perfected and upheld in various courts, and then based on those liens, they're reassigning some of that lien credit to various people, and then they run back run it back through the system. So it's not a check on any bank account per se, and they're not writing bad checks claiming they have money in a bank. In fact, they actually have a special collection account for the liens with the United States Treasury.
+Well, I can guarantee that there are. I was just there on Sunday, Saturday, and Sunday. Yes. They give a school a class usually once a week. That they usually have 25 people or so that come out to the class, and and teach from their point of view what's going on. Another point that might be interesting for you is that they're not writing bad checks. What they have done is perfected a number of Uniform Commercial Code type liens against many different kind of people that they feel have trumped on their constitutional rights. These liens have been perfected and upheld in various courts, and then based on those liens, they're reassigning some of that lien credit to various people, and then they run back run it back through the system. So it's not a check on any bank account per se, and they're not writing bad checks claiming they have money in a bank. In fact, they actually have a special collection account for the liens with the United States Treasury.
 
 [01:19:28] Art Bell:  
 Well, if they're writing checks on accounts that have money in them, then there's not a problem. But apparently, these checks cannot be redeemed for cash, so that's a bad check.
@@ -2124,7 +2124,7 @@ Let me, Bob. Let me say this to you.
 Sure.
 
 [02:17:38] Caller 25 (Jim):  
-I've been an accountant for quite a while. I've watched this country. I've been going through hell for ten years. I've been watching every section of this country hit by recession, depression. Out here in L.A., we got hit by everything.
+I've been an accountant for quite a while. I've watched this country. I've been going through hell for 10 years. I've been watching every section of this country hit by recession, depression. Out here in L.A., we got hit by everything.
 
 [02:17:51] Caller 24 (Bob):  
 In the world,

@@ -960,7 +960,7 @@ Okay, and another just a telephone number is 407-799-2583.
 583\. Now, are these twenty four hour numbers?
 
 [01:55:13] Doug Ruby:  
-No, they're there during the day. If you want to fax it in, it's 799-1942. Fax is on twenty four hours.
+No, they're there during the day. If you want to fax it in, it's 799-1942. Fax is on 24 hours.
 
 [01:55:23] Art Bell:  
 Wait a minute. Give me the fax number again. 799.
@@ -1962,7 +1962,7 @@ hold the weights in place.
 Okay.
 
 [03:00:12] Art Bell:  
-And you put a piece of plastic, which comes with it, over the square, and just like you would spin a top when you're a kid, you spin the top on the plastic. Then you slowly lift the plastic up, and when you get about an inch or so, maybe two inches above the base magnet, this little spinning top suddenly just lifts into the air, and you can remove the plastic, and that damn thing will sit there, levitating in midair.
+And you put a piece of plastic, which comes with it, over the square, and just like you would spin a top when you're a kid, you spin the top on the plastic. Then you slowly lift the plastic up, and when you get about an inch or so, maybe 2 inches above the base magnet, this little spinning top suddenly just lifts into the air, and you can remove the plastic, and that damn thing will sit there, levitating in midair.
 
 [03:00:40] Caller 17 (Bob):  
 Mmm, like a really hands-on experience.

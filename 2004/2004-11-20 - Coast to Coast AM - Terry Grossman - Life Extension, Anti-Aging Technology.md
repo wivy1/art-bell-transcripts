@@ -2036,7 +2036,7 @@ No, it's not an Antabuse for cigarettes like Antabuse is for alcohol. What it wo
 To what degree? To what degree could it actually affect that?
 
 [02:50:12] Terry Grossman:  
-I think it's significant. I find that the majority of patients, as a conventional doctor, before I started to do longevity medicine and the type of medicine I've been practicing for the past ten years in my clinic, my success rate in helping patients quit smoking was much lower, and it's increased dramatically. And it's well over 50% now, maybe even 75%. So I think that it is very, very helpful, and the majority of patients can quit smoking successfully.
+I think it's significant. I find that the majority of patients, as a conventional doctor, before I started to do longevity medicine and the type of medicine I've been practicing for the past 10 years in my clinic, my success rate in helping patients quit smoking was much lower, and it's increased dramatically. And it's well over 50% now, maybe even 75%. So I think that it is very, very helpful, and the majority of patients can quit smoking successfully.
 
 [02:50:41] Art Bell:  
 So it actually removes the desire.

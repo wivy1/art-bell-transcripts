@@ -358,7 +358,7 @@ Yes. Deliberate pentagon shapes in this corner of Area 29 on White Sands, you kn
 Is this something that people can go to Google Earth themselves now and identify?
 
 [00:55:41] Ryan S. Wood:  
-It is. Yeah, give it a whirl. I don't. Yeah, you want to look in the very much near the Trinity Burst site, and 20 miles south southeast of Socorro, or you know, five miles west of Oscura Peak, but up in that.
+It is. Yeah, give it a whirl. I don't. Yeah, you want to look in the very much near the Trinity Burst site, and 20 miles south southeast of Socorro, or you know, 5 miles west of Oscura Peak, but up in that.
 
 [00:56:06] Art Bell:  
 Do you actually have any latitude longitude figures for people? Make it easier.

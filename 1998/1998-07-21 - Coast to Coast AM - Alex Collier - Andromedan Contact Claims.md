@@ -556,7 +556,7 @@ I've been very lucky. I've been in the North Atlantic on a number of big ships a
 Oh yeah,
 
 [00:35:49] Art Bell:  
-and I loved it. I went up to the top of the ship where the radar was, winds gusting very severe, up at about seventy miles an hour. Bob Crane will tell you because he was with me, and I was laughing and having more fun, and people near me were turning green.
+and I loved it. I went up to the top of the ship where the radar was, winds gusting very severe, up at about 70 miles an hour. Bob Crane will tell you because he was with me, and I was laughing and having more fun, and people near me were turning green.
 
 [00:36:07] Caller 8 (John):  
 Yeah, I love it. The rougher it is. In fact, I slept through this thing where my wife told me everyone was out of their cabins. They were afraid. They were afraid. I slept right through it. I was mad at her for not waking me up.
@@ -919,7 +919,7 @@ All right, Alex, hold on. I can see this is going to be a fascinating interview.
 This is one of my all-time favorite songs. It's about reincarnation. My guest is Alex Collier. He is an Andromedan contactee, not exactly an abductee, but a contactee. Ever since 1964. Literally hundreds of times, and one of the first things they showed him on their ship was a sort of a replay of his past lives. And you know, many people know it. Originally, of course, in the Bible, there was reincarnation. But it was voted out by men. Tonight's program is going to challenge and tick off a lot of people, but that's the way it goes. I'm asked by a good friend to kind of recap what we have done thus far for the Los Angeles market that joins us at this hour. That's very difficult to do, but we will attempt to do it. In 1964, my guest was contacted in what I don't know. As I listen to it, it sounds like an abduction. He doesn't really regard it that way, but he was lying in a field, and the next thing he knew, this was. I'll let him tell it in a minute, then we'll go on from there.
 
 [01:19:56] Art Bell:  
-All right, Alex Collier has been an extraterrestrial contactee for over thirty years now. He's been in contact with a human race, underline human race, from within the constellation of Andromeda, located in our galaxy. His experience has been both telepathic and physical. His relationship with the Andromedans has been based on trust and friendship. Alex's free will has never been violated. Alex, just very quickly to recap for those who joined us in Los Angeles this hour, you were lying in a field way back in 1964,
+All right, Alex Collier has been an extraterrestrial contactee for over 30 years now. He's been in contact with a human race, underline human race, from within the constellation of Andromeda, located in our galaxy. His experience has been both telepathic and physical. His relationship with the Andromedans has been based on trust and friendship. Alex's free will has never been violated. Alex, just very quickly to recap for those who joined us in Los Angeles this hour, you were lying in a field way back in 1964,
 
 [01:20:39] Alex Collier:  
 Up near Woodstock, Michigan,

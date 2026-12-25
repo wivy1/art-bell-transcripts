@@ -307,10 +307,10 @@ All right, we don't have a movie for people, but if there were an 8.3 or 4 earth
 Well, during the earthquake, you won't be able to walk around. The best thing when you start feeling the shaking is to get under a desk or something, and it's just drop and hold on to it, and it's going to shake for one, two, maybe for three minutes.
 
 [00:22:38] Art Bell:  
-That'll feel like an eternity. The one I felt went for about forty-five seconds, and I thought it was forever. You know, the 7.3.
+That'll feel like an eternity. The one I felt went for about 45 seconds, and I thought it was forever. You know, the 7.3.
 
 [00:22:46] John Dvorak:  
-Well, that's right. If we go back to the World Series earthquake in 1989, I talked to a Stanford professor who felt it, and he said, "You know, I'm well educated. I know everything about earthquakes, but this thing shook for only twelve seconds, and I thought it was an eternity. I thought it was never going to stop."
+Well, that's right. If we go back to the World Series earthquake in 1989, I talked to a Stanford professor who felt it, and he said, "You know, I'm well educated. I know everything about earthquakes, but this thing shook for only 12 seconds, and I thought it was an eternity. I thought it was never going to stop."
 
 [00:23:06] Art Bell:  
 Okay, so I mean, what people

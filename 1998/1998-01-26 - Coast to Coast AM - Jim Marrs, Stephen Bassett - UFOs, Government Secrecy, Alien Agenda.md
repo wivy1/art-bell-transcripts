@@ -641,7 +641,7 @@ That's right. I don't want to wait another three months and have it suddenly app
 How much chance do you think there is that Stephen Bassett's pleadings will be heard? That the White House would consider this a moment to move forward, not step in reverse.
 
 [01:20:54] Jim Marrs:  
-Well, of course, the problem with Stephen's plan is simply this: there is no problem with it; it makes sense. It seems like something that would be just so obvious and such a positive step that could be made. And from a very cynical viewpoint, something that could conceivably defuse this whole situation at the moment. But the bump in the road is that these people who have kept this secret for at least fifty years and possibly longer, these are dangerous folks. They have lots of power. They have lots of willpower, and they want what they want. And so I'm sure it would take some very serious soul searching on the part of President Clinton for him to really seriously consider this, but I certainly think that it is something that he should take under consideration.
+Well, of course, the problem with Stephen's plan is simply this: there is no problem with it; it makes sense. It seems like something that would be just so obvious and such a positive step that could be made. And from a very cynical viewpoint, something that could conceivably defuse this whole situation at the moment. But the bump in the road is that these people who have kept this secret for at least 50 years and possibly longer, these are dangerous folks. They have lots of power. They have lots of willpower, and they want what they want. And so I'm sure it would take some very serious soul searching on the part of President Clinton for him to really seriously consider this, but I certainly think that it is something that he should take under consideration.
 
 [01:21:55] Art Bell:  
 What do these people want, Jim? You talk about these people,
@@ -1073,7 +1073,7 @@ This is Carolyn in Phoenix. Hi there. And it's time to reveal what all of this i
 You're right.
 
 [02:07:41] Caller 15 (Carolyn):  
-And I'm excited, and I'm anxious, and I'm in love. It's bring the light of God back into the White House, and the lights over Phoenix are the resurrection of Phoenix, which is my beloved Bernard J. Addington, and he needs to come out on front stage. And it has been Jim about twelve years since this was revealed, and I learned the truth about us. He justice, and the light from light, true God from true God, and our true President, King of Kings, Lord of Lords, and I love Him very much, and I wish He would come back in the flesh so that we can all see Him and He can be in the White House.
+And I'm excited, and I'm anxious, and I'm in love. It's bring the light of God back into the White House, and the lights over Phoenix are the resurrection of Phoenix, which is my beloved Bernard J. Addington, and he needs to come out on front stage. And it has been Jim about 12 years since this was revealed, and I learned the truth about us. He justice, and the light from light, true God from true God, and our true President, King of Kings, Lord of Lords, and I love Him very much, and I wish He would come back in the flesh so that we can all see Him and He can be in the White House.
 
 [02:08:34] Art Bell:  
 Huh?

@@ -69,7 +69,7 @@ Oh, it was deeper. It was deeper than just hide-deep.
 Was it deeper? Like, describe the kind of hole.
 
 [00:04:11] Gail Staehlin (recording):  
-I would say it was maybe eight inches round. It was just a hole. Just a hole where it had been removed.
+I would say it was maybe 8 inches round. It was just a hole. Just a hole where it had been removed.
 
 [00:04:22] Linda Moulton Howe (recording):  
 And what could you see in the hole in the cavity of the body?

@@ -1611,7 +1611,7 @@ Which are basically rocks. That's why rocks last billions of years. So we're goi
 That's right.
 
 [01:47:20] Richard C. Hoagland:  
-And on the moon, it's going to be duck soup because nothing has happened on the moon for millions and millions and millions of years. And certainly, if you get down deep enough underground, nothing has disturbed it. So, yeah, a human expedition that goes and looks for the libraries will eventually find them. And of course, to short circuit this around, my feeling is that Kennedy's real reason for sending our guys to the moon was to find the archives and bring it back and put it to benefit for all mankind. And that's why they killed him. And the data I have that supports that is that twelve days after he agreed to go there with Khrushchev, they bumped him off, and then they put Khrushchev under house arrest, and he died a broken man, sitting on a rocker on his porch, when the world went nuts into a huge spiral of new weapons development.
+And on the moon, it's going to be duck soup because nothing has happened on the moon for millions and millions and millions of years. And certainly, if you get down deep enough underground, nothing has disturbed it. So, yeah, a human expedition that goes and looks for the libraries will eventually find them. And of course, to short circuit this around, my feeling is that Kennedy's real reason for sending our guys to the moon was to find the archives and bring it back and put it to benefit for all mankind. And that's why they killed him. And the data I have that supports that is that 12 days after he agreed to go there with Khrushchev, they bumped him off, and then they put Khrushchev under house arrest, and he died a broken man, sitting on a rocker on his porch, when the world went nuts into a huge spiral of new weapons development.
 
 [01:48:11] Art Bell:  
 Yes, it did.
@@ -1665,7 +1665,7 @@ And when Khrushchev finally told his son in the garden of their dacha outside Mo
 Right, right, right.
 
 [01:49:53] Richard C. Hoagland:  
-Twelve days later, Kennedy was killed. Lyndon Johnson and the chief-I forget who the congressman was in the House-introduced legislation forbidding the United States from cooperating with the Soviet Union in going to the moon.
+12 days later, Kennedy was killed. Lyndon Johnson and the chief-I forget who the congressman was in the House-introduced legislation forbidding the United States from cooperating with the Soviet Union in going to the moon.
 
 [01:50:11] Art Bell:  
 Well, you weave a fascinating possibility.
@@ -2637,7 +2637,7 @@ Right? No,
 Well,
 
 [02:43:43] Richard C. Hoagland:  
-They actually did. They had two missions that landed. Well, they had three missions that disappeared. They had one that landed, and for a few seconds, like maybe ten seconds after landing, it was transmitting, and then it stopped. And they think that maybe the high winds, you know, took the parachute and turned it over, so it killed it.
+They actually did. They had two missions that landed. Well, they had three missions that disappeared. They had one that landed, and for a few seconds, like maybe 10 seconds after landing, it was transmitting, and then it stopped. And they think that maybe the high winds, you know, took the parachute and turned it over, so it killed it.
 
 [02:44:03] Art Bell:  
 Right, right.

@@ -1578,7 +1578,7 @@ Sacramento, but I they won't publish or they won't broadcast your stations. I go
 All right.
 
 [01:51:36] Caller 16:  
-Two questions. A question to Budd Hopkins. I wrote him a letter a couple years ago about a crash of a UFO in Jacksonville near the Naval Air Station in 1964. And he had so many letters coming in that he sent me a form letter back. And I tried to give him as many details as I could. They found three bodies in this. About all this craft was about twenty, twenty-five feet diameter. The people were about thirty-six inches high.
+Two questions. A question to Budd Hopkins. I wrote him a letter a couple years ago about a crash of a UFO in Jacksonville near the Naval Air Station in 1964. And he had so many letters coming in that he sent me a form letter back. And I tried to give him as many details as I could. They found three bodies in this. About all this craft was about 20, 25 feet diameter. The people were about 36 inches high.
 
 [01:52:06] Caller 16:  
 That's about it.

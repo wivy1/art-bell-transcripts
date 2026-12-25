@@ -724,7 +724,7 @@ Yeah.
 50 people can look up in the sky and see a saucer or see a craft, and one stupid story comes along and it blows away all that good. How come? Why is that?
 
 [01:07:30] John Lear:  
-Because the disinformation is so firmly in place after forty-six years that there's just no way. It's- they've done a fantastic job with of disinformation.
+Because the disinformation is so firmly in place after 46 years that there's just no way. It's- they've done a fantastic job with of disinformation.
 
 [01:07:44] Art Bell:  
 What is the John Lear hypothesis?
@@ -2529,7 +2529,7 @@ Well, here's what we got. We're looking at times ten to the minus thirty third, 
 Yeah.
 
 [02:40:36] Caller 31:  
-And this is a concept that Thorne has been preaching for about ten years, and I, of course, I think he's a wacko. And it's a viable concept, a wormhole, and you know that we got a black hole in our vicinity. Well, this-
+And this is a concept that Thorne has been preaching for about 10 years, and I, of course, I think he's a wacko. And it's a viable concept, a wormhole, and you know that we got a black hole in our vicinity. Well, this-
 
 [02:40:53] John Lear:  
 Supposedly every galaxy has its own black hole, and as far as wormholes, I don't think that's how it works. But but go ahead.
@@ -2881,7 +2881,7 @@ You're saying that most of the information in the books that you read are not oc
 No. No,
 
 [02:58:13] Caller 38:  
-Because I read a book about ten years ago called The Cosmic Trigger: Final Secrets of the Illuminati, and how they were going to duplicate the Second Coming of Christ with the with the alien deal that people would believe that they were going to be saved by aliens.
+Because I read a book about 10 years ago called The Cosmic Trigger: Final Secrets of the Illuminati, and how they were going to duplicate the Second Coming of Christ with the with the alien deal that people would believe that they were going to be saved by aliens.
 
 [02:58:32] Art Bell:  
 Yeah, John, I understand what he's saying. I'm sure a lot of the religious folks out there think you've got three sixes somewhere tattooed under your hairline, huh, John?
@@ -3191,7 +3191,7 @@ Yeah.
 And Richard, did you hear some of that?
 
 [03:11:01] John Lear:  
-No, I didn't. But I just got his tape, his two new tapes of the structure on the moon that stands something like six or seven miles high.
+No, I didn't. But I just got his tape, his two new tapes of the structure on the moon that stands something like 6 or 7 miles high.
 
 [03:11:10] Art Bell:  
 That's right.
@@ -3310,7 +3310,7 @@ Great. I was wondering. I live in Phoenix, Arizona. A few years back, a bunch of
 Yeah,
 
 [03:16:43] Caller 45:  
-Like a big plasma beam going through the sky, and it was a good like thirty to forty feet in diameter, and all that lasted a good three four miles going through the sky. It was like a big arc, and I was wondering if you had any knowledge of what that might be.
+Like a big plasma beam going through the sky, and it was a good like 30 to 40 feet in diameter, and all that lasted a good three four miles going through the sky. It was like a big arc, and I was wondering if you had any knowledge of what that might be.
 
 [03:17:01] John Lear:  
 No, that's the first description I've heard of. There's of unusual phenomena. I've heard a lot of different stuff, but that's the first one I've heard of that kind.

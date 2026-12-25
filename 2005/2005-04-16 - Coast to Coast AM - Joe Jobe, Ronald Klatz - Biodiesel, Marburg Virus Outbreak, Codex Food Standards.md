@@ -1098,7 +1098,7 @@ Really, when I talk about stem cells, I'm talking about the whole the whole spec
 Well, if I had a fatal leukemia, could I could I go and get that treatment as a last resort?
 
 [01:44:09] Ronald Klatz:  
-If you could find a research center that was doing it, you certainly could. We've been doing stem cell therapy for the last thirty years, it was called bone marrow transplants. Because guess what, the bone marrow is-it's all stem cells.
+If you could find a research center that was doing it, you certainly could. We've been doing stem cell therapy for the last 30 years, it was called bone marrow transplants. Because guess what, the bone marrow is-it's all stem cells.
 
 [01:44:21] Art Bell:  
 Well, right.
@@ -1593,7 +1593,7 @@ Yes.
 And and and they're getting the doors are getting bashed in for what?
 
 [02:19:53] Ronald Klatz:  
-Good question. Well, the latest, you know, there's all these little scares. You know, ephedra was dangerous, even though ephedra was used in medicine and by the public for the last two thousand years. Suddenly, ephedra was this demonized drug that had to be banned by the FDA.
+Good question. Well, the latest, you know, there's all these little scares. You know, ephedra was dangerous, even though ephedra was used in medicine and by the public for the last 2,000 years. Suddenly, ephedra was this demonized drug that had to be banned by the FDA.
 
 [02:20:10] Art Bell:  
 Yeah, I saw that.

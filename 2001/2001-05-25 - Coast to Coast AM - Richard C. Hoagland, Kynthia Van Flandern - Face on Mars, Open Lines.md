@@ -1208,7 +1208,7 @@ There's some point at which too much resolution doesn't buy you anything, unless
 Oh yes.
 
 [01:18:54] Richard C. Hoagland:  
-Not five feet, but about a foot resolution.
+Not 5 feet, but about a foot resolution.
 
 [01:18:57] Art Bell:  
 Then you'll really see cracks in rocks.

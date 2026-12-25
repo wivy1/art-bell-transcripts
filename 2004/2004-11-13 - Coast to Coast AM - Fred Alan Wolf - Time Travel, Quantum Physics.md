@@ -736,7 +736,7 @@ The world you walk out of. See the people outside the sphere would just be sayin
 Yeah.
 
 [01:16:02] Fred Alan Wolf:  
-And you could be in there for ten minutes and come out ten years younger. And people will look at you and say, "Well, gee whiz, he's really changed." And they would have been ten minutes older.
+And you could be in there for 10 minutes and come out ten years younger. And people will look at you and say, "Well, gee whiz, he's really changed." And they would have been 10 minutes older.
 
 [01:16:14] Art Bell:  
 They would only be ten minutes older?

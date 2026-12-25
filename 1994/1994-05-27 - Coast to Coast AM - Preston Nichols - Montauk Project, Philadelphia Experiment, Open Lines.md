@@ -2517,7 +2517,7 @@ Yeah, guess what? I want to throw a big curve at you. I want to talk about Jupit
 Okay, let's do it.
 
 [02:03:25] Caller 27 (Robert):  
-Right now, all the planets are at a situation they haven't been for about two thousand years. I mean, that's pretty biblical, but that's a fact. And would you ask him what that that you know what that all about?
+Right now, all the planets are at a situation they haven't been for about 2,000 years. I mean, that's pretty biblical, but that's a fact. And would you ask him what that that you know what that all about?
 
 [02:03:44] Art Bell:  
 Well, I'm not clear on your question that there is some kind of alignment right now.
@@ -2635,7 +2635,7 @@ It's in. Well, you know, it's just something. You know, if you have any, it's be
 Well, I certainly agree with that. I tell you, this latest thing has made me sick.
 
 [02:08:07] Caller 29 (Pat):  
-I I it I've seen this coming for about ten years now, and it's been expected for quite a while, and I think a lot of people have noticed the changes over the years. You know the way the government has tried to ban different things and you know take away our rights.
+I I it I've seen this coming for about 10 years now, and it's been expected for quite a while, and I think a lot of people have noticed the changes over the years. You know the way the government has tried to ban different things and you know take away our rights.
 
 [02:08:31] Art Bell:  
 Well, what are you going to do, personally? What are you going to do?

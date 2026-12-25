@@ -10,7 +10,7 @@ Now, we have to welcome a whole bunch of new stations, and so let me get that ou
 
 Now, what to what to begin with? Well, first of all, the secular secular news of the day: Quebec is not going to do it. The final vote was awfully close. It was a Canadian hair. The yeses take it, rather, did not take it, and missed it by about six tenths, seven tenths, I guess you'd say, of a percent. The yes votes were 49.4, the no votes 50.6. So Quebec, Canada, will stay together. And I must say that that I'm happy for them. Those that are happy, I'm happy for you. Splitting up any country is not too cool an idea.
 
-A person that I have had, and for all the new listeners out there, it's just impossible to explain my program. We do all kinds of unusual things all the time, and I never know from night to night what we're going to do. I will tell you this: we don't screen calls. I have no call screener. Don't want one. Don't have any need for one. I've been doing the program this way for about eleven years. By the way, the affiliate count now is two hundred and thirty affiliates nationwide. So I never know what's going to happen. I do the program actually five hours per night, and if I had to come down here and do a Rush Limbaugh, and I like Rush, but I don't do what he does. If I had to do that, I would absolutely go crackers.
+A person that I have had, and for all the new listeners out there, it's just impossible to explain my program. We do all kinds of unusual things all the time, and I never know from night to night what we're going to do. I will tell you this: we don't screen calls. I have no call screener. Don't want one. Don't have any need for one. I've been doing the program this way for about 11 years. By the way, the affiliate count now is two hundred and thirty affiliates nationwide. So I never know what's going to happen. I do the program actually five hours per night, and if I had to come down here and do a Rush Limbaugh, and I like Rush, but I don't do what he does. If I had to do that, I would absolutely go crackers.
 
 God, I can't believe it. My wife, my wife has candles all over my room. I am appropriately decorated for Halloween, and she - I don't know where she found it - but she found it does have one, two, three, four, five fingers. She brought me this candle that is burning in here, and it is a hand, five fingers, a hand and five fingers. And as the candle burns, blood runs - a red, red wax, I guess - but what sure does look like blood runs down individually from each finger, staining the hand with blood as it drips. God, what a weird candle! And from here in rural Nevada as well, I don't know where you would find such a thing. But it is here, and the room is scattered with burning candles. My picture of Shannen Doherty has been desecrated. Says, "I want your soul," with an S in a circle around it. Then there's a pumpkin sitting here, so I'm appropriately outfitted for Halloween. Something a little sobering for you before we begin Ghost to Ghost. People are saying, "What, what's Ghost to Ghost?" You're about to find out. We have had a man, a good friend of mine, is a man named Gordon Michael Scallion. He is, in my opinion, if there is such a real thing as a prophet or a visionary, Gordon Michael Scallion is the modern-day Edgar Cayce, no question about it. Aside from a fax which I got from him recently saying, "Art, look, no change. I'd come on the program, but no change in my predictions." Many of you may recall his last words to us were, "Whatever you do, watch Vesuvius and Etna." I wonder if any of you recall that. Watch Vesuvius and Etna. Gordon Michael Scallion is predicting earth changes that would make what we're going to do this morning seem like kid stuff.
 
@@ -858,7 +858,7 @@ Yeah, it was bigamy.
 Oh, oh my.
 
 [01:07:17] Caller 8 (Jeff):  
-He was married to her for ten years, and she never got a divorce. So he came over to my house. He was crying.
+He was married to her for 10 years, and she never got a divorce. So he came over to my house. He was crying.
 
 [01:07:24] Art Bell:  
 Sure.
@@ -1370,7 +1370,7 @@ After a few months, a few months after moving into my apartment, I'd be awakened
 
 As the 21st approached, the thrashing feeling would be more intense and last longer, into the to the point where I could no longer get any sleep. Now, after two days of no sleep, I came home from work, and a neighbor who I've been having a passing acquaintance with noticed my haggard look. He asked me if I was sick. Told him that I wasn't getting much sleep lately. One thing led to another, and before I knew it, I told him of my strange tale. But I left out the thing about it only happening during the month of September.
 
-Now, this guy has lived at this complex for fifteen years, and here's what he told me: "I often wondered why no one stayed for very long in your unit. Now I think I know. Back in September of 1981, a young lady lived in your apartment, and later that month was found dead on her bed. The autopsy showed that she had been strangled, and put up one hell of a fight." End quote. Now I believe the thrashing about my bed is the spirit of this lady. Another thing that's strange is that it only happens during the day, not the night. Therefore, I feel she must have died during the day. What do you think? What should I do? Jim, in Phoenix, Arizona. Buddy, I wouldn't begin to try to tell you what to do. I don't know.
+Now, this guy has lived at this complex for 15 years, and here's what he told me: "I often wondered why no one stayed for very long in your unit. Now I think I know. Back in September of 1981, a young lady lived in your apartment, and later that month was found dead on her bed. The autopsy showed that she had been strangled, and put up one hell of a fight." End quote. Now I believe the thrashing about my bed is the spirit of this lady. Another thing that's strange is that it only happens during the day, not the night. Therefore, I feel she must have died during the day. What do you think? What should I do? Jim, in Phoenix, Arizona. Buddy, I wouldn't begin to try to tell you what to do. I don't know.
 
 More Ghost to Ghost AM in just a moment. I call it that. Normally, the name of the show, by the way, is Coast to Coast AM, but tonight and maybe a bit of tomorrow night, it's Ghost to Ghost, west of the Rockies, you're on the air. Good morning. Where are you calling from, please?
 
@@ -2087,7 +2087,7 @@ Got started, and I was about halfway up, and I heard the alarm go off in the ele
 Oh boy!
 
 [02:16:02] Caller 21:  
-And the what had happened I found out later is they had packed like 15 people, you know, just tight as they could pack them in there before the doors closed, and like the capacity of the elevator was around eight thousand pounds or something. I mean, eight hundred pounds. It was just a small elevator. They just had really overloaded it, almost double.
+And the what had happened I found out later is they had packed like 15 people, you know, just tight as they could pack them in there before the doors closed, and like the capacity of the elevator was around 8,000 pounds or something. I mean, 800 pounds. It was just a small elevator. They just had really overloaded it, almost double.
 
 [02:16:21] Art Bell:  
 Okay, we're almost out of time. So quickly, what happened?
@@ -2893,7 +2893,7 @@ Well, it-they're not-they're not anything but pranksters. I don't-I'm not afraid
 So it's more of a sort of a pulling tricks on you kind of deal.
 
 [02:50:31] Caller 29 (Judy):  
-Yes, yes. Because another incident was downstairs. We have things like, you know, the Jim Beam decanter bottles. We sell those as collectibles. And we went down, and it's on a cement floor. And one morning we went down, and there was six of them in a circle on the floor, about four feet from the shelf.
+Yes, yes. Because another incident was downstairs. We have things like, you know, the Jim Beam decanter bottles. We sell those as collectibles. And we went down, and it's on a cement floor. And one morning we went down, and there was six of them in a circle on the floor, about 4 feet from the shelf.
 
 [02:50:54] Caller 29 (Judy):  
 So things like that happen all the time, and people are there when they happen too.

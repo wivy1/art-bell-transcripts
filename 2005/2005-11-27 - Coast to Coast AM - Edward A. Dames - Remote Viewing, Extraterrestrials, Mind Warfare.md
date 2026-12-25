@@ -1056,7 +1056,7 @@ No, no, it's on yours.
 Coast to Coast. Oh, there it is. All right, the magnificent seven. What a wonderfully descriptive name, the Magnificent Seven.
 
 [01:12:02] Edward A. Dames:  
-So, David Rosette is a guy in white there with the black shirt. He was given this target completely blind. Now, it didn't take him more than about twenty minutes.
+So, David Rosette is a guy in white there with the black shirt. He was given this target completely blind. Now, it didn't take him more than about 20 minutes.
 
 [01:12:14] Art Bell:  
 This is how it's done in remote viewing, folks. A number is assigned to a project, and Ed-that's what he did in the U.S. military. Primarily, he was a teacher. He assigned these numbers that then result in somebody beginning to search.

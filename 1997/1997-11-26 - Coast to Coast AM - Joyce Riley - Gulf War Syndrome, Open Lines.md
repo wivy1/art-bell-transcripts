@@ -449,7 +449,7 @@ And he'll put your email address up there, and you can deal with your own email.
 Yes, of course. Get a lot of stuff there. I've been listening to the past couple of shows, both on the air yesterday and to real audios. Kind of handy. And the one foot rats. Now I own three rats.
 
 [00:40:11] Art Bell:  
-No, that that's a two foot rat, sir. Two foot rats.
+No, that that's a 2 foot rat, sir. 2 foot rats.
 
 [00:40:13] Caller 5 (John):  
 Excuse me.
@@ -527,7 +527,7 @@ No, rats aren't cute. So they've got to have some lovable thing they do. Do they
 Well, they have a wheel sort of thing, and I've made several little passageways from cage to cage. They go back and forth, and but they love their wheel, and it's just kind of interesting.
 
 [00:41:44] Art Bell:  
-Well, if you talk about the rats in Chile, two feet long. I don't think I want to own one of those. You could operate more than a Baygen radio with a guy who'd go round round.
+Well, if you talk about the rats in Chile, 2 feet long. I don't think I want to own one of those. You could operate more than a Baygen radio with a guy who'd go round round.
 
 [00:41:53] Caller 5 (John):  
 That's a thought. That's a really good idea. You may even offer that to Baygen.

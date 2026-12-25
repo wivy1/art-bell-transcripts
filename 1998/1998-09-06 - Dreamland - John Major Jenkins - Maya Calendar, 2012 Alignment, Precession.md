@@ -863,7 +863,7 @@ That's right.
 And tornadoes and hurricanes, same thing. When we go down to the southern hemisphere, for some strange reason, the field effects have this reversal kind of effect.
 
 [01:31:43] Art Bell:  
-So you know, funny thing, I lived on the island of Okinawa, now Japan, for ten years, and I never paid attention to which way the water went down the drain. And so I'm not sure of that, but you are. I mean, on the other side, it goes down the other way, huh?
+So you know, funny thing, I lived on the island of Okinawa, now Japan, for 10 years, and I never paid attention to which way the water went down the drain. And so I'm not sure of that, but you are. I mean, on the other side, it goes down the other way, huh?
 
 [01:32:03] John Major Jenkins:  
 Yeah. I'm not sure exactly how to interpret that in terms of you know this is just one of my attempts to interpret the nature of this event and the kind of effects that it might have on us, the metaphysical, philosophical interpretation that would extend from that is that in some fundamental way our civilization, perhaps our thoughts or our values, even perhaps, are going to be reversed. And certainly, that would seem to be what is necessary if we are to avert apocalypse.

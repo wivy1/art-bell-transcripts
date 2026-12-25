@@ -1610,7 +1610,7 @@ Well, you're supposed to be like everybody else and say, "Sure."
 Well, I'm not going to take a million dollars.
 
 [02:25:09] Art Bell:  
-And then when you get eleven months down line, you say we're having some difficulty with our contractors. Yeah, sorry, yes, sorry.
+And then when you get 11 months down line, you say we're having some difficulty with our contractors. Yeah, sorry, yes, sorry.
 
 [02:25:16] Wil McCarthy:  
 No, we're much more than four years away from practical applications.
@@ -1940,13 +1940,13 @@ Well, no, no, it's fairly interesting.
 All right, go ahead.
 
 [02:44:38] Caller 7:  
-You know, drive is fairly uneventful. I'd done it before, but you know, as I pull into Louisville, right by the international airport, 65, they have one of those signs, the little TRIMARC ones they put like the little Amber Alert sign on, and it has a little timestamp on it, and I noticed that it was fifteen minutes behind my watch and the time in my Jeep, so you know I didn't really think anything about it. So I went and got you know sandwich and you know a couple beers. I thought I'd just hang out at home, watch television.
+You know, drive is fairly uneventful. I'd done it before, but you know, as I pull into Louisville, right by the international airport, 65, they have one of those signs, the little TRIMARC ones they put like the little Amber Alert sign on, and it has a little timestamp on it, and I noticed that it was 15 minutes behind my watch and the time in my Jeep, so you know I didn't really think anything about it. So I went and got you know sandwich and you know a couple beers. I thought I'd just hang out at home, watch television.
 
 [02:45:15] Art Bell:  
 A couple of beers.
 
 [02:45:15] Caller 7:  
-Yeah, yeah. So I get home, throw luggage on the floor, turn on the television, and I take a bite out of my sandwich and I look at my clock in my apartment, and it was exactly fifteen minutes behind, as was the sign on the interstate. So and usually I keep pretty good time. So
+Yeah, yeah. So I get home, throw luggage on the floor, turn on the television, and I take a bite out of my sandwich and I look at my clock in my apartment, and it was exactly 15 minutes behind, as was the sign on the interstate. So and usually I keep pretty good time. So
 
 [02:45:36] Art Bell:  
 Well, I'm not sure if that one's proof of time travel, but there are interesting glitches that seem to occur, and if you acknowledge that there may be other dimensions, then I suppose you have to imagine, and you would certainly, as a science fiction writer, that occasionally forces could come into play that cause an interaction between these dimensions. When there's some sort of little slip or weird thing that happens to a lot of people, one explanation for it might be there are other dimensions, and occasionally somebody out there invents a little black hole and we get a little slip or something. What do you think, Wil?

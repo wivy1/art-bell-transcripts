@@ -328,7 +328,7 @@ As you're descending that pass summit, I thought I saw a cloud, and I thought, w
 Well, now your truck got pelted with what?
 
 [00:30:22] Caller 4:  
-Ah, well, I'll tell you in a second. I'm going. Wait, what is this? Is it raining? Is it hail? Well, pretty dark. So I waited till I got home. I got pelted with bees for two miles.
+Ah, well, I'll tell you in a second. I'm going. Wait, what is this? Is it raining? Is it hail? Well, pretty dark. So I waited till I got home. I got pelted with bees for 2 miles.
 
 [00:30:35] Art Bell:  
 Did you say bees?
@@ -346,7 +346,7 @@ Yes, two mile long.
 2 miles of bees.
 
 [00:30:47] Caller 4:  
-Two miles of bees.
+2 miles of bees.
 
 [00:30:48] Art Bell:  
 Boy, I would put the pedal to the metal there, and I'd be through.
@@ -562,7 +562,13 @@ This is true.
 Ah, so you know I can't make any promises, but you know I get all kinds of guesses here, so you never know. You never know. I'm reminding you again. Tomorrow night is Ghost to Ghost. Now listen to me closely. We only take the best, scariest ghost stories. And there's so much, so such a plethora of ghost stories available that we can afford to be choosy. So if you only have a mediocre ghost story, don't call. If you have a premium ghost story, then call. That'll be tomorrow night, Ghost to Ghost, all the way. If you have encountered, you don't want to say the living dead because you know they're not really living, not in the physical sense. But if you have encountered that which was alive in the physical sense at one point. Then tomorrow night is your night. First-time caller line, you are on the air. Hello.
 
 [00:38:24] Caller 8 (Mark):  
-Hi. Hi. Hi. My name is Mark, and I'm actually a pretty new listener to your show.
+Hi.
+
+[00:38:25] Art Bell:  
+Hi.
+
+[00:38:25] Caller 8 (Mark):  
+Hi. My name is Mark, and I'm actually a pretty new listener to your show.
 
 [00:38:31] Art Bell:  
 Well, that's okay, and that's good. Where are you?
@@ -1640,7 +1646,7 @@ Yeah, yeah.
 One in which an entirely artificial world, you know, the world had been wrecked, and I forget some kind of disaster, but some totally artificial world was imposed on every human being, or mostly every human being, and they ran it, and they told us what kind of world we were living in, even though it was actually devastation we were living in. Could I mean is that within the realm?
 
 [02:08:55] Kevin Warwick:  
-Oh, very much. I must admit, when I various people before I saw the film, had said, "Hey, you know, you've got to go and see this because it's not too far away from the sort of things you're talking about." And when I went to see it, I thought, "Yeah, this is great." The only thing that I was disappointed by about the last ten minutes of the film became pure Hollywood. I think Keanu Reeves was down and out, and that was it. And then all of a sudden, he got some mystical powers from somewhere. I think they needed everybody to go home happy and content that everything was all right. So I was all right until about the last ten minutes. Then, if you cut that out, then fine. Yeah, there's very much that sort of world that I think is a distinct possibility, realistically.
+Oh, very much. I must admit, when I various people before I saw the film, had said, "Hey, you know, you've got to go and see this because it's not too far away from the sort of things you're talking about." And when I went to see it, I thought, "Yeah, this is great." The only thing that I was disappointed by about the last 10 minutes of the film became pure Hollywood. I think Keanu Reeves was down and out, and that was it. And then all of a sudden, he got some mystical powers from somewhere. I think they needed everybody to go home happy and content that everything was all right. So I was all right until about the last 10 minutes. Then, if you cut that out, then fine. Yeah, there's very much that sort of world that I think is a distinct possibility, realistically.
 
 [02:09:42] Art Bell:  
 That would- Well, all right. I, you know, to even contemplate such a thing is, well,

@@ -710,7 +710,7 @@ Well, it's very interesting because I find both two things. One is that maybe 50
 That's right.
 
 [01:15:13] Donna Good Higbee:  
-And he walked up on ahead of them a little bit to I don't know why, just was on ahead. He said by about ten feet ahead of the other three, and suddenly he heard them saying. Now he could hear them just fine, and he could hear himself walking, but he heard them say, "My goodness, where did Brian go? Well, where could he have gone? There's nowhere to go."
+And he walked up on ahead of them a little bit to I don't know why, just was on ahead. He said by about 10 feet ahead of the other three, and suddenly he heard them saying. Now he could hear them just fine, and he could hear himself walking, but he heard them say, "My goodness, where did Brian go? Well, where could he have gone? There's nowhere to go."
 
 [01:15:36] Art Bell:  
 I know.

@@ -381,10 +381,7 @@ Art.
 And we have with us this night the internationally known organization called Reasons to Believe, with Doctor Hugh Ross and Doctor Fuz Rana. We'll get right back to them. All right, Doctors Hugh Ross and Fuz Rana, back once again, and we were talking about the fossil record, I think, and you know the how many years, hundreds of thousands or millions of years, and you don't think that man, as we know him now, or even remotely as we know him now, has been around that long?
 
 [00:41:15] Hugh Ross:  
-Bipedal primates,
-
-[00:41:16] Hugh Ross:  
-Yes, but not human beings.
+Bipedal primates, yes, but not human beings.
 
 [00:41:18] Art Bell:  
 Not human beings.
@@ -722,10 +719,7 @@ Hi. Where are you?
 My name's Mark. I'm calling from Southern California.
 
 [01:26:42] Art Bell:  
-Okay,
-
-[01:26:43] Art Bell:  
-Mark, you're going to have to yell at us a bit, but go ahead.
+Okay, Mark, you're going to have to yell at us a bit, but go ahead.
 
 [01:26:44] Caller 1 (Mark):  
 Okay, I'll speak up. Some is that better?
@@ -1248,7 +1242,7 @@ I'm saying it does. This is not something that's happened only in the past; it c
 Then, then there would be essentially a reset switch hit, and there wouldn't be many of us around.
 
 [02:17:07] Hugh Ross:  
-Well, I mean we're able to withstand it. When we see the temperatures dropping by ten degrees every couple of minutes, we go inside and get more clothing. for example, in the Canadian prairies, when those kinds of conditions take place, they lose a lot of cattle.
+Well, I mean we're able to withstand it. When we see the temperatures dropping by 10 degrees every couple of minutes, we go inside and get more clothing. for example, in the Canadian prairies, when those kinds of conditions take place, they lose a lot of cattle.
 
 [02:17:23] Art Bell:  
 Well, let's try this out then. There are many scientists who believe that the Earth's magnetic poles have switched before, have done reversals,

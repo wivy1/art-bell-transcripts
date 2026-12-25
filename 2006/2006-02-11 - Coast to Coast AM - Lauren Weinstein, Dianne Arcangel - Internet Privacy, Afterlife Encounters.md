@@ -1518,7 +1518,7 @@ You know, I've got thermometers everywhere, inside outside temperatures, humidit
 That does occur.
 
 [01:58:24] Art Bell:  
-All right, Meek. Meek did some incredible things. I actually, even though the quality was bad, I played I don't know about forty five minutes of the Meek, one of the Meek tapes here on the air, and it was astounding. Have you heard it?
+All right, Meek. Meek did some incredible things. I actually, even though the quality was bad, I played I don't know about 45 minutes of the Meek, one of the Meek tapes here on the air, and it was astounding. Have you heard it?
 
 [01:58:42] Dianne Arcangel:  
 I have heard them, and you asked for my opinion earlier.

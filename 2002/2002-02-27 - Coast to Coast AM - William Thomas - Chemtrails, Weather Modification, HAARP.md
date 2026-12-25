@@ -346,7 +346,13 @@ Why could not God have put these animals into some kind of a stasis during the d
 Okay. Well, you know, look, you're a believer, and I'm not going to argue with you. I it could have it could be once you get to that point where you're saying God could have done this or done that, oh yeah, I mean God could have done anything, right? Because He's God, so He could have done anything. But you know, if we're just discussing Old Testament here and what was said, it just doesn't-it just-it just doesn't add up. First-time caller line, you're on the air. Hello.
 
 [00:34:09] Caller 4:  
-Yeah. Hello. Hey, Bob and Robin, how you doing?
+Yeah.
+
+[00:34:10] Art Bell:  
+Hello.
+
+[00:34:10] Caller 4:  
+Hey, Bob and Robin, how you doing?
 
 [00:34:12] Art Bell:  
 Ah, okay.
@@ -1401,7 +1407,7 @@ In a corridor, really weird little corridor. Buffalo got really slammed.
 Really.
 
 [01:23:00] Art Bell:  
-Nine feet of snow, and there was this very fine, weird snow falling. This man looked up, his eye began to burn terribly, just burn like crazy. He got a sample of this stuff, William, and took it in and got it analyzed after he'd been to his optometrist or whatever, and it came back as having a great deal of. Are you ready? Carbon black.
+9 feet of snow, and there was this very fine, weird snow falling. This man looked up, his eye began to burn terribly, just burn like crazy. He got a sample of this stuff, William, and took it in and got it analyzed after he'd been to his optometrist or whatever, and it came back as having a great deal of. Are you ready? Carbon black.
 
 [01:23:27] William Thomas:  
 Oh boy. Whoa.

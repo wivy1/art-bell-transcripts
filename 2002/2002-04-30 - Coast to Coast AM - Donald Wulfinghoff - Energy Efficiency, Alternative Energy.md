@@ -794,13 +794,13 @@ The horizontal fields. That whole business of the ground source heat pump is a g
 Huh.
 
 [01:14:58] Donald Wulfinghoff:  
-If you go down 12 feet, you get 55 degrees. Right. But you can't cut a 12 foot trench, three inches wide, into the ground. It'll collapse. Right. There's no practical way to do that.
+If you go down 12 feet, you get 55 degrees. Right. But you can't cut a 12 foot trench, 3 inches wide, into the ground. It'll collapse. Right. There's no practical way to do that.
 
 [01:15:09] Art Bell:  
 Right.
 
 [01:15:10] Donald Wulfinghoff:  
-So what happens is the contractor cheats. He buries it three feet in the ground, or just below the frost line. Well, you might as well not bother if you're going to do that.
+So what happens is the contractor cheats. He buries it 3 feet in the ground, or just below the frost line. Well, you might as well not bother if you're going to do that.
 
 [01:15:19] Art Bell:  
 Right. You've got to get down to that point.
@@ -1919,7 +1919,7 @@ It's not good, but it's better than concrete.
 Better,
 
 [02:34:05] Caller 14:  
-It's extremely efficient, and there are homes that, as I say, down Longboat Key, Florida. I've been in a beautiful home. You'd never know it was built that way. Okay. The other thing I wanted to ask about real quickly is if your guest is aware of an item called a wind tree, which will, with five miles an hour or more, a turbine-generated power generator will be coming out with a company that I represent, and we have working prototypes in North America, also in Germany, of five miles an hour or more that will produce about two kilowatts per hour. Now it's not expected to replace completely one need for using electric on the grid, but it will tie into the grid and certainly reduce.
+It's extremely efficient, and there are homes that, as I say, down Longboat Key, Florida. I've been in a beautiful home. You'd never know it was built that way. Okay. The other thing I wanted to ask about real quickly is if your guest is aware of an item called a wind tree, which will, with 5 miles an hour or more, a turbine-generated power generator will be coming out with a company that I represent, and we have working prototypes in North America, also in Germany, of 5 miles an hour or more that will produce about 2 kilowatts per hour. Now it's not expected to replace completely one need for using electric on the grid, but it will tie into the grid and certainly reduce.
 
 [02:34:48] Art Bell:  
 All right, well that's not sufficient. You're talking, thank you, about efficient wind generation, and I think we've already said quite clearly tonight that that is probably right now the best economic alternative at about 3 cents per kilowatt-hour with the modern stuff. That's probably what we should be looking at first. Yes, Don.

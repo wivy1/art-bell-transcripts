@@ -146,7 +146,7 @@ The Russians had drilled to within a few hundred feet as of a couple years ago, 
 Right.
 
 [00:10:24] Richard C. Hoagland:  
-And they also use kerosene to basically lubricate the drill pipe. Can you imagine the world's worst oil spill? You have this pristine environment. You break through with your drill core, and you flood it with two miles of kerosene. So they were developing at JPL a totally new technology that would melt its way down through the ice, sealing the ice behind it, and then release a little submarine that would communicate by radio and cable back to the ground station up on the ice two miles above. Up until this year, after the magnetic anomaly that was found in the survey on January 18th of 2001 was found, an anomaly which is bigger than most known anomalies on Earth. All right. I could give you numbers, but everybody would glaze over, so I won't.
+And they also use kerosene to basically lubricate the drill pipe. Can you imagine the world's worst oil spill? You have this pristine environment. You break through with your drill core, and you flood it with 2 miles of kerosene. So they were developing at JPL a totally new technology that would melt its way down through the ice, sealing the ice behind it, and then release a little submarine that would communicate by radio and cable back to the ground station up on the ice 2 miles above. Up until this year, after the magnetic anomaly that was found in the survey on January 18th of 2001 was found, an anomaly which is bigger than most known anomalies on Earth. All right. I could give you numbers, but everybody would glaze over, so I won't.
 
 [00:11:18] Art Bell:  
 Thank you.
@@ -242,7 +242,7 @@ A very nice life could exist, and what it does is it melts the ice in a dome ove
 Got it.
 
 [00:15:19] Richard C. Hoagland:  
-So there's several thousand feet of clear air, or clear space between the lake surface and where the ice sheet begins, which is then two miles thick.
+So there's several thousand feet of clear air, or clear space between the lake surface and where the ice sheet begins, which is then 2 miles thick.
 
 [00:15:29] Art Bell:  
 Okay.
@@ -488,10 +488,10 @@ I know. I just tried to go through our link and I couldn't get to it.
 I mean, it's down in the last hour.
 
 [00:26:19] Richard C. Hoagland:  
-The last note, last ten minutes.
+The last note, last 10 minutes.
 
 [00:26:20] Art Bell:  
-Last ten minutes. I wonder if we knocked it down. I'm afraid we might have knocked it down.
+Last 10 minutes. I wonder if we knocked it down. I'm afraid we might have knocked it down.
 
 [00:26:26] Richard C. Hoagland:  
 Well, there are lots of other links. Go to Kent Steadman's site. You'll find all kinds of links through our site. All right, at "What is happening at the South Pole?" over at Enterprise, and you can assuage your curiosity. But anyway, let me decode what I think this email was about.

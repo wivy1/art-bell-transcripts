@@ -904,7 +904,7 @@ And he was talking-
 People don't know how much that is. That's a hell of a lot of power.
 
 [01:02:32] Philip Hoag:  
-Right, and I said, now let's just think about this for a minute. We're talking, at best case scenario, eight gallons of diesel fuel an hour.
+Right, and I said, now let's just think about this for a minute. We're talking, at best case scenario, 8 gallons of diesel fuel an hour.
 
 [01:02:42] Art Bell:  
 Right.

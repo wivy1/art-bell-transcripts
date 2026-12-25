@@ -455,7 +455,7 @@ Now, listen. I had a very interesting thing happen to me last year.
 Okay.
 
 [00:38:46] Caller 8 (Scott):  
-I was on a trip home from Florida, and I decided to visit Dealey Plaza. And I went up on the grassy knoll, right where Badge Man was seen. And I looked down on the ground, and I saw little pieces of broken glass. And then I looked to my right, and I saw a pipe sticking out of the ground. It's approximately two inches in diameter and about two inches in height out of the ground. It appeared to be something that was associated with water or something at one time.
+I was on a trip home from Florida, and I decided to visit Dealey Plaza. And I went up on the grassy knoll, right where Badge Man was seen. And I looked down on the ground, and I saw little pieces of broken glass. And then I looked to my right, and I saw a pipe sticking out of the ground. It's approximately 2 inches in diameter and about 2 inches in height out of the ground. It appeared to be something that was associated with water or something at one time.
 
 [00:39:22] Art Bell:  
 Yes.

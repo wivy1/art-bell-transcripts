@@ -211,7 +211,7 @@ A tofu turkey.
 Yes.
 
 [00:29:08] Art Bell:  
-A tofu turkey. I lived. I lived in the Orient for ten years. Do you know how much tofu I ate?
+A tofu turkey. I lived. I lived in the Orient for 10 years. Do you know how much tofu I ate?
 
 [00:29:15] Caller 3:  
 No,
@@ -766,7 +766,7 @@ Well, for me, in the beginning, things came spontaneously.
 How though?
 
 [00:56:37] Alan Vaughan:  
-Oh, feelings, impressions. Often somebody would say something, or I'd read something in the newspaper, and it would trigger a feeling of something's going to happen. And so there had. Now of course I, and also with dreams. You know, for thirty years I've studied dreams to see what prophetic elements they might contain, especially about my own life. And I've gotten really used to doing that. But now I find it's just a matter of focus. I tune into a person's energy, and I can sense things in their future. But I have to say, it's possible futures.
+Oh, feelings, impressions. Often somebody would say something, or I'd read something in the newspaper, and it would trigger a feeling of something's going to happen. And so there had. Now of course I, and also with dreams. You know, for 30 years I've studied dreams to see what prophetic elements they might contain, especially about my own life. And I've gotten really used to doing that. But now I find it's just a matter of focus. I tune into a person's energy, and I can sense things in their future. But I have to say, it's possible futures.
 
 [00:57:17] Art Bell:  
 Ah,
@@ -1462,7 +1462,7 @@ Yeah. Well, if you turn them off, I think that's a big help.
 Uh huh.
 
 [01:55:10] Alan Vaughan:  
-At any rate, I think we'll be able to handle that. My sense of the future is opposite the gloom and doom I hear so often. I've been reviewing predictions for thirty years. I spent time in the British Museum Library, New York Public Library, libraries in Germany, looking over books on prophecy, you know, back to the beginning of printing, and you see these cycles of everybody's predicting gloom and doom, and it's most of it's based on the Bible, the Book of Revelation, and so once somebody takes that as the expectation, and now all they're trying to do is figure out the exact date. You know, it's no longer prophetic. It's a logical thing, and it never works.
+At any rate, I think we'll be able to handle that. My sense of the future is opposite the gloom and doom I hear so often. I've been reviewing predictions for 30 years. I spent time in the British Museum Library, New York Public Library, libraries in Germany, looking over books on prophecy, you know, back to the beginning of printing, and you see these cycles of everybody's predicting gloom and doom, and it's most of it's based on the Bible, the Book of Revelation, and so once somebody takes that as the expectation, and now all they're trying to do is figure out the exact date. You know, it's no longer prophetic. It's a logical thing, and it never works.
 
 [01:56:00] Art Bell:  
 All right, not to go the other direction, but let's the ecology, our ecology. A lot of very interesting, worrisome things are occurring with our ecological system on Earth right we have unbelievable air pollution in many parts of the world, and when I say unbelievable, I was in Bangkok where about half the traffic cops have lung disease. I mean it's really that bad. Your eyes sting.

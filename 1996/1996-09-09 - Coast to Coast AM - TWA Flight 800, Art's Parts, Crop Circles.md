@@ -2016,7 +2016,7 @@ Wouldn't that be cool?
 Well, the-the The possibilities are endless, and
 
 [02:02:17] Caller 26 (Jenny):  
-Yeah, I was thinking you could lift heavy things too. Because, like, I was trying to lift my TV and weighs like seventy-five pounds. I was thinking, wow, if I had an anti-gravity thing, I could just press a button.
+Yeah, I was thinking you could lift heavy things too. Because, like, I was trying to lift my TV and weighs like 75 pounds. I was thinking, wow, if I had an anti-gravity thing, I could just press a button.
 
 [02:02:27] Art Bell:  
 An anti-gravity bed would make you a multi-billionaire.

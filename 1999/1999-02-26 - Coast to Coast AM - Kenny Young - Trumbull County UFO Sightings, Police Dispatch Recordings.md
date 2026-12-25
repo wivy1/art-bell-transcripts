@@ -1184,7 +1184,7 @@ Number one, a flying saucer coming down Sampson Drive. Now you have seen a star 
 Well, here we go. Now this is where I had some of the details from witness interviews back in '96, and I never ever considered a star explanation for this based upon the descriptive comments I received. That's why when I really started looking into this, I seriously considered a helicopter explanation.
 
 [00:56:03] Art Bell:  
-The other comment: fifty feet off the ground and large. Now that's not a star. I'm sorry, Kenny. I can't. I can't even continue. At least based on what I've heard to now, to even reasonably
+The other comment: 50 feet off the ground and large. Now that's not a star. I'm sorry, Kenny. I can't. I can't even continue. At least based on what I've heard to now, to even reasonably
 
 [00:56:19] Kenny Young:  
 Well, let's call it the way it is. You know, the star explanation is pretty well trounced right here.
@@ -1211,7 +1211,7 @@ To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial y
 That's exactly what it is. My guest is Kenny Young. He's a UFO investigator slash researcher, or the other way around. And what he has in his hands is hot as a firecracker. It is the entire unabridged, with the exception of two F words, I believe. The rest of the language stays in there. So be advised, there is language in what you're hearing. And it made sense to leave the bulk of it in. In fact, if I could have left the F words in, I probably would have. But. I guess I only want to invite so much trouble. You'll have to imagine where they were. We did edit those out, but a lot of other language remains in there. We'll get back to it in a moment. Don't you move!
 
 [01:00:20] Art Bell:  
-Wow! Look at that star coming down the street, fifty feet high. A star? You know what a star is, right? Star is the sun. Looks like a little pinpoint of light out there, except for our star, of course, which keeps us warm and does many other things. But look at that star, fifty feet off the ground. Kenny, welcome back.
+Wow! Look at that star coming down the street, 50 feet high. A star? You know what a star is, right? Star is the sun. Looks like a little pinpoint of light out there, except for our star, of course, which keeps us warm and does many other things. But look at that star, 50 feet off the ground. Kenny, welcome back.
 
 [01:00:43] Kenny Young:  
 Thank you, Art.
@@ -3863,7 +3863,7 @@ And still nothing from the FAA.
 So he was able to see the jet planes.
 
 [02:35:29] Caller 11:  
-Well, actually, that tower that he was standing in is about two miles to the due east of it, and I'm sure he would have seen any plane coming in or taking off from that airport.
+Well, actually, that tower that he was standing in is about 2 miles to the due east of it, and I'm sure he would have seen any plane coming in or taking off from that airport.
 
 [02:35:38] Kenny Young:  
 Yeah, right. I was thinking that if you had the you know the coherence to see a jet plane and contrast that with a star, he was also saying, "I see the stars, I see the jet planes, I see the UFOs."

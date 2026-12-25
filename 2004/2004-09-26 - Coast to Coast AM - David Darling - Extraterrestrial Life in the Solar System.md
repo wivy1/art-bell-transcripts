@@ -1607,7 +1607,7 @@ Oh, yes.
 [01:51:43] David Darling:  
 You haven't survived by always being nice.
 
-We're tribalistic. We're confrontational. We're really the most dangerous creature on the planet in many ways. You know, and we haven't changed. You know, not changed over the past ten thousand years, say. You know,
+We're tribalistic. We're confrontational. We're really the most dangerous creature on the planet in many ways. You know, and we haven't changed. You know, not changed over the past 10,000 years, say. You know,
 
 [01:51:58] Art Bell:  
 We are at war a lot.

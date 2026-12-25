@@ -2108,7 +2108,7 @@ Good morning. Gary, KSMA, Santa Maria, California.
 Yes, sir.
 
 [02:23:53] Caller 6 (Gary):  
-I'll make a short cogent statement here and see if Kevin agrees with me. According to the FTC and the FBI, and it only appeared about ten days ago, and it immediately disappeared off the national news. Cybercrime and identity theft has now exceeded the drug trade as far as profitability.
+I'll make a short cogent statement here and see if Kevin agrees with me. According to the FTC and the FBI, and it only appeared about 10 days ago, and it immediately disappeared off the national news. Cybercrime and identity theft has now exceeded the drug trade as far as profitability.
 
 [02:24:13] Art Bell:  
 Oh!

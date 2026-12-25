@@ -8,7 +8,7 @@
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:01:53] Art Bell:  
-You know what? If what we're doing these days with clones and creation of life and all the rest of it isn't enough to stand the hair on the back of your neck straight up, this photograph on my website right now, it is. This is one of the best or the worst, depending on your point of view, I always have to add, that I've ever seen. I mean, this is just raw stuff. It went up about ten minutes ahead of airtime, like most things. It's totally bad. I mean, this is again no reflection on this man's father. He believes it to be the image of his father, and he thinks there's no mistaking it. But I don't know, man. I look at that face, and again, no offense, sir, but we're talking pure evil here. This looks like pure evil to me. The real McCoy evil. You know, maybe it was just the fellow's attitude in life, the grumpiness. He said grumpiness. That's a pretty mild word. This is really bad. It's under what's new at `artbell.com` right now. You're going to want to take a look at this. Nothing as horrible as this photograph is. I just noticed something else about it. God, it's an evil-looking entity. It would appear to be at the top of a stairwell in what is said to be a remodeled area, and it looks like it's halfway through the wall. No, it's three quarters of the way through the wall on the visual side. The other quarter of it, I don't think you can see. I could be wrong about that, but it looks like it's part way through the wall or door, whatever is there at the top of this stairwell. This thing is pretty awful. In the world of awful, you know, it's like ten on a scale of ten. `www.artbell.com`. It will be the first item under what's new. Let me see. Yep, Dad's Ghost Appears in Photo is what you want to click on when you get there, and also check out the CD that allows you to actually own `ArtBell.com` as it rolls into its last 30 days of history, and there is a lot of history associated with this website. First time caller line, you are on the air. Hello.
+You know what? If what we're doing these days with clones and creation of life and all the rest of it isn't enough to stand the hair on the back of your neck straight up, this photograph on my website right now, it is. This is one of the best or the worst, depending on your point of view, I always have to add, that I've ever seen. I mean, this is just raw stuff. It went up about 10 minutes ahead of airtime, like most things. It's totally bad. I mean, this is again no reflection on this man's father. He believes it to be the image of his father, and he thinks there's no mistaking it. But I don't know, man. I look at that face, and again, no offense, sir, but we're talking pure evil here. This looks like pure evil to me. The real McCoy evil. You know, maybe it was just the fellow's attitude in life, the grumpiness. He said grumpiness. That's a pretty mild word. This is really bad. It's under what's new at `artbell.com` right now. You're going to want to take a look at this. Nothing as horrible as this photograph is. I just noticed something else about it. God, it's an evil-looking entity. It would appear to be at the top of a stairwell in what is said to be a remodeled area, and it looks like it's halfway through the wall. No, it's three quarters of the way through the wall on the visual side. The other quarter of it, I don't think you can see. I could be wrong about that, but it looks like it's part way through the wall or door, whatever is there at the top of this stairwell. This thing is pretty awful. In the world of awful, you know, it's like ten on a scale of ten. `www.artbell.com`. It will be the first item under what's new. Let me see. Yep, Dad's Ghost Appears in Photo is what you want to click on when you get there, and also check out the CD that allows you to actually own `ArtBell.com` as it rolls into its last 30 days of history, and there is a lot of history associated with this website. First time caller line, you are on the air. Hello.
 
 [00:04:04] Caller 1 (Paulette):  
 Well, hello.
@@ -440,7 +440,7 @@ You are aware, of course, that the British are finally going to release the secr
 Yes, right. But let me tell you what they were interested in. Probably, you see, the Rendlesham Forest comes right up to the perimeter of the base at RAF Woodbridge for the 78th Fighter Squadron. My squadron
 
 [00:20:23] Art Bell:  
-Says about ten seconds.
+Says about 10 seconds.
 
 [00:20:24] Caller 3:  
 Okay, the nuclear alert pad is there, and all the nuclear weapon storage facilities are on that side of the base.
@@ -1565,7 +1565,7 @@ That's right, and then somebody would say, "Well, how about night when you went 
 You needed work.
 
 [01:36:11] Chuck Barris:  
-You bet. So you know, I got that job, and then Dick and I became friends because Dick knew that you know that this was a life preserver to a certain extent, and we remained friends for I don't know, it's been almost fifty years, I guess, and that's where I was during that whole thing.
+You bet. So you know, I got that job, and then Dick and I became friends because Dick knew that you know that this was a life preserver to a certain extent, and we remained friends for I don't know, it's been almost 50 years, I guess, and that's where I was during that whole thing.
 
 [01:36:33] Art Bell:  
 You remember the game show scandals?
@@ -2075,7 +2075,7 @@ Hello, hello, hello.
 Yes, sir. Where are you?
 
 [02:08:27] Caller 9:  
-I'm in Fredericksburg, Virginia, below the Mason-Dixon line. There's four inches of snow in a cotton picking area. It is really colder than blue blazes. I don't believe I'm doing this, and my kids are going to be embarrassed when their 78-year-old dad are on the most eclectic radio show I have ever heard.
+I'm in Fredericksburg, Virginia, below the Mason-Dixon line. There's 4 inches of snow in a cotton picking area. It is really colder than blue blazes. I don't believe I'm doing this, and my kids are going to be embarrassed when their 78-year-old dad are on the most eclectic radio show I have ever heard.
 
 [02:08:45] Art Bell:  
 It is eclectic, sir.

@@ -79,7 +79,7 @@ So, it's not going to crash us, but it's the mothership coming back to get someb
 It's not going to crush us, but it's the mothership.
 
 [00:08:12] Caller 2:  
-Yeah, what it is is the two that people have been calling Satan and God for years have actually been doing real sin on us for the past two thousand years. All the gods before them were doing it, but these guys were just more successful. They're actually like prospectors or speculators from this planet X.
+Yeah, what it is is the two that people have been calling Satan and God for years have actually been doing real sin on us for the past 2,000 years. All the gods before them were doing it, but these guys were just more successful. They're actually like prospectors or speculators from this planet X.
 
 [00:08:27] Art Bell:  
 Yeah,
@@ -1383,7 +1383,7 @@ Oh my God! I mean, I couldn't make out the vehicles. It was twilight, and so my 
 My question again is: Was it at high speed?
 
 [01:09:36] Caller 18 (Lawrence):  
-Well, I'm thinking really high speed because they're like that at that distance and at those angles. They must have been going ten miles at a shot.
+Well, I'm thinking really high speed because they're like that at that distance and at those angles. They must have been going 10 miles at a shot.
 
 [01:09:46] Art Bell:  
 Okay. All right. I've got it. Well, what I would say is, if if that's what you had, you would have somebody inside that was jelly. Now, if they were a human, they would be just you know jelly. You can't make sharp turns going really fast without turning biological mass, as we understand it, pretty much into. Now, jelly is a rough term, but but you get the idea, right? Let's go here and see what we've got. Hello, on the phone. Hello. Yes. Hello.
@@ -2188,7 +2188,7 @@ And he, you know, he peeks out from the sleeping bag, and he said, "You know, I 
 It is a sad state of affairs that one has to imagine Bigfoot resorting to dumpster diving. But okay.
 
 [01:42:28] Caller 25 (Rory):  
-And I said, "Well, what did you do then?" He said, "Well, that's when I really broke out into a cold sweat, and just he said I curled myself up into a tiny little ball and prayed that nothing was going to happen to me." And he heard it walk away, and he waited like fifteen minutes and went running back inside the house, and this was like at the time when I talked to him, he was. This was like thirty years before. I mean, thirty years ago, and he said from that point on, he's never been out camping ever since.
+And I said, "Well, what did you do then?" He said, "Well, that's when I really broke out into a cold sweat, and just he said I curled myself up into a tiny little ball and prayed that nothing was going to happen to me." And he heard it walk away, and he waited like 15 minutes and went running back inside the house, and this was like at the time when I talked to him, he was. This was like thirty years before. I mean, thirty years ago, and he said from that point on, he's never been out camping ever since.
 
 [01:43:05] Art Bell:  
 I see. Well, you know, I think that that Bigfoot is reduced to that, and if it is, there needs to be some sort of government program to help him out in some way. I mean, Bigfoot dumpster diving? Oh, please. Let's go on the phone to Texas. Hello.
@@ -2806,7 +2806,7 @@ If he were here, I would like to ask him to hold out his hand and look at that h
 Yes.
 
 [02:17:42] Caller 33 (John):  
-Explain to me how that handful of nothing is going to create a universe out of itself. Everything around us, the entire universe, it created itself from nothing. Something had to create it, and if he would say, "Well, it took trillions and trillions of years," then I was going to say, "If I fly up in an airplane and at ten thousand feet and throw a deck of cards out, what are the odds against that deck of cards at ten thousand feet landing back on the ground, perfectly stacked, neatly, all suits in order, in numerical order? I mean, what trillions and zillions to one? So much more."
+Explain to me how that handful of nothing is going to create a universe out of itself. Everything around us, the entire universe, it created itself from nothing. Something had to create it, and if he would say, "Well, it took trillions and trillions of years," then I was going to say, "If I fly up in an airplane and at 10,000 feet and throw a deck of cards out, what are the odds against that deck of cards at 10,000 feet landing back on the ground, perfectly stacked, neatly, all suits in order, in numerical order? I mean, what trillions and zillions to one? So much more."
 
 [02:18:25] Art Bell:  
 Yeah, I do get what you're saying, and you might have been a worthy opponent for Matt. and I'm so sorry. I, you know that the show is ending, and there's not much I can do about it. I'm just shocked. I'm shocked that we didn't get a better opposition from Matt. Aren't you?

@@ -453,7 +453,7 @@ Okay, and then up and down straight line at another point?
 It should not. It should not. No.
 
 [00:48:32] Caller 8 (Todd):  
-Okay, so well, everybody that's in Portland, Southwest Washington, probably not Eugene and Salem. They're kind of cloudy right now, but go on outside if they can handle the fifty mile an hour east winds.
+Okay, so well, everybody that's in Portland, Southwest Washington, probably not Eugene and Salem. They're kind of cloudy right now, but go on outside if they can handle the 50 mile an hour east winds.
 
 [00:48:41] Art Bell:  
 What? You're having 50 mile an hour winds?
@@ -1811,7 +1811,7 @@ Yeah, but you see, if they're shot down again, then it changes into a major situ
 But Charlie, Charlie, Charlie, the word is going to be. Now the president knew they were going down, and he did nothing. And I mean, he's going to really take some pretty hard raps.
 
 [01:58:39] Caller 25 (Charlie):  
-Well, first of all, I do not think that Castro is that stupid. I'd be, I mean, Castro's been in office for thirty years, and you, you do not, you do not stay in power that long being that stupid.
+Well, first of all, I do not think that Castro is that stupid. I'd be, I mean, Castro's been in office for 30 years, and you, you do not, you do not stay in power that long being that stupid.
 
 [01:58:50] Art Bell:  
 Oh, come on!
@@ -2584,7 +2584,7 @@ That you can see like in the side of the mountain or something.
 Right.
 
 [02:31:40] Caller 36:  
-They were they could never explain how you could see the tree standing upright at different heights, like there was layers of the earth, you know, fifty, sixty feet.
+They were they could never explain how you could see the tree standing upright at different heights, like there was layers of the earth, you know, 50, 60 feet.
 
 [02:31:50] Art Bell:  
 Sure, sure.
@@ -3058,7 +3058,7 @@ Art, bus driver Dave up here in Seattle.
 Hello there. What's going on?
 
 [02:55:39] Caller 44 (Dave):  
-Oh, not a whole lot. I was listening to all this conspiracy stuff on Masonry here tonight, and I've been a Mason for twenty five years.
+Oh, not a whole lot. I was listening to all this conspiracy stuff on Masonry here tonight, and I've been a Mason for 25 years.
 
 [02:55:48] Art Bell:  
 Bet you're not ninety nine degree though.

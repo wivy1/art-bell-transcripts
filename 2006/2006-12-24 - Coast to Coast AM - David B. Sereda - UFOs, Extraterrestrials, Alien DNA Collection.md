@@ -29,7 +29,7 @@ In 1978, I had a vivid vision that the United States had a major base on the moo
 Well, buddy, I sure hope you're right.
 
 [00:17:33] Caller 1 (Ed):  
-Art, I use Ed because it's part of my last name, but this is Suliman, the world event psychic. And blessings to you and your family, and may you always be safe. And let all your listeners pray for this peace in the next seventy-two hours because we surely need it. God bless you, Art.
+Art, I use Ed because it's part of my last name, but this is Suliman, the world event psychic. And blessings to you and your family, and may you always be safe. And let all your listeners pray for this peace in the next 72 hours because we surely need it. God bless you, Art.
 
 [00:17:52] Art Bell:  
 Take care, my friend. Well, maybe it will come true. Who knows? Who knows? There could be. and that's really kind of what we're going to be talking about when we get our guest here-a kind of a singularity that would occur, a sort of a, a moment of epiphany when we realize that what we are doing and what we're doing to our planet may be the wrong direction. And who knows, Roger in Nebraska, maybe he knows. Hi, Roger.
@@ -89,7 +89,7 @@ First, I want to wish you and yours the very merriest of Christmases and a happy
 Thank you.
 
 [00:23:23] Caller 3 (David):  
-Then I want to tell you, I spent thirty years in the United States Air Force, two tours at Clark, and I listen to you regularly. And I think if you want to see something amazing, you need to go from Manila out to the area of Clark Air Base, which the bus takes you through the jungle. At five hundred feet off of the roadway is a native village. At Baguio, the South China Seas are wonderful too.
+Then I want to tell you, I spent 30 years in the United States Air Force, two tours at Clark, and I listen to you regularly. And I think if you want to see something amazing, you need to go from Manila out to the area of Clark Air Base, which the bus takes you through the jungle. At 500 feet off of the roadway is a native village. At Baguio, the South China Seas are wonderful too.
 
 [00:23:53] Art Bell:  
 Been there, done that.
@@ -1242,10 +1242,10 @@ Did you see the mothership? I mean, what did the mothership look like? Did you s
 Yes, I could see it. It was. It appeared to be round. I could not see from one end to the other. I could only see the part that was directly above me. and it had geometrical shapes on the bottom of it. I couldn't see like one direct port or anything, but it looked like almost like there were buildings coming down off of the bottom.
 
 [02:26:10] David B. Sereda:  
-Ten miles long. Ten miles away.
+10 miles long. 10 miles away.
 
 [02:26:13] Caller 16 (April):  
-Ten. It was. It was circular, and it was probably at least ten miles, because they flew it over before the sun came up. Because had the sun been up, it would have cast such a monstrous shadow that everybody would have known what was going on. But it flew over right before the sun came up, and then right after it took the water out of the mountains, it flew away, and then the sun came up, and it was just gone. I mean, it headed in the direction of Las Vegas, and I mean, it was absolutely unbelievable to me.
+Ten. It was. It was circular, and it was probably at least 10 miles, because they flew it over before the sun came up. Because had the sun been up, it would have cast such a monstrous shadow that everybody would have known what was going on. But it flew over right before the sun came up, and then right after it took the water out of the mountains, it flew away, and then the sun came up, and it was just gone. I mean, it headed in the direction of Las Vegas, and I mean, it was absolutely unbelievable to me.
 
 [02:26:50] David B. Sereda:  
 Oh my God!

@@ -40,7 +40,7 @@ Last year, just about a year ago, a little over a year ago, we did a presentatio
 Right.
 
 [00:04:11] Richard C. Hoagland:  
-I did not go to Ohio State, but I wanted to get that in. But more important, it was the home, Art, of the first private SETI project, the search for extraterrestrial intelligence. There's a radio astronomer there who's been running basically in a cow pasture now turning into a golf course, a radio antenna listening out up into the dark for radio signals from somebody who might be out there, and he's been doing it very quietly with a small amount of funds for almost thirty years. So it was fitting that last year we made our first presentation on our expanding investigation of the moon and possible artifacts there at Ohio State.
+I did not go to Ohio State, but I wanted to get that in. But more important, it was the home, Art, of the first private SETI project, the search for extraterrestrial intelligence. There's a radio astronomer there who's been running basically in a cow pasture now turning into a golf course, a radio antenna listening out up into the dark for radio signals from somebody who might be out there, and he's been doing it very quietly with a small amount of funds for almost 30 years. So it was fitting that last year we made our first presentation on our expanding investigation of the moon and possible artifacts there at Ohio State.
 
 [00:04:51] Art Bell:  
 Well, I should say so, and my recollection is the greeting was great.
@@ -733,7 +733,7 @@ Oh, but you don't turn it on, and you don't rarely drop it when it's on.
 No, you don't.
 
 [00:45:11] Richard C. Hoagland:  
-Okay. Anyway, that was the so-called fear, but it's kind of belied by the fact that we've been using this kind of technology for thirty years, and previous missions had been more primitive.
+Okay. Anyway, that was the so-called fear, but it's kind of belied by the fact that we've been using this kind of technology for 30 years, and previous missions had been more primitive.
 
 I mean, you know, the bolts and the shocks and the art of getting better at doing this stuff. When you begin, you're less good at something than when you are in the middle, right?
 
@@ -1119,7 +1119,7 @@ Well, scientists in some ways are not totally dissimilar to religious fanatics.
 [01:06:46] Richard C. Hoagland:  
 Amazing you should notice that. And the fact that NASA has been run by scientists for the last 30 years, with an absolute aggressive abhorrence of letting the democratization winds of ordinary folks from the outside ever intrude on NASA policy at high or mid levels.
 
-You know what I'm basically painting here is where a few have made decisions for the many, in in a manner in which Thomas Jefferson I'm sure is spinning in his grave tonight, because the upside of walking into these ruins of of basically reading the libraries, of putting this extraordinary legacy to use for the benefit of Americans and all mankind, we have paid dearly for thirty years of retarded information and lack of progress in so many fields. Given even a look at one of the so-called books in this library, of which there have to be many, because you can't build the kind of civilization that we seem to be seeing in terms of these ruins without incredible long-term recording and preservation of information, i.e., libraries.
+You know what I'm basically painting here is where a few have made decisions for the many, in in a manner in which Thomas Jefferson I'm sure is spinning in his grave tonight, because the upside of walking into these ruins of of basically reading the libraries, of putting this extraordinary legacy to use for the benefit of Americans and all mankind, we have paid dearly for 30 years of retarded information and lack of progress in so many fields. Given even a look at one of the so-called books in this library, of which there have to be many, because you can't build the kind of civilization that we seem to be seeing in terms of these ruins without incredible long-term recording and preservation of information, i.e., libraries.
 
 [01:07:49] Art Bell:  
 Sure. All right. So then, I guess that theory extends across from the remains, the ruins on Mars, to what you have now found on the moon.

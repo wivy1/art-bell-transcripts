@@ -441,7 +441,7 @@ Because you can't make money on free energy. Pretty-that's pretty much it, as fa
 Well, well, but but yep. Wouldn't they somehow be even if they wouldn't give it to the average person because they wouldn't have to pay the electric bill anymore? Wouldn't the government, in some application, be using it, or maybe they are?
 
 [00:52:16] James McCanney:  
-Well, now there again, that's what I think happened on our little northeast power outage up there. There was a base west of Ottawa, about thirty miles, that was doing a little Tesla experiment that day, and they
+Well, now there again, that's what I think happened on our little northeast power outage up there. There was a base west of Ottawa, about 30 miles, that was doing a little Tesla experiment that day, and they
 
 [00:52:29] Art Bell:  
 What
@@ -1352,7 +1352,7 @@ And then when it comes back down, it drops down to a negative hundred thousand v
 Mm-hmm.
 
 [02:03:12] James McCanney:  
-And this is your pipe that's sticking up in the air, two hundred feet, and around that you have basically a collecting tower. Once you've tapped into this, now you've got to deal with the power that starts to come down for free.
+And this is your pipe that's sticking up in the air, 200 feet, and around that you have basically a collecting tower. Once you've tapped into this, now you've got to deal with the power that starts to come down for free.
 
 [02:03:28] Art Bell:  
 All right, here's here's here's my question, James. Why haven't you, or somebody who you've been able to engage and believe all of this, built something like this to demonstrate it, or is that a good way to get yourself killed?
@@ -1564,7 +1564,7 @@ Well, if for example, if we had passed through the tail of Hale-Bopp,
 Yes,
 
 [02:22:20] James McCanney:  
-It would take it would have taken us about twenty days. Now, if you spend that amount of time in a comet tail, you're going to absorb whatever whatever is there. And now, astronomers like to point out, for example, that Earth passed through Halley's comet tail in 1910. But like I say, Halley's comet is a little poof ball. It's a little nothing. I'm talking about a big comet.
+It would take it would have taken us about 20 days. Now, if you spend that amount of time in a comet tail, you're going to absorb whatever whatever is there. And now, astronomers like to point out, for example, that Earth passed through Halley's comet tail in 1910. But like I say, Halley's comet is a little poof ball. It's a little nothing. I'm talking about a big comet.
 
 [02:22:44] Art Bell:  
 All right, but what is what is but what is the assumption that that oil got deposited here or created a condition that made the oil here? What do you say?

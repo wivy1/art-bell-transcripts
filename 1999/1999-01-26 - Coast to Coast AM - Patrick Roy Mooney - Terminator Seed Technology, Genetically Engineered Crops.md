@@ -1392,7 +1392,7 @@ Yeah.
 But I mean, is there going to be some kind of a civil action or some kind of a legal thing? Group of people to protest this? I mean, I don't think the Sierra Club's going to go that far.
 
 [01:54:37] Patrick Roy Mooney:  
-Well, they might. There's certainly growing opposition to it. I've been amazed. I've been in this kind of work for about thirty years, and I've never seen a stronger reaction to something against something than I have to the Terminator, including from the U.S. government itself. I must say that we've had overtures from very senior officials in the Department of Agriculture, very close to the secretary, who've asked us to come to meetings now to talk about it.
+Well, they might. There's certainly growing opposition to it. I've been amazed. I've been in this kind of work for about 30 years, and I've never seen a stronger reaction to something against something than I have to the Terminator, including from the U.S. government itself. I must say that we've had overtures from very senior officials in the Department of Agriculture, very close to the secretary, who've asked us to come to meetings now to talk about it.
 
 [01:55:01] Art Bell:  
 And you know why? Because there actually are some good people in government, even though you tend to think when you look at the headlines every day that they're all a bunch of thieves and crooks.

@@ -172,7 +172,7 @@ The folks at UFO Facts World Report want to thank all of you out there because t
 Find out what's happening at the government level and what's happening worldwide. Call 1-800-830-9830. Operators are ready for your call 24 hours a day. Let me give the number again. It's 1-800-830-9830. Or send a check for $19.95 to UFO Facts Report, or just UFO Facts, actually, Post Office Box 2757, Anaheim, California, ZIP code 92814. Your UFO Facts World Report newsletter carries an unconditional money-back guarantee from the publishers. Again, 1-800-830-9830.
 
 [00:18:58] Art Bell:  
-Back now to John Ronner. John, John, I'm not sure how to approach this. There is something that I call the quickening. Maybe it's real. Maybe it's not. I've done, you know, I've been doing talk radio for about ten years now.
+Back now to John Ronner. John, John, I'm not sure how to approach this. There is something that I call the quickening. Maybe it's real. Maybe it's not. I've done, you know, I've been doing talk radio for about 10 years now.
 
 [00:19:15] John Ronner:  
 Have you?
@@ -245,7 +245,7 @@ From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 Now again, here I am. Hi everybody. Back to John Ronner in just one moment.
 
 [00:27:19] Art Bell:  
-And John, we're back on again. As I was saying, I've done this for ten years, John, and I find that I'm going to continue to examine the kinds of areas that I have been for years now with shows like this one, because I think whether it's extraterrestrial visitors, and the question is whether there is life elsewhere, which to me has always seemed probable, or we're talking about life after death, these are probably two of the most important questions mankind strives for as long as he is alive to answer. I mean, they really are, and so I'll keep examining them. And I'm sure that you've had plenty of people come after you too in your time, kind of chuckling and laughing, and you know, it's an easy, cheap shot.
+And John, we're back on again. As I was saying, I've done this for 10 years, John, and I find that I'm going to continue to examine the kinds of areas that I have been for years now with shows like this one, because I think whether it's extraterrestrial visitors, and the question is whether there is life elsewhere, which to me has always seemed probable, or we're talking about life after death, these are probably two of the most important questions mankind strives for as long as he is alive to answer. I mean, they really are, and so I'll keep examining them. And I'm sure that you've had plenty of people come after you too in your time, kind of chuckling and laughing, and you know, it's an easy, cheap shot.
 
 [00:28:06] John Ronner:  
 Well, the existential questions are always going to be with us, and we've really got a choice of universes here. If the materialists are right, then we live in a meaningless, accidental universe, and all of our spiritual lessons which we have learned at great cost over our lifespans are for naught. It makes no difference at all.

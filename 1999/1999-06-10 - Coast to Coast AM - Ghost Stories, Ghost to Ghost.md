@@ -3171,7 +3171,7 @@ So people could pass through if there was a fire. Well, this door was right adja
 Yes.
 
 [03:06:50] Caller 26 (Sterling):  
-There's nothing out of place, nothing going on. You'd shut the door, and then you're standing six inches from the door, and the doorknob's rattling back and forth, the door's banging in the latch, kind of a loose fitting door, you know, and they're just it's just going bang bang bang bang bang bang.
+There's nothing out of place, nothing going on. You'd shut the door, and then you're standing 6 inches from the door, and the doorknob's rattling back and forth, the door's banging in the latch, kind of a loose fitting door, you know, and they're just it's just going bang bang bang bang bang bang.
 
 [03:07:07] Art Bell:  
 Oh man!

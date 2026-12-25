@@ -974,7 +974,7 @@ Okay. I'm actually up late here studying for an astronomy final that I have tomo
 All right. Well, the first question: Why keep it a secret? I think that there's plenty of good reason for Roswell, for example, to have been kept secret. And then secrets have a way of maintaining themselves. And I think that might account for why it is still a secret today. That's just my guess. They sort of you know once it's like a lie, once you begin telling it, you got to keep telling it, or you've got to explain how come you told it in the first place.
 
 [01:47:06] Jim Marrs:  
-That's right. If they come out now and try to say yes, something very unusual did fall near Roswell, then they got the next question is well why have you lied to us for fifty years? But again, let me say the most straightforward answer to that question about secrecy is that there's no question because the documents clearly show that the group in charge of all this is the U.S. military, and the military would view UFOs and spacecraft and all like that as advanced technology, and any advanced technology would therefore be considered potential weaponry, and therefore they got to keep it secret because they've been doing that for the last fifty or hundred years.
+That's right. If they come out now and try to say yes, something very unusual did fall near Roswell, then they got the next question is well why have you lied to us for 50 years? But again, let me say the most straightforward answer to that question about secrecy is that there's no question because the documents clearly show that the group in charge of all this is the U.S. military, and the military would view UFOs and spacecraft and all like that as advanced technology, and any advanced technology would therefore be considered potential weaponry, and therefore they got to keep it secret because they've been doing that for the last fifty or hundred years.
 
 [01:47:45] Art Bell:  
 Okay, and you know they say the Cold War is over. I have great reservations about that.
@@ -1196,7 +1196,7 @@ That's their mindset. Their mindset is is that I live in reality and you don't. 
 Boy, is that true?
 
 [02:07:30] Jim Marrs:  
-Absolutely true. I come from the media. I worked in it for thirty years, and I can tell you that's exactly the way it is.
+Absolutely true. I come from the media. I worked in it for 30 years, and I can tell you that's exactly the way it is.
 
 [02:07:37] Art Bell:  
 East of the Rockies, you're on the air with Jim Marrs. Hi.

@@ -1337,7 +1337,7 @@ Yeah, quite an incredible. The first time it's ever happened to me.
 When was this?
 
 [01:16:47] David John Oates:  
-This was just before Christmas of last year. Of last year, so about two months ago. And I have a very high house. I live on top of a mountain top. I've got five acres of land. I can see right down to the ocean, and I've got a large valley in front of my house, and I can see to the mountain range along the top. And my kids were outside in the jacuzzi.
+This was just before Christmas of last year. Of last year, so about two months ago. And I have a very high house. I live on top of a mountain top. I've got 5 acres of land. I can see right down to the ocean, and I've got a large valley in front of my house, and I can see to the mountain range along the top. And my kids were outside in the jacuzzi.
 
 [01:17:12] Art Bell:  
 David, David, David, hold on a second. I just realized I didn't do my commercials, so let's hang the audience up right there.

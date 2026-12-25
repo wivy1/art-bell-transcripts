@@ -1229,7 +1229,7 @@ But that's
 I mean, is it the kind of thing where do I want to fly over the pole today?
 
 [01:41:15] Ramon E. Lopez:  
-That is right. That is where people will start to look for space weather as there's more and more of these flights, and you know, I in fact, I would advise people who are taking a flight from New York to Beijing to take a look and see if there's there's any expected activity because they may find themselves grounded in Tokyo for ten hours while you know because the plane had to divert.
+That is right. That is where people will start to look for space weather as there's more and more of these flights, and you know, I in fact, I would advise people who are taking a flight from New York to Beijing to take a look and see if there's there's any expected activity because they may find themselves grounded in Tokyo for 10 hours while you know because the plane had to divert.
 
 [01:41:38] Art Bell:  
 How frequently does that happen now?

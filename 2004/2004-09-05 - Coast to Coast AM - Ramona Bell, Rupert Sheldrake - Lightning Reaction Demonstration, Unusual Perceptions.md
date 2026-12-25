@@ -130,10 +130,10 @@ I think we have some. I really do. We've since had a new roof put on. A crew cam
 That's good.
 
 [00:29:45] Caller 3 (Zane):  
-But the general manager of our station, right after the storm, made it from the emergency operations center, which was quite the harrowing journey, as he related to us, with all the debris from the mobile homes littering the roads, getting here, what would have taken about twenty minutes ended up taking close to an hour, just to get to the station. They got us on the air and then proceeded to stay here about eighteen hours straight with our news director, because none of the other staff could make it in at that time.
+But the general manager of our station, right after the storm, made it from the emergency operations center, which was quite the harrowing journey, as he related to us, with all the debris from the mobile homes littering the roads, getting here, what would have taken about 20 minutes ended up taking close to an hour, just to get to the station. They got us on the air and then proceeded to stay here about 18 hours straight with our news director, because none of the other staff could make it in at that time.
 
 [00:30:18] Art Bell:  
-Well, running a radio station is indeed, thank you, a very a demanding demanding would be the right word thing to do, and running it without a roof would be a worrisome thing to do. Can you imagine all that electronics suddenly exposed to the weather and the hurricane? Yikes! Have kind of an interesting story for you. Our main automation computer at KNYE here in Pahrump. We lost the disk drive Friday night at five o'clock. That was this last Friday night at five o'clock. And for those who know about such things, this drive was like on its last legs. I guess a bearing had gone or something, you know. The drive was dead, blue screen. The whole thing. I thought heart attack. And so what we did was we managed to ghost the what was on the one drive, nursed it out of there, and got it onto a new drive in I don't know about ten hours, you know, from start to finish. But oh my God, what a job! And of course, had we not made it, that would have been an excruciating three to four days of reprogramming. So that's what I was doing Friday night, all the night long. West of the Rockies, you're on the air. Hello. Hello. Hello.
+Well, running a radio station is indeed, thank you, a very a demanding demanding would be the right word thing to do, and running it without a roof would be a worrisome thing to do. Can you imagine all that electronics suddenly exposed to the weather and the hurricane? Yikes! Have kind of an interesting story for you. Our main automation computer at KNYE here in Pahrump. We lost the disk drive Friday night at five o'clock. That was this last Friday night at five o'clock. And for those who know about such things, this drive was like on its last legs. I guess a bearing had gone or something, you know. The drive was dead, blue screen. The whole thing. I thought heart attack. And so what we did was we managed to ghost the what was on the one drive, nursed it out of there, and got it onto a new drive in I don't know about 10 hours, you know, from start to finish. But oh my God, what a job! And of course, had we not made it, that would have been an excruciating three to four days of reprogramming. So that's what I was doing Friday night, all the night long. West of the Rockies, you're on the air. Hello. Hello. Hello.
 
 [00:31:43] Caller 4:  
 Is this Art?
@@ -355,7 +355,7 @@ Okay, they were doing some several different types of zigzags, patterns that are
 And were they producing dirty little chemtrails behind them?
 
 [00:41:28] Caller 8 (Richard):  
-Yeah, that's what it looked like. It was kind of not like a deep, real high contrail like you find about thirty thousand feet. These are running about twenty twenty five thousand feet. And
+Yeah, that's what it looked like. It was kind of not like a deep, real high contrail like you find about 30,000 feet. These are running about twenty twenty five thousand feet. And
 
 [00:41:38] Art Bell:  
 Then did the sky begin to mist up a little bit? And they did the did clouds form from this these patterns?
@@ -670,7 +670,7 @@ So but in in fifth, so only 15% did it fail. If you add in all the results toget
 And that's and you believe that is telepathy.
 
 [01:13:43] Rupert Sheldrake:  
-Well, that's the only possible explanation. I mean, it seems to be the dogs responding to the owner's intentions from a distance of at least five miles, and in some cases forty or fifty. There's no other possible explanation. Skeptics tested this dog at my invitation and got the same results. And robust, repeatable effect.
+Well, that's the only possible explanation. I mean, it seems to be the dogs responding to the owner's intentions from a distance of at least 5 miles, and in some cases forty or fifty. There's no other possible explanation. Skeptics tested this dog at my invitation and got the same results. And robust, repeatable effect.
 
 [01:14:04] Art Bell:  
 Yes, and what was the skeptics' reaction?

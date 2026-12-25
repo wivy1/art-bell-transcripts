@@ -101,7 +101,7 @@ When the When the Berlin Wall came down and the Soviet Union collapsed, we all w
 That's right. We're talking about the proliferation of nuclear weapons and nuclear materials. Nuclear materials are proliferating every which way. A lot of it from the former Soviet Union. There, for example, 4.4 pounds of highly enriched uranium that are missing from the Russian stockpile, and no matter how many times we ask the Russians to account for all their enriched uranium, there's four pounds of unaccounted-for enriched uranium that's missing.
 
 [00:11:32] Art Bell:  
-Four pounds. Four pounds.
+4 pounds. 4 pounds.
 
 [00:11:33] Michio Kaku:  
 Now that's not enough for an atomic bomb yet. To get an atomic bomb, you have to get 10 to 20 pounds of highly enriched uranium. But it's not comforting knowing that weapons-grade materials now, not just ordinary reactor grade or hospital grade, but highly enriched uranium. Some of it is unaccounted for in in Russia.

@@ -3119,7 +3119,7 @@ Yeah, but I mean, you're you're working with a loved one. You're working with so
 I always kind of thought I always kind of thought that morticians and those who worked around them put on one face, one obvious face for the relatives who are grieving, and had a very very different attitude when they were doing their everyday work. I mean, you literally cannot go through every day depressed and sad and grieving. So there's got to be a different kind of atmosphere.
 
 [02:26:49] Caller 22 (Dave):  
-Well, no, Art, I have to disagree because it's never that we're depressed. It's just that it's very serious, and you can never. The man I work for has been doing this for over fifty years.
+Well, no, Art, I have to disagree because it's never that we're depressed. It's just that it's very serious, and you can never. The man I work for has been doing this for over 50 years.
 
 [02:27:00] Art Bell:  
 Yes,

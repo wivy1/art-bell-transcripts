@@ -2598,7 +2598,7 @@ Oh yeah.
 [02:50:26] Art Bell:  
 All right, sir. Thank you very much for the call. Even in the military, these stories come from across the board.
 
-Dear Art, I have a ghost story I'd like to share with your listeners. My grandmother had lived with my family for over ten years. At age eighty-four, was very much in control of her mental faculties. In January of '72, she passed away several months following a massive stroke. In her last days, she lost lucidity, and would frequently cry out that she was dead, breaking down into mournful sobbing.
+Dear Art, I have a ghost story I'd like to share with your listeners. My grandmother had lived with my family for over 10 years. At age eighty-four, was very much in control of her mental faculties. In January of '72, she passed away several months following a massive stroke. In her last days, she lost lucidity, and would frequently cry out that she was dead, breaking down into mournful sobbing.
 
 Two nights after Grandma's funeral, my brother and I sat awake in our beds, rehashing the day's events, as was customary for us before falling off to sleep. From my grandmother's now vacant room, there came a knocking noise, the familiar creak of her closet door. Spellbound, we strained for the slightest sound. A minute later, the unmistakable sound of my grandmother's slippered feet, shuffling on the tiled floor, grew louder as they approached the threshold of our opened door from the adjoining hallway. We were completely speechless. I'm sure my facial expression matched my brother's pop-eyed look.
 
@@ -2962,7 +2962,7 @@ In 1976, I was on a National Outdoor Leadership Mountaineering School in the Win
 Yes, sir.
 
 [03:17:49] Caller 47 (David):  
-And it's an ancient range, and Indians have lived there for thousands of years. After about twenty five days on this trip in these remote areas, me and my camp partner had just finished dinner. We needed some water for our tea. It was really dark, and we set off for the river. And it was only about thirty feet away. We started down the small trail and could hear the babbling sounds coming from the river, just a few feet away.
+And it's an ancient range, and Indians have lived there for thousands of years. After about 25 days on this trip in these remote areas, me and my camp partner had just finished dinner. We needed some water for our tea. It was really dark, and we set off for the river. And it was only about thirty feet away. We started down the small trail and could hear the babbling sounds coming from the river, just a few feet away.
 
 Suddenly, it just grew pitch black, and the forest seemed to close in all around us. We could just make out vague shapes and dark apparitions, and the sounds of the water replaced by like a whooshing sound. Everything seemed to spiral around us, and like water going down a drain. It scares me now just to think about it. All my energy seemed to drain away from my body, and I remember falling over forest branches, and everything seemed to have an oozy, formless, and kind of black quality.
 

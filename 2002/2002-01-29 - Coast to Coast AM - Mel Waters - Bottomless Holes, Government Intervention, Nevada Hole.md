@@ -419,7 +419,7 @@ We did have a Forest Service ranger seen- had seen a female up on the tower that
 Really?
 
 [00:35:53] Caller 5:  
-And we- I mean, there's multiple sightings in this area. There are some homes about ten miles down below. They're very shy humans. I believe that they can smell like gunpowder for guns and items like that.
+And we- I mean, there's multiple sightings in this area. There are some homes about 10 miles down below. They're very shy humans. I believe that they can smell like gunpowder for guns and items like that.
 
 [00:36:05] Art Bell:  
 All right, in the subject header of the email that you send me, because I get a lot of emails, sir, put something like Bigfoot researcher or something like that.
@@ -461,7 +461,7 @@ Oh, something that we feel is- we live in a very dense area along the Fox River,
 Just now?
 
 [00:37:16] Caller 6 (Leo):  
-Yeah, it was about ten minutes ago, and you never hear any footsteps. At one time, we heard a baby crying in the woods, and I mean we're-
+Yeah, it was about 10 minutes ago, and you never hear any footsteps. At one time, we heard a baby crying in the woods, and I mean we're-
 
 [00:37:24] Art Bell:  
 As in human baby?
@@ -809,7 +809,7 @@ Yeah, some people threw dead cattle out there. I had a little Mexican fellow tha
 And there was enough. The hole was big enough so that you could throw something down, and you wouldn't hear it cascading off the sides as it went down.
 
 [00:50:55] Mel Waters:  
-It was nine feet across and it had a retaining wall around the top of it, and the stone went down a bit. But as far as I can tell, as far as I can see,
+It was 9 feet across and it had a retaining wall around the top of it, and the stone went down a bit. But as far as I can tell, as far as I can see,
 
 [00:51:04] Art Bell:  
 No splash, no crash, no bang, nothing.
@@ -830,7 +830,7 @@ Yeah.
 Oh, I don't know. Maybe further than I can see, it tapered. I had no idea, but I figure if something tapered, eventually tapers down to nothing, and things start collecting.
 
 [00:51:25] Art Bell:  
-Well, nine feet in diameter-that's a big hole.
+Well, 9 feet in diameter-that's a big hole.
 
 [00:51:27] Mel Waters:  
 That's a good-sized hole. That three with three yards across-that's more than the average human being is standing up.
@@ -2057,7 +2057,7 @@ Wide,
 9 feet in diameter.
 
 [01:39:44] Mel Waters:  
-Nine feet in diameter. This one had a metal collar around it.
+9 feet in diameter. This one had a metal collar around it.
 
 [01:39:49] Art Bell:  
 A metal collar?
@@ -2069,7 +2069,7 @@ Metal, solid metal collar.
 It rose from how
 
 [01:39:54] Mel Waters:  
-Two feet high and about two feet deep. Metal collar, and it had some notches in it that you could look like, in my estimation, you could make something with it, you know, to lock it in place. It could possibly be like a locking collar.
+2 feet high and about 2 feet deep. Metal collar, and it had some notches in it that you could look like, in my estimation, you could make something with it, you know, to lock it in place. It could possibly be like a locking collar.
 
 [01:40:11] Art Bell:  
 You mean something was? It looked, in other words, it looked like something intended to lock to it from above.
@@ -2846,7 +2846,7 @@ Anyway, so we got this gel, and guys good with a knife here, and he kind of is a
 Yeah,
 
 [02:18:07] Mel Waters:  
-I say it's about as big as the sheep's cavity. I don't know, two feet long.
+I say it's about as big as the sheep's cavity. I don't know, 2 feet long.
 
 [02:18:12] Art Bell:  
 In other words, the tumor was almost taking up the entire inside of the oh okay, so you got this tumor,

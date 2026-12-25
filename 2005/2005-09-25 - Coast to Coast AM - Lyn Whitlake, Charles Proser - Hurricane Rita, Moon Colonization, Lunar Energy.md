@@ -800,7 +800,7 @@ Right.
 Why aren't we doing that, Chip?
 
 [01:13:20] Charles Proser:  
-Cost to orbit. Now, cost to orbit is is what NASA has not made any gains of in the last forty years.
+Cost to orbit. Now, cost to orbit is is what NASA has not made any gains of in the last 40 years.
 
 [01:13:31] Art Bell:  
 It still costs a whole lot of money per pound or whatever to orbit.
@@ -1784,7 +1784,7 @@ One thing that concerned me was, is if some scientists out there had gathered to
 Yeah, that's a good point. How much breathable, sustainable air do we have left? Is probably a better question. There's a lot of air up there, but.
 
 [02:17:52] Caller 13 (Paul):  
-So I've been thinking about this for years now, Art. After ten years of listening, pretty much every night, I see these big cones going from each country, each wealthy country, up into outer space to their own base, to their own hotels, to their own colonies. I also see us in the oceans, growing our food on the water, since that's more surface, and putting solar desalination and hydrogen plants around the coastlines of all the continents to pipe in not only hydrogen for fuel, but to get it from solar means out in the ocean and pipe in clean desalinated water for consumption at the same time. And unfortunately, the people in current control of the power, the oil companies and the banks, they'll have to have a large investment in such a project for it to even be passed.
+So I've been thinking about this for years now, Art. After 10 years of listening, pretty much every night, I see these big cones going from each country, each wealthy country, up into outer space to their own base, to their own hotels, to their own colonies. I also see us in the oceans, growing our food on the water, since that's more surface, and putting solar desalination and hydrogen plants around the coastlines of all the continents to pipe in not only hydrogen for fuel, but to get it from solar means out in the ocean and pipe in clean desalinated water for consumption at the same time. And unfortunately, the people in current control of the power, the oil companies and the banks, they'll have to have a large investment in such a project for it to even be passed.
 
 [02:18:38] Art Bell:  
 Well, that's right, and so they've got to see the end of their little fossil fuel empire and begin to invest. I guess that's when we'll know, Chip. When these large companies begin to invest in these kinds of things, we'll know we're close to the end. That'll be like the canary,

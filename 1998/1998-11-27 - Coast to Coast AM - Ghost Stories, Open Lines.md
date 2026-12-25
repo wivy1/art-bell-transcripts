@@ -1936,7 +1936,7 @@ Oh yeah, that's what we were hearing.
 I don't know if I could stay on board a ship like that.
 
 [02:06:18] Caller 18:  
-Well, there's oh, there's a lot more. Going up now. This is all on the Independence. Go up there to the bridge to go visit a couple friends of mine that I knew from high school that I knew were there, and I was telling them about these two experiences, and they said, "Oh, that's nothing." Oh yeah, there's more. And just as I said that, all the instruments were blinking, the standard compass that we have - a humongous compass, at least three feet in circumference-
+Well, there's oh, there's a lot more. Going up now. This is all on the Independence. Go up there to the bridge to go visit a couple friends of mine that I knew from high school that I knew were there, and I was telling them about these two experiences, and they said, "Oh, that's nothing." Oh yeah, there's more. And just as I said that, all the instruments were blinking, the standard compass that we have - a humongous compass, at least 3 feet in circumference-
 
 [02:06:45] Art Bell:  
 Yes, sir.
@@ -2818,7 +2818,7 @@ I'm a little nervous.
 Ah, that's all right. Relax.
 
 [03:05:04] Caller 28 (Mike):  
-About 14 months ago, me and my wife and my dog and my kid moved to a house. It's built in the '40s, and I showed my stepfather the basement, and I was standing about six feet away from him, and he was standing on the stairs, and I seen this apparition of a man walking behind him, going towards the back door. Now I didn't think anything of it at the time, but you know, half hour later I thought about it and said, "What was that?" And then I came home and went to the store one night. It was like two o'clock in the morning.
+About 14 months ago, me and my wife and my dog and my kid moved to a house. It's built in the '40s, and I showed my stepfather the basement, and I was standing about 6 feet away from him, and he was standing on the stairs, and I seen this apparition of a man walking behind him, going towards the back door. Now I didn't think anything of it at the time, but you know, half hour later I thought about it and said, "What was that?" And then I came home and went to the store one night. It was like two o'clock in the morning.
 
 [03:05:37] Art Bell:  
 Right.

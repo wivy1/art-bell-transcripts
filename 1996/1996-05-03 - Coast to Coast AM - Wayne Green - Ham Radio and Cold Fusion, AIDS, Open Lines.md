@@ -260,7 +260,7 @@ No, that's correct. No, I'm considered the major enemy.
 Why?
 
 [00:27:31] Wayne Green:  
-Since I've been a member for almost sixty years.
+Since I've been a member for almost 60 years.
 
 [00:27:33] Art Bell:  
 All right, the Amateur Radio Relay League is one of the I guess is the largest ham organization. It's been sort of the traditional old line ham representative organization forever, and you are not exactly their favorite guy. How come?
@@ -1211,7 +1211,7 @@ Learn more about? I'll be writing more about that as I as I report on these thin
 What kind of reaction you get to this kind of thing? Both the the cold fusion and this. Do you make people angry with this stuff, Wayne?
 
 [01:20:35] Wayne Green:  
-Not really, because see, I've been writing my editorials in Seventy Three Magazine for thirty six years now, and the readers of the magazine know that I haven't been wrong yet. So when I come along with something new, I don't meet anywhere near the amount of resistance that I used to.
+Not really, because see, I've been writing my editorials in Seventy Three Magazine for 36 years now, and the readers of the magazine know that I haven't been wrong yet. So when I come along with something new, I don't meet anywhere near the amount of resistance that I used to.
 
 [01:20:54] Art Bell:  
 I haven't been wrong yet. What is your over all the years, Wayne? What is your biggest failure?
@@ -1703,7 +1703,7 @@ I'm calling from Tacoma, Washington.
 Tacoma. All right, thank you. Remarkable stuff out there, Wayne. I I've got to wonder how all this stuff can be out there, existing, provable, and yet totally ignored.
 
 [01:39:36] Wayne Green:  
-Well, the government is pretty good at keeping secrets. At times, I know that I'm on the inside as far as the Amelia Earhart case is concerned, and knew her and knew what her trip was and so forth, and they still kept that secret after sixty years.
+Well, the government is pretty good at keeping secrets. At times, I know that I'm on the inside as far as the Amelia Earhart case is concerned, and knew her and knew what her trip was and so forth, and they still kept that secret after 60 years.
 
 [01:39:54] Art Bell:  
 Wasn't there a news item? They believed they had found her remains or remains of the airplane on a South Pacific island.
@@ -2078,7 +2078,7 @@ I can talk the language.
 Thirty years.
 
 [01:51:49] Wayne Green:  
-Yeah, I lived in Brooklyn for thirty years.
+Yeah, I lived in Brooklyn for 30 years.
 
 [01:51:53] Art Bell:  
 Did you? Oh, that's right. You did, I guess, didn't you?

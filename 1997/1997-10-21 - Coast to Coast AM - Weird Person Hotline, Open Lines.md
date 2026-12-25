@@ -2521,7 +2521,7 @@ I'm 23 right now.
 Well, maybe I'm better off never finding out.
 
 [02:11:23] Art Bell:  
-Yeah, that's right. Maybe you are. Thank you very much for the call. I don't like the sound of that. Little guys about three feet tall with heads like pickaxes. Yuck. Total yuck. West of the Rockies, you are on the air. Good morning.
+Yeah, that's right. Maybe you are. Thank you very much for the call. I don't like the sound of that. Little guys about 3 feet tall with heads like pickaxes. Yuck. Total yuck. West of the Rockies, you are on the air. Good morning.
 
 [02:11:40] Caller 22:  
 Hi, Art.
@@ -2794,7 +2794,7 @@ Well, this was big news for two or three days in the media up here, and then not
 That's always the way it is.
 
 [02:17:47] Caller 23 (Larry):  
-They claimed they had a Toyota or something running in a garage for twenty four hours with emissions equipment hooked up to it, and that it gave off no emissions. This, if this is true, this is something that's a win win for environmentalists and oil companies.
+They claimed they had a Toyota or something running in a garage for 24 hours with emissions equipment hooked up to it, and that it gave off no emissions. This, if this is true, this is something that's a win win for environmentalists and oil companies.
 
 [02:18:01] Art Bell:  
 Well, you know why you haven't heard anything else, though, don't you?

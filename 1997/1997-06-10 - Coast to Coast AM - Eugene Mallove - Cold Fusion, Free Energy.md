@@ -1286,7 +1286,7 @@ But an atomic bomb, a fission bomb,
 Would not do that.
 
 [02:18:51] Eugene Mallove:  
-Would not do that. A fusion bomb, a thermonuclear weapon, would have trouble making a crater five miles deep without being perfected. So I hardly think that the fissionable material that may still that does still exist, obviously within Chernobyl, and I don't know whether it's migrating or not migrating, ever cause a catastrophe of that sort. Not to say that Chernobyl is not a very, very serious problem.
+Would not do that. A fusion bomb, a thermonuclear weapon, would have trouble making a crater 5 miles deep without being perfected. So I hardly think that the fissionable material that may still that does still exist, obviously within Chernobyl, and I don't know whether it's migrating or not migrating, ever cause a catastrophe of that sort. Not to say that Chernobyl is not a very, very serious problem.
 
 [02:19:15] Art Bell:  
 I know the containment is rapidly deteriorating.

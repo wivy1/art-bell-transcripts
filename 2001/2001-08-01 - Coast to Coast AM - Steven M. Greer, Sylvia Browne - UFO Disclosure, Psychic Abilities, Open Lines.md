@@ -1228,7 +1228,7 @@ Yeah, and that was a big choice to make. I mean, it's one thing to be known. I g
 Really, what did you teach?
 
 [01:52:47] Sylvia Browne:  
-I taught Catholic school for eighteen years.
+I taught Catholic school for 18 years.
 
 [01:52:50] Art Bell:  
 Oh, I'll be darned.

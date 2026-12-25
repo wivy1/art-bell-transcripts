@@ -629,7 +629,7 @@ Actually, guess at two things: how high in the sky did it seem? If you had to gu
 I'd guess probably about about 3,000 feet up in the air.
 
 [00:47:31] Art Bell:  
-Three thousand feet.
+3,000 feet.
 
 [00:47:32] Caller 1:  
 Yeah, from where we were. And you know, this stuff is it's just been weird here, and it's about time somebody in government, I guess, you know, talks about some at least, you know, poses a question to some of the powers that be, because this is obviously something that's really happening, and I don't think it's the military. If it was the military, well,

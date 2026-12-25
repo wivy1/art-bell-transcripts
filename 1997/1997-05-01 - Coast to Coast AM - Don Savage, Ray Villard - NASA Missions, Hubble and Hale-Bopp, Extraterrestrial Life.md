@@ -401,7 +401,7 @@ Good, good, good. All right, let me repose the question to you, and that is rega
 No. Let me give you the numbers, Art. Right. When Mars, the the last the time Mars was closest to Earth, the last opposition, which was in March, Mars was sixty million miles away.
 
 [00:56:09] Ray Villard:  
-Right. And we at that moment we took pictures, and we could resolve. Well, each pixel was thirteen miles across.
+Right. And we at that moment we took pictures, and we could resolve. Well, each pixel was 13 miles across.
 
 [00:56:15] Art Bell:  
 Thirteen?

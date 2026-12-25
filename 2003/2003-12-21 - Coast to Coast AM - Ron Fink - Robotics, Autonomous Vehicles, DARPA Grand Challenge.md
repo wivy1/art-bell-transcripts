@@ -362,7 +362,7 @@ Yes, I've already.
 Good.
 
 [00:14:00] Caller 1 (Thomas):  
-My brother just landed. I just heard from them about oh, twenty five minutes ago.
+My brother just landed. I just heard from them about oh, 25 minutes ago.
 
 [00:14:06] Art Bell:  
 Uh-huh.

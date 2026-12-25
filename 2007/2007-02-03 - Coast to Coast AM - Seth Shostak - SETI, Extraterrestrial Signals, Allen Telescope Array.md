@@ -317,7 +317,7 @@ You didn't hear that show?
 No.
 
 [00:36:48] Caller 8 (Henry):  
-Well, he said this. Greg Miller says that the pole shift, which occurs, I research it today, occurs about every 800,000 years of the Earth, you know, and it doesn't happen all at once. It's kind of a gradual thing, you know. You'll get a lot of disturbances, earthquakes, and things. And it said it took about two thousand years before the poles really to shift. And this supposed science on George Noory's show says that it's going to happen with the next ten to twenty years with certainty, and I thought that was an
+Well, he said this. Greg Miller says that the pole shift, which occurs, I research it today, occurs about every 800,000 years of the Earth, you know, and it doesn't happen all at once. It's kind of a gradual thing, you know. You'll get a lot of disturbances, earthquakes, and things. And it said it took about 2,000 years before the poles really to shift. And this supposed science on George Noory's show says that it's going to happen with the next ten to twenty years with certainty, and I thought that was an
 
 [00:37:32] Art Bell:  
 Okay. Let me ask you: How did they define the certainty? In other words, how are they sure it's going to occur?
@@ -344,7 +344,7 @@ Well, there are black holes, but I'm actually though we can detect the presence 
 Good evening, Art.
 
 [00:38:40] Art Bell:  
-Got very little time, about thirty seconds, so hit us.
+Got very little time, about 30 seconds, so hit us.
 
 [00:38:43] Caller 9 (Jim):  
 I need a little help with an unruly ham operator that's blowing away the signal of KFYI out here in Chandler. This much, darn him! Tell you, he must have got a set for Christmas. He's got a 46-foot tower and a 300-watt crystal radio, and
@@ -482,7 +482,7 @@ You know about this as a ham radio operator.
 I do, I do. So how big is it going to be?
 
 [00:51:27] Seth Shostak:  
-Well, when it's done, the telescope will extend over about two thirds of a mile of real estate, but it's built up out of small antennas, each of which is about twenty feet in diameter. I say small. I mean, you know, if you had that in your backyard, you'd undoubtedly offend the neighbors, but there'll be 350 of them eventually.
+Well, when it's done, the telescope will extend over about two thirds of a mile of real estate, but it's built up out of small antennas, each of which is about 20 feet in diameter. I say small. I mean, you know, if you had that in your backyard, you'd undoubtedly offend the neighbors, but there'll be 350 of them eventually.
 
 [00:51:47] Art Bell:  
 350\. 350.
@@ -782,7 +782,7 @@ Well, there are geosynchronous satellites. Yes. We don't actually have much trou
 Right.
 
 [01:15:21] Seth Shostak:  
-So that's one spot in the sky you can say, "Hey, look, something up there is not going to change in frequency, but it's also not going to move with the stars." It's easy to rule out because you know the stars are wheeling around, but these guys are staying fixed. They're like giant telephone poles, you know, with transmitters on the tops of them. Okay. So they're not a problem. But the other satellites, the kind that you know are doing surveillance and so forth, they're producing high-resolution pictures of enemy countries and things like that. They're you know they're going around about once every ninety minutes, so they move overhead in about ten or fifteen minutes, and that means that the signals from them are changing frequency pretty fast because of something called the Doppler shift.
+So that's one spot in the sky you can say, "Hey, look, something up there is not going to change in frequency, but it's also not going to move with the stars." It's easy to rule out because you know the stars are wheeling around, but these guys are staying fixed. They're like giant telephone poles, you know, with transmitters on the tops of them. Okay. So they're not a problem. But the other satellites, the kind that you know are doing surveillance and so forth, they're producing high-resolution pictures of enemy countries and things like that. They're you know they're going around about once every 90 minutes, so they move overhead in about ten or fifteen minutes, and that means that the signals from them are changing frequency pretty fast because of something called the Doppler shift.
 
 [01:16:05] Art Bell:  
 Right.
@@ -1157,7 +1157,7 @@ Okay, but they do not say you can't aim your antenna at Zeta Reticuli, for examp
 No, they don't say that. But if you were transmitting somewhere in the microwave region and you really were transmitting into space, inevitably you'd collide with somebody's satellite. You'd be on the input frequency of somebody's satellite somewhere, and you'd end up getting in trouble. I bet you.
 
 [01:45:33] Seth Shostak:  
-Well, I'm not so sure of that. Work it out. I mean, I'm not going to work it out here now. But you know, if you work out the numbers, if you have some backyard antenna that's you know it's maybe ten feet across. It's maybe fifteen feet across. It's not thousand feet across. So, and then you put your fifteen hundred watt transmitter on it. You aim it up in the sky, and some satellite zips through the beam there in a matter of two seconds. I don't think you're going to cause it a heck of a lot of damage.
+Well, I'm not so sure of that. Work it out. I mean, I'm not going to work it out here now. But you know, if you work out the numbers, if you have some backyard antenna that's you know it's maybe 10 feet across. It's maybe 15 feet across. It's not thousand feet across. So, and then you put your fifteen hundred watt transmitter on it. You aim it up in the sky, and some satellite zips through the beam there in a matter of two seconds. I don't think you're going to cause it a heck of a lot of damage.
 
 [01:46:00] Art Bell:  
 Unless you're anywhere near the Clarke Belt, then you do all kinds of damage. You might even black out HBO or something.
@@ -1235,7 +1235,7 @@ Well, I'm not sure that I agree with that. I really have problems with that beca
 Yes.
 
 [01:51:47] Seth Shostak:  
-And it's always either there are no pictures when the craft are fairly nearby, or there are pictures but the craft are very far away. Now after sixty years, you've got to say, isn't that remarkable? And the radars very seldom pick up the sorts of things that are seen visually.
+And it's always either there are no pictures when the craft are fairly nearby, or there are pictures but the craft are very far away. Now after 60 years, you've got to say, isn't that remarkable? And the radars very seldom pick up the sorts of things that are seen visually.
 
 [01:52:05] Art Bell:  
 Well, but Seth, we already have aircraft that defy radar. If we wanted to,
@@ -1271,7 +1271,7 @@ Exactly, but not always. But not necessarily. Well, not necessarily. Not exclusi
 Okay, that's fair. Yes, lots of governments, and actually, in cases where we've had relatively undiluted streams from something orbiting Earth, as in our space station or the shuttle, we've had a lot of very interesting video that's just simply inexplicable. I know they talk about ice crystals and things like that, but boy, I've seen some stuff that's just amazing.
 
 [01:53:32] Seth Shostak:  
-Well, the ones that come to mind are the ones made from the space shuttle, where you see something, yeah, you see a light, and then suddenly it takes off. But in fact, I've talked to guys who work in the space program. They say, "Oh, yeah, well, those are water droplets that are actually only five or ten feet away." So, but Art, what I would say is this: It's been sixty years since Roswell. Anyhow, even if no matter what you think of Roswell, you could say the sightings of UFOs really took off after the war, so did the presence of aircraft in the sky. Of course, but
+Well, the ones that come to mind are the ones made from the space shuttle, where you see something, yeah, you see a light, and then suddenly it takes off. But in fact, I've talked to guys who work in the space program. They say, "Oh, yeah, well, those are water droplets that are actually only five or ten feet away." So, but Art, what I would say is this: It's been 60 years since Roswell. Anyhow, even if no matter what you think of Roswell, you could say the sightings of UFOs really took off after the war, so did the presence of aircraft in the sky. Of course, but
 
 [01:54:03] Art Bell:  
 Actually, I would probably say that the sightings really took off after we exploded the first atomic bomb, and that's about right.
@@ -1343,13 +1343,13 @@ Yes, I was about to say the same thing. We've moved light now. They could be. Bu
 Possibly through the use of our mind to communicating with that process. There's a lot of things that are being discovered with our capabilities of, in fact, people say they communicate with mental telepathy.
 
 [02:01:50] Seth Shostak:  
-Well, Bill, I think if that were true, if you could do two things, there. First off, your brain consumes; it runs at about twenty-five watts, right? And just from an energetics argument, just from the standpoint of very elementary physics, twenty-five watts isn't going to allow you to communicate across light years. I don't think. I think that that really demands some sort of very weird physics that we really don't have and don't see.
+Well, Bill, I think if that were true, if you could do two things, there. First off, your brain consumes; it runs at about 25 watts, right? And just from an energetics argument, just from the standpoint of very elementary physics, 25 watts isn't going to allow you to communicate across light years. I don't think. I think that that really demands some sort of very weird physics that we really don't have and don't see.
 
 [02:02:17] Art Bell:  
 Well, actually, there is some pretty strange physics on the horizon.
 
 [02:02:22] Seth Shostak:  
-There may be strange physics, but I don't think that your brain running at twenty-five watts is a very good communication means. The other thing about ESP that it might work, I think there's a very big experiment being run in the state of Nevada that kind of shows that ESP really doesn't work, and it's called Las Vegas. I think if it worked, people would be mind reading the dealers.
+There may be strange physics, but I don't think that your brain running at 25 watts is a very good communication means. The other thing about ESP that it might work, I think there's a very big experiment being run in the state of Nevada that kind of shows that ESP really doesn't work, and it's called Las Vegas. I think if it worked, people would be mind reading the dealers.
 
 [02:02:41] Art Bell:  
 Uh huh. Well, that's a good point. There are people, in fact, who are blacklisted because of what they can do. You're aware of that blacklist, right?

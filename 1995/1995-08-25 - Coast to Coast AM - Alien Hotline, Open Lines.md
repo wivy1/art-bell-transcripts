@@ -682,7 +682,7 @@ Right now, I'm visiting in Arizona, but I'm actually from the Rigel system.
 Uh-huh. And how- let's, let's see where to go with this. Why, how, and why are you here?
 
 [00:46:57] Caller 9:  
-It started out about fifty years ago as a cultural, not as a cultural exchange, but as a kind of a research thing to find out what, you know, your culture is about. What's going on here?
+It started out about 50 years ago as a cultural, not as a cultural exchange, but as a kind of a research thing to find out what, you know, your culture is about. What's going on here?
 
 [00:47:11] Art Bell:  
 What have you learned?

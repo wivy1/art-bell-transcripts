@@ -2037,7 +2037,7 @@ Okay.
 I know Nick very well. He's one of my dearest buddies.
 
 [02:41:05] Caller 3 (Celine):  
-He's tremendous, and he has even in his studies, if you can get this, they quantified the weight of the soul, and that's to say that when you go to sleep consistently, from patient to patient, the body elevated or lightened up by I think it was two grams.
+He's tremendous, and he has even in his studies, if you can get this, they quantified the weight of the soul, and that's to say that when you go to sleep consistently, from patient to patient, the body elevated or lightened up by I think it was 2 grams.
 
 [02:41:24] Art Bell:  
 Oh no, that's Do you know where I could get that information?

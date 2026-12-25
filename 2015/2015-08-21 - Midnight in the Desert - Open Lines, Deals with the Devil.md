@@ -1657,7 +1657,7 @@ Okay,
 Sure. You know, the real problem, of course, is that I'm on for three hours, and then Richard follows with two hours after that. So if I had him on, he'd be on for a total of five hours.
 
 [01:07:55] Caller 17 (Jason):  
-He could probably talk about twenty four hours straight. So
+He could probably talk about 24 hours straight. So
 
 [01:07:57] Art Bell:  
 Richard can do that. It's true. Have you had an opportunity to sample his show yet?

@@ -1096,7 +1096,7 @@ Redacted. Anything to ask this fellow the other side of the world?
 I'm very curious about whatever top secret mission that he's on right now. But it sounds like if he revealed those details, it might get him into trouble. So I'll leave it alone. But it is good to hear from you.
 
 [01:11:07] Caller 9 (Netscape):  
-Thank you, thank you. I'm really, like I said before, I'm really happy that you know you decided to accept my call. I've been trying to call for like twenty minutes now, but you know it's I'm really jazzed to be talking to you right now.
+Thank you, thank you. I'm really, like I said before, I'm really happy that you know you decided to accept my call. I've been trying to call for like 20 minutes now, but you know it's I'm really jazzed to be talking to you right now.
 
 [01:11:22] Art Bell:  
 You don't know Jazz, do you? Guy named Jazz.
@@ -2239,7 +2239,7 @@ I will extinguish my device. How are you?
 Ah, very well, thank you.
 
 [02:20:55] Caller 20 (Drew):  
-All right, just made it. I just wanted to say, yeah, I called or I started listening for about two hours now from the beginning and it was just within the last thirty minutes. Yeah, just noticed the buffering and all that stuff, but otherwise from Tokyo, Japan, you're coming in five by nine, as they say.
+All right, just made it. I just wanted to say, yeah, I called or I started listening for about two hours now from the beginning and it was just within the last 30 minutes. Yeah, just noticed the buffering and all that stuff, but otherwise from Tokyo, Japan, you're coming in five by nine, as they say.
 
 [02:21:15] Art Bell:  
 You're in Tokyo.

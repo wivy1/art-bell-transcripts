@@ -356,7 +356,7 @@ And he it's always in broad daylight,
 Right?
 
 [00:34:15] Caller 6 (Barb):  
-And all he has with him is a cameraman. And so and he's standing. He stood two feet away from me. Yes. And I was with two women in Pittsburgh, Pennsylvania. And he walks down the street and I knew who he was because I've watched programs about him before and I recognize him.
+And all he has with him is a cameraman. And so and he's standing. He stood 2 feet away from me. Yes. And I was with two women in Pittsburgh, Pennsylvania. And he walks down the street and I knew who he was because I've watched programs about him before and I recognize him.
 
 [00:34:37] Art Bell:  
 All right, so what did he do?
@@ -380,7 +380,7 @@ And I wrote my name, and he says, "Will you hand it to me?" And I did. Now, now 
 Right.
 
 [00:35:25] Caller 6 (Barb):  
-But I was no more than two feet away from him, and he held it in his hand, and he put his hand down, and I was watching his hand the whole time to see what was how he was going to do this. And he says, "Do you know where the paper is now?" And I said, "No." And he says, "Will you check your shoe? Will you take off your shoe and look inside of it?"
+But I was no more than 2 feet away from him, and he held it in his hand, and he put his hand down, and I was watching his hand the whole time to see what was how he was going to do this. And he says, "Do you know where the paper is now?" And I said, "No." And he says, "Will you check your shoe? Will you take off your shoe and look inside of it?"
 
 [00:35:55] Art Bell:  
 Yes.
@@ -1179,7 +1179,7 @@ Yeah, that was Robert Kiviat.
 There, Kiviat. Yeah, that's right.
 
 [01:38:48] Dan Aykroyd:  
-And it's round. It's got the notch. It's got the spirals. Now, David, the dimensions of these craft. If in fact you've got the shuttle, you've got the 12 miles away is the tether. I mean, 100 miles away is the tether. Twelve miles long. What are the dimensions in scale as you look at this footage? What does it seem the dimensions of these
+And it's round. It's got the notch. It's got the spirals. Now, David, the dimensions of these craft. If in fact you've got the shuttle, you've got the 12 miles away is the tether. I mean, 100 miles away is the tether. 12 miles long. What are the dimensions in scale as you look at this footage? What does it seem the dimensions of these
 
 [01:39:08] David B. Sereda:  
 Well now there's a couple of ways that I take the measurements. Firstly, we have a twelve mile long tether, and again I've done very deep research at NASA into this. We have
@@ -1654,7 +1654,7 @@ It was beautiful. It was just vivid and wonderful. And you know, it's that type.
 Oh yes, the Marfa.
 
 [02:38:02] Dan Aykroyd:  
-Go to Alpine and go thirty miles west of Alpine and park your car at the state certified paranormal mystery parking lot because the state of Texas has right there Marfa Mystery Lights, and gives you a little table and a chair and a place to pull your RV over and watch those lights. And they appear every night between dusk and dawn, and they hop around, they change colors. I've sighted them with an infrared viewer. I've seen them with the naked eye. I've had people with me. The thing is, there's nothing out there to produce them. There's no gas. There's no. It's not a car. It's not a generator. But
+Go to Alpine and go 30 miles west of Alpine and park your car at the state certified paranormal mystery parking lot because the state of Texas has right there Marfa Mystery Lights, and gives you a little table and a chair and a place to pull your RV over and watch those lights. And they appear every night between dusk and dawn, and they hop around, they change colors. I've sighted them with an infrared viewer. I've seen them with the naked eye. I've had people with me. The thing is, there's nothing out there to produce them. There's no gas. There's no. It's not a car. It's not a generator. But
 
 [02:38:40] Art Bell:  
 They're there.

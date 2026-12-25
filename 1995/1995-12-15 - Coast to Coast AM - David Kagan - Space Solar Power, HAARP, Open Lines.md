@@ -152,7 +152,7 @@ Exactly. The microwave transmission beam from the satellite will be directed at 
 Mm hmm.
 
 [00:12:39] David Kagan:  
-Now the antenna, the rectenna we're talking about that will receive the microwave beam from space, will be on the order of approximately eight by ten miles in diameter. We're talking about a fairly large structure, and when the microwave beam hits, strikes the retina, the billions and billions of dipoles that would be built into the retina will instantly convert the microwave beam back into useful direct current electricity that'll be funneled directly into the utility power grid.
+Now the antenna, the rectenna we're talking about that will receive the microwave beam from space, will be on the order of approximately 8 by 10 miles in diameter. We're talking about a fairly large structure, and when the microwave beam hits, strikes the retina, the billions and billions of dipoles that would be built into the retina will instantly convert the microwave beam back into useful direct current electricity that'll be funneled directly into the utility power grid.
 
 [00:13:17] Art Bell:  
 And I assume there's a loss also associated with the reconversion.
@@ -503,7 +503,7 @@ Yes, a limited space-to-ground test was conducted in April 1993, January 1994, a
 Shitting.
 
 [00:39:22] David Kagan:  
-This has been going on, and the, as I say, the the satellite, the the small test satellite codenamed Spartan, and the the current plans that are going now on the drawing drawing boards at the Defense Department call for the construction of a large solar power satellite, which will be built alongside the new space station, which is about to get underway, this is how it will be done. The space station will be built in orbit on time. It will be ready and online in the year 2002. It will be done. At that time, components for a large solar power satellite will be hoisted into low orbit, constructed by astronauts, and lofted into a higher orbit for some very serious space-to-Earth tests. Now, by a large satellite, what I mean, 10 megawatts of microwave energy will be produced by the satellite, which is enough to power about 10,000 homes on Earth. This is the the power outage that they're talking about, and that as I did mention, tests of this system, various pieces, various portions, have been going on for eleven years. For instance, the April ninety three test, the of the Spartan, it involved not only the Spartan satellite, which generated the microwave beam in space, but it involved a thirty centimeter diameter target satellite, which was attached to the Spartan by a tether. Now, this target satellite was acted as a rectenna in space, and it did supply a certain amount of electricity directly to the station.
+This has been going on, and the, as I say, the the satellite, the the small test satellite codenamed Spartan, and the the current plans that are going now on the drawing drawing boards at the Defense Department call for the construction of a large solar power satellite, which will be built alongside the new space station, which is about to get underway, this is how it will be done. The space station will be built in orbit on time. It will be ready and online in the year 2002. It will be done. At that time, components for a large solar power satellite will be hoisted into low orbit, constructed by astronauts, and lofted into a higher orbit for some very serious space-to-Earth tests. Now, by a large satellite, what I mean, 10 megawatts of microwave energy will be produced by the satellite, which is enough to power about 10,000 homes on Earth. This is the the power outage that they're talking about, and that as I did mention, tests of this system, various pieces, various portions, have been going on for 11 years. For instance, the April ninety three test, the of the Spartan, it involved not only the Spartan satellite, which generated the microwave beam in space, but it involved a thirty centimeter diameter target satellite, which was attached to the Spartan by a tether. Now, this target satellite was acted as a rectenna in space, and it did supply a certain amount of electricity directly to the station.
 
 [00:41:11] Art Bell:  
 Well, I did hear something, David. We we're at the top of the hour. We've got a right. Hold, hold on, just a moment. We'll be right back to you. Author of Sunstroke, my guest is David Kagan. Is it science fiction or is it real?
@@ -1919,7 +1919,7 @@ Yes.
 And also, I appreciate your sarcasm. It's greatly needed at times during your show. As far as us being confronted or asked about anything, the last 40 years, when when have when have we been asked about any major?
 
 [02:30:27] Art Bell:  
-Okay, but the last forty years have been wrapped into the Cold War, things are, after all, changing. I mean, we're staging what we're going to do in Bosnia from Hungary. That's
+Okay, but the last 40 years have been wrapped into the Cold War, things are, after all, changing. I mean, we're staging what we're going to do in Bosnia from Hungary. That's
 
 [02:30:37] Caller 12:  
 True. Think
@@ -3168,7 +3168,7 @@ I have never fallen in.
 I the the thing is, you know,
 
 [03:17:28] Art Bell:  
-I- not, not once. But I mean, if you've actually been getting up totally every day for eighteen years,
+I- not, not once. But I mean, if you've actually been getting up totally every day for 18 years,
 
 [03:17:32] Caller 26 (Mike):  
 Well, no.

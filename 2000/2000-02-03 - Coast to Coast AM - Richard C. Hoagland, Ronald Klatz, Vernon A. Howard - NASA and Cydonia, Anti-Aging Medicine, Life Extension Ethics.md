@@ -188,7 +188,7 @@ Are going to have a day in the sun because there's a huge body politic of people
 But Richard, all in all, you should be very, very happy, even overjoyed, that this movie is coming out. And I think you know, to be fair, it's probably going to be a really good movie. That's what I've been hearing.
 
 [00:14:08] Richard C. Hoagland:  
-Oh, the special effects are dynamite. Now let me tell you the unsung backstory on this and the reason why it really is incredibly ironic that no one picked up the phone for about ten years. Brian De Palma, who is the director, the extraordinarily gifted director of this film, never done science fiction before. This is his first sci-fi effort. Brian De Palma had a brother that no one knows about except those of us that worked with him. His name was Doctor Bruce De Palma. You and I talked with Bruce on your show back in '96, just before he died. It was Bruce De Palma's experiments in extraordinary physics, starting at MIT and then going on to other institutions, and eventually to his own lab, that we then married together with my hyperdimensional physics theory when we finally met, which was in '89, that led to some extraordinarily successful advances and predictions on the model based on Cydonia for what we could do with physics and engineering to benefit the people here on Earth. The special effects in this film are, which are a tour de force. Most of the 120 million has gone into those special effects. They are hyperdimensional physics special effects. So I have a lot of reasons tonight to feel pretty pretty proud.
+Oh, the special effects are dynamite. Now let me tell you the unsung backstory on this and the reason why it really is incredibly ironic that no one picked up the phone for about 10 years. Brian De Palma, who is the director, the extraordinarily gifted director of this film, never done science fiction before. This is his first sci-fi effort. Brian De Palma had a brother that no one knows about except those of us that worked with him. His name was Doctor Bruce De Palma. You and I talked with Bruce on your show back in '96, just before he died. It was Bruce De Palma's experiments in extraordinary physics, starting at MIT and then going on to other institutions, and eventually to his own lab, that we then married together with my hyperdimensional physics theory when we finally met, which was in '89, that led to some extraordinarily successful advances and predictions on the model based on Cydonia for what we could do with physics and engineering to benefit the people here on Earth. The special effects in this film are, which are a tour de force. Most of the 120 million has gone into those special effects. They are hyperdimensional physics special effects. So I have a lot of reasons tonight to feel pretty pretty proud.
 
 [00:15:27] Art Bell:  
 Sure.
@@ -235,7 +235,7 @@ Those of you with a sense of justice, and those of you that have a computer, wil
 Just in case you may have missed it, this opened the show last night, and I want to get it out on again tonight. Judge gives UFO group its day in court. In a stunning and surprising defeat for the government and its proponents of secrecy, a U.S. district court judge in Phoenix, Arizona, rebuked a Department of Defense attempt to deny a group of UFO activists the opportunity to argue its case in court. In the federal lawsuit, Citizens Against UFO Secrecy, CAUS, Peter Gersten, v. the Department of Defense, Judge Stephen McNamee, ignoring the government's plea to dismiss the case outright, Set February 7th at 10 a.m. That's coming Monday for arguments on the adequacy of the government's search for information about an unusual aerial object through CAUS, which had brought the lawsuit under the Freedom of Information Act in 1999. Submitted numerous affidavits from witnesses, one of them being mine and my wife's, who had observed the aerial object, the triangle. The Department of Defense continues to maintain that it could find no information confirming the existence of this object. The aerial object seen at tree top level by many of the eyewitnesses is a triangularly shaped and virtually soundless, the hearing is open to the public. There you go, Richard.
 
 [00:23:25] Richard C. Hoagland:  
-You know, I think this is another part of the the year that we're in, which is quote disclosure on someone's terms. I mean, there were ten thousand people that saw this thing.
+You know, I think this is another part of the the year that we're in, which is quote disclosure on someone's terms. I mean, there were 10,000 people that saw this thing.
 
 [00:23:34] Art Bell:  
 Yeah,
@@ -388,7 +388,7 @@ Well, if that were to happen, if that were to happen, and again, you know, I'm o
 Oh, there's no lack of witnesses. So the
 
 [00:33:47] Richard C. Hoagland:  
-Fact that this is a Phoenix judge in a town where something two miles wide casually cruised over the city, you know, what is it, seventh largest city in the United States?
+Fact that this is a Phoenix judge in a town where something 2 miles wide casually cruised over the city, you know, what is it, seventh largest city in the United States?
 
 [00:33:56] Art Bell:  
 Yes.
@@ -430,7 +430,7 @@ Yes, the other possibility. Exactly.
 I agree with you. So either way, it's it's. Well,
 
 [00:36:26] Richard C. Hoagland:  
-Remember, this was also the same night that William Jefferson Clinton had a major medical problem, two thousand miles away, at exactly the same time in Florida. The only trip during Ken Starr's entire tirade that he ever tried to subpoena in terms of witnesses and videotapes from local media, etc. So if something very large showed up over Phoenix that night that was not ours,
+Remember, this was also the same night that William Jefferson Clinton had a major medical problem, 2,000 miles away, at exactly the same time in Florida. The only trip during Ken Starr's entire tirade that he ever tried to subpoena in terms of witnesses and videotapes from local media, etc. So if something very large showed up over Phoenix that night that was not ours,
 
 [00:36:55] Art Bell:  
 Yes,
@@ -1426,7 +1426,7 @@ Well, maybe it's kind of like those government programs that are kind of like do
 Wasn't it Ronald Reagan who wanted to name a submarine the Corpus Christi?
 
 [01:58:16] Art Bell:  
-I believe God,
+I believe so. Oh, my God.
 
 [01:58:22] Art Bell:  
 So there's no, there's really no stopping it.

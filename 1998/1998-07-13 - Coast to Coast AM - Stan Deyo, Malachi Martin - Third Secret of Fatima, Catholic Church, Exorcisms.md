@@ -41,7 +41,7 @@ Yes, there is, and let nobody sort of cavil at it in the wrong, in the difficult
 In what way?
 
 [00:06:36] Malachi Martin:  
-For over thirty years, the majority of the governors, the directors, the managers of this organization have been feeding a form of belief which is not Catholic, which has made compromises on basic doctrines, and which therefore have led this faithful astray in their beliefs.
+For over 30 years, the majority of the governors, the directors, the managers of this organization have been feeding a form of belief which is not Catholic, which has made compromises on basic doctrines, and which therefore have led this faithful astray in their beliefs.
 
 [00:07:08] Art Bell:  
 Well, I'm not a Catholic. Can you give me an example?

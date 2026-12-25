@@ -1064,7 +1064,7 @@ Okay, Dan. You're going to have to speak up good and loud.
 Sure. I had a question first for you, Art. You said that you agreed with the legalization of marijuana.
 
 [01:46:23] Art Bell:  
-I yeah either decriminalization or legalization. Yes, I think it should be separated from the hard drugs. I've held that position for about ten years.
+I yeah either decriminalization or legalization. Yes, I think it should be separated from the hard drugs. I've held that position for about 10 years.
 
 [01:46:31] Caller 9 (Dan):  
 Well, tell me, do you listen to your own commercials?

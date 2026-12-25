@@ -1874,7 +1874,7 @@ I know.
 Just pick up the signal, even in the middle of the afternoon.
 
 [02:35:20] Art Bell:  
-I know. I know. If you really want to have some fun, and bring out about sixty feet of wire and watch what happens.
+I know. I know. If you really want to have some fun, and bring out about 60 feet of wire and watch what happens.
 
 [02:35:29] Caller 19 (Fred):  
 I've been thinking about doing that, just to see what I would get on you know sixty meters of wire. Okay,

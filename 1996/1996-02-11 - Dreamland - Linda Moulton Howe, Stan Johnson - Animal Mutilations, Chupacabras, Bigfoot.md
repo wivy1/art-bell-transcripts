@@ -284,7 +284,7 @@ Very, very muscular, like a big basketball player.
 Okay, but I'm asking, is he was he hairy?
 
 [00:19:11] Stan Johnson:  
-I mean, was he? Yes, he had hair about four inches long all over his body. Well, not completely all over his face.
+I mean, was he? Yes, he had hair about 4 inches long all over his body. Well, not completely all over his face.
 
 [00:19:19] Art Bell:  
 Now, Stan, if I came face to face with a creature like that, it'd scare the hell out of me. I'd go running the other way.

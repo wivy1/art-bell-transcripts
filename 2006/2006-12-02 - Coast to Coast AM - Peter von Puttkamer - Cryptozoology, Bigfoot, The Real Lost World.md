@@ -566,13 +566,10 @@ Here's here's a question, just off the hip, before we get to this big thing you 
 Well, I don't know. I don't think that would have gone across too well with the Venezuelan paramilitary forces that are ever present when you're down there.
 
 [01:26:07] Art Bell:  
-Yeah,
-
-[01:26:08] Art Bell:  
-I spent some time in Caracas, and I found it to be Caracas
+Yeah, I spent some time in Caracas, and I found it to be-
 
 [01:26:13] Peter von Puttkamer:  
-Is pretty edgy.
+Caracas is pretty edgy.
 
 [01:26:15] Art Bell:  
 It is edgy. There you go. That's the right word. Edgy. A little scary.
@@ -748,7 +745,7 @@ Yes. Well, what you know, first of all, you know we had to get into these caves.
 Got it.
 
 [01:42:53] Peter von Puttkamer:  
-So this area gets thirty feet of rain a year. There's no soil. There are floating islands of plants. It's a totally bizarre landscape. There's a frog there that's only related to a frog that's in Africa, and it only lives on that one tepui. It only lives on Roraima and nowhere else in the world. So going into the caves, we were very anxious to see what might be in there.
+So this area gets 30 feet of rain a year. There's no soil. There are floating islands of plants. It's a totally bizarre landscape. There's a frog there that's only related to a frog that's in Africa, and it only lives on that one tepui. It only lives on Roraima and nowhere else in the world. So going into the caves, we were very anxious to see what might be in there.
 
 [01:43:20] Art Bell:  
 Anxious, I imagine. Anxious is a good word. There's other words I could think about before I'd do it, but anyway.

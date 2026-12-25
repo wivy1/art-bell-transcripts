@@ -1514,7 +1514,7 @@ Well, I've got a colleague who I think is much more controversial, and he went t
 Are you at all concerned about? I mean, after all, even though it's Hong Kong, it's already reverted. And are you at all worried about saying the things you're saying right now on an international phone line when you and I both know they're monitored?
 
 [02:32:47] Caller 11 (Ben):  
-I've been thinking about these things for many years, but I also think it'd be a betrayal of self to not do that. I've been teaching courses in political philosophy for twenty years, and I deal with issues like anarchism, libertarian thought, critical views of Marxism. So, I'm not about to suddenly stop after I've been doing this for 20 years, and I've got a book on China's nuclear weapons program, which I put out 10 years ago.
+I've been thinking about these things for many years, but I also think it'd be a betrayal of self to not do that. I've been teaching courses in political philosophy for 20 years, and I deal with issues like anarchism, libertarian thought, critical views of Marxism. So, I'm not about to suddenly stop after I've been doing this for 20 years, and I've got a book on China's nuclear weapons program, which I put out 10 years ago.
 
 [02:33:13] Art Bell:  
 So,

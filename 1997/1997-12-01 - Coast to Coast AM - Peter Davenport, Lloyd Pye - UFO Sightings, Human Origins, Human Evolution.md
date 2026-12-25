@@ -410,7 +410,7 @@ Yeah, I've been trying to get through to him, but I was wondering if he had any 
 No, this is the first I've heard of this, Tony. Because usually I hear about things that occur in Vegas very quickly.
 
 [00:39:33] Caller 5 (Tony):  
-Very bizarre. There was about fourteen gray circular objects that cruised over. I was sitting in the jacuzzi, and they were moving horizontally. It looked like they were about seventeen hundred feet up, and we're cruising at about eight hundred. I estimated, guess about eight hundred miles an hour.
+Very bizarre. There was about fourteen gray circular objects that cruised over. I was sitting in the jacuzzi, and they were moving horizontally. It looked like they were about 1,700 feet up, and we're cruising at about eight hundred. I estimated, guess about 800 miles an hour.
 
 [00:39:51] Art Bell:  
 All right.
@@ -1154,7 +1154,7 @@ Einstein did a little bit of work with mathematics, but as far as other observat
 No, that I knew about Darwin's bulldog being Thomas Huxley.
 
 [02:20:21] Caller 8 (Dean):  
-Yeah, Huxley's grandson was the director of UNESCO here for about thirty five years, from '45 on.
+Yeah, Huxley's grandson was the director of UNESCO here for about 35 years, from '45 on.
 
 [02:20:28] Art Bell:  
 All right, so we've got to get to a question here.

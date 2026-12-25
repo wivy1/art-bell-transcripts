@@ -244,7 +244,7 @@ Exactly. It burned all the hair off my you know off my body. You know that story
 Yeah, actually, hair doesn't still does not grow on you, does it?
 
 [00:16:31] Dannion Brinkley:  
-Well, I have maybe, you know, in the last six years, I've grown a little hair, but I hadn't had hair on me for years and years and years. It burned all the follicles. It burnt, moved across my skin. It was like electrolysis. It just moved across my skin and then entered. It went all the way down my spine and moved across my skin and burnt the hair off. And then, not the, but only on a small patch on the side of my head, and then it burnt my beard. I had a little beard. It burnt the whole side of the beard off, and then almost all the other hair. But you know, all of a sudden, I go from a place of never even dealing with anything like this to this kind of explosion and the severe, horrendous pain that comes with that. You know, one thing that I can say about the last twenty-five years of my life is I've learned to understand pain. If I was one who inflicted it, and it was the way, and it was the way to have to balance the fact of the pain that I inflicted, remorse or no remorse, I have definitely through the course of the last 25 years had some fit severe pain inflicted on me. I mean, the last place we were when we saw each other was was the third near death experience. So that's another story.
+Well, I have maybe, you know, in the last six years, I've grown a little hair, but I hadn't had hair on me for years and years and years. It burned all the follicles. It burnt, moved across my skin. It was like electrolysis. It just moved across my skin and then entered. It went all the way down my spine and moved across my skin and burnt the hair off. And then, not the, but only on a small patch on the side of my head, and then it burnt my beard. I had a little beard. It burnt the whole side of the beard off, and then almost all the other hair. But you know, all of a sudden, I go from a place of never even dealing with anything like this to this kind of explosion and the severe, horrendous pain that comes with that. You know, one thing that I can say about the last 25 years of my life is I've learned to understand pain. If I was one who inflicted it, and it was the way, and it was the way to have to balance the fact of the pain that I inflicted, remorse or no remorse, I have definitely through the course of the last 25 years had some fit severe pain inflicted on me. I mean, the last place we were when we saw each other was was the third near death experience. So that's another story.
 
 [00:17:41] Art Bell:  
 That's another story. Let's say let's stay with this one for now. So
@@ -292,7 +292,7 @@ At seven o' five,
 Right,
 
 [00:19:17] Dannion Brinkley:  
-To the time they got me to the hospital, which is sometime around eight thirty, there is about an hour and fifteen or twenty minutes in there. What I always tell people was dead for twenty eight minutes, Art, because there's, I could have been dead 50 minutes.
+To the time they got me to the hospital, which is sometime around eight thirty, there is about an hour and fifteen or twenty minutes in there. What I always tell people was dead for 28 minutes, Art, because there's, I could have been dead 50 minutes.
 
 [00:19:34] Art Bell:  
 You could have been, but I mean, you can document that, man.
@@ -331,7 +331,7 @@ Yeah, a death experience. Now, slow up for a second, Dan. There was a lady who h
 I mean, she was dead.
 
 [00:21:21] Art Bell:  
-Everything gone, dead. Good night. She was dead. No vital signs. Nothing. They did the entire operation on her brain, fixed it, closed up, put her blood back in her body at an appropriate temperature, and revived her. Now she was gone for nigh on forty some odd minutes, and at the end of the sixty minutes piece, they said, you know, I guess wondering about the whole life thing. Where was she? Where was she for that forty-some odd minutes, whatever it was? And that's one hell of a question. Where was she? In your case, twenty-eight minutes. Where were you?
+Everything gone, dead. Good night. She was dead. No vital signs. Nothing. They did the entire operation on her brain, fixed it, closed up, put her blood back in her body at an appropriate temperature, and revived her. Now she was gone for nigh on forty some odd minutes, and at the end of the sixty minutes piece, they said, you know, I guess wondering about the whole life thing. Where was she? Where was she for that forty-some odd minutes, whatever it was? And that's one hell of a question. Where was she? In your case, 28 minutes. Where were you?
 
 [00:22:11] Dannion Brinkley:  
 I was lifting out of my body. I went from intense pain, Art, really intense pain, and not really knowing what to do with it, and not being able to move, to all of a sudden floating above myself, and in this blue-gray period.
@@ -816,7 +816,7 @@ Call right now to reserve your copy of the April issue of the one and only After
 Six one eight eight two five five. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:00:52] Art Bell:  
-You know, not very many people come back, and I mean physical life after being gone for as long as twenty eight minutes. That's what Dannion Brinkley said. Somebody fast blast to me. Hey Art, where can I get what he's smoking? Well, you sir are a fool. Everything that happened to Dannion, certainly in the physical, is extremely well documented, and so you sir don't know what you're talking about.
+You know, not very many people come back, and I mean physical life after being gone for as long as 28 minutes. That's what Dannion Brinkley said. Somebody fast blast to me. Hey Art, where can I get what he's smoking? Well, you sir are a fool. Everything that happened to Dannion, certainly in the physical, is extremely well documented, and so you sir don't know what you're talking about.
 
 [01:01:18] Art Bell:  
 I really think most people are very curious about what happens to them when they
@@ -1089,13 +1089,10 @@ Don't worry about as much as the good you've done, because a person, you know, w
 All right, but I mean, here you experienced everything that you dished out on the other side of that panoramic life review.
 
 [01:19:01] Dannion Brinkley:  
-Yeah, I had it coming too, Art. What
+Yeah, I had it coming too, Art.
 
 [01:19:03] Art Bell:  
-Were
-
-[01:19:03] Dannion Brinkley:  
-You? I mean,
+What were you? I mean-
 
 [01:19:05] Dannion Brinkley:  
 I had to feel all the misery. I had to feel all the misery.
@@ -1611,7 +1608,7 @@ Once I saw my body because it was covered in a sheet.
 Then
 
 [01:48:39] Dannion Brinkley:  
-Boom! I just read the paperwork that was at my feet. It was in a darkened room. I began to feel the feelings of my mom and my dad, Sandy, my brother, the people who had gathered because you know I was going to die. Nobody taking that much electricity. They didn't know what to do. I was paralyzed. I was in more pain. I didn't, you know. I mean, I went on like this for days, Art. It wasn't, you know, just twenty-eight minutes.
+Boom! I just read the paperwork that was at my feet. It was in a darkened room. I began to feel the feelings of my mom and my dad, Sandy, my brother, the people who had gathered because you know I was going to die. Nobody taking that much electricity. They didn't know what to do. I was paralyzed. I was in more pain. I didn't, you know. I mean, I went on like this for days, Art. It wasn't, you know, just 28 minutes.
 
 [01:49:06] Art Bell:  
 So yeah, I hear you. So back in the body.
@@ -2361,7 +2358,7 @@ You can achieve it. If you really want a life, you can achieve it. And I want a 
 Okay, but caller, what do you think is holding you up?
 
 [02:48:25] Caller 16:  
-Well, I'm disabled. I don't have the money to. I'm supposed to build a spiritual retreat sixty miles southwest to here, and I have just
+Well, I'm disabled. I don't have the money to. I'm supposed to build a spiritual retreat 60 miles southwest to here, and I have just
 
 [02:48:32] Dannion Brinkley:  
 Like me, doesn't it, Art? I was dead, completely paralyzed, and I had to build a spiritual retreat. Did you have a near-death experience?
@@ -2724,7 +2721,7 @@ It's in as Art unfolds forbidden archaeology, the kind of stuff that Art and I a
 Yeah,
 
 [03:11:18] Dannion Brinkley:  
-And they've discovered it already. It's been discovered. It's when it's like that. Wait forty eight hours before you talk about a UFO.
+And they've discovered it already. It's been discovered. It's when it's like that. Wait 48 hours before you talk about a UFO.
 
 [03:11:27] Dannion Brinkley:  
 It's in one of those kind of modes. But nonetheless, and I listen to Art about a lot of this. I ease it out a little at a time. That's what `dannion.com` is about.

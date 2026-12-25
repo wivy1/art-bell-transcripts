@@ -2411,7 +2411,7 @@ Hi. Good to talk to you, Kathleen. I was had a fortunate privilege to talk to yo
 Uh-huh.
 
 [02:24:50] Caller 14 (Andy):  
-In the past ten years, I've seen certain documentaries and talked to certain people that claim that some division in the government basically has the directions to where this place is at, and actually one of the entrances is from a deep cave system.
+In the past 10 years, I've seen certain documentaries and talked to certain people that claim that some division in the government basically has the directions to where this place is at, and actually one of the entrances is from a deep cave system.
 
 [02:25:06] Kathleen Keating:  
 Uh-huh.
@@ -2519,7 +2519,7 @@ Hi. I wanted to ask you, Kathleen, if you ever heard of the Bayside Prophecies i
 Yes, I have.
 
 [02:31:29] Caller 15 (Kevin):  
-Jesus and Mary were appearing to Veronica Lueken for twenty-five years.
+Jesus and Mary were appearing to Veronica Lueken for 25 years.
 
 [02:31:33] Kathleen Keating:  
 Right.

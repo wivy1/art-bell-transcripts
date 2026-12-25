@@ -1322,7 +1322,7 @@ The danger is that we may shoot ourselves in the foot, or you know, pick up a ro
 How are we able to build a laser strong enough to overcome the limiting effects of the lower part of the atmosphere? I understand they were quite successful with lasers at high altitudes where the atmosphere is very thin. But now we're talking about ground-based lasers.
 
 [02:09:07] Michio Kaku:  
-That's right. That's quite difficult. 90% of the energy is absorbed by the air, as you correctly point out. Therefore, you have to have super lasers that can afford to waste 90%, heating up the air, as they go through the air to knock out a satellite, which is like two hundred miles above the Earth's surface.
+That's right. That's quite difficult. 90% of the energy is absorbed by the air, as you correctly point out. Therefore, you have to have super lasers that can afford to waste 90%, heating up the air, as they go through the air to knock out a satellite, which is like 200 miles above the Earth's surface.
 
 [02:09:26] Art Bell:  
 Right.

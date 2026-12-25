@@ -1155,7 +1155,7 @@ Yeah, probably somewhere around the type two.
 Type two, huh? They were here a couple of actually previous to a couple thousand years ago, and they left. They left a machine.
 
 [01:29:18] William Henry:  
-They left a device. It's called the Pillar of Osiris, the Tree of Peace, the Tree of Life. Various names for it. They left multiple copies of it, as well. It had been carted around the ancient world, the Middle East, Iran, Iraq. It did a tour of duty in France, first in southern France, then in Chartres Cathedral in northern France, about sixty miles from Paris.
+They left a device. It's called the Pillar of Osiris, the Tree of Peace, the Tree of Life. Various names for it. They left multiple copies of it, as well. It had been carted around the ancient world, the Middle East, Iran, Iraq. It did a tour of duty in France, first in southern France, then in Chartres Cathedral in northern France, about 60 miles from Paris.
 
 [01:29:37] Art Bell:  
 Right.

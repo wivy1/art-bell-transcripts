@@ -2330,7 +2330,7 @@ You know, the people are beginning to move out into the country, into the areas 
 Yeah, that might be an argument that holds water.
 
 [02:37:24] Caller 24 (Hans):  
-I mean, we had a tornado in 1965 that went up about four miles in Tacoma, started in a park, knocked down hundred-year-old trees. Actually, went between the house that my parents were in and I was in, and our neighbor's house, right between the two of them, and over the little rise and went away. So, I mean, we have tornadoes here. Rarely, yes. Never, no. We have them here.
+I mean, we had a tornado in 1965 that went up about 4 miles in Tacoma, started in a park, knocked down hundred-year-old trees. Actually, went between the house that my parents were in and I was in, and our neighbor's house, right between the two of them, and over the little rise and went away. So, I mean, we have tornadoes here. Rarely, yes. Never, no. We have them here.
 
 [02:37:48] Art Bell:  
 I have another theory.

@@ -1156,7 +1156,7 @@ Well, there is also the probably the other aspect because it also affects the ho
 Right. So did they dig?
 
 [02:17:04] Michael Maginot:  
-And so they so we first of all got a dog, and the dog didn't react to anything. So we then started to dig, and about there seems to be two levels, about two feet deep and two and a half feet deep. So, the two feet deep would have meant the second thing that was buried, and it was coming up with things kind of relating to an older woman.
+And so they so we first of all got a dog, and the dog didn't react to anything. So we then started to dig, and about there seems to be two levels, about 2 feet deep and two and a half feet deep. So, the 2 feet deep would have meant the second thing that was buried, and it was coming up with things kind of relating to an older woman.
 
 [02:17:33] Art Bell:  
 What?

@@ -419,7 +419,7 @@ Nuts. But how does that? How
 Does that? Square with this
 
 [00:26:29] Art Bell:  
-For twenty five years. The government has concealed evidence of lifelike formation on them.
+For 25 years. The government has concealed evidence of lifelike formation on them.
 
 [00:26:34] Richard C. Hoagland:  
 Precisely. So what you're doing is not only making the agency look bad, but you're taking one of your own key consultants and making him look like a fool, because you're saying officially from Disney, this man's a damn liar.
@@ -1409,7 +1409,7 @@ My gosh!
 The gerbil story about Richard Gere.
 
 [01:39:04] Richard Roeper:  
-Yeah, it's the longest relationship of his life has been with this gerbil. Poor Richard, this story's been going around for twenty years, and you know, there are so many people where they know the nurse was in the emergency room the day he was wheeled in with this gerbil in a very uncomfortable place. And I always say, oh gosh, well then put that nurse in touch with me. And of course, once again, that nurse doesn't exist because the story never happened. But man, that story's been on for about fifteen, twenty years,
+Yeah, it's the longest relationship of his life has been with this gerbil. Poor Richard, this story's been going around for 20 years, and you know, there are so many people where they know the nurse was in the emergency room the day he was wheeled in with this gerbil in a very uncomfortable place. And I always say, oh gosh, well then put that nurse in touch with me. And of course, once again, that nurse doesn't exist because the story never happened. But man, that story's been on for about fifteen, twenty years,
 
 [01:39:31] Art Bell:  
 And he must seriously suffer from that. I mean, that's a terrible story.
@@ -3083,10 +3083,7 @@ I'm
 Sure of it. Anyway, more unscreened open lines coming right up. Hey, here's a couple of items that might make you scratch your head. Tens of thousands of flamingos on Central Kenya's Lake Bogoria have died since July of an unidentified illness. They, of course, suspect pollution. Thousands of flamingos. And then this item, and I don't know what you want to read into this, and I'm not sure what I read into it, but if you believe that we evolved from the simian class, you might get something out of this, or maybe not. Headline: Drought attack. A group of thirsty monkeys in drought-stricken Kenya are reported to have stoned a shepherd to death as he was watering his cattle. Ali Adam Hussein stopped in the northeastern district of Oshir to water his livestock at a pond when the monkeys attacked him by throwing stones. The East African Standard reported that Hussein was taken to a clinic in the city of Ajawa, but later died of severe head injuries, according to a nurse in that community. It was not known what type of monkeys were involved in the attack. However, baboons are notorious for throwing objects when angered. But, you know what's not said here? What if they were trying to kill him for food? Do you remember, remember the movie Two Thousand and One? Do you remember the Obelisk? Do you remember what happened right after the Obelisk? Do you remember the ancient man picking up a club and clubbing another? The use of weapons, the use of the first use of tools. What if these monkeys in Kenya are beginning to undergo some kind of change, consistent with? not creation. And I'll just leave it at that. On the international line, whoops, you would have been on the air. We missed you. Sorry about that. West of the Rockies, you're on the air. Hello.
 
 [02:59:28] Caller 15:  
-Good morning,
-
-[02:59:30] Caller 15:  
-Art. How you doing?
+Good morning, Art. How you doing?
 
 [02:59:31] Art Bell:  
 I'm doing all right, sir. You must be in a truck.

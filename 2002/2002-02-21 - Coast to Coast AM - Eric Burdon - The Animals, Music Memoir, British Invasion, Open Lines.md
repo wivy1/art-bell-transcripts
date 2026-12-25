@@ -158,10 +158,10 @@ Ah, somebody said that. Yes.
 Yeah. Well, I just like maybe a month ago, I went to a store called Rite Aid, and they and
 
 [00:18:26] Art Bell:  
-They had three liters.
+They had 3 liters.
 
 [00:18:27] Caller 3 (Jeremy):  
-Yeah, they have three liters. There's like I think like they were made by the brand of Rite Aid, I guess.
+Yeah, they have 3 liters. There's like I think like they were made by the brand of Rite Aid, I guess.
 
 [00:18:33] Art Bell:  
 All right. Yeah. Some other people told me that too. It's still a very interesting story, huh?

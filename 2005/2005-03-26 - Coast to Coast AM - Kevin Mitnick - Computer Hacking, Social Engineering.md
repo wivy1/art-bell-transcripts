@@ -860,7 +860,7 @@ And what they do is they base their they they measure their losses. They call th
 Right.
 
 [01:17:01] Kevin Mitnick:  
-Usually online, you do that through a password. But the problem is, is with all these phishing scams going on on the internet, how do you you know? And people are giving up their password through phishing scams by people that are victims of social engineering attacks. So these static passwords are are really dangerous because you never know when somebody else has your password. So stronger forms of authentication are like smart cards, maybe a device you carry on your keychain that the code changes every sixty seconds, maybe a biometric like your like your your thumbprint or you know an eye retina scan. Well, the problem is for banks, credit card companies, and banks to deploy these technologies, it will actually cost them more money to deploy that technology than than what they would then what the losses they were suffering. So what they do is they just choose to accept the loss.
+Usually online, you do that through a password. But the problem is, is with all these phishing scams going on on the internet, how do you you know? And people are giving up their password through phishing scams by people that are victims of social engineering attacks. So these static passwords are are really dangerous because you never know when somebody else has your password. So stronger forms of authentication are like smart cards, maybe a device you carry on your keychain that the code changes every 60 seconds, maybe a biometric like your like your your thumbprint or you know an eye retina scan. Well, the problem is for banks, credit card companies, and banks to deploy these technologies, it will actually cost them more money to deploy that technology than than what they would then what the losses they were suffering. So what they do is they just choose to accept the loss.
 
 [01:17:54] Art Bell:  
 But again, do you know what percentage they consider to be tolerable and what in fact they are paying-that's probably very secret.
@@ -938,7 +938,7 @@ Example: A guy walks into a building, a building of a company, and during the da
 Yes.
 
 [01:20:59] Kevin Mitnick:  
-Walks up to the receptionist. Maybe ten minutes after sitting down, the person's dressed in the suit, so the person has that authority. You know, looks like a typical business man or woman.
+Walks up to the receptionist. Maybe 10 minutes after sitting down, the person's dressed in the suit, so the person has that authority. You know, looks like a typical business man or woman.
 
 [01:21:10] Art Bell:  
 Probably a briefcase.
@@ -1172,7 +1172,7 @@ And the contest was how far, you know, the distance to, you know, you basically 
 Oh my God.
 
 [01:35:42] Kevin Mitnick:  
-Fifty-one miles, and they were doing this all. I guess they, I don't know if they drove up to like Mount Potosi or something, but I mean, they they actually got that distance. So these these guys that basically hitchhiked all the way to Vegas to go this, you know, hacker convention won the contest.
+51 miles, and they were doing this all. I guess they, I don't know if they drove up to like Mount Potosi or something, but I mean, they they actually got that distance. So these these guys that basically hitchhiked all the way to Vegas to go this, you know, hacker convention won the contest.
 
 [01:36:00] Art Bell:  
 Oh my God. Oh, that's so frightening, and and yet and it's all our convenience versus security, isn't it? In other words,
@@ -1958,7 +1958,7 @@ Yeah, I probably wouldn't understand it anyway.
 So, if you're doing anything sensitive over wireless, I'd make sure that you're using something like SSL. Or if you're using like, if you're to do anything, like a lot of those Yahoo and Hotmail accounts, I think they use SSL to log in. But once you're logged in, all your email is sent over the wireless network in the clear.
 
 [02:19:51] Caller 8:  
-All right. And then a second question was for you, Art, about the weather, because I live on the other side of the pass from you, and I remember I think it was last summer the lake was down like seventy-five feet or something.
+All right. And then a second question was for you, Art, about the weather, because I live on the other side of the pass from you, and I remember I think it was last summer the lake was down like 75 feet or something.
 
 [02:20:05] Art Bell:  
 Yes.

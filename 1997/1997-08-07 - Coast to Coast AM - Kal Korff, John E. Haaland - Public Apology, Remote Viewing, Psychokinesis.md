@@ -2399,7 +2399,7 @@ Yes, in fact, I brought it up earlier in the show.
 Okay, I guess I missed that part of the show. What did you have to say about that?
 
 [03:12:38] John E. Haaland:  
-As you may be aware, I've been practicing the martial arts for about thirty years, and a Kundalini effect is a powerful way to raise energy up from the spine.
+As you may be aware, I've been practicing the martial arts for about 30 years, and a Kundalini effect is a powerful way to raise energy up from the spine.
 
 [03:12:48] Caller 20 (Tim):  
 Yes,

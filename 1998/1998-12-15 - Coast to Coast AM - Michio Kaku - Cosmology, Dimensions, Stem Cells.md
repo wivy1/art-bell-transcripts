@@ -324,7 +324,7 @@ But the answer was you have to jump 25,000 miles per hour to reach the moon.
 Right.
 
 [00:29:34] Michio Kaku:  
-And what did they have in England in the 1600s? They had horses and carriages that went five miles per hour. So he must have cried, realizing that he had a theory, an equation one inch long, that would allow him to predict what it would take to manipulate gravity to reach the moon. He couldn't imagine that one day we would have rocket ships. Well, today we physicists feel like Newton. We have a theory, a theory of ten dimensions, which would allow us to manipulate space, allow us to play with space and time, like the Q, perhaps.
+And what did they have in England in the 1600s? They had horses and carriages that went 5 miles per hour. So he must have cried, realizing that he had a theory, an equation one inch long, that would allow him to predict what it would take to manipulate gravity to reach the moon. He couldn't imagine that one day we would have rocket ships. Well, today we physicists feel like Newton. We have a theory, a theory of ten dimensions, which would allow us to manipulate space, allow us to play with space and time, like the Q, perhaps.
 
 [00:30:07] Art Bell:  
 Do you?
@@ -923,7 +923,7 @@ Mickey Mantle died because his liver gave out.
 Right.
 
 [01:23:57] Michio Kaku:  
-And there are thousands of people in line for livers and kidneys. And in 5 to 10 years, we will start to grow the first of these organs of the human body. Skin cells already, by the way, can already be grown. We can grow about two acres of skin from just a few of your skin cells.
+And there are thousands of people in line for livers and kidneys. And in 5 to 10 years, we will start to grow the first of these organs of the human body. Skin cells already, by the way, can already be grown. We can grow about 2 acres of skin from just a few of your skin cells.
 
 [01:24:13] Art Bell:  
 Really?
@@ -1654,7 +1654,7 @@ I'll tell you, it is your mission during the days I'm gone, the following three 
 [02:19:22] Michio Kaku:  
 Well, I think he's taking a real cold, hard look at the financial crisis that is ripping across the world, and also a real sober look at the economic problems that we're facing. I think we're seeing the birth pangs. You know, the birth pangs of the beginning of a new civilization. Whether or not we're going to successfully go to maturity is a whole other question. But I think we're witnessing the birth pangs of a new economic order, and I think that certain nations are going to experience tremendous poverty, especially because commodity prices have been dropping for the last 70 years.
 
-You know that copper and steel and coffee beans and pork bellies. The average price of commodities has been dropping for seventy years, and they will probably continue to drop in the 21st century. While the price of brain power, like software and high technology and stuff like that, has been rising over the last several decades, and so I think that the 21st century, the economies are going to be based on a slightly different form of capitalism. Instead of natural resources being the source of wealth, which is what capitalism is normally is based on, brain power, high technology is going to be the currency and the source of income for the 21st century, and that's just on my opinion. I interviewed the economists at MIT and other universities, where they agreed that we are witnessing a seismic shift in what creates things of value. That bananas and coffee beans have been dropping in price, and those countries that used to think they were rich because they had natural resources, they're going to see a lot of their economy being reduced to dust. As small countries that invest in education, science, invest in high technology, those are the countries that are going to thrive in the 21st century.
+You know that copper and steel and coffee beans and pork bellies. The average price of commodities has been dropping for 70 years, and they will probably continue to drop in the 21st century. While the price of brain power, like software and high technology and stuff like that, has been rising over the last several decades, and so I think that the 21st century, the economies are going to be based on a slightly different form of capitalism. Instead of natural resources being the source of wealth, which is what capitalism is normally is based on, brain power, high technology is going to be the currency and the source of income for the 21st century, and that's just on my opinion. I interviewed the economists at MIT and other universities, where they agreed that we are witnessing a seismic shift in what creates things of value. That bananas and coffee beans have been dropping in price, and those countries that used to think they were rich because they had natural resources, they're going to see a lot of their economy being reduced to dust. As small countries that invest in education, science, invest in high technology, those are the countries that are going to thrive in the 21st century.
 
 [02:21:14] Art Bell:  
 All right. I promise phones. I must go to them. First time caller line. You're on the air with Dr. Michio Kaku. Where are you, please?

@@ -1230,7 +1230,7 @@ Yes. And we've made progress. The trend curve is for more freedom, not less. The
 Absolutely correct.
 
 [01:27:44] Richard C. Hoagland:  
-And here we are. and we stood in Washington, and in the full withering fire of the Washington Post. All right, we basically said, okay, guys, this is what's out there. And within days, Carl Sagan is saying on ABC that Hoagland might be right about Mars. And Ed Mitchell is saying the government's been hiding UFOs for fifty years.
+And here we are. and we stood in Washington, and in the full withering fire of the Washington Post. All right, we basically said, okay, guys, this is what's out there. And within days, Carl Sagan is saying on ABC that Hoagland might be right about Mars. And Ed Mitchell is saying the government's been hiding UFOs for 50 years.
 
 [01:28:04] Art Bell:  
 I know.

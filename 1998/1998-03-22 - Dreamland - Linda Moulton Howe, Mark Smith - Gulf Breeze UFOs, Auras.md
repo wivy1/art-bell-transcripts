@@ -92,10 +92,10 @@ Indeed, it was striking. I mean, you couldn't miss it. It was just so. It was ph
 Don, could you estimate how long it took to get from one where you picked it up to the other side of the sky? How quickly did that occur?
 
 [00:11:22] Don Rash:  
-Probably ten seconds.
+Probably 10 seconds.
 
 [00:11:24] Art Bell:  
-Ten seconds.
+10 seconds.
 
 [00:11:25] Don Rash:  
 So it was lengthy.
@@ -695,7 +695,7 @@ Do it all the time.
 All right.
 
 [01:11:50] Mark Smith:  
-Okay. For those of you listening at home, kids, try this at home. Stand. Get someone that you want to look at, or you can do this in the mirror. You can look at yourself in the mirror and see your own aura. But it's probably a little bit easier when you're first starting. Get someone to stand about 18 inches in front of a white or at least a neutral-colored wall. Get them to breathe deeply, rock gently from side to side. I'll explain why you do that in a minute. But get them to rock gently from side to side, and you, the viewer, stand at least eight to ten feet away from them.
+Okay. For those of you listening at home, kids, try this at home. Stand. Get someone that you want to look at, or you can do this in the mirror. You can look at yourself in the mirror and see your own aura. But it's probably a little bit easier when you're first starting. Get someone to stand about 18 inches in front of a white or at least a neutral-colored wall. Get them to breathe deeply, rock gently from side to side. I'll explain why you do that in a minute. But get them to rock gently from side to side, and you, the viewer, stand at least 8 to 10 feet away from them.
 
 [01:12:25] Art Bell:  
 Okay.

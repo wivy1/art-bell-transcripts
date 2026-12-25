@@ -1820,7 +1820,7 @@ All right. Batteries are running low. Happens to the best of us. I'm Art Bell. T
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295, to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:46:04] Art Bell:  
-My guest is Candice DeLong in the FBI for twenty years. We're about to find out what kind of profile somebody committing that sort of crime, the murder, the rape, what kind of person that would be. There's a lot of people that object to profiles because people are stopped because profiles because they simply look like somebody. So we'll talk about all of that in a moment. Candice DeLong, right back. Stay right there. Some profiling is kind of objectionable in a way, perhaps not the type we're about to talk about, and it's certainly very useful in law enforcement. However, I, for example, went to the Super Bowl. My wife and I went to the Super Bowl in Tampa last year, and we were profiled. There was a video camera hooked to a computer that was profiling every face that walked into the Super Bowl, checking it against criminal files and that sort of thing. On the street, people who look like druggies get stopped more than people who don't look like druggies. People who cross the border and have a bead of sweat on their forehead or look nervous are stopped and searched more frequently than little old ladies and so forth and so on. That's profiling, basic profiling, isn't it?
+My guest is Candice DeLong in the FBI for 20 years. We're about to find out what kind of profile somebody committing that sort of crime, the murder, the rape, what kind of person that would be. There's a lot of people that object to profiles because people are stopped because profiles because they simply look like somebody. So we'll talk about all of that in a moment. Candice DeLong, right back. Stay right there. Some profiling is kind of objectionable in a way, perhaps not the type we're about to talk about, and it's certainly very useful in law enforcement. However, I, for example, went to the Super Bowl. My wife and I went to the Super Bowl in Tampa last year, and we were profiled. There was a video camera hooked to a computer that was profiling every face that walked into the Super Bowl, checking it against criminal files and that sort of thing. On the street, people who look like druggies get stopped more than people who don't look like druggies. People who cross the border and have a bead of sweat on their forehead or look nervous are stopped and searched more frequently than little old ladies and so forth and so on. That's profiling, basic profiling, isn't it?
 
 [01:47:20] Candice DeLong:  
 Yes, that's a different type of profiling than the kind that I'm talking about, criminal personality profiling of unknown offenders.
@@ -2105,13 +2105,13 @@ Absolutely.
 You do.
 
 [02:01:17] Candice DeLong:  
-I was a psychiatric nurse for ten years.
+I was a psychiatric nurse for 10 years.
 
 [02:01:19] Art Bell:  
 How could Bundy not have been classically mentally ill?
 
 [02:01:24] Candice DeLong:  
-Because well, in his day, he would have been diagnosed as psychopath, and that is a clinical term that has now evolved to the term evolved to sociopath, and now it's and then it evolved to antisocial personality disorder. Basically, that is a clinical term for a butthead. It's we call character disorder. It's just a yeah. Okay, I work with the mentally ill for ten years. I mean, I work with people that literally heard voices in their head that told them they were evil and that they needed to eat flies because they were unworthy of food and they were very delusional.
+Because well, in his day, he would have been diagnosed as psychopath, and that is a clinical term that has now evolved to the term evolved to sociopath, and now it's and then it evolved to antisocial personality disorder. Basically, that is a clinical term for a butthead. It's we call character disorder. It's just a yeah. Okay, I work with the mentally ill for 10 years. I mean, I work with people that literally heard voices in their head that told them they were evil and that they needed to eat flies because they were unworthy of food and they were very delusional.
 
 [02:02:05] Art Bell:  
 Psychotic, schizophrenic.
@@ -2207,7 +2207,7 @@ I think we dropped the ball when it comes to taking care of the mentally ill in 
 Right.
 
 [02:11:42] Candice DeLong:  
-He was killing people, disemboweling them, and drinking their blood because he really believed and had for ten years that alien spaceships were drying up his blood, turning his blood into mud, and he had to replace it. For years, he killed small animals and drank their blood, and then he moved on to people.
+He was killing people, disemboweling them, and drinking their blood because he really believed and had for 10 years that alien spaceships were drying up his blood, turning his blood into mud, and he had to replace it. For years, he killed small animals and drank their blood, and then he moved on to people.
 
 [02:11:57] Art Bell:  
 Actually, that's classic vampire behavior.

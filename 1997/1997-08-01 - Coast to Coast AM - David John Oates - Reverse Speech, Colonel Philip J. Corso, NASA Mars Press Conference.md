@@ -1795,7 +1795,7 @@ David, what were they? Would you please give me the forward portion of that agai
 Sure. Okay. Yeah, we go.
 
 [02:16:29] Matthew Golombek (recording):  
-That even greater land distance rover records on Mars by going a full six meters in autonomous fashion, as will be described later. Over to this region behind these two rocks named Calvin and Hobbes.
+That even greater land distance rover records on Mars by going a full 6 meters in autonomous fashion, as will be described later. Over to this region behind these two rocks named Calvin and Hobbes.
 
 [02:16:43] David John Oates:  
 And they just talk about they're traveling behind these two rocks. It's just operations the rovers being put through. And I think we are seeing one of the other things that rover is doing, looking for a city and the remains of something. We'll play those two reversals again.

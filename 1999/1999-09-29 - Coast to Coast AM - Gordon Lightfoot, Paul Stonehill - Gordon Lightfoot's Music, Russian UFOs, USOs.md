@@ -203,7 +203,7 @@ You were not that long ago in Las Vegas, weren't you?
 We did. We played at the House of Blues in Las Vegas. We had a great time, and everything went really well there.
 
 [00:16:14] Art Bell:  
-Las Vegas is just over the hill from me. If I go outside right now, I can see the lights of Las Vegas, ah, lighting up the night sky. I'm about sixty five miles away, and that's how much light there comes from Las Vegas. Is that not an amazing place now?
+Las Vegas is just over the hill from me. If I go outside right now, I can see the lights of Las Vegas, ah, lighting up the night sky. I'm about 65 miles away, and that's how much light there comes from Las Vegas. Is that not an amazing place now?
 
 [00:16:29] Gordon Lightfoot:  
 Yes, it is. You're located outside of Las Vegas.
@@ -1053,7 +1053,7 @@ Many. Throughout, let's say, in the early 1960s, Lieutenant Commander Alexakalov
 A swimmers. What are swimmers?
 
 [01:37:44] Paul Stonehill:  
-Gigantic beings that are about, I would say, nine feet in tall, and swimming at will at the bottoms of Soviet lakes, doing something that they need to do. Humanoid beings that have no aqualungs, no, you know, breathing apparatuses.
+Gigantic beings that are about, I would say, 9 feet in tall, and swimming at will at the bottoms of Soviet lakes, doing something that they need to do. Humanoid beings that have no aqualungs, no, you know, breathing apparatuses.
 
 [01:38:07] Art Bell:  
 I never heard of this.
@@ -2090,7 +2090,7 @@ And to me, if they came, they'd be from one of those two groups, and they could 
 Then why would there be a difference if it was His image somewhere else?
 
 [02:59:29] Caller 15:  
-Well, what I'm saying is they don't all look Scandinavian here on Earth, right? I mean, there's a tribe in Africa that's over seven feet tall on average, and then there's pygmies, and we all.
+Well, what I'm saying is they don't all look Scandinavian here on Earth, right? I mean, there's a tribe in Africa that's over 7 feet tall on average, and then there's pygmies, and we all.
 
 [02:59:41] Art Bell:  
 I know, but there's still a basic configuration, right? Right. A couple of legs, a couple of arms, a couple of eyes, nose, mouth, all that sort of thing, right?

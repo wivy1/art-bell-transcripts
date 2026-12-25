@@ -1600,7 +1600,7 @@ Okay, well, this will give some idea to the people of the kind of person you are
 I'm looking at it right now.
 
 [01:53:47] Art Bell:  
-Yeah, your hand. You know, you've got your hand there toward the back of it, and my God, that foot must be - if I were going to guess, I'd say more than two feet long.
+Yeah, your hand. You know, you've got your hand there toward the back of it, and my God, that foot must be - if I were going to guess, I'd say more than 2 feet long.
 
 [01:54:00] James McMullen:  
 No, oddly enough, it must be the way the shot was taken. The general measurement is it's 14 inches long from toe to heel.
@@ -1669,7 +1669,7 @@ Still on the books.
 Yeah, yeah, there must have been some reason why they passed that law.
 
 [01:56:04] Caller 15 (Peter):  
-Well, at the time that I read when the law first went into effect, they were curious about Sasquatch, and only because I think their county extends up to the southern boundary of Mount St. Helens National Park, or National Volcanic Monument, as it's really called. And Ape Cave is not too far from their boundary, only about five miles.
+Well, at the time that I read when the law first went into effect, they were curious about Sasquatch, and only because I think their county extends up to the southern boundary of Mount St. Helens National Park, or National Volcanic Monument, as it's really called. And Ape Cave is not too far from their boundary, only about 5 miles.
 
 [01:56:28] Art Bell:  
 Ape Cave?
@@ -2245,7 +2245,7 @@ And I was like, "Oh wow!" And I was panicking. I think I might have even screame
 Oh.
 
 [02:42:53] Caller 23 (Kevin):  
-And it started falling on me almost, about I would say three feet from falling on me, the tip of the top of the tree.
+And it started falling on me almost, about I would say 3 feet from falling on me, the tip of the top of the tree.
 
 [02:43:02] Art Bell:  
 Holy smokes!

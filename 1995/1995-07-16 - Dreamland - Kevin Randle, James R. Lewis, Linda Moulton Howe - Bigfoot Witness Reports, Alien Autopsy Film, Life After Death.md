@@ -899,7 +899,7 @@ You mean I'm talking to him now?
 Yes, absolutely. You're on the air.
 
 [01:06:07] Caller 1:  
-Oh, I got a question. I want to know something about apparition. This was about, oh, five, six months ago now. I was sitting up in bed watching TV and I fell asleep. And all of a sudden I woke up and along the edge of my bed was a little man about four feet long and he had a brilliant colored red, green clothes and I mean I started I screamed and I turned. He said pick up my phone. I was going to call 911.
+Oh, I got a question. I want to know something about apparition. This was about, oh, five, six months ago now. I was sitting up in bed watching TV and I fell asleep. And all of a sudden I woke up and along the edge of my bed was a little man about 4 feet long and he had a brilliant colored red, green clothes and I mean I started I screamed and I turned. He said pick up my phone. I was going to call 911.
 
 [01:06:37] Art Bell:  
 911\.

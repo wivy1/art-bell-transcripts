@@ -988,7 +988,7 @@ When you take a look head on, it's no longer there.
 That's right.
 
 [01:20:00] Ralph Sarchie:  
-This particular shadow that we were seeing, you could see head on, and it was rather large. It was about eight feet tall. My wife had seen it first. I had seen it soon after that, and then it reappeared once again, you know, in my home.
+This particular shadow that we were seeing, you could see head on, and it was rather large. It was about 8 feet tall. My wife had seen it first. I had seen it soon after that, and then it reappeared once again, you know, in my home.
 
 [01:20:16] Art Bell:  
 Well, as I began to get these thousands of responses, Sergeant, many of them said at first I saw them in my peripheral vision, but for some time now I've been seeing them head on.

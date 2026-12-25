@@ -561,7 +561,7 @@ Yeah,
 Or in terms of a hollow earth, it is certainly nowhere near 1,000 or 2,000 or 3,000 or 4,000 miles. Oh, when you think about the Earth's diameter being, I think somewhere in the neighborhood of 7,750 miles, 3 miles is barely scratching the surface.
 
 [01:01:19] Art Bell:  
-What happens when you get down three miles? Are there any changes that are notable?
+What happens when you get down 3 miles? Are there any changes that are notable?
 
 [01:01:24] Richard Sauder:  
 It gets hotter, but again, that depends on the local geology. If you're in a volcanically active area, it's going to get hotter sooner as you approach a magma, a magma, an area where there's magma, for example.
@@ -671,7 +671,7 @@ There's quite a bit more to it, but individually, two of them also confirmed tha
 Interesting inside information. We appreciate what you told us, sir. Thank you. And especially anything about the phone company.
 
 [01:09:49] Richard Sauder:  
-You know, I would say I was in Denver- Denver area last week, and one of the facilities I mentioned in my book as a possible location for an underground installation is Table Mountain, which is just north of Boulder, about ten or fifteen miles off of Route 36. If you're from the Denver-Boulder area, you may know what I'm referring to. This show airs in that area, doesn't it, Art?
+You know, I would say I was in Denver- Denver area last week, and one of the facilities I mentioned in my book as a possible location for an underground installation is Table Mountain, which is just north of Boulder, about 10 or 15 miles off of Route 36. If you're from the Denver-Boulder area, you may know what I'm referring to. This show airs in that area, doesn't it, Art?
 
 [01:10:14] Art Bell:  
 Oh, yes.

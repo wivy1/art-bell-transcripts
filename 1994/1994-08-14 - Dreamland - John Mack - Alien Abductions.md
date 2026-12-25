@@ -276,7 +276,7 @@ Something like that. There is something in the state of mind, the receptivity, t
 All right, all right. Thank you very much. Doctor, can- have you made any determination about how many different types of beings have been described to you?
 
 [00:31:11] John Mack:  
-To me, about five kinds. But there are people that have more information about that than than I than I do. Jim Harder, for instance, in the Berkeley area, he knows you know many more types than I do. He's been studying this for twenty years.
+To me, about five kinds. But there are people that have more information about that than than I than I do. Jim Harder, for instance, in the Berkeley area, he knows you know many more types than I do. He's been studying this for 20 years.
 
 Linda knows- has described- Linda Moulton Howe has described all kinds. I, I've- my, mine have been restricted to the, what the the little grays, the more taller luminous beings, the sort of reptilian-looking ones. Sometimes praying mantis-like creatures are seen, and then various sort of more human-looking ones that work alongside the other beings on the ships. But I, I mean, I, I'm not an alien demographer.
 
@@ -421,7 +421,7 @@ I think, I think that we simply don't have another way to think about it. In oth
 They actually did find, you know, in a crop formation in Germany, a plate that was dug up in the crop formation, which had all the same symbols on it that the crop formation itself had.
 
 [00:43:58] John Mack:  
-And this, this plate has been studied, analyzed, found to have metals in it that that are peculiar and haven't been found anyplace else. And that has not gotten the publicity that that you would think that it had because it is the smoking gun. It is the physical artifact that they're all asking for. So what they do in that case is just not pay that much attention to it. I mean that's that would be the exact thing that they're asking for. The critics ask for, but you know, if we're not ready for it, it's like the, you know, meteorites, and in the, the scientists who discovered meteorites in Europe repressed the evidence for thirty-nine years because he thought he would be ridiculed if he said that objects could fall from the sky.
+And this, this plate has been studied, analyzed, found to have metals in it that that are peculiar and haven't been found anyplace else. And that has not gotten the publicity that that you would think that it had because it is the smoking gun. It is the physical artifact that they're all asking for. So what they do in that case is just not pay that much attention to it. I mean that's that would be the exact thing that they're asking for. The critics ask for, but you know, if we're not ready for it, it's like the, you know, meteorites, and in the, the scientists who discovered meteorites in Europe repressed the evidence for 39 years because he thought he would be ridiculed if he said that objects could fall from the sky.
 
 [00:44:42] Art Bell:  
 All right, doctor, we're going to pause there. We're at the top of the hour, so rest for about six or seven minutes. When we come back, we're going to tell people how to get your book. All right?

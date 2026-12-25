@@ -696,7 +696,7 @@ I would have thought so. You know, this is the way our minds work. We have this 
 I know.
 
 [00:57:54] Simeon Hein:  
-But I saw objects become like molten liquid in front of my eyes. You're standing three feet in front of this guy, and the person that invited me to see this was actually a surgeon from a hospital who was taking my remote viewing classes in Japan.
+But I saw objects become like molten liquid in front of my eyes. You're standing 3 feet in front of this guy, and the person that invited me to see this was actually a surgeon from a hospital who was taking my remote viewing classes in Japan.
 
 [00:58:07] Art Bell:  
 Really?
@@ -786,7 +786,7 @@ They said there was no magic tricks there.
 No magic. All right, so-
 
 [01:07:07] Simeon Hein:  
-He couldn't explain how he did it, but he said no sleight of hand. Those bottles were really stretching in his hand into something that was two feet long, a Coke bottle or a, you know, a lighter.
+He couldn't explain how he did it, but he said no sleight of hand. Those bottles were really stretching in his hand into something that was 2 feet long, a Coke bottle or a, you know, a lighter.
 
 [01:07:18] Art Bell:  
 Well, okay, you heard what I said just as we went into break, burning at the stake and all of that. Well, you know-
@@ -1419,7 +1419,7 @@ Yes, they didn't even seem to belong. He couldn't barely understand what they we
 Like he went through another dimension,
 
 [01:52:59] Simeon Hein:  
-Exactly. And when he got back to the circle, he wanted to show. He said, "Look, what I found something. Come-" And he from their point of view, he had only been gone five minutes, or something like that. From his point of view, it seemed like he had been gone for an hour, and then when he tried to go find the campfire and everything again, he couldn't find it, and the car was right next to him the whole time. It was a very strange experience, and other researchers have reported this similar types of experiences, where a friend of theirs went back into the circle, and from their point of view in the car waiting for them, it seemed like hours. Yet for the person in the circle, it maybe it seemed like ten minutes, and that seems like time is getting dilated or warped in some way, which it by the way is consistent with relativity theory, special relativity theory, that time can be different from points different points of view, and so I'm not sure exactly what accounts for it, but it does seem that that may be happening. Some experiments I've heard of that have been done with watches is that if you take two very good quality watches and you leave one in the circle and leave one outside, that sometimes you can see a noticeable change where there shouldn't be any.
+Exactly. And when he got back to the circle, he wanted to show. He said, "Look, what I found something. Come-" And he from their point of view, he had only been gone five minutes, or something like that. From his point of view, it seemed like he had been gone for an hour, and then when he tried to go find the campfire and everything again, he couldn't find it, and the car was right next to him the whole time. It was a very strange experience, and other researchers have reported this similar types of experiences, where a friend of theirs went back into the circle, and from their point of view in the car waiting for them, it seemed like hours. Yet for the person in the circle, it maybe it seemed like 10 minutes, and that seems like time is getting dilated or warped in some way, which it by the way is consistent with relativity theory, special relativity theory, that time can be different from points different points of view, and so I'm not sure exactly what accounts for it, but it does seem that that may be happening. Some experiments I've heard of that have been done with watches is that if you take two very good quality watches and you leave one in the circle and leave one outside, that sometimes you can see a noticeable change where there shouldn't be any.
 
 [01:54:05] Art Bell:  
 So, have you actually seen that?
@@ -1998,7 +1998,7 @@ Oh, but proof is important, and you're you know you are telling me you did make 
 Well, you know, Occam's Razor says do not multiply entities beyond necessity. If someone can present to me any evidence, again, I'm open to the evidence. If someone can show me any evidence that the bigger ones are somehow made by someone different than the medium ones that I've seen done, I'm willing to see that. But I haven't seen the evidence for that. And I would encourage.
 
 [02:40:33] Art Bell:  
-But doctor, you're making such a claim, you know, against just me, the commoner who looks at this thing, ten acres big, and it looks like it would have taken millions of man-hours, and even then, it would have just seemed impossible for man to have done it without traces, even with the ditches there, the way you were talking about, and all the rest of it. So, isn't the burden of proof, if you're going to make this claim, on you? Show us something ten acres and complicated, and then, well, then fine. What choice do we have?
+But doctor, you're making such a claim, you know, against just me, the commoner who looks at this thing, 10 acres big, and it looks like it would have taken millions of man-hours, and even then, it would have just seemed impossible for man to have done it without traces, even with the ditches there, the way you were talking about, and all the rest of it. So, isn't the burden of proof, if you're going to make this claim, on you? Show us something 10 acres and complicated, and then, well, then fine. What choice do we have?
 
 [02:41:05] Simeon Hein:  
 There are some on my website that are very large that we know were filmed and that are man-made. I don't see any difference between those, Art, and any ones that are just slightly larger. I mean, just because you have a larger chicken doesn't mean that it's not related to the smaller chickens. It just means it had more weeds.

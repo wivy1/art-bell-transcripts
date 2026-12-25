@@ -2065,7 +2065,7 @@ Ah, this happened when I was about five years old, and it was kind of like a nig
 Sure.
 
 [01:45:38] Caller 22 (Mike):  
-And so they went to the front door, and across the way was a schoolyard, and they could see the figure of this man, like I described, going across the schoolyard. So my dad went out after him, and he'd gone around the corner. My dad was going to you know follow his footprints, and there weren't any. But what's really strange about it is, I mean, you know, that was pretty scary for me. But my wife is the one who wanted me to call because she found out we'd been married ten years, and ten years ago, my mother told my wife, which she'd never told me, a week before that it happened. My parents, you know, tucked me into bed, and they came in like 20 minutes later to say good night, and I wasn't there, and they couldn't find me.
+And so they went to the front door, and across the way was a schoolyard, and they could see the figure of this man, like I described, going across the schoolyard. So my dad went out after him, and he'd gone around the corner. My dad was going to you know follow his footprints, and there weren't any. But what's really strange about it is, I mean, you know, that was pretty scary for me. But my wife is the one who wanted me to call because she found out we'd been married 10 years, and ten years ago, my mother told my wife, which she'd never told me, a week before that it happened. My parents, you know, tucked me into bed, and they came in like 20 minutes later to say good night, and I wasn't there, and they couldn't find me.
 
 [01:46:22] Art Bell:  
 And you weren't there?
@@ -2935,7 +2935,7 @@ Anyway, I'm used to going out there, and I was really enjoying the scenery. I al
 Right.
 
 [02:25:54] Caller 32 (Roger):  
-It was flat, maybe thirty feet deep. I mean, you know, the width of it and 150 feet long. And there was no green wet moss or anything. It was just as dry as it could be. You could do jumping jacks or anything and never slip. I'm standing out there, really enjoying the scenery. And all of a sudden, whack! My left leg goes flying up in the air. I'm standing up now and just thinking about it because it went above my eyesight, you know.
+It was flat, maybe 30 feet deep. I mean, you know, the width of it and 150 feet long. And there was no green wet moss or anything. It was just as dry as it could be. You could do jumping jacks or anything and never slip. I'm standing out there, really enjoying the scenery. And all of a sudden, whack! My left leg goes flying up in the air. I'm standing up now and just thinking about it because it went above my eyesight, you know.
 
 [02:26:23] Art Bell:  
 Right.

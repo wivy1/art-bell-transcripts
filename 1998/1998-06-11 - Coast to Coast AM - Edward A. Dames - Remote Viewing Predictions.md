@@ -5,7 +5,7 @@
 **Topic:** Remote Viewing Predictions  
 
 [01:00:00] Art Bell:  
-Alright, here comes PSI TECH's Major Ed Dames. Now, the remote viewing program, of the United States Government, is not in question, that went on for twenty years. Nightline did a show on it. Remote viewing is the ability to discern an object or a person at a remote distance. To actually, eventually, be able to sit down and draw what you are seeing on the other side of the world. Remote viewing is the ability to see through time. In other words, historically, to go back in time or to go forward in time or to discern in the present. The US Government had an active remote viewing program for twenty years. Major Ed Dames was part of that program. Now, he is here, tonight. Major Dames, welcome back.
+Alright, here comes PSI TECH's Major Ed Dames. Now, the remote viewing program, of the United States Government, is not in question, that went on for 20 years. Nightline did a show on it. Remote viewing is the ability to discern an object or a person at a remote distance. To actually, eventually, be able to sit down and draw what you are seeing on the other side of the world. Remote viewing is the ability to see through time. In other words, historically, to go back in time or to go forward in time or to discern in the present. The US Government had an active remote viewing program for 20 years. Major Ed Dames was part of that program. Now, he is here, tonight. Major Dames, welcome back.
 
 [01:01:32] Edward A. Dames:  
 Good evening, Art.

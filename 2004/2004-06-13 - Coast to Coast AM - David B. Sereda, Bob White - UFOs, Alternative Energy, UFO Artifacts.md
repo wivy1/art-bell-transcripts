@@ -599,7 +599,7 @@ Well, they couldn't get the equipment in the piece into the equipment. It was to
 Well, there's that, and they need very tiny samples to do. You know, I gave some of Art's Parts, and they the same deal. It's destructive. I mean, you don't get it back.
 
 [00:26:27] Bob White:  
-Oh, they took the piece off the big end, which is about three inches in diameter and about an inch thick, and I found out later don't need that much.
+Oh, they took the piece off the big end, which is about 3 inches in diameter and about an inch thick, and I found out later don't need that much.
 
 [00:26:39] Art Bell:  
 And so, at the end of the day, they one of the scientists there told you it was not of this Earth. Now, now-

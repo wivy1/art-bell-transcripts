@@ -95,7 +95,7 @@ There are two bright objects hovering over Turkey in orbit. And we -- I have the
 All right.
 
 [03:08:12] Richard C. Hoagland:  
-The geometry is such that if you're standing on the ground, they are at, by the way, thirty-three degrees, looking up toward the sun, you would have seen these objects near the sun. They were relatively close, you know, a couple hundred miles upstairs if this is a correct model, if this is a correct model of what we're seeing. The Soviets put out this image. Of all the images they could have put out. Oh, not the Soviets, the Russians.
+The geometry is such that if you're standing on the ground, they are at, by the way, 33 degrees, looking up toward the sun, you would have seen these objects near the sun. They were relatively close, you know, a couple hundred miles upstairs if this is a correct model, if this is a correct model of what we're seeing. The Soviets put out this image. Of all the images they could have put out. Oh, not the Soviets, the Russians.
 
 [03:08:44] Art Bell:  
 The Russians, yes.

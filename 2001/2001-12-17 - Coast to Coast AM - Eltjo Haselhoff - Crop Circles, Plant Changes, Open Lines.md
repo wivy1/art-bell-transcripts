@@ -215,7 +215,7 @@ I said I would have probably been throwing things too. My brother said that he w
 He would have thrown you.
 
 [00:29:58] Caller 2 (Brandy):  
-Would have thrown me, which it wouldn't been easy because I'm six feet tall.
+Would have thrown me, which it wouldn't been easy because I'm 6 feet tall.
 
 [00:30:00] Art Bell:  
 Yeah, I'd remember that, hon, when games get tight, you know, and you're sitting in the living room.
@@ -386,7 +386,7 @@ I understand. Listen, send it. Send the email to me. We'll go from there.
 Yeah, they were really you know acting strange when you know I sit up and started you know I wanted to see my baby.
 
 [00:35:01] Art Bell:  
-Well, seeing dead people sit up always disconcerts one. All right, thank you very much. Send me that email, and we'll go from there. Forty minutes. I don't know. I mean, I just don't know. I guess nothing amazes me anymore. Nothing. Because that's impossible. Forty minutes. You're just a. You're really dead. Dead, dead, dead, dead, dead. The only thing about Pam's procedure was they cooled her body to preserve. They thought, they hoped, and they were right. The tissue in her brain, or maybe there is something even more. That we just don't understand. West of the Rockies, you're on the air. Hello.
+Well, seeing dead people sit up always disconcerts one. All right, thank you very much. Send me that email, and we'll go from there. 40 minutes. I don't know. I mean, I just don't know. I guess nothing amazes me anymore. Nothing. Because that's impossible. 40 minutes. You're just a. You're really dead. Dead, dead, dead, dead, dead. The only thing about Pam's procedure was they cooled her body to preserve. They thought, they hoped, and they were right. The tissue in her brain, or maybe there is something even more. That we just don't understand. West of the Rockies, you're on the air. Hello.
 
 [00:35:51] Caller 4 (Maureen):  
 Hi, Art.

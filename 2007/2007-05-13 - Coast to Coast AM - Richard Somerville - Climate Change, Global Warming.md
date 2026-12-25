@@ -1018,7 +1018,7 @@ Yes, but the increase has speeded up enormously in recent decades.
 Okay, so how much has it warmed in the last? Is it 20,000 years we're talking about?
 
 [02:32:21] Richard Somerville:  
-Oh, the difference between an ice age and an interglacial period might be something like nine degrees Fahrenheit, something like that on global average.
+Oh, the difference between an ice age and an interglacial period might be something like 9 degrees Fahrenheit, something like that on global average.
 
 [02:32:29] Caller 24 (Don):  
 And how much has the temperature increased in the last 100 years?

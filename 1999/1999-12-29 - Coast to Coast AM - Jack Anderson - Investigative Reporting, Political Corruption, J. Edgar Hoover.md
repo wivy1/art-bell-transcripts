@@ -1965,7 +1965,7 @@ I just don't believe it.
 What about the Kennedy assassination? I'm sure.
 
 [02:37:22] Jack Anderson:  
-Well, the Kennedy assassination, I know a lot about. I spent twenty years investigating that. And. And. It's hard to sum up in two minutes, but let me try.
+Well, the Kennedy assassination, I know a lot about. I spent 20 years investigating that. And. And. It's hard to sum up in two minutes, but let me try.
 
 [02:37:35] Art Bell:  
 Okay.

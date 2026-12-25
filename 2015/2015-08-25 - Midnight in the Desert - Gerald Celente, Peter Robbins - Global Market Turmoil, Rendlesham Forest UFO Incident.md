@@ -205,7 +205,7 @@ But you don't go over that yellow line.
 I know.
 
 [00:19:43] Gerald Celente:  
-You're going five miles over the speed limit. Where would you come from?
+You're going 5 miles over the speed limit. Where would you come from?
 
 [00:19:46] Art Bell:  
 Go straight to jail without passing Go. I know.

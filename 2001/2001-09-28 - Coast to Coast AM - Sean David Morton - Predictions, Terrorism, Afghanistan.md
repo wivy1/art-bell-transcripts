@@ -843,7 +843,7 @@ So, when suddenly that war ended, and then we decided that we needed a bad guy i
 Well, I don't know if we said go right ahead. I think we did say it's essentially not our business.
 
 [01:16:17] Sean David Morton:  
-Not our business, right? And when he did it, we were all surprised. And of course, what Saddam was doing is that the Kuwaitis, Kuwait used to be part of Iraq for three thousand years, up until it was divided into a separate emirship by the British in 1959, and they were slant drilling underneath the border into the Iraqi oil fields. That's right. They'd gone into the World Court. That's why they lit all the oil fields on fire on their way out. Saddam is the only. I hate to say this because he's such a bad guy, but he's the only stabilizing influence in that area.
+Not our business, right? And when he did it, we were all surprised. And of course, what Saddam was doing is that the Kuwaitis, Kuwait used to be part of Iraq for 3,000 years, up until it was divided into a separate emirship by the British in 1959, and they were slant drilling underneath the border into the Iraqi oil fields. That's right. They'd gone into the World Court. That's why they lit all the oil fields on fire on their way out. Saddam is the only. I hate to say this because he's such a bad guy, but he's the only stabilizing influence in that area.
 
 [01:16:45] Art Bell:  
 And that's why we keep him there. That's why we didn't go in and finish the job off because of who we were afraid of what might come next.

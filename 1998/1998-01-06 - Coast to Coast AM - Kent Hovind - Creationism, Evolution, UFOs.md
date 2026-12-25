@@ -254,7 +254,7 @@ Just like Christ voluntarily became sin on the cross to
 Chivalry.
 
 [00:24:55] Kent Hovind:  
-Chivalry, right? I mean, he knew full well what he was doing. According to First Timothy, Eve was deceived; Adam was not. He deliberately took the fruit to save his wife. So, if they lived nine hundred years and came pre-programmed and were incredibly intelligent, I mean, hundreds and hundreds of times more intelligent than the smartest man alive today. Yes. Plus, they could they lived so long they could pass on this information to their great great great great great great grandchildren. They were still alive. Graph out the dates given in Scripture. You know, Adam knew Noah's daddy for fifty-six years.
+Chivalry, right? I mean, he knew full well what he was doing. According to First Timothy, Eve was deceived; Adam was not. He deliberately took the fruit to save his wife. So, if they lived nine hundred years and came pre-programmed and were incredibly intelligent, I mean, hundreds and hundreds of times more intelligent than the smartest man alive today. Yes. Plus, they could they lived so long they could pass on this information to their great great great great great great grandchildren. They were still alive. Graph out the dates given in Scripture. You know, Adam knew Noah's daddy for 56 years.
 
 [00:25:30] Art Bell:  
 Long time later.
@@ -335,7 +335,7 @@ Well, science could, I suppose, prove that by the repetitive burning of a seven-
 Well, that would tell you how long that candle will burn down. You know, when it'll burn out. But I want to know when it was lit.
 
 [00:32:14] Art Bell:  
-Well, could determine that almost forensically once you had determined the burn time for a seven inch candle.
+Well, could determine that almost forensically once you had determined the burn time for a 7 inch candle.
 
 [00:32:22] Kent Hovind:  
 Okay, let's get the burn time. Suppose we watch it and find out it burns an inch an hour. Right there you go. When we walked in, we determined two scientific things: it is 7 inches tall; it is burning one inch every hour.
@@ -530,7 +530,7 @@ Point C is 526,000 inches away. You now have a very skinny triangle.
 You sure do.
 
 [00:50:30] Kent Hovind:  
-That would be like having points A and B one foot apart and point C 6.2 miles away. You get two surveyors to set up their transits one foot apart, focus in on a dot six miles away, and tell me the angle or the distance.
+That would be like having points A and B one foot apart and point C 6.2 miles away. You get two surveyors to set up their transits one foot apart, focus in on a dot 6 miles away, and tell me the angle or the distance.
 
 [00:50:47] Art Bell:  
 So what you're saying is it is impossible for them to measure?
@@ -905,7 +905,7 @@ Absolutely. Put some of that on there.
 Absolutely.
 
 [01:11:50] Art Bell:  
-All right, then we'll look for that the next twenty four hours. In the meantime, we will get a link up here, and that believe me, probably as we're speaking, it's going up. So, folks, if you want to see his website, `www.artbell.com`. Just go on down to the good doctor's name, click on that, and you will go over to `drdino.com`, and you can take a look. And then in the next couple of days or so, we'll get the pictures of dinosaurs up there. I'm really looking forward to that. All right, we're about to go to the phones, but I've got a couple of questions I've got to ask. One from Sioux Falls, South Dakota. A series of questions. Ask the good doctor the age of Mount Everest.
+All right, then we'll look for that the next 24 hours. In the meantime, we will get a link up here, and that believe me, probably as we're speaking, it's going up. So, folks, if you want to see his website, `www.artbell.com`. Just go on down to the good doctor's name, click on that, and you will go over to `drdino.com`, and you can take a look. And then in the next couple of days or so, we'll get the pictures of dinosaurs up there. I'm really looking forward to that. All right, we're about to go to the phones, but I've got a couple of questions I've got to ask. One from Sioux Falls, South Dakota. A series of questions. Ask the good doctor the age of Mount Everest.
 
 [01:12:31] Kent Hovind:  
 Okay. Well, I think all of the mountains were formed during the last few months of the flood. The Bible says in Psalms 104, the mountains arose and the valleys sank down during the last part of the flood. The flood lasted 13 months altogether. Noah's flood did. So the crust of the Earth is very thin compared to the size of the Earth. The ocean crust averages about three miles thick, three to five miles, whereas the continental crust averages about thirty miles thick. Compared to an eight thousand mile Earth, that's nothing. Actually, the crust of the Earth compared to the size of the Earth is less than the skin of an apple compared to the apple.
@@ -1121,7 +1121,7 @@ You can watch it happen. You can make it happen.
 Right.
 
 [01:22:14] Kent Hovind:  
-It's also a fact that dogs produce a variety of dogs. There's probably two hundred and fifty varieties of dogs right now. And it's probably a fact that they all had a common ancestor, and they may even have the same ancestor as the wolf and the coyote. Stand thirty feet away and look at them, it's still a dog. It's the same kind of animal. Okay, these are facts. Microevolution is really, I hate to use that term. I prefer to call it just variation,
+It's also a fact that dogs produce a variety of dogs. There's probably two hundred and fifty varieties of dogs right now. And it's probably a fact that they all had a common ancestor, and they may even have the same ancestor as the wolf and the coyote. Stand 30 feet away and look at them, it's still a dog. It's the same kind of animal. Okay, these are facts. Microevolution is really, I hate to use that term. I prefer to call it just variation,
 
 [01:22:40] Art Bell:  
 Micro change. Sure.

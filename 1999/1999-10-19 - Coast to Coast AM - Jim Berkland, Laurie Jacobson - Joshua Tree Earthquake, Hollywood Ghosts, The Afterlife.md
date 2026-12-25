@@ -174,7 +174,7 @@ And I looked up.
 Where were you when the quake occurred?
 
 [00:15:46] Jim Berkland:  
-I was here in Glen Ellen, and for the first time in months, I went to sleep with my bedroom light on, and so I could find the phone as soon as it rang, out of it, woke me out of a deep sleep, and got the phone, and I looked up at my pendulum. I have a plumb bob hanging about four feet over the dresser in the bedroom.
+I was here in Glen Ellen, and for the first time in months, I went to sleep with my bedroom light on, and so I could find the phone as soon as it rang, out of it, woke me out of a deep sleep, and got the phone, and I looked up at my pendulum. I have a plumb bob hanging about 4 feet over the dresser in the bedroom.
 
 [00:16:04] Art Bell:  
 Oh yes,
@@ -438,7 +438,7 @@ Well, you came to that conclusion before I did. I was always very doubtful about
 Yeah, that’s right.
 
 [00:33:30] Jim Berkland:  
-And two of the major flares in the last twenty years were at the time of major quakes.
+And two of the major flares in the last 20 years were at the time of major quakes.
 
 [00:33:36] Art Bell:  
 Well, and to make matters worse, for your end of the year little terror window here, we are due to have the highest activity from the sun right at the end of the year and the beginning of the year. Right in that exact same time, the sun is going to be at a solar maximum.
@@ -591,7 +591,7 @@ That’s what brings down the buildings, isn’t it?
 It’s a sound wave. No, really not. No. It's the swaying in multiple directions, and the harmonics and the reverberations from the bedrock basement that causes all this extra problem, especially on very soft ground with shallow water table filled ground.
 
 [00:40:18] Art Bell:  
-Well, that we have that, you know. I mean, we don't necessarily have soft ground. We have clay, but we have a very a very water is. You dig down thirty feet and you hit water here. huh. And I don't. I never want to go through that again. Uh huh. Jim.
+Well, that we have that, you know. I mean, we don't necessarily have soft ground. We have clay, but we have a very a very water is. You dig down 30 feet and you hit water here. huh. And I don't. I never want to go through that again. Uh huh. Jim.
 
 [00:40:33] Jim Berkland:  
 Well, yeah, I think once enough was for a major quake for me too. I'll take all the fives I can get.
@@ -618,7 +618,7 @@ Yeah, I think that's fair. Stick around for very human reasons, and so many of t
 But isn't there a possibility that really what they have is eternal hell? I mean, we'll get deeply into this, I'm sure, but to have your spirit trapped in some horrid little repetitive thing here on Earth, as we know, some ghosts seem to be would seem more like hell than anything else to me.
 
 [00:46:17] Laurie Jacobson:  
-Yes, I suppose to us. But you know, for some of them, for example, there are security guards, ghostly security guards at the studios that continue to walk their beat. They protected that studio for forty years. They loved it. Maybe they met their wife there. Maybe they brought their kids to work in there. But back in the old days, it was a family place, and you worked there your whole life.
+Yes, I suppose to us. But you know, for some of them, for example, there are security guards, ghostly security guards at the studios that continue to walk their beat. They protected that studio for 40 years. They loved it. Maybe they met their wife there. Maybe they brought their kids to work in there. But back in the old days, it was a family place, and you worked there your whole life.
 
 [00:46:48] Art Bell:  
 Yes. Oh, how it's changed, huh?
@@ -1932,7 +1932,7 @@ Well, I'm trying to remember what part it was. I think it was at the part after 
 What?
 
 [02:40:43] Laurie Jacobson:  
-Yeah, that that is an odd rumor that has circulated for the last several years that one of the Munchkins hanged themselves in the back of the picture, and the picture's been playing for sixty years, and people just picked it up. No, it's actually when you look at it, it's a an odd ostrich-like bird, you know, with the head bobbing. And you know, now when you see it, you'll clearly see that that's what it was.
+Yeah, that that is an odd rumor that has circulated for the last several years that one of the Munchkins hanged themselves in the back of the picture, and the picture's been playing for 60 years, and people just picked it up. No, it's actually when you look at it, it's a an odd ostrich-like bird, you know, with the head bobbing. And you know, now when you see it, you'll clearly see that that's what it was.
 
 [02:41:13] Caller 7 (Lisa):  
 But why would it? Why would a bird be on there?
@@ -2667,7 +2667,7 @@ But people with alternative theories are always going to be persecuted. Always.
 I know, but I want them not to be damaged. Anyway, I want world peace. That would give me more faith in them, and then they'd have they'd be able to defend themselves against things like the young evolutionists that I just read about in the New York Times. You know, the young creationists who say it's only a few thousand years old the Earth and it's bothering them. If they'd allow for a little bit more leeway in the scientific community, then they could cause us to have some faith, and then people would calm down.
 
 [03:23:47] Art Bell:  
-Yeah, pretty much so. If you were to take a select group from each of the two groups that you just mentioned and lock them in a room together for twenty four hours,
+Yeah, pretty much so. If you were to take a select group from each of the two groups that you just mentioned and lock them in a room together for 24 hours,
 
 [03:23:54] Caller 19 (Paul):  
 Yeah,

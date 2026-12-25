@@ -16,7 +16,7 @@ It's a beautiful cat. It does not hiss. It does meow when I go in there, and we'
 
 So there it is, ladies and gentlemen. We have our cat. Final victory. God, it feels so good. And so that's tomorrow morning at eight o'clock or first crack of dawn, as soon as they're open, why, this cat - I, I don't know if it's he or she. I have no way of knowing - goes down to the vet and takes the first step in becoming domesticated and clean, and able to interact with my other cat, who now no doubt is going to be really ticked off. Although he's not going nuts about it yet.
 
-The problem is, you see, this particular bathroom is adjacent to my studio, so cat's about ten or fifteen feet away from me, really. And if my cat and that cat get going during the night, you may have something to hear. We'll see. I don't know.
+The problem is, you see, this particular bathroom is adjacent to my studio, so cat's about 10 or 15 feet away from me, really. And if my cat and that cat get going during the night, you may have something to hear. We'll see. I don't know.
 
 Ah, so there it is. It is either the ending of the saga, or more likely the beginning of another saga, as we try and domesticate this beastie, that you know it's only a couple months old and it's been living under our house for I'm going to guess two or three weeks at least, and so I guess I feel like we rescued him and her, but whatever, and I'm very, very pleased about it. It's a great relief. Now my life can go on to other things. I mean it's not as though I don't have anything to do.
 
@@ -1243,7 +1243,7 @@ I see.
 Because where they are. Congratulations on your cat. I'm really been paying attention. That it's been really a fun story to listen to.
 
 [01:47:29] Art Bell:  
-Well, you may get to hear more after one o'clock. I'm. Thank you. I'm. I I may. I may bring him in here. I mean, he's only ten feet away, and I want to see how he's doing anyway. So I may bring him in here, and if recent history is any teacher, you'll certainly be able to hear him.
+Well, you may get to hear more after one o'clock. I'm. Thank you. I'm. I I may. I may bring him in here. I mean, he's only 10 feet away, and I want to see how he's doing anyway. So I may bring him in here, and if recent history is any teacher, you'll certainly be able to hear him.
 
 West of the Rockies, you're on the air. Hi.
 

@@ -561,13 +561,13 @@ They were spotlighting deer.
 Yeah,
 
 [00:40:33] Caller 10:  
-And so I figure, not that I've ever spotlighted deer, but I have night hunted. That he probably, let me turn that down a second. Sorry about that. That he probably is kidding because unless they have open, you know, open sights on the rifle and not a scope, it's going to be pretty hard to pick something out. And then the next day, when he was saying he went into a plum thicket, it was like fifty yards, I believe you said he said.
+And so I figure, not that I've ever spotlighted deer, but I have night hunted. That he probably, let me turn that down a second. Sorry about that. That he probably is kidding because unless they have open, you know, open sights on the rifle and not a scope, it's going to be pretty hard to pick something out. And then the next day, when he was saying he went into a plum thicket, it was like 50 yards, I believe you said he said.
 
 [00:40:55] Art Bell:  
 All right.
 
 [00:40:56] Caller 10:  
-And if it's going to be real thick, where he's going to crawl on his belly, his buddies out in the open from fifty yards, they're not going to be able to have that clear of a shot to shoot the you know other female in the head, I believe.
+And if it's going to be real thick, where he's going to crawl on his belly, his buddies out in the open from 50 yards, they're not going to be able to have that clear of a shot to shoot the you know other female in the head, I believe.
 
 [00:41:06] Art Bell:  
 Well, I don't know how how tall the thicket was because the female was very tall, so maybe what yeah. So maybe she stood up above it when she stood up. He said he shot, and she stood up at that point.
@@ -1092,7 +1092,7 @@ And with a couple.
 Yep.
 
 [01:12:44] Caller 14:  
-And I do believe him because my father used to travel a lot. He was a truck driver, and he had told me one time that he thought there was an animal on the side of the road, which he thought was a deer that was crouched down. He seen the eyes, you know, like a deer with the headlights was hit the eyes, and then it got up and walked on all on its two feet, and it was around seven foot tall. And matter of fact, from that day on, he was an avid Bigfoot fan. I mean, he you know bought magazines and researched on his own a lot.
+And I do believe him because my father used to travel a lot. He was a truck driver, and he had told me one time that he thought there was an animal on the side of the road, which he thought was a deer that was crouched down. He seen the eyes, you know, like a deer with the headlights was hit the eyes, and then it got up and walked on all on its two feet, and it was around 7 foot tall. And matter of fact, from that day on, he was an avid Bigfoot fan. I mean, he you know bought magazines and researched on his own a lot.
 
 [01:13:28] Art Bell:  
 Sure, it would drive you to that, I'm sure.
@@ -2837,7 +2837,7 @@ Right. Well, he could come forth later after they found that if they did in fact
 Yeah, there's there's no doubt about it. But I think he intends more than that, and I and I understand that.
 
 [02:51:29] Caller 43 (Randy):  
-Yeah, I possibly so. Yeah. I'd real like to see that thing resolved because I've been keeping up with it now for thirty years.
+Yeah, I possibly so. Yeah. I'd real like to see that thing resolved because I've been keeping up with it now for 30 years.
 
 [02:51:35] Art Bell:  
 Well, this is one of the look. If you class leads, no matter what you think of the story, this is one of the better ones I've heard, and I I've been in the middle of this kind of information for years too. So maybe it goes nowhere. Maybe it goes somewhere. But it's a good lead.

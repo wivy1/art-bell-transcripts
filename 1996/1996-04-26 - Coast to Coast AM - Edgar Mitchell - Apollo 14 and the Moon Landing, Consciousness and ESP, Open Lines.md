@@ -1145,7 +1145,7 @@ Yes.
 Uh huh.
 
 [01:16:46] Caller 23:  
-And in the film, I put it under microscope and I can make out an absolute elliptical shaped object that is glowing with a very bright white light because the light is reflecting into the cockpit window. I have twelve years of experience working in technical areas, and I work now as I guess I'm repairing computer robotics boards.
+And in the film, I put it under microscope and I can make out an absolute elliptical shaped object that is glowing with a very bright white light because the light is reflecting into the cockpit window. I have 12 years of experience working in technical areas, and I work now as I guess I'm repairing computer robotics boards.
 
 [01:17:07] Art Bell:  
 You guess?
@@ -1425,7 +1425,7 @@ The public hasn't supported it financially. That's the reason we cut off the las
 Would it? Would it be? How much the the Saturn V? That's what you rode on top of, isn't it? That was quite an incredible booster. How much thrust did that develop?
 
 [01:37:04] Edgar Mitchell:  
-A little over seven million pounds, about seven point three million pounds.
+A little over 7,000,000 pounds, about 7.3 million pounds.
 
 [01:37:07] Art Bell:  
 Seven point three million pounds. It's hard to imagine what it's like sitting on top top of giant firecracker, isn't it?
@@ -1904,7 +1904,7 @@ Well, this was-I grew up in a fundamentalist tradition. I tell the story in my b
 What did she suffer?
 
 [02:25:39] Edgar Mitchell:  
-She had glaucoma and was very surely going blind. She wore thick. By the time this happened, she wore very thick coke bottle glasses, and was legally blind without them. And she was healed and could see. broke. Interesting story. Dropped her glasses on the floor, ground them under her shoe, and said, "Son, praise the Lord, I can see." drove home without her glasses, three hundred miles by herself.
+She had glaucoma and was very surely going blind. She wore thick. By the time this happened, she wore very thick coke bottle glasses, and was legally blind without them. And she was healed and could see. broke. Interesting story. Dropped her glasses on the floor, ground them under her shoe, and said, "Son, praise the Lord, I can see." drove home without her glasses, 300 miles by herself.
 
 [02:26:03] Art Bell:  
 And if I were to say the devil did that,

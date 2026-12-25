@@ -62,7 +62,7 @@ Yeah.
 And after waiting for some time, she called me back.
 
 [00:10:36] Art Bell:  
-About thirty minutes. Oh no, you were on hold thirty minutes, weren't you?
+About 30 minutes. Oh no, you were on hold 30 minutes, weren't you?
 
 [00:10:40] Linda Moulton Howe:  
 I well, she went away and then she came back. This is two or three times, and finally, the last time, she said, "Now I can talk with you. I don't have much to say, but if you want to use this on the radio, fine." And so-
@@ -2315,7 +2315,7 @@ Yeah, but all that time in such a lousy-
 Well, things are better in the future. Life is a little more simpler.
 
 [02:04:18] Art Bell:  
-It would make sense certainly if you built a house down into the ground. A lot of people don't know this, but the ground temperature, just three feet down, is a constant temperature. It would make all the sense in the world.
+It would make sense certainly if you built a house down into the ground. A lot of people don't know this, but the ground temperature, just 3 feet down, is a constant temperature. It would make all the sense in the world.
 
 [02:04:30] Caller 13 (Mark):  
 Yeah, all the schools are underground too.
@@ -2450,7 +2450,7 @@ I have what I deem to be quickening news for you. I wanted to see if I could get
 You certainly may.
 
 [02:11:28] Caller 15 (Mike):  
-I am a police officer in a major Southern California city. I've been doing police work for twelve years now, and the amount of mental illness or mental health difficulties with people that I have to either take and put in a 72-hour mental health hold.
+I am a police officer in a major Southern California city. I've been doing police work for 12 years now, and the amount of mental illness or mental health difficulties with people that I have to either take and put in a 72-hour mental health hold.
 
 [02:11:49] Art Bell:  
 You think that number is going up significantly?
@@ -2705,7 +2705,7 @@ Yes, you can tell me. Just whisper it into my ear.
 Well, in the year 2003, we figure out that the global warming and all that's taking place because of a pole shift that's happening. Pole shift has been happening for started twenty, thirty, forty years ago, I'd imagine, and is slowly taking place.
 
 [02:22:27] Art Bell:  
-Well, we have seen the magnet. We've seen magnetic north. There have been several times over the last several years that my listeners have called me and said magnetic north has moved actually as much as twelve degrees. Takes little temporary jaunts, and a lot of people think it's getting ready to take the big one.
+Well, we have seen the magnet. We've seen magnetic north. There have been several times over the last several years that my listeners have called me and said magnetic north has moved actually as much as 12 degrees. Takes little temporary jaunts, and a lot of people think it's getting ready to take the big one.
 
 [02:22:47] Caller 17:  
 Well, it is in about two years.
@@ -3158,7 +3158,7 @@ Yes.
 That was weird.
 
 [02:36:43] Caller 20:  
-Yeah, it was. But the thing is, is I used to live in Ashland, and like probably about thirty miles out is the airport. And we went out there to because I was doing some work out there, and it was like probably a mile out past the airport.
+Yeah, it was. But the thing is, is I used to live in Ashland, and like probably about 30 miles out is the airport. And we went out there to because I was doing some work out there, and it was like probably a mile out past the airport.
 
 [02:36:54] Art Bell:  
 Well, I know for sure Ashland's a little squirrely, but that's ridiculous.

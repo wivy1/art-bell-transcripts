@@ -2324,7 +2324,7 @@ Hello.
 Yes. We said hello now.
 
 [02:08:08] Caller 20:  
-I'm sorry. Okay. I'm calling from Klamath Falls, Oregon. Yes, ma'am. Evelyn touched on it earlier. I've had so many experiences in my life that have been so negative for the last ten years that life is barely worth the effort. Could it be something that came from a past life that I am now suffering through?
+I'm sorry. Okay. I'm calling from Klamath Falls, Oregon. Yes, ma'am. Evelyn touched on it earlier. I've had so many experiences in my life that have been so negative for the last 10 years that life is barely worth the effort. Could it be something that came from a past life that I am now suffering through?
 
 [02:08:31] Evelyn Paglini:  
 There is a possibility, but without talking to you and asking you specific questions, I cannot give you an honest answer. But yes, it can be from a past life.
@@ -2336,7 +2336,7 @@ However, it's an enemy I have in this life that would want to do.
 What I would like to know is how long has this been occurring? Because if it's only been occurring, let's say for ten years or fifteen years, and not from childhood, then something or someone may have placed it on you.
 
 [02:09:02] Caller 20:  
-It has been about fifteen years.
+It has been about 15 years.
 
 [02:09:05] Evelyn Paglini:  
 Well, like I said, I feel somebody has placed it on you. It was not there from childhood.

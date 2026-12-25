@@ -340,7 +340,7 @@ What?
 Yes. Plus eight all week, pretty much.
 
 [00:18:44] Art Bell:  
-Plus eight degrees centigrade.
+Plus 8 degrees centigrade.
 
 [00:18:47] Caller 5 (Scott):  
 Degrees Celsius.
@@ -361,7 +361,7 @@ You know. I don't know the translation.
 Is it below three? It's below freezing, right?
 
 [00:19:02] Caller 5 (Scott):  
-No, no, it's eight degrees above zero.
+No, no, it's 8 degrees above zero.
 
 [00:19:05] Art Bell:  
 Above zero and zero equals 32. Yeah, that's right. Zero is 32, I believe. So okay, that is amazing. Well, it's below freezing here in the southwestern U.S. desert and above freezing there. Hey, that makes sense. Do you have a prediction? Yeah. Do you have a prediction?
@@ -1501,7 +1501,7 @@ Okay. And how quickly could we get to Mars with it?
 In about two and a half weeks.
 
 [01:17:29] Art Bell:  
-Two and a half weeks, as opposed to what? Eighteen months, isn't that what they say?
+Two and a half weeks, as opposed to what? 18 months, isn't that what they say?
 
 [01:17:33] Caller 22 (Bill):  
 I thought it was about six to eight months.

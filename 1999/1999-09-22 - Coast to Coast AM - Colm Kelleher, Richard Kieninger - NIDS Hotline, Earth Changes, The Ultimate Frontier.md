@@ -504,7 +504,7 @@ Right.
 And now you're talking about organizations, which you call the brotherhoods, which are in place to keep the chain of custody, as it were, somewhat constant through these earth changes that occur periodically, to sort of refresh everything?
 
 [00:57:20] Richard Kieninger:  
-Right, because it took about seven thousand years from the last major earth change in order for civilization to kind of get back on its feet again.
+Right, because it took about 7,000 years from the last major earth change in order for civilization to kind of get back on its feet again.
 
 [00:57:31] Art Bell:  
 Where is the evidence, Richard, for an older civilization? I mean, what would you cite if I said, okay, fine, but surely not every vestige of this old civilization could be gone. We should be able to go underground or into the earth and find signs that there was a great, technologically possibly technologically oriented civilization that was before ours.
@@ -2050,7 +2050,7 @@ No, but I notice weird. Anyway, that's not the reason I called. I notice weird p
 Oh, you do healings.
 
 [02:49:06] Caller 14 (Deb):  
-Often, yes, for about ten years. Okay. But the thing is, there are many of us that do. The reason I'm calling is because we were talking yesterday about you know the power of the Art Bell Forum and the fact that Hilly Rose and all the other you know different you know Whitley and everybody's getting involved.
+Often, yes, for about 10 years. Okay. But the thing is, there are many of us that do. The reason I'm calling is because we were talking yesterday about you know the power of the Art Bell Forum and the fact that Hilly Rose and all the other you know different you know Whitley and everybody's getting involved.
 
 [02:49:26] Art Bell:  
 Oh yes.
@@ -2317,7 +2317,7 @@ Well, I just got my first motorcycle. It's a 175 Honda.
 You meet the nicest. So that's why you're talking about motorcycles.
 
 [03:02:38] Caller 19 (Pamela):  
-We you meet the nicest people on a Honda. Well, it's because I've been sober for thirteen years. God had to give me something to do to give me something to pray about. You know, every time you get on the bike, you say your little angel of God prayer.
+We you meet the nicest people on a Honda. Well, it's because I've been sober for 13 years. God had to give me something to do to give me something to pray about. You know, every time you get on the bike, you say your little angel of God prayer.
 
 [03:02:49] Art Bell:  
 Well, well, I guess you substitute one addiction for another.

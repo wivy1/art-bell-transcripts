@@ -855,7 +855,7 @@ Oh yes, Martha.
 And I'm so upset over it because I know I have two brothers that fought over there with the Partisans during the World War II.
 
 [01:06:58] Caller 11 (Martha):  
-I lost track of them for fifty-two years because my mother and dad got a divorce. He took the boys back to Serbia, so the Red Cross helped me find them after the war. I went back in 1977, and I listened to Tito talk in the town square at Belgrade.
+I lost track of them for 52 years because my mother and dad got a divorce. He took the boys back to Serbia, so the Red Cross helped me find them after the war. I went back in 1977, and I listened to Tito talk in the town square at Belgrade.
 
 [01:07:16] Art Bell:  
 Wow!
@@ -2079,10 +2079,10 @@ Right. Reno Gazette Journal: It's a miracle baby for Reno area couple. After 20 
 All right, let me give you yet another one, dear Art. If, as you said, the baby was 16 weeks premature and was stillborn, then we we may have just discovered the precise moment the soul enters the body. Great news for all of the pro-choice crowd. Roy in Loveland, Colorado.
 
 [02:09:38] Caller 28:  
-This baby was two pounds five ounces, and shows it in an incubator. So I didn't get the whole article read here for you. Let's see, ten weeks premature.
+This baby was 2 pounds 5 ounces, and shows it in an incubator. So I didn't get the whole article read here for you. Let's see, 10 weeks premature.
 
 [02:09:48] Art Bell:  
-Ten weeks. But I mean, how can anything? I don't care, premature, anything dead for three and a quarter hours come to life. Well,
+10 weeks. But I mean, how can anything? I don't care, premature, anything dead for three and a quarter hours come to life. Well,
 
 [02:09:59] Caller 28:  
 I heard after 20 minutes. After five minutes, your brain dead.
@@ -2694,7 +2694,7 @@ Thorne Bay is kind of remote little area. My son is homesteading up there.
 Well, you can still do that. They probably got a lot more moisture because they're near the water. Any, anyway, what about the baby?
 
 [02:33:55] Caller 35:  
-Well, it isn't a surprise to me, or because I'm hoping to write a book on all the miracles that I have seen in my Christian walk for thirty years.
+Well, it isn't a surprise to me, or because I'm hoping to write a book on all the miracles that I have seen in my Christian walk for 30 years.
 
 [02:34:05] Art Bell:  
 Well, then I sure would include this one.
@@ -2706,7 +2706,7 @@ Well, well, I have seen so many miracles. In fact, I held a little miracle on my
 Yes.
 
 [02:34:50] Caller 35:  
-That's been about forty years ago. I wish I could run into her again, but her mother seen I was friendly. Yes. She started talking to me, and I was telling her how cute the little girl was. She was awfully tiny, but she was really cute. And her mother said, "Well, she's in the World Book of Records and the Guinness World Book of Records for having been the shortest term baby in you know in." ever. Well,
+That's been about 40 years ago. I wish I could run into her again, but her mother seen I was friendly. Yes. She started talking to me, and I was telling her how cute the little girl was. She was awfully tiny, but she was really cute. And her mother said, "Well, she's in the World Book of Records and the Guinness World Book of Records for having been the shortest term baby in you know in." ever. Well,
 
 [02:35:16] Art Bell:  
 That would have been at that time. They have done incredible things since, you know.

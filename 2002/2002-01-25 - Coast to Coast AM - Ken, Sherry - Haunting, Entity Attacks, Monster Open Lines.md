@@ -165,7 +165,7 @@ Now, this one particular day, I'm in there shaven, and I see this go from my roo
 See what go?
 
 [00:18:10] Ken:  
-A shadow figure, something black, four feet in height. You know, like a you know a kid or something like that.
+A shadow figure, something black, 4 feet in height. You know, like a you know a kid or something like that.
 
 [00:18:18] Art Bell:  
 Small.
@@ -177,7 +177,7 @@ Yeah. So,
 Okay.
 
 [00:18:20] Ken:  
-Right after that, my son comes running up the stairs, and I say, you know, Hey, Brandon, is there somebody with you? And he's like, No, by myself. I'm like, Okay. I just must be seeing things again, you know. So this kind of keeps going on, and then it was kind of odd because that first summer there in the house, the house is real drafty. I mean, it's you know really old. It's not insulated. Well, it's you know ninety degrees out in the summertime, and when we come home from work, you'd have to go around and open up all the doors to let the heat in because it was so cold in the house that you'd have to wear a coat.
+Right after that, my son comes running up the stairs, and I say, you know, Hey, Brandon, is there somebody with you? And he's like, No, by myself. I'm like, Okay. I just must be seeing things again, you know. So this kind of keeps going on, and then it was kind of odd because that first summer there in the house, the house is real drafty. I mean, it's you know really old. It's not insulated. Well, it's you know 90 degrees out in the summertime, and when we come home from work, you'd have to go around and open up all the doors to let the heat in because it was so cold in the house that you'd have to wear a coat.
 
 [00:18:56] Art Bell:  
 Right.
@@ -761,7 +761,7 @@ Yeah, the hole's filled in.
 How much of a hole had you dug?
 
 [00:41:57] Ken:  
-I dug it like it's two and a half feet around by three feet
+I dug it like it's two and a half feet around by 3 feet
 
 [00:42:00] Art Bell:  
 That's a big hole.
@@ -1379,7 +1379,7 @@ Well, here's here's what here's what I found out later is is they they can take 
 Frozen frozen flesh
 
 [01:17:02] Caller 2 (Chuck):  
-Frozen meat, and it was real really a fascinating experience. I hadn't been out there in years and years, and these these Siberian Yupik Eskimos have lived there for over 2,000 years. Well, when they hunt the walrus in the in the spring, they bury the meat. They take a big piece of the hide off and they wrap the meat up in it, and they bury it in these holes that are sometimes fifteen feet deep. It's like a refrigerator.
+Frozen meat, and it was real really a fascinating experience. I hadn't been out there in years and years, and these these Siberian Yupik Eskimos have lived there for over 2,000 years. Well, when they hunt the walrus in the in the spring, they bury the meat. They take a big piece of the hide off and they wrap the meat up in it, and they bury it in these holes that are sometimes 15 feet deep. It's like a refrigerator.
 
 [01:17:27] Art Bell:  
 So, in other words, they from time to time might come on a stash, a very ancient stash.
@@ -2122,7 +2122,7 @@ Well, this happened about I don't know. I think '99, summer '99. I was driving h
 Right.
 
 [01:51:45] Caller 8 (Jay):  
-And I was on Route seven or Interstate seventy six, heading westbound. And it's about three o'clock in the morning. I was visiting friends and I was just heading home. And at night on the freeway, you know, there's hardly any cars. Maybe just a couple rigs driving by. And I come around the corner. I was doing probably about seventy miles an hour.
+And I was on Route seven or Interstate seventy six, heading westbound. And it's about three o'clock in the morning. I was visiting friends and I was just heading home. And at night on the freeway, you know, there's hardly any cars. Maybe just a couple rigs driving by. And I come around the corner. I was doing probably about 70 miles an hour.
 
 [01:52:03] Art Bell:  
 Were you in a car or a truck?
@@ -2176,7 +2176,7 @@ Yeah, but the truck was still there. You know, the truck was sitting. Wait, I sa
 Yes.
 
 [01:54:04] Caller 8 (Jay):  
-So, about I don't know, about ten minutes later, another car came down this, came down the road, and I waved them over. You know, I told them I ran off the road. I didn't tell them about the UFO or anything. Anything I hit, and he helped me get my car out of there. And the only the only other damage to my car was I had ripped a metal shield that's like it's like a heat shield off the off the top of my exhaust pipe. That was the only other damage to my car besides the crack in my windshield.
+So, about I don't know, about 10 minutes later, another car came down this, came down the road, and I waved them over. You know, I told them I ran off the road. I didn't tell them about the UFO or anything. Anything I hit, and he helped me get my car out of there. And the only the only other damage to my car was I had ripped a metal shield that's like it's like a heat shield off the off the top of my exhaust pipe. That was the only other damage to my car besides the crack in my windshield.
 
 [01:54:31] Art Bell:  
 Oh, that's odd. Yeah, the whole thing is odd. What do you think you hit? Do you?
@@ -2194,7 +2194,7 @@ Yeah, it was pretty weird. I mean, you know, but
 But you're sure of one thing. You're sure that whatever it was was just hovering there,
 
 [01:55:08] Caller 8 (Jay):  
-Just hovering right in the middle of road, and I hit it at about seventy miles an hour, and I mean, I don't even know if I damaged it or whatever. All I remember is this big thunk, and I ducked my head. Next thing I know, I'm off in the ditch, and
+Just hovering right in the middle of road, and I hit it at about 70 miles an hour, and I mean, I don't even know if I damaged it or whatever. All I remember is this big thunk, and I ducked my head. Next thing I know, I'm off in the ditch, and
 
 [01:55:20] Art Bell:  
 That's incredible.
@@ -2432,13 +2432,13 @@ Yeah, so I fall asleep, you know.
 You fell asleep.
 
 [02:08:18] Caller 11:  
-Yeah, my cousins are sitting there. When I wake up, the Ouija board is like three inches off the floor, floating there.
+Yeah, my cousins are sitting there. When I wake up, the Ouija board is like 3 inches off the floor, floating there.
 
 [02:08:25] Art Bell:  
 Floating above the floor.
 
 [02:08:26] Caller 11:  
-Yes, and the pointer was three inches above that, floating above the Ouija board. Now I was that freaked me out, and I have a real quick question. A guy came on your show a few days ago, called himself Messenger Six Six Six.
+Yes, and the pointer was 3 inches above that, floating above the Ouija board. Now I was that freaked me out, and I have a real quick question. A guy came on your show a few days ago, called himself Messenger Six Six Six.
 
 [02:08:43] Art Bell:  
 Yeah.
@@ -2558,7 +2558,7 @@ I'm, I'm, I'm, I'm just, I'm blitzing it. Okay, my boy. Stupid, stupid kid. Man,
 Yes, indeed.
 
 [02:17:52] Caller 12 (Dave):  
-No, what happens? The caboose passes. I barely skimmed that caboose. I somehow. I hear this scream on the left, across the tracks, on the track area. This whole thing is like thirty feet. It's an abutment above the rice paddies. Okay, there's this guy dressed in. There again, it's that word black. I couldn't see the face. All I could see was a figure waving his arms, screaming at me, and he must have been screaming loud because this train was just passed. All right. I look to the left. I see this guy screaming at me.
+No, what happens? The caboose passes. I barely skimmed that caboose. I somehow. I hear this scream on the left, across the tracks, on the track area. This whole thing is like 30 feet. It's an abutment above the rice paddies. Okay, there's this guy dressed in. There again, it's that word black. I couldn't see the face. All I could see was a figure waving his arms, screaming at me, and he must have been screaming loud because this train was just passed. All right. I look to the left. I see this guy screaming at me.
 
 [02:18:29] Art Bell:  
 Yes.

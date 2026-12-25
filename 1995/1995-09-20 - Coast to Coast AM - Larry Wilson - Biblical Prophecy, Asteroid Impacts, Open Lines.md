@@ -236,10 +236,10 @@ Yes.
 All right.
 
 [00:24:39] Larry Wilson:  
-Then, second, secondly, this is followed by a great asteroid impact upon the sea, and if a an asteroid a mile or even even half a mile in diameter were to impact, let's say the Pacific Ocean, it would create a tsunami that could be upwards of three thousand feet high.
+Then, second, secondly, this is followed by a great asteroid impact upon the sea, and if a an asteroid a mile or even even half a mile in diameter were to impact, let's say the Pacific Ocean, it would create a tsunami that could be upwards of 3,000 feet high.
 
 [00:25:06] Art Bell:  
-Three thousand feet.
+3,000 feet.
 
 [00:25:08] Larry Wilson:  
 Three thousand.
@@ -1588,7 +1588,7 @@ That's bizarre. No, things are just never. They're just not ceasing to amaze me.
 Well, you alluded to the fact in your fax that the the ranger you talked to was really tight-lipped about it. Try and enlarge on that. What do you mean he was tight-lipped? He wouldn't talk about it, or he talked a little about it, or he said, " Look, I can't talk about it," or—give me a feel for it.
 
 [02:08:04] Caller 15 (Gary):  
-Okay, let's go back in history a little bit, maybe ten years ago.
+Okay, let's go back in history a little bit, maybe 10 years ago.
 
 [02:08:08] Art Bell:  
 No, no, no, please let's let's not. We don't have the time. Give me, tell me what this ranger said.

@@ -203,7 +203,7 @@ Well, you know, Art, it's a matter of what's strange, and strange is, you know, 
 Right.
 
 [00:22:08] Jim Forbes:  
-So it really leaves us a pretty broad landscape out there to pick and choose. So as we were just talking about, from Europa to Muggsy Bogues. I mean, Muggsy Bogues is five foot three and has been a starting guard in the National Basketball Association for ten years. Strange as it is, two feet shorter than Shaquille O'Neal, Philip Taylor Kramer. The I know you had Kathy Kramer on a couple of weeks ago. Correct. The second anniversary of his disappearance was last Wednesday. We ran a piece then. It's a compelling story. Mysteries, anything that is of mystery or of the unknown. For instance, early in the second season of the show, we did a piece on the Museum of Jurassic Technology in a very obscure corner of Culver City, California. And essentially, what they've done there is gather what mainstream museums would not gather. I mean, he's got one exhibit that is the City of Angels on Wheels, and essentially it's a tribute to the history of the trailer park in Los Angeles.
+So it really leaves us a pretty broad landscape out there to pick and choose. So as we were just talking about, from Europa to Muggsy Bogues. I mean, Muggsy Bogues is five foot three and has been a starting guard in the National Basketball Association for 10 years. Strange as it is, two feet shorter than Shaquille O'Neal, Philip Taylor Kramer. The I know you had Kathy Kramer on a couple of weeks ago. Correct. The second anniversary of his disappearance was last Wednesday. We ran a piece then. It's a compelling story. Mysteries, anything that is of mystery or of the unknown. For instance, early in the second season of the show, we did a piece on the Museum of Jurassic Technology in a very obscure corner of Culver City, California. And essentially, what they've done there is gather what mainstream museums would not gather. I mean, he's got one exhibit that is the City of Angels on Wheels, and essentially it's a tribute to the history of the trailer park in Los Angeles.
 
 [00:23:22] Art Bell:  
 What?
@@ -3196,7 +3196,7 @@ Yeah, that's pretty scary. I'm a security officer, and I'm armed, and I work nig
 You don't honestly think a gun would do any good against chupacabra?
 
 [03:05:07] Caller 40 (Alan):  
-Oh no, no, not something that goes sixty miles an hour. But I have to, kind of push that out of my mind when I'm out here walking around in the construction. Might as well forget your gun.
+Oh no, no, not something that goes 60 miles an hour. But I have to, kind of push that out of my mind when I'm out here walking around in the construction. Might as well forget your gun.
 
 [03:05:17] Art Bell:  
 You could put bullet after bullet through it. It would still keep coming at you. Well, that's a scary thing to think about. All we'd find is your boots and your badge. Thanks for the call, sir. East of the Rockies, you're on the air. Hello.

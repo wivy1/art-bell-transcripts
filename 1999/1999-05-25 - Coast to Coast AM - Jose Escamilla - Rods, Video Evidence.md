@@ -844,7 +844,7 @@ Exactly.
 Okay, now, but the thing is, is there's a part of your film footage shows a woman just sitting there, and this thing is whizzing by. It's at least, what, an inch or two in length?
 
 [01:00:26] Jose Escamilla:  
-It's about four inches in length.
+It's about 4 inches in length.
 
 [01:00:27] Caller 1 (Susan):  
 Okay, now if it's whizzing like just an inch or two from her face, and yet she didn't flinch or notice it.

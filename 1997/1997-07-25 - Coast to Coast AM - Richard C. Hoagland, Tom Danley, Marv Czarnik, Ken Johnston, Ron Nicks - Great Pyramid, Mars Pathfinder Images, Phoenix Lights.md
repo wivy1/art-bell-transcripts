@@ -224,7 +224,7 @@ All right. Yeah, I saw those are good pictures too. Much better than the ones I 
 Now this wall is the granite wall, correct? On the south side of that first chamber, the so-called Davison's chamber above the grand gallery, above the king's chamber.
 
 [00:29:08] Tom Danley:  
-Correct. That's exactly right. All right. And it goes for maybe eight or ten feet, then there's sort of a small spherical cavity, almost round, that was carved in. The tunnel continued from that point, and all of it looked completely new at that from that point on.
+Correct. That's exactly right. All right. And it goes for maybe 8 or 10 feet, then there's sort of a small spherical cavity, almost round, that was carved in. The tunnel continued from that point, and all of it looked completely new at that from that point on.
 
 [00:29:29] Art Bell:  
 In other words, from old wall to new wall, new cut.
@@ -278,7 +278,7 @@ Okay. A better question would be: if they're going somewhere, why would they bot
 Well, you're right,
 
 [00:31:49] Richard C. Hoagland:  
-Right. And then it went back to this narrow, what, four foot?
+Right. And then it went back to this narrow, what, 4 foot?
 
 [00:31:52] Art Bell:  
 I can only imagine that as they dug, they reached a point where they thought something would be adjacent to their dig and began to enlarge the area. Is that a logical conclusion?
@@ -365,7 +365,7 @@ And those two widened spaces, I would imagine, are the places where they calcula
 Richard, then why would you speculate that two points along this dig they widened the area looking for what?
 
 [00:36:44] Richard C. Hoagland:  
-Well, that would be where you would be digging your ninety degree tunnel to the south, and you would need to have room to actually fill the bags and bring the bags out. In other words, they're like waste stations. Yeah. Now go to the bags, Tom. Tell him where you found the bags.
+Well, that would be where you would be digging your 90 degree tunnel to the south, and you would need to have room to actually fill the bags and bring the bags out. In other words, they're like waste stations. Yeah. Now go to the bags, Tom. Tell him where you found the bags.
 
 [00:37:03] Tom Danley:  
 Okay. Well, after that layer, we went up to the next level, and when we crawled through the hole into that cavity,
@@ -479,7 +479,7 @@ Oh, absolutely. The just the hole in the wall at the top of the grand gallery wh
 Including the critical southern one that Gantenbrink sent the robot up.
 
 [00:48:23] Tom Danley:  
-That's correct. And yeah, well, what I saw on the one that the robot was in were two reflections. One of them was about 30 feet before the end. What I measured on both of them is the longest distance was 212 feet, and the second reflection on the with the door would have been about thirty feet short of that.
+That's correct. And yeah, well, what I saw on the one that the robot was in were two reflections. One of them was about 30 feet before the end. What I measured on both of them is the longest distance was 212 feet, and the second reflection on the with the door would have been about 30 feet short of that.
 
 [00:48:48] Art Bell:  
 Okay. The first reflection. Why were you getting the first reflection? Does that indicate some sort of turn?
@@ -563,7 +563,7 @@ Well, my very strong impression was that none of that could happen by circumstan
 You might give our audience a thumbnail background on your own history and your own involvement with the aerospace community.
 
 [00:55:17] Marv Czarnik:  
-Yeah, I'd be glad to. I was with McDonnell Douglas for thirty-seven years and worked on the manned spacecraft program through Mercury, Gemini, Skylab, Apollo, and Shuttle, and did a lot of mission planning and writing mission rules for several of the Gemini missions. And I understand enough about mission planning that just about everything is taken into account to make the mission end the way you want it to end. If you want to land at a specific spot on the moon at a specific time, it takes meticulous planning all the way back to the launch pad.
+Yeah, I'd be glad to. I was with McDonnell Douglas for 37 years and worked on the manned spacecraft program through Mercury, Gemini, Skylab, Apollo, and Shuttle, and did a lot of mission planning and writing mission rules for several of the Gemini missions. And I understand enough about mission planning that just about everything is taken into account to make the mission end the way you want it to end. If you want to land at a specific spot on the moon at a specific time, it takes meticulous planning all the way back to the launch pad.
 
 [00:56:08] Art Bell:  
 Everybody, by the way, does agree that they have landed where they have said they have landed, not anywhere else. Correct.
@@ -695,7 +695,7 @@ No, you're sitting on a planet 50 million miles away, it's rotating every 24 hou
 Well, I track NOAA satellites here from my home, and they are utterly, totally, completely reliable. You get the signal when you're supposed to, and it goes away when they say it will. It's as simple as that. So could is it possible? Is it possible that they missed it by 10 minutes, or is that some sort of story? Marvin,
 
 [01:10:17] Marv Czarnik:  
-My estimation, it has to be a story. It can't be an oversight unless we've thrown away thirty five years of experience in running missions. Someone out there at the control site should have been yelling into the headsets that hey, you've got five minutes to go or ten minutes to go. The loss of signal, send the command. Yeah, and you know the time for acquisition and loss of signal has got to be known very precisely. Unless we've gone backwards, what is all this thirty five, forty years of experience worth if we've lost it, we thrown it away? What has happened to NASA?
+My estimation, it has to be a story. It can't be an oversight unless we've thrown away 35 years of experience in running missions. Someone out there at the control site should have been yelling into the headsets that hey, you've got five minutes to go or ten minutes to go. The loss of signal, send the command. Yeah, and you know the time for acquisition and loss of signal has got to be known very precisely. Unless we've gone backwards, what is all this thirty five, forty years of experience worth if we've lost it, we thrown it away? What has happened to NASA?
 
 [01:11:04] Art Bell:  
 In your expert opinion, then, Marv, there's just no way they could have missed it by that much unless they wanted to.
@@ -2123,7 +2123,7 @@ Yes, Steve.
 Hey, I got two quick questions here, and then I'll listen off the air so somebody else can get in. I understand the resolution on the excuse me on the Global Surveyor that's coming in is predicted to be 50 times greater than on the you know Viking cameras.
 
 [02:52:22] Richard C. Hoagland:  
-It's a meter to maybe two meters, something like that.
+It's a meter to maybe 2 meters, something like that.
 
 [02:52:24] Caller 3 (Steve):  
 Okay. How does the high res tech camera system on, you know, Pathfinder compared to the global Surveyor's cameras, and two, how do Pathfinder's high res cameras compare to the 60s high res Lunar Orbiter cameras?

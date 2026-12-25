@@ -761,7 +761,7 @@ The stories before that, all the stories I believe to be true, said that she was
 But don't grifters have to be trained? I mean, after all, you know, some people are naturals. All of these cons, do you think it just sprang from her mind, or was there some Elmer, somebody helping her?
 
 [01:08:19] Kent Walker:  
-The one thing about my mother is she was incredibly intelligent. Was sharp as a tack. Dominic Gentile, a friend of mine who represented her in the maids trial, would attest to that. Every attorney would. Just how incredibly intelligent she was, and if something she wanted, she'd do her homework. She could probably, if she decided to be an attorney today, she could pass the bar in a year. She'd find a way to learn what she had to learn. If she wanted to find out about the radio business, she'd have you on the phone, picking your brain. She'd be good at it in six months. She had a tenacity that was unlike any person I've ever met. I've been in the direct sales business for fifteen years. I've met some pretty good salespeople. You can take ten of the best I've ever met, and they did not have the charisma or the ability to manipulate people as she had. And you know, she had a lot of psychologists, a lot of analysts, look at her in the course of the trials and stuff.
+The one thing about my mother is she was incredibly intelligent. Was sharp as a tack. Dominic Gentile, a friend of mine who represented her in the maids trial, would attest to that. Every attorney would. Just how incredibly intelligent she was, and if something she wanted, she'd do her homework. She could probably, if she decided to be an attorney today, she could pass the bar in a year. She'd find a way to learn what she had to learn. If she wanted to find out about the radio business, she'd have you on the phone, picking your brain. She'd be good at it in six months. She had a tenacity that was unlike any person I've ever met. I've been in the direct sales business for 15 years. I've met some pretty good salespeople. You can take ten of the best I've ever met, and they did not have the charisma or the ability to manipulate people as she had. And you know, she had a lot of psychologists, a lot of analysts, look at her in the course of the trials and stuff.
 
 [01:09:11] Art Bell:  
 Right.
@@ -1247,7 +1247,7 @@ Once again, I don't like conspiracy theories, but just read the papers; it makes
 Yeah, I was starting to say that everything you described about your early life, all the stolen stuff, the essentially stolen houses, the arson, all the rest of it. The maids, you know, it seemed like your mom wanted this lifestyle all her life, and she got it essentially by grifting and stealing and doing everything you can do, and she sort of lived the life that she finally went after in this long con, where she assumed a woman's identity. I can't even. I have lots of questions about that, but it just seems to me that this final act, for which she's in prison for the rest of her life or worse, now along with your brother, was a final attempt to reach this life that she'd been trying to have all the way up until that point. Does that make sense?
 
 [01:35:26] Kent Walker:  
-It does in a way. But you have to realize, my stepfather was worth about $20 million when they got married, so she had that lifestyle for twenty years of her life. I don't think that the situation with the Irene Silverman murder was the end. I think that was a means to the end. I think they had something else planned where they needed the money for it.
+It does in a way. But you have to realize, my stepfather was worth about $20 million when they got married, so she had that lifestyle for 20 years of her life. I don't think that the situation with the Irene Silverman murder was the end. I think that was a means to the end. I think they had something else planned where they needed the money for it.
 
 [01:35:48] Art Bell:  
 Do you have any idea what that was?
@@ -1625,7 +1625,7 @@ And here I just had every news agency I've ever heard of, and then some, in my f
 How long have you been married?
 
 [01:59:27] Kent Walker:  
-Been married for seventeen years.
+Been married for 17 years.
 
 [01:59:28] Art Bell:  
 Seventeen years. So your wife knew, probably always knew this moment could come.
@@ -1727,7 +1727,7 @@ I don't. I know that Kazdin was shot in the back of the neck, and his body was f
 Did you have a sense, even after you had left, that your mother was capable of not just you know, the short con, but murder? Did you ever think that?
 
 [02:04:16] Kent Walker:  
-Well, yeah, I did at times, but then you know, I found a way to forgive her. I went to the authorities when I was in high school. I was in what I thought was a protective custody, and I gave them everything. I gave them the arsons. There was no murders at the time, but you know, the maids were there, the arsons, the fur coats that she'd stolen, insurance scams. I gave them everything for three days or two days. I spilled everything on her, and nothing happened. And then in the early '80s, she tried to get me to put a guy away. I went and warned him instead. I called the police on that. Nothing happened. You know, it's and you try to make excuse for people that you love. And then the good times. You know, the bad times is probably one day out of thirty. The other twenty nine days were awesome. We had a great time. Things were not normal. They're actually over the top, but it was a fun place to be. You know, because comps of the casinos, living like a millionaire.
+Well, yeah, I did at times, but then you know, I found a way to forgive her. I went to the authorities when I was in high school. I was in what I thought was a protective custody, and I gave them everything. I gave them the arsons. There was no murders at the time, but you know, the maids were there, the arsons, the fur coats that she'd stolen, insurance scams. I gave them everything for three days or two days. I spilled everything on her, and nothing happened. And then in the early '80s, she tried to get me to put a guy away. I went and warned him instead. I called the police on that. Nothing happened. You know, it's and you try to make excuse for people that you love. And then the good times. You know, the bad times is probably one day out of thirty. The other 29 days were awesome. We had a great time. Things were not normal. They're actually over the top, but it was a fun place to be. You know, because comps of the casinos, living like a millionaire.
 
 [02:05:12] Art Bell:  
 So, Las Vegas provided the kind of atmosphere that was just right for your mom.
@@ -3056,7 +3056,7 @@ First, I want to say mention about beef. Okay, I'm with you on the beef. I will 
 That's right.
 
 [03:26:05] Caller 25 (Christopher):  
-And the thought of a giant sized t-bone, man sized, three inches thick, juicy, was running with with
+And the thought of a giant sized t-bone, man sized, 3 inches thick, juicy, was running with with
 
 [03:26:11] Art Bell:  
 charcoal charcoal broiled over an open flame.
@@ -3143,7 +3143,7 @@ Oh yes, it's really big.
 There's a there's a volcano under water off the Oregon coast, so we're looking at some serious activity.
 
 [03:30:29] Art Bell:  
-Now let's see. This bulge is nine to twelve miles across, and presently they say about four inches high. That's a big bulge.
+Now let's see. This bulge is nine to twelve miles across, and presently they say about 4 inches high. That's a big bulge.
 
 [03:30:41] Caller 25 (Christopher):  
 Oh, that's—that's—that's a huge—

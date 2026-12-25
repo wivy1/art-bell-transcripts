@@ -1111,7 +1111,7 @@ Yeah, I suppose that's that is true. Sure. But I thought it was neat because you
 Our brain is always, our brain always searches for an explanation. You know, it tries to take anything. It's like seeing images or faces in smoke. We try and make sense of it, and if we see something that vaguely makes sense to it, we assign it something. What's a face? Look at that face.
 
 [01:31:49] Edward A. Dames:  
-We need to bring closure, which is a big, it's a big problem in in the classroom where I teach you. That's your your egoic mind attempting to bring to suss out what you think is at the remote site. Yes. And we train students away from that, so they begin to recognize when they're doing that, and also when their imagination is kicking in. They can hold on to that target and describe only the raw data, just the facts, ma'am. Forty-five minutes straight.
+We need to bring closure, which is a big, it's a big problem in in the classroom where I teach you. That's your your egoic mind attempting to bring to suss out what you think is at the remote site. Yes. And we train students away from that, so they begin to recognize when they're doing that, and also when their imagination is kicking in. They can hold on to that target and describe only the raw data, just the facts, ma'am. 45 minutes straight.
 
 [01:32:17] Art Bell:  
 Well, all right. Tell us a little bit about Mindazzle. I want to give you a chance to plug Mindazzle and about your training, Ed.
@@ -1561,7 +1561,7 @@ No, I have some dive gear.
 Do you? Dive gear, huh? Oh, dive gear. Let's all think about Ed's diving gear.
 
 [02:06:02] Edward A. Dames:  
-I'm a free diver, so I'm down at about fifty feet, swimming with the manta rays, which look about as alien as you can be every every day, and so I'm a breath hold diver.
+I'm a free diver, so I'm down at about 50 feet, swimming with the manta rays, which look about as alien as you can be every every day, and so I'm a breath hold diver.
 
 [02:06:10] Art Bell:  
 Okay, nobody out there. Nobody out there should think about Ed's diving gear. God, Ed. All right, I you know this hour I really would like to let some people talk to you. You've got some interesting projects. The one, the one that's killing me is Jupiter. I hope you can get that one on pretty soon. That's

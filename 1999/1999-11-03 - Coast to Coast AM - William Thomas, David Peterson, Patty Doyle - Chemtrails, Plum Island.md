@@ -70,7 +70,7 @@ Absolutely true.
 All right. What do we know, if anything more now, about what seems to be in these chemtrails? We had reports, for example, of spider-like stuff falling out of the sky, spider-like, mind you, and then people even getting samples of it in bottles and it virtually disappearing within hours. So, what do we know?
 
 [00:07:04] William Thomas:  
-We know from earlier clean samples, that is, samples taken off uncontaminated surfaces, that we are dealing in some cases with pseudomonas bacteria and a host of fungus that can lead to upper respiratory problems. These are from low-level sprays or dumps of gel-like material, we do not have samples of actual chemtrails taken at altitude. I got up in a light plane last summer and went chasing after these chemtrails. We were only able to get up to ten thousand feet in this Cessna. We had very sophisticated sampling gear on board, but the pilot estimated the contrail he thought we were chasing was at about nineteen thousand feet, so we couldn't get close enough to get a good sample. We need to get up there in the higher altitudes and get samples from these aircraft. Having said that, we do have fresh samples that actually have been looked at by the Ontario Ministry of Environment here in Canada. After some 250 people signed a petition in Espanola, Ontario, after being heavily sprayed last March.
+We know from earlier clean samples, that is, samples taken off uncontaminated surfaces, that we are dealing in some cases with pseudomonas bacteria and a host of fungus that can lead to upper respiratory problems. These are from low-level sprays or dumps of gel-like material, we do not have samples of actual chemtrails taken at altitude. I got up in a light plane last summer and went chasing after these chemtrails. We were only able to get up to 10,000 feet in this Cessna. We had very sophisticated sampling gear on board, but the pilot estimated the contrail he thought we were chasing was at about 19,000 feet, so we couldn't get close enough to get a good sample. We need to get up there in the higher altitudes and get samples from these aircraft. Having said that, we do have fresh samples that actually have been looked at by the Ontario Ministry of Environment here in Canada. After some 250 people signed a petition in Espanola, Ontario, after being heavily sprayed last March.
 
 [00:08:24] Art Bell:  
 Oh, really? And what detail did they determine?
@@ -782,7 +782,7 @@ No takers whatsoever. I wrote to Congress that to Representative Forbes. I'm sti
 I'll tell you this: it sure is beginning to hit the non-mainstream media. I'm seeing. I'm seeing a lot of articles.
 
 [01:23:39] Patty Doyle:  
-Well, the place is a disaster. They do government contract work because there are certain doctors there. I don't want to name the names, but they work on Dominion, which is Canada, for Canada, and they work for Federal. They are contracted under those terms, Dominion and federal, and the submarine activity indicates there would be a navy connection. And also, if you note, Islip Island is thirteen miles from Groton, Connecticut,
+Well, the place is a disaster. They do government contract work because there are certain doctors there. I don't want to name the names, but they work on Dominion, which is Canada, for Canada, and they work for Federal. They are contracted under those terms, Dominion and federal, and the submarine activity indicates there would be a navy connection. And also, if you note, Islip Island is 13 miles from Groton, Connecticut,
 
 [01:24:14] Art Bell:  
 Right?

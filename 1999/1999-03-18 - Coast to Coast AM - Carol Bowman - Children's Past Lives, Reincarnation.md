@@ -116,7 +116,7 @@ Before TV. Yeah. Actually-
 And no playmates.
 
 [00:30:22] Art Bell:  
-You're absolutely right because I can- my earliest memories are of my dad bringing home this giant box with a seven-inch TV screen. Seven inches in the middle of this giant piece of furniture. It was amazing. It was the first TV, and we had our antenna out on the fence. So if you're a little older than I am, indeed, there would have been no TV.
+You're absolutely right because I can- my earliest memories are of my dad bringing home this giant box with a seven-inch TV screen. 7 inches in the middle of this giant piece of furniture. It was amazing. It was the first TV, and we had our antenna out on the fence. So if you're a little older than I am, indeed, there would have been no TV.
 
 [00:30:42] Caller 1:  
 No TV and no playmates. Just my mother and I.

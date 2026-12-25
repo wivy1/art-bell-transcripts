@@ -692,7 +692,7 @@ To access the audio archives of Coast to Coast AM, log on to coasttocoastam.com.
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
 
 [00:44:55] Art Bell:  
-Tonight. A heavyweight, Dean Radin. Dean Radin earned a BSEE magna cum laude in electrical engineering from the University of Massachusetts. He also has an MS in electrical engineering and a Ph.D. in psychology, both from the University of Illinois. For 10 years, he conducted research on advanced telecommunications systems at AT&T Bell Labs and GE, a GTE Labs. Then, for the majority of the last twenty years, he has investigated psychic phenomena full time in academic and industrial positions. Dean served as a member of a classified research project investigating psychic phenomena for the U.S. government at SRI International and headed psi research programs in Silicon Valley for two scientific and industrial think tanks. He has been senior scientist at the Institute of Noetic Sciences in 2001. Is also adjunct faculty at Sonoma State University in California. Dean's research has been featured in numerous magazines and he has appeared on several radio and TV programs.
+Tonight. A heavyweight, Dean Radin. Dean Radin earned a BSEE magna cum laude in electrical engineering from the University of Massachusetts. He also has an MS in electrical engineering and a Ph.D. in psychology, both from the University of Illinois. For 10 years, he conducted research on advanced telecommunications systems at AT&T Bell Labs and GE, a GTE Labs. Then, for the majority of the last 20 years, he has investigated psychic phenomena full time in academic and industrial positions. Dean served as a member of a classified research project investigating psychic phenomena for the U.S. government at SRI International and headed psi research programs in Silicon Valley for two scientific and industrial think tanks. He has been senior scientist at the Institute of Noetic Sciences in 2001. Is also adjunct faculty at Sonoma State University in California. Dean's research has been featured in numerous magazines and he has appeared on several radio and TV programs.
 
 In addition, he's author of the book The Conscious Universe, which I have in my hand. And I thought, you know, it might make sense to read you the preface of this book. I thought it was really, really good. He'll be here in a moment. The preface says:
 
@@ -752,7 +752,7 @@ Right. So the middle section is around 60% of the population.
 That's quite a few.
 
 [00:53:52] Dean Radin:  
-Which is fortunate, but that does mean that there's 40% which we really can't push at all. And so for the 60%, it depends a lot on whether I'm talking to a popular audience or a scientific audience. For the scientists, I typically try to get an hour or so, and I present data, one screen after another in a PowerPoint show that shows results of experiments that have been replicated many times by people for the last fifty years.
+Which is fortunate, but that does mean that there's 40% which we really can't push at all. And so for the 60%, it depends a lot on whether I'm talking to a popular audience or a scientific audience. For the scientists, I typically try to get an hour or so, and I present data, one screen after another in a PowerPoint show that shows results of experiments that have been replicated many times by people for the last 50 years.
 
 [00:54:21] Art Bell:  
 And once men of hard science have seen this, what kind of reaction do you get?
@@ -1165,7 +1165,7 @@ That's the hypothesis.
 Huh.
 
 [01:20:39] Dean Radin:  
-So the way that we test this, the way that we have been testing it from the beginning when we started in 1998, is there are two basic types of types of events that can occur. It's either something planned, like New Year's, or something not planned, like 9/11. So if it's planned, we make a prediction in advance. We're going to look at the data at this time for this length of time. If it's an unexpected event, then we use the same four-hour period, but we of course have to look at it retrospectively, and we start from whenever the event occurred and we go out four hours later. Actually, we start ten minutes before it occurs and goes out later. So to date, we've done 174 events, and these are massive events like 9/11. There are meditations, worldwide meditations, the Madrid bombings, and so on. Lots and lots of things.
+So the way that we test this, the way that we have been testing it from the beginning when we started in 1998, is there are two basic types of types of events that can occur. It's either something planned, like New Year's, or something not planned, like 9/11. So if it's planned, we make a prediction in advance. We're going to look at the data at this time for this length of time. If it's an unexpected event, then we use the same four-hour period, but we of course have to look at it retrospectively, and we start from whenever the event occurred and we go out four hours later. Actually, we start 10 minutes before it occurs and goes out later. So to date, we've done 174 events, and these are massive events like 9/11. There are meditations, worldwide meditations, the Madrid bombings, and so on. Lots and lots of things.
 
 [01:21:35] Art Bell:  
 The well, actually, a lot has happened since we last spoke. The Iraq War.
@@ -1359,7 +1359,7 @@ Two weeks before 9/11, and I have a picture of this on the Noetics website.
 Over what period of time are we judging this? You know this little slice that you're talking about. What's the totality of the period of time you've examined?
 
 [01:33:20] Dean Radin:  
-It dropped dramatically, sixteen days. I mean, you know, normally with the kind of curve we're talking about.
+It dropped dramatically, 16 days. I mean, you know, normally with the kind of curve we're talking about.
 
 [01:33:27] Art Bell:  
 No, no, no, no. What I'm asking here is the entire period of observation. How long has this been going on now? Have you ever seen anything like it before? I'm trying to get a sense of...
@@ -1875,7 +1875,7 @@ Well, in the setup that we're currently using, we have a very heavily shielded s
 Right.
 
 [02:06:55] Dean Radin:  
-So we're sure that they're isolated from the rest of the world. They sit down for thirty minutes and simply relax. There's a closed circuit TV camera watching them, and the other room is their partner. Their partner in front of them has a TV monitor, and at random schedules, the face of the patient will pop up in front of the partner.
+So we're sure that they're isolated from the rest of the world. They sit down for 30 minutes and simply relax. There's a closed circuit TV camera watching them, and the other room is their partner. Their partner in front of them has a TV monitor, and at random schedules, the face of the patient will pop up in front of the partner.
 
 That is the signal for the partner to use their intention to do their compassionate intention connection.
 

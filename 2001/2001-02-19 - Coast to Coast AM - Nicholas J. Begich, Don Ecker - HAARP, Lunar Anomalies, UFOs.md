@@ -1259,7 +1259,7 @@ Well, maybe Bob can answer some of the questions, the harder ones we've been pon
 Well, you know, I think that there's a lot of people who think that we've wasted our money and that politically it's not the expedient thing to do, so that the politicians don't move forward. I mean, in other words, why is it that we don't fund looking for near Earth objects that could destroy the Earth?
 
 [02:07:10] Art Bell:  
-Oh, the last- that's another good question. All right, what? Why would the Department of Defense send a satellite to the moon after we had been there and declared it uninteresting? If that's why we haven't been back for thirty years,
+Oh, the last- that's another good question. All right, what? Why would the Department of Defense send a satellite to the moon after we had been there and declared it uninteresting? If that's why we haven't been back for 30 years,
 
 [02:07:23] Caller 1 (Bob):  
 You know, I thought about that as you were talking about it, and I'm thinking, what is there that somebody else, like another nation, like maybe the USSR, like Russia, could have done over the past 30 years that might have affected or might have involved the moon that maybe we didn't know all about. Maybe over the last 10 years we learned more about it.
@@ -1424,7 +1424,7 @@ Oh,
 this is you're you know you're very lucky that you saw something this magnitude.
 
 [02:24:12] Caller 3 (Julia):  
-It was a it was a once in a lifetime thing. And you know we have seen so many weird things. We followed a UFO around for forty five minutes one night, and at one point it was no higher than I would say fifteen foot above our vehicle. And we've had a lot of weird things happening, but this this on the moon was just outstanding. It was it was something that I never ever thought I'd see.
+It was a it was a once in a lifetime thing. And you know we have seen so many weird things. We followed a UFO around for 45 minutes one night, and at one point it was no higher than I would say fifteen foot above our vehicle. And we've had a lot of weird things happening, but this this on the moon was just outstanding. It was it was something that I never ever thought I'd see.
 
 [02:24:38] Don Ecker:  
 Well, even if this was completely a natural process, wouldn't it make sense that the scientific talent down here on the planet would want to go up there to be able to study that?
@@ -2166,13 +2166,13 @@ I know.
 I know. Didn't it surprise you that not only was the face the main feature of the story about Mars itself, but it was the face with relation to aliens? I mean, I just, I almost, I try to picture the NASA consultant finally figuring out what this was all about. How could NASA possibly have agreed to consult on a film that not only would be about the face, but about aliens.
 
 [03:14:25] Don Ecker:  
-Well, the only thing that blew me away. That makes sense, Art, is that they now. I don't know this one way or the other, but they must have gotten a huge consulting fee. You know, I wanted to point out that over the last ten years,
+Well, the only thing that blew me away. That makes sense, Art, is that they now. I don't know this one way or the other, but they must have gotten a huge consulting fee. You know, I wanted to point out that over the last 10 years,
 
 [03:14:40] Art Bell:  
 For enough money, it's okay.
 
 [03:14:41] Don Ecker:  
-Well, sure. Over the last ten years, Congress has slashed the budget of NASA down below the bone. The only way they're still flying today, and this is a dirty little secret that most people don't want to talk about.
+Well, sure. Over the last 10 years, Congress has slashed the budget of NASA down below the bone. The only way they're still flying today, and this is a dirty little secret that most people don't want to talk about.
 
 [03:14:54] Art Bell:  
 Yes,

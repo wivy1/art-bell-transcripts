@@ -62,7 +62,7 @@ Absolutely. The fact that so many people, when they go through this procedure, c
 Well, I wouldn't say that you typically see a dramatic change in the overall personality. Personality structures tend to be pretty resistant to massive change, no matter what you do. Actually, you know, I've talked to number of people in the IONS organization, and people have had near death experiences. Those more dramatically tend to change a person's complete outlook on life. Those are, but with the IADCs that I perform with patients, you don't get that same overall dramatic personality change. What you do get, however, is a dramatic shift in the person's experience of grief. I literally patients and clients come into sessions for this, and they're sobbing and their faces in their hands and so on. And when they leave, they're oftentimes smiling and joyous and certainly. So certainly, all the every aspect of grief is dramatically changed.
 
 [00:12:29] George Noory:  
-On the quick side, you said in about twelve minutes, some people can walk out feeling better. On the long side, what's the longest you think it's ever taken someone to see that change and to get over their grief?
+On the quick side, you said in about 12 minutes, some people can walk out feeling better. On the long side, what's the longest you think it's ever taken someone to see that change and to get over their grief?
 
 [00:12:40] Allan Botkin:  
 Without the IADC procedure,
@@ -922,7 +922,7 @@ Hi. Thank you for taking my call.
 Sure.
 
 [01:41:15] Caller 5:  
-I had a just kind of a comment, and maybe the doctor would have a response. I have been in traditional psychotherapy for many years as a survivor of ritual abuse, basically druidism, and some really horrible things happened during the period of time I was basically raised to have a child. I'm not really clear to be sacrificed or what, but during my EMDR, and I'm just doing the traditional EMDR for the last almost twenty months.
+I had a just kind of a comment, and maybe the doctor would have a response. I have been in traditional psychotherapy for many years as a survivor of ritual abuse, basically druidism, and some really horrible things happened during the period of time I was basically raised to have a child. I'm not really clear to be sacrificed or what, but during my EMDR, and I'm just doing the traditional EMDR for the last almost 20 months.
 
 [01:42:11] George Noory:  
 Are you doing it under a doctor's care or on your own?
@@ -1126,7 +1126,7 @@ Hi, George. How are you tonight?
 Great.
 
 [01:56:46] Caller 9:  
-I just wanted to relate a little bit of an experience. I'll try to be quick. A couple of years ago, I lost my best friend to cancer, and I was the primary caregiver. And after he died, it was the grief was really really hit me hard. And about a month after he died, I was asleep. It was in the middle of the night, and I had an experience. He showed me his death from his perspective, and he also showed me that I guess when he crossed over wherever it was that he went, that it was a good place. And I woke up. When I looked at the clock, it was 3:10 a.m. and he had passed away at 3:10 p.m. thirty days prior. And I don't know if it was an actual ADC experience or what. I've never been able to remember my dreams. This is the only dream that I've ever been able to remember, but it sure helped me a lot in the grieving process. And I just wanted to kind of get Doctor Botkin's feelings or thoughts about that.
+I just wanted to relate a little bit of an experience. I'll try to be quick. A couple of years ago, I lost my best friend to cancer, and I was the primary caregiver. And after he died, it was the grief was really really hit me hard. And about a month after he died, I was asleep. It was in the middle of the night, and I had an experience. He showed me his death from his perspective, and he also showed me that I guess when he crossed over wherever it was that he went, that it was a good place. And I woke up. When I looked at the clock, it was 3:10 a.m. and he had passed away at 3:10 p.m. 30 days prior. And I don't know if it was an actual ADC experience or what. I've never been able to remember my dreams. This is the only dream that I've ever been able to remember, but it sure helped me a lot in the grieving process. And I just wanted to kind of get Doctor Botkin's feelings or thoughts about that.
 
 [01:57:55] Allan Botkin:  
 Well, that certainly sounds like an ADC to me. Okay, and I'm sure it had a profound effect on your whole grieving process

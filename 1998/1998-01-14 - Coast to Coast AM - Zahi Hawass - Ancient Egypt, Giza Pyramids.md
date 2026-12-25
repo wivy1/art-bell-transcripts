@@ -305,7 +305,7 @@ And this tunnel was. We would like to reopen it again because we'd like this is 
 I saw some video of you standing right at that opening, saying that yes, you were going to open it and investigate.
 
 [00:23:13] Zahi Hawass:  
-No, that is another tunnel that we opened. This tunnel, about I believe about nine years ago, and that tunnel is located on the tail of the Sphinx and goes inside the butt of the Sphinx, about forty-five feet.
+No, that is another tunnel that we opened. This tunnel, about I believe about nine years ago, and that tunnel is located on the tail of the Sphinx and goes inside the butt of the Sphinx, about 45 feet.
 
 [00:23:28] Art Bell:  
 Right.
@@ -788,10 +788,10 @@ Yes,
 Hello. Let me ask you how deep the Stanford people drilled in 1978?
 
 [01:05:47] Zahi Hawass:  
-They went down something like six to seven meters down on the solid rock.
+They went down something like 6 to 7 meters down on the solid rock.
 
 [01:05:53] Art Bell:  
-Uh-huh. In Virginia Beach this last summer, you were asked how deep they drilled, and you replied publicly they went down about four meters.
+Uh-huh. In Virginia Beach this last summer, you were asked how deep they drilled, and you replied publicly they went down about 4 meters.
 
 [01:06:02] Zahi Hawass:  
 Yes. No. They. I. I. But I. I think. Ah, I'm not sure exactly, but it's something like that. You know, I. If I said four, from five, I can tell you the exact date when I see you in May. The exact. All right. Drilling exactly.

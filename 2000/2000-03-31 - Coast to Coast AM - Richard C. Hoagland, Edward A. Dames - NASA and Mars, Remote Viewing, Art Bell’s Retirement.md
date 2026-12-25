@@ -176,7 +176,7 @@ Except they had to do it by hand with a little help from a very primitive comput
 Well, you know, Richard, I've listened and I have not fully embraced, but I am coming to a threshold of belief with regard to this, which is going to be in agreement with you for a whole lot of reasons. Brandenburg, I thought, made an awful lot of good points the other night about the face and about even the poor photographs integrated with the old face photographs, total up to a story that, as Tom Van Flandern has said, it's got to be billions to one, billions to one, that it's not an artificial object.
 
 [00:14:17] Richard C. Hoagland:  
-Well, remember we have the work of the SPSR team. We have the work of our guys. We have independent experts like Tom Van Flandern, and we have Kynthia. Remember, artist who's worked for fifteen years on this and who carefully compared the two data sets with their own models and the computer modeling and all that. We have an enormous body of evidence that says they're hiding the most extraordinary discovery in the history of mankind. And now we've got a film by Brian De Palma.
+Well, remember we have the work of the SPSR team. We have the work of our guys. We have independent experts like Tom Van Flandern, and we have Kynthia. Remember, artist who's worked for 15 years on this and who carefully compared the two data sets with their own models and the computer modeling and all that. We have an enormous body of evidence that says they're hiding the most extraordinary discovery in the history of mankind. And now we've got a film by Brian De Palma.
 
 [00:14:45] Art Bell:  
 Yeah, I was about to say we've got the mystery of the film.
@@ -406,7 +406,7 @@ And tell him you want this to stop. Tell him that the jig is up. That there's tr
 And Goldin.
 
 [00:29:38] Richard C. Hoagland:  
-And Goldin, of course, Goldin spent thirty years in the black projects. He is the guy who I think is trying to be a good guy here. He's trying to send the message: Hey, folks, it's not me. It's him. It's them. The intelligence agencies.
+And Goldin, of course, Goldin spent 30 years in the black projects. He is the guy who I think is trying to be a good guy here. He's trying to send the message: Hey, folks, it's not me. It's him. It's them. The intelligence agencies.
 
 [00:29:51] Art Bell:  
 Whatever the message,
@@ -517,7 +517,7 @@ There wasn't a model, Art. There wasn't a way Ingo could describe how he was doi
 Well, I just heard all that, but I'm still, I guess, I crave details that probably can't be related, but how Ingo puts into words something that is should be indescribable because you don't know how the hell it happens. So so how do you translate that to an eventual manual with real tight protocols telling people like you who are psychic as a rock how to begin to train yourself to do any innately. You see where I'm going here?
 
 [01:01:14] Ed Dames:  
-Yeah, it's a way. This, of course, is what my company has done for a living for ten years. Is that we train people to do this in very evolved ways, but very strict, rigorous protocols. It's like language art-the way that I have ideas that I wish to express to you, for instance, right now. And although at the pre-conscious level I'm selecting words to use to speak with you,
+Yeah, it's a way. This, of course, is what my company has done for a living for 10 years. Is that we train people to do this in very evolved ways, but very strict, rigorous protocols. It's like language art-the way that I have ideas that I wish to express to you, for instance, right now. And although at the pre-conscious level I'm selecting words to use to speak with you,
 
 [01:01:38] Art Bell:  
 Yes.

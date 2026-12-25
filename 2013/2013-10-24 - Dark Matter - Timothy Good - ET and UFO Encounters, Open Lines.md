@@ -245,7 +245,7 @@ Yeah.
 And I'm sure you've had a lot of that, right?
 
 [00:40:51] Timothy Good:  
-Well, let me tell you a little follow up to that case from Poland eight years ago, which I think it was in Wrocław. People say, Tim, why don't you get some pictures of these guys? Why don't you talk to them? Well, as you know, I tried to talk to the guy, and he didn't say a word. He just looked at me, right, blanking eyes. But I did try and get a photograph in the break because he was actually sitting like about ten feet away, twelve feet maybe at most away from me, in among the audience. And I got my camera. I started doing a sort of panoramic shots. I needed to take three shots because of you know there was about eighty there were about 80 people there and this was during an interval and in fact so there weren't that many people so I thought there's this guy sitting there I'll get a shot of him. As I got to the area where he was sitting and just about to press the shutter, a voice boomed out and said, "The speaker is not allowed to take pictures." And I looked around. That was a disembodied voice. There was nobody to be seen who actually said that to me. So I sort of looked blankly around and said, "Oh, oh, I do apologise." So there you are.
+Well, let me tell you a little follow up to that case from Poland eight years ago, which I think it was in Wrocław. People say, Tim, why don't you get some pictures of these guys? Why don't you talk to them? Well, as you know, I tried to talk to the guy, and he didn't say a word. He just looked at me, right, blanking eyes. But I did try and get a photograph in the break because he was actually sitting like about 10 feet away, 12 feet maybe at most away from me, in among the audience. And I got my camera. I started doing a sort of panoramic shots. I needed to take three shots because of you know there was about eighty there were about 80 people there and this was during an interval and in fact so there weren't that many people so I thought there's this guy sitting there I'll get a shot of him. As I got to the area where he was sitting and just about to press the shutter, a voice boomed out and said, "The speaker is not allowed to take pictures." And I looked around. That was a disembodied voice. There was nobody to be seen who actually said that to me. So I sort of looked blankly around and said, "Oh, oh, I do apologise." So there you are.
 
 [00:42:11] Art Bell:  
 So you're a contactee.
@@ -943,7 +943,7 @@ Yes, and it and they described it the same way I'd always described it as a floa
 So how little would the people have to be?
 
 [01:51:44] Caller 6 (David):  
-I'm going to say you had to be five feet or smaller.
+I'm going to say you had to be 5 feet or smaller.
 
 [01:51:49] Art Bell:  
 Okay.
@@ -1462,7 +1462,7 @@ I don't know what it is. I don't. I'm. I don't believe in UFOs, but you know, I 
 Broke the sound barrier.
 
 [02:24:20] Caller 17 (Dave):  
-Oh, I'm going to say fifty yards. And created a vapor ring, in because the air is moist that time of morning down there. Created a vapor ring and was gone. I mean, gone. It went down the. It went down the valley. It didn't gain no altitude, but it went down the valley like you'd shot it out of a gun.
+Oh, I'm going to say 50 yards. And created a vapor ring, in because the air is moist that time of morning down there. Created a vapor ring and was gone. I mean, gone. It went down the. It went down the valley. It didn't gain no altitude, but it went down the valley like you'd shot it out of a gun.
 
 [02:24:42] Art Bell:  
 So, Dave, what do you mean you don't believe in UFOs? You don't believe your own eyes.

@@ -968,7 +968,7 @@ What I've done is I've read four books on oxygen therapy.
 Well, my question is, why were you taking these treatments?
 
 [00:40:20] Caller 9 (Mark):  
-Okay, I have severe allergies. Three and a half years ago, I've had it for almost forty years. It's called seasonal conjunctivitis. I had it back in 1958, and I've taken a lot of herbs and that sort of thing. Friend of mine gave me a paper called "Oxygen and the Future of Life on Earth" by Waves Forest, Monterey, California.
+Okay, I have severe allergies. Three and a half years ago, I've had it for almost 40 years. It's called seasonal conjunctivitis. I had it back in 1958, and I've taken a lot of herbs and that sort of thing. Friend of mine gave me a paper called "Oxygen and the Future of Life on Earth" by Waves Forest, Monterey, California.
 
 [00:40:48] Art Bell:  
 Yes,

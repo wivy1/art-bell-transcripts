@@ -2056,7 +2056,7 @@ Yeah, yeah. Well, it hasn't been until recently, like within the past week, that
 Okay.
 
 [01:47:27] Caller 29:  
-I came out of the convenience store, went to get into the car, and some guy flagged me down, and he just started a conversation with me. He said, "Hey, hey, how you doing?" And he said, "Man, it's been so long." And I was like, "You know, it's been like a year since I talked to you." I've never seen the guy before. I remember faces, and so I was, he was so excited to see me. I just acted like I knew him and talked to him for about twenty minutes, and then I get in the car with my girlfriend,
+I came out of the convenience store, went to get into the car, and some guy flagged me down, and he just started a conversation with me. He said, "Hey, hey, how you doing?" And he said, "Man, it's been so long." And I was like, "You know, it's been like a year since I talked to you." I've never seen the guy before. I remember faces, and so I was, he was so excited to see me. I just acted like I knew him and talked to him for about 20 minutes, and then I get in the car with my girlfriend,
 
 [01:47:50] Art Bell:  
 Interesting.

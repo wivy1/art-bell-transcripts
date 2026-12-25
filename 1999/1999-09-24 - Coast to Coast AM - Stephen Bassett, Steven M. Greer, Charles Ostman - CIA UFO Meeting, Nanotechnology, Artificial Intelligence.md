@@ -224,7 +224,7 @@ Yeah. Happened is the scandal's going away, and what do they find out? Well, the
 That's right.
 
 [00:27:51] Stephen Bassett:  
-Well, we've been doing nothing on this thing now for fifty years. Whatever the reasons were prior to 1990, they're gone. All right, and it's eroding the trust of the American people to see an issue of this magnitude being ignored in this way and treated in this grotesque and adolescent fashion. It's time to put an end to it. How can you do it? Here's the way. Here's the White House message answering message service. It's got a huge capacity. It can hold tens of thousands. All right, 202-456-1111. That's 202-456-1111. It's open twenty four hours a day, seven days a week.
+Well, we've been doing nothing on this thing now for 50 years. Whatever the reasons were prior to 1990, they're gone. All right, and it's eroding the trust of the American people to see an issue of this magnitude being ignored in this way and treated in this grotesque and adolescent fashion. It's time to put an end to it. How can you do it? Here's the way. Here's the White House message answering message service. It's got a huge capacity. It can hold tens of thousands. All right, 202-456-1111. That's 202-456-1111. It's open twenty four hours a day, seven days a week.
 
 [00:28:32] Art Bell:  
 It takes voice messages.

@@ -719,7 +719,7 @@ We're not going to forget what happened on September the 11th. We've learned mor
 And this is USA Radio News. Major changes at that U.S. Navy facility in Guantanamo Bay, Cuba. Hundreds of Afghan detainees have been moved.
 
 [00:56:38] James Bell:  
-About the past forty-eight hours, we executed a movement between Camp X-Ray and Camp Delta, which involved transporting all of the detainees in our care who were at Camp X-Ray over to Camp Delta. Close to three hundred detainees total.
+About the past 48 hours, we executed a movement between Camp X-Ray and Camp Delta, which involved transporting all of the detainees in our care who were at Camp X-Ray over to Camp Delta. Close to three hundred detainees total.
 
 [00:56:54] Jason Walker:  
 Major James Bell, who adds, the new camp does offer the detainees much nicer facilities. Attorneys for Microsoft have told a federal judge they will not call eight of their remaining 17 defense witnesses. Nine states have taken the software giant to court, refusing to go along with the settlement the company reached with the Justice Department and nine other states. Watch out! A congressional investigation says gasoline prices going up again. Oil company mergers getting a big share of that blame. This is USA Radio News. Chinese Vice President Hu will be in Washington Tuesday for talks with President Bush and other administration officials. We have more on that story from USA's Jon Decker in Washington.
@@ -1433,7 +1433,7 @@ The city of Jacksonville was affected by this power outage, close to a million p
 Devastation widespread in southern Maryland following Sunday's twister. Tornado cut a path 24 miles long, leaving three people dead, scores injured, more than 100 homes and businesses damaged or destroyed. In Los Angeles, thousands gathering to mark a key anniversary in that city's history. It's been 10 years now since the riots began that eventually killed 54 people and injured more than 2,000. This is USA Radio News. Los Angeles Cardinal Roger Mahony listed in good condition after being hospitalized for a blood clot in the lungs. Doctor Lee Parson says Mahony recently had prostate surgery.
 
 [02:58:11] Lee Parson:  
-It's not uncommon after prostate surgery to have a blood clot, which is what we diagnosed. And then he was on the flight from the Vatican. He spent approximately twelve hours on a plane, and it may or may not know this, but it's not uncommon to have a deep vein thrombosis or a clot in and it can go to the lungs.
+It's not uncommon after prostate surgery to have a blood clot, which is what we diagnosed. And then he was on the flight from the Vatican. He spent approximately 12 hours on a plane, and it may or may not know this, but it's not uncommon to have a deep vein thrombosis or a clot in and it can go to the lungs.
 
 [02:58:32] Jason Walker:  
 Two people have died in separate incidents at Walt Disney World in Florida in the last few days. One victim, a visitor, who drowned in the Seven Seas Lagoon. The other, a park employee. Officials say he committed suicide. On Wall Street Monday, the Dow lost another 91 points. The Nasdaq was down seven. Jason Walker with news on the USA Radio Network.
@@ -1562,7 +1562,7 @@ The technology exists right now do it to have it have a chip that could be read 
 That's right. That's right.
 
 [03:15:52] Hal Lindsey:  
-I mean, so that your whole you could have your whole dossier on yourself in a chip that's small enough to be under the skin, and it could be like you go into a bank and they could have a scanner that when you're fifty feet away would already tell them everything about you and appear on the computer screen.
+I mean, so that your whole you could have your whole dossier on yourself in a chip that's small enough to be under the skin, and it could be like you go into a bank and they could have a scanner that when you're 50 feet away would already tell them everything about you and appear on the computer screen.
 
 [03:16:13] Art Bell:  
 So when you see these things happen and you hear the news day to day and we crawl closer toward this, you're not surprised.
@@ -1763,7 +1763,7 @@ It's an excellent one. I wish we had time to discuss it.
 And then I want to talk about the clones without souls. Yeah, they'll be used as false prophets. So, if you could also mention the head of the EU confederation will be the Antichrist.
 
 [03:37:02] Art Bell:  
-Well, we're probably up to about fifteen hours by now. Yeah, right.
+Well, we're probably up to about 15 hours by now. Yeah, right.
 
 [03:37:06] Hal Lindsey:  
 Let me just say this. May I introduce this? I have a news website. Is it okay to give that website? I didn't.

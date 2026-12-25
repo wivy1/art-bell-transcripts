@@ -1642,7 +1642,7 @@ Head being nine stories high, and I guess when it's finished, it's going to be c
 Did you see the man who worked on that all of his life? They did a story on him. They did a story on him, and now his family is carrying the work on.
 
 [01:28:07] Caller 23 (Steve):  
-That's right. For the past fifty years, I guess he had been working on it.
+That's right. For the past 50 years, I guess he had been working on it.
 
 [01:28:10] Art Bell:  
 You got it.
@@ -2437,7 +2437,7 @@ They could drill a really, really deep hole.
 You know, I thought about that hole when I saw this article.
 
 [01:56:32] Art Bell:  
-Well, there you are. As you well know, we have. Thank you very much for the call. The sounds from hell. We have those, and I've got them right here. Now, it is claimed that these were recorded in Siberia with a microphone that was located into a, actually lowered into a, not all the way in, but lowered into a nine mile deep hole. And here's what they came up with. Listen, here it is. On the Antichrist line, you are on the air.
+Well, there you are. As you well know, we have. Thank you very much for the call. The sounds from hell. We have those, and I've got them right here. Now, it is claimed that these were recorded in Siberia with a microphone that was located into a, actually lowered into a, not all the way in, but lowered into a 9 mile deep hole. And here's what they came up with. Listen, here it is. On the Antichrist line, you are on the air.
 
 [01:57:32] Caller 34 (Nick):  
 Art?

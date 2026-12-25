@@ -566,7 +566,7 @@ Other than that, there's a lot of really bad weather news. A lot of bad weather 
 
 I read you a story about a man and a woman last hour. Yeah, get it. Here it is. From Budapest, Hungary, a married couple are receiving hormone treatments ahead of planned sex change surgery that will, in fact, switch their genders: man becomes woman, woman becomes man. Marriage continues. The operation is set now for August. Medical preparations were temporarily suspended in September as doctors wrangled over who would operate. And then I followed that with a story indicating it is snowing in Israel, and I thought that was a pretty good connection.
 
-So Ed Dames coming up shortly. Stay right where you are. All right. For twenty years, the U.S. had a program, a secret program, of disciplined psychics who did something called remote viewing. Major Ed Dames is one of the select few that was in that program, he's an extremely controversial character, and you either love him or hate him. Not too many people express a neutral emotion about Ed, and he's not afraid to say what he thinks, what he believes, what he's seen. Here from Hawaii, his tropical hideout, is Ed Dames, Major Major Dames. Welcome back to the program.
+So Ed Dames coming up shortly. Stay right where you are. All right. For 20 years, the U.S. had a program, a secret program, of disciplined psychics who did something called remote viewing. Major Ed Dames is one of the select few that was in that program, he's an extremely controversial character, and you either love him or hate him. Not too many people express a neutral emotion about Ed, and he's not afraid to say what he thinks, what he believes, what he's seen. Here from Hawaii, his tropical hideout, is Ed Dames, Major Major Dames. Welcome back to the program.
 
 [00:44:43] Edward A. Dames:  
 Thanks, Art. Aloha. It's a pleasure to be back.
@@ -629,7 +629,7 @@ Well, there's something, but it's not there. It isn't anything that really regis
 Very interesting. We have some limitations. In other words, actually, and you have no reference for trying to do that because there's been no other occurrence of it. I see
 
 [00:49:55] Edward A. Dames:  
-Nothing that I have looked at. Art, ten years of experience in in PSI TECH, and then another five in remote viewing unit. We've run up against things like this. That's why I'm able to say we can't maintain chain of custody. But I don't have a lot of experience in in looking at something like that.
+Nothing that I have looked at. Art, 10 years of experience in in PSI TECH, and then another five in remote viewing unit. We've run up against things like this. That's why I'm able to say we can't maintain chain of custody. But I don't have a lot of experience in in looking at something like that.
 
 [00:50:16] Art Bell:  
 Okay. You attempted to remote view Satan. I can't let go of this. I thought that was one really, really dangerous project, as you know. And you did do it. And if my recollection is even close to correct, you, you, you, you, you saw four of his. I don't know what the right word would be. Disciples? Does Satan have disciples, representatives, lieutenants, whatever you would call them?

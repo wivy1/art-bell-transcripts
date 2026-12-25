@@ -142,7 +142,7 @@ Pretty much for miles and miles around, all you see is sand, brush, and cactus. 
 A fairly common sight in this part of the world.
 
 [00:29:40] Caller 2:  
-Yeah, they usually stay away from my trailer. About ten minutes later, two more coyotes ran through. And so me and my buddies, you know, we got our rifles out. We sat out front there with our beers.
+Yeah, they usually stay away from my trailer. About 10 minutes later, two more coyotes ran through. And so me and my buddies, you know, we got our rifles out. We sat out front there with our beers.
 
 [00:29:52] Art Bell:  
 Well, you're not going to shoot coyotes, right?
@@ -1637,7 +1637,7 @@ Teachers have seen it. Kids all over have seen it. They say it lived under a bri
 What? What? What is it?
 
 [01:40:58] Caller 21 (Morris):  
-Well, from what the kids say, it's hairy, long hair, long arms, about four feet tall. It's very fast. It has run along the side of a car at 50 miles an hour. Excuse me, I have a bad cold.
+Well, from what the kids say, it's hairy, long hair, long arms, about 4 feet tall. It's very fast. It has run along the side of a car at 50 miles an hour. Excuse me, I have a bad cold.
 
 [01:41:18] Art Bell:  
 I can hear it.
@@ -1673,7 +1673,7 @@ Yeah, I'm not going to say it's not.
 People really hate the thought that you're looking through walls.
 
 [01:42:14] Caller 21 (Morris):  
-One clip of one of these, and all they had was a silhouette. But this one was as high as the window on my trailer, which is about eight feet.
+One clip of one of these, and all they had was a silhouette. But this one was as high as the window on my trailer, which is about 8 feet.
 
 [01:42:26] Art Bell:  
 Send me a copy.

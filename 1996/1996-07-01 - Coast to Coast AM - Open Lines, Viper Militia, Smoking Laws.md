@@ -2875,7 +2875,7 @@ Yeah.
 It was a little scratched up. None of the buttons were broken, and it works fine to this day.
 
 [02:37:46] Art Bell:  
-And you-you dropped it doing sixty miles an hour?
+And you-you dropped it doing 60 miles an hour?
 
 [02:37:49] Caller 49 (Brad):  
 Yeah, down the highway on my motorcycle. I went back to find it on the side of the road, all scratched up, and it's-it's working beautiful.

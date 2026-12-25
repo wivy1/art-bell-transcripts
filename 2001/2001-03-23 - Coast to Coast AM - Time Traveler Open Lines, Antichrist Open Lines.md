@@ -298,10 +298,10 @@ Yeah, they're in the sky. They.
 Okay.
 
 [00:35:53] Caller 4:  
-They also come down. You know, like about two feet above the ground.
+They also come down. You know, like about 2 feet above the ground.
 
 [00:35:59] Art Bell:  
-No, no. Wait a minute. The clouds come down to two feet above ground.
+No, no. Wait a minute. The clouds come down to 2 feet above ground.
 
 [00:36:02] Caller 4:  
 Right.
@@ -331,7 +331,7 @@ Well, when they're down at the two foot level, it seems to me you could see what
 Well, that's what I. I know, but I can't.
 
 [00:36:21] Art Bell:  
-Well. So in other words, all right. Well, when they're down at two feet, are they glowing there?
+Well. So in other words, all right. Well, when they're down at 2 feet, are they glowing there?
 
 [00:36:29] Caller 4:  
 Yes, they are. Uh huh. And like they'll come right up, like to say your like ankle or calf.

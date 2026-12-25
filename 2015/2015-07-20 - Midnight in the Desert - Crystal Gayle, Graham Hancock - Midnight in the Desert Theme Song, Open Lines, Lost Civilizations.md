@@ -119,7 +119,7 @@ Yeah. When I started stepping on it, I said that's too long. So that's when I cu
 So nine to twelve is like how much it grows in a year?
 
 [00:10:20] Crystal Gayle:  
-Yeah, you know, I think the normal is like for most people, I think is about six inches. But I started measuring my trimmings through the year, and it was from nine to twelve inches.
+Yeah, you know, I think the normal is like for most people, I think is about 6 inches. But I started measuring my trimmings through the year, and it was from nine to twelve inches.
 
 [00:10:34] Art Bell:  
 Well, it's absolutely gorgeous, and I think that's why when you appear somewhere, they frequently get television shots or you know photo shots of you from the rear to show your hair.
@@ -542,7 +542,7 @@ The alarming thing is.
 I'm sorry. Go ahead.
 
 [01:16:36] Graham Hancock:  
-I'll just finish this thought, Art. The alarming thing is that calculations suggest that there are still many large objects in the Taurid meteor stream. Some of them are known, like Comet Encke, which is five kilometres in diameter. Others are theoretical. But when they backtrack the orbits of the meteor stream to the original giant comet, the inescapable conclusion is that there is at least one object with a diameter of twenty miles still out there and still crossing the orbit of the Earth every year. And it's really just a matter of luck, like crossing a you know a six-lane highway blindfold. We've just been crossing that highway twice a year and missing the traffic, but sooner or later we come into an area where the traffic bunches up, and then there is a danger of an impact. And some of the astronomers who worked on this think that that danger is a real and present danger, and that it could confront us any time between now and about the year 2040.
+I'll just finish this thought, Art. The alarming thing is that calculations suggest that there are still many large objects in the Taurid meteor stream. Some of them are known, like Comet Encke, which is 5 kilometres in diameter. Others are theoretical. But when they backtrack the orbits of the meteor stream to the original giant comet, the inescapable conclusion is that there is at least one object with a diameter of 20 miles still out there and still crossing the orbit of the Earth every year. And it's really just a matter of luck, like crossing a you know a six-lane highway blindfold. We've just been crossing that highway twice a year and missing the traffic, but sooner or later we come into an area where the traffic bunches up, and then there is a danger of an impact. And some of the astronomers who worked on this think that that danger is a real and present danger, and that it could confront us any time between now and about the year 2040.
 
 [01:17:37] Art Bell:  
 I wonder if we'd see it coming out. You know, we look for these things, Graham. We really do. Amateurs particularly, but we might not see one coming directly at us out of the sun.

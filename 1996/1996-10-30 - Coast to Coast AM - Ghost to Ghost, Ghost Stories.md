@@ -901,7 +901,7 @@ And I instantly - I mean, I was just terrified. I got up and I went to get anoth
 Oh, bad!
 
 [00:52:19] Caller 11:  
-He had been within five feet of me, and the police came and they found his footprints all around my house. And I kept thinking, well, maybe it was just - maybe I was lucky.
+He had been within 5 feet of me, and the police came and they found his footprints all around my house. And I kept thinking, well, maybe it was just - maybe I was lucky.
 
 [00:52:28] Art Bell:  
 I appreciate the call, thank you. Yes, creepy in both circumstances. What was that man at the foot of her bed? I don't know, but the pressure that she felt indicates that there could have been an attack by a ghost. No, by an evil entity. Yes, possibly so. First time caller line, you're on the air. Hi.
@@ -1455,7 +1455,7 @@ Yeah, thuds are bad. Well, she turned around and she screams at the top of her l
 Yep.
 
 [01:14:22] Caller 16 (Terry):  
-Well, my grandmother's asking her, "What? What happened? What happened?" She said, "I just saw the devil." And she's describing him, you know, he was, you know, like seven feet tall, whatever. And, you know, my grandmother scolding her for telling a lie.
+Well, my grandmother's asking her, "What? What happened? What happened?" She said, "I just saw the devil." And she's describing him, you know, he was, you know, like 7 feet tall, whatever. And, you know, my grandmother scolding her for telling a lie.
 
 [01:14:32] Art Bell:  
 Yeah.
@@ -3324,7 +3324,7 @@ I left.
 There you go.
 
 [02:43:52] Caller 37 (Bill):  
-Okay, and also another friend of mine who grew up in the area and some other kids that I hunt with every year. About twenty years prior to that, one of the guys that I hunted with, his mother committed suicide in that house.
+Okay, and also another friend of mine who grew up in the area and some other kids that I hunt with every year. About 20 years prior to that, one of the guys that I hunted with, his mother committed suicide in that house.
 
 [02:44:10] Art Bell:  
 Aha!

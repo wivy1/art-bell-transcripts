@@ -101,13 +101,13 @@ I want this money, and I made a pact with Satan, with the devil, and I got it, a
 This is how recent this phenomenon? How recent?
 
 [00:10:25] Malachi Martin:  
-Ah, the last ten years.
+Ah, the last 10 years.
 
 [00:10:27] Art Bell:  
-The last ten years.
+The last 10 years.
 
 [00:10:28] Malachi Martin:  
-Last ten years. And then there is also the secondary, the second one, second form, which is a bit off-putting to put it mildly, that we now find the age is younger. We find children, those we would technically call children, six years old, who are obviously not merely obsessed, but on their way to full possession.
+Last 10 years. And then there is also the secondary, the second one, second form, which is a bit off-putting to put it mildly, that we now find the age is younger. We find children, those we would technically call children, six years old, who are obviously not merely obsessed, but on their way to full possession.
 
 [00:10:58] Art Bell:  
 There was a recent case in Arkansas that I'm sure you heard of, in which a couple of young fellows decided they were going to kill their classmates and teachers, and pulled a fire alarm.
@@ -404,7 +404,7 @@ Oh yes, it does.
 Good economic times, the president gets the credit. Bad economic times, the president gets the blame.
 
 [00:35:50] Malachi Martin:  
-Exactly. Oh yes, it does. And you see, it does reflect on his administration. It does reflect on the spirit he has installed now for almost twenty years as pope. And a lot of us have been saying all along for a long time, there is a spirit of secularization going on in John Paul II's Vatican, which makes possible such incidents as this and other incidents too, which have not come to light. So it must be a cause of great anguish to John Paul II.
+Exactly. Oh yes, it does. And you see, it does reflect on his administration. It does reflect on the spirit he has installed now for almost 20 years as pope. And a lot of us have been saying all along for a long time, there is a spirit of secularization going on in John Paul II's Vatican, which makes possible such incidents as this and other incidents too, which have not come to light. So it must be a cause of great anguish to John Paul II.
 
 [00:36:31] Art Bell:  
 I'm certain that is so. But you're saying even the what I would think of as relatively small moves, because it looked very non-secular when I was there. But these small moves would invite in the possibility you're saying of what has happened.
@@ -1136,7 +1136,7 @@ No, I don't, ma'am.
 Okay. Another question I had was, I understand that you were a former Jesuit.
 
 [01:34:37] Malachi Martin:  
-That's what I was for twenty-five years.
+That's what I was for 25 years.
 
 [01:34:39] Caller 4 (Annie):  
 And what order are you in now?

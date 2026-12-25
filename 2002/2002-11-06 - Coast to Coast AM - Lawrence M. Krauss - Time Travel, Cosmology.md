@@ -602,7 +602,7 @@ Well, in fact, the roof does not stop some of these very energetic particles. In
 Yes.
 
 [00:57:33] Lawrence M. Krauss:  
-Now you can calculate that a particle traveling very close to the speed of light in a millionth of a second will actually travel much less than ten miles. Okay, will travel probably only a few hundred yards, or maybe less than a mile. But these things make it all the way down to the Earth. How is that possible? Well, in fact, because they're going so fast, their internal clocks are ticking slowly, and they don't know they should decay, and so they make it down to the Earth. And so every time, almost every time, your Geiger counter clicks, you're proving special relativity.
+Now you can calculate that a particle traveling very close to the speed of light in a millionth of a second will actually travel much less than 10 miles. Okay, will travel probably only a few hundred yards, or maybe less than a mile. But these things make it all the way down to the Earth. How is that possible? Well, in fact, because they're going so fast, their internal clocks are ticking slowly, and they don't know they should decay, and so they make it down to the Earth. And so every time, almost every time, your Geiger counter clicks, you're proving special relativity.
 
 [00:58:08] Art Bell:  
 No kidding.

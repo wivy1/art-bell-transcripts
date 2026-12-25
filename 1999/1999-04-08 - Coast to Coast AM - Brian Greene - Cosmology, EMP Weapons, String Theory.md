@@ -734,7 +734,7 @@ Yes, that certainly is true. For instance, we are all aware of the horrific effe
 Yes.
 
 [01:05:59] Brian Greene:  
-And sometimes people are somewhat surprised to learn that it was under two pounds of fissionable material-that is, material that could give rise to the nuclear reactions-which was responsible for all of that enormous energy output that completely obliterated two cities in Japan.
+And sometimes people are somewhat surprised to learn that it was under 2 pounds of fissionable material-that is, material that could give rise to the nuclear reactions-which was responsible for all of that enormous energy output that completely obliterated two cities in Japan.
 
 [01:06:19] Art Bell:  
 Some people are also-they're also sometimes surprised to find that those were firecrackers compared to what we have now.

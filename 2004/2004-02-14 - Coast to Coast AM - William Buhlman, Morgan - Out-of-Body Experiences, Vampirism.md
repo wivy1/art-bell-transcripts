@@ -537,7 +537,7 @@ For some time, yes, would help to get me to that point.
 You've considered the dangers involved. How far down are you going to be buried?
 
 [00:20:10] Morgan:  
-Roughly, we're going to dig a hole that's going to be five feet deep.
+Roughly, we're going to dig a hole that's going to be 5 feet deep.
 
 [00:20:13] Art Bell:  
 That's pretty deep. Mm not the traditional six, but pretty deep.
@@ -1563,7 +1563,7 @@ It absolutely is, but most people don't have a context to put it in, so they hav
 Yeah,
 
 [00:52:50] William Buhlman:  
-Because that's their frame of reference on this topic. Some people, I've had letters from people that think that the devil is taking them away, and it all depends on your frame of reference. And unfortunately, our society is not well educated on this universal topic. It isn't really into the just this last ten years that people really started to talk about this subject openly.
+Because that's their frame of reference on this topic. Some people, I've had letters from people that think that the devil is taking them away, and it all depends on your frame of reference. And unfortunately, our society is not well educated on this universal topic. It isn't really into the just this last 10 years that people really started to talk about this subject openly.
 
 [00:53:17] Art Bell:  
 Well, you're right about one thing. It's it is universal. It's just so all of us. When did the awareness of OBEs break from the sort of individual observation to people writing books, people beginning to realize, holy smokes, this really can happen. You really can leave your body. When did it? You know, it's still not mainstream, so I can't say when did it go mainstream. But I mean, when did it sort of congeal into the world talking about it?
@@ -1938,7 +1938,7 @@ And I know that's for many people that's shocking.
 Well, okay. Let's try and put words to it. Here I sit, right? Table here, radio equipment, tape machines, that kind of stuff, all around me. When I die, will I have that kind of awareness, or can you put words to what there is left?
 
 [01:19:24] William Buhlman:  
-There'll still be. You will have an awareness of your beingness, your I-ness. You will still be in your own self conception. Will still be that of your last incarnation. You will still consider yourself Art Bell. Because people continue in the same. It's like when I I and I'm using my own life as an example. But I have thousands of people's letters and I've talked to people over the last ten years.
+There'll still be. You will have an awareness of your beingness, your I-ness. You will still be in your own self conception. Will still be that of your last incarnation. You will still consider yourself Art Bell. Because people continue in the same. It's like when I I and I'm using my own life as an example. But I have thousands of people's letters and I've talked to people over the last 10 years.
 
 [01:19:51] Art Bell:  
 Right.

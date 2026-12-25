@@ -149,7 +149,7 @@ That's one of the positive feedbacks that's hypothesized to amplify the warming.
 Yes. Is it likely to be correct?
 
 [00:16:12] Roy Spencer:  
-Well, there's no doubt there is a positive feedback. The question is, why has it warmed up there? You see, there's in the climate system, you've got it's like it's like a whole bunch of weights on springs. You've got fluctuations up and down, back and forth. you know, and and they're all interacting in complicated nonlinear ways, but they're still constrained like a like a weight on a spring. You know, it will only go so far down, and then it pops back up, and then it pops up higher than its equilibrium position, and then it falls back down. So what I'm saying is is you know one of the theories is that the current warmth we're in is at least you know half due to natural cycles. For instance, if you look at how the ice in the Arctic has changed in the last 40 years, it tracks almost perfectly a large planetary scale northern hemispheric natural circulation shift that has also changed in the last forty years. That happens with or without mankind. It's like the whole hurricane thing in the Atlantic. You know, it wasn't that all of a sudden there was a bunch of hurricanes on the Earth last year. It was about a normal year. It just is. There were hardly, you know, there were very few in the Pacific, and we had a whole bunch in the Atlantic. It's a regional shift that we know happens. It's been warned about for 20 years. So again, we're getting back to this issue of how much of what we've seen is due to natural cycles versus mankind.
+Well, there's no doubt there is a positive feedback. The question is, why has it warmed up there? You see, there's in the climate system, you've got it's like it's like a whole bunch of weights on springs. You've got fluctuations up and down, back and forth. you know, and and they're all interacting in complicated nonlinear ways, but they're still constrained like a like a weight on a spring. You know, it will only go so far down, and then it pops back up, and then it pops up higher than its equilibrium position, and then it falls back down. So what I'm saying is is you know one of the theories is that the current warmth we're in is at least you know half due to natural cycles. For instance, if you look at how the ice in the Arctic has changed in the last 40 years, it tracks almost perfectly a large planetary scale northern hemispheric natural circulation shift that has also changed in the last 40 years. That happens with or without mankind. It's like the whole hurricane thing in the Atlantic. You know, it wasn't that all of a sudden there was a bunch of hurricanes on the Earth last year. It was about a normal year. It just is. There were hardly, you know, there were very few in the Pacific, and we had a whole bunch in the Atlantic. It's a regional shift that we know happens. It's been warned about for 20 years. So again, we're getting back to this issue of how much of what we've seen is due to natural cycles versus mankind.
 
 [00:17:49] Art Bell:  
 All right, so doctor, if I were to ask you why the temperature at the North Pole and even Alaska, for example, is disproportionately increasing compared to a lot of the rest of the world, your answer would be a natural cycle.
@@ -317,7 +317,7 @@ Well, but that's all indirect dating too. I think the only thing we have good da
 Uh huh. Okay. How good are our current satellites in terms of helping us try and decide who's right about this climate thing? How much? I guess they're of large assistance, right?
 
 [00:33:32] Roy Spencer:  
-Well, of course, that's the area that I've worked in for the last fifteen years. John Christy and I did the first global temperature monitoring with the satellites, but that only goes back to 1979. So it's only like twenty six, twenty seven years, which is pretty short for a climate time scale.
+Well, of course, that's the area that I've worked in for the last 15 years. John Christy and I did the first global temperature monitoring with the satellites, but that only goes back to 1979. So it's only like twenty six, twenty seven years, which is pretty short for a climate time scale.
 
 [00:33:50] Art Bell:  
 Oh yes,
@@ -545,7 +545,7 @@ Well, I would say okay. So mankind has made it warmer in the Atlantic, but not i
 Yeah, this story from the Boston Globe ends this way. It says you can argue with Hansen if you want, but you better bring along pretty a pretty big data set with you. He's been right so far. Now, is that fair to say?
 
 [00:51:52] Roy Spencer:  
-Yeah, he. I think he's been predicting increasing, sort of you know increasing temperatures for the last ten years. That you know each on average each year was probably going to be warmer than the previous one.
+Yeah, he. I think he's been predicting increasing, sort of you know increasing temperatures for the last 10 years. That you know each on average each year was probably going to be warmer than the previous one.
 
 [00:52:05] Art Bell:  
 Right.

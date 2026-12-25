@@ -205,7 +205,7 @@ Well, I have a whole list of these that we're working. It's around a dozen now.
 Oh, really?
 
 [00:40:07] Steven M. Greer:  
-Yeah, very serious people and people whose credentials check. And like I said, when I first started hearing these things, because I thought, like most people, gee, you know, people reported these experiences that looked, quacked like a duck. It looked like a duck. It waddled like a duck. It had to be a duck. It turned out that wasn't true. And between 1992 and now, in the last ten years, I have just found too much evidence to support that there is something very fishy going on, and that there is an attempt to manipulate this subject in a direction that puts us on a war footing for reasons that are obvious if you begin to analyze who would benefit.
+Yeah, very serious people and people whose credentials check. And like I said, when I first started hearing these things, because I thought, like most people, gee, you know, people reported these experiences that looked, quacked like a duck. It looked like a duck. It waddled like a duck. It had to be a duck. It turned out that wasn't true. And between 1992 and now, in the last 10 years, I have just found too much evidence to support that there is something very fishy going on, and that there is an attempt to manipulate this subject in a direction that puts us on a war footing for reasons that are obvious if you begin to analyze who would benefit.
 
 [00:40:43] Art Bell:  
 All right, we're about out of time. Last question: What would you want people to do?

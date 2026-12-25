@@ -305,7 +305,7 @@ Right.
 And how many years does it take to get to Mars from here? On the movie, it was six months.
 
 [00:36:56] Art Bell:  
-Yeah, I believe presently, I don't know where eighteen months came from, but I remember eighteen months. It may be as little as six months. That may be about right, but I thought it was eighteen. I don't know anywhere.
+Yeah, I believe presently, I don't know where 18 months came from, but I remember 18 months. It may be as little as six months. That may be about right, but I thought it was eighteen. I don't know anywhere.
 
 [00:37:07] Caller 3 (Jason):  
 I don't think it's too far off before we're doing that. I mean, obviously, we're killing ourselves.
@@ -1067,7 +1067,7 @@ Okay, all right, hold it right there. But such errors could also apply to the ca
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:51] Art Bell:  
-Indeed, it is. Good morning, everybody. Ananda from Kapaa, Hawaii. I'm sure I slaughtered that. Says to Michael, "How dare you usurp the sacred cow of The Twelfth Planet?" Ha. We'll just let that one sit where it is. We should have had that about forty five minutes ago. We're on to the Bible Code right now. I never, never usurped the sacred cow of the sacks. I love this thing. We'll be right back. All right, back now to Michael Heiser. His new book is The Bible Code Myth. Nothing at all vague about that book title. I actually agree with you on this one, Mike. And I think I disagree with you on The Facade, and I agree with you on The Bible Code Myth. And the reason I agree with you on The Bible Code Myth is because number one, I wouldn't. I've never thought that God would intend for there to be a secret code. Number one, it's seems quite literal. Number two, any error at all would throw the entire, the whole thing off. I mean, it would just make the whole thing invalid. And at the further in you go, the higher probability there is of an error, any error, and then everything else after that has to be the hundred monkeys.
+Indeed, it is. Good morning, everybody. Ananda from Kapaa, Hawaii. I'm sure I slaughtered that. Says to Michael, "How dare you usurp the sacred cow of The Twelfth Planet?" Ha. We'll just let that one sit where it is. We should have had that about 45 minutes ago. We're on to the Bible Code right now. I never, never usurped the sacred cow of the sacks. I love this thing. We'll be right back. All right, back now to Michael Heiser. His new book is The Bible Code Myth. Nothing at all vague about that book title. I actually agree with you on this one, Mike. And I think I disagree with you on The Facade, and I agree with you on The Bible Code Myth. And the reason I agree with you on The Bible Code Myth is because number one, I wouldn't. I've never thought that God would intend for there to be a secret code. Number one, it's seems quite literal. Number two, any error at all would throw the entire, the whole thing off. I mean, it would just make the whole thing invalid. And at the further in you go, the higher probability there is of an error, any error, and then everything else after that has to be the hundred monkeys.
 
 [01:48:28] Michael Heiser:  
 Right, right. Well, you asked an excellent question just before the break.

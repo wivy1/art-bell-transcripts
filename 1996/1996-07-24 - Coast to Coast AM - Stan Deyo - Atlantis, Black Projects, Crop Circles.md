@@ -1066,7 +1066,7 @@ Moorea. I'm sorry about that.
 Moorea. It means yellow lizard. Does it
 
 [01:22:37] Art Bell:  
-Really? All right. Could you give us an update? What has happened there in Tahiti? What four to six meter waves?
+Really? All right. Could you give us an update? What has happened there in Tahiti? What 4 to 6 meter waves?
 
 [01:22:50] Caller 14 (Jan):  
 Yes, they came from the south, from the Roaring Forties, down at the fortieth parallel. Came up through the Austral Islands, which are the islands to the south of Tahiti and French Polynesia. And it was last Thursday, the 18th, Thursday, Friday, and Saturday, this past weekend. While we were watching the opening of the Olympic Games, part of our island was being destroyed.
@@ -2997,7 +2997,7 @@ Well, there's a lot of dispute about that. I've heard everything from eight to t
 Okay, because they said that the altitude on a stinger is somewhere in the range of about ninety-four hundred feet, and if it was at twelve to thirteen, there was no way. Plus,
 
 [02:46:21] Art Bell:  
-Well, now hold it, slow up. We, our network, checked with the military on the day this occurred at my behest, and the military told my network it depends on the Stinger model, but it can be from one to eight miles, a mile being five thousand two hundred eighty feet. Right. So you can do the math.
+Well, now hold it, slow up. We, our network, checked with the military on the day this occurred at my behest, and the military told my network it depends on the Stinger model, but it can be from 1 to 8 miles, a mile being 5,280 feet. Right. So you can do the math.
 
 [02:46:43] Caller 45 (Bob):  
 For sure. Okay. Now I was just the thing. Did you hear the network news that they found the black boxes?

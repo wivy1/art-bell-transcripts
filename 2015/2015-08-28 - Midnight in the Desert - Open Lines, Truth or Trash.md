@@ -642,7 +642,7 @@ Anyways, so about two years later, the cat got out of the house. Never, it was a
 Yes.
 
 [00:28:21] Caller 15 (Pete):  
-This cat was stuck up in a tree about sixty feet in the air. I did not know what to do. I called the vet. The vet actually told me to call the fire department. I called the fire department. The fire department told me to call, you know, the animal people, control people. The animal control people told me there's really not a lot you can do. Try to just wait for it to come down. Okay. So, and they said, well, it would help if it would rain. This cat was stuck up in the tree for three days. It was summer.
+This cat was stuck up in a tree about 60 feet in the air. I did not know what to do. I called the vet. The vet actually told me to call the fire department. I called the fire department. The fire department told me to call, you know, the animal people, control people. The animal control people told me there's really not a lot you can do. Try to just wait for it to come down. Okay. So, and they said, well, it would help if it would rain. This cat was stuck up in the tree for three days. It was summer.
 
 [00:28:57] Art Bell:  
 Oh, good Lord.
@@ -2610,7 +2610,7 @@ Hi. Yes. We're using his computer.
 Okay.
 
 [01:29:06] Caller 38 (Sherry):  
-Okay. So a number of years ago, when I was at work, I had a lady come in off the street, and I don't know if you've ever experienced that, or those that have worked in an office, and somebody comes in and tries to sell you things off the street. So I ended up buying this cute little farm duck, and it was a stuffed animal. And when you tapped it on its head, it would play or quack out three different songs right in a row, like quack quack quack quack quack quack quack quack quack quack quack quack. And then Frère Jacques quack quack quack quack quack quack. Anyway, so the whole idea was this stuffed animal would only quack out like three songs without separate notes. So I took this thing home for my children. I raised two boys, and they were teenage boys. And one day, I had this thing in my son's room, my younger son's room, and I was vacuuming while the kids were at school, and this thing started quacking at me, separate notes, while I was about ten feet away. So that kind of freaked me out. I shut the vacuum cleaner off, ran downstairs, and the boys came home, and I was still shaking. And I said, "This is what happened." We all went upstairs, and they were, of course, laughing and quite cynical about it. And we started asking questions. And I said, "Okay, if this is for real, one quack for yes, two quacks for no." And the boys, of course, are laughing hysterically. And sure enough, within about ten seconds of me asking the first question, "Are you related to one of our family members that has passed?" And about ten seconds later, through their hysteria and laughing, it quacked once for yes.
+Okay. So a number of years ago, when I was at work, I had a lady come in off the street, and I don't know if you've ever experienced that, or those that have worked in an office, and somebody comes in and tries to sell you things off the street. So I ended up buying this cute little farm duck, and it was a stuffed animal. And when you tapped it on its head, it would play or quack out three different songs right in a row, like quack quack quack quack quack quack quack quack quack quack quack quack. And then Frère Jacques quack quack quack quack quack quack. Anyway, so the whole idea was this stuffed animal would only quack out like three songs without separate notes. So I took this thing home for my children. I raised two boys, and they were teenage boys. And one day, I had this thing in my son's room, my younger son's room, and I was vacuuming while the kids were at school, and this thing started quacking at me, separate notes, while I was about ten feet away. So that kind of freaked me out. I shut the vacuum cleaner off, ran downstairs, and the boys came home, and I was still shaking. And I said, "This is what happened." We all went upstairs, and they were, of course, laughing and quite cynical about it. And we started asking questions. And I said, "Okay, if this is for real, one quack for yes, two quacks for no." And the boys, of course, are laughing hysterically. And sure enough, within about 10 seconds of me asking the first question, "Are you related to one of our family members that has passed?" And about ten seconds later, through their hysteria and laughing, it quacked once for yes.
 
 [01:30:42] Art Bell:  
 Wow.
@@ -3126,13 +3126,13 @@ Yep. I'm. Well, it wasn't. It wasn't straight up. It was over and up.
 Over and up, but a total of 20 feet.
 
 [01:50:27] Caller 44 (Rob):  
-Yep. The speaker system was about. Yeah, it was crazy. The speaker system was about five feet off the ground. So she was up and over.
+Yep. The speaker system was about. Yeah, it was crazy. The speaker system was about 5 feet off the ground. So she was up and over.
 
 [01:50:39] Art Bell:  
 Good thing you didn't have surround sound. So that's a true story. You're telling me that's a true story, right? How do you think the jury will see that? A 20-foot jump is like superhuman. Is there?
 
 [01:50:52] Caller 44 (Rob):  
-I have to say that that story is actually not true. It is. It was only ten feet, but it was pretty impressive.
+I have to say that that story is actually not true. It is. It was only 10 feet, but it was pretty impressive.
 
 [01:51:00] Art Bell:  
 You shouldn't have told me that. You just spoiled. We didn't even check with the jury yet.
@@ -3159,7 +3159,7 @@ Yeah.
 Well, I know that, but we would we were really afraid that she was gonna hurt herself because there was a couple times she was like heading to work and she grabbed the grabbed her keys and was starting to go out the door. So we were we're mainly just trying to keep her corralled.
 
 [01:51:42] Art Bell:  
-And she actually jumped ten feet.
+And she actually jumped 10 feet.
 
 [01:51:44] Caller 44 (Rob):  
 It was 10 feet.
@@ -3192,10 +3192,10 @@ Just one.
 It was just a one story. I'm going to say trash as well.
 
 [01:52:26] Art Bell:  
-All right, thoroughly, completely trashed. Now, the real truth is or isn't ten feet.
+All right, thoroughly, completely trashed. Now, the real truth is or isn't 10 feet.
 
 [01:52:33] Caller 44 (Rob):  
-It was ten feet over. She jumped. It was the weirdest thing that I have ever seen, and she landed right on top of this of the speaker and perched there. It was one of the craziest things I've seen in my life.
+It was 10 feet over. She jumped. It was the weirdest thing that I have ever seen, and she landed right on top of this of the speaker and perched there. It was one of the craziest things I've seen in my life.
 
 [01:52:47] Art Bell:  
 For real, true, huh?
@@ -3204,7 +3204,7 @@ For real, true, huh?
 For real, true.
 
 [01:52:49] Art Bell:  
-All right, buddy. Thank you very much for the call and the story. I too had a sister that sleepwalked, and while you don't you're not supposed to wake them up. Indeed, they can do damage. I mean, something bad can happen. So I kind of get it, but ten feet up onto a speaker, holy moly! Let's try. I think it's Mike. Is that right?
+All right, buddy. Thank you very much for the call and the story. I too had a sister that sleepwalked, and while you don't you're not supposed to wake them up. Indeed, they can do damage. I mean, something bad can happen. So I kind of get it, but 10 feet up onto a speaker, holy moly! Let's try. I think it's Mike. Is that right?
 
 [01:53:14] Caller 45 (Mike):  
 That's correct, Art.

@@ -134,7 +134,7 @@ Yeah, some people threw dead cattle out there. I had a little Mexican fellow tha
 And there was enough. The hole was big enough so that you could throw something down, and you wouldn't hear it cascading off the sides as it went down.
 
 [00:06:45] Mel Waters:  
-It was nine feet across, and it had a retaining wall around the top of it, and the stone went down a bit. But as far as I can tell, as far as I could see-
+It was 9 feet across, and it had a retaining wall around the top of it, and the stone went down a bit. But as far as I can tell, as far as I could see-
 
 [00:06:54] Art Bell:  
 No splash, no crash, no bang, nothing.
@@ -155,7 +155,7 @@ Yeah.
 Oh, I don't know. Maybe it's further than I could see it tapered. I had no idea, but I figured if something tapered, it eventually tapers down to nothing and things start collecting.
 
 [00:07:14] Art Bell:  
-Well, nine feet in diameter, that's a big hole.
+Well, 9 feet in diameter, that's a big hole.
 
 [00:07:16] Mel Waters:  
 That's a good-sized hole. That's three, what, three yards across? That's more than the average human being is standing up.
@@ -494,7 +494,7 @@ But everybody would know, hey Mel's alive. He's doing okay. Basically, at that p
 Right.
 
 [00:22:27] Mel Waters:  
-And I, you know, we moved him down there in a U-Haul truck, and I was driving the truck back. And I was going to take the bus back to Olympia. There was some strangeness that occurred on the bus. There was an altercation. There were, from what appeared to me, there were policemen and transit people that came over there. I was asked to give my statement. I said, No, no, no, I got to get back to Olympia. Blah blah blah. You know, I can't miss the last bus. They said that's okay. You could talk to us. We'll drive you back in the van. That was the last thing I remembered, because when I had woke up, it was about twelve days later, and I was in a real seedy part of San Francisco, lying in an alley. These winos were basically trying to get me to sing "On the Road Again".
+And I, you know, we moved him down there in a U-Haul truck, and I was driving the truck back. And I was going to take the bus back to Olympia. There was some strangeness that occurred on the bus. There was an altercation. There were, from what appeared to me, there were policemen and transit people that came over there. I was asked to give my statement. I said, No, no, no, I got to get back to Olympia. Blah blah blah. You know, I can't miss the last bus. They said that's okay. You could talk to us. We'll drive you back in the van. That was the last thing I remembered, because when I had woke up, it was about 12 days later, and I was in a real seedy part of San Francisco, lying in an alley. These winos were basically trying to get me to sing "On the Road Again".
 
 [00:23:12] Art Bell:  
 Beaten up, as I recall.
@@ -1376,7 +1376,7 @@ Wide.
 9 feet in diameter.
 
 [00:55:05] Mel Waters:  
-Nine feet in diameter. This one had a metal collar around it.
+9 feet in diameter. This one had a metal collar around it.
 
 [00:55:11] Art Bell:  
 A metal collar. Metal,
@@ -1388,7 +1388,7 @@ Solid metal collar.
 It rose from how-
 
 [00:55:16] Mel Waters:  
-Two feet high and about two feet deep. Metal collar, and it had some notches in it that you could look like. In my estimation, you could mate something with it, you know, to lock it in place, it could possibly been like a locking collar.
+2 feet high and about 2 feet deep. Metal collar, and it had some notches in it that you could look like. In my estimation, you could mate something with it, you know, to lock it in place, it could possibly been like a locking collar.
 
 [00:55:33] Art Bell:  
 You mean something was? It looked, in other words, it looked like something intended to lock to it from above.
@@ -2201,7 +2201,7 @@ Anyway, so we got this gel, and guys good with a knife here, and he kind of is a
 Yeah.
 
 [01:33:22] Mel Waters:  
-I say it's about as big as the sheep's cavity. I don't know, two feet long.
+I say it's about as big as the sheep's cavity. I don't know, 2 feet long.
 
 [01:33:27] Art Bell:  
 In other words, the tumor was almost taking up the entire inside of the- Oh.
@@ -3053,13 +3053,13 @@ He says, "Hey, enough is enough." So he moves in with one of his brothers.
 Yes.
 
 [02:13:20] Mel Waters:  
-And they were over there, and about a month later, he goes back to the cabin to show it to his brothers, and they find that the stove had sunk to like five feet into the ground.
+And they were over there, and about a month later, he goes back to the cabin to show it to his brothers, and they find that the stove had sunk to like 5 feet into the ground.
 
 [02:13:30] Art Bell:  
 This thing's on its way.
 
 [02:13:31] Mel Waters:  
-It's five feet into the ground, and it is still generating heat.
+It's 5 feet into the ground, and it is still generating heat.
 
 [02:13:35] Art Bell:  
 And still going.

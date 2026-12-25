@@ -16,7 +16,7 @@ It is roughly accurate. There has been an increasing hardening of position since
 He also, I should add, in his behalf, he offers to pay whatever it takes to move the circle to a new location. He does make that offer.
 
 [00:04:54] Richard C. Hoagland:  
-The problem is that every archaeologist and every ethnologist and every group which has looked at this, ranging from Native Americans to the Commission itself, the Dade County Commission, are all universally against this option because it in essence destroys what is an ancient cathedral, an ancient sacred temple, a point of land at the mouth of the Miami River, that for at least two thousand years, judging from the artifacts that Bob Carr has turned up, and probably a lot longer, given some of the information we're going to talk about later tonight.
+The problem is that every archaeologist and every ethnologist and every group which has looked at this, ranging from Native Americans to the Commission itself, the Dade County Commission, are all universally against this option because it in essence destroys what is an ancient cathedral, an ancient sacred temple, a point of land at the mouth of the Miami River, that for at least 2,000 years, judging from the artifacts that Bob Carr has turned up, and probably a lot longer, given some of the information we're going to talk about later tonight.
 
 [00:05:30] Art Bell:  
 Two thousand years, but at minimum, that's at the birth of Christ.
@@ -109,7 +109,7 @@ What it's all about, and that is something that's very important to us.
 Enid, I understand you were a former school principal. Where?
 
 [00:12:07] Enid Pinkney:  
-Well, I was assistant principal, really, at South Miami. When I went there, I was there for twenty years. When I went there, it was a junior high school, and then they turned it into a middle school. But it's South Miami Middle School, which is located in South Miami, Florida.
+Well, I was assistant principal, really, at South Miami. When I went there, I was there for 20 years. When I went there, it was a junior high school, and then they turned it into a middle school. But it's South Miami Middle School, which is located in South Miami, Florida.
 
 [00:12:26] Art Bell:  
 Uh huh. Ah. What do you think is going to happen now, Enid? From a legal point of view, Baumann's position has hardened. He's talking about paying to move it, but he says he won't sell. He won't entertain offers to sell, nor entertain offers to delay this anymore, he's gonna go ahead, come what may, he says. Is that good? Is there anything in it that legally can stand in his way from doing that?
@@ -343,10 +343,10 @@ That's impossible because this site is right at the mouth of the Miami River
 And the Atlantic Ocean. And the water table is what?
 
 [00:28:12] Richard C. Hoagland:  
-The water table is four feet down.
+The water table is 4 feet down.
 
 [00:28:14] Art Bell:  
-Four feet down.
+4 feet down.
 
 [00:28:15] Richard C. Hoagland:  
 So if you dig 60 feet down, you've got guys, Indians, we're imagining now, digging underwater, which of course is insane.
@@ -691,10 +691,10 @@ Two near-death.
 Or two near death. All right, so a total of three: one death experience. Now, that's what we were talking about last night. Hal Lindsey said "There is only one person who has ever come back from the dead." I beg to differ with him. Of course, it's Jesus Christ. Now, in your case, let's get down to it. You were struck by lightning. You were out for
 
 [00:45:08] Dannion Brinkley:  
-Twenty-eight minutes.
+28 minutes.
 
 [00:45:09] Art Bell:  
-Twenty-eight minutes. Now that means no respiration, no heartbeat, no brain waves.
+28 minutes. Now that means no respiration, no heartbeat, no brain waves.
 
 [00:45:16] Dannion Brinkley:  
 Covered with a sheet.
@@ -757,7 +757,7 @@ Yeah, I never, you know, I never intended to become the prophet. I never intende
 Right.
 
 [00:50:36] Dannion Brinkley:  
-And when they collapsed the old Ottoman Empire, they created the British created Jordan as a nation. It's been Palestine for five thousand years. It's only been Jordan for about eighty.
+And when they collapsed the old Ottoman Empire, they created the British created Jordan as a nation. It's been Palestine for 5,000 years. It's only been Jordan for about eighty.
 
 [00:50:50] Art Bell:  
 But what I think Lindsey was saying, Hal Lindsey was saying was that real as they seemed to you, and he didn't doubt that you went to a place and saw things. He simply was suggesting that, from his point of view, you were being fooled.
@@ -808,7 +808,7 @@ If anybody deserved it at that point, that would have been you.
 No question.
 
 [00:53:55] Art Bell:  
-And you know, did you hear? This is very confusing, Dan. The young lady who was on here talking about this horrible NDE she had. You know what she was doing when it happened to her? She was riding a bicycle, Dan, on her way home from church, Dan. And a car hit her from the rear and threw her sixty feet into the air, and she broke and internally hemorrhaged everything she had.
+And you know, did you hear? This is very confusing, Dan. The young lady who was on here talking about this horrible NDE she had. You know what she was doing when it happened to her? She was riding a bicycle, Dan, on her way home from church, Dan. And a car hit her from the rear and threw her 60 feet into the air, and she broke and internally hemorrhaged everything she had.
 
 [00:54:27] Dannion Brinkley:  
 A baby.
@@ -1345,7 +1345,7 @@ Sure, I'm right in the thick of it. You know, Art, when you and I came together 
 Yep.
 
 [01:41:06] Dannion Brinkley:  
-And I believe that what is a direct result of our efforts is the fact that they are now going live on March the second with Fox, and they're going to open tombs, things that have been sealed for four thousand years, and to open up these tombs and to open up chambers that heretofore no one's ever even described. Most of them said it didn't exist because the ability to be opened and the openness that's been discovered because of the work we've done. I mean, you talk to the people and you narrate.
+And I believe that what is a direct result of our efforts is the fact that they are now going live on March the second with Fox, and they're going to open tombs, things that have been sealed for 4,000 years, and to open up these tombs and to open up chambers that heretofore no one's ever even described. Most of them said it didn't exist because the ability to be opened and the openness that's been discovered because of the work we've done. I mean, you talk to the people and you narrate.
 
 [01:41:38] Art Bell:  
 What are these chambers? What are they?
@@ -1393,7 +1393,7 @@ Yeah, March.
 March. All right. Look, I know that you know the inside story at Giza, and I know that you're tight with Zahi. When they open those things up, what are they going to find, Dan?
 
 [01:43:49] Dannion Brinkley:  
-Well, there some who knows. In one of them, they have no idea. The one that was immersed underwater for literally a thousand years, and it was a myth for 2,700 years. There was nothing there, but I think as they finish draining this, what's going to be discovered is the possibility of an interconnecting chambers that what Herodotus spoke about, and this one that's been there forever, who knows? But I know there'll be something there that begins to. It's been closed for four thousand years, and they know it's still sealed. And what they discover in there will probably be a lot of archaeological aspects that more than likely reinforce what the conventional archaeologists say and Egyptologists say. But you know, Art, when I sit back and look, where in my twenty years of looking at Giza and roaming the Middle East, the fact that they now say there's another chamber in the pyramid, in the Great Pyramid, and they're starting to open up and let people start to look and see, and there'll be more and more discoveries because of the openness that came about through what we've done.
+Well, there some who knows. In one of them, they have no idea. The one that was immersed underwater for literally a thousand years, and it was a myth for 2,700 years. There was nothing there, but I think as they finish draining this, what's going to be discovered is the possibility of an interconnecting chambers that what Herodotus spoke about, and this one that's been there forever, who knows? But I know there'll be something there that begins to. It's been closed for 4,000 years, and they know it's still sealed. And what they discover in there will probably be a lot of archaeological aspects that more than likely reinforce what the conventional archaeologists say and Egyptologists say. But you know, Art, when I sit back and look, where in my twenty years of looking at Giza and roaming the Middle East, the fact that they now say there's another chamber in the pyramid, in the Great Pyramid, and they're starting to open up and let people start to look and see, and there'll be more and more discoveries because of the openness that came about through what we've done.
 
 [01:45:04] Art Bell:  
 All right, we'll come back to that because all the same people are involved with this great debate that's going on, and we'll go through who's going to be there, and whether we're going to be there. I guess you've already settled it in your mind. You're going to be there.

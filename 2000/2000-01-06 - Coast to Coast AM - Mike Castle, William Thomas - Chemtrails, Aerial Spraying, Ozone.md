@@ -622,7 +622,7 @@ What a nasty soup!
 You bet it is, and he's already claimed that they've been analyzed through the American labs. Are open? Our labs are shut down for analysis of this stuff. We have heard, you know, there are a lot of rumors in the wind up here in Vancouver, British Columbia, but the labs apparently have been open. He's been working through American labs and has taken samples. He says he couldn't get the Cessna quite as high up as he wanted to get.
 
 [01:02:27] Art Bell:  
-That's why we want the Learjet. That a small plane just not able to go above ten thousand feet unless it's pressurized
+That's why we want the Learjet. That a small plane just not able to go above 10,000 feet unless it's pressurized
 
 [01:02:34] Mike Castle:  
 And using oxygen, and you want to get to the core of what they're putting out.

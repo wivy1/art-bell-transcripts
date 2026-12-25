@@ -410,10 +410,10 @@ All right, this was still being radiated from an antenna located at the top of t
 Correct.
 
 [00:28:23] Art Bell:  
-All right, now when you on the Eldridge you had the electromagnetic conical coils as well, six feet high. Same coils or what?
+All right, now when you on the Eldridge you had the electromagnetic conical coils as well, 6 feet high. Same coils or what?
 
 [00:28:34] Al Bielek:  
-They were basically the same coils, except they were slightly larger. They were about seven feet high, and because of the fact they were pulsing it instead of a continuous analog system, they had to do something else. Those coils would ring like crazy. They had to put a damping coil on the top of it in order to damp out some of the ringing problem they had with those coils.
+They were basically the same coils, except they were slightly larger. They were about 7 feet high, and because of the fact they were pulsing it instead of a continuous analog system, they had to do something else. Those coils would ring like crazy. They had to put a damping coil on the top of it in order to damp out some of the ringing problem they had with those coils.
 
 [00:28:57] Art Bell:  
 Oh my God, the amount of energy!
@@ -509,7 +509,7 @@ Yes, by radio link.
 So you brought it up, turned it on, and maintained the field for how long?
 
 [00:36:42] Al Bielek:  
-Maintained the field for just about 20 minutes. Twenty minutes. Twenty minutes. Then the order came to shut down. All right. And we shut it down. And then the orders returned the ship to the navy yard, the back section. Well, then when they, when we've been back there, and of course, and they checked out personnel both below decks and above decks. Below deck personnel were perfectly okay. The ones above deck, standing on the deck, were very sick, very ill, very nauseous. Obviously, had been exposed to entirely too much electric power and rotating magnetic fields because they were only about 75 feet at the maximum away from the coils or the antenna.
+Maintained the field for just about 20 minutes. 20 minutes. 20 minutes. Then the order came to shut down. All right. And we shut it down. And then the orders returned the ship to the navy yard, the back section. Well, then when they, when we've been back there, and of course, and they checked out personnel both below decks and above decks. Below deck personnel were perfectly okay. The ones above deck, standing on the deck, were very sick, very ill, very nauseous. Obviously, had been exposed to entirely too much electric power and rotating magnetic fields because they were only about 75 feet at the maximum away from the coils or the antenna.
 
 [00:37:23] Art Bell:  
 Probably horribly disoriented.
@@ -1145,10 +1145,10 @@ What was the question again?
 How long were you in 1983?
 
 [01:29:59] Al Bielek:  
-Oh, in terms of linear time, yeah, approximately twelve hours.
+Oh, in terms of linear time, yeah, approximately 12 hours.
 
 [01:30:05] Art Bell:  
-Twelve hours? Yeah, long enough to watch TV and have all this explained to you and so forth and so on.
+12 hours? Yeah, long enough to watch TV and have all this explained to you and so forth and so on.
 
 [01:30:11] Al Bielek:  
 The time, I might add, the time flow at Montauk was not necessarily linear. They could dilate time and stretch it any way they want. So 12 hours there sounds peculiar because it was only four hours the ship was gone. But if you look at the whole matrix of this business of time, all kinds of distortions are possible.
@@ -1898,7 +1898,7 @@ And we may never. And I have to be frank with our listeners. I'm going to play s
 All right, now let's see if I've got it straight. The object went north to south across the state of Washington. Yes. With a stop on the way, actually two stops on the way, change direction twice, and did all this in the course of a minute.
 
 [02:09:54] Peter Davenport:  
-Where, yes, change directions was seen to come down vertically, possibly vertically through solid overcast, about twenty miles north of Seattle. Although that's not entirely clear quite yet.
+Where, yes, change directions was seen to come down vertically, possibly vertically through solid overcast, about 20 miles north of Seattle. Although that's not entirely clear quite yet.
 
 [02:10:08] Art Bell:  
 Is there any way, by the way, of estimating the geography covered in the time? Estimating speeds with the stops in mind, has anybody done that?

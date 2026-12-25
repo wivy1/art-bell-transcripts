@@ -641,7 +641,7 @@ Well, Doctor, we have come a long way from Morey Bernstein, Bridey Murphy questi
 Yes, absolutely.
 
 [00:59:50] Caller 1 (Fritz):  
-Now, over the last ten years, a broad question has been talked about. A lot of incredible incidents happen on this planet, like the Challenger explosion, the Berlin Wall coming down, communism disintegrating, Oklahoma bombing. How come nothing has been predicted in laboratory conditions?
+Now, over the last 10 years, a broad question has been talked about. A lot of incredible incidents happen on this planet, like the Challenger explosion, the Berlin Wall coming down, communism disintegrating, Oklahoma bombing. How come nothing has been predicted in laboratory conditions?
 
 [01:00:07] Art Bell:  
 All right,
@@ -668,7 +668,7 @@ She came on her own time.
 I suppose your experience settled your mind, didn't it?
 
 [01:01:11] Chet Snow:  
-Well, in terms of that, and then not just that experience, but a whole series of experiences since then. As I say, working with literally thousands of either individual clients or in the regression-progression seminars that I do around the world, and I've been doing this now for almost ten years of these seminars, trying to help people to get in touch with that part of themselves, and actually taking like a Gallup poll of the subconscious. That's what Mass Dreams of the Future is all about.
+Well, in terms of that, and then not just that experience, but a whole series of experiences since then. As I say, working with literally thousands of either individual clients or in the regression-progression seminars that I do around the world, and I've been doing this now for almost 10 years of these seminars, trying to help people to get in touch with that part of themselves, and actually taking like a Gallup poll of the subconscious. That's what Mass Dreams of the Future is all about.
 
 [01:01:39] Art Bell:  
 Was your grandmother a ghost?
@@ -927,7 +927,7 @@ Well, that would be nice, but then you see, it's not news, and yet
 Problem, isn't it? How we've defined
 
 [01:20:43] Art Bell:  
-That is a problem, but yet, Doctor, I see the news, and I've been watching it for ten years, day in, day out, every single day. It is my profession,
+That is a problem, but yet, Doctor, I see the news, and I've been watching it for 10 years, day in, day out, every single day. It is my profession,
 
 [01:20:52] Chet Snow:  
 Sure,
@@ -1171,7 +1171,7 @@ Yeah. Just doomsday. There's been doomsday prophets from you know for five thous
 Well, he is not saying that they're absolute, so I doubt that you would get that from him. Although he did give us a date, Doctor, you said in '96 to '98.
 
 [01:38:16] Chet Snow:  
-That's correct. As far as these were the visions that were given that I had 12, 15 years ago, whenever that was in 1983 and '84. I also had them out the mid 1990s and seeing the great weather changes and the weather going to the extremes. The main talk of political things had to do with the Yugoslavian civil war. I also saw some things having to do with what I was calling the Soviet Union that don't seem to be taking place. So I think that in any case, these scenarios are being seen by more than one person. None of it is a hundred percent accurate. I would be, you know, the last person to say that it is written in stone or in concrete. My whole work for twelve years has been to help people, in my opinion, in the way that I can do it, to begin to change their lives individually, to work better for them, and by doing that, hopefully, I feel add some light to a situation which, regardless of whether we talk about it or not, is something that's happening.
+That's correct. As far as these were the visions that were given that I had 12, 15 years ago, whenever that was in 1983 and '84. I also had them out the mid 1990s and seeing the great weather changes and the weather going to the extremes. The main talk of political things had to do with the Yugoslavian civil war. I also saw some things having to do with what I was calling the Soviet Union that don't seem to be taking place. So I think that in any case, these scenarios are being seen by more than one person. None of it is a hundred percent accurate. I would be, you know, the last person to say that it is written in stone or in concrete. My whole work for 12 years has been to help people, in my opinion, in the way that I can do it, to begin to change their lives individually, to work better for them, and by doing that, hopefully, I feel add some light to a situation which, regardless of whether we talk about it or not, is something that's happening.
 
 [01:39:18] Art Bell:  
 Well, consistent with my theme tonight, somebody sent me a bumper sticker that I really love by fax: "Due to present economic difficulties, the light at the end of the tunnel has been turned off." All right, all right. East of the Rockies, you're on the air with Doctor Chet Snow. Hello.

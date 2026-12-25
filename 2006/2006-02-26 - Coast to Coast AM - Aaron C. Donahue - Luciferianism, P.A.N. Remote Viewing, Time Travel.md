@@ -614,13 +614,13 @@ And not good art.
 That's all right.
 
 [00:52:23] Aaron C. Donahue:  
-I released. I released the the actual formula to debug this to decode it. Okay. The formula is one formula, not two. And when you when you plug it in, you realize, whoa, this guy really did do it for eleven days in a row.
+I released. I released the the actual formula to debug this to decode it. Okay. The formula is one formula, not two. And when you when you plug it in, you realize, whoa, this guy really did do it for 11 days in a row.
 
 [00:52:40] Art Bell:  
 So you hit. You're you're claiming you hit a lottery or lotteries eleven days in a row.
 
 [00:52:46] Aaron C. Donahue:  
-That's correct. And recently, I did it in Japan for ten days in a row.
+That's correct. And recently, I did it in Japan for 10 days in a row.
 
 [00:52:49] Art Bell:  
 In Japan.
@@ -695,7 +695,7 @@ Of course, I wouldn't. All Luciferians choose love over the world. You couldn't 
 Once again, the man who chose love. Here is Aaron. Aaron, I want to go back to this just for a second because it's very, very important for your credibility. You're telling me that you chose. I think it was ten lotteries, and prior to the lottery, a very important point, you encoded the winning numbers, and then after the lotteries were done, you put the formula up to decode the numbers, and people can go to your website and confirm that in fact you hit these lotteries.
 
 [00:57:28] Aaron C. Donahue:  
-Yes, that is correct, absolutely correct, and there's a historic there's a record of the numbers being posted, in which by the way I have four witnesses at the time who have observed this, photographed this, have a record of this in their computer on their desktop as as I'm speaking now, and every day that the lottery number had been posted, they were to of course document this. I'm doing this from 3,000 miles away. Now, what happens is, as well as my website, you can go into its the blog history, which is right there. You go under perspectives and look at that front page that I have posted for your show tonight. You'll see numbers that I had posted the previous lottery for the California Daily Three, and it's very easy. Get out your calculators and start punching in that formula, and you'll see that in fact these numbers, which are listed always in order of probability, sometimes all the numbers relate, but I only pick the first number and sometimes the second number. We want to beat the odds. That's the point of it. But in this case, a perfect, absolute undeniable hit. Every single number. It's impressive. Eleven days in a row.
+Yes, that is correct, absolutely correct, and there's a historic there's a record of the numbers being posted, in which by the way I have four witnesses at the time who have observed this, photographed this, have a record of this in their computer on their desktop as as I'm speaking now, and every day that the lottery number had been posted, they were to of course document this. I'm doing this from 3,000 miles away. Now, what happens is, as well as my website, you can go into its the blog history, which is right there. You go under perspectives and look at that front page that I have posted for your show tonight. You'll see numbers that I had posted the previous lottery for the California Daily Three, and it's very easy. Get out your calculators and start punching in that formula, and you'll see that in fact these numbers, which are listed always in order of probability, sometimes all the numbers relate, but I only pick the first number and sometimes the second number. We want to beat the odds. That's the point of it. But in this case, a perfect, absolute undeniable hit. Every single number. It's impressive. 11 days in a row.
 
 [00:58:43] Art Bell:  
 Impressive. Yeah. All right. All right. All right. Look, I am really, really interested in time travel. I've always been very interested in time travel. You're claiming what about a time machine? Are you claiming that you have somehow deciphered the plans for a machine, or what?
@@ -935,7 +935,7 @@ There are both plans. A prototype right now is being explored. There are two pla
 All right. Are you saying this is going to allow for actual physical transportation into the past or the future or or what?
 
 [01:14:05] Aaron C. Donahue:  
-Okay. We are designed to look at only historical systems of information. So in order to see a past, we have to create probabilities. There we there we're into an area called psychokinesis, and I understand how psychokinesis works now. I've recently discovered it. Proof: Look for ten days in a row. I manipulated the numbers in the Japanese lottery. Now everyone knows there's no way I could be there and doing this. This is remote.
+Okay. We are designed to look at only historical systems of information. So in order to see a past, we have to create probabilities. There we there we're into an area called psychokinesis, and I understand how psychokinesis works now. I've recently discovered it. Proof: Look for 10 days in a row. I manipulated the numbers in the Japanese lottery. Now everyone knows there's no way I could be there and doing this. This is remote.
 
 [01:14:32] Art Bell:  
 You're just not saying you perceived the numbers. You're saying you manipulated them. That's that's remote influence.
@@ -1361,7 +1361,7 @@ I don't know your name. There's a.
 He wanted anything to happen. He wanted to see something. He wanted to experience something. He was in search of anything.
 
 [01:45:09] Aaron C. Donahue:  
-I want him to grab his calculator. Now, one of the miracles that I can demonstrate now that the church doesn't have, no one has in the world has this miracle. No remote viewer in the world has it. I want you to grab that calculator and look at my numbers. You see the formula there. Plug it in. You realize that you've just these numbers were coded. You now just just now have access, proving to yourself that a miracle has occurred. How in the world could I have seen the accurate winning numbers for that lottery eleven days in a row? How could I have done that?
+I want him to grab his calculator. Now, one of the miracles that I can demonstrate now that the church doesn't have, no one has in the world has this miracle. No remote viewer in the world has it. I want you to grab that calculator and look at my numbers. You see the formula there. Plug it in. You realize that you've just these numbers were coded. You now just just now have access, proving to yourself that a miracle has occurred. How in the world could I have seen the accurate winning numbers for that lottery 11 days in a row? How could I have done that?
 
 [01:45:36] Art Bell:  
 Well, you could not have.

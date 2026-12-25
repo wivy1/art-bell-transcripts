@@ -320,7 +320,7 @@ Yeah.
 He created boilingpitsofsewage at yahoo.com, and then so people can get in contact with me because very soon God is going to rise up an army of Christian martyrs and soldiers. And
 
 [00:29:19] Art Bell:  
-I, J.C., how do you feel when you close your eyes and you think about Edna zipping along at about eighty miles an hour on a Harley somewhere?
+I, J.C., how do you feel when you close your eyes and you think about Edna zipping along at about 80 miles an hour on a Harley somewhere?
 
 [00:29:27] Caller 5 (J.C.):  
 I feel nothing but pure rage and anger that one so close to me and so close to Jesus could be ripped away and pornographed by your listeners. I feel anger and I feel rage and I feel hatred of the devil. I wanted to step on them and say, "Get behind me, Satan! You are you are a defeated foe."
@@ -635,7 +635,7 @@ Okay, well, the algae. What he the reason he started with algae was that he said
 Right.
 
 [00:51:38] Lynne McTaggart:  
-And we had the meditators send intention in a zigzag effect. You know, ten minutes on, ten minutes off, and the scientists did not know when we were sending intention. It was over a six-hour period. We sent intention two of those six hours.
+And we had the meditators send intention in a zigzag effect. You know, 10 minutes on, 10 minutes off, and the scientists did not know when we were sending intention. It was over a six-hour period. We sent intention two of those six hours.
 
 [00:51:53] Art Bell:  
 Now, again, let me understand the the algae, the person, they were all stressed in one way or the other, and so they gave off more of this measurable light.
@@ -731,7 +731,7 @@ Okay. Well, the next one we did. We wanted to try again a group in a room, so we
 I agree.
 
 [01:01:41] Lynne McTaggart:  
-So what he decided to do was just take two geranium leaves. He wanted to do something that would would would replicate and also improve on Dr. Popp's first study with me. So he took two geranium leaves because this time he said instead of doing the on off idea that I talked about earlier, we want to have it. We want to have it a control. So we'll have one leaf that's sent intention and one leaf that's not sent intention. So he had, and you know, when you go through these scientific things, his lab people spend four hours preparing these leaves before we do the experiment. So this is, you know, there is a meticulous fifty-step process that goes on. But what happened there is they prepared the leaves. They put sixteen holes in each leaf. They made sure that these two leaves were matched so that they both had exactly the same amount, or very close to the same amount of biophoton emissions coming out. And then we, in our audience, he put a webcam on both of them. They did not know which one we chose. We flipped a coin over here in London, and we chose one of the leaves. We put it up on a PowerPoint screen so all of our audience could see it, and we all sent intention for ten minutes. Now, this time, Gary and I talked a lot about what intention should we do? Should we make it lower, or should we make it higher? And we thought, well, let's try let's try increasing the light. Let's just see what happens if we can, because people can imagine that easier. You know, if we tell them make the leaf glow, that will be easier.
+So what he decided to do was just take two geranium leaves. He wanted to do something that would would would replicate and also improve on Dr. Popp's first study with me. So he took two geranium leaves because this time he said instead of doing the on off idea that I talked about earlier, we want to have it. We want to have it a control. So we'll have one leaf that's sent intention and one leaf that's not sent intention. So he had, and you know, when you go through these scientific things, his lab people spend four hours preparing these leaves before we do the experiment. So this is, you know, there is a meticulous fifty-step process that goes on. But what happened there is they prepared the leaves. They put sixteen holes in each leaf. They made sure that these two leaves were matched so that they both had exactly the same amount, or very close to the same amount of biophoton emissions coming out. And then we, in our audience, he put a webcam on both of them. They did not know which one we chose. We flipped a coin over here in London, and we chose one of the leaves. We put it up on a PowerPoint screen so all of our audience could see it, and we all sent intention for 10 minutes. Now, this time, Gary and I talked a lot about what intention should we do? Should we make it lower, or should we make it higher? And we thought, well, let's try let's try increasing the light. Let's just see what happens if we can, because people can imagine that easier. You know, if we tell them make the leaf glow, that will be easier.
 
 [01:03:27] Art Bell:  
 Okay.
@@ -1034,7 +1034,7 @@ Ah, great! And he's said that he's been wired up while he's been doing his remot
 Right?
 
 [01:40:28] Lynne McTaggart:  
-And that's the same thing that goes on with Buddhist monks when they are sending powerful intention to their body to do something like you know change change body heat change the temperature in the body by twenty degrees as they're able to do. Same thing: gamma state. So it looks like it's this super mind super focus powering up situation where you enter hyperspace, and I think both share that. Both share this sort of connecting with the source.
+And that's the same thing that goes on with Buddhist monks when they are sending powerful intention to their body to do something like you know change change body heat change the temperature in the body by 20 degrees as they're able to do. Same thing: gamma state. So it looks like it's this super mind super focus powering up situation where you enter hyperspace, and I think both share that. Both share this sort of connecting with the source.
 
 [01:41:02] Art Bell:  
 Okay, well, when I did experiments, big silly ones with the weather, things like that, and I did many of them, and they all worked.

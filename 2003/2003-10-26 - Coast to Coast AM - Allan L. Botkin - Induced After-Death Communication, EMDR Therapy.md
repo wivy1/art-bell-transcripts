@@ -341,7 +341,7 @@ Yeah, I got a question for you. You're familiar with the San Diego area. I know 
 Yes, I am.
 
 [00:32:40] Caller 5:  
-Do you realize that there's been over a hundred over hundred thousand acres in less than twenty four hours go up, which is unbelievable.
+Do you realize that there's been over a hundred over hundred thousand acres in less than 24 hours go up, which is unbelievable.
 
 [00:32:49] Art Bell:  
 I'm sorry. Repeat that for me. East of the Rockies, call toll-free 1-800-825-5033. Okay. At any rate, my wife Ramona just came in and gave me the thumbs up on the story with regard to Iraq. Apparently, a series of large explosions going on in the Baghdad area. So I guess that is confirmed. West of the Rockies, you're on the air. Hello.

@@ -152,7 +152,7 @@ Right.
 Okay. Let's see.
 
 [00:07:23] Keith:  
-Just guessing by what I know is underneath where that was. I'm guessing it was approximately three miles to the north of me.
+Just guessing by what I know is underneath where that was. I'm guessing it was approximately 3 miles to the north of me.
 
 [00:07:31] Art Bell:  
 Were you able to continue watching it after you took the seventh photograph?

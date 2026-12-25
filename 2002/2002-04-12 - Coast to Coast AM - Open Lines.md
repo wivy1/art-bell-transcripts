@@ -2909,7 +2909,7 @@ Probably two, three, maybe five hundred feet up in the air.
 Yes, sir.
 
 [02:22:48] Caller 27 (Bob):  
-It was kind of, it was pretty big, but and we sat there and watched it. We watched it probably for about forty-five minutes. And we was going to, you know, call authorities and stuff, but we didn't. We thought by that time it was kind of late at night. Thought by that time we'd do, it'd probably you know be zip it gone or something. And so we sat there and watched it and talked about it and stuff like that, and just kind of paid attention to it until we couldn't see it no more. Gradually, it was moving real slow, five, ten mile an hour.
+It was kind of, it was pretty big, but and we sat there and watched it. We watched it probably for about 45 minutes. And we was going to, you know, call authorities and stuff, but we didn't. We thought by that time it was kind of late at night. Thought by that time we'd do, it'd probably you know be zip it gone or something. And so we sat there and watched it and talked about it and stuff like that, and just kind of paid attention to it until we couldn't see it no more. Gradually, it was moving real slow, five, ten mile an hour.
 
 [02:23:25] Art Bell:  
 So, what do you think you saw?

@@ -1150,7 +1150,7 @@ It's good to be back.
 All right, again, folks. The book is Earth Rising: The Revolution Toward a Thousand Years of Peace, but it's kind of a deceptive title. It's a great hope, but slightly deceptive in terms of what's actually in the book. What's in the book is every nightmare you've ever had, and a few you no doubt have not yet had. To get the book, you call 1-888-690-1277, and you do that what during the day, Doctor?
 
 [02:19:18] Nicholas J. Begich:  
-Any time, twenty four hours. It's a it's up and running. All right. You can also go to our website, which is linked to yours tonight.
+Any time, 24 hours. It's a it's up and running. All right. You can also go to our website, which is linked to yours tonight.
 
 [02:19:25] Art Bell:  
 Right, of course. We always do that. But the phone number for the book is the important one 1-888-690-1277 West of the Rockies. You're on the air with Doctor Nick Begich. Hello.

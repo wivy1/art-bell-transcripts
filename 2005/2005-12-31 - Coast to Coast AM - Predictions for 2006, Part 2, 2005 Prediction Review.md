@@ -1881,7 +1881,7 @@ I moved here from the Napa Valley. This morning on CNN, I saw my old house on th
 I'm so sorry.
 
 [01:24:24] Caller 34 (Mike):  
-I am too. People have been calling me all day over this. My other prediction for that area is I made it about four months ago. There's going to be, and I actually heard a psychic on George Noory's show less than a month ago give pretty much the same prediction. There's going to be three major earthquakes in the Northern California area between the months of March and October of next year. The first one will be south of Stockton. It'll be kind of minor. It'll be below seven points on the Richter scale, and it won't last but about ten seconds. It's going to be the first warning. The second one will be near Hollister. It's on the other side of the Bay Area, off of over on over down 101.
+I am too. People have been calling me all day over this. My other prediction for that area is I made it about four months ago. There's going to be, and I actually heard a psychic on George Noory's show less than a month ago give pretty much the same prediction. There's going to be three major earthquakes in the Northern California area between the months of March and October of next year. The first one will be south of Stockton. It'll be kind of minor. It'll be below seven points on the Richter scale, and it won't last but about 10 seconds. It's going to be the first warning. The second one will be near Hollister. It's on the other side of the Bay Area, off of over on over down 101.
 
 [01:25:03] Art Bell:  
 Very common area for earthquakes.

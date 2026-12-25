@@ -804,7 +804,7 @@ Well, I think I'd like to address particularly the first part of that question. 
 
 But I share that with you because I think the technology once we start down the path to a new energy technology, we're going to see a couple things happen. One, the price of solar is going to drop quite dramatically. The efficiency will go up dramatically, and I think those are the kinds of things that will happen once we decide to do that, and until we move in that direction, we're going to have you know have higher costs. But I think clearly, if we commit to a new energy pathway, we'll see dramatic breakthroughs, and we'll see the cost come tumbling down.
 
-And the important thing is having the public policy in place that drives that. We saw that with the telephone. You know, when they passed a law changing the rules, all of a sudden we had cell phone towers everywhere. We and we've seen a tremendous transformation in the telephone industry in the last twenty years. We've seen the same thing with the internet, a tremendous transformation as a result of a law that basically allowed, you know, people to set up their own websites and that sort of thing.
+And the important thing is having the public policy in place that drives that. We saw that with the telephone. You know, when they passed a law changing the rules, all of a sudden we had cell phone towers everywhere. We and we've seen a tremendous transformation in the telephone industry in the last 20 years. We've seen the same thing with the internet, a tremendous transformation as a result of a law that basically allowed, you know, people to set up their own websites and that sort of thing.
 
 [02:28:41] Art Bell:  
 Sure.

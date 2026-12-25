@@ -2172,7 +2172,7 @@ It's fantastic. Is it going to run all night long, or how many hours?
 Well, three hours. The show is three hours. You'll get all three hours.
 
 [02:20:24] Caller 34 (Art):  
-Okay, great. One other thing, Art. I have a friend over in Patriot Village, Virginia. That's near Annandale, ten miles from Washington D.C. I want her to. I want to know if she can listen to you.
+Okay, great. One other thing, Art. I have a friend over in Patriot Village, Virginia. That's near Annandale, 10 miles from Washington D.C. I want her to. I want to know if she can listen to you.
 
 [02:20:37] Art Bell:  
 Absolutely.

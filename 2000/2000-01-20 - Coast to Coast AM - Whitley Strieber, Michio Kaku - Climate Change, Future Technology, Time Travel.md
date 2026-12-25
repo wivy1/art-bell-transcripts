@@ -189,7 +189,7 @@ Yeah, you see, we physicists and mathematicians created the internet, right? Thi
 Could talk to each other. Was that
 
 [00:19:10] Michio Kaku:  
-The? That's right. In fact, you know, as you know, the Department of Defense originally created the internet. It wasn't Al Gore, right? Originally created the internet to fight a nuclear war, and so I've been on the internet for about twenty years now, mainly because the government wanted physicists to be hooked up so that we could help fight a nuclear war and rebuild America after a nuclear war.
+The? That's right. In fact, you know, as you know, the Department of Defense originally created the internet. It wasn't Al Gore, right? Originally created the internet to fight a nuclear war, and so I've been on the internet for about 20 years now, mainly because the government wanted physicists to be hooked up so that we could help fight a nuclear war and rebuild America after a nuclear war.
 
 [00:19:31] Art Bell:  
 That figures.
@@ -332,7 +332,7 @@ Well, yes and no. You see, when I talked to the economists at MIT, they told me 
 At once it was.
 
 [00:28:06] Michio Kaku:  
-And once it was, but commodity prices have been dropping for seventy years, and commodity prices will continue their slow decline into the twenty-first century. And there's a shift now away from commodity capital to intellectual capital. So those nations that invest in education, science, technology, cyberspace, the internet, they're going to reap tremendous rewards. Three months ago, I was in Singapore. In fact, I was in Singapore twice last year. And you know, in the 1940s, Singapore was a sleepy port for sailors, prostitutes, and drunks. Now, Singapore is a fantastic leader in cyberspace with glass buildings and skyscrapers everywhere you go in Singapore. And it's because they invested in intellectual capital.
+And once it was, but commodity prices have been dropping for 70 years, and commodity prices will continue their slow decline into the twenty-first century. And there's a shift now away from commodity capital to intellectual capital. So those nations that invest in education, science, technology, cyberspace, the internet, they're going to reap tremendous rewards. Three months ago, I was in Singapore. In fact, I was in Singapore twice last year. And you know, in the 1940s, Singapore was a sleepy port for sailors, prostitutes, and drunks. Now, Singapore is a fantastic leader in cyberspace with glass buildings and skyscrapers everywhere you go in Singapore. And it's because they invested in intellectual capital.
 
 [00:28:51] Art Bell:  
 Not everybody applauds a change, by the way.
@@ -368,7 +368,7 @@ That's right.
 So...
 
 [00:30:12] Michio Kaku:  
-Well, like I said, every eighteen months, computer power doubles every eighteen months.
+Well, like I said, every 18 months, computer power doubles every 18 months.
 
 [00:30:15] Art Bell:  
 So what is a mother to do? I mean, my computers are already hopelessly out of date.
@@ -680,7 +680,7 @@ And that's how the Hubble Space Telescope detected and confirmed the presence of
 That they know. That's not very far, is it?
 
 [00:52:32] Michio Kaku:  
-Yeah, it's not very far. No, the Milky Way galaxy is a hundred thousand light years across. This is just like 1%, 1% the distance across from the Milky Way, right? So if I had a gigantic pizza that's like three feet across,
+Yeah, it's not very far. No, the Milky Way galaxy is a hundred thousand light years across. This is just like 1%, 1% the distance across from the Milky Way, right? So if I had a gigantic pizza that's like 3 feet across,
 
 [00:52:45] Art Bell:  
 Yes,
@@ -1028,7 +1028,7 @@ That's right. And even even without having sea level rise engulf Wall Street. Yo
 I hear you. There have been examples recently of monster storms. One, for example, actually no two, that hit France and knocked down a third of the trees in France.
 
 [01:17:53] Michio Kaku:  
-That's right. And the Palace of Versailles lost a few thousand trees. That's right. Notre Dame, which has been there for what 700 years, Yes, its spires. Some of its spires toppled over. You know, these things have been standing there for seven hundred years, and all of a sudden, these things are beginning to topple over because of monster storms. And the Earth heats up. Storms get more powerful. Yes, that's where the energy of hurricanes come from.
+That's right. And the Palace of Versailles lost a few thousand trees. That's right. Notre Dame, which has been there for what 700 years, Yes, its spires. Some of its spires toppled over. You know, these things have been standing there for 700 years, and all of a sudden, these things are beginning to topple over because of monster storms. And the Earth heats up. Storms get more powerful. Yes, that's where the energy of hurricanes come from.
 
 [01:18:14] Art Bell:  
 Thank you.

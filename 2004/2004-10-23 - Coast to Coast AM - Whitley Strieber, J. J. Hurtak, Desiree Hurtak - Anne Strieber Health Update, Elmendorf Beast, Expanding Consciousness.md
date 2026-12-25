@@ -44,7 +44,7 @@ I don't know, but they did it.
 Okay.
 
 [00:04:46] Whitley Strieber:  
-And then the next thing was putting in that coil and into the aneurism to make the aneurism basically disappear. And the doctor said that it was going to be very challenging, and he expected the operation to take three hours. Forty minutes later, he came out and said it had been placed successfully, and it was a good successful operation. And I said to him, "Are you running out of challenges?" Because she's at a hospital where they do a lot of these.
+And then the next thing was putting in that coil and into the aneurism to make the aneurism basically disappear. And the doctor said that it was going to be very challenging, and he expected the operation to take three hours. 40 minutes later, he came out and said it had been placed successfully, and it was a good successful operation. And I said to him, "Are you running out of challenges?" Because she's at a hospital where they do a lot of these.
 
 [00:05:22] Art Bell:  
 All right, so she's been in the hospital for a week now, and was pretty much okay until what? A little earlier.
@@ -80,7 +80,7 @@ It is reabsorbing it. It's about 90% reabsorbed now.
 Wow.
 
 [00:07:06] Whitley Strieber:  
-All gone in about eighteen hours, and so it's definitely she's on the mend. And the only thing is that this period the ten days after the surgery, there is a danger of this so-called vasospasm of the narrowing of the arteries, which it could be happening, and they're going to go in and do an angiogram to determine whether or not it is happening just because they feel the angiogram is going to be quite low risk in her case.
+All gone in about 18 hours, and so it's definitely she's on the mend. And the only thing is that this period the 10 days after the surgery, there is a danger of this so-called vasospasm of the narrowing of the arteries, which it could be happening, and they're going to go in and do an angiogram to determine whether or not it is happening just because they feel the angiogram is going to be quite low risk in her case.
 
 [00:07:35] Art Bell:  
 When I called you were on the phone with the hospital and it was about the angiogram. I guess she's what on her way to have that done now.
@@ -146,7 +146,7 @@ I think I've experienced it this week because I, my wife, it's as if she has wat
 In Anne's case, was there anything ahead of what happened? Was there? Oh, gee, I've got a headache, or I feel dizzy, or you know, any? No, huh? I mean, it just happened, and she fell.
 
 [00:12:24] Whitley Strieber:  
-There was a little bit of she was fatigued the two days before, but it was not like you know, it wasn't significant. I mean, we take a long hour walk every day, and a vigorous one, and she was wanting to walk forty-five minutes instead of an hour. But who would think that this minor little fatigue had to do with a dangerously catastrophic illness about to blow up in our faces.
+There was a little bit of she was fatigued the two days before, but it was not like you know, it wasn't significant. I mean, we take a long hour walk every day, and a vigorous one, and she was wanting to walk 45 minutes instead of an hour. But who would think that this minor little fatigue had to do with a dangerously catastrophic illness about to blow up in our faces.
 
 [00:12:49] Art Bell:  
 Yeah, that was it. No warning, and that's the way it can happen. And so live life every moment as you get it.
@@ -241,7 +241,7 @@ Some kind.
 Yes, but not a dog? The DNA says it's not.
 
 [00:27:03] Whitley Strieber:  
-Well. It's not a normal dog. It is. There have been some speculation that it might be a Peruvian type of a type of Peruvian dog, but we just finished looking into that, and it's absolutely different. And so far, none of the biologists who've seen it can really understand the canine, the teeth. If when you look at the story, you'll see that the veterinary worker who took these pictures of this animal, and now this is not in Elmendorf. This is in Lufkin, Texas, three hundred miles from Elmendorf, where another one was shot about two weeks ago.
+Well. It's not a normal dog. It is. There have been some speculation that it might be a Peruvian type of a type of Peruvian dog, but we just finished looking into that, and it's absolutely different. And so far, none of the biologists who've seen it can really understand the canine, the teeth. If when you look at the story, you'll see that the veterinary worker who took these pictures of this animal, and now this is not in Elmendorf. This is in Lufkin, Texas, 300 miles from Elmendorf, where another one was shot about two weeks ago.
 
 [00:27:43] Art Bell:  
 Another one.

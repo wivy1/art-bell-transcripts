@@ -391,7 +391,7 @@ Well, no. I mean, we continue to file Freedom of Information Act requests for re
 Right.
 
 [00:40:01] David Paulides:  
-They classified me last year as what's called a commercial requester. I've never heard that before, and because of that, they quadrupled the fees that they would charge the normal public for anything I wanted. As an example, there was a incident where a park ranger disappeared in Rocky Mountain National Park. Disappeared for ten days, he was found dead. I made a request for that report. They said it was going to cost me $7,500.
+They classified me last year as what's called a commercial requester. I've never heard that before, and because of that, they quadrupled the fees that they would charge the normal public for anything I wanted. As an example, there was a incident where a park ranger disappeared in Rocky Mountain National Park. Disappeared for 10 days, he was found dead. I made a request for that report. They said it was going to cost me $7,500.
 
 [00:40:29] Art Bell:  
 My God, what? Whatever happened to law enforcement cooperation?

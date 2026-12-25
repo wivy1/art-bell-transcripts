@@ -92,7 +92,7 @@ Yeah, really.
 For me, it was just I noticed my voice raised about an octave for a while, but it turned to normal. No, no, you're serious.
 
 [00:24:45] Caller 2:  
-I'm serious. I grew up down there. I spent my first twenty-two years of my life down there.
+I'm serious. I grew up down there. I spent my first 22 years of my life down there.
 
 [00:24:50] Art Bell:  
 Can you imagine finding a two-foot rat?

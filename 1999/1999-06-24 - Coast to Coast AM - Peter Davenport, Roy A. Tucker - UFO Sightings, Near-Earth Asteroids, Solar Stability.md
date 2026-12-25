@@ -711,7 +711,7 @@ Well, let's see here.
 I got into so much trouble. Could that possibly be true?
 
 [00:42:28] Roy A. Tucker:  
-Well, basically, what's going on is that the numbers are being cooked, sort of like the way people, the insurance companies determine what their risks are for various things like earthquakes and such. That's how they develop their actuarial tables. To give you an idea, the current population of the Earth is 6 billion people, and it's likely that oh, some object like ten kilometers, like the K-T, the Cretaceous-Tertiary boundary impact event, will occur about once every say hundred million years or so.
+Well, basically, what's going on is that the numbers are being cooked, sort of like the way people, the insurance companies determine what their risks are for various things like earthquakes and such. That's how they develop their actuarial tables. To give you an idea, the current population of the Earth is 6 billion people, and it's likely that oh, some object like 10 kilometers, like the K-T, the Cretaceous-Tertiary boundary impact event, will occur about once every say hundred million years or so.
 
 [00:43:02] Art Bell:  
 Okay.
@@ -2742,7 +2742,7 @@ Yeah, you. If it's basically a comet, you figure it's going to have a density pr
 Oh.
 
 [03:05:42] Roy A. Tucker:  
-They say the density of an object does play a part into what sort of damaging effects you would expect, but the range in density would be say seven for iron, seven grams per cubic centimeter, which is a you know it's like having a cannonball shot at you instead of a big snowball.
+They say the density of an object does play a part into what sort of damaging effects you would expect, but the range in density would be say seven for iron, 7 grams per cubic centimeter, which is a you know it's like having a cannonball shot at you instead of a big snowball.
 
 [03:06:00] Art Bell:  
 Right.

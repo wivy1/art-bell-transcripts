@@ -278,7 +278,7 @@ And we would be quite arrogant to attempt to get rid of them.
 Yeah, but wouldn't we also be arrogant to prevent that change? In other words, as it occurs naturally, whether it's black and brown, or Asian, or white, or whatever intermarrying.
 
 [00:34:26] Emmanuel McLittle:  
-I don't believe it's occurring naturally. I believe it's forced on us. It's being pushed on us. It is just now happening in the last 40 years that we have crossed each other's lines and don't get the impression that I am advocating that we don't deal with each other in different races. I think it's quite possible for you and I to work in the same marketplace, that we do business together, that we be great friends, and that we sit and have and break bread together. But it is my view that I should not mix with your wife, and that you should not mix with my sister. That if you carry that mixing to its ultimate conclusion, then the races do disappear, and it would be an odd thing for it to happen for human beings, as well as for it to happen to trees and or animals, this great variety that exists in everything else on Earth, ought to exist in the human race as well. And I am suspicious and have been suspicious for twenty years about this ongoing effort to get rid of it.
+I don't believe it's occurring naturally. I believe it's forced on us. It's being pushed on us. It is just now happening in the last 40 years that we have crossed each other's lines and don't get the impression that I am advocating that we don't deal with each other in different races. I think it's quite possible for you and I to work in the same marketplace, that we do business together, that we be great friends, and that we sit and have and break bread together. But it is my view that I should not mix with your wife, and that you should not mix with my sister. That if you carry that mixing to its ultimate conclusion, then the races do disappear, and it would be an odd thing for it to happen for human beings, as well as for it to happen to trees and or animals, this great variety that exists in everything else on Earth, ought to exist in the human race as well. And I am suspicious and have been suspicious for 20 years about this ongoing effort to get rid of it.
 
 [00:35:32] Art Bell:  
 But something
@@ -1654,7 +1654,7 @@ No, sir, your numbers are incorrect because when we when we talk about the perce
 Yes, that's correct.
 
 [02:01:46] Emmanuel McLittle:  
-And this is quite blunt, but many of those who are in jail who happen to be black-they're there because they committed crimes, and sadly, some of those crimes were committed because for thirty years we've actually been encouraged to, and in subliminal ways we've been given messages that it's okay to hate whites, that it's okay to rape, rob, and steal from them, and we can even make songs and rap music and movies that actually depict our hate for whites, and we've been encouraged to do this.
+And this is quite blunt, but many of those who are in jail who happen to be black-they're there because they committed crimes, and sadly, some of those crimes were committed because for 30 years we've actually been encouraged to, and in subliminal ways we've been given messages that it's okay to hate whites, that it's okay to rape, rob, and steal from them, and we can even make songs and rap music and movies that actually depict our hate for whites, and we've been encouraged to do this.
 
 [02:02:24] Art Bell:  
 Is that is that is that a culture, Emanuel?
@@ -2100,7 +2100,7 @@ His first wife wasn't Nicole.
 I understand that, but you're saying if he had never left his first wife, this never would have occurred. That's fine in hindsight. And I'm asking you,
 
 [02:28:14] Emmanuel McLittle:  
-What? I'm trying to get something across. More than leave his first wife, work, understand, persevere through that time that's difficult for every couple. That's what needs to have happened with O.J., Emanuel, and many millions of us. Something happens, and I characterize that. I marked the time when I said, "When the sex gets customary," and I was no different than most other people. I married my wife at a very young age because simply she was a beautiful woman, an eighteen-year-old beautiful woman, and that was the one reason. She was also a very very nice person inside, but I didn't discover that for ten years.
+What? I'm trying to get something across. More than leave his first wife, work, understand, persevere through that time that's difficult for every couple. That's what needs to have happened with O.J., Emanuel, and many millions of us. Something happens, and I characterize that. I marked the time when I said, "When the sex gets customary," and I was no different than most other people. I married my wife at a very young age because simply she was a beautiful woman, an eighteen-year-old beautiful woman, and that was the one reason. She was also a very very nice person inside, but I didn't discover that for 10 years.
 
 [02:29:08] Art Bell:  
 Well, that's no different than many other people, and and what my argument with you has been all night, is that that can be the very same situation with a black man and a white woman, white woman black man, or brown or any other color, Asian, whatever. These same forces come to bear, and same reasons for initial marriage, and then same same.

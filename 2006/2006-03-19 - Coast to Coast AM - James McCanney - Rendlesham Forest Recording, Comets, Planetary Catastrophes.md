@@ -484,7 +484,7 @@ Now it's coming up.
 Hold up, there we go. About approximately four foot off the ground, coming to 110 degrees. All right, just turn the meter off.
 
 [00:35:36] Charles Halt (recording):  
-Gotta say that again. About four feet off the ground, about 110 degrees, getting a reading of about four clicks.
+Gotta say that again. About 4 feet off the ground, about 110 degrees, getting a reading of about four clicks.
 
 [00:35:43] Rendlesham patrol recording:  
 Yes, sir. Yeah, but.
@@ -1212,7 +1212,7 @@ Well, maybe. Great.
 But what would they? What would the human race do? I mean, would there probably be no chance now to reach another habitable planet? So the new home would have to be space itself, wouldn't it?
 
 [01:24:42] James McCanney:  
-And that's part of the whole plan of habitating space rather than waiting 20 years to send one guy to the moon. I think our space program is marching completely down the wrong road. We need more science. I know all the science guys at NASA don't like me, but that's okay. I think we need a lot more science where we're really discovering what's out there, and we need a Russian type of space program, manned space program, where we learn how to live in space and actually live out there. We can't be sending Tang and McDonald's hamburgers out in little packages from Earth. These people have to sustain themselves out there long term. So all of this would be a space program that I would want to see developed. I always said that the Chinese are probably the closest to having such a space program because they got an overabundance of people. They're starting to become spacefaring, and it just takes that one little kind of change in thought, where we're not just going to send one guy to orbit the Earth. We're going to send five hundred thousand people up there, and just like the pioneers that came across in covered wagons, they didn't know how they were going to survive, but they did.
+And that's part of the whole plan of habitating space rather than waiting 20 years to send one guy to the moon. I think our space program is marching completely down the wrong road. We need more science. I know all the science guys at NASA don't like me, but that's okay. I think we need a lot more science where we're really discovering what's out there, and we need a Russian type of space program, manned space program, where we learn how to live in space and actually live out there. We can't be sending Tang and McDonald's hamburgers out in little packages from Earth. These people have to sustain themselves out there long term. So all of this would be a space program that I would want to see developed. I always said that the Chinese are probably the closest to having such a space program because they got an overabundance of people. They're starting to become spacefaring, and it just takes that one little kind of change in thought, where we're not just going to send one guy to orbit the Earth. We're going to send 500,000 people up there, and just like the pioneers that came across in covered wagons, they didn't know how they were going to survive, but they did.
 
 [01:25:57] Art Bell:  
 Yeah, well, it would be worth a shot. I mean, if it was actually either that or the true end of this version of the human race.

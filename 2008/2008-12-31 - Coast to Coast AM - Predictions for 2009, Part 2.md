@@ -1453,7 +1453,7 @@ Oh well. Okay. I can't put that down, as you know.
 Yeah, I know.
 
 [01:12:21] Art Bell:  
-But you said it, so there you have it. Thank you very much for the call, and you have a good night. The new year about ten minutes away from the West Coast, and speaking of the West Coast, West of the Rockies, you're on the air. Hello.
+But you said it, so there you have it. Thank you very much for the call, and you have a good night. The new year about 10 minutes away from the West Coast, and speaking of the West Coast, West of the Rockies, you're on the air. Hello.
 
 [01:12:34] Caller 26 (Tom):  
 Hello. This is Tom. Hi, Art. I've been listening since 1994.

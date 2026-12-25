@@ -1210,7 +1210,7 @@ Is that your book?
 No. Oh no.
 
 [01:22:00] Art Bell:  
-Okay. This person has been looking for this book for about twenty years, and they say fulfill a lifelong dream and tell me how in the hell I can get hold of this book.
+Okay. This person has been looking for this book for about 20 years, and they say fulfill a lifelong dream and tell me how in the hell I can get hold of this book.
 
 [01:22:12] Wayne Green:  
 Well, I found I had a copy. Somebody stole it, and I found another one just recently in an occult bookstore in Boulder, Colorado, right on the main walking street.

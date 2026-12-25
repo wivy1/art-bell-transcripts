@@ -2976,7 +2976,7 @@ The crop circle you're talking about.
 Yes.
 
 [03:30:28] Caller 33 (Steve):  
-You were saying something about the size of it earlier, and I had heard the little brief piece that I saw said that it was estimated to be five acres.
+You were saying something about the size of it earlier, and I had heard the little brief piece that I saw said that it was estimated to be 5 acres.
 
 [03:30:37] Art Bell:  
 Which one are you referring to?

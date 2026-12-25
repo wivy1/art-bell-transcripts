@@ -332,7 +332,7 @@ Well, I you know it's what we've you know we dug down 200 feet in Redding, Calif
 Cow urine.
 
 [00:30:07] Merle Haggard:  
-Yeah, because for two hundred years there's been cows wandering around up there, and you know if you have a small drought, and the water doesn't come to clean it out, then you wind up with the possibility of E. coli and all that. You know.
+Yeah, because for 200 years there's been cows wandering around up there, and you know if you have a small drought, and the water doesn't come to clean it out, then you wind up with the possibility of E. coli and all that. You know.
 
 [00:30:24] Art Bell:  
 So you don't you're not going to sell that water.
@@ -362,7 +362,7 @@ Oh, he never admitted the crime to anybody. He wrote two books while he was ther
 Huh? So he was a very bright man,
 
 [00:33:27] Merle Haggard:  
-And just you know he all he became an attorney while he was there. He was on death row, I think, for twelve years, and he educated himself, self-educated himself, and defended himself, and he hired attorneys to represent him outside. He wrote two books while he was there. And when I got to talk to him, you know, my questions were simple to him. He had like three or four weeks before he was to be executed. And, of course, I heard him talking over there and I hollered over to the vet and I said, "My name is Haggard. I'm up in the yard doing seven days for drunk." And I said, "What's your chances?" And he said, "Oh, no problem." He said, "I'm going to make the stay." And he did. He made that stay. He got a 60-day stay, and then he died. I think one more 60-day stay after I talked to him, like 120 days after meeting him. Well, they went 1031 morning. They shot the gas to him. And, you know, that's quite an experience to be among someone and having haven't spoken to someone who actually was exterminated.
+And just you know he all he became an attorney while he was there. He was on death row, I think, for 12 years, and he educated himself, self-educated himself, and defended himself, and he hired attorneys to represent him outside. He wrote two books while he was there. And when I got to talk to him, you know, my questions were simple to him. He had like three or four weeks before he was to be executed. And, of course, I heard him talking over there and I hollered over to the vet and I said, "My name is Haggard. I'm up in the yard doing seven days for drunk." And I said, "What's your chances?" And he said, "Oh, no problem." He said, "I'm going to make the stay." And he did. He made that stay. He got a 60-day stay, and then he died. I think one more 60-day stay after I talked to him, like 120 days after meeting him. Well, they went 1031 morning. They shot the gas to him. And, you know, that's quite an experience to be among someone and having haven't spoken to someone who actually was exterminated.
 
 [00:34:56] Art Bell:  
 Exterminated, yeah. What do you feel about the death penalty?
@@ -890,7 +890,7 @@ I like Bing Crosby. I like Bob Wills, and I liked Lefty Frizzell and Hank Willia
 Yeah, exactly right.
 
 [01:35:34] Merle Haggard:  
-I didn't like that, and I wanted when I went into the music business and started making records, I wanted my records to sound classy, and I wanted them to have style. And we've had a band for thirty two years, and we've we stayed in the in American country music charts for twenty four years.
+I didn't like that, and I wanted when I went into the music business and started making records, I wanted my records to sound classy, and I wanted them to have style. And we've had a band for 32 years, and we've we stayed in the in American country music charts for 24 years.
 
 [01:35:56] Art Bell:  
 Twenty four years.
@@ -1157,7 +1157,7 @@ She sort of came and met me. She came to a show, and that I was doing, in Lake S
 Wow. Well, how long ago was that?
 
 [02:00:04] Merle Haggard:  
-Oh, about it's been about twelve years.
+Oh, about it's been about 12 years.
 
 [02:00:07] Caller 1 (Melissa):  
 Oh my gosh. Well, anyway, I've enjoyed your music for so long, and another thing you said caught my attention. I sing and play guitar as well, and something about your cayenne pepper recipe really caught my attention. I was wondering what the recipe for that was.

@@ -446,7 +446,7 @@ John Anthony.
 Yeah, John Anthony West.
 
 [01:01:15] Graham Hancock:  
-That's about John Anthony West's wonderful work on the Sphinx, and John West is an individual to whom we should all pay credit because John was a lone voice crying in the wilderness for twenty years about the implications of the geological weathering patterns on the Sphinx, and John single handedly managed to mobilize the effort and the energy that got that geological study done, which proved that the Sphinx couldn't possibly have been built in 2,500 BC. That the erosion patterns alone demonstrate absolutely, objectively, that it's thousands of years older than that. And yes, so that that's *The Mystery of the Sphinx*, and it was first shown in 1993.
+That's about John Anthony West's wonderful work on the Sphinx, and John West is an individual to whom we should all pay credit because John was a lone voice crying in the wilderness for 20 years about the implications of the geological weathering patterns on the Sphinx, and John single handedly managed to mobilize the effort and the energy that got that geological study done, which proved that the Sphinx couldn't possibly have been built in 2,500 BC. That the erosion patterns alone demonstrate absolutely, objectively, that it's thousands of years older than that. And yes, so that that's *The Mystery of the Sphinx*, and it was first shown in 1993.
 
 [01:01:55] Caller 3 (Steve):  
 It reinforced the idea that behind the Egyptian sacred science was a complex understanding of you know number systems and you know geometry. And I I've been musing over the past year or so about the possibilities of a proportional symbolic relationship between the face on Mars.
@@ -988,7 +988,7 @@ No, you're absolutely you're absolutely correct. These when you go to these monu
 I have this horrible feeling, Graham, that when we and if we ever do learn the secrets held within the Sphinx, within the pyramids, we're going to discover that we've been doing it all the wrong way.
 
 [01:56:28] Graham Hancock:  
-I'm sure you're right, Art. I really completely agree with you on this. I think we've been doing it all the wrong way for two thousand years. I think that we've gone down a side track in the evolution of our consciousness. We've been held back. We've been delayed. We've been prevented by dark forces from moving along. And those dark forces are within ourselves. And it's up to us to overcome them. That we cannot hand over responsibility for this to any external force. It is up to us ourselves to realize the potential for beauty and truth that lies within us. And if we do not realise that potential, then we alone are responsible for it.
+I'm sure you're right, Art. I really completely agree with you on this. I think we've been doing it all the wrong way for 2,000 years. I think that we've gone down a side track in the evolution of our consciousness. We've been held back. We've been delayed. We've been prevented by dark forces from moving along. And those dark forces are within ourselves. And it's up to us to overcome them. That we cannot hand over responsibility for this to any external force. It is up to us ourselves to realize the potential for beauty and truth that lies within us. And if we do not realise that potential, then we alone are responsible for it.
 
 [01:57:13] Art Bell:  
 All right. First time caller line, you're on the air with Graham Hancock. Good morning.

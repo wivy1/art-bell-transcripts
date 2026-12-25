@@ -1313,7 +1313,7 @@ Indeed, and secondly, I wanted to point out that there's definitely going to be 
 Very popular
 
 [02:01:25] Caller 13:  
-Because they like the smart moves that he's playing, but they understand that if you go to war with NATO. If you go to war with the United States, Putin will be flat on his butt outside of the Kremlin in less than twelve hours. There's no way the Russian people would go along with that.
+Because they like the smart moves that he's playing, but they understand that if you go to war with NATO. If you go to war with the United States, Putin will be flat on his butt outside of the Kremlin in less than 12 hours. There's no way the Russian people would go along with that.
 
 [02:01:40] Art Bell:  
 Well, it would only take one insane moment. I'm not convinced that Putin is completely sane. Are you really?

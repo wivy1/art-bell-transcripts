@@ -1382,7 +1382,7 @@ Well, you know, I was so fortunate at the time that you know that I I published 
 Oh.
 
 [01:46:04] Lori Toye:  
-It's about four feet by three feet. More difficult to frame. It's more for people to take a look at and to get an idea of what is going to happen on a global scale. But it's a beautiful map too.
+It's about 4 feet by 3 feet. More difficult to frame. It's more for people to take a look at and to get an idea of what is going to happen on a global scale. But it's a beautiful map too.
 
 [01:46:16] Art Bell:  
 All right. Wildcard line, you're on the air with Lori Toye. Good morning.

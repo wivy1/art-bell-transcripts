@@ -172,7 +172,7 @@ So that-
 Very quickly,
 
 [00:25:01] Jonathan Reed:  
-Yeah, extremely quickly, so that all I could barely see was the outline. But my dog, it appeared to me at first that my dog had this thing by the arm, and I yelled, "Susie, let go!" And then I realized, and this is what everyone needs to try to remember: from the second that I first stepped down to see this scene, it was approximately ten seconds.
+Yeah, extremely quickly, so that all I could barely see was the outline. But my dog, it appeared to me at first that my dog had this thing by the arm, and I yelled, "Susie, let go!" And then I realized, and this is what everyone needs to try to remember: from the second that I first stepped down to see this scene, it was approximately 10 seconds.
 
 [00:25:34] Art Bell:  
 Right, and a lot of times in real life, when something this incredible is happening to you, time kind of slows down.
@@ -412,7 +412,7 @@ Thank you, Art.
 You don't have a weak heart. I take it.
 
 [00:43:47] Jonathan Reed:  
-Actually, I've had two heart attacks in the last ten years.
+Actually, I've had two heart attacks in the last 10 years.
 
 [00:43:51] Art Bell:  
 You do have a weak heart. Okay, but this was '96.
@@ -466,7 +466,7 @@ And when I touched it, that humming changed.
 Right.
 
 [00:46:14] Jonathan Reed:  
-That gave me the indication that you know this was somehow generating this sound, and it was so obscure to see this thing in the middle of the woods, so out of place, but yet hanging two feet above the ground, not hovering, and I need to really reference that it was not moving a fraction of an inch.
+That gave me the indication that you know this was somehow generating this sound, and it was so obscure to see this thing in the middle of the woods, so out of place, but yet hanging 2 feet above the ground, not hovering, and I need to really reference that it was not moving a fraction of an inch.
 
 [00:46:40] Art Bell:  
 Right.

@@ -3497,7 +3497,7 @@ But what was interesting? Some of them would repeat themselves on the opposite s
 Huh.
 
 [03:22:02] David Adair:  
-So I thought that was interesting, and even one of the senators asked me about it and what I thought it was, and he was believing it was some kind of message or something. I said, No, I've seen these grouping of numbers before, and my gut feeling, ours, since I was a jet engine designer for ten years, I think they're serial numbers. They were part numbers.
+So I thought that was interesting, and even one of the senators asked me about it and what I thought it was, and he was believing it was some kind of message or something. I said, No, I've seen these grouping of numbers before, and my gut feeling, ours, since I was a jet engine designer for 10 years, I think they're serial numbers. They were part numbers.
 
 [03:22:20] Art Bell:  
 Serial numbers.

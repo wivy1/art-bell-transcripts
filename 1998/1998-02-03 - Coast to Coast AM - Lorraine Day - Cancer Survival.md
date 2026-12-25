@@ -128,7 +128,7 @@ No, I have never retired.
 Well, well, in other words, you're not working in San Francisco in that very stressful position anymore, right?
 
 [00:12:23] Lorraine Day:  
-Well, I was working night and day. I lived on about four hours sleep a night for twenty years. I was not working at night anymore, but I was working a very heavy load. I was on the air doing a lot of confrontational things on the AIDS virus because I was a pariah to the news media in general.
+Well, I was working night and day. I lived on about four hours sleep a night for 20 years. I was not working at night anymore, but I was working a very heavy load. I was on the air doing a lot of confrontational things on the AIDS virus because I was a pariah to the news media in general.
 
 [00:12:46] Art Bell:  
 I know.
@@ -406,7 +406,7 @@ My name is Troy, and I'm in Minneapolis.
 Hi, Troy.
 
 [00:40:29] Caller 1 (Troy):  
-How you doing? Longtime listener, first time caller. I wanted to ask Dr. Day if she has heard of a Dr. Richard Schulze. He spent twenty years doing nothing but healing terminally ill patients.
+How you doing? Longtime listener, first time caller. I wanted to ask Dr. Day if she has heard of a Dr. Richard Schulze. He spent 20 years doing nothing but healing terminally ill patients.
 
 [00:40:43] Lorraine Day:  
 Yes, I have.

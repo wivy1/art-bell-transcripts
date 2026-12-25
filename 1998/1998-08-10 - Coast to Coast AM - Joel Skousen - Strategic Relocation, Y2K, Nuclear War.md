@@ -1646,7 +1646,7 @@ That's not true. That's not true. That's a real misnomer. Nuclear warfare, in fa
 Those were virtually firecrackers compared to the megatonnage we have now, with multiple reentry warheads.
 
 [02:06:49] Joel Skousen:  
-So we can move the criteria out another ten miles. But what I'm still saying, it's amazing. You can take all of the nuclear weapons on this earth and throw them at Mount St. Helens. You will not do as much damage to that mountain as that one volcano did.
+So we can move the criteria out another 10 miles. But what I'm still saying, it's amazing. You can take all of the nuclear weapons on this earth and throw them at Mount St. Helens. You will not do as much damage to that mountain as that one volcano did.
 
 [02:07:03] Art Bell:  
 All right, east of the Rockies, you're on the air with Joel Skousen. Hi. Hello. Hello. Hello. Yeah. Yes, speak.

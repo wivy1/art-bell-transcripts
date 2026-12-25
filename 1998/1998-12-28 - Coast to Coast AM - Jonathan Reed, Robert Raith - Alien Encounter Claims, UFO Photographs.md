@@ -448,7 +448,7 @@ At that point, probably about ten or fifteen minutes.
 At which point, I take it you returned to the area of the creature that you had hit.
 
 [00:27:59] Jonathan Reed:  
-I sat back down on the ground, trying to again keep from being dizzy and throwing up. I made my way back about another forty feet back to where my pack was, and grabbed in my pack. I did have some water. I took some water. At that point, I walked back to where the creature was, where Susie was. At this point realizing that I had killed something, and it wasn't a child. My dog was nowhere to be found.
+I sat back down on the ground, trying to again keep from being dizzy and throwing up. I made my way back about another 40 feet back to where my pack was, and grabbed in my pack. I did have some water. I took some water. At that point, I walked back to where the creature was, where Susie was. At this point realizing that I had killed something, and it wasn't a child. My dog was nowhere to be found.
 
 [00:28:40] Art Bell:  
 There were no signs of movement from the creature at all.
@@ -1495,7 +1495,7 @@ We believe it's a controller device, something that links the alien to the obeli
 Holy smokes, Doctor! When and where did you recover this? This is new information, so this requires a couple of questions.
 
 [01:20:21] Jonathan Reed:  
-I picked that up when I rolled up the extraterrestrial in the thermal blanket. It was laying about two or three feet away from his body. At that point, I had no idea what it was. I just grabbed that, threw it in the thermal blanket.
+I picked that up when I rolled up the extraterrestrial in the thermal blanket. It was laying about 2 or 3 feet away from his body. At that point, I had no idea what it was. I just grabbed that, threw it in the thermal blanket.
 
 [01:20:39] Art Bell:  
 Oh my God! So you've got so and somehow you have managed to preserve that. You've done-
@@ -1642,7 +1642,7 @@ Okay, they were again. They were encapsulated in this fabric, this black skin su
 Right. Exactly right. And you, when you tried to cut into this,
 
 [01:30:12] Jonathan Reed:  
-When I tried to cut into the material on the surface at the neck, I made an incision about three or four inches, and within a second, it started to adhere itself together, almost like a zipper closing.
+When I tried to cut into the material on the surface at the neck, I made an incision about 3 or 4 inches, and within a second, it started to adhere itself together, almost like a zipper closing.
 
 [01:30:29] Art Bell:  
 Caller.

@@ -2374,7 +2374,7 @@ I was at DEF CON conference this last weekend. Right, Captain. So was my buddy S
 Do I do I sense we have adversaries here?
 
 [01:46:23] Caller 6 (Dark Knight):  
-Yeah. Well, I guess you could say so. Hard. I'm a big listener of you, but Captain, my main thing is, why is your ego so big after thirty years? Seven and I both asked you that.
+Yeah. Well, I guess you could say so. Hard. I'm a big listener of you, but Captain, my main thing is, why is your ego so big after 30 years? Seven and I both asked you that.
 
 [01:46:35] Art Bell:  
 Well, wait a minute. No, I've said more. I've said more grandiose things about him than he said about himself.

@@ -2522,7 +2522,7 @@ Yeah, I faxed you something.
 Was that was that you? You hear the beating of wings when you're asleep or almost asleep?
 
 [03:25:23] Caller 47:  
-No, not it. It no. This has actually happened about maybe five or six times over the last ten years.
+No, not it. It no. This has actually happened about maybe five or six times over the last 10 years.
 
 [03:25:29] Art Bell:  
 Have you on each occasion gone outside to make sure it wasn't a giant flock migrating over your house? In other words, they. No,

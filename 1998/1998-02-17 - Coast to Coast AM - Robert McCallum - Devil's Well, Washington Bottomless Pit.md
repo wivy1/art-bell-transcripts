@@ -92,7 +92,7 @@ No dye came out in the lake adjacent to the hole.
 So it's. Yeah. How could that be?
 
 [00:03:17] Robert McCallum:  
-Well, I don't know, but dye did come out in Fan Lake, which is about, according to my official USGS map right here in front of me, is about 2 miles away. And it also came out in Quail Lake, which is about four miles away.
+Well, I don't know, but dye did come out in Fan Lake, which is about, according to my official USGS map right here in front of me, is about 2 miles away. And it also came out in Quail Lake, which is about 4 miles away.
 
 [00:03:34] Art Bell:  
 Oh wow!
@@ -182,7 +182,7 @@ Well, you know, we have active volcanoes in the area. We have a lot of mountains
 No, the temperature of the water that might tell you something. It would seem as you go down. Was anybody able to measure, as they drop something, the temperature of the water as you go down?
 
 [00:06:27] Robert McCallum:  
-I don't think so. No, the water would probably be so cold because the surrounding mountains are like is some of the oldest rock in the world, is what I understand. They're shale, and if you dig down into them with a backhoe, you could dig about three feet down and still find ice in the middle of August.
+I don't think so. No, the water would probably be so cold because the surrounding mountains are like is some of the oldest rock in the world, is what I understand. They're shale, and if you dig down into them with a backhoe, you could dig about 3 feet down and still find ice in the middle of August.
 
 [00:06:55] Art Bell:  
 Wow!

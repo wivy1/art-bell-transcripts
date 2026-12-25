@@ -44,7 +44,7 @@ Yeah, as as far as we know, we don't have the official reports from the Los Ange
 Okay, and these were remains that were found near the site, I guess, where he made his 911 call.
 
 [00:07:07] Kathy Kramer:  
-Yes, huh. In the the area within about I'd say three or four miles.
+Yes, huh. In the the area within about I'd say 3 or 4 miles.
 
 [00:07:14] Art Bell:  
 Of that, well then I can imagine why you would think that that might have been it. But anyway, that turned up to be a dead end.
@@ -298,7 +298,7 @@ Business involvements, you know, different things.
 Yeah, yeah, that kind of thing.
 
 [00:28:51] Edward A. Dames:  
-That is the kind of thing I mean, as well as others, and that I don't want to go into. But very very pertinent to to solving the case. There's something that's also important that I that I need to make clear, dear Miss Kramer. I know that you believe that your brother should have been subject to an all points bulletin by virtue of the work he was doing. I used to hire people like your brother. I employed them in in technology operations. So let me explain to you why, if if you if you desire, why your brother was not, why the the FBI and other agencies were not hot on the trail of your brother when he turned up missing. It's because of his clearance levels. He did not have a high enough clearance. Although he was involved in an extremely important science to the military industrial community, the community that I used to belong to, very important science. He was not privy to how that science was applied at the technology levels in a program. you might have deduced how his science was was engineered into certain technologies, but he was never privy to the actual weapon systems, which are very very secret. And your brother did not have access to that. If he did, within twenty four hours, the FBI would have been looking for him as well as other agencies. And that's the reason that they did not pursue him more forcefully.
+That is the kind of thing I mean, as well as others, and that I don't want to go into. But very very pertinent to to solving the case. There's something that's also important that I that I need to make clear, dear Miss Kramer. I know that you believe that your brother should have been subject to an all points bulletin by virtue of the work he was doing. I used to hire people like your brother. I employed them in in technology operations. So let me explain to you why, if if you if you desire, why your brother was not, why the the FBI and other agencies were not hot on the trail of your brother when he turned up missing. It's because of his clearance levels. He did not have a high enough clearance. Although he was involved in an extremely important science to the military industrial community, the community that I used to belong to, very important science. He was not privy to how that science was applied at the technology levels in a program. you might have deduced how his science was was engineered into certain technologies, but he was never privy to the actual weapon systems, which are very very secret. And your brother did not have access to that. If he did, within 24 hours, the FBI would have been looking for him as well as other agencies. And that's the reason that they did not pursue him more forcefully.
 
 [00:30:28] Art Bell:  
 That makes sense, Kathy.
@@ -1677,7 +1677,7 @@ And another another interesting thing about this particular species of of algae,
 And
 
 [02:35:39] Edward A. Dames:  
-Change it, perhaps make it taste better or increase the the protein percentage. Right now, it has naturally occurring chlorella has about 2 to 3% protein, which means you have to eat a lot of it to to eat ten grams a day, which is generally an average to sustain a human being, and that's that's a lot of algae. If you genetically engineer it to produce more protein, maybe we can get away with eating less of it.
+Change it, perhaps make it taste better or increase the the protein percentage. Right now, it has naturally occurring chlorella has about 2 to 3% protein, which means you have to eat a lot of it to to eat 10 grams a day, which is generally an average to sustain a human being, and that's that's a lot of algae. If you genetically engineer it to produce more protein, maybe we can get away with eating less of it.
 
 [02:36:07] Art Bell:  
 Would we be healthier people if that's all we were eating? In other words, it would sustain us with enough nutrition. Would it actually make us healthier?

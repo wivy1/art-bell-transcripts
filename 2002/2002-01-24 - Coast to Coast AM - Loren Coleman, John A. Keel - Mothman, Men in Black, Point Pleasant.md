@@ -386,7 +386,7 @@ Not as far as I know.
 Of course, then I guess they wouldn't be witnesses. Right. They'd just be dead.
 
 [00:45:56] Loren Coleman:  
-In 1977, in Illinois, of course, you have the classic case of in Lawndale, Illinois, of young man Marlon Lowe, who was picked up by one of these things and carried for ten feet. But in Illinois, of course, they're called Thunderbirds, so it's just a special name of Mothman that's kept Mothman kind of in a different place.
+In 1977, in Illinois, of course, you have the classic case of in Lawndale, Illinois, of young man Marlon Lowe, who was picked up by one of these things and carried for 10 feet. But in Illinois, of course, they're called Thunderbirds, so it's just a special name of Mothman that's kept Mothman kind of in a different place.
 
 [00:46:18] Art Bell:  
 Well, Mothman almost sounds like a comic book hero.
@@ -1208,7 +1208,7 @@ Then we had also we had phantom photographers who would drive up and photograph 
 That's spooky. That is really that's really spooky. Do you have any best guess about what they were?
 
 [01:52:44] John A. Keel:  
-There again, I don't know, because I put out the word to all the police up and down the Ohio Valley to watch out for these guys, and sometimes I would miss them by ten minutes, and they would disappear somewhere. And eventually, you know, this built up into the Men in Black lore, and they finally made a comedy out of it in the movies. There's another Men in Black movie coming up this year.
+There again, I don't know, because I put out the word to all the police up and down the Ohio Valley to watch out for these guys, and sometimes I would miss them by 10 minutes, and they would disappear somewhere. And eventually, you know, this built up into the Men in Black lore, and they finally made a comedy out of it in the movies. There's another Men in Black movie coming up this year.
 
 [01:53:17] Art Bell:  
 Yeah, it's not all comedy, though. Believe me.

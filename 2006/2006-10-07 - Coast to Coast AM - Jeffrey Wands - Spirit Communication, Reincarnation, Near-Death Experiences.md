@@ -335,7 +335,7 @@ Seoul.
 And in both places he's going to talk about the North Korean.
 
 [00:35:49] Art Bell:  
-Well, I can't blame the Japanese, sir. I mean, my God, if I mean look back at what happened in 1962 when the Russians decided they were going to put a short and medium-range ballistic missiles armed with nukes in Cuba, aimed at us, what ninety miles away?
+Well, I can't blame the Japanese, sir. I mean, my God, if I mean look back at what happened in 1962 when the Russians decided they were going to put a short and medium-range ballistic missiles armed with nukes in Cuba, aimed at us, what 90 miles away?
 
 [00:36:08] Caller 7:  
 Right.

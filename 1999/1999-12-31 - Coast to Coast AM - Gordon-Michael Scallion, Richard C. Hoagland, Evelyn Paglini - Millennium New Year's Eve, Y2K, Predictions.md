@@ -604,7 +604,7 @@ How many? How many? Well, it won't take that many. As you point out, we lost one
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:18:13] Art Bell:  
-A special marathon New Year's Eve edition. We're about twenty five minutes now from the arrival of the new millennium on the East Coast. Times Square is packed, as are many other cities up and down the East Coast, and we shall see. I've got Gordon Michael Scallion here. A rare opportunity to interview Gordon, and we will continue with that in a moment. Also, a very rare opportunity for you to call the C. Crane Company right now. They are there on New Year's Eve, and they're going to be there until midnight Pacific time. Midnight Pacific time, three a.m. in the East. They're actually there right now. So far, we have advertised the Zeit atomic clock. These are all special sales tonight only $59.95. The BayGen Classic Radio, you know the BayGen with a light $109.95, and now the Sangean ATS-909 AM/FM shortwave radio. Now you were hearing Gordon a few moments ago talking about the increasing sunspot cycle. Indeed, it's getting really wild out there on shortwave, and I mean wild. And the best shortwave radio in the world, the best portable, without any doubt, is the ATS-909. Normally, $259.95. Tonight, $239.95. It covers everything from below broadcast band to thirty megahertz, in continuous coverage. Superb selectivity and sensitivity. And it's just it it's a. It comes with a shortwave antenna. By the way, it really works. AC adapter, carrying case, one year warranty. This is the big one with regard to shortwave. You'll find me frequently on 3885 lower sideband, you'll hear me with the Sangean. Believe me. So tonight only $239.95, C. Crane Company on duty. That's where they're going to bring in the new year. That's their company. So call them at 1-800-522-8863. You can call them right now because they're there right now for any of the items I've mentioned. 1-800-522-8863.
+A special marathon New Year's Eve edition. We're about 25 minutes now from the arrival of the new millennium on the East Coast. Times Square is packed, as are many other cities up and down the East Coast, and we shall see. I've got Gordon Michael Scallion here. A rare opportunity to interview Gordon, and we will continue with that in a moment. Also, a very rare opportunity for you to call the C. Crane Company right now. They are there on New Year's Eve, and they're going to be there until midnight Pacific time. Midnight Pacific time, three a.m. in the East. They're actually there right now. So far, we have advertised the Zeit atomic clock. These are all special sales tonight only $59.95. The BayGen Classic Radio, you know the BayGen with a light $109.95, and now the Sangean ATS-909 AM/FM shortwave radio. Now you were hearing Gordon a few moments ago talking about the increasing sunspot cycle. Indeed, it's getting really wild out there on shortwave, and I mean wild. And the best shortwave radio in the world, the best portable, without any doubt, is the ATS-909. Normally, $259.95. Tonight, $239.95. It covers everything from below broadcast band to thirty megahertz, in continuous coverage. Superb selectivity and sensitivity. And it's just it it's a. It comes with a shortwave antenna. By the way, it really works. AC adapter, carrying case, one year warranty. This is the big one with regard to shortwave. You'll find me frequently on 3885 lower sideband, you'll hear me with the Sangean. Believe me. So tonight only $239.95, C. Crane Company on duty. That's where they're going to bring in the new year. That's their company. So call them at 1-800-522-8863. You can call them right now because they're there right now for any of the items I've mentioned. 1-800-522-8863.
 
 [01:22:02] Art Bell:  
 Well,
@@ -625,7 +625,7 @@ So have I.
 And, so you know, but it wouldn't matter even if you had a couple of degrees.
 
 [01:22:54] Art Bell:  
-Well, what I've seen, what I've seen, what I've noted on the show, Gordon, is kind of a drift. It'll drift seven degrees or so, and then it it'll come back.
+Well, what I've seen, what I've seen, what I've noted on the show, Gordon, is kind of a drift. It'll drift 7 degrees or so, and then it it'll come back.
 
 [01:23:03] Gordon-Michael Scallion:  
 Mhm.
@@ -727,7 +727,7 @@ Yeah, as we get as you get closer to an event, you can get a roomful of intuitiv
 Well, that's an interesting possible close in future for us. The next question everybody asks is: So what do I do if I think this scenario is one that will play out? Do I protect myself? Do I go out and say, "Whatever happens, happens"? Take me, Lord, or do I do you leave it to everybody's gut feeling? What do you
 
 [01:34:21] Gordon-Michael Scallion:  
-Do? Well, you know, probably nobody has had as much feedback on on this type of work than I have and seen as much as I've seen. You know, this has been over. This is my twentieth year. In December, in fact, as of yesterday, it was twenty years since I received my first, you know, image. So I played these out. What I did, you know, I finally. I went through phases myself. The first phase was not to tell anybody anything.
+Do? Well, you know, probably nobody has had as much feedback on on this type of work than I have and seen as much as I've seen. You know, this has been over. This is my twentieth year. In December, in fact, as of yesterday, it was 20 years since I received my first, you know, image. So I played these out. What I did, you know, I finally. I went through phases myself. The first phase was not to tell anybody anything.
 
 [01:34:53] Unknown Speaker 7:  
 Sure.
@@ -987,7 +987,7 @@ And and I understand that even that class is going to be discontinued.
 Ah, that's right. It's all done by fellow hams now. Yeah. So things are rapidly changing, and they're trying to do this to draw people back into ham radio. And I hope they do it because we need a technical base in this country. People who know how to do things beyond pulling out one black box and putting in another black box to fix what's wrong. That's not a real technician. Right.
 
 [02:03:39] Gordon-Michael Scallion:  
-Well, although any time there's a hurricane, a flood, a cyclone, a natural disaster of any type, you will find a ham there with his radio relaying messages. That's one of the you know I've been involved with the civil defense for for thirty years, and that's one of the parts of ham radio that I always felt very good about. I felt that was a contribution that I could make. You know, so my station is here for our
+Well, although any time there's a hurricane, a flood, a cyclone, a natural disaster of any type, you will find a ham there with his radio relaying messages. That's one of the you know I've been involved with the civil defense for for 30 years, and that's one of the parts of ham radio that I always felt very good about. I felt that was a contribution that I could make. You know, so my station is here for our
 
 [02:04:05] Art Bell:  
 Town if they need it. That's right, as is mine. A lot of hams are of course standing by tonight. All right, we're going to break here, and when we come back, I'm going to open up the phone lines for Gordon Michael Scallion. So if you have a question for our nation's premier intuitive, that's what we're going to do when we come back. Gordon Michael Scallion here tonight.
@@ -2508,7 +2508,7 @@ Boy, think about it. Our oldies are now really getting old.
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [03:41:22] Art Bell:  
-Good morning, everybody. We are greeting the new year, the new millennium, and we're doing it all together. And it's kind of neat. So stick with us. Are we out of the woods entirely yet? No, not entirely. But things are going pretty well. The Sangean DT-200V is really, really, really cool radio. It's about the size of a pack of cigarettes. It's a black in color, beautiful. It's got a white digital display. It operates on two AA batteries and goes and goes and goes and goes until the Energizer Bunny's on his back with all fours in the air. I mean, this sucker really goes. It has. It has the most amazing AM sensitivity for something this size that you've ever seen in your whole life. It rivals big radios. It has FM. With FM stereo, it has television audio channels 2 through 13. It has 19 memory presets. You know, it's a shirt pocket kind of radio, but it is mwah. Normally it's $64.95. But for the next twenty three minutes, you can get it for $54.95. In fact, you've got to call the C. Crane Company. They're going to close at midnight tonight, Pacific time. That's twenty three minutes from now, so you can call and get the Sangean DT-200V right now. You can get the CC recorder, all at bargain prices. You can get the CC radio, the CC Expedition Light, the ATS-909, the BayGen Classic radio, and of course the Zeit atomic clock. All of these things you can get for the next twenty three minutes at a bargain price. When I say a bargain price, I really mean either that or a bargain deal. They've got something going with everything. The number to call is 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company. They're still there. They're up right now, and they await your call.
+Good morning, everybody. We are greeting the new year, the new millennium, and we're doing it all together. And it's kind of neat. So stick with us. Are we out of the woods entirely yet? No, not entirely. But things are going pretty well. The Sangean DT-200V is really, really, really cool radio. It's about the size of a pack of cigarettes. It's a black in color, beautiful. It's got a white digital display. It operates on two AA batteries and goes and goes and goes and goes until the Energizer Bunny's on his back with all fours in the air. I mean, this sucker really goes. It has. It has the most amazing AM sensitivity for something this size that you've ever seen in your whole life. It rivals big radios. It has FM. With FM stereo, it has television audio channels 2 through 13. It has 19 memory presets. You know, it's a shirt pocket kind of radio, but it is mwah. Normally it's $64.95. But for the next 23 minutes, you can get it for $54.95. In fact, you've got to call the C. Crane Company. They're going to close at midnight tonight, Pacific time. That's 23 minutes from now, so you can call and get the Sangean DT-200V right now. You can get the CC recorder, all at bargain prices. You can get the CC radio, the CC Expedition Light, the ATS-909, the BayGen Classic radio, and of course the Zeit atomic clock. All of these things you can get for the next 23 minutes at a bargain price. When I say a bargain price, I really mean either that or a bargain deal. They've got something going with everything. The number to call is 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company. They're still there. They're up right now, and they await your call.
 
 [03:44:12] Art Bell:  
 Now, what would the new millennium be without hearing from the pagan side of things, I know a real witch. You heard her before. Her name is Evelyn Paglini, and here she is, Evelyn. Hi.
@@ -3237,7 +3237,7 @@ In Other words, you agree with what you Heard?
 Yes, sir. We've been listening to you since the the minute you came on. We do. My wife and I listen to you every night.
 
 [04:14:32] Art Bell:  
-This is going to Be my first eight hour programs. I used to do six hour programs as a matter of course for about ten years.
+This is going to Be my first eight hour programs. I used to do six hour programs as a matter of course for about 10 years.
 
 [04:14:39] Caller 25 (Doug):  
 Yes, sir.
@@ -4557,10 +4557,7 @@ Hi, Art.
 Hello.
 
 [04:47:26] Caller 39:  
-Oh,
-
-[04:47:27] Caller 39:  
-I got. I actually got through.
+Oh, my God. I actually got through.
 
 [04:47:28] Art Bell:  
 Yeah. Well, let's see. Where are you?
@@ -5483,7 +5480,7 @@ Anyway, that's the same Ramona, by the way, who just bopped me on the head for l
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [05:37:45] Art Bell:  
-That's for Hawaii. Welcome to the new millennium, Hawaii, and I guess the islands, the Tahitian Islands. Welcome to the new millennium. There's just one more to go now, Samoa, and we'll close it out. That's all the way around the globe, and that's in about fifty minutes, Samoa. In about fifty minutes.
+That's for Hawaii. Welcome to the new millennium, Hawaii, and I guess the islands, the Tahitian Islands. Welcome to the new millennium. There's just one more to go now, Samoa, and we'll close it out. That's all the way around the globe, and that's in about 50 minutes, Samoa. In about 50 minutes.
 
 [05:38:07] Art Bell:  
 So we've kind of taken it all the way around. Well, not all the way around, but the majority of it anyway. Back to the lines. We're taking predictions, and I guess I better read a few more of them to you. Now let's see. We finished up that page. All right, 79 was that a Cassini probe would re-enter the Earth on August 17th. Bonk! Thank God it did not. Number 80. A computer company assets will be frozen. Not that I'm aware of. That's a bonk. Number 81. Governor Ventura body slams opponent. Ding ding ding ding ding. He sure did. Number 80, and that was impossible then. Number 82: strong evidence for E.T.s. Well, you know me. I'm going to ding that one. Ding, ding, ding. There have been a number of things that would I would consider strong evidence. Number 83: that I will have the opportunity to interview Neil Diamond. Well, I didn't interview him on the air, but in fact, I met him in person during the year. So I'm going to give that a ding. Ding, ding, ding, ding. I got a picture with him too. Number 84. I'm not going to give on the air. Number 85, on September 12th, the King of Terror will arrive.
@@ -5729,10 +5726,7 @@ Well, I guess Anchorage is increasing pretty much, but up here in Fairbanks, it 
 Well, I would really like to come back to Alaska, and I told my wife I wanted to come to Alaska, and she said, " Well, fine, buy a fur coat, and if you buy me a fur coat, I'll go. And so I bought her a fur coat, and I really ought to book a flight up to Fairbanks.
 
 [05:49:37] Caller 49 (Chris):  
-Oh,
-
-[05:49:38] Caller 49 (Chris):  
-You ought to, especially around actually later this month or early in February.
+Oh, you ought to, especially around actually later this month or early in February.
 
 [05:49:43] Art Bell:  
 You'd have that
@@ -6363,7 +6357,7 @@ Well, thank you, Art, and it's great it's great talking to you, and keep it up.
 Well, listen, tell everybody from the middle of nowhere. Good night, because
 
 [06:18:01] Caller 59 (Ron):  
-The show. Well, you know we we were going to have a big New Year's party tonight, but everybody had to cancel because it was too cold for the snow machines and the dog sleds tonight. So, that's true. We were going to have a log cabin party about fifteen miles from here, and my friends Bill and Cheryl canceled out.
+The show. Well, you know we we were going to have a big New Year's party tonight, but everybody had to cancel because it was too cold for the snow machines and the dog sleds tonight. So, that's true. We were going to have a log cabin party about 15 miles from here, and my friends Bill and Cheryl canceled out.
 
 [06:18:16] Art Bell:  
 Well, tell them good night.

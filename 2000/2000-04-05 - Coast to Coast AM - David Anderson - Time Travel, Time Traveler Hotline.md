@@ -2567,7 +2567,7 @@ Yeah, absolutely. Michael Talbot, was that Michael Talbot?
 Yes, that's his name.
 
 [02:53:31] David Anderson:  
-Yes, the holographic universe. Yeah. What's interesting is when you look at it, like the Alain Aspect experiments that came out of France that showed that this connection, a faster than light connection between information and energy in the universe, truly does exist. Think about it though. Look at the Navajo Indians and look at some of the Buddhist and Taoists who have been preaching this for two thousand years. Are we simply rediscovering ancient wisdom?
+Yes, the holographic universe. Yeah. What's interesting is when you look at it, like the Alain Aspect experiments that came out of France that showed that this connection, a faster than light connection between information and energy in the universe, truly does exist. Think about it though. Look at the Navajo Indians and look at some of the Buddhist and Taoists who have been preaching this for 2,000 years. Are we simply rediscovering ancient wisdom?
 
 [02:53:54] Caller 12:  
 Yes.

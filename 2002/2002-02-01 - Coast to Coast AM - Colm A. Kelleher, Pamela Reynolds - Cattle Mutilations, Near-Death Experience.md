@@ -23,7 +23,7 @@ Well, it seems like it's been very, very busy up there. We actually started gett
 So a fairly specific area, Colm.
 
 [00:06:23] Colm Kelleher:  
-Yes, there's a. There are three towns actually that seem to be the epicenter, and one of them is called Dupuyer. There's a second one called Valier, and the third one called Conrad. They form a triangle, and they're all about eighty miles to a hundred miles northwest of Great Falls, Montana. And now you probably remember we had talked before on the show, about probably fifty to seventy mutilations in the '70s that were centered around Great Falls, Montana. That's right, Malmstrom Air Force Base, a forty mile radius around there. Well, these the epicenter of this mutilation wave seems to be about eighty miles northwest of where the main action was happening in the 1970s. And they all seem to have the same MO. In other words, most of the animals that we've heard about have their the tissue and the hide from the jaw has been stripped. One of the eyes and one of the ears is gone. Usually, the genitals and the rear end. So it's a standard MO. And one of the interesting parts of the first mutilation that happened was it also happened to be the freshest, and the law enforcement people were very very cooperative with us because
+Yes, there's a. There are three towns actually that seem to be the epicenter, and one of them is called Dupuyer. There's a second one called Valier, and the third one called Conrad. They form a triangle, and they're all about eighty miles to a hundred miles northwest of Great Falls, Montana. And now you probably remember we had talked before on the show, about probably fifty to seventy mutilations in the '70s that were centered around Great Falls, Montana. That's right, Malmstrom Air Force Base, a forty mile radius around there. Well, these the epicenter of this mutilation wave seems to be about 80 miles northwest of where the main action was happening in the 1970s. And they all seem to have the same MO. In other words, most of the animals that we've heard about have their the tissue and the hide from the jaw has been stripped. One of the eyes and one of the ears is gone. Usually, the genitals and the rear end. So it's a standard MO. And one of the interesting parts of the first mutilation that happened was it also happened to be the freshest, and the law enforcement people were very very cooperative with us because
 
 [00:07:41] Art Bell:  
 Who usually calls these in? Is it the rancher who owns the cattle usually?
@@ -287,7 +287,7 @@ One of those animals had its left eye cored out, and the eyeball, in pristine co
 A ritual. All right. Now back to the thing that really bothers me. What does law enforcement say about the lack of any human artifact, you know, as in footprint or activity, or I mean, throughout the history of these mutilations, nobody's ever been caught and prosecuted, far as I know, right?
 
 [00:31:18] Colm Kelleher:  
-That's correct. And we've talked to FBI agents, we've talked to law enforcement people, and they all say that it's just really unusual to go thirty years, you know, multiple cases, hundreds, possibly even thousands of animals have gone down and been mutilated over the last thirty years, and not a single person has been caught or charged. They've investigated all of the low level cults, you know, the chickens and goats kind of people, right in the locales,
+That's correct. And we've talked to FBI agents, we've talked to law enforcement people, and they all say that it's just really unusual to go thirty years, you know, multiple cases, hundreds, possibly even thousands of animals have gone down and been mutilated over the last 30 years, and not a single person has been caught or charged. They've investigated all of the low level cults, you know, the chickens and goats kind of people, right in the locales,
 
 [00:31:51] Art Bell:  
 Right.
@@ -1616,7 +1616,7 @@ Pun intended, I guess. Pam, I want to tell you about a quick experience I had be
 Very cool.
 
 [01:34:18] Art Bell (recording):  
-It was very cool, and it, you know, I was working at the time six days a week, thirty hours on the air every week.
+It was very cool, and it, you know, I was working at the time six days a week, 30 hours on the air every week.
 
 [01:34:26] Pamela Reynolds (recording):  
 Whoa!

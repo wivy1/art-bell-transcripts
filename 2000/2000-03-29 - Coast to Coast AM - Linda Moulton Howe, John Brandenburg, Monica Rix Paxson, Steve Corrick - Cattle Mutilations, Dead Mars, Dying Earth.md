@@ -212,7 +212,7 @@ There was quite a number of what they called cattle mutilation all over the high
 And the current place where there have been these calf deaths in Brothers, Oregon, is only about ten miles from Sand Springs.
 
 [00:27:40] Dwain Wright (recording):  
-Yes, it's a crow flies about ten miles across the desert. Sand Springs was a watering station where they had large watering troughs. And an old rancher lived in a small travel trailer in the forest and trees to kind of overwatch open range herds and to keep the water tanks full.
+Yes, it's a crow flies about 10 miles across the desert. Sand Springs was a watering station where they had large watering troughs. And an old rancher lived in a small travel trailer in the forest and trees to kind of overwatch open range herds and to keep the water tanks full.
 
 [00:28:07] Linda Moulton Howe (recording):  
 So tell us exactly what was happening that day and what you first found in the ground before you talked to that cowboy.

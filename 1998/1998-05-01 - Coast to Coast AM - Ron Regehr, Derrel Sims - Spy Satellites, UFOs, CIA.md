@@ -2253,7 +2253,7 @@ Well, this would indicate to me that they had the idea that there was a threat t
 Again, I was in the military, and the mentality worries me a little bit. And now I'm coming back to the fact that we do appear to be shooting at these things. Now, check me if I'm wrong here, but just casual thinking has brought to me the following, and that is that if they are here, they are here from light years or dimensions or whatever we want to imagine away. Meaning they have technology we cannot even begin to imagine. Now shooting at these people would seem to me to be a poorly constructed idea, generally one that you would expect from the military, but poorly constructed. And if, in fact, they are real, it's liable to end up with something terrible happening to us.
 
 [02:16:43] Derrel Sims:  
-Could we reverse that? In UFO Danger Zone, an excellent book by Bob Pratt, we find for nearly thirty years UFOs doing the same things to human beings in the Amazon region.
+Could we reverse that? In UFO Danger Zone, an excellent book by Bob Pratt, we find for nearly 30 years UFOs doing the same things to human beings in the Amazon region.
 
 [02:16:58] Art Bell:  
 Ah, you mean abductions?
@@ -2265,7 +2265,7 @@ Not just that, but shooting little laser lights at them and these people. Some o
 What?
 
 [02:17:36] Derrel Sims:  
-And now this is the type mentality that some of these other people that think these beings are here to save the planet and fix the ozone hole and a few other things, which they haven't done since they've been here, I fail to understand why. And you might say, "Well, that was only one instance, and it was just a lab rat. They just took his eyes." But why, for thirty years, they've done this sort of thing to people? And as I said, the UFO Danger Zone is the name of the book. Bob Pratt's the one who wrote it with a foreword by Jacques Vallée.
+And now this is the type mentality that some of these other people that think these beings are here to save the planet and fix the ozone hole and a few other things, which they haven't done since they've been here, I fail to understand why. And you might say, "Well, that was only one instance, and it was just a lab rat. They just took his eyes." But why, for 30 years, they've done this sort of thing to people? And as I said, the UFO Danger Zone is the name of the book. Bob Pratt's the one who wrote it with a foreword by Jacques Vallée.
 
 [02:18:05] Art Bell:  
 Oh, I wouldn't say that. I would say removing a person's eyes is really serious, as far as

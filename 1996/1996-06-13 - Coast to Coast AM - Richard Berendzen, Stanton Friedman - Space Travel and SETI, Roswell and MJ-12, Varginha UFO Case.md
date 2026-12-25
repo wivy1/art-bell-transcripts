@@ -968,7 +968,7 @@ It is. Now, how did it get to that? How did it get to that dreadful state? We th
 Is that the direction we're going in?
 
 [01:36:17] Richard Berendzen:  
-That is a matter. It's interesting you ask, as I sit here looking across the Potomac at the dome of the U.S. Capitol. It is not just a scientific issue; it's, in my view, a philosophical or even a political issue. My friends who are liberal in orientation will argue passionately that we're endangering the planet and that we could have a significant greenhouse effect, enough to where the Earth's overall average temperature might rise two, three, four, five degrees in the next century, which may sound trivial.
+That is a matter. It's interesting you ask, as I sit here looking across the Potomac at the dome of the U.S. Capitol. It is not just a scientific issue; it's, in my view, a philosophical or even a political issue. My friends who are liberal in orientation will argue passionately that we're endangering the planet and that we could have a significant greenhouse effect, enough to where the Earth's overall average temperature might rise 2, 3, 4, 5 degrees in the next century, which may sound trivial.
 
 [01:36:47] Art Bell:  
 Oh no!
@@ -1968,7 +1968,7 @@ And I said, oh, and he. He also said that they had proven that Truman was in Dal
 All right. So the bottom line is, you see a lot of holes.
 
 [03:05:02] Stanton Friedman:  
-Oh yes, and the careful commentary. The thing that bothered me first off the base here was that I worked under security for fourteen years. The notion that a cameraman would be able to keep rolls of what was clearly a top secret plus footage just in 1947, especially, just doesn't make sense to me. That's not how classified stuff gets handled. They are not casual about it. And Kent Jeffrey has done a splendid job of gathering up some old time cameramen, military guys, respectable guys. I has found that this would violate all the rules, how the film was shot, and all the rest of that. Now, what I cannot do, art, unfortunately, is tell you that this film was made by Company X Y C on January 39, 1992, at this studio. I don't have the genesis of it, but the burden isn't on me to provide that.
+Oh yes, and the careful commentary. The thing that bothered me first off the base here was that I worked under security for 14 years. The notion that a cameraman would be able to keep rolls of what was clearly a top secret plus footage just in 1947, especially, just doesn't make sense to me. That's not how classified stuff gets handled. They are not casual about it. And Kent Jeffrey has done a splendid job of gathering up some old time cameramen, military guys, respectable guys. I has found that this would violate all the rules, how the film was shot, and all the rest of that. Now, what I cannot do, art, unfortunately, is tell you that this film was made by Company X Y C on January 39, 1992, at this studio. I don't have the genesis of it, but the burden isn't on me to provide that.
 
 [03:06:03] Art Bell:  
 No smoking film canisters yet.

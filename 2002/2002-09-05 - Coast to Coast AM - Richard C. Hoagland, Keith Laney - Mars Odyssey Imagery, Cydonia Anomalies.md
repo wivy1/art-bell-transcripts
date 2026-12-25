@@ -3437,7 +3437,7 @@ But while we are doing that, all right, while we're doing that, the people out t
 Yeah,
 
 [02:35:48] Richard C. Hoagland:  
-Not wait a week, not wait two weeks, not wait ten days. Right away, like we got this image.
+Not wait a week, not wait two weeks, not wait 10 days. Right away, like we got this image.
 
 [02:35:53] Keith Laney:  
 Once they have time to do to the original data, what they have done to this infrared band and posted it as the official version. There's no bringing that pristine data back.

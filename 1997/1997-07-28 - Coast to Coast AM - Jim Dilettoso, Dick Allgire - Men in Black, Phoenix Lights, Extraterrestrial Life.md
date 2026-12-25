@@ -488,7 +488,7 @@ Well, I like you. I did not detect any harmony there.
 No harmony, but I mean they were trying.
 
 [00:39:09] Caller 8 (Lisa):  
-Yeah, they were trying. We had a dog that we had for eleven years that did come back to us in spirit, I guess you could say. It was kind of eerie for a while.
+Yeah, they were trying. We had a dog that we had for 11 years that did come back to us in spirit, I guess you could say. It was kind of eerie for a while.
 
 [00:39:20] Art Bell:  
 This is where people begin to think you're crazy as a loon. But I'm telling you, I'm telling everybody, it happened to me. I believe it is true.
@@ -611,7 +611,7 @@ So I have no updates yet, but we can certainly get one easily enough. Okay. All 
 Okay. Thank you very much, Art.
 
 [00:51:31] Art Bell:  
-Thank you, and I'll let you know when we know. I don't know. It's supposed to be out in video. Art, with regard to the six foot four inch robot that weighs 460 pounds, I understand the Green Bay Packers have already made him an offer. Yeah, the Packers. Wonder how they're going to do this year. They've had some injury early on in preseason, but I'm a big Packer backer. West of the Rockies, you're on the air. Hi.
+Thank you, and I'll let you know when we know. I don't know. It's supposed to be out in video. Art, with regard to the 6 foot 4 inch robot that weighs 460 pounds, I understand the Green Bay Packers have already made him an offer. Yeah, the Packers. Wonder how they're going to do this year. They've had some injury early on in preseason, but I'm a big Packer backer. West of the Rockies, you're on the air. Hi.
 
 [00:52:01] Caller 11 (Kenneth):  
 Yeah. Hi, Art. This is Kenneth. This is Kenneth, Las Vegas.

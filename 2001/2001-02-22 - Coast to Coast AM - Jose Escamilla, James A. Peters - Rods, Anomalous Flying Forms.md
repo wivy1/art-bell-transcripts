@@ -2690,7 +2690,7 @@ I just wanted to confirm, or I think I'm going to confirm what you said, that th
 Yep.
 
 [02:43:40] Caller 9 (Jerry):  
-Yep. We've never seen anything that large down here. The biggest ones we've seen was maybe six inches long at the most, and they all seem to come from the swamp area, and so we.
+Yep. We've never seen anything that large down here. The biggest ones we've seen was maybe 6 inches long at the most, and they all seem to come from the swamp area, and so we.
 
 [02:43:54] Art Bell:  
 It's interesting.

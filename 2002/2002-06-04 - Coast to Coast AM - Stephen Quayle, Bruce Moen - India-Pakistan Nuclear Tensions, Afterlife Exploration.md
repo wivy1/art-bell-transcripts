@@ -92,13 +92,16 @@ The fuel rods actually dampen.
 But I'm not using it in different sense of the word. Actually, you know that. In essence, everything is going. You're you efficient. I'm talking fusion. I'm talking the the everything is going into critical mass.
 
 [00:10:56] Art Bell:  
-Yeah, it it's a very hard time right now. There's no question about it. And and in order to for me anyway, I you know to me for me to mentally handle this, I almost have to get light about it. I I don't know why. It's just it's too the magnitude of it is too horrifying. Too horrifying to contemplate, and so I sort of cop an attitude about it. I guess.
+Yeah, it it's a very hard time right now. There's no question about it. And and in order to for me anyway, I you know to me for me to mentally handle this, I almost have to get light about it. I I don't know why. It's just it's too the magnitude of it is
 
-[00:11:17] Unknown Speaker 1:  
-Right.
+[00:11:12] Stephen Quayle:  
+Too horrifying.
 
-[00:11:18] Stephen Quayle:  
-Well, I think the best way to deal with it is people really, you know, like again, you know, they can download nuclear war survival skills written by a physicist, written by a guy that worked at Oak Ridge Laboratories, Crescent, Kearny. Yeah. It's all low tech stuff, and it it gives them a feel for what can happen. I think also the thing that people need to recognize is that this is serious. This is no longer, you know, hi, turn on channel seven, hear about the nuclear war that may be happening, and then go watch the baseball game. I think people have to prioritize what they're saying, and I think our country, the United States, is really, really missing the boat here because they could be telling people, look, the world's changed. You know, you remember the '60s? You know, that we should have an active civil defense program nationally, like Switzerland, Finland, all of the all of the Scandinavian countries do, but why don't we? What
+[00:11:13] Art Bell:  
+Too horrifying to contemplate, and so I sort of cop an attitude about it. I guess.
+
+[00:11:17] Stephen Quayle:  
+Right. Well, I think the best way to deal with it is people really, you know, like again, you know, they can download nuclear war survival skills written by a physicist, written by a guy that worked at Oak Ridge Laboratories, Crescent, Kearny. Yeah. It's all low tech stuff, and it it gives them a feel for what can happen. I think also the thing that people need to recognize is that this is serious. This is no longer, you know, hi, turn on channel seven, hear about the nuclear war that may be happening, and then go watch the baseball game. I think people have to prioritize what they're saying, and I think our country, the United States, is really, really missing the boat here because they could be telling people, look, the world's changed. You know, you remember the '60s? You know, that we should have an active civil defense program nationally, like Switzerland, Finland, all of the all of the Scandinavian countries do, but why don't we? What
 
 [00:12:03] Art Bell:  
 About the old saying that if a major war occurred, let's say the worst happened, we and the Russians were to back India, China backs Pakistan, we get mixed it up with them a little bit, and so a lot of people have said, well, I would rather not survive a major nuclear war, and the survivors would be the sorry ones. What about that attitude? There's a lot of that out there, you know.
@@ -1546,14 +1549,11 @@ Yes, I understand, but he was still imposing this, in essence, on himself.
 [02:03:18] Caller 1 (Jenny):  
 Yes, sir. Absolutely. Yes, and that's how that's what we create in that focus, self imposed little isolated cells or whatever.
 
-[02:03:27] Unknown Speaker 2:  
-Right.
-
-[02:03:27] Unknown Speaker 3:  
-Right.
+[02:03:27] Art Bell:  
+Right. Right. Right.
 
 [02:03:27] Caller 1 (Jenny):  
-Right. So I sat with him, and I was very worried about talking to him about my beliefs. Oh, for instance, about the possibility of reincarnation and so forth, and that he didn't have to really be here in such isolation. That, and he seemed to take it okay, and he listened. And then I didn't know what else to do, Art. So I just said goodbye and hoped that I would be seeing him again. And when I came out of this relaxed state, this contact with my grandfather, it hit me like a brick wall that I had been presented with my first retrieval experience.
+So I sat with him, and I was very worried about talking to him about my beliefs. Oh, for instance, about the possibility of reincarnation and so forth, and that he didn't have to really be here in such isolation. That, and he seemed to take it okay, and he listened. And then I didn't know what else to do, Art. So I just said goodbye and hoped that I would be seeing him again. And when I came out of this relaxed state, this contact with my grandfather, it hit me like a brick wall that I had been presented with my first retrieval experience.
 
 [02:04:05] Caller 1 (Jenny):  
 So I went back.

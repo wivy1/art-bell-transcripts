@@ -1144,10 +1144,10 @@ Hey, Art.
 How long you been up now?
 
 [01:30:05] Whitley Strieber:  
-Twenty six hours.
+26 hours.
 
 [01:30:07] Art Bell:  
-Twenty six hours.
+26 hours.
 
 [01:30:09] Whitley Strieber:  
 And I'm just about to go to sleep for the first time since Friday night.

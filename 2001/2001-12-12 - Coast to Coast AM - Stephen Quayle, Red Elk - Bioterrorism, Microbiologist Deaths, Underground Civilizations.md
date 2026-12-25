@@ -884,10 +884,10 @@ Yeah, five is a very interesting world, and there's a very, very interesting rea
 How far actually below us is five?
 
 [01:06:39] Red Elk:  
-Sometimes it rises up to just three miles below, in places.
+Sometimes it rises up to just 3 miles below, in places.
 
 [01:06:44] Art Bell:  
-Three miles.
+3 miles.
 
 [01:06:45] Red Elk:  
 Yes, it. But you know, in places it goes up and down. The tunnels I'm speaking of,
@@ -899,7 +899,7 @@ Right?
 That lead into this world, roughly 26, 27 miles.
 
 [01:07:00] Art Bell:  
-That's an average 26, 27 miles, and as close as three miles. Oh, that's really interesting. And what is this world like?
+That's an average 26, 27 miles, and as close as 3 miles. Oh, that's really interesting. And what is this world like?
 
 [01:07:10] Red Elk:  
 Well, the world looked. It has caps, ice caps, as we do.

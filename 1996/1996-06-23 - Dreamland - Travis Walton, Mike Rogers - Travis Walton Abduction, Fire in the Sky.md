@@ -35,7 +35,7 @@ What kind of altitude were you at?
 Okay,
 
 [00:01:53] Mike Rogers:  
-That's pretty high. I was up in the fir country. Ponderosa pine grows all the way down to around five thousand foot elevation, but this elevation we were we were in mixed conifer, a lot of fir, pretty dense area, and very very steep country right there on top of the rim.
+That's pretty high. I was up in the fir country. Ponderosa pine grows all the way down to around 5,000 foot elevation, but this elevation we were we were in mixed conifer, a lot of fir, pretty dense area, and very very steep country right there on top of the rim.
 
 [00:02:09] Art Bell:  
 So you were winding your way down.
@@ -95,7 +95,7 @@ Glowing disc.
 Yeah, glowing disc, large glowing disc, about 20 feet off the ground.
 
 [00:04:10] Art Bell:  
-About twenty feet off the ground. How big would you say it was?
+About 20 feet off the ground. How big would you say it was?
 
 [00:04:13] Mike Rogers:  
 Twenty twenty feet in diameter. Twenty five, maybe could even been thirty feet. I don't know. It's hard to guess. A round type object.
@@ -272,10 +272,10 @@ Well, not everybody saw it. Okay. Not all of the guys, but it it did make it eas
 All right. How much time do you think elapsed from when you left till when you got back?
 
 [00:17:00] Mike Rogers:  
-Oh, fifteen minutes, maybe.
+Oh, 15 minutes, maybe.
 
 [00:17:03] Art Bell:  
-Fifteen minutes. All right. No point going to Travis here. Travis is still unconscious at this point. No memories of this particular time, right, Travis?
+15 minutes. All right. No point going to Travis here. Travis is still unconscious at this point. No memories of this particular time, right, Travis?
 
 [00:17:14] Travis Walton:  
 That's right.
@@ -506,7 +506,7 @@ It was. It seemed hot. I was having trouble breathing. I was struggling to catch
 And what kind of object
 
 [00:35:04] Travis Walton:  
-Across? Well, it was just a. I couldn't see all of it. It was just sort of like four, five inches thick, and it sort of curved in the general curvature of my chest, but as soon as I saw these these the faces of these things, I just flipped out and I jumped up or jumped. It's kind of an exaggeration. I was so weak. I knocked them back, which was more of a push, and I got to a sitting position. This thing fell off of me, and I I sort of staggered back, huh, away from them.
+Across? Well, it was just a. I couldn't see all of it. It was just sort of like 4, 5 inches thick, and it sort of curved in the general curvature of my chest, but as soon as I saw these these the faces of these things, I just flipped out and I jumped up or jumped. It's kind of an exaggeration. I was so weak. I knocked them back, which was more of a push, and I got to a sitting position. This thing fell off of me, and I I sort of staggered back, huh, away from them.
 
 [00:35:40] Art Bell:  
 Sure,
@@ -818,7 +818,7 @@ That's right. He did talk us into it. He talked he talked me into getting Allen 
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
 
 [00:59:00] Mike Rogers:  
-Right, and that's that's one of the main reasons why Jerry Black wanted us to do this, besides the fact that we were taking a polygraph examination sponsored by a skeptic himself, and he had picked out Cy Gilson, who had tested us seventeen years earlier, and by this time, Cy Gilson had new methodology, newly developed technology, computer-assisted equipment, and he was by this time one of the best in the world. He was he was the best in the state at the time in '75. He was one of the best in the world, three years ago when these tests were conducted. So he picked him, and one of his main concern, one of his main aspects of this was that if we took this test now, the three of us, the three that he considered most key to the case, if we took this at a time when the movie was already in progress, it hadn't come out yet, it still had two months or so to go before it came out.
+Right, and that's that's one of the main reasons why Jerry Black wanted us to do this, besides the fact that we were taking a polygraph examination sponsored by a skeptic himself, and he had picked out Cy Gilson, who had tested us 17 years earlier, and by this time, Cy Gilson had new methodology, newly developed technology, computer-assisted equipment, and he was by this time one of the best in the world. He was he was the best in the state at the time in '75. He was one of the best in the world, three years ago when these tests were conducted. So he picked him, and one of his main concern, one of his main aspects of this was that if we took this test now, the three of us, the three that he considered most key to the case, if we took this at a time when the movie was already in progress, it hadn't come out yet, it still had two months or so to go before it came out.
 
 [00:59:54] Art Bell:  
 Right.

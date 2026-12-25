@@ -1033,7 +1033,7 @@ Are you presently an employee of Area 51?
 Yes.
 
 [01:07:09] Art Bell:  
-Oh. And you've been there for twenty-five years. My God.
+Oh. And you've been there for 25 years. My God.
 
 [01:07:14] Caller 16 (Dark Eagle):  
 We are working on back engineering of alien craft, S4. And generally.
@@ -1897,7 +1897,7 @@ Very strange.
 And they were identical.
 
 [01:35:29] Caller 25:  
-Mhm. Oh, totally identical, like the same size, about mmm, about three inches long from point to point.
+Mhm. Oh, totally identical, like the same size, about mmm, about 3 inches long from point to point.
 
 [01:35:36] Art Bell:  
 That's fascinating. Send me a copy of the photograph. I will get it on the website.

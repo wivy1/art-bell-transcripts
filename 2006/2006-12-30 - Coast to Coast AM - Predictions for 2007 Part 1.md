@@ -1592,7 +1592,7 @@ Well, I'll tell you, Airyn is 4 feet 8 inches tall. So,
 Oh, she is tiny.
 
 [02:01:38] Art Bell:  
-Yes, and I'm six feet tall. So, a prediction of a C-section.
+Yes, and I'm 6 feet tall. So, a prediction of a C-section.
 
 [02:01:45] Caller 36 (Dottie):  
 Keep her away from those baked potatoes with.
@@ -1625,7 +1625,7 @@ Yeah, I love it. Except I get in mode. I'm highly psychokinetic, and the liquid 
 Oh!
 
 [02:03:01] Caller 37 (Harlan):  
-I used to electrocute myself a lot when I was a kid, and then later on in life, I started working around these high energy ignitions on outboards, and they put out pack out like eighty thousand volts capacitor discharge, and been shocked plenty times by that. It was like stun gun voltage, you know, it leaves you slobbering a little bit.
+I used to electrocute myself a lot when I was a kid, and then later on in life, I started working around these high energy ignitions on outboards, and they put out pack out like 80,000 volts capacitor discharge, and been shocked plenty times by that. It was like stun gun voltage, you know, it leaves you slobbering a little bit.
 
 [02:03:22] Art Bell:  
 Yeah, so I've done myself some number of times in my life, sir.
@@ -1825,10 +1825,7 @@ Thank you. Same to you.
 Okay, I was going to mention something about Bill O'Reilly, but I'm not going to because I have a much stronger psychic prediction that I want to mention to you. I believe the JonBenét Ramsey case will finally, finally, be solved, and there's going to be shocking, shocking revelations from Mr. Ramsey. That's going to shock the world, and it's about Pat Ramsey.
 
 [02:18:57] Art Bell:  
-Okay,
-
-[02:18:59] Art Bell:  
-Officially now recorded as prediction forty-two.
+Okay, officially now recorded as prediction forty-two.
 
 [02:19:02] Caller 42 (Roger):  
 That's all I want to say, and I want to get off the line so a lot of other people can get in.

@@ -356,7 +356,7 @@ I'd like to give you an example before we begin a little anecdotal example of a 
 All right.
 
 [00:47:21] Edward A. Dames:  
-If I were to attempt to, if I were to remote view the location that where you would eat dinner tomorrow night, I could do that. It would not be that difficult to produce information and descriptions about where you would be eating dinner if you would still be alive. There is a possibility, of course, that you would not make it through the next twenty four hours, and we would pick that up too as experienced technical remote viewers.
+If I were to attempt to, if I were to remote view the location that where you would eat dinner tomorrow night, I could do that. It would not be that difficult to produce information and descriptions about where you would be eating dinner if you would still be alive. There is a possibility, of course, that you would not make it through the next 24 hours, and we would pick that up too as experienced technical remote viewers.
 
 [00:47:47] Art Bell:  
 If you do, I don't want to know.
@@ -1907,7 +1907,7 @@ Oh, okay. Because we're looking at what we're looking at is possibly one of thes
 It could very well be. But the first one's going to pop on the Korean Peninsula, and the second one's going to go on the Iberian Peninsula. After that, don't know.
 
 [02:46:18] Caller 17 (Kevin):  
-Okay. Well, we'll see. I believe it's going to be New York, and it's going to probably be within the next probably within the next twenty four months.
+Okay. Well, we'll see. I believe it's going to be New York, and it's going to probably be within the next probably within the next 24 months.
 
 [02:46:27] Art Bell:  
 All right. Thank you very much. There is an old there is another remote viewer who's been saying this for some time. Ed, as you well know, I don't need to name him. You know who he is. That New York would be the target, and that it would be fairly soon.

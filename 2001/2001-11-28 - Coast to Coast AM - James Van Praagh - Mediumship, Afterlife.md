@@ -221,7 +221,7 @@ That's right.
 And I you know I don't have to worry about running extension cords.
 
 [00:17:10] Art Bell:  
-That's right. I mean if you've got light, you've got power, and you've got radio, and if all else fails, and it's even dark out there, you turn the crank for thirty seconds. You get thirty minutes of radio. Sure, it's remarkable. West of the Rockies, you're on the air. Hello.
+That's right. I mean if you've got light, you've got power, and you've got radio, and if all else fails, and it's even dark out there, you turn the crank for 30 seconds. You get 30 minutes of radio. Sure, it's remarkable. West of the Rockies, you're on the air. Hello.
 
 [00:17:23] Caller 4:  
 Ah.

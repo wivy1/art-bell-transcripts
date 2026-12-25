@@ -2305,7 +2305,7 @@ Would you want to see a Bigfoot?
 It would scare the hell out of me. But I would probably I don't know. I mean,
 
 [02:01:56] Art Bell:  
-Like just be walking through the woods, and you go by a tree, and there's the Bigfoot about two feet away from you.
+Like just be walking through the woods, and you go by a tree, and there's the Bigfoot about 2 feet away from you.
 
 [02:02:05] Caller 18:  
 Well, I probably have to be changing my drawers. Without being you know going in without being rude.

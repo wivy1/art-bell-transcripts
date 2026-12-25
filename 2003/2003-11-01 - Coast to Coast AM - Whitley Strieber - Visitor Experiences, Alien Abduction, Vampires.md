@@ -1670,7 +1670,7 @@ What it looked like.
 Yeah, sure.
 
 [02:03:30] Whitley Strieber:  
-Okay. Well, I this one was thin and probably about four feet tall, and they had big heads, but they were really very sleek looking bodies. They were rather beautiful shaped, you could imagine the shape of a child, not I mean I wouldn't say beautiful in a sexual way at all, but they were very they were something very graceful about them. And then there were these other ones there who somehow-
+Okay. Well, I this one was thin and probably about 4 feet tall, and they had big heads, but they were really very sleek looking bodies. They were rather beautiful shaped, you could imagine the shape of a child, not I mean I wouldn't say beautiful in a sexual way at all, but they were very they were something very graceful about them. And then there were these other ones there who somehow-
 
 [02:04:00] Art Bell:  
 Pleasing proportions.

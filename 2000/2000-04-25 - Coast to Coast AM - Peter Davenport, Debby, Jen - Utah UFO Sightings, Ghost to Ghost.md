@@ -197,10 +197,10 @@ Yeah. They were. They were. What she's saying is that she seemed like they were 
 Yes. That there was an object that there were headlights on the front of something, and in a V shape. And much to our surprise, we waited about another fifteen seconds.
 
 [00:09:26] Debby:  
-Well, probably forty-five seconds.
+Well, probably 45 seconds.
 
 [00:09:28] Jen:  
-Yeah. And well, they came in succession, about fifteen seconds apart.
+Yeah. And well, they came in succession, about 15 seconds apart.
 
 [00:09:36] Art Bell:  
 Sounds like Close Encounters of the Third Kind.
@@ -2972,7 +2972,7 @@ This whole thing was like just spinning, like you know. And so I kept looking ov
 Well, you know, you've got a good heart.
 
 [03:02:45] Caller 25 (James):  
-Well, yeah, really. And so, it was about- I had about five feet between my bed and my bedroom door, and I was thinking, okay, now I can actually get off this bed before this thing gets me, because I thought, you know, I just had this feeling that I was in trouble.
+Well, yeah, really. And so, it was about- I had about 5 feet between my bed and my bedroom door, and I was thinking, okay, now I can actually get off this bed before this thing gets me, because I thought, you know, I just had this feeling that I was in trouble.
 
 [03:03:07] Art Bell:  
 Yeah, you were in trouble, all right.

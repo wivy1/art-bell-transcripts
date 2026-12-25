@@ -1364,7 +1364,7 @@ Well, you know, it's interesting if you consider the reactions of the three men 
 Yes.
 
 [01:22:30] Robert Zimmerman:  
-And what we don't realize is that he was also on Apollo 8. Had the same thing happened on Apollo 8 that happened to him on Apollo 13, he would have been dead in sixty minutes. It was a much more risky mission, Apollo 8. They actually thought they had about a 50% chance of failure. It didn't have the lunar modules, so if something had gone wrong as they left Earth orbit, they could not have survived.
+And what we don't realize is that he was also on Apollo 8. Had the same thing happened on Apollo 8 that happened to him on Apollo 13, he would have been dead in 60 minutes. It was a much more risky mission, Apollo 8. They actually thought they had about a 50% chance of failure. It didn't have the lunar modules, so if something had gone wrong as they left Earth orbit, they could not have survived.
 
 [01:22:51] Art Bell:  
 Were they told a 50% chance of failure?

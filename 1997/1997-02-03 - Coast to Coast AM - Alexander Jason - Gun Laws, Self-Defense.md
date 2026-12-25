@@ -1246,7 +1246,7 @@ That's the important thing. That's correct. And earlier you were talking about t
 Oh, I know. I know him for twenty years or something like that.
 
 [01:49:35] Caller 7 (Kevin):  
-You've known Evan Marshall for twenty years?
+You've known Evan Marshall for 20 years?
 
 [01:49:37] Alexander Jason:  
 Yes, I think so. Twenty, maybe longer. Everything is a hoax. His data supposedly is a hoax. It's a joke. He says it's all secret. He can't reveal sources. I challenge him publicly. I said, look, if you think you have data like this, you don't want to show it to me because I'm going to steal your information or whatever. Let's agree upon a neutral party. Publicly challenge you, a neutral scientist, to review your data, see if it's true.

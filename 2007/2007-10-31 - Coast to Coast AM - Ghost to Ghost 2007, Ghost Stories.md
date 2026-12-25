@@ -694,7 +694,7 @@ Yeah, exactly. Because I did use the Ouija board a few times after that, but eve
 And so you're not a real fast learner.
 
 [00:52:59] Caller 12 (Rebecca):  
-It's been like ten years since I've used one, so it's been quite a while.
+It's been like 10 years since I've used one, so it's been quite a while.
 
 [00:53:03] Art Bell:  
 All right, thank you. There's. It's pretty widely known that years ago I did use a Ouija board. I won't tell the story. It scared me so so badly. What occurred scared me so badly. Maybe one day I'll tell the story. Don't use a Ouija board. Don't screw around with the Ouija board. That really is a lesson that you ought not have to learn the hard way. East of the Rockies, you're on the air. Good morning.
@@ -1135,7 +1135,7 @@ Okay, I got. I guess you could call it a haunted house story. There was a farmho
 Anything that could rip a toilet bolted in right out of the floor and then throw it down the stairs is nothing to be trifled
 
 [01:34:51] Caller 22:  
-With. Right, and like I said, you know, when it we didn't hear it getting torn out of the floor or anything like that. We just heard it go down the stairs. You know, about five feet away from us, we were in the like boom, boom, boom, boom, boom.
+With. Right, and like I said, you know, when it we didn't hear it getting torn out of the floor or anything like that. We just heard it go down the stairs. You know, about 5 feet away from us, we were in the like boom, boom, boom, boom, boom.
 
 [01:35:00] Art Bell:  
 Yeah.
@@ -1438,7 +1438,7 @@ This is Finch from West Dartmouth, Massachusetts.
 Welcome.
 
 [02:05:32] Caller 30 (Finch):  
-When I was this is 1965 story. When I was about five years old, my mom had to go work with my dad, who owned a pharmacy, and they were out late. And she called and said they were going to be very late. So my older brothers and sisters were in charge of watching us. And long story short, first thing that went wrong that night is we had a TV downstairs and one upstairs, and there was no table then or satellite TV. The TV upstairs started broadcasting like ten seconds after the one downstairs, which started freaking everybody out.
+When I was this is 1965 story. When I was about five years old, my mom had to go work with my dad, who owned a pharmacy, and they were out late. And she called and said they were going to be very late. So my older brothers and sisters were in charge of watching us. And long story short, first thing that went wrong that night is we had a TV downstairs and one upstairs, and there was no table then or satellite TV. The TV upstairs started broadcasting like 10 seconds after the one downstairs, which started freaking everybody out.
 
 [02:06:14] Art Bell:  
 That is weird. Yes.

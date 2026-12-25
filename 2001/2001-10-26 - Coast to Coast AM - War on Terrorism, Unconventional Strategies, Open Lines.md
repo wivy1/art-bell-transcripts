@@ -2488,7 +2488,7 @@ And red. Well, that's one idea. The bottom line is, you're the guy
 That's saying turning water red, sir, has applications.
 
 [02:00:48] Caller 35 (Tom):  
-Yes. Yes. Well, but the idea is that if your well goes bad, you're done. I mean, you can have all the food in the world, but I mean, you've got to have your two gallons of water a day.
+Yes. Yes. Well, but the idea is that if your well goes bad, you're done. I mean, you can have all the food in the world, but I mean, you've got to have your 2 gallons of water a day.
 
 [02:01:01] Art Bell:  
 Water is absolutely critical.

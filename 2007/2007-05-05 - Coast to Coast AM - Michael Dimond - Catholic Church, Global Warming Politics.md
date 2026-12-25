@@ -162,7 +162,7 @@ This is Jeff from South Central Kansas, where it's balmy and windy.
 Yeah, South Central Kansas. How close are you to some of the disaster?
 
 [00:24:56] Caller 4 (Jeff):  
-Well, some of it's coming right by our door. Fortunately, we've just had some heavier rain and some wind, but we're about ninety miles east, a little bit north of Greensburg, Kansas, where I have some relatives that used to live there.
+Well, some of it's coming right by our door. Fortunately, we've just had some heavier rain and some wind, but we're about 90 miles east, a little bit north of Greensburg, Kansas, where I have some relatives that used to live there.
 
 [00:25:09] Art Bell:  
 My God, that place was! I saw the pictures on CNN. Virtually gone.
@@ -447,7 +447,7 @@ That's correct.
 Your, I hate to say job, but your function as a Benedictine would be what?
 
 [00:44:28] Michael Dimond:  
-Would be to you know serve God and help save other people's souls and hopefully try to save my own soul in the process. And to educate people as to what the Catholic Church really teaches, because so many people are confused and they don't really know what's going on. And so our particular study is to try to inform people as to what has really happened, especially over the last sixty years. And that's why we put together this book, The Truth about what really happened to the Catholic Church after Vatican II. It's a 658-page book, has about 220 color photos, over 1,700 references, and it is, in our opinion, the most comprehensive book ever produced on the changes and what has been happening in the Catholic Church over the last roughly 60 years.
+Would be to you know serve God and help save other people's souls and hopefully try to save my own soul in the process. And to educate people as to what the Catholic Church really teaches, because so many people are confused and they don't really know what's going on. And so our particular study is to try to inform people as to what has really happened, especially over the last 60 years. And that's why we put together this book, The Truth about what really happened to the Catholic Church after Vatican II. It's a 658-page book, has about 220 color photos, over 1,700 references, and it is, in our opinion, the most comprehensive book ever produced on the changes and what has been happening in the Catholic Church over the last roughly 60 years.
 
 [00:45:20] Art Bell:  
 As a Benedictine, what kind of life do you lead as opposed to say a priest?

@@ -211,7 +211,7 @@ Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-12
 Now here again, Art Bell.
 
 [00:21:58] Art Bell:  
-Once again, here I am. Good morning, everybody. All right. Usually we call it. They did big, big piece last night on CBS about Trevor Baylis, the inventor of the Baygen Freeplay Radio. But after all the news lately, Bob Crane is going to start calling it the El Nino Radio. Have you seen the forecast for the El Nino? Oh my God! Five to ten degrees raise in ocean temperatures. They're talking about three times the normal rainfall along the west coast and the southwest. Sounds like we're in trouble, weatherwise. But that's nothing new on this program. We've been saying it for oh, I don't know, a couple of years, and certainly months and months now with Stan Deyo in Australia. Remember, folks, you heard it here first-not by a day or two, but by months. Anyway, when the weather gets bad, the power goes out. I mean, that's how it works. Power goes out. When you've had big storms, I'm sure you've noticed that your power flickers, dims, and then generally goes out. That's when you're going to want the Baygen Radio, and I wouldn't wait one more minute to get one. You get AM and FM and seven bands of shortwave. It's a full-size portable. It was built in South Africa, and I tell you, it's built like a tank. It's got a crank on the outside, and here's the deal: you turn the crank for 30 seconds, and this full-size portable weighs seven pounds, plays at full room volume on AM, FM, or shortwave for thirty minutes. Now, if you can think of a better emergency radio to have around, you better go buy it. There is no better. This is it. Get one in the morning from Bob Crane. The number is 1-800-522-8863. That's 1-800-522-8863. 
+Once again, here I am. Good morning, everybody. All right. Usually we call it. They did big, big piece last night on CBS about Trevor Baylis, the inventor of the Baygen Freeplay Radio. But after all the news lately, Bob Crane is going to start calling it the El Nino Radio. Have you seen the forecast for the El Nino? Oh my God! Five to ten degrees raise in ocean temperatures. They're talking about three times the normal rainfall along the west coast and the southwest. Sounds like we're in trouble, weatherwise. But that's nothing new on this program. We've been saying it for oh, I don't know, a couple of years, and certainly months and months now with Stan Deyo in Australia. Remember, folks, you heard it here first-not by a day or two, but by months. Anyway, when the weather gets bad, the power goes out. I mean, that's how it works. Power goes out. When you've had big storms, I'm sure you've noticed that your power flickers, dims, and then generally goes out. That's when you're going to want the Baygen Radio, and I wouldn't wait one more minute to get one. You get AM and FM and seven bands of shortwave. It's a full-size portable. It was built in South Africa, and I tell you, it's built like a tank. It's got a crank on the outside, and here's the deal: you turn the crank for 30 seconds, and this full-size portable weighs seven pounds, plays at full room volume on AM, FM, or shortwave for 30 minutes. Now, if you can think of a better emergency radio to have around, you better go buy it. There is no better. This is it. Get one in the morning from Bob Crane. The number is 1-800-522-8863. That's 1-800-522-8863. 
 
 Now, how did the debate that is about to ensue get started?
 
@@ -487,7 +487,7 @@ Charlie's own records.
 Let's drop that point until I can get to Charlie.
 
 [00:52:29] Richard C. Hoagland:  
-Charlie's own records are separate from Kodak. All right. Now let me leap ahead of the story. The reason I was interested in the film in later years, long after my association with Mr. Wyckoff, is because it's the film record of what they shot on the moon and from lunar orbit, which is the basis of our hypothesis that there are alien structures built by somebody that NASA went and photographed and then has hid from the American people and rest of the world for over thirty years. So the cornerstone of the evidentiary file is a photographic record. If we don't have photographs of those structures, ergo, there can be no structures that we can prove. So I'm extremely interested in the photographic process of documentation. That's why I've been pursuing the photographic angle for so long.
+Charlie's own records are separate from Kodak. All right. Now let me leap ahead of the story. The reason I was interested in the film in later years, long after my association with Mr. Wyckoff, is because it's the film record of what they shot on the moon and from lunar orbit, which is the basis of our hypothesis that there are alien structures built by somebody that NASA went and photographed and then has hid from the American people and rest of the world for over 30 years. So the cornerstone of the evidentiary file is a photographic record. If we don't have photographs of those structures, ergo, there can be no structures that we can prove. So I'm extremely interested in the photographic process of documentation. That's why I've been pursuing the photographic angle for so long.
 
 [00:53:17] Art Bell:  
 So you can lead him then to the proof.
@@ -727,7 +727,7 @@ All right, break time, you guys. Hold tight, and I'm not going to let you hold. 
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:04:32] Art Bell:  
-The debate: Did we or did we not go to the moon? The participants: Richard C. Hoagland from Albuquerque and James Collier from New York. I thought, this is my opinion. Round one on the size of the moon in the photographs and the camera angles. With regard to the pictures taken by the astronauts from the chest cameras, not anything on their heads, went clearly to Richard C. Hoagland. Round two regarding the film, tentatively I would have to give to James because how can that film disappear for thirty years. Round three, which we began just before the break on the angles of the sun, I would like to pursue before we move on. So that's what's coming up. Did we or did we not go to the moon? I'm Art Bell, and all this gets started again in a moment. All right, gentlemen, we're back on. One brief observation for both of you. I think James, you tend to want to move on too quickly, and Richard occasionally wants to try and tell us about how the guy was born who invented the film. So somewhere in between is where we probably want to be. Let's not leave this sun angle thing for a bit. Just a moment, Richard. How can you explain? The lack of a long shadow? I mean, doesn't that indicate the reference point of the sun to the human being standing there?
+The debate: Did we or did we not go to the moon? The participants: Richard C. Hoagland from Albuquerque and James Collier from New York. I thought, this is my opinion. Round one on the size of the moon in the photographs and the camera angles. With regard to the pictures taken by the astronauts from the chest cameras, not anything on their heads, went clearly to Richard C. Hoagland. Round two regarding the film, tentatively I would have to give to James because how can that film disappear for 30 years. Round three, which we began just before the break on the angles of the sun, I would like to pursue before we move on. So that's what's coming up. Did we or did we not go to the moon? I'm Art Bell, and all this gets started again in a moment. All right, gentlemen, we're back on. One brief observation for both of you. I think James, you tend to want to move on too quickly, and Richard occasionally wants to try and tell us about how the guy was born who invented the film. So somewhere in between is where we probably want to be. Let's not leave this sun angle thing for a bit. Just a moment, Richard. How can you explain? The lack of a long shadow? I mean, doesn't that indicate the reference point of the sun to the human being standing there?
 
 [01:06:08] Richard C. Hoagland:  
 Well, all right. This conversation needs to have a larger context. All right. It is my contention, and the Enterprise team, an awful lot of different people who looked at this now over the last half decade, that a we did go to the moon, and b NASA hid what was there.
@@ -1336,7 +1336,7 @@ That will be all presented. There is an information number for that event, which
 All right, and that is?
 
 [01:32:22] Richard C. Hoagland:  
-And that is 310-967-1377. That's area code 310-967-1377. There'll be a lot of information on that line. We're going to have some astonishing photographs, Art, and you have seen one of them. You have seen a photograph of a pyramid, a three or four foot tall pyramid.
+And that is 310-967-1377. That's area code 310-967-1377. There'll be a lot of information on that line. We're going to have some astonishing photographs, Art, and you have seen one of them. You have seen a photograph of a pyramid, a 3 or 4 foot tall pyramid.
 
 [01:32:48] Art Bell:  
 I have
@@ -1348,7 +1348,7 @@ Yes, lying a few feet away from the Pathfinder lander. I have also discussed wit
 I mean, hold on, guys, hold on.
 
 [01:33:08] Richard C. Hoagland:  
-They've been playing games with our heads for over thirty years, and on Thursday night, the eleventh, we're going to have the convincing proof, finally, of what they've been up to, what they've been hiding, and we may have, if things break just right politically, a couple of very important surprise guests.
+They've been playing games with our heads for over 30 years, and on Thursday night, the eleventh, we're going to have the convincing proof, finally, of what they've been up to, what they've been hiding, and we may have, if things break just right politically, a couple of very important surprise guests.
 
 [01:33:27] Art Bell:  
 All right. Both of you then have made your announcements. Here's something from my webmaster, Keith Rowland, with regard to the discussion we're having prior to the top of the hour. Keith asks, " Hey, what about Alan Shepard's golf ball,
@@ -1845,7 +1845,7 @@ Well, I know that they are doughnut-shaped. I know that they're trapped by the E
 But how from where? How high above the Earth does it start, and how far out does it go?
 
 [02:02:31] Richard C. Hoagland:  
-Well, the inner belt. I mean, this is back in the fifties when we measured these. The inner belt starts oh, maybe five hundred to six hundred miles up and extends outwards to ten thousand, fifteen thousand miles, something like that.
+Well, the inner belt. I mean, this is back in the fifties when we measured these. The inner belt starts oh, maybe 500 to 600 miles up and extends outwards to 10,000, 15,000 miles, something like that.
 
 [02:02:43] James Collier:  
 Okay.
@@ -2273,7 +2273,7 @@ All right, I'll give you that. Now, I videotaped the LEM in both Houston and the
 This is above the ascent engine.
 
 [02:39:09] James Collier:  
-Above the ascent engine, right? It's one inch thick, and then there's three feet from the that hatch opening to the top of the ascent engine, the bell, right? Now, in the Apollo thirteen real NASA video, you will see James Lovell coming down, and there is a twelve inch silver cone coming down from the ceiling. One foot. It does not really exist in the LEM. It was a fraud, and then he dives down the length of that twelve foot cone, where the hatch is at the bottom of
+Above the ascent engine, right? It's one inch thick, and then there's 3 feet from the that hatch opening to the top of the ascent engine, the bell, right? Now, in the Apollo thirteen real NASA video, you will see James Lovell coming down, and there is a twelve inch silver cone coming down from the ceiling. One foot. It does not really exist in the LEM. It was a fraud, and then he dives down the length of that twelve foot cone, where the hatch is at the bottom of
 
 [02:39:45] Richard C. Hoagland:  
 Well, but how do you know?
@@ -2574,7 +2574,7 @@ All right, I'll tell you what. Let me go to the. We'll pass this point because I
 You mean the descent engine?
 
 [03:01:40] James Collier:  
-The descent engine, right? The four squares around it are where the fuel tanks are. The limb was put in one of the corner triangular sections. The limb was five feet, was ten feet long. The car was ten feet long. The section is five feet high by six feet wide. The corner triangular section, and only a couple of feet deep because it's a triangle, it's half a square, so it wasn't as big as the squares. Now, the limb could not fit a ten foot car. Can't fit into a five foot section. Do you know how they got it in?
+The descent engine, right? The four squares around it are where the fuel tanks are. The limb was put in one of the corner triangular sections. The limb was 5 feet, was 10 feet long. The car was 10 feet long. The section is 5 feet high by 6 feet wide. The corner triangular section, and only a couple of feet deep because it's a triangle, it's half a square, so it wasn't as big as the squares. Now, the limb could not fit a 10 foot car. Can't fit into a 5 foot section. Do you know how they got it in?
 
 [03:02:23] Richard C. Hoagland:  
 Well, they folded it.

@@ -197,7 +197,7 @@ Yeah, exactly. So you know, I'm paying about $1,000 a month for health care just
 Professional courtesy?
 
 [00:15:16] Ronald Klatz:  
-I. That's what I was expecting, frankly, when I walked in the door. But oh no, oh no, they can't do that. They have to call my insurance company. My insurance company has it tells them they have to charge me the minimum, you know, the whatever it is. They take a percentage or whatever, and I'm in there for it should have been less than five minutes, but I was in there for all of maybe about twelve minutes. I looked at my watch because for eight of those twelve minutes he had to write a medical record. He had to make notes because he's not allowed to see me without making notes. Now, even though most of the time he spent looking at the notes, making the notes, playing with the computer, he only spent two minutes really looking down my throat and saying, "Ah, it's nothing. Don't worry, it'll go away. Just you know, use an acid. You'll be fine. A little reflux, you'll be fine. Don't worry about it."
+I. That's what I was expecting, frankly, when I walked in the door. But oh no, oh no, they can't do that. They have to call my insurance company. My insurance company has it tells them they have to charge me the minimum, you know, the whatever it is. They take a percentage or whatever, and I'm in there for it should have been less than five minutes, but I was in there for all of maybe about 12 minutes. I looked at my watch because for eight of those twelve minutes he had to write a medical record. He had to make notes because he's not allowed to see me without making notes. Now, even though most of the time he spent looking at the notes, making the notes, playing with the computer, he only spent two minutes really looking down my throat and saying, "Ah, it's nothing. Don't worry, it'll go away. Just you know, use an acid. You'll be fine. A little reflux, you'll be fine. Don't worry about it."
 
 [00:16:12] Art Bell:  
 You're lucky your insurance company didn't see the word nodule and go, "Gonna have to cancel this guy."
@@ -1278,7 +1278,7 @@ Hemp. Yeah, hemp. I know.
 Okay,
 
 [01:26:09] Art Bell:  
-I know. This is another case of idiots. I don't want to sound like Donald Trump, but idiots running the country. I can't think of anything particularly negative about marijuana, even in the getting high part. You get high, you get no headache from being high. When it goes away, it doesn't leave you with a hangover. It just fades away. People driving on marijuana. Not that anybody would recommend that, but they're liable to be the ones doing forty-five miles an hour, not a hundred and twenty.
+I know. This is another case of idiots. I don't want to sound like Donald Trump, but idiots running the country. I can't think of anything particularly negative about marijuana, even in the getting high part. You get high, you get no headache from being high. When it goes away, it doesn't leave you with a hangover. It just fades away. People driving on marijuana. Not that anybody would recommend that, but they're liable to be the ones doing 45 miles an hour, not a hundred and twenty.
 
 [01:26:45] Ronald Klatz:  
 Right.

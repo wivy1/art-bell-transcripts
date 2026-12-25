@@ -209,7 +209,7 @@ Huh. Because if this is all a shaggy dog story, if we are being set up for the b
 Okay.
 
 [00:16:11] Richard C. Hoagland:  
-Those people have been lying to us for over thirty years. Let me repeat that: these people, who are in charge of NASA policy, not the rank and file, have been lying not only to us but to the rest of NASA for over thirty years. And Ken and I are going to lay out with highly specific examples, documented specific examples over and over again, exactly how this was accomplished, how broad it is, how deep it is, how wide it is, and how it goes back apparently to the beginning of the space program itself.
+Those people have been lying to us for over 30 years. Let me repeat that: these people, who are in charge of NASA policy, not the rank and file, have been lying not only to us but to the rest of NASA for over 30 years. And Ken and I are going to lay out with highly specific examples, documented specific examples over and over again, exactly how this was accomplished, how broad it is, how deep it is, how wide it is, and how it goes back apparently to the beginning of the space program itself.
 
 [00:16:48] Art Bell:  
 Really?
@@ -302,7 +302,7 @@ Yes. And then going on to the fact that the location of these two sites on their
 Yes
 
 [00:23:35] Richard C. Hoagland:  
-Sir, like we have on Earth, sure, you can measure the latitude of the Sphinx and the pyramids in Egypt at roughly 30 degrees north latitude. Actually, they're about twenty nine degrees and several you know fifty some arc minutes, but it's close enough to say 30 degrees as a round number.
+Sir, like we have on Earth, sure, you can measure the latitude of the Sphinx and the pyramids in Egypt at roughly 30 degrees north latitude. Actually, they're about 29 degrees and several you know fifty some arc minutes, but it's close enough to say 30 degrees as a round number.
 
 [00:23:52] Art Bell:  
 Okay.
@@ -1172,7 +1172,7 @@ Right. Landing according to this configuration.
 Yes.
 
 [01:30:38] Richard C. Hoagland:  
-With limited rockets and propulsion, and even the Saturn V's capabilities, had to be the objective, and they've never told us for over thirty years. They never thought we'd figure it out. That we'd have the computers to figure it out.
+With limited rockets and propulsion, and even the Saturn V's capabilities, had to be the objective, and they've never told us for over 30 years. They never thought we'd figure it out. That we'd have the computers to figure it out.
 
 [01:30:55] Art Bell:  
 All right. The knowledge that he used, if you know, following this.
@@ -1427,7 +1427,7 @@ Well, there was a computer glitch during the landing, and they were apparently v
 Okay. Yes.
 
 [01:41:11] Richard C. Hoagland:  
-In fact, if the glitch was to cover the receipt of data by the computer from Earth, the folks in mission control would never have known that a secret set of information had passed up to the spacecraft, telling Neil to land long, and telling him where he had to land. So the celestial configuration would be confirmed. Now, what did they do after they landed? Thirty-three minutes, and that time, thirty-three minutes is very important, which we'll see later on. After landing, according to two books that Buzz Aldrin has authored, as well as the actual mission logs and the air-to-ground conversations with mission control, Neil and Buzz celebrated with a chalice and wine, a very special ceremony, in the lunar module, at this temple site to Isis, they had consecrated on the moon. While Isis is at the tetrahedral nineteen point five degrees above the eastern horizon. Now, do you know what the hieroglyph for Isis and or Sirius is in the Egyptian iconography?
+In fact, if the glitch was to cover the receipt of data by the computer from Earth, the folks in mission control would never have known that a secret set of information had passed up to the spacecraft, telling Neil to land long, and telling him where he had to land. So the celestial configuration would be confirmed. Now, what did they do after they landed? 33 minutes, and that time, 33 minutes is very important, which we'll see later on. After landing, according to two books that Buzz Aldrin has authored, as well as the actual mission logs and the air-to-ground conversations with mission control, Neil and Buzz celebrated with a chalice and wine, a very special ceremony, in the lunar module, at this temple site to Isis, they had consecrated on the moon. While Isis is at the tetrahedral nineteen point five degrees above the eastern horizon. Now, do you know what the hieroglyph for Isis and or Sirius is in the Egyptian iconography?
 
 [01:42:25] Art Bell:  
 What?

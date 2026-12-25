@@ -701,7 +701,7 @@ Well, no, no. Here's what I want to tell you about. I go to Vegas, I gamble, and
 You did. You hit or kick this beehive or what?
 
 [00:49:26] Caller 9:  
-No, there's a house. It was on Flamingo and Pecos, and some young boys had bought and turned it into a permaculture, and they found me to be interesting, and I stayed there with them. And I was working, doing some work in the back two acres.
+No, there's a house. It was on Flamingo and Pecos, and some young boys had bought and turned it into a permaculture, and they found me to be interesting, and I stayed there with them. And I was working, doing some work in the back 2 acres.
 
 [00:49:40] Art Bell:  
 Yes.
@@ -1628,7 +1628,7 @@ Thirty seconds. Twenty nine.
 Okay, here. So I'm sitting there, and nothing's happening. And my brother comes home one night, and my sister is working over the Kodak area over there in Windsor, and she comes back and says, "Hey, we've heard that this area is actually kind of a big haunting area."
 
 [01:30:12] Art Bell:  
-Ten seconds, sir.
+10 seconds, sir.
 
 [01:30:14] Caller 21 (Matt):  
 Oh, sorry, Art.
@@ -1679,7 +1679,7 @@ It's now defunct.
 All right.
 
 [01:31:47] Caller 22 (Paul):  
-We went in on a snowy night, and thought we could slip in and slip out, and we got in this area, and the military police were all over us. Now we were very fit. We parked our vehicle like three miles out, jogged in, and we were trying to move, and every time we moved, they moved, and finally we got our.
+We went in on a snowy night, and thought we could slip in and slip out, and we got in this area, and the military police were all over us. Now we were very fit. We parked our vehicle like 3 miles out, jogged in, and we were trying to move, and every time we moved, they moved, and finally we got our.
 
 [01:32:19] Art Bell:  
 Were you running?

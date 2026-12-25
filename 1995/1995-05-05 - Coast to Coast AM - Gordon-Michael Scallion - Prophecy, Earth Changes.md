@@ -392,7 +392,7 @@ As it turns out, while they were there with me, I was able to, by a prodding fro
 And and you told him that?
 
 [00:33:54] Gordon-Michael Scallion:  
-And I told him that, and then I also described how it happened. And and he says, "That's true. I worked in a in a dental laboratory for thirty years." And, and then we you know with some pride and I said this is the things I see, and then he went. Okay,
+And I told him that, and then I also described how it happened. And and he says, "That's true. I worked in a in a dental laboratory for 30 years." And, and then we you know with some pride and I said this is the things I see, and then he went. Okay,
 
 [00:34:11] Art Bell:  
 Ivan. Just one sec. Let me stop you and ask you. That's something pretty specific to see that somebody is dying of mercury poisoning and the the circumstances that brought it on. And so my question is, in what manner did that come to you? Was that a vision? Was that just a mental, you know, sort of a mental conclusion? You thought about it for a moment?
@@ -1547,7 +1547,7 @@ And then after Oklahoma, as soon as I heard about Oklahoma, immediately that vis
 Well, yes, but my my point was that as you were pointing out, a lot of people. I mean, you you've made an incredible statement that by the end of the year, their presence will be known, and a lot of people will think it is the government, as they have thought it's the government in Oklahoma City. Right, that's remarkable. East of the Rockies, you're on the air with Gordon-Michael Scallion. Where are you calling from, please?
 
 [02:27:13] Caller 6:  
-Fifty miles north of New Madrid, Missouri.
+50 miles north of New Madrid, Missouri.
 
 [02:27:16] Art Bell:  
 All right.

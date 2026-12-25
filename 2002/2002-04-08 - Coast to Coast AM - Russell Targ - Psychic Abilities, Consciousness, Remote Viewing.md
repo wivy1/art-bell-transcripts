@@ -116,7 +116,7 @@ Now, if I looked away and out of the corner of my eye, I get a clear view of it.
 Yes,
 
 [00:27:46] Caller 3:  
-And it was there for a good thirty seconds.
+And it was there for a good 30 seconds.
 
 [00:27:48] Art Bell:  
 Yes, exactly right. Thank you. Yeah, look, I think there is substantial possibility, and as you know, we've been talking about shadow people on this program for now a long time. What is now a long time, right? I think there are shadow animals, shadow people, shadow beings, and they are at the edge of our reality. And I believe that the reason that we generally don't see them is because they are operating at a much higher frequency than we're able to usually detect. Now, one really great question would be: Why are we now seeing more of them? What is changing? Most of the stories indicate they recognize when we see them. I mean, they are startled, animals or humans. These shadow beings-they are startled when they see us, or correction, when they realize we see them. And there are increasing incidences of this going on. So something out there, really intriguing, is beginning to change, isn't it? What do you suppose that might be? West of the Rockies, you're on the air. Hello.
@@ -677,7 +677,7 @@ So it's not that people feel that they're being prayed for, so they get better. 
 Yes.
 
 [01:08:38] Russell Targ:  
-So the published data is what we hang our hat on as a scientist, but through a decade of working with Jane Katra, I've just seen her again and again, just in what at a party, which is a thing that ultimately comes down to what happened at the party, and this case, the man who had not walked in a year with severe arthritis, Jane just stood by his chair at his wife's invitation. After ten minutes of silence, he left both of his canes on the floor, stood up out of his chair, walked across the room, and made a sandwich. And his wife almost fell off of her chair. She said, "That man has not gotten out of a chair in a year without help." Now we don't know what transpired between them, what Jane did, but it meant it's one of these cases. He threw away the canes, got up, and made a sandwich. So I've seen enough of them, this kind of thing. So I'm really confident that there is a mind-to-mind interaction between the healer and the patient.
+So the published data is what we hang our hat on as a scientist, but through a decade of working with Jane Katra, I've just seen her again and again, just in what at a party, which is a thing that ultimately comes down to what happened at the party, and this case, the man who had not walked in a year with severe arthritis, Jane just stood by his chair at his wife's invitation. After 10 minutes of silence, he left both of his canes on the floor, stood up out of his chair, walked across the room, and made a sandwich. And his wife almost fell off of her chair. She said, "That man has not gotten out of a chair in a year without help." Now we don't know what transpired between them, what Jane did, but it meant it's one of these cases. He threw away the canes, got up, and made a sandwich. So I've seen enough of them, this kind of thing. So I'm really confident that there is a mind-to-mind interaction between the healer and the patient.
 
 [01:09:46] Art Bell:  
 There's no question about it. Do you think that it makes any difference at all, whether the people who do the praying believe in God and pray and channel their prayers through God, or simply use the power of their mind to project? Is that? Do you believe there's any difference?

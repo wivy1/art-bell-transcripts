@@ -2564,7 +2564,7 @@ My name is Joanne.
 Oh.
 
 [02:16:03] Caller 46 (Joanne):  
-We live in Woodbridge, Ontario, and this is going to be my Christmas present. I'll tell you because I've been on hold for about twenty minutes now. So, but I've been actually on. We listen to you faithfully, and we do get your magazine subscription.
+We live in Woodbridge, Ontario, and this is going to be my Christmas present. I'll tell you because I've been on hold for about 20 minutes now. So, but I've been actually on. We listen to you faithfully, and we do get your magazine subscription.
 
 [02:16:28] Art Bell:  
 So. Okay, you have a prediction.

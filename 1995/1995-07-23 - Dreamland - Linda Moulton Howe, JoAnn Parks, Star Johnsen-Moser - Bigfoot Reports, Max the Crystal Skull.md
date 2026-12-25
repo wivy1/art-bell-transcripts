@@ -52,7 +52,7 @@ Now, historically, Bigfoot has been associated with animal mutilations in which 
 Sure.
 
 [00:07:24] Linda Moulton Howe:  
-And in one of the strangest Bigfoot cases on record, the Cascade County Sheriff's Office in Great Falls, Montana, had a 1976 file on a rancher who was out hunting, encountered a creature at least eight feet tall with reddish brown hair, and in this case, the eyes were reported to be glowing red. The rancher shot at this Bigfoot creature, and it disappeared in a flash of light. And that sentence was officially recorded in the Cascade County Sheriff's file.
+And in one of the strangest Bigfoot cases on record, the Cascade County Sheriff's Office in Great Falls, Montana, had a 1976 file on a rancher who was out hunting, encountered a creature at least 8 feet tall with reddish brown hair, and in this case, the eyes were reported to be glowing red. The rancher shot at this Bigfoot creature, and it disappeared in a flash of light. And that sentence was officially recorded in the Cascade County Sheriff's file.
 
 [00:07:55] Art Bell:  
 Wow.

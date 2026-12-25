@@ -452,7 +452,7 @@ I the morning of nine eleven, the first thing I tried to do is arrange a meeting
 All of that I could understand. In other words, that would be for somebody with a little political clout. That would be possible. I don't see how you get to Al Qaeda.
 
 [00:56:47] Craig Winn:  
-Okay, ten days of of meeting with all of these politicos. I had a singular agenda. I wanted to ask the terrorists themselves why they were killing us. And after ten days of meeting with these people, they finally acquiesced to arranging a series of meetings, and the
+Okay, 10 days of of meeting with all of these politicos. I had a singular agenda. I wanted to ask the terrorists themselves why they were killing us. And after 10 days of meeting with these people, they finally acquiesced to arranging a series of meetings, and the
 
 [00:57:02] Art Bell:  
 And well now how is it somebody for example from the Knesset or would it be the Palestinian Authority more likely? Palestinian Authority. Oh, okay.

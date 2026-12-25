@@ -1343,10 +1343,10 @@ Number of years ago, about eight years ago, the military I had tasked a military
 Right.
 
 [01:58:43] Edward A. Dames:  
-And what we came up with in those days was the idea of a twelve degree pole shift. Now we do not know what that means. The twelve degrees appears to be accurate, but what we did not understand at the time was whether or not that meant twelve degrees in an axis shift in true north or twelve degrees in magnetic north. And we've never followed up on that research. There's just too much to look at.
+And what we came up with in those days was the idea of a 12 degree pole shift. Now we do not know what that means. The 12 degrees appears to be accurate, but what we did not understand at the time was whether or not that meant 12 degrees in an axis shift in true north or 12 degrees in magnetic north. And we've never followed up on that research. There's just too much to look at.
 
 [01:59:11] Art Bell:  
-It's interesting because twelve degrees is about what people have noticed. If there's an average about twelve degrees. Wildcard line, you're on the air with Major Ed Dames. Hi,
+It's interesting because 12 degrees is about what people have noticed. If there's an average about 12 degrees. Wildcard line, you're on the air with Major Ed Dames. Hi,
 
 [01:59:20] Caller 15 (Brenda):  
 Hi.
@@ -1613,7 +1613,7 @@ I think. Also, the gentleman was asking about cognitive difficulties.
 Yes.
 
 [02:17:36] Edward A. Dames:  
-No, except for dyslexia. We've had several dyslexics go through, and we can accommodate that. There's there's a couple of things we have to do to to correct the effects, particularly in sketching. Sometimes, for instance, in cardinal directions, when we get into higher stages, and we have to locate things, the dyslexic will often cardinal directions out of phase by ninety degrees. They'll rotate north to east or something like that. The
+No, except for dyslexia. We've had several dyslexics go through, and we can accommodate that. There's there's a couple of things we have to do to to correct the effects, particularly in sketching. Sometimes, for instance, in cardinal directions, when we get into higher stages, and we have to locate things, the dyslexic will often cardinal directions out of phase by 90 degrees. They'll rotate north to east or something like that. The
 
 [02:18:06] Unknown Speaker 5:  
 The

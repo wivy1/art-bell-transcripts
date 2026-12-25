@@ -101,7 +101,7 @@ There's a lot of material for me. Yes, there is. And it's interesting. The you k
 Let them go because that you'll be able to. So, so really, you help out therapists, or you are? Are you a therapist?
 
 [00:13:45] David John Oates:  
-Yes, I. Yeah, I've been in therapy for ten years. I'm a certified hypnotherapist. I'm also an NLP master practitioner. I there, yeah. So they're so they're the qualifications I run. I run by. I have a fairly large practice in San Diego. I was shocked. You read that letter. You really took me by surprise. I'll have to ring up Cassandra tomorrow and speak to her about that. But
+Yes, I. Yeah, I've been in therapy for 10 years. I'm a certified hypnotherapist. I'm also an NLP master practitioner. I there, yeah. So they're so they're the qualifications I run. I run by. I have a fairly large practice in San Diego. I was shocked. You read that letter. You really took me by surprise. I'll have to ring up Cassandra tomorrow and speak to her about that. But
 
 [00:14:09] Art Bell:  
 Well, I thought it was a nice, a nice testimonial for you.
@@ -1333,7 +1333,7 @@ You cannot escape reverse speech. Reverse speech is completely unconscious. No m
 They're going to get you.
 
 [01:14:31] David John Oates:  
-Well, in my thirteen years of work, I've never ever found that someone can trick or deceive reverse speech. I've tried myself many times. You know, I've tried to lie as congruently as I can, and I put myself into into into hypnotic trance and completely program my mind to believe what I'm saying. You cannot deceive reverse speech.
+Well, in my 13 years of work, I've never ever found that someone can trick or deceive reverse speech. I've tried myself many times. You know, I've tried to lie as congruently as I can, and I put myself into into into hypnotic trance and completely program my mind to believe what I'm saying. You cannot deceive reverse speech.
 
 [01:14:54] Art Bell:  
 But if you at the time you're saying it believe it yourself, and again, I use the example of somebody who can beat a lie detector. If you believe it yourself, isn't it going to come out affirming what you've said, or are you telling me no matter what?

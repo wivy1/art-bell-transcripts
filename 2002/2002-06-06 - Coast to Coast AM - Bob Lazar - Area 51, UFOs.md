@@ -1778,7 +1778,7 @@ This apparently, from what was described to me, is a tuned pipe, almost like wav
 Would be resonant.
 
 [01:36:10] Bob Lazar:  
-Exactly. So once this pipe is placed upon the hemisphere, the field completely disappears. So that's giving you evidence that it's now traveling through the waveguide. The waveguide goes to another extremely large tube, probably about two feet in diameter, four feet long, and has plates. I guess is the best way I can describe it on the outside. This, well, this is actually the emitter, the gravity emitter. There's something in between the two, which is the actual amplifier.
+Exactly. So once this pipe is placed upon the hemisphere, the field completely disappears. So that's giving you evidence that it's now traveling through the waveguide. The waveguide goes to another extremely large tube, probably about 2 feet in diameter, 4 feet long, and has plates. I guess is the best way I can describe it on the outside. This, well, this is actually the emitter, the gravity emitter. There's something in between the two, which is the actual amplifier.
 
 [01:36:44] Art Bell:  
 Hold it right there, Bob. We're at the bottom of the hour. We'll pick it up right there. So, so that was the driver stage, the gravity energy driver stage for what was to come. I'm Art Bell. This is Coast. Once again, here's Bob Lazar. And by the way, he's not in Las Vegas anymore. I don't think, Bob, you're somewhere else now, aren't you?
@@ -1880,7 +1880,7 @@ Yes, that was the reason he connected up the reactor.
 How was the amplifier demonstrated? In other words, what further did you see when he brought the amplifier online?
 
 [01:40:32] Bob Lazar:  
-When he fired that up, he took an ordinary candle and put it probably about six feet in back of the emitter. And I was waiting for things to get started, but he really didn't do anything-at least that I saw-and went over and looked at the candle, and the flame was no longer flickering.
+When he fired that up, he took an ordinary candle and put it probably about 6 feet in back of the emitter. And I was waiting for things to get started, but he really didn't do anything-at least that I saw-and went over and looked at the candle, and the flame was no longer flickering.
 
 [01:40:55] Art Bell:  
 Huh.
@@ -1988,7 +1988,7 @@ Now most vehicles and aircraft that we're used to either accelerate hot gas out 
 Sure.
 
 [01:47:12] Bob Lazar:  
-These do the exact opposite, and my best analogy for it is the old rubber sheet or the bed. If you take a bowling ball and stick it in the middle of your bed, and in front of the bowling ball, about two feet, take your fist and just push it deep into the bed. What happens? The bowling ball rolls forward.
+These do the exact opposite, and my best analogy for it is the old rubber sheet or the bed. If you take a bowling ball and stick it in the middle of your bed, and in front of the bowling ball, about 2 feet, take your fist and just push it deep into the bed. What happens? The bowling ball rolls forward.
 
 [01:47:36] Art Bell:  
 Absolutely.
@@ -2108,7 +2108,7 @@ I think it was four of us, and they, we were standing there, you know, out, clos
 Yeah.
 
 [01:53:34] Bob Lazar:  
-Now, little did we know that the security guys had snuck up on us, and they were no more than six feet from our noses.
+Now, little did we know that the security guys had snuck up on us, and they were no more than 6 feet from our noses.
 
 [01:53:43] Art Bell:  
 Listening to you say things like, right,

@@ -1753,7 +1753,7 @@ It was my turn. Yeah, I had a question. All right, actually, I have several. But
 Yes.
 
 [02:01:25] Caller 19 (Steve):  
-And it is called The HAB Theory. H-A-B. The HAB Theory. The name H-A-B stands for the name of the character in the book is Herbert Allen Boardman, and he had all this evidence about an upcoming rotation, which in the book, in that book, it had to do with excessive ice, not you know, making the planet rotate ninety degrees. And he had all this evidence, and nobody would listen to him. So what he did was fashion a wax bullet.
+And it is called The HAB Theory. H-A-B. The HAB Theory. The name H-A-B stands for the name of the character in the book is Herbert Allen Boardman, and he had all this evidence about an upcoming rotation, which in the book, in that book, it had to do with excessive ice, not you know, making the planet rotate 90 degrees. And he had all this evidence, and nobody would listen to him. So what he did was fashion a wax bullet.
 
 [02:01:56] Art Bell:  
 Yeah.

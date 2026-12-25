@@ -26,7 +26,7 @@ My thing of thinking is it's the best thing that we could have done so far is to
 Now they're doing that.
 
 [00:05:49] Caller 1 (Jeffrey):  
-The next thing they want to do is not turn him over to the UN for some tribunal. They want to have that trial and they want to have it in Baghdad. The Iraqi folks of Iraq need to do the trial in order for all this to pull off right. Without like the Nuremberg trials, they need to do it in Iraq. He needs to face everybody that he has killed, maimed, hurt, or terrorized the last thirty years.
+The next thing they want to do is not turn him over to the UN for some tribunal. They want to have that trial and they want to have it in Baghdad. The Iraqi folks of Iraq need to do the trial in order for all this to pull off right. Without like the Nuremberg trials, they need to do it in Iraq. He needs to face everybody that he has killed, maimed, hurt, or terrorized the last 30 years.
 
 [00:06:17] Art Bell:  
 Well, that's an interesting thought because I would think an Iraqi court and jury is probably going to be considerably more severe than one here in the U.S. What do you think?

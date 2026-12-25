@@ -467,7 +467,7 @@ Just a little longer?
 Probably maybe ten more minutes. I really don't. I it's conspiracy. Conspiracy. I really don't like this.
 
 [00:19:29] Art Bell:  
-All right, all right, all right, all right. Give me ten minutes. I'll be happy with that. Stand by, in this dimension. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
+All right, all right, all right, all right. Give me 10 minutes. I'll be happy with that. Stand by, in this dimension. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
 
 [00:19:42] Art Bell:  
 You know, at the top of the hour, we have a Ph.D.-type professor coming on to talk about time travel. Real-time travel is such a romantic notion for me. How about you?
@@ -569,9 +569,9 @@ What?
 Hello?
 
 [00:23:17] Art Bell:  
-We we lost him. We lost him. He's gone. He's gone. We lost him. Out of gas. Well, he said he only had ten minutes, and I guess that's true.
+We we lost him. We lost him. He's gone. He's gone. We lost him. Out of gas. Well, he said he only had 10 minutes, and I guess that's true.
 
-His ten minutes are up.
+His 10 minutes are up.
 
 [00:23:30] Caller 3 (Larry):  
 But I love questions like that, Art.
@@ -1027,7 +1027,7 @@ I've got to scoot. We are going to talk about time tonight, as we already have b
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:37:29] Art Bell:  
-All right. my favorite subject of them all. Frankly, it's time travel, and we've got somebody who's doing the real research, the hardware research. He's amazing. He's Dr. David Anderson. I had him on shortly before I left last April, and I think you're going to want to hear what he has to say. And we'll catch up on what he's done. All of that immediately ahead. But rest assured, my friend, that that first hour is going to be repeated as soon as we get into repeat at the end of the program. Oh, one more thing. I've had enough fun with you, I guess, on the webcam. That photograph on the webcam site where you would normally see me live. I'll tell you what. I'll give you fifteen minutes to look at it on the website, and then I'll turn on the webcam again. But I thought I'd just leave it up there for shock value. Some listener sent it after the program. I called Keith. Said, "Hey, why don't we put it up there where the webcam would normally be?" And he said, "Yeah, that'd be fun." So if you want to see it, go and see it. Fifteen minutes, it'll be gone. Now comes Dr. David Anderson. He is a former United States Air Force officer, scientist, and flight test engineer. Founder of a company called the Time Travel Research Center. This company has pioneered the development of a time warped field technology. Did you hear me? Pioneered the development of a time warped field technology, that is demonstrating that real time control is much closer than most of us realize. His company and research association are dedicated exclusively to advancing the science, technology, and research that will deliver practical time control for us all. Doctor Anderson, most his most recent publication is a brand new video called "Time Travel - Journeys into Time." Ha ha! This video traces the complete history of our views on time and time travel, from the ancient views of time to the latest ground breaking technologies that are ready to change our world in the most exciting ways you can imagine. Here is Dr. David Anderson. Doctor, welcome back to the program.
+All right. my favorite subject of them all. Frankly, it's time travel, and we've got somebody who's doing the real research, the hardware research. He's amazing. He's Dr. David Anderson. I had him on shortly before I left last April, and I think you're going to want to hear what he has to say. And we'll catch up on what he's done. All of that immediately ahead. But rest assured, my friend, that that first hour is going to be repeated as soon as we get into repeat at the end of the program. Oh, one more thing. I've had enough fun with you, I guess, on the webcam. That photograph on the webcam site where you would normally see me live. I'll tell you what. I'll give you fifteen minutes to look at it on the website, and then I'll turn on the webcam again. But I thought I'd just leave it up there for shock value. Some listener sent it after the program. I called Keith. Said, "Hey, why don't we put it up there where the webcam would normally be?" And he said, "Yeah, that'd be fun." So if you want to see it, go and see it. 15 minutes, it'll be gone. Now comes Dr. David Anderson. He is a former United States Air Force officer, scientist, and flight test engineer. Founder of a company called the Time Travel Research Center. This company has pioneered the development of a time warped field technology. Did you hear me? Pioneered the development of a time warped field technology, that is demonstrating that real time control is much closer than most of us realize. His company and research association are dedicated exclusively to advancing the science, technology, and research that will deliver practical time control for us all. Doctor Anderson, most his most recent publication is a brand new video called "Time Travel - Journeys into Time." Ha ha! This video traces the complete history of our views on time and time travel, from the ancient views of time to the latest ground breaking technologies that are ready to change our world in the most exciting ways you can imagine. Here is Dr. David Anderson. Doctor, welcome back to the program.
 
 [00:39:54] David Anderson:  
 Thank you, Art. It's good to be here, and it's great to have you back on the air.
@@ -1378,7 +1378,7 @@ That coupling, as soon as it before when there was just magnetism and electric f
 All right, I understand the analogy. It's a really good one. You're absolutely right about that. But I don't understand the specific thing that you have done that has allowed this.
 
 [01:11:54] David Anderson:  
-Well, the specific thing that we've done is we've we've created what we call a a general relative, you know, when you talk about dilating time, people always talk about special relativity and general relativity, meaning that you can dilate time two ways that are accepted today with very fast speeds or very heavy gravity. Our field is more along the lines of a general relativistic effect. Essentially, though, you ask about the generator, we have an antenna configuration. We introduce this rotational electromagnetic field. It's very large. It's probably about seven meters high. The antenna configuration itself, so about twenty feet. The time warp field generator itself. We have injectors that inject a gas reagent that help us create a very large amount of energy. When we initiate a field, we require a lot of energy.
+Well, the specific thing that we've done is we've we've created what we call a a general relative, you know, when you talk about dilating time, people always talk about special relativity and general relativity, meaning that you can dilate time two ways that are accepted today with very fast speeds or very heavy gravity. Our field is more along the lines of a general relativistic effect. Essentially, though, you ask about the generator, we have an antenna configuration. We introduce this rotational electromagnetic field. It's very large. It's probably about 7 meters high. The antenna configuration itself, so about 20 feet. The time warp field generator itself. We have injectors that inject a gas reagent that help us create a very large amount of energy. When we initiate a field, we require a lot of energy.
 
 [01:12:49] Art Bell:  
 And you're talking just about an electromagnetic field, right?

@@ -431,7 +431,7 @@ And it could be from the Middle East. I mean, it could be from Asia.
 From Asia.
 
 [00:33:09] Evelyn Paglini:  
-All I know is that it seems to have the appearance of like flu symptoms, diarrhea, and vomiting, and pain in the abdominal area. But I don't know what it is. No one is going to be able to find it out very quickly. That's what the problem. That's why it came to me that way, and it kept coming back to me. I mean, I was sick for like ten days, and then I get well, and then about a month later, it would come back again and again because I wasn't getting the message, Art. And every time I said, "What? What is it trying to tell me? What is it trying to give me?" And then finally, that's when I got the whole thing where it was a test. It was being unleashed, and we here in the United States, as well as in other countries, were going to suffer for it.
+All I know is that it seems to have the appearance of like flu symptoms, diarrhea, and vomiting, and pain in the abdominal area. But I don't know what it is. No one is going to be able to find it out very quickly. That's what the problem. That's why it came to me that way, and it kept coming back to me. I mean, I was sick for like 10 days, and then I get well, and then about a month later, it would come back again and again because I wasn't getting the message, Art. And every time I said, "What? What is it trying to tell me? What is it trying to give me?" And then finally, that's when I got the whole thing where it was a test. It was being unleashed, and we here in the United States, as well as in other countries, were going to suffer for it.
 
 [00:33:56] Art Bell:  
 All right, Kim in Northridge, California. You're on with Dr. Paglini.

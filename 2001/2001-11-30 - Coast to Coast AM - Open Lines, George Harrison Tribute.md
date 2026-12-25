@@ -1675,7 +1675,7 @@ Okay,
 What it is, is the actual levitation he's doing does not look like that in person. They did an enhanced, rigged shot for the purpose of the show, and to this day, everyone kind of wonders why he did that.
 
 [01:48:19] Art Bell:  
-Well, okay, the only well, here's what I'd offer up. I had a caller a little while ago who said he was there and saw this when it happened, and he was ten feet away from the guy's legs.
+Well, okay, the only well, here's what I'd offer up. I had a caller a little while ago who said he was there and saw this when it happened, and he was 10 feet away from the guy's legs.
 
 [01:48:32] Caller 24 (Kurt):  
 Right, that's true. Well, I actually do this myself. I perform this levitation. In fact, I'm actually considering doing a QuickTime little video for you of myself doing it, and I can email it to you.
@@ -2476,7 +2476,7 @@ Well, how do you fool the camera?
 Well, how do you fool the camera? The picture you're talking about?
 
 [02:33:38] Art Bell:  
-You're charging that this is an edited picture that somebody went in with Photoshop or something like that and edited the photograph. Not okay. Well, here is the problem I've got with that. Again, I just talked to a guy a little while ago who was ten feet away from the guy when he did it. You know, standing there.
+You're charging that this is an edited picture that somebody went in with Photoshop or something like that and edited the photograph. Not okay. Well, here is the problem I've got with that. Again, I just talked to a guy a little while ago who was 10 feet away from the guy when he did it. You know, standing there.
 
 [02:33:57] Caller 37 (Jim):  
 Sure.

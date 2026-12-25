@@ -203,7 +203,7 @@ You know a bit about aircraft.
 Yes.
 
 [00:14:10] Mike:  
-The seasonal ice right here by McMurdo. I mentioned that Ross Ice Shelf itself, the permanent ice, is just about two miles down the road.
+The seasonal ice right here by McMurdo. I mentioned that Ross Ice Shelf itself, the permanent ice, is just about 2 miles down the road.
 
 [00:14:19] Art Bell:  
 Two miles.
@@ -212,7 +212,7 @@ Two miles.
 And that's where it's 300 feet thick. And that part doesn't really melt away seasonally. But where we're at is traditionally the point where the water comes to, which is why all of the early explorers chose this spot to embark. The seasonal ice will get to be about six to eight feet thick, I'm told. And believe it or not, they this past summer landed a fully loaded C-5 on that ice.
 
 [00:14:47] Art Bell:  
-On that ice? Oh my goodness! Six feet, six feet of ice. How far out does the ice freeze from the shore eventually, or in the dead of winter? How far out does it go?
+On that ice? Oh my goodness! 6 feet, 6 feet of ice. How far out does the ice freeze from the shore eventually, or in the dead of winter? How far out does it go?
 
 [00:15:00] Mike:  
 Well, I'm not sure if you're aware, but McMurdo is actually on Ross Island, which is an island just off the coast. I can see the continent of Antarctica from this same window I'm looking at right now. It's just across the water, but it will freeze solid between the island and the continent, and the seasonal ice will go for hundreds of miles. It will break up each year.
@@ -356,7 +356,7 @@ Well, that is part of some of the research going on, as I understand it. They do
 If you could get all the way down to the 300 foot level, drill that far down, I gee I wonder have they gone that far?
 
 [00:27:23] Mike:  
-They've actually gone farther. The 300 foot is just the ice shelf. That's the frozen ocean part, the frozen Ross Sea. That was what would normally be open water, but it's just so darn cold. Excuse me. It was freezing. Now over the continent itself, the ice is as much as three miles thick.
+They've actually gone farther. The 300 foot is just the ice shelf. That's the frozen ocean part, the frozen Ross Sea. That was what would normally be open water, but it's just so darn cold. Excuse me. It was freezing. Now over the continent itself, the ice is as much as 3 miles thick.
 
 [00:27:47] Art Bell:  
 Three miles thick.
@@ -548,7 +548,7 @@ Right.
 And it is closely analogous to what happened at Roswell. Allegedly, it makes me wonder if that movie was not commissioned by somebody in the government to begin the process of getting the American public accustomed to the notion that we have guests on this planet.
 
 [00:46:05] Art Bell:  
-Well, you heard Mike. He said in some areas the ice is three miles thick, three miles of ice. Now that's hard to even contemplate. And the bottom of that ice must be about how old?
+Well, you heard Mike. He said in some areas the ice is 3 miles thick, 3 miles of ice. Now that's hard to even contemplate. And the bottom of that ice must be about how old?
 
 [00:46:19] Peter Davenport:  
 God only knows. Thousands of years, at least, I would say. And I couldn't help but wonder, while he was saying that, how many Martian or lunar meteors or meteorites might be embedded in that ice, as I recall, that's where that Martian meteorite was found that had the tiny little tubules on it. What was it about seven or eight or nine years ago that news hit the papers? And boy, would it be fun to go hunting for meteorites down there!
@@ -2522,7 +2522,7 @@ Well, because you know I've had similar things happen to me. I have some on film
 Like what? What do you have?
 
 [02:54:52] Caller 11 (Art):  
-I have an actual like a disc, a real glowing disc over a tree, and I'm no more than maybe fifty yards from this, and I was with a friend of mine. You can hear both of us talking because we were out sighting.
+I have an actual like a disc, a real glowing disc over a tree, and I'm no more than maybe 50 yards from this, and I was with a friend of mine. You can hear both of us talking because we were out sighting.
 
 [02:55:09] Art Bell:  
 All right, sold. Now here's the deal. Number one, you've got this on videotape, right?

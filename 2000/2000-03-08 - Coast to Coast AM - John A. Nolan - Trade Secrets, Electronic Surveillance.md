@@ -2024,7 +2024,7 @@ Yeah, we have.
 I do believe there was an action or two at Osama bin Laden, whether it was proper and or just a baby milk factory. I don't know, but we.
 
 [01:56:45] John A. Nolan:  
-Yeah, as a matter of fact, I joke with some people every once in a while that it must have been really a tough job to get those forty-seven tons of chemically treated sand in there before the inspectors came in
+Yeah, as a matter of fact, I joke with some people every once in a while that it must have been really a tough job to get those 47 tons of chemically treated sand in there before the inspectors came in
 
 [01:56:57] Art Bell:  
 Around

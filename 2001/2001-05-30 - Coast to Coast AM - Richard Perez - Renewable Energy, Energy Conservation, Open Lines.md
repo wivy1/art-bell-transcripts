@@ -689,7 +689,7 @@ Yeah, that's a shadow.
 Out of my chest.
 
 [00:38:25] Art Bell:  
-Right. That's a shadow person, sir. Welcome to the minions who are seeing these creatures, and that's what we're going to talk about tomorrow night. This subject will not go away. It's really strange to bump into a phenomena this large, this new. And I say new, and here comes a lady who's been researching it for eleven years. But in terms of the number, the scale of people that are beginning to see these beings, it is something entirely new, isn't it? Don't you wonder if it's sort of leading up to something, and if so, what? Well, I'll get a lot of answers in email to that. Of course, it is, Art. It's leading up to the rapture, or it's leading up to an environmental catastrophe, or it's you name it. Depending on somebody's belief system, they understand it's coming. It'll be interesting to see what it ultimately really is, huh? West of the Rockies, you're on the air. Hi.
+Right. That's a shadow person, sir. Welcome to the minions who are seeing these creatures, and that's what we're going to talk about tomorrow night. This subject will not go away. It's really strange to bump into a phenomena this large, this new. And I say new, and here comes a lady who's been researching it for 11 years. But in terms of the number, the scale of people that are beginning to see these beings, it is something entirely new, isn't it? Don't you wonder if it's sort of leading up to something, and if so, what? Well, I'll get a lot of answers in email to that. Of course, it is, Art. It's leading up to the rapture, or it's leading up to an environmental catastrophe, or it's you name it. Depending on somebody's belief system, they understand it's coming. It'll be interesting to see what it ultimately really is, huh? West of the Rockies, you're on the air. Hi.
 
 [00:39:29] Caller 9 (Art):  
 Oh, great! Hi, this is Art from Anaheim.
@@ -782,7 +782,7 @@ Oh, they certainly were,
 And people were not as aware of the rising cost of electricity, the increasing scarcity of fuel, and all the political controversy about it. But most of all, their electric bills in November of 87. Well, nothing like they are now.
 
 [00:50:59] Richard Perez:  
-No, in '87, the only folks who were seriously interested in making their own electricity or in energy efficiency were folks that were living off grid, people who had moved to a piece of property that was beyond the end of the power line, an unaffordable distance from the end of the power line. And these days, that distance is about a quarter of a mile. In those days, the distance was about four miles. The systems were more expensive. Electricity was cheaper, but there were folks who moved out into the back country, and the power company wanted too much money to run the lines in. Our particular place is six miles from the end of the power line.
+No, in '87, the only folks who were seriously interested in making their own electricity or in energy efficiency were folks that were living off grid, people who had moved to a piece of property that was beyond the end of the power line, an unaffordable distance from the end of the power line. And these days, that distance is about a quarter of a mile. In those days, the distance was about 4 miles. The systems were more expensive. Electricity was cheaper, but there were folks who moved out into the back country, and the power company wanted too much money to run the lines in. Our particular place is 6 miles from the end of the power line.
 
 [00:51:43] Art Bell:  
 So you don't have your... so you're off-grid?
@@ -2246,7 +2246,7 @@ There's less water in it, so you don't have limp paper in your house. You don't 
 Really?
 
 [02:28:32] Caller 16 (Nancy):  
-No. And there's just one panel that holds water. It's about eight inches thick. There are not three or four that you have to replace all the time.
+No. And there's just one panel that holds water. It's about 8 inches thick. There are not three or four that you have to replace all the time.
 
 [02:28:42] Art Bell:  
 I know the amount of difference in power used is. It's incredible. It's-
@@ -2882,7 +2882,7 @@ So in other words, the temperature of the earth propagated through the swimming 
 Right.
 
 [03:02:24] Art Bell:  
-All right, I I understand, and I still hear radio on in the background. No radios. Turn them off when you get on the air. The problem is that we have husbands and friends who want to sit in the in the room and listen. No no no no no no can't do that. I understand exactly what she just said though. That's interesting, isn't it? That at the bottom level, you go way down, you create a swimming pool, which is the central part at the bottom of your house, and the house, no matter what, will stay at seventy degrees. Now that's a fairly appealing idea. First-time caller line, you're on the air. Hello.
+All right, I I understand, and I still hear radio on in the background. No radios. Turn them off when you get on the air. The problem is that we have husbands and friends who want to sit in the in the room and listen. No no no no no no can't do that. I understand exactly what she just said though. That's interesting, isn't it? That at the bottom level, you go way down, you create a swimming pool, which is the central part at the bottom of your house, and the house, no matter what, will stay at 70 degrees. Now that's a fairly appealing idea. First-time caller line, you're on the air. Hello.
 
 [03:03:05] Caller 29:  
 Yes. Good morning, Art.
@@ -3077,7 +3077,7 @@ Okay, can I tell you one more thing?
 One more thing.
 
 [03:09:27] Caller 32:  
-Yeah, those yeah, those things where you saw creatures, and I saw two huge birds. They were so big; they were like five feet tall.
+Yeah, those yeah, those things where you saw creatures, and I saw two huge birds. They were so big; they were like 5 feet tall.
 
 [03:09:34] Art Bell:  
 You saw two five-foot-tall birds.

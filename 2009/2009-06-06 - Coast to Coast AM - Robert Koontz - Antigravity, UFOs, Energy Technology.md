@@ -817,7 +817,7 @@ That's right,
 An occurrence. But if that antenna is fixed to the ground, and the ground and the magnetic field moves with the earth, you're not getting a varying time varying magnetic field. So that would not be a conventional explanation, in my opinion.
 
 [02:01:44] Art Bell:  
-All right. Well, just for the record, the center of that antenna, the feed point, is at 100 feet. The rest of the antenna, which involves well over a mile of wire, actually two miles because it's double, is at 75 feet on 13 towers over five acres, and it produces. I mean, you know, you would imagine that there'd be a buildup on it, but you can actually go to the switch that's designed to go to ground for safety, and you can just keep throwing it and throwing it and throwing it. So it's not a slow buildup. It's there every time. There's a discharge. Boom! It's there immediately again as strong. So,
+All right. Well, just for the record, the center of that antenna, the feed point, is at 100 feet. The rest of the antenna, which involves well over a mile of wire, actually 2 miles because it's double, is at 75 feet on 13 towers over 5 acres, and it produces. I mean, you know, you would imagine that there'd be a buildup on it, but you can actually go to the switch that's designed to go to ground for safety, and you can just keep throwing it and throwing it and throwing it. So it's not a slow buildup. It's there every time. There's a discharge. Boom! It's there immediately again as strong. So,
 
 [02:02:25] Robert Koontz:  
 Now let me say this. You say that the spark jumps over an inch, right?

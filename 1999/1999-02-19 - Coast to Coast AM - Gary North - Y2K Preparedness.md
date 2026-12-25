@@ -798,7 +798,7 @@ Yeah, that's that really is very good advice. Karen Anderson has the site that I
 Sure.
 
 [01:27:12] Gary North:  
-Now there is a there is an organization in the United States that's been telling people to do this for at least forty years. It's called the Church of Jesus Christ of Latter-day Saints. I'm not a Mormon, but I have always thought, gee, that's eminently sensible advice.
+Now there is a there is an organization in the United States that's been telling people to do this for at least 40 years. It's called the Church of Jesus Christ of Latter-day Saints. I'm not a Mormon, but I have always thought, gee, that's eminently sensible advice.
 
 [01:27:27] Art Bell:  
 Sure.

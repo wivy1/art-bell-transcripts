@@ -38,7 +38,7 @@ I don't know. Well, my relationship with Dr. Hawass has been very smooth of late
 Perhaps so. I too have been talking with Zahi. He is going to be giving me a personal tour when I get over to you know when I get over there, and I'm going over in about a week now. Anyway, I what I want to do is find out. I got kind of a sketch of you. I read a little stuff here. Tell me about yourself.
 
 [00:18:20] Boris Said:  
-Well, well, I don't know how much there is to tell. I sort of backed into this whole area. I used to be pretty much involved in sports. I did a lot of automobile racing, and I was on a couple of American Olympic bobsled teams and was in the real estate business. And then through a chance meeting, really with Dr. Jim Hurtak, oh golly, twelve or thirteen years ago, I wound up in South Africa running a film project to interview a Zulu high priest, a high sanusi or witch doctor, if you like, and that's what got me into this business. I got from that. I guess I went to filming some dolphins in Florida with some sports photographers, and was involved there with some studies of autistic children, and we wound up slowing the dolphins down with super slow motion so the kids could see them better and that sort of thing. And then I ran into John Anthony West, who, quite by accident, who I hadn't seen for forty years. We'd sort of been friends when we were teenagers, and I wound up with him in the original Sphinx project, The Mystery of the Sphinx, which was in Egypt in 1990 through 1993.
+Well, well, I don't know how much there is to tell. I sort of backed into this whole area. I used to be pretty much involved in sports. I did a lot of automobile racing, and I was on a couple of American Olympic bobsled teams and was in the real estate business. And then through a chance meeting, really with Dr. Jim Hurtak, oh golly, twelve or thirteen years ago, I wound up in South Africa running a film project to interview a Zulu high priest, a high sanusi or witch doctor, if you like, and that's what got me into this business. I got from that. I guess I went to filming some dolphins in Florida with some sports photographers, and was involved there with some studies of autistic children, and we wound up slowing the dolphins down with super slow motion so the kids could see them better and that sort of thing. And then I ran into John Anthony West, who, quite by accident, who I hadn't seen for 40 years. We'd sort of been friends when we were teenagers, and I wound up with him in the original Sphinx project, The Mystery of the Sphinx, which was in Egypt in 1990 through 1993.
 
 [00:19:32] Art Bell:  
 I would think a lot of the audience got an opportunity to see that. I did. I remember that The Mystery of the Sphinx. What an incredible program. All right, see, I chewed up the first half hour, so we'll be clear next half hour. Take a rest, and we'll come back and really bite into all of this. Boris Said is my guest. We're going to be talking specifically about the pyramids, what he thinks is inside of, what part he played in the Schor Expedition and why he is now no longer a part of the Schor Expedition. Believe me when I tell you, this will be an interesting evening. Egypt. I'm Art Bell, and this is Coast to Coast AM.
@@ -416,7 +416,7 @@ And it was about halfway up the causeway.
 Okay.
 
 [00:56:47] Boris Said:  
-And but the story that I was told by an old Nubian guide was that the well had been dug in 1946 after the war in a search for water, and that there were two little Nubian kids down in the well chipping away with hammer and chisel, which was how they dug in those days. When the bottom of the well collapsed and they fell about thirty feet. When the dust had settled and they lit their torches, they found that they were sitting, to their horror, on a sarcophagus.
+And but the story that I was told by an old Nubian guide was that the well had been dug in 1946 after the war in a search for water, and that there were two little Nubian kids down in the well chipping away with hammer and chisel, which was how they dug in those days. When the bottom of the well collapsed and they fell about 30 feet. When the dust had settled and they lit their torches, they found that they were sitting, to their horror, on a sarcophagus.
 
 [00:57:20] Art Bell:  
 On a sarcophagus.
@@ -440,7 +440,7 @@ Might have been myth, but twenty years later, they built the Aswan Dam, and it r
 Right,
 
 [00:57:59] Boris Said:  
-Or maybe even 46 feet, depending on who you believe. And to make a long story short, lo and behold, there was water in the well. And the Egyptians put a motor down there and a pump, and actually pumped water out of that well for twenty years.
+Or maybe even 46 feet, depending on who you believe. And to make a long story short, lo and behold, there was water in the well. And the Egyptians put a motor down there and a pump, and actually pumped water out of that well for 20 years.
 
 [00:58:14] Art Bell:  
 Twenty years.
@@ -470,7 +470,7 @@ Using it as a water source.
 Okay.
 
 [00:58:27] Boris Said:  
-Now, again, that's hearsay, but that's what I was told. So, in 1992, when we went down in that down that well, at the bottom of the iron steps, which were pretty rickety, let me tell you, there was this cavern, like, that was, I would say, filled to within about six feet of the ceiling.
+Now, again, that's hearsay, but that's what I was told. So, in 1992, when we went down in that down that well, at the bottom of the iron steps, which were pretty rickety, let me tell you, there was this cavern, like, that was, I would say, filled to within about 6 feet of the ceiling.
 
 [00:58:48] Art Bell:  
 All right,
@@ -557,7 +557,7 @@ There were clearly some signs of disturbed stones down there in the bottom of th
 Right?
 
 [01:04:10] Boris Said:  
-And when it turned out we weren't going to be able to dig down into the tunnel at the back of the Sphinx, I said to Tom Dobecki, our radar guy, listen, I know what happens if we can get this radar of yours down 100 feet below the surface. Will it operate? He said, of course. And I said, well, let me go show you this well. So we went in the well, and I'm sorry, Dobecki was not with us in November when I did this. What I did was I took Danley down there in November, and we went down into that into the bottom of that well, and lo and behold, the water had receded about fifteen feet.
+And when it turned out we weren't going to be able to dig down into the tunnel at the back of the Sphinx, I said to Tom Dobecki, our radar guy, listen, I know what happens if we can get this radar of yours down 100 feet below the surface. Will it operate? He said, of course. And I said, well, let me go show you this well. So we went in the well, and I'm sorry, Dobecki was not with us in November when I did this. What I did was I took Danley down there in November, and we went down into that into the bottom of that well, and lo and behold, the water had receded about 15 feet.
 
 [01:04:45] Art Bell:  
 Ah,
@@ -731,7 +731,7 @@ Exactly.
 Sure. Okay.
 
 [01:14:40] Boris Said:  
-Now, what I did subsequent to that, and it's a matter of record, was I delivered a letter to Doctor Hawass in which I gave him my word that I didn't know that we had no permission and offered him that footage. I said this: this footage will not be released, publicized, or made use of in any way by anyone without your specific written permission to do so. And I offered to give him the footage because I've been in Egypt for ten years, and I just I was appalled that this had happened and we didn't know about it.
+Now, what I did subsequent to that, and it's a matter of record, was I delivered a letter to Doctor Hawass in which I gave him my word that I didn't know that we had no permission and offered him that footage. I said this: this footage will not be released, publicized, or made use of in any way by anyone without your specific written permission to do so. And I offered to give him the footage because I've been in Egypt for 10 years, and I just I was appalled that this had happened and we didn't know about it.
 
 [01:15:10] Art Bell:  
 Right.
@@ -1526,7 +1526,7 @@ Well, you can't see through the shaft, right? The shaft's got a bend in it, so y
 So that would cut off the vibration.
 
 [02:18:33] Boris Said:  
-Well, the point is that it certainly wasn't there to keep the rain out. If the shaft is eight inches square and
+Well, the point is that it certainly wasn't there to keep the rain out. If the shaft is 8 inches square and
 
 [02:18:37] Art Bell:  
 You're darn right. Well, you're darn right. All right, Boris, hang tight. We'll be right back. Bottom of the hour. This is Coast to Coast.
@@ -1766,7 +1766,7 @@ And if you strike the point of it with your fist, there's an audible hum at the 
 Wow.
 
 [02:32:18] Boris Said:  
-The thing is ten feet on a side, and Art, if you're in Egypt, you should do this. You pound your fist on one end of the thing and you can hear the hum on the other. And the thought occurred to me that if every one of those obelisks had a different vibration, then you could pop it with a laser or something if you were up at forty or fifty thousand feet, and it might tell you where you were if you knew what resonance to expect as a flashing beacon.
+The thing is 10 feet on a side, and Art, if you're in Egypt, you should do this. You pound your fist on one end of the thing and you can hear the hum on the other. And the thought occurred to me that if every one of those obelisks had a different vibration, then you could pop it with a laser or something if you were up at forty or fifty thousand feet, and it might tell you where you were if you knew what resonance to expect as a flashing beacon.
 
 [02:32:44] Art Bell:  
 Or if you got several of them going, it might produce an effect that nobody...
@@ -2699,7 +2699,7 @@ Hopefully, it was good.
 Yeah, it was actually.
 
 [03:11:54] Caller 25:  
-Yeah, well, he's interesting. I just thought, you know, I just wanted to make the comments about the pyramids, and also, there's a man named Edward Leedskalnin who's been dead for about seventy years now, now who claimed to know how the pyramids were built? He built a coral castle. It's 20 miles south of Miami.
+Yeah, well, he's interesting. I just thought, you know, I just wanted to make the comments about the pyramids, and also, there's a man named Edward Leedskalnin who's been dead for about 70 years now, now who claimed to know how the pyramids were built? He built a coral castle. It's 20 miles south of Miami.
 
 [03:12:08] Boris Said:  
 Oh yeah, I've been there.

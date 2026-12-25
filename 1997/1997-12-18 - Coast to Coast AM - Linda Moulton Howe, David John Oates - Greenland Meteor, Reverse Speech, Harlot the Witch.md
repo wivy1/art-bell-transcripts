@@ -74,7 +74,7 @@ Oh, we did a call trace on it. It's simply a *69 on my phone, and the other phon
 You mean the other phone line in your own house?
 
 [00:06:13] David John Oates:  
-In my own house, and there was no one in the house at the time. I mean, I live in a barricaded prop property now. I've got big gates and barbed wire fence around my five acre lot. The only people home was me and my three kids.
+In my own house, and there was no one in the house at the time. I mean, I live in a barricaded prop property now. I've got big gates and barbed wire fence around my 5 acre lot. The only people home was me and my three kids.
 
 [00:06:28] Art Bell:  
 So there would have been only two ways this could have occurred. Somebody would have been out at the junction box near your house, or they would have been connected somehow in the phone company to be able to accomplish.

@@ -877,7 +877,7 @@ All right, let's ask this caller then. Hey, caller.
 Yeah.
 
 [00:49:36] Art Bell:  
-If you were to have some illness or an accident, somebody's you know threw you sixty feet in the air, hit you with a car or something, and you had your breathing stopped, your heart stopped, your brain waves stopped, blah blah, everything stopped, and you had an experience and you saw a light and a being, and another place, and you saw your own body being worked on by paramedics, would that change your mind?
+If you were to have some illness or an accident, somebody's you know threw you 60 feet in the air, hit you with a car or something, and you had your breathing stopped, your heart stopped, your brain waves stopped, blah blah, everything stopped, and you had an experience and you saw a light and a being, and another place, and you saw your own body being worked on by paramedics, would that change your mind?
 
 [00:50:07] Caller 1:  
 I would really begin to question my own mental state then.

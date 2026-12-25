@@ -2088,7 +2088,7 @@ Yes, ma'am.
 And my name is Dale. And I was listening to you earlier, and a lady called talking about the waterfall experience she had.
 
 [03:16:18] Art Bell:  
-Dragged sixty feet, I believe she said, through a virtual tunnel.
+Dragged 60 feet, I believe she said, through a virtual tunnel.
 
 [03:16:22] Caller 23 (Dale):  
 Yeah. Right. Well, I have something similar to this. This was back when I was sixteen, about '69, and it was in New York, in at Jones Beach in Long Island.

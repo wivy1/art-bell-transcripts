@@ -82,13 +82,7 @@ I'm in Washington D.C.
 In Washington D.C. How's everything in the Beltway?
 
 [00:04:42] Tom Van Flandern:  
-Well,
-
-[00:04:44] Tom Van Flandern:  
-It's NASA territory here,
-
-[00:04:46] Tom Van Flandern:  
-Of course.
+Well, it's NASA territory here, of course.
 
 [00:04:47] Art Bell:  
 All right. Last night, I'm sure you both had an opportunity to listen. We had two people from NASA here, a rather unusual opportunity to to have NASA present, in the personages of Don Savage and Ray Villard. And I guess I would be interested in your takes on what you heard last night, and that will take us, I suppose, many places. Who would like to begin? Tom, go ahead.
@@ -1415,7 +1409,7 @@ If you look at the whole planet, all right, Mars is 4,200 miles across.
 Uh huh.
 
 [01:59:01] Richard C. Hoagland:  
-Okay, which is half the size of the Earth, but it has no oceans at present. Which means if you do a calculation for the total land area, Tom, help me on this, okay? It's equivalent to to the total land area on Earth. That's a huge amount of real estate to get high res-that is, two or three meter data, which is six or eight feet data. All right, for the smallest thing you can see, of more than 1 or 2% is going to be pushing it in the two-year life of the expected mission. Just because of computer time and bandwidth and pointing and all those things.
+Okay, which is half the size of the Earth, but it has no oceans at present. Which means if you do a calculation for the total land area, Tom, help me on this, okay? It's equivalent to to the total land area on Earth. That's a huge amount of real estate to get high res-that is, 2 or 3 meter data, which is 6 or 8 feet data. All right, for the smallest thing you can see, of more than 1 or 2% is going to be pushing it in the two-year life of the expected mission. Just because of computer time and bandwidth and pointing and all those things.
 
 [01:59:42] Tom Van Flandern:  
 Well, just to just to fill in the details a little bit more, the spacecraft will be in an orbit that takes it over both Martian poles every time around, and every two hours roughly. Every two hours, and it will always be flying relative to day and night on Mars, such that the during the during the daytime passes, it'll always be two in the afternoon Mars time. 
@@ -1487,7 +1481,7 @@ Not only was it on the equator, which is where you built something if you were w
 Yes.
 
 [02:06:02] Tom Van Flandern:  
-Not only that, but the present face is tipped some twenty or thirty degrees
+Not only that, but the present face is tipped some 20 or 30 degrees
 
 [02:06:08] Art Bell:  
 Off vertical. Huh.

@@ -745,7 +745,7 @@ Until
 So the news media has total control of the vote, and I just found out from an investigator in Polk County, Florida, that there's a company called AIS, American Information Systems. Now, what we also discovered was that companies? They're a private companies, and I have an open letter to Ross Perot in the book telling him about this, and he's gotten it from many people, believe me. Is saying that these companies go and run the elections for the election supervisors around America because they don't know how to the election people don't know how to run the computers, and they come in for thousands of taxpayers dollars unbeknownst to the taxpayer without public bid, and they run these elections on every election hundreds of thousands of dollars per election.
 
 [00:50:01] Art Bell:  
-All right, James, I've got a fact here. It says when ten thousand people show up for Pat Buchanan's rally and a couple dozen show up for Dole, who do you really think is the front runner? So yeah,
+All right, James, I've got a fact here. It says when 10,000 people show up for Pat Buchanan's rally and a couple dozen show up for Dole, who do you really think is the front runner? So yeah,
 
 [00:50:11] James Collier:  
 Well wait, we'll get to that.

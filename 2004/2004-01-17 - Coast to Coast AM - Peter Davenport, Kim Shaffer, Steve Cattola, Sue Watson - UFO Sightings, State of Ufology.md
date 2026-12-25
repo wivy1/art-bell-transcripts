@@ -1198,7 +1198,7 @@ Yes, and some of our listeners may be saying, "Good heavens, who is this guy Dav
 Remind everybody of the agenda.
 
 [01:41:33] Peter Davenport:  
-The agenda was they had a specific interest in all of those cases that we had posted to our website that pertained to the alleged presence of a UFO in proximity to a commercial airliner. After all, this was only about ten months after the tragedy of TWA 800 off the coast of New York, and that was that. Appeared at the outset of what was to have been a one-hour meeting. In point of fact, it went to four hours nonstop. Art, so I conclude from that fact that they clearly were getting information that they found interesting and that was worth their while. Halfway through that meeting, Art, one of the individuals present turned to me and they said, "Peter," this individual said, "Peter, we have a special question for you." And I can almost repeat the question verbatim from memory.
+The agenda was they had a specific interest in all of those cases that we had posted to our website that pertained to the alleged presence of a UFO in proximity to a commercial airliner. After all, this was only about 10 months after the tragedy of TWA 800 off the coast of New York, and that was that. Appeared at the outset of what was to have been a one-hour meeting. In point of fact, it went to four hours nonstop. Art, so I conclude from that fact that they clearly were getting information that they found interesting and that was worth their while. Halfway through that meeting, Art, one of the individuals present turned to me and they said, "Peter," this individual said, "Peter, we have a special question for you." And I can almost repeat the question verbatim from memory.
 
 [01:42:28] Art Bell:  
 Go right ahead.

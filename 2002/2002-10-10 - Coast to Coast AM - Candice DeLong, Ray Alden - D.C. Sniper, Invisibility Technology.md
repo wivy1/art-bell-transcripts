@@ -1516,7 +1516,7 @@ Yes, that's true. It's just a question of.
 Oh, that's interesting.
 
 [01:54:21] Ray Alden:  
-It's just a question of resolution at that point. You know, if I'm five feet from it and it has resolution of pixel size of one foot, then that's different than pixel size of a quarter inch.
+It's just a question of resolution at that point. You know, if I'm 5 feet from it and it has resolution of pixel size of one foot, then that's different than pixel size of a quarter inch.
 
 [01:54:31] Art Bell:  
 If you have one foot resolution, how far away do you have to be for that object to be rendered invisible to the naked eye?

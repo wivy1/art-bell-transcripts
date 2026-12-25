@@ -1682,7 +1682,7 @@ All right, if you've seen the website, please don't name-
 No, no, thank you. Thank you. On the Mindazzle website, the words "U.S. government-sponsored research program." That's one question.
 
 [02:07:00] Art Bell:  
-Well, okay, let's answer that one. Remote viewing for ten years, sir, at the tune of $20 million was government-sponsored. It was, I think, the CIA, wasn't it, Ed?
+Well, okay, let's answer that one. Remote viewing for 10 years, sir, at the tune of $20 million was government-sponsored. It was, I think, the CIA, wasn't it, Ed?
 
 [02:07:11] Edward A. Dames:  
 It was CIA first, and then the Army. But all that's cited in all the papers and all the documents. All you have to do is do some homework, push some buttons on a search engine, and it's all right there for you.

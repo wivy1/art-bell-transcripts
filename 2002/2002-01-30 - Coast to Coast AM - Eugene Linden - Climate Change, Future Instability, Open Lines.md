@@ -47,7 +47,7 @@ I'm not. I'm not. I'm good five inches away, maybe six.
 Flexibility.
 
 [00:22:03] Art Bell:  
-Well, wait a minute. With my tongue out, maybe four. But at four inches, where are you?
+Well, wait a minute. With my tongue out, maybe four. But at 4 inches, where are you?
 
 [00:22:10] Caller 1 (Brandy):  
 I'm in East Tennessee.
@@ -209,7 +209,7 @@ Where you're at. That I just wanted to call and share a little weather story in 
 Okay.
 
 [00:25:53] Caller 2 (Tyler):  
-We have a pretty big ice storm here. About three inches of ice on the trees.
+We have a pretty big ice storm here. About 3 inches of ice on the trees.
 
 [00:26:01] Art Bell:  
 And is this like rain that fell and then froze as ice and accumulated?
@@ -775,7 +775,7 @@ I'll try to go through it simply enough. One of the ways that heat is distribute
 Yes, indeed.
 
 [00:56:03] Eugene Linden:  
-Well, in the North Atlantic, what happens is that through evaporation, it gives off the water becomes saltier. It releases heat, and salt water is heavier and it sinks. At a point, and this is a large amount of water, where the point at which this current sinks and forms deep seawater, it is ten miles wide and 600 feet deep. That's how big. That's the amount of water we're talking about here.
+Well, in the North Atlantic, what happens is that through evaporation, it gives off the water becomes saltier. It releases heat, and salt water is heavier and it sinks. At a point, and this is a large amount of water, where the point at which this current sinks and forms deep seawater, it is 10 miles wide and 600 feet deep. That's how big. That's the amount of water we're talking about here.
 
 [00:56:34] Art Bell:  
 Really big.

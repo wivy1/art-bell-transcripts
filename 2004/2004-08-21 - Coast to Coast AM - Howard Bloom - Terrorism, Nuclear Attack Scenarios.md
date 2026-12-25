@@ -428,7 +428,7 @@ Art. That is exactly what I'm saying. And but Michael slipped into the hands of 
 You know, yeah. Listen, I first of all, we probably oughtn't talk about this. I mean, it's a court case ongoing, so that's something I'd probably rather avoid. But I am interested in his behavior. Really interested in his behavior, and you really think that's the answer? That he- it was sort of an image, crazy image, kind of thing. I'm told that if people are telling a lie, it's not a direct analogy, but after a while, they finally believe that lie themselves. They believe it to be true. They've told it so many times, they believe it to be true. And you think this weird acting slipped from something for the audience to becoming the reality for Michael. That's an incredible story in itself.
 
 [00:58:09] Howard Bloom:  
-Well, in a strange way, yes. I think that in all probability, I don't know what's going on with Michael's face, and it horrifies me when I see what's happened to Michael's face since the days when I knew him. But I do know that there are people around him who are encouraging him. People who work the way that the people around him work, usually try to get their stars hooked on drugs, and very, very isolated from reality. And they isolate them from reality by surrounding them. They say, "Look, your accountant, the guy that you've trusted for the last twenty years, he was good enough for you when you were a star. That now you're a megastar. Now you need a megastar accountant." And they put an accountant in place.
+Well, in a strange way, yes. I think that in all probability, I don't know what's going on with Michael's face, and it horrifies me when I see what's happened to Michael's face since the days when I knew him. But I do know that there are people around him who are encouraging him. People who work the way that the people around him work, usually try to get their stars hooked on drugs, and very, very isolated from reality. And they isolate them from reality by surrounding them. They say, "Look, your accountant, the guy that you've trusted for the last 20 years, he was good enough for you when you were a star. That now you're a megastar. Now you need a megastar accountant." And they put an accountant in place.
 
 [00:58:54] Art Bell:  
 Yeah.
@@ -524,7 +524,7 @@ Of Osama and behind him all kinds of pictures of the towers falling. Yeah, in Ni
 Yes.
 
 [01:09:09] Howard Bloom:  
-In that country, just one poster seller said he had people driving to his place from forty miles around to buy posters. There were Osama toys circulating in the Islamic community. Osama has become the Saladin, you know, the great heroic figure.
+In that country, just one poster seller said he had people driving to his place from 40 miles around to buy posters. There were Osama toys circulating in the Islamic community. Osama has become the Saladin, you know, the great heroic figure.
 
 [01:09:25] Art Bell:  
 All right, maybe the analogy is beginning to sink in a little bit. You're saying that he's at that level in that world in the Islamic world, a superstar. A superstar. Oh, I get it. All right, so yeah, I get it now.
@@ -698,7 +698,7 @@ Ah, but not these.
 What?
 
 [01:23:24] Howard Bloom:  
-These have a liquid oxygen propulsion system, called a MESMA, and the liquid oxygen propulsion system allows them to stay submerged, just like a nuclear sub, for sixty days without coming up for air.
+These have a liquid oxygen propulsion system, called a MESMA, and the liquid oxygen propulsion system allows them to stay submerged, just like a nuclear sub, for 60 days without coming up for air.
 
 [01:23:38] Art Bell:  
 Oh my God! Where are
@@ -749,7 +749,7 @@ Howard just told us something that's probably the scariest thing I've ever heard
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:59] Art Bell:  
-Well, there's really no question about it. Submarines that can't be detected with nuclear weapons that can be delivered are-it's the most frightening prospect that anybody could ever imagine. And Howard Bloom is saying it's real that they do exist. We have yet to ask if they're actually in the hands of Al Qaeda, but I think we'll do that next. Did you? All right. Once again, Howard Bloom. And just before we get back to the subs, Howard, there is something that I want to bring up with you. And I'm in a big tangle with these 9/11 conspiracy people. And they ask questions like this: Hey, Art, what's wrong with you? Do you really think that ten people with a knife could have done this? If so, I've got two bridges for you. Well, so you know there is this group out there right now, Howard, that thinks that people within the United States government did this to themselves? That this is all a great conspiracy orchestrated from within the dark center of the New World Order, or something like that? You got any thoughts on that?
+Well, there's really no question about it. Submarines that can't be detected with nuclear weapons that can be delivered are-it's the most frightening prospect that anybody could ever imagine. And Howard Bloom is saying it's real that they do exist. We have yet to ask if they're actually in the hands of Al Qaeda, but I think we'll do that next. Did you? All right. Once again, Howard Bloom. And just before we get back to the subs, Howard, there is something that I want to bring up with you. And I'm in a big tangle with these 9/11 conspiracy people. And they ask questions like this: Hey, Art, what's wrong with you? Do you really think that 10 people with a knife could have done this? If so, I've got two bridges for you. Well, so you know there is this group out there right now, Howard, that thinks that people within the United States government did this to themselves? That this is all a great conspiracy orchestrated from within the dark center of the New World Order, or something like that? You got any thoughts on that?
 
 [01:29:34] Howard Bloom:  
 Yeah, it's absolute racism. The basic idea is the only people who could possibly have done this to us are us. The only people who could possibly have done this to us are the Mossad and the CIA, right?
@@ -1178,13 +1178,13 @@ Their range is 10,000 nautical miles. In normal human terms, that's nearly 12,00
 That's incredible. You're not telling me underwater.
 
 [02:04:31] Howard Bloom:  
-Yes. No. No. Not as I said, they can go for sixty days
+Yes. No. No. Not as I said, they can go for 60 days
 
 [02:04:34] Art Bell:  
 Underwater.
 
 [02:04:35] Howard Bloom:  
-Underwater without coming up. But again, if you're Osama, and you manage to gain control of these subs, why don't you simply take them out to the middle of the Atlantic or the Pacific Ocean to some nice deep trench, keep them there for thirty days without moving a bit, so that there's no way of detecting them.
+Underwater without coming up. But again, if you're Osama, and you manage to gain control of these subs, why don't you simply take them out to the middle of the Atlantic or the Pacific Ocean to some nice deep trench, keep them there for 30 days without moving a bit, so that there's no way of detecting them.
 
 [02:04:54] Art Bell:  
 Yes.
@@ -1610,7 +1610,7 @@ And I'm an expert in mass emotion, and this is definitely war, and a crusade of 
 Well, I hope we're doing that work. Wildcard line, you're on the air with Howard Bloom. Hi,
 
 [02:37:56] Caller 11 (Dave):  
-Hi, hi, Art, hi Howard. This is Dave in Christopher. As far as how angry would us Americans get? Well, I can tell you, sir, that as one angry American, if these people pulled this shot and started nuking our cities, not only do I believe that Pakistan should be retaliated upon, but when it comes right down to it, people that have been blundering through history for at least the past three hundred years and have told us point blank, "We'll sell whatever we want to whomever we want," they should glow in the dark. I suggest we have a large order of French toast on the day that we're hit.
+Hi, hi, Art, hi Howard. This is Dave in Christopher. As far as how angry would us Americans get? Well, I can tell you, sir, that as one angry American, if these people pulled this shot and started nuking our cities, not only do I believe that Pakistan should be retaliated upon, but when it comes right down to it, people that have been blundering through history for at least the past 300 years and have told us point blank, "We'll sell whatever we want to whomever we want," they should glow in the dark. I suggest we have a large order of French toast on the day that we're hit.
 
 [02:38:35] Art Bell:  
 Well, see, now you'll get that from a lot of people, but I'm not sure that you don't end up with some sort of complete Holocaust out of it. I mean, China's involvement, maybe what's left of the Soviet Union to some degree. God knows what could happen once they begin to fly. There's a lot of war-gamed scenarios, and most of them end about the same way, you know.

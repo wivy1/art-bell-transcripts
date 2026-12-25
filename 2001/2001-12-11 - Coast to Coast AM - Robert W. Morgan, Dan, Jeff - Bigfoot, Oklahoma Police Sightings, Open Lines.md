@@ -989,10 +989,10 @@ Well, you know, Dan told us about the confrontation. In other words, you got aro
 We
 
 [01:32:35] Art Bell:  
-And you shine flashlights on this creature, and Dan said it raised itself up, and probably he said about eight feet tall. You concur with that?
+And you shine flashlights on this creature, and Dan said it raised itself up, and probably he said about 8 feet tall. You concur with that?
 
 [01:32:45] Jeff:  
-At least, at least eight feet tall.
+At least, at least 8 feet tall.
 
 [01:32:47] Art Bell:  
 He didn't really get much of a look at the face because he admitted he was in shock, and I can imagine you may well have been too. Did you get any sort of look at its face?

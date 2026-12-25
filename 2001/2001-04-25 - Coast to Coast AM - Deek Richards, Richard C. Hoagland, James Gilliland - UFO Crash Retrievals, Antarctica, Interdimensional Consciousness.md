@@ -143,7 +143,7 @@ Yes. Well, because the cutoff scores were so low because 63 Whiskey there wasn't
 You were in for how long?
 
 [00:09:29] Deek Richards:  
-I was in for ten years.
+I was in for 10 years.
 
 [00:09:31] Art Bell:  
 Ten years. So-

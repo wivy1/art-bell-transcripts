@@ -652,7 +652,7 @@ And first, I will say that I, my voice is a little hoarse. I've been fighting a 
 Oh, that's right. That's right. It acts as an antenna.
 
 [00:31:35] Caller 4 (John):  
-Right. So when I built my first little, probably two three watt transmitter, I got the same idea. Well, why not try that? And I found out that I could go and trace the wires underground for miles, or at least two miles, probably something like that. You'd find spots you couldn't hear it, and then closer you held the radio to the ground, you would be able to hear. You know, I was playing music and stuff like that.
+Right. So when I built my first little, probably two three watt transmitter, I got the same idea. Well, why not try that? And I found out that I could go and trace the wires underground for miles, or at least 2 miles, probably something like that. You'd find spots you couldn't hear it, and then closer you held the radio to the ground, you would be able to hear. You know, I was playing music and stuff like that.
 
 [00:31:58] Art Bell:  
 Well, that's underground lines. Now it's really effective in above ground.
@@ -2532,7 +2532,7 @@ In South Africa,
 And listen - the sunspot cycle is beginning to improve, and as it does, ten watts eventually could be heard worldwide on a fairly regular basis.
 
 [02:04:50] Pat Murphy:  
-When I did the article for Popular Communications on this, I went back to school pretty much and started looking into propagation and things. And ten watts will bounce three hundred miles on the first bounce.
+When I did the article for Popular Communications on this, I went back to school pretty much and started looking into propagation and things. And ten watts will bounce 300 miles on the first bounce.
 
 [02:05:02] Art Bell:  
 Oh yes.

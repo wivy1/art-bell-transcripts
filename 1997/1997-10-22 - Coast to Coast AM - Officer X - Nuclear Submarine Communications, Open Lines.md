@@ -150,7 +150,7 @@ Yes.
 Can you tell us anything about the capability of a Los Angeles class submarine in terms of what they carry and what they can deliver and the firepower they carry?
 
 [00:17:32] Officer X:  
-Certainly, to you know, to a limited extent, I can tell you what they carried when I was on board. They had Mark 48 torpedoes, with the primary offensive weapon of a Los Angeles class submarine, and to my knowledge, still is a very lethal projectile that could achieve speeds of in excess of sixty knots underwater.
+Certainly, to you know, to a limited extent, I can tell you what they carried when I was on board. They had Mark 48 torpedoes, with the primary offensive weapon of a Los Angeles class submarine, and to my knowledge, still is a very lethal projectile that could achieve speeds of in excess of 60 knots underwater.
 
 [00:17:54] Art Bell:  
 Wow!
@@ -159,7 +159,7 @@ Wow!
 That's about 80 miles an hour, and these operate off. They sense magnetic fields, and you know, or explode when they are near the enemy's target. When they sense the magnetic field,
 
 [00:18:11] Art Bell:  
-Sixty miles an hour?
+60 miles an hour?
 
 [00:18:13] Officer X:  
 Closer to 80 miles an hour. I'm sorry, 80 miles an hour. Correct.

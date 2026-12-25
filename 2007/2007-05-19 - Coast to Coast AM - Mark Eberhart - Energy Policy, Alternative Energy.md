@@ -100,7 +100,7 @@ Okay, because they said it was like a weather balloon or some kind of balloon in
 Oh!
 
 [00:13:16] Caller 2:  
-I turned around and I says, every time that I see these, something happens to my job. Something that always fails. I'm going from job to job to job for the last twenty years. I've been living in Colorado. I've been on the streets four or five times since the, actually four times since the, since these occurrences. And I don't want it to happen again. It scares me.
+I turned around and I says, every time that I see these, something happens to my job. Something that always fails. I'm going from job to job to job for the last 20 years. I've been living in Colorado. I've been on the streets four or five times since the, actually four times since the, since these occurrences. And I don't want it to happen again. It scares me.
 
 [00:13:40] Art Bell:  
 All right. Well, I would say, stay at work. Now, maybe the only common recurrence is, in fact, work. You know, like, oh God, here I am having to work yet again. That would seem to be the only really truly common thing. And as far as things in the sky are concerned, well, if others can see them as well, I don't see that there's any cause for them to say you're whacked out. East of the Rockies, you're on the air.
@@ -983,7 +983,7 @@ Part of it is again the issue of fear. Three Mile Island, particularly, we had a
 Well, I guess my question is, if France can handle the nuclear waste, and recycle it, why in the world can we not?
 
 [01:09:38] Mark Eberhart:  
-Well, part of that is the fact that they had a very well thought out reactor program where they use standard reactors. We didn't do that, so you know it's part of the political system, part of the planning process. But there is no reason we could not do that now. And over the last twenty years, the technologies have developed to make reactors even safer and reduce the amount of waste associated with reactors. And there's also programs out there, but they're far off in the future, which can actually accelerate the rate at which nuclear decay occurs, and so you can get rid of your waste much faster.
+Well, part of that is the fact that they had a very well thought out reactor program where they use standard reactors. We didn't do that, so you know it's part of the political system, part of the planning process. But there is no reason we could not do that now. And over the last 20 years, the technologies have developed to make reactors even safer and reduce the amount of waste associated with reactors. And there's also programs out there, but they're far off in the future, which can actually accelerate the rate at which nuclear decay occurs, and so you can get rid of your waste much faster.
 
 [01:10:20] Art Bell:  
 I've heard about that.
@@ -1310,7 +1310,7 @@ I've heard people talk about hemp again. That's that would be a cellulosic ethan
 Fusion, hot fusion, and cold fusion. I guess cold fusion is still.
 
 [01:41:47] Mark Eberhart:  
-There are still people exploring cold fusion. The last I saw, I do not know many people who still believe that they're seeing anything. But there are some people who are still looking, and I commend them to continue to look because if that if they can find a way to do that, that is wonderful. It would be a tremendous energy resource. Hot fusion is a potentially tremendous energy resource. The problem with it is that we've always said it's like twenty years off, and it's been that way for the last fifty years. There are a lot of programs now which are trying to generate fusion energy in a usable way, and they should continue. It's just not going to be something that's going to be producing energy anytime in the next twenty or thirty years.
+There are still people exploring cold fusion. The last I saw, I do not know many people who still believe that they're seeing anything. But there are some people who are still looking, and I commend them to continue to look because if that if they can find a way to do that, that is wonderful. It would be a tremendous energy resource. Hot fusion is a potentially tremendous energy resource. The problem with it is that we've always said it's like twenty years off, and it's been that way for the last 50 years. There are a lot of programs now which are trying to generate fusion energy in a usable way, and they should continue. It's just not going to be something that's going to be producing energy anytime in the next twenty or thirty years.
 
 [01:42:40] Art Bell:  
 All right, I want to take some questions from the audience. Dustin in Oklahoma, you're on the air with Dr. Eberhart. Hi.
@@ -1766,7 +1766,7 @@ And that's what that's what's one of the things that's of concern. But of those 
 Wow! Wow! Bob in Reno, Nevada. You're on with the professor. Hi.
 
 [02:33:21] Caller 34 (Bob):  
-Good morning, Art, and good morning, Professor. Two things I wanted to talk about was what you just discussed: was the battery powered cars and solar electricity. In about 1979, in Popular Science magazine, there was an article about a solar tower they made in France, and it was built on two mountains. There was a ravine separating them. The towers were approximately six stories high. The parabolic mirror was focused on a window across the ravine into the other tower, onto a steel square, a blank. It was about four feet by four feet and about six inches thick. And it focused the beam on that. And in about 15, 20 minutes, it melted a hole through there, six inches in diameter. So I'm saying, why can't we harness that power somehow? The technical part of it, it's no big deal, and just generate tons of steam and spin a lot of turbines.
+Good morning, Art, and good morning, Professor. Two things I wanted to talk about was what you just discussed: was the battery powered cars and solar electricity. In about 1979, in Popular Science magazine, there was an article about a solar tower they made in France, and it was built on two mountains. There was a ravine separating them. The towers were approximately six stories high. The parabolic mirror was focused on a window across the ravine into the other tower, onto a steel square, a blank. It was about 4 feet by 4 feet and about 6 inches thick. And it focused the beam on that. And in about 15, 20 minutes, it melted a hole through there, 6 inches in diameter. So I'm saying, why can't we harness that power somehow? The technical part of it, it's no big deal, and just generate tons of steam and spin a lot of turbines.
 
 [02:34:15] Mark Eberhart:  
 Yeah, absolutely. And as I mentioned, that's what we call that is solar thermal. And people, there are plants now producing megawatts of solar thermal power, and it's cost-comparable to burning fossil fuels.

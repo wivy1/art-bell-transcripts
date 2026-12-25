@@ -308,7 +308,7 @@ Does Mr. Oliveira say to you, these blonde and red-haired beings, and the ones t
 On him, he said that he said like this. They are doing this to many people, but he did not specifically explain why him. He did not. He did not. He did not say that. I don't know if he knows it.
 
 [00:27:47] Linda Moulton Howe:  
-And in the wake of Spielberg's Taken, twenty hours on television, that was definitely setting the tone of a sort of sweet, an innocent genetic experiment on the earth. The experiment experience here at the Campo Grande area in Brazil makes you wonder about these tall humanoid beings, the blonds and the red hairs that have long been reported in South America and Peru, as almost as if they watch and they monitor and they interact, they interfere in some cases, but it is as if they are not going to change events if humans are in some way moving along on a timeline, and that is always something that has bothered people in the human abduction syndrome. I've heard that so many times. Why don't they stop it if they can see the future?
+And in the wake of Spielberg's Taken, 20 hours on television, that was definitely setting the tone of a sort of sweet, an innocent genetic experiment on the earth. The experiment experience here at the Campo Grande area in Brazil makes you wonder about these tall humanoid beings, the blonds and the red hairs that have long been reported in South America and Peru, as almost as if they watch and they monitor and they interact, they interfere in some cases, but it is as if they are not going to change events if humans are in some way moving along on a timeline, and that is always something that has bothered people in the human abduction syndrome. I've heard that so many times. Why don't they stop it if they can see the future?
 
 [00:28:45] Art Bell:  
 It was a good question. One I would have asked too. Now, something I can imagine might be so, which sent a little chill down my spine, is biological warfare has already begun. Right. You know, I've thought about that, Linda.
@@ -1820,7 +1820,7 @@ It was a knowing before knowing, but yeah, and since I haven't seen it at all,
 No, it was it's like I do. It's like knowing something that you know before you know it.
 
 [02:19:47] Caller 4 (John):  
-It was really weird, but it for at least six months it led up to that, and I was very very surprised to see it. And he actually died about twenty minutes after I saw it. But so it was very weird. But I and I know you guys are probably pressed for time, so I wanted to fit this last thing in here. There's a verse in Genesis chapter 49, verse 10, and I was wondering it's a prophecy towards a supposed Messiah, and it goes like this: the sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come, and unto him shall the gathering of the people be. Could you shed some light on that?
+It was really weird, but it for at least six months it led up to that, and I was very very surprised to see it. And he actually died about 20 minutes after I saw it. But so it was very weird. But I and I know you guys are probably pressed for time, so I wanted to fit this last thing in here. There's a verse in Genesis chapter 49, verse 10, and I was wondering it's a prophecy towards a supposed Messiah, and it goes like this: the sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come, and unto him shall the gathering of the people be. Could you shed some light on that?
 
 [02:20:28] Sylvia Browne:  
 Shiloh has always been interpreted. If you really want to get what the Bible is about, you should really get Lamsa's interpretation because he took it directly from the Aramaic, more than Greek or Latin. But it just means that it's a gathering of souls that are in, like we were talking about, harmonic convergence. It could be any name. It could have been Benedict, Shiloh, whoever. It means that people are coming together, and then that will be the end of this earth as we know it. I mean, the people of this earth as we know it.
@@ -1856,7 +1856,7 @@ About fallen angels?
 No, not necessarily that there. This guy that I have received a few newsletters from. You know, I had a subscription to it. Had-
 
 [02:22:24] Art Bell:  
-Ten seconds.
+10 seconds.
 
 [02:22:26] Caller 5 (Fraser):  
 I'm sorry. I'm

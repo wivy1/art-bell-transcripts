@@ -623,7 +623,7 @@ It probably took me. I'm on 100th Street, and this is in Lower Manhattan, so it'
 Sure.
 
 [00:56:17] Richard Picciotto:  
-So it probably took me, I don't know, around ten minutes, give or take a few. We were going down there real fast.
+So it probably took me, I don't know, around 10 minutes, give or take a few. We were going down there real fast.
 
 [00:56:30] Art Bell:  
 Was the radio traffic accurate? In other words, was radio traffic reflecting the fact that a plane had hit the building? Was everybody clear on that at that point, or was that like unknown still?
@@ -791,7 +791,7 @@ Yeah, well, at this point, we just kind of froze. It was just such a powerful, d
 Yeah.
 
 [01:08:52] Richard Picciotto:  
-It took ten seconds for that. Ten seconds for the South Tower to collapse. So this tremendous noise is going on, and ten seconds later, there's a deathly silence. When that building did collapse, it wiped out our command post. It wiped out our communication truck. A lot of communications were bad to begin with, but now they were just about non-existent.
+It took 10 seconds for that. 10 seconds for the South Tower to collapse. So this tremendous noise is going on, and ten seconds later, there's a deathly silence. When that building did collapse, it wiped out our command post. It wiped out our communication truck. A lot of communications were bad to begin with, but now they were just about non-existent.
 
 [01:09:20] Art Bell:  
 So you mean you weren't getting information about what just happened?
@@ -1046,7 +1046,7 @@ So you did you know this building was coming down on top?
 At that point, yeah, I definitely knew what was happening. I knew.
 
 [01:25:33] Art Bell:  
-You told me it took about ten seconds for the other tower to go. Right. How many? You think about the same?
+You told me it took about 10 seconds for the other tower to go. Right. How many? You think about the same?
 
 [01:25:41] Richard Picciotto:  
 It took eight seconds. I mean, they you know I have videotapes, so the
@@ -1055,7 +1055,7 @@ It took eight seconds. I mean, they you know I have videotapes, so the
 Eight seconds.
 
 [01:25:46] Richard Picciotto:  
-Eight seconds. Eight seconds. The South, the North Tower, the tower that I was in was 29 minutes later. Twenty-nine minutes after the South Tower collapsed, the North Tower collapsed.
+Eight seconds. Eight seconds. The South, the North Tower, the tower that I was in was 29 minutes later. 29 minutes after the South Tower collapsed, the North Tower collapsed.
 
 [01:25:55] Art Bell:  
 Eight seconds. Chief, hold on. We're at the top of the hour. Well, we'll be right back. Eight seconds for that building to collapse on top of them. Now I saw, like you all did, I saw the zillion tons of wreckage, and I would not imagine how anybody, anybody, on the seventh floor or whatever, could come out alive. We're going to find out how.
@@ -1223,7 +1223,7 @@ Yeah, we had one civilian.
 And she slowed you up, didn't she?
 
 [01:39:45] Richard Picciotto:  
-Yeah, yeah, that was Josephine. Now, what happened? I'll backtrack a little bit. On the way down, after we were filtered to the B stairwell, I was still trying to do a quick sweep of every floor. And on the 12th floor, when I did a quick sweep, there were firemen there, and they you know they directed me also and said, "You know, chief, we got a problem in here." And I go into one office, and there were approximately fifty people in this office, just sitting there, just stunned, and just sitting at desks, sitting on desks, and I'm looking at them, say, "You know, this is another surreal experience. You know, what are they doing there?" What it was, these people were most of them were handicapped and non-ambulatory. They were in crutches, wheelchairs, walkers. They were the real slow ones to get out of the building, and you know most of the people as they got out passed them. So it was approximately twenty people like that, and maybe another thirty people that were helping them. And when they got to the lower floors after the first tower had collapsed and the stairways filled up with debris, they couldn't get by. So they just started congregating on the 12th floor. They, you know, met, started talking, and just sitting in an office waiting for some of the come and help them. We came by, and once I realized what happened, I took all the helpers and got them out. Had five minutes, got them to the stairwell, and then we started taking the wheelchairs and the walkers and whatever, doing what we had to do, putting them in chairs or you know carrying them, assisted them. Also, Josephine was at the end of this group. That's the woman that we were caught with.
+Yeah, yeah, that was Josephine. Now, what happened? I'll backtrack a little bit. On the way down, after we were filtered to the B stairwell, I was still trying to do a quick sweep of every floor. And on the 12th floor, when I did a quick sweep, there were firemen there, and they you know they directed me also and said, "You know, chief, we got a problem in here." And I go into one office, and there were approximately 50 people in this office, just sitting there, just stunned, and just sitting at desks, sitting on desks, and I'm looking at them, say, "You know, this is another surreal experience. You know, what are they doing there?" What it was, these people were most of them were handicapped and non-ambulatory. They were in crutches, wheelchairs, walkers. They were the real slow ones to get out of the building, and you know most of the people as they got out passed them. So it was approximately 20 people like that, and maybe another 30 people that were helping them. And when they got to the lower floors after the first tower had collapsed and the stairways filled up with debris, they couldn't get by. So they just started congregating on the 12th floor. They, you know, met, started talking, and just sitting in an office waiting for some of the come and help them. We came by, and once I realized what happened, I took all the helpers and got them out. Had five minutes, got them to the stairwell, and then we started taking the wheelchairs and the walkers and whatever, doing what we had to do, putting them in chairs or you know carrying them, assisted them. Also, Josephine was at the end of this group. That's the woman that we were caught with.
 
 [01:41:35] Art Bell:  
 Yes.

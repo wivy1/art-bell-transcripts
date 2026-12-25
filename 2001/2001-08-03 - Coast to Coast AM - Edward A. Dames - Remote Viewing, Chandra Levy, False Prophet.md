@@ -822,7 +822,7 @@ Bridge.
 Bridge.
 
 [01:03:58] Edward A. Dames:  
-Yeah, I'll post a on my website. I will post a link to an aerial photo, of that particular location within the next forty eight hours. My website is on the web remoteviewing.la. We'll take you there, and that will be up. Or you can get to my website via your, Art Bell's, website.
+Yeah, I'll post a on my website. I will post a link to an aerial photo, of that particular location within the next 48 hours. My website is on the web remoteviewing.la. We'll take you there, and that will be up. Or you can get to my website via your, Art Bell's, website.
 
 [01:04:23] Art Bell:  
 For obvious reasons, we are not going to go into who you believe the murderer is. Even if you know right now, I have no idea whether you do or don't.

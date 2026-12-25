@@ -704,7 +704,7 @@ So one day, but often target came to my office and said, "Hella's really bored w
 Oh, really?
 
 [01:31:04] Ingo Swann:  
-And what should they do? And I said, "Well, I mean, if Hella says it, do it, you know." So they did this experiment with her. Then they got in their car, and then they drove two miles away, and then they opened the envelope to tell them where they were supposed to go. And when they went there, it was the place Hella had described.
+And what should they do? And I said, "Well, I mean, if Hella says it, do it, you know." So they did this experiment with her. Then they got in their car, and then they drove 2 miles away, and then they opened the envelope to tell them where they were supposed to go. And when they went there, it was the place Hella had described.
 
 [01:31:25] Art Bell:  
 So she knew the target ahead of time.

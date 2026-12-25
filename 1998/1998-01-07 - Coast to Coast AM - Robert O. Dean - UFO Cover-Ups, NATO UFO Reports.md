@@ -424,7 +424,7 @@ That happened to what?
 I once interviewed a fellow who works in a silo here in, who worked in a silo in this country. Yeah, and he claims the same thing in that in the case he talked about, he said that they shut down some ICBMs.
 
 [00:18:48] Robert O. Dean:  
-Well, they did. They closed down a complete Minuteman facility up at near Minot, North Dakota. I interviewed one of the officers, and I've gotten the full report because I've talked to some of the guys who were there. And what these people did, they hovered over the facility. They lifted the twenty ton door off of the silo.
+Well, they did. They closed down a complete Minuteman facility up at near Minot, North Dakota. I interviewed one of the officers, and I've gotten the full report because I've talked to some of the guys who were there. And what these people did, they hovered over the facility. They lifted the 20 ton door off of the silo.
 
 [00:19:09] Art Bell:  
 Oh my!
@@ -1410,7 +1410,7 @@ Yeah, well, they're doing the same things we do. We do. We've been doing the sam
 Ah, all right. Again, with your background in theology, I've got two stories that are either encouraging or terribly discouraging. One that we've got a scientist near Chicago who I'm dying to interview, who's going to clone in 90 days unless somebody stops him, a human being. We've got scientists who have successfully switched monkeys' heads and are keeping them alive. You know what I'm saying. To switch it. Now you take those technologies, the fact of their existence, or just about their existence, and they can do it. And yeah, we're doing some pretty strange things down here on Earth. There's no question about it. How do you feel about our meandering into these areas, these godlike areas?
 
 [01:16:44] Robert O. Dean:  
-Well, Art, we meandered into this area about 15 to 20 years ago. It's nothing new. What's new is that the people are now just beginning to pay attention. Your government and mine, in its infinite wisdom, and I say your government because I don't know who the hell we're actually speaking about, they've been involved in human cloning and genetic research for well over twenty years now. I,
+Well, Art, we meandered into this area about 15 to 20 years ago. It's nothing new. What's new is that the people are now just beginning to pay attention. Your government and mine, in its infinite wisdom, and I say your government because I don't know who the hell we're actually speaking about, they've been involved in human cloning and genetic research for well over 20 years now. I,
 
 [01:17:07] Art Bell:  
 You know what? I don't doubt it. I don't doubt it. I've said for a long time this has been going on in labs, secret labs. You can just bet on it.
