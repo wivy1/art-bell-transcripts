@@ -2457,7 +2457,7 @@ Certainly.
 Thank you. And an air traffic controller.
 
 [01:48:32] Caller 18:  
-Yeah. Reference earlier in your broadcast, you mentioned the, the Republicans' Contract with America.
+Yeah. Reference earlier in your broadcast, you mentioned the Republicans' Contract with America.
 
 [01:48:38] Art Bell:  
 Yes.
@@ -3198,7 +3198,7 @@ That brought back a lot of memories of my childhood. I played a lot with electro
 That's absolutely correct, and that's one of the reasons I went for the interview. I mean, there's just something about somebody like that.
 
 [02:19:33] Caller 26 (Bill):  
-It's not- it- it isn't anything unusual. It's like one of your callers that came in said, you know, a lot of wackos listen to your show. Well, you know I'm one of those whackos that, you know, a financial analyst, but I grew up playing with that kind of stuff. And you know, you get interested, you investigate things, you want to see what happens, and you try things out. And you know, maybe you don't ever find anything, but you, you check things out.
+It's not- it- it isn't anything unusual. It's like one of your callers that came in said, you know, a lot of wackos listen to your show. Well, you know I'm one of those whackos that, you know, a financial analyst, but I grew up playing with that kind of stuff. And you know, you get interested, you investigate things, you want to see what happens, and you try things out. And you know, maybe you don't ever find anything, but you check things out.
 
 [02:19:58] Art Bell:  
 Yes, sir. Thank you. Look, I'll say it again. I think that talk radio should be on the edge. God knows we're on the edge. It should be on the edge. I mean, that's what it's all about. We're not mainstream media. I don't want to be mainstream media. I don't want to be mainstream media.

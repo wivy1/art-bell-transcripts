@@ -1514,7 +1514,7 @@ Yes, sir.
 And you know, just a quick, interesting fact that the city in Cahokia, from what I understand, at the time that it was at its peak, it was larger than any city that was in Europe at the same time. It was really quite massive, from what I understand. I don't know, maybe Mr. Ghost Wolf knows something about that.
 
 [03:17:22] Robert Ghost Wolf:  
-No, it was it was larger than anything that we had, even even a hundred years ago.
+No, it was larger than anything that we had, even a hundred years ago.
 
 [03:17:27] Caller 4 (Gordon):  
 Yeah. Okay. So anyway, well, first of all, if I could get a little latitude, one time there was one night I think I figured out, Robert, that then I have a question, this very serious question. After this, I think I figured out that everything that we do physically, as far as making a sound, painting a picture, any kind of well, really anything we do is really just an attempt for our soul to replicate itself in the physical world. I mean, it's all about replication, from what I can gather about life in general, and so whenever you make a sound, it's really a piece of your soul trying to just replicate itself. Well, it's interesting. It's anyway what you're saying makes a lot of sense to me. Here's my question. I don't know. You you haven't talked about spirit guides a whole lot, but
@@ -1535,7 +1535,7 @@ That's a very wise statement, Lord. I like that.
 What is a spirit guide, Robert?
 
 [03:18:46] Robert Ghost Wolf:  
-Well, you know that's that's really a vast subject. But in connection to your animal spirit guides, they're beings, little beings that we have relationships with, or that are trying to bring their wisdom and their understanding to us. And and the way that we can understand them is by their behavior. You know, the porcupine is a very docile animal, actually, and it it lives on basically fruits and berries and and grubs and little things. It's very passive.
+Well, you know that's that's really a vast subject. But in connection to your animal spirit guides, they're beings, little beings that we have relationships with, or that are trying to bring their wisdom and their understanding to us. And the way that we can understand them is by their behavior. You know, the porcupine is a very docile animal, actually, and it lives on basically fruits and berries and grubs and little things. It's very passive.
 
 [03:19:18] Art Bell:  
 It can afford to be.
@@ -1694,7 +1694,7 @@ Yeah, nice to be able to get through, and I really enjoyed the program. I've bee
 That's a pretty good question. Let's move to that realm for a second, Robert. The Book of Revelations in the Bible does seem to parallel a lot of what you're talking about. It's just one more discipline, one more belief system, and a very strong one with a very rich, pretty well documented history. How do you look at that when you're asked about the Book of Revelations and commonalities? How do you react?
 
 [03:37:20] Robert Ghost Wolf:  
-There are a lot of parallels. I look at them as affirmations, from what I'm understanding from here, and again, it's when we look at any of these. When we look at any, you know, prophecy. Prophecy is basically a precise psychic reading of a potentiality of a future event. And we we have to watch our interpretation of what they might have been seeing. We're saying, and the result that we are now realizing. What do I mean by that? Well, what I mean is that how would a being five thousand years ago who wrote about a ten-headed beast with tentacles and arms was he actually seeing a computer? I mean, and so this was his interpretation of it. I mean, the Hopi called their their flying, but we call flying saucers. They called flying shields. What we're calling holographic lights in the sky, they called in Rome wheels of fire. So we have to understand the the evolution of language when we're interpreting what we're reading.
+There are a lot of parallels. I look at them as affirmations, from what I'm understanding from here, and again, it's when we look at any of these. When we look at any, you know, prophecy. Prophecy is basically a precise psychic reading of a potentiality of a future event. And we have to watch our interpretation of what they might have been seeing. We're saying, and the result that we are now realizing. What do I mean by that? Well, what I mean is that how would a being five thousand years ago who wrote about a ten-headed beast with tentacles and arms was he actually seeing a computer? I mean, and so this was his interpretation of it. I mean, the Hopi called their their flying, but we call flying saucers. They called flying shields. What we're calling holographic lights in the sky, they called in Rome wheels of fire. So we have to understand the evolution of language when we're interpreting what we're reading.
 
 [03:38:45] Art Bell:  
 All right.
@@ -1864,10 +1864,10 @@ Okay, so so telepathy is a very common thing, and it's not just in animals; it's
 I know that everybody will laugh at me when I say this, and I don't care. but I have cats. I happen to enjoy cats. I have three of them. I have one that is a wild cat. This cat and I have become very close now, and I can literally communicate. I can project thoughts to this little guy, whose name is Comet. And when I do, his name is Comet. When I do, he calms. He begins to purr. He knows, so he's receiving that. I know people are going to think I'm totally whacked out, but I know better than that because I've done it again and again and again and again.
 
 [03:50:51] Robert Ghost Wolf:  
-Maybe they won't think you're whacked out. That's how animals communicate. They're open to that line. Your language doesn't mean anything. If you were to take your cat and you would put it into a house of of someone that only spoke Pakistani. The cat would understand everything that was going on. So it's not a language thing. They they relate to frequency and feeling. They pick up thoughts.
+Maybe they won't think you're whacked out. That's how animals communicate. They're open to that line. Your language doesn't mean anything. If you were to take your cat and you would put it into a house of someone that only spoke Pakistani. The cat would understand everything that was going on. So it's not a language thing. They relate to frequency and feeling. They pick up thoughts.
 
 [03:51:11] Art Bell:  
-Well, they they may relate to tone. In other words, if you raise your voice in an angry tone, they seem to react to that. Or if you talk in a calm tone, they can react to that. But they also react to simple thought, simple thought and emotion. Yeah, and you can actually direct it. And I can feel that cat relax suddenly. You can feel it relax.
+Well, they may relate to tone. In other words, if you raise your voice in an angry tone, they seem to react to that. Or if you talk in a calm tone, they can react to that. But they also react to simple thought, simple thought and emotion. Yeah, and you can actually direct it. And I can feel that cat relax suddenly. You can feel it relax.
 
 Then it will start to purr, and it's receiving whatever it is you're sending. A very basic primal something.
 

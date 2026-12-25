@@ -44,7 +44,7 @@ Boy, that's quite a question. You know, I got interested in UFO and the occult a
 Now there we connect. That's me too. It's more like play than a job at all. What? So you just sort of became intrigued. Is the Men in Black a theory that rivals the Black Helicopter business going around now?
 
 [00:06:33] Jim Keith:  
-I think it rivals it in popularity. And since this new movie comes out, which seems I have not seen it, but it seems like a glorified Ghostbusters, I think that the Men in Black is is going to overtake the black helicopters in terms of people tossing these references about and so forth. As far as any connection, it is rather minimal. I know of one or two cases of black helicopters that have been connected to Men in Black, but that's out of literally hundreds of these black helicopters.
+I think it rivals it in popularity. And since this new movie comes out, which seems I have not seen it, but it seems like a glorified Ghostbusters, I think that the Men in Black is going to overtake the black helicopters in terms of people tossing these references about and so forth. As far as any connection, it is rather minimal. I know of one or two cases of black helicopters that have been connected to Men in Black, but that's out of literally hundreds of these black helicopters.
 
 [00:07:04] Art Bell:  
 All right. So pretty much the Men in Black are a separate case.
@@ -206,7 +206,7 @@ Oh yeah, in very much in detail. You know, they're black silk suits and their bl
 No reason the modern ones, I suppose, shouldn't use automobiles.
 
 [00:28:06] Jim Keith:  
-It is odd, which is something that is is almost too obvious to say about the men in black. They're really an odd collection.
+It is odd, which is something that is almost too obvious to say about the men in black. They're really an odd collection.
 
 [00:28:15] Art Bell:  
 I assume that you have more stories yourself of the appearance of these men. Yeah, I do enough that you have become convinced yourself there is something to it.

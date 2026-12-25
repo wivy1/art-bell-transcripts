@@ -1793,7 +1793,7 @@ Well, that makes me feel really good.
 The whole phrase " fail safe" doesn't do much for me, but that's me again, and I just worry that these failsafes, these things that cannot go wrong, I just read so many stories about things that seem to go wrong. When scientists say it can't happen, but well, you know, darn it, darn it, it happened. I mean, look at look at Three Mile Island. You know, we can't have a nuclear.
 
 [02:43:13] Douglas Mulhall:  
-Yeah, I have to I have to agree with you on that. I mean, I I have to be clear that although I'm taking the role of the the positive guy here, actually, what I'm saying is not that I believe these are all wonderful technologies and we're not going to have any trouble with them because we are going to have trouble with them, and an example of that, again, that I refer to in my upcoming book, is that when these guys were looking for these nanobacteria, you know where they found them? They found them in fetal bovine serum that is used, yeah, that is used to manufacture vaccines. And what they found was,
+Yeah, I have to agree with you on that. I mean, I have to be clear that although I'm taking the role of the the positive guy here, actually, what I'm saying is not that I believe these are all wonderful technologies and we're not going to have any trouble with them because we are going to have trouble with them, and an example of that, again, that I refer to in my upcoming book, is that when these guys were looking for these nanobacteria, you know where they found them? They found them in fetal bovine serum that is used, yeah, that is used to manufacture vaccines. And what they found was,
 
 [02:43:48] Art Bell:  
 Oh my God!

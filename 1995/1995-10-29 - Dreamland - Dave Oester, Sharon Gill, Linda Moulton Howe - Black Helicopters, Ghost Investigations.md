@@ -195,7 +195,7 @@ That'll help a lot.
 Very good.
 
 [00:17:22] Art Bell:  
-Okay, good. So you, you moved into a haunted house.
+Okay, good. So you moved into a haunted house.
 
 [00:17:24] Art Bell:  
 I mean, how do you know your house is haunted?
@@ -266,7 +266,7 @@ Spirits with too much time on their hands.
 Right, right. They seem to be content where they are, as are the people they're with.
 
 [00:22:51] Art Bell:  
-Ah, that's very odd. Well, I know what you've done for your book is to collect a grand number of true ghost stories, or said to be true. And I guess the thing, do would be to have you give some of the best. I know. Do, do you actually go and investigate them?
+Ah, that's very odd. Well, I know what you've done for your book is to collect a grand number of true ghost stories, or said to be true. And I guess the thing, do would be to have you give some of the best. I know. Do you actually go and investigate them?
 
 [00:23:11] Sharon Gill:  
 Oh yeah.
@@ -456,7 +456,7 @@ That I haven't done. We're so busy tracking the, the entity, so Sherry can start
 Of those people that will call you up and say, “Look, something's going on in my home, or we think there is a haunting,” and you go and investigate, how many times do you find something versus you know it being a bust?
 
 [00:33:24] Sharon Gill:  
-Ah, I'm not certain that we've ever really found a bust. There was the one evening that we went down to Sellers Arts and Crafts, and it was, it was real quiet. We didn't think we didn't really pick up anything on the EMF, and I didn't figure I picked up anything on film, so we thought, well, we'll try again when, when the activity picks up.
+Ah, I'm not certain that we've ever really found a bust. There was the one evening that we went down to Sellers Arts and Crafts, and it was real quiet. We didn't think we didn't really pick up anything on the EMF, and I didn't figure I picked up anything on film, so we thought, well, we'll try again when the activity picks up.
 
 [00:33:50] Unknown Speaker 1:  
 Sure.
@@ -477,7 +477,7 @@ When they want to be found. When they want to be found. Do you, do you think the
 I think sometimes they like attention. They just they're like like, like you and I. That's why you like to have attention given to you.
 
 [00:34:34] Sharon Gill:  
-But I think also, we take an approach to our investigations of respect and reverence toward the entity, also. Because I think if you - if you're going in with with the wrong attitude, it makes a difference.
+But I think also, we take an approach to our investigations of respect and reverence toward the entity, also. Because I think if you - if you're going in with the wrong attitude, it makes a difference.
 
 [00:34:54] Art Bell:  
 That's interesting. Brad Steiger did talk about attitude once. You may have heard him on my show. I bet you did.

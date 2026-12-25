@@ -698,7 +698,7 @@ Okay.
 Yeah, I mean, so in a sense, I guess I'm agreeing with you.
 
 [01:03:27] Art Bell:  
-All right. On the the culture, the climate at NASA, you know,
+All right. On the culture, the climate at NASA, you know,
 
 [01:03:34] Roy Spencer:  
 For the most part, NASA is a very open organization. Okay they they want to foster knowledge. They want to fund you know, the finding, the discovery of knowledge. Yes, they're probably a little more in the direction of we need to save the earth, but at the same time we need to save our jobs. So let's keep doing climate research. But for the most part, you know, they're very open, and I never had any overt pressure when I was at NASA about what I could and couldn't do. About the most it went was when I would testify in Congress. They would just remind me that I'm there to give my expert testimony and what I'm expert in. Because when you testify in Congress on global warming, inevitably a congressman or a senator is going to ask you, "What would you do if you were me about policy change?" You know, because they're you know they don't know what to do, and I don't blame them. I'm glad I'm not in their position and trying to decide what to do.
@@ -1384,7 +1384,7 @@ All right, you better do it real quick.
 Okay, we've got coronal mass ejections affecting the solar wind, affecting the ionosphere, affecting electromagnetic capacitance effect that directly interfaces through the work of Michael Persinger from Laurentian University and ongoing studies. Neurological behavior is totally directly interrelated. So to say that by affecting the ionosphere, you don't affect climate, you don't affect like the behavioral circumstances.
 
 [01:47:36] Art Bell:  
-You think that's you think that's all wrong. Okay, I've I've got it, and so that's the bone effect that he's talking about, and I I think that could well be absolutely correct. We all have, I believe, some magnetite in our brains. We all have some magnetite in our brains, and would we be affected by something as basic as a shift in the Schumann frequency, do you think we would be that we would collectively kind of have this impending feeling of, you know, something big about to happen, and specifically to do with the climate? Yeah, I I I do agree with that. East of the Rockies, you're on the air. Hi.
+You think that's all wrong. Okay, I've got it, and so that's the bone effect that he's talking about, and I I think that could well be absolutely correct. We all have, I believe, some magnetite in our brains. We all have some magnetite in our brains, and would we be affected by something as basic as a shift in the Schumann frequency, do you think we would be that we would collectively kind of have this impending feeling of, you know, something big about to happen, and specifically to do with the climate? Yeah, I I I do agree with that. East of the Rockies, you're on the air. Hi.
 
 [01:48:25] Caller 10 (Jeffrey):  
 Good morning, Art.
@@ -1492,7 +1492,7 @@ I know.
 Again, I have to put it right up there and say, I'm sorry, guys, but you're failing yourself.
 
 [01:54:58] Art Bell:  
-I well look, I know, but once again, it's easy for you to say, and it's easy for you to call for responsible moral behavior. But my God, if you've got a if you've got a family, you've got an established career. You know where do your loyalties lie? Well, my answer would be with your family. I think your loyalties belong with your family, and. I know that's not the right answer. But it is the answer, and it's just the way the world works. That's all. Wildcard line, you're on the air. Hello,
+I well look, I know, but once again, it's easy for you to say, and it's easy for you to call for responsible moral behavior. But my God, if you've got a family, you've got an established career. You know where do your loyalties lie? Well, my answer would be with your family. I think your loyalties belong with your family, and. I know that's not the right answer. But it is the answer, and it's just the way the world works. That's all. Wildcard line, you're on the air. Hello,
 
 [01:55:37] Caller 13:  
 Hello, Art.

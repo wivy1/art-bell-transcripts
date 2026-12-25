@@ -329,7 +329,7 @@ I think we're into a little bit of both, and basically what it what it is is it'
 Including a little bit of hard physical evidence?
 
 [00:28:07] René Barnett:  
-Yes, we're speaking about that. I don't know that we had any evidence in our possession to show, but we but we did speak about that.
+Yes, we're speaking about that. I don't know that we had any evidence in our possession to show, but we did speak about that.
 
 [00:28:18] Art Bell:  
 Okay.
@@ -344,7 +344,7 @@ I think it's in the second or third act of the show, more toward the end of the 
 All right, all right, both of you. The anniversary of Roswell is coming up. What do you expect from that? Will there be anything new? Anybody else coming forward? Any amazing new information about Roswell on the anniversary?
 
 [00:28:55] René Barnett:  
-Gee, it would be hard for me to say if anyone's holding back information that they're that they're going to reveal on the anniversary. But that would certainly be an exciting premise to go on. I would think that that would be a great time to reveal it.
+Gee, it would be hard for me to say if anyone's holding back information that they're going to reveal on the anniversary. But that would certainly be an exciting premise to go on. I would think that that would be a great time to reveal it.
 
 [00:29:10] Art Bell:  
 It would be.

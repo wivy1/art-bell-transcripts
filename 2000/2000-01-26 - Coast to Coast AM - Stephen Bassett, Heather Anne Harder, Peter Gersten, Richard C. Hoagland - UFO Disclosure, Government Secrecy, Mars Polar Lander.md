@@ -35,7 +35,7 @@ It's an Associated Press story. It goes on to say, similar cases have been repor
 Well, here, here, one professor at Madrid's autonomous university questioned how ice could form in the atmosphere because that layer has very little moisture. Good point. And here, an Italian workman has just been hit on the head by a lump of ice weighing about two pounds, which fell out of the sky just yesterday. Twenty-four year old man, not seriously hurt. Luckily, he was wearing two hats. Now, I guess if you were a workman, you would wear a hard hat. He was wearing two hats. It's a quote from a doctor in Italy. Indeed, another one-a lump of ice the size of a pumpkin-landed in central Milan, Italy yesterday, hitting a car. Weighed eleven pounds. No, no, this is a second one, eleven pounder that landed on a golf course near Rome. So, ice falleth from the heavens all over the place. Is there somebody out there breaking open seals? What's going on? What in the world world is going on. So anyway, in a moment we'll be back and we will continue. Coming shortly, a disclosure two thousand. Now one more thing. This is really interesting. I think it's really interesting. As you know, we had a telephone outage. I was harping on this last night, right? We had a telephone outage, and it seems that some Sprint equipment went belly up, or somebody turned a breaker off, is what it said. I think. Anyway, Sprint made a report to the Federal Communications Commission, which included some pretty wild stuff. We've got it up on my website now, you can see it, including an admission about the existence apparently of Area 51. I mean, that was one of the areas down by the outage. It took out Parma, it took out a part of Las Vegas, I guess, and and military base Area 51, which of course, as you know, does not exist. But they put it in there. They put it up on the FCC page. We talked about it. We put a copy of it up, a link to the the government site where it was. Then Sprint wrote a letter yesterday asking to have it taken off
 
 [00:10:59] Art Bell:  
-The government site, and they put that up on the government site. So we we put that letter up. Then last night, after most of you would have left me, or I would have left most of you in the last hour, we lost phone service again for for about 13 minutes, all phone and internet service went down like somebody like a knife, a hot knife through butter. And in view of the fact that we were discussing all of this last night, I find that a little curious, frankly. I wonder if somebody said, " Boy, enough of him," and threw the switch. Now I believe in coincidence, but not that much.
+The government site, and they put that up on the government site. So we we put that letter up. Then last night, after most of you would have left me, or I would have left most of you in the last hour, we lost phone service again for about 13 minutes, all phone and internet service went down like somebody like a knife, a hot knife through butter. And in view of the fact that we were discussing all of this last night, I find that a little curious, frankly. I wonder if somebody said, " Boy, enough of him," and threw the switch. Now I believe in coincidence, but not that much.
 
 All right, let us get on with the business of the night. By the way, you can see all of this up on my website. You've got to read it. It's hilarious. Read it. Here comes Disclosure 2000, beginning with Stephen Bassett. Steve is founder of Paradigm Research Group, Group Executive Director of X-PPAC. X-PPAC. That's a political action committee, and he is actually the only registered lobbyist in the U.S. representing extraterrestrial phenomena research and activist organizations. And he's back east, where a lot of snow fell. Here is Stephen Bassett.
 
@@ -61,7 +61,7 @@ I just said Elizabeth Dole, but she's dropped out.
 She did. She dropped out. I believe she cut a deal with the Bush campaign to sort of drop out early, give him his support, and possibly get a guarantee on which they proved to be either the best or the worst mistake she ever made in her life.
 
 [00:13:34] Art Bell:  
-Would it be good for Heather Anne Harder? Now, the reason I ask that is because they're going to, you know, if the if the Republicans have a a woman, probably the Democrats are going to have to have a woman.
+Would it be good for Heather Anne Harder? Now, the reason I ask that is because they're going to, you know, if the if the Republicans have a woman, probably the Democrats are going to have to have a woman.
 
 [00:13:44] Stephen Bassett:  
 Well, let us hope that there is at least a woman on both tickets in a VP slot come November that will solve a long lasting problem. But before Heather gets on, let me kind of quickly, Art, tie this together with some of the shows we did in the past.
@@ -118,7 +118,7 @@ I think important. I don't know if it'll be it'll work out well, but important i
 Well. She's been on my show before, so
 
 [00:17:43] Stephen Bassett:  
-Right been on the show before, but just about to to enter really into the the last part of a very long race for the president of the United States. This is a woman who is now the leading candidate, woman candidate in the field, and the only candidate in the field which has specific position on a matter of UFOs and ET phenomena.
+Right been on the show before, but just about to enter really into the last part of a very long race for the president of the United States. This is a woman who is now the leading candidate, woman candidate in the field, and the only candidate in the field which has specific position on a matter of UFOs and ET phenomena.
 
 [00:18:04] Art Bell:  
 Although she's got a lot open about it, yeah, she's in New Hampshire right now. She's a Democrat. She's going to-I guess she's staying up awfully late to be on the air with us right now. She's an educator. She was an elementary school teacher, a reading specialist, and owner-operator of four daycare centers. As a university professor, she taught both graduate and undergraduate classes. Dr. Harder currently travels the world lecturing on a variety of topics ranging all the way from business, education, political activism, personal and spiritual growth.
@@ -146,7 +146,7 @@ And freezing temperatures.
 Mm-hmm. Well, the weather guys missed it entirely. They didn't know it was coming. They have this big new computer, and they said, "Oops." Anyway, how's it going in New Hampshire, Doctor?
 
 [00:19:22] Heather Anne Harder:  
-Well, it's exciting. Things are happening every day. In fact, we were on CNN this afternoon, so we're real excited about the the attention we're getting, and it's growing every day.
+Well, it's exciting. Things are happening every day. In fact, we were on CNN this afternoon, so we're real excited about the attention we're getting, and it's growing every day.
 
 [00:19:33] Art Bell:  
 I'm going to give you a very cynical point of view, and I'm going to ask you to try to tell me why I shouldn't have this view. I think that either George Bush or Al Gore are going to be elected, one of the two. And in the end, in the way they govern, Doctor, I don't think it makes a damn bit of difference which one is elected. That's my personal cynical view. They will talk different talk, but they will govern pretty much the same as we've had. They talk and debate about things like soft money and you know changing the way campaigns are financed, and it's all BS because it's never going to change. We all know it. So why is it? Why should we, as Americans, get interested in the presidential race?
@@ -345,13 +345,13 @@ I'm asking anybody who wants to answer.
 Well, I'll say this: that they they can do anything they want. The point is they will do it in front of the American people. the House and the Senate, the presidency have had a free ride on this for forty years. They've never even had to go on record. The public has not even been in position to really ask them questions. They've had to say nothing on the subject. Let's hear what they have to say. And if it's to make a joke out of it, then that's what they do. But I think you know, and I know, there's a lot of people in this country that will not be happy about candidates for office trying to blow this off because we're far beyond that point. And I invite Dr. Harder to comment what she thinks would happen.
 
 [00:40:15] Heather Anne Harder:  
-Well, first of all, I don't think they'd have the nerve to do this because they've done polls already that show more people in this country believe in the existence of UFOs than believe that they'll ever see a Social Security check. I think the media does the blowing off for them and tries to discount and make the issue go away. The candidates are very mute on the topic because they don't want to alienate any voters. But the Democratic Party is the party of the people. What's happened over time is the party is only representing such a very very small percentage of the people. Most of the people out there don't use their political voice at any level. We need to get those people back engaged in the political system, and then what happens is the the elected officials then have to address all people. It is our we have removed ourselves from the political system and thus given our power by proxy to a very very small percentage of the people to represent us.
+Well, first of all, I don't think they'd have the nerve to do this because they've done polls already that show more people in this country believe in the existence of UFOs than believe that they'll ever see a Social Security check. I think the media does the blowing off for them and tries to discount and make the issue go away. The candidates are very mute on the topic because they don't want to alienate any voters. But the Democratic Party is the party of the people. What's happened over time is the party is only representing such a very very small percentage of the people. Most of the people out there don't use their political voice at any level. We need to get those people back engaged in the political system, and then what happens is the elected officials then have to address all people. It is our we have removed ourselves from the political system and thus given our power by proxy to a very very small percentage of the people to represent us.
 
 [00:41:13] Art Bell:  
 How are you doing in the process of getting into the debates? In other words, how close are you to that goal that you talked about last hour?
 
 [00:41:23] Heather Anne Harder:  
-Well, again, we're not there yet. So, so we're still working toward that point. We have to become credible in lots and lots of ways. And you mentioned introducing the topic of UFOs. When you do debates, the the candidates don't introduce topics. It is the questions that are presented to them. So it would be the American people who clamor to hear from the candidates about these issues. But the more people we have that support us, the more money that we have behind us. That's when the the credibility from from the party begins to be reflected on me, the candidate.
+Well, again, we're not there yet. So, so we're still working toward that point. We have to become credible in lots and lots of ways. And you mentioned introducing the topic of UFOs. When you do debates, the candidates don't introduce topics. It is the questions that are presented to them. So it would be the American people who clamor to hear from the candidates about these issues. But the more people we have that support us, the more money that we have behind us. That's when the credibility from the party begins to be reflected on me, the candidate.
 
 [00:41:59] Art Bell:  
 Well, you've raised a very good point. It is the inquisitors who seem to set the agenda. I frequently wonder how the agenda precisely is set. But if the American people wanted to affect that agenda and have a specific question or area inquired about, how would they go about applying pressure? Who do they write to? Who do they fax? Who do they?
@@ -378,7 +378,7 @@ Oh,
 I think I'd say something. Well, I don't know a lot about it, but then, but then let's talk about that. That. And I think it would be just a pitch and switch kind of operation from George very, very slick. He doesn't need to be pinned down because he's already got all the money in the world and all the support of his party in the world. So he's not going to feel the pressure to be pinned down like someone who's struggling to get the nomination, like McCain or others. So it's going to be much harder to pin down the big boys.
 
 [00:44:32] Stephen Bassett:  
-I think it's also important to note that many of the debates, particularly at the state, house, and senate level, are in fact more like town hall meetings. And people in the audience are asking questions and can get command of the microphone. There will actually be some town hall meetings with respect to the the presidential and vice presidential debates. So it's not as if the media is is always in between the audience and the candidates. There will be plenty of opportunities to ask these questions if people are willing to do it. And the point is, I think Arnold is fair to say that if a candidate was up on the stage with with Al Gore and and Bill Bradley with a stated, open position on the UFO ET question, you know that some of the media, even if we're talking about a media debate, are going to ask her about that issue. And if she is asked, that means the other candidates must respond as well.
+I think it's also important to note that many of the debates, particularly at the state, house, and senate level, are in fact more like town hall meetings. And people in the audience are asking questions and can get command of the microphone. There will actually be some town hall meetings with respect to the presidential and vice presidential debates. So it's not as if the media is is always in between the audience and the candidates. There will be plenty of opportunities to ask these questions if people are willing to do it. And the point is, I think Arnold is fair to say that if a candidate was up on the stage with Al Gore and and Bill Bradley with a stated, open position on the UFO ET question, you know that some of the media, even if we're talking about a media debate, are going to ask her about that issue. And if she is asked, that means the other candidates must respond as well.
 
 [00:45:22] Heather Anne Harder:  
 Correct, and especially the listening audiences here in New Hampshire, because I think New Hampshire has the most contact with with candidates up front. You have town hall meetings, you have high school gatherings where there is nothing between you and the candidate, and this is a place where you can really pin people down to hear how they feel about issues, even if they don't like it.
@@ -393,7 +393,7 @@ Everything. Everything. What they call retail politics, which is shaking hands a
 Doctor, do you believe it's possible in the year 2000, the next election coming up, for anybody to be elected who does not lie?
 
 [00:46:42] Heather Anne Harder:  
-Yes, I think every day it becomes more so, and especially if you add to that the vice presidency as well as the presidency. I think people are sick and tired of the Hollywood spin, the the manipulation, and the games that are played politically. I think people are craving someone who tells the truth, who lives in integrity. You know, I say, and it causes a big laugh because I'm the only candidate that's doing my own research, writing my own words, and actually believing what I say. And without without hesitation, all the media and the audience laugh because they know the game that goes on in the political arena, where you know candidates don't even know what they're saying till they're often open their mouths to repeat the words have been written for them. In fact, Herbert Hoover in 1929 was the last president that wrote his own speeches.
+Yes, I think every day it becomes more so, and especially if you add to that the vice presidency as well as the presidency. I think people are sick and tired of the Hollywood spin, the manipulation, and the games that are played politically. I think people are craving someone who tells the truth, who lives in integrity. You know, I say, and it causes a big laugh because I'm the only candidate that's doing my own research, writing my own words, and actually believing what I say. And without without hesitation, all the media and the audience laugh because they know the game that goes on in the political arena, where you know candidates don't even know what they're saying till they're often open their mouths to repeat the words have been written for them. In fact, Herbert Hoover in 1929 was the last president that wrote his own speeches.
 
 [00:47:32] Art Bell:  
 That's pathetic. That is pathetic. You're absolutely right, Stephen. Anything we must get in while we have Dr. Harder?
@@ -602,7 +602,7 @@ I really like McCain. He's he's. They say he's got a temper. That was a big wrap
 Well, he can only rise to the challenge. Remember, if McCain is not willing to be honest with the American people on something that he knows, it's not like this is five states away and has nothing to do with him. The Phoenix Lights situation and what happened with ten thousand voters and the constituency was right in his backyard, and as their representative, as their senior senator in Congress, he he owed them something more than an answer to Frances that I you know asked the Air Force and there's nothing there. You know, end of discussion.
 
 [01:09:30] Stephen Bassett:  
-At least he didn't put on a have one of his staff put on an ET mask and trot him out in front of a microphone as the the governor did. Again, that's the old days. I mean, I think it's time for the politicians, the people who want our votes and our money to go and serve us, supposedly in Washington. It's time they got to realize that that those days are over, and that we expect straight answers, we expect honest answers, and we're going to keep asking them and bugging them until they give it to us.
+At least he didn't put on a have one of his staff put on an ET mask and trot him out in front of a microphone as the governor did. Again, that's the old days. I mean, I think it's time for the politicians, the people who want our votes and our money to go and serve us, supposedly in Washington. It's time they got to realize that that those days are over, and that we expect straight answers, we expect honest answers, and we're going to keep asking them and bugging them until they give it to us.
 
 [01:10:01] Richard C. Hoagland:  
 I mean, Peter, you were involved in a in a project with Larry Bryant on disclosure, which from which cause I think Spranger was birthed or involved or whatever, right?
@@ -614,7 +614,7 @@ Not Larry Bryant. CAUS resulted from the need to bring a lawsuit against the Nat
 Okay,
 
 [01:10:21] Peter Gersten:  
-So it arose out of that. Brad Sparks and Todd Zekel, but listening to Steve and Richard and and odd. It's really frustrating for me because I see a practical problem. I see a movement that is basically impotent. We should have, or at least had, a strategy in place to have people at these town meetings, at at these debates, with these questions. Our movement is so fragmented that that we find ourselves in a position again of of not being in a situation where we could take advantage of that.
+So it arose out of that. Brad Sparks and Todd Zekel, but listening to Steve and Richard and and odd. It's really frustrating for me because I see a practical problem. I see a movement that is basically impotent. We should have, or at least had, a strategy in place to have people at these town meetings, at these debates, with these questions. Our movement is so fragmented that that we find ourselves in a position again of not being in a situation where we could take advantage of that.
 
 [01:11:00] Art Bell:  
 I agree with you, Peter, completely. Listen, we're at the top of the hour. Everybody, hold on. We'll be right back with more of this. Maybe there's still time to get some of you out there with the right new
@@ -798,7 +798,7 @@ That was
 Anyway. The Monica Lewinsky story broke, and everything else came to a screeching halt. And not getting better. Would that? God, wouldn't that have been the ideal time for the president to do something very diversionary, like reveal something that would grab the headlines?
 
 [01:27:45] Stephen Bassett:  
-Is, and I know that I think Peter may not remember this, but Dick certainly does. Sent a whole bunch of faxes that were sent in to the top people in the White House, even even including Hillary and her her chief of staff, making that exact suggestion. And the faxes basically stated that there were people, and I think you know who we're talking about, that would come to Washington immediately and meet with the president if he wanted to bring that issue into play to try to stop this this endless nonsense that was going on. I mean, it's a certain amount of of self interest there.
+Is, and I know that I think Peter may not remember this, but Dick certainly does. Sent a whole bunch of faxes that were sent in to the top people in the White House, even even including Hillary and her her chief of staff, making that exact suggestion. And the faxes basically stated that there were people, and I think you know who we're talking about, that would come to Washington immediately and meet with the president if he wanted to bring that issue into play to try to stop this this endless nonsense that was going on. I mean, it's a certain amount of self interest there.
 
 We did get, you know, there was an acknowledgement, I think, from the president that that that information was received because the day after the State of the Union, he made a UFO statement. That was the famous statement about Social Security, the one that actually Dr. Harder referred.
 
@@ -832,7 +832,7 @@ Oh yeah, some some of these questions are better for some candidates than for ot
 By the way, I'd like to make. I want to get this out early, so don't forget. As part of this, get out the questions thing. Any of your listeners who are going to be watching these debates and some of these town halls, even local stuff, who have a tape VCR, try to keep a blank tape in there all time, so that if you suddenly see a UFO question being asked, tape it, tape the response of the candidate that follows, and then contact X-PPAC, and we'll try to make arrangements to get copies of those in here.
 
 [01:33:23] Art Bell:  
-All right, and those will be compiled. Yeah, I mean, with with this big an audience, really, I do think if we make an effort, everybody to get at least each candidate asked once, if not more than once, then you're right. We can sort of figure something out at the end of it all if people will just go out and help.
+All right, and those will be compiled. Yeah, I mean, with this big an audience, really, I do think if we make an effort, everybody to get at least each candidate asked once, if not more than once, then you're right. We can sort of figure something out at the end of it all if people will just go out and help.
 
 [01:33:38] Richard C. Hoagland:  
 All right, with all due respect to Joe, and it's a very good response to what we presented so far this evening. There's also an easy way around it. It's called redundancy. Remember, you know, one raindrop does not make a thunderstorm, but ten thousand, and you've got yourself a flood. The idea here is that it's not just one person or two people. It's ten people, twenty people, thirty people. If enough people start asking these questions, and they don't have to be just the questions on that website. I mean, we got intelligent listeners out there who have their own questions.
@@ -896,7 +896,7 @@ I know.
 [01:37:11] Richard C. Hoagland:  
 De Palma has never done a science fiction picture before. This is his first major sci-fi effort.
 
-What is remarkable is the plot of the film. Without giving anything away, I can tell you categorically that it's basically a revisit of the most remarkable parts of Ray Bradbury's Martian Chronicles, the the plotline goes something like: NASA sends mission to Mars.
+What is remarkable is the plot of the film. Without giving anything away, I can tell you categorically that it's basically a revisit of the most remarkable parts of Ray Bradbury's Martian Chronicles, the plotline goes something like: NASA sends mission to Mars.
 
 [01:37:38] Art Bell:  
 Right.
@@ -908,7 +908,7 @@ Mission to Mars disappears.
 Like like the rest of them.
 
 [01:37:44] Richard C. Hoagland:  
-Yes, I mean it's going to be a trend curve here. NASA sends second mission to Mars with with mission to rescue or find first mission.
+Yes, I mean it's going to be a trend curve here. NASA sends second mission to Mars with mission to rescue or find first mission.
 
 [01:37:54] Art Bell:  
 It disappears too.
@@ -926,13 +926,13 @@ Something radically changes because the crew on the second mission undergo an ex
 That's what I've been told as well. As a matter of fact, the movie will not be available for screening until the very last minute because the special effects are so heavy, and nobody's they say has ever seen anything like it.
 
 [01:38:31] Richard C. Hoagland:  
-Well, here's all right now. The special effects are designed to visually compel the the viewer, the the audience member sitting in the theater watching this thing and listening on Dolby sound, that what they're seeing, in fact, is actually real, and what they're going to be seeing as reality are a bizarre series of physical phenomenon that cannot happen within the purview of current physics, current space science, current understanding of how the universe or the Martian environment work. shoe, the major first shoe here is we have learned through our sources in in Washington and in Hollywood, and then reaffirmed now by this major correspondent for a major newspaper that the place where the second mission lands to rescue the first is Cydonia.
+Well, here's all right now. The special effects are designed to visually compel the viewer, the audience member sitting in the theater watching this thing and listening on Dolby sound, that what they're seeing, in fact, is actually real, and what they're going to be seeing as reality are a bizarre series of physical phenomenon that cannot happen within the purview of current physics, current space science, current understanding of how the universe or the Martian environment work. shoe, the major first shoe here is we have learned through our sources in in Washington and in Hollywood, and then reaffirmed now by this major correspondent for a major newspaper that the place where the second mission lands to rescue the first is Cydonia.
 
 [01:39:18] Art Bell:  
 Well, you couldn't make a movie like that without going to the place where the face is.
 
 [01:39:23] Richard C. Hoagland:  
-So here comes the the next shoe, Brian De Palma, who is the director. Remember, who's never done a sci-fi flick before?
+So here comes the next shoe, Brian De Palma, who is the director. Remember, who's never done a sci-fi flick before?
 
 [01:39:30] Art Bell:  
 Yes,
@@ -952,7 +952,7 @@ It has been our projection based on a lot of research we have done that I can't 
 Well, that would allow a non, what would be the right word, volatile reaction to the news. That's yeah.
 
 [01:41:19] Richard C. Hoagland:  
-This is what is called in Washington plausible deniability. Now, the major reporter for the major papers is going to ask the key De Palma question in front of the entire press corps at this film, you know, premiere. He is the one who told me that when Armageddon was rolled out, the Disney people had two official NASA spokespersons at the film to answer questions. And of course, they technically had, you know, they weren't, they did not fund the film. They were not involved in the film except, you know, in terms of some advice on how to get to meteors or asteroids and comets and land on them and all that kind of thing. But they were there in in force. He thought it was remarkable that they were there as a person covering film, he is going to be looking and asking questions about how much NASA support behind the scenes De Palma has had for this picture. Remember, we've been fighting an uphill battle for almost twenty years to get NASA to even admit that Cydonia exists, to even get pictures taken with missions that go there. Suddenly, we have a $120 million motion picture, which is almost more than the real missions cost to go to Mars.
+This is what is called in Washington plausible deniability. Now, the major reporter for the major papers is going to ask the key De Palma question in front of the entire press corps at this film, you know, premiere. He is the one who told me that when Armageddon was rolled out, the Disney people had two official NASA spokespersons at the film to answer questions. And of course, they technically had, you know, they weren't, they did not fund the film. They were not involved in the film except, you know, in terms of some advice on how to get to meteors or asteroids and comets and land on them and all that kind of thing. But they were there in force. He thought it was remarkable that they were there as a person covering film, he is going to be looking and asking questions about how much NASA support behind the scenes De Palma has had for this picture. Remember, we've been fighting an uphill battle for almost twenty years to get NASA to even admit that Cydonia exists, to even get pictures taken with missions that go there. Suddenly, we have a $120 million motion picture, which is almost more than the real missions cost to go to Mars.
 
 [01:42:24] Art Bell:  
 That's true.
@@ -990,7 +990,7 @@ Sure. Now let me let me go back to one other point. When you say NASA, remember 
 All right, so you believe it's about to happen. Stephen is lobbying for it to happen, but Peter Gersten, he's in court. Peter, the quiet one here, batting his head against the wall, and he actually doesn't think it's going to happen. So, an obvious question for Peter is: Peter, if you don't think disclosure is going to occur, why are you consistently going into court battles that you will not win?
 
 [01:45:30] Peter Gersten:  
-I don't think disclosure is going to occur voluntarily. I think possibly through the the judicial process, we can cause something to occur that might not ordinarily occur if we can open the door a little bit through a hearing, through calling witnesses, presenting evidence, possibly we can create a result that wouldn't ordinarily occur through, say, congressional hearings or or the political process.
+I don't think disclosure is going to occur voluntarily. I think possibly through the judicial process, we can cause something to occur that might not ordinarily occur if we can open the door a little bit through a hearing, through calling witnesses, presenting evidence, possibly we can create a result that wouldn't ordinarily occur through, say, congressional hearings or or the political process.
 
 [01:45:59] Richard C. Hoagland:  
 Well, let me give you one example, specifically on NASA and this film. You you try to subpoena or you demand through FOIA all documents relating to what went on between NASA and Disney relating to this film.

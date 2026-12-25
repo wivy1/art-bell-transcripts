@@ -430,10 +430,10 @@ Oh, well, so okay, it's going to be public. So, do you have any like pictures th
 Oh,
 
 [00:25:52] Art Bell:  
-Do you do you have a computer?
+Do you have a computer?
 
 [00:25:54] James Hughes:  
-Yeah, I have I have a computer, but I'm not set up and easily.
+Yeah, I have a computer, but I'm not set up and easily.
 
 [00:26:01] Art Bell:  
 Well, maybe you could get a friend, or you you can.
@@ -2459,7 +2459,7 @@ I know Richard.
 There you are. Time travel, indeed. Yes, they are not carrying it live yet, sir. So I I don't know what to tell you. It's just not happened yet.
 
 [02:33:50] Caller 6:  
-Okay. Ah, apologize. The reason I called mainly is just to, just to thank you for such a quality program. For I drive a truck for a living, and I I work the night shift mostly.
+Okay. Ah, apologize. The reason I called mainly is just to thank you for such a quality program. For I drive a truck for a living, and I work the night shift mostly.
 
 [02:34:01] Art Bell:  
 Okay.

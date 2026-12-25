@@ -483,7 +483,7 @@ This hour, we're going to, as I said, toss open the unscreened dimensional porta
 
 The most powerful hurricane to hit Bermuda in 50 years went slamming into the island chain Friday. Winds of about 120 miles an hour. What you would expect: palm trees going down, power out, that sort of thing. That island has traditionally been kind of like a island of Steel in resisting hurricanes. We'll see how they do with this one. I hope well. The FBI has issued a worldwide alert Friday for four men linked to Al Qaeda, including a suspected terror cell leader and an avowed suicide attacker. After new intelligence indicates they might be plotting attacks against the U.S., they base this, of course, on increased chatter and that sort of thing. But you know, there's been a lot of that. All right, so we're going into open lines in a moment here. 
 
-Oh, I do want to mention there is a really good new TV show that I bet a lot you don't, a lot of you out there have no idea about. It's on Showtime and it's called *Dead Like Me*. And there's little cute little actress in there who does that, named I think Ellen Muth is her name, and she she's really incredible. She's sort of a pouty little, I think she was an 18 year old who was walking along one day, and a re-entering Russian toilet seat took her out big time, and then she got turned into a reaper, and she has to go and take souls of other people who are going to die violently, and it's pretty cool show, really. It's you know sort of half serious, half comedy, the kind of thing I like, and you might too. Sort of, I don't know, mysterious and reassuring. 
+Oh, I do want to mention there is a really good new TV show that I bet a lot you don't, a lot of you out there have no idea about. It's on Showtime and it's called *Dead Like Me*. And there's little cute little actress in there who does that, named I think Ellen Muth is her name, and she's really incredible. She's sort of a pouty little, I think she was an 18 year old who was walking along one day, and a re-entering Russian toilet seat took her out big time, and then she got turned into a reaper, and she has to go and take souls of other people who are going to die violently, and it's pretty cool show, really. It's you know sort of half serious, half comedy, the kind of thing I like, and you might too. Sort of, I don't know, mysterious and reassuring. 
 
 By the way, I just received this and I'm hesitant to even read it and I don't know why I'm going to it comes from an anonymous source who beseeches me to delete the email as soon as possible should I decide to read it on the air and this may be pure you know baloney total crap but this person writes art I have it by a very reliable source that the accident in quotes at Disneyland today is being treated by the Anaheim police as a crime scene now that just may be his interpretation of it but he claims to have this from a reliable source and I have nothing more totally nothing more on it than that and so I I have really. although you would certainly think they would check out that aspect of it anyway, wouldn't you? All right, this is going to be an open lines, unscreened, unprotected. Look out, build in, because who the heck knows what's going to happen? Kind of show, and here we go.
 
@@ -1435,7 +1435,7 @@ Well, it would be that 15 billion years out. Let's take that figure just as an a
 Right.
 
 [01:34:02] Art Bell:  
-That would be the the measure of time. The measure of time it takes light to get here. So, I guess that's how they know 15 billion.
+That would be the measure of time. The measure of time it takes light to get here. So, I guess that's how they know 15 billion.
 
 [01:34:10] Caller 15:  
 Oh, so the expansion of the universe has nothing to do with how far out anything is.
@@ -1453,7 +1453,7 @@ There's some blue shift, some red shift. I guess the majority opinion would seem
 Yeah, we won't have our own galaxy.
 
 [01:34:43] Art Bell:  
-That's right. It's going to get mighty lonely here. So that is the the current thinking. Can you imagine that? That eventually everything will move so fast and so far away from every other object that there'll be nothing left to see, except perhaps the immediate planets adjacent to us, and even they will drift. East of the Rockies, you're on the air. Hello.
+That's right. It's going to get mighty lonely here. So that is the current thinking. Can you imagine that? That eventually everything will move so fast and so far away from every other object that there'll be nothing left to see, except perhaps the immediate planets adjacent to us, and even they will drift. East of the Rockies, you're on the air. Hello.
 
 [01:35:08] Caller 16:  
 Hello.
@@ -1621,7 +1621,7 @@ You had a guest on named Red Elk.
 I sure did. Yes.
 
 [01:41:30] Caller 18:  
-Yes, and he was talking about the the depths of the earth.
+Yes, and he was talking about the depths of the earth.
 
 [01:41:36] Art Bell:  
 Oh yes.
@@ -1666,7 +1666,7 @@ So you think they're really down there?
 Yeah,
 
 [01:42:18] Art Bell:  
-Lizard folk and all the rest of them. Yeah. It could be. We we've never gone down to the center of the globe, have we? I. There was a movie recently called *The Core*, which I haven't seen yet. And I've always been fascinated by the inner Earth. We explore the depths of outer space, but what do we know about what's beneath our feet? So very little. Wildcard line, you're on the air. Hello. If I push the button, you're on the air. Hi, Wildcard Line. Now you're on the air. Hello.
+Lizard folk and all the rest of them. Yeah. It could be. We've never gone down to the center of the globe, have we? I. There was a movie recently called *The Core*, which I haven't seen yet. And I've always been fascinated by the inner Earth. We explore the depths of outer space, but what do we know about what's beneath our feet? So very little. Wildcard line, you're on the air. Hello. If I push the button, you're on the air. Hi, Wildcard Line. Now you're on the air. Hello.
 
 [01:42:48] Caller 19:  
 Hello, Art.
@@ -1864,7 +1864,7 @@ Well, how can you not have asked what this equation was?
 Well, his equation, the part in reference to the equation, will be explained to me in detail. We haven't gotten that far yet.
 
 [01:56:59] Art Bell:  
-All right. Well, when you do, I want to hear about it. In the meantime, I absolutely appreciate the the call. But until we understand either what he was working on, or how this filled that out, or what it all means, at any rate, when you get the rest of that, I'd be most interested. West of the Rockies, you're on the air. Hello.
+All right. Well, when you do, I want to hear about it. In the meantime, I absolutely appreciate the call. But until we understand either what he was working on, or how this filled that out, or what it all means, at any rate, when you get the rest of that, I'd be most interested. West of the Rockies, you're on the air. Hello.
 
 [01:57:19] Caller 21:  
 This me, Art.

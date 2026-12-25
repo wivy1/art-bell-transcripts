@@ -47,7 +47,7 @@ Well, let me stop you right there. Before we get into this specific incident, I 
 It's kind of been things that have happened, you know, over the last five and a half years. I am not afraid to ask questions, and I've been told on numerous occasions that it would be better off if I just kept my mouth shut and didn't ask questions.
 
 [00:08:07] Frances Emma Barwood:  
-And but there's a lot of things that you know I I find if it's things that the city did that I don't feel is right. I'll ask the question as to you know, is it constitutional, or you know, do we feel that we are fighting our citizens, you know, stuff like that, and because of that, you know, there's been a little friction.
+And but there's a lot of things that you know I find if it's things that the city did that I don't feel is right. I'll ask the question as to you know, is it constitutional, or you know, do we feel that we are fighting our citizens, you know, stuff like that, and because of that, you know, there's been a little friction.
 
 [00:08:30] Art Bell:  
 A little friction.
@@ -95,7 +95,7 @@ That's a difficult question.
 You know, feel free not to answer any one that I ask you.
 
 [00:11:06] Frances Emma Barwood:  
-I'll end up probably with a little figure with stick pins in it tomorrow. But I, I sometimes get the runaround, and and you know I realize that you know people have their jobs to do and they try to do them as best they can and sometimes that means maybe not saying everything because if the public knew everything they'd be maybe upset with some things. I feel that if everything is out there, nothing can come back and bite you.
+I'll end up probably with a little figure with stick pins in it tomorrow. But I sometimes get the runaround, and you know I realize that you know people have their jobs to do and they try to do them as best they can and sometimes that means maybe not saying everything because if the public knew everything they'd be maybe upset with some things. I feel that if everything is out there, nothing can come back and bite you.
 
 [00:11:36] Art Bell:  
 I feel the same way, exactly the same way. And if it does, at least you've been righteously bitten and you can walk away with a head held high.
@@ -121,11 +121,8 @@ Sure.
 [00:13:49] Frances Emma Barwood:  
 And there was an article that this reporter did, Tony Ortega, and you know he found out about this letter because I was so furious I told someone who told someone who told him and then he called me, and they did quite a good article on it. And the title of it was " I've Been Had." And some of the people who are leading this opposition got that article and they called me and they said, you know, well we felt you know that it wasn't you, but you know, are you sure you didn't know about that? And I said there would be no way that I could know about it.
 
-[00:14:22] Art Bell:  
-And
-
 [00:14:22] Frances Emma Barwood:  
-Also, when they went down there to pull all the information about this particular area, in case they did not get that letter.
+And also, when they went down there to pull all the information about this particular area, in case they did not get that letter.
 
 [00:14:30] Art Bell:  
 I take it there are recall efforts against all of those who voted affirmatively.

@@ -1658,7 +1658,7 @@ Right. Now, he did thousands and thousands of that series of Peanuts. It was all
 But are you recycled when you're finished?
 
 [01:44:33] Art Bell:  
-Beats the hell out of me. I'm giving you an honest answer. I can't honestly say that I believe in in reincarnation. I I can't say that.
+Beats the hell out of me. I'm giving you an honest answer. I can't honestly say that I believe in reincarnation. I I can't say that.
 
 [01:44:43] Katia Romanoff:  
 And your fundamentalist friends last night, they as Christians would disbelieve reincarnation, even though for the first four centuries of Christianity, reincarnation was standard belief. It was in the books. Reincarnation was believed by.
@@ -1682,10 +1682,10 @@ As as it is written, so it shall be done. Yeah, that's a
 Complex.
 
 [01:46:05] Art Bell:  
-I see. I see. I see. Yeah, that could be. So what you're really, but the the all important point is you're saying reincarnation was once viewed as real as any part of the Bible. Oh
+I see. I see. I see. Yeah, that could be. So what you're really, but the all important point is you're saying reincarnation was once viewed as real as any part of the Bible.
 
 [01:46:18] Katia Romanoff:  
-Yes, all all great religions, the the major religions on the planet, believe in reincarnation or transmigration of souls. Transmigration. The Hasidic Jews, the Kabbalah and Jewish mysticism teaches reincarnation, as well as early Christianity, and of course Hinduism and Buddhism. Very strong tenets there.
+Oh, yes, all all great religions, the major religions on the planet, believe in reincarnation or transmigration of souls. Transmigration. The Hasidic Jews, the Kabbalah and Jewish mysticism teaches reincarnation, as well as early Christianity, and of course Hinduism and Buddhism. Very strong tenets there.
 
 [01:46:41] Art Bell:  
 Okay.

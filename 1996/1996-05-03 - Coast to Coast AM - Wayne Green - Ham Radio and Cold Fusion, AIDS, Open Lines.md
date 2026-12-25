@@ -2464,7 +2464,7 @@ Well, if it boils up, then you can generate-you know-it just will take off on it
 All right.
 
 [02:07:17] Wayne Green:  
-One odd thing on the last time I was on some months ago, the thing that attracted the most reader interest was when you asked me about you know how you make money, and we got into a thing about a ham radio wanting a tower, and and I said, well, you know, the best way to not have interference is to live on a 200 acre farm.
+One odd thing on the last time I was on some months ago, the thing that attracted the most reader interest was when you asked me about you know how you make money, and we got into a thing about a ham radio wanting a tower, and I said, well, you know, the best way to not have interference is to live on a 200 acre farm.
 
 [02:07:39] Art Bell:  
 That's right.
@@ -3102,10 +3102,10 @@ Boy, it's been a long time. Wayne Green. Yeah. I'm a sightless ham operator, and
 It's a good point, Wayne. It's not that hard to do.
 
 [02:28:55] Caller 18:  
-Right. We used to have that, and I think the service finally it didn't have enough customers, so they gave up on it. Have you ever considered going through something like the Library of Congress or the American Printing House for the Blind or something like that? Well, I don't know much about it. Okay. I would like to do that, and can I just get somebody to send you a letter for me and get a list of all this stuff you have available? And you
+Right. We used to have that, and I think the service finally it didn't have enough customers, so they gave up on it. Have you ever considered going through something like the Library of Congress or the American Printing House for the Blind or something like that? Well, I don't know much about it. Okay. I would like to do that, and can I just get somebody to send you a letter for me and get a list of all this stuff you have available? And
 
 [02:29:17] Wayne Green:  
-Bet, I've got a list available.
+You bet, I've got a list available.
 
 [02:29:19] Caller 18:  
 Well, let me ask this: How much money would I need to send to cover it all?
@@ -3264,10 +3264,10 @@ All right, sir. Thank you.
 Thank You.
 
 [02:33:40] Art Bell:  
-Take care. Call the Wild Card Lines area 702-727-1295. Thank you. East of the Rocky, call toll free 1-800-618-8255. First time caller line, you're on the air with Wayne Green. Hello. Good
+Take care. Call the Wild Card Lines area 702-727-1295. Thank you. East of the Rocky, call toll free 1-800-618-8255. First time caller line, you're on the air with Wayne Green. Hello.
 
 [02:34:00] Caller 23 (Steve):  
-Morning, Art. Good morning, Wayne.
+Good morning, Art. Good morning, Wayne.
 
 [02:34:01] Art Bell:  
 Yes, good morning. Where are you?

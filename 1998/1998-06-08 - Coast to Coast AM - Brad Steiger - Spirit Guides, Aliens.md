@@ -638,7 +638,7 @@ Well, I think so. I think so.
 What was in that book? That I am quite curious about. Voices from Beyond, as in recorded voices, as in voices that people simply hear. What kind of voices, Brad?
 
 [01:08:51] Brad Steiger:  
-Yes, all of the above. What? But here again, see, I come back where we were before, Art. And I used to, I spent a lot of time going to spiritualist camps and sitting in mediumistic circles and so forth, and I frustrated many, many people because I would say, "But yet, it could be a capacity of the human mind." So I debate this throughout the entire book: Are we actually making contact with the spirit world, or do some people have the ability to tune into, whether you call it Akashic records or vibrations or things we don't even know yet, impressions somehow in the woodwork? We don't know. I'm always, I always have that dichotomy: Is is it the human mind in the incredible reach of the human mind, or are it now disembodied intelligences? And I guess I have to say it can be both, and it's very difficult to distinguish
+Yes, all of the above. What? But here again, see, I come back where we were before, Art. And I used to, I spent a lot of time going to spiritualist camps and sitting in mediumistic circles and so forth, and I frustrated many, many people because I would say, "But yet, it could be a capacity of the human mind." So I debate this throughout the entire book: Are we actually making contact with the spirit world, or do some people have the ability to tune into, whether you call it Akashic records or vibrations or things we don't even know yet, impressions somehow in the woodwork? We don't know. I'm always, I always have that dichotomy: Is it the human mind in the incredible reach of the human mind, or are it now disembodied intelligences? And I guess I have to say it can be both, and it's very difficult to distinguish
 
 [01:09:58] Art Bell:  
 Between the two.
@@ -1019,7 +1019,7 @@ Uh huh. Okay. And I was just wondering if perhaps you'd explain to the listeners
 Well. All right. Go ahead. Give it a try, Brad.
 
 [01:34:15] Brad Steiger:  
-In-in-in a kind of a capitalization.
+In a kind of a capitalization.
 
 [01:34:18] Art Bell:  
 Sure.
@@ -1774,7 +1774,7 @@ Yes.
 Well, I think it's worth going. What do you think?
 
 [02:31:35] Brad Steiger:  
-Absolutely. Absolutely. I think you will probably find a very significant answer for you there. Your pathway is is a very familiar one to me. The experience, the woman just before you mentioned around five, six, and then again, according to the questionnaires, and now that's thirty some thousand people around eleven or twelve. The experience you described is incredibly common, and again, these patterns, these things that are happening to people, the mystical experience seems to be on the rise, and I would say that you're going to find something very significant when you get to Peru, and I'd love to hear about it.
+Absolutely. Absolutely. I think you will probably find a very significant answer for you there. Your pathway is a very familiar one to me. The experience, the woman just before you mentioned around five, six, and then again, according to the questionnaires, and now that's thirty some thousand people around eleven or twelve. The experience you described is incredibly common, and again, these patterns, these things that are happening to people, the mystical experience seems to be on the rise, and I would say that you're going to find something very significant when you get to Peru, and I'd love to hear about it.
 
 [02:32:19] Art Bell:  
 Here's a question I have for you to be the final one of the night, probably. Do you consider it possible, Brad, that there could be a planet-wide, sort of a spiritual shock to the system, something that would be felt by everybody, short of the Second Coming, something that would, without even our knowledge, virtually change us overnight?

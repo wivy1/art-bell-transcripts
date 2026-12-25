@@ -1133,7 +1133,10 @@ Yeah,
 It was because you did it your way, and-
 
 [02:45:39] Art Bell:  
-Yeah, they told me I was crazy, crazy. When I told them what I was going to do, I was going to change the show utterly because I knew what I wanted to do. They said- they said I was crazy, but enough people stuck with me. You know, I guess nothing succeeds like success. All right, east of the Rockies, you're on the air with Dean Koontz. Hi,
+Yeah, they told me I was crazy, crazy. When I told them what I was going to do, I was going to change the show utterly because I knew what I wanted to do. They said I was crazy, but enough people stuck with me. You know, I guess nothing succeeds like success. All right, east of the Rockies, you're on the air with Dean Koontz.
+
+[02:46:01] Caller 6 (Dustin):  
+Hi,
 
 [02:46:02] Caller 6 (Dustin):  
 How's it going, Art and Dean?

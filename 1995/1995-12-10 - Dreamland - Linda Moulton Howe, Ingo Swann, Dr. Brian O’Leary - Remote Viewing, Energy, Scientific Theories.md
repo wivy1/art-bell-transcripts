@@ -297,7 +297,7 @@ And in my case, to go all the way to India and see Sai Baba and be able to get i
 Well, you know, John Mack has spoken out at Harvard, and you know what happened to him for that.
 
 [00:25:12] Dr. Brian O'Leary:  
-Oh yes. Oh gosh, I tell you, I mean, I really feel for John. He's a good friend and close colleague, and I, you know, I was at Princeton before I started to come out of the closet in these matters. Fortunately, so I I didn't have to suffer the heat that John Mack has had to suffer. But the positive thing, of course, about staying is is that he can have a great deal of influence on on further directions of research, and his research is very valuable and important.
+Oh yes. Oh gosh, I tell you, I mean, I really feel for John. He's a good friend and close colleague, and I, you know, I was at Princeton before I started to come out of the closet in these matters. Fortunately, so I didn't have to suffer the heat that John Mack has had to suffer. But the positive thing, of course, about staying is is that he can have a great deal of influence on on further directions of research, and his research is very valuable and important.
 
 [00:25:39] Art Bell:  
 All right, now I'm going to get into a very sensitive area with regard to remote viewing. I had Major Dames on the other night and interviewed him. I'm sure you're familiar with the name. Oh yes, SciTech. Yeah, that's SciTech. That's correct. And then I had another doctor on, following him. Both of them said the same thing. Major Dames only a very quick reference to it, but there have been experiment. There's been some experimentation with remote viewing, and those in it say they have contact with non-human intelligence. What do you know about that?
@@ -848,7 +848,7 @@ And so far, I have ten out of ten very stern no answers. Well, that's not unexpe
 All right, here's here's one from Los Angeles and the same from San Francisco. They're both the same. Larry listening to KSFO in San Francisco and Tom from L. A. wants to know: "Art, please quit pussyfooting around. There are two obvious questions I'd like answered about this free energy thing, and I'm willing to buy the books to find out. One, where can I get the blueprints for one of these things? Two, where can I see one working?"
 
 [01:24:13] Dr. Brian O'Leary:  
-Okay. Well, yeah, the book does give several names of several organizations that are that are are taking care of these things. I can give you a number. It's in Colorado. It's called the International Association for New Science, and we're planning a symposium April 27th to 29th.
+Okay. Well, yeah, the book does give several names of several organizations that are taking care of these things. I can give you a number. It's in Colorado. It's called the International Association for New Science, and we're planning a symposium April 27th to 29th.
 
 [01:24:34] Art Bell:  
 All right, can you actually-

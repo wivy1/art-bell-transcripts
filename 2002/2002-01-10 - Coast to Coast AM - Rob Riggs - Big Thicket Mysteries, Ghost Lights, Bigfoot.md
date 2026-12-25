@@ -581,7 +581,7 @@ You see the? Do you see the road with the?
 Oh, this is pretty cool.
 
 [00:40:06] Rob Riggs:  
-This is what they call the ghost road. This is where the this is where the ghost light appears in the Big Thicket.
+This is what they call the ghost road. This is where the ghost light appears in the Big Thicket.
 
 [00:40:12] Art Bell:  
 This is pretty cool. Yeah. Especially the way it's presented here. The pictures peel away from each other in three dimensions. Oh, somebody did some really good work.
@@ -1688,7 +1688,7 @@ Yeah.
 I have a good friend. He's basically a mountain man. He's been in the woods for nearly 40 years, and last spring, him and another guy found tracks deep in the woods in the Bull River area. And he said, and he was really- I mean, he knows every animal in the woods. And he said the track just ended; it just disappeared. There's no way, unless that thing just flew. Yeah. I mean, this guy's very- I mean, if you walk through the woods, he could tell if you were there. I mean, he's. Yeah.
 
 [01:42:59] Rob Riggs:  
-I hear- I hear those stories over and over again.
+I hear those stories over and over again.
 
 [01:43:02] Caller 4:  
 Well, a guide spent three months. He's seen it several times, and he spent three months back in this area trying to find it, and he never could.

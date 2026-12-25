@@ -2476,7 +2476,7 @@ Well, Art, I don't work alone, so any subjects I can get to help and any help we
 You even foster those. You want those. You want other people to even think they are you.
 
 [01:58:38] Caller 34 (Nick):  
-You know, even your program is is very exciting to me at this time to share the lovely things that that come are in store.
+You know, even your program is very exciting to me at this time to share the lovely things that that come are in store.
 
 [01:58:48] Art Bell:  
 Lovely things that are in store for us. Yeah, that's one very important question to ask you if you're willing to tell us what lies ahead.

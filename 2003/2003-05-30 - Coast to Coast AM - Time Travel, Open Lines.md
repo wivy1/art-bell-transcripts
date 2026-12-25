@@ -2465,7 +2465,7 @@ Well, perhaps, but you know the whole process of angels falling and chasing afte
 Well, yeah, it would be. I'd say that too, but I mean, as you said yourself, the Catholics, religion itself. It's hard to say what they're letting us know, and they have all these secrets. They're watching something out there, you know. And
 
 [02:25:12] Art Bell:  
-Well, the the one caller I had was like an apologist for this. I mean, there's more to it than just a casual interest in hunting, you know, for what might be out there on the part of the Catholics. I've got nothing against Catholics. My wife is one, but they are obviously somewhat secretive, or even really secretive, and they're looking for something more than just general astronomy fun from the Vatican on Mount Graham. You know, they're there for a reason. They're looking for something.
+Well, the one caller I had was like an apologist for this. I mean, there's more to it than just a casual interest in hunting, you know, for what might be out there on the part of the Catholics. I've got nothing against Catholics. My wife is one, but they are obviously somewhat secretive, or even really secretive, and they're looking for something more than just general astronomy fun from the Vatican on Mount Graham. You know, they're there for a reason. They're looking for something.
 
 [02:25:41] Caller 24:  
 I agree. I don't know what they're looking for, and I don't think that they're going to make it known anytime soon either. Though, I think Martin Luther helped, you know, prove that the Catholic Church or any churches for that matter, they like to be in control of what they know and what they do. And so, I mean, I was just going to call him.

@@ -244,7 +244,7 @@ And God forbid you get left behind.
 Yeah, yeah.
 
 [00:14:55] Albert Taylor:  
-So I- But I did get to, you know, I- You know, I'm from being from California and thinking that the you know United States is is 200 years plus old and that's really old, or- Yeah, I know.
+So I- But I did get to, you know, I- You know, I'm from being from California and thinking that the you know United States is 200 years plus old and that's really old, or- Yeah, I know.
 
 [00:15:08] Art Bell:  
 We're newborns.
@@ -2260,7 +2260,7 @@ All right, thank you very much for the call and take care.
 All right, bye-bye.
 
 [02:02:22] Albert Taylor:  
-I kind of you know the ball analogy is is a very good one, but I kind of like you know when I was a kid I used to go to work with my mother and she worked at Griffith Park Golf Course and here in Los Angeles, and I would walk around and look through the little lakes and grass shrubbery and find golf balls, and then what I would do is take them home and get a hacksaw and I would cut the golf balls open.
+I kind of you know the ball analogy is a very good one, but I kind of like you know when I was a kid I used to go to work with my mother and she worked at Griffith Park Golf Course and here in Los Angeles, and I would walk around and look through the little lakes and grass shrubbery and find golf balls, and then what I would do is take them home and get a hacksaw and I would cut the golf balls open.
 
 [02:02:44] Art Bell:  
 Why?

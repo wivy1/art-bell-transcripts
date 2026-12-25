@@ -1499,7 +1499,7 @@ All right. Well, see now there we have. I have a problem with that. He says we d
 Are you talking about our astronauts didn't go in the?
 
 [01:15:35] Art Bell:  
-Yeah, he's saying that he doesn't think that that we did that, but he thinks six million people live on the moon.
+Yeah, he's saying that he doesn't think that we did that, but he thinks six million people live on the moon.
 
 [01:15:42] Cynthia L. Turnage:  
 Well, all I can say is when I was a little girl, I watched those Apollo moon landings, and it appeared that we were going to the moon. I do have those NASA photographs, and I know people believe that photographs aren't evidence. That's okay; that's their opinion. As far as six million people living there, I have no idea how many aliens could be living there. The moon is hollow because when the lunar module set down on it started ringing, and that's in an encyclopedia that I have.

@@ -575,7 +575,7 @@ We are honored this morning as I interrupt my own announcer with two Hopi elders
 How you doing?
 
 [01:19:05] Art Bell:  
-Hi, and Grandfather One and Two, in Phoenix, Arizona, and here is going to be, I guess, a hard question, but one that I should ask. I understand that Native elders speak through speak about prophecy through the tradition of storytelling, and I guess there are stories that relate to something called the purifier. Is there some way that Grandfather could explain to us a story about what the purifier is, and perhaps a little bit of the story? Is is that an okay question?
+Hi, and Grandfather One and Two, in Phoenix, Arizona, and here is going to be, I guess, a hard question, but one that I should ask. I understand that Native elders speak through speak about prophecy through the tradition of storytelling, and I guess there are stories that relate to something called the purifier. Is there some way that Grandfather could explain to us a story about what the purifier is, and perhaps a little bit of the story? Is that an okay question?
 
 [01:20:40] Grandfather 1:  
 [Speaking Hopi]

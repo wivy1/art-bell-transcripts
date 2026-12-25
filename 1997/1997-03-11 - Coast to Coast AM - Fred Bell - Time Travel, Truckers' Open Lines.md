@@ -3976,7 +3976,7 @@ Well, listen, my friend, I'm going to move on and wish you good day. It is, I be
 Yes,
 
 [03:10:38] Art Bell:  
-Good eye, good eye. All right, take take care. And
+Good eye, good eye. All right, take care. And
 
 [03:10:41] Caller 52 (Mark):  
 And good eye, Ramona, as well. And you guys keep up the good work.
@@ -4165,10 +4165,10 @@ Yes, sir.
 And I'm also a truck driver.
 
 [03:16:40] Art Bell:  
-I can tell. As you
+I can tell.
 
 [03:16:41] Caller 57 (Dwight):  
-Can tell, probably. And I've called you several times, but I'm still a ham operator. No CB in the truck. I don't care anything about that.
+As you can tell, probably. And I've called you several times, but I'm still a ham operator. No CB in the truck. I don't care anything about that.
 
 [03:16:52] Art Bell:  
 Well, look, I you know, a lot of hams put down CB. I'm not necessarily one of them. When you're out on the road, CB is pretty handy.

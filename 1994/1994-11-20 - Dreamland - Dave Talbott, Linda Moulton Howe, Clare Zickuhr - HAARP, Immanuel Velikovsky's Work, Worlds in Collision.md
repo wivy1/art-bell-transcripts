@@ -760,7 +760,7 @@ My question is, if Velikovsky was such a renowned scholar before he published th
 That's a good question. What, what vilified him, Dave?
 
 [01:14:31] Dave Talbott:  
-Well, he claimed certain things that that the scientific community as a whole felt were completely incredible, and they would never believe that only a few thousand years ago planets were moving on such erratic courses. They would never believe that ancient mythology, a completely discredited source, could provide you a a level of evidence on which you could challenge the foundations of modern science.
+Well, he claimed certain things that that the scientific community as a whole felt were completely incredible, and they would never believe that only a few thousand years ago planets were moving on such erratic courses. They would never believe that ancient mythology, a completely discredited source, could provide you a level of evidence on which you could challenge the foundations of modern science.
 
 Science has always assumed in considering the planets that those bodies have moved on the same courses for many, many millions of years. Well, of course. Entire schools of science have actually been founded on those premises.
 
@@ -908,7 +908,7 @@ Yes. And I'd like to ask Dave a question. In your research, Dave, were you able 
 All right.
 
 [01:24:47] Dave Talbott:  
-Well, the twelve signs of the zodiac, I personally believe, are late, sir. But the astronomical or celestial origins of the the great myths of the world, I have no doubt of that.
+Well, the twelve signs of the zodiac, I personally believe, are late, sir. But the astronomical or celestial origins of the great myths of the world, I have no doubt of that.
 
 The first expressions of the religions were intimately tied to these great mythical traditions. The religions were entirely cosmic in their original orientations, and I mentioned earlier the the myth of the original superior sun god. And those religions venerated or worshipped that ancient celestial power around the world. There really is no question on that, and I'd be happy to talk further on that if there's any specific questions that anybody has in that area.
 
@@ -1023,7 +1023,7 @@ So I'm personally I'm very reluctant to make statements relative to anticipated 
 All right, from Al at the University of Arizona. "I'd like to ask Dave if he's looked into historical India because they understood astronomy to be to a very high degree. India is also where the Greeks learned science. This was during Alexander the Great."
 
 [01:37:47] Dave Talbott:  
-Well, I have looked into the the great myths of India extensively, and yes, there was a burgeoning astronomy in India. It did tend to come later. I think most scholars would say that the birthplace of astronomy was in in Mesopotamia, and and they would say as well that the Greeks picked up a great deal of of learning on astronomical matters from the Babylonians and so on.
+Well, I have looked into the great myths of India extensively, and yes, there was a burgeoning astronomy in India. It did tend to come later. I think most scholars would say that the birthplace of astronomy was in Mesopotamia, and they would say as well that the Greeks picked up a great deal of learning on astronomical matters from the Babylonians and so on.
 
 But the ancient mythical traditions of India, I do feel, speak with the same voice about the ancient golden age, the catastrophic conclusion of that age. You see the same figures of the mother goddess and the warrior hero, very active in subsequent epics and so on. And these stories can be reconstructed down to very, very finite details, I believe.
 
