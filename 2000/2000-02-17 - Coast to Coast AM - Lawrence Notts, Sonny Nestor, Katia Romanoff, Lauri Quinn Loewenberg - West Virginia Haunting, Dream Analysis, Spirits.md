@@ -743,7 +743,7 @@ In other words, I guess you know telepathy. You might be, yeah, saying go ahead 
 Well, it sounds like it might, but I really don't think that it is because I found one thing that two things that works on it.
 
 [00:38:50] Art Bell:  
-Okay, Lawrence, I'm going to have to hold you over. Can you can you stay on the air with me?
+Okay, Lawrence, I'm going to have to hold you over. Can you stay on the air with me?
 
 [00:38:55] Lawrence Notts:  
 Yeah. Okay.
@@ -1379,7 +1379,7 @@ Right.
 Have you dealt with ghosts? Are you telling us that?
 
 [01:19:46] Art Bell:  
-No. I well, I have. I have one situation, and it's interesting. You should mention it. I interviewed this woman. I I don't know if we talked about this on the program. I interviewed a witch. No, she wasn't a witch. That's not fair. The witches will get angry at me. She she was a satanist.
+No. I well, I have. I have one situation, and it's interesting. You should mention it. I interviewed this woman. I don't know if we talked about this on the program. I interviewed a witch. No, she wasn't a witch. That's not fair. The witches will get angry at me. She she was a satanist.
 
 [01:20:09] Katia Romanoff:  
 Oh my! There's a big difference. Yeah.

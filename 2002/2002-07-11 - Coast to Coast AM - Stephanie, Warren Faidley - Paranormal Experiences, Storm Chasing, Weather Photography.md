@@ -2296,4 +2296,4 @@ There are times they won't let you through?
 They won't let you through. Now, of course, you know I spent many years as a journalist before I was a storm chaser, so I know some of the ways that it works.
 
 [02:05:58] Art Bell:  
-All right, listen. Both of you hold on. I'm gonna, I'm gonna hold you over, caller, and just stand by. I'll bring you back with Warren. And we are going to continue to take calls for Warren Faidley. Fascinating topic. The weather always is. Boy, it was wild here today from the High Desert. I'm Art Bell, and this is Coast to Coast AM.
+All right, listen. Both of you hold on. I'm gonna hold you over, caller, and just stand by. I'll bring you back with Warren. And we are going to continue to take calls for Warren Faidley. Fascinating topic. The weather always is. Boy, it was wild here today from the High Desert. I'm Art Bell, and this is Coast to Coast AM.

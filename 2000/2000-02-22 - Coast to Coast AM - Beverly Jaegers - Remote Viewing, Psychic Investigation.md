@@ -2604,7 +2604,7 @@ I don't believe it.
 Well, that's you know, a lot of people say that.
 
 [02:20:09] Caller 15 (Mike):  
-Yeah, and you you really do sound different on the phone than you do on the air.
+Yeah, and you really do sound different on the phone than you do on the air.
 
 [02:20:14] Art Bell:  
 Of course.

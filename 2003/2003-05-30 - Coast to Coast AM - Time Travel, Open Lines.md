@@ -1982,7 +1982,7 @@ I haven't been arrested.
 Well, I understand.
 
 [02:04:02] Caller 20 (Dan):  
-And and the thing is, I'm pleading. I mean, there's there's many, many, many listeners to your show, and I'm asking if there's anybody out there
+And and the thing is, I'm pleading. I mean, there's many, many, many listeners to your show, and I'm asking if there's anybody out there
 
 [02:04:11] Art Bell:  
 Who could lift this,

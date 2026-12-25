@@ -1406,7 +1406,7 @@ They said it weighs half as much as an equivalent. It's human.
 It's like bird bone. It is so light you almost don't know you have anything in your hand, and and we don't know why that is. It's also very porous, as Lloyd indicated, which has been, you know, one of the things that has caused us a great deal of frustration with respect to the DNA testing. But these are characteristics which, you know, do not suggest to me that this is an ordinary human skull.
 
 [01:55:19] Art Bell:  
-Well, I I can't tell you how much I appreciate your coming on the air. We needed somebody of your sort of authority, and and here you are. So, thank you for staying up late with us and telling us all you could.
+Well, I can't tell you how much I appreciate your coming on the air. We needed somebody of your sort of authority, and and here you are. So, thank you for staying up late with us and telling us all you could.
 
 [01:55:34] Ted Robinson:  
 Well, it's been a pleasure, and I intend to continue working on it. As Lloyd indicated, we are actively seeking further funding because we don't have the end of the story yet, and I would dearly love to.
