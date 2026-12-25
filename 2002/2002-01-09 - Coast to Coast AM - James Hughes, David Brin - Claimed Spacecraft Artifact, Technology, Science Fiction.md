@@ -1959,7 +1959,7 @@ You want it to be a huge success as a movie. You want it to be make a lot of mon
 Which one was that?
 
 [01:56:58] David Brin:  
-It was the most important one. It was the only one that really mattered. Costner's movie is a great, big, somewhat dumb, somewhat lobotomized, but truly faithful version of the book, in that it it had the heart. It had the basic message that we're in it together, that we should love our civilization and give it a little loyalty. The interesting thing is that the critics all slammed the Postman for its patriotism four years ago when it came out, and for the ludicrous notion that postal workers would be a symbol of courage against in a post-bio terror world. Which you know he was just four years early.
+It was the most important one. It was the only one that really mattered. Costner's movie is a great, big, somewhat dumb, somewhat lobotomized, but truly faithful version of the book, in that it had the heart. It had the basic message that we're in it together, that we should love our civilization and give it a little loyalty. The interesting thing is that the critics all slammed the Postman for its patriotism four years ago when it came out, and for the ludicrous notion that postal workers would be a symbol of courage against in a post-bio terror world. Which you know he was just four years early.
 
 [01:57:44] Art Bell:  
 Yeah.

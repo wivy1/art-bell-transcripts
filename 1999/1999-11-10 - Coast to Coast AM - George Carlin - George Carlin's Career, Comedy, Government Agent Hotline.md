@@ -2488,7 +2488,7 @@ And when I pick this up, and I do screen this line to be sure, you know, I have 
 Yeah.
 
 [02:54:30] Art Bell:  
-Would Would you turn your radio off, please?
+Would you turn your radio off, please?
 
 [02:54:32] Caller 14:  
 Hold on.
