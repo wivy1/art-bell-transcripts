@@ -64,7 +64,13 @@ Thanks, Art.
 Thank you. And by the way, The Amazing Race is repeated, I guess, on any UPN channel or WWOR, whoever carries it. But it began right here. So when you see this moon-like landscape, and believe me, my town is not all a moon-like landscape. It's just a portion of a dry lakebed that they used. You will see a place just literally down the street from me. Wildcard line, you're on the air. Hello.
 
 [00:28:02] Caller 2 (Shams):  
-Hi. Hi. This is Shams in Texas.
+Hi.
+
+[00:28:02] Art Bell:  
+Hi.
+
+[00:28:03] Caller 2 (Shams):  
+This is Shams in Texas.
 
 [00:28:04] Art Bell:  
 Yes.

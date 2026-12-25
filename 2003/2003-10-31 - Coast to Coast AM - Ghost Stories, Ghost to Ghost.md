@@ -400,7 +400,7 @@ I fully understand. Thank you very much, sir.
 You're welcome.
 
 [00:25:17] Art Bell:  
-Take care. All right. Well, you see, what is it that animals know that that we don't? Obviously, something, huh? They have a connection, perhaps, to a bridge world that we can only very occasionally pierce. They see things that well we don't. Cats certainly do. Any of you animal owners and lovers out there know exactly what I mean. East of the Rockies, you're on the air. Good morning. Hello.
+Take care. All right. Well, you see, what is it that animals know that we don't? Obviously, something, huh? They have a connection, perhaps, to a bridge world that we can only very occasionally pierce. They see things that well we don't. Cats certainly do. Any of you animal owners and lovers out there know exactly what I mean. East of the Rockies, you're on the air. Good morning. Hello.
 
 [00:25:45] Caller 3 (Rob):  
 Hello.
@@ -808,7 +808,7 @@ Any clearer,
 Yes, than that.
 
 [00:48:10] Art Bell:  
-Well, that's wonderful, and that's right. I think that our loved ones, when they get to the other side, depending on what they're able to do, they get messages back, and that that was one of those.
+Well, that's wonderful, and that's right. I think that our loved ones, when they get to the other side, depending on what they're able to do, they get messages back, and that was one of those.
 
 [00:48:21] Caller 6 (Cindy):  
 And just a quick and brief note: how weird this is. Last night I was watching TV, and I was wondering if maybe my story would get on your show. Last night I was watching television, and there was a little clip for a show coming up, and on this clip it's about the red Wienermobile.
@@ -2179,10 +2179,10 @@ And I'm listening on- I don't know what it's called anymore, but it's 570 AM
 Well, it actually comes out of Bethesda, Maryland, which is on the north end of Washington, D.C., and I'm on the south end.
 
 [02:14:08] Art Bell:  
-Gotcha. Okay.
+Gotcha.
 
 [02:14:09] Caller 23 (Joan):  
-Okay, I'm calling to tell you about a friend's house. In North Carolina, was built about 15 years ago, right out on the Outer Banks, one dune away from the ocean.
+Okay. Okay, I'm calling to tell you about a friend's house. In North Carolina, was built about 15 years ago, right out on the Outer Banks, one dune away from the ocean.
 
 [02:14:23] Art Bell:  
 Yeah, Hurricaneville.

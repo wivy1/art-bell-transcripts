@@ -55,7 +55,7 @@ Well, you've heard all the stories about chupacabra, right?
 That is correct. Yes.
 
 [00:16:00] Art Bell:  
-Do Do you think that's what we're dealing with here, or just something else new?
+Do you think that's what we're dealing with here, or just something else new?
 
 [00:16:07] Caller 1:  
 I think it's something new. As I said, the encounter I had, it was not aggressive, did not seem threatening. We do run goats here, and I haven't had any problems, even with coyotes or we've heard some big cats last year, also in the area. And I just one thing I wanted to note is I. done a little bit of research locally and found that there's just up State Highway 105 on the Trinity River, just say ten miles west of us. There's been two Bigfoot sightings this year.
