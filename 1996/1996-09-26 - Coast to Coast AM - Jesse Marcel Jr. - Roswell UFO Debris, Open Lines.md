@@ -2307,10 +2307,10 @@ Send me his number.
 Okay, I can do that. I can fax it to you.
 
 [02:04:01] Art Bell:  
-All right. Can
+All right.
 
 [02:04:01] Caller 21 (Mark):  
-You give me your fax number?
+Can you give me your fax number?
 
 [02:04:03] Art Bell:  
 Area code seven zero two, seven two seven, eight four nine nine.

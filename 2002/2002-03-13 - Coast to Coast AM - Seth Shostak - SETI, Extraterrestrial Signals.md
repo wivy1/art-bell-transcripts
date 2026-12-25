@@ -771,7 +771,7 @@ X rays are pretty energetic, and that's why they can go right through your shoe 
 But a specific spot at the North Pole with gigawatts of X rays.
 
 [01:11:24] Seth Shostak:  
-So that's the clue to me: the fact that it's near the North Pole, because you see, Jupiter has a very strong magnetic field. The Earth has a magnetic field. Other other bodies in the solar system have magnetic fields. Not too many of them, actually, but but Jupiter certainly does. It has a very strong magnetic field, and in fact, it may be that that magnetic field helps to possibly support some life on some of its moons. We might come back to that. But if you have a strong magnetic field, one thing it's going to do is it's going to channel incoming cosmic rays. These are you know high speed particles that just cruise through the galaxy, and in fact, a whole bunch of them are going through your body as we're talking right now-cosmic rays.
+So that's the clue to me: the fact that it's near the North Pole, because you see, Jupiter has a very strong magnetic field. The Earth has a magnetic field. Other other bodies in the solar system have magnetic fields. Not too many of them, actually, but Jupiter certainly does. It has a very strong magnetic field, and in fact, it may be that that magnetic field helps to possibly support some life on some of its moons. We might come back to that. But if you have a strong magnetic field, one thing it's going to do is it's going to channel incoming cosmic rays. These are you know high speed particles that just cruise through the galaxy, and in fact, a whole bunch of them are going through your body as we're talking right now-cosmic rays.
 
 [01:12:06] Art Bell:  
 Right. Sure.
@@ -780,7 +780,7 @@ Right. Sure.
 Okay. Well, well, most of them actually slam into the atmosphere and do things to that. But cosmic rays will be channeled by those. That magnetic field will be interfered with by the magnetic field, particularly at the poles of the planet. And I suspect that the X-rays that we're seeing are the result of the interaction of cosmic rays and magnetic fields, rather than being, you know, a signal. I think there are easier ways for them to make a gigawatt signal. Gigawatt sounds like a lot, but it's not really that much if you're talking about something that's as big as Jupiter.
 
 [01:12:39] Art Bell:  
-Huh. Well, nevertheless, very interesting, and and I know that you look out a very long way, and you don't look at at the X-ray spectrum, do you? Not with what you're doing there.
+Huh. Well, nevertheless, very interesting, and I know that you look out a very long way, and you don't look at the X-ray spectrum, do you? Not with what you're doing there.
 
 [01:12:52] Seth Shostak:  
 No, we don't. It would be very difficult to do that from the ground. Obviously, you mentioned that the NASA Chandra Observatory was used for this.
@@ -912,7 +912,7 @@ No, it was. It amounted to about three cents per taxpayer per year.
 So I can't say that that's a whole lot of money. It didn't impress my neighbor when he heard he was going to save three cents, and his his next door neighbor was going to be out of a job. Yes. But as it turned out, I wasn't because of the generosity of some people who have given and continue to give the institute money so that we can continue the research. But I think that the small number of people is a consequence of that funding. But really, my point is this: the number of people that are involved in SETI is really quite small. It's a very highly technical exercise, of course, and it's based on our best astronomical and, for that matter, physical knowledge. We do the best experiment we can based on what we know about the universe and what we know about how to build instrumentation. There are far more people, of course, involved in looking into claims that you know the aliens are afoot in the land or buzzing the countryside and so forth. And so it seems a little odd that they would say, "Well, we've got thousands of people that are doing that, but you two dozen people who are doing this other thing should really stop what you're doing and do what we're doing."
 
 [01:23:03] Art Bell:  
-No, I'm not an advocate of that at all. I'm not at all. I think that what you're doing is very, very, very important and may yet yield results. Although SETI began in 1960. Now that's four decades of looking real hard, and still you have not heard anything that you call a sustainable Wow signal. How far how far through it are you, and is there now reason to be discouraged?
+No, I'm not an advocate of that at all. I'm not at all. I think that what you're doing is very, very, very important and may yet yield results. Although SETI began in 1960. Now that's four decades of looking real hard, and still you have not heard anything that you call a sustainable Wow signal. How far through it are you, and is there now reason to be discouraged?
 
 [01:23:34] Seth Shostak:  
 Well, let me just answer that last one first. No.
@@ -1461,7 +1461,7 @@ Maybe even more.
 All right. All right. From Roswell, Gene in Roswell, he says, "Here in Roswell, we've been living with denial since 1947. It'll be 55 years this Fourth of July, like being eligible for senior discounts. If what was proposed in the Brookings report is to be the real reason for non-disclosure of the evidence gathered here in forty-seven? Why wouldn't the same hold true for withholding any contacts or communication received by SETI at their very large array up the road from us?"
 
 [02:00:58] Seth Shostak:  
-Right. Well, two things, Gene. First off, that very large array up the road from you, there in lovely Socorro, it's actually not in Socorro, but that's the nearest town of any size. Right. About an hour's drive outside of Socorro, the very large array, and that was also in the movie contact, by the way. It's not very good for doing SETI. It's the wrong kind of instrument for doing SETI. It was it was used for SETI in the movie because it's very photogenic, and but it's actually not used for SETI. But any other question is.
+Right. Well, two things, Gene. First off, that very large array up the road from you, there in lovely Socorro, it's actually not in Socorro, but that's the nearest town of any size. Right. About an hour's drive outside of Socorro, the very large array, and that was also in the movie contact, by the way. It's not very good for doing SETI. It's the wrong kind of instrument for doing SETI. It was used for SETI in the movie because it's very photogenic, and but it's actually not used for SETI. But any other question is.
 
 [02:01:26] Art Bell:  
 But actually, it could be used for SETI, couldn't it? In other words, those dishes in parallel provide each one provides additional gain. So if they were all moving in unison, it could conceivably be used for that purpose, couldn't it?
@@ -1590,7 +1590,7 @@ I think that the moon is just too too bright.
 Too bright. And one more thing, Jeff asks is please provide a progress report on the Allen Telescope Array.
 
 [02:09:17] Seth Shostak:  
-Yeah, well, Jeff asks a good question there because that's the the new telescope we've been talking about a little bit here, which we'll be able to you know sort of sift through the heavens a lot faster than we can do it down here.
+Yeah, well, Jeff asks a good question there because that's the new telescope we've been talking about a little bit here, which we'll be able to you know sort of sift through the heavens a lot faster than we can do it down here.
 
 [02:09:31] Art Bell:  
 All right, I tell you what, we're at the top of the hour, so let's do that when we get back. Seth Shostak at Arecibo in Puerto Rico is my guest. We'll ask about the Allen Array and much more when we get back. Stay right where you are.
@@ -1937,7 +1937,7 @@ It is. It's ongoing now, and that will get better very quickly because it's kind
 Is there any contention between the groups?
 
 [02:39:27] Seth Shostak:  
-Not that I've noticed, because I think the groups have tremendous overlap. Those two dozen people are all the same two dozen people, you know, because they they say, "Hey, well, here's another way to do it. Let's try this too." And they happen to have the expertise, so a lot of the same people are involved, and it would be it would be wonderful if you had more people involved. That's, as I say, mostly a question of money.
+Not that I've noticed, because I think the groups have tremendous overlap. Those two dozen people are all the same two dozen people, you know, because they they say, "Hey, well, here's another way to do it. Let's try this too." And they happen to have the expertise, so a lot of the same people are involved, and it would be wonderful if you had more people involved. That's, as I say, mostly a question of money.
 
 [02:39:48] Art Bell:  
 All right. West of the Rockies. You're on the air with Dr. Seth Shostak. Hello. No, I'm sorry, I didn't push the button. Now you're on the air. Hello. Hello. Yes, sir.

@@ -194,7 +194,7 @@ Yes. Apparently, it was moving very fast at one point. At another time, it was j
 Huh.
 
 [00:24:08] Peter Davenport:  
-So the the phenomenon is very bizarre. It's very difficult to describe. Four months of calls and just the few minutes we have here.
+So the phenomenon is very bizarre. It's very difficult to describe. Four months of calls and just the few minutes we have here.
 
 [00:24:16] Art Bell:  
 All right. You had a couple of reports. Do you want to go ahead and try and air one of those?
@@ -308,7 +308,7 @@ That's true.
 Yeah.
 
 [00:32:08] Art Bell:  
-That's true, and so it's really just sort of a, a concentration exercise, is that right?
+That's true, and so it's really just sort of a concentration exercise, is that right?
 
 [00:32:16] Elaine Stevens:  
 In a state of relaxation, a simple thing we experience going to sleep and awakening, we go through all those brainwave patterns. It's a natural, inherent ability that everyone on the planet has command of.
@@ -818,7 +818,7 @@ I talk to people like you probably heard Gordon Michael Scallion.
 Oh, of course.
 
 [01:04:04] Art Bell:  
-And Mr. Scallion suggests that there are many possible futures, and that he that he will see them one brighter many times than another.
+And Mr. Scallion suggests that there are many possible futures, and that he will see them one brighter many times than another.
 
 [01:04:16] Elaine Stevens:  
 Mm hmm.

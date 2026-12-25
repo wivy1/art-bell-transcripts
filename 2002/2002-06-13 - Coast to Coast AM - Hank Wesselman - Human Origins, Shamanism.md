@@ -51,7 +51,7 @@ I get you on 55KRC Cincinnati. It's like a sister station to 700 WLW.
 Where are you actually?
 
 [00:21:14] Caller 1:  
-I'm in Mason, Ohio, like 22 miles from from Cincinnati.
+I'm in Mason, Ohio, like 22 miles from Cincinnati.
 
 [00:21:20] Art Bell:  
 All right. Well, they just man, they would just bang it.
@@ -358,7 +358,7 @@ But you obviously something. I mean, you wouldn't have even heard the phrase unl
 I heard it was like a fault or something. I don't know, but there's stories.
 
 [00:30:12] Art Bell:  
-There are some who believe it's a geomagnetic anomalous location where, well, all kinds of of things occur. I mean, it's the Redding Ripple. It's hard to put into words, but it's there.
+There are some who believe it's a geomagnetic anomalous location where, well, all kinds of things occur. I mean, it's the Redding Ripple. It's hard to put into words, but it's there.
 
 [00:30:29] Caller 4:  
 Okay.
@@ -834,7 +834,7 @@ And it's quite shocking to my students. You know, when they start seeing these c
 Then, if all of that really is true, what right do we have to experiment on them?
 
 [00:53:25] Hank Wesselman:  
-That's a good question, and of course it's one of the foremost questions involved with ethics in in the science that I'm working in right now.
+That's a good question, and of course it's one of the foremost questions involved with ethics in the science that I'm working in right now.
 
 [00:53:32] Art Bell:  
 But I mean, they are like the closest thing to human, so they're the biggest target for really serious experimentation, right?
@@ -915,7 +915,7 @@ Are we ever going- Yeah, I understand. I appreciate the heads up. But are we? Do
 I think we will. I think we will, and I think this this particular fossil creature, which is called Ardipithecus, it's not called Australopithecus. It's the ancestor of Australopithecus. This is Ardipithecus ramidus. This thing is pretty damn close to what we would think of as being the missing link.
 
 [00:56:42] Art Bell:  
-How much? How much time, Professor, does the the missing link have to account for? How much time are we talking about when we talk about the missing link? How many years are missing?
+How much? How much time, Professor, does the missing link have to account for? How much time are we talking about when we talk about the missing link? How many years are missing?
 
 [00:56:56] Hank Wesselman:  
 Well, what we're really talking about is the link between apes and humans, what we're looking for is a transitional form,
@@ -1068,7 +1068,7 @@ Yeah.
 Yeah, and so I'm with you. I've done it. It's really interesting.
 
 [01:08:14] Hank Wesselman:  
-Well, among the Yorubas now, the Yorubas live in Western Nigeria, and you know these people have had contact with outsiders since the missionaries arrived. So, it wasn't so much that I met people there who'd never met outsiders before. Children, yes. I mean, I had the I had these wonderful experiences where I'd be in a market, and here'd be these market women, and they'd spot me, and they had a word in in Yoruba for white people. The word was oyinbo. Oyinbo means peeled.
+Well, among the Yorubas now, the Yorubas live in Western Nigeria, and you know these people have had contact with outsiders since the missionaries arrived. So, it wasn't so much that I met people there who'd never met outsiders before. Children, yes. I mean, I had the I had these wonderful experiences where I'd be in a market, and here'd be these market women, and they'd spot me, and they had a word in Yoruba for white people. The word was oyinbo. Oyinbo means peeled.
 
 [01:08:42] Art Bell:  
 Peeled.
@@ -1118,7 +1118,7 @@ So when you're going to church and you're praying to the Virgin Mary, you're als
 Really?
 
 [01:10:11] Hank Wesselman:  
-Yeah. When you're praying to God in heaven, you're also praying to Obatalá, the sky god. It's a very interesting phenomenon. You know the the Christian saint Saint Cyprian, the the healing saint.
+Yeah. When you're praying to God in heaven, you're also praying to Obatalá, the sky god. It's a very interesting phenomenon. You know the Christian saint Saint Cyprian, the healing saint.
 
 [01:10:24] Art Bell:  
 Yes.
@@ -1181,7 +1181,7 @@ Yes. Oh, that's true. That's true.
 You know, it's like your creationist who you had on last night. You know, that's a worldview that he was talking about that came into being about 3,000 years ago in the Middle East, and it came into into being among people who had a very, very small sense of geographic identity. I mean, you know, when you think about the Judean people, they were very much like goat herders or Bedouins in the desert, and they probably didn't travel more than about a hundred miles in any one direction their entire lives. So for them, living in the desert, you know, the Garden of Eden with water and trees and plants, this was, you know, the ideal state, you know. And this this myth of Genesis was their way of trying to explain the great mystery of existence in ways which was meaningful to them culturally, but which they really couldn't nail down scientifically. See, that worldview really doesn't serve us so well anymore. It's coming to under fire.
 
 [01:14:02] Art Bell:  
-Well, that's why I made a little joke about one of God's days and six million of our years. You know, it still might all work together. I'm not sure. I don't deny a creative force there somewhere. I just, you know, I think it could be hand in hand with with the process of evolution. I mean, God's hand could have said, "All right, lightning bolt, right there."
+Well, that's why I made a little joke about one of God's days and six million of our years. You know, it still might all work together. I'm not sure. I don't deny a creative force there somewhere. I just, you know, I think it could be hand in hand with the process of evolution. I mean, God's hand could have said, "All right, lightning bolt, right there."
 
 [01:14:24] Hank Wesselman:  
 Yeah.
@@ -1193,7 +1193,7 @@ Right. And so I don't deny the absolute possibility of creation at all. I rather
 Well, you know, the Polynesians have a very interesting way of looking at this. You know, you're talking to the anthropologist now. The Polynesians have a word, a sacred word, which is spelled I A O, yao. Yes. Yao. This is the sacred name, and each one of those syllables has a meaning. The syllable E, the I at the beginning, that's really symbolic of the creation, there was a creative act, and it only happened once.
 
 [01:15:04] Hank Wesselman:  
-And then, ah, the letter A, that symbolizes or stands for the subdivision of the primordial stuff, the primordial stuff out of which everything is made, into the manifested world of time and space, matter and energy, awareness, consciousness, each of the other. And the letter O, when the O function of the sacred name began to operate, it allowed humanity to create reality using divine power. It's a very interesting way of, of looking at this. Unfortunately, we live in a time in which human beings really seek power largely through the material world. they tended to neglect the spiritual dimension, which is all around us all the time.
+And then, ah, the letter A, that symbolizes or stands for the subdivision of the primordial stuff, the primordial stuff out of which everything is made, into the manifested world of time and space, matter and energy, awareness, consciousness, each of the other. And the letter O, when the O function of the sacred name began to operate, it allowed humanity to create reality using divine power. It's a very interesting way of looking at this. Unfortunately, we live in a time in which human beings really seek power largely through the material world. they tended to neglect the spiritual dimension, which is all around us all the time.
 
 [01:15:49] Art Bell:  
 Right,
@@ -1379,7 +1379,7 @@ Berkeley,
 Berkeley, huh? Well, no wonder he was floating up out of the tents. So you want to dismiss that?
 
 [01:27:59] Hank Wesselman:  
-Well, you know, as I've said, I was very straight in the '70s. I, you know, I was helping to run these field expeditions. I was doing high-powered science in in a lab, the lab of human evolutionary studies.
+Well, you know, as I've said, I was very straight in the '70s. I, you know, I was helping to run these field expeditions. I was doing high-powered science in a lab, the lab of human evolutionary studies.
 
 [01:28:10] Art Bell:  
 I know, but you were you were in Berkeley.
@@ -1795,7 +1795,7 @@ It looks like we're still in the barbarian stage of human evolution, doesn't it?
 Yes. In other words, these are just modern ways of lopping off heads with whatever or bashing them in. What is the real difference? Just the weapons, you know, the technology.
 
 [01:55:53] Hank Wesselman:  
-Well, you know, when we look at these games, just to think about these games for a minute, you know, the the object games are probably hierarchically lower, and they have a pathological edge to them, in that the players who play them emerge with very little that they can truly call their own. For example, businessmen, right? The corporate world playing the money game.
+Well, you know, when we look at these games, just to think about these games for a minute, you know, the object games are probably hierarchically lower, and they have a pathological edge to them, in that the players who play them emerge with very little that they can truly call their own. For example, businessmen, right? The corporate world playing the money game.
 
 [01:56:14] Art Bell:  
 Yes.

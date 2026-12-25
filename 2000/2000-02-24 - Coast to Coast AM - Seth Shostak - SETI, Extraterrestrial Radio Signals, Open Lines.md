@@ -536,13 +536,13 @@ I should explain who this second person is, by the way.
 Please, yes, please.
 
 [00:44:22] Seth Shostak:  
-Yeah, this person sitting behind me is is Jill Tarter. And for anyone who saw the movie Contact, and I'm sure you have, because you often ask people if they want to take a ride.
+Yeah, this person sitting behind me is Jill Tarter. And for anyone who saw the movie Contact, and I'm sure you have, because you often ask people if they want to take a ride.
 
 [00:44:32] Art Bell:  
 Maybe ten times, fifteen times.
 
 [00:44:35] Seth Shostak:  
-Well, ten times. They should give you a bulk discount for that, Art. Yeah. But Jill is very much the person that the second character Ellie Arroway is based upon. In fact, she's she's showing her shirt. She's wearing a Contact shirt tonight. So when you when you see Jodie playing the young radio astronomer who wants to make contact with our cosmic brethren,
+Well, ten times. They should give you a bulk discount for that, Art. Yeah. But Jill is very much the person that the second character Ellie Arroway is based upon. In fact, she's she's showing her shirt. She's wearing a Contact shirt tonight. So when you see Jodie playing the young radio astronomer who wants to make contact with our cosmic brethren,
 
 [00:44:57] Art Bell:  
 There she is, huh?
@@ -644,7 +644,7 @@ That's right. We're isolated. This place is pretty isolated, anyhow.
 How? Yeah, the movie, of course, depicted it virtually in the middle of a jungle, or with a jungle very close by. Is that accurate?
 
 [00:50:09] Seth Shostak:  
-It's pretty accurate. In fact, people often wonder why the world's largest radio telescope is is located here.
+It's pretty accurate. In fact, people often wonder why the world's largest radio telescope is located here.
 
 [00:50:16] Art Bell:  
 Yes.
@@ -995,7 +995,7 @@ I haven't got the book yet. No, we we all everybody at the institute ordered it 
 Yeah, I can imagine. I can imagine. I'm sure in some future funding hearing that book's going to come out, isn't it?
 
 [01:11:49] Seth Shostak:  
-That that's a possibility. But you know, I mean, these arguments, to be honest, have been made in the past, and and that's the nature of science. You know, some people say yes, some people say no, but it's also the nature of science to say, look, you know, we can sit around here like like sitting around in the bars of Spain in 1491, arguing about whether there might be another continent between Europe and Japan. And that makes for an interesting discussion, and maybe you could sell a few books about it too.
+That that's a possibility. But you know, I mean, these arguments, to be honest, have been made in the past, and that's the nature of science. You know, some people say yes, some people say no, but it's also the nature of science to say, look, you know, we can sit around here like like sitting around in the bars of Spain in 1491, arguing about whether there might be another continent between Europe and Japan. And that makes for an interesting discussion, and maybe you could sell a few books about it too.
 
 [01:12:15] Art Bell:  
 Yes.
@@ -1025,7 +1025,7 @@ Yeah, that's about the size of it. So this is early days to say that.
 Yeah, it really is. It really is. And and how long have you been? In in in in in the more modern terms, since you've had good computers to look at multiple frequencies, how how long have we been looking? How many years?
 
 [01:14:15] Seth Shostak:  
-Well, the first modern experiment was done almost exactly 40 years ago by by Frank Drake in in West Virginia. But you know, the experiments keep getting better because they're largely based on developments in computer technology. It's kind of like you know that PC you've got on your desktop there is probably more powerful than all the previous PCs that have ever sat on that desktop, right?
+Well, the first modern experiment was done almost exactly 40 years ago by Frank Drake in West Virginia. But you know, the experiments keep getting better because they're largely based on developments in computer technology. It's kind of like you know that PC you've got on your desktop there is probably more powerful than all the previous PCs that have ever sat on that desktop, right?
 
 [01:14:41] Art Bell:  
 Oh sure.
@@ -1097,7 +1097,7 @@ Well, we're hoping to see those masts pretty soon.
 That's what you're looking for. Would you give everybody a short biography of yourself? Tell us a little bit about yourself, your educational background, and how you got involved doing what you're doing.
 
 [01:22:03] Seth Shostak:  
-Well, it's a it's a long and fairly tedious story, so I'll just give you the three sentence version of it. My background's in radio astronomy, as a matter of fact, and for many years I was studying galaxies using radio telescopes. Now, when I was a student studying these galaxies, I was sitting alone in a radio observatory in California, in the Owens Valley, and it was three o'clock in the morning, and as was often the case in those days, I was completely alone. I was reading a book that had been written by a Russian physicist by the name of Joseph Shklovsky, but translated into English and added to by Carl Sagan, called "Intelligent Life in the Universe." And the point of this book was that the equipment I was sitting there using in the middle of the night amongst the coyotes and the cows could be used to communicate from one star system to the other, and that struck me as a pretty exciting idea. Didn't do much about it, but it was a pretty exciting idea.
+Well, it's a long and fairly tedious story, so I'll just give you the three sentence version of it. My background's in radio astronomy, as a matter of fact, and for many years I was studying galaxies using radio telescopes. Now, when I was a student studying these galaxies, I was sitting alone in a radio observatory in California, in the Owens Valley, and it was three o'clock in the morning, and as was often the case in those days, I was completely alone. I was reading a book that had been written by a Russian physicist by the name of Joseph Shklovsky, but translated into English and added to by Carl Sagan, called "Intelligent Life in the Universe." And the point of this book was that the equipment I was sitting there using in the middle of the night amongst the coyotes and the cows could be used to communicate from one star system to the other, and that struck me as a pretty exciting idea. Didn't do much about it, but it was a pretty exciting idea.
 
 [01:23:05] Art Bell:  
 Very.
@@ -1343,7 +1343,7 @@ Yeah, when when you really want a big Hollywood searchlight. So you know it depe
 But there is that political consideration, and really, when you think about it, it is it is a diplomatic act, isn't it?
 
 [01:34:26] Seth Shostak:  
-Well, I guess I guess you could make that argument. I should mention the other reason that this isn't done very often, and it's much more pragmatic. In fact, there are two other reasons. One is, you know, in addition to this possible, you know, diplomatic problem. Yes. The second thing is that I don't know how many civilizations there are in the galaxy. Obviously, nobody knows. But if if there are say, ten thousand of them,
+Well, I guess you could make that argument. I should mention the other reason that this isn't done very often, and it's much more pragmatic. In fact, there are two other reasons. One is, you know, in addition to this possible, you know, diplomatic problem. Yes. The second thing is that I don't know how many civilizations there are in the galaxy. Obviously, nobody knows. But if if there are say, ten thousand of them,
 
 [01:34:50] Art Bell:  
 Right.
@@ -1766,7 +1766,7 @@ Well, sure.
 And and that means that anybody else with an antenna can go find it too.
 
 [01:59:32] Art Bell:  
-Well, if they know where to look, I mean, you've been looking for a long time. Unless it were the big thumper that that Jodie found. Darn it! It's the top of the hour again. So hold on, Doctor, Professor. We'll be we'll be right back. Professor Seth Shostak from SETI, actually at Arecibo right now, is my guest, and there's lots more to do.
+Well, if they know where to look, I mean, you've been looking for a long time. Unless it were the big thumper that that Jodie found. Darn it! It's the top of the hour again. So hold on, Doctor, Professor. We'll be right back. Professor Seth Shostak from SETI, actually at Arecibo right now, is my guest, and there's lots more to do.
 
 [02:02:00] Art Bell:  
 There is never going to be another ABBA, never. You know they recently turned down $1 billion. That's right, with a B, $1 billion to go on a world tour, and I think, frankly, wisely so, because they wouldn't sound like this, they wouldn't look the way they did, they wouldn't be ABBA, except in name. What an incredible group! Anyway, my guest is the Honorable Professor Seth Shostak, and he's actually down at Arecibo, and we've got webcams up right now. Well, that's kind of interesting. I can see Seth taking a break. Scott looks like cup of coffee in his hand and walking away from one of the computer consoles, and in the other photograph, I can see actually two people, Seth and I guess Jodie. Actually, Jill Tarter. Now we're talking about politics of reception, and I'll clarify that in a moment. We'll talk more about it coming right up. Don't touch that. All right, back now to Puerto Rico, all the way to Puerto Rico, and Professor Shostak, Seth. I want to take a moment to compliment. You know, you see an awful lot of webcams out there across the world now, and 99% of them look awful, and they don't have the right lighting, and they're not sharp, and or and or they're you know just unsatisfactory. But I must say, yours is spectacular. Somebody really went to a lot of trouble to get that that webcam set up just right.
@@ -1871,7 +1871,7 @@ Well, it's an interesting idea, Art, but you know the thing is we've got to conv
 Well, let me give you an example of how it could be done. Washington decides it doesn't want this story to have legs, so it calls the British government and the Australian government, which make a few quick calls to the astronomers in question, and threaten all their funding. You will keep this quiet for a while, and all your funding is at stake.
 
 [02:09:38] Seth Shostak:  
-Well, it wouldn't worry us, of course, we're privately funded. But I don't think that I honestly don't think that would work. I think that if I were, say, at the observatory down in Australia, and I've been there, of course, and you know, there are like a hundred people at the observatory. Now they're all getting excited. They've all been you know emailing their their friends and relatives, and now somebody comes in from from Canberra and says, "Sorry guys, we got to put the lid on this. It's either that or your job."
+Well, it wouldn't worry us, of course, we're privately funded. But I don't think that I honestly don't think that would work. I think that if I were, say, at the observatory down in Australia, and I've been there, of course, and you know, there are like a hundred people at the observatory. Now they're all getting excited. They've all been you know emailing their their friends and relatives, and now somebody comes in from Canberra and says, "Sorry guys, we got to put the lid on this. It's either that or your job."
 
 [02:10:08] Art Bell:  
 Mm-hmm.
@@ -2135,7 +2135,7 @@ Did I get the question right?
 Absolutely.
 
 [02:23:50] Seth Shostak:  
-Yes. Okay. Well, as you know, I don't think they are here. It would be great if they were, from my point of view, because after all, it would make the whole job a lot simpler. I mean, this is a pretty tough experiment here, and it's you know it's a difficult thing to do. And if if if we thought that maybe the extraterrestrials were nearby, buzzing the countryside, that would in many ways be a much easier experiment. And you just build a lot of radars. Sure. In fact, those radars kind of already exist, and you look for them that way, or just look at satellite data and you know sort of look down on them. So, you know, as you know, my my take on this is that I don't find that evidence compelling enough. I mean, nobody really does walk into our offices with the bumper from a UFO. That would that would certainly get my attention, but but it hasn't happened so far.
+Yes. Okay. Well, as you know, I don't think they are here. It would be great if they were, from my point of view, because after all, it would make the whole job a lot simpler. I mean, this is a pretty tough experiment here, and it's you know it's a difficult thing to do. And if if if we thought that maybe the extraterrestrials were nearby, buzzing the countryside, that would in many ways be a much easier experiment. And you just build a lot of radars. Sure. In fact, those radars kind of already exist, and you look for them that way, or just look at satellite data and you know sort of look down on them. So, you know, as you know, my my take on this is that I don't find that evidence compelling enough. I mean, nobody really does walk into our offices with the bumper from a UFO. That would certainly get my attention, but it hasn't happened so far.
 
 [02:24:45] Art Bell:  
 You're right in that it has not happened so far. But couldn't you do the math on it and probably come up with some sort of number that would say it's as possible as our getting a signal from a hundred light years away, or or other numbers on your side?
@@ -2159,7 +2159,7 @@ That's not my business.
 Right.
 
 [02:26:13] Seth Shostak:  
-I'm not expert in that, and and I can't afford to fly there anyway. And besides, if you tried to do that for even half the the sightings that are reported every year, I don't think you'd get very far. But what has happened in the past is that you take, you know, maybe the hundred best cases, the ones that look most interesting, and you sort of scrutinize those. Now, the usual result is that 90% of them, and I think Larry may be aware of this, 90% of them,
+I'm not expert in that, and I can't afford to fly there anyway. And besides, if you tried to do that for even half the sightings that are reported every year, I don't think you'd get very far. But what has happened in the past is that you take, you know, maybe the hundred best cases, the ones that look most interesting, and you sort of scrutinize those. Now, the usual result is that 90% of them, and I think Larry may be aware of this, 90% of them,
 
 [02:26:37] Art Bell:  
 Yep,

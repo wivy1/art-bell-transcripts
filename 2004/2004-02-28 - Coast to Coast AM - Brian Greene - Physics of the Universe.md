@@ -947,7 +947,7 @@ Oh no, really? Well, it was a computer that got a hold of the nuclear arsenals, 
 Sure.
 
 [01:16:31] Art Bell:  
-That's that's quite something to contemplate, isn't it? And okay, well, and and then there's the quantum aspect as well, isn't there? In other words, aren't people beginning to talk about quantum computers?
+That's that's quite something to contemplate, isn't it? And okay, well, and then there's the quantum aspect as well, isn't there? In other words, aren't people beginning to talk about quantum computers?
 
 [01:16:45] Brian Greene:  
 Yeah, quantum computers would be a kind of computer that would be based on a completely different idea than the conventional computers that we all use.
@@ -971,7 +971,7 @@ Yes.
 And therefore, you can do whatever: word processing, play video games, whatever. A quantum computer would be a computer which inherently does many, many operations simultaneously. Because in quantum mechanics, if you remember when we were discussing this 20 minutes ago, there are many possible outcomes in a given experiment. As I was saying, right? You can say 20% chance of this, 30% chance of that, and so forth. A quantum computer makes use of that range of potential outcomes to do many calculations in each of those potential outcomes simultaneously, and then you, the user, are able to pick out from this wealth of simultaneous calculations the one that's of interest to you. But in this way, the computer can perform many, many more calculations per second than one of the conventional computers on your desk, and that way, problems that would be completely insurmountable for a standard computer might be cracked by one of these quantum computers.
 
 [01:18:13] Art Bell:  
-Well, then, is sentience, for example, merely a matter of processing speed and storage? And and when it finally gets fast enough and big enough, we will have what we were talking about-something rivaling the human brain or greater. I mean, is it just that simple? As we make advances every eighteen months, whatever it is, doubling.
+Well, then, is sentience, for example, merely a matter of processing speed and storage? And when it finally gets fast enough and big enough, we will have what we were talking about-something rivaling the human brain or greater. I mean, is it just that simple? As we make advances every eighteen months, whatever it is, doubling.
 
 [01:18:33] Brian Greene:  
 Sure.
@@ -1121,7 +1121,7 @@ Or even prior to?
 Prior to is even a more difficult question, we can come to that if you want. But we do understand what they were a split second after.
 
 [01:26:20] Art Bell:  
-All right. Well, we'll talk about that, and and then perhaps even speculate about before, if you can do that. There was not time. There were not things. There was nothing, and then there was the singularity, and then there was everything, right? And and all of that, except for the instant after. All of that prior to is a complete mystery to the best minds in physics, and one of those is my guest tonight. His name is Dr. Brian Greene. From the high desert in the middle of the night. I'm Art Bell.
+All right. Well, we'll talk about that, and then perhaps even speculate about before, if you can do that. There was not time. There were not things. There was nothing, and then there was the singularity, and then there was everything, right? And and all of that, except for the instant after. All of that prior to is a complete mystery to the best minds in physics, and one of those is my guest tonight. His name is Dr. Brian Greene. From the high desert in the middle of the night. I'm Art Bell.
 
 [01:26:57] Ross Mitchell (recording):  
 Would you pay 15 cents to hear this show in its entirety? That's the daily charge for streaming. Sign up at `www.coasttocoastam.com`. And
@@ -1144,7 +1144,7 @@ Once again, Dr. Brian Greene. Doctor, welcome back.
 Hi.
 
 [01:29:55] Art Bell:  
-All right. So we have this singularity, this this creation event, or the happening, whatever the conditions that must have been present just prior to whatever it is that happened, is there any way to grasp that? I mean, no time, no planets, no just nothing, right?
+All right. So we have this singularity, this creation event, or the happening, whatever the conditions that must have been present just prior to whatever it is that happened, is there any way to grasp that? I mean, no time, no planets, no just nothing, right?
 
 [01:30:16] Brian Greene:  
 It's very tough because we're used to seeing things created within the universe. We're used to seeing you know whatever a chicken laying eggs. We're used to seeing a house built. We can sort of see the raw material from which the object is made, and we can, in our mind's eye, or literally watch it being created. The universe is different. You can't step outside the universe. We're all within the universe. We're all within space and time, so it's more of a challenge. But let me give you an analogy, which I think at least begins to hint at what it might mean to have a realm in which space and time don't yet exist, because that is a kind of realm out of which our universe likely emerged.

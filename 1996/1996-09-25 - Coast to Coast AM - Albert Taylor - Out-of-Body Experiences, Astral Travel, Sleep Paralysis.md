@@ -1150,7 +1150,7 @@ Oh yeah, definitely, definitely. My mother did it. She's at seventy-four years o
 Will it begin the moment you consciously say, "All right, I'm gonna, I'm gonna go with it. I'm, I, I want to come up and I want to go out of my body." Is that when it will begin, or is there a further period of kind of panicked, hard breathe, paralyzed state you've got to go through before it begins?
 
 [01:50:35] Albert Taylor:  
-Well, with practice, you can reduce that time period of that paralysis down to almost nothing. But it takes a little bit of practice. Some people are are are. I don't want to use the word gifted, but some people are more capable of transitioning that little period of time. I'd say that with a little bit of practice, you may not even feel the paralysis at all. You you your body may drift off to sleep, and you may start rising out of body right away. That happens to me now, where I virtually don't feel the paralysis at all. All right. Let me give this advice to whoever
+Well, with practice, you can reduce that time period of that paralysis down to almost nothing. But it takes a little bit of practice. Some people are. I don't want to use the word gifted, but some people are more capable of transitioning that little period of time. I'd say that with a little bit of practice, you may not even feel the paralysis at all. You you your body may drift off to sleep, and you may start rising out of body right away. That happens to me now, where I virtually don't feel the paralysis at all. All right. Let me give this advice to whoever
 
 [01:51:08] Art Bell:  
 Hold the advice. Hold the advice. Hold the advice. We're at the top of the hour. We'll be right back.

@@ -53,7 +53,7 @@ And David called me and said he wanted to interview me several weeks ago for a p
 I bet you did.
 
 [00:04:03] Richard C. Hoagland:  
-And it appeared in the paper. And in the course of our discussions, he told me that he had been invited to come to the Hollywood screening along with everybody else that they all fly in for these things. And I said, Oh, isn't that interesting? How would you like some background material? So I sent him a copy of you know the UN stuff, the NASA briefings, because NASA has been inviting us in for years to tell them the rank and file over and over again what we have found, and we put these on on good old home video. So I sent this whole you know care package of stuff to David, and it takes like almost two weeks for snail mail to get things to Canada. In case you are sending anything up north, folks, it finally arrived. He went to the premiere. That, according to David, are unprecedented in his fourteen or fifteen years of covering good old Tinseltown. So with that, Art, I guess we ought to bring on David.
+And it appeared in the paper. And in the course of our discussions, he told me that he had been invited to come to the Hollywood screening along with everybody else that they all fly in for these things. And I said, Oh, isn't that interesting? How would you like some background material? So I sent him a copy of you know the UN stuff, the NASA briefings, because NASA has been inviting us in for years to tell them the rank and file over and over again what we have found, and we put these on good old home video. So I sent this whole you know care package of stuff to David, and it takes like almost two weeks for snail mail to get things to Canada. In case you are sending anything up north, folks, it finally arrived. He went to the premiere. That, according to David, are unprecedented in his fourteen or fifteen years of covering good old Tinseltown. So with that, Art, I guess we ought to bring on David.
 
 [00:04:53] Art Bell:  
 All right, let's do that. Toronto, are you there? Ah, let's try again. David Giammarco, I think in Toronto now. Are you there?
@@ -89,7 +89,7 @@ At the press screening, there were a lot of titters and giggling and that sort o
 Yes.
 
 [00:06:23] David Giammarco:  
-And I've been to literally hundreds and hundreds and hundreds of these screenings, and given that it's the press, you'll hear those types of things. So yes, there was there was some of that going on. But and as I said, years of doing these things, I could count on one hand the amount of times that a director has pulled out of a film junket. I mean, you know, they've worked on these films for two, three, sometimes even four years if it's a major production, and rarely do they ever pull out. It's usually really extreme circumstances that they won't talk to the press.
+And I've been to literally hundreds and hundreds and hundreds of these screenings, and given that it's the press, you'll hear those types of things. So yes, there was some of that going on. But and as I said, years of doing these things, I could count on one hand the amount of times that a director has pulled out of a film junket. I mean, you know, they've worked on these films for two, three, sometimes even four years if it's a major production, and rarely do they ever pull out. It's usually really extreme circumstances that they won't talk to the press.
 
 [00:06:55] Art Bell:  
 Yeah, I mean they've got tons of money at stake. One hundred and twenty million dollars at stake.
@@ -640,7 +640,7 @@ Yeah, I ran an advance piece about two weeks ago, and tomorrow is the next piece
 The advance piece still hasn't arrived in the mail, David.
 
 [00:34:22] Art Bell:  
-Oh, you've got you've got another piece coming out tomorrow.
+Oh, you've got another piece coming out tomorrow.
 
 [00:34:25] David Giammarco:  
 Tomorrow, yes.

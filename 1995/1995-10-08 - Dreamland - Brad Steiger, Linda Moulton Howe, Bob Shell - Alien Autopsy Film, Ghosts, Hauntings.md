@@ -641,7 +641,7 @@ Well, I've been told that by many people.
 I'm sure you have. So, did you just hold your hand in there or pull it out, or what?
 
 [00:49:09] Brad Steiger:  
-I, I was respectful. I'd learned respect by that time, you see. And I just, but I just had to. I mean, it was such a, you know, where are you going to get an opportunity like this again? I've, the majority of hauntings are sounds, they're feelings, they're moans, they're groans.
+I was respectful. I'd learned respect by that time, you see. And I just, but I just had to. I mean, it was such a, you know, where are you going to get an opportunity like this again? I've, the majority of hauntings are sounds, they're feelings, they're moans, they're groans.
 
 [00:49:26] Art Bell:  
 Yes.

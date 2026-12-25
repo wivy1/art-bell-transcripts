@@ -133,7 +133,7 @@ It was just a few blocks down the street, and when I was in Oklahoma City, of co
 All right, Ken, what do you think? First of all, did you have in that collection photographs that are now not available from NASA?
 
 [00:11:51] Ken Johnston:  
-Well, from what I understand from the photographic experts, the the prints that I have and the negatives and film strips that I have. these were made off of the the first generation, the originals, and that the data that they're able to extract from it, and things that we can see in those, is so far so appeared anything they've been able to get from other repositories. That I guess the answer is yes. There's a lot of things in there that you can see that you wouldn't ordinarily be able to find on on material that you'd get from other sources.
+Well, from what I understand from the photographic experts, the prints that I have and the negatives and film strips that I have. these were made off of the first generation, the originals, and that the data that they're able to extract from it, and things that we can see in those, is so far so appeared anything they've been able to get from other repositories. That I guess the answer is yes. There's a lot of things in there that you can see that you wouldn't ordinarily be able to find on on material that you'd get from other sources.
 
 [00:12:24] Art Bell:  
 All right. Well, you're the photographic person, so I'll ask you a hard question. Is it because you've got a close in generation of photographs that you can see these things, or, in your opinion, were there things that in later photographs simply were erased? I
@@ -166,7 +166,7 @@ Particularly that panorama, the one where you can see the intense geometric haze
 Sure.
 
 [00:15:19] Richard C. Hoagland:  
-And that order has been delayed and delayed and delayed and delayed and finally three days ago, we I had Kerry call the the head of the lab here at NSSDC, and he had sworn that this had gone out by FedEx a week ago, and he went to another office and found it sitting on someone's desk.
+And that order has been delayed and delayed and delayed and delayed and finally three days ago, we I had Kerry call the head of the lab here at NSSDC, and he had sworn that this had gone out by FedEx a week ago, and he went to another office and found it sitting on someone's desk.
 
 [00:15:37] Art Bell:  
 Ah.
@@ -367,7 +367,7 @@ So you had engineers. You had Ken, who was a photo documentation supervisor with
 They would be the copies right off the first generation positive transparencies that were taken.
 
 [00:35:43] Richard C. Hoagland:  
-Now, see, this is a very important piece of information. When NASA sent the Apollo crews to the moon, for some reason, and we have our suspicions, but we don't have a memo describing why, there wasn't any negative film sent. In other words, they didn't send a a roll of film that, when you bring it back and develop it, you get a negative from which you can make a paper print.
+Now, see, this is a very important piece of information. When NASA sent the Apollo crews to the moon, for some reason, and we have our suspicions, but we don't have a memo describing why, there wasn't any negative film sent. In other words, they didn't send a roll of film that, when you bring it back and develop it, you get a negative from which you can make a paper print.
 
 [00:36:06] Art Bell:  
 Right.

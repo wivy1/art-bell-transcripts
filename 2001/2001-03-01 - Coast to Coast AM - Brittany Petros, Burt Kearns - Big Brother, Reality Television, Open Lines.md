@@ -109,7 +109,7 @@ Yeah, people were having sex in the hotel, and they got disqualified, obviously.
 Some of them couldn't help themselves.
 
 [00:10:58] Brittany Petros:  
-Yeah, and so people were sneaking. I mean, there were some pretty crazy people, you know, and people that went to these final interviews and they were going out drinking and partying. And I mean, I was actually really mellow, and I was thinking, like, goodness, they're never going to pick, they're never going to pick me. And it was-
+Yeah, and so people were sneaking. I mean, there were some pretty crazy people, you know, and people that went to these final interviews and they were going out drinking and partying. And I mean, I was actually really mellow, and I was thinking, like, goodness, they're never going to pick me. And it was-
 
 [00:11:14] Art Bell:  
 Well, surely at this point you knew a little something about Big Brother. I mean, once you got that close to selection, I'm sure that you did a little research on, for example, what happened in the Big Brother houses in Europe.

@@ -91,7 +91,7 @@ Or the moon artifacts on the moon. And then it said, you know, this of course is
 All right. How do we know this is a legitimate New York Times article? How can we?
 
 [00:10:42] Richard C. Hoagland:  
-Well, let me tell you. This came to me from one of our researchers. The clue that this actually existed came to me from one of the former NASA aerospace employees who is going to be standing up with us at the press club on Thursday. I had asked all our participants, which include scientists and engineers and photographic experts and geologists and and construction people. I mean, we have a large panoply of experts who are going to be standing there in front of the press for two hours, going through this remarkable data.
+Well, let me tell you. This came to me from one of our researchers. The clue that this actually existed came to me from one of the former NASA aerospace employees who is going to be standing up with us at the press club on Thursday. I had asked all our participants, which include scientists and engineers and photographic experts and geologists and construction people. I mean, we have a large panoply of experts who are going to be standing there in front of the press for two hours, going through this remarkable data.
 
 [00:11:15] Art Bell:  
 All right, and one of those people, Richard. Hold it, just before the show tonight, I asked you if there's a headline to what's coming. What would that headline be? And you said, "Experts to testify on 30 years of cover-up." Is that about?
@@ -106,7 +106,7 @@ Is that a good assessment?
 That's it.
 
 [00:11:33] Art Bell:  
-All right, we'll get back to the New York Times article. Included in in your release, it says, "Photos show astronauts walking amid apparent lunar ruins on leaked NASA and Soviet space photographs." Good God, what are you talking about?
+All right, we'll get back to the New York Times article. Included in your release, it says, "Photos show astronauts walking amid apparent lunar ruins on leaked NASA and Soviet space photographs." Good God, what are you talking about?
 
 [00:11:50] Richard C. Hoagland:  
 We have NASA photographs of astronauts amid the ruins on the moon. Furthermore, we have Soviet photographs of ruins taken from orbit, which corroborate what the NASA photographs show, and we will be presenting those.

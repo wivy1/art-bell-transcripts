@@ -1052,7 +1052,7 @@ Hi.
 Hi, Larry.
 
 [02:12:15] Caller 3 (Larry):  
-Hey, I, I'd like to know if you ever considered or got any evidence regarding these events that they are possibly interdimensional or spiritual.
+Hey, I'd like to know if you ever considered or got any evidence regarding these events that they are possibly interdimensional or spiritual.
 
 [02:12:30] Art Bell:  
 Okay, well, that comes up every time, Peter. People bring that up and deal with it. Are they? Is that an equal possibility, or do you think these are visitations that have traversed light years, hundreds or thousands of light years, and they're here?

@@ -203,7 +203,7 @@ And a lot more. Absolutely.
 So it's kind of we are kind of a monolith in the broadcast industry.
 
 [00:17:11] Kraig Kitchin:  
-The Clear Channel Communications company is fast becoming one. Yes, There are 400 and some radio stations under one ownership right now. All started with one radio station in San Antonio that I think is is close to all of our hearts, WOAI.
+The Clear Channel Communications company is fast becoming one. Yes, There are 400 and some radio stations under one ownership right now. All started with one radio station in San Antonio that I think is close to all of our hearts, WOAI.
 
 [00:17:29] Art Bell:  
 Oh.

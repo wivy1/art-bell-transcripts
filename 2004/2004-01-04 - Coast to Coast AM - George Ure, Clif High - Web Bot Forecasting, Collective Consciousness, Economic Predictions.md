@@ -203,7 +203,7 @@ All right. This all and and I did speak to some people about this, but listening
 Dark energy, yes.
 
 [00:16:31] Caller 2 (Russ):  
-Okay, dark energy. But I did know, and and I did know about, you know, the the energy that exists around us. But I had no one to talk to about it. I I wish I could speak to Professor Kaku. But anyhow, let me explain a couple of things. Our our gravity. I hear on your show that they're talking about the the universe expanding, and this is how it happens. The matter that's in space. All right, take for example a couple of things that we do know.
+Okay, dark energy. But I did know, and and I did know about, you know, the the energy that exists around us. But I had no one to talk to about it. I I wish I could speak to Professor Kaku. But anyhow, let me explain a couple of things. Our our gravity. I hear on your show that they're talking about the universe expanding, and this is how it happens. The matter that's in space. All right, take for example a couple of things that we do know.
 
 [00:17:08] Art Bell:  
 We have very little time here. Okay,
@@ -938,7 +938,7 @@ Right. Search engines search the entire web, find websites and descriptions if t
 That's correct.
 
 [00:49:45] Art Bell:  
-And so your software is related to that in in the sense that it scours the web for something.
+And so your software is related to that in the sense that it scours the web for something.
 
 [00:49:52] Clif High:  
 Correct. In you can think of us as kind of like the reverse of those sorts of programs that might be run by Alphabet Soup agencies who look for email to see who's saying what to whom.
@@ -950,7 +950,7 @@ I think of it more as a worm, Clif.
 Okay, our program is the is is rather instead of being a database where it stores the information. Once it's found the pages it's looking for, it merely takes, if you will, a sample, a small biopsy of that page. Biopsy. Discards the rest of the page and throws back that information to us.
 
 [00:50:28] Art Bell:  
-Well, all right. Specifically, when you you've got your little worm in there doing its thing, I guess " worm" is an unfair term to use, but it seems like it's kind of like a worm, sort of. And for you, it's spiders, and for for for George, bot. but I want I want to know what it's really looking for when it goes out there.
+Well, all right. Specifically, when you you've got your little worm in there doing its thing, I guess " worm" is an unfair term to use, but it seems like it's kind of like a worm, sort of. And for you, it's spiders, and for George, bot. but I want I want to know what it's really looking for when it goes out there.
 
 [00:50:50] Clif High:  
 Well, it's actually it's very complex, and and I don't really need to get into the details and throw everybody off into the programming. But basically, what happens is we have a series of set URLs to go to,
@@ -962,10 +962,10 @@ Yes,
 And or we have a a series a lexicon of words that we're interested in seeing if they show up, and so for instance we might be interested in the word offshoring. See, originally I decided to develop this because I'd come across the sort of a duh moment when I noticed the link between emotionalism and what was happening with the stock market, and I thought if one could predict how people were likely to feel emotionally about a stock, one could predict whether it was likely to go up or down, independent of such things as fundamentals, earnings, etc.
 
 [00:51:41] Art Bell:  
-Fascinating. Fascinating. That's
+Fascinating. Fascinating.
 
 [00:51:43] Clif High:  
-How it started.
+That's how it started.
 
 [00:51:44] Art Bell:  
 Fascinating. I see what you're doing. So you take any given subject. It wouldn't have to be offshore, but offshore would have to do with drilling and oil and what's going on. Maybe what's being discovered and what's.
@@ -1073,7 +1073,7 @@ Do and so that's plenty of motivation to be writing the kind of software that yo
 You're getting it.
 
 [00:58:40] Clif High:  
-You've got it. In fact, it was rather shocking because while it was very good for my personal small number of shares investment with Microsoft, because I saw the turn coming, it turns out that I was also able to look at larger and larger patterns. Now, let me also stop and say that that happens to be my forte in software is determining very early on in in projects what are known as design patterns.
+You've got it. In fact, it was rather shocking because while it was very good for my personal small number of shares investment with Microsoft, because I saw the turn coming, it turns out that I was also able to look at larger and larger patterns. Now, let me also stop and say that that happens to be my forte in software is determining very early on in projects what are known as design patterns.
 
 [00:59:05] Art Bell:  
 So, you, in other words, you began to see beyond the immediacy of the of what you were trying to achieve with respect to, say, a single stock or whatever. You began to see other gathering groups of dots that indicated to you something else, right?
@@ -1115,7 +1115,7 @@ And gets restructured, and and that's that got Clif thinking. Gee, there's there
 Weeks. Well, okay, it's completely understandable why you two started down the path you did, and how you got together, and so I see how this has occurred. Well, this is the way a great deal of science happens. You know, they start out looking for one thing or at one thing, and stumble into something much, much bigger. When was it? When you had the aha moment when you said, " Hey, look at this! We've got a whole lot more here than you know the requested Microsoft information or whatever company you're looking at. We've got a whole lot more. What the hell is this? When was that?
 
 [01:01:20] Clif High:  
-That was really in in June. Some things started changing.
+That was really in June. Some things started changing.
 
 [01:01:23] George Ure:  
 June of 2001, by the way.
@@ -1157,7 +1157,7 @@ A dumbbell,
 Correct. They started narrowing in the middle, as though they were going to form that part of the area that your hand might grasp, and then there was a very definitive bulge at either end. And it's not as discrete as I make it sound because the dots have a lot of space between them, but nonetheless, it was still rather a startling thing to come up against.
 
 [01:10:53] Art Bell:  
-And and how do you interpret the meaning of that?
+And how do you interpret the meaning of that?
 
 [01:10:57] Clif High:  
 That was the issue. Well, I started thinking. Well, what really looks like is happening here is a shift in time, and some kind of an incident or some sort of a an event. And so what I did was to shift it back and forth in time the way one might take a VCR and move back and forth over a series of frames,
@@ -1733,10 +1733,10 @@ Receiver or
 Whatever you want to call it. It it does yeah, much more reliable than an individual human experience.
 
 [01:48:57] Clif High:  
-There is one problem. How I used to explain it to George and anybody who asked. It's rather odd that you would ask that question about psychics because I used to explain it this way and people could grasp it relatively easily. That imagine that there's ten thousand psychics born to every million people. Only most of these ten thousand don't know they're psychic. They are, but they're just not aware of it. Well, some of that psychic ability is leaking through in the language that they use on a day to day basis. I'm
+There is one problem. How I used to explain it to George and anybody who asked. It's rather odd that you would ask that question about psychics because I used to explain it this way and people could grasp it relatively easily. That imagine that there's ten thousand psychics born to every million people. Only most of these ten thousand don't know they're psychic. They are, but they're just not aware of it. Well, some of that psychic ability is leaking through in the language that they use on a day to day basis.
 
 [01:49:23] Art Bell:  
-Sure it is
+I'm sure it is
 
 [01:49:24] Clif High:  
 Noting the changes.
@@ -1745,7 +1745,7 @@ Noting the changes.
 Yeah, I'm sure it is. But you're doing so in a already far more disciplined manner. so as you refine this, I I really do see it taking over the job of a psychic.
 
 [01:49:36] George Ure:  
-There there there is a problem with it, Art, and the problem with it is that by their nature, web bots only pick up, unfortunately, large scale negative emotions so far.
+There is a problem with it, Art, and the problem with it is that by their nature, web bots only pick up, unfortunately, large scale negative emotions so far.
 
 [01:49:51] Art Bell:  
 Yeah.

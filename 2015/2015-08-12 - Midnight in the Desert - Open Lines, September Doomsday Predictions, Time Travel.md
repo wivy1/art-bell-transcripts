@@ -1378,7 +1378,7 @@ Yeah, yeah, yeah,
 Yeah. Yeah. Anyway, there is this feeling, and it's being expressed worldwide on the internet about something big coming in the next month. Do you feel any of that?
 
 [01:04:35] Caller 11 (Kim):  
-Yeah, I, I've seen a lot of it on the internet, and I don't know what to think of it. Maybe it's just paranoia.
+Yeah, I've seen a lot of it on the internet, and I don't know what to think of it. Maybe it's just paranoia.
 
 [01:04:50] Art Bell:  
 Well, here's the part that bothers me: is it's obviously worldwide, so that would have to be a worldwide something. I mean, what are we waiting for-the sun to blow up or what?
@@ -1560,7 +1560,7 @@ Hello again.
 Yes, again, you're a little broken this time, but I think we can do it. So you've got one on your smartphone like this. You don't actually have one of the big ones here, do you?
 
 [01:14:16] Caller 13 (Robin):  
-Ah, no, I don't have the I don't have the physical clock, but I do have the an app on this tablet. I have.
+Ah, no, I don't have the physical clock, but I do have the an app on this tablet. I have.
 
 [01:14:23] Art Bell:  
 Right, but that's not the same.

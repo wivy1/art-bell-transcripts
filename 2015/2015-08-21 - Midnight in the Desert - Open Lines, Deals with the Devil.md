@@ -667,7 +667,7 @@ And the door-like I had my eyes closed, but the door to my-it seemed like the do
 Sure, sure.
 
 [00:36:25] Caller 7 (Tom):  
-Yeah, I got that sensation, and I looked over at the door and I saw a shadowy figure of a man who I-I thought was my dad. Yeah. I didn't really see features of him, and it approached my bed, and here I was waiting for my dad to lean over and you know say something to me, and it was just like he-it was never there to begin with.
+Yeah, I got that sensation, and I looked over at the door and I saw a shadowy figure of a man who I thought was my dad. Yeah. I didn't really see features of him, and it approached my bed, and here I was waiting for my dad to lean over and you know say something to me, and it was just like he-it was never there to begin with.
 
 [00:36:45] Art Bell:  
 Shadow person. Shadow person.
@@ -1510,7 +1510,7 @@ Wow.
 And it was a car accident, and I, you know, I wasn't in the accident.
 
 [01:02:53] Art Bell:  
-And I bet, like when it, I bet, like when it happened, you knew right away.
+And I bet, like when it happened, you knew right away.
 
 [01:02:59] Caller 16:  
 I did. Yeah, I was shocked. I couldn't. I couldn't even. I was almost catatonic for a while.
@@ -2941,7 +2941,7 @@ There you go.
 See, I believe not necessarily.
 
 [02:01:55] Art Bell:  
-Can I ask you a question? Do you have a do you have a SUV?
+Can I ask you a question? Do you have a SUV?
 
 [02:02:01] Caller 33:  
 Yes, I do.

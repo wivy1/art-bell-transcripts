@@ -866,7 +866,7 @@ And that force would change. Its would be changing. It would not maintain the sa
 To what degree? I mean, to the point where a ball wouldn't drop, or what?
 
 [01:12:20] Paul J. Steinhardt:  
-Well, in the case of in the case of gravity, gravity would be getting stronger, so it would be pulling harder and harder. And after a while, it'd be even hard to tell that you're exactly looking at gravity, if not some other form of energy. And then at that last instant, suddenly new matter and radiation would be created, and that would that out of that energy, so to speak.
+Well, in the case of gravity, gravity would be getting stronger, so it would be pulling harder and harder. And after a while, it'd be even hard to tell that you're exactly looking at gravity, if not some other form of energy. And then at that last instant, suddenly new matter and radiation would be created, and that would that out of that energy, so to speak.
 
 [01:12:38] Art Bell:  
 So then everything would be getting heavier.

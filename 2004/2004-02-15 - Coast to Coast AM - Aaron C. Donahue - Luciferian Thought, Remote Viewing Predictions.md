@@ -284,7 +284,7 @@ Oh, I'm sorry. Can you hear me better now?
 What kind of phone are you on?
 
 [00:30:34] Caller 5:  
-I I am on a cell phone.
+I am on a cell phone.
 
 [00:30:35] Art Bell:  
 Uh huh. Bad bad. Well,

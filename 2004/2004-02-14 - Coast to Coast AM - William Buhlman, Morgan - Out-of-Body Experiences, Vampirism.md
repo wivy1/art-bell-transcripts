@@ -1668,7 +1668,7 @@ Think about it. Science does not know what a dream is, and we really don't know 
 You're right. We don't.
 
 [00:58:19] William Buhlman:  
-And think about that. That's and this this impacts all the listeners out there.
+And think about that. That's and this impacts all the listeners out there.
 
 [00:58:24] Art Bell:  
 How much scientific? I know there's been some sleep research, right?

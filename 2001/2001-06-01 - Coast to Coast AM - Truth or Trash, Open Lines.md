@@ -4843,7 +4843,7 @@ All right.
 Okay.
 
 [03:06:46] Art Bell:  
-Yep. Good enough. Thank you, and have a nice day. You know, then that has me wondering a little bit. What if Paul Harvey did tell that story? I mean, that's been going around the internet for a long time now. Now that doesn't mean it's not true. I just I knew that it was an internet rumor, and I wanted to see I wanted to see how people would vote. Now it was close. Three to two, trash, but it sounds true. It sounds like it could be true. Horrible, but true. They dip down with a big bucket and they suck in the diver. In their haste to get water, they don't pay attention to what they're doing. They dump him from altitude, and that's it. Interesting.
+Yep. Good enough. Thank you, and have a nice day. You know, then that has me wondering a little bit. What if Paul Harvey did tell that story? I mean, that's been going around the internet for a long time now. Now that doesn't mean it's not true. I just I knew that it was an internet rumor, and I wanted to see how people would vote. Now it was close. Three to two, trash, but it sounds true. It sounds like it could be true. Horrible, but true. They dip down with a big bucket and they suck in the diver. In their haste to get water, they don't pay attention to what they're doing. They dump him from altitude, and that's it. Interesting.
 
 [03:07:37] Caller 97:  
 Hello there, Art.
@@ -5047,7 +5047,7 @@ Yes.
 What's that one called?
 
 [03:12:38] Art Bell:  
-It's called *The Coming Global Superstorm*. It's going to be it's going to be a movie.
+It's called *The Coming Global Superstorm*. It's going to be a movie.
 
 [03:12:42] Caller 98:  
 Oh, really? Cool.

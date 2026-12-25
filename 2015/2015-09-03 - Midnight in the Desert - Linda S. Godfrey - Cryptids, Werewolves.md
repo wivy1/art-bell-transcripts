@@ -158,7 +158,7 @@ No, no, just the notes. You know that he'd been taking. He'd been speaking mostl
 Sure, common sense says when you have that many people in one area reporting, you're onto something.
 
 [00:23:37] Linda S. Godfrey:  
-Exactly, exactly. And a few of them knew one another, but most of them didn't. They weren't all exactly on the road. The the Bray Road is a connector between two highways, and then there are other roads kind of branching out from the ends of it. And so there were people all around this sort of nexus. You know, you could kind of draw a little circular area, and I just thought, well, this is something really unusual. And if it's nothing but folklore, well, folklore is something people write down and keep track of. Then that's worth it. If it turns out to be nothing, then just some strange fluke that all these people had the same hallucination at different times and places, often years apart. I might add.
+Exactly, exactly. And a few of them knew one another, but most of them didn't. They weren't all exactly on the road. The Bray Road is a connector between two highways, and then there are other roads kind of branching out from the ends of it. And so there were people all around this sort of nexus. You know, you could kind of draw a little circular area, and I just thought, well, this is something really unusual. And if it's nothing but folklore, well, folklore is something people write down and keep track of. Then that's worth it. If it turns out to be nothing, then just some strange fluke that all these people had the same hallucination at different times and places, often years apart. I might add.
 
 [00:24:21] Art Bell:  
 Folklore mostly doesn't have you calling the cops. You might make note of it. You might write about it, but you don't call the cops.
@@ -1073,7 +1073,7 @@ That's that's really true. And I have such a great respect for all the people wh
 We've had actually a pretty good number of pretty good reports. Short the Italian tonight, they've been very good.
 
 [01:49:51] Linda S. Godfrey:  
-I agree, yeah, and I mean especially when I'm sitting there, I can't get over the the man talking about the head movement, and then I just happen to have one out because it's very very recent. But yeah, I was afraid she was going to say that the doctor changed into-
+I agree, yeah, and I mean especially when I'm sitting there, I can't get over the man talking about the head movement, and then I just happen to have one out because it's very very recent. But yeah, I was afraid she was going to say that the doctor changed into-
 
 [01:50:07] Art Bell:  
 No.
