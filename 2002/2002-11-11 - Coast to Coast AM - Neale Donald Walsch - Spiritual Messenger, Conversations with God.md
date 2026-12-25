@@ -1366,7 +1366,7 @@ If the world could hear what was just said, they would need virtually nothing el
 
 Some people try to cast me now as a person who is railing against organized religion and inviting people to reject or abandon their traditional beliefs. Nothing of the sort. What I'm suggesting is, believe what works for you and what causes your life to be richer and happier and more joyful. But for heaven's sake, and I choose those words advisedly, for heaven's sake, don't require me to accept your beliefs. And whatever you do, don't use force in order to make me do so.
 
-That would change everything on our planet, and would have eliminated ninety-five percent of the wars we've fought on this earth.
+That would change everything on our planet, and would have eliminated 95% of the wars we've fought on this earth.
 
 [03:38:24] George Noory:  
 What is your take on people who believe to be psychics?

@@ -1009,7 +1009,7 @@ Also, that's another that has been suggested by just about everybody that it mig
 Yeah, but what I've found is that it's very consistent with cases of infestation and oppression that these spirits would be seen. But not only that, I've had cases where people were telling me about these grotesque beings that would actually manifest in front of them, and they were all different types of shapes and sizes. But there was one thing that was consistent with every single one of them, and that was the feeling of hatred that they got from this particular manifestation. It was so overpowering that they would recoil from that hatred, and that's what the demonic is all about-is that hatred because they hate humanity. They want to destroy us because we are all made in the image of God.
 
 [01:22:07] Art Bell:  
-Is it worth asking, Sergeant, if there is an 800 percent increase in exorcisms, and we must assume there is an increase in evil presence or possession on Earth right now-not just New York, but probably right across the face of the Earth? Why is there so much more evil here now?
+Is it worth asking, Sergeant, if there is an 800% increase in exorcisms, and we must assume there is an increase in evil presence or possession on Earth right now-not just New York, but probably right across the face of the Earth? Why is there so much more evil here now?
 
 [01:22:25] Ralph Sarchie:  
 Well, I think it's that time, that point in history that we are all waiting for. I don't want to go into, you know, saying that the end times are near. I wouldn't be as fanatical as that. But I definitely see a breakdown in society, in the morals that we have, in the way we go about conducting business, the spirituality of people. I do see a rise in spirituality, though.

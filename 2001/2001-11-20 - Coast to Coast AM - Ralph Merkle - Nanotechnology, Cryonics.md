@@ -2143,7 +2143,7 @@ All right, thank you very much. That is interesting. What are the options like w
 Well, there are two issues. Obviously, you want to stay frozen the entire time, and the other is you want the technology. I think generally most people who are frozen want to get it over with as quickly as possible. They want to be thawed rapidly. I haven't heard a lot of interest in recreational cryonics, just for the heck of it. So it's that's maybe a concept for the future. But right now, I think people are just saying, "Well, this looks like it could save my life." And when you have the technology and it works and it's in place and it's been checked out, restore me to good health.
 
 [02:27:42] Art Bell:  
-You don't think you're overly optimistic? I mean, 70 or 80 percent. That's really high odds.
+You don't think you're overly optimistic? I mean, 70 or 80%. That's really high odds.
 
 [02:27:48] Ralph Merkle:  
 Well, basically, this is one of the things where it's either going to work because the information has been preserved, or there is some fatal flaw in the whole scheme. And what might the fatal flaw be? Well, if you have a technology that can reverse molecular and cellular damage, you can reverse a whole lot of damage. And we now have suspension technologies. We have this new vitrification capability, which eliminates the ice damage. So it looks as though we are preserving the structures that encode your memory, the synapses, the neurons. It looks like those are being preserved, as far as we can tell, and so it looks pretty plausible, at least as far as I can tell.

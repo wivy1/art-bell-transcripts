@@ -1644,7 +1644,7 @@ Sir Charles, what percentage of modern day so-called UFO sightings, do you suppo
 I would imagine that almost all of them are either misidentification of natural or hardware that we have, and it's a very common thing these days. There's such an ingrained belief in UFOs and in aliens that anything you see that's unusual, it's very easy to jump the gun and say, "Hey, this has got to be an alien craft or something." And I would imagine 99% of it could be very easily explained as small remote vehicles or radio-controlled vehicles or even one of these remote-controlled helium balloons that they've got on the market now. You can go to the Sharper Image and buy one, and they're amazingly weird-looking, you can fly them around under remote control on a still day, and they look exactly like a UFO. A little creative lighting, and off you go.
 
 [02:24:24] Art Bell:  
-Having said all of that, there is that one percent. Do you wonder at all, or have you satisfied yourself intellectually that they ain't here?
+Having said all of that, there is that 1%. Do you wonder at all, or have you satisfied yourself intellectually that they ain't here?
 
 [02:24:36] Charles Shults III:  
 I do wonder, and personally, I reserve my judgment on it because I don't have enough information either way. But I will admit that it certainly is possible.

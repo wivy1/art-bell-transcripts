@@ -545,7 +545,7 @@ I'll tell you something else. You're not going to be able to be objective when y
 I screened it at Paramount by myself. I sat in the screening room by myself, watched it, so I did see it. And again, I can't remain. I can't be really objective about it. You'll have to. You guys have to make that decision.
 
 [00:51:51] Art Bell:  
-All right. A lot of people, so obviously, don't know what remote viewing is. And I know for ninety, maybe seven, eighty percent of the audience will say this will be really old hat. But it's important at the beginning of a program like this to give the new listener who's saying, "What the hell are they talking about? What is remote viewing?"
+All right. A lot of people, so obviously, don't know what remote viewing is. And I know for ninety, maybe seven, 80% of the audience will say this will be really old hat. But it's important at the beginning of a program like this to give the new listener who's saying, "What the hell are they talking about? What is remote viewing?"
 
 [00:52:14] Edward A. Dames:  
 Well, it's a technique that has its genesis in the deep dark world of military intelligence. In layperson's term, you can think of remote viewing as the trained, and I emphasize that term, trained ability to use the unconscious mind to collect key data, key information about unseen or hidden people, places, things, or events, and then to deliver that information after decoding by the brain up to conscious awareness. So it employs a very, very structured, rigorous, standardized format, as opposed to let's say a free-flowing process that psychics use. And

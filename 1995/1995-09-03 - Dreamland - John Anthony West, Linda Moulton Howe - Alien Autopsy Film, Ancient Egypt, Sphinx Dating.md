@@ -284,7 +284,7 @@ And very closely. He's been on the program many times, and he receives many of t
 Some of them.
 
 [00:36:09] Art Bell:  
-Some well, yeah, some of them eighty some odd percent. That's a pretty good batting average.
+Some well, yeah, some of them 80-some-odd percent. That's a pretty good batting average.
 
 [00:36:14] John Anthony West:  
 Is it really as good as that?

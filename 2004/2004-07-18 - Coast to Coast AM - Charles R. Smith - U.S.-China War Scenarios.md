@@ -1433,7 +1433,7 @@ Right.
 You know, the flip side of that is that in the case of an attack against the U.S. soil, unless we get an actual address and individuals, we may be standing here with lots of dead people and nowhere to go.
 
 [02:21:12] Art Bell:  
-Charles, we've covered a lot of territory tonight, but I really have not asked you about how you feel about the Iraq War, what we have done, what we are doing, and where we are going with it from here. How do you view it at this point? The polls, you know, taken of the American people now, are beginning to turn, albeit by a percentage point or two, to the negative. In other words, you know, just 49, 48 percent or less supporting what's going on. How about you?
+Charles, we've covered a lot of territory tonight, but I really have not asked you about how you feel about the Iraq War, what we have done, what we are doing, and where we are going with it from here. How do you view it at this point? The polls, you know, taken of the American people now, are beginning to turn, albeit by a percentage point or two, to the negative. In other words, you know, just 49, 48% or less supporting what's going on. How about you?
 
 [02:21:46] Charles R. Smith:  
 Well, actually, where we are, I figured is about where we would be. Actually, the Bush administration is kind of taking a Afghanistan tactic to turn over the sovereignty. We're not necessarily giving it to people that we agree with politically or socially. In some cases, maybe even militarily, like you know, leaving al Qaeda alone. Okay, leaving him for the Iraqis to deal with. The you know, speaking in terms military terms, I believe it was the right thing to do simply because we were pinning down a good one third of our armed forces due to Saddam Hussein and the threat.

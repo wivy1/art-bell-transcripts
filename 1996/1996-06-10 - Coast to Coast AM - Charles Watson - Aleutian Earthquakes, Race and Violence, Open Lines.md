@@ -993,7 +993,7 @@ How are you tonight?
 Okay.
 
 [01:09:27] Caller 7 (Anita):  
-I was calling about the eighty some percent that are doing better.
+I was calling about the 80-some percent that are doing better.
 
 [01:09:34] Art Bell:  
 Yes.
@@ -1014,7 +1014,7 @@ Doing much better.
 He was sick for a while.
 
 [01:09:46] Art Bell:  
-Well, okay. Here, here's the thing, though. You see, while it may be individually true or not true of you, if eighty some odd percent of the people in the country say they're doing better, they're going to respond positively to the present or status quo situation because they want to keep doing better. It's a natural thing. So, I would say if that stat holds, you know, we're going to get Clinton back four more years, almost guaranteed.
+Well, okay. Here, here's the thing, though. You see, while it may be individually true or not true of you, if 80-some-odd percent of the people in the country say they're doing better, they're going to respond positively to the present or status quo situation because they want to keep doing better. It's a natural thing. So, I would say if that stat holds, you know, we're going to get Clinton back four more years, almost guaranteed.
 
 [01:10:15] Caller 7 (Anita):  
 Yeah, looks that way, doesn't it?

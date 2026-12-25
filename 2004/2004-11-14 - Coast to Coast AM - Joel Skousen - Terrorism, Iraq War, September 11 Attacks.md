@@ -1528,7 +1528,7 @@ Yes, sir.
 Joel, I have to say it's very refreshing to hear kind of what you're saying, as I've been suspecting it for a while. But I, it's hard to hear this viewpoint on the American media. My question to you is that you alluded to President Clinton and the wrongdoings his administration, and to George Bush, Jr., and the wrongdoings and possible wrongdoings in his administration. My question is, with the voting irregularities and these internal black ops directed at the citizens of the United States, what can we as citizens do? I mean, do we flee the country or do what? What do you recommend that we do in order to turn this around if it's not too late?
 
 [02:05:49] Art Bell:  
-Actually, you know, this is the truth because I read the story. I know, after this last election, there was a 300 percent increase in traffic to the Canadian website for immigration, Americans apparently looking into just moving out and going to Canada. Joel?
+Actually, you know, this is the truth because I read the story. I know, after this last election, there was a 300% increase in traffic to the Canadian website for immigration, Americans apparently looking into just moving out and going to Canada. Joel?
 
 [02:06:13] Joel Skousen:  
 Well, certainly there are some very credible pieces of evidence that the election really was thrown to President Bush in five key states. And so, what do you do about that when you have this kind of dark operations infiltrating the United States?

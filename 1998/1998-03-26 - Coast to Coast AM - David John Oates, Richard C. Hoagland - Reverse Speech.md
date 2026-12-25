@@ -1852,7 +1852,7 @@ And that was he says evil snow with black wood, and I actually saw a scene of de
 No problem.
 
 [01:57:46] David John Oates:  
-Okay, and I just saw that as not metaphorical. Finally, I almost that was one of the ones I almost knocked out. And I need to say too that he had probably of all your guests I've done on your program, Ed Dames had the highest proportion of metaphor. I would say probably sixty seventy percent of his reversals were metaphoric in nature, referring to how I what I believe is the metaphoric structures and the unconscious abilities he has tapped into to do his remote viewing. So, and once again, I don't know Ed Dames. I one of my students trained under him by a name by the chap named Jack Johnson. I know he's listening to this program tonight, and I did ring Jack a couple of times while I was doing these to try to get some insight.
+Okay, and I just saw that as not metaphorical. Finally, I almost that was one of the ones I almost knocked out. And I need to say too that he had probably of all your guests I've done on your program, Ed Dames had the highest proportion of metaphor. I would say probably 60, 70% of his reversals were metaphoric in nature, referring to how I what I believe is the metaphoric structures and the unconscious abilities he has tapped into to do his remote viewing. So, and once again, I don't know Ed Dames. I one of my students trained under him by a name by the chap named Jack Johnson. I know he's listening to this program tonight, and I did ring Jack a couple of times while I was doing these to try to get some insight.
 
 [01:58:28] Art Bell:  
 Insight, right?

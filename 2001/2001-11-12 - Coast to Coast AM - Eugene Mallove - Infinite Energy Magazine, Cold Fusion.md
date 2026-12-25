@@ -552,7 +552,7 @@ So this forced the public disclosure about eighteen months before doctors Pons a
 They wanted to hit us big time over the head with this.
 
 [00:58:19] Eugene Mallove:  
-Well, the university felt University of Utah felt its patent position would be jeopardized if they didn't make an announcement. Since Jones was going to blab anyway at the at the upcoming American Physical Society meeting, but Pons and Fleischmann made the claim that there was much more heat coming out than could be explained by a chemical reaction. And the bottom line is, they were correct. No matter, no matter what has happened since then to convince members of the public or anyone else that this is malarkey. The overwhelming scientific evidence that built up over the course of a few years and then now is a hundred percent certain.
+Well, the university felt University of Utah felt its patent position would be jeopardized if they didn't make an announcement. Since Jones was going to blab anyway at the at the upcoming American Physical Society meeting, but Pons and Fleischmann made the claim that there was much more heat coming out than could be explained by a chemical reaction. And the bottom line is, they were correct. No matter, no matter what has happened since then to convince members of the public or anyone else that this is malarkey. The overwhelming scientific evidence that built up over the course of a few years and then now is 100% certain.
 
 In my view, just by looking at the evidence, you can tell that, and by observing certain cells, even some we have in our own laboratory here at this moment, in a different way than Pons and Fleischmann had.
 

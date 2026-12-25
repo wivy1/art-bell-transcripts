@@ -524,7 +524,7 @@ Well, I photographed these because in dealing with people who see UFOs, I wanted
 Another one I took while I was in the Canadian Rockies. I got really dark, damp conditions, kind of misty. You're on that last shot of your roll of film. You stretch the emulsion a little bit, and you get what you call the flying carpet effect. You get this beautiful picture of the scene in front of you, but on top of that scene would be this looking like a flying carpet or some kind of a saucer effect in the atmosphere. So it just shows you can't always believe what you see or interpret it as you think as you're seeing it.
 
 [01:03:16] Art Bell:  
-Actually, I would say that probably ninety percent or even more of the photographs or even reports of unidentified flying objects seen at distance or even very closely are probably as you suggest.
+Actually, I would say that probably 90% or even more of the photographs or even reports of unidentified flying objects seen at distance or even very closely are probably as you suggest.
 
 [01:03:33] Hugh Ross:  
 Yeah, about 99% you can explain as either hoaxes or natural phenomena that people are misinterpreting.
@@ -533,7 +533,7 @@ Yeah, about 99% you can explain as either hoaxes or natural phenomena that peopl
 All right, What about that 1%? What about let's see? How can I explain this to you? I I have had a very close experience with an unidentified flying object, a triangle. I was with my wife so close I could have thrown a rock at this thing. I mean, it just silently floated above my head. It was very large, a triangle, and just floated out across the valley. Now, we may well have anti-gravity technology. We may have noise masking technology, but I must tell you, gentlemen, that short of that, what I saw was completely inexplicable, and it was not a trick of light and shadow. I assure you.
 
 [01:04:32] Hugh Ross:  
-Well, I have to know such things as the date, time, and place that you saw the thing, whether other observers saw the event as well. You know, that's the kind of data you need to really help identify or say, wait a minute, this is in that one percent category.
+Well, I have to know such things as the date, time, and place that you saw the thing, whether other observers saw the event as well. You know, that's the kind of data you need to really help identify or say, wait a minute, this is in that 1% category.
 
 [01:04:48] Art Bell:  
 Well, let me help you out there. Yes, my wife and I saw that. We reported it on the radio. It was a number of years ago now. It was seen by many, many people in the same valley where I am located.

@@ -169,7 +169,7 @@ And you went to their VA hospital, which is one of their major teaching hospital
 
 And so, if you volunteered for this prayer study, here's what would happen: if you were randomized, in other words, assigned unknown to you by chance to this so-called intervention group, which would receive these prayers, overnight you would be on the receiving end of more prayer than you probably ever received in your life. Dr. Krucoff and his team would solicit prayer for you from prayer groups from around the world, as far away as Nepal. There are many different religions that are represented as far as the prayers.
 
-The bottom line of this randomized double-blind study, in which no one knows who's receiving the prayer and who isn't, the the bottom line is that the people receiving this these healing intentions or prayer have a 50 to 100 percent fewer side effects than people who are just treated ordinarily conventionally.
+The bottom line of this randomized double-blind study, in which no one knows who's receiving the prayer and who isn't, the the bottom line is that the people receiving this these healing intentions or prayer have a 50 to 100% fewer side effects than people who are just treated ordinarily conventionally.
 
 [00:26:47] Art Bell:  
 How how much of a test has been done? How how much of a sample has been?

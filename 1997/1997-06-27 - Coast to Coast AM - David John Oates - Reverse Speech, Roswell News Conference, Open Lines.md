@@ -520,7 +520,7 @@ Oh yeah.
 You know, David, how certain are you? This is so profound, so important. How certain are you that that is exactly what he was truly thinking?
 
 [00:57:34] David John Oates:  
-Well, I'm certain that he was thinking it. I'm not hundred percent certain that he was thinking it consciously. Sometimes these reversals are coming from just below consciousness, and even deeper still. Although this is fairly straightforward, you can normally tell if it's coming from below consciousness if there's metaphors in their statements, and this one does not contain metaphoric content. So it's I would say 75-80 percent possibility he was actually thinking that at the time of speaking.
+Well, I'm certain that he was thinking it. I'm not 100% certain that he was thinking it consciously. Sometimes these reversals are coming from just below consciousness, and even deeper still. Although this is fairly straightforward, you can normally tell if it's coming from below consciousness if there's metaphors in their statements, and this one does not contain metaphoric content. So it's I would say 75, 80% possibility he was actually thinking that at the time of speaking.
 
 [00:58:07] Art Bell:  
 There is life.

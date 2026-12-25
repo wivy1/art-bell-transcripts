@@ -878,7 +878,7 @@ Right.
 If you noticed on the maps where the Mars base was, it was on the southern rim of Valles Marineris, the huge canyon that stretches a quarter of the way around Mars, which is a good thousand fifteen hundred miles from Cydonia. So I got to thinking, this is information confirmation that he was pushing everybody in another direction, even at NASA, and at the last minute pulled a switcheroo. That's in fact where the money went. He shot two films, Art, two pictures, and the one we see is the one that NASA would never have wanted us to see, unless there's a contingent in NASA that secretly helped him do it. And when you go see this film, that's what I mean when I say it's a it's an amazing film, not because of what's there, but because of what's in my book compared to what's there and what's not there.
 
 [01:04:36] Art Bell:  
-And your book, by the way, is doing extremely well now, and you can pick it up on `amazon.com` at a really cheap rate, folks 30 percent off. Richard, your book is
+And your book, by the way, is doing extremely well now, and you can pick it up on `amazon.com` at a really cheap rate, folks 30% off. Richard, your book is
 
 [01:04:48] Richard C. Hoagland:  
 The Monuments of Mars: A City on the Edge of Forever,

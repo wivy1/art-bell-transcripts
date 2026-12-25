@@ -1809,7 +1809,7 @@ All right, then maybe you can answer for me, and are not frustrated by the poll 
 Art.
 
 [02:03:25] Art Bell:  
-Now, now on the other hand, they still favor by seventeen percentage points, Bill Clinton over Bob Dole.
+Now, now on the other hand, they still favor by 17 percentage points, Bill Clinton over Bob Dole.
 
 [02:03:31] Caller 28:  
 Art, I am not going to base my hope in the future of this country on opinion polls that I have no idea how they've been determined. I am going to do everything I can to try to convince people that we need to vote Republican and conservative to turn this country around because that's what's in my heart. I'm not going to just throw my hands up and say we have no hope because there's a 17 point difference. I don't think that I don't think that's a winning strategy.

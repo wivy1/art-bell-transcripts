@@ -2349,7 +2349,7 @@ that's kind of what I mean. Is people know what they're voting for, and they're 
 I would hope that wouldn't be true. I hope it's not true.
 
 [01:46:21] Caller 35:  
-Well, I don't know if it is or not. Oh, I personally, I think it. I think it has a fact or a factor. Another point would be on if I could ask Clinton a question in the debate, I would ask him if you won by 43% of the popular vote last time. That means that there's forty fifty seven percent of the people that don't agree with you. Can you kind of move a little bit towards the right, opposed to going more to the left?
+Well, I don't know if it is or not. Oh, I personally, I think it. I think it has a fact or a factor. Another point would be on if I could ask Clinton a question in the debate, I would ask him if you won by 43% of the popular vote last time. That means that there's 40, 57% of the people that don't agree with you. Can you kind of move a little bit towards the right, opposed to going more to the left?
 
 [01:46:52] Art Bell:  
 Well, he did that. He did that. As a matter of fact, he. Thank you. He co-opted just about every conservative position that I that you can think of, and he has. He's moved way over to the right. As a matter of fact, Bob Dole many times had to get out of the way for fear of getting run over by Bill Clinton moving to the right. He's very good at that. Very good at that. First time caller line, you're on the air. Hi.

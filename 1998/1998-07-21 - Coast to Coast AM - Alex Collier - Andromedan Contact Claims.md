@@ -133,7 +133,7 @@ WPHT in Philadelphia's got one walloping signal.
 Yeah, they do. Considering the station 30 miles from here, don't have nothing.
 
 [00:17:05] Art Bell:  
-Tell you a little secret about WPHT. We have had the most astounding ratings. When we began, we were nowhere at all. But the ratings that are just now coming out in the last book—they're called books, you know—the Arbitron ratings—in the last book, we had increases over one thousand percent. percent, and this time we've had an increase over about 1,600%.
+Tell you a little secret about WPHT. We have had the most astounding ratings. When we began, we were nowhere at all. But the ratings that are just now coming out in the last book—they're called books, you know—the Arbitron ratings—in the last book, we had increases over 1,000%, and this time we've had an increase over about 1,600%.
 
 [00:17:32] Caller 2 (Corey):  
 I can understand why you have a extremely interesting program. I don't always agree with what's on the program, but

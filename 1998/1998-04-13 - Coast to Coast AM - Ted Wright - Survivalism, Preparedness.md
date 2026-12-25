@@ -932,7 +932,7 @@ Oh, nasal conditions.
 I'm suffering one myself.
 
 [01:04:12] Art Bell:  
-Hold it right there, Ted. We're at the bottom of the hour. Notice, oh yes, asthma up, what is it, hundred, two hundred percent, something like that. It's true. I'm Art Bell. This is Coast to Coast AM.
+Hold it right there, Ted. We're at the bottom of the hour. Notice, oh yes, asthma up, what is it, 100, 200%, something like that. It's true. I'm Art Bell. This is Coast to Coast AM.
 
 [01:06:03] Art Bell:  
 Ted Wright is my guest. He has written a book called Wright's Complete Disaster Survival Manual, which is on the FEMA recommended list. There's been so much nasty stuff going on lately that I thought it would be good to have him pay a visit, and I think I'm right.

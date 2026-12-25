@@ -224,7 +224,7 @@ And I know he keeps up with these things. And what you said earlier about this h
 Yes, I mean that's scary. And all of this, if you're a regular listener to this program, all of this is fitting in just like a thousand piece puzzle going together. Boom, boom, boom, boom.
 
 [00:40:03] Caller 3 (John):  
-If I'm not mistaken, he said that in the last ten years, I believe there's been a 600 percent increase in volcanic and earthquake activity. I mean, are we trying to those who believe that man's hand is causing this global warming? Are we trying to say that you know this is connected to you know increase in volcanic and you know
+If I'm not mistaken, he said that in the last ten years, I believe there's been a 600% increase in volcanic and earthquake activity. I mean, are we trying to those who believe that man's hand is causing this global warming? Are we trying to say that you know this is connected to you know increase in volcanic and you know
 
 [00:40:27] Art Bell:  
 You know what I've come to the point where I don't. I just to me, I don't care anymore. We're not going to be able to stop what man is doing. There are countries all over the world, sir, that want what we have. Basically, you know, a couple cars in every garage. Now, this excepts my guest coming up in the next hour. But a couple cars in every garage and washers and dryers and all the wonderful conveniences of life. The rest of the world wants all of this, and when they get it, I don't think that the world can sustain that kind of demand. Period.
@@ -1112,7 +1112,7 @@ And he says if you run a business, you have a strong responsibility.
 Part of that responsibility is to give back, and one way you can give back is to help hire people coming off welfare. I urge people, I urge businesses to join the welfare to work partnership.
 
 [01:58:32] Jason Walker:  
-While the national infant mortality rate dropped 90 percent over the past century, the rate for Black babies is still climbing. Centers for Disease Control says Black infants today are twice as likely to die in their first year than White or Hispanic babies. On Wall Street Thursday, the Dow lost 15 points. Nasdaq was down eight. Jason Walker with news on the USA Radio Network.
+While the national infant mortality rate dropped 90% over the past century, the rate for Black babies is still climbing. Centers for Disease Control says Black infants today are twice as likely to die in their first year than White or Hispanic babies. On Wall Street Thursday, the Dow lost 15 points. Nasdaq was down eight. Jason Walker with news on the USA Radio Network.
 
 [01:58:59] Art Bell (recording):  
 Military weather control. The Indiana Hum. Planet X. Earth changes. Underground cities. Human experiments by the Grays at New Mexico military bases. Lizard people under the Denver airport. Green children. Robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.

@@ -1523,7 +1523,7 @@ The closer Cassini comes to the planet Earth, okay, the more likely that it will
 Conceivable.
 
 [01:58:47] Michio Kaku:  
-I think we're being too cocky when we simply say that, well, Newton's laws of motion carry it on a trajectory toward the Earth. Okay, yeah. The same thing was about the Mars Observer. We've had a lot of glitches. We've had a lot of problems with the space- About 10 percent of our space probes malfunction when they are actually in outer space because we lose radio contact, the rockets don't fire on time, communication software signals are given incorrectly by human error. So never underestimate the unexpected.
+I think we're being too cocky when we simply say that, well, Newton's laws of motion carry it on a trajectory toward the Earth. Okay, yeah. The same thing was about the Mars Observer. We've had a lot of glitches. We've had a lot of problems with the space- About 10% of our space probes malfunction when they are actually in outer space because we lose radio contact, the rockets don't fire on time, communication software signals are given incorrectly by human error. So never underestimate the unexpected.
 
 [01:59:18] Caller 4 (Isaac):  
 Understood. Even- well, all right. Assuming that the craft does impact something within the 700-mile region there, and chooses or parts of it choose the trajectory which would actually not have it skip off the atmosphere and instead head right in for reentry, I'm reading the NASA environmental impact statement, and basically over the next 50 years, 99% of the population would be getting 1 millirem of exposure, whereas they have for comparison, a round-trip flight between New York and L.A. is 5 millirems, a dental X-ray is 40 millirems.

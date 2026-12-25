@@ -2749,7 +2749,7 @@ Art?
 Yes.
 
 [02:06:13] Caller 23 (Ken):  
-Ed Dames claims to be always hundred percent accurate. Could this be his first on-air mistake?
+Ed Dames claims to be always 100% accurate. Could this be his first on-air mistake?
 
 [02:06:19] Art Bell:  
 Well, I don't know. It depends, caller, obviously, on what you believe. But I'll say this much. I'll say this much. If we're given an opportunity to examine the negatives, I think we can conclusively decide, at least people who do that kind of work can, whether we have the genuine thing on our hands. At least we're going to have the opportunity to examine them, and we've got Doctor Reed, and I really appreciate your coming on the air and just sort of facing the public raw.

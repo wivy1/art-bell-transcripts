@@ -1439,7 +1439,7 @@ Gotcha.
 I am aware of that.
 
 [01:56:26] James McCanney:  
-Then you unload that, and then the next stage is to move sideways because you're really at that point out of the atmosphere. Ninety-five percent of it, and so now your goal is to get up to orbital speed, which is about 17,000 miles an hour.
+Then you unload that, and then the next stage is to move sideways because you're really at that point out of the atmosphere. 95% of it, and so now your goal is to get up to orbital speed, which is about 17,000 miles an hour.
 
 [01:56:43] Art Bell:  
 Well, I, you know, okay, I don't understand how all of this, how this story comes out. On the one hand, we have all kinds of secret technology. We are to imagine that there are many secrets in space that, for whatever reason, we don't want the world to know about. But gee, we've got the Chinese, we've got private industry people, we've got the Japanese are getting space happy. I mean, the Europeans are launching quite a bit. More and more, the world is getting set to go into space. So, are we just? Have we found out something so dire that the United States just said we pass, we're not going? You know, and maybe we can't stop the Chinese, but once they get out up there and figure out what it is, they won't want to tell their people either. Or what?

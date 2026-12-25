@@ -1737,7 +1737,7 @@ Mm-hmm.
 And so anybody could pick that type of a thing up and pass it off as a, uh, premonition or something.
 
 [02:48:07] Art Bell:  
-Well, they—they, they could, except that in the case of Gordon Michael Scallion, and he maintains a newsletter called Earth Changes Report, and he documents his predictions, and he made that prediction well in advance of the scientific predictions of the warming causing the great, so in other words, it was made earlier, and you would have to track him to know that. His his track record is undeniably good, very good, up in the eighty-some odd percent range.
+Well, they—they, they could, except that in the case of Gordon Michael Scallion, and he maintains a newsletter called Earth Changes Report, and he documents his predictions, and he made that prediction well in advance of the scientific predictions of the warming causing the great, so in other words, it was made earlier, and you would have to track him to know that. His his track record is undeniably good, very good, up in the 80-some-odd percent range.
 
 [02:48:40] Caller 23 (Kevin):  
 What about let's go to one?

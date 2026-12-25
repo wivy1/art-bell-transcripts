@@ -2297,7 +2297,7 @@ Yeah, but people lie terribly.
 People lie,
 
 [01:53:22] James Collier:  
-Terribly. There's a whole report in there and done by scientific a university how people lie, and then we point out the exit polls in New Hampshire where Bush against Dole, Bush was losing in in eighty eight nine percent according to Roper and everybody else Gallup in in that election he wins it by nine points an eighteen point turnaround in six hours. Okay, what
+Terribly. There's a whole report in there and done by scientific a university how people lie, and then we point out the exit polls in New Hampshire where Bush against Dole, Bush was losing in in '88, 9% according to Roper and everybody else Gallup in in that election he wins it by nine points an eighteen point turnaround in six hours. Okay, what
 
 [01:53:51] Art Bell:  
 Do you think about the current polling showing Clinton somewhere between fifteen and seventeen points ahead?

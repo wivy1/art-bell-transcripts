@@ -335,7 +335,7 @@ Maybe.
 Maybe. I think that for a lot of people, there's going to be some confusion. They'll be numb about it, but if I look at the small percentages of people that I'm getting these really terrible reactions, you know, to the articles that I'm publishing, and if I were quote unquote a government, I would be looking at those with concern because I could see those people becoming troublesome, not being able to come to grips with this whole new change in their life, seeing their belief systems taken apart. I think in the mainstream, there are a lot of us that'll you know will be a little numb, will wander through it, but I think that we are far more sophisticated now than we give ourselves credit for. But there still remains a small percentage of the population that is very worrisome.
 
 [00:31:35] Art Bell:  
-There are of those who write of UFOs and extraterrestrials and the things that we don't fully understand now. About ninety percent, you know, write positively. I mean, that they're optimistic. They think this will all be a good thing. Then there are a few who aren't as sure, and to them, this might be a bad thing. It might be evil. It might be that whoever they are, they will have negative. What's the right word?
+There are of those who write of UFOs and extraterrestrials and the things that we don't fully understand now. About 90%, you know, write positively. I mean, that they're optimistic. They think this will all be a good thing. Then there are a few who aren't as sure, and to them, this might be a bad thing. It might be evil. It might be that whoever they are, they will have negative. What's the right word?
 
 [00:32:11] Marshall Masters:  
 They'll be exploitative.

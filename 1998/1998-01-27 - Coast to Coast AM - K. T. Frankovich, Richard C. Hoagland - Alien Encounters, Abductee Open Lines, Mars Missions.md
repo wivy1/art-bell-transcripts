@@ -194,7 +194,7 @@ Okay.
 Do you have contact with this person?
 
 [00:06:42] Caller 2:  
-Yes. Yes, she lives a short distance from me here in Canada. I don't want to give any geographics away. This piece supposedly exists, you know. Albeit, I don't have I don't hundred percent believe for the simple reason that you know proof is in itself. But nonetheless, I would be more than willing to give you whatever information.
+Yes. Yes, she lives a short distance from me here in Canada. I don't want to give any geographics away. This piece supposedly exists, you know. Albeit, I don't have I don't 100% believe for the simple reason that you know proof is in itself. But nonetheless, I would be more than willing to give you whatever information.
 
 [00:07:13] Art Bell:  
 Well, I have the listen. I have the facilities to test something like that. To take it to the larger national labs and have them look at it, and I would do exactly that.

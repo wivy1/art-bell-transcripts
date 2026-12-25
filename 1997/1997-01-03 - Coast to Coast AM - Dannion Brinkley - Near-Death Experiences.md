@@ -229,7 +229,7 @@ In the history of movies of the week, and then this year they reran the movie.
 Right.
 
 [00:29:07] Dannion Brinkley:  
-I mean, and it held its own in the same time slot against Roseanne and Frasier, and it never dropped one percentage point. So, I think that as close as you can possibly make in a television movie, broken into seven parts, dealing with commercials, and as much as that, I am that person. So it's pretty accurate. I'm a little smarter than that. I'm a little. I was more. I was meaner than that. And I can't say that I'm prettier than Eric Roberts, but you know, I'm a little bigger than Eric Roberts.
+I mean, and it held its own in the same time slot against Roseanne and Frasier, and it never dropped 1 percentage point. So, I think that as close as you can possibly make in a television movie, broken into seven parts, dealing with commercials, and as much as that, I am that person. So it's pretty accurate. I'm a little smarter than that. I'm a little. I was more. I was meaner than that. And I can't say that I'm prettier than Eric Roberts, but you know, I'm a little bigger than Eric Roberts.
 
 [00:29:43] Art Bell:  
 Well, one of the reasons I guess I asked you about hell was you were pretty bad early in life, and you took others' lives, did you not?

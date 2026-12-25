@@ -550,7 +550,7 @@ And how different is it coordinate from technical? How many changes? How much di
 There are two very important changes in terms of the structure. The structure is extremely tight and very tight now, far tighter than it was in the days when we used it in the military. And what this does is acts as a double check to make sure our minds do not slip off of the given target. The targets are assigned, and in training, as unconsciously, random numbers are assigned as the target. Technical remote viewing can do two things. It keeps the student on the target, whether it's a student or professional. Doesn't allow them because of these error correcting and error trapping techniques to lose the target. And it can be used for problem solving as well as describing the geographical target, and that is a very powerful tool. Cause and effect.
 
 [01:06:55] Art Bell:  
-All right. So I don't know. Percentage wise, did you change ten, twenty, thirty percent of the original protocols, Ed?
+All right. So I don't know. Percentage wise, did you change 10, 20, 30% of the original protocols, Ed?
 
 [01:07:04] Ed Dames:  
 I think from coordinate remote viewing to technically remote viewing, the changes are probably nominally 45%. 45% change.
@@ -568,7 +568,7 @@ That's what I'm going to ask. The statistics they compiled during the twenty yea
 The best of our military remote viewers, the best that we could do. Now, Joe McMoneagle was a psychic, so he was not a trained remote viewer. I did not train Joe McMoneagle. I trained Paul Smith and Mel Riley, for instance, in coordinate remote viewing. And I was a coordinate remote viewing viewer myself. Well, the best that we could do, we ran 60 to 65%. That was okay in terms of cross viewing and directing other intelligence systems, but it could not be used as a standalone intelligence tool. I coined the term "science" a long time ago, independent of other people, psychic intelligence, and it really is not a standalone. Nor, nor should any intelligence collection tool be a standalone tool. But this could not have been until technical remote viewing was born and evolved. So we went from 60-65% to 85 to 90%, and that's a big jump.
 
 [01:08:43] Art Bell:  
-And in some cases where you have multiple teams, you claim when you take on a project, I've heard you say it, Ed, that you actually can achieve one hundred percent.
+And in some cases where you have multiple teams, you claim when you take on a project, I've heard you say it, Ed, that you actually can achieve 100%.
 
 [01:08:55] Ed Dames:  
 That's correct. With a team of six remote viewers, trained remote technical remote viewers, team of six using the right controls, we can do 100%. Unfortunately, that can't be used in real time situations because the amount of time that it takes to solve a problem, we sometimes we need two weeks. So if we're dealing with a missing child or a stolen nuclear weapon or something like that's on the move, this is not the right tool.
@@ -889,7 +889,7 @@ The artifact is DNA. The gardeners who planted the original seed planted it not 
 Harvested, yeah. I knew that word was coming up. Harvested. And they go metaphorically in different directions. Do they not?
 
 [02:01:10] Ed Dames:  
-Not metaphorically. They go in different directions. The ninety nine percent of the unaccounted for gravity in the universe is possibly from what we call dark matter. There's a whole lot of worlds out there. Those worlds are reconstruction worlds. Your soul goal goes, and they you know it gets dropped into another form, if you're lucky. Wow. If you're lucky. Yeah, right. So those are physical worlds. Just because they're a little bit different in terms of material, let's call it vibration, to use a New Age term, doesn't mean they're not there. They're accounting for a whole lot of the gravity that we can't account for using visual observation.
+Not metaphorically. They go in different directions. The 99% of the unaccounted for gravity in the universe is possibly from what we call dark matter. There's a whole lot of worlds out there. Those worlds are reconstruction worlds. Your soul goal goes, and they you know it gets dropped into another form, if you're lucky. Wow. If you're lucky. Yeah, right. So those are physical worlds. Just because they're a little bit different in terms of material, let's call it vibration, to use a New Age term, doesn't mean they're not there. They're accounting for a whole lot of the gravity that we can't account for using visual observation.
 
 [02:01:58] Art Bell:  
 You know, I've talked earlier tonight about my career. What about yours, Ed? I'd like to get a kind of a bead on where you're going from here. What you see. What lies ahead for Ed Dames? What projects? I certainly know that you're on the medical aspect of AIDS and cancer, a worthy endeavor indeed. What else lies ahead for you? You think?
