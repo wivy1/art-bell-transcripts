@@ -3791,7 +3791,7 @@ Yeah, and I remember that. And also in 1978, I remember the John Birch Society. 
 My wife was Taylor Caldwell, and of course she called them up and raised the dickens.
 
 [03:10:04] Art Bell:  
-Well, at least your wife, Taylor Caldwell, had the opportunity, Bob, to face her, accuser is not the right word, but the author of of her memorial announcement, pronouncement. Well, I'm afraid that I've killed the chat room. I guess I guess I just can't do that. I announce that I'm in a chat room, and so many people come into it that apparently the server dies. Something I don't know. It just stops working. Anyway, it was fun while it lasted. I was in the sneaker room on my my website, and maybe I could try reconnecting or something. But it's like everything froze up; everything stopped. Yeah. Be darned! I think we killed another server west of the Rockies. You're on the air. Hello.
+Well, at least your wife, Taylor Caldwell, had the opportunity, Bob, to face her, accuser is not the right word, but the author of of her memorial announcement, pronouncement. Well, I'm afraid that I've killed the chat room. I guess I guess I just can't do that. I announce that I'm in a chat room, and so many people come into it that apparently the server dies. Something I don't know. It just stops working. Anyway, it was fun while it lasted. I was in the sneaker room on my website, and maybe I could try reconnecting or something. But it's like everything froze up; everything stopped. Yeah. Be darned! I think we killed another server west of the Rockies. You're on the air. Hello.
 
 [03:11:12] Caller 81:  
 Yes. Hey, how you doing tonight?
