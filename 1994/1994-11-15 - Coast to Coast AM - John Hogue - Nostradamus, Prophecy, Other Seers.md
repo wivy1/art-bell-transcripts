@@ -1987,7 +1987,13 @@ I'm, I'm, I'm sorry.
 May I?
 
 [02:50:51] Art Bell:  
-Oh, okay. What is your question? Yes. What is your question?
+Oh, okay. What is your question?
+
+[02:50:53] Caller 20 (Sunshine):  
+Yes.
+
+[02:50:53] Art Bell:  
+What is your question?
 
 [02:50:54] Caller 20 (Sunshine):  
 Thanks. I have a couple of things, John. Were you aware of that quatrain that they put in one of those yellow rag sheets about O.J.?
