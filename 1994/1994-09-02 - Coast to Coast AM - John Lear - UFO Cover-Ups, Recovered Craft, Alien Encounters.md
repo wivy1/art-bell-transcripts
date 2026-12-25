@@ -2824,11 +2824,11 @@ Wait, the device relies on the transmission of sonar bursts. Blah, blah, blah.
 
 Well, I've heard the thing over the radio, and it sounds like a heartbeat. It goes boom, ba doom, boom, ba doom, boom, ba doom. Well, Sam Farr, the congressman, thinks he stopped it. Well, 20 miles north of where they were going to place it, a couple of divers heard exactly the same thing. They just went on with it.
 
-[02:56:06] Unknown Speaker 6:  
-All
+[02:56:06] Art Bell:  
+All right.
 
 [02:56:07] Caller 36:  
-Right, deal.
+Good deal.
 
 [02:56:08] Art Bell:  
 All right, thanks. Well, I again, I say, as far as I know, they have not yet begun that project. It's been halted, and so I have great doubts that that's what they're hearing. But, but time will tell.
@@ -2966,7 +2966,7 @@ MJ-12?
 Yeah.
 
 [03:01:23] John Lear:  
-Was created by President Truman, and it more or less got out of hand in 1952 when President Eisenhower came in, being a military man, he gave more teeth and more power to MJ-12, and it got out of control. They ran the whole operation.
+MJ-12 was created by President Truman, and it more or less got out of hand in 1952 when President Eisenhower came in, being a military man, he gave more teeth and more power to MJ-12, and it got out of control. They ran the whole operation.
 
 People who think we have a democracy, even a republic, are badly mistaken. We don't. But we hear it enough that we have a free country. You know, the bigger the lie, the more people believe it. But in fact, it's not true. MJ-12 runs the whole thing.
 

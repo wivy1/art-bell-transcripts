@@ -1031,7 +1031,7 @@ Do you know what he's talking about, Joyce?
 I know what he's talking about. Dr. Ishaan Barbuti is the primary supplier of chemical weapons to Saddam Hussein. Dr. Ishaan Barbuti hails from Boca Raton, Florida. He is an Iraqi national. However, he started the Pharma One Hundred and Fifty plant in Rabdelipia for Moammar Gadhafi. That plant, that chemical warfare plant, was then cloned in the United States in Boca Raton, Florida. There were chemicals that were provided to Saddam Hussein with full recognition of the U.S. government. I have a newspaper article right here that appeared in the Houston Chronicle, in which George Bush was was asked to come forward for a deposition to be questioned about his involvement, George Bush's involvement with Dr. Ishaan Barbuti. This was in 1993. The Department of Justice stepped in and said he would not need to testify. But yes, Dr. Ishaan Barbuti unfortunately has died. He supposedly died in 1990. This is the second time he has died, and he is believed to be alive. His son Hider Barbuti lives in Houston, and there is much information.
 
 [01:35:01] Art Bell:  
-Wait, wait, wait! The second time he died?
+Wait, wait, wait, wait! The second time he died?
 
 [01:35:03] Joyce Riley:  
 That's correct.
@@ -1040,7 +1040,7 @@ That's correct.
 You want to fill that in for me?
 
 [01:35:06] Joyce Riley:  
-Seems to die whenever there is a lot of heat on him.
+Well, he seems to die whenever there is a lot of heat on him.
 
 [01:35:09] Art Bell:  
 I see.
