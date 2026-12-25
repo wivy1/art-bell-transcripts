@@ -1133,7 +1133,7 @@ Yes.
 Ah. I think there was a young man in Pennsylvania, who saw a giant bird just a few months ago. He was 19 years old, and he reported it to a local Fortean, a man named Stan Gordon, and that's how we heard about it. There was a sighting in South Dakota last summer. This giant bird was roosting on a tree for a long time because a lot of people saw it, and it was larger than anything they'd ever seen before. And then it flew away. But we do get these reports frequently, and Loren Coleman tries to keep track of them more than I do.
 
 [01:47:07] Art Bell:  
-I know he does. Yes, I've had him on the show several times, and as I mentioned, he was on just before you were. That that is a coincidence, believe it or not. Anyway, this creature. So then, this creature may well still be around, and may visit the area where either horrendous events are going to occur or have occurred.
+I know he does. Yes, I've had him on the show several times, and as I mentioned, he was on just before you were. That is a coincidence, believe it or not. Anyway, this creature. So then, this creature may well still be around, and may visit the area where either horrendous events are going to occur or have occurred.
 
 [01:47:31] John A. Keel:  
 That's very possible. If this is all related to psychic phenomena, and I think it is, I looked all over West Virginia for sign of physical signs, like a bird that large has got to leave spoor and all kinds of traces, and it probably would need a large nest or a cave.
