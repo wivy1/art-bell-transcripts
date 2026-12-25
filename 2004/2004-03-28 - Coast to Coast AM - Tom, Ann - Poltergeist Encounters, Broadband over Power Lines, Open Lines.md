@@ -1655,10 +1655,10 @@ May I ask a question?
 Sure.
 
 [01:37:18] Art Bell:  
-Where was the sixth finger? We were discussing that a little while ago about where a sixth finger would be in the scheme of your hand. Where would it be? It
+Where was the sixth finger? We were discussing that a little while ago about where a sixth finger would be in the scheme of your hand. Where would it be?
 
 [01:37:26] Caller 12 (Chuck):  
-Was where your little finger is. It was just after that.
+It was where your little finger is. It was just after that.
 
 [01:37:30] Art Bell:  
 Okay, all right.

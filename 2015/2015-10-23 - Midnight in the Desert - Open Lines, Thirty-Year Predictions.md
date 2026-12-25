@@ -1914,7 +1914,7 @@ Well, yeah, I mean, there would be things to be worked through, but I'll tell yo
 I mean, wouldn't, sir? Wouldn't a trailer for a new John Wayne movie be a little creepy?
 
 [01:43:37] Caller 23:  
-Well, I mean, I, I'm not disagreeing with you there. I'm just saying that I think the film industry is going to be looking into doing things like that, and I think they've already have. They've used Laurence Olivier in a movie about ten years ago as the main villain in Sky Captain and the World of Tomorrow, but I don't know if you've seen that. But
+Well, I mean, I'm not disagreeing with you there. I'm just saying that I think the film industry is going to be looking into doing things like that, and I think they've already have. They've used Laurence Olivier in a movie about ten years ago as the main villain in Sky Captain and the World of Tomorrow, but I don't know if you've seen that. But
 
 [01:43:57] Art Bell:  
 I do see where you're going. It's interesting.

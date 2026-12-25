@@ -1511,7 +1511,7 @@ Okay. Well, it was Bill Broad. Actually, he still writes for the New York Times,
 So you flatly deny that you would have to, you know, if the big thing came in, you'd have to notify the government before whoever from the New York Times.
 
 [01:43:55] Seth Shostak:  
-Yeah, I will flatly deny that. It's true. There's no there's no law that says if SETI finds a signal, the first thing you do is call the White House or call the State Department or anything else. You know, call the IRS, call whoever you want to call. But no, no.
+Yeah, I will flatly deny that. It's true. There's no law that says if SETI finds a signal, the first thing you do is call the White House or call the State Department or anything else. You know, call the IRS, call whoever you want to call. But no, no.
 
 [01:44:11] Art Bell:  
 I don't know how you can deny this. I saw the movie.

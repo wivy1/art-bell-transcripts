@@ -80,7 +80,7 @@ If it works, and you can make this on a large scale, and there are a lot of ifs 
 All right, just for the sake of this discussion. Let us assume that all of this turns out to be true. How big a step for humanity would that be toward becoming a Type One civilization?
 
 [00:07:41] Michio Kaku:  
-Well, this would be an enormous big step with a lot of ifs that have to be satisfied. Of course, we're talking about inexhaustible sources of energy almost for free. This would be comparable to the unleashing of steam power about 150 years ago. Steam power, of course, was the energy source that energized the Industrial Revolution and took the feudal societies of ancient Europe into the the locomotive age. And it was the locomotive, of course, that helped to colonize the United States within just hundred years, a twinkling of an eye, and so it was steam power that revolutionized the last century, and so we're talking about a new leap in on that scale. If these results pan out,
+Well, this would be an enormous big step with a lot of ifs that have to be satisfied. Of course, we're talking about inexhaustible sources of energy almost for free. This would be comparable to the unleashing of steam power about 150 years ago. Steam power, of course, was the energy source that energized the Industrial Revolution and took the feudal societies of ancient Europe into the locomotive age. And it was the locomotive, of course, that helped to colonize the United States within just hundred years, a twinkling of an eye, and so it was steam power that revolutionized the last century, and so we're talking about a new leap in on that scale. If these results pan out,
 
 [00:08:29] Art Bell:  
 Well, you know, that's interesting because it has always seemed like a race to me between self-destruction on the one hand and attaining Type One status on the other hand. As you have so always clearly pointed out, maybe we ought to go over it for the audience again what the different types of civilizations are, and we will. But it's been a race: do we self-destruct or do we make it to to Type One? And I think it's still too close to call, don't you?
@@ -425,7 +425,7 @@ That's right.
 That's really interesting. All right. So there's always there's got to be something beyond the wall.
 
 [00:27:56] Michio Kaku:  
-That's right, and that's why we physicists are desperately. And I mentioned this in my book Visions. I have a whole chapter about the the Rust Belt called Silicon Valley. We are desperately looking at laser computers, that is, computers that compute on light beams, as well as DNA computers, computers that actually compute on DNA molecules.
+That's right, and that's why we physicists are desperately. And I mentioned this in my book Visions. I have a whole chapter about the Rust Belt called Silicon Valley. We are desperately looking at laser computers, that is, computers that compute on light beams, as well as DNA computers, computers that actually compute on DNA molecules.
 
 [00:28:14] Art Bell:  
 Why is DNA attractive?
@@ -515,7 +515,7 @@ Now a quantum computer can begin to approach those speeds. Okay, and that's why 
 Yes.
 
 [00:33:39] Michio Kaku:  
-So maybe it's a good thing. However, if we have quantum computers and God knows when we'll have them, If we have quantum computers more than just seven atoms across, then we may be able to do computations that only the brain can compute at the present time. Our brain has as many neurons as there are stars in the Milky Way galaxy. We're talking about a hundred billion neurons, or about a hundred billion stars in the Milky Way galaxy. No computer can come close to that kind of intricate cellular network, and the only rival would be a quantum computer. So quantum computers may gradually begin to approach the power of human thought. Okay, and this is another reason why people are very much interested in this, because then we could solve lots of problems. We could send robots to the planets, for example, that would be more intelligent than they are now. Our present-day robots have the intelligence of a retarded cockroach. Think of a retarded cockroach, okay, with half a brain, lobotomized, retarded. That's the intelligence of our present-day robot being built at Stanford and MIT. They take about six hours to walk across the room. Six hours to walk across the room. Now, does that remind you of any of your relatives, any of your friends, long to walk across the room? Well, that's the the intelligence of our robots built in our laboratories, and we put them on Mars. We're going to have a fleet of these robots on Mars in the next five years.
+So maybe it's a good thing. However, if we have quantum computers and God knows when we'll have them, If we have quantum computers more than just seven atoms across, then we may be able to do computations that only the brain can compute at the present time. Our brain has as many neurons as there are stars in the Milky Way galaxy. We're talking about a hundred billion neurons, or about a hundred billion stars in the Milky Way galaxy. No computer can come close to that kind of intricate cellular network, and the only rival would be a quantum computer. So quantum computers may gradually begin to approach the power of human thought. Okay, and this is another reason why people are very much interested in this, because then we could solve lots of problems. We could send robots to the planets, for example, that would be more intelligent than they are now. Our present-day robots have the intelligence of a retarded cockroach. Think of a retarded cockroach, okay, with half a brain, lobotomized, retarded. That's the intelligence of our present-day robot being built at Stanford and MIT. They take about six hours to walk across the room. Six hours to walk across the room. Now, does that remind you of any of your relatives, any of your friends, long to walk across the room? Well, that's the intelligence of our robots built in our laboratories, and we put them on Mars. We're going to have a fleet of these robots on Mars in the next five years.
 
 [00:35:09] Art Bell:  
 Yes.
@@ -530,7 +530,7 @@ By the way, I thought we were not supposed to go to Europa. Oh no, that was a mo
 Yeah,
 
 [00:35:44] Art Bell:  
-That was a movie. And so, so, but what about consciousness, Doctor? As we approach such a level with with a computer, and it begins to approach the thinking capacity of a human brain. I don't know that we we know sufficient amounts about consciousness to to be sure that we are not suddenly getting into the you know into the God business, the creation business, that we create something with a consciousness. Yes.
+That was a movie. And so, so, but what about consciousness, Doctor? As we approach such a level with a computer, and it begins to approach the thinking capacity of a human brain. I don't know that we we know sufficient amounts about consciousness to be sure that we are not suddenly getting into the you know into the God business, the creation business, that we create something with a consciousness. Yes.
 
 [00:36:18] Michio Kaku:  
 Well, we're talking at minimum about 50 years in the future. Okay, so we're not thinking about putting anyone out of business anytime soon.
@@ -890,7 +890,7 @@ Yes, neural pathways develop and they reinnervate themselves. They grow. Okay.
 Yeah.
 
 [01:00:16] Michio Kaku:  
-This does not mean that you're going to be able to fly, because even if you had the wings of an angel that is much larger than that of an eagle, right? Your muscles are not powerful enough to to make you fly. Birds have hollow bones, first of all.
+This does not mean that you're going to be able to fly, because even if you had the wings of an angel that is much larger than that of an eagle, right? Your muscles are not powerful enough to make you fly. Birds have hollow bones, first of all.
 
 [01:00:31] Art Bell:  
 No, he actually says that. He says he doesn't think humans could fly, but he can definitely put functional wings on a human.
@@ -989,7 +989,7 @@ Yeah.
 And it means that you're fully conscious, fully conscious during this process, because you half your thoughts are on the other side of the table. But eventually, your brain is transferred fully to the other side of the table, where there is a robot waiting, an empty robot with no brain.
 
 [01:05:04] Art Bell:  
-So then, kind of like the kind of like the the computer in 2001, you would slowly begin singing nursery rhymes toward the end.
+So then, kind of like the kind of like the computer in 2001, you would slowly begin singing nursery rhymes toward the end.
 
 [01:05:13] Michio Kaku:  
 Right, that was a neural network. that was gradually disconnected.
@@ -1049,7 +1049,7 @@ Well, I wouldn't mind living a few hundred years. I don't think it's going to ha
 Minus the physical body, just the intellectual you left.
 
 [01:07:04] Michio Kaku:  
-Well, I personally think that that's perhaps the the greatest joy of living is to be able to see, experience new sensations, have new kinds of thoughts. And again, this scenario that I laid out is centuries in the future. But there's nothing in the laws of physics that prevent immortality if there's a merger between carbon and silicon. So some people have said that the future is not carbon. The future is a merger between silicon and carbon, and that will give us immortality. And by the way, if we meet aliens from outer space,
+Well, I personally think that that's perhaps the greatest joy of living is to be able to see, experience new sensations, have new kinds of thoughts. And again, this scenario that I laid out is centuries in the future. But there's nothing in the laws of physics that prevent immortality if there's a merger between carbon and silicon. So some people have said that the future is not carbon. The future is a merger between silicon and carbon, and that will give us immortality. And by the way, if we meet aliens from outer space,
 
 [01:07:38] Art Bell:  
 Yes,
@@ -1294,7 +1294,7 @@ There is, kind of, actually. Okay, onward we move. First-time caller line, you'r
 Yes, I'm Kara from Denver, listening on KHOW. I had a question about Tesla and Einstein. I understand from actually the After Dark newsletter that Tesla's unified field theory was placed in front of, or maybe they actually met. I'm not sure, in front of Einstein, and he could not understand it. He could not make heads or tails. And I wondered if you might be able to comment on that, Dr. Kaku.
 
 [01:25:45] Michio Kaku:  
-Well, I have the complete works of Tesla in a book that came out recently. And Tesla, of course, was this genius that came out with radio frequency generators, and he also pushed alternating currents while Edison was pushing direct currents. And we all know who won the battle between Tesla and Edison. It was Tesla. And every every time you put a a thing into your wall socket, you have you owe a debt to to Nikola Tesla. Now Tesla had some ideas that were very prophetic, and also some ideas that haven't panned out yet. He thought, for example, that you can get energy from nothing, and that idea was poo-pooed for many years. But now we know from the latest cosmology experiments and the data from our satellites that nothingness has energy. It's the energy that is accelerating the universe. The universe is expanding, and it's actually accelerating right now. And the acceleration of the universe is due to the fact that there's anti-gravity. This energy of nothing is pushing the galaxies apart. So this development is only about two or three years old, but it's the biggest sensation in cosmology: the fact that the universe is expanding very, very rapidly. So that's sort of like a combination of some of Tesla's ideas of the energy of nothing, put into Einstein's equations, because Einstein also had that idea back in 1917 with his cosmological constant theory.
+Well, I have the complete works of Tesla in a book that came out recently. And Tesla, of course, was this genius that came out with radio frequency generators, and he also pushed alternating currents while Edison was pushing direct currents. And we all know who won the battle between Tesla and Edison. It was Tesla. And every every time you put a thing into your wall socket, you have you owe a debt to Nikola Tesla. Now Tesla had some ideas that were very prophetic, and also some ideas that haven't panned out yet. He thought, for example, that you can get energy from nothing, and that idea was poo-pooed for many years. But now we know from the latest cosmology experiments and the data from our satellites that nothingness has energy. It's the energy that is accelerating the universe. The universe is expanding, and it's actually accelerating right now. And the acceleration of the universe is due to the fact that there's anti-gravity. This energy of nothing is pushing the galaxies apart. So this development is only about two or three years old, but it's the biggest sensation in cosmology: the fact that the universe is expanding very, very rapidly. So that's sort of like a combination of some of Tesla's ideas of the energy of nothing, put into Einstein's equations, because Einstein also had that idea back in 1917 with his cosmological constant theory.
 
 [01:27:11] Art Bell:  
 Professor, is it possible? And I've heard, as many people have, many things about what Tesla reportedly did, and I'm sure there's myth that's grown out of it. But there's some substance apparently to his having grabbed, either grabbed energy from essentially nothing or transferred energy through the air in a way that we're just, as you mentioned, beginning to come to grips with the possibility of now. Could he have done that then?

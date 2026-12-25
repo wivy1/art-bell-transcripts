@@ -141,7 +141,7 @@ It was not done recently.
 Okay.
 
 [00:07:23] Bob Shell:  
-If, if, if in fact this is a hoax, it's a hoax that was done a few years ago.
+If in fact this is a hoax, it's a hoax that was done a few years ago.
 
 [00:07:31] Art Bell:  
 I, I- why not ask you? You have seen, I guess we the audience should now know, you have seen at least 20 minutes of the film that none of the rest of us have yet seen, including apparent scenes of the wreckage. Is that correct?
@@ -1065,7 +1065,7 @@ There's a team of French researchers right at the moment who are attempting to u
 Oh, that's fascinating.
 
 [01:01:02] Bob Shell:  
-It's not a hundred percent accurate, but it, it, it works fairly well.
+It's not a hundred percent accurate, but it works fairly well.
 
 [01:01:05] Art Bell:  
 All right, Bob Shell, hold on. We'll be right back to you. Relax for a moment. Bob Shell, a photo analyst from Washington, D.C., he's done work for the FBI. He'll be back.
@@ -1152,7 +1152,7 @@ And because he was hand processing rather than the machine processing, this is d
 Huh.
 
 [01:08:29] Bob Shell:  
-By hand, the density variation within the rolls is quite a bit. You know, it, it, it'll go from very light to very dark within the same roll of film because of this fairly primitive way in which it was processed.
+By hand, the density variation within the rolls is quite a bit. You know, it'll go from very light to very dark within the same roll of film because of this fairly primitive way in which it was processed.
 
 [01:08:43] Art Bell:  
 Interesting. He goes on, and I think you agree with this. And the reason the government is not saying anything about it is because they can't. The entire UFO conspiracy has now reached such a boiling point that no lid can contain the contents of the pot. It's boiling over, and the less they say, the better off they'll be when they finally have to admit what's going on. Interesting. Would you agree with that?
@@ -1689,7 +1689,7 @@ Well, so far they haven't come to me. All I've had- all the European media comin
 I know, I know. But after this, but
 
 [01:41:13] Bob Shell:  
-If, if, if these guys come to me and want me to talk, of course I'll talk to them.
+If these guys come to me and want me to talk, of course I'll talk to them.
 
 [01:41:17] Art Bell:  
 You will talk. All right. East of the Rockies. You're on the air with Bob Shell in Washington, D.C.
@@ -2209,7 +2209,7 @@ In. And you're indoors.
 I'm indoors. That's right. The winds are blowing from the north at this present time, north, northeast, and there it's [unclear: a present breeze] compared to the heat we've been feeling. And you know, a lot of times we say when it was, everybody was saying it's so hot, something's going to happen.
 
 [02:15:46] Art Bell:  
-Listen, my friend, I, I, I've got to go. What is your first name, please?
+Listen, my friend, I've got to go. What is your first name, please?
 
 [02:15:49] Caller 17 (Roy):  
 Ah, this is Roy.

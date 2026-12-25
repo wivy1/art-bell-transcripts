@@ -147,7 +147,7 @@ I'm having a little hard time hearing you because you're on a cell phone, which 
 Oh no.
 
 [00:18:27] Art Bell:  
-But but but I'll bear with it. Go ahead.
+But I'll bear with it. Go ahead.
 
 [00:18:29] Caller 4 (Tanya):  
 All right. I feel like I'm a magnet for the weird stuff. Almost everything that you've ever done.
@@ -2112,7 +2112,7 @@ Okay.
 You kind of glimpsing into my world a little bit there now, are you? Can see my, my life.
 
 [01:58:07] Art Bell:  
-Yes, I can. Yeah. And I, I think you probably lead a very interesting life. I, I, I would imagine. And you really think that you are in control of this technology? That it's not going? That they are not going to misuse it? In what way can you prevent that? Simply by giving, not giving all of the right details or what? Yes.
+Yes, I can. Yeah. And I think you probably lead a very interesting life. I would imagine. And you really think that you are in control of this technology? That it's not going? That they are not going to misuse it? In what way can you prevent that? Simply by giving, not giving all of the right details or what? Yes.
 
 [01:58:35] Jan Newcombe Hodges:  
 Yes.

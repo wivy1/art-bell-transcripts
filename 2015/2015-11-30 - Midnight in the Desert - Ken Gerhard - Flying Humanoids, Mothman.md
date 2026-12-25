@@ -40,7 +40,7 @@ Mm-hmm.
 And a number of forms.
 
 [00:11:16] Art Bell:  
-When we advertised this, we said flying humans. Now, I guess that's a little-is that a little misleading? Or because these things, what is-is that misleading?
+When we advertised this, we said flying humans. Now, I guess that's a little-is that a little misleading? Or because these things, what- is that misleading?
 
 [00:11:31] Ken Gerhard:  
 Well, here's the conundrum: because a flying humanoid, and keep in mind that the field of cryptozoology was-it was a movement that was started by actual zoologists, so it's based on hard science, the fossil history, and so forth. So the notion of a flying humanoid, it doesn't really fit squarely in there. You know what I mean? So it's, but we do investigate these things as cryptid researchers because somebody has to, and you know, as I mentioned, there are literally hundreds of documented sightings of these flying humanoid beings, and I imagine that those only are scratching the surface.

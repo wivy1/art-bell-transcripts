@@ -33,7 +33,7 @@ Forever, mostly forever. So here he is, Richard C. Hoagland, and this is what's 
 Which is Friday.
 
 [00:05:25] Art Bell:  
-Which is Friday. But man, is there a bunch of stuff going on about this movie? Un-blanking-believable is all I can say. Now, the the movie was produced by Richard.
+Which is Friday. But man, is there a bunch of stuff going on about this movie? Un-blanking-believable is all I can say. Now, the movie was produced by Richard.
 
 [00:05:39] Richard C. Hoagland:  
 Well, Disney and Touchstone.
@@ -168,7 +168,7 @@ One would think there'd be an incentive from De Palma himself to talk over the h
 Of course,
 
 [00:11:34] Richard C. Hoagland:  
-And talk directly to the American people, to the film community, to CNN, to you, to whoever. Instead, De Palma has done a a disappearing white rabbit trick. He's down some hidey hole somewhere, not talking to anybody. Now, you and I have been doing the kind of you know previews of this for what two or three weeks now.
+And talk directly to the American people, to the film community, to CNN, to you, to whoever. Instead, De Palma has done a disappearing white rabbit trick. He's down some hidey hole somewhere, not talking to anybody. Now, you and I have been doing the kind of you know previews of this for what two or three weeks now.
 
 [00:11:54] Art Bell:  
 Oh yeah, I mean I'm sure we're putting dollars in the box office already. I'm sure.
@@ -189,7 +189,7 @@ Right.
 And you know, again, if you want to hold the theory, the opinion that this is a neat piece of science fiction and De Palma pulled out of thin air the idea of a face on Mars and made his own, you know, you could make it stick in terms of the face that they have created that's in the so-called trailers. But there's another side to the story.
 
 [00:13:27] Art Bell:  
-Yeah, here it comes. Now listen very carefully, everybody. We we have talked to a person, no less than the the editor of the National Post in Toronto, the entertainment editor for the National Post in Toronto, Canada, whose name is, Richard?
+Yeah, here it comes. Now listen very carefully, everybody. We we have talked to a person, no less than the editor of the National Post in Toronto, the entertainment editor for the National Post in Toronto, Canada, whose name is, Richard?
 
 [00:13:41] Richard C. Hoagland:  
 Well, I thought we were going to give him away.
@@ -207,7 +207,7 @@ Well,
 No. All right, all right. His name is you know we don't want to beat around the bush. His name is David Giammarco. Right. He's been in the business for fourteen, fifteen years.
 
 [00:14:00] Art Bell:  
-And he is the, in fact, the the editor of the of the National Post in Toronto.
+And he is the, in fact, the editor of the National Post in Toronto.
 
 [00:14:04] Richard C. Hoagland:  
 I think he's the senior entertainment writer for the Post.
@@ -503,7 +503,7 @@ Given that we already know some of the interesting things that are touched on in
 Yeah, that's no secret. I mean, they they hold up the DNA strands and everything, so it's no secret.
 
 [00:30:12] Richard C. Hoagland:  
-We were there, you know, 20 years ago, folks. That's what the Monuments of Mars, the City on the Edge of Forever, the book I wrote covering this entire investigation for the last almost 20 to 25 years, details with the evidence to support it. So you know, the only thing they can do to really put it over the top, the only thing De Palma could do, a la his brother, remember Bruce De Palma, his brother, the physicist who worked so closely with with us,
+We were there, you know, 20 years ago, folks. That's what the Monuments of Mars, the City on the Edge of Forever, the book I wrote covering this entire investigation for the last almost 20 to 25 years, details with the evidence to support it. So you know, the only thing they can do to really put it over the top, the only thing De Palma could do, a la his brother, remember Bruce De Palma, his brother, the physicist who worked so closely with us,
 
 [00:30:38] Art Bell:  
 Yes,
@@ -551,7 +551,7 @@ Titles, and we're somewhere on the first ten thousand now.
 Oh, really?
 
 [00:33:09] Richard C. Hoagland:  
-Oh, yeah. Somebody's been buying a lot of *Monuments of Mars*, and in particular, the numbers appear to to have climbed in the last few weeks as this film has made its way through the grapevine and all through the radio and on the internet and all that. And I can imagine that people, after they see the film, would not want to see the real story, read the real research, all the players, all the scientists.
+Oh, yeah. Somebody's been buying a lot of *Monuments of Mars*, and in particular, the numbers appear to have climbed in the last few weeks as this film has made its way through the grapevine and all through the radio and on the internet and all that. And I can imagine that people, after they see the film, would not want to see the real story, read the real research, all the players, all the scientists.
 
 [00:33:33] Art Bell:  
 Oh, wait a minute, Richard. I got another one. What if? Try this out for size, Richard. What if De Palma made the change, and NASA okayed it? Slim chance, I admit. But imagine.
@@ -608,7 +608,7 @@ Stay tuned. Right, Richard. One last quick question, and it's got to be quick. W
 Stunning,
 
 [00:36:07] Art Bell:  
-Stunning, stunningly good in great detail. How come we can't get Cydonia again with, with a good photo this time? Why not?
+Stunning, stunningly good in great detail. How come we can't get Cydonia again with a good photo this time? Why not?
 
 [00:36:15] Richard C. Hoagland:  
 Well, I have a feeling that if enough people go to see this film and then you know tune into us as we discuss the contents and the and the various layerings of the real research embedded by De Palma in this,
@@ -671,7 +671,7 @@ Well, thank you. Yeah, I've been the victim of any number. No question about it.
 I think that's a really good point. The real launching point here. I mean, the reason these things exist and thrive is because there is a kernel of truth in a lot of them, and they're just believable enough, or they may even have occurred once or twice, but it just gets to the point where you hear them so often that they become embellished and they become these urban.
 
 [00:41:42] Art Bell:  
-Well, on your book, it says the truth behind all those deliciously entertaining myths that are absolutely, positively, one hundred percent not true.
+Well, on your book, it says the truth behind all those deliciously entertaining myths that are absolutely, positively, 100% not true.
 
 [00:41:50] Richard Roeper:  
 Yeah, and that that goes to show you that you sometimes have copywriters who get involved in the title of the book because I wouldn't I wouldn't say well I'd say maybe a few of these might be 100% not true, but I'd say most of them definitely have a strong foundation in the world of reality.
@@ -2238,7 +2238,7 @@ Once for about twenty minutes, it got really cold.
 Did you? The desert has unique characteristics. In other words, during the day it warms up very nicely, and it's like a spring day in most places a lot of times. And then at night, the minute the sun goes down, as you must well know, it it gets cold out there, baby. And if the wind's blowing, it's really cold.
 
 [02:16:51] Chad Martin:  
-Oh, you know it. I've never I've never seen temperature extremes swing like that. You know, I'm watching this beautiful beautiful sunset setting over these volcanic cinder cones. I'm standing out there going, this is beautiful. It's about fifty five degrees. The second I can't see the sun, it feels like it's twenty degrees. I couldn't believe it. I'm just freezing to death.
+Oh, you know it. I've never I've never seen temperature extremes swing like that. You know, I'm watching this beautiful beautiful sunset setting over these volcanic cinder cones. I'm standing out there going, this is beautiful. It's about 55 degrees. The second I can't see the sun, it feels like it's twenty degrees. I couldn't believe it. I'm just freezing to death.
 
 [02:17:12] Art Bell:  
 Okay, I want to try something here, Chad.

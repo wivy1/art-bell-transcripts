@@ -250,7 +250,7 @@ Blistering.
 Oh, I'm sorry to hear that. Well, listen, I wanted to call because I have an item that I thought maybe your listeners might be interested in. It's called the Universal Language Decoder, and I mailed you an email. I know you're busy; probably didn't have time to go through all your emails. But I thought this would be something that you would definitely be interested in. And basically, what it is is it's a little decoder that allows you to take it and decode every language in the world.
 
 [00:42:47] Art Bell:  
-You mean you mean spoken, vocal, or language?
+You mean spoken, vocal, or language?
 
 [00:42:50] Art Bell:  
 No, I understand, but I mean you speak into it and it decodes it, or
@@ -948,7 +948,7 @@ Oh, hello there, Art. How are you doing?
 Okay, sir.
 
 [01:55:16] Caller 20 (Stan):  
-I, I, I think the topic of the program tonight was your best day and your worst day.
+I think the topic of the program tonight was your best day and your worst day.
 
 [01:55:24] Art Bell:  
 I'm getting mostly worst days.

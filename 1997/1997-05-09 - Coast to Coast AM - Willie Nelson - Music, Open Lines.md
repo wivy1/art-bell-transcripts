@@ -669,11 +669,8 @@ But it seems like some things are headed to this one-world type deal, no matter 
 [00:48:54] Willie Nelson:  
 Well, it may be, and if that is the best way to run a planet, maybe somewhere along the way in the future, they may come up with the idea that that is the best way to do it. Right now, I personally think the best way to do it is to let Art handle his business, Willie handle his,
 
-[00:49:14] Art Bell:  
-You
-
-[00:49:15] Willie Nelson:  
-Know, Waylon handle his, and and not let one guy somewhere handle all our business.
+[00:49:14] Willie Nelson:  
+You know, Waylon handle his, and and not let one guy somewhere handle all our business.
 
 [00:49:22] Art Bell:  
 Yeah, and you know, I think that's why we're only around here for so long because we wouldn't be able to stand it past a certain point,
@@ -870,7 +867,7 @@ Well, there's a movie now that since you brought it up, there's a movie coming o
 Oh, that's great, Willie.
 
 [00:53:49] Art Bell:  
-Oh, no kidding, Willie. Do you like? How do you feel about about about motion pictures, television, that kind of thing?
+Oh, no kidding, Willie. Do you like? How do you feel about motion pictures, television, that kind of thing?
 
 [00:53:59] Willie Nelson:  
 Oh, I enjoy doing it. It's a lot of fun, especially you know if it's something that I think I can do. And if I can't do it, then I'd rather not not even try it.
@@ -2077,7 +2074,7 @@ Yes, sir.
 And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely. Even if you don't like Willie Nelson, you you know dang well you're the coolest guy. I was just wondering, though. what are some of the newer singer songwriters today that you respect or listen to, and and also I want to know want to know a I one of my guys I like a lot who has a lot of respect for you is Steve Earle and if you could say a few words about him.
 
 [01:43:47] Willie Nelson:  
-Well, first of all, yeah, Steve Earle is is is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristofferson is still a young guy so but but the real young guys I really don't know who they are. I don't know who's writing these songs these days.
+Well, first of all, yeah, Steve Earle is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristofferson is still a young guy so but but the real young guys I really don't know who they are. I don't know who's writing these songs these days.
 
 [01:44:10] Caller 19 (Gary):  
 Well, I saw you guys do that on Austin City Limits with Billy Joe Shaver and Kimmy Rhodes, and she was kind of new to me, and I really liked her a lot.
@@ -2526,10 +2523,10 @@ He needs more exposure. Don't. I
 Have a. I. I'll tell you, Willie. I've been fighting with this. I'm a radio guy, and now you know all the TV people. I mean, CNN's coming out here next week. Film a whole show and everything, and it just it gives me the heebie-jeebies. The camera. I don't know how to get over that.
 
 [01:58:59] Willie Nelson:  
-Yeah, I know. I know the feeling. I. There's more mystery to radio, you
+Yeah, I know. I know the feeling. I. There's more mystery to radio, you know.
 
 [01:59:06] Art Bell:  
-Know. Ah, there absolutely is, and I just every time I look at these other talk show hosts who go on television, I say, "Boy, are they making a mistake? And you know they got a good face for radio, and they should stick with it.
+Ah, there absolutely is, and I just every time I look at these other talk show hosts who go on television, I say, "Boy, are they making a mistake? And you know they got a good face for radio, and they should stick with it.
 
 [01:59:22] Willie Nelson:  
 Well, yeah, but there's always temptations, especially when you get as popular as you are. They're going to be firing at you, you know, to have your own daily TV commentary show.

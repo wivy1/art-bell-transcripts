@@ -883,7 +883,7 @@ Well, let me say I don't fault them. I don't think anybody's done anything inten
 Yes,
 
 [01:24:59] Albert Taylor:  
-That's where my robots came in, is because they were capable of recording the same amount, same type of digital or audio tapes or information, and the I was able to collect EVPs with my robots, and they weren't asking any questions. So that told me that this is going on all the time, not necessarily because we have- have asked a question.
+That's where my robots came in, is because they were capable of recording the same amount, same type of digital or audio tapes or information, and the I was able to collect EVPs with my robots, and they weren't asking any questions. So that told me that this is going on all the time, not necessarily because we have asked a question.
 
 [01:25:26] Art Bell:  
 Okay, well now you have to back up again. So you built robots to collect EVPs. Is that the bottom line?

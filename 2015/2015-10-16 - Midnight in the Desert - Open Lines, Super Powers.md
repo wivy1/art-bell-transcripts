@@ -180,37 +180,37 @@ No, because I had already crafted my alternate religion. I can very much see, th
 [00:23:25] Art Bell:  
 All right. Well, don't start praying to the megastructures. That's all I ask. Stay centered. Let's go. Ah ha ha ha. Let's go to the superpower line. Hello there. You're on the air.
 
-[00:23:42] Caller 4:  
+[00:23:42] Caller 4 (The Gestalt):  
 Hey, Art. How are you?
 
 [00:23:44] Art Bell:  
 I'm doing okay. Do you really, sir, have a superpower?
 
-[00:23:51] Caller 4:  
+[00:23:51] Caller 4 (The Gestalt):  
 What is the definition of a superpower? Because
 
 [00:23:54] Art Bell:  
 Well, I gave sort of a loose definition. I gave.
 
-[00:23:57] Caller 4:  
+[00:23:57] Caller 4 (The Gestalt):  
 Well, I don't fly through the sky and
 
 [00:24:00] Art Bell:  
 Well then, why-
 
-[00:24:01] Caller 4:  
+[00:24:01] Caller 4 (The Gestalt):  
 I can't, you know, I can't hit the concrete and create a crater.
 
 [00:24:05] Art Bell:  
 What can you do? What can you do?
 
-[00:24:09] Caller 4:  
+[00:24:09] Caller 4 (The Gestalt):  
 This goes out to the DM Talk hashtag. I'm the Gestalt.
 
 [00:24:14] Art Bell:  
 Well, that's just a shout out, man. Come on, if you don't have a superpower, I'm going to eject you like yesterday's mail.
 
-[00:24:21] Caller 4:  
+[00:24:21] Caller 4 (The Gestalt):  
 No, well, okay. Let me tell you something.
 
 [00:24:25] Art Bell:  
