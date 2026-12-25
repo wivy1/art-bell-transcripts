@@ -1902,7 +1902,7 @@ Yes, I'm simply saying that no society, no society can allow violent protest. We
 The fact is that the ultimate authority over this country is the people itself.
 
 [02:27:42] Art Bell:  
-All right, sir, you're going to have to get you're going to have to get close to your phone and speak up real loud, or we're not going to be able to hear you. Okay.
+All right, sir, you're going to have to get close to your phone and speak up real loud, or we're not going to be able to hear you. Okay.
 
 [02:27:49] Caller 19 (David):  
 Okay. The ultimate authority over this country is not the government. It's the people itself.
