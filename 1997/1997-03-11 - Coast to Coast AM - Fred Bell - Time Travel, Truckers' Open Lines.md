@@ -3148,7 +3148,7 @@ Yes, sir.
 Yeah, I have a couple of questions. First of all, I thoroughly enjoyed your show on Hale-Bopp with Doctor Alan Hale.
 
 [02:38:12] Art Bell:  
-Yes. Are are you a trucker?
+Yes. Are you a trucker?
 
 [02:38:14] Caller 35 (Rob):  
 Yes, definitely.
@@ -3226,7 +3226,7 @@ Hey.
 John in Colorado.
 
 [02:39:56] Art Bell:  
-How how are you doing, John?
+How are you doing, John?
 
 [02:39:58] Caller 38 (John):  
 Great, great. Just making another run, doing it five nights a week.
@@ -3247,7 +3247,7 @@ What that? We're not glued to what?
 The truckers network, so called.
 
 [02:40:19] Caller 38 (John):  
-No, no, no, no, no. There's nothing on there that'll keep you awake. At least with your your show, you know, we have something to think about, keep us awake all night, get us to our terminals.
+No, no, no, no, no. There's nothing on there that'll keep you awake. At least with your show, you know, we have something to think about, keep us awake all night, get us to our terminals.
 
 [02:40:30] Art Bell:  
 I appreciate the call, my friend. Thank you. And you truckers might call the broadcasters, the stations, you know that you listen to, and let them know what I'm proving right now. Wildcard line, you're on the air.
@@ -3322,7 +3322,7 @@ Yeah. Yeah, I can tell. I can tell you're in a truck.
 Oh yeah. Yeah, I had turned everything off. But I've been listening well for about three, four years now. I've been out here for nine, just driving at night. But you got a good show there.
 
 [02:41:47] Art Bell:  
-Well, would would you think that we can get to more truckers right here, or do you think the Truckers Network get them?
+Well, would you think that we can get to more truckers right here, or do you think the Truckers Network get them?
 
 [02:41:54] Caller 40 (Roger):  
 All right here. I don't even know Truckers Network. You ever heard it?
