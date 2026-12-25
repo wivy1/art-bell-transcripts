@@ -2198,7 +2198,7 @@ He pioneered a theory that our brains actually use quantum mechanics to generate
 I'd love to.
 
 [03:09:40] Caller 15:  
-I first read about him in ’94, but you know, they replayed last weekend the the Brain Doctor show, and I really enjoyed that show. By the way,
+I first read about him in ’94, but you know, they replayed last weekend the Brain Doctor show, and I really enjoyed that show. By the way,
 
 [03:09:49] Art Bell:  
 thank you.

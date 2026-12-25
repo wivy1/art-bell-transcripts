@@ -628,7 +628,7 @@ So obviously, there is an emotional, subjective, psychological, qualitative comp
 Right?
 
 [01:00:37] Richard C. Hoagland:  
-And we'll all make our own decisions. And we walk out of the studio, obviously with ABC, you know, in our corner because the the host at one point said, "Look, Dr. French, why don't you just do what these guys want? If they're all crazy, we'll all go home."
+And we'll all make our own decisions. And we walk out of the studio, obviously with ABC, you know, in our corner because the host at one point said, "Look, Dr. French, why don't you just do what these guys want? If they're all crazy, we'll all go home."
 
 [01:00:50] Art Bell:  
 Yeah,

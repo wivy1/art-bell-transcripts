@@ -1245,7 +1245,7 @@ Now there are, however, unusually different properties for UHF transmissions.
 Sure.
 
 [02:02:52] Richard C. Hoagland:  
-In the in the good old days, and you and I are old enough to remember that there used to be VHF television.
+In the good old days, and you and I are old enough to remember that there used to be VHF television.
 
 [02:02:58] Art Bell:  
 Right. That's well. There still is.
