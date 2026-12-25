@@ -2255,7 +2255,7 @@ I've got you.
 There are many people out there without computers. Is there a way they can reach you?
 
 [03:06:57] John E. Haaland:  
-Yes, we've got our our our fax line.
+Yes, we've got our fax line.
 
 [03:07:04] Art Bell:  
 All right.

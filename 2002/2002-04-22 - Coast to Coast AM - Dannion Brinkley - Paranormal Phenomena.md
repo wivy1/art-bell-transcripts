@@ -1521,7 +1521,7 @@ Next twenty-five years.
 Chernobyl
 
 [01:42:23] Dannion Brinkley:  
-And. And listen, what I did is what I'm doing is dannion dot com, the thing that when people come on your your website that goes to mine.
+And. And listen, what I did is what I'm doing is dannion dot com, the thing that when people come on your website that goes to mine.
 
 [01:42:30] Art Bell:  
 Right.
@@ -2804,7 +2804,7 @@ I'm in Austin, Texas. This is Eric.
 Yes, Eric.
 
 [03:13:57] Caller 19 (Eric):  
-Hi. How you doing? Welcome back. By the way, also that that automation system is an ENCO system, isn't it?
+Hi. How you doing? Welcome back. By the way, also that automation system is an ENCO system, isn't it?
 
 [03:14:05] Art Bell:  
 I beg your pardon.

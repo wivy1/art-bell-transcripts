@@ -2170,7 +2170,7 @@ Well, it says here that what was it? Robert Mayer, the state information officer
 Holy mackerel! All right, we'll get a link to that. Thank you very much.
 
 [03:15:29] Caller 17:  
-Welcome, and I'll, I'll, if I find it, I'll cut and paste it and send it to you on your email.
+Welcome, and I'll, if I find it, I'll cut and paste it and send it to you on your email.
 
 [03:15:34] Art Bell:  
 Please do that. Thank you. And of course, best thing for us to do without violating any copyright is to get a direct link and put that up. Boy, I don't know, John. I. and this is from the first world that says it's prepared. Yeah, I really vacillate between, and this is honest, between thinking there's going to be almost nothing that's going to happen, and that we're going to have some real, real problems. And I, I don't know what it's going to be. Honestly, I don't.
