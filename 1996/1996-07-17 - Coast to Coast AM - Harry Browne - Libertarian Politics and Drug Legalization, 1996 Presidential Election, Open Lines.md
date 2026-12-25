@@ -14,7 +14,7 @@ Now, I think we're going back to let's see what area code this is. Area code two
 Good morning, Art.
 
 [00:09:22] Art Bell:  
-Good morning to you. It's a pleasure to have you back on the program again, Harry. You were one of the contenders for the nomination, and I guess it it wasn't much of a contest, was it?
+Good morning to you. It's a pleasure to have you back on the program again, Harry. You were one of the contenders for the nomination, and I guess it wasn't much of a contest, was it?
 
 [00:09:38] Harry Browne:  
 Well, the Libertarian Party convention was the weekend before last. It was a very exciting experience as people who got on C-SPAN probably got some glimmer of

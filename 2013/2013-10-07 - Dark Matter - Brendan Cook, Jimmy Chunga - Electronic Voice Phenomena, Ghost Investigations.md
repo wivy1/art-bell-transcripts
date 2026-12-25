@@ -2797,7 +2797,13 @@ Really?
 Yeah, and the other way around. If it's a fairly benign entity and harmless, and just kind of interested in you, it's cooler. Yeah.
 
 [03:10:16] Art Bell:  
-Wow. Okay. Dark Matter, you're on the air with GIS. Hi. Hello. Hello. Yes.
+Wow. Okay. Dark Matter, you're on the air with GIS.
+
+[03:10:20] Caller 7:  
+Hi. Hello.
+
+[03:10:23] Art Bell:  
+Hello. Yes.
 
 [03:10:25] Caller 7:  
 Yes. My question is, you guys are talking a lot of about like the EVPs and stuff like that. My question is like the physical. Like, have you guys had anything physically happen to you and Aiko? Yeah, like that.

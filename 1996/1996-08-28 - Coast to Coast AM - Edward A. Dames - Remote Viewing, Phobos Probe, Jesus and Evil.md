@@ -806,10 +806,10 @@ That's correct, and you'll notice what happened to the wheat crop in the United 
 It's true, and all through the Midwest, of course, the wheat it's been devastated. All right, Major, hold on, we'll be right back to you. My guest is Major Ed Dames, and we are talking about things that have been, are now, and may yet be. I
 
 [01:15:07] Ross Mitchell:  
-This is the CBC Radio
+This is the CBC Radio Network.
 
 [01:15:13] Art Bell:  
-Network. I was just thinking about this, Major. About a hundred years ago, they would have burned you at the stake.
+I was just thinking about this, Major. About a hundred years ago, they would have burned you at the stake.
 
 [01:15:20] Edward A. Dames:  
 I've been burned pretty badly.

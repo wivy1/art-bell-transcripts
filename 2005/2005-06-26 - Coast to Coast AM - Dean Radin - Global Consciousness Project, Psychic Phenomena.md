@@ -143,7 +143,13 @@ Perhaps, sir, it is the reincarnated collective soul of all those you killed whi
 No, sir, I've killed very little. I'm a sustenance, subsistence.
 
 [00:15:41] Art Bell:  
-Well, I don't know what to tell you. Maybe, as you say, perhaps somebody in the audience will be able to say what that means. If, in fact, it means, well, it does sound like it means something. Actually, I'd be very careful. West of the Rockies, you're on the air. Hello. Hello. Hello. Turn your radio off, please.
+Well, I don't know what to tell you. Maybe, as you say, perhaps somebody in the audience will be able to say what that means. If, in fact, it means, well, it does sound like it means something. Actually, I'd be very careful. West of the Rockies, you're on the air. Hello.
+
+[00:15:55] Caller 3 (Bill):  
+Hello. Hello.
+
+[00:15:56] Art Bell:  
+Turn your radio off, please.
 
 [00:15:58] Caller 3 (Bill):  
 Yes.
@@ -560,7 +566,10 @@ Yes.
 Talk about consciousness tonight. I've tried to get this word off before, but I've always had to call during a break or something. Ask him if they've ever done any type of studies or ponderous studies having to do with what would happen if the world's con- the whole world if they were all conscious at the same time, or if the whole world was you know asleep or unconscious at the same time? What would that have to do with like how would that affect reality? You know, they say reality is based on what our consciousness is. You know, I've heard that you know through like Buddhist teachings and things like that that everything we perceive around us is you know based through consciousness. And I'm wondering if what would happen like if everybody on the whole planet was awake at the same time, or what would happen if everybody was asleep at the same time?
 
 [00:36:32] Art Bell:  
-Maybe absolutely nothing. I mean, that's a fascinating question because if there's nobody to observe, nobody at all to observe ongoing reality, then is it actually ongoing, or does the simple fact of observation propel it into action? Interesting question. Wildcard line, you're on the air. Hello. Hello.
+Maybe absolutely nothing. I mean, that's a fascinating question because if there's nobody to observe, nobody at all to observe ongoing reality, then is it actually ongoing, or does the simple fact of observation propel it into action? Interesting question. Wildcard line, you're on the air. Hello.
+
+[00:36:58] Caller 14:  
+Hello.
 
 [00:36:59] Caller 14:  
 Hello, Mister Bell.

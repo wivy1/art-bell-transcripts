@@ -1825,7 +1825,13 @@ Do you know Uri that there was once a book written about something like this? It
 Yes.
 
 [02:23:52] Art Bell:  
-A wild card line. You're on the air with Uri Geller. Hi. Hello.
+A wild card line. You're on the air with Uri Geller.
+
+[02:23:54] Caller 8 (Janice):  
+Hi.
+
+[02:23:56] Art Bell:  
+Hello.
 
 [02:23:57] Caller 8 (Janice):  
 Hello.

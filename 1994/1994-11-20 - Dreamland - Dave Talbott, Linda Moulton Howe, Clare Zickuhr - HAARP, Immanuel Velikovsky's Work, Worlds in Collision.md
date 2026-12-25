@@ -578,7 +578,13 @@ All right. Thank you. In other words, in other words, Dave, if you're working fr
 I will indeed consider any relevant information that is passed on to me, and I do have an interest personally in these other subjects, and will always try to keep an open mind on them. The area of my own research has been on historical material, as I've said. So, I just find these other dimensions fascinating, and would like to know more.
 
 [01:06:33] Art Bell:  
-Well, in pictographs and, or even in mythology, Dave, there's a great deal suggested about extraterrestrial visits or visitors from elsewhere in very ancient times, and so maybe there is some sort of connection. On the first time caller line, you're on the air with Dave Talbott. Hi. Hi.
+Well, in pictographs and, or even in mythology, Dave, there's a great deal suggested about extraterrestrial visits or visitors from elsewhere in very ancient times, and so maybe there is some sort of connection. On the first time caller line, you're on the air with Dave Talbott.
+
+[01:06:52] Caller 6 (Dick):  
+Hi.
+
+[01:06:52] Art Bell:  
+Hi.
 
 [01:06:53] Caller 6 (Dick):  
 This is Dick. I'm calling from Reno.

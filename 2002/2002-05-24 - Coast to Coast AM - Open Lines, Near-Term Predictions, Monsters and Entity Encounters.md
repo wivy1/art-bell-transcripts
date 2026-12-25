@@ -688,7 +688,13 @@ Going up from seventeen to nineteen thousand feet to pushing up towards as high 
 All right, I think I've got it. That there'll be that's a very interesting prediction. Now you know what? I don't know a whole lot about the geology of the Antarctic. Do you? Other than as he pointed out, there's a lot of ice there. But if they had something that approached a ten magnitude at the Antarctic, everything could potentially break apart down there. Boy, talk about an instantly catastrophic event. Now there, there's one to look at for six weeks. Oh, that would be catastrophic, all right. Most of the ice, probably of the continent, with the ten would slide into the water. World water levels, like you know, a big fat guy jumping into the bathtub. Well, that's the effect. You get the idea.
 
 [00:56:44] Art Bell:  
-West of the Rockies, you're on the air. Hello. Hello. Hi.
+West of the Rockies, you're on the air. Hello.
+
+[00:56:46] Caller 8:  
+Hello.
+
+[00:56:47] Art Bell:  
+Hi.
 
 [00:56:47] Caller 8:  
 Oh, it's me.

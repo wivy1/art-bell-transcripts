@@ -239,7 +239,7 @@ Oh yes,
 And I-I think I saw a friend of his in the town I'm staying. And, but you know, I just wanted to ask you also. It's an honor speaking with you, but would you accept my apology?
 
 [00:34:48] Art Bell:  
-Well, of course I would. Yes, you-you wrote some,
+Well, of course I would. Yes, you wrote some,
 
 [00:34:51] Caller 6 (Edna P. Pringle):  
 Yes,
@@ -842,7 +842,7 @@ Tom, you'll never know. I have quoted Brookings to the point of nausea. You know
 Certainly, we believe it's certainly still a factor, but the other factor is is that you said the perpetuation of a lie. We think it's those two.
 
 [01:37:24] Art Bell:  
-Well, maybe I I'm not sure that religious institutions would crumble. I'm sure there'd be some shaking going on, but I don't see them as crumbling. You know, unless the real truth includes, you know, some kind of information. For example, that telepathically someone was told that they are our makers. You know, something of that magnitude could could certainly cause a collapse.
+Well, maybe I'm not sure that religious institutions would crumble. I'm sure there'd be some shaking going on, but I don't see them as crumbling. You know, unless the real truth includes, you know, some kind of information. For example, that telepathically someone was told that they are our makers. You know, something of that magnitude could could certainly cause a collapse.
 
 [01:37:52] Tom Carey:  
 Yeah, something like that.
@@ -1274,7 +1274,7 @@ That's correct? Yes, he's had some health problems and he's not going to make it
 Great guy. We've talked to him often, and his story is...
 
 [02:04:49] Art Bell:  
-I I'll tell you what. Why don't we ask since since we got his son on the line? Why don't we ask what your dad told you?
+I'll tell you what. Why don't we ask since we got his son on the line? Why don't we ask what your dad told you?
 
 [02:04:57] Caller 8 (John):  
 Well, he didn't talk about it. He was like all those other fellows. Nobody talked until 1989, and all of a sudden it broke. I was watching television one night and saw my dad on TV, and I went, "My God!" And I called him and I said, "What in the world is this?" And he laid it out to me and told me he had stood with Colonel Blanchard and watched them load the wreckage and told me what it looked like and said it was nothing none of them had ever seen before. And my dad was a pilot; he just happened to be the operations officer that night. They all traded jobs so everybody would know each other's job, you know. And he was a pilot. And
@@ -1649,7 +1649,7 @@ All right, David, we'll take it from there. We'll we'll certainly verify that or
 Yes, I've heard the part about the manual. I used to know the name, but I can't recall it right now.
 
 [02:31:42] Art Bell:  
-He makes a good point. It would be it would be regarded probably as a fire, flickering orange, and so they might be the first responders. Interesting, that would be in the manual.
+He makes a good point. It would be regarded probably as a fire, flickering orange, and so they might be the first responders. Interesting, that would be in the manual.
 
 [02:31:54] Tom Carey:  
 Yes, and I I did see that. I don't recall what the manual's called. I think it has some sort of acronym.

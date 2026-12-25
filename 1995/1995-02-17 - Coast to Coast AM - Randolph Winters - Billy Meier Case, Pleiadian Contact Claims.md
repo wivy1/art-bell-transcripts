@@ -750,7 +750,13 @@ Most of his life, he had been challenged by the Pleiadians to try to figure it o
 Okay, thanks a lot.
 
 [01:01:26] Art Bell:  
-All right, thank you very much for the call. Yeah, good calls. On the first-time caller line, you're on the air with Randolph Winters. Hi. Hello. Hello.
+All right, thank you very much for the call. Yeah, good calls. On the first-time caller line, you're on the air with Randolph Winters. Hi.
+
+[01:01:33] Randolph Winters:  
+Hello.
+
+[01:01:34] Art Bell:  
+Hello.
 
 [01:01:34] Caller 4:  
 I have a question in regards to the Roswell incident.

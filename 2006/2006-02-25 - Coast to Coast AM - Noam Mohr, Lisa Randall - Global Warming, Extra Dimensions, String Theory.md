@@ -1913,7 +1913,13 @@ So you think there will be then a big difference?
 Yeah, we're measuring different frequencies. So yes, there will be a big difference from my perspective.
 
 [02:22:47] Art Bell:  
-All right, international line, you're on the air with Professor Randall. Hi. Whoops, got to push the button. Hi, now you're on the air. Hello.
+All right, international line, you're on the air with Professor Randall.
+
+[02:22:50] Caller 11:  
+Hi.
+
+[02:22:52] Art Bell:  
+Whoops, got to push the button. Hi, now you're on the air. Hello.
 
 [02:22:56] Caller 11:  
 Yes. Hello.

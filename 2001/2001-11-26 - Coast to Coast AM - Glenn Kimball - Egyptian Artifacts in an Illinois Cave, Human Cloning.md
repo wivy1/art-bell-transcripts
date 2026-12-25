@@ -192,7 +192,13 @@ Okay. Anything else?
 That's it.
 
 [00:18:41] Art Bell:  
-That's it. All right. Well, then you're on your way. East of the Rockies, you're on the air. Good morning. Hello. Going once.
+That's it. All right. Well, then you're on your way. East of the Rockies, you're on the air. Good morning.
+
+[00:18:46] Caller 3 (Nancy):  
+Hello.
+
+[00:18:47] Art Bell:  
+Going once.
 
 [00:18:48] Caller 3 (Nancy):  
 Yes.

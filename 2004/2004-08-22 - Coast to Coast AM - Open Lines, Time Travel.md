@@ -267,7 +267,13 @@ All right. Well,
 Hold on. There's two. There's two more experiences.
 
 [00:52:18] Art Bell:  
-Okay. Well, we're not going to have time for two more, but that one will do. That's all right. That's just fine. Thank you very much. It's- I don't think it can be argued. They are here. There, there's something here. Period. There's something here, and too many million Americans have seen these things for it not to be so. They are here. The only remaining questions are, who knows about it? Have there been deals cut? What is their intent? That's a big one. Remember, we were talking about that last night. Intent is a big part of any warfare that you conduct or are forced to conduct. The intent of your enemy, as well as, of course, the capability. So, we know so little. All we know is they are here. Anybody who has listened to this show for years now knows they're here, but what is their intent? Why are they here? Why are they watching us? And what's in it for them? What's in it for us? All those kinds of questions we cannot begin to answer. First time caller line, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air. Hi. Hello. Yes, hello.
+Okay. Well, we're not going to have time for two more, but that one will do. That's all right. That's just fine. Thank you very much. It's- I don't think it can be argued. They are here. There, there's something here. Period. There's something here, and too many million Americans have seen these things for it not to be so. They are here. The only remaining questions are, who knows about it? Have there been deals cut? What is their intent? That's a big one. Remember, we were talking about that last night. Intent is a big part of any warfare that you conduct or are forced to conduct. The intent of your enemy, as well as, of course, the capability. So, we know so little. All we know is they are here. Anybody who has listened to this show for years now knows they're here, but what is their intent? Why are they here? Why are they watching us? And what's in it for them? What's in it for us? All those kinds of questions we cannot begin to answer. First time caller line, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air.
+
+[00:53:39] Caller 5 (Bob):  
+Hi. Hello.
+
+[00:53:42] Art Bell:  
+Yes, hello.
 
 [00:53:43] Caller 5 (Bob):  
 Wow.

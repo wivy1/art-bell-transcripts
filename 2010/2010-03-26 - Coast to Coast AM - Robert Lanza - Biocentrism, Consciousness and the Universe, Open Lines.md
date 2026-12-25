@@ -931,7 +931,13 @@ That's-
 And the creator created all three.
 
 [02:13:22] Art Bell:  
-Well, certainly there. I think there was not time. I have no argument with that because we had no way to measure one object's movement versus another, so there couldn't have been time. Certainly, there could have been space. There could have been empty space. Maybe there was a universe of empty space. We have no way of knowing that that did not exist. It's an interesting question, but time, time could not have existed until we had mass, and of course, with mass, you get gravity. Let's go west of the Rockies and say good morning. You're on the air. Good morning. Hello. Yes. Good morning.
+Well, certainly there. I think there was not time. I have no argument with that because we had no way to measure one object's movement versus another, so there couldn't have been time. Certainly, there could have been space. There could have been empty space. Maybe there was a universe of empty space. We have no way of knowing that that did not exist. It's an interesting question, but time, time could not have existed until we had mass, and of course, with mass, you get gravity. Let's go west of the Rockies and say good morning. You're on the air.
+
+[02:14:02] Caller 12:  
+Good morning.
+
+[02:14:03] Art Bell:  
+Hello. Yes. Good morning.
 
 [02:14:05] Caller 12:  
 Oh well, it's really a pleasure to talk to you, Art, longtime listener, and it's great to be talking to the master.

@@ -203,7 +203,13 @@ You know, let me think about that. Do I believe that? You know, I wouldn't make 
 Oh yeah, I think it's really building the undercurrents and you know the media, the television. It's really in our collective unconscious now. I think.
 
 [00:17:37] Art Bell:  
-That's true. I so I don't know anything else to say. I'm sorry. That's it. I can't give you a prediction. I'm not a prophet. Would I like it? I would love it. I really would love it if we could contact. Even if we could just contact another civilization. Forget the spaceships landing for a moment and aliens here, whether that is or is not. Simply contact with another civilization would be really cool to know about while I'm still on this Earth. How do you feel about that? Even if it was light years away, Jodie Foster like received. You know, the radio telescopes suddenly begin getting a signal from somewhere out there. Wildcard line, you're on the air. Hi. Right now. Yes, on the air now. Turn your radio off first. Off. Okay, fire away.
+That's true. I so I don't know anything else to say. I'm sorry. That's it. I can't give you a prediction. I'm not a prophet. Would I like it? I would love it. I really would love it if we could contact. Even if we could just contact another civilization. Forget the spaceships landing for a moment and aliens here, whether that is or is not. Simply contact with another civilization would be really cool to know about while I'm still on this Earth. How do you feel about that? Even if it was light years away, Jodie Foster like received. You know, the radio telescopes suddenly begin getting a signal from somewhere out there. Wildcard line, you're on the air.
+
+[00:18:25] Caller 5:  
+Hi. Right now.
+
+[00:18:27] Art Bell:  
+Yes, on the air now. Turn your radio off first. Off. Okay, fire away.
 
 [00:18:32] Caller 5:  
 I was just wondering. You keep lately you've been mentioning about the pictures from Mars.

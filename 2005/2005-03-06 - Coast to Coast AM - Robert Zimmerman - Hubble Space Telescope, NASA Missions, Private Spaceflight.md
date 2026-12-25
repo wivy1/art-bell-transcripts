@@ -587,7 +587,19 @@ Uh huh.
 All the pictures of things that I had found, and I like to find out if I'm really right in what I have found that alien dead body in the city square, or if it's a statue. It could be a statue that has fallen over.
 
 [00:38:41] Art Bell:  
-Well, okay, sir. I wouldn't have any way of confirming for you, of course, what it is or isn't. That would be up to Richard C. Hoagland. So you're going to have to await a reply from him. But I can assure you that if what you sent Richard actually looked like an alien dead body, he'd be hot on the case, would be my guess. First-time caller line, you're on the air. Hello. Wait a minute. I didn't push the button. Now you're on the air. Hello. Hello there.
+Well, okay, sir. I wouldn't have any way of confirming for you, of course, what it is or isn't. That would be up to Richard C. Hoagland. So you're going to have to await a reply from him. But I can assure you that if what you sent Richard actually looked like an alien dead body, he'd be hot on the case, would be my guess. First-time caller line, you're on the air.
+
+[00:39:03] Caller 14 (John):  
+Hello.
+
+[00:39:05] Art Bell:  
+Wait a minute. I didn't push the button. Now you're on the air.
+
+[00:39:07] Caller 14 (John):  
+Hello.
+
+[00:39:09] Art Bell:  
+Hello there.
 
 [00:39:10] Caller 14 (John):  
 John from Boise, Idaho.

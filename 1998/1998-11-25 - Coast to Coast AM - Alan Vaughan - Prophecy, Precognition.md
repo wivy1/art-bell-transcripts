@@ -169,10 +169,10 @@ Wow, I know it is an amazing radio. Here, a couple of days ago, I asked for some
 Yeah, I understand that. But anyhow, have a happy Thanksgiving.
 
 [00:28:01] Art Bell:  
-Thank you, and good morning. What's going on here? Two in a row. People are going to think it's a setup. It's not. This radio is an astounding radio. This new CCRadio. It's you know, it's taking everybody by storm. And well, it should. This radio, literally, you know, when you say it hears radio stations that other radios don't even know are there, that's not brag. That's fact. East of the Rockies, you're on the air. Hi. Hello.
+Thank you, and good morning. What's going on here? Two in a row. People are going to think it's a setup. It's not. This radio is an astounding radio. This new CCRadio. It's you know, it's taking everybody by storm. And well, it should. This radio, literally, you know, when you say it hears radio stations that other radios don't even know are there, that's not brag. That's fact. East of the Rockies, you're on the air. Hi.
 
 [00:28:34] Caller 3:  
-Hello.
+Hello. Hello.
 
 [00:28:35] Art Bell:  
 Hi. Extinguish your radio, please.
@@ -2169,7 +2169,7 @@ But when it comes down to extraordinary human functioning, though, we go way bey
 [02:48:45] Art Bell:  
 Quite correct. All right, east of the Rockies, you're on the air with Dr. Alan Vaughan. Hi. Hello.
 
-[02:48:51] Caller 11 (Vince):  
+[02:48:51] Alan Vaughan:  
 Hello.
 
 [02:48:51] Art Bell:  

@@ -220,7 +220,7 @@ Congratulations!
 Thanks, Art.
 
 [00:25:38] Art Bell:  
-Take care, my friend. I don't follow college football. I don't know why. I really don't know why. Why would that be? I really like football, but I like NFL football, and college football is just not the same. And I know there are a lot of people out there who feel that way about college football. With regard to the NFL, they they don't like the NFL at all. To them, real football is the college stuff. Well, to me, real football is the NFL stuff. The real bone crunching realities occur right there in the NFL, but you know that's a Ford, Chevy, IBM, Mac argument, and I'm being generous when I throw IBM and Mac into it. Wildcard line, you're on the air. Hello.
+Take care, my friend. I don't follow college football. I don't know why. I really don't know why. Why would that be? I really like football, but I like NFL football, and college football is just not the same. And I know there are a lot of people out there who feel that way about college football. With regard to the NFL, they don't like the NFL at all. To them, real football is the college stuff. Well, to me, real football is the NFL stuff. The real bone crunching realities occur right there in the NFL, but you know that's a Ford, Chevy, IBM, Mac argument, and I'm being generous when I throw IBM and Mac into it. Wildcard line, you're on the air. Hello.
 
 [00:26:30] Caller 5 (Waldron):  
 Hi there. I got a. I got something for Art to listen to.

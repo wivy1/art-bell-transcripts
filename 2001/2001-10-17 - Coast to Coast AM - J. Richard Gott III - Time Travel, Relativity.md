@@ -152,10 +152,10 @@ It is indeed. God, it's good to be here. You may have noticed that I make music 
 All right. One quick announcement. I should have said this earlier regarding snail mail. No more snail mail. That's one effect all of this is having on me now, for obvious reason. My wife opens my mail, and then she constructs a pile of mail for me to consider. But because of the mass amount of mail that we get, we get mail many bins at a time. You know what a bin is like-a bin of mail, thousands of letters and packages. Now, obviously, because I'm national media, there is so you know there's some risk involved. Fortunately, we were so backed up with our mail that since September 11th, we haven't opened anything. Thank God, we've got it all, and we're going to first of all, we're going to refuse any future mail TFN till further notice. Secondly, regarding the mail we have, I don't know how we're going to dispose of it now. Maybe the authorities would like to come take a look, because there could well be something in our mail. But if there is, I'm not going to allow my wife to find it, nor am I going to go searching for it myself. But we have just kept the mail; we have it all since 9/11. It wouldn't surprise me. As a matter of fact, as I said earlier, it would not surprise me, but that the attack is much wider than we know right now, with regard to the cases, we know about the high-profile cases of anthrax. I think it's been a larger attack, and it wouldn't surprise me. But my mail contains some, and I'm not going to go find it. Nor am I sure as hell not to let my wife go find it. So, we have the mail. Some authority wants to come and go through it. They're welcome to it. Otherwise, we're going to have to decide what to do with it. With regard to future mail, we're not going to accept it for obvious reasons. Mail is nice. It's not worth dying for. So that's that. And if you want to reach me, best way is email `artbell@mindspring.com`. That's artbell, A-R-T-B-E-L-L, at `mindspring.com`. First time caller line. You are on the air. Hello.
 
 [00:23:12] Caller 4:  
-Hello.
+Hello. Hello.
 
 [00:23:13] Art Bell:  
-Hello. Yes. Yes. Hello.
+Yes. Yes. Hello.
 
 [00:23:15] Caller 4:  
 Man, Art, how's it going?

@@ -2062,7 +2062,10 @@ Do me a friend and do me a favor and tell your friends.
 I will definitely do that.
 
 [02:09:34] Art Bell:  
-That'd be like doing me a friend. All right, thank you very very much for calling and take care, all the way from Japan. Wow. Okay. It's hard to know where to go, but Scott is my guy, and that's where I'm going. Scott, hi. Hello, Scott. Yes.
+That'd be like doing me a friend. All right, thank you very very much for calling and take care, all the way from Japan. Wow. Okay. It's hard to know where to go, but Scott is my guy, and that's where I'm going. Scott, hi. Hello, Scott.
+
+[02:09:53] Caller 11 (Don):  
+Yes.
 
 [02:09:54] Caller 11 (Don):  
 Hey, this is Don. Actually, I'm using Scott's computer.

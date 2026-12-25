@@ -333,7 +333,10 @@ That would be that. That's definitely imaginable. Why do you believe that you kn
 Well, this has been ongoing for probably since about oh, probably been about 14 years, and I don't know, maybe before that. I saw some objects, and then from that point on, from the objects in the sky, there were beings that would come and they would talk to me. They would come into the house, and they were peaceful. They were peaceful beings, but they did warn that there are beings that do wish to do harm to people because they're warlike, and that's where I got it from.
 
 [00:27:01] Art Bell:  
-Straight from the alien beak, then. All right, well, I very much appreciate your call, and that's going to confuse the issue a little bit, isn't it? That really is going to confuse the issue because that is imaginable, isn't it? That we are the prize, the Earth is the prize. Is the Earth inhabited with all these crawling things a prize, or is it just the Earth? I wonder. Wildcard line, you're on the air. Good morning. Hello.
+Straight from the alien beak, then. All right, well, I very much appreciate your call, and that's going to confuse the issue a little bit, isn't it? That really is going to confuse the issue because that is imaginable, isn't it? That we are the prize, the Earth is the prize. Is the Earth inhabited with all these crawling things a prize, or is it just the Earth? I wonder. Wildcard line, you're on the air. Good morning.
+
+[00:27:32] Caller 4 (Vicky):  
+Hello.
 
 [00:27:33] Caller 4 (Vicky):  
 Hello.
@@ -1108,7 +1111,13 @@ Well, thank you and take care. That's what we're really trying to discern here w
 Oh, my name is Laura.
 
 [01:37:00] Art Bell:  
-Hello, Laura. How are you doing? Fine. How are you doing, Laura?
+Hello, Laura. How are you doing?
+
+[01:37:02] Caller 10 (Laura):  
+Fine.
+
+[01:37:02] Art Bell:  
+How are you doing, Laura?
 
 [01:37:04] Caller 10 (Laura):  
 I'm all right. Do you hear me?

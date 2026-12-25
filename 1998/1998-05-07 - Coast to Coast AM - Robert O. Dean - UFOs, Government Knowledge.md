@@ -647,7 +647,10 @@ All right.
 I heard of him, and I just wanted to have a look at him.
 
 [00:43:35] Art Bell:  
-All right. Well, there you are. You are on your way. Wildcard line. You're on the air. Hi. Hello.
+All right. Well, there you are. You are on your way. Wildcard line. You're on the air. Hi.
+
+[00:43:40] Caller 8:  
+Hello.
 
 [00:43:41] Caller 8:  
 Yeah, Art.

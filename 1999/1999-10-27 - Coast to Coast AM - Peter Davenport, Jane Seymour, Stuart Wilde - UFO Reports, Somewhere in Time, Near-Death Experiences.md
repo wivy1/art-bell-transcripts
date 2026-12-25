@@ -1706,7 +1706,13 @@ I've got you. Hold on, we'll be right back.
 Funny how you can fall in love with music all over again, again and again. It's like you keep falling in love, and this song, loving for me, and I understand that's plucking of violins you're hearing. I don't know why it hasn't been used in more songs. It's really pretty. Stuart Wilde, we'll be right back.
 
 [02:37:36] Art Bell:  
-Right, Stuart, going down the home stretch. We are, and a lot of people want to talk to you. So let us begin again. First time caller line, you're on the air with Stuart Wilde. Hello. Hello. Hi.
+Right, Stuart, going down the home stretch. We are, and a lot of people want to talk to you. So let us begin again. First time caller line, you're on the air with Stuart Wilde. Hello.
+
+[02:37:50] Caller 6 (Megan):  
+Hello.
+
+[02:37:50] Art Bell:  
+Hi.
 
 [02:37:51] Caller 6 (Megan):  
 Hi. This is Megan. I'm listening to you on WGY, outside of Albany, New York.

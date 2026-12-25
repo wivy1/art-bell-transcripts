@@ -1010,7 +1010,13 @@ Whitewater,
 Yeah, it's almost like there's almost a connection.
 
 [01:32:20] Art Bell:  
-Well, there is. There's water. Yeah. There's water in both of them. Whitewater, Watergate, and the octopus. I am a thirty-four degree octopus, sir. So bear that in mind next time you call me. First degree. First degree. First time calling, you're on the air. Hello. Hello. How are you?
+Well, there is. There's water. Yeah. There's water in both of them. Whitewater, Watergate, and the octopus. I am a thirty-four degree octopus, sir. So bear that in mind next time you call me. First degree. First degree. First time calling, you're on the air. Hello.
+
+[01:32:36] Caller 14:  
+Hello.
+
+[01:32:37] Art Bell:  
+How are you?
 
 [01:32:38] Caller 14:  
 I'm fine.

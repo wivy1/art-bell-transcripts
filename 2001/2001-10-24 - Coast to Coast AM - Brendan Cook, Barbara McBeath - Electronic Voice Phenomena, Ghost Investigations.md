@@ -281,7 +281,13 @@ They hardly have time for this, and I really believe that's why.
 And that just showed me when that it was such a spooky and effect feeling that he was in touch. And I do I've been listening to you for a while, and I think we've gotten away from the one thing that we that I've heard you speak of, and a lot of people is the shadow people.
 
 [00:14:12] Art Bell:  
-Oh well, that listen, sir, that has never gone away. I appreciate your call. Trust me when I say the shadow people have never gone away. I've had no less than half a dozen guests talk about them now. I have had so many thousands of emails about the shadow people I couldn't even begin to tell you. Things, creatures seen just as a sort of a flash in the corner of the eye, and now people beginning to see them head on. Thing is, the majority of my guests that commented on the shadow people didn't think it was good. They really didn't think it was positive. The closest to positive we got, I think, was Ed Dames, who said these are merely shadows of ghosts, which was an interesting theory to be sure. But others who commented seemed to feel these were really negative entities for the most part. West of the Rockies, you are on the air. Good morning. Hello. Going once. Going twice. Well, you went first. First time caller line, you're on the air. Hello. Hi. Yes, turn your radio off, please.
+Oh well, that listen, sir, that has never gone away. I appreciate your call. Trust me when I say the shadow people have never gone away. I've had no less than half a dozen guests talk about them now. I have had so many thousands of emails about the shadow people I couldn't even begin to tell you. Things, creatures seen just as a sort of a flash in the corner of the eye, and now people beginning to see them head on. Thing is, the majority of my guests that commented on the shadow people didn't think it was good. They really didn't think it was positive. The closest to positive we got, I think, was Ed Dames, who said these are merely shadows of ghosts, which was an interesting theory to be sure. But others who commented seemed to feel these were really negative entities for the most part. West of the Rockies, you are on the air. Good morning. Hello. Going once. Going twice. Well, you went first. First time caller line, you're on the air. Hello.
+
+[00:15:22] Caller 3 (John):  
+Hi.
+
+[00:15:22] Art Bell:  
+Yes, turn your radio off, please.
 
 [00:15:24] Caller 3 (John):  
 Yeah, this is John. And I'm south right now. I'm southbound on I-15 toward L.A.

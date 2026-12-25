@@ -1113,7 +1113,10 @@ Well, no, that's follows
 Up on it.
 
 [01:14:03] Art Bell:  
-No, that's right. Thank you very much for the call. That's that's exactly right. And I might have done the same thing. And I might have taken the shot too. I I don't know. I'm not a hunter. I guess I wouldn't have because I wouldn't be out there hunting. But I don't know. To me, the story had you know, Lame and me. It had the ring of truth to it. Now, what I would like to hear from is some hunters. I mean, you guys speak the language. Was this guy? Did he seem to be on the level to you? Sure does make me feel in the middle of this. East of the Rockies, you're on the air. Hello. Hello. Hello.
+No, that's right. Thank you very much for the call. That's that's exactly right. And I might have done the same thing. And I might have taken the shot too. I I don't know. I'm not a hunter. I guess I wouldn't have because I wouldn't be out there hunting. But I don't know. To me, the story had you know, Lame and me. It had the ring of truth to it. Now, what I would like to hear from is some hunters. I mean, you guys speak the language. Was this guy? Did he seem to be on the level to you? Sure does make me feel in the middle of this. East of the Rockies, you're on the air. Hello.
+
+[01:14:46] Caller 15 (Joe):  
+Hello. Hello.
 
 [01:14:47] Caller 15 (Joe):  
 Who's this?

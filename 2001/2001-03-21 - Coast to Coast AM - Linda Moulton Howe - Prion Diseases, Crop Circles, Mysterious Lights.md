@@ -302,7 +302,13 @@ I'm sure you just love hearing about it. Well, what great shape we're in! You kn
 So far, yeah, I just can't wait to see what happens.
 
 [00:33:02] Art Bell:  
-All right, I got a number I've got to try here in a minute. Thanks for the call. All right, this is absolutely excellent. We actually have somebody from the island of Guam. Hello there. Hi. Hi, how are you?
+All right, I got a number I've got to try here in a minute. Thanks for the call. All right, this is absolutely excellent. We actually have somebody from the island of Guam. Hello there.
+
+[00:33:13] Caller 6 (Annie):  
+Hi.
+
+[00:33:14] Art Bell:  
+Hi, how are you?
 
 [00:33:15] Caller 6 (Annie):  
 I'm doing okay. It's a beautiful afternoon. We've got partly cloudy skies, but beautiful blue behind it, and it's clear to see the ocean. Is it? And temperatures, what about 84, 85 degrees?

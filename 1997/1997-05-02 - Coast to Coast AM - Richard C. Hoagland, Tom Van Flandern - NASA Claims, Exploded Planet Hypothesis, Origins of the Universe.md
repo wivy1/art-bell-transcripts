@@ -2464,7 +2464,13 @@ I think. Yeah, here it is. May eighth. May eighth is correct, sir. Do you have a
 No, I have a comment for you, though, Art.
 
 [03:05:31] Art Bell:  
-Well, make that when we've got open lines, if you would, because we've got a guest right now. First time caller line, you're on the air with Richard C. Hoagland. Hi. Hello. Hello.
+Well, make that when we've got open lines, if you would, because we've got a guest right now. First time caller line, you're on the air with Richard C. Hoagland. Hi.
+
+[03:05:39] Caller 12:  
+Hello.
+
+[03:05:40] Art Bell:  
+Hello.
 
 [03:05:40] Caller 12:  
 Yes.

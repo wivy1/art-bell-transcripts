@@ -322,10 +322,10 @@ Yeah, a chip with all these diodes as needles embedded in a matrix.
 All right. Well, all right. I'll accept your prediction, and we'll see if it is demonstrated to me or not. That's a very, very minuscule amount of power, but it is power. Yeah, I've heard of that before. Diodes upon diodes, zillions of diodes, and it would make sense. It would make some sense. It might make more sense if it was orbiting Earth. Remember the great experiment NASA had with their tether, which, by the way, blew off the connection point because there was so much more current than expected. There's really something to be said about power in space. And the big question is how to get it back here. That's the problem. Motion is power, absolutely, and a motion and two bodies, two large bodies moving about each other, generate a very great deal of power, or are able to receive a great deal of power. It depends on how you think about it, I suppose. On the first time caller line, you are on the air. Hello.
 
 [00:38:32] Caller 5:  
-Yeah.
+Yeah. Hi.
 
 [00:38:33] Art Bell:  
-Hi. Hi there.
+Hi there.
 
 [00:38:33] Caller 5:  
 Prediction.

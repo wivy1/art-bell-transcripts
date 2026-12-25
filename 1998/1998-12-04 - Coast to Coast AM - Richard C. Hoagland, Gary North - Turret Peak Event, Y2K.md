@@ -515,7 +515,13 @@ Yeah.
 This is the best chat room on America Online.
 
 [00:29:21] Art Bell:  
-All right, thank you very much. Maybe I'll drop in there later and say hello. You can go to if you're on AOL, go to the keyword and type in Art Bell, my name, and it will take you to the ParaScope area of AOL, and in that area you will find the Grassy Knoll, and the Grassy Knoll. Just click on that, and you'll go there, and you can chat with a whole bunch of people that are now, no doubt, talking about this program and other stuff. First time caller line, you're on the air. Good morning. Hello.
+All right, thank you very much. Maybe I'll drop in there later and say hello. You can go to if you're on AOL, go to the keyword and type in Art Bell, my name, and it will take you to the ParaScope area of AOL, and in that area you will find the Grassy Knoll, and the Grassy Knoll. Just click on that, and you'll go there, and you can chat with a whole bunch of people that are now, no doubt, talking about this program and other stuff. First time caller line, you're on the air.
+
+[00:29:53] Caller 4:  
+Good morning.
+
+[00:29:54] Art Bell:  
+Hello.
 
 [00:29:55] Caller 4:  
 Yeah, hi.
