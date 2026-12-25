@@ -133,7 +133,7 @@ All right. The gal who called, by the way, tells me she has photographs, and she
 Great. Was that [unclear: Iowa's] or Carol Patterson?
 
 [00:12:04] Art Bell:  
-I'm, I'm sorry. Okay. I wouldn't have gotten the names, but, but somebody's doing it. All right.
+I'm, I'm sorry. Okay. I wouldn't have gotten the names, but somebody's doing it. All right.
 
 [00:12:10] Linda Moulton Howe:  
 Well, that's, that's good. And so even while our attention has been out in the solar system, much has been happening on our own planet in these strange other mysteries.
@@ -157,7 +157,7 @@ If you would like to reach Linda Moulton Howe, the way to do it is to write to h
 
 And in a moment, we'll be back with a physicist and author whose name is John Zajac, and I hope I'm getting that correct. It's the first thing we'll ask him about.
 
-Right back to John. Imagine- my, my listener suggests that we particularly ask John about the Great Pyramid. So many people, of course, think the Great Pyramid could only have been built using some sort of alien technology, and Dr. Zajac apparently feels very differently about it. And so we're going to explore why he thinks that's a bunch of rubbish. And so here he is, from somewhere in, I think, Central California. Is that right, John?
+Right back to John. Imagine- my listener suggests that we particularly ask John about the Great Pyramid. So many people, of course, think the Great Pyramid could only have been built using some sort of alien technology, and Dr. Zajac apparently feels very differently about it. And so we're going to explore why he thinks that's a bunch of rubbish. And so here he is, from somewhere in, I think, Central California. Is that right, John?
 
 [00:14:19] John Zajac:  
 San Jose, California.
@@ -386,7 +386,7 @@ The answer is absolutely not. However, that does not stop science from thinking 
 
 Number one is that - no reason to believe that we will see the thing coming at us long less advanced.
 
-Now, with Shoemaker, we saw this a year and a half in advance because it already made one close pass by Jupiter, and we saw that Jupiter's gravity then, you know, said no, you can't keep going and pulled it back in, and so we saw this happening. And the only question for the last year and a half was picking the date. Interestingly, science did not pick a set of dates so far apart. They kept picking July 20th and 21st, which - where I thought was very conspicuous, coincided with 25th landing of the first man on the moon. But as we know, it you know we came in here for almost just about a week from last Saturday know Thursday or Friday of this week. That's right. So so it was spread out further than we probably anticipated. We couldn't tell for sure the size of each of the objects because of their distance and so forth. But we we were standing by ready and waiting because we had a year approximately a year and a half notice of the event because of its last close pass, which indeed caused it to break up into fragments.
+Now, with Shoemaker, we saw this a year and a half in advance because it already made one close pass by Jupiter, and we saw that Jupiter's gravity then, you know, said no, you can't keep going and pulled it back in, and so we saw this happening. And the only question for the last year and a half was picking the date. Interestingly, science did not pick a set of dates so far apart. They kept picking July 20th and 21st, which - where I thought was very conspicuous, coincided with 25th landing of the first man on the moon. But as we know, it you know we came in here for almost just about a week from last Saturday know Thursday or Friday of this week. That's right. So so it was spread out further than we probably anticipated. We couldn't tell for sure the size of each of the objects because of their distance and so forth. But we were standing by ready and waiting because we had a year approximately a year and a half notice of the event because of its last close pass, which indeed caused it to break up into fragments.
 
 The consideration here, though, is is that if we saw three in '89 and that we continue to see close encounters passing by us. In fact, the closest was 1993. We had a piece of space junk, approximately a mile in diameter, perhaps slightly less, come within half the of the Earth to the Moon.
 
@@ -453,10 +453,10 @@ I understand.
 Most most asteroids are found by by amateurs.
 
 [00:41:11] Art Bell:  
-It's an awfully good point, and and you know if it ever happened, all the if there was anybody around to serve up recriminations, they would be saying, "Well then, why didn't the London Observatory see it or something?" And there'd be people like you trying to explain they weren't looking for it.
+It's an awfully good point, and you know if it ever happened, all the if there was anybody around to serve up recriminations, they would be saying, "Well then, why didn't the London Observatory see it or something?" And there'd be people like you trying to explain they weren't looking for it.
 
 [00:41:27] John Zajac:  
-They're not looking for it. No, their budget is to go go find life on distant planets or something. See, see, and and if you know, it was really -
+They're not looking for it. No, their budget is to go go find life on distant planets or something. See, see, and if you know, it was really -
 
 [00:41:35] Art Bell:  
 John, John, John. You got to freeze it right there. We're out of time at the top of the hour. Relax for about six minutes. We'll be right back, Jack, on the CBC Radio Network.
@@ -534,7 +534,7 @@ Could not be done?
 [00:49:19] John Zajac:  
 It's a mathematical impossibility, and we will do that. And it's spine-tingling, but you can't, you can't do it without going from beginning, middle to end.
 
-And if we have just a few minutes before the bottom of the hour, maybe we should close off on this, this connection thing with, with the asteroid, and that is to say the following. You know, one of the nice things about your program is it says, "Let's look at things, let's look at them intelligently, and let's look at all aspects, but let's not put it in a box."
+And if we have just a few minutes before the bottom of the hour, maybe we should close off on this connection thing with the asteroid, and that is to say the following. You know, one of the nice things about your program is it says, "Let's look at things, let's look at them intelligently, and let's look at all aspects, but let's not put it in a box."
 
 [00:49:46] Art Bell:  
 That's right.
@@ -690,7 +690,7 @@ Well, why not?
 Well, okay.
 
 [00:59:45] John Zajac:  
-And then we could start right in and - with the pyramid as soon as we get back and, and do it up right.
+And then we could start right in and - with the pyramid as soon as we get back and do it up right.
 
 [00:59:50] Art Bell:  
 All right, John. Very good. We will do exactly that.
@@ -781,7 +781,7 @@ The Great Pyramid.
 Right through the Great Pyramid. Now, there's only one place on Earth that those lines can, can interconnect. The majority of places that you'd think could be possible would end up being underwater. But for some reason, way before Columbus sailed the ocean blue to prove that he knew where India was- which, of course, he was wrong- but long before anybody could have had a global map, the Great Pyramid ends up sitting right in the center of the longest land parallel and longest line- land meridian. It also does so in such a fashion as to make all four quadrants exactly equal in mass. Very peculiar. How could anyone on planet Earth have distinguished this particular capability and just coincidentally, at the same time, be fortunate enough to find a solid granite mountain beneath it to hold its weight?
 
 [01:08:10] Art Bell:  
-All right. Would, would these facts, John, give, give a poor investigator any clue as to the why of the Great Pyramid? In other words, as you look at these things, these- this coincidence of lines that you've drawn, would it give us any clue as to the why of the pyramid?
+All right. Would these facts, John, give a poor investigator any clue as to the why of the Great Pyramid? In other words, as you look at these things, these- this coincidence of lines that you've drawn, would it give us any clue as to the why of the pyramid?
 
 [01:08:31] John Zajac:  
 No, but it would- it certainly indicate that someone knew something about the Earth in detail that only modern science knows, in terms of center of landmass, height of landmass, etc.

@@ -2094,13 +2094,13 @@ Yes.
 Do you feel that it will be I'm saying soon, within a year or two, that it will be more more comfortable for people like me who I am just an ordinary housewife who have had dramatic experiences and do not speak about them because of ridicule.
 
 [02:18:18] Art Bell:  
-Yes, I I know exactly where you're going, and it really is kind of a good question, Richard. You take a lot of shots. I take a lot of shots. That lady, if she starts telling her stories, is going to take a lot of shots. I I could speak for myself, but I'd rather hear what you say. You take a lot of shots. I mean, the Washington Post, lots of big ones have taken shots at you. You should be riddled with holes by now. I'm sure you are in a way.
+Yes, I know exactly where you're going, and it really is kind of a good question, Richard. You take a lot of shots. I take a lot of shots. That lady, if she starts telling her stories, is going to take a lot of shots. I could speak for myself, but I'd rather hear what you say. You take a lot of shots. I mean, the Washington Post, lots of big ones have taken shots at you. You should be riddled with holes by now. I'm sure you are in a way.
 
 [02:18:43] Richard C. Hoagland:  
 Yeah, I have to be careful when I drink water. I leak all all over the carpet.
 
 [02:18:48] Art Bell:  
-Exactly. How do you keep going? And and are there moments when you get discouraged and depressed, and where you feel like you're fighting an uphill battle that you can't get, you know, you're not going to prevail in.
+Exactly. How do you keep going? And are there moments when you get discouraged and depressed, and where you feel like you're fighting an uphill battle that you can't get, you know, you're not going to prevail in.
 
 [02:19:01] Richard C. Hoagland:  
 Well, you know, this is a very important question because an awful lot of people. How do I do this gently? We we depend so much for our day to day existence, for for the reaffirmation of people around us, and a lot of times I think we pay too much attention to a lot of people that we should not pay that much attention to.
@@ -2164,7 +2164,7 @@ Go ahead. Yes, Sir. Thank you. Is that?
 Is one other quick quote is that a fool blurts out all he knows all at once, but a wise man holds his tongue. Therefore, in listening to your program, you have done so. See, and that by golly, at this time there is certainly time that, like you said, we're ready.
 
 [02:25:23] Art Bell:  
-All right, sir. I appreciate the call. There is another kind of tyranny, though, Richard, and another kind of censorship. even in our supposed free society today, there is a censorship of omission, and there is a tyranny of inaccurate information. So while we have personal freedoms as the world may never have known before, I don't know what good they do you without without information, without real good information. You you have no direction to go, but in a circle.
+All right, sir. I appreciate the call. There is another kind of tyranny, though, Richard, and another kind of censorship. even in our supposed free society today, there is a censorship of omission, and there is a tyranny of inaccurate information. So while we have personal freedoms as the world may never have known before, I don't know what good they do you without without information, without real good information. You have no direction to go, but in a circle.
 
 [02:25:57] Richard C. Hoagland:  
 Art, it's even more basic. When when Ben Franklin was asked by that nameless woman after the Continental Congress, you know, in Philadelphia, what kind of a government we had, and he said to her, " Madam, a republic." If we can. He also then added, " If you can keep it,

@@ -470,7 +470,7 @@ Terrible duty, but somebody has to do it.
 I absolutely.
 
 [00:29:00] Art Bell:  
-So, so in other words, he reaffirms his position. He is convinced. What are the, what are the odds, Richard? Somebody's done some work on the odds that this face is not natural. What are the odds?
+So, so in other words, he reaffirms his position. He is convinced. What are the odds, Richard? Somebody's done some work on the odds that this face is not natural. What are the odds?
 
 [00:29:11] Richard C. Hoagland:  
 Well, remember, our work puts the face in a larger context. We have looked at the other structures around this object that has drawn so much attention, the pyramids and the other very geometric and highly organized looking things.

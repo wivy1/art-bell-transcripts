@@ -225,10 +225,10 @@ Absolutely.
 Took him apart.
 
 [00:13:33] Caller 5:  
-Yes, you did. And I watched the show tonight as you recommended, and I I thought that it was surprising that it was a lawyer, like you said before, that was doing the editing of the NASA scientist report. But I didn't find it surprising that he's now working for Exxon Mobil, and that's all I had. Thank you.
+Yes, you did. And I watched the show tonight as you recommended, and I thought that it was surprising that it was a lawyer, like you said before, that was doing the editing of the NASA scientist report. But I didn't find it surprising that he's now working for Exxon Mobil, and that's all I had. Thank you.
 
 [00:13:53] Art Bell:  
-You're very welcome. Have a good, good evening, a good future. I don't know how many of you took my advice and watched that, but if you're not ticked off, then I I don't know. I guess you didn't take my advice. Wildcard line, you're on the air. Hello.
+You're very welcome. Have a good, good evening, a good future. I don't know how many of you took my advice and watched that, but if you're not ticked off, then I don't know. I guess you didn't take my advice. Wildcard line, you're on the air. Hello.
 
 [00:14:07] Caller 6:  
 Hey there, right? How are you tonight?
@@ -861,7 +861,7 @@ God of the night sky, and the Mayans talk about a specific one, Quetzalcoatl, wh
 Yes, sir.
 
 [01:01:18] James McCanney:  
-And so, the the whole issue here is number one: comets are not dirty snowballs; they are a plasma discharge of the solar capacitor, and the big ones, if captured properly, and this is not a normal, a frequent event, to create a moon or a planet, but it can happen. And statistically, it over the course of the solar system, we only have nine planets. So clearly, it's not something that happens every day.
+And so, the whole issue here is number one: comets are not dirty snowballs; they are a plasma discharge of the solar capacitor, and the big ones, if captured properly, and this is not a normal, a frequent event, to create a moon or a planet, but it can happen. And statistically, it over the course of the solar system, we only have nine planets. So clearly, it's not something that happens every day.
 
 [01:01:49] Art Bell:  
 Okay. For example, I interviewed the Hopi, the Hopi elders, and they firmly believe that in the past comets have been portenders of change, and that, in fact, when they look into the future, James, they see comets coming and then monstrous Earth changes occurring.
@@ -1302,7 +1302,7 @@ Well, I think we know they are very much looking for these objects that could be
 I don't know, but you know, from our point of view as humans, it would only take one.
 
 [01:31:11] James McCanney:  
-Great, and there's probably we've seen comets come through the solar system that are pretty pretty amazing. What was 1886 had the the great comet? They called it. It was seen over Europe, etc. The ancients talk about these. When you see one of these big comets raging from one end of the sky to the other in the daylight sky,
+Great, and there's probably we've seen comets come through the solar system that are pretty pretty amazing. What was 1886 had the great comet? They called it. It was seen over Europe, etc. The ancients talk about these. When you see one of these big comets raging from one end of the sky to the other in the daylight sky,
 
 [01:31:38] Art Bell:  
 Yes.
@@ -1311,7 +1311,7 @@ Yes.
 Everybody's going to know that that ain't no little snowball.
 
 [01:31:43] Art Bell:  
-Can can I ask a dumb maybe a dumb question?
+Can I ask a dumb maybe a dumb question?
 
 [01:31:45] James McCanney:  
 Sure.
@@ -1332,7 +1332,7 @@ Yeah, and what is amazing is why astronomers are so adamant about denying that t
 I don't get it. I mean, there are some that are in relatively short orbits. I guess to bring them back around that we know about those, but then there's some in very long ones that we don't know a thing about yet, right?
 
 [01:32:59] James McCanney:  
-Right. Well, the the object Sedna is in an orbit which brings it the closest distance is three times the distance to Pluto, and then it goes out to something like 87 times the distance to Pluto. And I'm talking
+Right. Well, the object Sedna is in an orbit which brings it the closest distance is three times the distance to Pluto, and then it goes out to something like 87 times the distance to Pluto. And I'm talking
 
 [01:33:12] Art Bell:  
 About a complete intruder, though.

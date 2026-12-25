@@ -163,7 +163,7 @@ Sure.
 The rocket guy, the guy who was going to launch himself, the guy who made his money, I think, inventing Legos, and then he got married. Remember him?
 
 [00:33:53] Art Bell:  
-Yeah, yeah, yeah. I have not heard back from him. I don't know. You're right. He was going to launch himself. What? Well, then she was a wise woman. I, I had, I had some negative vibes about that. I didn't think it was a good idea.
+Yeah, yeah, yeah. I have not heard back from him. I don't know. You're right. He was going to launch himself. What? Well, then she was a wise woman. I had some negative vibes about that. I didn't think it was a good idea.
 
 [00:34:09] Caller 3 (Steve):  
 I just never heard anything more about it. And you know, he was quite interesting.
@@ -491,13 +491,13 @@ Oh, it's phenomenal. I mean, we're going to be premiering the show on a big scre
 Well, Peter, I've got to I've got to ask you. Don't have to answer because the you know you're very close to the debut. But did you? I've got to try. Did you catch anything on film that you've been describing?
 
 [01:17:13] Peter von Puttkamer:  
-Well, this is what I'm going to tell you. We, we, I think if we caught a dinosaur, you might have heard about it by now.
+Well, this is what I'm going to tell you. I think if we caught a dinosaur, you might have heard about it by now.
 
 [01:17:21] Art Bell:  
 Okay.
 
 [01:17:22] Peter von Puttkamer:  
-But what we were, what we were doing, were we, we were on a mystery hunt. We were on an investigation, and that meant that we were speaking to villagers, to shamans. We were going with local guides to places with, to places where these creatures had been sighted. For example, this beautiful Canaima Lagoon, seven cascading waterfalls. It's the runoff from Angel Falls, 3,200 foot highest waterfall in the world.
+But what we were doing, we were on a mystery hunt. We were on an investigation, and that meant that we were speaking to villagers, to shamans. We were going with local guides to places with, to places where these creatures had been sighted. For example, this beautiful Canaima Lagoon, seven cascading waterfalls. It's the runoff from Angel Falls, 3,200 foot highest waterfall in the world.
 
 [01:17:55] Art Bell:  
 Wow.
@@ -599,7 +599,7 @@ Yeah, of course. We have rainforest here, and there, there are just you know, th
 Absolutely, and even handling, you know, Rick West, our arachnologist. I mean, he was finding new species of tarantulas there, some of which were, you know, again ten, twelve inches across. And if you don't know what you're doing with those, you know, you're going to get bitten too. And they these are actually bird-eating tarantulas, bird, and also a giant foot long centipede that we caught. It's of course dinosaur era descendants were eight feet long. We had a mere foot long centipede that eats mice and frogs, but it's extremely you know painful bite and can make you very ill. So you.
 
 [01:29:38] Art Bell:  
-All right, you you look. You just said something. We have to follow up right away. Yes, you said you found something that might indicate extraterrestrial. What?
+All right, look. You just said something. We have to follow up right away. Yes, you said you found something that might indicate extraterrestrial. What?
 
 [01:29:48] Peter von Puttkamer:  
 Well, we of course you know as we as I said we we were we're looking for very very huge creatures as were the original explorers. I mean, they went there. Yes, they went there to gather plants. They went there to mark the boundaries. But they also were looking and expecting dinosaur-like creatures when they got to the top. When we got to the top, what we found was one of the most amazing landscapes on the planet. It was described by the explorers as a fantasy land. It's like a set from Star Trek. There's windswept geological formations that look like predatory dinosaurs, among other things, incredible creatures and shapes, and even as you scale, and all the time as you're climbing up, the Indians are telling you, you know, if you're if you're talking, I'm a director and I'm yelling at my crew or something, and and they're going, you know, the native people are getting upset because you're upsetting the spirits on this mountain, and they don't want to. And
@@ -790,7 +790,7 @@ Yeah.
 That's life. That's not the life we understand.
 
 [01:47:54] Peter von Puttkamer:  
-No, no, exactly. And and so what we're seeing is the sediment that's deposited from the microbes eating the silica in the walls, and they're and they're landing? It's like you know the canary in the coal mine, so to speak. The spider webs are just the outer sign of life at work, life that develops very slowly over hundreds of thousands of years. But the signs are what it leaves behind, and what it leaves behind are the fine dust particles that it's chewing away on in the walls of this ancient cave, hundred twenty-five, hundred fifty million-year-old cave.
+No, no, exactly. And so what we're seeing is the sediment that's deposited from the microbes eating the silica in the walls, and they're landing? It's like you know the canary in the coal mine, so to speak. The spider webs are just the outer sign of life at work, life that develops very slowly over hundreds of thousands of years. But the signs are what it leaves behind, and what it leaves behind are the fine dust particles that it's chewing away on in the walls of this ancient cave, hundred twenty-five, hundred fifty million-year-old cave.
 
 [01:48:34] Art Bell:  
 Well, we have to understand how silica can be can be used as a nutritional source for anything.
@@ -1139,7 +1139,7 @@ And they just sort of get put up on the shelf because they simply can't be expla
 Right. Well.
 
 [02:23:37] Art Bell:  
-So, so I mean, if you're if you're a person who's collected a sample like this, and you send it off to the lab, I've had this done myself, and and I know, and you get an anomalous result of some sort, it doesn't mean that you just stumbled into the Holy Grail because they simply say, well, it's not of this earth, or we don't know, or whatever. Yeah. But that then it gets put up on the shelf.
+So, I mean, if you're a person who's collected a sample like this, and you send it off to the lab, I've had this done myself, and I know, and you get an anomalous result of some sort, it doesn't mean that you just stumbled into the Holy Grail because they simply say, well, it's not of this earth, or we don't know, or whatever. Yeah. But that then it gets put up on the shelf.
 
 [02:24:00] Peter von Puttkamer:  
 Yeah, doesn't fit the criterion. Well, certainly as far as Bigfoot, you know, it is. It does cross over with a lot of other stories and legends. Certainly in Quebec, you know, you've got loup-garou. It's a werewolf, you know, belief, and in South America, you know, one of the theories about the Deeds, these Bigfoot-like creatures that are said to be down there, that they get stories about giant sloths, and these creatures get mixed up. That there's a, you know, giant sloths were 15 to 20 feet high. They're even bigger than Bigfoot, and 5,000 pounds. pounds.
@@ -1235,7 +1235,7 @@ I haven't. I actually haven't heard that. I haven't discussed that with them. I 
 Peter, I've seen a number of documentaries on these sinkholes, and as you point out, they have their own closed ecology, which has no relationship to that which is above it at all.
 
 [02:34:00] Peter von Puttkamer:  
-And and you know these aren't like you know limestone sinkholes and water or something. Of course, these are in the jungle, and you basically have a whole new jungle ecosystem just drop down, you know, thousands of feet down. And there may indeed be species there as well. I mean, let's not forget that 2005 in Indonesia, they found this lost world, as it was described, tree kangaroo had never been seen before. Dozens of species of birds, rodents, brand new to the planet, and of course in Vietnam in the early 90s, this lost world was found with a large mammal, a bintong ox.
+And you know these aren't like you know limestone sinkholes and water or something. Of course, these are in the jungle, and you basically have a whole new jungle ecosystem just drop down, you know, thousands of feet down. And there may indeed be species there as well. I mean, let's not forget that 2005 in Indonesia, they found this lost world, as it was described, tree kangaroo had never been seen before. Dozens of species of birds, rodents, brand new to the planet, and of course in Vietnam in the early 90s, this lost world was found with a large mammal, a bintong ox.
 
 [02:34:49] Art Bell:  
 Oh yes,

@@ -71,7 +71,7 @@ Oh, those kind of toys.
 And an airplane and a boat. And got enough money together to put out the first issue of 73 magazine in October nineteen or September nineteen sixty.
 
 [00:04:23] Art Bell:  
-So you you did a big roll of the dice.
+So you did a big roll of the dice.
 
 [00:04:26] Wayne Green:  
 That's right. Well, you know, entrepreneurs do that.
@@ -200,7 +200,7 @@ Well, there's a couple of reasons. Number one, it is enormous fun. I got hooked 
 Me too.
 
 [00:09:08] Wayne Green:  
-So it is just endless opportunities to have fun and and adventure.
+So it is just endless opportunities to have fun and adventure.
 
 [00:09:17] Art Bell:  
 It is fun, isn't it?
@@ -302,7 +302,7 @@ We're going to get a lot of static here. There's a lot of old timers who, you kn
 Exactly. And any time you get into a religious argument, that's all you can say is there's much to be said on both sides.
 
 [00:15:19] Art Bell:  
-Well, bottom line is that's right. Bottom line is you don't object to elimination of the of of code as as a requirement to at least get into some level of ham radio.
+Well, bottom line is that's right. Bottom line is you don't object to elimination of the of code as a requirement to at least get into some level of ham radio.
 
 [00:15:31] Wayne Green:  
 I have been championing dropping the code as a an obstacle to getting a ham license since 1958.
@@ -482,10 +482,10 @@ Wow!
 Every major manufacturer of radio equipment went out of business within two years.
 
 [00:31:11] Art Bell:  
-Wonderful, great effect. And and if the intent was to increase ARRL membership, what what happened to the membership after this?
+Wonderful, great effect. And if the intent was to increase ARRL membership, what happened to the membership after this?
 
 [00:31:20] Wayne Green:  
-Oh, it it dropped. It dropped a lot because tens of thousands of people just gave up, sold their equipment, and got out of the hobby.
+Oh, it dropped. It dropped a lot because tens of thousands of people just gave up, sold their equipment, and got out of the hobby.
 
 [00:31:28] Art Bell:  
 Yep.
@@ -596,7 +596,7 @@ Oh, years ago the old Robot 400. Sure. Oh sure. Years ago.
 No, I had a lot of fun with that. A little story. When I got word that King Hussein had gotten a ham radio set for Christmas back in 1970, I sent him a telegram saying, "Hey, you need somebody to show you how to use that, don't you?"
 
 [00:39:04] Art Bell:  
-Did did you really?
+Did you really?
 
 [00:39:05] Wayne Green:  
 Yeah, and so I got a telegram back saying, "Yeah, sure, come on over." So I went over to Jordan and sat down with King Hussein for two weeks in the palace and operated JY1 and showed him how to do it. And in the meantime, I also worked thousands and thousands of stations so that he would have less of a a load of people trying to knock him off the air, trying you know, looking for a contact with Jordan because Jordan hadn't been on the air in years.
@@ -668,7 +668,7 @@ As I went from he had a driver, the fellow who had been teaching all of these pe
 Wow!
 
 [00:44:38] Wayne Green:  
-So it transformed Jordan from a an agricultural country, or helped, I should say, from an agricultural country with shepherds and and so forth into a high tech country.
+So it transformed Jordan from a an agricultural country, or helped, I should say, from an agricultural country with shepherds and so forth into a high tech country.
 
 [00:44:53] Art Bell:  
 Actually, it's done that for America and every other country around the world.
@@ -807,7 +807,7 @@ And it required a different kind of studio.
 Absolutely.
 
 [00:55:30] Wayne Green:  
-So I built my own, and pretty soon was making recordings and doing recordings for independent record companies, and we we manufactured them for over a thousand different companies.
+So I built my own, and pretty soon was making recordings and doing recordings for independent record companies, and we manufactured them for over a thousand different companies.
 
 [00:55:41] Art Bell:  
 Wow!
@@ -1015,7 +1015,7 @@ Well, all right. So tell us what happened to her, if you can do it quickly. I've
 Okay.
 
 [01:09:14] Art Bell:  
-Amelia Earhart, of course we want to know, and and throw in Judge Crater if you've got anything on him.
+Amelia Earhart, of course we want to know, and throw in Judge Crater if you've got anything on him.
 
 [01:09:18] Wayne Green:  
 No, no. But Amelia, see, my father was in aviation right from the beginning, and he started the first transatlantic airline. And one of the people in aviation that we knew quite well was a chap who was the chief engineer on Amelia's airplane for her trip around the world. And he came to visit us well before the trip and explained what he was doing in modifying her plane for this trip, and he said that he was putting on a extra special, powerful engine and extra wing tanks because she was actually the whole trip around the world was a spy mission for the Navy to get pictures of Truk Island and the Japanese installations there because the Navy wanted to know what was going on.
@@ -1168,7 +1168,7 @@ It is that. I'm Art Bell. My guest is Wayne Green, editor in chief of 73 magazin
 Hi, Art.
 
 [01:20:17] Art Bell:  
-Oh, good. I'm sorry. The the good old fashioned phone company. Thank you very much.
+Oh, good. I'm sorry. The good old fashioned phone company. Thank you very much.
 
 [01:20:23] Caller 2 (John):  
 Indeed.
@@ -1213,7 +1213,7 @@ No. Oh no.
 Okay. This person has been looking for this book for about twenty years, and they say fulfill a lifelong dream and tell me how in the hell I can get hold of this book.
 
 [01:22:12] Wayne Green:  
-Well, I found I had a copy. Somebody stole it, and I found another one just recently in an occult bookstore in Boulder, Colorado, right on the the main walking street.
+Well, I found I had a copy. Somebody stole it, and I found another one just recently in an occult bookstore in Boulder, Colorado, right on the main walking street.
 
 [01:22:24] Art Bell:  
 So, in other words, it's not easy.
@@ -1573,7 +1573,7 @@ That's right.
 And they make great little ten-meter radio.
 
 [01:34:47] Wayne Green:  
-Oh sure. You you have a whole networks of thousands of hams up there doing just that.
+Oh sure. You have a whole networks of thousands of hams up there doing just that.
 
 [01:34:52] Art Bell:  
 All right, so if a CB'er wants to get religion, he might even have the equipment he needs right now. We'll be back with Wayne Green in just a moment of 73 magazine.
@@ -1930,7 +1930,7 @@ Yeah, he does. He said he wanted to tell you wish you the best and let him know 
 Okay, good. Well, we could advertise a little bit too.
 
 [01:49:53] Caller 17:  
-Hey, listen. Our concern right now is PRB-1 antenna heights and and tower restrictions.
+Hey, listen. Our concern right now is PRB-1 antenna heights and tower restrictions.
 
 [01:50:00] Art Bell:  
 Oh,
@@ -1996,7 +1996,7 @@ Yes, this is Rick from Seattle, Washington, and I've got the classic dumb questi
 Okay, 73 has to do with the first landline operators out west, the Morse code operators on the landlines, and the gun that opened the West was the Winchester 73. So they signed their messages, "I will you my 73" at the end, and so when the first hams got started, they continued on with that and just headed 73. Makes sense.
 
 [01:51:55] Art Bell:  
-Well, the the modern meaning of 73s is goodbye and best wishes.
+Well, the modern meaning of 73s is goodbye and best wishes.
 
 [01:52:04] Wayne Green:  
 Right. Well, that's what they signed at the end of the messages out west in the landlines.

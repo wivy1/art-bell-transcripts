@@ -121,7 +121,7 @@ Yes, sir.
 I do believe we are watching the players and chessboards set up for the for a third world war. So
 
 [00:29:46] Art Bell:  
-You you agree with Newt Gingrich?
+You agree with Newt Gingrich?
 
 [00:29:48] Caller 2 (Jeff):  
 Yeah, but not necessarily necessarily we're in it right now. But I think the players are being set up.
@@ -223,7 +223,7 @@ Well, I'm not sure that's exactly true. It might be almost true. I'll have to ta
 Oh, I've been to Puerto Rico quite a bit, and I was wondering if the weather patterns are the same over there. That you could be just a few feet away from where it's raining and you're completely dry, but say across the street, it's a torrential rainstorm going on.
 
 [00:38:18] Art Bell:  
-Yeah, yeah, there, there is. Thank you. There is some of that. Right now, of course, we're in the middle of a typhoon, so we're getting torrential rains. Period. I mean, it is just really coming down out there. Nevertheless, across the face of the world, we seem to be doing just fine. On the wild card line, you're on the air. Hello.
+Yeah, yeah, there is. Thank you. There is some of that. Right now, of course, we're in the middle of a typhoon, so we're getting torrential rains. Period. I mean, it is just really coming down out there. Nevertheless, across the face of the world, we seem to be doing just fine. On the wild card line, you're on the air. Hello.
 
 [00:38:38] Caller 5 (Blair):  
 Hi, Art. This is Blair in Sedona.
@@ -633,7 +633,7 @@ So we can separate then and look for what happens at the stroke of midnight in t
 Wow.
 
 [01:27:31] Dean Radin:  
-So, so that suggests...
+So, that suggests...
 
 [01:27:34] Art Bell:  
 Is that really true? You said basically most of the effect. I mean, that's very significant.
@@ -1092,7 +1092,7 @@ If you go a little bit deeper into it.
 Okay, I guess what I'm asking is, could you go to the egg that is most regional for you and sit there and have a little fun and try to affect that particular egg?
 
 [02:10:55] Dean Radin:  
-No, no, you can't get you can't get feedback like that in real time.
+No, no, you can't get feedback like that in real time.
 
 [02:11:02] Art Bell:  
 All right, all right. I just thought I'd ask. There is, of course, that computer program we've referenced previously on this program that I have, that I absolutely love. The one in which you can bring down a oh I don't know a picture of the Earth, for example, and then random noise on the other side, and try to get either the random noise or the earth to materialize. And I wish there was a way to get that distributed to more people. Is there, by the way is that still available? Do you know?
@@ -1176,7 +1176,7 @@ So, with that in mind, I mean, your machines could be picking up not only humans
 I suppose it could be, Doctor.
 
 [02:19:26] Dean Radin:  
-Yeah, there, there is a maybe twenty studies looking at these EEG types of experiments, where two people are monitored and you do some sort of stimulus on one and measure what's happening at the other, and most of these experiments have worked. It's true.
+Yeah, there is a maybe twenty studies looking at these EEG types of experiments, where two people are monitored and you do some sort of stimulus on one and measure what's happening at the other, and most of these experiments have worked. It's true.
 
 [02:19:42] Art Bell:  
 Exactly. And what about his reference to the fact that it's? I'm not sure that they've actually measured it, but is it in fact faster than the speed of light?
@@ -1188,7 +1188,7 @@ Well, I think what he's referring to is that sometimes the signal is seen in the
 Well, that certainly would be faster than the speed of light.
 
 [02:20:09] Dean Radin:  
-That would require some sort of superluminal signaling. And by the way, at this physics conference that I was at at the University of San Diego, for forever basically, physicists have said that it's impossible to do superluminal signaling because of something called Eberhard's theorem, the theorem which says you can't do this. Right. And yet, a physicist there made a presentation saying he thinks there may be a way to get around Eberhard's theorem and actually get a superluminal signal that goes backwards in time by fifty microseconds, and that blew us away because this is a mainstream physicist making a prediction that could be tested.
+That would require some sort of superluminal signaling. And by the way, at this physics conference that I was at the University of San Diego, for forever basically, physicists have said that it's impossible to do superluminal signaling because of something called Eberhard's theorem, the theorem which says you can't do this. Right. And yet, a physicist there made a presentation saying he thinks there may be a way to get around Eberhard's theorem and actually get a superluminal signal that goes backwards in time by fifty microseconds, and that blew us away because this is a mainstream physicist making a prediction that could be tested.
 
 [02:20:52] Art Bell:  
 Oh my God! All right, Doctor, hold on. Doctor Dean Radin is my guest. I'm Art Bell from Manila in the Philippines. This has been is one fascinating program. Whether it's one millisecond or fifty milliseconds, if it's sent, good lord, if it's actually sent before the occurrence, then everything, just everything we know or we thought we knew about the laws of the universe in which we live, is absolutely incorrect. We'll be back.

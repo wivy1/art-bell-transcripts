@@ -198,7 +198,7 @@ Now, the doctor I had on last night, a doctor in internal medicine who has been 
 Yes, it's not published yet, as far as I can tell.
 
 [00:22:20] Art Bell:  
-Were such a thing to be published, can I get you to go out on on a limb? Would that be something to consider? Would would it be a reason to doubt?
+Were such a thing to be published, can I get you to go out on a limb? Would that be something to consider? Would it be a reason to doubt?
 
 [00:22:30] Hugh Ross:  
 Again, we'd have to see some objective data. I mean, you know, who are these people? What are the numbers like? What are their belief systems? But as I said earlier, I would expect that those individuals who had a more accurate perception on God and prayer should get superior results.
@@ -269,7 +269,7 @@ And man's appearance on Earth.
 Man's appearance on Earth, if you were to appeal to a biblical date, would be very roughly 10,000 to 60,000 years ago. genealogies in the Bible are not complete. If you're looking for scientific dates, we've published a book, The Genesis Question, which lists six independent dates you can use through scientific investigation to get the origin of human beings, and they fall from 30,000 years ago to above 50,000 years ago.
 
 [00:28:55] Art Bell:  
-So then you take the literal view of Genesis and and creation.
+So then you take the literal view of Genesis and creation.
 
 [00:29:02] Hugh Ross:  
 Yes, but we need to understand that a literal reading of the six days of creation could be six 12-hour periods, six 24-hour periods, or six long periods of time. All three of those are a literal reading of the text. We believe because of what you see in the Genesis text, it can only be six consecutive long periods of time. After all
@@ -281,7 +281,7 @@ The, but but not necessarily Earth time.
 No, I think that is Earth time.
 
 [00:29:34] Art Bell:  
-Well, if it is Earth time, then it it it should have been done in in in six Earth days.
+Well, if it is Earth time, then it should have been done in six Earth days.
 
 [00:29:40] Hugh Ross:  
 The Hebrew word for day, yom, can mean a long period of time, twenty four hours or approximately twelve hours. All three are listed there in the Hebrew lexicon. Also in Biblical Hebrew, there is no word for a long period of time except that word day. as in English, we have several dozen options for describing a long period of time. In Biblical Hebrew, your only option is that word yom, that's translated day in most of our English translations.
@@ -363,7 +363,7 @@ Now, when I went off to graduate school and was studying biochemistry specifical
 Now, and through a number of unrelated events, ultimately became came to the point that I was open to reading the Bible for myself, objectively seeing if it was true or not for the first time when I was 23 years old. And through that experience, accepted the words of the Bible as being true. But since then I've continued to evaluate and examine the interplay between science and the Christian faith. And to me, the evidence is overwhelming, and it's a weight of evidence. It's not a single observation or a single fact, if you will, but it's everything as a collective whole. How do you account for a transcendent beginning to the universe? How do you account for the fine tuning you see in the universe? How do you account for the fine tuning you see with respect to our galaxy, our sun, our solar system, our Earth, our Earth Moon system? How do you account for the rapid appearance of life on the surface of the Earth under conditions in which it should not have originated? How do you account for information in biological systems, how do you account for the Cambrian explosion? How do you account for the nature of the fossil record, where we don't see gradual evolutionary transformations?
 
 [00:37:39] Art Bell:  
-Well, I was going to ask about that, and I was going to ask how do you account for the dating and and the fossil record that would seem to indicate hundreds of thousands, millions of years of mankind, as opposed to the much shorter amount that you you believe.
+Well, I was going to ask about that, and I was going to ask how do you account for the dating and the fossil record that would seem to indicate hundreds of thousands, millions of years of mankind, as opposed to the much shorter amount that you believe.
 
 [00:37:57] Hugh Ross:  
 Well, there's no problem with millions of years for primitive life up through birds and mammals. The Bible would simply say that humanity is recent, and so there's certainly no problem with life being abundant on the planet for the past four billion years. fact, Fuz and I see that as supportive of a testable creation model.
@@ -702,7 +702,7 @@ I saw a movie recently called " At Play in the Fields of the Lord." Have you all
 Coming from the rainforest recently has been a number of emerging diseases that would seem to be, or I guess you could look at it as a kind of karmic reaction to our plowing down through the rainforest. Any any comments?
 
 [01:24:31] Hugh Ross:  
-What what question are you asking?
+What question are you asking?
 
 [01:24:33] Art Bell:  
 Well, I guess I'm asking about the advisability of going in as Christians and the giving of the rice and the conversion that we think we're doing and right you know I guess I'm asking about that
@@ -855,7 +855,7 @@ Hello.
 Hi.
 
 [01:36:00] Art Bell:  
-Where where are you, sir?
+Where are you, sir?
 
 [01:36:01] Caller 3:  
 I'm in Tucson, Arizona.
@@ -890,7 +890,7 @@ Don't get me wrong, I do believe that there is a Satan. I believe that he is a n
 And if you really are in communication with an entity, you're not talking to who you think you are, right?
 
 [01:39:17] Hugh Ross:  
-We we have to be very skeptical about these claims, but I'm not saying that every claim is bogus. There is a residual that are real.
+We have to be very skeptical about these claims, but I'm not saying that every claim is bogus. There is a residual that are real.
 
 [01:39:24] Art Bell:  
 All right, doctors, hold on. Bottom of the hour, we'll be right back. This is Coast to Coast AM.
@@ -1479,7 +1479,7 @@ I'm in Miami, but I get you a little wave, Titusville.
 Miami. All right.
 
 [02:37:18] Caller 11:  
-Okay. If we can perceive that God exists in ten dimensions, can I speculate that beyond those dimensions there is molecular mass? And and if there is, can we conceive that there is any conceivable molecular existence beyond creation?
+Okay. If we can perceive that God exists in ten dimensions, can I speculate that beyond those dimensions there is molecular mass? And if there is, can we conceive that there is any conceivable molecular existence beyond creation?
 
 [02:37:40] Hugh Ross:  
 Molecular, no. These ten dimensions define the realm for the operation of matter and energy and the laws of physics. Beyond the ten spacetime dimensions, different physics, different dimensionality. That's the realm of God, hell, heaven, etc. But the scriptures make it clear that the physics and the dimensionality is very different from what exists in our universe.
@@ -1509,7 +1509,7 @@ Yeah, that's reasons dot org, and we do offer a free newsletter on the latest sc
 Is there a charge for people involved with that?
 
 [02:39:51] Hugh Ross:  
-No, no. We we offer a free telephone. Well, I mean they get the newsletter for free, and we also have two hours a day where people can call in and ask questions.
+No, no. We offer a free telephone. Well, I mean they get the newsletter for free, and we also have two hours a day where people can call in and ask questions.
 
 [02:40:02] Art Bell:  
 Oh, you do?

@@ -311,7 +311,7 @@ Well, even I know what that means.
 Yeah, we figure out, we figure that out easily.
 
 [00:15:47] Art Bell:  
-You made, you made little one.
+You made little one.
 
 [00:15:49] Cynthia L. Turnage:  
 Right.
@@ -1070,7 +1070,7 @@ Well, it's in the book. It's in the book, the Bible Code. It says in the coded p
 Right.
 
 [00:57:43] Cynthia L. Turnage:  
-If we know a huge earthquake's going to hit in Tokyo. We can mass evacuate people in that during that that time. If we know we're a an asteroid is going to strike, we can try to break it apart with our particle beam weapons. You know our Star Wars defense system. The whole thing was designed to help us to save us. I think it's absolutely phenomenal. There's no other book on Earth that's coded this way, and I've got the computer code. I know the thing is real.
+If we know a huge earthquake's going to hit in Tokyo. We can mass evacuate people in that during that time. If we know we're a an asteroid is going to strike, we can try to break it apart with our particle beam weapons. You know our Star Wars defense system. The whole thing was designed to help us to save us. I think it's absolutely phenomenal. There's no other book on Earth that's coded this way, and I've got the computer code. I know the thing is real.
 
 [00:58:09] Art Bell:  
 All right. There would have been a million places during this interview so far that I could have stopped you, and pressed you for details. But what I'm going to do is let the audience do it instead. And I'm sure each person will pick up on something different. The one thing I would ask the audience is: yes, this is controversial, but be polite. Press Cynthia if you like, but please be polite when you do it. Otherwise, I'll blow you out of here like a bad wind. First time caller line, you're on the air with Cynthia Turnage. Hello.
@@ -2267,7 +2267,7 @@ And actually, we the local station stops carrying you at as a five, so I don't k
 Well, I'll answer that.
 
 [01:55:35] Art Bell:  
-All right, all right. There are a lot of creation creationists. There are a lot of yeah creationists who believe exactly that. I had one on not long ago. What do you think, Cynthia?
+All right, all right. There are a lot of creationists. There are a lot of yeah creationists who believe exactly that. I had one on not long ago. What do you think, Cynthia?
 
 [01:55:45] Cynthia L. Turnage:  
 Well, I think that in a way they're right. That the aliens that we're seeing now, most of them are most likely members of that serpent faction, which means that they would be to the fundamentalists they would view that as being demonic or whatever. Actually, those beings are all physical beings that look like us. It's just that they're members of the adversarial faction. That's my take on it. I'm not going to say that every alien that visits Earth is bad because, first of all, there's a verse in the Bible, Ephesians, something. Other, I can't remember now the exact thing, but it does say that there are principalities and powers. They're watching what's going on Earth right now. The reason they want to watch is because they want to see if the God of Heaven is going to keep His contract with mankind. And it says that there's wickedness in the heavenly places too. So this could be references to other evil races that would come here and try to use us for their own purposes.

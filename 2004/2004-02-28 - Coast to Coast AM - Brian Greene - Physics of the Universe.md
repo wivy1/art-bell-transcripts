@@ -447,7 +447,7 @@ I don't think it's right or wrong. I think it just is.
 Well, I mean.
 
 [00:40:51] Art Bell:  
-By the way, if your if your radio's on, would you turn it off, please?
+By the way, if your radio's on, would you turn it off, please?
 
 [00:40:54] Caller 9:  
 Sure, sure.
@@ -609,7 +609,7 @@ We ran the big phone, the old phone company off that that produced the good old,
 Sometimes it is that way.
 
 [00:50:05] Art Bell:  
-Back to time. So if time is more than just something that we can measure, I heard that if if two objects are moving, that's how time began, right? In other words, one object relative to the other, there can't be time without objects moving relative to each other, right?
+Back to time. So if time is more than just something that we can measure, I heard that if two objects are moving, that's how time began, right? In other words, one object relative to the other, there can't be time without objects moving relative to each other, right?
 
 [00:50:23] Brian Greene:  
 Yeah, well, time and the passage of time is really just a measure of change. So, any time things change, that's how we denote that time has passed. The strange thing is that two individuals in our single universe can disagree on how much time has passed between two events, each of which are specified and they both agree upon. That's very strange, very unfamiliar, but it is the way that time actually works.
@@ -1025,7 +1025,7 @@ To the words.
 Absolutely, if it's a standard use of the English language, at least in the King James Version that we might look at, it's hard to see, or I should go further, it's impossible to see how a literal interpretation of those words jibes with things that we know about the universe. Again, however, if you take a step back and you think a little bit more abstractly, and just imagine, yeah, God created it all, God created the laws, and we are working out the laws of physics. That framework is one that certainly I can work within, because one is not taking any direct words about how the universe is built from a divine origin. One is simply admitting that it could be that God set up the game, and we are working out the details.
 
 [01:22:53] Art Bell:  
-Is there is there any other plausible explanation for the Big Bang? I mean, I'm told the Big Bang came from something smaller than a quark, which even I cannot imagine, and then became all that is now.
+Is there any other plausible explanation for the Big Bang? I mean, I'm told the Big Bang came from something smaller than a quark, which even I cannot imagine, and then became all that is now.
 
 [01:23:06] Brian Greene:  
 Yeah.
@@ -1055,7 +1055,7 @@ Yes,
 I can't tell you. Nobody can. Nobody can, from the point of view of physics.
 
 [01:24:03] Art Bell:  
-So, in all of physics right now, there there is nothing that can explain that creation, whenever and wherever it happened.
+So, in all of physics right now, there is nothing that can explain that creation, whenever and wherever it happened.
 
 [01:24:12] Brian Greene:  
 That's correct. The equations that we currently have, when we try to push them right to time zero,
@@ -1121,7 +1121,7 @@ Or even prior to?
 Prior to is even a more difficult question, we can come to that if you want. But we do understand what they were a split second after.
 
 [01:26:20] Art Bell:  
-All right. Well, we'll talk about that, and then perhaps even speculate about before, if you can do that. There was not time. There were not things. There was nothing, and then there was the singularity, and then there was everything, right? And and all of that, except for the instant after. All of that prior to is a complete mystery to the best minds in physics, and one of those is my guest tonight. His name is Dr. Brian Greene. From the high desert in the middle of the night. I'm Art Bell.
+All right. Well, we'll talk about that, and then perhaps even speculate about before, if you can do that. There was not time. There were not things. There was nothing, and then there was the singularity, and then there was everything, right? And all of that, except for the instant after. All of that prior to is a complete mystery to the best minds in physics, and one of those is my guest tonight. His name is Dr. Brian Greene. From the high desert in the middle of the night. I'm Art Bell.
 
 [01:26:57] Ross Mitchell (recording):  
 Would you pay 15 cents to hear this show in its entirety? That's the daily charge for streaming. Sign up at `www.coasttocoastam.com`. And
@@ -1176,7 +1176,7 @@ But if we find this equation that we talked about a while ago, then that might b
 Yeah, I mean, would we gain any insight into the callers or the emailer's question? Probably not, because again, we are talking about the basic laws that govern the microscopic structure of everything around us. What interesting large-scale entities you can build from the microscopic entities themselves is a little hard for a theory, any theory, to access. It's just too complicated. Look, we understand the biology of single cells, but it's very hard to use that understanding to understand how the brain works. We've not yet been able to do that, even though we understand everything that makes up the brain by and large. So it's very hard to understand complicated systems in the world. In fact, might even just say in a sentence: there are three big questions that face science. How does the biggest stuff in the world work? How does the smallest stuff in the world work? And how does the complex stuff in the world work? We spent most of our time working on the big, Einstein's theory of gravity, understanding the small, quantum mechanics, but it's a big challenge to understand the complex.
 
 [01:34:33] Art Bell:  
-The complex, and and the human brain squarely in the middle of that one.
+The complex, and the human brain squarely in the middle of that one.
 
 [01:34:36] Brian Greene:  
 Yes, exactly.
@@ -1188,7 +1188,7 @@ Are we not doing enough research into the human brain?
 A lot of research is being done. A lot of fantastically interesting research is being done. You know, I know if you've seen these fantastic pictures where a subject is stimulated in some manner, verbally asked to think about something, or shown pictures that stimulate certain kinds of emotional responses, and pictures of the brain can be taken, which show how various centers in the brain are associated with various thoughts and various emotions. So this really helps to decode, at least on a phenomenological level, how various kinds of mental activities are associated with certain physical processes in the brain. It's wonderful to see these kinds of associations be mapped out.
 
 [01:35:31] Art Bell:  
-All right, I interviewed a very interesting scientist once who was about to have a chip implanted in his arm, and with possibly well unknown results that that would be attached to the nervous system there and then be able to send certain signals to his brain. How do you feel about humans beginning to integrate at at that sort of intimate level with machines?
+All right, I interviewed a very interesting scientist once who was about to have a chip implanted in his arm, and with possibly well unknown results that that would be attached to the nervous system there and then be able to send certain signals to his brain. How do you feel about humans beginning to integrate at that sort of intimate level with machines?
 
 [01:36:03] Brian Greene:  
 Well, I don't know anything about the particular case that you're describing.
@@ -1203,7 +1203,7 @@ Comment on it, but you know, as a general question,
 Yeah,
 
 [01:36:09] Brian Greene:  
-I have no problem with it. You know, if if I could interface with some computer and be able to say do calculations more quickly, or perhaps to see more thoroughly to the answers to various physics problems,
+I have no problem with it. You know, if I could interface with some computer and be able to say do calculations more quickly, or perhaps to see more thoroughly to the answers to various physics problems,
 
 [01:36:25] Art Bell:  
 Yes.
@@ -1433,7 +1433,7 @@ Mm-hmm. Okay, now let's jump to IBM for a second. They did make some remarkable-
 Yeah, there is a feature of quantum mechanics, which again is weird, but it's weird in a way that we can test and reproduce, so we believe it. That in essence does say that particles can, in a very well-defined sense, be two places at once. Because when I said before that there's a 30% chance of it being here and a 40% chance of it being there, in a sense, it really is at both locations. And it's only when you perform the measurement of where it is that it somehow snaps out of this quantum haze of being in both locations and decides or chooses to be at one location. That is one of the features of quantum theory.
 
 [01:57:11] Art Bell:  
-But if if that could occur on on both sides of the universe at the same time, then that implication is that there's some link that we don't even begin to understand that traverses a time and space. Right.
+But if that could occur on both sides of the universe at the same time, then that implication is that there's some link that we don't even begin to understand that traverses a time and space. Right.
 
 [01:57:30] Brian Greene:  
 Yes. I would agree with that.
@@ -1555,7 +1555,7 @@ Well,
 I sense that you do.
 
 [02:02:57] Art Bell:  
-I do because I, you know, if if an object is in two places at one time and doing the same thing, no, you're right. I'm not satisfied.
+I do because I, you know, if an object is in two places at one time and doing the same thing, no, you're right. I'm not satisfied.
 
 [02:03:10] Brian Greene:  
 Good. So there are many physicists, but I should say there's a minority group of physicists who are not satisfied with this explanation, and think that there is still some mystery here to sort out. And to tell you the truth, I don't know if you looked at chapter four in my new book, but I seek to be very balanced in this book.
@@ -1609,7 +1609,7 @@ Oh, Jesus!
 And all I will say is that there are no examples that I am aware of reproducible under controlled circumstances, remote sensing, or telekinesis, or any of the things that sometimes are described. But are you asking me? Do I rule it out? No, I have an open mind. I have an open mind. Well, but nor do I have the time to actually investigate it myself, which is just the mere fact that time and life are limited, and you have to look at things that you find most interesting.
 
 [02:05:27] Art Bell:  
-Well, yes, certainly. But if if one of these things would happen to be true, then it might perhaps be an avenue. I mean, you've got to imagine it could be an avenue for finding a door to one of these other realms that that we speculate about, right?
+Well, yes, certainly. But if one of these things would happen to be true, then it might perhaps be an avenue. I mean, you've got to imagine it could be an avenue for finding a door to one of these other realms that that we speculate about, right?
 
 [02:05:42] Brian Greene:  
 Sure, were it true, and I mean, let me just ask you, just out of curiosity, have you witnessed a convincing demonstration of any of the things that you were describing?
@@ -1720,7 +1720,7 @@ Hi there.
 The first time, obviously a little nervous. I would like to ask Dr. Greene what he thinks of the idea that one of the aspects of time is like a function of the ratio of time alive versus time alive, like left. Sort of like we're writing a Doppler effect. I've been pondering for a long time the phenomena that for a child, one day seems like a really long time, and for an infant, a thirty-day-old infant, one day would be one thirtieth of their life versus an elderly person. And I was wondering if if he had any thoughts on that. And I've really been wanting to find have somebody help me with the figuring out what that mathematical formula would be like.
 
 [02:14:17] Art Bell:  
-It is an interesting question. Certainly, she's right. To an infant, one thirtieth of its life, one day, is there is there anything there to toy with, well, doctor?
+It is an interesting question. Certainly, she's right. To an infant, one thirtieth of its life, one day, is there anything there to toy with, well, doctor?
 
 [02:14:29] Brian Greene:  
 I don't think from the point of view of the fundamental physics itself. So we, when we talk about time's property, are not really attempting to explain the psychological experience of time, but we're trying to explain time itself. But I think what the caller brings up is certainly something that we're all very familiar with, and I think it comes from the simple fact that the longer we're alive, the more likely it is that the things we experience are things we've experienced before, or we've seen before, and therefore the novelty, the rate at which we receive novel stimuli from the environment, gets really down. I mean, a baby, everything is new, and that's why a day in the life of an infant is huge. There's so much new information coming in. You know, I don't know if you've experienced this, but I have. When I've gone away on an exotic trip to some place that's very unfamiliar, like trekking in Nepal, for instance, one day there does seem like two weeks here because so much is new. So I think it's really a matter of how many new stimuli you receive from the environment versus how many are just old hat, and that's what makes time psychologically appear to slow down or speed up.
@@ -1840,7 +1840,7 @@ Yes.
 So when we talk about seeing the edge, that's really the edge in time, not the edge in space. We're saying that there may indeed have been a first moment. As we said, it could be the Big Bang. We don't yet fully understand it, so there could have been a first moment. But even at that moment, space could have gone on forever. So there need not be an edge to space. There may be an edge to time. There could have been a beginning to time, but that doesn't mean there's an edge to space.
 
 [02:24:33] Art Bell:  
-So if if you went out to this first object and then beyond, you might leave time.
+So if you went out to this first object and then beyond, you might leave time.
 
 [02:24:40] Brian Greene:  
 Indeed, but there may not be any sense to going beyond it. Let me give you an example. If you're walking on planet Earth and you're heading in a northward direction, you pass somebody. You say, "Point me north," and they point north. You keep on going. You pass somebody else. You say, "How do I go further north?" They keep pointing you. Finally, you reach the North Pole, and you ask somebody there, "How do I go further north?" At that point, they say, "Well, this is where north begins. There's no notion of going further north than the North Pole. You're done." Similarly, you can imagine looking back in time-ten years, a hundred years, a billion years. You can go further and further back in time. But when you get to the very beginning, it may indeed be where time starts. There may be no sense in going further back in time, in much the same way as there's no sense in going further north than the North Pole.
@@ -2061,7 +2061,7 @@ Right. Exactly.
 But that we all take into account. Let's assume that we know how to do that.
 
 [02:39:16] Art Bell:  
-That's a pretty cool question. I mean, if if quantum entanglement means that you could have a quantum entanglement walkie-talkie, I mean, if you want to push yourself out that far, then that's exactly the phenomena you would get.
+That's a pretty cool question. I mean, if quantum entanglement means that you could have a quantum entanglement walkie-talkie, I mean, if you want to push yourself out that far, then that's exactly the phenomena you would get.
 
 [02:39:29] Brian Greene:  
 Because you're going a little bit further. So if you go to quantum entanglement, the caller's question, as I understood it, just had signals going back and forth. It could have been a ham radio. It was just two observers.
@@ -2229,7 +2229,7 @@ Consciousness.
 Again, my worry is that after-the-fact explanations are one thing, before-the-fact predictions, which is what science is about, is quite another.
 
 [02:51:00] Art Bell:  
-Yes, but if if you can continually correlate spikes that perhaps occur before major world events, and you can do that again and again and again, then pretty soon you can call it science.
+Yes, but if you can continually correlate spikes that perhaps occur before major world events, and you can do that again and again and again, then pretty soon you can call it science.
 
 [02:51:12] Brian Greene:  
 If it makes real predictions,

@@ -183,7 +183,7 @@ Probably about 90 degrees here right now, Jeff, and about 90% humidity.
 Oh yes, definitely. Did you get my email? I sent you pictures and a video link of some of the damage.
 
 [00:36:17] Art Bell:  
-No, no, I haven't received it yet. And and speaking of damage, we have photographs now on `coasttocoastam.com` of some of the typhoon damage over here. But yes, I've seen some of the photographs of some of the damage from the ice storm there. It was incredible.
+No, no, I haven't received it yet. And speaking of damage, we have photographs now on `coasttocoastam.com` of some of the typhoon damage over here. But yes, I've seen some of the photographs of some of the damage from the ice storm there. It was incredible.
 
 [00:36:37] Caller 4 (Jeff):  
 Oh yeah, definitely. Where's that global warming when you need it?
@@ -234,7 +234,7 @@ You really? Mel's Hole scared you?
 Yeah, and like I heard the program with the thing came out and it took away the guy's cancer.
 
 [00:38:32] Art Bell:  
-And oh yes, yes, yes. But but I mean, it wasn't one of those things where Mel's Hole was going to get you. It was sort of a regional thing, close, you know, to where it was happening.
+And oh yes, yes, yes. But I mean, it wasn't one of those things where Mel's Hole was going to get you. It was sort of a regional thing, close, you know, to where it was happening.
 
 [00:38:41] Caller 5 (Matt):  
 But amazing, like what was down there. Like I was born in June. I'm a Gemini, and all these things. June 5th was my birthday.
@@ -423,7 +423,7 @@ Okay.
 Yeah.
 
 [00:56:28] Art Bell:  
-But but here's my question: We all know about the massive black holes that astronomers think they have identified. Could there be a scale of black holes? In other words, could there be a black hole? I don't know a tenth the size of our Earth, for example. Could there be varying black holes? A smaller, relatively smaller black hole, and is it possible that these black holes are not in absolutely fixed orbits? In other words, could there be marauding black holes?
+But here's my question: We all know about the massive black holes that astronomers think they have identified. Could there be a scale of black holes? In other words, could there be a black hole? I don't know a tenth the size of our Earth, for example. Could there be varying black holes? A smaller, relatively smaller black hole, and is it possible that these black holes are not in absolutely fixed orbits? In other words, could there be marauding black holes?
 
 [00:57:08] Sean Carroll:  
 That's a good question, and part of me wants to say it's certainly possible. It is certainly possible if you don't tell me how many of them there are. It's certainly possible that in our galaxy there's a handful of black holes the size the mass of the Earth going through. And you know how would we know? We would never know. It wouldn't be any different as far as we're concerned from a bunch of planets the size of the Earth going around. Because like I said-
@@ -528,7 +528,7 @@ Right now, but you will say it will always be so.
 According to the rules as we understand them right now. So I mean, I'm always there's there's there's two different things that we do in physics. One is take the laws of physics as we understand them and tell you what they predict. But the other is wonder if those laws are correct and wonder if we can move beyond them. According to the laws as we understand them right now, the same laws that predicted this crazy phenomenon, you cannot use this crazy phenomenon phenomenon to send information faster than the speed of light.
 
 [01:08:52] Art Bell:  
-Okay, I guess I I I. It still seems like there has to be a communication that is occurring at at a fast at at at at what exceeds the speed of light, instantaneous, virtually instantaneously. This is happening now. There's an entanglement. Can you explain to me the manner of entanglement that causes this to happen?
+Okay, I guess. It still seems like there has to be a communication that is occurring at what exceeds the speed of light, instantaneous, virtually instantaneously. This is happening now. There's an entanglement. Can you explain to me the manner of entanglement that causes this to happen?
 
 [01:09:19] Sean Carroll:  
 Well, what I would say is that you can tell the story without ever using the idea of instantaneous change across very large distances. So the story is that if you and I both observe our particles, and then later we meet up and we ask each other what happened, we will never both be saying that we observed our particles to be going counterclockwise. One of us will get one answer, the other will get the other answer, and then you can say, "Well, how could that happen? You know, what must have gone past?" And I can just say, "Look, the rules don't say that a little signal had to go from one particle to the other. The rules just say that every time we get together, we will agree that our two particles were spinning in opposite directions."
@@ -656,7 +656,7 @@ Well, with what we know about physics, if we screw up the Earth, there are many 
 Yeah, I think that if you're thinking about what can go on, if you're thinking about what might happen if we destroy the Earth, it depends on what you mean by destroying the Earth. If we really do have some sort of nuclear war, I actually personally don't think that would destroy the Earth and kill all the human beings. It would be a terrible disaster and a cataclysm, but but humanity would probably survive. And if you're talking about global climate change, then it's a different thing. But it still remains true that living in Antarctica or living in the bottom of the ocean is a more hospitable environment than living on the Moon or living on Mars. So it's nice to contemplate visiting other planets and colonizing them, but it's not a practical suggestion in terms of extending our lifespan in the foreseeable future.
 
 [01:28:22] Art Bell:  
-No, and since the closer in planets are not hospitable, what what I said about getting to another star system is sadly true, isn't it? In other words,
+No, and since the closer in planets are not hospitable, what I said about getting to another star system is sadly true, isn't it? In other words,
 
 [01:28:34] Sean Carroll:  
 Well, it takes a long time. It's not that you can't do it. To get to the nearest star requires four years if you travel very close to the speed of light. So
@@ -949,7 +949,7 @@ It might not be, but there is a public discussion going on. So, if someone had a
 I guess you can. And then Jim, I get these questions on a computer as we go along with the program. Jim in Sandy, Utah, says somewhat flippantly, "When I daydream, a blue collar gets into trouble. When your guest daydreams, he gets paid big bucks. Have we actually gained anything from his or any other scientist's daydreaming?"
 
 [02:03:49] Sean Carroll:  
-I think the bucks are perhaps not as big as he's mentioning that they are. No one ever goes into theoretical cosmology and particle physics for the money. Let's put it that way. It's a lot of work. There's a lot of people who want to do this for a living who don't get to. And but but he raises a serious question. You know, what good is it? Is it worth the money that we put into it?
+I think the bucks are perhaps not as big as he's mentioning that they are. No one ever goes into theoretical cosmology and particle physics for the money. Let's put it that way. It's a lot of work. There's a lot of people who want to do this for a living who don't get to. And but he raises a serious question. You know, what good is it? Is it worth the money that we put into it?
 
 [02:04:14] Art Bell:  
 Yes.

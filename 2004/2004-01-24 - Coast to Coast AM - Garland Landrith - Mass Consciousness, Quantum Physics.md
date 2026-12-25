@@ -1032,7 +1032,7 @@ Yeah, it means it can be in all places at once. Which means it breaks every time
 Yes.
 
 [01:03:14] Garland Landrith:  
-Which is what we're starting to see in consciousness. What you've been doing, what you've been doing with your experiments, is in a sense demonstrating that something is going on here.
+Which is what we're starting to see in consciousness. What you've been doing with your experiments, is in a sense demonstrating that something is going on here.
 
 [01:03:23] Art Bell:  
 What I stumbled into. Did now this has been going on for I don't know, a couple of years maybe, or more. A couple of years, I don't know, a little more than that. And what I stumbled into was, to me, a little bit frightening, to be honest with you. Yeah, totally intriguing, you know, and I went stumbling into it like a kid, kind of, hardly thinking about it. And then I began to think about it. When I really began to think about it, it scared me, and I-
@@ -2283,7 +2283,7 @@ Yeah, there's not much question about that.
 And I think you're right. I think people are starting to become aware of it, and but there seems to be inertia. Have you noticed that? I mean, in spite of all the fact that all these people are, you know, even agree with it, there seems to be huge inertia for doing something about it.
 
 [02:33:41] Art Bell:  
-There is, there is, but it's a, an accelerating, continuing process that hasn't stopped yet. So
+There is, there is, but it's an accelerating, continuing process that hasn't stopped yet. So
 
 [02:33:48] Garland Landrith:  
 No, no, and I agree. I think what, but this is a continuum in the collective consciousness. The collective consciousness changes as we, grow as a people. I mean, you think about it. In the wars past, nobody cared about collateral damage. Now it's a big deal.
@@ -2643,7 +2643,7 @@ Counterclockwise.
 Okay, counterclockwise.
 
 [02:50:21] Art Bell:  
-Well, all right. Maybe we can all get together and I don't know, start it going the other way. I'm not sure what the relevance of the question was exactly. At all. So, so there you are. Anyway, it doesn't matter because we're out of time. You have a website, doctor.
+Well, all right. Maybe we can all get together and I don't know, start it going the other way. I'm not sure what the relevance of the question was exactly. At all. So there you are. Anyway, it doesn't matter because we're out of time. You have a website, doctor.
 
 [02:50:40] Garland Landrith:  
 Yes, Universe Lies Within.

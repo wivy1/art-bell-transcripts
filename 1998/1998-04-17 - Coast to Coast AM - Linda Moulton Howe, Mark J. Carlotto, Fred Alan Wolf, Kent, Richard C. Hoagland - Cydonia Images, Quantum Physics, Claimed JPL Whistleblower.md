@@ -1102,7 +1102,7 @@ Yes, sir.
 Go for coffee. Go for whatever. Yes.
 
 [01:43:28] Kent:  
-Well, I didn't really do do the bit. I was basically your usual errand boy. I didn't bring Chinese takeout or anything, and but I was your basic errand boy there. I ran errands for the upper mucky mucks and the big wigs and just basic every everyday stuff.
+Well, I didn't really do the bit. I was basically your usual errand boy. I didn't bring Chinese takeout or anything, and but I was your basic errand boy there. I ran errands for the upper mucky mucks and the big wigs and just basic every everyday stuff.
 
 [01:43:48] Art Bell:  
 All right, you were employed by JPL as of about what date?
@@ -1681,7 +1681,7 @@ Yes, sir.
 Go for coffee. Go for.
 
 [02:18:52] Kent (recording):  
-Yes. Well, I didn't really do do the coffee bit. I was basically your usual errand boy. I didn't bring Chinese takeout or anything, and but I was your basic errand boy there. I ran errands for the upper mucky mucks and the big wigs and just basic every everyday stuff.
+Yes. Well, I didn't really do the coffee bit. I was basically your usual errand boy. I didn't bring Chinese takeout or anything, and but I was your basic errand boy there. I ran errands for the upper mucky mucks and the big wigs and just basic every everyday stuff.
 
 [02:19:13] Art Bell (recording):  
 All right, you were employed by JPL as of about what date?

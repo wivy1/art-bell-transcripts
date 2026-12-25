@@ -1962,7 +1962,7 @@ Yes, I had a question about. I have two questions actually.
 All right.
 
 [02:19:21] Caller 6:  
-One was that has he found any connection with the UFO phenomenon, with any landings on the moon or your Mars thing, and my second question was: if you the pictures of of the astronauts on the moon, could you tell what astronauts they were?
+One was that has he found any connection with the UFO phenomenon, with any landings on the moon or your Mars thing, and my second question was: if you the pictures of the astronauts on the moon, could you tell what astronauts they were?
 
 [02:19:48] Richard C. Hoagland:  
 Yes, are giving out names and missions, all of that.
@@ -2031,7 +2031,7 @@ Hi, I have a kind of a multi-part question here. Beginning with watching one of 
 This is the work of Stan Tenen at the Meru Foundation.
 
 [02:22:54] Caller 7:  
-Okay, I had earlier, I think it was on I don't know, the Discovery Channel or something, had seen a deal on the Hebrew language having a each letter having a a numerical equivalent and the words having like an equation. I was wondering if anyone has found any correlation between your hyperdimensional physics and some of these equations, and and
+Okay, I had earlier, I think it was on I don't know, the Discovery Channel or something, had seen a deal on the Hebrew language having a each letter having a numerical equivalent and the words having like an equation. I was wondering if anyone has found any correlation between your hyperdimensional physics and some of these equations, and and
 
 [02:23:19] Richard C. Hoagland:  
 The short answer is yes, stunning correlations.
@@ -2046,7 +2046,7 @@ Tenen and I are going to do a video together, and we're going to lay this out wi
 Oh,
 
 [02:23:36] Richard C. Hoagland:  
-There is so much information here to be processed and verified that we we are looking long down the road from what we can talk about publicly.
+There is so much information here to be processed and verified that we are looking long down the road from what we can talk about publicly.
 
 [02:23:44] Caller 7:  
 Right, I understand.
@@ -2055,7 +2055,7 @@ Right, I understand.
 But your but your question is very appropriately timed because it's now time to bring these together: the Hebrew language, the letter forms, as well as the sacred forms of the Greek alphabet and the Arabic alphabet, to name three, all appear be derived from the same mathematical equation, which generates a shadowgram, which generates the letters. All right, and when you look at that shadowgram from different directions, different geometric angles, it looks different. That's what gives you the different letter shapes. It looks as if these ancient sacred texts that talk about the origin of everything are written in a language crafted out of the very mathematics that describes everything. And somebody did that by design.
 
 [02:24:39] Caller 7:  
-That wouldn't make sense. I had seen a a show about a guy who went into a a cave for a while and and it changed his his internal clock and his I happened to just be thinking about it and looked at the the timing his clock changed to and it was actually correlated to a very closely to a Martian day I thought that was kind of interesting
+That wouldn't make sense. I had seen a show about a guy who went into a cave for a while and it changed his internal clock and his I happened to just be thinking about it and looked at the timing his clock changed to and it was actually correlated to a very closely to a Martian day I thought that was kind of interesting
 
 [02:24:59] Richard C. Hoagland:  
 Yeah, the human circadian rhythm, which is the natural biological clock, right, when you, when you put, when you isolate people from day-night cycles, their clock tends to drift so that it's closer to 25 hours.
@@ -2103,7 +2103,7 @@ All right, this caller has something else, sir.
 Okay, the last two things are really quick here. One of the preeminent people in in physics today, being Stephen Hawking, I would would like to know if anyone has gotten him any information on your hyperdimensional physics, because I think he could probably really do a great deal in this, knowing his interests. And finally, I recall on the news, and I had another friend that remembered this. The day that the Russian Mars satellite came up missing, they had a picture of the last thing the Russian Mars satellite saw, and it was an object coming toward it. Now, I don't recall exactly what it was, but I recall the news person saying that it was a cylindrical object about a mile long. Now, that could be given the you know being in space, hard to tell things. And I'm wondering if if you happen to remember that.
 
 [02:26:48] Art Bell:  
-All right, I do. Yes. What What do you recall of the description of the object, Richard?
+All right, I do. Yes. What do you recall of the description of the object, Richard?
 
 [02:26:54] Richard C. Hoagland:  
 Well, all right. The actual object is not what it was claimed to be. The this just gets complicated. If you're trying to keep something secret, Arthur, in the in the world we live in now, it's very hard to keep secret.
@@ -2217,7 +2217,7 @@ I know. All right.
 Read what he says. In fact, I should probably read it to you.
 
 [02:33:36] Art Bell:  
-Listen, we we are utterly out of time again.
+Listen, we are utterly out of time again.
 
 Yes, we are. Oh,
 
