@@ -211,7 +211,7 @@ Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-12
 Now here again, Art Bell.
 
 [00:21:58] Art Bell:  
-Once again, here I am. Good morning, everybody. All right. Usually we call it. They did big, big piece last night on CBS about Trevor Baylis, the inventor of the Baygen Freeplay Radio. But after all the news lately, Bob Crane is going to start calling it the El Nino Radio. Have you seen the forecast for the El Nino? Oh my God! Five to ten degrees raise in ocean temperatures. They're talking about three times the normal rainfall along the west coast and the southwest. Sounds like we're in trouble, weatherwise. But that's nothing new on this program. We've been saying it for oh, I don't know, a couple of years, and certainly months and months now with Stan Deyo in Australia. Remember, folks, you heard it here first-not by a day or two, but by months. Anyway, when the weather gets bad, the power goes out. I mean, that's how it works. Power goes out. When you've had big storms, I'm sure you've noticed that your power flickers, dims, and then generally goes out. That's when you're going to want the Baygen Radio, and I wouldn't wait one more minute to get one. You get AM and FM and seven bands of shortwave. It's a full-size portable. It was built in South Africa, and I tell you, it's built like a tank. It's got a crank on the outside, and here's the deal: you turn the crank for thirty seconds, and this full-size portable weighs seven pounds, plays at full room volume on AM, FM, or shortwave for thirty minutes. Now, if you can think of a better emergency radio to have around, you better go buy it. There is no better. This is it. Get one in the morning from Bob Crane. The number is 1-800-522-8863. That's 1-800-522-8863. 
+Once again, here I am. Good morning, everybody. All right. Usually we call it. They did big, big piece last night on CBS about Trevor Baylis, the inventor of the Baygen Freeplay Radio. But after all the news lately, Bob Crane is going to start calling it the El Nino Radio. Have you seen the forecast for the El Nino? Oh my God! Five to ten degrees raise in ocean temperatures. They're talking about three times the normal rainfall along the west coast and the southwest. Sounds like we're in trouble, weatherwise. But that's nothing new on this program. We've been saying it for oh, I don't know, a couple of years, and certainly months and months now with Stan Deyo in Australia. Remember, folks, you heard it here first-not by a day or two, but by months. Anyway, when the weather gets bad, the power goes out. I mean, that's how it works. Power goes out. When you've had big storms, I'm sure you've noticed that your power flickers, dims, and then generally goes out. That's when you're going to want the Baygen Radio, and I wouldn't wait one more minute to get one. You get AM and FM and seven bands of shortwave. It's a full-size portable. It was built in South Africa, and I tell you, it's built like a tank. It's got a crank on the outside, and here's the deal: you turn the crank for 30 seconds, and this full-size portable weighs seven pounds, plays at full room volume on AM, FM, or shortwave for thirty minutes. Now, if you can think of a better emergency radio to have around, you better go buy it. There is no better. This is it. Get one in the morning from Bob Crane. The number is 1-800-522-8863. That's 1-800-522-8863. 
 
 Now, how did the debate that is about to ensue get started?
 
@@ -523,7 +523,7 @@ Because it basically would have obsoleted every other film they ever had on the 
 Ooh,
 
 [00:55:39] Richard C. Hoagland:  
-If you can take a picture. If I can give Grandma a piece of a film, it's just now beginning to quietly come out. You'll notice the films, the commercial color film that's available. The latitude is getting better and better. That's because Kodak decided when they basically bought out the licensing agreement from EG&G because that's where Charlie worked. I mean, his relationship was through EG&G. And when you work for big laboratories, your own inventions many times are not yours; they're owned by the company you work for. So, EG&G and Kodak worked out a deal, whereby Kodak could sit on this incredible breakthrough thirty years ago, and slowly dribble it into the marketplace.
+If you can take a picture. If I can give Grandma a piece of a film, it's just now beginning to quietly come out. You'll notice the films, the commercial color film that's available. The latitude is getting better and better. That's because Kodak decided when they basically bought out the licensing agreement from EG&G because that's where Charlie worked. I mean, his relationship was through EG&G. And when you work for big laboratories, your own inventions many times are not yours; they're owned by the company you work for. So, EG&G and Kodak worked out a deal, whereby Kodak could sit on this incredible breakthrough 30 years ago, and slowly dribble it into the marketplace.
 
 [00:56:24] Art Bell:  
 All right, but that I have a little hard time with, Richard. It seems to me that if something that dramatic had been invented, you're virtually telling us it's like the hundred mile per hour carburetor, a mile per gallon carburetor.
@@ -859,7 +859,7 @@ There's a famous picture of Alan Bean taken by Conrad or Conrad taken by Bean. T
 Well, because one astronaut was standing on an elevation, the other no, it was standing in a hole.
 
 [01:11:55] James Collier:  
-See in the reflecting plate of the mask that the guy's wearing, in the gold plate that he's in front of the LM on a flat surface. No, he's not about the LM. No more than twelve feet away, cause you can see the shadow.
+See in the reflecting plate of the mask that the guy's wearing, in the gold plate that he's in front of the LM on a flat surface. No, he's not about the LM. No more than 12 feet away, cause you can see the shadow.
 
 [01:12:05] Richard C. Hoagland:  
 That's taken a good mile away from the LM over the horizon.
@@ -1519,7 +1519,7 @@ Oh, because they didn't hear
 The first two hours of this. No, that's correct. They did not.
 
 [01:42:23] James Collier:  
-Okay, so let me in thirty seconds. I'm going to tell them this.
+Okay, so let me in 30 seconds. I'm going to tell them this.
 
 [01:42:26] Art Bell:  
 Well, you can't. You don't have thirty seconds. You will when we come back. We're at the bottom of the hour. We spent a lot of time giving out numbers and information and stuff. All right. Right. So everybody hold tight, and we'll be right back. James Collier from New York, Richard C. Hoagland from an area near Albuquerque. Did we or did we not go to the moon? That's the question.
@@ -1755,7 +1755,7 @@ I know it doesn't make any difference.
 It's not homogenous. It's heterogeneous. It has different characteristics. No, but that's why we ostensibly went to different places.
 
 [01:59:54] James Collier:  
-I know, but the soil they took soil samples. They hand pounded a core into the ground three feet, so we know at that point in some places,
+I know, but the soil they took soil samples. They hand pounded a core into the ground 3 feet, so we know at that point in some places,
 
 [02:00:02] Richard C. Hoagland:  
 And they had incredible difficulty pounding it in a few feet away in other places.
@@ -2282,7 +2282,7 @@ Well, but how do you know?
 No, wait a minute. Listen to me.
 
 [02:39:46] Richard C. Hoagland:  
-How do you know it's twelve inches?
+How do you know it's 12 inches?
 
 [02:39:48] James Collier:  
 Because I can see. He put his hand on it, and you can do the measurement yourself. When he comes down the cone, he puts his hand around the side of it, and then you do the measurement. It goes up to the ceiling. There is no cone in the real LM, Richard. And so when he comes down, he dives. The length of the cone. Wait, the length of the cone.

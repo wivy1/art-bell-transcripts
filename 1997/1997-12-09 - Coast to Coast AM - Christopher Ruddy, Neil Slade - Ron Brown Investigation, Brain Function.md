@@ -329,7 +329,7 @@ Okay, you would give us permission to put it on our website. Keith, go get it.
 And if you can hook it up to your website, that would be great.
 
 [00:28:05] Art Bell:  
-Probably within the next ten minutes.
+Probably within the next 10 minutes.
 
 [00:28:07] Christopher Ruddy:  
 And the here's the other thing: we have what Gormley didn't know when he was telling me this, and he said to me, "If you could see the brain and it did go into the brain, then that would be a problem. That would be really bad." But what he didn't know at the time was that I have the X-rays, or photocopy, photo negatives of them, or photographs of them, and that I had the photograph of the wound, the hole, and in the bullet hole or the apparent bullet hole, you can see visible brain. And Cogswell says you can see visible brain. He says the X-ray shows. I took it to independent experts. They all said you can see the brain, and it's clear that that penetrated the skull. And what's incredible now is that Lieutenant Colonel Hause, he personally examined it at the site, and all he could see was the brain. It cut right through whatever it was, and you don't get a perfectly cylindrical hole, a perfect circle like that, unless it's something of extremely high velocity, much higher than you would get in a plane crash.

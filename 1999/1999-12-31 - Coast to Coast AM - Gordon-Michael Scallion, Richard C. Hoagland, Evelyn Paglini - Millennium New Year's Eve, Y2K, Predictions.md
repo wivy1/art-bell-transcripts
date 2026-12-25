@@ -421,7 +421,7 @@ It's amazing.
 It was it was like you know seeing this this interconnectedness that that's possible shows us our potential. But even knowing all of that, there will be another cycle. Everything has a cycle, and it's a natural rhythmic cycle of the Earth.
 
 [01:02:05] Art Bell:  
-Yes. And here's where I want to ask you a big question. You know the weather changes on Earth right now, Gordon. are obvious obvious to almost everybody. The Arctic has lost 40% of the ice depth. The Antarctica has ice fields falling off. The glaciers are melting. The signs are everywhere, and the weather-I mean, the storms that just hit Europe, for example-unbelievable storms. What would have been Category Four hurricanes that shouldn't even be developing at this time of year in the winter in Europe, and yet they slammed into Europe with horrid destruction. And our own storms, our hurricanes, our tornadoes-they're all getting bigger and more frequent. And is that a part of this cycle?
+Yes. And here's where I want to ask you a big question. You know the weather changes on Earth right now, Gordon, are obvious obvious to almost everybody. The Arctic has lost 40% of the ice depth. The Antarctica has ice fields falling off. The glaciers are melting. The signs are everywhere, and the weather-I mean, the storms that just hit Europe, for example-unbelievable storms. What would have been Category Four hurricanes that shouldn't even be developing at this time of year in the winter in Europe, and yet they slammed into Europe with horrid destruction. And our own storms, our hurricanes, our tornadoes-they're all getting bigger and more frequent. And is that a part of this cycle?
 
 [01:02:57] Gordon-Michael Scallion:  
 It is part of it. It's according to the American Red Cross. This is the 1999 was the most destructive year in recorded history. We had more natural disasters affecting more places on the planet than ever before, and and so you know the Red Cross is is one of those organizations that I I support wholeheartedly. In fact, the the royalties from my book, *Notes from the Cosmos*, are donated to organizations like the Red Cross.
@@ -499,7 +499,7 @@ That is my belief. There is there is currently no scientific evidence to support
 Right.
 
 [01:09:00] Gordon-Michael Scallion:  
-Which for the past fifty years has been, and when it gets to that point, it's at at that point where it snaps, and and the and the magnetic field adjusts itself. It's like the Earth is a spinning gyroscope, and it wants to remains remains stable.
+Which for the past 50 years has been, and when it gets to that point, it's at at that point where it snaps, and and the and the magnetic field adjusts itself. It's like the Earth is a spinning gyroscope, and it wants to remains remains stable.
 
 [01:09:20] Art Bell:  
 The star track equivalent of shields down.
@@ -3084,7 +3084,7 @@ What's it been like? Well, it's kind of crushing in from the back here. It's a l
 Once in a lifetime.
 
 [04:05:17] Dan Raviv:  
-Similar story in Washington D.C. where President Clinton, his wife Hillary, and daughter Chelsea joined over a hundred thousand people enjoying fireworks.
+Similar story in Washington D.C. where President Clinton, his wife Hillary, and daughter Chelsea joined over 100,000 people enjoying fireworks.
 
 [04:05:26] Peter Maer:  
 The sky above Washington's stark white landmarks, the Lincoln Memorial and the Washington Monument, looks like a giant sparkler. Streams of blue and gold fireworks and red, white, and blue laser beams are filling the first morning of the year 2000.
@@ -5106,7 +5106,7 @@ Yes, there has.
 Oh, there was one.
 
 [05:16:34] Caller 45 (Bill):  
-We had approximately, or news were estimating, ten thousand people in the city of Anchorage. They had nine blocks, nine blocks, blocked off for the entertainment for the New Year. Right. And they at eleven o'clock, they had a bomb threat in the Performing Arts Building. Oh, brother. And they evacuated the Performing Arts and the Egan Center. And the fireworks to go were to go off at midnight. They postponed that for ten minutes after. Oh. And still did not let anyone in the building. Oh. Well, at least nothing actually happened, right? No, nothing did. Just a just a prank. Evidently a prank call is still being investigated, and if they catch the culprit, he will be prosecuted to the fullest.
+We had approximately, or news were estimating, 10,000 people in the city of Anchorage. They had nine blocks, nine blocks, blocked off for the entertainment for the New Year. Right. And they at eleven o'clock, they had a bomb threat in the Performing Arts Building. Oh, brother. And they evacuated the Performing Arts and the Egan Center. And the fireworks to go were to go off at midnight. They postponed that for ten minutes after. Oh. And still did not let anyone in the building. Oh. Well, at least nothing actually happened, right? No, nothing did. Just a just a prank. Evidently a prank call is still being investigated, and if they catch the culprit, he will be prosecuted to the fullest.
 
 [05:17:23] Art Bell:  
 Yeah, unusual to have that happen. I said earlier that Anchorage is kind of a close community. Yes, it is. It's now a bigger city than when I lived there, but still. Sorry to hear it. Anyway, welcome to the program. What's up?
@@ -6279,13 +6279,13 @@ Sixty-two below.
 Where exactly are you?
 
 [06:15:21] Caller 59 (Ron):  
-We're towards Manley Hot Springs. That'd be about eighty miles west of Fairbanks.
+We're towards Manley Hot Springs. That'd be about 80 miles west of Fairbanks.
 
 [06:15:28] Art Bell:  
 West of Fairbanks. Oh man, you are out in the middle of nowhere.
 
 [06:15:31] Caller 59 (Ron):  
-Yeah. Well, I live on a fly-in remote lake. In fact, there's I don't have anybody around me right now for ten miles away.
+Yeah. Well, I live on a fly-in remote lake. In fact, there's I don't have anybody around me right now for 10 miles away.
 
 [06:15:40] Art Bell:  
 So you're using what?

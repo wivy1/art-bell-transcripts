@@ -26,10 +26,10 @@ This is John from Sandy Valley.
 John, Sandy Valley is just I don't know how many miles from Pahrump.
 
 [00:14:18] Caller 1 (John):  
-I think we were about twenty miles south of you.
+I think we were about 20 miles south of you.
 
 [00:14:19] Art Bell:  
-About twenty miles south, right?
+About 20 miles south, right?
 
 [00:14:21] Caller 1 (John):  
 Yeah, and I had my chain link fence ripped out, with the poles bent completely over.
@@ -902,7 +902,7 @@ Right. Every time a gust would hit it, it would pick the tree up a few more inch
 Oh yeah,
 
 [00:48:44] Caller 15 (Charles):  
-And. But this whole valley in here, you couldn't see the mountain range anywhere, and we're south of Death Valley about fifty miles, I guess, and this whole valley in here was just covered with dust, and like you say, it just about sandblasted my truck too.
+And. But this whole valley in here, you couldn't see the mountain range anywhere, and we're south of Death Valley about 50 miles, I guess, and this whole valley in here was just covered with dust, and like you say, it just about sandblasted my truck too.
 
 [00:49:01] Art Bell:  
 And did it?
@@ -917,7 +917,7 @@ Sorry to hear it. So you're how many miles away now?
 What, 32 miles southwest? You guys.
 
 [00:49:07] Art Bell:  
-Thirty two miles southwest, and you hear KNYE just fine there, huh?
+32 miles southwest, and you hear KNYE just fine there, huh?
 
 [00:49:10] Caller 15 (Charles):  
 I hear KNYE very good, very good.
@@ -1274,7 +1274,7 @@ My guest is Warren Faidley. He's one of the premier storm chasers in America, an
 All right, Warren, this may be outside your immediate storm chasing experience. However, it may relate to what we're talking about tonight. You know, we've got a situation in the world right now where, for example, the Larsen B ice shelf just collapsed and is in a million pieces right now and can be seen from satellite at the down at the Antarctic. At the North Pole, our Navy is talking about a new ocean because it's melting. No more subs being able to hide under the ice up there because there won't be any ice in Alaska. The tundra is melting. I mean, there are some fairly significant changes going on in the world right now, and that's bound to affect your work.
 
 [01:33:43] Warren Faidley:  
-Absolutely, and over the course of the last twenty years, I've noticed changes. The best example, if you ask anyone here in the Southwest, in Tucson, about the summer monsoons, they'll tell you that in the last ten to fifteen years, the monsoons have changed. As a matter of fact, most of the what I would consider my best lightning shots were accomplished ten or fifteen years ago when we had a large volume, a large number of summer thunderstorms. But in the last ten or fifteen years, that number has dropped off.
+Absolutely, and over the course of the last 20 years, I've noticed changes. The best example, if you ask anyone here in the Southwest, in Tucson, about the summer monsoons, they'll tell you that in the last ten to fifteen years, the monsoons have changed. As a matter of fact, most of the what I would consider my best lightning shots were accomplished ten or fifteen years ago when we had a large volume, a large number of summer thunderstorms. But in the last ten or fifteen years, that number has dropped off.
 
 [01:34:14] Art Bell:  
 Yeah, we also have the same monsoons you do, and they just don't come up here anymore.

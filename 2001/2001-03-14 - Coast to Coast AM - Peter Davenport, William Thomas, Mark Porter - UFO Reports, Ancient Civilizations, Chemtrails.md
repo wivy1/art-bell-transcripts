@@ -1992,7 +1992,7 @@ This is me. Okay. I thank you for taking my call. I'm calling from Southern Cali
 All right.
 
 [03:27:31] Caller 27:  
-And it was either February 21st or February 22nd. We had a beautiful blue sky for a change, and somebody used it for a chalkboard up there. And a few days later, my son suddenly came down quite ill, fever of 104. Currently, he's been into the doctor every day for the last ten days, and he is currently peeling from his feet and from his hands. Do you have any comments or suggestions? I have contacted the county health department as of yesterday.
+And it was either February 21st or February 22nd. We had a beautiful blue sky for a change, and somebody used it for a chalkboard up there. And a few days later, my son suddenly came down quite ill, fever of 104. Currently, he's been into the doctor every day for the last 10 days, and he is currently peeling from his feet and from his hands. Do you have any comments or suggestions? I have contacted the county health department as of yesterday.
 
 [03:28:05] William Thomas:  
 Well, we are, and I myself have encountered severe rashes and itching. People are reporting sores on their faces. I don't have a good handle on how widespread that is. I'm very concerned by your report of actual peeling skin. I know that William Wallace's animals took sick, and the skin peeled off one of his dogs, and the dog died.

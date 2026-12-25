@@ -3022,7 +3022,7 @@ Pulaski, Tennessee.
 Where is that?
 
 [02:14:35] Caller 39 (Kevin):  
-It's south of Nashville, seventy miles south of Nashville.
+It's south of Nashville, 70 miles south of Nashville.
 
 [02:14:39] Art Bell:  
 Okay.
@@ -3691,7 +3691,7 @@ Yeah, well, you can be thankful that we drive our four cylinders and get good ga
 So I've only got three cylinders.
 
 [02:37:43] Caller 47 (Italian Stallion):  
-Oh, you do, and that Geo-that's right-they get about fifty miles to the gallon at least.
+Oh, you do, and that Geo-that's right-they get about 50 miles to the gallon at least.
 
 [02:37:48] Caller 47 (Italian Stallion):  
 Wow, that's great. Well, I'd keep that car then and not get a Cadillac or anything.

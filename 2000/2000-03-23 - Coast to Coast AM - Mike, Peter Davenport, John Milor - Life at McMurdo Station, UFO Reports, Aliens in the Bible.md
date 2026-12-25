@@ -374,7 +374,7 @@ Well, have you ever cooked for a living?
 No.
 
 [00:28:15] Mike:  
-You're either the hero or the scapegoat. Yeah. And when you're cooking for two hundred people, you're not everybody's hero. The days you make half the base happy, you make the other half unhappy. It's a little easier now. Over the summer, the population stayed at about 800 for the summer months, getting up to about 1,000 when the supply ship came in. But yeah, you can never keep everybody happy. So there are days when folks like me, there are days when I'd rather not show my face. You know, it just like any job anywhere, you do your best and you hope you are getting the job done.
+You're either the hero or the scapegoat. Yeah. And when you're cooking for 200 people, you're not everybody's hero. The days you make half the base happy, you make the other half unhappy. It's a little easier now. Over the summer, the population stayed at about 800 for the summer months, getting up to about 1,000 when the supply ship came in. But yeah, you can never keep everybody happy. So there are days when folks like me, there are days when I'd rather not show my face. You know, it just like any job anywhere, you do your best and you hope you are getting the job done.
 
 [00:28:54] Art Bell:  
 Mike, from about now, you said until August, shortly, nobody will come, nobody will go because they cannot. And so you all are locked in together. Do you all ever get on each other's nerves?

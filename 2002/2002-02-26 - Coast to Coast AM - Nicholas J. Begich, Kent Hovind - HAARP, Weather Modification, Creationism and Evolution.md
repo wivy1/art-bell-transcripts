@@ -449,7 +449,7 @@ Well, I've never seen it. I don't know, but I've listened to the testimonies of 
 Certainly, you will admit that, aside from some evidence that is not full. I mean, we don't have a dinosaur in a zoo yet where we can go and look at it or anything like that.
 
 [00:43:21] Kent Hovind:  
-Well, there's some pictures on my website of some recent ones in this century. I've interviewed eighty people personally who claim they've seen. Dinosaurs are smaller. I guess to put it in perspective, if you go to my website, Doctor Dino.
+Well, there's some pictures on my website of some recent ones in this century. I've interviewed 80 people personally who claim they've seen. Dinosaurs are smaller. I guess to put it in perspective, if you go to my website, Doctor Dino.
 
 [00:43:35] Art Bell:  
 Smaller than they used to be.

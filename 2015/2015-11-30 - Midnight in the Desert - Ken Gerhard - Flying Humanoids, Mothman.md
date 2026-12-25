@@ -1026,7 +1026,7 @@ Wow, yeah, well, very indicative of the stories of the Kushtaka, you know the Ku
 Pretty creepy indeed. And if it had been a Twilight Zone, you know, it would have clearly been a monster. She would have opened fire. Only she would have hit it, and then of course when it's on the ground, it would have morphed back into her father, and it would have been horrible. So, yeah, that's like a shape-shifting story, I guess. I don't know what to tell you, young lady. That's one heck of a story.
 
 [02:01:46] Caller 10 (Ryan):  
-Well, it's real, and thanks for taking my call, Art. I've been listening to you for almost twenty years now, and I'm glad you're back.
+Well, it's real, and thanks for taking my call, Art. I've been listening to you for almost 20 years now, and I'm glad you're back.
 
 [02:01:52] Art Bell:  
 Okay, thank you very much, and take care. We've only got we have very short time here to the bottom of the hour. On Skype, you're on the air. Hello.

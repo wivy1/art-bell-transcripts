@@ -837,7 +837,7 @@ Yes.
 Found dead, wrapped in a rug. Okay. All right. Continue.
 
 [00:51:01] Deborah Moffitt:  
-So we left both houses empty. We found a new place to live. We were it was like ten miles up the hill from where we lived.
+So we left both houses empty. We found a new place to live. We were it was like 10 miles up the hill from where we lived.
 
 [00:51:10] Art Bell:  
 All right.
@@ -2474,7 +2474,7 @@ It is the third type of jinn. That is why you saw smoke. That is why you had cer
 Now, do jinn like water because this one had a lot of control over water.
 
 [02:22:24] Caller 13 (Josh):  
-Yes, they are. They are. I guess is the term people would know it as. They are elementals. You had the Iblis, the third kind, are rooted to one area but are capable of moving about. The other type, the second type, either takes the form of a dog or a snake. And because I was doing some quick research looking into that spear coming from the Congo, two hundred years ago in the Congo, King Leopold II had taken over that area and was cutting off hands of people who were not acting, weren't working fast enough. That place holds like fifty, sixty trillion dollars worth of minerals, and we're even here recently. The elected president in the Congo had been executed, and the United States, and Belgium had been accused of causing their president of being ousted.
+Yes, they are. They are. I guess is the term people would know it as. They are elementals. You had the Iblis, the third kind, are rooted to one area but are capable of moving about. The other type, the second type, either takes the form of a dog or a snake. And because I was doing some quick research looking into that spear coming from the Congo, 200 years ago in the Congo, King Leopold II had taken over that area and was cutting off hands of people who were not acting, weren't working fast enough. That place holds like fifty, sixty trillion dollars worth of minerals, and we're even here recently. The elected president in the Congo had been executed, and the United States, and Belgium had been accused of causing their president of being ousted.
 
 [02:23:23] Art Bell:  
 All right, very quickly in Islam, Iblis is a jinn who refused to bow for Adam. Does that sound familiar?

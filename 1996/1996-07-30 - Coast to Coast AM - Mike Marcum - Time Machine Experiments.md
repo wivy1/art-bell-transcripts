@@ -29,7 +29,7 @@ That's right.
 Sorry, arresting officer. It's been a how long has it been? A year?
 
 [00:05:26] Mike Marcum:  
-About sixteen months.
+About 16 months.
 
 [00:05:27] Art Bell:  
 Six? Wow. I think it was last April. All right. Anyway, he called and begged you in more ways than one to stop this madness, to return to being a normal person. Get it? Well, I guess you had a job, or maybe you didn't have a job then. I'm losing track of it all. At any rate, he didn't want you to continue. Now, tell the people what it is that you made. You got the. What were you trying to make? What had you done? You first, you built a little scale model of what's called a Jacob's ladder, right?
@@ -77,7 +77,7 @@ Yeah.
 Through this little machine, you had. How big was the little one that you built?
 
 [00:06:52] Mike Marcum:  
-Well, it was a twenty thousand volt spark at about a hundred milliamps. So. That's the. That's like the transformer itself was stuck in a five gallon bucket of oil. So.
+Well, it was a twenty thousand volt spark at about a hundred milliamps. So. That's the. That's like the transformer itself was stuck in a 5 gallon bucket of oil. So.
 
 [00:07:03] Art Bell:  
 Oh, I see.
@@ -164,7 +164,7 @@ Yep.
 Oh my! all right. How much voltage? Well, okay. First of all, where'd you go to get the transformers?
 
 [00:09:06] Mike Marcum:  
-At the time I was living in Stanbury and King. Stanbury is a small town, and King City is about roughly the same size, and it's about twelve miles away down the road, down Route One Six Nine. I got from the substation to that town.
+At the time I was living in Stanbury and King. Stanbury is a small town, and King City is about roughly the same size, and it's about 12 miles away down the road, down Route One Six Nine. I got from the substation to that town.
 
 [00:09:20] Art Bell:  
 So the transformers seem to be gathering useless dust.
@@ -314,7 +314,7 @@ They are.
 Yeah, I'm surprised they even give me electricity. But
 
 [00:12:27] Art Bell:  
-I would think after all this time, you know, they would be forgiving. But no. No. Anyway, so you got the transformers, you hook them up to this gigantic, gigantic Jacob's ladder, six feet tall, and you did what? You just go throw a switch or hit a break?
+I would think after all this time, you know, they would be forgiving. But no. No. Anyway, so you got the transformers, you hook them up to this gigantic, gigantic Jacob's ladder, 6 feet tall, and you did what? You just go throw a switch or hit a break?
 
 [00:12:49] Mike Marcum:  
 I hooked everything up. I just turned the breakers on.
@@ -413,7 +413,7 @@ Yeah.
 Which was how long?
 
 [00:16:06] Mike Marcum:  
-Sixty days.
+60 days.
 
 [00:16:07] Art Bell:  
 Two day, two months. No, no fun in the pokey. Was it miserable?
@@ -1015,7 +1015,7 @@ So. Well, you don't do anything in a small way, do you?
 Oh no, I start small and get bigger as I go along.
 
 [00:33:31] Art Bell:  
-Yeah, but I mean, this is a massive change. What you're talking about now-these magnets, ten feet and so-how about the grid that you're putting up? How tall is that going to be?
+Yeah, but I mean, this is a massive change. What you're talking about now-these magnets, 10 feet and so-how about the grid that you're putting up? How tall is that going to be?
 
 [00:33:43] Mike Marcum:  
 Let's see. It's
@@ -1036,7 +1036,7 @@ I mean, okay, I told you there was seven circles. Each circle had twenty-four el
 Yes, sir.
 
 [00:34:06] Mike Marcum:  
-Well, basically, those are just well. I use JB Weld to hold them together because I can't pick this thing up. Each one, each individual electromagnet weighs about two hundred pounds.
+Well, basically, those are just well. I use JB Weld to hold them together because I can't pick this thing up. Each one, each individual electromagnet weighs about 200 pounds.
 
 [00:34:16] Art Bell:  
 Good lord.
@@ -2386,7 +2386,7 @@ All well. There's twenty. There's seven circles. Each circle has twenty four in 
 And each electromagnet is how big?
 
 [01:26:02] Mike Marcum:  
-Including the core and the coil, about two hundred pounds.
+Including the core and the coil, about 200 pounds.
 
 [01:26:05] Art Bell:  
 Good God. All right. And so there are several seven circles of these.
@@ -2623,7 +2623,7 @@ Well, that was that would happen. That would happen with a black hole because th
 So it would be a localized effect, and it would not.
 
 [01:36:32] Mike Marcum:  
-Yeah. Now, if I use gravity instead of electromagnetism, that's another problem because I read in this book: if you like take sixteen hundred tons of iron, if you could compress it down to like the critical diameter for a black hole?
+Yeah. Now, if I use gravity instead of electromagnetism, that's another problem because I read in this book: if you like take 1,600 tons of iron, if you could compress it down to like the critical diameter for a black hole?
 
 [01:36:45] Art Bell:  
 Yes,

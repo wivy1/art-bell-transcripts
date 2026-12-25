@@ -718,7 +718,7 @@ I'm calling from Oklahoma City.
 Okay.
 
 [01:06:10] Caller 1:  
-I I've been listening to your show, and I just caught in on the latter part of your show this evening. One of the things I had in question when we were talking about reptilian, is I have a large amount of paperwork and work that's been gathered for the past ten years from a friend of mine who believes she's an alien or a part alien, and she has given me her work, and it has hundreds of drawings and cryptic writing, and I'd like to know whom I can get in touch with to show this work to.
+I I've been listening to your show, and I just caught in on the latter part of your show this evening. One of the things I had in question when we were talking about reptilian, is I have a large amount of paperwork and work that's been gathered for the past 10 years from a friend of mine who believes she's an alien or a part alien, and she has given me her work, and it has hundreds of drawings and cryptic writing, and I'd like to know whom I can get in touch with to show this work to.
 
 [01:06:45] Art Bell:  
 Well, cryptic writings, aliens. Does it seem to relate to some sort of reptilian connection?

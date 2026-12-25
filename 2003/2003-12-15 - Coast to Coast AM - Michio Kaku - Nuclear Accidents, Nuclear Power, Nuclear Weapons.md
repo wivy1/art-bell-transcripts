@@ -1172,7 +1172,7 @@ It's still on the books, basically.
 Exactly right. Something for people to know. It could be done again. And it's kind of sobering.
 
 [01:35:15] Michio Kaku:  
-Within a matter of months, a hundred thousand people just shipped off to race tracks and then to these camps.
+Within a matter of months, 100,000 people just shipped off to race tracks and then to these camps.
 
 [01:35:21] Art Bell:  
 You bet. And all of that somehow, Professor, all of that has got to shape you. Yes.

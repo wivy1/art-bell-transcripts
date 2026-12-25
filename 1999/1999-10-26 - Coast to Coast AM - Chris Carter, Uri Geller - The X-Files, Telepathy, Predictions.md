@@ -1609,7 +1609,7 @@ Well, I'll give you a real one. Just before the program began, I got news from t
 Well, this is interesting, Art, because this doesn't happen every day. You realize it does not. Not from two 747s, but in Israel, in my performances, when I did my shows in movie theaters, because there were no big auditoriums in Tel Aviv, so they always waited to the end of the movie, and then I my performance came on. There were many times sightings of triangular shapes in the sky. Now, if this is very interesting, that did you actually hear about it today before today's show?
 
 [02:09:20] Art Bell:  
-Yes, about ten minutes before the program began.
+Yes, about 10 minutes before the program began.
 
 [02:09:24] Uri Geller:  
 That's far out because maybe there is a connection.

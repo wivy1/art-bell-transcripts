@@ -767,7 +767,7 @@ Okay.
 I ordered the little one.
 
 [00:57:15] Art Bell:  
-Okay. Well, one day, one day, one day, take about sixty feet of wire, put an insulator on the end of it, throw it up in a tree or you know up to another side of an apartment or wherever you've got there, and it'll go nuts. I mean, you'll just hear ten times what you hear now.
+Okay. Well, one day, one day, one day, take about 60 feet of wire, put an insulator on the end of it, throw it up in a tree or you know up to another side of an apartment or wherever you've got there, and it'll go nuts. I mean, you'll just hear ten times what you hear now.
 
 [00:57:32] Caller 10 (Tim):  
 Oh, really?
@@ -1078,7 +1078,7 @@ I'll tell you, it's a beautiful, beautiful area. I've been all around the United
 Still kind of cold up there now, isn't it?
 
 [01:12:43] Caller 14:  
-Yeah, it's about ten degrees colder than, than normal, and it's been, you know, a cold winter all over. But
+Yeah, it's about 10 degrees colder than, than normal, and it's been, you know, a cold winter all over. But
 
 [01:12:50] Art Bell:  
 What's your temperature out there right now?
@@ -2958,7 +2958,7 @@ They were throwing beer bottles, tequila bottles,
 And parts of the truck.
 
 [03:13:05] Caller 38 (Diane):  
-Well, what they tried to do was take the shell off and throw the whole thing, but they couldn't, so they tore it up and started throwing parts out on the road, and this was going on for seventy miles.
+Well, what they tried to do was take the shell off and throw the whole thing, but they couldn't, so they tore it up and started throwing parts out on the road, and this was going on for 70 miles.
 
 [03:13:16] Art Bell:  
 Right.

@@ -160,7 +160,7 @@ Yes. This is definitely a heavily forested area, dense foliage, thick tree canop
 Okay.
 
 [00:09:52] Jonathan Reed:  
-And we had been walking for some time, and nothing outstanding happened, other than earlier in the day we had spotted deer. And of course, when wildlife appears, a dog will take off and go running, and that was the case. At times, Susie would take off, you know, like a bolt, and come back ten minutes later, you know, all tuckered out, but you know, probably treeing a raccoon or a squirrel or who knows what.
+And we had been walking for some time, and nothing outstanding happened, other than earlier in the day we had spotted deer. And of course, when wildlife appears, a dog will take off and go running, and that was the case. At times, Susie would take off, you know, like a bolt, and come back 10 minutes later, you know, all tuckered out, but you know, probably treeing a raccoon or a squirrel or who knows what.
 
 [00:10:24] Art Bell:  
 Dog fun.
@@ -244,7 +244,7 @@ Absolutely.
 And you obviously crushed this.
 
 [00:15:34] Jonathan Reed:  
-Well, as I swung, I screamed. It let out a scream, as I remember, at the same moment, and I hit the left side of the creature's head hard enough to slam it backwards into one side about four feet, and at the same time this was happening, my dog was literally imploding into nothing, almost evaporating.
+Well, as I swung, I screamed. It let out a scream, as I remember, at the same moment, and I hit the left side of the creature's head hard enough to slam it backwards into one side about 4 feet, and at the same time this was happening, my dog was literally imploding into nothing, almost evaporating.
 
 [00:16:07] Art Bell:  
 And that was the end of Susie, huh?
@@ -358,7 +358,7 @@ Maybe somebody can help me because at that point I knew I was so sick that I bar
 And for those who don't know, what we are about to dub the obelisk is also on my website to be viewed. You can see what the doctor is talking about right now if you get up there. Yeah, kind of like a diamond shape. I would certainly agree. I'm sitting here looking at it right now.
 
 [00:23:20] Jonathan Reed:  
-It was approximately eight or nine feet long, about two and a half feet in height, and about four feet wide.
+It was approximately 8 or 9 feet long, about 2.5 feet in height, and about 4 feet wide.
 
 [00:23:30] Art Bell:  
 You do not believe this was a ship, do you?

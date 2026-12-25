@@ -47,7 +47,7 @@ So after you went ahead and put him on the air and did the interview, I called h
 Ohio at that time.
 
 [00:06:14] Richard C. Hoagland:  
-That's right. And we probably talked for about thirty minutes. Linda had interviewed him or talked to him in the previous two hours. It took me a long time to get through because he was on the phone with her.
+That's right. And we probably talked for about 30 minutes. Linda had interviewed him or talked to him in the previous two hours. It took me a long time to get through because he was on the phone with her.
 
 [00:06:24] Art Bell:  
 Right.
@@ -65,7 +65,7 @@ But now, anyway, during that conversation, a couple things developed. One is he 
 Washington Post, Nightline, whatever.
 
 [00:07:02] Richard C. Hoagland:  
-Exactly, and I had, you know, obvious connections. I could set that up with one phone call. He agreed in our conversation to stay in touch. He seemed very surprised that I called him. In fact, he didn't seem to know who I was at the initial conversation, which I felt was a plus. He did say he had been to a library after this incident when he got to Ohio, and that he had looked up The Face on Mars, which was a book written some years ago by anthropologist Randolfo Pozos, which was a description of our first investigation of SRI. And he then connected my name with, you know, obviously the investigation in that document. But other than that recognition and the idea that I would call him in the middle of the night in a hotel room, it seemed perfectly copacetic. It seemed perfectly the way someone who was concerned for things that they had gotten in way over their head about would be responding. We left it that he would call me, and he hung up. Twenty-four hours later, roughly midnight the next night. This was what Friday night you did the interview.
+Exactly, and I had, you know, obvious connections. I could set that up with one phone call. He agreed in our conversation to stay in touch. He seemed very surprised that I called him. In fact, he didn't seem to know who I was at the initial conversation, which I felt was a plus. He did say he had been to a library after this incident when he got to Ohio, and that he had looked up The Face on Mars, which was a book written some years ago by anthropologist Randolfo Pozos, which was a description of our first investigation of SRI. And he then connected my name with, you know, obviously the investigation in that document. But other than that recognition and the idea that I would call him in the middle of the night in a hotel room, it seemed perfectly copacetic. It seemed perfectly the way someone who was concerned for things that they had gotten in way over their head about would be responding. We left it that he would call me, and he hung up. 24 hours later, roughly midnight the next night. This was what Friday night you did the interview.
 
 [00:08:19] Art Bell:  
 Yes.
@@ -116,7 +116,7 @@ The people at MSNBC were very, very helpful.
 And I won't use his name because he may want to write this under his own name. So. Yep. The point is, we had a number of different people investigating from a number of different directions, calling JPL, calling people in the personnel department, calling subcontractors, looking through the website. The bottom line was we could turn up nothing on a Kent Smith. More interesting, my friend in Hawaii turned up by going through the mailing departments and the supervisors in charge of couriers and all that. That there was no documentation sent either to the UN, to Langley, or to NASA headquarters on the 14th. Certainly not photographs, and certainly not by FedEx. So that part of his story, apart from his identity, did not apparently check out. And because my friend's pretty good and was able to reach several different levels and talk to people who were just they're doing their jobs, seemed increasingly unlikely that there had been some kind of curtain or screen dropped around this whole thing, and it became more likely that there were major problems with Kent's story. In the meantime, I think it was Monday night that he called, and he was in a really desperate panic. In fact, he was in such a panic that I know you talked to him, and you can confirm that he sounded really on the edge. Right?
 
 [00:11:45] Art Bell:  
-Yeah, I got a call from him about thirty seconds before I went on the air, and he was just outright panic. There's no other word for it. I mean, he was in a in an outright panic.
+Yeah, I got a call from him about 30 seconds before I went on the air, and he was just outright panic. There's no other word for it. I mean, he was in a in an outright panic.
 
 [00:11:59] Richard C. Hoagland:  
 And my feeling was, you know, have you ever been in a position where
@@ -401,7 +401,7 @@ The real essence of this mission is what's on those images. And there's astonish
 You know, this had to be a pretty well laid out plan on somebody's part. I mean, here was this guy hopping all over geography, making calls and trying to convince Linda Moulton Howe and myself, that he's legit. So this had to be a pretty complicated disinformation plan. But if it is again, I say, if they were coming after me, they're off their rockers. They must be awfully angry at some of what we have done to do this.
 
 [00:33:20] Richard C. Hoagland:  
-Well, he did say tonight, flat out, he said you're getting really close. And the reason I think we should take that seriously is as David is going to show you, this individual Kent was not the outsider, the poor dumb courier brought in for a kind of a gopher job, you know, ten months ago. But from the pattern of the reversals, he is as part of the in-crowd in this rogue group as any of the other people that we have reversed or analyzed, and that's the fingerprints that gave him away. Which puts, in other words, we need to put into context what he said and the other things he revealed, because again, some of it could be disinformation, but the reversals show a pattern which is not disinformation, and that's how he got caught.
+Well, he did say tonight, flat out, he said you're getting really close. And the reason I think we should take that seriously is as David is going to show you, this individual Kent was not the outsider, the poor dumb courier brought in for a kind of a gopher job, you know, 10 months ago. But from the pattern of the reversals, he is as part of the in-crowd in this rogue group as any of the other people that we have reversed or analyzed, and that's the fingerprints that gave him away. Which puts, in other words, we need to put into context what he said and the other things he revealed, because again, some of it could be disinformation, but the reversals show a pattern which is not disinformation, and that's how he got caught.
 
 [00:34:10] Art Bell:  
 Well, yes, I, you know, once somebody has lied, I'm hesitant to believe anything at all they're going to say, and I would like to offer one more time, just in case. I mean, we all know Kent sitting out there, probably with a nervous tic, listening to every word of this, anticipating the reversals that are about to come up, and again, if you have any possible defense whatsoever, anything that you would like to get off your disinformational chest, you've got my number. Call it from a phone booth or whatever. Give me a number, and we'll call and get you on the air. But you don't expect him to take me up on that offer, do you?
@@ -491,7 +491,7 @@ Okay. Well, the best way to do that is to play them and discuss them one by one.
 All right, fire away.
 
 [00:43:15] David John Oates:  
-That is what we'll do. And I picked up the tape about ten minutes into the interview. I was on a time crunch. I just come back from vacation, and I really went straight to the heart of the matter. So this is the first forward transcript I picked
+That is what we'll do. And I picked up the tape about 10 minutes into the interview. I was on a time crunch. I just come back from vacation, and I really went straight to the heart of the matter. So this is the first forward transcript I picked
 
 [00:43:30] Kent (recording):  
 Put the cap onto the Federal Express cylinder, seal it, take it down to the lady where the Federal Express machine is, and then she fills out the labels, puts them on there, and puts them into the outbound box for Federal Express.

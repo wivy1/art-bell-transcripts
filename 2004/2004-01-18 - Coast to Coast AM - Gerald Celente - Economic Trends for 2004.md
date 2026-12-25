@@ -20,10 +20,10 @@ Oh, this is Rattles up in Alaska.
 Oh, really? What part of Alaska?
 
 [00:16:37] Caller 1 (Rattles):  
-I live thirty miles out of Fairbanks.
+I live 30 miles out of Fairbanks.
 
 [00:16:39] Art Bell:  
-Thirty miles out of Fairbanks. Yes. Oh, well, I would imagine this would be a fairly brutal time of year for you.
+30 miles out of Fairbanks. Yes. Oh, well, I would imagine this would be a fairly brutal time of year for you.
 
 [00:16:47] Caller 1 (Rattles):  
 Hey, talk about brutal! I mean, people were squawking last week over New England about the cold weather.
@@ -218,7 +218,7 @@ Hi. Good morning, Art. How are you?
 I am very well, sir. Thank you.
 
 [00:32:29] Caller 3:  
-I've been listening to you for about ten years. It's the first time I've ever gotten through to talk to you.
+I've been listening to you for about 10 years. It's the first time I've ever gotten through to talk to you.
 
 [00:32:33] Art Bell:  
 Ah.

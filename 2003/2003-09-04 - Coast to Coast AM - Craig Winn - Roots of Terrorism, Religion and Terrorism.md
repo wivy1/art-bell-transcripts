@@ -282,7 +282,7 @@ I'm great.
 Turn your radio.
 
 [00:39:50] Caller 6:  
-I just did. I just did. I hit it off, and I I want to tell you I'm invalid. I've been in a wheelchair for ten years. I used to work at the Billy Mine in Death Valley.
+I just did. I just did. I hit it off, and I I want to tell you I'm invalid. I've been in a wheelchair for 10 years. I used to work at the Billy Mine in Death Valley.
 
 [00:40:04] Art Bell:  
 You did?

@@ -1411,7 +1411,7 @@ I wanted to ask you, the Egyptian calendar isn't that supposed to be one of the 
 Well, I'm sure it's old. I mean, the Egyptian civilization is certainly very old.
 
 [01:26:07] Caller 14:  
-Well, I heard it goes back like to seven thousand years, but it's consecutive years. I mean, it's nothing like time wasted or anything like that. I heard a lot about the Egyptian calendar. Now, the Sphinx and the pyramids that you saw, that was built five thousand years ago.
+Well, I heard it goes back like to seven thousand years, but it's consecutive years. I mean, it's nothing like time wasted or anything like that. I heard a lot about the Egyptian calendar. Now, the Sphinx and the pyramids that you saw, that was built 5,000 years ago.
 
 [01:26:24] Art Bell:  
 Well, probably a lot of people estimate four or five thousand years. There are others who think the Sphinx is as old as twelve thousand years. It's very unclear. Very unclear.
@@ -1489,7 +1489,7 @@ Where I just concentrate on what I'm doing, or either that, or my feelings are i
 Right?
 
 [01:31:47] Caller 15 (Dakota):  
-And I was really really upset for I don't remember why, but I was really upset over it, and I created a twister probably about five miles south of me.
+And I was really really upset for I don't remember why, but I was really upset over it, and I created a twister probably about 5 miles south of me.
 
 [01:31:58] Art Bell:  
 God, you mean a tornado?
@@ -1861,7 +1861,7 @@ Doesn't the snake's jaw kind of disconnect so it can?
 That's right. That's exactly right. Now you what size rocks? I mean, did you eat what we would generally call a pebble?
 
 [01:42:40] Caller 16:  
-Oh no, like about a bird's egg size rock. I mean, I couldn't obviously take a five pound rock and swallow. Excuse me, swallow it. I mean, it was just a stone, nothing, you know, fancy.
+Oh no, like about a bird's egg size rock. I mean, I couldn't obviously take a 5 pound rock and swallow. Excuse me, swallow it. I mean, it was just a stone, nothing, you know, fancy.
 
 [01:42:54] Art Bell:  
 Well, look, I'm not exactly sure how to classify you, but you're definitely up there on a scale of ten.
@@ -2680,7 +2680,7 @@ Right.
 I always thought they tasted reasonably decent.
 
 [02:15:12] Caller 22:  
-Well, there's a kind that it's about like an inch and well, it's about three quarters of an inch wide, about two inches long. It's called a Pink Pearl. You know what kind that is?
+Well, there's a kind that it's about like an inch and well, it's about three quarters of an inch wide, about 2 inches long. It's called a Pink Pearl. You know what kind that is?
 
 [02:15:23] Art Bell:  
 Yeah, I wouldn't eat that.

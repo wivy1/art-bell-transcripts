@@ -976,7 +976,7 @@ Well, I mean, that's it. Well, it's not that small actually. I mean, 209 to 132 
 Well, shouldn't it be so significant as to cause more immediate research?
 
 [01:53:28] Bryan Sykes:  
-Well, it's very odd, actually. Reading about the genetics of research into homosexuality from a journaling point of view, I mean, there was this these papers that we've mentioned that came out about just over ten years ago, and there was some another paper that followed up to agree with the first one or corroborate the findings, and then there was a third paper which disagreed. That's actually not uncommon in genetics, and then nothing. So it's been totally dropped from the research agenda, as far as I can see.
+Well, it's very odd, actually. Reading about the genetics of research into homosexuality from a journaling point of view, I mean, there was this these papers that we've mentioned that came out about just over 10 years ago, and there was some another paper that followed up to agree with the first one or corroborate the findings, and then there was a third paper which disagreed. That's actually not uncommon in genetics, and then nothing. So it's been totally dropped from the research agenda, as far as I can see.
 
 [01:54:06] Art Bell:  
 That alone is fascinating. As big of an issue, and it's a giant issue socially. So I'm really quite surprised that it's not being followed up on.
@@ -1429,7 +1429,7 @@ Can I answer that question? Yes.
 Yes.
 
 [02:37:48] Bryan Sykes:  
-Well, it's certainly true that amongst inmates of prisons that there's a higher proportion of men with two Y chromosomes than among the normal population, but there's plenty of men in the normal population with two Y chromosomes who are not in the least bit criminally inclined, and when those results were first produced, probably twenty years ago now, then clearly the explanation that well they've got double dose of this dangerous chromosome was accepted and it all seemed to fit in very well. What since happened is that there's now that it's probably not as stark as we thought. It's just the fact that they've got three chromosomes when they should have two.
+Well, it's certainly true that amongst inmates of prisons that there's a higher proportion of men with two Y chromosomes than among the normal population, but there's plenty of men in the normal population with two Y chromosomes who are not in the least bit criminally inclined, and when those results were first produced, probably 20 years ago now, then clearly the explanation that well they've got double dose of this dangerous chromosome was accepted and it all seemed to fit in very well. What since happened is that there's now that it's probably not as stark as we thought. It's just the fact that they've got three chromosomes when they should have two.
 
 [02:38:33] Art Bell:  
 Yes.

@@ -255,10 +255,10 @@ Why?
 Here's the deal. I don't think the world's flat. Know that we've been to the moon.
 
 [00:29:18] Art Bell:  
-Oh no! Wait a minute. You don't think? Wait, wait, wait a minute. You don't think the world's flat? You don't think the sun is a mere three thousand miles above our heads?
+Oh no! Wait a minute. You don't think? Wait, wait, wait a minute. You don't think the world's flat? You don't think the sun is a mere 3,000 miles above our heads?
 
 [00:29:30] Caller 5:  
-It is. It could be three thousand miles above our head.
+It is. It could be 3,000 miles above our head.
 
 [00:29:35] Art Bell:  
 Okay, you are losing your mind.
@@ -2280,7 +2280,7 @@ It was gone.
 It was really gone.
 
 [01:54:41] Caller 28 (Howard):  
-I never saw it again, and that was sixty years ago, approximately. And I, you know, it just brought that to mind.
+I never saw it again, and that was 60 years ago, approximately. And I, you know, it just brought that to mind.
 
 [01:54:50] Art Bell:  
 Well, you know, about that long ago, I was having a picnic with my family. I was young then. We were just sitting there enjoying sandwiches at the beach, and a plane just like that landed right in the middle of our picnic.

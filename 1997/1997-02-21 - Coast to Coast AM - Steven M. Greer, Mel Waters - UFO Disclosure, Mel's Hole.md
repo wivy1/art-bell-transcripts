@@ -2198,10 +2198,10 @@ Do you know where Manastash? Yeah, it's pronounced Manastash.
 Figures. Manastash. All right.
 
 [02:38:48] Caller 24 (Joe):  
-Oh, it's not too far. About five miles.
+Oh, it's not too far. About 5 miles.
 
 [02:38:51] Art Bell:  
-About five miles?
+About 5 miles?
 
 [02:38:52] Caller 24 (Joe):  
 Yeah.

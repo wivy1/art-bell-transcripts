@@ -569,7 +569,7 @@ Now, I happen to think that John McCain has some pretty interesting ideas and de
 So do I.
 
 [01:04:50] Richard C. Hoagland:  
-And should go the distance, but not if he's not going to level. And and one of the questions you might pitch to McCain is simply, Senator, you expect us to believe you are the reform candidate? You are going to come in and clean house, and you are going to reform a system which is in bad need of repair. If we can't trust you to be honest on the simple question, what flew over Phoenix where ten thousand people saw it, and you did not even call for any minimal investigation. How can we trust you on any of your other positions in your run for the presidency? And I guarantee you that one question will get headlines in the Washington Post.
+And should go the distance, but not if he's not going to level. And and one of the questions you might pitch to McCain is simply, Senator, you expect us to believe you are the reform candidate? You are going to come in and clean house, and you are going to reform a system which is in bad need of repair. If we can't trust you to be honest on the simple question, what flew over Phoenix where 10,000 people saw it, and you did not even call for any minimal investigation. How can we trust you on any of your other positions in your run for the presidency? And I guarantee you that one question will get headlines in the Washington Post.
 
 [01:05:28] Art Bell:  
 Well, we've got the audience that'll do it. I guarantee that it'll be interesting to see what occurs. I poor Senator McCain has enough troubles right now, though, as you well know, he's involved in this big, stupid brouhaha about abortion and what he would do or not do with his daughter.
@@ -698,7 +698,7 @@ But even all that given, again, I said, well, I'm really serious about this audi
 By the way, Steve, you've missed only one. We only have nine questions. We need a tenth.
 
 [01:20:05] Stephen Bassett:  
-Oh, there's going to be more. This this list will probably expand to thirty or forty questions over the next thirty days. I expect people to be emailing in suggestions to be more added. But but the thing is that the questions are crafted. They're not just casual. There are a lot of questions you could ask about this subject that would be so easy to blow off that it would be gone and over and gone in a second. Sure, they've got to be questions that really force them to address a grounded, reality-based issue. You know, Corso did exist. He wrote a book. He's dead, but the book's still here. That kind of thing. He was a real player.
+Oh, there's going to be more. This this list will probably expand to thirty or forty questions over the next 30 days. I expect people to be emailing in suggestions to be more added. But but the thing is that the questions are crafted. They're not just casual. There are a lot of questions you could ask about this subject that would be so easy to blow off that it would be gone and over and gone in a second. Sure, they've got to be questions that really force them to address a grounded, reality-based issue. You know, Corso did exist. He wrote a book. He's dead, but the book's still here. That kind of thing. He was a real player.
 
 [01:20:38] Richard C. Hoagland:  
 He was a real member of the of the intelligence establishment. He was an advisor to President Eisenhower. And it's no shame to get up and read the question. Sure, they start
@@ -1496,7 +1496,7 @@ No, no, no, because of that red corridor. In other words, the Newton's laws bein
 Yeah, but how much confidence is there that it was
 
 [02:15:18] Richard C. Hoagland:  
-Very high? That the so-called three sigma, which is the really high precision, puts it somewhere in that ellipse, which is like thirty miles wide and maybe two hundred miles long. It's a very tiny part of Mars. Very tiny.
+Very high? That the so-called three sigma, which is the really high precision, puts it somewhere in that ellipse, which is like 30 miles wide and maybe 200 miles long. It's a very tiny part of Mars. Very tiny.
 
 [02:15:30] Art Bell:  
 I have another question for you, and I think I might have asked you this. I'm not sure. NASA actually said at one point that they were going to have the Hubble telescope look for the parachute on Mars the lander?
@@ -1596,7 +1596,7 @@ You would hear the faint echo of the refracted bent signal coming from Moscow, b
 Right.
 
 [02:21:29] Richard C. Hoagland:  
-If you waited until Moscow came around, rotated around twelve hours later,
+If you waited until Moscow came around, rotated around 12 hours later,
 
 [02:21:33] Art Bell:  
 You'd have a big signal.

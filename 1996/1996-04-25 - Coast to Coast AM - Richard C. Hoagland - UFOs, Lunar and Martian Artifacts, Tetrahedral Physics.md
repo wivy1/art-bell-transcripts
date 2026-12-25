@@ -138,7 +138,7 @@ Because of the luncheon he had with one of our associates weeks before the press
 Yeah.
 
 [00:10:31] Richard C. Hoagland:  
-Well, from that conference at lunch with my friend several weeks ago, to May seventh, or to when they taped the show, which I guess was a couple weeks ago, something has transpired. Some event has taken place, and suddenly we have astronauts willing, gleeful, to unburden their souls about everything, but what is waiting on the moon for us to confirm, or is waiting on Mars. Now, this is my question. They have chosen whoever is masterminding this plan, this unveiling, this this controlled slow leak of information. And there's other data points we can fill in as the evening progresses. They have chosen not the safe route, which is ancient ruins, whether they're six thousand or six million or six billion years old. You know, take a number and wait your wait your turn. They have chosen the hot, bushy, incendiary, very precipitous, very fearful to some people, live aliens that fell to Earth only fifty years ago, and you know, of course, that there's reports that there's folks still around.
+Well, from that conference at lunch with my friend several weeks ago, to May seventh, or to when they taped the show, which I guess was a couple weeks ago, something has transpired. Some event has taken place, and suddenly we have astronauts willing, gleeful, to unburden their souls about everything, but what is waiting on the moon for us to confirm, or is waiting on Mars. Now, this is my question. They have chosen whoever is masterminding this plan, this unveiling, this this controlled slow leak of information. And there's other data points we can fill in as the evening progresses. They have chosen not the safe route, which is ancient ruins, whether they're six thousand or six million or six billion years old. You know, take a number and wait your wait your turn. They have chosen the hot, bushy, incendiary, very precipitous, very fearful to some people, live aliens that fell to Earth only 50 years ago, and you know, of course, that there's reports that there's folks still around.
 
 [00:11:42] Art Bell:  
 I've heard that.
@@ -313,7 +313,7 @@ Now that is impressive because that argues against photographic anomaly. Not in 
 Yeah, and we have more than one example of this kind of redundant redundancy of data now.
 
 [00:34:30] Art Bell:  
-But the objects we're talking about, twenty miles or more above the surface of the moon, it's just-it's impossible. It seems that the astronauts-is there any way that the astronauts could not have seen these objects?
+But the objects we're talking about, 20 miles or more above the surface of the moon, it's just-it's impossible. It seems that the astronauts-is there any way that the astronauts could not have seen these objects?
 
 [00:34:47] Richard C. Hoagland:  
 No, there's no way.
@@ -2143,7 +2143,7 @@ That's all.
 We're at two sixty two or three or something now, Richard, and climbing and climbing fast. Yes. Anyway, caller, go ahead.
 
 [02:23:51] Caller 5:  
-Yes, yes. Is it? You know, Mr. Hoagland, when you spoke, it was in the previous hour or so. there, I've got the good portion of it on tape. I've got to relay to some friends about the, you know, in the past six thousand years, living in somewhat of a tyrannical every civilization, somewhat has been under some sort of tyranny, tyrant, tyranny, or you know, some despot, whoever be the case, and you you hit the proverbial nail on the head, shall we say? And it has certainly at times squelched freedom, true freedom of the spirit, not only of the spirit, but of the acquisition of knowledge. Therefore, is a quick quote of the Bible and Proverbs that says, " He that appreciates knowledge geteth understanding." Another quote is, " Of all you get in life is understanding. Obviously, you are a very knowledgeable, if not wise, man. Another quick quote is that.
+Yes, yes. Is it? You know, Mr. Hoagland, when you spoke, it was in the previous hour or so. there, I've got the good portion of it on tape. I've got to relay to some friends about the, you know, in the past 6,000 years, living in somewhat of a tyrannical every civilization, somewhat has been under some sort of tyranny, tyrant, tyranny, or you know, some despot, whoever be the case, and you you hit the proverbial nail on the head, shall we say? And it has certainly at times squelched freedom, true freedom of the spirit, not only of the spirit, but of the acquisition of knowledge. Therefore, is a quick quote of the Bible and Proverbs that says, " He that appreciates knowledge geteth understanding." Another quote is, " Of all you get in life is understanding. Obviously, you are a very knowledgeable, if not wise, man. Another quick quote is that.
 
 [02:24:52] Art Bell:  
 All right, sir. Well, we really.
@@ -2385,7 +2385,7 @@ Yes, my question was on transistors and Roswell. If there was any connection tha
 In other words, okay. Let me translate that. Roswell, 1947. Then the advent of transistors and a technological revolution at a pace that is hard to account for in any terrestrial way. That would be about the translation of that question is: There any connection, do you suppose, Richard?
 
 [02:36:49] Richard C. Hoagland:  
-Well, I mean, this is an interesting idea. It's certainly something that should be asked of people like you know Ed Mitchell tomorrow night. Let me give you an analog. All right, we went to the moon thirty years ago,
+Well, I mean, this is an interesting idea. It's certainly something that should be asked of people like you know Ed Mitchell tomorrow night. Let me give you an analog. All right, we went to the moon 30 years ago,
 
 [02:37:01] Art Bell:  
 Right?
@@ -2514,7 +2514,7 @@ Yes, the castle.
 Now I heard you say on more than one occasion that it was. I don't remember the exact distance. It was how far above the surface? It's
 
 [02:42:00] Richard C. Hoagland:  
-About nine miles above the surface that we can see.
+About 9 miles above the surface that we can see.
 
 [02:42:03] Caller 8 (Paul):  
 All right, now, do you mean it's suspended above?

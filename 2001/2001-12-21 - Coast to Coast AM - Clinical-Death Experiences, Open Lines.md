@@ -847,7 +847,7 @@ So for you, it was kind of a big blank.
 Well, it was a big blank, but I couldn't. I came back with a feeling that I've been somewhere and experienced, like say a life worth of experience.
 
 [01:39:08] Art Bell:  
-Ah, all right. Thank you so much for your call. In other words, maybe you were not meant. Maybe you were not meant to remember it. Maybe it was a very great deal in that period of time. In thirty days in a coma, you could have had a lifetime of experience because the time there is not necessarily. It doesn't necessarily equate with the time here in any way whatsoever. No relevance at all. So it may be you had another lifetime during that period. Very interesting. Very interesting. Wildcard line, you're on the air. Hi.
+Ah, all right. Thank you so much for your call. In other words, maybe you were not meant. Maybe you were not meant to remember it. Maybe it was a very great deal in that period of time. In 30 days in a coma, you could have had a lifetime of experience because the time there is not necessarily. It doesn't necessarily equate with the time here in any way whatsoever. No relevance at all. So it may be you had another lifetime during that period. Very interesting. Very interesting. Wildcard line, you're on the air. Hi.
 
 [01:39:46] Caller 11:  
 Hi. Yeah, I've never had any out of body experiences.
@@ -1093,7 +1093,7 @@ Yeah, yeah, it was creepy. So tonight it sounds like a freight train comes runni
 Yeah.
 
 [01:51:05] Caller 13:  
-And about ten minutes later, my dog comes running through the dog door, runs right up next to where I'm working, and she pulls a remake of that scene from Poltergeist, where the dog jumps up on the bed where the entities have used the wall as an entry port. You remember that scene?
+And about 10 minutes later, my dog comes running through the dog door, runs right up next to where I'm working, and she pulls a remake of that scene from Poltergeist, where the dog jumps up on the bed where the entities have used the wall as an entry port. You remember that scene?
 
 [01:51:25] Art Bell:  
 Oh yes, I do.
@@ -1878,7 +1878,7 @@ BBC reporter David Loyn. Suddenly resigned Friday, so says a former consultant t
 I think certainly that this was a spiral for quite some time, but I think even with Cavallo's resignation last night, and certainly communication that I know existed between the de la Rua administration and de la Rua and the Bush administration, the White House today, I don't think even the White House expected such an abrupt departure of de la Rua.
 
 [03:00:32] Pete Combs:  
-De la Rua resigned after four days of deadly riots. Twenty-seven people were killed in street battles all across Argentina. At issue, that South American country's struggling economy and the continue erosion of in Nicaragua, the United Nations says more than 100,000 children in Central America are now at risk for dying of starvation. Pete Combs with news on the USA Radio Network.
+De la Rua resigned after four days of deadly riots. 27 people were killed in street battles all across Argentina. At issue, that South American country's struggling economy and the continue erosion of in Nicaragua, the United Nations says more than 100,000 children in Central America are now at risk for dying of starvation. Pete Combs with news on the USA Radio Network.
 
 [03:00:57] Art Bell:  
 If you missed the big Nostradamus issue of After Dark in November, you can still get part two of that article in the December issue of After Dark. Find out what else is in store for New York City and who the Antichrist could be. Also, read about the nasty history of germ warfare and a great piece on the cycles of history. The authors think we could be in for a 20-year cycle of crisis. Find out why in the December issue of the After Dark newsletter. If you've not yet subscribed, it's a great time to get on board. Over half the current subscribers have renewed their subscriptions to After Dark. What a great gift idea! Call right now: 1-888-727-5505, and you'll get two free issues. That's 14 for the price of 12. The number again: 1-888-727-5505. Or subscribe online at `artbell.com`. Just hit the library link to the secure server to order After Dark.
@@ -2436,7 +2436,7 @@ Or two other yous.
 Yeah, two other me's. One was at the foot of the bed, and the other one, the good me, was laying on our laying up on the headboard, a three-quarter inch headboard.
 
 [03:43:55] Art Bell:  
-Okay, do you, sir, remember anything? Do you think of the thirty-three days that you were just in coma? Are there any flashes of anything that you remember of that time?
+Okay, do you, sir, remember anything? Do you think of the 33 days that you were just in coma? Are there any flashes of anything that you remember of that time?
 
 [03:44:09] Caller 26 (Jeff):  
 Well, I remember watching the football game that year, the Super Bowl, parts of it against the Philadelphia Eagles

@@ -409,7 +409,7 @@ Well, mainly that group is dying. They're atrophying. They went straight into kn
 By okay, when you say breed, does that mean when somebody is abducted, they become part of some sort of breeding experiment ongoing?
 
 [00:48:21] James Gilliland:  
-Pretty much, it's been going on for a long time, probably over five hundred years, but it's tailing off right now. It's you're not hearing too much of it going on anymore because the benevolents are coming in and it's you know coming to a close. The-
+Pretty much, it's been going on for a long time, probably over 500 years, but it's tailing off right now. It's you're not hearing too much of it going on anymore because the benevolents are coming in and it's you know coming to a close. The-
 
 [00:48:35] Art Bell:  
 You know, you're right about that. Don't mean to interrupt, but you're really right about that. We have not had much in the way. We're certainly having a giant UFO flap, but we're not getting an abduction flap. I'm not hearing about abductions. I mean, look, we went through past years where abduction after abduction after abduction. I interviewed, as you know, one very interesting abductee recently, but other than that, there hadn't been much going on with abductions. Have they given up?

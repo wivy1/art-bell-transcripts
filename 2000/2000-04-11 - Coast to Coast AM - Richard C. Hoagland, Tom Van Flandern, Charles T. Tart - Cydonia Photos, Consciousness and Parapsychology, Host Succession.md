@@ -1706,7 +1706,7 @@ Well, I can change that, Art. How's that?
 Oh, that's much better.
 
 [02:47:47] Charles T. Tart:  
-Okay, I check with colleagues for ideas, but I have three ways in which I'd split the money, all of which I think would really help. All right. One is, I'd use some of it to figure out how to train good mediums who are also interested in research. There's been a split between the mediumistic community and researchers over the last fifty years that isn't good. Most mediums are not interested in research, so we get people who could do that. Secondly,
+Okay, I check with colleagues for ideas, but I have three ways in which I'd split the money, all of which I think would really help. All right. One is, I'd use some of it to figure out how to train good mediums who are also interested in research. There's been a split between the mediumistic community and researchers over the last 50 years that isn't good. Most mediums are not interested in research, so we get people who could do that. Secondly,
 
 [02:48:11] Art Bell:  
 And let me stop you. Not interested or frightened of?
@@ -2300,7 +2300,7 @@ When did that change? And what changed it?
 That started changing in my thirties, along with developing the intelligence of the body. That's what Aikido was about for me in a lot of ways. It was the intelligence of the body. You know, Aikido is a Japanese martial art that's very beautiful and flowing, and purely self-defense oriented. And it was funny. I saw it, decided I wanted to learn it, and a black belt started coming up and teaching it. And within two or three weeks, I could actually explain it much better than him. I could relate it to psychology and philosophy and different fields of science. But I kept noticing something. I couldn't actually do anything, and he could toss me across the room with a wave of his little finger. It gradually got through to me. There's more knowledge than word knowledge.
 
 [03:50:43] Art Bell:  
-Well, you know, I wish it would be depicted fairly in the media, because while they always show a hero, an Aikido-armed, you know, with all that knowledge and all that power and all that potential, as a purely defensive person, in every movie I've ever seen, they're required to defend themselves at least fifty times, and they kill about fifty people.
+Well, you know, I wish it would be depicted fairly in the media, because while they always show a hero, an Aikido-armed, you know, with all that knowledge and all that power and all that potential, as a purely defensive person, in every movie I've ever seen, they're required to defend themselves at least fifty times, and they kill about 50 people.
 
 [03:51:12] Charles T. Tart:  
 Yeah, well, the movies do exaggerate things. You know, you were going to ask about the movie Altered States, and I have to. I enjoyed it as an action movie, but it's a little more intense than what normally happens in the lab.
@@ -2345,7 +2345,7 @@ That depends on the mind. Okay, I tried it several times with very little effect
 Well, you said your mind was too busy and just kept on trucking. I understand that. Did you ever get to the point with it where you were able to unbusy your mind and achieve a true altered state in that kind of?
 
 [03:54:51] Charles T. Tart:  
-I've gotten to that point through meditation, sometimes rather than through sensory deprivation, which is a lot more convenient because carrying around 600 pounds of salt water is not terribly handy. But you know, originally I thought I had no talent for meditation at all. But the last fifteen years, I've been being taught by a man named Shinzen Young, a Westerner who really went to the East and learned the stuff and then translated it back into Western stuff, and I get to the point where my mind can be quiet for brief periods now, and much more clear. And it certainly makes life much more alive. And I figure if somebody as recalcitrant as me can pull it off, there's hope. You know, I've got a book manuscript I'm trying to place right now on basic meditation that I taught to scientifically inclined people. So there is hope for us, thoughtaholics.
+I've gotten to that point through meditation, sometimes rather than through sensory deprivation, which is a lot more convenient because carrying around 600 pounds of salt water is not terribly handy. But you know, originally I thought I had no talent for meditation at all. But the last 15 years, I've been being taught by a man named Shinzen Young, a Westerner who really went to the East and learned the stuff and then translated it back into Western stuff, and I get to the point where my mind can be quiet for brief periods now, and much more clear. And it certainly makes life much more alive. And I figure if somebody as recalcitrant as me can pull it off, there's hope. You know, I've got a book manuscript I'm trying to place right now on basic meditation that I taught to scientifically inclined people. So there is hope for us, thoughtaholics.
 
 [03:55:39] Art Bell:  
 All right, Wildcard Line, you are on the air with Dr. Charles Tart. Hi.

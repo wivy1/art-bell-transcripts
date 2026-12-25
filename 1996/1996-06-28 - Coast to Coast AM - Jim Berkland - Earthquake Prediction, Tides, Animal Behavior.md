@@ -1630,7 +1630,7 @@ But not along the fault. Yeah. It's like like a landslide.
 Yeah.
 
 [01:51:41] Jim Berkland:  
-This kind of thing. Yeah, you can slip in and it can move and and crush you. And and the houses were built pretty good on pretty well on Turnagain Heights. They just moved around like little toys. And that whole thing moves towards the Knik Arm. And then did you hear what happened about ten years ago? They decided instead of keeping that a park, they were going to go back and develop it again.
+This kind of thing. Yeah, you can slip in and it can move and and crush you. And and the houses were built pretty good on pretty well on Turnagain Heights. They just moved around like little toys. And that whole thing moves towards the Knik Arm. And then did you hear what happened about 10 years ago? They decided instead of keeping that a park, they were going to go back and develop it again.
 
 [01:52:01] Art Bell:  
 Well,
@@ -1970,7 +1970,7 @@ Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1
 Once again, here I am, and it's good to be here. Glad to have you along, and we'll get back to Jim Berkland in just a moment. I don't know why I like this thing so much, Jim. This is an interesting fax from ML in Anchorage, Alaska. "Here in Anchorage, Jim, we have unusually high numbers of moose in town right now. Common in winter, but not for the summer. They head for the hills, yet they're here. We're also having current salmon runs that have confounded fish and game. They don't even have a clue why the reds are coming in such huge numbers and have raised the daily sports take limit to six per day." That's pretty weird.
 
 [02:08:11] Jim Berkland:  
-That is weird, and we know that off Kobe, unusual fish that they never had seen in numbers before swarmed in the waters off Kobe, and they had ten extra boats out there to harvest them. Really, this was about two weeks before the Kobe quake, and so in *When the Snakes Awake*, there are countless examples of this in the Alps before a big quake in Italy. The deer would cluster around the village without fear of people just before the quakes. They said sometimes they do that before a great storm, but in this case, it was a seven magnitude quake that killed about a thousand people, including a lot of friends of Helmut Tributsch, and that's why he got into this. And he he just shrugged off the naysayers. He said, "When you're faced with these reports that are legitimate from your friends and family, you have to believe what they're saying about the reports about these animals. And so then, if you still value your reputation, you are you have this conflict of conscience. You know what do you do with the information?
+That is weird, and we know that off Kobe, unusual fish that they never had seen in numbers before swarmed in the waters off Kobe, and they had ten extra boats out there to harvest them. Really, this was about two weeks before the Kobe quake, and so in *When the Snakes Awake*, there are countless examples of this in the Alps before a big quake in Italy. The deer would cluster around the village without fear of people just before the quakes. They said sometimes they do that before a great storm, but in this case, it was a seven magnitude quake that killed about 1,000 people, including a lot of friends of Helmut Tributsch, and that's why he got into this. And he he just shrugged off the naysayers. He said, "When you're faced with these reports that are legitimate from your friends and family, you have to believe what they're saying about the reports about these animals. And so then, if you still value your reputation, you are you have this conflict of conscience. You know what do you do with the information?
 
 [02:09:16] Art Bell:  
 Sure.
@@ -2348,7 +2348,7 @@ Yeah, my dad saw ball lightning in Iowa, about the size of a grapefruit, came ri
 Yes.
 
 [02:30:58] Jim Berkland:  
-A round hole, went into the inside the house and get went into the fireplace and hovered there. And he said it did not go up the chimney; it just disintegrated right before him. And it was just the most mysterious thing he ever saw. It just hovered three or four feet off the ground the whole way.
+A round hole, went into the inside the house and get went into the fireplace and hovered there. And he said it did not go up the chimney; it just disintegrated right before him. And it was just the most mysterious thing he ever saw. It just hovered 3 or 4 feet off the ground the whole way.
 
 [02:31:12] Art Bell:  
 So obviously, when you've got great masses of earth opposing with great pressure, you create what?
@@ -2447,7 +2447,7 @@ Well, it will be soon. There's a lot of things I can't talk about related to tha
 All right, I have a friend who's been calling me over the years, an old gentleman in Las Vegas, who's fascinated with earthquakes, Jim. He built, he hung a kind of a plumb from the ceiling on on a long piece of oh I don't know something or another wire or filament of some sort or another. Put a weight down there and put a a circle around it, and so that when there would be movement, this would come out and touch the edge and complete an electrical circuit and set off alarms. And and he in fact is able to tell when earthquakes occur because any small amount of movement moves it to the ring. The alarms go off. He knows an earthquake's going on within hundreds of miles.
 
 [02:37:46] Jim Berkland:  
-I have one on my wall, a small device like that, set up for the Peru scare back about fifteen years ago.
+I have one on my wall, a small device like that, set up for the Peru scare back about 15 years ago.
 
 [02:37:53] Art Bell:  
 Yes,
@@ -2545,7 +2545,7 @@ I'm not sure you're being much comforted.
 Now, comfort this lady if she's coming to San Jose on Sunday, right in the middle of the window, the full moon, all the rest of it. Where would she best be? Should there be an earthquake? I mean, obviously, we used to have great big tall buildings.
 
 [02:42:47] Jim Berkland:  
-Well, San Jose, the Baron Hotel. Yeah, San Jose's grown up remarkably in the last ten years. In modern buildings, I didn't hear of any of them having any problem with the Loma Prieta quake, and I don't expect anything that strong.
+Well, San Jose, the Baron Hotel. Yeah, San Jose's grown up remarkably in the last 10 years. In modern buildings, I didn't hear of any of them having any problem with the Loma Prieta quake, and I don't expect anything that strong.
 
 [02:43:01] Art Bell:  
 All right, so you know, come west and enjoy yourself. I mean,
@@ -2596,7 +2596,7 @@ Jupiter is a powerful planet.
 Now we'll see what happens. Wait a minute. Wait a minute. Now what he's saying is scientifically accurate. In other words, the actual effect from Jupiter as compared to the moon.
 
 [02:43:53] Caller 17 (James):  
-Well, look at if you look up right now, you'll see Jupiter and the moon right together. Tomorrow, Sunday night they're going to be forty degrees apart after sunset.
+Well, look at if you look up right now, you'll see Jupiter and the moon right together. Tomorrow, Sunday night they're going to be 40 degrees apart after sunset.
 
 [02:43:59] Art Bell:  
 Yeah, but so what?
@@ -2860,7 +2860,7 @@ One
 Of these days, what's liable to happen there?
 
 [02:54:14] Jim Berkland:  
-Well, we know six hundred thousand years ago there was probably one of the largest eruptions that ever hit the Earth, and about a several thousand feet of Bishop Tuff flowed out, and ash was carried into the sky and left about six inches thick over Nebraska.
+Well, we know six hundred thousand years ago there was probably one of the largest eruptions that ever hit the Earth, and about a several thousand feet of Bishop Tuff flowed out, and ash was carried into the sky and left about 6 inches thick over Nebraska.
 
 [02:54:30] Art Bell:  
 Good Lord!
@@ -3089,7 +3089,7 @@ Well, that's the thing. You know, there are earthquakes in California every day,
 Well, that's a good question in itself. Where where do where do we generally become aware? In other words, you get a one point five.
 
 [03:07:48] Jim Berkland:  
-I was awakened with a one point nine. I put an ad in the paper, and everyone that responded, there were six other people, all felt it. It was about two a.m. So you know, you had to be very quiet, and you had to be within five miles of it to feel it.
+I was awakened with a one point nine. I put an ad in the paper, and everyone that responded, there were six other people, all felt it. It was about two a.m. So you know, you had to be very quiet, and you had to be within 5 miles of it to feel it.
 
 [03:08:01] Art Bell:  
 Ah, so we but at beginning what at about three or so.

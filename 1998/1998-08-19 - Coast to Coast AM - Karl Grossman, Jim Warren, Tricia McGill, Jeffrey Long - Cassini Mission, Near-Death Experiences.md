@@ -440,7 +440,7 @@ Somewhere around three to five minutes, you're talking about some significant da
 And yet, there are people like Dannion Brinkley, friend of mine, and others who have been dead at room temperatures or even above because he was struck by lightning.
 
 [00:44:42] Tricia McGill:  
-Out for twenty-seven minutes, as I recall.
+Out for 27 minutes, as I recall.
 
 [00:44:44] Art Bell:  
 You've got it.

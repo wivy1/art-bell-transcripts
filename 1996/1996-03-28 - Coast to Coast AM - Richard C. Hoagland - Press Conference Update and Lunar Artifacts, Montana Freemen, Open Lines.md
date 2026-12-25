@@ -283,7 +283,7 @@ Now, what's interesting is that, of course, that is pretty intriguing because if
 Yes.
 
 [00:24:13] Richard C. Hoagland:  
-What are the odds that this streak would know where lunar vertical was? So you look for these consistencies. The second thing, of course, is its height: twenty miles.
+What are the odds that this streak would know where lunar vertical was? So you look for these consistencies. The second thing, of course, is its height: 20 miles.
 
 [00:24:22] Art Bell:  
 How do you determine that it is twenty miles high?
@@ -638,7 +638,7 @@ On the front page of our Seattle Post-Intelligencer, which is the morning newspa
 Yes.
 
 [00:55:43] Caller 1:  
-There was the largest photograph I've ever seen on a paper, and it was there was the banner of the newspaper, this photograph, and at the bottom of the page, about two inches in text across, and it was a picture of three tower structures of different heights, and I believe at this time they said that the largest was 800 feet high on the surface of the moon. This was back in 1965.
+There was the largest photograph I've ever seen on a paper, and it was there was the banner of the newspaper, this photograph, and at the bottom of the page, about 2 inches in text across, and it was a picture of three tower structures of different heights, and I believe at this time they said that the largest was 800 feet high on the surface of the moon. This was back in 1965.
 
 [00:56:11] Art Bell:  
 Oh.
@@ -740,7 +740,7 @@ Yeah. Hey, on to something lighter. Yes, someone donated me a old military ham r
 Yes.
 
 [01:01:03] Caller 3:  
-The big it's like a box. It's weighs about seventy pounds, and you can carry it around. I don't have a power supply, or is it still available? I mean, I think it still works.
+The big it's like a box. It's weighs about 70 pounds, and you can carry it around. I don't have a power supply, or is it still available? I mean, I think it still works.
 
 [01:01:17] Art Bell:  
 I don't know what you have, sir. So, how can I answer that?
@@ -1572,13 +1572,13 @@ Yeah, it's quite common knowledge. You know, Art, you just played a call from a 
 Right.
 
 [01:51:12] Caller 12:  
-Which I find amazing. If he was arrested, how was it? He was calling you that same night. So, and when they have these people in court, there was one gentleman that was, I believe, he was from. He may have been from Gallatin County, which is Bozeman, but I believe he was from Missoula. That was arrested because he was violating his parole, and they told him if he leaves the county, he will be violating his parole, and he'll be arrested. No one was attacked down at the arraignment. This is the courthouse. This is four blocks away from my office. I mean, if there was a riot or fights or anything like that, This is a small enough town. I mean, Billings is a town of eighty thousand people. Everybody knows everything that's going on in this town.
+Which I find amazing. If he was arrested, how was it? He was calling you that same night. So, and when they have these people in court, there was one gentleman that was, I believe, he was from. He may have been from Gallatin County, which is Bozeman, but I believe he was from Missoula. That was arrested because he was violating his parole, and they told him if he leaves the county, he will be violating his parole, and he'll be arrested. No one was attacked down at the arraignment. This is the courthouse. This is four blocks away from my office. I mean, if there was a riot or fights or anything like that, This is a small enough town. I mean, Billings is a town of 80,000 people. Everybody knows everything that's going on in this town.
 
 [01:51:52] Art Bell:  
 Moreover, it is also true that prior to the arrival of the FBI, actual relatives of the people in the compound and neighbors, farmers, were arming themselves. had had two meetings with the sheriff there, and they were going to take matters into their own hands, deputize people, and go take care of it themselves. That's how terrorized the people in that area are.
 
 [01:52:15] Caller 12:  
-Well, what they've done is they've made up their own name for their own town up in that area. And you got to understand, Jordan, Montana is a town of about four hundred and fifty people. It's in a county which is just a little bit smaller than the state of Connecticut. the total number of people that live in this county are like five hundred and five people. So you know when you've got a bunch of people running around, they've set up their own court system, they've set up their own make-believe town, and they're on their own ego trips. Absolutely, these people in Jordan were not comfortable with them, and you know they were arming themselves. They're a threat to the community.
+Well, what they've done is they've made up their own name for their own town up in that area. And you got to understand, Jordan, Montana is a town of about 450 people. It's in a county which is just a little bit smaller than the state of Connecticut. the total number of people that live in this county are like 505 people. So you know when you've got a bunch of people running around, they've set up their own court system, they've set up their own make-believe town, and they're on their own ego trips. Absolutely, these people in Jordan were not comfortable with them, and you know they were arming themselves. They're a threat to the community.
 
 [01:52:55] Art Bell:  
 Caller,

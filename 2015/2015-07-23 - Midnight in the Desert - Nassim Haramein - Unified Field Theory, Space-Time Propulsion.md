@@ -59,7 +59,7 @@ Yeah, that's okay. I just went down by the Seine and sat down with some nice Fre
 Food for sure.
 
 [00:15:14] Art Bell:  
-Yeah, down to business here. You're a physicist. Now, you don't have a doctorate. Many have compared you favorably with, for example, Tesla. You've been at. You've studied physics for thirty years, and so I guess the first and most obvious question is: What in the world led you into the field?
+Yeah, down to business here. You're a physicist. Now, you don't have a doctorate. Many have compared you favorably with, for example, Tesla. You've been at. You've studied physics for 30 years, and so I guess the first and most obvious question is: What in the world led you into the field?
 
 [00:15:37] Nassim Haramein:  
 Well, I think it was a natural curiosity right from the beginning when I was young, trying to, you know, like most people are born and then they're just having this experience we call life, and they don't really think twice about it. But for me, it was like, how is this happening? How is it that I'm alive? And what is all this stuff around me? And how did it get there? And how did I get here? And all that were really kind of fundamental questions that I thought had to be addressed. And so I kind of launched myself on a journey to try to figure some of this stuff out.

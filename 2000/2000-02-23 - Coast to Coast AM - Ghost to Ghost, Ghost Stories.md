@@ -472,7 +472,7 @@ Hi, Letty.
 Hey, we're listening to KOMO
 
 [00:45:29] Art Bell:  
-KOMO. KOMO, yes, indeed, fifty thousand watts, right in the middle of the AM dial on one thousand.
+KOMO. KOMO, yes, indeed, 50,000 watts, right in the middle of the AM dial on one thousand.
 
 [00:45:34] Caller 4 (Letty):  
 That's right. Hey, had a story for you. My father was a victim of a homicide back in 1976. I was nine years old.
@@ -1318,7 +1318,7 @@ No face.
 Can't tell if it's fat, skinny.
 
 [01:20:11] Art Bell:  
-And you're doing sixty-five miles an hour, and see this.
+And you're doing 65 miles an hour, and see this.
 
 [01:20:14] Caller 10:  
 And it's standing still in the left-hand lane, and it doesn't budge, Art, with its arms draped out side to side.
@@ -1431,7 +1431,7 @@ Various ways. So what happened? Well, after he had died, I'd cleaned out his his
 Well, a minute is right because that's about all I have.
 
 [01:24:29] Caller 11:  
-Okay. Anyway, I said I need something. I need a sign, Bruce. I need something dramatic, something unambiguous. Are you still here? And can you help me? At that moment, I mean, less than fifteen seconds after I said that, the front plate glass of the wood-burning stove that I was warming the place with just blew out. Renters moved in. Oh, I'll cut it very short. Renters moved in. I finally got his place rented, and the renters moved in, and I stayed with them for thirty days. Told them the story of you know my brother's death and the and what I think is a murder cover-up.
+Okay. Anyway, I said I need something. I need a sign, Bruce. I need something dramatic, something unambiguous. Are you still here? And can you help me? At that moment, I mean, less than 15 seconds after I said that, the front plate glass of the wood-burning stove that I was warming the place with just blew out. Renters moved in. Oh, I'll cut it very short. Renters moved in. I finally got his place rented, and the renters moved in, and I stayed with them for 30 days. Told them the story of you know my brother's death and the and what I think is a murder cover-up.
 
 [01:25:08] Art Bell:  
 Oh, great way to keep renters around.
@@ -2330,7 +2330,7 @@ You betcha. You don't.
 Yeah.
 
 [02:04:08] Art Bell:  
-Unless you can tell it in ten seconds.
+Unless you can tell it in 10 seconds.
 
 [02:04:10] Caller 20:  
 Back in seventy one, another kid and I were on a Ouija board, and it spelled out D E V I L twice. This kid said, "Oh man, his his spirit guide is just going nuts." And old Indian, he closed up the board and just just walked out.

@@ -580,7 +580,7 @@ As folkloric inquirers. I'm not a scientist, and I'll never say I am. But I am a
 So you'll probably touch base with a number of guests I've had on the program.
 
 [00:49:33] Dan Aykroyd:  
-No doubt, of course, and we'll get them on camera there, and I will attempt to open up to the sci-fi audience, which I imagine you know it's about seven hundred thousand people we estimate, you know, given their current ratings. Some of these ideas, and hopefully expose some of these people too to- for commercial purposes, so they can sell their tapes and books and get a living out of the way that they've devoted their lives, like Steven Greer and Linda Moulton Howe. You know, they've devoted their lives to this.
+No doubt, of course, and we'll get them on camera there, and I will attempt to open up to the sci-fi audience, which I imagine you know it's about 700,000 people we estimate, you know, given their current ratings. Some of these ideas, and hopefully expose some of these people too to- for commercial purposes, so they can sell their tapes and books and get a living out of the way that they've devoted their lives, like Steven Greer and Linda Moulton Howe. You know, they've devoted their lives to this.
 
 [00:50:09] Art Bell:  
 They sure have.
@@ -928,7 +928,7 @@ Oh, I... I mean, as part of my life's work, I've worked on the environment. I've
 You're very lucky.
 
 [01:17:32] Dan Aykroyd:  
-And whatever that creator might be, he certainly facilitated the technological advance that I was witness to. And that is that I was in Martha's Vineyard. I was asleep, and I woke up to go outside and basically take a leak off my stone terrace there, the house I have in one of the hills on the island. And I stood up on the terrace, and you know I was about three in the morning, and I looked up and at about 100,000 feet. I'm sorry. About it was about 50,000 feet up because I know it's 50,000 feet up because it's exactly the height that the Concorde makes that right turn to go to Europe and I've seen the Concorde do that at 50,000 feet from that very stone terrace. Right. I have an aeronautical reference there and I saw two glowing white discs side by side flying tandem or edge to edge or wing to wing or what have you, completely round, completely white and glowing, very luminous. And they crossed from the southeast horizon right across the sky to the northwest in about twenty seconds. And you know they were really really moving, and this was not a helicopter, not Venus, not the North Star, not the kite formation.
+And whatever that creator might be, he certainly facilitated the technological advance that I was witness to. And that is that I was in Martha's Vineyard. I was asleep, and I woke up to go outside and basically take a leak off my stone terrace there, the house I have in one of the hills on the island. And I stood up on the terrace, and you know I was about three in the morning, and I looked up and at about 100,000 feet. I'm sorry. About it was about 50,000 feet up because I know it's 50,000 feet up because it's exactly the height that the Concorde makes that right turn to go to Europe and I've seen the Concorde do that at 50,000 feet from that very stone terrace. Right. I have an aeronautical reference there and I saw two glowing white discs side by side flying tandem or edge to edge or wing to wing or what have you, completely round, completely white and glowing, very luminous. And they crossed from the southeast horizon right across the sky to the northwest in about 20 seconds. And you know they were really really moving, and this was not a helicopter, not Venus, not the North Star, not the kite formation.
 
 [01:18:51] Art Bell:  
 Sure.
@@ -1134,10 +1134,10 @@ That's correct.
 So you see the satellite come out. You see the tether, which is long, a mile long,
 
 [01:37:21] David B. Sereda:  
-Twelve miles long,
+12 miles long,
 
 [01:37:22] Dan Aykroyd:  
-Twelve miles long, the tether, and it breaks away and floats away from the space shuttle to a distance of about what?
+12 miles long, the tether, and it breaks away and floats away from the space shuttle to a distance of about what?
 
 [01:37:30] David B. Sereda:  
 Starting camera is about 77 miles away, drifting to a hundred.

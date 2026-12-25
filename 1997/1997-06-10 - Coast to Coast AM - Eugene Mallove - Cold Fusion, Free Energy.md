@@ -163,7 +163,7 @@ Certainly, a year after, I was beginning to believe that it was almost certainly
 Right,
 
 [00:29:41] Eugene Mallove:  
-They ran eighty hours of results, and they had already made various planted news stories in the media against Pons and Fleischmann, and they used the word fraud that began to enter the picture from some of the MIT researchers.
+They ran 80 hours of results, and they had already made various planted news stories in the media against Pons and Fleischmann, and they used the word fraud that began to enter the picture from some of the MIT researchers.
 
 [00:29:59] Art Bell:  
 The allegation you're making right now is every bit as serious.

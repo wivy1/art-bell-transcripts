@@ -506,7 +506,7 @@ Yes, and I've long surpassed them, and and I don't care about the acknowledgemen
 All right. To be clear, Lucifer then is the one who genetically manipulated whatever came before modern man, and we have Lucifer then to thank for who we are today.
 
 [00:42:39] Aaron C. Donahue:  
-Well, a lot of people would think that we're to thank him for all all the mess we're in. Actually, I blame the angel for the mess we're in. Angel is a spiritual parasite that started invading invading the body of women third trimester over three thousand years ago. Today, we love the angel. We don't love each other. Mankind has forgotten how to love itself. It loves now the angel only, the angel first, and the angel calls itself God. There are four archangels in four main religions on this planet, and when you worship Christ today, you're not worshiping Christ as it was originally. Christ was a genetic genetically manipulated being, and that relates to time machine we're going to talk about later on. But Buddha was a genetically manipulated being. Muhammad as well. Those of the Ax Age, you see. Now the thing is, when you worship Christ today, you're worshiping the angel within.
+Well, a lot of people would think that we're to thank him for all all the mess we're in. Actually, I blame the angel for the mess we're in. Angel is a spiritual parasite that started invading invading the body of women third trimester over 3,000 years ago. Today, we love the angel. We don't love each other. Mankind has forgotten how to love itself. It loves now the angel only, the angel first, and the angel calls itself God. There are four archangels in four main religions on this planet, and when you worship Christ today, you're not worshiping Christ as it was originally. Christ was a genetic genetically manipulated being, and that relates to time machine we're going to talk about later on. But Buddha was a genetically manipulated being. Muhammad as well. Those of the Ax Age, you see. Now the thing is, when you worship Christ today, you're worshiping the angel within.
 
 [00:43:34] Art Bell:  
 So, are you suggesting that all of the great masters were, in fact, genetically manipulated to be so?
@@ -1619,7 +1619,7 @@ And I never really found it, and I never felt any true, real religious experienc
 So you're not at all concerned you've made the incorrect choice.
 
 [02:02:33] Caller 11 (Dragon):  
-Oh no, absolutely not. No, this is this is the movement of the future. As soon as more and more people get turned on to this and see the light and the truth, they'll realize that the angel has been deceiving them for at least two thousand years. Well,
+Oh no, absolutely not. No, this is this is the movement of the future. As soon as more and more people get turned on to this and see the light and the truth, they'll realize that the angel has been deceiving them for at least 2,000 years. Well,
 
 [02:02:51] Art Bell:  
 Indeed, angels have been known to be tricky. All right, thank you very much. Well, so far, so good, Aaron. I expected raging distemper, frankly. West of the Rockies, you're on the air with Aaron Donahue. Good morning.
@@ -1931,7 +1931,7 @@ All right. My question is this: You know, the the Bible thumpers rant and rave a
 All right.
 
 [02:17:23] Aaron C. Donahue:  
-Very afraid. This has been a problem that has been encroaching on us. These these spiritual parasites have been attacking us, literally, psychologically, and physically, for over three thousand years. And in other words, they know that image of the mother with that child is repulsive to them. We are a threat to the angelic realms. realms-they are supposed to be serving us. We do not serve the angel. We need to stop feeding the angel by loving it. If we stop loving the angel, start loving each other instead. The angel will die. That's the key to killing angels. Stop loving your angel. Love not thy angel. Love thyself in order to best love others.
+Very afraid. This has been a problem that has been encroaching on us. These these spiritual parasites have been attacking us, literally, psychologically, and physically, for over 3,000 years. And in other words, they know that image of the mother with that child is repulsive to them. We are a threat to the angelic realms. realms-they are supposed to be serving us. We do not serve the angel. We need to stop feeding the angel by loving it. If we stop loving the angel, start loving each other instead. The angel will die. That's the key to killing angels. Stop loving your angel. Love not thy angel. Love thyself in order to best love others.
 
 [02:18:02] Art Bell:  
 Aaron, I once had a Satanist on the program that I'll never forget. A young lady. I don't know if you ever heard a replay of this, or you heard the original program, or maybe never heard it all at all. But she was a Satanist, and she said that she was working as hard as she could to see to it that her young child would join her in hell.

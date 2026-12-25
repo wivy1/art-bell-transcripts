@@ -26,7 +26,7 @@ I was on Interstate 95, right around Green Cove Springs, Florida, which is betwe
 Wow.
 
 [00:01:49] Peter Davenport:  
-That was within the last ten days. And the one thing not illustrated in this cut, I talked with this gentleman for about fifteen or twenty minutes, and he described in fine detail some of his impressions of what was going on. There was a tractor trailer behind his car on Interstate 95. Probably he estimates about ten car lengths behind him, and his impression was that tractor trailer locked up his brakes. There must be some truck driver out there somewhere in the United States who probably was witness to this incident. And if anybody's listening and knows that truck driver, we'd sure like to talk to him.
+That was within the last 10 days. And the one thing not illustrated in this cut, I talked with this gentleman for about fifteen or twenty minutes, and he described in fine detail some of his impressions of what was going on. There was a tractor trailer behind his car on Interstate 95. Probably he estimates about ten car lengths behind him, and his impression was that tractor trailer locked up his brakes. There must be some truck driver out there somewhere in the United States who probably was witness to this incident. And if anybody's listening and knows that truck driver, we'd sure like to talk to him.
 
 [00:02:25] Art Bell:  
 We sure would. By the way, I should point out for those who are used to listening to Linda Moulton Howe in this segment, Linda Moulton Howe is down with a serious case of the flu and has been since last Monday with a temperature of about 102. The same thing I went through, and so that accounts for Linda's absence this evening. And as a matter of fact, your presence, Peter, sure happy to have you here.

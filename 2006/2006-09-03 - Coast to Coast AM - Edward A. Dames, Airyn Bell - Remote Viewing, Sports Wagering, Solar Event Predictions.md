@@ -371,7 +371,7 @@ It's kind of like a-it's kind of like a non-local internet of the ether.
 It's very much-it's in fact the way we cue unconscious as to what we want is very similar to an internet database search engine. The way that I teach it, and it's a very structured course, is very much akin to the to a Google search engine. We are the Google of the internet, the mind field.
 
 [00:49:20] Art Bell:  
-All right, actually, the remote viewing program that Ed was involved in was funded by the CIA for twenty years. All of that broke on Nightline some time ago. I'm some years ago now, I'm sure many of you recall that many don't. Yes, Nightline broke the story that the CIA funded this whole deal for about 20 years. Now, I've always maintained, and I still do now, that if it was a success, more than not, despite embarrassments such as they may be, perhaps they closed that particular operation. I don't question that, but if it's really useful, they would be, and I think probably are secretly still using it today.
+All right, actually, the remote viewing program that Ed was involved in was funded by the CIA for 20 years. All of that broke on Nightline some time ago. I'm some years ago now, I'm sure many of you recall that many don't. Yes, Nightline broke the story that the CIA funded this whole deal for about 20 years. Now, I've always maintained, and I still do now, that if it was a success, more than not, despite embarrassments such as they may be, perhaps they closed that particular operation. I don't question that, but if it's really useful, they would be, and I think probably are secretly still using it today.
 
 [00:50:04] Edward A. Dames:  
 Well, I'm the keeper of the keys as the former Operations and Training Officer of the unit. I was the only one that held both those hats. I took the technology and over 20 years developed operationally. We'll have more to say about that. But I would like to jump forward to right now about something that has just happened, a very neat breakthrough that you will be find exciting. Your listeners will be interested in too. May I?
@@ -1208,7 +1208,7 @@ Art.
 Yes.
 
 [02:21:37] Caller 16:  
-Yes. Good evening. It's a pleasure to speak to both of you. I've not had the opportunity to speak with you. I spoke with George. I've been listening to you for ten years, and it's great to get on and speak with you. And also, Ed, I've also haven't had the pleasure, but I'm glad to be able to speak with you as well.
+Yes. Good evening. It's a pleasure to speak to both of you. I've not had the opportunity to speak with you. I spoke with George. I've been listening to you for 10 years, and it's great to get on and speak with you. And also, Ed, I've also haven't had the pleasure, but I'm glad to be able to speak with you as well.
 
 [02:21:53] Edward A. Dames:  
 Pleasure's mine.

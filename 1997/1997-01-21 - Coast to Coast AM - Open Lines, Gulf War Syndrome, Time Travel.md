@@ -136,7 +136,7 @@ Okay.
 Okay.
 
 [00:16:32] Art Bell:  
-All right. Let me ask you one, since you asked me one. Suppose you had more power. Suppose you could transmit a mile, two miles, five miles, ten miles. How far would you want to go?
+All right. Let me ask you one, since you asked me one. Suppose you had more power. Suppose you could transmit a mile, 2 miles, 5 miles, 10 miles. How far would you want to go?
 
 [00:16:50] Caller 4:  
 Actually, furthest I'd want to go is probably about a quarter of a mile.
@@ -959,7 +959,7 @@ I'd like to touch three subjects real quick. First one is conversion from centig
 Okay.
 
 [00:39:32] Caller 15:  
-Very simple. All headband. Take your centigrade. Multiply times two. Add thirty. That'll give you an error factor between zero and a hundred degrees of Fahrenheit, to no more than five degrees.
+Very simple. All headband. Take your centigrade. Multiply times two. Add thirty. That'll give you an error factor between zero and a hundred degrees of Fahrenheit, to no more than 5 degrees.
 
 [00:39:49] Art Bell:  
 Okay. And
@@ -3861,7 +3861,7 @@ And that there was also a special payload on Galileo satellite.
 Yes.
 
 [02:37:27] Caller 56 (Mark):  
-Fifty pounds of plutonium.
+50 pounds of plutonium.
 
 [02:37:28] Art Bell:  
 That's correct.
@@ -4567,7 +4567,7 @@ And I heard you say earlier that life was without coincidence. Or, I'm sorry, yo
 I recall discussing coincidences, yes.
 
 [03:02:38] Caller 64 (Kenan):  
-Yeah. Well, if you look up the definition of a conjunction, the second definition is coincidence, and the first would be astrological bodies within seven degrees of each other. So all that is coincidence to some is just ignorance of the astrological planes.
+Yeah. Well, if you look up the definition of a conjunction, the second definition is coincidence, and the first would be astrological bodies within 7 degrees of each other. So all that is coincidence to some is just ignorance of the astrological planes.
 
 [03:03:02] Art Bell:  
 Okay.

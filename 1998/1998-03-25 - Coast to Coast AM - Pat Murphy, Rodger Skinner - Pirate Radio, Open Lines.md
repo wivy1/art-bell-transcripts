@@ -223,7 +223,7 @@ That's a whole other thing. But secondary services, I mentioned. I'm proposing t
 Yeah,
 
 [00:12:17] Rodger Skinner:  
-I agree with you. I can't see them saying, "Wait a minute, we can't move to our antenna because we have to protect bark radio or this guy that's doing this as a hobby." So I propose that as a secondary class license, being very sensitive to secondary class because I'm being kicked in the rear myself, sure, losing my station, sure. But in there, I also give them a method whereby, within sixty days, if their channel is threatened, they can go to a more structured license and become under more regulations. All the Part 73 regulations that apply to normal broadcast stations, for and become an LPFM-1 fully protected channel. So they could would not lose their channel if they wanted to do that.
+I agree with you. I can't see them saying, "Wait a minute, we can't move to our antenna because we have to protect bark radio or this guy that's doing this as a hobby." So I propose that as a secondary class license, being very sensitive to secondary class because I'm being kicked in the rear myself, sure, losing my station, sure. But in there, I also give them a method whereby, within 60 days, if their channel is threatened, they can go to a more structured license and become under more regulations. All the Part 73 regulations that apply to normal broadcast stations, for and become an LPFM-1 fully protected channel. So they could would not lose their channel if they wanted to do that.
 
 [00:13:08] Art Bell:  
 All right. Well, the FCC did quickly snap up your proposed rulemaking, and they're going to they're going to. I guess what are they accepting comments on it now?
@@ -2026,7 +2026,7 @@ Well, I want to ask you about the statute of limitations here because I want to 
 Sure.
 
 [01:36:58] Art Bell:  
-Now, what I did in the story that I want to tell, I did twelve years ago.
+Now, what I did in the story that I want to tell, I did 12 years ago.
 
 [01:37:06] Pat Murphy:  
 Well, I'm not a lawyer, but I play one on the radio.
@@ -2150,7 +2150,7 @@ So off we went, and I built. I was always the engineer for these things, mind yo
 Sure,
 
 [01:45:46] Art Bell:  
-clear frequency at that time, and we went on the air, and we were on the air twenty-four hours a day, seven days a week for one year, playing oldies. Everybody on Amarillo Air Force Base listened, most everybody. Now we were about forty miles, thirty-five, forty miles at least, from the city of Amarillo, that a town, city of about oh, I don't know, one hundred and fifty thousand.
+clear frequency at that time, and we went on the air, and we were on the air twenty-four hours a day, seven days a week for one year, playing oldies. Everybody on Amarillo Air Force Base listened, most everybody. Now we were about 40 miles, 35, 40 miles at least, from the city of Amarillo, that a town, city of about oh, I don't know, one hundred and fifty thousand.
 
 [01:46:11] Pat Murphy:  
 Sure.
@@ -2158,7 +2158,7 @@ Sure.
 [01:46:13] Art Bell:  
 Unfortunately, my efforts at building a better transmitter and antenna, which I constantly worked on, were working, and we had a signal in Amarillo. Now, Arbitron rates radio, and one terrible day, the Arbitron ratings came out for Amarillo, and our little pirate station KMED, we called it K Medical Squadron and KMED, showed up in the Arbitron ratings.
 
-Well, just about every commercial broadcast station called the commanding general of Amarillo Air Force Base and said, "What the hell are you guys doing out there?" About ten minutes later, we were standing in front of the general, preparing to have our heads lopped off. And needless to say, that day we went off the air. But because we were on a federal, in a federal area, I guess it didn't go any farther. They shut it down. That was it. But for a year, boy, did we have fun. Yeah, we really had fun. Now,
+Well, just about every commercial broadcast station called the commanding general of Amarillo Air Force Base and said, "What the hell are you guys doing out there?" About 10 minutes later, we were standing in front of the general, preparing to have our heads lopped off. And needless to say, that day we went off the air. But because we were on a federal, in a federal area, I guess it didn't go any farther. They shut it down. That was it. But for a year, boy, did we have fun. Yeah, we really had fun. Now,
 
 [01:47:19] Pat Murphy:  
 Well, certainly if you sold commercials, you would have drawn attention to yourself even faster. But I don't believe that a fifty watt or even a twenty watt station is going to take away revenue that the bigger broadcast stations are even going after at this point.
@@ -2227,7 +2227,7 @@ If I could do it, I think I would make it one to fifty watts. Keep the height ab
 
 You know.
 
-Also, the Skinner proposal, which I do think is a good proposal, and not to denigrate the others, offers a special class of one to twenty watts for special events that would be good for ten days, if people wanted to go out to concerts or Hamfest or to conventions like the NAB and set up a station, something like that.
+Also, the Skinner proposal, which I do think is a good proposal, and not to denigrate the others, offers a special class of one to twenty watts for special events that would be good for 10 days, if people wanted to go out to concerts or Hamfest or to conventions like the NAB and set up a station, something like that.
 
 [01:50:41] Art Bell:  
 Actually, you know, the NAB last year, I can tell you, had a little low power station set up in Las Vegas. Did you know that? For me.
@@ -2704,7 +2704,7 @@ All right, back now. First to Pat Murphy. Pat, I want to find out how long you c
 I can hang on till about four o'clock, if that's all right.
 
 [02:14:08] Art Bell:  
-Four o'clock. That's coming up in twenty-two minutes. In back east, right?
+Four o'clock. That's coming up in 22 minutes. In back east, right?
 
 [02:14:12] Pat Murphy:  
 Yes.
@@ -2813,7 +2813,7 @@ Antenna has to be. You can't generate. I'm trying to do this from memory. I don'
 Right.
 
 [02:20:12] Pat Murphy:  
-The antenna would be much like you'd have on a scanner. It would screw into the top and would stick out of the top, and would be maybe all of two feet tall.
+The antenna would be much like you'd have on a scanner. It would screw into the top and would stick out of the top, and would be maybe all of 2 feet tall.
 
 [02:20:21] Art Bell:  
 So it's not going to go much more than the radius of your house.
@@ -2921,7 +2921,7 @@ All right. I have over the years I have sold a gazillion shortwave radios, the S
 What kind of stuff? Oh, mostly on the weekend.
 
 [02:26:24] Pat Murphy:  
-Mostly on the weekend. Although we had a period here back around Christmas time where we went eighty days, where every single day there was some kind of a broadcast on.
+Mostly on the weekend. Although we had a period here back around Christmas time where we went 80 days, where every single day there was some kind of a broadcast on.
 
 [02:26:33] Art Bell:  
 Really? Well, so people, even with their smaller radios, have a pretty good chance of hearing this, huh?

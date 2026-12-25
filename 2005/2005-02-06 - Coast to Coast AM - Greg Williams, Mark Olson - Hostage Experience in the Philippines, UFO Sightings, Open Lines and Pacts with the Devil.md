@@ -906,7 +906,7 @@ Yes, and he says, "Let's go down to Green Bank and take a look at it." So we get
 Yes, sir.
 
 [01:12:26] Caller 3 (Bill):  
-And we're cutting through the woods, and I got this big Panasonic camcorder. At that time, it was seventy-five pounds. Had like an electronic image stabilizer system, and it's about two feet long. Not like the camcorders they have today. And I'm shooting at snakes. We're going, and we come out into this opening, and there's a pile of debris of steel I-beams, like two stories high, roped off with yellow tape, warning to stay away. And as and it's a one-story structure where some of the beams came down, and these are steel girders that collapsed when they fractured. It was like a flow.
+And we're cutting through the woods, and I got this big Panasonic camcorder. At that time, it was seventy-five pounds. Had like an electronic image stabilizer system, and it's about 2 feet long. Not like the camcorders they have today. And I'm shooting at snakes. We're going, and we come out into this opening, and there's a pile of debris of steel I-beams, like two stories high, roped off with yellow tape, warning to stay away. And as and it's a one-story structure where some of the beams came down, and these are steel girders that collapsed when they fractured. It was like a flow.
 
 [01:13:10] Art Bell:  
 You were at the site of the collapsed telescope.
@@ -1152,7 +1152,7 @@ Yes.
 And I wonder how many healthcare professionals have had this experience.
 
 [01:25:29] Caller 4 (Gene):  
-There are quite a few, and it's kind of a taboo thing, believe me, because this happened over and over and over to me for over twenty three years, and it got to be where I could tell where somebody was going to make it, and they weren't because they didn't go with us.
+There are quite a few, and it's kind of a taboo thing, believe me, because this happened over and over and over to me for over 23 years, and it got to be where I could tell where somebody was going to make it, and they weren't because they didn't go with us.
 
 [01:25:45] Art Bell:  
 Because they didn't go with you?
@@ -1821,7 +1821,7 @@ And we would get big things like trunks and trees, and just anything we could ca
 Throw them in.
 
 [02:01:12] Caller 9 (Kimberly):  
-The funny, well, there was a lot of funny things about plus the stories, but as I was telling you earlier, that about within maybe fifty yards of the hole, a circumference there was, it was all bush, but it was quiet. You couldn't hear any birds. You couldn't hear any squirrels.
+The funny, well, there was a lot of funny things about plus the stories, but as I was telling you earlier, that about within maybe 50 yards of the hole, a circumference there was, it was all bush, but it was quiet. You couldn't hear any birds. You couldn't hear any squirrels.
 
 [02:01:31] Art Bell:  
 No nature.

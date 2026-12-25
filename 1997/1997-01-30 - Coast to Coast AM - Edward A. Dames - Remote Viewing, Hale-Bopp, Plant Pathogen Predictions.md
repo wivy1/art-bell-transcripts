@@ -215,7 +215,7 @@ But as you know, the company and at formerly the military team has seen many, ma
 All right. Yesterday, I did a very serious program on the subject of Philip Taylor Kramer, and I talked to Philip's sister and his father. He goes by the name of Taylor. Two years ago, he disappeared from the face of the earth, seemingly. Had been in the Group Iron Butterfly, was doing some very esoteric work on fractal technology for data compression. Designed the MX missile guidance system, Pretty heavyweight guy, just poof, gone. And I was asked by Kathy if you would consider remote viewing in this case.
 
 [00:29:28] Ed Dames:  
-Ordinarily we wouldn't, but in this case I think we will. It's a very good. The public needs some practical examples of how technical remote viewing can be used in practical cases, and this is a good example. So what I'll do in the next ten days is we'll establish the present location of Philip Taylor Kramer. And but the family has to be aware that we're responsible for the information, and they have to be willing to
+Ordinarily we wouldn't, but in this case I think we will. It's a very good. The public needs some practical examples of how technical remote viewing can be used in practical cases, and this is a good example. So what I'll do in the next 10 days is we'll establish the present location of Philip Taylor Kramer. And but the family has to be aware that we're responsible for the information, and they have to be willing to
 
 [00:30:02] Art Bell:  
 Accept the results.
@@ -1009,7 +1009,7 @@ I think the excitement, the absolute-it's such an incredible thing. About day th
 Far how far out were they thrown?
 
 [01:40:02] Ed Dames:  
-They were. They threw out the baby with the bathwater. It was it was absolutely horrible. In the first five minutes of a forty a remote viewing session, a technical remote viewing session is about forty five minutes in duration for a full blown problem. They if they were working a forty five minute session, they lost the target within the first five minutes, and so that's forty minutes of imagination.
+They were. They threw out the baby with the bathwater. It was it was absolutely horrible. In the first five minutes of a forty a remote viewing session, a technical remote viewing session is about forty five minutes in duration for a full blown problem. They if they were working a forty five minute session, they lost the target within the first five minutes, and so that's 40 minutes of imagination.
 
 [01:40:29] Art Bell:  
 Don't you give really stern warnings about this, about adhering to the protocols? I mean, you do it on my program, so I can only imagine, in person with your students, it must be the holy grail.
@@ -1624,13 +1624,13 @@ I I I don't know specifically what the question is, but I think I can give you s
 Sure.
 
 [02:21:12] Ed Dames:  
-The specific question, and you go to sleep, putting a lot of energy into that question to the exclusion of all other data and noise. When you wake up, you've got about thirty seconds. Get the answer because it's there, and it's very very accurate.
+The specific question, and you go to sleep, putting a lot of energy into that question to the exclusion of all other data and noise. When you wake up, you've got about 30 seconds. Get the answer because it's there, and it's very very accurate.
 
 [02:21:27] Art Bell:  
 And very fleeting, I guess.
 
 [02:21:28] Ed Dames:  
-It is, and and about thirty seconds, and you're going to lose it because it's not going to go into long term memory. So grab a tape recorder right by your bed, and you've got to do it fast.
+It is, and and about 30 seconds, and you're going to lose it because it's not going to go into long term memory. So grab a tape recorder right by your bed, and you've got to do it fast.
 
 [02:21:37] Art Bell:  
 All right, that's that's fastly.

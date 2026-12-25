@@ -873,7 +873,7 @@ About 800 years ago.
 Wow.
 
 [01:29:53] Gordon-Michael Scallion:  
-Though I saw other visions that showed that same site, though the water levels were much different, and when I saw it, showed that site dating about 3,000 years ago. So my sense is that site's been occupied for over three thousand years, but that the actual construction of this particular ceremonial center, which is what I would call it, is was done about eight hundred years ago. The interesting thing is the dress of the people that I saw really surprised me, because I had read in the paper that they thought that it might be Indians who were native to that area, perhaps five hundred years ago.
+Though I saw other visions that showed that same site, though the water levels were much different, and when I saw it, showed that site dating about 3,000 years ago. So my sense is that site's been occupied for over three thousand years, but that the actual construction of this particular ceremonial center, which is what I would call it, is was done about 800 years ago. The interesting thing is the dress of the people that I saw really surprised me, because I had read in the paper that they thought that it might be Indians who were native to that area, perhaps 500 years ago.
 
 [01:30:33] Art Bell:  
 Right.
@@ -978,7 +978,7 @@ Yep. Then on top of the pyramid, there's no capstone on there currently, and the
 Mm-hmm.
 
 [01:40:26] Gordon-Michael Scallion:  
-And that there was a passageway internal to the pyramid that allowed or stairs that allowed it to exit at the top of the pyramid, so people could go up inside to the top of that, and it was an integral part of the machine in some fashions. It would work without it, but with it, it allowed some other things to go on. The other things that allowed to go on is that when the instrument was fueled and it was fueled by gases, those air shafts that everybody talks about were never air shafts. In fact, they were sealed. I mean, it was it's cut halfway into the granite. It's only by chiseling away did they actually find them. But they were like valves, if you will. They were conduits that they were able to measure the pressure that was inside of this machine because when these gases were activated, incredible pressures were exerted in inside the machine, and the gases along with the star energy that they were collecting in the instruments allowed this machine to actually bend time. They could actually look at a star and not see it as ten light years away. They could look at the star in today's time. So that was a big, it's like a big breakthrough in an observatory today. Instead of looking at something that died ten years ago, you could see it in real time.
+And that there was a passageway internal to the pyramid that allowed or stairs that allowed it to exit at the top of the pyramid, so people could go up inside to the top of that, and it was an integral part of the machine in some fashions. It would work without it, but with it, it allowed some other things to go on. The other things that allowed to go on is that when the instrument was fueled and it was fueled by gases, those air shafts that everybody talks about were never air shafts. In fact, they were sealed. I mean, it was it's cut halfway into the granite. It's only by chiseling away did they actually find them. But they were like valves, if you will. They were conduits that they were able to measure the pressure that was inside of this machine because when these gases were activated, incredible pressures were exerted in inside the machine, and the gases along with the star energy that they were collecting in the instruments allowed this machine to actually bend time. They could actually look at a star and not see it as ten light years away. They could look at the star in today's time. So that was a big, it's like a big breakthrough in an observatory today. Instead of looking at something that died 10 years ago, you could see it in real time.
 
 [01:41:51] Art Bell:  
 You have just given me more new information on the pyramids than I could have ever imagined, and all of this came to you when you were there?
@@ -1191,7 +1191,7 @@ All right. Can you hear me better?
 Much better. Go right ahead.
 
 [01:59:11] Caller 3 (Joan):  
-Yes. Remind me to ask about holes in the ice. The reason that I called is I wanted to know if Gordon has seen. Excuse me, what I saw fourteen months ago. To do with plates moving, tipping.
+Yes. Remind me to ask about holes in the ice. The reason that I called is I wanted to know if Gordon has seen. Excuse me, what I saw 14 months ago. To do with plates moving, tipping.
 
 [01:59:39] Art Bell:  
 Tectonic plates, you mean?

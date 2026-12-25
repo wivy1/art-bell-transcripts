@@ -1341,7 +1341,7 @@ He was terrific. But you know what my request is? Could you, you know, the lady 
 Yes.
 
 [02:29:42] Caller 17:  
-Could you leave a line open for like twenty minutes and let people call up that may think they have health effects from the testing of art, maybe? And
+Could you leave a line open for like 20 minutes and let people call up that may think they have health effects from the testing of art, maybe? And
 
 [02:29:50] Art Bell:  
 well, the lines are the lines are yes, thank you. The lines are all open for that, and if you think that is the case, and you know, it's funny thing, I recall the gentleman who said, "Art, do you remember that two week period of time? People were just out on the razor's edge, and everybody was reacting the same way." And you bet, I remember. I remember feeling the effect myself. So sure, I remember, and the lines are open for all of that or anything else. East of the Rockies, you're on the air. Hi. Hello. No, you're not. West of the Rockies, you're on the air. Good morning.
@@ -1812,7 +1812,7 @@ I'm so glad you had him on because I heard him on Chuck Harder about three weeks
 well, we tried to get into more of the technical aspects of it, and you know, there was an awful lot of real technical information imparted this morning. So yes.
 
 [02:51:16] Caller 24:  
-Did you notice the interview could have gone like ten hours?
+Did you notice the interview could have gone like 10 hours?
 
 [02:51:19] Art Bell:  
 Oh, I mean, it got

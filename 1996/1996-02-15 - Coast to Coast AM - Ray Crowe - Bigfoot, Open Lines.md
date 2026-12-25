@@ -33,7 +33,7 @@ And they took me out into the field, and right off the bat, I was finding things
 You mean they thought you thought they were like the old gold prospectors that would scatter nuggets out in the field?
 
 [00:07:51] Ray Crowe:  
-Yeah, exactly. Yeah. But the group that took me out was the kind that oh, they like to ride back and forth in their cars with their guns and things like that, and dressed in camo gear. And I'd been a naturalist most of my life, and I like to just get out and snoop around on on foot. And so I had them deliberately leave me behind, which is something if they were setting me up, they wouldn't have known about. But they weren't gone fifteen minutes before I found this had a set of Bigfoot tracks going down the side of the road, and that's when I thought I was being set up. But then again, I found a.
+Yeah, exactly. Yeah. But the group that took me out was the kind that oh, they like to ride back and forth in their cars with their guns and things like that, and dressed in camo gear. And I'd been a naturalist most of my life, and I like to just get out and snoop around on on foot. And so I had them deliberately leave me behind, which is something if they were setting me up, they wouldn't have known about. But they weren't gone 15 minutes before I found this had a set of Bigfoot tracks going down the side of the road, and that's when I thought I was being set up. But then again, I found a.
 
 [00:08:23] Art Bell:  
 Who chose? They chose the location, right?
@@ -183,7 +183,7 @@ Yeah, the thing has breast, and that's my main thing from it. There's a lot of o
 Leakey has uncovered one in Africa, Nariokotome Boy, I think they call it. He was a six footer, and generally they're six footers.
 
 [00:20:09] Art Bell:  
-Well, I'm six feet.
+Well, I'm 6 feet.
 
 [00:20:11] Ray Crowe:  
 Okay, right, huh? And which isn't really when you consider our average human span from some of our basketball players and their feet, you can see well. There's no big stretch of the imagination to get a Bigfoot out of it.
@@ -649,7 +649,7 @@ Great, Ward. I sure enjoy your show, and thanks for taking my call.
 Thanks for making it, sir. We will do that tomorrow night. I am compelled to do that after my conversation, and inevitably it's trying to lead me into, and I don't want to do that tonight. It'll make it the center of conversation for tonight. So we'll just hold that one for tomorrow, and I will relate to you then the details of the conversation I had with the program manager of HAARP. It was a very, from my point of view, a very disturbing conversation.
 
 [01:28:41] Art Bell:  
-Alert for tomorrow night. I spent thirty minutes on the telephone with the program manager for HAARP, the guy who's running HAARP in Boston. Yesterday, it was not, in my opinion, a satisfactory conversation. I gave him the opportunity to come on this program. It was declined because his superiors, he said, wouldn't allow him to. With that much known, I put in a call to Doctor Nick Begich. He will be on the program tomorrow night at the beginning, first hour, you don't want to miss it. I'll just leave that one right there. 
+Alert for tomorrow night. I spent 30 minutes on the telephone with the program manager for HAARP, the guy who's running HAARP in Boston. Yesterday, it was not, in my opinion, a satisfactory conversation. I gave him the opportunity to come on this program. It was declined because his superiors, he said, wouldn't allow him to. With that much known, I put in a call to Doctor Nick Begich. He will be on the program tomorrow night at the beginning, first hour, you don't want to miss it. I'll just leave that one right there. 
 
 Second item is, and I'll do this very quickly. My book, The Art of Talk, is now on audio tape, and we've got a big, big bargain going on for you right now. The L.A. Times came up here and took a whole bunch of photographs, and they ran one on the front page of the calendar section of the L.A. Times, and we liked it so much that Paper Chase Press acquired it and had copies made-not newspaper-type copies, but full, glossy eight by tens of the same image that was on the front page of the calendar section of the L.A. Times. And if you order a copy of my book, The Art of Talk, as of tonight, or the audio copy of my book, which as of tonight is out, you get a autographed version, an autographed version of that photograph, which can be framed. I think you're going to enjoy it. I hope you will. I'm going to be signing my little life away beginning in the morning for you. So that's the deal. Any copy of my book ordered during this special edition offer, whether it's the audio book or the book book, gets a personally autographed eight by ten, the exact same one that was in the LA Times. I am taking a break. If you're trying to dial in on Vidian, I have the system off tonight. We're awaiting some new software, And when I hear about that, you'll hear more about it. So I'll let you know if you try and dial on Vidi and hold up. 
 

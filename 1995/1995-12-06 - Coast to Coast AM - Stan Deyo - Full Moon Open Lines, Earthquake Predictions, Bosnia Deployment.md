@@ -18,7 +18,7 @@ I want to caution you, as you hear what you're about to hear, that what you're h
 “Dear Art. As you are aware, Japan's Kuril Islands-that's K-U-R-I-L Islands-were hit with a magnitude 8.0 earthquake this week. Now it's underlined. This is the first of four events I have predicted for the time frame beginning in December of 1995. See Earth Changes Report, three of 95. That would have been March. He goes on and signals the beginning of my third four quake scenario for 1995. Events will now progress quickly. On Friday, December 8, 1995, I will be releasing a press and media update to this prophecy, including potential events that I see occurring in the U.S. as part of this scenario. I promise to keep you informed on any updates, and I will send you the latest release on Friday, the eighth, at 9 a.m. Eastern Time. I regret my health is such I cannot appear on your program due to its late airtime. Five years of visions has taken its toll. I can, if you wish, discuss this update for up to an hour with you, via phone at 10 a.m. or 2 p.m. Eastern on the eighth, that's Friday, which, if appropriate for you and your listeners, could be rebroadcast on your Friday night, Saturday morning coast-to-coast show. He goes on. I do not wish to alarm anyone, but I sense we are very close to major geological events occurring in the U.S. and elsewhere. Since both of my earlier four-quake scenarios have occurred, let me say that again. Since both of my earlier four-quake scenarios have occurred in sequence and on time, I can only assume the potential now exists. The complete four-quake scenario, which has just begun, may now occur. Even if the percentage of such an event occurring is low, I would still feel that everyone in high-risk areas should be prepared. No different than if a hurricane warning were posted. I pray the visions I'm seeing now are wrong. If it should turn out to be so, those who got prepared will be better prepared for when it does occur. The scientific community and myself are no longer so far apart in our predictions. The only difference between us now is the time frame and extent of damage. Sincerely, Gordon Michael Scallion.” We'll be right back.
 
 [00:21:03] Art Bell:  
-Top of the morning, everybody. Two hundred and forty-one affiliates now strong across the nation, and if I could tell you all the secrets I knew, and the cities we're going to soon, it'd blow your mind. Does mine. Well, there is a full moon up there, and about twenty-five minutes, it is officially full. So, this was just great time-a great time to drop all this on you from Gordon Michael Scallion. I would be, of course, interested in your comments on it. Again, I say it is prophecy, and as such, you know, you've got to take it with a grain of salt. However, maybe we'll get into what my, you know, I've had all day long to think about what he just told us in this fax, and those of you that have been following what he's had to say over the time I've been interviewing him, you know what this means. And I've done a lot of thinking about it personally all day long, and I have come to some of my own conclusions on a personal basis. East of the Rockies, you're on the air. Hello.
+Top of the morning, everybody. Two hundred and forty-one affiliates now strong across the nation, and if I could tell you all the secrets I knew, and the cities we're going to soon, it'd blow your mind. Does mine. Well, there is a full moon up there, and about 25 minutes, it is officially full. So, this was just great time-a great time to drop all this on you from Gordon Michael Scallion. I would be, of course, interested in your comments on it. Again, I say it is prophecy, and as such, you know, you've got to take it with a grain of salt. However, maybe we'll get into what my, you know, I've had all day long to think about what he just told us in this fax, and those of you that have been following what he's had to say over the time I've been interviewing him, you know what this means. And I've done a lot of thinking about it personally all day long, and I have come to some of my own conclusions on a personal basis. East of the Rockies, you're on the air. Hello.
 
 [00:22:20] Caller 1:  
 Ah, hi. I'd like to speak with Art Bell, if I can.
@@ -1804,7 +1804,7 @@ Okay.
 Or what it means.
 
 [02:09:26] Stan Deyo:  
-All right. Well, about oh, I don't know, ninety days ago, the the U.S. Navy declassified some image files that they get that they get off of satellites twice a day.
+All right. Well, about oh, I don't know, 90 days ago, the the U.S. Navy declassified some image files that they get that they get off of satellites twice a day.
 
 [02:09:37] Art Bell:  
 Sure.
@@ -1852,7 +1852,7 @@ Okay. These things have been reported even as far back as the tale of the flood 
 It's really underwater volcanic action, right?
 
 [02:12:37] Stan Deyo:  
-Well, it's not really volcanic. It's four hundred degrees Fahrenheit water that squirts out like a hypodermic through holes.
+Well, it's not really volcanic. It's 400 degrees Fahrenheit water that squirts out like a hypodermic through holes.
 
 [02:12:45] Stan Deyo:  
 Now,
@@ -1993,7 +1993,7 @@ What does your paper say?" And I said, " Nothing." And I said, " They won't tell
 Yes.
 
 [02:19:25] Caller 30 (Kathy):  
-You know, like five miles from my house. The crack, the forty-three mile crack, runs like a half a block from behind me. We're in two and a half acre parcels. This crack you can couldn't see the bottom when you looked down.
+You know, like 5 miles from my house. The crack, the 43 mile crack, runs like a half a block from behind me. We're in two and a half acre parcels. This crack you can couldn't see the bottom when you looked down.
 
 [02:19:42] Art Bell:  
 Right
@@ -2212,7 +2212,7 @@ Well, there he has something called a future map.
 Right, I'm looking at that right now. When he was on, he advertised that, and I went ahead and ordered that. But according to the the first quake, you're you're pretty near the Nevada border, aren't you, with California?
 
 [02:31:20] Art Bell:  
-About eight miles from the California border.
+About 8 miles from the California border.
 
 [02:31:22] Caller 35:  
 So you'd be probably two, three hundred miles from the new coastline from the from the major, the first major quake.
@@ -2287,7 +2287,7 @@ Way out there, I heard Ross Mitchell about 5:15 in the morning talking about Bar
 Yep.
 
 [02:34:36] Caller 37:  
-But I watched on the television the Japanese version of the earthquake in Kobe eleven months later.
+But I watched on the television the Japanese version of the earthquake in Kobe 11 months later.
 
 [02:34:43] Art Bell:  
 Yes, sir.

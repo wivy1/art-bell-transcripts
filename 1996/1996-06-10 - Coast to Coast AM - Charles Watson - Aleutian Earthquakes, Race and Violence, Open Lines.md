@@ -945,7 +945,7 @@ Oh, I doubt that.
 Oh, we've had them. Not, not of course the really big ones.
 
 [01:06:36] Caller 6:  
-Yeah, well, being a miner all my life for the last thirty years, I've never experienced one.
+Yeah, well, being a miner all my life for the last 30 years, I've never experienced one.
 
 [01:06:45] Art Bell:  
 That'd be good. I think having an earthquake as a miner, you know, being underground, that'd be not. I wouldn't like that.
@@ -1062,13 +1062,13 @@ Pumpkins?
 Yeah.
 
 [01:11:03] Art Bell:  
-Hey, you know. Hey, you know. We still have not received the demon seed, but some guy sent us two seeds, which he promises would grow five hundred pound pumpkins.
+Hey, you know. Hey, you know. We still have not received the demon seed, but some guy sent us two seeds, which he promises would grow 500 pound pumpkins.
 
 [01:11:16] Caller 7 (Anita):  
 Oh, I have no doubt, but I have a theory about the demon seed.
 
 [01:11:21] Art Bell:  
-Wait a minute. Could you really grow a five hundred pound pumpkin?
+Wait a minute. Could you really grow a 500 pound pumpkin?
 
 [01:11:25] Caller 7 (Anita):  
 Sure. It's been done.

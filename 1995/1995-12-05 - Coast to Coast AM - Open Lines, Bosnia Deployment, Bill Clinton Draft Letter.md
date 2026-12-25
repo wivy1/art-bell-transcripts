@@ -103,7 +103,7 @@ Well, it'd be first degree probably, being so young. But it's already gone throu
 Well, I I really don't know what you would call that, except an outright miracle.
 
 [00:31:00] Caller 2:  
-Oh, it certainly is. Did you hear about that woman, though? I saw it on one of these tabloid programs. Her baby had died and was dead for about forty-five minutes, and they came back and it was breathing and it was alive. It had brain damage.
+Oh, it certainly is. Did you hear about that woman, though? I saw it on one of these tabloid programs. Her baby had died and was dead for about 45 minutes, and they came back and it was breathing and it was alive. It had brain damage.
 
 [00:31:12] Art Bell:  
 Well, this one three and a quarter hours.
@@ -879,7 +879,7 @@ Hi, Art. This is Leslie from Reno.
 Hello, Leslie.
 
 [01:09:08] Caller 12 (Leslie):  
-Hi. I was reading in the paper today, and there was another thing about. There was a baby that was born that was not breathing for about twenty minutes.
+Hi. I was reading in the paper today, and there was another thing about. There was a baby that was born that was not breathing for about 20 minutes.
 
 [01:09:17] Art Bell:  
 Right.
@@ -900,7 +900,7 @@ Minutes.
 Three and a half hours.
 
 [01:09:28] Art Bell:  
-Yeah, twenty minutes. That's one thing, but three and a quarter hours.
+Yeah, 20 minutes. That's one thing, but three and a quarter hours.
 
 [01:09:32] Caller 12 (Leslie):  
 Mm-hmm.
@@ -915,7 +915,7 @@ Mm-hmm.
 Now. Now, I
 
 [01:09:45] Caller 12 (Leslie):  
-They were-you know-her muscle tone was limp. She was blue. Yeah. The reflexes didn't respond, and they checked her, you know, at one, five, and ten minutes, and at twenty minutes she started moving, and all the doctors said it was a miracle.
+They were-you know-her muscle tone was limp. She was blue. Yeah. The reflexes didn't respond, and they checked her, you know, at one, five, and ten minutes, and at 20 minutes she started moving, and all the doctors said it was a miracle.
 
 [01:09:58] Caller 12 (Leslie):  
 They had no explanation for it at all.
@@ -1116,7 +1116,7 @@ Well, that's where where we disagree because I believe it could set
 A precedent. Well, but see, but I'm right and you're wrong, sir. I I appreciate your call. It is not the way to change an order you don't like. The way to do that is to get rid of the treaty. Ah, I'm sorry. I was in the military. In the military, you obey lawful orders. We'll be back.
 
 [01:24:39] Art Bell:  
-Top of the morning, everybody. Good to be here. Now, 241 affiliates strong, all across this great country and actually way beyond. Amazing, huh? Rejoined by an affiliate that once left us, KUGR in Green River, Wyoming. Another new affiliate coming in Colorado Springs, big one too. I'll be telling you more about that. Totaling 241 now is really getting big out there, isn't it? All right, now let me begin this hour. I guess with an ad in a way. You know, we're going to Bosnia. As a matter of fact, late news is that more troops than we have admitted are already in Bosnia. The BBC is talking about that. I told you. I told you. The BBC and other European shortwave stations will give you news that you will not get by omission here in the country. If you really want to know what the hell's going on, you've got to get short wave. Bosnia, of course. Schwartzkopf on Bosnia says we, you know, since Desert Storm, we have reduced our total military forces by about 30%. It's almost one third, you know. And he said, trouble is, if we get involved more and more in Bosnia, and then the jerk in North Korea comes across the DMZ, we could be in trouble. Or if Saddam decides he's going to kick up his heels, we could be in trouble. In other words, we might not have enough. service people to cover everything at once. That is sage advice from a general who knows what he's doing. I read at the beginning of the program, and if you didn't hear it, I'm sorry. The president's full letter, the one he wrote when he evaded service in Vietnam. If you are able to get a repeat of the first hour of this program, I suggest you listen very carefully to it because it is very revealing of the convenient, elastic morality of the man who now sends people to do that which he would not do. That is not a trivial matter. So we're talking obviously about Bosnia. I mean, it's unavoidable. That's one thing, and the other is the baby in Kalamazoo, Michigan. It is the most remarkable, incredible, good, cool Christmas story. It's more than that. I, I really don't know what you would call this, and you tell me what you would call it. Kalamazoo, Michigan, yesterday, aired on CNN at nine o'clock. A mother, pregnant, her baby, sixteen weeks premature, stillbirth. The child comes out purple, no life signs, dead, totally purple. I mean, totally almost a purple to black color of the skin. No brain waves, no heartbeat, no breathing. In Kalamazoo, they have a program that after the doctors have done their heroic best and a child has been declared dead, they allow the mother to hold the dead child for good reason. I mean, you know, psychological reasons. It allows a bonding. It allows the mother to know that which now she will never know again, and come to terms with her child's death. It is a very sensitive, reasonable program. This child had been dead for three and one quarter hours, and the mother was in this grieving bonding process with it. I said three and a quarter hours. When suddenly it began gasping for breath, the doctors and the nurses were right there. They about fell over. They grabbed the child, put it on life support, and as far as I know at this hour, they they of course have no way of knowing about brain damage right now, but nearly as they know at this hour, the child continues to live. I said three and a quarter hours. That is not amazing. It's beyond amazing. It is a miracle. That is is the word I care. That is the word I attach to that. I don't know what you would call it, but you're welcome to call it whatever you want. You try and explain it, Mister Bell. Regarding the baby on the CNN report who had been pronounced dead three and a half hours later resumed breathing. I'm sure there will be many explanations and theories posed trying to explain the reason. As you said, this is a miracle. And because most people feel uncomfortable with miracles, this will probably be filed away simply to be forgotten. Not by me. There will be, as you say, sir, many people who will simply file this away and try to forget it because they cannot explain it. Can you? Any of you have a good scientific explanation for reanimation after three and a half hours? Anybody out there want to take a shot at that one? and this, all right. Even though the White House numbers are running four to one against troops going to Bosnia, this is still a near-guaranteed win for Bill Clinton. When the troops get there, one of two things is going to happen. One, the peace will be held, no troops killed. Bill Clinton looks like a genius, yes, or two, troops begin to drop like flies. There is a public outcry, and Bill will come up with the following quote: "You have spoken, and I have listened. I today am ordering our peacekeeping troops home since there is no peace to keep." And then, boom, his popularity numbers will skyrocket just in time for the election. I think this may turn out to be a win-win situation either way for Bill. And I like this. I had a caller call up earlier, a man who said we're firing rockets off constantly to the east. I believe he said, and that is slowly slowing the Earth. Dear Art, regarding the retro rocket caller, I think the old laugh-in line is appropriate. Very interesting, but stupid. About the baby, do you remember your own question about the proof of God? As always, a great show, Crazy Jim. He signs it in Milwaukee, and this, dear Art. Scientists are vastly concerned about the hazards of slowing the Earth's rotation to walking speed by the incessant eastward outbound rockets. Therefore, they launch an equal number of rockets to the west as well. But what I'm afraid of are their north to south outbound rocket launches. Think about that. It's from New Orleans, I think. No, no, Columbus, Georgia. The professor he calls himself in Columbus, Georgia. So that gives you a little bit of a hint of what we're talking about this morning. the The book signing offer is now over. You can still get my book for Christmas if you would like. And they have a service now that will get it to you, like in two days or something. You know, if you want to get it next day or whatever, you can order my book that way. On my first time caller line, you're on the air.
+Top of the morning, everybody. Good to be here. Now, 241 affiliates strong, all across this great country and actually way beyond. Amazing, huh? Rejoined by an affiliate that once left us, KUGR in Green River, Wyoming. Another new affiliate coming in Colorado Springs, big one too. I'll be telling you more about that. Totaling 241 now is really getting big out there, isn't it? All right, now let me begin this hour. I guess with an ad in a way. You know, we're going to Bosnia. As a matter of fact, late news is that more troops than we have admitted are already in Bosnia. The BBC is talking about that. I told you. I told you. The BBC and other European shortwave stations will give you news that you will not get by omission here in the country. If you really want to know what the hell's going on, you've got to get short wave. Bosnia, of course. Schwartzkopf on Bosnia says we, you know, since Desert Storm, we have reduced our total military forces by about 30%. It's almost one third, you know. And he said, trouble is, if we get involved more and more in Bosnia, and then the jerk in North Korea comes across the DMZ, we could be in trouble. Or if Saddam decides he's going to kick up his heels, we could be in trouble. In other words, we might not have enough. service people to cover everything at once. That is sage advice from a general who knows what he's doing. I read at the beginning of the program, and if you didn't hear it, I'm sorry. The president's full letter, the one he wrote when he evaded service in Vietnam. If you are able to get a repeat of the first hour of this program, I suggest you listen very carefully to it because it is very revealing of the convenient, elastic morality of the man who now sends people to do that which he would not do. That is not a trivial matter. So we're talking obviously about Bosnia. I mean, it's unavoidable. That's one thing, and the other is the baby in Kalamazoo, Michigan. It is the most remarkable, incredible, good, cool Christmas story. It's more than that. I, I really don't know what you would call this, and you tell me what you would call it. Kalamazoo, Michigan, yesterday, aired on CNN at nine o'clock. A mother, pregnant, her baby, 16 weeks premature, stillbirth. The child comes out purple, no life signs, dead, totally purple. I mean, totally almost a purple to black color of the skin. No brain waves, no heartbeat, no breathing. In Kalamazoo, they have a program that after the doctors have done their heroic best and a child has been declared dead, they allow the mother to hold the dead child for good reason. I mean, you know, psychological reasons. It allows a bonding. It allows the mother to know that which now she will never know again, and come to terms with her child's death. It is a very sensitive, reasonable program. This child had been dead for three and one quarter hours, and the mother was in this grieving bonding process with it. I said three and a quarter hours. When suddenly it began gasping for breath, the doctors and the nurses were right there. They about fell over. They grabbed the child, put it on life support, and as far as I know at this hour, they they of course have no way of knowing about brain damage right now, but nearly as they know at this hour, the child continues to live. I said three and a quarter hours. That is not amazing. It's beyond amazing. It is a miracle. That is is the word I care. That is the word I attach to that. I don't know what you would call it, but you're welcome to call it whatever you want. You try and explain it, Mister Bell. Regarding the baby on the CNN report who had been pronounced dead three and a half hours later resumed breathing. I'm sure there will be many explanations and theories posed trying to explain the reason. As you said, this is a miracle. And because most people feel uncomfortable with miracles, this will probably be filed away simply to be forgotten. Not by me. There will be, as you say, sir, many people who will simply file this away and try to forget it because they cannot explain it. Can you? Any of you have a good scientific explanation for reanimation after three and a half hours? Anybody out there want to take a shot at that one? and this, all right. Even though the White House numbers are running four to one against troops going to Bosnia, this is still a near-guaranteed win for Bill Clinton. When the troops get there, one of two things is going to happen. One, the peace will be held, no troops killed. Bill Clinton looks like a genius, yes, or two, troops begin to drop like flies. There is a public outcry, and Bill will come up with the following quote: "You have spoken, and I have listened. I today am ordering our peacekeeping troops home since there is no peace to keep." And then, boom, his popularity numbers will skyrocket just in time for the election. I think this may turn out to be a win-win situation either way for Bill. And I like this. I had a caller call up earlier, a man who said we're firing rockets off constantly to the east. I believe he said, and that is slowly slowing the Earth. Dear Art, regarding the retro rocket caller, I think the old laugh-in line is appropriate. Very interesting, but stupid. About the baby, do you remember your own question about the proof of God? As always, a great show, Crazy Jim. He signs it in Milwaukee, and this, dear Art. Scientists are vastly concerned about the hazards of slowing the Earth's rotation to walking speed by the incessant eastward outbound rockets. Therefore, they launch an equal number of rockets to the west as well. But what I'm afraid of are their north to south outbound rocket launches. Think about that. It's from New Orleans, I think. No, no, Columbus, Georgia. The professor he calls himself in Columbus, Georgia. So that gives you a little bit of a hint of what we're talking about this morning. the The book signing offer is now over. You can still get my book for Christmas if you would like. And they have a service now that will get it to you, like in two days or something. You know, if you want to get it next day or whatever, you can order my book that way. On my first time caller line, you're on the air.
 
 [01:33:20] Caller 18:  
 Oh,
@@ -1287,7 +1287,7 @@ No, I didn't get Max. It was some archaeological find.
 Oh, you got to get Max.
 
 [01:40:02] Caller 20 (Jake):  
-And I wasted about ten minutes downloading that.
+And I wasted about 10 minutes downloading that.
 
 [01:40:03] Art Bell:  
 You got to see Max.
@@ -1563,7 +1563,7 @@ Tims.
 Yes, she has a very, very good stance on things. I like, I like the attitude she has. You know, where religions are a lot like the color of skin. You know, if we're not going to get past them, you know, we're pretty much doomed. we kind of got to see things from a central point.
 
 [01:49:54] Art Bell:  
-Well, then we're doomed. So yeah, that's where. Look, sir, I've got to run. That's where Maura and I differed. She looks at the half-full glass of water, and in this regard, I look at the half-empty glass of water. I'm afraid that my half-empty glass is the pragmatic glass. And I, as you know, I think the little cockpit point of no return light went on some time ago. Just what I think. We have got in January an issue of the newsletter that is devoted entirely to the quickening. Or you ought to see the cover; it's really cool. In February, one of the articles is going to be on nanotechnology. Now, what is today's date? Let me see. Supposed to be on my log. Yep, today is the fifth. In five days, one, two, three, four, five, the price of our newsletter goes up. So, and it goes up $10. to $39.95. It is now $29.95 a year. You can now order up to three years at $29.95. In ten days, that's all over. So, a word to the wise: I keep telling you, order the newsletter now or renew. You can do that now at the present rate, or it's going to go up. It's all there is to it. So, there you are. I mean, it's like do or die. First-time caller line, you're on the air.
+Well, then we're doomed. So yeah, that's where. Look, sir, I've got to run. That's where Maura and I differed. She looks at the half-full glass of water, and in this regard, I look at the half-empty glass of water. I'm afraid that my half-empty glass is the pragmatic glass. And I, as you know, I think the little cockpit point of no return light went on some time ago. Just what I think. We have got in January an issue of the newsletter that is devoted entirely to the quickening. Or you ought to see the cover; it's really cool. In February, one of the articles is going to be on nanotechnology. Now, what is today's date? Let me see. Supposed to be on my log. Yep, today is the fifth. In five days, one, two, three, four, five, the price of our newsletter goes up. So, and it goes up $10. to $39.95. It is now $29.95 a year. You can now order up to three years at $29.95. In 10 days, that's all over. So, a word to the wise: I keep telling you, order the newsletter now or renew. You can do that now at the present rate, or it's going to go up. It's all there is to it. So, there you are. I mean, it's like do or die. First-time caller line, you're on the air.
 
 [01:51:39] Caller 24:  
 Hello.
@@ -1854,7 +1854,7 @@ Well, I'm about to lose you here.
 Well, all right, you give them a call.
 
 [01:58:48] Caller 25 (John):  
-I'm about to lose you in about ten minutes because WOAI and I think WJR both go off the air. Take you off the air four o'clock, I think.
+I'm about to lose you in about 10 minutes because WOAI and I think WJR both go off the air. Take you off the air four o'clock, I think.
 
 [01:58:57] Art Bell:  
 Well, WJR is on East Coast time. You see, so it's five o'clock almost back there, and yes, that's when they begin their morning show.
@@ -1959,7 +1959,7 @@ And and you know, it was at a high rate of speed too, and so I I really I don't 
 No, I'm not disbelieving. I just want to know the distance of that that you actually did it for.
 
 [02:02:34] Art Bell:  
-Five or six five or six minutes at about seventy five miles an hour.
+Five or six five or six minutes at about 75 miles an hour.
 
 [02:02:42] Caller 26 (Mike):  
 Okay, well, you know what?
@@ -2085,10 +2085,10 @@ This baby was two pounds five ounces, and shows it in an incubator. So I didn't 
 Ten weeks. But I mean, how can anything? I don't care, premature, anything dead for three and a quarter hours come to life. Well,
 
 [02:09:59] Caller 28:  
-I heard after twenty minutes. After five minutes, your brain dead.
+I heard after 20 minutes. After five minutes, your brain dead.
 
 [02:10:02] Art Bell:  
-People have come. Yeah, that's right. At room temperature, you're doggone right. I've heard of cases where people, for up to an hour, have come out of freezing water and survived. But not at room temperature. Not for twenty minutes. Not for three hours.
+People have come. Yeah, that's right. At room temperature, you're doggone right. I've heard of cases where people, for up to an hour, have come out of freezing water and survived. But not at room temperature. Not for 20 minutes. Not for three hours.
 
 [02:10:18] Caller 28:  
 But something might be going on here. You know, we keep talking about the quickening. You do too.
@@ -2436,7 +2436,7 @@ It's cold.
 How much snow do you all have?
 
 [02:23:24] Caller 33:  
-We have less than an inch, and mostly there's none covering anything. That's ridiculous. I know. We had about four feet by this time last year.
+We have less than an inch, and mostly there's none covering anything. That's ridiculous. I know. We had about 4 feet by this time last year.
 
 [02:23:32] Art Bell:  
 What the hell's going on?
@@ -2454,7 +2454,7 @@ That's
 Outrageous. What's going on up in Fairbanks? Do you know?
 
 [02:23:46] Caller 33:  
-Yeah, my little sister is going to college up there, and I guess it's just as cold, and they have about four inches of snow.
+Yeah, my little sister is going to college up there, and I guess it's just as cold, and they have about 4 inches of snow.
 
 [02:23:55] Art Bell:  
 Huh. Boy, is that a heart project?

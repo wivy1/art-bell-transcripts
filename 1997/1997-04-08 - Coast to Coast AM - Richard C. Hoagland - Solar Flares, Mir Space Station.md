@@ -314,7 +314,7 @@ Telstar 401 was lost along with, I guess, a couple of military satellites when w
 I think the folks in the know know exactly how harmful, and they're not telling us, and that is bad news. That tells me that they're not being candid, and the fact that WWV four days after this event is not saying a damn thing about it indicates your government is not playing straight with you. If you wanted a more definitive example of how folks, when they get news they don't think we can handle, don't tell us the truth, that's a quintessence example.
 
 [00:15:33] Art Bell:  
-It absolutely was amazing. I mean, at eighteen past the hour, they forecast twenty-four hours ahead, and it's my understanding this is due to hit tomorrow, right?
+It absolutely was amazing. I mean, at eighteen past the hour, they forecast 24 hours ahead, and it's my understanding this is due to hit tomorrow, right?
 
 [00:15:42] Richard C. Hoagland:  
 That's right. But when I was in radio.
@@ -725,7 +725,7 @@ Investigation.
 And that same afternoon, we went across the street to Time Magazine to sit down with Leon Jaroff, their science editor,
 
 [00:33:15] Richard C. Hoagland:  
-And to brief him on our investigation. Jaroff subsequently wrote the most incredible hit piece on me in Time Magazine. This is like ten years ago, something like that. That's when I knew that the deck was stacked when it was not an honest level playing field that somebody had it in for even asking the wrong question.
+And to brief him on our investigation. Jaroff subsequently wrote the most incredible hit piece on me in Time Magazine. This is like 10 years ago, something like that. That's when I knew that the deck was stacked when it was not an honest level playing field that somebody had it in for even asking the wrong question.
 
 [00:33:38] Art Bell:  
 Well, Richard, I've learned something over the past two or three weeks, and it is that the American media, the large media, the networks, Time, the major newspapers, LA Times, New York Times, they have a story the way they want to tell it, and be damned the facts. The facts don't really matter. If they want to put a certain spin on a story, they simply, absolutely, without question, do it. I've just watched it happen.

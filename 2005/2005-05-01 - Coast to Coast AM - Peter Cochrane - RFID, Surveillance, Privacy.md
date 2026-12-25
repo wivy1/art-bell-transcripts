@@ -1299,7 +1299,7 @@ Good morning, gentlemen. I was hearing all of the RFID talk, and I am involved i
 Okay.
 
 [02:15:58] Caller 13:  
-A little background. I have well over ten years of experience implementing both Department of Defense and commercial sites. I have worked with one of your previous guests, Professor Hodges, before, and I do work with him occasionally.
+A little background. I have well over 10 years of experience implementing both Department of Defense and commercial sites. I have worked with one of your previous guests, Professor Hodges, before, and I do work with him occasionally.
 
 [02:16:15] Art Bell:  
 Okay.

@@ -689,7 +689,7 @@ I didn't say that.
 You didn't say that.
 
 [00:57:42] Edward A. Dames:  
-Absolutely not. I remind you to hark back to my first ten minutes, or to the after the break.
+Absolutely not. I remind you to hark back to my first 10 minutes, or to the after the break.
 
 [00:57:49] Art Bell:  
 I do remember.
@@ -1223,7 +1223,7 @@ The way it looks is it, and the Star Trek TV series where you have this teleport
 Right.
 
 [01:36:11] Edward A. Dames:  
-It's a platform like that that is illuminated by a certain multiplexed frequency of energy, and when these things pop into that, then you can see a form. And the form, they can manipulate galactic distances away, many parsecs in some cases. They can manipulate this and move from one place to another within this platform, and that's how communications can be started. Now we're going to have to call some. You know, I am not a physicist. I am not a mathematician, and I'm not a cryptologist. We'll have to call some brainy people in to be able to establish that, because we're dealing with very brainy races. And this is where my level expertise drops off. I'll have to back away to allow the real scientists to establish communications with something that will always be there. But these other races will tell, will inform, their, the others in the federation that we have finally mastered a way to see them. We've finally figured it out. So we should get a lot of visitors. The day may even come someday when we have this technology and do the same thing. But that's probably beyond my watch. But that's what we're dealing with here. So in about one of the team members, one of these prominent scientists that I had in the field ten years ago, I will invite back along with other astrophysicists, possibly even members of the U.S. Air Force. And so we don't blindside the Department of Defense on this, and we'll make this public.
+It's a platform like that that is illuminated by a certain multiplexed frequency of energy, and when these things pop into that, then you can see a form. And the form, they can manipulate galactic distances away, many parsecs in some cases. They can manipulate this and move from one place to another within this platform, and that's how communications can be started. Now we're going to have to call some. You know, I am not a physicist. I am not a mathematician, and I'm not a cryptologist. We'll have to call some brainy people in to be able to establish that, because we're dealing with very brainy races. And this is where my level expertise drops off. I'll have to back away to allow the real scientists to establish communications with something that will always be there. But these other races will tell, will inform, their, the others in the federation that we have finally mastered a way to see them. We've finally figured it out. So we should get a lot of visitors. The day may even come someday when we have this technology and do the same thing. But that's probably beyond my watch. But that's what we're dealing with here. So in about one of the team members, one of these prominent scientists that I had in the field 10 years ago, I will invite back along with other astrophysicists, possibly even members of the U.S. Air Force. And so we don't blindside the Department of Defense on this, and we'll make this public.
 
 [01:37:53] Art Bell:  
 Wow.

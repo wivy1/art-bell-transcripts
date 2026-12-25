@@ -891,7 +891,7 @@ Well, yeah, but are you?
 Yeah, I understand.
 
 [01:34:56] Art Bell:  
-But are you listening carefully? He's talking about Nanotechnology, things that would allow you to, in essence, be revived. I mean, look, ma'am, if you think about the amount of scientific medical advance in the last thirty years, and you project that for a hundred or two hundred, imagine what's going to be possible.
+But are you listening carefully? He's talking about Nanotechnology, things that would allow you to, in essence, be revived. I mean, look, ma'am, if you think about the amount of scientific medical advance in the last 30 years, and you project that for a hundred or two hundred, imagine what's going to be possible.
 
 [01:35:23] Caller 4 (Nova):  
 Okay.
@@ -2231,7 +2231,7 @@ Okay.
 The press coverage subsequent to that would sometimes miss the point.
 
 [02:53:39] Caller 22 (Pat):  
-Okay, then I also heard from a friend of mine eighteen years ago that when there was people that were guillotined, there were some people that were lip readers and actually got confessions out of them.
+Okay, then I also heard from a friend of mine 18 years ago that when there was people that were guillotined, there were some people that were lip readers and actually got confessions out of them.
 
 [02:53:52] Art Bell:  
 Yep, yep. I got a fax just like that, or maybe it was your fax.
@@ -2429,7 +2429,7 @@ Yeah, they'd probably wake up, take good look around, say, "What the hell's the 
 Yeah, that's probably true.
 
 [03:06:53] Art Bell:  
-Thank you. There is that, isn't there, Brian? In other words, if we were to be able to bring somebody back from, say, two hundred years ago today, would they be able to assimilate? Would they even like it? Would they even want to be around, or would they say, " I'm out of here?
+Thank you. There is that, isn't there, Brian? In other words, if we were to be able to bring somebody back from, say, 200 years ago today, would they be able to assimilate? Would they even like it? Would they even want to be around, or would they say, " I'm out of here?
 
 [03:07:14] Brian Shock:  
 Oh, I think it really depends on the individual. I mean, if you pick someone like, say, Benjamin Franklin, I think he would be overjoyed at seeing the present day. As a matter of fact, Benjamin Franklin actually wrote something like that. He had observed that if flies were drowned in Madeira wine and then allowed to dry out in sunlight, they would frequently appear to come back to life. And he rather fancifully suggested that perhaps when he was near death, he might be preserved in a cask of wine, and who knows, maybe someone might bring him back. Of course, that was never done, though.

@@ -440,7 +440,7 @@ I'm Larry up in Minneapolis, Minnesota.
 Yes, sir.
 
 [00:31:37] Caller 6 (Larry):  
-And I heard on the radio today that there are fish dead. I believe it's either in the Mississippi or in the Minnesota River. They do not know what was caused by it, but they're checking into it. If they had two mile stretch and like a hundred fifty thousand dollar fishery program totally wiped out, that was one thing. So we don't know yet, but we'll see what happens. Another thing is on these crop circles.
+And I heard on the radio today that there are fish dead. I believe it's either in the Mississippi or in the Minnesota River. They do not know what was caused by it, but they're checking into it. If they had 2 mile stretch and like a hundred fifty thousand dollar fishery program totally wiped out, that was one thing. So we don't know yet, but we'll see what happens. Another thing is on these crop circles.
 
 [00:32:01] Art Bell:  
 Yes.
@@ -968,7 +968,7 @@ You look at the traits that we tend to call as very common leadership, charisma,
 Well, these are attributes that you might apply to Mother Teresa or Adolf Hitler.
 
 [01:14:07] John E. Haaland:  
-In either case, exactly, it is not a matter of good or bad. It's simply there, and it can be any like any other tool you have. It can be used for right or bad purposes. And I think if you look at the historical application of these things, just from a point of view of just both mythology and mysticism, shamanistic practices and tribal practices have incorporated these types of events over thirty thousand years. Looking, trying to see if you could determine where the enemy is, trying to see if you could determine where the animal is your hunting is picking the right target areas, these are not new things. These are all. What's happened now is there's a refinement of the process, and there's an understanding that it might not have been simply a trait of a superior chief witch doctor or a tribesperson, but it might be a trait of the normal individual. And certain persons are going to use it to their advantage.
+In either case, exactly, it is not a matter of good or bad. It's simply there, and it can be any like any other tool you have. It can be used for right or bad purposes. And I think if you look at the historical application of these things, just from a point of view of just both mythology and mysticism, shamanistic practices and tribal practices have incorporated these types of events over 30,000 years. Looking, trying to see if you could determine where the enemy is, trying to see if you could determine where the animal is your hunting is picking the right target areas, these are not new things. These are all. What's happened now is there's a refinement of the process, and there's an understanding that it might not have been simply a trait of a superior chief witch doctor or a tribesperson, but it might be a trait of the normal individual. And certain persons are going to use it to their advantage.
 
 [01:15:08] Art Bell:  
 Doctor, when you have a conversation as you and I are having right now about all of this with a scientist who prior to this has not ever heard of any of this, what kind of reaction do you get?
@@ -1319,7 +1319,7 @@ Absolutely with a magnetoencephalograph and electroencephalograph really and ide
 Active, right?
 
 [01:59:01] John E. Haaland:  
-And you can see that if you look at an individual like learning a simple computer game during the time they're learning it for the first ten minutes, the brain is very very act the whole brain is very active. After they learn it, hardly anything is going on. In other words, there's a common tendency that when you're consciously making an effort, there's a great deal of action going on in the neurons. But once it becomes unconscious,
+And you can see that if you look at an individual like learning a simple computer game during the time they're learning it for the first 10 minutes, the brain is very very act the whole brain is very active. After they learn it, hardly anything is going on. In other words, there's a common tendency that when you're consciously making an effort, there's a great deal of action going on in the neurons. But once it becomes unconscious,
 
 [01:59:25] Art Bell:  
 In other words, are being established when you learn, and once you have learned, those pathways are already there.
@@ -1523,7 +1523,7 @@ The behavioral answering questions. And that's the kind that's least influenced 
 It is true.
 
 [02:10:26] John E. Haaland:  
-You got sixty thousand people, and that team. I mean, is that is a lot of resonance going on there?
+You got 60,000 people, and that team. I mean, is that is a lot of resonance going on there?
 
 [02:10:31] Caller 11:  
 I have another question, also, which is, I have heard Art had other remote viewers on his program talking about sometimes that they will bump into things. Certain people in their group will just bump into things that normally there was not their target, was not what they were targeting to find.

@@ -112,7 +112,7 @@ Well, Art, that was something where I have been in Scientology now for almost 28
 
 And at the time when the Church of Scientology International was established back in 1981, by that time I had been in Scientology for almost 15 years, and
 
-I had worked for the church. Oh, let's see. By that time, I had been a full time staff member for a little over ten years, and the board of directors was formed. And at that time, they were looking for someone to be the president. And since I had established myself as a executive and worked for the church for all those years, it was decided that I would be the president. And that's I was the first president, and I've been that president since 1981.
+I had worked for the church. Oh, let's see. By that time, I had been a full time staff member for a little over 10 years, and the board of directors was formed. And at that time, they were looking for someone to be the president. And since I had established myself as a executive and worked for the church for all those years, it was decided that I would be the president. And that's I was the first president, and I've been that president since 1981.
 
 [00:13:11] Art Bell:  
 No, no little puffs of smoke rising from Scientology headquarters or anything. I take it, in other words, you don't you don't have that sort of a pomp and circumstance.
@@ -224,7 +224,7 @@ And I just want to make a point that religions do have a right to exist in Ameri
 Is Scientology a fairly open-minded religion? In other words, it it's very inclusive, or not?
 
 [00:27:46] Heber Jentzsch:  
-It's very inclusive because people of all religions join Scientology, and I mean we've had people who, as I say, from many different faiths and even no faith, because as one becomes a part of Scientology and studies it, one finds that he has a greater understanding of himself, a greater feeling for others, and then he wants to help other people, and I think that's why we've been able to take a hundred thousand people off of drugs. Again, we have a, have a very, an existing technology that deals with drug addiction and drug problems, and we've been able to deal with that. We've also
+It's very inclusive because people of all religions join Scientology, and I mean we've had people who, as I say, from many different faiths and even no faith, because as one becomes a part of Scientology and studies it, one finds that he has a greater understanding of himself, a greater feeling for others, and then he wants to help other people, and I think that's why we've been able to take 100,000 people off of drugs. Again, we have a, have a very, an existing technology that deals with drug addiction and drug problems, and we've been able to deal with that. We've also
 
 [00:28:24] Art Bell:  
 I've got another hot potato for you. What is Scientology's attitude on homosexuality? Earlier in the day, our Reverend, our Surgeon General, said that lesbians should be allowed to join the Girl Scouts. That was a follow-on to her earlier remark that homosexuals ought to be able to join the Boy Scouts. What is Scientology's attitude?
@@ -1884,7 +1884,7 @@ He says, "Let's get prepared for war."
 That's correct.
 
 [02:20:42] Caller 26 (Doctor Democrat):  
-But I don't think it's worth. Forty years ago, Art, we lost fifty thousand men in three years, and I don't think it's fair. I don't think it's prudent. We cannot.
+But I don't think it's worth. 40 years ago, Art, we lost fifty thousand men in three years, and I don't think it's fair. I don't think it's prudent. We cannot.
 
 [02:20:51] Art Bell:  
 I didn't say I think there should be a meat grinder. I said war, Doc, and I also talked to you about nuclear weapons. I'm of the view that if it comes to war and they come across, we should use them.

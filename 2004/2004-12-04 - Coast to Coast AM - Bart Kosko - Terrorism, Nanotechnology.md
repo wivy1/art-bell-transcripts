@@ -351,7 +351,7 @@ Yes, that's quite common, actually, around broadcast facilities, AM and FM stati
 Yeah, it was just- it was- I just thought it was kind of neat because, you know, I thought about your antenna and I thought it was kind of a cool story to tell.
 
 [00:36:13] Art Bell:  
-In fact, to build on your cool story, I lived on the island of Okinawa for ten years, and there was a transmitter at the northern end of the island of Okinawa, which was running one million watts and sending its propaganda. We do propagandize, you know, to North Korea from Okinawa, and it was so strong, one million watts, and there was one little Okinawan slash Japanese village between the antennas and the ocean. And let me tell you, just about everything in that village lit up. All the fences were electrified. You could hold a bulb in the air and it would light up. It's a lot of radiation. Wildcard line, you're on the air. Hello.
+In fact, to build on your cool story, I lived on the island of Okinawa for 10 years, and there was a transmitter at the northern end of the island of Okinawa, which was running one million watts and sending its propaganda. We do propagandize, you know, to North Korea from Okinawa, and it was so strong, one million watts, and there was one little Okinawan slash Japanese village between the antennas and the ocean. And let me tell you, just about everything in that village lit up. All the fences were electrified. You could hold a bulb in the air and it would light up. It's a lot of radiation. Wildcard line, you're on the air. Hello.
 
 [00:37:09] Caller 6 (Tad):  
 Mr. Bell.
@@ -1050,7 +1050,7 @@ And that's governed by patents.
 How close are we, professor, to the molecular limit now?
 
 [01:34:50] Bart Kosko:  
-You know, we keep hearing kind of a scare sense that we're going to hit it in the next five years, and we've been hearing that for about twenty years. It's very much like coming upon the year 2000. There was that window we would think about it, the year 1990, and we think about it sort of the same way in '95. But it does seem now, really, truly, as if we're coming up on it. Where the devices, the lithography, the ways of carving the little patterns for the electrons to flow can't be taken that much further. Doesn't mean though you can't squeeze a lot more efficiency out of the current designs, and that's really what the chip makers have been doing. But in some sense, Art, a lot of what happens is a kind of a stenciling program. You have a design for the circuit and you shrink it, for example, intuitively on a copy machine. Then you shrink it again and shrink it again and shrink it again. Then you enshrine that, you burn that in somehow. That whole technique is going to have to change. And one way it looks promising is with polymer type chips, plastic chips. They don't have the electrical capability of the current devices. But
+You know, we keep hearing kind of a scare sense that we're going to hit it in the next five years, and we've been hearing that for about 20 years. It's very much like coming upon the year 2000. There was that window we would think about it, the year 1990, and we think about it sort of the same way in '95. But it does seem now, really, truly, as if we're coming up on it. Where the devices, the lithography, the ways of carving the little patterns for the electrons to flow can't be taken that much further. Doesn't mean though you can't squeeze a lot more efficiency out of the current designs, and that's really what the chip makers have been doing. But in some sense, Art, a lot of what happens is a kind of a stenciling program. You have a design for the circuit and you shrink it, for example, intuitively on a copy machine. Then you shrink it again and shrink it again and shrink it again. Then you enshrine that, you burn that in somehow. That whole technique is going to have to change. And one way it looks promising is with polymer type chips, plastic chips. They don't have the electrical capability of the current devices. But
 
 [01:35:49] Art Bell:  
 Well, we should be able to project, shouldn't we, fairly reasonably when we get to the molecular stopping point. What's your best guess?
@@ -1248,7 +1248,7 @@ You know, I would have in the past said definitely the United States because we 
 So the nano stuff could be coming from the Orient. Well, that wouldn't be a big surprise, would it? Considering what the Japanese have done in the decades since the Second World War, right?
 
 [01:46:09] Bart Kosko:  
-Right. And the Chinese, I think, really need a competitive advantage. The Japanese took it in terms of consumer electronics, and they maintain that. And of course, they're working in nanotechnology. Nanotubes were discovered by a Japanese researcher over ten years ago.
+Right. And the Chinese, I think, really need a competitive advantage. The Japanese took it in terms of consumer electronics, and they maintain that. And of course, they're working in nanotechnology. Nanotubes were discovered by a Japanese researcher over 10 years ago.
 
 [01:46:21] Art Bell:  
 So then, it would be a natural thing, really, in a lot of ways.
@@ -1308,7 +1308,7 @@ No, I don't.
 But you do think they're dangerous, don't you?
 
 [01:52:07] Bart Kosko:  
-You know, the Swedes dropped a bomb on us last month, so to speak, using that terminology tonight. A new study out of Stockholm, a well-done study in the journal Epidemiology, came out, Art, saying that if you listen to a cell phone for ten years, and these were analog cell phones, because the only ones we've been listening to for ten years, the Swedes have been doing that. If you do that, you've got twice the likelihood of developing a kind of benign tumor on your inner ear's nerve fiber there, the acoustical neuroma is called. And if you look at the study, and what happens if you look at the ear to which you hold the phone, you're four times as likely to get the tumor on that side, and you're normal on the other side. So it looks like there is now. This is a new study; has not been replicated.
+You know, the Swedes dropped a bomb on us last month, so to speak, using that terminology tonight. A new study out of Stockholm, a well-done study in the journal Epidemiology, came out, Art, saying that if you listen to a cell phone for ten years, and these were analog cell phones, because the only ones we've been listening to for 10 years, the Swedes have been doing that. If you do that, you've got twice the likelihood of developing a kind of benign tumor on your inner ear's nerve fiber there, the acoustical neuroma is called. And if you look at the study, and what happens if you look at the ear to which you hold the phone, you're four times as likely to get the tumor on that side, and you're normal on the other side. So it looks like there is now. This is a new study; has not been replicated.
 
 [01:52:53] Art Bell:  
 What happens if you get this tumor? You said it was benign.

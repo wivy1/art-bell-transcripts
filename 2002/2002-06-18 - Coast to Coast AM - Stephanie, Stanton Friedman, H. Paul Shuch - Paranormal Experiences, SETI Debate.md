@@ -493,7 +493,7 @@ Yeah, that stress is terrible. You're pulling up, and you know you're like an A-
 I know, but those things are-they were built like.
 
 [00:25:34] Caller 2 (Don):  
-Oh yeah, they were. But you're putting thirty years of- I know. I would. I was within. I've been with the airlines for thirty-three years.
+Oh yeah, they were. But you're putting thirty years of- I know. I would. I was within. I've been with the airlines for 33 years.
 
 [00:25:41] Art Bell:  
 Yeah. Anyway, I got two stories on why they're grounded. One because of the crash, and two because the winds were so fierce in Colorado, they couldn't fly today. So I don't know. Maybe maybe both are true.
@@ -1467,7 +1467,7 @@ My back hurts tonight.
 Well, Stan raises an interesting point about the possibility of time travel, and I will accept that the interstellar traveler hypothesis is an interesting one. The time traveler hypothesis is also an interesting one, and I don't believe we really know which, or maybe some alternative hypothesis. There are a lot of unexplained phenomenon out there. That doesn't mean they don't exist. It just means we haven't yet explained them.
 
 [01:33:55] Stanton Friedman:  
-But the fact that we don't-it doesn't matter how they get here. The question is whether they're here or not. In other words, people come to me with that. Well, how about time travel? I say, look, I don't care whether they get here on the kind of fusion rockets that I worked on forty years ago, God forbid, or any other system you can think of. The question is, are we dealing with intelligent life that originates elsewhere in time and space than planet Earth? My answer is yes. Am I smart enough to know the latest in technology for Zeta Reticulans? Of course not. I haven't been around that long. I don't know that much. Our civilization. I mean, one of the things that's happened in the past century is a recognition of how deep our history is. You know, you go back to Bishop Ussher a few hundred years ago, and you know, six thousand years. That's it. That's the lifespan of Earth.
+But the fact that we don't-it doesn't matter how they get here. The question is whether they're here or not. In other words, people come to me with that. Well, how about time travel? I say, look, I don't care whether they get here on the kind of fusion rockets that I worked on 40 years ago, God forbid, or any other system you can think of. The question is, are we dealing with intelligent life that originates elsewhere in time and space than planet Earth? My answer is yes. Am I smart enough to know the latest in technology for Zeta Reticulans? Of course not. I haven't been around that long. I don't know that much. Our civilization. I mean, one of the things that's happened in the past century is a recognition of how deep our history is. You know, you go back to Bishop Ussher a few hundred years ago, and you know, six thousand years. That's it. That's the lifespan of Earth.
 
 [01:34:48] H. Paul Shuch:  
 I thought he put it more like four thousand.
@@ -1571,10 +1571,10 @@ Maybe it's because they know something,
 Or maybe it's because they are just plain afraid of the consequences of their actions. Either way, I think at some point we will have to.
 
 [01:40:34] Art Bell:  
-You know what, guys? That's another thing we want to talk about. Maybe we should be afraid of the consequences of those kinds of actions. Who's to say they're going to be friendly? Anybody know that for sure that they're friendly? No.
+You know what, guys? That's another thing we want to talk about. Maybe we should be afraid of the consequences of those kinds of actions. Who's to say they're going to be friendly? Anybody know that for sure that they're friendly?
 
-[01:40:45] Stanton Friedman:  
-But except that they've been here long enough to say if their intention was just to swat us like a fly on the table, they haven't done it. So that. Well,
+[01:40:44] Stanton Friedman:  
+No. But except that they've been here long enough to say if their intention was just to swat us like a fly on the table, they haven't done it. So that. Well,
 
 [01:40:53] H. Paul Shuch:  
 On this much, I think Stan and I can agree. If an extraterrestrial civilization is malevolent and sufficiently advanced, we're already goners.
@@ -1820,10 +1820,10 @@ If it was government, well, all right, you would specify then. Then if it was ta
 Compared to other ways to achieve the same objective. In other words, if your objective is to find out about extraterrestrial intelligence,
 
 [02:00:09] Art Bell:  
-Well, doctor, doctor, that's your objective, right? To find out about extraterrestrial intelligence-that is your objective, right? Absolutely.
+Well, doctor, doctor, that's your objective, right? To find out about extraterrestrial intelligence-that is your objective, right?
 
-[02:00:16] H. Paul Shuch:  
-And for that reason, I believe that Stan's research and ours are complementary and both worthy of time and effort on the part of those most expert in those fields.
+[02:00:14] H. Paul Shuch:  
+Absolutely. And for that reason, I believe that Stan's research and ours are complementary and both worthy of time and effort on the part of those most expert in those fields.
 
 [02:00:26] Stanton Friedman:  
 I wonder how many PhD theses have been done altogether on the two areas, or at least a dozen on ufology. It must be much more than that, Paul. Aren't there on radio astronomy?

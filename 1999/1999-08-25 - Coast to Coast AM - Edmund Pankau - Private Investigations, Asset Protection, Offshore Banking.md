@@ -2230,7 +2230,7 @@ Well, if you do business as Mae West would say with a well-established firm, one
 Yeah.
 
 [02:33:16] Edmund Pankau:  
-And that's what you do. You put it in your branch of CIBC in Belize, and if for any reason there is any kind of unrest or you are not comfortable, you just give them a phone call or send them a fax or an email, and say transfer my money to your branch in Scotland for the next ninety days. So your money is as safe, if not safer, than it would be here in the U.S.
+And that's what you do. You put it in your branch of CIBC in Belize, and if for any reason there is any kind of unrest or you are not comfortable, you just give them a phone call or send them a fax or an email, and say transfer my money to your branch in Scotland for the next 90 days. So your money is as safe, if not safer, than it would be here in the U.S.
 
 [02:33:41] Caller 13 (Maria):  
 So I should just visit the country, set up a bank account, have a MasterCard, and I'm set.
@@ -2800,7 +2800,7 @@ I didn't. I'm sorry.
 Ed employs a woman who has a voice that will cause a man to tell her anything she wants to know, right, Ed?
 
 [03:10:18] Edmund Pankau:  
-Yeah, she has a voice that no man can hang up on, and you know, in my staff, I've had a staff as high as seventy-five people, and two-thirds of my investigators were women, because women are more detail-oriented and better for doing certain kinds of work, like particularly the court record research and the just digging. Women want to know; they have this insane desire to know, and they do. They make the best investigators.
+Yeah, she has a voice that no man can hang up on, and you know, in my staff, I've had a staff as high as 75 people, and two-thirds of my investigators were women, because women are more detail-oriented and better for doing certain kinds of work, like particularly the court record research and the just digging. Women want to know; they have this insane desire to know, and they do. They make the best investigators.
 
 [03:10:49] Caller 20 (Diane):  
 Well, I was doing some marketing research, and I found I had a real talent for this, and the next thing I know, that they have me doing all sorts of little spying things on their competitors, and I mean, I didn't have to say hardly anything, and these guys would just sort of

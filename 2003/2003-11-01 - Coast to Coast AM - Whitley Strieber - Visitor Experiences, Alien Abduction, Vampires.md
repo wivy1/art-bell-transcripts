@@ -23,7 +23,7 @@ Got another article here. I'm not going to have time to read it. It's called Can
 Subscribe to After Dark. Call toll free 1-888-727-5505. Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:51] Art Bell:  
-It certainly is coming up at the top of the hour. Whitley Strieber. This is going to be a whale of a program, guarantee it, folks. And tomorrow night, somebody that I haven't interviewed-I have no idea-it's been probably the better part of a decade. The man who started me on the path to investigation of UFOs, John Lear, Bill Lear's son, man who invented the Learjet. John Lear is an incredible guy, airline pilot, now retired. And now that he's retired, he can begin talking about the things that he couldn't talk about before. Things that have kept him quiet for ten years. That's tomorrow night, right here. Top of the morning. Here we go. Let's jump into it. East of the Rockies, you're on the air. Hi.
+It certainly is coming up at the top of the hour. Whitley Strieber. This is going to be a whale of a program, guarantee it, folks. And tomorrow night, somebody that I haven't interviewed-I have no idea-it's been probably the better part of a decade. The man who started me on the path to investigation of UFOs, John Lear, Bill Lear's son, man who invented the Learjet. John Lear is an incredible guy, airline pilot, now retired. And now that he's retired, he can begin talking about the things that he couldn't talk about before. Things that have kept him quiet for 10 years. That's tomorrow night, right here. Top of the morning. Here we go. Let's jump into it. East of the Rockies, you're on the air. Hi.
 
 [00:23:49] Caller 1 (Butch):  
 How are you doing?
@@ -1535,7 +1535,7 @@ Yeah, but you know what? It's been a lot of years.
 Maybe I should get in touch with him again.
 
 [01:54:07] Art Bell:  
-Maybe you should. Maybe you should try. It's kind of like tomorrow night's guest, John Lear. He was working for a major airline, and for the last ten years, he decided he'd like to keep some regular employment. So he cut off interviews. I mean, I know exactly why John did what he did. He knew if he came on the air with me again, he was done as an airline. Worked for an airline. As an airline pilot,
+Maybe you should. Maybe you should try. It's kind of like tomorrow night's guest, John Lear. He was working for a major airline, and for the last 10 years, he decided he'd like to keep some regular employment. So he cut off interviews. I mean, I know exactly why John did what he did. He knew if he came on the air with me again, he was done as an airline. Worked for an airline. As an airline pilot,
 
 [01:54:33] Whitley Strieber:  
 It's not going to help you to talk about this kind of stuff in public.

@@ -158,7 +158,7 @@ Hello, Art.
 Yes.
 
 [00:28:31] Caller 3:  
-Hey, wonderful to be on the air. I've been a fan for twelve years, and you've been a great, friendly voice in the night.
+Hey, wonderful to be on the air. I've been a fan for 12 years, and you've been a great, friendly voice in the night.
 
 [00:28:37] Art Bell:  
 Good to have you.
@@ -608,7 +608,7 @@ Well, there again. Then the second event, I didn't know much other than I tried 
 You hit my spine, I'd wake up.
 
 [00:49:43] Derrel Sims:  
-But you bet. Age at age twelve, I do remember a lot more about the event, and I'll give you an illustration there. I again switched on. Twelve years old, 1305 Ohio Street, Alamogordo, New Mexico, outside Holloman Air Force Base and White Sands Missile Range. I lived there for thirteen years. I go outside, thinking I had heard my brother- mother's voice, which my mom was sound asleep. Know that for sure. I went outside and saw something. It was quite bright. This is my backyard, and it looked like a star, but I couldn't figure out. I've never seen a star that bright so close to the level of the ground, and it came at me very quickly and just about like the movie. I hate to use a movie as an illustration, but the light was so bright the way it came.
+But you bet. Age at age twelve, I do remember a lot more about the event, and I'll give you an illustration there. I again switched on. Twelve years old, 1305 Ohio Street, Alamogordo, New Mexico, outside Holloman Air Force Base and White Sands Missile Range. I lived there for 13 years. I go outside, thinking I had heard my brother- mother's voice, which my mom was sound asleep. Know that for sure. I went outside and saw something. It was quite bright. This is my backyard, and it looked like a star, but I couldn't figure out. I've never seen a star that bright so close to the level of the ground, and it came at me very quickly and just about like the movie. I hate to use a movie as an illustration, but the light was so bright the way it came.
 
 [00:50:35] Art Bell:  
 It's all right. I do it all the time.
@@ -710,7 +710,7 @@ And I am just shaking.
 A needle with a ball on the end.
 
 [00:53:12] Derrel Sims:  
-A needle-like device about nine inches long.
+A needle-like device about 9 inches long.
 
 [00:53:15] Art Bell:  
 Oh.
@@ -2126,7 +2126,7 @@ We have found a plethora-
 You know, you've got to absolutely love the internet. Benjamin in Paris, France, says, "Art, we've spoken on several occasions. Please, if you would, Art, refer to the books of Doctor David Jacobs. I've read *Secret Life* and *The Threat*. Mr. Sims would just be more objective in his findings and less emotional. Perhaps he'd be taken more seriously." Well, I don't know about that part of it, but I do want to ask you about The Threat. Doctor Jacobs is one of only a very few people like yourself, Derrel, that I talk to that clearly suggests, you know, the people who think these are all warm fuzzy little creatures ought to probably be themselves examined. I mean, he may not go quite that far, but that they're not necessarily warm and fuzzy. Their intentions toward us are not necessarily good, and that's a very minimal view in ufology.
 
 [02:12:20] Derrel Sims:  
-First of all, I met Dr. Jacobs in Brasilia when he stood in a line of about fifty people, waited his turn, and whenever he finally got to me to speak after my presentation, he looked at me and said, "Derrel, I am sad to say that I am not familiar with your work." He said, "First of all, I'm stunned that there is physical evidence. I did not know there was that kind of volume of evidence," and he said, "And I just want to apologize that I am not more familiar with your work." That was Doctor Jacobs' statement to me.
+First of all, I met Dr. Jacobs in Brasilia when he stood in a line of about 50 people, waited his turn, and whenever he finally got to me to speak after my presentation, he looked at me and said, "Derrel, I am sad to say that I am not familiar with your work." He said, "First of all, I'm stunned that there is physical evidence. I did not know there was that kind of volume of evidence," and he said, "And I just want to apologize that I am not more familiar with your work." That was Doctor Jacobs' statement to me.
 
 [02:12:52] Art Bell:  
 Yeah, well, that said, it's irrelevant with regard to what I asked about. His main tenet is that these, whatever they are, don't have our best interests in mind, Derrel.
@@ -2276,7 +2276,7 @@ It got real clear for me real quick. If that story is true, and there are severa
 All right, west of the Rockies, you're on the air with Derrel Sims. Good morning.
 
 [02:22:32] Caller 11:  
-Good morning. I'm out in the west, Derrel. I've been involved with this for seventy years. I've been given the responsibility of opening the door on every bit of the cover-up in all ways. My father lives on the planet Maropia. Like you said, you're part Native American. Most of the Native Americans have implants in their brain for the end times. There has been a white buffalo born in Kentucky and one in B.C. Are you familiar with the Indian history that when the white buffalo comes, the white brother will come back?
+Good morning. I'm out in the west, Derrel. I've been involved with this for 70 years. I've been given the responsibility of opening the door on every bit of the cover-up in all ways. My father lives on the planet Maropia. Like you said, you're part Native American. Most of the Native Americans have implants in their brain for the end times. There has been a white buffalo born in Kentucky and one in B.C. Are you familiar with the Indian history that when the white buffalo comes, the white brother will come back?
 
 [02:23:12] Art Bell:  
 I am also familiar with it. I'm also familiar with the stories that have aired recently regarding the birth of more white buffalo.

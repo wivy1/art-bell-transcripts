@@ -84,7 +84,7 @@ Right. Well, the TV stations were saying we're not getting actual results from t
 And
 
 [00:10:49] James Collier:  
-That's a story that is now being used across American people have seen that in the past twenty-five years, hundreds of times.
+That's a story that is now being used across American people have seen that in the past 25 years, hundreds of times.
 
 [00:10:55] Art Bell:  
 Indeed,
@@ -359,7 +359,7 @@ The zeros were on the paper in it, and the numbers were already on it for nightt
 You mean they had been pre-programmed inside the machine?
 
 [00:23:43] James Collier:  
-And so four thousand precinct workers walked off the job, and the next day the Miami Herald wrote a story, September 24th, 1974, for you people who want documentation. And it said there was a big snafu when four thousand people walked off the job, but it never said why, and it said firemen and policemen took their place, and hundreds of people went to the Miami Herald to get a story, and the Herald told them, "Go home, go away, we don't do this story." And so the TV station.
+And so four thousand precinct workers walked off the job, and the next day the Miami Herald wrote a story, September 24th, 1974, for you people who want documentation. And it said there was a big snafu when 4,000 people walked off the job, but it never said why, and it said firemen and policemen took their place, and hundreds of people went to the Miami Herald to get a story, and the Herald told them, "Go home, go away, we don't do this story." And so the TV station.
 
 [00:24:13] Art Bell:  
 Let me take you back for one second. With respect to the election that you say you proved to the FBI's satisfaction and so forth was rigged.
@@ -461,7 +461,7 @@ And they're not dumb. I mean, this is Palm Beach.
 You're on. You're on the air there right now. They're listening.
 
 [00:29:40] James Collier:  
-Okay. Yeah. Great. And and they they're mad. I mean, they got a city out there, Wellington. It wasn't a city. There's like twenty thousand people out there, and and somebody got the bright idea: Hey, if we incorporate these people, we can become councilmen and mayors and set up judges and all that, and really get all the money out of these taxpayers more than they're paying the county. All right, and the people didn't want it, and and the polls showed they couldn't possibly win, and it won. They became a city.
+Okay. Yeah. Great. And and they they're mad. I mean, they got a city out there, Wellington. It wasn't a city. There's like 20,000 people out there, and and somebody got the bright idea: Hey, if we incorporate these people, we can become councilmen and mayors and set up judges and all that, and really get all the money out of these taxpayers more than they're paying the county. All right, and the people didn't want it, and and the polls showed they couldn't possibly win, and it won. They became a city.
 
 [00:30:09] Art Bell:  
 James, you you've reasonably documented what happened in Florida. How do you know this is going on everywhere?
@@ -1873,7 +1873,7 @@ In the state of California? A group out of Irvine, California, called DMF. I don
 One other
 
 [01:34:42] James Collier:  
-Question, and by the way, the reel of tape that the vote is counted on in L.A. goes twenty miles away to Downey to be counted.
+Question, and by the way, the reel of tape that the vote is counted on in L.A. goes 20 miles away to Downey to be counted.
 
 [01:34:53] Caller 15:  
 Well, you can invalidate a ballot, and I'm trying to explain this to Art by just punching an extra hole if it's a vote for only three of the the following. Oh no, there's six on the list. You punch the extra hole.
@@ -2944,7 +2944,7 @@ Well, it is. This story goes definitely back until, you know, before the time, y
 And
 
 [02:35:59] Caller 32:  
-You know, I mean, parallel though-the poor eyesight. She's depicted in the on totem poles and you know, big statues, being about eight feet tall. Eight feet tall.
+You know, I mean, parallel though-the poor eyesight. She's depicted in the on totem poles and you know, big statues, being about 8 feet tall. 8 feet tall.
 
 [02:36:10] Art Bell:  
 Yes.

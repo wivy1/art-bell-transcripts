@@ -467,7 +467,7 @@ Exactly.
 Yeah. So somehow, in your case, they discovered you had this. How?
 
 [00:49:30] Pamela Reynolds (recording):  
-Well, I had excruciating headaches for about ten years, and was first diagnosed with migraine syndrome.
+Well, I had excruciating headaches for about 10 years, and was first diagnosed with migraine syndrome.
 
 [00:49:37] Art Bell (recording):  
 Ten years.
@@ -2891,7 +2891,7 @@ Okay.
 The ongoing research, which has to do with all kinds of things-Parkinson's disease, epilepsy-it has to do with the brain. They're researching it, and they are on the cutting edge. You can look at my case and cases like mine to know that.
 
 [02:39:01] Art Bell (recording):  
-As a matter of fact, your case was one of the earliest ones ever. But I understand there've been about a hundred, which really isn't that many since. I mean, yours was ten years ago, so about a hundred since yours, huh?
+As a matter of fact, your case was one of the earliest ones ever. But I understand there've been about a hundred, which really isn't that many since. I mean, yours was 10 years ago, so about a hundred since yours, huh?
 
 [02:39:11] Pamela Reynolds (recording):  
 Right, very successful surgeries, I might add. People have been returned to relatively normal lives.
@@ -2978,7 +2978,7 @@ Good for you.
 They were sure right about the work not being done.
 
 [02:41:53] Caller 5 (Stephanie) (recording):  
-Yeah, the work not being done. I have two sons serving in the military right now, one's off the coast of Pakistan. I hope he hears me now. But I mean, and then the son that the other son, not serving in, he's in the army. God bless his soul. Because this child was diagnosed ten years ago with cancer, a brain cancer.
+Yeah, the work not being done. I have two sons serving in the military right now, one's off the coast of Pakistan. I hope he hears me now. But I mean, and then the son that the other son, not serving in, he's in the army. God bless his soul. Because this child was diagnosed 10 years ago with cancer, a brain cancer.
 
 [02:42:31] Art Bell (recording):  
 Oh boy!
@@ -2990,7 +2990,7 @@ In his temporal lobe, and they did brain surgery. They got it, and he wanted to 
 Well, that's a remarkable story. We're talking to an awful lot of lucky people tonight. Most people who end up with brain cancer or an embolism, like I'm looking at right now on the screen, ay, ay, ay. They don't make it. So we have to depend on so few like you, Pam, who have been there and have been back. I've always been interested, fascinated with near death experiences, but yours goes way beyond. And there's almost no way to deny the obvious.
 
 [02:43:26] Pamela Reynolds (recording):  
-If there is a way, I can't find it, and neither can many many many researchers who have given it their best try for ten years,
+If there is a way, I can't find it, and neither can many many many researchers who have given it their best try for 10 years,
 
 [02:43:34] Art Bell (recording):  
 And you've thought I'm sure heavily about this since trying to shoot holes in it yourself.

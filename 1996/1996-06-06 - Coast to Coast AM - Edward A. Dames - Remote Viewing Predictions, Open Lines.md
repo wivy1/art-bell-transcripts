@@ -1451,7 +1451,7 @@ I couldn't believe it.
 All right. What do you say?
 
 [01:36:33] Caller 19:  
-Okay. He said that yeah, we heard about it. It can jump twenty feet. Okay. He said that it is a product of a chameleon and some kind of machine. I'm just telling you what he told me, and the fact is, is that he said that they made it in the government lab and sent it over to Puerto Rico.
+Okay. He said that yeah, we heard about it. It can jump 20 feet. Okay. He said that it is a product of a chameleon and some kind of machine. I'm just telling you what he told me, and the fact is, is that he said that they made it in the government lab and sent it over to Puerto Rico.
 
 [01:36:52] Art Bell:  
 That's an awful lot of information. What are his sources supposedly?
@@ -1772,7 +1772,7 @@ I mean, after the way it's been going, if you look at Puerto Rico to South Ameri
 Yeah, I don't sleep with my window open anymore.
 
 [01:48:36] Art Bell:  
-That would be a twenty foot jump.
+That would be a 20 foot jump.
 
 [01:48:37] Caller 22 (Mike):  
 Yeah, it makes me nervous. But I just want to say that I enjoy your show, and I have checked out a lot of the stuff with your website and also the vidian and have had a lot of fun with that stuff and I really enjoy listening.
@@ -2312,7 +2312,7 @@ Good morning, Art.
 Good morning.
 
 [02:09:03] Caller 30 (Gene):  
-This is Gene in Nashville again. I'm sure I understood your major there for a second. He said while he was with the Air Force and he was part of electronic surveillance as far as ten years ago.
+This is Gene in Nashville again. I'm sure I understood your major there for a second. He said while he was with the Air Force and he was part of electronic surveillance as far as 10 years ago.
 
 [02:09:20] Art Bell:  
 Not electronic, sir.
@@ -2336,10 +2336,10 @@ Remote viewing.
 Which is a human asset, we'll say, and the ability to look or travel outside and see things many, many miles away or now into the future. That's what remote viewing is, sir.
 
 [02:09:44] Caller 30 (Gene):  
-Oh, because all right, then because he made it, he made a statement that kind of perplexed me as far as his oath to his honor to protect and defend the people from all enemies, foreign and domestic. If as far as ten years ago he has knowledge of a domestic business industry utilizing biochemicals to enhance their products, and yet doing so is going to aggravate the health of the citizens, I would call that a domestic enemy.
+Oh, because all right, then because he made it, he made a statement that kind of perplexed me as far as his oath to his honor to protect and defend the people from all enemies, foreign and domestic. If as far as 10 years ago he has knowledge of a domestic business industry utilizing biochemicals to enhance their products, and yet doing so is going to aggravate the health of the citizens, I would call that a domestic enemy.
 
 [02:10:20] Art Bell:  
-Well, I would too, sir. I would too, except that if you listen very carefully, he said that as long as ten years ago they began to pick up babies dying. That's what he said, right? Now he also said that at that time, even though it was intriguing information, it is not what they were working on. So it was not developed. It was not. They were not specifically looking for that. That line of inquiry. They began picking it up. Sort of as an extra thing, they were picking up. Apparently looking down line, but they didn't concentrate on that. So I think that's an accurate rendition of roughly what the major said. First-time caller line, you're on the air.
+Well, I would too, sir. I would too, except that if you listen very carefully, he said that as long as 10 years ago they began to pick up babies dying. That's what he said, right? Now he also said that at that time, even though it was intriguing information, it is not what they were working on. So it was not developed. It was not. They were not specifically looking for that. That line of inquiry. They began picking it up. Sort of as an extra thing, they were picking up. Apparently looking down line, but they didn't concentrate on that. So I think that's an accurate rendition of roughly what the major said. First-time caller line, you're on the air.
 
 [02:11:16] Caller 31:  
 How you doing, Mr. Bell?

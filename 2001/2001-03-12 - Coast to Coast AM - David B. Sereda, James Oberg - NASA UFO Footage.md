@@ -1058,7 +1058,7 @@ Yeah.
 So, but what you're describing here, craft of this size, holy smokes, David!
 
 [01:42:19] David B. Sereda:  
-Enormous, enormous, and if they're further behind the tether than I think, they could be five miles. They could be ten miles in diameter. That's conservative, suggesting they're right behind the tether. If they're far behind it, then these things are even larger than that.
+Enormous, enormous, and if they're further behind the tether than I think, they could be 5 miles. They could be 10 miles in diameter. That's conservative, suggesting they're right behind the tether. If they're far behind it, then these things are even larger than that.
 
 [01:42:34] Art Bell:  
 And your contention is, our eyes don't see them.
@@ -1331,7 +1331,7 @@ No, you said knobs are turned, and now that's not even a story.
 I know. Just by the tone of the letters you've sent to me, in comparison to Lou Frank and Joe Nuth and other people at NASA I've talked to who are very open and technical with me, you tend to try to come out and just kind of slam everything, kind of like a boxer. But you don't seem to get into it.
 
 [01:57:31] James Oberg:  
-What have I brought up in the past ten minutes that's unfair?
+What have I brought up in the past 10 minutes that's unfair?
 
 [01:57:34] David B. Sereda:  
 What's that?

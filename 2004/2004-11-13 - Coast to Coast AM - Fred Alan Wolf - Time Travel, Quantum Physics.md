@@ -658,7 +658,7 @@ Does that mean then, if you went back, say, let's say, ten years?
 Yeah.
 
 [01:13:16] Art Bell:  
-That what was actually happening ten years ago wouldn't necessarily be happening when you arrived in the machine?
+That what was actually happening 10 years ago wouldn't necessarily be happening when you arrived in the machine?
 
 [01:13:24] Fred Alan Wolf:  
 When you go back ten years in the machine and come out of the machine ten years younger,
@@ -763,7 +763,7 @@ So you're-
 Everything happens inside.
 
 [01:16:36] Art Bell:  
-Okay, so you're telling me you don't actually go back and begin to experience what happened ten years ago. You just get ten years younger.
+Okay, so you're telling me you don't actually go back and begin to experience what happened 10 years ago. You just get ten years younger.
 
 [01:16:43] Fred Alan Wolf:  
 That's different. Now let's talk about what you're experiencing in the machine as you're traveling back. You're also getting younger, and you're losing cognizance. Possibly, I'm not sure about this yet. That's got to be worked out. You may be losing cognizance of where you've been. You may actually start not only getting younger, but forgetting where you've come from. That's another possibility. I mean, you're actually wiping out. You could be wiping out memory.
@@ -796,7 +796,7 @@ That's like in the time travel movies that you see. We would still be in this ti
 And it would pop into let's use ten years. It would just pop into the- in the midair?
 
 [01:18:30] Fred Alan Wolf:  
-If it would do so, provided there was a portal by which it could emerge in the past. In other words, a time machine would have to have been built ten years ago in order for this to happen, so we if we built the machine now, ten years into the future from now, somebody could enter the machine and come out now. You follow what I'm saying?
+If it would do so, provided there was a portal by which it could emerge in the past. In other words, a time machine would have to have been built 10 years ago in order for this to happen, so we if we built the machine now, ten years into the future from now, somebody could enter the machine and come out now. You follow what I'm saying?
 
 [01:18:55] Art Bell:  
 I'm not sure.

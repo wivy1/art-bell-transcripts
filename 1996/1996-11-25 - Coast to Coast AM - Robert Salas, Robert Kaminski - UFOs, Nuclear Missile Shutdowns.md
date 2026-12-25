@@ -95,7 +95,7 @@ Yes.
 And you you were stationed. What do you call the area down below ground? Is it a bunker?
 
 [00:04:15] Robert Salas:  
-Yeah, it's called the launch control. Well, the launch control center is the capsule that you were referring to that was located in it, and it's about sixty to eighty feet underground.
+Yeah, it's called the launch control. Well, the launch control center is the capsule that you were referring to that was located in it, and it's about 60 to 80 feet underground.
 
 [00:04:27] Art Bell:  
 How many people man those things. Two, two officers. That's what we always see in the movies.
@@ -173,7 +173,7 @@ All right. Very good. So, so there you are, day after day. How long were you sta
 We're down there for a twenty-four hour tour.
 
 [00:07:58] Art Bell:  
-Twenty-four hours.
+24 hours.
 
 [00:07:59] Robert Salas:  
 Right. So we we take turns with rest, you know, sleeping. But we we'd have to be awake. One of us would have to be awake for a twenty-four hour period.
@@ -463,7 +463,7 @@ I got a call
 Around the same time period.
 
 [00:26:38] Art Bell:  
-Yep, I got a call ten minutes before the program tonight from a man in South Dakota, who said, you know, he was worried that he couldn't talk about this either. He said in South Dakota, and I don't know exactly. I've never really personally seen a blast door, but he said they're gigantic and very heavy. They weigh tons, and he said one was missing, just simply came up missing, and that's absolutely impossible. It's not something you throw into the back of a pickup and haul away.
+Yep, I got a call 10 minutes before the program tonight from a man in South Dakota, who said, you know, he was worried that he couldn't talk about this either. He said in South Dakota, and I don't know exactly. I've never really personally seen a blast door, but he said they're gigantic and very heavy. They weigh tons, and he said one was missing, just simply came up missing, and that's absolutely impossible. It's not something you throw into the back of a pickup and haul away.
 
 [00:27:08] Robert Salas:  
 Right, right, right. But there's also a missile base in South Dakota, and and my understanding is that there there were sightings similar to ours. Although I have not heard of an incident such as ours occurring there.

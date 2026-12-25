@@ -1559,7 +1559,10 @@ Oh really?
 You don't have to tell me.
 
 [01:37:59] Art Bell:  
-That's exactly what it sounds like, isn't it? You don't have to tell me. Some voices are clearer than other voices, aren't they? Correct.
+That's exactly what it sounds like, isn't it? You don't have to tell me. Some voices are clearer than other voices, aren't they?
+
+[01:38:08] Brendan Cook:  
+Correct.
 
 [01:38:09] Barbara McBeath:  
 This one sounded like it was a little distance from the microphone to me.
@@ -2045,7 +2048,10 @@ This I've got to hear.
 Well, I don't know if I heard the singing part. I clearly heard the so long. That wasn't hard to hear. Let me one more time.
 
 [01:59:19] Art Bell:  
-Right, so the so long is very clear. I don't know if I heard the singing part, but so long definitely was what that lady said, and that was a lady's voice, right? Yes.
+Right, so the so long is very clear. I don't know if I heard the singing part, but so long definitely was what that lady said, and that was a lady's voice, right?
+
+[01:59:28] Barbara McBeath:  
+Yes.
 
 [01:59:29] Brendan Cook:  
 Yes.

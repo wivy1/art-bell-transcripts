@@ -1350,7 +1350,7 @@ Okay. Well, I was just I was just.
 Have you been outside yet, sir?
 
 [02:06:22] Caller 5 (Frank):  
-Yeah. And I was coming in from New Mexico. I was about thirty miles west of Roswell, and I pulled over. And and I looked up and I seen what looked like a star with a cloud over it. So I got my binoculars out and looked at it, and you can see the trail from it real good.
+Yeah. And I was coming in from New Mexico. I was about 30 miles west of Roswell, and I pulled over. And and I looked up and I seen what looked like a star with a cloud over it. So I got my binoculars out and looked at it, and you can see the trail from it real good.
 
 [02:06:41] Art Bell:  
 All right. Well, I'm headed out then.

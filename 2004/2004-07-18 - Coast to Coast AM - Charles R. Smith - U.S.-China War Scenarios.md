@@ -359,7 +359,7 @@ No, probably New York, Washington, the usual targets.
 You know, I know it's kind of-
 
 [00:32:26] Art Bell:  
-Sometimes Las Vegas. I worry about that. It's just sixty-five miles from me, and they, you know, the terrorists absolutely hate Las Vegas. I mean, it's the. It's
+Sometimes Las Vegas. I worry about that. It's just 65 miles from me, and they, you know, the terrorists absolutely hate Las Vegas. I mean, it's the. It's
 
 [00:32:36] Caller 7:  
 Sin City.
@@ -1442,7 +1442,7 @@ Well, actually, where we are, I figured is about where we would be. Actually, th
 So, in other words, your attitude was go ahead and get it over with.
 
 [02:22:42] Charles R. Smith:  
-We've been messing around for ten years. We had 600 to 700 combat aircraft in the region, three carrier battle groups. We were spending billions of dollars. Now we have aircraft back home in the United States that haven't been here for the last decade. I mean, the AWACS airplanes that were stationed in Saudi Arabia, they've been there since 1991.
+We've been messing around for 10 years. We had 600 to 700 combat aircraft in the region, three carrier battle groups. We were spending billions of dollars. Now we have aircraft back home in the United States that haven't been here for the last decade. I mean, the AWACS airplanes that were stationed in Saudi Arabia, they've been there since 1991.
 
 [02:23:09] Art Bell:  
 But a week or so ago, on the evening news, CBS, I believe, I saw a U.S. general in front of Congress for the first time ever that I've ever seen it admit that we are stretched too damn thin. Now, what of that?

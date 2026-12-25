@@ -2441,7 +2441,7 @@ Oh, this is his work. This is his work. I mean, without question, it's his work.
 Yes.
 
 [02:40:29] Scott Stevens:  
-If Tesla had been allowed over Edison, if Tesla's work had been accepted and ingrained within society, we would be free of oil. We would be free of coal fired power stations, natural gas, hydroelectric. I mean, the man drove a car without a drop of gasoline for fourteen years. For goodness sakes,
+If Tesla had been allowed over Edison, if Tesla's work had been accepted and ingrained within society, we would be free of oil. We would be free of coal fired power stations, natural gas, hydroelectric. I mean, the man drove a car without a drop of gasoline for 14 years. For goodness sakes,
 
 [02:40:50] Art Bell:  
 All right.

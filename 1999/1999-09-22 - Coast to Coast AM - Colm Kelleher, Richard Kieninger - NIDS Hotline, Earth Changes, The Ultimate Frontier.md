@@ -55,7 +55,7 @@ So then let me get this straight. Let's say that somebody in let's just pick a p
 Right.
 
 [00:10:12] Art Bell:  
-Somebody in Columbus, Ohio. No, not somebody. Let's say that that a hundred people in Columbus, Ohio, have some unusual sighting, or something is said to have landed, or you know, an entity, a presentation of some sort, anything very very unusual. Not only do you have the phone lines to take the calls, but you could then dispatch legitimate investigators to Columbus. In other words, NIDS would pay for that.
+Somebody in Columbus, Ohio. No, not somebody. Let's say that that 100 people in Columbus, Ohio, have some unusual sighting, or something is said to have landed, or you know, an entity, a presentation of some sort, anything very very unusual. Not only do you have the phone lines to take the calls, but you could then dispatch legitimate investigators to Columbus. In other words, NIDS would pay for that.
 
 [00:10:45] Colm Kelleher:  
 That's essentially correct. We have obviously we have several levels. There'll be a lot of telephone telephoning and investigation from the telephone first, but ultimately, if we make the call that it's of interest, and perhaps if there's physical traces associated with any of these flying objects or entities, or even unexplained animal deaths or animal mutilations in the ranching community, then we would dispatch people to the site. We have not only do we have the investigative capability, but we also have PhD level scientific staff. So traditionally, many of the UFO reports that have come in tend to stop at the level of reporting.

@@ -2779,7 +2779,7 @@ In fact, I spent most of the afternoon today taping from my hotel window because
 Well, when I came back from China, I was very chastened. I-I-I was almost afraid because I realized what China is going to be, and I think most Americans have no idea, unless they've been over there, what the world is facing as far as China's growth is concerned. Eventually, they will probably lead the world. Would you agree with that?
 
 [02:50:54] Caller 36 (Betty Story):  
-Absolutely. In fact, the little town of Shenzhen, which I first started coming to about ten years ago, was simply a railroad station and railroad tracks and a few huts and a few buildings. And before that, it was primarily duck farm. And now it is one of the largest cities, spreading all the way from the river to the west and over to the eastern side. And it's one tall building after another. And there must be right now, I would guess, 20 to 30 high-rise buildings, 100-story buildings that are going up simultaneously. There's cranes on every roof.
+Absolutely. In fact, the little town of Shenzhen, which I first started coming to about 10 years ago, was simply a railroad station and railroad tracks and a few huts and a few buildings. And before that, it was primarily duck farm. And now it is one of the largest cities, spreading all the way from the river to the west and over to the eastern side. And it's one tall building after another. And there must be right now, I would guess, 20 to 30 high-rise buildings, 100-story buildings that are going up simultaneously. There's cranes on every roof.
 
 [02:51:37] Art Bell:  
 I know it's absolutely unbelievable, and most Americans just can't imagine it until they see it, and they should see it. Let me ask you this: What are you hearing about the reversion of Hong Kong? How are things going in Hong Kong? Do you have any idea?
@@ -3301,7 +3301,7 @@ I'm just calling because I'm listening to you on the radio, and it's sounding di
 But anyway, that's why people have to turn their radios off.
 
 [03:22:52] Caller 44 (Carrie):  
-You're right. I was looking for that headphones. Anyway, I'm a kidney pancreas transplant patient, and I just got home from having some corrective surgery done this week and was intending on turning you on about a half an hour ago and I missed it up until about the last ten minutes.
+You're right. I was looking for that headphones. Anyway, I'm a kidney pancreas transplant patient, and I just got home from having some corrective surgery done this week and was intending on turning you on about a half an hour ago and I missed it up until about the last 10 minutes.
 
 [03:23:05] Art Bell:  
 Oh my! We interviewed Claire Sylvia for two hours.

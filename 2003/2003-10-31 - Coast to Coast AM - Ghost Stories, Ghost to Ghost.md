@@ -343,7 +343,7 @@ And it was, like lapping at the ground like there was a pool of liquid there, or
 Yeah.
 
 [00:19:14] Caller 2 (Eric):  
-And I was immediately I was jarred by this because I thought, oh, there's some weird black dog in my room, you know, and you know I got in the house somehow. So immediately I shot back up into my body and I turned on the light and there was no dog there and there was no liquid on the ground either. So, you know, I didn't really know what to make of that. But when I sold that house a few years later, my neighbor, she's about an eighty-year-old woman. She's very nice. She lived there next door to my house for about fifty years.
+And I was immediately I was jarred by this because I thought, oh, there's some weird black dog in my room, you know, and you know I got in the house somehow. So immediately I shot back up into my body and I turned on the light and there was no dog there and there was no liquid on the ground either. So, you know, I didn't really know what to make of that. But when I sold that house a few years later, my neighbor, she's about an eighty-year-old woman. She's very nice. She lived there next door to my house for about 50 years.
 
 [00:19:44] Art Bell:  
 Yes,
@@ -505,7 +505,7 @@ I never actually saw it, but it was. And the next morning, when we mentioned it 
 Right?
 
 [00:31:00] Caller 3 (Rob):  
-The head nurse, he was a lieutenant commander, had been in the Navy for over twenty years.
+The head nurse, he was a lieutenant commander, had been in the Navy for over 20 years.
 
 [00:31:05] Art Bell:  
 Yes.
@@ -721,7 +721,7 @@ Well, I had emailed my story into you, and it's not that it's so scary, but I th
 Definitely, that'll do.
 
 [00:44:20] Caller 6 (Cindy):  
-Okay. Well, about twelve years ago, my father passed away unexpectedly. He had a heart attack, and so he wasn't able to say goodbye to my sister and myself. But what was interesting is that for thirty-five years he had worked for Oscar Mayer Company, and most of us know that's the manufacturing plant where they make the different lunch meats, hot dogs, etc.
+Okay. Well, about twelve years ago, my father passed away unexpectedly. He had a heart attack, and so he wasn't able to say goodbye to my sister and myself. But what was interesting is that for 35 years he had worked for Oscar Mayer Company, and most of us know that's the manufacturing plant where they make the different lunch meats, hot dogs, etc.
 
 [00:44:44] Art Bell:  
 I think hot dogs when you say that.
@@ -877,7 +877,7 @@ That's correct.
 Okay.
 
 [00:51:18] Caller 7 (Colleen):  
-So I started to get the hair rising on the back of my neck, thinking, " Okay, am I the one, you know, seeing weird or feeling weird here? Is it just, you know, is it somebody else?" But I would talk to employees who've worked there for over twenty years and say, " You know, the weirdest thing happened to me today," and I would tell my story, and they'd be like, " Ah, so you're going to get to see the little boy too?" And I said, " Well, what do you mean?" And they said, " Well, this little boy has been showing himself, you know, at least as long as we've been here, and probably longer. And what we think he is is, or who we think he is, is the young son of the bride who the home was given to. Because apparently, she had several boys, and the youngest one had died at an early age. We don't know what from, but it's a little weird when you're walking down the hall and you see the elevator door pop open and no one's there.
+So I started to get the hair rising on the back of my neck, thinking, " Okay, am I the one, you know, seeing weird or feeling weird here? Is it just, you know, is it somebody else?" But I would talk to employees who've worked there for over 20 years and say, " You know, the weirdest thing happened to me today," and I would tell my story, and they'd be like, " Ah, so you're going to get to see the little boy too?" And I said, " Well, what do you mean?" And they said, " Well, this little boy has been showing himself, you know, at least as long as we've been here, and probably longer. And what we think he is is, or who we think he is, is the young son of the bride who the home was given to. Because apparently, she had several boys, and the youngest one had died at an early age. We don't know what from, but it's a little weird when you're walking down the hall and you see the elevator door pop open and no one's there.
 
 [00:52:08] Art Bell:  
 Yeah, well, you see, it does seem as though we tend to stay in the surroundings of the place where we died. So actually, that does make sense. Did you ever see this young boy yourself?
@@ -1201,7 +1201,7 @@ Yeah. I have a friend. She's from Tijuana, Mexico. It happened, I think, about f
 Sure.
 
 [01:12:30] Caller 11 (Steve):  
-And you know, they do what typical Mexicans do there. You know, listen to music, eat, drink beer. And one of the people at the party brought out a Ouija board, and I'll refer to it as a güija. That's what they call it, and they started playing. There was probably, I think she said, fifteen people there.
+And you know, they do what typical Mexicans do there. You know, listen to music, eat, drink beer. And one of the people at the party brought out a Ouija board, and I'll refer to it as a güija. That's what they call it, and they started playing. There was probably, I think she said, 15 people there.
 
 [01:12:52] Art Bell:  
 Yes.
@@ -1363,7 +1363,7 @@ And my brother in law had he'd worked on Wall Street for a while, so needless to
 And
 
 [01:18:54] Caller 12 (Brad):  
-He noticed that the watch had stopped, and you know, shortly thereafter, they're getting gathered or whatever. And my mom called and you know let them know that my grandfather had indeed passed away, and that and you know, they were starting to get the details and everything, and found out that they he passed away at exactly the same time as my brother-in-law's watch had stopped. Huh. And the spookiest part of all is my grandfather was a watchmaker for forty years. He spent you know fixing watches.
+He noticed that the watch had stopped, and you know, shortly thereafter, they're getting gathered or whatever. And my mom called and you know let them know that my grandfather had indeed passed away, and that and you know, they were starting to get the details and everything, and found out that they he passed away at exactly the same time as my brother-in-law's watch had stopped. Huh. And the spookiest part of all is my grandfather was a watchmaker for 40 years. He spent you know fixing watches.
 
 [01:19:26] Art Bell:  
 His way of sending a message.
@@ -2632,7 +2632,7 @@ Yeah, actually, he gave himself a name. He said his name is Tommy.
 Tommy.
 
 [02:37:56] Caller 27 (Jerry):  
-Yeah, and the way I met him was a long time ago. It was probably about ten years ago. My I was at a friend's house, and one of them decided they wanted to play the Ouija board, and he made it out of piece of paper. So that goes to show you, it's not the game.
+Yeah, and the way I met him was a long time ago. It was probably about 10 years ago. My I was at a friend's house, and one of them decided they wanted to play the Ouija board, and he made it out of piece of paper. So that goes to show you, it's not the game.
 
 [02:38:12] Art Bell:  
 No, it's people. It's your will, your wish, your intent. It's not the thing. All you've got to do is sit there and wish it to be, and the door opens.
@@ -3280,7 +3280,7 @@ Oh no, it's not.
 So proceed.
 
 [03:05:18] Caller 32 (Terry):  
-Well, I was entering high school one year, and when my grandmother died, and well, let me jump ahead here because I know you don't have that much time. Anyway, I was in a car wreck, and a girlfriend of mine and I went to Lawrence, Kansas, to do some shopping, and on our way back from Lawrence, we were about five minutes outside of Lawrence when I decided. Well, I had realized that I hadn't had my seatbelt on in the car, and so anyway, I had just made a conscious thought that I wasn't going to put it on because we'd be home in about twenty minutes, and I wanted to go through all the packages of everything that I had bought that day. So anyway, I'm going through all my packages and looking at everything that I bought, and then a few minutes later down the road, all of us were coming up alongside a truck, a large truck that was just directly ahead of us. And anyway, so I'm sitting there looking at my things, and all of a sudden I hear a voice, and my grandmother had been dead for about ten years when this happened.
+Well, I was entering high school one year, and when my grandmother died, and well, let me jump ahead here because I know you don't have that much time. Anyway, I was in a car wreck, and a girlfriend of mine and I went to Lawrence, Kansas, to do some shopping, and on our way back from Lawrence, we were about five minutes outside of Lawrence when I decided. Well, I had realized that I hadn't had my seatbelt on in the car, and so anyway, I had just made a conscious thought that I wasn't going to put it on because we'd be home in about twenty minutes, and I wanted to go through all the packages of everything that I had bought that day. So anyway, I'm going through all my packages and looking at everything that I bought, and then a few minutes later down the road, all of us were coming up alongside a truck, a large truck that was just directly ahead of us. And anyway, so I'm sitting there looking at my things, and all of a sudden I hear a voice, and my grandmother had been dead for about 10 years when this happened.
 
 [03:06:28] Art Bell:  
 Yes.

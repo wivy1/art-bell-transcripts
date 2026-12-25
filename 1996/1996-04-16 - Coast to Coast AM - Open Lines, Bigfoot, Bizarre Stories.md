@@ -795,7 +795,7 @@ Brownish red. And you estimated the weight? I think the the male about three hun
 Something in that neighborhood.
 
 [00:57:41] Art Bell:  
-And both of them over seven feet.
+And both of them over 7 feet.
 
 [00:57:43] Caller 11 (Bugs):  
 At least they were. I can promise you that they were at least 7 foot tall. They could even been taller.
@@ -834,7 +834,7 @@ Short neck.
 Very short, huh?
 
 [00:58:38] Caller 11 (Bugs):  
-Probably, if I remember right, maybe three inches.
+Probably, if I remember right, maybe 3 inches.
 
 [00:58:43] Art Bell:  
 That's not much of a neck.
@@ -2100,7 +2100,7 @@ Yes.
 First of all, I want to say that I totally believe that these things could be possible. The problem with his story is, if I may, is that, but going from the end forward, he described this thicket as 150 feet by 50 feet. Did he not?
 
 [02:00:58] Art Bell:  
-Well, he said he was fifty feet into it, and that it was only what four or five feet tall, something like that.
+Well, he said he was 50 feet into it, and that it was only what 4 or 5 feet tall, something like that.
 
 [02:01:05] Caller 33 (Ron):  
 Well, I think he described the side in it being about 150 feet long, 50 feet.
@@ -2316,7 +2316,7 @@ Possibly, but according to Bugs, the animal was charging toward him. He's talkin
 Mm-hmm.
 
 [02:14:51] Caller 35 (Fred):  
-And whether you want to talk about a .44 Magnum being able to stop something in its tracks or knock it backwards, you still have the momentum of the animal. It's charging toward him, and to throw it back three or four feet is, you know, virtually impossible.
+And whether you want to talk about a .44 Magnum being able to stop something in its tracks or knock it backwards, you still have the momentum of the animal. It's charging toward him, and to throw it back 3 or 4 feet is, you know, virtually impossible.
 
 [02:15:06] Art Bell:  
 Let me ask you a question. You are a police officer.
@@ -2996,7 +2996,7 @@ I called you. I talked to you just last week about the remote control, and I was
 Where?
 
 [02:57:40] Caller 47 (Robert):  
-In my childhood, I lived in a small little town in Washington called Maple Valley, and Bigfoot or Big Feet used to go down by the river, about two miles away from our home, and fish in there during the night.
+In my childhood, I lived in a small little town in Washington called Maple Valley, and Bigfoot or Big Feet used to go down by the river, about 2 miles away from our home, and fish in there during the night.
 
 [02:58:04] Art Bell:  
 And you've heard those sounds made then?

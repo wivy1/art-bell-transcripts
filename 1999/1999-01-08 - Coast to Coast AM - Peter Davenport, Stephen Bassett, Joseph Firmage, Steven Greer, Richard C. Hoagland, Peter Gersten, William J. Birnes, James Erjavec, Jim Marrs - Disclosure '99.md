@@ -1046,7 +1046,7 @@ Yeah, assuming that we can get past this oral argument on a motion for summary j
 I did.
 
 [02:11:50] Peter Gersten:  
-Well, it's about time we found out what these objects are, and possibly next month, as early as next month, CAUS is going to go back into the same court against the CIA, the FBI, and the Department of Defense again for information on what these alien abductions are all about. I think it's about time that we took a look at what people are telling us are happening to them, and what they've been telling us for the last thirty years.
+Well, it's about time we found out what these objects are, and possibly next month, as early as next month, CAUS is going to go back into the same court against the CIA, the FBI, and the Department of Defense again for information on what these alien abductions are all about. I think it's about time that we took a look at what people are telling us are happening to them, and what they've been telling us for the last 30 years.
 
 [02:12:13] Art Bell:  
 All right, for any of you, I want to ask this: all of you are bumping heads with some pretty big, dangerous agencies. If what we believe is true, is true, Peter, how much danger is there for people in our field?

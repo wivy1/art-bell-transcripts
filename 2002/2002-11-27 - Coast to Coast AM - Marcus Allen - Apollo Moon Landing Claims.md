@@ -491,7 +491,7 @@ Situation very normal.
 Where are you? London?
 
 [00:48:08] Marcus Allen:  
-Just south of London, about thirty miles south of London.
+Just south of London, about 30 miles south of London.
 
 [00:48:10] Art Bell:  
 Another wonderful, actually, it's a wonderful day like that in British Isles. Most people like days like that in British Isles. Do you?
@@ -575,7 +575,7 @@ Well, it was as I say; it was a result of that program, of course. What happened
 Oh yeah.
 
 [00:51:25] Marcus Allen:  
-Now at that point, quite a lot of school teachers started to contact NASA and say, "Look, you know, the children in my class, the kids in the class, they're saying, 'Well, what's the truth of all this? What's going on?'" And the teachers were saying to NASA, "Look, tell me, what do I say to them? You know, how can I explain the situation?" So NASA was starting to get a lot of questions because, though you and I and many others watched this event live on television, this was thirty years ago, and a new generation now has grown up that is not necessarily familiar with it and look upon it more as history than anything else. For us, it's part of our lives.
+Now at that point, quite a lot of school teachers started to contact NASA and say, "Look, you know, the children in my class, the kids in the class, they're saying, 'Well, what's the truth of all this? What's going on?'" And the teachers were saying to NASA, "Look, tell me, what do I say to them? You know, how can I explain the situation?" So NASA was starting to get a lot of questions because, though you and I and many others watched this event live on television, this was 30 years ago, and a new generation now has grown up that is not necessarily familiar with it and look upon it more as history than anything else. For us, it's part of our lives.
 
 [00:52:07] Art Bell:  
 Now, right now in this generation, we know, for example, it would be nothing to fake that. I mean, it would be nothing to fake it. I mean, Hollywood these days could make a moon landing, frankly, look more real than what you and I saw on television. They could do that today, no sweat at all.

@@ -929,7 +929,7 @@ That was the Integral Fast Reactor project at Argonne that I led. That was what 
 Why has it not been done then?
 
 [01:17:45] Charles Till:  
-We had. It's really rather simple. We had for ten years. We had a very successful project. It involved, you know, developing the new fuel, developing the whole thing-the new fuel, the form of safety, a new process that would allow the fuel to be recycled without increasing the danger of proliferation from processing, and a shorter-lived waste product. We've gone a long way along all those paths.
+We had. It's really rather simple. We had for 10 years. We had a very successful project. It involved, you know, developing the new fuel, developing the whole thing-the new fuel, the form of safety, a new process that would allow the fuel to be recycled without increasing the danger of proliferation from processing, and a shorter-lived waste product. We've gone a long way along all those paths.
 
 [01:18:24] Art Bell:  
 So why isn't it currently the reactor being produced in use all over the world?
@@ -941,7 +941,7 @@ The whole thing was canceled precipitately in 1994. The when the Clinton adminis
 Yes.
 
 [01:19:14] Charles Till:  
-But in the end, and the details of it are really kind of interesting for historical reasons. Put it this way: I have no illusions about the Integral Fast Reactor project being resurrected. That was then. The skilled people who were leading the various parts of it are now gone. The facilities that we used to do the development now scattered, gone, shut down, and so I the principal purpose of us talking about it today is the lessons that are there and to say the kinds of things that are possible in fact with nuclear that are not possible in present nuclear, and we went a long way towards showing what was possible. In the end, the politics ruled, and that was ten years ago.
+But in the end, and the details of it are really kind of interesting for historical reasons. Put it this way: I have no illusions about the Integral Fast Reactor project being resurrected. That was then. The skilled people who were leading the various parts of it are now gone. The facilities that we used to do the development now scattered, gone, shut down, and so I the principal purpose of us talking about it today is the lessons that are there and to say the kinds of things that are possible in fact with nuclear that are not possible in present nuclear, and we went a long way towards showing what was possible. In the end, the politics ruled, and that was 10 years ago.
 
 [01:20:24] Art Bell:  
 And it's remained that way ever since. Well, there have been though other administrations that would have been much more friendly to such a obviously important concept as a reactor that would efficiently burn, be economically feasible, and not produce waste. I mean, that's a big concept, Doctor. Why didn't I don't know the Reagan administration or one of the other?
@@ -989,7 +989,7 @@ Yes.
 I get I've had for years doing this kind of program, Doctor. I've had emails, communications from people making claims that they've got some box, some technological development that they've made, that some magic black box, and you put in a little bit of power, and out comes a lot of power. In other words, free energy or something very close to free energy. As a physicist, I'm sure that you've looked at a lot of these things, and I would like to tap your knowledge and just know if you are aware of anything out there that even approaches reality in this area. Is there any black box out there or technology you're aware of that'll come along and save us?
 
 [01:31:06] Charles Till:  
-Art, I was in charge of the reactor program at Argonne. There were some two thousand people there for, as you said, twenty years. I would guess every month for those twenty years, I had at least one, sometimes half a dozen, proposals sent to me to comment on and hopefully support for everything from perpetual motion to the kind of magic device that would take energy and without any further input of energy increase the amount of energy at the output. I.e., various people who propose to have by radio waves reduce the radioactivity of substance and so on. All of these just defeat the laws of physics, and just flatly, the answer to your question is no. There is none.
+Art, I was in charge of the reactor program at Argonne. There were some 2,000 people there for, as you said, twenty years. I would guess every month for those twenty years, I had at least one, sometimes half a dozen, proposals sent to me to comment on and hopefully support for everything from perpetual motion to the kind of magic device that would take energy and without any further input of energy increase the amount of energy at the output. I.e., various people who propose to have by radio waves reduce the radioactivity of substance and so on. All of these just defeat the laws of physics, and just flatly, the answer to your question is no. There is none.
 
 [01:32:06] Art Bell:  
 There is none.

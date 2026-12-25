@@ -251,7 +251,7 @@ Are you sure that you just didn't trip?
 Oh no, no, it wasn't a trip. It felt like something whacked me pretty good. And
 
 [00:29:46] Art Bell:  
-You know, I. What do you figure your odds are of making it through thirty days? Just curious. I mean, if this is, if we're right, I mean, because I, I believe in that kind of thing, cause, and then relationship cause, when something happens, you know Occam's is most likely answer. Even though we're talking about a ghost here, that it's ticked off at you. You understand?
+You know, I. What do you figure your odds are of making it through 30 days? Just curious. I mean, if this is, if we're right, I mean, because I, I believe in that kind of thing, cause, and then relationship cause, when something happens, you know Occam's is most likely answer. Even though we're talking about a ghost here, that it's ticked off at you. You understand?
 
 [00:30:14] Caller 1:  
 Yeah.
@@ -880,7 +880,7 @@ That was you know what fifteen years ago.
 That's right.
 
 [01:00:10] Albert Taylor:  
-You know, believe me, our technology when we when what's really interesting about technology is you can you can refine a certain configuration as much as you possibly can, like a transistor kind of thing, and then all of a sudden there's a breakthrough, and that breakthrough kicks you into a whole new ball game where everything you worked on previous to then becomes obsolete, which you well know. Well, in the last fifteen years, I would imagine we've had a lot of breakthroughs, a lot of them, and a lot of them we probably won't hear about for the next forty to fifty years, at least.
+You know, believe me, our technology when we when what's really interesting about technology is you can you can refine a certain configuration as much as you possibly can, like a transistor kind of thing, and then all of a sudden there's a breakthrough, and that breakthrough kicks you into a whole new ball game where everything you worked on previous to then becomes obsolete, which you well know. Well, in the last 15 years, I would imagine we've had a lot of breakthroughs, a lot of them, and a lot of them we probably won't hear about for the next forty to fifty years, at least.
 
 [01:00:47] Art Bell:  
 Can you are you constricted from talking about any more detail?

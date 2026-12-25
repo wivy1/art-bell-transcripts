@@ -838,7 +838,7 @@ Mm-hmm.
 Oh, you were at Amityville.
 
 [00:46:26] Preston Nichols:  
-Ten miles west of here.
+10 miles west of here.
 
 [00:46:27] Art Bell:  
 What? Very briefly, let's take a sidetrack because that's fascinating. What did you find at Amityville? You know, I've seen the movie. I don't know how much relationship that has to what really happened.
@@ -1712,7 +1712,7 @@ At Montauk, they had a little creature that looked all the world like the little
 Oh.
 
 [01:16:55] Preston Nichols:  
-Four foot tall, and they stunk to high heaven.
+4 foot tall, and they stunk to high heaven.
 
 [01:16:58] Art Bell:  
 Stunk.

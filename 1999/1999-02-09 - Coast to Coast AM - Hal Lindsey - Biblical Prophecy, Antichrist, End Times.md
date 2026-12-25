@@ -2960,7 +2960,7 @@ My guest is Hal Lindsey. Again, to get a copy of this program, dial 1-800-917-42
 Just a little more.
 
 [02:59:52] Art Bell:  
-It really does say it. We'll be right back. Go to my website and click on Hal Lindsey's name. You will see. You'll go immediately to his website if that's what you choose. There are many books there as well, but it talks about the intelligence briefing program with Hal Lindsey and Cliff Ford. Thirty minutes of late breaking news and commentary that spans our world today and looks ahead to the effects on our future, and that's every Thursday night on TBN, which is actually, as he pointed out, international. So I guess I should ask you before we march back to the lines, when you look at today's news, how do you digest? What do you see based on present trends in the news happening?
+It really does say it. We'll be right back. Go to my website and click on Hal Lindsey's name. You will see. You'll go immediately to his website if that's what you choose. There are many books there as well, but it talks about the intelligence briefing program with Hal Lindsey and Cliff Ford. 30 minutes of late breaking news and commentary that spans our world today and looks ahead to the effects on our future, and that's every Thursday night on TBN, which is actually, as he pointed out, international. So I guess I should ask you before we march back to the lines, when you look at today's news, how do you digest? What do you see based on present trends in the news happening?
 
 [03:00:48] Hal Lindsey:  
 I see us edging ever closer to that crescendo, where the Middle East crisis ignites and drags the whole world into a global war,

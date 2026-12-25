@@ -577,7 +577,7 @@ The giant cinder block phone is coming back in style for some reason in the futu
 Oh no!
 
 [00:44:29] Caller 5 (John):  
-Yes, my time traveling cat is next to me, by the way. No, he was born in this year. But what I wanted to say was the Android and the Samsung phones are obsolete. I think they went ten years ago.
+Yes, my time traveling cat is next to me, by the way. No, he was born in this year. But what I wanted to say was the Android and the Samsung phones are obsolete. I think they went 10 years ago.
 
 [00:44:43] Art Bell:  
 I knew it. I knew it. I knew it. The Android was going to go obsolete. I knew it.
@@ -1881,7 +1881,7 @@ Okay, I got out of the Marines in 1971 and went back to the University of New Me
 Okay,
 
 [01:42:37] Caller 18 (Rich):  
-But the lease was about two miles wide, about eight miles long, and it took us two guys several weeks to survey the whole thing. We were doing this on foot.
+But the lease was about 2 miles wide, about 8 miles long, and it took us two guys several weeks to survey the whole thing. We were doing this on foot.
 
 [01:42:49] Art Bell:  
 Okay, we don't have a lot of time here, so we've got to kind of get to the center of the story.

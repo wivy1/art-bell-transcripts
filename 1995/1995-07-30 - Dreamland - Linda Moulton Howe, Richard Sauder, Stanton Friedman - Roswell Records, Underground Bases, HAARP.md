@@ -540,10 +540,10 @@ Sure.
 What would happen? Well, I guess it's a two-parter. First of all, what is the deepest tunnel going down hole? I guess you'd call it that. Anybody has that you're aware of, Doug?
 
 [01:00:46] Richard Sauder:  
-Well, the the mining industry, for example, in South Africa, their gold mines is much just three miles underground.
+Well, the the mining industry, for example, in South Africa, their gold mines is much just 3 miles underground.
 
 [01:00:52] Art Bell:  
-Three miles. Yeah. That's still not very far, is it?
+3 miles. Yeah. That's still not very far, is it?
 
 [01:00:57] Richard Sauder:  
 Well, it's pretty far if you count there.
@@ -558,7 +558,7 @@ In terms of a hollow earth,
 Yeah,
 
 [01:01:04] Richard Sauder:  
-Or in terms of a hollow earth, it is certainly nowhere near 1,000 or 2,000 or 3,000 or 4,000 miles. Oh, when you think about the Earth's diameter being, I think somewhere in the neighborhood of 7,750 miles, three miles is barely scratching the surface.
+Or in terms of a hollow earth, it is certainly nowhere near 1,000 or 2,000 or 3,000 or 4,000 miles. Oh, when you think about the Earth's diameter being, I think somewhere in the neighborhood of 7,750 miles, 3 miles is barely scratching the surface.
 
 [01:01:19] Art Bell:  
 What happens when you get down three miles? Are there any changes that are notable?

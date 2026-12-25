@@ -491,7 +491,7 @@ Right. Well, well, there was some that obviously made it further. They weren't s
 Uh huh.
 
 [00:20:35] Deek Richards:  
-Okay, and the closest one was about five feet.
+Okay, and the closest one was about 5 feet.
 
 [00:20:38] Art Bell:  
 All right.

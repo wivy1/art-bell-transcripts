@@ -878,7 +878,7 @@ Hi. I'm calling from KSFO in San Francisco.
 Yes, sir.
 
 [01:10:51] Caller 2:  
-About three years ago, I went out and videotaped a thing. It's a little early, and it was a meeting with put on by Norio Hayakawa, and Gary Schultz. Bill Cooper showed up. John Lear showed up. Bob Lazar showed up. And then a group of us went out and hiked up to, I guess it was Freedom Ridge. It was about five, maybe ten miles away.
+About three years ago, I went out and videotaped a thing. It's a little early, and it was a meeting with put on by Norio Hayakawa, and Gary Schultz. Bill Cooper showed up. John Lear showed up. Bob Lazar showed up. And then a group of us went out and hiked up to, I guess it was Freedom Ridge. It was about 5, maybe 10 miles away.
 
 [01:11:13] Glenn Campbell:  
 Yeah, that was White Sides at the time. That was before Freedom Ridge was discovered.

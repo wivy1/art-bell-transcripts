@@ -1286,7 +1286,7 @@ Yes, but Jonas Salk was also infused by God. So I, you see, I go beyond that. I 
 Nevertheless, within fifty or a hundred years, it's over.
 
 [01:51:02] Sylvia Browne:  
-It's over. But, you know, I'm finding more and more people. I started to tell you that are saying to me, Sylvia, I hope. And they never used to say this to me. I hope this is my last life down here. And strangely enough, I'm finding in the last ten years more and more people are having their last life here. And possibly that also goes toward the fact that there isn't that much time to get in more lives.
+It's over. But, you know, I'm finding more and more people. I started to tell you that are saying to me, Sylvia, I hope. And they never used to say this to me. I hope this is my last life down here. And strangely enough, I'm finding in the last 10 years more and more people are having their last life here. And possibly that also goes toward the fact that there isn't that much time to get in more lives.
 
 [01:51:26] Art Bell:  
 Yeah, yeah. Well, that might be. Might be. All right.

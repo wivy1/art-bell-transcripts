@@ -1663,7 +1663,7 @@ Sure.
 Now, how long have you been a vegetarian?
 
 [01:43:35] Bruce Friedrich:  
-A little over twelve years.
+A little over 12 years.
 
 [01:43:36] Art Bell:  
 Twelve years. And how old are you?

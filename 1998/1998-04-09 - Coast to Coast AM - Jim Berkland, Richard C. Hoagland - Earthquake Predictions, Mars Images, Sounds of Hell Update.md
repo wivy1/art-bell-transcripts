@@ -281,7 +281,7 @@ Yeah. I was called a clown. I was called a clown by leading light at the U.S. Ge
 Oh.
 
 [00:26:23] Jim Berkland:  
-You'll see on my website, I have a special called "Send in the Clowns." These experts haven't done so well. So, about time to send in the clowns. By the way, I do have a website, and today we've got a link to it. By the way, on my page, I topped a hundred thousand finally today. You know, it's like ten minutes of your web action, but I'm very, very pleased to see that. And we've also opened up a chat room and getting all kinds of interesting chats in the last just month.
+You'll see on my website, I have a special called "Send in the Clowns." These experts haven't done so well. So, about time to send in the clowns. By the way, I do have a website, and today we've got a link to it. By the way, on my page, I topped a hundred thousand finally today. You know, it's like 10 minutes of your web action, but I'm very, very pleased to see that. And we've also opened up a chat room and getting all kinds of interesting chats in the last just month.
 
 [00:26:53] Art Bell:  
 Well, since my website at this moment is more or less crippled because everybody's rushing up there for the new stuff we've got, give out your website. They can go to it directly or go through our links if they come to my site.
@@ -449,7 +449,7 @@ That's right. And you said, "Gee, I usually call Jim for confirmation on earthqu
 And he's writing to me,
 
 [00:35:19] Jim Berkland:  
-And it worked because within ten minutes somebody sent me the official reading, and I've then faxed that to you.
+And it worked because within 10 minutes somebody sent me the official reading, and I've then faxed that to you.
 
 [00:35:26] Art Bell:  
 So we did have on this Earth an 8.1 earthquake.
@@ -713,7 +713,7 @@ But there is evidence that a major scientist involved in the mission is faking a
 Or at the very least lying. In other words, it was not. What you're suggesting is it was not the raw data they gave us. They did not give us raw data. That's number one.
 
 [00:51:24] Richard C. Hoagland:  
-And that is tampering with the data because you understand that if you throw half the resolution away, obviously, instead of being four meter resolution, it would be eight meter under ideal conditions.
+And that is tampering with the data because you understand that if you throw half the resolution away, obviously, instead of being 4 meter resolution, it would be 8 meter under ideal conditions.
 
 [00:51:34] Art Bell:  
 And then, of course, the grayscale.
@@ -1064,7 +1064,7 @@ In California.
 Just somewhere.
 
 [01:16:59] Jim Berkland:  
-Yeah. Back, I was asked to give a talk at the annual meeting of the Foundation for the Study of Cycles. At the time, I was just back from suspension from my county geology work for predicting the World Series quake and naming it in the paper three days before it happened. Well, at that meeting at Irvine, I had just picked up the L.A. Times, and at the end of my talk, I said I wanted to save time for questions and to show them my concern about a five plus to hit the L.A. area within three days. And I unfolded this long list of lost animals, which was suddenly at 58, one of the highest totals I've ever seen, and has risen from around 20 in just two days' time. One of the fellows in the rear of the audience got up, left the room. I never saw him again. But ten days later, I got a letter from New York saying congratulations on another hit. I didn't want to share in it. I checked out of the hotel and took the first flight back to New York. He was talking about the 5.5 that hit Upland three days after I made the statement, and that was on videotape, and a very strange thing happened on that videotape that I made, that they made of me. There were two days of talks, and all of the talks came out very very clear. But midway through my talk, there suddenly became an aberration, an electronic glitch, that the Panasonic people could not correct, and we still don't know why that interference wave occurred while I was predicting the quake.
+Yeah. Back, I was asked to give a talk at the annual meeting of the Foundation for the Study of Cycles. At the time, I was just back from suspension from my county geology work for predicting the World Series quake and naming it in the paper three days before it happened. Well, at that meeting at Irvine, I had just picked up the L.A. Times, and at the end of my talk, I said I wanted to save time for questions and to show them my concern about a five plus to hit the L.A. area within three days. And I unfolded this long list of lost animals, which was suddenly at 58, one of the highest totals I've ever seen, and has risen from around 20 in just two days' time. One of the fellows in the rear of the audience got up, left the room. I never saw him again. But 10 days later, I got a letter from New York saying congratulations on another hit. I didn't want to share in it. I checked out of the hotel and took the first flight back to New York. He was talking about the 5.5 that hit Upland three days after I made the statement, and that was on videotape, and a very strange thing happened on that videotape that I made, that they made of me. There were two days of talks, and all of the talks came out very very clear. But midway through my talk, there suddenly became an aberration, an electronic glitch, that the Panasonic people could not correct, and we still don't know why that interference wave occurred while I was predicting the quake.
 
 [01:18:27] Art Bell:  
 I have experienced similar.
@@ -1445,7 +1445,7 @@ If you're going on a camping trip or picnic, you put it in your freezer chest or
 That's brilliant.
 
 [01:42:30] Jim Berkland:  
-And of course, these light sticks are very useful. They use the luciferin from a firefly, and they just discovered this like ten years ago. And kids use them for Halloween and all. Waterproof. They wait around for years and don't deteriorate, and you just bend them a little bit, and the two chemicals will die the next morning. So, good idea to have some of those in your car, your office. In fact, the power went off all across the West around Christmas time. What was it, '81, something like that?
+And of course, these light sticks are very useful. They use the luciferin from a firefly, and they just discovered this like 10 years ago. And kids use them for Halloween and all. Waterproof. They wait around for years and don't deteriorate, and you just bend them a little bit, and the two chemicals will die the next morning. So, good idea to have some of those in your car, your office. In fact, the power went off all across the West around Christmas time. What was it, '81, something like that?
 
 [01:43:02] Art Bell:  
 Right.

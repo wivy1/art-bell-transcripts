@@ -131,7 +131,7 @@ I am from Austin, Texas, Art.
 Austin. All right.
 
 [00:14:00] Caller 2 (Eric):  
-This is Eric. Good evening, Peter. Good evening. As a matter of fact, let me kind of correct your geography a little bit. The southern border of Round Rock is actually about seven miles from Austin.
+This is Eric. Good evening, Peter. Good evening. As a matter of fact, let me kind of correct your geography a little bit. The southern border of Round Rock is actually about 7 miles from Austin.
 
 [00:14:12] Peter Davenport:  
 Okay. Thank you.
@@ -808,7 +808,7 @@ Okay, it's off. This is Andy in New Jersey.
 Andy in New Jersey.
 
 [01:00:57] Caller 17 (Andy):  
-Right. It's great. I got about three or four stations I listen to you on, and you fade out because you're out of the area. And that WCAU is about fifty miles from me.
+Right. It's great. I got about three or four stations I listen to you on, and you fade out because you're out of the area. And that WCAU is about 50 miles from me.
 
 [01:01:09] Art Bell:  
 Well, they were once WCAU. They are now, in case you're curious, WPHT. PHT.
@@ -931,7 +931,7 @@ Wish I knew what you were talking about. Che was shot. I don't think he expired 
 Open line, unscreened, going anywhere. Kind of talk radio. You name it, we'll talk about it.
 
 [01:07:11] Art Bell:  
-How would major publications cover the end of the world? Playboy, Girls of the Apocalypse, Microsoft Systems Journal, Apple loses market share, Victoria's Secret catalog, our final sale, Sports Illustrated, game over. Wired, the last new thing. Rolling Stone, the Grateful Dead reunion tour. Well, that's that's awful. Reader's Digest, bye. Discover Magazine, how will the extinction of all life as we know it affect the way we view the cosmos? TV Guide, death and damnation. Colon, semicolon. Nielsen ratings soar. Ladies' Home Journal, lose ten pounds by Judgment Day with our new Armageddon diet. Inc. Magazine, ten ways you can profit from the apocalypse. Microsoft's website. If you didn't experience the Rapture, download software patch Rapture. That's RAPT777.EXE, and finally America Online system temporarily down. Try calling back in fifteen minutes. West of the Rockies, you're on the air. Hi.
+How would major publications cover the end of the world? Playboy, Girls of the Apocalypse, Microsoft Systems Journal, Apple loses market share, Victoria's Secret catalog, our final sale, Sports Illustrated, game over. Wired, the last new thing. Rolling Stone, the Grateful Dead reunion tour. Well, that's that's awful. Reader's Digest, bye. Discover Magazine, how will the extinction of all life as we know it affect the way we view the cosmos? TV Guide, death and damnation. Colon, semicolon. Nielsen ratings soar. Ladies' Home Journal, lose ten pounds by Judgment Day with our new Armageddon diet. Inc. Magazine, ten ways you can profit from the apocalypse. Microsoft's website. If you didn't experience the Rapture, download software patch Rapture. That's RAPT777.EXE, and finally America Online system temporarily down. Try calling back in 15 minutes. West of the Rockies, you're on the air. Hi.
 
 [01:08:26] Caller 19 (Carol):  
 Hi, this is Carol from Petersburg, Alaska.
@@ -1078,7 +1078,7 @@ But I,
 You know, I'm holding this line open.
 
 [01:12:58] Caller 22 (Brian):  
-Twelve ten, right? Yeah. I'm listening to you on twelve ten in Michigan. I sure am. I leave work at usually three thirty. I left early tonight, and I get you for about ten miles on FNT out of Flint, and then I play with eleven eighty and eleven hundred all the way to Saginaw, and then from Saginaw across over to Harrison.
+Twelve ten, right? Yeah. I'm listening to you on twelve ten in Michigan. I sure am. I leave work at usually three thirty. I left early tonight, and I get you for about 10 miles on FNT out of Flint, and then I play with eleven eighty and eleven hundred all the way to Saginaw, and then from Saginaw across over to Harrison.
 
 [01:13:17] Art Bell:  
 Uh huh.
@@ -1156,7 +1156,7 @@ Yeah,
 Well, I'm
 
 [01:15:22] Caller 23 (Nancy):  
-I'm about I don't know ten miles west of Riverhead.
+I'm about I don't know 10 miles west of Riverhead.
 
 [01:15:29] Art Bell:  
 And I suppose hearing us on our new twelve ten.
@@ -2040,7 +2040,7 @@ Well, anyway, the other thing I have to tell you: after I listen to you till fou
 Is that right?
 
 [02:09:28] Caller 40 (She Eagle Light):  
-And the other one is: do you know about Marilyn Ferguson? Who wrote a book thirty years ago called *Aquarian Conspiracy*.
+And the other one is: do you know about Marilyn Ferguson? Who wrote a book 30 years ago called *Aquarian Conspiracy*.
 
 [02:09:37] Art Bell:  
 The Aquarian Conspiracy.
@@ -3404,7 +3404,7 @@ Ah.
 And I was just curious if if there's anybody listening now, or if you have any idea what's happened to it since then. They they had had plans at one point to possibly sell it to Disney for some type of theme park or. Yeah,
 
 [02:59:27] Art Bell:  
-See, you should have called a little bit earlier because we went off the air at six a.m. Philadelphia time. That was about twenty minutes ago. Ah. So what you want to do is call back tomorrow at an earlier hour.
+See, you should have called a little bit earlier because we went off the air at six a.m. Philadelphia time. That was about 20 minutes ago. Ah. So what you want to do is call back tomorrow at an earlier hour.
 
 [02:59:39] Caller 61:  
 Okay, I'm sorry to bother you.

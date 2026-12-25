@@ -756,7 +756,7 @@ That's what I've heard. Yeah.
 And let's see, all there is, all you can see is smoke, and I'm wondering if I can give you a few phone numbers here, not over the air, but anyway, I can give some to you.
 
 [01:33:53] Art Bell:  
-No, there really is no way. I'm the only one here at the moment. I've got a couple of phone numbers. I've got a phone number of a place about ten miles south of the fire line right now, which I may call.
+No, there really is no way. I'm the only one here at the moment. I've got a couple of phone numbers. I've got a phone number of a place about 10 miles south of the fire line right now, which I may call.
 
 [01:34:06] Caller 9:  
 Okay.
@@ -1462,7 +1462,7 @@ Major Dames. My father was in the or is in the Air Force. He's a major in Okinaw
 Yes,
 
 [02:01:09] Caller 21 (Patrick):  
-And he would always get mysteriously quiet. And I was wondering if there is still any activity out there because we used to we used to hear things about objects crashing north of Las Vegas, and they would send the Air Force out there. Is there is there still any of that activity going on out there? I was out there about ten years ago. Do you hear anything in the desert?
+And he would always get mysteriously quiet. And I was wondering if there is still any activity out there because we used to we used to hear things about objects crashing north of Las Vegas, and they would send the Air Force out there. Is there is there still any of that activity going on out there? I was out there about 10 years ago. Do you hear anything in the desert?
 
 [02:01:36] Art Bell:  
 That's mysterious quiet you just heard.
@@ -1701,7 +1701,7 @@ No, not specifically.
 Okay. According to what I was taught when I was a child, I am not able to go now, of course, because I'm ill and I've been away from Wichita and to Oklahoma for so many years, and I would have to drive like over a hundred miles to get to church and back. But I'm disabled and can't do anything now. But anyway, I did not realize that the Mormon Church believed that they cannot ordain a black person. Is that true?
 
 [02:15:04] Art Bell:  
-Well, that was apparently true. That was about twenty years ago, and that's what led to the, I guess, the whole, the whole controversy that that you heard about last night. Yeah.
+Well, that was apparently true. That was about 20 years ago, and that's what led to the, I guess, the whole, the whole controversy that that you heard about last night. Yeah.
 
 [02:15:18] Caller 25:  
 Mhm. Well, now we we claim Joseph Smith as our leader, not Brigham Young.
@@ -1761,7 +1761,7 @@ I would like to visit Juneau, and will one day. It's a very interesting place. I
 Who's that?
 
 [02:18:06] Art Bell:  
-He runs. I don't want to give his name over the air, but he runs a video store up there. He moved to Juneau about twenty years ago and started a video store. I don't want to. I don't want to give his name on.
+He runs. I don't want to give his name over the air, but he runs a video store up there. He moved to Juneau about 20 years ago and started a video store. I don't want to. I don't want to give his name on.
 
 [02:18:18] Caller 26:  
 Right. You've got your ham radio license, correct?
@@ -2385,7 +2385,7 @@ They must be to evade. Right. I guess one thing is they move reportedly very fas
 Right.
 
 [02:47:20] Art Bell:  
-Fifty, sixty miles an hour, and you're not going to be able to easily catch something that can go that fast.
+50, 60 miles an hour, and you're not going to be able to easily catch something that can go that fast.
 
 [02:47:26] Caller 37:  
 That's right, but and they're smarter than we are because we can't really get a picture of them or catch one.
@@ -2532,7 +2532,7 @@ No, not in this area. I've never seen traffic like this this time of night. We w
 What are the winds like now?
 
 [02:52:54] Caller 39 (Carl):  
-Fortunately, right now outside where I am, they're still. As we were coming through the fire, there were I would guess five to ten mile an hour winds. Still, they are still predicting more winds, fifteen to twenty miles an hour for tomorrow.
+Fortunately, right now outside where I am, they're still. As we were coming through the fire, there were I would guess 5 to 10 mile an hour winds. Still, they are still predicting more winds, 15 to 20 miles an hour for tomorrow.
 
 [02:53:09] Art Bell:  
 Boy, and then of course the fire itself creates a wind.

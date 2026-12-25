@@ -28,7 +28,7 @@ Absolutely, that's not. And I mean, this is like trying to move St. Paul's, or c
 Yeah, I hear you.
 
 [00:05:39] Richard C. Hoagland:  
-And one of the most tragic and poignant moments of this afternoon was an Indian woman, a Native American woman, who came very great distance and attempted to go to the fence and inveigle the guards to let her in to pray on this site. And she stood in front of about three hundred people in the auditorium over at the university when Dr. Carr - Mr. Carr was giving his presentation.
+And one of the most tragic and poignant moments of this afternoon was an Indian woman, a Native American woman, who came very great distance and attempted to go to the fence and inveigle the guards to let her in to pray on this site. And she stood in front of about 300 people in the auditorium over at the university when Dr. Carr - Mr. Carr was giving his presentation.
 
 [00:06:04] Art Bell:  
 Yes,
@@ -712,7 +712,7 @@ Twenty minutes.
 Twenty-eight minutes.
 
 [00:45:21] Art Bell:  
-I'm sorry, twenty-eight minutes. Now, I've got to say, you know, twenty-eight minutes just about crosses the line. Does it pretty well? And I'm no physician, but it seems to me after twenty-eight minutes, you are dead. You're dead now.
+I'm sorry, twenty-eight minutes. Now, I've got to say, you know, 28 minutes just about crosses the line. Does it pretty well? And I'm no physician, but it seems to me after twenty-eight minutes, you are dead. You're dead now.
 
 [00:45:41] Dannion Brinkley:  
 But, Art, they're resuscitating people up longer than that usually? But it's hypothermia or certain forms of heart attacks,
@@ -1084,7 +1084,7 @@ I can tell you absolutely not. I went and you know why I can say absolutely is I
 Every day, I know.
 
 [01:16:17] Dannion Brinkley:  
-When you live in I put in seventeen hours in dealing with these issues in the last two days.
+When you live in I put in 17 hours in dealing with these issues in the last two days.
 
 [01:16:24] Art Bell:  
 I know several died.
@@ -1668,7 +1668,7 @@ Miss Landers, this goes on every year. America's hospitalized vets look forward 
 Now to a man who lives his life every day, sometimes sitting with two or sometimes even three dying veterans every single day. Can you imagine doing that? I cannot. He is Dannion Brinkley, and here he is again. So there you are, Dan.
 
 [02:03:47] Dannion Brinkley:  
-And thanks for reading that, Art, because, you know, Compassion in Action. We are there, and I wanted people to use the VA. I mean the new hospice stamp. But this is so important to me. I believe that by going, we're losing twenty four thousand five hundred or so veterans every thirty days from World War II.
+And thanks for reading that, Art, because, you know, Compassion in Action. We are there, and I wanted people to use the VA. I mean the new hospice stamp. But this is so important to me. I believe that by going, we're losing twenty four thousand five hundred or so veterans every 30 days from World War II.
 
 [02:04:09] Art Bell:  
 Right.

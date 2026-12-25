@@ -529,7 +529,7 @@ Florida and the South has what I've called Napes for years, and what locally dif
 Really?
 
 [00:38:21] Loren Coleman:  
-Of course, there's the famous Mothman from West Virginia. In Massachusetts, for many years, you had different reports of the Dover Demon, a little, kind of four foot tall orange creature with a round orange head.
+Of course, there's the famous Mothman from West Virginia. In Massachusetts, for many years, you had different reports of the Dover Demon, a little, kind of 4 foot tall orange creature with a round orange head.
 
 [00:38:37] Art Bell:  
 Oh.
@@ -945,7 +945,7 @@ I would collect a group of five individuals who are very astute in the ways of t
 Sentries, in effect, sentries in the woods, right?
 
 [01:07:30] Loren Coleman:  
-And that's the way you find animals. You don't find it. Sir Edmund Hillary, when he went for the Yeti in the Himalayas, he went into a valley with three hundred people. Now you know that that's going to scare anything away. So you've got to plant yourself and become part of the landscape.
+And that's the way you find animals. You don't find it. Sir Edmund Hillary, when he went for the Yeti in the Himalayas, he went into a valley with 300 people. Now you know that that's going to scare anything away. So you've got to plant yourself and become part of the landscape.
 
 [01:07:46] Art Bell:  
 Makes yeah makes sense to me. West of the Rockies, you're on the air with Loren Coleman.
@@ -1636,7 +1636,7 @@ About a year ago, somebody faxed you about finding an old trunk, and there was a
 Yes,
 
 [01:46:30] Caller 16 (OJ):  
-And they had found an Indian burial ground in the Wisconsin or Minnesota somewhere up there. And amongst the when they were digging it up, they found skeletons that were eight, nine feet tall.
+And they had found an Indian burial ground in the Wisconsin or Minnesota somewhere up there. And amongst the when they were digging it up, they found skeletons that were 8, 9 feet tall.
 
 [01:46:41] Art Bell:  
 That's right.
@@ -1747,7 +1747,7 @@ Hear me better now.
 Yes. Oh, much.
 
 [01:49:17] Caller 17:  
-Okay. Good. I have a question. Back in the mid-'50s, I recall as a child, there was a discovery out on either the San Nicolas Islands or on Catalina Island, and they discovered a lead coffin there with bodies in there, and I think the one was ten or twelve foot tall, well preserved. Do you recall that?
+Okay. Good. I have a question. Back in the mid-'50s, I recall as a child, there was a discovery out on either the San Nicolas Islands or on Catalina Island, and they discovered a lead coffin there with bodies in there, and I think the one was 10 or 12 foot tall, well preserved. Do you recall that?
 
 [01:49:39] Loren Coleman:  
 I've not heard of that one at all.

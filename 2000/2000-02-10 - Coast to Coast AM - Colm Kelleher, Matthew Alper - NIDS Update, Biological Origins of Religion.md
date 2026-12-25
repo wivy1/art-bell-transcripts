@@ -190,7 +190,7 @@ The alternative is definitely pretty interesting.
 Yeah, it's either got to be. I've gone over this a million times. Somebody or somebodies from elsewhere, or else when, or some other dimension. Any one of the above would be really interesting. Yeah.
 
 [00:24:12] Colm Kelleher:  
-Well, we had a really going from the very very large to the very very small. We had another interesting case that we came up with recently, and it was in Utah, in that same area where the the infamous ranch is. But this was not actually on the ranch; it was in the in the same area, because the ranch is located in an area that has probably for the last fifty years has had literally hundreds and possibly thousands of different different sightings. But this one happened in in the morning on in November, 11 a.m. in the morning, when the rancher was just beside a water trough, he was just filling it with his his hose when he noticed something brightly lit in the sky. It was moving pretty quickly down towards where he was sitting, right on the.
+Well, we had a really going from the very very large to the very very small. We had another interesting case that we came up with recently, and it was in Utah, in that same area where the the infamous ranch is. But this was not actually on the ranch; it was in the in the same area, because the ranch is located in an area that has probably for the last 50 years has had literally hundreds and possibly thousands of different different sightings. But this one happened in in the morning on in November, 11 a.m. in the morning, when the rancher was just beside a water trough, he was just filling it with his his hose when he noticed something brightly lit in the sky. It was moving pretty quickly down towards where he was sitting, right on the.
 
 [00:25:00] Art Bell:  
 Since we have not identified where this is, Colm, how far from the ranch?
@@ -208,7 +208,7 @@ Well, the it's very reasonable to conclude that, especially because there's a ve
 So
 
 [00:25:49] Colm Kelleher:  
-This this event was the the rancher spotted something very bright in the sky. It came down to within 50 feet of his head. It was about six inches long, four inches wide, and about one inch high.
+This this event was the the rancher spotted something very bright in the sky. It came down to within 50 feet of his head. It was about 6 inches long, 4 inches wide, and about one inch high.
 
 [00:26:03] Art Bell:  
 Yikes!
@@ -274,7 +274,7 @@ And by and large, they're completely away from the cities and away from the main
 This is such a mystery.
 
 [00:31:05] Colm Kelleher:  
-Over over fifty years, yes.
+Over over 50 years, yes.
 
 [00:31:09] Art Bell:  
 Such a complete mystery. It just leaves one boggled as you think about it, because you you really run through the possibilities, and it it just doesn't sound like our military. Even though we know the military is at Area 51, we know there there was there was a story indicating they moved, in fact, into Utah somewhere, and so this part of the country is active that way as well. It's just how do you tear all this apart and ever get to the bottom of it?
@@ -645,7 +645,7 @@ Well, it's not like they've ever done a spiritual function transplant. They've n
 No, I didn't mean anything. Although that's an idea. It is an idea. What I meant was, what I meant was, can they wire the brain so that they can actually identify the specific part of the brain that begins to get active as you consider spiritual things? Okay, what
 
 [01:08:03] Matthew Alper:  
-You confused me was when you said wire the brain. They have what are called spec scans. It's kind of like an MRI for the brain. We've all seen those, you know, those images. They look like sort of a colorful X-ray. X-ray and that's right, right, okay. That's called a spec scan, and what it does is, let's say you went into the spec scan, and they played you music. They would be locating the musical parts of the brain, the parts being neurally activated, and they'd be able to. If they took ten people from ten cultures, stuck them in a spec scan, and played them music, the same part of their brain would be lit up.
+You confused me was when you said wire the brain. They have what are called spec scans. It's kind of like an MRI for the brain. We've all seen those, you know, those images. They look like sort of a colorful X-ray. X-ray and that's right, right, okay. That's called a spec scan, and what it does is, let's say you went into the spec scan, and they played you music. They would be locating the musical parts of the brain, the parts being neurally activated, and they'd be able to. If they took 10 people from ten cultures, stuck them in a spec scan, and played them music, the same part of their brain would be lit up.
 
 [01:08:37] Art Bell:  
 Now that's really interesting. So it is a specific part of the brain that responds to music.
@@ -1560,7 +1560,7 @@ Well, I know, but you read the book. He didn't. So give us give us a concept fro
 Thank you, Art. You're much more reasonable than I
 
 [02:13:45] Caller 2:  
-Am. Oh well, the idea of irreducible complexity. Can I have ten minutes?
+Am. Oh well, the idea of irreducible complexity. Can I have 10 minutes?
 
 [02:13:54] Matthew Alper:  
 That's an argument of faith.

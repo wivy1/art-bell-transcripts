@@ -104,7 +104,7 @@ Was as wild as any animal I have ever seen in my whole life. Either had no conta
 Whoa!
 
 [00:08:56] Art Bell:  
-Was capable of jumping about six feet in the air. When he finally decided he was going to come out of the bathroom, he literally leaped six feet over some double doors and came out. Then for the next three months, he found he could crawl up behind our dresser drawers and get into one of the drawers and make a little nest. And so for about three months, he lived in the drawer.
+Was capable of jumping about 6 feet in the air. When he finally decided he was going to come out of the bathroom, he literally leaped 6 feet over some double doors and came out. Then for the next three months, he found he could crawl up behind our dresser drawers and get into one of the drawers and make a little nest. And so for about three months, he lived in the drawer.
 
 [00:09:23] Teresa Martino:  
 He felt safe in there. He felt safe.
@@ -803,7 +803,7 @@ I have had horses as well and love them. So wonderful. We've been down some of t
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:59:42] Art Bell:  
-In about thirty minutes, Richard C. Hoagland and company, and the lid gets blown off what's been going on in Egypt. It is the program you've been waiting for tomorrow night. David Oates, reversals Haines, the master of ceremonies at the Roswell news conference the other day. That's the other one you've been waiting for. I just can't wait. Humphrey. And if you want something that will take you back to the way things ought to be and sort of do a reset button for you, get Teresa's book, The Wolf, The Woman, The Wilderness. You can get it by calling area code 503-695-2211. 503-695-2211.. Now back to Teresa. Teresa, we've got a lot of people who would like to speak to you. So, are you ready?
+In about 30 minutes, Richard C. Hoagland and company, and the lid gets blown off what's been going on in Egypt. It is the program you've been waiting for tomorrow night. David Oates, reversals Haines, the master of ceremonies at the Roswell news conference the other day. That's the other one you've been waiting for. I just can't wait. Humphrey. And if you want something that will take you back to the way things ought to be and sort of do a reset button for you, get Teresa's book, The Wolf, The Woman, The Wilderness. You can get it by calling area code 503-695-2211. 503-695-2211.. Now back to Teresa. Teresa, we've got a lot of people who would like to speak to you. So, are you ready?
 
 [01:00:47] Teresa Martino:  
 Yep, I'm ready.
@@ -1352,7 +1352,7 @@ That's correct.
 All right.
 
 [01:43:48] Richard C. Hoagland:  
-But simultaneously, he was looking into the archaeology and to get beneath the myths of current contemporaneous archaeology, which says that Egypt, you know, the pyramids were built in the last five thousand years and et cetera, that they were basically huge monuments to ego mad, you know, idiots called pharaohs.
+But simultaneously, he was looking into the archaeology and to get beneath the myths of current contemporaneous archaeology, which says that Egypt, you know, the pyramids were built in the last 5,000 years and et cetera, that they were basically huge monuments to ego mad, you know, idiots called pharaohs.
 
 [01:44:09] Art Bell:  
 Yes.
@@ -1640,7 +1640,7 @@ Yes.
 And we laid out a projection of when maybe someone would go beyond Gantenbrink's door and attempt to enter that so-called secret chamber, the ISIS chamber that I am projecting, is behind the door.
 
 [02:11:20] Larry Hunter:  
-And that room is two meters by a meter and a half, Richard.
+And that room is 2 meters by a meter and a half, Richard.
 
 [02:11:23] Richard C. Hoagland:  
 Well, that's according to information that you developed independently, and we will get to that in a second.
@@ -1676,7 +1676,7 @@ Again, with the cooperation of Zahi.
 That's right. Now Larry comes back. How long were you there?
 
 [02:15:17] Larry Hunter:  
-Ten days for the December trip. Yeah, approximately that time.
+10 days for the December trip. Yeah, approximately that time.
 
 [02:15:20] Art Bell:  
 Recalling that Zahi was restored by American authorities. That was back in '93.
@@ -1808,7 +1808,7 @@ At this point, well, that's an inference. They may have been digging.
 No, it's more than an inference. A light doesn't heat up a cable.
 
 [02:26:52] Richard C. Hoagland:  
-No, no, it had to be something pretty massive and draining a lot of power. So at this point, I call Larry and I said, "When is your next scheduled trip for Egypt?" And he said, "Oh, next week." And I said, "Fine, get thee to an airplane." And we proceeded to make an arrangement for videos and film cameras and all that. He got on the plane. He arrived. What was it? Ten days ago.
+No, no, it had to be something pretty massive and draining a lot of power. So at this point, I call Larry and I said, "When is your next scheduled trip for Egypt?" And he said, "Oh, next week." And I said, "Fine, get thee to an airplane." And we proceeded to make an arrangement for videos and film cameras and all that. He got on the plane. He arrived. What was it? 10 days ago.
 
 [02:27:13] Larry Hunter:  
 I arrived on the 16th at about 4:30 there time.

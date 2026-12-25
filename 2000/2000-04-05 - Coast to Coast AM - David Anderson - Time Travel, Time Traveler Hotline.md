@@ -275,7 +275,7 @@ Just a little longer.
 Probably maybe ten more minutes. I really don't. It's conspiracy, conspiratorial. I really don't like this.
 
 [00:17:23] Art Bell:  
-All right. All right, give me ten minutes. I'll be happy with that. Right, stand by. In this dimension, I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
+All right. All right, give me 10 minutes. I'll be happy with that. Right, stand by. In this dimension, I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
 
 [00:17:59] Art Bell:  
 That's kind of time travel, right? "The Year of the Cat."
@@ -389,7 +389,7 @@ We lost him. We lost him.
 He's gone.
 
 [00:22:40] Art Bell:  
-He's gone. We lost him. He said. Well, he said he out of gas. Well, he said he only had ten minutes, and I guess his-
+He's gone. We lost him. He said. Well, he said he out of gas. Well, he said he only had 10 minutes, and I guess his-
 
 [00:22:47] Caller 2 (Larry):  
 That's true.
@@ -896,7 +896,7 @@ Romantic notion, a secret place in time.
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:38:21] Art Bell:  
-During the first hour, we spoke with travelers in time, actually in dimensions. This hour, we're going to talk seriously about time travel. Actually, we were last hour too, or maybe not. You decide. But coming up shortly is David Anderson, who is a former United States Air Force officer, flight test engineer, and scientist. He developed a passion for spacetime study while conducting research at the prestigious Air Force Flight Test Center. For the last twenty years, two decades, he's been formulating and developing his breakthrough concepts in spacetime physics and the study of time. His work led to the promise for the development of the application of practical time control technology. Oh, doesn't that sound interesting? In 1995, Dr. Anderson founded the Time Travel Research Center. Today, the most advanced research laboratory dedicated exclusively to the study and development of time control technology and its application. His company also sponsors an organization entitled the Time Travel Research Association, which networks time travel information and interests from more than 80 countries all around the world. That's who's directly ahead, Dr. Anderson. All right, here comes Doctor David Anderson. Doctor, welcome to the program.
+During the first hour, we spoke with travelers in time, actually in dimensions. This hour, we're going to talk seriously about time travel. Actually, we were last hour too, or maybe not. You decide. But coming up shortly is David Anderson, who is a former United States Air Force officer, flight test engineer, and scientist. He developed a passion for spacetime study while conducting research at the prestigious Air Force Flight Test Center. For the last 20 years, two decades, he's been formulating and developing his breakthrough concepts in spacetime physics and the study of time. His work led to the promise for the development of the application of practical time control technology. Oh, doesn't that sound interesting? In 1995, Dr. Anderson founded the Time Travel Research Center. Today, the most advanced research laboratory dedicated exclusively to the study and development of time control technology and its application. His company also sponsors an organization entitled the Time Travel Research Association, which networks time travel information and interests from more than 80 countries all around the world. That's who's directly ahead, Dr. Anderson. All right, here comes Doctor David Anderson. Doctor, welcome to the program.
 
 [00:39:54] David Anderson:  
 Thank you, Art.

@@ -1256,7 +1256,7 @@ Zodiac killings, you mean?
 Right.
 
 [01:26:30] Art Bell:  
-Huh. Joseph, it's the top of the hour, and you've got twelve minutes. So, get your crystal ball and lie down. All right.
+Huh. Joseph, it's the top of the hour, and you've got 12 minutes. So, get your crystal ball and lie down. All right.
 
 [01:26:39] Joseph DeLouise:  
 I'll try.
@@ -1435,7 +1435,7 @@ It's not apparent because you answered it. People are too busy. You know, people
 You know the part of the ad that kills me when they run ads for that is only certified psychics. Well, where is it they certify psychics?
 
 [01:40:52] Joseph DeLouise:  
-I got news for you. I can send you all the information on the training that they give, and of course, the training is on $4 a minute, and keep them on for as long as you can, not more than forty-five minutes because it runs. And let them do the talking.
+I got news for you. I can send you all the information on the training that they give, and of course, the training is on $4 a minute, and keep them on for as long as you can, not more than 45 minutes because it runs. And let them do the talking.
 
 [01:41:18] Art Bell:  
 So, in other words, they give away all the clues the psychic, in quotes, uses to. I see.
@@ -1855,7 +1855,7 @@ And you know the mathematical odds are picking three numbers is five hundred to 
 Uh huh, oh yes, I remember.
 
 [02:00:44] Joseph DeLouise:  
-Go back. I did a television show, and I got up there, and I gave six numbers. I said, "These are the lottery numbers. I don't know where I got them. They just come into my head." About twelve weeks later, $11 million lottery.
+Go back. I did a television show, and I got up there, and I gave six numbers. I said, "These are the lottery numbers. I don't know where I got them. They just come into my head." About 12 weeks later, $11 million lottery.
 
 [02:01:02] Art Bell:  
 Wow!
@@ -2362,7 +2362,7 @@ My mother encouraged me. I was like,
 No wonder.
 
 [02:27:18] Joseph DeLouise:  
-I was like from the old country, and you know, she was always at church, and she believed I had the spirit, the heal, and she wanted me to be a priest. I eventually became a minister. Twenty-five years ago, I did it for protecting what I was doing, and I continued doing it.
+I was like from the old country, and you know, she was always at church, and she believed I had the spirit, the heal, and she wanted me to be a priest. I eventually became a minister. 25 years ago, I did it for protecting what I was doing, and I continued doing it.
 
 [02:27:37] Art Bell:  
 Now, there's a fact I didn't know about you. You were a minister,
@@ -2749,7 +2749,7 @@ Not bad.
 Good. Hey, I've got a kind of a two-part question for you. Kind of a fun question. What's the most frightening experience that you've had personally in a séance in your life, or the most frightening one that's been related to you?
 
 [02:41:15] Joseph DeLouise:  
-The most frightening one was we were having a séance, a group of about twelve people, and there was one girl that was very jealous of another girl's pregnancy, and this girl was positive that she caused her having what do you call it a miscarriage. We broke up that crew, that group right away because everybody wasn't in tune, and that was a real negative type of thing. Everybody was working against each other. When everybody works with each other at a séance, something good can happen. You can have a collective phenomena where everybody would feel or see something, but that's very very rare. Maybe out of twenty thirty séances, everybody would see the same thing or create something. Depend who your leader is. You got to be led under these things.
+The most frightening one was we were having a séance, a group of about 12 people, and there was one girl that was very jealous of another girl's pregnancy, and this girl was positive that she caused her having what do you call it a miscarriage. We broke up that crew, that group right away because everybody wasn't in tune, and that was a real negative type of thing. Everybody was working against each other. When everybody works with each other at a séance, something good can happen. You can have a collective phenomena where everybody would feel or see something, but that's very very rare. Maybe out of twenty thirty séances, everybody would see the same thing or create something. Depend who your leader is. You got to be led under these things.
 
 [02:42:07] Caller 17 (Greg):  
 And Art, just a quick question for you.

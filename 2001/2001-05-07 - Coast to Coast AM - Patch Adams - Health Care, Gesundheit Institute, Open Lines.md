@@ -29,7 +29,7 @@ Well, we're in our thirty-first year. I thought it would take four.
 Yeah, that's a pretty long haul, isn't it, to live with an unrealized dream?
 
 [00:03:47] Patch Adams:  
-Well, it's not really safe to say it was unrealized. I mean, really important for people who want to create things or to have their intentions come true that they see each day as it being real. Because Gesundheit has been living every day for over thirty years now. It's not waiting to happen for a building in West Virginia.
+Well, it's not really safe to say it was unrealized. I mean, really important for people who want to create things or to have their intentions come true that they see each day as it being real. Because Gesundheit has been living every day for over 30 years now. It's not waiting to happen for a building in West Virginia.
 
 [00:04:13] Art Bell:  
 No, that's true. And as it points out here, you've treated a lot of people over the years for free. Nobody does that.
@@ -1055,7 +1055,7 @@ And look out there who are ever thinking about sending us a check. You know, you
 I understand that a lot of physical, so-called physical illness, is psychosomatic. I think the evidence of that is in the placebo effect. That's pretty well documented. Do you believe that to be true?
 
 [01:18:25] Patch Adams:  
-Well, see, I don't divide things up like that. Physical, mental, spiritual. We're one organism. And for the last couple hundred years, science has tried to reduce us down to things: one cause, one thought. Maybe there are ten billion. Maybe there are that many factors on any given day. Certainly, the mind-body psychoneuroimmunology that's gotten a lot of play the last twenty-five years has clearly shown gigantic connections of things we already knew. Look tomorrow, go yell and bitch all day long at your spouse, and see how you feel at the end of the day. And then the next day, go and just have it be mushy and wonderful and sweet, and see how you feel at the end of the day. Duh.
+Well, see, I don't divide things up like that. Physical, mental, spiritual. We're one organism. And for the last couple hundred years, science has tried to reduce us down to things: one cause, one thought. Maybe there are ten billion. Maybe there are that many factors on any given day. Certainly, the mind-body psychoneuroimmunology that's gotten a lot of play the last 25 years has clearly shown gigantic connections of things we already knew. Look tomorrow, go yell and bitch all day long at your spouse, and see how you feel at the end of the day. And then the next day, go and just have it be mushy and wonderful and sweet, and see how you feel at the end of the day. Duh.
 
 [01:19:20] Art Bell:  
 Well, that's right.
@@ -2303,7 +2303,7 @@ Yeah, yeah, there'd be no belly left.
 Okay, all right. Well, glad to have you back on the air, Art.
 
 [02:37:22] Art Bell:  
-Thank you, sir. Take care. Would eat their bellies with one bite. And they're dumb enough to turn over too, so the two do not mix. Yeah, it's true. God, we've got another cat. It's at the vet's right now. We'll have it this afternoon later. He is the cutest little thing. God, he's cute, but oh, is he emaciated! I could only take a picture of his face. In fact, he was hopping around so much that in order to get his photo, I had to hold him down with my hand. In fact, I think you can see my hand in that photograph. Yeah, you can. You can see one of my fingers, and I'm holding him because he wouldn't sit still. He was so happy to have food. I think that was number one. This little guy came in, and in a period of between, let's see, when we got him, about in a period of twelve hours, he ate four full cans of cat food. I repeat, four full cans of cat food. You know, the wet cat food, the stuff with gravy. He ate four cans of that in the first twelve hours. He was all of, he's all of one inch thick. I'm serious. He's a long hair, but if you compress the hair and just feel the body, we were going to call him S.B. Skin and Bones. He's one inch thick, so pretty pathetic, huh? But I did hold him down on the rug for a second in the, but when he was in the bathroom and I took his photo, and that's up on the website now. We have not yet named him, so we have a name that cat thing. We haven't thought of a name. Skin and bones doesn't seem right. Besides, he'll grow out of that name. West of the Rockies, you're on the air.
+Thank you, sir. Take care. Would eat their bellies with one bite. And they're dumb enough to turn over too, so the two do not mix. Yeah, it's true. God, we've got another cat. It's at the vet's right now. We'll have it this afternoon later. He is the cutest little thing. God, he's cute, but oh, is he emaciated! I could only take a picture of his face. In fact, he was hopping around so much that in order to get his photo, I had to hold him down with my hand. In fact, I think you can see my hand in that photograph. Yeah, you can. You can see one of my fingers, and I'm holding him because he wouldn't sit still. He was so happy to have food. I think that was number one. This little guy came in, and in a period of between, let's see, when we got him, about in a period of twelve hours, he ate four full cans of cat food. I repeat, four full cans of cat food. You know, the wet cat food, the stuff with gravy. He ate four cans of that in the first 12 hours. He was all of, he's all of one inch thick. I'm serious. He's a long hair, but if you compress the hair and just feel the body, we were going to call him S.B. Skin and Bones. He's one inch thick, so pretty pathetic, huh? But I did hold him down on the rug for a second in the, but when he was in the bathroom and I took his photo, and that's up on the website now. We have not yet named him, so we have a name that cat thing. We haven't thought of a name. Skin and bones doesn't seem right. Besides, he'll grow out of that name. West of the Rockies, you're on the air.
 
 [02:39:12] Caller 20 (Barbara Carroll):  
 Hello, I guess it's me.
@@ -3347,7 +3347,7 @@ Yes.
 And I reached up to it, and I it wouldn't touch me. But I kept praying and asking the bird to show me something. So I sat down in a lawn chair that we had in this little garden, and the bird kept pacing the.
 
 [03:25:04] Art Bell:  
-All right, we only got about ten seconds.
+All right, we only got about 10 seconds.
 
 [03:25:06] Caller 34:  
 Okay, he kept pacing the roof, and finally I got on my knees, and he flew down and landed right next to me.

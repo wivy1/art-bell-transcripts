@@ -1435,7 +1435,7 @@ I can't imagine. I mean, like I think of my dad, and you know, he, I'm, you know
 That's right.
 
 [01:48:50] Caller 26 (Billy):  
-And you know, today they have a he and his dad have a successful business because of that tenacity, and if it hadn't been for anger, they would have given up twenty years ago.
+And you know, today they have a he and his dad have a successful business because of that tenacity, and if it hadn't been for anger, they would have given up 20 years ago.
 
 [01:48:59] Art Bell:  
 No, it is an important part of the mix, isn't it?

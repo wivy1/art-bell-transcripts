@@ -1078,7 +1078,7 @@ Yes.
 How many lives do you suppose we lead? Is it endless, or is there some sort of graduation?
 
 [01:37:17] Sylvia Browne:  
-That's right. No, you know, it's strange. In the last ten years, somebody mentioned to me the other day that that in the last maybe ten twelve years, I have seen more people. Maybe it's because they're coming to me more. I don't know, but I've seen more people on their last lives than I did when I was much younger. I think people are coming to the end of things. They're just tired and worn out, and say, "Look, I just want to graduate and go home. I think that hole that we walk around with, that sense of longing, is nothing more than a homesickness. We've never been able to identify it. It's a place where no Porsche fills up, no mansion fills up, no diamond fills up. It's just that man yearns to go back to his original home.
+That's right. No, you know, it's strange. In the last 10 years, somebody mentioned to me the other day that that in the last maybe ten twelve years, I have seen more people. Maybe it's because they're coming to me more. I don't know, but I've seen more people on their last lives than I did when I was much younger. I think people are coming to the end of things. They're just tired and worn out, and say, "Look, I just want to graduate and go home. I think that hole that we walk around with, that sense of longing, is nothing more than a homesickness. We've never been able to identify it. It's a place where no Porsche fills up, no mansion fills up, no diamond fills up. It's just that man yearns to go back to his original home.
 
 [01:38:07] Art Bell:  
 And that is

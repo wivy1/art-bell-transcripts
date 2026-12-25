@@ -1094,7 +1094,7 @@ Well, no, no, I'm not going to go any further. Another night.
 And what I want to do, if we're going to spend another hour together, I want to keep the two of you online, and begin to bring the audience online, and let them ask either Vance or you any question they want. Absolutely, that's what I want to do. Is that okay with you guys?
 
 [01:06:13] Vance Davis:  
-That's okay, Art. If we can discuss for about ten minutes the issue going on with Moscow and certain movements in the terrorist organizations.
+That's okay, Art. If we can discuss for about 10 minutes the issue going on with Moscow and certain movements in the terrorist organizations.
 
 [01:06:24] Art Bell:  
 Well, what do you know about Moscow? Our president is now there. Chernomyrdin was not confirmed. They're going to try again. The communists say they're not going to vote him in. They'll stop him. They'll submit other names. What do you know?
@@ -1285,7 +1285,7 @@ In Atlanta, Georgia.
 Atlanta, Georgia. All right. You're going to have to yell at us, everybody. Okay. Do you have a question? And if so,
 
 [01:18:25] Caller 1:  
-Actually a few. I'm surprised they got on so fast. I've been dialing for about ten minutes now. It's crazy.
+Actually a few. I'm surprised they got on so fast. I've been dialing for about 10 minutes now. It's crazy.
 
 [01:18:31] Art Bell:  
 Well, I just picked up this line. So anyway, do you have a question?

@@ -92,7 +92,7 @@ Exactly. Exactly. In fact, I have a rig across the center of it there, and it go
 You actually went out there tonight after I read this?
 
 [00:05:59] Mel Waters:  
-Yeah, exactly. Oh man. Well, you know, it's not too bad out here right now. It's only about twenty-five degrees, so it's not too cold.
+Yeah, exactly. Oh man. Well, you know, it's not too bad out here right now. It's only about 25 degrees, so it's not too cold.
 
 [00:06:07] Art Bell:  
 Have you ever heard anything coming from any sounds or anything?
@@ -746,7 +746,7 @@ All right, thank you, ma'am. I think that a light and a video camera. I mean, Me
 Eighteen hundred feet.
 
 [00:29:44] Art Bell:  
-As you got down past sixteen hundred feet, you'd have a network special on your hands, Mel.
+As you got down past 1,600 feet, you'd have a network special on your hands, Mel.
 
 [00:29:49] Mel Waters:  
 That would be good. I'm thinking about putting up a web page on it there if I get one of those.
@@ -824,7 +824,7 @@ I'm using 20 pound.
 Pardon me.
 
 [00:31:28] Caller 8 (Terry):  
-Do you think you have twenty pounds of line in the hole already?
+Do you think you have 20 pounds of line in the hole already?
 
 [00:31:31] Mel Waters:  
 Oh, I'm sure there's more line than that. It would break by then. You know, we're talking how many?
@@ -1307,7 +1307,7 @@ Right.
 From Arnold, Missouri. You know, people sit out there, Dan, and a lot of times they say, "Well, you know, if somebody wants to come on the air and tell a story and they won't give their name, it takes away from the credibility." So, I appreciate you're giving your name.
 
 [01:13:13] Caller 13 (Dan Doty):  
-Right. Now, it's just that well, I've been running around like a nut for the last ten years trying to explain the story to people and didn't have any evidence.
+Right. Now, it's just that well, I've been running around like a nut for the last 10 years trying to explain the story to people and didn't have any evidence.
 
 [01:13:21] Art Bell:  
 And now we do.
@@ -1337,7 +1337,7 @@ Right up to the house. Right next to a car. Her and a neighbor of hers were both
 I'm sure.
 
 [01:14:16] Caller 13 (Dan Doty):  
-The sheriff's department came out there. One of the deputies maybe went like three feet in the woods. Said all you people want to do is get on TV or something, and he wouldn't go back there and take a look.
+The sheriff's department came out there. One of the deputies maybe went like 3 feet in the woods. Said all you people want to do is get on TV or something, and he wouldn't go back there and take a look.
 
 [01:14:26] Art Bell:  
 Was this on the outskirts of town or what?
@@ -1409,10 +1409,10 @@ And I hear something rushing around in the bushes. I said it's probably coyote. 
 We have them here too. Yeah.
 
 [01:15:56] Caller 13 (Dan Doty):  
-Yeah. And I shown the flashlight around, and I caught one of these creatures in the face with the flashlight. And it was maybe somewhere between ten and twelve feet tall.
+Yeah. And I shown the flashlight around, and I caught one of these creatures in the face with the flashlight. And it was maybe somewhere between 10 and 12 feet tall.
 
 [01:16:09] Art Bell:  
-Ten and twelve feet tall.
+10 and 12 feet tall.
 
 [01:16:10] Caller 13 (Dan Doty):  
 Mm-hmm. And of course, real quick, rationalized in your mind, it's just a tree. It's something else. It's not this. It's not this. And as soon as Ace came out, just by reflex, I put the flashlight at him.
@@ -1751,7 +1751,7 @@ And eventually said, "Well, we get a chance."
 I'm sure. For one thing, everybody was laughing, right? So you guys wanted proof
 
 [01:26:13] Caller 13 (Dan Doty):  
-That we wanted proof because they said Ace wasn't talking so much as I was. I was talking to just about anybody would listen for ten seconds.
+That we wanted proof because they said Ace wasn't talking so much as I was. I was talking to just about anybody would listen for 10 seconds.
 
 [01:26:22] Art Bell:  
 Right.
@@ -1952,7 +1952,7 @@ So in you go with a .44 Magnum.
 Right.
 
 [01:39:17] Art Bell:  
-And you got about fifty feet in and found what?
+And you got about 50 feet in and found what?
 
 [01:39:22] Caller 14 (Bugs):  
 Well, as I was going in, I was scared, be honest with you. But I just, you know, I never suspected two of them. I got in, and the sound that this thing made as it come up at me.
@@ -1994,10 +1994,10 @@ Brownish red. And you estimated the weight? I think the male about 350 pounds, t
 Something in that neighborhood.
 
 [01:41:43] Art Bell:  
-And both of them over seven feet.
+And both of them over 7 feet.
 
 [01:41:45] Caller 14 (Bugs):  
-At least they were. I can promise you that they were at least seven foot tall. They could even been taller.
+At least they were. I can promise you that they were at least 7 foot tall. They could even been taller.
 
 [01:41:51] Art Bell:  
 No clothing, right?
@@ -2027,7 +2027,7 @@ Short neck.
 Very short, huh?
 
 [01:42:40] Caller 14 (Bugs):  
-Probably, if I remember right, maybe three inches.
+Probably, if I remember right, maybe 3 inches.
 
 [01:42:44] Art Bell:  
 That's not much of a neck.
@@ -2756,7 +2756,7 @@ And especially since there's only been observed maybe two puncture marks in most
 How big do you think this creature is?
 
 [02:24:41] Tito Armstrong:  
-People have said that this creature is about maybe four feet tall, maybe smaller. That's basically been the consensus out of the many people who have seen this face to face.
+People have said that this creature is about maybe 4 feet tall, maybe smaller. That's basically been the consensus out of the many people who have seen this face to face.
 
 [02:24:54] Art Bell:  
 If you, with all your interest in chupacabra, had an opportunity to go home to Puerto Rico or even here in the states and come face to face with one, would you do it?
@@ -2810,7 +2810,7 @@ Yes.
 Chupacabra eggs.
 
 [02:26:33] Caller 24:  
-I don't know if they would be chupacabra. However, they were brought back and researched. The creature that was found was winged when it came out, apparently due to the release of the pressure from being approximately 6,000 feet underwater. Its wingspan totals approximately two meters.
+I don't know if they would be chupacabra. However, they were brought back and researched. The creature that was found was winged when it came out, apparently due to the release of the pressure from being approximately 6,000 feet underwater. Its wingspan totals approximately 2 meters.
 
 [02:26:59] Art Bell:  
 Are there photographs of this?
@@ -3050,7 +3050,7 @@ Yes.
 And. You were stationed. What do you call the area down below ground? Is it a bunker? What is it?
 
 [02:43:37] Robert Salas:  
-It's called the launch control. Well, the launch control center is the capsule that you were referring to that was located in it, and it's about sixty to eighty feet underground.
+It's called the launch control. Well, the launch control center is the capsule that you were referring to that was located in it, and it's about 60 to 80 feet underground.
 
 [02:43:49] Art Bell:  
 How many people man those things?
@@ -3359,7 +3359,7 @@ I got a call
 Around the same time period.
 
 [03:05:50] Art Bell:  
-Yep, I got a call ten minutes before the program tonight from a man in South Dakota, who said, you know, he was worried that he couldn't talk about this either. He said in South Dakota, and I don't know exactly. I've never really personally seen a blast door, but he said they're gigantic and very heavy. They weigh tons. And he said one was missing, just simply came up missing, and that's absolutely impossible. It's not something you throw into the back of a pickup and haul away. Right, right, right.
+Yep, I got a call 10 minutes before the program tonight from a man in South Dakota, who said, you know, he was worried that he couldn't talk about this either. He said in South Dakota, and I don't know exactly. I've never really personally seen a blast door, but he said they're gigantic and very heavy. They weigh tons. And he said one was missing, just simply came up missing, and that's absolutely impossible. It's not something you throw into the back of a pickup and haul away. Right, right, right.
 
 [03:06:22] Robert Salas:  
 But there's also a missile base in South Dakota, and my understanding is that there were sightings similar to ours. Although I have not heard of an incident such as ours occurring there.

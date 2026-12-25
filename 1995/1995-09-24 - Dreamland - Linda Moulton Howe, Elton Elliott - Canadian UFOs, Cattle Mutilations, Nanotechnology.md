@@ -56,7 +56,7 @@ It was about a quarter of a mile away. It was kind of greenish, looked like in a
 Did they look like?
 
 [00:08:39] Unknown Speaker 1 (recording):  
-Oh, I don't know. They were about, I'd say maybe two and a half, three feet tall or something like that, and ah, they looked something like a half, half dinosaur and half man or something like. They kind of had long, skinny bodies and longer heads on them.
+Oh, I don't know. They were about, I'd say maybe 2.5, 3 feet tall or something like that, and ah, they looked something like a half, half dinosaur and half man or something like. They kind of had long, skinny bodies and longer heads on them.
 
 [00:08:56] Linda Moulton Howe (recording):  
 Okay, so something that was sort of lizard-like or reptilian-looking. looking.
@@ -901,7 +901,7 @@ I'd like to say this, man, is that nanotechnology is a much ado about nothing.
 Well, I guess that's just a a little nano humor, right? You know,
 
 [01:06:46] Caller 9 (Jim):  
-For instance, well, for instance, in the biotechnology field, before that, nanotechnology could do anything. They have to figure out how the cell works in the first place, and they're no closer to doing that now than they were ten years ago.
+For instance, well, for instance, in the biotechnology field, before that, nanotechnology could do anything. They have to figure out how the cell works in the first place, and they're no closer to doing that now than they were 10 years ago.
 
 [01:07:01] Art Bell:  
 Comments, Elton.

@@ -297,7 +297,7 @@ I'm really working hard on it,
 Sir. The Wall Street Journal estimated that hemp would generate $500 billion in the economy every year.
 
 [00:39:39] Caller 4 (Daryl):  
-And you know, you know, four hundred thousand people die from from smoking cigarettes every year, and no one dies from smoking marijuana.
+And you know, you know, 400,000 people die from from smoking cigarettes every year, and no one dies from smoking marijuana.
 
 [00:39:49] Art Bell:  
 Well,
@@ -999,7 +999,7 @@ We are aware of that.
 You are aware of it.
 
 [01:37:19] Art Bell:  
-Yes, sir. We are, and of course, it would seem to be concurrent once again with the shuttle launch. Now, the shuttle launch has been put off twenty-four hours.
+Yes, sir. We are, and of course, it would seem to be concurrent once again with the shuttle launch. Now, the shuttle launch has been put off 24 hours.
 
 [01:37:30] Caller 15:  
 Right.
@@ -2353,7 +2353,7 @@ I have to turn my radio down.
 Yes, you do.
 
 [02:42:33] Caller 37:  
-I'm checking out your arm length's estimate of the ten degrees.
+I'm checking out your arm length's estimate of the 10 degrees.
 
 [02:42:40] Art Bell:  
 It's not mine. It was a faxer's.

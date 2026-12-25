@@ -854,7 +854,7 @@ Then there ought to be a lot of Sioux legend, shouldn't there?
 Yes, and there are Sioux legends. They tell of when the giant people came from the east, and the Delaware and the Iroquois talk about you know how the giants terrorized them for so long. So they're in the Native American myths, or legends, or folklore, or history, oral history, oral history. That's the best part.
 
 [01:38:15] Art Bell:  
-You know, I can see how you might get some biblical students to perhaps agree with you that all of this might be possible. But there are many, and I've interviewed them here, Brad, who think that man did not walk upon this earth until six thousand years ago. Period. End of story. That's it. Six thousand years-that's when man first stepped upon the earth.
+You know, I can see how you might get some biblical students to perhaps agree with you that all of this might be possible. But there are many, and I've interviewed them here, Brad, who think that man did not walk upon this earth until 6,000 years ago. Period. End of story. That's it. Six thousand years-that's when man first stepped upon the earth.
 
 [01:38:41] Brad Steiger:  
 I have sat in their classrooms.
@@ -947,7 +947,7 @@ All right, and you've, I guess there's also something about an Indian mound wher
 Right,
 
 [01:49:16] Art Bell:  
-That's a lot. Of over seven feet in height.
+That's a lot. Of over 7 feet in height.
 
 [01:49:19] Brad Steiger:  
 Right.
@@ -1943,7 +1943,7 @@ It should have been.
 All right, West of the Rockies. You're on the air with Brad Steiger and Art Bell. Good morning.
 
 [02:42:22] Caller 8 (Michael):  
-Good morning, Art and Mr. Steiger. How are you doing? This is really an honor. You know, I've been listening to you for almost ten years now. This is Michael in Phoenix.
+Good morning, Art and Mr. Steiger. How are you doing? This is really an honor. You know, I've been listening to you for almost 10 years now. This is Michael in Phoenix.
 
 [02:42:30] Art Bell:  
 Yes, Michael.

@@ -539,7 +539,7 @@ Art, hi. My name is Lido. I'm calling from Sacramento.
 Yes, sir.
 
 [00:48:30] Caller 2 (Lido):  
-I must say, Art, you are still the true Mac Daddy of talk radio. We we appreciate you so much, Art. About ten years ago,
+I must say, Art, you are still the true Mac Daddy of talk radio. We we appreciate you so much, Art. About 10 years ago,
 
 [00:48:39] Art Bell:  
 Yes,
@@ -2562,7 +2562,7 @@ I'm sorry.
 What historical artwork?
 
 [02:31:00] Caller 30 (Ryan):  
-Gosh, well, there's there's stuff hanging in the Louvre. I mean, so many things from from both the Renaissance and gosh, going back thirty thousand years ago, cave paintings. You know, Matthew Hurley is is a man that you've had on in the past.
+Gosh, well, there's there's stuff hanging in the Louvre. I mean, so many things from from both the Renaissance and gosh, going back 30,000 years ago, cave paintings. You know, Matthew Hurley is is a man that you've had on in the past.
 
 [02:31:16] Art Bell:  
 So you're referring to all of this old artwork that you believe depicts alien presence.

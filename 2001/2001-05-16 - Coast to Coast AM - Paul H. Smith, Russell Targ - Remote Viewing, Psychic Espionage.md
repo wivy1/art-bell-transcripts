@@ -164,7 +164,7 @@ Harder to do, or impossible?
 It's not impossible. Every once in a while, something will happen in a predictive sense where someone makes a description of a future event that turns out to be so close to perfect that it's just astonishing. Other, you know, other times you get bits and pieces of the future.
 
 [00:15:53] Russell Targ:  
-We have dreams oftentimes that come true the next day. The book you mentioned, Experiment with Time, yes, is one of those that I just republished by J. W. Dunne, the English aeronautical engineer. And in his An Experiment with Time, he showed that night after night he would write down his dreams, and they would occur the next day. So in his psychic world, his principal focus for experiencing his expanded awareness was to have a direct experience with what was going to happen the next day, and in this book he wrote down a number of his dreams that were quite remarkable. Tells people how to get in touch with their dream life, and then gives a theory for our consciousness having equal access to the future as it does to the present. And we've actually spoken for twenty minutes now without a disagreement, and I would have to say that the work at SRI, Stanford Research Institute, indicated pretty convincingly that it was no harder to look into the near future than it is to look into the present.
+We have dreams oftentimes that come true the next day. The book you mentioned, Experiment with Time, yes, is one of those that I just republished by J. W. Dunne, the English aeronautical engineer. And in his An Experiment with Time, he showed that night after night he would write down his dreams, and they would occur the next day. So in his psychic world, his principal focus for experiencing his expanded awareness was to have a direct experience with what was going to happen the next day, and in this book he wrote down a number of his dreams that were quite remarkable. Tells people how to get in touch with their dream life, and then gives a theory for our consciousness having equal access to the future as it does to the present. And we've actually spoken for 20 minutes now without a disagreement, and I would have to say that the work at SRI, Stanford Research Institute, indicated pretty convincingly that it was no harder to look into the near future than it is to look into the present.
 
 [00:17:08] Art Bell:  
 Oh my, gentlemen, hold on, we're at a break point here. No harder to look into the future than it is the present or the past. Think about that. Good morning. We're talking about remote viewing. If you've never heard about it before, it's an eye opener. I'm Art Bell. This is Coast to Coast AM. Stay right where you are.
@@ -651,7 +651,7 @@ I asked for certain things that I want, certain stellar things, principally that
 Right?
 
 [01:03:56] Russell Targ:  
-That I wanted to publish, and with the help of two senators, a congressman, and two lawyers, in eighteen months and quite a bit of money,
+That I wanted to publish, and with the help of two senators, a congressman, and two lawyers, in 18 months and quite a bit of money,
 
 [01:04:07] Art Bell:  
 Wow!

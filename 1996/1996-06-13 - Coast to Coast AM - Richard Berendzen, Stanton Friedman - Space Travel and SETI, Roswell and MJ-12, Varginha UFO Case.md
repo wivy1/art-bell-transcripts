@@ -1040,7 +1040,7 @@ Who knows? And of course, they were the first to Venus, and we were the first to
 Yes,
 
 [01:43:42] Richard Berendzen:  
-We consume huge amounts of water, and water weighs sixty four pounds per cubic foot. So that's an awful lot of weight to lift there.
+We consume huge amounts of water, and water weighs 64 pounds per cubic foot. So that's an awful lot of weight to lift there.
 
 [01:43:50] Art Bell:  
 Yes, it
@@ -1315,7 +1315,7 @@ Afraid of it. The tabloid side, and that's what they see.
 They're afraid of it.
 
 [02:06:31] Stanton Friedman:  
-Yeah, fear of ridicule is a primary attribute, and you know, I wasn't surprised at the results. If you look at the Gallup polls for the last thirty years in this country, and forget about the people say, I don't know what's going on. 60% of the rest say indeed that flying saucers are real, and the greater the education, the more likely to say
+Yeah, fear of ridicule is a primary attribute, and you know, I wasn't surprised at the results. If you look at the Gallup polls for the last 30 years in this country, and forget about the people say, I don't know what's going on. 60% of the rest say indeed that flying saucers are real, and the greater the education, the more likely to say
 
 [02:06:50] Art Bell:  
 So. That is true. All right, let's for a second talk about Roswell. Is it, in your view, the best documented case, the most likely to have been true?

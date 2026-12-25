@@ -251,7 +251,7 @@ Yeah, I mean, when you see something in your field that doesn't belong, and I ha
 Right, and could you just describe for like the radio audience exactly what you're looking at when you're seeing this formation from the air?
 
 [00:40:21] Todd Young (recording):  
-Okay, there is ten circles. The biggest being in the center, which is 47 feet wide. The outer three. the pyramid type situation. The next size is a twenty twenty eight feet circle on times three around it. The next one are I believe they are seventeen feet. Then the smallest circles are nine feet.
+Okay, there is ten circles. The biggest being in the center, which is 47 feet wide. The outer three. the pyramid type situation. The next size is a twenty twenty eight feet circle on times three around it. The next one are I believe they are 17 feet. Then the smallest circles are 9 feet.
 
 [00:40:54] Linda Moulton Howe (recording):  
 And there were then nine in three arms, as you've just described, around the one large central circle.
@@ -1045,7 +1045,7 @@ I've worked around ten million volts with Tesla coils. Sorry.
 I can imagine you have. I've burned my hair off yet, but you know.
 
 [01:21:34] Art Bell:  
-Still twenty thousand volts is pretty substantial.
+Still 20,000 volts is pretty substantial.
 
 [01:21:37] John Hutchison:  
 Give you quite a jump, that's for sure.
@@ -1216,7 +1216,7 @@ I don't see any relationship to what's going on. I watch you know, the solar flu
 Yeah, I think you're probably tapping into copper wire. Is it multi strand or
 
 [01:31:48] Art Bell:  
-Yeah, it's multistrand, coated copper wire, two thousand feet of it.
+Yeah, it's multistrand, coated copper wire, 2,000 feet of it.
 
 [01:31:52] John Hutchison:  
 Wow. Then you are tapping into something. Why not?
@@ -1978,7 +1978,7 @@ What? I've always seemed to have angels that come along, and I never really, you
 Suppose I'm an angel. That's true. We do. Suppose I'm an angel, and I've got some money, and I'm, I contact you, and I say, look, you know, I'm really kind of a skeptic about this kind of thing, but to be honest with you, if you can show me things levitating in the air, you can show me the liquefaction of metals. I've got the money. Let's go after it and see if we can't get rich. Be my partner, but first, prove it to me. Show me.
 
 [02:05:08] John Hutchison:  
-Yeah, that's been the story for twenty-three years.
+Yeah, that's been the story for 23 years.
 
 [02:05:12] Art Bell:  
 And and why shouldn't it be?
@@ -2530,7 +2530,7 @@ What what have you done that with? What and we're talking about a material in th
 Different location.
 
 [02:26:34] Art Bell:  
-In a different location. How how different? I mean, ten feet from where you are, a half mile. What?
+In a different location. How how different? I mean, 10 feet from where you are, a half mile. What?
 
 [02:26:40] John Hutchison:  
 No, no, I would say maybe five, six feet.

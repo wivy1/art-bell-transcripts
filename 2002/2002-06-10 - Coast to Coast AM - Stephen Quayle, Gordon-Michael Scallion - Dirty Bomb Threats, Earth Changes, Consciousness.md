@@ -479,7 +479,7 @@ Well, I think it's a waste of time and effort. He's he basically someone who's p
 Well, they probably want information
 
 [00:38:02] Stephen Quayle:  
-After that. Are you know they have a hundred people supposedly that were you know captured of Al Qaeda, Taliban, et cetera. Yet why again after 30 days do they now just bring it out? We just answered that, and I think the other thing that people need to ask themselves: Why? Why do they not go after the source? We know the source of Al Qaeda and Taliban is hanging out in Pakistan, and instead of trying to ride the fence, we need to tear the fence down and grab the bad guys.
+After that. Are you know they have 100 people supposedly that were you know captured of Al Qaeda, Taliban, et cetera. Yet why again after 30 days do they now just bring it out? We just answered that, and I think the other thing that people need to ask themselves: Why? Why do they not go after the source? We know the source of Al Qaeda and Taliban is hanging out in Pakistan, and instead of trying to ride the fence, we need to tear the fence down and grab the bad guys.
 
 [00:38:30] Art Bell:  
 A lot of them have moved. I've heard into Kashmir.
@@ -1085,7 +1085,7 @@ Yeah, that was the, you know, right after the New Madrid and New York quakes, th
 Of course.
 
 [02:03:03] Gordon-Michael Scallion:  
-And you know what I described in your show ten years ago was watching the headlights at night, just like fireflies going over the mountains, going into where you now live.
+And you know what I described in your show 10 years ago was watching the headlights at night, just like fireflies going over the mountains, going into where you now live.
 
 [02:03:15] Art Bell:  
 And so you still maintain that is ahead of us, but the New York situation and the New Madrid fault are now before it.

@@ -330,7 +330,7 @@ That's right. That's right. In other words, when it comes to belief system, and 
 That's
 
 [00:32:01] Dr. Brian O'Leary:  
-Right. And it's fascinating that people who call themselves scientists are among the worst offenders. Science, science, to me, is the quest for the truth through whatever means-exploratory means, definitive, repeatable experiments and so forth. So, what I've taken upon myself is to be like an Indiana Jones of science, if you will, and spend the last ten years, as I have, in this just just inexhaustible quest for the truth.
+Right. And it's fascinating that people who call themselves scientists are among the worst offenders. Science, science, to me, is the quest for the truth through whatever means-exploratory means, definitive, repeatable experiments and so forth. So, what I've taken upon myself is to be like an Indiana Jones of science, if you will, and spend the last 10 years, as I have, in this just just inexhaustible quest for the truth.
 
 [00:32:29] Art Bell:  
 How much heat? How much heat have you taken over it? This
@@ -468,7 +468,7 @@ We all need to help one another through it.
 How do they get your book?
 
 [00:55:17] Dr. Brian O'Leary:  
-Okay, yeah. Let's get to the punchline here. Yes, you can get Miracle in the Void in the states for $25 postpaid by calling 800-842-8338, and I'll repeat that for you. That's 800-842-8338. And I'm also offering a special of my trilogy of books, which really describes the full gamut of my explorations over the last ten years, and that includes my books, *Exploring Inner and Outer Space*, *The Second Coming of Science*, and *Miracle in the Void*. And that can be obtained for $55 postpaid by calling the same eight hundred number. That is 800-842-8338.
+Okay, yeah. Let's get to the punchline here. Yes, you can get Miracle in the Void in the states for $25 postpaid by calling 800-842-8338, and I'll repeat that for you. That's 800-842-8338. And I'm also offering a special of my trilogy of books, which really describes the full gamut of my explorations over the last 10 years, and that includes my books, *Exploring Inner and Outer Space*, *The Second Coming of Science*, and *Miracle in the Void*. And that can be obtained for $55 postpaid by calling the same eight hundred number. That is 800-842-8338.
 
 [00:56:04] Art Bell:  
 Very good. All right, I've got a bunch of people that would like to ask you questions, so let's take a couple. First time caller line, you're on the air with Dr. O'Leary. Where are you calling from, please?
@@ -564,7 +564,7 @@ Hello. This is Bob in Wichita.
 In Wichita, yes, Bob.
 
 [01:02:56] Caller 2 (Bob):  
-When I was in Cal, when I was in California. Bruce Dupont was on the radio on KPFK with Roy of Hollywood, and I got to talk to Bruce. And I sent for the literature, which cost $20 at that time. And I, I'm fairly well versed in in reading and all that stuff, and some science. And I could not decipher what the text was supposed to mean. do you know?
+When I was in Cal, when I was in California. Bruce Dupont was on the radio on KPFK with Roy of Hollywood, and I got to talk to Bruce. And I sent for the literature, which cost $20 at that time. And I, I'm fairly well versed in in reading and all that stuff, and some science. And I could not decipher what the text was supposed to mean. Do you know?
 
 [01:03:35] Dr. Brian O'Leary:  
 Well, you know, part of that is, I guess, the problem of science and translating the concepts of science to the general public. Yes. I I do everything I can, and I know you do too, Art, to interpret scientific information so it's understandable to the layperson.

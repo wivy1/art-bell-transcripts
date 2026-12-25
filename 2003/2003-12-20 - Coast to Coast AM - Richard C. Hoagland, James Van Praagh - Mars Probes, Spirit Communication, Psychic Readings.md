@@ -1370,7 +1370,7 @@ Yeah, yeah, yeah. I'm very leery, very skeptical. There are some people that you
 So then you admit there's a high percentage of people in the psychic world who perhaps what's wrong?
 
 [01:22:37] James Van Praagh:  
-I think well they have ability, but maybe they don't use it correctly, or maybe the motivation is different. Maybe the that's maybe the best way to put it. The motivation might be a little different, and you know what? That's different for each person. You know, everyone. You know, it depends. What's your motivation? Why are you doing this work? Are you doing it to be of service to someone? And do you do this work? It's a service and to help people. Because my belief is, when I started doing this work twenty years ago, I you know made no money on it. I didn't have you know I didn't think about making money from this. The reason I made money was my books did well. That's it. But I didn't go to this work saying I'm going to make money because you can't do it that way. That's not the motivation behind it. But there are people I know in the field whose that's their motivation, and I'll have nothing to do with those people because that's just wrong. As far as I'm concerned, my opinion.
+I think well they have ability, but maybe they don't use it correctly, or maybe the motivation is different. Maybe the that's maybe the best way to put it. The motivation might be a little different, and you know what? That's different for each person. You know, everyone. You know, it depends. What's your motivation? Why are you doing this work? Are you doing it to be of service to someone? And do you do this work? It's a service and to help people. Because my belief is, when I started doing this work 20 years ago, I you know made no money on it. I didn't have you know I didn't think about making money from this. The reason I made money was my books did well. That's it. But I didn't go to this work saying I'm going to make money because you can't do it that way. That's not the motivation behind it. But there are people I know in the field whose that's their motivation, and I'll have nothing to do with those people because that's just wrong. As far as I'm concerned, my opinion.
 
 [01:23:24] Art Bell:  
 So you're in this to help people.
@@ -1688,7 +1688,7 @@ Very much so. If they would choose to, and this is really interesting, it seems 
 Oh, really?
 
 [01:46:01] James Van Praagh:  
-That's not a rule per se, but it seems my experiences of doing my readings over twenty years that the ones that have come back sooner have been those two.
+That's not a rule per se, but it seems my experiences of doing my readings over 20 years that the ones that have come back sooner have been those two.
 
 [01:46:09] Art Bell:  
 Once somebody reincarnates, James, are you then unable to communicate with their spirit?

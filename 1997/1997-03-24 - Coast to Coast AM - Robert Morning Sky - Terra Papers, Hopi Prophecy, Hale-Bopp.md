@@ -1312,7 +1312,7 @@ Hello, Ike. Hi. I'm calling from Fairbanks, Alaska.
 Wow, way up there.
 
 [02:26:58] Caller 17:  
-Oh, and it's beautiful and Hale-Bopp. Believe it or not, is almost two inches long in the sky.
+Oh, and it's beautiful and Hale-Bopp. Believe it or not, is almost 2 inches long in the sky.
 
 [02:27:04] Art Bell:  
 Oh, you know, I've heard I've heard that way up north there in Fairbanks that it it flies across just about the center of the sky. Yes,
@@ -1357,7 +1357,7 @@ Huh.
 But again, My feeling for the and I know what you're talking about. It is not appropriate, out of respect for their position, for me to talk about it.
 
 [02:29:23] Caller 17:  
-Art, he's 100% right. By the way, old Arabia, old Arabia, the Smithsonian Institute has proven beyond a shadow of doubt has been in constant, in the same spot existence for the last five thousand years.
+Art, he's 100% right. By the way, old Arabia, old Arabia, the Smithsonian Institute has proven beyond a shadow of doubt has been in constant, in the same spot existence for the last 5,000 years.
 
 [02:29:37] Art Bell:  
 All right, you've got another question.

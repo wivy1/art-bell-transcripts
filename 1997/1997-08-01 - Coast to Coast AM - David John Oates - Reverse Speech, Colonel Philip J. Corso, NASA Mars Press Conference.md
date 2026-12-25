@@ -107,7 +107,7 @@ Correct. Yeah. You know, people need to understand too. I think as you know, whe
 Let me ask you this: you're absolutely right. Back backwards, the Beatles did it. We all know, and a lot of it was actually intentional. How did that aha moment occur for you? And now I can understand how you stumbled into it, but exactly how did you stumble into it? What was the first reversal that really wasn't some intentional back backmasking that you heard, where you sort of stumbled into it?
 
 [00:12:11] David John Oates:  
-Oh well, probably the very first. Well, the very first curiosity moment was my famous example of Neil Armstrong walking on the moon. And I will never forget that because I was actually running a tape backwards. It was a compilation of radio broadcasts over the last fifty years, and there was little snippets here and there. And so I really, and I was running the tape backwards from the beginning, from the end to the beginning. And so I had no idea what was on the forward. And then I suddenly heard amongst the gibberish this very clear phrase: "Man will spacewalk." And I immediately flipped the tape and heard Neil Armstrong walking on the moon, and I'll I will never forget that moment. It was really quite an eye opener.
+Oh well, probably the very first. Well, the very first curiosity moment was my famous example of Neil Armstrong walking on the moon. And I will never forget that because I was actually running a tape backwards. It was a compilation of radio broadcasts over the last 50 years, and there was little snippets here and there. And so I really, and I was running the tape backwards from the beginning, from the end to the beginning. And so I had no idea what was on the forward. And then I suddenly heard amongst the gibberish this very clear phrase: "Man will spacewalk." And I immediately flipped the tape and heard Neil Armstrong walking on the moon, and I'll I will never forget that moment. It was really quite an eye opener.
 
 [00:12:55] Art Bell:  
 So that's actually the first one you ever found.
@@ -221,7 +221,7 @@ Yeah.
 It could. Is reverse speech a dangerous thing to be using at home?
 
 [00:17:40] David John Oates:  
-Oh, absolutely. Yes, it really is. Yeah, I do not do reversals on my mates now. I absolutely refuse to. It has. I've had a very traumatic romance life over the last ten years as a direct result of reverse speech.
+Oh, absolutely. Yes, it really is. Yeah, I do not do reversals on my mates now. I absolutely refuse to. It has. I've had a very traumatic romance life over the last 10 years as a direct result of reverse speech.
 
 [00:17:57] Art Bell:  
 I see.
@@ -871,7 +871,7 @@ Well, finally, somebody with a little compassion. Art, on behalf of my Panasonic
 The man who runs the Arizona chapter, actually the Phoenix chapter of the Art Bell Club, Barry Young, KFYI, and a wonderful job he does down there too. Apparently, has had comments on reverse speech because I just got this fax over my new but yet unloved machine. It says, "Hey Art, last week on the Doctor Science show, Barry Young explained that reverse speech is just the mind trying to make order out of chaos. In essence, he said it's all just the imagination." Please ask David how often supposed people of science-that's in quotes-have this denial reaction. David.
 
 [01:10:30] David John Oates:  
-Yes, sir. Well, I'd say that more often than not, unfortunately, many people will immediately dismiss it. And the sad part about all of that is that I've never come across anyone who has dismissed it yet who has not done some serious looking at it. And all that one has to do is to run a tape in reverse, and within, I guarantee, within thirty minutes, you will find something that will make you radically change your mind. And I can think of a classic example about this. We get phone calls to our office all the time. People who find reversals. And one man said he went to his friend's house, and the friend had the machine. He was explaining what reverse speech was, and he picked up the tape player and said, "This is a load of rubbish. What is this all about?" Or words to that effect. And he played it back, and the very first thing he heard was, "I'm so cynical." And he said, "I wasn't cynical after that."
+Yes, sir. Well, I'd say that more often than not, unfortunately, many people will immediately dismiss it. And the sad part about all of that is that I've never come across anyone who has dismissed it yet who has not done some serious looking at it. And all that one has to do is to run a tape in reverse, and within, I guarantee, within 30 minutes, you will find something that will make you radically change your mind. And I can think of a classic example about this. We get phone calls to our office all the time. People who find reversals. And one man said he went to his friend's house, and the friend had the machine. He was explaining what reverse speech was, and he picked up the tape player and said, "This is a load of rubbish. What is this all about?" Or words to that effect. And he played it back, and the very first thing he heard was, "I'm so cynical." And he said, "I wasn't cynical after that."
 
 [01:11:32] Art Bell:  
 All right, somebody send me tapes. I want to reverse Doctor Young, and it says, "P.S. here, P.S. Art, this is from Rob in Phoenix." He said, "P.S. today on the Doctor Science Show, the face on Mars was revealed to be your face."
@@ -949,7 +949,7 @@ That's right.
 He's describing it now.
 
 [01:16:23] Philip J. Corso (recording):  
-How big would you say this creature was? Well, it wasn't even five feet tall. In fact, I thought it was a small child when I first saw it.
+How big would you say this creature was? Well, it wasn't even 5 feet tall. In fact, I thought it was a small child when I first saw it.
 
 [01:16:29] David John Oates:  
 And backwards he says it was so real. Real, little bit on. Real,

@@ -427,7 +427,7 @@ Right?
 For what period of time did this ship disappear? And when it returned, was it intact?
 
 [00:28:37] Al Bielek:  
-You're asking me to remember something which I didn't really fully know, but as was characteristic at that time, typically the tests ran about twenty minutes, and when the ship returned to normal visibility, it was in exactly the same location. There was no change in the ship or damage to the ship.
+You're asking me to remember something which I didn't really fully know, but as was characteristic at that time, typically the tests ran about 20 minutes, and when the ship returned to normal visibility, it was in exactly the same location. There was no change in the ship or damage to the ship.
 
 [00:28:57] Art Bell:  
 Yeah, that's what I meant, intact.
@@ -805,7 +805,7 @@ At least one, rather heavy, because on the deck the ship had reinforced steel as
 Where was the ship positioned when they began the test, Al? It was just in the harbor.
 
 [00:55:00] Al Bielek:  
-It was in the harbor, about six miles downstream from the actual navy yard. There was a place in the harbor called Tinicum Island, which was about six miles down. You can find it on any map of Philadelphia in that area, and that's where they conducted the test.
+It was in the harbor, about 6 miles downstream from the actual navy yard. There was a place in the harbor called Tinicum Island, which was about 6 miles down. You can find it on any map of Philadelphia in that area, and that's where they conducted the test.
 
 [00:55:15] Art Bell:  
 So they got it away from the dock.
@@ -889,13 +889,13 @@ They were happy.
 All right, so there you were in the control room. How long did you keep all this equipment and the fields running?
 
 [00:58:41] Al Bielek:  
-Just about twenty minutes when we had orders to shut the equipment down. And
+Just about 20 minutes when we had orders to shut the equipment down. And
 
 [00:58:46] Art Bell:  
-Were these orders issued prior? What I'm getting at here is, in the condition that you were in, disappeared. Were you able to communicate with them, or did you have orders to, you know, in twenty minutes shut down?
+Were these orders issued prior? What I'm getting at here is, in the condition that you were in, disappeared. Were you able to communicate with them, or did you have orders to, you know, in 20 minutes shut down?
 
 [00:59:02] Al Bielek:  
-Orders in advance as to the profile of the test, as to how we were to proceed, and there was to be about twenty minutes, and they were hoping they would be able to communicate with us by radio for an actual shutdown, As a matter of fact, they made the attempt to communicate with us, but as I remember now, we didn't get much of any communication through because that type of field barrier is a barrier to RF communications.
+Orders in advance as to the profile of the test, as to how we were to proceed, and there was to be about 20 minutes, and they were hoping they would be able to communicate with us by radio for an actual shutdown, As a matter of fact, they made the attempt to communicate with us, but as I remember now, we didn't get much of any communication through because that type of field barrier is a barrier to RF communications.
 
 [00:59:27] Art Bell:  
 Oh, I bet you were creating more noise across every frequency. We were. I'm sure we were.
@@ -1012,7 +1012,7 @@ The same number. It was about 25.
 About 25. Most of them on deck?
 
 [01:12:18] Al Bielek:  
-No. There was only approximately six or eight people, as I remember now. There was about eight people on deck, and the rest were below deck. Duncan and I were in the control room. Of course, there was a captain on board the ship who took the ship down to its station for the test, and then he removed himself from the bridge and went down below where it was safer. And for the final test, we had three observer ships, a carrier, with the same personnel on board watching the test, a merchant ship known as the SS Furuseth, and a Coast Guard cutter. The one thing of note was the strange man Carlos Miguel Allende, who turns up in many of the related stories later. His real name was Carl Allen, and he was a naval officer, and he was stationed on the SS Furuseth a little further away before the tests. The Merchant Marine Corps expected all this equipment to work properly, and they had many spare sets built up already, so they could all be installed on the ships and hopefully provide almost immediate coverage and protection. So that way we were set up for the final test, and of course we were given the orders to proceed with the test, and there was one minor change made in the control room. We had direct access to two-way radio in the control room instead of through a shall we say a relay link, which was the case for the first test. We turned everything on in the same procedure, and to the observer ships, it appeared for the first minute, actually up to about seventy seconds, that everything was going as planned. Namely, they had radar invisibility, but they could still see the ship through a strange sort of greenish haze. They could also see a very large waterline, much larger than the ship. That of course was the same as in the first test.
+No. There was only approximately six or eight people, as I remember now. There was about eight people on deck, and the rest were below deck. Duncan and I were in the control room. Of course, there was a captain on board the ship who took the ship down to its station for the test, and then he removed himself from the bridge and went down below where it was safer. And for the final test, we had three observer ships, a carrier, with the same personnel on board watching the test, a merchant ship known as the SS Furuseth, and a Coast Guard cutter. The one thing of note was the strange man Carlos Miguel Allende, who turns up in many of the related stories later. His real name was Carl Allen, and he was a naval officer, and he was stationed on the SS Furuseth a little further away before the tests. The Merchant Marine Corps expected all this equipment to work properly, and they had many spare sets built up already, so they could all be installed on the ships and hopefully provide almost immediate coverage and protection. So that way we were set up for the final test, and of course we were given the orders to proceed with the test, and there was one minor change made in the control room. We had direct access to two-way radio in the control room instead of through a shall we say a relay link, which was the case for the first test. We turned everything on in the same procedure, and to the observer ships, it appeared for the first minute, actually up to about 70 seconds, that everything was going as planned. Namely, they had radar invisibility, but they could still see the ship through a strange sort of greenish haze. They could also see a very large waterline, much larger than the ship. That of course was the same as in the first test.
 
 [01:14:08] Art Bell:  
 So in other words, you'd created a gigantic field. How much bigger was the field than the ship?
@@ -1060,7 +1060,7 @@ No, there was no flash on its return. Just it faded back into view. My God! And 
 All right. Now let's go back to you in the control room. You start throwing the switches, and what happened to you, Al?
 
 [01:15:47] Al Bielek:  
-Well, Duncan and I were there. Everything appeared normal at first for about thirty seconds. Then we started to see some strange effects. The field coils of these two huge alternators were driven by tubes, three thousand six L sixes. If anyone knows what a six L six is in the old G version.
+Well, Duncan and I were there. Everything appeared normal at first for about 30 seconds. Then we started to see some strange effects. The field coils of these two huge alternators were driven by tubes, three thousand six L sixes. If anyone knows what a six L six is in the old G version.
 
 [01:16:09] Art Bell:  
 Oh, Al,
@@ -1308,7 +1308,7 @@ Can't.
 Well, that was rather interesting because we watched this, and there were over several hours discussions about man and the moon, the Cold War, views of modern cities with their freeways and their incredible traffic jams. But the thing that really got to us was one of the commercials, in which they were saying, " On your next vacation trip to Hawaii, why not fly with us in our 747 jet?" And then they show a picture of a 747 jet. Well, to somebody in this era, that doesn't mean anything. But to somebody from 1943, well, this is what the hell is that?
 
 [01:29:52] Art Bell:  
-Of course, of course, my God, you must have been. Let me ask you: during this time. were you okay biologically? Do you think you were not affected? Do you think you were taking all this in accurately?
+Of course, of course, my God, you must have been. Let me ask you: during this time, were you okay biologically? Do you think you were not affected? Do you think you were taking all this in accurately?
 
 [01:30:10] Al Bielek:  
 Yes, we were taking it in accurately. We're biologically we're okay at that point because we hadn't been exposed to the fields long enough.
@@ -1677,7 +1677,7 @@ Perhaps so, but actually it wasn't.
 Not in reality. In other words, there was a transfer of time. So the actual runtime for the generator, quite obviously, would be about four hours.
 
 [01:53:45] Al Bielek:  
-Now, as he told us, they said there was enough fuel on board the ship that something didn't break down to keep those generators running for about thirty days.
+Now, as he told us, they said there was enough fuel on board the ship that something didn't break down to keep those generators running for about 30 days.
 
 [01:53:52] Art Bell:  
 What would have happened if you had not gone back and smashed it?
@@ -1763,7 +1763,7 @@ Bielek, it's well, sorry, sir. It's nice to talk to you. Okay. we have a questio
 Yeah, I was kind of wondering. now, I know this is this is kind of it's kind of a hard question to ask, but how how do you know necessary? How do you really know where or what time you arrived at when you arrived at that time?
 
 [01:56:50] Art Bell:  
-All right. are you referring to the first when he jumped the ship?
+All right. Are you referring to the first when he jumped the ship?
 
 [01:56:57] Caller 4:  
 Well, see, what I'm kind of thinking is. is that could somebody from a different time intercept that transmission because it was so great?

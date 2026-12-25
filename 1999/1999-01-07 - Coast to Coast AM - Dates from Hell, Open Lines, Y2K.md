@@ -1501,7 +1501,7 @@ Yeah.
 Now, who did the car belong to?
 
 [01:10:47] Caller 17:  
-My girlfriend. We decided that we'd had enough of their BS and just got in the car and promptly left them about sixty-five miles from home.
+My girlfriend. We decided that we'd had enough of their BS and just got in the car and promptly left them about 65 miles from home.
 
 [01:11:00] Art Bell:  
 Ah, that's pretty cold.
@@ -2419,7 +2419,7 @@ No. Well, I don't know. They get all those chimneys heated up, and the smoke com
 Marrying married you.
 
 [01:49:41] Caller 28 (John):  
-Well, yes. And see, we had met some forty-two years ago in Philadelphia, by the way.
+Well, yes. And see, we had met some 42 years ago in Philadelphia, by the way.
 
 [01:49:50] Art Bell:  
 Uh huh.
@@ -4108,7 +4108,7 @@ Yeah. This is Jeff in Santa Monica, California. Do you hear that? We had a power
 When?
 
 [03:08:59] Caller 44 (Jeff):  
-I would say about 10:25 for about twenty minutes.
+I would say about 10:25 for about 20 minutes.
 
 [03:09:05] Art Bell:  
 In Santa Monica.

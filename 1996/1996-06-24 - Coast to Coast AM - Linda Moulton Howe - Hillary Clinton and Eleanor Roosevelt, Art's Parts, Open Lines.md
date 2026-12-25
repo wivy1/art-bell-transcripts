@@ -484,7 +484,7 @@ I I was referenced to Sandia from many people as being possibly an area that mig
 Yeah.
 
 [00:46:15] Linda Moulton Howe (recording):  
-Now, and the what I've just described to you are the alternating layers that make up the two to three millimeters.
+Now, and the what I've just described to you are the alternating layers that make up the 2 to 3 millimeters.
 
 [00:46:24] Unknown Speaker 2 (recording):  
 Right. Boy, that's a weird one.
@@ -540,7 +540,7 @@ Not ever.
 No, never.
 
 [00:49:03] Linda Moulton Howe (recording):  
-A Bureau of Mines, which is like an expert in in bismuth material, and they may be able to help you. I don't know. And I wondered if you could even tell me who works with bismuth in one to two micron film.
+A Bureau of Mines, which is like an expert in in bismuth material, and they may be able to help you. I don't know. And I wondered if you could even tell me who works with bismuth in 1 to 2 micron film.
 
 [00:49:18] James Payne (recording):  
 I've never heard of anything like that.
@@ -1355,7 +1355,7 @@ Yeah, pretty big. Sometimes it's really weird. I've listened to it in Tucumcari,
 Right.
 
 [01:25:29] Caller 24:  
-I can be fifty, sixty miles from it from Omaha and not even get it. It's just over or something.
+I can be 50, 60 miles from it from Omaha and not even get it. It's just over or something.
 
 [01:25:35] Art Bell:  
 No, there is a reason. Generally, directional 50,000-watters go north and south. Not always, but a general rule is they do. So if you travel east or west, you would tend to lose them very quickly. Traveling north or south, you might hold on to them for thousands of miles.
@@ -3233,7 +3233,7 @@ And like, like from Tahiti, Tahiti, where you come into Tahiti. That's an island
 Yes.
 
 [02:32:20] Caller 57:  
-And then about twelve miles off the coast is Moorea.
+And then about 12 miles off the coast is Moorea.
 
 [02:32:25] Art Bell:  
 Yes.

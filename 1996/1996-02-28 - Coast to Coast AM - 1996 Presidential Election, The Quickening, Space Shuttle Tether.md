@@ -1033,7 +1033,7 @@ I'm no, I'm no Steve Forbes. I'll put it that way.
 Oh no, not Steve Forbes, Allen.
 
 [01:14:43] Art Bell:  
-No, no, I. I look. I can't describe myself. I'm about six feet tall, probably wear weigh about 200 pounds, maybe 195, something like that.
+No, no, I. I look. I can't describe myself. I'm about 6 feet tall, probably wear weigh about 200 pounds, maybe 195, something like that.
 
 [01:14:55] Caller 15:  
 Okay, well, you sure sound good. Are you still smoking?
@@ -2733,7 +2733,7 @@ Ah, good morning, Art. Good morning to you. This is Reggie. I'm calling from the
 Yes, sir.
 
 [02:42:37] Caller 40 (Reggie):  
-I got in a phone call during the last ten minutes of the last program that Doctor Begich was on.
+I got in a phone call during the last 10 minutes of the last program that Doctor Begich was on.
 
 [02:42:45] Art Bell:  
 Yes.

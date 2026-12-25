@@ -233,10 +233,10 @@ I'm in the southeastern section of Oklahoma. I live on a farm out in the country
 Okay. Welcome.
 
 [00:15:54] Caller 3 (Carl):  
-I've had five different sightings here in the last year. The closest one was about a quarter of a mile from the house, and it was about fifty feet off the ground. You could see the trees in back of it.
+I've had five different sightings here in the last year. The closest one was about a quarter of a mile from the house, and it was about 50 feet off the ground. You could see the trees in back of it.
 
 [00:16:08] Art Bell:  
-Boy, that's closer than mine. Fifty feet.
+Boy, that's closer than mine. 50 feet.
 
 [00:16:10] Caller 3 (Carl):  
 Yeah.
@@ -1214,7 +1214,7 @@ They can't quite put their finger on it, and there are a lot of people active in
 Do you think they're likely to let you break this open, or do you think they're more likely to break you if you get too close? I mean, these kinds of warnings, the kind of thing we play tonight, that's got to be a little precautionary for you.
 
 [01:01:09] Steven M. Greer:  
-Well, it is, but remember that we've been getting these for about twelve years, and it's nothing that. The only reason I'm sharing it is to illustrate the rogue and illegal nature of this. You know, there's a constitutional attorney that I've worked with on this project who has said, you know, what you're describing is the mother of all RICOs, the racketeering influence corrupt organization act, where you're dealing with a illegal, clandestine, para-governmental group that's transnational, similar to what they portray in The Manchurian Candidate, this movie. On top of that, you have a corporate and financial interests that have done absolutely illegal things, up to and including assassinations. Now, I want to talk about an assassination tonight that people may not want to hear, but it's very similar to what was portrayed in the Manchurian Candidate, when this senator is killed while he's out kayaking on the Chesapeake Bay. And I'm referring now to a very brave man, CIA director Bill Colby, whose very dearest friend approached us in the mid-'90s, and the week that we were going to have a meeting. Listen carefully. The week we were going to have a meeting with this CIA former CIA director who had been on the inside of these covert operations, where he was going to transfer to our group $50 million in funding, as well as existing extraterrestrial energy devices that were functional. They found him floating down the Potomac River. The colonel.
+Well, it is, but remember that we've been getting these for about 12 years, and it's nothing that. The only reason I'm sharing it is to illustrate the rogue and illegal nature of this. You know, there's a constitutional attorney that I've worked with on this project who has said, you know, what you're describing is the mother of all RICOs, the racketeering influence corrupt organization act, where you're dealing with a illegal, clandestine, para-governmental group that's transnational, similar to what they portray in The Manchurian Candidate, this movie. On top of that, you have a corporate and financial interests that have done absolutely illegal things, up to and including assassinations. Now, I want to talk about an assassination tonight that people may not want to hear, but it's very similar to what was portrayed in the Manchurian Candidate, when this senator is killed while he's out kayaking on the Chesapeake Bay. And I'm referring now to a very brave man, CIA director Bill Colby, whose very dearest friend approached us in the mid-'90s, and the week that we were going to have a meeting. Listen carefully. The week we were going to have a meeting with this CIA former CIA director who had been on the inside of these covert operations, where he was going to transfer to our group $50 million in funding, as well as existing extraterrestrial energy devices that were functional. They found him floating down the Potomac River. The colonel.
 
 [01:02:38] Art Bell:  
 Wait, wait, wait.

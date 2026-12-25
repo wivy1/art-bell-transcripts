@@ -1601,7 +1601,7 @@ I know. It's my lightning fast reflexes, Art.
 Yeah.
 
 [01:38:33] Mr. Fidget:  
-And you know, well, here's. You want me to break it down to you, or I mean, do you want me to tell you what I do, or I mean, because if I do, I won't be able to do it anymore. You got to give me my words. You'll call me at that number that I sent you, and give me a number where I can get in. Because once I tell people this, you're going to have a hundred people out doing it, and God only knows what'll happen to the phone company.
+And you know, well, here's. You want me to break it down to you, or I mean, do you want me to tell you what I do, or I mean, because if I do, I won't be able to do it anymore. You got to give me my words. You'll call me at that number that I sent you, and give me a number where I can get in. Because once I tell people this, you're going to have 100 people out doing it, and God only knows what'll happen to the phone company.
 
 [01:38:52] Art Bell:  
 You're referring to how you got in.
@@ -1700,7 +1700,7 @@ Unbelievable. Be right back.
 Well, there are times when even I am just stopped cold, and I think we've reached one of those junctures. I have on the line the inventor of the fidget. I got my fidgets yesterday. I took a photograph of my fidgets this evening before showtime and put it up on the studio cam. That's where it still is. Five total fidgets. You're probably sitting there saying, "What the hell is a fidget?" And rightly so that you should be saying that. I will tell you what little I know in a moment, and the man who invented the fidget. Fidget. Incredibly, impossibly, is on the phone, and all I can do is, I swear to you, I swear to all of you, on my honor, with what I do here, this wasn't set up. You know, I plucked this call as I plucked them all without a guest out of thin air, and there he was. He said, and he has said for several days that he can do this at will, and he has proven it. He's proven it. He's just done it again, and so this time I am holding him on the line a little bit because I think I want to know more. If you do, then stay there. All I can tell you is, on my honor, I swear to you, this was no setup. This guy was just there. The truck driver came up and verified he was listening too. So, it's paid off with a fidget too. Anyway, we will get back to our fidget guy in a moment.
 
 [01:45:33] Art Bell:  
-I'm, I'm going to tell you a little story about my fidgets in a moment. I, I guess I'm going to have to go ahead and talk about it a little bit. But before I do that, now that I think about it, this man on the line, I'm going to need to get the number of the phone booth where he is and call him back and put him on a guest line. He's not sure that the phone is going to accept a call, and I haven't made it yet. I've got to make it right now. God, this is weird. Radio sometimes is so weird. So I'm going to have to try to call him back to this payphone. If it doesn't accept it, then I've got. He just gave me his home phone, and I can try that in fifteen minutes.
+I'm, I'm going to tell you a little story about my fidgets in a moment. I, I guess I'm going to have to go ahead and talk about it a little bit. But before I do that, now that I think about it, this man on the line, I'm going to need to get the number of the phone booth where he is and call him back and put him on a guest line. He's not sure that the phone is going to accept a call, and I haven't made it yet. I've got to make it right now. God, this is weird. Radio sometimes is so weird. So I'm going to have to try to call him back to this payphone. If it doesn't accept it, then I've got. He just gave me his home phone, and I can try that in 15 minutes.
 
 Right now, I'm trying a pay phone, and I can tell it's a pay phone. Let's see if it works.
 
@@ -3087,13 +3087,13 @@ Mm-hmm.
 And the psychomanteum that Dr. Raymond Moody is it? Yep, Dr. Put together that seems to be a key, and all of their traveling, unstress seems to be a secret, an element of it. It could be.
 
 [02:41:45] Mr. Fidget:  
-I've been distributing them for six years, and who it is that has them and what they've done with them, I really don't have any idea. Another fellow just showed up here. Drove thirty miles to come. They're traveling.
+I've been distributing them for six years, and who it is that has them and what they've done with them, I really don't have any idea. Another fellow just showed up here. Drove 30 miles to come. They're traveling.
 
 [02:41:58] Art Bell:  
 Yeah, out of fidgets too.
 
 [02:41:59] Mr. Fidget:  
-Terry just showed up after thirty minutes.
+Terry just showed up after 30 minutes.
 
 [02:42:02] Art Bell:  
 Hello, Terry. All right, so.
@@ -3732,7 +3732,7 @@ I'll do it one more time.
 All right.
 
 [03:06:16] Mr. Fidget:  
-1991\. My bike chain broke. When I put the new chain on, I had three extra links. So I took the three links, two roller links, one pin link. So you got two pins through the middle, and you got four little rollers on two roller links. So little, little, just three links of chain. Then I took a one inch key ring and I attached it to the end of both of the holes in the roller links, and it created the device where the three links flopped from one side of the key ring back to the other, back to the other, and created a little device that would never break, wear out, or fail. And within ten seconds of making the first one, the guy next to me said, " Hey, what do you got there?" And I showed it to him, and he said, " I'm trying to quit smoking. Can I have it?" And I gave it to him, and my life has been a blur ever since then. With untold thousands of people receiving fidgets, people copying me making fidgets, people telling me what to do with them. Like for instance, the regular basic fidget makes a great bottle opener, but I didn't know that, and that's in the instruction book too, Art. But I didn't know that until I sold hundreds of them. And one of my friends came back and said, " Hey, it's a bottle opener."
+1991\. My bike chain broke. When I put the new chain on, I had three extra links. So I took the three links, two roller links, one pin link. So you got two pins through the middle, and you got four little rollers on two roller links. So little, little, just three links of chain. Then I took a one inch key ring and I attached it to the end of both of the holes in the roller links, and it created the device where the three links flopped from one side of the key ring back to the other, back to the other, and created a little device that would never break, wear out, or fail. And within 10 seconds of making the first one, the guy next to me said, " Hey, what do you got there?" And I showed it to him, and he said, " I'm trying to quit smoking. Can I have it?" And I gave it to him, and my life has been a blur ever since then. With untold thousands of people receiving fidgets, people copying me making fidgets, people telling me what to do with them. Like for instance, the regular basic fidget makes a great bottle opener, but I didn't know that, and that's in the instruction book too, Art. But I didn't know that until I sold hundreds of them. And one of my friends came back and said, " Hey, it's a bottle opener."
 
 [03:07:16] Art Bell:  
 I don't see exactly. Maybe a basic fidget could be a bottle opener.
@@ -3885,7 +3885,7 @@ I've been mailing them just regular mail. It works great. Just padded up, just l
 Yeah.
 
 [03:11:55] Mr. Fidget:  
-You know, I waited in line for forty five minutes to get that package out. I got there and they had me waiting. I wanted to say one other thing, Arthur. It's a fellow here that drove forty miles to come and be here at the payphone where we're at, and he just wanted to say hi to Art Bell.
+You know, I waited in line for forty five minutes to get that package out. I got there and they had me waiting. I wanted to say one other thing, Arthur. It's a fellow here that drove 40 miles to come and be here at the payphone where we're at, and he just wanted to say hi to Art Bell.
 
 [03:12:09] Art Bell:  
 Real. All right. Here he is. Put him on.
@@ -4293,7 +4293,7 @@ Yes.
 Someday, in my absolutely rapid tone of voice, in which I can speak almost quicker than any man on earth, as quick as a Federal Express guy, as quick as anybody that you'll ever run into, I would love to run down the list of your affiliates and list every single one of them without any question, and have you have that as a little cart if you'd play it at your convenience.
 
 [03:22:58] Art Bell:  
-All right, I'd love to do that. In the meantime, you, Mr. Fidget, get the honors tonight. So let's see what you can do in about thirty seconds.
+All right, I'd love to do that. In the meantime, you, Mr. Fidget, get the honors tonight. So let's see what you can do in about 30 seconds.
 
 [03:23:07] Mr. Fidget:  
 Good night, America, and all the fidgets at sea. I'd like to thank you for tuning into the Art Bell broadcast and the commensurate moment in which fidgets were known to the world.

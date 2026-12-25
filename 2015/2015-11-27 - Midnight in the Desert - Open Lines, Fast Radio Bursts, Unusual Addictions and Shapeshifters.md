@@ -964,7 +964,7 @@ Well, don't you find it odd that 1,000 people would just kill themselves like th
 Well, if you study cults, you're going to find out why.
 
 [00:51:48] Caller 10 (Brandon):  
-Well, yeah, I mean, I don't know. I just think, okay. Well, first off, the whole Jonestown experience was so basically in Guatemala, a thousand people drank cyanide poison and killed themselves, and you know, it just, I don't know. The experience, sorry, the whole situation just it's very fishy. Like the senator Ryan, or there's a senator who went down to investigate it,
+Well, yeah, I mean, I don't know. I just think, okay. Well, first off, the whole Jonestown experience was so basically in Guatemala, 1,000 people drank cyanide poison and killed themselves, and you know, it just, I don't know. The experience, sorry, the whole situation just it's very fishy. Like the senator Ryan, or there's a senator who went down to investigate it,
 
 [00:52:19] Art Bell:  
 Congressman, I think, yes.
@@ -2624,7 +2624,7 @@ Hello, Art.
 Hi.
 
 [02:06:15] Caller 30:  
-Hi. Hey, I just wanted to let you know that I've been listening to you for about twenty years, and it's the first time I've called in because I thought it was something of paramount importance.
+Hi. Hey, I just wanted to let you know that I've been listening to you for about 20 years, and it's the first time I've called in because I thought it was something of paramount importance.
 
 [02:06:25] Art Bell:  
 Okay.
@@ -2672,7 +2672,7 @@ Yeah, the electric meter that registers the usage of on the house. So,
 Are you suggesting that the smart meters stole your soul?
 
 [02:08:23] Caller 30:  
-Yeah, it puts out borderline microwave frequencies that my head was thirty-six inches from, and I now I can barely drive to Walmart now.
+Yeah, it puts out borderline microwave frequencies that my head was 36 inches from, and I now I can barely drive to Walmart now.
 
 [02:08:37] Art Bell:  
 God, that is a disability. Well, I don't know what to say. Have you called the electric company to complain?

@@ -59,10 +59,10 @@ Eight-year-old shouts, "Bigfoot! Bigfoot!" I guess he'd seen on TV or something.
 What were you seeing in terms of height and color and so forth?
 
 [00:09:49] Dow Rowland (recording):  
-Well, it was very at that distance. It was very dark, hairy creature, around six feet tall.
+Well, it was very at that distance. It was very dark, hairy creature, around 6 feet tall.
 
 [00:09:57] Linda Moulton Howe (recording):  
-Could it have been seven or eight feet tall? Okay. So from your perspective, it was about six feet tall, and was it standing, moving?
+Could it have been 7 or 8 feet tall? Okay. So from your perspective, it was about 6 feet tall, and was it standing, moving?
 
 [00:10:07] Dow Rowland (recording):  
 It was standing, looking in our direction, then it looked in the opposite direction, and it looked at us again, and then ran into the swamp.
@@ -179,7 +179,7 @@ Twelve o'clock at night.
 Midnight.
 
 [00:17:14] David Shealy (recording):  
-Midnight. I'm laying in bed, and I started hearing choppers at a distance. Well, that's not unusual, really, to hear a chopper, but it's unusual to hear one flying low. And I knew it was flying low because I could hear the blades ricocheting off of the swamp, like boom, boom, boom, boom, boom, boom, like that. So about two o'clock, I tried to go back to sleep, but it just kept getting louder and louder. Well, when I went and looked in my yard, I could see that it was probably between six or eight helicopters a mile and a half north of my campground, in the area where they had been having these sightings of this Bigfoot creature. So I watched for a little bit. I went back inside. All I could see were lights moving around, like spotlights, searchlights. So I lay back down, and they keep getting closer. And the next thing I know, they were north of me. Then they're down further in the swamp to the east of me. And at three o'clock, they were south of my place, about a mile and a half. And at that point, at three o'clock, when I walked out on my back porch and looked out there, all of a sudden they all came together, and they put their lights down on the ground and they hovered. And figured they had spotted something, but they hovered there. It was incredible. They hovered stationary for forty-five minutes.
+Midnight. I'm laying in bed, and I started hearing choppers at a distance. Well, that's not unusual, really, to hear a chopper, but it's unusual to hear one flying low. And I knew it was flying low because I could hear the blades ricocheting off of the swamp, like boom, boom, boom, boom, boom, boom, like that. So about two o'clock, I tried to go back to sleep, but it just kept getting louder and louder. Well, when I went and looked in my yard, I could see that it was probably between six or eight helicopters a mile and a half north of my campground, in the area where they had been having these sightings of this Bigfoot creature. So I watched for a little bit. I went back inside. All I could see were lights moving around, like spotlights, searchlights. So I lay back down, and they keep getting closer. And the next thing I know, they were north of me. Then they're down further in the swamp to the east of me. And at three o'clock, they were south of my place, about a mile and a half. And at that point, at three o'clock, when I walked out on my back porch and looked out there, all of a sudden they all came together, and they put their lights down on the ground and they hovered. And figured they had spotted something, but they hovered there. It was incredible. They hovered stationary for 45 minutes.
 
 [00:18:54] Linda Moulton Howe:  
 And Art, I asked him what happened. He said that the helicopters then cut off their searchlights, flew away in the distance. And I asked him if he was able to go to that area where they converged. He said it is impossible. It's all government property. The government has restricted the use of airboats. Even there, the only way people can get in is to walk. And there's three feet of water, and nobody can get there.

@@ -268,7 +268,7 @@ Regular ghosts,
 And it's really easy to deal with. What do you mean by regular ghosts? Can you define that for me?
 
 [00:31:01] Ronnie Rennae Foster:  
-Oh, I can because a lot of people they don't really understand what a ghost is, and so from our experience, and I always want to give a disclaimer. Okay, so we've been doing this together for ten years and have experience for thirty years, but we know we don't have all the answers, and we don't think anybody does. But from our experience, a ghost is something that is attached to a physical human being, so when a physical person dies, as they say, but we don't believe in death, the soul leaves the body, and there are two things that can actually happen. You know, if they had like a really decent life, and they're you know they don't have a lot of fear, and they're good people with positive foundational beliefs about the afterlife or whatever.
+Oh, I can because a lot of people they don't really understand what a ghost is, and so from our experience, and I always want to give a disclaimer. Okay, so we've been doing this together for 10 years and have experience for 30 years, but we know we don't have all the answers, and we don't think anybody does. But from our experience, a ghost is something that is attached to a physical human being, so when a physical person dies, as they say, but we don't believe in death, the soul leaves the body, and there are two things that can actually happen. You know, if they had like a really decent life, and they're you know they don't have a lot of fear, and they're good people with positive foundational beliefs about the afterlife or whatever.
 
 [00:31:53] Art Bell:  
 So would those two things be up or down?
@@ -406,7 +406,7 @@ I think it happens more than what we think. It's my premise that now that we hav
 And the veils are thinner as well.
 
 [00:38:53] Laura Lee Mistycah:  
-Exactly. So more people are seeing crazy stuff that they didn't see ten years ago.
+Exactly. So more people are seeing crazy stuff that they didn't see 10 years ago.
 
 [00:38:58] Art Bell:  
 Well, I'll say this: we've had a spate of crimes in recent years that's been accelerating or quickening, if you will. That when you hear about the crime, you shake your head. I mean, there was a time when people, you know, committed crimes like robbing banks because that's where the money is. I mean, they had motive. But in recent years, we've had so many crimes where you just go, "What the hell?" He walked into a school and started shooting a bunch of people. Why, you know, just headshakers? I call them.

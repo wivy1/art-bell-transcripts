@@ -386,7 +386,7 @@ But they all ended up converging at that one point.
 And?
 
 [00:30:59] Caller 3:  
-Forming one point of light. They sat there for about ten minutes, and then they each went back their respective directions.
+Forming one point of light. They sat there for about 10 minutes, and then they each went back their respective directions.
 
 [00:31:09] Art Bell:  
 Remaining about the size and brightness of a star.
@@ -554,7 +554,7 @@ It was that if there were some huge calamity, like a nuclear explosion,
 Yes,
 
 [00:36:17] Caller 5:  
-Or sort of a comet hitting the Earth or something like that, where a hundred thousand people died all at the same time.
+Or sort of a comet hitting the Earth or something like that, where 100,000 people died all at the same time.
 
 [00:36:24] Art Bell:  
 Yes.

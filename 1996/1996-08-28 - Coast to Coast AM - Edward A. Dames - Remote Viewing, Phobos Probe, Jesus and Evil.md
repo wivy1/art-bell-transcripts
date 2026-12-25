@@ -308,7 +308,7 @@ I would prefer that they have at least that individuals' prospective candidates 
 Are there advanced or specialized courses that can or should be taken after the basic course? A kind of postgraduate work.
 
 [00:30:27] Edward A. Dames:  
-This is a professional development course. We only teach a professional development course. It is ten days with a one day break. It's very intensive. It is very intensive indeed. There's a lot to be learned, and there are no postgraduate courses. However, we want. we want graduates for the next year to fax us copies of their work to make sure that they are not going off course and to make sure that the rigorous protocols, the controls that are installed to make this work correctly, are not are not being violated. And we do that by having the home office monitor the work of the the chosen work that our graduates do.
+This is a professional development course. We only teach a professional development course. It is 10 days with a one day break. It's very intensive. It is very intensive indeed. There's a lot to be learned, and there are no postgraduate courses. However, we want. we want graduates for the next year to fax us copies of their work to make sure that they are not going off course and to make sure that the rigorous protocols, the controls that are installed to make this work correctly, are not are not being violated. And we do that by having the home office monitor the work of the the chosen work that our graduates do.
 
 [00:31:16] Art Bell:  
 What what criterion do you use for choosing those who then go on to become, in effect, residents or employees of PSI TECH?
@@ -410,7 +410,7 @@ We would subject it to further study. We're not going to put anything on. My com
 I understand you've got to maintain the reputation of the company because that is everything that you are, and so when you say something, you've got to be very certain of it. Would you care to comment on anything that you knew about beforehand, but were hesitant or not sure enough to announce publicly, and then did occur?
 
 [00:41:48] Edward A. Dames:  
-I think there would be one instance where that might be the case, and that was with with regard to an event that was in the Four Corners area. do you remember the hantavirus? Oh yes,
+I think there would be one instance where that might be the case, and that was with with regard to an event that was in the Four Corners area. Do you remember the hantavirus? Oh yes,
 
 [00:42:02] Art Bell:  
 Oh of course.
@@ -1037,7 +1037,7 @@ This is going to be a hard one. Could you look ahead to the moment of and manner
 I can, and we as professional remote viewers can indeed do that. Yes. Now we assume that that is the highest likelihood, the most probable future, almost a fait accompli, but we could sidestep it, perhaps. I really don't know, but we can describe the event
 
 [01:32:58] Art Bell:  
-With regard to yourself. have you done it?
+With regard to yourself, have you done it?
 
 [01:33:01] Edward A. Dames:  
 I have not. I have not done that
@@ -1682,7 +1682,7 @@ Lots of different bases, and you know, but nothing that, nothing akin to a hollo
 Right, fair answer. Art, after reading your guest's partial resume, which was contained, by the way, in our last newsletter, I'm left with a question. I too was among other agencies, a member of the Army Security Agency. In the process of my participation in these groups, I was required to put a signature to a document that affirmed that I would not divulge anything of a classified nature. This was under penalty of being a custodial guest of some federal detention center. As a proof of my participation, let me say my schooling in this organization was at a facility in Virginia. To further clarify, the first two words of this facility were Vint Hill. Whatever that is, this name should ring a bell for your guest. I've never known the government to declassify anything that has a valid use. So, my question for your guest is: if this procedure does indeed work, how do you get around the wording of the document that I know that he would have had to have signed?
 
 [02:20:40] Edward A. Dames:  
-Well, I remember Vint Hill Farms from my young days with ASA and NSA. So we we were in the same outfit when thirty years ago. How do I get around that? It's simply that this technique, the techniques that we evolved over many, many long years of hard work were about to be thrown out by the government because of controversy, and so I took the techniques and my commission and went into the civilian world with them. That's how I got around it. If the government is not going to use these for any reason, they're such that such a powerful tool. It's in my mind as great as as significant as the discovery of fire. I've said that before. I'll say it again. Or the rediscovery of fire. In this case, we may be resurrecting things that have come and gone any number of times, and I am not about to to to keep that in the hands of a Department of Defense or a small coterie of people or anybody else. It's going out on the streets.
+Well, I remember Vint Hill Farms from my young days with ASA and NSA. So we we were in the same outfit when 30 years ago. How do I get around that? It's simply that this technique, the techniques that we evolved over many, many long years of hard work were about to be thrown out by the government because of controversy, and so I took the techniques and my commission and went into the civilian world with them. That's how I got around it. If the government is not going to use these for any reason, they're such that such a powerful tool. It's in my mind as great as as significant as the discovery of fire. I've said that before. I'll say it again. Or the rediscovery of fire. In this case, we may be resurrecting things that have come and gone any number of times, and I am not about to to to keep that in the hands of a Department of Defense or a small coterie of people or anybody else. It's going out on the streets.
 
 [02:21:47] Art Bell:  
 Are you are you at risk for that?

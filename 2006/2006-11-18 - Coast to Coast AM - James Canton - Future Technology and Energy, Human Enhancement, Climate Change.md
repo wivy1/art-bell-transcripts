@@ -986,7 +986,7 @@ It yeah, but I heard similar things on your shows, and I thank you so much for y
 Okay, John, I appreciate the call. I don't know what that maybe that was the American equivalent of the Filipino aswang. I don't know something that was bat-like, and the stopping part floors me a little bit. I don't know what can fly and what can stop, not in the animal world anyway. Maybe a hummingbird. That's about all I'm aware of that can do that. Let's go to this line and say it's Jim in Alabama.
 
 [02:24:50] Caller 16 (Jim):  
-How you doing, Art? I've been listening to you for about ten years now. I was an over-the-road truck driver for a while, various other jobs, and I was curious. You may have told the audience, but I don't think I ever heard. How did Father Martin actually die? Was it in an exorcism?
+How you doing, Art? I've been listening to you for about 10 years now. I was an over-the-road truck driver for a while, various other jobs, and I was curious. You may have told the audience, but I don't think I ever heard. How did Father Martin actually die? Was it in an exorcism?
 
 [02:25:11] Art Bell:  
 No. No.

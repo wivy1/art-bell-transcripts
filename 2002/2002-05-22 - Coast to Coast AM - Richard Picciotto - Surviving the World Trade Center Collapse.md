@@ -1664,7 +1664,7 @@ Yeah. Are you a religious person?
 I am. I was raised Catholic. I still believe you know in you know Catholic religion, but I'm not overly demonstrative in the Catholic faith, although I believe in it. But you know I know I'm a good person, and I you know I believe what I believe.
 
 [02:14:12] Art Bell:  
-Yeah. And what do you believe about why you know? You said it. I mean, a lot of them were doing everything absolutely right, and they died, and so few lived. But and you lived. You're one of those. One of those fourteen people that lived. And I, you question your own faith. You ask yourself, you know, why God would let it happen this way, or is that answered in your faith?
+Yeah. And what do you believe about why you know? You said it. I mean, a lot of them were doing everything absolutely right, and they died, and so few lived. But and you lived. You're one of those. One of those 14 people that lived. And I, you question your own faith. You ask yourself, you know, why God would let it happen this way, or is that answered in your faith?
 
 [02:14:42] Richard Picciotto:  
 It's kind of answered in my faith. It has to be. You know. You know. I mean, if it was up to me, you know, if I made the rules, you know, I wouldn't have innocent people die. But you know, that's free will. That's part of how you know how the human race works, and it's not always nice. We have to realize that there are people who want to destroy our way of life, and we have to defend it.
@@ -1979,7 +1979,7 @@ Sure.
 I'll hang up. Good to hear you.
 
 [02:36:45] Richard Picciotto:  
-Thanks. Yeah, what happened? We kind of glossed over that one thing when I was going down in the two of the stairwells were blocked and the third one was clear. We were going to the third one. I was still doing a quick sweep of every floor, and I come into this room and there were approximately fifty people there. There were twenty disabled people. I'll say roughly twenty. I didn't count them, and another you know another thirty people that were helping them.
+Thanks. Yeah, what happened? We kind of glossed over that one thing when I was going down in the two of the stairwells were blocked and the third one was clear. We were going to the third one. I was still doing a quick sweep of every floor, and I come into this room and there were approximately 50 people there. There were twenty disabled people. I'll say roughly twenty. I didn't count them, and another you know another 30 people that were helping them.
 
 [02:37:18] Art Bell:  
 Right.

@@ -1733,7 +1733,7 @@ He sold it to GM. In the past six months, the chairman of the board has announce
 Could be the rats leaving the ship.
 
 [02:05:00] Gary North:  
-If I were a CEO and I looked at the threat of a trillion dollars of litigation looming thirteen months down the line, I would- I'd be real careful.
+If I were a CEO and I looked at the threat of a trillion dollars of litigation looming 13 months down the line, I would- I'd be real careful.
 
 [02:05:09] Art Bell:  
 Greek Island. Greek Island would look good.

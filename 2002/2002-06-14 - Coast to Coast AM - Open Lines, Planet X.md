@@ -2187,7 +2187,7 @@ And maybe something catastrophic happened back then. Maybe, maybe it actually is
 Yeah, maybe. The question is, what would you do?
 
 [02:09:13] Caller 29 (Charlie):  
-Well, I have forty acres out in the Fernley area. Forty, forty acres. Yeah.
+Well, I have 40 acres out in the Fernley area. Forty, forty acres. Yeah.
 
 [02:09:20] Art Bell:  
 Wow. So you could let a lot of people on, huh?
@@ -2196,7 +2196,7 @@ Wow. So you could let a lot of people on, huh?
 Sure. Actually, it's up a hill too, but there's there's extinct volcanoes around. Hopefully, they don't go off. However.
 
 [02:09:32] Art Bell:  
-Oh, that would ruin your forty acres.
+Oh, that would ruin your 40 acres.
 
 [02:09:35] Caller 29 (Charlie):  
 Yeah, a little bit.
@@ -2220,7 +2220,7 @@ Well, first dibs on the truck, huh? Oh,
 Sure.
 
 [02:10:05] Art Bell:  
-All right. Well, thank you very much. Take care. Forty acres of desert on the international line. You're on the air. Hello.
+All right. Well, thank you very much. Take care. 40 acres of desert on the international line. You're on the air. Hello.
 
 [02:10:13] Caller 30 (Paul):  
 Hi, early. Happy birthday, Art.
@@ -2693,7 +2693,7 @@ Well, I've been online looking at them, and the thing I was wondering is, for ex
 Yeah, but this thing is moving much faster.
 
 [02:31:47] Caller 36:  
-Okay, so basically a satellite would go about I'm saying eighteen thousand miles an hour.
+Okay, so basically a satellite would go about I'm saying 18,000 miles an hour.
 
 [02:31:52] Art Bell:  
 Well, that that'd be about the speed that would escape Earth orbit. Who knows what speed it would be going at?
@@ -2996,7 +2996,7 @@ Oh, I listen to you all the time, and I read every book I can.
 Okay. Well, then, having listened to the majority of the program, how can you be so hopeful?
 
 [02:43:28] Caller 40:  
-Well, I've been studying all this stuff for about forty years. I'm somewhat of a person that has vision and perspective, and I believe that certain things have to prevail and certain things have to come up. And there's there's too much on the chalkboard yet, and the whole thing's not going to be over with Planet X. In fact, Planet X could be a diversion for Gog and Magog heading towards Israel.
+Well, I've been studying all this stuff for about 40 years. I'm somewhat of a person that has vision and perspective, and I believe that certain things have to prevail and certain things have to come up. And there's there's too much on the chalkboard yet, and the whole thing's not going to be over with Planet X. In fact, Planet X could be a diversion for Gog and Magog heading towards Israel.
 
 [02:43:58] Art Bell:  
 It could absolutely be. As in fact, in fact, in fact, if you will look at my website and read what Steven Greer has written, Planet X could even be in that category. It really could. I really suggest you go to my website and read what Steven Greer has written in light of the everything going around now about Planet X. It's called "Cosmic Deception: Let the Citizen Beware." And that certainly is yet another way of looking at either an alien invasion or the Planet X scenario. Either way, Wildcard Line, you're on the air. Good morning. Hello.

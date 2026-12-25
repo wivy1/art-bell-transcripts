@@ -269,7 +269,7 @@ Flu effect. You know, I think we do have to keep it in perspective. I think last
 Right.
 
 [00:28:43] Art Bell:  
-Twenty thousand people. Now, I'm not in any way lessening the horrible nature of the anthrax attacks and the one death we've had so far and the illness so far, but it should be put in perspective in terms of risk versus how much we go. Oh my God! Panic! Panic! You know?
+20,000 people. Now, I'm not in any way lessening the horrible nature of the anthrax attacks and the one death we've had so far and the illness so far, but it should be put in perspective in terms of risk versus how much we go. Oh my God! Panic! Panic! You know?
 
 [00:28:59] Caller 5 (Rich):  
 Yeah, exactly. I'm not afraid of the anthrax. I'm more of afraid of explosions and explosives and dirty nukes myself.

@@ -1928,10 +1928,10 @@ Hello.
 Hello.
 
 [02:40:38] Caller 11:  
-Yes, Professor Munson. I want to find out something. Just hypothetically, if we have a hundred thousand people, would we have to have a hundred thousand clones? And would we treat them as we do cattle?
+Yes, Professor Munson. I want to find out something. Just hypothetically, if we have 100,000 people, would we have to have a hundred thousand clones? And would we treat them as we do cattle?
 
 [02:40:53] Art Bell:  
-Hold it, sir. Back up. If you have a hundred thousand people, you mean that needs something?
+Hold it, sir. Back up. If you have 100,000 people, you mean that needs something?
 
 [02:41:00] Caller 11:  
 Yes.

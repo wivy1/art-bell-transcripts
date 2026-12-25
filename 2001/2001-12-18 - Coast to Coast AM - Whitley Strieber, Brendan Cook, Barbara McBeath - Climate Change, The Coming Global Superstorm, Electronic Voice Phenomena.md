@@ -1227,7 +1227,7 @@ And this one, it's a very gruff voice. Barbara?
 I had just said to GIS member Barry, maybe it should sit on your lap, referring to a ghost.
 
 [01:34:55] Brendan Cook:  
-And this voice comes in, is probably ten seconds after she had said this, and says, "He died up here."
+And this voice comes in, is probably 10 seconds after she had said this, and says, "He died up here."
 
 [01:35:02] Art Bell:  
 He died up here.

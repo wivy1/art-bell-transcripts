@@ -134,7 +134,7 @@ They haven't had one.
 Yeah, but according to you, they still don't have one.
 
 [00:15:46] Gary North:  
-Yeah, they don't because of the interconnections problem. But then, how many people know that? Most people are looking for a piece of good news that they can grab onto in order to say, if this one item is compliant, then probably they're going to fix all the rest of it, and then they can forget about it. And that's what people want to do with this project: is forget about it. And of course, the difficulty is it's not just us; it's the whole world because the entire world has been computerized in the last forty years.
+Yeah, they don't because of the interconnections problem. But then, how many people know that? Most people are looking for a piece of good news that they can grab onto in order to say, if this one item is compliant, then probably they're going to fix all the rest of it, and then they can forget about it. And that's what people want to do with this project: is forget about it. And of course, the difficulty is it's not just us; it's the whole world because the entire world has been computerized in the last 40 years.
 
 [00:16:20] Art Bell:  
 Can you update us on what you know about not just our compliance, but oh, the Japanese, the Germans, the other important industrialized nations, Great Britain, other countries, and then on down to third world countries. What sort of stage of compliance is it like worldwide now?

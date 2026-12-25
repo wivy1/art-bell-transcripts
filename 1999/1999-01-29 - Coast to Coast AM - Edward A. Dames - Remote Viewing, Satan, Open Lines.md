@@ -788,7 +788,7 @@ Charged about five thousand dollars,
 About five thousand bucks. Yeah, I know, and there was such a long waiting list you couldn't get in anyway, and so Ed about a year ago dropped the bomb by releasing these tapes, which will teach you to remote view
 
 [01:38:20] Edward A. Dames:  
-More effectively than the intensive course because there was so much to learn in the intensive course. It was information overload. It was only ten days, and the tapes that we recommend that that both module one and two people take four months to absorb to work. Then and that's how long you can spread the training out. So our tape trainees, ironically, have become better than our intensive course graduates.
+More effectively than the intensive course because there was so much to learn in the intensive course. It was information overload. It was only 10 days, and the tapes that we recommend that that both module one and two people take four months to absorb to work. Then and that's how long you can spread the training out. So our tape trainees, ironically, have become better than our intensive course graduates.
 
 [01:38:45] Art Bell:  
 And we're going to talk a little bit about what it's like to have that many remote viewers out there. Now there are quite a few. What is the phone number people can call for the?
@@ -1259,7 +1259,7 @@ And as it goes on, it actually gets even better. So, one of these days, we'll so
 Listen, I think I should read you this, and I have some independent verification of it, because my network is in Oregon. See if this resonates with you in Oregon. All right, maybe it's not even true, but I think it is. Art wanted to let you and maybe all the listeners know there is a very strong virus hitting people in Oregon. The symptoms begin with a vague feeling of uneasiness and disorientation, then rapidly go to vomiting and diarrhea. A college student at one of our universities and several of her friends have caught it. One very healthy young person nearly died before she was hospitalized. This isn't anything to mess with. Within 24 hours, a person suffering this will be severely dehydrated and possibly incoherent. Like the flu wasn't bad enough, so we've got some interesting things percolating right along. Apparently, just from nature, Ed. Much less what anybody may be cooking up in a lab for us somewhere. And that you know that goes back to the stories I was doing earlier about the thousands of birds falling out of the sky, about the death of mammals that are beginning to get higher and higher in the chain. And we sort of listen to all this on a daily basis. It doesn't exactly quite sink in, but it's happening all around us. Anyway, Ed, everything we should know about Satan. We should try and fit into this half hour because I want to go to the phones. But about your experience, for example, how many times you did this over, what period of time? Five weeks. Five weeks. How many times did you get that close in those set sessions? And how long did it take you to get where you wanted to go, in terms of information or presence?
 
 [02:50:37] Edward A. Dames:  
-Each remote viewing session is about forty-five minutes. That's what we teach, and that's what we do, even as experts. No more than an hour.
+Each remote viewing session is about 45 minutes. That's what we teach, and that's what we do, even as experts. No more than an hour.
 
 [02:50:47] Art Bell:  
 And even alone, you adhere to that yourself.
@@ -1730,7 +1730,7 @@ Right.
 It's a big operation. We have ten thousand students. I teach advanced skills on the internet, and that's I teach that for free. And it we have a lot of students, a lot of tape trainees.
 
 [03:49:43] Art Bell:  
-Ten thousand people remote viewing. At one time, there was perhaps a core of remote viewers, of which you were one in our military, and maybe the Soviets, and who knows who else. But not many could probably
+10,000 people remote viewing. At one time, there was perhaps a core of remote viewers, of which you were one in our military, and maybe the Soviets, and who knows who else. But not many could probably
 
 [03:49:56] Edward A. Dames:  
 Actually. We do know who else. There were, as far as organized military teams, there were the Soviets. The Chinese had a small effort. It's a little bit larger now, and in fact, the Chinese are the only ones doing it now.
@@ -1739,7 +1739,7 @@ Actually. We do know who else. There were, as far as organized military teams, t
 All right, but my question was going here, Ed, and it is now that we know of there are ten thousand plus remote viewers out there. Have you come to any conclusions at all about the impact of that many people doing what once only a few were doing? Is there any impact or any change at all?
 
 [03:50:36] Edward A. Dames:  
-No, not yet. What's happening? I've paid attention to this with a lot of care. They individuals are doing and acting the same way I did and acted fifteen years ago when I learned this for the first time. They're still in awe. They are still to look at the things that they want to do, look at, and it isn't. I don't see any big effect yet at the conscious level, at an unconscious level, there's some something going on, but it hasn't broken through yet, objectively, to consciously, so that I can say, yes, this is happening here.
+No, not yet. What's happening? I've paid attention to this with a lot of care. They individuals are doing and acting the same way I did and acted 15 years ago when I learned this for the first time. They're still in awe. They are still to look at the things that they want to do, look at, and it isn't. I don't see any big effect yet at the conscious level, at an unconscious level, there's some something going on, but it hasn't broken through yet, objectively, to consciously, so that I can say, yes, this is happening here.
 
 [03:51:19] Art Bell:  
 All right.

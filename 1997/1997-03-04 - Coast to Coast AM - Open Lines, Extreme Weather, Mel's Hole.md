@@ -282,7 +282,7 @@ Yeah, but I was thinking if somebody's pulling a prank or something, it'd have t
 Yeah, that's a very good point. It's hard to imagine how much breakage was there.
 
 [00:19:07] Caller 3:  
-It's just a long crack, like it goes straight along with the pool, probably about four feet. That's a pretty
+It's just a long crack, like it goes straight along with the pool, probably about 4 feet. That's a pretty
 
 [00:19:14] Art Bell:  
 Serious crack.
@@ -561,7 +561,7 @@ And I worked at the planetarium here. I thought you just might want to know that
 I understand that beginning now, low on the horizon, it is visible in the evening. How does it look?
 
 [00:29:24] Caller 7 (Patrick):  
-Well, it's certainly a lot better in the morning sky. It's a lot darker then, and it's certainly higher in the sky, about maybe 20 degrees in the morning versus about six degrees in the evening.
+Well, it's certainly a lot better in the morning sky. It's a lot darker then, and it's certainly higher in the sky, about maybe 20 degrees in the morning versus about 6 degrees in the evening.
 
 [00:29:33] Art Bell:  
 When will that substantially change? In other words, when will it get fairly high in the evening sky after dark?
@@ -1401,7 +1401,7 @@ I've got an amusing little story for you.
 Amuse me.
 
 [01:17:22] Caller 22 (Tim):  
-Saturday night at our meeting, while we were gathering just before the meeting, we had about a probably a five to one mix of club members to actual patrons of the bookstore, and someone in the club kind of said loudly to some of the other members, "Does anyone have any information on Mel's Hole?" And about ten people turned and looked at him like he was out of his mind. Who had no idea what he was talking about.
+Saturday night at our meeting, while we were gathering just before the meeting, we had about a probably a five to one mix of club members to actual patrons of the bookstore, and someone in the club kind of said loudly to some of the other members, "Does anyone have any information on Mel's Hole?" And about 10 people turned and looked at him like he was out of his mind. Who had no idea what he was talking about.
 
 [01:17:51] Art Bell:  
 I see.
@@ -1521,7 +1521,7 @@ Yeah, like did he take them out and put them on the end of the string?
 You've got it.
 
 [01:24:08] Caller 25:  
-Well, my back in early 1950s, my father owned a farm in Wisconsin, and he ran seven miles of baling twine down down a hole, pulled it back out, and about six miles and nine hundred feet of it was soaking wet. There was an underground river that was sucking the string down as fast as they could put it in.
+Well, my back in early 1950s, my father owned a farm in Wisconsin, and he ran 7 miles of baling twine down down a hole, pulled it back out, and about 6 miles and 900 feet of it was soaking wet. There was an underground river that was sucking the string down as fast as they could put it in.
 
 [01:24:32] Art Bell:  
 Sure, sure, I could see how that would happen. But no, Mel had that base covered.
@@ -2490,7 +2490,7 @@ About an hour to an hour and a half before your local sunrise.
 Okay.
 
 [02:00:08] Art Bell:  
-Go out and look east, and then look north just a little bit, and look up about twenty or thirty degrees in the sky, and there she'll be, bright and fuzzy, and that's the comet.
+Go out and look east, and then look north just a little bit, and look up about 20 or 30 degrees in the sky, and there she'll be, bright and fuzzy, and that's the comet.
 
 [02:00:22] Caller 38 (Jeff):  
 Bright and fuzzy, and I'll know when I see it.
@@ -3923,7 +3923,7 @@ Well, you know, I mean, the water's clean.
 Well, there's pop cans floating around in there. What else? You know, who knows what could be down in there?
 
 [02:46:37] Caller 58 (Peerless):  
-That wasn't too funny. But anyway, we went down, and the water level's about ten feet higher than the lake next to it.
+That wasn't too funny. But anyway, we went down, and the water level's about 10 feet higher than the lake next to it.
 
 [02:46:46] Art Bell:  
 Yeah.
@@ -4589,7 +4589,7 @@ Good morning, Art, from freezing North Dakota. Ah,
 Is it really cold?
 
 [03:04:01] Caller 66:  
-It's cold, about sixteen to twenty degrees below zero. And as we speak, I'm looking at Hale-Bopp.
+It's cold, about 16 to 20 degrees below zero. And as we speak, I'm looking at Hale-Bopp.
 
 [03:04:08] Caller 66:  
 Ah,
@@ -4904,7 +4904,7 @@ I know. Maybe we can try and retrain a little bit. First thing I got for you, I 
 Wow!
 
 [03:13:48] Caller 69 (Pat):  
-And the implications are remarkable with motors and generators and and some of these levitation devices and hey and Levitron. Look at Levitron. We'll get it up there three inches right now.
+And the implications are remarkable with motors and generators and and some of these levitation devices and hey and Levitron. Look at Levitron. We'll get it up there 3 inches right now.
 
 [03:14:00] Art Bell:  
 I was about to say another inch.

@@ -59,7 +59,7 @@ Yeah. We've been doing different enhanced versions with some computer extras.
 All right. So everybody who wants to see the enhanced versions, go now up to my website. Just go to the program material for tonight. You'll see Loren Coleman's name and the website will be there. Go over and take a look at the enhanced versions of these. They're incredible photographs, Loren.
 
 [00:13:44] Loren Coleman:  
-Yes, they are. I mean, what's really remarkable, and like I was telling you earlier today, when we talked about this, is when I wrote the book *Mysterious America* and talked about how the really history of the skunk ape has changed in the last twenty years.
+Yes, they are. I mean, what's really remarkable, and like I was telling you earlier today, when we talked about this, is when I wrote the book *Mysterious America* and talked about how the really history of the skunk ape has changed in the last 20 years.
 
 [00:13:59] Art Bell:  
 Wait, slow down already. Okay. What the hell's a skunk ape?
@@ -932,7 +932,7 @@ And this creature became obvious as it seemed to be literally pushing itself alo
 Remember, folks, these are trained observers now, and this is on a ranch that was purchased by Mr. Bigelow because of all the odd things going on at the ranch. And so to observe something like this is incredible. They didn't happen to have any electromagnetic sensing gear with them, did they?
 
 [02:04:07] Colm Kelleher:  
-Well, they did actually, and they plucked up the courage after about 10 minutes to go down to the exact spot because in the meantime, after the creature had vanished into the night, this was about a six-foot creature looked like totally black. Had crawled out of this three-dimensional structure in the air, and then immediately afterwards it started collapsing in on itself. So ten minutes later it was completely gone. The light was gone. Now the guy who was taking the photographs could only see a dull yellow four-foot diameter light, whereas the guy with the infrared night vision binoculars could see all of the action happening. So they went down. They used these portable detectors to look for electric fields, magnetic fields, microwave radiation, radio waves, and you know the electromagnetic, the usual cast of characters. Nothing was registering except it was a very pungent odor of sulfur in the air, sulfur, sulfurous type odor, and that eventually dissipated. But they looked for tracks, they looked for any physical evidence of what they had just seen, and there was none except the smell.
+Well, they did actually, and they plucked up the courage after about 10 minutes to go down to the exact spot because in the meantime, after the creature had vanished into the night, this was about a six-foot creature looked like totally black. Had crawled out of this three-dimensional structure in the air, and then immediately afterwards it started collapsing in on itself. So 10 minutes later it was completely gone. The light was gone. Now the guy who was taking the photographs could only see a dull yellow four-foot diameter light, whereas the guy with the infrared night vision binoculars could see all of the action happening. So they went down. They used these portable detectors to look for electric fields, magnetic fields, microwave radiation, radio waves, and you know the electromagnetic, the usual cast of characters. Nothing was registering except it was a very pungent odor of sulfur in the air, sulfur, sulfurous type odor, and that eventually dissipated. But they looked for tracks, they looked for any physical evidence of what they had just seen, and there was none except the smell.
 
 [02:05:34] Art Bell:  
 Well, you know, again going back to what this MRI tech told me, I don't know why it blew me away so, except that I guess I remember back to the Philadelphia experiment descriptions of electromagnetics being used, and electromagnetics are just sort of interesting because we don't fully understand what extremely strong electromagnetic fields do to the human body, to the brain, or what they might even do in terms of.
@@ -1691,7 +1691,7 @@ This is Reba calling from Colville.
 Hello, Reba.
 
 [03:09:23] Caller 6 (Reba):  
-And I'm calling because my prediction is something that I've seen for the last seventeen years, and that is that there will be a devastating earthquake. I know it will be Seattle area, but I believe it will be the entire West Coast and this spring, and it will be on a in the morning, on a bright, beautiful, sunny day.
+And I'm calling because my prediction is something that I've seen for the last 17 years, and that is that there will be a devastating earthquake. I know it will be Seattle area, but I believe it will be the entire West Coast and this spring, and it will be on a in the morning, on a bright, beautiful, sunny day.
 
 [03:09:44] Art Bell:  
 Wow. Anything that would be in the Seattle area and would affect the entire West. Well, I don't know how much of Seattle would be left.
@@ -2192,7 +2192,7 @@ I think it'd be neat to have like on the A and E or one of the channels, like a 
 Well, you oughta—
 
 [03:26:23] Caller 11:  
-They run the old ones over and over for the last ten years.
+They run the old ones over and over for the last 10 years.
 
 [03:26:24] Art Bell:  
 I know. I know, but check out the History Channel; they're doing a big one.

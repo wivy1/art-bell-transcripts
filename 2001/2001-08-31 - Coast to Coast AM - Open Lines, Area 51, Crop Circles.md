@@ -2557,7 +2557,7 @@ Yep.
 I mean, it's just part of the disclosure that's that Richard Hoagland has been talking about.
 
 [02:02:55] Art Bell:  
-Yeah, but for such a you know a large story, something they would take away ten minutes of airtime for even in the middle of the day to not repeat it, I thought a little odd. On my Area 51 government worker line, you are on the air. Hello.
+Yeah, but for such a you know a large story, something they would take away 10 minutes of airtime for even in the middle of the day to not repeat it, I thought a little odd. On my Area 51 government worker line, you are on the air. Hello.
 
 [02:03:10] Caller 37:  
 Hi. How are you? I'm.

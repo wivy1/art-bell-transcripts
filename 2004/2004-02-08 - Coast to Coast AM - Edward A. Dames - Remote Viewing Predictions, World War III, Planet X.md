@@ -2015,7 +2015,7 @@ Cut in ephemeral media purposely, so they appear to be. They appear to have seve
 Neither can anybody else, Ed. The two almost intractable mysteries really are crop circles and animal mutilations.
 
 [02:25:17] Edward A. Dames:  
-I am going to go to my grave not understanding animal mutilations. I've pulled my hair out for twenty years on that one. I don't care how skilled I am or a team is on remote.
+I am going to go to my grave not understanding animal mutilations. I've pulled my hair out for 20 years on that one. I don't care how skilled I am or a team is on remote.
 
 [02:25:27] Art Bell:  
 Well, now why do you think a problem like that, a mystery of that magnitude, would be so intractable from a remote viewing point of view. What is it you're running up against? Some brick wall?

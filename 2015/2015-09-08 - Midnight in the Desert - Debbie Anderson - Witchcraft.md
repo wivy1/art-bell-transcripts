@@ -20,7 +20,7 @@ Yes.
 Wow.
 
 [00:06:39] Debbie Anderson:  
-Yes, my husband and I have been listening to you since we started dating, and it was twenty-four years ago.
+Yes, my husband and I have been listening to you since we started dating, and it was 24 years ago.
 
 [00:06:47] Art Bell:  
 People are always doing this, reminding me. Okay, Debbie. So, geez, so much to ask you. I'm going to start with a question. Actually, I think that comes by computer. Please ask Debbie the difference between a Wiccan and a witch. Supposedly, there is a difference, denied by some and acknowledged by others. Will be interesting to hear. Wiccans are into earth magic, and witches are spellcasters. I'm sorry, Wiccans are into earth magic. It says, and witches are in are spellcasters and plus earth magic. Is that right or wrong?
@@ -1510,7 +1510,7 @@ Goddess.
 I think you must have heard Mister Butch, who is my familiar and my dear wonderful kitty.
 
 [01:35:51] Caller 10 (Brad):  
-Ah yes, okay. That's good. Because that was I was sitting here scratching my head and saying "boss," but but anyway, I have seen a lot of the chat traffic tonight, and yes, there have been trolls. But I just want to let some of the others know that I am also a practicing witch. I just about knocked over one of my cauldrons trying to get my headphones, and I at first thought, "Okay, real witch, you know, do the air quotes." Okay, and as far as I have listened tonight, it sets well with my with with the heart of souls. I've been practicing for about twenty five years as a pagan, and I would assume that you would qualify yourself as a pagan.
+Ah yes, okay. That's good. Because that was I was sitting here scratching my head and saying "boss," but but anyway, I have seen a lot of the chat traffic tonight, and yes, there have been trolls. But I just want to let some of the others know that I am also a practicing witch. I just about knocked over one of my cauldrons trying to get my headphones, and I at first thought, "Okay, real witch, you know, do the air quotes." Okay, and as far as I have listened tonight, it sets well with my with with the heart of souls. I've been practicing for about 25 years as a pagan, and I would assume that you would qualify yourself as a pagan.
 
 [01:36:51] Debbie Anderson:  
 Well, certainly, witches are pagans. Yes.

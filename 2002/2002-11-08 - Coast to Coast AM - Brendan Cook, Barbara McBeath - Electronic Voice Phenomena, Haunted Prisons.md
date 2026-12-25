@@ -1094,7 +1094,7 @@ These guys are so funny.
 I appear, and this was recorded near a death house, or immediately adjacent to a death chamber, an execution chamber. That would be a pretty wild place, it seems to me, to think about going to record anything. Would be a prison, and then, of course, if that prison was one that did executions, I mean that's really going the extra mile, the extra green mile.
 
 [01:20:56] Brendan Cook:  
-The thing is, I mean, if mental anguish and mental suffering and unresolved issues is what causes someone to stay behind. What better place than a prison? I mean, to go to, especially a prison that was in operation for a long time, where people have had a chance to be institutionalized and have been incarcerated for forty years and have literally somewhat gone insane.
+The thing is, I mean, if mental anguish and mental suffering and unresolved issues is what causes someone to stay behind. What better place than a prison? I mean, to go to, especially a prison that was in operation for a long time, where people have had a chance to be institutionalized and have been incarcerated for 40 years and have literally somewhat gone insane.
 
 [01:21:19] Art Bell:  
 Well, two things here. One, I have heard that long-term prisoners who have been, you know, in prison for life, who are suddenly or unexpectedly given an opportunity to get out, cannot handle the freedom and do not want to be out, and if necessary, will commit another crime to get back in again.
@@ -1772,7 +1772,7 @@ I think well, anything is possible. But the places that we go have reported haun
 Are do you think there are more hauntings going on now, more than ever? Fewer hauntings. In other words, you get requests from people, right? Help me out. Come check this out. Do this. Do that. Do you think hauntings are increasing? That they've always been at an even pace, or what?
 
 [02:01:59] Brendan Cook:  
-You know, actually, I think it's much more acceptable now to talk about it. Whereas before, you know, even ten years ago, it wasn't. There was such a stigma about it, and especially in America, it's something that people don't want to talk about until just recently, and I think that's why it seems like there are more hauntings taking place now. Not necessarily that there are more, but people want to talk about it more.
+You know, actually, I think it's much more acceptable now to talk about it. Whereas before, you know, even 10 years ago, it wasn't. There was such a stigma about it, and especially in America, it's something that people don't want to talk about until just recently, and I think that's why it seems like there are more hauntings taking place now. Not necessarily that there are more, but people want to talk about it more.
 
 [02:02:27] Art Bell:  
 Why do you think that might be?

@@ -1364,7 +1364,7 @@ Yes, they can.
 All right. Oh, how big is it?
 
 [01:45:15] Lori Toye:  
-Well, the I AM America Map is roughly three feet by two feet. It's full color. It's printed on a cardboard stock. It's a heavier stock.
+Well, the I AM America Map is roughly 3 feet by 2 feet. It's full color. It's printed on a cardboard stock. It's a heavier stock.
 
 [01:45:24] Art Bell:  
 Right.
@@ -1394,7 +1394,7 @@ Yes, hi. Roger from Chicago.
 Hello, Roger.
 
 [01:46:23] Caller 6 (Roger):  
-I have the impression through scientific research that the only difference between present day and an ice age is four degrees overall average Earth's temperature. Is that correct?
+I have the impression through scientific research that the only difference between present day and an ice age is 4 degrees overall average Earth's temperature. Is that correct?
 
 [01:46:36] Lori Toye:  
 Boy, I don't know. I I wouldn't know how to answer that.

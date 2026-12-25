@@ -2121,7 +2121,7 @@ No, it didn't appear like it was rotating or moving across the sky.
 How long were you looking at it?
 
 [02:22:33] Caller 4:  
-Oh, probably about ten minutes. I didn't. I did at the time. I didn't realize it was anything. I just thought, well, I could see one of these anytime. I didn't really, you know, I paid a little bit of attention to it, but didn't think it was a really big deal. But now-
+Oh, probably about 10 minutes. I didn't. I did at the time. I didn't realize it was anything. I just thought, well, I could see one of these anytime. I didn't really, you know, I paid a little bit of attention to it, but didn't think it was a really big deal. But now-
 
 [02:22:46] Roy A. Tucker:  
 Were you having to move the telescope to keep up with it or something?
@@ -2889,7 +2889,7 @@ Concerning a crescent moon, which is caused, of course, by a round Earth casting
 Yes.
 
 [03:12:15] Caller 12 (Frank):  
-And then suddenly, in about ten days, you've got a perfectly straight line, and on one side of the moon and rounded on the other. What happened to the crescent? In other words, the Earth is still round, so why shouldn't it cast a crescent shape all the way until it gets to a full moon?
+And then suddenly, in about 10 days, you've got a perfectly straight line, and on one side of the moon and rounded on the other. What happened to the crescent? In other words, the Earth is still round, so why shouldn't it cast a crescent shape all the way until it gets to a full moon?
 
 [03:12:44] Roy A. Tucker:  
 Oh well, the only time you see the shadow of the Earth on the Moon is during a lunar eclipse, and you will see that the shadow of the Earth is round. It will be sort of always round under those circumstances. The phases of the Moon are caused by the fact that half of the Moon is lit up by the Sun, and the Moon is going around it. So a thin crescent Moon is because we're seeing the backside of the Moon that's the shadow of the rest of the Moon. Geometrically, the division between light and dark on the Moon is half of an ellipse. And if the Moon is between us and the Sun, we'll see this backside unlit part of the or we won't see it. We'll only see the lit up crescent part, and it's as the moon goes around us. When it's over to the side, essentially forming a 90-degree angle between us and the sun, we will see half of the moon's lit, illuminated surface, and we'll see a half moon. And then as it goes around us, and it's opposite in the sky from the sun, we'll see it entirely illuminated. We'll see all the fully illuminated part of the moon.

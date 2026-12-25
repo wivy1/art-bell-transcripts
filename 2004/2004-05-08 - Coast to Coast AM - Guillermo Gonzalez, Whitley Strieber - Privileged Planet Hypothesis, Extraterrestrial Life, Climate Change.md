@@ -1254,7 +1254,7 @@ Yeah, I've heard of CSICOP. Yeah.
 As a matter of fact, they just awarded Larry King the latest CSICOP award. I was given one a few years ago myself. I have it on the wall. I have it up there proudly, actually. Because they seem to be on, you know, the opposite spectrum, the exact opposite, almost to the debunker stage, in my opinion, where they're actively, you know, trying to throw monkey wrenches into anything anybody brings forward that would indicate otherwise. So
 
 [01:45:17] Guillermo Gonzalez:  
-Yeah, I'm not a big fan of CSICOP and the Skeptical Inquirer. I used to subscribe to their magazine about ten years ago, but in my opinion, they're one-sided skeptics. In my personal opinion.
+Yeah, I'm not a big fan of CSICOP and the Skeptical Inquirer. I used to subscribe to their magazine about 10 years ago, but in my opinion, they're one-sided skeptics. In my personal opinion.
 
 [01:45:32] Art Bell:  
 Okay, is there anything else that we should be getting in here before we go to some phone calls with respect to what you believe and your book?

@@ -326,7 +326,7 @@ Remember Kohoutek?
 Ah, y'all, of course.
 
 [00:42:44] Chuck Shramek:  
-They made made a big thing of that because that was found seven months out. Most comets are found three or four. Kohoutek was seven. Hale-Bopp was twenty months out there, and and I knew from the start something from the start just kind of drew me to this comet to find out all I could and image it. I've been out there every clear night that I can for a couple of months now, taking pictures of it.
+They made made a big thing of that because that was found seven months out. Most comets are found three or four. Kohoutek was seven. Hale-Bopp was 20 months out there, and and I knew from the start something from the start just kind of drew me to this comet to find out all I could and image it. I've been out there every clear night that I can for a couple of months now, taking pictures of it.
 
 [00:43:08] Art Bell:  
 All right. Well, my guest, Professor Courtney Brown, is going to have a lot to say about Hale-Bopp, and this is sort of a setup for that. You have just taken a photograph. When did you take it tonight?

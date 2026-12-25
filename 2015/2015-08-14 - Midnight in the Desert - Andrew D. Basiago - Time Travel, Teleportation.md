@@ -521,7 +521,7 @@ In the densely populated areas of New York City, one would never expect to find 
 But it's starting to sound pretty darn real to me, Andrew. I get these wormhole messages, and here is one. Apparently, all this began to gather intel, but at some point, you began to have vacations, essentially in time, and in person history lessons. I might add. This person says you had a great story about being given a second summer when you were a child because the program you were in, the hard work, took a whole summer away from you. Is that true?
 
 [01:14:12] Andrew D. Basiago:  
-Actually, they gave me extra summers. Let me explain how that was done, and this has been going on in the U.S. intelligence community, presumably now for forty five years. What was what happened in the summer of 1970? We were just going back and forth in real time, utilizing the Tesla teleporter at Curtiss-Wright, and then the one at Sandia to get back to the East Coast, back to the tarmac at Curtiss-Wright. But then, in the summer of '71, the summer of 1973 accessed from the fall of '71, and then the summer of '72, we teleported from New Jersey to New Mexico, spent an entire summer there, and then they set the device so that when we teleported back to the East Coast, we arrived about an hour after we had originally left, even though we had spent the entire summer in New Mexico. So I'm about nine months older biologically than my ostensible chronological age established historically, because I was slipstreamed for those three summers.
+Actually, they gave me extra summers. Let me explain how that was done, and this has been going on in the U.S. intelligence community, presumably now for 45 years. What was what happened in the summer of 1970? We were just going back and forth in real time, utilizing the Tesla teleporter at Curtiss-Wright, and then the one at Sandia to get back to the East Coast, back to the tarmac at Curtiss-Wright. But then, in the summer of '71, the summer of 1973 accessed from the fall of '71, and then the summer of '72, we teleported from New Jersey to New Mexico, spent an entire summer there, and then they set the device so that when we teleported back to the East Coast, we arrived about an hour after we had originally left, even though we had spent the entire summer in New Mexico. So I'm about nine months older biologically than my ostensible chronological age established historically, because I was slipstreamed for those three summers.
 
 [01:15:14] Art Bell:  
 All right, I would like to ask about your trip back to Arizona. You said back to the dinosaurs. I mean, really, what was Arizona like then?
@@ -593,7 +593,7 @@ Well,
 Motion picture?
 
 [01:24:36] Andrew D. Basiago:  
-This is what. Well, hold on. This is what Con- Well, I was. I've held off on completing my book and seeking, selling my movie rights or producing my story for fifteen years. So I think I've earned my props in terms of not privateering. But imagine,
+This is what. Well, hold on. This is what Con- Well, I was. I've held off on completing my book and seeking, selling my movie rights or producing my story for 15 years. So I think I've earned my props in terms of not privateering. But imagine,
 
 [01:24:49] Art Bell:  
 Oh, you've earned your props tonight, right here. You've earned your props. Don't worry about that. This story is told in a way that is very, very believable. I'm just saying people might look at it that way, Andrew, that you're going to write a book, perhaps have a movie, and they'll look at that as motivation.

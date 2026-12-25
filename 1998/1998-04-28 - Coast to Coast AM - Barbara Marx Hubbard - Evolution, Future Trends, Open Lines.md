@@ -911,7 +911,7 @@ Oh, I'd love to respond, Art. The problem with your belief, Art, and Barbara's, 
 You know, Jesus said, "You will do the works that I do, and greater works than these shall you do in the fullness of time." Now, I believe Jesus came to reveal to us the potentiality of all of us.
 
 [01:19:38] Caller 3 (John):  
-Jesus came to reveal, Barbara, to you that He is God Almighty. That's what He came down for and died on the cross for you two thousand years ago. For
+Jesus came to reveal, Barbara, to you that He is God Almighty. That's what He came down for and died on the cross for you 2,000 years ago. For
 
 [01:19:47] Barbara Marx Hubbard:  
 Thank you.
@@ -941,7 +941,7 @@ Ah, you can have some more calls. You very much. Okay,
 I'll take another half hour. Then I need to go to sleep.
 
 [01:20:31] Art Bell:  
-You got it. Thirty minutes of more call, more calls coming up. Thank you. Stay right there. Barbara Marx Hubbard is my guest. Fascinating woman. Fascinating discussion. You put us both in the same category. All right, this is Coast to Coast AM. I'm Art Bell.
+You got it. 30 minutes of more call, more calls coming up. Thank you. Stay right there. Barbara Marx Hubbard is my guest. Fascinating woman. Fascinating discussion. You put us both in the same category. All right, this is Coast to Coast AM. I'm Art Bell.
 
 [01:21:05] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. Coast to Coast AM with Art Bell. Now, here again is Art.
@@ -950,10 +950,10 @@ If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area cod
 Once again, here I am. My guest is Barbara Marx Hubbard, and she'll be right back to take more of your calls for at least thirty more minutes.
 
 [01:22:16] Art Bell:  
-If you listen carefully to the words about it, sort of fits right in with what we're talking about this morning. Good morning. I'm Art Bell. All right. Very quickly, Barbara, a fax. Barbara, the last two thousand years of recorded human history is the best indicator of the path that mankind is following. If the world was going to embark on this happy global consciousness, it would have happened a millennium ago. The world grows more divided and complicated every day. Comments?
+If you listen carefully to the words about it, sort of fits right in with what we're talking about this morning. Good morning. I'm Art Bell. All right. Very quickly, Barbara, a fax. Barbara, the last 2,000 years of recorded human history is the best indicator of the path that mankind is following. If the world was going to embark on this happy global consciousness, it would have happened a millennium ago. The world grows more divided and complicated every day. Comments?
 
 [01:22:46] Barbara Marx Hubbard:  
-Well, I think that it certainly is growing more complex, but on the other hand, I don't think it's growing more divided. I think that there's far more connection on a planetary scale than ever existed two thousand years ago. I mean, we now know that our environments are linked, our defense systems are linked, our communication systems are linked. Despite ourselves, we're being integrated into one whole living system, and in that system, there's a lot pain, but the fact is, we're feeling the whole pain of the whole body. If a child is starving in Somalia, we feel it. If there's a war in Iraq, it's in our living room. This has never existed before.
+Well, I think that it certainly is growing more complex, but on the other hand, I don't think it's growing more divided. I think that there's far more connection on a planetary scale than ever existed 2,000 years ago. I mean, we now know that our environments are linked, our defense systems are linked, our communication systems are linked. Despite ourselves, we're being integrated into one whole living system, and in that system, there's a lot pain, but the fact is, we're feeling the whole pain of the whole body. If a child is starving in Somalia, we feel it. If there's a war in Iraq, it's in our living room. This has never existed before.
 
 [01:23:29] Art Bell:  
 Okay, back to the lines. First time caller line. You're on the air with Barbara Marx Hubbard. Where are you, please?

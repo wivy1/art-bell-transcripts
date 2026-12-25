@@ -1775,7 +1775,7 @@ All right. Well, let's try David's question and ask you what time and day it is 
 Yeah, it's actually. We look at the clock. 6:40 in the evening. So you're about
 
 [02:40:54] David Hagberg:  
-Almost twelve hours out.
+Almost 12 hours out.
 
 [02:40:55] Art Bell:  
 Yeah. Well, but on what day?

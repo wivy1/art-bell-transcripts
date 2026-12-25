@@ -1439,7 +1439,7 @@ I started to say I've enjoyed this show, but that's that's kind of the wrong phr
 Garbage.
 
 [01:48:12] Caller 9:  
-Yeah, well, I I I didn't take any kind of hepatitis vaccinations. I I really have no idea how I contracted this. All I can say is, you know, in the last ten years, I mean, it is wreaked havoc. I'm I've lost two marriages basically because of the the debilitating effects of the virus. I was unable to work for probably a seven or eight year period. It was.
+Yeah, well, I I I didn't take any kind of hepatitis vaccinations. I I really have no idea how I contracted this. All I can say is, you know, in the last 10 years, I mean, it is wreaked havoc. I'm I've lost two marriages basically because of the the debilitating effects of the virus. I was unable to work for probably a seven or eight year period. It was.
 
 [01:48:36] Leonard G. Horowitz:  
 Did you take a polio vaccine when you were young?
@@ -1657,7 +1657,7 @@ So what we came up with was the casing to a drop light, like what you'd use to w
 Sure.
 
 [02:01:34] Rodney:  
-Okay, and we took the device out of its manufacturer's housing, put it in this, and just takes one of them to cover the cover the one wall of the room. The room is twelve by fourteen. The platform we have built is five foot by four foot, and that's where everything's trapped, right there. Actually, I mean.
+Okay, and we took the device out of its manufacturer's housing, put it in this, and just takes one of them to cover the cover the one wall of the room. The room is twelve by fourteen. The platform we have built is 5 foot by 4 foot, and that's where everything's trapped, right there. Actually, I mean.
 
 [02:01:55] Art Bell:  
 So it's a relatively small area where you trap it,
@@ -1699,7 +1699,7 @@ Well, she got up on the the platform that I've talked about, sat on the sofa, an
 Yes,
 
 [02:03:10] Rodney:  
-And it's like eight degrees colder in the center there.
+And it's like 8 degrees colder in the center there.
 
 [02:03:12] Art Bell:  
 Really,
@@ -1987,7 +1987,7 @@ Don't blame you. And and you've really got a constant since you put the thermome
 Right, seven
 
 [02:11:44] Art Bell:  
-To eight. Seven to eight degrees colder constantly.
+To eight. 7 to 8 degrees colder constantly.
 
 [02:11:46] Rodney:  
 Yes, either seven or eight. It hasn't been off seven or eight degrees difference since we first put it in. It hasn't been six, it hasn't been nine.
@@ -3090,7 +3090,7 @@ Yes, John, Pacifica, California.
 Hi, John.
 
 [02:42:55] Caller 23 (John):  
-Yes, I have some information for you. I'm a metaphysical consultant for last thirty years.
+Yes, I have some information for you. I'm a metaphysical consultant for last 30 years.
 
 [02:43:02] Art Bell:  
 All right, here's the kind of guy you need, Rodney.

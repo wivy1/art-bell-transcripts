@@ -143,7 +143,7 @@ But I know I swung as hard as I could. There was no holding back, and the branch
 But it was a serious blow. In other words, it wasn't like cracking an eggshell. It took a serious blow to do it.
 
 [00:21:27] Jonathan Reed:  
-No, I knocked the being down about four feet back.
+No, I knocked the being down about 4 feet back.
 
 [00:21:35] Art Bell:  
 Wow.
@@ -173,7 +173,7 @@ Terrible. I was emotionally in shock. I was going through terrible stress. I was
 At that point, did you reach down and ever touch this creature, trying to determine if it was a costume with a child underneath, or what did you do?
 
 [00:23:10] Jonathan Reed:  
-Well, I think I probably stood there and also I got very sick, very violently sick to my stomach. Within two or three feet of this, so I was close enough to see what I was looking at. I could see that this was not a costume or a mask.
+Well, I think I probably stood there and also I got very sick, very violently sick to my stomach. Within 2 or 3 feet of this, so I was close enough to see what I was looking at. I could see that this was not a costume or a mask.
 
 [00:23:31] Art Bell:  
 Is that what made you sick?
@@ -491,7 +491,7 @@ Approximately eight hours.
 Eight hours, huh?
 
 [01:05:53] Jonathan Reed:  
-Yes, I went the house and rested. Tried to rest, which was impossible. Tried to think of other things to get this out of my mind, but absolutely futile effort. Couldn't sleep more than about ten minutes without waking up. It felt like a living nightmare. Finally, I actually got dressed, thinking it would help me get tired, and walked back out to the garage and had to take another look.
+Yes, I went the house and rested. Tried to rest, which was impossible. Tried to think of other things to get this out of my mind, but absolutely futile effort. Couldn't sleep more than about 10 minutes without waking up. It felt like a living nightmare. Finally, I actually got dressed, thinking it would help me get tired, and walked back out to the garage and had to take another look.
 
 [01:06:27] Art Bell:  
 All right, and so did you actually remove it or just look at it in the freezer?
@@ -551,7 +551,7 @@ Yes, it was all seamless.
 Seamless. And you tried to cut into it, didn't you?
 
 [01:10:04] Jonathan Reed:  
-Yes, in a later examination with Gary, which we videotaped and audiotaped, we attempted to cut into the fabric, and I used an X-Acto knife and made an incision in the fabric about four to five inches, and within a second, it started to almost gelatinize and come together.
+Yes, in a later examination with Gary, which we videotaped and audiotaped, we attempted to cut into the fabric, and I used an X-Acto knife and made an incision in the fabric about 4 to 5 inches, and within a second, it started to almost gelatinize and come together.
 
 [01:10:33] Art Bell:  
 Sort of-
@@ -1031,7 +1031,7 @@ I'd like to know if it is what he saw. But I have heard and read this on the web
 Yep.
 
 [01:41:59] Jonathan Reed:  
-But it sure doesn't when you're about eight inches from it.
+But it sure doesn't when you're about 8 inches from it.
 
 [01:42:03] Art Bell:  
 Believe me, that I can fully understand.
@@ -1079,7 +1079,7 @@ No, it was a total of ten days.
 Oh, I thought you said three weeks.
 
 [01:43:36] Jonathan Reed:  
-No, it was ten days. Three days from the day we brought him home until I saw it move.
+No, it was 10 days. Three days from the day we brought him home until I saw it move.
 
 [01:43:42] Caller 3:  
 Yeah, and that still would have slowed down his metabolism, on him being able to regenerate himself.
@@ -1490,7 +1490,7 @@ Gary, as wonderful a guy as he is, sometimes will go off the deep end, and he wa
 How big was it?
 
 [02:09:03] Jonathan Reed:  
-It was approximately nine feet long, about two and a half to two and three quarters feet high, and about three and a half to four feet wide.
+It was approximately 9 feet long, about two and a half to two and three quarters feet high, and about three and a half to four feet wide.
 
 [02:09:14] Art Bell:  
 Have you seen the photographs, sir?

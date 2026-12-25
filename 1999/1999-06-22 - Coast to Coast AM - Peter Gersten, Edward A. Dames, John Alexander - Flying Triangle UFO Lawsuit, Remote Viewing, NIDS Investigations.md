@@ -1340,7 +1340,7 @@ In the context of what we're about to discuss.
 So $49.95, and you'll know, believe me. And then if you really want to go on and take the full course, the price then is pretty expensive, but not compared to what I mean. Remote viewing courses used to cost thousands of dollars. In fact, when I was on the air early with you and with other remote viewers, it was thousands of dollars. And so, the rest of the tapes, how much?
 
 [01:29:14] Edward A. Dames:  
-There are five training tapes, about ten hours of instruction, about four months of at-home training, and we include a free background tape called the Impossible Challenge, a history of the company, a cross section, and there's a $70-off sale on that. So the full price for six tapes is $249.95.
+There are five training tapes, about 10 hours of instruction, about four months of at-home training, and we include a free background tape called the Impossible Challenge, a history of the company, a cross section, and there's a $70-off sale on that. So the full price for six tapes is $249.95.
 
 [01:29:37] Art Bell:  
 Wow.

@@ -117,7 +117,7 @@ On my syndicated weekly program, I interviewed Ray Santilli from London.
 Great.
 
 [00:11:49] Art Bell:  
-Spent about thirty minutes with him, and I was sort of impressed with the guy because he makes he unabashedly will say he's coming at this from a commercial point of view. He's not a ufologist. He's a guy who's working on a film about Elvis Presley, for heaven's sake. Ran into the film, and I found you know his easy admission of all that to be credible. I don't blame him. That's not saying that the photos are real, but then he gave me permission, Linda, to publish those five photographs in my newsletter.
+Spent about 30 minutes with him, and I was sort of impressed with the guy because he makes he unabashedly will say he's coming at this from a commercial point of view. He's not a ufologist. He's a guy who's working on a film about Elvis Presley, for heaven's sake. Ran into the film, and I found you know his easy admission of all that to be credible. I don't blame him. That's not saying that the photos are real, but then he gave me permission, Linda, to publish those five photographs in my newsletter.
 
 [00:12:24] Linda Moulton Howe:  
 Right, that George Wingfield and I talked with our Dreamland audience about from Seattle.

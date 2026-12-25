@@ -233,7 +233,7 @@ And he's looking right down it.
 Oh, I can see that.
 
 [00:10:38] Richard C. Hoagland:  
-The tram lines are so cool because they give you reference points, and you can see now how big a tram line is. Remember, I said they were ten feet.
+The tram lines are so cool because they give you reference points, and you can see now how big a tram line is. Remember, I said they were 10 feet.
 
 [00:10:44] Art Bell:  
 Yep.
@@ -413,7 +413,7 @@ Well, why not? I mean, the whole SETI idea that you send a radio signal out and 
 That's true.
 
 [00:18:04] Richard C. Hoagland:  
-And so are they. So I got to thinking: the medium in this case is the biology. They're telling us in these glyphs, in these signals, in these complex geometries that we then went on to find were hyperdimensional and tetrahedral, and all the underpinnings of the math and science that I've been working on for about twenty years now. That is going to affect first the biology on planet Earth, and we are part of that ecosystem. The whole message here is: I think you cannot disconnect us from the ecosystem. There's a lot of environmentalists, a lot of greenies who are now saying that we're basically killing the Earth for the stupid stuff we're doing, the global warming and all that. Is a you know is the karmic backlash of the things we've done dumbly over the last hundred years? Well, if you were a bunch of extraterrestrials trying to impress on people that they're part of the fabric of life on the planet, maybe you'd send them a message in the life on the planet, so they get the message.
+And so are they. So I got to thinking: the medium in this case is the biology. They're telling us in these glyphs, in these signals, in these complex geometries that we then went on to find were hyperdimensional and tetrahedral, and all the underpinnings of the math and science that I've been working on for about 20 years now. That is going to affect first the biology on planet Earth, and we are part of that ecosystem. The whole message here is: I think you cannot disconnect us from the ecosystem. There's a lot of environmentalists, a lot of greenies who are now saying that we're basically killing the Earth for the stupid stuff we're doing, the global warming and all that. Is a you know is the karmic backlash of the things we've done dumbly over the last hundred years? Well, if you were a bunch of extraterrestrials trying to impress on people that they're part of the fabric of life on the planet, maybe you'd send them a message in the life on the planet, so they get the message.
 
 [00:19:03] Art Bell:  
 Well, from SETI's point of view, they want it returned the way they sent it.
@@ -545,7 +545,7 @@ Yes, yes. And I talked with Michael, and they are trying to call in to find out 
 Yes,
 
 [00:28:42] Richard C. Hoagland:  
-Because it's a defense establishment, and because the British are kind of sensitive about the whole crop glyph circle business for the last twenty years, it would be inconceivable that you had an army of radio telescope workers with nothing better to do out there making crop glyphs in their lunch hour. So I don't think that's a reasonable model. All right.
+Because it's a defense establishment, and because the British are kind of sensitive about the whole crop glyph circle business for the last 20 years, it would be inconceivable that you had an army of radio telescope workers with nothing better to do out there making crop glyphs in their lunch hour. So I don't think that's a reasonable model. All right.
 
 [00:29:00] Art Bell:  
 However, you would imagine they would have lots of security cameras pointed all over the place.
@@ -1031,7 +1031,7 @@ We were among our one particular one. We were with Colin Andrews and many of the
 Well, when you did get there, were there any signs that you saw of human activity that produced it?
 
 [00:53:52] Gregg Braden:  
-Absolutely not. We, you know, there were no. When you walk through those fields, I mean, even one person, a single time, you leave a path of broken stalks, there were no paths like that. And the stalks themselves within the glyphs are generally not broken. This is what's so interesting. They are gently bent at between a forty-five and a ninety-degree angle. They are not broken. They'll still grow. They'll still produce their fruit, and they are interwoven together. They are not simply lying down. They're actually woven together in a way that is just-it's amazing to be able to see it. The seeds from these glyphs are different. They have different properties from the seeds outside the glyphs for about ninety days after the glyph is formed. We no longer call them crop circles because they're so complex.
+Absolutely not. We, you know, there were no. When you walk through those fields, I mean, even one person, a single time, you leave a path of broken stalks, there were no paths like that. And the stalks themselves within the glyphs are generally not broken. This is what's so interesting. They are gently bent at between a forty-five and a ninety-degree angle. They are not broken. They'll still grow. They'll still produce their fruit, and they are interwoven together. They are not simply lying down. They're actually woven together in a way that is just-it's amazing to be able to see it. The seeds from these glyphs are different. They have different properties from the seeds outside the glyphs for about 90 days after the glyph is formed. We no longer call them crop circles because they're so complex.
 
 [00:54:45] Art Bell:  
 Yes,

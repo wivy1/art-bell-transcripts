@@ -50,7 +50,7 @@ Yep, I've done it.
 And when you do, what happens?
 
 [00:01:41] Robert McCallum:  
-Well, you can watch it go down for about ten feet, and then it just disappears into the darkness.
+Well, you can watch it go down for about 10 feet, and then it just disappears into the darkness.
 
 [00:01:49] Art Bell:  
 Has anybody that you're aware of ever tried to climb down into the hole?
@@ -68,7 +68,7 @@ Yeah. And I don't know how deep he went down. I think he went down about 35 feet
 Yeah, you couldn't go that deep, really.
 
 [00:02:09] Robert McCallum:  
-No, and it's I would imagine that that would be a pretty dangerous type of dive. I'm not a scuba diver, but he said that there's a shelf along the walls. It's about eight feet down into the water, and then it the hole gets smaller, but not you know so small that you couldn't swim down into it or sink a log into it. But it's-
+No, and it's I would imagine that that would be a pretty dangerous type of dive. I'm not a scuba diver, but he said that there's a shelf along the walls. It's about 8 feet down into the water, and then it the hole gets smaller, but not you know so small that you couldn't swim down into it or sink a log into it. But it's-
 
 [00:02:33] Art Bell:  
 Well, I wouldn't do that.
@@ -92,7 +92,7 @@ No dye came out in the lake adjacent to the hole.
 So it's. Yeah. How could that be?
 
 [00:03:17] Robert McCallum:  
-Well, I don't know, but dye did come out in Fan Lake, which is about, according to my official USGS map right here in front of me, is about two miles away. And it also came out in Quail Lake, which is about four miles away.
+Well, I don't know, but dye did come out in Fan Lake, which is about, according to my official USGS map right here in front of me, is about 2 miles away. And it also came out in Quail Lake, which is about four miles away.
 
 [00:03:34] Art Bell:  
 Oh wow!
@@ -278,7 +278,7 @@ Well, the logs floating on the top of it were rumored at one time to have had ta
 And what would that mean? Where?
 
 [00:09:51] Robert McCallum:  
-Well, the Priest River Logging Company, as far as I can tell, has never logged in that area, and the Priest River is approximately twenty miles from anywhere near the hole or the lake.
+Well, the Priest River Logging Company, as far as I can tell, has never logged in that area, and the Priest River is approximately 20 miles from anywhere near the hole or the lake.
 
 [00:10:03] Art Bell:  
 That's impossible. I mean, I guess maybe it-

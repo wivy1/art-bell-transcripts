@@ -2864,7 +2864,7 @@ So communicate with me privately by email or letter or something, okay?
 Okay.
 
 [03:04:03] Art Bell:  
-Thank you. I can't make any guarantees about that. I'm sorry. As a matter of fact, once again, let me remind you. I think tomorrow night I am calling a halt to the autographed book thing. If you want an autographed copy of either *The Quickening* or *The Brand New Art of Talk*, it's about to hit the bookstores. Can't get that in the bookstores yet. Matter of fact, it's like now or never. So, if I were you, I would say get through in the next twenty-four hours, or hang it up. The number is 1-800-864-7991. I do this about once a year. One time a year. The number is 1-800-864-7991.
+Thank you. I can't make any guarantees about that. I'm sorry. As a matter of fact, once again, let me remind you. I think tomorrow night I am calling a halt to the autographed book thing. If you want an autographed copy of either *The Quickening* or *The Brand New Art of Talk*, it's about to hit the bookstores. Can't get that in the bookstores yet. Matter of fact, it's like now or never. So, if I were you, I would say get through in the next 24 hours, or hang it up. The number is 1-800-864-7991. I do this about once a year. One time a year. The number is 1-800-864-7991.
 
 [03:05:05] Art Bell:  
 First time caller line, you're on the air. Hi.

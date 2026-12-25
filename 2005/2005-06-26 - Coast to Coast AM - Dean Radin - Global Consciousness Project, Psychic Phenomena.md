@@ -59,7 +59,7 @@ Thank you.
 I have had similar circumstances and understand quite well.
 
 [00:13:34] Art Bell:  
-The cat was a family member for fifteen years.
+The cat was a family member for 15 years.
 
 [00:13:36] Caller 2:  
 Yes, they are.
@@ -653,7 +653,7 @@ Well, I'm saying that you need to go ahead and say something because the hour is
 Oh, my dog, my little brown-eyed little love. I looked in her eyes about four different times. I've seen it.
 
 [00:38:50] Art Bell:  
-M.S. in electrical engineering, and a Ph.D. - so it's Doctor Radin - in psychology, both from the University of Illinois. For ten years, he conducted research on advanced telecommunication systems at AT&T Bell Labs, and GTE Laboratories. Then, for the majority of the last twenty years, he has investigated psychic phenomena, in academic and industrial positions. Dean served as a member of a classified research project investigating psychic phenomena, for the U.S. government, at SRI International, headed psi research programs in Silicon Valley for two scientific and industrial think tanks, has been senior scientist at the Institute of Noetic Sciences since 2001, and is also adjunct faculty at Sonoma State University in California. Dean's research has been featured in numerous magazines, and he's appeared on several radio and television programs. In addition, he is author of the book *The Conscious Universe*. Now, for those of you who would like something really creepy to do tonight as you listen to the program, I'll probably get in trouble for this, but go to Google and put in Princeton eggs. Like Princeton University, that's what it is, and then eggs. Princeton eggs. And if you can get to the actual website of the eggs themselves, and you don't think it's creepy? We're going to explain to you in a few moments exactly what it is you're seeing and hearing when you view the Princeton eggs on your computer. But it is a totally creepy, creepy experience. It creeps me out every time I do it, but I love it. So go ahead, go to Google and put in Princeton eggs, and then it'll kind of set the mood because you're going to hear it all explained here in a very few moments with Dean Radin. In all the years that I've been doing talk radio and this kind of talk radio, I've never found anything that I've been more interested, fascinated with, and in fact, sure of, than I have this whole consciousness thing. Dean Radin, welcome to the program.
+M.S. in electrical engineering, and a Ph.D. - so it's Doctor Radin - in psychology, both from the University of Illinois. For 10 years, he conducted research on advanced telecommunication systems at AT&T Bell Labs, and GTE Laboratories. Then, for the majority of the last twenty years, he has investigated psychic phenomena, in academic and industrial positions. Dean served as a member of a classified research project investigating psychic phenomena, for the U.S. government, at SRI International, headed psi research programs in Silicon Valley for two scientific and industrial think tanks, has been senior scientist at the Institute of Noetic Sciences since 2001, and is also adjunct faculty at Sonoma State University in California. Dean's research has been featured in numerous magazines, and he's appeared on several radio and television programs. In addition, he is author of the book *The Conscious Universe*. Now, for those of you who would like something really creepy to do tonight as you listen to the program, I'll probably get in trouble for this, but go to Google and put in Princeton eggs. Like Princeton University, that's what it is, and then eggs. Princeton eggs. And if you can get to the actual website of the eggs themselves, and you don't think it's creepy? We're going to explain to you in a few moments exactly what it is you're seeing and hearing when you view the Princeton eggs on your computer. But it is a totally creepy, creepy experience. It creeps me out every time I do it, but I love it. So go ahead, go to Google and put in Princeton eggs, and then it'll kind of set the mood because you're going to hear it all explained here in a very few moments with Dean Radin. In all the years that I've been doing talk radio and this kind of talk radio, I've never found anything that I've been more interested, fascinated with, and in fact, sure of, than I have this whole consciousness thing. Dean Radin, welcome to the program.
 
 [00:41:36] Dean Radin:  
 Thanks, Art.
@@ -1112,7 +1112,7 @@ You know, we face an interesting embarrassment here, in a sense. It's like an em
 Yes.
 
 [01:13:45] Dean Radin:  
-When the Institute of Noetic Sciences started out some thirty years ago, discussing consciousness in a serious way was considered the farthest fringe. It was like nuts to talk about consciousness.
+When the Institute of Noetic Sciences started out some 30 years ago, discussing consciousness in a serious way was considered the farthest fringe. It was like nuts to talk about consciousness.
 
 [01:13:58] Art Bell:  
 Absolutely.

@@ -616,7 +616,7 @@ And I'm just dumbfounded by that because the Great Pyramid is the oldest structu
 
 If we want to put it on tape, what kind of tape should we put it on? Should it be on VHS, Super VHS, should it be Betamax? Is it on quarter-inch tape, three-eighth-inch tape, half-inch tape, one-inch tape? At what speed is the tape running? Do you know that the average life expectancy of a piece of plastic tape is seven years? Sure. Is it 50 years for a piece of metal tape?
 
-How many lines to the inch are we talking about here? Are we talking standard television broadcast, 330 lines? Are we talking home broadcast, which is 220 lines, where we seem to lose resolution? Are we talking online super VHS, 440 lines? Are we talking super-high density? All of this took place in the last ten years.
+How many lines to the inch are we talking about here? Are we talking standard television broadcast, 330 lines? Are we talking home broadcast, which is 220 lines, where we seem to lose resolution? Are we talking online super VHS, 440 lines? Are we talking super-high density? All of this took place in the last 10 years.
 
 [00:57:17] Art Bell:  
 So, if you wanted to leave a message for the ages, you would roughly build the pyramid.
@@ -946,7 +946,7 @@ No, I suppose you- are we averaging here with leap years and such?
 [01:20:03] John Zajac:  
 Yeah. Well, either way, most people would say 365 and a quarter, which would be 365.25, and say that's pretty close, but not close enough. Because, you see, it wasn't until George Washington's time that we even adopted the Gregorian calendar, and the Gregorian calendar basically says, yep, you'll have a leap year every four years to make it come out right, but not exactly. So to make it come out exactly, we have a leap year every four years, except in years ending in double zero, except in years evenly divisible by 400, in which case we put it back in anyway.
 
-Bottom line is, the exact length of the Earth year is 365.24 days, something that the average citizen is not quite aware of, something that we didn't adopt throughout the world until roughly George Washington's time, two hundred years ago. Yet 4,614 years ago, built into the Great Pyramid, is this wonderful little thing called the exact length of the Earth day.
+Bottom line is, the exact length of the Earth year is 365.24 days, something that the average citizen is not quite aware of, something that we didn't adopt throughout the world until roughly George Washington's time, 200 years ago. Yet 4,614 years ago, built into the Great Pyramid, is this wonderful little thing called the exact length of the Earth day.
 
 We've also heard that the Great Pyramid points perfectly due north. That is not true. It is off by six minutes of arc. Now, each degree, you know, 260 degrees in a circle. You could break a circle down into 60 minutes, and it's off by six of those minutes. Okay.
 

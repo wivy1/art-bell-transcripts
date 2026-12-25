@@ -227,7 +227,7 @@ Yeah,
 it's just a fact.
 
 [00:27:54] Peter Davenport:  
-Yeah, that's right. Let me go, if you'd permit me. Let me play another cut that came in just this morning. This is from Milwaukee, Wisconsin, actually from Glendale. I haven't found it on a map yet, but I understand it's a suburb of Milwaukee, Wisconsin. This happened less than twenty-four hours ago, Art.
+Yeah, that's right. Let me go, if you'd permit me. Let me play another cut that came in just this morning. This is from Milwaukee, Wisconsin, actually from Glendale. I haven't found it on a map yet, but I understand it's a suburb of Milwaukee, Wisconsin. This happened less than 24 hours ago, Art.
 
 [00:28:16] Art Bell:  
 Oh,

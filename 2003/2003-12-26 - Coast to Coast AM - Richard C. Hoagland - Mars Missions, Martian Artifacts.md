@@ -2213,7 +2213,7 @@ Hello. Am I on?
 You are indeed.
 
 [02:15:25] Caller 2:  
-Oh, this is incredible. I've been trying to get on for ten years.
+Oh, this is incredible. I've been trying to get on for 10 years.
 
 [02:15:29] Art Bell:  
 That's incredible.

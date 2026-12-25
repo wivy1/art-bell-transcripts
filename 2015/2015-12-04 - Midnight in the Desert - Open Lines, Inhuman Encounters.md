@@ -1549,7 +1549,7 @@ Yeah, absolutely.
 Now there's something that are called fighting words. I get that, and I guess there's hate speech. I get that, but there's still this First Amendment saying you can say what you want. Now there's consequences.
 
 [01:32:15] Caller 16:  
-Sure, and nobody's saying that you can't say something, but I guess the issue is, you know, for example, Brandenburg v. Ohio, the case that really established this test of imminent lawless danger, is, or you know, came from a Brandenburg, the defendant was part of the KKK, and what the case upheld is the right to prosecute if someone is inciting action that is, you know, what the there has to be a high likelihood that it's going to cause somebody to cause harm to someone else. So if you're on a street and you have fifty people who have guns and you say-
+Sure, and nobody's saying that you can't say something, but I guess the issue is, you know, for example, Brandenburg v. Ohio, the case that really established this test of imminent lawless danger, is, or you know, came from a Brandenburg, the defendant was part of the KKK, and what the case upheld is the right to prosecute if someone is inciting action that is, you know, what the there has to be a high likelihood that it's going to cause somebody to cause harm to someone else. So if you're on a street and you have 50 people who have guns and you say-
 
 [01:32:48] Art Bell:  
 Yeah, I mean, look, the law there's a law against incite inciting to murder, right? Or

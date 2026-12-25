@@ -408,7 +408,7 @@ I can send you the study. There was a study. Oh yes. Study that was published re
 There are so many.
 
 [00:33:17] Gregg Braden:  
-Well, they can't really tell where one stops and another starts. There's a continuous rumble, which turns out to be the good news. The good news is there's a very gradual unleashing of these forces that are building beneath the crust. So the magnetic fields of the Earth are generated from the composite of this rotation. And what we're finding now is that 2,000 years ago, Earth's magnetic fields were at a peak, and 2,000 years ago they began to drop very quickly, and they've never looked back. They continue to decline, and again, this is a logarithmic; it's a geometric decline. And when I first began looking at this in the open literature, and I wondered just how much this decline-you know-we're talking about massive percentage points. Are we talking about a few tenths of a percent, or precisely what's happening? There's an organization in the Pacific Northwest that documents this precisely, this kind of information, and they just shared on a public broadcast earlier this year that if you were to look at a scale of one to ten, with ten being the highest magnetics that we've known on Earth for the last two thousand years, right now we're experiencing about a one to a one point five on a scale of one to ten. That's how much our magnetic fields have declined in the last two thousand.
+Well, they can't really tell where one stops and another starts. There's a continuous rumble, which turns out to be the good news. The good news is there's a very gradual unleashing of these forces that are building beneath the crust. So the magnetic fields of the Earth are generated from the composite of this rotation. And what we're finding now is that 2,000 years ago, Earth's magnetic fields were at a peak, and 2,000 years ago they began to drop very quickly, and they've never looked back. They continue to decline, and again, this is a logarithmic; it's a geometric decline. And when I first began looking at this in the open literature, and I wondered just how much this decline-you know-we're talking about massive percentage points. Are we talking about a few tenths of a percent, or precisely what's happening? There's an organization in the Pacific Northwest that documents this precisely, this kind of information, and they just shared on a public broadcast earlier this year that if you were to look at a scale of one to ten, with ten being the highest magnetics that we've known on Earth for the last 2,000 years, right now we're experiencing about a one to a one point five on a scale of one to ten. That's how much our magnetic fields have declined in the last two thousand.
 
 [00:34:49] Art Bell:  
 So you're talking specifically about the actual strength of the magnetic field?
@@ -441,10 +441,10 @@ And now it's 1997, and you're at a one to a one point five.
 A one to about a one to one point five, somewhere right around in there, which just astounded me when they shared that information.
 
 [00:35:22] Art Bell:  
-Now, if you were to graph that over the last two thousand years, what would the percentage of change be? Say in the last hundred compared to, you follow what I'm asking.
+Now, if you were to graph that over the last 2,000 years, what would the percentage of change be? Say in the last hundred compared to, you follow what I'm asking.
 
 [00:35:33] Gregg Braden:  
-Art, you are asking the perfect question because the magnetics appear to be falling faster. The more they fall, the faster they fall. In the last one hundred years, we've lost 6% of our magnetic field.
+Art, you are asking the perfect question because the magnetics appear to be falling faster. The more they fall, the faster they fall. In the last 100 years, we've lost 6% of our magnetic field.
 
 [00:35:47] Art Bell:  
 Wow.
@@ -642,7 +642,7 @@ That's contributing to it. And what's happening now within the last in August of
 Well, in fact, they have found some prostitutes in Africa who have been working and should have had AIDS a hundred times over, and I have heard the word immunity applied to them. I know they are studying them very carefully right now and trying to figure out how in the hell anybody could be immune to the AIDS virus. But I have heard the word used.
 
 [00:57:57] Gregg Braden:  
-Well, this is the we were told ten years ago, Art. Now we're going to use AIDS as an example. Now it's applying to cancers. It's applying to other things. We were told ten years ago the AIDS anyone testing positive for AIDS had a 100% mortality rate within approximately 14 years, give or take something around in there.
+Well, this is the we were told 10 years ago, Art. Now we're going to use AIDS as an example. Now it's applying to cancers. It's applying to other things. We were told 10 years ago the AIDS anyone testing positive for AIDS had a 100% mortality rate within approximately 14 years, give or take something around in there.
 
 [00:58:15] Art Bell:  
 Correct.
@@ -1463,7 +1463,7 @@ Here I am. Gregg Braden is my guest. He's a former earth scientist and aerospace
 Good to be here.
 
 [02:08:29] Art Bell:  
-Several little questions. Two points from Dean in Des Moines, Iowa. One, that the magnetic field goes to zero is assumed by geophysicists because that's how they can explain what they view as a reversing magnetic field. Two, there is evidence for fast magnetic field shifts in the geologic record. One lava field in Oregon showed a magnetic field rotation in relation to the lava field. The magnetic field changed in direction at the rate of six degrees per day for a period of ten days. In other words, there was a massive lava flow that lasted at least ten days, and the petrified magnetic field direction was changing at that rate during the flow.
+Several little questions. Two points from Dean in Des Moines, Iowa. One, that the magnetic field goes to zero is assumed by geophysicists because that's how they can explain what they view as a reversing magnetic field. Two, there is evidence for fast magnetic field shifts in the geologic record. One lava field in Oregon showed a magnetic field rotation in relation to the lava field. The magnetic field changed in direction at the rate of six degrees per day for a period of ten days. In other words, there was a massive lava flow that lasted at least 10 days, and the petrified magnetic field direction was changing at that rate during the flow.
 
 [02:09:17] Gregg Braden:  
 The story I read that same article and I believe it happened it was six degrees per day over eight days.
@@ -1619,7 +1619,7 @@ Yes.
 Is that going to that's going to come over a gradual period of time?
 
 [02:18:49] Gregg Braden:  
-You're living it right now. We stated earlier in the show, two thousand years ago we had the strongest magnetics that we have known in recorded human history. The magnetics have fallen consistently, and we're now at about a one to one point five on a scale of one to ten.
+You're living it right now. We stated earlier in the show, 2,000 years ago we had the strongest magnetics that we have known in recorded human history. The magnetics have fallen consistently, and we're now at about a one to one point five on a scale of one to ten.
 
 [02:19:09] Art Bell:  
 We were at a ten two thousand years ago. We're now at one to one point five, and the decrease has been exponential in say the last hundred years.

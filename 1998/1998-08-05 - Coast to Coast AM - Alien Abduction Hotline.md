@@ -508,7 +508,7 @@ And I was walking back from Sparks on a highway with all the four-legged and two
 Mm-hmm.
 
 [00:56:44] Caller 3 (Woody):  
-I was my whole body ached. I was sore from head to toe. I couldn't walk. Within about twelve hours of that, there was two suits knocking on my hotel door, that whisked me away in a car, and next thing I know, I was at Andrews Air Force Base.
+I was my whole body ached. I was sore from head to toe. I couldn't walk. Within about 12 hours of that, there was two suits knocking on my hotel door, that whisked me away in a car, and next thing I know, I was at Andrews Air Force Base.
 
 [00:57:08] Art Bell:  
 But why would you agree to allow yourself to be whisked anywhere?

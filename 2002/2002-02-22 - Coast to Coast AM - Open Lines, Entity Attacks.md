@@ -178,7 +178,7 @@ That well now? Let me understand. You said in front of you. Do you mean that it 
 Right. As I was coming down the highway, it was it just darted out like it wanted me to see it.
 
 [00:30:44] Art Bell:  
-Sixty miles an hour, huh?
+60 miles an hour, huh?
 
 [00:30:46] Caller 4 (Frank):  
 I was going about sixty. It must be going sixty or more.

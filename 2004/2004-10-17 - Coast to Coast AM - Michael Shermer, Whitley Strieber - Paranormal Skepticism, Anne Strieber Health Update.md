@@ -197,7 +197,7 @@ Wow.
 Yeah, wow is right.
 
 [00:25:41] Caller 4 (Linda):  
-That is amazing. Well, you know, I really have listened to your show for about ten years, and I really believe in the power of prayer. And my husband and I have been trying to have a baby, and I've had my first ovary removed, and most of my second one. And they said there's a chance there could still be a possibility, but I was just wanting to see if you could ask all the listeners to.
+That is amazing. Well, you know, I really have listened to your show for about 10 years, and I really believe in the power of prayer. And my husband and I have been trying to have a baby, and I've had my first ovary removed, and most of my second one. And they said there's a chance there could still be a possibility, but I was just wanting to see if you could ask all the listeners to.
 
 [00:26:13] Art Bell:  
 No, but you can.
@@ -971,7 +971,7 @@ Bible. The Bible has written all over it evidence of its human construction. It'
 What do you mean a committee that voted?
 
 [01:13:34] Michael Shermer:  
-Yeah, there was. Yeah. So you know, and the stories are very human. You know, they have written all over them the culture of the times. I mean, the laws of Deuteronomy and Leviticus, for example, are absurd. I mean, you know that adulterous women should be put to death. But gee, that's not something we would obey today. Disobedient children should be stoned to death. Come on, you know, and about not wearing certain clothing fabrics together, not eating certain kinds of foods. These were rules written for people four thousand years ago.
+Yeah, there was. Yeah. So you know, and the stories are very human. You know, they have written all over them the culture of the times. I mean, the laws of Deuteronomy and Leviticus, for example, are absurd. I mean, you know that adulterous women should be put to death. But gee, that's not something we would obey today. Disobedient children should be stoned to death. Come on, you know, and about not wearing certain clothing fabrics together, not eating certain kinds of foods. These were rules written for people 4,000 years ago.
 
 [01:14:11] Art Bell:  
 I'm not in favor of any of that in a very different context. But I don't know that that invalidates the whole Bible and the you know the fact that I mean you obviously then don't embrace the concept that Jesus walked on Earth as a man, huh?
@@ -1960,7 +1960,7 @@ So this is in one of this is one of those areas where there's still some mystery
 Oh, I'll say, I'm glad to hear you say that. There are things that you find mystifying about and well, what about the commonality of the experiences? I mean,
 
 [02:24:03] Michael Shermer:  
-Well, because our brains are all structured in the same way. They operate in the same neurotransmitter substances. They all have synapses, and the neurons talk to each other the same way. So, of course, we're going to have common experiences. You would expect that. And culture determines these things in large part. I mean, you know, I think the whole alien abduction experience, the whole phenomenon, is a cultural experience. It has to do with the fact that we live in the age of science and science fiction and space exploration. And people five hundred years ago, they had similar experiences, but they were describing demons, incubi and succubi because they lived in a demon haunted world. We live in an alien haunted world. The brain phenomenon is all the same.
+Well, because our brains are all structured in the same way. They operate in the same neurotransmitter substances. They all have synapses, and the neurons talk to each other the same way. So, of course, we're going to have common experiences. You would expect that. And culture determines these things in large part. I mean, you know, I think the whole alien abduction experience, the whole phenomenon, is a cultural experience. It has to do with the fact that we live in the age of science and science fiction and space exploration. And people 500 years ago, they had similar experiences, but they were describing demons, incubi and succubi because they lived in a demon haunted world. We live in an alien haunted world. The brain phenomenon is all the same.
 
 [02:24:43] Art Bell:  
 All bad dreams?

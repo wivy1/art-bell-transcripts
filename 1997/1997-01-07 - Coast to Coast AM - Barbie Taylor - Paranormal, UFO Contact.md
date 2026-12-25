@@ -2351,7 +2351,7 @@ And the only thing I can remember in that period of time was- well, when I final
 Right.
 
 [02:40:43] Caller 31 (Ron):  
-And the only recollection I have in that whole time was that I don't know. I kind of thought maybe it was a dream, but I didn't know it was like a- I can remember like a elevator shaft, and it was just. But there was no cables or anything. It was just kind of like a square concrete shaft. I would say it seemed like it was probably oh probably six foot by six foot square, and I was just floating down.
+And the only recollection I have in that whole time was that I don't know. I kind of thought maybe it was a dream, but I didn't know it was like a- I can remember like a elevator shaft, and it was just. But there was no cables or anything. It was just kind of like a square concrete shaft. I would say it seemed like it was probably oh probably 6 foot by 6 foot square, and I was just floating down.
 
 [02:41:23] Art Bell:  
 That's a bad sign.

@@ -424,7 +424,7 @@ Yes, sir.
 Oh, okay. I guess you're online on h o dot something, H O S or something. They have got some weird stuff.
 
 [00:27:59] Art Bell:  
-All right. Well, listen. I appreciate the call. Thank you very much, and you have a you have a good morning. That would have been horrible. I wonder if they wonder if the video of that got out. Two happy little cleaned up healthy seals swim out, and in less than sixty seconds, they're gone. East of the Rockies, you're on the air. Hi.
+All right. Well, listen. I appreciate the call. Thank you very much, and you have a you have a good morning. That would have been horrible. I wonder if they wonder if the video of that got out. Two happy little cleaned up healthy seals swim out, and in less than 60 seconds, they're gone. East of the Rockies, you're on the air. Hi.
 
 [00:28:23] Caller 6 (Bruno):  
 Hello, Mr. Bell.
@@ -475,7 +475,7 @@ Pushed a button.
 Yeah.
 
 [00:29:14] Caller 6 (Bruno):  
-Drove eight miles back to where the car was at.
+Drove 8 miles back to where the car was at.
 
 [00:29:16] Art Bell:  
 Yeah.
@@ -1243,7 +1243,7 @@ But if
 and if you don't allow some people on who are unconventional and by your standards, I'm sure kooky, then you don't stand the chance of ever running into somebody who, for real, has done something that the people you're talking about have only dreamed of doing because, my friend, that is usually how it gets done. This is Coast to Coast AM.
 
 [00:58:38] Art Bell:  
-Oh, could they be messing with me again? Yes. I now have my guests, but you know what? We had to go to alternate phone numbers because something is wrong with both of my guests' telephones. Now, what are we going to discuss? We're going to discuss spy satellites. We have a man who designed them, Ron Regehr, with us. That is, if the phone lines hold up. And with him, Derrel Sims, at the forefront of implant and abduction research. And I'm telling you, I started calling my guests about ten minutes before the hour. Busy signals. I finally concluded these two fellows were talking to each other and not mindful of the time. And so I went back into open lines again. Kept trying to reach them. Even now, it was very difficult. We finally got through using alternate numbers. One, one had to call the other and say, "Look, my phone's out, dead. Phone company's going to have to come fix it tomorrow. So I'm at an alternate number," and he had to get the message. It was a mess. So maybe somebody is not all that pleased with tonight's topic. Too bad, huh? We'll try and do it anyway. All right. We are going to now see if we can do this program, or if the authorities that be are not going to allow us to do so. First, Ronald Regehr. Let me tell you a little bit about him.
+Oh, could they be messing with me again? Yes. I now have my guests, but you know what? We had to go to alternate phone numbers because something is wrong with both of my guests' telephones. Now, what are we going to discuss? We're going to discuss spy satellites. We have a man who designed them, Ron Regehr, with us. That is, if the phone lines hold up. And with him, Derrel Sims, at the forefront of implant and abduction research. And I'm telling you, I started calling my guests about 10 minutes before the hour. Busy signals. I finally concluded these two fellows were talking to each other and not mindful of the time. And so I went back into open lines again. Kept trying to reach them. Even now, it was very difficult. We finally got through using alternate numbers. One, one had to call the other and say, "Look, my phone's out, dead. Phone company's going to have to come fix it tomorrow. So I'm at an alternate number," and he had to get the message. It was a mess. So maybe somebody is not all that pleased with tonight's topic. Too bad, huh? We'll try and do it anyway. All right. We are going to now see if we can do this program, or if the authorities that be are not going to allow us to do so. First, Ronald Regehr. Let me tell you a little bit about him.
 
 While employed by Douglas Aircraft, Ron was responsible for detailing the electrical interface between the S-IVB and the S-II and S-I stages of the Apollo Moon rocket, and for developing the requirements for the first U.S. space station, Skylab. While working closely with the astronauts, NASA headquarters, and Douglas designers, since that time, Ron has been an integral part of the team responsible for developing the specifications for our nation's spy satellites. But not only the spy satellite itself, also the ground data processing software, and interfaces with other elements of the program. During this time, Ron was frequently called upon to assist government specialists in their evaluations of various highly classified programs. Now, Derrel Sims. Derrel Sims also has a military intelligence background. Derrel brings to the table with him three years as a senior military police officer. Derrel was a Korean national police officer as well as under the Status of Forces Agreement while he was in Korea for a year. Volunteer for our country in the U.S. Army during the Vietnam War, taken out of the Army and quietly placed in the CIA for two years during his tour. Derrel worked as a part of the military contingent bodyguard to Vice President Agnew when he came to Korea. In the three flying bordello, so-called helicopters, as Derrel calls them, he was escort and guard to Richard Helms, then Director of CIA. And Derrel has a top secret clearance. Now, both of these gentlemen are going to spill their guts on the program tonight, right, guys?
 
@@ -3162,7 +3162,7 @@ Now we cut the first five minutes and the last five minutes off the tape. It's o
 Right.
 
 [03:14:44] Ron Regehr:  
-And you figure out how many tapes we have in each day, and each one of those tapes, resulting in a seven and a half to eight inch stack of printout, then you can get an idea of when we go back to reconstruct. If we didn't get a detection at the time, what we have to wade through, and that's waded through manually by analysts. So it's a big task. So we have to have within maybe ten minutes if it's a real phenomenal event to be able to go backtrack later on, and then that's assuming we save the tape.
+And you figure out how many tapes we have in each day, and each one of those tapes, resulting in a seven and a half to eight inch stack of printout, then you can get an idea of when we go back to reconstruct. If we didn't get a detection at the time, what we have to wade through, and that's waded through manually by analysts. So it's a big task. So we have to have within maybe 10 minutes if it's a real phenomenal event to be able to go backtrack later on, and then that's assuming we save the tape.
 
 [03:15:20] Art Bell:  
 How many times has our country gone on a significant level, gone to a significant level of alert, that the American public is not aware of?

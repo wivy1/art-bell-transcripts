@@ -731,7 +731,7 @@ Then there ought to be a lot of Sioux legends, shouldn't there?
 Yes, and there are Sioux legends. They tell of when the giant people came from the east, and the Delaware and the Iroquois talk about, you know, how the giants terrorized them for so long. So they're in the Native American myths, or legends, or folklore, or history, oral history. Oral history-that's the best.
 
 [01:07:14] Art Bell:  
-You know, I can see how you might get some biblical students to perhaps agree with you that all of this might be possible. But there are many, and I've interviewed them here, Brad, who think that man did not walk upon this earth until six thousand years ago. Period. End of story. That's it. Six thousand years. That's when man first stepped upon the earth.
+You know, I can see how you might get some biblical students to perhaps agree with you that all of this might be possible. But there are many, and I've interviewed them here, Brad, who think that man did not walk upon this earth until 6,000 years ago. Period. End of story. That's it. Six thousand years. That's when man first stepped upon the earth.
 
 [01:07:38] Brad Steiger:  
 I have sat in their classrooms.
@@ -746,7 +746,7 @@ You remember my background.
 So there you are. So, I mean there is a large group that is just going to go. This is just ridiculous. Not possible. You're just telling stories.
 
 [01:07:53] Brad Steiger:  
-No, I think the, and even when I was sitting in their classrooms, hearing that these things could not be, I kept saying even then, back in 1953, what about all the skeletal remains? What about the artifacts? What about the relics that people are digging up? So again, I'm at peace with it. Worlds before worlds, there were before Adam was. We have our Adamic world, which we are a part of, and that began roughly six thousand years ago in Sumer, and then spread to the Tigris-Euphrates throughout the Tigris-Euphrates Valley, and that is the people who we are. We came from Sumer.
+No, I think the, and even when I was sitting in their classrooms, hearing that these things could not be, I kept saying even then, back in 1953, what about all the skeletal remains? What about the artifacts? What about the relics that people are digging up? So again, I'm at peace with it. Worlds before worlds, there were before Adam was. We have our Adamic world, which we are a part of, and that began roughly 6,000 years ago in Sumer, and then spread to the Tigris-Euphrates throughout the Tigris-Euphrates Valley, and that is the people who we are. We came from Sumer.
 
 [01:08:36] Art Bell:  
 Well, then would you say that it would be fair to say that to at least shake your head in possible agreement with what you're saying, you'd have to be a fairly liberal Bible scholar?
@@ -773,7 +773,7 @@ Usually basketball players,
 Right?
 
 [01:09:58] Art Bell:  
-Seven feet. I mean, you know, like up around seven feet, right? We've got human beings on Earth right now,
+7 feet. I mean, you know, like up around 7 feet, right? We've got human beings on Earth right now,
 
 [01:10:03] Brad Steiger:  
 Right?
@@ -857,7 +857,7 @@ All right, and you've-I guess there's also something about an Indian mound where
 Right.
 
 [01:15:32] Art Bell:  
-That's a lot. Of over seven feet in height-
+That's a lot. Of over 7 feet in height-
 
 [01:15:35] Brad Steiger:  
 Right.
@@ -1881,7 +1881,7 @@ It should have been.
 All right, west of the Rockies. You're on the air with Brad Steiger and Art Bell. Good morning.
 
 [02:02:36] Caller 8 (Michael):  
-Good morning, Art and Steiger. How you doing? This is really an honor. You know, I've been listening to you for almost ten years now. This is Michael in Phoenix. Yes, Michael. And you know the main question that I have right now for both of you, if I could address both of you, is Art and Rod, what influence do you think that these extraterrestrials these these beings that are not of our space and time, what do you think that they're doing? You know, how much are they influencing our destiny, and especially our evolution, our genetic evolution, which which might you know bring to mind the question, why do we have different races of human beings, and where are we going in evolution, and and
+Good morning, Art and Steiger. How you doing? This is really an honor. You know, I've been listening to you for almost 10 years now. This is Michael in Phoenix. Yes, Michael. And you know the main question that I have right now for both of you, if I could address both of you, is Art and Rod, what influence do you think that these extraterrestrials these these beings that are not of our space and time, what do you think that they're doing? You know, how much are they influencing our destiny, and especially our evolution, our genetic evolution, which which might you know bring to mind the question, why do we have different races of human beings, and where are we going in evolution, and and
 
 [02:03:30] Art Bell:  
 I well, I mean that's a lot to answer. Yeah. How are they influencing us? In a way, we answered that toward the beginning of the program, or just after the beginning of the program, in that we are more than just physical beings and connected to more, but that's that's a pretty non-specific.

@@ -212,7 +212,7 @@ Ah, very exciting. yes, you can feel it, Linda. We'll look forward to hearing fr
 Yeah, the blizzard of '96 begins. But one way or the other, I would get in to report because there is so much coming from so many directions, and I have a lot of different interesting stories lined up for the next few weeks.
 
 [00:16:44] Art Bell:  
-No offense, but it's about sixty degrees here. Better thee than me.
+No offense, but it's about 60 degrees here. Better thee than me.
 
 [00:16:49] Linda Moulton Howe:  
 Well, at least we have gorgeous springs and summers.
@@ -311,7 +311,7 @@ Oh, I think so. I think so because, unfortunately, though money is-and I hesitat
 Could it be so serious that you suppose Robert eventually the Indian nations as we know them and the reservations as we know them will simply disappear, simply disappear into America's new culture?
 
 [00:32:03] Robert Morning Sky:  
-Well, the tragedy is that it's already occurring. There are many many tribes on the eastern seaboard who are not familiar with their traditions, who don't know the old ways, who have lost their songs and dances. dances, they were incorporated into the American concept two hundred years ago. Here in the Southwest, they are relatively intact because we have not had that much contact. Arizona became a state only some eighty years ago in 1912. So our values here are relatively intact. But in the East Coast, there are tribes who have been swallowed up and who really don't have a sense of their Indianness. I was just recently asked to go to Seattle to speak to some children on a reservation up there, and in the Northwest, the same thing is occurring. The the values of being a warrior, the values of standing for something regardless of the odds against you, they're being lost to a regular paycheck, a fast car, and a CD player.
+Well, the tragedy is that it's already occurring. There are many many tribes on the eastern seaboard who are not familiar with their traditions, who don't know the old ways, who have lost their songs and dances. dances, they were incorporated into the American concept 200 years ago. Here in the Southwest, they are relatively intact because we have not had that much contact. Arizona became a state only some eighty years ago in 1912. So our values here are relatively intact. But in the East Coast, there are tribes who have been swallowed up and who really don't have a sense of their Indianness. I was just recently asked to go to Seattle to speak to some children on a reservation up there, and in the Northwest, the same thing is occurring. The the values of being a warrior, the values of standing for something regardless of the odds against you, they're being lost to a regular paycheck, a fast car, and a CD player.
 
 [00:33:04] Art Bell:  
 No, I'm sure it's true. What is the blue kachina?
@@ -479,7 +479,7 @@ The I-beams. That's correct. As a Native American in my research, I've always be
 Sure.
 
 [00:55:54] Robert Morning Sky:  
-And when I actually saw the the first videotape, I was absolutely caught up in what they might represent. They had a vague familiarity with it, but the video copy that I had originally received from a friend from the Fox Network production was not very clear. Michael Hesemann's tape, however, and I have to thank him greatly for it, was much clearer, and when I saw the the film, I used a VCR to create some stills, and I immediately went to some alphabet charts that I have been constructing over the last thirty years since I began the linguistics breakdown of languages in college in the late sixties, and I know that this sounds relatively outrageous, but by very carefully analyzing the possible path of the characters, I was actually able to come up with a translation. I submitted copies to a few key people, and certainly you, my friend, were one of them, and I am offering what is a suggested translation of what is on the I-beam. I received a fax today from Mr. Hesemann, Mr. Santilli. Very pleased with results. They're sending me some additional footage and stills which I have not seen. And
+And when I actually saw the the first videotape, I was absolutely caught up in what they might represent. They had a vague familiarity with it, but the video copy that I had originally received from a friend from the Fox Network production was not very clear. Michael Hesemann's tape, however, and I have to thank him greatly for it, was much clearer, and when I saw the the film, I used a VCR to create some stills, and I immediately went to some alphabet charts that I have been constructing over the last 30 years since I began the linguistics breakdown of languages in college in the late sixties, and I know that this sounds relatively outrageous, but by very carefully analyzing the possible path of the characters, I was actually able to come up with a translation. I submitted copies to a few key people, and certainly you, my friend, were one of them, and I am offering what is a suggested translation of what is on the I-beam. I received a fax today from Mr. Hesemann, Mr. Santilli. Very pleased with results. They're sending me some additional footage and stills which I have not seen. And
 
 [00:57:17] Art Bell:  
 All right, well I can't stand it. Can you tell us?

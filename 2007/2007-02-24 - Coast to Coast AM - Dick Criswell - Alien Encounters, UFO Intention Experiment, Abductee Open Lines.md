@@ -1511,7 +1511,7 @@ Say again?
 Sounds like an abduction to me.
 
 [01:50:20] Caller 22 (Fred):  
-Well, I'll tell you what. Here's what happened. I had this thing burnt into my. I still got the scar on my hand, and it was an equilateral triangle, fifteen millimeters on all sides, and on all sides, and ten millimeters below the triangle, there was a scar where it removed. What can I say? Skin tissue, maybe for some DNA test whatever.
+Well, I'll tell you what. Here's what happened. I had this thing burnt into my. I still got the scar on my hand, and it was an equilateral triangle, 15 millimeters on all sides, and on all sides, and 10 millimeters below the triangle, there was a scar where it removed. What can I say? Skin tissue, maybe for some DNA test whatever.
 
 [01:51:00] Art Bell:  
 And what did Linda Moulton Howe say about it? Just that she was familiar with other similar cases.

@@ -371,7 +371,7 @@ That would be nice to investigate.
 I wish they would. Yeah. Well, if they're not looking at that, then they're not doing their jobs.
 
 [00:32:56] Caller 3 (Sharon):  
-And especially, this second cow is a pet cow that's been around for ten years.
+And especially, this second cow is a pet cow that's been around for 10 years.
 
 [00:33:00] Art Bell:  
 Oh, brother.
@@ -581,7 +581,7 @@ And anyway, to make the story come basically to its end, we heard the sound, kin
 How do- Why do you presume that what you had was alien contact?
 
 [00:38:31] Caller 4 (Rebecca):  
-Well, we walked outside, and there was smoke all around, and there was, in fact, a forest fire. And we also saw, at that age, this was like maybe almost ten years ago. It was 1996.
+Well, we walked outside, and there was smoke all around, and there was, in fact, a forest fire. And we also saw, at that age, this was like maybe almost 10 years ago. It was 1996.
 
 [00:38:50] Art Bell:  
 Right.

@@ -44,7 +44,7 @@ Right.
 On your chest, and it was indeed very small. And then we see a second photograph showing what seems to be a tumor that I would guesstimate to be the size of a grapefruit or so? How big did it get to be?
 
 [00:02:20] Lorraine Day:  
-That's the size-a very large grapefruit-and it got that size in less than three weeks. Actually, it was more like ten days.
+That's the size-a very large grapefruit-and it got that size in less than three weeks. Actually, it was more like 10 days.
 
 [00:02:27] Art Bell:  
 What?

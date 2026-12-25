@@ -845,7 +845,7 @@ Lots of mattresses. Yeah, exactly. Well, you can imagine it's a safety risk, rig
 It is.
 
 [00:59:59] Sally Vander Veer:  
-I have to pay my taxes. It's so funny that you know I no one can bank me. The only person who can really accept my money without any recourse or issue is the federal government or the state government, right? They can take my money anytime they want and put it in their bank without fear of having any repercussions. But there are some contractors that won't take my cash or my check. Some people won't do business with me because they're afraid that if they deposit my check or my cash, that they could lose their account, and it happens all the time. I lost my personal account. I had a bank here in Colorado. I've been banking with them for twenty years,
+I have to pay my taxes. It's so funny that you know I no one can bank me. The only person who can really accept my money without any recourse or issue is the federal government or the state government, right? They can take my money anytime they want and put it in their bank without fear of having any repercussions. But there are some contractors that won't take my cash or my check. Some people won't do business with me because they're afraid that if they deposit my check or my cash, that they could lose their account, and it happens all the time. I lost my personal account. I had a bank here in Colorado. I've been banking with them for 20 years,
 
 [01:00:39] Art Bell:  
 Yeah.

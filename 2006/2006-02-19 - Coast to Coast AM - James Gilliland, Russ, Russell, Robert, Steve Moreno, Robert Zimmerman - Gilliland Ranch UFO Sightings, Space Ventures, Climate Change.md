@@ -461,7 +461,7 @@ Well, actually, we had Steven Greer up here, and he came and did one of his trai
 Ah, so you got this from Steven Greer?
 
 [00:30:01] James Gilliland:  
-Yeah. Well, we've been doing it here for probably I don't know how many years. We've had full blown contact going on for over ten years here. And so, you know, the flashlights. I think it's more consciousness than the flashlights. The lights help.
+Yeah. Well, we've been doing it here for probably I don't know how many years. We've had full blown contact going on for over 10 years here. And so, you know, the flashlights. I think it's more consciousness than the flashlights. The lights help.
 
 [00:30:20] Art Bell:  
 The intent.
@@ -593,7 +593,7 @@ Yes.
 And their position was, it's not a maybe anymore. This is happening. In fact, one of them said, even if we were to stop all the emissions dead cold on Earth today, we would still, for hundreds of years, experience warming with dire consequences.
 
 [00:41:40] Robert Zimmerman:  
-See, the problem with what that guy said, is very, I find, in a sense, humorous because that's exactly what the pro-global warming people were saying about ten years ago. We now know for sure, and we thank the skeptics for having to check, for forcing us to check. But we now know for sure. But the truth is, they - it's - it's a - you see, you have to separate the information available about what's going on versus those who have, quite honestly, partisan motives for what they're doing.
+See, the problem with what that guy said, is very, I find, in a sense, humorous because that's exactly what the pro-global warming people were saying about 10 years ago. We now know for sure, and we thank the skeptics for having to check, for forcing us to check. But we now know for sure. But the truth is, they - it's - it's a - you see, you have to separate the information available about what's going on versus those who have, quite honestly, partisan motives for what they're doing.
 
 [00:42:13] Art Bell:  
 Well, that said, you've got them too, right?
@@ -1375,7 +1375,7 @@ Well, there was a period in the United States. I wrote a column for this for UPI
 East of the Rockies, your turn with Robert Zimmerman. Hi.
 
 [01:49:54] Caller 4 (Doc):  
-Hi. This is Doc from Texas. I wanted to get your comment on Space Island Group, the company that's taking external tanks, connecting them end to end into a ring, creating centrifugal force, creating one third gravity. Now this alone will solve the problems with the bone loss, as well as not only just taking five people to Mars, but possibly a hundred people at a time, just like a wheel.
+Hi. This is Doc from Texas. I wanted to get your comment on Space Island Group, the company that's taking external tanks, connecting them end to end into a ring, creating centrifugal force, creating one third gravity. Now this alone will solve the problems with the bone loss, as well as not only just taking five people to Mars, but possibly 100 people at a time, just like a wheel.
 
 [01:50:18] Robert Zimmerman:  
 You know, the engineering. I wrote about this in Leaving Earth. At some note, the idea of building using centrifugal force to imitate gravity, so you can avoid some of these problems, is a fundamentally good idea. The problem has been getting the mass up into orbit to assemble such a station. And the Russians and the United States up to now has not tried to do that. I would say with the shuttle, we have had the opportunity with the external tanks to give it a try, and we haven't.

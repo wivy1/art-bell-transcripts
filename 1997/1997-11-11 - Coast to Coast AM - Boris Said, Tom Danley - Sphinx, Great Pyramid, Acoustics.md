@@ -257,7 +257,7 @@ Last show.
 Yes, of course.
 
 [00:29:29] Boris Said:  
-That we were delayed about ten days in production. We discovered a production glitch when all the tapes ready to go out, and so those of you who have not gotten your tapes, you're going to get them. Patience and thank you. You all ought to have your tapes in the next week or so.
+That we were delayed about 10 days in production. We discovered a production glitch when all the tapes ready to go out, and so those of you who have not gotten your tapes, you're going to get them. Patience and thank you. You all ought to have your tapes in the next week or so.
 
 [00:29:43] Art Bell:  
 Okay.
@@ -719,7 +719,7 @@ And back towards the Sphinx.
 Yeah. Now, how sure are you that that is there?
 
 [01:17:20] Boris Said:  
-Well, I'm this sure, Art. The radar and the seismic tests indicate a thirty by forty foot chamber about thirty feet below the paws.
+Well, I'm this sure, Art. The radar and the seismic tests indicate a thirty by forty foot chamber about 30 feet below the paws.
 
 [01:17:30] Art Bell:  
 Right.
@@ -1007,7 +1007,7 @@ And the 800 number again is 800-243-1438.
 All right, well, tell us about the tape.
 
 [01:54:43] Boris Said:  
-Okay, and by the way, you can buy that with a credit card or any which way you like. Incidentally, it's $25, and we're calling that a donation. We're pledging that all the money for the tape is going to go towards this work that we're doing. It's $25 plus $3 shipping and handling. And an added plus is that we're going to select twenty names among the people who have bought the tape, and we're going to take them to Egypt with us. Eighteen people are going to go for about 50% off for the same rate that the film crew goes, and two people are going to go free. Two people are going to get their tickets and hotel rooms, and that's going to be done by lot.
+Okay, and by the way, you can buy that with a credit card or any which way you like. Incidentally, it's $25, and we're calling that a donation. We're pledging that all the money for the tape is going to go towards this work that we're doing. It's $25 plus $3 shipping and handling. And an added plus is that we're going to select twenty names among the people who have bought the tape, and we're going to take them to Egypt with us. 18 people are going to go for about 50% off for the same rate that the film crew goes, and two people are going to go free. Two people are going to get their tickets and hotel rooms, and that's going to be done by lot.
 
 [01:55:20] Art Bell:  
 Okay.
@@ -1229,7 +1229,7 @@ Hello. Hi Art, this is David from Phoenix.
 Yes, David.
 
 [02:16:24] Caller 1 (David):  
-I just wanted to let the listeners know that besides the video, there's this interesting article in the October-November '96 issue of Nexus, it's a magazine out of Australia. Right. It talks about the pyramid and among other things, it talks about Cayce's prediction that this would be discovered and opened between 1996 and 1998. Right. It talks about the Atlantean Hall of Records, and he also prophesied, or he also thought that the pyramid or the Sphinx was actually built around 10,500 BC. And the article mentions that the pattern of erosion on the Sphinx indicates that many researchers think that it was built around twelve thousand years ago.
+I just wanted to let the listeners know that besides the video, there's this interesting article in the October-November '96 issue of Nexus, it's a magazine out of Australia. Right. It talks about the pyramid and among other things, it talks about Cayce's prediction that this would be discovered and opened between 1996 and 1998. Right. It talks about the Atlantean Hall of Records, and he also prophesied, or he also thought that the pyramid or the Sphinx was actually built around 10,500 BC. And the article mentions that the pattern of erosion on the Sphinx indicates that many researchers think that it was built around 12,000 years ago.
 
 [02:17:15] Art Bell:  
 All right. Well, what the rock seemed to show, and this is one of the things that is clearly, very clearly shown in Boris's videotape, and I would like to talk to you about it, Boris. Is it shows the erosion of the rock and suggests that erosion by sand would have left a pitted surface, and that the erosion that in fact is present there could only repeat, only have been produced, and they show it in great detail by water. Is that correct? Where'd you go, Boris? Oh, we lost Boris. We lost Boris. We lost the connection somehow. That does occasionally occur. Was I asking some sort of a question that I should not have been asking? I don't know. I'm going to take a moment break, and we're going to get hold of Boris again so that he can answer that question. Because on his tape, beyond any shadow of a doubt, I think there is visual evidence, specific visual evidence, that that it was water erosion. Now you're talking about a desert, or at least what today is a desert. So we'll get Boris back on the line, have him answer. Are you having arthritis? All right. Well, I don't know how it happens with a system that locks calls in the way mine does, but it happens, and we lost connection. But I've got Boris back, and Boris, what I was saying is that in your videotape, it seems clear beyond any shadow of a doubt that the erosion on the rock has not been caused by sand and wind and pitting, but that it is smooth, and this erosion could only have been produced by water.
@@ -1349,7 +1349,7 @@ They get it by calling 1-800-243-1438. That's 1-800-243-1438. Or if they're in S
 All right.
 
 [02:29:45] Boris Said:  
-Incidentally, if I can mention just once again, we're going to run a drawing. We're going to draw twenty names out of a hat. And if we go over there to open this tunnel in the spring, which I hope we're going to be able to do, we're going to take twenty people with us. Eighteen are going to go at crew rate, which will be about 50% off on hotels and airplane fares, and two people will go absolutely free.
+Incidentally, if I can mention just once again, we're going to run a drawing. We're going to draw twenty names out of a hat. And if we go over there to open this tunnel in the spring, which I hope we're going to be able to do, we're going to take 20 people with us. Eighteen are going to go at crew rate, which will be about 50% off on hotels and airplane fares, and two people will go absolutely free.
 
 [02:30:09] Art Bell:  
 Free, that's cool.
@@ -1463,7 +1463,7 @@ Yes, it is in part conjecture. Absolutely.
 Now, the fact that there is a chamber there is not conjecture.
 
 [02:36:25] Boris Said:  
-Not according to Tom Dobecki. All right. Believes it's there. He believes his instruments prove it. And again, you know that the government position is that they drilled holes in 1978. But I asked Zahi a straight question in Virginia Beach when he was speaking, and I said, "How deep were the holes?" And he said, "Three meters." Right?
+Not according to Tom Dobecki. All right. Believes it's there. He believes his instruments prove it. And again, you know that the government position is that they drilled holes in 1978. But I asked Zahi a straight question in Virginia Beach when he was speaking, and I said, "How deep were the holes?" And he said, "3 meters." Right?
 
 [02:36:45] Art Bell:  
 That's correct.
@@ -1982,7 +1982,7 @@ Yes, sir.
 You've done very well. We are in the stretch run here. Okay. Now your videotape is absolutely astounding. I've got a copy, so now I can tell the audience that I watched it stem to stern. They will love it. How do they get it? 1-800-243-1438. 1438, and it's $25 plus $3 shipping and handling.
 
 [03:11:26] Boris Said:  
-Right. And all the contributions, they are donations, they all go directly and specifically towards our efforts to get back over there this spring and get that tunnel open. I'm going to take twenty people with me as witnesses. They're going to go at 50% of a normal rate, which is our film crew rate, with EgyptAir and the local Mövenpick Hotel over there, which is the five-star hotel. Two people are going to go absolutely free of the twenty, but
+Right. And all the contributions, they are donations, they all go directly and specifically towards our efforts to get back over there this spring and get that tunnel open. I'm going to take 20 people with me as witnesses. They're going to go at 50% of a normal rate, which is our film crew rate, with EgyptAir and the local Mövenpick Hotel over there, which is the five-star hotel. Two people are going to go absolutely free of the twenty, but
 
 [03:11:52] Art Bell:  
 So they're really financing the expedition?

@@ -296,7 +296,7 @@ Yeah,
 You know we don't remember.
 
 [00:18:54] Caller 4:  
-But you know, one of the instances. I mean, you know, there was a film a few years ago called "The Ghost and the Darkness" that came out, which was just a film, of course, but based on a true incident of these lions in a place called Tsavo in Africa that basically just started randomly killing a hundred people, two of them for no particular reason at all. And the fact of the matter is lions don't normally do such a thing, and they believe by the end of it killed about a hundred people.
+But you know, one of the instances. I mean, you know, there was a film a few years ago called "The Ghost and the Darkness" that came out, which was just a film, of course, but based on a true incident of these lions in a place called Tsavo in Africa that basically just started randomly killing 100 people, two of them for no particular reason at all. And the fact of the matter is lions don't normally do such a thing, and they believe by the end of it killed about 100 people.
 
 [00:19:21] Art Bell:  
 The lions killed. You know what? I think I remember that story, sir. Yeah, I do recall that story. In fact, they went on a real human-eating rampage. Now, listen. Can you hold on?
@@ -929,7 +929,7 @@ Absolutely. Yeah. You know, so that you're minimizing the risk to yourself.
 How hard was it getting through the academy?
 
 [00:50:16] Candice DeLong:  
-I think the toughest part for me was, well, it's a bit stressful. I mean, I had given up a really good job, and I had a four-year-old son back at home with his dad. His dad and I had split up, but you know, I had left a lot. And I think the hardest part for me would have been to face the humiliation if I hadn't gotten through. Fortunately, because I had dated an agent, he kind of whipped me into shape before I went. You know, with exaggerating the stories of what would be required of me physically. I mean, telling me I had to run two miles in ten minutes. Well, not being a runner, I had no idea that that would have made me an Olympian. So for six months, I just ran every day until finally I got myself down to about a six and a half minute mile, and then of course when I got to the academy to find out that that was fabulous, I was pretty happy about it.
+I think the toughest part for me was, well, it's a bit stressful. I mean, I had given up a really good job, and I had a four-year-old son back at home with his dad. His dad and I had split up, but you know, I had left a lot. And I think the hardest part for me would have been to face the humiliation if I hadn't gotten through. Fortunately, because I had dated an agent, he kind of whipped me into shape before I went. You know, with exaggerating the stories of what would be required of me physically. I mean, telling me I had to run two miles in 10 minutes. Well, not being a runner, I had no idea that that would have made me an Olympian. So for six months, I just ran every day until finally I got myself down to about a six and a half minute mile, and then of course when I got to the academy to find out that that was fabulous, I was pretty happy about it.
 
 [00:51:06] Art Bell:  
 Did you call him and say, "Hey, I've got a bone to pick with you,"

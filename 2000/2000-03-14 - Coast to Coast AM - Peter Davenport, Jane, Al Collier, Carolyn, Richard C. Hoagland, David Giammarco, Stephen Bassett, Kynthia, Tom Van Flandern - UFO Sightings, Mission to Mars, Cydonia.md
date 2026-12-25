@@ -41,7 +41,7 @@ Yes. Well, it was Sunday night. And did you want me to go ahead and describe it?
 I sure do.
 
 [00:03:26] Carolyn:  
-Okay. We're flying approximately thirty-two thousand feet, going about I would say five hundred twenty-five miles an hour, knots, whatever you want to call it. And we were going from Memphis to excuse me, Memphis to St. Louis.
+Okay. We're flying approximately 32,000 feet, going about I would say five hundred twenty-five miles an hour, knots, whatever you want to call it. And we were going from Memphis to excuse me, Memphis to St. Louis.
 
 [00:03:39] Art Bell:  
 St. Louis.
@@ -71,7 +71,7 @@ I'm sorry, it was. I would say that it was about 28,000 feet. It wasn't that far
 Below you.
 
 [00:04:51] Carolyn:  
-And it was out on our left wing. I would say, oh, I would say a couple thousand feet, maybe over. But anyway, it was coming up, and all of a sudden the light on it went out, and we strained our eyes, and every so often, which didn't, I guess, the next ten seconds, we could see sparks going over the top of this metallic dome-looking thing. It was like a spherical metallic ball, and when the light went over it, you could kind of see the metal shining on it. That's what we holy smokes, right? And so I rushed out to the cockpit to inform the captain, and they, of course, you know, they're saying, oh, what you think you see a UFO? Well, I said, well, you need to check on it. You know, it's off, it's coming up to our on our left side. So I went back to see what the lady saw again to look out, and she said it went underneath us and to the other side. So I went to the other side of the aircraft, and I couldn't see it anymore. But it was close enough to where you can detect the metal and the metal spherical look to it. But the white light and the reddish light went out, and then it formed this sparks over the very top of it, and I'd never seen anything like it before.
+And it was out on our left wing. I would say, oh, I would say a couple thousand feet, maybe over. But anyway, it was coming up, and all of a sudden the light on it went out, and we strained our eyes, and every so often, which didn't, I guess, the next 10 seconds, we could see sparks going over the top of this metallic dome-looking thing. It was like a spherical metallic ball, and when the light went over it, you could kind of see the metal shining on it. That's what we holy smokes, right? And so I rushed out to the cockpit to inform the captain, and they, of course, you know, they're saying, oh, what you think you see a UFO? Well, I said, well, you need to check on it. You know, it's off, it's coming up to our on our left side. So I went back to see what the lady saw again to look out, and she said it went underneath us and to the other side. So I went to the other side of the aircraft, and I couldn't see it anymore. But it was close enough to where you can detect the metal and the metal spherical look to it. But the white light and the reddish light went out, and then it formed this sparks over the very top of it, and I'd never seen anything like it before.
 
 [00:06:03] Art Bell:  
 So then, I guess when you heard these two in the last hour, you went, "Wow, that's what I saw."
@@ -338,7 +338,7 @@ On March 10, the conspiracy will be exposed. Yeah. Oh yes. You know, you think G
 Well, you did. Look, everybody needs to know. You wrote the book on this, and because the film decided not to credit, I'm sure glad Time Magazine did. I mean, this has been virtually your adult life's work.
 
 [00:28:16] Richard C. Hoagland:  
-Oh, for the last twenty years, it has. Yes. Because it's important. Look, if we really are not alone, if we really have lineal ancestral roots to go to a place like Mars, if somehow Mars is intruded in our biosphere and has tinkered and tweaked and made us who and what we are in the environment, what it is today. We need to know. And NASA did a report, as we all know, the Brookings report, 30 years ago, where it basically said, you know, if we find it, we're going to hide it because you can't take it. Brian De Palma, I think, sucker punched NASA.
+Oh, for the last 20 years, it has. Yes. Because it's important. Look, if we really are not alone, if we really have lineal ancestral roots to go to a place like Mars, if somehow Mars is intruded in our biosphere and has tinkered and tweaked and made us who and what we are in the environment, what it is today. We need to know. And NASA did a report, as we all know, the Brookings report, 30 years ago, where it basically said, you know, if we find it, we're going to hide it because you can't take it. Brian De Palma, I think, sucker punched NASA.
 
 [00:28:48] Art Bell:  
 All right, well, that's a good. We're running a little late here. Let's bring David Giammarco on and find out whether Brian De Palma sucker punched somebody or got sucker punched himself or what in the world's going on. David, welcome to the program.
@@ -467,7 +467,7 @@ Sure. Oh, I agree. Yeah. I certainly agree. But I it was not to me as Contact wa
 Well, but remember, you deal with this subject matter almost every night. For most Americans, this will come as a startling revelation that Mars somehow reached into the nursery and affected, created, managed the origin and evolution of life on Earth, up to doing and including Homo sapiens. That is going to be a stunner for a lot of people. In fact, I said the other night when I was doing a show in Canada that it's going to make the evolutionists and the creationists pissed off at De Palma because he hits them both over the head. Well, for most people, that is a pretty amazing piece of film.
 
 [00:34:55] Art Bell:  
-I'll tell you a little secret, Richard. I was in a theater with only about ten other people here in Nevada. I went to a you know a midday noontime showing. There were about ten people there. One of them I know personally, very much a religious fundamentalist, who I was quite surprised to see there. And he did not greet that film well. I glanced over several times during the film, and he was not a happy camper at all. I was surprised to see him at the film at all.
+I'll tell you a little secret, Richard. I was in a theater with only about ten other people here in Nevada. I went to a you know a midday noontime showing. There were about 10 people there. One of them I know personally, very much a religious fundamentalist, who I was quite surprised to see there. And he did not greet that film well. I glanced over several times during the film, and he was not a happy camper at all. I was surprised to see him at the film at all.
 
 [00:35:26] Art Bell:  
 All right, both of you hold on. We'll be back to you after the break. We've got a break. You're at the top of the hour, so stay right where you are. This is Coast to Coast AM. Right back where we started from. Home, Cydonia. Stay right there.
@@ -578,7 +578,7 @@ This is fascinating because, as you know, Art, we've talked about this, you know
 Sure.
 
 [00:45:02] Richard C. Hoagland:  
-Armageddon, which was as you know was a slam bang slam dunk special effect every ten seconds.
+Armageddon, which was as you know was a slam bang slam dunk special effect every 10 seconds.
 
 [00:45:09] Art Bell:  
 Sure.
@@ -827,7 +827,7 @@ Good night, David.
 Yeah, all right. Just before going to Stephen Bassett, the nation's only UFO lobbyist in Washington. I got this fax, and it does say this, Richard. Tuned in late, Art, but have you talked with Richard about the special that ran on the Discovery Channel last night on Mars? It was loaded with NASA stuff about the possibility of life on Mars. Dan Goldin was in several clips.
 
 [01:01:08] Richard C. Hoagland:  
-I saw about the last twenty minutes of it.
+I saw about the last 20 minutes of it.
 
 [01:01:10] Art Bell:  
 Yes.
@@ -1076,7 +1076,7 @@ All this? Well, all of these types of fax is Dick is conveniently made available
 Yes.
 
 [01:27:37] Stephen Bassett:  
-In Missouri, the ballot initiative language is now virtually approved by the Secretary of State. What that means is that there's seven weeks to gather 75,000 signatures, which will ensure that that call for congressional hearings actually goes on the November election ballot and make history. Your listeners out there, particularly those in Saint in the Missouri, or those capable of going to Saint Missouri, who are willing to volunteer (because there'll be no paid signature gatherers; this is all grassroots), who are willing to go to Missouri or in Missouri and are prepared to collect signatures, need to act right now. They have got to call Bruce Whitteman, the director of this effort in Missouri, at this number and say, I want to collect these signatures. Here's my address. Here's my phone. The number is 1-800-489-4836. All right, which, 4-UFO. So that's 489-4UFO, 800-489-4836, and we're going to need about five hundred people, collect about two hundred signatures in about seven weeks. I think that they'll have a lot, not much trouble. I think people will be more than happy to sign this. The movie is going to be playing throughout all of Missouri during this, raising a lot of interest, and they can make history. But they can't think about it. They got to get out there and they got to call now and get going.
+In Missouri, the ballot initiative language is now virtually approved by the Secretary of State. What that means is that there's seven weeks to gather 75,000 signatures, which will ensure that that call for congressional hearings actually goes on the November election ballot and make history. Your listeners out there, particularly those in Saint in the Missouri, or those capable of going to Saint Missouri, who are willing to volunteer (because there'll be no paid signature gatherers; this is all grassroots), who are willing to go to Missouri or in Missouri and are prepared to collect signatures, need to act right now. They have got to call Bruce Whitteman, the director of this effort in Missouri, at this number and say, I want to collect these signatures. Here's my address. Here's my phone. The number is 1-800-489-4836. All right, which, 4-UFO. So that's 489-4UFO, 800-489-4836, and we're going to need about 500 people, collect about two hundred signatures in about seven weeks. I think that they'll have a lot, not much trouble. I think people will be more than happy to sign this. The movie is going to be playing throughout all of Missouri during this, raising a lot of interest, and they can make history. But they can't think about it. They got to get out there and they got to call now and get going.
 
 [01:28:57] Art Bell:  
 All right. Well, let's get them going. Stephen, as always, thank you for coming on the program and sort of giving us the political side of this. And it's a big one too.
@@ -1430,7 +1430,7 @@ Never seen that one before.
 No, no. I wonder. I wonder how long it took them to construct that.
 
 [01:55:09] Richard C. Hoagland:  
-You know what's interesting in terms of Kynthia's reaction to the face, having you know lived with this thing for almost twenty years. I got a fax here from a friend of ours in Scottsdale, who had been involved in setting up some of the materials we've done in Phoenix over the years.
+You know what's interesting in terms of Kynthia's reaction to the face, having you know lived with this thing for almost 20 years. I got a fax here from a friend of ours in Scottsdale, who had been involved in setting up some of the materials we've done in Phoenix over the years.
 
 [01:55:25] Art Bell:  
 Oh yes.
@@ -1499,7 +1499,7 @@ From what you're used to.
 Yeah, other words, environmentally, you would have to have a different creature.
 
 [02:04:32] Richard C. Hoagland:  
-What you would have to do is to adapt to the creature which already was here, and that's why Corliss says that this movie traces its genesis to The Monuments of Mars, because I lay out very specifically that kind of the scenario with the science behind it in the book, and I did it almost twenty years ago.
+What you would have to do is to adapt to the creature which already was here, and that's why Corliss says that this movie traces its genesis to The Monuments of Mars, because I lay out very specifically that kind of the scenario with the science behind it in the book, and I did it almost 20 years ago.
 
 [02:04:50] Tom Van Flandern:  
 That's right. They would have to take the most nearly similar species already adapted to this biosphere and blend a bit of their DNA with the species own DNA to produce a hybrid that was adapted to this biosphere yet had the intelligence and dexterity of the original species.
@@ -1643,7 +1643,7 @@ Now you see it's all of these leaks, this convergence, and either we're dealing 
 Well, Richard, as this movie at the end didn't say for Richard, I would think that a movie suggesting the new paradigm, when it's found to be true, confirming Tom's work, probably won't say for Tom.
 
 [02:19:15] Tom Van Flandern:  
-I agree with that. Also, in fairness, too, the exploded planet hypothesis has been around for 200 years. A lot of good scientists have jumped on that bandwagon and been overtaken by history as the pendulum swung back and forth, but the evidence in the last twenty years has sent the pendulum swing strongly back in the direction of there's really no other way to explain everything that we see in the solar system except the exploded planet hypothesis. And now the NEAR mission is fulfilling even we've had quite a string of successful predictions, and the NEAR mission is completing that string of successes. Bring it up to date for the NEAR mission. The exploded planet hypothesis predicts that all of the asteroids and comets are really debris clouds. They're not just single isolated rocks floating around, but because they came from an exploding major body, lots and lots of debris of all sizes is trapped in the gravitational field of each big asteroid. Sure. So you expect then to find lots of debris when you go up close to one of these things and orbit it. So I was initially I predicted that when the spacecraft went into orbit around near, it would find the debris cloud and find the satellites, just as an earlier spacecraft found a satellite of an earlier asteroid, much to the surprise of the mainstream. But a year before the spacecraft actually got there and went into orbit, I realized that the very irregular shape of Eros, it's sort of like a stretched kidney bean shape, or even in some orientations, sort of like an icicle, a very elongated object that creates instabilities in the gravitational field. And then I realized that the debris that was originally there for just this object would tend to mostly crash onto the surface in slow, gentle grazing impacts. But within just a few hundred or thousand years, and so that the moons that were originally there would be found on the surface now, but still identifiable as moons because, as they would make a grazing impact, they would they wouldn't make a crater.
+I agree with that. Also, in fairness, too, the exploded planet hypothesis has been around for 200 years. A lot of good scientists have jumped on that bandwagon and been overtaken by history as the pendulum swung back and forth, but the evidence in the last 20 years has sent the pendulum swing strongly back in the direction of there's really no other way to explain everything that we see in the solar system except the exploded planet hypothesis. And now the NEAR mission is fulfilling even we've had quite a string of successful predictions, and the NEAR mission is completing that string of successes. Bring it up to date for the NEAR mission. The exploded planet hypothesis predicts that all of the asteroids and comets are really debris clouds. They're not just single isolated rocks floating around, but because they came from an exploding major body, lots and lots of debris of all sizes is trapped in the gravitational field of each big asteroid. Sure. So you expect then to find lots of debris when you go up close to one of these things and orbit it. So I was initially I predicted that when the spacecraft went into orbit around near, it would find the debris cloud and find the satellites, just as an earlier spacecraft found a satellite of an earlier asteroid, much to the surprise of the mainstream. But a year before the spacecraft actually got there and went into orbit, I realized that the very irregular shape of Eros, it's sort of like a stretched kidney bean shape, or even in some orientations, sort of like an icicle, a very elongated object that creates instabilities in the gravitational field. And then I realized that the debris that was originally there for just this object would tend to mostly crash onto the surface in slow, gentle grazing impacts. But within just a few hundred or thousand years, and so that the moons that were originally there would be found on the surface now, but still identifiable as moons because, as they would make a grazing impact, they would they wouldn't make a crater.
 
 [02:21:54] Art Bell:  
 Right, Tom. A question: Will these, a smaller pieces that have been orbiting and pulled in, be apparent with this mission?

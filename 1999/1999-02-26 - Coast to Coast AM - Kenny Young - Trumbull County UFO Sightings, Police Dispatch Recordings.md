@@ -524,7 +524,7 @@ All right. Here we go.
 County Dispatch, may I help you?
 
 [00:34:54] Unknown Speaker 1 (recording):  
-Yeah. Did you get any reports of any objects in the air about fifteen minutes ago?
+Yeah. Did you get any reports of any objects in the air about 15 minutes ago?
 
 [00:35:00] Roy Ann Rudolph (recording):  
 Yeah, somebody called in, but I'm not. I really don't know what that would be.
@@ -842,7 +842,7 @@ Right.
 It appears to be going up or down or sideways. However, I too know what that is, and it's it doesn't take a great intellect to discern that you are coming to an optical conclusion and you are seeing a star now.
 
 [00:45:44] Kenny Young:  
-So we drew a conclusion within about thirty seconds. Now contrast that with this case in which you have many people, police officers, astute citizens.
+So we drew a conclusion within about 30 seconds. Now contrast that with this case in which you have many people, police officers, astute citizens.
 
 [00:45:55] Art Bell:  
 Are we to assume, with the earlier explanation, Kenny, that the refracting atmosphere was hovering only over Trumbull County?
@@ -2048,7 +2048,7 @@ Okay. Wow.
 All right.
 
 [01:29:07] Unknown Speaker 12 (recording):  
-Hey Mikey, do you got a copy? See it? That thing hasn't moved in 10 minutes. Start south off King-Graves if you're on Henn Hyde. Come on down, you'll see me park. I've been watching this thing through my binoculars. I can't quite make it out. It changes colors from white to red to green. You know, those are colors of planes. But this sucker has not moved. It hasn't gone any direction since I've been watching it. It's good ten minutes.
+Hey Mikey, do you got a copy? See it? That thing hasn't moved in 10 minutes. Start south off King-Graves if you're on Henn Hyde. Come on down, you'll see me park. I've been watching this thing through my binoculars. I can't quite make it out. It changes colors from white to red to green. You know, those are colors of planes. But this sucker has not moved. It hasn't gone any direction since I've been watching it. It's good 10 minutes.
 
 [01:29:44] Unknown Speaker 2 (recording):  
 It's an alien. It's an alien.
@@ -2066,7 +2066,7 @@ Hello.
 She went outside. She'll be back in there.
 
 [01:29:56] Unknown Speaker 12 (recording):  
-Okay. I couldn't believe it. I was just cutting by my house and I looked over, know, laughing. We think it because we had one two weeks ago. And I looked over and I said, "Oh, here's a plane coming in to land." You know, because I'm used to seeing those. This thing has not moved in ten minutes. And it's too bright and too low and it changes colors to be a star.
+Okay. I couldn't believe it. I was just cutting by my house and I looked over, know, laughing. We think it because we had one two weeks ago. And I looked over and I said, "Oh, here's a plane coming in to land." You know, because I'm used to seeing those. This thing has not moved in 10 minutes. And it's too bright and too low and it changes colors to be a star.
 
 [01:30:14] Unknown Speaker 6 (recording):  
 It's an alien that came down to steal our Christmas present.
@@ -2333,7 +2333,7 @@ Isn't that the UFO that we got like eight calls on earlier today, and they're lo
 Be shitting me.
 
 [01:36:29] Unknown Speaker 14 (recording):  
-Yeah, we got calls earlier tonight on it, and a couple different people, officers said they saw it, and one of the Howland officers just said he saw it at King-Graves and Henn Hyde, hovering there for like ten minutes. So who knows? That's pretty messed up. We got reports on some last night. We got them reports on them tonight. So okey-dokey. All quiet over there tonight?
+Yeah, we got calls earlier tonight on it, and a couple different people, officers said they saw it, and one of the Howland officers just said he saw it at King-Graves and Henn Hyde, hovering there for like 10 minutes. So who knows? That's pretty messed up. We got reports on some last night. We got them reports on them tonight. So okey-dokey. All quiet over there tonight?
 
 [01:36:59] Milt (recording):  
 Yeah.
@@ -2345,7 +2345,7 @@ See, you need to be over here where the interesting things happen.
 Really? I'm gonna go outside and take a look around.
 
 [01:37:05] Unknown Speaker 14 (recording):  
-Yeah, we well we went out from here and couldn't see it, but it's hard because there's a lot of lights, you know. I guess one of the Howland officers said it was like an area of Henn Hyde and King-Graves so hovering there for like ten minutes. A big blue. What was it supposed to be, Rick? Blue and green? Let me see what color it was, hon. Rick, what was it supposed to be? Blue and green? It's supposed to be blue and green, I guess.
+Yeah, we well we went out from here and couldn't see it, but it's hard because there's a lot of lights, you know. I guess one of the Howland officers said it was like an area of Henn Hyde and King-Graves so hovering there for like 10 minutes. A big blue. What was it supposed to be, Rick? Blue and green? Let me see what color it was, hon. Rick, what was it supposed to be? Blue and green? It's supposed to be blue and green, I guess.
 
 [01:37:29] Unknown Speaker 15 (recording):  
 Yeah,
@@ -2444,7 +2444,7 @@ Okay, has it moved any from where you're at. I'm running down to pick up another
 Negative. I'm out of the airbase here. We're standing here watching.
 
 [01:41:46] Unknown Speaker 12 (recording):  
-Keep a visual on it. Let me know because I want people to pick it up, but I'm about thirty seconds away from picking them up.
+Keep a visual on it. Let me know because I want people to pick it up, but I'm about 30 seconds away from picking them up.
 
 [01:41:52] Unknown Speaker 13 (recording):  
 Okay. Looks like it's just sitting here.

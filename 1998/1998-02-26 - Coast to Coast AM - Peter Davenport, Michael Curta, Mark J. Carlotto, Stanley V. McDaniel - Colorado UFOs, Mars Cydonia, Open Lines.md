@@ -41,7 +41,7 @@ Not possible if it's a meteorite or bullet or whatever.
 That is my understanding, and not too long ago, I was talking about this very issue with a. I'm not going to use his name. I don't have his permission to do so, but a world-renowned authority on meteorites out here in the northwest, and I was discussing this very issue. How long, I asked him, can a meteorite be in the atmosphere and still be glowing?
 
 [00:07:05] Art Bell:  
-Hey Peter, I can answer that. You know, here in the desert, we have a wonderful clear sky. As you know, we have the shuttle up, and it comes down from time to time. My audience will certainly back me up on this. One morning, when the shuttle was coming back, I alerted the entire audience: go outside and look. It's going to be a real treat. The shuttle is going to cut right across the horizon and leave behind it a great big orange glow and a trail because it was just before sunset and sure as hell I went out after the program a few minutes after the program and in the western sky began sort of a orange dot and within I would say Peter I'm going to say thirty seconds that orange dot streaked across the entire horizon and we lost sight of it that was thirty seconds and that was a shuttle reentering which is going a lot slower than a meteorite coming in at like twenty five grand or whatever it is so that's a good reference for you nothing would remain in the sky, meteorite-wise, not for four minutes. No way.
+Hey Peter, I can answer that. You know, here in the desert, we have a wonderful clear sky. As you know, we have the shuttle up, and it comes down from time to time. My audience will certainly back me up on this. One morning, when the shuttle was coming back, I alerted the entire audience: go outside and look. It's going to be a real treat. The shuttle is going to cut right across the horizon and leave behind it a great big orange glow and a trail because it was just before sunset and sure as hell I went out after the program a few minutes after the program and in the western sky began sort of a orange dot and within I would say Peter I'm going to say 30 seconds that orange dot streaked across the entire horizon and we lost sight of it that was thirty seconds and that was a shuttle reentering which is going a lot slower than a meteorite coming in at like twenty five grand or whatever it is so that's a good reference for you nothing would remain in the sky, meteorite-wise, not for four minutes. No way.
 
 [00:08:19] Peter Davenport:  
 Yeah, and not only is it going more slowly than almost all meteorites, but it is it has less mass, so it would be slowing down much more quickly than a meteorite would slow down.
@@ -50,7 +50,7 @@ Yeah, and not only is it going more slowly than almost all meteorites, but it is
 Sure.
 
 [00:08:30] Peter Davenport:  
-So a meteorite, well, eleven kilometers per second, Art, is about the minimum velocity that an object can be traveling through the atmosphere and still generate enough heat for the object to incandesce or glow.
+So a meteorite, well, 11 kilometers per second, Art, is about the minimum velocity that an object can be traveling through the atmosphere and still generate enough heat for the object to incandesce or glow.
 
 [00:08:44] Art Bell:  
 Sure.
@@ -248,7 +248,7 @@ No, they didn't provide that. In fact, we took two calls, Art, and whereas we st
 Yeah, Loveland is, and Parker is the very southeast edge of the Denver Metro area.
 
 [00:24:02] Peter Davenport:  
-Okay, but in addition to that, Art, we took a call from one of your listeners out in Tennessee who called here at the UFO Reporting Center a second time. He and I had chatted about a week or week and a half ago, and he said, " Peter, I'm calling to let you know that what I saw over Tennessee about ten days ago sounds very similar to what is being reported over the program tonight, Art. So it may not be limited or restricted to Colorado. This gentleman is a private investigator, former military. He sounds very, very serious-minded, very eloquent. He's a private investigator out there, so he's probably a very good observer.
+Okay, but in addition to that, Art, we took a call from one of your listeners out in Tennessee who called here at the UFO Reporting Center a second time. He and I had chatted about a week or week and a half ago, and he said, " Peter, I'm calling to let you know that what I saw over Tennessee about 10 days ago sounds very similar to what is being reported over the program tonight, Art. So it may not be limited or restricted to Colorado. This gentleman is a private investigator, former military. He sounds very, very serious-minded, very eloquent. He's a private investigator out there, so he's probably a very good observer.
 
 [00:24:46] Art Bell:  
 Okay, do either one of you want to hazard a guess as to what we're going through right now?
@@ -3056,7 +3056,7 @@ Would you? Would you? I'm sorry. I'm sorry. Would you get
 over the whole stretch? It was in the billions, but that was over like twenty or thirty years. That's including the colony that would eventually come up.
 
 [03:15:29] Art Bell:  
-All right, all right. Well, I appreciate the call, and I'll check into it. Can you imagine, though, getting on a suppose you had a million dollar Mars trip? Would you get on a million dollar Mars rocket? Remember, eighteen months, food, water, oxygen, exercise. Faster, better, cheaper. Is one thing, but that's really pushing it. Wildcard line, you're on the air.
+All right, all right. Well, I appreciate the call, and I'll check into it. Can you imagine, though, getting on a suppose you had a million dollar Mars trip? Would you get on a million dollar Mars rocket? Remember, 18 months, food, water, oxygen, exercise. Faster, better, cheaper. Is one thing, but that's really pushing it. Wildcard line, you're on the air.
 
 [03:15:56] Caller 23:  
 Yes. Hello.

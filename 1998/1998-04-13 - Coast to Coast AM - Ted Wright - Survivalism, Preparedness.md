@@ -563,7 +563,7 @@ Presidio, right? Lincoln Golf Course, right? And it's dedicated by the Chinese c
 Yes.
 
 [00:36:08] Caller 8:  
-When I was done, I opened my eyes, and there is an angel standing next to me. Now he has a golden tinge, and he's about seventy foot tall, taller than the trees.
+When I was done, I opened my eyes, and there is an angel standing next to me. Now he has a golden tinge, and he's about 70 foot tall, taller than the trees.
 
 [00:36:16] Art Bell:  
 Wait a minute. Wait a minute. He had a golden what?
@@ -593,7 +593,7 @@ Okay, but anyway, so he's wearing sandals.
 Sandals.
 
 [00:36:40] Caller 8:  
-And his kneecaps were above my head, about five feet, and I'm over six foot tall.
+And his kneecaps were above my head, about 5 feet, and I'm over 6 foot tall.
 
 [00:36:44] Art Bell:  
 So he's a big dude.
@@ -773,13 +773,13 @@ You know, in the '50s and '60s, when we were preparing for atomic war, there was
 Even I am old enough to remember all of that.
 
 [00:53:31] Ted Wright:  
-Now the government is is keeping us in complete secrecy. There is a strong belief that it is required that the population be helpless because they're then easy to control. But there are very serious issues that face us as a public. The public, you know, Art. There is a noose around the American public's neck, and it's closing closer and closer. We had this tornado, a very very strong one that killed forty people. We have never in this country had a Kobe or a Chernobyl. We nearly did at Three Mile Island, which was kept very quiet. But we have never had a situation where several thousand people were in demand of services instantly. And if that ever happens here, I just bleed. I cry thinking about it.
+Now the government is is keeping us in complete secrecy. There is a strong belief that it is required that the population be helpless because they're then easy to control. But there are very serious issues that face us as a public. The public, you know, Art. There is a noose around the American public's neck, and it's closing closer and closer. We had this tornado, a very very strong one that killed 40 people. We have never in this country had a Kobe or a Chernobyl. We nearly did at Three Mile Island, which was kept very quiet. But we have never had a situation where several thousand people were in demand of services instantly. And if that ever happens here, I just bleed. I cry thinking about it.
 
 [00:54:25] Art Bell:  
 Well, of course, we have had a couple of very serious hurricanes, and there was much screeching and crying that FEMA was very late on the job. Oh, yeah. And when that many people are affected, it's hard to mobilize enough emergency aid to really get to everybody that quick. So you've got to be ready yourself, or else.
 
 [00:54:47] Ted Wright:  
-But you know there are things that can be done, and can only be done on an agency level. For example, when Hurricane Opal three years ago, I think it was three years, was coming in, there was a mass evacuation ordered. This is Florida, and within thirty minutes, the roads were so clogged and jammed that they were telling people to go back to their homes.
+But you know there are things that can be done, and can only be done on an agency level. For example, when Hurricane Opal three years ago, I think it was three years, was coming in, there was a mass evacuation ordered. This is Florida, and within 30 minutes, the roads were so clogged and jammed that they were telling people to go back to their homes.
 
 [00:55:10] Art Bell:  
 Right.
@@ -815,10 +815,10 @@ If there is a nuclear or a chemical attack or any accident, the worst thing you 
 All right. What would you recommend?
 
 [00:57:01] Ted Wright:  
-Well, most of the modern houses don't lend themselves to safe rooms like the Israelis have. The rooms are too large, so we need to have a have in my book my backyard survival shelter, which is completely airtight. We need to have a room like this that we can go to and be prepared to be there in the event of a nuclear accident, for example, for at least fifteen days, because airborne pollution such as came from Chernobyl is very highly charged atomic particles, but they dispense quite quickly within ten or fifteen days.
+Well, most of the modern houses don't lend themselves to safe rooms like the Israelis have. The rooms are too large, so we need to have a have in my book my backyard survival shelter, which is completely airtight. We need to have a room like this that we can go to and be prepared to be there in the event of a nuclear accident, for example, for at least 15 days, because airborne pollution such as came from Chernobyl is very highly charged atomic particles, but they dispense quite quickly within ten or fifteen days.
 
 [00:57:39] Art Bell:  
-So if you could last fifteen days, you could live.
+So if you could last 15 days, you could live.
 
 [00:57:42] Ted Wright:  
 Yes, oh certainly, no question about it. It's a matter of putting in the foodstuffs, and the other important thing to remember, and we saw this at Chernobyl. When you are outside and that dust comes on you are contaminated. Now, before you go inside to your safe place, you have to hose down and take off your clothes, or you have to be in waterproof gear. Plastic trash bags are fine, so you can hose them down and clean yourself before you go inside. Now, in Chernobyl, they cleared the town of Pripyat, which is where all the workers lived. About three weeks after the accident, they finally decided to tell them. They sent rows of buses into the town. They moved the people out at gunpoint, practically thrust them into buses in the clothes they were wearing, they contaminated the inside of the buses. They drove them into the centre of Kiev. The buses on their tyres carried all the contaminants into the city. And when the people got out of the buses, they contaminated everything they came in contact with. Now in World War Two, I was in Italy when there was a typhus outbreak. Typhus is due to lice, and we set up a tent situation which was not very pleasant. But we herded the population as gently as we could, took off all their clothes, shaved their heads, put them through a de-lousing spray, gave them fresh clothes, and sent them on their way. That was a decontamination area, and that is how the public has to learn. It's very simple, but it has to learn that there's not great fear and panic and rush and everyone try to get away, kill each other in the process. They have to learn that if they stay put and know what to do. If you're in your vehicle, turn off the air conditioning, close the windows, drive to where you have to go.
@@ -872,7 +872,7 @@ You go and look at the grocery stores, and there is immediate panic buying.
 Right.
 
 [01:01:12] Art Bell:  
-And within twelve hours, all the shelves are going to be empty.
+And within 12 hours, all the shelves are going to be empty.
 
 [01:01:17] Ted Wright:  
 Right.
@@ -1043,7 +1043,7 @@ About five hours to and up to between four and five hours. Oh, it will make them
 And what is considered to be a fatal dose?
 
 [01:15:15] Ted Wright:  
-Well, you can take that same dose, seventeen to twenty, and if you're out in it, exposed in it for twenty hours, that's a fatal dose. You've just absorbed enough.
+Well, you can take that same dose, seventeen to twenty, and if you're out in it, exposed in it for 20 hours, that's a fatal dose. You've just absorbed enough.
 
 [01:15:27] Art Bell:  
 All right. What about a really high dose, like fifty to a hundred mR?
@@ -1187,7 +1187,7 @@ Well, from the latest information that I could gather, they've tunneled three le
 Yes, yes.
 
 [01:25:04] Ted Wright:  
-And there are between 750,000 to one million gallons of waste material. The containers that they made for them are already breaking down. They're less than two years old.
+And there are between 750,000 to 1,000,000 gallons of waste material. The containers that they made for them are already breaking down. They're less than two years old.
 
 [01:25:19] Art Bell:  
 What do you think about the high-level site that they're talking about at Yucca Mountain near me?
@@ -1526,13 +1526,13 @@ Yeah, we're not talking about a bomb here. We're talking about radiation fallout
 Actually, if you are at ground zero of a detonation, it doesn't matter anyway, does it? I mean, you as a private citizen, you really couldn't build anything that would protect you against a more or less direct hit.
 
 [01:48:00] Ted Wright:  
-No, not really. They say ten to fifteen miles.
+No, not really. They say 10 to 15 miles.
 
 [01:48:04] Art Bell:  
 Ten.
 
 [01:48:04] Ted Wright:  
-They'll tell you two miles, but it's doubtful.
+They'll tell you 2 miles, but it's doubtful.
 
 [01:48:07] Art Bell:  
 All right, hold on, Ted. We are at the bottom of the hour. My guest is Ted Wright. He has written Wright's Complete Disaster Survival Manual. This is Coast to Coast AM.
@@ -1544,7 +1544,7 @@ And a guest who knows about survival-he went through the London bombing. That's 
 Well, all right. Ted Wright is my guest. We are talking about survival, something that interests some of you and not others. As you know, I've been suggesting to you. I felt a coming earthquake earlier today. There was an earthquake in South Carolina, and here is a caller from South Carolina. Did you feel that earthquake today, sir?
 
 [01:52:09] Caller 13:  
-No, I didn't. I was. I'm probably about twenty miles from where it happened.
+No, I didn't. I was. I'm probably about 20 miles from where it happened.
 
 [01:52:13] Art Bell:  
 Huh.
@@ -1778,7 +1778,7 @@ About them storing stuff near you.
 Yes.
 
 [02:00:18] Caller 15 (Bob):  
-Well, it's well, they're going to use it up. I used to work out there, and they have a what they call a plasma generator. They use spent nuclear pellets, bombarded with lasers, until it goes molten. It compresses, and it goes off like a small sun going nova. They can generate enough power to run a town for a fifteen thousand people for about ten minutes.
+Well, it's well, they're going to use it up. I used to work out there, and they have a what they call a plasma generator. They use spent nuclear pellets, bombarded with lasers, until it goes molten. It compresses, and it goes off like a small sun going nova. They can generate enough power to run a town for a fifteen thousand people for about 10 minutes.
 
 [02:00:45] Art Bell:  
 Well, that storage facility. You did say you're in Las Vegas, right?
@@ -1802,7 +1802,7 @@ It's not just going to be stored; they're actually going to be using it.
 Well, I've not heard of those plans. I hope that's true, although I don't know how wild I am about mini suns going off near me either. Wildcard line, you're on the air with Ted Wright. Hello.
 
 [02:01:10] Caller 16 (Helen):  
-Thank you. This is Helen from Cincinnati. Hi. I would like to say that we ten years ago the Fernald uranium processing plant was closed down around here, and they operated under the guise of a fertilizer plant, but it was really uranium. And there was a money settlement and a medical checkup for those living within six miles, but we didn't know any of that, so we moved in here ten years ago, two miles from the plant.
+Thank you. This is Helen from Cincinnati. Hi. I would like to say that we 10 years ago the Fernald uranium processing plant was closed down around here, and they operated under the guise of a fertilizer plant, but it was really uranium. And there was a money settlement and a medical checkup for those living within six miles, but we didn't know any of that, so we moved in here 10 years ago, two miles from the plant.
 
 [02:01:36] Art Bell:  
 Boy,
@@ -2090,7 +2090,7 @@ And I hear you had a lot of people call in, and I've stored water up to two year
 Right.
 
 [02:20:22] Caller 20:  
-They come in fifty gallon size and smaller.
+They come in 50 gallon size and smaller.
 
 [02:20:25] Art Bell:  
 Right.

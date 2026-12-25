@@ -401,7 +401,7 @@ Really?
 Oh, gosh we walked for an hour and a half.
 
 [00:32:25] Caller 3 (Jeff):  
-I found it in about ten minutes.
+I found it in about 10 minutes.
 
 [00:32:28] Art Bell:  
 Well, you probably got straight—
@@ -2012,13 +2012,13 @@ I guess that was stupid.
 Anyway, what's up?
 
 [02:25:32] Caller 23 (Jeff):  
-Hey, Art, did I get you right about a was it a six ton air conditioner?
+Hey, Art, did I get you right about a was it a 6 ton air conditioner?
 
 [02:25:37] Art Bell:  
 Five.
 
 [02:25:38] Caller 23 (Jeff):  
-Five ton.
+5 ton.
 
 [02:25:38] Art Bell:  
 Yeah, five.

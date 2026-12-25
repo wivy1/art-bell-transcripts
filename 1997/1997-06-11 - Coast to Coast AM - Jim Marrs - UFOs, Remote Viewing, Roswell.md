@@ -1580,7 +1580,7 @@ I'm here in Yakima.
 Yakima, Washington. All right. Yes, sir.
 
 [02:34:29] Caller 11:  
-Listen, I'd like to first mention one thing. I ordered the Kido Slim. I've been on it five days, and I've lost three pounds. Wonderful product.
+Listen, I'd like to first mention one thing. I ordered the Kido Slim. I've been on it five days, and I've lost 3 pounds. Wonderful product.
 
 [02:34:36] Art Bell:  
 Oh, Kido Slim, yes.

@@ -3342,7 +3342,7 @@ Yeah, that was a spooky show too. And then I had one comment too on James tonigh
 Yes.
 
 [02:37:57] Caller 17 (Cyan):  
-And some of the things that James was reading tonight reminded me of when I had her over. And we had a group of nine people here, and she gave like 45-minute readings to all of us. We were here almost ten hours, and some about seven out of the nine people that she gave readings to, a lot of the things that she said would happen have happened. And what really scared me was one of my friends that was here that she told to be cautious of her health, in particular a stroke. This was on a Saturday evening, Saturday night. The next day she had one. So.
+And some of the things that James was reading tonight reminded me of when I had her over. And we had a group of nine people here, and she gave like 45-minute readings to all of us. We were here almost 10 hours, and some about seven out of the nine people that she gave readings to, a lot of the things that she said would happen have happened. And what really scared me was one of my friends that was here that she told to be cautious of her health, in particular a stroke. This was on a Saturday evening, Saturday night. The next day she had one. So.
 
 [02:38:35] Art Bell:  
 Now that would definitely freak me out.

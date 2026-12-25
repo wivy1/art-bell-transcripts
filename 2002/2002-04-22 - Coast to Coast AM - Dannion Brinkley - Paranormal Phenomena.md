@@ -256,7 +256,7 @@ The point was at the after this lightning strike and being suspended in the air 
 Well, somebody who discovered you,
 
 [00:17:57] Dannion Brinkley:  
-My wife Sandy. She was standing in the kitchen, preparing dinner, and she heard the lightning bolt, and she stepped in the hallway and yelled that that was a close one. The guy on the other end of the phone, Tommy, which TM, which is my friend for forty years, he came over because he heard the phone go dead and he heard the thunder, and he only lived about maybe a half a mile from me, a quarter mile.
+My wife Sandy. She was standing in the kitchen, preparing dinner, and she heard the lightning bolt, and she stepped in the hallway and yelled that that was a close one. The guy on the other end of the phone, Tommy, which TM, which is my friend for 40 years, he came over because he heard the phone go dead and he heard the thunder, and he only lived about maybe a half a mile from me, a quarter mile.
 
 [00:18:20] Art Bell:  
 All right, so you were literally on fire when they found you, were you?
@@ -1461,7 +1461,7 @@ Absolutely.
 And this is important because he, Dannion, chronicled all this. You see, in his book, "Saved Saved by the Light," right?
 
 [01:39:57] Dannion Brinkley:  
-Yeah, I've been talking about it for twenty-five years.
+Yeah, I've been talking about it for 25 years.
 
 [01:39:59] Art Bell:  
 Yeah, my point is that a lot of the predictions, which we won't go through now, I mean, very specific things that you knew were going to happen, or you were shown would happen.
@@ -1980,7 +1980,7 @@ Compassion in action. I mean, you know, just the foundation and the trainings. T
 But there's such a difference between describing something in the first person as you could do to somebody who'd be lying on a bed and dying, and somebody trying to do it, having been trained by you. Well, maybe there's got to be such a big difference.
 
 [02:21:34] Dannion Brinkley:  
-Well, it is a big difference. But you, there are times like now with compassion action. There's 4,800 of them, and the stories that they tell me that the things that happen to them, and they have to come and tell Daddy, you know, have to come and run it by me, and these are the people who really get out every day, hundreds of hours, aren't you? You know, twenty-seven thousand hours, my people put in in in VAs and places across America. That's twenty-seven thousand one hundred thirty point three documented hours. There's another thirty-four thousand that can't come under the criteria, you know. But the the basis of what they have achieved and why, because like me, I've always volunteered for twenty-four years because I know that's where I am the closest to that world out there.
+Well, it is a big difference. But you, there are times like now with compassion action. There's 4,800 of them, and the stories that they tell me that the things that happen to them, and they have to come and tell Daddy, you know, have to come and run it by me, and these are the people who really get out every day, hundreds of hours, aren't you? You know, twenty-seven thousand hours, my people put in in in VAs and places across America. That's twenty-seven thousand one hundred thirty point three documented hours. There's another thirty-four thousand that can't come under the criteria, you know. But the the basis of what they have achieved and why, because like me, I've always volunteered for 24 years because I know that's where I am the closest to that world out there.
 
 [02:22:20] Art Bell:  
 I understand. You're passionate about all this, folks. What again? I'm. Well, I want to ask you, Dan. What is your current condition? How are your blood levels?
@@ -2208,7 +2208,7 @@ As you were there going through the stuff, what Compassion in Action is... Now f
 I will.
 
 [02:42:01] Dannion Brinkley:  
-But what I try to do is to train people. You know, after three near-death experiences and being around, you know, I spent eight thousand hours and I've been at the bedside of two hundred and ninety-six people, and I study it and I can take those things and help people just like what you're saying. So you can deal with that because if you are able to deal with that, you can really live life. You can explore things like what Art talks about, and you have time for your own personal self because you're not so caught up in it. And that's what I'm really all about. Go to Dannion dot... Go to Art Bell, Dannion dot com, and then comp... Then just push up CIA Compassion in Action, and it'll take you to where you can sign up and who and what you look at and all that stuff.
+But what I try to do is to train people. You know, after three near-death experiences and being around, you know, I spent eight thousand hours and I've been at the bedside of 296 people, and I study it and I can take those things and help people just like what you're saying. So you can deal with that because if you are able to deal with that, you can really live life. You can explore things like what Art talks about, and you have time for your own personal self because you're not so caught up in it. And that's what I'm really all about. Go to Dannion dot... Go to Art Bell, Dannion dot com, and then comp... Then just push up CIA Compassion in Action, and it'll take you to where you can sign up and who and what you look at and all that stuff.
 
 [02:42:43] Caller 13 (Marlee):  
 Well, thank you so much.
@@ -2736,7 +2736,7 @@ And you know something I wanted to mention about Canada, Art, and I I'm trying n
 Oh, Quebec City.
 
 [03:11:52] Dannion Brinkley:  
-And there's a hundred thousand people up there protesting.
+And there's 100,000 people up there protesting.
 
 [03:11:55] Art Bell:  
 I know,

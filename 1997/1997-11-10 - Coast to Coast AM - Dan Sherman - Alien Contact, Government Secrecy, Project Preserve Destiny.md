@@ -575,7 +575,7 @@ I've only intuitively communicated with well, other than the computer, which I h
 Did you have anybody? Did you have a handler? Did you have a yeah a contact at this base?
 
 [00:50:38] Dan Sherman:  
-Yeah, I had a commander at each base. What I called my PPD commander. PPD. I had one. The one that at the NSA school that I went to, he obviously was my first one, and he during one of our meetings he said that I would be handed off to my next one. In person or vocally, but I would be handed off to the next one, and I wasn't to discuss with anybody else, obviously. So during the when I got to my first contact base, excuse me, I was I received a phone call from the first captain, and he told me that to hang up the phone, and I would receive a call within about thirty seconds of my next commander from my next commander.
+Yeah, I had a commander at each base. What I called my PPD commander. PPD. I had one. The one that at the NSA school that I went to, he obviously was my first one, and he during one of our meetings he said that I would be handed off to my next one. In person or vocally, but I would be handed off to the next one, and I wasn't to discuss with anybody else, obviously. So during the when I got to my first contact base, excuse me, I was I received a phone call from the first captain, and he told me that to hang up the phone, and I would receive a call within about 30 seconds of my next commander from my next commander.
 
 [00:51:32] Art Bell:  
 Okay,

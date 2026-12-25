@@ -1373,13 +1373,13 @@ That's, that's, this is another scientist on the east coast that's doing the sam
 So what do you think they were trying to do? Reproduce this?
 
 [01:16:16] Caller 2 (Chuck):  
-Well, here's here's what here's what I found out later is is they they can take and take these spore cells, and they can they can cultivate them and actually grow them, and they were they were they're doing this documentary and my collector friend said the guy's going to get a Nobel Prize. Well, it sounds to me like, from what you said in the news tonight, there are other people working on the same thing. They're at least Sporso. Well, I said, well, I go out to the villages and buy ivory from the Eskimos, and I went. I says I sent a flyer out to this village out in the middle of Bering Sea where people have lived for over two thousand years, and I put something on the board that said reward for you know ancient old meat caches in
+Well, here's here's what here's what I found out later is is they they can take and take these spore cells, and they can they can cultivate them and actually grow them, and they were they were they're doing this documentary and my collector friend said the guy's going to get a Nobel Prize. Well, it sounds to me like, from what you said in the news tonight, there are other people working on the same thing. They're at least Sporso. Well, I said, well, I go out to the villages and buy ivory from the Eskimos, and I went. I says I sent a flyer out to this village out in the middle of Bering Sea where people have lived for over 2,000 years, and I put something on the board that said reward for you know ancient old meat caches in
 
 [01:17:00] Art Bell:  
 Frozen frozen flesh
 
 [01:17:02] Caller 2 (Chuck):  
-Frozen meat, and it was real really a fascinating experience. I hadn't been out there in years and years, and these these Siberian Yupik Eskimos have lived there for over two thousand years. Well, when they hunt the walrus in the in the spring, they bury the meat. They take a big piece of the hide off and they wrap the meat up in it, and they bury it in these holes that are sometimes fifteen feet deep. It's like a refrigerator.
+Frozen meat, and it was real really a fascinating experience. I hadn't been out there in years and years, and these these Siberian Yupik Eskimos have lived there for over 2,000 years. Well, when they hunt the walrus in the in the spring, they bury the meat. They take a big piece of the hide off and they wrap the meat up in it, and they bury it in these holes that are sometimes fifteen feet deep. It's like a refrigerator.
 
 [01:17:27] Art Bell:  
 So, in other words, they from time to time might come on a stash, a very ancient stash.
@@ -1568,7 +1568,7 @@ All right, sir. Appreciate the call from Fairbanks. Fresh meat, huh? Yikes!
 Can you imagine barreling down the highway in the middle of a dark Nevada night in an eighteen-wheeler, hearing all this stuff, man. I'd stop the rig. I'd get on the CB. I'd call for company, and I don't think I'd move until I'd heard the last of it, either that, or I'd switch to music.
 
 [01:29:08] Art Bell:  
-All right, once again into the night and the unknown we go. We're in open lines. We're kind of talking about monsters of all kinds. Randy in Keefville, Louisiana writes: These ancient animals-the ones we were talking about a moment ago-these ancient animals are dead for a reason. And what kind of diseases are these scientists going to release upon us that lived twenty thousand years ago and killed these animals off? Has anybody thought about any of this? It's wrong, it's bad, and it's dangerous. And I do know they're doing it too. They all died, and hasn't it occurred to anybody out there that there must be a good reason why they died? And I'm not sure if we really want to find out, but I guess we're going to, aren't we?
+All right, once again into the night and the unknown we go. We're in open lines. We're kind of talking about monsters of all kinds. Randy in Keefville, Louisiana writes: These ancient animals-the ones we were talking about a moment ago-these ancient animals are dead for a reason. And what kind of diseases are these scientists going to release upon us that lived 20,000 years ago and killed these animals off? Has anybody thought about any of this? It's wrong, it's bad, and it's dangerous. And I do know they're doing it too. They all died, and hasn't it occurred to anybody out there that there must be a good reason why they died? And I'm not sure if we really want to find out, but I guess we're going to, aren't we?
 
 East of the Rockies, you're on the air. Good morning. Hello.
 

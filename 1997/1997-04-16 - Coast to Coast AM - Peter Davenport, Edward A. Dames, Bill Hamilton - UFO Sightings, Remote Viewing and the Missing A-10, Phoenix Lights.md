@@ -173,7 +173,7 @@ You know that's curious. Art. Some people said that you could see stars between 
 Wow.
 
 [00:27:06] Peter Davenport:  
-We have a stack of written reports now, about two inches thick, and people again can see a brief summary of that event. In point of fact, I've been in frequent contact with Bill Hamilton and Tom Taylor. Tom Taylor is the state director for MUFON out there. They have done a magnificent job.
+We have a stack of written reports now, about 2 inches thick, and people again can see a brief summary of that event. In point of fact, I've been in frequent contact with Bill Hamilton and Tom Taylor. Tom Taylor is the state director for MUFON out there. They have done a magnificent job.
 
 [00:27:24] Art Bell:  
 Bill Hamilton got video of it, didn't he?
@@ -227,7 +227,7 @@ Good. I was just wanting to relay a little information to you. You just mentione
 At tropospheric levels, yes.
 
 [00:32:57] Caller 1:  
-Right. Well, I was just looking here in my encyclopedia, and just for information, it does say that the troposphere extends from the surface of the Earth to approximately five miles over the poles and ten miles over the equator. And this is basically where all our weather takes place. So that kind of gives you an idea of the altitude.
+Right. Well, I was just looking here in my encyclopedia, and just for information, it does say that the troposphere extends from the surface of the Earth to approximately 5 miles over the poles and 10 miles over the equator. And this is basically where all our weather takes place. So that kind of gives you an idea of the altitude.
 
 [00:33:20] Art Bell:  
 So, that would be how high again, please?
@@ -236,7 +236,7 @@ So, that would be how high again, please?
 It says here on the average, the troposphere extends about five miles over the north and south poles, and about ten miles over the equator.
 
 [00:33:33] Art Bell:  
-So it would vary in a linear fashion from the poles down to the equator, five to ten miles.
+So it would vary in a linear fashion from the poles down to the equator, 5 to 10 miles.
 
 [00:33:39] Caller 1:  
 Right.
@@ -1478,7 +1478,7 @@ Yeah,
 We had a standard cover story. Now, when it goes into this kind of condition of of readiness or alert, then I don't think you're going to get the straight scoop.
 
 [01:55:19] Art Bell:  
-Yeah. back now to the sightings there in Arizona, and let's talk a little bit about the military response there. What was the chronology of that like? I know at first they said flares. did the military story change, or what's chronology there? Because obviously you're going to be in contact with the military.
+Yeah. Back now to the sightings there in Arizona, and let's talk a little bit about the military response there. What was the chronology of that like? I know at first they said flares. Did the military story change, or what's chronology there? Because obviously you're going to be in contact with the military.
 
 [01:55:43] Bill Hamilton:  
 Well, this is very interesting because one of the producers from Strange Universe contacted a colonel out at Luke Air Force Base, and he was trying to give the story that some crazy pilot was up there with a light rig, and he was maneuvering his plane between radar coverage. And this didn't sound right. So the very next day, Tom King called Luke out there, and the story he got. Eventually, he talked to a colonel as well. Was as far as they were concerned, these lights that were being reported above Phoenix were remain unidentified, and that MUFON was investigating it, and they had nothing to do with it.
@@ -1825,7 +1825,7 @@ And you flew out of formation and you headed north into the Colorado Mountains, 
 Okay.
 
 [02:19:52] Art Bell:  
-Before you landed your airplane, you'd probably take one of those four hundred pound, five hundred pound bombs, and drop it.
+Before you landed your airplane, you'd probably take one of those 400 pound, 500 pound bombs, and drop it.
 
 [02:20:02] Caller 22 (Susan):  
 Okay.

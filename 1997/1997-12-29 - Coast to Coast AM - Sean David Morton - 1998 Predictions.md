@@ -68,7 +68,7 @@ Good evening, Art. My name is Pat, and calling from San Pedro, California, the L
 Yes, fine, Pat. Welcome.
 
 [00:16:39] Caller 2 (Pat):  
-Art, about two months ago, I was fishing off the back end of Catalina Island, and I happened to come across come up about a craft that was hovering just above the water. And a time lapse of about ten hours took effect. Matter of fact, the sun came up without me even knowing it.
+Art, about two months ago, I was fishing off the back end of Catalina Island, and I happened to come across come up about a craft that was hovering just above the water. And a time lapse of about 10 hours took effect. Matter of fact, the sun came up without me even knowing it.
 
 [00:16:57] Art Bell:  
 You mean you lost ten hours of time?
@@ -80,13 +80,13 @@ Ten hours of time, minimum. And the reason why I know is because the area that I
 Right.
 
 [00:17:20] Caller 2 (Pat):  
-And when I went back to it was ten hours later. And at that time, the only thing that I remember about the experience was that a major contact with alien life will make place November 15th-ish.
+And when I went back to it was 10 hours later. And at that time, the only thing that I remember about the experience was that a major contact with alien life will make place November 15th-ish.
 
 [00:17:38] Art Bell:  
 Wait a minute. Take place, right? Is what you're trying to say?
 
 [00:17:42] Caller 2 (Pat):  
-Yes, that's what I was left with as far as memory. Everything else was completely blank as far as what had happened during the ten hours.
+Yes, that's what I was left with as far as memory. Everything else was completely blank as far as what had happened during the 10 hours.
 
 [00:17:54] Art Bell:  
 All right. Wait a minute. Wait a minute. I've got to get this down. Alien life contacts. Did you say January or November?
@@ -1307,7 +1307,7 @@ Okay, here we go. All right, this is the great one. In 1992, I wrote a manuscrip
 Right. Well, strangely enough, that happened the second time. I remember.
 
 [01:54:19] Sean David Morton:  
-And so this is sort of how time works when you actually have these visions; they don't make sense and they don't fit into a box. But I also initially at that time in '92, I felt that he was going to be the last elected president of the United States. I feel that that has changed simply because people got mad enough in 1994 and felt that they were taking enough control over the government that things didn't begin to collapse, but that I do not feel, and I said this back in '92, that Clinton would finish his term in office. Now, it's been kind of interesting because here's another odd thing in the newsletter. Like for example, and I think it was December, the first ten days of December of '95, I saw death around the White House. I saw something that was going on in those first ten days where there was a violent act or an assassination attempt. Well, lo and behold, there's a man with a knife who shot. I mean, literally on the White House lawn by security people. So that's the death that I was seeing around the White House. Okay. So I ran this by. I actually called Stacy Dean, who's actually down there in Las Vegas in Nevada, and I asked Stacy to run some charts on Bill Clinton, and they actually come up very interesting. And I will get to make my one outrageous prediction. I get to make one outrageous prediction on your show, you know, just so I do not incur the wrath of the gods. But I think that things are going to get so nasty, and there is going to be so much skulduggery, and Clinton is going to resort to every low trick, dirty trick, rotten lick, low kick that he can get.
+And so this is sort of how time works when you actually have these visions; they don't make sense and they don't fit into a box. But I also initially at that time in '92, I felt that he was going to be the last elected president of the United States. I feel that that has changed simply because people got mad enough in 1994 and felt that they were taking enough control over the government that things didn't begin to collapse, but that I do not feel, and I said this back in '92, that Clinton would finish his term in office. Now, it's been kind of interesting because here's another odd thing in the newsletter. Like for example, and I think it was December, the first 10 days of December of '95, I saw death around the White House. I saw something that was going on in those first ten days where there was a violent act or an assassination attempt. Well, lo and behold, there's a man with a knife who shot. I mean, literally on the White House lawn by security people. So that's the death that I was seeing around the White House. Okay. So I ran this by. I actually called Stacy Dean, who's actually down there in Las Vegas in Nevada, and I asked Stacy to run some charts on Bill Clinton, and they actually come up very interesting. And I will get to make my one outrageous prediction. I get to make one outrageous prediction on your show, you know, just so I do not incur the wrath of the gods. But I think that things are going to get so nasty, and there is going to be so much skulduggery, and Clinton is going to resort to every low trick, dirty trick, rotten lick, low kick that he can get.
 
 [01:56:00] Art Bell:  
 So, in other words, there'll be no change

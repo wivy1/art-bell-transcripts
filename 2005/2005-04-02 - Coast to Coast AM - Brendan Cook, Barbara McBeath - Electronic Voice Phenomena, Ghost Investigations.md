@@ -57,7 +57,7 @@ Next question is: A friend of mine told me that Malachi Martin died. Is that cor
 Yes, sir.
 
 [00:26:04] Caller 1:  
-I'm sorry to hear that, and that's all I had. You have a great night, Art. It's been a pleasure listening to you over ten years.
+I'm sorry to hear that, and that's all I had. You have a great night, Art. It's been a pleasure listening to you over 10 years.
 
 [00:26:09] Art Bell:  
 Take care. You have a very, very good night. Father Malachi Martin was an extremely special man. A very special man. They offered some CDs, I believe, of those programs. I don't. I'm not sure. I don't think you can still get them, but if you can, they're really, really, really well worth a listen. There is, there is no new Malachi Martin that I'm aware of. He was a very special man, a consultant to two popes, and had a very, very much an inside track to what was going on in the Vatican. Some of what he said was very controversial. Most of it was extremely believable. And if you ever get a chance to hear any of the shows that I did with Father Malachi Martin, you don't want to pass that opportunity up. Believe me. Wildcard line, you're on the air. Hi.
@@ -1525,7 +1525,7 @@ About the only other thing you should know is that you will hear water in this c
 Really?
 
 [01:57:53] Brendan Cook:  
-There was absolutely no water in this building. The water, I mean, this building hasn't had water for over twenty years. I mean, it doesn't have water running to it. Period.
+There was absolutely no water in this building. The water, I mean, this building hasn't had water for over 20 years. I mean, it doesn't have water running to it. Period.
 
 [01:58:01] Art Bell:  
 All right, let's let everybody decide for themselves. Here it Can't breathe. Can't breathe. God. All right. I want to go over exactly what they just heard. I've got the transcription here, and it says, "Rough translation: Kid: 'Help me! Can't breathe. I couldn't breathe.' Deep man's voice: 'Murder.' Kid: 'I can't breathe.' Very low man's voice: 'I couldn't breathe.' Kid's voice continues, not sure what's being said. Woman's voice: 'I couldn't breathe.'" Just after this, you begin hearing the water thrashing sounds for around fifteen or twenty seconds, followed by a big thud. I heard that, and then silence again. Now, again, folks, this was recorded in a completely empty room, so there should have been nothing at all. Of course, they broke down the voices. What I'm going to do is I'm going to replay this, but I'm not going to play the bit at the end where they just repeat the voices again and again. You will hear again this, and it's pretty hard to hear in the beginning. But boy, when that water starts, so I'm going to play the first part only again. Here we go. You have never, ever had anything like this, and brought us anything like this ever in the past, have you?

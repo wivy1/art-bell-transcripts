@@ -98,7 +98,7 @@ Usually, when we're building with aluminum in something, we are putting and addi
 Yes.
 
 [00:10:29] Linda Moulton Howe:  
-Ten inches long and one and a half inches wide.
+10 inches long and one and a half inches wide.
 
 [00:10:31] Art Bell:  
 That's right.

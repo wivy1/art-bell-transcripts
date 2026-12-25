@@ -140,7 +140,7 @@ No, no, no. In other words, information about the object simply because I establ
 Well, it certainly establishes that if they don't, they're idiots.
 
 [00:10:13] Peter Gersten:  
-Well, that is true, and it establishes that they have to. In other words, this is not something that's only being tested over Area 51 or at altitudes no one can detect or satellite detection that we don't know about. This is something that is being seen in populated areas over the last twenty years by thousands of people.
+Well, that is true, and it establishes that they have to. In other words, this is not something that's only being tested over Area 51 or at altitudes no one can detect or satellite detection that we don't know about. This is something that is being seen in populated areas over the last 20 years by thousands of people.
 
 [00:10:32] Art Bell:  
 Here, here. Look here. If it's not the U.S. government, I mean, if it is the U.S. government, and they're flying as you pointed out over populated areas, which they certainly are, then you know you don't do that with secret big anti-gravitic type craft. If you're the U.S. government, if you want to fight to keep a secret, it just doesn't make sense. So there's only one other option, and they should know about that too.
@@ -2936,7 +2936,7 @@ And then a matter of scars have got lumps in them. You can feel something undern
 Well, that's enough for me. I would go and I would go to a doctor. Get an X-ray.
 
 [03:13:00] Caller 9:  
-I'm just kind of tripping on this because I've had periods where I've sat on my bed. I just thought I'd been having seizures, you know, kind of all seizures. I don't have epilepsy, but I have, I think I have the past three years because I'll be sitting on the edge of my bed and I'll come out of it ten hours later, sitting in the same spot without have gone to sleep or anything. Just like I don't remember anything.
+I'm just kind of tripping on this because I've had periods where I've sat on my bed. I just thought I'd been having seizures, you know, kind of all seizures. I don't have epilepsy, but I have, I think I have the past three years because I'll be sitting on the edge of my bed and I'll come out of it 10 hours later, sitting in the same spot without have gone to sleep or anything. Just like I don't remember anything.
 
 [03:13:24] Art Bell:  
 All right.

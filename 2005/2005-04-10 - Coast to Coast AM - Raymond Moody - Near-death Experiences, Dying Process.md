@@ -819,7 +819,7 @@ I mean, they are life-changing.
 Oh yes.
 
 [01:42:22] Raymond Moody:  
-This happened well over ten years ago now. This thing I'm talking about, and I still think about it almost every day. Just absolutely bewildering to me.
+This happened well over 10 years ago now. This thing I'm talking about, and I still think about it almost every day. Just absolutely bewildering to me.
 
 [01:42:32] Art Bell:  
 Doctor, do you think there is any difference in the number of NDEs that occur to people who are anticipating death versus those who get into some sort of flash accident, and I'm asking this for an I hope an obvious reason. If you're anticipating death in our modern day, we've had so much on the air in the media about NDEs that one might imagine a person would have an expectation built up, or even certainly be thinking very hard about the possibility of an afterlife as they near their death. They know it's coming. They know they've got a fatal disease or whatever. Versus somebody who kaboom gets into an accident, didn't see it coming, didn't even give it a moment's thought, and there it is.

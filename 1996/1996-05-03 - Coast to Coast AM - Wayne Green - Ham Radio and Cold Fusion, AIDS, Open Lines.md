@@ -989,7 +989,7 @@ Doesn't make any difference.
 No difference.
 
 [01:02:34] Wayne Green:  
-No, no. We're in a glass. Whether we're one or two inches apart doesn't make much difference.
+No, no. We're in a glass. Whether we're 1 or 2 inches apart doesn't make much difference.
 
 [01:02:39] Art Bell:  
 Okay. Art, please ask Wayne if he knows what the maximum operating temperature of the Patterson cell is. A Patterson cell hooked to a Tesla turbine will provide about 80 kilowatts, provided the cell can operate at a steam-producing temperature, and it would fit in the shack you store your gardening tools and lawnmower in.
@@ -1511,7 +1511,7 @@ And the amount of radiation that you get.
 Yes.
 
 [01:34:15] Wayne Green:  
-Now the scientific information that's available says that it would take about six feet of lead to protect one from those solar flares. Once you get outside the Van Allen belt, and they didn't have anything like that. That limb was flimsy.
+Now the scientific information that's available says that it would take about 6 feet of lead to protect one from those solar flares. Once you get outside the Van Allen belt, and they didn't have anything like that. That limb was flimsy.
 
 [01:34:32] Art Bell:  
 So they should be dead.
@@ -1709,7 +1709,7 @@ Well, the government is pretty good at keeping secrets. At times, I know that I'
 Wasn't there a news item? They believed they had found her remains or remains of the airplane on a South Pacific island.
 
 [01:40:02] Wayne Green:  
-There's been a number of those. They they went there in one island and looked for it and found a shoe that they thought might have been hers. But there's a book out just thirty years ago by Fred Goerner that told the the real story, the honest story of what happened to her and what it was all about. And that this it was called a search for Amelia Earhart. It's available in paperback and hardback. I've got both copies here.
+There's been a number of those. They they went there in one island and looked for it and found a shoe that they thought might have been hers. But there's a book out just 30 years ago by Fred Goerner that told the the real story, the honest story of what happened to her and what it was all about. And that this it was called a search for Amelia Earhart. It's available in paperback and hardback. I've got both copies here.
 
 [01:40:29] Art Bell:  
 Well, I'll buy it. What happened to her?

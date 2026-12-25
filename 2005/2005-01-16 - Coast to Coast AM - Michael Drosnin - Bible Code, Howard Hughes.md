@@ -1328,7 +1328,7 @@ Well, it's you have to, of course, think of it two ways in the terms of then and
 Well, in today's dollars,
 
 [02:03:14] Michael Drosnin:  
-Howard Hughes became- In 1968, Fortune magazine declared him the first American billionaire. They said he had $1.3 billion. Now, later, when a small part of his empire was sold to General Motors, it was sold for five billion. So you can see that, of course, if you think of it, and that was like ten years ago. So if you think of it now in today's terms,
+Howard Hughes became- In 1968, Fortune magazine declared him the first American billionaire. They said he had $1.3 billion. Now, later, when a small part of his empire was sold to General Motors, it was sold for five billion. So you can see that, of course, if you think of it, and that was like 10 years ago. So if you think of it now in today's terms,
 
 [02:03:47] Art Bell:  
 Yes.
@@ -1634,7 +1634,7 @@ One day -
 How could a man so manipulative and aware of government turn his back on what's happening?
 
 [02:24:15] Michael Drosnin:  
-Because to him, the world was himself. And one day in the Bahamas, he's now not gotten up out of bed for more than fifteen years.
+Because to him, the world was himself. And one day in the Bahamas, he's now not gotten up out of bed for more than 15 years.
 
 [02:24:31] Art Bell:  
 Oh my God!
@@ -1892,7 +1892,7 @@ And it was right before he flew again, at the age of seventy, buck naked.
 Right.
 
 [02:40:02] Michael Drosnin:  
-After lying in bed for more than fifteen years. Okay.
+After lying in bed for more than 15 years. Okay.
 
 [02:40:06] Caller 8 (Richard):  
 And there was a time with the governor.

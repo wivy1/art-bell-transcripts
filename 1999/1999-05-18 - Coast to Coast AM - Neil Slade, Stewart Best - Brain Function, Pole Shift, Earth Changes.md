@@ -2470,13 +2470,13 @@ I can't believe that.
 But if it was if it was as slow as you suggest, then you're going to have to tell me where the woolly mammoth, the and all the rest of this sort of thing, where there was vegetation, where it was tropical, and then suddenly it was ice.
 
 [02:36:34] Caller 8 (John):  
-Well, Art, Art, there's no there's no scientific literature over the last thirty years where they've looked at these mammoths, where it says that the vegetation was tropical. What what it says is that you had arctic type plants in the stomach of these animals.
+Well, Art, Art, there's no there's no scientific literature over the last 30 years where they've looked at these mammoths, where it says that the vegetation was tropical. What what it says is that you had arctic type plants in the stomach of these animals.
 
 [02:36:48] Art Bell:  
 Arctic type plants.
 
 [02:36:50] Caller 8 (John):  
-I don't know where where this claim is coming from. I've heard creationists make this argument about buttercups being inside, but they fail to point out that there are a number of species of buttercups, and some of them are arctic plants, meaning the plants that grow in the Arctic. These are what you find in the stomach of these animals. Now, certainly the climate was warmer, you know, fifteen thousand years ago.
+I don't know where where this claim is coming from. I've heard creationists make this argument about buttercups being inside, but they fail to point out that there are a number of species of buttercups, and some of them are arctic plants, meaning the plants that grow in the Arctic. These are what you find in the stomach of these animals. Now, certainly the climate was warmer, you know, 15,000 years ago.
 
 [02:37:11] Art Bell:  
 It had to have been. I mean, you don't get buttercups at a hundred below.
@@ -2497,7 +2497,7 @@ Toward the shore, only toward the shore areas where
 there's a melt, just a barely barely a melt.
 
 [02:37:33] Caller 8 (John):  
-Yeah, but the in the scientific literature, the stomachs of these animals over the last thirty years, these have been done. There is no claim in any of this literature of the plants being tropical. The animal, the the plants in the stomach of these animals has been said to be Arctic plants. So I don't like I don't understand why this keeps coming up. You know.
+Yeah, but the in the scientific literature, the stomachs of these animals over the last 30 years, these have been done. There is no claim in any of this literature of the plants being tropical. The animal, the the plants in the stomach of these animals has been said to be Arctic plants. So I don't like I don't understand why this keeps coming up. You know.
 
 [02:37:59] Art Bell:  
 Well, it keeps coming up because scientists keep finding it.

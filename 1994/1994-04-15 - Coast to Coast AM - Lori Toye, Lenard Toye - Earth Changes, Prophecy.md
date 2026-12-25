@@ -589,7 +589,7 @@ I see it every day. We call it here the spiritual awakening. When I first starte
 
 And now there are New Age bookstores everywhere. Everyone is very open and talking about this connection that they're making to their inner self.
 
-Two of the bestsellers now, in terms of books, Embraced by the Light by Betty Eadie and James Redfield, The Celestine Prophecy, bestsellers. That would have never happened twenty years ago.
+Two of the bestsellers now, in terms of books, Embraced by the Light by Betty Eadie and James Redfield, The Celestine Prophecy, bestsellers. That would have never happened 20 years ago.
 
 [00:43:38] Art Bell:  
 So okay, well, there's a good answer then. Those are, I suppose, reasons to find hope. How does New Ageism differ from traditional religion, Lori?
@@ -778,7 +778,7 @@ Hello. Hello. KVI Seattle.
 Yes, in Seattle.
 
 [00:55:40] Caller 2:  
-I have one comment, one question. I did not hear the first hour. One comment is that that lake, that of which she speaks, has it's a man-made lake, and the stones have interlocking joints on the end, and they weigh about seventy tons each. And the question is, is what is her view on thermonuclear war?
+I have one comment, one question. I did not hear the first hour. One comment is that that lake, that of which she speaks, has it's a man-made lake, and the stones have interlocking joints on the end, and they weigh about 70 tons each. And the question is, is what is her view on thermonuclear war?
 
 [00:56:02] Art Bell:  
 All right, that's a good one. Is that part of the equation, Lori?
@@ -1791,7 +1791,7 @@ there was quite an energy going towards California around the first of May of la
 
 I checked in and discovered that there was too an energy that was happening at that time. That yes, there could be some type of cataclysmic earthquake.
 
-So we gathered about twenty people together and did what is known as an earth healing ceremony. And and it would be more quote unquote religious in nature, but we we drew from
+So we gathered about 20 people together and did what is known as an earth healing ceremony. And and it would be more quote unquote religious in nature, but we we drew from
 
 [01:50:00] Art Bell:  
 Yeah. But isn't this a little like the guy Lori with who's sitting in a bar, snapping his fingers like this?

@@ -850,7 +850,7 @@ Yeah. Well, you know that's it's always that risk, and it's for the benefit of h
 Yes.
 
 [01:54:11] Ryan S. Wood:  
-And I just focused on. I have a whole database of people that I believe have been murdered for the sake of UFO secrecy. But I just focused on ten people in the talk in the crash retrieval proceedings, which you can buy on `ufoconference.com`. And a couple of cases were like that, where you had this escalation.
+And I just focused on. I have a whole database of people that I believe have been murdered for the sake of UFO secrecy. But I just focused on 10 people in the talk in the crash retrieval proceedings, which you can buy on `ufoconference.com`. And a couple of cases were like that, where you had this escalation.
 
 [01:54:37] Art Bell:  
 Well, if there was a sort of a gentle escalation of revelation, then I can see that what you said might be true. You might get a kind of a warning, then you might even get another warning, and then something might happen. But if you really stumbled into something extremely hot,

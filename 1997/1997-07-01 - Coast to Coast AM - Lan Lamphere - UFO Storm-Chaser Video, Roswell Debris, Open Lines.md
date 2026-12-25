@@ -1105,7 +1105,7 @@ I don't know what the poundage is in the propellant there.
 About 600 pounds, and that's much more than they need to accomplish what they're doing. I was just wondering what they said about.
 
 [01:18:43] Caller 20:  
-Well, I know engineers are so conservative; they always overestimate. They've done four TCM burns, which are trajectory course maneuvers. Sure. And there may be a possibility of doing one more, a fifth burn, about twelve hours before landing. And so I don't know; I couldn't tell you what propellant payload is right now in it. But like I said, it's going to land on the fourth, or it's going to crash. There's no doubt about that.
+Well, I know engineers are so conservative; they always overestimate. They've done four TCM burns, which are trajectory course maneuvers. Sure. And there may be a possibility of doing one more, a fifth burn, about 12 hours before landing. And so I don't know; I couldn't tell you what propellant payload is right now in it. But like I said, it's going to land on the fourth, or it's going to crash. There's no doubt about that.
 
 [01:19:09] Art Bell:  
 All right. Appreciate the call.

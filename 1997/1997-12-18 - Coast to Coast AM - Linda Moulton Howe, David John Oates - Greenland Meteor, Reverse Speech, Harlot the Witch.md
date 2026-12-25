@@ -44,7 +44,7 @@ Exactly correct, and the truth can be very blunt and to the point and dangerous.
 No, it really is true, David. I think that if the absolute truth had was always told, society would collapse.
 
 [00:04:14] David John Oates:  
-Certainly, the way it's constructed now, yes, society has been built on a false premise, and reverse speech cuts right through that, and some of the things that come out are really quite shocking and mind-blowing. I mean, I have difficulty believing some of the stuff that I find on occasion, but it always validates itself in many different ways. You know, I just found out. I just heard from a friend of mine in Australia just last week. A murder case I worked on about ten years ago that pinpointed a specific suspect for the crime was finally solved, and the suspect was exactly who the reversals said it was.
+Certainly, the way it's constructed now, yes, society has been built on a false premise, and reverse speech cuts right through that, and some of the things that come out are really quite shocking and mind-blowing. I mean, I have difficulty believing some of the stuff that I find on occasion, but it always validates itself in many different ways. You know, I just found out. I just heard from a friend of mine in Australia just last week. A murder case I worked on about 10 years ago that pinpointed a specific suspect for the crime was finally solved, and the suspect was exactly who the reversals said it was.
 
 [00:05:02] Art Bell:  
 Now here is where the real danger is. When you are working on murder cases, whether it be the Ramsey case or any other case, and you come up with reversals indicating a suspect or indicating guilt.
@@ -635,7 +635,7 @@ All right.
 It will demonstrate the extraordinary effort being made to conduct an objective and far-reaching examination.
 
 [00:49:46] David John Oates:  
-And what would stop them from doing an objective, far-reaching examination? Reversal says we're scared of the Oates. What's that, Oates? What's that, Oates? What's that, Oates? I don't know what to tell you about that one. It just sent chills down my spine when I heard it. And of course, I've been fairly public now for eighteen months and made quite an impact.
+And what would stop them from doing an objective, far-reaching examination? Reversal says we're scared of the Oates. What's that, Oates? What's that, Oates? What's that, Oates? I don't know what to tell you about that one. It just sent chills down my spine when I heard it. And of course, I've been fairly public now for 18 months and made quite an impact.
 
 [00:50:11] Art Bell:  
 Oh yes.
@@ -1445,7 +1445,7 @@ Indeed, what starship? I mean, there's a whole bunch of questions here that need
 All right, go right ahead.
 
 [01:52:03] Matthew Golombek (recording):  
-Then set even greater land distance rover records on Mars by going a full six meters in autonomous fashion, as will be described later, over to this region behind these two rocks named Calvin and Hobbes.
+Then set even greater land distance rover records on Mars by going a full 6 meters in autonomous fashion, as will be described later, over to this region behind these two rocks named Calvin and Hobbes.
 
 [01:52:19] David John Oates:  
 Two reversals here. The first one says, "Reveal the dark city." Reveal the dark city. Reveal the dark city.
@@ -1628,7 +1628,7 @@ No, that's the only one that I can recall finding. I didn't look at very closely
 All right, caller.
 
 [02:03:16] Caller 4:  
-Yeah, can I just add one thing for you on the topic of this El Nino? Yes. I'm calling from Winnipeg, Manitoba, Canada. Usually when we this is like just right above Fargo, basically usually at this time of year we're under about three feet of snow. Well, we had rain yesterday and you can still see the grass.
+Yeah, can I just add one thing for you on the topic of this El Nino? Yes. I'm calling from Winnipeg, Manitoba, Canada. Usually when we this is like just right above Fargo, basically usually at this time of year we're under about 3 feet of snow. Well, we had rain yesterday and you can still see the grass.
 
 [02:03:37] Art Bell:  
 You've got to be kidding.

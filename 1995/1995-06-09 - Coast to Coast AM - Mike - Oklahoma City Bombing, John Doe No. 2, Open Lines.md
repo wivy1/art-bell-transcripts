@@ -3295,7 +3295,7 @@ About a thousand miles north of Vancouver.
 No, a thousand kilometers.
 
 [03:27:34] Art Bell:  
-Kilometers, so you're about six hundred miles. Yeah, you're- in other words, I, I went through Dawson Creek.
+Kilometers, so you're about 600 miles. Yeah, you're- in other words, I, I went through Dawson Creek.
 
 [03:27:39] Caller 44 (Christopher):  
 Oh, really? Oh,

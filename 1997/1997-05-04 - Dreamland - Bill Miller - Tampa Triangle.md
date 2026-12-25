@@ -276,7 +276,7 @@ Yep. The freighter was inbound. All of a sudden, and all this activity happens r
 What were the weather conditions like at the time?
 
 [00:15:35] Bill Miller:  
-A freak storm blew up just before the ship reached the bridge. It was less than a mile away from the bridge when a horrific rainstorm blew up. High winds, gale force winds, and fierce rain. It was sudden. It was quick. The pilot didn't have a chance to stop the ship. He continued on course. He'd done it over eight hundred times. He'd made over eight hundred passages through the bridge. He felt confident he could make it. He saw the bridge on his radar. Everything looked good, and yet somehow he got eight hundred feet off course and knocked the bridge down. Thirty-five people died as a result. There was many cars that went over the broken bridge, and even a Greyhound bus. The course recorder on the ship. The ship had a course recorder, very similar to a black box on an airplane.
+A freak storm blew up just before the ship reached the bridge. It was less than a mile away from the bridge when a horrific rainstorm blew up. High winds, gale force winds, and fierce rain. It was sudden. It was quick. The pilot didn't have a chance to stop the ship. He continued on course. He'd done it over eight hundred times. He'd made over eight hundred passages through the bridge. He felt confident he could make it. He saw the bridge on his radar. Everything looked good, and yet somehow he got eight hundred feet off course and knocked the bridge down. 35 people died as a result. There was many cars that went over the broken bridge, and even a Greyhound bus. The course recorder on the ship. The ship had a course recorder, very similar to a black box on an airplane.
 
 [00:16:18] Art Bell:  
 Sure.
@@ -622,7 +622,7 @@ Oh, art! Hi, art. If you remember your discussion with Mark Taylor Canfield abou
 Yes,
 
 [00:45:05] Caller 2 (Mike):  
-Where sound waves were propagated through liquid, which caused within a hundredth of a second to the liquid to heat within ten thousand degrees. If for some reason sound waves could start a chain reaction in a human,
+Where sound waves were propagated through liquid, which caused within a hundredth of a second to the liquid to heat within 10,000 degrees. If for some reason sound waves could start a chain reaction in a human,
 
 [00:45:22] Art Bell:  
 Uh huh,

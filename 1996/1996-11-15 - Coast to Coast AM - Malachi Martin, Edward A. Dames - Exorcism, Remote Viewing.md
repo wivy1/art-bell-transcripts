@@ -1539,7 +1539,7 @@ Ah, one can only wonder.
 Yeah, one can only wonder. You wonder really, and there are 7 miles of archives beneath the Vatican.
 
 [02:13:22] Art Bell:  
-Seven miles. Seven miles.
+7 miles. 7 miles.
 
 [02:13:23] Malachi Martin:  
 Yes, actually, it's done. It's a fantastic thing. Out when you go through it, as quickly as you go, the light starts, and the light behind you dies out. The light follows you wherever you go.
@@ -2041,7 +2041,7 @@ Well, because they were again sent for for for censorship for betting, and they 
 Well, I I assume that one gets when one gets permission to visit these areas, it's not the most visited of them.
 
 [02:30:36] Malachi Martin:  
-No, it's not. It's not actually, and it's part of that seven miles of underground stuff I mentioned.
+No, it's not. It's not actually, and it's part of that 7 miles of underground stuff I mentioned.
 
 [02:30:42] Art Bell:  
 Uh huh. That's that is that's remarkable.

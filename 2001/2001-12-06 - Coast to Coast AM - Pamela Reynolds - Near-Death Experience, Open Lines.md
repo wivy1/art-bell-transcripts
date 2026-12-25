@@ -581,7 +581,7 @@ It's the land that communicates with me when I'm in a certain state.
 And what does the land typically tell you?
 
 [00:38:37] Caller 9 (Russell):  
-It tells me stories, and that's why I'm an author now. It's over the past ten years.
+It tells me stories, and that's why I'm an author now. It's over the past 10 years.
 
 [00:38:42] Art Bell:  
 Well, but what kind of stories?
@@ -728,7 +728,7 @@ Exactly.
 Yeah. So somehow, in your case, they discovered you had this. How?
 
 [00:45:30] Pamela Reynolds:  
-Well, I had excruciating headaches for about ten years, and was first diagnosed with migraine syndrome.
+Well, I had excruciating headaches for about 10 years, and was first diagnosed with migraine syndrome.
 
 [00:45:36] Art Bell:  
 Ten years.
@@ -1829,7 +1829,7 @@ Pun intended, I guess. Pam, I want to tell you about a quick experience I had be
 Very cool.
 
 [01:28:31] Art Bell:  
-It was very cool, and it you know I was working at the time six days a week thirty hours on the air every week.
+It was very cool, and it you know I was working at the time six days a week 30 hours on the air every week.
 
 [01:28:40] Pamela Reynolds:  
 Whoa!
@@ -3083,7 +3083,7 @@ Okay.
 The ongoing research, which has to do with all kinds of things, Parkinson's disease, epilepsy. It has to do with the brain. They're researching it, and they are on the cutting edge. You can look at my case and cases like mine to know that.
 
 [02:30:18] Art Bell:  
-As a matter of fact, your case was one of the earliest ones ever. But I understand there've been about a hundred, which really isn't that many since. I mean, yours was ten years ago, so about a hundred since yours, huh?
+As a matter of fact, your case was one of the earliest ones ever. But I understand there've been about a hundred, which really isn't that many since. I mean, yours was 10 years ago, so about a hundred since yours, huh?
 
 [02:30:28] Pamela Reynolds:  
 Right. Very successful surgeries, I might add. People have been returned to relatively normal lives.
@@ -3152,7 +3152,7 @@ Good for you.
 They were sure right about the work not being done. Yeah,
 
 [02:33:11] Caller 15 (Stephanie):  
-The work not being done. I have two sons serving in the military right now. One's off the coast of Pakistan. Hope he hears me now. But I mean, and then the son that the other son, not serving in, he's in the army. God bless his soul. Because this child was diagnosed ten years ago, cancer, a brain cancer.
+The work not being done. I have two sons serving in the military right now. One's off the coast of Pakistan. Hope he hears me now. But I mean, and then the son that the other son, not serving in, he's in the army. God bless his soul. Because this child was diagnosed 10 years ago, cancer, a brain cancer.
 
 [02:33:48] Art Bell:  
 Oh boy!
@@ -3164,7 +3164,7 @@ In his temporal lobe, and they did brain surgery. They got it, and he wanted to 
 Well, that's a remarkable story. We're talking to an awful lot of lucky people tonight. Most people who end up with brain cancer or an embolism, like I'm looking at right now on the screen, ay yay yay, they don't make it. So we have to depend on so few like you, Pam, who have been there and have been back. I've always been interested, fascinated with near-death experiences, but yours goes way beyond, and there's almost no way to deny the obvious.
 
 [02:34:43] Pamela Reynolds:  
-If there is a way, I can't find it, and neither can many, many, many researchers who have given it their best try for ten years.
+If there is a way, I can't find it, and neither can many, many, many researchers who have given it their best try for 10 years.
 
 [02:34:51] Art Bell:  
 And you've thought, I'm sure, heavily about this since trying to shoot holes in it yourself.

@@ -146,7 +146,7 @@ Yeah, this. I'm talking about a week before. This has been going on all week dow
 Right.
 
 [00:12:49] Whitley Strieber:  
-We're out on the beach again, about seven thirty. We see it again. Same area, twenty degrees above the horizon in the north. Red, bright, beautiful light. Everyone's very excited. But this time, there are people watching all over Gulf Breeze.
+We're out on the beach again, about seven thirty. We see it again. Same area, 20 degrees above the horizon in the north. Red, bright, beautiful light. Everyone's very excited. But this time, there are people watching all over Gulf Breeze.
 
 [00:13:06] Art Bell:  
 And
@@ -173,7 +173,7 @@ Hi. Oh, where are you, Vicki?
 I'm in Pensacola, Florida, just 3 miles from Gulf Breeze.
 
 [00:13:29] Art Bell:  
-Three miles from Gulf Breeze. All right, Whitley, be my guest.
+3 miles from Gulf Breeze. All right, Whitley, be my guest.
 
 [00:13:33] Whitley Strieber:  
 Okay, Vicki, let's talk about the second night.
@@ -2417,7 +2417,7 @@ Well, what we've had in some of the abduction scenarios, the reason some of the 
 Oh, it definitely does.
 
 [03:17:54] Derrel Sims:  
-You're still sloshing around, and you can't figure out what. Why is the bed flopping up and around you? You know, as if you've been dropped from a height of four or five feet.
+You're still sloshing around, and you can't figure out what. Why is the bed flopping up and around you? You know, as if you've been dropped from a height of 4 or 5 feet.
 
 [03:18:01] Art Bell:  
 Now, see, that's happened to me in my sleep. Boom! You're just-it's like you're dropped exactly. West of the Rockies, you're on the air with Derrel Sims. Hello.

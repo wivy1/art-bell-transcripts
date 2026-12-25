@@ -445,7 +445,7 @@ I mean, here we have something which is cost efficient. It's energy effective. I
 I interviewed the man who ran the British MOD, and he told me they sent out some letters to remote viewers and never got so much as one answer in their investigation. What do you know about that?
 
 [00:46:21] Laurie Nadel:  
-Well, Paul Smith was saying that they apparently sent out letters to, I believe, twelve people who advertised on the internet as being professional remote viewers, and I think six of those people never allegedly never responded, and the other six said that they were not interested. But then it's possible that there were other approaches made with some kind of cover story, and that people who may have been experienced in the field of remote viewing may have been approached but might not realize that that's what was going on. It sounds as though the entire British process was kind of like Monty Python meets The X-Files.
+Well, Paul Smith was saying that they apparently sent out letters to, I believe, 12 people who advertised on the internet as being professional remote viewers, and I think six of those people never allegedly never responded, and the other six said that they were not interested. But then it's possible that there were other approaches made with some kind of cover story, and that people who may have been experienced in the field of remote viewing may have been approached but might not realize that that's what was going on. It sounds as though the entire British process was kind of like Monty Python meets The X-Files.
 
 [00:47:07] Art Bell:  
 What is it that somehow convinced you that remote viewing really did work?

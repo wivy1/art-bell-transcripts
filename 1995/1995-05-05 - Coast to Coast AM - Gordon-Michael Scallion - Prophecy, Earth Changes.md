@@ -919,7 +919,7 @@ Yes,
 [01:28:31] Gordon-Michael Scallion:  
 We're talking, we're talking things, I realize, that are totally unprecedented. You know, there's- we know in past history that we've had things like Krakatoa that created massive stuff. We know, we know with things that happened with with Thera when that blew, and so we know that complete cultures were either submerged or buried under volcanic ash.
 
-So, and we know there was cataclysms that occurred ten thousand years ago. We know in history that that things in nature can happen very abruptly, but we tend to see things over periods of long time periods, thousands of years, hundreds of thousands of years, millions of years. But yet it can happen quickly, and my visions indicate that we are in that quickening time.
+So, and we know there was cataclysms that occurred 10,000 years ago. We know in history that that things in nature can happen very abruptly, but we tend to see things over periods of long time periods, thousands of years, hundreds of thousands of years, millions of years. But yet it can happen quickly, and my visions indicate that we are in that quickening time.
 
 [01:29:14] Art Bell:  
 Quickening. Thank you. Well, all right. So these catastrophic quakes will occur, and then you say the country will sort of begin to pull itself back together again and start recovering from all of this. And I can imagine human beings are very elastic. We would begin recovering, but then comes another series, doesn't it?
@@ -1053,7 +1053,7 @@ I've seen it about 1,800 years out, and then it and then at that time it stopped
 We're not.
 
 [01:39:56] Gordon-Michael Scallion:  
-I don't know that. The visions I basically see at that time is, it's like a calmness. It's almost like I just haven't gotten that information, and and I don't know what it means. I don't believe, you know, that civilization has stopped. I think it's just it's just been the upper limit. For example, ten years ago, I only saw to the turn of the century.
+I don't know that. The visions I basically see at that time is, it's like a calmness. It's almost like I just haven't gotten that information, and and I don't know what it means. I don't believe, you know, that civilization has stopped. I think it's just it's just been the upper limit. For example, 10 years ago, I only saw to the turn of the century.
 
 [01:40:21] Art Bell:  
 Right.
@@ -1486,7 +1486,7 @@ The the chemicals and many of those things that's another story. I see much of t
 Water water, worth the price of gold.
 
 [02:20:17] Gordon-Michael Scallion:  
-Right. I mean, who? I wouldn't have believed ten years ago that you know you're buying a bottle of water for a couple of dollars. True. And so you know it's going to it's going to increase that that much. So we're going to have we're going to have problems. We solve some of the problems. Other the problems are going to be difficult. Fresh drinking water is going to be going to be a major problem. There will be some technology that will come out, filtration systems. There'll be a lot of that that will be it'll be forced out. We already have these technologies.
+Right. I mean, who? I wouldn't have believed 10 years ago that you know you're buying a bottle of water for a couple of dollars. True. And so you know it's going to it's going to increase that that much. So we're going to have we're going to have problems. We solve some of the problems. Other the problems are going to be difficult. Fresh drinking water is going to be going to be a major problem. There will be some technology that will come out, filtration systems. There'll be a lot of that that will be it'll be forced out. We already have these technologies.
 
 [02:20:48] Art Bell:  
 It would it would have to. One other question. We now have AIDS. We have other things that are attacking us. We have Ebola Zaire, and Ebola, several other varieties, things that are attacking human beings, diseases, the flesh eaters, the rest of it, that are occurring now on a scale that rivals the increase in activity in every other area we've talked about. What's going on with disease?

@@ -396,7 +396,7 @@ He's reflecting our state of being, our state of conscience.
 I think so.
 
 [00:46:12] Caller 6:  
-I agree with you. Real quickly, the militia arrests. I mean, if these guys are criminals, then they deserve behind bars. But I think it's just a state of moral outrage of the United States now, such as seeing ninety-two people at Waco killed the way they were, and Ruby Ridge. I mean, people are just simply outraged, and there was no criminal charges filed. Nobody, nobody was convicted of anything. It remains unpunished, and and it's is just it sticks in the craw of people, and they can't get over it. Am I justifying what they're thinking about doing? Not at all, or not at all. The last thing we need is bullets flying in the street. But my goodness, when is someone in the helm going to take responsibility for travesties like that?
+I agree with you. Real quickly, the militia arrests. I mean, if these guys are criminals, then they deserve behind bars. But I think it's just a state of moral outrage of the United States now, such as seeing 92 people at Waco killed the way they were, and Ruby Ridge. I mean, people are just simply outraged, and there was no criminal charges filed. Nobody, nobody was convicted of anything. It remains unpunished, and and it's is just it sticks in the craw of people, and they can't get over it. Am I justifying what they're thinking about doing? Not at all, or not at all. The last thing we need is bullets flying in the street. But my goodness, when is someone in the helm going to take responsibility for travesties like that?
 
 [00:47:06] Art Bell:  
 All right, I appreciate your call with regard to Waco. I agree, Ruby Ridge. There has been some action, and I still think there will be. Yeah, I this thing down in Arizona. That's bad. Just a group, a militia group called the Viper Militia. We're going to blow up buildings, kill people. ATF, FBI, IRS, INS, Social Security, National Guard. They were going to target all of those. They had explosives, the ever-present ammonium nitrate, 400 pounds, automatic weapons, in other words, machine guns, that kind of thing. What kind of country do you folks want? You want a country that is like living in Bosnia, where you've got to when you go down the street, you got to run, you got to try to get what cover you can so you don't get shot. Could it happen here? Yep, could. East of the Rockies, you're on the air. Good morning.
@@ -2403,7 +2403,7 @@ Cool. Yeah, it's true that you can't smoke in public places.
 Does that mean the sidewalk?
 
 [02:22:24] Caller 41:  
-Oh, yes. It does. I believe so. I mean, actually, I heard like sixty to seventy feet from any type of building, that you can't smoke. What? Downstairs. I only know what the fines are if you're caught smoking, but.
+Oh, yes. It does. I believe so. I mean, actually, I heard like 60 to 70 feet from any type of building, that you can't smoke. What? Downstairs. I only know what the fines are if you're caught smoking, but.
 
 [02:22:40] Art Bell:  
 What do they do to you?

@@ -455,13 +455,13 @@ Actually. We more or less never get it. So I can't tell you for sure, but I woul
 How about your range? How far out can you see?
 
 [00:38:22] Art Bell:  
-Oh, I can forty miles.
+Oh, I can 40 miles.
 
 [00:38:25] Caller 4 (Steve):  
 Oh my!
 
 [00:38:26] Art Bell:  
-I can see the night vision. I can see the trees on the sides of mountains in dead dark, forty miles away.
+I can see the night vision. I can see the trees on the sides of mountains in dead dark, 40 miles away.
 
 [00:38:33] Caller 4 (Steve):  
 Wow, pal! I'm going to seriously look into it.
@@ -1094,7 +1094,7 @@ Hold that thought. We're at the bottom of the hour, and that'll keep everybody h
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255, 1-800-618-8255. Now again, here's Art Bell.
 
 [01:10:47] Art Bell:  
-Once again, here I am. This is Loreena McKennitt. She is a Canadian. She's going to be going on stage thirty minutes after I end my Dreamland show from Vancouver at CFUN a week from Sunday. It is an absolutely impossible coincidence. Somehow or another, I'm going to have to get to see that. What a remarkable voice, boy!  Well, all right. Back now to Robert O. Dean, my guest. Robert, let's pretend for a moment that I am a-I don't know-I'm an NBC executive, and I come to you and I say, "Okay, Robert, I've heard on the Art Bell program that you, that Dr. Greer and others have evidence that would be considered unambiguous, unambiguous evidence. Without giving me names, because we're not to that point yet, what could you do to prove to me that I should spend millions of dollars on a real whoop-de-do production that would put enough pressure on Washington to open this thing up like a can of tuna?"
+Once again, here I am. This is Loreena McKennitt. She is a Canadian. She's going to be going on stage 30 minutes after I end my Dreamland show from Vancouver at CFUN a week from Sunday. It is an absolutely impossible coincidence. Somehow or another, I'm going to have to get to see that. What a remarkable voice, boy!  Well, all right. Back now to Robert O. Dean, my guest. Robert, let's pretend for a moment that I am a-I don't know-I'm an NBC executive, and I come to you and I say, "Okay, Robert, I've heard on the Art Bell program that you, that Dr. Greer and others have evidence that would be considered unambiguous, unambiguous evidence. Without giving me names, because we're not to that point yet, what could you do to prove to me that I should spend millions of dollars on a real whoop-de-do production that would put enough pressure on Washington to open this thing up like a can of tuna?"
 
 [01:16:09] Robert O. Dean:  
 Well, if you're a private producer, I would first of all get your attention by the point of reminding you that this subject, I think, is probably one of the most sensitive subjects in the world today, and I think that the American public are so damn starved for the truth on this issue that they would fall over themselves trying to support and tune in and listen and be involved in an honest to goodness, straightforward, objective representation of the evidence.
@@ -2708,7 +2708,7 @@ Well, Art, I'm very proud of it. It was put together by Joseph Bergeron up in Se
 Five eight,
 
 [03:03:00] Robert O. Dean:  
-And I'm on the thing, and it's about ninety minutes, and I think it's worth the money.
+And I'm on the thing, and it's about 90 minutes, and I think it's worth the money.
 
 [03:03:06] Art Bell:  
 Oh, how much is it?

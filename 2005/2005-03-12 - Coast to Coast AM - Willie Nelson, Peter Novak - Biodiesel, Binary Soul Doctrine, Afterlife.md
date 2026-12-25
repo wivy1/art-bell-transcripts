@@ -1126,7 +1126,7 @@ It shows right. It shows that that belief in the second death, the belief in the
 Okay, I can swallow that.
 
 [01:34:55] Peter Novak:  
-Now my research has convinced me that what we are seeing today, being reported about near death experiences and past life regression and ghosts and all the rest, support that ancient belief system. All these ancient, all these modern reports can be explained by that ancient belief that the mind splits apart into two parts. Now, what's amazing to me, Art, what's amazing to me is that you know, four thousand years ago, the Egyptians and all these other traditions, all these other cultures, they believed that the mind had two parts. And now today, our modern science has come to the same conclusion. Our psychologists have said, well, we have a conscious and an unconscious. Our neurologists have said, oh, we have our left brain and our right brain, and they're very different.
+Now my research has convinced me that what we are seeing today, being reported about near death experiences and past life regression and ghosts and all the rest, support that ancient belief system. All these ancient, all these modern reports can be explained by that ancient belief that the mind splits apart into two parts. Now, what's amazing to me, Art, what's amazing to me is that you know, 4,000 years ago, the Egyptians and all these other traditions, all these other cultures, they believed that the mind had two parts. And now today, our modern science has come to the same conclusion. Our psychologists have said, well, we have a conscious and an unconscious. Our neurologists have said, oh, we have our left brain and our right brain, and they're very different.
 
 [01:35:45] Art Bell:  
 That's quite true.

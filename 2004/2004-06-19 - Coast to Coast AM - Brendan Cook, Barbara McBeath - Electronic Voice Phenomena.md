@@ -132,7 +132,7 @@ Yeah, hi. Art?
 Yes.
 
 [00:32:39] Caller 3:  
-Awesome. I've been listening to you for about ten years. Great.
+Awesome. I've been listening to you for about 10 years. Great.
 
 [00:32:43] Art Bell:  
 I thank you.
@@ -705,7 +705,7 @@ Yes, he was working on a machine to be able to communicate with the dead at the 
 Now that's really something for people to imagine. Alexander Graham Bell working on communications, telephone, and that early in the technology, why would he be imagining that it might be a method to talk to the dead?
 
 [01:01:31] Brendan Cook:  
-You know, it really doesn't surprise me. I mean, if you think about where we're at right now as far as technology, and think where we were at even twenty years ago, I mean, look at how much it has changed, and look at how many things we have learned from it. So, can you imagine in another twenty to forty years what we might figure out, and you know, what now we would think, oh, that's completely crazy. Why would you even think of that? And in twenty to forty years, it would be the most common thing in the world. And I think eventually, life after death and ghosts is going to become like that. It's going to become something that's so accepted.
+You know, it really doesn't surprise me. I mean, if you think about where we're at right now as far as technology, and think where we were at even 20 years ago, I mean, look at how much it has changed, and look at how many things we have learned from it. So, can you imagine in another twenty to forty years what we might figure out, and you know, what now we would think, oh, that's completely crazy. Why would you even think of that? And in twenty to forty years, it would be the most common thing in the world. And I think eventually, life after death and ghosts is going to become like that. It's going to become something that's so accepted.
 
 [01:02:09] Art Bell:  
 You really believe that?

@@ -1194,7 +1194,7 @@ But see, she's the thing is, she says she doesn't know anything about the Clinto
 She because she can take it the gut. She could go down.
 
 [01:15:28] Art Bell:  
-Why Why would she go down for the Clintons? Well, would you do Would you look Would you do Well, would you do eighteen months for the Clintons?
+Why Why would she go down for the Clintons? Well, would you do Would you look Would you do Well, would you do 18 months for the Clintons?
 
 [01:15:37] Caller 15 (Antonio):  
 I did five years.

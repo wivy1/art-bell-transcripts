@@ -2141,7 +2141,7 @@ Oh, my name is Marianne, and I'm from San Diego.
 Okay.
 
 [02:05:05] Caller 23 (Marianne):  
-This is the second time I've called you. I've been listening to you for about ten years, and it's a pleasure. What I was calling about was, I'd called you several years ago about seeing a alien spaceship or some kind of something on the alien highway. I don't know if you'll remember this because it was several years ago. My husband and I were driving along and we saw this huge black thing that was hovering over the desert.
+This is the second time I've called you. I've been listening to you for about 10 years, and it's a pleasure. What I was calling about was, I'd called you several years ago about seeing a alien spaceship or some kind of something on the alien highway. I don't know if you'll remember this because it was several years ago. My husband and I were driving along and we saw this huge black thing that was hovering over the desert.
 
 [02:05:32] Art Bell:  
 Actually, you know what? I think I do recall.

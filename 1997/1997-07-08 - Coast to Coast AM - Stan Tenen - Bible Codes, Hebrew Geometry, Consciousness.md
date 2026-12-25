@@ -1517,7 +1517,7 @@ Sure, it does. Then this evening in that in the program this evening, I was very
 Yes.
 
 [02:50:40] Caller 10:  
-And then I went through all the fear and all the scaries, and about ten hours later, I started getting into the these patterns of doilies, snowflakes, three-dimensional things in color. I thought I was being well. Before that, I thought I was very ill and sick, and I was babying myself. And as I came out of it, I felt like I was just being reborn into some very unusual ecstasy.
+And then I went through all the fear and all the scaries, and about 10 hours later, I started getting into the these patterns of doilies, snowflakes, three-dimensional things in color. I thought I was being well. Before that, I thought I was very ill and sick, and I was babying myself. And as I came out of it, I felt like I was just being reborn into some very unusual ecstasy.
 
 [02:51:06] Art Bell:  
 In other words, you did LSD.
@@ -1553,7 +1553,7 @@ There is just a few facts that people are missing. I mean, I've researched this 
 Yes.
 
 [02:52:17] Caller 11 (Kevin):  
-One of them is that a tungsten titanium alloy saw blade was found buried under the Great Pyramid's base pavement. It was about four feet in diameter.
+One of them is that a tungsten titanium alloy saw blade was found buried under the Great Pyramid's base pavement. It was about 4 feet in diameter.
 
 [02:52:28] Art Bell:  
 Where is that now?
@@ -1631,7 +1631,7 @@ Day After Roswell. I was completely blown away by him,
 and so you should have been.
 
 [02:55:49] Caller 12 (Amadeus):  
-Oh my God! Okay, now this is really important because you may be the only one that can help me with this. I won't go into details, but over ten years ago, I was put into an altered state of consciousness, not with drugs, by someone, a mystic, and I had heard about the Mitchell-Hedges Crystal Skull.
+Oh my God! Okay, now this is really important because you may be the only one that can help me with this. I won't go into details, but over 10 years ago, I was put into an altered state of consciousness, not with drugs, by someone, a mystic, and I had heard about the Mitchell-Hedges Crystal Skull.
 
 [02:56:09] Art Bell:  
 Yes.

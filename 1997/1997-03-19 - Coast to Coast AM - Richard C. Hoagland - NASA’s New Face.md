@@ -32,7 +32,7 @@ Oh, I see. You've been watching my friend John Holliman standing in the Ohio Riv
 Yeah, northwest part of the country too. It's been bad. Our president is on his way to Helsinki, racked with pain, wheelchair-bound, to meet a spry, jumping up and down Boris Yeltsin, who's looking about thirty years younger.
 
 [00:06:06] Art Bell:  
-That's right, lost about fifty pounds.
+That's right, lost about 50 pounds.
 
 [00:06:08] Richard C. Hoagland:  
 It's amazing what a good bypass operation will do for you.
@@ -164,7 +164,7 @@ There are obvious examples now which can be attributed definitely to the hole.
 Mutated frogs, Richard. Albino frogs in England. I didn't send you that one. And you know, out here in Las Vegas, they found fish with with just absolutely horrible mutations in Lake Mead. You know, Lake Mead, the water supply for Las Vegas, and all over the planet, we've got the Larsen ice shelf ready to slide into the water, crack off. People are worried about the Ross ice shelf, and it just goes on and on and on. The state of the environment here is it a reason, in your view, to be really concerned, a little concerned, watchful, or we ought to be on this right now, kind of deal.
 
 [00:18:02] Richard C. Hoagland:  
-Well, we should have been on it twenty years ago. I mean, we were seeing the chickens coming home to roost. The chlorofluorocarbon problem-you know, the spray can problem-
+Well, we should have been on it 20 years ago. I mean, we were seeing the chickens coming home to roost. The chlorofluorocarbon problem-you know, the spray can problem-
 
 [00:18:12] Art Bell:  
 Yeah,
@@ -836,7 +836,7 @@ I can do that. Yes, yes. Because I want to go back to Bill Cooper.
 It relates. All
 
 [01:12:39] Richard C. Hoagland:  
-Right, all right. All right. Our effort for the last fifteen years since I got into this, and realized that it was so much deeper and wider than I could have possibly imagined, and became determined I'm going to see it through till the bitter end. Wherever the truth leads, I'm going to be there. I'm going to follow. Right. And it has led in some stunning and astonishing and surprising directions. that being the cornerstone of the work that I and my colleagues are trying to do to the best of our ability. When we discover new stuff, I have to report it. If we can document, if we can support it, so other people can follow the same trail, so they can replicate it.
+Right, all right. All right. Our effort for the last 15 years since I got into this, and realized that it was so much deeper and wider than I could have possibly imagined, and became determined I'm going to see it through till the bitter end. Wherever the truth leads, I'm going to be there. I'm going to follow. Right. And it has led in some stunning and astonishing and surprising directions. that being the cornerstone of the work that I and my colleagues are trying to do to the best of our ability. When we discover new stuff, I have to report it. If we can document, if we can support it, so other people can follow the same trail, so they can replicate it.
 
 [01:13:24] Art Bell:  
 Right.
@@ -1247,7 +1247,7 @@ Well, what you would do would be with a set of computers, you would compute the 
 Right,
 
 [01:45:08] Richard C. Hoagland:  
-Circular, billions of miles away from the sun, totally invisible to unaided human eye and or telescopes on Earth, to where it would begin a long fall toward the sun. And if you were as good at it as NASA has been at sending spacecraft all over the solar system for the last thirty years, you could, with that technology, adjust its orbit by nudges over a period of a few days or even weeks, such that it would follow a prescribed path exactly as you want it, creating a mathematical and geometrical message in the sky for those who know how to read the message.
+Circular, billions of miles away from the sun, totally invisible to unaided human eye and or telescopes on Earth, to where it would begin a long fall toward the sun. And if you were as good at it as NASA has been at sending spacecraft all over the solar system for the last 30 years, you could, with that technology, adjust its orbit by nudges over a period of a few days or even weeks, such that it would follow a prescribed path exactly as you want it, creating a mathematical and geometrical message in the sky for those who know how to read the message.
 
 [01:45:57] Art Bell:  
 Okay, but why? The question is why. What Richard C. Hoagland is saying. Forget the why
@@ -2324,7 +2324,7 @@ And why was it slipped? Because something happened to Bill, right?
 The knee.
 
 [02:59:38] Richard C. Hoagland:  
-Yes. Well, let me now put a few threads together here. And I have to pick my words carefully because we don't have a lot of time, and I've got to do this very judiciously. About ten years ago, I was invited to participate in an archaeological expedition in, of all places, Finland, and I was invited to put in money and to receive information in return for my, you know, largess, helping with a number of other people fund an excavation of a site on a private farm outside of Helsinki. And I hadn't a clue as to the significance of any of this except for one datum that struck me even then. This was in 1988. We had just figured out the geometry of Cydonia, and we had just connected it with the hyperdimensional tetrahedral models. And the location of this proposed ancient archive of ancient stuff was at one of those key latitudes, 60 degrees north of the equator, almost due north of Giza.
+Yes. Well, let me now put a few threads together here. And I have to pick my words carefully because we don't have a lot of time, and I've got to do this very judiciously. About 10 years ago, I was invited to participate in an archaeological expedition in, of all places, Finland, and I was invited to put in money and to receive information in return for my, you know, largess, helping with a number of other people fund an excavation of a site on a private farm outside of Helsinki. And I hadn't a clue as to the significance of any of this except for one datum that struck me even then. This was in 1988. We had just figured out the geometry of Cydonia, and we had just connected it with the hyperdimensional tetrahedral models. And the location of this proposed ancient archive of ancient stuff was at one of those key latitudes, 60 degrees north of the equator, almost due north of Giza.
 
 [03:01:02] Art Bell:  
 Huh.
@@ -2339,7 +2339,7 @@ Well, due north of Giza would be Helsinki.
 That's right.
 
 [03:01:12] Richard C. Hoagland:  
-That's right. Anyway, to make a long story short, we put in $3,000 or $4,000, and the folks involved in the project kind of all disappeared. And except for some video, nothing ever came of it. That's ten years ago. Because of events that have happened in the last couple three weeks, I have now gone back and I have reviewed all those tapes, which are the tapes of an etymologist reciting a family history from Finland, which was made public for the first time in 1984. And in a future program, we will get into the details of this saga. But what I discovered literally this afternoon is that in the ten years since I became involved and began looking at this as possibly a link to the data on Mars, in terms of a terrestrial connection, in terms of a repository of something before a proposed catastrophe,
+That's right. Anyway, to make a long story short, we put in $3,000 or $4,000, and the folks involved in the project kind of all disappeared. And except for some video, nothing ever came of it. That's 10 years ago. Because of events that have happened in the last couple three weeks, I have now gone back and I have reviewed all those tapes, which are the tapes of an etymologist reciting a family history from Finland, which was made public for the first time in 1984. And in a future program, we will get into the details of this saga. But what I discovered literally this afternoon is that in the ten years since I became involved and began looking at this as possibly a link to the data on Mars, in terms of a terrestrial connection, in terms of a repository of something before a proposed catastrophe,
 
 [03:02:16] Art Bell:  
 Which Arthur C. Clarke now says he doesn't believe, by the way.

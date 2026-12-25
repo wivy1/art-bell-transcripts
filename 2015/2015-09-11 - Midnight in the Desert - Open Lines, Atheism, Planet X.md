@@ -351,7 +351,7 @@ How are they going to get off the planet?
 Well, I mean, if if if we're going on these conspiracies and all this kind of stuff that they know that this asteroid is coming and they're doing all this preparing and all this stuff, don't you think that they would? If all this is true, don't you think that they have some sort of method to get off the planet?
 
 [00:22:01] Caller 5 (Ronald):  
-Oh, I certainly agree that they're fifty years beyond any of the technology that we know of. I worked in the Department of Defense in the intelligence community for thirteen years and held top secret clearance, and I understand what's really going on behind the scenes. That's why.
+Oh, I certainly agree that they're fifty years beyond any of the technology that we know of. I worked in the Department of Defense in the intelligence community for 13 years and held top secret clearance, and I understand what's really going on behind the scenes. That's why.
 
 [00:22:12] Caller 7 (Michelle):  
 So wouldn't it make sense that they would?
@@ -1359,7 +1359,7 @@ And the other thing that I wanted to tell you about is in 1963, when I was a you
 We haven't seen this thing coming in to squish us on the twenty third, have you?
 
 [01:08:25] Caller 18 (Lawrence):  
-No, no, no, no, no. This is this is my long, long gone memory. I saw. I lived in eastern Ohio in a little town called Lisbon. It's about forty miles west of Pittsburgh.
+No, no, no, no, no. This is this is my long, long gone memory. I saw. I lived in eastern Ohio in a little town called Lisbon. It's about 40 miles west of Pittsburgh.
 
 [01:08:38] Art Bell:  
 Yeah,
@@ -1663,7 +1663,7 @@ Yeah, I'm a New Yorker.
 Okay.
 
 [01:24:59] Caller 22 (Stephen):  
-And I think it's germane to this topic because I decided to take one month and stay where it's almost nine thousand feet above sea level.
+And I think it's germane to this topic because I decided to take one month and stay where it's almost 9,000 feet above sea level.
 
 [01:25:12] Art Bell:  
 And you're doing that because you think this month is something.
@@ -1684,10 +1684,10 @@ So you're ten, like ten thousand feet up above Mexico City.
 I'm sorry.
 
 [01:25:27] Art Bell:  
-You're you're like on a mountain, ten thousand feet above Mexico City.
+You're you're like on a mountain, 10,000 feet above Mexico City.
 
 [01:25:31] Caller 22 (Stephen):  
-Well, no, Mexico City is between eight and nine thousand. It's almost three thousand meters.
+Well, no, Mexico City is between eight and nine thousand. It's almost 3,000 meters.
 
 [01:25:35] Art Bell:  
 All right, so you're on a hill.

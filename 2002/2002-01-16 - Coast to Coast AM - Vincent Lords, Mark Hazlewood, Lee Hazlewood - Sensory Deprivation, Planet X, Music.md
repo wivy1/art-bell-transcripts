@@ -731,7 +731,7 @@ Well, we do see it. I mean, I've gotten whispers from several different people f
 Yeah, I've heard all kinds of things about this, but I've never seen any, you know, like Hubble photographs or something of that magnitude as of yet. But a lot of people do think there is another planet out there, and you say it orbits a or it is in conjunction with a rogue star as well or a dark star.
 
 [00:43:57] Mark Hazlewood:  
-Well, this dark star would be the twin of our sun. The majority of solar systems are binary. We just found that out in the last ten years with you know the level of sophistication of our equipment, and ours is not unlike the majority. The only difference is our twin is dark, but it lies out there towards Orion, and there is a rogue planet that's caught between the orbits of these two suns.
+Well, this dark star would be the twin of our sun. The majority of solar systems are binary. We just found that out in the last 10 years with you know the level of sophistication of our equipment, and ours is not unlike the majority. The only difference is our twin is dark, but it lies out there towards Orion, and there is a rogue planet that's caught between the orbits of these two suns.
 
 [00:44:29] Art Bell:  
 All right. How far in astronomical units is this? Do you know? In other words, one astronomical unit would be the measure between the Earth and the Sun, right?
@@ -899,7 +899,7 @@ Hi, Mark.
 Thank you. Mark has been scaring the hell out of us here for a while, and there's more to come, I'm sure.
 
 [00:57:38] Lee Hazlewood:  
-I told you he's been scaring the hell out of me for forty years. So it's all right.
+I told you he's been scaring the hell out of me for 40 years. So it's all right.
 
 [00:57:42] Art Bell:  
 All right. I only have a quick question for you, Lee. Maybe a couple, but really one. Somebody emailed me and told me that they had come to you and they had asked you what "Some Velvet Morning" was all about, what it really was all about. And your reply was, and this may be totally bogus. Your reply was alleged to be, "What the blank? It was the '60s, you know." Right. Was that is that anywhere near accurate?
@@ -1817,7 +1817,7 @@ So, just as a reference, chapter 18, page 198 of The Coming Global Superstorm sa
 Well, well, you know, here's an interesting moment for us, Mark. There are those who accuse you of stealing their ideas or their work. That's one of the criticisms that comes at you, right? This is correct. And but you know, I just I can't figure out really whose work you're stealing because Zecharia Sitchin said the same stuff. The Hopi elders have said the same stuff. There are all kinds of groups out there that are saying this kind of stuff, and so I don't exactly get it. It's like whose material is this really? It's all kinds of people's material, right?
 
 [02:09:46] Mark Hazlewood:  
-I reference over fifty people in my book, and I point a hundred different directions to spread the blame of this. I mean, it's coming. These ideas are coming from our collective consciousness into the most sensitive people, the intuitive and scientists, and people who have you know secretive ancient texts like within the Vatican, et cetera. I mean, this is.
+I reference over 50 people in my book, and I point a hundred different directions to spread the blame of this. I mean, it's coming. These ideas are coming from our collective consciousness into the most sensitive people, the intuitive and scientists, and people who have you know secretive ancient texts like within the Vatican, et cetera. I mean, this is.
 
 [02:10:13] Art Bell:  
 So you think the Vatican really knows?

@@ -275,7 +275,7 @@ Yes, sir.
 Of some sort.
 
 [00:12:09] Caller 1 (Paulette):  
-All right. What clicked my memory on this, which I have to remember that after this all happened, I had no memory of this till about twelve years ago. And when I heard a report on TV in Vegas that talked about someone talking about a sports model,
+All right. What clicked my memory on this, which I have to remember that after this all happened, I had no memory of this till about 12 years ago. And when I heard a report on TV in Vegas that talked about someone talking about a sports model,
 
 [00:12:25] Art Bell:  
 Right?

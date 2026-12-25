@@ -182,7 +182,7 @@ Yes, if I like it or not. Yes, that's the first sighting.
 And then what?
 
 [00:12:23] Stan Romanek:  
-Well, then the thing finally kind of darted off to the left, if I'm not mistaken, and then kind of corkscrewed away. And just a little ways down the road, there's a pull-off where people can walk their dogs. And right after the thing disappeared, I went and found some other witnesses, and we talked about it. Now the interesting thing, and I, you know, I've told a few people, but I noticed I didn't notice it. One of the other witnesses noticed it. We saw two F-16s fly overhead about ten minutes later.
+Well, then the thing finally kind of darted off to the left, if I'm not mistaken, and then kind of corkscrewed away. And just a little ways down the road, there's a pull-off where people can walk their dogs. And right after the thing disappeared, I went and found some other witnesses, and we talked about it. Now the interesting thing, and I, you know, I've told a few people, but I noticed I didn't notice it. One of the other witnesses noticed it. We saw two F-16s fly overhead about 10 minutes later.
 
 [00:12:57] Art Bell:  
 Oh, isn't that interesting?
@@ -338,7 +338,7 @@ And you know, all this stuff, I would have never even told anybody anything abou
 Yeah.
 
 [00:25:56] Stan Romanek:  
-Good example with the birds. My friend, my best friend, and I were going to a movie, and we were in a parking lot of a mall, and we were doing probably about fifteen miles an hour. Birds should be able to get out of the way when your car is going that slow.
+Good example with the birds. My friend, my best friend, and I were going to a movie, and we were in a parking lot of a mall, and we were doing probably about 15 miles an hour. Birds should be able to get out of the way when your car is going that slow.
 
 [00:26:14] Art Bell:  
 You bet.
@@ -803,7 +803,7 @@ Good night, Stan.
 Thank you. Good night.
 
 [00:42:46] Art Bell:  
-There you go, folks. The video is on my website. Decide for yourself. I'm Art Bell. This is Coast to Coast AM. All right. Somehow, my first guest, Stan Romanek, and my guest coming up, Neil Slade, know each other, and they share an experience now. Because Neil's had his own sighting. He actually had a still camera with him and got a photo. Neil Slade has been on the air before with me. He's a teacher, composer, seasoned concert performer, author, artist. His music has been heard by millions in the PBS documentary movie soundtrack for Still, and as music for the Kodak United States traveling exhibition, he's given hundreds of concert, radio, and TV performances, and so forth and so on. He attended Metropolitan State College, the University of Colorado, and the University of Denver. Graduated magna cum laude in 1978. Certified by the state of Colorado to teach grades kindergarten through 12. K through 12 has taught for 23 years privately, and in the public school system. Beyond his classroom instruction, he taught an estimated 24,000 people music and art lessons. Students ages six through 66. Slade was assistant to brain and behavior researcher T.D.A. Lingo for eleven years, I was at Colorado's Dormant Brain Research and Development Laboratory. That's an interesting title, isn't it? Colorado's Dormant Brain Research and Development Laboratory, established by Director Lingo in 1957. The lab was established in order to develop new and effective methods of increasing intelligence, creativity, and pleasure for any individual utilizing the latest neurological information blended with a wide assortment of knowledge ranging from yoga to meditation to traditional psychotherapy. So this is a this man knows a lot about our minds and what you can do with your mind that you didn't know you could do with your mind, and we have many many interesting areas to explore with him tonight coming right up. Don't move.
+There you go, folks. The video is on my website. Decide for yourself. I'm Art Bell. This is Coast to Coast AM. All right. Somehow, my first guest, Stan Romanek, and my guest coming up, Neil Slade, know each other, and they share an experience now. Because Neil's had his own sighting. He actually had a still camera with him and got a photo. Neil Slade has been on the air before with me. He's a teacher, composer, seasoned concert performer, author, artist. His music has been heard by millions in the PBS documentary movie soundtrack for Still, and as music for the Kodak United States traveling exhibition, he's given hundreds of concert, radio, and TV performances, and so forth and so on. He attended Metropolitan State College, the University of Colorado, and the University of Denver. Graduated magna cum laude in 1978. Certified by the state of Colorado to teach grades kindergarten through 12. K through 12 has taught for 23 years privately, and in the public school system. Beyond his classroom instruction, he taught an estimated 24,000 people music and art lessons. Students ages six through 66. Slade was assistant to brain and behavior researcher T.D.A. Lingo for 11 years, I was at Colorado's Dormant Brain Research and Development Laboratory. That's an interesting title, isn't it? Colorado's Dormant Brain Research and Development Laboratory, established by Director Lingo in 1957. The lab was established in order to develop new and effective methods of increasing intelligence, creativity, and pleasure for any individual utilizing the latest neurological information blended with a wide assortment of knowledge ranging from yoga to meditation to traditional psychotherapy. So this is a this man knows a lot about our minds and what you can do with your mind that you didn't know you could do with your mind, and we have many many interesting areas to explore with him tonight coming right up. Don't move.
 
 [00:45:16] Art Bell:  
 Here now is Neil Slade, who's been on the program with me any number of times in the past. Neil, welcome back to the show.
@@ -2270,7 +2270,7 @@ You can call the toll free number, and you can order on the phone.
 Okay, what is that?
 
 [02:35:31] Neil Slade:  
-That's 1-888-331-7589. That's 888-331-7589. And if you want more, we have there's actually a complete brain book and music set, which is like ten hours of audio book and brain music, and three books, and we have five books total. So you can go on the website and read about those, or you can order on the phone or order through the mail, just by calling.
+That's 1-888-331-7589. That's 888-331-7589. And if you want more, we have there's actually a complete brain book and music set, which is like 10 hours of audio book and brain music, and three books, and we have five books total. So you can go on the website and read about those, or you can order on the phone or order through the mail, just by calling.
 
 [02:36:02] Art Bell:  
 Right, I should have let you plug that earlier. 1-888-331-7589. One more time, 1-888-331-7589. Neil, why is music so powerful?

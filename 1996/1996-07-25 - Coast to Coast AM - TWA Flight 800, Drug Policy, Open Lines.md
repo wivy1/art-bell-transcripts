@@ -514,7 +514,7 @@ Yes, he was. Hey, I heard a really unique theory on what happened to Flight 800.
 All right.
 
 [00:44:17] Caller 7 (Kansas Corn Conservative):  
-Did a little checking on it myself here. Turns out there's a restricted area, military restricted area, that parallels the coast of Long Island, eight nautical miles.
+Did a little checking on it myself here. Turns out there's a restricted area, military restricted area, that parallels the coast of Long Island, 8 nautical miles.
 
 [00:44:28] Art Bell:  
 That's true.
@@ -1492,7 +1492,7 @@ Art, I've called your show before. I didn't know that you had any FM affiliates.
 Well, sure.
 
 [01:35:35] Caller 21 (Greg):  
-Yeah, I happened to pick you up on a Peoria, Illinois station. But anyhow, that's not what I called in about. What was it? Night before last, I believe it was. You had on something in regards to what has what what things have changed that weren't this way twenty years ago.
+Yeah, I happened to pick you up on a Peoria, Illinois station. But anyhow, that's not what I called in about. What was it? Night before last, I believe it was. You had on something in regards to what has what what things have changed that weren't this way 20 years ago.
 
 [01:35:55] Art Bell:  
 Well, no, everybody gets gets it a little wrong.
@@ -1501,10 +1501,10 @@ Well, no, everybody gets gets it a little wrong.
 Okay.
 
 [01:35:59] Art Bell:  
-What I said was, and I'll try and reconstruct the question. What bit of knowledge or wisdom do you wish you had had twenty years ago that you now possess?
+What I said was, and I'll try and reconstruct the question. What bit of knowledge or wisdom do you wish you had had 20 years ago that you now possess?
 
 [01:36:15] Caller 21 (Greg):  
-Well, right now, I guess you could say I'm very well trained in underwater rescue training, which I didn't have twenty years ago.
+Well, right now, I guess you could say I'm very well trained in underwater rescue training, which I didn't have 20 years ago.
 
 [01:36:30] Art Bell:  
 And if you'd had twenty years ago, you'd have been twenty years further along in your career.

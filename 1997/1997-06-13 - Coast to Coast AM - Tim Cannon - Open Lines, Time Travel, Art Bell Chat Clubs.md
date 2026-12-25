@@ -1416,7 +1416,7 @@ Thank you. All right. Anyway, you're fascinated by time travel.
 Yeah. And.
 
 [01:32:26] Art Bell:  
-What did you think of the guy who was just on for about twenty minutes?
+What did you think of the guy who was just on for about 20 minutes?
 
 [01:32:30] Caller 16 (Chris):  
 He spooked me. I tell you that.
@@ -3244,7 +3244,7 @@ Well, this is what I'm saying. But what I'm getting at, Art, this thing has so m
 No, I don't want to send people there. I wouldn't send people there.
 
 [03:03:29] Caller 34:  
-Well, no. What I'm saying is the concept of the book just makes too much sense. In it, the whole thing basically comes down to the Great Forgetting. That's the premise of the whole book, up until about ten thousand years ago, when man started totalitarian agriculture.
+Well, no. What I'm saying is the concept of the book just makes too much sense. In it, the whole thing basically comes down to the Great Forgetting. That's the premise of the whole book, up until about 10,000 years ago, when man started totalitarian agriculture.
 
 [03:03:45] Art Bell:  
 That's intriguing.

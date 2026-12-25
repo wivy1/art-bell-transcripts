@@ -820,7 +820,7 @@ Yeah, that will happen if we don't get our act together in terms of stopping thi
 Purple ocean?
 
 [01:57:34] Peter Ward:  
-Purple oceans. I have a slide in my PowerPoint. You can go out to the Black Sea now. You throw a bucket over and pull it up from about twenty feet up, and the water is pure purple. There's a purple sulfur bacteria that lives only in no oxygen water with hydrogen sulfide, and it's and
+Purple oceans. I have a slide in my PowerPoint. You can go out to the Black Sea now. You throw a bucket over and pull it up from about 20 feet up, and the water is pure purple. There's a purple sulfur bacteria that lives only in no oxygen water with hydrogen sulfide, and it's and
 
 [01:57:53] Art Bell:  
 A green sky.

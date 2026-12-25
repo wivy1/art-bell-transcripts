@@ -529,7 +529,7 @@ We also have some hollow ones made of papier-mâché and wax.
 Yeah,
 
 [00:47:26] Michael Rugg:  
-They're nine feet tall.
+They're 9 feet tall.
 
 [00:47:27] Art Bell:  
 Well, impressive, but again,
@@ -583,7 +583,7 @@ Uh huh. Yeah.
 Or we'd see them, right?
 
 [00:49:09] Michael Rugg:  
-When we opened the museum here in Santa Cruz ten years ago, I didn't think of this as a Bigfoot area. I knew that the Bigfoot would have been here in the past because it's a beautiful place to be, and I was quite sure there had been Bigfoot here, and I'd heard a couple of random stories. But I figured that they would be long gone from Santa Cruz because once the university came in and the college was built, and so on, we had a lot more people coming and staying, and Silicon Valley put together, we became a bedroom community for Silicon Valley. There's tourists, there's lumberjacks, and all this stuff.
+When we opened the museum here in Santa Cruz 10 years ago, I didn't think of this as a Bigfoot area. I knew that the Bigfoot would have been here in the past because it's a beautiful place to be, and I was quite sure there had been Bigfoot here, and I'd heard a couple of random stories. But I figured that they would be long gone from Santa Cruz because once the university came in and the college was built, and so on, we had a lot more people coming and staying, and Silicon Valley put together, we became a bedroom community for Silicon Valley. There's tourists, there's lumberjacks, and all this stuff.
 
 [00:49:44] Art Bell:  
 Right.
@@ -1591,7 +1591,7 @@ Okay. Okay. The night that I observed it, it was late night, and I was right in 
 Oh yes.
 
 [01:56:34] Caller 9 (John):  
-I had a flashlight going from side to side because I was scared to death was going to run into it. And this thing took one step sideways, and it was in the middle of that road, and it was about fifteen feet from me. And
+I had a flashlight going from side to side because I was scared to death was going to run into it. And this thing took one step sideways, and it was in the middle of that road, and it was about 15 feet from me. And
 
 [01:56:49] Art Bell:  
 Oh, that's close!

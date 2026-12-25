@@ -2614,7 +2614,7 @@ no, I don't think that.
 What what is what do you what do you think it's because of?
 
 [03:24:25] Art Bell:  
-Well, what was it because of last time, thirty years ago, when the statistics were a lot like they are right now? What did it have to do with it? Was it the government then, thirty years ago?
+Well, what was it because of last time, 30 years ago, when the statistics were a lot like they are right now? What did it have to do with it? Was it the government then, 30 years ago?
 
 [03:24:33] Caller 25 (Jason):  
 Well, I'm asking you what do you think it is now.

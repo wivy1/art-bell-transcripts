@@ -944,7 +944,7 @@ Yeah. Same conclusion I came to. And then I had a plastic forceps, and I took it
 Yeah.
 
 [01:40:46] Roger Leir:  
-So it's and I got this on video. Also, it stands up, and whichever way you want to put it, it'll stand up, and the top part will just fold over ninety degrees.
+So it's and I got this on video. Also, it stands up, and whichever way you want to put it, it'll stand up, and the top part will just fold over 90 degrees.
 
 [01:40:58] Art Bell:  
 Oh, that's really weird.
@@ -1134,7 +1134,7 @@ Can happen.
 I guess.
 
 [02:00:11] Roger Leir:  
-So you got you know ten fingers. So I put one finger on the first place, the second finger on the other place, and I touched it, and it went in another ninety degrees. And so, what it would do, basically, it would go anywhere within about a circle of a diameter about two and a half inches.
+So you got you know ten fingers. So I put one finger on the first place, the second finger on the other place, and I touched it, and it went in another 90 degrees. And so, what it would do, basically, it would go anywhere within about a circle of a diameter about two and a half inches.
 
 [02:00:31] Art Bell:  
 Holy mackerel!

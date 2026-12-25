@@ -1072,10 +1072,10 @@ Out of curiosity, when you did the remote viewing on this, or your team did, I d
 No, this one was cracked by an absolute genius, one of my top guns.
 
 [01:26:18] Art Bell:  
-What is it that he depicted, or how specifically did he come up with this answer? Did you end up with a piece of paper showing, you know, a giant crane and a counterbalance? Was that drawn out for you? Yeah,
+What is it that he depicted, or how specifically did he come up with this answer? Did you end up with a piece of paper showing, you know, a giant crane and a counterbalance? Was that drawn out for you?
 
 [01:26:36] Edward A. Dames:  
-The I had had. See, on projects like this, because because professionally I'm so busy with on counterterrorism and and missing children projects, I use these projects, these fun projects, for my advanced training students when I teach in my institute in Los Angeles. I use these, right? And so I allow the students to do the work. Now allows me to concentrate on the other thing, the aforementioned.
+Yeah, the I had had. See, on projects like this, because because professionally I'm so busy with on counterterrorism and and missing children projects, I use these projects, these fun projects, for my advanced training students when I teach in my institute in Los Angeles. I use these, right? And so I allow the students to do the work. Now allows me to concentrate on the other thing, the aforementioned.
 
 [01:27:05] Art Bell:  
 Right,
@@ -1732,7 +1732,7 @@ I see water under the eaves of the roof, and I realize later on that dream was s
 Oh yeah, yeah. So water at the eaves of the roofs. Ed, how much of a part do you think that you know mass dreams and mass feelings of impending doom and catastrophic event right there on the horizon? How much weight should be put to all of that?
 
 [02:07:57] Edward A. Dames:  
-I don't know that much about it, Art. I know that you know a groundbreaking book of late, at least in the last twenty years, was a Chet. Was it Chet Snow? Mass Dreams of the Future.
+I don't know that much about it, Art. I know that you know a groundbreaking book of late, at least in the last 20 years, was a Chet. Was it Chet Snow? Mass Dreams of the Future.
 
 [02:08:09] Art Bell:  
 Yeah,

@@ -275,7 +275,7 @@ Yeah, I was on the John F. Kennedy.
 John F. Kennedy, and you were located about where?
 
 [00:33:47] Caller 5 (Jim):  
-We were, well, we were in the Bermuda Triangle. Actually, we were in the Southern Atlantic at the time, operating, doing some operations down there. And the all the communications went out. We had heard there was something over the ship, so a few of us ran out to the catwalk and looked up, and there was this large glowing sphere hovering above the ship. And of course, we went to battle stations, general quarters, and all that. And for about twenty minutes, the ship was shut down; nothing worked while this UFO was above us. And I sent you a fax about it, and we talked about it one night back in June. And then I watched that show tonight, and they had that one glowing craft. They had a video, and I said, " My wife, I said, that really reminds me of that
+We were, well, we were in the Bermuda Triangle. Actually, we were in the Southern Atlantic at the time, operating, doing some operations down there. And the all the communications went out. We had heard there was something over the ship, so a few of us ran out to the catwalk and looked up, and there was this large glowing sphere hovering above the ship. And of course, we went to battle stations, general quarters, and all that. And for about 20 minutes, the ship was shut down; nothing worked while this UFO was above us. And I sent you a fax about it, and we talked about it one night back in June. And then I watched that show tonight, and they had that one glowing craft. They had a video, and I said, " My wife, I said, that really reminds me of that
 
 [00:34:34] Art Bell:  
 Of what you saw
@@ -767,7 +767,7 @@ Yeah, I wanted to say I've got good news and bad news, but I think I've got bad 
 The world is always full of that. What is your news, Pete?
 
 [00:59:07] Caller 14 (Pete):  
-Well, the first part is that about ten days ago, a man in Southwest Washington State, at North and I think west of Vancouver, Washington, which is just across the river from me, died in hospital from hemorrhagic fever caused by hanta virus.
+Well, the first part is that about 10 days ago, a man in Southwest Washington State, at North and I think west of Vancouver, Washington, which is just across the river from me, died in hospital from hemorrhagic fever caused by hanta virus.
 
 [00:59:24] Art Bell:  
 That's bad news.
@@ -1919,7 +1919,7 @@ And I said, "Only on the telephone, but I do." And he said, "Well, are you famil
 Right.
 
 [01:55:20] Jim Dilettoso:  
-And he said, " Okay, have you seen this paper?" And he handed me a paper. And I said, " Yes, I have seen this paper." And he said, I shouldn't say they. He, one gentleman in particular, said, ' Well, what do you think about it?'" And I gave him my comments about it, and he said, " I understand that you have Steve Erskine here, or not Steve Erskine, Steve Ellswick. Steve Ellswick was the founder of the Tesla Society about ten years ago in Colorado Springs, and has recently moved to Arizona and joined Village Labs. Okay. We talked about that for a couple of minutes. We, they were seeing how deep into the dialogue about that I could go, and they perceived that I could go real far. So immediately another paper was produced. What do you think of this? Handed me a paper that was called Intergalactic Scenario, authored by the same person who had authored the prior paper. And they, I said, well, I can't really read and digest this right now, as I saw the diagrams and the complexity of the mathematics that was in it. And they said, well, he said, we'll wait.
+And he said, " Okay, have you seen this paper?" And he handed me a paper. And I said, " Yes, I have seen this paper." And he said, I shouldn't say they. He, one gentleman in particular, said, ' Well, what do you think about it?'" And I gave him my comments about it, and he said, " I understand that you have Steve Erskine here, or not Steve Erskine, Steve Ellswick. Steve Ellswick was the founder of the Tesla Society about 10 years ago in Colorado Springs, and has recently moved to Arizona and joined Village Labs. Okay. We talked about that for a couple of minutes. We, they were seeing how deep into the dialogue about that I could go, and they perceived that I could go real far. So immediately another paper was produced. What do you think of this? Handed me a paper that was called Intergalactic Scenario, authored by the same person who had authored the prior paper. And they, I said, well, I can't really read and digest this right now, as I saw the diagrams and the complexity of the mathematics that was in it. And they said, well, he said, we'll wait.
 
 [01:56:40] Art Bell:  
 We'll wait?

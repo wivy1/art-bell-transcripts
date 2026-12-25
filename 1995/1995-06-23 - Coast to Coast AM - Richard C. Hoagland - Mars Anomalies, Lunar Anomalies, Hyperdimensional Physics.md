@@ -1117,7 +1117,7 @@ And they also targeted scientists. They said that of most of the cultures that t
 Well, scientists in some ways are not totally dissimilar to religious fanatics.
 
 [01:06:46] Richard C. Hoagland:  
-Amazing you should notice that. And the fact that NASA has been run by scientists for the last thirty years, with an absolute aggressive abhorrence of letting the democratization winds of ordinary folks from the outside ever intrude on NASA policy at high or mid levels.
+Amazing you should notice that. And the fact that NASA has been run by scientists for the last 30 years, with an absolute aggressive abhorrence of letting the democratization winds of ordinary folks from the outside ever intrude on NASA policy at high or mid levels.
 
 You know what I'm basically painting here is where a few have made decisions for the many, in in a manner in which Thomas Jefferson I'm sure is spinning in his grave tonight, because the upside of walking into these ruins of of basically reading the libraries, of putting this extraordinary legacy to use for the benefit of Americans and all mankind, we have paid dearly for thirty years of retarded information and lack of progress in so many fields. Given even a look at one of the so-called books in this library, of which there have to be many, because you can't build the kind of civilization that we seem to be seeing in terms of these ruins without incredible long-term recording and preservation of information, i.e., libraries.
 
@@ -2922,7 +2922,7 @@ Now we know what he meant. All we have to do is look at the pictures, ladies and
 All right.
 
 [02:39:08] Richard C. Hoagland:  
-We call it the bridge. It looks like I'd taken, you know, the Golden Gate Bridge and stuck it on the moon, five miles up above Sinus Medii.
+We call it the bridge. It looks like I'd taken, you know, the Golden Gate Bridge and stuck it on the moon, 5 miles up above Sinus Medii.
 
 [02:39:17] Art Bell:  
 All right.
@@ -3300,7 +3300,7 @@ Remember the Pueblo.
 Oh, of course.
 
 [02:58:08] Richard C. Hoagland:  
-Remember this valiant Navy crew that was on this spy ship that somehow wound up in in inside the three mile or the whatever mile limit the Koreans had.
+Remember this valiant Navy crew that was on this spy ship that somehow wound up in in inside the 3 mile or the whatever mile limit the Koreans had.
 
 [02:58:16] Art Bell:  
 Right. So they-

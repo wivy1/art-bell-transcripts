@@ -74,7 +74,7 @@ They did it. Yeah.
 All right. My understanding is that the Gamma Knife took about 90% of the tumor and apparently destroyed it or started it toward destruction. Or is that about right?
 
 [00:06:45] Terence McKenna:  
-That's what they believe, 90 to 95%. The trick is these tumors have fractal boundaries; they have messy boundaries. So, without follow-up radiation and chemotherapy, the doctors here said it will return within weeks, and you'll be back where you started from. So we spent a very difficult ten days looking at every cancer therapy alternative and otherwise in the world, trying to sort the real stuff from the surreal stuff.
+That's what they believe, 90 to 95%. The trick is these tumors have fractal boundaries; they have messy boundaries. So, without follow-up radiation and chemotherapy, the doctors here said it will return within weeks, and you'll be back where you started from. So we spent a very difficult 10 days looking at every cancer therapy alternative and otherwise in the world, trying to sort the real stuff from the surreal stuff.
 
 [00:07:27] Art Bell:  
 Sure.
@@ -344,7 +344,7 @@ No, I can't believe that if I'm alive, I can't generate happiness and peace of m
 And review. Now, and you should walk in front- you know, a lot of people tomorrow morning or tomorrow during the day are going to walk in front of a car and be instantly dead without one second of thought about anything at all.
 
 [00:36:42] Terence McKenna:  
-Yes, that's what I always assumed would happen to me-an unpleasant fifteen minutes on the freeway, and then the velvet darkness.
+Yes, that's what I always assumed would happen to me-an unpleasant 15 minutes on the freeway, and then the velvet darkness.
 
 [00:36:50] Art Bell:  
 Yeah, velvet darkness. So, at one time, you really did think about the other side as a velvet darkness?

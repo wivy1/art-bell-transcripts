@@ -352,7 +352,7 @@ I really wanted to see that movie, and I was so excited, but just boring.
 Really?
 
 [00:33:07] Caller 7:  
-Listen, out of a two-hour movie, there's about maybe twenty-five minutes of real fun, clever stuff, but there's like whole scenes that just don't work, whole characters that just don't even belong there and don't mean anything to the plot.
+Listen, out of a two-hour movie, there's about maybe 25 minutes of real fun, clever stuff, but there's like whole scenes that just don't work, whole characters that just don't even belong there and don't mean anything to the plot.
 
 [00:33:21] Art Bell:  
 Well, it sure is doing well in the box office.
@@ -1372,7 +1372,7 @@ Intriguing.
 Another one of Clinton's inner circle that we might find bones before anything else.
 
 [01:17:56] Caller 22:  
-Hey, have you checked your email lately? I sent you. I sent you an email about twenty minutes ago.
+Hey, have you checked your email lately? I sent you. I sent you an email about 20 minutes ago.
 
 [01:18:01] Art Bell:  
 No, not that recently.

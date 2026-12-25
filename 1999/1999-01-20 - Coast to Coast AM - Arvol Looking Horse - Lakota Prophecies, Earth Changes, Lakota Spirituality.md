@@ -1513,7 +1513,7 @@ It was the power went out for about 45 minutes, and I thought it was like my wak
 I kind of wonder why it takes that for people to act. In other words, why is not my continual telling of the fact that the power is going to go out sufficient for people to act? And they wait until actually the power does go out because that's a wake-up call, all right.
 
 [02:13:56] Caller 18:  
-Well, I just feel very fortunate that it was just about forty-five minutes,
+Well, I just feel very fortunate that it was just about 45 minutes,
 
 [02:14:00] Art Bell:  
 Right?

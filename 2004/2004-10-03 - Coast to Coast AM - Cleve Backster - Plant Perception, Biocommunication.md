@@ -1469,7 +1469,7 @@ Well, you know, I've always been interested in the Gaia hypothesis. Are you fami
 Go ahead through it.
 
 [01:42:36] Cleve Backster:  
-And James Lovelock in England is the one that sort of fosters that, and Lynn Margulis over here. And Lynn Margulis was married to Carl Sagan for about, I guess, ten years, which I have to give her a lot of credit for staying with him for ten years.
+And James Lovelock in England is the one that sort of fosters that, and Lynn Margulis over here. And Lynn Margulis was married to Carl Sagan for about, I guess, ten years, which I have to give her a lot of credit for staying with him for 10 years.
 
 [01:42:52] Art Bell:  
 Yes,

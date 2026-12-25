@@ -52,7 +52,7 @@ Just in such as for a space of almost a minute. This creature was standing in fr
 Más o menos como de cuatro a cinco pies donde está mi esposa.
 
 [00:03:34] Unknown Speaker 1 (recording):  
-Four to five feet. How far? And the thing that really impressed me was the eyes of this creature. And I get scared. We don't have to talk about this. What? Because I have I have the experience eye to eye. Okay.
+4 to 5 feet. How far? And the thing that really impressed me was the eyes of this creature. And I get scared. We don't have to talk about this. What? Because I have I have the experience eye to eye. Okay.
 
 [00:03:48] Linda Moulton Howe (recording):  
 What is there anything she can compare the eyes that she was looking at to anything?

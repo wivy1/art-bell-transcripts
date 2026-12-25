@@ -1271,7 +1271,7 @@ Well, it's sort of a logical assumption. I've had several occasions where, in fa
 All right, absolutely. You mentioned if we don't blow up the Earth first. Again, I'm going to be interviewing Professor Kaku later this week, and it is his theory that there are different levels of civilization. After all, there must be life out there, and that there are different types of civilization: Type Zero, Type One, Type Two, Type Three, increasingly complex, able to control increasingly complex energies. And his he suggested that a Type Zero civilizations rarely, if ever, very rarely, occasionally, but rarely make it from Type Zero to Type One. After the discovery of element 92, they generally destroy themselves more times than not. Would you agree with that?
 
 [02:25:14] Eltjo Haselhoff:  
-Well, I'm not sure if I'm Type Zero, but I don't know. It's well possible. I mean, if you look at history in the last ten years and compare that with history in the early 20th century,
+Well, I'm not sure if I'm Type Zero, but I don't know. It's well possible. I mean, if you look at history in the last 10 years and compare that with history in the early 20th century,
 
 [02:25:28] Art Bell:  
 Yes.

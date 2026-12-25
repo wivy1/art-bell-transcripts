@@ -650,7 +650,7 @@ Well, you know what would happen. It's an international economy. So we have 13,0
 No, of course not. Of course not.
 
 [01:05:54] Gary North:  
-No, they're not doing anything, and yet it's an international economy, international banking system. Why I, you know, when I tried to get, I've done a little report on this thing that people can get for nothing. I can only do it because it's web based. And so when I said what am I going to call this thing, I said I'm going to call it collapse. So it's collapse at trapped dot com. If you want my, you know, 10-page analysis of why I think it's collapsing, you just write an email to it and get it. You get it back in thirty seconds. But the point is, I don't see with the interdependence of all of us on all the rest of us all hinged to money, all hinged to telephones, and all hinged to electrical powers. And yet the computers have threatened the banks. The computer has truly threatened the telecommunication system, and it's threatened the generation and distribution of power.
+No, they're not doing anything, and yet it's an international economy, international banking system. Why I, you know, when I tried to get, I've done a little report on this thing that people can get for nothing. I can only do it because it's web based. And so when I said what am I going to call this thing, I said I'm going to call it collapse. So it's collapse at trapped dot com. If you want my, you know, 10-page analysis of why I think it's collapsing, you just write an email to it and get it. You get it back in 30 seconds. But the point is, I don't see with the interdependence of all of us on all the rest of us all hinged to money, all hinged to telephones, and all hinged to electrical powers. And yet the computers have threatened the banks. The computer has truly threatened the telecommunication system, and it's threatened the generation and distribution of power.
 
 [01:06:50] Art Bell:  
 We had a very simple little taste the other day when Galaxy IV satellite began to spin out of control, and I guess it's gone for good, and they're replacing it. But when it went in my little town, I'll tell you something: the ATMs all stopped working. When you went to the supermarket and tried to put your card in to pay for the groceries, that wasn't working. The when you tried to pay for something with a credit card, they couldn't use their little machines to validate that your card was okay. All of that went down when Galaxy IV went down, and that's just a little nothing compared to what we're talking about in 2000.
@@ -1754,7 +1754,7 @@ And the other, the last question is, what about our 401(k)s and IRAs and things 
 Gary,
 
 [02:24:48] Gary North:  
-That's how it seems to me. I call them electronic promises to pay. They're as good as the electrical system. They're as good as the banking system. They're electronic promises to pay. If you trust them, go ahead. In the long run, and I say long run is eighteen months, maybe less. I don't trust electronic promises to pay.
+That's how it seems to me. I call them electronic promises to pay. They're as good as the electrical system. They're as good as the banking system. They're electronic promises to pay. If you trust them, go ahead. In the long run, and I say long run is 18 months, maybe less. I don't trust electronic promises to pay.
 
 [02:25:14] Art Bell:  
 All right,

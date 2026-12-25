@@ -478,7 +478,7 @@ Yeah, well, it's the shifting of the fabulous articles you have on your website 
 Yes, yes.
 
 [00:48:59] Sean David Morton:  
-If you remember, we talked about this. I think, gosh, I mean, for about ten years, we've been talking about so much of this. And remember back in the days when it was just, it seemed like just the lunatic fringe was talking about these predictions and these. Yes. We thought that these predictions were maybe hundreds of years away, and now it's not even years; it's possibly months.
+If you remember, we talked about this. I think, gosh, I mean, for about 10 years, we've been talking about so much of this. And remember back in the days when it was just, it seemed like just the lunatic fringe was talking about these predictions and these. Yes. We thought that these predictions were maybe hundreds of years away, and now it's not even years; it's possibly months.
 
 [00:49:17] Art Bell:  
 Maybe already underway.

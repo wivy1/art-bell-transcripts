@@ -1232,7 +1232,7 @@ Well, glad to be back.
 Will science find God?
 
 [01:48:51] M. R. Franks:  
-Well, let me suggest this. Forty years ago, the thinking was the steady state theory of the universe. Now that basically suggested we can start out with Sir Charles Lyell in 1833, who came up with a book called Principles of Geology.
+Well, let me suggest this. 40 years ago, the thinking was the steady state theory of the universe. Now that basically suggested we can start out with Sir Charles Lyell in 1833, who came up with a book called Principles of Geology.
 
 [01:49:13] Art Bell:  
 And just tell me, what does steady state mean?

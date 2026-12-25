@@ -688,7 +688,7 @@ And then we have this hard physical medical data that is saying we're not dealin
 Linda, give us your address and phone number, and I want everybody to know we're very short on time. But she, Linda, has a number of books out. In fact, tell them about your books, Linda.
 
 [01:10:26] Linda Moulton Howe:  
-Well, the newest one, Glimpses of Other Realities: Facts and Eyewitnesses, is focusing on some of the harder data in crop circles, the investigations there, the animal mutilation abduction syndrome, or animal mutilations and the human abduction syndrome, and what abductees have had to say about why there is this strange animal mutilation phenomena, apparently linked from their point of view with something off planet, and the pattern of different types of entities, non-human entities that people have reported around the world for the last forty years.
+Well, the newest one, Glimpses of Other Realities: Facts and Eyewitnesses, is focusing on some of the harder data in crop circles, the investigations there, the animal mutilation abduction syndrome, or animal mutilations and the human abduction syndrome, and what abductees have had to say about why there is this strange animal mutilation phenomena, apparently linked from their point of view with something off planet, and the pattern of different types of entities, non-human entities that people have reported around the world for the last 40 years.
 
 That book is out and available, along with a brand new documentary that I did this year called Strange Harvests 1993, and that looked at cases in the United States and other parts of the world just in the year 1993. Prior to that, are other videos and books, which, in the interest of time, I can describe in another program.
 

@@ -1166,7 +1166,7 @@ Yeah, be an eye opener for you. Not only do hackers go, but a lot of law enforce
 Contest.
 
 [01:35:30] Kevin Mitnick:  
-And the contest was how far, you know, the distance to, you know, you basically build your own antenna, and how far can you communicate with a wireless access point? And it was fifty-one miles.
+And the contest was how far, you know, the distance to, you know, you basically build your own antenna, and how far can you communicate with a wireless access point? And it was 51 miles.
 
 [01:35:41] Art Bell:  
 Oh my God.
@@ -1454,7 +1454,7 @@ Yeah, please deposit a dime. Right.
 That must have been a pretty old phone. Yeah, that was an old phone. Like I
 
 [01:56:05] Kevin Mitnick:  
-Said, this yeah, this was fifteen years ago.
+Said, this yeah, this was 15 years ago.
 
 [01:56:09] Art Bell:  
 Deposit a dime.

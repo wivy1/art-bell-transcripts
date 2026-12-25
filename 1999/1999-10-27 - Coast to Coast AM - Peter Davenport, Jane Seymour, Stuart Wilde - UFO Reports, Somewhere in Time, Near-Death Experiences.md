@@ -140,7 +140,7 @@ Rows of small lights on it, and you had one large blinking light,
 And had one tremendous. It was just tremendous. Large white blinking strobe light.
 
 [00:16:43] Peter Davenport:  
-Okay. One large white strobing light right in the center of it, while it hovered in the night sky over the state of Mississippi. This was last night. This was just about twenty-four hours ago.
+Okay. One large white strobing light right in the center of it, while it hovered in the night sky over the state of Mississippi. This was last night. This was just about 24 hours ago.
 
 [00:16:54] Art Bell:  
 Ah, Peter.
@@ -1151,7 +1151,7 @@ Well, that's probably correct because I mean they may be generating, you know, s
 Yes. What do you think then? I think I know what you think, but I'll make you say it. What do you think?
 
 [01:56:27] Stuart Wilde:  
-There's well, I mean, I cannot say categorically that I know how Cro-Magnon man appeared, but it would seem that if there was a little bit of genetic interference and you got five or ten thousand, you know, men and women going thirty thousand years ago, eventually Cro-Magnon man was faster and brighter than the Neanderthals, and the Neanderthals died out, and Cro-Magnon man appeared. You know, but it is a mystery that's never been explained archaeologically as to how suddenly thirty thousand years ago we all appeared here.
+There's well, I mean, I cannot say categorically that I know how Cro-Magnon man appeared, but it would seem that if there was a little bit of genetic interference and you got five or ten thousand, you know, men and women going thirty thousand years ago, eventually Cro-Magnon man was faster and brighter than the Neanderthals, and the Neanderthals died out, and Cro-Magnon man appeared. You know, but it is a mystery that's never been explained archaeologically as to how suddenly 30,000 years ago we all appeared here.
 
 [01:56:55] Art Bell:  
 Yes, that's quite correct. Do you lean toward the? You recall 2001 and the obelisk? In other words, was there intervention?

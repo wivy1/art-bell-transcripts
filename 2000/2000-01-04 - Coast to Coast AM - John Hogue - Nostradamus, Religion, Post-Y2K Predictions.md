@@ -1330,7 +1330,7 @@ Well, I'll tell you what. I'll try to touch on a couple other things, and then w
 Okay.
 
 [02:12:32] Caller 5:  
-Sound almost reasonable? Dead Sea Scrolls. Well, I mean, I have other reasons besides just physical facts, but I mean, I can give you some information if you want it. Dead Sea Scrolls confirm that the Old Testament hasn't changed substantially in the last two thousand years, so it would be kind of arrogant to assume the New Testament has.
+Sound almost reasonable? Dead Sea Scrolls. Well, I mean, I have other reasons besides just physical facts, but I mean, I can give you some information if you want it. Dead Sea Scrolls confirm that the Old Testament hasn't changed substantially in the last 2,000 years, so it would be kind of arrogant to assume the New Testament has.
 
 [02:12:51] John Hogue:  
 Well, there's what about the inflections? You know, let's say you're right. Let's say you have. Let's say you have the actual scriptures, but do you have the pauses that Jesus gave? Do you have the moments of silence and the inflections? Without those, dead words can be applied in all kinds of ways. But even then, it's not enough for me.

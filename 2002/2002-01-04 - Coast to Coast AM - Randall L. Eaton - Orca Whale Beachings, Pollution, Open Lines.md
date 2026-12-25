@@ -289,7 +289,7 @@ Well, all I can tell you is that I have total conviction about the experience. T
 Sure.
 
 [00:35:08] Randall L. Eaton:  
-And I had a similar kind of experience there. Really, there was probably a hundred people packed in around his pool. He was already starting his performance, if you will. The trainer had him partway beached at the end of the pool and was showing everybody his teeth, as they often do in these aquarium shows. I squeezed in between a couple people on the opposite side of where he was with his trainer. The moment I squeezed in between these two people, now you must understand that I'm holding an incredible passion, if you will, about orcas at this point after what I'd experienced in the San Juan Islands.
+And I had a similar kind of experience there. Really, there was probably 100 people packed in around his pool. He was already starting his performance, if you will. The trainer had him partway beached at the end of the pool and was showing everybody his teeth, as they often do in these aquarium shows. I squeezed in between a couple people on the opposite side of where he was with his trainer. The moment I squeezed in between these two people, now you must understand that I'm holding an incredible passion, if you will, about orcas at this point after what I'd experienced in the San Juan Islands.
 
 [00:35:45] Art Bell:  
 Sure.

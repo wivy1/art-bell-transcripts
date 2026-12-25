@@ -2989,7 +2989,7 @@ Wade calling from Littleton, Colorado.
 Where in Colorado?
 
 [02:03:23] Caller 23 (Wade):  
-Littleton, Colorado, south of Denver, about five miles.
+Littleton, Colorado, south of Denver, about 5 miles.
 
 [02:03:26] Art Bell:  
 All right, that'd be KNUS Denver.

@@ -633,7 +633,7 @@ And I was wondering, do you, Miss Riley, I was wondering if you think that soldi
 Yeah, that's a fair question. If they're willing to experiment on the civilian population, then surely there is not even a regulation covering experimentation on the military.
 
 [01:20:46] Joyce Riley:  
-That's right. And to quote a government document, over the past fifty years, hundreds of thousands of our military have been experimented upon without their knowledge.
+That's right. And to quote a government document, over the past 50 years, hundreds of thousands of our military have been experimented upon without their knowledge.
 
 [01:20:56] Art Bell:  
 I'm sure of it. I'm sure of it. Look, Joyce, we're at the end of the time here. What can people do? They can get your tape, the general public or the Gulf War vets, and I'll give out that info in a second. Again, beyond that, watch.
@@ -1206,7 +1206,7 @@ She did not question me. She put the prescription through instantly. She never s
 Really.
 
 [01:55:00] Caller 16:  
-My headaches are gone. I shoveled fifteen thousand pounds of snow up here, and I did not get sick for the first time in years.
+My headaches are gone. I shoveled 15,000 pounds of snow up here, and I did not get sick for the first time in years.
 
 [01:55:09] Art Bell:  
 Doxycycline.

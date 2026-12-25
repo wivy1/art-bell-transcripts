@@ -572,7 +572,7 @@ No, I'm waiting. But you know what? He said till midnight. I'm not really sure i
 I've got callers telling me he left. Now we'll play it on the safe side and wait till midnight. But he said, you know, Kreskin apparently said it's over.
 
 [00:34:51] Caller 8:  
-You know what? I'm not privy to that conversation. However, I am out here, and there are literally hundreds of people still out here. Probably, maybe even a thousand people still out here. A lot of people have left, but there's still a lot of people out here. So I'm waiting to see what's going to go on.
+You know what? I'm not privy to that conversation. However, I am out here, and there are literally hundreds of people still out here. Probably, maybe even 1,000 people still out here. A lot of people have left, but there's still a lot of people out here. So I'm waiting to see what's going to go on.
 
 [00:35:09] Art Bell:  
 What's going to happen?
@@ -590,7 +590,7 @@ Oh, it's very dark.
 And so you're telling me at that location there's like 1,000 people, huh?
 
 [00:35:31] Caller 8:  
-Oh yeah, yeah, easily. I mean, they got we're about fifty yards away from where they had all the big lights in the sky.
+Oh yeah, yeah, easily. I mean, they got we're about 50 yards away from where they had all the big lights in the sky.
 
 [00:35:40] Art Bell:  
 Yeah.

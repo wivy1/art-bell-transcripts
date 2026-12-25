@@ -109,7 +109,7 @@ it kind of depends on the, you know, there's such a big time difference.
 I noticed a six hours difference.
 
 [00:27:43] Art Bell:  
-Well, it's more like a seven or eight hours to Europe, most of Europe, but then to the Orient, it's more like fifteen hours.
+Well, it's more like a seven or eight hours to Europe, most of Europe, but then to the Orient, it's more like 15 hours.
 
 [00:27:51] Caller 2 (Mike):  
 Fifteen? That's a long time.
@@ -457,7 +457,7 @@ Yes, I'm living somewhere in Montana, and as you know, it's a pretty large state
 I know.
 
 [00:44:52] Robert W. Morgan:  
-And I'm here on purpose, and it's carrying on some things. We've had some rather significant successes with those audio cassettes that I had mentioned to you at one time, right? And so far, sixteen people so far, by following that, have had face-to-face meetings. Yes.
+And I'm here on purpose, and it's carrying on some things. We've had some rather significant successes with those audio cassettes that I had mentioned to you at one time, right? And so far, 16 people so far, by following that, have had face-to-face meetings. Yes.
 
 [00:45:15] Art Bell:  
 Encounters. Yes. With Bigfoot.
@@ -1180,7 +1180,7 @@ We'll be right back.
 Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:27:13] Art Bell:  
-I think Bugs is exactly who he sounds like he is. I thought that the first time I interviewed him, the second time, and now, same deal, folks. I think he is exactly who he appears to be, and I think the story is absolutely true. My guests include Robert W. Morgan, a Bigfoot researcher, and Bugs, who killed two creatures in the wilds of Texas, and it may well be they are Bigfoot or Bigfoots. I still haven't quite figured that out. At any rate, my guests will be back in a moment, and within about ten minutes, we're going to have some photos up on the website, some real quick ones for Bugs to take a look at. I'm Art Bell. We're only going to have Bugs here for a little while longer. So, on top of him seeing the photographs, I want to ask him a few more questions with Robert before we lose him. I know you've got you had a really hard day today, didn't you, Bugs?
+I think Bugs is exactly who he sounds like he is. I thought that the first time I interviewed him, the second time, and now, same deal, folks. I think he is exactly who he appears to be, and I think the story is absolutely true. My guests include Robert W. Morgan, a Bigfoot researcher, and Bugs, who killed two creatures in the wilds of Texas, and it may well be they are Bigfoot or Bigfoots. I still haven't quite figured that out. At any rate, my guests will be back in a moment, and within about 10 minutes, we're going to have some photos up on the website, some real quick ones for Bugs to take a look at. I'm Art Bell. We're only going to have Bugs here for a little while longer. So, on top of him seeing the photographs, I want to ask him a few more questions with Robert before we lose him. I know you've got you had a really hard day today, didn't you, Bugs?
 
 [01:28:15] Bugs:  
 Oh yeah, yeah. I've got a couple questions I need to ask Robert.
@@ -1222,7 +1222,7 @@ How many that? How many statute miles are you from there? From the site?
 Well, that creek's approximately six miles.
 
 [01:29:27] Robert W. Morgan:  
-About six miles away.
+About 6 miles away.
 
 [01:29:29] Bugs:  
 Yeah.
@@ -2353,7 +2353,7 @@ Which has come face to face with a Bigfoot.
 That's right. If you handle it correctly, now we've had 16 people so far, and good God, we've sold over five thousand of these cassettes. But it's very difficult. It's not an easy thing. You don't just walk and stroll for five seconds.
 
 [02:33:17] Art Bell:  
-But you're saying you had sixteen people that have done it.
+But you're saying you had 16 people that have done it.
 
 [02:33:20] Robert W. Morgan:  
 Yes, they have come forward and they have told me. Now, I have asked each one of them, and so far they've all declined to have themselves their name revealed.
@@ -3430,7 +3430,7 @@ Right. Well, I hope I can see another one because it was something I'll never fo
 We'll just go out there and pee again, see what happens.
 
 [03:27:58] Caller 20 (Kevin):  
-Well, I'm up in the hills every week, and I try to get about five thousand feet up. And there you go. I'm up there every week and looking for anything that moves.
+Well, I'm up in the hills every week, and I try to get about 5,000 feet up. And there you go. I'm up there every week and looking for anything that moves.
 
 [03:28:05] Art Bell:  
 All right, sir, we appreciate it. Thank you.

@@ -776,7 +776,7 @@ Mm-hmm. Good. It's good to say that because I'm the same way. You know, I get a 
 Mm-hmm. Yeah, I have a frequently asked questions page also up there that I'm constantly referring people to. It's at it's a link at the bottom of every page, FAQ, and if they click on that, they can get a lot of answers about the website and real audio and transcripts and all the little the typical questions I get. You know, one thing you could do for me, my biggest complaint I get is the guest lineup, and I'd like you to tell them why I don't have a guest lineup for next week.
 
 [00:57:12] Art Bell:  
-The reason he doesn't is because I haven't given it to him, because I don't know who's going to be on. Sometimes I know ahead of time who I'm going to schedule. A lot of times, I don't know until an hour before the program whether I'm going to have somebody on, whether I want to have somebody on. In other words, I don't know, so Keith can't know, and that also applies to a lot of things. In fact, even most of the things that go up on the website. For example, I'll get up in the evening, peruse my email, find something absolutely incredible, Send it to Keith about thirty minutes before airtime, and he's in a scramble to get it up there just before airtime. I would say that occurs about 70% of the time, wouldn't you?
+The reason he doesn't is because I haven't given it to him, because I don't know who's going to be on. Sometimes I know ahead of time who I'm going to schedule. A lot of times, I don't know until an hour before the program whether I'm going to have somebody on, whether I want to have somebody on. In other words, I don't know, so Keith can't know, and that also applies to a lot of things. In fact, even most of the things that go up on the website. For example, I'll get up in the evening, peruse my email, find something absolutely incredible, Send it to Keith about 30 minutes before airtime, and he's in a scramble to get it up there just before airtime. I would say that occurs about 70% of the time, wouldn't you?
 
 [00:57:56] Keith Rowland:  
 Yes. If there's a phone call here between ten and eleven, it's generally you.
@@ -1424,7 +1424,7 @@ Well, you got me, and you've got Keith.
 Well, I just need you.
 
 [01:33:58] Art Bell:  
-Well, then you'll have to call. I'm afraid after Keith is off, which will be about ten minutes. West of the Rockies. You're on the air with Keith Rowland. And another eight weeks. Yeah, that's right. West of the Rockies. You're on the air with Keith Rowland. Hi. Ah, good evening. How you doing? Fine.
+Well, then you'll have to call. I'm afraid after Keith is off, which will be about 10 minutes. West of the Rockies. You're on the air with Keith Rowland. And another eight weeks. Yeah, that's right. West of the Rockies. You're on the air with Keith Rowland. Hi. Ah, good evening. How you doing? Fine.
 
 [01:34:13] Caller 28:  
 Ah, had an answer first of all for the guest that called regarding getting a hold of a password, although she doesn't have an email account.
@@ -1598,7 +1598,7 @@ With the Giza on the helmet.
 Well, you know, it's funny. I did an interview with Mike Murphy, who's a good friend on KCMO, yesterday morning, and he asked me about Richard Hoagland, and he said, " What? What is your impression of Richard?" I said, " Every time I have him on, he says something, and you know, about halfway through the interview or the night, and I go, " Oh my God, Richard! Now you've really gone off the deep end." But then, two or three days, or a week, or two weeks later, lo and behold, what Richard said comes true, and it's happened again and again and again. So, it never ceases to amaze me, Eric. Yeah.
 
 [01:44:40] Caller 31 (Eric):  
-You know, when he was on the program about ten days ago, he talked about the Apollo One astronauts. He claimed that they have the evidence that they were murdered by NASA.
+You know, when he was on the program about 10 days ago, he talked about the Apollo One astronauts. He claimed that they have the evidence that they were murdered by NASA.
 
 [01:44:50] Art Bell:  
 I don't know that he claimed to exactly have all the evidence. He said he's beginning to believe that may have been the case, and I know more than I can say with regard to this issue right now, and I'm going to leave it to Richard to update the audience. Okay.

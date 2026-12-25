@@ -460,7 +460,7 @@ Who they says who they think they-
 Okay, we're going to have to rush forward. What did it turn out to be?
 
 [00:30:34] Caller 5 (Phil):  
-Well, that's the damnedest thing. We got to within a few miles of it. We looked out there. We couldn't see anything. The radar now indicated it was maybe mile and a half wide, two miles, two to three miles long, tremendous return, and then we started flying over the area.
+Well, that's the damnedest thing. We got to within a few miles of it. We looked out there. We couldn't see anything. The radar now indicated it was maybe mile and a half wide, 2 miles, 2 to 3 miles long, tremendous return, and then we started flying over the area.
 
 [00:30:51] Art Bell:  
 In the air, or on the-

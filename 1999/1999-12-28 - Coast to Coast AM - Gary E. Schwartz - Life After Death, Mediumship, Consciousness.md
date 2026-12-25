@@ -1469,7 +1469,7 @@ Ah, here's what happens. We do this experiment two weeks ago. There were five si
 Well, that's a lot of people.
 
 [02:13:47] Gary E. Schwartz:  
-Right, it's a lot of people, and it's a lot of data scoring. One of the mediums was John Edward, and I was the experimenter for John's readings. And by the way, the first ten minutes of these readings were done in complete silence, and there was a screen separating the medium and the sitter, so the medium had no idea whether it was male or female, young or old, disease history, anything. Ready? Got this?
+Right, it's a lot of people, and it's a lot of data scoring. One of the mediums was John Edward, and I was the experimenter for John's readings. And by the way, the first 10 minutes of these readings were done in complete silence, and there was a screen separating the medium and the sitter, so the medium had no idea whether it was male or female, young or old, disease history, anything. Ready? Got this?
 
 [02:14:12] Art Bell:  
 Right.

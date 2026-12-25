@@ -65,7 +65,7 @@ And it did.
 Okay, what do we know about that? What leveled off at a at flight level what?
 
 [00:14:35] Jim Sanders:  
-Thirteen thousand, just over thirteen thousand feet, because there was other traffic that had to hold for.
+Thirteen thousand, just over 13,000 feet, because there was other traffic that had to hold for.
 
 [00:14:43] Art Bell:  
 Okay, so it was ordered to do that by air

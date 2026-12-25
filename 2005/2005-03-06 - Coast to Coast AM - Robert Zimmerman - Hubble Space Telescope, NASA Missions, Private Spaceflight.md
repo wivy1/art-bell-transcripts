@@ -824,7 +824,7 @@ Yes.
 You know about them. So there are a number of.
 
 [00:53:52] Robert Zimmerman:  
-It's that's the private end. I hadn't, you know, I was giving you the other nations, the international political end. European Space Agency wants to do it, but I hadn't even gotten, you know. We segued into the private end, which is actually much more exciting. And then you got NASA and George Bush's proposal to, you know, return to the moon. It's what Bush has done, and we talked about this last year. He has put focus into NASA that has not existed for thirty years, and it's a really, in that sense, it's a really good thing.
+It's that's the private end. I hadn't, you know, I was giving you the other nations, the international political end. European Space Agency wants to do it, but I hadn't even gotten, you know. We segued into the private end, which is actually much more exciting. And then you got NASA and George Bush's proposal to, you know, return to the moon. It's what Bush has done, and we talked about this last year. He has put focus into NASA that has not existed for 30 years, and it's a really, in that sense, it's a really good thing.
 
 [00:54:18] Art Bell:  
 Well, I was fortunate to have lived during the years when we had the promise that we were going to go to the moon, and it brought America together in a way that I haven't seen America together since. Perhaps in the days immediately following 9/11, in a way, we were together, and now look at us. But really, we need that large national goal. We need something bigger than ourselves to pursue, and you're very optimistic as a historian. For me, I look at it and I think, gee, we did that, and then we sort of stopped.

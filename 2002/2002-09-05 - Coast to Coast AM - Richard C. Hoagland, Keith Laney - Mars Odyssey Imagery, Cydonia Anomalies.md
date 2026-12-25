@@ -662,7 +662,7 @@ The blue shadow on the lower right.
 All very clear.
 
 [00:30:02] Richard C. Hoagland:  
-Okay, the face is about two miles square.
+Okay, the face is about 2 miles square.
 
 [00:30:07] Art Bell:  
 Okay.

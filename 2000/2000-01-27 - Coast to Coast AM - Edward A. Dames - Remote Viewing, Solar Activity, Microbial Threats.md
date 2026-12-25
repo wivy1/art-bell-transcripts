@@ -575,7 +575,7 @@ Thanks, Art. Aloha. It's a pleasure to be back.
 How is the weather in Hawaii? By the way, is it normal?
 
 [00:44:49] Edward A. Dames:  
-Well, I'm in Maui, where our headquarters is, and there's a cold spell right now. I think it's about seventy-one degrees.
+Well, I'm in Maui, where our headquarters is, and there's a cold spell right now. I think it's about 71 degrees.
 
 [00:44:57] Art Bell:  
 Oh, brutal!
@@ -809,7 +809,7 @@ Can you can you tell me how this will proceed? They will. Of course, you have sa
 I'm not sure, but it's a two pronged attack. That I am sure of. One is one is weather as a function of solar behavior, and the other is a microbial attack. So it's two pronged. The microbial attack is is on plants as well as animals, so food crops. It's going after the attacker is going after our food.
 
 [01:10:36] Art Bell:  
-John, I've got to say you've been rock steady, going back at least eighteen months, if not more, when everybody was concerned about Y2K, and because frankly nobody knew what was going to happen with Y2K, nobody knew. Even the experts, the government experts, they didn't know.
+John, I've got to say you've been rock steady, going back at least 18 months, if not more, when everybody was concerned about Y2K, and because frankly nobody knew what was going to happen with Y2K, nobody knew. Even the experts, the government experts, they didn't know.
 
 [01:10:51] Edward A. Dames:  
 I took my honeymoon in Indonesia.
@@ -1204,7 +1204,7 @@ What, forty nine bucks or something?
 Yes.
 
 [01:40:55] Art Bell:  
-All right. And then there's the full course, six video training session tapes with over ten hours of instruction in how to do all this, and they're presently offering a seventy dollar discount on the full set of the training tapes. Now, now these tapes will get you to what level of proficiency, Ed, if you follow them as you should.
+All right. And then there's the full course, six video training session tapes with over 10 hours of instruction in how to do all this, and they're presently offering a seventy dollar discount on the full set of the training tapes. Now, now these tapes will get you to what level of proficiency, Ed, if you follow them as you should.
 
 [01:41:26] Edward A. Dames:  
 Intermediate TRV skills in four months. That means an hour a day or an hour every other day for four to six months of training. The way the tapes instruct you to train.
@@ -1297,7 +1297,7 @@ Mm-hmm. I would not have said this so as early as three or four years ago. That'
 Interesting.
 
 [01:48:20] Edward A. Dames:  
-We noticed at first. We noticed at first as a military team, fifteen years ago, there was something that we termed an outside agency that seemed to be interfering or editing some of the remote viewing sketches and descriptions, the data that we were downloading with reference to certain things, and we thought that that really nonplussed me very, very much.
+We noticed at first. We noticed at first as a military team, 15 years ago, there was something that we termed an outside agency that seemed to be interfering or editing some of the remote viewing sketches and descriptions, the data that we were downloading with reference to certain things, and we thought that that really nonplussed me very, very much.
 
 [01:48:42] Art Bell:  
 Sort of a collective consciousness hacker.
@@ -1952,7 +1952,7 @@ Yeah. Well, no, that's absolutely true. true. It's too bad, but it's absolutely 
 Oh yeah.
 
 [02:35:22] Art Bell:  
-Okay. I want to [unclear: tell. Throw the] hook. I want. I want to do this again. The full set of technical remote viewing tapes is available now at seventy dollars off. You can get the first one if you just want to know what's going on for like forty nine dollars and ninety five cents or something or another. The rest of them, the six full tapes that contain ten hours of instruction in technical remote viewing, are how much, Ed?
+Okay. I want to [unclear: tell. Throw the] hook. I want. I want to do this again. The full set of technical remote viewing tapes is available now at seventy dollars off. You can get the first one if you just want to know what's going on for like forty nine dollars and ninety five cents or something or another. The rest of them, the six full tapes that contain 10 hours of instruction in technical remote viewing, are how much, Ed?
 
 [02:35:51] Edward A. Dames:  
 $249.95.

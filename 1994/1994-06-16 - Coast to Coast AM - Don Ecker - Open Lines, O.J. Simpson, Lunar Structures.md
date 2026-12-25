@@ -1879,7 +1879,7 @@ Yes, it was. I listened to the broadcast.
 Well, you know, so much of what Mr. Nichols says is, frankly, in about that same category that one is hard pressed to discern Mr. Nichols' jokes from serious allegations,
 
 [01:35:27] Caller 22:  
-very well put. There have been a number of suspicious suicides in Arkansas, totaling about thirty people. But it definitely was said as a joke on this local program. The other point was the CNN report that no shovel was found in the search in the grassy area behind the hotel.
+very well put. There have been a number of suspicious suicides in Arkansas, totaling about 30 people. But it definitely was said as a joke on this local program. The other point was the CNN report that no shovel was found in the search in the grassy area behind the hotel.
 
 [01:35:51] Art Bell:  
 Now, CNN is reporting specifically there was no shovel found. In other words, they're trying to knock down what they recognize as a rumor. Or,

@@ -617,7 +617,7 @@ You know, a little bit easier than that, but maybe that will be on the agenda at
 Have you come to any conclusion about that yet?
 
 [00:47:56] Lynne McTaggart:  
-Well, we've had some interesting preliminary conclusions. One is we've had the same experiment done by a group of 400 people who had spent, you know, who were conference attendees and had spent the weekend together, and so they were kind of a focused and coherent group. And we also had one experiment with more than seven thousand people all over the world from 30 countries, focusing on the same thing. And we had a similar reaction, you know, we had a similar response.
+Well, we've had some interesting preliminary conclusions. One is we've had the same experiment done by a group of 400 people who had spent, you know, who were conference attendees and had spent the weekend together, and so they were kind of a focused and coherent group. And we also had one experiment with more than 7,000 people all over the world from 30 countries, focusing on the same thing. And we had a similar reaction, you know, we had a similar response.
 
 [00:48:27] Art Bell:  
 What were you trying to do?
@@ -725,7 +725,7 @@ Absolutely not. Absolutely not. That's the interesting thing about some of these
 Okay, all right. The next one you did.
 
 [01:01:00] Lynne McTaggart:  
-Okay. Well, the next one we did. We wanted to try again a group in a room, so we decided to use the attendees of one of our conferences in London. We had four hundred people there, and this time I wanted to work with Gary Schwartz. And Gary, once again, you know, he keeps quoting the movie Contact at me, and he keeps saying "baby steps, Ellie, baby steps," and by that he means, you know, we, you know, as I say, I want to have great big targets, and he says, "No, we got to start with the ground floor. We got to do stuff that are really simple and replicate them, and then we will convince the scientific community."
+Okay. Well, the next one we did. We wanted to try again a group in a room, so we decided to use the attendees of one of our conferences in London. We had 400 people there, and this time I wanted to work with Gary Schwartz. And Gary, once again, you know, he keeps quoting the movie Contact at me, and he keeps saying "baby steps, Ellie, baby steps," and by that he means, you know, we, you know, as I say, I want to have great big targets, and he says, "No, we got to start with the ground floor. We got to do stuff that are really simple and replicate them, and then we will convince the scientific community."
 
 [01:01:40] Art Bell:  
 I agree.
@@ -755,7 +755,7 @@ It was very very big. I mean, it sounds like a very tiny target, but in terms of
 Okay, what about the numbers of people involved in projecting intent? What about the difference between one and four hundred, and one and a million?
 
 [01:06:04] Lynne McTaggart:  
-Okay. Well, so far we've only run several experiments on the internet. We've run three, and we found that the effect seems to be about the same. Now, this is only the result of one good study demonstrating that the effect of about seven thousand people creates an effect about as large as four hundred people in the same room. So, we there may be we don't know yet. This is what we have to look at. But there may be a threshold effect because we had another study where there was just about a thousand people, and there didn't, and they were scattered all around. We didn't have a significant effect. Now we don't. We don't know yet. This is a question to pose. But we certainly see. It certainly seems to be the case that a group in one room-that's a highly focused group that have this kind of coherence-will have the same power as a much larger group that are scattered around the world. That seems to be the case. Whether or not it's going to get larger with more people. Now, the next thing we want to test is, for instance, when I go to Australia, there will be six hundred people who are very experienced at meditating and visualization. So we'll see if their effect is stronger than our four hundred people in London.
+Okay. Well, so far we've only run several experiments on the internet. We've run three, and we found that the effect seems to be about the same. Now, this is only the result of one good study demonstrating that the effect of about 7,000 people creates an effect about as large as 400 people in the same room. So, we there may be we don't know yet. This is what we have to look at. But there may be a threshold effect because we had another study where there was just about 1,000 people, and there didn't, and they were scattered all around. We didn't have a significant effect. Now we don't. We don't know yet. This is a question to pose. But we certainly see. It certainly seems to be the case that a group in one room-that's a highly focused group that have this kind of coherence-will have the same power as a much larger group that are scattered around the world. That seems to be the case. Whether or not it's going to get larger with more people. Now, the next thing we want to test is, for instance, when I go to Australia, there will be 600 people who are very experienced at meditating and visualization. So we'll see if their effect is stronger than our 400 people in London.
 
 [01:07:29] Art Bell:  
 Or the difference between practiced meditators and people just joining in, for example, this audience.
@@ -1392,7 +1392,7 @@ I did it twice. Amazing. Okay,
 You have a great night.
 
 [02:12:01] Caller 12 (Bob):  
-Wonderful show. I've been listening for ten years.
+Wonderful show. I've been listening for 10 years.
 
 [02:12:03] Lynne McTaggart:  
 Okay,

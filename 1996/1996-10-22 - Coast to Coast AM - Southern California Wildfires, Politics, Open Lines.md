@@ -448,7 +448,7 @@ Yeah, we got a snowstorm, man, and we cannot get you here.
 Well, I heard that there had been a massive snowstorm in Kansas City. How much snow is on the ground?
 
 [00:26:49] Caller 6 (Rusty):  
-We got about six inches, six to eight inches, depending on where you're at.
+We got about 6 inches, 6 to 8 inches, depending on where you're at.
 
 [00:26:52] Art Bell:  
 Well, that's a lot of snow in Kansas City. So what's KCMO doing?
@@ -3171,7 +3171,7 @@ My wife and myself.
 All right. How big is your house?
 
 [02:16:52] Art Bell:  
-You mean in square foot? Sure. Footage. I think it's about sixteen hundred square feet.
+You mean in square foot? Sure. Footage. I think it's about 1,600 square feet.
 
 [02:16:57] Caller 45:  
 Sixteen hundred, and you got all that, and you got what now? A good thirty. You you missed your computer. You got a clock on your computer, right?
@@ -4551,7 +4551,7 @@ And one of the ladies I worked with in the office, she got her hair fixed at the
 Ah, you're kidding.
 
 [03:13:17] Caller 62 (Mike) (recording):  
-To roll her hair around, they were standing back, you know, like six feet, rolling her hair up on that, and she was all laid out, and it was an all day job for her. She had an appearance or something.
+To roll her hair around, they were standing back, you know, like 6 feet, rolling her hair up on that, and she was all laid out, and it was an all day job for her. She had an appearance or something.
 
 [03:13:27] Art Bell (recording):  
 Woman has the face of an angel. Listen, I got to go. My program is over. So from Music City, there you get say, you know what?

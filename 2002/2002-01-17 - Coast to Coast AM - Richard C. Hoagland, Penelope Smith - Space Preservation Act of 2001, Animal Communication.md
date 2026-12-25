@@ -423,7 +423,7 @@ No, no, not really.
 Okay. All right.
 
 [00:28:22] Richard C. Hoagland:  
-A global temperature rise of this magnitude, solar system wide, obviously not confined just to Earth, tells us that it's something that's big, and if it's based in this physics, the first thing you'd have to do is to figure out how to work with the physics, make technologies that could use this physics to, for instance, change the local heat balance in various regions of the Earth. Now, who might have that expertise now that has been working with this physics for the last fifty years? If, as I said last week, the thing that
+A global temperature rise of this magnitude, solar system wide, obviously not confined just to Earth, tells us that it's something that's big, and if it's based in this physics, the first thing you'd have to do is to figure out how to work with the physics, make technologies that could use this physics to, for instance, change the local heat balance in various regions of the Earth. Now, who might have that expertise now that has been working with this physics for the last 50 years? If, as I said last week, the thing that
 
 [00:28:58] Art Bell:  
 How about the government vault where they took Tesla's stuff?

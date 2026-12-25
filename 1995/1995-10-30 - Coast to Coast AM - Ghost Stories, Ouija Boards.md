@@ -270,7 +270,7 @@ The part of the country I'm from is known very well for its ghost stories and UF
 You need not describe them. I recall.
 
 [00:35:25] Caller 3 (Tony):  
-So we went ahead, got pretty bored with that. Didn't see anything interesting, so we decided to leave. Well, the house was located out in the country. I guess about six or seven miles from the town I lived in, and we started back into town. And there's a long stretch of road called Piper's Gap Road in that area.
+So we went ahead, got pretty bored with that. Didn't see anything interesting, so we decided to leave. Well, the house was located out in the country. I guess about 6 or 7 miles from the town I lived in, and we started back into town. And there's a long stretch of road called Piper's Gap Road in that area.
 
 [00:35:47] Art Bell:  
 Okay.
@@ -1146,7 +1146,7 @@ And so we're standing there, and the guy that died's little sister came in. She 
 Sure.
 
 [01:29:03] Caller 12:  
-And so everything was fine for about fifteen minutes. Next thing you know, she's standing there. She says, "Look, there he is." And we all just kind of stopped, and we're all looking down the hall, and there's nothing. And she's like, "Can't you see him?" We're like, "No," and the grandmother by this time is getting a little irate, and the mother's pretty much crying, pretty profusely, I guess. And it wasn't a really good scene at this time.
+And so everything was fine for about 15 minutes. Next thing you know, she's standing there. She says, "Look, there he is." And we all just kind of stopped, and we're all looking down the hall, and there's nothing. And she's like, "Can't you see him?" We're like, "No," and the grandmother by this time is getting a little irate, and the mother's pretty much crying, pretty profusely, I guess. And it wasn't a really good scene at this time.
 
 [01:29:27] Art Bell:  
 I've got you.
@@ -1335,7 +1335,7 @@ Okay.
 And then from here, get a load of this. I saw was like these people, like in a large or a fairly good-sized underground cavern or hallway or room.
 
 [01:37:17] Caller 14:  
-And it was this swathed or bathed in blue light. There was four of them. They were tall. They had like jeweled masks on and robes. And I had the feeling that the ones in the black were women, and their hair was like kind of longish and black, and then the men had gray robes and their skin was like white, white, white, like Mickey Mouse. And it lasted for about thirty seconds. And then from time to time, I think of it. Maybe it's symbolic of something or what. But I'll tell you, I was sure startled. But I think subsequently, I've told people about it, and they said, "Well, maybe there's a symbol there." What would you call that? A
+And it was this swathed or bathed in blue light. There was four of them. They were tall. They had like jeweled masks on and robes. And I had the feeling that the ones in the black were women, and their hair was like kind of longish and black, and then the men had gray robes and their skin was like white, white, white, like Mickey Mouse. And it lasted for about 30 seconds. And then from time to time, I think of it. Maybe it's symbolic of something or what. But I'll tell you, I was sure startled. But I think subsequently, I've told people about it, and they said, "Well, maybe there's a symbol there." What would you call that? A
 
 [01:37:55] Art Bell:  
 Vision?
@@ -1723,7 +1723,7 @@ Way out on a logging road, up in a clear cut, someplace we used to go, you know,
 Yeah.
 
 [02:02:00] Caller 18:  
-He gets out of the car and goes, "Who is the guy that just came by?" Now looked at me and said, "Get real, man. We're ten miles from the nearest person. Who the heck could come up here?"
+He gets out of the car and goes, "Who is the guy that just came by?" Now looked at me and said, "Get real, man. We're 10 miles from the nearest person. Who the heck could come up here?"
 
 [02:02:08] Art Bell:  
 Right.
@@ -2087,7 +2087,7 @@ Got started, and I was about halfway up, and I heard the alarm go off in the ele
 Oh boy!
 
 [02:16:02] Caller 21:  
-And the what had happened I found out later is they had packed like fifteen people, you know, just tight as they could pack them in there before the doors closed, and like the capacity of the elevator was around eight thousand pounds or something. I mean, eight hundred pounds. It was just a small elevator. They just had really overloaded it, almost double.
+And the what had happened I found out later is they had packed like 15 people, you know, just tight as they could pack them in there before the doors closed, and like the capacity of the elevator was around eight thousand pounds or something. I mean, eight hundred pounds. It was just a small elevator. They just had really overloaded it, almost double.
 
 [02:16:21] Art Bell:  
 Okay, we're almost out of time. So quickly, what happened?

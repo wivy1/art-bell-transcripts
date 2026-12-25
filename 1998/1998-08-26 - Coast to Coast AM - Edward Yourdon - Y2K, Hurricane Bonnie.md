@@ -1529,7 +1529,7 @@ This is Richard from Alabama.
 Hi, Richard.
 
 [02:28:10] Caller 8 (Richard):  
-This kind of fits in with that. A couple of months ago, in a little town I live in, at a local housing project, on the third of the month, the mail lady was about thirty minutes late getting to the mail, and by that time, a crowd had developed around the boxes, and the crowd's response was to beat the crap out of the mail lady.
+This kind of fits in with that. A couple of months ago, in a little town I live in, at a local housing project, on the third of the month, the mail lady was about 30 minutes late getting to the mail, and by that time, a crowd had developed around the boxes, and the crowd's response was to beat the crap out of the mail lady.
 
 [02:28:34] Art Bell:  
 What?

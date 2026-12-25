@@ -2243,7 +2243,7 @@ Yeah, absolutely. And Dennis told you about J. C. Callaway that was doing tests 
 Precisely. Well, Dr. McKenna covered that. He said that research on NDEs has confirmed people near death indeed spike DMT levels.
 
 [02:42:18] Caller 17 (James):  
-Uh huh. Now, J. C. Callaway, who he was talking about, did research for almost ten years on this at the Kuopio Institute in Finland. Now, there's other things that cause your pineal gland to do spikes, and one of the things is stress. One of the things is sleep deprivation or change in sleep habits.
+Uh huh. Now, J. C. Callaway, who he was talking about, did research for almost 10 years on this at the Kuopio Institute in Finland. Now, there's other things that cause your pineal gland to do spikes, and one of the things is stress. One of the things is sleep deprivation or change in sleep habits.
 
 [02:42:38] Art Bell:  
 Right.

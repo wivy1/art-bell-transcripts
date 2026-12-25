@@ -449,7 +449,7 @@ Have you seen the satellite photographs, Chip, of the North Pole, for example?
 North Pole and the South Pole.
 
 [00:42:58] Art Bell:  
-And the South Pole, but most worrisome to me is the North Pole at the moment, though the South is also worrisome. But boy, you look at the North over forty years, which is about how long we've been able to take those kind of photographs. It seems like about, I don't know, what would you say, 40, 50% of the ice is gone.
+And the South Pole, but most worrisome to me is the North Pole at the moment, though the South is also worrisome. But boy, you look at the North over 40 years, which is about how long we've been able to take those kind of photographs. It seems like about, I don't know, what would you say, 40, 50% of the ice is gone.
 
 [00:43:18] Charles Proser:  
 Yeah, yeah, and they're looking to during the high point of the summer all of it being gone, and that's very scary because they had another graphic which was the area up around the North Pole of permafrost, and the permafrost is melting because of the heat in the Arctic Ocean. Will melt the permafrost next to it in Siberia and so forth. When the permafrost melts, there's a lot of methane that's sequestered in the permafrost, and that is released into the atmosphere. So it's a positive feedback loop that accelerates things.
@@ -1316,7 +1316,7 @@ What's holding us back?
 That's right.
 
 [01:46:29] Charles Proser:  
-That's a great question. I think that we have an antagonistic view of things now, and we're mired in old arguments. In other words, we have these scientists and space visionaries who are capable of doing all this and want to do it, and they're tremendously frustrated because for forty years they thought they were working towards something, and they've been frustrated. We haven't been going back. On the other hand, we have the large corporations and administration who can't see the forest for the trees, particularly, and we have the ecologists who you would think would embrace this, but in my experience, do not.
+That's a great question. I think that we have an antagonistic view of things now, and we're mired in old arguments. In other words, we have these scientists and space visionaries who are capable of doing all this and want to do it, and they're tremendously frustrated because for 40 years they thought they were working towards something, and they've been frustrated. We haven't been going back. On the other hand, we have the large corporations and administration who can't see the forest for the trees, particularly, and we have the ecologists who you would think would embrace this, but in my experience, do not.
 
 [01:47:17] Art Bell:  
 Why not?
@@ -1742,7 +1742,7 @@ Well, don't wait a minute. You're talking about inside an atmosphere domed.
 Right inside a containment.
 
 [02:16:38] Art Bell:  
-But even so, you're saying human beings have enough arm power to put wings on when you weigh nothing more than thirty pounds and fly.
+But even so, you're saying human beings have enough arm power to put wings on when you weigh nothing more than 30 pounds and fly.
 
 [02:16:49] Charles Proser:  
 Well, we do it with hang gliders right now.

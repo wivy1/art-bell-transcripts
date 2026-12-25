@@ -233,7 +233,7 @@ What do you mean by that?
 Physical description.
 
 [00:22:46] Glen Pace (recording):  
-Generally, you know what everybody's depicted about them. You know that they're, you know, somewhere in the neighborhood of four foot high. Their arms are longer in proportion than ours are. You know, and the skin was more of a- he didn't call it gray, but he called it a pale color. You know.
+Generally, you know what everybody's depicted about them. You know that they're, you know, somewhere in the neighborhood of 4 foot high. Their arms are longer in proportion than ours are. You know, and the skin was more of a- he didn't call it gray, but he called it a pale color. You know.
 
 [00:23:15] Linda Moulton Howe (recording):  
 And the eyes?

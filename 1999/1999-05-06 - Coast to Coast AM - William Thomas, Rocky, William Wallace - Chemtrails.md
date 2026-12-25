@@ -97,7 +97,7 @@ the climate has been pretty mellow, especially in the past 150 years, where they
 Well, I believe that climate certainly, with or without human beings, is cyclically ice age and then it gets hot and you know keeps going back and forth. But now with the addition of man, I think in the next cycle swing we could be in trouble. That's my view of things, and I think it's occurring right now. In other words, I don't think it's slow. I think these changes are normally even cyclically, fairly quick, and I think we're going to make it even quicker.
 
 [00:14:36] Caller 1 (Christian):  
-Yeah, well, I thought it was pretty neat that they said in the past fifteen thousand years, because that's that's like our civilization, you know, like there was a serious person handling the weather.
+Yeah, well, I thought it was pretty neat that they said in the past 15,000 years, because that's that's like our civilization, you know, like there was a serious person handling the weather.
 
 [00:14:50] Art Bell:  
 Well, thank you very much. Fifteen thousand years, you know, it may well be that the climate goes along just spiffily for fifteen thousand years, and then suddenly changes in the space of a year or two or five or whatever. I think there were, you know, what we're doing right now is probably hastening or quickening, if you don't mind the process. And I don't see how you could listen to that scientist last night and not imagine that it might be so. I know there are a lot of, you know, there's a lot of political positions on this that people take dogma. They respond to any science that suggests the Earth, Earth's environment may be in trouble, with dogma. Well, I stopped doing that a long time ago, and I, I just want to look at the facts, as we're able to get them, and if we're in trouble, we're in trouble. That's all there is to it, and we face up to it. We try to change it, find out we can't change it, whatever, but we try and deal with the science, not the politics of the environment. On my international line, you are on the air. Hello.
@@ -265,7 +265,7 @@ Another month.
 Another. said they would prefer that it did it naturally.
 
 [00:24:30] Art Bell:  
-Uh huh. So sometime in the next thirty days, they expect him to expel a boulder. Well, sorry to laugh, Stan. Listen, over here, we have been experiencing godforsaken weather. It is almost biblical in proportions. We had F5 tornadoes raging across Oklahoma, Kansas, most recently Nashville, other parts of the U.S. It's been horrible.
+Uh huh. So sometime in the next 30 days, they expect him to expel a boulder. Well, sorry to laugh, Stan. Listen, over here, we have been experiencing godforsaken weather. It is almost biblical in proportions. We had F5 tornadoes raging across Oklahoma, Kansas, most recently Nashville, other parts of the U.S. It's been horrible.
 
 [00:25:02] Stan Deyo:  
 We've seen it. Oh yeah, because of what was happening, I ran a new study on my odys thermal maps back for the last four years, looking at a different way to analyze where the pressures would be in the ocean.
@@ -685,7 +685,7 @@ Yeah, JP-8 is not a fuel I'm familiar with. We typically use JP-4, right? That's
 So Rocky, there's no way, in your view, that anything could be going on that you wouldn't be aware of?
 
 [01:05:32] Rocky:  
-Not that I'm aware of at all. And I've been flying in flight test for the last ten years, and the trails that I understand and the trails that I've seen all over, and I see a lot of them, are just standard. And I've looked at some of the pictures that have been on the websites, and they all appear to me as just standard old vapor trails, and really pretty to look at and watch them twirl around in the sky.
+Not that I'm aware of at all. And I've been flying in flight test for the last 10 years, and the trails that I understand and the trails that I've seen all over, and I see a lot of them, are just standard. And I've looked at some of the pictures that have been on the websites, and they all appear to me as just standard old vapor trails, and really pretty to look at and watch them twirl around in the sky.
 
 [01:05:57] William Thomas:  
 Rocky, have you noticed any unusual cloud formations or cloudy conditions that you haven't seen in years past? Are the skies any different to you these days?

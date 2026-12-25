@@ -523,7 +523,7 @@ Well, as as the the portable computers have decreased in size, the manufacturers
 Oh, wow!
 
 [00:40:10] Brian Hammerstein:  
-And the sub notebook computers are typically under four pounds. They are smaller than a sheet of paper, and they're quite delightful if you're traveling a great deal.
+And the sub notebook computers are typically under 4 pounds. They are smaller than a sheet of paper, and they're quite delightful if you're traveling a great deal.
 
 [00:40:23] Art Bell:  
 That smaller than a sheet of paper?
@@ -532,7 +532,7 @@ That smaller than a sheet of paper?
 Yes.
 
 [00:40:26] Art Bell:  
-Four pounds, and and how much power is packed into that something that size,
+4 pounds, and and how much power is packed into that something that size,
 
 [00:40:31] Brian Hammerstein:  
 Well, Compaq just came out with one called the Aero that looks pretty nice. Has an eighty-megabyte hard drive,
@@ -869,7 +869,7 @@ And again, they will not do a thing. They come and tell us that you know why don
 Well, you shouldn't. Is the answer of course.
 
 [01:07:43] Caller 10:  
-Seventeen calls on the same person. They admit is there. Then why don't they resolve the problem? And like I said, as I retired from law enforcement ten years ago, and I'm beginning to understand why Sacramento has such a high homicide rate. People get frustrated and take the law in their own hands.
+Seventeen calls on the same person. They admit is there. Then why don't they resolve the problem? And like I said, as I retired from law enforcement 10 years ago, and I'm beginning to understand why Sacramento has such a high homicide rate. People get frustrated and take the law in their own hands.
 
 [01:07:58] Art Bell:  
 Yeah. Yeah, and I can understand how a situation like this could escalate to that quickly.
@@ -1076,7 +1076,7 @@ You know, I have no idea where, or at least who they ask. Okay. And because I've
 Well, right, and that was the nature of the police support yesterday. The president had was, of course, a politically correct chiefs. But it doesn't it doesn't it strain you a bit to imagine that seven out of ten people think this is an effective way to get less crime in America?
 
 [01:13:59] Caller 12:  
-Oh yes, it does. It really does strain me. I live in a city about thirteen thousand people, and I don't know anybody here that's for the ban. You know, of course, that's Wyoming for you, or a state of probably three hundred fifty
+Oh yes, it does. It really does strain me. I live in a city about 13,000 people, and I don't know anybody here that's for the ban. You know, of course, that's Wyoming for you, or a state of probably three hundred fifty
 
 [01:14:16] Art Bell:  
 I mean, we live in states out here. I heard some governor say it yesterday, where or representative, where a lot of people think the first day of hunting season ought to be a national holiday.

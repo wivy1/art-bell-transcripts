@@ -509,7 +509,7 @@ You think so? Huh?
 Oh, sure.
 
 [00:38:12] Art Bell:  
-See, well, okay, you might be right about that. You might. I'm Art Bell, and this is Coast to Coast AM. We are going to be talking about energy tonight, and we'll see about this question later. It sure is. Good morning, everybody. Mark McLaughlin is coming up in a moment. We're going to talk about energy. He is a professional researcher. He's been a writer for ten years, more than 200 articles published. Mark McLaughlin trained as a historian and cultural geographer at the University of Nevada, Reno. His work appears regularly in California Nevada newspapers. Was awarded the Nevada State Press Writing Award five times. Author of three books, McLaughlin frequently writes historical articles for magazines like Sierra Heritage, Nevada Weatherwise, and his work will appear in the Grolier Educational 2002 Science Annual. McLaughlin is a professional lecturer, frequent guest on regional TV and radio programs, and consultant for the History Channel. That must be fun. As lead writer for the Alternative Energy Institute Inc., a nonprofit educational organization, he spent two years researching the material for Turning the Corner: Energy Solutions for the 21st Century. Mark McLaughlin owns Mic Mac Printing, Publishing rather, which I guess puts stuff into print. Right, located at Lake Tahoe, California, and in a moment he's up, and we'll talk about energy. And now here is Mark McLaughlin. Mark, where are you?
+See, well, okay, you might be right about that. You might. I'm Art Bell, and this is Coast to Coast AM. We are going to be talking about energy tonight, and we'll see about this question later. It sure is. Good morning, everybody. Mark McLaughlin is coming up in a moment. We're going to talk about energy. He is a professional researcher. He's been a writer for 10 years, more than 200 articles published. Mark McLaughlin trained as a historian and cultural geographer at the University of Nevada, Reno. His work appears regularly in California Nevada newspapers. Was awarded the Nevada State Press Writing Award five times. Author of three books, McLaughlin frequently writes historical articles for magazines like Sierra Heritage, Nevada Weatherwise, and his work will appear in the Grolier Educational 2002 Science Annual. McLaughlin is a professional lecturer, frequent guest on regional TV and radio programs, and consultant for the History Channel. That must be fun. As lead writer for the Alternative Energy Institute Inc., a nonprofit educational organization, he spent two years researching the material for Turning the Corner: Energy Solutions for the 21st Century. Mark McLaughlin owns Mic Mac Printing, Publishing rather, which I guess puts stuff into print. Right, located at Lake Tahoe, California, and in a moment he's up, and we'll talk about energy. And now here is Mark McLaughlin. Mark, where are you?
 
 [00:40:00] Mark McLaughlin:  
 I'm located at North Shore Lake Tahoe, Eastern California.
@@ -1559,7 +1559,7 @@ Low twenties.
 Yeah. I mean, you can get some that are more expensive, and you know, as they start making more of them, it should come down.
 
 [01:37:50] Art Bell:  
-Well, that's within reason. That's within reason. That's let's see, seventy miles to the gallon, huh?
+Well, that's within reason. That's within reason. That's let's see, 70 miles to the gallon, huh?
 
 [01:37:56] Mark McLaughlin:  
 Yeah, sixty, seventy.

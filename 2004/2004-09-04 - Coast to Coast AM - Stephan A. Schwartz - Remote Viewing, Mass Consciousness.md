@@ -162,7 +162,7 @@ I know,
 And so it's going to get to you before it's even done with the East Coast.
 
 [00:13:04] Caller 4:  
-So it reminds me of Bertha. I've been surfing for about fifteen years, so I'm kind of an amateur weatherman, you know. And I'm I got to say it's good to talk to you too, Art. I've been a big fan for a long time.
+So it reminds me of Bertha. I've been surfing for about 15 years, so I'm kind of an amateur weatherman, you know. And I'm I got to say it's good to talk to you too, Art. I've been a big fan for a long time.
 
 [00:13:20] Art Bell:  
 Well, I'm glad to have you, and I wish you luck. Have any of the feeder bands begun to reach?
@@ -720,7 +720,7 @@ Well, I'm getting older.
 Ah, yes. Well, aren't we all? All right. I guess the interesting place to begin is actually. A lot of times I take the notes here and I just you know toss them away. But I like this. Something is happening in science. It says we have scientists on all the time here, and as I listen to them, it's clear something is beginning to change in science. I'm. It's become extremely obvious to me. The world is beginning to look a little different, and I guess that's a focal point for you too. In other words, you realize we have this monstrous change on hand, huh?
 
 [00:47:06] Stephan A. Schwartz:  
-Yes, we're going through a, I think a substantial change in the way we view the world as working. It's happened before, you know. I mean, in the past there, we went through for a number of up until the 19th century, the Bible was the principal scientific document, and the Genesis meta paradigm, I guess that's the way to put it, was the principal way of looking at the world, and it's changed. Although, let it be said that you know, not everybody changes. It's 43% of the American public still believes or believes that the world was created six thousand years ago in six days. So
+Yes, we're going through a, I think a substantial change in the way we view the world as working. It's happened before, you know. I mean, in the past there, we went through for a number of up until the 19th century, the Bible was the principal scientific document, and the Genesis meta paradigm, I guess that's the way to put it, was the principal way of looking at the world, and it's changed. Although, let it be said that you know, not everybody changes. It's 43% of the American public still believes or believes that the world was created 6,000 years ago in six days. So
 
 [00:47:48] Art Bell:  
 I know
@@ -735,7 +735,7 @@ Is this emerging new perspective directly in opposition to well, for example, Ge
 Actually, that sounds like a yes, and you don't want. It sounds like a yes, and you don't want to say it.
 
 [00:48:17] Stephan A. Schwartz:  
-No, well, actually, you know, to tell you the truth, I have to think about that because, I mean, in a sense, what's emerging is a worldview in which all life is interconnected and interdependent, and so at a certain level, that is very biblical. In terms of did the world get created six thousand years ago?
+No, well, actually, you know, to tell you the truth, I have to think about that because, I mean, in a sense, what's emerging is a worldview in which all life is interconnected and interdependent, and so at a certain level, that is very biblical. In terms of did the world get created 6,000 years ago?
 
 [00:48:36] Art Bell:  
 Well, yeah, but it's not. It's not specifically biblical, really. Not, not, not really. I mean, it's sort of just maybe biblical in scale, but not biblical in a literal sense.
@@ -1748,7 +1748,7 @@ Where I live, the American Southwest you mentioned. I'm twenty. I live.
 I know exactly where you are. You're going to have a hard time.
 
 [01:58:17] Art Bell:  
-I'm twenty miles from Death Valley.
+I'm 20 miles from Death Valley.
 
 [01:58:18] Stephan A. Schwartz:  
 You're going to have a terrible time. Water is going to become a just impossible problem in the Southwest.
@@ -1859,7 +1859,7 @@ Well, there was a kind of mini ice age in the 1750s, earlier, 1712, 1750. Fact, 
 Yeah,
 
 [02:06:31] Stephan A. Schwartz:  
-And it's going to happen. Lots of these changes are going to happen in the lifetime of a person in their twenties, thirties, forties, fifties. Even people in their sixties and seventies are going to see significant amounts of change. I mean, we're already seeing it. Look at what happened last year in Europe. Fifteen thousand people died in Paris because they don't have any air conditioning. The city was never planned to require air conditioning. They never needed air conditioning.
+And it's going to happen. Lots of these changes are going to happen in the lifetime of a person in their twenties, thirties, forties, fifties. Even people in their sixties and seventies are going to see significant amounts of change. I mean, we're already seeing it. Look at what happened last year in Europe. 15,000 people died in Paris because they don't have any air conditioning. The city was never planned to require air conditioning. They never needed air conditioning.
 
 [02:06:58] Art Bell:  
 Clearly, it has begun. If I were to ask you, give you an assignment to remote view something, would you do that?

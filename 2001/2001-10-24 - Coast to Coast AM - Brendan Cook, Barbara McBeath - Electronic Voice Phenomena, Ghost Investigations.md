@@ -734,7 +734,7 @@ Right. And then the other thing was, I need your opinion on something. Last week
 Right.
 
 [00:34:04] Caller 11 (Kathy):  
-It wasn't moving, and it went on for about twenty minutes. Any ideas?
+It wasn't moving, and it went on for about 20 minutes. Any ideas?
 
 [00:34:10] Art Bell:  
 Yeah, Venus it sounds like.

@@ -137,7 +137,7 @@ Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-12
 It is good morning, everybody. Ed Dames is my guest, Major Ed Dames, PSI TECH's Ed Dames, and he'll be back in a moment. By the way, again, on our website right now are the most remarkable daylight photographs of a UFO you'll ever see. These were captured in Mexico, actually Mexico City, and you can see this saucer. What else to call it? Moving actually behind a high rise over Mexico City. It is remarkable. It's from video. They're sequenced shots. You've got to see them at `www.artbell.com`. Look when it arrives. Once again, here is Major Ed Dames. Major, I asked you if you could call somebody. Said, "Oh yes, the vice president's office, for example." Were you to make a call like that, would you be taken seriously?
 
 [00:23:19] Ed Dames:  
-My chain of command would be taken seriously. We have a reputation. Don't forget, beginning in the military, and there are old cronies still out and about who know what our capabilities are and what I've done over the last fourteen years, or have evolved these techniques to the point where they are infallible when used by a team, a professional team.
+My chain of command would be taken seriously. We have a reputation. Don't forget, beginning in the military, and there are old cronies still out and about who know what our capabilities are and what I've done over the last 14 years, or have evolved these techniques to the point where they are infallible when used by a team, a professional team.
 
 [00:23:48] Art Bell:  
 That's a very strong word, infallible, 100% accuracy rate when you do it as a full project.
@@ -950,7 +950,7 @@ Well, I'm just using that as a hypothetical example. You know, our mathematician
 All right, but whatever these things are, these fast walkers, these things that are traversing our airspace, I don't see how they can be termed not a threat to national security. They are a threat to national security. Anything that comes through our airspace that we can't control or that we don't know what it is, that's got to be a threat to our national security. Ed
 
 [01:37:47] Ed Dames:  
-Depends on what you mean by national security. National security in these days and times, in the last forty years, has generally meant met something that can deliver a nuclear weapon onto your soil, Art.
+Depends on what you mean by national security. National security in these days and times, in the last 40 years, has generally meant met something that can deliver a nuclear weapon onto your soil, Art.
 
 [01:37:58] Art Bell:  
 Yes.
@@ -1331,7 +1331,7 @@ For someone with an above average IQ or an average IQ, we're talking three to fo
 All right, for somebody who calls now, when would they expect delivery?
 
 [02:01:01] Ed Dames:  
-Within ten days. Actually, the Alaska and Canada number is for people in Alaska and Canada. It's a direct number to our office in L.A.
+Within 10 days. Actually, the Alaska and Canada number is for people in Alaska and Canada. It's a direct number to our office in L.A.
 
 [02:01:11] Art Bell:  
 Okay, Ed, hold tight. We're at the top of the hour. We'll be right back in some markets. This is Coast to Coast. On my website right now, the most remarkable UFO photographs that I think I've ever seen. They come from Mexico City sightings there, the sixth of August, and they show a craft, what appears to be a saucer, passing right through a high-rise building in Mexico City. They're very graphic. They are in sequence from a video that is going to be shown later in the month. This will also be these photographs will be a target that Major Dames is going to take on. And here's another one for you, Major. We had Dr. Roger Leir and Derrel Sims, who's going to be on the program again tomorrow night, with electron scanning microscope photographs of implants, apparent alien implants, taken out, surgically removed from human beings, and we've got those photographs on the website. I take it they would make a decent target.

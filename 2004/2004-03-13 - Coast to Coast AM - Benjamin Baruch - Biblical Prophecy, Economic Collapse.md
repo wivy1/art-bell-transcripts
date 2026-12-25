@@ -1259,7 +1259,7 @@ Well, I didn't see that part, no. But obviously, if if it were that we were hit 
 All right. Any sense of when all of this unfolds? I mean, you know, I talk to remote viewers who claim to be able to, you know, look into the future and tell about this sort of thing. Is there any way that you have an understanding of how quickly this sort of thing is going to actually happen? The bombs falling, for example.
 
 [01:22:17] Benjamin Baruch:  
-I would be venturing a guess as to timing, Art. My sense would be that it's in the next in the years that are ahead of us. It's not a hundred years off. I would venture the guess that it's within the next ten years. But that would be my guess. And actually, if you look at the biblical record, God gave Jeremiah insight into a judgment that would come in his lifetime, but it didn't come for thirty years. And at one point, he laments, "Have you deceived me? Nothing's happened. I'm I gave this warning, and life went on." And so this, you know, that may be the case here as well. We might have ten, twenty more years. I frankly don't know.
+I would be venturing a guess as to timing, Art. My sense would be that it's in the next in the years that are ahead of us. It's not a hundred years off. I would venture the guess that it's within the next ten years. But that would be my guess. And actually, if you look at the biblical record, God gave Jeremiah insight into a judgment that would come in his lifetime, but it didn't come for 30 years. And at one point, he laments, "Have you deceived me? Nothing's happened. I'm I gave this warning, and life went on." And so this, you know, that may be the case here as well. We might have ten, twenty more years. I frankly don't know.
 
 [01:23:07] Art Bell:  
 What do you know about demons? If you hear from God, then certainly there probably are demons, like described in the Bible, aren't there?
@@ -1466,7 +1466,7 @@ Sort of center court.
 Oh, you betcha! Biblically and every other way, it's supposed to begin there. The whole thing is supposed to begin there. Is that where we're headed right now? There are sort of peace talks on and off and blown up frequently, and then on again, and so where do you think that's going?
 
 [01:34:34] Benjamin Baruch:  
-Well, I think they're going to continue to wrestle with the the issue of negotiating a settlement or a peace peaceful resolution to the Middle East conflict. But as I was going to make the point, there are really two seeds, if you will, on this planet. There's the seed of the serpent and the seed of the woman, and six thousand years of warfare has proved that no, we can't just all get along. There's a reason we've been at war for six thousand years. The reason is ultimately spiritual. Sons of light and sons of darkness are never going to sit down and have a successful peace negotiation?
+Well, I think they're going to continue to wrestle with the the issue of negotiating a settlement or a peace peaceful resolution to the Middle East conflict. But as I was going to make the point, there are really two seeds, if you will, on this planet. There's the seed of the serpent and the seed of the woman, and six thousand years of warfare has proved that no, we can't just all get along. There's a reason we've been at war for 6,000 years. The reason is ultimately spiritual. Sons of light and sons of darkness are never going to sit down and have a successful peace negotiation?
 
 [01:35:15] Art Bell:  
 No, never.

@@ -247,7 +247,7 @@ Sir, I'm going to preface what I was saying because this is a story that happene
 Yes, sir.
 
 [00:23:37] Caller 4:  
-And he was about four miles out of town on a farm, and there was a stretch of road there that runs between Knoxville, Georgia, and over to what is now I-75, twenty miles away, at a little town called Byron. And certain portions of this road were considered to be haunted. Now, the strangest thing about it is, after the road was paved in 1923,
+And he was about 4 miles out of town on a farm, and there was a stretch of road there that runs between Knoxville, Georgia, and over to what is now I-75, 20 miles away, at a little town called Byron. And certain portions of this road were considered to be haunted. Now, the strangest thing about it is, after the road was paved in 1923,
 
 [00:23:58] Art Bell:  
 Yes, sir.
@@ -491,7 +491,7 @@ Well, it was coming down the hill, and it seemed to be passing through the trees
 Right.
 
 [00:32:05] Caller 6 (Tony):  
-About two hundred yard, about a hundred yards away, on the valley hill, and he was coming down kind of slowly, like a man walking.
+About 200 yard, about a hundred yards away, on the valley hill, and he was coming down kind of slowly, like a man walking.
 
 [00:32:13] Art Bell:  
 Yes.
@@ -1103,7 +1103,7 @@ And I ran out one, you know, I went out to the front part of our signal shack, a
 In other words, you came back at it from both directions to catch whoever it was.
 
 [01:02:10] Caller 13:  
-Right, you know, and the only way, if there would have been someone up there, they would have. The only way they would have been able to get off of the bridge without being seen was to jump off of the bridge, and that would have, you know, that was like about a twenty foot drop.
+Right, you know, and the only way, if there would have been someone up there, they would have. The only way they would have been able to get off of the bridge without being seen was to jump off of the bridge, and that would have, you know, that was like about a 20 foot drop.
 
 [01:02:26] Art Bell:  
 I've got you. So it was something, but you don't know what.
@@ -2990,7 +2990,7 @@ Teenager, Golden Gate Park, a place called, well, maybe the kids called it Dark 
 Oh yes.
 
 [02:31:28] Caller 33 (Pat):  
-And with a friend on our Schwinns or single speed bikes, and it's dark near the tree line. We're in a road about six feet wide. Sure enough, perfect example. Just out of the darkness walks black cape, hood front of the face, baggy hood. Can't see the face. Gleaming sickle.
+And with a friend on our Schwinns or single speed bikes, and it's dark near the tree line. We're in a road about 6 feet wide. Sure enough, perfect example. Just out of the darkness walks black cape, hood front of the face, baggy hood. Can't see the face. Gleaming sickle.
 
 [02:31:53] Art Bell:  
 In other words, a normal San Francisco resident. Just kidding. I mean, even with a sickle and everything.
@@ -3497,7 +3497,7 @@ And later on she found out that the woman had had a priest come in. She she neve
 [02:52:43] Art Bell:  
 Story of the babysitter. All right, thank you, dear. From Juneau, Alaska. That's the capital, by the way, of Alaska. You can only get to it by air or water. Did you know that about Juneau and Alaska? I'm Art Bell, and this is CBC.
 
-Hey, Art. Two cousins of mine, who are brothers, slept in the basement of an old house about twenty-five years ago, both were teenagers. The younger was very angry with his father, who was divorced from his wife. One night, the boys drew a pentagram on the basement floor, surrounded by candles, and tried to raise a spirit to perform some evil act against their father. Well, after a while, with nothing having happened, the boys went to bed. In the basement, there was an anvil that was so heavy the boys together couldn't even budge it an inch. Early in the morning, the boys were awakened by the sound of that anvil scraping across the basement floor. They turned on the lights, and indeed, the anvil had moved several feet. Needless to say, they were frightened out of their wits. The elder of the boys never again would go anywhere near the basement. That's from Dennis in Kansas City. On our first time caller line, you're on the air. Good morning.
+Hey, Art. Two cousins of mine, who are brothers, slept in the basement of an old house about 25 years ago, both were teenagers. The younger was very angry with his father, who was divorced from his wife. One night, the boys drew a pentagram on the basement floor, surrounded by candles, and tried to raise a spirit to perform some evil act against their father. Well, after a while, with nothing having happened, the boys went to bed. In the basement, there was an anvil that was so heavy the boys together couldn't even budge it an inch. Early in the morning, the boys were awakened by the sound of that anvil scraping across the basement floor. They turned on the lights, and indeed, the anvil had moved several feet. Needless to say, they were frightened out of their wits. The elder of the boys never again would go anywhere near the basement. That's from Dennis in Kansas City. On our first time caller line, you're on the air. Good morning.
 
 [02:54:16] Caller 40 (Brad):  
 Good morning, Art. This is Brad calling from San Diego.

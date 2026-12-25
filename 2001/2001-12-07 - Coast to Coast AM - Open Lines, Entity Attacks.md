@@ -103,7 +103,7 @@ Well, well, okay. So, what was? When did this happen?
 Eighty one. All right. So, what did they finally conclude? There must have been an investigation after it doesn't rain rocks every day, right? So somebody must have investigated all this.
 
 [00:16:02] Caller 1:  
-Yeah, they investigated. They tried to figure out what was going on, but yeah, I think it scared them to death. They never called any big boys in on it or anything, but they were just small. You know, it's a small town, about three thousand people.
+Yeah, they investigated. They tried to figure out what was going on, but yeah, I think it scared them to death. They never called any big boys in on it or anything, but they were just small. You know, it's a small town, about 3,000 people.
 
 [00:16:17] Art Bell:  
 Well, excuse me, but you know when it rains rocks, not for one, but for three days, that's biblical.
@@ -325,7 +325,7 @@ You spoke of Atlantis and perhaps the discovery of Atlantis off Cuba, in fact, a
 Yeah, I mean, both stories are amazing. The Cuba story, in my opinion, because it took the press so long to finally get it. But the Mars story, but the part that again that's getting me is if Mars is going to heat up that much, how come the news today didn't have any speculation on you know what happens to the old third rock from the sun here?
 
 [00:27:29] Caller 3 (Dean):  
-Well, sir, if you remember when they discovered that the ice caps were melting at an extreme rate? In fact, they reported from that one boat. Well, ironically, about five or six years ago, I was in Anchorage, Alaska, and there was a little glacier I used to visit quite often. And for about twenty years, up and on, I used to watch this glacier. And for almost, in fact, I got a helicopter coming over my house right now. But ironically, I had watched this glacier only recede about half an inch each year, and then I one year, I think it was 1995.
+Well, sir, if you remember when they discovered that the ice caps were melting at an extreme rate? In fact, they reported from that one boat. Well, ironically, about five or six years ago, I was in Anchorage, Alaska, and there was a little glacier I used to visit quite often. And for about 20 years, up and on, I used to watch this glacier. And for almost, in fact, I got a helicopter coming over my house right now. But ironically, I had watched this glacier only recede about half an inch each year, and then I one year, I think it was 1995.
 
 [00:27:52] Art Bell:  
 Hey, wait a minute,
@@ -1495,7 +1495,7 @@ Well, I was with my girlfriend in the desert, and this happened in March of 1993
 And what happened?
 
 [01:20:53] Caller 15:  
-Well, I was observing some lights about a hundred miles away, coming from the south, going due north, looked like it was coming from San Diego up over Palm Springs, and I observed this for about ten minutes. I called my girlfriend's attention to this. We were camping out near Twentynine Palms,
+Well, I was observing some lights about a hundred miles away, coming from the south, going due north, looked like it was coming from San Diego up over Palm Springs, and I observed this for about 10 minutes. I called my girlfriend's attention to this. We were camping out near Twentynine Palms,
 
 [01:21:16] Art Bell:  
 Right?
@@ -2365,7 +2365,7 @@ Hold on one second.
 Yes, I'll wait. Very important that actually you have your radio near your phone so that you can immediately turn it off because of the delay. Hello. Yes, sir. Go right ahead. Okay.
 
 [01:59:32] Caller 22:  
-Yeah, you know, I'm calling about the streetlight phenomenon that I've experienced in my life for over about twelve years now.
+Yeah, you know, I'm calling about the streetlight phenomenon that I've experienced in my life for over about 12 years now.
 
 [01:59:43] Art Bell:  
 They go off as you approach.
@@ -2377,7 +2377,7 @@ And well, actually, I have both. I have them go on and off. At first, noticed th
 And what do you make out of this?
 
 [02:00:20] Caller 22:  
-I'm not sure because now I'm back in Illinois. I've been in Illinois for ten years now, and I have the same phenomena happening here with several street lights, one on my block where I live, and several in the town. And I don't know. I'm just trying to figure out what it could be.
+I'm not sure because now I'm back in Illinois. I've been in Illinois for 10 years now, and I have the same phenomena happening here with several street lights, one on my block where I live, and several in the town. And I don't know. I'm just trying to figure out what it could be.
 
 [02:00:38] Art Bell:  
 If only you could convert this power to turning red lights green.
@@ -3019,7 +3019,7 @@ Okay, I was really surprised to hear so many responses to that. This gal that sp
 Were you? Are you surprised to hear so many people with similar stories?
 
 [02:28:17] Caller 28 (Anne):  
-Yes, because that's been happening to me for about eighteen years.
+Yes, because that's been happening to me for about 18 years.
 
 [02:28:21] Art Bell:  
 Eighteen years.

@@ -272,7 +272,7 @@ Give me, Art, but this story is all secondhand, and so I'm just trying to relate
 How close is this to Sedona proper? Any idea?
 
 [00:11:32] Caller 1 (Thomas):  
-I am, from what my brother has told me, it's somewhere in the area of fifty miles, and I don't know which direction. I would assume.
+I am, from what my brother has told me, it's somewhere in the area of 50 miles, and I don't know which direction. I would assume.
 
 [00:11:42] Art Bell:  
 So it's really out.

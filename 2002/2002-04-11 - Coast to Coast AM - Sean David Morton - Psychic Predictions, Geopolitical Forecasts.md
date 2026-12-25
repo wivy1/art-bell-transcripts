@@ -1610,7 +1610,7 @@ China Lake, always under the Naval Weapons Center, is that California is accordi
 Only 20% of the economy, I believe.
 
 [02:23:46] Sean David Morton:  
-Yeah, you know, you just you can't afford to lose it. So I think that there's a whole project that was developed from Shockwave to basically trigger these various explosions, and I think that that same military technology, which is very easy-you take three extra low frequency waves, you triangulate them, and you collapse things. You know, heck, they've got sonic drillers now that actually use sound that can virtually vaporize mountains. They just move into it, and most of that underground drilling technology has been moved to or has been used over the last ten years. Is being used to build gigantic underground bases in Australia, Pine Gap in the outback, where you talked about all those UFOs there.
+Yeah, you know, you just you can't afford to lose it. So I think that there's a whole project that was developed from Shockwave to basically trigger these various explosions, and I think that that same military technology, which is very easy-you take three extra low frequency waves, you triangulate them, and you collapse things. You know, heck, they've got sonic drillers now that actually use sound that can virtually vaporize mountains. They just move into it, and most of that underground drilling technology has been moved to or has been used over the last 10 years. Is being used to build gigantic underground bases in Australia, Pine Gap in the outback, where you talked about all those UFOs there.
 
 [02:24:26] Art Bell:  
 Oh yes,
@@ -1658,7 +1658,7 @@ If you check out the website at `delphiassociates.org`, `www.delphiassociates.or
 The one we've got a link to.
 
 [02:28:08] Sean David Morton:  
-Yes, which you have a link on our bell. You can actually order the newsletter directly from the website. It's all point and click. It's very easy. We have operators actually standing by. We actually told the girls in the office that they're twenty four hours. It's a great service. They've probably got maybe twenty people standing by ready to take calls. So just to make it real easy, one phone number is 888-452-7999. That's triple eight, four fifty-two, seven, triple nine, 888-452-7999.
+Yes, which you have a link on our bell. You can actually order the newsletter directly from the website. It's all point and click. It's very easy. We have operators actually standing by. We actually told the girls in the office that they're twenty four hours. It's a great service. They've probably got maybe 20 people standing by ready to take calls. So just to make it real easy, one phone number is 888-452-7999. That's triple eight, four fifty-two, seven, triple nine, 888-452-7999.
 
 [02:28:42] Art Bell:  
 And that would be answered even right now.

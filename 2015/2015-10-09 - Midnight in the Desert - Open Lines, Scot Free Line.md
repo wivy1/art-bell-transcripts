@@ -2090,7 +2090,7 @@ But when I was a team leader, and. In the U.S. Army, and I actually held up a M1
 Famous last words, literally.
 
 [01:54:30] Caller 25:  
-Yeah, I. But honestly, it scares me to this day, and I think about it sometimes. But I, for some reason, I just didn't pull the trigger. But I had it pointed right at his face, and he was probably about thirty-five feet.
+Yeah, I. But honestly, it scares me to this day, and I think about it sometimes. But I, for some reason, I just didn't pull the trigger. But I had it pointed right at his face, and he was probably about 35 feet.
 
 [01:54:46] Art Bell:  
 And you were doing this? Why? Why were you pointing at him?
@@ -2222,7 +2222,7 @@ Too much, but
 That was lucky. All right.
 
 [01:59:26] Caller 27 (Melissa):  
-We were very lucky, and like I said, back in this was over twenty years ago, so we would have been in a lot of trouble without.
+We were very lucky, and like I said, back in this was over 20 years ago, so we would have been in a lot of trouble without.
 
 [01:59:34] Art Bell:  
 Oh, endless. Yes, that goes down. Thank you, as one of the top five of the night. Can you imagine that we're going to have to do this line again? It's staying so full, and there are so many confessions waiting to be made. It's hard to pick. It really is hard to pick. Let's just go to the regular old line and say hello. You're on the air.

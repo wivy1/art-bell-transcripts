@@ -107,7 +107,7 @@ All right. Well, now if most Americans, Stephen, watching the news tonight, yest
 Absolutely false and totally fallacious. Even the Saudi Arabians have announced that the death of Bin Laden will not mean the end of Al Qaeda, because obviously our relationship with Saudi Arabia as a country is going downhill fast. Art, and the point is, as the current head of it, the Prince, who absolutely is anti-American and pro-Bin Laden, is all. He's the guy that said you can't operate from any of our bases, and now they're basically saying we've got to get out of Saudi Arabia. So the point is, is it takes big bucks to fund a worldwide terror organization, as Al Qaeda is in 60 nations, and also I think most people miss the story that the four to five thousand of the Taliban were airlifted out of Afghanistan into Pakistan. That's something that most people just overlook. So anyone who makes that statement, I immediately challenge and say, that's what it appears to be. That's not the way it really is.
 
 [00:12:07] Art Bell:  
-Well, we've also heard that Bin Laden is cornered and we're surrounding him. And then earlier today, I was hearing that now there are reports Bin Laden is long gone, ten days ago.
+Well, we've also heard that Bin Laden is cornered and we're surrounding him. And then earlier today, I was hearing that now there are reports Bin Laden is long gone, 10 days ago.
 
 [00:12:19] Stephen Quayle:  
 Right.
@@ -1154,7 +1154,7 @@ Okay, okay. Now watch out! I get in deep trouble over this. This is where my tro
 Right.
 
 [01:25:19] Red Elk:  
-Find out where how to get to Manastash Road, and go up towards the mountain. You turn right from most of the directions on how to get there. There are other ways, but you know you're out of Ellensburg. Anyway, you're going to travel. Oh gosh, I think it's about ten miles or twelve miles. I'm sorry, my friend, that I've forgotten exactly, but I have pasted on the car, and eventually this paved road it'll wind and turn and get into a quite rocky gully, you know, ravine type roadway. And if as you approach this hole, when you get off of the pavement and onto dirt, you pass the hole by oh less than a half a mile. So as you go towards this area, and look down on your speedometer, and if it says about eight miles, if you've turned at the school on Manastash and Umtanum Road,
+Find out where how to get to Manastash Road, and go up towards the mountain. You turn right from most of the directions on how to get there. There are other ways, but you know you're out of Ellensburg. Anyway, you're going to travel. Oh gosh, I think it's about 10 miles or 12 miles. I'm sorry, my friend, that I've forgotten exactly, but I have pasted on the car, and eventually this paved road it'll wind and turn and get into a quite rocky gully, you know, ravine type roadway. And if as you approach this hole, when you get off of the pavement and onto dirt, you pass the hole by oh less than a half a mile. So as you go towards this area, and look down on your speedometer, and if it says about 8 miles, if you've turned at the school on Manastash and Umtanum Road,
 
 [01:26:32] Art Bell:  
 Yes,
@@ -1250,7 +1250,7 @@ Anyway, she watched three of these things walk in the road in front of her at ni
 Right through the road.
 
 [01:33:39] Red Elk:  
-Right through the road. Yep. And I know these people, and they're pretty wicked little beings. They're not demons. They're just another race. But nevertheless, so I went up and I did what I do, and I sealed this little unseeable to the human eye, normal human eye vortex. And about a oh gee, eleven days later, I got a call, and this gal says, "Hey, Red Elk, you got to come in here, and we got to talk about your fat angel." I went. What is he talking about?
+Right through the road. Yep. And I know these people, and they're pretty wicked little beings. They're not demons. They're just another race. But nevertheless, so I went up and I did what I do, and I sealed this little unseeable to the human eye, normal human eye vortex. And about a oh gee, 11 days later, I got a call, and this gal says, "Hey, Red Elk, you got to come in here, and we got to talk about your fat angel." I went. What is he talking about?
 
 [01:34:14] Art Bell:  
 Fat angel.

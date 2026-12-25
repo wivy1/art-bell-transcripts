@@ -1007,7 +1007,7 @@ On that one point, it's not channeling. Even I would have stepped in and said th
 In terms of our technology, Satan and you are both patterns of information. Me, you, the largest dinosaur that ever lived in the Jurassic, all have identities as patterns of information. It's simply that. How that objectifies in the real material world, where the metaphysical pushes into the physical, is a totally different thing. But where we are in the arena of mind, it is all patterns of information. We're just turning our attention and our unconscious attention to that specific pattern, Satan, and we are qualifying the search. Think of a library search as Satan's contemporary failures. We want to look at those failures. That's what we're doing. It's like a library or a database search.
 
 [01:11:16] Caller 1 (Tony):  
-Well, okay, okay. Again, then my question also. You see, in the last thirteen years, the spiritual vibrations have came up in this show. I have had them for thirteen years, and through my learning of this, the true creator is where you can find anything that you want to find. And through that, I don't understand how-
+Well, okay, okay. Again, then my question also. You see, in the last 13 years, the spiritual vibrations have came up in this show. I have had them for thirteen years, and through my learning of this, the true creator is where you can find anything that you want to find. And through that, I don't understand how-
 
 [01:11:45] Art Bell:  
 Well, caller, you know Ed made a pretty good point. He referred to Father Malachi Martin. Father Martin has encountered Satan in possession cases directly.

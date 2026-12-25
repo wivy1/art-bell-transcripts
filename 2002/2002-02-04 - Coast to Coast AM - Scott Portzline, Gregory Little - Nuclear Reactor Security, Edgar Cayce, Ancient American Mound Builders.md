@@ -26,7 +26,7 @@ That those people that are thinking and are the ones in control of the money and
 They're angry. Well, that's a pretty sad comment.
 
 [00:00:59] Gregory Little:  
-Boy, no kidding. It is. It's very sad. And I've been very irritated. I've spoken with several archaeologists in this book. One of them that I interviewed was had taught at Harvard University for thirty years. And he in the course of an hour interview, I believe he told me that seven or eight times. And he had written things about Cayce. None of those things were true that he put in a textbook. It's one of the most widely used textbooks in archaeology.
+Boy, no kidding. It is. It's very sad. And I've been very irritated. I've spoken with several archaeologists in this book. One of them that I interviewed was had taught at Harvard University for 30 years. And he in the course of an hour interview, I believe he told me that seven or eight times. And he had written things about Cayce. None of those things were true that he put in a textbook. It's one of the most widely used textbooks in archaeology.
 
 [00:01:26] Art Bell:  
 So what'd you do? Reduce him to tears by the end of the?

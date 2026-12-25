@@ -175,7 +175,7 @@ Well, there's some story. I had no idea that went on.
 So when he signed on, then we had a movie, and you know they gave us the grand sum of $4.2 million to make it.
 
 [00:17:16] Art Bell:  
-By today's standards, that's a sort of what about ten minutes of shooting?
+By today's standards, that's a sort of what about 10 minutes of shooting?
 
 [00:17:22] Stephen Simon:  
 Yeah. Well, I can tell you this: the visual effects budget on What Dreams May Come, just the visual effects budget was $18 million.

@@ -212,7 +212,7 @@ And he said in the press conference on Friday afternoon, after they had not hear
 Right.
 
 [00:15:51] Richard C. Hoagland:  
-He said, "Mr. Cook, he says, don't get me wrong, but are you in the next pass going to send all those people home and give up again like you did about an hour ago?" And I went, "What?" He said, "I noticed that after about ten minutes, he says you seemed to give up and you told them all to just go home."
+He said, "Mr. Cook, he says, don't get me wrong, but are you in the next pass going to send all those people home and give up again like you did about an hour ago?" And I went, "What?" He said, "I noticed that after about 10 minutes, he says you seemed to give up and you told them all to just go home."
 
 [00:16:10] Art Bell:  
 Yes.
@@ -350,7 +350,7 @@ It's at the end of the curve. We've been doing this using conversion between Eng
 All right.
 
 [00:30:05] Richard C. Hoagland:  
-She says a few days after the Mars Orbiter crashed, I was at a dinner party near Denver and spoke with a man who is deep inside Lockheed Martin and works on the Mars Observer projects and has for years. We discussed in great detail the events that led up to that fateful day. This is the one that disappeared ten weeks ago. Now, as he described what had happened, he appeared to be distraught and very puzzled. He said that everything had been going along perfectly, even some of the complicated maneuvers earlier in the mission had been had gone on without a hitch. As he was explaining the events, I made special note that he was using metric measurement in his description.
+She says a few days after the Mars Orbiter crashed, I was at a dinner party near Denver and spoke with a man who is deep inside Lockheed Martin and works on the Mars Observer projects and has for years. We discussed in great detail the events that led up to that fateful day. This is the one that disappeared 10 weeks ago. Now, as he described what had happened, he appeared to be distraught and very puzzled. He said that everything had been going along perfectly, even some of the complicated maneuvers earlier in the mission had been had gone on without a hitch. As he was explaining the events, I made special note that he was using metric measurement in his description.
 
 The next day, the official NASA press release was distributed, and the Denver Post reported that Lockheed Martin was being blamed because they had been using imperial measurement, which is the English system-foot, pounds, inches, that kind of thing-and JPL was using metric. Why would this man's description be in metric if all along Lockheed Martin was using imperial measurement?
 
@@ -1109,7 +1109,7 @@ We use mathematics and analyses of radio and emission patterns and aircraft syst
 And her assessment is, give it to them again.
 
 [01:40:54] Richard C. Hoagland:  
-Her assessment is that based on you know thirty five forty years of NASA launches that were pre lunar, she restricted her initial investigation only to pre lunar and lunar missions, something like eighty five separate missions of which the Apollo program was part. Right. She found that the bottom line is that there are odds of over twenty trillion to one against this repeating nineteen point five and thirty three degree pattern for Sirius and Orion and Leo and Regulus and those key Egyptian ancient ritual stars coming up over and over and over and over again like they do, and they came up for Mars Polar Lander at the instant this spacecraft was supposed to land on Friday at twelve oh one Martian time. You know, allowing the fifteen minutes for the signal to get back.
+Her assessment is that based on you know thirty five forty years of NASA launches that were pre lunar, she restricted her initial investigation only to pre lunar and lunar missions, something like eighty five separate missions of which the Apollo program was part. Right. She found that the bottom line is that there are odds of over twenty trillion to one against this repeating nineteen point five and thirty three degree pattern for Sirius and Orion and Leo and Regulus and those key Egyptian ancient ritual stars coming up over and over and over and over again like they do, and they came up for Mars Polar Lander at the instant this spacecraft was supposed to land on Friday at twelve oh one Martian time. You know, allowing the 15 minutes for the signal to get back.
 
 [01:41:43] Art Bell:  
 Right.
@@ -1304,7 +1304,7 @@ We are dealing with people that are pretty nasty.
 Oh yeah,
 
 [01:52:21] Richard C. Hoagland:  
-You know, this is. Let me let me let me let me phrase this correctly. Mars Polar Lander was supposed to land on Friday, December third, right? That happened to be, and I don't think it's happenstance, and we'll get into this in another program. But it happened to be precisely thirty-three days after the sacrifice of EgyptAir Flight 990.
+You know, this is. Let me let me let me let me phrase this correctly. Mars Polar Lander was supposed to land on Friday, December third, right? That happened to be, and I don't think it's happenstance, and we'll get into this in another program. But it happened to be precisely 33 days after the sacrifice of EgyptAir Flight 990.
 
 [01:52:44] Caller 2 (Dave):  
 Brilliant, brilliant, Richard. It is connecting dots.
@@ -1454,7 +1454,7 @@ Technically, it is feasible. Whether it happened, I mean, I have no way of knowi
 Could you run the numbers to see if the trajectory could have either sped up or slowed down? Because it was, I guess, it was going from the south to the north.
 
 [01:58:55] Richard C. Hoagland:  
-Remember, remember, remember! Just before the entry on Friday morning, CNN and JPL proudly told us that they put in a last minute mid course correction, and I am saying, wait a minute, that's crap. They wouldn't do that for Mars Climate Orbiter because they didn't want to risk. You know, every time you do one of these things, there's a certain risk. But on that mission, where they already have the bad experience of the previous ten weeks, you know, the Climate Orbiter, they decided to tweak it for one lousy kilometer.
+Remember, remember, remember! Just before the entry on Friday morning, CNN and JPL proudly told us that they put in a last minute mid course correction, and I am saying, wait a minute, that's crap. They wouldn't do that for Mars Climate Orbiter because they didn't want to risk. You know, every time you do one of these things, there's a certain risk. But on that mission, where they already have the bad experience of the previous 10 weeks, you know, the Climate Orbiter, they decided to tweak it for one lousy kilometer.
 
 [01:59:33] Art Bell:  
 Yeah,

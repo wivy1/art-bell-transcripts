@@ -1416,13 +1416,13 @@ Well, we did not pick that up in the near term. What we picked up in sketch were
 Well, you always talked about cows.
 
 [01:35:53] Edward A. Dames:  
-Well, you know what? We picked this up in the military unit twenty years ago. Two things that have been on the event horizon that loomed so large, they popped up twenty years ago in our work in the military unit. You know, looking at things to come. One was what we call the kill shot-the solar events-and the other was disease and no and dying human babies because there's no milk for the babies. Now we understand.
+Well, you know what? We picked this up in the military unit 20 years ago. Two things that have been on the event horizon that loomed so large, they popped up 20 years ago in our work in the military unit. You know, looking at things to come. One was what we call the kill shot-the solar events-and the other was disease and no and dying human babies because there's no milk for the babies. Now we understand.
 
 [01:36:17] Art Bell:  
 That's right. You've been talking about that for years,
 
 [01:36:20] Edward A. Dames:  
-But because it was such a big thing. And then about ten years ago, we were looking at the idea of a global economic collapse, and when we found it, we thought it might be because of World War Three or something like that, but it was not. It was because of disease.
+But because it was such a big thing. And then about 10 years ago, we were looking at the idea of a global economic collapse, and when we found it, we thought it might be because of World War Three or something like that, but it was not. It was because of disease.
 
 [01:36:35] Art Bell:  
 God, I do remember you're saying that.

@@ -1103,7 +1103,7 @@ I'm sure many criticize you for that, don't they?
 [01:45:57] John Ronner:  
 Well, it's I think I'm sort of immune to all of that. I've talked to all kinds of groups, everybody under the sun, all you know, all the way from the mainline denominations and to spiritualists and so on. And I think the one thing that immunizes me from criticism is that I don't try to tell people what to think. I want the people to do their own thinking. It's the one thing I wanted to get away from when I wrote Do You Have a Guardian Angel? in the first place. This was going to be a book that didn't tell people what they had to believe. And in fact, the title itself, "Do You Have a Guardian Angel?" is a question. It's not a flat statement ordering you to believe in angels.
 
-And then the next book, Know Your Angels: The Angel Almanac, came out in '93, and that's like a mini encyclopedia of the subject. And the newest one, The Angels of Cokeville, I've encapsulated a few of those stories tonight. That is a collection of what I consider to be the outstanding angel encounter stories that I have ever run across in the last ten years of talking to hundreds of people about it.
+And then the next book, Know Your Angels: The Angel Almanac, came out in '93, and that's like a mini encyclopedia of the subject. And the newest one, The Angels of Cokeville, I've encapsulated a few of those stories tonight. That is a collection of what I consider to be the outstanding angel encounter stories that I have ever run across in the last 10 years of talking to hundreds of people about it.
 
 [01:46:57] Art Bell:  
 Excellent. All right, back to the phones. East of the Rockies, you're on the air with John Ronner. Where are you calling from, please?

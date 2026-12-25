@@ -38,7 +38,7 @@ Right
 Now,
 
 [00:03:26] Dan Doty:  
-It's just that well, I've been running around like a nut for the last ten years trying to explain the story to people and didn't have any evidence.
+It's just that well, I've been running around like a nut for the last 10 years trying to explain the story to people and didn't have any evidence.
 
 [00:03:33] Art Bell:  
 And now we do.
@@ -68,7 +68,7 @@ Right up to the house. Right next to a car. Her and a neighbor of hers were both
 I'm sure.
 
 [00:04:27] Dan Doty:  
-The sheriff's department came out there. One of the deputies maybe went like three feet in the woods. Said, "All you people want to do is get on TV or something," and he wouldn't go back there and take a look.
+The sheriff's department came out there. One of the deputies maybe went like 3 feet in the woods. Said, "All you people want to do is get on TV or something," and he wouldn't go back there and take a look.
 
 [00:04:38] Art Bell:  
 Was this on the outskirts of town or what?
@@ -80,7 +80,7 @@ Well, a lot of towns in Missouri are kind of spread out. They're usually interco
 Right.
 
 [00:04:49] Dan Doty:  
-And the area where these creatures were-I'm going to use-I'll explain that a little later-was an area about five miles by about two and a half miles large. It was a very large wilderness area.
+And the area where these creatures were-I'm going to use-I'll explain that a little later-was an area about 5 miles by about two and a half miles large. It was a very large wilderness area.
 
 [00:05:02] Art Bell:  
 All right.
@@ -145,10 +145,10 @@ We have them here too.
 Yeah.
 
 [00:06:09] Dan Doty:  
-Yeah. And I shown the flashlight around, and I caught one of these creatures in the face with the flashlight. And it was maybe somewhere between ten and twelve feet tall.
+Yeah. And I shown the flashlight around, and I caught one of these creatures in the face with the flashlight. And it was maybe somewhere between 10 and 12 feet tall.
 
 [00:06:21] Art Bell:  
-Ten and twelve feet tall.
+10 and 12 feet tall.
 
 [00:06:23] Dan Doty:  
 Mm-hmm. And of course, real quick, rationalized in your mind, it's just a tree. It's something else. It's not this. It's not this. And as soon as Ace came out, just by reflex, I put the flashlight at him.
@@ -517,7 +517,7 @@ We wanted proof because...
 They couldn't laugh at...
 
 [00:16:32] Dan Doty:  
-Ace wasn't talking so much as I was. I was talking to just about anybody would listen for ten seconds,
+Ace wasn't talking so much as I was. I was talking to just about anybody would listen for 10 seconds,
 
 [00:16:39] Art Bell:  
 Right?

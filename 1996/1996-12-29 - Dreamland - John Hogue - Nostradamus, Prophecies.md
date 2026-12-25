@@ -182,7 +182,7 @@ Oh yeah, it's almost like if we picture ourselves on the veranda, we both say, i
 Mad Max.
 
 [00:30:43] John Hogue:  
-It's Mad Max, and my hunch is, what will happen is, for one reason it will be like the other alternative, which is people seeing the threat of their stupidity as dangerous as people used to see Adolf Hitler in the last fifty years. And you know, America galvanized itself. Certainly had its warnings of Hitler, and then when the war took place, suddenly incredible creativity and unity came in the nation. It would be just wonderful if people, instead of fighting each other, could fight their stupidity in the same way they fought World War II.
+It's Mad Max, and my hunch is, what will happen is, for one reason it will be like the other alternative, which is people seeing the threat of their stupidity as dangerous as people used to see Adolf Hitler in the last 50 years. And you know, America galvanized itself. Certainly had its warnings of Hitler, and then when the war took place, suddenly incredible creativity and unity came in the nation. It would be just wonderful if people, instead of fighting each other, could fight their stupidity in the same way they fought World War II.
 
 [00:31:21] Art Bell:  
 Well, it is clear to me, John, and you mentioned this earlier. I've traveled the world, and third world nations. worldwide are striving now to be what we are, and they're beginning to have the problems we have. Pollution that makes some of what we have look like great air.
@@ -206,7 +206,7 @@ Everything you know for nuclear power is not the enemy. It's the way people use 
 All right. Well, I guess I would have to say this. The popularity of my program, the kind of program I do here accounts for being able to suggest there is this new thinking that has begun. However, the major mass media, I'm afraid, really has not caught up with that yet. No. And until that happens,
 
 [00:34:00] John Hogue:  
-There are going to be many more sleepwalkers out there. Yes. Indeed. And but there's a two-edged sword with it. The more sleepwalkers, the more we step towards the new century. Every day we enter deeper into the 21st century. The weather's going to get worse. The food's going to get less. The resources are going to get less. And basically, even the idiotic mainstream press, which I've also. had a lot of experience with. Well, even they will have to face this problem. I mean,
+There are going to be many more sleepwalkers out there. Yes. Indeed. And but there's a two-edged sword with it. The more sleepwalkers, the more we step towards the new century. Every day we enter deeper into the 21st century. The weather's going to get worse. The food's going to get less. The resources are going to get less. And basically, even the idiotic mainstream press, which I've also had a lot of experience with. Well, even they will have to face this problem. I mean,
 
 [00:34:37] Art Bell:  
 All right, John. John, hold it right there. We'll be right back.

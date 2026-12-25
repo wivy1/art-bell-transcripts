@@ -617,10 +617,10 @@ Or other people call him Rocket Man, and he intends to launch himself into space
 Never going to launch that rocket.
 
 [00:56:17] Art Bell:  
-You don't think so? No.
+You don't think so?
 
 [00:56:18] Ky Michaelson:  
-You know he has not dealt with FAA nor the Space Transportation Department.
+No. You know he has not dealt with FAA nor the Space Transportation Department.
 
 [00:56:23] Art Bell:  
 Oh, he claims that he might not.
@@ -1317,7 +1317,7 @@ Yeah, I see. Yeah, we didn't know was there, you know.
 This is the kind of thing NASA pays a lot of attention to, of course, before they launch.
 
 [01:39:05] Ky Michaelson:  
-Well, of course they do. And now, and they normally we would call down to Reno and they launch balloons there, but now we launch a balloon to five thousand feet, ten thousand feet, and our next one we're going to launch to forty thousand feet, so we won't have to you know be in contact with Reno, and that's going to open up our window. I mean, believe it or not, this last time we were out, ours our actual launch windows was just ten minutes. And another interesting story is that we we have to contact four airports that block out the forty square miles that are around where we launch.
+Well, of course they do. And now, and they normally we would call down to Reno and they launch balloons there, but now we launch a balloon to 5,000 feet, 10,000 feet, and our next one we're going to launch to 40,000 feet, so we won't have to you know be in contact with Reno, and that's going to open up our window. I mean, believe it or not, this last time we were out, ours our actual launch windows was just ten minutes. And another interesting story is that we we have to contact four airports that block out the forty square miles that are around where we launch.
 
 [01:39:40] Art Bell:  
 Wow.
@@ -1491,7 +1491,7 @@ I can't because we can only have 45 people out there.
 Is that all? Yep. Why?
 
 [01:52:50] Ky Michaelson:  
-Because of the danger. You know, really interesting. You know, I I I had the space transportation department came out to Black Rock, and I asked them what their main concern. There's no. I mean, there is nothing, nothing out there. And I said, so how many stop signs have you seen on the way up here? Just got to be facetious. Yeah. I said, you tell me what your main concern is. Yeah. And he says, protecting the public. I said, don't give me that garbage. If that's the case, you would stop every air show where they send supersonic fighter planes over the heads of a hundred thousand people.
+Because of the danger. You know, really interesting. You know, I I I had the space transportation department came out to Black Rock, and I asked them what their main concern. There's no. I mean, there is nothing, nothing out there. And I said, so how many stop signs have you seen on the way up here? Just got to be facetious. Yeah. I said, you tell me what your main concern is. Yeah. And he says, protecting the public. I said, don't give me that garbage. If that's the case, you would stop every air show where they send supersonic fighter planes over the heads of 100,000 people.
 
 [01:53:20] Art Bell:  
 Well, you saw the big accident in Russia, right?
@@ -1779,7 +1779,7 @@ You know, some I'll tell you what: when the Chinese, when the Chinese finally do
 Well, look what they look what they're doing. I've been watching Chinese launches. I've got the C band satellite here, and you can watch the. They're actually kind of comical if you ever watch a Chinese launch. The way their technicians act versus ours, but nevertheless, the Chinese are making really big strides in in launch in launching satellites, aren't they? In
 
 [02:06:06] Ky Michaelson:  
-The next five years, I believe they'll be on the moon. And I'm just going to tell you the balance of power. You know, I tell you what, we're going to have a problem if we don't do something real spectacular out there ourselves. And we should continue with that. I mean, you know, the shuttle. You know, this is interesting. I may it may not be right on on the numbers, but it takes something like thirty thousand people to maintain the shuttle. Can you imagine having thirty thousand people maintaining every seven forty-seven around? I mean, it's absolutely ridiculous. You know, the private sector can do it so much cheaper than the government can do it. You know that with everything, and they should let the private sector get involved in that.
+The next five years, I believe they'll be on the moon. And I'm just going to tell you the balance of power. You know, I tell you what, we're going to have a problem if we don't do something real spectacular out there ourselves. And we should continue with that. I mean, you know, the shuttle. You know, this is interesting. I may it may not be right on on the numbers, but it takes something like 30,000 people to maintain the shuttle. Can you imagine having 30,000 people maintaining every seven forty-seven around? I mean, it's absolutely ridiculous. You know, the private sector can do it so much cheaper than the government can do it. You know that with everything, and they should let the private sector get involved in that.
 
 [02:06:43] Art Bell:  
 Would they let you put up a satellite? Now there's already a lot of stuff, junk in space. Would they actually let you put up something that would orbit?
@@ -2100,10 +2100,10 @@ I'm in Illinois.
 All right.
 
 [02:23:42] Caller 9:  
-Hey, Kai. I was just wondering, what are you going to do about safety? Or, I mean, what if something happens? Are you going to have EMTs there, or what's going to happen? Yeah,
+Hey, Kai. I was just wondering, what are you going to do about safety? Or, I mean, what if something happens? Are you going to have EMTs there, or what's going to happen?
 
 [02:23:48] Ky Michaelson:  
-We actually have we have the sheriff's department that blocks off the roads onto the Black Rock Desert. This time, we hired them, and that's another thing we're doing. But the whole area is cleared for actually where it's going to land. It's going be 26 miles downrange. Which I mentioned, you know, at apogee we have an explosive charge. We're going to cut the rocket in half. It's a directional mortar situation, and we're cutting it in half, and it's coming in on ballistic parachutes. We know right where it's going to land. You know, I mean, there's no housing, no nothing there. I mean, there's nothing there. So, I mean, yeah, it's a pretty safe thing what we're doing. Sounds great. I wish you the best of luck. Oh, thank you. That very much appreciate
+Yeah, we actually have we have the sheriff's department that blocks off the roads onto the Black Rock Desert. This time, we hired them, and that's another thing we're doing. But the whole area is cleared for actually where it's going to land. It's going be 26 miles downrange. Which I mentioned, you know, at apogee we have an explosive charge. We're going to cut the rocket in half. It's a directional mortar situation, and we're cutting it in half, and it's coming in on ballistic parachutes. We know right where it's going to land. You know, I mean, there's no housing, no nothing there. I mean, there's nothing there. So, I mean, yeah, it's a pretty safe thing what we're doing. Sounds great. I wish you the best of luck. Oh, thank you. That very much appreciate
 
 [02:24:24] Art Bell:  
 That. All right, thank you, and take care. And west of the Rockies, you're on the air with Ky Michaelson. Hello.
@@ -2292,10 +2292,10 @@ Sure.
 But we have a we have a we're ready to launch another rocket. We have all the hardware; it's all together. We're licensed, and we're going back out again. So, so you hope.
 
 [02:37:53] Caller 13 (Chris):  
-Is it possible to see this when you finally do launch another? Yeah,
+Is it possible to see this when you finally do launch another?
 
 [02:37:56] Ky Michaelson:  
-As a matter of fact, Discovery is doing my life story. They're doing a and the Learning Channel. They're doing a one-hour show on me.
+Yeah, as a matter of fact, Discovery is doing my life story. They're doing a and the Learning Channel. They're doing a one-hour show on me.
 
 [02:38:04] Art Bell:  
 When will that be on? Oh my God! I just lost all of my phone lines. What happened? I just lost all of my phone lines. Every single last phone line just died. Man, that is weird. Well, obviously I'm going to have to call Kai back right now. I've never seen that happen before.
@@ -2394,10 +2394,10 @@ I see. All right. Well, thank you. You might want to explain the difference sinc
 Well, we we have what's I mean what you call as a sounding rocket originally, but you know it is blessed. I mean this thing what we're building is it goes Mach five. You know it. You know we're talking we're talking Mach five in fifteen seconds. We're talking about a tremendous amount of speed, a tremendous amount of heat build that build up because it's still in the atmosphere when it's going that speed.
 
 [02:41:15] Art Bell:  
-Well, no. I said ballistic missile. Now, what is the difference? A ballistic missile is something that you fire at the right angle to just like go as far as you can get it to go, right? Right,
+Well, no. I said ballistic missile. Now, what is the difference? A ballistic missile is something that you fire at the right angle to just like go as far as you can get it to go, right?
 
 [02:41:25] Ky Michaelson:  
-Right.
+Right, right.
 
 [02:41:26] Art Bell:  
 And you know,
@@ -2445,7 +2445,7 @@ We do have a camera, and we're going to be using that for that documentary that 
 Happens. What is the highest you've ever flown?
 
 [02:43:49] Ky Michaelson:  
-Seventy-seven thousand feet. You know, and then like I mentioned before, you know, we had a breakup of a rocket here. You know,
+77,000 feet. You know, and then like I mentioned before, you know, we had a breakup of a rocket here. You know,
 
 [02:43:57] Art Bell:  
 I meant you personally.
@@ -2463,7 +2463,7 @@ I mean, launched a rocket.
 No, I meant flown.
 
 [02:44:09] Ky Michaelson:  
-Well, you know, aircraft. Well, you know, I've been up in a Lear. You know, up the up above forty thousand feet, you know.
+Well, you know, aircraft. Well, you know, I've been up in a Lear. You know, up the up above 40,000 feet, you know.
 
 [02:44:16] Art Bell:  
 Forty. Yeah.
@@ -2478,7 +2478,7 @@ I I had an unusual opportunity to go between Las Vegas. Yes. And Paris. In a sup
 I've always wanted to do that.
 
 [02:44:29] Art Bell:  
-I did that, and oh, we got up to sixty-five thousand feet and at a little better than Mach two, and it was unblinking, believable. I mean, you know, as you just pointed out, you could see the curvature of the Earth below you.
+I did that, and oh, we got up to 65,000 feet and at a little better than Mach two, and it was unblinking, believable. I mean, you know, as you just pointed out, you could see the curvature of the Earth below you.
 
 [02:44:45] Ky Michaelson:  
 Yep.

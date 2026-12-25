@@ -60,7 +60,7 @@ And yeah, I know you've got a great heart, but it's it wouldn't work out that wa
 It's a wake-up call. That doesn't mean they're going to land. It's just as simple. It's just spoon feeding again because there'd be people
 
 [00:29:30] Art Bell:  
-Out there, Fritz, shooting they're shooting at them so fast your head would spin. There was a story. Listen, Fritz, I appreciated earlier today about one hunter who killed another while he was trying to kill a deer. That was just a mistake. If aliens landed, first of all, obviously, why land at the White House, right? Imagine if the aliens landed in Baghdad. They'd be taken to Saddam Hussein underground somewhere, and he'd say, "Boy, have I got a deal for you!" Now Fritz has a good heart, but most people would view them as enemies if they landed here for sure. And the lead would fly. I've said it a million times. A little gray or green guy walking down the ramp wouldn't last ten seconds. He'd weigh more in lead than he did an alien body. Herbs or whatever unit of measurement they have. West of the Rockies, you're on the air. Hi.
+Out there, Fritz, shooting they're shooting at them so fast your head would spin. There was a story. Listen, Fritz, I appreciated earlier today about one hunter who killed another while he was trying to kill a deer. That was just a mistake. If aliens landed, first of all, obviously, why land at the White House, right? Imagine if the aliens landed in Baghdad. They'd be taken to Saddam Hussein underground somewhere, and he'd say, "Boy, have I got a deal for you!" Now Fritz has a good heart, but most people would view them as enemies if they landed here for sure. And the lead would fly. I've said it a million times. A little gray or green guy walking down the ramp wouldn't last 10 seconds. He'd weigh more in lead than he did an alien body. Herbs or whatever unit of measurement they have. West of the Rockies, you're on the air. Hi.
 
 [00:30:31] Caller 2 (Mike):  
 Let me extinguish my radio.
@@ -195,13 +195,13 @@ Power test equipment that they use to test the big pole.
 Gotcha.
 
 [00:34:58] Caller 3 (Kurt):  
-Right, but the lady in the office I was talking to her, and there was another lady that I didn't know that was like a temporary employee. And I asked her what's what the deal was. And said, Well, she's been here for the last six months working on Y2K stuff. And I said, Well, what do y'all think about this Y2K thing? And I was in an office of about twenty people with open cubicles, and it was just like the E. F. Hutton commercial. When E. F. Hutton speaks, everyone listens. Yeah. Even the birds quit singing on the commercial.
+Right, but the lady in the office I was talking to her, and there was another lady that I didn't know that was like a temporary employee. And I asked her what's what the deal was. And said, Well, she's been here for the last six months working on Y2K stuff. And I said, Well, what do y'all think about this Y2K thing? And I was in an office of about 20 people with open cubicles, and it was just like the E. F. Hutton commercial. When E. F. Hutton speaks, everyone listens. Yeah. Even the birds quit singing on the commercial.
 
 [00:35:26] Art Bell:  
 Yeah, yeah, yeah.
 
 [00:35:27] Caller 3 (Kurt):  
-Basically, the atmosphere in the room for a good solid ten seconds.
+Basically, the atmosphere in the room for a good solid 10 seconds.
 
 [00:35:30] Art Bell:  
 You mean everybody in the room heard it?

@@ -775,7 +775,7 @@ Appreciate your call. Have a good morning, thank you. My conclusion, and I began
 Hello, Art.
 
 [01:11:16] Art Bell:  
-Yes, sir. I'm fine. How comet? Comet is getting better all the time. I, I was able. Comet came up on the couch next to me. Yeah. Tonight, the last night now, and let me brush him with a brush for about ten minutes. Just sat there loving it. So on
+Yes, sir. I'm fine. How comet? Comet is getting better all the time. I, I was able. Comet came up on the couch next to me. Yeah. Tonight, the last night now, and let me brush him with a brush for about 10 minutes. Just sat there loving it. So on
 
 [01:11:34] Caller 12 (Claude):  
 The belly too.
@@ -1251,7 +1251,7 @@ Hi. Hi, Art. This is Mike in St. Louis.
 Hi, Mike.
 
 [01:34:29] Caller 18 (Mike):  
-About Madman Marcum, I was wondering when he first. had his Jacob's ladder, he threw a metal screw through it, and it disappeared.
+About Madman Marcum, I was wondering when he first had his Jacob's ladder, he threw a metal screw through it, and it disappeared.
 
 [01:34:39] Art Bell:  
 Right.
@@ -2179,7 +2179,7 @@ I know. Also, about a week ago, a woman called in saying that she was very envio
 Yes.
 
 [02:28:26] Caller 31 (Donna):  
-And I checked with my local library, and you can schedule time, and you can get online for fifteen minutes for free.
+And I checked with my local library, and you can schedule time, and you can get online for 15 minutes for free.
 
 [02:28:33] Art Bell:  
 That's a fact. That's a fact, and you could make—
@@ -2443,7 +2443,7 @@ Uh huh.
 But. I got the project put together. What I would like to do is somehow communicate with you after hours, and I think I'd make an excellent guest for your show.
 
 [02:37:50] Art Bell:  
-Well, I'll tell you what I'll do. I'll sit here for thirty minutes after the program and answer the phone. How's that?
+Well, I'll tell you what I'll do. I'll sit here for 30 minutes after the program and answer the phone. How's that?
 
 [02:37:55] Caller 34 (Terry):  
 Same number just called.
@@ -2458,7 +2458,7 @@ You got it.
 All right. So in other
 
 [02:37:58] Caller 34 (Terry):  
-Words, you're talking all at least about fifteen minutes from now.
+Words, you're talking all at least about 15 minutes from now.
 
 [02:38:03] Art Bell:  
 Something like that. Yeah.

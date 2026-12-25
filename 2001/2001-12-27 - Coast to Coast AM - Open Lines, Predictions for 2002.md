@@ -1912,7 +1912,7 @@ And so they had two hours of people going through
 Without being detected.
 
 [02:06:54] Caller 29 (Sam):  
-Yeah, they brought four airplanes back that have been in the air for thirty minutes.
+Yeah, they brought four airplanes back that have been in the air for 30 minutes.
 
 [02:06:59] Art Bell:  
 Holy smokes!

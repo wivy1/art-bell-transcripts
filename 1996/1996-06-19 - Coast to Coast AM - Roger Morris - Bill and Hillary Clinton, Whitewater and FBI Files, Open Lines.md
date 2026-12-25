@@ -1318,7 +1318,7 @@ It just felt like I was completely free. I was just completely free. Now.
 Well, you were free of gravity.
 
 [01:50:44] Caller 19:  
-Well, I was free of everything. I mean, spiritually, and all right. All I know is when I finally came down, I suddenly came to, and I thought, "My goodness, where am I?" And I floated up through that tunnel. The tunnel's only about four feet high.
+Well, I was free of everything. I mean, spiritually, and all right. All I know is when I finally came down, I suddenly came to, and I thought, "My goodness, where am I?" And I floated up through that tunnel. The tunnel's only about 4 feet high.
 
 [01:50:59] Art Bell:  
 You came down gently. You didn't come down like the Road Runner.

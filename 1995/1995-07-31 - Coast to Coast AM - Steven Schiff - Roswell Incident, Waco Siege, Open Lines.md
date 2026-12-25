@@ -1223,7 +1223,7 @@ Sure. Oh, that's right.
 And that should be mentioned. Although I've tried to fax you from there because I don't have a fax, and and I got a busy signal. I tried a couple times, and so I understand maybe just as difficult as calling on the phone. I don't know if that's true or not.
 
 [01:52:13] Art Bell:  
-Well, actually, faxing is cheaper than almost anything else you can do because you can disgorge a fax across the country at this time of the morning in about fifteen seconds. So the price of a one one-minute call across the country, early in the morning, is very. I mean, it's pennies. So,
+Well, actually, faxing is cheaper than almost anything else you can do because you can disgorge a fax across the country at this time of the morning in about 15 seconds. So the price of a one one-minute call across the country, early in the morning, is very. I mean, it's pennies. So,
 
 [01:52:37] Caller 6 (The Shadow):  
 Right. Well, one one time, one morning, I was trying it. Like I got off work, and I tried at six twenty, and I was just trying for about five minutes, and I was surprised. It was busy, and they couldn't get through.
@@ -1838,7 +1838,7 @@ That's right.
 When did that occur?
 
 [02:23:21] Art Bell:  
-Well, I don't have the exact time here. It was, let me see, it was the latest. It was either Peru or Ecuador, and it was seven point eight, I believe, Chile or Ecuador, seven point eight. It was within the last twenty-four hours.
+Well, I don't have the exact time here. It was, let me see, it was the latest. It was either Peru or Ecuador, and it was seven point eight, I believe, Chile or Ecuador, seven point eight. It was within the last 24 hours.
 
 [02:23:39] Caller 17:  
 And you're not sure exactly where.
@@ -2396,7 +2396,7 @@ Beating a dead dog with a stick.
 Beating a dead dog with a stick?
 
 [02:50:53] Caller 24:  
-Yes, sir. About nine feet tall. Wasn't human. Could tell that right away. Right across the street is Jefferson County Nature Center, and there's a big stone gate.
+Yes, sir. About 9 feet tall. Wasn't human. Could tell that right away. Right across the street is Jefferson County Nature Center, and there's a big stone gate.
 
 [02:51:02] Art Bell:  
 Yeah,
@@ -2901,7 +2901,7 @@ Well, it also could have been pointed out, sir, that the tanks knocked down the 
 Well, all I'd like to say that Doc Dumbbell and and Charlie Chump, I'd like to see them experience the CS and see what they think and what they have to say about it after that. They'd have a different tune.
 
 [03:24:20] Art Bell:  
-A good ten minutes of solid inhaling.
+A good 10 minutes of solid inhaling.
 
 [03:24:23] Caller 35 (Mike):  
 Yes, sir. Oh, you couldn't last a good ten seconds of solid inhaling.

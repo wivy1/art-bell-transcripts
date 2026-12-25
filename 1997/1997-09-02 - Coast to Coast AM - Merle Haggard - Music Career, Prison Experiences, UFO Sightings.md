@@ -248,7 +248,7 @@ Oh, I know it's unbelievable. Well, to see it cool off. This is the coolest, I t
 Well, we're really burning up at this time of year out here, and as summer began very late, and it's ending very early.
 
 [00:25:11] Merle Haggard:  
-It's like we've vibrated out of our correct orbit. You know, they say the atomic clock is off something like eleven hours in the last ten years due to that vibration. That we've got to go on here.
+It's like we've vibrated out of our correct orbit. You know, they say the atomic clock is off something like 11 hours in the last ten years due to that vibration. That we've got to go on here.
 
 [00:25:26] Art Bell:  
 Well, there's something happening. There's no question. I'm just talk show host. You know, I wrote a book about it called The Quickening, and
@@ -308,7 +308,7 @@ Yeah.
 So you're right.
 
 [00:29:20] Merle Haggard:  
-Isn't there? Isn't is it rumored that there's a river the size of the Colorado River that runs like seven miles below the surface of the city of Las Vegas? Have you heard about that?
+Isn't there? Isn't is it rumored that there's a river the size of the Colorado River that runs like 7 miles below the surface of the city of Las Vegas? Have you heard about that?
 
 [00:29:33] Art Bell:  
 I've heard that rumor.
@@ -539,7 +539,7 @@ Well, I'll tell you what, I'm a pilot. I have a pilot's license. I've been a pil
 Sure.
 
 [00:56:38] Merle Haggard:  
-So, and in my half slumber, half state of slumber, I saw this light begin to fill the cockpit, and I thought, well, a car is going to pass us. And then I realized I was in an airplane. My son, or rather my nephew, was in the back seat, and he and I both turned around and we looked and we saw this enormous searchlight that just seemingly it was like upon us and then we realized that it wasn't even anywhere close yet. And for about ten minutes it came at us and then it just kind of seeming seemed to be about fifteen hundred feet above us. It shot over us at an enormous speed, and it's hard to see light when there's nothing for light to shine against. But the light was so bright we could see that light shining out into the darkness, but we couldn't tell what was behind it. It came directly over the top of the airplane.
+So, and in my half slumber, half state of slumber, I saw this light begin to fill the cockpit, and I thought, well, a car is going to pass us. And then I realized I was in an airplane. My son, or rather my nephew, was in the back seat, and he and I both turned around and we looked and we saw this enormous searchlight that just seemingly it was like upon us and then we realized that it wasn't even anywhere close yet. And for about 10 minutes it came at us and then it just kind of seeming seemed to be about fifteen hundred feet above us. It shot over us at an enormous speed, and it's hard to see light when there's nothing for light to shine against. But the light was so bright we could see that light shining out into the darkness, but we couldn't tell what was behind it. It came directly over the top of the airplane.
 
 [00:57:41] Art Bell:  
 Yeah, it couldn't have been another aircraft conventional.
@@ -863,7 +863,7 @@ I know the name, yes.
 Yeah, he was big disc jockey in Las Vegas for a long time. Just you know, there's a lot of years I'm sure that we could remember together. Have you been in Pahrump for a long time?
 
 [01:32:20] Art Bell:  
-Yeah, a long time now, over ten years.
+Yeah, a long time now, over 10 years.
 
 [01:32:23] Merle Haggard:  
 I went in a big circle from Redding, California. I took off to find me a place to live and somewhere in the desert. And I just I went by like Tombstone and then turned left and went back over into Phoenix and saw some unusual things out there and couldn't find any place that wasn't taken. There's somebody living everywhere out there, and but there's an eye that looks like a UFO that's sitting over on top of the mountain just outside of Tombstone, Arizona. It has, I understand, the capability of seeing 200 miles in all directions? Really, sitting up on top of this damn mountain over there, and I want to know what it is.
@@ -1082,7 +1082,7 @@ It gets better. It gets better. Yeah, Willie went ten ten days without eating. I
 Oof!
 
 [01:51:39] Merle Haggard:  
-And I'm telling you, your mind becomes so sharp, and your voice becomes so fine. And your ears become-you you hear things that so so much better, and your eyes, you see the leaves are more brilliantly. They look like they did when you were five years old, and things, everything changes, and when you go into a fast, and we recorded that album while we were taking while we were fasting, and he came in and woke me up after five days of being awake, you know, with him and doing this fast and everything. I'd laid down for thirty minutes. If you've ever been up for a long time and laid down for thirty minutes, you're really tired.
+And I'm telling you, your mind becomes so sharp, and your voice becomes so fine. And your ears become-you you hear things that so so much better, and your eyes, you see the leaves are more brilliantly. They look like they did when you were five years old, and things, everything changes, and when you go into a fast, and we recorded that album while we were taking while we were fasting, and he came in and woke me up after five days of being awake, you know, with him and doing this fast and everything. I'd laid down for 30 minutes. If you've ever been up for a long time and laid down for thirty minutes, you're really tired.
 
 [01:52:26] Art Bell:  
 Oh yes.
@@ -1847,7 +1847,7 @@ Thank you very much. I have an interesting offer. There's a lot about organized 
 I heard the interview.
 
 [02:42:40] Art Bell:  
-Oh, all right. He actually told me that contact me. I will get you down into the Vatican archives, seven miles of archives below the Vatican, in these catacombs. And that's to me, that's absolutely incredible. Things that he may know more than the president.
+Oh, all right. He actually told me that contact me. I will get you down into the Vatican archives, 7 miles of archives below the Vatican, in these catacombs. And that's to me, that's absolutely incredible. Things that he may know more than the president.
 
 [02:43:03] Merle Haggard:  
 Yeah, you know what I'm saying?

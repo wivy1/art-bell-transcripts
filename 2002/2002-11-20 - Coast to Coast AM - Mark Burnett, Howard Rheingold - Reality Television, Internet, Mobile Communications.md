@@ -17,7 +17,7 @@ Hello there. Thank you.
 It really is an honor to have you. I mean, I told you on the phone before the interview. My wife and I are really big time fans of both of these shows. The questions that I'm going to ask you tonight, I guess, are going to come from somebody who really watches the show and has serious questions. I love it. We love it. But let's go back. I heard you were once selling T-shirts in Venice or something. And it seems I just don't understand how somebody gets from T-shirts in Venice to where you are now. Is there a short way to say that?
 
 [00:02:55] Mark Burnett:  
-You know, just the American dream, really. Ah, I mean, I came to America with $600 in my pocket, and that was over twenty years ago, and I've only been doing this kind of television for just over ten years. So for ten years, I had to make a living and move my way through, trying to improve myself in America. And one of the things I did do along the way was selling T-shirts on Venice Beach and made a lot of money. Had a great time doing it.
+You know, just the American dream, really. Ah, I mean, I came to America with $600 in my pocket, and that was over twenty years ago, and I've only been doing this kind of television for just over 10 years. So for ten years, I had to make a living and move my way through, trying to improve myself in America. And one of the things I did do along the way was selling T-shirts on Venice Beach and made a lot of money. Had a great time doing it.
 
 [00:03:25] Art Bell:  
 Well, that's quite a trip. You're personally involved in extreme sports, right? I mean, so that's obviously one way you got there.
@@ -227,7 +227,7 @@ Very close. In Borneo, the one you mentioned, somebody failed to, you know, pay 
 I've heard it's on the way.
 
 [00:20:30] Mark Burnett:  
-Yes, and during that, a number of people have been in hospital with various tropical diseases following that that race. I mean, it's after Borneo race. I think we had three hundred people hospitalised with a form of leptospirosis, which is a jungle disease that comes out of some interaction with animal faeces in water.
+Yes, and during that, a number of people have been in hospital with various tropical diseases following that that race. I mean, it's after Borneo race. I think we had 300 people hospitalised with a form of leptospirosis, which is a jungle disease that comes out of some interaction with animal faeces in water.
 
 [00:20:54] Art Bell:  
 All right, hold it right there for a sec, Mark. We're at the half of the hour. From T-shirts to Survivor to Eco-Challenge. My guest is Mark Burnett. I'm Art Bell.
@@ -407,7 +407,7 @@ It wouldn't need to be summer. You know, it's the whole gold rush thing. So ther
 What about general locations around the world? Now you went to Africa. I can see sort of how you did that, but I guess you always have to worry about the areas themselves. For example, you really couldn't go anywhere in the Middle East right now. Wars are rumored and brewing, and there's trouble. And so that's like you got to x that out almost, don't you?
 
 [00:35:49] Mark Burnett:  
-Yeah, unfortunately, I was prepared. On 9/11, when that disaster happened, I, in fact, was in the middle of prepping for Survivor Arabia, and had fifty people working in Jordan, in a place called Wadi Rum on the Saudi border, where David Lean shot Lawrence of Arabia. And I couldn't get them out for over a week. There were no flights to America, especially out of the Middle East. And I had to cancel that project and went out and only had five and a half weeks to figure out where it would be instead. And that's when I chose the Marquesas. It normally takes eight months to find a location and choose it and do it. We had five and a half weeks, and we chose Marquesas and did it.
+Yeah, unfortunately, I was prepared. On 9/11, when that disaster happened, I, in fact, was in the middle of prepping for Survivor Arabia, and had 50 people working in Jordan, in a place called Wadi Rum on the Saudi border, where David Lean shot Lawrence of Arabia. And I couldn't get them out for over a week. There were no flights to America, especially out of the Middle East. And I had to cancel that project and went out and only had five and a half weeks to figure out where it would be instead. And that's when I chose the Marquesas. It normally takes eight months to find a location and choose it and do it. We had five and a half weeks, and we chose Marquesas and did it.
 
 [00:36:30] Art Bell:  
 You seem to have a propensity for going to that area of the world, and you certainly like islands, and it's not hard to see why, right?
@@ -541,7 +541,7 @@ That's a pretty significant chunk of the world's population in a pretty short pe
 It's the most of. It's probably the single biggest thing that's happened to the planet in some ways since I've been alive. Maybe long before that. I mean, just in the formation of the internet is staggering, isn't it, in its implication and size?
 
 [00:50:58] Howard Rheingold:  
-Well, if you think about it, it was not too many years ago. Let's say ten years ago, this was really just a few enthusiasts. A few, meaning maybe 100,000. Now we've got what about 10% of the human race are potentially all connected to each other.
+Well, if you think about it, it was not too many years ago. Let's say 10 years ago, this was really just a few enthusiasts. A few, meaning maybe 100,000. Now we've got what about 10% of the human race are potentially all connected to each other.
 
 [00:51:18] Art Bell:  
 Yes, and a lot of them actually have become addicted to it.
@@ -879,7 +879,7 @@ We may also stop that kind of research. Now, I believe that we have a technology
 Is the internet, Howard, an enemy of our government, or is our government? No, let me rephrase that. Is our government an enemy of the internet?
 
 [01:21:41] Howard Rheingold:  
-Well, I think it's a. I think another way of putting it is if the internet is controlled in a way that it has not before, will we see innovation springing up the way we have the last twenty years? You know, the PC as we know it was based on something that the Defense Department created and that IBM built.
+Well, I think it's a. I think another way of putting it is if the internet is controlled in a way that it has not before, will we see innovation springing up the way we have the last 20 years? You know, the PC as we know it was based on something that the Defense Department created and that IBM built.
 
 [01:22:04] Art Bell:  
 It's their monster.
@@ -1686,7 +1686,7 @@ I mean, this guy has a good point.
 Who's going to be the work ready force?
 
 [02:28:46] Art Bell:  
-Yeah, I've got a good question, Howard. Let me frame it this way. I've got a really good friend right now that works for a network. Well, his network's being absorbed by another network, and this other network is going to begin to use computers. And in doing so, they're going to replace six out of ten people. Ten people were doing the job. Now computers are going to do it, and there's only going to be four people. And you know what? Those four people are going to be mostly sitting watching computers.
+Yeah, I've got a good question, Howard. Let me frame it this way. I've got a really good friend right now that works for a network. Well, his network's being absorbed by another network, and this other network is going to begin to use computers. And in doing so, they're going to replace six out of ten people. 10 people were doing the job. Now computers are going to do it, and there's only going to be four people. And you know what? Those four people are going to be mostly sitting watching computers.
 
 [02:29:11] Caller 3 (Bob):  
 Are we going to have any jobs?

@@ -29,7 +29,7 @@ I will. Can you hold on?
 Well, I suppose. Why not?
 
 [00:12:48] Caller 1 (Jeremy):  
-Just like ten feet away. I'll be right back. Thanks.
+Just like 10 feet away. I'll be right back. Thanks.
 
 [00:12:49] Art Bell:  
 Supposed to have it close. Now, see, there's a lesson, folks. Have your radio close enough to you so that you can easily reach it. Okay. Very good.
@@ -521,7 +521,7 @@ And there was a low cloud cover. Excuse me, I'm a little nervous. I'm speaking f
 Yes.
 
 [00:37:23] Caller 10:  
-And the light to my right stops, and it's a helicopter, And your huge triangular shape with three lights underneath goes right underneath it. With the light shining, it's going about thirty. I would say like seem like thirty miles an hour.
+And the light to my right stops, and it's a helicopter, And your huge triangular shape with three lights underneath goes right underneath it. With the light shining, it's going about thirty. I would say like seem like 30 miles an hour.
 
 [00:37:41] Art Bell:  
 Very, very much like what I saw.
@@ -1097,7 +1097,7 @@ Yes.
 Now, it's a very interesting thing that the will has a certain freedom, and this speaks to something again that cannot be measured. But even someone who is perfectly possessed, there is an element of freedom in the will, so that he can go to a priest and say, "Look, I made a mistake. Please help me." So, but nevertheless, someone who willingly gives his will to Satan is obviously completely possessed by him, because complete possession implies the control of someone totally. And if you control the person's will totally, then you are, as it were, completely in the possession of the person who controls it. However, most people a complete. complete possession is not that usual. Usually, people are under attack, and they may be possessed or obsessed. And you know, it's a different situation than that sense of complete possession.
 
 [01:15:19] Art Bell:  
-All right, Father, hold it right there. Including being a physician and doing surgery for thirty years, and now a Catholic priest. I've got a very good friend who works for the Intel Corporation. I'm not going to give his last name, but I happen to wander out, and he sent me a fax. Now, many people have my fax number these days, but he faxed me. Don't know if I told you this, Rama, but I went to lunch with Malachi Martin when I was in New York on Intel business about a year before his death, I'm still amazed he took the time to talk. I sent him a fax and introduced myself. Mentioned I'd been a guest on your show, and he agreed to meet. Well, you might know who this is now. He was very gracious. I met him at his apartment. We went to a nice nearby restaurant on the Upper East Side where he lived. Then went back to his place afterward and helped him a bit with a computer problem. I asked him twice about the third secret over lunch, but he nicely deflected the question. Except he said it was very bad news. He spent a great deal of time talking about his displeasure with the local New York church hierarchy and how the current church had strayed from the old traditional mass. We'll ask about that in a moment. And I'll tell you, the phones here are absolutely going berserk. So obviously, there are many with questions. Maybe at the bottom of the hour, we'll try and start early on the phones. Father Coomaraswamy, I'm sorry, I have such a problem with your name, Coomaraswamy. Is that the correct way to say? That's
+All right, Father, hold it right there. Including being a physician and doing surgery for 30 years, and now a Catholic priest. I've got a very good friend who works for the Intel Corporation. I'm not going to give his last name, but I happen to wander out, and he sent me a fax. Now, many people have my fax number these days, but he faxed me. Don't know if I told you this, Rama, but I went to lunch with Malachi Martin when I was in New York on Intel business about a year before his death, I'm still amazed he took the time to talk. I sent him a fax and introduced myself. Mentioned I'd been a guest on your show, and he agreed to meet. Well, you might know who this is now. He was very gracious. I met him at his apartment. We went to a nice nearby restaurant on the Upper East Side where he lived. Then went back to his place afterward and helped him a bit with a computer problem. I asked him twice about the third secret over lunch, but he nicely deflected the question. Except he said it was very bad news. He spent a great deal of time talking about his displeasure with the local New York church hierarchy and how the current church had strayed from the old traditional mass. We'll ask about that in a moment. And I'll tell you, the phones here are absolutely going berserk. So obviously, there are many with questions. Maybe at the bottom of the hour, we'll try and start early on the phones. Father Coomaraswamy, I'm sorry, I have such a problem with your name, Coomaraswamy. Is that the correct way to say? That's
 
 [01:17:08] Rama P. Coomaraswamy:  
 Beautiful,
@@ -2260,7 +2260,7 @@ Thank you for taking my call.
 Sure.
 
 [02:19:27] Caller 27 (Lorene):  
-My son died November the 11th. He [unclear: choked to death] on a peanut butter sandwich and had a heart attack, and I want to know why some people have to suffer so much in this world. He was head injured when he was sixteen, and for twenty-two years he he tried to get back to where he was, but he never did. And he was just starting to turn around, and when this happened, and also, do do souls know when they're going to die? Because he was writing things like, " I hope the angels are coming down on me again tonight, and I'm going again to, I'm going real soon to see the good Lord."
+My son died November the 11th. He [unclear: choked to death] on a peanut butter sandwich and had a heart attack, and I want to know why some people have to suffer so much in this world. He was head injured when he was sixteen, and for 22 years he he tried to get back to where he was, but he never did. And he was just starting to turn around, and when this happened, and also, do do souls know when they're going to die? Because he was writing things like, " I hope the angels are coming down on me again tonight, and I'm going again to, I'm going real soon to see the good Lord."
 
 [02:20:04] Art Bell:  
 All right. Well, I guess the question on suffering is first, really.

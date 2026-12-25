@@ -299,7 +299,7 @@ Yeah, exactly.
 Anyway, how you know? I'm a big fan of solar power and wind power. As a matter of fact, at my homes in Nevada, I have completely independent. I'm powered by solar and wind. So I've been a fan for a long time, but I spent much more money on it than I should have. And perhaps you can sketch out for us whether it's becoming economically feasible now. I mean, at the time I did it wasn't. I just happened to have the money, and I wanted to do it. I wanted to see if I could do it, and indeed, I could. But you know, it was about seventy grand.
 
 [00:48:37] John C. Mankins:  
-Yeah, there has been just enormous progress for all sorts of renewable energy available today than where it was, even ten years ago. It's true for solar. It's true for wind. The big challenge or the dilemma in those earth based renewable energy technologies is that they're intermittent. They don't produce power constantly. And so we've had about five days worth of cloudy weather here in Northern Virginia where I am, and during those five days, if I'd if I had rooftop solar, which I don't happen to, I would have gotten no power. I'd have been shut down. So
+Yeah, there has been just enormous progress for all sorts of renewable energy available today than where it was, even 10 years ago. It's true for solar. It's true for wind. The big challenge or the dilemma in those earth based renewable energy technologies is that they're intermittent. They don't produce power constantly. And so we've had about five days worth of cloudy weather here in Northern Virginia where I am, and during those five days, if I'd if I had rooftop solar, which I don't happen to, I would have gotten no power. I'd have been shut down. So
 
 [00:49:17] Art Bell:  
 That, of course, I - in my case, for example, I had large banks of telephone company type sealed gel cell batteries for that kind of thing. So-
@@ -347,7 +347,7 @@ You'd have to have some way of persuading it that you were a legitimate customer
 Oh, good point. All right, what are the economics of it? In other words, for example, how much would it cost to put up? How much power do you speculate or do you know that it could deliver to Earth on a regular basis? What's the deal?
 
 [00:53:40] John C. Mankins:  
-So the answer is kind of a moving target. If you tried to do it thirty years ago, when these ideas were first looked at, the answer would have been hundreds of billions of dollars to get to the first watt, which would be just outrageously expensive. These days, it's not nearly so much. It's going to depend on the on production and things like that. But it's probably I would say within ten or twenty years, it could be cost competitive with energy that's say on the high end of the current market. High end is like ten to twenty cents a kilowatt hour.
+So the answer is kind of a moving target. If you tried to do it 30 years ago, when these ideas were first looked at, the answer would have been hundreds of billions of dollars to get to the first watt, which would be just outrageously expensive. These days, it's not nearly so much. It's going to depend on the on production and things like that. But it's probably I would say within ten or twenty years, it could be cost competitive with energy that's say on the high end of the current market. High end is like ten to twenty cents a kilowatt hour.
 
 [00:54:20] Art Bell:  
 Right.

@@ -455,7 +455,7 @@ Okay. The amount of radiation that you have in space.
 Yes.
 
 [00:26:28] Wayne Green:  
-From the solar flares, according to the scientific estimates, once you get outside of the Van Allen belt, right, it takes about six feet of lead to protect you from that, to so that you can stay alive.
+From the solar flares, according to the scientific estimates, once you get outside of the Van Allen belt, right, it takes about 6 feet of lead to protect you from that, to so that you can stay alive.
 
 [00:26:46] Art Bell:  
 Ah, to keep you from getting a fatal dose.
@@ -1121,7 +1121,7 @@ So there aren't any parts.
 Even in the military, when people go through military tech schools, I can tell you right now, they're module replacers, is what they are.
 
 [00:57:03] Wayne Green:  
-Exactly. No, the electronic technician that we knew fifty years ago is gone.
+Exactly. No, the electronic technician that we knew 50 years ago is gone.
 
 [00:57:12] Art Bell:  
 Yeah, gone forever.
@@ -2621,7 +2621,7 @@ Why is what? Music so negative? I agree with that comment. Why is it? It may be 
 Yeah, like Marilyn Manson. People are very destructive.
 
 [02:06:41] Wayne Green:  
-But these things don't. These things don't last. The things that we thought were bad fifty years ago have not lasted. The things that we thought were bad thirty years ago have not lasted.
+But these things don't. These things don't last. The things that we thought were bad 50 years ago have not lasted. The things that we thought were bad 30 years ago have not lasted.
 
 [02:06:54] Caller 7:  
 I don't see any band that's going to touch people the way the Beatles did, or some major force of good.

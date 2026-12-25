@@ -524,7 +524,7 @@ It was a real pleasure indeed. The rocket guy is coming up next.
 Coming up in a moment, I may have on the phone the man, the first private man in the world to launch himself into orbit from his backyard. His name is Brian Walker. They call him the Rocket Guy. And all I can say is this: you've got to get to my website right now. It's `artbell.com`. That's `A-R-T-B-E-L-L.com`. Go to program tonight's guest info, and all you do is click before below the name Brian Walker where it says related info, project photos from Brian Walker, and he's provided two pages of wonderful layout by the way that Keith has done for me of a project that looks like it's getting there, maybe almost done. This man is going to try and launch himself into space. In a moment, I'll tell you all about it.
 
 [00:45:00] Art Bell:  
-Here we go. This article appeared in the New York Post, and the moment I saw it, I thought Brian is for me for sure. Let me read it to you. Dateline Bend, Oregon. Self taught rocket scientist Brian Walker plans to shoot himself into space this fall in a $250,000 rocket that he built in his backyard. For the past two years, Rocket Guy, as he's known locally, has been constructing Earthstar One, the rocket that he hopes will carry him to the edge of space and then bring him back to Earth alive. Quote: "My whole mission is to show what a person can do on his own," says Walker, 44, self-made millionaire who's invented dozens of mass-market toys for children, a college dropout who attended just two semesters rather of engineering school. Walker will be staking his life on how well he's been able to teach himself rocket science. The launch will be from a 200-foot tower in a dry lake bed in central Oregon. If all goes as planned, steam rockets-that's steam rockets and twelve Earthstar One motors will generate 12,000 pounds of thrust at liftoff, and in fifteen seconds, it and Brian should be out of sight. For the next 85 seconds, pure hydrogen peroxide will pour out of a giant fuel tank and over a silver screen, creating a violent chemical reaction that will push the rocket upward at four times the speed of sound-about 2,200 miles per hour. Can you imagine that? At an altitude then of about 30 miles, the fuel tank will detach and parachute back to Earth, hopefully to be used again. Momentum will carry Walker and his capsule up to 32 miles, where he will indeed experience several moments of weightlessness, and then begin to fall back toward Earth. During reentry, a giant airbag will deploy to slow the descent. Once the capsule slows, a massive parachute will then open, and Walker expects to drift down to the lake bed. According to his plans, a pickup truck will be waiting to drive him to a group of bleachers where fans and 12 Hooters bar girls will then pour champagne all over him. Walker shrugs off any talk of danger. He says, "If I die, I die. I'd rather die trying this than spend the next 40 years bitter. I never made the attempt." The only glitch could be the FAA, which has demanded apparently that Walker produce a flight plan and details of his rocket design before it issues a permit for his launch. But Walker says if they don't grant me permission to launch, I'll just take the whole thing to the border, cross the border into Mexico. So there you have it. And again, one more time, I remind you as we begin this interview that Mr. Walker's photographs, very impressive indeed, are on my website right now at `artbell.com`. You've really got to see this. Trust me. Go to `artbell.com`. Go to program. Last time I'm telling you tonight's guest info, and right below Brian Walker's name. Click on related info, project photos from Brian Walker. We'll talk about the photos as we go. Now, having said all that, here, ladies and gentlemen, is Brian Walker. And my first question for you is: Have you lost your mind?
+Here we go. This article appeared in the New York Post, and the moment I saw it, I thought Brian is for me for sure. Let me read it to you. Dateline Bend, Oregon. Self taught rocket scientist Brian Walker plans to shoot himself into space this fall in a $250,000 rocket that he built in his backyard. For the past two years, Rocket Guy, as he's known locally, has been constructing Earthstar One, the rocket that he hopes will carry him to the edge of space and then bring him back to Earth alive. Quote: "My whole mission is to show what a person can do on his own," says Walker, 44, self-made millionaire who's invented dozens of mass-market toys for children, a college dropout who attended just two semesters rather of engineering school. Walker will be staking his life on how well he's been able to teach himself rocket science. The launch will be from a 200-foot tower in a dry lake bed in central Oregon. If all goes as planned, steam rockets-that's steam rockets and twelve Earthstar One motors will generate 12,000 pounds of thrust at liftoff, and in 15 seconds, it and Brian should be out of sight. For the next 85 seconds, pure hydrogen peroxide will pour out of a giant fuel tank and over a silver screen, creating a violent chemical reaction that will push the rocket upward at four times the speed of sound-about 2,200 miles per hour. Can you imagine that? At an altitude then of about 30 miles, the fuel tank will detach and parachute back to Earth, hopefully to be used again. Momentum will carry Walker and his capsule up to 32 miles, where he will indeed experience several moments of weightlessness, and then begin to fall back toward Earth. During reentry, a giant airbag will deploy to slow the descent. Once the capsule slows, a massive parachute will then open, and Walker expects to drift down to the lake bed. According to his plans, a pickup truck will be waiting to drive him to a group of bleachers where fans and 12 Hooters bar girls will then pour champagne all over him. Walker shrugs off any talk of danger. He says, "If I die, I die. I'd rather die trying this than spend the next 40 years bitter. I never made the attempt." The only glitch could be the FAA, which has demanded apparently that Walker produce a flight plan and details of his rocket design before it issues a permit for his launch. But Walker says if they don't grant me permission to launch, I'll just take the whole thing to the border, cross the border into Mexico. So there you have it. And again, one more time, I remind you as we begin this interview that Mr. Walker's photographs, very impressive indeed, are on my website right now at `artbell.com`. You've really got to see this. Trust me. Go to `artbell.com`. Go to program. Last time I'm telling you tonight's guest info, and right below Brian Walker's name. Click on related info, project photos from Brian Walker. We'll talk about the photos as we go. Now, having said all that, here, ladies and gentlemen, is Brian Walker. And my first question for you is: Have you lost your mind?
 
 [00:48:57] Brian Walker:  
 I think so. Have you found one?
@@ -581,7 +581,7 @@ That was like part of a small slice, which might be considered a practical side,
 So, when did you get the scheme of going into space? I mean, when did this dawn on you?
 
 [00:51:24] Brian Walker:  
-Oh, this is this has been, you know, my earliest memories as a child, going back to you know the five six seven age bracket was the beginning of the space program and to me the idea of sitting on top of one of those rockets the Mercurys, the Geminis, the Apollo, and blasting into space was just the greatest thing you could do. And I wanted to be an astronaut but I'd say by the time I had reached oh the eight nine year old age bracket I just kind of had the sneaking suspicion that I was never going to get selected because when you looked at the astronauts that they were picking in those days, they were career military. They were top of the top of the top, and I don't know, I just had some inner voice saying, "You'll never get there that way." And I thought that I would just simply go up and build my own rocket. So this has been a dream. It's been kind of, you know, in the background of my life for as far back as I can recall. And because of that, I've always had a passion for the space program, watching the new developments in the aerospace and aviation fields. And I've kind of watched what's been developed over the past forty years, and you know, pick the things I like and discard the things I don't like and apply them to what I'm trying to accomplish.
+Oh, this is this has been, you know, my earliest memories as a child, going back to you know the five six seven age bracket was the beginning of the space program and to me the idea of sitting on top of one of those rockets the Mercurys, the Geminis, the Apollo, and blasting into space was just the greatest thing you could do. And I wanted to be an astronaut but I'd say by the time I had reached oh the eight nine year old age bracket I just kind of had the sneaking suspicion that I was never going to get selected because when you looked at the astronauts that they were picking in those days, they were career military. They were top of the top of the top, and I don't know, I just had some inner voice saying, "You'll never get there that way." And I thought that I would just simply go up and build my own rocket. So this has been a dream. It's been kind of, you know, in the background of my life for as far back as I can recall. And because of that, I've always had a passion for the space program, watching the new developments in the aerospace and aviation fields. And I've kind of watched what's been developed over the past 40 years, and you know, pick the things I like and discard the things I don't like and apply them to what I'm trying to accomplish.
 
 [00:52:44] Art Bell:  
 Cherry picking.
@@ -689,7 +689,7 @@ And exactly the same thing. Except I've got four of these around the fuel tank, 
 How big is your rocket? How tall is your rocket going to be?
 
 [00:59:10] Brian Walker:  
-The capsule that I sit in is about ten feet long.
+The capsule that I sit in is about 10 feet long.
 
 [00:59:13] Art Bell:  
 No, that's the capsule, but I meant the entire thing at launch.
@@ -704,10 +704,10 @@ Oh, I see.
 Totally, it stands about 26 feet tall.
 
 [00:59:22] Art Bell:  
-Twenty-six feet tall.
+26 feet tall.
 
 [00:59:24] Brian Walker:  
-And so ten feet of that is in the capsule, and the rest is in the fuel tank and the engine assembly.
+And so 10 feet of that is in the capsule, and the rest is in the fuel tank and the engine assembly.
 
 [00:59:30] Art Bell:  
 And you, of course, are going to be up at the very top.
@@ -1937,7 +1937,7 @@ Well, if I went up and knocked on the door of the International Space Station wi
 Well, I mean, they did the rough equivalent of that, and what did it cost them?
 
 [02:06:56] Brian Walker:  
-Well, of course, what cost them? It cost them because no one had ever done it before, and they were making the whole thing up. They were inventing it all. I've had a very nice little gift to me in the form of being able to review the past fifty years of the space program and learning from their mistakes. So I'm not really inventing anything here. I'm borrowing technologies that have already been proven. As a matter of fact, if you've ever seen the rocket belt fly, the guy you know at the Olympics and TV commercials and Lost in Space.
+Well, of course, what cost them? It cost them because no one had ever done it before, and they were making the whole thing up. They were inventing it all. I've had a very nice little gift to me in the form of being able to review the past 50 years of the space program and learning from their mistakes. So I'm not really inventing anything here. I'm borrowing technologies that have already been proven. As a matter of fact, if you've ever seen the rocket belt fly, the guy you know at the Olympics and TV commercials and Lost in Space.
 
 [02:07:30] Art Bell:  
 Oh yes.
@@ -2033,7 +2033,7 @@ That's a good point.
 And there's some good points there.
 
 [02:12:42] Art Bell:  
-It could it sort of turn into a well, what could it turn into? Back east, oh, thirty years ago, Woodstock. Yeah, another sort of a Western Woodstock.
+It could it sort of turn into a well, what could it turn into? Back east, oh, 30 years ago, Woodstock. Yeah, another sort of a Western Woodstock.
 
 [02:12:54] Brian Walker:  
 Yeah, I could. I doubt it would be. I'm not going to have the headliners. Although I'd love to get the Moody Blues to come play for my after launch party.
@@ -2237,7 +2237,7 @@ Oh, you know what? There again, these are some of the details that I myself know
 Right.
 
 [02:19:02] Brian Walker:  
-And so when it gets closer to that time, then that's when I'll start focusing on that. But I know it's possible. I mean, we're talking about line of sight radio communication for thirty-five miles.
+And so when it gets closer to that time, then that's when I'll start focusing on that. But I know it's possible. I mean, we're talking about line of sight radio communication for 35 miles.
 
 [02:19:14] Art Bell:  
 Sure, sure.
@@ -2312,7 +2312,7 @@ It'd be a very disappointed crowd. I mean,
 Oh yeah,
 
 [02:22:58] Art Bell:  
-Two hundred thousand people there. Something.
+200,000 people there. Something.
 
 [02:23:00] Brian Walker:  
 I would hope that by time it's standing up, ready to go, that I wouldn't be making the decision at that exact moment.
@@ -2921,7 +2921,7 @@ Hi. My name is Bill, and I'm listening to you on KFI AM 640 radio in Los Angeles
 The big one, yes, sir.
 
 [02:54:43] Caller 15 (Bill):  
-Yes. And I'm a special effects artist in Hollywood, and I've been in it for about thirty-three years. And I've done propulsion projects before, and I may have crossed paths with somebody that Brian might be working with. I'm not really quite sure. Brian, are you working with a David Gibbel by chance?
+Yes. And I'm a special effects artist in Hollywood, and I've been in it for about 33 years. And I've done propulsion projects before, and I may have crossed paths with somebody that Brian might be working with. I'm not really quite sure. Brian, are you working with a David Gibbel by chance?
 
 [02:55:02] Brian Walker:  
 No, that name does not ring a bell.

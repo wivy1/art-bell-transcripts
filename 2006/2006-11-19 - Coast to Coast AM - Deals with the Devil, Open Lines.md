@@ -294,7 +294,7 @@ Well, if you Google the word, you can track down my web page and check it out.
 Oh, you have a website on it. All right.
 
 [00:51:02] Caller 8 (Charles):  
-Yeah, it's called `microlaunchers.com`. The idea is to do with space access what happened with the computer. Today's technology now permits. There's a couple of people who are building little RC model airplanes that weigh less than one gram total. In other words, the parts and techniques to make things that are really small is now readily available, and complete spacecraft with diode laser communication to relay data down to Earth is possible now and has been for about ten years. And these things can be built and flown by the hundreds at very very low cost.
+Yeah, it's called `microlaunchers.com`. The idea is to do with space access what happened with the computer. Today's technology now permits. There's a couple of people who are building little RC model airplanes that weigh less than one gram total. In other words, the parts and techniques to make things that are really small is now readily available, and complete spacecraft with diode laser communication to relay data down to Earth is possible now and has been for about 10 years. And these things can be built and flown by the hundreds at very very low cost.
 
 [00:51:39] Art Bell:  
 Well, how? Right. Okay. They're all small. How do you get them together to do something large?

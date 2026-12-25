@@ -2329,7 +2329,7 @@ And it was in regards to the triangles, the flying triangles like the one you sa
 Yes.
 
 [02:52:02] Caller 24 (John):  
-Yeah, and he said he gave a little description because he was at Area 51. I think it was Area 51 for about ten days. He was an electronics expert.
+Yeah, and he said he gave a little description because he was at Area 51. I think it was Area 51 for about 10 days. He was an electronics expert.
 
 [02:52:13] Art Bell:  
 Right.

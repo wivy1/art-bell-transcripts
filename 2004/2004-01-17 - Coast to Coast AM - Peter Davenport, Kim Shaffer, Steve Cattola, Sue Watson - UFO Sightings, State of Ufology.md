@@ -429,7 +429,7 @@ Yes, and clear in my binoculars, you know, I could see it very well. In fact, wh
 Any way you could make a guess as to the physical size compared to say an airplane, you know, like a commercial jet a 727, whatever.
 
 [00:33:30] Steve Cattola:  
-Yeah, the problem with that is that by not having any grasp of what this thing really was like, you know, I mean, if it were a 747 flying by, you could say, well, it's three miles away or it's ten miles away or something like that.
+Yeah, the problem with that is that by not having any grasp of what this thing really was like, you know, I mean, if it were a 747 flying by, you could say, well, it's 3 miles away or it's 10 miles away or something like that.
 
 [00:33:44] Art Bell:  
 That's a good point.

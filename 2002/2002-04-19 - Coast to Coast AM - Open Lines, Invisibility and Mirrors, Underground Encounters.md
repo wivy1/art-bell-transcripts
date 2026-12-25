@@ -2742,7 +2742,7 @@ How how deep did you go?
 We could go two miles, excess miles. You're pretty much pushing it. This particular instant, I wanted to tell you about was about a mile.
 
 [02:47:40] Art Bell:  
-So you're saying you could go over ten thousand feet?
+So you're saying you could go over 10,000 feet?
 
 [02:47:43] Caller 31 (Mark):  
 Yes.
@@ -3075,7 +3075,7 @@ Sure.
 Stand by for just a moment. This one I can't let go of. We'll be Plus, you must pay shipping and handling, perhaps no small matter, because it's a very large telescope. I suggest you look on the web, see it for yourself. Seeing is believing. They're at `forthenightsky.com`. That's f-o-r the `nightsky.com`. `forthenightsky.com`. Take a look at this: deep space star clusters, the rings of Saturn, the five planets now aligning. All of it is right there in your hand. What amazing sights to see if you have one! And this deal is not going to be around very much longer. The number is 1-877-447-4847. It's Hardin Optical up on the coast of Oregon doing this for everybody. One eight 1-877-447-4847. here we go again. A Marine captain, welcome back, sir. Well, now ex-Marine captain.
 
 [03:11:26] Caller 31 (Mark):  
-Well, actually, ex-Lieutenant Colonel. I did a little better the last ten years, but. All
+Well, actually, ex-Lieutenant Colonel. I did a little better the last 10 years, but. All
 
 [03:11:31] Caller 31 (Mark):  
 Right,
@@ -3449,7 +3449,7 @@ Great! Right next door.
 Yeah.
 
 [03:33:35] Caller 33:  
-And so she ducks behind the pool, and I'm standing up, facing the guy. He's probably, oh, maybe, at that point, maybe twenty feet away. So I walk. I figure, you know, where he sees me, you know. So I walk up within four feet of the guy, and and I say hello to him. You know, I'll just say his name is Bob. I said hi, Bob, and he looks right through me, like, and he looks around, and he and he and nothing. He doesn't see me.
+And so she ducks behind the pool, and I'm standing up, facing the guy. He's probably, oh, maybe, at that point, maybe 20 feet away. So I walk. I figure, you know, where he sees me, you know. So I walk up within 4 feet of the guy, and and I say hello to him. You know, I'll just say his name is Bob. I said hi, Bob, and he looks right through me, like, and he looks around, and he and he and nothing. He doesn't see me.
 
 [03:34:03] Art Bell:  
 This may have been angelic intervention.

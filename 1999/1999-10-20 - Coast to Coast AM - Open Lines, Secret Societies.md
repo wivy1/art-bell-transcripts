@@ -2675,13 +2675,13 @@ Well, I was.
 You were a member.
 
 [02:01:51] Caller 21:  
-I was a member of the Solar Temple, but thank God I wasn't there at that time. I was living in San Jose, California, and sort of got involved with the Solar Temple. Flew to Canada, about an hour out of Montreal. Actually picked up at the airport by some people, and taken to an incredible house outside of Montreal, and spent ten days with them with Luc Jouret, which was.
+I was a member of the Solar Temple, but thank God I wasn't there at that time. I was living in San Jose, California, and sort of got involved with the Solar Temple. Flew to Canada, about an hour out of Montreal. Actually picked up at the airport by some people, and taken to an incredible house outside of Montreal, and spent 10 days with them with Luc Jouret, which was.
 
 [02:02:23] Art Bell:  
 May I back you up just a little bit. What compelled you to become interested in and approach the Solar Temple?
 
 [02:02:29] Caller 21:  
-I was invited to attend a presentation about the Templars at actually a Unity Church in San Jose, and you know they were they said they were a an organization, you know if you go all the way back to medieval times we know who the Templars were, but they're saying that the Templars there've been resurgences of Templar activity over the centuries, and that this Templar organization was an organization that would be helping people on Earth to kind of transform their lives, getting ready for the new millennium. In other words, doing good work, you know, good work for people and helping people kind of change their lives and do good things. Yeah, it was very kind of an interesting ten days.
+I was invited to attend a presentation about the Templars at actually a Unity Church in San Jose, and you know they were they said they were a an organization, you know if you go all the way back to medieval times we know who the Templars were, but they're saying that the Templars there've been resurgences of Templar activity over the centuries, and that this Templar organization was an organization that would be helping people on Earth to kind of transform their lives, getting ready for the new millennium. In other words, doing good work, you know, good work for people and helping people kind of change their lives and do good things. Yeah, it was very kind of an interesting 10 days.
 
 [02:03:26] Art Bell:  
 So that was the front. Obviously, I mean, that was the front.

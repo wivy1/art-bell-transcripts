@@ -2726,7 +2726,7 @@ Yes, and that it would be least impact on religion. It is not just a study, by t
 Have you seen it?
 
 [03:30:00] Caller 26 (David):  
-I have not seen it yet. I'm a ufologist. I have been for the past ten years.
+I have not seen it yet. I'm a ufologist. I have been for the past 10 years.
 
 [03:30:04] Art Bell:  
 So at this point, then it's just a rumor.

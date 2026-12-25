@@ -14,7 +14,7 @@ Thank you, Art.
 I'm really glad to have you. Now, as I said on the air a minute ago, I began getting all seeing all these internet messages about contrails sickening Americans. What do you know about all of this?
 
 [00:02:38] William Thomas:  
-I know that this story has literally taken over my life since I broke it for the Environment News Service about ten days ago.
+I know that this story has literally taken over my life since I broke it for the Environment News Service about 10 days ago.
 
 [00:02:45] Art Bell:  
 You broke this story.
@@ -62,7 +62,7 @@ You have it exactly right. And to be more accurate, it's best to drop the contra
 Good Lord, man! Let's back up a little bit, William. How did you get onto this story? Do you mind? Like to know?
 
 [00:07:50] William Thomas:  
-No, I don't mind. But I might mind if this continues to dominate my life. As I said about ten days ago, my editor, Sunny Lewis, at the Environment News Service out in Nevada, who I've been working for since I sent dispatches from Kuwait after the Gulf War.
+No, I don't mind. But I might mind if this continues to dominate my life. As I said about 10 days ago, my editor, Sunny Lewis, at the Environment News Service out in Nevada, who I've been working for since I sent dispatches from Kuwait after the Gulf War.
 
 [00:08:07] Art Bell:  
 That's where I am, by the way, in Nevada.

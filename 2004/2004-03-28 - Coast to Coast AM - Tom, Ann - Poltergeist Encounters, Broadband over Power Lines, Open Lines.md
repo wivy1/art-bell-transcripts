@@ -956,7 +956,7 @@ I love that poltergeist story, and that's really happening right now.
 Well, yeah, yeah. I mean, you know, there was a guy, another guy, I flat out believed. Period. It's going on. It's happening. That's pretty interesting.
 
 [01:02:51] Caller 5:  
-Very interesting. I had very weird happening when I was in the military thirty years ago, and I was in-I guess I was-in a haunted room in a barracks, and didn't realize it until I you know finally things got so bad that my roommate, another woman, had walked in, saw a look on my face, and asked what was wrong, and I told her and
+Very interesting. I had very weird happening when I was in the military 30 years ago, and I was in-I guess I was-in a haunted room in a barracks, and didn't realize it until I you know finally things got so bad that my roommate, another woman, had walked in, saw a look on my face, and asked what was wrong, and I told her and
 
 [01:03:25] Art Bell:  
 Well what was happening?
@@ -1454,7 +1454,7 @@ Yeah.
 They couldn't identify the DNA. Now you've got my attention, my friend. You've got my attention. They couldn't identify the DNA. You mean even as human or animal or anything?
 
 [01:30:46] Caller 10 (Aaron):  
-No, it was just a blood pile, maybe about four inches long, five inches wide.
+No, it was just a blood pile, maybe about 4 inches long, five inches wide.
 
 [01:30:52] Art Bell:  
 Uh-huh.
@@ -1496,7 +1496,7 @@ Correct.
 That something was there. That that much blood. I mean, right. How much blood would you have estimated that to be?
 
 [01:32:10] Caller 10 (Aaron):  
-Well, like I said, it was about four inches long and about five inches wide and about an inch thick.
+Well, like I said, it was about 4 inches long and about 5 inches wide and about an inch thick.
 
 [01:32:15] Art Bell:  
 That's quite a bit of blood.
@@ -1990,7 +1990,7 @@ That's something I'm very interested in doing.
 Yes.
 
 [01:55:11] Caller 16 (John):  
-But I haven't seen too many strange things in my life. However, the one strange thing I believe I've seen has to do with this power plant. It took place maybe around ten years ago, and I was coming back from downtown Toronto into my small town, and I'm driving on the 401, on the highway, and I notice a small cloud just over the power plant.
+But I haven't seen too many strange things in my life. However, the one strange thing I believe I've seen has to do with this power plant. It took place maybe around 10 years ago, and I was coming back from downtown Toronto into my small town, and I'm driving on the 401, on the highway, and I notice a small cloud just over the power plant.
 
 [01:55:36] Art Bell:  
 Oh,
@@ -2635,7 +2635,7 @@ How long? How long has this been going on?
 For about the last ten years.
 
 [02:25:58] Art Bell:  
-For ten years. I wonder how.
+For 10 years. I wonder how.
 
 [02:26:06] Caller 26:  
 I would like to hear a show about it.

@@ -85,7 +85,7 @@ In one case that Dr. Soto investigated, of a Doberman Pinscher female dog, the c
 When they say large, how large?
 
 [00:11:57] Linda Moulton Howe:  
-He said approximately three feet.
+He said approximately 3 feet.
 
 [00:12:00] Art Bell:  
 That's a big bat.

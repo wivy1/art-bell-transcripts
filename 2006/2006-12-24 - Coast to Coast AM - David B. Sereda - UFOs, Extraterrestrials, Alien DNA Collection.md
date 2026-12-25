@@ -1191,7 +1191,7 @@ Good morning,
 Merry Christmas,
 
 [02:23:15] Caller 16 (April):  
-David. I saw a mothership, and I know you were talking about them being about ten miles wide. It was, and we're talking about how our Earth is being destroyed. This ship actually flew over early in the morning and stole the water out of the mountains.
+David. I saw a mothership, and I know you were talking about them being about 10 miles wide. It was, and we're talking about how our Earth is being destroyed. This ship actually flew over early in the morning and stole the water out of the mountains.
 
 [02:23:36] David B. Sereda:  
 Wow!

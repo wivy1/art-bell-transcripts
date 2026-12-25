@@ -170,7 +170,7 @@ This is Douglas calling from Cedar Rapids, Iowa. Yes. WMT 600.
 Yes, sir.
 
 [00:30:02] Caller 3 (Douglas):  
-And I had a comment to make on SETI. I know Ray Kramer. He used to be an engineering professor at Ohio State University for over thirty-five years, and he was working on an equation that you could communicate on gravity waves 16 times faster than the speed of light.
+And I had a comment to make on SETI. I know Ray Kramer. He used to be an engineering professor at Ohio State University for over 35 years, and he was working on an equation that you could communicate on gravity waves 16 times faster than the speed of light.
 
 [00:30:29] Art Bell:  
 And the trouble with that scheme is that the people that I've asked recently have said that gravity travels at the speed of light.
@@ -542,7 +542,7 @@ Well, you know, I've listened to UFO cases all my life, and I've listened to peo
 It does all of that.
 
 [01:02:38] Caller 10 (Jim):  
-Yeah, it puts a new sense of you know. You kind of get revigorated with it. You kind of get excited that you know, hey, there's something going on here because I saw a machine that did something I've never seen a machine do and fly silently and effortlessly over the top of me. As I stood under a B-58 Hustler, one of the air shows, and that thing rattled the ground five miles before it got to you, and ten miles when it passed you. And this thing just flew over the top of us just as quietly and effortlessly as can be.
+Yeah, it puts a new sense of you know. You kind of get revigorated with it. You kind of get excited that you know, hey, there's something going on here because I saw a machine that did something I've never seen a machine do and fly silently and effortlessly over the top of me. As I stood under a B-58 Hustler, one of the air shows, and that thing rattled the ground 5 miles before it got to you, and 10 miles when it passed you. And this thing just flew over the top of us just as quietly and effortlessly as can be.
 
 [01:03:13] Art Bell:  
 Same as one I saw.
@@ -764,7 +764,7 @@ It is the distinction between active and passive is sort of blurry, as you sugge
 Yeah.
 
 [01:35:31] Peter Davenport:  
-But in this case, it is a bistatic or multistatic radar in the sense that the transmitters and receivers are not necessarily located at the same location. They're in different locations, and there are multiple receivers that detect the reflected signal from a single reflection point in orbit. And what the Navy does with this facility essentially is keep track of everything that orbits the planet, satellites, astronauts' gloves, you name it. They can detect it, and the signal that they broadcast is so strong, and presumably their receivers so sensitive that it is reputed that the Navy can detect a target approximately the size of a grapefruit that is out a distance of 15,000 nautical miles above the surface of the planet Earth. In other words, they can detect an object the size of a grapefruit at a distance equal to two times the diameter of the planet Earth, so you know this is a very effective system, and the Navy has to do that because we cannot afford to allow somebody to slip something in to American airspace. It could be a piece of discarded space debris, but then again, it could be some kind of grievous weapon that we don't want penetrating our airspace. So the Navy has been using this system for at least thirty years that I can account for. It may go back even four decades, and it is what tells me that the U.S. government, if these things that we call UFOs are real, these things that you and I have been talking about with countless witnesses now for nine and almost a decade, if the government knows that they are real, it is because they have hardware like the fence that allows them to detect these objects on a regular basis.
+But in this case, it is a bistatic or multistatic radar in the sense that the transmitters and receivers are not necessarily located at the same location. They're in different locations, and there are multiple receivers that detect the reflected signal from a single reflection point in orbit. And what the Navy does with this facility essentially is keep track of everything that orbits the planet, satellites, astronauts' gloves, you name it. They can detect it, and the signal that they broadcast is so strong, and presumably their receivers so sensitive that it is reputed that the Navy can detect a target approximately the size of a grapefruit that is out a distance of 15,000 nautical miles above the surface of the planet Earth. In other words, they can detect an object the size of a grapefruit at a distance equal to two times the diameter of the planet Earth, so you know this is a very effective system, and the Navy has to do that because we cannot afford to allow somebody to slip something in to American airspace. It could be a piece of discarded space debris, but then again, it could be some kind of grievous weapon that we don't want penetrating our airspace. So the Navy has been using this system for at least 30 years that I can account for. It may go back even four decades, and it is what tells me that the U.S. government, if these things that we call UFOs are real, these things that you and I have been talking about with countless witnesses now for nine and almost a decade, if the government knows that they are real, it is because they have hardware like the fence that allows them to detect these objects on a regular basis.
 
 [01:37:44] Art Bell:  
 So they have to know. They have to know. That's all there is to it. They have to know.
@@ -1178,7 +1178,7 @@ But it underscores how relatively few stations we need to cover the entire conti
 An interesting Fast Blast actually inquires whether, for example, you might utilize the kind of processing capability that SETI at Home, utilizes. In other words, to get so much processing capability, you farm it out.
 
 [02:23:39] Peter Davenport:  
-Yes, that is a possibility. In fact, I just responded to perhaps the same source of that query. It is a very, very good idea. But what we would like to be able to do is process the information coming into our antennas on a real time basis, so that when something streaks across the sky, we are looking at it right away on our instrumentation. We don't have to farm it out to a hundred people who are on vacation with computers, having to wait for them to get back from vacation to return the processed data.
+Yes, that is a possibility. In fact, I just responded to perhaps the same source of that query. It is a very, very good idea. But what we would like to be able to do is process the information coming into our antennas on a real time basis, so that when something streaks across the sky, we are looking at it right away on our instrumentation. We don't have to farm it out to 100 people who are on vacation with computers, having to wait for them to get back from vacation to return the processed data.
 
 [02:24:12] Art Bell:  
 Gotcha.

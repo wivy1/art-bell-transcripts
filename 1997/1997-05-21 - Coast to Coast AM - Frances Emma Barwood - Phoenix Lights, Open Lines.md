@@ -626,7 +626,7 @@ It was quite a ways from us, but if I had to guess. put it this way: it scared t
 Actually, guess at two things: how high in the sky did it seem? If you had to guess about that,
 
 [00:47:27] Caller 1:  
-I'd guess probably about about three thousand feet up in the air.
+I'd guess probably about about 3,000 feet up in the air.
 
 [00:47:31] Art Bell:  
 Three thousand feet.
@@ -1242,7 +1242,7 @@ Never heard a word.
 Nary a word, huh?
 
 [01:20:03] Caller 9 (Phyllis):  
-No, and there was one more light. Wait, there was a brightness, odd. There was one clear down over Bellingham. They all they were there for about twenty minutes, and silently they all zoomed more or less sideways due south, and they were just gone.
+No, and there was one more light. Wait, there was a brightness, odd. There was one clear down over Bellingham. They all they were there for about 20 minutes, and silently they all zoomed more or less sideways due south, and they were just gone.
 
 [01:20:19] Art Bell:  
 Well, there you go. Another similar report, Frances. You know the phones are lit up here, and I could probably sit here and take calls from Phoenix and the area and the people who saw it from now until we want to. I go off here at four o'clock in the morning. But I think it is sufficient to already say, obviously, a lot more than five people saw it. Zillions of people saw it.
@@ -1754,7 +1754,7 @@ And they showed actual footage along with simulated footage, and I was not aware
 That's right.
 
 [02:01:19] Caller 15:  
-It's just unbelievable that, and we have invented this craft. It goes twenty thousand miles an hour through hell.
+It's just unbelievable that, and we have invented this craft. It goes 20,000 miles an hour through hell.
 
 [02:01:26] Art Bell:  
 Yes.

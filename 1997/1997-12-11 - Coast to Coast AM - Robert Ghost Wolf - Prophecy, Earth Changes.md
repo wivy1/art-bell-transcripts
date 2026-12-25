@@ -101,7 +101,7 @@ There is evidence. There is absolute hard fact evidence, and we could start off 
 Sure,
 
 [00:14:30] Robert Ghost Wolf:  
-But yet it's the same kind of accuracy. I know. And right now, I would put the weight on what the Native Americans say are going to happen is going to happen, rather than outside sources, because there is no ulterior motive behind it. They're simply saying we've been trying to tell you this for 25 years. When you're talking about the pole shifts, the Lakota star maps directly relate to pole shifts. And some of the information that we'll get into later, once I know they have this posted up on your site, which actually comes from NASA programs, is taken from those maps, and it shows, without a question of a doubt, that we have gone through in the last two thousand years a thirty-two degree pole shift, which is what you hear a lot of people on your show talking about is supposed to happen as we go through the next shift.
+But yet it's the same kind of accuracy. I know. And right now, I would put the weight on what the Native Americans say are going to happen is going to happen, rather than outside sources, because there is no ulterior motive behind it. They're simply saying we've been trying to tell you this for 25 years. When you're talking about the pole shifts, the Lakota star maps directly relate to pole shifts. And some of the information that we'll get into later, once I know they have this posted up on your site, which actually comes from NASA programs, is taken from those maps, and it shows, without a question of a doubt, that we have gone through in the last 2,000 years a thirty-two degree pole shift, which is what you hear a lot of people on your show talking about is supposed to happen as we go through the next shift.
 
 [00:15:31] Art Bell:  
 Does Native American memory on this include what physically occurred? Is there any way from any records that we can derive what happened during the last pole shift?
@@ -143,7 +143,7 @@ Yeah, basically, I was out elk hunting in Montana, and you know how hunters are-
 Everybody gets there and tells each other lots of lies. They got like more tales than you can believe.
 
 [00:24:50] Robert Ghost Wolf:  
-Sure, one guy shot an elk, must weigh thirty-two tons. You know, but what's been going on there is again this is directly in line with the Hopi prophecies, which has got to do with the fact that they were out hunting and they have a problem in Montana right now in that mountain lions are hunting the hunters. We're not saying that they're coming across them in a field or there's an accidental encounter. We're saying that they're actually stalking the hunters. They've had three incidences in the last thirty days here last week, but they had three incidences there nobody was killed, but there was some attacks made. Mountain lions
+Sure, one guy shot an elk, must weigh thirty-two tons. You know, but what's been going on there is again this is directly in line with the Hopi prophecies, which has got to do with the fact that they were out hunting and they have a problem in Montana right now in that mountain lions are hunting the hunters. We're not saying that they're coming across them in a field or there's an accidental encounter. We're saying that they're actually stalking the hunters. They've had three incidences in the last 30 days here last week, but they had three incidences there nobody was killed, but there was some attacks made. Mountain lions
 
 [00:25:35] Art Bell:  
 Stalking.
@@ -227,7 +227,7 @@ It was. It was truly. It was. It was a living miracle, and it's just-it's still 
 What was there any sort of consensus that came out of the gathering?
 
 [00:30:40] Robert Ghost Wolf:  
-The consensus basically was that it was the time to have done it. There was a lot of controversy about doing it, but we had, you know, like well over a hundred people there, and we were like in the middle of nowhere, and a lot of people couldn't get there. It was like the weather just before it happened was incredible. We had 150 mile an hour winds.
+The consensus basically was that it was the time to have done it. There was a lot of controversy about doing it, but we had, you know, like well over 100 people there, and we were like in the middle of nowhere, and a lot of people couldn't get there. It was like the weather just before it happened was incredible. We had 150 mile an hour winds.
 
 [00:31:03] Art Bell:  
 Oh, that those were the winds that knocked down the gazillions of trees, right?
@@ -641,7 +641,7 @@ But essentially, what we have there, if they and when they get there, is what th
 Constants.
 
 [01:09:27] Robert Ghost Wolf:  
-Right. So for all intents and purposes, continents and mountains are still where they were two thousand years ago. They haven't moved yet. Okay. Yet we're heading toward that. And even the Kogi Indians down in Colombia, who are basically the oldest surviving intact civilization in the Western Hemisphere, have star maps. We have star maps in Africa. We have star maps in Australia. So we took this information and we ran it through the program, and we came up with the date of September 15th, 5 B.C. Because everything that correlates around the birth of Jesus talks about the star in the heavens. So this was a sign that is throughout every culture. It wasn't just coming from one culture.
+Right. So for all intents and purposes, continents and mountains are still where they were 2,000 years ago. They haven't moved yet. Okay. Yet we're heading toward that. And even the Kogi Indians down in Colombia, who are basically the oldest surviving intact civilization in the Western Hemisphere, have star maps. We have star maps in Africa. We have star maps in Australia. So we took this information and we ran it through the program, and we came up with the date of September 15th, 5 B.C. Because everything that correlates around the birth of Jesus talks about the star in the heavens. So this was a sign that is throughout every culture. It wasn't just coming from one culture.
 
 [01:10:18] Art Bell:  
 September 15th, 5 B.C.
@@ -677,7 +677,7 @@ Many, many, maybe like five, ten times brighter because you're seeing the reflec
 How could they have made the prediction?
 
 [01:13:28] Robert Ghost Wolf:  
-Right. They had to on some knowledge that they already had that this was going to happen. I mean, we can't travel two thousand years ago the speed that we do today. So they knew months in advance, maybe years in advance, that this is going to happen at this time. They went to Bethlehem, and the star exactly as they saw it was there. So that would rule out to me any UFO incident because a UFO incident would be accidental, incidental. It would happen in the moment. Nobody would be able to predict that it was going to be there.
+Right. They had to on some knowledge that they already had that this was going to happen. I mean, we can't travel 2,000 years ago the speed that we do today. So they knew months in advance, maybe years in advance, that this is going to happen at this time. They went to Bethlehem, and the star exactly as they saw it was there. So that would rule out to me any UFO incident because a UFO incident would be accidental, incidental. It would happen in the moment. Nobody would be able to predict that it was going to be there.
 
 [01:13:59] Art Bell:  
 Correct.
@@ -995,7 +995,7 @@ We're also told in the fourth thunder that has to do with the physical changes, 
 Yes.
 
 [01:56:21] Robert Ghost Wolf:  
-What they're saying is that El Nino will come back to back. At first, you have El Viejo, you have the old man. He comes and he brings the El Nino. But then you have the La Vea Damas. You have the grandmother. She will come back to back, so that we will see another El Nino come right behind this one. Not six years later, not eighteen months later, but right behind it. And that we have to be very prepared because it's going to cause a lot of trouble. We're going to see she won't be able to get trucks across the road. She won't be able to get supplies to cities. You are going to lose crop failures. They say that probably within the next year we'll see the price of produce and things in the supermarket go up maybe 60, 75%, maybe 80%. I'm seeing projections of that now, and that you won't be able to get certain things. You're going to have to understand that you won't be able to get medicines. You're not going to be able to rely on the things you've been relying on. You're going to have to go out and learn about herbs. You're going to have to learn how to grow your own food and get your own medicines because the El Nino's effects are going to be devastating, and they're going to be devastating on us financially.
+What they're saying is that El Nino will come back to back. At first, you have El Viejo, you have the old man. He comes and he brings the El Nino. But then you have the La Vea Damas. You have the grandmother. She will come back to back, so that we will see another El Nino come right behind this one. Not six years later, not 18 months later, but right behind it. And that we have to be very prepared because it's going to cause a lot of trouble. We're going to see she won't be able to get trucks across the road. She won't be able to get supplies to cities. You are going to lose crop failures. They say that probably within the next year we'll see the price of produce and things in the supermarket go up maybe 60, 75%, maybe 80%. I'm seeing projections of that now, and that you won't be able to get certain things. You're going to have to understand that you won't be able to get medicines. You're not going to be able to rely on the things you've been relying on. You're going to have to go out and learn about herbs. You're going to have to learn how to grow your own food and get your own medicines because the El Nino's effects are going to be devastating, and they're going to be devastating on us financially.
 
 [01:57:28] Art Bell:  
 All right, my friend, we must move because I want to get this in. I want to finish by the top of the hour here.

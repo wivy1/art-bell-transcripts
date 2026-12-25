@@ -164,7 +164,7 @@ Thank you.
 Ed, when was it that you predicted that the next nuke used in anger would be North Korea?
 
 [00:15:13] Ed Dames:  
-About ten months ago, I believe.
+About 10 months ago, I believe.
 
 [00:15:16] Art Bell:  
 About ten months ago, huh?
@@ -290,7 +290,7 @@ We have from Lebed a hundred nukes, suitcase nukes, somewhere running around the
 Yeah.
 
 [00:21:13] Richard C. Hoagland:  
-And this is a situation that needs to be considered, given the accuracy of the obvious Korean discussion that Ed had ten months ago, given the Muslim component of the population, given the fragility of the world economies, and what would happen if there was a successful assassination attempt that not only destabilizes the Soviet Union or Russia, but also took out you know the head of our government simultaneously. The time frame, by the way, according to our analysis of the calendar we keep working on, the critical time period is Thursday morning, which is when they are going to have a joint news conference in Moscow.
+And this is a situation that needs to be considered, given the accuracy of the obvious Korean discussion that Ed had 10 months ago, given the Muslim component of the population, given the fragility of the world economies, and what would happen if there was a successful assassination attempt that not only destabilizes the Soviet Union or Russia, but also took out you know the head of our government simultaneously. The time frame, by the way, according to our analysis of the calendar we keep working on, the critical time period is Thursday morning, which is when they are going to have a joint news conference in Moscow.
 
 [00:21:54] Art Bell:  
 That's correct.
@@ -596,7 +596,7 @@ What I wanted to say was this: years ago, when we were able to discern this econ
 Oh my God, Ed. When did you begin to close in on this information you're giving me right now?
 
 [00:43:40] Ed Dames:  
-Two years ago. Not the Korean nuke. That was only ten months ago.
+Two years ago. Not the Korean nuke. That was only 10 months ago.
 
 [00:43:45] Art Bell:  
 When did you begin to become so sure that you wanted to go on the air and talk about it?
@@ -1348,7 +1348,7 @@ Actually, we think that war is going to be so widespread and that sporadic. Righ
 Civil war going on in the Congo, and it hardly even makes the news.
 
 [01:33:20] Ed Dames:  
-That's right. I mean, ten thousand people can die in one day, and it'll be a little corner spot somewhere on a
+That's right. I mean, 10,000 people can die in one day, and it'll be a little corner spot somewhere on a
 
 [01:33:26] Art Bell:  
 No. That's true.
@@ -2007,7 +2007,7 @@ They need cash badly. Get the picture?
 Yes, I do.
 
 [02:07:32] Ed Dames:  
-And they need cash not only badly, but a whole bunch of it, because this is a very big problem. In fact, it's bigger than the world has seen in the last seventy years, probably. That's why I say, watch out. You know, you folks who have saved your money because you listen to PSI TECH tell you about what's coming, don't throw it away on T-bills. Do something else with it.
+And they need cash not only badly, but a whole bunch of it, because this is a very big problem. In fact, it's bigger than the world has seen in the last 70 years, probably. That's why I say, watch out. You know, you folks who have saved your money because you listen to PSI TECH tell you about what's coming, don't throw it away on T-bills. Do something else with it.
 
 [02:08:00] Art Bell:  
 Okay. First time caller line, you're on the air with Major Ed Dames. Hi. Hello there.

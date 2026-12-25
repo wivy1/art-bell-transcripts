@@ -684,7 +684,7 @@ All right, thank you.
 Here I am. Just quick question. Couple quick questions for Ted. Ted, what is your relationship with your local bishop or local Catholic community?
 
 [01:05:30] Ted Flynn:  
-One, we just happen to have a magazine that is printed quarterly. They know we're here, but you know, we're one. We're in a county with about seven hundred thousand people.
+One, we just happen to have a magazine that is printed quarterly. They know we're here, but you know, we're one. We're in a county with about 700,000 people.
 
 [01:05:44] Caller 4 (Richard):  
 Are you- are you in the mainstream Roman Catholic Church, or you in one of the fringe groups?

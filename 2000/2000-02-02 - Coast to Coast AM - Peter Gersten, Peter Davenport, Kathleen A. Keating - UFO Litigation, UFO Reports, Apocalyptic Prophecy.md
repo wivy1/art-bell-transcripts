@@ -2897,7 +2897,7 @@ Yes, they say that God knows what's in a man's heart.
 That's right.
 
 [02:46:23] Caller 12 (Gabriel):  
-But also this, all that's been talked about, Art, and I think you'll find this interesting about the the so-called anomalies, okay? And everything that's been going on has been handed down by the church for over two thousand years. And any other church came about after the Reformation and Henry VIII. So there's the history, and the church has never hidden anything. The mystical body of Christ has never changed. Do you agree? But the people inside the church have changed. Correct.
+But also this, all that's been talked about, Art, and I think you'll find this interesting about the the so-called anomalies, okay? And everything that's been going on has been handed down by the church for over 2,000 years. And any other church came about after the Reformation and Henry VIII. So there's the history, and the church has never hidden anything. The mystical body of Christ has never changed. Do you agree? But the people inside the church have changed. Correct.
 
 [02:46:58] Kathleen A. Keating:  
 The church itself, the magisterium of the church, has never changed.

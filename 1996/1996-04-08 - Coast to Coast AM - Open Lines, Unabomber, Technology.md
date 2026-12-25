@@ -154,7 +154,7 @@ Some. Sunday morning, about six in the morning, we had a couple of earthquakes. 
 Coos Bay.
 
 [00:35:24] Caller 3 (Pete):  
-Yeah, and the other was about four miles under Mount Hood.
+Yeah, and the other was about 4 miles under Mount Hood.
 
 [00:35:29] Art Bell:  
 Yes, I've been hearing about that.
@@ -326,7 +326,7 @@ Yeah, apparently. You asked earlier if you figured the American people would sup
 Yep.
 
 [00:50:18] Caller 6:  
-I don't know how Americans would feel about it, but I don't think you could find anybody in Canada that would. Not after everything that has happened over there in the last fifty years.
+I don't know how Americans would feel about it, but I don't think you could find anybody in Canada that would. Not after everything that has happened over there in the last 50 years.
 
 [00:50:29] Art Bell:  
 I rather suspect that the same answer is going to be true in America. If Korea suddenly exploded, and it sure could. You know, they're kind of tight lipped on this, but there are two million people starving to death in North Korea. Making moves in into the DMZ, sending hundreds of heavily armed military into the DMZ, is very serious.

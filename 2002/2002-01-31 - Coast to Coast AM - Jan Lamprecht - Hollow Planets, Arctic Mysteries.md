@@ -95,7 +95,7 @@ Well, how far have we drilled into the earth? I've heard reports of the Russians
 The last I remember reading was I think the Russians reached about 20 miles or something like that. That was and that was up in the Arctic, up on the Kola Peninsula. So I mean, in one spot of the earth, we have drilled one little hole 20 miles deep, and nobody else is coming, and nobody else has surpassed that.
 
 [00:13:15] Art Bell:  
-All right. Well, what way beyond twenty miles? A hundred miles? Two hundred miles? Three hundred miles? What do we know? What do we know about those areas? I mean, what do we really know?
+All right. Well, what way beyond 20 miles? A hundred miles? 200 miles? 300 miles? What do we know? What do we know about those areas? I mean, what do we really know?
 
 [00:13:28] Jan Lamprecht:  
 The only way we really can tell things about the inner Earth is seismology, on the one hand, and the other thing, a newer technique is the use of microwaves, I believe, but I haven't seen all that much material about that. Though I'm looking for stuff about that, and there's a specific reason why. But for the most part, everything else we know is based on seismology. And then again, you must keep in mind that all our seismology is based on the fact that our instruments are sitting on the outside of the Earth.

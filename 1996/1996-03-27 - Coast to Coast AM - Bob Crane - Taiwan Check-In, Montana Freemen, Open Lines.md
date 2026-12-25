@@ -2504,7 +2504,7 @@ Okay. Well, Art, it occurs to me after listening to everything that I have heard
 Oh, it is.
 
 [02:53:57] Caller 25:  
-Yes, because what's going, what's happening is over the last fifty years, we've seen tax rates go to where.
+Yes, because what's going, what's happening is over the last 50 years, we've seen tax rates go to where.
 
 [02:54:05] Art Bell:  
 What what is going? What in the world does what's going on in Montana have to do with our tax rates?

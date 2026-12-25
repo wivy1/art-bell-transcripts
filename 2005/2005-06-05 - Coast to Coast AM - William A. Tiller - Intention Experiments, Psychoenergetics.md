@@ -776,7 +776,7 @@ One millionth of a watt.
 Got it.
 
 [00:47:41] William A. Tiller:  
-And so that's the starting thing. It's in a little black box. It's about three inches wide, seven inches long, and an inch thick. So just a little black box.
+And so that's the starting thing. It's in a little black box. It's about 3 inches wide, 7 inches long, and an inch thick. So just a little black box.
 
 [00:47:54] Art Bell:  
 It's going to kill me not to ask questions. I mean-

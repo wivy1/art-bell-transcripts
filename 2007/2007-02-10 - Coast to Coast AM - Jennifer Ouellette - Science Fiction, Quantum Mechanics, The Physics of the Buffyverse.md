@@ -197,7 +197,7 @@ Well, I'll tell you about the shadow person story. This happened to me and my fr
 Were you seeing this? Were you seeing this being straight on, or in
 
 [00:27:07] Caller 4:  
-Yeah, straight on, straight on about twenty feet. And I looked at his face, and that's when I noticed that he didn't have any facial features.
+Yeah, straight on, straight on about 20 feet. And I looked at his face, and that's when I noticed that he didn't have any facial features.
 
 [00:27:19] Art Bell:  
 He didn't have a face?

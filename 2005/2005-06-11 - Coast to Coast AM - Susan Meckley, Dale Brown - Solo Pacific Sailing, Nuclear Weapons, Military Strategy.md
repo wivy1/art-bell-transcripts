@@ -227,7 +227,7 @@ Oh my God!
 And the Marshall Islands are about 5 to 7 degrees above the equator, so they don't have cyclones, and it's supposed to be a fantastic place. Oh, and Art, you would love mid-Pacific.
 
 [00:12:00] Art Bell:  
-Well, I love the Pacific. I lived on Okinawa for ten years.
+Well, I love the Pacific. I lived on Okinawa for 10 years.
 
 [00:12:04] Susan Meckley:  
 The radio conditions are much quieter than high desert in Nevada.
@@ -1282,7 +1282,7 @@ That I think is a much more serious problem than far more serious than North Kor
 Really?
 
 [01:32:44] Dale Brown:  
-Absolutely. I wrote books ten years ago, you know, based on research that I did that the Iranians had actually purchased nuclear weapons, nuclear gravity bombs from Russia. A lot of technology was flowing between Russia and Iran, and I believe Iran today has a handful of actual, not just diagrams and designs, not reverse engineered weapons, but actual nuclear torpedoes and nuclear gravity bombs,
+Absolutely. I wrote books 10 years ago, you know, based on research that I did that the Iranians had actually purchased nuclear weapons, nuclear gravity bombs from Russia. A lot of technology was flowing between Russia and Iran, and I believe Iran today has a handful of actual, not just diagrams and designs, not reverse engineered weapons, but actual nuclear torpedoes and nuclear gravity bombs,
 
 [01:33:20] Art Bell:  
 Along with the codes.

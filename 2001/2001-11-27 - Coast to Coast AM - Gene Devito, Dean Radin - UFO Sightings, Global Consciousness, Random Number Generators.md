@@ -521,7 +521,7 @@ I saw eight boomerang-shaped crafts flying in V-shaped formation in the directio
 If you had to guess, would you guess you saw terrestrial craft or extraterrestrial craft?
 
 [00:33:28] Caller 4:  
-No, they were definitely extra. Well, they were not a conventional craft because they were only visible for approximately ten seconds during each sighting. They would just simply sort of cloak, or sort of they were clear. They would cloak. They would just disappear.
+No, they were definitely extra. Well, they were not a conventional craft because they were only visible for approximately 10 seconds during each sighting. They would just simply sort of cloak, or sort of they were clear. They would cloak. They would just disappear.
 
 [00:33:45] Art Bell:  
 Same from everybody. Looks like we're in the middle of something new. Thank you very very very much. So we're right in the middle of a bit of a flap here. More V-shaped craft, and we lead the parade by getting a photograph of one of them. How about that? First-time caller line, you're on the air. Hello.

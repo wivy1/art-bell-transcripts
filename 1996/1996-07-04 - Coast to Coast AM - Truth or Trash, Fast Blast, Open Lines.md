@@ -70,7 +70,7 @@ Right, like we we had paratroopers aboard. They would be in the back, and we ope
 I've got you. All right, all right. I've got you.
 
 [00:18:16] Caller 1 (Marv):  
-Okay, so the jump door came open and swung out about ninety degrees and wedged in the door opening with half of the door sticking out of the aircraft and half inside.
+Okay, so the jump door came open and swung out about 90 degrees and wedged in the door opening with half of the door sticking out of the aircraft and half inside.
 
 [00:18:25] Art Bell:  
 Oh, very bad.
@@ -1400,13 +1400,13 @@ In 1965, I was working on the Key Biscayne Island down off the coast of Florida.
 You mean like somebody committing suicide?
 
 [01:04:42] Caller 37 (Lance):  
-Yes, I saw two guys standing by the car, well over eight feet tall, probably four hundred fifty pounds each.
+Yes, I saw two guys standing by the car, well over 8 feet tall, probably 450 pounds each.
 
 [01:04:48] Art Bell:  
 Big guys.
 
 [01:04:48] Caller 37 (Lance):  
-Yeah, big was dressed in black. Biggest guys I ever saw in my life. I was in a '57 Chevrolet doing about seventy miles an hour down the causeway, and
+Yeah, big was dressed in black. Biggest guys I ever saw in my life. I was in a '57 Chevrolet doing about 70 miles an hour down the causeway, and
 
 [01:04:57] Art Bell:  
 Well, wait a minute now. Did you stop?
@@ -1421,7 +1421,7 @@ You didn't stop.
 No.
 
 [01:05:02] Art Bell:  
-You're doing seventy miles an hour.
+You're doing 70 miles an hour.
 
 [01:05:03] Caller 37 (Lance):  
 Yeah.
@@ -1591,7 +1591,7 @@ So, and then you know, see, I was pretty irresponsible as a kid. You know, so I'
 Right.
 
 [01:10:51] Caller 42 (Reverend):  
-And just as I'm about ten feet from the door, I thought of this her saying, "Yeah, sure you did." All of a sudden, I hear out loud, "Yeah, sure you did." Huh. I look over to the back seat of a bus, and there I come eye to eye, gaze right into this kid's eyes. He's smiling ear to ear, and he slowly turns and looks back in the bus. Huh.
+And just as I'm about 10 feet from the door, I thought of this her saying, "Yeah, sure you did." All of a sudden, I hear out loud, "Yeah, sure you did." Huh. I look over to the back seat of a bus, and there I come eye to eye, gaze right into this kid's eyes. He's smiling ear to ear, and he slowly turns and looks back in the bus. Huh.
 
 [01:11:17] Art Bell:  
 So he read your mind.
@@ -2366,7 +2366,7 @@ And it's all fresh water. I have, you know, goldfish and a couple of bettas and 
 Yes. Oh, I know about those. Yes.
 
 [01:45:47] Caller 71 (Angel Eyes):  
-And they're real pretty. And well, I go fishing quite a bit here. About five miles from my house, there's a lake out here, and we catch a lot of these. Oh, it ranges, you know, some catfish and stuff.
+And they're real pretty. And well, I go fishing quite a bit here. About 5 miles from my house, there's a lake out here, and we catch a lot of these. Oh, it ranges, you know, some catfish and stuff.
 
 [01:46:00] Art Bell:  
 Sure.
@@ -2567,7 +2567,7 @@ The fish had literally eaten his way out.
 The little fish ate the big fish. Oh man, that is an incredible story.
 
 [01:50:33] Caller 71 (Angel Eyes):  
-Yeah, and this little fish was no bigger than four inches. He was about three to four inches.
+Yeah, and this little fish was no bigger than 4 inches. He was about 3 to 4 inches.
 
 [01:50:38] Art Bell:  
 He must have been a little bigger, eating all of that.
@@ -2635,7 +2635,7 @@ Yeah, they have them here.
 It's about 50 miles north of my takeoff.
 
 [01:52:41] Art Bell:  
-So you're going to try to glide fifty miles.
+So you're going to try to glide 50 miles.
 
 [01:52:43] Caller 75 (Rich):  
 Yes.
@@ -3055,7 +3055,7 @@ And we have almost control, complete control of the base. And my friend joked an
 That's it.
 
 [02:09:30] Caller 84 (Rich):  
-Well, it was. I wanted to say that this camping ground was was the most beautifully preserved saguaro cactus forest I'd ever seen because nobody goes out there. They say only about a hundred people.
+Well, it was. I wanted to say that this camping ground was was the most beautifully preserved saguaro cactus forest I'd ever seen because nobody goes out there. They say only about 100 people.
 
 [02:09:42] Art Bell:  
 Okay, Rich, but that is not a story for truth or trash. I thank you, but it's not a story. It's interesting, but not not exactly truth or trash quality, Rich. Most interesting part of it was that your life's dream is to stand next to a nuclear device. You know, when you think about it, that's I don't know if it's a good life's dream, but it's weird. Now it'd be pretty cool to stand next to a hydrogen bomb that was active, with the button, and you could put your finger on the button. Now that would be cool. I'm not saying you'd push it, but it would be kind of cool, wouldn't it? All right, let's see if we can get a truth or trash quality story here. You're on the air. Hello.
@@ -3709,7 +3709,7 @@ Well, yeah, because we were doing this over some rocks, a rocky point here.
 All right.
 
 [02:35:27] Caller 101 (Ben):  
-So the net extends to about ten feet. We saw this school of fish supposedly coming towards the area we were at because we also caught pollywogs and salamanders there in the past.
+So the net extends to about 10 feet. We saw this school of fish supposedly coming towards the area we were at because we also caught pollywogs and salamanders there in the past.
 
 [02:35:40] Art Bell:  
 Yes.

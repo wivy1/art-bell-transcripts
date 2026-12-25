@@ -1199,7 +1199,7 @@ All right. The CD is $16.95.
 Okay, $16.95. Not all that bad at all. That's a CD full of this.
 
 [02:28:54] J. J. Hurtak:  
-Right. Now, mind you, we've had composers and musicians. Some of them are very renowned who have worked with the material that we have been working with for more than thirty years. Titled the Book of Knowledge Keys of Enoch. We refer to Carlos Santana as one. Various Russian composers, German composers, who have incredible compositional skills to work at different ranges and various octaves beyond the normal range.
+Right. Now, mind you, we've had composers and musicians. Some of them are very renowned who have worked with the material that we have been working with for more than 30 years. Titled the Book of Knowledge Keys of Enoch. We refer to Carlos Santana as one. Various Russian composers, German composers, who have incredible compositional skills to work at different ranges and various octaves beyond the normal range.
 
 [02:29:28] Art Bell:  
 Understood, caller. Anything else?

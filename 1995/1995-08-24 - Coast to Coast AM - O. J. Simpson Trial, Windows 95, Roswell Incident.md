@@ -343,7 +343,7 @@ Why not?
 We're having a big storm here in Minnesota.
 
 [00:58:31] Art Bell:  
-Oh, oh, I All right, all right. Maybe tomorrow night then. Friday night, Saturday mornings are typical good alien line nights. So if you've never heard it, maybe I'll do it tomorrow night. Listen to this prediction. Take it for what it's worth. Ten nineteen p.m. twenty-four August ninety-five. Dear Art, I may be. This is from Charlotte, by the way, who I respect on a lot of levels. Re: earthquake prediction. I may be wrong, but usually am not. Within the next forty-eight hours from the above time, let me give it to you again: ten nineteen p.m. twenty-four August ninety-five. We can expect significant volcanic and/or earthquake activity. Unfortunately, I am not able to pinpoint locations, but usually I pick up an approximate north-south axis from Portland area until it reaches Southern California, then spreads southeast and southwest in a fan pattern. I have been able to predict volcanic and earthquake activity for 18 years, and it is getting more and more concentrated, with severe physical and different symptoms relating to each type of event. I realize it sounds odd, but I believe you have a mind open to all possibilities. So please note the time and date, and if an occurrence happens, it will be confirmed. If not, I was wrong this time. Okay. There you've got it, Charlotte, on the record. Wildcard line, you're on the air.
+Oh, oh, I All right, all right. Maybe tomorrow night then. Friday night, Saturday mornings are typical good alien line nights. So if you've never heard it, maybe I'll do it tomorrow night. Listen to this prediction. Take it for what it's worth. Ten nineteen p.m. twenty-four August ninety-five. Dear Art, I may be. This is from Charlotte, by the way, who I respect on a lot of levels. Re: earthquake prediction. I may be wrong, but usually am not. Within the next 48 hours from the above time, let me give it to you again: ten nineteen p.m. twenty-four August ninety-five. We can expect significant volcanic and/or earthquake activity. Unfortunately, I am not able to pinpoint locations, but usually I pick up an approximate north-south axis from Portland area until it reaches Southern California, then spreads southeast and southwest in a fan pattern. I have been able to predict volcanic and earthquake activity for 18 years, and it is getting more and more concentrated, with severe physical and different symptoms relating to each type of event. I realize it sounds odd, but I believe you have a mind open to all possibilities. So please note the time and date, and if an occurrence happens, it will be confirmed. If not, I was wrong this time. Okay. There you've got it, Charlotte, on the record. Wildcard line, you're on the air.
 
 [01:00:08] Caller 7 (Crystal):  
 Hi, Art. This is Crystal in Seattle.
@@ -2475,7 +2475,7 @@ Oh, that's right. Uh huh. So,
 And I asked about Shadow the last time, and you told me to listen on the air on the air, and of course you were gone. Oh. So I didn't hear it on the air.
 
 [02:39:05] Art Bell:  
-Well, thing to do is call me before we just went off the air in Kansas City. What ten minutes ago or something?
+Well, thing to do is call me before we just went off the air in Kansas City. What 10 minutes ago or something?
 
 [02:39:10] Caller 35:  
 I know, but I dial you and dial you and dial you, and I never can get in.
@@ -2712,7 +2712,7 @@ And I we put installed ninety five.
 Oh, and?
 
 [02:49:04] Caller 38 (Sue):  
-Well, there was like nineteen hours of hideous screaming for my son, and then he sort of staggered to his bed just a little while ago, and I said, "Well, what should I tell Art?" And he said, "No, it's evil. Ninety five is evil, just like what you were saying earlier. You know."
+Well, there was like 19 hours of hideous screaming for my son, and then he sort of staggered to his bed just a little while ago, and I said, "Well, what should I tell Art?" And he said, "No, it's evil. Ninety five is evil, just like what you were saying earlier. You know."
 
 [02:49:23] Art Bell:  
 Well, I didn't say Windows ninety five is evil.

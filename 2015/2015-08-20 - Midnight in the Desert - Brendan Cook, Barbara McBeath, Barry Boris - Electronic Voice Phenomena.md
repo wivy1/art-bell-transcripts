@@ -556,7 +556,7 @@ You did. So here, if we set up context,
 Yes,
 
 [00:31:39] Brendan Cook:  
-For that, and you get a lot of these that we're going to play tonight. I think we're calling this from the vault because it's stuff that has been recorded over nearly twenty years. A lot of it we've never played or maybe played once. We may have never even put it on the website.
+For that, and you get a lot of these that we're going to play tonight. I think we're calling this from the vault because it's stuff that has been recorded over nearly 20 years. A lot of it we've never played or maybe played once. We may have never even put it on the website.
 
 [00:31:59] Art Bell:  
 Okay, all right. I'm going to play this one again. Set it up for me first.

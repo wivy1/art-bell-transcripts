@@ -114,7 +114,7 @@ Yes, there were very thin horizontal striations, which would be consistent if th
 So it's harder than you would expect it to be as pure aluminum. Now, still remember, folks, at this point they have now only tested the outside of these pieces in coming to the determination it was pure aluminum.
 
 [00:14:28] Linda Moulton Howe:  
-Yeah, that's right. And second, when the five little squares were weighed and measured, each was six millimeters by six millimeters by one millimeter, and each weighed exactly 160 milligrams.
+Yeah, that's right. And second, when the five little squares were weighed and measured, each was 6 millimeters by 6 millimeters by 1 millimeter, and each weighed exactly 160 milligrams.
 
 [00:14:41] Art Bell:  
 160 milligrams, okay.
@@ -460,7 +460,7 @@ Well, maybe. I've looked at them, and I've compared them to my drawings and did 
 I'm going to try to get you the original, and it's being offered to me, so we'll get the original photograph.
 
 [00:56:58] Linda Moulton Howe:  
-And if we could find out where exactly this photograph was taken and how big all of the people, whether they've been children or adults, who have seen the alleged chupacabras unidentified creature close up, say that it is about four feet to five feet tall when it stands up on two legs,
+And if we could find out where exactly this photograph was taken and how big all of the people, whether they've been children or adults, who have seen the alleged chupacabras unidentified creature close up, say that it is about 4 feet to 5 feet tall when it stands up on two legs,
 
 [00:57:18] Art Bell:  
 Right,
@@ -1201,7 +1201,7 @@ Right right we talked about the Ubatuba, Brazil
 Exactly
 
 [01:50:00] Linda Moulton Howe:  
-They found that there was a discrepancy in the density of that mag that was magnesium and if their calculations were correct or at least Paul Hill's analysis that they were dealing with, believe it was magnesium twenty six in its purest form, and that was highly unusual. And so again, the question comes up: Are are we going to find that if these are artifacts from a flying saucer disc, are all or only some of the materials that make them up of altered densities? And that again comes back to the analogy I made: We're all stumbling in the dark because we have the spots of the giraffe. We don't have the whole giraffe. We don't have the context of these pieces. We don't know where they came from, and fact that the man at least tells us that the bismuth and the magnesium layered came from the bottom of the craft is helpful. And it and one of the things I've thought about is that in a lot of photographs over the last fifty years, a lot of the bottoms of the craft almost look like black holes, dark holes. They don't reflect. Is it because there is a surface there, or is it because there is some sort of an electromagnetic anomaly or a magnetic anomaly around the craft at that particular point that's related to some sort of material or structure or function underneath the craft? We may beginning to get some insights, but we just don't have the context within which to place these artifacts, even where they were found.
+They found that there was a discrepancy in the density of that mag that was magnesium and if their calculations were correct or at least Paul Hill's analysis that they were dealing with, believe it was magnesium twenty six in its purest form, and that was highly unusual. And so again, the question comes up: Are are we going to find that if these are artifacts from a flying saucer disc, are all or only some of the materials that make them up of altered densities? And that again comes back to the analogy I made: We're all stumbling in the dark because we have the spots of the giraffe. We don't have the whole giraffe. We don't have the context of these pieces. We don't know where they came from, and fact that the man at least tells us that the bismuth and the magnesium layered came from the bottom of the craft is helpful. And it and one of the things I've thought about is that in a lot of photographs over the last 50 years, a lot of the bottoms of the craft almost look like black holes, dark holes. They don't reflect. Is it because there is a surface there, or is it because there is some sort of an electromagnetic anomaly or a magnetic anomaly around the craft at that particular point that's related to some sort of material or structure or function underneath the craft? We may beginning to get some insights, but we just don't have the context within which to place these artifacts, even where they were found.
 
 [01:51:51] Art Bell:  
 All right, east of the Rockies, you're on the air with Linda Moulton Howe. Good evening.

@@ -1999,7 +1999,7 @@ Right, that's what I was expecting, and that's really what I was calling about t
 Right.
 
 [01:59:35] Caller 13 (Greg):  
-I couldn't tell. I mean, it was like miles away. It was like out off the coast of Malibu, probably like ten miles away.
+I couldn't tell. I mean, it was like miles away. It was like out off the coast of Malibu, probably like 10 miles away.
 
 [01:59:42] Art Bell:  
 You don't think it could have been some Hollywood stunt?

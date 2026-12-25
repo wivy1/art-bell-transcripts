@@ -362,7 +362,7 @@ Some kind of nanotubes, no.
 Or some kind of nano.
 
 [00:52:05] Bart Kosko:  
-Right, because the other part of the research is to move away from carbon nanotubes and look at non-organic tubes, but something like that, just as Arthur Clarke postulated in his book *The Fountains of Paradise*, I believe it was thirty years ago.
+Right, because the other part of the research is to move away from carbon nanotubes and look at non-organic tubes, but something like that, just as Arthur Clarke postulated in his book *The Fountains of Paradise*, I believe it was 30 years ago.
 
 [00:52:18] Art Bell:  
 Absolutely, it's hard to even consider.

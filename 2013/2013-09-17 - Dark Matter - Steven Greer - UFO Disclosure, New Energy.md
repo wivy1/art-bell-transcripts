@@ -576,7 +576,7 @@ Yep.
 How are we ever going to get it out?
 
 [01:53:54] Steven Greer:  
-Well, we have something now that didn't exist ten years ago, and that is the fact that a huge percentage of the world's population, even people who don't have indoor plumbing, have the internet. And I think that if you get the information and you get the technology out, once you have an operating system that works, it's going to be very hard to stop it. And
+Well, we have something now that didn't exist 10 years ago, and that is the fact that a huge percentage of the world's population, even people who don't have indoor plumbing, have the internet. And I think that if you get the information and you get the technology out, once you have an operating system that works, it's going to be very hard to stop it. And
 
 [01:54:16] Art Bell:  
 So maybe what you have to do, doctor, is get the information, get the schematics, and suddenly just sort of fire it to every news outlet in the whole world, and then run like hell.

@@ -28,7 +28,7 @@ Yesterday we were talking about anti-gravity. Somebody called up and said that t
 From East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [00:18:24] Art Bell:  
-Once again, here I am. Good morning, and a good New Year to you. If you're in a time zone where it's already happened, the New Year is racing across this great nation of ours, and it'll be connecting with the Mountain States in about twenty-five minutes. Eastward, it's already a fact. Well, all right, here we go. Open lines, predictions, whatever you want to talk about. East of the Rockies, you're on the air. Good morning. Where are you, please?
+Once again, here I am. Good morning, and a good New Year to you. If you're in a time zone where it's already happened, the New Year is racing across this great nation of ours, and it'll be connecting with the Mountain States in about 25 minutes. Eastward, it's already a fact. Well, all right, here we go. Open lines, predictions, whatever you want to talk about. East of the Rockies, you're on the air. Good morning. Where are you, please?
 
 [00:18:52] Caller 1:  
 I'm talking gridlock in just by Times Square.

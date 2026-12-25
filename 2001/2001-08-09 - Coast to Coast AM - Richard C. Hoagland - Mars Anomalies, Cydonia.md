@@ -62,7 +62,7 @@ He was eating a lettuce and tomato sandwich, and he was waving at the pilot.
 And at what altitude roughly was all this?
 
 [00:08:42] Caller 1:  
-Well, it probably is. I would say probably maybe two thousand feet or so. The state police immediately took after him.
+Well, it probably is. I would say probably maybe 2,000 feet or so. The state police immediately took after him.
 
 [00:08:52] Art Bell:  
 How?

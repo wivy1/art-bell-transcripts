@@ -858,7 +858,7 @@ Nobody has physically ever come to see me.
 Okay, how do you? How do you know your phones were tapped? A good tap is not detectable.
 
 [01:03:13] Robert Collins:  
-My good friends like Rick Doty have the abilities and the equipment to test phone lines that can detect rust two thousand miles away.
+My good friends like Rick Doty have the abilities and the equipment to test phone lines that can detect rust 2,000 miles away.
 
 [01:03:24] Art Bell:  
 Okay, so you believe your phones were tapped, or they confirmed it for you,

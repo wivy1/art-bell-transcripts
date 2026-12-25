@@ -170,7 +170,7 @@ Well, I think what's possible, Art, is that it in fact could be depleting ozone 
 Uh-huh. Now do jets when they leave the residue with this in it, what happens to it? Does it fall to ground or does they're at what you said altitude, thirty some odd thousand feet, or does some of it like CFCs layer, and where is the ozone layer anyway?
 
 [00:19:34] Mike Castle:  
-It's above thirty-one thousand feet.
+It's above 31,000 feet.
 
 [00:19:38] Art Bell:  
 That's right.
@@ -814,7 +814,7 @@ Okay, well that's where it gets very, very scary because of the genetically muta
 Well, Pseudomonas fluorescens, of course, has been used by the military to eat oil spills and munitions. And you mentioned a rash and a bacteria found on your own skin, and I wondered if it was a Pseudomonas aeruginosa or fluorescens, both of which can eat petroleum.
 
 [01:25:13] Mike Castle:  
-Very closely associated with yes, yes. But again, it was all natural occurring material. That's right. Isolated strains, and we've done this with many sites. Everything from the mom and pop gas station that used to be there, and they got a pool of or a plume of old leaded gasoline, and we cleaned these up in very shorter. To, relative to the large site that had eight inches of gasoline when we walked up to it, at eighteen months there was we in fact analyzed to less than five parts per billion of benzene in the water table. So I mean, it's a very efficient technology using the bacterial form. But I do know that Don is listening right now, and he's the one that can really keep track with your discussion on the bacterial forms, and including because that's his entire career is in fact in that in the industrial sense, being an industrial microbiologist.
+Very closely associated with yes, yes. But again, it was all natural occurring material. That's right. Isolated strains, and we've done this with many sites. Everything from the mom and pop gas station that used to be there, and they got a pool of or a plume of old leaded gasoline, and we cleaned these up in very shorter. To, relative to the large site that had eight inches of gasoline when we walked up to it, at 18 months there was we in fact analyzed to less than five parts per billion of benzene in the water table. So I mean, it's a very efficient technology using the bacterial form. But I do know that Don is listening right now, and he's the one that can really keep track with your discussion on the bacterial forms, and including because that's his entire career is in fact in that in the industrial sense, being an industrial microbiologist.
 
 [01:26:15] William Thomas:  
 Well, let's be a bit more specific. I'm going through my own report here, and I'm listing some of the things that have been found in samples taken in Oakville, Washington. Again, the famous case: low-level sprayed gel-like material. Again, we have found Pseudomonas aeruginosa, Pseudomonas fluorescens, naturally occurring. Certainly, usually not in the concentrations we're finding them. No, we're finding Streptomyces predominant in our samples. Enterobacter, Serratia marcescens in one case. This has been used in biowarfare experimentation on the American public, and was voluntarily retired by the U.S. military some years ago because of its toxicity. It has been found in our sample in Idaho within the last year and a half, human white blood cells were found by a state lab in Washington State, and again a variety of other toxic molds, all capable of producing heart disease, meningitis, upper respiratory, and gastrointestinal distress. And of course, we're well aware that we are now at epidemic levels in at least fifteen states, according to the CDC.
@@ -1305,7 +1305,7 @@ Exactly. Remember when Ronald Reagan? Most people think it's UFOs, which it coul
 I remember. Oh yes.
 
 [02:00:11] Caller 9 (Robert):  
-Maybe that had something to do with the microbes or something. And real quick about the weather, I have a roommate here where I live, and I wake up at the same time every in the morning, like three or four in the morning. Right. It's cold, and one time I wake up, my roommate's yelling. He goes, God is yelling. I go, What's wrong with you? He goes, It's freezing cold. And I go, Yeah, I noticed that. I wake up three in the morning. It's freezing cold all of a sudden, and then fifteen minutes later, it's warm again. I'm like, We're going what the hell? We losing our minds? And I went outside, and it was cold, and then it changed like thirty degrees, got warmer. There's like this hot and cold pockets everywhere.
+Maybe that had something to do with the microbes or something. And real quick about the weather, I have a roommate here where I live, and I wake up at the same time every in the morning, like three or four in the morning. Right. It's cold, and one time I wake up, my roommate's yelling. He goes, God is yelling. I go, What's wrong with you? He goes, It's freezing cold. And I go, Yeah, I noticed that. I wake up three in the morning. It's freezing cold all of a sudden, and then 15 minutes later, it's warm again. I'm like, We're going what the hell? We losing our minds? And I went outside, and it was cold, and then it changed like thirty degrees, got warmer. There's like this hot and cold pockets everywhere.
 
 [02:00:45] Art Bell:  
 Yeah, I hear that. All right, listen, I've got to run.

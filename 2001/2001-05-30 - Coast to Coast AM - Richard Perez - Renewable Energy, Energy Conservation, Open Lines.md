@@ -113,7 +113,7 @@ And I was just devastated. Moved into the new house.
 How far away?
 
 [00:16:56] Caller 2:  
-Approximately five miles.
+Approximately 5 miles.
 
 [00:16:59] Art Bell:  
 Five miles away. Sure.
@@ -899,7 +899,7 @@ And it'll produce approximately 100 watts when the sun hits it full on.
 Meter by half meter.
 
 [00:58:19] Richard Perez:  
-Yeah, say three feet by a foot and a half.
+Yeah, say 3 feet by a foot and a half.
 
 [00:58:21] Art Bell:  
 Right.
@@ -2300,7 +2300,7 @@ You know, seven. That's when it's 105, and the humidity is 47%. You're not going
 No, that's really oppressive.
 
 [02:30:03] Caller 16 (Nancy):  
-Because it cools the attic, it keeps the it keeps my attic space about ten degrees cooler, and I don't have trees tall enough to shade my house yet.
+Because it cools the attic, it keeps the it keeps my attic space about 10 degrees cooler, and I don't have trees tall enough to shade my house yet.
 
 [02:30:11] Art Bell:  
 Right.
@@ -3260,10 +3260,10 @@ Hi. Oh, wow, Art, I got through.
 Yes.
 
 [03:18:33] Caller 35:  
-What do you suppose? Now we have what they consider to be sonic whistles that we use to retrieve our dogs. Sonic. Now, in the Philadelphia experiment, those sounds, the harmonic sounds that they produce, were were theoretically used to imitate the Earth's own sound. And what I've been applying is amplifying that against the sound of amplified recordings of light in increased speed at light, you should say. And I've been having some pretty good results with the shifting, the shifting of time. I feel that I've increased within thirty seconds minimum, and I just want to see see what what you and maybe some other callers might—
+What do you suppose? Now we have what they consider to be sonic whistles that we use to retrieve our dogs. Sonic. Now, in the Philadelphia experiment, those sounds, the harmonic sounds that they produce, were were theoretically used to imitate the Earth's own sound. And what I've been applying is amplifying that against the sound of amplified recordings of light in increased speed at light, you should say. And I've been having some pretty good results with the shifting, the shifting of time. I feel that I've increased within 30 seconds minimum, and I just want to see see what what you and maybe some other callers might—
 
 [03:19:23] Art Bell:  
-You're claiming—hold it, hold it. You're claiming through your cell phone misery there that you have shifted time by thirty seconds. Is that correct?
+You're claiming—hold it, hold it. You're claiming through your cell phone misery there that you have shifted time by 30 seconds. Is that correct?
 
 [03:19:31] Caller 35:  
 Yes. Oh, yes.
@@ -3755,4 +3755,4 @@ It would be a great disaster for a while.
 Well, we'd have to see, wouldn't we?
 
 [03:36:55] Art Bell:  
-Yes, we'd have to see. All right, we're gonna. We're out of time. That's all there is for tonight. Tomorrow night we're going to talk again about shadow people. I've actually found somebody who has been investigating shadow people for the last eleven years. Long time, huh? Compared to how long we've been talking about it, and she's a doctor and she's got a website up. So you're going to want to check that out prior to her appearance. Eleven years in the works. I'm Art Bell. This is Coast to Coast AM. Ta-ta.
+Yes, we'd have to see. All right, we're gonna. We're out of time. That's all there is for tonight. Tomorrow night we're going to talk again about shadow people. I've actually found somebody who has been investigating shadow people for the last 11 years. Long time, huh? Compared to how long we've been talking about it, and she's a doctor and she's got a website up. So you're going to want to check that out prior to her appearance. Eleven years in the works. I'm Art Bell. This is Coast to Coast AM. Ta-ta.

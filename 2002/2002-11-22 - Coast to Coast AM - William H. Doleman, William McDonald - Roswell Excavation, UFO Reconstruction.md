@@ -290,7 +290,7 @@ And so digging a couple of test pits is not necessarily going to answer the ques
 So how did you get hold of the backhoe?
 
 [00:33:08] William H. Doleman:  
-I called the guy. The guy that did it was a fellow by the name of Eligio Aragon. He has been doing backhoe work for archaeologists for over twenty years.
+I called the guy. The guy that did it was a fellow by the name of Eligio Aragon. He has been doing backhoe work for archaeologists for over 20 years.
 
 [00:33:17] Art Bell:  
 No, no, no. I mean, how did you get this past the BLM? You didn't.
@@ -344,7 +344,7 @@ And it was sitting basically right where it was supposed to be. Because when I a
 Right.
 
 [00:36:04] William H. Doleman:  
-But where it really hit, it was as much as two feet deep.
+But where it really hit, it was as much as 2 feet deep.
 
 [00:36:07] Art Bell:  
 Right.
@@ -791,7 +791,7 @@ Clearly, it was eroded. Excuse me.
 That's all right.
 
 [01:10:39] William H. Doleman:  
-But it was about ten feet wide. It kind of curved a little bit, and so I started thinking about the things that would do something like that.
+But it was about 10 feet wide. It kind of curved a little bit, and so I started thinking about the things that would do something like that.
 
 [01:10:48] Art Bell:  
 Right.

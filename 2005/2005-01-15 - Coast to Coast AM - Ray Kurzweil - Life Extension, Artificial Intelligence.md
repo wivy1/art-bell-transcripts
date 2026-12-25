@@ -549,7 +549,7 @@ And the impact of technology, such as economic change, was also accelerating.
 Yes.
 
 [00:50:04] Ray Kurzweil:  
-What I've done is actually create mathematical models of that acceleration, and this really stemmed from my interest in being an inventor. I realized that my inventions had to make sense when I finished the project, and so no, most inventions fail actually because the timing is wrong. So I became an ardent student of technology trends and have developed mathematical models of how technology evolves. And this has actually taken on a life of its own. I have a group of ten people now that gathers data about technology in many different areas, and then I develop mathematical models. I've been actually doing this for 25 years. A book I wrote in the 1980s had hundreds of predictions about the 1990s and the early 2000 years, which have tracked very accurately.
+What I've done is actually create mathematical models of that acceleration, and this really stemmed from my interest in being an inventor. I realized that my inventions had to make sense when I finished the project, and so no, most inventions fail actually because the timing is wrong. So I became an ardent student of technology trends and have developed mathematical models of how technology evolves. And this has actually taken on a life of its own. I have a group of 10 people now that gathers data about technology in many different areas, and then I develop mathematical models. I've been actually doing this for 25 years. A book I wrote in the 1980s had hundreds of predictions about the 1990s and the early 2000 years, which have tracked very accurately.
 
 [00:50:49] Art Bell:  
 So you did well.

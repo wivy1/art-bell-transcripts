@@ -250,7 +250,7 @@ Yeah, and it was called Reptilian, is what they call him.
 Okay, well, now how can you not believe once you've seen with your own eyes?
 
 [00:28:01] Caller 7:  
-I do believe because I've been researching it and watching for ten years and videotaping. Yes, and I do have videotape of UFO activity in that area.
+I do believe because I've been researching it and watching for 10 years and videotaping. Yes, and I do have videotape of UFO activity in that area.
 
 [00:28:13] Art Bell:  
 Okay, well then the answer is you do believe, and there's nothing like seeing something with your own eyes, as the song said. Don't let anybody tell you what you haven't seen, and they will try. Believe me, they will try any excuse. You know, you've you had a little too much of this or that, as I sort of jokingly mentioned to him, or anything else they might suggest. You know, the moon was bright, the moon was full. You had an illusion. Anything except you saw something from somewhere else. Wild card line, you're on the air.
@@ -304,7 +304,7 @@ Is this Art Bell?
 It is. Turn your radio off, please.
 
 [00:30:25] Caller 9 (Shanelle Monroe):  
-Okay. Turn off. This is Shanelle Monroe calling from Boise, Idaho. And I've gotten through to you once before ten years ago. I'm Kenneth Arnold's granddaughter.
+Okay. Turn off. This is Shanelle Monroe calling from Boise, Idaho. And I've gotten through to you once before 10 years ago. I'm Kenneth Arnold's granddaughter.
 
 [00:30:34] Art Bell:  
 Okay. Well, listen, hon, you're on my international line.

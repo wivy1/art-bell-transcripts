@@ -647,7 +647,7 @@ Yes.
 Chupacabra eggs?
 
 [00:57:13] Caller 3:  
-I don't know if it would be chupacabra. However, they were brought back and researched. The creature that was found was winged when it came out, apparently due to the release of the pressure from being approximately 6,000 feet underwater. Its wingspan totaled approximately two meters.
+I don't know if it would be chupacabra. However, they were brought back and researched. The creature that was found was winged when it came out, apparently due to the release of the pressure from being approximately 6,000 feet underwater. Its wingspan totaled approximately 2 meters.
 
 [00:57:39] Art Bell:  
 Are there photographs of this?

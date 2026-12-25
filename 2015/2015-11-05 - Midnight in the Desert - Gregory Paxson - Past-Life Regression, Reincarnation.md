@@ -696,7 +696,7 @@ I agree with you. The realist- Look, I'm looking for you know what's true.
 Me too.
 
 [00:49:12] Gregory Paxson:  
-And what's true is you know through most of our lifetimes, back to reincarnation, if you like, we were illiterate. What we knew was what we learned from the other people in the village, and we might have traveled you know ten miles from the place where we grew up, in the course of our lives.
+And what's true is you know through most of our lifetimes, back to reincarnation, if you like, we were illiterate. What we knew was what we learned from the other people in the village, and we might have traveled you know 10 miles from the place where we grew up, in the course of our lives.
 
 [00:49:33] Art Bell:  
 Gotcha.
@@ -1262,7 +1262,7 @@ That does happen, but it's extremely rare.
 Huh.
 
 [01:20:42] Gregory Paxson:  
-I belonged for years to what was then called the Association for Past Life Research and Therapy, which was a group started back in the very early 80s by a group of psychologists and psychiatrists in California as a sort of support group for each other because they were having the experience you started our conversation with of taking a patient back to the source of a problem and finding them describing a previous life, and fortunately they were open to people like me who are not specifically psychotherapists or psychiatrists or psychologists, but might be doing this kind of work. And it provided the opportunity, especially as the membership grew to toward a thousand people all over the world who do regressions, that somebody did a study, and what they found was by inquiring of all these regressionists that someone will speak a language they don't know in this lifetime in about six out of ten thousand sessions.
+I belonged for years to what was then called the Association for Past Life Research and Therapy, which was a group started back in the very early 80s by a group of psychologists and psychiatrists in California as a sort of support group for each other because they were having the experience you started our conversation with of taking a patient back to the source of a problem and finding them describing a previous life, and fortunately they were open to people like me who are not specifically psychotherapists or psychiatrists or psychologists, but might be doing this kind of work. And it provided the opportunity, especially as the membership grew to toward 1,000 people all over the world who do regressions, that somebody did a study, and what they found was by inquiring of all these regressionists that someone will speak a language they don't know in this lifetime in about six out of ten thousand sessions.
 
 [01:21:40] Art Bell:  
 Wow!
@@ -1316,7 +1316,7 @@ My favorite is actually a woman who came to me who is a professional therapist,
 Yes,
 
 [01:23:16] Gregory Paxson:  
-Who had a side fascination with ancient Egypt, went on a trip there, a guided trip, and was in a crypt somewhere where she was looking at the hieroglyphics and kind of, I guess, muttering to herself without realizing it. When finally, and her instructor behind her, the leader of this group said, "My God, you can read hieroglyphics better than I can, and I've been studying for ten years." She said, "Oh my God, I'm reading this stuff," and that's the reason she came to me. I mean, one thing I love about my practice is that people will show up with wonderful questions like that. How come I can speak? I can read hieroglyphics? In a regression back to ancient Egypt, she spoke ancient Egyptian, which I still have on tape, thank God, and it sounded kind of guttural. It was an odd-sounding language.
+Who had a side fascination with ancient Egypt, went on a trip there, a guided trip, and was in a crypt somewhere where she was looking at the hieroglyphics and kind of, I guess, muttering to herself without realizing it. When finally, and her instructor behind her, the leader of this group said, "My God, you can read hieroglyphics better than I can, and I've been studying for 10 years." She said, "Oh my God, I'm reading this stuff," and that's the reason she came to me. I mean, one thing I love about my practice is that people will show up with wonderful questions like that. How come I can speak? I can read hieroglyphics? In a regression back to ancient Egypt, she spoke ancient Egyptian, which I still have on tape, thank God, and it sounded kind of guttural. It was an odd-sounding language.
 
 [01:24:09] Art Bell:  
 Okay,

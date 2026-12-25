@@ -942,7 +942,7 @@ You know, you and I share one one interest. It's not broadcasting. It's-it's the
 Oh yes.
 
 [01:09:04] Edward A. Dames:  
-And that has been a passion of mine. And the-the fortunate thing about my work in the last twenty years is because this is a remote viewing is an extremely effective information collection modality. It can be used against anything. Everything in the global mind exists as a pattern of information. So you can turn your attention and collect information in this very rigorous fashion against anything.
+And that has been a passion of mine. And the-the fortunate thing about my work in the last 20 years is because this is a remote viewing is an extremely effective information collection modality. It can be used against anything. Everything in the global mind exists as a pattern of information. So you can turn your attention and collect information in this very rigorous fashion against anything.
 
 [01:09:32] Art Bell:  
 Well, there's a lot of subjects I cover on this program that I can't tell you whether true or false or upside down or what. But with regard to UFOs, well, hell, Ed, once you've seen one good and close up, then there's not a lot of wonder. Well, there's a lot of wondering to do, but there's not any wondering about whether they're real anymore because you know they're real and I do. So,

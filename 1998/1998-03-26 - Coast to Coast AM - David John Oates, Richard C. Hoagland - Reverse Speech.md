@@ -2421,7 +2421,7 @@ You can't get hold of him, huh?
 No.
 
 [02:29:27] Caller 4:  
-Ah, you know what? Seventy-five degrees today here.
+Ah, you know what? 75 degrees today here.
 
 [02:29:32] Art Bell:  
 Really?

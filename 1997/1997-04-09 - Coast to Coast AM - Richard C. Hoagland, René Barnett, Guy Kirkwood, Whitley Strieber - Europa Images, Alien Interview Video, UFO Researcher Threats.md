@@ -34,7 +34,7 @@ Actually, if you do a volume calculation, Europa is about the size of our moon, 
 Yes,
 
 [00:02:57] Richard C. Hoagland:  
-I've been. Who I have debated with on the Mars issue and who, of course, has become rather antagonistic, and Wes Huntress is not exactly in my corner either. And when Ted announced that I was the one who had predicted this, to come up with a concept seventeen years ago, you could see Wes Huntress really gulp. But they they they toughed it out and they discussed the extraordinary possibilities, and they were extraordinarily conservative. I mean, what I would like to do when we come back on next week is to lim out what I think is really waiting for us, and the fact that there is an aggressive NASA effort now to go to Europa to send missions. Huntress was talking about going into orbit and taking pictures. Greeley was talking about getting down to the surface and drilling through the ice, and Ted said querulously, " Well, how exactly do you, by remote control, go down through several miles of ice? And Huntress kind of let the cat out of the bag when he said, " Well, we've been doing some interesting things in the Antarctic along these lines." What has NASA been doing in the Antarctic?
+I've been. Who I have debated with on the Mars issue and who, of course, has become rather antagonistic, and Wes Huntress is not exactly in my corner either. And when Ted announced that I was the one who had predicted this, to come up with a concept 17 years ago, you could see Wes Huntress really gulp. But they they they toughed it out and they discussed the extraordinary possibilities, and they were extraordinarily conservative. I mean, what I would like to do when we come back on next week is to lim out what I think is really waiting for us, and the fact that there is an aggressive NASA effort now to go to Europa to send missions. Huntress was talking about going into orbit and taking pictures. Greeley was talking about getting down to the surface and drilling through the ice, and Ted said querulously, " Well, how exactly do you, by remote control, go down through several miles of ice? And Huntress kind of let the cat out of the bag when he said, " Well, we've been doing some interesting things in the Antarctic along these lines." What has NASA been doing in the Antarctic?
 
 [00:03:58] Art Bell:  
 Good question.
@@ -76,7 +76,7 @@ Nope.
 How can they have missed that?
 
 [00:07:11] Richard C. Hoagland:  
-Well, space is huge, and we're very tiny, and this has happened before. It's just never happened in the multimedia, multi-cable, multi-CNN, MSNBC internet world where you know you stub your toe in Afghanistan and we have pictures of it thirty minutes later.
+Well, space is huge, and we're very tiny, and this has happened before. It's just never happened in the multimedia, multi-cable, multi-CNN, MSNBC internet world where you know you stub your toe in Afghanistan and we have pictures of it 30 minutes later.
 
 [00:07:28] Art Bell:  
 Sure.

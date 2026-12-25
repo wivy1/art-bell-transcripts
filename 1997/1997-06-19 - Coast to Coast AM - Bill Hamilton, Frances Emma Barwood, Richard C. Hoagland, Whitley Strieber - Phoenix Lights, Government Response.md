@@ -350,7 +350,7 @@ Now I know you are a listener when you can be to my program.
 Right.
 
 [00:38:15] Art Bell:  
-Going to shortly be going to Richard C. Hoagland. Richard C. Hoagland, incredibly, called this whole thing. He said, twenty-four hours prior to the beginning of all this, even the first report, that something big was about to happen in Phoenix. Did you hear? You heard part of that, didn't you?
+Going to shortly be going to Richard C. Hoagland. Richard C. Hoagland, incredibly, called this whole thing. He said, 24 hours prior to the beginning of all this, even the first report, that something big was about to happen in Phoenix. Did you hear? You heard part of that, didn't you?
 
 [00:38:38] Frances Barwood:  
 Yes, and I talked to Richard earlier tonight, and I'll tell you, it's getting pretty creepy. It's absolutely fascinating, and it's kind of waiting for all the puzzle pieces to fit.
@@ -638,7 +638,7 @@ But the computer popped out Orion nineteen point five degrees over the horizon o
 Yes,
 
 [01:03:53] Richard C. Hoagland:  
-Lost in dim memory now, except for a spate of news coverage in the last twenty-four hours. I said, "I wonder about Phoenix," and that, of course, got me thinking about the meaning of Phoenix. Which, of course, suddenly, you know, you get hit between the eyes. For God's sake, Phoenix is one of two American cities which are tied in to this whole Egyptian mythos. Do you know the other one?
+Lost in dim memory now, except for a spate of news coverage in the last 24 hours. I said, "I wonder about Phoenix," and that, of course, got me thinking about the meaning of Phoenix. Which, of course, suddenly, you know, you get hit between the eyes. For God's sake, Phoenix is one of two American cities which are tied in to this whole Egyptian mythos. Do you know the other one?
 
 [01:04:20] Art Bell:  
 Washington D.C.
@@ -770,7 +770,7 @@ Now think of the sequence. We did our program on Tuesday night, Wednesday mornin
 Right.
 
 [01:19:13] Richard C. Hoagland:  
-This occurs less than twelve hours later.
+This occurs less than 12 hours later.
 
 [01:19:16] Art Bell:  
 That's right.
@@ -788,7 +788,7 @@ One can again draw very disturbing conclusions. I was not there. I don't know if
 In fact, they're dead quiet about it right now,
 
 [01:19:45] Richard C. Hoagland:  
-Which is interesting. What disturbs me most is the first death, which occurred in November, a month before Pathfinder launch, when the program, or the yeah, the program manager of the of this program suddenly dies under unusual circumstances in a hospital of an embolism. Now, when you look at the NASA family, which is twenty one thousand people and falling, and you look at the much tinier Pathfinder family within that NASA community of tops, maybe a couple hundred people, having three people die within a few months under strange circumstances.
+Which is interesting. What disturbs me most is the first death, which occurred in November, a month before Pathfinder launch, when the program, or the yeah, the program manager of the of this program suddenly dies under unusual circumstances in a hospital of an embolism. Now, when you look at the NASA family, which is 21,000 people and falling, and you look at the much tinier Pathfinder family within that NASA community of tops, maybe a couple hundred people, having three people die within a few months under strange circumstances.
 
 [01:20:29] Art Bell:  
 Key,

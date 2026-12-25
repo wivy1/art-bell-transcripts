@@ -59,7 +59,7 @@ Well, in the world of UFOs, a very interesting thing happened last October. In m
 And I can imagine an alternative explanation for that. Every night, all the people I talk to, my friends on ham radio, they're all running outside saying, "Whoa, look at Mars! Look at Mars!" You know, and we're dragging telescopes out and looking at Mars. My point is, we were all looking at the sky at night.
 
 [00:05:46] Whitley Strieber:  
-Well, that could be one of the reasons, except it wouldn't explain. I mean, it could be one of the reasons this time, but it wouldn't explain the consistency of the pattern over now the past fifty years. It's the only consistent pattern in UFO sighting that that UFO sightings increase when Mars is close, and in many of those instances, Mars has been closer, but not close enough, not like it is now, not spectacularly close. This one, it's true, it's spectacularly close, and I'm sure that a lot more people are looking at the sky than normal. But we are having some unusual things happen, quite unusual. First, there's been some amazingly good UFO video taken. Some of the, in fact, two of the best and most convincing pieces of UFO video have appeared in the past three weeks.
+Well, that could be one of the reasons, except it wouldn't explain. I mean, it could be one of the reasons this time, but it wouldn't explain the consistency of the pattern over now the past 50 years. It's the only consistent pattern in UFO sighting that that UFO sightings increase when Mars is close, and in many of those instances, Mars has been closer, but not close enough, not like it is now, not spectacularly close. This one, it's true, it's spectacularly close, and I'm sure that a lot more people are looking at the sky than normal. But we are having some unusual things happen, quite unusual. First, there's been some amazingly good UFO video taken. Some of the, in fact, two of the best and most convincing pieces of UFO video have appeared in the past three weeks.
 
 [00:06:40] Art Bell:  
 Oh,
@@ -1051,7 +1051,7 @@ And let's use love's fire because we've already you know want to ignite the libi
 Yes.
 
 [01:23:36] Evelyn Paglini:  
-We'd use a red female image candle to represent, let's say, the female who's trying to attract him. And we would start them out, ooh, a good maybe twelve inches apart.
+We'd use a red female image candle to represent, let's say, the female who's trying to attract him. And we would start them out, ooh, a good maybe 12 inches apart.
 
 [01:23:47] Art Bell:  
 Huh.
@@ -1587,7 +1587,7 @@ Hello.
 Hi.
 
 [01:55:32] Caller 1:  
-Hi. I am Wiccan. I've been practicing for fifteen years now.
+Hi. I am Wiccan. I've been practicing for 15 years now.
 
 [01:55:38] Art Bell:  
 Mm-hmm.

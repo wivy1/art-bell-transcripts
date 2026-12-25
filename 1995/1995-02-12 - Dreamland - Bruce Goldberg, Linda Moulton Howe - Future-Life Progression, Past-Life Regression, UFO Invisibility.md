@@ -1155,7 +1155,7 @@ Now, of course, they lost because now there's so much evidence cropping up, and 
 You you sound a lot more sure these days to me of this sort of thing than you were when I first began interviewing you long ago, Doctor. Is that true?
 
 [01:32:25] Bruce Goldberg:  
-Well, I mean it's only been you know a couple of years, a year and a half or so. But I I'm just starting to see as far as I mean I don't have any doubt. I've never doubted the extraterrestrial contact, if you will, because of of my work going back over twenty years, and I have cases of extraterrestrial contact going back about seventeen or eighteen years ago.
+Well, I mean it's only been you know a couple of years, a year and a half or so. But I I'm just starting to see as far as I mean I don't have any doubt. I've never doubted the extraterrestrial contact, if you will, because of of my work going back over 20 years, and I have cases of extraterrestrial contact going back about seventeen or eighteen years ago.
 
 What I what I have been more more acquainted with with some of my more recent patients have been simply the extent of the government cover up.
 

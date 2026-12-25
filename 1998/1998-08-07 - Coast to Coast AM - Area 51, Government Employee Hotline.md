@@ -166,7 +166,7 @@ Well, when you drive at night, you tend to look at the stars quite a bit.
 That's right.
 
 [00:14:13] Caller 1:  
-And I was watching this I just figured it wasn't, you know, a regular airplane, right? Mm-hmm. Now, unless we have figured out a way to make the g forces negligible or the laws of physics not apply, it was going in a straight line and immediately-I mean, immediately-did a ninety-degree turn and was going in ninety degrees.
+And I was watching this I just figured it wasn't, you know, a regular airplane, right? Mm-hmm. Now, unless we have figured out a way to make the g forces negligible or the laws of physics not apply, it was going in a straight line and immediately-I mean, immediately-did a 90-degree turn and was going in 90 degrees.
 
 [00:14:40] Art Bell:  
 You know what that would do to a human being?
@@ -922,7 +922,7 @@ Like a star, but it was that at sundown, and I figured, well, maybe this might b
 Huh. Satellites don't do that.
 
 [00:43:41] Caller 7 (Fred):  
-And then the other three went directly over the southern horizon. We all looked at each other. So we happened to have radio contact with the operations light room up there, and we contacted them and asked them to check the scope see if anything was up. And there was nothing on the scope. So we looked at each other and says, "Well, that's kind of amazing." But anyway, what happened was about thirty seconds later, the three that went all over the south horizon came directly back and went to the north horizon, and they did that in about, like I say, thirty seconds, horizon to horizon, absolutely no sound. You know, of course, the satellites don't do that either. So.
+And then the other three went directly over the southern horizon. We all looked at each other. So we happened to have radio contact with the operations light room up there, and we contacted them and asked them to check the scope see if anything was up. And there was nothing on the scope. So we looked at each other and says, "Well, that's kind of amazing." But anyway, what happened was about 30 seconds later, the three that went all over the south horizon came directly back and went to the north horizon, and they did that in about, like I say, 30 seconds, horizon to horizon, absolutely no sound. You know, of course, the satellites don't do that either. So.
 
 [00:44:23] Art Bell:  
 No, they do not.
@@ -1390,7 +1390,7 @@ Yeah, I'm. I'm not sure that's dramatic enough to justify going outside. You kno
 Well, take a look at it anyway. Might be good practice now.
 
 [01:03:10] Art Bell:  
-If we had a big rock, say about six miles wide, bearing down on us. Now you're talking. Good reason for a remote. End of the world broadcast.
+If we had a big rock, say about 6 miles wide, bearing down on us. Now you're talking. Good reason for a remote. End of the world broadcast.
 
 [01:03:20] Caller 10:  
 Well, yeah. I think this is a tune-up.

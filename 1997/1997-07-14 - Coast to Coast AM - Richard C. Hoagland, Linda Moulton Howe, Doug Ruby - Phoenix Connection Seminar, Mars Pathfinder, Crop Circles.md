@@ -26,7 +26,7 @@ We have had a rather remarkably interesting four hours, ladies and gentlemen in 
 That makes me nervous just to hear that. So, good evening, everybody. Richard, what you could do for the national audience would be to sort of encapsulate, and I know that's hard for you, Richard. What's happening this evening so far?
 
 [00:03:18] Richard C. Hoagland:  
-Well, let's see. How should I begin? What I'd like to do is to have each of our presenters, who are mic'd and seated and ready, encapsulate briefly their part of the evening. And all I'll say is that for the last fifteen years we have been investigating an astonishingly interesting mystery on another world. And right now tonight, and I will say it on Art Bell Show, I am now convinced that we are more than likely on that other world with Pathfinder.
+Well, let's see. How should I begin? What I'd like to do is to have each of our presenters, who are mic'd and seated and ready, encapsulate briefly their part of the evening. And all I'll say is that for the last 15 years we have been investigating an astonishingly interesting mystery on another world. And right now tonight, and I will say it on Art Bell Show, I am now convinced that we are more than likely on that other world with Pathfinder.
 
 [00:03:49] Art Bell:  
 Now wait a minute! I want to hear some applause for that.
@@ -89,7 +89,7 @@ I think I do. I'd like to make the comparison that in Sedona, Arizona, we have r
 Ah, very well said. The point that I was trying to make is that since we apparently have landed where we have landed, we've found a lot of rocks and given them very cute names, but I have yet to see any sort of revelation that might rival that which we would find if we went to Cydonia.
 
 [00:12:29] Richard C. Hoagland:  
-Well, see, this has been my problem for some time. Back during the planning of the Pathfinder mission, it was obvious that if you wanted to set a spacecraft down inside the confines of the complex on Mars, if you wanted to set it in a city square, or next to the pyramids, or maybe down next to the face, the kind of rocket thrust, descent on your own jet exhaust approach of Viking twenty years ago simply wouldn't make it because of the unevenness of the terrain and the possibility of you know angular things sticking up out of the ground and perhaps even artifacts on a scale much smaller than we could see in any photographs, you probably would crash. So the airbag technology, this incredibly interesting and highly suspect tetrahedral airbag technology, seemed perfect for setting a spacecraft down at Cydonia if one so desired. That of course only left the political will. Well, what I find remarkable is that again and again during this mission, I cannot count how many times various team members, flight controllers, members of the general public, you know, friends of mine like John Holliman at CNN have all discussed the aspect of finding life on Mars. We're going to find life on Mars someday. We're going to find evidence of water. We're going to find evidence of fossils. We're going to find the chemistry in the soil or in the rocks at this Pathfinder landing site. Life on Mars. We must find life on Mars. While over the hill, a few miles away, reachable by this spacecraft, if someone had so deigned to aim her there, this spacecraft could have given us the definitive information if there ever had been life on Mars, and we blew it.
+Well, see, this has been my problem for some time. Back during the planning of the Pathfinder mission, it was obvious that if you wanted to set a spacecraft down inside the confines of the complex on Mars, if you wanted to set it in a city square, or next to the pyramids, or maybe down next to the face, the kind of rocket thrust, descent on your own jet exhaust approach of Viking 20 years ago simply wouldn't make it because of the unevenness of the terrain and the possibility of you know angular things sticking up out of the ground and perhaps even artifacts on a scale much smaller than we could see in any photographs, you probably would crash. So the airbag technology, this incredibly interesting and highly suspect tetrahedral airbag technology, seemed perfect for setting a spacecraft down at Cydonia if one so desired. That of course only left the political will. Well, what I find remarkable is that again and again during this mission, I cannot count how many times various team members, flight controllers, members of the general public, you know, friends of mine like John Holliman at CNN have all discussed the aspect of finding life on Mars. We're going to find life on Mars someday. We're going to find evidence of water. We're going to find evidence of fossils. We're going to find the chemistry in the soil or in the rocks at this Pathfinder landing site. Life on Mars. We must find life on Mars. While over the hill, a few miles away, reachable by this spacecraft, if someone had so deigned to aim her there, this spacecraft could have given us the definitive information if there ever had been life on Mars, and we blew it.
 
 [00:14:22] Art Bell:  
 All right, Richard. My question to you and to any of the people, the experts you may have there, is since we apparently have landed where we have, my question is simply why?
@@ -251,7 +251,7 @@ All right, Richard, may I interject and give you a little bit of news?
 Absolutely.
 
 [00:39:26] Art Bell:  
-I just received the fax, and I've been getting several of these over the last several days. Are you or is Mr. Hoagland aware of a huge UFO hovering over LaGrange, Georgia, right now? The craft has already been seen by well over ten thousand people. It is hovering over the town at an altitude of about ten thousand feet, so it's clearly visible to everyone. This may be the beginning of something big. From Thomas Trent in LaGrange, Georgia.
+I just received the fax, and I've been getting several of these over the last several days. Are you or is Mr. Hoagland aware of a huge UFO hovering over LaGrange, Georgia, right now? The craft has already been seen by well over 10,000 people. It is hovering over the town at an altitude of about ten thousand feet, so it's clearly visible to everyone. This may be the beginning of something big. From Thomas Trent in LaGrange, Georgia.
 
 [00:39:58] Richard C. Hoagland:  
 Well, what we need is video, and we need to get it to Keith, and we need to get it up on the web so we can all look at it.
@@ -320,7 +320,7 @@ The actual latitude given in the film is the latitude of Cydonia from Viking on 
 Yes.
 
 [00:48:04] Richard C. Hoagland:  
-And there is some anticipation by the powers that be that something is going to happen. And the natural response of human beings, particularly in the last six thousand years, to any inflection of the curve is fear and loathing and terror. So the military, doing their job, must be prepared for the unknown. That does not mean that the negative unknown has to occur. It merely means that they are on the inside and may know a little bit more than we on the outside, who are projecting a separate set of curves and arriving possibly at the same destination.
+And there is some anticipation by the powers that be that something is going to happen. And the natural response of human beings, particularly in the last 6,000 years, to any inflection of the curve is fear and loathing and terror. So the military, doing their job, must be prepared for the unknown. That does not mean that the negative unknown has to occur. It merely means that they are on the inside and may know a little bit more than we on the outside, who are projecting a separate set of curves and arriving possibly at the same destination.
 
 [00:48:48] Art Bell:  
 I really think that what you are suggesting is entirely possible, and that they are in preparation for some event that they foresee, as you have foreseen, Richard. I would be curious. I don't have a map in front of me, but the latitude of Georgia as a state is generally fairly consistent with that of Phoenix or with Arizona, is it not?
@@ -332,7 +332,7 @@ Well, if you give me a town, I've got Redshift here. I can actually go in. If yo
 Well, it's north of Atlanta, and you're being heard in Atlanta right now. LaGrange, Georgia, is some miles north of Atlanta, Richard. Not very far.
 
 [00:49:31] Richard C. Hoagland:  
-About thirty miles north. Okay.
+About 30 miles north. Okay.
 
 [00:49:33] Art Bell:  
 30 miles north.

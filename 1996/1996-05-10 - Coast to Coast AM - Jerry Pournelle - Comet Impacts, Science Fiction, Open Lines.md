@@ -881,10 +881,10 @@ Hi, calling from Duluth.
 Duluth, Minnesota. Yes, sir.
 
 [01:07:05] Caller 4:  
-Yeah, I just want to make comment on something that washed up on shore here in Duluth, a giant egg, five foot across.
+Yeah, I just want to make comment on something that washed up on shore here in Duluth, a giant egg, 5 foot across.
 
 [01:07:15] Art Bell:  
-A giant egg five feet across?
+A giant egg 5 feet across?
 
 [01:07:17] Caller 4:  
 Yep, it's at the Duluth Zoo right now.
@@ -914,7 +914,7 @@ So?
 I think I would want to stand well back or have an Abrams tank to be in when that thing hatches.
 
 [01:07:40] Caller 4:  
-Yeah, they have it under isolation. They're not sure what it is. I guess they have someone coming from Washington to look at it. But they said it's five foot across.
+Yeah, they have it under isolation. They're not sure what it is. I guess they have someone coming from Washington to look at it. But they said it's 5 foot across.
 
 [01:07:49] Art Bell:  
 Now the question is, how many zoologists will it take to sit on it?

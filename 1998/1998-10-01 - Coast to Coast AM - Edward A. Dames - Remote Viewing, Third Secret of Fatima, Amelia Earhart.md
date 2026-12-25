@@ -527,7 +527,7 @@ You're in Micronesia, and you're in the country of Kiribati. That's spelled K-I-
 The Gilbert Islands. All right, I'm trying.
 
 [00:33:36] Edward A. Dames:  
-Tungaru is the name of that part of Kiribati, and the former name was the Gilberts. The Kiribati has three island groups. It's a country. At no point in the country is the elevation more than about two meters above ground, above the ocean level. So if the seas ever rise, that entire country will be gone. That's a real fear, by the way. There.
+Tungaru is the name of that part of Kiribati, and the former name was the Gilberts. The Kiribati has three island groups. It's a country. At no point in the country is the elevation more than about 2 meters above ground, above the ocean level. So if the seas ever rise, that entire country will be gone. That's a real fear, by the way. There.
 
 [00:34:02] Art Bell:  
 Can you help me with a reference here?
@@ -1016,7 +1016,7 @@ In Boston, a baby girl born to a comatose nursing home woman who had apparently 
 Bicycle activists in the beach town of Santa Cruz have devised a rather creative way to get people to leave their cars at home. They've placed public bikes downtown for use by anyone who wants to borrow one. About 35 yellow bikes were just left near stores, stop signs, and parks this weekend. No, it's not an episode of Candid Camera. All of the bikes have stickers identifying them as public bikes and telling riders to leave them unlocked. The public bikes were donated or taken from the police auction yard. Marylise Cortese for ABC News, Sacramento.
 
 [01:19:05] Dorothy McIntyre:  
-Eleven people were slightly injured Sunday when a Dallas-bound AirTran flight with 105 people on board skidded off a runway after returning to Atlanta because the pilot had detected a problem with the hydraulic system. AirTran Flight 867 returned to Atlanta about five minutes after takeoff. AirTran is formerly known as ValuJet. This is ABC News.
+11 people were slightly injured Sunday when a Dallas-bound AirTran flight with 105 people on board skidded off a runway after returning to Atlanta because the pilot had detected a problem with the hydraulic system. AirTran Flight 867 returned to Atlanta about five minutes after takeoff. AirTran is formerly known as ValuJet. This is ABC News.
 
 [01:19:57] Dorothy McIntyre:  
 I'm Dorothy McIntyre, ABC News.

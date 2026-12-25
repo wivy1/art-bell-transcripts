@@ -449,7 +449,7 @@ And I made a few inquiries, and lo and behold, in the usual kind of you know sku
 Yeah.
 
 [01:06:51] Nick Cook:  
-And it's actually a 44-page presentational document on a Boeing proposal, nothing more than that, to work with this guy called Evgeny Podkletnov, a Russian who has- he's actually been working in the anti-gravity field for about ten years, and he's developed something he claims called an impulse gravity generator.
+And it's actually a 44-page presentational document on a Boeing proposal, nothing more than that, to work with this guy called Evgeny Podkletnov, a Russian who has- he's actually been working in the anti-gravity field for about 10 years, and he's developed something he claims called an impulse gravity generator.
 
 [01:07:17] Art Bell:  
 And what does that appear to achieve? I mean, what do we know about it?

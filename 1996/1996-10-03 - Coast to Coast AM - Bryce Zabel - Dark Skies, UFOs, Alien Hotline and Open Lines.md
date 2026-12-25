@@ -74,7 +74,7 @@ And, but all of us who started it, CNN, believed in the concept. We thought that
 Oh, it certainly has.
 
 [00:11:35] Bryce Zabel:  
-Yeah. So you know, the journalism was my my, you know, first foray into having to write, you know, for television, writing words and pictures together to match. About ten years ago, my wife suggested I give screenwriting a try, and I'd never even seen a screenplay at the time. And got a couple of them and said, this looks okay. You don't have to know that many adjectives and adverbs to write a screenplay. So I gave it a shot, and the first two scripts I wrote became TV series, which is incredibly fortuitous and lucky. But
+Yeah. So you know, the journalism was my my, you know, first foray into having to write, you know, for television, writing words and pictures together to match. About 10 years ago, my wife suggested I give screenwriting a try, and I'd never even seen a screenplay at the time. And got a couple of them and said, this looks okay. You don't have to know that many adjectives and adverbs to write a screenplay. So I gave it a shot, and the first two scripts I wrote became TV series, which is incredibly fortuitous and lucky. But
 
 [00:12:07] Art Bell:  
 So you're going to encourage a million people to give it all up and go to Hollywood, and that just doesn't happen, does it?
@@ -194,7 +194,7 @@ All right, stay right where you are. From the high desert on a night when green 
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:20:48] Art Bell:  
-All right, once again, here I am. Man, what a night! You wouldn't believe what's going on down here. My guest is Bryce Zabel, and it could not have been timed better for Bryce in a lot of ways. By the way, in the shameless plug file, thank you very much. News Talk 780 KOH Reno for a first wire report on this object seen by millions across the West. And I'm going to read you something that I have no, absolutely no confirmation of. We're trying to confirm it right now, and this may well be total bull. But we we have had a few indications that something has hit the ground, and I'll just read you this. This may be total bull, but I do have a return number, and we're trying to get through. So if Jason, Jason, if you're out there, unbusy your phone so we can get through. He sent this as something he got from Edwards Air Force Base in California. Tonight, three October '96 at about 20:15 hours, Edwards Air Force Base personnel witnessed a strange green flash in the northeastern section of the sky, about 25 miles from Edwards Air Force Base. Interceptors, it says, were dispatched from Edwards as well as Nellis in Nevada to that section of the state. On arrival, four pilots in F-16C aircraft saw several glowing objects on the ground. The pilots took up station around this area and proceeded to shadow it. Approximately ten minutes later, said glowing objects left the ground at an alarming rate and moved vertically through the formation of planes, and disappeared both visually and on radar in a matter of moments. An investigation is pending. More news to follow, per release from the commanding officer at Edwards Air Force Base, California. Now, this could be absolute poppycock. Something somebody put together very quickly to take advantage of the reports that are real, of something that has streaked across the western sky and has been seen by millions. All right, back now to Bryce Zabel. Interesting developments, eh, Bryce?
+All right, once again, here I am. Man, what a night! You wouldn't believe what's going on down here. My guest is Bryce Zabel, and it could not have been timed better for Bryce in a lot of ways. By the way, in the shameless plug file, thank you very much. News Talk 780 KOH Reno for a first wire report on this object seen by millions across the West. And I'm going to read you something that I have no, absolutely no confirmation of. We're trying to confirm it right now, and this may well be total bull. But we we have had a few indications that something has hit the ground, and I'll just read you this. This may be total bull, but I do have a return number, and we're trying to get through. So if Jason, Jason, if you're out there, unbusy your phone so we can get through. He sent this as something he got from Edwards Air Force Base in California. Tonight, three October '96 at about 20:15 hours, Edwards Air Force Base personnel witnessed a strange green flash in the northeastern section of the sky, about 25 miles from Edwards Air Force Base. Interceptors, it says, were dispatched from Edwards as well as Nellis in Nevada to that section of the state. On arrival, four pilots in F-16C aircraft saw several glowing objects on the ground. The pilots took up station around this area and proceeded to shadow it. Approximately 10 minutes later, said glowing objects left the ground at an alarming rate and moved vertically through the formation of planes, and disappeared both visually and on radar in a matter of moments. An investigation is pending. More news to follow, per release from the commanding officer at Edwards Air Force Base, California. Now, this could be absolute poppycock. Something somebody put together very quickly to take advantage of the reports that are real, of something that has streaked across the western sky and has been seen by millions. All right, back now to Bryce Zabel. Interesting developments, eh, Bryce?
 
 [00:23:17] Bryce Zabel:  
 It certainly is. I'm certainly curious. Although I have to ask you, who do you think this Jason character is?
@@ -521,7 +521,7 @@ No.
 Okay. The face on Mars, Bryce. Will you deal with things like that?
 
 [00:45:18] Bryce Zabel:  
-Yeah, I love the face on Mars. I wrote a feature film about the face on Mars called The Face ten years ago, and Joel Silver, who you probably remember from Lethal Weapon pictures and all that, was going to produce it. And along came Detain and kind of messed up the movie because it was about a race between the Russians, the Americans, to get there and find out what was going on. Things like that. I'm very interested in tying into the Dark Skies scheme of things, and you will be seeing something about the face on Mars at some point.
+Yeah, I love the face on Mars. I wrote a feature film about the face on Mars called The Face 10 years ago, and Joel Silver, who you probably remember from Lethal Weapon pictures and all that, was going to produce it. And along came Detain and kind of messed up the movie because it was about a race between the Russians, the Americans, to get there and find out what was going on. Things like that. I'm very interested in tying into the Dark Skies scheme of things, and you will be seeing something about the face on Mars at some point.
 
 [00:45:47] Art Bell:  
 All right, let us begin to sprinkle in some calls here and see what people have to say. First time caller line, you're on the air with Bryce Zabel. Hi.
@@ -695,7 +695,7 @@ Okay, so in in the first episode, you saw John Loengard use it with Jesse Marcel
 That's right. Have you personally ever seen a UFO?
 
 [00:53:30] Bryce Zabel:  
-You know, it's interesting that you say that because I understand that when Spielberg was asked those questions after Close Encounters, he used to say it was too personal for him to talk about. Instead of answering no, and and I have, and I'd love to have some kind of glib answer, but the truth is, I've seen I've seen my share of lights in the sky that I think everybody has seen, and I would ascribe the likelihood of all the things that I have seen that they were just, you know, identifiable events to be very high. So I haven't seen anything that would be a good sighting. I do, however, have a number of people who I consider to be good, solid witnesses, and some friends and some just people that I've come to know who have seen things much more up close and personal, and they were very real to them. Tobe Hooper, Tobe Hooper, for example, who directed the pilot, saw your basic cigar-shaped UFO in Texas, I think, over twenty years ago, and it was anything but just a light in the sky. Toby described it as being the real deal. I mean,
+You know, it's interesting that you say that because I understand that when Spielberg was asked those questions after Close Encounters, he used to say it was too personal for him to talk about. Instead of answering no, and and I have, and I'd love to have some kind of glib answer, but the truth is, I've seen I've seen my share of lights in the sky that I think everybody has seen, and I would ascribe the likelihood of all the things that I have seen that they were just, you know, identifiable events to be very high. So I haven't seen anything that would be a good sighting. I do, however, have a number of people who I consider to be good, solid witnesses, and some friends and some just people that I've come to know who have seen things much more up close and personal, and they were very real to them. Tobe Hooper, Tobe Hooper, for example, who directed the pilot, saw your basic cigar-shaped UFO in Texas, I think, over 20 years ago, and it was anything but just a light in the sky. Toby described it as being the real deal. I mean,
 
 [00:54:42] Art Bell:  
 Yeah, I Bryce, I saw the real deal.
@@ -1310,7 +1310,7 @@ We're cranking,
 Cranking. We're
 
 [01:30:03] Bryce Zabel:  
-Cranking. By the way, just as something that was very unusual in the world of series television, you know, I thought we had a terrific two-hour pilot, and then we had actually Brent and I, among these backup scripts, had written an episode called "Paranoia Strikes Deep," which was which took place exclusively in Dallas, Texas. And the network originally said, " Well, we don't think anyone will be interested in Kennedy because we had they had done the JFK movie that Oliver Stone had done, and they'd re-aired it, and it didn't do well for them. So they said, ' No one will be interested in Kennedy, so you can't do that.' So we had to throw out our ' Paranoia Strikes Deep' script, and We shot another episode instead about Loengard going home in the aftermath to get money and and frankly we all looked at that film about three weeks ago and said you know this is a good episode but it ain't a great episode and so we literally put it downstream you'll see some version of it air later and we we wrote an entire new episode that merged the the best parts of the paranoia script in with the Roswell situation and made the episode that you saw last week Moving Targets and and that is highly unusual we the crew had to kill themselves we did a we normally would have like a forty day post we did the post on that in eleven days
+Cranking. By the way, just as something that was very unusual in the world of series television, you know, I thought we had a terrific two-hour pilot, and then we had actually Brent and I, among these backup scripts, had written an episode called "Paranoia Strikes Deep," which was which took place exclusively in Dallas, Texas. And the network originally said, " Well, we don't think anyone will be interested in Kennedy because we had they had done the JFK movie that Oliver Stone had done, and they'd re-aired it, and it didn't do well for them. So they said, ' No one will be interested in Kennedy, so you can't do that.' So we had to throw out our ' Paranoia Strikes Deep' script, and We shot another episode instead about Loengard going home in the aftermath to get money and and frankly we all looked at that film about three weeks ago and said you know this is a good episode but it ain't a great episode and so we literally put it downstream you'll see some version of it air later and we we wrote an entire new episode that merged the the best parts of the paranoia script in with the Roswell situation and made the episode that you saw last week Moving Targets and and that is highly unusual we the crew had to kill themselves we did a we normally would have like a forty day post we did the post on that in 11 days
 
 [01:31:27] Art Bell:  
 Yikes
@@ -1412,7 +1412,7 @@ Bryce Stonehenge was 191 circles covering 10 acres, done in 10 to 15 minutes dur
 Now the ten to fifteen-minute notice-where'd that come from?
 
 [01:36:04] Art Bell:  
-That came from a pilot who flew over that precise area, and then flew over it again fifteen minutes later and signed an affidavit.
+That came from a pilot who flew over that precise area, and then flew over it again 15 minutes later and signed an affidavit.
 
 [01:36:14] Bryce Zabel:  
 Well, shocking is the only word that you can express. Now you've probably done a number of programs delving into the subject. Is there a consensus that you feel is emerging as to what's going on?
@@ -2357,7 +2357,7 @@ I am in Santa Maria, California, sir. I'm calling in regards to the Green light 
 Yes, sir.
 
 [02:20:17] Caller 26:  
-I saw that plain as day, and it looked like it fell maybe like the last caller had said earlier, maybe ten miles away, fifteen miles away. That's how clear it looked.
+I saw that plain as day, and it looked like it fell maybe like the last caller had said earlier, maybe 10 miles away, 15 miles away. That's how clear it looked.
 
 [02:20:27] Art Bell:  
 That's what everybody is saying. Yes.
@@ -2375,7 +2375,7 @@ Oh, really? Yeah, that's what I heard in Maricopa, right?
 That's right.
 
 [02:20:49] Caller 26:  
-Yes, that's what I heard too, and that's not very far from where I'm at, maybe thirty miles.
+Yes, that's what I heard too, and that's not very far from where I'm at, maybe 30 miles.
 
 [02:20:53] Art Bell:  
 Really?

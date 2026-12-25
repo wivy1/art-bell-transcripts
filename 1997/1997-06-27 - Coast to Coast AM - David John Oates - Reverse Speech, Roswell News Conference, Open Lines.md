@@ -1711,7 +1711,7 @@ Okay,
 So information, machines, tapes, videos,
 
 [02:10:18] David John Oates:  
-The whole, the whole lot. Yeah, we're fairly well equipped. I've really spent most of the last eighteen months just getting a product line together to get the information out, and also the products style fund does as well. We're not, you know, I don't have any grants or anything like that. This is purely self-funded, and so all of that helps us. Or you can go to my website at `www.reversespeech.com`.
+The whole, the whole lot. Yeah, we're fairly well equipped. I've really spent most of the last 18 months just getting a product line together to get the information out, and also the products style fund does as well. We're not, you know, I don't have any grants or anything like that. This is purely self-funded, and so all of that helps us. Or you can go to my website at `www.reversespeech.com`.
 
 [02:10:44] Art Bell:  
 All right, my friend, we're out of time. As usual, it has been stunning. Thank you, David.

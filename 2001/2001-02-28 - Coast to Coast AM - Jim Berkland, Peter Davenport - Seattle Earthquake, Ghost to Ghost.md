@@ -188,7 +188,7 @@ This is Reba calling from Colville.
 Hello, Reba.
 
 [00:13:04] Caller 1 (Reba) (recording):  
-And I'm calling because my prediction is something that I've seen for the last seventeen years, and that is that there will be a devastating earthquake. I know it will be Seattle area, but I believe it will be the entire West Coast and this spring, and it will be on a in the morning on a bright, beautiful, sunshiny day.
+And I'm calling because my prediction is something that I've seen for the last 17 years, and that is that there will be a devastating earthquake. I know it will be Seattle area, but I believe it will be the entire West Coast and this spring, and it will be on a in the morning on a bright, beautiful, sunshiny day.
 
 [00:13:26] Art Bell (recording):  
 Wow. Anything that would be in the Seattle area and would affect the entire West. Well, I don't know how much of Seattle would be left.
@@ -2136,7 +2136,7 @@ I have not spoken of this in 20 years. Matter of fact, my friend and I, we haven
 Sure.
 
 [02:23:15] Caller 16:  
-Anyway, story short, we had collected our dogs that we were hunting with. It was getting pretty late in the evening, and we rounded this curve in the road. We were back in a very remote area that had only been hunted maybe twice in the last ten years. We had around eighteen head of dogs with us. These dogs stopped suddenly and doubled back. Just startled, just doubled back. They stopped. They were barking, just jumping around, hair bristled, you know, things pretty much bared. Scared the hell out of us, you know. And it was misty looking, but what we saw in edge of the woods was what appeared to be three figures, and they kind of looked at each other like, "Okay, you know." Three figures. Three figures. They appeared to be soldiers, like old Civil War soldiers, Confederate soldiers.
+Anyway, story short, we had collected our dogs that we were hunting with. It was getting pretty late in the evening, and we rounded this curve in the road. We were back in a very remote area that had only been hunted maybe twice in the last 10 years. We had around eighteen head of dogs with us. These dogs stopped suddenly and doubled back. Just startled, just doubled back. They stopped. They were barking, just jumping around, hair bristled, you know, things pretty much bared. Scared the hell out of us, you know. And it was misty looking, but what we saw in edge of the woods was what appeared to be three figures, and they kind of looked at each other like, "Okay, you know." Three figures. Three figures. They appeared to be soldiers, like old Civil War soldiers, Confederate soldiers.
 
 [02:24:16] Art Bell:  
 Really.
@@ -2274,7 +2274,7 @@ Okay, you want very evil?
 We'll take evil.
 
 [02:32:55] Caller 18:  
-Okay, I was living in a house in Maryland, and evidently the area was all woods at one time. I have no idea what drew this thing to this house, but from the time we had moved in, things were going on. I would spend all day cleaning a room, and within fifteen minutes, it was a total disaster again.
+Okay, I was living in a house in Maryland, and evidently the area was all woods at one time. I have no idea what drew this thing to this house, but from the time we had moved in, things were going on. I would spend all day cleaning a room, and within 15 minutes, it was a total disaster again.
 
 [02:33:18] Art Bell:  
 With nobody going in?

@@ -299,7 +299,7 @@ Hello, Art.
 Hi.
 
 [00:36:18] Caller 8 (Henry):  
-It's good talking to you. I've listened to you when you all before you went to the Philippines about ten years ago, and I kind of play with semantic arcs. I practice astrology on an amateur level, numerology, but what I'm calling about is George Noory's interview with this-I forget his name-Greg Miller, I think it was. Didn't hear it, huh?
+It's good talking to you. I've listened to you when you all before you went to the Philippines about 10 years ago, and I kind of play with semantic arcs. I practice astrology on an amateur level, numerology, but what I'm calling about is George Noory's interview with this-I forget his name-Greg Miller, I think it was. Didn't hear it, huh?
 
 [00:36:42] Art Bell:  
 I didn't hear it.
@@ -674,7 +674,7 @@ We know now, for example, that planets are very common.
 Okay.
 
 [01:06:00] Seth Shostak:  
-We didn't know that because the first planets found around other stars weren't found really until ten years ago. So forty-seven, whatever it is, in 1960, we certainly didn't know that. We, but the people that were proposing to do SETI said, "Well, it seems reasonable to assume that planets might be a dime a dozen," but we didn't know the price, and now we do. And it turns out, yeah, they're very common. We -
+We didn't know that because the first planets found around other stars weren't found really until 10 years ago. So forty-seven, whatever it is, in 1960, we certainly didn't know that. We, but the people that were proposing to do SETI said, "Well, it seems reasonable to assume that planets might be a dime a dozen," but we didn't know the price, and now we do. And it turns out, yeah, they're very common. We -
 
 [01:06:24] Art Bell:  
 What we don't know is whether life is common.

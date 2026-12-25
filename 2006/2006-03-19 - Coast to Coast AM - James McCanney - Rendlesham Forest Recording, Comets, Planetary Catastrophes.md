@@ -327,7 +327,7 @@ But EPA, they had a lot of reports changed, and I don't know if people have foll
 Too. Sure, all of this is potentially career ending, you know, for these guys, and so you got to respect them, and you know, as he said, you don't speak out until either you retire or you get angry and you quit or, you know, something. Otherwise, you know, I've been trying to say this for years. People have families, they have children, they have income, they have to have. So I understand.
 
 [00:16:49] Caller 7:  
-Right, and my father says sometimes, and my mother, she says, why don't people rise up like they did two hundred years ago? And she says, Bob, they can't. They've got to feed their families. They were agriculture before they could sustain themselves. Now they can't.
+Right, and my father says sometimes, and my mother, she says, why don't people rise up like they did 200 years ago? And she says, Bob, they can't. They've got to feed their families. They were agriculture before they could sustain themselves. Now they can't.
 
 [00:17:04] Art Bell:  
 Right.

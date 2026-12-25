@@ -65,7 +65,7 @@ You know what I'm going to do for you?
 What?
 
 [00:02:04] Art Bell:  
-I am going to-I'm going to do something that I promised myself I would never do, but I'm going to do. How would you like to be for a period of at least thirty minutes?
+I am going to-I'm going to do something that I promised myself I would never do, but I'm going to do. How would you like to be for a period of at least 30 minutes?
 
 [00:02:14] J. C.:  
 Yes.

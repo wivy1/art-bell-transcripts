@@ -164,7 +164,7 @@ Good evening, Art.
 Good evening.
 
 [00:21:07] Richard C. Hoagland:  
-Yes, there is certainly breaking news about two thousand miles to the east of me, as we are speaking in Washington, D.C. The lights are burning late at NASA headquarters.
+Yes, there is certainly breaking news about 2,000 miles to the east of me, as we are speaking in Washington, D.C. The lights are burning late at NASA headquarters.
 
 [00:21:18] Art Bell:  
 Oh.

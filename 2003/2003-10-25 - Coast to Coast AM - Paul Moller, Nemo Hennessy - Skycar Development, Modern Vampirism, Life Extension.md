@@ -122,7 +122,7 @@ Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8
 I suspect the dream of flight is nearly as old as man himself. I'm sure as soon as he could walk, he thought about flying. He looked up and saw the blue sky and said, " Oh, wouldn't it be nice?" Well, it will be, and it's going to be real soon too. The Skycar. Take a look. It's on the website at `www.coasttocoastam.com`. Just click on tonight's guest. On- let me get it exactly for you because I really do want you to see it. Click on Moller International upper right hand corner and you'll get to see the model that we're talking about right now. These days, if you go to buy an automobile, a new car, you're probably going to spend I don't know twenty or thirty grand for a pretty good car, and fifty or better for a really good car, easily. And so that jumps out at me, Doctor. In production, once in production with the Skycar, what do you envision the price might be?
 
 [00:24:00] Paul Moller:  
-Well, of course, you know it's very unique to talk about aircraft and high production because it's never happened. So that's good. We're doing a lot of projecting here, but one of the things that we started out with in this company was to produce an extremely low cost engine, because we knew if you're going to have a lot of power, that you're going to have to produce it cheap if you're going to produce the car inexpensively, and that was a goal of ours set back almost thirty years ago. Now we've been-
+Well, of course, you know it's very unique to talk about aircraft and high production because it's never happened. So that's good. We're doing a lot of projecting here, but one of the things that we started out with in this company was to produce an extremely low cost engine, because we knew if you're going to have a lot of power, that you're going to have to produce it cheap if you're going to produce the car inexpensively, and that was a goal of ours set back almost 30 years ago. Now we've been-
 
 [00:24:26] Art Bell:  
 You were looking at the Wankel engine.
@@ -734,7 +734,7 @@ Well, it depends. You know, you ask the question how why it's taken so long. The
 When you say we'll no longer be able to travel effectively on the roads that we have now, maybe in what another ten years? That seems it not. I don't know. I just don't understand how everything's going to ground to a halt that quickly. Explain it.
 
 [01:15:05] Paul Moller:  
-Well, it is right now. I'll just, I'll speak for a local area, but it's not different from L.A. or Washington. You're talking around cities mostly, but of course, people live in cities or near cities for the most part, so they've got to get out of that area. Today, you know, ten years ago, I could travel from Sacramento to San Francisco in an hour. So, right now, I could do the same trip, and it might, on one day, take three hours. If there's even a flat tire, the traffic comes to virtually a standstill for ten miles. We're at what's called saturation, and it only takes a perturbation, a small incident to change it from a moving traffic system to a standstill, and that situation in even the last two years, I've seen the traffic increase to the point that near Davis, which is precisely where I live, coming to a standstill very often. So I have a very clear picture of what's going to happen, and I don't think it's going to be ten years. I think it's going to be more like three to four years in areas like this. Other areas will survive, of course, a lot longer without problems.
+Well, it is right now. I'll just, I'll speak for a local area, but it's not different from L.A. or Washington. You're talking around cities mostly, but of course, people live in cities or near cities for the most part, so they've got to get out of that area. Today, you know, 10 years ago, I could travel from Sacramento to San Francisco in an hour. So, right now, I could do the same trip, and it might, on one day, take three hours. If there's even a flat tire, the traffic comes to virtually a standstill for ten miles. We're at what's called saturation, and it only takes a perturbation, a small incident to change it from a moving traffic system to a standstill, and that situation in even the last two years, I've seen the traffic increase to the point that near Davis, which is precisely where I live, coming to a standstill very often. So I have a very clear picture of what's going to happen, and I don't think it's going to be ten years. I think it's going to be more like three to four years in areas like this. Other areas will survive, of course, a lot longer without problems.
 
 [01:16:17] Art Bell:  
 What contacts have you had with the military, Doctor?
@@ -977,7 +977,7 @@ I haven't spoken with you since you retired, and I'm glad you're back on the air
 All right for you.
 
 [01:35:01] Caller 3 (Joe):  
-Good. Okay. Hi, Dr. Moller. I spoke with you. I'm Joe from WRKO, Boston. I spoke with you ten years ago. Ah. You made three statements to me then, and let's see if you still make them. You said I am a blind person. You said blind people will be able to fly this car. My first question. Two other quickies, Art. If I may, please. What if somebody wants to crash the car and goes off and crashes it? Will the car know and stop it? And I have your video, Doctor Moller, and I would like to be the pilot, the first blind person to ever try it because I've been fascinated this. And one for you, Art. Will you make your After Dark on tape because we can't read it?
+Good. Okay. Hi, Dr. Moller. I spoke with you. I'm Joe from WRKO, Boston. I spoke with you 10 years ago. Ah. You made three statements to me then, and let's see if you still make them. You said I am a blind person. You said blind people will be able to fly this car. My first question. Two other quickies, Art. If I may, please. What if somebody wants to crash the car and goes off and crashes it? Will the car know and stop it? And I have your video, Doctor Moller, and I would like to be the pilot, the first blind person to ever try it because I've been fascinated this. And one for you, Art. Will you make your After Dark on tape because we can't read it?
 
 [01:35:39] Art Bell:  
 Okay, well that's four actually. I'm- I think they're working on that. So he is a blind person. Will a blind person be able to
@@ -1688,7 +1688,7 @@ That's one easy way to view it. Yes.
 Oh no, that's why I'm viewing it. Why does the why does vampirism have such a bad reputation? You think?
 
 [02:18:01] Nemo Hennessy:  
-I think it's because it is wrapped very much around the concept of death. And there's one thing that is absolutely true in our culture: is that the avoidance of considering death, thinking about death, is very much a driving force in our psychology. So anything that challenges that is very much going to be forbidden. It's going to come up as a problem. So what amounts to is that if you frankly talk to people and you just say, "Look, would you like to live forever?" and I suggest that anyone listening try this. I don't care. Pick ten people at random that you know.
+I think it's because it is wrapped very much around the concept of death. And there's one thing that is absolutely true in our culture: is that the avoidance of considering death, thinking about death, is very much a driving force in our psychology. So anything that challenges that is very much going to be forbidden. It's going to come up as a problem. So what amounts to is that if you frankly talk to people and you just say, "Look, would you like to live forever?" and I suggest that anyone listening try this. I don't care. Pick 10 people at random that you know.
 
 [02:18:38] Art Bell:  
 Yeah.
@@ -2540,7 +2540,7 @@ Okay.
 So how about that?
 
 [03:11:12] Nemo Hennessy:  
-All right. First of all, I am a member, also of the Church of Satan, which I became familiar with about oh, I guess that was about fifteen years ago.
+All right. First of all, I am a member, also of the Church of Satan, which I became familiar with about oh, I guess that was about 15 years ago.
 
 [03:11:21] Art Bell:  
 You are? You didn't tell me that.

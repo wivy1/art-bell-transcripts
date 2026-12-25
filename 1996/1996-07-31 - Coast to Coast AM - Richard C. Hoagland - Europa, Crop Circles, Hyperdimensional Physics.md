@@ -86,7 +86,7 @@ Yes,
 It's specifically denoting the boundary between finite and infinite diversity, and that's of course the centerpiece of this new slash old physics that we've talked about for an age.
 
 [00:05:49] Art Bell:  
-Well, I have no explanation for something like this. In the case of Stonehenge, we do have a picture up there. It's not quite as spectacular as this latest one. This is amazing. So that, the fact is, they've got testimony, Richard, from a pilot who flew over that area. Says it absolutely was not there. Fifteen minutes, came back.
+Well, I have no explanation for something like this. In the case of Stonehenge, we do have a picture up there. It's not quite as spectacular as this latest one. This is amazing. So that, the fact is, they've got testimony, Richard, from a pilot who flew over that area. Says it absolutely was not there. 15 minutes, came back.
 
 [00:06:10] Richard C. Hoagland:  
 This was the Stonehenge one.

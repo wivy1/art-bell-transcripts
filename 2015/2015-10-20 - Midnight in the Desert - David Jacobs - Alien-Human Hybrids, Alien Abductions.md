@@ -1183,7 +1183,7 @@ Well, it would be good to give it to a DNA specialist and see if he can find any
 I agree.
 
 [02:07:07] David Jacobs:  
-And but, I if I the problem here is that there's not enough people who are working on this subject to be able to do this. In other words, if we had a hundred people who did abduction research, who were scientists and who knew what to do and who could go to a person's house after a session, and find out you know if the hybrid ate anything and wiped his mouth on a napkin.
+And but, I if I the problem here is that there's not enough people who are working on this subject to be able to do this. In other words, if we had 100 people who did abduction research, who were scientists and who knew what to do and who could go to a person's house after a session, and find out you know if the hybrid ate anything and wiped his mouth on a napkin.
 
 [02:07:44] Art Bell:  
 Good point.

@@ -349,7 +349,7 @@ I will. I because I believe in you, and I don't know who else to turn to. I have
 What are we talking about here?
 
 [00:45:43] Caller 5 (Terry):  
-First was okay. I'm sorry. The first one would be of someone who's worked for the government for over ten years at Area 51.
+First was okay. I'm sorry. The first one would be of someone who's worked for the government for over 10 years at Area 51.
 
 [00:45:53] Art Bell:  
 You know somebody.
@@ -451,7 +451,7 @@ But what happened with the doctor? He told her that he did not want to speak to 
 That he wanted you to come. Yeah.
 
 [00:48:03] Caller 5 (Terry):  
-So anyway, the next, and knowing that he worked for Area 51 for over ten years, I knew not to call him Art. I knew it.
+So anyway, the next, and knowing that he worked for Area 51 for over 10 years, I knew not to call him Art. I knew it.
 
 [00:48:11] Art Bell:  
 Then why'd you call him?
@@ -2191,7 +2191,7 @@ I'm humiliated, appalled,
 And that's an incredible story. And so then they're frightened. Well, then there really were witnesses. Then, in a way,
 
 [02:22:21] Caller 20:  
-Well, yeah. At one point, finally, I when I came back to myself, I had thrown my arm over and knocked the radio, the base unit, and it just he disappeared. And but the radio was still on. And of course, as soon as I could move and come into my senses, I took my finger off the key. And the next thing I heard were these two other folks. And first, it was real quiet, and it was a woman, an elderly woman. It sounded like she couldn't sleep either, and she says, "Well, I never." And then there was this older gent, and he says, "I've been listening to this here radio for forty years, and I ain't never heard nothing like that."
+Well, yeah. At one point, finally, I when I came back to myself, I had thrown my arm over and knocked the radio, the base unit, and it just he disappeared. And but the radio was still on. And of course, as soon as I could move and come into my senses, I took my finger off the key. And the next thing I heard were these two other folks. And first, it was real quiet, and it was a woman, an elderly woman. It sounded like she couldn't sleep either, and she says, "Well, I never." And then there was this older gent, and he says, "I've been listening to this here radio for 40 years, and I ain't never heard nothing like that."
 
 [02:23:12] Art Bell:  
 Well,
@@ -2344,7 +2344,7 @@ Yeah.
 Okay. Yes, Connecticut, of course.
 
 [02:35:38] Caller 23 (Elena):  
-And I don't know. I guess for the past ten years, every now and then, when I'm just about ready to wake up,
+And I don't know. I guess for the past 10 years, every now and then, when I'm just about ready to wake up,
 
 [02:35:46] Art Bell:  
 Right?

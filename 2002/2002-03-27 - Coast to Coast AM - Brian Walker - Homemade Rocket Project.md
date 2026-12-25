@@ -143,7 +143,7 @@ We were coming down I-10 at about milepost 178. There was a object in the field 
 Yes,
 
 [00:33:46] Caller 4 (Steve):  
-It was flying above the field, maybe at an altitude of about ten feet. I mean, I'm surprised it wasn't mowing down saguaro cactus. It was so low.
+It was flying above the field, maybe at an altitude of about 10 feet. I mean, I'm surprised it wasn't mowing down saguaro cactus. It was so low.
 
 [00:33:56] Art Bell:  
 Wow.
@@ -530,7 +530,7 @@ No, no, not at all. In fact, you know, when I was out, I went to one airbase las
 Well, I would like to come up even to see your bailout at 15,000.
 
 [00:58:06] Brian Walker:  
-That's going to be a very significant event in and of itself, just because no one's ever launched himself in a private rocket. I mean, as far as oh, no, either it's either been in a Russian or American spacecraft that any human being has ever gone up in a rocket, whether it's you know five hundred feet or five thousand feet or a hundred miles.
+That's going to be a very significant event in and of itself, just because no one's ever launched himself in a private rocket. I mean, as far as oh, no, either it's either been in a Russian or American spacecraft that any human being has ever gone up in a rocket, whether it's you know 500 feet or 5,000 feet or a hundred miles.
 
 [00:58:26] Art Bell:  
 Are there any laws against you're doing this?
@@ -653,7 +653,7 @@ Well, yeah, definitely, definitely. The one, the way it's set up right now is th
 Right.
 
 [01:06:11] Brian Walker:  
-That is the actual fuel cell, which goes inside of the gray body where the fins are, and that has a carbon fiber wound tank that holds thirty gallons of fuel, and there are four carbon fiber.
+That is the actual fuel cell, which goes inside of the gray body where the fins are, and that has a carbon fiber wound tank that holds 30 gallons of fuel, and there are four carbon fiber.
 
 [01:06:24] Art Bell:  
 Of what kind of fuel?
@@ -1532,7 +1532,7 @@ What about at 30 miles now? If you take a like you know a 757 or 747 a trip to E
 Oh yeah, it gets you know, and whenever I was up in the MiG, for instance, it was you know it was probably a hundred degrees.
 
 [01:54:04] Art Bell:  
-Hundred below zero. Okay, well, but up at thirty miles, what's the temperature liable to be?
+Hundred below zero. Okay, well, but up at 30 miles, what's the temperature liable to be?
 
 [01:54:09] Brian Walker:  
 Really, really cold.
@@ -1784,7 +1784,7 @@ If you did, you of course could not do it until you got to an altitude. Assuming
 Well, yes and no. I mean that's there again. That's one of the reasons for having the spacesuit is that in the worst case scenario, the cabin loses pressure and.
 
 [02:09:13] Art Bell:  
-Oh my God! And you exit the spacecraft at thirty miles.
+Oh my God! And you exit the spacecraft at 30 miles.
 
 [02:09:18] Brian Walker:  
 Well, the.
@@ -1940,7 +1940,7 @@ Listening to you on the 610 WIOD.
 Yes, sir.
 
 [02:14:42] Caller 8:  
-I have a. He just answered part of my first question. Are you going? I'm actually vertically straight up, or you know taking a you know ninety degrees straight up, or you're going to point it out a couple degrees, or you know how much drift you're going to get?
+I have a. He just answered part of my first question. Are you going? I'm actually vertically straight up, or you know taking a you know 90 degrees straight up, or you're going to point it out a couple degrees, or you know how much drift you're going to get?
 
 [02:14:57] Art Bell:  
 That's a good question.
@@ -2102,7 +2102,7 @@ Yeah. I look at it this way, that, um, if I die doing this, and I say this not, 
 That's right. All right, sir, hold up, Brian, hold up. We'll take a break and we'll all be right back. Stay there.
 
 [02:25:48] Art Bell:  
-Thirty miles. Brian Walker is going in his own homemade rocket, 30 miles straight up. We're taking calls for him and sort of exploring this whole thing. Be right back. You know, up thirty miles. If the winds caught you wrong or changed during your operation, I mean, potentially you could be carried right out to the ocean, couldn't you?
+30 miles. Brian Walker is going in his own homemade rocket, 30 miles straight up. We're taking calls for him and sort of exploring this whole thing. Be right back. You know, up 30 miles. If the winds caught you wrong or changed during your operation, I mean, potentially you could be carried right out to the ocean, couldn't you?
 
 [02:26:20] Brian Walker:  
 Oh, not from that far inland. I mean, if you think about my descent rate, and there again, I'm going to be falling. See, when I reach my highest point,

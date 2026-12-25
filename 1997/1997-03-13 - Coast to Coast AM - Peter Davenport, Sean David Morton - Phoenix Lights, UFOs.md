@@ -47,7 +47,7 @@ One person that we talked to went for his camcorder, and by the time he got back
 Yeah.
 
 [00:15:58] Peter Davenport:  
-Most people did not see these things for more than two or three minutes. One party said he thought he estimated that it was ten minutes that he'd been watching it, but he wasn't sure. That's really not enough time to go dig out the old camcorder from your steamer trunk and.
+Most people did not see these things for more than two or three minutes. One party said he thought he estimated that it was 10 minutes that he'd been watching it, but he wasn't sure. That's really not enough time to go dig out the old camcorder from your steamer trunk and.
 
 [00:16:15] Art Bell:  
 I know. I know it.
@@ -79,7 +79,7 @@ I tried to contact Luke Air Force Base tonight. They took a lot of calls on this
 Luke didn't want to talk to you.
 
 [00:18:23] Peter Davenport:  
-No, I called Luke just less than thirty minutes ago. I was on the line to Luke. I was told by a staff sergeant in the command post there that he could not put me in touch with a commissioned officer of Luke Air Force Base. He represented that he was the commander of Luke Air Force Base tonight.
+No, I called Luke just less than 30 minutes ago. I was on the line to Luke. I was told by a staff sergeant in the command post there that he could not put me in touch with a commissioned officer of Luke Air Force Base. He represented that he was the commander of Luke Air Force Base tonight.
 
 [00:18:41] Art Bell:  
 Really?
@@ -285,7 +285,7 @@ Completely. And and the claim then was is that and and some of the other photogr
 To live here. I wonder how they would decide who it is who deserves. I mean, these are people who liked the Nazis, so I mean, how are they to decide who deserves to live? Indeed,
 
 [00:41:04] Sean David Morton:  
-Indeed. But the third alternative that they have is these is this human colony that they seem to have on their planet that has about a hundred thousand human beings in the colony, where they've now had a generation of children who are human children from Earth, but who've now been raised in sort of a stranger in a strange land. Valentine Michael Smith reality, where they've been taught Pleiadian religion and meditation and science. And according to him, he says that these people are actually now being repatriated back to Earth at about the tune of about five thousand people at a time, which is perfect because now the Pleiadians don't have to deal with us, right? Because we make them physically ill. So now we've got this whole generation of kids who are now starting to return.
+Indeed. But the third alternative that they have is these is this human colony that they seem to have on their planet that has about a hundred thousand human beings in the colony, where they've now had a generation of children who are human children from Earth, but who've now been raised in sort of a stranger in a strange land. Valentine Michael Smith reality, where they've been taught Pleiadian religion and meditation and science. And according to him, he says that these people are actually now being repatriated back to Earth at about the tune of about 5,000 people at a time, which is perfect because now the Pleiadians don't have to deal with us, right? Because we make them physically ill. So now we've got this whole generation of kids who are now starting to return.
 
 [00:41:48] Art Bell:  
 So they're stuck up, tall political idiots who now
@@ -420,7 +420,7 @@ No, no. As a matter of fact, Joseph Schor is a whole other story. And
 All right, all right. So it was somebody else?
 
 [00:50:46] Sean David Morton:  
-Yes, but the people that we that we, I mean, for example, I met with Zahi Hawass. I met with the one of the directors of the Supreme Council of Antiquities. I met with. I spent literally about twelve days on the plateau, scouring the plateau with various guides with kids that I knew from when I went to school there back in 1975 76. And there's just there's a lot of hogwash that's just coming out of out of Egypt now. I was there from December 16th until December 17th.
+Yes, but the people that we that we, I mean, for example, I met with Zahi Hawass. I met with the one of the directors of the Supreme Council of Antiquities. I met with. I spent literally about 12 days on the plateau, scouring the plateau with various guides with kids that I knew from when I went to school there back in 1975 76. And there's just there's a lot of hogwash that's just coming out of out of Egypt now. I was there from December 16th until December 17th.
 
 [00:51:15] Art Bell:  
 All right, fine. Let us take let's take it point by point. You were given exclusive permission by Zahi Hawass to film the opening.
@@ -435,7 +435,7 @@ Okay, not the chambers beneath the Sphinx, but at Giza. So...
 Okay, there are chambers beneath beneath the Sphinx. Let me tell you what what there is, and I will tell you what the rumor is. When I originally went there, John Sherwood was basically telling people that he was going to that that they had found this tunnel, that there was a door there specifically, and the reason there was all this hype about the doors because Zahi Hawass a couple of years ago had made a video in which he was standing in front of some sort of door at the end of a of a corridor, claiming that Indiana Jones would die to be here. What's on the other side of this door? Who can say? Who can tell? When I mentioned this to Zahi Hawass, he said it was just a publicity thing to get publicity for the opening of a number of tombs, one new tomb that they found actually just east of the Great Pyramid, and another entire set of about sixty five tombs that are about two thousand yards due east of the. Is it due east? I'm sorry, due south of the of the Sphinx itself.
 
 [00:52:49] Art Bell:  
-All right, I'm going to tell you. Linda Moulton Howe interviewed Zahi Hawass, and with respect to was anybody going to open or look at anything, and other than a chamber that had been opened twenty years ago, he said no. The rest of it is bull. Nothing is going to be opened this year. Nothing. Absolutely
+All right, I'm going to tell you. Linda Moulton Howe interviewed Zahi Hawass, and with respect to was anybody going to open or look at anything, and other than a chamber that had been opened 20 years ago, he said no. The rest of it is bull. Nothing is going to be opened this year. Nothing. Absolutely
 
 [00:53:06] Sean David Morton:  
 Correct.
@@ -558,7 +558,7 @@ Well,
 In other words, it didn't sound like he was real happy with them. Now, what's going on there? Well, Graham
 
 [01:02:51] Sean David Morton:  
-Said some very harsh things in his in his in his book about about Zahi. Specifically, you know Graham Hancock and Bauval wrote message of the Sphinx. Yes, I do. And also the Boris Said Zahi did not feel as though he was well represented in the Boris Said piece that they did for NBC, which was also called "Message of the Sphinx" or " Mystery of the Sphinx." I'm sorry. And you know, Boris Zahi had theories that were directly opposite to the theories that they were presenting, and he was given you know like ten seconds in the entire documentary, and basically made to look sort of like a buffoon, which is what you know, which was what they didn't appreciate. You also have to remember too that their entire attitude is, look, you can't hurt the Sphinx, you can't hurt the pyramid. They belong to the world. The minute you get a bunch of crazy Americans going in there, you they get heat in the German press and the British press all over the world. There was a big controversy about opening that door at the end of the starship. You know, they sent the Upuaut up there.
+Said some very harsh things in his in his in his book about about Zahi. Specifically, you know Graham Hancock and Bauval wrote message of the Sphinx. Yes, I do. And also the Boris Said Zahi did not feel as though he was well represented in the Boris Said piece that they did for NBC, which was also called "Message of the Sphinx" or " Mystery of the Sphinx." I'm sorry. And you know, Boris Zahi had theories that were directly opposite to the theories that they were presenting, and he was given you know like 10 seconds in the entire documentary, and basically made to look sort of like a buffoon, which is what you know, which was what they didn't appreciate. You also have to remember too that their entire attitude is, look, you can't hurt the Sphinx, you can't hurt the pyramid. They belong to the world. The minute you get a bunch of crazy Americans going in there, you they get heat in the German press and the British press all over the world. There was a big controversy about opening that door at the end of the starship. You know, they sent the Upuaut up there.
 
 [01:03:52] Art Bell:  
 Yes.
@@ -774,7 +774,7 @@ Yeah, easy for them to say.
 That's right.
 
 [01:28:25] Sean David Morton:  
-Well, one of the things that that I've been particularly good at is that, and one of the reasons why why I started printing the the Delphi Associates newsletter originally was so that I could have some printed form to show people that well here it is it's in black and white this is what I said and this is the process I've been on dozens of television shows here in Los Angeles I know from predicting months in advance the Northridge quake I actually predicted the exact epicenter and and magnitude of the quake I missed the exact date of the quake by less than ten days I said it was going to occur between December 25th and January 7th and it actually happened on the 17th and I literally had people calling me like threatening to kill me because I'd said that well you know because I put it out on my answering machine I'm saying look this thing is coming you guys have to be ready I'm feeling it I'm sick I'm it's running all the way up and down my back and. let's talk about some of the stuff that's going to go on.
+Well, one of the things that that I've been particularly good at is that, and one of the reasons why why I started printing the the Delphi Associates newsletter originally was so that I could have some printed form to show people that well here it is it's in black and white this is what I said and this is the process I've been on dozens of television shows here in Los Angeles I know from predicting months in advance the Northridge quake I actually predicted the exact epicenter and and magnitude of the quake I missed the exact date of the quake by less than 10 days I said it was going to occur between December 25th and January 7th and it actually happened on the 17th and I literally had people calling me like threatening to kill me because I'd said that well you know because I put it out on my answering machine I'm saying look this thing is coming you guys have to be ready I'm feeling it I'm sick I'm it's running all the way up and down my back and. let's talk about some of the stuff that's going to go on.
 
 [01:29:18] Art Bell:  
 Well, all right, but yeah, we'll get to that. How did you feel it? I presume you've seen. Wait a minute, have you seen the motion picture? Prompt or? Oh darn! A phenomenon. A phenomenon. Thank you.
@@ -1020,7 +1020,7 @@ That all of the that all of the horrors of World War One and World War Two were 
 Glad
 
 [02:07:58] Sean David Morton:  
-You. Giorgio went to Fatima, Portugal, and there he had a vision of the Virgin Mary. Was literally hit by a beam of light, and he began to bleed from the sign of the cross, from out of his hands, from out of his feet, and actually each year on his birthday, which is September which is September fifth, he gets a new apparition, literally a new appropriation coming from his body. First, it was the sign of the cross on his forehead in blood. Then it was coming out of his hands. Then the shape of a chalice in his chest. Then the wound. This last year, he began to actually cry tears of blood, exactly like the statue in Kansas, and pinpricks of blood. And the most interesting thing about the blood that comes out of him is that it coagulates in less than thirty seconds, and it it smells like roses. It literally smells like concentrated rose oil.
+You. Giorgio went to Fatima, Portugal, and there he had a vision of the Virgin Mary. Was literally hit by a beam of light, and he began to bleed from the sign of the cross, from out of his hands, from out of his feet, and actually each year on his birthday, which is September which is September fifth, he gets a new apparition, literally a new appropriation coming from his body. First, it was the sign of the cross on his forehead in blood. Then it was coming out of his hands. Then the shape of a chalice in his chest. Then the wound. This last year, he began to actually cry tears of blood, exactly like the statue in Kansas, and pinpricks of blood. And the most interesting thing about the blood that comes out of him is that it coagulates in less than 30 seconds, and it it smells like roses. It literally smells like concentrated rose oil.
 
 [02:08:48] Art Bell:  
 All right, look, I want to stop you for a second, Sean, and I want to tell you this. No offense, but any single person, even yourself, you're literate. You're laying it out for us in in a way that not many have on this program, but let me tell you, whether it's you, Sean, or Ed Dames, or Malachi Martin, or Robert Morning Sky, or Lori Toye, or a whole group of others coming from every kind of spiritual discipline one can imagine, you all seem to be headed down slightly different roads to precisely the same a destination at about the same time. End of statement. I mean, I, you know, so you you come at it from your direction, but as I listen to you, the hair on the back of my neck begins to stand up from the others that I've listened to.
@@ -1575,7 +1575,7 @@ Yes, Jerry.
 Hey, you know, the Hale-Bopp comet has been estimated to be last time around 4,200 years ago. Yep. you were talking about the pyramid. You know, in the pyramid, you know, the descending passage, there's a score line that points to Alcyone, and it's and it's the date is 2141. I think that's pretty close. That's only 62 years off. the 4,200. Yep. So, would you have a comment on that?
 
 [03:02:53] Sean David Morton:  
-I was under the impression that Hale-Bopp. Now, let me ask you a question, Art. Sure. I was under the impression that Hale-Bopp, that they had estimated that the last time it came around was nearly was nearly eight thousand years ago, or was that Hyakutake? I'm getting my comet.
+I was under the impression that Hale-Bopp. Now, let me ask you a question, Art. Sure. I was under the impression that Hale-Bopp, that they had estimated that the last time it came around was nearly was nearly 8,000 years ago, or was that Hyakutake? I'm getting my comet.
 
 [03:03:05] Art Bell:  
 No, I think it was forty two hundred. I talked to Alan Hale the other night. We interviewed him. I think it was forty two hundred, but even I can't remember now.

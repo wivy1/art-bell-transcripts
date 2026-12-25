@@ -686,7 +686,7 @@ Uh huh. Well, I guess you know how to get into this story. You know, we both.
 Okay, why did you go down? What made you go down there?
 
 [00:56:04] Dennis McKenna:  
-Well, we both grew up in the '60s, of course, and I guess you could say we were hippies during the you know that period of foment in the United you know, I was in Haight-Ashbury in '67, and Terence living in Berkeley, and so we were interested. We were interested in psychedelics, you know, and sort of in an experimental phase of those with our lives. But the one that stuck out in our experience at that time was one that still is fairly rare, and that is DMT, which is which stands for dimethyltryptamine. Back in the '60s, it used to be called the businessman's trip because it's so short in duration. The way that DMT is normally taken, pure synthetic DMT is well, essentially you smoke the free base as you do crack, and when you do that, it produces a very rapid but extremely intense psychedelic experience, which lasts about ten minutes.
+Well, we both grew up in the '60s, of course, and I guess you could say we were hippies during the you know that period of foment in the United you know, I was in Haight-Ashbury in '67, and Terence living in Berkeley, and so we were interested. We were interested in psychedelics, you know, and sort of in an experimental phase of those with our lives. But the one that stuck out in our experience at that time was one that still is fairly rare, and that is DMT, which is which stands for dimethyltryptamine. Back in the '60s, it used to be called the businessman's trip because it's so short in duration. The way that DMT is normally taken, pure synthetic DMT is well, essentially you smoke the free base as you do crack, and when you do that, it produces a very rapid but extremely intense psychedelic experience, which lasts about 10 minutes.
 
 [00:57:25] Art Bell:  
 Terence had a quote about that experience that he used to say. He compared it. I'm trying to remember what he compared it to, but he had a-
@@ -710,7 +710,7 @@ You have to smoke it in the synthetic form because it's inactivated by enzymes i
 So it's got to go straight from the lungs to the bloodstream, right?
 
 [00:59:31] Dennis McKenna:  
-Or somehow bypass that system. Now, in the case of ayahuasca, which is the other beverage, the psychoactive beverage that forms the linchpin of Amazonian shamanism and has been sort of my preoccupation for 30 years, they get around this by combining two plants. They combine the leaves of one plant, which they call chacruna, with the bark of a vine, which they call ayahuasca, and the beverage itself is called ayahuasca. The bark contains compounds which are monoamine oxidase inhibitors, and when combined with the leaves of the chacruna, which contain DMT, that protects the DMT from degradation by this monoamine oxidase enzyme system. So now it becomes orally active. Exactly, but it becomes a very different experience. Instead of lasting ten minutes, it lasts more like three or four hours.
+Or somehow bypass that system. Now, in the case of ayahuasca, which is the other beverage, the psychoactive beverage that forms the linchpin of Amazonian shamanism and has been sort of my preoccupation for 30 years, they get around this by combining two plants. They combine the leaves of one plant, which they call chacruna, with the bark of a vine, which they call ayahuasca, and the beverage itself is called ayahuasca. The bark contains compounds which are monoamine oxidase inhibitors, and when combined with the leaves of the chacruna, which contain DMT, that protects the DMT from degradation by this monoamine oxidase enzyme system. So now it becomes orally active. Exactly, but it becomes a very different experience. Instead of lasting 10 minutes, it lasts more like three or four hours.
 
 [01:00:40] Art Bell:  
 Oh my!
@@ -1304,7 +1304,7 @@ And the Native Americans who pointed out that you know from where their point of
 I would agree with that.
 
 [02:18:15] Caller 6 (Laura):  
-And I wanted to raise this. The reason I was there is I got a scholarship that year. That fella from Texas gave some scholarships, and I got to go to Palenque and spend ten days having this wonderful ethnobotanical field seminar with an incredible group of people, including the Shulgins and Terence. And because I realized that there were analogs between near-death experience narratives, and I'm a near-death experiencer as was my mother, which you know fueled my interest.
+And I wanted to raise this. The reason I was there is I got a scholarship that year. That fella from Texas gave some scholarships, and I got to go to Palenque and spend 10 days having this wonderful ethnobotanical field seminar with an incredible group of people, including the Shulgins and Terence. And because I realized that there were analogs between near-death experience narratives, and I'm a near-death experiencer as was my mother, which you know fueled my interest.
 
 [02:18:42] Art Bell:  
 Well, you obviously heard the comments earlier with respect to DMT.
@@ -2267,7 +2267,7 @@ May I speak to you off the air when you get off, please?
 Well, possibly.
 
 [03:30:18] Caller 22:  
-Just take ten seconds of your time.
+Just take 10 seconds of your time.
 
 [03:30:20] Art Bell:  
 Is it really, really, really important?

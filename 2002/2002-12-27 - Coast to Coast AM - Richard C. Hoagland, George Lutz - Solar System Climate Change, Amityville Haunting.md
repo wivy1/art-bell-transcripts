@@ -935,7 +935,7 @@ That means something different to everybody. Back then, I think absolutely not. 
 Okay. Okay.
 
 [00:56:38] George Lutz:  
-But today, what I believe is my own personal beliefs, and there are some things that I believe are pretty unshakable and have been proven to be so over the last twenty-five years.
+But today, what I believe is my own personal beliefs, and there are some things that I believe are pretty unshakable and have been proven to be so over the last 25 years.
 
 [00:56:48] Art Bell:  
 And Kathy?

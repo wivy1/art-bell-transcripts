@@ -20,7 +20,7 @@ Absolutely, from four o'clock in the morning when I got up to get us packed and 
 Even that estimate was low. A lady called us at 91 at 10 o'clock, so they had that one alone.
 
 [00:01:23] Ramona Bell:  
-The closer we got to the convention center, we got to Portland at 11 o'clock, and why we can't find a direct flight from Nevada to Portland is beyond me, but to to Italy's to continue. Leaving the airport on our way to the convention center, we hear the call on the radio that it's now a little over a hundred people, and we get there. We're getting changed, started to walk on out towards the area, the meeting area where we're going to do the book signing, and all of a sudden we get a report: there's over five hundred people out there. Yeah, and I said, okay, well, you know, maybe there were just some anxious folks who wanted to show up early.
+The closer we got to the convention center, we got to Portland at 11 o'clock, and why we can't find a direct flight from Nevada to Portland is beyond me, but to to Italy's to continue. Leaving the airport on our way to the convention center, we hear the call on the radio that it's now a little over 100 people, and we get there. We're getting changed, started to walk on out towards the area, the meeting area where we're going to do the book signing, and all of a sudden we get a report: there's over 500 people out there. Yeah, and I said, okay, well, you know, maybe there were just some anxious folks who wanted to show up early.
 
 [00:02:06] Art Bell:  
 Maybe we can handle that.

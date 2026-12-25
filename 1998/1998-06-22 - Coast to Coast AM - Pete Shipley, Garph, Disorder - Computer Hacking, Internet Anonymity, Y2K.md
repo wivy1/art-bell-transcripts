@@ -386,7 +386,7 @@ You know. Fortunately, I'm a waiter because you know I can pay my electric bill.
 Well, Florida is supposed to be semi-tropical, which means that you are supposed to get a lot of rain, and you have not been getting any, or at least what little you've gotten, you've really you've had more lightning than rain.
 
 [00:39:14] Caller 6 (Andy):  
-Right. When I got out of work tonight, there was a real heavy lightning shower, and it only rained for ten minutes here in Tampa. The storm just moved right through, and I was joking. I was like, Ah, there goes a rain for the next six months.
+Right. When I got out of work tonight, there was a real heavy lightning shower, and it only rained for 10 minutes here in Tampa. The storm just moved right through, and I was joking. I was like, Ah, there goes a rain for the next six months.
 
 [00:39:25] Art Bell:  
 Well, anybody out there who thinks our weather has not seriously and profoundly changed is off their corks.
@@ -4454,7 +4454,7 @@ They say just tell us what you saw.
 Correct.
 
 [04:18:17] Caller 41:  
-And I told them. And? And they said that seven of those were seen twenty minutes later in Dexter, Oregon.
+And I told them. And? And they said that seven of those were seen 20 minutes later in Dexter, Oregon.
 
 [04:18:28] Art Bell:  
 Now that is interesting.

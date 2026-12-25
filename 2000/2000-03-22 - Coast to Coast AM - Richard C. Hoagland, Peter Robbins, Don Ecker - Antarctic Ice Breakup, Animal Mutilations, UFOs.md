@@ -191,7 +191,7 @@ Yeah, but who says it has to be human beings who were into ritual?
 Nobody says that.
 
 [00:13:00] Richard C. Hoagland:  
-But all I'm saying is, razor and prints appear to me not to be practical, but to be heavily symbolic. And whoever the perpetrators are, they're trying to send a message, and it's a consistent message for over twenty years.
+But all I'm saying is, razor and prints appear to me not to be practical, but to be heavily symbolic. And whoever the perpetrators are, they're trying to send a message, and it's a consistent message for over 20 years.
 
 [00:13:14] Art Bell:  
 Yeah, but everything is sort of symbolic to you.

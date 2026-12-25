@@ -977,7 +977,7 @@ Never. And you have to look at this as, you know, doing this kind of activity. I
 I'm sure we would.
 
 [01:46:02] Nicholas J. Begich:  
-You know, and that's again where you start to look at, you know, we may get a certain advantage for ourselves, but create a huge problem for someone else. I don't think that's the answer. I think you know, really, when you start looking at it, the recognition of the these are periodic shifts for whatever reason. You know, I mean, four thousand years ago, for goodness' sake, the last mastodon left Alaska. You know, that's not very long ago.
+You know, and that's again where you start to look at, you know, we may get a certain advantage for ourselves, but create a huge problem for someone else. I don't think that's the answer. I think you know, really, when you start looking at it, the recognition of the these are periodic shifts for whatever reason. You know, I mean, 4,000 years ago, for goodness' sake, the last mastodon left Alaska. You know, that's not very long ago.
 
 [01:46:25] Art Bell:  
 No, it isn't.

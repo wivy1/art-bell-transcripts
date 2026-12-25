@@ -14,7 +14,7 @@ With respect to last night's program, this. Hello, Art. I don't want to take up 
 I'm telling you, this is some hunk o' music. Really incredible. I think I said originally of this that, like the Beatles, Michael Holm has brought us something entirely new, and there's no question about it in my mind, none at all. Man is a genius. I'm looking forward to seeing him again, by the way, when he gets to the States, and we're going to be interviewing him again as soon as I can lay my hands on him.
 
 [00:24:28] Art Bell:  
-All right, one other item here, Art. I'm surprised that no one commented on the missing Russian nukes during your open line segment last night. Well, I bet they will tonight. I'm saying that I may have missed it, but I'm telling you, if 100 one-kiloton nuclear warheads being lost doesn't scare you, then you just can't be scared. I'm guessing that Ed Dames is already working on this. Are you, Ed? If he isn't, it certainly qualifies as a project worthy of his talents and other remote viewers as well. Maybe we could get enough of General Alexander Lebed's voice without the translator for David Oates to go to work. Ooh, that's an idea. By the way, David. Well, I better keep that a secret. You might also consider interviewing Andrew and Leslie Cockburn, who wrote One Point Safe, the book mentioned in the 60 Minutes segment. Art, this is definitely a quickening item. No kidding. By the way, he says congratulations on making the New York Times bestseller who is? Thank you. That's Donald listening to 810 AM KCMO. Fifty thousand watts of attitude. I always thought that was a great slogan. Fifty thousand watts of attitude. What use, other than terrorism, would any of us have for a one-kiloton suitcase nuke? And that's what's missing, according to Lebed. A hundred suitcase, one-kiloton nuclear weapons that can be set off by a single individual in thirty minutes, according to Reuters. I bet there are uses other than terrorism for such a weapon, now what would they be? You could play cool, fun games at home, you know, and start the clock ticking backward, and then see if, like, when it got down two seconds or one second, you could real quick press the button and stop it, you know, if you're into that kind of thing. And I don't know. I was trying to think of other uses for a good suitcase nuke. You could lower the taxes in your region, but that's terrorism. What else could you do with it? I'm going to give that one a little thought. If anybody has any thoughts about what you would do with a one kiloton nuke in a suitcase. What would you do with it? All right, open lines. Anything you want to talk about is absolutely fair game. I've got more here, but I'll hold it. East of the Rockies, you are on the air. First up tonight. Hello.
+All right, one other item here, Art. I'm surprised that no one commented on the missing Russian nukes during your open line segment last night. Well, I bet they will tonight. I'm saying that I may have missed it, but I'm telling you, if 100 one-kiloton nuclear warheads being lost doesn't scare you, then you just can't be scared. I'm guessing that Ed Dames is already working on this. Are you, Ed? If he isn't, it certainly qualifies as a project worthy of his talents and other remote viewers as well. Maybe we could get enough of General Alexander Lebed's voice without the translator for David Oates to go to work. Ooh, that's an idea. By the way, David. Well, I better keep that a secret. You might also consider interviewing Andrew and Leslie Cockburn, who wrote One Point Safe, the book mentioned in the 60 Minutes segment. Art, this is definitely a quickening item. No kidding. By the way, he says congratulations on making the New York Times bestseller who is? Thank you. That's Donald listening to 810 AM KCMO. Fifty thousand watts of attitude. I always thought that was a great slogan. Fifty thousand watts of attitude. What use, other than terrorism, would any of us have for a one-kiloton suitcase nuke? And that's what's missing, according to Lebed. A hundred suitcase, one-kiloton nuclear weapons that can be set off by a single individual in 30 minutes, according to Reuters. I bet there are uses other than terrorism for such a weapon, now what would they be? You could play cool, fun games at home, you know, and start the clock ticking backward, and then see if, like, when it got down two seconds or one second, you could real quick press the button and stop it, you know, if you're into that kind of thing. And I don't know. I was trying to think of other uses for a good suitcase nuke. You could lower the taxes in your region, but that's terrorism. What else could you do with it? I'm going to give that one a little thought. If anybody has any thoughts about what you would do with a one kiloton nuke in a suitcase. What would you do with it? All right, open lines. Anything you want to talk about is absolutely fair game. I've got more here, but I'll hold it. East of the Rockies, you are on the air. First up tonight. Hello.
 
 [00:25:51] Caller 1:  
 Am I on the air now?
@@ -1115,7 +1115,7 @@ Yeah. Anyway, he was charged with it, and he said he was going to paddle his kay
 To his court appointment?
 
 [01:37:59] Caller 16 (Bob):  
-Yes, on the mainland. I guess it's about a hundred kilometers, sixty miles paddling, which is pretty skookum paddling in a kayak.
+Yes, on the mainland. I guess it's about a hundred kilometers, 60 miles paddling, which is pretty skookum paddling in a kayak.
 
 [01:38:08] Art Bell:  
 So what happened to him?
@@ -1376,7 +1376,7 @@ And it was really weird. We saw a saucer that was about the size of a football f
 Well, it's as I said. I mean, once you've seen something like this, you're never going to be the same.
 
 [01:44:37] Caller 19:  
-No, and I've been searching for the last forty years about all the information I could get on it. It never happened again. You know, I was suspecting maybe mental disorder or something like that.
+No, and I've been searching for the last 40 years about all the information I could get on it. It never happened again. You know, I was suspecting maybe mental disorder or something like that.
 
 [01:44:46] Art Bell:  
 No, no,
@@ -1976,7 +1976,7 @@ Yeah, that was interesting because you know it was just like a brief flash on CN
 Big story.
 
 [02:06:06] Caller 24:  
-Ten thousand years old and under sixty foot of water, and precise cuts like the steps of the temple and stuff like that. That was really interesting. I'm surprised you don't hear about it. So it's good to know that someone's looking after.
+Ten thousand years old and under 60 foot of water, and precise cuts like the steps of the temple and stuff like that. That was really interesting. I'm surprised you don't hear about it. So it's good to know that someone's looking after.
 
 [02:06:19] Art Bell:  
 No, it's real, and we'll get the story out here, believe me.
@@ -2441,7 +2441,7 @@ and we're coming down the highway, and they can see these these orange balls of 
 Really,
 
 [02:18:58] Caller 28:  
-twenty minutes go by.
+20 minutes go by.
 
 [02:18:59] Art Bell:  
 You were high. You saw something like that, and you were high-fiving?
@@ -3275,7 +3275,7 @@ Okay, now so I went out on the web and I did a search, and I got the information
 The kilometers would be about double miles. How many kilometers?
 
 [02:55:25] Caller 37:  
-It's we're talking about. Well, we're talking about four miles square or four kilometers square.
+It's we're talking about. Well, we're talking about 4 miles square or 4 kilometers square.
 
 [02:55:34] Art Bell:  
 Okay, so it'd be a two-mile area then, roughly, would be gone. That's a lot of city blocks.
@@ -3914,7 +3914,7 @@ Hi. Hey, this is Scott from Southport, North Carolina. How you doing?
 Okay, Scott.
 
 [03:18:36] Caller 46 (Scott):  
-Hey, a quick thing. I was just kind of bored here with a piece of paper. If the gentleman was saying four square kilometers, yeah, that would be roughly 25 blocks. If it's you know four blocks a mile.
+Hey, a quick thing. I was just kind of bored here with a piece of paper. If the gentleman was saying 4 square kilometers, yeah, that would be roughly 25 blocks. If it's you know four blocks a mile.
 
 [03:18:47] Art Bell:  
 Right.

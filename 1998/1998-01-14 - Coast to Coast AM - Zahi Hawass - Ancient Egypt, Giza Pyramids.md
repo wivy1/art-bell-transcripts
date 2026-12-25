@@ -104,7 +104,7 @@ I mean, this massacre, this
 Massacre. Yes.
 
 [00:09:10] Zahi Hawass:  
-Thing really was. I call it accident because I do not believe until now that happened, and we Egyptians don't even believe in that this has happened because this has happened once in our history, three thousand years ago. One king from dynasty eighteen, he came and brought young princes and he hanged them on the gates of Thebes and Luxor. But Egyptians in general, they are not really that type of people who do such a thing like that.
+Thing really was. I call it accident because I do not believe until now that happened, and we Egyptians don't even believe in that this has happened because this has happened once in our history, 3,000 years ago. One king from dynasty eighteen, he came and brought young princes and he hanged them on the gates of Thebes and Luxor. But Egyptians in general, they are not really that type of people who do such a thing like that.
 
 [00:09:41] Art Bell:  
 Yes.
@@ -389,7 +389,7 @@ No, no, no, no one, no one really stopped us from digging anything. It's in a ti
 It is there.
 
 [00:28:20] Zahi Hawass:  
-Yes. But what's important, art, is to keep it safe. And therefore, for the last ten years, I was so busy in trying to make the Sphinx in a good shape. We finished it now.
+Yes. But what's important, art, is to keep it safe. And therefore, for the last 10 years, I was so busy in trying to make the Sphinx in a good shape. We finished it now.
 
 [00:28:35] Art Bell:  
 You have done that; it's beautiful.
@@ -449,13 +449,13 @@ You know this is illegal. You know they are not supposed to take stones from the
 Yes, I understand. Nevertheless, somebody did give me one, and I performed a very interesting experiment with it. If you take this stone, which came from deep inside these rooms, and you hold it adjacent to a radium dial watch, it causes the watch to glow. Have you any idea why that might be?
 
 [00:34:16] Zahi Hawass:  
-I don't know. I was holding stones like this in my hand. Maybe I am untouchable. Maybe the stones doesn't do anything with me. I know. I you know I don't really believe in this pyramid power at all. You know I you know when I heard it the first time, fifteen years ago, Art, I bought a pound of meat and I put half of it inside the Great Pyramid, and I put the other half inside my office. And after a couple of days, I saw the meat inside the Great Pyramid were more damaged than the meat inside my office. Well, we're true. It depends really on the person. If you have a stone in your hand, it comes from the Great Pyramid. Maybe it touched your heart, but maybe it did not touch my heart because I'm inside the pyramid every day.
+I don't know. I was holding stones like this in my hand. Maybe I am untouchable. Maybe the stones doesn't do anything with me. I know. I you know I don't really believe in this pyramid power at all. You know I you know when I heard it the first time, 15 years ago, Art, I bought a pound of meat and I put half of it inside the Great Pyramid, and I put the other half inside my office. And after a couple of days, I saw the meat inside the Great Pyramid were more damaged than the meat inside my office. Well, we're true. It depends really on the person. If you have a stone in your hand, it comes from the Great Pyramid. Maybe it touched your heart, but maybe it did not touch my heart because I'm inside the pyramid every day.
 
 [00:35:02] Art Bell:  
 Well, I did, of course, get to lie in the sarcophagus, and there is something very very strange about lying there, Doctor. There's no question about that. There is strange resonance in that room, and I know they have done a lot of sound experiments and found that roughly F sharp is the frequency in that room. What do you know about that?
 
 [00:35:28] Zahi Hawass:  
-You know, I really I cannot say anything about that. But I, you know, people who enter inside the pyramid, there is always, you know, the structure is very impressive. The building style, the structure, the technique, and therefore, when you enter inside this room, and you are completely isolated from the world, you can feel many things. It can happen, and it happened to many people who tells me. I myself, when I enter inside, I feel I'm entering inside the most sacred place in the world, and this why I have to respect this place, and I have to work it scientifically and honestly. The most important thing is honesty, and that's what I'm doing, at least for the last ten years, is to try to excavate around the sand and reveal the secrets and tell the people about it.
+You know, I really I cannot say anything about that. But I, you know, people who enter inside the pyramid, there is always, you know, the structure is very impressive. The building style, the structure, the technique, and therefore, when you enter inside this room, and you are completely isolated from the world, you can feel many things. It can happen, and it happened to many people who tells me. I myself, when I enter inside, I feel I'm entering inside the most sacred place in the world, and this why I have to respect this place, and I have to work it scientifically and honestly. The most important thing is honesty, and that's what I'm doing, at least for the last 10 years, is to try to excavate around the sand and reveal the secrets and tell the people about it.
 
 [00:36:20] Art Bell:  
 There is a big bureaucracy beyond you in the council and politically up above you. Have you felt any pressure, political pressure?
@@ -527,7 +527,7 @@ Yes.
 Doctor, has there ever been anything discovered at Giza that does not fit with the four or five thousand years of Egypt history, as you and your colleagues know it? In other words, anything that would prove or show that anything there is older than four or five thousand years?
 
 [00:47:50] Zahi Hawass:  
-You know, art really until this moment. For the last ten years, since I came from University of Pennsylvania in 1987, excavating everywhere, and I'm starting again my excavation in February first. I did not find until this moment no one single piece of evidence to prove the existence of any pre civilization than what we know until this moment of the day.
+You know, art really until this moment. For the last 10 years, since I came from University of Pennsylvania in 1987, excavating everywhere, and I'm starting again my excavation in February first. I did not find until this moment no one single piece of evidence to prove the existence of any pre civilization than what we know until this moment of the day.
 
 [00:48:27] Art Bell:  
 And what at this moment?
@@ -551,7 +551,7 @@ Yes, we there is no one can really excavate when I am away. I mean, this excavat
 Clean them.
 
 [00:49:50] Zahi Hawass:  
-And one of the shafts exists underneath the causeway of Khafre, and we what is there is just sarcophagus, and we cleaned the one hundred feet down, and nothing really has been found there, nothing.
+And one of the shafts exists underneath the causeway of Khafre, and we what is there is just sarcophagus, and we cleaned the 100 feet down, and nothing really has been found there, nothing.
 
 [00:50:06] Art Bell:  
 So you knew this was going on.
@@ -563,7 +563,7 @@ Yes, of course. That's not any hidden excavations or anything like that.
 All right. I was surprised. I thought that might surprise you. No. No, huh?
 
 [00:50:24] Zahi Hawass:  
-First of all, I mean, why they will do such a thing like that when I'm away for a week? That's really not true. But we cleaned this shaft. There is a water down there about four meters down, and there is a lid of sarcophagus, and we took it out, and there is nothing underneath that sarcophagus.
+First of all, I mean, why they will do such a thing like that when I'm away for a week? That's really not true. But we cleaned this shaft. There is a water down there about 4 meters down, and there is a lid of sarcophagus, and we took it out, and there is nothing underneath that sarcophagus.
 
 [00:50:42] Art Bell:  
 Nothing.

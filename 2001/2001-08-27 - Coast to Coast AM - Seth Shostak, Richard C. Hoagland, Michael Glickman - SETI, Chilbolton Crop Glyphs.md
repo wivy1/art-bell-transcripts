@@ -544,7 +544,7 @@ Well, let me... Then let's do some science here. Let's do some science because i
 Well, but who assumes or has to assume that this is a repeat of a signal that we sent?
 
 [00:31:07] Art Bell:  
-Let me interject here, gentlemen. We only have a few moments, and if the two of you are agreeable, I'd like to extend this thirty minutes.
+Let me interject here, gentlemen. We only have a few moments, and if the two of you are agreeable, I'd like to extend this 30 minutes.
 
 [00:31:15] Richard C. Hoagland:  
 Oh, by all means.

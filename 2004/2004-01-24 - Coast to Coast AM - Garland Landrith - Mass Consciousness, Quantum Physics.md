@@ -604,7 +604,7 @@ I'll try and be brief. Okay. This past summer, I believe I was buzzed by one of 
 How small, how small?
 
 [00:37:08] Caller 12:  
-It was about ten feet away from me, so I would guess it was about. It looked kind of like a dragonfly, but it wasn't a dragonfly. It had a body that maybe about.
+It was about 10 feet away from me, so I would guess it was about. It looked kind of like a dragonfly, but it wasn't a dragonfly. It had a body that maybe about.
 
 [00:37:18] Art Bell:  
 So you think our government is building surveillance craft inside what would appear to be a big bug?
@@ -664,7 +664,7 @@ Hey, if you ever go on vacation or something, you know.
 Would I play that program again?
 
 [00:38:58] Caller 13 (Jerry):  
-And that was one of the best shows you ever did. I've been listening for about ten years, and I played that for some of the guys that I work with, and they just couldn't believe it.
+And that was one of the best shows you ever did. I've been listening for about 10 years, and I played that for some of the guys that I work with, and they just couldn't believe it.
 
 [00:39:06] Art Bell:  
 You know, well, after we did that program, there were many, many, many, many, many internet investigations, and there are those who claim that they found Dr. Reed or one of his associates that it was all bogus. But you know, I had him on several times, and his story always remained consistent. And of course, he had photographs, and it was it remains to me an intriguing story. And I don't know that it's all been busted as some sort of myth or put on or any of the rest of it, but I know there have been investigations. A very, very interesting story. West of the Rockies, you are on the air. Hello. Hello.
@@ -894,7 +894,7 @@ Well, we've been measuring stuff at a very very you know physics has got even el
 Not nearly.
 
 [00:56:32] Garland Landrith:  
-But we have now MRIs and we have PET scans and we have stuff we didn't have ten years ago. And those are some of those things are starting to get really you know sophisticated. But what the question is, what kind of energy is it? I think it's a quantum field, and in that regard.
+But we have now MRIs and we have PET scans and we have stuff we didn't have 10 years ago. And those are some of those things are starting to get really you know sophisticated. But what the question is, what kind of energy is it? I think it's a quantum field, and in that regard.
 
 [00:56:55] Art Bell:  
 A quantum field. All right. Can you break that down in a way that the average person can understand it, what is a quantum field?
@@ -1620,7 +1620,7 @@ I think the only way to do it is through prayer or meditation, self hypnosis, so
 Nutrition?
 
 [01:44:00] Garland Landrith:  
-Yes, there is some whole bunch of new research out there now that we can actually create new brain cells. Ten years ago, they thought that you could not create new brain cells. Once we're wired with you know whatever dysfunctional family life we had when we were kids. That's it. We're stuck. Then all we got left to do is watch as they slowly die as we get older. That's not the case. And most of us didn't have the right nutrients when we were kids.
+Yes, there is some whole bunch of new research out there now that we can actually create new brain cells. 10 years ago, they thought that you could not create new brain cells. Once we're wired with you know whatever dysfunctional family life we had when we were kids. That's it. We're stuck. Then all we got left to do is watch as they slowly die as we get older. That's not the case. And most of us didn't have the right nutrients when we were kids.
 
 [01:44:27] Art Bell:  
 You can grow new brain cells.

@@ -124,7 +124,7 @@ Yeah, I would like to say about the weather.
 Yes.
 
 [00:15:26] Caller 2:  
-Ah, in ah, in Mark of the Bible, it says that a furious storm came upon the boat and swept over the sea, and his disciples woke Jesus, saying that "Save us! We are going to drown." He replied, "You little faith! Why are you so afraid?" And I figured that two thousand years ago, Jesus walked this earth. So it says in the Bible repeatedly that he's coming back.
+Ah, in ah, in Mark of the Bible, it says that a furious storm came upon the boat and swept over the sea, and his disciples woke Jesus, saying that "Save us! We are going to drown." He replied, "You little faith! Why are you so afraid?" And I figured that 2,000 years ago, Jesus walked this earth. So it says in the Bible repeatedly that he's coming back.
 
 [00:15:50] Art Bell:  
 But see, as I recall it, he was the only one who could more or less walk on water.
@@ -181,7 +181,7 @@ Well, look, when you rent, it's not quite the same thing. I'll tell you a little
 Okay.
 
 [00:23:08] Art Bell:  
-I lived in for about a year in Las Vegas in an apartment, and I found that the people who owned those apartments had the right with the master key to come in and inspect for code or safety violations virtually any time they wanted to. And you know what made me finally move out? I had never. I mean, I'm really good at paying my bills. I pay my bills always ahead of time. I'm fanatical about it, and so I never ever missed rent. I always paid my rent ahead of time, and I've been there about a year. And they began a policy, which is the most arrogant thing I've ever seen in my whole life. Not only were they doing inspections and walking in sometimes unannounced, but they began issuing eviction notices thirty days ahead of time, so that if you didn't pay your rent, you would have already been served. And I told them what they could do with their apartment, and I was out of there like a shot.
+I lived in for about a year in Las Vegas in an apartment, and I found that the people who owned those apartments had the right with the master key to come in and inspect for code or safety violations virtually any time they wanted to. And you know what made me finally move out? I had never. I mean, I'm really good at paying my bills. I pay my bills always ahead of time. I'm fanatical about it, and so I never ever missed rent. I always paid my rent ahead of time, and I've been there about a year. And they began a policy, which is the most arrogant thing I've ever seen in my whole life. Not only were they doing inspections and walking in sometimes unannounced, but they began issuing eviction notices 30 days ahead of time, so that if you didn't pay your rent, you would have already been served. And I told them what they could do with their apartment, and I was out of there like a shot.
 
 [00:24:18] Caller 3 (Bob):  
 Yeah. Well, now, do you think this is a invasion of our privacy?

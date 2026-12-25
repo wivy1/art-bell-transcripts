@@ -427,7 +427,7 @@ WLAC, fif-
 Yes, sir. Fifty, fifty thousand watts, all over, everywhere.
 
 [00:40:40] Caller 8 (Mike):  
-Right. Hey, Art, I wanted to ask you something on this channel sometimes, and I don't know if it's coming from your end or our end, but and maybe some of the other people that are listening can call in and see if they do it. But there's an awful hum that comes in over the broadcast. It's not doing it right at this time. But last night I was listening. I've been listening to you for ten years.
+Right. Hey, Art, I wanted to ask you something on this channel sometimes, and I don't know if it's coming from your end or our end, but and maybe some of the other people that are listening can call in and see if they do it. But there's an awful hum that comes in over the broadcast. It's not doing it right at this time. But last night I was listening. I've been listening to you for 10 years.
 
 [00:41:03] Art Bell:  
 Okay. Well, let me pass this on to you. Usually, it's on your end. Usually, a hum, not always, but 90% of the time at least, it's something local. It's some sort of AC hum being picked up by your radio by some device operating somewhere there.
@@ -809,10 +809,16 @@ Wow.
 Under those conditions, communication between cells and the fabric necessary-the energy fabric necessary for living systems-was superior, and we have found that in our experimentation. For instance, fruit flies, and if you have academics in the audience, they'll recognize Drosophila melanogaster, standard fruit fly experiments that Harvard runs. And
 
 [01:14:37] Art Bell:  
-They do fruit fly experiments because they multiply quickly. The generations come and go by our standards very, very quickly, so you can see changes very, very quickly. That's the idea, right? Right.
+They do fruit fly experiments because they multiply quickly. The generations come and go by our standards very, very quickly, so you can see changes very, very quickly. That's the idea, right?
 
 [01:14:49] Carl Edward Baugh:  
-Egg to larva to pupa, fourteen days. There you go. Fourteen days in the phase, the living phase. In the second generation, Art, we tripled by putting them in this context, you ask, what was it like with doubling the atmospheric pressure, with increasing the electromagnetic field, not in an AC current but a DC current that is vitally important.
+Right. Egg to larva to pupa, fourteen days.
+
+[01:14:51] Art Bell:  
+There you go.
+
+[01:14:52] Carl Edward Baugh:  
+Fourteen days in the phase, the living phase. In the second generation, Art, we tripled by putting them in this context, you ask, what was it like with doubling the atmospheric pressure, with increasing the electromagnetic field, not in an AC current but a DC current that is vitally important.
 
 [01:15:12] Art Bell:  
 Okay.
@@ -946,13 +952,13 @@ Until he died, yes, big girl, and she had not even reached her growth spurt yet 
 Wow.
 
 [01:22:30] Carl Edward Baugh:  
-Max Palmer was eight feet two inches tall. His mother was five two. His father was maybe five six. That was aberrant, but the genetic potential is there. Now, there is a secondary. You ask how how tall was man? How big could man get?
+Max Palmer was 8 feet 2 inches tall. His mother was five two. His father was maybe five six. That was aberrant, but the genetic potential is there. Now, there is a secondary. You ask how how tall was man? How big could man get?
 
 [01:22:50] Art Bell:  
 Right.
 
 [01:22:51] Carl Edward Baugh:  
-Mammals, including man, have a secondary genetic ossification process. When we reach maturity, the ends of our bones close off, and that keeps us from growing the rest of our lives. That's good. You don't want a man twenty feet tall.
+Mammals, including man, have a secondary genetic ossification process. When we reach maturity, the ends of our bones close off, and that keeps us from growing the rest of our lives. That's good. You don't want a man 20 feet tall.
 
 [01:23:07] Art Bell:  
 Not me.
@@ -1000,10 +1006,10 @@ Had. Well,
 Baby.
 
 [01:26:48] Art Bell:  
-My guest is Dr. Carl Edward Baugh. He's a creationist, big time man, popped here along with the Earth and everything else that is six thousand years ago. Hardcore, huh? So obviously I'm going to want a lot of you on the other side, and I have feeling I wouldn't have a hard time getting that. We'll get phone lines open as soon as possible because I think it's going to be very interesting, very interesting.
+My guest is Dr. Carl Edward Baugh. He's a creationist, big time man, popped here along with the Earth and everything else that is 6,000 years ago. Hardcore, huh? So obviously I'm going to want a lot of you on the other side, and I have feeling I wouldn't have a hard time getting that. We'll get phone lines open as soon as possible because I think it's going to be very interesting, very interesting.
 
 [01:27:35] Art Bell:  
-All right, once again, Dr. Carl Edward Baugh. Dr. Baugh, we have now a revived Hubble telescope, and you know it's our it's our deep space version that we have in orbit that is able to look back in time. You know you mentioned light and God and light and the word light and all that. They can look back. They say 15 billion years and maybe a little better better than that right now with the newly revived telescope. At least that far, 15 billion years. Now you're maintaining that everything was was created six thousand years ago, and they're saying they can look back 15 billion years. That's a big big difference.
+All right, once again, Dr. Carl Edward Baugh. Dr. Baugh, we have now a revived Hubble telescope, and you know it's our it's our deep space version that we have in orbit that is able to look back in time. You know you mentioned light and God and light and the word light and all that. They can look back. They say 15 billion years and maybe a little better better than that right now with the newly revived telescope. At least that far, 15 billion years. Now you're maintaining that everything was was created 6,000 years ago, and they're saying they can look back 15 billion years. That's a big big difference.
 
 [01:28:20] Carl Edward Baugh:  
 Yes, very interesting. Let's explore that.
@@ -1173,10 +1179,10 @@ All right, all right, all right. Try and explain this for me. Our early space pr
 Sure,
 
 [01:42:07] Art Bell:  
-Are all of a sudden experiencing a slowing. Something that the scientists cannot explain appears to be actually slowing them down. Now, how would that fit into your picture? Okay.
+Are all of a sudden experiencing a slowing. Something that the scientists cannot explain appears to be actually slowing them down. Now, how would that fit into your picture?
 
-[01:42:24] Carl Edward Baugh:  
-That's very interesting because inertia can't explain that. Friction cannot explain that.
+[01:42:23] Carl Edward Baugh:  
+Okay. That's very interesting because inertia can't explain that. Friction cannot explain that.
 
 [01:42:30] Art Bell:  
 They talk about dark matter. That might something like that might explain it. Who knows? But but they are slowing.
@@ -1218,7 +1224,7 @@ With that?
 I like
 
 [01:47:16] Art Bell:  
-We have a very serious creationist on our hands here, Dr. Carl Edward Baugh. Everything was made, everything six thousand years ago. Nothing older than that anywhere. Time, space, light, man, dinosaurs, desks, telephones. I'm getting carried away, but the idea is everything began six thousand years ago, all at once. Six days, God did it exactly as it is said in the Bible in six earth days. Have a problem with that? You might want to speak with Dr. Baugh. It should be very interesting.
+We have a very serious creationist on our hands here, Dr. Carl Edward Baugh. Everything was made, everything 6,000 years ago. Nothing older than that anywhere. Time, space, light, man, dinosaurs, desks, telephones. I'm getting carried away, but the idea is everything began 6,000 years ago, all at once. Six days, God did it exactly as it is said in the Bible in six earth days. Have a problem with that? You might want to speak with Dr. Baugh. It should be very interesting.
 
 [01:48:20] Art Bell:  
 In the movie Contact, one of my favorite of all time, of course, one of the lines toward the end of the movie was, you know, as you look up at the night sky, if all that is up there, all those suns, all those planets, and and they are there, whether you believe Dr. Baugh's explanation of you know the length of time they've been there, or evolutionists or Big Bang people or whatever, they are. The fact of the matter is they are there. So, a really good question for Doctor Baugh would be, I think the line was, if there is not life out there, then boy, what an incredible waste of space. Now, it's required of me, Doctor, to ask you, is it? I mean, we just got news about Mars. Oh my God, the the water on Mars. There's tons of water on Mars. NASA just found out. And where you have water and where you have volcanic action, you probably have some form of a very small life, at least. Now, as you look out to all the stars, which are actually suns, and all the planets that must be going around them, we're finding more and more planets. isn't it almost inevitable that there are other life forms out there on other planets elsewhere?
@@ -1620,7 +1626,7 @@ All right, all right, hold on, Dr. Baugh. This is incredible stuff. You've got t
 Couldn't
 
 [02:29:40] Art Bell:  
-My guest is Dr. Carl Edward Baugh, a very serious creationist. Everything happened six thousand years ago in six days. That's a pretty serious creationist. All right, we'll get right back to him.
+My guest is Dr. Carl Edward Baugh, a very serious creationist. Everything happened 6,000 years ago in six days. That's a pretty serious creationist. All right, we'll get right back to him.
 
 [02:30:16] Art Bell:  
 Ah, what a mixture we get in the middle of the night, huh? Eric in Seattle, Washington, asks kind of an interesting question. He says, if Earth's magnetic field is decreasing, isn't it possible that it will in turn increase in a future pole shift? Now, a lot of my guests talk about the possibility of a pole shift that the Earth's magnetic field will go to a neutral condition for a period of time, then the poles will shift. He says, my University of Washington geology instruction suggests this is indeed possible, Doctor.

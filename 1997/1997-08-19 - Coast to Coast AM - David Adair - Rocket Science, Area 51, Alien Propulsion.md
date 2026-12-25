@@ -1256,7 +1256,7 @@ Right. It was very just like a little pigeon type thing, except on the sides, it
 Well, that's a good point. I don't know. This is a faxer.
 
 [01:52:36] David Adair:  
-Okay. Well, listen to this. It is thirty years ago. Unless you've seen a photo of him recently, he tall as I am. But in 1971, the old boy had some hair, and it's white. Check it out. So anyway, that's what happened to Mr. Rudolph.
+Okay. Well, listen to this. It is 30 years ago. Unless you've seen a photo of him recently, he tall as I am. But in 1971, the old boy had some hair, and it's white. Check it out. So anyway, that's what happened to Mr. Rudolph.
 
 [01:52:58] Art Bell:  
 So, so anyway, they threw you in jail. Now you're in jail. I mean, a real jail, or what was it?
@@ -1430,7 +1430,7 @@ Well, like I said, I really didn't testify for the public on this. I testified f
 Yeah, I hear you.
 
 [02:05:20] David Adair:  
-I don't know anybody else in the UFO community has done that. And at that point, I am not a UFOologist or researcher or whatever that is because I ain't seen one of those things. I work in the hard science world. That's where I've been for the last twenty years. And the only thing I've observed about the UFO community: why do they do so much infighting with each other?
+I don't know anybody else in the UFO community has done that. And at that point, I am not a UFOologist or researcher or whatever that is because I ain't seen one of those things. I work in the hard science world. That's where I've been for the last 20 years. And the only thing I've observed about the UFO community: why do they do so much infighting with each other?
 
 [02:05:40] Art Bell:  
 I know. Believe me, I know. Let's go to the phone. Absolutely logical. Yep. Let's see what we get here. First-time caller line. You're on the air with David Adair. Hello.
@@ -1496,7 +1496,7 @@ Right.
 How is your life?
 
 [02:08:40] David Adair:  
-Actually, it's pretty successful in the three D world. I work as a technology transfer consultant. I have for the last twenty years, and on a couple homes, I've done well. And I've never ever had a incident with the you know with the military or the government or anything. After that, it's like sometimes, like a dream, you just store it away and forget about it. One thing that is parallel with you and I, the Air Force in 1971 gave me the most outstanding field of engineering sciences from the Air Force, and I won that in 1971. And you can check that out. That's interesting. You and I kind of run the same parallel in those areas in the science fairs. And I went to the national and international arena with that rocket.
+Actually, it's pretty successful in the three D world. I work as a technology transfer consultant. I have for the last 20 years, and on a couple homes, I've done well. And I've never ever had a incident with the you know with the military or the government or anything. After that, it's like sometimes, like a dream, you just store it away and forget about it. One thing that is parallel with you and I, the Air Force in 1971 gave me the most outstanding field of engineering sciences from the Air Force, and I won that in 1971. And you can check that out. That's interesting. You and I kind of run the same parallel in those areas in the science fairs. And I went to the national and international arena with that rocket.
 
 [02:09:27] Art Bell:  
 Well, you're blowing a lot of people away this morning. I'll tell you that. Wildcard line, you're on the air with David Adair. Good morning.

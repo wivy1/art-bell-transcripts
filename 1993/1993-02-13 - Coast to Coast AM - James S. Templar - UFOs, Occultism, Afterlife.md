@@ -484,10 +484,10 @@ I noticed that.
 But you certainly aren't anywhere near a Christian. You are definitely from the other side.
 
 [00:28:46] James S. Templar:  
-Well, that's your opinion. Why don't you go out and kill some more pagans and show what you Christians have done over the last two thousand years of the occupation.
+Well, that's your opinion. Why don't you go out and kill some more pagans and show what you Christians have done over the last 2,000 years of the occupation.
 
 [00:28:51] Caller 8:  
-You know what, Mister Templar? There's been more murder in the name of atheism in the last fifty years.
+You know what, Mister Templar? There's been more murder in the name of atheism in the last 50 years.
 
 [00:28:58] James S. Templar:  
 That's nonsense.

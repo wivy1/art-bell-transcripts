@@ -953,7 +953,7 @@ I think if you take a community that is very environmentally oriented, that they
 Tracks, tracks, tracks. All right, all right. So there it is, and I guess we'll have to wait and see.
 
 [01:17:41] Ed Dames:  
-Now, if we were, I want to hark back to the twenty years ago when I did this as a spy. Our job was to take things like this that potential enemies were making,
+Now, if we were, I want to hark back to the 20 years ago when I did this as a spy. Our job was to take things like this that potential enemies were making,
 
 [01:17:54] Art Bell:  
 Right?

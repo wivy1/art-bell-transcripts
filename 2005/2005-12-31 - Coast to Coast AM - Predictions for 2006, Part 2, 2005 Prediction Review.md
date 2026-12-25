@@ -2457,7 +2457,7 @@ Yes, I know. I won't.
 I think I've got that. Okay.
 
 [01:46:09] Caller 45 (Tree Planter):  
-Okay. My prediction, and also I want to thank you for something of about ten years ago, a guest that you had on your program, and that guest talked about a possible cure for it was the hydrazine sulfate from a Dr. Gold at the University of Syracuse, and it was a woman who was the wife of the Penthouse publisher.
+Okay. My prediction, and also I want to thank you for something of about 10 years ago, a guest that you had on your program, and that guest talked about a possible cure for it was the hydrazine sulfate from a Dr. Gold at the University of Syracuse, and it was a woman who was the wife of the Penthouse publisher.
 
 [01:46:33] Art Bell:  
 Yeah, oh yes, I recall.
@@ -2598,7 +2598,7 @@ Okay, Sean, the big one.
 Basically, it's discovered that the TWA flight was actually shot down, and it was a precursor to what happened on 9/11, and we knew about it, and that's going to come out this year.
 
 [01:51:16] Art Bell:  
-I interviewed a whole lot of people with regard to TWA 800, and I must tell you, sir, I still have very strong feelings that TWA 800 was shot down. I know all about the official conclusions, but two hundred people, sir, saw something rising toward that plane.
+I interviewed a whole lot of people with regard to TWA 800, and I must tell you, sir, I still have very strong feelings that TWA 800 was shot down. I know all about the official conclusions, but 200 people, sir, saw something rising toward that plane.
 
 [01:51:39] Caller 48 (Sean):  
 No other 747 has had a problem since or before.
@@ -2622,7 +2622,7 @@ Well, no, no, no. The center tank did virtually have fumes.
 Oh, it did.
 
 [01:51:56] Art Bell:  
-It wasn't that loaded. But even all of that said, and understanding all of that, two hundred people saw something rising to that plane. Not fuel, in my opinion, burning downward, which is the official explanation. But you know, two hundred people saw that happen. I have thought since the day it occurred that we were not hearing the real story.
+It wasn't that loaded. But even all of that said, and understanding all of that, 200 people saw something rising to that plane. Not fuel, in my opinion, burning downward, which is the official explanation. But you know, 200 people saw that happen. I have thought since the day it occurred that we were not hearing the real story.
 
 [01:52:16] Caller 48 (Sean):  
 Well, sir, you have a terrific 2006.
@@ -3127,7 +3127,7 @@ Yes, they would.
 They would have to rethink a lot of things immediately, wouldn't they?
 
 [02:10:25] Caller 58 (Charlie):  
-Yes, and I believe the scientific proof is there. We just couldn't understand it two thousand years ago, and I think that'll be the discovery. And along with that, the discovery that the Creator has provided everything for us here, like the aspirin and the weeping willow tree bark.
+Yes, and I believe the scientific proof is there. We just couldn't understand it 2,000 years ago, and I think that'll be the discovery. And along with that, the discovery that the Creator has provided everything for us here, like the aspirin and the weeping willow tree bark.
 
 [02:10:41] Art Bell:  
 Your prediction, particularly with respect to perpetual motion, sounds like exactly like somebody who called a little bit earlier. You haven't called twice tonight, have you?

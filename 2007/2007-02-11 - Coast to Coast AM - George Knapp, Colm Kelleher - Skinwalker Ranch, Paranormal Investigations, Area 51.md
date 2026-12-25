@@ -60,7 +60,7 @@ Hi, Art. This is Joe in Santa Rosa.
 Hey, Joe.
 
 [00:16:43] Caller 2 (Joe):  
-I had a question about a show you had about ten years ago with an Area 51 call-in line.
+I had a question about a show you had about 10 years ago with an Area 51 call-in line.
 
 [00:16:50] Art Bell:  
 Okay, you can try. I mean, ten years is a long time, buddy.
@@ -170,7 +170,7 @@ How are you?
 Very well.
 
 [00:25:00] Caller 6:  
-Okay, I'm calling. First of all, I wanted to say how great it is that you share all these stories of Airyn and the kitties. A friend of mine, Selma Lee. We both love hearing these things. My story is about a wild animal, and approximately ten years ago, my late husband, my cousin, and I went up to the Catoctin Mountain Zoo over near Camp David.
+Okay, I'm calling. First of all, I wanted to say how great it is that you share all these stories of Airyn and the kitties. A friend of mine, Selma Lee. We both love hearing these things. My story is about a wild animal, and approximately 10 years ago, my late husband, my cousin, and I went up to the Catoctin Mountain Zoo over near Camp David.
 
 [00:25:28] Art Bell:  
 Right.
@@ -720,7 +720,7 @@ You know, he doesn't go out of his way to seek attention about this stuff. You d
 No. In fact, actually, quite the opposite. He's hard to get to come on the radio at all. It's kind of like you know, I've told my story. That's it. I don't. I'd rather not come on again. But you can sort of drag him on, and when you do, you get the same story. He's so consistent.
 
 [01:34:30] George Knapp:  
-That's right. I had a chance to fill in for you, Art, when you were in the Philippines, and had Bob on the show, and it was like pulling teeth to get him to do it. But once you get him there and get him rolling, it's good stuff, and it's the same stuff that you heard well almost eighteen years ago.
+That's right. I had a chance to fill in for you, Art, when you were in the Philippines, and had Bob on the show, and it was like pulling teeth to get him to do it. But once you get him there and get him rolling, it's good stuff, and it's the same stuff that you heard well almost 18 years ago.
 
 [01:34:46] Art Bell:  
 Do you believe that they took element? What was it? I think 115, right? Out of Area 51. Do you think that that happened?

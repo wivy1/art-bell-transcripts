@@ -199,7 +199,7 @@ Yeah, you know, he took it as far as he could, and then he got overwhelmed. His 
 All right. So you fired letters off, did not get an encouraging response. Then what?
 
 [00:15:47] Randolph Winters:  
-Well, I went anyway. I went. I was going back and forth to Italy occasionally for business, and I decided, well, I'll go. So I sent a letter, and actually that letter was more well received. They had heard a little bit about me that I've been giving some talks and lectures in the Los Angeles area about the case. Seemed open to me coming over all of a sudden, and so I went. And I went over in the summer of '87 was the first time I went, and got there, spent three weeks at the farm there. There was about fifteen people that lived there, including Billy and his wife and his kids.
+Well, I went anyway. I went. I was going back and forth to Italy occasionally for business, and I decided, well, I'll go. So I sent a letter, and actually that letter was more well received. They had heard a little bit about me that I've been giving some talks and lectures in the Los Angeles area about the case. Seemed open to me coming over all of a sudden, and so I went. And I went over in the summer of '87 was the first time I went, and got there, spent three weeks at the farm there. There was about 15 people that lived there, including Billy and his wife and his kids.
 
 [00:16:21] Art Bell:  
 Almost a commune.
@@ -615,7 +615,7 @@ Yeah, he says there will be no more Florida in about two years. The, the whole s
 Talk about a rogue wave!
 
 [00:55:04] Randolph Winters:  
-Well, interestingly enough, Meier said the same thing twenty years ago. He was asking them about the future, and they told him the same thing, that by around the turn of the century that the hurricanes would increase tremendously, and so would the earthquakes. And now they seem to be stepping up the contact, saying that ninety-five is the year we start really paying attention because they really step up. Mm-hmm.
+Well, interestingly enough, Meier said the same thing 20 years ago. He was asking them about the future, and they told him the same thing, that by around the turn of the century that the hurricanes would increase tremendously, and so would the earthquakes. And now they seem to be stepping up the contact, saying that ninety-five is the year we start really paying attention because they really step up. Mm-hmm.
 
 [00:55:24] Art Bell:  
 Well, Gordon did make a prediction with regard to hurricanes in Florida.

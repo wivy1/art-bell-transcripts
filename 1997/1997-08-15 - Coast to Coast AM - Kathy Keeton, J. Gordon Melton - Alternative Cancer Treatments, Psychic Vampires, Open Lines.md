@@ -332,7 +332,7 @@ Virtuously,
 And you continue to take hydrazine. Yes. You obviously at some point. How much? How long were you on the hydrazine before you went back to the doctor again?
 
 [00:15:26] Kathy Keeton:  
-About ten weeks, and I had another CAT scan, and it showed that the major threat to my life, which was the tumor that had wrapped itself around my aorta and my vena cava, had melted away, disappeared.
+About 10 weeks, and I had another CAT scan, and it showed that the major threat to my life, which was the tumor that had wrapped itself around my aorta and my vena cava, had melted away, disappeared.
 
 [00:15:39] Art Bell:  
 Melted away.
@@ -1804,7 +1804,7 @@ You know. Why not? But I will. But I will send you some information on it. But I
 Why would you refuse to share that with my audience? I mean, if people could actually move those kind of incredible stones, one person could do it.
 
 [01:24:43] Caller 22:  
-Why? Yeah, I mean, I, I, I, you know, the, the idea that you know it takes five or six hundred people to move, or a thousand people to pull a you know twenty, thirty, or forty ton stone.
+Why? Yeah, I mean, I, I, I, you know, the, the idea that you know it takes five or six hundred people to move, or a thousand people to pull a you know 20, 30, or 40 ton stone.
 
 [01:24:54] Art Bell:  
 Well, with regard to the Coral Castle, obviously he did it by himself. The question is, how did he do it?
@@ -2104,7 +2104,7 @@ Ah, sex and immortality. To be quite blunt about it.
 Oh, that's fine. I like blunt people. Sex, and immortality-in that order.
 
 [01:49:59] J. Gordon Melton:  
-I think so. In that order, I think the main popularity of the vampire has to do with sexuality and the kind of coating of the vampire's bite and its relation to sexuality. And the popularity in our own day, in the last twenty years, of romantic vampires and vampires who are good guys, as opposed to the kind of cardboard villain that the vampire was, say, up till World War II, really up till the 1960s.
+I think so. In that order, I think the main popularity of the vampire has to do with sexuality and the kind of coating of the vampire's bite and its relation to sexuality. And the popularity in our own day, in the last 20 years, of romantic vampires and vampires who are good guys, as opposed to the kind of cardboard villain that the vampire was, say, up till World War II, really up till the 1960s.
 
 [01:50:30] Art Bell:  
 Are there more depictions of males as vampires than females?
@@ -2170,7 +2170,7 @@ And so we're having an all night party and masquerade and the like Saturday nigh
 How does a man of the cloth rationalize becoming involved in such an event, Praytel?
 
 [01:54:38] J. Gordon Melton:  
-I think it's because I've got an obsessive personality. I both as a minister and as a scholar studying religions tend to get very very involved in my subject matter, and I spend all day doing research and writing and processing data. And I found very early on that in the evening I need to do something that really takes me away from my work. And it just so happened that that I was I like vampires, and so for many years I was just a fan. I liked vampire movies. I read vampire books, fiction books, and then really over the last ten years I got interested in it as a serious scholarly subject. And I wrote another encyclopedia on vampires several years ago, and just recently done a book on vampire videos.
+I think it's because I've got an obsessive personality. I both as a minister and as a scholar studying religions tend to get very very involved in my subject matter, and I spend all day doing research and writing and processing data. And I found very early on that in the evening I need to do something that really takes me away from my work. And it just so happened that that I was I like vampires, and so for many years I was just a fan. I liked vampire movies. I read vampire books, fiction books, and then really over the last 10 years I got interested in it as a serious scholarly subject. And I wrote another encyclopedia on vampires several years ago, and just recently done a book on vampire videos.
 
 [01:55:33] Art Bell:  
 Are there vampire cults?

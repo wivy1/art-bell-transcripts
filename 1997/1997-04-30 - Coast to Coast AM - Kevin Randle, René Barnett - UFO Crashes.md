@@ -464,7 +464,7 @@ Where? What did you do?
 Well, in the beginning, there's a scene where there the sheriff's office and the sheriff has got a call from London. The deputy says sheriff's not here. Cheerio. And there's a reporter in the background arguing with another deputy. Well, I'm the reporter arguing with the deputy. You have to look through a door and you see me back there arguing.
 
 [00:41:14] Art Bell:  
-I'm going to go back and take a look. All right, I'm with you. I, you know, sometimes it frustrates my audience, but in covering this kind of material, Kevin, all the time people will call up and they will want to tell you a story, and I understand why they want to do that. You know, back when I was six years old, I saw these lights, and they did the following, and they zoomed and zoomed, and then they went and they were out of there. And I've sort of stopped or tried to discourage people from telling these stories because there are now so many millions of Americans that to me it's fatal. Complete. In other words, UFO sightings are real. Millions and millions of Americans. have seen them, but we need to go beyond that. We really, really need to go beyond that, either with a body or physical evidence or indisputable photographic evidence. That one's hard too. I've got on my website, gosh, I've got so many photographs up there. I've even got one with a helicopter in a saucer.
+I'm going to go back and take a look. All right, I'm with you. I, you know, sometimes it frustrates my audience, but in covering this kind of material, Kevin, all the time people will call up and they will want to tell you a story, and I understand why they want to do that. You know, back when I was six years old, I saw these lights, and they did the following, and they zoomed and zoomed, and then they went and they were out of there. And I've sort of stopped or tried to discourage people from telling these stories because there are now so many millions of Americans that to me it's fatal. Complete. In other words, UFO sightings are real. Millions and millions of Americans have seen them, but we need to go beyond that. We really, really need to go beyond that, either with a body or physical evidence or indisputable photographic evidence. That one's hard too. I've got on my website, gosh, I've got so many photographs up there. I've even got one with a helicopter in a saucer.
 
 [00:42:26] Kevin Randle:  
 The problem you run into in today's environment with photographs, frankly, is anybody with a computer and a good graphics program, a graphics creation program, I think Photoshop or Adobe.
@@ -1473,7 +1473,7 @@ Yeah, absolutely. That you, if you go far enough in a straight line from the Ear
 Well, if you look at what conventional science says about the Big Bang, it it seems to look out about fifteen billion years and say the the objects that we can see as far as we can see are it's about fifteen billion years, and that the Big Bang all began from one central point and through began throwing objects in an outward direction, and the most distant we can see is about fifteen billion years out. Well, a really good question is what's beyond that.
 
 [02:04:13] Kevin Randle:  
-And I think if we could see, then there would be objects behind that because every time we've limited ourselves on how far we can see out from from the Earth, new technology pushes that limit back. Because I seem to remember twenty five years ago reading something that we could see about six billion years out, and now it's fifteen billion years. And the Hubble is pushing that back even further. So, yeah,
+And I think if we could see, then there would be objects behind that because every time we've limited ourselves on how far we can see out from from the Earth, new technology pushes that limit back. Because I seem to remember 25 years ago reading something that we could see about six billion years out, and now it's fifteen billion years. And the Hubble is pushing that back even further. So, yeah,
 
 [02:04:40] Art Bell:  
 Who knows? All right. Well, then, what is that going to do to the whole Big Bang theory? Does it mean there was more than one Big Bang? That there are other that there's there is something beyond? I mean, you have to imagine there is something beyond that fifteen billion light year mark.
@@ -1507,13 +1507,13 @@ Right?
 And a gentleman called in said in the early 1970s at a drive-in theater. I don't know if this was on a Friday or Saturday night, but there was approximately 200 people there, and this flying saucer just all of a sudden appeared out of nowhere and was flying all over the place like it'd go down a block and it'd fly back and then it go back down two blocks and fly back. But thirty minutes. Was you ever aware of this incident?
 
 [02:06:51] Kevin Randle:  
-Not that one specifically, but I've heard similar things. A UFO made an appearance over a football game and eighty thousand people saw it.
+Not that one specifically, but I've heard similar things. A UFO made an appearance over a football game and 80,000 people saw it.
 
 [02:06:58] Art Bell:  
 Eighty thousand.
 
 [02:06:59] Kevin Randle:  
-Eighty thousand people saw this thing, and so the air force, the air force, and the government would have us believe that UFO sightings are very rare and very few people see them. And and the the less education you have, the less sophistication you have, the more likely you are to see flying saucers. And the evidence just doesn't bear that out.
+80,000 people saw this thing, and so the air force, the air force, and the government would have us believe that UFO sightings are very rare and very few people see them. And and the the less education you have, the less sophistication you have, the more likely you are to see flying saucers. And the evidence just doesn't bear that out.
 
 [02:07:17] Art Bell:  
 Very interesting. You would not imagine, no matter what these things are, that it would relate in any way at all to educational level, except perhaps as the likelihood of reporting it might.

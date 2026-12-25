@@ -1888,7 +1888,7 @@ Absolutely.
 Until we get to the bottom of it, it's a big story. Now maybe it'll turn out to be nothing, but it is insufficient to get an explanation that they found some foreign compound or substance in their blood and urine. And I'm unwilling to let it drop there. And I'm going to know before this is over what this is.
 
 [01:46:17] Caller 17 (Frank):  
-Without a doubt. And then, just like you think, say you'd think that with fifty people getting sick, there's several other stories in the last fifteen years where something's occurred, and you continue to hear about it, and they go to you. Get to the bottom of what actually happened.
+Without a doubt. And then, just like you think, say you'd think that with 50 people getting sick, there's several other stories in the last fifteen years where something's occurred, and you continue to hear about it, and they go to you. Get to the bottom of what actually happened.
 
 [01:46:33] Art Bell:  
 Yep,
@@ -3422,7 +3422,7 @@ What it was was I think a guy with a camper that was doing water injection and s
 Yeah.
 
 [02:54:03] Caller 40:  
-I know that's a long ways back. You were fascinated by the fact that he was burning about, I think, eight gallons of water for one gallon of gas or something like that.
+I know that's a long ways back. You were fascinated by the fact that he was burning about, I think, 8 gallons of water for one gallon of gas or something like that.
 
 [02:54:18] Art Bell:  
 Yeah.

@@ -25,7 +25,7 @@ It's been several years.
 Several years.
 
 [00:07:20] Kevin D. Randle:  
-I think it was right after I got back from Iraq that was the last time we talked, and I've been back for ten years.
+I think it was right after I got back from Iraq that was the last time we talked, and I've been back for 10 years.
 
 [00:07:25] Art Bell:  
 Oh boy, that is a long time. All right. So, Kevin, we're going to talk about UFOs tonight, but maybe it really makes sense to start out asking you about what has been the biggest, I guess, news of the year of this sort, and that is, of course, the Kepler discovery of the megastructures around star KIC 8462852.
@@ -573,7 +573,7 @@ So, I mean, we've got all that evidence that the Condon Committee was a put-up j
 All right. Now, with respect to what I asked you a little while ago, all the stuff that went on in the fifties, in the forties and fifties, when it was really just going nuts. I mean, even over the White House, UFOs were all over the place, and people did get pictures of them. But as we posited a little while ago, everybody's got a camera now. The sightings are down. Do you think it's possible that whoever they are, they took a look at us, they assessed us, and they're not much coming around anymore?
 
 [01:01:53] Kevin D. Randle:  
-I think, and that's you know, kind of what Karl Pflock and I discussed was that they came, they gathered their information as quickly as they could, which took several years, and then they went home to analyze it. And so they're in the process of analyzing and setting up their next expedition to Earth to see what's going on. I think personally, Carl Sagan said at one point that we could expect a visitation from an alien race once every 10,000 years. He didn't. He didn't tell me when we could start counting that. But I'm thinking if I'm a spacefaring race and I come to Earth even you know 5,000 years ago and I see the beginnings of civilization, I see intelligent life, I'm going to want to come back frequently to see how that intelligent life is developing and what they're doing. So you would expect them to make more visitations as our societies grew, as our civilization grew. But in the last what 25, 30 years, we just don't see that sort of thing going on. And the conclusion that I've sort of come to is they're home analyzing the data they collected. If you look at the 1973 sightings, the six weeks, you know, last two weeks in October, all of November, the first two weeks in December, you've got a lot of sightings of the craft on the ground. You've got a lot of sightings of the occupants. You've got a lot of abduction cases, and you just look like they're gathering data. They're gathering data. They're not analyzing it. They're gathering it to take home so they can analyze it once they get back to their home worlds. And that, you know, that makes some sense to me. It would explain why we don't get the robust sightings that we used to get. And I think maybe another problem is we are now more sophisticated, meaning that things that would have fooled us fifty years ago, we identify now as something natural. We understand what that natural phenomenon is, and so we don't bother reporting what would have been a UFO.
+I think, and that's you know, kind of what Karl Pflock and I discussed was that they came, they gathered their information as quickly as they could, which took several years, and then they went home to analyze it. And so they're in the process of analyzing and setting up their next expedition to Earth to see what's going on. I think personally, Carl Sagan said at one point that we could expect a visitation from an alien race once every 10,000 years. He didn't. He didn't tell me when we could start counting that. But I'm thinking if I'm a spacefaring race and I come to Earth even you know 5,000 years ago and I see the beginnings of civilization, I see intelligent life, I'm going to want to come back frequently to see how that intelligent life is developing and what they're doing. So you would expect them to make more visitations as our societies grew, as our civilization grew. But in the last what 25, 30 years, we just don't see that sort of thing going on. And the conclusion that I've sort of come to is they're home analyzing the data they collected. If you look at the 1973 sightings, the six weeks, you know, last two weeks in October, all of November, the first two weeks in December, you've got a lot of sightings of the craft on the ground. You've got a lot of sightings of the occupants. You've got a lot of abduction cases, and you just look like they're gathering data. They're gathering data. They're not analyzing it. They're gathering it to take home so they can analyze it once they get back to their home worlds. And that, you know, that makes some sense to me. It would explain why we don't get the robust sightings that we used to get. And I think maybe another problem is we are now more sophisticated, meaning that things that would have fooled us 50 years ago, we identify now as something natural. We understand what that natural phenomenon is, and so we don't bother reporting what would have been a UFO.
 
 [01:03:48] Art Bell:  
 Okay, well, what you just said would suggest that the phenomenon never was real, and isn't real now.
@@ -949,7 +949,7 @@ You've got some of the facts twisted around here. The National Enquirer helped J
 Well, there was one that was inconclusive. There was one in- excuse me, Kevin. There was one result that was inconclusive. Everybody else passed, not just once, but twice.
 
 [01:42:08] Caller 2:  
-Well, that was subsequent to that, but I mean, I've even talked to people down there. I lived in Arizona for almost thirty years, and I've talked to someone from GSW who is the head of GSW, and I've seen this guy interviewed, and everybody else who were the first people who were testing him and investigating, they all say that this is a completely made up story, and you know what?
+Well, that was subsequent to that, but I mean, I've even talked to people down there. I lived in Arizona for almost 30 years, and I've talked to someone from GSW who is the head of GSW, and I've seen this guy interviewed, and everybody else who were the first people who were testing him and investigating, they all say that this is a completely made up story, and you know what?
 
 [01:42:38] Art Bell:  
 No, they don't.
@@ -1559,7 +1559,7 @@ So will I.
 Thank you very much. So, in his car, on the phone. How about that?
 
 [02:20:36] Kevin D. Randle:  
-I know, but there's one of those things we were talking about the technological advances. I mean, how many people had phones in their car fifty years ago?
+I know, but there's one of those things we were talking about the technological advances. I mean, how many people had phones in their car 50 years ago?
 
 [02:20:45] Art Bell:  
 They didn't at all.

@@ -579,13 +579,13 @@ You know, and
 All right, all right. What about other people having seen these crafts? Yeah. Obviously, if there are craft in the sky in that area, then so you're saying there's well over a hundred.
 
 [00:55:34] Michael Horn:  
-Well over a hundred people, and not just in that area, even in other countries, who then would write to Meier because they either saw and or
+Well over 100 people, and not just in that area, even in other countries, who then would write to Meier because they either saw and or
 
 [00:55:40] Art Bell:  
 No, no, no, no, I'm talking about the same craft at the same location that Billy saw them.
 
 [00:55:46] Michael Horn:  
-There's about a hundred people there. I've spoken to twelve. There's four other photographers I've talked to, either all of them or three of them. There's one guy I was over there when I was over last year. He told me the year before he and 15 other people were outside, and I talked to some of the other people, and they all said the same thing. In broad daylight, two of the ships came and hovered over the center, high up in the sky, and danced around. They took photographs for 30 minutes. To them, what we have to understand is, to them, the UFO part is old news. For us. We're still fascinated with the ships they came in, like the Niña, the Pinta, the Santa Maria, and the Columbus story. This isn't about the ships they came in. This is about us and our survival. But we're gonna move to that. But it's fair. It's fair questions, and it's still to get back to the question about me. Yes, I sell this DVD. I want people to have it because, quite frankly, when we open up what this is about, I think some people may understand that I have that my feelings that this is truly about our future survival, are genuine feelings in my part.
+There's about 100 people there. I've spoken to twelve. There's four other photographers I've talked to, either all of them or three of them. There's one guy I was over there when I was over last year. He told me the year before he and 15 other people were outside, and I talked to some of the other people, and they all said the same thing. In broad daylight, two of the ships came and hovered over the center, high up in the sky, and danced around. They took photographs for 30 minutes. To them, what we have to understand is, to them, the UFO part is old news. For us. We're still fascinated with the ships they came in, like the Niña, the Pinta, the Santa Maria, and the Columbus story. This isn't about the ships they came in. This is about us and our survival. But we're gonna move to that. But it's fair. It's fair questions, and it's still to get back to the question about me. Yes, I sell this DVD. I want people to have it because, quite frankly, when we open up what this is about, I think some people may understand that I have that my feelings that this is truly about our future survival, are genuine feelings in my part.
 
 [00:56:45] Art Bell:  
 This concerns the message, of course. Yeah, and we're about to get to that. But we've got plenty of time intentionally, and I'm not trying to be mean to you in any way. I'm just trying to hit you with

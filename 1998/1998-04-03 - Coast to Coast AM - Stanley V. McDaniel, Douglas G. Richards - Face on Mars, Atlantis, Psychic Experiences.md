@@ -107,13 +107,13 @@ Oh yeah. Now, Doctor Van Flandern is one of the several people whom I've been co
 All right. Well, let's talk about that, Professor. In terms of proving whether these objects are artificial or not, would you think it be more important that the face itself be imaged, or the mounds and the other attendant objects that you just discussed be imaged?
 
 [00:11:52] Stanley V. McDaniel:  
-You know, Art, it's a little tricky because the camera is going to get a resolution of we think now about 1.3 meters, which is only about four feet.
+You know, Art, it's a little tricky because the camera is going to get a resolution of we think now about 1.3 meters, which is only about 4 feet.
 
 [00:12:06] Art Bell:  
 Right.
 
 [00:12:07] Stanley V. McDaniel:  
-Meaning that objects from four feet up are going to be visible. We won't be able to see individual bricks, I'm sure, but we'll still see some amazing stuff. And if there's any kind of structural characteristics of buildings, that resolution might show it. In that case, there would be no question but what we had artificial structures.
+Meaning that objects from 4 feet up are going to be visible. We won't be able to see individual bricks, I'm sure, but we'll still see some amazing stuff. And if there's any kind of structural characteristics of buildings, that resolution might show it. In that case, there would be no question but what we had artificial structures.
 
 [00:12:33] Art Bell:  
 Yes.
@@ -953,7 +953,7 @@ To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-80
 Keep playing that again and again. There's something about that line, "No time to be young." That's our kids today. No time to be young. Good morning, everybody. What a fascinating discussion. Doug Richards, Professor Doug Richards, is our guest from ARE. All right. We'll get back to him in a moment. And the structures, buildings, anomalies near Bimini that just might be Atlantis. Just in case you did not catch the first hour of the program, I did a very in-depth, I think, riveting interview with Professor Stanley McDaniel. McDaniel, regarding what is going to occur on Sunday and then Monday, Sunday, a U.S. spacecraft will pass over an attempt to reimage with high definition the face on Mars. Professor McDaniel, as you will hear in the interview or heard, generally agrees that society had better brace itself because the odds are very very good that this face on Mars is not a natural occurrence. The implications of that are astounding. No matter which you happen to believe, whether you believe that native Martians did that, or you believe that some early human race that achieved some great level of technological advance did it. Either way, you all had better brace yourselves, or it may turn out to be a pile of rocks. Hard to tell, but it's going to be pretty interesting. The photography on Sunday, the pictures available on Monday. It's going to be a big day, and Professor Richards, it kind of goes to, in a way, what we're talking about-whether it's on Bimini or Mars or off the Ryukyu Islands. Another subject we should touch on. There are increasing signs of some sort of prior civilization. We keep finding older and older things. Another discovery in southern Egypt here, last couple of weeks. That's very upsetting for the Egyptians, as a matter of fact, because it sort of ruins a lot of what they thought to be true. And we keep discovering older things. Are you reasonably well convinced that there was once another civilization on this earth?
 
 [02:04:54] Douglas G. Richards:  
-Well, as I said in the last hour, there may have been more than one. I'm sure that there was at least one. One of the good examples of things being the time being pushed back farther and farther is that when Edgar Cayce gave his readings talking about an Atlantis destruction in 10,000 B.C., it wasn't even believed that human beings were in North America more than two thousand years ago. Up until just a few years ago, it wasn't believed that American that there was anyone in America the Americas earlier than about ten thousand years ago.
+Well, as I said in the last hour, there may have been more than one. I'm sure that there was at least one. One of the good examples of things being the time being pushed back farther and farther is that when Edgar Cayce gave his readings talking about an Atlantis destruction in 10,000 B.C., it wasn't even believed that human beings were in North America more than 2,000 years ago. Up until just a few years ago, it wasn't believed that American that there was anyone in America the Americas earlier than about 10,000 years ago.
 
 [02:05:24] Art Bell:  
 Right.
@@ -1094,7 +1094,7 @@ Right?
 And so it's certainly awakening some major debates about where we're trying to head in our future. Maybe creating our own future and let it instead of letting it just sort of run away with us.
 
 [02:19:43] Art Bell:  
-All right. Do you feel up to about thirty minutes of questions from the great public?
+All right. Do you feel up to about 30 minutes of questions from the great public?
 
 [02:19:48] Douglas G. Richards:  
 Sure.
@@ -1283,7 +1283,7 @@ There has been some research, and as usual with these things, some of it shows t
 Very practical. Very practical, and I assume that you try and remain fairly serious when they dig and dig and dig and dig and stop finally digging.
 
 [02:33:33] Douglas G. Richards:  
-Well, I have to say that. I at one point ended up doing the digging while they watched, and that's why I formed my rule. But on the other hand, we were out on a boat near Bimini back several years ago, and we had a dowser with rods on the back of the boat looking for a dive site for us, and the dive captain thought we were all crazy. But this fellow said, "Drop your anchor here," and we went overboard. And within about ten minutes, we'd found a wreck, and so the dive captain was reasonably impressed with that.
+Well, I have to say that. I at one point ended up doing the digging while they watched, and that's why I formed my rule. But on the other hand, we were out on a boat near Bimini back several years ago, and we had a dowser with rods on the back of the boat looking for a dive site for us, and the dive captain thought we were all crazy. But this fellow said, "Drop your anchor here," and we went overboard. And within about 10 minutes, we'd found a wreck, and so the dive captain was reasonably impressed with that.
 
 [02:34:01] Art Bell:  
 Well, you can't help it. I mean, when you see it happen, it is impressive. All right, east of the Rockies, you're on the air with Doctor Richards. Good morning.
@@ -1325,7 +1325,7 @@ Anyway, Doctor Richards, I was sleeping one morning or night. It was mostly morn
 Oh my!
 
 [02:34:59] Caller 3 (Darlene):  
-With his yeah, it was his left hand. He grabbed it off a counter, and anyway, it wasn't twenty minutes later that there was a knock at the door. I didn't hear the knock, but my husband said, "Darling, get up and get it. It's your brother." And so I opened the door. There was my brother, and there was the girl, soaking wet. He said, "He wouldn't believe just what happened. What happened to us? The weirdest thing." I said, "You stabbed a man." He said, "How did you know?" I said, "I was there."
+With his yeah, it was his left hand. He grabbed it off a counter, and anyway, it wasn't 20 minutes later that there was a knock at the door. I didn't hear the knock, but my husband said, "Darling, get up and get it. It's your brother." And so I opened the door. There was my brother, and there was the girl, soaking wet. He said, "He wouldn't believe just what happened. What happened to us? The weirdest thing." I said, "You stabbed a man." He said, "How did you know?" I said, "I was there."
 
 [02:35:28] Art Bell:  
 Now, is that's not that when you what is that? That's not precognition exactly. It's some. What is that?

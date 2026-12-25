@@ -318,7 +318,7 @@ Picture Kobe. Picture Kobe. We are coming up to the highest tidal force since Ko
 Great, December twenty second.
 
 [00:26:46] Jim Berkland:  
-That's a super syzygy date when everything that can cause high tides is going to be in effect. We have the solstice on the same day as the full moon, just a few hours away from perigee, and the highest tides in four years, and we're less than ten days away from the closest approach to the sun, the perihelion. So that's going to be a most interesting time.
+That's a super syzygy date when everything that can cause high tides is going to be in effect. We have the solstice on the same day as the full moon, just a few hours away from perigee, and the highest tides in four years, and we're less than 10 days away from the closest approach to the sun, the perihelion. So that's going to be a most interesting time.
 
 [00:27:07] Art Bell:  
 And in the window for that,
@@ -1287,7 +1287,7 @@ Oh, this is the most amazing story. I have never told this story before. Ricky N
 Right.
 
 [01:50:15] Laurie Jacobson:  
-Ricky saw the ghost of Errol Flynn in the house upon occasion. Tracy saw him once, and Ricky just, you know, eased her and said, "Hey, it's just Errol. He's cool." One night, Tracy comes home, and her father's on the road. She's there alone. She's upstairs in her room, and she hears what she thinks is someone breaking in downstairs. She eventually hears crashing furniture being thrown against the wall. She can hear her father's gold records being removed from the wall and smashed to smithereens. The house was shaking. She hid in the closet while this activity went on for at least forty-five minutes, and finally it stopped. And after a safe period of time, she went downstairs. Nothing had been touched. The two family cats had been put in Rick's bedroom, and the door was locked from the inside. Other than that,
+Ricky saw the ghost of Errol Flynn in the house upon occasion. Tracy saw him once, and Ricky just, you know, eased her and said, "Hey, it's just Errol. He's cool." One night, Tracy comes home, and her father's on the road. She's there alone. She's upstairs in her room, and she hears what she thinks is someone breaking in downstairs. She eventually hears crashing furniture being thrown against the wall. She can hear her father's gold records being removed from the wall and smashed to smithereens. The house was shaking. She hid in the closet while this activity went on for at least 45 minutes, and finally it stopped. And after a safe period of time, she went downstairs. Nothing had been touched. The two family cats had been put in Rick's bedroom, and the door was locked from the inside. Other than that,
 
 [01:51:24] Art Bell:  
 The door was locked from the inside.
@@ -2826,7 +2826,7 @@ I felt one in Anchorage that was about, and I can estimate it fairly good becaus
 Sure.
 
 [03:28:52] Caller 21:  
-So, like, it got to the point where I could estimate them, and it was about five and a half. And but it went on for forty-five seconds, and it was very shallow. So it, you know, it really felt like an earthquake, and it just went on and on and on. And you know, a lot of these real deadly ones go on for forty-five seconds. So I.
+So, like, it got to the point where I could estimate them, and it was about five and a half. And but it went on for 45 seconds, and it was very shallow. So it, you know, it really felt like an earthquake, and it just went on and on and on. And you know, a lot of these real deadly ones go on for 45 seconds. So I.
 
 [03:29:08] Art Bell:  
 Well, we. I remember always waiting. Of course, I was in radio in Anchorage at KENI, which is my affiliate up there now, and we always were immediately on the phone to the Palmer Observatory. Remember that? They'd always tell us what the magnitude was.

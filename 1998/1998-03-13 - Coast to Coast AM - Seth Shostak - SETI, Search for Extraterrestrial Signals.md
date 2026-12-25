@@ -77,7 +77,7 @@ You bet.
 Good, good, good. And so as we pulled away until finally, entire galaxies were just all kinds of things were going by, and then of course there was dead silence. Yeah. Ah, is that realistic?
 
 [00:09:37] Seth Shostak:  
-Well, it is. I mean, there's sort of a an expanding ball of information about us, which that film was, I guess, trying to portray, showing this cacophony of FM music and early TV broadcasts and so forth going out into space. But if you go out beyond, you know, roughly fifty light years, there's nothing more because it's only been in the last fifty years
+Well, it is. I mean, there's sort of a an expanding ball of information about us, which that film was, I guess, trying to portray, showing this cacophony of FM music and early TV broadcasts and so forth going out into space. But if you go out beyond, you know, roughly fifty light years, there's nothing more because it's only been in the last 50 years
 
 [00:09:59] Art Bell:  
 That we've been broadcasting.
@@ -101,7 +101,7 @@ Also correct. Now take the case where they're only twenty five light years away.
 Sure.
 
 [00:10:50] Seth Shostak:  
-Okay. So they picked us up twenty five years ago, and they sent a message back, say, and we could be picking that up today. In fact, I think that was more or less the premise in Contact.
+Okay. So they picked us up 25 years ago, and they sent a message back, say, and we could be picking that up today. In fact, I think that was more or less the premise in Contact.
 
 [00:11:01] Art Bell:  
 By the way, the premise that got you here was somebody sent me a fax saying that Wolf 359 or something or another, a very popular science fiction star, I understand, had sent you a signal that you had received that you had a hit at SETI, what is called a hit, and that was totally false, right?
@@ -536,7 +536,7 @@ But that requires a big check.
 So the more they put up, the more unknowns that you have to worry about encountering.
 
 [00:38:13] Seth Shostak:  
-That's right. In fact, this is such a problem that we've resorted to a fairly clever but somewhat complicated scheme, where we have a second antenna, a second telescope, a few hundred miles away from the first one. And when the first one finds signals that look, you know, pretty suggestive, it sends the information on those signals to a second antenna, which checks things out within ten minutes.
+That's right. In fact, this is such a problem that we've resorted to a fairly clever but somewhat complicated scheme, where we have a second antenna, a second telescope, a few hundred miles away from the first one. And when the first one finds signals that look, you know, pretty suggestive, it sends the information on those signals to a second antenna, which checks things out within 10 minutes.
 
 [00:38:35] Art Bell:  
 Huh?
@@ -695,7 +695,7 @@ And try and reacquire it. And in this case, in late June, the signal came back, 
 What was the nature of the signal? Modulated carrier? What was it?
 
 [00:51:00] Seth Shostak:  
-Well, you have to keep in mind that we average the signal over ten minutes. We what they say we integrate it. It's sort of like making a time exposure with your camera.
+Well, you have to keep in mind that we average the signal over 10 minutes. We what they say we integrate it. It's sort of like making a time exposure with your camera.
 
 [00:51:10] Art Bell:  
 Gotcha.
@@ -836,7 +836,7 @@ But not all of my listeners feel that way either. But okay, anyway, so you would
 Probably not, but our experience has been that the people that find out about it first are you know if not the New York Times and the local papers here, I honestly think, in fact, not only do I think this, but I've even said it in publications that the real scenario isn't going to be anything like this document. It's not going to happen this way. I saw what happened when they found out that the Hubble Space Telescope was flawed. For example, the news of that spread like wildfire. Everybody's wired. See, everybody's connected together now. And just as we saw last June 23rd, I mean, we weren't telling the astronomical community or the government or anybody else about our signal because we were still trying to determine whether it was even real.
 
 [00:59:36] Art Bell:  
-Let me tell you what blows a hole in this, though. Our government, for so many years, maintained all kinds of secrets very well, and they still do today. I mean, they had plutonium experiments. That's so scandalous. You would think one whisper of it to anybody would have gone around the world, even ten years ago, almost instantly. Feeding plutonium to children and pregnant women and all the you know the horrid little stuff they've admitted to now. How did they keep that secret, Seth?
+Let me tell you what blows a hole in this, though. Our government, for so many years, maintained all kinds of secrets very well, and they still do today. I mean, they had plutonium experiments. That's so scandalous. You would think one whisper of it to anybody would have gone around the world, even 10 years ago, almost instantly. Feeding plutonium to children and pregnant women and all the you know the horrid little stuff they've admitted to now. How did they keep that secret, Seth?
 
 [01:00:06] Seth Shostak:  
 Well, I don't know, but I'll tell you. What can I do? I can bet you a cup of coffee it isn't going to happen that way. That doesn't sound like enough for you, but it's as I say. If you really think that they could keep it secret, one, the government would have to pay some attention to what we're doing, and you know they don't pay any attention to what we. That's point one. But the second thing is the people involved would at some point be told, "Hey, look, you're not supposed to tell anybody about this," and they're told quite the opposite. There's no secrecy now. There's another point here, and that is that the Americans aren't the only ones doing SETI, of course. Right. In particular, now there's a new experiment being fired up in Australia, which is a darn good one, and they've got half the universe to themselves down there because they're the only guys doing this in the southern hemisphere.

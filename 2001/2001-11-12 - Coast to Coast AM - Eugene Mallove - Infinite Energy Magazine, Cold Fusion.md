@@ -22,7 +22,7 @@ And welcome back to Coast to Coast AM. I'm George Noory, sitting in for Art Bell
 
 It left Kennedy Airport 74 minutes late because of security checks put in place after the tragic World Trade Center attack. Now authorities have found both of the plane's black boxes, the flight data recorder and the cockpit voice, I talked to a training expert who used to train for TWA, which is now part of the major airlines of American, and he tells me that by finding the flight data recorder and the cockpit voice recorder, that they will be able to pinpoint, hopefully, very soon, what the probable cause of this tragedy was. Witnesses reported hearing an explosion and seeing an engine, a large chunk of a wing and other debris falling off the plane as it came down.
 
-This expert that I talked to today, because I asked him, I says, isn't it unusual that the fin of the plane would be some ten blocks? It was in the water. They found the fin in the water, and the plane, of course, crashed into the homes. And I said, isn't that unusual that it would be ten blocks away? Why shouldn't it be with the crash site? And he said, no, it's not. It probably incurred some heavy stress. So we'll just keep monitoring that situation. And again, this was a foreign-made plane which had really a very good track record. But I looked at some statistics of major plane crashes in the last twenty years, and this is what I find to be unusual: Major plane crashes in the last 20 years.
+This expert that I talked to today, because I asked him, I says, isn't it unusual that the fin of the plane would be some ten blocks? It was in the water. They found the fin in the water, and the plane, of course, crashed into the homes. And I said, isn't that unusual that it would be ten blocks away? Why shouldn't it be with the crash site? And he said, no, it's not. It probably incurred some heavy stress. So we'll just keep monitoring that situation. And again, this was a foreign-made plane which had really a very good track record. But I looked at some statistics of major plane crashes in the last 20 years, and this is what I find to be unusual: Major plane crashes in the last 20 years.
 
 Of the major plane crashes, most of them have occurred outside of the United States in other countries. But we've had five of them, and I'm not including the tragic 9/11 disaster. Prior to that, and including this one today, we've had five major crashes in the last 20 years in the United States. What I find to be so ironic: four of them originated from JFK Airport. Four out of five major crashes in this country in the last 20 years all came out of JFK. Nothing from O'Hare. Nothing from LAX in Los Angeles. Four out of five at JFK, and the one fifth one-the major crash that occurred in this country-that was the one that occurred down there in Miami.
 
@@ -435,7 +435,7 @@ Hi, how are you?
 I'm doing good, thanks.
 
 [00:42:56] Caller 12 (Cliff):  
-Hey, real quick here. I think we might run out of time, but you know, I agree with you fully on what how the media portrays everything. One thing that I don't hear, and I'm pretty upset about, is what's going on with the stimulus package about giving the corporations this rebate for the taxes that they've paid, you know, billions and millions of dollars, and sold supposedly to keep, the you know, our economy going, you know. But if we look at what they had done with the airlines, with the billions that they got and laid off ninety four thousand people. I don't believe that we should be giving big corporations that kind of money for them just to pocket the money.
+Hey, real quick here. I think we might run out of time, but you know, I agree with you fully on what how the media portrays everything. One thing that I don't hear, and I'm pretty upset about, is what's going on with the stimulus package about giving the corporations this rebate for the taxes that they've paid, you know, billions and millions of dollars, and sold supposedly to keep, the you know, our economy going, you know. But if we look at what they had done with the airlines, with the billions that they got and laid off 94,000 people. I don't believe that we should be giving big corporations that kind of money for them just to pocket the money.
 
 [00:43:38] George Noory:  
 I'd like to know where we're getting all this money to give all these windfall tax breaks.
@@ -512,7 +512,7 @@ We sure are. Thanks for having me on your show this evening.
 Oh, it's my pleasure, my pleasure. You know, a lot of people have talked about cold fusion over the years, and back in 1989, there were some announcements about cold fusion, and I think a lot of people, including myself, thought this is the energy source of the future. This is exciting. What happened to it? Where did it go?
 
 [00:54:06] Eugene Mallove:  
-Well, it was quite a quite a story. We could spend a lot of time telling all the details of it, but in essence, there was a claim made at the University of Utah on March 23rd, 1989. Turned out it was by coincidence only twelve hours before the Exxon Valdez ran aground. That's cosmic coincidence for you.
+Well, it was quite a quite a story. We could spend a lot of time telling all the details of it, but in essence, there was a claim made at the University of Utah on March 23rd, 1989. Turned out it was by coincidence only 12 hours before the Exxon Valdez ran aground. That's cosmic coincidence for you.
 
 [00:54:28] George Noory:  
 Everything is ironic these days, isn't it?
@@ -546,7 +546,7 @@ Well, I was going to say they were not sure what they had there.
 [00:57:12] Eugene Mallove:  
 They weren't absolutely sure, and they made that clear in their in their paper that came out. It was a complicated story how this all came about. There was another university, Brigham Young, that was forty five miles away, and due to some unfortunate aspects of how they when they sought some funding from the Department of Energy, there was a review process, and the two groups got to know each other. There was jealousy involved, and there were suspicions involved. Professor Stephen Jones at Brigham Young University wanted to go out and disclose this whole discovery and his work, which was similar but not related to the heat that they were getting out, and it was a bad a bad scene.
 
-So this forced the public disclosure about eighteen months before doctors Pons and Fleischmann really wanted to go public. So in other words, it was indeed a premature discovery because a premature announcement because they really didn't want to announce it. They felt it was nuclear. Jones felt his setup, his cell was was a nuclear kind of thing, producing only neutrons, no heat.
+So this forced the public disclosure about 18 months before doctors Pons and Fleischmann really wanted to go public. So in other words, it was indeed a premature discovery because a premature announcement because they really didn't want to announce it. They felt it was nuclear. Jones felt his setup, his cell was was a nuclear kind of thing, producing only neutrons, no heat.
 
 [00:58:16] George Noory:  
 They wanted to hit us big time over the head with this.

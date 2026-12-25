@@ -525,13 +525,13 @@ Okay, when they passed within about 50 miles. So those are already on your board
 All right, and again, for the man who faxed me, when you take into account the size of the tether, sun, or no sun, there is no way on God's green earth that the human eye is going to be able to perceive it. No way.
 
 [00:49:55] Richard C. Hoagland:  
-Now, what's really interesting about this is that we know it's got the five foot satellite itself, the 1,100 pound satellite
+Now, what's really interesting about this is that we know it's got the 5 foot satellite itself, the 1,100 pound satellite
 
 [00:50:01] Art Bell:  
 Attached to it.
 
 [00:50:02] Richard C. Hoagland:  
-Attached to it, to the top part. Yes. The tether is like a long wire sticking straight down toward the center of the Earth below this five foot white satellite.
+Attached to it, to the top part. Yes. The tether is like a long wire sticking straight down toward the center of the Earth below this 5 foot white satellite.
 
 [00:50:11] Art Bell:  
 Correct.
@@ -720,7 +720,7 @@ That's the first thing. The second thing is that you know we know more. We are m
 All right. Good.
 
 [01:02:58] Richard C. Hoagland:  
-We know that government has lied to us consistently and with great abandon on a whole range of issues, not just on space, but on the economy, on politics, on you know secret programs, on the black budget, on on taxes, on everything. The government has not told us the truth. And we had presidents who had to resign in the history of the public. When did this ever happen? Except about twenty years ago, it began happening. All right, Keith says he's got it.
+We know that government has lied to us consistently and with great abandon on a whole range of issues, not just on space, but on the economy, on politics, on you know secret programs, on the black budget, on on taxes, on everything. The government has not told us the truth. And we had presidents who had to resign in the history of the public. When did this ever happen? Except about 20 years ago, it began happening. All right, Keith says he's got it.
 
 [01:03:27] Art Bell:  
 He's got it.
@@ -1421,7 +1421,7 @@ And the publisher, New York Times, doesn't think there's a story here.
 And
 
 [01:48:32] Richard C. Hoagland:  
-He's published the headline thirty years ago. Actually, it was his father who published it, claiming that civilization would be destroyed if this came out. Does one begin to suspect maybe that Mr. Sulzberger might believe the headline and is trying to do whatever he can to keep people from being interested in this thing.
+He's published the headline 30 years ago. Actually, it was his father who published it, claiming that civilization would be destroyed if this came out. Does one begin to suspect maybe that Mr. Sulzberger might believe the headline and is trying to do whatever he can to keep people from being interested in this thing.
 
 [01:48:49] Art Bell:  
 That's wonderful.

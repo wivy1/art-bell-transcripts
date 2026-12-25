@@ -578,7 +578,7 @@ Mm-hmm.
 That's what is this all about? He says, Well, this command came from further up the line. I says, Where did it come from? He says, From the CNO himself, Chief Naval Operations, Admiral King. He says, Well, what's he getting involved in this war? He's not supposed to be concerned specifically about engineering tests. And well, we had no answer at that time as to why they chose, why he was given the orders for a drop dead date of the twelfth of August.
 
 [00:42:01] Art Bell:  
-All right. Well, we're gonna take age to find the answer to that one. All right. Well, but we've got it. Right. We're going to drop dead right now for about ten minutes. So relax, get a cup of coffee because when we come back, we're going to talk about what the world knows as the Philadelphia Experiment, the test conducted 12 August 1943. I'm Art Bell. My guest is Al Bielek, a survivor of the Philadelphia Experiment. Believe me, you don't want to go away.
+All right. Well, we're gonna take age to find the answer to that one. All right. Well, but we've got it. Right. We're going to drop dead right now for about 10 minutes. So relax, get a cup of coffee because when we come back, we're going to talk about what the world knows as the Philadelphia Experiment, the test conducted 12 August 1943. I'm Art Bell. My guest is Al Bielek, a survivor of the Philadelphia Experiment. Believe me, you don't want to go away.
 
 [00:42:44] Art Bell:  
 I want to remind everybody that, of course, as we always do, when we have a guest, if you want to read more about this, know more about the Philadelphia Experiment, you will find the following links on my website: the Montauk Project, Experiments in Time, Montauk Revisited, Adventures in Synchronicity, the Pyramids of Montauk, Explorations in Consciousness, and a video of the Philadelphia Experiment, Part Two. All of that's on my website now at `www.artbell.com`. Now we're about to launch into the experiment itself, the major one that occurred 12 August of 1943. But just before we do, and Al, I don't want you to take time to try to answer this right now. I just want to read it. Dear Art, you have twice now reported tonight's guest age as 71 years. That would mean he was born in 1927. World War II began in 1939 in Europe and December of 41 in the Pacific, which would make Al 12 and 14 years old, respectively. Now, a number of people have faxed that to me, and there is an answer to this, and they just need to keep their pants on out there to hear it. Is that fair to say, Al?
@@ -638,7 +638,7 @@ Yes, we were given orders by radio to when to proceed, and of course follow the 
 So here we go, this time with pulse signals, tremendous levels of RF and electromagnetic energy pulsing around, and you cranked it all up and just describe what you did right on through this if you would.
 
 [00:45:44] Al Bielek:  
-Well, we turned all the equipment on. Everything appeared to be functioning normally to us for about the first thirty seconds, as it had in previous tests.
+Well, we turned all the equipment on. Everything appeared to be functioning normally to us for about the first 30 seconds, as it had in previous tests.
 
 [00:45:54] Art Bell:  
 I'm sorry, as it had in previous tests.
@@ -1151,7 +1151,7 @@ Oh, in terms of linear time, yeah, approximately twelve hours.
 Twelve hours? Yeah, long enough to watch TV and have all this explained to you and so forth and so on.
 
 [01:30:11] Al Bielek:  
-The time, I might add, the time flow at Montauk was not necessarily linear. They could dilate time and stretch it any way they want. So twelve hours there sounds peculiar because it was only four hours the ship was gone. But if you look at the whole matrix of this business of time, all kinds of distortions are possible.
+The time, I might add, the time flow at Montauk was not necessarily linear. They could dilate time and stretch it any way they want. So 12 hours there sounds peculiar because it was only four hours the ship was gone. But if you look at the whole matrix of this business of time, all kinds of distortions are possible.
 
 [01:30:32] Art Bell:  
 All right. Wildcard line, you're on the air with Al Bielek. Hi. Hello. Yes. Yes. You're.
@@ -1931,7 +1931,7 @@ From my position, it was headed about south, I believe.
 And where were you located at the time of your sighting, please?
 
 [02:13:14] Unknown Speaker 1 (recording):  
-I was located about three miles south of Kenwanda Golf Course in the Hall of Fame.
+I was located about 3 miles south of Kenwanda Golf Course in the Hall of Fame.
 
 [02:13:20] Peter Davenport (recording):  
 Okay, so about roughly 20 miles north of Seattle.
@@ -2024,7 +2024,7 @@ That's our presumption as well.
 Sure, sure.
 
 [02:19:20] Peter Davenport:  
-The next cut I'd like to play is about a minute long, from a gentleman who resides just about ten or fifteen, maybe twenty miles south of Seattle. He was looking to the west from his residence in Auburn, Washington, and I'd like to play what he had to report to us that he saw that night. Okay, here we go.
+The next cut I'd like to play is about a minute long, from a gentleman who resides just about 10 or 15, maybe 20 miles south of Seattle. He was looking to the west from his residence in Auburn, Washington, and I'd like to play what he had to report to us that he saw that night. Okay, here we go.
 
 [02:19:42] Peter Davenport (recording):  
 And what did you see, please?

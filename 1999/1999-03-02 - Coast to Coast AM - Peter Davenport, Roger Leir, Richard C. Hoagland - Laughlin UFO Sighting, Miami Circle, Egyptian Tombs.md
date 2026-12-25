@@ -129,7 +129,7 @@ Yes, it's like watching tropical fish in an aquarium-how they dart and then stop
 Yes.
 
 [00:16:46] Peter Davenport:  
-Suddenly decelerate. That's what these two objects, I should call them, were doing. And then I looked back to the three. At that point, I looked at my watch, and for this crowd of forty people or so, I called out 9:32 p.m. to get a time mark on it.
+Suddenly decelerate. That's what these two objects, I should call them, were doing. And then I looked back to the three. At that point, I looked at my watch, and for this crowd of 40 people or so, I called out 9:32 p.m. to get a time mark on it.
 
 [00:17:01] Art Bell:  
 Right.

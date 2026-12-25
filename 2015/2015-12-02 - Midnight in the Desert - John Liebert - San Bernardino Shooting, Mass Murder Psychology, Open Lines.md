@@ -746,7 +746,7 @@ Yeah, it's kind of a sad. It's a sad evening tonight.
 It is.
 
 [01:11:50] Caller 9 (John):  
-I mean, I've gone through enough with nine eleven. I mean, that was again NYPD veteran for twenty five years. My name is John from New York.
+I mean, I've gone through enough with nine eleven. I mean, that was again NYPD veteran for 25 years. My name is John from New York.
 
 [01:11:58] Art Bell:  
 John, I hear the New York in you.

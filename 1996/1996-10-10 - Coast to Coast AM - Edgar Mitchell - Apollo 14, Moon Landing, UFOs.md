@@ -548,7 +548,7 @@ Well, many of them, particularly those who had the opportunity on the way home, 
 Sure.
 
 [00:49:04] Edgar Mitchell:  
-Those fellows, like myself, more often than not had some rather profound insights. Now we express them differently. Jim Irwin and Charlie Duke referred to more to their religious upbringing, so they became very steeped in their religious convictions. Alan Bean, on the other hand, has become quite a wonderful artist. He's his scenes of lunar activity and of astronauts on the moon are just marvelous pieces of art. Al Worden started writing poetry. It started showing a more subtle side, a different side. If you look at the book, the Home Planet that astronauts and cosmonauts published ten years ago, it was on the bestseller list for many many weeks. It shows that subtler side. Everyone that looks at Earth and sees it, had becomes tends to become very possessive of our environment, of our making this place work. Buckminster Fuller said it correctly: we're the crew of the spaceship Earth, and quite often we're in disharmony and mutiny, and we can't really afford that.
+Those fellows, like myself, more often than not had some rather profound insights. Now we express them differently. Jim Irwin and Charlie Duke referred to more to their religious upbringing, so they became very steeped in their religious convictions. Alan Bean, on the other hand, has become quite a wonderful artist. He's his scenes of lunar activity and of astronauts on the moon are just marvelous pieces of art. Al Worden started writing poetry. It started showing a more subtle side, a different side. If you look at the book, the Home Planet that astronauts and cosmonauts published 10 years ago, it was on the bestseller list for many many weeks. It shows that subtler side. Everyone that looks at Earth and sees it, had becomes tends to become very possessive of our environment, of our making this place work. Buckminster Fuller said it correctly: we're the crew of the spaceship Earth, and quite often we're in disharmony and mutiny, and we can't really afford that.
 
 [00:50:14] Art Bell:  
 Well, while on
@@ -689,7 +689,7 @@ And they sure aren't a couple of guys with boards and chains.
 Well, there's some of those, but
 
 [00:59:14] Art Bell:  
-Yeah, there's some of those. That's right, but not a ten mile crop circle, for example, in Stonehenge, made up of 191 circles that formed in 15 minutes.
+Yeah, there's some of those. That's right, but not a 10 mile crop circle, for example, in Stonehenge, made up of 191 circles that formed in 15 minutes.
 
 [00:59:23] Edgar Mitchell:  
 Yeah, there's been some interesting stuff taking place there, and I don't really have some good answers, but I get I get become amused and tickled at it. There's something going on here that needs a little more investigation. I agree.
@@ -761,7 +761,7 @@ Could it be, Doctor, that the physical manner that you traveled to the moon with
 A little over seven million.
 
 [01:06:16] Art Bell:  
-Seven million pounds of thrust. It was quite a sight to see, and I never did get to Florida. I wish I'd gone down and take a look at one going up. I hear it was just a
+7,000,000 pounds of thrust. It was quite a sight to see, and I never did get to Florida. I wish I'd gone down and take a look at one going up. I hear it was just a
 
 [01:06:26] Edgar Mitchell:  
 Come down, and I'll take you to a shuttle launch one of these days.

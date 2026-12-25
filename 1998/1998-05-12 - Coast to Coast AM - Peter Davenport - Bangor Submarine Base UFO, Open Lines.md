@@ -440,7 +440,7 @@ Yeah. And I don't wish to come down too hard on him personally. It's the policy 
 Fine. Let's do the setup.
 
 [00:49:14] Peter Davenport:  
-Yeah. The first cut is going to introduce our listeners to the first sighting of this object. Again, it took place on Wednesday, the 22nd of April, at about 9:20 or 9:22 p.m. This is a young fellow, age sixteen, who was driving with his mother up about twenty miles north of Seattle. They saw an object that at first appeared to be stationary. Then it grew a tail. It dropped down vertically and then it streaked to the south southwest, which, by the way, is in the direction of Bangor Bay. Let's listen to this first cut. It's about sixty seconds long or so. All right.
+Yeah. The first cut is going to introduce our listeners to the first sighting of this object. Again, it took place on Wednesday, the 22nd of April, at about 9:20 or 9:22 p.m. This is a young fellow, age sixteen, who was driving with his mother up about twenty miles north of Seattle. They saw an object that at first appeared to be stationary. Then it grew a tail. It dropped down vertically and then it streaked to the south southwest, which, by the way, is in the direction of Bangor Bay. Let's listen to this first cut. It's about 60 seconds long or so. All right.
 
 [00:49:51] Art Bell:  
 All right. Here we go.
@@ -461,7 +461,7 @@ From my position, it was headed about south, I believe.
 And where were you located at the time of your sighting, please?
 
 [00:50:49] Peter (recording):  
-I was located about three miles south of Kenwanda.
+I was located about 3 miles south of Kenwanda.
 
 [00:50:55] Peter Davenport (recording):  
 Okay, so about roughly 20 miles north of Seattle.
@@ -785,7 +785,7 @@ Oh, absolutely not. I'm about as grounded as I come.
 You saw your son's bed being dragged with him in it.
 
 [01:11:20] Caller 6 (Sandy):  
-Well, he was awake, and he told me about it, and I went into his room and saw that his bed was actually three feet from where
+Well, he was awake, and he told me about it, and I went into his room and saw that his bed was actually 3 feet from where
 
 [01:11:27] Art Bell:  
 Where it had been
@@ -1148,7 +1148,7 @@ My fiance lives in St. George, Utah.
 Uh-huh.
 
 [01:30:23] Caller 9 (Curtis):  
-And supposedly there was a earthquake about ten years ago there, and they say you still feel them tremors every you know few times a week.
+And supposedly there was a earthquake about 10 years ago there, and they say you still feel them tremors every you know few times a week.
 
 [01:30:32] Art Bell:  
 Right.
@@ -1415,7 +1415,7 @@ Oh, hi, Art. Bill from Youngstown, Ohio.
 Hi, Bill.
 
 [01:45:30] Caller 14 (Bill):  
-Hi. Two things. I want to relate a very bizarre tape incident. Thought of it when that woman called with the ghost tape. Then I'd like to ask if you'd be curious trying experiments since it's open line. About ten years ago, I got a call from a lady in Pennsylvania. She's about an hour from here, and she was very very sad. She was losing her house, and I used to be a guest on your affiliate here for several years, so she knew I was psychic and could I help her? And I said she couldn't afford to come and have a reading. So I don't know. It just came to me this. I said, play 528 on the daily number in Pennsylvania. Well, wouldn't you know? The next day it came out straight. She hit for $10,000.
+Hi. Two things. I want to relate a very bizarre tape incident. Thought of it when that woman called with the ghost tape. Then I'd like to ask if you'd be curious trying experiments since it's open line. About 10 years ago, I got a call from a lady in Pennsylvania. She's about an hour from here, and she was very very sad. She was losing her house, and I used to be a guest on your affiliate here for several years, so she knew I was psychic and could I help her? And I said she couldn't afford to come and have a reading. So I don't know. It just came to me this. I said, play 528 on the daily number in Pennsylvania. Well, wouldn't you know? The next day it came out straight. She hit for $10,000.
 
 [01:46:10] Art Bell:  
 Really?
@@ -1475,7 +1475,7 @@ A couple hours later, she arrived home. She called me back, and her son had sat 
 Yes.
 
 [01:47:27] Caller 14 (Bill):  
-She was hysterical. She started to listen to the tape, and at the point, and she played it through the phone for me, where I said, "Who's Michael?" A voice, an unknown voice, it was a male voice, started screaming, "Stop telling her about Michael! I don't want to hear about Michael!" And this went on for about thirty seconds, scared the hell out of me.
+She was hysterical. She started to listen to the tape, and at the point, and she played it through the phone for me, where I said, "Who's Michael?" A voice, an unknown voice, it was a male voice, started screaming, "Stop telling her about Michael! I don't want to hear about Michael!" And this went on for about 30 seconds, scared the hell out of me.
 
 [01:47:46] Art Bell:  
 Do you have that tape?
@@ -2753,7 +2753,7 @@ I sent you some stuff. Strange groove. But here it is. The warning. The comet wi
 So in other words, Gabe is about to blow his horn.
 
 [02:42:29] Caller 29 (Doctor Strange Groove):  
-That's it. You quote it all day. I looked out tonight, all right? And I saw the moon covered in haze. I live in New Jersey. You understand? I came in the house. I said, check this moon out. This ain't normal. Okay. You heard Fatima. What happened before Fatima? It rained and it rained and it rained. Thirteen days.
+That's it. You quote it all day. I looked out tonight, all right? And I saw the moon covered in haze. I live in New Jersey. You understand? I came in the house. I said, check this moon out. This ain't normal. Okay. You heard Fatima. What happened before Fatima? It rained and it rained and it rained. 13 days.
 
 [02:42:47] Art Bell:  
 All right, listen, listen, listen to me now for a second. My program's over. Tell everybody good night.

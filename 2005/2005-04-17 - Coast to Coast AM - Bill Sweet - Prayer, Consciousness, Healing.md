@@ -1108,7 +1108,7 @@ So where do you go?
 It's a good question. How many people? I assume there still is a Spindrift, right?
 
 [01:56:45] Bill Sweet:  
-There still is a Spindrift, but it isn't as our experiments aren't as controlled as they were, aren't as well controlled. We're interested in having other people continue with the ideas and landmarks we put down in research, and that's worked out pretty well. We sort of did the groundbreaking work and took the flak, and we were amateurs out there. With I'd say there was twelve people working full time for Spindrift in the eighties and into the early nineties. And the thing was, is that we were encouraging the more professional scientists to take up this work, even and they finally have. And so we feel a success there, and we feel that there's you know people call us for advice and different things.
+There still is a Spindrift, but it isn't as our experiments aren't as controlled as they were, aren't as well controlled. We're interested in having other people continue with the ideas and landmarks we put down in research, and that's worked out pretty well. We sort of did the groundbreaking work and took the flak, and we were amateurs out there. With I'd say there was 12 people working full time for Spindrift in the eighties and into the early nineties. And the thing was, is that we were encouraging the more professional scientists to take up this work, even and they finally have. And so we feel a success there, and we feel that there's you know people call us for advice and different things.
 
 [01:57:24] Art Bell:  
 But Bruce and John Klingbeil were essentially the driving force behind the organization during the period when the experiments were well controlled.

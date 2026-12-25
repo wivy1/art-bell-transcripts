@@ -181,7 +181,7 @@ Yeah.
 Well, we must have now over 40-some animals that Dr. Altshuler has analyzed the tissue, and they range from a deer to rabbits to a cat to cows, horses. And when he sees that darkened edge on the tissue, he also feels pretty confident that he's going to see under the microscope that the hemoglobin has been cooked. So you would think that that fact alone would have some impact on people constantly trying to blame this on predators.
 
 [00:24:47] Eli Hronich (recording):  
-Well, you know, I've had friends that had it twenty years ago, and, and they raised quite a stink about it, and the state hired some investigator, and- and after all this, that's what they came up with, is that it was a predator.
+Well, you know, I've had friends that had it 20 years ago, and, and they raised quite a stink about it, and the state hired some investigator, and- and after all this, that's what they came up with, is that it was a predator.
 
 [00:25:01] Linda Moulton Howe (recording):  
 Why do you think that that is the conclusion when clearly they- that's not what is responsible?
@@ -641,7 +641,7 @@ Yeah, farming and woods, lots of woods near forest preserve. And it's M period, 
 Well, that is a good question, and I might be able to find some answers. Could you give me the approximate size?
 
 [01:08:36] Caller 5:  
-Yeah, they're about eight feet high. If you stand it up the way the printing reads, it would be about eight feet high, about eight feet one direction, about four feet the other. But they're folded and they're laying in the grass. They're not erected yet.
+Yeah, they're about 8 feet high. If you stand it up the way the printing reads, it would be about 8 feet high, about 8 feet one direction, about 4 feet the other. But they're folded and they're laying in the grass. They're not erected yet.
 
 [01:08:51] Linda Moulton Howe:  
 How many of them are there?

@@ -747,7 +747,7 @@ So is there a program of intentional slow information being leaked out through p
 Answer that with one word? Possibly. You hit it right on the head on it.
 
 [01:33:35] Art Bell:  
-Even with all of this said and your relationship over thirty years with Dr. Leir and your respect for my program, there still has got to be some sort of threat to your career. Otherwise, you could give us your name, and you wouldn't have to use a voice changer, and you could just say what you were going to say. Say, "I'm authorized to say the following."
+Even with all of this said and your relationship over 30 years with Dr. Leir and your respect for my program, there still has got to be some sort of threat to your career. Otherwise, you could give us your name, and you wouldn't have to use a voice changer, and you could just say what you were going to say. Say, "I'm authorized to say the following."
 
 [01:33:56] General A:  
 I'm not afraid of the military. I have complete control of that. I'm afraid of the non-military element, and that's why my voice is distorted.
@@ -927,7 +927,7 @@ I would say 95% of the- I'd say higher, maybe as much as 98% of the public would
 We do.
 
 [01:54:21] General A:  
-Nuclear-powered vehicles that could go from here to New York, which I have been, and not recently. I'm talking about ten years ago, and I got there in less than one hour. My friend said, "Oh no, no!" I said, "Well, why'd you call me back?" They called me back. I was in Long Island in less than one hour.
+Nuclear-powered vehicles that could go from here to New York, which I have been, and not recently. I'm talking about 10 years ago, and I got there in less than one hour. My friend said, "Oh no, no!" I said, "Well, why'd you call me back?" They called me back. I was in Long Island in less than one hour.
 
 [01:54:40] Art Bell:  
 Ten years ago, General.
@@ -1455,7 +1455,7 @@ That's right. We've had some strange reports of, would you believe, atypical fly
 Yes, sir.
 
 [02:21:38] Caller 6 (Ross Dowe):  
-People sighted some a flying saucer that had a very large dome and three sort of round balls underneath it, and about ten days later, we started getting reports from other parts in the Gippsland area of Victoria, which is about 150 miles away, of the same thing, but with US Air Force markings on them.
+People sighted some a flying saucer that had a very large dome and three sort of round balls underneath it, and about 10 days later, we started getting reports from other parts in the Gippsland area of Victoria, which is about 150 miles away, of the same thing, but with US Air Force markings on them.
 
 [02:22:02] Art Bell:  
 Oh my!
@@ -1746,7 +1746,7 @@ Yes, sir.
 And it sounded like something out of Alfred Hitchcock movie. They were so loud.
 
 [02:38:28] Art Bell:  
-Well, I hope they don't make it. They're about ninety miles south.
+Well, I hope they don't make it. They're about 90 miles south.
 
 [02:38:34] Caller 9:  
 Yeah, the people in some of the towns here in Georgia said they can't even sleep at night. They're so bad.

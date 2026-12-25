@@ -149,7 +149,7 @@ That is the question. I presume, Art, that there are people out there who may kn
 Well, we had to have the photographs. I mean, you couldn't come on the air and say this and have people believe you without the photographs. I mean, that was just really important. So go take a look, folks. Whale coming right out of a Black Hawk. No kidding.
 
 [00:23:07] Peter Davenport:  
-What would induce the military to spend the type of money that would be necessary to rescue, to house, to feed, to medicate, and rehabilitate 16 whales? Only then to turn around and spend, by my calculation, Art, those eight flights by three helicopters, 150 miles offshore or so. I estimate cost the American taxpayer somewhere between $250,000 and $500,000. That is a sizable, sizable taxi fare. Why, for example, would the people who possessed those animals or who had medicated them for those thirteen months not simply open the gate to their pen and let them swim out under their own steam? Somebody, I reason, was terribly interested in those whales to house them for the well over a year, and then, moreover, to carry them out in very fancy machines, risking the crews and the machines themselves. Black Hawk helicopters, I understand, go for somewhere between $10 million and $20 million, depending on the model. Now, why would anybody in his right mind fly one of those craft 150 miles from shore, if the captions to the photographs are correct, 150 miles from shore, only to drop the cetacean in the water and then fly back to shore and get another one and do it over again? There's got to be some reason somebody was terribly interested in those animals.
+What would induce the military to spend the type of money that would be necessary to rescue, to house, to feed, to medicate, and rehabilitate 16 whales? Only then to turn around and spend, by my calculation, Art, those eight flights by three helicopters, 150 miles offshore or so. I estimate cost the American taxpayer somewhere between $250,000 and $500,000. That is a sizable, sizable taxi fare. Why, for example, would the people who possessed those animals or who had medicated them for those 13 months not simply open the gate to their pen and let them swim out under their own steam? Somebody, I reason, was terribly interested in those whales to house them for the well over a year, and then, moreover, to carry them out in very fancy machines, risking the crews and the machines themselves. Black Hawk helicopters, I understand, go for somewhere between $10 million and $20 million, depending on the model. Now, why would anybody in his right mind fly one of those craft 150 miles from shore, if the captions to the photographs are correct, 150 miles from shore, only to drop the cetacean in the water and then fly back to shore and get another one and do it over again? There's got to be some reason somebody was terribly interested in those animals.
 
 [00:24:44] Art Bell:  
 Well, you can imagine, I suppose, that if they were going to rebeach themselves, or if there was a concern about their rebeaching, taking you know taking them 150 miles out might lessen that possibility because they'd have to go an awful long way to rebeach themselves. That's the only thing I could think of off the top of my head,
@@ -227,7 +227,7 @@ That's right. But I would invite our listeners to go look at that photograph aga
 Every night lately,
 
 [00:33:42] Peter Davenport:  
-It is a fascinating phenomenon. I truly believe that the researchers in that field are no closer to understanding what these organisms are doing or why than they were fifty years ago. And the Greeks wrote about this phenomenon some three thousand years ago. It's by no means a new phenomenon. For
+It is a fascinating phenomenon. I truly believe that the researchers in that field are no closer to understanding what these organisms are doing or why than they were 50 years ago. And the Greeks wrote about this phenomenon some 3,000 years ago. It's by no means a new phenomenon. For
 
 [00:34:02] Art Bell:  
 No, no, it certainly isn't. But it may be an awful lot more frequent now.
@@ -1997,7 +1997,7 @@ Yeah.
 All right. Here's the fax. Says congratulations to your guest, Pamela. If all of us on Earth could see that as a universe, we're all one, then we'd all be much better off. Unfortunately, with the simple prejudices we have here, we can expect humans to accept. How can we expect humans to accept any other species? That's from Wendy. It's from Wendy.
 
 [02:02:32] Pamela Stonebrooke:  
-It's true, isn't it? Well, I always say that you know, Planet Earth is kind of like the rednecks of the galaxy. You know, we just have we're like bad children that are getting out of the playpen. You know. And I think that's probably why we had we've seen so much extraterrestrial intervention over the past fifty years because we are literally getting out of the cosmic playpen, and it won't be tolerated. You know, we're going to the bathroom in our backyard. You know.
+It's true, isn't it? Well, I always say that you know, Planet Earth is kind of like the rednecks of the galaxy. You know, we just have we're like bad children that are getting out of the playpen. You know. And I think that's probably why we had we've seen so much extraterrestrial intervention over the past 50 years because we are literally getting out of the cosmic playpen, and it won't be tolerated. You know, we're going to the bathroom in our backyard. You know.
 
 [02:02:58] Art Bell:  
 Hey Pamela, your guy didn't sound anything like this, did he?
@@ -2264,7 +2264,7 @@ Yeah.
 Yeah, I mean, the grays are-they may have just done some sort of artificial insemination, but this is an entirely different matter. So did you bear a half lizard?
 
 [02:12:35] Pamela Stonebrooke:  
-I suspect because I had a false pregnancy last November, and it was the first time that I had-I had had the other false pregnancies ten years ago, and I didn't think anything of them because I thought I was doing too many drugs and I just sluffed it all off. But this time, I was consciously aware of my experiences.
+I suspect because I had a false pregnancy last November, and it was the first time that I had-I had had the other false pregnancies 10 years ago, and I didn't think anything of them because I thought I was doing too many drugs and I just sluffed it all off. But this time, I was consciously aware of my experiences.
 
 [02:12:52] Art Bell:  
 You were doing-you were doing drugs?

@@ -1096,7 +1096,7 @@ Something like that.
 Are you sure? Now, now, now, wait a minute! Are you sure that you remember that, or you constructed that in your mind?
 
 [01:39:27] Caller 14:  
-Ever since I was a kid, I've, I've, and I can remember the first dream I've ever made, and I was redoing this dream all the time for weeks and months at the time, and then years later I've re-experienced the same dream, and it was always this bizarre dream that I've only just realized something like ten years ago. It can only be my birth. It's dark. It's all dark, and then suddenly there's this fissure of light opening in the darkness. I'm being propelled through it. I can remember having this chill, and not being very happy about it too.
+Ever since I was a kid, I've, I've, and I can remember the first dream I've ever made, and I was redoing this dream all the time for weeks and months at the time, and then years later I've re-experienced the same dream, and it was always this bizarre dream that I've only just realized something like 10 years ago. It can only be my birth. It's dark. It's all dark, and then suddenly there's this fissure of light opening in the darkness. I'm being propelled through it. I can remember having this chill, and not being very happy about it too.
 
 And I can also remember like voices while this is happening. So these are probably the actual doctors in the operating room, and I can hear voices from before. I mean, do you think?
 

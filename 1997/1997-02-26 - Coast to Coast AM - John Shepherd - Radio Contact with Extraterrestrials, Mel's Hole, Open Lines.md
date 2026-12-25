@@ -401,7 +401,7 @@ I polished them up real good and they're about a quarter inch thick. They're 24 
 Right.
 
 [00:37:02] John Shepherd:  
-Okay. Well, everything was working fine. I was testing it. Now, imagine that there's two inches of space between the edge of the screen and the edge of the glass on each side. Okay, so you're talking a lot of airspace there.
+Okay. Well, everything was working fine. I was testing it. Now, imagine that there's 2 inches of space between the edge of the screen and the edge of the glass on each side. Okay, so you're talking a lot of airspace there.
 
 [00:37:15] Art Bell:  
 Yeah.
@@ -3019,7 +3019,7 @@ Well, it seems romantic, and you like candles and everything. It's a...
 Yeah. It's a terrible, terrible idea.
 
 [03:22:42] Caller 39:  
-Ten minutes later, when, like, you know, you can't see, "Are you there?" through the bubble? You know.
+10 minutes later, when, like, you know, you can't see, "Are you there?" through the bubble? You know.
 
 [03:22:47] Art Bell:  
 Terrible.

@@ -578,7 +578,7 @@ Start a new world?
 Can you imagine any reason so profound that a representative of the government could come to you and give it to you, and it would be so profound that it would turn you around?
 
 [01:19:25] Steven M. Greer:  
-No, absolutely not. In fact, that's been. Believe me, that's happened in the last ten years, Art. I mean, in fact, I have people surfacing. Since May ninth, it's been a feeding frenzy of all kinds of covert contact, surfacing, trying to do just that.
+No, absolutely not. In fact, that's been. Believe me, that's happened in the last 10 years, Art. I mean, in fact, I have people surfacing. Since May ninth, it's been a feeding frenzy of all kinds of covert contact, surfacing, trying to do just that.
 
 [01:19:39] Art Bell:  
 Really, really?
@@ -860,7 +860,7 @@ Landed, and I want to get a copy of it to you as soon as I get it provided.
 Well, that's number one. I was going to suggest you do that when it's available, and put contact information in it, and we'll bring you on there.
 
 [01:38:05] Caller 4 (Roy):  
-We'll all be there, and there's about thirty people. I've even got some of the Native Americans to come forward with their stories. When I went public and I requested, and I've got them in their native costumes. It'll be a very colorful book. It's going to be darned expensive for me to print up because of the color.
+We'll all be there, and there's about 30 people. I've even got some of the Native Americans to come forward with their stories. When I went public and I requested, and I've got them in their native costumes. It'll be a very colorful book. It's going to be darned expensive for me to print up because of the color.
 
 [01:38:20] Art Bell:  
 All right. Will you get it to me?
@@ -2084,7 +2084,7 @@ You know.
 Oh no, I mean you're absolutely right.
 
 [02:41:10] Caller 21 (Val):  
-And to be in one of those one of one hundred people that have seen the file.
+And to be in one of those one of 100 people that have seen the file.
 
 [02:41:17] Art Bell:  
 Ah, you're right. I mean, there's a camaraderie of secrecy, and there's money involved, and there are all the things in life that motivate you, literally involved in keeping this secret. So this is not going to be an easy can to pry open. Not by a country mile. Not at all easy. East of the Rockies, you're on the air.
@@ -2738,7 +2738,7 @@ Every time I came home, I gave him fish. Cooked up the fish in the oven. He only
 Wow!
 
 [03:16:42] Caller 31:  
-And when I was in my belly boat out in the middle of the lake just before the derby was launched, I said a little prayer to Buddy. I said, you know, out of all the fish that I've given you from this lake and caught for you and fed to you from this lake, if you're going to give me anything back, you give me the big one. Well, about twenty minutes later, Art, I caught the $10,000 fish.
+And when I was in my belly boat out in the middle of the lake just before the derby was launched, I said a little prayer to Buddy. I said, you know, out of all the fish that I've given you from this lake and caught for you and fed to you from this lake, if you're going to give me anything back, you give me the big one. Well, about 20 minutes later, Art, I caught the $10,000 fish.
 
 [03:17:03] Art Bell:  
 Oh my goodness! You won ten grand.

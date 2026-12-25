@@ -803,7 +803,7 @@ I was on his show.
 Okay,
 
 [00:56:38] Richard C. Hoagland:  
-They came down to the farm when I was in Whistell, when I was, you know, between coasts, and I worked for twenty-four hours with his producer. All right, and the producer had come in with a very preset, rather narrow perspective on what we were doing. By the end of the twenty-four hours, which, by the way, while they were there, I got my first NASA invitation to go and address this question at NASA Goddard. The phone call literally came in while that producer from C, CBC Christian Broadcasting,
+They came down to the farm when I was in Whistell, when I was, you know, between coasts, and I worked for 24 hours with his producer. All right, and the producer had come in with a very preset, rather narrow perspective on what we were doing. By the end of the 24 hours, which, by the way, while they were there, I got my first NASA invitation to go and address this question at NASA Goddard. The phone call literally came in while that producer from C, CBC Christian Broadcasting,
 
 [00:57:10] Art Bell:  
 Right,
@@ -887,7 +887,7 @@ Okay.
 It says, dear Art, hi, great show. Why do you and Richard believe the camera over Mars will be turned off during the Cydonia region? I believe the photos underlined will be taken and then hidden from the public. What do you think of this theory? Take care, Art. Ray in New York.
 
 [01:07:54] Richard C. Hoagland:  
-Oh, I think he's absolutely right. I mean, you know, we have another couple of hours. Look, this is a pattern of deception. The investigation that I've been leading, which now has brought in political people, former NSA intelligence people, archae researchers. I mean, we have got a broad front analysis of what NASA stirred in my mind in my heart fifteen years ago when I saw these pictures from DiPietro and Molenaar, actually even before when I saw them at NASA at JPL itself, and where this will end up I do not know. I only know that tonight we're being lied to once again. I think the faxer is a hundred percent correct that this is a smoke screen. This is a plausible deniability, Washington doublespeak reason to ostensibly get the press to accept the logic of turning off the camera when in fact the faxer is extraordinarily perspicacious. He's right on. They're going to take the pictures and look, and then maybe, given factors we cannot imagine at the moment, they may at some point decide that we, the great unwashed, deserve to see what we're paying for.
+Oh, I think he's absolutely right. I mean, you know, we have another couple of hours. Look, this is a pattern of deception. The investigation that I've been leading, which now has brought in political people, former NSA intelligence people, archae researchers. I mean, we have got a broad front analysis of what NASA stirred in my mind in my heart 15 years ago when I saw these pictures from DiPietro and Molenaar, actually even before when I saw them at NASA at JPL itself, and where this will end up I do not know. I only know that tonight we're being lied to once again. I think the faxer is a hundred percent correct that this is a smoke screen. This is a plausible deniability, Washington doublespeak reason to ostensibly get the press to accept the logic of turning off the camera when in fact the faxer is extraordinarily perspicacious. He's right on. They're going to take the pictures and look, and then maybe, given factors we cannot imagine at the moment, they may at some point decide that we, the great unwashed, deserve to see what we're paying for.
 
 [01:09:05] Art Bell:  
 For the purpose of don't hold your breath. Yeah, for the purpose of our drive, faxing Dan Goldin, Ted Koppel, John Holliman to see to it that the camera stays on, serves the purpose. Whether they plan to really turn it off or whether they plan to keep it on, take photos and keep them to themselves, either way.
@@ -1217,7 +1217,7 @@ Yes.
 And so that would have reflected immediately on you. So I see why you were concerned.
 
 [01:35:13] Ted Twietmeyer:  
-Yes. Yeah, that was truly my major focus, and you know, at the time, my view of the space program was not as enlightened as it's become over the last twelve years, especially in the last few years. From what I have seen myself, as I'm sure you probably talked about on your show at one point, how after one or two incidences of payload bay cameras picking up some very unusual high atmospheric and suborbital, how shall we say anomalies?
+Yes. Yeah, that was truly my major focus, and you know, at the time, my view of the space program was not as enlightened as it's become over the last 12 years, especially in the last few years. From what I have seen myself, as I'm sure you probably talked about on your show at one point, how after one or two incidences of payload bay cameras picking up some very unusual high atmospheric and suborbital, how shall we say anomalies?
 
 [01:35:47] Art Bell:  
 Anomalous objects.
@@ -1523,7 +1523,7 @@ Depends on whether we care enough. Remember Ben Franklin after the Constitutiona
 Sure did.
 
 [02:02:10] Richard C. Hoagland:  
-Is because we have let the experts and the pundits and the elitists literally take us over. If we don't manage our own affairs, if we don't take the responsibility of good citizenship, if we don't pay attention, this has happened so many times in the recent history of the human species, the last six thousand years, that it's part of every course in history. You know, those who do not learn from history will live to regret it.
+Is because we have let the experts and the pundits and the elitists literally take us over. If we don't manage our own affairs, if we don't take the responsibility of good citizenship, if we don't pay attention, this has happened so many times in the recent history of the human species, the last 6,000 years, that it's part of every course in history. You know, those who do not learn from history will live to regret it.
 
 [02:02:37] Art Bell:  
 I think they're doomed to repeat it.
@@ -2000,7 +2000,7 @@ They don't get it.
 You're right. It seems though, a lot of very spiritual people. I don't know if it's part of an escape or something.
 
 [02:40:56] Richard C. Hoagland:  
-My other friend Arthur Arthur Clarke, sorry. I would say Arthur Clarke, who we talked about earlier tonight, once told me many years ago. He says, "Dick, any man who commutes more than thirty seconds from office to home is a fool." And this is from the inventor of the communication satellite. Now that we have the net, anybody who wants to live in New York City is, in my estimation, a fool.
+My other friend Arthur Arthur Clarke, sorry. I would say Arthur Clarke, who we talked about earlier tonight, once told me many years ago. He says, "Dick, any man who commutes more than 30 seconds from office to home is a fool." And this is from the inventor of the communication satellite. Now that we have the net, anybody who wants to live in New York City is, in my estimation, a fool.
 
 [02:41:19] Art Bell:  
 Richard, I've got an email here that says, all right. The only fax number that Richard gave out that appears to be working right now is ABC's. The others either don't answer or are not correct. Could you please confirm that they are the correct numbers?

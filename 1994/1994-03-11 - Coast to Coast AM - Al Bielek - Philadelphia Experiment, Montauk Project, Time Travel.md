@@ -394,7 +394,7 @@ Okay.
 What are we talking about?
 
 [00:29:50] Caller 3:  
-When that happens to you, you will receive the Spirit of God, and you'll speak in a language you never learned. Okay, now that's biblical, and when you get a chance, I want you to look that up in the second chapter of the book of Acts in the Bible. Okay, those people two thousand years ago spoke in a language that they didn't know, that is still available today. Now, there's a lot of people that will tell you that that does not happen, but it does happen, and that will be your proof.
+When that happens to you, you will receive the Spirit of God, and you'll speak in a language you never learned. Okay, now that's biblical, and when you get a chance, I want you to look that up in the second chapter of the book of Acts in the Bible. Okay, those people 2,000 years ago spoke in a language that they didn't know, that is still available today. Now, there's a lot of people that will tell you that that does not happen, but it does happen, and that will be your proof.
 
 [00:30:15] Art Bell:  
 All right, sir. Thank you very much.

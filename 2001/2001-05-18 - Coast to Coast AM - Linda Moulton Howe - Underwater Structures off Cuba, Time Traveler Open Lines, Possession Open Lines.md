@@ -185,7 +185,7 @@ Well, all right. This Reuters story broke, and as you know, I've been reading it
 Well, that's half a mile down, and it's always recently it's been talked about that when the last ice age was here and the ice had basically sucked up the water and the current sea levels could have been down. They say three hundred feet.
 
 [00:25:42] Art Bell:  
-Three hundred feet.
+300 feet.
 
 [00:25:43] Linda Moulton Howe:  
 Yeah,
@@ -2882,7 +2882,7 @@ But right now I'm very frightened. I'm wondering if I'm not from another timelin
 There is indeed.
 
 [02:25:49] Caller 18 (D):  
-Mainly, it appears that they just basically haven't built their own power plants for the last thirty years. It looks that way. But and then a lot of the ones they have now are down for maintenance and stuff. About four or five months ago, a friend of mine, a I was in the Navy years ago, a Lieutenant JG friend of mine, told me that the Navy was getting four old boomers ready to turn over to California, using as power generating stations.
+Mainly, it appears that they just basically haven't built their own power plants for the last 30 years. It looks that way. But and then a lot of the ones they have now are down for maintenance and stuff. About four or five months ago, a friend of mine, a I was in the Navy years ago, a Lieutenant JG friend of mine, told me that the Navy was getting four old boomers ready to turn over to California, using as power generating stations.
 
 [02:26:14] Art Bell:  
 The nuclear
@@ -3365,7 +3365,7 @@ Hello, Marnie.
 I just wanted to tell you that you had mentioned Atlantis earlier in the show.
 
 [02:43:09] Art Bell:  
-Ah, it is going to be the first hour we replay in about ten minutes.
+Ah, it is going to be the first hour we replay in about 10 minutes.
 
 [02:43:14] Caller 22 (Marnie):  
 Okay.

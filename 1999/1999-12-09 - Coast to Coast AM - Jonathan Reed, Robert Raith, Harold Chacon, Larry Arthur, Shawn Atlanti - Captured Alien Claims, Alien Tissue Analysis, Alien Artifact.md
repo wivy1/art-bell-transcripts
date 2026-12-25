@@ -1854,7 +1854,7 @@ And I rolled it up inside the thermal blanket just like you'd roll up a sleeping
 And
 
 [02:29:06] Jonathan Reed:  
-I had two straps from my pack. I tied it around kind of midpoint and I figured I'd drag it over to the hillside, which was, you know, probably sixty feet from where I was standing, and pile rocks on top of it, and, or, you know, some branches to sort of a temporary
+I had two straps from my pack. I tied it around kind of midpoint and I figured I'd drag it over to the hillside, which was, you know, probably 60 feet from where I was standing, and pile rocks on top of it, and, or, you know, some branches to sort of a temporary
 
 [02:29:24] Art Bell:  
 Burial place.

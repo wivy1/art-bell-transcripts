@@ -1475,7 +1475,7 @@ Very fundamental rights and the rights that make us America in the first place, 
 Would Mount Weather be the capital of the new shadow government? Should it all come cascading down?
 
 [01:44:47] Harry Helms:  
-Mount Weather is an underground facility originally built to withstand a direct hit from a Soviet ICBM that can support up to a thousand people for 30 days, totally cut off from the outside world. Above it, you have the FEMA training center, which conducts training exercises for regional FEMA personnel and exercises. And it is, in effect, this place that, in event of a really catastrophic national emergency, such as a nuclear strike or an actual or impending terrorist attack with weapons of mass destruction, this is where essential civilian leaders would go, along with some military support staff, to basically run the government from underground.
+Mount Weather is an underground facility originally built to withstand a direct hit from a Soviet ICBM that can support up to 1,000 people for 30 days, totally cut off from the outside world. Above it, you have the FEMA training center, which conducts training exercises for regional FEMA personnel and exercises. And it is, in effect, this place that, in event of a really catastrophic national emergency, such as a nuclear strike or an actual or impending terrorist attack with weapons of mass destruction, this is where essential civilian leaders would go, along with some military support staff, to basically run the government from underground.
 
 [01:45:33] Art Bell:  
 Well, so is that a yes?

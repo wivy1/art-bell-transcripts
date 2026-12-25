@@ -428,7 +428,7 @@ Yeah, yeah, I get up there every Christmas and well, actually, whenever I can.
 Where is Glenrock?
 
 [00:57:14] Darren Young:  
-It's near central Wyoming. It's about twenty miles out of Casper, if you're familiar with that.
+It's near central Wyoming. It's about 20 miles out of Casper, if you're familiar with that.
 
 [00:57:23] Art Bell:  
 All right, Whitley, go ahead. Whitley, hello, Whitley. Where'd you go? Well, I don't know where Whitley went.
@@ -470,7 +470,7 @@ Right.
 So you were moving.
 
 [00:59:20] Darren Young:  
-Oh yeah, we were going thirty miles an hour. You know, it was a deluge. You know, literally.
+Oh yeah, we were going 30 miles an hour. You know, it was a deluge. You know, literally.
 
 [00:59:25] Art Bell:  
 I've been in them, I know. And you're telling me that somebody was knocking on your window, doing thirty miles an hour.

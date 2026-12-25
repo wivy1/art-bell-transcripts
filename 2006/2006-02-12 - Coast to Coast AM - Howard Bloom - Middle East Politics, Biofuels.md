@@ -2131,7 +2131,7 @@ Yeah, and you know, I've been thinking in terms of some of the questions we've b
 They're probably going to say, "Okay, why do you want that? What kind of car are you driving?"
 
 [02:12:59] Howard Bloom:  
-Well, because that's the next time you buy a car. Realize you do not buy a car all that often. But when you buy a car next time, even if it's a used car, ask for a flex-fuel vehicle because these cars have been on the road in America for ten years. You can find a 10-year-old flex-fuel vehicle, or you can go down and get one of the 37 models. I mean, Chevy Chevrolet Silverado-
+Well, because that's the next time you buy a car. Realize you do not buy a car all that often. But when you buy a car next time, even if it's a used car, ask for a flex-fuel vehicle because these cars have been on the road in America for 10 years. You can find a 10-year-old flex-fuel vehicle, or you can go down and get one of the 37 models. I mean, Chevy Chevrolet Silverado-
 
 [02:13:20] Art Bell:  
 Out of curiosity, of these 5 million flexies out there on the road, how many do you think are actually flexing and using one of the two new fuels?

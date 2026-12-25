@@ -574,7 +574,7 @@ Yep.
 If this doesn't change, the American Southwest is going to have to pack their bags and go somewhere else.
 
 [00:47:10] Caller 5 (Scott):  
-And over here, we've just-I mean, late July, and we've just finally started cracking ninety degrees in New York.
+And over here, we've just-I mean, late July, and we've just finally started cracking 90 degrees in New York.
 
 [00:47:16] Art Bell:  
 Wow,

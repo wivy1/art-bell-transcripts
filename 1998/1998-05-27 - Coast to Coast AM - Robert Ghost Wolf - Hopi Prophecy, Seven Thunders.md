@@ -602,7 +602,7 @@ Yep, it is.
 Quite a change.
 
 [00:44:46] Robert Ghost Wolf:  
-Quite a change. But I think everybody right now is searching for their roots. I think that you know there's been so much that has been revealed in the last ten years, about bloodlines, about not just Native American all over the world, the bloodlines of the royal families, the written documents behind the actual Bible, and what actually was said versus what's been printed. It's a wonderful time for discovering truth, but unfortunately, truth can be diserting to a lot of people.
+Quite a change. But I think everybody right now is searching for their roots. I think that you know there's been so much that has been revealed in the last 10 years, about bloodlines, about not just Native American all over the world, the bloodlines of the royal families, the written documents behind the actual Bible, and what actually was said versus what's been printed. It's a wonderful time for discovering truth, but unfortunately, truth can be diserting to a lot of people.
 
 [00:45:29] Art Bell:  
 May I ask you a question that I asked him?
@@ -1802,7 +1802,7 @@ and that's that's not going to go away for a while. And as these volcanoes begin
 Oh, it's true. You
 
 [02:37:40] Robert Ghost Wolf:  
-up in Alaska? You can go. Five years ago, it's back forty, fifty feet from where it was.
+up in Alaska? You can go. Five years ago, it's back 40, 50 feet from where it was.
 
 [02:37:45] Art Bell:  
 Oh, glaciers worldwide. There was just a science report on this. They're disappearing, actually. Disappearing.

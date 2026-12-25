@@ -1133,7 +1133,7 @@ Nice to be talking to you. I'm from Tempe, Arizona. My name is Ellen.
 Hi, Ellen.
 
 [01:39:45] Caller 10 (Ellen):  
-Hi, I couldn't believe what Mr. Barker, is that correct? Yes. Was saying I was just driving home. It's almost the same here in Arizona. The the denial until there were actual dead bodies in this case, and overwhelmingly so. There was a circuit board manufacturer that blew up in a minority neighborhood, which, of course, the neighborhood wasn't aware of aware of what was being done in there. It created a massive fire four years ago. We now have about forty people dead on the same street that was downwind from the fire,
+Hi, I couldn't believe what Mr. Barker, is that correct? Yes. Was saying I was just driving home. It's almost the same here in Arizona. The the denial until there were actual dead bodies in this case, and overwhelmingly so. There was a circuit board manufacturer that blew up in a minority neighborhood, which, of course, the neighborhood wasn't aware of aware of what was being done in there. It created a massive fire four years ago. We now have about 40 people dead on the same street that was downwind from the fire,
 
 [01:40:23] Rodney Barker:  
 And

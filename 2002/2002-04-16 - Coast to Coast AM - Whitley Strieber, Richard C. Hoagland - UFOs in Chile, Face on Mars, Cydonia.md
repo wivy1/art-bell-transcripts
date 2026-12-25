@@ -488,7 +488,7 @@ Well, I think the Vatican is aware, and I think the Vatican is very comfortable 
 Okay, but if but you know, if that's true, and the Pope and the Catholic Church behind the scenes are comfortable with it, and we're not, then what does that mean? I mean, it means
 
 [00:37:18] Whitley Strieber:  
-We're going to be coming up from behind. But remember, inside the United States, despite the problems its government has had with this for fifty years, there are millions of people who are real comfortable with this and can deal with it very handily. I mean, I had trouble at first, but in the end, I dealt with it and learned from it and lived with it and I was very comfortable with it. And
+We're going to be coming up from behind. But remember, inside the United States, despite the problems its government has had with this for 50 years, there are millions of people who are real comfortable with this and can deal with it very handily. I mean, I had trouble at first, but in the end, I dealt with it and learned from it and lived with it and I was very comfortable with it. And
 
 [00:37:42] Art Bell:  
 Well, if in the end, you know, if it's really true what you say that there's a gigantic spiritual aspect of this contact,
@@ -1082,7 +1082,7 @@ Two in the afternoon. The Viking lighting was taken at around four in the aftern
 Okay, so there's only two things you can believe once you see the blowups, folks. And I would say number one is that you are seeing a face that was created by beings to be seen as a face, and it is reasonable to assume that when you look at these photographs, both the old and now the brand new, there would be erosion. But it looks like it was at one time a rather sharp, distinct face, and has eroded. You could either believe that, and that's totally plausible, or you could believe it's the hundred monkey thing. The trouble is, there are other objects that troubled the hundred monkeys. It would make it more like a million monkeys.
 
 [01:16:14] Richard C. Hoagland:  
-I have said from day one when DiPietro, Molenaar got me into this, kicking and screaming, because remember, I was not a believer in the beginning. I was skeptical, and I proceeded, and I wrote this whole elaborate story of the last twenty years of my pursuit of the truth on this in The Monuments of Mars: A City on the Edge of Forever, which, by the way, is now in its fifth and final edition, the 2001 edition, which has now come out, and we're getting some very nice reviews. I've added a lot of new material. You know, not this image because obviously this came in after we put the book to bed, but we have the previous image from Dr. Malin, the high-resolution image that you and I had such wonderful times discussing several months ago.
+I have said from day one when DiPietro, Molenaar got me into this, kicking and screaming, because remember, I was not a believer in the beginning. I was skeptical, and I proceeded, and I wrote this whole elaborate story of the last 20 years of my pursuit of the truth on this in The Monuments of Mars: A City on the Edge of Forever, which, by the way, is now in its fifth and final edition, the 2001 edition, which has now come out, and we're getting some very nice reviews. I've added a lot of new material. You know, not this image because obviously this came in after we put the book to bed, but we have the previous image from Dr. Malin, the high-resolution image that you and I had such wonderful times discussing several months ago.
 
 [01:16:55] Art Bell:  
 Yes.
@@ -2120,7 +2120,7 @@ And what we're seeing now is that this 3D thing, this pyramid, this massive pyra
 Sure.
 
 [02:22:17] Richard C. Hoagland:  
-The new platform. If you look at the angles there, one of the new angles with the buttress is 19 and a half degrees. In the internal angles of the new object that we're seeing in a new light, old object in a new light. The point of all this being that the only way to resolve the issue from Earth, whether there was an ancient civilization on Mars, is not what it looks like, but what the numbers tell us. And the numbers tell us over and over and over again in all kinds of ways, all over this complex that I and my colleagues have been studying for the last twenty years, that the tetrahedral geometry is the message of Cydonia. It's the means of determining that it's real. It's the means of proving it to skeptics who are willing to put their preconceptions aside and look at the numbers.
+The new platform. If you look at the angles there, one of the new angles with the buttress is 19 and a half degrees. In the internal angles of the new object that we're seeing in a new light, old object in a new light. The point of all this being that the only way to resolve the issue from Earth, whether there was an ancient civilization on Mars, is not what it looks like, but what the numbers tell us. And the numbers tell us over and over and over again in all kinds of ways, all over this complex that I and my colleagues have been studying for the last 20 years, that the tetrahedral geometry is the message of Cydonia. It's the means of determining that it's real. It's the means of proving it to skeptics who are willing to put their preconceptions aside and look at the numbers.
 
 [02:23:09] Art Bell:  
 All right, Richard.

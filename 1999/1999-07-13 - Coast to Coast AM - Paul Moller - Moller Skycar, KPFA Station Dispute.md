@@ -1420,7 +1420,7 @@ Thank you.
 Remarkable. It really sounds like you've got most of the questions answered. Is there any aspect of this, doctor, that you are - simply haven't arrived at yet that doesn't work?
 
 [01:17:01] Paul Moller:  
-No, but certainly what we've done in the last ten years has been engine development, and that is always subject to improvements because you're always wanting to get better specific fuel consumption. You always want to get your mileage of this vehicle up, and so we continue to work on improved technologies in the power plant. We've done about as good as we can in the airframe. So right now it's left up to finding more efficient ways to power the aircraft.
+No, but certainly what we've done in the last 10 years has been engine development, and that is always subject to improvements because you're always wanting to get better specific fuel consumption. You always want to get your mileage of this vehicle up, and so we continue to work on improved technologies in the power plant. We've done about as good as we can in the airframe. So right now it's left up to finding more efficient ways to power the aircraft.
 
 [01:17:28] Art Bell:  
 The four-person model, professor, how many pounds could it reasonably carry?

@@ -152,7 +152,7 @@ Well, now it's about seven and a half inches long.
 Now.
 
 [00:10:22] Bob White:  
-Now. Because Los Alamos cut about two inches off of the big end.
+Now. Because Los Alamos cut about 2 inches off of the big end.
 
 [00:10:27] Art Bell:  
 Oh.

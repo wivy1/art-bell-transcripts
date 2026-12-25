@@ -1616,7 +1616,7 @@ Pegasus, because our satellites are stationary out there.
 Yes.
 
 [02:13:59] Michio Kaku:  
-Up to twenty thousand miles. These are in geosynchronous orbit. They orbit twenty-four hours in a day. Therefore, they're stationary. And one of the stationary satellites, yes, s- sent the signal that confused this individual. Also, was picked up by Project Phoenix and confused some of our SETI people as well. Now, I would tend to discount that signal because intelligent life, as I see it, would not broadcast on one frequency. They would broadcast on all frequencies. These are called smeared signals. They would use the entire bandwidth.
+Up to twenty thousand miles. These are in geosynchronous orbit. They orbit 24 hours in a day. Therefore, they're stationary. And one of the stationary satellites, yes, s- sent the signal that confused this individual. Also, was picked up by Project Phoenix and confused some of our SETI people as well. Now, I would tend to discount that signal because intelligent life, as I see it, would not broadcast on one frequency. They would broadcast on all frequencies. These are called smeared signals. They would use the entire bandwidth.
 
 [02:14:31] Art Bell:  
 Spread spectrum.
@@ -1652,7 +1652,7 @@ This is Coast to Coast AM from the Kingdom of Nye.
 I'll tell you, it is your mission during the days I'm gone, the following three days, to figure out whose photograph it is on the webcam tonight. Leave you with a bit of mystery. I have a source inside CNBC News in Los Angeles, and I protect this source very carefully. Nobody's able to find out who it is. The source sent me this. Pope John Paul II is sending a 20-page message to heads of state and international organizations in preparation for World Peace Day on January 1st. The Pope appears to be growing very much more worried about bouncing financial markets. Specifically, the Pope focused on what he called the frightening problem of international debt of the poorest nations. And the Pope says there are places on our planet now that are under such massive debt that there is virtually no way for the citizens to recover from poverty and have a better future. In other words, it cannot be done. That's what the Pope said, Doctor. What do you think?
 
 [02:19:22] Michio Kaku:  
-Well, I think he's taking a real cold, hard look at the financial crisis that is ripping across the world, and also a real sober look at the economic problems that we're facing. I think we're seeing the birth pangs. You know, the birth pangs of the beginning of a new civilization. Whether or not we're going to successfully go to maturity is a whole other question. But I think we're witnessing the birth pangs of a new economic order, and I think that certain nations are going to experience tremendous poverty, especially because commodity prices have been dropping for the last seventy years.
+Well, I think he's taking a real cold, hard look at the financial crisis that is ripping across the world, and also a real sober look at the economic problems that we're facing. I think we're seeing the birth pangs. You know, the birth pangs of the beginning of a new civilization. Whether or not we're going to successfully go to maturity is a whole other question. But I think we're witnessing the birth pangs of a new economic order, and I think that certain nations are going to experience tremendous poverty, especially because commodity prices have been dropping for the last 70 years.
 
 You know that copper and steel and coffee beans and pork bellies. The average price of commodities has been dropping for seventy years, and they will probably continue to drop in the 21st century. While the price of brain power, like software and high technology and stuff like that, has been rising over the last several decades, and so I think that the 21st century, the economies are going to be based on a slightly different form of capitalism. Instead of natural resources being the source of wealth, which is what capitalism is normally is based on, brain power, high technology is going to be the currency and the source of income for the 21st century, and that's just on my opinion. I interviewed the economists at MIT and other universities, where they agreed that we are witnessing a seismic shift in what creates things of value. That bananas and coffee beans have been dropping in price, and those countries that used to think they were rich because they had natural resources, they're going to see a lot of their economy being reduced to dust. As small countries that invest in education, science, invest in high technology, those are the countries that are going to thrive in the 21st century.
 
@@ -1738,7 +1738,7 @@ Mm-hmm. Right.
 Didn't take that long.
 
 [02:26:59] Michio Kaku:  
-Yeah, but Moore's law for particle accelerators is very slow. The doubling time is very slow, so it's not like computers where doubling time is eighteen months, right? It's more like cars. You know, cars also have a doubling time, but the doubling time is very slow.
+Yeah, but Moore's law for particle accelerators is very slow. The doubling time is very slow, so it's not like computers where doubling time is 18 months, right? It's more like cars. You know, cars also have a doubling time, but the doubling time is very slow.
 
 [02:27:16] Art Bell:  
 Yes.

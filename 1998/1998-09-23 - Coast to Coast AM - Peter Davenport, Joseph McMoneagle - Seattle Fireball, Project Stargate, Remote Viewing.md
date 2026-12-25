@@ -775,7 +775,7 @@ Well, there's a lot of ways of answering that. You can do specific stocks. You c
 Oh, gee, a lot to read between the lines there.
 
 [01:12:34] Joseph McMoneagle:  
-Right, exactly. And so, yeah, I guess I wouldn't assume that a viewer doesn't make money doing that sort of thing. I in particular, I personally, don't have a great deal of an interest in the stock market because I believe it's a form of gambling, and that for everyone who makes $10 in the stock market, ten people have to have lost a dollar essentially.
+Right, exactly. And so, yeah, I guess I wouldn't assume that a viewer doesn't make money doing that sort of thing. I in particular, I personally, don't have a great deal of an interest in the stock market because I believe it's a form of gambling, and that for everyone who makes $10 in the stock market, 10 people have to have lost a dollar essentially.
 
 [01:13:00] Art Bell:  
 Well, it is gambling. Yeah, it really is gambling. They're presently, you know, trying to squash internet gambling. You can go on the internet now and you can play roulette and poker and twenty-one, whatever you want, offshore operations, and they're getting ready to ban that. And I was thinking the other day if they're going to ban that, they ought to, they probably ought to ban internet stock purchasing.
@@ -1153,7 +1153,7 @@ It was a very negative one. They put me in a private rest home in Munich and did
 Really?
 
 [01:43:36] Joseph McMoneagle:  
-I immediately started trying to act normal, and they let me out after about ten days.
+I immediately started trying to act normal, and they let me out after about 10 days.
 
 [01:43:43] Art Bell:  
 You realized, I guess, if you didn't let up, they'd probably have you in a jacket in a quiet place with rubber walls.

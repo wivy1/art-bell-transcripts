@@ -1028,7 +1028,7 @@ Really do, and you know the story. That's a pretty good little cautionary tale, 
 I wonder why Oprah, why they picked Oprah, just because she has some manner of credibility. If it's on Oprah, it's got to be true.
 
 [01:11:09] Richard Roeper:  
-That's exactly right because hers is the most popular of these sorts of shows. In fact, when this urban legend first started making the rounds, the psychic supposedly went on the Phil Donahue show because that, at the time, twenty years ago, was the most popular talk show. So that urban legend has sort of changed to reflect the current media, you know, popularity of Oprah as opposed to Phil Donahue. But that's one that comes and goes, and you know, it won't last two years in a row on the same college campus. But it will come back after four or five years.
+That's exactly right because hers is the most popular of these sorts of shows. In fact, when this urban legend first started making the rounds, the psychic supposedly went on the Phil Donahue show because that, at the time, 20 years ago, was the most popular talk show. So that urban legend has sort of changed to reflect the current media, you know, popularity of Oprah as opposed to Phil Donahue. But that's one that comes and goes, and you know, it won't last two years in a row on the same college campus. But it will come back after four or five years.
 
 [01:11:39] Art Bell:  
 Has anybody ever collected these before that you wrote this book?
@@ -1382,7 +1382,7 @@ All right.
 I could be in the sequel art.
 
 [01:37:31] Art Bell:  
-Here's one that pull tabs from pop cans are helping buy some kid a kidney. If true, he could have been dead ten years ago. Should have been.
+Here's one that pull tabs from pop cans are helping buy some kid a kidney. If true, he could have been dead 10 years ago. Should have been.
 
 [01:37:41] Richard Roeper:  
 Yeah, yeah. They've been collecting pull tabs for this kid for the last fifteen or twenty years, and that's another one of those unfortunate ones where people are trying to perform a good deed, and it's like, you know, there ain't anybody out there who wants those pull tabs.
@@ -2232,7 +2232,7 @@ Yeah, sponge bath myself off. I've actually stood in the booth naked and took ca
 Really?
 
 [02:16:30] Chad Martin:  
-Once for about twenty minutes, it got really cold.
+Once for about 20 minutes, it got really cold.
 
 [02:16:32] Art Bell:  
 Did you? The desert has unique characteristics. In other words, during the day it warms up very nicely, and it's like a spring day in most places a lot of times. And then at night, the minute the sun goes down, as you must well know, it gets cold out there, baby. And if the wind's blowing, it's really cold.
@@ -2523,7 +2523,7 @@ Well, here's Art. This is great. I want to tell you about this. If we can go int
 Yeah.
 
 [02:27:58] Chad Martin:  
-Three guys from New York City called me two days before New Year's Eve, and they've been calling the booth for six or seven months. No one ever answered. I answered. We ended up talking for about twenty or thirty minutes, and before the conversation ended, the guy goes, "You know, Chad, I think I'm going to come out there and visit you. I'm going to fly into Vegas, rent an SUV, and let's have a party New Year's Eve." I said, "Sure." Three guys from Vegas called, told me the same thing. I said, "Sure." A couple from Santa Barbara, sure. A couple from Michigan, okay. Couple guys, some somewhere in Southern California. Before I knew it, Art, I was being descended on. You know, New Year's Day Eve, by people. I had like forty people. I had to dig another fire pit.
+Three guys from New York City called me two days before New Year's Eve, and they've been calling the booth for six or seven months. No one ever answered. I answered. We ended up talking for about twenty or thirty minutes, and before the conversation ended, the guy goes, "You know, Chad, I think I'm going to come out there and visit you. I'm going to fly into Vegas, rent an SUV, and let's have a party New Year's Eve." I said, "Sure." Three guys from Vegas called, told me the same thing. I said, "Sure." A couple from Santa Barbara, sure. A couple from Michigan, okay. Couple guys, some somewhere in Southern California. Before I knew it, Art, I was being descended on. You know, New Year's Day Eve, by people. I had like 40 people. I had to dig another fire pit.
 
 [02:28:34] Art Bell:  
 What? What? You mean they actually came out?
@@ -3178,7 +3178,7 @@ Got Chris in Edmonton, Alberta.
 Edmonton, yes, sir.
 
 [03:00:36] Caller 16 (Chris):  
-All right. Yeah, just look on the map here, and directly due south of you's that approximate location, about seventy miles, just off a Baker.
+All right. Yeah, just look on the map here, and directly due south of you's that approximate location, about 70 miles, just off a Baker.
 
 [03:00:45] Art Bell:  
 You're talking about the phone desert, Chad. Oh, I know. It's not that far from me. I'm out here in the serious desert cactus country, folks.

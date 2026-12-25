@@ -100,7 +100,7 @@ Yeah, real bad.
 How so?
 
 [00:24:51] Caller 2:  
-After being married to me for ten years, he thought I could do something to him because I was so accurate. Anyway,
+After being married to me for 10 years, he thought I could do something to him because I was so accurate. Anyway,
 
 [00:24:59] Art Bell:  
 You mean something mystical and oh, would you have
@@ -895,7 +895,7 @@ It is such a pleasure to talk to you.
 It's a pleasure.
 
 [01:07:37] Caller 13:  
-I have been listening to you for more than ten years, and you have really helped me develop into the woman that I am.
+I have been listening to you for more than 10 years, and you have really helped me develop into the woman that I am.
 
 [01:07:45] Art Bell:  
 Well, I hope that's a good one.
@@ -1639,7 +1639,7 @@ Oh, my name is John. I'm calling from Indianapolis.
 Yes, John.
 
 [01:45:34] Caller 24 (John):  
-And been listening to your show for about eleven years now.
+And been listening to your show for about 11 years now.
 
 [01:45:38] Art Bell:  
 Long time.

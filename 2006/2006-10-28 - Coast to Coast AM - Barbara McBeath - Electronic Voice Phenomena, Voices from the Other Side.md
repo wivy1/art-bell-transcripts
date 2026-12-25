@@ -493,7 +493,7 @@ That's correct. That is correct.
 But the only reason you classify it differently than you do the others is because, well, you had knowledge that these ladies were into Wicca and perhaps opening doors they ought not open. But who's to say that there's any difference at all between what we're hearing right here, which is obviously a negative kind of thing, and whatever you might classify as a ghost, I don't get it.
 
 [00:54:48] Barbara McBeath:  
-Well, they I this is my own belief, just from the research and that I've conducted over fifty years. I believe that there are different types of entities, and although some of the activity that happens in different situations, whether it be ghost or demonic, evil spirit type of things, the results can seem similar, and I think people have a tendency to confuse them.
+Well, they I this is my own belief, just from the research and that I've conducted over 50 years. I believe that there are different types of entities, and although some of the activity that happens in different situations, whether it be ghost or demonic, evil spirit type of things, the results can seem similar, and I think people have a tendency to confuse them.
 
 [00:55:23] Art Bell:  
 I see. All right, Barbara McBeath from the GIS is with us this night. We're about to take a break, and we're going to be hearing these voices all night long. Don't forget, coming up this Wednesday, for me Wednesday, Ghost to Ghost AM. I'm Art Bell. You are indeed. Good morning, everybody. Afternoon or evening, whatever the case is, wherever you are, we have Barbara McBeath from the Ghost Investigators Society, and we're playing EVPs for you. Now, I know they don't scare Barbara, but they do scare me. And reading ahead, I can tell you there's some pretty scary stuff here. Don't forget, we're doing a Ghost to Ghost AM coming up for Halloween. Actually, in America, I think it's going to be Tuesday. I know that it'll be Wednesday here in the Philippines as we do it. So I'm getting ready for that. If you've got a good ghost story, develop it. Put a little outline on paper. That frequently helps if you've got a really good one. So that if you happen to freeze a little bit when you get on the air, that outline will be there to support you in telling your story. It's a great way to do it. In a moment, we'll get back to Barbara McBeath and electronic voice phenomena. Once again, Barbara McBeath. Barbara, welcome back. And I think we're about to leave the residence of the two young ladies toying with the craft and move to a mausoleum or something. Is that correct?
@@ -1020,7 +1020,7 @@ No, I think some ghosts do, but there have been documented cases of someone had 
 Barbara, even in real-time life here, prisoners become so accustomed to prison that some of them, when they get out, go out and commit a crime just so they can get thrown back in prison, which is the only place they know.
 
 [01:32:23] Barbara McBeath:  
-That's right. You know, to go out if somebody's been confined for any length of time for illness or imprisonment or whatever, it's very scary when you go out there in the world. And in fact, at the Rawlins Penitentiary that we investigated, there was a prisoner when he was released. He had been in prison for forty years. He was released. He ate lunch out there. They'd given him a lunch to take with him when he left, and he sat out on the lawn of the prison and ate his lunch, and went back in and asked if he could stay and live outside.
+That's right. You know, to go out if somebody's been confined for any length of time for illness or imprisonment or whatever, it's very scary when you go out there in the world. And in fact, at the Rawlins Penitentiary that we investigated, there was a prisoner when he was released. He had been in prison for 40 years. He was released. He ate lunch out there. They'd given him a lunch to take with him when he left, and he sat out on the lawn of the prison and ate his lunch, and went back in and asked if he could stay and live outside.
 
 [01:33:02] Art Bell:  
 And they let they allowed him to stay?
@@ -1320,7 +1320,7 @@ Yes, I've known people that have been like that. Yes, and you know, and that's I
 Well, I'm with you there, and that's just my opinion. I think you've built this protective mechanism in the way you think about all this that does allow you to continue to do it, which we're going to do right now with number fourteen.
 
 [01:51:47] Barbara McBeath:  
-All right, this was located. It's called the Exchange Building. It's been numerous things over the years. It has. It was. It sat for at least twenty years vacant, and then the recent owner of this location has allowed us to go in. It was a mental hospital at one time. It originally was built for stock exchange. There was a bank inside offices that had a cafe down in the basement. But there's a very oppressive feeling in this building. It just makes you wonder what has taken place through the years at this.
+All right, this was located. It's called the Exchange Building. It's been numerous things over the years. It has. It was. It sat for at least 20 years vacant, and then the recent owner of this location has allowed us to go in. It was a mental hospital at one time. It originally was built for stock exchange. There was a bank inside offices that had a cafe down in the basement. But there's a very oppressive feeling in this building. It just makes you wonder what has taken place through the years at this.
 
 [01:52:27] Art Bell:  
 Yeah, and you say at one time it was a mental hospital. Do you think that most of these EVPs that came from this hospital, previous hospital, or exchange are from the mental hospital part of it?
@@ -1608,7 +1608,7 @@ Hello, George.
 George is not here, sir. I'm Art Bell.
 
 [02:10:58] Caller 8:  
-I'm sorry. I beg your pardon, Art Bell. It's an honor to talk to you. I've been listening for ten years. Listen, I'm an American Yankee. Don't worry about that typhoon. I lived through Katrina and Rita. Everything's going to be okay. My question for Barbara: I found your site because of Coast to Coast AM, and I was wondering the one that scares you the most, and the ones that make you laugh the most, and I'll tell you the one that scares me the most. I've listened to the entire EVP gallery, Miss Barbara, and the one that says, "Am I dead?" And I just want you to
+I'm sorry. I beg your pardon, Art Bell. It's an honor to talk to you. I've been listening for 10 years. Listen, I'm an American Yankee. Don't worry about that typhoon. I lived through Katrina and Rita. Everything's going to be okay. My question for Barbara: I found your site because of Coast to Coast AM, and I was wondering the one that scares you the most, and the ones that make you laugh the most, and I'll tell you the one that scares me the most. I've listened to the entire EVP gallery, Miss Barbara, and the one that says, "Am I dead?" And I just want you to
 
 [02:11:47] Art Bell:  
 That scares you the most?

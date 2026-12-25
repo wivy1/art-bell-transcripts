@@ -1133,7 +1133,7 @@ Oh, sure.
 Yeah, because they they need the bucks. That's for sure.
 
 [01:14:11] John A. Nolan:  
-Sure, they're in business just like we're in business, and they have access to information of competitive value relating to businesses in the former Europe in the former Soviet states. And when we have clients who are interested in doing business in those areas, they come to us and say, "Do you have people whom you can access there?" And the answer is yes. We've built up a network around the world of former intelligence officers from a variety of friendly and not so former friendly countries. And when we're getting information on behalf of our clients, we're using a wide range of people like that. Okay, so this group of former KGB, GRU guys made me an interesting offer not too long ago, probably ten months ago. We haven't taken them up on it. We haven't had an occasion to do it yet.
+Sure, they're in business just like we're in business, and they have access to information of competitive value relating to businesses in the former Europe in the former Soviet states. And when we have clients who are interested in doing business in those areas, they come to us and say, "Do you have people whom you can access there?" And the answer is yes. We've built up a network around the world of former intelligence officers from a variety of friendly and not so former friendly countries. And when we're getting information on behalf of our clients, we're using a wide range of people like that. Okay, so this group of former KGB, GRU guys made me an interesting offer not too long ago, probably 10 months ago. We haven't taken them up on it. We haven't had an occasion to do it yet.
 
 [01:15:09] Art Bell:  
 What what kind of offer?

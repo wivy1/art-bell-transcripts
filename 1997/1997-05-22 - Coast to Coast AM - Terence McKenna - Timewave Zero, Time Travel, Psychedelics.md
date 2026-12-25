@@ -581,7 +581,7 @@ It's very different.
 Very different, huh?
 
 [01:07:32] Terence McKenna:  
-Well, LSD is a kind of psychological self-examination and strange thought processes and insights. What happens with DMT is there is the unmistakable feeling of having gone to a place. In other words, it comes on in about fifteen seconds, and suddenly you're in a place, and this place is full of what I call self-dribbling jeweled basketballs that are intelligent in some sense. They're like badly trained rottweilers. They come bounding forward, and they're what they're doing in there is they're conducting some kind of a language lesson, because they speak, they have a language which you can see. Is the only way I can explain it.
+Well, LSD is a kind of psychological self-examination and strange thought processes and insights. What happens with DMT is there is the unmistakable feeling of having gone to a place. In other words, it comes on in about 15 seconds, and suddenly you're in a place, and this place is full of what I call self-dribbling jeweled basketballs that are intelligent in some sense. They're like badly trained rottweilers. They come bounding forward, and they're what they're doing in there is they're conducting some kind of a language lesson, because they speak, they have a language which you can see. Is the only way I can explain it.
 
 [01:08:28] Art Bell:  
 What is the source of DMT? Is it a manufactured drug?
@@ -934,7 +934,7 @@ Good. How are you?
 I'm doing pretty good. You know, I want to ask you a couple questions. Do you think the reason why people generally, like remote viewers, for instance, lose credibility is because, like psychics, they have a distasteful track record and don't predict stuff like the Oklahoma bombing or a bank robbery before it happens? And do you think that time machines can be, the possibility, the future of time machines might have something to do with something that's very normal in nature, such as extreme shockwave technology and just normal physical things that happen generally, and mainstream physics that will create synthetic time travel reality.
 
 [01:44:26] Terence McKenna:  
-Well, I don't know from what direction time travel is going to come. It used to be completely unrespectable to discuss it in the scientific literature, and if you run literature searches now, you'll see over the past ten years this has gone from unmentionable to quite respectable. Right. There's a book called Time Travel in Physics and Science Fiction by Nahin that will definitely bring you up to speed on the many, many approaches to time travel. It's been known since 1948. There was a paper by Kurt Gödel, with a scheme for time travel that would work. It simply requires that you spin a cylinder half the size of the solar system at the speed of light. But everybody agrees if you could do that and then travel along its transverse axis, you would be moved backward into time. So in the sort of in the way we started out with vacuum tubes and now go to the Pentium, we have now very Rube Goldberg approaches to time travel. But I'm sure by 2012 we will have brought this to a kind of perfection.
+Well, I don't know from what direction time travel is going to come. It used to be completely unrespectable to discuss it in the scientific literature, and if you run literature searches now, you'll see over the past 10 years this has gone from unmentionable to quite respectable. Right. There's a book called Time Travel in Physics and Science Fiction by Nahin that will definitely bring you up to speed on the many, many approaches to time travel. It's been known since 1948. There was a paper by Kurt Gödel, with a scheme for time travel that would work. It simply requires that you spin a cylinder half the size of the solar system at the speed of light. But everybody agrees if you could do that and then travel along its transverse axis, you would be moved backward into time. So in the sort of in the way we started out with vacuum tubes and now go to the Pentium, we have now very Rube Goldberg approaches to time travel. But I'm sure by 2012 we will have brought this to a kind of perfection.
 
 [01:45:43] Art Bell:  
 And do you suspect, Terence, that time travel will manifest itself from the physical, from physics, or that time travel will be manifested from within?
@@ -1294,7 +1294,7 @@ Well, it's this appetite for complexity that every particle in the universe part
 Would the Fourier be a way of measuring that? Say with Fourier measurement of the brain itself or EEG.
 
 [02:11:28] Terence McKenna:  
-Well, you could measure it. You could measure it in a Fourier matrix. You could measure it in many different kinds of matrices. The point is to demonstrate it to somebody outside the system who's looking at it. I think the breakthrough, the great breakthrough in mathematical modeling of nature in the last twenty years has been the discovery of fractals and self-similarity on many scales. And this is part of that. What I'm saying really is that time is a fractal structure, can be defined by a limited set of variables and then iterated on the micro scale, the macro scale, the human scale. They're all operating under the same architectural constraints but at different scales.
+Well, you could measure it. You could measure it in a Fourier matrix. You could measure it in many different kinds of matrices. The point is to demonstrate it to somebody outside the system who's looking at it. I think the breakthrough, the great breakthrough in mathematical modeling of nature in the last 20 years has been the discovery of fractals and self-similarity on many scales. And this is part of that. What I'm saying really is that time is a fractal structure, can be defined by a limited set of variables and then iterated on the micro scale, the macro scale, the human scale. They're all operating under the same architectural constraints but at different scales.
 
 [02:12:16] Caller 9:  
 You know, when I talk to my friends in the EEG world, I do a lot of EEG spectral analysis and stuff, they think I'm nuts. Well, I say, well, if you want to buy my machine and operate, this is how the universe is, and when I speak in these terms it's like I'm it's in a big hall you know.
@@ -1513,7 +1513,7 @@ Calling from Fairbanks.
 Fairbanks, Alaska.
 
 [02:28:09] Caller 14:  
-Yeah. It's balmy, forty-five degrees in Fairbanks.
+Yeah. It's balmy, 45 degrees in Fairbanks.
 
 [02:28:12] Art Bell:  
 Is it really?

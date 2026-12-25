@@ -1667,7 +1667,7 @@ Yeah. Well, he recently passed away, but that's not the reason I'm calling. I ju
 Sure. Go ahead.
 
 [02:08:36] Caller 2 (Sam):  
-Well, my question is simply this: You know, I've been involved in this field for ten years out of my own accord, and I've actively sought out people in the community like you, Stan. I've spoken with a whole bunch of others personally, and I'm curious to know what your suggestions are for people who want to become more actively involved.
+Well, my question is simply this: You know, I've been involved in this field for 10 years out of my own accord, and I've actively sought out people in the community like you, Stan. I've spoken with a whole bunch of others personally, and I'm curious to know what your suggestions are for people who want to become more actively involved.
 
 [02:08:56] Stanton T. Friedman:  
 Well, I think the best thing they can do is join the Mutual UFO Network. It's listed as a matter of fact on that free list they can get from me. I can give out an address now if you'd like.

@@ -110,7 +110,7 @@ No, no. This mission will be orbiter only. Orbiter, spacecraft,
 Imaging,
 
 [00:09:12] Richard C. Hoagland:  
-Imaging, global climatology, weather, environment sensing. I think magnetic fields. I think the laser altimeter is flying. You know, it's kind of hard to keep track of what instruments are on or off. But in the coming weeks, I mean, we have a year before things get really interesting because it's only leaving Wednesday the sixth. It doesn't arrive at Mars for ten months.
+Imaging, global climatology, weather, environment sensing. I think magnetic fields. I think the laser altimeter is flying. You know, it's kind of hard to keep track of what instruments are on or off. But in the coming weeks, I mean, we have a year before things get really interesting because it's only leaving Wednesday the sixth. It doesn't arrive at Mars for 10 months.
 
 [00:09:34] Art Bell:  
 Long way. Well, it's not like I don't know anything. I know that it is part of the mission to go back and image Cydonia. I've got that in front of me. Haha.
@@ -203,7 +203,7 @@ All right. So we've got this machine to launch back to Mars, and really, I was j
 Yes, yes, I think it's going to make it. I think that Alby's comments and Goldin's comments, and most important, Sagan's comments last year, gave us a heads up that up to the point where we get pictures of Cydonia, this mission is going to work. The key question, Art, and this I want everyone listening tonight to take very seriously: the key question is, are those pictures going to be real?
 
 [00:15:28] Richard C. Hoagland:  
-Huh. Because if this is all a shaggy dog story, if we are being set up for the biggest con in history, then it doesn't matter if they're live or not. The fix is already in. Now the reason I say this is because what we're going to present, what Ken and I are going to present at Brevard Community College on the night of the third, is absolute, overwhelming, conclusive proof that NASA or some in NASA in key positions. I want to be very clear to separate the rank and file, most of the four hundred thousand people who worked on Apollo, and the twenty some thousand people who currently work for NASA, from those who are determining policy, which is a tiny handful of people.
+Huh. Because if this is all a shaggy dog story, if we are being set up for the biggest con in history, then it doesn't matter if they're live or not. The fix is already in. Now the reason I say this is because what we're going to present, what Ken and I are going to present at Brevard Community College on the night of the third, is absolute, overwhelming, conclusive proof that NASA or some in NASA in key positions. I want to be very clear to separate the rank and file, most of the 400,000 people who worked on Apollo, and the twenty some thousand people who currently work for NASA, from those who are determining policy, which is a tiny handful of people.
 
 [00:16:10] Art Bell:  
 Okay.
@@ -302,7 +302,7 @@ Yes. And then going on to the fact that the location of these two sites on their
 Yes
 
 [00:23:35] Richard C. Hoagland:  
-Sir, like we have on Earth, sure, you can measure the latitude of the Sphinx and the pyramids in Egypt at roughly thirty degrees north latitude. Actually, they're about twenty nine degrees and several you know fifty some arc minutes, but it's close enough to say thirty degrees as a round number.
+Sir, like we have on Earth, sure, you can measure the latitude of the Sphinx and the pyramids in Egypt at roughly 30 degrees north latitude. Actually, they're about twenty nine degrees and several you know fifty some arc minutes, but it's close enough to say 30 degrees as a round number.
 
 [00:23:52] Art Bell:  
 Okay.
@@ -863,7 +863,7 @@ All right. I clearly see where you're going, Richard. I want to read you somethi
 No, that's not quite true. I am basically taking out insurance against all possibilities. That's what good science has to do.
 
 [01:06:15] Art Bell:  
-Well, I've got more insurance for you, and I want to see if you think this is reasonable, Richard. This is from Michael in Indiana. If the pictures coming from JPL from Mars in ten months will be doctored or might be doctored, the technology exists today in the hands of radio amateurs and others, satellite earth station owners, to aim their dishes at Mars and track its procession and record the signals on audio tape or hi-fi VCRs to feed into their computers for processing. All that's required is inside information on the frequencies used and the modulation schemes. And people with satellite dishes 12 foot or better, and I've got one of those, 12 and a half footer, could take them out of their polar, polar look, and point them at Mars, lock on Mars, and the signal, and do the recordings. What do you think?
+Well, I've got more insurance for you, and I want to see if you think this is reasonable, Richard. This is from Michael in Indiana. If the pictures coming from JPL from Mars in 10 months will be doctored or might be doctored, the technology exists today in the hands of radio amateurs and others, satellite earth station owners, to aim their dishes at Mars and track its procession and record the signals on audio tape or hi-fi VCRs to feed into their computers for processing. All that's required is inside information on the frequencies used and the modulation schemes. And people with satellite dishes 12 foot or better, and I've got one of those, 12 and a half footer, could take them out of their polar, polar look, and point them at Mars, lock on Mars, and the signal, and do the recordings. What do you think?
 
 [01:07:12] Richard C. Hoagland:  
 Well, I mean he's absolutely right up to the point that I'm going to mention next. Okay. Because you see, we have no guarantee that the signals coming from that spacecraft have not already been doctored,
@@ -1397,7 +1397,7 @@ He saw there were rocks where the targeting was aiming them.
 Right.
 
 [01:39:53] Richard C. Hoagland:  
-And you know, in that great American tradition, man over machine, he took control and moved out of the way and got it around the rocks and landed five miles long.
+And you know, in that great American tradition, man over machine, he took control and moved out of the way and got it around the rocks and landed 5 miles long.
 
 [01:40:01] Art Bell:  
 Right.

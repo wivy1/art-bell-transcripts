@@ -246,7 +246,7 @@ They kind of dragged that out. It was just a, you know, it's strange because Hol
 Wow!
 
 [00:22:50] Travis Walton:  
-Some guys said you know it threw me ten feet. Some thought it was twenty feet, but John said that my body fell like a sack of meat, like there were no bones in it. They said that no attempt to break my fall or anything to the point where I mean the violence was so powerful that they immediately started the agreement that killed him. So
+Some guys said you know it threw me 10 feet. Some thought it was 20 feet, but John said that my body fell like a sack of meat, like there were no bones in it. They said that no attempt to break my fall or anything to the point where I mean the violence was so powerful that they immediately started the agreement that killed him. So
 
 [00:23:19] Art Bell:  
 Yeah, they were convinced you were dead, and frankly, even from watching the movie, I can understand that they thought this thing had killed you. And of course, at that point, if the movie is accurate, they said, "Heck with this, we're getting out of here," and went tearing down some of the rest of that road as fast as they could go. That-

@@ -1139,7 +1139,7 @@ Yeah.
 You've been a middle person for me, and I really want to thank you because getting stuff something like this is actually kind of a burden.
 
 [01:26:17] Linda Moulton Howe (recording):  
-It is very difficult, Art, because you now are experiencing what for the last sixteen years trying to find anybody with very credible professional credentials who would be willing to look at physical tissue and samples in the unusual animal death was difficult, and now having to deal with artifacts that may have come from a craft from someplace else is also difficult. And we are still experiencing the same syndrome that these professionals ask for and must remain anonymous in order to protect their positions in their work.
+It is very difficult, Art, because you now are experiencing what for the last 16 years trying to find anybody with very credible professional credentials who would be willing to look at physical tissue and samples in the unusual animal death was difficult, and now having to deal with artifacts that may have come from a craft from someplace else is also difficult. And we are still experiencing the same syndrome that these professionals ask for and must remain anonymous in order to protect their positions in their work.
 
 [01:26:58] Art Bell (recording):  
 All right, how much can you? How much can you tell us about the scientist? He's well credentialed.
@@ -1199,7 +1199,7 @@ Usually, when we're building with aluminum in something, we are putting and addi
 Yes.
 
 [01:35:35] Linda Moulton Howe (recording):  
-Ten inches long and one and a half inches wide.
+10 inches long and one and a half inches wide.
 
 [01:35:37] Art Bell (recording):  
 That's right.

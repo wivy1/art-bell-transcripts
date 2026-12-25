@@ -3123,7 +3123,7 @@ So straight up to a speaker system.
 Yep. I'm. Well, it wasn't. It wasn't straight up. It was over and up.
 
 [01:50:24] Art Bell:  
-Over and up, but a total of twenty feet.
+Over and up, but a total of 20 feet.
 
 [01:50:27] Caller 44 (Rob):  
 Yep. The speaker system was about. Yeah, it was crazy. The speaker system was about five feet off the ground. So she was up and over.

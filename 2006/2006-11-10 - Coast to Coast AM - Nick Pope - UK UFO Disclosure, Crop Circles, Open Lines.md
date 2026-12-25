@@ -588,7 +588,7 @@ Well, you may be familiar. I'm sure you are with a former chief of the defence s
 Exactly. Exactly.
 
 [01:32:51] Nick Pope:  
-You know, even though he made that quote probably about ten years ago now, I don't think in many ways it's been bettered.
+You know, even though he made that quote probably about 10 years ago now, I don't think in many ways it's been bettered.
 
 [01:32:58] Art Bell:  
 No, and again, this brings us back to the international aspect of it. If there is an invasion, it's probably not going to be of just Great Britain or of the U.S. or of any other single country. It's going to be of the planet, and we have no planetary defense agreements that I'm aware of, and apparently that you're aware of either. So I can't even imagine how the world would begin responding to an actual invasion. It would be kind of a country by country. There would be no coordinated response at all.
@@ -894,7 +894,7 @@ Yeah, but who are we killing? We're not killing those people that are. While we'
 All right, many, many, many, many, many. And I wouldn't argue for it. I wouldn't argue that with you. Many have died.
 
 [01:54:11] Caller 7:  
-Exactly. So you can't go and say, "Well, I need to get rid of that one thousand terrorists, so I'm going to wipe out a hundred thousand people." It just doesn't make sense. It's not human.
+Exactly. So you can't go and say, "Well, I need to get rid of that one thousand terrorists, so I'm going to wipe out 100,000 people." It just doesn't make sense. It's not human.
 
 [01:54:23] Art Bell:  
 I don't think that we've taken that approach. I don't think that, in fact, in that we've made every effort to avoid collateral damage. Everybody knows in war you don't avoid collateral damage; it happens. But we've made every effort to do so.

@@ -1609,7 +1609,7 @@ Yeah.
 And full of Chinese ammunition. It was astounding to watch.
 
 [01:58:44] Jeffrey Nyquist:  
-Yeah, they were caught trying to smuggle in a large number into Oakland a couple years ago, and the thing is, it is suggestive that what the Chinese are doing is suggestive of what the Germans did in Norway, and that's why I am concerned because they are attempting to get access to American harbors. They've gotten access to the Panama Canal. They have mobilized this military. In fact, ten days after Jiang Zemin made this speech about nuclear, getting ready for nuclear war, China had all arms nuclear war exercises in which they targeted American troops in the Far East.
+Yeah, they were caught trying to smuggle in a large number into Oakland a couple years ago, and the thing is, it is suggestive that what the Chinese are doing is suggestive of what the Germans did in Norway, and that's why I am concerned because they are attempting to get access to American harbors. They've gotten access to the Panama Canal. They have mobilized this military. In fact, 10 days after Jiang Zemin made this speech about nuclear, getting ready for nuclear war, China had all arms nuclear war exercises in which they targeted American troops in the Far East.
 
 [01:59:27] Art Bell:  
 Before the bottom of the hour, Wildcard line, you're on the air with Jeff Nyquist. Hi.

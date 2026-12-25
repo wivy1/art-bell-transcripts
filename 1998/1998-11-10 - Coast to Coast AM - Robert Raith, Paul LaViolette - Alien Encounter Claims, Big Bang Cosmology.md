@@ -328,10 +328,10 @@ It's a thermal blanket.
 How tall was this creature?
 
 [00:31:33] Robert Raith:  
-Oh man, well I would say probably, oh, five feet.
+Oh man, well I would say probably, oh, 5 feet.
 
 [00:31:41] Art Bell:  
-About five feet tall.
+About 5 feet tall.
 
 [00:31:42] Robert Raith:  
 Yeah.

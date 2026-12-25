@@ -696,7 +696,7 @@ Sure. Sure.
 And in fact, when we signed NAFTA in '94, we reunited America with Mexico, so we became one once again. This pillar was taken to a place called Tula, in Mexico. Tula is a very powerful word for us. It's going to enable us to open up many of these myths. And indeed, what we find in the Mayan tradition, is the belief that their ancestors came from a Tula in the central point in heaven, which was their homeland. But that these people who came from Tula also lived in Mongolia previous to coming to Mexico.
 
 [00:54:52] Art Bell:  
-All right. Well, I'm going to be very pedestrian here and keep dragging you back down, to explain this to me. The king of terror, is coming. Now, it seems to me he who came two thousand years ago was an agent of the Son of God.
+All right. Well, I'm going to be very pedestrian here and keep dragging you back down, to explain this to me. The king of terror, is coming. Now, it seems to me he who came 2,000 years ago was an agent of the Son of God.
 
 [00:55:11] William Henry:  
 Right.

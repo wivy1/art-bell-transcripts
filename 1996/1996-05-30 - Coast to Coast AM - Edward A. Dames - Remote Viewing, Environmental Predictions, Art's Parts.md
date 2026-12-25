@@ -756,7 +756,7 @@ No, I think what's happening is you look at the black middle class, amount of do
 Well, it it is, but no thanks to liberalism.
 
 [01:31:21] Caller 8 (Charlie Liberal):  
-No, that's exactly thanks to liberalism because when you look at when you look at the professions that blacks have broken into in the last thirty years, especially the medical profession, I police officers. Those are due to those are due to a affirmative action, but they're also due to the fact that money has been thrown into the college sector where people can get loans.
+No, that's exactly thanks to liberalism because when you look at when you look at the professions that blacks have broken into in the last 30 years, especially the medical profession, I police officers. Those are due to those are due to a affirmative action, but they're also due to the fact that money has been thrown into the college sector where people can get loans.
 
 [01:31:41] Art Bell:  
 Charlie, in your in your mind, in your mind, Charlie, liberalism is compassion. Conservatism is racism, right?
@@ -1104,7 +1104,7 @@ Yeah, it's a hard call. There, you know, once you commit yourself, it's somethin
 Yeah.
 
 [02:10:49] Caller 15:  
-I mean, hey, we we like you out there. Hey, that five foot egg thing-that was a joke.
+I mean, hey, we we like you out there. Hey, that 5 foot egg thing-that was a joke.
 
 [02:10:54] Art Bell:  
 Well, you've got look. You know, in a lot of ways, I I admire. I have always been myself a practical joker.
@@ -1113,7 +1113,7 @@ Well, you've got look. You know, in a lot of ways, I I admire. I have always bee
 Yes.
 
 [02:11:04] Art Bell:  
-So I I kind of admire what they did. Know in a lot of ways, especially in getting the zoologists to agree to say yeah yeah yeah five foot egg.
+So I I kind of admire what they did. Know in a lot of ways, especially in getting the zoologists to agree to say yeah yeah yeah 5 foot egg.
 
 [02:11:13] Caller 15:  
 Yeah, and you know I you know like I said, I called you last. I worked night, so I just got off the swing shift. And yeah, that program with Lightning, Lightning Lynn, what what a program that was! I did miss the the guy tonight, the major.

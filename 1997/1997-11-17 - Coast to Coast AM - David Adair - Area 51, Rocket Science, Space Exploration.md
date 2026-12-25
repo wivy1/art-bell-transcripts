@@ -1166,10 +1166,10 @@ Both. Sometimes it was civilian clothes. Sometimes uniform. Sometimes they alter
 How big was this thing?
 
 [01:18:11] David Adair:  
-It's ten feet tall.
+It's 10 feet tall.
 
 [01:18:13] Art Bell:  
-Ten feet tall.
+10 feet tall.
 
 [01:18:14] David Adair:  
 Right. So that's the height from the floor to a basketball goal hoop.
@@ -1178,7 +1178,7 @@ Right. So that's the height from the floor to a basketball goal hoop.
 Yeah, that'd be about right, I guess.
 
 [01:18:21] David Adair:  
-Ten foot. So it was in- it was in my shop, and I was allowed to work on it all the time. So it became the only thing we had to do, though, or I had to agree to, was we had to stop letting the press in to photograph. Although I did get some neat- I was on the front page of Mount Vernon News, standing alongside of it.
+10 foot. So it was in- it was in my shop, and I was allowed to work on it all the time. So it became the only thing we had to do, though, or I had to agree to, was we had to stop letting the press in to photograph. Although I did get some neat- I was on the front page of Mount Vernon News, standing alongside of it.
 
 [01:18:41] Art Bell:  
 I take it you've got photographs of it.
@@ -1484,7 +1484,7 @@ Same little thing that that woman turns in her lipstick to make the lipstick go 
 Yep.
 
 [01:37:22] David Adair:  
-And but big boy, those big heavy threads have tremendous load bearing. These things were huge. They must have been ten, twelve feet in diameter, and dozens of them.
+And but big boy, those big heavy threads have tremendous load bearing. These things were huge. They must have been 10, 12 feet in diameter, and dozens of them.
 
 [01:37:33] Art Bell:  
 So down 200 feet you go, and what's there?
@@ -2900,7 +2900,7 @@ No, you'll get. Maybe I got confused a second. You'll get 90 seconds of free fal
 Right.
 
 [02:57:13] David Adair:  
-Right. And no, it no, that'd be at the edge of space. It's about. No, if I said that indeed, then I made an error. I've got unit of time and measurement there confused. Ninety seconds free fall.
+Right. And no, it no, that'd be at the edge of space. It's about. No, if I said that indeed, then I made an error. I've got unit of time and measurement there confused. 90 seconds free fall.
 
 [02:57:27] Caller 16:  
 I was just curious about that effect because I have performed maintenance on that very aircraft.

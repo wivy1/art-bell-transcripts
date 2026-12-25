@@ -35,7 +35,7 @@ There, Art. That was one of the most beautiful shows to work on. What they did w
 Yes.
 
 [00:04:59] John Kirby:  
-And set up a stage and the cameras, and it was a gorgeous sight because the background was the desert, and Larry had a desk right there, about five feet above, actually three feet above the desert.
+And set up a stage and the cameras, and it was a gorgeous sight because the background was the desert, and Larry had a desk right there, about 5 feet above, actually 3 feet above the desert.
 
 [00:05:09] Art Bell:  
 He looked cold.
@@ -770,10 +770,10 @@ Well, when I well, mother, I got up in the kitchen. There was a lot of debris on
 How much debris did you see?
 
 [01:10:59] Jesse Marcel Jr. (recording):  
-Well, enough to cover a eight by ten foot floor, and I think there's still more in the car that he had not brought in.
+Well, enough to cover a 8 by 10 foot floor, and I think there's still more in the car that he had not brought in.
 
 [01:11:07] John Kirby:  
-So obvious, a lot of debris, Art, and an eight by ten foot floor.
+So obvious, a lot of debris, Art, and an 8 by 10 foot floor.
 
 [01:11:11] Art Bell:  
 That is a lot of debris to have hauled home.
@@ -1013,7 +1013,7 @@ So you heard it, Art. He said I've been sworn to secrecy. I can't talk about it.
 I heard it. Yes. Yes, it was weak, but I heard it. All right. You've got one more. Very quickly.
 
 [01:25:03] John Kirby:  
-Got one more. Forty-four seconds. This is Thomas DuBose, the chief of staff of the Eighth Air Force. He's reported to General Ramey, and he was asked about the balloon being a cover story.
+Got one more. 44 seconds. This is Thomas DuBose, the chief of staff of the Eighth Air Force. He's reported to General Ramey, and he was asked about the balloon being a cover story.
 
 [01:25:11] Art Bell:  
 Yes.
@@ -1763,7 +1763,7 @@ All right, I'll do it.
 Okay.
 
 [02:18:19] Art Bell:  
-Thank you. I would probably make some changes in industry. I'm not the kind of environmentalist who thinks that we have to go back to living in caves or should, but I I would look at serious solutions with regard to industrial pollution, pollution of our waterways, and so forth and so on. And it is not possible to be environmentally concerned about the the state of our planet, and not look past what's going on in this country. In other words, it is a worldwide problem, and so I would look at that part of it too. I mean, the U.S. right now is one of the lesser offenders, frankly, except as with regard to automobile pollution, and in other parts of the world it is far worse. So I would begin looking at what could be done generally, but I think a first good step would be electric automobiles, which are just about viable, and then a source, of course, to generate electricity for them that is cleaner than we presently have, and that would go a very, very long way in changing the way we live and the environment we live in. So that's your answer. With regard to the gentleman who asked me about broadcasting, I've been doing this collectively for probably better than 30 years, about 30 years, something like that, with one hiatus. I began commercial broadcasting. I began as a ham at about 12 years old. I got my first commercial job when I was, let me think, when I was about sixteen or seventeen, at a little FM station in New Jersey. For many, many years, I worked up and down the dial as you hear in WKRP. Then I left radio for a period of time, and went to work as a microwave engineer, and did that for about six years. Then got sucked back into broadcasting about fourteen years ago, and began to be syndicated about four or five years ago. And how did I begin? I just hung around a radio station, and I drove people crazy until one day they said, "Hey, kid, you're on the air, or we're going to give you a try," or whatever it was. Actually, it was a guy who was sick. So that's how I did it. There are many avenues to get into broadcasting. It is a very competitive business, and you've got to be a driven man. Maniacal individual to pursue it, in my opinion. You've got to be in love with radio, and I am. And to what do I attribute the present success? I don't know. I tire of the question. I don't examine why this is working, and I am afraid that if I do so, it won't work anymore. So I don't do it.
+Thank you. I would probably make some changes in industry. I'm not the kind of environmentalist who thinks that we have to go back to living in caves or should, but I I would look at serious solutions with regard to industrial pollution, pollution of our waterways, and so forth and so on. And it is not possible to be environmentally concerned about the the state of our planet, and not look past what's going on in this country. In other words, it is a worldwide problem, and so I would look at that part of it too. I mean, the U.S. right now is one of the lesser offenders, frankly, except as with regard to automobile pollution, and in other parts of the world it is far worse. So I would begin looking at what could be done generally, but I think a first good step would be electric automobiles, which are just about viable, and then a source, of course, to generate electricity for them that is cleaner than we presently have, and that would go a very, very long way in changing the way we live and the environment we live in. So that's your answer. With regard to the gentleman who asked me about broadcasting, I've been doing this collectively for probably better than 30 years, about 30 years, something like that, with one hiatus. I began commercial broadcasting. I began as a ham at about 12 years old. I got my first commercial job when I was, let me think, when I was about sixteen or seventeen, at a little FM station in New Jersey. For many, many years, I worked up and down the dial as you hear in WKRP. Then I left radio for a period of time, and went to work as a microwave engineer, and did that for about six years. Then got sucked back into broadcasting about 14 years ago, and began to be syndicated about four or five years ago. And how did I begin? I just hung around a radio station, and I drove people crazy until one day they said, "Hey, kid, you're on the air, or we're going to give you a try," or whatever it was. Actually, it was a guy who was sick. So that's how I did it. There are many avenues to get into broadcasting. It is a very competitive business, and you've got to be a driven man. Maniacal individual to pursue it, in my opinion. You've got to be in love with radio, and I am. And to what do I attribute the present success? I don't know. I tire of the question. I don't examine why this is working, and I am afraid that if I do so, it won't work anymore. So I don't do it.
 
 [02:21:54] Art Bell:  
 East of the Rockies, you're on the air. Hi. Hello. Going once, going twice. Gone. West of the Rockies, you're on the air. Good morning.
@@ -2570,7 +2570,7 @@ Goes up there, goes down in, discovers a bunch of artifacts that he thought was 
 Right.
 
 [02:55:49] Caller 24:  
-Sent them to the Smithsonian. Nothing was ever said to me much about it, but if you look, I suppose on microfiche, you can get a copy of this up on the website. It's really interesting. Can read the whole thing, but it'd take me probably twenty minutes.
+Sent them to the Smithsonian. Nothing was ever said to me much about it, but if you look, I suppose on microfiche, you can get a copy of this up on the website. It's really interesting. Can read the whole thing, but it'd take me probably 20 minutes.
 
 [02:56:04] Art Bell:  
 All right. Thank you very much for the information. Of course, I am familiar with the monster in the Grand Canyon. Everybody knows about that. First time caller line, you're on the air. Hi.

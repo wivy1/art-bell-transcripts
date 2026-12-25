@@ -985,7 +985,7 @@ Well, either way, the problem is still incredible.
 Yeah. Oh, I know. I know.
 
 [01:02:07] Art Bell:  
-Incredible. Yes, and if you look at the North and South Pole, and you look at pictures ten years ago and pictures today, and you don't go, "Oh my God!" then you're blind.
+Incredible. Yes, and if you look at the North and South Pole, and you look at pictures 10 years ago and pictures today, and you don't go, "Oh my God!" then you're blind.
 
 [01:02:17] Claude Swanson:  
 Exactly.
@@ -2035,7 +2035,7 @@ Yeah, but a lot would.
 But a lot would. I agree. Yeah.
 
 [02:14:18] Art Bell:  
-I mean, if there was something, for example, on the level of 60 Minutes, or you know, some program like that, and they took ten people down there and they came back, CAT scanned, declared cured. Boy, I'll tell you, that would rip a hole in the force, doctor.
+I mean, if there was something, for example, on the level of 60 Minutes, or you know, some program like that, and they took 10 people down there and they came back, CAT scanned, declared cured. Boy, I'll tell you, that would rip a hole in the force, doctor.
 
 [02:14:35] Claude Swanson:  
 It would. It would be a wonderful experiment. There actually have been. There have been a lot of studies that have been done of energy healing, not with John of God, but with probably less powerful healers, but still statistically they're pretty overwhelming.

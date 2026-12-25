@@ -116,7 +116,7 @@ And you can do that by the proper containerization, and you do a lot of testing 
 Okay. And what do you do with this power? I mean, why are we?
 
 [00:11:25] Richard C. Hoagland:  
-There are all kinds of things we could do. We had in NASA, twenty, thirty, forty years ago, a nuclear power program, and it was basically brought to a halt. And you kind of look back and you say, why? Because to Mickey Mouse around the solar system with chemical rockets, we haven't really done anything new in space in the last forty years, really. I mean, there are all kinds of neat jazzy plans sitting on the shelves, and there were a lot of programs that were begun, a lot of R and D, a lot of money spent during-
+There are all kinds of things we could do. We had in NASA, twenty, thirty, forty years ago, a nuclear power program, and it was basically brought to a halt. And you kind of look back and you say, why? Because to Mickey Mouse around the solar system with chemical rockets, we haven't really done anything new in space in the last 40 years, really. I mean, there are all kinds of neat jazzy plans sitting on the shelves, and there were a lot of programs that were begun, a lot of R and D, a lot of money spent during-
 
 [00:11:56] Art Bell:  
 Right. I say again, Richard, what can we do with a nuclear power plant in space, what does that allow us to do?
@@ -254,7 +254,7 @@ But it's a down payment. It's the it's to get the program started to get it fund
 Why do you think? Why do you think it would be a secret mission? Why not a fully public mission?
 
 [00:19:08] Richard C. Hoagland:  
-Well, I was saying what the situation was ten years ago. What is going on now is that we don't yet have the carrot. In other words, in this current budget situation, you know, with the war and all that and other priorities, they can't come right out and say, "I don't think we're going to go to Mars with men and women." There has not been that key reason yet. That's where the Odyssey retargeting and prioritization of Cydonia comes in, because the way this is ultimately going to work, I think, and I think my colleagues would agree, is that you find something incredibly important on Mars, you got to send men and women to go find out about, but of course you wouldn't have any way to get there.
+Well, I was saying what the situation was 10 years ago. What is going on now is that we don't yet have the carrot. In other words, in this current budget situation, you know, with the war and all that and other priorities, they can't come right out and say, "I don't think we're going to go to Mars with men and women." There has not been that key reason yet. That's where the Odyssey retargeting and prioritization of Cydonia comes in, because the way this is ultimately going to work, I think, and I think my colleagues would agree, is that you find something incredibly important on Mars, you got to send men and women to go find out about, but of course you wouldn't have any way to get there.
 
 [00:19:47] Art Bell:  
 That Richard, that's the only way we're going to go to Mars. If they announce some major discovery that just fires up humanity, and by God, we've got to know about it, it's going to have to be something like signs of a prior civilization.
@@ -404,7 +404,7 @@ See, I don't think it's an either or. I think it's a both.
 That they do want a Mars mission, but they want particle beam weapons, and they, you know, space-based lasers.
 
 [00:27:03] Richard C. Hoagland:  
-Well, but you know, the military has basically been hand in glove with NASA from you know the get-go, at least the last ten years, and we know from this current administrator's statements, Sean O'Keefe, he wants a closer relationship with the DOD and NASA. When I was on your show years ago debating our good friend Ed Mitchell.
+Well, but you know, the military has basically been hand in glove with NASA from you know the get-go, at least the last 10 years, and we know from this current administrator's statements, Sean O'Keefe, he wants a closer relationship with the DOD and NASA. When I was on your show years ago debating our good friend Ed Mitchell.
 
 [00:27:23] Art Bell:  
 Yes.

@@ -1162,7 +1162,7 @@ Yeah, yeah, with the group. Let's see, they had a special on Discovery Channel a
 Yes.
 
 [01:22:50] Caller 19:  
-And what boggled my mind was they did about twenty minutes of the scientific rocket itself. They went sidetracked on all these clips from all these amusing movies in the past about Mars invasions. Yeah. They even went as far as to show the office in London that has take bets on intelligent life.
+And what boggled my mind was they did about 20 minutes of the scientific rocket itself. They went sidetracked on all these clips from all these amusing movies in the past about Mars invasions. Yeah. They even went as far as to show the office in London that has take bets on intelligent life.
 
 [01:23:10] Art Bell:  
 Takes bets.
@@ -1827,7 +1827,7 @@ In Calgary, huh?
 Calgary, Alberta. Yeah, I'm catching you on the KGA station. That's Spokane.
 
 [02:02:08] Art Bell:  
-Well, you know what? You know what? You're about to be able to catch me in about ten minutes on CHQR.
+Well, you know what? You know what? You're about to be able to catch me in about 10 minutes on CHQR.
 
 [02:02:15] Caller 28 (Roper):  
 Well, that's when it comes on, eh? That's
@@ -2202,7 +2202,7 @@ That's in D.C.
 Yes, sir.
 
 [02:21:02] Caller 34 (Art):  
-Well, it's ten miles from where she is.
+Well, it's 10 miles from where she is.
 
 [02:21:04] Art Bell:  
 Well, and I'd say no problem.

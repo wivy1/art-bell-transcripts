@@ -3484,7 +3484,7 @@ Why is that?
 It's not going to be a good idea when they do.
 
 [02:47:27] Caller 49 (Kevin):  
-What would you think of my opinion? I tell you, if I saw the Nick Berg video ten years ago, before my son was born, I would think twice before I had a child.
+What would you think of my opinion? I tell you, if I saw the Nick Berg video 10 years ago, before my son was born, I would think twice before I had a child.
 
 [02:47:38] Art Bell:  
 Indeed. Thank you very much.

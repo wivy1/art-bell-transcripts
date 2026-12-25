@@ -2654,7 +2654,7 @@ Thank you.
 And here is this young lady with this incredible story, and we didn't have time to finish up. I and I don't know how you finish up with this kind of a story.
 
 [03:02:55] Caller 25 (Elaine):  
-Well, like I was telling you, my son just- he- within ten hours he was dead, and the doctor said it was Waterhouse-Friderichsen syndrome. Now I've never heard of that since, or I never heard of it before. And then my next daughter, her boyfriend hung her.
+Well, like I was telling you, my son just- he- within 10 hours he was dead, and the doctor said it was Waterhouse-Friderichsen syndrome. Now I've never heard of that since, or I never heard of it before. And then my next daughter, her boyfriend hung her.
 
 [03:03:14] Art Bell:  
 Good God! I imagine then that you attribute all this to-

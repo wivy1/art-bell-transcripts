@@ -2461,7 +2461,7 @@ What we were talking about. He's actually with me tonight.
 Oh, I see.
 
 [01:49:51] Caller 27:  
-He's standing like you know, eight feet away from me.
+He's standing like you know, 8 feet away from me.
 
 [01:49:55] Art Bell:  
 Well, and we

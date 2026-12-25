@@ -994,7 +994,7 @@ I've been listening to this, and I'd like to ask him just a few quick questions,
 Okay.
 
 [01:27:41] Caller 13 (Ken):  
-The first one is, let me ask you, Robert. do you believe that Caesar crossed the Rubicon? Do you believe that Alexander the Great conquered most of known world?
+The first one is, let me ask you, Robert. Do you believe that Caesar crossed the Rubicon? Do you believe that Alexander the Great conquered most of known world?
 
 [01:27:56] Robert Morning Sky:  
 Do I believe that? Yeah.

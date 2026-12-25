@@ -353,7 +353,7 @@ And I said, "What are you talking about?"
 Right.
 
 [00:25:22] Ted Randall:  
-He said, "Well, I have I've got some beagles." He said, "I love beagles." He said, "I've always kept beagles," and he said, "I had some beagles," and he said, "You know, they'll run off on you sometimes. They get to chasing after something, and of course, I don't know that much about beagles. But he said his got away one day. A friend of his had called him and told him that he had seen the dogs, or one or two of the dogs, out by the nuclear plant cooling tower. And so he decided to go investigate. So he went out, and he said he got out there, and he struck, and hopped over the fence because he said he could hear the dogs out in the thicket. Within a few minutes, there was a helicopter overhead, and he told me thirty people on the ground, ushering him off the property. And basically, from the way he talked, they were not real nice. He even told me he had to take a nitro tablet when he got back in his truck. He was so upset by the thing, and he just basically had called me to tell me the story because we were joking because we had had other people calling up and saying things like, they would hear a strange humming sound at night, and it would be followed by or during this time, there would be unmarked black helicopters that would be going to and from the site, C-130 transport planes going to and from the nuclear site.
+He said, "Well, I have I've got some beagles." He said, "I love beagles." He said, "I've always kept beagles," and he said, "I had some beagles," and he said, "You know, they'll run off on you sometimes. They get to chasing after something, and of course, I don't know that much about beagles. But he said his got away one day. A friend of his had called him and told him that he had seen the dogs, or one or two of the dogs, out by the nuclear plant cooling tower. And so he decided to go investigate. So he went out, and he said he got out there, and he struck, and hopped over the fence because he said he could hear the dogs out in the thicket. Within a few minutes, there was a helicopter overhead, and he told me 30 people on the ground, ushering him off the property. And basically, from the way he talked, they were not real nice. He even told me he had to take a nitro tablet when he got back in his truck. He was so upset by the thing, and he just basically had called me to tell me the story because we were joking because we had had other people calling up and saying things like, they would hear a strange humming sound at night, and it would be followed by or during this time, there would be unmarked black helicopters that would be going to and from the site, C-130 transport planes going to and from the nuclear site.
 
 [00:26:46] Art Bell:  
 Really?
@@ -464,7 +464,7 @@ Had some property. Yeah.
 How many acres of property were there?
 
 [00:33:11] Dave (recording):  
-It was about ten acres.
+It was about 10 acres.
 
 [00:33:13] Ted Randall (recording):  
 And about how far were you located from the nuclear power site?
@@ -607,7 +607,7 @@ Yeah.
 What do you know about that particular incident?
 
 [00:43:10] Colm A. Kelleher:  
-Well, over the last twelve months, we've had a few calls, mostly late night calls, from people who have seen different formations of lights over the Luxor Hotel and from the Strip. People calling in on their cell phones. There are some parallels with the alleged lights in Phoenix, but we haven't been able to go further than just getting the descriptions from the people because nobody has shot really good video footage.
+Well, over the last 12 months, we've had a few calls, mostly late night calls, from people who have seen different formations of lights over the Luxor Hotel and from the Strip. People calling in on their cell phones. There are some parallels with the alleged lights in Phoenix, but we haven't been able to go further than just getting the descriptions from the people because nobody has shot really good video footage.
 
 [00:43:44] Art Bell:  
 Would you compare the two sightings though favorably? Would you say it was the same sort of thing with the sightings in Phoenix?
@@ -876,7 +876,7 @@ Well, we were very impressed, as I mentioned, at that meeting in Washington, whe
 Well, I was about to ask, what was the what do you imagine the FAA attitude if you had any private conversations with the people there about the fact that, well, my gosh, not only are there incredible sightings, but in Mexico near Mexico City, as I'm sure you're aware, there have actually been collisions with UFOs. So it would be it seems to me, if nothing else, a matter of straight out air safety to be trying to figure out what's going on here.
 
 [01:05:58] Colm A. Kelleher:  
-That's exactly right. Now the air safety issue has not come up on the radar screen, excuse the pun, in the United States to the same extent as South America. We know that, for example, in addition to Mexico, the Chilean Air Force and airlines in the past couple of decades have had a couple of near misses, and that has prompted the Chilean government to take UFOs extremely seriously. They formed an organization called CEFAA, and we our organization's in touch with CEFAA for that reason. There's a big air safety issue in our opinion with the multiple low flying triangular aircraft that have been seen and documented over the United States airspace in the last ten years, and that's one of the features that we've really focused on in the last year or year and a half since our hotline opened. We've had over a hundred, between a hundred and one hundred fifty calls reports of extremely low flying triangular objects. We think that the kinds of altitudes that are being reported by with these triangular craft are unsafe, and they may constitute a safety hazard.
+That's exactly right. Now the air safety issue has not come up on the radar screen, excuse the pun, in the United States to the same extent as South America. We know that, for example, in addition to Mexico, the Chilean Air Force and airlines in the past couple of decades have had a couple of near misses, and that has prompted the Chilean government to take UFOs extremely seriously. They formed an organization called CEFAA, and we our organization's in touch with CEFAA for that reason. There's a big air safety issue in our opinion with the multiple low flying triangular aircraft that have been seen and documented over the United States airspace in the last 10 years, and that's one of the features that we've really focused on in the last year or year and a half since our hotline opened. We've had over a hundred, between a hundred and one hundred fifty calls reports of extremely low flying triangular objects. We think that the kinds of altitudes that are being reported by with these triangular craft are unsafe, and they may constitute a safety hazard.
 
 [01:07:19] Art Bell:  
 Well, the one that came over my wife and myself was one hundred and fifty feet or so in the air. That was really low, and I-
@@ -983,7 +983,7 @@ Well, it's been pretty busy in the last few weeks, and it seems to be escalating
 Okay.
 
 [01:17:43] Colm A. Kelleher:  
-About ten days ago, we got a call from a police officer who had been on vacation with three other law enforcement officers. He was up in Voyageur National Park. That's located in northern Minnesota. It's way up by Lake Superior. In fact, it's about the most northern part of the United States. Next up is Canada, and so there were four vacationing law enforcement officers. About 1 a.m., one of them woke up, and this was about 10 days ago to see a very bright object in the sky, and they assumed it was either a very large planet or something, and then it started to move. And you know, we really solicit testimony from law enforcement officers because we think they're very good, well-trained observers. I wanted to play you a short segment of what one of the officers had mentioned to us. It was between this began around 12:15 to 12:30 in the morning, and this was about 10 days ago, in northern Minnesota.
+About 10 days ago, we got a call from a police officer who had been on vacation with three other law enforcement officers. He was up in Voyageur National Park. That's located in northern Minnesota. It's way up by Lake Superior. In fact, it's about the most northern part of the United States. Next up is Canada, and so there were four vacationing law enforcement officers. About 1 a.m., one of them woke up, and this was about 10 days ago to see a very bright object in the sky, and they assumed it was either a very large planet or something, and then it started to move. And you know, we really solicit testimony from law enforcement officers because we think they're very good, well-trained observers. I wanted to play you a short segment of what one of the officers had mentioned to us. It was between this began around 12:15 to 12:30 in the morning, and this was about 10 days ago, in northern Minnesota.
 
 [01:18:52] Art Bell:  
 All right.
@@ -1150,7 +1150,7 @@ Gotcha. All right, hold on, Colm. Colm Kelleher is my guest from NIDS. I'm Art B
 Once again, NIDS Colm Kelleher. Colm, you mentioned something earlier in the hour about animal mutilations.
 
 [01:36:29] Colm A. Kelleher:  
-Yeah, that's the third major arm that we focus on at NIDS, and I'm sure your listeners are more than familiar with the specifics of animal mutilations. But it goes, as you know, it goes comes and goes in waves, but right now we're dealing with a case that happened in the last ten days in Montana, and we've been in touch with law enforcement officers in Montana for quite some time. But one of the problems that we've been having is that a lot of the ranchers are very reluctant to report these mutilations. So we get, we're pretty sure we get maybe only 10% of mutilations that happen.
+Yeah, that's the third major arm that we focus on at NIDS, and I'm sure your listeners are more than familiar with the specifics of animal mutilations. But it goes, as you know, it goes comes and goes in waves, but right now we're dealing with a case that happened in the last 10 days in Montana, and we've been in touch with law enforcement officers in Montana for quite some time. But one of the problems that we've been having is that a lot of the ranchers are very reluctant to report these mutilations. So we get, we're pretty sure we get maybe only 10% of mutilations that happen.
 
 [01:37:16] Art Bell:  
 Why are they reluctant?
@@ -1162,7 +1162,7 @@ A whole variety of reasons, including fear of what the neighbors will think. If 
 Oh well, that'll slow you down, all right.
 
 [01:37:57] Colm A. Kelleher:  
-That really is an economic deterrent for sure, and we've had actual cases where that has happened, where banks have come in and said, "Okay, guys, you're not up to it." But we got an interesting case in about in the last ten days, and this was an animal that was seen very, very healthy on the Monday, and was found on the Wednesday, Wednesday morning. It had very briefly, and I'm looking at a photograph right now. It's a large part of its jaw, the flesh around the jaw had been removed, exposing what looks like very, very clean bone. And the cut around the there's a circular, oval cut extending from the nose all the way up to just below the eye, and then down to below the lower jaw, and all of that is missing.
+That really is an economic deterrent for sure, and we've had actual cases where that has happened, where banks have come in and said, "Okay, guys, you're not up to it." But we got an interesting case in about in the last 10 days, and this was an animal that was seen very, very healthy on the Monday, and was found on the Wednesday, Wednesday morning. It had very briefly, and I'm looking at a photograph right now. It's a large part of its jaw, the flesh around the jaw had been removed, exposing what looks like very, very clean bone. And the cut around the there's a circular, oval cut extending from the nose all the way up to just below the eye, and then down to below the lower jaw, and all of that is missing.
 
 [01:38:59] Art Bell:  
 Sounds like what my dentist wants to do to me.
@@ -1180,7 +1180,7 @@ Yeah, and the left eye as well is missing as well as the eyelid. And according t
 That's where I was going next. Any idea of what sort of instrument was used to remove all this?
 
 [01:39:59] Colm A. Kelleher:  
-What we're going to what we're in the middle of doing actually is making sure that we can get these skin samples or hide samples to a good forensic pathologist so that they can look under a low power microscope and determine what kind of cutting instrument. But according to the anecdote or the testimony from the rancher and the law enforcement officer, the cut was sharper than any knife that these guys could come up with because they tried cutting a bit of hide from the same animal, and they couldn't mimic the kinds of sharpness that was seen on the animal. These guys are pretty shaken by this because they have never had anything like this on their ranch before. There was a case, a similar case, ten days previously, about four miles away. We missed that case because the guy just didn't want to report it, and we know that that area in Montana in the 1970s had dozens and dozens of animal mutilations because we documented that separately through another law enforcement guy that we've been working with up in Montana. We know that the animal mutilation phenomenon is continuing. We know that it's pervasive, but we also know that, as I mentioned, we're only hearing about a 10% of what's actually happening.
+What we're going to what we're in the middle of doing actually is making sure that we can get these skin samples or hide samples to a good forensic pathologist so that they can look under a low power microscope and determine what kind of cutting instrument. But according to the anecdote or the testimony from the rancher and the law enforcement officer, the cut was sharper than any knife that these guys could come up with because they tried cutting a bit of hide from the same animal, and they couldn't mimic the kinds of sharpness that was seen on the animal. These guys are pretty shaken by this because they have never had anything like this on their ranch before. There was a case, a similar case, 10 days previously, about four miles away. We missed that case because the guy just didn't want to report it, and we know that that area in Montana in the 1970s had dozens and dozens of animal mutilations because we documented that separately through another law enforcement guy that we've been working with up in Montana. We know that the animal mutilation phenomenon is continuing. We know that it's pervasive, but we also know that, as I mentioned, we're only hearing about a 10% of what's actually happening.
 
 [01:41:31] Art Bell:  
 I've just got a million questions about this. How possible is it to rule out devil worshippers, that sort of thing?
@@ -1626,7 +1626,7 @@ Well, I don't know that it means anything, but in words, I went ahead and you kn
 Huh. Oh well, I don't know. It just may be.
 
 [02:30:21] Caller 6 (Richard):  
-If anybody looks toward the eastern sky at about forty degrees above the horizon, and you find Venus and everything, and you know, hopefully you'll witness the same. It's worth a look.
+If anybody looks toward the eastern sky at about 40 degrees above the horizon, and you find Venus and everything, and you know, hopefully you'll witness the same. It's worth a look.
 
 [02:30:33] Art Bell:  
 I'll take a look. At about what time?

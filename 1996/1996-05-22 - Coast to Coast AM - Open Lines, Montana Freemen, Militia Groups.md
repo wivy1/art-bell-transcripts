@@ -912,7 +912,7 @@ Okay. And this was a statement: " The poorest man may, in his cottage, bid defia
 God helps those who help themselves too, and people who help themselves establish a system of rules so that chaos does not abound, and and that our personal safety and our the integrity of this country does not be compromised. The way the three men will surely compromise it if this president holds true and other people follow their their lead backwards into chaos.
 
 [01:13:24] Art Bell:  
-All right, gentlemen, that'll have to be the last word. I hope you both thought it was fair. Thank you both. Thank you. All right. Good night. There you had it. I thought that was a pretty good debate, and you may wish to comment on what you drew from it. At this hour, the word is there is a convoy that has reached the Freeman location near Jordan. We don't know what's in it. The Freemans are flying the flag upside down. Indications are something is apparently about to happen. The last word is there are two children. There is a woman inside, if not more. There are ten people that are unaccounted for in the sense that none of the negotiators have been able to talk with them, leading to speculation they're being held against their will. That's the situation. You heard the debate. I think that guy kind of represented what the freemen are saying, and you may react as you will. West of the Rockies, you're on the air. Hello.
+All right, gentlemen, that'll have to be the last word. I hope you both thought it was fair. Thank you both. Thank you. All right. Good night. There you had it. I thought that was a pretty good debate, and you may wish to comment on what you drew from it. At this hour, the word is there is a convoy that has reached the Freeman location near Jordan. We don't know what's in it. The Freemans are flying the flag upside down. Indications are something is apparently about to happen. The last word is there are two children. There is a woman inside, if not more. There are 10 people that are unaccounted for in the sense that none of the negotiators have been able to talk with them, leading to speculation they're being held against their will. That's the situation. You heard the debate. I think that guy kind of represented what the freemen are saying, and you may react as you will. West of the Rockies, you're on the air. Hello.
 
 [01:14:24] Caller 10 (Charlie):  
 Hey Art, how you doing?
@@ -2104,7 +2104,7 @@ You mean talk out?
 Yeah, because they're not able to converse like I think you try to get into them. So
 
 [02:20:49] Art Bell:  
-yeah. By the way, I still hold that forum open. Yeah, I know. I don't know that it would violate their rights, sir. There are nine federal warrants issued for people inside right now. There are thought to be about twenty-two people inside, including at least one woman, if not more, and children. Does it violate their rights that the FBI cut off their phones and allow the? I believe is the case. Allow them only to talk with the FBI, does it violate their rights under these circumstances? I don't think so. Does it violate their rights to cut off their electricity or water? I don't think so. I think these would be prudent steps in trying to bring this to some sort of resolution, other than a violent one. So it is reasonable to me they would do that. What about you? I don't want to see this end violently. It's the last thing I want. And if it is to end violently, if if this is some sort of prophecy that they are going to cause to come true. Then before they do that, they should let the children out. West of the Rockies, you're on the air.
+yeah. By the way, I still hold that forum open. Yeah, I know. I don't know that it would violate their rights, sir. There are nine federal warrants issued for people inside right now. There are thought to be about 22 people inside, including at least one woman, if not more, and children. Does it violate their rights that the FBI cut off their phones and allow the? I believe is the case. Allow them only to talk with the FBI, does it violate their rights under these circumstances? I don't think so. Does it violate their rights to cut off their electricity or water? I don't think so. I think these would be prudent steps in trying to bring this to some sort of resolution, other than a violent one. So it is reasonable to me they would do that. What about you? I don't want to see this end violently. It's the last thing I want. And if it is to end violently, if if this is some sort of prophecy that they are going to cause to come true. Then before they do that, they should let the children out. West of the Rockies, you're on the air.
 
 [02:22:17] Caller 32 (Mark):  
 Hi, Art. This is Mark in Palos Verdes, California.
@@ -2544,7 +2544,7 @@ And then I took another precaution before I took a position on this one way or t
 Of course.
 
 [02:43:05] Art Bell:  
-So for two solid days, I'm sure you heard it if you're a listener. I open the lines to Montana and specifically to that area, and I took calls, call after call after call after call. So the whole nation. could hear what the people in Montana.
+So for two solid days, I'm sure you heard it if you're a listener. I open the lines to Montana and specifically to that area, and I took calls, call after call after call after call. So the whole nation could hear what the people in Montana.
 
 [02:43:20] Caller 38 (Andrew):  
 Have you traveled much up there?
@@ -2948,7 +2948,7 @@ Ah, yes, sir.
 And about what do with them, I don't particularly know what we should do with them. But basically, your idea of just shutting everything off-I feel that what happens to those kids and women that are in there, because it seems like they're all together on this-I'm sure that they could pretty much leave anytime they choose.
 
 [03:12:25] Art Bell:  
-Well, no, there is not that indication. There's indication of the contrary, as a matter of fact. Bo Gritz, who went in, clearly said that he thought there were a number of people now being held against their will. State Senator Duke said there were at least ten people who none of the negotiators, FBI, or the mediators, nobody's been able to see or talk to. Bo Gritz felt they were being held against their will.
+Well, no, there is not that indication. There's indication of the contrary, as a matter of fact. Bo Gritz, who went in, clearly said that he thought there were a number of people now being held against their will. State Senator Duke said there were at least 10 people who none of the negotiators, FBI, or the mediators, nobody's been able to see or talk to. Bo Gritz felt they were being held against their will.
 
 [03:12:54] Caller 45:  
 So if if everything goes down to it, people are going to die.

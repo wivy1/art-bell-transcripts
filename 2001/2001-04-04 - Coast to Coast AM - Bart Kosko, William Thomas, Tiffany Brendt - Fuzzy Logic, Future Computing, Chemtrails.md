@@ -1829,7 +1829,7 @@ But when the ship is going in a certain direction, like the ship of state has be
 But you're not dying off. You're going to freeze yourself.
 
 [01:53:39] Bart Kosko:  
-I am going to right. But I'm talking about the current power structures. And I want to stress also for the listener, Art, how easy it is to do this, and how only a thousand people have done this. This is not a big deal financially if you amortize it out, paying a little bit each month for an insurance contract. How big a deal is that as a kind of backup?
+I am going to right. But I'm talking about the current power structures. And I want to stress also for the listener, Art, how easy it is to do this, and how only 1,000 people have done this. This is not a big deal financially if you amortize it out, paying a little bit each month for an insurance contract. How big a deal is that as a kind of backup?
 
 [01:53:57] Art Bell:  
 Now let's try a little. Let me ask you a question about this. All right, let us say in the next oh 30 or 40 years, you're close to death and you're frozen. You manage to get by the barriers and you're frozen pretty instantly, and you've got good prospects of being revived. As you look technologically into the future, one when do you think, professor, that you will likely wake up?
@@ -2360,7 +2360,7 @@ Well, I think that I have a motto for this sort of thing: is that an infinitesim
 An old woman.
 
 [02:33:54] Caller 4:  
-An old woman who is basically our grandmother figure. There'll be about forty people left on the planet. The whole planet is conscious. Everyone's uploaded. Only the whole planet is conscious with one intelligence, a vast, almost omniscient consciousness as far as the planet's concerned, and yet it was extremely sad because it knew something was missing. So that's all I have to say.
+An old woman who is basically our grandmother figure. There'll be about 40 people left on the planet. The whole planet is conscious. Everyone's uploaded. Only the whole planet is conscious with one intelligence, a vast, almost omniscient consciousness as far as the planet's concerned, and yet it was extremely sad because it knew something was missing. So that's all I have to say.
 
 [02:34:17] Art Bell:  
 All right. Well, I appreciate that, and I'm sure the old woman does too. Scientists are really lousy at selling books, so I'm going to take time here, and we're going to sell your book. It's Heaven in a Chip. Now, I presume it's available nationwide.

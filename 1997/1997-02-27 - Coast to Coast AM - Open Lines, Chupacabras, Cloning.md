@@ -1357,7 +1357,7 @@ Creve Coeur.
 Where is that?
 
 [01:40:59] Caller 21 (Mike):  
-That's just about five miles from Pekin, Illinois.
+That's just about 5 miles from Pekin, Illinois.
 
 [01:41:02] Art Bell:  
 Oh, okay.
@@ -1591,7 +1591,7 @@ Ten minute trials and fifteen minute hangings.
 Yes, we would just eliminate the, you know, all the lawyers and everything. Get them. Get rid of them.
 
 [01:47:09] Art Bell:  
-You imagine the Simpson trial in ten minutes? That would have been cool.
+You imagine the Simpson trial in 10 minutes? That would have been cool.
 
 [01:47:12] Caller 31:  
 Well, you know, that's the problem. You got these guys who get convicted or get arrested, and then they don't even go to trial for months or even years.
@@ -3200,7 +3200,7 @@ And you know, you should have asked Mel if he ever shoved a '52 Chevy down a hol
 I know. I've had a lot of faxes about that.
 
 [02:49:48] Caller 69:  
-But one thing I've been thinking about is that movie Asteroid. I was actually disappointed throughout. After about first ten minutes of the show.
+But one thing I've been thinking about is that movie Asteroid. I was actually disappointed throughout. After about first 10 minutes of the show.
 
 [02:49:57] Art Bell:  
 Oh, the first part of it was great.

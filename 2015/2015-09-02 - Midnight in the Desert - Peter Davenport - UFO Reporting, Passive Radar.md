@@ -767,7 +767,7 @@ And it was almost exactly to the minute, if not the second, that President Clint
 But of course, yes.
 
 [01:40:55] Peter Davenport:  
-And my suspicion is either President Clinton was injured, and it was because he was being raced through a darkened house where he'd never been before, and he caught as he tripped on a stair, he caught his knee on a nail post, or something like that. If in fact he was injured, alternatively. He may not have been injured at all. This was all a ruse created by the White House in order to keep the journalists off putting two and two together, trying to link the sudden movement of the President of the United States at exactly the same time that the U.S. Air Force had declared a DEFCON three in response to the Phoenix Lights event. And if anybody would like to see evidence, I was born in Missouri, art sixty-seven years ago. The Show Me State. I like evidence as a result of my birthright.
+And my suspicion is either President Clinton was injured, and it was because he was being raced through a darkened house where he'd never been before, and he caught as he tripped on a stair, he caught his knee on a nail post, or something like that. If in fact he was injured, alternatively. He may not have been injured at all. This was all a ruse created by the White House in order to keep the journalists off putting two and two together, trying to link the sudden movement of the President of the United States at exactly the same time that the U.S. Air Force had declared a DEFCON three in response to the Phoenix Lights event. And if anybody would like to see evidence, I was born in Missouri, art 67 years ago. The Show Me State. I like evidence as a result of my birthright.
 
 [01:41:48] Art Bell:  
 Sure.

@@ -284,7 +284,7 @@ Well, it's a great question. If we're going to view the thing three-dimensionall
 I don't have a clue.
 
 [00:45:28] Boris Said:  
-That's right. So to assume first of all, I think it's wrong to assume that the first pyramids were in Egypt, because we don't know where the first pyramids were. I mean, there's one in China that's now destroyed down to I guess to within ten feet of the ground. It's supposed to be a mile on a side.
+That's right. So to assume first of all, I think it's wrong to assume that the first pyramids were in Egypt, because we don't know where the first pyramids were. I mean, there's one in China that's now destroyed down to I guess to within 10 feet of the ground. It's supposed to be a mile on a side.
 
 [00:45:45] Art Bell:  
 Who? Which they date to when?
@@ -665,7 +665,7 @@ And as far as I was concerned, that was All the proof I needed, and I went to Do
 Wouldn't you be worried that Doctor Hawass would come down there and look at the digging, albeit minor, that you had done and flip out?
 
 [01:11:08] Boris Said:  
-Well, we actually sort of covered it over. I mean, the digging we did was not more than three or four inches. I mean, we really didn't do anything. We just cleaned off the lid.
+Well, we actually sort of covered it over. I mean, the digging we did was not more than 3 or 4 inches. I mean, we really didn't do anything. We just cleaned off the lid.
 
 [01:11:16] Art Bell:  
 Uh-huh.
@@ -923,7 +923,7 @@ Uh huh. Well, okay. I got to tell you that Dr. Hawass has never given me an idea
 All right.
 
 [01:37:29] Boris Said:  
-And I next week going to be editing together a 45-minute documentary, which will not be a network documentary. We're going to make it do it with Hi8 and digital footage, and it will not be a network quality show. You know, Charlton Heston is not going to be the narrator. It'll be professional voice, and it will basically be a summary of what I've learned in Egypt in the last two years of this expedition, with a little of the stuff from the West expedition. And what I'm trying to do is I'm trying to raise the money to carry this project on. I'm trying to raise the money to go back and reshoot some of this footage professionally, and somehow get this thing on the air in spite of Doctor Schor and his minions. And what I'm hoping to be able to do is make this tape available. I'd like to make it available to your listeners. Basically, for a donation, we have a we have an expense, a cost, a shipping and handling and production cost that runs to about $9. I mean, it will cost me about nine bucks of tape to make the tape, duplicate it, and get it shipped out. So any, and I repeat, any donation in excess of that anybody cares to make would go to a wonderful cause, and I will be sending out these tapes within thirty days.
+And I next week going to be editing together a 45-minute documentary, which will not be a network documentary. We're going to make it do it with Hi8 and digital footage, and it will not be a network quality show. You know, Charlton Heston is not going to be the narrator. It'll be professional voice, and it will basically be a summary of what I've learned in Egypt in the last two years of this expedition, with a little of the stuff from the West expedition. And what I'm trying to do is I'm trying to raise the money to carry this project on. I'm trying to raise the money to go back and reshoot some of this footage professionally, and somehow get this thing on the air in spite of Doctor Schor and his minions. And what I'm hoping to be able to do is make this tape available. I'd like to make it available to your listeners. Basically, for a donation, we have a we have an expense, a cost, a shipping and handling and production cost that runs to about $9. I mean, it will cost me about nine bucks of tape to make the tape, duplicate it, and get it shipped out. So any, and I repeat, any donation in excess of that anybody cares to make would go to a wonderful cause, and I will be sending out these tapes within 30 days.
 
 [01:38:46] Art Bell:  
 All right, we will tell people how to get involved with that in a moment. Stand by, it's the bottom of the hour. We'll be right back. Boris Said is my guest, telling you now what he has been unable to tell you for two years. All about the pyramids, Boris Said. Right back.
@@ -1355,7 +1355,7 @@ It was a scandal.
 Yeah.
 
 [02:12:04] Boris Said:  
-Now, my what I feel is this: that if in fact there was a Hall of Records, if I were the Egyptian government, and some guy with a seismograph had turned up a room fifteen feet or thirty feet below the surface,
+Now, my what I feel is this: that if in fact there was a Hall of Records, if I were the Egyptian government, and some guy with a seismograph had turned up a room 15 feet or 30 feet below the surface,
 
 [02:12:16] Art Bell:  
 Right,
@@ -2279,7 +2279,7 @@ Yes, exactly. When you get Michio on, ask him to tell you the story of the carp.
 Carp?
 
 [02:53:27] Boris Said:  
-He tells a wonderful story about being a little boy of nine and taking a carp out of a shallow pool and wondering what the carp said to his friends when he put it back, having discovered the third dimension. Since the pool was only six inches deep or something, and the carp basically was in a two-dimensional world.
+He tells a wonderful story about being a little boy of nine and taking a carp out of a shallow pool and wondering what the carp said to his friends when he put it back, having discovered the third dimension. Since the pool was only 6 inches deep or something, and the carp basically was in a two-dimensional world.
 
 [02:53:44] Art Bell:  
 And plucked from it momentarily...

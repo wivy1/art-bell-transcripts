@@ -605,7 +605,7 @@ Well, considering when he first came in, he said this is Ginger, and I didn't se
 99%. All right. Then once again, what is depicted in the? I don't know the underground video that you have there that you managed to.
 
 [01:03:41] Robert Steensen:  
-The video. It's just a small little conference hall with about maybe thirty people in it. He comes in and he goes up on a podium, which is elevated, maybe about five feet up a ramp. He travels up a ramp.
+The video. It's just a small little conference hall with about maybe 30 people in it. He comes in and he goes up on a podium, which is elevated, maybe about five feet up a ramp. He travels up a ramp.
 
 [01:03:51] Art Bell:  
 So you had a secret video camera then?

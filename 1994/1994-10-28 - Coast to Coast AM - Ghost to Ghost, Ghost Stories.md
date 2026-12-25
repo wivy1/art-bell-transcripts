@@ -51,7 +51,7 @@ Yes, I do. My name is Orisha. I'm calling from Santa Maria.
 Santa Maria, what is your story?
 
 [00:15:04] Caller 1 (Orisha):  
-Well, when we purchased our house, we could not move in initially because one lady died. Her name was Nellie, and for about three, four- we've been in this house over twenty years now, mind you. And she lived here with us and my husband.
+Well, when we purchased our house, we could not move in initially because one lady died. Her name was Nellie, and for about three, four- we've been in this house over 20 years now, mind you. And she lived here with us and my husband.
 
 [00:15:30] Art Bell:  
 What? What do you mean? She lived with you as a ghost?
@@ -1936,7 +1936,7 @@ I was- I- I had just come home from work. It was probably around ten. So it was-
 Ten o'clock at night.
 
 [02:13:03] Caller 28:  
-Okay. Yeah. Well, I- my room is about sixteen feet from the garage door. And that's from the inside. And I was just getting ready to go to bed, and I heard something- a loud crash in the garage. And I went out there, and we had a workbench out there.
+Okay. Yeah. Well, I- my room is about 16 feet from the garage door. And that's from the inside. And I was just getting ready to go to bed, and I heard something- a loud crash in the garage. And I went out there, and we had a workbench out there.
 
 [02:13:28] Caller 28:  
 I- I turned on the light, and there was my cat sitting on the workbench. It had knocked over a can of gasoline, and apparently it drank some.
@@ -2044,7 +2044,7 @@ I couldn't figure out where she could have gone to. There was enough of a hedge 
 I would too.
 
 [02:19:31] Caller 31 (Rick):  
-I found myself standing in front of a stone wall that was about two feet high. What I was looking into was an old cemetery that was hidden by the hedge and the shrubbery, which is actually on the campus at Indiana University.
+I found myself standing in front of a stone wall that was about 2 feet high. What I was looking into was an old cemetery that was hidden by the hedge and the shrubbery, which is actually on the campus at Indiana University.
 
 [02:19:46] Art Bell:  
 Oh, wow!
@@ -2876,7 +2876,7 @@ Thank you for the call. Take care. I can imagine it would be so. If there is an 
 Toll-free line, you're on the air. Hi.
 
 [03:08:17] Caller 45:  
-Good morning. Excuse me. This happened to me, or- when I was in Europe about ten years ago. And both my parents are archaeologists, and they had been digging at a Gallo-Roman dig on the Luxembourg-Belgian border for about three years. And we always stayed at a house that was sort of on a low, bald mountain, forested. Two villages were nearby: Pétange on the Luxembourg side and Roding, and- on the Belgian side. And the dig was nearby, the Titelberg. And we always had a crew of student diggers that would dig with us.
+Good morning. Excuse me. This happened to me, or- when I was in Europe about 10 years ago. And both my parents are archaeologists, and they had been digging at a Gallo-Roman dig on the Luxembourg-Belgian border for about three years. And we always stayed at a house that was sort of on a low, bald mountain, forested. Two villages were nearby: Pétange on the Luxembourg side and Roding, and- on the Belgian side. And the dig was nearby, the Titelberg. And we always had a crew of student diggers that would dig with us.
 
 And one year we were having a dinner. It was nearing the end of the season, the summer season when we were digging there, and we had a dinner, and all the students were there and stuff. And it was kind of a drizzly, semi-foggy night, and it was getting sort of late in the evening, and we were getting ready to go to bed, and my brother and I, because we were pretty young, we were under ten or so, and one of the girls that was a student digger went out on the porch, and she was out there for about five minutes, and she came back in, and I remember because we were just getting ready to go to bed, and she really looked just horribly scared and was like trembling and so forth, and she said that she had seen some kind of weird hippie guy across the road, just at the tree line, going south from again where we were staying, and it kind of freaked everybody out, but you know we thought, ‘Oh, it’s just some weird guy that wandered up from- from Pétange,’ which was maybe like a mile and a half, two miles away down the small mountain. Anyway, we didn't think that much about it, but you know, any still addressed the issue in the town. Later on, we asked, you know, the grocer and stuff. You know, why would someone be up there? And there weren't any people in this town. This was in, like, the early seventies, and kind of a rural area. There, there weren't any people that really would likely fit that kind of description. Because she said it was like this really wild-looking hippie guy that was just standing there staring at her.
 

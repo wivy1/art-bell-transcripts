@@ -68,7 +68,7 @@ Did he have hair on his head?
 Yeah. Well, let's see. Her and I said, no, I don't think so. He certainly had green scales, so he was pretty lizard-like.
 
 [00:02:30] Cynthia L. Turnage:  
-The guy that, well, the alien that there was this lady that a truck stop waitress here in Texas, and she also had a long term affair with the reptilian that lasted about eighteen months. My husband actually interviewed her, and she said that he was looked like a human man, except for his skin was green and kind of scaly. But he had hair on his head. It kind of struck me like he was like a hybrid between, you know, the two.
+The guy that, well, the alien that there was this lady that a truck stop waitress here in Texas, and she also had a long term affair with the reptilian that lasted about 18 months. My husband actually interviewed her, and she said that he was looked like a human man, except for his skin was green and kind of scaly. But he had hair on his head. It kind of struck me like he was like a hybrid between, you know, the two.
 
 [00:02:58] Art Bell:  
 Well, you wrote-I mean, you wrote a whole book on the topic, so what did you conclude from the study you must have had to have done to write on this topic in the first place?
@@ -2687,7 +2687,7 @@ Where are you going here, caller?
 Well, one step further. That's maybe I don't know if it's common knowledge. You know the scene in the Bible. There's a lot of evidence to show, at least biblically, that even Paul in his arguments bases the first sin or the original sin not actually as an apple, but a sexual encounter. And with that, of course, Lucifer seducing, I guess, as the in the original, expatios, honor, naga, whichever word you want to follow.
 
 [02:14:15] Art Bell:  
-About thirty seconds, caller.
+About 30 seconds, caller.
 
 [02:14:17] Caller 29:  
 Okay. These particular arguments show that she was deducing that the group known as the Kenite was the product of that. Who were, I guess, during Jesus' day, various leaders that ruled in Palestine. Very interesting, Cynthia. I just want to see if you have any ideas on that.

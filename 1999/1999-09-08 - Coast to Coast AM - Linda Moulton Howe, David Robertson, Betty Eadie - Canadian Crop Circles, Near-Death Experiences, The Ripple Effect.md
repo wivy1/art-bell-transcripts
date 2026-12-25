@@ -216,7 +216,7 @@ Well, I was swathing the field. You go in a round and round rotation, and yeah, 
 How many? How many total circles were there?
 
 [00:33:40] David Robertson:  
-There was ten circles and one small, sort of like a signature circle. It was about three feet or four feet across.
+There was ten circles and one small, sort of like a signature circle. It was about 3 feet or 4 feet across.
 
 [00:33:49] Linda Moulton Howe:  
 Like a grapeshot, Art.

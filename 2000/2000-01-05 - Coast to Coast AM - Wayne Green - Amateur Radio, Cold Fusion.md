@@ -365,7 +365,7 @@ Exactly.
 I mean that it's sad in one way.
 
 [00:49:47] Wayne Green:  
-That takes about twenty minutes.
+That takes about 20 minutes.
 
 [00:49:50] Art Bell:  
 Well, I suppose to get a reliable five minutes, you're going to have to spend a little time. But basically, Wayne's right. It virtually eliminates the code speed requirement for any serious class of license.
@@ -1196,7 +1196,7 @@ I've heard-
 And I've got my skis out and no place to go.
 
 [01:35:54] Art Bell:  
-The other day in New York, they said it was seventy degrees in January.
+The other day in New York, they said it was 70 degrees in January.
 
 [01:35:59] Wayne Green:  
 Mm-hmm. Well, it was up in the fifties here a couple days ago.
@@ -1844,7 +1844,7 @@ Sure.
 You had mentioned earlier about a hard disk recording in video, and I do a lot of producing in different DV formats. I know with MPEG-2 now, Sony has just introduced a 650 megabyte MPEG-2 recorder. Are they going to be coming out with anything soon that would record directly to DVD or something about larger capacity format? Do you know of?
 
 [02:02:50] Wayne Green:  
-You can bet on it. Of course, these things are developing very rapidly, and as I mentioned earlier, and Art is familiar with this, they've now developed a system of making discs about one inch in diameter, about the size of a, you know, a nickel. Well, how much does that hold? About thirteen hours of television.
+You can bet on it. Of course, these things are developing very rapidly, and as I mentioned earlier, and Art is familiar with this, they've now developed a system of making discs about one inch in diameter, about the size of a, you know, a nickel. Well, how much does that hold? About 13 hours of television.
 
 [02:03:13] Art Bell:  
 Oh my God!

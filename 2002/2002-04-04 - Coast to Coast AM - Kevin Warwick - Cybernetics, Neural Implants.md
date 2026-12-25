@@ -343,7 +343,7 @@ Up on the mountain between here in Vegas?
 Yes, two mile long.
 
 [00:30:46] Art Bell:  
-Two miles of bees.
+2 miles of bees.
 
 [00:30:47] Caller 4:  
 Two miles of bees.

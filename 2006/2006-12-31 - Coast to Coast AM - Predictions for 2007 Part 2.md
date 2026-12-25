@@ -281,7 +281,7 @@ My pleasure.
 All right. Take care. That, by the way, is recorded as number fifty-eight wildcard line in Michigan. This would be Les.
 
 [00:25:36] Caller 7 (Les):  
-Well, good evening, Art. I was just sitting here trying to figure out if I've actually been listening to you for twenty years, and I think it might be that long.
+Well, good evening, Art. I was just sitting here trying to figure out if I've actually been listening to you for 20 years, and I think it might be that long.
 
 [00:25:43] Art Bell:  
 Thanks for recollecting that, Les.
@@ -1741,7 +1741,7 @@ Oh, hi, Art, and the Streamlink Coast Riders, and others.
 Yes, sir.
 
 [02:00:50] Caller 44 (Nightwing):  
-Well, my prediction is, well, it's more positive than some of the other ones. It's basically a piece of nanotech that's finally starting to come out. It's basically this e-ink that they've been talking about for ten years. Those type-based displays will become more prevalent in consumer items.
+Well, my prediction is, well, it's more positive than some of the other ones. It's basically a piece of nanotech that's finally starting to come out. It's basically this e-ink that they've been talking about for 10 years. Those type-based displays will become more prevalent in consumer items.
 
 [02:01:11] Art Bell:  
 What are you talking about now? What kind of displays?

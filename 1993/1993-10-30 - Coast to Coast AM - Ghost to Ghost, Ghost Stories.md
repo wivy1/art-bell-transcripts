@@ -671,7 +671,7 @@ Okay, I'm calling from Reno.
 Reno, oh KOH, yes.
 
 [01:00:43] Caller 12:  
-And this concerns the old mining camp of Virginia City, where the big mines, excuse me, the big mines been abandoned for many years, but there are seven hundred miles of shafts and tunnels and drifts and winzes underground.
+And this concerns the old mining camp of Virginia City, where the big mines, excuse me, the big mines been abandoned for many years, but there are 700 miles of shafts and tunnels and drifts and winzes underground.
 
 [01:01:01] Art Bell:  
 Yes, sir.
@@ -784,7 +784,7 @@ Oh, Genoa.
 Where is that?
 
 [01:09:20] Caller 14 (Chris):  
-It is just about ten miles south of Carson City. It's the first Nevada settlement.
+It is just about 10 miles south of Carson City. It's the first Nevada settlement.
 
 [01:09:27] Art Bell:  
 Very good.
@@ -1822,7 +1822,7 @@ Right, and we got to the back bathroom, and I had I happened to go in first, and
 Oh yes,
 
 [02:19:48] Caller 31:  
-It had been lifted up past the doorway, and then it was like about two feet above the doorway, and had been tightened all. And it had like it probably had about twelve or thirteen of those latches you screw in and tighten.
+It had been lifted up past the doorway, and then it was like about 2 feet above the doorway, and had been tightened all. And it had like it probably had about twelve or thirteen of those latches you screw in and tighten.
 
 [02:20:01] Art Bell:  
 Right,

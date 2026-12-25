@@ -302,7 +302,7 @@ Then another person did, then another person, then another person. Then another 
 Wow!
 
 [00:42:03] David Jacobs:  
-And I realized two of the people. One person I worked with since 1993. I'd worked with for ten years. One person I worked with since 1987, and they began to tell me these stories about going places with hybrids and teaching them how to dress and this and that. And I knew this was the change. It was on us now. This is it.
+And I realized two of the people. One person I worked with since 1993. I'd worked with for 10 years. One person I worked with since 1987, and they began to tell me these stories about going places with hybrids and teaching them how to dress and this and that. And I knew this was the change. It was on us now. This is it.
 
 [00:42:29] Art Bell:  
 Okay, a number of questions popped to mind. For example, if you were staring at a hybrid, would you know it?

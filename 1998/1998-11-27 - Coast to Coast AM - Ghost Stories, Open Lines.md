@@ -445,7 +445,7 @@ It was human-shaped, and it scares the bejesus out of me to the point where I wa
 Describe it more than that. Human shaped, sort of a mist, you mean, or a- Try and do a little better.
 
 [00:36:35] Caller 5 (Mike):  
-Well, at least seven feet tall. If it was a person, it probably would have weighed several hundred pounds.
+Well, at least 7 feet tall. If it was a person, it probably would have weighed several hundred pounds.
 
 [00:36:45] Art Bell:  
 Oh, so this is very large.

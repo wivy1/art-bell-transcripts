@@ -473,7 +473,7 @@ Yeah, but they're not. It's an interesting point, actually, because the pharaoh 
 Yes, as we imagine our spiritual selves to travel.
 
 [00:56:11] John Anthony West:  
-Hard to say. And look, the more I mean, if you asked me that question ten years ago, I'd have said, "Well, I just don't buy the actual the physical side of things." They're not talking about spaceships; they're talking about spiritual bodies. I still actually believe that, but the evidence for you know for extraterrestrial life, as far as I'm concerned, gets better and better. So that the same words that I would have said ten years ago are definitely spiritual. I would now say, "Well, gee, not so sure anymore."
+Hard to say. And look, the more I mean, if you asked me that question 10 years ago, I'd have said, "Well, I just don't buy the actual the physical side of things." They're not talking about spaceships; they're talking about spiritual bodies. I still actually believe that, but the evidence for you know for extraterrestrial life, as far as I'm concerned, gets better and better. So that the same words that I would have said 10 years ago are definitely spiritual. I would now say, "Well, gee, not so sure anymore."
 
 [00:56:44] Art Bell:  
 All right, from Mike in Seattle, please ask your guest to comment on the city of thieves. These people live near the pyramids, make a living, make a living by grave robbing and hacking statues to pieces and selling them about the world.
@@ -808,7 +808,7 @@ And maybe take it further, but that is the word from one person that's working o
 All right. Yes.
 
 [01:21:49] Caller 6 (Mark):  
-And they say this thing is three thousand miles across, or something. Now, it seems like something you know, like Halley's Comet, that comes through every, I don't know how often. Wouldn't something this big have come through before?
+And they say this thing is 3,000 miles across, or something. Now, it seems like something you know, like Halley's Comet, that comes through every, I don't know how often. Wouldn't something this big have come through before?
 
 [01:22:01] Art Bell:  
 Oh yes,

@@ -65,7 +65,7 @@ What do you think?
 I guess you know it's as good a theory as any I've heard.
 
 [00:16:52] Caller 1 (Mike):  
-You know, my brother, my brother saw. I'm guessing thirty years ago. He told me about three triangular shaped objects going to the sky silently.
+You know, my brother, my brother saw. I'm guessing 30 years ago. He told me about three triangular shaped objects going to the sky silently.
 
 [00:17:01] Art Bell:  
 Yes.
@@ -512,7 +512,7 @@ Thank you. It's wonderful to be on the program.
 Great to have you. I've been really looking forward to this for a very long time. Certainly, you're in the right field of medicine to be asking the kind of questions you're asking. I'm curious, Doctor, actually, how you came to begin studying all of this, what drove you to study this in the first place?
 
 [00:40:37] Sam Parnia:  
-Well, there were a number of things really that came together in my life. The first thing was that while I was training as a medical student, I started dealing with patients who were obviously dying. This was towards the end of my clinical years, and it touched me very much. And in particular, there was one patient that I was looking after one day who I got to know very well. And in fact, I had been on an elective in New York. This is almost eleven years ago now. And this is a gentleman who was, you know, was admitted to the emergency room, I should say. And I met him. I spoke with him. His family. I got to know him very well. I left him, and then about half an hour later, there was a cardiac arrest alert, and I ran to the emergency room. And I noticed that the whole team of doctors were there; they were trying to resuscitate this man. And I stood there and I watched, and I suddenly realised that this is the same man that I had been speaking to half an hour earlier.
+Well, there were a number of things really that came together in my life. The first thing was that while I was training as a medical student, I started dealing with patients who were obviously dying. This was towards the end of my clinical years, and it touched me very much. And in particular, there was one patient that I was looking after one day who I got to know very well. And in fact, I had been on an elective in New York. This is almost 11 years ago now. And this is a gentleman who was, you know, was admitted to the emergency room, I should say. And I met him. I spoke with him. His family. I got to know him very well. I left him, and then about half an hour later, there was a cardiac arrest alert, and I ran to the emergency room. And I noticed that the whole team of doctors were there; they were trying to resuscitate this man. And I stood there and I watched, and I suddenly realised that this is the same man that I had been speaking to half an hour earlier.
 
 [00:41:34] Art Bell:  
 Oh.
@@ -1616,7 +1616,7 @@ Yes. Yes, I think. Well, I couldn't give you an actual percentage, but the major
 And you get up there and say, "My God, it's Aunt well, Aunt Doris."
 
 [02:19:58] Sam Parnia:  
-Yeah, the people say that. You know, I saw my aunt who died, you know, thirty years ago, and she was there. And you know, they've described that absolutely.
+Yeah, the people say that. You know, I saw my aunt who died, you know, 30 years ago, and she was there. And you know, they've described that absolutely.
 
 [02:20:06] Art Bell:  
 That also is very interesting because it would mean you were having an experience that there was no immediate frame of reference for you might expect to meet mom or dad, but not sort of a further away relative. So that's fascinating. A wild card line: you're on the air with Dr. Parnia. Hello.

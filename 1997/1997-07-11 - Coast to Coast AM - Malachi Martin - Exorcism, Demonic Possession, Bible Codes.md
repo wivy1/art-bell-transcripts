@@ -356,7 +356,7 @@ Well, if you use it with certain men, whose names I'll give you, yes.
 Oh my! Good.
 
 [00:42:46] Malachi Martin:  
-Get you a visit there. It's a fantastic thing. Do you know there are seven miles beneath the surface of Rome? Seven miles. Secret archives, and you enter this thing, and when you enter it, the light goes on, and as you move through it down along the passageways, the light behind you goes off, and the light ahead of you goes on.
+Get you a visit there. It's a fantastic thing. Do you know there are 7 miles beneath the surface of Rome? 7 miles. Secret archives, and you enter this thing, and when you enter it, the light goes on, and as you move through it down along the passageways, the light behind you goes off, and the light ahead of you goes on.
 
 [00:43:07] Art Bell:  
 Oh.
@@ -440,7 +440,7 @@ Well, the very naughty are usually terribly honest about their naughtiness. A hi
 Father, does possession come upon a person slowly in stages, or does it come all at once?
 
 [00:47:39] Malachi Martin:  
-Slowly and in stages. It's like any addiction. It's like any addiction. It becomes, for instance, we're dealing now with a new generation, Art. Really, they're always twenty-somethings or thirty-somethings, very few forties, but they're in the twenties and thirties, and the situation is generally the same as the young man who came to me about fifteen years ago and said, " Look, Father, I wanted such and such, and I made a pact with the devil. I said to him, ' If you really are Satan, and if you have power, give me this.' And he said, ' I got it.' Now he said he won't let me go, and he did it slowly. And then I inquired into how it happened, and his mind got used to the idea of asking for help and for really a leg up, and he got the leg up in various places and succeeded tremendously in his profession, and then he found that his mind was locked and his will was locked, and he wasn't free. He wasn't free to love. He wasn't free to choose. And finally, he wasn't free to die.
+Slowly and in stages. It's like any addiction. It's like any addiction. It becomes, for instance, we're dealing now with a new generation, Art. Really, they're always twenty-somethings or thirty-somethings, very few forties, but they're in the twenties and thirties, and the situation is generally the same as the young man who came to me about 15 years ago and said, " Look, Father, I wanted such and such, and I made a pact with the devil. I said to him, ' If you really are Satan, and if you have power, give me this.' And he said, ' I got it.' Now he said he won't let me go, and he did it slowly. And then I inquired into how it happened, and his mind got used to the idea of asking for help and for really a leg up, and he got the leg up in various places and succeeded tremendously in his profession, and then he found that his mind was locked and his will was locked, and he wasn't free. He wasn't free to love. He wasn't free to choose. And finally, he wasn't free to die.
 
 [00:48:54] Art Bell:  
 Father, there are many people who have, at one time or another, let it cross their mind.

@@ -829,7 +829,7 @@ No. It just kind of got hung up in the anthrax
 Here. Yeah, yeah. I'm sorry about that.
 
 [01:12:50] Caller 16 (Consuela):  
-Me too, because I have a great idea, and I'd love to talk to you about it sometime. But I am like a hardcore fan. I've been listening to you for over ten years, and I could talk to you for hours because all the things you talk about, I can tell you stories.
+Me too, because I have a great idea, and I'd love to talk to you about it sometime. But I am like a hardcore fan. I've been listening to you for over 10 years, and I could talk to you for hours because all the things you talk about, I can tell you stories.
 
 [01:13:04] Art Bell:  
 Well, pick your number one.

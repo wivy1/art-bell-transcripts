@@ -797,7 +797,7 @@ A family in Honduras apparently smashed the tomb of their pregnant 16-year-old d
 Here's Duncan, who's wormholing through from New Zealand, who says Rendlesham is compelling. I work in IT, and one part of the case that I would question is anybody's ability to not only recall binary code, but recall it in such accuracy that it would result in the message that was revealed. It's verging on the Vegas level of chance. Any comment on that, Peter?
 
 [01:15:05] Peter Robbins:  
-Only spot on. I couldn't agree with them more. This is a big problem for me, and the way I've trained myself to investigate, and the people I've worked with, dear Budd Hopkins, who was my friend for thirty-five years, and who I worked as his assistant for about half that time, a great no-nonsense New York City police officer named Pete Mazzola, who was also a very great role model for me. You begin with the most mundane, everyday explanation, and you investigate it fully. If it doesn't pan out, you go on to the next, and after a while, you may have something interesting. It's not as sexy, it's not as romantic or exciting, but I have a lot of I just don't believe it. That it was time travelers from the future. It seems tremendously more logical to me that this is what was put in Jim's head. Other things were put in other people's heads.
+Only spot on. I couldn't agree with them more. This is a big problem for me, and the way I've trained myself to investigate, and the people I've worked with, dear Budd Hopkins, who was my friend for 35 years, and who I worked as his assistant for about half that time, a great no-nonsense New York City police officer named Pete Mazzola, who was also a very great role model for me. You begin with the most mundane, everyday explanation, and you investigate it fully. If it doesn't pan out, you go on to the next, and after a while, you may have something interesting. It's not as sexy, it's not as romantic or exciting, but I have a lot of I just don't believe it. That it was time travelers from the future. It seems tremendously more logical to me that this is what was put in Jim's head. Other things were put in other people's heads.
 
 [01:16:02] Art Bell:  
 Okay, here's the problem, Peter. Here's the problem. If you were in a courtroom and you were on trial for, you know, for murder, your attorney, if he could manage to take the cop who was testifying against you and prove that cop lied once,
@@ -863,7 +863,7 @@ Yes,
 Why?
 
 [01:21:09] Peter Robbins:  
-Well, I guess because it's an important truth for me, certainly as somebody that's been involved on and off, but to a great degree on in work on this particular case for twenty eight years, and you know,
+Well, I guess because it's an important truth for me, certainly as somebody that's been involved on and off, but to a great degree on in work on this particular case for 28 years, and you know,
 
 [01:21:31] Art Bell:  
 All right, let's cut to the chase. You're in some kind of tangle with Pope, right, Nick Pope?

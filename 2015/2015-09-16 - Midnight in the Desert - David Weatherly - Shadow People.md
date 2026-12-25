@@ -647,7 +647,7 @@ Hi, Art.
 Hi.
 
 [01:25:43] Caller 1:  
-Hey, I just wanted to say you're right on the money about the shadow people because I've only seen one in my life, but it was in this new house that we moved into about ten years ago, and I still live in the house. But my dog and I, we saw this figure that looked exactly like a human wearing a black body suit over its face, and it moved so quickly it went into my son's room. So help me, and we-I know this sounds crazy, but I ran after it, and my dog did too. We ran right to that.
+Hey, I just wanted to say you're right on the money about the shadow people because I've only seen one in my life, but it was in this new house that we moved into about 10 years ago, and I still live in the house. But my dog and I, we saw this figure that looked exactly like a human wearing a black body suit over its face, and it moved so quickly it went into my son's room. So help me, and we-I know this sounds crazy, but I ran after it, and my dog did too. We ran right to that.
 
 [01:26:24] Art Bell:  
 No, it doesn't sound crazy, ma'am. A mother is very protective of a child, and so yeah, I get it.

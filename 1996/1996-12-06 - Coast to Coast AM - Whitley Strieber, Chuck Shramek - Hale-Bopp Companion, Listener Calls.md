@@ -35,7 +35,7 @@ Chuck. Yeah. I guess it's been a long, tough odyssey for you.
 Well, it has. You know, it was at first. I went through a a week there of nobody believing me, and I was kind of dangling out there alone. But
 
 [00:00:48] Whitley Strieber:  
-I know the feeling, Chuck. I I was in that position about ten years ago, very unexpectedly, and I did not know it took courage. I I didn't know that would be needed. It was very surprising to me at the time.
+I know the feeling, Chuck. I I was in that position about 10 years ago, very unexpectedly, and I did not know it took courage. I I didn't know that would be needed. It was very surprising to me at the time.
 
 [00:01:00] Chuck Shramek:  
 Yeah, and like you, Whitley, I have a son, eighteen years old now, and
@@ -352,7 +352,7 @@ Now there are a lot of people out there who say, "Who knows what the hell this t
 All right, that's a straight-out question. Whitley, what do you think it is?
 
 [00:17:02] Whitley Strieber:  
-Hunches? That's what I can give you at this point. I cannot tell you what it is. I cannot make any definitive statements. Definitive statements. What do you think? Obviously, I have a hunch that this does have something to do with the whole gamut of strange things that we have been observing over the past fifty years, from UFOs to close encounters to crop circles and any number of other different anomalous things that appear to be an attempt on the part of of an intelligence that is very very different from ours in many respects to communicate with us and to make our make us aware of its presence.
+Hunches? That's what I can give you at this point. I cannot tell you what it is. I cannot make any definitive statements. Definitive statements. What do you think? Obviously, I have a hunch that this does have something to do with the whole gamut of strange things that we have been observing over the past 50 years, from UFOs to close encounters to crop circles and any number of other different anomalous things that appear to be an attempt on the part of of an intelligence that is very very different from ours in many respects to communicate with us and to make our make us aware of its presence.
 
 [00:17:50] Art Bell:  
 All right, Whitley, hold it right there. We'll be right back. This is CBC.
@@ -628,7 +628,7 @@ You don't have to put up with it. I know many of you do, but you don't have to. 
 Not late. It's early. It's
 
 [00:40:18] Art Bell:  
-Early. All right. Somebody just sent me a fax, Whitley. Kind of intriguing. Whitley, what would Hale-Bopp's companion have looked like in the night sky about two thousand years ago?
+Early. All right. Somebody just sent me a fax, Whitley. Kind of intriguing. Whitley, what would Hale-Bopp's companion have looked like in the night sky about 2,000 years ago?
 
 [00:40:31] Whitley Strieber:  
 It's not a question I can answer, but it's very intriguing. I mean, you mean you mean if if Hale-Bopp passed thirty five hundred years ago?
@@ -913,7 +913,7 @@ I have a book coming out on January the seventh called The Secret School, which 
 There are many things that are threatened by such a statement, as you well know.
 
 [01:04:53] Whitley Strieber:  
-As I will absolutely. But I do think that the human species, over the past twenty-five years, as much as we run ourselves down in terms of the of the environmental response that we've made so far, we've done quite a bit. And the institutions are evolving. We'll do more. I think we'll win this, but I think it's going to be a near thing. We will learn how many people this planet can hold. We're going to find that out, because I think we're going to get to the limit of human population within the next fifty years. We will find what that limit is.
+As I will absolutely. But I do think that the human species, over the past 25 years, as much as we run ourselves down in terms of the of the environmental response that we've made so far, we've done quite a bit. And the institutions are evolving. We'll do more. I think we'll win this, but I think it's going to be a near thing. We will learn how many people this planet can hold. We're going to find that out, because I think we're going to get to the limit of human population within the next fifty years. We will find what that limit is.
 
 [01:05:28] Art Bell:  
 I absolutely agree with you. Wildcard line, you're on the air with Whitley Strieber and Art Bell. Good morning.

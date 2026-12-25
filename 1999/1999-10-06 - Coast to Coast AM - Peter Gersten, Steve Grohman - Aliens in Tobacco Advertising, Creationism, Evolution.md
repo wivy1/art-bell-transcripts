@@ -377,7 +377,7 @@ Morning talk shows. Yeah, anywhere from Howard Stern wannabes, you know, who com
 If you think you were ridiculed there, where do you get to, Howard?
 
 [00:32:14] Peter Gersten:  
-Well, no, he has a different approach. Also, he's had people on. He has an open mind. That's his position. He has an open mind. He doesn't ridicule it. But there were people that just from the time I got on to the time I got off, maybe ten minutes, they were just completely going crazy. I just said what I had to say. I didn't care.
+Well, no, he has a different approach. Also, he's had people on. He has an open mind. That's his position. He has an open mind. He doesn't ridicule it. But there were people that just from the time I got on to the time I got off, maybe 10 minutes, they were just completely going crazy. I just said what I had to say. I didn't care.
 
 [00:32:31] Art Bell:  
 Well, why don't you go on with Howard?
@@ -1472,7 +1472,7 @@ Well, that sounds wonderful.
 And I presume that I can sort of catch you as you preach cross country.
 
 [01:42:35] Steve Grohman:  
-Absolutely, we always check with our messages, and well, after this show, we're going to probably have to check our messages every fifteen minutes, I suppose. Otherwise, machine will fill up, right?
+Absolutely, we always check with our messages, and well, after this show, we're going to probably have to check our messages every 15 minutes, I suppose. Otherwise, machine will fill up, right?
 
 [01:42:44] Art Bell:  
 That's right. You're going to have a lot of messages. All right.
@@ -2843,7 +2843,7 @@ I don't disagree. I don't disagree.
 Yeah, but well, unfortunately, I think that the mindset with Wall Street is so we don't give a damn about that. We just want to make money.
 
 [02:32:22] Art Bell:  
-You know, I believe that's changing. In America, we are now beginning to clean up our waterways. We're cleaning up our air. It's considerably cleaner than it was ten years ago. Guarantee you. In many cities, we're beginning to do a lot of good work here. And you know what it takes? It takes money, honey.
+You know, I believe that's changing. In America, we are now beginning to clean up our waterways. We're cleaning up our air. It's considerably cleaner than it was 10 years ago. Guarantee you. In many cities, we're beginning to do a lot of good work here. And you know what it takes? It takes money, honey.
 
 [02:32:43] Caller 15 (Bruce):  
 Yeah, but you know, I think we'd be better off focusing our efforts on preventing the crap from getting out into the environment in the first place.

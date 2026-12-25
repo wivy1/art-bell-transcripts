@@ -116,7 +116,7 @@ Correct.
 So, Joni nailed all of this in one session and then the reporter, at the end, at UPN, comes back and says, "I don't know about you but I'm telling you, this is amazing! What I saw was amazing!" She again verified, very carefully, the conditions under which the test was done. How long did it take to do that one session?
 
 [01:12:01] Edward A. Dames:  
-Forty-five minutes, that's how long we spend on a session. We can only maintain high state of attention for about 45 minutes and this requires that you be very awake and alert. Think about working a math problem. You wouldn't want to spend more than about 45 minutes hovering over a math problem before you needed to stand up and take a break so that's what we do.
+45 minutes, that's how long we spend on a session. We can only maintain high state of attention for about 45 minutes and this requires that you be very awake and alert. Think about working a math problem. You wouldn't want to spend more than about 45 minutes hovering over a math problem before you needed to stand up and take a break so that's what we do.
 
 [01:12:50] Art Bell:  
 It works.

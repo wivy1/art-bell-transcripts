@@ -131,7 +131,7 @@ Nope.
 And
 
 [00:29:58] Art Bell:  
-Nope. Nope. Nope. You're wrong, and there was no tape editing whatsoever. Well, I will tell you this: the sound you heard went on for I would estimate two or three minutes, and what you just heard was the final. Oh, I don't know what twenty seconds of it or something.
+Nope. Nope. Nope. You're wrong, and there was no tape editing whatsoever. Well, I will tell you this: the sound you heard went on for I would estimate two or three minutes, and what you just heard was the final. Oh, I don't know what 20 seconds of it or something.
 
 [00:30:17] Caller 1 (Darren):  
 Segment of it, yeah. And yeah, I was thinking it's one of those tests again, kind of thing, you know, test your awareness, kind of thing. And yeah, I wanted to talk a little bit about dinosaur leavings.
@@ -1112,7 +1112,7 @@ It could be, or you can do a wavelength harmonic.
 That's correct.
 
 [01:32:21] Mark Macy:  
-About twenty feet vertical antenna. We're fine.
+About 20 feet vertical antenna. We're fine.
 
 [01:32:26] Art Bell:  
 You can, but I can tell you can increase the efficiency of that incredibly if you're out somewhere in the country where you can get a lot of wire up.
@@ -1322,7 +1322,7 @@ He's intriguing. He's captivating, and he can stay up really late. It's Coast to
 To talk with Art Bell in the kingdom of Nye from outside the U.S. First, dial your access number to the USA. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:49:22] Art Bell:  
-It is. Good morning, everybody. My guest is Mark Macy, and Mark talks to people on the other side, people who have died. Mark records them on tape. Mark receives faxes and phone calls from the other side. He's saying it's all about to open up. The veil is about to drop between the two sides, and we're listening to tapes. And for those of you who are joining us at midnight, I'm going to have him repeat the first tape we heard, which I felt was the most impressive. And what you're going to hear is somebody actually saying time just passes here. So, Mark, if you'll cue that one up when we get done with what we're doing right here. We're going to play that. I've got a couple of things that I want to pass on to the audience. Now I've had a mystery sound for the last couple of days, and we have a winner. There are no prizes except recognition, and we have a winner finally. The sound that I was trying to get everybody to identify is as follows. Listen very carefully. And that is exactly what it sounds like. And what you just heard was recorded on my desk in front of me, right here, and I asked people what it is. Well, I had every guess under the sun, and I just received the following from Charlie Barrett in Flower Mound, Texas. Charlie, congratulations! He writes, "Art, the burping sound is quite obviously a Euler's disk, a heavy metal disc that you spin on a slick, usually mirrored surface, much as a coin would spin." My brother gave me one last Christmas. Pretty neat, huh? Do I get your book now? No, I never offered my book, but Charlie, congratulations! You hit it, and hundreds of people did not. It is called a Euler's disk. It is, oh, I don't know, about four inches in diameter, I would guess, about an inch thick, very heavy metal. It comes with a round mirrored surface, and you spin this thing on the surface. You just begin it spinning. It's got a very unusual, very highly machined edge on it, and it begins spinning, and it will spin for three or four minutes. And what you heard was the last twenty seconds of the Euler's disk spinning, and then finally just goes at the end, and it's one of those things you look at it and you go, "Oh my God, what is that?" And so I brought it in here and put it on the table and recorded it with my own microphone, the one I'm talking to you on now, and just put it on tape and said, "What do you guys think this is?" Well, Charlie Barrett in Flower Mound, Texas, got it when nobody else did. Congratulations, that is precisely what it is-a Euler's disk. Congratulations, Charlie. You get the award of honor.  All right, Mark Macy is, I guess, the leader of a group called INIT, I N I T, International Network for Instrumental Transcommunication. And here he is once again, Mark. Welcome back.
+It is. Good morning, everybody. My guest is Mark Macy, and Mark talks to people on the other side, people who have died. Mark records them on tape. Mark receives faxes and phone calls from the other side. He's saying it's all about to open up. The veil is about to drop between the two sides, and we're listening to tapes. And for those of you who are joining us at midnight, I'm going to have him repeat the first tape we heard, which I felt was the most impressive. And what you're going to hear is somebody actually saying time just passes here. So, Mark, if you'll cue that one up when we get done with what we're doing right here. We're going to play that. I've got a couple of things that I want to pass on to the audience. Now I've had a mystery sound for the last couple of days, and we have a winner. There are no prizes except recognition, and we have a winner finally. The sound that I was trying to get everybody to identify is as follows. Listen very carefully. And that is exactly what it sounds like. And what you just heard was recorded on my desk in front of me, right here, and I asked people what it is. Well, I had every guess under the sun, and I just received the following from Charlie Barrett in Flower Mound, Texas. Charlie, congratulations! He writes, "Art, the burping sound is quite obviously a Euler's disk, a heavy metal disc that you spin on a slick, usually mirrored surface, much as a coin would spin." My brother gave me one last Christmas. Pretty neat, huh? Do I get your book now? No, I never offered my book, but Charlie, congratulations! You hit it, and hundreds of people did not. It is called a Euler's disk. It is, oh, I don't know, about four inches in diameter, I would guess, about an inch thick, very heavy metal. It comes with a round mirrored surface, and you spin this thing on the surface. You just begin it spinning. It's got a very unusual, very highly machined edge on it, and it begins spinning, and it will spin for three or four minutes. And what you heard was the last 20 seconds of the Euler's disk spinning, and then finally just goes at the end, and it's one of those things you look at it and you go, "Oh my God, what is that?" And so I brought it in here and put it on the table and recorded it with my own microphone, the one I'm talking to you on now, and just put it on tape and said, "What do you guys think this is?" Well, Charlie Barrett in Flower Mound, Texas, got it when nobody else did. Congratulations, that is precisely what it is-a Euler's disk. Congratulations, Charlie. You get the award of honor.  All right, Mark Macy is, I guess, the leader of a group called INIT, I N I T, International Network for Instrumental Transcommunication. And here he is once again, Mark. Welcome back.
 
 [01:56:14] Mark Macy:  
 Thank you.
@@ -1889,7 +1889,7 @@ Did you say crystal palaces?
 Yeah, crystal palaces.
 
 [02:57:50] Art Bell:  
-Do you know that Dannion Brinkley, who there was no question. I mean, we have the medical records. The man was dead for over twenty minutes.
+Do you know that Dannion Brinkley, who there was no question. I mean, we have the medical records. The man was dead for over 20 minutes.
 
 [02:58:00] Mark Macy:  
 I've met Dannion.
@@ -2258,7 +2258,7 @@ That is an excellent question. First of all, over time you develop a certain men
 All right. You said you had one more to play.
 
 [03:29:04] Mark Macy:  
-Yeah. This is as I mentioned earlier. It's very difficult for our spirit colleagues to contact us, especially if they've been away from the Earth for a while. They have to revert to old patterns of thinking and acting that were that they were used to on Earth that they've long forgotten. And with this is a contact from Scott Joplin. He was a ragtime composer. He composed the music for a movie that came out a few years ago called The Sting. And he's been in contact with us a little bit off and on for the past ten years. And this was his very first contact with Earth after he had died. It came in 1987. He called Maggy Harsch-Fischbach in Luxembourg, and you can tell the difficulty he had trying to just say the word hello at the beginning of the conversation. It took about four efforts before he could finally say hello. Okay, so you'll hear that now.
+Yeah. This is as I mentioned earlier. It's very difficult for our spirit colleagues to contact us, especially if they've been away from the Earth for a while. They have to revert to old patterns of thinking and acting that were that they were used to on Earth that they've long forgotten. And with this is a contact from Scott Joplin. He was a ragtime composer. He composed the music for a movie that came out a few years ago called The Sting. And he's been in contact with us a little bit off and on for the past 10 years. And this was his very first contact with Earth after he had died. It came in 1987. He called Maggy Harsch-Fischbach in Luxembourg, and you can tell the difficulty he had trying to just say the word hello at the beginning of the conversation. It took about four efforts before he could finally say hello. Okay, so you'll hear that now.
 
 [03:30:08] Unknown Speaker 7 (recording):  
 Hello? Hello? Hello? Hello? Hello? Hello? I'm Mr. Chaplin. Tell me if you want to speak. Chaplin. Chaplin Scott. Hello? Chaplin. Yes, I can hear you. Okay. I'm Mr. Chaplin. I'm here with me. Hello, Mr. Chaplin. I'm here with me. Hello. Mr. Chaplin. Yes? We see...
@@ -3197,7 +3197,7 @@ And you happen to get on the subject? I can tell this is one of your favorites: 
 Yes.
 
 [04:26:03] Caller 32 (Chris):  
-All right. We're not as advanced as the rest of the world yet, but down in Loveland, Colorado, which is not more than sixty-three miles from here, we do have a big-screen one.
+All right. We're not as advanced as the rest of the world yet, but down in Loveland, Colorado, which is not more than 63 miles from here, we do have a big-screen one.
 
 [04:26:13] Art Bell:  
 A big-screen drive-in?
@@ -3359,7 +3359,7 @@ Hello, my Art. This Matt calling from Wasilla, Alaska.
 Hi, Matt. How are you? Wasilla has always been a hotbed of talk radio.
 
 [04:35:08] Caller 35 (Matt):  
-Yeah, it has. It's been hot up here too. It's seventy-five degrees today. I bet when you got it's wash. It's about seventy five today.
+Yeah, it has. It's been hot up here too. It's 75 degrees today. I bet when you got it's wash. It's about seventy five today.
 
 [04:35:16] Art Bell:  
 That's a little warm, isn't it?

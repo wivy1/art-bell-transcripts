@@ -2122,7 +2122,7 @@ Well, the box, the- I'd have to get out there.
 I mean, just give me a rough guess.
 
 [01:41:28] Steven Gibbs:  
-Oh, roughly it would be about six inches. The unit, not the electromagnet. The unit is roughly about, I would say, anywhere from five to six inches wide, by seven or eight inches long, and then something like about two and a half inches high.
+Oh, roughly it would be about 6 inches. The unit, not the electromagnet. The unit is roughly about, I would say, anywhere from 5 to 6 inches wide, by 7 or 8 inches long, and then something like about two and a half inches high.
 
 [01:41:53] Art Bell:  
 So no problem. It ships UPS. Of course. Then there's the electromagnet part that comes with it, right?

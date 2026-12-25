@@ -86,7 +86,7 @@ And the difficulty was that if the one side became convinced that the other was 
 Yes
 
 [00:08:11] Whitley Strieber:  
-Then they therefore would have to push the button first and we'd have a repeat of World War One, which would last about ten minutes and end the world. A slightly different outcome, where, in other words, where in World War One, once the trains, once they started mobilizing, everybody had to fight.
+Then they therefore would have to push the button first and we'd have a repeat of World War One, which would last about 10 minutes and end the world. A slightly different outcome, where, in other words, where in World War One, once the trains, once they started mobilizing, everybody had to fight.
 
 There was no way to stop. Sure, that was the danger. That was what was so destabilizing about the limited nuclear war scenarios.
 
@@ -367,7 +367,7 @@ I mean, you look at what babies look like when they're born. That that's not fun
 Well, that's sure not the way mom remembers it.
 
 [00:36:22] Whitley Strieber:  
-And it's hard for mom too. And look at old mom. I mean, she's having she's having a hard time. The earth is. They. They. I was just reading the other day in USA Today that the rate of extinctions of species on this earth is fifty to one hundred times greater than it was anticipated that it would be in 1985 because of the expansion of humanity. Now, you know, I'm not a believer. I was a big environmentalist ten years ago.
+And it's hard for mom too. And look at old mom. I mean, she's having she's having a hard time. The earth is. They. They. I was just reading the other day in USA Today that the rate of extinctions of species on this earth is fifty to one hundred times greater than it was anticipated that it would be in 1985 because of the expansion of humanity. Now, you know, I'm not a believer. I was a big environmentalist 10 years ago.
 
 [00:36:49] Art Bell:  
 So we're close.
@@ -805,7 +805,7 @@ Yeah, that's why I dropped out for so many years because I was afraid that I was
 So what's changed?
 
 [01:11:36] Whitley Strieber:  
-What's changed was that I demanded that they show me what they did and they did that and that's why I wrote Breakthrough because I went through this. I went through ten months of living. I mean, there was one of these little humanoid type beings living, and I was in our cabin every night, and in fact living in the place during the day. Even we didn't see him during the day, but we damn well came close, and I got to know a lot about this and what they were doing in the. 
+What's changed was that I demanded that they show me what they did and they did that and that's why I wrote Breakthrough because I went through this. I went through 10 months of living. I mean, there was one of these little humanoid type beings living, and I was in our cabin every night, and in fact living in the place during the day. Even we didn't see him during the day, but we damn well came close, and I got to know a lot about this and what they were doing in the. 
 
 And while I admit that the fundamentalists always are saying to me, " Well, the demons could be very tricky," that's true. But what I found were people who were-I mean, when I say people, I'm talking about visitors who were just as scared and having just as much trouble in their own way with this as I was. Who were who were imperfect in the sense that that I could see lots of different ideologies of contact from different places around. I've read over 100,000 letters from people around the world having this experience, and it's different from place to place. It's not the same all over the world. It's like different visitors have different personalities and different personalities produce different types of contact experience.
 

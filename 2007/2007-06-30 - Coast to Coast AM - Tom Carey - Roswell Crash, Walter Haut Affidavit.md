@@ -776,7 +776,7 @@ Loaned around?
 Yes, to various military bases that had facilities to examine them further. One being one that I'm aware of is Randolph Air Force Base near San Antonio, Texas. We had a story from a fellow who was a civilian there back in 1964. That's back when I was in the Air Force. That he saw one there, and Randolph has an Aero Medical Facility, which is a, you know, a a medical facility, and he saw one there in 1964. We have reports of one or more being in Florida. There's three bases that I know of: Homestead, Eglin, and MacDill. I don't know which one, but certainly reports there. We know one of the flights went there out of Roswell. Well, we know one of the flights went to Florida. Whether it took one of the bodies, we don't know, but we can speculate.
 
 [01:32:14] Art Bell:  
-All right, Tom. Here's here's another speculative question. This was a long time ago now, sixty years ago now. Tom, do we do we do we think we understand why the government, the military, why our leaders felt it necessary for this amount of time to keep this? You know, I mean, it's the biggest story in the world. There is not a bigger story if we've been visited by beings from elsewhere. Why they felt it necessary to keep this secret for sixty years?
+All right, Tom. Here's here's another speculative question. This was a long time ago now, 60 years ago now. Tom, do we do we do we think we understand why the government, the military, why our leaders felt it necessary for this amount of time to keep this? You know, I mean, it's the biggest story in the world. There is not a bigger story if we've been visited by beings from elsewhere. Why they felt it necessary to keep this secret for 60 years?
 
 [01:32:55] Tom Carey:  
 We don't believe there's any logical reason today to keep it to keep it secret, because because of the discoveries of other planets in the universe.
@@ -1502,7 +1502,7 @@ Hello, Art. This is Oscar, Art.
 No, it isn't, and it's. I don't know how that got screened. I have no idea how that got screened. Diane in Dallas, you're on with Tom.
 
 [02:19:51] Caller 12 (Diane):  
-Oh, hi, Tom and Art. Art, I just got to tell you, I'm a longtime listener for about ten years, and I really appreciate you and and George and Ian. And I wanted to tell you that whenever you received your lifelong achievement award, I downloaded the picture of you three fellas and put you up on my little personal shrine of my greatest, best teachers in the world.
+Oh, hi, Tom and Art. Art, I just got to tell you, I'm a longtime listener for about 10 years, and I really appreciate you and and George and Ian. And I wanted to tell you that whenever you received your lifelong achievement award, I downloaded the picture of you three fellas and put you up on my little personal shrine of my greatest, best teachers in the world.
 
 [02:20:15] Art Bell:  
 Thank you, Diane.

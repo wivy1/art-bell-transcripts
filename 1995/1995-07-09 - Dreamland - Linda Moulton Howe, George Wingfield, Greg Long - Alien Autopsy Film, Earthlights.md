@@ -194,7 +194,7 @@ That is what I understand. I hope I have that correct. I mean, I'm working on th
 All right. Well, I want to ask-I want to ask both of you a question now. Obviously, these photographs have probably made the round at the MUFON conference up there, and there are a lot of experts. What is the general reception by others at MUFON?
 
 [00:26:52] Linda Moulton Howe:  
-Very confused and puzzled. I would say that everyone from Michael Swords to others who either share a medical background or an academic background-at least in the conversations with me-they have universally said this is extremely puzzling. If this was to be a so-called hoax, why would the body that is being autopsied match what we've all been conditioned to see over the last twenty years? These gray, thin-arm things.
+Very confused and puzzled. I would say that everyone from Michael Swords to others who either share a medical background or an academic background-at least in the conversations with me-they have universally said this is extremely puzzling. If this was to be a so-called hoax, why would the body that is being autopsied match what we've all been conditioned to see over the last 20 years? These gray, thin-arm things.
 
 [00:27:25] Art Bell:  
 That's true.
@@ -801,7 +801,7 @@ Well, there is a problem with something following an automobile. Typically, ball
 
 There are accounts in the UFO literature of balls that do follow automobiles for miles and miles. We've we've got a problem here though with with the weather. Certainly, it's possible for ball lightning to enter into an automobile if there is some kind of crack between the window and the door or that kind of thing. So it has to be researched more.
 
-The the loss of time that fits the missing time phenomenon in with abductions. At the same time, perhaps there's the automobile. Although if they were driving and lost consciousness for thirty minutes, I would tend to think they would have driven off the road. So
+The the loss of time that fits the missing time phenomenon in with abductions. At the same time, perhaps there's the automobile. Although if they were driving and lost consciousness for 30 minutes, I would tend to think they would have driven off the road. So
 
 [01:29:33] Caller 6 (Dorothy):  
 Well, they thought they that they had just continued on their way. So when I reminded them, when the electric went off, there had been a good half hour to forty five minutes.

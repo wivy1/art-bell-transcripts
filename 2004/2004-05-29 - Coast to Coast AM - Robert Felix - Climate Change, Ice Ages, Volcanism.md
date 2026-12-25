@@ -428,7 +428,7 @@ And there's no question but what an ice age is coming. As far as I'm concerned.
 Right. Well, I've long said, Robert, that to me it doesn't matter whether it's a cyclical event that man's hand can't control or change in the slightest, or whether we're actually having an effect on it, or any of the above. It just doesn't matter. It's in my opinion underway now, and so we must begin planning for it now, so that a lot of the things you see unfold in the movie this weekend will not come to pass. Now, I guess in the introduction it said that, it said that from your point of view, no matter how we differ on how it may form, you believe the process is underway now.
 
 [00:48:22] Robert Felix:  
-I absolutely do believe that, and you know I won't give away your movie, but in the very beginning it mentions that there was an ice age about ten thousand years ago, and a big part of what I say is that ice ages do return in a dependable, predictable cycle. It's a natural cycle, and this cycle is not something that I came up with. This cycle was discovered in the 1970s by a group called CLIMAP, Climate Long Range Investigation Mapping and Prediction. And what they did is they looked at deep sea cores for the last 500,000 years, and they discovered that ice ages have begun or ended abruptly. You talk about abruptly, just like clockwork, every 11,500 years.
+I absolutely do believe that, and you know I won't give away your movie, but in the very beginning it mentions that there was an ice age about 10,000 years ago, and a big part of what I say is that ice ages do return in a dependable, predictable cycle. It's a natural cycle, and this cycle is not something that I came up with. This cycle was discovered in the 1970s by a group called CLIMAP, Climate Long Range Investigation Mapping and Prediction. And what they did is they looked at deep sea cores for the last 500,000 years, and they discovered that ice ages have begun or ended abruptly. You talk about abruptly, just like clockwork, every 11,500 years.
 
 [00:49:12] Art Bell:  
 Now you said deep sea cores. Let's talk. We're going to be talking a lot about cores, and I have some evidence that from coring in ice, not under the ocean. But I guess what you're talking about is going to a very deep part of the sea with some sort of robotic apparatus and drilling down and getting a core. Is that correct?
@@ -749,7 +749,7 @@ My God!
 But then what would happen is that all of this ash would rise into the sky, and you know the Earth revolves, so the entire planet would be shrouded in darkness.
 
 [01:22:14] Art Bell:  
-But you're saying everybody within six hundred miles of Yellowstone would virtually be killed instantly.
+But you're saying everybody within 600 miles of Yellowstone would virtually be killed instantly.
 
 [01:22:19] Robert Felix:  
 That is what scientists believe. Yes.
@@ -1244,7 +1244,7 @@ Well, I guess people are not as inclined to measure one as the other. Would that
 I don't know. I've got an article here, August 22, 2002, from the Goddard Space Flight Center, that radar image satellite records are showing that there is an increase in Antarctic sea ice cover. I have another article that shows that glaciers in Antarctica have been moving, and this was March 9, 2003. That glaciers masses of Antarctic ice have been moving twice as fast as usual, and it's there's seven glaciers mentioned here: the Boydell, the Sjogren, the Edgeworth, the Bombardier, the Drygalski. They've actually entered active surging phases toward the sea, so there's if they're surging. I mean, the reason they're surging is because of the added weight. They're surging towards the sea, so there's more of them to melt. So, and also in Greenland, I have scientific these published papers that it's growing thicker, but that's from satellite images that not everybody gets to see. But you can take a cruise ship.
 
 [01:58:08] Art Bell:  
-Well, I know, but if it's an ultimate truth alongside the other truth about Alaska and the areas that we know are melting, I mean, I must tell you, Robert, to look at the North Pole twenty years ago and to look at it now is pretty damn frightening. A lot of it, a high percentage of it, even is just flat gone, Robert. And I'm even hearing rumors that they're encouraging people who are flying over the pole, you know, to go to a quick trip to Europe or whatever, to keep the windows shut while they're going over the pole. Now, you know, maybe that doesn't have any meaning. Maybe it does have meaning. I have no idea. But those who have peeked out of their little windows while going over the North Pole have been astounded at the amount of blue water.
+Well, I know, but if it's an ultimate truth alongside the other truth about Alaska and the areas that we know are melting, I mean, I must tell you, Robert, to look at the North Pole 20 years ago and to look at it now is pretty damn frightening. A lot of it, a high percentage of it, even is just flat gone, Robert. And I'm even hearing rumors that they're encouraging people who are flying over the pole, you know, to go to a quick trip to Europe or whatever, to keep the windows shut while they're going over the pole. Now, you know, maybe that doesn't have any meaning. Maybe it does have meaning. I have no idea. But those who have peeked out of their little windows while going over the North Pole have been astounded at the amount of blue water.
 
 [01:58:56] Robert Felix:  
 Yes.
@@ -1517,7 +1517,7 @@ Those are both very good questions.
 All right.
 
 [02:15:51] Robert Felix:  
-The ice ages, previous ice ages, have lasted for about five thousand years. The ice starts to build up and build up and build up, and but by the end of five thousand years, it's essentially back to normal again. And then at that 11,500-year period, back it comes. As to what happens to the oceans,
+The ice ages, previous ice ages, have lasted for about 5,000 years. The ice starts to build up and build up and build up, and but by the end of five thousand years, it's essentially back to normal again. And then at that 11,500-year period, back it comes. As to what happens to the oceans,
 
 [02:16:12] Art Bell:  
 Yes.

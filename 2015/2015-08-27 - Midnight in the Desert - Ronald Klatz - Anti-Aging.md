@@ -257,7 +257,7 @@ What's wrong with us is that we just will not take charge. We will not fix somet
 Yeah, but it's a seller's market, and by that I mean if you get sick, if you've got nodules in your throat or little things poking out your body where they ought not to be, you don't have any damn choice. You have to go to the doctor and or the hospital, and you have to partake of the system. So it's a seller's market. And
 
 [00:20:38] Ronald Klatz:  
-But the seller is not the doctor. You see, that's what the public doesn't understand. The doctor is as much the victim as the patient. And I know that's hard for a lot of people to get. But doctors' incomes are down, down, down. What doctor? An average doctor in America is earning less today than he was twenty years ago.
+But the seller is not the doctor. You see, that's what the public doesn't understand. The doctor is as much the victim as the patient. And I know that's hard for a lot of people to get. But doctors' incomes are down, down, down. What doctor? An average doctor in America is earning less today than he was 20 years ago.
 
 [00:20:56] Art Bell:  
 I actually believe that. All right, fine. Let me make you the health czar. No such thing. In fact, I'll make you the health dictator, and you are now allowed to do anything you want, and I mean anything at all to fix our healthcare system. What would you do?
@@ -1052,7 +1052,7 @@ Well,
 But she's gorgeous. She's absolutely gorgeous. Four ten. There you go. Anyway, so the Chinese do really seem to have something for everything, nearly, and whether it works or not. But apparently, some of them work.
 
 [01:06:28] Ronald Klatz:  
-Some of them do work, and they work amazingly well. You know, we're kind of kept in the dark in the Western world. You know, there's more to the world than just Western medicine. There is traditional Chinese medicine, which is a body of knowledge that's going back over ten thousand years.
+Some of them do work, and they work amazingly well. You know, we're kind of kept in the dark in the Western world. You know, there's more to the world than just Western medicine. There is traditional Chinese medicine, which is a body of knowledge that's going back over 10,000 years.
 
 [01:06:47] Art Bell:  
 Right.
@@ -1236,7 +1236,7 @@ All right. Fifteen years ago, on my radio program, Doctor, I said that marijuana
 You were absolutely right.
 
 [01:22:35] Art Bell:  
-It's happening now, slowly but surely. Here in Nevada, we've got medical marijuana. In Colorado and Washington, they've got more than that. They've got go buy what you want marijuana. And we're in the middle of a revolution. Finally, fifteen years ago, when I said it, people said I was a devil, and I was leading people into a horrible lifestyle where they will rape and pillage and God knows what. I really took a lot of heat.
+It's happening now, slowly but surely. Here in Nevada, we've got medical marijuana. In Colorado and Washington, they've got more than that. They've got go buy what you want marijuana. And we're in the middle of a revolution. Finally, 15 years ago, when I said it, people said I was a devil, and I was leading people into a horrible lifestyle where they will rape and pillage and God knows what. I really took a lot of heat.
 
 [01:23:03] Ronald Klatz:  
 Marijuana has been a has been the cornerstone of drug therapy.

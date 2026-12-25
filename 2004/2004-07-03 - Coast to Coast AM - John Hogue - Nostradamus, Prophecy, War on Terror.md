@@ -818,7 +818,7 @@ Now, forty years later, in 2000, a Democrat, Vice President, eight years in offi
 You think the Gulf of Tonkin was botched intelligence?
 
 [01:20:04] John Hogue:  
-Yes, there is indication. Even McNamara admitted it. That he, that they actually, after a week, realized that there were no patrol boats from North Vietnam attacking U.S. destroyers. It was then a reason that since they were already engaged in the war, that they would do as forty years later has happened: weapons of mass destruction. And another Texan president's war decided to change the reason why we were there, not because of an incident of weapons of mass destruction, not because of an incident forty years ago in Vietnam, because of Gulf of Tonkin, but for the greater strategic struggle that they had forty years ago with communism. We have with the war on terror.
+Yes, there is indication. Even McNamara admitted it. That he, that they actually, after a week, realized that there were no patrol boats from North Vietnam attacking U.S. destroyers. It was then a reason that since they were already engaged in the war, that they would do as forty years later has happened: weapons of mass destruction. And another Texan president's war decided to change the reason why we were there, not because of an incident of weapons of mass destruction, not because of an incident 40 years ago in Vietnam, because of Gulf of Tonkin, but for the greater strategic struggle that they had 40 years ago with communism. We have with the war on terror.
 
 [01:20:51] Art Bell:  
 What is our current reason for being in Iraq?

@@ -770,7 +770,7 @@ Okay.
 From the high desert, this is Coast to Coast AM, and we've broken another one.
 
 [00:58:30] Art Bell:  
-That's it. All right. Good. Good morning, Good morning, everybody. I guess for most of you, it's morning out there. My guest is Seth Shostak, and he has a program called SETI. We're going to be talking all about that tonight, and the big dish down at Arecibo. And now you may have an idea of how really big the dish at Arecibo is when you're talking about the number of acres of reflective. It's just astounding, and I am definitely going to go see it. We'll get back to Seth in a moment. Here we go again. My guest is Seth Shostak. He's at Arecibo, actually at Arecibo right now, and I am now getting a picture again. So, if just a few of you would go up there and take a look at a time, I'd be very thankful. Kind of stagger it, you know. Think that somebody's doing it now. Try it in ten minutes, and maybe we won't kill it. But I am indeed getting a photograph again, which is really cool of Seth, which will probably result in it getting killed again. But I think I'm getting a live photograph again, Seth. Welcome back.
+That's it. All right. Good. Good morning, Good morning, everybody. I guess for most of you, it's morning out there. My guest is Seth Shostak, and he has a program called SETI. We're going to be talking all about that tonight, and the big dish down at Arecibo. And now you may have an idea of how really big the dish at Arecibo is when you're talking about the number of acres of reflective. It's just astounding, and I am definitely going to go see it. We'll get back to Seth in a moment. Here we go again. My guest is Seth Shostak. He's at Arecibo, actually at Arecibo right now, and I am now getting a picture again. So, if just a few of you would go up there and take a look at a time, I'd be very thankful. Kind of stagger it, you know. Think that somebody's doing it now. Try it in 10 minutes, and maybe we won't kill it. But I am indeed getting a photograph again, which is really cool of Seth, which will probably result in it getting killed again. But I think I'm getting a live photograph again, Seth. Welcome back.
 
 [00:59:42] Seth Shostak:  
 It seems to be working.
@@ -1871,7 +1871,7 @@ Well, it's an interesting idea, Art, but you know the thing is we've got to conv
 Well, let me give you an example of how it could be done. Washington decides it doesn't want this story to have legs, so it calls the British government and the Australian government, which make a few quick calls to the astronomers in question, and threaten all their funding. You will keep this quiet for a while, and all your funding is at stake.
 
 [02:09:38] Seth Shostak:  
-Well, it wouldn't worry us, of course, we're privately funded. But I don't think that I honestly don't think that would work. I think that if I were, say, at the observatory down in Australia, and I've been there, of course, and you know, there are like a hundred people at the observatory. Now they're all getting excited. They've all been you know emailing their friends and relatives, and now somebody comes in from Canberra and says, "Sorry guys, we got to put the lid on this. It's either that or your job."
+Well, it wouldn't worry us, of course, we're privately funded. But I don't think that I honestly don't think that would work. I think that if I were, say, at the observatory down in Australia, and I've been there, of course, and you know, there are like 100 people at the observatory. Now they're all getting excited. They've all been you know emailing their friends and relatives, and now somebody comes in from Canberra and says, "Sorry guys, we got to put the lid on this. It's either that or your job."
 
 [02:10:08] Art Bell:  
 Mm-hmm.
@@ -1901,7 +1901,7 @@ Well, part of the problem is that when you're only using one telescope, you see,
 That's right.
 
 [02:12:28] Seth Shostak:  
-Okay, so that's that's gone for about twelve hours, and so you got to sit there and chew on your fingernails for twelve hours, waiting for it to come back up and and continue looking at it.
+Okay, so that's that's gone for about 12 hours, and so you got to sit there and chew on your fingernails for twelve hours, waiting for it to come back up and and continue looking at it.
 
 [02:12:37] Art Bell:  
 So that happened.

@@ -549,7 +549,7 @@ It's a pleasure to be back with you and your listeners, Art.
 What do you think about that? That thought, you know, I've watched it happen here, William. We generate a lot of the weather that goes east, and if you put clouds up, then we don't fall the forty or even fifty degrees sometimes that we would normally fall at night, and that really changes the dynamics of what is cooking here and then later moves eastward.
 
 [00:51:38] William Thomas:  
-I think you're really onto something there. NASA and NOAA tell us that clouds, of course, are the thermostat of the planet. They regulate temperature. In fact, they make the planet habitable for people like us. And as you just said, when you alter the cloud cover over a region, as normal air traffic has been doing over the last ten years, and now as chemtrails have been doing to an even greater extent over the past three years, you change the heat balance over a region, and you change the weather. And I have not considered this before. You've got me thinking, Art. And of course, this is going to move from west to east.
+I think you're really onto something there. NASA and NOAA tell us that clouds, of course, are the thermostat of the planet. They regulate temperature. In fact, they make the planet habitable for people like us. And as you just said, when you alter the cloud cover over a region, as normal air traffic has been doing over the last 10 years, and now as chemtrails have been doing to an even greater extent over the past three years, you change the heat balance over a region, and you change the weather. And I have not considered this before. You've got me thinking, Art. And of course, this is going to move from west to east.
 
 [00:52:14] Art Bell:  
 That's right.

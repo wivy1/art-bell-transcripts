@@ -1870,7 +1870,7 @@ Because after what I've seen, it would turn our civilization upside down.
 Well, why don't you enlarge on that a little bit, then? What do you mean it would turn civilization upside down? What have you seen?
 
 [02:00:38] Caller 10 (Bob):  
-Number one, I've worked with people, investigative community, and I've investigated the Information UFO phenomena for about twenty five years, like I said.
+Number one, I've worked with people, investigative community, and I've investigated the Information UFO phenomena for about 25 years, like I said.
 
 [02:00:47] Art Bell:  
 Yeah, you said that already.

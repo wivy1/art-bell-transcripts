@@ -373,7 +373,7 @@ And they've got the DL telephone right now in stock and almost out of stock. It 
 All right, George. A few minutes here before the top of the hour. I guess we're going to jump around a lot. There, you say there's a lot of information out of Russia. How do you think this will be received here? In other words, a lot of that information must kind of chop away at whatever government cover-up is going on here.
 
 [00:31:08] George Knapp:  
-Well, I'd have to agree with you, but thus far they've done pretty much what they always do - they ignore it. I mean, I guess they're hoping we'll just go away, which is not going to happen. So far, even though this information has been described by some ufologists as some of the most important stuff to come out in the last twenty years, the government thus far is keeping is keeping arm's length from this. I have passed this information along to some congressional investigators who found it found it very interesting. What will happen to it? I really don't know.
+Well, I'd have to agree with you, but thus far they've done pretty much what they always do - they ignore it. I mean, I guess they're hoping we'll just go away, which is not going to happen. So far, even though this information has been described by some ufologists as some of the most important stuff to come out in the last 20 years, the government thus far is keeping is keeping arm's length from this. I have passed this information along to some congressional investigators who found it found it very interesting. What will happen to it? I really don't know.
 
 [00:31:40] Art Bell:  
 Yeah, you've got to wonder where they find the stone wall. And I also sometimes wonder, and I wonder if you do, since you're a major investigator in this area, George.
@@ -802,7 +802,7 @@ I don't think that they'll ever do it. I think the only way that they would do i
 I think it's also possible that maybe they have a reason for not coming clean with us, maybe maybe there really is some dark side to this. Maybe we really would panic in the streets if the whole truth came out. And it may also be that the government, although they have more information than us, they don't have the complete picture themselves.
 
 [01:06:14] Caller 5 (Wendy):  
-It seems to me, especially within the last ten years, like we've almost been in a constant barrage of UFO movies, UFO sightings, reporting. It seems to me like it's almost a desensitizing process. So I was- that was my question.
+It seems to me, especially within the last 10 years, like we've almost been in a constant barrage of UFO movies, UFO sightings, reporting. It seems to me like it's almost a desensitizing process. So I was- that was my question.
 
 [01:06:36] George Knapp:  
 Well, I'd agree with you, and Art and I discussed it a little bit earlier. That, whether or not there really is a program like that, it sure seems like it.

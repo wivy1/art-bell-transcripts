@@ -56,7 +56,7 @@ Happy birthday, Art. This is David Masters, and it's amazing that you've lived a
 Hi Trey, your listeners may not know you by this name, but this is Dad. And here it is again, another birthday. And may you have had, and may you have, whichever the case may be, the happiest and happiest of all. And from Ricky too.
 
 [00:05:42] Caller 4 (Bryce Zabel) (recording):  
-Hey Art, it's Bryce Zabel. Hey listen, since majestic twelve forced NBC to cancel Dark Skies, had to go underground. I mean I'm sure you know what I mean. After all, you're out there hiding in the desert, right? Anyway, I'm calling from a payphone right now, so I can't stay on long. Their traces are so good these days. You got less than thirty seconds, and then they're on you like a cheap black suit chase. So here's the message: Happy birthday, Art. I mean, enjoy it while you can, man, because when they come after you got no time for cake or blowing out candles. Party on, Art. I gotta go.
+Hey Art, it's Bryce Zabel. Hey listen, since majestic twelve forced NBC to cancel Dark Skies, had to go underground. I mean I'm sure you know what I mean. After all, you're out there hiding in the desert, right? Anyway, I'm calling from a payphone right now, so I can't stay on long. Their traces are so good these days. You got less than 30 seconds, and then they're on you like a cheap black suit chase. So here's the message: Happy birthday, Art. I mean, enjoy it while you can, man, because when they come after you got no time for cake or blowing out candles. Party on, Art. I gotta go.
 
 [00:06:15] Andy Ludlum (recording):  
 Art, it's Andy Ludlum from KABC in Los Angeles. Happy birthday from all of us here in LA. You already got your present last month. That's when you got your best ratings ever, and continued with the number one overnight show in Los Angeles. Happy birthday and continued success, Art.
@@ -404,13 +404,13 @@ And then pops into sunlight.
 Yes.
 
 [00:37:19] Richard C. Hoagland:  
-The one that then decides to slow down and kind of stop and park right off the port bow for a while, and then begins to drift backward with the clouds opposite its original motion, and then drifts down back toward its original direction. That object, if you actually trace it in terms of position relative to the center of the Earth, is going from a high orbit, meaning at the shuttle or above, to a lower orbit, meaning below the shuttle in terms of its reference to the center of the Earth. Now there is something in celestial mechanics one and one, which is that high orbits take longer to go around something than low orbits. That's why the moon takes a month to go around the Earth, and the shuttle takes ninety minutes.
+The one that then decides to slow down and kind of stop and park right off the port bow for a while, and then begins to drift backward with the clouds opposite its original motion, and then drifts down back toward its original direction. That object, if you actually trace it in terms of position relative to the center of the Earth, is going from a high orbit, meaning at the shuttle or above, to a lower orbit, meaning below the shuttle in terms of its reference to the center of the Earth. Now there is something in celestial mechanics one and one, which is that high orbits take longer to go around something than low orbits. That's why the moon takes a month to go around the Earth, and the shuttle takes 90 minutes.
 
 [00:38:05] Art Bell:  
 Sure,
 
 [00:38:06] Richard C. Hoagland:  
-The moon is quarter million miles away, and the shuttle is two hundred miles up.
+The moon is quarter million miles away, and the shuttle is 200 miles up.
 
 [00:38:09] Art Bell:  
 Right.
@@ -1014,7 +1014,7 @@ Happy birthday, Art. This is David Masters, and it's amazing that you've lived a
 Hi, Trey. Your listeners may not know you by this name, but this is Dad, and here it is again, another birthday, and may you have had and may you have, whichever the case may be, the happiest and happiest of all, and from Ricky too.
 
 [01:26:18] Caller 4 (Bryce Zabel) (recording):  
-Hey, Art, it's Bryce Zabel. Hey, listen, since Majestic Twelve forced NBC to cancel Dark Skies, had to go underground. I mean, I'm sure you know what I mean. After all, you're out there hiding in the desert, right? Anyway, I'm calling from a payphone right now, so I can't stay on long. The traces are so good these days. You got less than thirty seconds, and then they're on you like a cheap black suit chase. So here's the message: Happy birthday, Art. I mean, enjoy it while you can, man, because when they come after you got no time for cake or blowing out candles. Party on, Art. I gotta go.
+Hey, Art, it's Bryce Zabel. Hey, listen, since Majestic Twelve forced NBC to cancel Dark Skies, had to go underground. I mean, I'm sure you know what I mean. After all, you're out there hiding in the desert, right? Anyway, I'm calling from a payphone right now, so I can't stay on long. The traces are so good these days. You got less than 30 seconds, and then they're on you like a cheap black suit chase. So here's the message: Happy birthday, Art. I mean, enjoy it while you can, man, because when they come after you got no time for cake or blowing out candles. Party on, Art. I gotta go.
 
 [01:26:52] Andy Ludlum (recording):  
 Art, it's Andy Ludlum from KABC in Los Angeles. Happy birthday from all of us here in LA. You already got your present last month. That's when you got your best ratings ever, and continued with the number one overnight show in Los Angeles. Happy birthday, and continued success, Art.
@@ -1171,7 +1171,7 @@ That was really kind of weird. The spacecraft itself is a tetrahedral spacecraft
 Yes.
 
 [01:41:51] Richard C. Hoagland:  
-Is this little twenty-two pound rover with two TV cameras, color, and some other gadgets on it? Right.
+Is this little 22 pound rover with two TV cameras, color, and some other gadgets on it? Right.
 
 [01:41:58] Art Bell:  
 Right.
@@ -1461,7 +1461,7 @@ They are moving basically in the same dimension. There's not much variance above
 Yes.
 
 [01:54:48] Richard C. Hoagland:  
-When you get when you send these spacecraft out on these trajectories, even for Pathfinder on this fast, shallow trajectory, by the time you get to Mars, within a few days, you are moving parallel or almost parallel. In this case, within fifteen degrees of parallel to its orbit around the sun. So you're closing in at a very shallow angle.
+When you get when you send these spacecraft out on these trajectories, even for Pathfinder on this fast, shallow trajectory, by the time you get to Mars, within a few days, you are moving parallel or almost parallel. In this case, within 15 degrees of parallel to its orbit around the sun. So you're closing in at a very shallow angle.
 
 [01:55:13] Art Bell:  
 I see.
@@ -1559,7 +1559,7 @@ Well, what's important for everyone to know, yourself included, is that I have b
 Okay,
 
 [02:04:30] Richard C. Hoagland:  
-One was the Senate Foreign Relations Committee, which is where I first encountered it about ten years ago, and I encountered it at the staff level, and it was being used, albeit in a tentative, exploratory fashion, to, you know, augment the function of the committee, which is to hold hearings and to ascertain the truth of witnesses, things like that.
+One was the Senate Foreign Relations Committee, which is where I first encountered it about 10 years ago, and I encountered it at the staff level, and it was being used, albeit in a tentative, exploratory fashion, to, you know, augment the function of the committee, which is to hold hearings and to ascertain the truth of witnesses, things like that.
 
 [02:04:53] Art Bell:  
 Okay.
@@ -1859,7 +1859,7 @@ It has triggered a paralysis reaction.
 That's right.
 
 [02:25:10] Richard C. Hoagland:  
-To where? Look, if someone were to set off a firecracker in a garbage can in Phoenix on the 20th or the 18th or the 19th or whatever, the media would be all over Phoenix, given all these rumors, and we could land on Mars and have live Martians come out of the pyramids, and they'd be ignored, practically. All right. In other words, this could be a wondrous diversion because of this connection, this seminal symbolic connection. Because in the numbers and in the cartography we're going to put on the web, Phoenix has played a pivotal role celestially in the targeting of the landing sites on the Moon and in the picking of the time and the date of the landing site on Mars, going back over thirty years. We can prove that.
+To where? Look, if someone were to set off a firecracker in a garbage can in Phoenix on the 20th or the 18th or the 19th or whatever, the media would be all over Phoenix, given all these rumors, and we could land on Mars and have live Martians come out of the pyramids, and they'd be ignored, practically. All right. In other words, this could be a wondrous diversion because of this connection, this seminal symbolic connection. Because in the numbers and in the cartography we're going to put on the web, Phoenix has played a pivotal role celestially in the targeting of the landing sites on the Moon and in the picking of the time and the date of the landing site on Mars, going back over 30 years. We can prove that.
 
 [02:25:58] Art Bell:  
 So you're suggesting whatever it is, it would be a diversion.

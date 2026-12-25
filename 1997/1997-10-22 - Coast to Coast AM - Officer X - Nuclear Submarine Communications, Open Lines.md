@@ -156,13 +156,13 @@ Certainly, to you know, to a limited extent, I can tell you what they carried wh
 Wow!
 
 [00:17:55] Officer X:  
-That's about eighty miles an hour, and these operate off. They sense magnetic fields, and you know, or explode when they are near the enemy's target. When they sense the magnetic field,
+That's about 80 miles an hour, and these operate off. They sense magnetic fields, and you know, or explode when they are near the enemy's target. When they sense the magnetic field,
 
 [00:18:11] Art Bell:  
 Sixty miles an hour?
 
 [00:18:13] Officer X:  
-Closer to eighty miles an hour. I'm sorry, eighty miles an hour. Correct.
+Closer to 80 miles an hour. I'm sorry, 80 miles an hour. Correct.
 
 [00:18:17] Art Bell:  
 Good lord.

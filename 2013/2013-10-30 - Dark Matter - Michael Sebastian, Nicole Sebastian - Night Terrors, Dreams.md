@@ -1024,7 +1024,7 @@ And I'm going to just lead right with the animals. We tend to reincarnate with o
 Yes.
 
 [01:53:52] Nicole Sebastian:  
-If you've got the love bond, which typically you know, pet and pet owners do, and they reincarnate with their owners, even go back and forth from cat to dog, etc., etc. And you'll know because they'll exhibit a behavior in the present life, something that resembles your animal that maybe you had ten years ago. That's passed on. They'll exhibit the same behavior, and that's how that'll be an identifier to the fact that this is the same soul. So that's a nice thought, something to share.
+If you've got the love bond, which typically you know, pet and pet owners do, and they reincarnate with their owners, even go back and forth from cat to dog, etc., etc. And you'll know because they'll exhibit a behavior in the present life, something that resembles your animal that maybe you had 10 years ago. That's passed on. They'll exhibit the same behavior, and that's how that'll be an identifier to the fact that this is the same soul. So that's a nice thought, something to share.
 
 [01:54:28] Art Bell:  
 Well, it's a nice thought, but you know, I mean, cats to some degree and dogs act the same way. So I'm not sure that that's easily-
@@ -1355,7 +1355,7 @@ And-
 I - folks, would you say he's having a prophetic dream, or what does that sound like?
 
 [02:25:04] Caller 5 (Dave):  
-I don't know what the dream meant, but now every time we go under overpasses, even if it's twenty feet tall, I'm still afraid that we're going to hit it.
+I don't know what the dream meant, but now every time we go under overpasses, even if it's 20 feet tall, I'm still afraid that we're going to hit it.
 
 [02:25:13] Art Bell:  
 I hear you, prophetic dreams, folks, or what?

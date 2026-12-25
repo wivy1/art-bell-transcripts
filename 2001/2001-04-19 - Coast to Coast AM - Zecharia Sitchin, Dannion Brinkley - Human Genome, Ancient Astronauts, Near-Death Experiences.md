@@ -650,7 +650,7 @@ Well, after out of the service, I mean, the service was only a training ground t
 Well, it's made you- it made you more proficient.
 
 [00:50:32] Dannion Brinkley:  
-Oh yeah, it gave and it gave me the thrill of a precision of executing where I would overpower an enemy at six hundred yards.
+Oh yeah, it gave and it gave me the thrill of a precision of executing where I would overpower an enemy at 600 yards.
 
 [00:50:41] Art Bell:  
 Yeah.

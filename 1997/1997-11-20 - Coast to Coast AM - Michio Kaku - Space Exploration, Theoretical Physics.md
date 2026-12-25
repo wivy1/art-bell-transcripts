@@ -1871,7 +1871,7 @@ I have a question about the new experiments that have been done by a Dr. Nicolas
 Okay.
 
 [03:21:44] Caller 10:  
-Okay. As a matter of fact, it says down here the details of the scientific literature hasn't been published as of yet. Anyway, they have separated the photons, the electromagnetic energy packets a distance of seven miles.
+Okay. As a matter of fact, it says down here the details of the scientific literature hasn't been published as of yet. Anyway, they have separated the photons, the electromagnetic energy packets a distance of 7 miles.
 
 [03:21:59] Michio Kaku:  
 Right.

@@ -1805,7 +1805,7 @@ Yeah, I wasn't there then.
 Okay,
 
 [02:43:42] Caller 14 (Bill):  
-I was. I worked for the military, for the Air Force at Edwards Air Force Base, and so for twenty years I had to go up there at least six times a year and spend a week or two up there because I had nineteen sites, microwave sites, including that radar site from Utah back to Edwards, and across Area 51. I had one that looked right down over Area 51. I used to go up there, and after the helicopters let me through, after I finished my work that I had to do. Wait a minute.
+I was. I worked for the military, for the Air Force at Edwards Air Force Base, and so for 20 years I had to go up there at least six times a year and spend a week or two up there because I had nineteen sites, microwave sites, including that radar site from Utah back to Edwards, and across Area 51. I had one that looked right down over Area 51. I used to go up there, and after the helicopters let me through, after I finished my work that I had to do. Wait a minute.
 
 [02:44:16] Art Bell:  
 Why did the helicopters let you through?
@@ -2270,19 +2270,19 @@ Oh, that's wonderful. Let me take out my gum. I almost swallowed it there. So ex
 Oh, it'll get better.
 
 [03:14:19] Caller 22:  
-Okay, okay. Here's one for you. It's not a UFO story, but it's an absolutely true story that happened about twenty two years ago. Back in the late fifties, early sixties, I was a youngster back east, and I had a great aunt who I spent a lot of time with. We were very close, and then about the mid sixties, when I was about ten, she and my parents had a falling out, and I wasn't allowed to see her anymore.
+Okay, okay. Here's one for you. It's not a UFO story, but it's an absolutely true story that happened about 22 years ago. Back in the late fifties, early sixties, I was a youngster back east, and I had a great aunt who I spent a lot of time with. We were very close, and then about the mid sixties, when I was about ten, she and my parents had a falling out, and I wasn't allowed to see her anymore.
 
 [03:14:50] Art Bell:  
 Right.
 
 [03:14:51] Caller 22:  
-And then about ten years after that, she died, but I didn't go to the funeral. And then about twenty two years ago, I was visiting my hometown, and I said, "I wonder if I went to the cemetery, if I could find my great aunt's grave." So I had been there as a child, maybe when I was six or seven, and I barely remembered how to get to the place. I ended I drove, and I ended up on a side street, but it was next to the cemetery, so it was a nice day. I got out of the car, walked along the edge of the property where there was a little stone wall, and then I got to a break in the wall, and there was a pathway that I guess the digging equipment and groundskeepers used that for access. So I said, "Well, I'll just go in here," because it was very large cemetery, thousands of graves.
+And then about ten years after that, she died, but I didn't go to the funeral. And then about 22 years ago, I was visiting my hometown, and I said, "I wonder if I went to the cemetery, if I could find my great aunt's grave." So I had been there as a child, maybe when I was six or seven, and I barely remembered how to get to the place. I ended I drove, and I ended up on a side street, but it was next to the cemetery, so it was a nice day. I got out of the car, walked along the edge of the property where there was a little stone wall, and then I got to a break in the wall, and there was a pathway that I guess the digging equipment and groundskeepers used that for access. So I said, "Well, I'll just go in here," because it was very large cemetery, thousands of graves.
 
 [03:15:47] Art Bell:  
 Okay.
 
 [03:15:47] Caller 22:  
-So I walk down this service path for about twenty feet, and then I stop, and I look to my right, and like four or five headstones down that row is my great aunt's grave.
+So I walk down this service path for about 20 feet, and then I stop, and I look to my right, and like four or five headstones down that row is my great aunt's grave.
 
 [03:16:04] Art Bell:  
 Okay.

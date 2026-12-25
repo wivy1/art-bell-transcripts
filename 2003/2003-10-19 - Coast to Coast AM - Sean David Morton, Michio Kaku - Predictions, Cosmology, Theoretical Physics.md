@@ -248,13 +248,13 @@ And we put in the word Denver, and actually it comes out Denver possible second 
 Well, that's terrible news because you'd have to imagine the size of the catastrophic event that would move our nation's capital that far west. It would be really bad.
 
 [00:29:33] Sean David Morton:  
-Would be well, it would. It would get to the point of where well, already, for example, the Internal Revenue Service, the Environmental Protection Agency, you know, over the course of the last ten years, the federal government has been moving offices directly out there to Denver. Let me see. Let me go down this here because I want to be able to get all these in.
+Would be well, it would. It would get to the point of where well, already, for example, the Internal Revenue Service, the Environmental Protection Agency, you know, over the course of the last 10 years, the federal government has been moving offices directly out there to Denver. Let me see. Let me go down this here because I want to be able to get all these in.
 
 [00:29:51] Art Bell:  
 Yo, Mount Rainier. Now I'm jumping around, but I kind of know how people are going to want to hear things. You're going to make a specific prediction about the eruption of Mount Rainier. That's going to get lot of people's attention.
 
 [00:30:01] Sean David Morton:  
-This is the biggest, the most, and most shocking one. For many, many years, I've known that the trigger for a large number of prophecies and predictions that are going to happen on the West Coast are all directly linked to the eruption of Mount Rainier. Mount Rainier is considered the most dangerous volcano in North America. The weak side of Mount Rainier faces the city of Seattle. There are so many people. There are something like twenty five thousand people that that have actually built homes directly in the volcanic flumes coming down from Rainier. So when we put this into the code, Mount Rainier, the code specifically said Mount Rainier will erupt in 1811, and it gave the first date of the eruption for Mount Rainier, and the second date it said and will erupt also in 2005.
+This is the biggest, the most, and most shocking one. For many, many years, I've known that the trigger for a large number of prophecies and predictions that are going to happen on the West Coast are all directly linked to the eruption of Mount Rainier. Mount Rainier is considered the most dangerous volcano in North America. The weak side of Mount Rainier faces the city of Seattle. There are so many people. There are something like 25,000 people that that have actually built homes directly in the volcanic flumes coming down from Rainier. So when we put this into the code, Mount Rainier, the code specifically said Mount Rainier will erupt in 1811, and it gave the first date of the eruption for Mount Rainier, and the second date it said and will erupt also in 2005.
 
 [00:30:45] Art Bell:  
 All right. Now I want to know something about these predictions. It sounds, as I listen to you, like what's coming from you now is more Bible code than it is Sean. Or is it Sean and Bible code?
@@ -1688,7 +1688,7 @@ Yeah, that's right. It really starts from here. Bush says that well, the Chinese
 Although they are cranking up.
 
 [02:21:18] Michio Kaku:  
-They're cranking up. So in the future, China will be a problem. But President Bush is pointing at the Chinese today, stating that that's the reason why we're not going to do it. And the Chinese look at us and say, "Well, you're a bunch of hypocrites. You've been polluting the atmosphere for two hundred years, and then you blame the Chinese for a future production of carbon dioxide. It doesn't add up.
+They're cranking up. So in the future, China will be a problem. But President Bush is pointing at the Chinese today, stating that that's the reason why we're not going to do it. And the Chinese look at us and say, "Well, you're a bunch of hypocrites. You've been polluting the atmosphere for 200 years, and then you blame the Chinese for a future production of carbon dioxide. It doesn't add up.
 
 [02:21:40] Art Bell:  
 All right, onto a more cheerful subject. I do want to take some calls here shortly. Really have been a few extremely recent breakthroughs in the world of genes and the study of genes and aging,

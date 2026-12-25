@@ -1273,7 +1273,7 @@ Well, the odd thing now is that I began again to go to church. I had quit when I
 Do you think that when you're in church, those around you and or the priest detect and feel something? They know they're in the presence of you.
 
 [01:12:23] Caller 16 (Nicholas):  
-Yes, in fact, over the past six months, I've talked with several rabbis, several Catholic priests, one Greek Orthodox priest, several Native American church leaders. Actually, not in the Native American church, but elders. I've talked with dozens of people, and basically they have the same response. As one priest told me, I've healed about twelve people now, and seem to have this gift, and I can't explain that. It's a wonderful gift, but he told me that based on a lot of dreams I was having-dreams of the world on fire, things like this.
+Yes, in fact, over the past six months, I've talked with several rabbis, several Catholic priests, one Greek Orthodox priest, several Native American church leaders. Actually, not in the Native American church, but elders. I've talked with dozens of people, and basically they have the same response. As one priest told me, I've healed about 12 people now, and seem to have this gift, and I can't explain that. It's a wonderful gift, but he told me that based on a lot of dreams I was having-dreams of the world on fire, things like this.
 
 [01:13:03] Art Bell:  
 Yes,
@@ -2332,7 +2332,7 @@ Yeah,
 That's absolute. People have no idea how violent the weather has been. This
 
 [01:52:56] Caller 32 (Walt):  
-Oh, it was. I stood with at my front door and watched the storm come through, and it came through at seventy miles an hour. They said, and it was horizontal rain. I could swear those trees uprooted all over the place here, and I could swear I saw the maples in my front yard. Those trunks were bent, and I was crossing my fingers.
+Oh, it was. I stood with at my front door and watched the storm come through, and it came through at 70 miles an hour. They said, and it was horizontal rain. I could swear those trees uprooted all over the place here, and I could swear I saw the maples in my front yard. Those trunks were bent, and I was crossing my fingers.
 
 [01:53:17] Art Bell:  
 That's scary stuff.

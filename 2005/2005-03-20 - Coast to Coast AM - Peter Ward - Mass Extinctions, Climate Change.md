@@ -110,7 +110,7 @@ How far south of the border are you?
 Oh, ten miles.
 
 [00:26:50] Art Bell:  
-Ten miles. Well, then that's definitely. I mean, you're right. KFI is probably near Class A coverage.
+10 miles. Well, then that's definitely. I mean, you're right. KFI is probably near Class A coverage.
 
 [00:26:56] Caller 3 (Charlie):  
 Yeah, if we, if I try to get a nearer station, when I'm down here like this, it depends upon how many Mexican stations you want to get in the background.
@@ -1655,7 +1655,7 @@ But we could talk about the good news.
 Oh, I'm all for that. Let's hear the good news.
 
 [01:57:27] Peter Ward:  
-The good news is we're living on a much safer planet than we had considered previously. The good news is the rate at which rocks from space are falling down on us is much lower than we had worried about ten years ago.
+The good news is we're living on a much safer planet than we had considered previously. The good news is the rate at which rocks from space are falling down on us is much lower than we had worried about 10 years ago.
 
 [01:57:43] Peter Ward:  
 But the bad news is that a number of us who study rocks from space falling on the planet as a danger are trying to get a conduit to politicians. And here's why: in 1908, as you know, there was a big event in Siberia around the place called Tunguska, and this was a 50 meter wide meteor which exploded in the atmosphere, knocked down a huge amount of forest around there. It's called the Tunguska event. Right. We now know is caused by again a small asteroid, a big meteor, whatever you want to call it. It was an airburst, and the airburst had enough energy to the equivalent to several Hiroshima size atomic bombs. Now we can expect things that size to hit the atmosphere about once every hundred years, and since that was about 100 years ago, all things being equal, we should expect another such event. Had that air burst happened over a big city,
@@ -1724,7 +1724,7 @@ You wouldn't see it.
 You wouldn't see it.
 
 [02:01:25] Peter Ward:  
-Fifty meters coming at that speed. There's just no way. There's not enough people out looking for 50 meter stuff out beyond the Earth's atmosphere. It would come in. It would do its job. It'd be over, and no one would know what happened.
+50 meters coming at that speed. There's just no way. There's not enough people out looking for 50 meter stuff out beyond the Earth's atmosphere. It would come in. It would do its job. It'd be over, and no one would know what happened.
 
 [02:01:39] Art Bell:  
 We'd never see it coming.

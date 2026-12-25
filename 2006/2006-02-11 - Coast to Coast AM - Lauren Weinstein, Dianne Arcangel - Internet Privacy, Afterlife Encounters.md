@@ -926,7 +926,7 @@ It's because I haven't had one.
 And when didn't you? Didn't you say at the very beginning of the interview you've had an NDE?
 
 [01:07:32] Dianne Arcangel:  
-I have, but and during my near death experience, I did see apparitions. I talked with God, but I mean, in my waking state, in my life here, in my normal life, I have not had an afterlife encounter. So yeah, I turn. In fact, we're talking about why I wrote the book. I wrote the book because I wanted to change world view. I had these ninety people saying, "Let's go for it. Let's do it. Let's all take a stand together. We've got to stop the cycle." My colleagues, let's go. Let's go. Let's do it. But I had just lost my husband.
+I have, but and during my near death experience, I did see apparitions. I talked with God, but I mean, in my waking state, in my life here, in my normal life, I have not had an afterlife encounter. So yeah, I turn. In fact, we're talking about why I wrote the book. I wrote the book because I wanted to change world view. I had these 90 people saying, "Let's go for it. Let's do it. Let's all take a stand together. We've got to stop the cycle." My colleagues, let's go. Let's go. Let's do it. But I had just lost my husband.
 
 [01:08:14] Art Bell:  
 Yes.
@@ -1051,7 +1051,7 @@ Ha ha! Yes, that's Ramona.
 
 That'd be her, all right.
 
-> She insisted to be your personal spiritual guide. She fought like a tiger for days, and finally today they gave in. Normally it takes years of training to become a guide, but Ramona insisted. She told them, " I took care of Art for fifteen years. What training do you think I need?" One of your regular guides will be with her at all times, but believe me, she's in charge.
+> She insisted to be your personal spiritual guide. She fought like a tiger for days, and finally today they gave in. Normally it takes years of training to become a guide, but Ramona insisted. She told them, " I took care of Art for 15 years. What training do you think I need?" One of your regular guides will be with her at all times, but believe me, she's in charge.
 
 Now it goes on and on, and I will not burden you with any more. But I'm telling you that there are endless numbers of things like her flash temper, like her determination, like the fact that Yeti is indeed I knew for a fact, and she told me that Yeti was her familiar. All of these things, and especially the temper part, this woman never in a million years could have known about. So I've been contacted, Dianne. I'm sorry to have absorbed so much time with all of that, but I'm telling you, Dianne, it hit me between the eyes like a bullet, and there is no question about it. That's Ramona through and through and through and through, and she contacted this lady who has had no relationship to me whatsoever. What do you think?
 
@@ -1314,7 +1314,7 @@ So, according to Lloyd, they go in and they do something that has more energy. S
 And so it in essence replaces it or pushes it out of the way or what?
 
 [01:47:08] Dianne Arcangel:  
-It covers over it basically. It's it. It would be for instance if you come into the room, there are counters now, like Geiger counters, so to speak. They can measure your energy. When you get up and move, they can say, "Okay, Art was here." Now there may be fifty-five people who can come in and sit in the same chair, but your energy will remain because your energy is higher. However, let's say a medium comes in. Medium's energy is very high. It's very, very spiritual. Not that you're not, but their energy is extremely high, more than most people. They may sit in your chair. Now, when that person gets up, we put the Geiger counter down. We measure that person's energy. Yours is no longer there. It's not that it's not there, but the new energy has replaced it.
+It covers over it basically. It's it. It would be for instance if you come into the room, there are counters now, like Geiger counters, so to speak. They can measure your energy. When you get up and move, they can say, "Okay, Art was here." Now there may be 55 people who can come in and sit in the same chair, but your energy will remain because your energy is higher. However, let's say a medium comes in. Medium's energy is very high. It's very, very spiritual. Not that you're not, but their energy is extremely high, more than most people. They may sit in your chair. Now, when that person gets up, we put the Geiger counter down. We measure that person's energy. Yours is no longer there. It's not that it's not there, but the new energy has replaced it.
 
 [01:47:55] Art Bell:  
 The old energy. You keep saying Geiger counter. Do you really mean Geiger counter?
@@ -1383,7 +1383,7 @@ That can I answer for absolute sure, scientifically? I don't know. I know that I
 Oh.
 
 [01:51:35] Dianne Arcangel:  
-Such as of the war in the Persian Gulf. Now, take into account my near-death experience was more than twenty years ago.
+Such as of the war in the Persian Gulf. Now, take into account my near-death experience was more than 20 years ago.
 
 [01:51:42] Art Bell:  
 Right.
@@ -1743,7 +1743,7 @@ There is. There's email contact.
 That's good enough then. Wildcard line, you're on the air with Dianne Arcangel. Hi.
 
 [02:10:50] Caller 2 (Sandra):  
-Hi, Art. Hi, Dianne. This is Sandra in Ohio, and I called last week. Art, too, by the way. I've been a listener for nearly five years, and I love you and love your show. I've been a professional astrologer and medium for over twenty years, and I write in biomolecular medicine. A couple of things, Dianne. Could you give a little more information on the acclimating period when someone crosses over? That concept, and also I've noticed in my own mediumship practice that runs in the family that some people in spirit, when I get in touch with them, seem to have an obsessive focus on a particular relative or person when they're relaying messages through me. Usually, the person is a child that there's an obsessive focus on. And one of the things that I've come to the conclusion of about that is usually that happens when they're preparing to come back, when that spirit is preparing to come back through that individual through the bloodline or the family line, and they almost end up with that person as a kind of an assignment in order so they're preparing their ancestor, so to speak.
+Hi, Art. Hi, Dianne. This is Sandra in Ohio, and I called last week. Art, too, by the way. I've been a listener for nearly five years, and I love you and love your show. I've been a professional astrologer and medium for over 20 years, and I write in biomolecular medicine. A couple of things, Dianne. Could you give a little more information on the acclimating period when someone crosses over? That concept, and also I've noticed in my own mediumship practice that runs in the family that some people in spirit, when I get in touch with them, seem to have an obsessive focus on a particular relative or person when they're relaying messages through me. Usually, the person is a child that there's an obsessive focus on. And one of the things that I've come to the conclusion of about that is usually that happens when they're preparing to come back, when that spirit is preparing to come back through that individual through the bloodline or the family line, and they almost end up with that person as a kind of an assignment in order so they're preparing their ancestor, so to speak.
 
 [02:11:53] Art Bell:  
 All right, that's a lot you've laid on her. Take the last one first, and we'll go backwards because those are good. Go ahead.

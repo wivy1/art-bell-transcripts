@@ -2276,7 +2276,7 @@ So I'm not a novice.
 Is it or is it not? Forgetting about what the right thing to say here is, is it or is it not a legitimate path to that state of consciousness?
 
 [01:44:13] William Buhlman:  
-Well, I can say this: Shamans have been taking ayahuasca and other plant medicines for ten thousand years, and doing it productively in their own culture. But my this is my personal take: is is that it distorts reality, and I don't recommend it to my students. I don't recommend it to those who attend my workshops.
+Well, I can say this: Shamans have been taking ayahuasca and other plant medicines for 10,000 years, and doing it productively in their own culture. But my this is my personal take: is is that it distorts reality, and I don't recommend it to my students. I don't recommend it to those who attend my workshops.
 
 [01:44:36] Art Bell:  
 But the whole thing is a distortion of reality, as we feel it now.
@@ -2524,7 +2524,7 @@ I mean, people forget the most rapidly growing religion in the world is Islam. T
 Well, I mean, you know, but see, but a Christian might say, probably would say, "Well, yeah, that's how Islam got started. It's not the real thing. Our Christianity-that's the our Christianity-is the real thing. Therefore, anything of a spiritual, detached spiritual nature is is something other than what I read in the Bible."
 
 [02:01:02] William Buhlman:  
-Well, then you should read the Bible a little closer, because in First Corinthians, Saint Paul talks about. He states, "I know someone in Christ who, fourteen years ago, whether in the body or out of the body, was called up to the third heaven." I mean, and this goes on and on about different comments about so-called Christian saints having out-of-body experiences.
+Well, then you should read the Bible a little closer, because in First Corinthians, Saint Paul talks about. He states, "I know someone in Christ who, 14 years ago, whether in the body or out of the body, was called up to the third heaven." I mean, and this goes on and on about different comments about so-called Christian saints having out-of-body experiences.
 
 [02:01:28] Art Bell:  
 But gee, know it's a matter of interpretation.
@@ -2659,7 +2659,7 @@ Oh, absolutely. And you know what I found really interesting is that there seems
 Yes.
 
 [02:13:58] William Buhlman:  
-Now, just think-it was only ten years ago that psychic phenomena was really widely discussed, and now suddenly it's just exploding. Not only psychic phenomena to the point, but now the subject of OBEs. Absolutely. You know, many people feel this is part of our evolutionary process because we are heading towards being a non-physical species.
+Now, just think-it was only 10 years ago that psychic phenomena was really widely discussed, and now suddenly it's just exploding. Not only psychic phenomena to the point, but now the subject of OBEs. Absolutely. You know, many people feel this is part of our evolutionary process because we are heading towards being a non-physical species.
 
 [02:14:22] Art Bell:  
 You think that will be some future moment of evolution when we actually simply discard the physical?

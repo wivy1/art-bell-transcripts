@@ -764,7 +764,7 @@ All right, it's great to be talking to you.
 Great to have you. Your background, boy, you have you've done a lot, haven't you?
 
 [00:38:10] James Cox:  
-Yes, I was pretty much in the defense industry for twenty years working on propulsion, ever since I was a kid, when Sputnik went up in 1957, I got interested in rockets, and that pretty well launched me into an engineering career.
+Yes, I was pretty much in the defense industry for 20 years working on propulsion, ever since I was a kid, when Sputnik went up in 1957, I got interested in rockets, and that pretty well launched me into an engineering career.
 
 [00:38:24] Art Bell:  
 Uh huh. And you are presently 57 years old, is that right?
@@ -899,7 +899,7 @@ All right. How far out? Just so my mind can try and grasp this, are these lead w
 The radius is about three inches.
 
 [00:45:24] Art Bell:  
-Only about three inches.
+Only about 3 inches.
 
 [00:45:26] James Cox:  
 That's right.
@@ -920,7 +920,7 @@ Well, the motor starts to smoke, and the circuit breaker trips.
 Other than that, well, what? Let's see. How can I rephrase this? What? What? What anomalous activity do you begin to see?
 
 [00:46:16] James Cox:  
-What I've done is I've taken my machine and bolted it to four concrete blocks. These are the eight by eight by sixteen inch concrete blocks, which weigh thirty pounds each.
+What I've done is I've taken my machine and bolted it to four concrete blocks. These are the eight by eight by sixteen inch concrete blocks, which weigh 30 pounds each.
 
 [00:46:29] Art Bell:  
 Right.
@@ -1082,7 +1082,7 @@ Well, probably crazy.
 Crazy,
 
 [00:56:17] James Cox:  
-But it's a very technical subject, and the complexity is very hard. Yeah, I've been working on it for forty years, and it takes a long time to get to the point where you've got functioning apparatus that you can start to do measurements on.
+But it's a very technical subject, and the complexity is very hard. Yeah, I've been working on it for 40 years, and it takes a long time to get to the point where you've got functioning apparatus that you can start to do measurements on.
 
 [00:56:35] Art Bell:  
 Sure. Well, you've done that, and you've proven some important part already. I want to go through this not the diagram. We'll get to that, but the backpack itself for a second. You've got on top. It says GILS. Now, the GILS stands for what?
@@ -1589,7 +1589,7 @@ Yeah, but even your experiment thus far, the one in which you started out with a
 Hundred and fifty pounds.
 
 [01:21:38] Art Bell:  
-Hundred fifty pounds. You reduced. You said that weight by sixty pounds just with a partial small model hooked up, you reduce that weight by sixty pounds. Now, right there, flying or not, that ought to be enough to convince any physicist, shouldn't it?
+Hundred fifty pounds. You reduced. You said that weight by 60 pounds just with a partial small model hooked up, you reduce that weight by 60 pounds. Now, right there, flying or not, that ought to be enough to convince any physicist, shouldn't it?
 
 [01:22:00] James Cox:  
 Well, Dean's complaint was that he couldn't get anybody to look at his device. Nobody, nobody would look. Would show up at the door to look at his. He never had the opportunity to present the data. They refused to look at it.
@@ -1676,7 +1676,7 @@ That wants to throw you off the merry-go-round. Right. And if you start walking 
 Right.
 
 [01:26:32] James Cox:  
-And that's called the Coriolis force. So there are two forces, compound forces, as they're called, the centrifugal force and the Coriolis force, which are at ninety degrees to each other.
+And that's called the Coriolis force. So there are two forces, compound forces, as they're called, the centrifugal force and the Coriolis force, which are at 90 degrees to each other.
 
 [01:26:44] Art Bell:  
 Right.
@@ -1967,16 +1967,16 @@ And it would conversely be how quickly you could decelerate.
 Absolutely, yeah.
 
 [01:43:00] Art Bell:  
-So your stopping distance at sixty miles an hour would be like what?
+So your stopping distance at 60 miles an hour would be like what?
 
 [01:43:06] James Cox:  
-Thirty-two feet per second squared. So it'd be just a matter of a few seconds.
+32 feet per second squared. So it'd be just a matter of a few seconds.
 
 [01:43:10] Art Bell:  
 Few seconds to come to a complete stop from sixty.
 
 [01:43:12] James Cox:  
-Yeah, because sixty miles an hour is eighty-eight feet per second. So thirty-two goes into eighty about it's about three seconds.
+Yeah, because 60 miles an hour is 88 feet per second. So thirty-two goes into eighty about it's about three seconds.
 
 [01:43:20] Art Bell:  
 Wow. This is so incredible. Aren't you dying? Perhaps poor choice of words to try this. I mean, at least at the tether level. I mean, if you're tied off with a rope or something, aren't you dying to try that?
@@ -2522,7 +2522,7 @@ I was just wanting to ask you though. When I ask this, I don't mean any disrespe
 Ah, yeah. What launched you into the idea of the backpack, James?
 
 [02:06:46] James Cox:  
-Living in L.A. for twenty years, and I worked at TRW. They're in Redondo Beach. I bought a new house on the GI Bill in Cucamonga. Yes, there is a Cucamonga. It took me an hour and a half to get to work every day, driving from Cucamonga to Redondo Beach.
+Living in L.A. for 20 years, and I worked at TRW. They're in Redondo Beach. I bought a new house on the GI Bill in Cucamonga. Yes, there is a Cucamonga. It took me an hour and a half to get to work every day, driving from Cucamonga to Redondo Beach.
 
 [02:07:02] Art Bell:  
 Well, I'm with you. That's a good answer, and that's you know you're right. In other words, the horrid, horrid commute down there, sitting there, imagining how it could be different. That's a pretty good answer, caller.
@@ -2615,7 +2615,7 @@ There's many more. They just can't all get through. One thing about your idea is
 Yeah, which would fit nicely into a flying saucer.
 
 [02:10:08] Caller 3:  
-Exactly. You bet. Now, I didn't want to mention it. You said you I'm sorry, but you said you reduced the weight of that your one experiment by seventy pounds.
+Exactly. You bet. Now, I didn't want to mention it. You said you I'm sorry, but you said you reduced the weight of that your one experiment by 70 pounds.
 
 [02:10:20] James Cox:  
 Sixty.
@@ -2723,7 +2723,7 @@ Month ago, and he had a wonderful idea. He says every city ought to have an incu
 Yes, he is.
 
 [02:13:58] James Cox:  
-Maybe he can push this incubator concept where someplace where I can go and get help, because certainly the economy needs new technology. We can transform the transportation industry. Just we need this desperately. That's what we did in the to information technology revolution in the last ten years, the internet, the computer. It's time we do the same thing with the transportation industry.
+Maybe he can push this incubator concept where someplace where I can go and get help, because certainly the economy needs new technology. We can transform the transportation industry. Just we need this desperately. That's what we did in the to information technology revolution in the last 10 years, the internet, the computer. It's time we do the same thing with the transportation industry.
 
 [02:14:25] Art Bell:  
 I think everybody would agree with that. I mean, this is a manner of personal transportation that I personally have dreamed of. I mean, just dreamed and dreamed and dreamed of it.

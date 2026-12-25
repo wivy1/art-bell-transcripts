@@ -531,7 +531,7 @@ I haven't. They actually haven't dropped by and spoken to me in quite a while. I
 Yes.
 
 [00:33:02] Bruce Rux:  
-But yeah, occasionally someone will drop by. When I first got my publisher, within about ten days of my getting a publisher, I had a visit at the place where I hang out. And this guy came in, just some average-looking guy.
+But yeah, occasionally someone will drop by. When I first got my publisher, within about 10 days of my getting a publisher, I had a visit at the place where I hang out. And this guy came in, just some average-looking guy.
 
 [00:33:16] Art Bell:  
 Yes.

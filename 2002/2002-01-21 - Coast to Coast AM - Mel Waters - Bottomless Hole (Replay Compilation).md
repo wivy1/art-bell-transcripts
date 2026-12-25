@@ -185,7 +185,7 @@ I don't. I have no idea. I thought it could have been I could have been a mine s
 All right, tell me about the nature of the side of the walls. In other words, you must be able to look down far enough, at least to examine the side of the walls.
 
 [00:08:43] Mel Waters:  
-Sure, it's stone for about fifteen feet down.
+Sure, it's stone for about 15 feet down.
 
 [00:08:47] Art Bell:  
 Yeah,
@@ -860,7 +860,7 @@ Yeah, this is Terry from Bremerton.
 Hello, Terry. Oh, you up in Washington again?
 
 [00:29:05] Caller 8 (Terry):  
-Yeah. Right. Well, I was wondering about how much does fifteen miles of fishing line weigh?
+Yeah. Right. Well, I was wondering about how much does 15 miles of fishing line weigh?
 
 [00:29:14] Mel Waters:  
 I have no idea. I'm just letting that sucker go down. I have not.
@@ -896,7 +896,7 @@ I'm using twenty pound. I think.
 Pardon me.
 
 [00:30:27] Caller 8 (Terry):  
-Do you think you have twenty pounds of line in the hole already?
+Do you think you have 20 pounds of line in the hole already?
 
 [00:30:30] Mel Waters:  
 Oh, I'm sure there's more line than that. It would break by then. You know, we're talking how many?
@@ -2176,7 +2176,7 @@ The Empire State Building's been there for like sixty years or whatever, and tod
 Go figure.
 
 [01:33:42] Mel Waters:  
-Now, for sixty years, people believed that the Empire State Building was a safe place to be. That was belief, and in one day, people no longer believe. So beliefs change.
+Now, for 60 years, people believed that the Empire State Building was a safe place to be. That was belief, and in one day, people no longer believe. So beliefs change.
 
 [01:33:55] Art Bell:  
 Yeah.

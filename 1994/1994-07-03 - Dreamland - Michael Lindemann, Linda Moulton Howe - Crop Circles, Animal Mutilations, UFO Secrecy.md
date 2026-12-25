@@ -1070,7 +1070,7 @@ All the surfaces of the moon are of basically two kinds. Either relatively new i
 Less than a minute now.
 
 [01:33:13] Michael Lindemann:  
-Okay. Well, we're talking about, especially the one most impressive to me, and I think to others, is the so-called Shard, a tower of rock which rises straight off the surface of the moon to a height of almost five miles.
+Okay. Well, we're talking about, especially the one most impressive to me, and I think to others, is the so-called Shard, a tower of rock which rises straight off the surface of the moon to a height of almost 5 miles.
 
 [01:33:25] Art Bell:  
 That's right.
@@ -1745,7 +1745,7 @@ I'm in Spokane, Washington.
 All right.
 
 [02:11:12] Caller 21:  
-And we're kind of remiss because we don't have any sightings around here very much. All we had was somebody shooting the hell out of about twenty-one people at the Air Force base, and then about four days later, a B-52 crashed at the same place, and nobody mentioned a thing about it.
+And we're kind of remiss because we don't have any sightings around here very much. All we had was somebody shooting the hell out of about 21 people at the Air Force base, and then about four days later, a B-52 crashed at the same place, and nobody mentioned a thing about it.
 
 On the other hand, I think this is fascinating, and I -
 

@@ -1655,7 +1655,7 @@ Well, all the evidence it gets stronger and stronger and stronger the more you l
 If it's the Big Bang or some modification of the Big Bang, then doesn't it follow that if Roswell really occurred, if there really was a crash at Roswell, or there have been others, or there are others to visit, that any materials gathered would likely, frankly, be very much like the materials we have here on Earth. In other words, all Material sourced from a common,
 
 [01:59:29] Edgar Mitchell:  
-The the in my own book, I discuss this at considerable length. What really comes out of it is that the Big Bang tells us that all matter is interconnected in some way, and this comes out of an experiment only twelve years ago called the Aspect experiment, or more formally Bell's theorem, which has been tested and proven to be correct. That matter once in connection or correlated with each other remains correlated in some sense, and I trace this up to being responsible for what we experience as our inner experience. Non-locality is the correct term, and we experience our ESP, our intuition, our creativity, as a result of that very fundamental physical relationship that that exists in nature, and it's always existed in nature, and it's responsible for us having our inner experience the way we have them.
+The the in my own book, I discuss this at considerable length. What really comes out of it is that the Big Bang tells us that all matter is interconnected in some way, and this comes out of an experiment only 12 years ago called the Aspect experiment, or more formally Bell's theorem, which has been tested and proven to be correct. That matter once in connection or correlated with each other remains correlated in some sense, and I trace this up to being responsible for what we experience as our inner experience. Non-locality is the correct term, and we experience our ESP, our intuition, our creativity, as a result of that very fundamental physical relationship that that exists in nature, and it's always existed in nature, and it's responsible for us having our inner experience the way we have them.
 
 [02:00:31] Art Bell:  
 Going to space, going to the moon, was it at some level a very spiritual experience?
@@ -1685,7 +1685,7 @@ I think that's probably true, but not nearly like it was 25 years ago. A recent 
 All right, look, you've got a book, and I want to plug it for you. It's called The Way of the Explorer. Can you give us? I'll tell everybody how to get the book and stuff in a moment. But can you give us an idea of what The Way of the Explorer tells us?
 
 [02:04:48] Edgar Mitchell:  
-We I talk a bit about the space experience, of course, how I got into all of that. And but most of the book and these the story of looking at the universe and being awestruck by what I was experiencing. But most of it is the research of the last twenty five years, going into these various topics of mystical experience, of parapsychological experience, studying consciousness. How does it relate to our psychology, to our religion, to our mystical experience, to our science, and giving my thoughts on it and my work of the last twenty some years. and coming to a new model called the dyadic model of how it relates, how what all what does all this mean to us, and where does it seem to be taking us in the future? And I touch upon the UFO experience a bit, the the notion that intelligent life is probably throughout the universe, and the real question is, have we found each other yet? All of these items are touched upon, some of them in significant detail, and it's kind of the result of my last twenty some years of research. It's hung upon a autobiographical story, and the people that have read it say, “Hey, that's a pretty interesting tale you got there, man.”
+We I talk a bit about the space experience, of course, how I got into all of that. And but most of the book and these the story of looking at the universe and being awestruck by what I was experiencing. But most of it is the research of the last 25 years, going into these various topics of mystical experience, of parapsychological experience, studying consciousness. How does it relate to our psychology, to our religion, to our mystical experience, to our science, and giving my thoughts on it and my work of the last twenty some years. and coming to a new model called the dyadic model of how it relates, how what all what does all this mean to us, and where does it seem to be taking us in the future? And I touch upon the UFO experience a bit, the the notion that intelligent life is probably throughout the universe, and the real question is, have we found each other yet? All of these items are touched upon, some of them in significant detail, and it's kind of the result of my last twenty some years of research. It's hung upon a autobiographical story, and the people that have read it say, “Hey, that's a pretty interesting tale you got there, man.”
 
 [02:06:08] Art Bell:  
 If another group of people from elsewhere had been watching us, or if we had been observed, then surely those moments when we left our planet in a significant way, beyond low Earth orbit or even geosynchronous orbiting satellites, those moments would have been, I would think, of intense interest to somebody else. And so, obviously, the question: Did you en route to the moon or back see anything at all that was anomalous?
@@ -2300,13 +2300,13 @@ Well, two two things on the lunar surface. It was the difficulty of our navigati
 Did it seem surrealistic to you? Like, am I really here?
 
 [03:06:01] Edgar Mitchell:  
-Not quite surrealistic, so much as isn't it amazing that we react in this way? isn't it amazing that here we knew, we know, the Earth is this little ball. It looks like a globe. It's moving around a rather average sun, in a rather average galaxy, way out on the spiral arm. We knew all of that intellectually, but when you experience it viscerally, something different takes place.
+Not quite surrealistic, so much as isn't it amazing that we react in this way? Isn't it amazing that here we knew, we know, the Earth is this little ball. It looks like a globe. It's moving around a rather average sun, in a rather average galaxy, way out on the spiral arm. We knew all of that intellectually, but when you experience it viscerally, something different takes place.
 
 [03:06:35] Caller 29:  
 I bet it does.
 
 [03:06:36] Edgar Mitchell:  
-And that is precisely what got me on this whole path of that I've been on for the last twenty-five years. What is it that's taking place? Why is it that we experience this?
+And that is precisely what got me on this whole path of that I've been on for the last 25 years. What is it that's taking place? Why is it that we experience this?
 
 [03:06:48] Art Bell:  
 All right, where are you calling from, sir?
@@ -2610,7 +2610,7 @@ To realize that minus that that that would be you burning off and going by the w
 Yeah, we fortunately we have a pretty good. thermal control system, but it does start to warm up, and it has to work.
 
 [03:31:00] Art Bell:  
-Oh, I was going to ask that. Did it? In other words, it doesn't remain a constant, pretty seventy degrees inside.
+Oh, I was going to ask that. Did it? In other words, it doesn't remain a constant, pretty 70 degrees inside.
 
 [03:31:06] Edgar Mitchell:  
 No, it starts to warm up a little bit, but the thermal controls then take over and keep you reasonably comfortable.

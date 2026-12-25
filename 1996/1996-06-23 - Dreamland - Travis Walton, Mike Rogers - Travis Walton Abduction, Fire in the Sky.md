@@ -524,7 +524,7 @@ There was a long, thin, clear thing, a tube or a cylinder, and I grabbed that an
 Were these were these short Travis, or were they tall, or a combination? There.
 
 [00:36:51] Travis Walton:  
-Well, they were they were small. They were very small. All of them were about the same size, around four foot.
+Well, they were they were small. They were very small. All of them were about the same size, around 4 foot.
 
 [00:36:56] Art Bell:  
 All right.

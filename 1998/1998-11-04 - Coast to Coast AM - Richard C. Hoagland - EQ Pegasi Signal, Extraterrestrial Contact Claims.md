@@ -14,7 +14,7 @@ One, if you go to the link that was the Geo Annoying Cities site, which had the 
 
 All right, we've got a couple things to do. I want to read you a couple things, and then Richard C. Hoagland and the chronology of the whole Pegasus thing, whatever it is. We're into that story tonight. Well, that's disappointing. That is not what I expected, but it will do anyway. Richard C. Hoagland, coming up in just a moment. Stay right where you are. I've got a fax here from Bryn Murray in San Francisco. Says, "Art, I really do know why you went away. You went on a secret mission for the betterment of all humankind. Time travel is now possible, and as a test, you were sent back to try and prevent the conception of Steve Benson." Well, better luck next time. All right, all right. Here we go.
 
-Let me first read this. It comes from Science and Technology, the BBC News, British Broadcasting Corporation. Some greeted it as a breakthrough. Others were more suspicious, believing it to be a hoax. Now the strange case of the alien signal from a nearby star seems to be just that. Last week it was claimed that a British engineer working for a telecommunications company had picked up a strange signal from a nearby star system called EQ Pegasi. The data was posted on the internet, starting a flurry of debate. Not my site, by the way. Yes, we did link to it though. Some astronomers went away to look at EQ Peg. Others were suspicious. And we have a quote here from the Extraterrestrial Intelligence League, SETI League. "For the past ten days, we've been chasing a ghost," says the executive director. The SETI League has a network of 900 members in 48 countries. Many of them operate small radio telescopes as part of their search for alien signals from space. But none of them have been able to find the claimed signal from EQ Peg. He goes on to say, "Real science has been jeopardized. It is no longer just a hoax. It is sabotage of a highly respected grassroots effort. It has set SETI back a hundred years." Really? The Pegasus story has set SETI back a hundred years? Wow, were they even listening a hundred years ago? I don't think so.
+Let me first read this. It comes from Science and Technology, the BBC News, British Broadcasting Corporation. Some greeted it as a breakthrough. Others were more suspicious, believing it to be a hoax. Now the strange case of the alien signal from a nearby star seems to be just that. Last week it was claimed that a British engineer working for a telecommunications company had picked up a strange signal from a nearby star system called EQ Pegasi. The data was posted on the internet, starting a flurry of debate. Not my site, by the way. Yes, we did link to it though. Some astronomers went away to look at EQ Peg. Others were suspicious. And we have a quote here from the Extraterrestrial Intelligence League, SETI League. "For the past 10 days, we've been chasing a ghost," says the executive director. The SETI League has a network of 900 members in 48 countries. Many of them operate small radio telescopes as part of their search for alien signals from space. But none of them have been able to find the claimed signal from EQ Peg. He goes on to say, "Real science has been jeopardized. It is no longer just a hoax. It is sabotage of a highly respected grassroots effort. It has set SETI back a hundred years." Really? The Pegasus story has set SETI back a hundred years? Wow, were they even listening a hundred years ago? I don't think so.
 
 Anyway, one more item, and then it's off to Richard C. And you know what the C stands for, Hoagland. You know how our press treats- I've just got to read this again. You know how our press treats stories about ET or anything paranormal, right? They always treat it the same way: swamp gas, time compression, you name it. They're in denial. Well, here is a fact for you. When Orville and Wilbur Wright, a couple of bicycle repairmen, persisted in their efforts to fly machines that were heavier than air, they found themselves flying in the face of dogma. Their first successful flights at Kitty Hawk took place in December of 1903. But in January of 1906, the well-respected Scientific American published an editorial entitled, quote, "The Wright Aeroplane and Its Fabled Performance." Unquote. End quote. Said the editorial, quote, "If such sensational and tremendously important experiments are conducted in a not very remote part of the country on a subject which almost everybody feels is of a most profound interest, is it possible to believe that the enterprising American reporter, who it is well known comes down the chimney when the door is locked in his face, even if he has to scale a skyscraper to do so, would not have ascertained all about them and published it long ago?" End quote. Science, in fact, was ignoring the Wright brothers who had then been making public flights for more than two years. Two years, folks. And the prestigious Scientific American hee-hawed at the whole thing and said there's no way this could be going on. No way, not with our American press, not in America. Come on, they'd have dug this up. It would have been front page headlines a long, you know, long ago. But in fact, it had been going on for two years. Just something to ponder.
 
@@ -150,7 +150,7 @@ Well, you would think that would be the first thing they would do.
 They do not. In fact, they say it might possibly be related, and then they never follow up on- Oh, by the way, this whopping signal, that incredible graph you're seeing on both our websites, it was a total of ten seconds of observation time.
 
 [00:15:27] Art Bell:  
-Ten seconds.
+10 seconds.
 
 [00:15:28] Richard C. Hoagland:  
 That's it, boys and girls. They devoted a full ten seconds to the possible discovery of the millennium.
@@ -459,7 +459,7 @@ And linking to this, what- claimed it was canceled because of the NSA? Two Briti
 As far as I know, it's still up there. I'll check here in a minute.
 
 [00:31:01] Richard C. Hoagland:  
-I checked just thirty seconds ago. It's still there. Okay, if this is an official spook operation,
+I checked just 30 seconds ago. It's still there. Okay, if this is an official spook operation,
 
 [00:31:06] Art Bell:  
 Yes.
@@ -967,7 +967,7 @@ Yeah. Did you know that the Boeing Amateur Radio Astronomy Group is also on the 
 No, I didn't know that.
 
 [00:55:22] Richard C. Hoagland:  
-Well, I found it out about thirty minutes ago. There is an agency which is supposed to explore space. There are dissident members of that agency, like Ken Johnston Jr., who have leaked extraordinary data, who is a Mason, who has provided compelling confirmation of a lot of the pattern that we have decoded: that NASA has been up to extraordinary ceremonial stuff for decades.
+Well, I found it out about 30 minutes ago. There is an agency which is supposed to explore space. There are dissident members of that agency, like Ken Johnston Jr., who have leaked extraordinary data, who is a Mason, who has provided compelling confirmation of a lot of the pattern that we have decoded: that NASA has been up to extraordinary ceremonial stuff for decades.
 
 [00:55:45] Art Bell:  
 All right, but again, Richard.
@@ -1524,7 +1524,7 @@ Hi. My name is Steve. I'm calling from Montreal, Canada.
 Hi, Steve.
 
 [01:28:58] Caller 3 (Steve):  
-Hi, Art. I'm very glad to have you back. I discovered you about ten days before you left, and I was crestfallen. I thought this is the best thing since sliced bread, and then you disappeared on us. I'm really glad to have you back. I'm a professional translator. I heard your appeal for somebody who could maybe translate the-
+Hi, Art. I'm very glad to have you back. I discovered you about 10 days before you left, and I was crestfallen. I thought this is the best thing since sliced bread, and then you disappeared on us. I'm really glad to have you back. I'm a professional translator. I heard your appeal for somebody who could maybe translate the-
 
 [01:29:14] Art Bell:  
 Oh, you might well speak French, I guess.

@@ -74,7 +74,7 @@ Anything.
 What is, roughly, escape velocity for a rocket that leaves the atmosphere altogether?
 
 [00:10:03] Richard C. Hoagland:  
-Seven miles per second, and eleven kilometers per second.
+7 miles per second, and 11 kilometers per second.
 
 [00:10:07] Art Bell:  
 If you had negative gravity, would you actually be able to get into a craft and slowly, if you wished, simply float up and out of the atmosphere? Or would you be required to attain an escape velocity?
@@ -980,7 +980,7 @@ Richard, here is something to deal with. It is a very interesting question. " As
 Now this guy is thinking. He has got it right. How do you answer that?
 
 [02:07:40] Richard C. Hoagland:  
-Oh, go home. You know, look. If we are going to let fear govern ourselves, let's all go back to the caves, cut off all electricity. Look, we live in an extraordinarily complex very fragile technological society. In the last twenty years, the number of incidents where technology has been misused, has killed people, can literally be counted on one hand. You know, on a planet where there are hundreds of millions of people, most of whom on most continents other than this one are starving to death at night, literally go to bed hungry, the fact is that society is much more resilient. And this technology has all kinds of pluses that will make people richer, wealthier, happier, and give them many more advantages and will decrease the social pressures of malcontents and discontents and people who do not have. And all that reasoning is "Oh my God! There's something unknown out there! Let's not look at it because it might hurt us." If we really believe that, then we should not have invented firearms, the NRA should not be allowed to promulgate politically what it promulgates. Cars should be banned. Look how many people are killed simply driving. 25,000 people die every year because half of them mix alcohol and a 2-ton piece of steel. The fact is that this is a piece of technology that it would be very difficult to misuse. And the positive uses so far outweigh the possibility of negative uses, and the negative uses would be on such a scale that you obviously would see them coming.
+Oh, go home. You know, look. If we are going to let fear govern ourselves, let's all go back to the caves, cut off all electricity. Look, we live in an extraordinarily complex very fragile technological society. In the last 20 years, the number of incidents where technology has been misused, has killed people, can literally be counted on one hand. You know, on a planet where there are hundreds of millions of people, most of whom on most continents other than this one are starving to death at night, literally go to bed hungry, the fact is that society is much more resilient. And this technology has all kinds of pluses that will make people richer, wealthier, happier, and give them many more advantages and will decrease the social pressures of malcontents and discontents and people who do not have. And all that reasoning is "Oh my God! There's something unknown out there! Let's not look at it because it might hurt us." If we really believe that, then we should not have invented firearms, the NRA should not be allowed to promulgate politically what it promulgates. Cars should be banned. Look how many people are killed simply driving. 25,000 people die every year because half of them mix alcohol and a 2-ton piece of steel. The fact is that this is a piece of technology that it would be very difficult to misuse. And the positive uses so far outweigh the possibility of negative uses, and the negative uses would be on such a scale that you obviously would see them coming.
 
 [02:09:26] Art Bell:  
 But we were wondering why has the paper been withdrawn. Why are people denying they were co-authors? Well, there is one answer. There is one group particularly interested in negative uses of this kind of technology. Who would that be?
@@ -1346,7 +1346,7 @@ No,
 She didn't get the video tape until Friday night, in other words, hours ago.
 
 [02:49:30] Caller 10 (Travis Taylor):  
-She had it ten minutes before she had to do a talk.
+She had it 10 minutes before she had to do a talk.
 
 [02:49:35] Art Bell:  
 There you go.

@@ -1591,7 +1591,7 @@ Okay, here we go again. In just a moment, Wayne Green, editor-in-chief of 73 mag
 I think so.
 
 [01:36:06] Art Bell:  
-Good. We've only got about twenty minutes. It's the stretch run, but again, a lot of people want to talk to you. You're a popular guy.
+Good. We've only got about 20 minutes. It's the stretch run, but again, a lot of people want to talk to you. You're a popular guy.
 
 [01:36:13] Wayne Green:  
 Well, I'm into an awful lot of different things.
@@ -1939,7 +1939,7 @@ And we're fighting that just terribly here in this area.
 Well, no, it's being fought all across America. Wayne comments towers, hams need antennas. They need to go into the air. It's a fight, isn't it?
 
 [01:50:12] Wayne Green:  
-Well, my solution is very simple. That is, buy a two hundred acre farm and the heck with them.
+Well, my solution is very simple. That is, buy a 200 acre farm and the heck with them.
 
 [01:50:19] Art Bell:  
 What about all the people though that can't?

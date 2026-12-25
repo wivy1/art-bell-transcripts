@@ -26,7 +26,7 @@ That's about it. That's about it. But Amarillo's a good town. Hell, I've lived h
 I met a pair of really good-looking twins in Amarillo, so I remember that place for a long time.
 
 [00:05:12] Amarillo Slim:  
-Why you should? Because our population's been the same the last thirty years; never varies. Every time some woman gets pregnant, some man leaves town. So Amarillo just been the same forever.
+Why you should? Because our population's been the same the last 30 years; never varies. Every time some woman gets pregnant, some man leaves town. So Amarillo just been the same forever.
 
 [00:05:24] Art Bell:  
 Why? Why are you a gambler?
@@ -614,7 +614,7 @@ So he's insinuating there's something wrong with it.
 Yeah.
 
 [00:41:12] Amarillo Slim:  
-So I scolded him and had him pick my stuff up and it to me, and I said, " Well, it's obvious you think there was something wrong with it. So let me tell you what, do. You think of some place we can go? I said we'll go to a theater, a bowling alley, the police station, anywhere there's thirty people. We'll bet again. Now one of the wise guys that was down there says, 'Hell, why don't we call thirty taxi cabs?' I said, 'Y'all call them, and we won't ask them nothing. In Texas, they've got a little identity badge that hangs over that visor.'
+So I scolded him and had him pick my stuff up and it to me, and I said, " Well, it's obvious you think there was something wrong with it. So let me tell you what, do. You think of some place we can go? I said we'll go to a theater, a bowling alley, the police station, anywhere there's 30 people. We'll bet again. Now one of the wise guys that was down there says, 'Hell, why don't we call thirty taxi cabs?' I said, 'Y'all call them, and we won't ask them nothing. In Texas, they've got a little identity badge that hangs over that visor.'
 
 [00:41:45] Art Bell:  
 We're almost out of time here, y'all.

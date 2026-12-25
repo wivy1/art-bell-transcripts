@@ -1786,7 +1786,7 @@ And but I did. I did do some looking around the internet, and I got thinking abo
 I know it's not too much. I mean, really, generators are just motors operating in reverse. Do you know that? Yeah. Yeah, that's what they are. You can take a regular electric motor, operate it if you can make it run in reverse. You can generate electricity.
 
 [01:56:08] Caller 23:  
-I have one other question I've wondered for twenty years.
+I have one other question I've wondered for 20 years.
 
 [01:56:11] Art Bell:  
 What's that?
@@ -1924,7 +1924,7 @@ Worse than anything that would ever happen on The Walking Dead.
 Yeah, there's a lot of things I miss out. I mean, for example, on The Walking Dead, you don't see people scrounging for gas. They find cars that are filled with gas, and it's now been presumably years since the whole thing happened, but they, you know, just find cars with the gas.
 
 [02:03:04] Caller 25 (Jerry):  
-You'd see about twenty people in the back of one truck. But Art, I had another story I wanted to tell you.
+You'd see about 20 people in the back of one truck. But Art, I had another story I wanted to tell you.
 
 [02:03:10] Art Bell:  
 Sure,
@@ -2107,7 +2107,7 @@ Yeah, just want to make a quick comment before you go on the blast there on the 
 I do.
 
 [02:17:03] Caller 27:  
-I don't think there's a population problem. I think there's a management problem because I'm calling from Canada. I'm one of the rare breeds up there, and we got a little island called Prince Edward Island. It's six billion square meters in size, which means ten years ago, everybody in the world could have stood comfortably on that island. Now, sure, that's not taking in resources and stuff, but it kind of gives you a bit of a an eye visual of just how big this world really is. And I think people that are saying that there's a population problem are probably the first ones to be up against the wall if there really was a population issue and the culling started.
+I don't think there's a population problem. I think there's a management problem because I'm calling from Canada. I'm one of the rare breeds up there, and we got a little island called Prince Edward Island. It's six billion square meters in size, which means 10 years ago, everybody in the world could have stood comfortably on that island. Now, sure, that's not taking in resources and stuff, but it kind of gives you a bit of a an eye visual of just how big this world really is. And I think people that are saying that there's a population problem are probably the first ones to be up against the wall if there really was a population issue and the culling started.
 
 [02:17:43] Art Bell:  
 The culling, what a word, culling. Yes. Well, you could be correct, sir. I appreciate it. Thank you for calling,

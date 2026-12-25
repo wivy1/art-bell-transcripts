@@ -1586,7 +1586,7 @@ That is correct.
 And
 
 [02:01:30] Art Bell:  
-Well, I'll tell you, Airyn is four feet eight inches tall. So,
+Well, I'll tell you, Airyn is 4 feet 8 inches tall. So,
 
 [02:01:36] Caller 36 (Dottie):  
 Oh, she is tiny.

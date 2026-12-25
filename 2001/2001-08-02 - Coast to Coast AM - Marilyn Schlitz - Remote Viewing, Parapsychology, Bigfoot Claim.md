@@ -1409,7 +1409,7 @@ Well, what we found in a series of thirteen experiments was that it appears that
 Did the may I ask? Did the subjects have any idea what would be attempted?
 
 [00:58:16] Marilyn Schlitz:  
-Yes, people in all of the experiments that I've done over the last twenty years, we've always had informed consent. What they don't know is when the influence periods will happen and when the control periods will happen. So we keep these experiments blinded, so that we can rule out conventional explanations like wishful thinking.
+Yes, people in all of the experiments that I've done over the last 20 years, we've always had informed consent. What they don't know is when the influence periods will happen and when the control periods will happen. So we keep these experiments blinded, so that we can rule out conventional explanations like wishful thinking.
 
 [00:58:41] Art Bell:  
 Sure, and the results?
@@ -1724,7 +1724,7 @@ Yeah, exactly. You know, and we've found a number of people that stand out. And 
 Doctor, would it be your view that, with regard to human ability in this area, it is increasing presently, simply being more- explored more presently, or perhaps even decreasing? In other words, is it a developing thing in human beings, or a thing slowly being forgotten?
 
 [01:20:05] Marilyn Schlitz:  
-You know, we could argue it either way. I mean, the science fiction of- for the last twenty years really is- has been about our evolving capacities towards something. As we rely more and more on technology, we have more opportunity for us to expand our psyche. I actually think we could make the opposite argument that in the past we've had to rely on these abilities. Today we have mass communication. We don't really need it. On the other hand, our consciousness is changing. Our brains are changing, and if we cultivate these abilities, just like if we would learn to cultivate love instead of hate, and you know, wisdom instead of simply just knowledge, you know, we might become better people.
+You know, we could argue it either way. I mean, the science fiction of- for the last 20 years really is- has been about our evolving capacities towards something. As we rely more and more on technology, we have more opportunity for us to expand our psyche. I actually think we could make the opposite argument that in the past we've had to rely on these abilities. Today we have mass communication. We don't really need it. On the other hand, our consciousness is changing. Our brains are changing, and if we cultivate these abilities, just like if we would learn to cultivate love instead of hate, and you know, wisdom instead of simply just knowledge, you know, we might become better people.
 
 [01:20:50] Art Bell:  
 So, if you feel that way, then you're going to hate my next question. Sorry. If I can be in a room opposite of yours, and my heartbeat can be monitored, yeah. And you can change or speed up, let's say, my heartbeat. Then, who's to say that if you wanted to do it, and you were good enough at what you did, you couldn't increase my heartbeat to the point that it became dangerous and even eventually fatal for me?

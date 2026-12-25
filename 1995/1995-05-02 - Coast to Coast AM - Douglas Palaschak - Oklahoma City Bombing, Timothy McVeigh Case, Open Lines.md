@@ -567,7 +567,7 @@ Hi. I just got back from Oklahoma City last week. I had gone up the the day that
 Now, the way that Douglas would have us think is that the BATF and DEA should all be housed in one building that's clearly labeled, so therefore all the bombings on the part of these nutcases would be self-contained in that particular area, and only those people would be killed.
 
 [00:34:59] Douglas Palaschak:  
-I've got a better solution. Let's go back to the old days when the government wasn't used against our own people. You know, we changed the military about ten years ago and started the military in a drug war against our own people, and the BATF all of a sudden they're in war against us.
+I've got a better solution. Let's go back to the old days when the government wasn't used against our own people. You know, we changed the military about 10 years ago and started the military in a drug war against our own people, and the BATF all of a sudden they're in war against us.
 
 What really strikes me and struck other people is the day we watched television and we saw what looked like a tank going up to the arm at the at the Branch Davidian and poked a hole in a wall. That looked as much like a military operation as anything I've ever seen. And that is when the first shot was fired in this war.
 

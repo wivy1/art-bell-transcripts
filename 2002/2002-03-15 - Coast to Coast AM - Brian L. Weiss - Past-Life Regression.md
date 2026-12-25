@@ -1999,7 +1999,7 @@ I have a couple of questions. Number one, I'd like to ask your guest. I have alw
 It's practice. It's practice. Just keep practicing meditation or relaxation. It takes time.
 
 [02:50:04] Caller 13 (Saul):  
-Yes, I've been at it for about ten years.
+Yes, I've been at it for about 10 years.
 
 [02:50:07] Brian L. Weiss:  
 Well, you're going to make progress. Your body will relax. You're getting muscular control. You're quieting your mind. Try not to get frustrated, and so I'll just keep practicing it. It may come any day; I don't know. You have this.

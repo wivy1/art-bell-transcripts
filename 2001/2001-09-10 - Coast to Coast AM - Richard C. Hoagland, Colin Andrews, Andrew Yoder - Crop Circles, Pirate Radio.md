@@ -345,7 +345,7 @@ Good evening to you, Richard.
 Clear up your own statement. Everybody said, "Well, he said 80% of the crop circles are fake."
 
 [00:23:02] Colin Andrews:  
-That's right. It's been, I have to say, a pretty extraordinary last twelve months as a result of this. It just seems that having made the statement on BBC television that went out certainly across Great Britain regularly for several days, actually it seemed that very few were actually listening to what I had said, and it was. And I thank you for the opportunity to state it clearly and perhaps a little bit more concisely this time, that approximately 80% of the formations that I investigated in England and only England during the year 1999 and the year 2000 had all the hallmarks of the human hand-a great deal of evidence that would certainly satisfy me. Much of it actually on film. We had private detective agencies looking at people that we had suspected of making them, but that was only, as I say, during that two-year period. It left just under a quarter, as Richard rightly said, completely inexplicable during that two-year period, and I am certainly not. Let me make it loud and clear. It's never been on my list to debunk anything. I'm an engineer myself. People that know me know I'm an honest person, and my job has been now full time for nearly 12 years, two decades part time, of looking at this phenomenon to try and uncover what on earth is going on. And I would say, Art, it didn't take the last two patterns for me to realize that there's something extremely profound occurring on our planet. And you know, you were saying this is the story of the week, the month, the millennium. It's I agree with you. It's I think it's been the story of the last three decades that nobody's been listening to, and it's still with us. It hasn't gone away, and I would say stand by for the next year or so.
+That's right. It's been, I have to say, a pretty extraordinary last 12 months as a result of this. It just seems that having made the statement on BBC television that went out certainly across Great Britain regularly for several days, actually it seemed that very few were actually listening to what I had said, and it was. And I thank you for the opportunity to state it clearly and perhaps a little bit more concisely this time, that approximately 80% of the formations that I investigated in England and only England during the year 1999 and the year 2000 had all the hallmarks of the human hand-a great deal of evidence that would certainly satisfy me. Much of it actually on film. We had private detective agencies looking at people that we had suspected of making them, but that was only, as I say, during that two-year period. It left just under a quarter, as Richard rightly said, completely inexplicable during that two-year period, and I am certainly not. Let me make it loud and clear. It's never been on my list to debunk anything. I'm an engineer myself. People that know me know I'm an honest person, and my job has been now full time for nearly 12 years, two decades part time, of looking at this phenomenon to try and uncover what on earth is going on. And I would say, Art, it didn't take the last two patterns for me to realize that there's something extremely profound occurring on our planet. And you know, you were saying this is the story of the week, the month, the millennium. It's I agree with you. It's I think it's been the story of the last three decades that nobody's been listening to, and it's still with us. It hasn't gone away, and I would say stand by for the next year or so.
 
 [00:24:58] Art Bell:  
 Well, we have clearly turned a corner. I mean, all of the crop circles previously were, in my mind, as a commoner, beautiful, absolutely beautiful, fractals at times, and just really interesting. But boy, when the face came along, and then this answer to Arecibo, I went, "Oh my God!"
@@ -410,7 +410,7 @@ And you touch a hunk of metal, and there's a spark that flies. That's electrosta
 You go to pet your cat,
 
 [00:31:31] Richard C. Hoagland:  
-And he leaps four feet in the air.
+And he leaps 4 feet in the air.
 
 [00:31:33] Art Bell:  
 Yeah, yeah,
@@ -557,7 +557,7 @@ No, I'm with you too. I mean, conventional electrical engineering and physics is
 I mean that's an outrageous. That's just an outrageous voltage.
 
 [00:38:09] Richard C. Hoagland:  
-Let me understand, Colin. If you were to stand still in these formations at a particular spot, you'd get your plus eighty volts. Absolutely. If you moved a little bit to the left or right or north or south,
+Let me understand, Colin. If you were to stand still in these formations at a particular spot, you'd get your plus 80 volts. Absolutely. If you moved a little bit to the left or right or north or south,
 
 [00:38:22] Colin Andrews:  
 Nothing.
@@ -817,7 +817,7 @@ Oh, really? I've never heard you say that before, Colin. This is the best to dat
 Oh, this is. Oh, yeah.
 
 [00:58:12] Colin Andrews:  
-This is by far the pinnacle of the last twenty years.
+This is by far the pinnacle of the last 20 years.
 
 [00:58:17] Art Bell:  
 When you saw these, as you know, a long time investigator of crop circles, what did you say? I mean, how did it hit you when you first really saw these, Colin?
@@ -1027,7 +1027,7 @@ Read into it whatever you want. If I say that I hadn't, nobody would believe me,
 [01:15:01] Art Bell:  
 I admit I did it 35 years ago, innocently. I was an airman in the Air Force at Amarillo Air Force Base. You'll like this story, Andrew. And we thought, you know, we're on a federal reservation. This could be fun. And so I began in my own barracks with a little Heathkit VFO, and I put that on 1610 kilohertz, and I put it on the air. And we got a call from the captain, and we were standing in front of the captain. We, a couple other fellows, friends of mine, myself, and he said, "What you're doing? We think, you know, we thought we're going to get the axe, you know, Article 15, something awful." He said, "We think what you're doing is wonderful, but you're keeping people awake with that music in the barracks. Can't have that. So this our captain of our squadron called the MARS station on Amarillo Air Force Base at that time now closed and said we've got these guys here doing a wonderful thing. Can you give them some room? Damn if he didn't say okay. So he gave us two rooms in the MARS station access to some equipment and access to all of the poles they had outside for gigantic antennas. So I modified a little ham transmitter, AM, and we put 50 watts on the air on Amarillo Air Force Base, Andrew, and my friend we did it for a year and a half, 18 months of 24 hours a day broadcasting. And I guess you could say we were caught.
 
-What happened was pretty weird. Amarillo, the town, was I don't know, thirty or forty or fifty miles away, quite a ways away, and so Amarillo Air Force Base was kind of isolated. Well, guess what? About a year and a half after we began, we showed up in an Arbitron survey in the city of Amarillo about ten minutes later, and that's how long it took the commercial station in Amarillo to call the general of the base. We were standing in front of the general, and that was the end of KMED, which was our pirate station on Amarillo Air Force Base. But we ran that sucker twenty-four hours a day, seven days a week for a year and a half before they got us, and we showed up in the survey in Amarillo. Now is that cool or what?
+What happened was pretty weird. Amarillo, the town, was I don't know, thirty or forty or fifty miles away, quite a ways away, and so Amarillo Air Force Base was kind of isolated. Well, guess what? About a year and a half after we began, we showed up in an Arbitron survey in the city of Amarillo about 10 minutes later, and that's how long it took the commercial station in Amarillo to call the general of the base. We were standing in front of the general, and that was the end of KMED, which was our pirate station on Amarillo Air Force Base. But we ran that sucker twenty-four hours a day, seven days a week for a year and a half before they got us, and we showed up in the survey in Amarillo. Now is that cool or what?
 
 [01:17:18] Andrew Yoder:  
 That's cool. Yeah, that's a bad thing to show up in the Arbitrons.

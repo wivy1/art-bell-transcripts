@@ -94,7 +94,7 @@ Sure there is.
 Actually, let's talk about that for a second. What size rock would it take to collide with our planet to be an ELE, you know, an ELE, an extinction event thing?
 
 [00:14:47] David Darling:  
-Well, to cause life to go extinct, or at least human life, you'd be talking about something that was probably a few miles across. So certainly bigger than a mile across. Maybe something that's five miles across or ten miles across. You know, the object that killed off the dinosaurs 65 million years ago was probably ten miles or more across. So you're talking about an object on that kind of scale, several miles at least across, to cause even remotely an extinction event.
+Well, to cause life to go extinct, or at least human life, you'd be talking about something that was probably a few miles across. So certainly bigger than a mile across. Maybe something that's 5 miles across or 10 miles across. You know, the object that killed off the dinosaurs 65 million years ago was probably 10 miles or more across. So you're talking about an object on that kind of scale, several miles at least across, to cause even remotely an extinction event.
 
 [00:15:23] Art Bell:  
 Okay. Okay. Let's say something that big was coming and it came out of the sun. Would we know about that, or not so much?

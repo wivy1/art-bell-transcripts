@@ -38,7 +38,7 @@ I'm in Detroit, and boy, is it freezing cold.
 How cold is it, sir?
 
 [00:21:28] Caller 1:  
-Ah, zero. They're saying around three degrees.
+Ah, zero. They're saying around 3 degrees.
 
 [00:21:31] Art Bell:  
 Ah, really? Any wind?
@@ -807,7 +807,7 @@ You bet. I can't get KFYI. I'm not far from Phoenix, but because the AM.
 Well, you're you're probably in a weird area for direction.
 
 [00:54:11] Caller 8:  
-Yeah, I'm about sixty miles out of Phoenix, and the AM power goes down. But I find you on the skip wherever you are.
+Yeah, I'm about 60 miles out of Phoenix, and the AM power goes down. But I find you on the skip wherever you are.
 
 [00:54:17] Art Bell:  
 Well, KOB is a smasher.
@@ -1117,7 +1117,7 @@ So they decided they were going to set their course up towards and more towards 
 Okay, we've got to hurry here.
 
 [01:08:20] Caller 11 (Jeff):  
-I understand. They heard a voice that sounded like a scream come from the back of the cave towards the front of the cave, and when it got to about ten feet away, they both lost their nerve and bolted.
+I understand. They heard a voice that sounded like a scream come from the back of the cave towards the front of the cave, and when it got to about 10 feet away, they both lost their nerve and bolted.
 
 [01:08:30] Art Bell:  
 A scream?
@@ -1215,7 +1215,7 @@ Right?
 But you can interpret it any way you want. It is on the increase, and I call it the quickening, sir. I've got to run. Thank you for the call from Delaware. We're going to break here at the top of the hour. We'll be back with more from the High Desert. I'm Art Bell.
 
 [01:13:12] Art Bell:  
-Here again I am, and the big story, of course, is Bob Dole sinking fast, down nine points in New Hampshire, losing heftily in New Hampshire in the polls. And as a matter of fact, Forbes is now climbing close to Dole in Iowa, and that would be it, I think. The Dole candidacy would collapse quickly if Forbes were to beat him in Iowa and New Hampshire. That'd be it. So it's a big story. I'm not surprised. “Art, Steve Forbes has the answer. Why don't we do something about all those lazy freeloaders who aren't able to pull their weight in the job market? Free trade is not the problem; it's laziness. Unemployment is low. Over the last seven years, first-time claims for unemployment have only averaged around three hundred and fifty thousand a week. That's nothing. Three hundred and fifty thousand a week times fifty-two weeks times seven years equals one hundred and twenty-seven million four hundred thousand. That's peanuts. One of these people going to wake up and go out and get a job. Pat Buchanan is off the mark when he claims free trade is costing America jobs. We need somebody like Steve Forbes who supports free trade, so we can keep the cost of goods cheap here in America. D and Auburn.” Or this,
+Here again I am, and the big story, of course, is Bob Dole sinking fast, down nine points in New Hampshire, losing heftily in New Hampshire in the polls. And as a matter of fact, Forbes is now climbing close to Dole in Iowa, and that would be it, I think. The Dole candidacy would collapse quickly if Forbes were to beat him in Iowa and New Hampshire. That'd be it. So it's a big story. I'm not surprised. “Art, Steve Forbes has the answer. Why don't we do something about all those lazy freeloaders who aren't able to pull their weight in the job market? Free trade is not the problem; it's laziness. Unemployment is low. Over the last seven years, first-time claims for unemployment have only averaged around three hundred and fifty thousand a week. That's nothing. Three hundred and fifty thousand a week times 52 weeks times seven years equals one hundred and twenty-seven million four hundred thousand. That's peanuts. One of these people going to wake up and go out and get a job. Pat Buchanan is off the mark when he claims free trade is costing America jobs. We need somebody like Steve Forbes who supports free trade, so we can keep the cost of goods cheap here in America. D and Auburn.” Or this,
 
 “Art Bell, Steve Forbes. He's saying exactly what people want to hear. Doesn't that remind you of someone else? Wake up and smell the coffee. He would never be able to follow through with any of his idle promises. I'm going to vote for Dole in the primary, and if Forbes wins the Republican nomination, I will vote for Clinton. Love your program,” he says.
 
@@ -1528,7 +1528,7 @@ A lot of people are not. Listen to this:
 He figured it'd be called the the New World Mine, New World Mine. And I've got to agree, the UN can stuff it, as far as I'm concerned. What right do they have out west telling us what we can and can't do? I really do feel that way, and apparently a lot of other people do too. Because I, you know, this delegation is going to be lucky to get out of town without being tarred and feathered. West of the Rockies, you're on the air. Hi.
 
 [01:29:30] Caller 17:  
-No, they don't. But anyway, all right. Long time ago, you gave out a picture, what, ten years ago?
+No, they don't. But anyway, all right. Long time ago, you gave out a picture, what, 10 years ago?
 
 [01:29:37] Art Bell:  
 Don't remind me.
@@ -3643,7 +3643,7 @@ And and so
 What they do that on telephone now.
 
 [03:00:16] Caller 37 (Mark):  
-Well, I I know I heard you talking about that the other day. It's true. The thing about it is is that most of the the people on the net what they they really look at this as is is a further erosion of privacy, and and for not really a good reason because like there's only been in the last ten years something like about eighty five successfully prosecuted cases against people who've actually been surveil had surveillance on them through
+Well, I I know I heard you talking about that the other day. It's true. The thing about it is is that most of the the people on the net what they they really look at this as is is a further erosion of privacy, and and for not really a good reason because like there's only been in the last 10 years something like about eighty five successfully prosecuted cases against people who've actually been surveil had surveillance on them through
 
 [03:00:49] Art Bell:  
 Wiretaps

@@ -1679,13 +1679,13 @@ I hear heard you talking earlier about dead zones in the ocean. I've heard it ma
 Well, I'm not sure if that's accurate, but they're certainly there. I was inquiring about them.
 
 [02:27:32] Caller 28 (Sam):  
-What I'd like to talk about is so back in the '60s, over 40 years ago, I was a navy diver, and I was diving in the San Bernardino Straits, a little over 200 feet. Now the bottom seven and a half miles down, but I was only down 200 feet, and for several days I made dives. Of course, I was in the water a long time because I had to make stops coming up. I saw no sea life whatsoever during the entire period of time, and this was forty years ago, long before global warming.
+What I'd like to talk about is so back in the '60s, over 40 years ago, I was a navy diver, and I was diving in the San Bernardino Straits, a little over 200 feet. Now the bottom seven and a half miles down, but I was only down 200 feet, and for several days I made dives. Of course, I was in the water a long time because I had to make stops coming up. I saw no sea life whatsoever during the entire period of time, and this was 40 years ago, long before global warming.
 
 [02:28:00] Art Bell:  
 Okay.
 
 [02:28:02] Caller 28 (Sam):  
-And on the same note, I was an avid hunter till twenty three years ago. But there were days I'd go out hunting and see no wildlife. It was just days that things aren't around, and I was just wondering if a person's got a movie to sell or a book to sell, and they don't have negative information, nobody's going to buy it.
+And on the same note, I was an avid hunter till 23 years ago. But there were days I'd go out hunting and see no wildlife. It was just days that things aren't around, and I was just wondering if a person's got a movie to sell or a book to sell, and they don't have negative information, nobody's going to buy it.
 
 [02:28:21] Peter Ward:  
 I don't know.

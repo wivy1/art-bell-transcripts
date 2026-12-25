@@ -1604,7 +1604,7 @@ Yes, I was off for a while.
 But he's on
 
 [02:16:56] Art Bell:  
-About ten months actually. So you must be an infrequent visitor.
+About 10 months actually. So you must be an infrequent visitor.
 
 [02:17:01] Caller 8:  
 I listened a few years back, and then Chuck Harder went off, and I guess I stopped listening for a while.

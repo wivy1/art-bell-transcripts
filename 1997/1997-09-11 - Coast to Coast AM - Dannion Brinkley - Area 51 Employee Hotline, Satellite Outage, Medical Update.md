@@ -809,7 +809,7 @@ Because of the amount of material that's going to be revealed next year would be
 Lay it out first.
 
 [00:54:47] Caller 1 (Steve):  
-Right, you know. In other words, I could talk for ten hours, and we would have chipped at the edge of the iceberg. That's just an example.
+Right, you know. In other words, I could talk for 10 hours, and we would have chipped at the edge of the iceberg. That's just an example.
 
 [00:54:56] Art Bell:  
 What is the purpose then of Area 51?
@@ -875,7 +875,7 @@ Oh no, there could not be any intervention then, because there was no one in spa
 I've thought that myself, and even wondered about this planet.
 
 [00:57:13] Caller 1 (Steve):  
-Yeah, me too, especially in the last fifty years. And in a parallel universe, ditto. In other words, for every parallel dimension, I prefer timeline. You have only Earth evolving intelligent life.
+Yeah, me too, especially in the last 50 years. And in a parallel universe, ditto. In other words, for every parallel dimension, I prefer timeline. You have only Earth evolving intelligent life.
 
 [00:57:27] Art Bell:  
 All right, listen. I have only about a minute left, so quickly sum up or say whatever you would like to say to everybody out there about where you work.
@@ -1937,7 +1937,7 @@ Yeah. I'm not sure that's dramatic enough to justify going outside and you know.
 Take a look at it anyway.
 
 [01:40:46] Art Bell:  
-Might be good practice. Now, if we had a big rock, say about six miles wide, bearing down on us, now you're talking good reason for a remote. End of the world broadcast. Well, yeah, I'll take use of it too. Now, how's it tune up? All right. Well, I'll mull that over in my mind. Thank you. First time caller line. You're on the air. Hello.
+Might be good practice. Now, if we had a big rock, say about 6 miles wide, bearing down on us, now you're talking good reason for a remote. End of the world broadcast. Well, yeah, I'll take use of it too. Now, how's it tune up? All right. Well, I'll mull that over in my mind. Thank you. First time caller line. You're on the air. Hello.
 
 [01:41:08] Caller 11:  
 Hello, Art.
@@ -3176,7 +3176,7 @@ You don't have that on tape, do you?
 Oh God, I wish I did. I usually tape a lot of your shows because I don't get to hear them, and tonight was one of the very rare nights that I didn't. But I'm going to hang up now.
 
 [02:29:57] Art Bell:  
-Right, you're exactly right. Forty-five seconds on the nose. East of the Rockies, you're on the air. Good morning.
+Right, you're exactly right. 45 seconds on the nose. East of the Rockies, you're on the air. Good morning.
 
 [02:30:02] Caller 28 (Stephen):  
 Hello.

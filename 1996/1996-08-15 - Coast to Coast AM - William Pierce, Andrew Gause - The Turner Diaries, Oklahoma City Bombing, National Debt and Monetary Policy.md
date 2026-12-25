@@ -149,7 +149,7 @@ Doctor, he is a tough interviewer. We're at the bottom of the hour, and this is 
 Back now to Dr. Pierce in West Virginia, where are you in West Virginia, anyway?
 
 [00:20:18] William Pierce:  
-I'm near Hillsboro. Actually, I live on the top of a mountain, about four miles northwest of Hillsboro. That's in the east central part of the state.
+I'm near Hillsboro. Actually, I live on the top of a mountain, about 4 miles northwest of Hillsboro. That's in the east central part of the state.
 
 [00:20:29] Art Bell:  
 An easily defensible location?
@@ -1382,7 +1382,7 @@ Yes, it makes perfect sense because many people don't have money to invest outsi
 All right, thank you very much, caller. Dear Art, your guest says inflation precedes collapse. What happened in 1929? The market was hitting daily new highs. Inflation low. Confidence at the time was high. I predict the haves will become the have-nots within 12 months. The parasailing beautiful people will meet reality head-on. That's a crack at me. I went parasailing, so I guess I'm a beautiful prisoner. So, how do you react to that? In other words,
 
 [02:10:27] Andrew Gause:  
-That's a pretty accurate assessment. The Roaring Twenties were named that because of all of the hot money that was created to finance World War One, and as it filtered back into the economy throughout the twenties, the similar situation to what we're looking at now. Although the reason was different, it was a war. The reason is different from the current reason, but the effect is the same. You had a lot of money going into the stock market, pushing prices ever higher, pushing real estate prices ever higher, and ultimately, that inflation was followed by a collapse, which we're all familiar with-the Great Depression. So, I think the caller is essentially right, and his timetable pretty much agrees with mine. Within the next twelve months, there will be some drastic shifts in the monetary values in the United States. Then he's right; the people that have money are the ones that will suffer the most. The average wage earner and the debtor, he's probably going to make out the best because he's going to be repaying his loan with dollars that are worth less than the ones he borrowed.
+That's a pretty accurate assessment. The Roaring Twenties were named that because of all of the hot money that was created to finance World War One, and as it filtered back into the economy throughout the twenties, the similar situation to what we're looking at now. Although the reason was different, it was a war. The reason is different from the current reason, but the effect is the same. You had a lot of money going into the stock market, pushing prices ever higher, pushing real estate prices ever higher, and ultimately, that inflation was followed by a collapse, which we're all familiar with-the Great Depression. So, I think the caller is essentially right, and his timetable pretty much agrees with mine. Within the next 12 months, there will be some drastic shifts in the monetary values in the United States. Then he's right; the people that have money are the ones that will suffer the most. The average wage earner and the debtor, he's probably going to make out the best because he's going to be repaying his loan with dollars that are worth less than the ones he borrowed.
 
 [02:11:22] Art Bell:  
 West of the Rockies, you're on the air with Andrew Gause. Where are you coming from, please?

@@ -257,7 +257,7 @@ Well, let's let Tom describe because this tunnel is so interesting. And then he 
 No.
 
 [00:30:50] Tom Danley:  
-Well, the new work extended for, gosh, thirty or forty feet, perhaps. It's kind of hard to tell because you're on your hands and knees the whole time, but it's a good long distance. And it ended in a well, not exactly a spherical cavity, also, but a fairly large room, maybe six by six feet or six by eight feet, something like that.
+Well, the new work extended for, gosh, 30 or 40 feet, perhaps. It's kind of hard to tell because you're on your hands and knees the whole time, but it's a good long distance. And it ended in a well, not exactly a spherical cavity, also, but a fairly large room, maybe 6 by 6 feet or 6 by 8 feet, something like that.
 
 [00:31:17] Art Bell:  
 Right.
@@ -269,7 +269,7 @@ Large enough for a number of people to get in. And it wasn't clear at all from a
 Right? How far was the tunnel until you reached that first little room?
 
 [00:31:37] Tom Danley:  
-About ten feet, eight or ten feet.
+About 10 feet, 8 or 10 feet.
 
 [00:31:39] Art Bell:  
 Okay. A better question would be: if they're going somewhere, why would they bother to dig a little room?
@@ -290,7 +290,7 @@ That's very logical.
 Yeah, yeah.
 
 [00:32:04] Richard C. Hoagland:  
-And in fact, this tunnel goes now parallel. It goes west with the granite wall of the Davison's chamber to your right. So you got granite on your right and limestone above, below, and to your left. And then you go down toward the west, about ten feet. You get to this room. Then it goes back to the small tunnel. Tom, is that right?
+And in fact, this tunnel goes now parallel. It goes west with the granite wall of the Davison's chamber to your right. So you got granite on your right and limestone above, below, and to your left. And then you go down toward the west, about 10 feet. You get to this room. Then it goes back to the small tunnel. Tom, is that right?
 
 [00:32:25] Tom Danley:  
 That's correct.
@@ -491,7 +491,7 @@ Well, a turn probably wouldn't be enough, but a change in the cross-sectional ar
 Okay.
 
 [00:49:10] Tom Danley:  
-Was somewhere up there, about thirty feet from the end.
+Was somewhere up there, about 30 feet from the end.
 
 [00:49:13] Art Bell:  
 You saw spike, and then you saw the end.
@@ -677,7 +677,7 @@ No, wait a minute. Oh, wait a minute. How could that have been taken on the twen
 Well, we don't know. The timeline here is very confusing, and if you compare various people, even the press in the news conferences could not follow the story. And one participant would give one reason for problems, and another one would give another reason. And Robin Cook, who is the chief engineer, basically said during one of his segments, he says, "I don't know why we couldn't communicate with it." He just said he didn't know.
 
 [01:08:03] Art Bell:  
-All right, what I heard on CNN, and maybe one of the other two gentlemen here, Marv or Ken, can comment on this, is that they had missed by ten minutes the communication window with Pathfinder. Now, what is? How do they miss by ten minutes? A communication time.
+All right, what I heard on CNN, and maybe one of the other two gentlemen here, Marv or Ken, can comment on this, is that they had missed by 10 minutes the communication window with Pathfinder. Now, what is? How do they miss by ten minutes? A communication time.
 
 [01:08:25] Ken Johnston:  
 Richard, let me jump in on that one, if I may. Art, back when we were doing the lunar flights, when we would have a spacecraft go behind the moon, we would be preparing for AOS or acquisition of signal. We could pinpoint right down to the fraction of a minute when the spacecraft would come around and it would be able to see the Earth, and we'd be able to acquire the signal. Now we're talking about twenty eight, thirty years ago that we were doing this with computers extremely crude compared to the modern laptop we have today.
@@ -692,7 +692,7 @@ That was one of the most comforting things that they talked about. That they kne
 No, you're sitting on a planet 50 million miles away, it's rotating every 24 hours, 37 minutes, and a few seconds, and it's as reliable and as predictable, Art, as sunrise tomorrow morning.
 
 [01:09:56] Art Bell:  
-Well, I track NOAA satellites here from my home, and they are utterly, totally, completely reliable. You get the signal when you're supposed to, and it goes away when they say it will. It's as simple as that. So could is it possible? Is it possible that they missed it by ten minutes, or is that some sort of story? Marvin,
+Well, I track NOAA satellites here from my home, and they are utterly, totally, completely reliable. You get the signal when you're supposed to, and it goes away when they say it will. It's as simple as that. So could is it possible? Is it possible that they missed it by 10 minutes, or is that some sort of story? Marvin,
 
 [01:10:17] Marv Czarnik:  
 My estimation, it has to be a story. It can't be an oversight unless we've thrown away thirty five years of experience in running missions. Someone out there at the control site should have been yelling into the headsets that hey, you've got five minutes to go or ten minutes to go. The loss of signal, send the command. Yeah, and you know the time for acquisition and loss of signal has got to be known very precisely. Unless we've gone backwards, what is all this thirty five, forty years of experience worth if we've lost it, we thrown it away? What has happened to NASA?
@@ -716,7 +716,7 @@ Well, it's even more interesting because we've had now seven months of cruise, w
 You bet. And you would assume there would be alarms built in for events as they occur.
 
 [01:12:20] Richard C. Hoagland:  
-Well, yeah, because the most important thing you can do with a spacecraft is either communicate or not communicate with it at the right time. That's the mission rule. If you can't hear it, you can't fix it. So that's the most important thing you protect. It's like you know the sanctuary in a church. And the idea that you miss it by ten minutes, you know, these people must think we're all out to lunch. So that raises specter of a hidden agenda.
+Well, yeah, because the most important thing you can do with a spacecraft is either communicate or not communicate with it at the right time. That's the mission rule. If you can't hear it, you can't fix it. So that's the most important thing you protect. It's like you know the sanctuary in a church. And the idea that you miss it by 10 minutes, you know, these people must think we're all out to lunch. So that raises specter of a hidden agenda.
 
 [01:12:48] Art Bell:  
 All right, that's what where I wanted to go. What would you suspect the motivation would be for missing the communication time publicly, anyway?

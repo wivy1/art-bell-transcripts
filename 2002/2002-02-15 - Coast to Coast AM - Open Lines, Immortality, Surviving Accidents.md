@@ -679,7 +679,7 @@ That's pretty much yeah. And I was told when I was younger that I had guardian a
 Really.
 
 [00:58:19] Caller 9:  
-Nothing on me moved. It's just that I shifted about three feet.
+Nothing on me moved. It's just that I shifted about 3 feet.
 
 [00:58:23] Art Bell:  
 Really.
@@ -1717,7 +1717,7 @@ In the mine there.
 Right.
 
 [01:42:27] Caller 21 (Doug):  
-And I got this feeling that I ought to move, and I just kind of ignored it. And about that time, a slab of coal-it was probably 20 feet long, eight feet high, and two feet deep-came crashing on me. Something literally pushed me out of the way.
+And I got this feeling that I ought to move, and I just kind of ignored it. And about that time, a slab of coal-it was probably 20 feet long, 8 feet high, and 2 feet deep-came crashing on me. Something literally pushed me out of the way.
 
 [01:42:49] Art Bell:  
 My-

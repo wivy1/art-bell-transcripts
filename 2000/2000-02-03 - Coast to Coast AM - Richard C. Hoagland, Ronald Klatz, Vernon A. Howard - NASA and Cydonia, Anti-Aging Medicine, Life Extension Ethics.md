@@ -44,7 +44,7 @@ Exactly, and and one of the things that I made in a in a in an article that I am
 No,
 
 [00:05:25] Richard C. Hoagland:  
-There are no dissident sites. Now, there have been a lot of serious scientific investigations of Cydonia outside NASA over their kicking and screaming and throwing themselves over the cliff over the last twenty years. You know, there's Dr. Mark Carlotto who worked with us. There was Errol Torren at Defense Mapping.
+There are no dissident sites. Now, there have been a lot of serious scientific investigations of Cydonia outside NASA over their kicking and screaming and throwing themselves over the cliff over the last 20 years. You know, there's Dr. Mark Carlotto who worked with us. There was Errol Torren at Defense Mapping.
 
 [00:05:43] Art Bell:  
 Oh, sure.
@@ -412,7 +412,7 @@ The opposition always tries to go for what's called summary judgment, dismisses 
 Well, in my mind, if they came back with the national security answer, which you know, yeah, maybe they've got secret aircraft, and it's okay that they've got secret aircraft. I understand my government is doing things to protect me and the whole country that it doesn't advertise and are top secret. Fine, but at least tell us that it's a matter of national security.
 
 [00:35:55] Richard C. Hoagland:  
-Yeah, but wait a minute. There's also a kind of a common sense thing here. If you have a secret aircraft, you do not parade it above ten thousand people, a thousand feet up, for several hours over over the seventh largest city of the United States. You do it at Edwards. You do it at Area 51. You do it in the middle of the desert. You do it in in down in Australia.
+Yeah, but wait a minute. There's also a kind of a common sense thing here. If you have a secret aircraft, you do not parade it above 10,000 people, a thousand feet up, for several hours over over the seventh largest city of the United States. You do it at Edwards. You do it at Area 51. You do it in the middle of the desert. You do it in in down in Australia.
 
 [00:36:14] Art Bell:  
 I'm with you.
@@ -493,7 +493,7 @@ The rest of the story.
 The rest of the story.
 
 [00:38:49] Art Bell:  
-The Monuments of Mars, the definitive work. Gee, thirteen years ago, Richard. Thank you.
+The Monuments of Mars, the definitive work. Gee, 13 years ago, Richard. Thank you.
 
 [00:38:56] Richard C. Hoagland:  
 You're welcome, Art.
@@ -1004,7 +1004,7 @@ Right. I mean, that's the reality. Versus, I I understand that, Art, but I'm jus
 I said it.
 
 [01:27:29] Ronald Klatz:  
-Okay, because people were old at that age. Well, today people, heck, I know people are sixty who are younger than I am, at least you know mentally and emotionally. The point is, is that if people grow up in a world where they expect a hundred years of youth, their philosophies and their way of living will change drastically, and we're seeing that already. With in the last twenty years, with the green revolution, with the you know all the political pressures against pollution and and saving the environment, et cetera, et cetera. Because people, as they get to a certain age in life, they become more philosophical and they look at the world as as an integrated whole rather than simply you know as a young child will that the world ends at the end of his fingertips.
+Okay, because people were old at that age. Well, today people, heck, I know people are sixty who are younger than I am, at least you know mentally and emotionally. The point is, is that if people grow up in a world where they expect a hundred years of youth, their philosophies and their way of living will change drastically, and we're seeing that already. With in the last 20 years, with the green revolution, with the you know all the political pressures against pollution and and saving the environment, et cetera, et cetera. Because people, as they get to a certain age in life, they become more philosophical and they look at the world as as an integrated whole rather than simply you know as a young child will that the world ends at the end of his fingertips.
 
 [01:28:15] Art Bell:  
 But you're describing describing a very idyllic world that that is not here right now. And I'm not saying we can't get to it, but we sure aren't there now. And and for the foreseeable future, our environment right now, Doctor, versus the greens who are trying to help it, is going downhill fast.
@@ -1198,7 +1198,7 @@ Done deal, Art.
 I had a feeling.
 
 [01:45:05] Ronald Klatz:  
-I'm waiting for Bill Gates to call me any day. I've been waiting for the last ten years. Frankly, I don't understand why he hasn't. Because, Frank, you know, I mean, what is there in life, Art, after you have money handled?
+I'm waiting for Bill Gates to call me any day. I've been waiting for the last 10 years. Frankly, I don't understand why he hasn't. Because, Frank, you know, I mean, what is there in life, Art, after you have money handled?
 
 [01:45:18] Art Bell:  
 Well, I'm not sure that he has, and he he hasn't looked to me like he's been aging lately.
@@ -1252,7 +1252,7 @@ That's right.
 All right, derise of short people. There will come a time with the work that you're doing when designer children will absolutely be possible. It may even come before the the big breakthrough in anti-aging.
 
 [01:47:42] Ronald Klatz:  
-It's already here, Art. There are no more short people, or very few short people. Human growth hormone over the last thirty years, has virtually eliminated dwarfism and midgetism. As a matter of fact, you'd be hard pressed to cast for the Wizard of Oz today because there are no more Munchkins.
+It's already here, Art. There are no more short people, or very few short people. Human growth hormone over the last 30 years, has virtually eliminated dwarfism and midgetism. As a matter of fact, you'd be hard pressed to cast for the Wizard of Oz today because there are no more Munchkins.
 
 [01:48:02] Art Bell:  
 Well, it's going to go though beyond that. It's going to go to ordering eye color. It's going to go to ordering intellectual level. Ultimately, it's going to go to true designer children. And Dr. Howard, are we ready for that one?
@@ -2069,7 +2069,7 @@ Yes, I think I would have a problem with doctors just you know taking people giv
 Dr. Howard, any comments on that?
 
 [02:57:23] Vernon A. Howard:  
-Well, it's interesting listening to this conversation between you. How many of these issues have been explored through a variety of myths and stories and artworks that have been bequeathed to us over the centuries, particularly the past two hundred years? 
+Well, it's interesting listening to this conversation between you. How many of these issues have been explored through a variety of myths and stories and artworks that have been bequeathed to us over the centuries, particularly the past 200 years? 
 
 On the point of a death by accident in Bernard Shaw's play, Back to Methuselah. That's one of the major issues in the opening scene where Adam turns to Eve and says, " Look at this dead fawn. Isn't that strange? Someday this will happen to me. however long I live, however many years equal to the grains of sand on the beach. Sooner or later, I'm going to trip up and end up like the fawn. In Janáček's opera, The Makropulos Case, it's the story of a 337-year-old woman who was bored out of her mind. But partly, the moral of that story is that she lived a long time, but she kept repeating herself. She had something like a 320-year singing career, and that's a record, I think, in fiction. Indeed. And so, I think what Dr. Klatz indirectly is referring to and calling for, and what many of these stories call for, is some recognition of the necessity of renewal. Otherwise, boredom is a threat.
 

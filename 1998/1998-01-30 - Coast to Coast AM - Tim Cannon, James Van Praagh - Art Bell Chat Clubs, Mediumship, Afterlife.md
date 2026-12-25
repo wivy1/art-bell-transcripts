@@ -1115,7 +1115,7 @@ Anyway, listen. Here's a fact. First, I want to ask you though about cloning. Th
 One is enough.
 
 [01:15:02] Art Bell:  
-What? However, they're going to do it. They're going to do it. Dr. Seed in Chicago's getting ready to do it. Ninety days. If they don't stop him, we're getting ready to clone human beings. What's it going to mean? Are we going to have? Is each vessel going to contain the same soul, a new soul, a soul at all? Is it going to be a soulless being? What? What will a clone be?
+What? However, they're going to do it. They're going to do it. Dr. Seed in Chicago's getting ready to do it. 90 days. If they don't stop him, we're getting ready to clone human beings. What's it going to mean? Are we going to have? Is each vessel going to contain the same soul, a new soul, a soul at all? Is it going to be a soulless being? What? What will a clone be?
 
 [01:15:26] James Van Praagh:  
 Well, I wouldn't know what a clone would be until I see a clone. But I think it's really horrendous that man starts playing God like that. I just I find that just incredible to believe they would do this sort of thing. If it was a living thing, of course, it has life force within it. But part of that soul would that soul have something to do with the other individual, I don't know. I don't know.

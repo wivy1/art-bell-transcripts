@@ -404,10 +404,10 @@ Are you familiar with corrals, Mister Bell?
 Yes, very familiar.
 
 [01:10:23] Red Elk:  
-This corral is three feet high.
+This corral is 3 feet high.
 
 [01:10:26] Art Bell:  
-Three feet high?
+3 feet high?
 
 [01:10:27] Red Elk:  
 Mm-hmm.
@@ -2306,7 +2306,7 @@ Yeah, I'm Walter from Mount Rainier.
 Yes, sir.
 
 [03:48:43] Caller 7 (Walter):  
-I'd like to say the mirror. I'd like to ask him about the mirror. I've been using it for about ten years, and I can prove the existence of God with it, real short and sweet.
+I'd like to say the mirror. I'd like to ask him about the mirror. I've been using it for about 10 years, and I can prove the existence of God with it, real short and sweet.
 
 [03:48:51] Art Bell:  
 With a mirror.

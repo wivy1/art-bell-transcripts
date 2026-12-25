@@ -50,7 +50,7 @@ Okay. So what this project is calling for is an enormous structure. This is the 
 Oh,
 
 [00:06:46] David Kagan:  
-It's going to be three miles wide, six miles long. Wow!
+It's going to be 3 miles wide, 6 miles long. Wow!
 
 [00:06:53] Art Bell:  
 Wow!
@@ -491,7 +491,7 @@ That's right.
 So it occurred to me that gee whiz, folks, maybe they're up there with satellites. The only thing is, everybody's got to know the even well-intended satellite energy system would up would not be the only obvious use for the ability to cook the ground or water or people or anything below it. Obviously, it could be a weapon.
 
 [00:38:28] David Kagan:  
-Yes, and the this is a subject that is very unpleasant, but one which I have found out to be true. And that the for the past eleven years, the United States has been testing point-to-point microwave transmitters in space aboard the space shuttle.
+Yes, and the this is a subject that is very unpleasant, but one which I have found out to be true. And that the for the past 11 years, the United States has been testing point-to-point microwave transmitters in space aboard the space shuttle.
 
 [00:38:52] Art Bell:  
 We have
@@ -908,7 +908,7 @@ Sensational.
 This would be miles and miles.
 
 [01:13:02] David Kagan:  
-Yes, this we're talking about three miles wide by six miles long. And yes, it's you will be able to see the solar power satellite project up there. It will be reflecting the sunlight at night. During the daytime, it will be as just visible as approximately 12 times the magnitude of the planet Venus. Now, I personally have seen Venus, the planet Venus, low on the horizon.
+Yes, this we're talking about 3 miles wide by 6 miles long. And yes, it's you will be able to see the solar power satellite project up there. It will be reflecting the sunlight at night. During the daytime, it will be as just visible as approximately 12 times the magnitude of the planet Venus. Now, I personally have seen Venus, the planet Venus, low on the horizon.
 
 [01:13:29] Art Bell:  
 Yes.
@@ -1382,7 +1382,7 @@ So, so what are they up to is, is the first question.
 All right. First, hold on. Stop there, David. Do you agree with that premise regarding CFCs?
 
 [01:51:08] David Kagan:  
-Well, unfortunately, there's too much that's been documented on chlorofluorocarbons and their presence for these last one hundred years. Their presence up in the stratosphere, and their interaction with ozone molecules has been greatly documented by the government, by NASA, by the National Oceanic and Atmospheric Administration, and by the European Ozone Stratospheric Experiment that was conducted two years ago,
+Well, unfortunately, there's too much that's been documented on chlorofluorocarbons and their presence for these last 100 years. Their presence up in the stratosphere, and their interaction with ozone molecules has been greatly documented by the government, by NASA, by the National Oceanic and Atmospheric Administration, and by the European Ozone Stratospheric Experiment that was conducted two years ago,
 
 [01:51:42] Art Bell:  
 Caller, I I do think he's correct about that. I believe they've done the measurements many times over now. So, I too have always been in some doubt about CFCs and destruction of the ozone and all the rest of it. But it's pretty well documented.
@@ -1916,7 +1916,7 @@ Another fascinating show, I have to admit.
 Yes.
 
 [02:30:11] Caller 12:  
-And also, I appreciate your sarcasm. It's greatly needed at times during your show. As far as us being confronted or asked about anything, the last forty years, when when have when have we been asked about any major?
+And also, I appreciate your sarcasm. It's greatly needed at times during your show. As far as us being confronted or asked about anything, the last 40 years, when when have when have we been asked about any major?
 
 [02:30:27] Art Bell:  
 Okay, but the last forty years have been wrapped into the Cold War, things are, after all, changing. I mean, we're staging what we're going to do in Bosnia from Hungary. That's

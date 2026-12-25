@@ -758,7 +758,7 @@ Yeah. If it's just going along the equatorial plane, if it were to go omnidirect
 All right. Science knows that there have been in the Earth's history many pole reversals, and I don't know exactly how they establish this. I guess they look at layers of the Earth and drill in core samples and so forth, and so they know that there have been many pole reversals. What occurs? Can you tell me what you believe occurs if the poles were to reverse tomorrow? What would happen?
 
 [01:01:57] Charles Cagle:  
-Well, poles can reverse more rapidly than people thought. They thought that they could actually reverse took you know anywhere from 1,000 to 5,000 years or so to reverse. But studies at Steens Mountain have shown that the actual field can actually move as much as six degrees a day, which means the field could be down in as little as fifteen days once it starts to go.
+Well, poles can reverse more rapidly than people thought. They thought that they could actually reverse took you know anywhere from 1,000 to 5,000 years or so to reverse. But studies at Steens Mountain have shown that the actual field can actually move as much as six degrees a day, which means the field could be down in as little as 15 days once it starts to go.
 
 [01:02:18] Art Bell:  
 Fifteen days.
@@ -767,7 +767,7 @@ Fifteen days.
 Fifteen days.
 
 [01:02:20] Art Bell:  
-And what would we feel and know as it began to shift six degrees per day?
+And what would we feel and know as it began to shift 6 degrees per day?
 
 [01:02:26] Charles Cagle:  
 Okay, the first thing that you would know what we're going to do is we're going to look at the sun and use it as an analog.
@@ -875,7 +875,7 @@ Earth movement.
 Earth movements. There'll be.
 
 [01:07:02] Art Bell:  
-Look, I've got to stop you, and a lot of people are going to call me crazy, but for all the years I've been on the air, I have been correlating sun activity with earthquake activity, and I swear there's a correlation. I've been doing this for the last twenty years.
+Look, I've got to stop you, and a lot of people are going to call me crazy, but for all the years I've been on the air, I have been correlating sun activity with earthquake activity, and I swear there's a correlation. I've been doing this for the last 20 years.
 
 [01:07:15] Charles Cagle:  
 Oh, you're not the first. See, it's in the literature already.

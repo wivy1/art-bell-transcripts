@@ -2723,7 +2723,7 @@ Then your thumb is sort of your thumb is right right over the comet.
 My thumb doesn't have full movement, so I might not be able to get.
 
 [02:38:40] Caller 42:  
-Yeah, if you can, no, if you if you can get your thumb out, you know, ninety degrees. I don't know, but there I was out there, you know, looking at it and trying to think. Oh, if I do get through, how can I describe an easy way to find it?
+Yeah, if you can, no, if you if you can get your thumb out, you know, 90 degrees. I don't know, but there I was out there, you know, looking at it and trying to think. Oh, if I do get through, how can I describe an easy way to find it?
 
 [02:38:51] Art Bell:  
 Right.

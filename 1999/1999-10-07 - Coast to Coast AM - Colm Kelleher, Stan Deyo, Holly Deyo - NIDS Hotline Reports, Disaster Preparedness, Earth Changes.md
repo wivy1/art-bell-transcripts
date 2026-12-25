@@ -323,7 +323,7 @@ Well, we've got other cases. Obviously, the historical stuff is extremely intere
 Still there now, actually.
 
 [00:32:42] Colm Kelleher:  
-Yeah, still there now. Exactly. The interesting thing about this particular case was that as the formation hovered over this plant, individual members of the formation took off and came back. You know, they left and came back to the formation. But they were coming in and out at speeds that were over the ability of the radar to actually calibrate the speed. And that maximum threshold is eighty thousand miles an hour, and was eighty thousand miles an hour. So these things, these single UFOs, were coming back to the formation at those speeds and stopping dead.
+Yeah, still there now. Exactly. The interesting thing about this particular case was that as the formation hovered over this plant, individual members of the formation took off and came back. You know, they left and came back to the formation. But they were coming in and out at speeds that were over the ability of the radar to actually calibrate the speed. And that maximum threshold is 80,000 miles an hour, and was 80,000 miles an hour. So these things, these single UFOs, were coming back to the formation at those speeds and stopping dead.
 
 [00:33:29] Art Bell:  
 And this was in atmosphere.

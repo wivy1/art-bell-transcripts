@@ -421,7 +421,7 @@ Well, you could go down to the pond in the park, or you could go down to the swi
 Let's say I'm going to a river. I mean, there are rivers available to millions of people. So you go down to the river and you fill something up with water and take it home.
 
 [00:28:06] Lia Marie Danks:  
-Okay, you've got two choices. You can boil it for at least ten minutes, if you have the fuel, you know, to spare, and then strain it and probably survive drinking that. Or you can get a really good water purifier and run it through that. But water purifiers don't purify a whole lot of water. They're not nearly as much as plain filters.
+Okay, you've got two choices. You can boil it for at least 10 minutes, if you have the fuel, you know, to spare, and then strain it and probably survive drinking that. Or you can get a really good water purifier and run it through that. But water purifiers don't purify a whole lot of water. They're not nearly as much as plain filters.
 
 [00:28:29] Art Bell:  
 So then boiling will work. I mean, even polluted water.
@@ -1851,7 +1851,7 @@ Yeah, yeah. I talked at length with our local utilities, and we asked them if th
 That's right.
 
 [01:40:08] Lia Marie Danks:  
-And we asked them, "How long do you have coal stored for?" And they said, "Oh, thirty days." And we said, "Well, what if it goes beyond thirty days?" And they just kind of went blank. They said, "Well, we'll ship some more in via the railways." And somebody said, "Well, what if the railways aren't functioning? You know, they've taken out the electric, you know, the hand switches."
+And we asked them, "How long do you have coal stored for?" And they said, "Oh, 30 days." And we said, "Well, what if it goes beyond thirty days?" And they just kind of went blank. They said, "Well, we'll ship some more in via the railways." And somebody said, "Well, what if the railways aren't functioning? You know, they've taken out the electric, you know, the hand switches."
 
 [01:40:27] Art Bell:  
 Yes.
@@ -2265,7 +2265,7 @@ And it does work. Safe candles. I have a infrared vent free space heater that I 
 Mm-hmm.
 
 [01:54:25] Caller 8 (Kathy):  
-I specialize in herbs, so I can. I've been curing myself of illnesses in my family for the last eleven years.
+I specialize in herbs, so I can. I've been curing myself of illnesses in my family for the last 11 years.
 
 [01:54:32] Art Bell:  
 Do you have a question, Kathy?
@@ -2487,7 +2487,7 @@ Right. Well, my first chapter in the book is about staying warm, and how to stay
 Somebody else advises a good source of water at least in the immediate, and that is your hot water heater. In other words,
 
 [02:08:32] Lia Marie Danks:  
-Yeah, that's about forty gallons that you can drain.
+Yeah, that's about 40 gallons that you can drain.
 
 [02:08:34] Art Bell:  
 That's right.

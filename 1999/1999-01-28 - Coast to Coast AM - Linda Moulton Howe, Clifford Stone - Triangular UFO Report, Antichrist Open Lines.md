@@ -2311,7 +2311,7 @@ Like just be walking through the woods, and you go by a tree, and there's the Bi
 Well, I probably have to be changing my drawers. Without being you know going in without being rude.
 
 [02:02:12] Art Bell:  
-No, I understand. Believe me, I understand. About ten feet tall.
+No, I understand. Believe me, I understand. About 10 feet tall.
 
 [02:02:16] Caller 18:  
 Yeah.
@@ -3082,7 +3082,7 @@ Yes.
 Called "Does God Believe in the Trinity," and people can write my post office box.
 
 [02:23:58] Art Bell:  
-No, you don't. No doubt, six, six, six, as I know. Yeah, right. Going up to Salt Lake City, the voice of the Antichrist. Right, check. Do you know how fast you'll get run out of Salt Lake City? You won't last ten seconds up there, buddy. Well, all right. On my Antichrist line, you are on the air.
+No, you don't. No doubt, six, six, six, as I know. Yeah, right. Going up to Salt Lake City, the voice of the Antichrist. Right, check. Do you know how fast you'll get run out of Salt Lake City? You won't last 10 seconds up there, buddy. Well, all right. On my Antichrist line, you are on the air.
 
 [02:24:19] Caller 26:  
 Oh, good deal. Okay. First of all, I am the Antichrist, so you finally got me. Now you can forget all the rest. Asking all these other people because they don't have a clue what they're talking. They're all frauds. They don't know me. They don't know anything about me. They don't know what's going on. And everything that's been said about me is a lie.

@@ -143,13 +143,13 @@ We're both listening to you tonight. I got him hooked on the show tonight.
 It's warmer in North Carolina.
 
 [00:14:30] Caller 3 (David):  
-Four degrees here right now.
+4 degrees here right now.
 
 [00:14:32] Art Bell:  
 Is it really?
 
 [00:14:32] Caller 3 (David):  
-It's four degrees, Art. It's freezing over here, buddy.
+It's 4 degrees, Art. It's freezing over here, buddy.
 
 [00:14:34] Art Bell:  
 You can have it. It's 40 degrees here.
@@ -877,7 +877,7 @@ Too much backstabbing, so on, so forth.
 Yep.
 
 [01:14:10] Robert Ghost Wolf:  
-The minute anything comes up, they're too busy to get into an argument and fight, rather than find out what the actual facts could be, what we were told in the native world, based on our calendars and when these things would happen, that beginning going back to Hale-Bopp from the Native American point of view, this was the comet that represented the two tails, the twins. When the twins were in the sky, we would have time to change our ways. But once the twins were no longer in the sky, certain things would be set, and we would know that within eighteen months of the twins disappearing, we would see the purifier come in the sky. Now the purifier would be stationary, and the purifier represented those that some call the watchers, the ones who were watching how we were progressing. Within, when the Purifier appeared in our heavens, we would have less than three years before the end time.
+The minute anything comes up, they're too busy to get into an argument and fight, rather than find out what the actual facts could be, what we were told in the native world, based on our calendars and when these things would happen, that beginning going back to Hale-Bopp from the Native American point of view, this was the comet that represented the two tails, the twins. When the twins were in the sky, we would have time to change our ways. But once the twins were no longer in the sky, certain things would be set, and we would know that within 18 months of the twins disappearing, we would see the purifier come in the sky. Now the purifier would be stationary, and the purifier represented those that some call the watchers, the ones who were watching how we were progressing. Within, when the Purifier appeared in our heavens, we would have less than three years before the end time.
 
 [01:15:10] Art Bell:  
 Three years.

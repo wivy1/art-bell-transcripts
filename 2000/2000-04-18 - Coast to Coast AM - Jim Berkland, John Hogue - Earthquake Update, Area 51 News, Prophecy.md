@@ -353,7 +353,7 @@ Mm hmm.
 All right. What's in your newsletter?
 
 [00:38:09] Jim Berkland:  
-Well, I've been talking about the 1906 quake. I've been talking about the big killer quake of 1976 on May 7th in Italy, near Friuli, killed about a thousand people, did $8 billion damage. Because, largely because they hadn't declared it a seismically active zone, because the local officials didn't want the bad vibes to go out. They decided we don't have any bad vibes.
+Well, I've been talking about the 1906 quake. I've been talking about the big killer quake of 1976 on May 7th in Italy, near Friuli, killed about 1,000 people, did $8 billion damage. Because, largely because they hadn't declared it a seismically active zone, because the local officials didn't want the bad vibes to go out. They decided we don't have any bad vibes.
 
 [00:38:35] Art Bell:  
 Haha.

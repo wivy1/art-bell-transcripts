@@ -719,7 +719,7 @@ Yes, I am.
 Huh. I recognize that what I played in the first hour and twenty minutes or so was very hard for a lot of people to decipher and understand. But I take it you heard it, at least probably understood parts of it. And what do you think of what you heard?
 
 [01:30:20] Caller 7 (Scott):  
-Maybe 60 or 70% of it. I could pick out every word. But of course I've been doing that for fifteen years.
+Maybe 60 or 70% of it. I could pick out every word. But of course I've been doing that for 15 years.
 
 [01:30:28] Art Bell:  
 Oh,

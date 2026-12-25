@@ -820,7 +820,7 @@ Absolutely.
 Sort of a Majestic 12, or its equivalent?
 
 [01:11:16] Timothy Good:  
-Or its equivalent. But of course, what I was told that, for example, a hundred, at least a hundred people in OSI, which is the Air Force Intelligence Office of Special Investigations, there are at least a hundred people. I'm going back to again to 1986, 1989, because that's when this information was given. There were at least a hundred people in OSI who had knowledge in varying degrees about the extraterrestrial presence and were actually dealing with it. When I was in the Pentagon in 1998, at the invitation of General Kenneth Israel, who was then director of the Defense Airborne Reconnaissance Office, as it was then called, they at that time handled the unmanned spy planes, the UAVs, unmanned aerial vehicles.
+Or its equivalent. But of course, what I was told that, for example, a hundred, at least 100 people in OSI, which is the Air Force Intelligence Office of Special Investigations, there are at least 100 people. I'm going back to again to 1986, 1989, because that's when this information was given. There were at least 100 people in OSI who had knowledge in varying degrees about the extraterrestrial presence and were actually dealing with it. When I was in the Pentagon in 1998, at the invitation of General Kenneth Israel, who was then director of the Defense Airborne Reconnaissance Office, as it was then called, they at that time handled the unmanned spy planes, the UAVs, unmanned aerial vehicles.
 
 [01:12:06] Art Bell:  
 Right.

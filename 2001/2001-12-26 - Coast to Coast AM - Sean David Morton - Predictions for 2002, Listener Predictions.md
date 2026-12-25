@@ -748,16 +748,16 @@ And I didn't see it. I mean, it was the one thing. I recall.
 I recall.
 
 [00:50:26] Sean David Morton:  
-And you know, I said, "Well, here's what's going to happen: you're going to see earthquakes in Flagstaff, in Arizona, which happened, and then you're going to see quakes in Southern California in the Palmdale Northridge area, and then you know that was another one that garnered a lot of national attention because I predicted the Northridge quake. I gave I actually missed the date of the quake by I think ten days, and I had people call threatening to kill me, and they knew where I lived, and they were going to blow my head off and all this stuff. And then the quake happened like ten days later, and so it was one of those scenarios where you know it's horrible, and you're like, oh no, and at the same time you're like what?
+And you know, I said, "Well, here's what's going to happen: you're going to see earthquakes in Flagstaff, in Arizona, which happened, and then you're going to see quakes in Southern California in the Palmdale Northridge area, and then you know that was another one that garnered a lot of national attention because I predicted the Northridge quake. I gave I actually missed the date of the quake by I think 10 days, and I had people call threatening to kill me, and they knew where I lived, and they were going to blow my head off and all this stuff. And then the quake happened like 10 days later, and so it was one of those scenarios where you know it's horrible, and you're like, oh no, and at the same time you're like what?
 
 [00:51:01] Art Bell:  
 Well, what is it, Sean? That these people, I mean, what are they suggesting? They would blow your head off for? Are they suggesting that you caused it?
 
 [00:51:11] Sean David Morton:  
-No, because I was wrong about predicting it. They thought because the quake was ten days later than I thought because I said the quake was going to happen between December 25th and January. Yeah, but
+No, because I was wrong about predicting it. They thought because the quake was 10 days later than I thought because I said the quake was going to happen between December 25th and January. Yeah, but
 
 [00:51:19] Art Bell:  
-Within ten days is. I mean, I can't imagine them getting that angry over that. You know,
+Within 10 days is. I mean, I can't imagine them getting that angry over that. You know,
 
 [00:51:26] Sean David Morton:  
 You know, it's just there's nutty people out there. But anyway, so the idea was that to answer your original question about doing this, what I do is I work with I work directly with maps, and I've been on television a number of times of this where I simply go into a meditative state and I focus on the maps and I run my hands over the maps.
@@ -1379,7 +1379,7 @@ Right.
 So yeah.
 
 [01:43:22] Sean David Morton:  
-As far as the environment goes, we're going to see a whole series of very major accidents that are going to have to do with oil tankers. Twelve years ago, the Amoco Cadiz off the coast of Brittany spilled 220,000 tons of oil. So you have to watch the Brittany coast, watch off the coast of France, also watch the North Sea of England, and also Alaska again for some massive ecological disasters in the forms of oil tankers being disposed, and also disposal of toxic waste right where you are. There's going to be another big controversy because you know our boys over at Area 51 have said, "Well, hey, you got a bunch of toxic waste, dump it here. Nobody can do anything to us because we're above the law." So if you got some nuclear junk, if you got some biochemical stuff, just bring it on down.
+As far as the environment goes, we're going to see a whole series of very major accidents that are going to have to do with oil tankers. 12 years ago, the Amoco Cadiz off the coast of Brittany spilled 220,000 tons of oil. So you have to watch the Brittany coast, watch off the coast of France, also watch the North Sea of England, and also Alaska again for some massive ecological disasters in the forms of oil tankers being disposed, and also disposal of toxic waste right where you are. There's going to be another big controversy because you know our boys over at Area 51 have said, "Well, hey, you got a bunch of toxic waste, dump it here. Nobody can do anything to us because we're above the law." So if you got some nuclear junk, if you got some biochemical stuff, just bring it on down.
 
 [01:44:08] Art Bell:  
 They actually are above the law, aren't they?
@@ -1415,7 +1415,7 @@ So watch the NFC to win. So whoever the NFC team is is going to be. It also mean
 I'm all for that. There's you know a lot of miniskirts and midriffs.
 
 [01:45:37] Sean David Morton:  
-Also, you're going to see I think revolutionarily, twelve years ago was the first test tube baby. So now you're going to see I think, a human clone this year, probably done offshore somewhere, possibly in international waters on some kind of research vessel. But it's something in the water on a boat where human cloning is actually going to be done.
+Also, you're going to see I think revolutionarily, 12 years ago was the first test tube baby. So now you're going to see I think, a human clone this year, probably done offshore somewhere, possibly in international waters on some kind of research vessel. But it's something in the water on a boat where human cloning is actually going to be done.
 
 [01:45:58] Art Bell:  
 Oh yes, scientists are now leaving the United States in anticipation of laws that will not allow them to do it here. But it surely is going to be done. So you're going to say this is the year we will see the first.
@@ -1975,7 +1975,7 @@ I'm sorry.
 Is he the one-eyed fellow?
 
 [02:34:27] Sean David Morton:  
-No, Angelo Sanatelli is a Roman Italian, who is who was one of the architects of the whole European Union. You know, the problem with the, I guess you could say, the Christian prophecy is, is that they keep talking about a ten nation confederation, right? And there hasn't been a ten nation confederation of Europe states. I mean, it was for like ten minutes where there were ten nations. Now it's sixteen. It's eventually going to be twenty two. So the idea becomes that that is the Antichrist. That Antichrist in Revelation a political leader, and then there's like a false prophet who's more like a new world order religious leader who comes along, which I think is a you know is a quite possible scenario. Considering now you're seeing the establishment of what people in science fiction and the and biblical prophecy have talked about for years, which is the chipping of the population in the European Union, I mean, is going to start to happen on the 1st of January 2002.
+No, Angelo Sanatelli is a Roman Italian, who is who was one of the architects of the whole European Union. You know, the problem with the, I guess you could say, the Christian prophecy is, is that they keep talking about a ten nation confederation, right? And there hasn't been a ten nation confederation of Europe states. I mean, it was for like 10 minutes where there were ten nations. Now it's sixteen. It's eventually going to be twenty two. So the idea becomes that that is the Antichrist. That Antichrist in Revelation a political leader, and then there's like a false prophet who's more like a new world order religious leader who comes along, which I think is a you know is a quite possible scenario. Considering now you're seeing the establishment of what people in science fiction and the and biblical prophecy have talked about for years, which is the chipping of the population in the European Union, I mean, is going to start to happen on the 1st of January 2002.
 
 [02:35:20] Art Bell:  
 All right, we don't have a lot of time. So, Wildcard line, you're on the - appreciate the question.
@@ -2035,7 +2035,7 @@ Okay.
 I'm so sorry.
 
 [02:39:22] Sean David Morton:  
-God bless you, Art. Have the best coming New Year of the horse and Happy New Year, everybody out there. And once again, it's just been such a great honor to be a guest on your show over the last and be a family of yours really for the last ten years. So and
+God bless you, Art. Have the best coming New Year of the horse and Happy New Year, everybody out there. And once again, it's just been such a great honor to be a guest on your show over the last and be a family of yours really for the last 10 years. So and
 
 [02:39:34] Art Bell:  
 I'm glad to have you here. Thank you, Sean. Good night. That's Sean David Morton. Tomorrow night we'll pick up with all of you as our predictions for the new year continue. From the high desert, I'm Art Bell. Ta-ta.

@@ -733,7 +733,7 @@ Thank you. Yes, I have a story. It was from my grandmother.
 Sure.
 
 [00:35:30] Caller 8 (Anisha):  
-Her father was dying. He was in the hospital, and one day she came home. She was doing the dishes, and then all of a sudden she could not breathe. So she had to go outside, and there was this intense light, and she still couldn't breathe. Later, after about fifteen minutes, I do believe.
+Her father was dying. He was in the hospital, and one day she came home. She was doing the dishes, and then all of a sudden she could not breathe. So she had to go outside, and there was this intense light, and she still couldn't breathe. Later, after about 15 minutes, I do believe.
 
 [00:35:57] Art Bell:  
 Right.
@@ -1303,7 +1303,7 @@ It began this way. Night after night after night, I would watch it. One morning,
 That's a precursor to an out of body experience. Well,
 
 [01:02:05] Caller 12 (Alan):  
-I also did the same thing with the door to my room. It was the closet door and my door to the room that I would watch, and there would be a crack in the door, and I would watch that crack every ten minutes. I would look at it.
+I also did the same thing with the door to my room. It was the closet door and my door to the room that I would watch, and there would be a crack in the door, and I would watch that crack every 10 minutes. I would look at it.
 
 [01:02:19] Art Bell:  
 Why?
@@ -1429,7 +1429,7 @@ Sometimes the drums were right on the other side of our number ten canvas wall.
 And so you lived through the night.
 
 [01:07:19] Caller 13 (Ann):  
-Yes. About five o'clock, I suddenly got really tired. Five o'clock in the morning, I fell asleep with a roaring fire in the candle lantern lit. Thirty minutes later, I woke up, Art, to a cold, dark tepee, and the canvas door was gone. I shook my husband, said, "My God, wake up!" He got up and looked outside the lodge, and the tepee door was twisted and leaning up against the wall of the tepee. Now that doesn't make any sense. There was no wind, and I had a heavy dowel on the bottom of that tepee door. There was no way that that thing lifted up, twisted, and was leaning against there. But the really spooky part, Art, was the fire was out. The fire was out and completely cold.
+Yes. About five o'clock, I suddenly got really tired. Five o'clock in the morning, I fell asleep with a roaring fire in the candle lantern lit. 30 minutes later, I woke up, Art, to a cold, dark tepee, and the canvas door was gone. I shook my husband, said, "My God, wake up!" He got up and looked outside the lodge, and the tepee door was twisted and leaning up against the wall of the tepee. Now that doesn't make any sense. There was no wind, and I had a heavy dowel on the bottom of that tepee door. There was no way that that thing lifted up, twisted, and was leaning against there. But the really spooky part, Art, was the fire was out. The fire was out and completely cold.
 
 [01:08:00] Art Bell:  
 No, I've got you. Bad night. Thank you.
@@ -2065,7 +2065,7 @@ Ah, this happened when I was about five years old, and it was kind of like a nig
 Sure.
 
 [01:45:38] Caller 22 (Mike):  
-And so they went to the front door, and across the way was a schoolyard, and they could see the figure of this man, like I described, going across the schoolyard. So my dad went out after him, and he'd gone around the corner. My dad was going to you know follow his footprints, and there weren't any. But what's really strange about it is, I mean, you know, that was pretty scary for me. But my wife is the one who wanted me to call because she found out we'd been married ten years, and ten years ago, my mother told my wife, which she'd never told me, a week before that it happened. My parents, you know, tucked me into bed, and they came in like twenty minutes later to say good night, and I wasn't there, and they couldn't find me.
+And so they went to the front door, and across the way was a schoolyard, and they could see the figure of this man, like I described, going across the schoolyard. So my dad went out after him, and he'd gone around the corner. My dad was going to you know follow his footprints, and there weren't any. But what's really strange about it is, I mean, you know, that was pretty scary for me. But my wife is the one who wanted me to call because she found out we'd been married ten years, and ten years ago, my mother told my wife, which she'd never told me, a week before that it happened. My parents, you know, tucked me into bed, and they came in like 20 minutes later to say good night, and I wasn't there, and they couldn't find me.
 
 [01:46:22] Art Bell:  
 And you weren't there?

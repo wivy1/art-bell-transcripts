@@ -1312,7 +1312,7 @@ It's at a place called Wolf's Head.
 Wow. Now, out of curiosity, how did this come to you?
 
 [01:08:19] Caller 18 (Reverend Wolf):  
-You don't like channelers, right? I have this entity that I've been talking to for about ten years, and he goes, "Well, I named him Charlie."
+You don't like channelers, right? I have this entity that I've been talking to for about 10 years, and he goes, "Well, I named him Charlie."
 
 [01:08:31] Art Bell:  
 And Charlie said it was going to happen.

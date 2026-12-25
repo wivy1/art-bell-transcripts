@@ -591,7 +591,7 @@ I imagine so. Yes, that and the barium when they use the barium.
 So, do you think logistically they could get away with that?
 
 [01:15:33] William Thomas:  
-Well, I've covered similar big stories. That's, I guess, my only answer is I wrote a book on the Gulf War syndrome, and they got away with that for ten years.
+Well, I've covered similar big stories. That's, I guess, my only answer is I wrote a book on the Gulf War syndrome, and they got away with that for 10 years.
 
 [01:15:42] Art Bell:  
 Yeah, that's injecting people with things that made them very ill, indeed.

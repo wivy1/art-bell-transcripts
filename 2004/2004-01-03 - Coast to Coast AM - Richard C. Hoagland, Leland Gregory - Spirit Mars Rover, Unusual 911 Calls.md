@@ -596,7 +596,7 @@ Excuse me, kind of cold. We dug for approximately six feet into the ground with 
 Yes,
 
 [00:31:17] Caller 5:  
-And about four miles down this hill.
+And about 4 miles down this hill.
 
 [00:31:19] Art Bell:  
 And why were you digging these trenches?
@@ -1856,7 +1856,7 @@ Yeah.
 So I gave him the keys. They opened the car, opened the trunk, 15 pounds of marijuana.
 
 [01:19:52] Art Bell:  
-Fifteen pounds.
+15 pounds.
 
 [01:19:53] Leland Gregory:  
 Fifteen pounds. So they put him in the back seat of the patrol car, and of course, the patrol car is mic'd, and he starts thinking about what he did, and it's just five minutes of him screaming and.

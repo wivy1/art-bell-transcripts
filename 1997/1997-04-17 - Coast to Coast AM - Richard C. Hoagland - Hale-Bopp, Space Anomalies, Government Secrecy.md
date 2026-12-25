@@ -764,7 +764,7 @@ STS-80. STS stands for Space Transportation System. Eighty. That's NASA's techni
 All right.
 
 [01:27:16] Richard C. Hoagland:  
-As the previous mission was STS-48. Well, STS-80 went up in December and spent something like twelve days. And along about the third or fourth day, when they tried to go outside, remember they couldn't get the hatch open. I recall. Well, it now turns out, in looking at this video, which we have, you know, examined maybe fifty, sixty times now. I've been making copies and sending them out, so I've had a lot of chance to look at it. I can well imagine why NASA didn't want to let their guys go out and play, because the activity going on outside that spacecraft by things that are behaving in a stunningly non-Newtonian fashion. I mean, it's one thing when you see motion pictures of inside the shuttle to see astronauts tossing things back and forth.
+As the previous mission was STS-48. Well, STS-80 went up in December and spent something like 12 days. And along about the third or fourth day, when they tried to go outside, remember they couldn't get the hatch open. I recall. Well, it now turns out, in looking at this video, which we have, you know, examined maybe fifty, sixty times now. I've been making copies and sending them out, so I've had a lot of chance to look at it. I can well imagine why NASA didn't want to let their guys go out and play, because the activity going on outside that spacecraft by things that are behaving in a stunningly non-Newtonian fashion. I mean, it's one thing when you see motion pictures of inside the shuttle to see astronauts tossing things back and forth.
 
 [01:28:09] Art Bell:  
 Right.
@@ -1184,7 +1184,7 @@ Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. 
 It is. Good morning. My guest is Richard C. Hoagland, Angstrom Science Award winner, one-time advisor to NASA and Walter Cronkite, and much more. What'll I have to do? If you're over five two two eight eight six three, the C. Crane Company. Now, back to Richard C. Hoagland. And Richard, I want to give you an opportunity before we proceed. You indeed have your own book. In fact, you have. How many publications do you have, Richard?
 
 [01:55:44] Richard C. Hoagland:  
-I've lost track. We have been publishing on this for the last fifteen years, and it includes, you know, the books and the monographs and the various videos at NASA and the UN and Ohio State and other places. And we've assembled them all in our own website ship stores,
+I've lost track. We have been publishing on this for the last 15 years, and it includes, you know, the books and the monographs and the various videos at NASA and the UN and Ohio State and other places. And we've assembled them all in our own website ship stores,
 
 [01:56:03] Art Bell:  
 Sure,
@@ -2015,7 +2015,7 @@ Thank you. Independent confirmations to be avidly sought.
 Yes, sir. My radio sort of faded out when I thought I heard you say, Richard, that the STS-80 video would be made available to the public.
 
 [03:03:52] Richard C. Hoagland:  
-Yep, we're going to make them both available. We now have the first generation of STS-48, which we didn't have when I did the extension of the UN. So what we're going to do is a composite tape with analysis and computer overlays, and this critical assessment by this team of aerospace professionals who literally worked out all the round of equations and to work with our space hardware for the last thirty years. And when they say this stuff is doing things that can't be done, people will believe them because they're the guys who got us to and from the moon, among other things, with old fashioned rockets. Whatever we're looking at in this video, it ain't rockets.
+Yep, we're going to make them both available. We now have the first generation of STS-48, which we didn't have when I did the extension of the UN. So what we're going to do is a composite tape with analysis and computer overlays, and this critical assessment by this team of aerospace professionals who literally worked out all the round of equations and to work with our space hardware for the last 30 years. And when they say this stuff is doing things that can't be done, people will believe them because they're the guys who got us to and from the moon, among other things, with old fashioned rockets. Whatever we're looking at in this video, it ain't rockets.
 
 [03:04:31] Caller 2 (Steve):  
 Right. Second question. I've done a four-page fax just a little while ago on some NASA JPL pictures of yes, yes, I got it. And they were put in there by the director of publications of Mrs. Anderson, who, incidentally, I'm going to send a fax to to respectfully request that she and your company access your paper. And they had a picture of lobate flows with volcanic vents on the moon. On

@@ -176,7 +176,7 @@ Yes, that essentially there were several levels of investigation. Some of them f
 Oh, that's creepy. So yeah, even if there's predation, it's either after the fact or some something worse.
 
 [00:15:50] Colm A. Kelleher:  
-Yeah. Well, we went through a whole bunch of predation scenarios, and even a bear, a ravenous bear, would have a lot of difficulty in consuming about sixty pounds of meat.
+Yeah. Well, we went through a whole bunch of predation scenarios, and even a bear, a ravenous bear, would have a lot of difficulty in consuming about 60 pounds of meat.
 
 [00:16:02] Art Bell:  
 Yeah.
@@ -188,7 +188,7 @@ In forty five minutes flat, you know, without a break, essentially. Not only tha
 Yes.
 
 [00:16:32] Colm A. Kelleher:  
-Forcibly ripped out and dropped about ten feet away from the animal. We took that bone, that femur bone, and sent it to a human pathologist, but who specializes in looking at bone and looking at injuries. And this is one of the best forensic pathologists in the country,
+Forcibly ripped out and dropped about 10 feet away from the animal. We took that bone, that femur bone, and sent it to a human pathologist, but who specializes in looking at bone and looking at injuries. And this is one of the best forensic pathologists in the country,
 
 [00:16:53] Art Bell:  
 Right.
@@ -1856,7 +1856,7 @@ Good question.
 I have worked with them, a lot of men earlier on, you know, 10 years ago, and I was able to slow the disease down, not to reverse it, but to almost stop the viruses. So that was one part of it with people who were not full blown AIDS. The other part of the work that I did was helping many people cross over. I am not afraid of death, and I am called from time to be with people who are dying.
 
 [02:20:17] Art Bell:  
-All right, but let's go back to the T cell counts. If somebody has not yet come down with full blown AIDS, and certainly ten years ago, they would measure. If I recall correctly, they'd measure the amount of virus in the blood, right?
+All right, but let's go back to the T cell counts. If somebody has not yet come down with full blown AIDS, and certainly 10 years ago, they would measure. If I recall correctly, they'd measure the amount of virus in the blood, right?
 
 [02:20:31] Joyce Hawkes:  
 Right. The titers. Yes.

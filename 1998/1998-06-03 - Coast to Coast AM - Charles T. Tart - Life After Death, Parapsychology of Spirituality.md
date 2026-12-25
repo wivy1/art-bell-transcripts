@@ -92,7 +92,7 @@ Well, if you look at these stage one rapid eye movement brainwave periods, they 
 Well, can you give me an actual time? In other words, is there even an average in a measured dream, a REM state? A dream would last roughly how long?
 
 [00:09:16] Charles T. Tart:  
-Again, it depends on the time of the night. You know, five to ten minutes for that first one that starts ninety minutes in, but by the last one of the night, it may last thirty to forty minutes. So you can have a good long dream.
+Again, it depends on the time of the night. You know, five to ten minutes for that first one that starts 90 minutes in, but by the last one of the night, it may last thirty to forty minutes. So you can have a good long dream.
 
 [00:09:26] Art Bell:  
 Yeah.
@@ -404,7 +404,7 @@ And so what it amounts to is in a sensory deprivation chamber. First off, it's c
 Right.
 
 [00:26:20] Charles T. Tart:  
-You get about seventy decibels of attenuation just by having your ears immersed in it. I mean, salty water, Art. For a little tub of water big enough to kind of float you in, that's six inches deep. They put something like seven or eight hundred pounds of Epsom salts in there to run the gravity up, so you'll float.
+You get about seventy decibels of attenuation just by having your ears immersed in it. I mean, salty water, Art. For a little tub of water big enough to kind of float you in, that's 6 inches deep. They put something like seven or eight hundred pounds of Epsom salts in there to run the gravity up, so you'll float.
 
 [00:26:36] Art Bell:  
 Right. So you- Wow.

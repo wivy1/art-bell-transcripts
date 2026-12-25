@@ -334,7 +334,7 @@ Well, what happened 300 years ago that you would classify as an apocalypse?
 Well, I'm saying that the end of the it was apocalyptic. No, we're all.
 
 [00:29:15] Art Bell:  
-Right, what apocalyptic thing happened three hundred years ago?
+Right, what apocalyptic thing happened 300 years ago?
 
 [00:29:19] Caller 5:  
 Well, I think that the I think that that one started, say, in the 1500s with the breakup of the church. Okay, and then we go up to eight around 1800, and we have the French Revolution.
@@ -361,7 +361,7 @@ Is Art?
 Yes.
 
 [00:30:01] Caller 6:  
-Oh, it's a pleasure to talk to you, sir. I've been listening to you for about seven years now, and I've my father died about ten years ago.
+Oh, it's a pleasure to talk to you, sir. I've been listening to you for about seven years now, and I've my father died about 10 years ago.
 
 [00:30:11] Art Bell:  
 Yes, sir.

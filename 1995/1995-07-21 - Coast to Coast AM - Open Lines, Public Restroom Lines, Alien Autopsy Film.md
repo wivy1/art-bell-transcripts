@@ -359,7 +359,7 @@ And by the way, I said this yesterday, but I'm pretty proud of myself. I I've do
 
 Art, I can't believe it. Racist cops on dope. He's referring to the story that the ATF racist picnic allegations now of rape, rape, and drug use. Anyway, he says, Art, I can't believe it. Racist cops on dope in America. I've had my suspicions, but now it's on TV, so it must be true. I think I'll go shoot myself. Signed, Stew.
 
-And this from Kathy, dear Art. Women have long been viewed as objects to be used by society. Yes, women take advantage of women too. Of course, they not only are expected to be satisfied for less pay, but they often don't fight for the inequity. It's not only how men see us; it's how we see ourselves, and therefore pass the pattern on to our children. It's important to realize also that the income women bring in is often not necessary for basic survival of the family, but goes to support the excessive lifestyle that our current standard of living idealizes. How else would we be able to afford the luxuries we enjoy that are hedonistic by comparison with much of the rest of the world, and even with ourselves twenty years ago?
+And this from Kathy, dear Art. Women have long been viewed as objects to be used by society. Yes, women take advantage of women too. Of course, they not only are expected to be satisfied for less pay, but they often don't fight for the inequity. It's not only how men see us; it's how we see ourselves, and therefore pass the pattern on to our children. It's important to realize also that the income women bring in is often not necessary for basic survival of the family, but goes to support the excessive lifestyle that our current standard of living idealizes. How else would we be able to afford the luxuries we enjoy that are hedonistic by comparison with much of the rest of the world, and even with ourselves 20 years ago?
 
 Kathy, of course, has a very, very good point, and we've been talking about the weather, and I've got a good fax on it that argues with what the last caller from Minnesota said. She said, "Ah, the weather's no different." Yes, it is, and I'll read you this fax in a moment. Wildcard line, you're on the air.
 
@@ -855,7 +855,7 @@ Now I do listen to your first hour, and I do have my even my pastor listens to y
 Wow.
 
 [01:19:38] Caller 14:  
-So I've, I've got about possibly, maybe fifteen people out there listening to you. But now that I have this beloved scanner, it's all your fault. Have a
+So I've, I've got about possibly, maybe 15 people out there listening to you. But now that I have this beloved scanner, it's all your fault. Have a
 
 [01:19:52] Art Bell:  
 Good night. Yeah, thank you very much. I'm not sure how to react to that. It is true. Scanners are a trip, you know. I mean, find out what's going on in your community if you have the guts for it. Now, if you have never listened to the police, for example, and you begin listening to the police, it's gonna, it's really gonna freak you out. I'm not kidding. You have no idea what's going on around you, and frankly, scanners are not good for everybody because maybe there are some things that you don't need to know, that you shouldn't know. That will just, as I said, freak you out to know the crime going on around you. You'll be suddenly aware and uneasy. So it is a mixed bag. But for those who like reality, it's really a trip. And I too love scanners. But it'd be really rude for me to be listening to a scanner as well as illegal while I'm on the air. On the wildcard line, you're on the air. Hello.
@@ -984,7 +984,7 @@ Okay, Art. The next thing I'm-I'm a real enthusiast of geography, and always hav
 Yeah.
 
 [01:38:52] Caller 16:  
-And the other day when I heard you mention where you lived, I picked up my book of Nevada and tried to find it. Looked at it and about-I'm going to say about fifty miles west of Las Vegas. Guess what I saw?
+And the other day when I heard you mention where you lived, I picked up my book of Nevada and tried to find it. Looked at it and about-I'm going to say about 50 miles west of Las Vegas. Guess what I saw?
 
 [01:39:12] Art Bell:  
 Pahrump.
@@ -3177,7 +3177,7 @@ Absolutely, I'll come in like a ton of bricks, and I'll be there in about ten mi
 I'm looking forward to dialing it in then.
 
 [03:20:33] Art Bell:  
-All right. Take care. 3885 lower sideband. In about ten minutes, I'll crank up the big rig. Before I do that, I have to go around the house and turn off all the audio amps that I've got. Otherwise, my voice will be amplified objectionably throughout the house.
+All right. Take care. 3885 lower sideband. In about 10 minutes, I'll crank up the big rig. Before I do that, I have to go around the house and turn off all the audio amps that I've got. Otherwise, my voice will be amplified objectionably throughout the house.
 
 East of the Rockies, you're on the air, but we don't have a lot of time. Hello.
 
@@ -3215,6 +3215,6 @@ Because he wants a consensus, sir. That's why. Listen, the program is over. We'r
 Hey, thanks a lot. Good night, America.
 
 [03:21:27] Art Bell:  
-That's it. From Denver, the final good night, America. 3885 bound on the 75-meter band in about ten minutes.
+That's it. From Denver, the final good night, America. 3885 bound on the 75-meter band in about 10 minutes.
 
 I'm Art Bell. Sunday here with Dreamland from the High Desert. Good night.

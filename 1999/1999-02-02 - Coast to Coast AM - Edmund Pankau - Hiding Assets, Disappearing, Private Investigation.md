@@ -137,7 +137,7 @@ Up, up where?
 In Kenai, Alaska.
 
 [00:24:10] Art Bell:  
-Kenai. Yeah, this is lady. Yeah, I've been hearing about. They reached a wind chill of a hundred degrees below zero the other day in, I guess, Interior Alaska, and that's a hundred degrees below zero. That's what, like thirty seconds for flesh turning to stone.
+Kenai. Yeah, this is lady. Yeah, I've been hearing about. They reached a wind chill of a hundred degrees below zero the other day in, I guess, Interior Alaska, and that's a hundred degrees below zero. That's what, like 30 seconds for flesh turning to stone.
 
 [00:24:31] Caller 3:  
 Like liquid oxygen.
@@ -1407,7 +1407,7 @@ Either that, or just leave it blank, and you know they may never even ask him
 Because I visited California this past summer and I talked to several people and they didn't even think it'd be a problem, but I just wanted your advice on it.
 
 [01:22:39] Edmund Pankau:  
-I don't think, especially from ten years ago, that's not going to be in a computer system that's going to come up anywhere. Now, if there was a warrant for your arrest,
+I don't think, especially from 10 years ago, that's not going to be in a computer system that's going to come up anywhere. Now, if there was a warrant for your arrest,
 
 [01:22:50] Caller 9 (Joe):  
 No, it's nothing like that.
@@ -1605,7 +1605,7 @@ Yeah. There's a guy that was in the United States. His name was Richard Minns. H
 Pretty serious.
 
 [01:29:21] Edmund Pankau:  
-And he split, and he's lived all over the world for the last twenty years, and was never caught until one time he came back through U.S. Customs, and the little old lady in tennis shoes looked at him and said, "Click, click, click, blue eyes, blonde hair, American voice, Honduran passport, drug dealer, drug dealer."
+And he split, and he's lived all over the world for the last 20 years, and was never caught until one time he came back through U.S. Customs, and the little old lady in tennis shoes looked at him and said, "Click, click, click, blue eyes, blonde hair, American voice, Honduran passport, drug dealer, drug dealer."
 
 [01:29:42] Art Bell:  
 Right.
@@ -3289,7 +3289,7 @@ Okay, my question then is, do they then expunge the record once if the charges a
 No, the record of the actual arrest is there forever. They can expunge it if you pay your congressman or what or lawyer whatever, but the actual microfiche record, the initial electronic signature, it never gets erased. It's always there.
 
 [02:45:20] Caller 26:  
-Okay, well thank you very much. My dad served as two terms as attorney general of Texas and then two terms as governor of Texas, and finally was a federal judge the last ten years of his life under Harry Truman's reign. And it's an interesting. I'm glad to see what part of Texas are you from?
+Okay, well thank you very much. My dad served as two terms as attorney general of Texas and then two terms as governor of Texas, and finally was a federal judge the last 10 years of his life under Harry Truman's reign. And it's an interesting. I'm glad to see what part of Texas are you from?
 
 [02:45:35] Edmund Pankau:  
 I'm in Houston.
@@ -3699,7 +3699,7 @@ Okay. The next question, in lieu of the popularity of the recent movie Enemy of 
 Well, all right.
 
 [03:02:07] Edmund Pankau:  
-Basically, Big Brother isn't the government. Big Brother is the credit bureaus. The credit bureaus have far more information on us today than the government ever thought of, and probably will for the foreseeable future, because it is in their financial interest to collect more data and massage it and sell it more ways. The government is busy enough collecting just what they collect and doing just what they do, but they don't have the incentive to do it that the credit bureaus do. So it's like twenty years ago, the FBI had all the technology and private investigators had very little. Today we blow the doors off them. So my opinion is that the private industry and particularly the credit and the information gathering agencies that make a profit on selling this. They're the ones that really have got the horsepower.
+Basically, Big Brother isn't the government. Big Brother is the credit bureaus. The credit bureaus have far more information on us today than the government ever thought of, and probably will for the foreseeable future, because it is in their financial interest to collect more data and massage it and sell it more ways. The government is busy enough collecting just what they collect and doing just what they do, but they don't have the incentive to do it that the credit bureaus do. So it's like 20 years ago, the FBI had all the technology and private investigators had very little. Today we blow the doors off them. So my opinion is that the private industry and particularly the credit and the information gathering agencies that make a profit on selling this. They're the ones that really have got the horsepower.
 
 [03:03:04] Art Bell:  
 How do you feel about that change? I mean, as you point out, we've got the horsepower now-the information horsepower. Is that a good thing?

@@ -149,13 +149,13 @@ I'll be happy to, Jim. Everyone from Dr. Bruce Maccabee to Dr. Bob Nathan. Yeah,
 I talked to Bruce Maccabee.
 
 [00:19:51] Kal Korff:  
-By the way, Jim, have gone on record and they're in the book as saying that your analysis is not correct and that the Meier photographs are a hoax. They're quoted and they have the books. And I saw Bruce ten days ago.
+By the way, Jim, have gone on record and they're in the book as saying that your analysis is not correct and that the Meier photographs are a hoax. They're quoted and they have the books. And I saw Bruce 10 days ago.
 
 [00:20:03] Jim Dilettoso:  
 I talked to Bruce Maccabee today. He said he hasn't talked to you for a number of years and that you vanished, and that. And you were, as you've said videotape, working with him, he doesn't recall that.
 
 [00:20:19] Kal Korff:  
-Jim, I was at a meeting with Bob Kiviat and Bruce Maccabee ten days ago in California. If you don't believe me, I can arrange, Art, for Bob Kiviat to call you and confirm that I was with Bruce Maccabee ten days ago. In fact, I gave him a copy of the Meier book. He has emailed me, and I would like to say that we should go back to the testing.
+Jim, I was at a meeting with Bob Kiviat and Bruce Maccabee 10 days ago in California. If you don't believe me, I can arrange, Art, for Bob Kiviat to call you and confirm that I was with Bruce Maccabee 10 days ago. In fact, I gave him a copy of the Meier book. He has emailed me, and I would like to say that we should go back to the testing.
 
 [00:20:39] Art Bell:  
 If Bruce is willing to get information, all right, all right, hold it, gentlemen. Yeah, let us return for the moment to the testing.
@@ -797,7 +797,7 @@ That's no. You did say that you were going to post that.
 It was my intention to post it.
 
 [01:21:08] Jim Dilettoso:  
-Yes, but if you have the video, why don't you just spend the ten minutes and post it?
+Yes, but if you have the video, why don't you just spend the 10 minutes and post it?
 
 [01:21:13] Kal Korff:  
 It's not as so. I don't like to post images that legally I might not have those.
@@ -932,7 +932,7 @@ No, that was an email sent to me by another party who said this is what Kal Korf
 I didn't send that to another party, Peter. Pardon? That email was sent to several people, one of which was you, and you never got back to me to say, Kal, which report
 
 [01:28:29] Peter Davenport:  
-Was these guys to me. It was given to me by another person. You're dead wrong, and you stated less than ten minutes ago on this program. Reported to me that is never the case.
+Was these guys to me. It was given to me by another person. You're dead wrong, and you stated less than 10 minutes ago on this program. Reported to me that is never the case.
 
 [01:28:41] Kal Korff:  
 That is dead wrong, Peter. If you disagree with what I'm saying here, please state the precise date and time that we spoke, or under what conditions, and we will test that theory, Peter.
@@ -947,7 +947,7 @@ That's not what I heard on the tape. That's not what I heard.
 There were people who went ahead and said that they had told me that they were calling up and making up reports, and I think that's a horrible thing to do.
 
 [01:29:13] Peter Davenport:  
-What we will do is go back through the tape of this program, listen to what you said less than roughly ten minutes ago, and establish whether you were saying it was an email communication, or I got the distinct impression you were talking to me.
+What we will do is go back through the tape of this program, listen to what you said less than roughly 10 minutes ago, and establish whether you were saying it was an email communication, or I got the distinct impression you were talking to me.
 
 [01:29:28] Art Bell:  
 We can run it. We can run the tape back if necessary.
@@ -1073,7 +1073,7 @@ I'm with you, Art.
 All right. Do you have a recording?
 
 [01:35:32] Peter Davenport:  
-I do. It's just about fifteen seconds long. It should result.
+I do. It's just about 15 seconds long. It should result.
 
 [01:35:34] Art Bell:  
 Go ahead.
@@ -2072,7 +2072,7 @@ It was complex. I mean, I had to stop and think about it a lot. And I have the v
 Well, I think it is for the purposes of this discussion sufficient that he admits that he misrepresented. Kal, okay, what do you think?
 
 [02:27:07] Jim Dilettoso:  
-And I've been other names. I mean, I admit I've been Captain James Dilettoso, James Toast. I've been to universities for other people. It was complex, and at that time, twenty years ago, I'm only forty nine. This coming Friday, I was younger than you are, Kal, and I did the best that I could for the circumstances that I was in, and I apologize. And I have not advanced my career based on a global view.
+And I've been other names. I mean, I admit I've been Captain James Dilettoso, James Toast. I've been to universities for other people. It was complex, and at that time, 20 years ago, I'm only forty nine. This coming Friday, I was younger than you are, Kal, and I did the best that I could for the circumstances that I was in, and I apologize. And I have not advanced my career based on a global view.
 
 [02:27:35] Art Bell:  
 Well, Jim, Doctor Dilettoso, let us not belabor that point because you know it is not the view that the majority of people have of me. All right, I have something I want to say to you both, or ask you both. I guess we're into this nearly three hours deep now. I'm sure everybody's getting tired, but I look, the UFO community faces, the ufologists face a really uphill push trying to get to the truth and to get their information out. And I think you would both agree that ripping each other's necks open, and the UFO community is doing this generally. We've just had a sample of it tonight. Yes, but this is going on generally all over the UFO community.
@@ -2543,7 +2543,7 @@ All right, I'd be glad to answer that for you. Not always, but generally, a thre
 Good morning, Mister Bell. Another great show. My name is Pat. I'm calling from New York. My question's directed to Mister Korff.
 
 [02:59:52] Art Bell:  
-Okay, they are now off as of about twelve minutes ago. They're
+Okay, they are now off as of about 12 minutes ago. They're
 
 [03:00:01] Caller 3 (Pat):  
 You didn't mention Mister Korff's book. Could I at least get that from you?

@@ -2308,7 +2308,7 @@ Yeah, 100,000.
 That's incredible. 100,000 people, 100 or older.
 
 [02:49:17] Ronald Klatz:  
-Right. So forget about a hundred. But let's look at people who are ninety. There are plenty of athletes who are still ninety. People who are running, who are you know, who are fully functional, who are taking enjoying life to the fullest. My mom is my mom's in her mid-eighties. My uncle's is 85. They have a full and complete life right now. Fifty years ago, that was unheard of.
+Right. So forget about a hundred. But let's look at people who are ninety. There are plenty of athletes who are still ninety. People who are running, who are you know, who are fully functional, who are taking enjoying life to the fullest. My mom is my mom's in her mid-eighties. My uncle's is 85. They have a full and complete life right now. 50 years ago, that was unheard of.
 
 [02:49:42] Art Bell:  
 Well, then it could come very quickly. Do you sort of wonder when the big blast will be? I mean, when something really gigantic will get discovered?

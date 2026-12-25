@@ -462,7 +462,7 @@ East of the Pacific.
 East of the Pacific. Okay.
 
 [00:36:10] Caller 7:  
-I would like to address the two points. Here, number one, background on the company and on the man that created this, that that heads the clinic, and secondly, exactly what he has done. I have done some serious research into this. And. Number one, the company you mentioned is Advanced Cell Technologies out of Worcester, Mass, Massachusetts. Right. It's a privately held company. It employs two hundred people. And it's headed by Dr. Michael West, who would be the gentleman that you want to get on the show.
+I would like to address the two points. Here, number one, background on the company and on the man that created this, that that heads the clinic, and secondly, exactly what he has done. I have done some serious research into this. And. Number one, the company you mentioned is Advanced Cell Technologies out of Worcester, Mass, Massachusetts. Right. It's a privately held company. It employs 200 people. And it's headed by Dr. Michael West, who would be the gentleman that you want to get on the show.
 
 [00:36:39] Art Bell:  
 I'd love to have Dr. West. I doubt that under the current conditions I'll be able to get him, but we'll get somebody good.
@@ -2225,7 +2225,7 @@ Yes.
 Can you give me an idea of scale? In other words, size.
 
 [02:04:15] Glenn Kimball:  
-That statue is between five and a half feet and eight feet tall. And so that'll give you some sort of scale. I imagine his arms are outstretched, probably three feet, maybe four feet.
+That statue is between five and a half feet and eight feet tall. And so that'll give you some sort of scale. I imagine his arms are outstretched, probably 3 feet, maybe 4 feet.
 
 [02:04:28] Art Bell:  
 Three or four feet. Well, that gives us plenty of scale. Yeah, yeah, yeah, yeah.

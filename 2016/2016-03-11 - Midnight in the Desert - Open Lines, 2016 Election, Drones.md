@@ -1361,7 +1361,7 @@ About 80 miles from Snowflake, you know where Travis Walton lives?
 Snowflake.
 
 [01:35:04] Caller 19:  
-Yes, Snowflake, and I was about eighty miles from there. And this was back in 1980.
+Yes, Snowflake, and I was about 80 miles from there. And this was back in 1980.
 
 [01:35:10] Art Bell:  
 Well, since you are in Pahrump, have you ever seen anything here? Because we do have a lot of sightings here.

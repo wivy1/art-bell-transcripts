@@ -712,7 +712,7 @@ Correct, and there's another piece of the puzzle. It's Project Condign, which wa
 All right, false memories-that's something else altogether, or injected memories. In other words, could there have been a period of time where the military said, "Oh my God, this thing has happened. We're going to have to control it, and the only way we're going to control it, apparently, besides manipulating 214s later, is to give somebody memories that tells him different sort of story." That I don't know. I-
 
 [01:04:44] John Burroughs:  
-You know, that's a valid question and you can take it for this. Different people remember being interrogated. Matter of fact, Penniston in hypnosis said they used sodium Pentothal on him, or a lot of people say it would have been Amytal, but hypnosis says Pentothal. But when you take Condign and you take all this other stuff that's now surfaced, you know, and it's been over thirty years, so stuff starts getting declassified and stuff. You have to wonder if The military itself was perplexed by it, they couldn't really understand it.
+You know, that's a valid question and you can take it for this. Different people remember being interrogated. Matter of fact, Penniston in hypnosis said they used sodium Pentothal on him, or a lot of people say it would have been Amytal, but hypnosis says Pentothal. But when you take Condign and you take all this other stuff that's now surfaced, you know, and it's been over 30 years, so stuff starts getting declassified and stuff. You have to wonder if The military itself was perplexed by it, they couldn't really understand it.
 
 [01:05:20] Art Bell:  
 Right,

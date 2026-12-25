@@ -245,7 +245,7 @@ Good morning, Art Bell. How you doing? It's Kathy from Woodbridge, New Jersey.
 Hello, Kathy.
 
 [00:25:34] Caller 4 (Kathy):  
-Twelve days of rain. Tomorrow the sun will come out.
+12 days of rain. Tomorrow the sun will come out.
 
 [00:25:37] Art Bell:  
 That's what I'm hearing. I'm telling you, it has been a hell of a year, and it's not even warm out here yet.
@@ -299,7 +299,7 @@ Told them how much I liked the new Art Bell commercial.
 Do they have a new Art Bell commercial?
 
 [00:27:03] Caller 4 (Kathy):  
-Yes, I taped it. I had it on cue. I'll send it to you, but I do have it on cue. It's thirty seconds long.
+Yes, I taped it. I had it on cue. I'll send it to you, but I do have it on cue. It's 30 seconds long.
 
 [00:27:08] Art Bell:  
 You're kidding! Fantastic. Play it. Play it. Play it. Play it. This is from WABC, huh?
@@ -755,7 +755,7 @@ Yes.
 How long? How long ago?
 
 [00:52:01] Mark Eastman:  
-Well, the Bible is not clear about that. There, it's something which is a very vigorously debated within the church. There are those who would argue that it was around six thousand years ago, based on what is believed to be an unbroken genealogy from Adam to man.
+Well, the Bible is not clear about that. There, it's something which is a very vigorously debated within the church. There are those who would argue that it was around 6,000 years ago, based on what is believed to be an unbroken genealogy from Adam to man.
 
 [00:52:23] Art Bell:  
 Right. Would you agree with that?
@@ -1009,7 +1009,7 @@ It could have been.
 No, no, no, no. It couldn't. Come on now, MJ12 scientist. That is not. That's not Freud at work somewhere there.
 
 [01:16:02] Chuck Missler:  
-No, I don't think so. So, and the thing that hit me, talking to Stan Friedman and being aware of his thoroughness and methodical approach to life, what intrigued me is this whole surfacing of documents some twenty years ago, and their subsequent debunking, is exactly the kind of art form that the intelligence community has developed to a high level of science. The ability to surface a story and have it subsequently debunked is the perfect way to cover an operation.
+No, I don't think so. So, and the thing that hit me, talking to Stan Friedman and being aware of his thoroughness and methodical approach to life, what intrigued me is this whole surfacing of documents some 20 years ago, and their subsequent debunking, is exactly the kind of art form that the intelligence community has developed to a high level of science. The ability to surface a story and have it subsequently debunked is the perfect way to cover an operation.
 
 [01:16:36] Art Bell:  
 How do we? By the way, is there any advice you can give to the listening audience with respect to how to discern when you're hearing disinformation or a paid disinformation agent? I ask that because everybody is accused of being one, including me, all the time. I get so sick of it. I finally tell people, yes, right. Yeah, I get my check every month. But for a second, let us be serious. Is there a way to know?
@@ -2026,7 +2026,7 @@ Yes, there's apparently.
 I want to remember that.
 
 [02:42:01] Chuck Missler:  
-The great mystery. The great mystery. When you really get into it, is that he cares that much about us that we're worth the trouble? Because he's gone through an incredible amount of trouble to redeem us. He he he wrote a love letter to us that was written in blood on a wooden cross two thousand years ago, and the whole biblical scenario from Genesis through Revelation is really an amplification of the implications of of extremes to which he's gone to to to redeem us from the predicament that we ourselves have gotten ourselves into. But we are, if the biblical the biblical perspective, we're the
+The great mystery. The great mystery. When you really get into it, is that he cares that much about us that we're worth the trouble? Because he's gone through an incredible amount of trouble to redeem us. He he he wrote a love letter to us that was written in blood on a wooden cross 2,000 years ago, and the whole biblical scenario from Genesis through Revelation is really an amplification of the implications of of extremes to which he's gone to to to redeem us from the predicament that we ourselves have gotten ourselves into. But we are, if the biblical the biblical perspective, we're the
 
 [02:42:38] Art Bell:  
 it is a predicament that he provided.

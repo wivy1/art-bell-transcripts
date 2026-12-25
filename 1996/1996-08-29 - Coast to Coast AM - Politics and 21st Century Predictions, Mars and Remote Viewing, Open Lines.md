@@ -34,7 +34,7 @@ Yeah, it was on Sci-Fi tonight.
 No,
 
 [00:23:32] Caller 1:  
-I'm sorry. It's about you're going to die. It's about people living on Mars thirty thousand years ago, deciding to come to Earth and how they lived underground on Mars, Built cities and stuff, and escaped from Mars. And originally, they were on another planet.
+I'm sorry. It's about you're going to die. It's about people living on Mars 30,000 years ago, deciding to come to Earth and how they lived underground on Mars, Built cities and stuff, and escaped from Mars. And originally, they were on another planet.
 
 [00:23:47] Art Bell:  
 Were they? Were they? Were they big, tall, gargantuan?
@@ -325,7 +325,7 @@ Hi, how you doing?
 I'm doing.
 
 [00:39:10] Caller 10 (Jim):  
-And this is Jim from Cape Girardeau. I listened to President's speech tonight, and I don't see how you can compare Dole with Clinton in any aspect. At least Bill Clinton knows what he said ten minutes after he said it.
+And this is Jim from Cape Girardeau. I listened to President's speech tonight, and I don't see how you can compare Dole with Clinton in any aspect. At least Bill Clinton knows what he said 10 minutes after he said it.
 
 [00:39:25] Art Bell:  
 Well, that's pretty unkind. As far as I can see, Bob Dole's memory seems to be intact. You seem to imply it's not. Ronald Reagan had some memory problems, but Bob Dole seems to be able to have good recollection.
@@ -1343,7 +1343,7 @@ That's Charlie, liberal and Californian.
 Hello.
 
 [01:40:13] Caller 31 (Charlie):  
-Well, let me just say, actually, there was one poll out that forget about the poll who's winning the race. You know, everybody knows that. Forget about that poll. There's one poll that I really love that I saw on CNN today. What? It showed that that we were winning the race as far as who people thought held their closest, more closely held their moral views, and they were saying the Democratic Party. Fifteen years ago, a poll like that would have been absolutely impossible. So what you're seeing, thanks to Bill Clinton, who is just a political genius, a political genius, is you're seeing the Democratic Party regain that ground that's so vital when it comes to winning a presidential election.
+Well, let me just say, actually, there was one poll out that forget about the poll who's winning the race. You know, everybody knows that. Forget about that poll. There's one poll that I really love that I saw on CNN today. What? It showed that that we were winning the race as far as who people thought held their closest, more closely held their moral views, and they were saying the Democratic Party. 15 years ago, a poll like that would have been absolutely impossible. So what you're seeing, thanks to Bill Clinton, who is just a political genius, a political genius, is you're seeing the Democratic Party regain that ground that's so vital when it comes to winning a presidential election.
 
 [01:40:55] Art Bell:  
 Don't you think there was a little glitch in the moral bridge yesterday?
@@ -1650,7 +1650,7 @@ Yes, sir. I'm calling about the flight eight hundred.
 Yes.
 
 [02:01:15] Caller 38:  
-Okay. On that day, nine miles off the coast of New Jersey, six miles outside of our the territorial waters, U S. waters, The U.S. Navy had a live fire where they launched. Well,
+Okay. On that day, 9 miles off the coast of New Jersey, 6 miles outside of our the territorial waters, U S. waters, The U.S. Navy had a live fire where they launched. Well,
 
 [02:01:37] Art Bell:  
 They they denied that. That that early on was said there was indeed an exercise going out on out there, but they said it was not live fire.
@@ -1791,7 +1791,7 @@ something going up toward there. Yeah, that's right.
 But eyewitnesses are generally unreliable because they go back to what they know. And during the Gulf War, they saw Patriot missiles shooting down Scud missiles. If you turn on CNN for half a minute, you saw it three thousand times. But how many people have seen a daytime meteor? Nobody. You know, I've seen one myself.
 
 [02:12:15] Art Bell:  
-Well, how do you? Yeah, but okay, wait a minute, hold it. Okay. How do you dismiss up to two hundred people, or even if you want to dismiss one hundred ninety-eight of them? There were two military pilots who should know what they were looking at? Who were on a commercial airliner, who saw and without equivocation said it was a missile. How do you dismiss them?
+Well, how do you? Yeah, but okay, wait a minute, hold it. Okay. How do you dismiss up to 200 people, or even if you want to dismiss one hundred ninety-eight of them? There were two military pilots who should know what they were looking at? Who were on a commercial airliner, who saw and without equivocation said it was a missile. How do you dismiss them?
 
 [02:12:42] Caller 41 (Lauren):  
 Well, I'm not sure, but there was one Coast Guard pilot that said he saw a shooting star.
@@ -1869,7 +1869,7 @@ Yes.
 And so, what it would take was just a close inner circle of people, all brought together into a room, and then they just dictate all the way down the line from that point. In other words, it would only take a roomful of maybe twelve people to dictate the word coming out to the rest of us.
 
 [02:15:49] Art Bell:  
-All right, sir. All right, listen on the air. But even twelve people that would expand. But even twelve people who would sit there and agree to cover up the fact that Americans had been killed by accident or worse yet, intentionally by some faction in the military. Well, I'll tell you that takes one active imagination.
+All right, sir. All right, listen on the air. But even 12 people that would expand. But even 12 people who would sit there and agree to cover up the fact that Americans had been killed by accident or worse yet, intentionally by some faction in the military. Well, I'll tell you that takes one active imagination.
 
 [02:17:06] Art Bell:  
 Once again, here I am. Well, go figure. I'm, I'm always inevitably going to be wrong. I said they wouldn't show movies like this in flight. Here I am wrong. “Art, in response to your random thought, I think the other movie you were talking about was Wesley Snipes' Passenger 57.” Yup, that was it. All right. He goes on. “I thought it was amusing. You brought out the thought of playing it as an in-flight movie because my cousin came to visit us, saw it on their way up. She commented, said it wasn't exactly the kind of thing you want to be watching while you're on a plane.” I'll be a son of a gun. I, I would have bet Executive Decision, for example, or Passenger 57. Now, you just wouldn't want to see that when you're on an airplane, and I would have thought for sure that airline censors would have prevented it as an in-flight movie, but I guess not. Be like showing the Poseidon Adventure on a cruise ship experience.
@@ -2301,7 +2301,7 @@ Is that is right? Yes. Wow. It is the most listened to radio program in the Bay 
 All right. sounds great. Art, by the way, I did get your book, and it is fantastic. I just wanted to stress everybody out there, if you're a really fan of the show, to get it. It's fantastic.
 
 [02:39:01] Art Bell:  
-It is a cool book, and I'm an advertiser a long time. I've got a neat fact here, dear Art. On a visit to the library in May, I gave the reference desk your 800 number and suggested they order the Art of Talk. Well, I never thought they would. About every ten days, I'd check the card catalog to see if there was a listing, and nothing. Well, now guess what? They got it. It's listed, and 16 other people have beaten me to reserving it. That's Mike in Minnesota.
+It is a cool book, and I'm an advertiser a long time. I've got a neat fact here, dear Art. On a visit to the library in May, I gave the reference desk your 800 number and suggested they order the Art of Talk. Well, I never thought they would. About every 10 days, I'd check the card catalog to see if there was a listing, and nothing. Well, now guess what? They got it. It's listed, and 16 other people have beaten me to reserving it. That's Mike in Minnesota.
 
 [02:39:27] Caller 48:  
 Well, go Art. Just keep keep on doing great work. Okay.
@@ -2480,7 +2480,7 @@ You do sound remarkably articulate, and you say you've been doing pot for twenty
 Yes.
 
 [02:46:11] Art Bell:  
-The only thing that you can't know, though, is as articulate as you are now. Maybe if you had not been doing pot for the last twenty years, you might be our president, or you might be the guy who figures out cold fusion. Would have figured out cold fusion. In other words, how much further might you have gone? You have no way of knowing.
+The only thing that you can't know, though, is as articulate as you are now. Maybe if you had not been doing pot for the last 20 years, you might be our president, or you might be the guy who figures out cold fusion. Would have figured out cold fusion. In other words, how much further might you have gone? You have no way of knowing.
 
 [02:46:31] Caller 50:  
 Well, I understand, and that's a that's a different end of the argument. I think you know our personal responsibility. I think that's the basic problem that we have in this country is that we're not taught personal responsibility, and that's something that I suppose our big brother government has to take some credit for. But I think everything we see in society is a manifestation of some part of human nature that would exist regardless of who's in the White House, and you know even regardless of our basic system of government. And I think that the more that we teach personal responsibility and tell the truth all the way across the board, the fewer problems that we'll have. I mean, you know, there's a fairly long list of people who have been quote substance abusers of some sort or another who've Achieved remarkable success, you know, in their own field of endeavor. But as I say, when something is is made illegal, it's a crime to partake, you know, simply because of the fact that it's illegal. But and that drives underground a whole lot of people who who otherwise, well, who are the people next door, you know, and are the people that you respect, you know, because of the secret that they keep.
@@ -2770,7 +2770,7 @@ And I haven't heard you talk about that. If you, in which he discussed, he defin
 And
 
 [02:59:41] Caller 54 (Mark):  
-That there were three aircraft involved, a drone at thirty thousand feet.
+That there were three aircraft involved, a drone at 30,000 feet.
 
 [02:59:47] Art Bell:  
 I've got the facts, yeah.

@@ -867,7 +867,7 @@ Well, not everybody is pleasant in life, and I'm sure that there's an awful lot 
 Huh? How many hours of tape, somebody wants to know? It's a reasonable question. If there is a presence nearby, if you have entered a house or a theater or whatever it is you enter, and there is something there, how many hours of tape might one, on average, expect to have to run to get to hear whatever or whoever it is?
 
 [01:12:33] Brendan Cook:  
-You know, with that question, we've had places that we get a voice within ten minutes after going in, and then there's other places that we just- we don't get a voice, and then we'll go back the next night, and we'll get a voice ten minutes after we go in.
+You know, with that question, we've had places that we get a voice within 10 minutes after going in, and then there's other places that we just- we don't get a voice, and then we'll go back the next night, and we'll get a voice 10 minutes after we go in.
 
 [01:12:48] Art Bell:  
 So then you might spend four or five hours trying to get a voice and get nothing.
@@ -1071,7 +1071,7 @@ This next one, I believe, it's the same person talking as the very first voice, 
 Right.
 
 [01:35:37] Barbara McBeath:  
-I recorded this voice within ten minutes of the- that first one, and what took place? It was in the old Victorian mansion house. The homeowner had two bull- or boxers that he had locked up in an upstairs room, and we didn't know that these dogs were there, and someone opened the door and let them out, and they came running. One of them came running up to me, and they were kind of intimidating. And I recorded this voice that says, "I like him."
+I recorded this voice within 10 minutes of the- that first one, and what took place? It was in the old Victorian mansion house. The homeowner had two bull- or boxers that he had locked up in an upstairs room, and we didn't know that these dogs were there, and someone opened the door and let them out, and they came running. One of them came running up to me, and they were kind of intimidating. And I recorded this voice that says, "I like him."
 
 [01:36:17] Art Bell:  
 "I like him." All right. Yep, it sounds like "I like him." All right, that's what it sounds like.

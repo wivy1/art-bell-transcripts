@@ -1591,7 +1591,7 @@ Yes.
 Art, ask David if he ever tried this on someone speaking in tongues, like the Pentecostals do.
 
 [01:24:11] David John Oates:  
-Yes, I have. I've done. I did quite a lot of work on it all about ten years ago. Recording speaking tongues or glossolalia is the correct term for it. It it has the same type of reversals as normal forward speech. I've found reversals that praise God. I've found reversals that say I'm possessed by Satan, and I've found reversals that talk about the roast in the oven waiting for him after the church service.
+Yes, I have. I've done. I did quite a lot of work on it all about 10 years ago. Recording speaking tongues or glossolalia is the correct term for it. It it has the same type of reversals as normal forward speech. I've found reversals that praise God. I've found reversals that say I'm possessed by Satan, and I've found reversals that talk about the roast in the oven waiting for him after the church service.
 
 [01:24:36] Art Bell:  
 Do you actually have one that you can pick out when the break comes here that says I am possessed by Satan?
@@ -2009,7 +2009,7 @@ Hi, Tim.
 Hi, I'm leaning towards believing this. Here's the hurdle I have. I believe the power of suggestion can be a factor in this, and I was wondering, what steps have you taken to bypass it? There be a number of ways you could do that.
 
 [01:46:13] David John Oates:  
-Ah, well, we've done several blind tests. You know, where I will play soundtracks to people without telling them what is there. I also frequently use control phrases. I tell people to hear something that that is not there. But the real test, of course, is when I train student in this, and the student, you know, I'll have thirty students who'll go away and analyze the same tape, and they will come back with identical reversals. Now, if this was imagination or your suggestion, then there's no way that thirty people can analyze the same tape separately and come back with the same trans trans transcript.
+Ah, well, we've done several blind tests. You know, where I will play soundtracks to people without telling them what is there. I also frequently use control phrases. I tell people to hear something that that is not there. But the real test, of course, is when I train student in this, and the student, you know, I'll have thirty students who'll go away and analyze the same tape, and they will come back with identical reversals. Now, if this was imagination or your suggestion, then there's no way that 30 people can analyze the same tape separately and come back with the same trans trans transcript.
 
 [01:46:50] Art Bell:  
 You know, caller, I'm kind of like you. I'm leaning toward believing this.

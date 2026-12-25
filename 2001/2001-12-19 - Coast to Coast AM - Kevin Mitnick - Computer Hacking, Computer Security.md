@@ -176,7 +176,7 @@ And I don't want to say this name on the air, but I know someone who probably ha
 Is this a?
 
 [00:26:18] Caller 3:  
-He's been researching for about fifteen years.
+He's been researching for about 15 years.
 
 [00:26:20] Art Bell:  
 Is this a public person?
@@ -857,7 +857,7 @@ Well, that eliminates that pesky need for court orders.
 Yeah, it is a problem, you know, because it is you have to demonstrate probable cause. You have to, I think, for Title III intercepts at the time, you had to demonstrate there was no other investigative techniques that would that where law enforcement could obtain the information, but you know it was really you know disturbing, and the government was you know very unhappy you know when this system was discovered.
 
 [01:29:26] Art Bell:  
-I'll bet they were. Listen, Donald in Fort Worth, Texas, asks the following good question too. The guy there are some guys that went before Congress who said directly to the congressional folks listening that they could bring they had the ability they could if they wanted to bring down the internet in thirty minutes. Do you believe that could be done?
+I'll bet they were. Listen, Donald in Fort Worth, Texas, asks the following good question too. The guy there are some guys that went before Congress who said directly to the congressional folks listening that they could bring they had the ability they could if they wanted to bring down the internet in 30 minutes. Do you believe that could be done?
 
 [01:29:48] Kevin Mitnick:  
 I know the people that claim that it was a group called @stake. I don't you know I think it would be difficult because what the internet has been designed do is if a portion of the internet is made unavailable, what how it communicates through the internet protocol, what it does is it routes the packet or routes the information through another means, through another path, if you will.
@@ -866,7 +866,7 @@ I know the people that claim that it was a group called @stake. I don't you know
 Right.
 
 [01:30:17] Kevin Mitnick:  
-And you know when I was thinking about what they said because I remember hearing that it would seem that they would have to somehow take over you know the core routers you know of the internet and some you know and somehow saturate it with traffic to interfere, but I don't think they get it. I found it surprising that they would claim they can you know simply take down the whole internet in you know thirty minutes.
+And you know when I was thinking about what they said because I remember hearing that it would seem that they would have to somehow take over you know the core routers you know of the internet and some you know and somehow saturate it with traffic to interfere, but I don't think they get it. I found it surprising that they would claim they can you know simply take down the whole internet in you know 30 minutes.
 
 [01:30:46] Art Bell:  
 So if though you had a sort of an army, either technologically or numerically or both, and you could attack certain key points, you might be able to pull off a gigantic denial of service that would.
@@ -1838,7 +1838,7 @@ Kind of. Really, never gave much thought to it. Yeah, I don't know how to answer
 Yeah, I mean if speed continues to increase the way it is, yeah
 
 [02:30:21] Kevin Mitnick:  
-Moore's law, you know everything's doubling every eighteen months.
+Moore's law, you know everything's doubling every 18 months.
 
 [02:30:24] Art Bell:  
 And it you think they're going to hit a big wall or there's going to be a big jump?

@@ -990,7 +990,7 @@ Mean, I really it's a mystery to me. But somebody's got to stop it.
 Because as a world concern, you would think the Security Council would be meeting to decide something in behalf of the rest of the world that would be affected by all this.
 
 [00:55:23] Harvey Wasserman:  
-Well, they should. Somebody's got to. But you know, I can't. You know, I've studied this for thirty years, and I can't begin to. You cannot overestimate the amount of damage that would be done to the to the global human population and the environment, and the economies.
+Well, they should. Somebody's got to. But you know, I can't. You know, I've studied this for 30 years, and I can't begin to. You cannot overestimate the amount of damage that would be done to the to the global human population and the environment, and the economies.
 
 [00:55:37] Art Bell:  
 It's hard to know, though, how to approach them because they have an entirely different attitude about this than than we do. They really do. In terms of of the willingness to use these weapons.
@@ -1886,11 +1886,11 @@ Yes, it is.
 [02:03:59] Caller 1 (Brian):  
 No, that is not true. The whole planet not die. Categorically not true. Okay, it's the same thing like when the Cassini satellite went up and Greenpeace was claiming that the battery blew up over New York, all New York would die. That is not true.
 
-[02:04:11] Unknown Speaker 5:  
-Well,
+[02:04:11] Harvey Wasserman:  
+Well, first of all, that wasn't the claim.
 
 [02:04:11] Caller 1 (Brian):  
-First of all, that wasn't the claim. to the analogy of you know if you have a hundred people take one aspirin nothing happens but if you if you get give one person a hundred aspirins you know then then something's going to happen to him well then those two equivalent cesars are the same
+To the analogy of you know if you have 100 people take one aspirin nothing happens but if you if you get give one person a hundred aspirins you know then then something's going to happen to him well then those two equivalent cesars are the same
 
 [02:04:27] Harvey Wasserman:  
 Well but the bottom line is there's never been shown to be a safe dose of radiation and
@@ -2019,7 +2019,7 @@ Hold on. See, this is what's typical of Greenpeace. Okay, caller. We do have inf
 Caller, hold on. Well,
 
 [02:08:47] Harvey Wasserman:  
-First of all, I get a dollar a year, so it ain't much of a job. And second of all, you know I've been with this for thirty years.
+First of all, I get a dollar a year, so it ain't much of a job. And second of all, you know I've been with this for 30 years.
 
 [02:08:51] Caller 1 (Brian):  
 I'm talking about my job.
@@ -2097,7 +2097,7 @@ And that happened in 1963. Finally, thank God. And prior to that, Sakharov and o
 Well, nobody seems to be able to answer the question of what a war between them really would mean. But again, I suspect the answer is somewhere, perhaps in the middle. Wildcard line. Pretty and pretty. No, of course it's not. Wildcard line. You're on the air with Harvey Wasserman.
 
 [02:13:11] Caller 2:  
-Hi. Hi. Well, before I get to my point, the CDC and the National Cancer Institute-I think just this year, a few months ago-and these are establishment institutions-said that they estimate at least fifteen thousand people died from those fifties and sixties radiation from the fallout of those at that time, and that was just a partial number.
+Hi. Hi. Well, before I get to my point, the CDC and the National Cancer Institute-I think just this year, a few months ago-and these are establishment institutions-said that they estimate at least 15,000 people died from those fifties and sixties radiation from the fallout of those at that time, and that was just a partial number.
 
 [02:13:31] Art Bell:  
 That's right. Looking at the population in that part of Nevada and Utah,
@@ -2199,13 +2199,7 @@ All right. Listen, both of you, hold on. I'll bring this caller back in a moment
 My guest is the Senior Advisor to Greenpeace, Harvey Wasserman. We're talking about energy and things nuclear, both the plants we have cooking across the country right now, and world tensions and the possibility of war. And it's a strange world we live in today, isn't it? Well, Harvey, I suppose you run into a lot of this, but somebody fast blast me here. Patrick says, "Tell Mister Greenpeace that spotted owls make great fossil fuel." You run into that a lot, do you?
 
 [02:22:21] Harvey Wasserman:  
-That's nice.
-
-[02:22:22] Unknown Speaker 6:  
-Well,
-
-[02:22:22] Harvey Wasserman:  
-You know, tell him that tax paper makes good rolling paper.
+That's nice. Well, you know, tell him that tax paper makes good rolling paper.
 
 [02:22:25] Art Bell:  
 Caller, you're on the line with Harvey. Hello.
@@ -2213,11 +2207,11 @@ Caller, you're on the line with Harvey. Hello.
 [02:22:28] Caller 3:  
 Hello. Yes, Mister Wasserman. I was wondering if you could tell me. I'm sure you remember since when TMI leaked in '79.
 
-[02:22:38] Unknown Speaker 7:  
-Right.
+[02:22:38] Harvey Wasserman:  
+Right. It was March 28th.
 
-[02:22:38] Caller 3:  
-It was March 28th. Right, and I was just curious. How long do you think it would have taken for the radiation to affect someone within a 50 mile radius? How many years until they see? Well,
+[02:22:40] Caller 3:  
+Right, and I was just curious. How long do you think it would have taken for the radiation to affect someone within a 50 mile radius? How many years until they see? Well,
 
 [02:22:50] Harvey Wasserman:  
 See, that's the. I'm glad you asked it because that's the problem of calculating the impact of radiation. Now, if a child is in, if you have an embryo, and the mother ingests some radiation or is exposed to rays or gamma or X rays, the effect can be instantaneous, leading to spontaneous abortion, stillbirth, and so on. If the person is good in good health and they get a small dose, they may never be affected. If they're in vulnerable health and get a substantial dose, and depending on what you know, strontium will go one place, cesium another, iodine another. You know, there's tremendous random effects that are unpredictable. You can have well, leukemia is notorious for coming up quickly, and within a year or two, you can have leukemia surfaced. Hard tumors generally take longer. And you know, but there's so much we don't know about the effects of radiation and the health, but it really has a lot to do with age, a lot to do with your state of health, and exactly what hits you when and where. But like I say, in an adult, even leukemia can come in a year or two, and the heart can take twenty.
@@ -2240,11 +2234,11 @@ Right.
 [02:24:48] Harvey Wasserman:  
 But what we do have is something somewhat well. It is more insidious in a way because they really weren't lunatics in some ways. I mean, they were crazy. The U.S. and the USSR in that era were crazy to have all these weapons. On the other hand, there was a rational government at the head of each one of them, and they weren't used. I mean, you know, you wouldn't have known that at the time, but they were never used.
 
-[02:25:10] Unknown Speaker 8:  
-Well,
+[02:25:10] Art Bell:  
+Well, correct.
 
 [02:25:10] Harvey Wasserman:  
-Correct. And so, but now we have you know people flying airplanes into into buildings, and two countries, India and Pakistan, that have seem to have no sense whatsoever. And and and you're framing it very
+And so, but now we have you know people flying airplanes into into buildings, and two countries, India and Pakistan, that have seem to have no sense whatsoever. And and and you're framing it very
 
 [02:25:23] Art Bell:  
 Well, yes. So that's what I mean. In a way, it's back.
@@ -2536,7 +2530,7 @@ It was fun. So we had a great group of people, and I was lucky enough. They held
 In other words, there were so many of you. That's right. Got how how many were arrested with
 
 [02:40:56] Harvey Wasserman:  
-You? A couple hundred, I think, and that was at the kind of the end. You know, there were over three thousand people arrested at the Diablo Canyon, which, by the way, is only two and a half miles from a major earthquake fault. We may not need terrorists to cause a disaster, though. But at any rate, Art, you know, as we say, you will soon be having advertisements for the the booming solar power industry. It's a trillion dollar industry. I
+You? A couple hundred, I think, and that was at the kind of the end. You know, there were over 3,000 people arrested at the Diablo Canyon, which, by the way, is only two and a half miles from a major earthquake fault. We may not need terrorists to cause a disaster, though. But at any rate, Art, you know, as we say, you will soon be having advertisements for the the booming solar power industry. It's a trillion dollar industry. I
 
 [02:41:19] Art Bell:  
 Would really, I would really like that, Harvey.

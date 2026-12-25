@@ -373,7 +373,7 @@ What was told to me by the ringleader of it was that they had this idea that the
 So they're no, but why not just prosecute them for being AWOL?
 
 [01:04:52] Derrel Sims:  
-And anyway, they went to. He said, I said, well, what did you do? He said, well, went to Gulf Breeze, and I said, then what? And he says, we had a friend of ours come down, and I won't mention his name, but it's. He said he got together with us, and he said we pulled out a, and I had this. There was must have been fifty people present when this statement was made. I mean, I was floored when I heard the story. He says we pulled out a Ouija board and started asking questions about UFOs, and that's how we got all our information.
+And anyway, they went to. He said, I said, well, what did you do? He said, well, went to Gulf Breeze, and I said, then what? And he says, we had a friend of ours come down, and I won't mention his name, but it's. He said he got together with us, and he said we pulled out a, and I had this. There was must have been 50 people present when this statement was made. I mean, I was floored when I heard the story. He says we pulled out a Ouija board and started asking questions about UFOs, and that's how we got all our information.
 
 [01:05:20] Art Bell:  
 I remember that.

@@ -2017,7 +2017,7 @@ That's the way I look at it.
 Oh, that's good. I like that.
 
 [02:32:22] Art Bell:  
-All right, thank you, my dear. That is our, that's the young lady we call Ten. Do you know why we call her Ten? For your reference, because one time I did what no other talk show host had done. I did a survey of my audience, asking how many of the Ten Commandments have you broken. And she called up and said, all ten, all ten. That pixieish sounding little voice. has violated all ten commandments, so I call her a ten. Now you know why.
+All right, thank you, my dear. That is our, that's the young lady we call Ten. Do you know why we call her Ten? For your reference, because one time I did what no other talk show host had done. I did a survey of my audience, asking how many of the Ten Commandments have you broken. And she called up and said, all ten, all ten. That pixieish sounding little voice has violated all ten commandments, so I call her a ten. Now you know why.
 
 [02:33:57] Art Bell:  
 West of the Rockies, you're on the air. Hello.

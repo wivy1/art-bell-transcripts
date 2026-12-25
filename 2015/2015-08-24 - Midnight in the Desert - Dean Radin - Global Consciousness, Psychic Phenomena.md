@@ -1422,7 +1422,7 @@ Hi. I don't want to say who I am or anything.
 That's fine.
 
 [01:53:15] Caller 7:  
-I know. I know that you guys are really, really smart, and maybe you've read this book called "The Strange World of Frank Edwards". And I read this book about twenty years ago, and there was a fella in the book who was in bed for like his whole life, and he was extremely spiritual and intelligent, and he talked about the wisdom of the ages and everything. Well, when this guy died, they performed an autopsy on his brain because he was so intelligent. But when they opened up his head, there was no brain, and the guy was like speaking from his spirit and his soul. So I know that you mentioned about consciousness. Some years ago, I had a UFO experience.
+I know. I know that you guys are really, really smart, and maybe you've read this book called "The Strange World of Frank Edwards". And I read this book about 20 years ago, and there was a fella in the book who was in bed for like his whole life, and he was extremely spiritual and intelligent, and he talked about the wisdom of the ages and everything. Well, when this guy died, they performed an autopsy on his brain because he was so intelligent. But when they opened up his head, there was no brain, and the guy was like speaking from his spirit and his soul. So I know that you mentioned about consciousness. Some years ago, I had a UFO experience.
 
 [01:54:09] Art Bell:  
 All right, well we're going to hold on that one, and we're going to stick with the no brain for a second. He had no brain. I had never heard this, doctor. How about you?

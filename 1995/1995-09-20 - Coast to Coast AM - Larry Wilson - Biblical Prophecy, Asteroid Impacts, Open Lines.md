@@ -326,7 +326,7 @@ Do you know that they’re estimating comet Hale-Bopp to be anywhere on the low 
 That’s enormous.
 
 [00:29:10] Art Bell:  
-That's enormous, and the dinosaurs that you referred to, that science believes perished as a result of one of these impacts. They estimate that was about five miles in diameter.
+That's enormous, and the dinosaurs that you referred to, that science believes perished as a result of one of these impacts. They estimate that was about 5 miles in diameter.
 
 [00:29:22] Larry Wilson:  
 That's correct.
@@ -544,7 +544,7 @@ About to sound, excuse me. And that two planetary body comets would you say
 Yes.
 
 [00:47:17] Art Bell:  
-Are going to plow into the earth, one into the ocean, which will create a minimal three thousand foot tidal wave.
+Are going to plow into the earth, one into the ocean, which will create a minimal 3,000 foot tidal wave.
 
 [00:47:23] Larry Wilson:  
 Yes.

@@ -122,13 +122,13 @@ And another thing too, I noticed a little, real slight little mistake you made. 
 Ah, yes.
 
 [00:14:34] Caller 1 (Ken):  
-Okay, you said at first you said it right, and when you first started talking about it, you said like eight hundred, nine hundred feet long.
+Okay, you said at first you said it right, and when you first started talking about it, you said like 800, 900 feet long.
 
 [00:14:41] Art Bell:  
 Yes.
 
 [00:14:41] Caller 1 (Ken):  
-Okay. On the second time, you said nine hundred miles long.
+Okay. On the second time, you said 900 miles long.
 
 [00:14:45] Art Bell:  
 Oh no no no no! Indeed not.
@@ -143,7 +143,7 @@ Well, when you do a five hour night radio program, those things happen.
 Yeah.
 
 [00:14:54] Art Bell:  
-Nine hundred feet is what it was. But that's, I mean, that's still. If you think of something,
+900 feet is what it was. But that's, I mean, that's still. If you think of something,
 
 [00:14:59] Caller 1 (Ken):  
 Something nine hundred miles long, the blizzard is clear.
@@ -2243,7 +2243,7 @@ That's right.
 On your guest tonight, just to let you and your listeners and your guests as well to know, is there more than just the people in America that are picking up on the survey that you were talking about? More and more people think that there's something happening, and more and more people are listening seriously to programs like yours and things like that. And it's going on down here as well.
 
 [03:15:23] Art Bell:  
-Well, it is indeed becoming to me an evidence. It’s irrefutable. Programs like this, in you know, a decade ago, ten years ago, could have gone nowhere fast, and would have gone nowhere fast, but today, it's something that people are ready for, and it's undeniable evidence. The massive popularity of this program is in itself undeniable evidence that things are changing.
+Well, it is indeed becoming to me an evidence. It’s irrefutable. Programs like this, in you know, a decade ago, 10 years ago, could have gone nowhere fast, and would have gone nowhere fast, but today, it's something that people are ready for, and it's undeniable evidence. The massive popularity of this program is in itself undeniable evidence that things are changing.
 
 [03:15:52] Caller 26 (Mark):  
 Absolutely, and the other thing is that ten years ago, people, even you know, fifteen years ago, people would be looking at other people talking like different listeners and different guests on your program and on, you know, the in the general population, they would be really looking sideways, and some of them, with some of their feelings and opinions and experiences, they'd actually be grabbing them with the big butterfly net off the

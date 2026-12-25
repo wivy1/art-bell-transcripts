@@ -212,7 +212,7 @@ Well, those are the cases that, unfortunately, most TV producers and journalists
 About twenty seconds.
 
 [00:25:55] Robert Kiviat:  
-If only the people at home knew what you could do with twenty seconds of video, or how little it would cost to create something very powerful.
+If only the people at home knew what you could do with 20 seconds of video, or how little it would cost to create something very powerful.
 
 [00:26:05] Art Bell:  
 Yeah, we live. We live in a new world.
@@ -512,7 +512,7 @@ In a nutshell, it's a way of turning the unconscious part of our individual mind
 And I have no question in my mind. I have an ego. I know I do. Well, I'm not done yet. So do you? I mean, I can listen to your voice and your assured presentation, and I know damn well you've got an ego. So I wonder how much of a problem it has been for you to learn to squish it for what you do.
 
 [00:49:22] Ed Dames:  
-It's actually not a problem. One has to become very aware of the ego. You're right. I have an ego, and but when I put my pen on paper to remote view, it goes out the door for forty-five minutes. Now I can strap it back on at the end of the session. But if it enters in any way, shape, or form during a remote viewing session, I will crash and burn. And I need to know that. I also need to know the limitations of my own mind. That mind isn't what life is all about.
+It's actually not a problem. One has to become very aware of the ego. You're right. I have an ego, and but when I put my pen on paper to remote view, it goes out the door for 45 minutes. Now I can strap it back on at the end of the session. But if it enters in any way, shape, or form during a remote viewing session, I will crash and burn. And I need to know that. I also need to know the limitations of my own mind. That mind isn't what life is all about.
 
 [00:49:49] Art Bell:  
 How hard has it been for you to learn to send your ego out the door?
@@ -536,7 +536,7 @@ Oh, you bet. It's a very humbling experience.
 It is. I've never dispensed totally with my ego, and so I don't know what that would feel like. I guess it would be... humbling is probably the right word, huh?
 
 [00:50:58] Ed Dames:  
-It is, but it's only for forty-five minutes, so it doesn't hurt too much.
+It is, but it's only for 45 minutes, so it doesn't hurt too much.
 
 [00:51:01] Art Bell:  
 Uh huh. But at moments when you're not actually doing the work itself, your pride in your work is absolutely evident. I mean, as I listen to you, there it is.

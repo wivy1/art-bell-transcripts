@@ -631,7 +631,7 @@ Yeah, I hear you.
 But it was coming from people with whom we've met now, and they're as sober-minded a group of people as you'll meet.
 
 [00:48:57] Art Bell:  
-Well, let's talk about who they are, Bob. Who are these witnesses? Fourteen people seeing this-that's pretty impressive. Now, what kind of witnesses are we talking about here?
+Well, let's talk about who they are, Bob. Who are these witnesses? 14 people seeing this-that's pretty impressive. Now, what kind of witnesses are we talking about here?
 
 [00:49:08] Robert A. Fairfax:  
 Well, we're talking about people that were scared, scared by this event as much as the elk herd was scared. Apparently, they were both huddling after the event, not together, but in separate groups. The impression I got was that they didn't want to jeopardize their jobs by talking about it. They
@@ -817,7 +817,7 @@ No, no, it was fairly slow throughout. It never hovered. It basically maintained
 It just rose and rose and rose along the eastern or western facing slope, and then it got steeper and steeper and just went out of their sight, disappeared into the sky to the northeast. That's what they reported to us. It is an astonishing story, in my opinion. Art.
 
 [01:03:07] Art Bell:  
-Well, anytime you have fourteen people who saw the same thing, you've got to stop and think real hard. And so this, you know, it calls to mind a million questions. Why such a small craft? Why an elk? What would they do with an elk? Who are they? Was it a guided craft? Was it a robotic craft? Sounds like it might have been a robotic craft, but who the hell knows?
+Well, anytime you have 14 people who saw the same thing, you've got to stop and think real hard. And so this, you know, it calls to mind a million questions. Why such a small craft? Why an elk? What would they do with an elk? Who are they? Was it a guided craft? Was it a robotic craft? Sounds like it might have been a robotic craft, but who the hell knows?
 
 [01:03:28] Peter Davenport:  
 Yeah, it's very difficult to answer those questions. We, Bob and I, I think, are frustrated immensely by this case because we can't. We don't have a photograph. If we had a photograph of this one, I think it would change the complexion of ufology dramatically. But these guys were out there planting trees. They didn't think that they would see something like that. They didn't have a camera. One of the things that they reported to us is very interesting. They noted that the, as Bob reported earlier, the herd of elk after this incident regrouped in the same area and stayed very close to one another, noticeably closer. They reported, and they were able to compare because they had been watching the animals throughout that morning down in the valley below them.
@@ -1522,7 +1522,7 @@ Uh huh.
 But I saw a star pass through at the formation.
 
 [01:49:08] Peter Davenport:  
-Yeah. You know that is approximately I think Prescott Valley is at least forty miles north of Phoenix, and there are still people to this day, even UFO investigators, who claim that this incident, forty miles north of Phoenix, was caused by flares that were released at least 62 miles to the southwest of Phoenix.
+Yeah. You know that is approximately I think Prescott Valley is at least 40 miles north of Phoenix, and there are still people to this day, even UFO investigators, who claim that this incident, 40 miles north of Phoenix, was caused by flares that were released at least 62 miles to the southwest of Phoenix.
 
 [01:49:32] Art Bell:  
 I know.
@@ -3515,7 +3515,7 @@ I don't know what kind of Brit you are because I've been there and I've seen Wes
 No, well, I like it here. So, did you want me to finish?
 
 [03:19:41] Art Bell:  
-Well, if you can do it in about thirty seconds.
+Well, if you can do it in about 30 seconds.
 
 [03:19:45] Caller 28:  
 So, these four lights, were up in the sky about a hundred feet in the air.

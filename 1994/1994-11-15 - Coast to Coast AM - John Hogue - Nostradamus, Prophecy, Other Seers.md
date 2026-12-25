@@ -1651,7 +1651,7 @@ Ten years.
 Yeah.
 
 [02:22:46] Art Bell:  
-John, I'm going to do as my callers have done. I'm going to get selfish for a second. I live about eight miles from the California border, out in the middle of the Nevada desert.
+John, I'm going to do as my callers have done. I'm going to get selfish for a second. I live about 8 miles from the California border, out in the middle of the Nevada desert.
 
 [02:22:55] John Hogue:  
 Wow.
@@ -2073,7 +2073,7 @@ Maybe it is. Do you believe that within the next year, this world will turn on i
 [02:57:18] John Hogue:  
 The period of time, if you look at Edgar Cayce's plotting of it as well as Nostradamus, it would seem that '98, '99 through 2000, 2001. If you look at the pyramid prophecy, Chaldean time cycles, that's your window. Between 2001 and 1998 is your window for this.
 
-Now, I feel I wouldn't have said this ten years ago, but I feel more inclined to think that it is a shift in perspective, in paradigm, rather than a shift in the axis.
+Now, I feel I wouldn't have said this 10 years ago, but I feel more inclined to think that it is a shift in perspective, in paradigm, rather than a shift in the axis.
 
 [02:57:52] Art Bell:  
 All right. And finally, this is from LS in Southern California. The last question: If you were me, would you move out of Southern California soon?

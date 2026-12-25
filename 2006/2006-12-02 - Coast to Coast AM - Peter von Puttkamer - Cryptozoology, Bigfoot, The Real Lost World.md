@@ -248,7 +248,7 @@ Well, it's what got me into this, and then as I got into it, like with the Bigfo
 Yeah yeah they're they're the greats, all right.
 
 [00:46:21] Peter von Puttkamer:  
-And so in working with them and in going out and meeting some very credible witnesses, such as you know state troopers people who are professional, you know, wildlife officers-and know what big game looks like-and when they tell you they saw a creature that is man-like, it's hair-covered, it smelled bad, it was, you know, standing on the road in front of their patrol car, and they could clearly see the eyes and the intelligence in the eyes, but they knew it wasn't a bear and they knew it wasn't human. That I tend to believe a guy who's been a state trooper for twenty years telling me this-he's got nothing to gain by it. You know what I mean?
+And so in working with them and in going out and meeting some very credible witnesses, such as you know state troopers people who are professional, you know, wildlife officers-and know what big game looks like-and when they tell you they saw a creature that is man-like, it's hair-covered, it smelled bad, it was, you know, standing on the road in front of their patrol car, and they could clearly see the eyes and the intelligence in the eyes, but they knew it wasn't a bear and they knew it wasn't human. That I tend to believe a guy who's been a state trooper for 20 years telling me this-he's got nothing to gain by it. You know what I mean?
 
 [00:47:05] Art Bell:  
 I too tend to absolutely believe them. They're trained observers. Yes. However, Peter, there is another part of me that is concerned that we don't have any hard evidence yet.
@@ -871,7 +871,7 @@ Yes, absolutely. And we made another discovery, which was quite fascinating, is 
 Not my kind of place.
 
 [01:53:01] Peter von Puttkamer:  
-So they're crawling on their hands and their belly, and we filmed all of this, and they find a long lost animal down there, a skeleton of a mammal that likely wandered in there. It could have been ten thousand years ago. I mean, we don't know, but it was another interesting discovery because no one has ever found the remains of a larger mammal on top of the mountain before.
+So they're crawling on their hands and their belly, and we filmed all of this, and they find a long lost animal down there, a skeleton of a mammal that likely wandered in there. It could have been 10,000 years ago. I mean, we don't know, but it was another interesting discovery because no one has ever found the remains of a larger mammal on top of the mountain before.
 
 [01:53:36] Art Bell:  
 Peter, because you did not have, I presume you did not have collection permits.
@@ -919,7 +919,7 @@ Some of the other types of adventures. I mean, we just talk about the animals an
 Several of whom, no doubt, approached his girlfriend, aren't?
 
 [01:57:14] Peter von Puttkamer:  
-And and he's and he's this Swiss guy, and he's very affable, and he goes down to the Amazon tributary and plays his 20-foot alpenhorn for us. He says, "Oh yes, you must hear my horn," you know. We go, "Oh, very nice. Of course, we'll listen to you, Mister Killer Murderer." Yeah, and then people are telling us stories. You know, when Frederick over there, he was called in to help resolve a prison uprising. He he he personally they they. There was an uprising in a local prison, and he went in with some of the Venezuelans and killed over a hundred people in a prison uprising.
+And and he's and he's this Swiss guy, and he's very affable, and he goes down to the Amazon tributary and plays his 20-foot alpenhorn for us. He says, "Oh yes, you must hear my horn," you know. We go, "Oh, very nice. Of course, we'll listen to you, Mister Killer Murderer." Yeah, and then people are telling us stories. You know, when Frederick over there, he was called in to help resolve a prison uprising. He he he personally they they. There was an uprising in a local prison, and he went in with some of the Venezuelans and killed over 100 people in a prison uprising.
 
 [01:57:54] Art Bell:  
 Oh my God!

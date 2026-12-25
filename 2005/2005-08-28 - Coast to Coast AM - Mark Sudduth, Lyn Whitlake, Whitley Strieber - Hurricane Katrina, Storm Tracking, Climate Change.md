@@ -14,7 +14,7 @@ Hey, how's it going? My name's Scott. I'm from New Orleans.
 Hi, Scott. You're from New Orleans. Where are you now?
 
 [00:10:55] Caller 1 (Scott):  
-Actually, I'm in my living room right now with a good friend of mine I've known for about thirty-five years. We're going to try to ride it out. There's one other family on the street.
+Actually, I'm in my living room right now with a good friend of mine I've known for about 35 years. We're going to try to ride it out. There's one other family on the street.
 
 [00:11:02] Art Bell:  
 God, you're in New Orleans, and you're gonna stay.

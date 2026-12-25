@@ -415,7 +415,7 @@ And some fat woman got up there and she opened it wide, and all of a sudden, it 
 Did it go right through her? Do you think, or past her? I mean, was she so big?
 
 [00:35:32] Caller 4 (Andrew):  
-It actually went past her. Oh, he's only about five foot eight and weighs about seventy pounds. He's real skinny fellow.
+It actually went past her. Oh, he's only about five foot eight and weighs about 70 pounds. He's real skinny fellow.
 
 [00:35:38] Art Bell:  
 That's really skinny.
@@ -793,7 +793,7 @@ Oh yeah.
 Do you remember they were talking about the scientist was there talking about the probability of such a complex system as they had constructed on this island functioning properly without disaster occurring, and he was saying it's impossible. It's going to occur eventually. At some point, a disaster is going to occur, and all the dinosaurs are going to get out. And they did.
 
 [01:03:36] John Hogue:  
-Yes, and it's. I guess to find some positive potential out of these historical mistakes that keep repeating themselves in our past history, and in my work for the last thirty years, I keep seeing in the scriptures of the world how we're going to repeat it again. That hopefully at some time we are lucky enough to survive our mistakes and learn them, because you know we are going to deal with genetic engineering. Jurassic Park is a movie now, but in fifty years' time, that will be a reality.
+Yes, and it's. I guess to find some positive potential out of these historical mistakes that keep repeating themselves in our past history, and in my work for the last 30 years, I keep seeing in the scriptures of the world how we're going to repeat it again. That hopefully at some time we are lucky enough to survive our mistakes and learn them, because you know we are going to deal with genetic engineering. Jurassic Park is a movie now, but in fifty years' time, that will be a reality.
 
 [01:04:07] Art Bell:  
 Oh, I believe it. They're bringing back. They're actually working on bringing back species right now. Hope they don't bring back the wrong one. Hold on, John. We'll be right back. Stay right where you are.
@@ -1735,7 +1735,7 @@ Yeah, and that's going to be at the Seattle Metaphysical Library, and the addres
 Seems to me you could afford to give away some more of the secrets for the next thousand years without giving too many away or ruining your book.
 
 [02:38:34] John Hogue:  
-Oh yes. A thousand predictions is a lot of information. I could probably go on for twenty hours.
+Oh yes. A thousand predictions is a lot of information. I could probably go on for 20 hours.
 
 [02:38:42] Art Bell:  
 Well, don't, but do give us a few others.
@@ -1924,7 +1924,7 @@ Yes, it's like you really touch something that you don't touch in the static of 
 and I think there's more to it than yes, there's a lot going on during the day and business and normality and phones ringing and all that, but there's something even beyond that.
 
 [02:57:49] John Hogue:  
-Oh yeah, it's like, it's like it's a you know the many many mystical groups. That's when they do their meditations. I mean, one time I did a Tibetan meditation called Nada Brahma, which is usually done at three in the morning. You get up out of bed and you hum for thirty minutes, and then do this hand exercise, and then you go back to bed. And when you go back to bed, you don't really completely fall asleep. You actually are able to watch your dreams, and then it kind of changes your whole day after that. I did it every night for six months.
+Oh yeah, it's like, it's like it's a you know the many many mystical groups. That's when they do their meditations. I mean, one time I did a Tibetan meditation called Nada Brahma, which is usually done at three in the morning. You get up out of bed and you hum for 30 minutes, and then do this hand exercise, and then you go back to bed. And when you go back to bed, you don't really completely fall asleep. You actually are able to watch your dreams, and then it kind of changes your whole day after that. I did it every night for six months.
 
 [02:58:23] Art Bell:  
 Did you really?
@@ -2227,7 +2227,7 @@ And especially with financial records, but you know, even then, it might be real
 And here we sit, two days left in September, and John, I read Stephane Paul's book in Baghdad a couple years ago to get him on the show. He was on the Dreamline, but I'm I'm from the from the group that believes that sept mois, as in S-E-P-T, mois for month, meant September, not seven as in July. But I guess I'm going to eat some serious crow here with my friends if nothing happens in the next few days.
 
 [03:19:40] John Hogue:  
-Yeah, I never subscribed to the September thing personally. I just figured it was a deadline because you know last time was predicted the Gregorian calendar taking over the Julian calendar, so it possibly dated it according to Gregorian and lobbed off those ten days.
+Yeah, I never subscribed to the September thing personally. I just figured it was a deadline because you know last time was predicted the Gregorian calendar taking over the Julian calendar, so it possibly dated it according to Gregorian and lobbed off those 10 days.
 
 [03:19:57] Caller 18:  
 You know, but isn't it amazing how he got the last line of quatrain seventy-two? Mars reigned happily before and after this event type thing. Yeah, because the cause of a war, and then and you see what's happening with Russia now in Chechnya. Oh, I mean that looks like that's going to break wide open.

@@ -244,7 +244,7 @@ This week's stuff's like that because it really wasn't part of the thing that wa
 How much, how much of a description did he have of the object beyond spherical? In other words, how close was it?
 
 [00:15:35] Karla Turner:  
-He was-he saw it while he was driving home from the grocery store, and he drove to our house and walked about half a block up a hill. From there, he had a vantage view of downtown where the courthouse was, where this object was, and it was less than two miles away, much less, probably.
+He was-he saw it while he was driving home from the grocery store, and he drove to our house and walked about half a block up a hill. From there, he had a vantage view of downtown where the courthouse was, where this object was, and it was less than 2 miles away, much less, probably.
 
 [00:15:50] Art Bell:  
 Wow.

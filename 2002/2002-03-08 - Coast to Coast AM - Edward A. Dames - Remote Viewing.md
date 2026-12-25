@@ -479,11 +479,8 @@ This song is dedicated to my last caller, last hour.
 [00:41:18] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
-[00:42:09] Unknown Speaker 1:  
-Twilight Zone is right.
-
-[00:42:11] Art Bell:  
-Hi everybody. Coming up in a moment, the world's foremost remote viewing teacher, Edward A. Dames, Major U.S. Army, retired now. Creator of the technical remote viewing and co-creator of Mindazzle, an original member of the U.S. Army Prototype Remote Viewing Training Program, he subsequently served as a training and operations officer for the Defense Intelligence Agency's Psychic Intelligence Collection Unit. Currently serves as executive director for the Matrix Intelligence Agency, a private consulting group, affectionately known as Doctor Doom, because he's willing was willing to look at things on outer ways that others simply would not look at. Well, I have read Major Dames' military record, stem to stern. He sent it to me a few years ago when people questioned, "Well, did he didn't really do that?" Oh, yes, he did. I've read his entire military record. He did indeed do exactly what he said he did. And he is a remote viewer. It is, I know, redundant for many of you, but it is important that because we have new listeners all the time, and people will inevitably blast away and say, "What the hell is remote viewing?" I don't even know what remote viewing is. So the quick explanation of what remote viewing is, Major Ed Dames, Major, welcome to the program.
+[00:42:09] Art Bell:  
+Twilight Zone is right. Hi everybody. Coming up in a moment, the world's foremost remote viewing teacher, Edward A. Dames, Major U.S. Army, retired now. Creator of the technical remote viewing and co-creator of Mindazzle, an original member of the U.S. Army Prototype Remote Viewing Training Program, he subsequently served as a training and operations officer for the Defense Intelligence Agency's Psychic Intelligence Collection Unit. Currently serves as executive director for the Matrix Intelligence Agency, a private consulting group, affectionately known as Doctor Doom, because he's willing was willing to look at things on outer ways that others simply would not look at. Well, I have read Major Dames' military record, stem to stern. He sent it to me a few years ago when people questioned, "Well, did he didn't really do that?" Oh, yes, he did. I've read his entire military record. He did indeed do exactly what he said he did. And he is a remote viewer. It is, I know, redundant for many of you, but it is important that because we have new listeners all the time, and people will inevitably blast away and say, "What the hell is remote viewing?" I don't even know what remote viewing is. So the quick explanation of what remote viewing is, Major Ed Dames, Major, welcome to the program.
 
 [00:43:41] Edward A. Dames:  
 Thanks, Art.
@@ -711,9 +708,15 @@ Remember the Wizard of Oz, where Dorothy and all were very frightened of these v
 Yes.
 
 [01:02:26] Edward A. Dames:  
-And then they stumbled upon the Wizard's lair, pulled the curtain back, and there he was, caught him in the act.
+And then they stumbled upon the Wizard's lair, pulled the curtain back, and there he was,
 
-[01:02:32] Unknown Speaker 2:  
+[01:02:30] Art Bell:  
+Little guy.
+
+[01:02:30] Edward A. Dames:  
+Caught him in the act.
+
+[01:02:32] Art Bell:  
 Yeah.
 
 [01:02:32] Edward A. Dames:  
@@ -771,13 +774,16 @@ Now many mutilations are this way, okay? But here's the clincher. There's two. T
 Sure.
 
 [01:05:22] Edward A. Dames:  
-There is a a system out there. I don't want to get into the system right now, but the system is able to not project like the Wizard of Oz, not project an image, but do more than that, do much more than that. You're familiar with how directed energy works at our primitive Neanderthal level, whether it's a charged particle beam, yes, high-powered microwave blaze or whatever.
+There is a a system out there. I don't want to get into the system right now, but the system is able to not project like the Wizard of Oz, not project an image, but do more than that, do much more than that. You're familiar with how directed energy works at our primitive Neanderthal level, whether it's a charged particle beam,
+
+[01:05:42] Art Bell:  
+Yes.
+
+[01:05:42] Edward A. Dames:  
+High-powered microwave laser or whatever.
 
 [01:05:44] Art Bell:  
-I am.
-
-[01:05:44] Unknown Speaker 3:  
-Yes.
+I am, yes.
 
 [01:05:45] Edward A. Dames:  
 Okay. I think of taking a beam like that, and projecting it somewhere, and then programming the beam so it could assemble atoms of let's say nitrogen, oxygen, anything that it finds in the vicinity, let's say in the air, and make whatever you wanted it to make a knife, a craft, a device, anything.
@@ -1260,11 +1266,8 @@ I hope so.
 [01:44:13] Edward A. Dames:  
 These public service projects, I just want to let you know that these are public service projects that Matrix Intelligence Agency does, and they cost money. I pay my viewers $200 to $300 a session. That's one hour to one and a half hours worth of work. We have a project right now to to dig up the body of a murdered child to prove that that she was murdered.
 
-[01:44:38] Unknown Speaker 4:  
-Yeah,
-
-[01:44:39] Art Bell:  
-I know that's been ongoing for a while. What when are we likely to see that?
+[01:44:38] Art Bell:  
+Yeah, I know that's been ongoing for a while. What when are we likely to see that?
 
 [01:44:44] Edward A. Dames:  
 In about anywhere from two to four months, I've got another thirty remote viewing sessions to confirm, and that's about oh nominally $6,000 worth of work. So you know these this but you you have to pay your employees. I just want to let you know we're done gratis.
@@ -1704,11 +1707,8 @@ I want to ask you: could you could you remote view the singular claims that the 
 [02:17:10] Edward A. Dames:  
 No, we could not. It's too abstract. There's nothing we can get our teeth into. We have to. We we need something that's physical, an actual. In almost all cases, we we we need to have something that's physically related to the target, rather than an abstract.
 
-[02:17:25] Unknown Speaker 5:  
-Right.
-
-[02:17:26] Art Bell:  
-Well, I I know this probably would get you know it's a troublesome area to be sure, but you did once tell me you remote viewed the physical man Jesus did in fact did in fact walk this earth.
+[02:17:25] Art Bell:  
+Right. Well, I I know this probably would get you know it's a troublesome area to be sure, but you did once tell me you remote viewed the physical man Jesus did in fact did in fact walk this earth.
 
 [02:17:40] Edward A. Dames:  
 Correct.
@@ -2051,19 +2051,13 @@ Yeah, I did.
 Okay.
 
 [02:34:12] Caller 14 (Joel):  
-It was really great. Okay.
+It was really great.
 
-[02:34:14] Unknown Speaker 6:  
-That's
+[02:34:14] Art Bell:  
+Okay.
 
-[02:34:15] Edward A. Dames:  
-Like
-
-[02:34:15] Art Bell:  
-A
-
-[02:34:15] Edward A. Dames:  
-Boot camp. Hi, Joel.
+[02:34:14] Edward A. Dames:  
+That's like a boot camp. Hi, Joel.
 
 [02:34:16] Caller 14 (Joel):  
 Hi, Ed. I was in Europe and I missed the last couple of shows, but the one that I heard you were hot on the trail-the Anthrax guy in New Jersey somewhere-whatever happened with that?

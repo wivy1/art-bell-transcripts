@@ -388,7 +388,7 @@ I am in Anoka, Minnesota, just to the northwest of the Twin Cities area.
 All right. Is it really cold up there?
 
 [00:41:51] Janis Amatuzio:  
-Well, it's really windy, and it's kind of warm. It's about thirty three degrees. We're lucky; it's not below zero.
+Well, it's really windy, and it's kind of warm. It's about 33 degrees. We're lucky; it's not below zero.
 
 [00:41:57] Art Bell:  
 Boy, that is warm. Yeah. That area.
@@ -562,7 +562,7 @@ That is just fascinating.
 There's one little aspect of death that I certainly don't understand. It's beginning. You know, hearing things like this, it's beginning to close the door on my skepticism, and I'm beginning to believe. And I'm a tough case too. I really am, despite what a lot of people think. I'm a tough case. I'm starting to think there is absolutely life after death. Do you have any thoughts on the matter?
 
 [00:55:14] Janis Amatuzio:  
-I do. I've got to tell you that I am a skeptic as well. I am first and foremost a scientist, and I came at this with the education I had in medical school and everything that was taught to me in residency and fellowship, and the stories similar to what you have related to me have really caused me to think. I've heard them now for over twenty years, and at first would think about them and think I don't know what to make of this, and I would dismiss it.
+I do. I've got to tell you that I am a skeptic as well. I am first and foremost a scientist, and I came at this with the education I had in medical school and everything that was taught to me in residency and fellowship, and the stories similar to what you have related to me have really caused me to think. I've heard them now for over 20 years, and at first would think about them and think I don't know what to make of this, and I would dismiss it.
 
 [00:55:51] Art Bell:  
 Most of the people in your line of work won't talk about this at all.

@@ -949,7 +949,7 @@ Okay, but this is the thing. I can prove that there's a part of the brain that, 
 Okay.
 
 [01:31:24] Matthew Alper:  
-You, your basis of a God, it's not founded in anything. All you can point to as well. Yeah. Well, there was a book, and it was written two thousand years ago. What is there's a whole bunch of books, and they were written by every number of cultures, each with their own definition of who that God is. Like you were saying earlier, you know, when we discover these people lost in the Amazonian jungles, and we think that their beliefs maybe are weird, they think the same of Christianity.
+You, your basis of a God, it's not founded in anything. All you can point to as well. Yeah. Well, there was a book, and it was written 2,000 years ago. What is there's a whole bunch of books, and they were written by every number of cultures, each with their own definition of who that God is. Like you were saying earlier, you know, when we discover these people lost in the Amazonian jungles, and we think that their beliefs maybe are weird, they think the same of Christianity.
 
 [01:31:52] Art Bell:  
 Indeed.

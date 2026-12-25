@@ -215,7 +215,7 @@ It could withstand a force of about three hundred and fifty pounds.
 Okay.
 
 [00:14:04] Richard C. Hoagland:  
-In other words, it could, if you unspooled all twelve miles on the Earth and dangled it from a 747, under one gravity, it could have maintained its own weight and then some, with a good margin.
+In other words, it could, if you unspooled all 12 miles on the Earth and dangled it from a 747, under one gravity, it could have maintained its own weight and then some, with a good margin.
 
 [00:14:14] Art Bell:  
 That's strong.

@@ -3209,7 +3209,7 @@ Great. Took me about three hours again to get through to you tonight.
 Well, I'm glad you made it.
 
 [03:17:28] Caller 40 (Kathy):  
-Great. Listen, you caught my attention about oh, what was it about forty minutes ago when you were talking to the trucker about some story about putting a, was it down a hole?
+Great. Listen, you caught my attention about oh, what was it about 40 minutes ago when you were talking to the trucker about some story about putting a, was it down a hole?
 
 [03:17:42] Art Bell:  
 Oh, the microphone down the hole.

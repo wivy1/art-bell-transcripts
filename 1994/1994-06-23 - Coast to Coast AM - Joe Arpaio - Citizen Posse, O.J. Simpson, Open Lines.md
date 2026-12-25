@@ -178,7 +178,7 @@ I made a mistake when I ran for office. I said the sheriff should be an appointe
 Uh-huh. So you're very pleased that you're an elected official, and what about running again, Sheriff?
 
 [00:12:50] Joe Arpaio:  
-I'm going to. I plan on running in, what, two and a half years. People say I'm campaigning. I'm politic, and I just got elected. And I put up a thousand people in tents right down the street from here. I did away with smoking, movies, television. Everybody gets a haircut. They go to work. No more coffee. I can go on and on.
+I'm going to. I plan on running in, what, two and a half years. People say I'm campaigning. I'm politic, and I just got elected. And I put up 1,000 people in tents right down the street from here. I did away with smoking, movies, television. Everybody gets a haircut. They go to work. No more coffee. I can go on and on.
 
 [00:13:10] Art Bell:  
 Yeah, what is it? What is this, Sheriff, about the tents that you've got set up out there in 110-degree weather? I know it's very hot. We're in Nevada. It's about 110, 115 here every day now, too. What have you got out in the desert? What have you done?
@@ -489,7 +489,7 @@ I believe that jail should be punishment. I believe, you know, it's nice to have
 Have they got- Well, describe the conditions in the tents to me. For example, do they- No television? I take-
 
 [00:28:30] Joe Arpaio:  
-No, we have twenty in the tents. Same thing as a military. They are military tents, double bunking, and it's like the army. I have an American flag right smack in the center of the tents, and I'm going to start a boot camp if I can get some money in two months, and I'll have a hundred people in the tents in the boot camp.
+No, we have twenty in the tents. Same thing as a military. They are military tents, double bunking, and it's like the army. I have an American flag right smack in the center of the tents, and I'm going to start a boot camp if I can get some money in two months, and I'll have 100 people in the tents in the boot camp.
 
 [00:28:52] Art Bell:  
 Wow. Um, is- fairly austere conditions. I heard there were some swamp coolers, but no air conditioning. Is that right?

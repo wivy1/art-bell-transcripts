@@ -668,7 +668,7 @@ Well, you know, they'll be the last to notice that, really.
 But what they will notice is pressure.
 
 [01:04:27] James Redfield:  
-Yeah, it's pressure. You know, is ten thousand people on a petition in their state. They, you know, I've done some lobbying lately, and to a person, what the staff of these politicians will tell you, and the politicians themselves, is that hardly anybody writes, and hardly anybody emails. And when they get ten people in their district that's worried about one particular issue, they take notice.
+Yeah, it's pressure. You know, is 10,000 people on a petition in their state. They, you know, I've done some lobbying lately, and to a person, what the staff of these politicians will tell you, and the politicians themselves, is that hardly anybody writes, and hardly anybody emails. And when they get 10 people in their district that's worried about one particular issue, they take notice.
 
 [01:04:59] Art Bell:  
 It's true,
@@ -1403,7 +1403,7 @@ It's now
 Again. Here's Art.
 
 [02:20:39] Art Bell:  
-Thank you. It certainly is. Is what I was going to say. Interrupting my announcer as usual. Brilliant, huh? Good morning, everybody. Listen, with regard to the studio cam, I've got three cameras here that will take pictures of me about every thirty seconds. Sometimes I turn them off. You know, instead of sitting in front of a camera for five hours, every now and then I turn them off, you know, and for a little privacy, for whatever you imagine I might want to have privacy for. Most of the time, though, I leave them on, so I'll try and leave them on more, and I'll turn them on again here in a moment. But every now and then I get email when I turn them off. My God, my mailbox fills up with, "Well, your camera's not updating." Well, that means I've turned it off. Occasionally, I do that. Anyway, welcome back. We're in open lines. Anything you want to talk about? Fair game. East of the Rockies, you're on the air. Good morning.
+Thank you. It certainly is. Is what I was going to say. Interrupting my announcer as usual. Brilliant, huh? Good morning, everybody. Listen, with regard to the studio cam, I've got three cameras here that will take pictures of me about every 30 seconds. Sometimes I turn them off. You know, instead of sitting in front of a camera for five hours, every now and then I turn them off, you know, and for a little privacy, for whatever you imagine I might want to have privacy for. Most of the time, though, I leave them on, so I'll try and leave them on more, and I'll turn them on again here in a moment. But every now and then I get email when I turn them off. My God, my mailbox fills up with, "Well, your camera's not updating." Well, that means I've turned it off. Occasionally, I do that. Anyway, welcome back. We're in open lines. Anything you want to talk about? Fair game. East of the Rockies, you're on the air. Good morning.
 
 [02:21:40] Caller 13 (George):  
 Yes. Hello. My name is George.

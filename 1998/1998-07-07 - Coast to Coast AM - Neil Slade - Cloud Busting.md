@@ -110,7 +110,7 @@ Oh, it's very cool. Maybe not by Regina, Saskatchewan standards, but by a hundre
 And I wouldn't even know. We don't even learn that in school anymore. What do you?
 
 [00:15:47] Art Bell:  
-Well, I just said centigrade. You weren't listening. I said forty-one, forty-two degrees centigrade. So I got forty-one, forty-two.
+Well, I just said centigrade. You weren't listening. I said 41, 42 degrees centigrade. So I got forty-one, forty-two.
 
 [00:15:54] Caller 2:  
 I've got in there before, not for a few years ago, but.
@@ -1877,7 +1877,7 @@ As you play around with your frontal lobes, you kind of make a game out of what 
 Okay.
 
 [02:09:47] Neil Slade:  
-And in the northeast corner, I drew a little heart because we're doing this with compassion and with love, okay. And I colored it in with a little red pen. And then I put a cloud over that area of the state, and I wrote in the words for left brain: ten inch rain, ten inches of rain, because I read in the paper that's how much rain they need to put out the fires.
+And in the northeast corner, I drew a little heart because we're doing this with compassion and with love, okay. And I colored it in with a little red pen. And then I put a cloud over that area of the state, and I wrote in the words for left brain: 10 inch rain, 10 inches of rain, because I read in the paper that's how much rain they need to put out the fires.
 
 [02:10:12] Art Bell:  
 Okay.
@@ -2489,7 +2489,7 @@ Yeah. Well, you know, Lingo's Brain Lab was about. You ever go to Black Hawk?
 Yeah, I used to work up there.
 
 [02:51:36] Neil Slade:  
-Yeah. Well, Lingo's Brain Lab was located about ten miles outside of Black Hawk, but at ten thousand feet altitude, so he was. So the brain lab was pretty close to a, right in between Golden and Black Hawk there.
+Yeah. Well, Lingo's Brain Lab was located about 10 miles outside of Black Hawk, but at ten thousand feet altitude, so he was. So the brain lab was pretty close to a, right in between Golden and Black Hawk there.
 
 [02:51:54] Caller 19 (Kevin):  
 Wow, that's interesting. Right next door to me. Yeah. But all right, I've been listening to you for about two weeks and I can't stop. I've been out every night listening to you.
@@ -3017,7 +3017,7 @@ Well, you know,
 A lot of fun.
 
 [03:17:32] Neil Slade:  
-No, I had never done that before. And on the video that I made, I noticed there was kind of there was an area on the left side of the viewfinder. And I say I even say it on the video, and I say, I've never done this before, but I heard you can do it. I'm going to try to make clouds move up and appear on the left side of the video. Now the clouds were just perfectly stationary. Fifteen seconds later, a big cloud bank just goes whoosh, just like somebody pushes up with their hand and fills in the left side.
+No, I had never done that before. And on the video that I made, I noticed there was kind of there was an area on the left side of the viewfinder. And I say I even say it on the video, and I say, I've never done this before, but I heard you can do it. I'm going to try to make clouds move up and appear on the left side of the video. Now the clouds were just perfectly stationary. 15 seconds later, a big cloud bank just goes whoosh, just like somebody pushes up with their hand and fills in the left side.
 
 [03:17:59] Caller 25 (Mary):  
 No, you got what, AVI files?

@@ -419,7 +419,7 @@ Well, there are two possibilities. One more likely than the other. The first is 
 Yes, that's true.
 
 [01:05:44] Art Bell:  
-Now, if it hit water, something five miles wide, what would happen? Say it came down in the middle of the Pacific.
+Now, if it hit water, something 5 miles wide, what would happen? Say it came down in the middle of the Pacific.
 
 [01:05:52] Tom Van Flandern:  
 Well, it would still churn up a lot of debris into the atmosphere because the oceans itself are barely five miles thick in places. But of course, the principal thing is going to do is cause a huge tidal wave to sweep over the coastal regions of all the continents.
@@ -575,7 +575,7 @@ Space, space ark.
 Yeah, you possibly can plant and animal to preserve as much of what you have as possible, and you're going to set off on a voyage of indefinite duration across the cosmos and try to start again in this new world.
 
 [01:28:37] Art Bell:  
-Well, it wouldn't have been an unreasonable voyage. I believe it's thought that we can go to Mars in what about eighteen months?
+Well, it wouldn't have been an unreasonable voyage. I believe it's thought that we can go to Mars in what about 18 months?
 
 [01:28:44] Tom Van Flandern:  
 That's right, with our technology now.

@@ -184,7 +184,7 @@ Now we've got an update: the Mysteries of Atlantis Revisited. There have been
 Yes.
 
 [00:17:09] Edgar Evans Cayce:  
-When he gave the readings, this was before radiocarbon dating, and many of the statements he made back in the '20s and '30s, when many of them were given, sounded ridiculous because the ideas of geology and archaeology were quite different then than they are now. And when he said that man had been in North America 10,000 years ago or 20,000 years ago, and in South America even longer, that the poles had shifted in the past, you know, all kind of things like that. Well, it sounded ridiculous. But now with radiocarbon dates of 17,500 in Pennsylvania, 20,000 in California, 35,000 in South America, it's turning out that man was in the places that Edgar Cayce said he was at the time he said he was. So it kind of stands to reason that if you know statements like that were true, well he made the statement one time, Art, that the Nile River used to flow west into the Atlantic. That was sixty years ago, and of course there wasn't any way to prove whether the Nile River flowed into the Atlantic or not.
+When he gave the readings, this was before radiocarbon dating, and many of the statements he made back in the '20s and '30s, when many of them were given, sounded ridiculous because the ideas of geology and archaeology were quite different then than they are now. And when he said that man had been in North America 10,000 years ago or 20,000 years ago, and in South America even longer, that the poles had shifted in the past, you know, all kind of things like that. Well, it sounded ridiculous. But now with radiocarbon dates of 17,500 in Pennsylvania, 20,000 in California, 35,000 in South America, it's turning out that man was in the places that Edgar Cayce said he was at the time he said he was. So it kind of stands to reason that if you know statements like that were true, well he made the statement one time, Art, that the Nile River used to flow west into the Atlantic. That was 60 years ago, and of course there wasn't any way to prove whether the Nile River flowed into the Atlantic or not.
 
 [00:18:16] Art Bell:  
 Right.
@@ -235,7 +235,7 @@ That we can change.
 And that's the. I think it's a hopeful statement rather than something that's inevitable. But he did mention these things that had happened in the past, and when the scientific evidence turns up for a pole shift in the past when scientific turns up evidence for climatic changes in the past at the times he said they were, and men being in the earth at the times he said they were, and the fact that man had been in the earth instead of a few hundred thousand years, millions of years.
 
 [00:22:45] Art Bell:  
-Mr. Cayce, we're going through all these things now. We're at a break point. So hold on, relax. You've got a good ten minutes. We'll be right back to you. Edgar E. Cayce, the son of Edgar Cayce, is my guest. I'm Art Bell, and this is Coast to Coast AM.
+Mr. Cayce, we're going through all these things now. We're at a break point. So hold on, relax. You've got a good 10 minutes. We'll be right back to you. Edgar E. Cayce, the son of Edgar Cayce, is my guest. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:23:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
@@ -418,7 +418,7 @@ I don't have any psychic ability. The only thing I can remember, I had a dream o
 What has it been like? You're now 80. What has it been like, sir, living with what your father was all these years? It surely has changed your life and shaped and affected your life completely.
 
 [00:37:33] Edgar Evans Cayce:  
-Well, I think it does. I mean, he suggested, for example, where I should go to school. He even said, you know, you could get a scholarship. Said go to Duke and study engineering. He said, now I graduated from a little high school that had twenty-eight people in its graduating class in Virginia Beach, and the chance of getting a scholarship from a small school looked like but chances of a snowball in hell. But I was valedictorian of the class, but I was still that's a small school, and I put in for a scholarship and I got it. So he was right about that.
+Well, I think it does. I mean, he suggested, for example, where I should go to school. He even said, you know, you could get a scholarship. Said go to Duke and study engineering. He said, now I graduated from a little high school that had 28 people in its graduating class in Virginia Beach, and the chance of getting a scholarship from a small school looked like but chances of a snowball in hell. But I was valedictorian of the class, but I was still that's a small school, and I put in for a scholarship and I got it. So he was right about that.
 
 [00:38:07] Art Bell:  
 And then you proceeded.

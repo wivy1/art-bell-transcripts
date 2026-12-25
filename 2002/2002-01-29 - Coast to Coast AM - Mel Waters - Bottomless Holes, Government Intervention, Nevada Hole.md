@@ -2054,7 +2054,7 @@ Wow.
 Wide,
 
 [01:39:42] Art Bell:  
-Nine feet in diameter.
+9 feet in diameter.
 
 [01:39:44] Mel Waters:  
 Nine feet in diameter. This one had a metal collar around it.
@@ -2192,7 +2192,7 @@ All right, Mel has confirmed one thing for us. We found the image on the TerraSe
 Two feet high.
 
 [01:46:54] Art Bell:  
-Two feet high. And two feet wide, and the hole is nine feet in diameter. And as far as you can see, the metal continues down. This is no geographic hole. This is no volcano vent. Or if it is, it's been modified by somebody.
+2 feet high. And 2 feet wide, and the hole is 9 feet in diameter. And as far as you can see, the metal continues down. This is no geographic hole. This is no volcano vent. Or if it is, it's been modified by somebody.
 
 [01:47:12] Mel Waters:  
 Well, if it's been modified, it's been modified. I'm going to say long before the technology that we know of today.

@@ -821,7 +821,7 @@ It's interesting. Western science today, when we define life, we do it using ele
 Sure.
 
 [01:11:56] Gregg Braden:  
-That we can use. It appears that ancient traditions, Art, did precisely the same thing five thousand years ago. They described our world through words, and they had very precise numbers linked to the letters of the alphabets and the words. What has happened is over five thousand years, the words changed, but the numbers never changed.
+That we can use. It appears that ancient traditions, Art, did precisely the same thing 5,000 years ago. They described our world through words, and they had very precise numbers linked to the letters of the alphabets and the words. What has happened is over 5,000 years, the words changed, but the numbers never changed.
 
 [01:12:17] Art Bell:  
 Right.
@@ -1337,7 +1337,7 @@ All right, you have or know something about a discovery of an advanced civilizat
 Oh, you're reading my mind.
 
 [01:57:23] Art Bell:  
-In northern no, I'm not. I'm reading it from the paper in northern India that appears to have been destroyed by technology over five thousand years ago. You were earlier talking about the possibility of our destroying ourselves, and clearly we're rapidly with the nanotechnology and biotechnology. All the rest of it. Forgetting the nuclear aspect for a moment, we have, we certainly could destroy ourselves. And you're saying that you know of a civilization that did.
+In northern no, I'm not. I'm reading it from the paper in northern India that appears to have been destroyed by technology over 5,000 years ago. You were earlier talking about the possibility of our destroying ourselves, and clearly we're rapidly with the nanotechnology and biotechnology. All the rest of it. Forgetting the nuclear aspect for a moment, we have, we certainly could destroy ourselves. And you're saying that you know of a civilization that did.
 
 [01:57:56] Gregg Braden:  
 Well, you know, it's not just me that knows it, Art. When you go into the cultures of these countries where they're finding this evidence, they know it. They talk about all the time. We simply in the West, here in North America, in Western Europe, simply don't acknowledge these discoveries.
@@ -1913,7 +1913,7 @@ Well, the two very big, broad questions.
 Yes.
 
 [02:47:02] Gregg Braden:  
-The I'm wondering if we can combine the two of them together. The idea of marrying science and spirituality-they are two information systems, and again, I'm looking at this from a scientific perspective, and looking at it as a unifying principle without the cultural implications. I'm I am agreeing, acknowledging those cultural implications are there. For me, the focus is a focus of peace. We find ourselves in a world today where peace is a strategic imperative. It's no longer a nice philosophical concept. We've got to find a way to become greater than our differences. We need a something a unifying principle that excludes no one to do that. Spirituality is an information system that has been around for at least eight thousand years, and it is a very complete information system that uses a different language. Science, Western science, is only about four hundred years old. It's good. It simply is incomplete. When we marry those two kinds of information together, it yields a wisdom greater than either one do individually. And I think it behooves us to do that. I believe that that is the ultimate wisdom of where we're going with it.
+The I'm wondering if we can combine the two of them together. The idea of marrying science and spirituality-they are two information systems, and again, I'm looking at this from a scientific perspective, and looking at it as a unifying principle without the cultural implications. I'm I am agreeing, acknowledging those cultural implications are there. For me, the focus is a focus of peace. We find ourselves in a world today where peace is a strategic imperative. It's no longer a nice philosophical concept. We've got to find a way to become greater than our differences. We need a something a unifying principle that excludes no one to do that. Spirituality is an information system that has been around for at least 8,000 years, and it is a very complete information system that uses a different language. Science, Western science, is only about four hundred years old. It's good. It simply is incomplete. When we marry those two kinds of information together, it yields a wisdom greater than either one do individually. And I think it behooves us to do that. I believe that that is the ultimate wisdom of where we're going with it.
 
 [02:48:19] Art Bell:  
 How were you struck by that article, The God Gene?

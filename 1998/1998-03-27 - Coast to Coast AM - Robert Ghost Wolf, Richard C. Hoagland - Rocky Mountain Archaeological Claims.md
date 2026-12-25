@@ -397,7 +397,7 @@ Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-12
 Good morning, everybody. I'm getting the same reaction across the board. Here's a faxer: "Dear Art, after some difficulty getting to the site, I've seen the pictures in caps. Oh my God! Guess I'm no different than everyone else. I can't get over it." And on and on and on and on. That's kind of reaction I'm getting from people. So you're about to find out what it is, and we're not going to keep you waiting any longer. Robert Ghost Wolf, back in a moment. Once again, Robert Ghost Wolf. Robert, all right. Describe please what you have found. Okay, and do so as though you cannot see the photographs because only a certain number of people with computers.
 
 [00:49:45] Robert Ghost Wolf:  
-I have a partial solution for that. If I can take like thirty seconds, and then we don't have to go through it later.
+I have a partial solution for that. If I can take like 30 seconds, and then we don't have to go through it later.
 
 [00:49:53] Art Bell:  
 Absolutely,
@@ -673,7 +673,7 @@ And that's why, if they want it, they can get the photographs from me, and they 
 Okay.
 
 [01:17:51] Robert Ghost Wolf:  
-Which we'll get to later. Yeah, we'll get that. You can see here the height of a tree, which is obviously full grown pine trees, and as you're looking at them, you can sort of determine. Well, that's a tree. It must be like fifteen, twenty feet tall. So obviously, it's about the size of the Sphinx's eye jaw. You can determine what the height is.
+Which we'll get to later. Yeah, we'll get that. You can see here the height of a tree, which is obviously full grown pine trees, and as you're looking at them, you can sort of determine. Well, that's a tree. It must be like 15, 20 feet tall. So obviously, it's about the size of the Sphinx's eye jaw. You can determine what the height is.
 
 [01:18:11] Art Bell:  
 And you would ask,
@@ -1327,7 +1327,7 @@ And apparently at another site.
 And, well, yeah, you're going to find more than one, I'm sure of it. The second thing is keep up the good work there, Robert. I really really believe that it's going to do some good. Third thing, I have some supposition. You wonder why it would have kangaroos and the such at the in the petroglyphs, and I kind of almost connect this. You said that you've broken Bible code to a certain extent. I'm wondering back in early Old Testament, they discussed the Tower of Babel and how God or thundered all the races and split them apart, basically making sure that all knowledge was kind of those twelve tribes. Yes, was kind of forgot. And it almost makes you wonder whether that could be something that would be tied into this. And I just was wondering your thoughts of how you might want.
 
 [02:19:55] Robert Ghost Wolf:  
-I believe it's entirely possible. The situation here, though, is that kangaroos didn't speak a language, and what we're dealing with is geophysical reality. Kangaroos aren't here. No, they're not. Kangaroos here. How could there possibly be? So what we're dealing with is an animal, and if we study some of the animal species throughout history that we have recorded of the species that are in Australia. They have some very unique creatures there that are specific to that area only. So to see that here, plus the didgeridoo, I don't have any record of that being a commonly known Native American instrument. As a matter of fact, I've never heard of it until the past ten years being played in any connection with Native American music. It is not an instrument indigenous to the Turtle Island here.
+I believe it's entirely possible. The situation here, though, is that kangaroos didn't speak a language, and what we're dealing with is geophysical reality. Kangaroos aren't here. No, they're not. Kangaroos here. How could there possibly be? So what we're dealing with is an animal, and if we study some of the animal species throughout history that we have recorded of the species that are in Australia. They have some very unique creatures there that are specific to that area only. So to see that here, plus the didgeridoo, I don't have any record of that being a commonly known Native American instrument. As a matter of fact, I've never heard of it until the past 10 years being played in any connection with Native American music. It is not an instrument indigenous to the Turtle Island here.
 
 [02:20:51] Art Bell:  
 All right, Wildcard Line, you're on the air with Robert Ghost Wolf. Hello.

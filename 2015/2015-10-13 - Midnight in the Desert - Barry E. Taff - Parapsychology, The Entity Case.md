@@ -1064,7 +1064,7 @@ Yes, I was.
 Oh!
 
 [01:50:27] Barry E. Taff:  
-Adrian, then I've known you for more than forty years.
+Adrian, then I've known you for more than 40 years.
 
 [01:50:30] Caller 7 (Adrian Vance):  
 Yes, right. Yeah,

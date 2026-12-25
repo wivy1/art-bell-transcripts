@@ -101,7 +101,7 @@ Well, hi. One thing I wanted to there are two little quick things here. One was 
 Right.
 
 [00:21:12] Caller 2:  
-Would you pay more money to fly in an airplane if the security if you would you if the security was tighter, would you pay more money? And I sat down. I thought to myself, I just flew out to Los Angeles not long ago, and on a seven fifty seven, there's close to three hundred people on the plane, and each of them, I would say on average, I paid a lot more than that because I bought my ticket at the last.
+Would you pay more money to fly in an airplane if the security if you would you if the security was tighter, would you pay more money? And I sat down. I thought to myself, I just flew out to Los Angeles not long ago, and on a seven fifty seven, there's close to 300 people on the plane, and each of them, I would say on average, I paid a lot more than that because I bought my ticket at the last.
 
 [00:21:34] Art Bell:  
 Isn't that really almost a dumb question? I mean, what would the alternative be? No, no, actually, I'd rather have less security and pay less. I don't care if there's a bomb on my plane. I mean, you know, it's just just
@@ -476,7 +476,7 @@ Well, the fastest ones are capable of incredible, apparently instantaneous accel
 Wow!
 
 [00:46:03] Stan Deyo:  
-I I have friends who have clocked them in their F/A-18s down here. I have pilots that feed me information from their their data on board, and it's rather spooky. I mean, you think you're in an F-18, F/A-18 that you're you know pretty much kingpin in your airspace, but you lock onto one of these babies and say, "Hey, there it is." Let's go get it, and your wingman and you go zeroing in on it with your flare pods on it, and as soon as your your targeting computer locks onto it. The thing just goes straight up, not sideways. Straight up, hundred thousand feet in eleven seconds. Well, that's that's fairly impressive. When you pack your bags and go home.
+I I have friends who have clocked them in their F/A-18s down here. I have pilots that feed me information from their their data on board, and it's rather spooky. I mean, you think you're in an F-18, F/A-18 that you're you know pretty much kingpin in your airspace, but you lock onto one of these babies and say, "Hey, there it is." Let's go get it, and your wingman and you go zeroing in on it with your flare pods on it, and as soon as your your targeting computer locks onto it. The thing just goes straight up, not sideways. Straight up, hundred thousand feet in 11 seconds. Well, that's that's fairly impressive. When you pack your bags and go home.
 
 [00:46:39] Art Bell:  
 That's right. All right, let's go back to the lines. First time caller line. You're on the air with Stan Deyo in Perth, Australia. Hello.
@@ -661,7 +661,7 @@ Yeah, yeah. We would freeze over and just go into into a you know an ice cube st
 So
 
 [00:55:17] Stan Deyo:  
-We have to have the sunlight. What I'm trying to get to is this: there is growing concern, very much so, about the stability of the output of our sun. It is increasing. It is a variable energy output star now. It's been upgraded. Now we are reasonably certain from ancient writings and from Nostradamus as well that there will be a time when we see a double sun, whether it be from cloud occlusion or dust or smoke, or whether it actually be the sun itself, the phase state changing, where we have a core that's brighter than the outer shell and it looks like to. I don't know. We do know that the energy is picking up from the sun, and this could very well increase our global warming. We think it has already, and cause tremendous weather storms. Now you know for a fact that we've had a 10% increase in natural disasters over the last twelve months. And if you look at your weather right now across the United States, the tornadoes, the rainstorms, the hailstorms, this is not normal. We're having a lot more than we normally get.
+We have to have the sunlight. What I'm trying to get to is this: there is growing concern, very much so, about the stability of the output of our sun. It is increasing. It is a variable energy output star now. It's been upgraded. Now we are reasonably certain from ancient writings and from Nostradamus as well that there will be a time when we see a double sun, whether it be from cloud occlusion or dust or smoke, or whether it actually be the sun itself, the phase state changing, where we have a core that's brighter than the outer shell and it looks like to. I don't know. We do know that the energy is picking up from the sun, and this could very well increase our global warming. We think it has already, and cause tremendous weather storms. Now you know for a fact that we've had a 10% increase in natural disasters over the last 12 months. And if you look at your weather right now across the United States, the tornadoes, the rainstorms, the hailstorms, this is not normal. We're having a lot more than we normally get.
 
 [00:56:18] Art Bell:  
 That certainly is true with respect to the United States. Now you're in Australia, so maybe you can tell us: is this a worldwide phenomenon, as you would imagine it would be, or is it?
@@ -889,7 +889,7 @@ Because I'm I'm
 There every day. I noticed that.
 
 [01:14:05] Stan Deyo:  
-The temperatures we normally see on the naval charts are about plus or minus three degrees C, or a maximum spread of about six degrees centigrade.
+The temperatures we normally see on the naval charts are about plus or minus 3 degrees C, or a maximum spread of about 6 degrees centigrade.
 
 [01:14:14] Caller 12:  
 Right.
@@ -913,7 +913,7 @@ Well, the Everglades, you know, that's overland, really, sort of, and I can only
 Right?
 
 [01:14:55] Stan Deyo:  
-There is a thermal temperature increase there of three degrees centigrade up, and it's over an area about oh gosh, what to compare it to? Anyway, it it's on the southern tip there, right? Equal to about the area of the southern tip. But if you go up toward close to where you're going to join the mainland,
+There is a thermal temperature increase there of 3 degrees centigrade up, and it's over an area about oh gosh, what to compare it to? Anyway, it it's on the southern tip there, right? Equal to about the area of the southern tip. But if you go up toward close to where you're going to join the mainland,
 
 [01:15:20] Caller 12:  
 Huh.
@@ -931,7 +931,7 @@ It's that so?
 Yeah,
 
 [01:15:37] Stan Deyo:  
-You know how how much temperature are you talking about? Are we talking like ten degrees or?
+You know how how much temperature are you talking about? Are we talking like 10 degrees or?
 
 [01:15:42] Caller 12:  
 Well, I haven't measured it, and I don't know anyone who has, but it's something you can feel. You can even feel it on your face as you're canoeing through areas.
@@ -1239,7 +1239,7 @@ Oh yeah. Look on if you get onto my web page and go to the naval feeds for wave 
 Yes.
 
 [01:31:13] Stan Deyo:  
-You will see that they will get up to something like twelve meters, or like what's it? About thirty-six foot wave heights in the center of these storms where the low pressure is.
+You will see that they will get up to something like 12 meters, or like what's it? About 36 foot wave heights in the center of these storms where the low pressure is.
 
 [01:31:21] Art Bell:  
 Heavens!
@@ -1509,10 +1509,10 @@ So it's almost a fasting thing. All right. Well, listen. Thank you very much for
 Hello, Art. I just want to say first that you have a nice web page, and I'd like to know if Stan knows how big the UFO that they say they have is.
 
 [01:45:10] Stan Deyo:  
-The ones that I've seen were probably-I'm just estimating by laying bodies across it-one, two, three-probably about thirty feet in diameter or so. But that's not saying they weren't bigger or smaller. That's just the ones I've seen.
+The ones that I've seen were probably-I'm just estimating by laying bodies across it-one, two, three-probably about 30 feet in diameter or so. But that's not saying they weren't bigger or smaller. That's just the ones I've seen.
 
 [01:45:25] Art Bell:  
-About thirty feet.
+About 30 feet.
 
 [01:45:27] Stan Deyo:  
 Yep.
@@ -1785,10 +1785,10 @@ Yeah, that's exactly what it is.
 Now, where do you live?
 
 [01:55:08] Caller 26:  
-I live in Nāʻālehu, which is the southernmost community in the USA, and it's a just about twenty miles southeast of actually Pāhala, which is about a town about twelve miles north of us. So it
+I live in Nāʻālehu, which is the southernmost community in the USA, and it's a just about 20 miles southeast of actually Pāhala, which is about a town about 12 miles north of us. So it
 
 [01:55:28] Art Bell:  
-Says twenty miles.
+Says 20 miles.
 
 [01:55:29] Stan Deyo:  
 Where?
@@ -2367,7 +2367,7 @@ You'll probably have a few people there then.
 Well, maybe it'd be nice. I I hope I'm in an area where I can see him. I'm sure I will be because I'll have to go from one place to another. I'm sure. I hear it's a big airport.
 
 [02:25:35] Caller 36 (Mike):  
-Oh yeah, about two miles or more of concourse there.
+Oh yeah, about 2 miles or more of concourse there.
 
 [02:25:38] Art Bell:  
 Oh man. All right, my friend. Thank you. Okay. Bye. Take care of that, St. Louis, west of the Rockies. You're on the air. Hi.
@@ -2865,7 +2865,7 @@ They're the two pub guys. Yeah.
 Right.
 
 [02:42:07] Art Bell:  
-And and then the one at Stonehenge. You know, that's ten acres. It's over ten acres.
+And and then the one at Stonehenge. You know, that's 10 acres. It's over 10 acres.
 
 [02:42:14] Caller 43:  
 Wow.

@@ -1773,7 +1773,7 @@ I think the best bet would probably be to try to divert it. There's an argument 
 And do we have the technology to accomplish that now?
 
 [02:04:00] William R. Alschuler:  
-That's a good question. I suppose for something that's a mile in diameter, we might. For ten miles in diameter, I'm not so sure. Depends again on how much warning we've got and just what its path is.
+That's a good question. I suppose for something that's a mile in diameter, we might. For 10 miles in diameter, I'm not so sure. Depends again on how much warning we've got and just what its path is.
 
 [02:04:13] Art Bell:  
 That would have a fair amount of mass and energy.

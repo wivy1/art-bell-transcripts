@@ -62,7 +62,7 @@ The Kurds are a symbol. Right now, I don't think Saddam Hussein constitutes any 
 I mean, but here it says a clear and present danger posed by Baghdad to other Gulf states. Now, what am I missing here? You're saying there is no clear and present danger, and we're saying that's why we're doing this.
 
 [00:14:31] Andrew Killgore:  
-Well, I think clear and present danger is a phrase that's in legal cases that just it's just a phrase. I don't see how it's clear, and I don't see how it's present. Frankly, but nevertheless, it just may be that the administration selected a phrase that it's hard to back up. But nevertheless, the administration. had to act, given all the circumstances. The French, I think, have noted what we have done. That's about the level of their support.
+Well, I think clear and present danger is a phrase that's in legal cases that just it's just a phrase. I don't see how it's clear, and I don't see how it's present. Frankly, but nevertheless, it just may be that the administration selected a phrase that it's hard to back up. But nevertheless, the administration had to act, given all the circumstances. The French, I think, have noted what we have done. That's about the level of their support.
 
 [00:15:09] Art Bell:  
 That's about well. Well, look, when we struck at Iraq in the Gulf War, our mission-you know-you always want a mission-was clear: to force Iraq to leave Kuwait.
@@ -302,7 +302,7 @@ And
 Then that then that could conceivably become. I I sort of doubt it.
 
 [00:37:33] Art Bell:  
-Well, now the the new border of the no fly zone at the thirty third comes within about thirty miles of Baghdad.
+Well, now the the new border of the no fly zone at the thirty third comes within about 30 miles of Baghdad.
 
 [00:37:41] Andrew Killgore:  
 Is that right? That far north?

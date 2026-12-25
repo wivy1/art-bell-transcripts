@@ -47,7 +47,7 @@ Well, I'll recap real briefly what I saw today.
 Fire away.
 
 [00:07:50] Dick Allgire:  
-265-foot research vessel, about seven miles off the coast of the Big Island. The boat is called the Cory Chouest. My question is, Navy boats are not Navy boats, gray.
+265-foot research vessel, about 7 miles off the coast of the Big Island. The boat is called the Cory Chouest. My question is, Navy boats are not Navy boats, gray.
 
 [00:08:03] Art Bell:  
 Usually.
@@ -59,7 +59,7 @@ This boat was a civilian boat. It was bright orange and white. It's a civilian r
 Okay, well that's passive. They're not-
 
 [00:08:35] Dick Allgire:  
-That's passive. Now, directly below the boat, they have a hole in the middle of the boat, and we went and watched this. They call it, I believe, the moon hole or something. Three hundred feet down, they have huge speakers that came. I'm six feet tall, and they came up to about my waist.
+That's passive. Now, directly below the boat, they have a hole in the middle of the boat, and we went and watched this. They call it, I believe, the moon hole or something. Three hundred feet down, they have huge speakers that came. I'm 6 feet tall, and they came up to about my waist.
 
 [00:08:53] Art Bell:  
 Oh.
@@ -95,7 +95,7 @@ They invited us out. Yes, the Navy took us out. They said here they took us out 
 And so you did that?
 
 [00:11:10] Dick Allgire:  
-Yes, yes, we did that. Do you want me to? I have my report that played on our six o'clock news. It starts up about ten seconds into it. I hit the record button on my VCR a little bit late, but I'll say that this is copyright material, and you have to give courtesy to KITV News, ABC affiliate, Hearst-Argyle TV in Honolulu, Hawaii.
+Yes, yes, we did that. Do you want me to? I have my report that played on our six o'clock news. It starts up about 10 seconds into it. I hit the record button on my VCR a little bit late, but I'll say that this is copyright material, and you have to give courtesy to KITV News, ABC affiliate, Hearst-Argyle TV in Honolulu, Hawaii.
 
 [00:11:34] Art Bell:  
 Having said that, fire away.
@@ -110,7 +110,7 @@ All right. Well, that's a good balance. We'll get to hear from everybody involve
 Yeah. Here we go.
 
 [00:12:10] Dick Allgire (recording):  
-Cory Chouest sits about seven miles off Puako on the Big Island. Welcome to the ultimate whale watching vessel.
+Cory Chouest sits about 7 miles off Puako on the Big Island. Welcome to the ultimate whale watching vessel.
 
 [00:12:18] Unknown Speaker 1 (recording):  
 I got a blow, humpback, single whale.
@@ -284,7 +284,7 @@ They pull it off the shelf and there it is.
 They use it.
 
 [00:31:13] Peter Davenport:  
-But that was one of the first reports we received, and he had these things going all over the sky, and we had no-I had no idea at that time that within about seventy-two hours, another theory was going to start surfacing with regard to the alleged, and at this stage, Art, it is only alleged. I say only because it appears, if it's true, that we are dealing with the U.S. Navy and specifically a submarine, the Silent Service. And you never learn anything from those guys and gals,
+But that was one of the first reports we received, and he had these things going all over the sky, and we had no-I had no idea at that time that within about 72 hours, another theory was going to start surfacing with regard to the alleged, and at this stage, Art, it is only alleged. I say only because it appears, if it's true, that we are dealing with the U.S. Navy and specifically a submarine, the Silent Service. And you never learn anything from those guys and gals,
 
 [00:31:48] Art Bell:  
 Of course, for good reason, I guess. However, I did have a sonar operator on here, and you're about to say they fired a couple of ICBMs, right?
@@ -365,7 +365,7 @@ And the second one continued at the same direction, same speed, and that's what 
 Yeah.
 
 [00:36:22] Danny Racine (recording):  
-And then the other one kept moving, kept moving for about fifteen seconds, and that one did the same exact turn and left the same exact-
+And then the other one kept moving, kept moving for about 15 seconds, and that one did the same exact turn and left the same exact-
 
 [00:36:33] Peter Davenport:  
 So he is describing Danny Racine in Vero Beach, Florida.
@@ -770,7 +770,7 @@ Yeah. Okay. I need to turn my TV up. It's on my VCR here, Seinfeld. Okay, here i
 All right, fire away.
 
 [01:09:46] Dick Allgire (recording):  
-Cory Chouest sits about seven miles off Puako on the Big Island. Welcome to the ultimate whale watching vessel.
+Cory Chouest sits about 7 miles off Puako on the Big Island. Welcome to the ultimate whale watching vessel.
 
 [01:09:52] Unknown Speaker 1 (recording):  
 I got a blow, humpback, single whale.

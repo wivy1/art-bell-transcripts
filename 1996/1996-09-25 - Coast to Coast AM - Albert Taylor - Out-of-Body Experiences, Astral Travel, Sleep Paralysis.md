@@ -316,7 +316,7 @@ No, no, it has you know, and see, this is what a lot of people don't know is tha
 Yeah, but Al, a lot of people also die in their sleep.
 
 [00:34:17] Albert Taylor:  
-That's true. That's true. But everybody has an out of body experience. But you know, I mean, if you take a hundred people at night and a hundred people come back to the room, there's very few chances of anybody being dead at that time. I mean, everybody experiences, but only a few remember it. And what I've done with my classes and my techniques is I've increased it to about 60%. So all you're doing is remembering what you do normally at night, and it's very-it's a very natural. It's not something new that you're stepping into a new area. It's just becoming aware of something you already do.
+That's true. That's true. But everybody has an out of body experience. But you know, I mean, if you take 100 people at night and 100 people come back to the room, there's very few chances of anybody being dead at that time. I mean, everybody experiences, but only a few remember it. And what I've done with my classes and my techniques is I've increased it to about 60%. So all you're doing is remembering what you do normally at night, and it's very-it's a very natural. It's not something new that you're stepping into a new area. It's just becoming aware of something you already do.
 
 [00:34:51] Art Bell:  
 All right. When I-
@@ -469,7 +469,7 @@ When I started doing it and proving it to myself, then and testing it out, becau
 I understand you were in the hard sciences. I mean, here's a guy who was in NASA working with NASA and SDI and all the rest of that.
 
 [00:42:37] Albert Taylor:  
-Exactly, and I've had a secret clearance for the last twenty years.
+Exactly, and I've had a secret clearance for the last 20 years.
 
 [00:42:39] Art Bell:  
 I know you actually. It says here performed development engineering on top secret programs like the F one seventeen stealth.
@@ -1480,7 +1480,7 @@ See, that to me doesn't sound like the paralysis that I'm talking about. This is
 All right, here's a young lady in Los Angeles who wants to know. She says, "Ask Albert about the possible meaning of that loud shrieking sound that usually occurs in my head during this sleep paralysis. What is that sound?"
 
 [02:35:28] Albert Taylor:  
-Okay, if it's a loud shrieking sound, it generally it manifests in a high pitch sound, or a roaring of the wind, or a roaring sound, or a water sound, or a musical note, or the buzzing. And this is what's interesting, and a lot, and it goes into a lot of detail, is that when you achieve that altered state or disconnect from the physical, you are very aware of people's thoughts. And if you think about, if every, if you had a hundred people in a room and they were all talking at the same time, it would be this horrific noise that you would not be able to understand, and a lot of times Robert Monroe, I think he called it the inband noise. A lot of times you hear thoughts. I mean, and it can be incredible and loud. That I think that's pretty much possibly what the person may be experiencing.
+Okay, if it's a loud shrieking sound, it generally it manifests in a high pitch sound, or a roaring of the wind, or a roaring sound, or a water sound, or a musical note, or the buzzing. And this is what's interesting, and a lot, and it goes into a lot of detail, is that when you achieve that altered state or disconnect from the physical, you are very aware of people's thoughts. And if you think about, if every, if you had 100 people in a room and they were all talking at the same time, it would be this horrific noise that you would not be able to understand, and a lot of times Robert Monroe, I think he called it the inband noise. A lot of times you hear thoughts. I mean, and it can be incredible and loud. That I think that's pretty much possibly what the person may be experiencing.
 
 [02:36:21] Art Bell:  
 All right, West of the Rockies, you're on the air with Al Taylor. Hi.
@@ -2095,7 +2095,7 @@ And a pleasure to speak with you, and a pleasure to meet you, Al.
 Great.
 
 [03:20:21] Caller 10 (Don):  
-Thank you. I have a question. I had an out of body experience about ten years ago, and I did it intentionally after reading Robert Monroe's book. And
+Thank you. I have a question. I had an out of body experience about 10 years ago, and I did it intentionally after reading Robert Monroe's book. And
 
 [03:20:32] Caller 10 (Don):  
 Well, I tried for about a year to have one, and you fall asleep 99% of the time.
@@ -2161,7 +2161,7 @@ That makes perfectly good sense to me, Art. That's what it sounds like to me.
 All right, Al, stay right where you are. Al Taylor is my guest. We're talking about OBEs and sleep paralysis.
 
 [03:28:58] Art Bell:  
-And this is an alert for those of you who like to see really interesting things. In about the next 20 minutes, within the next 20 minutes, depending on where you are, the space shuttle is going to re-enter. And at about this time in the morning, it's a hell of a view. Now I don't know what parts of the country are going to get the best view of it, but within the next twenty minutes, the shuttle is going to come screaming back. And on occasion, you can see this wonderful long orange streak as the shuttle flies across the horizon. Sometimes, if you're close enough, you'll hear a gigantic boom. But this is the shuttle warning about the next twenty minutes. Within the next twenty minutes, you should probably begin looking about now.
+And this is an alert for those of you who like to see really interesting things. In about the next 20 minutes, within the next 20 minutes, depending on where you are, the space shuttle is going to re-enter. And at about this time in the morning, it's a hell of a view. Now I don't know what parts of the country are going to get the best view of it, but within the next 20 minutes, the shuttle is going to come screaming back. And on occasion, you can see this wonderful long orange streak as the shuttle flies across the horizon. Sometimes, if you're close enough, you'll hear a gigantic boom. But this is the shuttle warning about the next twenty minutes. Within the next twenty minutes, you should probably begin looking about now.
 
 [03:33:46] Art Bell:  
 Dear Art, I send you this message because I love you. Many babies die in their crib because of early O B E, the medical term for its crib death. My cousin died in his sleep. He always talked about a strange death-like feeling trying to take him in his sleep. This led him to the occult. He told us one day he's going to give in to the feeling and leave his body. He's now dead. He died in his sleep.

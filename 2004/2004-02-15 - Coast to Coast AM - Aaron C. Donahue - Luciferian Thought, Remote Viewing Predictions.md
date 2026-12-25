@@ -572,7 +572,7 @@ Okay. A couple of things. The first one, I'm just curious if anybody else out th
 Low crows.
 
 [00:41:16] Caller 10:  
-Low crows, like three feet overhead.
+Low crows, like 3 feet overhead.
 
 [00:41:18] Art Bell:  
 Oh, three feet!

@@ -144,7 +144,7 @@ Seven one two nine five. That's 702-727-1295. First time callers can reach Art B
 My guest is Dr. William Pierce, author of the Turner Diaries, and he'll be back in just a moment. Fascinating. All right, back now to Dr. Pierce in West Virginia. Where are you are you in West Virginia, anyway?
 
 [00:18:47] William Pierce:  
-I'm near Hillsboro. Actually, I live on the top of a mountain, about four miles north west of Hillsboro. That's in the east central part of the state.
+I'm near Hillsboro. Actually, I live on the top of a mountain, about 4 miles north west of Hillsboro. That's in the east central part of the state.
 
 [00:18:57] Art Bell:  
 An easily defensible location.

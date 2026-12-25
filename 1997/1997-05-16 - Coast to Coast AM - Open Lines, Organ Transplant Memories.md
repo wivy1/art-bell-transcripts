@@ -319,7 +319,7 @@ I'm in Hondo. My name's Steve.
 Hondo, Hondo, what?
 
 [00:31:07] Caller 5 (Steve):  
-Ah, we're about forty miles west of San Antonio.
+Ah, we're about 40 miles west of San Antonio.
 
 [00:31:11] Art Bell:  
 Oh, okay.
@@ -2007,7 +2007,7 @@ And it took a little bit of a bend, and then it it stopped. And when it stopped,
 No shooting star.
 
 [02:04:28] Caller 26 (John):  
-Then I looked closer, and it had red, green, and blue lights in a triangular shape, and I thought, well, it's a twinkling star. But the longer that I drove, I was about forty miles west of Nashville. How I drove, I got closer to it.
+Then I looked closer, and it had red, green, and blue lights in a triangular shape, and I thought, well, it's a twinkling star. But the longer that I drove, I was about 40 miles west of Nashville. How I drove, I got closer to it.
 
 [02:04:45] Art Bell:  
 Okay, that's what I'm asking. Stop. Pause for a minute. How high would you estimate it to be if you had to guess?
@@ -2411,7 +2411,7 @@ I'm glad you don't. Now, now that I have you, and it's the first time I've been 
 I know.
 
 [02:25:35] Caller 29 (Amos):  
-But my background is in medicine and science, and in history. In the last fifteen years,
+But my background is in medicine and science, and in history. In the last 15 years,
 
 [02:25:43] Art Bell:  
 Yes,
@@ -3077,10 +3077,10 @@ Of course.
 I was the guy that called you about the the hose reel. Remember trying to reel up the fishing line.
 
 [02:50:43] Art Bell:  
-Ah, the eighty thousand feet. Yeah,
+Ah, the 80,000 feet. Yeah,
 
 [02:50:46] Caller 34 (Joe):  
-Eighty thousand feet of monofilament. Told you put it on a garden hose reel.
+80,000 feet of monofilament. Told you put it on a garden hose reel.
 
 [02:50:50] Art Bell:  
 Yeah.

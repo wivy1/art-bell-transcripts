@@ -497,7 +497,7 @@ Very fortunate.
 Yes. Do remote viewers ever have problems like that, Ed?
 
 [00:44:57] Ed Dames:  
-We have to turn our attention to a target for about forty-five minutes, and we've got to be focused before we realize we have either a problem or a solution on our hands.
+We have to turn our attention to a target for about 45 minutes, and we've got to be focused before we realize we have either a problem or a solution on our hands.
 
 [00:45:07] Art Bell:  
 Uh huh. So you could be sitting there focusing on gas canisters in Iraq when your wife walks in and says, "Guess what? It's our anniversary."
@@ -533,7 +533,7 @@ Well, we owe a good deal of that to our editor William Guzeki at Ultravision. He
 You're absolutely correct. The production values are utterly superior. So my congratulations to everybody involved. And there was a glitch, a time problem with getting the tape out, but the tape has now mainly gone out. I think to everybody who ordered from you, and any other lagging orders, or people who didn't get it, should contact you, and they will get it. Correct?
 
 [00:48:53] Ed Dames:  
-That's correct. Anybody that we have not called or faxed, and that's about two thousand people. The reason we had to do that was because we had to pull the plug on our original distributor, who we found less than scrupulous. We cannot work with someone we can't trust.
+That's correct. Anybody that we have not called or faxed, and that's about 2,000 people. The reason we had to do that was because we had to pull the plug on our original distributor, who we found less than scrupulous. We cannot work with someone we can't trust.
 
 [00:49:11] Art Bell:  
 And so all of that took time, and then finally you had to start even filling the orders and eating some of what was not sent out by somebody else. And so anyway, that all that baloney aside, the tapes thankfully are out, and they are incredible. And so let's begin at the beginning. Give us, as usual, I always have to ask for it because there's a lot of new listeners out there.

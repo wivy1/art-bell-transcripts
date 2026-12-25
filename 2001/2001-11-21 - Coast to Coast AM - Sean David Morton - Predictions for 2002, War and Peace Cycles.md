@@ -629,7 +629,7 @@ That I got to tell you, I was going to send you an email last week, but I just f
 Yes.
 
 [00:38:29] Caller 9:  
-Okay. So I ran in and got my binoculars. This is coming down north and north to south, and there were three airplanes, but swept wing craft. Okay, three of them. As they got closer, I could see them. They were up maybe a mile, maybe five thousand feet. I did not hear any jet engine sounds.
+Okay. So I ran in and got my binoculars. This is coming down north and north to south, and there were three airplanes, but swept wing craft. Okay, three of them. As they got closer, I could see them. They were up maybe a mile, maybe 5,000 feet. I did not hear any jet engine sounds.
 
 [00:38:50] Art Bell:  
 Mm-hmm.
@@ -1583,7 +1583,7 @@ It's shocking. That's just. Well, it's jammed the planet slightly off its axis, 
 I have, yes.
 
 [01:57:49] Sean David Morton:  
-When you go down there, you come out through that hole where you have to sort of hunch down and crawl on your hands and knees for about fifty yards or so.
+When you go down there, you come out through that hole where you have to sort of hunch down and crawl on your hands and knees for about 50 yards or so.
 
 [01:57:54] Art Bell:  
 Right.

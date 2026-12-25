@@ -616,7 +616,7 @@ Roughly, yes. I would have to say that is roughly correct.
 Oh, Mr. Ecker, let me give you our position here at NASA. We would like nothing better than to find extraterrestrial life. In fact, our funding and our ability to go back to the moon would be solidified in about two seconds flat if we had such evidence. So we'd bring it before the American people and before Congress and the President immediately to give the space program a shot in the arm. Why would you think we wouldn't do that?
 
 [01:03:43] Don Ecker:  
-Well, Mister NASA person, you know when I went to Vietnam the first time, I lost interest about fifteen minutes after I got there. But yet I ended up spending 26 months in Southeast Asia, regardless of the fact that I and millions of other people lost interest in going there. However, in 1972, after Apollo 17, NASA had another mission ready to go with the rockets already built, ready to be set on the launch pad. The astronauts trained. The mission paid for.
+Well, Mister NASA person, you know when I went to Vietnam the first time, I lost interest about 15 minutes after I got there. But yet I ended up spending 26 months in Southeast Asia, regardless of the fact that I and millions of other people lost interest in going there. However, in 1972, after Apollo 17, NASA had another mission ready to go with the rockets already built, ready to be set on the launch pad. The astronauts trained. The mission paid for.
 
 [01:04:16] Art Bell:  
 Yes.
@@ -1262,7 +1262,7 @@ Well, you know, I think that there's a lot of people who think that we've wasted
 Oh, the last- that's another good question. All right, what? Why would the Department of Defense send a satellite to the moon after we had been there and declared it uninteresting? If that's why we haven't been back for thirty years,
 
 [02:07:23] Caller 1 (Bob):  
-You know, I thought about that as you were talking about it, and I'm thinking, what is there that somebody else, like another nation, like maybe the USSR, like Russia, could have done over the past thirty years that might have affected or might have involved the moon that maybe we didn't know all about. Maybe over the last ten years we learned more about it.
+You know, I thought about that as you were talking about it, and I'm thinking, what is there that somebody else, like another nation, like maybe the USSR, like Russia, could have done over the past 30 years that might have affected or might have involved the moon that maybe we didn't know all about. Maybe over the last 10 years we learned more about it.
 
 [02:07:42] Don Ecker:  
 Well, let me address that, Bob. This nation, the American government, has in geosynchronous orbit, covering the entire spans of the globe, a series of satellites called the DSP-1. Okay. Mm-hmm. That satellite continuously scans all parts of the globe, looking for, among other things, ICBM launches. It can detect everything from optical light to X-rays. I don't know if you recall, back in the late 1970s or right around 1980, there was some speculation that South Africa set off an atomic device.
@@ -1304,7 +1304,7 @@ Well, you know that is very interesting to me because Japanese don't have the sa
 Do you know what's so hard for me in looking at all of this is that with all the goings on and everything that we see from day to day, I say somewhere there is the smoking gun. In fact, there should be hundreds or thousands of smoking guns. You can watch America's Funniest Home Videos and you pick up little pieces of things that nobody ever would have thought that somebody could have caught on tape. But because there's so much information gathering and we get so close, but we never get all the way there.
 
 [02:10:31] Don Ecker:  
-There is, and it's been broadcast for a good ten plus years. Don't lose sight of all the television programs in the last ten years that made this subject a mainstay, programs like Hard Copy, programs like A Current Affair, programs like Unsolved Mysteries, and the bottom line is, the second you put UFO on the label, it's basically consigned to the round file by the mainstream media. You know, back in 1989, my very first public appearance on this subject was on Larry King Live in connection with the sightings that were taking place in the USSR in the city of Voronezh. Okay?
+There is, and it's been broadcast for a good ten plus years. Don't lose sight of all the television programs in the last 10 years that made this subject a mainstay, programs like Hard Copy, programs like A Current Affair, programs like Unsolved Mysteries, and the bottom line is, the second you put UFO on the label, it's basically consigned to the round file by the mainstream media. You know, back in 1989, my very first public appearance on this subject was on Larry King Live in connection with the sightings that were taking place in the USSR in the city of Voronezh. Okay?
 
 [02:11:20] Art Bell:  
 Yes.
@@ -1403,7 +1403,7 @@ Hi there.
 Hi, I have a question. Has anyone ever mentioned anything to you about volcanic activity on the moon?
 
 [02:22:00] Don Ecker:  
-Oh yeah, that's something that actually I at the beginning of the program I mentioned a NASA technical report two seven seven that details over four hundred years of lunar anomalies as reported by professional astronomers all over the globe. For years, there have been astronomers reporting glowings on the moon. There are a number of craters, particularly that have been prominent craters like Aristarchus, craters like Plato, Mare Crisium, where these things have been observed, and that has been the official explanation in a number of these cases that it was volcanic activity. But then, on the other hand, you have NASA geologists saying that basically the moon is geologically a dead body.
+Oh yeah, that's something that actually I at the beginning of the program I mentioned a NASA technical report two seven seven that details over 400 years of lunar anomalies as reported by professional astronomers all over the globe. For years, there have been astronomers reporting glowings on the moon. There are a number of craters, particularly that have been prominent craters like Aristarchus, craters like Plato, Mare Crisium, where these things have been observed, and that has been the official explanation in a number of these cases that it was volcanic activity. But then, on the other hand, you have NASA geologists saying that basically the moon is geologically a dead body.
 
 [02:22:54] Caller 3 (Julia):  
 I don't, I don't believe that at all. My husband and I in the ’80s used to go out every night, especially in the winter when the sky was clear, and look at the planets and the moon. And one night we were out there, and I let him set it up because I was in the house freezing. And he comes running in the house, come out here, you've got to see this. And I went out, and there was an arch. The only way I can describe it is like the St. Louis Arch, and it was spiraled, coming out of about two o'clock on the moon. On as you're looking at it, and it went. Full moon. It was a full moon, yes. And it went around to the back, and you could see sky through it.
@@ -1433,7 +1433,7 @@ Well, even if this was completely a natural process, wouldn't it make sense that
 You would think so, but maybe they're afraid of the you know you can't tell what's going to happen. Like that was there all of a sudden and it was gone, and maybe there's something up there. There's a they're afraid of. And
 
 [02:25:02] Don Ecker:  
-well, believe me, this this is not this is not unusual because, like I said, it's been documented for well over four hundred years.
+well, believe me, this this is not this is not unusual because, like I said, it's been documented for well over 400 years.
 
 [02:25:10] Caller 3 (Julia):  
 Well, Art, you know your UFO that you've seen the big triangle.

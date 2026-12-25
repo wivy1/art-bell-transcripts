@@ -1498,7 +1498,7 @@ Okay, what is the people like toll-free numbers? What is it?
 Okay, I've got 866-607-8439, and there they can order what?
 
 [02:15:34] Edward A. Dames:  
-They can order the Learn RV DVD set. It's the one of a kind, the best the best RV instruction in the industry. I started the industry twenty years ago. So these are a set of DVDs that teach you all the fundamentals from the ground up, and then all of your questions are answered in my classroom online. All that training is free, and including the advanced training, it's one-on-one instruction, and it's near real time. I have seven professionals in there as well as myself.
+They can order the Learn RV DVD set. It's the one of a kind, the best the best RV instruction in the industry. I started the industry 20 years ago. So these are a set of DVDs that teach you all the fundamentals from the ground up, and then all of your questions are answered in my classroom online. All that training is free, and including the advanced training, it's one-on-one instruction, and it's near real time. I have seven professionals in there as well as myself.
 
 [02:16:05] Art Bell:  
 All right, let's go to the phones. Had a lot of people with questions. First-time caller line, you're on the air with Major Ed Dames. Morning.

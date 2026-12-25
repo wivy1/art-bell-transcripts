@@ -1448,7 +1448,7 @@ Yes.
 And well, now that's interesting. What's going on economically in Alaska? That's so good. I mean, I know they've got, of course, the pipeline, but that's old news. What's sustaining the Alaskan economy in such a way?
 
 [01:57:07] Joseph Meyer:  
-Well, as you know, they're very rich in natural resources, and fishing has certainly been one of their premier industries. Naturally, after that debacle with that Exxon Valdez, I mean, the fisheries have never come back, and it's been well over ten years that that spill happened, and they've really damaged that environment beyond, I think, what anyone could have believed.
+Well, as you know, they're very rich in natural resources, and fishing has certainly been one of their premier industries. Naturally, after that debacle with that Exxon Valdez, I mean, the fisheries have never come back, and it's been well over 10 years that that spill happened, and they've really damaged that environment beyond, I think, what anyone could have believed.
 
 [01:57:32] Art Bell:  
 Mm-hmm. So, at any rate, though, Alaska still seems to be doing fairly well, according to bankruptcy records.

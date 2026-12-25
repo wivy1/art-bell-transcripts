@@ -278,7 +278,7 @@ Which is going to change the whole picture of health, and sometime in the near f
 Yeah, we could certainly begin replicating things in essence.
 
 [00:29:53] Robert Anton Wilson:  
-Yeah, you could build the whole rainforest back up in about forty eight hours. Everything that's been destroyed can be put back in about forty-eight hours with nanotechnology.
+Yeah, you could build the whole rainforest back up in about forty eight hours. Everything that's been destroyed can be put back in about 48 hours with nanotechnology.
 
 [00:30:04] Art Bell:  
 Optimistic.
@@ -2593,7 +2593,7 @@ I'm going to say it was an orange light.
 Okay.
 
 [02:59:50] Caller 29 (Chris):  
-It was hovering, probably about five feet from the ground, and
+It was hovering, probably about 5 feet from the ground, and
 
 [02:59:56] Art Bell:  
 Large.
@@ -2623,7 +2623,7 @@ The northern lights are in the sky.
 Yeah.
 
 [03:00:21] Caller 29 (Chris):  
-They're not hovering five feet off the ground.
+They're not hovering 5 feet off the ground.
 
 [03:00:23] Art Bell:  
 That's a fact. All right. What did it do?

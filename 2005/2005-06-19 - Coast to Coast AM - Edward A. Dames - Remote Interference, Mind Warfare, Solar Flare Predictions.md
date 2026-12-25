@@ -304,7 +304,7 @@ I know exactly how that feels. How long did you have this particular cat?
 15 years.
 
 [00:25:17] Caller 5 (Cindy):  
-I had one four years ago that I'd had for eighteen years, and it was the longest I'd ever had any particular cat. And she and I went through some really heavy stuff together. She was around when my husband passed away, and my dad, and a lot of my family members.
+I had one four years ago that I'd had for 18 years, and it was the longest I'd ever had any particular cat. And she and I went through some really heavy stuff together. She was around when my husband passed away, and my dad, and a lot of my family members.
 
 [00:25:36] Art Bell:  
 Is there any doubt in your mind that that cat had a soul?

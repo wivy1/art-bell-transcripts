@@ -233,7 +233,7 @@ From the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art
 Back now to scientist and author Gregg Braden. Welcome back, Gregg.
 
 [00:20:39] Gregg Braden:  
-It's a pleasure to be back, Art. I have to say that was the fastest twenty minutes of discussion I think we've had in a long time. By very quickly.
+It's a pleasure to be back, Art. I have to say that was the fastest 20 minutes of discussion I think we've had in a long time. By very quickly.
 
 [00:20:47] Art Bell:  
 Yes. Well, it's. I think it's at the very root of everything else that we talk about. I mean, we can discuss the evidence for past civilizations, and I think there's damn good evidence. We can discuss the fact that they may have left artifacts on the moon. They might have had space travel. Might have had genetic altering capabilities. We could discuss the possibility of extraterrestrial visitors who have tampered with our genetics, or may even be our creators for all we know. But whatever we're talking about, the Hall of Records, you name it, it all comes down to the same thing: is society prepared to accept this knowledge without toppling?
@@ -1660,7 +1660,7 @@ What I believe is that several times in recorded human history, reference beings
 Carefully crafted, and
 
 [02:02:30] Gregg Braden:  
-And I believe that that in our recent memory, two thousand years ago, that man was one of those one of the most recent that showed us the great possibilities of what it truly means to be human.
+And I believe that that in our recent memory, 2,000 years ago, that man was one of those one of the most recent that showed us the great possibilities of what it truly means to be human.
 
 [02:02:41] Art Bell:  
 Indeed, so. And you referred earlier to Jesus Christ as a reference being, and that is exactly why I asked that question. Now, part two.

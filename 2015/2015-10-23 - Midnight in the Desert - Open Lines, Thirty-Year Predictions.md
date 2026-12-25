@@ -1348,7 +1348,7 @@ Yeah, you got it right the first time, Art. How you doing?
 Just fine. How are you?
 
 [01:22:32] Caller 17 (Lino):  
-Man, I haven't spoken to you in over twenty years, buddy. Man, this is great.
+Man, I haven't spoken to you in over 20 years, buddy. Man, this is great.
 
 [01:22:36] Art Bell:  
 Yeah, that's it. Remind me, twenty years, huh?
@@ -1914,7 +1914,7 @@ Well, yeah, I mean, there would be things to be worked through, but I'll tell yo
 I mean, wouldn't, sir? Wouldn't a trailer for a new John Wayne movie be a little creepy?
 
 [01:43:37] Caller 23:  
-Well, I mean, I'm not disagreeing with you there. I'm just saying that I think the film industry is going to be looking into doing things like that, and I think they've already have. They've used Laurence Olivier in a movie about ten years ago as the main villain in Sky Captain and the World of Tomorrow, but I don't know if you've seen that. But
+Well, I mean, I'm not disagreeing with you there. I'm just saying that I think the film industry is going to be looking into doing things like that, and I think they've already have. They've used Laurence Olivier in a movie about 10 years ago as the main villain in Sky Captain and the World of Tomorrow, but I don't know if you've seen that. But
 
 [01:43:57] Art Bell:  
 I do see where you're going. It's interesting.
@@ -2516,7 +2516,7 @@ No, no, not where. How much power do you run?
 Oh, hundred, one hundred thousand watts is what we run out of our transmitter.
 
 [02:20:09] Art Bell:  
-One hundred thousand watts. And you, all right, and you carry our show five nights a week, right?
+100,000 watts. And you, all right, and you carry our show five nights a week, right?
 
 [02:20:18] Caller 35:  
 Sure, five nights a week. I am in here in the studio running your show, making sure everything's running good.

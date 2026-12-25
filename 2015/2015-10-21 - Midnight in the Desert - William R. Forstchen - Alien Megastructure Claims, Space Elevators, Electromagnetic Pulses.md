@@ -1487,7 +1487,7 @@ What, the 500 mile club?
 Yes, no, I was onto the bigger things, but yes, yeah, that too. All right, caller. Anything else?
 
 [02:08:15] Caller 6 (George):  
-No, just wanted to make sure that you could, you know, hop off before going twenty-two thousand miles.
+No, just wanted to make sure that you could, you know, hop off before going 22,000 miles.
 
 [02:08:21] William R. Forstchen:  
 Sure.

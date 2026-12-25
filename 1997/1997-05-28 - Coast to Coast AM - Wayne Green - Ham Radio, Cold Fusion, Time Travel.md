@@ -860,7 +860,7 @@ Yes. What they discovered in the secrets of your cells is that if you take some 
 You're kidding.
 
 [00:56:12] Wayne Green:  
-Nope. I you remember the Secret Life of Plants twenty years ago?
+Nope. I you remember the Secret Life of Plants 20 years ago?
 
 [00:56:18] Art Bell:  
 Yes.
@@ -3407,7 +3407,7 @@ Right.
 But I understand that's going to be a real shocker, so it'll be next week, David.
 
 [03:02:39] Wayne Green:  
-Well, René makes a such an ironclad case scientifically, you know, for instance, that there is no way that human beings can live outside of the Van Allen belt without about six feet of lead protection, and they didn't have that. And he's got the facts and figures.
+Well, René makes a such an ironclad case scientifically, you know, for instance, that there is no way that human beings can live outside of the Van Allen belt without about 6 feet of lead protection, and they didn't have that. And he's got the facts and figures.
 
 [03:03:00] Art Bell:  
 All right. Well, I still think it's bunk, but you know, I'll read the book.

@@ -206,7 +206,7 @@ Not very well. The problem we're facing out here in the southwest is we've got a
 I know.
 
 [00:09:23] Robert O. Dean:  
-And not only is there a lot of pot and drugs moving, but you know I worry about those forty pound suitcases. But we're doing the best we can.
+And not only is there a lot of pot and drugs moving, but you know I worry about those 40 pound suitcases. But we're doing the best we can.
 
 [00:09:31] Art Bell:  
 Jeez, you know.
@@ -496,7 +496,7 @@ None.
 You don't hold out any little part of you that says maybe I was fed disinformation, maybe the documents were BS, maybe the photographs were hoaxed up.
 
 [00:22:27] Robert O. Dean:  
-Well, from the very beginning, I was a little bit skeptical. I've always been that way. I was trained to be a skeptic. But Art, I've spent over thirty years at this, close to forty now, and I've looked at so damn much evidence, both in the military and out, and the evidence that I also was able to collect when I worked with FEMA. And the evidence for me is beyond a doubt. I have no more doubts about the reality of it. My big problem is that I'm worried about our constitutional system in this country.
+Well, from the very beginning, I was a little bit skeptical. I've always been that way. I was trained to be a skeptic. But Art, I've spent over 30 years at this, close to forty now, and I've looked at so damn much evidence, both in the military and out, and the evidence that I also was able to collect when I worked with FEMA. And the evidence for me is beyond a doubt. I have no more doubts about the reality of it. My big problem is that I'm worried about our constitutional system in this country.
 
 [00:22:59] Art Bell:  
 Well, if it's true, we damn well ought to be worried about it.
@@ -910,7 +910,7 @@ I'm sixty-nine.
 You sure don't sound it.
 
 [00:46:04] Robert O. Dean:  
-Well, there are days when I feel it. And I'll tell you this: I've seen things, I've been places, and I've lived a lot in the last sixty-nine years. I've become cynical, and I've become depressed, and I've become discouraged. But there is a part of me that refuses to give up on the human spirit. There is a part of me that refuses to give up on the fact that I think the human race will make it. I think that we're not alone, and we've never been alone.
+Well, there are days when I feel it. And I'll tell you this: I've seen things, I've been places, and I've lived a lot in the last 69 years. I've become cynical, and I've become depressed, and I've become discouraged. But there is a part of me that refuses to give up on the human spirit. There is a part of me that refuses to give up on the fact that I think the human race will make it. I think that we're not alone, and we've never been alone.
 
 [00:46:33] Art Bell:  
 Created us?
@@ -922,7 +922,7 @@ Well, yes. I think they had a hand in it. Yes. I touch upon that in one of my vi
 Yes.
 
 [00:46:48] Robert O. Dean:  
-Has got one hell of a story to tell. I met privately with him in the last sixty days. I've met with Ed Mitchell and Zecharia Sitchin and Phil Corso. And all in all, Art, I am convinced that we have a chance to make it. That if we can pull ourselves up, learn to live with each other, get away from this savagery and this bloodletting, for God's sake, that we've been involved in, I think we can make it.
+Has got one hell of a story to tell. I met privately with him in the last 60 days. I've met with Ed Mitchell and Zecharia Sitchin and Phil Corso. And all in all, Art, I am convinced that we have a chance to make it. That if we can pull ourselves up, learn to live with each other, get away from this savagery and this bloodletting, for God's sake, that we've been involved in, I think we can make it.
 
 [00:47:16] Art Bell:  
 I've interviewed all of them. You know the people of this type.
@@ -2577,7 +2577,7 @@ And that when is that available?
 It's 24 hours.
 
 [02:26:46] Art Bell:  
-Twenty-four hours.
+24 hours.
 
 [02:26:47] Robert O. Dean:  
 Yeah.

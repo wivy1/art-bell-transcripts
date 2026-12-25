@@ -469,7 +469,7 @@ Yeah. In other words, they did initial testing and they did spectrograph, they d
 Right.
 
 [00:48:28] Art Bell:  
-What they call 1100 aluminum in the industry. Now the size is six millimeters by six millimeters by one millimeter thick. If it's 1100 aluminum, it should weigh exactly 97 milligrams.
+What they call 1100 aluminum in the industry. Now the size is 6 millimeters by 6 millimeters by one millimeter thick. If it's 1100 aluminum, it should weigh exactly 97 milligrams.
 
 [00:48:44] Caller 10:  
 Right.
@@ -2747,7 +2747,7 @@ Okay, hello.
 That's better. Go ahead.
 
 [02:36:59] Caller 44:  
-Okay, I believe that this all took place about forty years ago.
+Okay, I believe that this all took place about 40 years ago.
 
 [02:37:03] Art Bell:  
 What did?

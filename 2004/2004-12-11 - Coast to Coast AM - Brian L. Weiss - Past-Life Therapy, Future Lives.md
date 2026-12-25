@@ -735,7 +735,7 @@ Because it was effective, no matter what you might think it was versus what they
 Exactly, it really works. It's kind of like psychoanalysis. You go back with the patient. They're in a very relaxed state, except the arena is expanded. So instead of stopping at infancy or birth, we go back into in utero experiences and into past lives, and of course, in addition to being healing, now there are so many validated cases that it was very hard for the psychiatric boards to refute the clinical improvement and also the validation cases. So they just let it go to the side.
 
 [01:01:05] Art Bell:  
-Doctor, if you were to take a hundred people off the street, have permission to attempt to look for past lives, how many would you guess would be successful?
+Doctor, if you were to take 100 people off the street, have permission to attempt to look for past lives, how many would you guess would be successful?
 
 [01:01:16] Brian L. Weiss:  
 Well, when I do these big workshops, and not even one at a time, but all together, because hypnosis is, of course, can be done with the eyes closed and they're listening to my voice. About two-thirds will have a past life experience the first time.

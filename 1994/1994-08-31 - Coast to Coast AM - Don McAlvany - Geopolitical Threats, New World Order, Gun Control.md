@@ -720,7 +720,7 @@ Right.
 [01:24:44] Don McAlvany:  
 Then they put in Al Gore. Al Gore is just as dangerous, maybe more so. He looks better. He's not as immoral. He doesn't have as much moral baggage and so forth with him. I don't think he's probably ever killed anybody.
 
-By the way, the body count is over thirty in Arkansas now. Anybody who got too close is dead. It's like the Kennedy assassinations. The people who knew too much before you knew it. In a year, there was fifty people dead. Well, I understand the body count in Arkansas for people who know too much about what the Clintonistas are up to is over thirty.
+By the way, the body count is over thirty in Arkansas now. Anybody who got too close is dead. It's like the Kennedy assassinations. The people who knew too much before you knew it. In a year, there was 50 people dead. Well, I understand the body count in Arkansas for people who know too much about what the Clintonistas are up to is over thirty.
 
 Well, you know, because Al Gore doesn't have those kinds of problems. He's like George Bush. Establishment owns him. He's a New Ager. He's a he's a he's a New World Order man. He's a radical environmentalist. But he's like Bush. He looks fairly clean.
 

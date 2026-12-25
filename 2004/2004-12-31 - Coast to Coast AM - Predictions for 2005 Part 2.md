@@ -10,7 +10,7 @@ Now I want to make note, and I don't normally do this, but once again, we're goi
 
 What we will do is finish up our predictions. And before we even begin, it's pretty important to note the following: number 29, which had received a bonk. No, no, no. Let's go back to number 24, that had received a bonk. It said something really major was going to happen of an earthquake nature. Well, that goes from a bonk to a gigantic ding. Number 29 predicted a huge wave in California, and I'm not going to certainly convert that to a ding because it was specific and said California. But I do want to note that they said a huge wave, and then I'm only up to telling you about prediction number 54. I think is where we will begin, but I want to skip ahead. In my predictions for the year 2004, number 93, whoever you are out there, I just wrote in bold, big letters the word tsunami. Number - somebody a year ago just called me up and made such an impression on me. They just had me write down the word tsunami in capital letters. That would be number 93, and that's somebody hitting it, obviously straight on the head. But I will review these beginning with number 54, which is where we left off some time ago.
 
-By the way, I want to thank George Noory, who is off tonight, and in fact will be off next week. A much-needed and earned vacation for George. So I will help you usher in the new year. You will help me usher in the new year. What we've got coming up is your opportunity to register by number a prediction for the year 2005. Already upon many of us, and racing across the U.S. right now. So tonight will be your last opportunity to register one of these numbered predictions, which we've done for ten years now, and we're up to I think in taking predictions number 58. So the first one we get tonight is going to be number 58. Just impossible not to note the fact that somebody hit tsunami right on the head. I mean, that's all they had to say was, "Art, there's going to be a gigantic tsunami in 2004." And so there was. That needed to be noted. I don't know who you are out there, but if you recognize the fact you were the one who made this prediction, I would say we definitely want to hear from you tonight, as we continue taking predictions.
+By the way, I want to thank George Noory, who is off tonight, and in fact will be off next week. A much-needed and earned vacation for George. So I will help you usher in the new year. You will help me usher in the new year. What we've got coming up is your opportunity to register by number a prediction for the year 2005. Already upon many of us, and racing across the U.S. right now. So tonight will be your last opportunity to register one of these numbered predictions, which we've done for 10 years now, and we're up to I think in taking predictions number 58. So the first one we get tonight is going to be number 58. Just impossible not to note the fact that somebody hit tsunami right on the head. I mean, that's all they had to say was, "Art, there's going to be a gigantic tsunami in 2004." And so there was. That needed to be noted. I don't know who you are out there, but if you recognize the fact you were the one who made this prediction, I would say we definitely want to hear from you tonight, as we continue taking predictions.
 
 And there are certain rules for these predictions. Nothing too heavy. Only on-air predictions are ever recorded in this yearly event that we do. I don't take them by email. I don't take them by other phones or anything. In other words, they've got to be on the air. So there's no monkey business going on here. These are numbered, recorded, and the only ones I record are ones that you actually get on the air, and there's a million people running tape recorders out there, so they're well recorded, not just on my list. So those of you who have kept lists along with me, review that great big tsunami one. Yikes! So the fact is, regular people do have talent. They do have psychic talent. Look at all the animals. There's not one dead animal body, and do you know why that is? It's because they knew. They could feel it. They have a sixth sense for that. We still have vestiges of that sort of sense, that sixth sense. Some people have a very enhanced version of it. And with regard to the predictions we're going to take tonight, so only on-air predictions are taken, only one per customer. That's right, only one prediction.
 
@@ -837,7 +837,7 @@ Well, no, I didn't. I'm sorry.
 Okay. Well.
 
 [00:50:13] Caller 11 (Matt):  
-I've listened to you, Art, for ten years. This is my first time I've ever called in, and wow, this is awesome.
+I've listened to you, Art, for 10 years. This is my first time I've ever called in, and wow, this is awesome.
 
 [00:50:21] Art Bell:  
 Well-
@@ -1619,7 +1619,7 @@ It's off, and aloha to you, and aloha and blessings to the entire world, and may
 Indeed.
 
 [01:25:39] Caller 23 (Zena):  
-I am a professional psychic. I've been working for about twenty years now.
+I am a professional psychic. I've been working for about 20 years now.
 
 [01:25:44] Art Bell:  
 Okay.

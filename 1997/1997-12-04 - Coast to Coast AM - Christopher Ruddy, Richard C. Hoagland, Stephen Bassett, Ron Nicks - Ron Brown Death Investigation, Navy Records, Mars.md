@@ -937,7 +937,7 @@ Yes,
 Did not exist, we would never be discussing the potential of Ron Brown's murder tonight. So, to Steve, I with all good due respect to my dear friend, unless we get these documents, we're not going to have a paradigm shift. It's that simple.
 
 [02:14:35] Stephen Bassett:  
-Well, I'll tell you, Richard is not somebody I would want to debate without having at least two margaritas. And since I haven't had that luxury tonight, I won't do it. But let me let's suggest let me go back to some of the things that have transpired in the last week, which somewhat supports Richard's view here. When we had the Paradigm Research Group teleconference on, I think it was Tuesday, Steven Greer was particularly vocal about his concern about records, and one of the reasons is pretty easy, and that is that he has had, and I've said this before, but let me reiterate it again. He has met in the last, I mean, he's been meeting people for the last three, five years, but in just in the last twelve months, he has met with fairly high up members of the executive staff of the White House.
+Well, I'll tell you, Richard is not somebody I would want to debate without having at least two margaritas. And since I haven't had that luxury tonight, I won't do it. But let me let's suggest let me go back to some of the things that have transpired in the last week, which somewhat supports Richard's view here. When we had the Paradigm Research Group teleconference on, I think it was Tuesday, Steven Greer was particularly vocal about his concern about records, and one of the reasons is pretty easy, and that is that he has had, and I've said this before, but let me reiterate it again. He has met in the last, I mean, he's been meeting people for the last three, five years, but in just in the last 12 months, he has met with fairly high up members of the executive staff of the White House.
 
 [02:15:23] Art Bell:  
 Of the White House.
@@ -1108,7 +1108,7 @@ First of all, first conclusion was that there's more similarities between the st
 Define orthogonal, Ron? Huh? You must define orthogonal.
 
 [02:35:44] Ron Nicks:  
-Well, square like stacked shoeboxes or bricks. Okay. Orthogonal things at vertical, horizontal intersecting each other at ninety degrees.
+Well, square like stacked shoeboxes or bricks. Okay. Orthogonal things at vertical, horizontal intersecting each other at 90 degrees.
 
 [02:35:54] Richard C. Hoagland:  
 Rectangular.

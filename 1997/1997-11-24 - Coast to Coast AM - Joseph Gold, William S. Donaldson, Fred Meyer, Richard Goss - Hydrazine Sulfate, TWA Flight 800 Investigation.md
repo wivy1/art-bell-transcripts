@@ -689,7 +689,7 @@ Yes, and the reason the answer is yes is because of the in the northern hemisphe
 I appreciate that answer because I've heard many talkers say it was insane to imagine the center fuel tank would have been empty on that long a journey. But that certainly explains it. Would there have been some fuel in that tank?
 
 [01:28:42] William S. Donaldson:  
-Right. There was approximately they're saying now 50 to 100 gallons. You're talking about an immense tank. Its measurements are twenty feet by twenty feet by six feet tall, roughly.
+Right. There was approximately they're saying now 50 to 100 gallons. You're talking about an immense tank. Its measurements are 20 feet by 20 feet by 6 feet tall, roughly.
 
 [01:28:55] Art Bell:  
 Yes, sir.
@@ -1411,7 +1411,7 @@ Well, I can, as to the first part. That book had a large leap in logic on that m
 Yes. The book had put forth an explanation of a missile with an inactive warhead passing through the cabin.
 
 [02:45:21] William S. Donaldson:  
-I see way too much damage for that. In other words, I don't know. First of all, the hole is only about six inches in diameter.
+I see way too much damage for that. In other words, I don't know. First of all, the hole is only about 6 inches in diameter.
 
 [02:45:32] Art Bell:  
 So you don't believe that kinetic energy was involved? Or at least that is to say non-explosive.

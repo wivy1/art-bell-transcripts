@@ -607,7 +607,7 @@ That's a good point. They force the insurers here in New Jersey. You're right. N
 Yes.
 
 [00:46:38] Andrew Gause:  
-He had six feet of snow, and the people were they were knocking each other down in the supermarket trying to get the groceries off the shelves. And I and I thought to myself, this is just a little snowstorm.
+He had 6 feet of snow, and the people were they were knocking each other down in the supermarket trying to get the groceries off the shelves. And I and I thought to myself, this is just a little snowstorm.
 
 [00:46:48] Art Bell:  
 Yeah.
@@ -1180,7 +1180,7 @@ It is.
 We do it for all kinds of reasons. We're very free with money, but I just know those other nations. If we ever got in trouble, oh well, yeah, they might come bail us out, but it wouldn't be with a smile and a forgiveness. It would be. It would be a hardball game, wouldn't it?
 
 [01:20:22] Andrew Gause:  
-You're absolutely right. There would be strings attached everywhere, and you really have to consider where the United States has gone in the last forty years. You know, we've gone from being the biggest creditor nation and therefore the one less likely to be pushed around to the biggest debtor nation, and now the one most likely to be pushed around. So I think that your your assessment is correct. No one's going to give us an outstretched hand unless it's got a hammer in it.
+You're absolutely right. There would be strings attached everywhere, and you really have to consider where the United States has gone in the last 40 years. You know, we've gone from being the biggest creditor nation and therefore the one less likely to be pushed around to the biggest debtor nation, and now the one most likely to be pushed around. So I think that your your assessment is correct. No one's going to give us an outstretched hand unless it's got a hammer in it.
 
 [01:20:48] Art Bell:  
 You want to do one more hour?
@@ -1329,7 +1329,7 @@ All right, thank you very much, caller.
 Dear Art, your guest says inflation precedes collapse. What happened in 1929? The market was hitting daily new highs. Inflation low. Confidence at the time was high. I predict the haves will become the have-nots within 12 months. The parasailing beautiful people will meet reality head-on. That's a crack at me. I went parasailing, so I guess I'm a beautiful prisoner. So, how do you react to that? In other words,
 
 [01:31:23] Andrew Gause:  
-That's a pretty accurate assessment. The Roaring Twenties were named that because of all of the hot money that was created to finance World War One, and as it filtered back into the economy throughout the twenties, the similar situation to what we're looking at now. Although the reason was different, it was a war. The reason is different from the current reason, but the effect is the same. You had a lot of money going into the stock market, pushing prices ever higher, pushing real estate prices ever higher, and ultimately, that inflation was followed by a collapse, which we're all familiar with-the Great Depression. So, I think the caller is essentially right, and his timetable pretty much agrees with mine. Within the next twelve months, there will be some drastic shifts in the monetary values in the United States. Then he's right. The people that have money are the ones that will suffer the most. The average wage earner and the debtor-he's probably going to make out the best because he's going to be repaying his loan with dollars that are worth less than the ones he borrowed.
+That's a pretty accurate assessment. The Roaring Twenties were named that because of all of the hot money that was created to finance World War One, and as it filtered back into the economy throughout the twenties, the similar situation to what we're looking at now. Although the reason was different, it was a war. The reason is different from the current reason, but the effect is the same. You had a lot of money going into the stock market, pushing prices ever higher, pushing real estate prices ever higher, and ultimately, that inflation was followed by a collapse, which we're all familiar with-the Great Depression. So, I think the caller is essentially right, and his timetable pretty much agrees with mine. Within the next 12 months, there will be some drastic shifts in the monetary values in the United States. Then he's right. The people that have money are the ones that will suffer the most. The average wage earner and the debtor-he's probably going to make out the best because he's going to be repaying his loan with dollars that are worth less than the ones he borrowed.
 
 [01:32:18] Art Bell:  
 West of the Rockies, you're on the air with Andrew Gause. Where are you coming from, please?
@@ -2083,7 +2083,7 @@ Yeah,
 I would I would I I wouldn't be courted by anybody just yet. I'd say I'm sitting back here for about a month or two. We'll let a few of the you know the Iowas and New Hampshires go by, and then we'll decide who to talk to.
 
 [02:12:30] Caller 24 (Steve):  
-Well, you're sort of onto something there. You got to remember though, around here, if you get you know the number one ranking, it's really the kiss of death. It is. I mean, who was that last guy who won Iowa, and the guy before him? So, and the only reason that Dole is is so big in the polls, and I think the latest poll is slightly artificially inflated, is because Dole is from you know the the farming communities down there in Kansas, and you know our governor is big on farming. He's a farmer himself, and so is Senator Grassley, and and it just that that farming mentality of of the past sixty years. Well, we got to get our subsidies from Washington.
+Well, you're sort of onto something there. You got to remember though, around here, if you get you know the number one ranking, it's really the kiss of death. It is. I mean, who was that last guy who won Iowa, and the guy before him? So, and the only reason that Dole is is so big in the polls, and I think the latest poll is slightly artificially inflated, is because Dole is from you know the the farming communities down there in Kansas, and you know our governor is big on farming. He's a farmer himself, and so is Senator Grassley, and and it just that that farming mentality of of the past 60 years. Well, we got to get our subsidies from Washington.
 
 [02:13:19] Art Bell:  
 Yeah,

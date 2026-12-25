@@ -147,7 +147,7 @@ Oh no, I wasn't moving. Now I mean, you got to realize that I was not breathing 
 You stopped breathing for twenty eight minutes. Yeah. long before twenty eight minutes should have expired. You should have undergone brain death.
 
 [00:18:48] Dannion Brinkley:  
-Well, I would say that that may explain part of my problem. You know, they say after five minutes you have brain damage. That's right. But you know, I'll I'll accept that. You know, that might be part of my problem. But I've looked at that. But I think after twenty eight minutes, at best, you ought to be a mindless vegetable. But you see, here's the really odd thing about that. I would agree, except that that term comes from a concept that that was established like eighty years ago. Was there resuscitating people in hospitals now that have been I know dead for three hours? I know. So the really funny part about it is the the the now what is now termed dead, and when you have brain damage and when oxygen brain deprivation and sensory deprivation and those kinds of things, I'm a firm believer that in biological shutdown and biochemical shutdown, when the body goes to the place where it goes now, then I can accept a lot of the theory because I work in hospitals, I die with people.
+Well, I would say that that may explain part of my problem. You know, they say after five minutes you have brain damage. That's right. But you know, I'll I'll accept that. You know, that might be part of my problem. But I've looked at that. But I think after twenty eight minutes, at best, you ought to be a mindless vegetable. But you see, here's the really odd thing about that. I would agree, except that that term comes from a concept that that was established like 80 years ago. Was there resuscitating people in hospitals now that have been I know dead for three hours? I know. So the really funny part about it is the the the now what is now termed dead, and when you have brain damage and when oxygen brain deprivation and sensory deprivation and those kinds of things, I'm a firm believer that in biological shutdown and biochemical shutdown, when the body goes to the place where it goes now, then I can accept a lot of the theory because I work in hospitals, I die with people.
 
 [00:19:56] Unknown Speaker 1:  
 Yeah.
@@ -405,7 +405,7 @@ Yeah, this is what I see as the future, and what Michael is talking about. I saw
 Gordon said that he saw millions of people coming from California to my state, Nevada, and others. He saw a mass movement of refugees.
 
 [00:51:11] Dannion Brinkley:  
-There should be even more than that. I mean, it will be millions and millions. I mean, see, listen, remember this. Remember this, Art. In our spiritual context, when an earthquake takes takes twenty thousand people and they're gone from the face of the earth in this earthquake, it's like Mardi Gras on the spiritual side. They don't care how you got back. They glad you home.
+There should be even more than that. I mean, it will be millions and millions. I mean, see, listen, remember this. Remember this, Art. In our spiritual context, when an earthquake takes takes 20,000 people and they're gone from the face of the earth in this earthquake, it's like Mardi Gras on the spiritual side. They don't care how you got back. They glad you home.
 
 [00:51:41] Dannion Brinkley:  
 Listen to me now.
@@ -820,7 +820,7 @@ Oh, it's there now. Look at remote viewing. Look at what's happening with remote
 I mean, a lot of people think that there are many people with this knowledge, Dannion, that are through programs like Nightline and all the rest of them that are breaking now, are preparing us to receive this information.
 
 [01:34:13] Dannion Brinkley:  
-Oh, absolutely, they're doing it. I don't have any doubt about it. I'm full support that, like UFOs, and I never believed any of this kind of stuff. I never, you know, you couldn't get me. And I've been dead a couple of times, and I still didn't believe it. You know, the stuff about UFOlogies and all the mysteriologies, because when I worked in intelligence, it was so compartmentalized. Art, it was so compartmentalized that it would be sometimes ten years before I knew what I was doing when I was doing it there. I had, you know, it was need to know. I had one job. I didn't know what everybody else was doing, and there might have been thirty people there.
+Oh, absolutely, they're doing it. I don't have any doubt about it. I'm full support that, like UFOs, and I never believed any of this kind of stuff. I never, you know, you couldn't get me. And I've been dead a couple of times, and I still didn't believe it. You know, the stuff about UFOlogies and all the mysteriologies, because when I worked in intelligence, it was so compartmentalized. Art, it was so compartmentalized that it would be sometimes ten years before I knew what I was doing when I was doing it there. I had, you know, it was need to know. I had one job. I didn't know what everybody else was doing, and there might have been 30 people there.
 
 [01:34:48] Art Bell:  
 All right, look. Well, seven minutes or something. Just rest, and we'll be back to you. All right. What a compelling interview. Dannion Brinkley is my guest from South Carolina, and yes, we'll lay heavily on the phones in the next hour, which we just squeezed from him. You're listening to CBC.

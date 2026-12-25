@@ -458,7 +458,7 @@ In Las Vegas, specifically. So it's "What is happening at the South Pole?" `ente
 Yeah.
 
 [00:25:45] Richard C. Hoagland:  
-How much salt could you stuff in your pockets, folks? Remember those little packets you get at McDonald's or Burger King or whatever? Yeah. Think of some doctor filling her pockets with these little packets to take to fifty people huddling in the dark at the South Pole for the next five months.
+How much salt could you stuff in your pockets, folks? Remember those little packets you get at McDonald's or Burger King or whatever? Yeah. Think of some doctor filling her pockets with these little packets to take to 50 people huddling in the dark at the South Pole for the next five months.
 
 [00:26:02] Art Bell:  
 Hey, Richard.
@@ -1118,7 +1118,7 @@ Well, if it's raised now, then what kind of question do we have when we have awa
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:33] Art Bell:  
-Well, I guess I've got a kind of bulletin coming up for you. I want to remind my audience that what you hear on this program many times is breaking news, information you're just getting for the first time that you may not have received anywhere else. Such is the case with the events in the Antarctic. That's where we spent our first hour with Richard C. Hoagland, the incredible unfolding story of the magnetic anomaly of the Antarctic, the ice, the incredible underwater area that has a temperature that would support life. The fact that not one, now not two, not five, but eleven people are being flown out of the Antarctic on what seems to be an emergency basis, and all kinds of strange things are going on down there that might suggest that they've found something down there, and we don't know what. That was our first hour. We've got a kind of an update for you right now. Going quickly to the mountains of New Mexico again, and Richard C. Hoagland to add what we had on earlier. Richard, what did you just find out?
+Well, I guess I've got a kind of bulletin coming up for you. I want to remind my audience that what you hear on this program many times is breaking news, information you're just getting for the first time that you may not have received anywhere else. Such is the case with the events in the Antarctic. That's where we spent our first hour with Richard C. Hoagland, the incredible unfolding story of the magnetic anomaly of the Antarctic, the ice, the incredible underwater area that has a temperature that would support life. The fact that not one, now not two, not five, but 11 people are being flown out of the Antarctic on what seems to be an emergency basis, and all kinds of strange things are going on down there that might suggest that they've found something down there, and we don't know what. That was our first hour. We've got a kind of an update for you right now. Going quickly to the mountains of New Mexico again, and Richard C. Hoagland to add what we had on earlier. Richard, what did you just find out?
 
 [01:05:46] Richard C. Hoagland:  
 Hi, Art.
@@ -1133,7 +1133,7 @@ Remember how we asked for people to email or write or whatever?
 Yes.
 
 [01:05:51] Richard C. Hoagland:  
-I've had a source for about ten years. I know him and know him well. He arranged seminars for me many years ago. We've kept in touch.
+I've had a source for about 10 years. I know him and know him well. He arranged seminars for me many years ago. We've kept in touch.
 
 [01:05:58] Art Bell:  
 Yes.

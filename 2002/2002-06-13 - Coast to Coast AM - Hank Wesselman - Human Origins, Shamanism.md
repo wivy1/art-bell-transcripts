@@ -19,7 +19,7 @@ Right now, unfortunately, we can look at the bigger planets in these other syste
 
 The planetary system will be the best candidate for direct pictures when the Terrestrial Planet Finder is launched. You see, so we have a special satellite being launched to look for planets in outer space. But that's not till later this decade. The newly discovered Jovian-like world, the one they have identified, takes about 13 years to revolve around its parent star, compared with almost 12 years for Jupiter's journey around the sun, so it's a very similar planet. Of course, we found it because it was big, but it makes absolute sense. There would be smaller worlds, size of Earth, size of Mars, going around the sun like ours. Hey, folks, we're talking about the possibility here of a lot of things, you know, like water, air, even air, some sort of atmosphere, and definitely the possibility of some kind of life. 
 
-And by the way, last night we had Doctor, uh, Doctor Carl Baugh, and you've got to admit he was a pretty staunch creationist, right? Tonight you get whiplash. Hank Wesselman will be here. He's an anthropologist, and somehow I doubt seriously he would embrace quickly the concept that Earth and man and all that is has only existed for six thousand years. So this be a little bit of whiplash for you, but this is going to be extremely interesting. He he spent a lot of time in altered states on purpose. In Nigeria, for example, he he spent some time in altered states. He's going to be talking about a lot of things here, a lot of things tonight, and I think it's going to be very interesting and a stark contrast to last night's fascinating program. 
+And by the way, last night we had Doctor, uh, Doctor Carl Baugh, and you've got to admit he was a pretty staunch creationist, right? Tonight you get whiplash. Hank Wesselman will be here. He's an anthropologist, and somehow I doubt seriously he would embrace quickly the concept that Earth and man and all that is has only existed for 6,000 years. So this be a little bit of whiplash for you, but this is going to be extremely interesting. He he spent a lot of time in altered states on purpose. In Nigeria, for example, he he spent some time in altered states. He's going to be talking about a lot of things here, a lot of things tonight, and I think it's going to be very interesting and a stark contrast to last night's fascinating program. 
 
 You know, there is one thing about last night. I, you know, I'm not a creationist. At least my idea of creation is that God's hand caused the lightning bolt to hit the soup that caused the life to begin. That's how I believe in creation, and I think that you know you're hearing what I believe right now. But I think that some of what's in Genesis is metaphoric. That it's I don't take it that literally. I think it's metaphoric. Do I think there's a creator and you know or whatever you want to call God? You bet I do. Sure I do. But I don't take it that literally, and I think that a God would be able to act in extremely subtle ways, as we consider the manner of creation. I mean, Big Bang, probably, you know, but that that would be a very godlike thing to do. The Big Bang, right? As I said last night, it seems to me that's a place that people like last night's guest and theoretical physicists, or some of them anyway, could come together because they sure don't understand that instant of creation from nothing. What we would call nothing, something smaller than a quark becoming all that is now, you know, that's a that's a leap of faith. So it seems to me these different believers could get together in that area, and we could agree that there are certain timelines that seem scientifically sound that don't meet up with the six thousand year criterion, right? But nevertheless, that doesn't mean it's not the hand of God. You know, I don't take the days as literal. For example, God created Earth. You know, all that is went through the various steps, right? Six days, six Earth days. It says six days, but that could be easily metaphorical, and could be God has a lot more days than that. Could be a million years to one day, right? Or any other combination thereof. So, so I kind of leave it. I believe in both. I believe in a creator. I think I believe in the Big Bang and most of the solid science about our past. In fact, there's probably a whole lot more science that, frankly, hasn't has either a been covered up or b has not been uncovered yet. Depending on how you want to believe it, that we've been around before many times, perhaps, and that our civilization is but one in a long train of them. I don't know, but it's good to think about this stuff. It does your brain good to think about this stuff. You've got to get to the my website to hear this audio clip. My God, it's a riot.
 
@@ -87,7 +87,7 @@ I know it is not, and let me tell you why it's not a joke.
 Oh,
 
 [00:21:52] Caller 1:  
-I drive a semi truck. I have for thirty years. I'm like fifty six years old. I'm not insane. I blew the radiator out of my Subaru car. I went over to a junkyard, which belongs to a friend of mine. Well, he said, "Well, just go out there in the yard and see if you can find one."
+I drive a semi truck. I have for 30 years. I'm like fifty six years old. I'm not insane. I blew the radiator out of my Subaru car. I went over to a junkyard, which belongs to a friend of mine. Well, he said, "Well, just go out there in the yard and see if you can find one."
 
 [00:22:13] Art Bell:  
 Of course.
@@ -430,7 +430,7 @@ Okay.
 Thanks.
 
 [00:33:18] Art Bell:  
-Thank you. So I'm glad you noted that story. Yeah. Earth-like planets. Now, in last night's discussion, it was clearly suggested by my guest that if there is any life anywhere else, any other planets, that it came from here, and it did so in the last six thousand years, and if there's, if if there is microbial life found on Mars? It will have been from here, from something crashing into Earth, causing a rock to go to Mars to start life, because life could only come from here, because God only put it here, nowhere else. All that wasted space out there, east of the Rockies. You're on the air. Hello.
+Thank you. So I'm glad you noted that story. Yeah. Earth-like planets. Now, in last night's discussion, it was clearly suggested by my guest that if there is any life anywhere else, any other planets, that it came from here, and it did so in the last 6,000 years, and if there's, if if there is microbial life found on Mars? It will have been from here, from something crashing into Earth, causing a rock to go to Mars to start life, because life could only come from here, because God only put it here, nowhere else. All that wasted space out there, east of the Rockies. You're on the air. Hello.
 
 [00:34:02] Caller 6 (Jerry):  
 Hi there. This is Jerry from Cincinnati, Ohio.
@@ -598,7 +598,7 @@ Well, let me tell you something. I'll tell you something. That whole area out th
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:40:51] Art Bell:  
-That would be me. Good morning, everybody. This is going to be very interesting. Coming up, Hank Wesselman, Ph.D., anthropologist. He lived among the Yoruba peoples of Nigeria for two years as a Peace Corps volunteer in the 1960s. When he came back, he did his doctoral work at UC Berkeley, studying paleontology, geology, and archaeology as well as anthropology, and for the last thirty years he has conducted field research with an international group of scientists investigating the mystery of human origins, where we came from. Frequent topic here, right? Out in East Africa's Great Rift Valley. This has allowed him to spend much of his life with traditional indigenous peoples in remote areas, seldom if ever visited by outsiders. Can you imagine doing that, going into an area where they've never seen anybody from any place else? That would be something. 
+That would be me. Good morning, everybody. This is going to be very interesting. Coming up, Hank Wesselman, Ph.D., anthropologist. He lived among the Yoruba peoples of Nigeria for two years as a Peace Corps volunteer in the 1960s. When he came back, he did his doctoral work at UC Berkeley, studying paleontology, geology, and archaeology as well as anthropology, and for the last 30 years he has conducted field research with an international group of scientists investigating the mystery of human origins, where we came from. Frequent topic here, right? Out in East Africa's Great Rift Valley. This has allowed him to spend much of his life with traditional indigenous peoples in remote areas, seldom if ever visited by outsiders. Can you imagine doing that, going into an area where they've never seen anybody from any place else? That would be something. 
 
 In the early 1970s, while doing field work in southern Ethiopia, he began to experience spontaneous, extraordinary, expanded states of awareness similar to those of traditional shamans. In an attempt to understand, he went beyond scholarly research into direct personal contact with the ancient methods practiced by tribal people for achieving altered states of consciousness, which probably means he did weird plants. His investigations into the shamanic world, based on his own direct experiences, have been recorded in his books *Spiritwalker: Messages from the Future* (1995), *Medicinemaker: Mystic Encounters on the Shaman's Path*, and *Visionseeker: Shared Wisdom from the Place of Refuge*. Dr. Hank, I guess he likes to be called, has also taught anthropology at the University of California at San Diego, the University of Hawaii at Hilo, and currently offers classes in American River College and Sierra College in Northern California. This should be an interesting contrast to last night's program. Okay, here is Hank Wesselman. Hank, Doctor, welcome back.
 
@@ -1020,7 +1020,7 @@ These are folks who believe that it's possible for people to learn how to go int
 Like the sweat lodge.
 
 [01:04:09] Hank Wesselman:  
-Right. These are folks that believe in the existence of an underlying field of power that connects everything everywhere. You know, I think this was really the great success of the Star Wars films twenty years ago. You know, all of us out there really understood that the force is real, and that would be a good way to describe this underlying field of power.
+Right. These are folks that believe in the existence of an underlying field of power that connects everything everywhere. You know, I think this was really the great success of the Star Wars films 20 years ago. You know, all of us out there really understood that the force is real, and that would be a good way to describe this underlying field of power.
 
 [01:04:30] Art Bell:  
 The force is real, professor.
@@ -1142,7 +1142,7 @@ Well, he's syncretized with Omolu, Omolu, the god of smallpox and contagious dis
 How how how did this happen? I mean, is it that you know, rice Christians came in and inculcated at some past time, or did the best they could to inculcate what they could into these Nigerians? And but but it didn't quite take, and somehow they made the conversions, which turned into the religion. Is that what happened?
 
 [01:11:05] Hank Wesselman:  
-No, they actually did a great job, and everyone in my town, the town that I lived in for the most of the time I was there, was about eighty thousand people.
+No, they actually did a great job, and everyone in my town, the town that I lived in for the most of the time I was there, was about 80,000 people.
 
 [01:11:13] Art Bell:  
 Right,
@@ -2029,7 +2029,7 @@ Let me give you an example of how I experienced it recently.
 Sure.
 
 [02:09:36] Hank Wesselman:  
-I was on a hike up in the High Sierras, and to make a long story short, we walked about twenty miles, and at the end of that long day, sort of the annual death march. I was walking down this long glacial valley, and I picked up a beautiful arrowhead made out of obsidian. It was obviously made by the prehistoric people that used to go up there. This is about eight thousand feet to get stone out of the rocks, to get obsidian glass out of the rocks from which they could make stone tools.
+I was on a hike up in the High Sierras, and to make a long story short, we walked about 20 miles, and at the end of that long day, sort of the annual death march. I was walking down this long glacial valley, and I picked up a beautiful arrowhead made out of obsidian. It was obviously made by the prehistoric people that used to go up there. This is about 8,000 feet to get stone out of the rocks, to get obsidian glass out of the rocks from which they could make stone tools.
 
 [02:10:01] Art Bell:  
 We've got some obsidian deposits, big ones, very close to me here. That's wild stuff, isn't it?
@@ -2253,7 +2253,7 @@ Ten to fifteen is normal. Ten to fifteen is normal in beta waves.
 Right.
 
 [02:27:29] Hank Wesselman:  
-And Gastaut published this back in the fifties in a French publication, a peer-reviewed journal, and the paper had been widely cited for the last forty years, but it had never been challenged because we simply didn't have a model of consciousness in which to fit these rather extraordinary brainwave states.
+And Gastaut published this back in the fifties in a French publication, a peer-reviewed journal, and the paper had been widely cited for the last 40 years, but it had never been challenged because we simply didn't have a model of consciousness in which to fit these rather extraordinary brainwave states.
 
 [02:27:48] Art Bell:  
 Well, why not? I mean, science is repetition. Why not try to repeat it at least?

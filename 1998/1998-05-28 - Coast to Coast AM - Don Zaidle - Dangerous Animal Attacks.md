@@ -1763,7 +1763,7 @@ Hi, this is Chris in Albuquerque, New Mexico.
 Hey, Chris.
 
 [02:08:57] Caller 11 (Chris):  
-Two things. The first one is just a weird story. We used to have this cat. It wasn't a very big cat. He probably weighed about fifteen pounds or so.
+Two things. The first one is just a weird story. We used to have this cat. It wasn't a very big cat. He probably weighed about 15 pounds or so.
 
 [02:09:07] Art Bell:  
 Medium.

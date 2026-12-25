@@ -347,7 +347,7 @@ No, scoff at it. You make fun of it. You dress up in costumes. You have a good s
 Yes, sir. But are you aware that there may be thousands, maybe even tens of thousands or hundreds of thousands of witchy women who are cringing and crying in the corner of their homes because these little children are running around making fun of them?
 
 [00:37:15] Caller 6 (Blair):  
-Oh, I just look at the witches that got burned at the stake about four hundred years ago, and they're thinking, "My God, we've evolved to get away from that." Hey, you know, Art, talking about good scares, October surprise before the election and peak oil, I sort of see them sort of blended together. Oh, this is Blair in Sedona.
+Oh, I just look at the witches that got burned at the stake about 400 years ago, and they're thinking, "My God, we've evolved to get away from that." Hey, you know, Art, talking about good scares, October surprise before the election and peak oil, I sort of see them sort of blended together. Oh, this is Blair in Sedona.
 
 [00:37:34] Art Bell:  
 Well, Blair, we're getting quite an October surprise at the gas pump, aren't we?
@@ -1232,7 +1232,7 @@ Right, it's a loss. Not to account for all of them.
 Then why are they touting it the way they are as a solution?
 
 [01:38:22] Matt Savinar:  
-It's a big charade. It's a big charade. It's been going on for thirty years. Because what happens is when we start to panic, they need to trot something out to calm us down.
+It's a big charade. It's a big charade. It's been going on for 30 years. Because what happens is when we start to panic, they need to trot something out to calm us down.
 
 [01:38:28] Art Bell:  
 Yeah.

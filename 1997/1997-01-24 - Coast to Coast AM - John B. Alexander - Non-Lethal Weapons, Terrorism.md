@@ -1832,7 +1832,7 @@ Oh, she's just trying to find out the origin of this so-called metal.
 No, I know, but she okay?
 
 [03:05:24] Caller 20 (Bill):  
-Oh, absolutely. It was no more than two inches.
+Oh, absolutely. It was no more than 2 inches.
 
 [03:05:28] Art Bell:  
 Well, I know, but something falling at at the very least at terminal velocity, metallic, that would hit you, you would think.

@@ -892,7 +892,7 @@ Oh yes.
 No.
 
 [01:22:56] Art Bell:  
-Well, don't tell me what I did, sir. I'm telling you, I've done it for the last twelve years. So don't tell me what what I started my show with.
+Well, don't tell me what I did, sir. I'm telling you, I've done it for the last 12 years. So don't tell me what what I started my show with.
 
 [01:23:05] Caller 15 (Ryan):  
 And it was very Kraftwerkian.

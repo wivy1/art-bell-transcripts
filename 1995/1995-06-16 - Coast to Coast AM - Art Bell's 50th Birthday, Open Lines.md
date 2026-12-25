@@ -182,7 +182,7 @@ Yeah, Cotati actually.
 Okay.
 
 [00:27:28] Caller 3:  
-I called to tell you something that's pathetically humorous. I had a lady call me from South Carolina today to place an order with me for one of my products, and we were just updating each other on news. You know, we're three thousand miles away.
+I called to tell you something that's pathetically humorous. I had a lady call me from South Carolina today to place an order with me for one of my products, and we were just updating each other on news. You know, we're 3,000 miles away.
 
 [00:27:45] Art Bell:  
 Sure.
@@ -1665,7 +1665,7 @@ And I've heard all kinds of stories that this is my first experience with it.
 But now you know for yourself.
 
 [01:44:01] Caller 20:  
-Yep. They were unmarked. They were flying about five hundred foot elevation, flying east at about a hundred and ten degree heading.
+Yep. They were unmarked. They were flying about 500 foot elevation, flying east at about a hundred and ten degree heading.
 
 [01:44:07] Art Bell:  
 Uh huh. And what did they do?

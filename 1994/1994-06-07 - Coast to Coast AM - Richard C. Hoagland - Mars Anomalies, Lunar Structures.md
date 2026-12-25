@@ -36,7 +36,7 @@ Well, I point them toward the New York Times for July 20, 1969, which finally ap
 Whacked out.
 
 [00:04:00] Richard C. Hoagland:  
-And you know, you just have to take that along with the rest because ultimately it's the evidence which will prove you right or wrong. And you know, about ten years ago when I began this, I wouldn't have given a prayer that we would be proven right maybe within my lifetime because there were no missions going back to Mars. There was no general scientific consensus that there was any possibility of artifacts in the solar system. It was an extremely isolated position. Now we have you know hundreds of scientists who have joined us in various ways. We've had peer review. We've been awarded medals. NASA has invited us five times. I've been asked to speak at the United Nations. I think the trend curve speaks for itself. Art.
+And you know, you just have to take that along with the rest because ultimately it's the evidence which will prove you right or wrong. And you know, about 10 years ago when I began this, I wouldn't have given a prayer that we would be proven right maybe within my lifetime because there were no missions going back to Mars. There was no general scientific consensus that there was any possibility of artifacts in the solar system. It was an extremely isolated position. Now we have you know hundreds of scientists who have joined us in various ways. We've had peer review. We've been awarded medals. NASA has invited us five times. I've been asked to speak at the United Nations. I think the trend curve speaks for itself. Art.
 
 [00:04:44] Art Bell:  
 I think you're right. It certainly does. And we'll leave that one right there. All right, Richard. I've got a computer, and recently I went up on America Online, got a GIF reader, and got the GIF pictures. Several of them of the monuments on Mars, of the face on Mars, and I've been looking very carefully as best I can. Got a nice high resolution monitor. I must tell you, that face looks like a face. Yeah, I mean it really looks like a face, Richard. I don't know that I've got enough detail to see some of the other objects. I can see surrounding objects, but I don't know that I can make out with the detail of the picture I have enough detail to call them any specific structures.
@@ -56,7 +56,7 @@ Right.
 [00:05:44] Richard C. Hoagland:  
 Imagine what has happened in the computer world in a generation. A generation in the world of software, in the world of desktop computers, in the world of microprocessing has been almost you know as much a revolution as from the first Wright brothers airplane to the Apollo spacecraft going to the moon. I mean, we have literally come up factors of thousands in, you know, computer speed. We've gone up factors of of millions in computer storage capability, in the number of image processing operations that can be done per second, MIPS as they're called. Right. Right.
 
-You have more computer power on your desk, Art, now in 1994, and I checked this with an engineer the other day because, as we get into the discussion on the new part of our research, you'll see why this is very very very relevant. An ordinary, let's say, half meg hard disk, 30MHz DOS-based system, is more computer power in one machine on a desk than all of NASA had thirty years ago.
+You have more computer power on your desk, Art, now in 1994, and I checked this with an engineer the other day because, as we get into the discussion on the new part of our research, you'll see why this is very very very relevant. An ordinary, let's say, half meg hard disk, 30MHz DOS-based system, is more computer power in one machine on a desk than all of NASA had 30 years ago.
 
 [00:06:58] Art Bell:  
 God, that's incredible!
@@ -68,7 +68,7 @@ One machine.
 That really is incredible. One little machine. I've got a four.
 
 [00:07:03] Richard C. Hoagland:  
-All of NASA spread all over the country in a dozen centers had just thirty years ago, a little over a generation. So when you look at these images, what you have to understand is that they were recorded as digital binary information on magnetic tape. You know, sent back to Earth, recorded here on Earth.
+All of NASA spread all over the country in a dozen centers had just 30 years ago, a little over a generation. So when you look at these images, what you have to understand is that they were recorded as digital binary information on magnetic tape. You know, sent back to Earth, recorded here on Earth.
 
 [00:07:24] Art Bell:  
 Sure.
@@ -200,7 +200,7 @@ My God, that's the equivalent of an unconstitutional act. In fact, the parallel,
 [00:19:20] Richard C. Hoagland:  
 Well, if you look at the sociology of this institution, and you understand that in the time frame when this recommendation was made by people of the level of competence and authority of Margaret Mead, who was a very well known anthropologist of this period. You know, the head of Harvard, the general counsel for the United Nations. I mean, the names of the people on this blue ribbon commission read like a who's who of American science and industry of the time period.
 
-Coming out of the very paranoid McCarthy period, where we were afraid of our own shadow and everybody else's shadow, the idea that a bunch of very respected academics would basically say to NASA, " Look, if you find ETs, you could destroy civilization if you let it out," I think had a profound chilling effect on the scientists and the administrators and the engineers who have been running NASA for the last thirty years.
+Coming out of the very paranoid McCarthy period, where we were afraid of our own shadow and everybody else's shadow, the idea that a bunch of very respected academics would basically say to NASA, " Look, if you find ETs, you could destroy civilization if you let it out," I think had a profound chilling effect on the scientists and the administrators and the engineers who have been running NASA for the last 30 years.
 
 [00:20:18] Art Bell:  
 What about the contention itself, Richard?
@@ -212,13 +212,13 @@ Well, that's a separate issue because remember, politics is mostly perception.
 Yes.
 
 [00:20:25] Richard C. Hoagland:  
-Politics is the art of dealing reality, spinning reality, not reality itself. So, regardless of whether you now look back in hindsight and say, "Oh, they were crazy to have thought that," the fact that, and I want to in a moment get into a couple of other governments that are in the same position, kind of sociologically, that we were thirty years ago.
+Politics is the art of dealing reality, spinning reality, not reality itself. So, regardless of whether you now look back in hindsight and say, "Oh, they were crazy to have thought that," the fact that, and I want to in a moment get into a couple of other governments that are in the same position, kind of sociologically, that we were 30 years ago.
 
 [00:20:47] Art Bell:  
 Right.
 
 [00:20:47] Richard C. Hoagland:  
-And that I've now dealt with. I've had representatives come and stay with us and talk to me about how they would respond to this kind of information, given that their treatment of academics is very different than ours is now. It's more like it was thirty years ago, so we've been doing our homework into why this apparently was taken so seriously. The upshot is that a lot of the people who created NASA, who commissioned this report from Brook, remember Brookings is one of the world's most prestigious think tanks.
+And that I've now dealt with. I've had representatives come and stay with us and talk to me about how they would respond to this kind of information, given that their treatment of academics is very different than ours is now. It's more like it was 30 years ago, so we've been doing our homework into why this apparently was taken so seriously. The upshot is that a lot of the people who created NASA, who commissioned this report from Brook, remember Brookings is one of the world's most prestigious think tanks.
 
 [00:21:17] Art Bell:  
 All right, very short on time.
@@ -1382,7 +1382,7 @@ Yeah, and you see, if you have a meteor hole in one section, you want to lose th
 Exactly.
 
 [01:17:19] Richard C. Hoagland:  
-But what we're dealing with is a structure on the moon, Mare Crisium, which is the size of the basin of Los Angeles, domed over, with a dome that rises in some places. We think sixty, seventy miles high.
+But what we're dealing with is a structure on the moon, Mare Crisium, which is the size of the basin of Los Angeles, domed over, with a dome that rises in some places. We think 60, 70 miles high.
 
 [01:17:32] Art Bell:  
 Oh my gosh!
@@ -2335,7 +2335,7 @@ You will see two objects sticking up above the horizon. One is about a mile and 
 Right.
 
 [02:00:27] Richard C. Hoagland:  
-And it looks like the World Trade Tower, cut off about a third of the way up. Next to it, you will see a kind of a fuzzy, indistinct thing that is several times higher. When you do the proper enhancement, that turns out to be a mile wide mega cube of glass crystalline cubes perched on a tower, extending seven miles down to the lunar surface at the edge of the moon's disk.
+And it looks like the World Trade Tower, cut off about a third of the way up. Next to it, you will see a kind of a fuzzy, indistinct thing that is several times higher. When you do the proper enhancement, that turns out to be a mile wide mega cube of glass crystalline cubes perched on a tower, extending 7 miles down to the lunar surface at the edge of the moon's disk.
 
 [02:00:54] Art Bell:  
 All of this, Richard, on Roman numeral III-84M.
@@ -2506,7 +2506,7 @@ Which are used to correct out any geometric irregularities. This is where things
 Yes,
 
 [02:09:13] Richard C. Hoagland:  
-Has one of these little registration marks right above it, sitting in the dark lunar sky, to the left of this glass cubical tower complex, located a few miles to the south. When I examined the photograph that Joe Gill sent me from the one in Hawaii, the little registration mark has moved to the south of the tower, seven miles to the south on the image.
+Has one of these little registration marks right above it, sitting in the dark lunar sky, to the left of this glass cubical tower complex, located a few miles to the south. When I examined the photograph that Joe Gill sent me from the one in Hawaii, the little registration mark has moved to the south of the tower, 7 miles to the south on the image.
 
 [02:09:39] Art Bell:  
 Good lord, how can that?
@@ -2548,7 +2548,7 @@ Tampering, plus confirmation that this tower and the shard exist on two pictures
 Sure,
 
 [02:11:34] Richard C. Hoagland:  
-And freely gave them out. I mean, I've got a book that weighs 25 pounds, is about two feet by one foot. All right, enormous scale. You know, will give you a hernia carrying it around. It's everything you ever wanted to know about the Lunar Orbiter missions. It's got stunning photo after photo after photo after photo after photo inside.
+And freely gave them out. I mean, I've got a book that weighs 25 pounds, is about 2 feet by 1 foot. All right, enormous scale. You know, will give you a hernia carrying it around. It's everything you ever wanted to know about the Lunar Orbiter missions. It's got stunning photo after photo after photo after photo after photo inside.
 
 [02:11:53] Art Bell:  
 Early, early PR investment.
@@ -2985,7 +2985,7 @@ People are talking. Yes. Now, this is one of the things I got leaked to me a set
 Right.
 
 [02:29:41] Richard C. Hoagland:  
-That experiment was to use a telescope that also was used to take the highest resolution pictures, about ten meter resol, thirty feet resolution pictures from four hundred miles altitude. All right.
+That experiment was to use a telescope that also was used to take the highest resolution pictures, about ten meter resol, 30 feet resolution pictures from 400 miles altitude. All right.
 
 [02:29:54] Art Bell:  
 Right.
@@ -3268,7 +3268,7 @@ No. Wait a minute. No, he's still there.
 I'm here.
 
 [02:41:01] Richard C. Hoagland:  
-All right. Good. The provisional dating. Now everybody hold on to your seats. Better sit down for this one. The provisional dating of the structures we're seeing on the moon. Again, if the meteor fluxes as measured by the last thirty years of spaceflight, are nearly correct. Remember the long-duration exposure facility that NASA almost lost in Earth orbit, where they put it up and then they had the Challenger disaster. They couldn't go back up and retrieve it.
+All right. Good. The provisional dating. Now everybody hold on to your seats. Better sit down for this one. The provisional dating of the structures we're seeing on the moon. Again, if the meteor fluxes as measured by the last 30 years of spaceflight, are nearly correct. Remember the long-duration exposure facility that NASA almost lost in Earth orbit, where they put it up and then they had the Challenger disaster. They couldn't go back up and retrieve it.
 
 [02:41:28] Art Bell:  
 Oh yes,

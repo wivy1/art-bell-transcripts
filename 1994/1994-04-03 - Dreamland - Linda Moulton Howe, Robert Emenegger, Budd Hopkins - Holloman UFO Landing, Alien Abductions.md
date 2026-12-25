@@ -41,7 +41,7 @@ Yeah, it assumes it implies that there was some communication.
 All right. Very good. This should be an interesting report. Go ahead.
 
 [00:03:44] Linda Moulton Howe:  
-Here we go. I want you to know that the cord from my tape recorder and the cord from the payphone don't overlap. So this will be about five or six inches from the speaker on my tape recorder. So let's see how this works.
+Here we go. I want you to know that the cord from my tape recorder and the cord from the payphone don't overlap. So this will be about 5 or 6 inches from the speaker on my tape recorder. So let's see how this works.
 
 [00:04:02] Art Bell:  
 All right, let's try it.
@@ -1381,7 +1381,7 @@ I'm calling from the Reno area.
 Reno, okay, KOH, no doubt.
 
 [01:42:01] Caller 14:  
-Yes, absolutely. But I have a little description of an incident I had while flying in an airplane myself as pilot. I'm a private pilot. I was eastbound out of Sacramento, California, heading towards Placerville, just a little south of Mather Air Force Base, which was an active base. It's about ten years ago. I don't remember the exact date. I remember it is springtime. And off in the distance, about my eleven o'clock range or field of view, I saw a very bright light. My first interpretation was it was probably a B-52 out there with his landing light on on approach to Mather. So I just studied it, watched it, and kept a note of it because he was out there where in the direction I was flying.
+Yes, absolutely. But I have a little description of an incident I had while flying in an airplane myself as pilot. I'm a private pilot. I was eastbound out of Sacramento, California, heading towards Placerville, just a little south of Mather Air Force Base, which was an active base. It's about 10 years ago. I don't remember the exact date. I remember it is springtime. And off in the distance, about my eleven o'clock range or field of view, I saw a very bright light. My first interpretation was it was probably a B-52 out there with his landing light on on approach to Mather. So I just studied it, watched it, and kept a note of it because he was out there where in the direction I was flying.
 
 And all of a sudden, this light proceeded north at an extremely high rate of speed. I mean, extremely, it went almost out of sight within say two seconds. That's fast.
 

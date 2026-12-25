@@ -1616,7 +1616,7 @@ I think this conversation is finished.
 Well, you both at one time or another have accused each other of not telling the truth. You both at one time or another have accused each other of being the hoaxer. All of those things are true, aren't they?
 
 [01:09:04] Richard C. Hoagland:  
-And I thought we'd resolve that about ten minutes ago.
+And I thought we'd resolve that about 10 minutes ago.
 
 [01:09:06] Art Bell:  
 That's how I would like to leave it, Paul. We're trying to reach some kind of conclusion here. Since you admit he might not be the hoaxer, and I don't think he's a hoaxer. I know Richard; he just couldn't do it, wouldn't do it. Doesn't have the knowledge to do it. So I don't think Richard's a hoaxer. I don't know whether you are. I take you at your word that you're not. But the hoax did it did occur. The hoax did happen, and our major interest now should be two things: one, finding out who did do it, and two, finding out why they did it. And if they succeed in having you two at each other's throats, the noise level is going to be so high that we're never going to find out what really happened. And the only way I can see that we can is if you two cooperate to some degree in trying to find out who did this and why.
@@ -1999,7 +1999,7 @@ Okay, what I read on air, so that we can have it in the context that we all unde
 No. That isn't what you read. You read about as far as an enigmatic thing happening in the having to do with the intruders or so forth, and having to do with something, an element is happening that we're not totally have a handle on. I concur 100%.
 
 [01:33:12] Art Bell:  
-So you are again. Let me say this: individual was responding to Richard's request for scientific testimony and backing and cooperation of what he's been posting on his website with respect to weather modification, and that's what this individual was responding to. Basically, saying, "Look, I've had it. I've had a long life, and if I go public on this, I'll be dead within forty-eight hours." That's what it boils down to.
+So you are again. Let me say this: individual was responding to Richard's request for scientific testimony and backing and cooperation of what he's been posting on his website with respect to weather modification, and that's what this individual was responding to. Basically, saying, "Look, I've had it. I've had a long life, and if I go public on this, I'll be dead within 48 hours." That's what it boils down to.
 
 [01:33:45] Robert A.M. Stephens:  
 You have to go back and take everything you just read in its entirety. That was just one part of it. We can address that. That was just one part of it.
@@ -3135,7 +3135,7 @@ Yes, I agree.
 The fact that we've got very good data in the new piece tonight, the truth is out there, and we think we found it. We have remarkable evidence that the meteor showers, which have been much hyped in the mainstream media, the Perseids and the Leonids and the Orionids and the you know every meteor shower you can name, suddenly you know is front row billing. Have been used as a cover for a testing of something that is affecting the weather, which we believe is this project code named Project Samson, that came to us initially from the Oates reversal of Goldin, and which appears to have been tested from the summer through the fall in piecemeal fashion all over this country, which as a side effect has had profound and disturbing and shattering effects on the weather, and if that's correct, has killed a lot of people inadvertently in tornadoes and floods, and even Mitch may have been, you know, affected by some inadvertent side effect of this technology. The fact that a key technical individual involved in our analysis apparently has been threatened to the point where he has to withdraw.
 
 [02:40:52] Art Bell:  
-Well, threatened to the point where this man says, if I want to live for even forty-eight hours, I cannot go into that or other things, and you know that's very clear. I know this person, and this person is not given to statements like this at all. Never has in his whole life have been a pure person of science, and this is astounding that he would respond this way.
+Well, threatened to the point where this man says, if I want to live for even 48 hours, I cannot go into that or other things, and you know that's very clear. I know this person, and this person is not given to statements like this at all. Never has in his whole life have been a pure person of science, and this is astounding that he would respond this way.
 
 [02:41:18] Richard C. Hoagland:  
 That's a hard data point. The other thing, which is interesting, is the pattern of deception around this. We have been treated from the Dore and the shows and Mr. Stephens tonight and before to an extraordinary pattern of noise. You know, accusations, finger pointing, mudslinging-you name it. It's worse than any campaign. The only thing I can comparably compare it to is what's going on in Washington.

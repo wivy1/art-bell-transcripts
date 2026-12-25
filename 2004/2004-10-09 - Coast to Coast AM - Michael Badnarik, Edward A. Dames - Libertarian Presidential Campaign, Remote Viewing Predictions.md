@@ -362,7 +362,7 @@ Well, and I may have personal opinions as to why we might be there, but I would 
 Yeah.
 
 [00:31:00] Michael Badnarik:  
-But clearly, they are not a clear and present danger to us. In fact, I don't know any country around the world which is an imminent danger to the United States. And I think that we ought to have an exit strategy for Germany, Japan, and Korea. We've been, you know, those wars have been over for over fifty years. The Constitution allows us to do national defense. It does not give us the authority to do international offense. And
+But clearly, they are not a clear and present danger to us. In fact, I don't know any country around the world which is an imminent danger to the United States. And I think that we ought to have an exit strategy for Germany, Japan, and Korea. We've been, you know, those wars have been over for over 50 years. The Constitution allows us to do national defense. It does not give us the authority to do international offense. And
 
 [00:31:30] Art Bell:  
 An awfully good point. It really doesn't, does it?

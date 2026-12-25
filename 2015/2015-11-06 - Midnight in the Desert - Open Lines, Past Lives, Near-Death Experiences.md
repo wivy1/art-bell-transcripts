@@ -432,7 +432,7 @@ No, but anyhow,
 Well, no, wait, no wait but don't just leave it at that. Hold it, hold it, hold it. What did he say?
 
 [00:30:52] Caller 5:  
-Oh well, well, this is after he was justifying that the Earth produces oil abiotically. I mean, the guy's out of his mind. He's not, but anyhow, he was saying that you know some people exaggerate what they find or they exaggerate the finds of scientists, which I don't think you were doing at all. I mean, you know, take it for what it's worth. But the reason I call is, I wonder, I listened to you twenty years ago. Do you ever feel like you were set up by Richard Hoagland? And I'll just go off the phone. Thank you so much, Art.
+Oh well, well, this is after he was justifying that the Earth produces oil abiotically. I mean, the guy's out of his mind. He's not, but anyhow, he was saying that you know some people exaggerate what they find or they exaggerate the finds of scientists, which I don't think you were doing at all. I mean, you know, take it for what it's worth. But the reason I call is, I wonder, I listened to you 20 years ago. Do you ever feel like you were set up by Richard Hoagland? And I'll just go off the phone. Thank you so much, Art.
 
 [00:31:30] Art Bell:  
 Set up? No, not really. I don't think I was set up at all. The only the you know, I looked at rocks with Richard for years. The one he got me with was the thing that a lot of other people, by the way, have found and said, "Look, this is artificial. There's no question about it. Maybe it came from our space program. Maybe not." But there was a pipe sticking out of it. What he called number nine, I believe, right? So. And you know, as far as my making a big deal out of this story, it is a big deal. Now, nobody's saying that it's aliens. Well, actually, Jason Wright mentioned that. I've not said that. I've said it could be. And I don't know why bash me actually for saying that because it would be the biggest story of our lifetimes. Absolutely, no question about it. If it turned out to be anything at all, all the indications are, and I've had leaks from NASA, as you know, leaks from scientists trying to puzzle it out. Nobody has knocked it down yet? So it remains an item of intense interest. And so, if he wants to bash me for that, who cares? That's just you know. Well, there's a word I won't use it. Hello, Undead! I believe it's Undead Quake Guy. That's your name, right?
@@ -1353,7 +1353,7 @@ Well, what I did, I had two large mirrors.
 Yes.
 
 [01:11:55] Caller 20:  
-This came to mind: two six-foot-tall mirrors that were four feet wide.
+This came to mind: two six-foot-tall mirrors that were 4 feet wide.
 
 [01:11:58] Art Bell:  
 Yes.
@@ -2038,7 +2038,7 @@ Hey, how are you tonight?
 I'm attentive. What's up, sir?
 
 [01:45:51] Caller 29:  
-Hey, I just wanted to call and share this weird happening that has been occurring to me for about ten years, and I really didn't start realizing it until a couple years ago, like seriously taking it into account. And it's kind of like I'll meet people, just random people out in public, that swear that they've met me before. I don't know if it's like one of these weird occurrences where there's like a doppelganger.
+Hey, I just wanted to call and share this weird happening that has been occurring to me for about 10 years, and I really didn't start realizing it until a couple years ago, like seriously taking it into account. And it's kind of like I'll meet people, just random people out in public, that swear that they've met me before. I don't know if it's like one of these weird occurrences where there's like a doppelganger.
 
 [01:46:22] Art Bell:  
 I suppose there could be somebody like that out there. In other words, you don't get out a lot, but your doppelganger does, so people recognize you.

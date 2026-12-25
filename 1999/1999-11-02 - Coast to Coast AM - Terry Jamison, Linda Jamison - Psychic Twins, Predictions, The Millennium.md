@@ -536,7 +536,7 @@ We're actually forty-four.
 Forty-four. Okay. Are you identical?
 
 [00:49:54] Unknown Speaker 7:  
-Yes, we are. We've been doing psychic work for the past sixteen years, actually.
+Yes, we are. We've been doing psychic work for the past 16 years, actually.
 
 [00:50:00] Art Bell:  
 Blind man, identical twins. Yes, we are. Yes, you are. Huh? Do you live close by, or are you separated by a great distance?
@@ -1142,7 +1142,7 @@ I think it certainly is a very important thing that we're twins because we can e
 Have you ever wondered though whether the information that you're gleaning is not coming through one of you and being telepathically transferred to the other.
 
 [01:26:22] Terry Jamison:  
-We've thought of that. That has occurred to us. One time we we conducted an experiment, and Linda followed me all around the kitchen for maybe twenty minutes, and she gave me seven directions telepathically, and I performed every single one of them correctly. So I know I'm a good receiver.
+We've thought of that. That has occurred to us. One time we we conducted an experiment, and Linda followed me all around the kitchen for maybe 20 minutes, and she gave me seven directions telepathically, and I performed every single one of them correctly. So I know I'm a good receiver.
 
 [01:26:45] Art Bell:  
 Well, okay, then then what did you conclude from that?
@@ -1654,7 +1654,7 @@ Actually, we have one just south of us. I can't remember the name of it.
 Uh huh.
 
 [01:48:58] Caller 18 (Tyrone):  
-But there, there's one about seventy-five miles south of us.
+But there, there's one about 75 miles south of us.
 
 [01:49:03] Art Bell:  
 All right, that's right. I believe there is a big one, but it's not gone in a long, long time. Right. Yeah.
@@ -1848,7 +1848,7 @@ Okay, well I practice Buddhism too. I'm an SGI member as well. Yay! Up here, yea
 Great.
 
 [01:58:35] Caller 22 (Nadine):  
-And I wanted to ask you. About ten years ago, I used to go to a psychic in Colorado Springs, and she kept talking about world teachers, and one in particular that she would mention was Maitreya, saying that he would return. And she didn't really delve into it that much, but I just heard something on the radio today. I've been hearing things a little bit now, coming out talking about this Maitreya returning, being one, just one of the world teachers, one of many teachers. Oh,
+And I wanted to ask you. About 10 years ago, I used to go to a psychic in Colorado Springs, and she kept talking about world teachers, and one in particular that she would mention was Maitreya, saying that he would return. And she didn't really delve into it that much, but I just heard something on the radio today. I've been hearing things a little bit now, coming out talking about this Maitreya returning, being one, just one of the world teachers, one of many teachers. Oh,
 
 [01:59:01] Unknown Speaker 52:  
 Huh.
@@ -2621,7 +2621,7 @@ Yeah, and so I told this this lady in San Francisco, and she said, "Oh, that sou
 Sure.
 
 [02:27:35] Caller 34 (Ben):  
-And we finally did something right. And and I know, okay, we might have these construction projects on the freeways going over the passes kind of, you know, slowed down, and some things may not get done, and they may not build a Washington State Ferry every year like they have been for the last ten years. But it's not the end of the world. It just isn't.
+And we finally did something right. And and I know, okay, we might have these construction projects on the freeways going over the passes kind of, you know, slowed down, and some things may not get done, and they may not build a Washington State Ferry every year like they have been for the last 10 years. But it's not the end of the world. It just isn't.
 
 [02:28:00] Art Bell:  
 I agree.
@@ -2876,7 +2876,7 @@ Yes, I'm aware of that. They had a report that was there for a while, saying the
 Yeah, I thought it was weird that they were denying that, and I thought, plus they only found one body. Maybe they offloaded everybody there and sent an empty plane to New York, and then on.
 
 [02:43:00] Art Bell:  
-I I rather doubt that. Again, I think the Occam's Razor principle is operative here. Early in the day, I posted a Chicago Tribune story that I thought was right on the money, on my website, and then I thought that was rather confirmed by the CNN story indicating that there was a thrust reversal right up, and it was disabled. They said in Los Angeles. Now, you never know about these stories, but It would seem to me if the thrust reverser were deployed in mid-flight, it is one thing that could do exactly what occurred, and that is take an airplane at thirty-three thousand feet, moving five hundred and fifty miles an hour or so, and send it straight down to the sea in thirty-six seconds. It would do that, but not too many other things in the world would. East of the Rockies, you're on the air. Hello.
+I I rather doubt that. Again, I think the Occam's Razor principle is operative here. Early in the day, I posted a Chicago Tribune story that I thought was right on the money, on my website, and then I thought that was rather confirmed by the CNN story indicating that there was a thrust reversal right up, and it was disabled. They said in Los Angeles. Now, you never know about these stories, but It would seem to me if the thrust reverser were deployed in mid-flight, it is one thing that could do exactly what occurred, and that is take an airplane at thirty-three thousand feet, moving five hundred and fifty miles an hour or so, and send it straight down to the sea in 36 seconds. It would do that, but not too many other things in the world would. East of the Rockies, you're on the air. Hello.
 
 [02:44:00] Caller 41 (Brian):  
 Hello. Hello. Hi. Hi. Is Arthur?

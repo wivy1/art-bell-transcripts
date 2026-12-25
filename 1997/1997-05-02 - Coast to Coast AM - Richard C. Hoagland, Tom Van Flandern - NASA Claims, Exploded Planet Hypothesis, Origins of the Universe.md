@@ -318,7 +318,7 @@ Well, again, the origin of comets tells us something ultimately about our own or
 All right, is there any way to in any model understand where it blew up was when it blew up based on orbits of comets and and so forth?
 
 [00:33:38] Tom Van Flandern:  
-Yes, there is. There is a trace back that that it was published almost twenty years ago now, traceback of comet orbits that shows the the strongest evidence, the dynamical evidence, that comets did originate from the explosion of a body inner near equally to Mars and Jupiter, approximately 3.2 million years ago.
+Yes, there is. There is a trace back that that it was published almost 20 years ago now, traceback of comet orbits that shows the the strongest evidence, the dynamical evidence, that comets did originate from the explosion of a body inner near equally to Mars and Jupiter, approximately 3.2 million years ago.
 
 [00:34:04] Art Bell:  
 3.2 million years ago.
@@ -1017,7 +1017,7 @@ No, it requires a black program where you're on a need to know basis and only a 
 Well, they're ours. I agree with that, Richard, but I find it a stretch, as does the doctor, to imagine that they are ours. If they're doing non-Newtonian type things, I would more easily buy the model that they are from elsewhere than I would that we have some great secret sub program.
 
 [01:31:36] Richard C. Hoagland:  
-Well, because you haven't followed the work on electrogravitics for the last thirty years.
+Well, because you haven't followed the work on electrogravitics for the last 30 years.
 
 [01:31:41] Art Bell:  
 Well, that's probably true. I'm anyway. Everybody, hold on. We'll be right back to this, and when we come back, we're going to move from that to Cydonia, that region of Mars that Richard is very familiar with. You know, the face, the artifacts, those things. From the High Desert, you're listening
@@ -1183,7 +1183,7 @@ It's in fact closer than 60 million, and the best opposition for Mars is 35 mill
 Okay.
 
 [01:43:30] Richard C. Hoagland:  
-All right. Okay. For a moment, it turns out that they're woefully wrong, but we'll assume them for one moment, all right. If you assume a a resolution of thirteen miles for Hubble at sixty million miles, yes, as the smallest object, then at ninety-three million miles, which is one third farther away, the object you could see, the smallest object, is one third bigger, right? So it's one third bigger than thirteen.
+All right. Okay. For a moment, it turns out that they're woefully wrong, but we'll assume them for one moment, all right. If you assume a a resolution of 13 miles for Hubble at sixty million miles, yes, as the smallest object, then at ninety-three million miles, which is one third farther away, the object you could see, the smallest object, is one third bigger, right? So it's one third bigger than thirteen.
 
 [01:43:56] Art Bell:  
 Right.
@@ -1209,7 +1209,7 @@ Are you thinking of? I'm thinking of the March where they put six teams, seven t
 Mm-hmm. And
 
 [01:45:44] Richard C. Hoagland:  
-Since asteroid satellites have been detected from Earth by that technique long before Galileo photographed Ida and Dactyl, there were some people looking to see whether they could actually measure the size of the nucleus by this occultation technique. Years before the rings of of Neptune were spotted from from a group, I believe what at Smithsonian was it? Huh? Yes. Using the same technique. Anyway, they field a team, and all of the team except one was clouded out. And the one team that got good data, they don't believe their data. The reason is that the occultation went on for ten seconds. Now this was when Hubble Hale-Bopp was supposed to be not far inside the orbit of Jupiter, right?
+Since asteroid satellites have been detected from Earth by that technique long before Galileo photographed Ida and Dactyl, there were some people looking to see whether they could actually measure the size of the nucleus by this occultation technique. Years before the rings of of Neptune were spotted from from a group, I believe what at Smithsonian was it? Huh? Yes. Using the same technique. Anyway, they field a team, and all of the team except one was clouded out. And the one team that got good data, they don't believe their data. The reason is that the occultation went on for 10 seconds. Now this was when Hubble Hale-Bopp was supposed to be not far inside the orbit of Jupiter, right?
 
 [01:46:32] Art Bell:  
 In other words, not repeatable, not documentable.
@@ -1221,7 +1221,7 @@ No, no, no, no, no, no, no. It was the length.
 Yeah, that's what I'm saying. In other words, it was not repeatable. It was a very short duration.
 
 [01:46:42] Richard C. Hoagland:  
-Well, I mean, you you could look at an occultation. No, ten seconds is a huge duration. Tom, tell him what we're what we're going for here.
+Well, I mean, you you could look at an occultation. No, 10 seconds is a huge duration. Tom, tell him what we're what we're going for here.
 
 [01:46:48] Tom Van Flandern:  
 Yeah, that implies something much, much larger than any possible single nucleus of the comet.
@@ -1230,7 +1230,7 @@ Yeah, that implies something much, much larger than any possible single nucleus 
 Right,
 
 [01:46:55] Richard C. Hoagland:  
-Something on the order of two hundred miles across.
+Something on the order of 200 miles across.
 
 [01:46:58] Art Bell:  
 Wow.
@@ -1958,7 +1958,7 @@ The numbers that Ray and Don were giving out last night are simply incorrect.
 Okay,
 
 [02:36:20] Richard C. Hoagland:  
-At at Hale-Bopp's closest approach, according to published data from the Space Telescope Institute itself, it could have seen something about ten miles across.
+At at Hale-Bopp's closest approach, according to published data from the Space Telescope Institute itself, it could have seen something about 10 miles across.
 
 [02:36:34] Art Bell:  
 Now
@@ -1982,7 +1982,7 @@ Well, it would have been one twenty-fifth of the projected diameter of the big c
 Right.
 
 [02:37:02] Richard C. Hoagland:  
-Now, the spinning disk of dust and gas in the Van Flandern model, with the little guys orbiting around this nucleus, would be much bigger. We're talking something maybe two hundred miles across.
+Now, the spinning disk of dust and gas in the Van Flandern model, with the little guys orbiting around this nucleus, would be much bigger. We're talking something maybe 200 miles across.
 
 [02:37:12] Art Bell:  
 I've got you.
@@ -2176,7 +2176,7 @@ You got another two or three weeks, but it is going fast.
 All right, Wester.
 
 [02:44:33] Richard C. Hoagland:  
-If you're far enough south, you should really still have a good view. About twenty degrees above the horizon, Southwest after sunset.
+If you're far enough south, you should really still have a good view. About 20 degrees above the horizon, Southwest after sunset.
 
 [02:44:38] Art Bell:  
 All right, West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
@@ -2266,7 +2266,7 @@ The Talk Station, AM 1500 KSTP. 002233 We'll be right back.
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:53:05] Art Bell:  
-Ah, it is. Good morning, everybody. From my desert to your location, wherever that is, brother. I'm here. I am advertising something that's going to on NBC while Dreamland is on Smart, huh? Well, I'll have my VCR running. You can be sure of that. All right, we're going back to Richard C. Hoagland and your questions. But I felt that you should hear this. Art Jack Horkheimer's PBS Star Hustler show of the Miami Space Museum informed viewers tonight that next Thursday night, May eighth, just after dark in the western sky, not only will Hale-Bopp and its million mile tail be visible as it travels away from the sun, but the sliver of the new moon will also appear right below. It should be quite a sight. Jack said this has not been seen by human eyes since over four thousand years ago. Think of it, the Pharaohs were likely the last to marvel at this phenomena, interesting piece of data, Richard. Yes, very, very. Well, see, for
+Ah, it is. Good morning, everybody. From my desert to your location, wherever that is, brother. I'm here. I am advertising something that's going to on NBC while Dreamland is on Smart, huh? Well, I'll have my VCR running. You can be sure of that. All right, we're going back to Richard C. Hoagland and your questions. But I felt that you should hear this. Art Jack Horkheimer's PBS Star Hustler show of the Miami Space Museum informed viewers tonight that next Thursday night, May eighth, just after dark in the western sky, not only will Hale-Bopp and its million mile tail be visible as it travels away from the sun, but the sliver of the new moon will also appear right below. It should be quite a sight. Jack said this has not been seen by human eyes since over 4,000 years ago. Think of it, the Pharaohs were likely the last to marvel at this phenomena, interesting piece of data, Richard. Yes, very, very. Well, see, for
 
 [02:54:06] Richard C. Hoagland:  
 People who live in cities, this is really the first time in a long time, maybe in many people's lifetimes, that the cosmos has kind of invaded our living room.
@@ -2604,13 +2604,13 @@ Yeah, that's definitely. Stay stationary and back at the Hale-Bopp.
 Well, it would only appear stationary for a few moments, but as remember, they're moving at six thousand miles an hour, twenty-two thousand three hundred. So
 
 [03:11:55] Richard C. Hoagland:  
-Against the star background, they'd be moving at about four degrees per minute.
+Against the star background, they'd be moving at about 4 degrees per minute.
 
 [03:11:59] Caller 14:  
 I see.
 
 [03:11:59] Richard C. Hoagland:  
-See. I'm sorry, fifteen degrees per hour, which is the which is the rotation rate of the Earth. Okay. So think about that. I mean, that's my first inclination.
+See. I'm sorry, 15 degrees per hour, which is the which is the rotation rate of the Earth. Okay. So think about that. I mean, that's my first inclination.
 
 [03:12:09] Caller 14:  
 I got some really good views of Hale-Bopp. I've got a 16 inch Dob, and I put a broadband filter on it and checked it out. Boy, I tell you, I even got the the waves off of it. I was.

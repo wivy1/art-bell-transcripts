@@ -1057,7 +1057,7 @@ Well, it certainly can, and this may be the result of the breakdown of the Sovie
 Thirty years ahead of that.
 
 [01:32:01] John Lear:  
-Just to give you an example of what I'm talking about, about twenty-five years ago, you read in the paper about talking rock technology.
+Just to give you an example of what I'm talking about, about 25 years ago, you read in the paper about talking rock technology.
 
 [01:32:10] Art Bell:  
 Yes.

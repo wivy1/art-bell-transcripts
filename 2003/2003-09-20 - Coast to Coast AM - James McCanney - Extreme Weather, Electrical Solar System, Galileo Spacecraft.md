@@ -2081,7 +2081,7 @@ Any chance of sending you some mail?
 There's all kinds of chance of that, yes. But send me an email.
 
 [02:46:26] Caller 13 (Jim):  
-Yeah. Okay. I've got. I've been working. I've been listening to you for twelve years. I've solved the chaos problem. Are you familiar with that,
+Yeah. Okay. I've got. I've been working. I've been listening to you for 12 years. I've solved the chaos problem. Are you familiar with that,
 
 [02:46:36] Art Bell:  
 Mandelbrot? The what problem?

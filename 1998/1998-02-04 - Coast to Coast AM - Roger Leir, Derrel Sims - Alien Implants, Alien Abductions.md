@@ -359,7 +359,7 @@ And it's remarkable. What he puts three of them together and does a remarkable p
 Something, no doubt, knowledge acquired during an abduction.
 
 [00:29:37] Derrel Sims:  
-That seems to be the deal. Well, what's amazing about that, and something I had never and have not revealed to either one of the two people, is that the he describes three Möbius strip type objects, approximately eighteen feet tall, inside the craft that appear to power it.
+That seems to be the deal. Well, what's amazing about that, and something I had never and have not revealed to either one of the two people, is that the he describes three Möbius strip type objects, approximately 18 feet tall, inside the craft that appear to power it.
 
 [00:29:56] Art Bell:  
 Oh my!

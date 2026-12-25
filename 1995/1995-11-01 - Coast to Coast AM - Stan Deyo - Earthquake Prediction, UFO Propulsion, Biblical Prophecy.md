@@ -900,7 +900,7 @@ Yes. And comment about your book. I have this lady friend that's going to be get
 Well, as you notice, I have shut my mouth about it, and I'm waiting basically until I'm sure that just about everybody's got it, then I'll let the audience talk about the book. They can flame it or whatever they want to do.
 
 [00:55:03] Caller 10:  
-Well, after I read it, I'll probably call and make a comment. And also, now that's like I'm not in a real crime- high-crime area. I mean, we've got a university seven miles away.
+Well, after I read it, I'll probably call and make a comment. And also, now that's like I'm not in a real crime- high-crime area. I mean, we've got a university 7 miles away.
 
 [00:55:15] Art Bell:  
 So they might be listening.
@@ -998,7 +998,7 @@ Yeah, so do you. Stay right there. All right, more in a moment from the High Des
 [01:01:11] Art Bell:  
 All right, here I am from your friends in Madison, Wisconsin. Art, thanks for the Scallion update. We still want to do your numerology, but it appears that you don't want us to. Now we think we know why. You are not really named Art Bell. That's your radio name. We think your real name might be Steve. Well, it might. It might be Steve Boutros Boutros. By golly.
 
-Art, here's another one. Thought I'd mention that today actually marks the seventy. Ooh, this is serious. The 75th anniversary of commercial broadcasting in the USA. Station KDKA Pittsburgh is credited with the first commercial broadcast, November 2, 1920, with a broadcast of. You know, this is really. I wish I could tell you why this is so interesting. I'll be damned. November second, huh? I'll tell you what. I'll tell you tomorrow why this is so interesting. Ooh, talk about signs. Anyway, KDKA Pittsburgh is credited with the first broadcast on 2 November 1920 with a broadcast of the Harding-Cox election returns, asking the audience if they heard the cast. Then they should be respond by writing to the station. I'll be doggone. That's my board op, Ron at KTUC in Tucson. Ron, thank you, Ron. Ron, you get me a phone number if you would to get hold of you, Ron, because I will tell you something. It'll blow your mind. So it was November second, seventy-five years ago, the first commercial broadcast station went on the air. You have no idea how personally meaningful that is to me, and I can't tell you today why. Tomorrow I can tell you. 
+Art, here's another one. Thought I'd mention that today actually marks the seventy. Ooh, this is serious. The 75th anniversary of commercial broadcasting in the USA. Station KDKA Pittsburgh is credited with the first commercial broadcast, November 2, 1920, with a broadcast of. You know, this is really. I wish I could tell you why this is so interesting. I'll be damned. November second, huh? I'll tell you what. I'll tell you tomorrow why this is so interesting. Ooh, talk about signs. Anyway, KDKA Pittsburgh is credited with the first broadcast on 2 November 1920 with a broadcast of the Harding-Cox election returns, asking the audience if they heard the cast. Then they should be respond by writing to the station. I'll be doggone. That's my board op, Ron at KTUC in Tucson. Ron, thank you, Ron. Ron, you get me a phone number if you would to get hold of you, Ron, because I will tell you something. It'll blow your mind. So it was November second, 75 years ago, the first commercial broadcast station went on the air. You have no idea how personally meaningful that is to me, and I can't tell you today why. Tomorrow I can tell you. 
 
 Art, Pretty Good Privacy was named that way as a sort of joke. You see, it takes less than an infinite amount of time to decrypt it, not much less though, so it's only pretty good instead of perfect. This encryption program has scared our government so much that PGP has been classified as a military weapon in the same category as plutonium. You may think I'm kidding, but it's all true. Signed, Eric the Hacker. 
 
@@ -2994,7 +2994,7 @@ We stop there, and at the bottom of the hour, out of the bottom of the hour shoo
 Well, I'll tell you, the world's getting to be a small place. From Gil, the following facts at 3:20 a.m. Art, there is now a link from your web page to Stan Deyo's web page. So there it is, folks. It already exists. If you can get to my page, you can get to Stan's. Incredible. Really is a small world. And Stan Deyo, Stan, it really is getting to be a small world, isn't it?
 
 [03:02:56] Stan Deyo:  
-Well, since you let me read out my web page address over the air a few minutes ago, fifty people have already dialed in and started pulling files down.
+Well, since you let me read out my web page address over the air a few minutes ago, 50 people have already dialed in and started pulling files down.
 
 [03:03:05] Art Bell:  
 Yeah, see there you go. Amazing, It Is amazing. All right, Stan. The question was: Are we facing some sort of alien intervention, real or manufactured? I'll add that in order to, in effect, bring the world together against some common enemy, real or imagined.

@@ -349,7 +349,7 @@ No kidding. I've never seen anybody ask or get one.
 Right. Well, I hope that people will start asking because they'll feel better. I used to sip pure oxygen when I was flying, especially those last two years when I didn't feel well most of the time, and it makes a tremendous difference in your health on board and after landing. And it's a little expensive for the airlines. So at some point, do they? A lot of people start asking. They'll turn on the air in the first place.
 
 [00:33:00] Art Bell:  
-That's right. Do they? do they have to provide that to you without extra charge?
+That's right. Do they? Do they have to provide that to you without extra charge?
 
 [00:33:07] Diana Fairechild:  
 Yes, if you don't feel well in the plane, it's free.

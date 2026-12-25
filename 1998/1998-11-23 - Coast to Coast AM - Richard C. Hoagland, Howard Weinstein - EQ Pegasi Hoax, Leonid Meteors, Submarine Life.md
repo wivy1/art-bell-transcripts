@@ -1418,7 +1418,7 @@ That's entirely correct. That gentleman is telling you the absolute truth.
 So, 72 days down.
 
 [01:19:40] Howard Weinstein:  
-Ten weeks submerged.
+10 weeks submerged.
 
 [01:19:41] Art Bell:  
 My God! And 12 missiles, and you're just sitting there waiting to do that job to launch.

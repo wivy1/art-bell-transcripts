@@ -61,13 +61,13 @@ To demonstrate proof of principle. I mean, nowhere in this, either in the cargo 
 All right, can we go back to basics for a second? Here we've got this long tether out there.
 
 [00:09:58] Richard C. Hoagland:  
-Nine miles of it.
+9 miles of it.
 
 [00:09:59] Art Bell:  
 Yeah. Do the two of you agree that the length of the tether would lend itself to the acceptance of or the receiving of something from HAARP?
 
 [00:10:12] Richard C. Hoagland:  
-Oh, unquestionably. It is a thirteen-mile-long tuned resonator. If you irradiate it, let's break in any time you want. But if you if you irradiate this thing, bang away in what's called the F layer of the ionosphere, moving around the Earth every ninety minutes at roughly seventeen miles an hour, if you irradiate it from a transmitter anywhere on the Earth with the appropriate frequency that matches the impedance and the size of the antenna,
+Oh, unquestionably. It is a thirteen-mile-long tuned resonator. If you irradiate it, let's break in any time you want. But if you if you irradiate this thing, bang away in what's called the F layer of the ionosphere, moving around the Earth every 90 minutes at roughly seventeen miles an hour, if you irradiate it from a transmitter anywhere on the Earth with the appropriate frequency that matches the impedance and the size of the antenna,
 
 [00:10:43] Art Bell:  
 Right,
@@ -82,7 +82,7 @@ Is that about right, Doctor?
 Yes.
 
 [00:11:21] Richard C. Hoagland:  
-Because of the of the trapping properties and ducting waveguide properties of the ionosphere, which acts basically like a radio mirror, those very very very low frequency radio waves will literally bounce their way around the curvature of the Earth until they cross this antenna, which then will resonate with them wondrously and will re-radiate them in a spherical pattern straight down over whatever it happens to be passing over at that moment in its orbit around the Earth, which is where the orbit itself becomes a very interesting thing to look at. Which, of course, in the last couple three days, we have been looking at it, and the orbit is passing over some very interesting things. And the most interesting thing for me, Nick, is it's passing directly every ninety minutes. Well, actually, only for one period of time every ninety minutes, and then it would it would come back over a period of a week and it would pass over it again because the orbit is not constant. It is shifting backward because of some complexities of celestial mechanics. But for a time period, let's say a window for a day or so, this spacecraft, this antenna, will pass directly over the Great Pyramid at Giza. I think that's what they're looking for, because gentlemen, and Nick, I know you don't know this, but you're going to have one Alcanah experience. The sighting of the HAARP transmitter at 62 North and 145 West is perfect for the hyperdimensional connection to probing the Giza Plateau from Alaska.
+Because of the of the trapping properties and ducting waveguide properties of the ionosphere, which acts basically like a radio mirror, those very very very low frequency radio waves will literally bounce their way around the curvature of the Earth until they cross this antenna, which then will resonate with them wondrously and will re-radiate them in a spherical pattern straight down over whatever it happens to be passing over at that moment in its orbit around the Earth, which is where the orbit itself becomes a very interesting thing to look at. Which, of course, in the last couple three days, we have been looking at it, and the orbit is passing over some very interesting things. And the most interesting thing for me, Nick, is it's passing directly every 90 minutes. Well, actually, only for one period of time every ninety minutes, and then it would it would come back over a period of a week and it would pass over it again because the orbit is not constant. It is shifting backward because of some complexities of celestial mechanics. But for a time period, let's say a window for a day or so, this spacecraft, this antenna, will pass directly over the Great Pyramid at Giza. I think that's what they're looking for, because gentlemen, and Nick, I know you don't know this, but you're going to have one Alcanah experience. The sighting of the HAARP transmitter at 62 North and 145 West is perfect for the hyperdimensional connection to probing the Giza Plateau from Alaska.
 
 [00:13:07] Art Bell:  
 Now, I guess we need to catch Nick up a little bit. Nick, are you familiar with Richard's hyperdimensional physics?

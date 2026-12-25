@@ -77,7 +77,7 @@ I'm located in Lindenhurst, Long Island
 Lindenhurst, Long Island. All right. You apparently were a mate on a commercial fishing boat of some kind?
 
 [00:02:21] Bill Lisle:  
-Yes, I was first mate on a charter boat fishing for blue fish about six miles off the beach.
+Yes, I was first mate on a charter boat fishing for blue fish about 6 miles off the beach.
 
 [00:02:29] Art Bell:  
 On that night?

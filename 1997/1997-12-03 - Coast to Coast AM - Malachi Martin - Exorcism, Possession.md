@@ -1510,7 +1510,7 @@ My mother, another woman, and a young child in front of a fence with a house in 
 Yes.
 
 [01:34:08] Caller 3:  
-But the creature looks about four feet tall, a little hunched over, black kind of shawl, very kind of like a big nose, very very evil looking, and I am concerned that this could be demonic, and I am concerned about the intergenerational kind of effect that can have on. And if I
+But the creature looks about 4 feet tall, a little hunched over, black kind of shawl, very kind of like a big nose, very very evil looking, and I am concerned that this could be demonic, and I am concerned about the intergenerational kind of effect that can have on. And if I
 
 [01:34:27] Malachi Martin:  
 Yeah yeah was there any trouble? There any trouble? And have you got the picture yet?
@@ -2209,7 +2209,7 @@ Yes,
 Yes,
 
 [01:59:33] Malachi Martin:  
-Arguably more going on today than ever any records indicate. The records we have, and the records are very good, are very detailed. But arguably there's much more today, and in the last fifty years, the last the second half of this century has been a bumper crop.
+Arguably more going on today than ever any records indicate. The records we have, and the records are very good, are very detailed. But arguably there's much more today, and in the last 50 years, the last the second half of this century has been a bumper crop.
 
 [01:59:57] Art Bell:  
 So that really at the very moment in history, a critical moment, when the church ought to be going in the direction that you would have it go, it's going exactly the other way.
@@ -2515,7 +2515,7 @@ Yes.
 How long did it last?
 
 [02:13:44] Caller 13:  
-Ah, it lasted seemed like for twenty seconds.
+Ah, it lasted seemed like for 20 seconds.
 
 [02:13:48] Malachi Martin:  
 Has it occurred again?

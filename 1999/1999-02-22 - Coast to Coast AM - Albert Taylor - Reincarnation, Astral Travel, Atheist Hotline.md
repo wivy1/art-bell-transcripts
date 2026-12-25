@@ -2350,7 +2350,7 @@ Explosive munitions, everything.
 How excuse me? How big is Kingsville, Texas?
 
 [02:10:19] Caller 11 (Jim):  
-A town of about 25,000 to 30,000 people, a little sleepy college town down about forty miles west of Corpus Christi, Texas.
+A town of about 25,000 to 30,000 people, a little sleepy college town down about 40 miles west of Corpus Christi, Texas.
 
 [02:10:28] Art Bell:  
 Man, I bet that got their attention.

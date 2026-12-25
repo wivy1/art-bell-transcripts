@@ -116,7 +116,7 @@ Well, as you know, I spoke with John Heckscher and gave him the opportunity to c
 Yes,
 
 [00:15:05] Art Bell:  
-He talked to me about the project, and frankly, oh, I think we talked about thirty minutes, and by the time it was done, it sounded like something Boy Scouts were doing.
+He talked to me about the project, and frankly, oh, I think we talked about 30 minutes, and by the time it was done, it sounded like something Boy Scouts were doing.
 
 [00:15:17] Nicholas J. Begich:  
 You know, we had one legislative hearing here in Alaska. We had it in April, and you know, it was telling. We each brought our own group of experts to the table to that dialogue, and you know, and it was telling. And what we found is that they're willing only to confront a few issues on the entire project, and what they've defaulted to are you know third party regulatory bodies that have certain controls over certain aspects, but they won't take us on on the on the major issues, which is really unfortunate.

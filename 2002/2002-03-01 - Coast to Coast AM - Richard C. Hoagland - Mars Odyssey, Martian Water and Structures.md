@@ -1535,7 +1535,7 @@ Took a picture in the infrared, a few miles away from this picture, Art, which w
 Right.
 
 [01:47:08] Richard C. Hoagland:  
-Just go to Enterprise and look at tonight's second story after the We Are Right story, which is today's story. Look at yesterday's, which is the game's afoot again, and you will find a series of images, including the missing infrared image for the last thirteen years. We found it. We dug it up, and we put it out there.
+Just go to Enterprise and look at tonight's second story after the We Are Right story, which is today's story. Look at yesterday's, which is the game's afoot again, and you will find a series of images, including the missing infrared image for the last 13 years. We found it. We dug it up, and we put it out there.
 
 [01:47:30] Art Bell:  
 Oh,
@@ -1919,7 +1919,7 @@ Yeah, maybe Rome might have looked like that from-
 I don't know. We've never had Rome from a an aerial photography.
 
 [02:11:09] Richard C. Hoagland:  
-All right, let's introduce the idea of scale here. Okay. Yeah. We're used to seeing cities of a certain scale because most people are five feet, six feet, something like that, right?
+All right, let's introduce the idea of scale here. Okay. Yeah. We're used to seeing cities of a certain scale because most people are 5 feet, 6 feet, something like that, right?
 
 [02:11:18] Caller 3:  
 Right.

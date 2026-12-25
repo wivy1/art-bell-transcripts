@@ -140,7 +140,7 @@ Well, we'll see. We find out soon.
 Yeah, we will. Thank you.
 
 [00:17:02] Caller 2 (Fritz):  
-Billy Meier brought it up very big time in twenty years ago, and everybody's spinning a story. So let's pay attention what Billy Meier had to say back twenty years ago.
+Billy Meier brought it up very big time in twenty years ago, and everybody's spinning a story. So let's pay attention what Billy Meier had to say back 20 years ago.
 
 [00:17:09] Art Bell:  
 All right, Fritz, as you well know, there are those who would be as adamantly objecting to any mention of Billy Meier and what Billy Meier had to say as you objected to what Bruce Goldberg had to say. East of the Rockies, you're on the air. Good morning. Where are you, please?
@@ -563,7 +563,7 @@ It does.
 You've got photographs of this.
 
 [00:30:56] Caller 7 (Sharon):  
-Yeah, and a broomstick standing by itself. And then my husband's like, oh, he's six four, and I'm five eight. Well, we can stand about eight feet apart.
+Yeah, and a broomstick standing by itself. And then my husband's like, oh, he's six four, and I'm five eight. Well, we can stand about 8 feet apart.
 
 [00:31:07] Art Bell:  
 Yes.
@@ -1090,7 +1090,7 @@ It's but it's all it's a much bigger scale calendar than people think, because w
 Okay.
 
 [00:55:50] Whitley Strieber:  
-Now the change of age that's taking place now is not just reaching the millennium, the second millennium after the birth of Christ. It is also the beginning of the age of Aquarius. In other words, we are now we were replaced on the astrological calendar two thousand years ago.
+Now the change of age that's taking place now is not just reaching the millennium, the second millennium after the birth of Christ. It is also the beginning of the age of Aquarius. In other words, we are now we were replaced on the astrological calendar 2,000 years ago.
 
 [00:56:13] Art Bell:  
 What does the beginning? Explain to me what Aquarius means. I mean, I guess I've seen movies that would suggest Aquarius is the beginning of a cycle of peace and tranquility, and maybe I'm all wet about that. What does the age of Aquarius mean?
@@ -2898,7 +2898,7 @@ And physically wrecked. Sometimes, I mean, they were intense, but I never felt t
 Right.
 
 [03:18:51] Whitley Strieber:  
-Which was, but it was only about thirty seconds in what I would say was normal reality. This one just proceeded. It was like, and I just wondered, you know, who this man was. I've even thought to myself that maybe he was just a perfectly ordinary person who woke me up out of a dead sleep, and I just reacted this way, but I don't think so.
+Which was, but it was only about 30 seconds in what I would say was normal reality. This one just proceeded. It was like, and I just wondered, you know, who this man was. I've even thought to myself that maybe he was just a perfectly ordinary person who woke me up out of a dead sleep, and I just reacted this way, but I don't think so.
 
 [03:19:15] Caller 22 (Mike):  
 Well, that was you mentioned if I'd read Communion. Now, I read Communion. I read it. I spent the night with it, and I fell asleep that night and I had a an interesting dream, and that's why I was kind of talking to you about this. Yeah. And I in the dream I was just laying there and these apparently tan type beings, small, were just scurrying around at an extremely rapid pace, and it was a very instantaneous kind of thing. I heard my daughter crying in the bedroom. I woke up, and it was all over. But it was a really weird experience, and that's why I guess I was kind of talking to you a little bit about dreams and you know hey I guess I thought it was a dream, and that's the way I still feel today it was a dream. You know.

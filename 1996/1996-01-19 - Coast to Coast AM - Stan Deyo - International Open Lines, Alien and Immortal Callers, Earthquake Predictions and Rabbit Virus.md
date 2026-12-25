@@ -238,7 +238,7 @@ Hi, Art. This is Jeff, the record cat from Milwaukee, six twenty WTMJ.
 Yes, sir.
 
 [00:35:35] Caller 3 (Jeff):  
-Yeah, just wanted to inform you, just in case somebody didn't call you about the weather down here. Yesterday, topped out about fifty three degrees about noonish. The temperature fell, and by about ten o'clock at night, it was about ten degrees with a windchill about twenty five below.
+Yeah, just wanted to inform you, just in case somebody didn't call you about the weather down here. Yesterday, topped out about fifty three degrees about noonish. The temperature fell, and by about ten o'clock at night, it was about 10 degrees with a windchill about twenty five below.
 
 [00:35:52] Art Bell:  
 Huh. What about now?
@@ -1196,7 +1196,7 @@ All right. We don't have a lot of time. We don't have a lot of time here. So, wh
 Yeah. Okay. Well, just forward to that, we about a mile forward of that, we tow a thermistor V-fin, which takes a continuous reading of salinity, temperature, and depth, so that the computers can make sure that the sonic signal is accurate. And forward of that, we have a side scan sonar, which takes a side picture of the, so that you get a contour of the bottom.
 
 [01:21:20] Art Bell:  
-We've got about thirty seconds.
+We've got about 30 seconds.
 
 [01:21:21] Caller 10 (John):  
 Right. Okay. So we're towing this, and the thermistor V-fin, an alarm went off, and the thermistor V-fin came flipping up to the surface. So the scientists came running up from the computer room, and by that time the array went over the spot.
@@ -1250,7 +1250,7 @@ So there was some cloud cover at the time, and it was there were like beams, alm
 Right.
 
 [01:25:34] Caller 10 (John):  
-And meantime, they're trying to reel in the the thermistor V-fin and you know get it back on board to see what happened. And a target appeared on the radar, which at that time was about four miles behind us, so about a mile behind the array we were towing. And it was a big target. It looked, you know, like almost the size of a super tanker would show up at that distance on our radar.
+And meantime, they're trying to reel in the the thermistor V-fin and you know get it back on board to see what happened. And a target appeared on the radar, which at that time was about 4 miles behind us, so about a mile behind the array we were towing. And it was a big target. It looked, you know, like almost the size of a super tanker would show up at that distance on our radar.
 
 [01:25:59] Art Bell:  
 Yes.
@@ -1286,7 +1286,7 @@ Yeah, I would. You know, it would be in the class of a VLCC, a very large crude 
 All right, I've got to move on here, but I want to know how did you lose it or how did it disappear or?
 
 [01:27:59] Caller 10 (John):  
-Well, it the the target remained on the radar for about twenty minutes as we were you know continuing to track west and and then it just you know faded out or disappeared. I don't know whether the thing submerged or went off somewhere, but in any case, we didn't pick it up on the radar. And you know we turn around and go back and and we we do a sort of zigzag transect all along that area, and we didn't encounter anything like that again.
+Well, it the the target remained on the radar for about 20 minutes as we were you know continuing to track west and and then it just you know faded out or disappeared. I don't know whether the thing submerged or went off somewhere, but in any case, we didn't pick it up on the radar. And you know we turn around and go back and and we we do a sort of zigzag transect all along that area, and we didn't encounter anything like that again.
 
 [01:28:30] Art Bell:  
 Well, sounds
@@ -1856,7 +1856,7 @@ Well, no, because this is for people even further out than you.
 Oh, gee, I've been trying to get you for a month.
 
 [01:56:34] Art Bell:  
-I understand, sir. Call me back in about ten minutes. Ten four. All right, ten four. It was a CBer. Ten four. So we are a connection. Our connection, you know, our connection to London, and our connection to Perth, Australia. Even the Arctic Circle was better than the one we just had to Honolulu. Go figure. Call the wild card lines area 702-727-1295. Wait a minute, we got we got to start all over again, Bob. We're not allowed to give last names on the air, so let's try it from the top. Your name is Bob.
+I understand, sir. Call me back in about 10 minutes. Ten four. All right, ten four. It was a CBer. Ten four. So we are a connection. Our connection, you know, our connection to London, and our connection to Perth, Australia. Even the Arctic Circle was better than the one we just had to Honolulu. Go figure. Call the wild card lines area 702-727-1295. Wait a minute, we got we got to start all over again, Bob. We're not allowed to give last names on the air, so let's try it from the top. Your name is Bob.
 
 [01:57:11] Caller 13 (Bob):  
 Yes, sir.
@@ -2447,7 +2447,7 @@ Well, when I was about fourteen, I had a dream, or I don't know whether it was a
 She was she was on the what?
 
 [02:24:17] Caller 20:  
-On a dais, was like about three feet off the ground.
+On a dais, was like about 3 feet off the ground.
 
 [02:24:20] Art Bell:  
 Oh yes, I see. Okay. And
@@ -2671,7 +2671,7 @@ You can increase the efficiency on my geo?
 Yes.
 
 [02:29:11] Art Bell:  
-It already does sixty miles to the gallon.
+It already does 60 miles to the gallon.
 
 [02:29:13] Caller 21:  
 Not light years, but you are very remote. All you humans are.
@@ -3755,7 +3755,7 @@ Yeah. Remember I asked you about one of your pieces of buffer music a couple of 
 I think that it's Classical Gas by Anderson.
 
 [03:06:47] Caller 33 (Scott):  
-Can I play about ten seconds of it?
+Can I play about 10 seconds of it?
 
 [03:06:49] Art Bell:  
 Go ahead.

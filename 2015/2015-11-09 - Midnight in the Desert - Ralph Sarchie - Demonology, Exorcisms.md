@@ -11,7 +11,7 @@ I'm going to deal with something. I hope finally and forever more. You may remem
 And I would like to welcome you, Sergeant Sarchie Ralph Sarchie, to Midnight in the Desert, which is the name of my new show here.
 
 [00:07:15] Ralph Sarchie:  
-Well, thank you, Art. I really appreciate it. And please call me Ralph. I've been retired for eleven years now.
+Well, thank you, Art. I really appreciate it. And please call me Ralph. I've been retired for 11 years now.
 
 [00:07:21] Art Bell:  
 Okay, Ralph. But I bet you still watch TV sometimes, huh?

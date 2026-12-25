@@ -57,7 +57,7 @@ Yes.
 His name is Doctor Carl Baugh, and he has a television show on TBN. It's called Creation in the 21st Century.
 
 [00:13:19] Art Bell:  
-I'm going to have another creationist, sir, on very shortly. I'll put him on the list as well. But I've got a creationist, one of the better ones, who's been on the program, who I will not name right now, who makes a very very strong argument that man has only been on Earth for six thousand years, and that everything happened precisely as stated in the Bible. Now I know that's very a conservative position, we'll say, but it makes for very very interesting arguments. And who knows the real truth? Personally, I think the real truth is being uncovered all around the world right now. Whether or not in our lifetimes it'll be recognized and taught, you know, as a real truth, I think that one's up for debate. First-time caller line, you are on the air. Good morning.
+I'm going to have another creationist, sir, on very shortly. I'll put him on the list as well. But I've got a creationist, one of the better ones, who's been on the program, who I will not name right now, who makes a very very strong argument that man has only been on Earth for 6,000 years, and that everything happened precisely as stated in the Bible. Now I know that's very a conservative position, we'll say, but it makes for very very interesting arguments. And who knows the real truth? Personally, I think the real truth is being uncovered all around the world right now. Whether or not in our lifetimes it'll be recognized and taught, you know, as a real truth, I think that one's up for debate. First-time caller line, you are on the air. Good morning.
 
 [00:14:20] Caller 2:  
 Good morning.
@@ -1633,7 +1633,7 @@ So we were getting, and I remember all of the analysts that we were talking abou
 Yeah, that's right. But you're talking about doubling that, Harry, and if you were to double that, the impact on our economy would you care to elucidate? What would the
 
 [01:41:52] Harry Braun:  
-Well, yeah, let's talk about Germany for just a second because that's happened. It's happened more than ten years ago, and let's talk about Japan because it's happened there. We are the only major industrialized country that basically does not tax fuels on a scale that puts them at about $3 to $4 a gallon. Every other country is at that level, and the last time I checked ours, I was in Germany not too long ago. Their economy is doing just fine, thank you. And you can't there's so many cars on the road you have a hard time finding a place to park.
+Well, yeah, let's talk about Germany for just a second because that's happened. It's happened more than 10 years ago, and let's talk about Japan because it's happened there. We are the only major industrialized country that basically does not tax fuels on a scale that puts them at about $3 to $4 a gallon. Every other country is at that level, and the last time I checked ours, I was in Germany not too long ago. Their economy is doing just fine, thank you. And you can't there's so many cars on the road you have a hard time finding a place to park.
 
 [01:42:25] Art Bell:  
 That's all true.
@@ -2163,7 +2163,7 @@ No.
 If there is one like that, we need to junk it.
 
 [02:10:04] Harry Braun:  
-But I do know, Art, that this whole oil Middle East situation has been dominating our foreign policy for the past forty years.
+But I do know, Art, that this whole oil Middle East situation has been dominating our foreign policy for the past 40 years.
 
 [02:10:12] Art Bell:  
 Hell, it could be the end of the world, Harry.

@@ -5,7 +5,7 @@
 **Topics:** UFO Lawsuit, Western Sky Sightings, Rocket Reentry Debate  
 
 [00:00:00] Art Bell:  
-Again, to report to you from Oregon, from California, from all over the West, people have observed something traversing our skies that took anywhere from a minute by witnesses to two minutes to cross our skies in a very fiery way, floating across. It just- I don't see how any meteor could take that long to cross our skies. There's no way. So about ten seconds before I had to come back on the air, and I hope I made it. We got power back up again. We're trying to gather ourselves together here, and I do think we're on the air. But something has occurred. The power failure may be totally unrelated to the events in our skies. We'll find out. Peter Gersten is coming along in a few moments, assuming everything continues to tick along.
+Again, to report to you from Oregon, from California, from all over the West, people have observed something traversing our skies that took anywhere from a minute by witnesses to two minutes to cross our skies in a very fiery way, floating across. It just- I don't see how any meteor could take that long to cross our skies. There's no way. So about 10 seconds before I had to come back on the air, and I hope I made it. We got power back up again. We're trying to gather ourselves together here, and I do think we're on the air. But something has occurred. The power failure may be totally unrelated to the events in our skies. We'll find out. Peter Gersten is coming along in a few moments, assuming everything continues to tick along.
 
 [00:00:51] Art Bell:  
 All right. Once again, there are a series of events going on. They're pretty weird right now. We have had an event in our western skies with an object or objects. Some saw many traversing the sky for a very long period of time from west to east. At the bottom of the hour, as soon as Peter Davenport has had the opportunity to gather the witnesses and record things for you, we're going to have a comprehensive report put together for you. In the meantime, synchronistically, we had planned to have Peter- we are in fact going to have Peter Gersten on in a moment. Peter Gersten is our nation's only UFO attorney, and I hope all goes well. Again, we're on emergency power here. The entire valley in which I live has lost power for whatever reason. It could be the fires in the San Bernardino Mountains. I suppose that might have something to do with it, but something major has gone down for some reason. Hopefully, not related to what happened in the skies. I have no idea what's going on, so bear with me, everybody, and we'll make it through all this as best we can. Peter Gersten, as I said, is our nation's only UFO attorney. He is filing a major lawsuit. He's got a brand new website up as of tonight. As a matter of fact, Keith Rowland is the man, the genius behind the construction of this excellent website, which I can't get to right now because I've got my computers down. This is going to be one of those nights. I can tell. So let us go to Peter Gersten, but stand by because we will be getting a report shortly from Peter Davenport. Peter, Peter, Peter, indeed. Welcome to the program.
@@ -14,7 +14,7 @@ All right. Once again, there are a series of events going on. They're pretty wei
 Good evening, Arthur. How are you?
 
 [00:02:52] Art Bell:  
-Well, it figures. How am I? Ten seconds before I went back on the air, all the power went away for the entire valley here. I had to go to generator, and something is happening in our skies right now.
+Well, it figures. How am I? 10 seconds before I went back on the air, all the power went away for the entire valley here. I had to go to generator, and something is happening in our skies right now.
 
 [00:03:05] Peter Gersten:  
 It's a great story. It sounds like it.
@@ -275,7 +275,7 @@ It's certainly not crash dummies or swamp gas. That's for sure.
 No, no, indeed not. So you've got some audio for us?
 
 [00:22:55] Peter Davenport:  
-Yeah, let me play one short clip. I think is about forty seconds. This comes from a family in Chico, California. I think mother and four children were able to see the objects and they counted them. Let's just go to the cut. Here we go.
+Yeah, let me play one short clip. I think is about 40 seconds. This comes from a family in Chico, California. I think mother and four children were able to see the objects and they counted them. Let's just go to the cut. Here we go.
 
 [00:23:09] Unknown Speaker 1 (recording):  
 It's Wednesday night at 9:34, and my boys and I were just outside and saw a group of glittery-tailed UFOs going from northwest to southeast across our from horizon to horizon. It took- they were visible for probably a minute, a minute and a half.
@@ -329,7 +329,7 @@ I wonder, Peter, how far east it was seen? In other words, if people here in Nev
 Yeah, I haven't taken any reports from Nevada yet. I'm intrigued by the fact that your power is out there, Art, because they were headed right in your direction.
 
 [00:25:32] Art Bell:  
-The entire valley is out. I have no idea what happened, but just prior to the hour, actually coming back, ten seconds, literally before I was due to come back from the news, all power went off in the valley, and we had to scramble and get the generator on, and that's we're still on emergency power. Now, I've got my internet is down at the moment, so
+The entire valley is out. I have no idea what happened, but just prior to the hour, actually coming back, 10 seconds, literally before I was due to come back from the news, all power went off in the valley, and we had to scramble and get the generator on, and that's we're still on emergency power. Now, I've got my internet is down at the moment, so
 
 [00:25:54] Peter Davenport:  
 So is mine.
@@ -398,7 +398,7 @@ Yeah, I have a few more cuts here that are particularly interesting. The next on
 All right.
 
 [00:30:14] Unknown Speaker 3 (recording):  
-Northern California, just south of Mount Shasta. At 9:30, I was looking up outside of my truck. I'm a driver. I saw a bunch of diagonal line of white dots with a long trail of golden, fiery color straight up in the sky, heading north to south. It had a leader in front of it with the same tail behind it. I counted for fifteen seconds before it got out of sight. It did not dissipate at all. The color was bright until it was out of sight. With my arm at a distance, it was about three inches between my thumb and forefinger.
+Northern California, just south of Mount Shasta. At 9:30, I was looking up outside of my truck. I'm a driver. I saw a bunch of diagonal line of white dots with a long trail of golden, fiery color straight up in the sky, heading north to south. It had a leader in front of it with the same tail behind it. I counted for 15 seconds before it got out of sight. It did not dissipate at all. The color was bright until it was out of sight. With my arm at a distance, it was about three inches between my thumb and forefinger.
 
 [00:30:50] Peter Davenport:  
 Three inches between thumb and forefinger. That's-
@@ -968,7 +968,7 @@ We just took a report from a young woman in the Portland area who reported that 
 Really?
 
 [01:15:47] Peter Davenport:  
-Now, in addition to that, we just took a report not ten minutes ago from a gentleman who lives in the vicinity of Portland, Oregon, and they were monitoring military frequencies with their scanners. He reports.
+Now, in addition to that, we just took a report not 10 minutes ago from a gentleman who lives in the vicinity of Portland, Oregon, and they were monitoring military frequencies with their scanners. He reports.
 
 [01:15:59] Art Bell:  
 Uh-huh.
@@ -1394,7 +1394,7 @@ Here we go.
 They're fast jets.
 
 [01:33:13] Peter Davenport:  
-Oh, this is gentleman in Utah who's reporting jet activity near Elsinore, Utah. This is ten minutes ago.
+Oh, this is gentleman in Utah who's reporting jet activity near Elsinore, Utah. This is 10 minutes ago.
 
 [01:33:22] Art Bell:  
 Okay, go ahead.
@@ -1796,7 +1796,7 @@ I just now got it.
 Yeah, it's interesting. One flaw I noticed in that report: it said the F-15s were at what did you say, 45,000 or 50,000 feet?
 
 [01:50:55] Art Bell:  
-Forty-eight thousand feet.
+48,000 feet.
 
 [01:50:56] Peter Davenport:  
 48,000 feet. But then it went on to say that weather was obscuring their view of these objects.

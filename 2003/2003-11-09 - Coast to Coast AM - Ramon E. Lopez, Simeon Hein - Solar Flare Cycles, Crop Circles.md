@@ -1605,7 +1605,7 @@ Yeah, I know it's another possibility. It's the balls of light seem to have thei
 Yes.
 
 [02:07:18] Simeon Hein:  
-Yeah, I mean, Busty Taylor reported that ten years ago.
+Yeah, I mean, Busty Taylor reported that 10 years ago.
 
 [02:07:22] Art Bell:  
 Okay, implication there. This field, whatever the hell it is, extends way up.

@@ -290,7 +290,7 @@ Yeah, that's it. Wolf Blitzer. He said that the word there is that obviously it 
 Well, it's a it was a heartland.
 
 [00:31:35] Marshall Barnes:  
-I know, but see that's the thing. It was a heartland. So there's going to be a lot of distortion. In other words, right now, as of this moment, what a lot of the material that's come out in terms of news reports is pretty true and on target. After this, the spin control is definitely going to go in, and they're going to start distorting the whole issue, like Bill Maher was doing, like saying it was only twelve people. It wasn't only twelve people. I mean, you're talking about a big auditorium. You know, it's 360 degrees around in terms of the audience. So you never saw all of who was doing what, particularly because a lot of times they weren't showing doing close-ups of those people on the camera. So you would have a shot where they would see what was going on in the platform, but there are these people behind the camera doing things. People beyond the camera view to the left doing things. They never did see what was going on unless they were actually there.
+I know, but see that's the thing. It was a heartland. So there's going to be a lot of distortion. In other words, right now, as of this moment, what a lot of the material that's come out in terms of news reports is pretty true and on target. After this, the spin control is definitely going to go in, and they're going to start distorting the whole issue, like Bill Maher was doing, like saying it was only 12 people. It wasn't only 12 people. I mean, you're talking about a big auditorium. You know, it's 360 degrees around in terms of the audience. So you never saw all of who was doing what, particularly because a lot of times they weren't showing doing close-ups of those people on the camera. So you would have a shot where they would see what was going on in the platform, but there are these people behind the camera doing things. People beyond the camera view to the left doing things. They never did see what was going on unless they were actually there.
 
 [00:32:24] Art Bell:  
 So what we saw on TV and what you saw in person
@@ -623,7 +623,7 @@ Yes.
 Now that's a lot of hope for a lot of people.
 
 [01:06:40] Ronald Klatz:  
-Well, I think it's a I think it's a very positive story. I think that the biotechnology is advancing so incredibly rapidly, especially in these new frontier areas. I mean, you know, virtually viral drug therapy was virtually unknown ten years ago.
+Well, I think it's a I think it's a very positive story. I think that the biotechnology is advancing so incredibly rapidly, especially in these new frontier areas. I mean, you know, virtually viral drug therapy was virtually unknown 10 years ago.
 
 [01:07:04] Art Bell:  
 Well, well, here's a recent example. I, along with a zillion other people in this country, came down with this god-forsaken flu. I came down with the flu, and it was always my contention that when you get the flu, there's nothing you can do. You drink liquids, you do the basics, and you wait until it leaves you. This was the worst I've ever had in my life, and so I finally gave in, and I went to the doctor. And when I went to the doctor, he said, "Why the hell weren't you here last week?" I said, "For what? I mean, what can you really do?" And he gave me antiviral medicine, and he said, "Didn't you know that we've got antiviral medicines now?" And doctor, in two days, I was a million percent better. I couldn't believe it. I didn't think you could do anything with the flu.
@@ -1400,7 +1400,7 @@ So a law that bans cloning does that protect us from the evildoers, or does that
 Where is the cloning technology going? I mean, a few minutes ago we talked about monkeys with heads moved from one monkey to another who lived. We talked about the possibility of a human being born from a cow. Where are we going here?
 
 [02:13:22] Ronald Klatz:  
-Well, we're going quite literally any place we want to. That is the promise of the biotechnological revolution. I mean, look at the incredible changes the world has seen in the electronics revolution in just the last thirty years because of new computer technology.
+Well, we're going quite literally any place we want to. That is the promise of the biotechnological revolution. I mean, look at the incredible changes the world has seen in the electronics revolution in just the last 30 years because of new computer technology.
 
 [02:13:39] Art Bell:  
 Oh yes.
@@ -1412,7 +1412,7 @@ Okay. I mean, you know, you're running a national radio show, a national radio n
 Not compound, Doctor. Janet Reno attacks compound. I'm sorry, I have a home here.
 
 [02:13:59] Ronald Klatz:  
-Oh. Okay. You know, this was unthinkable thirty years ago. This was unthinkable, probably even fifteen years ago. But you can command incredible power thanks to modern technology, electronic technologies. Well, the same increase in power is happening now in biomedical technology, and it will lead to incredibly wonderful developments and maybe some scary developments.
+Oh. Okay. You know, this was unthinkable 30 years ago. This was unthinkable, probably even 15 years ago. But you can command incredible power thanks to modern technology, electronic technologies. Well, the same increase in power is happening now in biomedical technology, and it will lead to incredibly wonderful developments and maybe some scary developments.
 
 [02:14:27] Art Bell:  
 But you know what, Doctor? While what you said about me is absolutely true, I feel a horrible weight of responsibility and worry and concern about the reach and the amount of power I have because of the number of people that I'm able to address. I'm not comfortable with that, and I'm not.
@@ -1661,7 +1661,7 @@ I think socialism has proven itself to be a flawed philosophy for many of the ec
 Then there's really no getting away from the fact, though, that anti-aging and cloning technology are going to be available to those of means.
 
 [02:32:57] Ronald Klatz:  
-Well, certainly, but then so were cellular telephones only available to those of means initially, and the prices come down. I mean, anti-aging therapy and an anti-aging medicine program. Twenty years ago, would have cost the same thing we do today for say four thousand dollars. You couldn't have gotten it twenty years ago, but if you even tried, you would have spent fifty to one hundred thousand dollars.
+Well, certainly, but then so were cellular telephones only available to those of means initially, and the prices come down. I mean, anti-aging therapy and an anti-aging medicine program. 20 years ago, would have cost the same thing we do today for say four thousand dollars. You couldn't have gotten it 20 years ago, but if you even tried, you would have spent fifty to one hundred thousand dollars.
 
 [02:33:22] Art Bell:  
 Okay. Wildcard line, you're on the air with Dr. Ronald Klatz.
@@ -2024,7 +2024,7 @@ Do you have any favorite theories?
 Well, I'm hoping that consciousness grows out of a complexity of computation, because if that is correct, then we will be able to create conscious thinking machines.
 
 [02:58:20] Art Bell:  
-If that is correct, and then it would be a sum total of speed and storage, and we are making immense progress in both areas. Doubling speed of processing every eighteen months. Storage has gone totally berserk.
+If that is correct, and then it would be a sum total of speed and storage, and we are making immense progress in both areas. Doubling speed of processing every 18 months. Storage has gone totally berserk.
 
 [02:58:39] Ronald Klatz:  
 Yep.

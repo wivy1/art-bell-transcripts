@@ -511,7 +511,7 @@ Hello, this is Jim from Twentynine Palms.
 Yes. Hi, Jim.
 
 [00:28:49] Caller 10 (Jim):  
-Hi. Yes, sir. I have a prediction for you. I'm an old desert rat. I've been out here in Twentynine Palms for twenty nine years, and back before that, when I was in the military, I traveled to the Hoover Dam and Davis Dam and that whole series of dams on the Colorado River. And it's my prediction that
+Hi. Yes, sir. I have a prediction for you. I'm an old desert rat. I've been out here in Twentynine Palms for 29 years, and back before that, when I was in the military, I traveled to the Hoover Dam and Davis Dam and that whole series of dams on the Colorado River. And it's my prediction that
 
 [00:29:15] Art Bell:  
 So it's like you're a damn old desert rat.

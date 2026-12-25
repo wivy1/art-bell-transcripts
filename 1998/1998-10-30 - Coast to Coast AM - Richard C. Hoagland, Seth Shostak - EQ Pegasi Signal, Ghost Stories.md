@@ -339,7 +339,7 @@ Yeah, this is-
 I have no way of confirming this.
 
 [00:43:15] Richard C. Hoagland:  
-The 60-foot radio telescope at the so-called Agassiz Station, which is located in north of eastern Massachusetts, just outside Harvard, the little town of Harvard. I've been by there many, many times. It is being run now by the Planetary Society, as part of a project called BETA, that is partially funded by subscriptions from members of the Planetary Society. That's the space group founded by Carl Sagan, the late Carl Sagan, and its funding comes in part from a donation from Steven Spielberg. Up until the 27th of October, these people were putting on the web every ten minutes the screen dumps of their signal search. As of the 27th, Art, they suddenly have canceled that, and they are now only doing a summation once per day. In other words, there's something funny going on at Harvard.
+The 60-foot radio telescope at the so-called Agassiz Station, which is located in north of eastern Massachusetts, just outside Harvard, the little town of Harvard. I've been by there many, many times. It is being run now by the Planetary Society, as part of a project called BETA, that is partially funded by subscriptions from members of the Planetary Society. That's the space group founded by Carl Sagan, the late Carl Sagan, and its funding comes in part from a donation from Steven Spielberg. Up until the 27th of October, these people were putting on the web every 10 minutes the screen dumps of their signal search. As of the 27th, Art, they suddenly have canceled that, and they are now only doing a summation once per day. In other words, there's something funny going on at Harvard.
 
 [00:44:04] Art Bell:  
 Do you have separate confirming information that they are in fact looking in the area of Pegasus?
@@ -813,13 +813,13 @@ He changed it.
 Yeah.
 
 [01:10:56] Seth Shostak:  
-And you got to say that's something interesting. The next point is what an incredible coincidence that he's claiming this is EQ Peg, EQ Pegasi, because that was the source where Jill Tarter and I found a very interesting, well, interesting for ten minutes, source of interference. But it was only interference. We looked at EQ Peg, actually with Arecibo, which has, what, about - it's about a thousand times the sensitivity of this fellow's system, probably more than that actually. And we didn't see any signal at any of the frequencies he claimed.
+And you got to say that's something interesting. The next point is what an incredible coincidence that he's claiming this is EQ Peg, EQ Pegasi, because that was the source where Jill Tarter and I found a very interesting, well, interesting for 10 minutes, source of interference. But it was only interference. We looked at EQ Peg, actually with Arecibo, which has, what, about - it's about a thousand times the sensitivity of this fellow's system, probably more than that actually. And we didn't see any signal at any of the frequencies he claimed.
 
 [01:11:31] Art Bell:  
 Is it not possible, though, that that signal - certainly it's possible a signal would be interrupted at the source for some period of time and then reappear?
 
 [01:11:40] Seth Shostak:  
-Always possible. Can't deny that. That's possible. But the point was that we, you know, we picked up a signal that, as I say, for ten minutes looked interesting, and then it was, you know, clearly identified as just another bit of interference, which, as I say, we get all the time. And then this guy, four weeks later, now claims that he's got a signal from the very same direction, and that's a bit as if, you know, a prospector in the Old West looking for gold comes across some mountain and, my God, he thinks he's found the mother lode.
+Always possible. Can't deny that. That's possible. But the point was that we, you know, we picked up a signal that, as I say, for 10 minutes looked interesting, and then it was, you know, clearly identified as just another bit of interference, which, as I say, we get all the time. And then this guy, four weeks later, now claims that he's got a signal from the very same direction, and that's a bit as if, you know, a prospector in the Old West looking for gold comes across some mountain and, my God, he thinks he's found the mother lode.
 
 [01:12:11] Art Bell:  
 Right.

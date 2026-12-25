@@ -89,7 +89,7 @@ Which means 99% of the people are getting zero time. But if you happen to be som
 Yes.
 
 [00:14:08] Peter Gorman:  
-Got life plus sixteen for forty grams of marijuana, an ounce and a half.
+Got life plus sixteen for 40 grams of marijuana, an ounce and a half.
 
 [00:14:12] Art Bell:  
 Good Lord.
@@ -311,7 +311,7 @@ Do you think that fellow, at the moment, do you think anyone in America would ne
 Oh, I absolutely agree. You know,
 
 [00:38:13] Peter Gorman:  
-I know it's all within two hours, say of someone who, for instance, maybe I've got sisters and they don't even know what a drug looks like. You know what I mean? Sure. So they, there, it's not two hours for them because they wouldn't even know what the heck to do. But for somebody who has some experience, if it's within a couple of hours, then we've got to say, excuse me, thirty years, the largest criminal justice system ever created on the planet, and these drugs are cheaper and more readily available now than they were thirty years ago. What we're doing doesn't work, at all. Anything has to be at least an attempt at an improvement. If it were medicalization, what if you know? 25 years ago, heroin was as high as $700 for a gram of something fairly pure. 20 years ago, in fact, probably 22 years ago, the last time I ever took a snort of cocaine, and I did, you know, indulge myself to the point where I had a little problem, or you know, which cost me a wife and money and everything I had. Yeah. But 20 years ago, my last snort, it was still 130, 140 dollars a gram. Do you know what that costs now, 30 years later?
+I know it's all within two hours, say of someone who, for instance, maybe I've got sisters and they don't even know what a drug looks like. You know what I mean? Sure. So they, there, it's not two hours for them because they wouldn't even know what the heck to do. But for somebody who has some experience, if it's within a couple of hours, then we've got to say, excuse me, thirty years, the largest criminal justice system ever created on the planet, and these drugs are cheaper and more readily available now than they were 30 years ago. What we're doing doesn't work, at all. Anything has to be at least an attempt at an improvement. If it were medicalization, what if you know? 25 years ago, heroin was as high as $700 for a gram of something fairly pure. 20 years ago, in fact, probably 22 years ago, the last time I ever took a snort of cocaine, and I did, you know, indulge myself to the point where I had a little problem, or you know, which cost me a wife and money and everything I had. Yeah. But 20 years ago, my last snort, it was still 130, 140 dollars a gram. Do you know what that costs now, 30 years later?
 
 [00:39:38] Art Bell:  
 No, I really don't.
@@ -488,7 +488,7 @@ No wait a minute. Wait a minute. We're at the bottom of the hour. This is a grea
 Peter Gorman is my guest. He's editor in chief of High Times magazine, and we're going to get phone lines open here in just a very few moments. So if you have a question for Peter, now would be a good time. Right, we're going to finish this story, and then we're going to go to the phones, Peter. So they scratched you, they put this stuff on you. You proceeded to sort of wet your pants and so forth, which I would too, not knowing what they had just given you. You know, maybe on your way toward a serious acid trip or something. Who knows? Or even worse. And what happened?
 
 [01:08:41] Peter Gorman:  
-Well, fifteen or so minutes later, I my heart started to beat fast and faster and faster, and I thought, okay, I'm going to explode, and this is all over, and I don't know how to undo this. And instead, fifteen minutes later, when I my heartbeat was still fast but kind of leveled off, I was ecstatic and fell into sleep. I imagined that I was carried because I didn't walk to a hammock, and I woke up a couple of hours later and heard a conversation. Thought someone was on the in the platform hut with me, and in fact I was alone. And in fact, the conversation that I heard might have been twenty yards away, two people speaking at a normal voice, and it occurred to me I could hear everything. And suddenly I felt strong and I felt big. And actually, what had happened was I had been zapped with the most bioactive substance ever discovered on the planet.
+Well, fifteen or so minutes later, I my heart started to beat fast and faster and faster, and I thought, okay, I'm going to explode, and this is all over, and I don't know how to undo this. And instead, 15 minutes later, when I my heartbeat was still fast but kind of leveled off, I was ecstatic and fell into sleep. I imagined that I was carried because I didn't walk to a hammock, and I woke up a couple of hours later and heard a conversation. Thought someone was on the in the platform hut with me, and in fact I was alone. And in fact, the conversation that I heard might have been twenty yards away, two people speaking at a normal voice, and it occurred to me I could hear everything. And suddenly I felt strong and I felt big. And actually, what had happened was I had been zapped with the most bioactive substance ever discovered on the planet.
 
 [01:09:37] Art Bell:  
 What was it?
@@ -830,7 +830,7 @@ I'll be working down there, but it's a year out of the office.
 Yeah, that's right. It sure is.
 
 [01:31:02] Peter Gorman:  
-And you know something about Peru? My hair curls. My skin gets good and dark. I lose those ten pounds, and I start to look like a real, you know, a real guy again, as opposed to somebody who's been sitting under fluorescents and answering phones forever.
+And you know something about Peru? My hair curls. My skin gets good and dark. I lose those 10 pounds, and I start to look like a real, you know, a real guy again, as opposed to somebody who's been sitting under fluorescents and answering phones forever.
 
 [01:31:20] Art Bell:  
 Yeah, and you come back with a whole different attitude. I'm sure. Yeah,

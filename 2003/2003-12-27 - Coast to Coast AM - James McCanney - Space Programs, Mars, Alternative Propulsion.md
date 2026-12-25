@@ -1457,7 +1457,7 @@ Populate space. They've got two billion people.
 Well, you've got a good point.
 
 [01:58:12] James McCanney:  
-And putting like my estimate of a hundred thousand people in space in five years.
+And putting like my estimate of 100,000 people in space in five years.
 
 [01:58:17] Art Bell:  
 But where would you put them? I mean, you're right. They've got a lot of people, two billion people. It's expensive right now to put people in space. Where would the Chinese put these people?

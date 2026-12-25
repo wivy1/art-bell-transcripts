@@ -50,7 +50,7 @@ I suppose that
 Video. Yeah.
 
 [00:02:04] Caller 1:  
-I don't know much about that, but in this dream, I was told that I was there was a little white man, about three foot tall, but he was sort of human. But I couldn't quite ever focus on him completely. Of all things, wearing a referee suit.
+I don't know much about that, but in this dream, I was told that I was there was a little white man, about 3 foot tall, but he was sort of human. But I couldn't quite ever focus on him completely. Of all things, wearing a referee suit.
 
 [00:02:24] Art Bell:  
 Oh, a what?
@@ -548,7 +548,7 @@ Absolutely, and it was very isolated, very secluded. The grass grew to about two
 Yes, along with two hundred pounds of dog.
 
 [00:24:59] K. T. Frankovich:  
-Two hundred pounds of aggressive, attack dogs who did not hesitate to bark at the slightest noise.
+200 pounds of aggressive, attack dogs who did not hesitate to bark at the slightest noise.
 
 [00:25:06] Art Bell:  
 Sure.
@@ -584,7 +584,7 @@ They totally ignored the sound. There was no indication that anyone was around. 
 Sure, it makes sense.
 
 [00:27:15] K. T. Frankovich:  
-So you can figure I was standing approximately thirty feet away.
+So you can figure I was standing approximately 30 feet away.
 
 [00:27:19] Art Bell:  
 Yes.
@@ -796,7 +796,7 @@ I would say the abdomen area was much larger, and it was longer. It was. It appe
 I certainly do.
 
 [00:42:28] K. T. Frankovich:  
-Like it was hanging, but it was moving. It was moving. It was a definite blue gray, almost a charcoal gray in color. I would say the fur was a good three inches to four inches long.
+Like it was hanging, but it was moving. It was moving. It was a definite blue gray, almost a charcoal gray in color. I would say the fur was a good 3 inches to 4 inches long.
 
 [00:42:43] Art Bell:  
 Long hair.
@@ -1178,7 +1178,7 @@ Thank you.
 Good night. That's K. T. Frankovich, Katie Frankovich, and it is the most a detailed, a careful description of an encounter with somebody, something from elsewhere that I think I've ever heard. That, along with Travis Walton and Betty and Barney Hill, and others of the same ilk, absolutely remarkable. Plans to eliminate all manned missions to the Moon and Mars. This is a remarkable development. I was sent this Gannett News Service story by Richard C. Hoagland, who we now have on the telephone from New Mexico, from KKOB country in New Mexico, Albuquerque. And I just I cannot fathom in my wildest dreams how this could possibly, possibly be. Now recall that Tom Van Flandern, who has always been, what's right word, I think very cautious in his pronouncements regarding Cydonia, who is responsible for much of the imaging that's coming up, is preparing America, preparing the world, for the fact that the things at Cydonia, the artifacts at Cydonia, the face on Mars, is not a natural item. It seems like the very last time you would announce that you are not going to send men to Mars, and yet in this Gannett News Service article, it's very clear that we have decided suddenly at exactly this very strange time in our history to not leave the planet. It's almost as though we have been prohibited from leaving our planet's atmosphere, or at least certainly touching down on any other body-the Moon, Mars, whatever. Some sort of prime directive at work. I don't know. In reverse, perhaps. Here is an Angstrom Science Award winner, a one-time advisor to Walter Cronkite, Daddy, and NASA, Richard C. Hoagland. Richard, welcome to the program here at the bottom of the hour.
 
 [01:15:05] Richard C. Hoagland:  
-Good morning, Art. We have what thirty seconds?
+Good morning, Art. We have what 30 seconds?
 
 [01:15:08] Art Bell:  
 Yeah, not a lot of time. But I mean, first of all, just confirm for me this Gannett News Service article. Why in the world would we suddenly not leave planet Earth?
@@ -1540,7 +1540,7 @@ And that, of course, connects with what's going on with Saddam Hussein.
 Right.
 
 [01:50:00] Richard C. Hoagland:  
-And is it bigger than Saddam Hussein? Remember, we are looking from Enterprise perspective at the largest imaginable scope here, which is the true history of the human species, remnants of ancient, glorious cultures that are probably human-derived in the rest of the solar system, on the moon, on Mars, at a government agency which tripped over this thirty years ago, and because of Brookings didn't know how to tell the rest of us, and succeeding administrations which have gotten deeper and deeper into the miasma of the in-crowd knowing something and the out-crowd knowing nothing, and now we're at a point where you have to factor in that maybe we're not just looking at ruins. There may actually be guys running around in spacecraft, and the reason I can say that is because we have NASA videos showing extraordinary activity that is non-Newtonian, is definitely not ice crystals, and we actually have evidence of some kind of, you know, stuff going on upstairs. Pyrotechnics, things shooting at other things, which should not be happening.
+And is it bigger than Saddam Hussein? Remember, we are looking from Enterprise perspective at the largest imaginable scope here, which is the true history of the human species, remnants of ancient, glorious cultures that are probably human-derived in the rest of the solar system, on the moon, on Mars, at a government agency which tripped over this 30 years ago, and because of Brookings didn't know how to tell the rest of us, and succeeding administrations which have gotten deeper and deeper into the miasma of the in-crowd knowing something and the out-crowd knowing nothing, and now we're at a point where you have to factor in that maybe we're not just looking at ruins. There may actually be guys running around in spacecraft, and the reason I can say that is because we have NASA videos showing extraordinary activity that is non-Newtonian, is definitely not ice crystals, and we actually have evidence of some kind of, you know, stuff going on upstairs. Pyrotechnics, things shooting at other things, which should not be happening.
 
 [01:51:08] Art Bell:  
 No, we should not be shooting at them.
@@ -1756,7 +1756,7 @@ Dallas Morning News. I'm going to go out on the limb here and make a fearless pr
 That's right. As a matter of fact, the Russians were angry.
 
 [02:05:47] Richard C. Hoagland:  
-They were pissed. They were furious. Gentlemen, boys, and girls, come on. Let's all grow up. This is a code. They were given an alert. It was kind of like if the president is going to be dumb enough to do this stupid thing and let part of this cat out of the bag? We're going to get you guys home down below the atmosphere quicker than you can say "scat" because it ain't going to be healthy upstairs. This is a projection. This is a model. All right. Twelve hours later, yesterday morning, just before the speech, the day of the speech, suddenly Thomas says, "Well, you know, we pull out a couple of straps and we did this, and boy, you know, the damn thing fits."
+They were pissed. They were furious. Gentlemen, boys, and girls, come on. Let's all grow up. This is a code. They were given an alert. It was kind of like if the president is going to be dumb enough to do this stupid thing and let part of this cat out of the bag? We're going to get you guys home down below the atmosphere quicker than you can say "scat" because it ain't going to be healthy upstairs. This is a projection. This is a model. All right. 12 hours later, yesterday morning, just before the speech, the day of the speech, suddenly Thomas says, "Well, you know, we pull out a couple of straps and we did this, and boy, you know, the damn thing fits."
 
 [02:06:26] Art Bell:  
 Right.
@@ -2093,7 +2093,7 @@ Possibly, but remember, this is 1996 in December when we get the STS-80 video, a
 Well, it is, but I'm just trying to imagine any reason for an effective quarantine.
 
 [02:33:44] Richard C. Hoagland:  
-Well, I don't think it has to do with spaceships. I think it has to do with knowledge, data. Remember, what has to be preserved here at all cost is the status quo. Human beings, Homo sapiens, in the vox populi, in the democratic mold, cannot be allowed to know that its future and its past are not what it's been told it is. So it's not that it's dangerous up there in this model. It's that the knowledge is dangerous. The information is dangerous. The way I see it, for the last over thirty years, there was a very tiny inner crowd that controlled this information from the lunar orbiters and the surveyors and Project Apollo. One of those key people who's no longer with us is Gene Shoemaker.
+Well, I don't think it has to do with spaceships. I think it has to do with knowledge, data. Remember, what has to be preserved here at all cost is the status quo. Human beings, Homo sapiens, in the vox populi, in the democratic mold, cannot be allowed to know that its future and its past are not what it's been told it is. So it's not that it's dangerous up there in this model. It's that the knowledge is dangerous. The information is dangerous. The way I see it, for the last over 30 years, there was a very tiny inner crowd that controlled this information from the lunar orbiters and the surveyors and Project Apollo. One of those key people who's no longer with us is Gene Shoemaker.
 
 [02:34:33] Art Bell:  
 Oh yes,
@@ -2219,7 +2219,7 @@ Yes, I was wondering. The caller at the bottom of the hour mentioned the swastik
 Well, a lot of ritual, that's for sure.
 
 [02:46:40] Richard C. Hoagland:  
-Well, yeah, I mean, the short answer is yes. You know, my rule of thumb, you know, fifteen years ago was I was going to follow this wherever the data led, and it's gone now politically in some pretty arcane and strange places, and a lot of people are very uncomfortable with following us, looking into these dark corners. And I must say very resolutely that one of the things that we're discovering, which I'm not comfortable with, but I'm going to follow it wherever it leads, is what I call the Nazi connection. It is there. It is bona fide, it is documentable, and it is correlated with several independent sources. But because it is such a contentious and potentially explosive subject, I want to be absolutely certain that we can document the things that I want to say. And so, beyond what is on the web, which is the data direct from Mars, and beyond what I have alluded to in the form of occult and ritualistic practices that go back to the most ancient Egyptian cosmology imaginable, and the obvious connections to some of the SS activities at the end of World War II that we found out about, I really don't think tonight because we can't document it. There's no time. I want to go beyond that, but Art willing, we will in the not too distant future.
+Well, yeah, I mean, the short answer is yes. You know, my rule of thumb, you know, 15 years ago was I was going to follow this wherever the data led, and it's gone now politically in some pretty arcane and strange places, and a lot of people are very uncomfortable with following us, looking into these dark corners. And I must say very resolutely that one of the things that we're discovering, which I'm not comfortable with, but I'm going to follow it wherever it leads, is what I call the Nazi connection. It is there. It is bona fide, it is documentable, and it is correlated with several independent sources. But because it is such a contentious and potentially explosive subject, I want to be absolutely certain that we can document the things that I want to say. And so, beyond what is on the web, which is the data direct from Mars, and beyond what I have alluded to in the form of occult and ritualistic practices that go back to the most ancient Egyptian cosmology imaginable, and the obvious connections to some of the SS activities at the end of World War II that we found out about, I really don't think tonight because we can't document it. There's no time. I want to go beyond that, but Art willing, we will in the not too distant future.
 
 [02:48:04] Art Bell:  
 Well, Jim Marrs, Randolph Winters, many, many others have made exactly the same connection that you're making.

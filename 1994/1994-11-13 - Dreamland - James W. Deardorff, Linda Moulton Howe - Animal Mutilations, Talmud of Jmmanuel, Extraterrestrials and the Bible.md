@@ -263,7 +263,7 @@ Well, I had to go by a crude translation that had a lot of mistakes in it that c
 Mm-hmm.
 
 [00:24:25] James W. Deardorff:  
-Later, I tried to make my own corrections to it. It purports to say a lot of interesting things that New Testament scholars would find astounding, but yet would I think find no way a hoaxer could do. So, I've been trying to turn myself into a New Testament scholar the last ten years.
+Later, I tried to make my own corrections to it. It purports to say a lot of interesting things that New Testament scholars would find astounding, but yet would I think find no way a hoaxer could do. So, I've been trying to turn myself into a New Testament scholar the last 10 years.
 
 [00:24:45] Art Bell:  
 I guess you would have to, wouldn't you?

@@ -251,7 +251,7 @@ Absolutely.
 And Laura, Laura, a big phenomenon in America.
 
 [00:20:29] Kraig Kitchin:  
-Absolutely. Known probably as the host of the fastest growing radio program in the history of the radio industry by the virtue of her listeners and rapid ascent. What people don't know is that she worked for more than twenty years in local radio in Los Angeles to hone her craft and the day that she went national, Art, is probably the day that she developed a mentality of being very resolute about her thoughts and opinions so that she could go on and take the next call without taking the next couple of minutes to think back. Did I just give the right advice or the wrong advice?
+Absolutely. Known probably as the host of the fastest growing radio program in the history of the radio industry by the virtue of her listeners and rapid ascent. What people don't know is that she worked for more than 20 years in local radio in Los Angeles to hone her craft and the day that she went national, Art, is probably the day that she developed a mentality of being very resolute about her thoughts and opinions so that she could go on and take the next call without taking the next couple of minutes to think back. Did I just give the right advice or the wrong advice?
 
 [00:21:09] Art Bell:  
 A lot of people, I think, Kraig, suspect that or think that when they first hear people nationally, that is where they began. But of course, that couldn't be further from the truth. Rush was in Sacramento radio and a lot of other radio long before he became national. Laura was. I spent about twenty plus twenty years in radio before I began to be syndicated. So, it you know, a lot of people just they think it began with the first day of syndication when it came on their radio station.

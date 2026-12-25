@@ -623,7 +623,7 @@ Well, a soul sharing several bodies.
 I've ruminated about this, and at times I thought there are people roaming the planet now who damn near seem soulless. In other words, the human life is worth nearly nothing. People who would go into a 7-Eleven and take what money was there now will take the money, and just for the pure joy of it, or because they want to take life, or because they don't care about life, they'll shoot the guy. They'll take his money, and then they'll shoot the guy when they don't need to. These are people, it seems to me, almost without souls, as I think of them.
 
 [00:58:43] Chet Snow:  
-Well, there may be something along that line. One of the prophets at our convention was saying that there has been something she could only see as a wave of evil that has been sort of loosed here for testing in the last few years, and it is actually accelerated. And this is very eerie because Art, this was, what, ten days ago? she said that it was unleashed for the month of November, that there would be violent acts that would catch everyone's attention in the month of November around the world.
+Well, there may be something along that line. One of the prophets at our convention was saying that there has been something she could only see as a wave of evil that has been sort of loosed here for testing in the last few years, and it is actually accelerated. And this is very eerie because Art, this was, what, 10 days ago? she said that it was unleashed for the month of November, that there would be violent acts that would catch everyone's attention in the month of November around the world.
 
 [00:59:15] Art Bell:  
 Well, it's got my attention. Let us take a few phone calls. I want to remind people anywhere east of the Rockies. That's the one number we haven't managed to get out. If you're east of the Rockies, the number is 1-800-825-5033. 1-800-825-5033. West of the Rockies, you're on the air with Doctor Chet Snow.
@@ -897,7 +897,7 @@ Yes, sir.
 And I understand. From what I understand, he, the doctor is in the. You said spirituality and history or
 
 [01:17:34] Chet Snow:  
-Sociology. No, no, my degrees are in history and sociology. I later went back to school after the things that I was talking about earlier in the program occurred about twelve years ago in counseling, and I am actually a regression therapist, a person who helps other people to get in touch with their spiritual reality through what we call regression therapy.
+Sociology. No, no, my degrees are in history and sociology. I later went back to school after the things that I was talking about earlier in the program occurred about 12 years ago in counseling, and I am actually a regression therapist, a person who helps other people to get in touch with their spiritual reality through what we call regression therapy.
 
 [01:17:53] Caller 5:  
 Okay, well that might have. I'm just. I don't want to be off the topic here, but I heard a caller something about chronic déjà vu.
@@ -987,7 +987,7 @@ I well, in here there was a gentleman back in 1954 who has spoken with this. He 
 Oh yes.
 
 [01:22:30] Caller 6:  
-And he had made a prediction in here. He said that there would be a major land change in Southern California, and he said that ninety days before this would occur, the volcanoes of Mount Pelée and Mount Vesuvius would erupt.
+And he had made a prediction in here. He said that there would be a major land change in Southern California, and he said that 90 days before this would occur, the volcanoes of Mount Pelée and Mount Vesuvius would erupt.
 
 [01:22:44] Art Bell:  
 Are you sure you're not talking about Etna and Vesuvius?

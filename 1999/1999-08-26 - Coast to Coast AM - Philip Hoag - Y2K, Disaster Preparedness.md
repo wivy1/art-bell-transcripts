@@ -451,7 +451,7 @@ Well, okay, I'll give you my best shot at it.
 All right, good.
 
 [00:35:05] Philip Hoag:  
-Let's just step back and look at the last twenty years. And let me ask you: Have you ever seen a bad situation, be it intentional or by accident, that we haven't seen some sort of capitalization whereby we see more and more power drawn away from the people and concentrated more and more in the hands of the few and distant?
+Let's just step back and look at the last 20 years. And let me ask you: Have you ever seen a bad situation, be it intentional or by accident, that we haven't seen some sort of capitalization whereby we see more and more power drawn away from the people and concentrated more and more in the hands of the few and distant?
 
 [00:35:28] Art Bell:  
 Oh, that's never happened. You mean like, for example, when some idiot goes with an assault rifle and kills a bunch of kids in a schoolyard, and then we get gun control? You wouldn't be talking about that, would you?
