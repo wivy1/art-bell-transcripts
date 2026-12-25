@@ -46,7 +46,7 @@ Of course, yes.
 You are,
 
 [00:06:46] Caller 1:  
-And I I recommend reading Stephen King. He would be a great guest, also.
+And I recommend reading Stephen King. He would be a great guest, also.
 
 [00:06:55] Art Bell:  
 Okay, but but yeah, but I don't have him. I have you. Are you prepared to make to make an impassioned argument that we're all about to be crushed like bugs?
