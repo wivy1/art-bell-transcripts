@@ -882,7 +882,7 @@ He's a nuclear physicist up in way up in Canada. Same time zone you're in, as a 
 Well, I have heard rumors to this effect.
 
 [01:19:38] Art Bell:  
-Have you now? Yes, he he brought it up the other night on the program. He's an interesting fellow, an advocate of the 1947 Roswell crash. He's done a very great deal of investigation into that and a lot of other things that have occurred here on Earth. And basically, his bone of contention with you is, look, we have plenty of evidence, albeit I'll add somewhat anecdotal, I suppose, but eyewitness testimony from pilots and policemen and people who are trained to observe who have seen craft here on Earth, thousands and thousands and thousands and tens of thousands of sightings. Now, he would like to essentially say to you and to Jill and everybody there, why are we searching the distant heavens for what's here right now? That's what it comes down to.
+Have you now? Yes, he brought it up the other night on the program. He's an interesting fellow, an advocate of the 1947 Roswell crash. He's done a very great deal of investigation into that and a lot of other things that have occurred here on Earth. And basically, his bone of contention with you is, look, we have plenty of evidence, albeit I'll add somewhat anecdotal, I suppose, but eyewitness testimony from pilots and policemen and people who are trained to observe who have seen craft here on Earth, thousands and thousands and thousands and tens of thousands of sightings. Now, he would like to essentially say to you and to Jill and everybody there, why are we searching the distant heavens for what's here right now? That's what it comes down to.
 
 [01:20:35] Seth Shostak:  
 Yeah. Well, I would grant him that that's a good point if he would simply produce good evidence that they are here.
@@ -993,7 +993,7 @@ We'll be right back.
 It is pretty awesome if you'll follow the links and have a computer go to SETI dot org and then simply go to the webcam and you'll see Seth Shostak, my guest, the operator of the telescope itself, and of course Jill Tarter, all sitting there doing their work. And you know what they're looking for, right? It's a big sky up there, folks, a really big sky with more stars than any of us can count. And you know what they're looking for, right?
 
 [01:31:00] Art Bell:  
-All right, back live now to Arecibo in Puerto Rico, the largest telescope of its kind in the world, manned now by the good people from SETI, which is the search for extraterrestrial intelligence. And Seth Shostak, hey Seth, was there ever a moment for Jill Tarter, as there was in the movie, in in her career with SETI? Was there ever a moment when the funding was cut and Jill went basically berserk.
+All right, back live now to Arecibo in Puerto Rico, the largest telescope of its kind in the world, manned now by the good people from SETI, which is the search for extraterrestrial intelligence. And Seth Shostak, hey Seth, was there ever a moment for Jill Tarter, as there was in the movie, in her career with SETI? Was there ever a moment when the funding was cut and Jill went basically berserk.
 
 [01:31:30] Seth Shostak:  
 I've never seen Jill go berserk. You know, sometimes she gets pretty, pretty active on the dance floor. She's quite a dancer.

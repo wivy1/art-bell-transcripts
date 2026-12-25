@@ -944,7 +944,7 @@ Basically, it it with a high heat and pressure process, it precipitates as a cry
 This should be bigger news, should not
 
 [01:36:41] Douglas Mulhall:  
-Actually. It it has it was. the way that I heard about it was if I can if I can just say this on your program, I heard it on NPR.
+Actually. It it has it was. the way that I heard about it was if I can just say this on your program, I heard it on NPR.
 
 [01:36:55] Art Bell:  
 Oh, for sure.
