@@ -2993,7 +2993,7 @@ Well, he wrote a book called "The Case for Mars," and I just want to read what C
 What does he suggest? How could we do it? I'm interested. Get to Mars economically.
 
 [03:13:00] Caller 22 (Chris):  
-Yeah, he talks about it's it's a it's a pretty big book. The details are pretty extensive, but he basically goes on. We could leave now. Carl Sagan hoped it would be in his lifetime.
+Yeah, he talks about it's a pretty big book. The details are pretty extensive, but he basically goes on. We could leave now. Carl Sagan hoped it would be in his lifetime.
 
 [03:13:11] Art Bell:  
 Okay. How? And for how much?

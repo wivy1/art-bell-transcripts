@@ -748,7 +748,7 @@ Yes,
 Yes, it really was.
 
 [01:05:41] Art Bell:  
-And I've, I've, I've thought and thought and thought about that movie, and it still impacts me emotionally when I go back and watch it again. All right, West of the Rockies. You're on the air with Dr. Michael Newton. Hello.
+And I've thought and thought and thought about that movie, and it still impacts me emotionally when I go back and watch it again. All right, West of the Rockies. You're on the air with Dr. Michael Newton. Hello.
 
 [01:05:51] Caller 4:  
 Hello. Hi.

@@ -1713,7 +1713,7 @@ Right. And and maybe you should make a book deal, Mike.
 Somebody. Yeah, I mean, if somebody else is going to write it, I mean, I could write all the technical, basically the meat and potatoes of it, and they can more or less do the rest.
 
 [01:52:38] Art Bell:  
-And if anything deserves to be published, it's this, and that it would go a long way toward, I think, funding any project you want. It's just an idea. David, you're you're on with Madman Marcum. Hello,
+And if anything deserves to be published, it's this, and that it would go a long way toward, I think, funding any project you want. It's just an idea. David, you're on with Madman Marcum. Hello,
 
 [01:52:53] Caller 3 (David):  
 Art, man, looking good. I see you on Periscope.
@@ -2040,7 +2040,7 @@ Here's what I imagine. I imagine that perhaps either whoever owned the warehouse
 Yeah, I mean while those electromagnets were yeah yeah probably they probably sold it for scrap and got quite a bit of money from it because there was a lot of copper in that. So I
 
 [02:10:26] Art Bell:  
-Know they rip up copper you know from radio antennas have radials. They rip that up and sell it as copper. It's horrible. What's going on, Daniel? Hello, Daniel, on Skype. You're you're on the air with Madman.
+Know they rip up copper you know from radio antennas have radials. They rip that up and sell it as copper. It's horrible. What's going on, Daniel? Hello, Daniel, on Skype. You're on the air with Madman.
 
 [02:10:40] Caller 9 (Dimitri):  
 Hi guys.
@@ -2289,7 +2289,7 @@ I should say.
 Yeah, 2000.
 
 [02:28:26] Art Bell:  
-So. I'm so I'm sorry, caller. You'll have to find a way to hear the show. That's that's all I can say. All right, let's see if we can quickly do one before a masked man on Skype. Hello. Hello. Going once. Yes.
+So. I'm so I'm sorry, caller. You'll have to find a way to hear the show. That's all I can say. All right, let's see if we can quickly do one before a masked man on Skype. Hello. Hello. Going once. Yes.
 
 [02:28:40] Caller 14:  
 Art. Yes. Yeah, I got a question. I'm wondering if he knows whether he is in the same dimension he left in. You know what I mean?

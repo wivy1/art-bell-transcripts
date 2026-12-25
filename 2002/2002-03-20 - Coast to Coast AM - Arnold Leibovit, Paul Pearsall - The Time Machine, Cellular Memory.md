@@ -1922,7 +1922,7 @@ That's not the full story.
 No, the real story is then my student sits down with his wife across the table from the donor and his wife and the recipient and his wife, and they get an interview. Now here's a great interview. I wish I could have been there. And this was published in the Australian News. So they're sitting there and as they're talking, the recipient is married to a very quiet Japanese lady. Very quiet.
 
 [02:25:57] Art Bell:  
-I tell you what, that's that's a great place to hang people up and make them wait through the break. It's quite a story on radio. So quite a story coming up. Stay right where you are from the High Desert. I'm Art Bell, and this is Coast to Coast AM.
+I tell you what, that's a great place to hang people up and make them wait through the break. It's quite a story on radio. So quite a story coming up. Stay right where you are from the High Desert. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:26:11] Art Bell:  
 Dr. Paul Pearsall, stay right where you are.
@@ -1970,7 +1970,7 @@ That's right.
 One of the doctors that's on call comes into the into the lounge and starts yelling at me. I said, " What's going on?" You know, the nurse, the circulator's there, the surgical tech, and he starts yelling. He goes, " When I talk to you, I want you to answer me. Don't just walk away." Oh, I said, " What are you talking about, doc?" I said, " I've been in here for 20 minutes eating lunch." He goes, " Well, I just went into the room to get my headlamp, and you were in there, and you walked out the back door, and I asked you a question, and you just kind of waved and said like bye to me, and just walked out into the scrub area. And he goes, next time you do that, he goes, I'll write you up. And then the nurse goes, doctor, you know, there's no one in this OR but us three people. He goes, she goes, you just must be imagining it. She goes, no one's in that room. That was the room that we did the procurement in. And the doctor goes, look, there's a little guy. He's just his size. I asked him a question. He walks away from me. Well, the man that we did the procurement on was about my size and height and coloring and all that. And his eyes just kind of looked at us like, you know, he didn't want to fight us. He goes, " You got to be kidding." I said, " No, doc." I said, " There's no one in there but us. I'm the only man here. I've been here for 20 minutes." He just kind of looked at me. I said, " We just did a procurement in there an hour ago, and you've never seen a doctor turn pale white in all your life." He just looked at us and walked away. But like you said, we told this story. He would never acknowledge it.
 
 [02:33:31] Art Bell:  
-All right, I appreciate the call. Thank you. That's that's way out there, but not particularly way out for this program. And well,
+All right, I appreciate the call. Thank you. That's way out there, but not particularly way out for this program. And well,
 
 [02:33:39] Paul Pearsall:  
 You know, Art, he raises a talking about way out. Another issue that some of the people asking me about my research asked me, and they said, "You talk about the recipient's connection to the donor." Now, this is going to really stretch your imagination. Donor is gone, but as your as your caller just said, what about the donor's connection to the recipient?

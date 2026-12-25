@@ -1168,7 +1168,7 @@ Well,
 As employment,
 
 [01:57:53] Art Bell:  
-I've I've never asked it the other way around, but it might be fun to do. All right, thank you very much.
+I've never asked it the other way around, but it might be fun to do. All right, thank you very much.
 
 [01:57:58] Caller 14 (Mark):  
 Thank you.

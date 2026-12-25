@@ -1830,7 +1830,7 @@ I can get in touch with Mr. Bielek, and what I'm telling you, though, is we did 
 Yeah.
 
 [01:13:33] Art Bell:  
-And you might want to get a copy of that program. It's the only - I, I'll, I'll tell you how to get that. All right, or maybe I'll even have it sent to you.
+And you might want to get a copy of that program. It's the only - I, I'll tell you how to get that. All right, or maybe I'll even have it sent to you.
 
 On the east of the Rockies line, you're on the air with Michael Marcum.
 
@@ -2790,7 +2790,7 @@ You wouldn't?
 No.
 
 [01:57:28] Art Bell:  
-Well, that's that's the note on which we're going to have to end this morning's conversation. I'm gratified to know that. I was concerned. On the first time caller line, you're on the air.
+Well, that's the note on which we're going to have to end this morning's conversation. I'm gratified to know that. I was concerned. On the first time caller line, you're on the air.
 
 [01:57:37] Caller 21 (Casey):  
 Yeah, this is Casey from Cheyenne.

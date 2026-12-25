@@ -2101,7 +2101,7 @@ Yes,
 My sponsor there went out to the University of British Columbia and started he started talking, and then oh we don't touch that area. The guys just sort of backed off real quick, and then same thing sort of happened in the Pentagon when in the early days when they took the film there, one general really got set and said you can't show that stuff in here, and then the other general said what if it's true? Are you ready to go see Reagan right away about it? And so something was a deal.
 
 [02:13:23] Art Bell:  
-Raving lunatic wasn't in my little list here, but I'll add it. It says right down the line there, raving lunatic. All all right. Here come some phone calls. Let's let's see what people have to say. All right.
+Raving lunatic wasn't in my little list here, but I'll add it. It says right down the line there, raving lunatic. All right. Here come some phone calls. Let's see what people have to say. All right.
 
 [02:13:36] John Hutchison:  
 Oh, okay, Art.

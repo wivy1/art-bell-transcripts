@@ -2473,7 +2473,7 @@ But you couldn't convince the people with the script of that, right? Or modifyin
 That's correct.
 
 [02:45:24] Art Bell:  
-Well, that's that's my point. Wildcard line, you're on the air with Robert. Hello.
+Well, that's my point. Wildcard line, you're on the air with Robert. Hello.
 
 [02:45:31] Caller 11 (Doctor Bob):  
 Hi there.

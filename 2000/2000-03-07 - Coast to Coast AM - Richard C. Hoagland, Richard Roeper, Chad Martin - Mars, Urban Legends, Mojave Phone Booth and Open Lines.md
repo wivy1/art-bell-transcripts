@@ -2843,7 +2843,7 @@ Uh huh.
 So, anytime.
 
 [02:49:06] Caller 12 (Ray):  
-Oh, that's great. Because that's that's a good show when he had him on there.
+Oh, that's great. Because that's a good show when he had him on there.
 
 [02:49:09] Art Bell:  
 Well, both of them are kind of crazy.
